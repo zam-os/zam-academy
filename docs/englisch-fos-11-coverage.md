@@ -37,9 +37,9 @@ Zur Einordnung: Die Planung sah für 1.1.9 zunächst `implemented` vor. Da die L
 
 Der Review zu PR #315 hat vier Punkte genannt; alle sind eingearbeitet und am 9.12.2026 erneut geprüft.
 
-**Merge mit `main`.** `.github/workflows/pages.yml` kollidierte mit dem Fix aus `main`, der die App-Schleife wieder einrückt. Übernommen wurde die `main`-Fassung mit zehn Leerzeichen Einrückung; `englisch-fos-11` steht in der Schleifenliste. Der Test `the Pages app loop stays inside its run block` besteht damit wieder.
+**Merge mit `main`.** `.github/workflows/pages.yml` kollidierte mit dem Fix aus `main`, der die App-Schleife wieder einrückt. Übernommen wurde die `main`-Fassung mit zehn Leerzeichen Einrückung; `englisch-fos-11` steht in der Schleifenliste. Der Test `the Pages app loop stays inside its run block` besteht damit wieder. Nach dem Review kam PR 314 (Französisch 11 FOS) in `main` dazu; der zweite Merge hat `pages.yml` und die Root-`README.md` erneut zusammengeführt. Beide Pakete stehen jetzt in der Schleifenliste und in den Paket- und Portzeilen.
 
-**Port.** Der Dev-Server nutzt Port 5370 statt 5369, weil PR 314 (Französisch 11 FOS) 5369 belegt.
+**Port.** Der Dev-Server nutzt Port 5370 statt 5369, weil das Paket `franzoesisch-fos-11` (PR 314, inzwischen in `main`) 5369 belegt.
 
 **Inhalte.** Sieben Lektionen wurden an 31 Stellen korrigiert: `efos11-grammar-conditionals`, `efos11-grammar-aspect`, `efos11-grammar-passive`, `efos11-vocabulary-precision`, `efos11-grammar-linking`, `efos11-outline-arguments` und `efos11-english-world`. Betroffen waren die Stellung des Hilfsverbs in Bedingungssätzen, die Aspekt-Regel, die Passiv-Aufgabe (aktiv zu passiv mit fünf Paaren), das Material zur Wortschatzpräzision, die Satzende-Information bei Konnektoren, eine verallgemeinernde Formulierung im Gliederungsbeispiel und die Beispiele im Vergleich der Varietäten. `src/reference.ts` wurde an die Konnektoren-Lektion angeglichen.
 
@@ -100,7 +100,7 @@ Das Paket hat deshalb kein `replaces-de-by.json`, kein `retired_items` und kein 
 
 ## Verifikation
 
-Ausgeführt am 9.12.2026 auf dem korrigierten Stand:
+Ausgeführt am 9.12.2026 auf dem korrigierten Stand; nach dem zweiten Merge mit `main` liefen die Repo-Prüfungen erneut:
 
 ```sh
 cd englisch-fos-11
