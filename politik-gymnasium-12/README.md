@@ -24,7 +24,7 @@ Lernstand, gewähltes Anforderungsniveau und eigene Texte bleiben ausschließlic
 
 ```sh
 npm ci
-npm run dev          # http://localhost:5375/politik-gymnasium-12/
+npm run dev          # http://localhost:5373/politik-gymnasium-12/
 npm run typecheck
 npm test
 npm run build

@@ -7,7 +7,7 @@ export default defineConfig({
   base: "/politik-gymnasium-12/",
   plugins: [viteSingleFile()],
   server: {
-    port: 5375,
+    port: 5373,
     open: false,
   },
   build: {
