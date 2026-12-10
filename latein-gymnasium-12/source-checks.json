@@ -1,0 +1,250 @@
+{
+  "checked": "2026-12-10",
+  "sources": [
+    {
+      "id": "ga",
+      "label": "LehrplanPLUS · Latein 12 gA",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/latein/grundlegend",
+      "title": "LehrplanPLUS - Gymnasium - 12 - Latein - Fachlehrpläne"
+    },
+    {
+      "id": "ea",
+      "label": "LehrplanPLUS · Latein 12 eA",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/latein/erhoeht",
+      "title": "LehrplanPLUS - Gymnasium - 12 - Latein - Fachlehrpläne"
+    },
+    {
+      "id": "tusc5",
+      "label": "Cicero · Tusculanae disputationes, Buch 5",
+      "url": "https://www.thelatinlibrary.com/cicero/tusc5.shtml",
+      "title": "Cicero: Tusculan Disputations V"
+    },
+    {
+      "id": "nd1",
+      "label": "Cicero · De natura deorum, Buch 1",
+      "url": "https://www.thelatinlibrary.com/cicero/nd1.shtml",
+      "title": "Cicero: De Natura Deorum I"
+    },
+    {
+      "id": "fin1",
+      "label": "Cicero · De finibus, Buch 1",
+      "url": "https://www.thelatinlibrary.com/cicero/fin1.shtml",
+      "title": "Cicero: de Finibus I"
+    },
+    {
+      "id": "fin3",
+      "label": "Cicero · De finibus, Buch 3",
+      "url": "https://www.thelatinlibrary.com/cicero/fin3.shtml",
+      "title": "Cicero: de Finibus III"
+    },
+    {
+      "id": "off3",
+      "label": "Cicero · De officiis, Buch 3",
+      "url": "https://www.thelatinlibrary.com/cicero/off3.shtml",
+      "title": "Cicero: de Officiis III"
+    },
+    {
+      "id": "sen1",
+      "label": "Seneca · Epistulae morales 1",
+      "url": "https://www.thelatinlibrary.com/sen/seneca.ep1.shtml",
+      "title": "Seneca: Epistulae Morales, Liber I"
+    },
+    {
+      "id": "sen47",
+      "label": "Seneca · Epistulae morales 47",
+      "url": "https://www.lateinlex.de/?call=Puc&permalink=Sen_epist_5_47",
+      "title": "Seneca | Epistulae Morales | [V] | 47 – LateinLex"
+    },
+    {
+      "id": "lucr1",
+      "label": "Lukrez · De rerum natura, Buch 1",
+      "url": "https://www.thelatinlibrary.com/lucretius/lucretius1.shtml",
+      "title": "Lucretius: De Rerum Natura I"
+    },
+    {
+      "id": "horo1",
+      "label": "Horaz · Carmina, Buch 1",
+      "url": "https://www.thelatinlibrary.com/horace/carm1.shtml",
+      "title": "Horace: Odes I"
+    },
+    {
+      "id": "hors1",
+      "label": "Horaz · Sermones, Buch 1",
+      "url": "https://www.thelatinlibrary.com/horace/serm1.shtml",
+      "title": "Horace: Sermonum Liber I"
+    },
+    {
+      "id": "catull",
+      "label": "Catull · Carmina",
+      "url": "https://www.thelatinlibrary.com/catullus.shtml",
+      "title": "Catullus"
+    },
+    {
+      "id": "petron1",
+      "label": "Petron · Satyrica",
+      "url": "https://www.thelatinlibrary.com/petronius1.html",
+      "title": "Petronius: Satiricon"
+    },
+    {
+      "id": "raffael",
+      "label": "Raffael · Die Schule von Athen (Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg",
+      "title": "File:\"The School of Athens\" by Raffaello Sanzio da Urbino.jpg - Wikimedia Commons"
+    },
+    {
+      "id": "moliere",
+      "label": "Molière · Le Bourgeois gentilhomme, Akt II (Wikisource)",
+      "url": "https://fr.wikisource.org/wiki/Le_Bourgeois_gentilhomme/%C3%89dition_Louandre,_1910/Acte_II",
+      "title": "Le Bourgeois gentilhomme/Édition Louandre, 1910/Acte II - Wikisource"
+    }
+  ],
+  "original_passages": {
+    "l12-sokratische-wende": {
+      "source": "tusc5",
+      "passages": [
+        "Socrates autem primus philosophiam devocavit e caelo et in urbibus conlocavit et in domus etiam introduxit et coegit de vita et moribus rebusque bonis et malis quaerere."
+      ]
+    },
+    "l12-cicero-skepsis": {
+      "source": "nd1",
+      "passages": [
+        "Non enim sumus i, quibus nihil verum esse videatur, sed i, qui omnibus veris falsa quaedam adiuncta esse dicamus tanta similitudine, ut in is nulla insit certa iudicandi et adsentiendi nota."
+      ]
+    },
+    "l12-cicero-epikur": {
+      "source": "fin1",
+      "passages": [
+        "Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt."
+      ]
+    },
+    "l12-cicero-stoa": {
+      "source": "fin3",
+      "passages": [
+        "honeste facta ipsumque honestum, quod solum in bonis ducitur"
+      ]
+    },
+    "l12-cicero-pflichten": {
+      "source": "off3",
+      "passages": [
+        "Maneat ergo, quod turpe sit, id numquam esse utile, ne tum quidem, cum id, quod utile esse putes, adipiscare."
+      ]
+    },
+    "l12-seneca-zeit": {
+      "source": "sen1",
+      "passages": [
+        "Ita fac, mi Lucili: vindica te tibi, et tempus quod adhuc aut auferebatur aut subripiebatur aut excidebat collige et serva. Persuade tibi hoc sic esse ut scribo: quaedam tempora eripiuntur nobis, quaedam subducuntur, quaedam effluunt."
+      ]
+    },
+    "l12-seneca-menschenbild": {
+      "source": "sen47",
+      "passages": [
+        "Servi sunt. Immo homines. Servi sunt. Immo contubernales. Servi sunt. Immo humiles amici. Servi sunt. Immo conservi, si cogitaveris tantundem in utrosque licere fortunae."
+      ]
+    },
+    "l12-lukrez-natur": {
+      "source": "lucr1",
+      "passages": [
+        "principium cuius hinc nobis exordia sumet, nullam rem e nihilo gigni divinitus umquam."
+      ]
+    },
+    "l12-lukrez-hexameter": {
+      "source": "lucr1",
+      "passages": [
+        "Humana ante oculos foede cum vita iaceret"
+      ]
+    },
+    "l12-horaz-carpe": {
+      "source": "horo1",
+      "passages": [
+        "vina liques et spatio brevi spem longam reseces. dum loquimur, fugerit invida aetas: carpe diem, quam minimum credula postero."
+      ]
+    },
+    "l12-catull-caesar": {
+      "source": "catull",
+      "passages": [
+        "Nil nimium studeo, Caesar, tibi velle placere,",
+        "nec scire utrum sis albus an ater homo."
+      ]
+    },
+    "l12-catull-cicero": {
+      "source": "catull",
+      "passages": [
+        "Disertissime Romuli nepotum",
+        "gratias tibi maximas Catullus agit",
+        "pessimus omnium poeta,",
+        "tanto pessimus omnium poeta,",
+        "quanto tu optimus omnium patronus."
+      ]
+    },
+    "l12-catull-distichon": {
+      "source": "catull",
+      "passages": [
+        "Nil nimium studeo, Caesar, tibi velle placere,",
+        "nec scire utrum sis albus an ater homo."
+      ]
+    },
+    "l12-petron-erzaehler": {
+      "source": "petron1",
+      "passages": [
+        "Nec minus reliqui convivae mirantes erexere vultus expectantes quid novi de caelo nuntiaretur. Ecce autem diductis lacunaribus subito circulus ingens, de cupa videlicet grandi excussus, demittitur."
+      ]
+    },
+    "l12-petron-register": {
+      "source": "petron1",
+      "passages": [
+        "Homo bellus, tam bonus Chrysanthus animam ebulliit.",
+        "Et servi homines sunt et aeque unum lactem biberunt, etiam si illos malus fatus oppresserit."
+      ]
+    },
+    "l12-petron-parodie": {
+      "source": "petron1",
+      "passages": [
+        "Te rogo, ut naves etiam in fronte monumenti mei facias plenis velis euntes, et me in tribunali sedentem praetextatum cum anulis aureis quinque et nummos in publico de sacculo effundentem."
+      ]
+    },
+    "l12-horaz-lachend": {
+      "source": "hors1",
+      "passages": [
+        "quamquam ridentem dicere verum",
+        "quid vetat? ut pueris olim dant crustula blandi",
+        "doctores, elementa velint ut discere prima",
+        "est modus in rebus, sunt certi denique fines,",
+        "quos ultra citraque nequit consistere rectum."
+      ]
+    },
+    "l12-horaz-herkunft": {
+      "source": "hors1",
+      "passages": [
+        "nec quod avus tibi maternus fuit atque paternus",
+        "olim qui magnis legionibus imperitarent,",
+        "ut plerique solent, naso suspendis adunco",
+        "ignotos, ut me libertino patre natum.",
+        "cum referre negas, quali sit quisque parente natus"
+      ]
+    },
+    "l12-satzperiode": {
+      "source": "nd1",
+      "passages": [
+        "omnibus veris falsa quaedam adiuncta esse dicamus tanta similitudine, ut in is nulla insit certa iudicandi et adsentiendi nota"
+      ]
+    },
+    "l12-petron-sprachwandel": {
+      "source": "petron1",
+      "passages": [
+        "et aeque unum lactem biberunt, etiam si illos malus fatus oppresserit"
+      ]
+    },
+    "l12-uebersetzungen": {
+      "source": "catull",
+      "passages": [
+        "nec scire utrum sis albus an ater homo."
+      ]
+    },
+    "l12-rezeption": {
+      "source": "petron1",
+      "passages": [
+        "Hoc monumentum heredem non sequatur."
+      ]
+    }
+  }
+}

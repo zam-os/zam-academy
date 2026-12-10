@@ -136,6 +136,7 @@
   "latein-gymnasium-9-l1": {"cellChecks": ["validate-cell", "validate-migration"], "dependsOn": ["latein-gymnasium-8-l1"]},
   "latein-gymnasium-10": {"appChecks": ["check-curriculum", "verify-release", "verify-browser"], "cellChecks": ["validate-cell", "validate-migration"]},
   "latein-gymnasium-11": {"appChecks": ["check-curriculum", "verify-release", "verify-browser"], "cellChecks": ["validate-cell", "validate-migration"]},
+  "latein-gymnasium-12": {"appChecks": ["check-curriculum", "verify-release", "verify-browser"], "cellChecks": ["validate-cell"]},
   "mathematik-fos-11": {"appChecks": ["check-curriculum", "verify-release"], "cellChecks": ["validate-cell"]},
   "mathematik-fos-12": {"appChecks": ["check-curriculum", "verify-release"], "cellChecks": ["validate-cell"]},
   "mathematik-grundschule-4": {"appChecks": ["verify-release"], "cellChecks": ["validate-cell"]},

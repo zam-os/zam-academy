@@ -1,0 +1,1125 @@
+[
+  {
+    "id": "l12-catull-caesar",
+    "stage": "satire",
+    "title": "Catull verweigert Caesar die Bewunderung",
+    "skill": "Die politische Spitze eines Zweizeilers begründen",
+    "bindings": [
+      "ga-1.2-01",
+      "ga-1.2-02",
+      "ga-1.2-08",
+      "ga-1.2-09",
+      "ga-1.2-10",
+      "ga-1.2-11",
+      "ga-1.2-12",
+      "ga-1.2-14",
+      "ga-3-01",
+      "ea-1.2-01",
+      "ea-1.2-02",
+      "ea-1.2-08",
+      "ea-1.2-09",
+      "ea-1.2-10",
+      "ea-1.2-11",
+      "ea-1.2-12",
+      "ea-1.2-15",
+      "ea-3-01"
+    ],
+    "paragraphs": [
+      "Catull spricht den mächtigen Caesar in einem Zweizeiler direkt an. Nil nimium kann als betonte Gleichgültigkeit oder als ironische Untertreibung gelesen werden. Der zweite Vers steigert sie: Selbst Caesars Beschaffenheit interessiert das Ich nicht.",
+      "Albus an ater ist eine Redensart für die Frage, was für einer jemand überhaupt ist. Der Text verrät wenig über Catulls tatsächliche politische Kontakte."
+    ],
+    "material": "Nil nimium studeo, Caesar, tibi velle placere,\nnec scire utrum sis albus an ater homo.",
+    "materialLabel": "Catull, Carmen 93,1–2 · Original",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "catull",
+      "ga",
+      "ea"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Catull verweigert Caesar die Bewunderung",
+      "caption": "Wähle einen Textbefund und sieh dir seine Funktion an.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Erwartung",
+          "badge": "Caesar",
+          "detail": "Die Anrede ruft den gesellschaftlichen Abstand und die Erwartung von Respekt auf."
+        },
+        {
+          "id": "part-2",
+          "label": "Verweigerung",
+          "badge": "tibi placere",
+          "detail": "Catull stellt öffentlich aus, dass er dem Mächtigen nicht gefallen will."
+        },
+        {
+          "id": "part-3",
+          "label": "Pointe",
+          "badge": "albus an ater",
+          "detail": "Die idiomatische Alternative verschärft die Gleichgültigkeit."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Wodurch entfaltet der Zweizeiler politische Spitze?",
+      "answer": "Das Ich verweigert einem bedeutenden Adressaten auffällig jede Aufmerksamkeit.",
+      "wrong": [
+        "Es legt ein Regierungsprogramm für Rom vor.",
+        "Es schildert Caesars tatsächliches Aussehen."
+      ],
+      "hint": "Prüfe den Text und die drei Befunde in der Entdeckerwerkstatt.",
+      "explanation": "Anrede und Gleichgültigkeit erzeugen eine Spannung, die im zweiten Vers zugespitzt wird."
+    },
+    "takeaway": "Anrede und Gleichgültigkeit erzeugen eine Spannung, die im zweiten Vers zugespitzt wird.",
+    "practice": [
+      {
+        "prompt": "Welches Wort bedeutet „gefallen“?",
+        "answers": [
+          "placere"
+        ],
+        "hint": "Das Verb steht am Ende des ersten Verses.",
+        "feedback": "Richtig: placere."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze beide Verse und erkläre, weshalb die Farbwörter im Deutschen problematisch sind.",
+        "model": "„Ich bemühe mich nicht sonderlich, Caesar, dir gefallen zu wollen, oder zu wissen, was für einer du bist.“ Eine wörtliche Farbangabe würde den idiomatischen Sinn verdecken.",
+        "criteria": [
+          "Dativ tibi",
+          "indirekte Doppelfrage",
+          "idiomatische Wiedergabe"
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Formuliere eine kurze heutige satirische Antwort an eine fiktive Amtsperson. Erkläre an Catull, wie sie ohne Schimpfwort Kritik ausübt.",
+        "model": "„Gewiss, Bürgermeister, dein Lob brauche ich dringend. Sag mir erst, wofür du zuständig bist.“ Der Gegensatz von scheinbarer Anerkennung und nachfolgender Distanz entzieht Ansehen. Wie bei Catull zeigt die direkte Anrede, wer gemeint ist.",
+        "criteria": [
+          "fiktiver Kontext",
+          "vergleichbarer Mechanismus",
+          "Unterschied zur Vorlage"
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Ordne den Befund zu. Erwartung",
+          "before": "Caesar",
+          "after": "",
+          "options": [
+            "anonymer Leser",
+            "einflussreicher Adressat"
+          ],
+          "answer": "einflussreicher Adressat",
+          "explanation": "Die Anrede ruft den gesellschaftlichen Abstand und die Erwartung von Respekt auf."
+        },
+        {
+          "label": "Ordne den Befund zu. Verweigerung",
+          "before": "tibi placere",
+          "after": "",
+          "options": [
+            "demonstrative Gleichgültigkeit",
+            "Bitte um Beförderung"
+          ],
+          "answer": "demonstrative Gleichgültigkeit",
+          "explanation": "Catull stellt öffentlich aus, dass er dem Mächtigen nicht gefallen will."
+        },
+        {
+          "label": "Ordne den Befund zu. Pointe",
+          "before": "albus an ater",
+          "after": "",
+          "options": [
+            "welche Toga du trägst",
+            "was für einer du bist"
+          ],
+          "answer": "was für einer du bist",
+          "explanation": "Die idiomatische Alternative verschärft die Gleichgültigkeit."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l12-catull-cicero",
+    "stage": "satire",
+    "title": "Lob, Pathos und Spott bei Catull",
+    "skill": "Eine ironische und eine aufrichtige Lesart abwägen",
+    "bindings": [
+      "ga-1.2-01",
+      "ga-1.2-02",
+      "ga-1.2-03",
+      "ga-1.2-06",
+      "ga-1.2-12",
+      "ea-1.2-01",
+      "ea-1.2-02",
+      "ea-1.2-03",
+      "ea-1.2-06",
+      "ea-1.2-12"
+    ],
+    "paragraphs": [
+      "Der Dichter spricht Cicero als den redegewandtesten von Romulus’ Nachfahren an. Danach häufen sich Superlative. Im Schlusspaar stellt tanto … quanto angeblich schlechtesten Dichter und angeblich besten Anwalt in ein Verhältnis.",
+      "Ob das Gedicht ernst dankt, scherzhaft lobt oder Cicero verspottet, bleibt eine Auslegungsfrage. Begründe deine Entscheidung mit der Formulierung, die für sie spricht, und einem Gegenindiz."
+    ],
+    "material": "Disertissime Romuli nepotum […] gratias tibi maximas Catullus agit\npessimus omnium poeta,\ntanto pessimus omnium poeta,\nquanto tu optimus omnium patronus.",
+    "materialLabel": "Catull, Carmen 49,1 und 4–7 · Auszug",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "catull",
+      "ga",
+      "ea"
+    ],
+    "diagram": {
+      "kind": "flow",
+      "title": "Lob, Pathos und Spott bei Catull",
+      "caption": "Wähle einen Textbefund und sieh dir seine Funktion an.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Eröffnung",
+          "badge": "disertissime",
+          "detail": "Der Vokativ inszeniert großen Respekt."
+        },
+        {
+          "id": "part-2",
+          "label": "Überschuss",
+          "badge": "maximas",
+          "detail": "Der Dank wird sprachlich maximiert."
+        },
+        {
+          "id": "part-3",
+          "label": "Umkehr",
+          "badge": "pessimus / optimus",
+          "detail": "Die Verbindung der Extreme kann als Ironiesignal wirken."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Welchen Befund kannst du am Text sicher belegen?",
+      "answer": "Das Lob des Adressaten und die Selbstabwertung des Sprechers stehen sich zugespitzt gegenüber.",
+      "wrong": [
+        "Das Gedicht beweist, dass Cicero Catull für einen schlechten Dichter hielt.",
+        "Das Gedicht wurde nachweisbar vor Gericht gesprochen."
+      ],
+      "hint": "Prüfe den Text und die drei Befunde in der Entdeckerwerkstatt.",
+      "explanation": "Die Superlative sind nachweisbar; die Absicht dahinter muss interpretiert werden."
+    },
+    "takeaway": "Die Superlative sind nachweisbar; die Absicht dahinter muss interpretiert werden.",
+    "practice": [
+      {
+        "prompt": "Wie lautet der Superlativ zu bonus im letzten Vers?",
+        "answers": [
+          "optimus"
+        ],
+        "hint": "Das Adjektiv bestimmt patronus.",
+        "feedback": "Richtig: optimus."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze tanto pessimus … quanto tu optimus … und beschreibe den Effekt.",
+        "model": "„Um so viel der schlechteste Dichter von allen, wie du der beste Anwalt von allen bist.“ Die Korrelate koppeln extreme Selbstabwertung an extremes Lob.",
+        "criteria": [
+          "Korrelation",
+          "beide Superlative",
+          "Wirkungsdeutung"
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Stelle eine ernst dankende und eine ironische Lesart gegenüber. Entscheide, welche dich überzeugt, und nenne einen Einwand gegen dein Urteil.",
+        "model": "Ein Dankgedicht kann spielerisch bescheiden auftreten. Die übermäßige Wiederholung von pessimus und die mathematisch klingende Koppelung legen aber Ironie nahe. Die höfliche Anrede allein reicht nicht aus, sie zweifelsfrei festzustellen.",
+        "criteria": [
+          "zwei Lesarten",
+          "konkreter lateinischer Beleg",
+          "Gegenindiz"
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Ordne den Befund zu. Eröffnung",
+          "before": "disertissime",
+          "after": "",
+          "options": [
+            "feierliche Anrede",
+            "Erzählerkommentar"
+          ],
+          "answer": "feierliche Anrede",
+          "explanation": "Der Vokativ inszeniert großen Respekt."
+        },
+        {
+          "label": "Ordne den Befund zu. Überschuss",
+          "before": "maximas",
+          "after": "",
+          "options": [
+            "Abschwächung",
+            "Steigerung"
+          ],
+          "answer": "Steigerung",
+          "explanation": "Der Dank wird sprachlich maximiert."
+        },
+        {
+          "label": "Ordne den Befund zu. Umkehr",
+          "before": "pessimus / optimus",
+          "after": "",
+          "options": [
+            "Gegensatz der Superlative",
+            "Wiederholung desselben Adjektivs"
+          ],
+          "answer": "Gegensatz der Superlative",
+          "explanation": "Die Verbindung der Extreme kann als Ironiesignal wirken."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l12-catull-distichon",
+    "stage": "satire",
+    "title": "Das elegische Distichon hören und gliedern",
+    "skill": "Hexameter und Pentameter eines elegischen Verspaars unterscheiden",
+    "bindings": [
+      "ga-1.2-04",
+      "ga-1.2-05",
+      "ea-1.2-04",
+      "ea-1.2-05"
+    ],
+    "paragraphs": [
+      "Ein elegisches Distichon verbindet einen Hexameter mit einem Pentameter. Im zweiten Vers trennt ein fester Einschnitt zwei Halbverse. Lies nec scīr(e) / ut rum / sīs ‖ al bus an / ā ter ho / mō.",
+      "Das e in scire wird vor utrum elidiert; tr kann hier die erste Silbe von utrum lang machen. Nach dem Einschnitt kommen zwei verpflichtende Daktylen und eine Schlusssilbe. Der Einschnitt hebt die Frage nach Caesar heraus."
+    ],
+    "material": "Nil nimium studeo, Caesar, tibi velle placere,\nnec scire utrum sis albus an ater homo.",
+    "materialLabel": "Catull, Carmen 93,1–2 · Original",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "catull",
+      "ga",
+      "ea"
+    ],
+    "diagram": {
+      "kind": "sequence",
+      "title": "Das elegische Distichon hören und gliedern",
+      "caption": "Wähle einen Textbefund und sieh dir seine Funktion an.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Verspaar",
+          "badge": "1 + 1",
+          "detail": "Die beiden Versformen wechseln regelmäßig."
+        },
+        {
+          "id": "part-2",
+          "label": "Einschnitt",
+          "badge": "sīs ‖ albus",
+          "detail": "Der Punkt markiert die feste Mitte des Pentameters."
+        },
+        {
+          "id": "part-3",
+          "label": "Vortrag",
+          "badge": "— ◡ ◡",
+          "detail": "Die zweite Hälfte setzt mit zwei Daktylen ein; der Vortrag macht die Gliederung hörbar."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Was folgt im elegischen Distichon auf den Hexameter?",
+      "answer": "Ein Pentameter mit festem Einschnitt.",
+      "wrong": [
+        "Ein Hexameter mit identischem Schluss.",
+        "Ein Prosasatz ohne festen Versbau."
+      ],
+      "hint": "Prüfe den Text und die drei Befunde in der Entdeckerwerkstatt.",
+      "explanation": "Der Rhythmus des Pentameters ordnet sich in zwei Halbverse."
+    },
+    "takeaway": "Der Rhythmus des Pentameters ordnet sich in zwei Halbverse.",
+    "practice": [
+      {
+        "prompt": "Welcher Endvokal fällt vor utrum aus? Antworte mit dem ungekürzten lateinischen Wort.",
+        "answers": [
+          "scire"
+        ],
+        "hint": "Der Infinitiv steht direkt vor der Fragepartikel.",
+        "feedback": "Richtig: scire."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Zeichne den Einschnitt ein, markiere die Elision und sprich den Pentameter laut.",
+        "model": "nec scīr(e) / ut rum / sīs ‖ al bus an / ā ter ho / mō. Die zweite Hälfte beginnt bei albus und trägt die spöttisch gleichgültige Alternative bis homo.",
+        "criteria": [
+          "Einschnitt nach sis",
+          "Elision von e",
+          "beide Daktylen"
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Plane zwei Vortragsweisen für den Zweizeiler, eine sachliche und eine spöttische. Halte die Silbenquantitäten konstant und erkläre, was sich ändert.",
+        "model": "Im sachlichen Vortrag bleibt die Stimme bei Caesar und albus an ater ruhig. Spöttisch setze ich die Anrede ab und lasse die zweite Hälfte nach der metrischen Mitte fast beiläufig folgen. Quantitäten und Versgrenzen bleiben in beiden Varianten gleich.",
+        "criteria": [
+          "feste Quantitäten",
+          "zwei konkrete Sprechentscheidungen",
+          "Wirkung der Pointe"
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Ordne den Befund zu. Verspaar",
+          "before": "1 + 1",
+          "after": "",
+          "options": [
+            "zwei Pentameter",
+            "Hexameter und Pentameter"
+          ],
+          "answer": "Hexameter und Pentameter",
+          "explanation": "Die beiden Versformen wechseln regelmäßig."
+        },
+        {
+          "label": "Ordne den Befund zu. Einschnitt",
+          "before": "sīs ‖ albus",
+          "after": "",
+          "options": [
+            "nach sis",
+            "nach albus"
+          ],
+          "answer": "nach sis",
+          "explanation": "Der Punkt markiert die feste Mitte des Pentameters."
+        },
+        {
+          "label": "Ordne den Befund zu. Vortrag",
+          "before": "— ◡ ◡",
+          "after": "",
+          "options": [
+            "beide Hälften nur mit Spondeen",
+            "al bus an und ā ter ho"
+          ],
+          "answer": "al bus an und ā ter ho",
+          "explanation": "Die zweite Hälfte setzt mit zwei Daktylen ein; der Vortrag macht die Gliederung hörbar."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l12-petron-erzaehler",
+    "stage": "satire",
+    "title": "Wer erzählt von Trimalchios Gastmahl?",
+    "skill": "Encolpius’ Blick und Wissen aus sprachlichen Signalen erschließen",
+    "bindings": [
+      "ga-1.2-01",
+      "ga-1.2-02",
+      "ga-1.2-03",
+      "ga-1.2-09",
+      "ga-1.2-16",
+      "ga-1.2-17",
+      "ga-1.2-19",
+      "ga-2.2-03",
+      "ga-3-04",
+      "ea-1.2-01",
+      "ea-1.2-02",
+      "ea-1.2-03",
+      "ea-1.2-09",
+      "ea-1.2-21",
+      "ea-1.2-22",
+      "ea-1.2-24",
+      "ea-2.2-03",
+      "ea-3-04"
+    ],
+    "paragraphs": [
+      "Im fragmentarisch erhaltenen Roman erzählt Encolpius von seinen Erlebnissen. Dazu gehören die Auseinandersetzung mit Ascyltos um Giton, das Gastmahl bei Trimalchio, eine Seereise mit dem Dichter Eumolpus und eine Erbschleicher-Episode in Kroton.",
+      "In der Cena beobachtet Encolpius die Gäste und deutet das Gesehene. Ecce und subito führen die Überraschung vor, während videlicet eine Einschätzung in die Beschreibung einträgt."
+    ],
+    "material": "Nec minus reliqui convivae mirantes erexere vultus expectantes quid novi de caelo nuntiaretur. Ecce autem diductis lacunaribus subito circulus ingens, de cupa videlicet grandi excussus, demittitur.",
+    "materialLabel": "Petron, Satyrica 60 · Auszug",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "petron1",
+      "ga",
+      "ea"
+    ],
+    "diagram": {
+      "kind": "flow",
+      "title": "Wer erzählt von Trimalchios Gastmahl?",
+      "caption": "Wähle einen Textbefund und sieh dir seine Funktion an.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Blickrichtung",
+          "badge": "erexere vultus",
+          "detail": "Die Gäste heben die Gesichter; das Geschehen wird als Reaktion beobachtet."
+        },
+        {
+          "id": "part-2",
+          "label": "Erwartung",
+          "badge": "quid novi",
+          "detail": "Eine indirekte Frage macht die Ungewissheit hörbar."
+        },
+        {
+          "id": "part-3",
+          "label": "Überraschung",
+          "badge": "ecce … subito",
+          "detail": "Der verspätet sichtbare Gegenstand wird als Bühneneffekt aufgedeckt."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Warum ist videlicet für die Erzählperspektive wichtig?",
+      "answer": "Es lässt eine deutende Stimme hinter der Beschreibung erkennen.",
+      "wrong": [
+        "Es beweist, dass der Erzähler die Vorrichtung selbst gebaut hat.",
+        "Es markiert einen Sprecherwechsel zu Trimalchio."
+      ],
+      "hint": "Prüfe den Text und die drei Befunde in der Entdeckerwerkstatt.",
+      "explanation": "Mit „offenbar“ oder „natürlich“ bewertet der Erzähler die Herkunft des Reifs."
+    },
+    "takeaway": "Mit „offenbar“ oder „natürlich“ bewertet der Erzähler die Herkunft des Reifs.",
+    "practice": [
+      {
+        "prompt": "Welches Adverb unterstreicht die Plötzlichkeit?",
+        "answers": [
+          "subito"
+        ],
+        "hint": "Es steht unmittelbar vor circulus.",
+        "feedback": "Richtig: subito."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze den zweiten Satz und erläutere die Wirkung von ecce.",
+        "model": "„Und siehe: Als die Deckenfelder auseinandergezogen waren, wird plötzlich ein riesiger Reif herabgelassen, offenbar aus einem großen Fass herausgenommen.“ Ecce macht aus dem Bericht eine Vorführung.",
+        "criteria": [
+          "Ablativus absolutus",
+          "historisches Präsens",
+          "Erzähleffekt"
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Erzähle das Herablassen des Reifs aus Sicht eines Bediensteten nach. Erläutere zwei Unterschiede zu Encolpius.",
+        "model": "„Auf das Zeichen öffnete ich die Decke. Der Fassreif stockte kurz am Seil, unten schauten alle hoch.“ Der Bedienstete kennt den Mechanismus und bemerkt andere Gefahren. Encolpius erlebt die Wirkung und kann über die Herkunft nur urteilen.",
+        "criteria": [
+          "neuer Wissensstand",
+          "zwei konkrete Änderungen",
+          "Bezug zum Original"
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Ordne den Befund zu. Blickrichtung",
+          "before": "erexere vultus",
+          "after": "",
+          "options": [
+            "begrenzte Figurenperspektive",
+            "Überblick eines allwissenden Autors"
+          ],
+          "answer": "begrenzte Figurenperspektive",
+          "explanation": "Die Gäste heben die Gesichter; das Geschehen wird als Reaktion beobachtet."
+        },
+        {
+          "label": "Ordne den Befund zu. Erwartung",
+          "before": "quid novi",
+          "after": "",
+          "options": [
+            "Wer hat gestern gefeiert?",
+            "Was Neues wird kommen?"
+          ],
+          "answer": "Was Neues wird kommen?",
+          "explanation": "Eine indirekte Frage macht die Ungewissheit hörbar."
+        },
+        {
+          "label": "Ordne den Befund zu. Überraschung",
+          "before": "ecce … subito",
+          "after": "",
+          "options": [
+            "plötzliche Enthüllung",
+            "neutraler Inventareintrag"
+          ],
+          "answer": "plötzliche Enthüllung",
+          "explanation": "Der verspätet sichtbare Gegenstand wird als Bühneneffekt aufgedeckt."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l12-petron-register",
+    "stage": "satire",
+    "title": "Wie Petron Figuren sprechen lässt",
+    "skill": "Literarische Figurenrede in angemessenes Deutsch übertragen",
+    "bindings": [
+      "ga-1.2-01",
+      "ga-1.2-03",
+      "ga-1.2-05",
+      "ga-1.2-06",
+      "ga-1.2-07",
+      "ga-1.2-10",
+      "ga-1.2-15",
+      "ga-2.1-04",
+      "ga-2.2-04",
+      "ga-3-02",
+      "ea-1.2-01",
+      "ea-1.2-03",
+      "ea-1.2-05",
+      "ea-1.2-06",
+      "ea-1.2-07",
+      "ea-1.2-10",
+      "ea-1.2-20",
+      "ea-2.1-04",
+      "ea-2.2-04",
+      "ea-3-02"
+    ],
+    "paragraphs": [
+      "Seleucus spricht in Kapitel 42 über einen Verstorbenen mit dem drastischen Bild animam ebullire, wörtlich „die Seele herausbrodeln“. In Kapitel 71 kündigt Trimalchio seine Freilassungen an, wobei unum lactem und malus fatus beim Genus von verbreiteten literarischen Normalformen abweichen.",
+      "Petron gestaltet verschiedene Stimmen. Die Figurenrede ist eine literarische Auswahl und keine unveränderte Aufnahme der römischen Alltagssprache."
+    ],
+    "material": "Homo bellus, tam bonus Chrysanthus animam ebulliit.\nEt servi homines sunt et aeque unum lactem biberunt, etiam si illos malus fatus oppresserit.",
+    "materialLabel": "Petron, Satyrica 42 und 71 · zwei Auszüge",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "petron1",
+      "ga",
+      "ea"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Wie Petron Figuren sprechen lässt",
+      "caption": "Wähle einen Textbefund und sieh dir seine Funktion an.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Wortbild",
+          "badge": "animam ebulliit",
+          "detail": "Eine drastische Wendung ruft Gesprächsnähe und Anschaulichkeit hervor."
+        },
+        {
+          "id": "part-2",
+          "label": "Genus",
+          "badge": "unum lactem",
+          "detail": "Das Attribut unum zeigt, dass die Figur lac hier maskulin verwendet."
+        },
+        {
+          "id": "part-3",
+          "label": "Deutung",
+          "badge": "Figurenrede",
+          "detail": "Sprachformen charakterisieren Figuren und können die erzählerische Distanz stärken."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Warum ist „ist verstorben“ für animam ebulliit nur bedingt geeignet?",
+      "answer": "Die Bedeutung stimmt, aber die auffällig saloppe Bildlichkeit verschwindet.",
+      "wrong": [
+        "Der lateinische Satz beschreibt eine Wasserleitung.",
+        "Die deutsche Form hat das falsche Tempus."
+      ],
+      "hint": "Prüfe den Text und die drei Befunde in der Entdeckerwerkstatt.",
+      "explanation": "Im Text sticht das Bild des Blubberns heraus; die neutrale Formulierung gibt diesen Ton nicht wieder."
+    },
+    "takeaway": "Im Text sticht das Bild des Blubberns heraus; die neutrale Formulierung gibt diesen Ton nicht wieder.",
+    "practice": [
+      {
+        "prompt": "Wie lautet das lateinische Verb der saloppen Todesumschreibung im Text?",
+        "answers": [
+          "ebulliit"
+        ],
+        "hint": "Es steht bei animam.",
+        "feedback": "Richtig: ebulliit."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze Trimalchios Satz bis einschließlich oppresserit und erkläre unum lactem.",
+        "model": "„Auch Sklaven sind Menschen und haben ebenso dieselbe Milch getrunken, selbst wenn ein böses Schicksal sie niederdrückte.“ Unum steht zum maskulin verwendeten lactem; klassisch ist lac gewöhnlich Neutrum.",
+        "criteria": [
+          "et … et",
+          "Konzession",
+          "Genus anhand des Attributs"
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Wähle für Seleucus eine neutrale und eine umgangssprachliche Übersetzung. Entscheide für einen modernen Roman und begründe, welche soziale Wirkung du erhalten willst.",
+        "model": "„Chrysanthus ist gestorben“ gibt den Sachverhalt wieder. „Chrysanthus hat den Geist aufgegeben“ klingt gesprochener und bildhafter. Ich wähle die zweite Fassung, ohne ihm mit modernem Dialekt eine fremde regionale Herkunft zuzuschreiben.",
+        "criteria": [
+          "zwei plausible Fassungen",
+          "Registerunterschied",
+          "begründete Entscheidung"
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Ordne den Befund zu. Wortbild",
+          "before": "animam ebulliit",
+          "after": "",
+          "options": [
+            "„ist rechtsgültig verstorben“",
+            "„hat den Geist ausgeblasen“"
+          ],
+          "answer": "„hat den Geist ausgeblasen“",
+          "explanation": "Eine drastische Wendung ruft Gesprächsnähe und Anschaulichkeit hervor."
+        },
+        {
+          "label": "Ordne den Befund zu. Genus",
+          "before": "unum lactem",
+          "after": "",
+          "options": [
+            "maskulin",
+            "feminin"
+          ],
+          "answer": "maskulin",
+          "explanation": "Das Attribut unum zeigt, dass die Figur lac hier maskulin verwendet."
+        },
+        {
+          "label": "Ordne den Befund zu. Deutung",
+          "before": "Figurenrede",
+          "after": "",
+          "options": [
+            "genaue Mitschrift",
+            "literarische Gestaltung"
+          ],
+          "answer": "literarische Gestaltung",
+          "explanation": "Sprachformen charakterisieren Figuren und können die erzählerische Distanz stärken."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l12-petron-parodie",
+    "stage": "satire",
+    "title": "Trimalchio schmückt sein eigenes Denkmal",
+    "skill": "Eine Parodie auf römische Selbstdarstellung deuten",
+    "bindings": [
+      "ga-1.2-01",
+      "ga-1.2-02",
+      "ga-1.2-06",
+      "ga-1.2-08",
+      "ga-1.2-09",
+      "ga-1.2-10",
+      "ga-1.2-11",
+      "ga-1.2-16",
+      "ga-1.2-18",
+      "ea-1.2-01",
+      "ea-1.2-02",
+      "ea-1.2-06",
+      "ea-1.2-08",
+      "ea-1.2-09",
+      "ea-1.2-10",
+      "ea-1.2-11",
+      "ea-1.2-21",
+      "ea-1.2-23"
+    ],
+    "paragraphs": [
+      "Trimalchio entwirft sein Grabmal im Voraus. Schiffe, Amtstracht und Ringe sollen Aufstieg, Handel und Ansehen sichern.",
+      "Der Entwurf überbietet die Selbstdarstellung einer römischen Grabinschrift: Sogar seine Geldverteilung soll in Stein sichtbar bleiben. Die Vorlage gehört zu einer Gesellschaft, in der Freigelassene Besitz und Status gewinnen konnten, aber weiterhin auf die Herkunft aus Abhängigkeit festgelegt wurden."
+    ],
+    "material": "Te rogo, ut naves etiam in fronte monumenti mei facias plenis velis euntes, et me in tribunali sedentem praetextatum cum anulis aureis quinque et nummos in publico de sacculo effundentem.",
+    "materialLabel": "Petron, Satyrica 71 · Auszug",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "petron1",
+      "ga",
+      "ea"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Trimalchio schmückt sein eigenes Denkmal",
+      "caption": "Wähle einen Textbefund und sieh dir seine Funktion an.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Wohlstand",
+          "badge": "naves … plenis velis",
+          "detail": "Die Schiffe können an Erfolg durch Handel und Transport erinnern."
+        },
+        {
+          "id": "part-2",
+          "label": "Rang",
+          "badge": "praetextatum",
+          "detail": "Die Amtstracht beansprucht öffentliches Ansehen."
+        },
+        {
+          "id": "part-3",
+          "label": "Überzeichnung",
+          "badge": "anulis aureis quinque",
+          "detail": "Die Zahl stellt den Schmuck demonstrativ aus."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Worin liegt der karikierende Effekt des Entwurfs?",
+      "answer": "Die Häufung von Rang- und Reichtumszeichen lässt das Denkmal wie eine Werbefläche wirken.",
+      "wrong": [
+        "Die Inschrift verschweigt Amt, Geld und Handel konsequent.",
+        "Die Gastmahlgäste errichten ein Denkmal gegen den Willen des Verstorbenen."
+      ],
+      "hint": "Prüfe den Text und die drei Befunde in der Entdeckerwerkstatt.",
+      "explanation": "Die Darstellung lässt Trimalchio sämtliche Zeichen der Anerkennung selbst bestellen."
+    },
+    "takeaway": "Die Darstellung lässt Trimalchio sämtliche Zeichen der Anerkennung selbst bestellen.",
+    "practice": [
+      {
+        "prompt": "Welches Verb bezeichnet das Ausschütten der Münzen?",
+        "answers": [
+          "effundentem"
+        ],
+        "hint": "Das Partizip steht am Ende und bezieht sich auf me.",
+        "feedback": "Richtig: effundentem."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze te rogo … facias bis euntes und erkläre das Bild der Schiffe.",
+        "model": "„Ich bitte dich, vorn an meinem Grabmal auch Schiffe anzubringen, die mit vollen Segeln fahren.“ Das Bild führt wirtschaftlichen Erfolg und Bewegung vor.",
+        "criteria": [
+          "ut als Objektsatz",
+          "euntes auf naves",
+          "Funktion des Bildes"
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Entwirf eine moderne Bildunterschrift für ein fiktives Statusfoto nach Trimalchios Muster. Erkläre, was sein Denkmal über Herkunft sichtbar machen und was es überdecken soll.",
+        "model": "„Fünf Siegelringe, stets auf voller Fahrt, jede Spende protokolliert.“ Die Häufung macht Reichtum und Wohltätigkeit sichtbar. Die Vergangenheit als Versklavter rückt zugunsten öffentlicher Anerkennung in den Hintergrund.",
+        "criteria": [
+          "erkennbares Vorbild",
+          "gesellschaftlicher Zusammenhang",
+          "kritische Distanz"
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Ordne den Befund zu. Wohlstand",
+          "before": "naves … plenis velis",
+          "after": "",
+          "options": [
+            "sichtbar gemachter Erwerb",
+            "Begräbnis auf dem Meer"
+          ],
+          "answer": "sichtbar gemachter Erwerb",
+          "explanation": "Die Schiffe können an Erfolg durch Handel und Transport erinnern."
+        },
+        {
+          "label": "Ordne den Befund zu. Rang",
+          "before": "praetextatum",
+          "after": "",
+          "options": [
+            "Kleidung der Trauernden",
+            "Statussignal"
+          ],
+          "answer": "Statussignal",
+          "explanation": "Die Amtstracht beansprucht öffentliches Ansehen."
+        },
+        {
+          "label": "Ordne den Befund zu. Überzeichnung",
+          "before": "anulis aureis quinque",
+          "after": "",
+          "options": [
+            "aufgezählter Luxus",
+            "bescheidener Verzicht"
+          ],
+          "answer": "aufgezählter Luxus",
+          "explanation": "Die Zahl stellt den Schmuck demonstrativ aus."
+        }
+      ]
+    },
+    "relatedText": {
+      "label": "Petron, Satyrica 59 · Trimalchios Troja-Erzählung in eigener deutscher Kurzfassung",
+      "language": "de",
+      "text": "Trimalchio erklärt, Diomedes und Ganymed seien Brüder gewesen und Helena ihre Schwester. In seiner Fassung kämpfen die Trojaner gegen die Parentiner. Er beansprucht dafür Homer als Gewährsmann."
+    }
+  },
+  {
+    "id": "l12-horaz-lachend",
+    "stage": "satire",
+    "title": "Horaz sagt lachend die Wahrheit",
+    "skill": "Die Funktion des Humors in Horaz’ Verssatire untersuchen",
+    "bindings": [
+      "ea-1.2-01",
+      "ea-1.2-02",
+      "ea-1.2-03",
+      "ea-1.2-04",
+      "ea-1.2-05",
+      "ea-1.2-07",
+      "ea-1.2-08",
+      "ea-1.2-12",
+      "ea-1.2-13",
+      "ea-1.2-16",
+      "ea-1.2-17",
+      "ea-1.2-18",
+      "ea-1.2-19"
+    ],
+    "paragraphs": [
+      "Horaz richtet seine erste Satire an Maecenas. Figuren wie Soldat und Händler beneiden sich gegenseitig. Der Sprecher benutzt die lockere, dialogische Form des sermo und bindet sie an den Hexameter.",
+      "Der Vergleich mit Lehrern, die Süßes anbieten, erklärt das Lachen als Zugang zum ernsten Thema. In est modus wird aus den Beispielen eine Regel für das eigene Leben."
+    ],
+    "material": "quamquam ridentem dicere verum\nquid vetat? ut pueris olim dant crustula blandi\ndoctores, elementa velint ut discere prima […] est modus in rebus, sunt certi denique fines,\nquos ultra citraque nequit consistere rectum.",
+    "materialLabel": "Horaz, Sermones 1,1,24–26 und 106–107 · Auszüge",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "hors1",
+      "ea"
+    ],
+    "diagram": {
+      "kind": "flow",
+      "title": "Horaz sagt lachend die Wahrheit",
+      "caption": "Wähle einen Textbefund und sieh dir seine Funktion an.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Frage",
+          "badge": "quid vetat?",
+          "detail": "Die rhetorische Frage verteidigt eine lockere Belehrung."
+        },
+        {
+          "id": "part-2",
+          "label": "Vergleich",
+          "badge": "crustula",
+          "detail": "Süßigkeiten sollen Kindern den Zugang zum Lernen erleichtern."
+        },
+        {
+          "id": "part-3",
+          "label": "Maß",
+          "badge": "certi fines",
+          "detail": "Die Satire lässt eine ethische Regel aus Alltagsbeispielen hervorgehen."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Warum verbindet Horaz Humor und Wahrheit?",
+      "answer": "Das Komische kann die Bereitschaft stärken, die Kritik überhaupt anzuhören.",
+      "wrong": [
+        "Satire soll die ernste Aussage möglichst verhindern.",
+        "Der Versbau verlangt bloßen Spaß ohne Behauptung."
+      ],
+      "hint": "Prüfe den Text und die drei Befunde in der Entdeckerwerkstatt.",
+      "explanation": "Der Vergleich mit Lehrern und Süßem erläutert, wie das Angenehme zum Lernen hinführt."
+    },
+    "takeaway": "Der Vergleich mit Lehrern und Süßem erläutert, wie das Angenehme zum Lernen hinführt.",
+    "practice": [
+      {
+        "prompt": "Welches Wort bezeichnet in est … in rebus das Maß?",
+        "answers": [
+          "modus"
+        ],
+        "hint": "Es ist Subjekt des kurzen Satzes.",
+        "feedback": "Richtig: modus."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze die rhetorische Frage und ordne im Lehrervergleich Lachen und Lernen ein.",
+        "model": "„Was hindert denn einen Lachenden daran, die Wahrheit zu sagen?“ Dem angenehmen Gebäck entspricht der Humor. Dem Lernen entspricht das Nachdenken über Verhalten.",
+        "criteria": [
+          "ridentem als Subjekt des Infinitivs",
+          "Funktion des Gebäcks",
+          "ethisches Ziel"
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Vergleiche Catulls Caesar-Anrede mit Horaz’ Zugang zur Kritik. Beziehe zusätzlich die Funktion des lockeren Gesprächsstils im Umfeld des Maecenas ein.",
+        "model": "Catull bringt einen einzelnen Mächtigen in zwei Versen um erwartete Bewunderung. Horaz spricht einen einflussreichen Förderer an und macht aus verschiedenen Alltagsfiguren ein allgemeines Problem. Sein Gesprächston erlaubt gemeinsames Prüfen und schließt Selbstkritik ein.",
+        "criteria": [
+          "Adressaten beider Texte",
+          "unterschiedliches Ziel",
+          "Gattung und sozialer Kontext"
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Ordne den Befund zu. Frage",
+          "before": "quid vetat?",
+          "after": "",
+          "options": [
+            "Wer verbietet Satire per Gesetz?",
+            "Was hindert daran?"
+          ],
+          "answer": "Was hindert daran?",
+          "explanation": "Die rhetorische Frage verteidigt eine lockere Belehrung."
+        },
+        {
+          "label": "Ordne den Befund zu. Vergleich",
+          "before": "crustula",
+          "after": "",
+          "options": [
+            "Lachen erleichtert Zuhören",
+            "ausschließlich Kinder sollen lachen"
+          ],
+          "answer": "Lachen erleichtert Zuhören",
+          "explanation": "Süßigkeiten sollen Kindern den Zugang zum Lernen erleichtern."
+        },
+        {
+          "label": "Ordne den Befund zu. Maß",
+          "before": "certi fines",
+          "after": "",
+          "options": [
+            "Wettlauf um Reichtum",
+            "angemessene Grenzen"
+          ],
+          "answer": "angemessene Grenzen",
+          "explanation": "Die Satire lässt eine ethische Regel aus Alltagsbeispielen hervorgehen."
+        }
+      ]
+    },
+    "elevated": true
+  },
+  {
+    "id": "l12-horaz-herkunft",
+    "stage": "satire",
+    "title": "Horaz prüft Vorurteile über Herkunft",
+    "skill": "Herkunft und Anerkennung aus der Perspektive des Sprechers lesen",
+    "bindings": [
+      "ea-1.2-01",
+      "ea-1.2-03",
+      "ea-1.2-06",
+      "ea-1.2-09",
+      "ea-1.2-10",
+      "ea-1.2-11",
+      "ea-1.2-13",
+      "ea-1.2-16",
+      "ea-1.2-19"
+    ],
+    "paragraphs": [
+      "Maecenas stammte aus angesehenem Geschlecht; Horaz nennt seinen eigenen Vater einen Freigelassenen. In Satire 1,6 schreibt Horaz dem Förderer eine Haltung gegen Standesdünkel zu.",
+      "Die gekrümmte Nase macht Hochmut körperlich sichtbar. Der autobiographische Bezug dient dazu, Erwartungen an Herkunft und Zutritt zum literarischen Kreis zu prüfen."
+    ],
+    "material": "nec quod avus tibi maternus fuit atque paternus\nolim qui magnis legionibus imperitarent,\nut plerique solent, naso suspendis adunco\nignotos, ut me libertino patre natum.\ncum referre negas, quali sit quisque parente natus",
+    "materialLabel": "Horaz, Sermones 1,6,3–7 · Auszug",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "hors1",
+      "ea"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Horaz prüft Vorurteile über Herkunft",
+      "caption": "Wähle einen Textbefund und sieh dir seine Funktion an.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Vorurteil",
+          "badge": "naso adunco",
+          "detail": "Die hochgezogene Nase macht das Verächtlichmachen als körperliches Bild greifbar."
+        },
+        {
+          "id": "part-2",
+          "label": "Beispiel",
+          "badge": "libertino patre",
+          "detail": "Horaz bringt seine Familiengeschichte als konkreten Fall ein."
+        },
+        {
+          "id": "part-3",
+          "label": "Kriterium",
+          "badge": "quali … parente",
+          "detail": "Das Ansehen der Eltern soll laut der Maecenas zugeschriebenen Position nicht den Wert der Person bestimmen."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Warum nennt der Sprecher libertino patre?",
+      "answer": "Er macht Standesdünkel am eigenen Beispiel überprüfbar.",
+      "wrong": [
+        "Er beantragt im Gedicht die Freilassung seines Vaters.",
+        "Er führt sämtliche Nachkommen des Maecenas auf."
+      ],
+      "hint": "Prüfe den Text und die drei Befunde in der Entdeckerwerkstatt.",
+      "explanation": "Der Sprecher setzt seinen Hintergrund in Beziehung zu Maecenas’ Umgang mit Menschen ohne hohe Abstammung."
+    },
+    "takeaway": "Der Sprecher setzt seinen Hintergrund in Beziehung zu Maecenas’ Umgang mit Menschen ohne hohe Abstammung.",
+    "practice": [
+      {
+        "prompt": "Welches Partizip bedeutet „geboren“ in der Wendung über den Vater?",
+        "answers": [
+          "natum"
+        ],
+        "hint": "Es bezieht sich auf me.",
+        "feedback": "Richtig: natum."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Erläutere libertino patre natum in Syntax und Bedeutung.",
+        "model": "Natum ist Partizip des Deponens nasci und bezieht sich auf me. Libertino patre ist Ablativ der Herkunft: „mich, der ich als Sohn eines Freigelassenen geboren wurde“.",
+        "criteria": [
+          "Deponens",
+          "Bezug auf me",
+          "Ablativ der Herkunft"
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Vergleiche, wie die Herkunft aus einem Freigelassenenhaushalt bei Horaz und bei Petron den Blick auf Status lenkt.",
+        "model": "Horaz reflektiert an seiner eigenen Herkunft die Grenzen gesellschaftlicher Anerkennung und lobt Maecenas’ Auswahl. Bei Petron versucht Trimalchio, seine öffentliche Position mit Statuszeichen zu festigen. Die Gattungen formen verschiedene Perspektiven auf soziale Mobilität.",
+        "criteria": [
+          "Textbezug auf beide",
+          "gesellschaftlicher Vergleich",
+          "Ich-Sprecher und Romanfigur trennen"
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Ordne den Befund zu. Vorurteil",
+          "before": "naso adunco",
+          "after": "",
+          "options": [
+            "Hochmut",
+            "medizinische Beschreibung"
+          ],
+          "answer": "Hochmut",
+          "explanation": "Die hochgezogene Nase macht das Verächtlichmachen als körperliches Bild greifbar."
+        },
+        {
+          "label": "Ordne den Befund zu. Beispiel",
+          "before": "libertino patre",
+          "after": "",
+          "options": [
+            "Nachkomme des Maecenas",
+            "Sohn eines Freigelassenen"
+          ],
+          "answer": "Sohn eines Freigelassenen",
+          "explanation": "Horaz bringt seine Familiengeschichte als konkreten Fall ein."
+        },
+        {
+          "label": "Ordne den Befund zu. Kriterium",
+          "before": "quali … parente",
+          "after": "",
+          "options": [
+            "Person und Herkunft trennen",
+            "Rang vererbt moralischen Wert"
+          ],
+          "answer": "Person und Herkunft trennen",
+          "explanation": "Das Ansehen der Eltern soll laut der Maecenas zugeschriebenen Position nicht den Wert der Person bestimmen."
+        }
+      ]
+    },
+    "elevated": true
+  }
+]

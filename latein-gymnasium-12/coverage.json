@@ -1,0 +1,1400 @@
+{
+  "curriculum": {
+    "ga": {
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/latein/grundlegend",
+      "fixture": "tests/fixtures/lehrplanplus-l12-ga.html",
+      "sha256": "8171cffafc5e95dd8bafcf75db1631ad1c2bdfe7037d4fa27069e310c0506083"
+    },
+    "ea": {
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/latein/erhoeht",
+      "fixture": "tests/fixtures/lehrplanplus-l12-ea.html",
+      "sha256": "2225b76369632901bd6f35b82f1226fd5c7ddbf0c56b6ac8560f0f79b0a4c682"
+    }
+  },
+  "checked": "2026-12-10",
+  "rows": [
+    {
+      "id": "ga-1.1-01",
+      "track": "gA",
+      "lb": "1.1",
+      "competence": "übersetzen Originaltexte über grundlegende philosophische Konzepte und deren Bedeutung für ein gelingendes Leben aus philosophischen Werken von Cicero (u. a. aus: De finibus, De natura deorum, Tusculanae disputationes) und Seneca (aus den Epistulae morales ad Lucilium) in angemessenes Deutsch.",
+      "lessons": [
+        "l12-cicero-epikur",
+        "l12-cicero-stoa",
+        "l12-cicero-skepsis",
+        "l12-sokratische-wende",
+        "l12-seneca-zeit",
+        "l12-seneca-menschenbild"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Was meint Epikur mit Lust?; Cato und das Leben nach der Natur; Cicero prüft konkurrierende Stimmen; Von der Naturfrage zur Lebensführung; Seneca fordert seine Zeit zurück; Menschenwürde und Unfreiheit bei Seneca."
+    },
+    {
+      "id": "ga-1.1-02",
+      "track": "gA",
+      "lb": "1.1",
+      "competence": "arbeiten Gliederung, Gedankenführung und zentrale Aussagen von Originaltexten aus philosophischen Werken von Cicero und Seneca unter Berücksichtigung von Gattung und historischem Kontext heraus und entwickeln ihre Ergebnisse auf der Grundlage der Originaltexte.",
+      "lessons": [
+        "l12-cicero-skepsis",
+        "l12-cicero-epikur",
+        "l12-seneca-zeit"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Cicero prüft konkurrierende Stimmen; Was meint Epikur mit Lust?; Seneca fordert seine Zeit zurück."
+    },
+    {
+      "id": "ga-1.1-03",
+      "track": "gA",
+      "lb": "1.1",
+      "competence": "analysieren sprachliche und stilistische Gestaltungsmerkmale von Originaltexten aus philosophischen Werken von Cicero und Seneca, weisen die Verwendung rhetorischer Stilmittel nach und erklären die Funktion der Stilisierungen für die Aussage des jeweiligen Textes.",
+      "lessons": [
+        "l12-seneca-zeit",
+        "l12-seneca-menschenbild",
+        "l12-sokratische-wende"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Seneca fordert seine Zeit zurück; Menschenwürde und Unfreiheit bei Seneca; Von der Naturfrage zur Lebensführung."
+    },
+    {
+      "id": "ga-1.1-04",
+      "track": "gA",
+      "lb": "1.1",
+      "competence": "interpretieren Originaltexte aus dem Bereich der Philosophie nach vorgegebenen Kriterien.",
+      "lessons": [
+        "l12-seneca-menschenbild",
+        "l12-cicero-skepsis"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Menschenwürde und Unfreiheit bei Seneca; Cicero prüft konkurrierende Stimmen."
+    },
+    {
+      "id": "ga-1.1-05",
+      "track": "gA",
+      "lb": "1.1",
+      "competence": "ordnen aufbauend auf ihren Kenntnissen zu zentralen Persönlichkeiten und Schulen der griechisch-römischen Philosophiegeschichte bedeutende Verfasser lateinischer philosophischer Werke und die jeweiligen Werkgattungen in einen historischen, sozial- und literaturgeschichtlichen Überblick ein.",
+      "lessons": [
+        "l12-sokratische-wende",
+        "l12-cicero-skepsis",
+        "l12-seneca-zeit"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Von der Naturfrage zur Lebensführung; Cicero prüft konkurrierende Stimmen; Seneca fordert seine Zeit zurück."
+    },
+    {
+      "id": "ga-1.1-06",
+      "track": "gA",
+      "lb": "1.1",
+      "competence": "ordnen geeignete Einzeltexte in philosophische Richtungen der griechisch-römischen Antike ein.",
+      "lessons": [
+        "l12-cicero-stoa",
+        "l12-cicero-epikur"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Cato und das Leben nach der Natur; Was meint Epikur mit Lust?."
+    },
+    {
+      "id": "ga-1.1-07",
+      "track": "gA",
+      "lb": "1.1",
+      "competence": "arbeiten aus Originaltexten philosophischer Werke von Cicero und Seneca Grundgedanken der Stoa und des Epikureismus heraus, untersuchen deren Gemeinsamkeiten und Unterschiede v. a. im Bereich der Ethik und definieren zentrale Begriffe dieser beiden Schulen.",
+      "lessons": [
+        "l12-cicero-stoa",
+        "l12-cicero-epikur",
+        "l12-seneca-menschenbild"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Cato und das Leben nach der Natur; Was meint Epikur mit Lust?; Menschenwürde und Unfreiheit bei Seneca."
+    },
+    {
+      "id": "ga-1.1-08",
+      "track": "gA",
+      "lb": "1.1",
+      "competence": "beschreiben die Entwicklung des antiken Denkens von der Frage nach dem Ursprung des Seins über die Fokussierung auf den Menschen seit der sokratischen Wende hin zur Orientierung auf ein glückliches Leben des Individuums seit dem Hellenismus.",
+      "lessons": [
+        "l12-sokratische-wende"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Von der Naturfrage zur Lebensführung."
+    },
+    {
+      "id": "ga-1.1-09",
+      "track": "gA",
+      "lb": "1.1",
+      "competence": "erläutern römische Wertbegriffe, insbesondere im Zusammenhang mit den Lehren der Stoa und des Epikureismus und deren Stellenwert in der römischen Gesellschaft.",
+      "lessons": [
+        "l12-cicero-pflichten",
+        "l12-cicero-stoa",
+        "l12-wortfelder"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Kann Unrecht wirklich nützen?; Cato und das Leben nach der Natur; Wortfelder für Philosophie und Satire."
+    },
+    {
+      "id": "ga-1.1-10",
+      "track": "gA",
+      "lb": "1.1",
+      "competence": "arbeiten bei der Lektüre von Texten aus philosophischen Werken von Cicero und Seneca Denkansätze und Haltungen zu Grundthemen menschlicher Existenz (z. B. Freiheit, Glück, Tod) heraus, vergleichen sie mit denjenigen ihres Erfahrungsbereichs und nehmen kritisch dazu Stellung.",
+      "lessons": [
+        "l12-seneca-menschenbild",
+        "l12-seneca-zeit",
+        "l12-cicero-epikur"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Menschenwürde und Unfreiheit bei Seneca; Seneca fordert seine Zeit zurück; Was meint Epikur mit Lust?."
+    },
+    {
+      "id": "ga-1.1-11",
+      "track": "gA",
+      "lb": "1.1",
+      "competence": "stellen bei der Lektüre von Texten aus philosophischen Werken von Cicero und Seneca Bezüge her zwischen biografisch-historischem Hintergrund der Autoren und deren Beschäftigung mit Philosophie, erfassen philosophische Reflexion als ein Mittel zur Bewältigung schwieriger Lebenssituationen und erörtern relevante Lösungsansätze der Philosophie als Orientierungshilfen bei der eigenen Lebensgestaltung.",
+      "lessons": [
+        "l12-seneca-zeit",
+        "l12-cicero-skepsis"
+      ],
+      "status": "supported",
+      "evidence": "Connects Cicero’s Republican setting and Seneca’s imperial setting to their texts. Fuller biographical reading is left to class."
+    },
+    {
+      "id": "ga-1.1-12",
+      "track": "gA",
+      "lb": "1.1",
+      "competence": "erklären aufgrund ihrer Kenntnis der griechisch-römischen Philosophie bis heute fortwirkende Konzepte und Begriffe (z. B. Hedonismus).",
+      "lessons": [
+        "l12-cicero-epikur",
+        "l12-cicero-stoa"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Was meint Epikur mit Lust?; Cato und das Leben nach der Natur."
+    },
+    {
+      "id": "ga-1.1-13",
+      "track": "gA",
+      "lb": "1.1",
+      "competence": "weisen in Ciceros Umgang mit philosophischen Konzepten seine akademisch-skeptische Grundhaltung und den daraus resultierenden Eklektizismus nach.",
+      "lessons": [
+        "l12-cicero-skepsis"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Cicero prüft konkurrierende Stimmen."
+    },
+    {
+      "id": "ga-1.1-14",
+      "track": "gA",
+      "lb": "1.1",
+      "competence": "weisen an typischen Elementen der Epistulae morales ad Lucilium Senecas erzieherisch-didaktische Grundhaltung nach.",
+      "lessons": [
+        "l12-seneca-zeit",
+        "l12-seneca-menschenbild"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Seneca fordert seine Zeit zurück; Menschenwürde und Unfreiheit bei Seneca."
+    },
+    {
+      "id": "ga-1.2-01",
+      "track": "gA",
+      "lb": "1.2",
+      "competence": "übersetzen Originaltexte zum Thema des Lernbereichs aus Catull, Carmina (satirische Gedichte) und Petron, Satyrica (v. a. aus der Cena Trimalchionis) in angemessenes Deutsch.",
+      "lessons": [
+        "l12-catull-caesar",
+        "l12-catull-cicero",
+        "l12-petron-erzaehler",
+        "l12-petron-register",
+        "l12-petron-parodie"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Catull verweigert Caesar die Bewunderung; Lob, Pathos und Spott bei Catull; Wer erzählt von Trimalchios Gastmahl?; Wie Petron Figuren sprechen lässt; Trimalchio schmückt sein eigenes Denkmal."
+    },
+    {
+      "id": "ga-1.2-02",
+      "track": "gA",
+      "lb": "1.2",
+      "competence": "arbeiten Gliederung, Gedankenführung und zentrale Aussagen von Originaltexten aus Catulls satirischen Gedichten und Petrons Satyrica unter Berücksichtigung von Gattung und historischem Kontext heraus und entwickeln ihre Ergebnisse auf der Grundlage der Originaltexte.",
+      "lessons": [
+        "l12-catull-caesar",
+        "l12-catull-cicero",
+        "l12-petron-erzaehler",
+        "l12-petron-parodie"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Catull verweigert Caesar die Bewunderung; Lob, Pathos und Spott bei Catull; Wer erzählt von Trimalchios Gastmahl?; Trimalchio schmückt sein eigenes Denkmal."
+    },
+    {
+      "id": "ga-1.2-03",
+      "track": "gA",
+      "lb": "1.2",
+      "competence": "analysieren sprachliche, stilistische und ggf. dichterische Gestaltungsmerkmale in Originaltexten aus Catulls satirischen Gedichten und Petrons Satyrica, weisen die Verwendung rhetorischer Stilmittel nach und erklären die Funktion der Stilisierungen für die Aussage des jeweiligen Textes.",
+      "lessons": [
+        "l12-catull-cicero",
+        "l12-petron-erzaehler",
+        "l12-petron-register"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Lob, Pathos und Spott bei Catull; Wer erzählt von Trimalchios Gastmahl?; Wie Petron Figuren sprechen lässt."
+    },
+    {
+      "id": "ga-1.2-04",
+      "track": "gA",
+      "lb": "1.2",
+      "competence": "analysieren auf der Grundlage gesicherter Kenntnisse in Metrik und Prosodie selbständig elegische Distichen und beschreiben die Bedeutung des Versbaus und ggf. besonderer metrischer Erscheinungen für die Textaussage.",
+      "lessons": [
+        "l12-catull-distichon"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Das elegische Distichon hören und gliedern."
+    },
+    {
+      "id": "ga-1.2-05",
+      "track": "gA",
+      "lb": "1.2",
+      "competence": "tragen Originaltexte aus Catulls satirischen Gedichten und Petrons Satyrica in korrekter Prosodie und ggf. unter Berücksichtigung der Metrik (elegisches Distichon) verständnisgeleitet vor.",
+      "lessons": [
+        "l12-catull-distichon",
+        "l12-petron-register"
+      ],
+      "status": "supported",
+      "evidence": "Prompts oral reading of the elegiac couplet and explains how to preserve quantities. Listening and feedback take place in class."
+    },
+    {
+      "id": "ga-1.2-06",
+      "track": "gA",
+      "lb": "1.2",
+      "competence": "interpretieren Originaltexte aus Catulls satirischen Gedichten und Petrons Satyrica nach vorgegebenen Kriterien.",
+      "lessons": [
+        "l12-catull-cicero",
+        "l12-petron-register",
+        "l12-petron-parodie"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Lob, Pathos und Spott bei Catull; Wie Petron Figuren sprechen lässt; Trimalchio schmückt sein eigenes Denkmal."
+    },
+    {
+      "id": "ga-1.2-07",
+      "track": "gA",
+      "lb": "1.2",
+      "competence": "vergleichen verschiedene Übersetzungen von Originaltexten aus Catulls satirischen Gedichten und Petrons Satyrica nach vorgegebenen Kriterien untereinander und mit dem Original und erörtern Möglichkeiten und Grenzen der Übersetzung literarischer Texte.",
+      "lessons": [
+        "l12-uebersetzungen",
+        "l12-petron-register"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Zwei Übersetzungen an einem Original prüfen; Wie Petron Figuren sprechen lässt."
+    },
+    {
+      "id": "ga-1.2-08",
+      "track": "gA",
+      "lb": "1.2",
+      "competence": "arbeiten aus Catulls satirischen Gedichten und Petrons Satyrica Gemeinsamkeiten und Unterschiede in den Gegenständen der satirischen Darstellung heraus und beschreiben typische Merkmale der jeweiligen Darstellungsart.",
+      "lessons": [
+        "l12-catull-caesar",
+        "l12-petron-parodie",
+        "l12-rezeption"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Catull verweigert Caesar die Bewunderung; Trimalchio schmückt sein eigenes Denkmal; Vom Gastmahl zur Bühne: Satire vergleichen."
+    },
+    {
+      "id": "ga-1.2-09",
+      "track": "gA",
+      "lb": "1.2",
+      "competence": "ordnen satirische Texte und ihre Autoren in einen historischen, sozial- und literaturgeschichtlichen Überblick ein.",
+      "lessons": [
+        "l12-catull-caesar",
+        "l12-petron-erzaehler",
+        "l12-petron-parodie"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Catull verweigert Caesar die Bewunderung; Wer erzählt von Trimalchios Gastmahl?; Trimalchio schmückt sein eigenes Denkmal."
+    },
+    {
+      "id": "ga-1.2-10",
+      "track": "gA",
+      "lb": "1.2",
+      "competence": "erkennen durch die Lektüre von Originaltexten aus Catulls satirischen Gedichten und Petrons Satyrica die römische Gesellschaft der Republik und Kaiserzeit als Publikum für satirische Darstellungen und zugleich als deren Quelle für gattungstypisch überzeichnete Figuren und Lebensweisen.",
+      "lessons": [
+        "l12-catull-caesar",
+        "l12-petron-register",
+        "l12-petron-parodie"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Catull verweigert Caesar die Bewunderung; Wie Petron Figuren sprechen lässt; Trimalchio schmückt sein eigenes Denkmal."
+    },
+    {
+      "id": "ga-1.2-11",
+      "track": "gA",
+      "lb": "1.2",
+      "competence": "erörtern in kritischer Auseinandersetzung mit den in satirischen Darstellungen vorgeführten menschlichen Verhaltensmustern soziale, ethische und ästhetische Problemstellungen vor dem Hintergrund ihrer eigenen Überzeugungen.",
+      "lessons": [
+        "l12-catull-caesar",
+        "l12-petron-parodie",
+        "l12-rezeption"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Catull verweigert Caesar die Bewunderung; Trimalchio schmückt sein eigenes Denkmal; Vom Gastmahl zur Bühne: Satire vergleichen."
+    },
+    {
+      "id": "ga-1.2-12",
+      "track": "gA",
+      "lb": "1.2",
+      "competence": "untersuchen die satirisch-kritische Darstellung menschlicher Verhaltensweisen und gesellschaftlicher Zustände und diskutieren Möglichkeiten und Grenzen von Satire.",
+      "lessons": [
+        "l12-catull-caesar",
+        "l12-catull-cicero",
+        "l12-rezeption"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Catull verweigert Caesar die Bewunderung; Lob, Pathos und Spott bei Catull; Vom Gastmahl zur Bühne: Satire vergleichen."
+    },
+    {
+      "id": "ga-1.2-13",
+      "track": "gA",
+      "lb": "1.2",
+      "competence": "belegen an ausgewählten nachantiken Zeugnissen, u. a. aus der Literatur und der Kunst, das Fortleben von Stoffen und Motiven satirischer Darstellungen von Catull und Petron, vergleichen Rezeptionsdokumente mit den antiken Vorlagen nach vorgegebenen Kriterien und nehmen zu den Ergebnissen aufgrund ihres ästhetischen Empfindens Stellung.",
+      "lessons": [
+        "l12-rezeption"
+      ],
+      "status": "supported",
+      "evidence": "Compares a parallel social motif in Molière and Petron. Tracing additional documented receptions and the place of Roman literary circles needs further reading."
+    },
+    {
+      "id": "ga-1.2-14",
+      "track": "gA",
+      "lb": "1.2",
+      "competence": "erkennen an Originaltexten aus den satirischen Gedichten Catulls Möglichkeiten des Ausdrucks von Kritik an einflussreichen Persönlichkeiten oder gesellschaftlichen Missständen und vergleichen diese Form der Kritik mit aktuellen Formen politischer Satire.",
+      "lessons": [
+        "l12-catull-caesar"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Catull verweigert Caesar die Bewunderung."
+    },
+    {
+      "id": "ga-1.2-15",
+      "track": "gA",
+      "lb": "1.2",
+      "competence": "erkennen in Originaltexten aus Petrons Satyrica zunächst unter Anleitung, dann selbständig unterschiedliche Sprechweisen der Romanfiguren, erfassen die Bandbreite von Ausdrucksmöglichkeiten im Lateinischen, arbeiten Unterschiede zwischen Milieu- und Hochsprache heraus und interpretieren den Befund.",
+      "lessons": [
+        "l12-petron-register",
+        "l12-petron-sprachwandel"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Wie Petron Figuren sprechen lässt; Von Petrons Figurenrede zum Sprachwandel."
+    },
+    {
+      "id": "ga-1.2-16",
+      "track": "gA",
+      "lb": "1.2",
+      "competence": "erkennen in Petrons Satyrica einen Roman, der zahlreiche literarische Vorlagen parodiert und aus der Perspektive eines Gebildeten Lebens- und Denkweisen in der kaiserzeitlichen Gesellschaft karikierend bloßstellt.",
+      "lessons": [
+        "l12-petron-parodie",
+        "l12-petron-erzaehler"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Trimalchio schmückt sein eigenes Denkmal; Wer erzählt von Trimalchios Gastmahl?."
+    },
+    {
+      "id": "ga-1.2-17",
+      "track": "gA",
+      "lb": "1.2",
+      "competence": "beschreiben auf der Grundlage eines Überblicks über die erhaltenen Teile von Petrons Satyrica Handlung, Personen, Themen und Erzählperspektiven des Romans.",
+      "lessons": [
+        "l12-petron-erzaehler"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Wer erzählt von Trimalchios Gastmahl?."
+    },
+    {
+      "id": "ga-1.2-18",
+      "track": "gA",
+      "lb": "1.2",
+      "competence": "vergleichen die in Petrons Satyrica dargestellten Lebensformen und Verhaltensweisen mit denjenigen ihres eigenen Erfahrungsbereichs.",
+      "lessons": [
+        "l12-petron-parodie",
+        "l12-rezeption"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Trimalchio schmückt sein eigenes Denkmal; Vom Gastmahl zur Bühne: Satire vergleichen."
+    },
+    {
+      "id": "ga-1.2-19",
+      "track": "gA",
+      "lb": "1.2",
+      "competence": "erkennen an der reichhaltigen Rezeption des antiken Romans die Wirkung grundlegender Elemente dieser Gattung über Jahrhunderte hinweg bis in die Moderne.",
+      "lessons": [
+        "l12-rezeption",
+        "l12-petron-erzaehler"
+      ],
+      "status": "supported",
+      "evidence": "Provides a modern comparison and a Roman narrator exercise. A reception history of the novel remains for class."
+    },
+    {
+      "id": "ga-2.1-01",
+      "track": "gA",
+      "lb": "2.1",
+      "competence": "geben in systematischer Ergänzung ihres mithilfe der Techniken der Wortschatzarbeit gesicherten und nach wortkundlichen Prinzipien strukturierten Grund- und Aufbauwortschatzes zu neu erworbenen Wörtern und Wendungen eines themenspezifischen Lektürevokabulars sowie zu weiteren Wörtern des Kulturwortschatzes die deutschen Bedeutungen an.",
+      "lessons": [
+        "l12-wortfelder",
+        "l12-wortbildung"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Wortfelder für Philosophie und Satire; Neue Bedeutungen aus Wortbausteinen erschließen."
+    },
+    {
+      "id": "ga-2.1-02",
+      "track": "gA",
+      "lb": "2.1",
+      "competence": "analysieren Wörter nach ihren Bildungselementen, erläutern semantische Unterschiede bedeutungsähnlicher Wörter und übersetzen sie in angemessenes Deutsch.",
+      "lessons": [
+        "l12-wortfelder",
+        "l12-wortbildung"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Wortfelder für Philosophie und Satire; Neue Bedeutungen aus Wortbausteinen erschließen."
+    },
+    {
+      "id": "ga-2.1-03",
+      "track": "gA",
+      "lb": "2.1",
+      "competence": "erschließen aufbauend auf ihren Kenntnissen im lateinischen Wortschatz und im lektüretypischen Wortgebrauch selbständig die Bedeutung von Fachbegriffen aus der philosophischen Terminologie und erklären etymologische Zusammenhänge.",
+      "lessons": [
+        "l12-wortbildung",
+        "l12-cicero-skepsis"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Neue Bedeutungen aus Wortbausteinen erschließen; Cicero prüft konkurrierende Stimmen."
+    },
+    {
+      "id": "ga-2.1-04",
+      "track": "gA",
+      "lb": "2.1",
+      "competence": "stellen aus Petrons Satyrica in Ergänzung ihrer Wortschatzkenntnisse charakteristische Wörter und Wendungen der lateinischen Milieusprache zusammen.",
+      "lessons": [
+        "l12-petron-register",
+        "l12-wortbildung"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Wie Petron Figuren sprechen lässt; Neue Bedeutungen aus Wortbausteinen erschließen."
+    },
+    {
+      "id": "ga-2.2-01",
+      "track": "gA",
+      "lb": "2.2",
+      "competence": "arbeiten aufbauend auf ihren bisherigen Grammatikkenntnissen, die sie durch systematische Wiederholung eigenständig sichern und vertiefen, aus den Originaltexten lektüretypische Besonderheiten des Sprachgebrauchs in Laut-, Formen- und Satzlehre (u. a. Vulgärlatein) heraus und interpretieren den Befund.",
+      "lessons": [
+        "l12-petron-sprachwandel",
+        "l12-satzperiode"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Von Petrons Figurenrede zum Sprachwandel; Eine lateinische Periode sichtbar machen."
+    },
+    {
+      "id": "ga-2.2-02",
+      "track": "gA",
+      "lb": "2.2",
+      "competence": "ordnen lektürerelevante Sprachphänomene auch in selbständiger Verwendung einer Grammatik in das grammatikalische Gesamtsystem ein.",
+      "lessons": [
+        "l12-satzperiode",
+        "l12-petron-sprachwandel"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Eine lateinische Periode sichtbar machen; Von Petrons Figurenrede zum Sprachwandel."
+    },
+    {
+      "id": "ga-2.2-03",
+      "track": "gA",
+      "lb": "2.2",
+      "competence": "analysieren die Struktur komplexer Sätze und längerer Satzperioden auch in anspruchsvollen Originaltexten nach angemessenen, selbst gewählten Methoden (z. B. mithilfe grafischer Darstellungen).",
+      "lessons": [
+        "l12-satzperiode",
+        "l12-cicero-skepsis",
+        "l12-petron-erzaehler"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Eine lateinische Periode sichtbar machen; Cicero prüft konkurrierende Stimmen; Wer erzählt von Trimalchios Gastmahl?."
+    },
+    {
+      "id": "ga-2.2-04",
+      "track": "gA",
+      "lb": "2.2",
+      "competence": "untersuchen den autoren- und gattungsspezifischen lateinischen Sprachgebrauch, vergleichen ihn mit den Ausdrucksmöglichkeiten der deutschen Sprache, übersetzen im Bewusstsein der Möglichkeiten und Grenzen einer adäquaten Wiedergabe komplexe und sprachlich stilisierte Strukturen in angemessenes Deutsch und begründen ihre Entscheidungen.",
+      "lessons": [
+        "l12-satzperiode",
+        "l12-petron-register",
+        "l12-uebersetzungen"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Eine lateinische Periode sichtbar machen; Wie Petron Figuren sprechen lässt; Zwei Übersetzungen an einem Original prüfen."
+    },
+    {
+      "id": "ga-2.2-05",
+      "track": "gA",
+      "lb": "2.2",
+      "competence": "erklären an vulgärlateinischen Sprachelementen in Petrons Satyrica Grundzüge des Sprachwandels bei der Entwicklung der romanischen Sprachen aus dem Lateinischen.",
+      "lessons": [
+        "l12-petron-sprachwandel"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Von Petrons Figurenrede zum Sprachwandel."
+    },
+    {
+      "id": "ga-3-01",
+      "track": "gA",
+      "lb": "3",
+      "competence": "wenden ihre bisher erworbenen Kompetenzen im Umgang mit Texten, deren sprachlicher Basis sowie deren kulturellem Kontext in neuen Zusammenhängen zielgerichtet an, sodass sie Originaltexte sicher und selbständig lesen, verstehen, in angemessenes Deutsch übersetzen und nach vorgegebenen Kriterien interpretieren.",
+      "lessons": [
+        "l12-satzperiode",
+        "l12-catull-caesar",
+        "l12-seneca-zeit"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Eine lateinische Periode sichtbar machen; Catull verweigert Caesar die Bewunderung; Seneca fordert seine Zeit zurück."
+    },
+    {
+      "id": "ga-3-02",
+      "track": "gA",
+      "lb": "3",
+      "competence": "vergleichen verschiedene Übersetzungen von Originaltexten untereinander und mit dem Original im Bewusstsein der Möglichkeiten und Grenzen der Übertragung fremdsprachiger Texte und nehmen zu den Befunden kritisch Stellung.",
+      "lessons": [
+        "l12-uebersetzungen",
+        "l12-petron-register"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Zwei Übersetzungen an einem Original prüfen; Wie Petron Figuren sprechen lässt."
+    },
+    {
+      "id": "ga-3-03",
+      "track": "gA",
+      "lb": "3",
+      "competence": "nutzen zweisprachige Ausgaben und Übersetzungen u. a. zur Herstellung größerer inhaltlicher Zusammenhänge.",
+      "lessons": [
+        "l12-uebersetzungen",
+        "l12-rezeption"
+      ],
+      "status": "supported",
+      "evidence": "Provides short paired readings and German renderings. Learners can consult a complete bilingual edition for the wider context."
+    },
+    {
+      "id": "ga-3-04",
+      "track": "gA",
+      "lb": "3",
+      "competence": "interpretieren Originaltexte aus verschiedenen Perspektiven, u. a. durch altersgemäße Methoden der produktiven oder kreativen Rezeption, ggf. unter Nutzung geeigneter digitaler Medien.",
+      "lessons": [
+        "l12-rezeption",
+        "l12-petron-erzaehler"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Vom Gastmahl zur Bühne: Satire vergleichen; Wer erzählt von Trimalchios Gastmahl?."
+    },
+    {
+      "id": "ga-3-05",
+      "track": "gA",
+      "lb": "3",
+      "competence": "wählen zur Erschließung und Aufbereitung von Lerninhalten themenbezogene Informationen selbständig und strukturiert aus, überprüfen auch bei digitalen Medien kritisch deren Glaubwürdigkeit und wenden bei der Auswertung und Dokumentation der Quellen fundamentale Techniken und Kriterien (fach)wissen­schaftlichen Arbeitens an.",
+      "lessons": [
+        "l12-rezeption"
+      ],
+      "status": "supported",
+      "evidence": "Provides named primary-text editions and a source-based comparison. Independent source selection and credibility assessment remain classroom work."
+    },
+    {
+      "id": "ga-3-06",
+      "track": "gA",
+      "lb": "3",
+      "competence": "nutzen die vorhandenen Medien und erlernten Präsentationstechniken (z. B. Visualisierung unter Nutzung geeigneter digitaler Medien) unter Beachtung von Standards wissenschaftlichen Arbeitens (z. B. bei Zitaten, Quellenangaben) effizient, sachgerecht, verantwortungsbewusst und adressatenbezogen.",
+      "lessons": [
+        "l12-rezeption"
+      ],
+      "status": "supported",
+      "evidence": "Provides a two-minute presentation plan with citations and a visual. Delivery and feedback take place in class."
+    },
+    {
+      "id": "ga-3-07",
+      "track": "gA",
+      "lb": "3",
+      "competence": "wenden ggf. bei der Durchführung eines Projekts, allein oder im Team, Methoden des Projektmanagements an, ggf. unter Nutzung geeigneter digitaler Medien.",
+      "lessons": [
+        "l12-rezeption"
+      ],
+      "status": "supported",
+      "evidence": "Provides a self-contained research and presentation prompt. Project planning, team roles and execution take place in class."
+    },
+    {
+      "id": "ea-1.1-01",
+      "track": "eA",
+      "lb": "1.1",
+      "competence": "übersetzen Originaltexte über den Stellenwert der Philosophie in Rom, grundlegende philosophische Konzepte und deren Bedeutung für ein gelingendes Leben aus philosophischen Werken von Cicero (u. a. aus: De finibus, De natura deorum, Tusculanae disputationes), Lukrez (De rerum natura) und Seneca (aus den Epistulae morales ad Lucilium) in angemessenes Deutsch.",
+      "lessons": [
+        "l12-cicero-epikur",
+        "l12-cicero-stoa",
+        "l12-cicero-skepsis",
+        "l12-sokratische-wende",
+        "l12-seneca-zeit",
+        "l12-seneca-menschenbild",
+        "l12-lukrez-natur"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Was meint Epikur mit Lust?; Cato und das Leben nach der Natur; Cicero prüft konkurrierende Stimmen; Von der Naturfrage zur Lebensführung; Seneca fordert seine Zeit zurück; Menschenwürde und Unfreiheit bei Seneca; Lukrez erklärt die Natur ohne Göttereingriff."
+    },
+    {
+      "id": "ea-1.1-02",
+      "track": "eA",
+      "lb": "1.1",
+      "competence": "arbeiten Gliederung, Gedankenführung und zentrale Aussagen von Originaltexten aus philosophischen Werken von Cicero, Lukrez und Seneca unter Berücksichtigung von Gattung und historischem Kontext heraus und entwickeln ihre Ergebnisse auf der Grundlage der Originaltexte.",
+      "lessons": [
+        "l12-cicero-skepsis",
+        "l12-cicero-epikur",
+        "l12-lukrez-natur",
+        "l12-seneca-zeit"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Cicero prüft konkurrierende Stimmen; Was meint Epikur mit Lust?; Lukrez erklärt die Natur ohne Göttereingriff; Seneca fordert seine Zeit zurück."
+    },
+    {
+      "id": "ea-1.1-03",
+      "track": "eA",
+      "lb": "1.1",
+      "competence": "analysieren sprachliche, stilistische und ggf. dichterische Gestaltungsmerkmale von Originaltexten aus philosophischen Werken von Cicero, Lukrez und Seneca, weisen die Verwendung rhetorischer Stilmittel nach und erklären die Funktion der Stilisierungen für die Aussage des jeweiligen Textes.",
+      "lessons": [
+        "l12-seneca-zeit",
+        "l12-seneca-menschenbild",
+        "l12-sokratische-wende",
+        "l12-lukrez-hexameter"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Seneca fordert seine Zeit zurück; Menschenwürde und Unfreiheit bei Seneca; Von der Naturfrage zur Lebensführung; Lukrez lehrt im Hexameter."
+    },
+    {
+      "id": "ea-1.1-04",
+      "track": "eA",
+      "lb": "1.1",
+      "competence": "analysieren auf der Grundlage gesicherter Kenntnisse in Metrik und Prosodie selbständig daktylische Hexameter und arbeiten die Bedeutung des Versbaus und ggf. besonderer metrischer Erscheinungen für die Textaussage heraus.",
+      "lessons": [
+        "l12-lukrez-hexameter"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Lukrez lehrt im Hexameter."
+    },
+    {
+      "id": "ea-1.1-05",
+      "track": "eA",
+      "lb": "1.1",
+      "competence": "tragen Originaltexte aus den philosophischen Werken von Cicero, Lukrez und Seneca in korrekter Prosodie und ggf. unter Berücksichtigung der Metrik verständnisgeleitet vor.",
+      "lessons": [
+        "l12-lukrez-hexameter",
+        "l12-seneca-zeit"
+      ],
+      "status": "supported",
+      "evidence": "The verse exercise supplies a marked reading model. Oral delivery and feedback take place in class."
+    },
+    {
+      "id": "ea-1.1-06",
+      "track": "eA",
+      "lb": "1.1",
+      "competence": "interpretieren Originaltexte aus dem Bereich der Philosophie nach vorgegebenen sowie selbst gewählten Kriterien.",
+      "lessons": [
+        "l12-seneca-menschenbild",
+        "l12-cicero-skepsis",
+        "l12-lukrez-hexameter"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Menschenwürde und Unfreiheit bei Seneca; Cicero prüft konkurrierende Stimmen; Lukrez lehrt im Hexameter."
+    },
+    {
+      "id": "ea-1.1-07",
+      "track": "eA",
+      "lb": "1.1",
+      "competence": "vergleichen verschiedene Übersetzungen von Originaltexten aus den philosophischen Werken von Cicero, Lukrez und Seneca nach vorgegebenen sowie selbst gewählten Kriterien untereinander und mit dem Original und erörtern Möglichkeiten und Grenzen der Übersetzung literarischer Texte.",
+      "lessons": [
+        "l12-seneca-zeit",
+        "l12-lukrez-hexameter",
+        "l12-uebersetzungen"
+      ],
+      "status": "supported",
+      "evidence": "Works through translations of a Seneca excerpt and alternative renderings of Lucretius. Further independent comparisons across authors belong in class."
+    },
+    {
+      "id": "ea-1.1-08",
+      "track": "eA",
+      "lb": "1.1",
+      "competence": "ordnen aufbauend auf ihren Kenntnissen zu zentralen Persönlichkeiten und Schulen der griechisch-römischen Philosophiegeschichte bedeutende Verfasser lateinischer philosophischer Werke und die jeweiligen Werkgattungen in einen erweiterten historischen, sozial- und literaturgeschichtlichen Überblick ein.",
+      "lessons": [
+        "l12-sokratische-wende",
+        "l12-cicero-skepsis",
+        "l12-seneca-zeit",
+        "l12-lukrez-natur"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Von der Naturfrage zur Lebensführung; Cicero prüft konkurrierende Stimmen; Seneca fordert seine Zeit zurück; Lukrez erklärt die Natur ohne Göttereingriff."
+    },
+    {
+      "id": "ea-1.1-09",
+      "track": "eA",
+      "lb": "1.1",
+      "competence": "ordnen geeignete Einzeltexte in philosophische Richtungen der griechisch-römischen Antike ein.",
+      "lessons": [
+        "l12-cicero-stoa",
+        "l12-cicero-epikur",
+        "l12-lukrez-natur"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Cato und das Leben nach der Natur; Was meint Epikur mit Lust?; Lukrez erklärt die Natur ohne Göttereingriff."
+    },
+    {
+      "id": "ea-1.1-10",
+      "track": "eA",
+      "lb": "1.1",
+      "competence": "arbeiten aus Originaltexten philosophischer Werke von Cicero, Lukrez und Seneca Grundgedanken der Stoa und des Epikureismus heraus, untersuchen deren Gemeinsamkeiten und Unterschiede v. a. im Bereich der Ethik, ergänzend auch in dem der Physik, und definieren zentrale Begriffe dieser beiden Schulen.",
+      "lessons": [
+        "l12-cicero-stoa",
+        "l12-cicero-epikur",
+        "l12-lukrez-natur",
+        "l12-seneca-menschenbild"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Cato und das Leben nach der Natur; Was meint Epikur mit Lust?; Lukrez erklärt die Natur ohne Göttereingriff; Menschenwürde und Unfreiheit bei Seneca."
+    },
+    {
+      "id": "ea-1.1-11",
+      "track": "eA",
+      "lb": "1.1",
+      "competence": "erkennen aufgrund ihres Überblicks über zentrale philosophische Denkansätze und Richtungen der Antike in den philosophischen Vorstellungen römischer Autoren griechisches Gedankengut wieder.",
+      "lessons": [
+        "l12-sokratische-wende",
+        "l12-cicero-epikur",
+        "l12-lukrez-natur"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Von der Naturfrage zur Lebensführung; Was meint Epikur mit Lust?; Lukrez erklärt die Natur ohne Göttereingriff."
+    },
+    {
+      "id": "ea-1.1-12",
+      "track": "eA",
+      "lb": "1.1",
+      "competence": "beschreiben die Entwicklung des antiken Denkens von der Frage nach dem Ursprung des Seins über die Fokussierung auf den Menschen seit der sokratischen Wende hin zur Orientierung auf ein glückliches Leben des Individuums seit dem Hellenismus.",
+      "lessons": [
+        "l12-sokratische-wende"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Von der Naturfrage zur Lebensführung."
+    },
+    {
+      "id": "ea-1.1-13",
+      "track": "eA",
+      "lb": "1.1",
+      "competence": "erläutern römische Wertbegriffe, insbesondere im Zusammenhang mit den Lehren der Stoa und des Epikureismus und deren Stellenwert in der römischen Gesellschaft.",
+      "lessons": [
+        "l12-cicero-pflichten",
+        "l12-cicero-stoa",
+        "l12-wortfelder"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Kann Unrecht wirklich nützen?; Cato und das Leben nach der Natur; Wortfelder für Philosophie und Satire."
+    },
+    {
+      "id": "ea-1.1-14",
+      "track": "eA",
+      "lb": "1.1",
+      "competence": "arbeiten bei der Lektüre von Texten aus philosophischen Werken von Cicero, Lukrez und Seneca Denkansätze und Haltungen zu Grundthemen menschlicher Existenz (z. B. Freiheit, Glück, Tod) heraus, vergleichen sie mit denjenigen ihres Erfahrungsbereichs und nehmen kritisch dazu Stellung.",
+      "lessons": [
+        "l12-seneca-menschenbild",
+        "l12-seneca-zeit",
+        "l12-cicero-epikur",
+        "l12-lukrez-natur"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Menschenwürde und Unfreiheit bei Seneca; Seneca fordert seine Zeit zurück; Was meint Epikur mit Lust?; Lukrez erklärt die Natur ohne Göttereingriff."
+    },
+    {
+      "id": "ea-1.1-15",
+      "track": "eA",
+      "lb": "1.1",
+      "competence": "stellen bei der Lektüre von Texten aus philosophischen Werken u. a. von Cicero und Seneca Bezüge her zwischen biografisch-historischem Hintergrund der Autoren und deren Beschäftigung mit Philosophie, erfassen philosophische Reflexion als ein Mittel zur Bewältigung schwieriger Lebenssituationen und erörtern relevante Lösungsansätze der Philosophie als Orientierungshilfen bei der eigenen Lebensgestaltung.",
+      "lessons": [
+        "l12-seneca-zeit",
+        "l12-cicero-skepsis"
+      ],
+      "status": "supported",
+      "evidence": "Connects Cicero’s Republican setting and Seneca’s imperial setting to their texts. Fuller biographical reading is left to class."
+    },
+    {
+      "id": "ea-1.1-16",
+      "track": "eA",
+      "lb": "1.1",
+      "competence": "erklären aufgrund ihrer Kenntnis der griechisch-römischen Philosophie bis heute fortwirkende Konzepte und Begriffe (z. B. Hedonismus) und erfassen u. a. bei der Lektüre ausgewählter Ergänzungstexte aus der Neuzeit in Ansätzen die Rezeption philosophischen Denkens in nachantiken Denkmodellen.",
+      "lessons": [
+        "l12-cicero-epikur",
+        "l12-sokratische-wende"
+      ],
+      "status": "supported",
+      "evidence": "Uses the Socratic passage and Raphael as a reception comparison, plus an applied exercise on pleasure. Independent study of later philosophical texts remains for class."
+    },
+    {
+      "id": "ea-1.1-17",
+      "track": "eA",
+      "lb": "1.1",
+      "competence": "erkennen Ciceros sprachliche und literarische Leistung bei der Vermittlung griechischer Philosophie in lateinischer Sprache.",
+      "lessons": [
+        "l12-sokratische-wende",
+        "l12-cicero-skepsis",
+        "l12-wortbildung"
+      ],
+      "status": "supported",
+      "evidence": "Introduces Latin philosophical vocabulary and Cicero’s multivoiced presentation. Extended comparisons of Greek and Latin terminology remain for class."
+    },
+    {
+      "id": "ea-1.1-18",
+      "track": "eA",
+      "lb": "1.1",
+      "competence": "weisen in Ciceros Umgang mit philosophischen Konzepten seine akademisch-skeptische Grundhaltung und den daraus resultierenden Eklektizismus nach.",
+      "lessons": [
+        "l12-cicero-skepsis"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Cicero prüft konkurrierende Stimmen."
+    },
+    {
+      "id": "ea-1.1-19",
+      "track": "eA",
+      "lb": "1.1",
+      "competence": "weisen an Lukrezʼ Lehrgedicht das zugrunde liegende materialistische, allein von Naturgesetzen bestimmte Weltbild nach.",
+      "lessons": [
+        "l12-lukrez-natur"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Lukrez erklärt die Natur ohne Göttereingriff."
+    },
+    {
+      "id": "ea-1.1-20",
+      "track": "eA",
+      "lb": "1.1",
+      "competence": "erfassen in Lukrezʼ Lehrgedicht die Bedeutung der epikureischen Physik für eine rational begründete Ethik, die ein Leben frei von Angst und Aberglauben ermöglicht.",
+      "lessons": [
+        "l12-lukrez-natur"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Lukrez erklärt die Natur ohne Göttereingriff."
+    },
+    {
+      "id": "ea-1.1-21",
+      "track": "eA",
+      "lb": "1.1",
+      "competence": "weisen an typischen Elementen der Epistulae morales ad Lucilium Senecas erzieherisch-didaktische Grundhaltung nach.",
+      "lessons": [
+        "l12-seneca-zeit",
+        "l12-seneca-menschenbild"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Seneca fordert seine Zeit zurück; Menschenwürde und Unfreiheit bei Seneca."
+    },
+    {
+      "id": "ea-1.1-22",
+      "track": "eA",
+      "lb": "1.1",
+      "competence": "weisen in Horazʼ Ode 1, 11 philosophisches Gedankengut nach.",
+      "lessons": [
+        "l12-horaz-carpe"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Horaz beschränkt die Erwartung."
+    },
+    {
+      "id": "ea-1.2-01",
+      "track": "eA",
+      "lb": "1.2",
+      "competence": "übersetzen Originaltexte zum Thema des Lernbereichs aus Catull, Carmina (satirische Gedichte), Horaz, Satiren sowie Petron, Satyrica (v. a. aus der Cena Trimalchionis) in angemessenes Deutsch.",
+      "lessons": [
+        "l12-catull-caesar",
+        "l12-catull-cicero",
+        "l12-petron-erzaehler",
+        "l12-petron-register",
+        "l12-petron-parodie",
+        "l12-horaz-lachend",
+        "l12-horaz-herkunft"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Catull verweigert Caesar die Bewunderung; Lob, Pathos und Spott bei Catull; Wer erzählt von Trimalchios Gastmahl?; Wie Petron Figuren sprechen lässt; Trimalchio schmückt sein eigenes Denkmal; Horaz sagt lachend die Wahrheit; Horaz prüft Vorurteile über Herkunft."
+    },
+    {
+      "id": "ea-1.2-02",
+      "track": "eA",
+      "lb": "1.2",
+      "competence": "arbeiten Gliederung, Gedankenführung und zentrale Aussagen von Originaltexten aus Catulls satirischen Gedichten, Horaz’ Satiren und Petrons Satyrica unter Berücksichtigung von Gattung und größerem historischem Kontext heraus und entwickeln ihre Ergebnisse auf der Grundlage der Originaltexte.",
+      "lessons": [
+        "l12-catull-caesar",
+        "l12-catull-cicero",
+        "l12-petron-erzaehler",
+        "l12-petron-parodie",
+        "l12-horaz-lachend"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Catull verweigert Caesar die Bewunderung; Lob, Pathos und Spott bei Catull; Wer erzählt von Trimalchios Gastmahl?; Trimalchio schmückt sein eigenes Denkmal; Horaz sagt lachend die Wahrheit."
+    },
+    {
+      "id": "ea-1.2-03",
+      "track": "eA",
+      "lb": "1.2",
+      "competence": "analysieren sprachliche, stilistische und ggf. dichterische Gestaltungsmerkmale in Originaltexten aus Catulls satirischen Gedichten, Horaz’ Satiren und Petrons Satyrica, weisen die Verwendung rhetorischer Stilmittel nach und erklären die Funktion der Stilisierungen für die Aussage des jeweiligen Textes.",
+      "lessons": [
+        "l12-catull-cicero",
+        "l12-petron-erzaehler",
+        "l12-petron-register",
+        "l12-horaz-lachend",
+        "l12-horaz-herkunft"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Lob, Pathos und Spott bei Catull; Wer erzählt von Trimalchios Gastmahl?; Wie Petron Figuren sprechen lässt; Horaz sagt lachend die Wahrheit; Horaz prüft Vorurteile über Herkunft."
+    },
+    {
+      "id": "ea-1.2-04",
+      "track": "eA",
+      "lb": "1.2",
+      "competence": "analysieren auf der Grundlage gesicherter Kenntnisse in Metrik und Prosodie selbständig elegische Distichen und daktylische Hexameter und beschreiben die Bedeutung des Versbaus und ggf. besonderer metrischer Erscheinungen für die Textaussage.",
+      "lessons": [
+        "l12-catull-distichon",
+        "l12-lukrez-hexameter",
+        "l12-horaz-lachend"
+      ],
+      "status": "supported",
+      "evidence": "Provides Catullus’s pentameter and a model hexameter from Lucretius. An independent scan of a Horatian verse belongs in class."
+    },
+    {
+      "id": "ea-1.2-05",
+      "track": "eA",
+      "lb": "1.2",
+      "competence": "tragen Originaltexte aus Catulls satirischen Gedichten, Horaz’ Satiren und Petrons Satyrica in korrekter Prosodie und ggf. unter Berücksichtigung der Metrik (elegisches Distichon und daktylischer Hexameter) verständnisgeleitet vor.",
+      "lessons": [
+        "l12-catull-distichon",
+        "l12-lukrez-hexameter",
+        "l12-horaz-lachend",
+        "l12-petron-register"
+      ],
+      "status": "supported",
+      "evidence": "Prompts oral reading of the elegiac couplet and explains how to preserve quantities. Listening and feedback take place in class."
+    },
+    {
+      "id": "ea-1.2-06",
+      "track": "eA",
+      "lb": "1.2",
+      "competence": "interpretieren Originaltexte aus Catulls satirischen Gedichten, Horaz’ Satiren und Petrons Satyrica nach vorgegebenen und selbst gewählten Kriterien.",
+      "lessons": [
+        "l12-catull-cicero",
+        "l12-petron-register",
+        "l12-petron-parodie",
+        "l12-horaz-herkunft"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Lob, Pathos und Spott bei Catull; Wie Petron Figuren sprechen lässt; Trimalchio schmückt sein eigenes Denkmal; Horaz prüft Vorurteile über Herkunft."
+    },
+    {
+      "id": "ea-1.2-07",
+      "track": "eA",
+      "lb": "1.2",
+      "competence": "vergleichen verschiedene Übersetzungen von Originaltexten aus Catulls satirischen Gedichten, Horaz’ Satiren und Petrons Satyrica nach vorgegebenen sowie selbst gewählten Kriterien untereinander und mit dem Original und erörtern Möglichkeiten und Grenzen der Übersetzung literarischer Texte.",
+      "lessons": [
+        "l12-uebersetzungen",
+        "l12-petron-register",
+        "l12-horaz-lachend"
+      ],
+      "status": "supported",
+      "evidence": "Models the comparison on Catullus and Petron. Learners can apply the criteria to a second translation of Horace in class."
+    },
+    {
+      "id": "ea-1.2-08",
+      "track": "eA",
+      "lb": "1.2",
+      "competence": "arbeiten aus Catulls satirischen Gedichten, Horaz’ Satiren und Petrons Satyrica Gemeinsamkeiten und Unterschiede in den Gegenständen der satirischen Darstellung heraus und beschreiben typische Merkmale der jeweiligen Darstellungsart.",
+      "lessons": [
+        "l12-catull-caesar",
+        "l12-petron-parodie",
+        "l12-horaz-lachend"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Catull verweigert Caesar die Bewunderung; Trimalchio schmückt sein eigenes Denkmal; Horaz sagt lachend die Wahrheit."
+    },
+    {
+      "id": "ea-1.2-09",
+      "track": "eA",
+      "lb": "1.2",
+      "competence": "ordnen satirische Texte und ihre Autoren in einen erweiterten historischen, sozial- und literaturgeschichtlichen Überblick ein.",
+      "lessons": [
+        "l12-catull-caesar",
+        "l12-petron-erzaehler",
+        "l12-petron-parodie",
+        "l12-horaz-herkunft"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Catull verweigert Caesar die Bewunderung; Wer erzählt von Trimalchios Gastmahl?; Trimalchio schmückt sein eigenes Denkmal; Horaz prüft Vorurteile über Herkunft."
+    },
+    {
+      "id": "ea-1.2-10",
+      "track": "eA",
+      "lb": "1.2",
+      "competence": "erkennen durch die Lektüre von Originaltexten aus Catulls satirischen Gedichten, Horaz’ Satiren und Petrons Satyrica die römische Gesellschaft der Republik und Kaiserzeit als Publikum für satirische Darstellungen und zugleich als deren Quelle für gattungstypisch überzeichnete Figuren und Lebensweisen.",
+      "lessons": [
+        "l12-catull-caesar",
+        "l12-petron-register",
+        "l12-petron-parodie",
+        "l12-horaz-herkunft"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Catull verweigert Caesar die Bewunderung; Wie Petron Figuren sprechen lässt; Trimalchio schmückt sein eigenes Denkmal; Horaz prüft Vorurteile über Herkunft."
+    },
+    {
+      "id": "ea-1.2-11",
+      "track": "eA",
+      "lb": "1.2",
+      "competence": "erörtern in kritischer Auseinandersetzung mit den in satirischen Darstellungen vorgeführten menschlichen Verhaltensmustern soziale, ethische und ästhetische Problemstellungen vor dem Hintergrund ihrer eigenen Überzeugungen.",
+      "lessons": [
+        "l12-catull-caesar",
+        "l12-petron-parodie",
+        "l12-rezeption",
+        "l12-horaz-herkunft"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Catull verweigert Caesar die Bewunderung; Trimalchio schmückt sein eigenes Denkmal; Vom Gastmahl zur Bühne: Satire vergleichen; Horaz prüft Vorurteile über Herkunft."
+    },
+    {
+      "id": "ea-1.2-12",
+      "track": "eA",
+      "lb": "1.2",
+      "competence": "untersuchen die satirisch-kritische Darstellung menschlicher Verhaltensweisen und gesellschaftlicher Zustände und diskutieren Möglichkeiten und Grenzen von Satire.",
+      "lessons": [
+        "l12-catull-caesar",
+        "l12-catull-cicero",
+        "l12-rezeption",
+        "l12-horaz-lachend"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Catull verweigert Caesar die Bewunderung; Lob, Pathos und Spott bei Catull; Vom Gastmahl zur Bühne: Satire vergleichen; Horaz sagt lachend die Wahrheit."
+    },
+    {
+      "id": "ea-1.2-13",
+      "track": "eA",
+      "lb": "1.2",
+      "competence": "beschreiben die gesellschaftliche Bedeutung römischer Schriftsteller, Dichterkreise und der Literatur.",
+      "lessons": [
+        "l12-horaz-herkunft",
+        "l12-horaz-lachend"
+      ],
+      "status": "supported",
+      "evidence": "Compares a parallel social motif in Molière and Petron. Tracing additional documented receptions and the place of Roman literary circles needs further reading."
+    },
+    {
+      "id": "ea-1.2-14",
+      "track": "eA",
+      "lb": "1.2",
+      "competence": "belegen an ausgewählten nachantiken Zeugnissen, u. a. aus der Literatur und der Kunst, das Fortleben von Stoffen und Motiven satirischer Darstellungen von Catull, Horaz und Petron, vergleichen Rezeptionsdokumente mit den antiken Vorlagen nach vorgegebenen sowie selbst gewählten Kriterien und nehmen zu den Ergebnissen aufgrund ihres ästhetischen Empfindens Stellung.",
+      "lessons": [
+        "l12-rezeption"
+      ],
+      "status": "supported",
+      "evidence": "Compares a parallel social motif in Molière and Petron. Direct receptions of the prescribed authors need further reading."
+    },
+    {
+      "id": "ea-1.2-15",
+      "track": "eA",
+      "lb": "1.2",
+      "competence": "erkennen an Originaltexten aus den satirischen Gedichten Catulls Möglichkeiten des Ausdrucks von Kritik an einflussreichen Persönlichkeiten oder gesellschaftlichen Missständen und vergleichen diese Form der Kritik mit aktuellen Formen politischer Satire.",
+      "lessons": [
+        "l12-catull-caesar"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Catull verweigert Caesar die Bewunderung."
+    },
+    {
+      "id": "ea-1.2-16",
+      "track": "eA",
+      "lb": "1.2",
+      "competence": "weisen bei der Beschäftigung mit Originaltexten aus den Satiren des Horaz formale und inhaltliche Charakteristika seiner Verssatire nach.",
+      "lessons": [
+        "l12-horaz-lachend",
+        "l12-horaz-herkunft"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Horaz sagt lachend die Wahrheit; Horaz prüft Vorurteile über Herkunft."
+    },
+    {
+      "id": "ea-1.2-17",
+      "track": "eA",
+      "lb": "1.2",
+      "competence": "erkennen in der Verssatire des Horaz eine spezifisch römische Ausdrucksform für philosophische Reflexion.",
+      "lessons": [
+        "l12-horaz-lachend"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Horaz sagt lachend die Wahrheit."
+    },
+    {
+      "id": "ea-1.2-18",
+      "track": "eA",
+      "lb": "1.2",
+      "competence": "untersuchen anhand von Originaltexten aus den Satiren des Horaz die Gestaltungsmittel, mit denen es dem Dichter gelingt, „lachend die Wahrheit zu sagen“.",
+      "lessons": [
+        "l12-horaz-lachend"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Horaz sagt lachend die Wahrheit."
+    },
+    {
+      "id": "ea-1.2-19",
+      "track": "eA",
+      "lb": "1.2",
+      "competence": "erläutern Horaz’ feinsinnige Kritik an den gesellschaftlichen Verhältnissen seiner Zeit sowie seine Betrachtung der eigenen Lebenssituation.",
+      "lessons": [
+        "l12-horaz-lachend",
+        "l12-horaz-herkunft"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Horaz sagt lachend die Wahrheit; Horaz prüft Vorurteile über Herkunft."
+    },
+    {
+      "id": "ea-1.2-20",
+      "track": "eA",
+      "lb": "1.2",
+      "competence": "erkennen in Originaltexten aus Petrons Satyrica zunächst unter Anleitung, dann selbständig unterschiedliche Sprechweisen der Romanfiguren, erfassen die Bandbreite von Ausdrucksmöglichkeiten im Lateinischen, arbeiten Unterschiede zwischen Milieu- und Hochsprache heraus und interpretieren den Befund.",
+      "lessons": [
+        "l12-petron-register",
+        "l12-petron-sprachwandel"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Wie Petron Figuren sprechen lässt; Von Petrons Figurenrede zum Sprachwandel."
+    },
+    {
+      "id": "ea-1.2-21",
+      "track": "eA",
+      "lb": "1.2",
+      "competence": "erkennen in Petrons Satyrica einen Roman, der zahlreiche literarische Vorlagen parodiert und aus der Perspektive eines Gebildeten Lebens- und Denkweisen in der kaiserzeitlichen Gesellschaft karikierend bloßstellt.",
+      "lessons": [
+        "l12-petron-parodie",
+        "l12-petron-erzaehler"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Trimalchio schmückt sein eigenes Denkmal; Wer erzählt von Trimalchios Gastmahl?."
+    },
+    {
+      "id": "ea-1.2-22",
+      "track": "eA",
+      "lb": "1.2",
+      "competence": "beschreiben auf der Grundlage eines Überblicks über die erhaltenen Teile von Petrons Satyrica Handlung, Personen, Themen und Erzählperspektiven des Romans.",
+      "lessons": [
+        "l12-petron-erzaehler"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Wer erzählt von Trimalchios Gastmahl?."
+    },
+    {
+      "id": "ea-1.2-23",
+      "track": "eA",
+      "lb": "1.2",
+      "competence": "vergleichen die in Petrons Satyrica dargestellten Lebensformen und Verhaltensweisen mit denjenigen ihres eigenen Erfahrungsbereichs.",
+      "lessons": [
+        "l12-petron-parodie",
+        "l12-rezeption"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Trimalchio schmückt sein eigenes Denkmal; Vom Gastmahl zur Bühne: Satire vergleichen."
+    },
+    {
+      "id": "ea-1.2-24",
+      "track": "eA",
+      "lb": "1.2",
+      "competence": "erkennen an der reichhaltigen Rezeption des antiken Romans die Wirkung grundlegender Elemente dieser Gattung über Jahrhunderte hinweg bis in die Moderne.",
+      "lessons": [
+        "l12-rezeption",
+        "l12-petron-erzaehler"
+      ],
+      "status": "supported",
+      "evidence": "Provides a modern comparison and a Roman narrator exercise. A reception history of the novel remains for class."
+    },
+    {
+      "id": "ea-2.1-01",
+      "track": "eA",
+      "lb": "2.1",
+      "competence": "geben in systematischer Ergänzung ihres mithilfe der Techniken der Wortschatzarbeit gesicherten und nach wortkundlichen Prinzipien strukturierten Grund- und Aufbauwortschatzes zu neu erworbenen Wörtern und Wendungen eines erweiterten themenspezifischen Lektürevokabulars sowie zu weiteren Wörtern des Kulturwortschatzes die deutschen Bedeutungen an.",
+      "lessons": [
+        "l12-wortfelder",
+        "l12-wortbildung"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Wortfelder für Philosophie und Satire; Neue Bedeutungen aus Wortbausteinen erschließen."
+    },
+    {
+      "id": "ea-2.1-02",
+      "track": "eA",
+      "lb": "2.1",
+      "competence": "analysieren Wörter nach ihren Bildungselementen, erläutern semantische Unterschiede bedeutungsähnlicher Wörter und übersetzen sie in angemessenes Deutsch.",
+      "lessons": [
+        "l12-wortfelder",
+        "l12-wortbildung"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Wortfelder für Philosophie und Satire; Neue Bedeutungen aus Wortbausteinen erschließen."
+    },
+    {
+      "id": "ea-2.1-03",
+      "track": "eA",
+      "lb": "2.1",
+      "competence": "erschließen aufbauend auf ihren Kenntnissen im lateinischen Wortschatz und im lektüretypischen Wortgebrauch selbständig die Bedeutung von Fachbegriffen aus der philosophischen Terminologie und erklären etymologische Zusammenhänge.",
+      "lessons": [
+        "l12-wortbildung",
+        "l12-cicero-skepsis"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Neue Bedeutungen aus Wortbausteinen erschließen; Cicero prüft konkurrierende Stimmen."
+    },
+    {
+      "id": "ea-2.1-04",
+      "track": "eA",
+      "lb": "2.1",
+      "competence": "stellen aus Petrons Satyrica in Ergänzung ihrer Wortschatzkenntnisse charakteristische Wörter und Wendungen der lateinischen Milieusprache zusammen.",
+      "lessons": [
+        "l12-petron-register",
+        "l12-wortbildung"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Wie Petron Figuren sprechen lässt; Neue Bedeutungen aus Wortbausteinen erschließen."
+    },
+    {
+      "id": "ea-2.2-01",
+      "track": "eA",
+      "lb": "2.2",
+      "competence": "arbeiten aufbauend auf ihren bisherigen Grammatikkenntnissen, die sie durch systematische Wiederholung eigenständig sichern und vertiefen, aus den Originaltexten lektüretypische Besonderheiten des Sprachgebrauchs in Laut-, Formen- und Satzlehre (u. a. Vulgärlatein) heraus und interpretieren den Befund.",
+      "lessons": [
+        "l12-petron-sprachwandel",
+        "l12-satzperiode"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Von Petrons Figurenrede zum Sprachwandel; Eine lateinische Periode sichtbar machen."
+    },
+    {
+      "id": "ea-2.2-02",
+      "track": "eA",
+      "lb": "2.2",
+      "competence": "ordnen lektürerelevante Sprachphänomene auch in selbständiger Verwendung einer Grammatik in das grammatikalische Gesamtsystem ein.",
+      "lessons": [
+        "l12-satzperiode",
+        "l12-petron-sprachwandel"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Eine lateinische Periode sichtbar machen; Von Petrons Figurenrede zum Sprachwandel."
+    },
+    {
+      "id": "ea-2.2-03",
+      "track": "eA",
+      "lb": "2.2",
+      "competence": "analysieren die Struktur komplexer Sätze und längerer Satzperioden auch in anspruchsvollen Originaltexten nach angemessenen, selbst gewählten Methoden (z. B. mithilfe grafischer Darstellungen).",
+      "lessons": [
+        "l12-satzperiode",
+        "l12-cicero-skepsis",
+        "l12-petron-erzaehler"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Eine lateinische Periode sichtbar machen; Cicero prüft konkurrierende Stimmen; Wer erzählt von Trimalchios Gastmahl?."
+    },
+    {
+      "id": "ea-2.2-04",
+      "track": "eA",
+      "lb": "2.2",
+      "competence": "untersuchen den autoren- und gattungsspezifischen lateinischen Sprachgebrauch, vergleichen ihn mit den Ausdrucksmöglichkeiten der deutschen Sprache, übersetzen im Bewusstsein der Möglichkeiten und Grenzen einer adäquaten Wiedergabe komplexe und sprachlich stilisierte Strukturen in angemessenes Deutsch und begründen ihre Entscheidungen.",
+      "lessons": [
+        "l12-satzperiode",
+        "l12-petron-register",
+        "l12-uebersetzungen"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Eine lateinische Periode sichtbar machen; Wie Petron Figuren sprechen lässt; Zwei Übersetzungen an einem Original prüfen."
+    },
+    {
+      "id": "ea-2.2-05",
+      "track": "eA",
+      "lb": "2.2",
+      "competence": "erklären an vulgärlateinischen Sprachelementen in Petrons Satyrica Grundzüge des Sprachwandels bei der Entwicklung der romanischen Sprachen aus dem Lateinischen.",
+      "lessons": [
+        "l12-petron-sprachwandel"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Von Petrons Figurenrede zum Sprachwandel."
+    },
+    {
+      "id": "ea-3-01",
+      "track": "eA",
+      "lb": "3",
+      "competence": "wenden ihre bisher erworbenen Kompetenzen im Umgang mit Texten, deren sprachlicher Basis sowie deren kulturellem Kontext in neuen Zusammenhängen zielgerichtet an, sodass sie Originaltexte sicher und selbständig lesen, verstehen, in angemessenes Deutsch übersetzen und nach vorgegebenen sowie selbst gewählten Kriterien interpretieren.",
+      "lessons": [
+        "l12-satzperiode",
+        "l12-catull-caesar",
+        "l12-seneca-zeit"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Eine lateinische Periode sichtbar machen; Catull verweigert Caesar die Bewunderung; Seneca fordert seine Zeit zurück."
+    },
+    {
+      "id": "ea-3-02",
+      "track": "eA",
+      "lb": "3",
+      "competence": "vergleichen verschiedene Übersetzungen von Originaltexten untereinander und mit dem Original im Bewusstsein der Möglichkeiten und Grenzen der Übertragung fremdsprachiger Texte und nehmen zu den Befunden kritisch Stellung.",
+      "lessons": [
+        "l12-uebersetzungen",
+        "l12-petron-register"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Zwei Übersetzungen an einem Original prüfen; Wie Petron Figuren sprechen lässt."
+    },
+    {
+      "id": "ea-3-03",
+      "track": "eA",
+      "lb": "3",
+      "competence": "nutzen zweisprachige Ausgaben und Übersetzungen u. a. zur Herstellung größerer inhaltlicher Zusammenhänge.",
+      "lessons": [
+        "l12-uebersetzungen",
+        "l12-rezeption"
+      ],
+      "status": "supported",
+      "evidence": "Provides short paired readings and German renderings. Learners can consult a complete bilingual edition for the wider context."
+    },
+    {
+      "id": "ea-3-04",
+      "track": "eA",
+      "lb": "3",
+      "competence": "interpretieren Originaltexte vertieft aus verschiedenen Perspektiven, u. a. durch altersgemäße Methoden der produktiven oder kreativen Rezeption, ggf. unter Nutzung geeigneter digitaler Medien.",
+      "lessons": [
+        "l12-rezeption",
+        "l12-petron-erzaehler"
+      ],
+      "status": "implemented",
+      "evidence": "Work through the text, diagram and model answer in Vom Gastmahl zur Bühne: Satire vergleichen; Wer erzählt von Trimalchios Gastmahl?."
+    },
+    {
+      "id": "ea-3-05",
+      "track": "eA",
+      "lb": "3",
+      "competence": "wählen zur Erschließung und Aufbereitung von Lerninhalten themenbezogene Informationen selbständig und strukturiert aus, überprüfen auch bei digitalen Medien kritisch deren Glaubwürdigkeit und wenden bei der Auswertung und Dokumentation der Quellen fundamentale Techniken und Kriterien (fach-)wissen­schaftlichen Arbeitens an.",
+      "lessons": [
+        "l12-rezeption"
+      ],
+      "status": "supported",
+      "evidence": "Provides named primary-text editions and a source-based comparison. Independent source selection and credibility assessment remain classroom work."
+    },
+    {
+      "id": "ea-3-06",
+      "track": "eA",
+      "lb": "3",
+      "competence": "nutzen die vorhandenen Medien und erlernten Präsentationstechniken (z. B. Visualisierung unter Nutzung geeigneter digitaler Medien) unter Beachtung von Standards wissenschaftlichen Arbeitens (z. B. bei Zitaten, Quellenangaben) effizient, sachgerecht, verantwortungsbewusst und adressatenbezogen.",
+      "lessons": [
+        "l12-rezeption"
+      ],
+      "status": "supported",
+      "evidence": "Provides a two-minute presentation plan with citations and a visual. Delivery and feedback take place in class."
+    },
+    {
+      "id": "ea-3-07",
+      "track": "eA",
+      "lb": "3",
+      "competence": "wenden ggf. bei der Durchführung eines Projekts, allein oder im Team, Methoden des Projektmanagements an, ggf. unter Nutzung geeigneter digitaler Medien.",
+      "lessons": [
+        "l12-rezeption"
+      ],
+      "status": "supported",
+      "evidence": "Provides a self-contained research and presentation prompt. Project planning, team roles and execution take place in class."
+    }
+  ],
+  "optional_lessons": []
+}
