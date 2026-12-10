@@ -49,6 +49,7 @@
   "englisch-2fs-gymnasium-8": {"appChecks": ["verify-release", "verify-browser"], "cellChecks": ["validate-cell"]},
   "englisch-2fs-gymnasium-9": {"appChecks": ["verify-release", "verify-browser"], "cellChecks": ["validate-cell"]},
   "englisch-fos-11": {"appChecks": ["check-curriculum", "verify-release", "verify-browser"], "cellChecks": ["validate-cell"]},
+  "englisch-fos-12": {"appChecks": ["check-curriculum", "verify-release", "verify-browser"], "cellChecks": ["validate-cell"]},
   "englisch-gymnasium-5": {"appChecks": ["verify-release"], "cellChecks": ["validate-cell", "validate-migration"]},
   "englisch-gymnasium-6": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell", "validate-migration"]},
   "englisch-gymnasium-7": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell", "validate-migration"]},
