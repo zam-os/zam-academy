@@ -1,0 +1,1835 @@
+[
+	{
+		"id": "d12-grundformen-kombinieren",
+		"stage": "schreiben",
+		"title": "Grundformen des Schreibens sicher kombinieren",
+		"skill": "Wende die Grundformen schriftlicher Darstellung entsprechend der Schreibsituation sicher, selbstständig und kombiniert an und bewältige komplexe Aufgaben.",
+		"bindings": [
+			"3.1"
+		],
+		"paragraphs": [
+			"Die Grundformen schriftlicher Darstellung — Erzählen, Informieren, Argumentieren, Beschreiben, Schildern — wählst du nach Schreibsituation und Schreibziel. Komplexe Aufgaben verlangen, sie sicher und kombiniert einzusetzen: Ein Kommentar informiert über einen Sachverhalt, argumentiert eine Position und erzählt vielleicht eine kleine Anekdote zur Hinführung. Wer die Grundformen beherrscht, kombiniert sie bewusst, statt sie zu vermischen. Die Wahl folgt dem Ziel, nicht der Gewohnheit.",
+			"Beispiel: Die Aufgabe „Schreibe einen Kommentar zum digitalen Lernen“ verlangt Informieren (Sachstand), Argumentieren (Position mit Belegen) und optional Erzählen (Hinführung). Du ordnest die Formen: eine erzählende Hinführung, ein informierender Überblick, ein argumentativer Hauptteil, ein appellierender Schluss. So bewältigst du die komplexe Aufgabe durch bewusste Kombination statt durch unklare Vermischung."
+		],
+		"material": "Schreibauftrag:\n„Verfasse einen Kommentar zum digitalen Lernen. Kombiniere Informieren, Argumentieren und ggf. Erzählen und ordne die Grundformen dem Schreibziel zu.“",
+		"materialLabel": "Schreibauftrag",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Wähle und kombiniere die Grundformen Erzählen, Informieren, Argumentieren und Beschreiben bewusst nach Schreibsituation und Schreibziel.",
+		"check": {
+			"wrong": "Die Grundformen ununterschieden vermischen",
+			"explanation": "Komplexe Schreibaufgaben verlangen, die Grundformen bewusst zu wählen und zu kombinieren, statt sie ununterschieden zu vermischen."
+		},
+		"cases": [
+			{
+				"prompt": "Welche Grundform trägt eine begründete Position mit Belegen?",
+				"options": [
+					"Argumentieren",
+					"Beschreiben",
+					"Erzählen"
+				],
+				"answer": "Argumentieren",
+				"feedback": "Das Argumentieren stützt eine Position mit Belegen; Beschreiben und Erzählen haben andere Ziele."
+			},
+			{
+				"prompt": "Warum kombiniert ein Kommentar mehrere Grundformen?",
+				"options": [
+					"Weil das Schreibziel Informieren, Argumentieren und ggf. eine erzählende Hinführung verlangt.",
+					"Weil man keine Form klar beherrscht.",
+					"Weil Kommentare keine Struktur haben."
+				],
+				"answer": "Weil das Schreibziel Informieren, Argumentieren und ggf. eine erzählende Hinführung verlangt.",
+				"feedback": "Die Kombination folgt dem Schreibziel und wird bewusst geordnet."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Ordne für einen Kommentar zum digitalen Lernen die Grundformen den Textteilen zu und begründe die Wahl am Schreibziel.",
+				"model": "Hinführung: Erzählen einer kleinen Beobachtung, um Nähe zu schaffen. Überblick: Informieren über den Sachstand des digitalen Lernens. Hauptteil: Argumentieren einer Position mit Belegen für Medienkompetenz. Schluss: Appell, der die Position bündelt. Die Wahl folgt dem Ziel, eine begründete Haltung zu entwickeln; jede Form trägt einen Teil der Aufgabe, statt vermisch zu werden.",
+				"criteria": [
+					"Grundformen den Textteilen zugeordnet",
+					"Wahl am Schreibziel begründet",
+					"Bewusste Kombination statt Vermischung"
+				]
+			},
+			"2": {
+				"prompt": "Erörtere, wann eine komplexe Schreibaufgabe die Kombination der Grundformen verlangt, und beurteile, was eine gelungene Kombination ausmacht.",
+				"model": "Eine komplexe Aufgabe verlangt Kombination, wenn sie mehrere Ziele zugleich trägt — etwa informieren und überzeugen, oder einen Sachverhalt darstellen und eine Haltung entwickeln. Eine gelungene Kombination ordnet die Formen bewusst, lässt jede ihren Beitrag leisten und verbindet sie zu einem kohärenten Ganzen, statt sie ununterschieden zu vermischen. Mein Urteil: Gelungen ist die Kombination, wenn die Formen dem Ziel dienen und der Text trotz der Vielfalt eine klare Linie behält.",
+				"criteria": [
+					"Anlass der Kombination erklärt",
+					"Kriterien gelungener Kombination",
+					"Kohärenz trotz Vielfalt"
+				]
+			}
+		},
+		"visual": {
+			"kind": "timeline",
+			"title": "Grundformen im Kommentar",
+			"timeline": {
+				"points": [
+					"Erzählen",
+					"Informieren",
+					"Argumentieren",
+					"Appell"
+				],
+				"active": [
+					0,
+					1,
+					2
+				]
+			},
+			"steps": [
+				{
+					"label": "Hinführung",
+					"text": "Erzählen",
+					"detail": "Eine erzählende Hinführung schafft Nähe.",
+					"blocks": [
+						{
+							"text": "Beobachtung",
+							"label": "Erzählen",
+							"tone": "subject"
+						},
+						{
+							"text": "Nähe",
+							"label": "Ziel",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Überblick",
+					"text": "Informieren",
+					"detail": "Der informierende Teil stellt den Sachstand dar.",
+					"blocks": [
+						{
+							"text": "Sachstand",
+							"label": "Informieren",
+							"tone": "subject"
+						},
+						{
+							"text": "Überblick",
+							"label": "Ziel",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Hauptteil",
+					"text": "Argumentieren",
+					"detail": "Der argumentative Teil stützt die Position mit Belegen.",
+					"blocks": [
+						{
+							"text": "Position",
+							"label": "Argumentieren",
+							"tone": "subject"
+						},
+						{
+							"text": "Belege",
+							"label": "Stütze",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Auftrag",
+						"label": "Ausgangslage",
+						"tone": "detail"
+					}
+				]
+			}
+		},
+		"lehrplan": "D12 · 3.1"
+	},
+	{
+		"id": "d12-kohaerenz-kohaesion",
+		"stage": "schreiben",
+		"title": "Kohärenz und Kohäsion sprachlich herstellen",
+		"skill": "Verfasse kohärente Texte mit klaren inhaltlich-semantischen und gedanklich-logischen Zusammenhängen und setze Mittel der Textkohäsion sowie variable Syntax ein.",
+		"bindings": [
+			"3.1"
+		],
+		"paragraphs": [
+			"Ein kohärenter Text hält inhaltlich-semantisch und gedanklich-logisch zusammen: Die Sätze bauen aufeinander auf, der Gedanke folgt einer Linie. Kohäsion ist die sprachliche Verknüpfung, die diesen Zusammenhalt sichtbar macht: Konnektoren (deshalb, obwohl, zudem), Pronomen und Pro-Formen, Wiederaufnahme, Tempusfolge und thematische Entfaltung. Dazu kommen ein reichhaltiger Wortschatz, variable Syntax und adressatengerechte stilistische Mittel. Kohärenz ist der gedankliche Zusammenhalt, Kohäsion seine sprachliche Oberfläche.",
+			"Beispiel: „Das digitale Lernen bietet Chancen. Allerdings fehlen oft Geräte. Deshalb braucht es eine faire Ausstattung.“ Die Konnektoren „allerdings“ (Einschränkung) und „deshalb“ (Folge) stellen die logische Beziehung her; die Wiederaufnahme von „digitales Lernen“ hält das Thema. Ohne diese Mittel wären die Sätze eine lose Liste. Kohäsion macht die Kohärenz lesbar."
+		],
+		"material": "Kohäsion prüfen:\n„Das digitale Lernen bietet Chancen. Allerdings fehlen oft Geräte. Deshalb braucht es eine faire Ausstattung.“ Benenne die Konnektoren und die Wiederaufnahme und erkläre ihre Wirkung.",
+		"materialLabel": "Textbeispiel",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Stelle Kohärenz durch gedankliche Logik und Kohäsion durch Konnektoren, Wiederaufnahme, Pro-Formen und variable Syntax sprachlich her.",
+		"check": {
+			"wrong": "Kohärenz und Kohäsion als dasselbe verstehen",
+			"explanation": "Kohärenz ist der gedankliche Zusammenhalt, Kohäsion seine sprachliche Verknüpfung; sie wirken zusammen, sind aber nicht dasselbe."
+		},
+		"cases": [
+			{
+				"prompt": "Welche Funktion hat der Konnektor „deshalb“?",
+				"options": [
+					"Er stellt eine Folgebeziehung her und verknüpft Grund und Konsequenz.",
+					"Er leitet einen Gegensatz ein.",
+					"Er wiederholt ein Substantiv."
+				],
+				"answer": "Er stellt eine Folgebeziehung her und verknüpft Grund und Konsequenz.",
+				"feedback": "„Deshalb“ markiert eine Folge und macht die logische Beziehung sprachlich sichtbar."
+			},
+			{
+				"prompt": "Was ist Kohäsion?",
+				"options": [
+					"Die sprachliche Verknüpfung durch Konnektoren, Wiederaufnahme und Pro-Formen.",
+					"Der gedankliche Zusammenhalt ohne sprachliche Mittel.",
+					"Die Länge eines Textes."
+				],
+				"answer": "Die sprachliche Verknüpfung durch Konnektoren, Wiederaufnahme und Pro-Formen.",
+				"feedback": "Kohäsion ist die sprachliche Oberfläche, die die Kohärenz lesbar macht."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Analysiere die Kohäsion des Textbeispiels: Benenne zwei Konnektoren und eine Wiederaufnahme und erkläre, wie sie die Kohärenz herstellen.",
+				"model": "Konnektor „allerdings“ schränkt die erste Aussage ein und markiert einen Gegensatz; „deshalb“ leitet die Konsequenz aus dem Mangel ab. Die Wiederaufnahme des Themas „digitales Lernen“ hält den Bezug über die Sätze. Zusammen stellen sie eine gedankliche Linie her: Chance, Einschränkung, Folgerung. Die Kohäsion macht diese Kohärenz lesbar, statt eine lose Liste zu hinterlassen.",
+				"criteria": [
+					"Zwei Konnektoren benannt und erklärt",
+					"Eine Wiederaufnahme benannt",
+					"Herstellung der Kohärenz erklärt"
+				]
+			},
+			"2": {
+				"prompt": "Überarbeite einen lose verknüpften Absatz zu einem kohärenten Text und begründe drei Eingriffe in Konnektoren, Wiederaufnahme oder Syntax.",
+				"model": "Ausgang: „Handys sind praktisch. Schüler lernen schlechter. Schulen brauchen Regeln.“ Überarbeitet: „Handys sind zwar praktisch, doch sie lenken im Unterricht ab, weshalb viele Schüler schlechter lernen. Deshalb brauchen Schulen klare Regeln.“ Eingriff 1: „zwar … doch“ stellt den Gegensatz her. Eingriff 2: „weshalb“ verknüpft Ablenkung und Lernfolge. Eingriff 3: „Deshalb“ leitet die Regel als Konsequenz ab. Die variable Syntax und die Konnektoren machen aus der Liste einen kohärenten Gedanken.",
+				"criteria": [
+					"Absatz kohärent überarbeitet",
+					"Drei Eingriffe begründet",
+					"Konnektoren und Syntax genutzt"
+				]
+			}
+		},
+		"visual": {
+			"kind": "sentence",
+			"title": "Kohäsion im Satzgefüge",
+			"steps": [
+				{
+					"label": "Konnektoren",
+					"text": "logische Beziehung",
+					"detail": "Konnektoren markieren Gegensatz, Folge und Ergänzung.",
+					"blocks": [
+						{
+							"text": "allerdings",
+							"label": "Gegensatz",
+							"tone": "subject"
+						},
+						{
+							"text": "deshalb",
+							"label": "Folge",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Wiederaufnahme",
+					"text": "Thema halten",
+					"detail": "Wiederaufnahme und Pro-Formen halten den Bezug.",
+					"blocks": [
+						{
+							"text": "digitales Lernen",
+							"label": "Thema",
+							"tone": "subject"
+						},
+						{
+							"text": "es",
+							"label": "Pro-Form",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Syntax",
+					"text": "variable Struktur",
+					"detail": "Variable Syntax und Wortschatz tragen den Zusammenhalt.",
+					"blocks": [
+						{
+							"text": "Satzgefüge",
+							"label": "Syntax",
+							"tone": "subject"
+						},
+						{
+							"text": "reicher Wortschatz",
+							"label": "Stil",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "lose Sätze",
+						"label": "Ausgangslage",
+						"tone": "detail"
+					}
+				]
+			}
+		},
+		"lehrplan": "D12 · 3.1"
+	},
+	{
+		"id": "d12-mitschrift-struktur",
+		"stage": "schreiben",
+		"title": "Strukturierte Mitschriften auch formalisiert anfertigen",
+		"skill": "Verfasse eigenständig strukturierte Mitschriften auch in formalisierter Form von längeren gesprochenen oder audiovisuellen Beiträgen.",
+		"bindings": [
+			"3.1"
+		],
+		"paragraphs": [
+			"Eine strukturierte Mitschrift hält einen längeren gesprochenen oder audiovisuellen Beitrag so fest, dass du ihn später nachvollziehen und verwenden kannst. Du unterscheidest Hauptaussage, Belege und Beispiele, ordnest sie hierarchisch und nutzt auch formalisierte Formen (Gliederung mit Nummern, Cornell-Methode mit Stichwort-, Notiz- und Zusammenfassungsspalte). Eine Mitschrift ist kein wörtliches Protokoll, sondern eine verdichtende Struktur, die das Wesentliche bewahrt.",
+			"Beispiel: Bei einem Vortrag über Framing notierst du in der Cornell-Methode links die Stichworte (Framing, Agenda-Setting), rechts die Kernaussagen und Belege und unten eine Zusammenfassung. So trennst du Begriff, Inhalt und Fazit und kannst den Vortrag später rekonstruieren. Die Struktur macht die Mitschrift verwendbar statt zu einer unlesbaren Wortfolge."
+		],
+		"material": "Mitschrift-Auftrag:\n„Höre einen Vortrag über Framing und fertige eine strukturierte Mitschrift in der Cornell-Methode an: Stichwortspalte, Notizspalte, Zusammenfassung.“",
+		"materialLabel": "Mitschrift-Auftrag",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Fertige eigenständig strukturierte, auch formalisierte Mitschriften an, die Hauptaussage, Belege und Beispiele hierarchisch ordnen und verdichten.",
+		"check": {
+			"wrong": "Eine Mitschrift als wörtliches Protokoll führen",
+			"explanation": "Eine Mitschrift verdichtet und strukturiert das Wesentliche, statt wörtlich zu protokollieren; sonst wird sie unlesbar und unverwendbar."
+		},
+		"cases": [
+			{
+				"prompt": "Was leistet die Cornell-Methode für eine Mitschrift?",
+				"options": [
+					"Sie trennt Stichworte, Kernaussagen und Zusammenfassung und macht die Mitschrift verwendbar.",
+					"Sie protokolliert jedes Wort wörtlich.",
+					"Sie ersetzt das Zuhören vollständig."
+				],
+				"answer": "Sie trennt Stichworte, Kernaussagen und Zusammenfassung und macht die Mitschrift verwendbar.",
+				"feedback": "Die formalisierte Struktur ordnet Begriff, Inhalt und Fazit und macht die Mitschrift rekonstruierbar."
+			},
+			{
+				"prompt": "Was unterscheidet eine gute Mitschrift von einem wörtlichen Protokoll?",
+				"options": [
+					"Sie verdichtet und strukturiert das Wesentliche hierarchisch.",
+					"Sie ist länger und enthält jedes Wort.",
+					"Sie verzichtet auf jede Ordnung."
+				],
+				"answer": "Sie verdichtet und strukturiert das Wesentliche hierarchisch.",
+				"feedback": "Verdichtung und Struktur bewahren das Wesentliche und machen die Mitschrift verwendbar."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Erstelle eine strukturierte Mitschrift eines Vortrags in der Cornell-Methode mit Stichwort-, Notiz- und Zusammenfassungsspalte.",
+				"model": "Stichwortspalte: Framing, Agenda-Setting, Narrative. Notizspalte: Framing setzt einen Deutungsrahmen (Steuerlast vs. Steuerbeitrag); Agenda-Setting bestimmt sichtbare Themen; Narrative stiften Sinn durch Geschichten. Beleg: der Steuerreform-Vergleich. Zusammenfassung: Deutungsmuster prägen, was und wie wir denken; wer sie prüft, bleibt mündig. Die Struktur trennt Begriff, Inhalt und Fazit und macht den Vortrag rekonstruierbar.",
+				"criteria": [
+					"Drei Spalten der Cornell-Methode",
+					"Hauptaussage und Belege geordnet",
+					"Verdichtende Zusammenfassung"
+				]
+			},
+			"2": {
+				"prompt": "Erörtere, warum eine formalisierte Mitschrift das Verständnis und die spätere Verwendung verbessert, und beurteile ihre Grenze gegenüber dem eigenen Nachdenken.",
+				"model": "Eine formalisierte Mitschrift verbessert Verständnis und Verwendung, weil sie zwingt, das Wesentliche zu ordnen und zu verdichten, und weil die Struktur spätere Rekonstruktion erlaubt. Ihre Grenze: Sie ersetzt nicht das eigene Nachdenken und die kritische Prüfung; eine Mitschrift fixiert auch Falsches, wenn man sie unkritisch übernimmt. Mein Urteil: Die Formalisierung ist ein Werkzeug der Ordnung, aber das Verständnis entsteht erst durch eigenes Durchdenken und Prüfen des Mitgeschriebenen.",
+				"criteria": [
+					"Nutzen der Formalisierung erklärt",
+					"Grenze gegenüber Nachdenken",
+					"Kritische Prüfung gefordert"
+				]
+			}
+		},
+		"visual": {
+			"kind": "outline",
+			"title": "Cornell-Mitschrift",
+			"steps": [
+				{
+					"label": "Stichworte",
+					"text": "Begriffe",
+					"detail": "Die linke Spalte hält die Begriffe fest.",
+					"blocks": [
+						{
+							"text": "Stichworte",
+							"label": "1",
+							"tone": "depth-0"
+						},
+						{
+							"text": "Framing",
+							"label": "1.1",
+							"tone": "depth-1"
+						},
+						{
+							"text": "Agenda-Setting",
+							"label": "1.2",
+							"tone": "depth-1"
+						}
+					]
+				},
+				{
+					"label": "Notizen",
+					"text": "Kernaussagen",
+					"detail": "Die rechte Spalte hält Kernaussagen und Belege.",
+					"blocks": [
+						{
+							"text": "Notizen",
+							"label": "2",
+							"tone": "depth-0"
+						},
+						{
+							"text": "Deutungsrahmen",
+							"label": "2.1",
+							"tone": "depth-1"
+						},
+						{
+							"text": "Steuerreform-Beleg",
+							"label": "2.1.1",
+							"tone": "depth-2"
+						}
+					]
+				},
+				{
+					"label": "Fazit",
+					"text": "Zusammenfassung",
+					"detail": "Die untere Zeile verdichtet das Wesentliche.",
+					"blocks": [
+						{
+							"text": "Fazit",
+							"label": "3",
+							"tone": "depth-0"
+						},
+						{
+							"text": "Mündigkeit durch Prüfung",
+							"label": "3.1",
+							"tone": "depth-1"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Vortrag",
+						"label": "0",
+						"tone": "depth-0"
+					}
+				]
+			}
+		},
+		"extension": "Fertige bei einem echten Vortrag eine Cornell-Mitschrift an und rekonstruiere den Vortrag einen Tag später aus der Mitschrift.",
+		"lehrplan": "D12 · 3.1"
+	},
+	{
+		"id": "d12-exzerpt-zitate-quellen",
+		"stage": "schreiben",
+		"title": "Exzerpieren, Belege zitieren und Quellen nachweisen",
+		"skill": "Arbeite mit Belegen und Zitaten inhaltlich zielführend, sprachlich sicher und methodisch korrekt und gib Quellen nach wissenschaftlichen Standards an.",
+		"bindings": [
+			"3.1"
+		],
+		"paragraphs": [
+			"Wissenschaftliches Arbeiten verlangt, Belege und Zitate korrekt einzusetzen und Quellen nachzuweisen. Ein Exzerpt hält eine Kernaussage mit Seitenangabe fest; ein wörtliches Zitat steht in Anführungszeichen und wird belegt, ein sinngemäßes Zitat (Paraphrase) wird ebenfalls nachgewiesen. Du arbeitest inhaltlich zielführend (der Beleg stützt deine Aussage), sprachlich sicher (Zitat und eigener Text sind unterscheidbar) und methodisch korrekt (Quellenangabe nach Standard). Plagiat — fremdes Wissen ohne Nachweis — ist zu vermeiden.",
+			"Beispiel: Du schreibst „Framing prägt die Wirkung eines Textes“ und stützt es mit einem Zitat: „Der Rahmen bestimmt, was sichtbar wird“ (Quelle, Seite). Das wörtliche Zitat ist gekennzeichnet und belegt; deine eigene These ist davon unterscheidbar. Ein Exzerpt mit Seitenangabe macht den Beleg später auffindbar. So wird der eigene Text wissenschaftlich tragfähig."
+		],
+		"material": "Zitier-Auftrag:\n„Stütze die These ‚Framing prägt die Wirkung‘ mit einem wörtlichen Zitat und einer Paraphrase und gib die Quelle nach Standard an. Unterscheide eigenen Text und Beleg.“",
+		"materialLabel": "Zitier-Auftrag",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Setze Belege und Zitate zielführend, sprachlich sicher und methodisch korrekt ein und weise Quellen nach wissenschaftlichen Standards nach.",
+		"check": {
+			"wrong": "Fremdes Wissen ohne Quellenangabe übernehmen",
+			"explanation": "Fremdes Wissen muss nachgewiesen werden; ohne Quellenangabe wird es zum Plagiat und der Text wissenschaftlich untragfähig."
+		},
+		"cases": [
+			{
+				"prompt": "Was kennzeichnet ein wörtliches Zitat?",
+				"options": [
+					"Es steht in Anführungszeichen und wird mit Quelle und Seite belegt.",
+					"Es wird ohne Kennzeichnung in den eigenen Text eingebaut.",
+					"Es ersetzt die eigene These vollständig."
+				],
+				"answer": "Es steht in Anführungszeichen und wird mit Quelle und Seite belegt.",
+				"feedback": "Ein wörtliches Zitat ist gekennzeichnet und belegt, damit eigener Text und Beleg unterscheidbar bleiben."
+			},
+			{
+				"prompt": "Was ist ein Exzerpt?",
+				"options": [
+					"Eine festgehaltene Kernaussage mit Seitenangabe zur späteren Verwendung.",
+					"Eine wörtliche Abschrift des ganzen Textes.",
+					"Eine Quellenangabe ohne Inhalt."
+				],
+				"answer": "Eine festgehaltene Kernaussage mit Seitenangabe zur späteren Verwendung.",
+				"feedback": "Das Exzerpt verdichtet eine Kernaussage und macht sie mit der Seitenangabe auffindbar."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Stütze eine eigene These mit einem wörtlichen Zitat und einer Paraphrase und gib die Quelle nach Standard an; unterscheide eigenen Text und Beleg.",
+				"model": "These: Framing prägt die Wirkung eines Textes. Wörtliches Zitat: „Der Rahmen bestimmt, was sichtbar wird“ (Quelle, Seite). Paraphrase: Nach derselben Quelle lenkt die Wortwahl die Deutung, ohne den Sachverhalt zu ändern (Quelle, Seite). Mein eigener Text formuliert die These und die Folgerung; Zitat und Paraphrase sind gekennzeichnet und belegt. So ist der Beleg vom eigenen Anteil unterscheidbar und wissenschaftlich nachweisbar.",
+				"criteria": [
+					"Wörtliches Zitat und Paraphrase",
+					"Quelle nach Standard angegeben",
+					"Eigener Text und Beleg unterscheidbar"
+				]
+			},
+			"2": {
+				"prompt": "Erörtere, warum der Quellennachweis für die Wissenschaft unverzichtbar ist, und beurteile den Unterschied zwischen Paraphrase und Plagiat.",
+				"model": "Der Quellennachweis ist unverzichtbar, weil Wissenschaft auf überprüfbarem, geteiltem Wissen beruht; ohne Nachweis ist eine Aussage nicht prüfbar und fremde Leistung wird unsichtbar. Eine Paraphrase gibt fremdes Wissen in eigenen Worten wieder UND weist die Quelle nach; ein Plagiat übernimmt fremdes Wissen ohne Nachweis. Der Unterschied liegt nicht in den Worten, sondern im Nachweis. Mein Urteil: Auch eine gut formulierte Paraphrase ohne Quelle ist ein Plagiat; der Nachweis macht sie zur legitimen Übernahme.",
+				"criteria": [
+					"Unverzichtbarkeit des Nachweises begründet",
+					"Paraphrase und Plagiat unterschieden",
+					"Nachweis als Kriterium"
+				]
+			}
+		},
+		"visual": {
+			"kind": "sentence",
+			"title": "Beleg und eigener Text",
+			"steps": [
+				{
+					"label": "These",
+					"text": "eigene Aussage",
+					"detail": "Die eigene These formuliert den eigenen Anteil.",
+					"blocks": [
+						{
+							"text": "Framing prägt Wirkung",
+							"label": "These",
+							"tone": "subject"
+						},
+						{
+							"text": "eigener Text",
+							"label": "Anteil",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Zitat",
+					"text": "wörtlich belegt",
+					"detail": "Das wörtliche Zitat ist gekennzeichnet und belegt.",
+					"blocks": [
+						{
+							"text": "„Der Rahmen …“",
+							"label": "Zitat",
+							"tone": "subject"
+						},
+						{
+							"text": "Quelle, Seite",
+							"label": "Nachweis",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Paraphrase",
+					"text": "sinngemäß mit Quelle",
+					"detail": "Die Paraphrase gibt sinngemäß wieder und weist nach.",
+					"blocks": [
+						{
+							"text": "eigene Worte",
+							"label": "Paraphrase",
+							"tone": "subject"
+						},
+						{
+							"text": "Quelle genannt",
+							"label": "Nachweis",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Beleg nutzen",
+						"label": "Ausgangslage",
+						"tone": "detail"
+					}
+				]
+			}
+		},
+		"lehrplan": "D12 · 3.1"
+	},
+	{
+		"id": "d12-textverarbeitung-digital",
+		"stage": "schreiben",
+		"title": "Textverarbeitungs- und Präsentationsprogramme gewandt nutzen",
+		"skill": "Setze Textverarbeitungs- und Präsentationsprogramme gewandt ein, etwa beim Verfassen, Überarbeiten und Darstellen von Arbeitsergebnissen.",
+		"bindings": [
+			"3.1"
+		],
+		"paragraphs": [
+			"Textverarbeitungs- und Präsentationsprogramme sind Werkzeuge des wissenschaftlichen Arbeitens: Du verfasst und überarbeitest Texte mit Formatvorlagen, Gliederung, Kommentaren und Versionsverlauf und stellst Arbeitsergebnisse mit Folien, Diagrammen und Visualisierungen dar. Gewandtheit heißt, die Funktionen gezielt für das Schreibziel einzusetzen — etwa Formatvorlagen für eine konsistente Gliederung, Kommentare für die Überarbeitung, ein Inhaltsverzeichnis für die Navigation. Die Software unterstützt, ersetzt aber nicht das Denken.",
+			"Beispiel: Für die Seminararbeit nutzt du Formatvorlagen für Überschriften, ein automatisches Inhaltsverzeichnis und den Versionsverlauf, um Überarbeitungen nachvollziehbar zu machen. Für die Präsentation verdichtest du die Ergebnisse in Folien mit einem Diagramm statt Textwüsten. Die gewandte Nutzung macht den Text konsistent und die Ergebnisse ansprechend, ohne den Inhalt zu ersetzen."
+		],
+		"material": "Werkzeug-Auftrag:\n„Plane die Nutzung eines Textverarbeitungsprogramms für die Seminararbeit: Formatvorlagen, Gliederung, Kommentare, Versionsverlauf, Inhaltsverzeichnis. Begründe je den Nutzen.“",
+		"materialLabel": "Werkzeug-Auftrag",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Nutze Textverarbeitungs- und Präsentationsprogramme gewandt und gezielt für Verfassen, Überarbeiten und Darstellen, ohne das Denken zu ersetzen.",
+		"check": {
+			"wrong": "Die Software das Denken und die Gliederung ersetzen lassen",
+			"explanation": "Die Software unterstützt das Schreiben, ersetzt aber nicht das Denken und die inhaltliche Gliederung; sie wird gezielt für das Schreibziel eingesetzt."
+		},
+		"cases": [
+			{
+				"prompt": "Was leisten Formatvorlagen für eine Seminararbeit?",
+				"options": [
+					"Sie sorgen für eine konsistente Gliederung und ein automatisches Inhaltsverzeichnis.",
+					"Sie schreiben den Inhalt automatisch.",
+					"Sie ersetzen die Quellenangabe."
+				],
+				"answer": "Sie sorgen für eine konsistente Gliederung und ein automatisches Inhaltsverzeichnis.",
+				"feedback": "Formatvorlagen strukturieren konsistent und ermöglichen Navigation, ohne den Inhalt zu ersetzen."
+			},
+			{
+				"prompt": "Was zeigt eine gewandte Nutzung des Versionsverlaufs?",
+				"options": [
+					"Überarbeitungen werden nachvollziehbar und frühere Fassungen bleiben verfügbar.",
+					"Der Text wird dadurch inhaltlich besser, ohne Zutun.",
+					"Der Versionsverlauf ersetzt das Überarbeiten."
+				],
+				"answer": "Überarbeitungen werden nachvollziehbar und frühere Fassungen bleiben verfügbar.",
+				"feedback": "Der Versionsverlauf macht den Überarbeitungsprozess transparent und reversibel."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Plane die Nutzung von fünf Funktionen eines Textverarbeitungsprogramms für die Seminararbeit und begründe je den Nutzen am Schreibziel.",
+				"model": "Formatvorlagen: konsistente Überschriften und Gliederung. Inhaltsverzeichnis: automatische Navigation. Kommentare: gezielte Überarbeitung mit Anmerkungen. Versionsverlauf: nachvollziehbare Änderungen. Literaturverwaltung: korrekte Quellenangaben. Jede Funktion dient dem Schreibziel einer konsistenten, überarbeitbaren und wissenschaftlich korrekten Arbeit, ohne den Inhalt zu ersetzen.",
+				"criteria": [
+					"Fünf Funktionen geplant",
+					"Je Nutzen am Schreibziel begründet",
+					"Unterstützung statt Ersatz"
+				]
+			},
+			"2": {
+				"prompt": "Erörtere, wie digitale Werkzeuge den Schreibprozess verändern, und beurteile, wo ihre Grenze liegt.",
+				"model": "Digitale Werkzeuge verändern den Schreibprozess, weil sie Überarbeitung reversibel, Gliederung konsistent und Zusammenarbeit möglich machen; Kommentare und Versionsverlauf machen den Prozess transparent. Ihre Grenze: Sie ersetzen nicht das inhaltliche Denken, die Argumentation und die Quellenprüfung; ein schön formatierter Text kann inhaltlich leer sein. Mein Urteil: Die Werkzeuge erweitern die Möglichkeiten des Schreibens, aber die Qualität entsteht im Denken, nicht in der Formatierung.",
+				"criteria": [
+					"Veränderung des Schreibprozesses erklärt",
+					"Grenze der Werkzeuge",
+					"Denken vor Formatierung"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Funktionen gezielt nutzen",
+			"steps": [
+				{
+					"label": "Struktur",
+					"text": "Vorlagen und Verzeichnis",
+					"detail": "Formatvorlagen und Inhaltsverzeichnis strukturieren konsistent.",
+					"blocks": [
+						{
+							"text": "Formatvorlagen",
+							"label": "Struktur",
+							"tone": "subject"
+						},
+						{
+							"text": "Inhaltsverzeichnis",
+							"label": "Navigation",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Überarbeitung",
+					"text": "Kommentare und Verlauf",
+					"detail": "Kommentare und Versionsverlauf machen Überarbeitung nachvollziehbar.",
+					"blocks": [
+						{
+							"text": "Kommentare",
+							"label": "Anmerkung",
+							"tone": "subject"
+						},
+						{
+							"text": "Versionsverlauf",
+							"label": "Transparenz",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Darstellung",
+					"text": "Folien und Diagramm",
+					"detail": "Präsentationsprogramme verdichten Ergebnisse visuell.",
+					"blocks": [
+						{
+							"text": "Folien",
+							"label": "Darstellung",
+							"tone": "subject"
+						},
+						{
+							"text": "Diagramm statt Text",
+							"label": "Verdichtung",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Werkzeug wählen",
+						"label": "Ausgangsfrage",
+						"tone": "detail"
+					}
+				]
+			}
+		},
+		"extension": "Setze die geplanten Funktionen in einer echten Textarbeit um und prüfe, ob sie Konsistenz und Überarbeitbarkeit verbessern.",
+		"lehrplan": "D12 · 3.1"
+	},
+	{
+		"id": "d12-planen-gliederung",
+		"stage": "schreiben",
+		"title": "Texte adressatengerecht planen und formal gliedern",
+		"skill": "Konzipiere adressatengerechte, durchdacht strukturierte Texte mit geeigneter thematischer Entfaltung und bilde die Struktur mit formalen Gliederungssystemen ab.",
+		"bindings": [
+			"3.2"
+		],
+		"paragraphs": [
+			"Ein durchdachter Text beginnt mit der Planung: Schreibziel, Adressat und thematische Entfaltung werden festgelegt, bevor geschrieben wird. Die Struktur bildest du mit formalen Gliederungssystemen ab — numerisch (Ziffern mit Unterpunkten) oder alphanumerisch (Buchstaben und Ziffern) — und gestaltest sie sprachlich-stilistisch sicher. Eine Gliederung ist kein Selbstzweck, sondern macht die Gedankenführung sichtbar und prüfbar. Schreibstrategien (Brainstorming, Cluster, Gliederungsentwurf) helfen, eigenständig oder im Team zu planen.",
+			"Beispiel: Für eine Erörterung zum Handyverbot planst du Ziel (überzeugen), Adressat (Schulkonferenz) und Entfaltung (dialektisch: Pro, Contra, Abwägung). Die numerische Gliederung ordnet: 1 Einleitung, 2 Pro-Argumente, 3 Contra-Argumente, 4 Abwägung, 5 Fazit. Die Gliederung macht die Linie sichtbar und erlaubt, vor dem Schreiben die Logik zu prüfen."
+		],
+		"material": "Planungsauftrag:\n„Plane eine Erörterung zum Handyverbot für die Schulkonferenz: Schreibziel, Adressat, Entfaltung und eine numerische Gliederung mit mindestens drei Ebenen.“",
+		"materialLabel": "Planungsauftrag",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Plane Texte adressatengerecht mit Schreibziel und Entfaltung und bilde die Struktur mit formalen Gliederungssystemen prüfbar ab.",
+		"check": {
+			"wrong": "Ohne Planung und Gliederung direkt drauflosschreiben",
+			"explanation": "Ein durchdachter Text wird mit Ziel, Adressat und Entfaltung geplant und mit einer Gliederung prüfbar gemacht, statt ungeplant geschrieben."
+		},
+		"cases": [
+			{
+				"prompt": "Was leistet eine formale Gliederung?",
+				"options": [
+					"Sie macht die Gedankenführung sichtbar und vor dem Schreiben prüfbar.",
+					"Sie ersetzt den Inhalt des Textes.",
+					"Sie ist nur eine äußere Form ohne Nutzen."
+				],
+				"answer": "Sie macht die Gedankenführung sichtbar und vor dem Schreiben prüfbar.",
+				"feedback": "Die Gliederung ordnet die Logik und erlaubt, die Linie vor dem Schreiben zu prüfen."
+			},
+			{
+				"prompt": "Was gehört zur Textplanung?",
+				"options": [
+					"Schreibziel, Adressat und thematische Entfaltung.",
+					"Nur die Wahl der Schriftart.",
+					"Nur die Länge des Textes."
+				],
+				"answer": "Schreibziel, Adressat und thematische Entfaltung.",
+				"feedback": "Planung legt fest, was der Text für wen mit welcher Entfaltung erreichen soll."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Plane eine Erörterung zum Handyverbot mit Schreibziel, Adressat, Entfaltung und einer numerischen Gliederung mit drei Ebenen.",
+				"model": "Ziel: eine begründete Position überzeugen. Adressat: Schulkonferenz. Entfaltung: dialektisch (Pro, Contra, Abwägung). Gliederung: 1 Einleitung mit Anlass und Streitfrage, 2 Pro-Argumente (Ablenkung mit Beleg), 3 Contra-Argumente (Medienkompetenz), 4 Abwägung, 5 Fazit. Die Unterpunkte werden numerisch ergänzt. Die Gliederung macht die dialektische Linie sichtbar und prüfbar.",
+				"criteria": [
+					"Ziel, Adressat, Entfaltung geplant",
+					"Numerische Gliederung mit drei Ebenen",
+					"Gedankenführung prüfbar"
+				]
+			},
+			"2": {
+				"prompt": "Erörtere, warum die Gliederung vor dem Schreiben die Qualität verbessert, und beurteile, wann eine Gliederung zu starr wird.",
+				"model": "Die Gliederung vor dem Schreiben verbessert die Qualität, weil sie die Logik prüfbar macht und Lücken und Sprünge aufdeckt, bevor sie im Text stehen. Zu starr wird sie, wenn man jede neue Idee abweist, um die Gliederung nicht zu ändern; dann erstickt sie den Gedanken. Mein Urteil: Eine Gliederung ist ein Gerüst, das man während des Schreibens prüfen und anpassen darf — starr genug für Ordnung, flexibel genug für Erkenntnis.",
+				"criteria": [
+					"Nutzen der Vorausplanung erklärt",
+					"Grenze der Starrheit",
+					"Gerüst mit Anpassung"
+				]
+			}
+		},
+		"visual": {
+			"kind": "outline",
+			"title": "Numerische Gliederung",
+			"steps": [
+				{
+					"label": "Einleitung",
+					"text": "Anlass und Frage",
+					"detail": "Die Einleitung eröffnet Anlass und Streitfrage.",
+					"blocks": [
+						{
+							"text": "Einleitung",
+							"label": "1",
+							"tone": "depth-0"
+						},
+						{
+							"text": "Anlass",
+							"label": "1.1",
+							"tone": "depth-1"
+						},
+						{
+							"text": "Streitfrage",
+							"label": "1.2",
+							"tone": "depth-1"
+						}
+					]
+				},
+				{
+					"label": "Hauptteil",
+					"text": "Pro und Contra",
+					"detail": "Der Hauptteil ordnet Pro- und Contra-Argumente.",
+					"blocks": [
+						{
+							"text": "Pro",
+							"label": "2",
+							"tone": "depth-0"
+						},
+						{
+							"text": "Ablenkung",
+							"label": "2.1",
+							"tone": "depth-1"
+						},
+						{
+							"text": "Beleg",
+							"label": "2.1.1",
+							"tone": "depth-2"
+						},
+						{
+							"text": "Contra",
+							"label": "3",
+							"tone": "depth-0"
+						}
+					]
+				},
+				{
+					"label": "Schluss",
+					"text": "Abwägung und Fazit",
+					"detail": "Abwägung und Fazit bündeln die Position.",
+					"blocks": [
+						{
+							"text": "Abwägung",
+							"label": "4",
+							"tone": "depth-0"
+						},
+						{
+							"text": "Fazit",
+							"label": "5",
+							"tone": "depth-0"
+						},
+						{
+							"text": "Position",
+							"label": "5.1",
+							"tone": "depth-1"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Textidee",
+						"label": "0",
+						"tone": "depth-0"
+					}
+				]
+			}
+		},
+		"lehrplan": "D12 · 3.2"
+	},
+	{
+		"id": "d12-thematische-entfaltung",
+		"stage": "schreiben",
+		"title": "Thematische Entfaltung textsortengerecht wählen",
+		"skill": "Wähle für das Schreibziel geeignete thematische Entfaltungen und setze sie reflektiert und textsortengerecht ein.",
+		"bindings": [
+			"3.2"
+		],
+		"paragraphs": [
+			"Die thematische Entfaltung ist die Art, wie ein Thema entwickelt wird: linear (eine Linie), dialektisch (Pro und Contra), aspektorientiert (mehrere Perspektiven) oder assoziativ (essayistisch). Du wählst sie nach Schreibziel und Textsorte: Eine Erörterung nutzt oft die dialektische Entfaltung, ein Kommentar eine aspektorientierte, ein Essay eine assoziative. Beim kommentierenden und essayistischen Schreiben verknüpfst du Informieren, Argumentieren und Erzählen; beim Interpretieren Informieren und Argumentieren.",
+			"Beispiel: Die Aufgabe „Ist ein Handyverbot sinnvoll?“ lässt sich dialektisch entfalten (Pro, Contra, Abwägung) oder aspektorientiert (Ablenkung, Fairness, Medienkompetenz). Die dialektische Entfaltung eignet sich für eine Entscheidungsfindung, die aspektorientierte für eine differenzierte Betrachtung. Ein Essay könnte assoziativ von einer Beobachtung ausgehen. Die Wahl folgt dem Ziel."
+		],
+		"material": "Entfaltungsauftrag:\n„Entfalte die Frage ‚Ist ein Handyverbot sinnvoll?‘ einmal dialektisch und einmal aspektorientiert und erkläre, welche Entfaltung welchem Schreibziel dient.“",
+		"materialLabel": "Entfaltungsauftrag",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Wähle die thematische Entfaltung (linear, dialektisch, aspektorientiert, assoziativ) nach Schreibziel und Textsorte und verknüpfe die Grundformen passend.",
+		"check": {
+			"wrong": "Für jede Textsorte dieselbe Entfaltung nutzen",
+			"explanation": "Die Entfaltung wird nach Schreibziel und Textsorte gewählt; verschiedene Sorten verlangen verschiedene Entfaltungen."
+		},
+		"cases": [
+			{
+				"prompt": "Welche Entfaltung eignet sich für eine Entscheidungsfindung mit Pro und Contra?",
+				"options": [
+					"Die dialektische Entfaltung",
+					"Die assoziative Entfaltung",
+					"Gar keine Entfaltung"
+				],
+				"answer": "Die dialektische Entfaltung",
+				"feedback": "Die dialektische Entfaltung stellt Pro und Contra gegenüber und mündet in eine Abwägung."
+			},
+			{
+				"prompt": "Was verknüpft essayistisches Schreiben?",
+				"options": [
+					"Informieren, Argumentieren und Erzählen in assoziativer Entfaltung.",
+					"Nur wörtliche Zitate.",
+					"Nur eine lineare Aufzählung."
+				],
+				"answer": "Informieren, Argumentieren und Erzählen in assoziativer Entfaltung.",
+				"feedback": "Der Essay verknüpft die Grundformen assoziativ und reflektiert eine eigene Perspektive."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Entfalte die Frage nach dem Handyverbot dialektisch und aspektorientiert und erkläre, welche Entfaltung welchem Schreibziel dient.",
+				"model": "Dialektisch: Pro (Ablenkung sinkt), Contra (Medienkompetenz statt Verbot), Abwägung (Regel statt Verbot). Das dient einer Entscheidungsfindung. Aspektorientiert: Ablenkung, Chancengleichheit, Medienkompetenz als drei Perspektiven. Das dient einer differenzierten Betrachtung ohne vorschnelles Urteil. Die dialektische Entfaltung zielt auf Entscheidung, die aspektorientierte auf Differenzierung.",
+				"criteria": [
+					"Zwei Entfaltungen durchgeführt",
+					"Je Schreibziel zugeordnet",
+					"Textsortengerechte Wahl"
+				]
+			},
+			"2": {
+				"prompt": "Erörtere, warum die Entfaltung das Schreibziel prägt, und beurteile, wann eine assoziative Entfaltung einer linearen vorzuziehen ist.",
+				"model": "Die Entfaltung prägt das Schreibziel, weil sie bestimmt, wie der Gedanke sich entwickelt und welche Wirkung der Text hat: dialektisch entscheidet, aspektorientiert differenziert, assoziativ erkundet. Eine assoziative Entfaltung ist einer linearen vorzuziehen, wenn das Ziel nicht eine feste These ist, sondern eine suchende, persönliche Reflexion, die Umwege und Perspektiven zulässt — etwa im Essay. Mein Urteil: Die Entfaltung ist nicht beliebig, sondern folgt dem Ziel; assoziativ eignet sich, wo Erkunden statt Entscheiden gefragt ist.",
+				"criteria": [
+					"Prägung durch Entfaltung erklärt",
+					"Assoziativ gegen linear beurteilt",
+					"Zielbezogene Wahl"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Vier Entfaltungen",
+			"steps": [
+				{
+					"label": "Dialektisch",
+					"text": "Pro und Contra",
+					"detail": "Die dialektische Entfaltung mündet in eine Abwägung.",
+					"blocks": [
+						{
+							"text": "Pro",
+							"label": "These",
+							"tone": "subject"
+						},
+						{
+							"text": "Contra und Abwägung",
+							"label": "Antithese",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Aspektorientiert",
+					"text": "mehrere Perspektiven",
+					"detail": "Die aspektorientierte Entfaltung betrachtet mehrere Seiten.",
+					"blocks": [
+						{
+							"text": "Ablenkung",
+							"label": "Aspekt",
+							"tone": "subject"
+						},
+						{
+							"text": "Fairness",
+							"label": "Aspekt",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Assoziativ",
+					"text": "essayistisch erkunden",
+					"detail": "Die assoziative Entfaltung verknüpft suchend.",
+					"blocks": [
+						{
+							"text": "Beobachtung",
+							"label": "Ausgang",
+							"tone": "subject"
+						},
+						{
+							"text": "Umwege",
+							"label": "Erkundung",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Thema entfalten",
+						"label": "Ausgangsfrage",
+						"tone": "detail"
+					}
+				]
+			}
+		},
+		"lehrplan": "D12 · 3.2"
+	},
+	{
+		"id": "d12-informieren-definieren",
+		"stage": "schreiben",
+		"title": "Informierende Texte schreiben und Begriffe definieren",
+		"skill": "Verfasse informierende Texte über domänenspezifische Themen, definiere Begriffe und erkläre Sachverhalte adressaten- und textsortengerecht.",
+		"bindings": [
+			"3.2"
+		],
+		"paragraphs": [
+			"Ein informierender Text stellt einen domänenspezifischen Sachverhalt eigenständig und kohärent dar: Du definierst Begriffe, erklärst Zusammenhänge und formulierst dem Schreibziel, Adressaten, der Textsorte und dem Anlass entsprechend. Eine Definition bestimmt einen Begriff durch Oberbegriff und unterscheidende Merkmale (Genus proximum und Differentia specifica). Der Text nutzt eigene Kenntnisse und recherchierte Materialien und gelangt zu einer eigenständigen Darstellung statt zu einer bloßen Sammlung.",
+			"Beispiel: Für einen informierenden Text über Framing definierst du: „Framing ist die sprachliche Rahmung eines Sachverhalts, die eine bestimmte Deutung nahelegt.“ Oberbegriff: sprachliche Rahmung; Merkmal: nahegelegte Deutung. Dann erklärst du den Unterschied zu Agenda-Setting und gibst ein Beispiel. So wird der Begriff präzise und der Sachverhalt für den Adressaten verständlich."
+		],
+		"material": "Informationsauftrag:\n„Schreibe einen informierenden Text über Framing für Mitschüler. Definiere den Begriff durch Oberbegriff und Merkmal, erkläre den Unterschied zu Agenda-Setting und gib ein Beispiel.“",
+		"materialLabel": "Informationsauftrag",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Verfasse informierende Texte eigenständig und kohärent, definiere Begriffe durch Oberbegriff und Merkmal und erkläre Sachverhalte adressatengerecht.",
+		"check": {
+			"wrong": "Begriffe ohne Oberbegriff und Merkmal definieren",
+			"explanation": "Eine Definition bestimmt einen Begriff durch Oberbegriff und unterscheidende Merkmale; ohne beides bleibt sie unpräzise."
+		},
+		"cases": [
+			{
+				"prompt": "Wie ist eine präzise Definition aufgebaut?",
+				"options": [
+					"Durch Oberbegriff und unterscheidende Merkmale.",
+					"Durch eine Aufzählung von Beispielen ohne Begriff.",
+					"Durch eine bloße Wiederholung des Wortes."
+				],
+				"answer": "Durch Oberbegriff und unterscheidende Merkmale.",
+				"feedback": "Genus proximum (Oberbegriff) und Differentia specifica (Merkmal) bestimmen den Begriff präzise."
+			},
+			{
+				"prompt": "Was kennzeichnet einen guten informierenden Text?",
+				"options": [
+					"Eine eigenständige, kohärente Darstellung, adressaten- und textsortengerecht.",
+					"Eine bloße Sammlung von Zitaten ohne Ordnung.",
+					"Eine persuasive Werbung ohne Information."
+				],
+				"answer": "Eine eigenständige, kohärente Darstellung, adressaten- und textsortengerecht.",
+				"feedback": "Der informierende Text erklärt eigenständig und kohärent für den Adressaten."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Schreibe einen informierenden Absatz über Framing mit einer Definition durch Oberbegriff und Merkmal, einer Abgrenzung und einem Beispiel.",
+				"model": "Framing ist die sprachliche Rahmung eines Sachverhalts, die eine bestimmte Deutung nahelegt (Oberbegriff: Rahmung; Merkmal: nahegelegte Deutung). Anders als Agenda-Setting, das bestimmt, welche Themen sichtbar werden, prägt Framing, wie ein Thema gedeutet wird. Beispiel: „Steuerlast“ rahmt als Belastung, „Steuerbeitrag“ als gemeinsamen Beitrag. So wird der Begriff präzise und für Mitschüler verständlich.",
+				"criteria": [
+					"Definition durch Oberbegriff und Merkmal",
+					"Abgrenzung zu Agenda-Setting",
+					"Beispiel und Adressatenbezug"
+				]
+			},
+			"2": {
+				"prompt": "Erörtere, warum ein informierender Text eigenständig und kohärent sein muss statt eine Materialsammlung, und beurteile die Rolle der Definition.",
+				"model": "Ein informierender Text muss eigenständig und kohärent sein, weil er einen Sachverhalt erklären soll, nicht nur Material anhäufen; ohne eigene Ordnung bleibt er unverständlich. Die Definition spielt eine Schlüsselrolle, weil sie den zentralen Begriff präzise festlegt und die Grundlage der Erklärung bildet. Mein Urteil: Die Definition ist das Fundament, die kohärente Darstellung das Gebäude; ohne beide bleibt der Text eine bloße Sammlung ohne Erkenntniswert.",
+				"criteria": [
+					"Eigenständigkeit und Kohärenz begründet",
+					"Rolle der Definition",
+					"Abgrenzung zur Materialsammlung"
+				]
+			}
+		},
+		"visual": {
+			"kind": "chart",
+			"title": "Bausteine der Information",
+			"chart": {
+				"unit": "Anteil (Prozent)",
+				"max": 100,
+				"ticks": [
+					0,
+					50,
+					100
+				],
+				"bars": [
+					{
+						"label": "Definition",
+						"value": 30
+					},
+					{
+						"label": "Erklärung",
+						"value": 40
+					},
+					{
+						"label": "Beispiel",
+						"value": 20
+					},
+					{
+						"label": "Abgrenzung",
+						"value": 10
+					}
+				],
+				"emphasis": [
+					[
+						0
+					],
+					[
+						1
+					],
+					[
+						2,
+						3
+					]
+				]
+			},
+			"steps": [
+				{
+					"label": "Definition",
+					"text": "Begriff bestimmen",
+					"detail": "Die Definition legt den Begriff durch Oberbegriff und Merkmal fest.",
+					"blocks": [
+						{
+							"text": "Oberbegriff",
+							"label": "Genus",
+							"tone": "subject"
+						},
+						{
+							"text": "Merkmal",
+							"label": "Differentia",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Erklärung",
+					"text": "Zusammenhang",
+					"detail": "Die Erklärung erschließt den Sachverhalt kohärent.",
+					"blocks": [
+						{
+							"text": "Zusammenhang",
+							"label": "Erklärung",
+							"tone": "subject"
+						},
+						{
+							"text": "kohärent",
+							"label": "Ordnung",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Beispiel",
+					"text": "veranschaulichen",
+					"detail": "Beispiel und Abgrenzung machen den Begriff greifbar.",
+					"blocks": [
+						{
+							"text": "Steuerlast",
+							"label": "Beispiel",
+							"tone": "subject"
+						},
+						{
+							"text": "Abgrenzung",
+							"label": "Präzision",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "informieren",
+						"label": "Ausgangsfrage",
+						"tone": "detail"
+					}
+				]
+			}
+		},
+		"lehrplan": "D12 · 3.2"
+	},
+	{
+		"id": "d12-sachtextanalyse-schreiben",
+		"stage": "schreiben",
+		"title": "Anspruchsvolle pragmatische Texte schriftlich analysieren",
+		"skill": "Analysiere anspruchsvolle pragmatische Texte schriftlich, indem du über Inhalt, Struktur, argumentative Gestaltung und Sprache informierst und Aspekte argumentativ erläuterst.",
+		"bindings": [
+			"3.2"
+		],
+		"paragraphs": [
+			"Die schriftliche Sachtextanalyse informiert über Inhalt, Struktur, argumentative Gestaltung und Besonderheiten von Sprache und Stil und erläutert Überlegungen zu einzelnen Aspekten und deren Zusammenwirken argumentativ. Du berücksichtigst Adressatenbezug, kontextuelle Einbettung und Intention und vergleichst ggf. mit anderen Texten. Die Analyse ist kein Nacherzählen, sondern eine begründete Untersuchung, die zeigt, wie der Text wirkt und warum.",
+			"Beispiel: Eine Analyse eines Kommentars zum digitalen Lernen stellt die These vor, untersucht die Argumentation (Gegenüberstellung, Belege), die Sprache (wertende Adjektive, rhetorische Frage) und den Adressatenbezug (Anekdote) und erläutert argumentativ, wie diese Mittel die persuasive Intention tragen. Ein Vergleich mit einem zweiten Kommentar schärft die Untersuchung."
+		],
+		"material": "Analyseauftrag:\n„Analysiere einen Kommentar zum digitalen Lernen schriftlich: Inhalt, Struktur, Argumentation, Sprache, Adressat und Intention. Erläutere das Zusammenwirken argumentativ und vergleiche mit einem zweiten Text.“",
+		"materialLabel": "Analyseauftrag",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Analysiere pragmatische Texte schriftlich über Inhalt, Struktur, Argumentation und Sprache und erläutere ihr Zusammenwirken argumentativ, auch im Vergleich.",
+		"check": {
+			"wrong": "Die Analyse als Nacherzählung des Inhalts führen",
+			"explanation": "Die Sachtextanalyse untersucht begründet, wie der Text wirkt, und erläutert das Zusammenwirken der Mittel argumentativ, statt nur nachzuerzählen."
+		},
+		"cases": [
+			{
+				"prompt": "Was unterscheidet eine schriftliche Sachtextanalyse von einer Inhaltsangabe?",
+				"options": [
+					"Sie untersucht begründet das Zusammenwirken der Mittel und erläutert es argumentativ.",
+					"Sie erzählt den Inhalt ausführlicher nach.",
+					"Sie verzichtet auf jede Untersuchung."
+				],
+				"answer": "Sie untersucht begründet das Zusammenwirken der Mittel und erläutert es argumentativ.",
+				"feedback": "Die Analyse zeigt, wie und warum der Text wirkt, statt nur den Inhalt wiederzugeben."
+			},
+			{
+				"prompt": "Was gehört in eine schriftliche Sachtextanalyse?",
+				"options": [
+					"Inhalt, Struktur, Argumentation, Sprache, Adressat und Intention.",
+					"Nur die Wortzahl.",
+					"Nur eine persönliche Meinung ohne Textbezug."
+				],
+				"answer": "Inhalt, Struktur, Argumentation, Sprache, Adressat und Intention.",
+				"feedback": "Die Analyse erfasst die Aspekte und ihr Zusammenwirken am Text."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Schreibe eine Analyse eines Kommentars mit Einleitung, Untersuchung der Aspekte und einer argumentativen Erläuterung des Zusammenwirkens.",
+				"model": "Einleitung: Der Kommentar zum digitalen Lernen will für Medienkompetenz überzeugen. Untersuchung: Die These wird durch eine Gegenüberstellung von Chancen und Risiken gestützt; wertende Adjektive und eine rhetorische Frage lenken Zustimmung; die Anekdote schafft Adressatennähe. Erläuterung: Die Mittel wirken zusammen, weil die Nähe der Anekdote die Gegenüberstellung glaubwürdig macht und die Frage den Appell vorbereitet; so trägt die Gestaltung die persuasive Intention. Die Analyse zeigt das Wie und Warum, nicht nur den Inhalt.",
+				"criteria": [
+					"Einleitung und Untersuchung der Aspekte",
+					"Argumentative Erläuterung des Zusammenwirkens",
+					"Textbelege statt Nacherzählung"
+				]
+			},
+			"2": {
+				"prompt": "Vergleiche zwei Kommentare zum selben Thema schriftlich und erörtere, wie der Vergleich die Analyse vertieft.",
+				"model": "Kommentar A rahmt digitales Lernen als Chance, Kommentar B als Risiko; beide nutzen Anekdoten, aber A mit zustimmender, B mit warnender Wertung. Der Vergleich zeigt, dass die Mittel gleich sind, die Intention aber verschieden wirkt: A überzeugt für Nutzung, B vor Nutzung. Der Vergleich vertieft die Analyse, weil er die Wirkung der Mittel im Kontrast sichtbar macht und die eigene Position schärft. Ohne Vergleich bliebe die Untersuchung bei einem Text stehen.",
+				"criteria": [
+					"Zwei Texte schriftlich verglichen",
+					"Vertiefung durch Vergleich erklärt",
+					"Eigene Position geschärft"
+				]
+			}
+		},
+		"visual": {
+			"kind": "sentence",
+			"title": "Aufbau der schriftlichen Analyse",
+			"steps": [
+				{
+					"label": "Einleitung",
+					"text": "Text und These",
+					"detail": "Die Einleitung nennt Text, Thema und Intention.",
+					"blocks": [
+						{
+							"text": "Kommentar",
+							"label": "Text",
+							"tone": "subject"
+						},
+						{
+							"text": "These",
+							"label": "Intention",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Untersuchung",
+					"text": "Aspekte am Text",
+					"detail": "Die Untersuchung erfasst Argumentation, Sprache und Adressat.",
+					"blocks": [
+						{
+							"text": "Argumentation",
+							"label": "Aspekt",
+							"tone": "subject"
+						},
+						{
+							"text": "Sprache",
+							"label": "Aspekt",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Erläuterung",
+					"text": "Zusammenwirken",
+					"detail": "Die Erläuterung zeigt argumentativ, wie die Mittel wirken.",
+					"blocks": [
+						{
+							"text": "Zusammenwirken",
+							"label": "Erläuterung",
+							"tone": "subject"
+						},
+						{
+							"text": "Wirkung",
+							"label": "Ziel",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Analyse schreiben",
+						"label": "Ausgangslage",
+						"tone": "detail"
+					}
+				]
+			}
+		},
+		"lehrplan": "D12 · 3.2"
+	},
+	{
+		"id": "d12-literatur-interpretieren",
+		"stage": "schreiben",
+		"title": "Anspruchsvolle literarische Texte schriftlich interpretieren",
+		"skill": "Interpretiere literarische Texte schriftlich mit Deutungshypothese, begründe sie argumentativ und beziehe Kontextwissen und Textvergleich ein.",
+		"bindings": [
+			"3.2"
+		],
+		"paragraphs": [
+			"Die schriftliche Interpretation informiert differenziert über Inhalt, Aufbau, Sprache, Stil und gattungsspezifische Mittel, formuliert eine Deutungshypothese und begründet sie argumentativ am Text. Du erläuterst Überlegungen zu einzelnen Aspekten und deren Zusammenwirken, beziehst geeignetes Kontextwissen ein und vergleichst ggf. literarische Texte (auch Film, Graphic Novel) an passenden Kriterien. Die Interpretation ist eine begründete Deutung, keine Nacherzählung und keine freie Assoziation.",
+			"Beispiel: Eine Interpretation der „Mondnacht“ formuliert die Hypothese, das Gedicht deute Sehnsucht als Bewegung der Seele zu einem transzendenten Zuhause. Sie begründet das am Naturbild (Himmel küsst Erde), an der Form (volksliedhafte Strophe) und am Klang und bezieht Kontextwissen zur Romantik ein. Ein Vergleich mit einem anderen Sehnsuchtsgedicht schärft die Deutung."
+		],
+		"material": "Interpretationsauftrag:\n„Interpretiere Eichendorffs Mondnacht schriftlich: Deutungshypothese, Begründung an Inhalt, Form und Sprache, Kontextwissen zur Romantik und ein Vergleich.“",
+		"materialLabel": "Interpretationsauftrag",
+		"sourceIds": [
+			"lehrplan",
+			"eichendorff-mondnacht"
+		],
+		"takeaway": "Interpretiere literarische Texte schriftlich mit einer am Text begründeten Deutungshypothese, Kontextwissen und ggf. Textvergleich.",
+		"check": {
+			"wrong": "Die Interpretation als freie Assoziation ohne Textbezug führen",
+			"explanation": "Die Interpretation begründet eine Deutungshypothese argumentativ am Text; freie Assoziation ohne Textbezug ist keine Interpretation."
+		},
+		"cases": [
+			{
+				"prompt": "Was ist das Zentrum einer schriftlichen Interpretation?",
+				"options": [
+					"Eine am Text begründete Deutungshypothese.",
+					"Eine Nacherzählung des Inhalts.",
+					"Eine freie Assoziation ohne Textbezug."
+				],
+				"answer": "Eine am Text begründete Deutungshypothese.",
+				"feedback": "Die Interpretation formuliert eine Deutung und begründet sie argumentativ am Text."
+			},
+			{
+				"prompt": "Was bezieht eine Interpretation ein?",
+				"options": [
+					"Inhalt, Aufbau, Sprache, gattungsspezifische Mittel und Kontextwissen.",
+					"Nur die Biografie des Autors ohne Text.",
+					"Nur eine Inhaltsangabe."
+				],
+				"answer": "Inhalt, Aufbau, Sprache, gattungsspezifische Mittel und Kontextwissen.",
+				"feedback": "Die Interpretation erfasst das Zusammenwirken der Aspekte und stützt sich auf Kontextwissen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Schreibe eine Interpretation der „Mondnacht“ mit Deutungshypothese, Begründung an Form und Sprache und Kontextwissen zur Romantik.",
+				"model": "Hypothese: Die „Mondnacht“ deutet Sehnsucht als Bewegung der Seele zu einem transzendenten Zuhause. Begründung: Das Naturbild (Himmel küsst Erde, Blütenschimmer) beseelt die Welt; die volksliedhafte Strophe und der weiche Klang tragen die ruhige Sehnsucht; die Seele spannt ihre Flügel aus und fliegt „als flöge sie nach Haus“. Kontext: Die Romantik setzt Sehnsucht und Subjektivität gegen die Formstrenge der Klassik; das Gedicht macht diese Sehnsucht hörbar, ohne sie einzulösen. Die Deutung ist am Text begründet.",
+				"criteria": [
+					"Deutungshypothese formuliert",
+					"An Form und Sprache begründet",
+					"Kontextwissen zur Romantik einbezogen"
+				]
+			},
+			"2": {
+				"prompt": "Vergleiche die „Mondnacht“ mit einem anderen Sehnsuchtsgedicht und erörtere, wie der Vergleich die Interpretation vertieft.",
+				"model": "Ich vergleiche die „Mondnacht“ mit einem anderen Sehnsuchtsgedicht, das Sehnsucht als Schmerz statt als ruhige Bewegung deutet. Der Vergleich zeigt, dass Eichendorffs Sehnsucht getragen und offen ist („als flöge sie nach Haus“), während das andere Gedicht Sehnsucht als unerfüllbaren Schmerz fasst. Der Vergleich vertieft die Interpretation, weil er die besondere Prägung der romantischen Sehnsucht bei Eichendorff im Kontrast sichtbar macht und die Deutungshypothese schärft.",
+				"criteria": [
+					"Zwei Gedichte verglichen",
+					"Vertiefung durch Vergleich erklärt",
+					"Deutung geschärft"
+				]
+			}
+		},
+		"visual": {
+			"kind": "outline",
+			"title": "Aufbau der Interpretation",
+			"steps": [
+				{
+					"label": "Einleitung",
+					"text": "Hypothese",
+					"detail": "Die Einleitung nennt Text und Deutungshypothese.",
+					"blocks": [
+						{
+							"text": "Einleitung",
+							"label": "1",
+							"tone": "depth-0"
+						},
+						{
+							"text": "Deutungshypothese",
+							"label": "1.1",
+							"tone": "depth-1"
+						}
+					]
+				},
+				{
+					"label": "Hauptteil",
+					"text": "Begründung",
+					"detail": "Der Hauptteil begründet an Inhalt, Form, Sprache und Kontext.",
+					"blocks": [
+						{
+							"text": "Hauptteil",
+							"label": "2",
+							"tone": "depth-0"
+						},
+						{
+							"text": "Form und Sprache",
+							"label": "2.1",
+							"tone": "depth-1"
+						},
+						{
+							"text": "Kontext Romantik",
+							"label": "2.1.1",
+							"tone": "depth-2"
+						}
+					]
+				},
+				{
+					"label": "Schluss",
+					"text": "Deutung bündeln",
+					"detail": "Der Schluss bündelt die Deutung und ggf. den Vergleich.",
+					"blocks": [
+						{
+							"text": "Schluss",
+							"label": "3",
+							"tone": "depth-0"
+						},
+						{
+							"text": "Vergleich",
+							"label": "3.1",
+							"tone": "depth-1"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Interpretation",
+						"label": "0",
+						"tone": "depth-0"
+					}
+				]
+			}
+		},
+		"lehrplan": "D12 · 3.2"
+	},
+	{
+		"id": "d12-eroertern-kommentar-essay",
+		"stage": "schreiben",
+		"title": "Argumentierend erörtern, kommentieren und essayistisch schreiben",
+		"skill": "Verfasse argumentierende Texte in erörternden, kommentierenden oder essayistischen Formen mit passender Struktur, geprüften Argumenten und eigenem Standpunkt.",
+		"bindings": [
+			"3.2"
+		],
+		"paragraphs": [
+			"Argumentierende Texte setzt du textbezogen oder materialgestützt in erörternden, kommentierenden oder essayistischen Formen. Du strukturierst linear, antithetisch (dialektisch), aspektorientiert oder assoziativ, achtest auf logischen Zusammenhang und Textkohärenz und variierst Argumentationstypen (Fakten-, Normen-, Autoritätsargument). Du vermeidest Verallgemeinerungen, Fehlschlüsse und Pauschalurteile, gehst auf Gegenargumente ein, räumst ein und formulierst eine abwägende Schlussfolgerung mit eigenem Standpunkt.",
+			"Beispiel: Eine dialektische Erörterung zum Handyverbot stellt Pro (Ablenkung) und Contra (Medienkompetenz) gegenüber, prüft die Stichhaltigkeit der Argumente, räumt der Gegenseite Berechtigtes ein und folgert abwägend: eine Regel statt eines Verbots. Der eigene Standpunkt wird in der Abwägung sichtbar, nicht als pauschales Urteil. So vermeidest du Fehlschlüsse und überzeugst durch geprüfte Argumente."
+		],
+		"material": "Erörterungsauftrag:\n„Verfasse eine dialektische Erörterung zum Handyverbot: Pro und Contra mit geprüften Argumenten, Einräumung, Abwägung und eigenem Standpunkt. Vermeide Fehlschlüsse.“",
+		"materialLabel": "Erörterungsauftrag",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Erörtere, kommentiere und essayiere mit passender Struktur, geprüften Argumenten, Gegenargumenten, Einräumungen und einem abwägenden eigenen Standpunkt.",
+		"check": {
+			"wrong": "Die eigene Position als Pauschalurteil ohne Gegenargumente setzen",
+			"explanation": "Argumentierende Texte prüfen Argumente, gehen auf Gegenargumente ein und räumen ein; ein Pauschalurteil ohne Prüfung ist ein Fehlschluss."
+		},
+		"cases": [
+			{
+				"prompt": "Was kennzeichnet eine dialektische Erörterung?",
+				"options": [
+					"Pro und Contra werden gegenübergestellt und in einer Abwägung mit eigenem Standpunkt verbunden.",
+					"Nur die eigene Meinung wird ohne Gegenargumente gesetzt.",
+					"Es gibt keine Schlussfolgerung."
+				],
+				"answer": "Pro und Contra werden gegenübergestellt und in einer Abwägung mit eigenem Standpunkt verbunden.",
+				"feedback": "Die dialektische Erörterung prüft beide Seiten und folgert abwägend."
+			},
+			{
+				"prompt": "Was ist eine Einräumung?",
+				"options": [
+					"Man erkennt Berechtigtes am Gegenargument an, ohne die eigene Position aufzugeben.",
+					"Man gibt die eigene Position vollständig auf.",
+					"Man ignoriert das Gegenargument."
+				],
+				"answer": "Man erkennt Berechtigtes am Gegenargument an, ohne die eigene Position aufzugeben.",
+				"feedback": "Die Einräumung zeigt Fairness und Differenzierung und stärkt die eigene Abwägung."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Schreibe eine dialektische Erörterung zum Handyverbot mit geprüften Pro- und Contra-Argumenten, einer Einräumung und einer abwägenden Schlussfolgerung.",
+				"model": "Pro: Handys lenken nachweislich ab und senken die Lernleistung (Faktenargument). Contra: Medienkompetenz ist wichtiger als ein Verbot, und ein Verbot löst Ungleichheit nicht (Normargument). Einräumung: Der Ablenkung ist real und ernst zu nehmen. Abwägung: Da ein Verbot die Medienkompetenz nicht fördert und Ungleichheit bestehen lässt, überwiegt das Argument für eine bewusste Nutzungsregel. Standpunkt: Eine klare Regel statt eines pauschalen Verbots. Die Argumente sind geprüft, Fehlschlüsse vermieden.",
+				"criteria": [
+					"Geprüfte Pro- und Contra-Argumente",
+					"Einräumung und Abwägung",
+					"Eigener Standpunkt ohne Pauschalurteil"
+				]
+			},
+			"2": {
+				"prompt": "Erörtere den Unterschied zwischen Erörterung, Kommentar und Essay und beurteile, wann welche Form angemessen ist.",
+				"model": "Die Erörterung prüft systematisch Pro und Contra und zielt auf eine begründete Entscheidung; der Kommentar vertritt eine zugespitzte Position mit Wertung; der Essay erkundet assoziativ eine persönliche Perspektive. Angemessen ist die Erörterung bei Entscheidungsfragen, der Kommentar bei der öffentlichen Positionierung, der Essay bei der suchenden Reflexion. Mein Urteil: Die Form folgt dem Ziel — wer entscheiden will, erörtert; wer positionieren will, kommentiert; wer erkunden will, essayiert. Die Wahl ist keine Geschmacksfrage, sondern eine Frage des Schreibziels.",
+				"criteria": [
+					"Drei Formen unterschieden",
+					"Angemessenheit am Ziel",
+					"Begründetes Urteil"
+				]
+			}
+		},
+		"visual": {
+			"kind": "timeline",
+			"title": "Dialektische Erörterung",
+			"timeline": {
+				"points": [
+					"Pro",
+					"Contra",
+					"Einräumung",
+					"Abwägung"
+				],
+				"active": [
+					0,
+					1,
+					3
+				]
+			},
+			"steps": [
+				{
+					"label": "Pro",
+					"text": "Argument prüfen",
+					"detail": "Das Pro-Argument wird mit Beleg geprüft.",
+					"blocks": [
+						{
+							"text": "Ablenkung",
+							"label": "Pro",
+							"tone": "subject"
+						},
+						{
+							"text": "Faktenargument",
+							"label": "Beleg",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Contra",
+					"text": "Gegenargument",
+					"detail": "Das Contra-Argument wird geprüft und eingeräumt.",
+					"blocks": [
+						{
+							"text": "Medienkompetenz",
+							"label": "Contra",
+							"tone": "subject"
+						},
+						{
+							"text": "Einräumung",
+							"label": "Fairness",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Abwägung",
+					"text": "eigener Standpunkt",
+					"detail": "Die Abwägung folgert mit eigenem Standpunkt.",
+					"blocks": [
+						{
+							"text": "Regel statt Verbot",
+							"label": "Standpunkt",
+							"tone": "subject"
+						},
+						{
+							"text": "abwägend",
+							"label": "Schluss",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Streitfrage",
+						"label": "Ausgangslage",
+						"tone": "detail"
+					}
+				]
+			}
+		},
+		"lehrplan": "D12 · 3.2"
+	},
+	{
+		"id": "d12-ueberarbeiten-kriterien",
+		"stage": "schreiben",
+		"title": "Texte kriteriengeleitet überarbeiten",
+		"skill": "Beurteile, überarbeite und gestalte eigene und fremde Texte kriteriengeleitet selbstständig mit Blick auf Kohärenz, Korrektheit, Stil und Präzision.",
+		"bindings": [
+			"3.3"
+		],
+		"paragraphs": [
+			"Überarbeiten heißt, einen Text kriteriengeleitet zu beurteilen und zu verbessern: inhaltlich-semantischer und gedanklich-logischer Zusammenhang (Kohärenz), sprachliche Korrektheit, stilistische Gewandtheit und Präzision der Darstellung. Du prüfst eigene und fremde Texte selbstständig mit Blick auf das Schreibziel, nicht nur nach Gefühl. Kriterien machen die Überarbeitung systematisch: Trägt die Argumentation? Ist die Sprache präzise? Stimmt die Gliederung? So wird der Text besser, statt nur anders.",
+			"Beispiel: Du überarbeitest eine Erörterung. Kriterium Kohärenz: Die Abwägung folgt nicht aus den Argumenten — du ergänzt die logische Verknüpfung. Kriterium Präzision: „viele Schüler“ ist vage — du ersetzt es durch eine belegte Aussage. Kriterium Stil: ein verschachtelter Satz wird aufgelöst. Die kriteriengeleitete Überarbeitung verbessert gezielt, statt den Text beliebig umzuschreiben."
+		],
+		"material": "Überarbeitungsauftrag:\n„Überarbeite eine Erörterung nach den Kriterien Kohärenz, Präzision und Stil. Benenne je einen Mangel und die Verbesserung.“",
+		"materialLabel": "Überarbeitungsauftrag",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Überarbeite Texte kriteriengeleitet nach Kohärenz, Korrektheit, Stil und Präzision mit Blick auf das Schreibziel, statt nur nach Gefühl.",
+		"check": {
+			"wrong": "Den Text nur nach Gefühl beliebig umschreiben",
+			"explanation": "Überarbeiten ist kriteriengeleitet und zielbezogen; beliebiges Umschreiben nach Gefühl verbessert nicht systematisch."
+		},
+		"cases": [
+			{
+				"prompt": "Was prüft das Kriterium Kohärenz bei der Überarbeitung?",
+				"options": [
+					"Den inhaltlich-semantischen und gedanklich-logischen Zusammenhang.",
+					"Nur die Rechtschreibung.",
+					"Nur die Länge der Sätze."
+				],
+				"answer": "Den inhaltlich-semantischen und gedanklich-logischen Zusammenhang.",
+				"feedback": "Kohärenz prüft, ob der Gedanke logisch zusammenhält, nicht nur die Oberfläche."
+			},
+			{
+				"prompt": "Was zeigt eine kriteriengeleitete Überarbeitung?",
+				"options": [
+					"Sie verbessert gezielt nach Kohärenz, Präzision und Stil mit Blick auf das Schreibziel.",
+					"Sie schreibt den Text beliebig um.",
+					"Sie verändert nur die Schriftart."
+				],
+				"answer": "Sie verbessert gezielt nach Kohärenz, Präzision und Stil mit Blick auf das Schreibziel.",
+				"feedback": "Kriterien machen die Überarbeitung systematisch und zielbezogen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Überarbeite eine Erörterung nach drei Kriterien und benenne je einen Mangel und die konkrete Verbesserung.",
+				"model": "Kohärenz: Die Abwägung folgt nicht aus den Argumenten — ich ergänze die logische Verknüpfung („Da ein Verbot Medienkompetenz nicht fördert, überwiegt …“). Präzision: „viele Schüler“ ist vage — ich ersetze es durch eine belegte Aussage. Stil: ein verschachtelter Satz wird in zwei klare Sätze aufgelöst. Jede Verbesserung ist am Kriterium begründet und verbessert den Text gezielt.",
+				"criteria": [
+					"Drei Kriterien angewandt",
+					"Je Mangel und Verbesserung benannt",
+					"Zielbezogene Überarbeitung"
+				]
+			},
+			"2": {
+				"prompt": "Erörtere, warum kriteriengeleitete Überarbeitung wirksamer ist als Überarbeitung nach Gefühl, und beurteile die Reihenfolge der Kriterien.",
+				"model": "Kriteriengeleitete Überarbeitung ist wirksamer, weil sie systematisch prüft statt zufällig zu ändern, und weil sie die Verbesserung am Schreibziel ausrichtet. Die Reihenfolge: zuerst Kohärenz und Inhalt (trägt der Gedanke?), dann Präzision und Korrektheit, zuletzt Stil und Oberfläche. Wer zuerst den Stil poliert, bevor die Logik steht, verschönert einen möglicherweise untragfähigen Text. Mein Urteil: Die Reihenfolge folgt der Tiefe — erst das Denken, dann die Sprache, dann die Oberfläche.",
+				"criteria": [
+					"Wirksamkeit der Kriterien begründet",
+					"Reihenfolge der Kriterien",
+					"Tiefe vor Oberfläche"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Kriterien der Überarbeitung",
+			"steps": [
+				{
+					"label": "Kohärenz",
+					"text": "Gedanke trägt",
+					"detail": "Zuerst prüfst du den gedanklich-logischen Zusammenhang.",
+					"blocks": [
+						{
+							"text": "Abwägung folgt",
+							"label": "Kohärenz",
+							"tone": "subject"
+						},
+						{
+							"text": "Logik",
+							"label": "Zusammenhang",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Präzision",
+					"text": "Aussage stimmt",
+					"detail": "Dann prüfst du Präzision und Korrektheit.",
+					"blocks": [
+						{
+							"text": "vage ersetzen",
+							"label": "Präzision",
+							"tone": "subject"
+						},
+						{
+							"text": "belegen",
+							"label": "Korrektheit",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Stil",
+					"text": "Darstellung glätten",
+					"detail": "Zuletzt prüfst du Stil und Oberfläche.",
+					"blocks": [
+						{
+							"text": "Satz auflösen",
+							"label": "Stil",
+							"tone": "subject"
+						},
+						{
+							"text": "Gewandtheit",
+							"label": "Oberfläche",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Text überarbeiten",
+						"label": "Ausgangsfrage",
+						"tone": "detail"
+					}
+				]
+			}
+		},
+		"lehrplan": "D12 · 3.3"
+	},
+	{
+		"id": "d12-ueberarbeiten-team-digital",
+		"stage": "schreiben",
+		"title": "Überarbeitungsprozesse im Team und digital gestalten",
+		"skill": "Nutze geeignete, auch digitale Methoden der Überarbeitung, überarbeite im Team und reflektiere Überarbeitungsprozesse mit Blick auf die Verbesserung.",
+		"bindings": [
+			"3.3"
+		],
+		"paragraphs": [
+			"Überarbeitung geschieht auch im Team und mit digitalen Methoden: Kommentare, Änderungsverfolgung, gemeinsame Dokumente und Feedbackrunden machen den Prozess transparent und kollaborativ. Du überarbeitest Texte im Team, gibst und nimmst kriteriengeleitetes Feedback und reflektierst den Prozess mit Blick auf die Verbesserung des Schreibprodukts. Digitale Werkzeuge erlauben asynchrone Zusammenarbeit und nachvollziehbare Änderungen, ersetzen aber nicht das begründete Feedback.",
+			"Beispiel: In einer Feedbackrunde liest eine Partnerin deine Erörterung und kommentiert kriteriengeleitet: „Die Abwägung folgt nicht aus den Argumenten“ (Kohärenz). Du nimmst das Feedback an, prüfst es und überarbeitest. Die Änderungsverfolgung macht sichtbar, was sich geändert hat. Die Reflexion fragt: Hat die Überarbeitung den Text verbessert, und war das Feedback begründet? So wird der Prozess selbst zum Lerngegenstand."
+		],
+		"material": "Team-Auftrag:\n„Überarbeite eine Erörterung im Team mit digitalem Kommentar und Änderungsverfolgung. Gib kriteriengeleitetes Feedback, prüfe es und reflektiere den Prozess.“",
+		"materialLabel": "Team-Auftrag",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Nutze digitale Methoden und Teamfeedback zur Überarbeitung und reflektiere den Prozess mit Blick auf die Verbesserung des Schreibprodukts.",
+		"check": {
+			"wrong": "Feedback ungeprüft übernehmen oder ablehnen",
+			"explanation": "Feedback wird kriteriengeleitet gegeben, geprüft und begründet angenommen oder abgelehnt; ungeprüftes Übernehmen oder Ablehnen verbessert nicht."
+		},
+		"cases": [
+			{
+				"prompt": "Was leistet die Änderungsverfolgung bei der Teamüberarbeitung?",
+				"options": [
+					"Sie macht Änderungen nachvollziehbar und den Prozess transparent.",
+					"Sie verbessert den Text automatisch ohne Feedback.",
+					"Sie ersetzt das begründete Feedback."
+				],
+				"answer": "Sie macht Änderungen nachvollziehbar und den Prozess transparent.",
+				"feedback": "Die Änderungsverfolgung zeigt, was sich geändert hat, und macht den Prozess nachvollziehbar."
+			},
+			{
+				"prompt": "Wie gehst du mit Feedback um?",
+				"options": [
+					"Du prüfst es kriteriengeleitet und nimmst es begründet an oder lehnst es ab.",
+					"Du übernimmst jedes Feedback ungeprüft.",
+					"Du lehnst jedes Feedback ab."
+				],
+				"answer": "Du prüfst es kriteriengeleitet und nimmst es begründet an oder lehnst es ab.",
+				"feedback": "Feedback wird geprüft und begründet bewertet, statt ungeprüft übernommen oder abgelehnt."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Gib einer Partnerin kriteriengeleitetes Feedback zu einer Erörterung, prüfe ihr Feedback zu deinem Text und reflektiere den Überarbeitungsprozess.",
+				"model": "Mein Feedback: „Die Abwägung folgt nicht aus den Argumenten“ (Kohärenz) und „‚viele Schüler‘ ist vage“ (Präzision). Feedback zu meinem Text: Die Einleitung nennt die Streitfrage nicht klar — ich prüfe das und stimme zu, weil die Frage tatsächlich fehlt. Reflexion: Die Überarbeitung hat die Logik und Präzision verbessert; das begründete Feedback war wirksamer als ein bloßes Gefühl. Der Prozess selbst zeigt, wie Kriterien die Verbesserung tragen.",
+				"criteria": [
+					"Kriteriengeleitetes Feedback gegeben",
+					"Feedback geprüft und bewertet",
+					"Prozess reflektiert"
+				]
+			},
+			"2": {
+				"prompt": "Erörtere, warum die Reflexion des Überarbeitungsprozesses selbst ein Lerngegenstand ist, und beurteile den Nutzen digitaler Kollaboration.",
+				"model": "Die Reflexion des Prozesses ist ein Lerngegenstand, weil sie zeigt, welche Kriterien und welches Feedback die Verbesserung getragen haben; man lernt nicht nur den besseren Text, sondern das bessere Überarbeiten. Digitale Kollaboration nutzt, weil sie asynchrone Zusammenarbeit, nachvollziehbare Änderungen und gemeinsames Feedback erlaubt. Ihre Grenze: Sie ersetzt nicht das begründete Urteil. Mein Urteil: Der Prozess ist so wichtig wie das Produkt, und digitale Werkzeuge machen ihn transparent, ohne das Denken zu ersetzen.",
+				"criteria": [
+					"Reflexion als Lerngegenstand erklärt",
+					"Nutzen digitaler Kollaboration",
+					"Grenze und Urteil"
+				]
+			}
+		},
+		"visual": {
+			"kind": "timeline",
+			"title": "Teamüberarbeitung",
+			"timeline": {
+				"points": [
+					"Feedback geben",
+					"prüfen",
+					"überarbeiten",
+					"reflektieren"
+				],
+				"active": [
+					0,
+					1,
+					3
+				]
+			},
+			"steps": [
+				{
+					"label": "Feedback",
+					"text": "kriteriengeleitet",
+					"detail": "Feedback wird an Kriterien gegeben und genommen.",
+					"blocks": [
+						{
+							"text": "Kohärenz",
+							"label": "Kriterium",
+							"tone": "subject"
+						},
+						{
+							"text": "Präzision",
+							"label": "Kriterium",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Prüfen",
+					"text": "begründet bewerten",
+					"detail": "Feedback wird geprüft und begründet bewertet.",
+					"blocks": [
+						{
+							"text": "annehmen",
+							"label": "Prüfung",
+							"tone": "subject"
+						},
+						{
+							"text": "ablehnen",
+							"label": "Begründung",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Reflexion",
+					"text": "Prozess lernen",
+					"detail": "Die Reflexion macht den Prozess zum Lerngegenstand.",
+					"blocks": [
+						{
+							"text": "Verbesserung",
+							"label": "Produkt",
+							"tone": "subject"
+						},
+						{
+							"text": "Überarbeiten lernen",
+							"label": "Prozess",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Teamarbeit",
+						"label": "Ausgangslage",
+						"tone": "detail"
+					}
+				]
+			}
+		},
+		"extension": "Führe eine digitale Feedbackrunde durch und reflektiere, welche Kriterien die Verbesserung getragen haben.",
+		"lehrplan": "D12 · 3.3"
+	}
+]

@@ -1,0 +1,175 @@
+{
+	"stages": [
+		{
+			"id": "sprechen",
+			"title": "Sprechen und Zuhören",
+			"subtitle": "Diskurs, Vortrag, Rede, Prüfungsgespräch, digitale Meinungsbildung und szenisches Spiel",
+			"icon": "sprechen"
+		},
+		{
+			"id": "lesen",
+			"title": "Lesen und Medien",
+			"subtitle": "Klassik, Romantik, Realismus, Moderne, Nachkriegszeit und Gegenwart; Gattungen, Framing und Film",
+			"icon": "lesen"
+		},
+		{
+			"id": "schreiben",
+			"title": "Schreiben",
+			"subtitle": "Kohärenz, Exzerpt und Zitat, Gliederung, Sachtextanalyse, Interpretation, Erörterung und Essay",
+			"icon": "schreiben"
+		},
+		{
+			"id": "sprache",
+			"title": "Sprache und Rechtschreibung",
+			"subtitle": "Sprachvarietäten, Sprachphilosophie, Kommunikation und Macht, Manipulation, Semantik und Normen",
+			"icon": "sprache"
+		}
+	],
+	"sources": [
+		{
+			"id": "lehrplan",
+			"label": "LehrplanPLUS · Deutsch 12/13, Gymnasium (Qualifikationsphase)",
+			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/deutsch/regulaer"
+		},
+		{
+			"id": "goethe-iphigenie",
+			"label": "Johann Wolfgang von Goethe · Iphigenie auf Tauris (1787) · Wikipedia",
+			"url": "https://de.wikipedia.org/wiki/Iphigenie_auf_Tauris"
+		},
+		{
+			"id": "schiller-maria",
+			"label": "Friedrich Schiller · Maria Stuart (1800) · Projekt Gutenberg",
+			"url": "https://projekt-gutenberg.org/authors/friedrich-schiller/books/maria-stuart/chapter/1"
+		},
+		{
+			"id": "schiller-aesthet",
+			"label": "Friedrich Schiller · Über die ästhetische Erziehung des Menschen (1795) · Wikipedia",
+			"url": "https://de.wikipedia.org/wiki/%C3%9Cber_die_%C3%A4sthetische_Erziehung_des_Menschen"
+		},
+		{
+			"id": "novalis-ofterdingen",
+			"label": "Novalis · Heinrich von Ofterdingen (1802) · Wikipedia",
+			"url": "https://de.wikipedia.org/wiki/Heinrich_von_Ofterdingen"
+		},
+		{
+			"id": "schlegel-athenaeum",
+			"label": "Friedrich Schlegel · Athenäums-Fragmente (1798) · Wikipedia",
+			"url": "https://de.wikipedia.org/wiki/Friedrich_Schlegel"
+		},
+		{
+			"id": "eichendorff-mondnacht",
+			"label": "Joseph von Eichendorff · Mondnacht (1835) · Wikisource",
+			"url": "https://de.wikisource.org/wiki/Mondnacht"
+		},
+		{
+			"id": "hoffmann-sandmann",
+			"label": "E.T.A. Hoffmann · Der Sandmann (1816) · Wikisource",
+			"url": "https://de.wikisource.org/wiki/Der_Sandmann"
+		},
+		{
+			"id": "fontane-effi",
+			"label": "Theodor Fontane · Effi Briest (1895), Kapitel 1 · Projekt Gutenberg",
+			"url": "https://projekt-gutenberg.org/authors/theodor-fontane/books/effi-briest/chapter/1"
+		},
+		{
+			"id": "hofmannsthal-chandos",
+			"label": "Hugo von Hofmannsthal · Ein Brief (Chandos-Brief, 1902) · Projekt Gutenberg",
+			"url": "https://projekt-gutenberg.org/authors/hugo-von-hofmannsthal/books/ein-brief/chapter/1"
+		},
+		{
+			"id": "kafka-verwandlung",
+			"label": "Franz Kafka · Die Verwandlung (1915) · Wikisource",
+			"url": "https://de.wikisource.org/wiki/Die_Verwandlung_(Franz_Kafka)"
+		},
+		{
+			"id": "mann-buddenbrooks",
+			"label": "Thomas Mann · Buddenbrooks (1901) · Wikipedia",
+			"url": "https://de.wikipedia.org/wiki/Buddenbrooks"
+		},
+		{
+			"id": "trakl-grodek",
+			"label": "Georg Trakl · Grodek (1914) · Wikisource",
+			"url": "https://de.wikisource.org/wiki/Grodek"
+		},
+		{
+			"id": "borchert-draussen",
+			"label": "Wolfgang Borchert · Draußen vor der Tür (1947) · Wikipedia",
+			"url": "https://de.wikipedia.org/wiki/Drau%C3%9Fen_vor_der_T%C3%BCr"
+		},
+		{
+			"id": "borchert-ratten",
+			"label": "Wolfgang Borchert · Nachts schlafen die Ratten doch (1947) · Wikipedia",
+			"url": "https://de.wikipedia.org/wiki/Nachts_schlafen_die_Ratten_doch"
+		},
+		{
+			"id": "nietzsche-wahrheit",
+			"label": "Friedrich Nietzsche · Über Wahrheit und Lüge im außermoralischen Sinne (1873) · Wikipedia",
+			"url": "https://de.wikipedia.org/wiki/%C3%9Cber_Wahrheit_und_L%C3%BCge_im_au%C3%9Fermoralischen_Sinne"
+		},
+		{
+			"id": "sprache-regelwerk",
+			"label": "Rat für deutsche Rechtschreibung · Amtliches Regelwerk",
+			"url": "https://www.rechtschreibrat.com/regeln-und-woerterverzeichnis/"
+		},
+		{
+			"id": "dwds",
+			"label": "DWDS · Digitales Wörterbuch der deutschen Sprache",
+			"url": "https://www.dwds.de/"
+		},
+		{
+			"id": "wiki-exilliteratur",
+			"label": "Exilliteratur · Wikipedia",
+			"url": "https://de.wikipedia.org/wiki/Exilliteratur"
+		},
+		{
+			"id": "wiki-vorleser",
+			"label": "Bernhard Schlink · Der Vorleser (1995) · Wikipedia",
+			"url": "https://de.wikipedia.org/wiki/Der_Vorleser"
+		},
+		{
+			"id": "wiki-vermessung",
+			"label": "Daniel Kehlmann · Die Vermessung der Welt (2005) · Wikipedia",
+			"url": "https://de.wikipedia.org/wiki/Die_Vermessung_der_Welt"
+		},
+		{
+			"id": "wiki-steppenwolf",
+			"label": "Hermann Hesse · Der Steppenwolf (1927) · Wikipedia",
+			"url": "https://de.wikipedia.org/wiki/Der_Steppenwolf_(Roman)"
+		},
+		{
+			"id": "wiki-gruppe47",
+			"label": "Gruppe 47 · Wikipedia",
+			"url": "https://de.wikipedia.org/wiki/Gruppe_47"
+		},
+		{
+			"id": "wiki-ddr",
+			"label": "DDR-Literatur · Wikipedia",
+			"url": "https://de.wikipedia.org/wiki/Literatur_der_DDR"
+		},
+		{
+			"id": "wiki-klassik",
+			"label": "Weimarer Klassik · Wikipedia",
+			"url": "https://de.wikipedia.org/wiki/Weimarer_Klassik"
+		},
+		{
+			"id": "wiki-romantik",
+			"label": "Romantik (Literatur) · Wikipedia",
+			"url": "https://de.wikipedia.org/wiki/Romantik_(Literatur)"
+		},
+		{
+			"id": "wiki-realismus",
+			"label": "Poetischer Realismus · Wikipedia",
+			"url": "https://de.wikipedia.org/wiki/Poetischer_Realismus"
+		},
+		{
+			"id": "wiki-expressionismus",
+			"label": "Expressionismus (Literatur) · Wikipedia",
+			"url": "https://de.wikipedia.org/wiki/Expressionismus_(Literatur)"
+		},
+		{
+			"id": "wiki-kafkaesk",
+			"label": "Kafkaesk · Wikipedia",
+			"url": "https://de.wikipedia.org/wiki/Kafkaesk"
+		}
+	]
+}
