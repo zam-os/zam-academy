@@ -1,0 +1,1043 @@
+[
+	{
+		"id": "e12-methods-language-system",
+		"stage": "methods",
+		"title": "Discover patterns in the language system",
+		"skill": "Sprachliche Regelmäßigkeiten und Ausdrucksvarianten selbständig erfassen, mit der Erstsprache vergleichen und den eigenen Sprachgebrauch gezielt steuern.",
+		"bindings": [
+			"4"
+		],
+		"tracks": [
+			"gA",
+			"eA"
+		],
+		"sourceIds": [
+			"lp-ga",
+			"lp-ea",
+			"cambridge"
+		],
+		"paragraphs": [
+			"Sprachliche Regelmäßigkeiten sind Muster, die du selbst entdecken kannst: Welches Verb mit welchem Substantiv fest verbunden ist, welche Bedeutung einzelne Wörter tragen und an welcher Stelle im Satz das Adverbial steht. Du sammelst Belege, statt Regeln zu glauben.",
+			"Kollokationen wie make a decision, do the washing-up oder take a risk sind nicht frei wählbar. delexicalised verbs wie make, get und take tragen die Grundbedeutung, das Substantiv liefert die Einzelheit. Phrasal verbs wie look after oder turn down ergänzen das Verb um eine neue Bedeutung, präpositionale Verben wie depend on oder refer to fixieren die Richtung der Handlung.",
+			"Der Vergleich mit deiner Erstsprache macht die Muster sichtbar: Das Englische stellt das Adverbial häufig an den Satzanfang oder ans Satzende, während im Deutschen die Verbinformation am Satzende steht. So lernst du, den eigenen Sprachgebrauch gezielt zu steuern, statt ihn zu improvisieren."
+		],
+		"material": "English does not let you choose every verb freely. Look at these pairs: you make a decision, but you do the washing-up; you take a risk, and you take a shower; you get a job, but you get on with somebody. The verb carries the general meaning and the other word carries the detail, so the two parts belong together. That is why these verbs are called delexicalised: the verb keeps only a general meaning, while the noun carries the detail. Phrasal verbs add a new meaning to the verb, as in look after a cat or turn down an offer, while prepositional verbs fix the direction of the action, as in depend on a plan or refer to a text. Finally, word order matters in a fixed way. The position of an adverbial can change the focus of a sentence, as in At the end of the term, we revise, but We revise at the end of the term puts the time at the end of the information. And a clause at the front leaves no room in the middle: Once the class ended, everybody left puts the time first, while the verb still has to be the second element of the main clause. Collect these patterns from real texts, and then check your own sentences against them.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "According to the text, why can you not simply choose any verb for any noun?",
+			"answer": "Because verb and noun form a fixed pattern: the verb carries the general meaning and the noun the detail.",
+			"wrong": [
+				"Because English has no free verbs at all, so every noun must be preceded by a set phrase.",
+				"Because the choice depends on the tense of the sentence and on the person who is speaking."
+			],
+			"explanation": "Der Text beschreibt die Kollokation als festes Muster: Das Verb trägt die Grundbedeutung, das Substantiv die Einzelheit; die beiden Teile gehören zusammen und sind nicht frei kombinierbar."
+		},
+		"takeaway": "Regeln findest du durch Belege: Erst das Muster sammeln, dann mit der Erstsprache vergleichen, dann die eigene Form bewusst wählen.",
+		"practice": [
+			{
+				"prompt": "You ___ a decision before you change the plan.",
+				"answers": [
+					"make"
+				],
+				"feedback": "Die Kollokation lautet make a decision; das Verb bringt das Entscheiden ins Spiel, das Substantiv nennt, worüber entschieden wird."
+			},
+			{
+				"prompt": "The whole plan ___ on the weather, so we changed it.",
+				"answers": [
+					"depends"
+				],
+				"feedback": "depend on ist ein präpositionales Verb mit fixer Richtung; das Verb nimmt den Bezug, die Präposition markiert die Abhängigkeit."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Make a table with three columns (make, take, get) and five entries in each column. Put the noun or phrase into the right column, then write one sentence of your own for three of the entries and mark the ones where you were unsure.",
+				"model": "make a decision, make a mistake, make progress, make a difference, make an effort | take a risk, take a shower, take responsibility, take a chance, take a break | get a job, get the result, get on with it, get on board, get in touch. For three of them I wrote my own sentence: I made a mistake in the last exercise, I take responsibility for my part of the project, and I did not get the result until Friday. The ones I marked were get the result and get on with it, because I usually say obtain the result and I was not sure about the preposition with somebody.",
+				"criteria": [
+					"Die Tabelle trennt die drei Verben und ordnet jedem die passende Kollokation zu.",
+					"Für drei Einträge ist ein eigener Beispielsatz gebildet, der die Wortfolge korrekt zeigt.",
+					"Unsichere Stellen sind markiert und mit einem konkreten Zweifel an der Form begründet."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write about one hundred and twenty words in which you analyse one paragraph of your own recent English writing. Name two collocations or phrasal verbs you used, show in each case which part carries the meaning, and rewrite both sentences so that the pattern is precise. Add one sentence about the word order of an adverbial in your text.",
+				"model": "In my last text I wrote two sentences: I took a decision yesterday and I look forward to see you. Both patterns are wrong. The first one is a wrong collocation: in English you make a decision, so I would rewrite it as I made a decision yesterday, and make carries the general act of choosing while the noun names what is chosen. The second one I would rewrite as I look forward to seeing you, because a preposition here takes the form of a gerund. I also wrote After the lesson we went home, where the clause at the front changes the focus and puts the time before everything else. My rule is to check every verb and noun pair in a dictionary before I use it.",
+				"criteria": [
+					"Zwei eigene Kollokationen oder Phrasal verbs werden benannt und nach ihrer Funktion analysiert.",
+					"Beide Sätze sind umformuliert, und die Regel, die dahintersteht, wird benannt.",
+					"Die Stellung eines Adverbials im eigenen Text wird beschrieben und an einer Stelle begründet."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Welches Muster trägt die Aussage?",
+				"language": "en",
+				"pieces": [
+					{
+						"id": "collocation",
+						"label": "Collocation",
+						"note": "Kollokation: Verb und Substantiv bilden eine feste Einheit wie make a decision."
+					},
+					{
+						"id": "delexicalised-verb",
+						"label": "Delexicalised verb",
+						"note": "Delexikalisiertes Verb: make, get und take tragen die Bedeutung, das Nomen die Einzelheit."
+					},
+					{
+						"id": "word-order",
+						"label": "Word order",
+						"note": "Wortstellung: Die Stellung des Adverbials verschiebt den Fokus der Information."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "collocation",
+					"label": "You want to talk about a choice and about what is chosen. Which pattern fits?",
+					"explanation": "Die Kollokation verbindet das Verb mit dem Nomen zu einer festen Einheit; das Verb trägt die Grundbedeutung."
+				},
+				{
+					"answer": "delexicalised-verb",
+					"label": "Which part of make a mistake carries the actual action?",
+					"explanation": "Beim delexikalisierten Verb steckt die Bedeutung im Verb, die Einzelheit steckt im Nomen."
+				},
+				{
+					"answer": "word-order",
+					"label": "You want the time of the event first in your sentence. What decides this?",
+					"explanation": "Die Wortstellung bestimmt, welcher Teil zuerst genannt wird; ein Nebensatz am Anfang lässt im Hauptsatz keine Mitte zu."
+				}
+			]
+		}
+	},
+	{
+		"id": "e12-methods-varieties",
+		"stage": "methods",
+		"title": "Recognise varieties",
+		"skill": "Regionale, soziale und kulturell geprägte Varietäten des Sprachgebrauchs erkennen und einordnen.",
+		"bindings": [
+			"4"
+		],
+		"tracks": [
+			"gA",
+			"eA"
+		],
+		"sourceIds": [
+			"lp-ga",
+			"lp-ea"
+		],
+		"paragraphs": [
+			"Sprachliche Varietäten sind keine Fehler, sondern Gebrauchsweisen: Wer in London lift sagt und in München Aufzug sagt, meint dasselbe. Regionale Varietäten zeigen sich an Wörtern, Aussprache und Grammatik, soziale an Register und Anrede, kulturelle daran, welche Formen in einer Gemeinschaft als angemessen gelten.",
+			"Wer Varietäten einordnen will, vergleicht sie: Eine Form ist nicht richtig oder falsch, sondern regional, sozial oder kulturell geprägt. Das Englische hat als Sprache vieler Herkunftsfamilien viele Varianten nebeneinander, und in der Schule, am Arbeitsplatz oder im Internet gelten unterschiedliche Normen für dasselbe Wort.",
+			"Für dein eigenes Sprachenlernen heißt das: Du kannst eine Varietät wählen, ohne dich zu verleugnen, und trotzdem verstehen, was andere sagen. Wer den Ausdruck einer Varietät sicher einordnet, verhindert Fehlinterpretationen und erkennt, wie sich eine sprechende Person positioniert."
+		],
+		"material": "Speaker A: I always say queue, never line, and my flat has a lift.\n\nSpeaker B: Really? We say line at the supermarket and elevator at home.\n\nSpeaker A: That is normal. I also say trousers and aubergine, and when I am tired I say the bins.\n\nSpeaker B: Bins? Is that not rubbish?\n\nSpeaker A: Rubbish is what my father says. In the office people say rubbish, but on the sports pitch the same word sounds casual.\n\nSpeaker B: And at school? My teachers use formal phrases, for example I would be grateful if you could, while my friends write chill and no biggie.\n\nSpeaker A: Exactly. The same intention, four different levels of formality.",
+		"materialLabel": "Originales Hörskript, für das Paket verfasst",
+		"materialLanguage": "en",
+		"listening": true,
+		"accent": "en-GB",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What does the dialogue show about the word bins?",
+			"answer": "It is a regional word in Britain; the dialogue contrasts bins with rubbish, and it is rubbish whose register changes with the setting.",
+			"wrong": [
+				"It is a slang word that only teenagers use.",
+				"It is a formal term that would sound wrong in an office."
+			],
+			"explanation": "Der Text stellt bins und rubbish gegenüber: Speaker A sagt bins, Speaker B sagt rubbish für dieselben Behälter. Das Register wechselt bei rubbish, denn im Büro klingt das Wort neutral, auf dem Sportplatz dagegen locker."
+		},
+		"takeaway": "Varietäten sind keine Fehler, sondern Konventionen: Ordne sie regional, sozial oder kulturell ein, statt sie zu bewerten.",
+		"practice": [
+			{
+				"prompt": "In London you say ___, while in New York you say the elevator.",
+				"answers": [
+					"lift"
+				],
+				"feedback": "lift ist die britische, elevator die US-amerikanische Form desselben Wortes; beide sind korrekt und nur regional verschieden."
+			},
+			{
+				"prompt": "A teacher asks you politely. You answer: I ___ be grateful if you could send me the file.",
+				"answers": [
+					"would"
+				],
+				"feedback": "I would be grateful if you could ist eine formelhöfliche Wendung; sie gehört zur förmlichen Ebene und nicht zur Alltagssprache."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Sort the expressions from the dialogue into three groups: regional words, social or situational words, and formal formulas. Give each item one reason for its place, and write down one expression you have never heard before and how you would find out about it.",
+				"model": "Regional: queue, lift, trousers, aubergine, bins, because they mark a place and not a level of politeness. Social and situational: rubbish in the office and on the sports pitch, chill and no biggie with friends, because the same intention is expressed with a different register. Formal: I would be grateful if you could, because it is a fixed formula of politeness. The expression I had never heard was no biggie; I would look it up in a learner’s dictionary and check two examples before I use it.",
+				"criteria": [
+					"Jeder Ausdruck ist genau einer Gruppe zugeordnet und die Zuordnung ist mit einem Grund begründet.",
+					"Ein unbekannter Ausdruck wird benannt, und der Weg zu einer verlässlichen Information ist beschrieben.",
+					"Die drei Gruppen werden voneinander unterschieden und nicht bloß wiederholt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "You are preparing a talk for German exchange students. Write about one hundred and twenty words in which you explain three differences between British, American and informal English usage, and say in each case which group of speakers uses it and how a listener might react. End with one sentence on how you will sound natural without giving up your own accent.",
+				"model": "First, the word for the machine in a building is a lift in Britain and an elevator in the United States; both speakers are correct, and a learner who mixes them is understood everywhere but sounds local. Second, at the end of a school day the British say bins and the Americans say garbage, but that difference is regional, not social. Third, a formal formula such as I would be grateful if you could belongs to teachers and offices, while a friend writes chill. A listener reacts to the level of distance, not to a mistake. To sound natural I will keep my own accent and copy the rhythm of the speakers I meet, not their vowel sounds.",
+				"criteria": [
+					"Drei Unterschiede werden an konkreten Ausdrücken festgemacht und je einem Sprecherkreis zugeordnet.",
+					"Für jeden Fall wird die mögliche Reaktion der zuhörenden Person beschrieben.",
+					"Der letzte Satz benennt eine eigene, umsetzbare Entscheidung für den Umgang mit dem eigenen Akzent."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Welche Art von Varietät liegt vor?",
+				"language": "en",
+				"pieces": [
+					{
+						"id": "regional",
+						"label": "Regional variety",
+						"note": "Regionale Varietät: Wörter, Aussprache und Grammatik eines Ortes wie queue, lift oder trousers."
+					},
+					{
+						"id": "social",
+						"label": "Social variety",
+						"note": "Soziale Varietät: Register und Anrede nach Gruppe, vom formellen Gruß bis zur Sprache unter Freunden."
+					},
+					{
+						"id": "cultural",
+						"label": "Cultural variety",
+						"note": "Kulturelle Varietät: Welche Formen in einer Gemeinschaft als angemessen gelten, etwa Höflichkeitsformeln."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "regional",
+					"label": "One speaker says the lift and another says the elevator. What is at work?",
+					"explanation": "Es handelt sich um eine regionale Varietät: Beide Wörter bezeichnen dasselbe Objekt, aber in einer anderen Region."
+				},
+				{
+					"answer": "cultural",
+					"label": "Which level of distance do the two speakers accept when they greet each other politely?",
+					"explanation": "Die kulturelle Varietät liegt in der geteilten Erwartung, welche Höflichkeitsformel in einer Gemeinschaft passend ist."
+				},
+				{
+					"answer": "social",
+					"label": "The same word sounds casual on the pitch and neutral in the office. What decides that?",
+					"explanation": "Das soziale Register entscheidet: Es richtet sich nach der Gruppe, in der gesprochen wird, nicht nach dem Wort selbst."
+				}
+			]
+		}
+	},
+	{
+		"id": "e12-methods-repair",
+		"stage": "methods",
+		"title": "Repair when words fail",
+		"skill": "Sprachliche Kommunikationsprobleme erkennen und Kompensationsstrategien abwägen und einsetzen.",
+		"bindings": [
+			"4"
+		],
+		"tracks": [
+			"gA",
+			"eA"
+		],
+		"sourceIds": [
+			"lp-ga",
+			"lp-ea"
+		],
+		"paragraphs": [
+			"Ein Kommunikationsproblem entsteht, wenn dein Bild beim anderen nicht ankommt: ein unbekanntes Wort, ein Satz, den zwei falsch gesetzte Satzzeichen verändern, oder ein Tonfall, der falsch ankam. Der erste Schritt ist nicht die Entschuldigung, sondern die Diagnose: Was genau wurde nicht verstanden?",
+			"Kompensationsstrategien greifen, bevor du aufgibst. Du kannst um Wiederholung bitten, den Gehalt paraphrasieren, bestätigen lassen, dass du richtig verstanden hast, ein schwieriges Wort durch eine Beschreibung ersetzen oder den ganzen Gedanken mit anderen Worten sagen. Jede Strategie kostet Zeit, aber sie rettet den Gesprächsfaden.",
+			"Gut eingesetzt wird Kompensation gezielt: Frage nicht nach jedem Wort, sondern dann, wenn der Sinn deines Satzes noch nicht angekommen ist. Und wenn du merkst, dass du missverstanden wurdest, korrigiere freundlich, ohne dich zu entschuldigen, und mache danach weiter."
+		],
+		"material": "A problem at the language level is not a failure, it is a signal. In the following situation two people are talking about a school project. A: Can you pass me the file? B: Sure, here you are. A: Thanks. B: You are welcome. Nothing went wrong here, so how can a breakdown look? A: Can you pass me the file? B: Sure, here it is. A: The schedule? B: You are welcome. A sees a document in the hand and stops, because he asked for a file and received a schedule. He has four options and each of them costs something. He can ask the simple question: Sorry, could you say that again? He can check his understanding: You mean the file for Friday? He can replace the difficult word: The document with the dates, please. He can also change his own message: I need the plan for the presentation. A good speaker chooses the cheapest repair that fits the situation. A weak speaker repeats the same sentence louder or switches to German. Repair is a skill, and like every skill it becomes automatic only through practice.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "In the example, why does the speaker stop when he receives the schedule?",
+			"answer": "Because the word file was understood as a different object, so the two speakers are talking about different things.",
+			"wrong": [
+				"Because he did not hear the answer at all and is waiting for a repetition.",
+				"Because the other speaker used an impolite form of address."
+			],
+			"explanation": "Der Text zeigt einen Bedeutungsunterschied: file und schedule bezeichnen verschiedene Gegenstände; deshalb hilft nur eine Reparatur, die das Wort selbst klärt."
+		},
+		"takeaway": "Reparieren beginnt mit der Diagnose: Wähle die Kompensationsstrategie, die zum konkreten Fehler passt und den Gesprächsfaden rettet.",
+		"practice": [
+			{
+				"prompt": "You did not catch the last words. You say: Sorry, could you ___ that again?",
+				"answers": [
+					"say"
+				],
+				"feedback": "say ist die neutrale, höfliche Form der Wiederholungsbitte; sie klärt einen Hörfehler, ohne dass einer der beiden das Gesicht verliert."
+			},
+			{
+				"prompt": "You want to be sure. You say: Do you mean the file ___ Friday?",
+				"answers": [
+					"for"
+				],
+				"feedback": "for verbindet das Dokument mit dem Zeitpunkt; mit dieser Rückfrage prüfst du, ob dein Bild vom Gegenstand stimmt."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Read the four repair moves from the material. For each one write down the situation in which it is the best choice, what it costs in time, and one situation in which it would be the wrong choice.",
+				"model": "Sorry, could you say that again is the cheapest repair and fits whenever only the last words were lost, but it is wrong when the whole meaning was misheard. You mean the file for Friday checks my understanding and is best when a single word has two possible meanings; it fails when I have understood nothing at all. The document with the dates, please replaces the difficult word and is best in a hurry, but it sounds strange in a formal talk. I need the plan for the presentation changes my own message and is best when the mistake is mine.",
+				"criteria": [
+					"Für jede der vier Reparaturen wird eine passende Situation mit Zeitaufwand benannt.",
+					"Zu jeder Reparatur wird auch eine Situation angegeben, in der sie ungeeignet ist.",
+					"Die Unterscheidung zwischen einem sprachlichen und einem inhaltlichen Fehlverständnis wird deutlich."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "In pairs, continue the dialogue from the material: one of you needs the file for the presentation, the other has brought the wrong document. Use at least three different repair moves, and write down afterwards which repair worked best and why you chose it.",
+				"model": "A: Can you pass me the file for the presentation? B: Sure, here you are. A: Thanks. B: You are welcome. A: Sorry, could you say that again? B: The file for the presentation. A: You mean the file with the dates? B: Yes, that one. A: Right, the document with the dates, please. I chose the question You mean because it tested the meaning in one short sentence, and the paraphrase of the document because it removed the unclear word without blaming the other person.",
+				"criteria": [
+					"Im Gespräch werden mindestens drei verschiedene Reparaturen tatsächlich eingesetzt.",
+					"Jede eingesetzte Reparatur passt zum jeweiligen Verständnisfehler und ist nicht beliebig gewählt.",
+					"Die anschließende Reflexion begründet die wirksamste Reparatur mit einer konkreten Beobachtung."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Welche Reparatur passt zu welchem Fehler?",
+				"language": "en",
+				"pieces": [
+					{
+						"id": "ask",
+						"label": "Ask for clarification",
+						"note": "Nachfragen: um Wiederholung bitten oder bestätigen lassen, was der andere gesagt hat."
+					},
+					{
+						"id": "rephrase",
+						"label": "Rephrase the input",
+						"note": "Umformulieren: den Gehalt in eigenen Worten sagen, damit beide am selben Punkt stehen."
+					},
+					{
+						"id": "simplify",
+						"label": "Simplify your message",
+						"note": "Vereinfachen: das eigene komplizierte Wort durch eine verständliche Beschreibung ersetzen."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "rephrase",
+					"label": "The other person has understood your words but not your point. What do you do?",
+					"explanation": "Du umformulierst den Gehalt mit eigenen Worten, damit die Absicht beim Gegenüber ankommt."
+				},
+				{
+					"answer": "ask",
+					"label": "Only the last two words were lost in the noise. Which repair is the cheapest?",
+					"explanation": "Die einfache Nachfrage nach Wiederholung kostet wenig Zeit und klärt den Hörfehler sofort."
+				},
+				{
+					"answer": "simplify",
+					"label": "You are speaking to a person who does not know the word you need. What do you change?",
+					"explanation": "Du ersetzt das schwierige Wort durch eine Beschreibung, damit die Information ohne den Fachbegriff ankommt."
+				}
+			]
+		},
+		"speaking": true
+	},
+	{
+		"id": "e12-methods-culture-language",
+		"stage": "methods",
+		"title": "Language and culture side by side",
+		"skill": "Beziehungen zwischen Sprach- und Kulturphänomenen an Beispielen belegen und reflektieren.",
+		"bindings": [
+			"4"
+		],
+		"tracks": [
+			"gA",
+			"eA"
+		],
+		"sourceIds": [
+			"lp-ga",
+			"lp-ea"
+		],
+		"paragraphs": [
+			"Zwischen Sprache und Kultur bestehen enge Beziehungen: Manche Formulierungen meinen mehr, als sie sagen. Understatement beschreibt eine schwierige Lage schlicht, um die Wirkung abzuschwächen, ein Euphemismus ersetzt ein hartes Wort durch ein freundlicheres. In beiden Fällen entscheidet der Kontext über die Bedeutung.",
+			"Small talk funktioniert nach festen Formeln, die niemand wörtlich meint, etwa How are you? oder Nice weather, isn’t it? Der Ertrag liegt nicht im Inhalt, sondern darin, Gesprächsfähigkeit zu signalisieren und einen Rahmen für ein echtes Gespräch zu schaffen.",
+			"Humor folgt einer ähnlichen Logik: Erwartungen werden unterlaufen, oft mit understatement. Wer diese Muster an Beispielen belegen kann, versteht mehr, als die Wörter sagen, und kann sie selbst gezielt einsetzen, um Distanz zu wahren oder Ironie zu markieren."
+		],
+		"material": "Speaker A: How was your week?\n\nSpeaker B: It was productive.\n\nSpeaker A: Only productive? I thought the train was cancelled on Tuesday.\n\nSpeaker B: The train was slightly delayed. For a while.\n\nSpeaker A: You look tired.\n\nSpeaker B: I have been working on the project. It is going quite well, considering.\n\nSpeaker A: I heard the deadline moved again.\n\nSpeaker B: The schedule was adjusted.\n\nSpeaker A: You could say that.\n\nSpeaker B: I might manage a break if things settle down. Weather is nice, isn’t it?\n\nSpeaker A: Lovely. Shall we look at the file after lunch?",
+		"materialLabel": "Originales Hörskript, für das Paket verfasst",
+		"materialLanguage": "en",
+		"listening": true,
+		"accent": "en-GB",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What does the phrase the train was slightly delayed mean in this conversation?",
+			"answer": "It is an understatement for a serious problem, and the addition for a while softens it further.",
+			"wrong": [
+				"It is a precise report: the train was only a few minutes late.",
+				"It is a euphemism for a change in the timetable that everyone was told about."
+			],
+			"explanation": "Der Sprecher entschärft die Meldung mit understatement und dem Zusatz for a while; das Muster zeigt, wie eine Formulierung stärker wirkt als ihr Inhalt."
+		},
+		"takeaway": "Manche Formen meinen mehr, als sie sagen: Beleg understatement, Euphemismus und small talk am Text und erkläre ihre Wirkung.",
+		"practice": [
+			{
+				"prompt": "You want to sound natural in small talk. You say: Beautiful weather, ___ it?",
+				"answers": [
+					"isn’t"
+				],
+				"feedback": "Beautiful weather, isn’t it? ist eine fest geprägte small-talk-Formel; der Inhalt ist zweitrangig, die Gesprächsfähigkeit zählt."
+			},
+			{
+				"prompt": "The real situation is bad. You describe it politely: The situation is a little ___ at the moment.",
+				"answers": [
+					"tense"
+				],
+				"feedback": "tense ist das höfliche Wort für eine schwierige Lage; die Abschwächung mit a little ist ein klassisches understatement."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Listen to the dialogue twice. For each of the five moments below, write down the literal meaning and the intended meaning: the train, going quite well, the schedule was adjusted, if things settle down, and the weather. Then mark the two moments that are understatement and the two that are euphemism.",
+				"model": "The train was slightly delayed says that the train was late, but for a while makes it sound like a short wait, so the intended meaning is a serious delay and it is understatement. Going quite well, considering means that the project is in trouble, so it is understatement as well. The schedule was adjusted means that the deadline was moved without asking, which is a euphemism for a decision that was taken. If things settle down means if the problems stop, another euphemism. The weather is nice, isn’t it? means nothing at all about the weather; it is a small-talk formula that opens the conversation.",
+				"criteria": [
+					"Für alle fünf Stellen sind die wörtliche und die gemeinte Bedeutung getrennt notiert.",
+					"Die beiden Fälle von understatement und die beiden Fälle von euphemism sind eindeutig zugeordnet.",
+					"Die small-talk-Formel ist als solche erkannt und von der inhaltlichen Aussage getrennt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write about one hundred and twenty words for a school magazine about a weak result that you describe in a careful way. Use one understatement and one euphemism, mark both, and explain in each case why the weaker wording suits your situation and what a direct version would change.",
+				"model": "The project has been quite challenging, which understates the fact that two members were absent for most of the term. The final result was a bit disappointing, since the class average was lower than last year, and that is a euphemism for a result that will not please everyone. I chose both words because the article goes to students and to the school management, and a direct sentence would sound like an accusation. The direct version would be that half the group did not work and that the result was bad, and that would turn a report into a complaint. The careful wording keeps the focus on what the group achieved in the end.",
+				"criteria": [
+					"Ein understatement und ein euphemism werden im eigenen Text verwendet und eindeutig markiert.",
+					"Für beide Stellen wird begründet, warum die schwächere Formulierung in dieser Situation passt.",
+					"Die direkte Alternative wird benannt, und ihre abweichende Wirkung wird beschrieben."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Welches Muster steckt in der Formulierung?",
+				"language": "en",
+				"pieces": [
+					{
+						"id": "understatement",
+						"label": "Understatement",
+						"note": "Untertreibung: Eine schwierige Lage mild beschreiben, damit die Wirkung kleiner wirkt."
+					},
+					{
+						"id": "euphemism",
+						"label": "Euphemism",
+						"note": "Euphemismus: Ein hartes Wort durch ein freundlicheres ersetzen, etwa die Frist für die Verschiebung."
+					},
+					{
+						"id": "small-talk",
+						"label": "Small talk",
+						"note": "Small talk: Feste Formeln ohne eigenen Inhalt, die Gesprächsfähigkeit signalisieren."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "euphemism",
+					"label": "The deadline was moved and nobody was asked. Which pattern is used?",
+					"explanation": "Das harte Verb wird durch ein freundlicheres ersetzt; der Sprecher schützt sich und die anderen."
+				},
+				{
+					"answer": "small-talk",
+					"label": "A colleague mentions the weather for no reason at all. Why?",
+					"explanation": "Die Formel gehört zum small talk und schafft einen Rahmen, in dem ein weiteres Gespräch möglich wird."
+				},
+				{
+					"answer": "understatement",
+					"label": "The speaker says the train was slightly delayed, and it was cancelled. What is happening?",
+					"explanation": "Die Wirkung wird absichtlich abgeschwächt; understatement meint weniger, als die Situation hergibt."
+				}
+			]
+		}
+	},
+	{
+		"id": "e12-methods-contrast",
+		"stage": "methods",
+		"title": "Compare English and German",
+		"skill": "Gemeinsamkeiten, Unterschiede und Beziehungen zwischen Sprachen erkennen und reflektieren.",
+		"bindings": [
+			"4"
+		],
+		"tracks": [
+			"gA",
+			"eA"
+		],
+		"sourceIds": [
+			"lp-ga",
+			"lp-ea"
+		],
+		"paragraphs": [
+			"Zwei Sprachen lösen dieselbe Aufgabe oft auf verschiedene Weise. Das Englische bevorzugt das Verb, das Deutsche das Substantiv: the committee decided entspricht dem Deutschen Der Ausschuss hat entschieden, und his refusal to come entspricht einer Weigerung zu kommen. Beide Fassungen sind korrekt, aber sie stellen etwas anderes in den Vordergrund.",
+			"Historisch bedingte Konnotationen zeigen, dass Wörter nicht nur Bedeutung tragen. Das englische leader kann eine Gruppe oder deren Leitung bezeichnen, ohne historische Last, während das deutsche Führer durch die Jahre von 1933 bis 1945 stark markiert ist und heute vermieden wird.",
+			"Auch race und Rasse verhalten sich so: In englischer Forschung wird race neutral über Gruppen von Menschen gebraucht, das deutsche Rasse ist dagegen durch die rassistische Ideologie der Vergangenheit belastet. Wer Konnotationen prüft, meidet Formulierungen, die im falschen Zusammenhang falsch wirken."
+		],
+		"material": "English and German build the same sentence in different ways. The English version of a decision usually names the action in a verb: the committee decided to postpone the meeting. Its German counterpart often hides the same information inside a noun: Der Ausschuss hat beschlossen, die Sitzung zu verschieben. The English clause puts the decision in a verb and lets the words after it carry the detail, while the German version names the decision as a thing and adds a verb only to report that something happened. English shows the same preference in phrases such as his refusal to come, her decision to leave and the fact that the plan changed. The effect is one of focus. What is named as a thing is presented as a fact, while what is written as an action is presented as something that people do. Some word pairs also carry history. The English word leader can describe the person at the head of a group, and in the expression world leader it means a leading nation; the German word Führer, which once had the same neutral meaning, is now avoided because of the years from 1933 to 1945. And race, which is used neutrally in English research when people describe groups of people, has no equally neutral counterpart in German, where Rasse is marked by the history of racist ideology. Naming such a difference does not mean that one language is better. It means that the choice of a word carries a meaning that a dictionary does not always show.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "According to the text, what is the effect of using a noun instead of a verb?",
+			"answer": "It presents the action as a thing that exists, so it is treated as a fact rather than as something people do.",
+			"wrong": [
+				"It makes the sentence shorter and easier to translate into German.",
+				"It removes the person who is responsible for the action from the sentence."
+			],
+			"explanation": "Der Text nennt den Fokusunterschied: Das Nomen macht die Handlung zu einem Gegenstand und damit zu einer Tatsache; das Verb zeigt den Vollzug durch eine Person."
+		},
+		"takeaway": "Sprachvergleich klärt Fokus und Nebenbedeutung: Prüfe im Deutschen das Nomen, im Englischen das Verb und beides die Geschichte des Wortes.",
+		"practice": [
+			{
+				"prompt": "Your German notes say Die Ablehnung kam von der ganzen Klasse. Write it in English with a verb: The whole class ___ the idea.",
+				"answers": [
+					"rejected"
+				],
+				"feedback": "rejected entspricht der deutschen Ablehnung; im Englischen trägt das Verb die Handlung, das Nomen wäre eine Nominalisierung."
+			},
+			{
+				"prompt": "Choose the word without historic echo in English: ___ is a term you can use for the person who heads a group.",
+				"answers": [
+					"leader"
+				],
+				"feedback": "leader ist im Englischen neutral; das deutsche Führer ist durch die Jahre von 1933 bis 1945 belastet und wird vermieden."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Match the German nominal phrases with the English verb-based sentences that mean the same thing. For each pair, write one sentence that shows the difference in focus, and mark which version puts the action in the foreground.",
+				"model": "Die Ablehnung des Antrags = The committee rejected the application. Die Entscheidung des Ausschusses = The committee decided. Die Verspätung des Zuges = The train was late. Die Weigerung zu kommen = He refused to come. In the first pair the English version shows who did what, while the German version puts a thing in the foreground; in the second pair the English sentence keeps the actor and the decision together, and the German sentence names the decision as an object.",
+				"criteria": [
+					"Jedes deutsche Nominalgebilde wird mit einer englischen Verbform gepaart.",
+					"Für jedes Paar wird der unterschiedliche Fokus benannt und an einem konkreten Satz gezeigt.",
+					"Die deutschen Ausgangsformulierungen bleiben erkennbar und werden nicht sinnlos umgeschrieben."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write about one hundred and forty words in which you compare one paragraph of a German text you have written with an English version. Show one place where the German uses a nominalisation and the English uses a verb, one place where the English needs more than one word for a German phrase, and one word whose connotation differs between the two languages. Name the consequence for the reader.",
+				"model": "In my German text I wrote Die Zurückweisung des Antrags wurde nicht begründet. In English I wrote The committee rejected the application without giving a reason, because the English version keeps the action and the actor in view. The other direction is longer: the German phrase die Sache mit den Daten requires the English the document with the dates or, in a report, the schedule. For the connotation I checked the word leader. In English it is neutral and can even mean the leading nation in world leader, but in German Führer is marked by the years from 1933 to 1945, so I use Vorsitzende or Leitung. The consequence for the reader is a different focus: the German version sounds settled and final, the English version sounds like something that happened to people.",
+				"criteria": [
+					"An einer Stelle wird eine deutsche Nominalisierung im Englischen verbal umgesetzt und der Fokusunterschied benannt.",
+					"Eine Stelle zeigt, wie viele Wörter das Englische für eine deutsche Formulierung braucht.",
+					"Ein Wort mit abweichender Konnotation wird benannt, mit dem belasteten Wort verknüpft und die Folge für den Leser beschrieben."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Wodurch unterscheiden sich die beiden Sprachen?",
+				"language": "en",
+				"pieces": [
+					{
+						"id": "verb-style",
+						"label": "English verb style",
+						"note": "Das Englische legt die Handlung in ein Verb und stellt den Vollzug durch eine Person in den Vordergrund."
+					},
+					{
+						"id": "noun-style",
+						"label": "German noun style",
+						"note": "Das Deutsche nominalisiert, macht die Handlung zu einem Gegenstand und verschiebt den Fokus auf die Sache."
+					},
+					{
+						"id": "connotation",
+						"label": "Connotation",
+						"note": "Konnotation: Ein Wort trägt eine historische oder kulturelle Bedeutung mit, etwa race und Rasse."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "connotation",
+					"label": "You want to name the person who heads a group. Which English word carries no historic echo?",
+					"explanation": "Die Konnotation liegt in der Geschichte: Führer ist belastet, leader im Englischen neutral."
+				},
+				{
+					"answer": "verb-style",
+					"label": "How does the English sentence the committee decided present the action?",
+					"explanation": "Das englische Verb legt die Handlung in den Mittelpunkt und macht den Vollzug durch die Gruppe sichtbar."
+				},
+				{
+					"answer": "noun-style",
+					"label": "What does a German noun phrase such as die Verspätung des Zuges emphasise?",
+					"explanation": "Die deutsche Nominalisierung stellt den Gegenstand in den Vordergrund und ordnet die Handlung ihm unter."
+				}
+			]
+		}
+	},
+	{
+		"id": "e12-methods-influence",
+		"stage": "methods",
+		"title": "Spot persuasion",
+		"skill": "Über Sprache gesteuerte, auch subtile Beeinflussungsstrategien erkennen, analysieren und interpretieren.",
+		"bindings": [
+			"4"
+		],
+		"tracks": [
+			"gA",
+			"eA"
+		],
+		"sourceIds": [
+			"lp-ga",
+			"lp-ea"
+		],
+		"paragraphs": [
+			"Sprache lenkt, ohne dass man es sofort bemerkt. Wer spricht, wählt Wörter, Bilder und Mengenangaben, und diese Wahl verschiebt, wie ein Sachverhalt bewertet wird. Wer die Muster kennt, kann eine Aussage nicht nur verstehen, sondern ihre Absicht hinterfragen.",
+			"Zu den verbreiteten Strategien gehören nicht diskriminierende und geschlechtergerechte Formulierungen, die sichtbar machen sollen, dass alle gemeint sind. Ebenso zählt die politische Rhetorik: Bilder wie ein Kreuzzug gegen den Verkehr setzen einen Gegner voraus, und Formulierungen wie man sagt, einige meinen oder es wird häufig behauptet schieben die Verantwortung auf Unbekannte.",
+			"Auch die Rahmung entscheidet: Wer ein Thema als Sicherheitsfrage oder als Frage der Fairness etikettiert, bestimmt schon, worüber diskutiert wird. Wer erkennt, dass eine Formulierung eine Bewertung transportiert, kann die eigene Antwort darauf abstimmen."
+		],
+		"material": "Language persuades before it informs. Take a notice that a school puts on its website: Together we keep our streets safe for every family in the neighbourhood. Nobody is named, but the notice has already decided what the issue is: it is a matter of safety and of togetherness, and it has chosen an image that invites you to agree. A second notice says: Some bins in the area were damaged last night. This is not obviously untrue, but the passive voice hides who acted, the soft quantifier some keeps the number of bins vague, and the focus moves from the damage to the unknown group behind it. A third notice asks: Do we really want a city that turns a blind eye? A question like that is a rhetorical weapon, because it forces the answer into a yes or no and makes the other position look careless. Political rhetoric works with the same tools. A metaphor can turn a policy into a battle, and a vague attribution can make a claim sound like a consensus without anyone having to stand behind it. The names you do not say, the people you do not name, and the picture you choose are all part of what the text asks you to accept.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What does the phrase some bins in the area were damaged last night do in the notice?",
+			"answer": "It hides who acted behind a passive form and keeps the number vague with some, so the focus moves from the damage to an unknown group behind it.",
+			"wrong": [
+				"It gives the readers exact information about how many people were involved.",
+				"It shows that the notice wants to celebrate the local youth for their help."
+			],
+			"explanation": "Der Text nennt zwei Mittel: das Passiv, das den Handelnden verbirgt, und das unbestimmte some, das die Zahl der beschädigten Behälter vage lässt. Die Wirkung verschiebt sich damit von den Schäden auf die nicht genannte Gruppe dahinter."
+		},
+		"takeaway": "Beeinflussung steckt in der Formulierung: Prüfe Passiv, unbestimmte Mengenangabe, Metapher und Suggestivfrage, bevor du zustimmst.",
+		"practice": [
+			{
+				"prompt": "You want to name the people who acted. Replace the passive: Some bins were ___ by teenagers.",
+				"answers": [
+					"damaged"
+				],
+				"feedback": "Die Passivform versteckt die Handelnden; mit dem aktiven Verb und der genannten Person wird die Aussage überprüfbar."
+			},
+			{
+				"prompt": "A campaign slogan says: Do we really want a city that turns a ___ eye?",
+				"answers": [
+					"blind"
+				],
+				"feedback": "Die Wendung macht aus einer Sachfrage eine rhetorische Frage; die Antwort soll in ein Ja oder Nein gedrängt werden."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Analyse the three notices from the material. For each one name the strategy, point to the exact words that carry it, and write down what the reader is invited to accept although the text never says it.",
+				"model": "The first notice works with an image and a collective: Together we keep our streets safe puts the reader inside a group and offers safety as the frame for the whole topic. The second notice uses a passive and a soft quantifier: Some bins in the area were damaged last night hides who acted and keeps the number of bins vague, so the focus moves from the damage to an unknown group behind it. The third notice uses a rhetorical question: Do we really want a city that turns a blind eye? forces a yes or no and makes the alternative position look careless.",
+				"criteria": [
+					"Für jede der drei Mitteilungen wird eine Strategie benannt und mit den genauen Wörtern belegt.",
+					"Die Wirkung auf das Bild des Lesers wird je Mitteilung formuliert.",
+					"Die Erklärungen unterscheiden sich voneinander und passen zur jeweiligen Mitteilung."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Choose a public notice, an advertisement or a slogan that you know. Write about one hundred and twenty words in which you analyse which strategies guide the reader, and then rewrite it in a way that informs without persuading. Keep the information and remove the steering.",
+				"model": "The original notice works with a collective address and a warning: Keep our town safe. The word our puts the reader inside a group that has a duty, and safe turns a factual problem into a value, so the reader is invited to feel responsible before any facts appear. The first notice in the material uses the same two means: Together we keep our streets safe for every family in the neighbourhood. My version changes only the framing: Reported damage to the bins on King Street. Please use the bins responsibly. The information about the bins stays and the reader still knows what to do, but no group is addressed, no image of safety is built and no slogan is left as a reason to feel guilty.",
+				"criteria": [
+					"Die gewählten Mittel werden an einem konkreten Beispiel mit den genauen Formulierungen belegt.",
+					"Die Neufassung behält die Information bei und entfernt die steuernden Mittel erkennbar.",
+					"Der Unterschied zwischen der ursprünglichen und der neuen Fassung wird begründet und nicht nur behauptet."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Womit wird hier gesteuert?",
+				"language": "en",
+				"pieces": [
+					{
+						"id": "inclusive",
+						"label": "Inclusive language",
+						"note": "Nicht diskriminierende, geschlechtergerechte Formulierungen schließen sichtbar alle Adressaten ein."
+					},
+					{
+						"id": "framing",
+						"label": "Framing",
+						"note": "Der Rahmen bestimmt die Deutung: Sicherheit, Fairness oder Verantwortung legen fest, worüber diskutiert wird."
+					},
+					{
+						"id": "rhetoric",
+						"label": "Rhetorical figures",
+						"note": "Rhetorische Figuren wie Metapher, Passiv, weiche Mengenangabe und Suggestivfrage steuern die Wirkung."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "rhetoric",
+					"label": "The text asks a question that only allows a yes or no answer. Which figure is at work?",
+					"explanation": "Die Suggestivfrage ist eine rhetorische Figur; sie lenkt die Antwort in eine vorgegebene Richtung."
+				},
+				{
+					"answer": "framing",
+					"label": "The notice calls a practical problem a question of safety. What does that change?",
+					"explanation": "Der Rahmen legt die Deutung des Themas fest, bevor über die Fakten gesprochen wird."
+				},
+				{
+					"answer": "inclusive",
+					"label": "The notice says every family in the neighbourhood. Which strategy is visible?",
+					"explanation": "Die inklusive Formulierung schließt alle Adressaten sichtbar ein und wirkt gemeinschaftsstiftend."
+				}
+			]
+		}
+	},
+	{
+		"id": "e12-methods-selfevaluation",
+		"stage": "methods",
+		"title": "Evaluate your own learning",
+		"skill": "Das eigene Sprachlernverhalten reflektieren, rezeptive und produktive Kompetenzen prüfen und den Lernstand durch Selbstevaluation dokumentieren.",
+		"bindings": [
+			"4"
+		],
+		"tracks": [
+			"gA",
+			"eA"
+		],
+		"sourceIds": [
+			"lp-ga",
+			"lp-ea",
+			"cambridge"
+		],
+		"paragraphs": [
+			"Selbstevaluation beginnt mit ehrlicher Beobachtung, nicht mit einem Urteil über dich selbst. Du schaust auf eine konkrete Aufgabe zurück, etwa einen Vortrag oder einen geschriebenen Text, und hältst fest, was geklappt hat und wo du gehakt hast. Erst diese Belege erlauben ein begründetes Urteil über dein Niveau.",
+			"Rezeptive und produktive Kompetenz triffst du getrennt: Du kannst einen Text gut verstehen und trotzdem nicht flüssig schreiben, oder du sprichst sicher und verstehst schnelles Sprechen nur teilweise. Für jede Seite wählst du einen nächsten Schritt und ein Werkzeug, das dir wirklich hilft, zum Beispiel ein Wörterbuch mit Kollokationen oder eine gezielte Suche im Internet.",
+			"Ein Lernplan wird erst wirksam, wenn du einen Termin festlegst, an dem du den Stand erneut prüfst. Dokumentiere deine Einschätzung, formuliere eine überprüfbare Aufgabe, plane den Termin und notiere danach, was sich verändert hat. So wird aus Selbstevaluation eine Schleife statt einer Momentaufnahme."
+		],
+		"material": "Self-evaluation works only when it is based on evidence. Start with a task you have already done: a presentation, an email, a conversation with a partner. Write down what you understood, what you produced and where you got stuck. Judge the two sides separately, because reception and production often differ: a student may follow a fast talk without a problem and still hesitate for a long time before writing a first sentence. For every judgement, name the evidence. Instead of my listening is bad, write that I followed the argument of the last talk but lost the details in the second half. Instead of I need more vocabulary, write that I used the same three words in both tasks and needed the right one for the conclusion. Choose the next step with the same precision: one small action, one tool, one date. A useful tool is a dictionary that shows collocations and examples, or a recording of yourself that you listen to twice, once for the message and once for the form. Then check again after a fixed period and compare. The point of the record is not the mark you get; it is the change you can describe.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "According to the text, why should reception and production be judged separately?",
+			"answer": "Because a learner can understand a talk well and still struggle to produce sentences, so one level would hide the other.",
+			"wrong": [
+				"Because judges and examiners always separate the two parts in their report.",
+				"Because only the productive side can be improved with the tools the text names."
+			],
+			"explanation": "Der Text trennt Rezeption und Produktion, weil starke und schwache Seiten oft auseinanderfallen; erst getrennte Urteile zeigen, wo eine gezielte Übung ansetzen muss."
+		},
+		"takeaway": "Selbstevaluation braucht Belege: getrenntes Urteil für Hören und Lesen sowie Sprechen und Schreiben, dann ein Schritt, ein Werkzeug und ein Termin.",
+		"practice": [
+			{
+				"prompt": "Write the evidence for your listening: I followed the argument but ___ the details in the second half.",
+				"answers": [
+					"lost"
+				],
+				"feedback": "lost verbindet die Beobachtung mit dem genauen Ort des Problems und macht das Urteil überprüfbar."
+			},
+			{
+				"prompt": "Choose a tool for the next step. I will listen to a ___ of myself twice.",
+				"answers": [
+					"recording"
+				],
+				"feedback": "Die Aufnahme trennt Nachricht und Form beim erneuten Hören; ein Wörterbuch mit Kollokationen hilft beim Ausdruck."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Fill in the four fields of the self-evaluation grid for a task you did this week. For listening, reading, speaking and writing, name your level, give one piece of evidence from the task and one next step. Keep every sentence concrete and short.",
+				"model": "Listening: level partly secure, because I followed the argument of the talk but lost the details in the second half; next step is to listen once for the structure and once for the examples. Reading: level secure, because I answered every question in the text without a dictionary; next step is to read one article with no help in twenty minutes. Speaking: level developing, because I needed a long pause before every answer; next step is to prepare three sentences on the topic before each class. Writing: level partly secure, because I used the same three words in both tasks; next step is to look up two collocations in a dictionary that shows examples.",
+				"criteria": [
+					"Für alle vier Kompetenzbereiche sind ein Niveau, ein Beleg aus der Aufgabe und ein nächster Schritt notiert.",
+					"Jeder Beleg verweist auf eine konkrete Stelle oder Beobachtung und nicht auf eine allgemeine Einschätzung.",
+					"Die nächsten Schritte sind klein, überprüfbar und auf eine Aufgabe bezogen."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a self-evaluation report of about one hundred and forty words for your portfolio. Start with an overall level, then name your strongest and your weakest side with the evidence for both, describe the strategy and the tool you will use, and end with a fixed date on which you will check the result again.",
+				"model": "Overall, my level is safe in reception and developing in production, and the reason is visible in my last two tasks. My strongest side is reading, because I answered every comprehension question without help and without a dictionary. My weakest side is speaking, because I needed a long pause before every answer in class. For the next four weeks I will prepare three sentences on the topic before every lesson, and I will listen to a recording of myself twice, once for the message and once for the form. As a second tool I will look up two collocations in a dictionary that shows examples. On the first Friday of next month I will repeat the same task in class, write down what has changed and compare the two results in my portfolio.",
+				"criteria": [
+					"Der Bericht nennt ein Gesamtniveau, die stärkste und die schwächste Seite und ordnet beide ein.",
+					"Für beide Seiten wird ein Beleg aus einer konkreten Aufgabe angegeben.",
+					"Strategie, Werkzeug und ein fester Termin für die nächste Überprüfung sind benannt."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Was prüfst du, und womit?",
+				"language": "en",
+				"pieces": [
+					{
+						"id": "receptive",
+						"label": "Receptive skills",
+						"note": "Rezeptive Kompetenz: Hören und Lesen, beurteilt an belegten Stellen aus einer konkreten Aufgabe."
+					},
+					{
+						"id": "productive",
+						"label": "Productive skills",
+						"note": "Produktive Kompetenz: Sprechen und Schreiben, beurteilt an dem, was du tatsächlich geäußert hast."
+					},
+					{
+						"id": "strategy",
+						"label": "Strategy and tools",
+						"note": "Strategie und Werkzeug: ein nächster Schritt, ein Hilfsmittel und ein fester Termin für die Prüfung."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "receptive",
+					"label": "You followed the argument of a talk but lost the examples. Which side do you judge?",
+					"explanation": "Das Urteil gehört zur rezeptiven Seite, und der Beleg benennt die Stelle, an der die Information verloren ging."
+				},
+				{
+					"answer": "productive",
+					"label": "You used the same three words in both of your texts. What does that show?",
+					"explanation": "Die Wiederholung ist ein Beleg für die produktive Seite, weil sie zeigt, was du tatsächlich formuliert hast."
+				},
+				{
+					"answer": "strategy",
+					"label": "What makes a self-evaluation useful for the coming weeks?",
+					"explanation": "Der Nutzen entsteht durch einen konkreten nächsten Schritt, ein passendes Werkzeug und einen festen Termin."
+				}
+			]
+		}
+	},
+	{
+		"id": "e12-methods-encounters",
+		"stage": "methods",
+		"title": "Learn from real encounters",
+		"skill": "Begegnungen in der Fremdsprache gezielt nutzen und sprachliche Mittel erproben, um die eigene Kompetenz zu festigen.",
+		"bindings": [
+			"4"
+		],
+		"tracks": [
+			"gA",
+			"eA"
+		],
+		"sourceIds": [
+			"lp-ga",
+			"lp-ea"
+		],
+		"paragraphs": [
+			"Begegnungen mit der Fremdsprache passieren absichtlich oder nebenbei: ein Film, eine Serie, ein Podcast, ein Forum, ein Buch, ein Gespräch mit jemandem aus dem Ausland. Entscheidend ist, dass du daraus eine Übung machst, statt nur Unterhaltung zu konsumieren.",
+			"Erproben heißt: Eine Form, ein Wort oder eine Satzstruktur wird im Original gehört oder gelesen, in deinen eigenen Kontext übertragen und dann selbst benutzt. Erst das eigene Sprechen und Schreiben festigt die Kompetenz, weil du das Muster unter Bedingungen anwendest, die das Original nicht hatte.",
+			"Dabei hilft, was du in anderen Sprachen schon kannst. Wer in einer anderen Sprache gelernt hat, eine Erfahrung zu erzählen, kann die Erfahrung auf Englisch übertragen; wer im Deutschen Formulierungen des Konjunktivs oder der Höflichkeit beherrscht, hat einen Vorrat, den du bewusst nutzen kannst."
+		],
+		"material": "Encounters are only useful if you turn them into practice. Take one episode of a series you like and work through it in four passes. First, watch with the sound only and write down what happens, without naming names if you do not know them. Second, watch again and note the phrases that sound fixed, such as I could not help but or it is not like that to be that old. Third, choose three of them and write a sentence about your own week that uses each one. Fourth, say those three sentences out loud and record yourself. The step most learners skip is the third one, and it is the step that works. A forum thread works in the same way: read the question, write two sentences that answer it, and then read one answer in order to see how a native speaker differs from you. A book or a magazine article gives you a long text to mine for collocations. And the language you already know is an advantage, not a disadvantage: if you have learnt to describe a day at school in another language, you do not start from nothing in English, you only have to rebuild it in new words.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "According to the text, which step do most learners skip?",
+			"answer": "The step where they write their own sentences with the phrases they have noticed.",
+			"wrong": [
+				"The first pass, in which they watch the episode without names.",
+				"The fourth pass, in which they record their own voice."
+			],
+			"explanation": "Der Text nennt den dritten Schritt, das eigene Umschreiben mit den gefundenen Wendungen, als den am häufigsten übersprungenen und zugleich wirksamsten."
+		},
+		"takeaway": "Begegnungen werden zu Lernen, wenn du eigenes Material produzierst: Formen sammeln, umsetzen, aussprechen und mit vorhandenen Sprachkenntnissen abgleichen.",
+		"practice": [
+			{
+				"prompt": "You want to use fixed phrases that you have noticed. You write three sentences about your own week that use ___ of them.",
+				"answers": [
+					"each"
+				],
+				"feedback": "each meint, dass alle drei Wendungen einzeln vorkommen; das eigene Umschreiben ist der Schritt, der das Muster sichert."
+			},
+			{
+				"prompt": "In a forum thread you check how a native speaker differs from you. You read one ___ in order to compare.",
+				"answers": [
+					"answer"
+				],
+				"feedback": "Der Vergleich mit einer fremden Antwort zeigt dir, welche Formulierungen dir fehlen; das ist die gezielte Nutzung des Forums."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Plan your next encounter with English in a table with four columns: what you meet, what you note, what you produce, and when you check. Use the four passes from the material and fill in the table for one concrete series, podcast or book.",
+				"model": "What I meet: one episode of a crime series, forty minutes. What I note: three fixed phrases and the way the speakers ask for information politely. What I produce: three sentences about my own week using the three phrases, then two answers to a forum question of my own choice. When I check: on Friday I listen to my own recording once for the message and once for the form, and I compare it with the original episode.",
+				"criteria": [
+					"Die Tabelle nennt ein konkretes Material mit Umfang und Dauer.",
+					"Für jedes Material stehen ein Notizziel, ein eigenes Produkt und ein Termin zum Prüfen.",
+					"Die vier Arbeitsschritte des Materials werden in der Planung wiedererkennbar angewendet."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write about one hundred and twenty words in which you explain how an encounter with English would help you, and how a competence you already have in another language would support you. Name the encounter, the part of your own language that you will use, and the part of your English that is still weak.",
+				"model": "I will work with a podcast about science, one episode of about thirty minutes, and I will note three phrases for disagreeing politely. The part I already own is explanation: in my other language I have learned how to describe a process in three steps, and I can rebuild that order in English even if the words are new. The weak part is the level of formality, because my first sentences in the discussion forum are always too direct. So I will write two answers there, read one answer by a native speaker and compare the way the disagreement is softened. Then I will record my three sentences and listen to the recording once for the message and once for the form.",
+				"criteria": [
+					"Ein konkretes Begegnungsformat wird benannt und auf ein überprüfbares Vorhaben festgelegt.",
+					"Eine bereits vorhandene Kompetenz aus einer anderen Sprache wird beschrieben und auf Englisch übertragen.",
+					"Die Schwachstelle wird präzise benannt und mit einer Konsequenz für das weitere Üben verbunden."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Woraus besteht dein Lerngewinn?",
+				"language": "en",
+				"pieces": [
+					{
+						"id": "encounter",
+						"label": "The encounter",
+						"note": "Das Material: Film, Serie, Podcast, Forum, Buch oder Zeitschrift, ausgewählt nach dem Lernziel."
+					},
+					{
+						"id": "repertoire",
+						"label": "Your own repertoire",
+						"note": "Eigener Vorrat: Was du in anderen Sprachen kannst, lässt sich bewusst ins Englische übertragen."
+					},
+					{
+						"id": "output",
+						"label": "Your own output",
+						"note": "Eigenes Produkt: eigene Sätze, eigene Antworten, eigene Aufnahme statt nur Zuhören."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "encounter",
+					"label": "Which encounter suits the goal of speaking about your own week?",
+					"explanation": "Das Material muss zum Lernziel passen; eine Serie oder ein Podcast liefert mündliche Modelle für das eigene Sprechen."
+				},
+				{
+					"answer": "output",
+					"label": "What turns an encounter into practice?",
+					"explanation": "Erst das eigene Produkt macht das Muster anwendbar; das reine Aufnehmen bleibt Zuhören."
+				},
+				{
+					"answer": "repertoire",
+					"label": "You can already describe a process well in another language. What does that give you?",
+					"explanation": "Der Vorrat aus anderen Sprachen lässt sich bewusst übertragen und verkürzt den Weg zum Ausdruck."
+				}
+			]
+		}
+	},
+	{
+		"id": "e12-methods-ea-situation",
+		"stage": "methods",
+		"title": "Master complex situations",
+		"skill": "Die Erfordernisse einer komplexen kommunikativen Situation reflektieren: Medium, Adressatenbezug, Absicht und Register.",
+		"bindings": [
+			"4"
+		],
+		"tracks": [
+			"eA"
+		],
+		"sourceIds": [
+			"lp-ga",
+			"lp-ea"
+		],
+		"paragraphs": [
+			"Eine komplexe kommunikative Situation verlangt mehr als ein Text. Du musst Medium, Adressatenbezug, Absicht, Stil und Register zugleich im Blick behalten: Dieselbe Auskunft kann per Post, per E-Mail oder im Gespräch völlig anders lauten müssen.",
+			"Für das Medium zählt, was der Empfänger tun kann und was die Form verlangt. Eine förmliche schriftliche Korrespondenz beginnt mit einem Anlass, hält den Sachverhalt in wenigen Sätzen fest und endet mit einer Formel, die die Sache abschließt. In Großbritannien ist es üblich, eine formelle E-Mail mit Best wishes und dem Vornamen zu beenden, auch wenn die Nachricht selbst förmlich bleibt.",
+			"Der Adressatenbezug entscheidet über den Stil, die Absicht über den Ton. Wer zweimal nachfragt, wirkt sorgfältig, wer einmal, wirkt zielstrebig; wer eine Auskunft mit einer Bitte verbindet, trennt beides, damit die Bitte nicht im Sachverhalt verschwindet."
+		],
+		"material": "A complex situation is decided by four questions, and the order in which you ask them matters. First the medium: a letter to a university office, an email to the same office and a question at a desk ask for the same information, but each of them has its own rules. A letter has a fixed order of parts, an email needs a subject line that states the purpose, and a conversation needs an opening that buys you time. Then the audience: an unknown clerk and the head of the admissions team need different levels of distance. Then the purpose: a question about a place, a complaint about a fee and a request for a deadline all sound different, and the purpose decides how direct you may be. And finally the register, which is the sum of the other three. In formal correspondence in Britain it is normal to sign off with Best wishes and your first name, even when the letter itself is strict, and it is just as normal to begin with Dear Ms Patel and then to ask Would you be able to send me the form by Friday. The form is not a mask; it tells the reader how much attention to give to your words.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "In the text, what decides how direct you may be in a message?",
+			"answer": "The purpose of the message, together with medium, audience and register.",
+			"wrong": [
+				"The length of the message, because short messages are always treated as casual.",
+				"The age of the person who wrote to you first."
+			],
+			"explanation": "Der Text nennt vier Fragen in fester Reihenfolge; die Absicht legt fest, wie direkt du sein darfst, und Medium sowie Adressatenbezug ergänzen das Register."
+		},
+		"takeaway": "Reflektiere die Situation in vier Schritten: Medium, Adressatenbezug, Absicht und Register, und entscheide dann erst die Formulierung.",
+		"practice": [
+			{
+				"prompt": "You write to a university office. You close your email with: Best ___, and then your first name.",
+				"answers": [
+					"wishes"
+				],
+				"feedback": "Best wishes ist die übliche, förmlich wirkende Formel, die in Großbritannien auch mit Vornamen verwendet wird."
+			},
+			{
+				"prompt": "You need the form by Friday. You ask politely: Would you be able to ___ me the form by Friday?",
+				"answers": [
+					"send"
+				],
+				"feedback": "Would you be able to ist eine höfliche, indirekte Form der Bitte; sie hält die Sachfrage frei von Druck."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Complete the opening of a formal email to an admissions office: a subject line, a greeting, one sentence of purpose and one request with a deadline. Then write the sign-off with a first name and comment on why this form fits a formal message.",
+				"model": "Subject: Application for the spring exchange programme. Dear Ms Patel, I am writing to ask for the application form for the spring exchange programme. Would you be able to send it to me by Friday? Best wishes, Anna. The subject line states the purpose before the clerk opens the message, the greeting keeps the distance, and the closing with a first name is normal in British formal correspondence without making the message less formal.",
+				"criteria": [
+					"Betreff, Anrede, Zweck, Bitte mit Termin und Grußformel stehen in der erwarteten Reihenfolge.",
+					"Die Bitte ist vom Sachverhalt getrennt und nennt einen konkreten Termin.",
+					"Der Gruß mit Vornamen wird mit der britischen Konvention begründet und nicht mit Höflichkeit allgemein."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "You must tell a university office three things: you cannot attend the interview date, you need a document for your visa, and you want to know whether a later date is possible. Write an email of about one hundred and forty words and add a short note that explains how you chose the register, the order of the three points and the way you sign off.",
+				"model": "Subject: Change of interview date and document for visa. Dear Ms Patel, I am writing about three points concerning my application. I am unable to attend the interview date I was given, and I would be grateful if you could offer an alternative. I also need the original document for my visa application, and I would be grateful if you could confirm what is required. Finally, I would like to know whether a later date is possible if a place is still available. I have put the most important point first because the date decides the rest of the process, and I have used an indirect question because the office expects formal requests. Best wishes, Anna. The register stays formal, but the closing with my first name is standard in British correspondence.",
+				"criteria": [
+					"Alle drei Punkte werden sachlich vollständig behandelt und in einer begründeten Reihenfolge genannt.",
+					"Register, Anrede und Gruß passen zu einer förmlichen schriftlichen Anfrage an eine unbekannte Person.",
+					"Die Reflexion benennt die Reihenfolge der Punkte und die Wahl des Registers mit einer Begründung."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Woran entscheidet sich die Form?",
+				"language": "en",
+				"pieces": [
+					{
+						"id": "medium",
+						"label": "Medium",
+						"note": "Medium: Brief, E-Mail oder Gespräch; die Form verlangt einen eigenen Aufbau und ein eigenes Ende."
+					},
+					{
+						"id": "audience",
+						"label": "Audience",
+						"note": "Adressatenbezug: Unbekannte, Vorgesetzte, Gleichaltrige; danach richtet sich die Distanz."
+					},
+					{
+						"id": "purpose",
+						"label": "Purpose and register",
+						"note": "Absicht und Register: Was du willst, entscheidet, wie direkt und in welchem Stil du schreibst."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "audience",
+					"label": "The same request goes to a clerk and to the head of the team. What changes?",
+					"explanation": "Der Adressatenbezug bestimmt die Distanz; die gleiche Bitte wird gegenüber der einen Person direkter formuliert."
+				},
+				{
+					"answer": "medium",
+					"label": "You write an email instead of a letter. What must change?",
+					"explanation": "Das Medium verlangt eigene Regeln: Betreffzeile, Aufbau und Abschlussformel sind an die Form gebunden."
+				},
+				{
+					"answer": "purpose",
+					"label": "You need a document, but the office is not obliged to help. How does that change your tone?",
+					"explanation": "Absicht und Register bestimmen die Direktheit; eine höfliche, indirekte Form wahrt den Kontakt, wenn die Absicht schwach ist."
+				}
+			]
+		}
+	}
+]

@@ -1,0 +1,710 @@
+[
+	{
+		"id": "e12-topic-identities",
+		"stage": "topics",
+		"title": "Regional and social identities",
+		"skill": "Regionale und soziale Identitäten im UK und in den USA untersuchen, auch education und social classes.",
+		"bindings": [
+			"5"
+		],
+		"tracks": [
+			"gA",
+			"eA"
+		],
+		"sourceIds": [
+			"lp-ga",
+			"lp-ea",
+			"gov-uk",
+			"census"
+		],
+		"paragraphs": [
+			"Regionale Identität ist keine Landkarte, sondern eine Praxis: Sie zeigt sich darin, welche Schule jemand besucht hat, welche Wörter jemand benutzt, welche Vereine es am Ort gibt und welche Geschichte in der Familie weitererzählt wird. Für deine Arbeit heißt das: Beschreibe eine Region über das, was Menschen tun, und trenne das von dem, was du über sie annimmst.",
+			"Soziale Schicht wirkt im UK und in den USA auf unterschiedliche Weise. Wer im Verein, in der Zeitung oder in der Schule ist, entscheidet mit, welche Wege offen sind. Der Begriff social class wird im britischen Englisch häufig offen benutzt, während im US-Englischen eher über Einkommen, Bildung und Möglichkeiten gesprochen wird. Solche Wörter prüfst du am Text, statt sie zu ersetzen.",
+			"Für das erhöhte Anforderungsniveau kommt die Devolution hinzu: Schottland hat ein Parlament, Wales das Senedd (Welsh Parliament) und Nordirland die Northern Ireland Assembly; alle drei haben damit eigene Zuständigkeiten, unter anderem für die Schulpolitik, solange die Institutionen tagen. Frage deshalb nie nach dem UK als Ganzes, sondern danach, wer eine Entscheidung tatsächlich trifft. Zahlen zu Bildungswegen findest du selbst bei den amtlichen Stellen; diese Lektion nennt sie nicht, weil sie sich ändern."
+		],
+		"material": "The exchange magazine of Bellhaven International School, page three: what a region does to a school day.\n\nNadia, from Liverpool, England: When my German partner asks what my school is, I say a comprehensive, and the word means nothing to him, so I have to start again. A comprehensive takes every child in the area, whatever the marks. We have grammar schools in my city as well, and families plan for them years ahead. That is regional identity in a single sentence: you can read the map of a city in the school choices of its parents.\n\nRhys, from Cardiff, Wales: Our curriculum is set in Wales, not in London, and that is not a detail. Our government in Cardiff decides on subjects and on how the school year is shaped, and I can point to the decision in a document. My cousin moved from England and was surprised that his history course was not the same as mine. He asked me whether it was a different country. I said no, and then I could not explain it well.\n\nTobias, from Ohio, USA: In my state the school board is elected locally, and the state decides the rest, and the district pays for the buildings. My friends argue about sports, not about grammar schools. Nobody in my class says class out loud. What they say is which jobs are open and who is going to college. We argue about money in a different vocabulary.\n\nEditorial note: When we asked our readers for numbers about school types, they sent us links instead of figures, because the rules change and a printed number goes out of date. We left the numbers out on purpose.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Why does Tobias’s group argue about money in a different vocabulary?",
+			"answer": "Because in his class nobody names class out loud, so they talk about jobs, college and money instead.",
+			"wrong": [
+				"Because his teachers forbid the word class in class discussions.",
+				"Because his school has no students from different family backgrounds."
+			],
+			"explanation": "Tobias sagt, dass niemand in seiner Klasse das Wort class ausspricht, und nennt stattdessen Jobs und Studium; die Erklärung lautet also nicht, dass das Thema verboten oder abwesend wäre."
+		},
+		"takeaway": "Regionale und soziale Identität zeigt sich in Entscheidungen und in Wörtern: Prüfe jede Aussage daran, wen sie betrifft und wer sie tatsächlich entscheidet.",
+		"practice": [
+			{
+				"prompt": "A comprehensive in England takes every child in the area, whatever the ___.",
+				"answers": [
+					"marks"
+				],
+				"feedback": "marks meint das Ergebnis der Prüfung; comprehensive heißt, dass die Schule alle Kinder der Region aufnimmt, unabhängig vom Ergebnis."
+			},
+			{
+				"prompt": "Rhys says our curriculum is set in Wales, not in ___, and that this is not a detail.",
+				"answers": [
+					"London"
+				],
+				"feedback": "London steht hier für die zentrale englische Ebene; Rhys’ Gegenposition ist die eigene Regierung in Cardiff, die über Fächer und Schuljahr entscheidet."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Read the magazine page and fill in a table with three columns (Liverpool, Cardiff, Ohio) and three rows: who decides about the school system, how the speaker talks about social class, and what a visitor would misunderstand. Use at least two details from the text for each column and add one sentence of your own at the end.",
+				"model": "Liverpool: which schools the families choose between — a comprehensive that takes every child in the area, and a grammar school that families plan for years ahead; class — the word does not appear in the text, but the choice of school and the future of the children carry it; visitor misunderstanding — a comprehensive means that everybody comes, not that nobody can choose. Cardiff: who decides — the government in Cardiff sets the subjects and the shape of the school year; class — Rhys speaks about a decision he can point to in a document rather than about class; visitor misunderstanding — his cousin had a different history course and asked whether it was a different country. Ohio: who decides — the elected local school board, the state and the district that pays for the buildings; class — nobody names class, they name jobs and college; visitor misunderstanding — the local debate about sports is not the British grammar-school debate. My own sentence: in all three places the school is not a private matter, and the words differ more than the structures do.",
+				"criteria": [
+					"Für jede der drei Spalten werden mindestens zwei Angaben aus dem Text benannt und zugeordnet.",
+					"Die Unterschiede zwischen den Ländern werden an je einer Stelle aus dem Text belegt und nicht verallgemeinert.",
+					"Der eigene Schlusssatz benennt eine Beobachtung und keine allgemeine Regel über Großbritannien oder die USA."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write about one hundred and thirty words for the school magazine. Explain how region and social class shape the school day in the UK and in the USA, use two details from the magazine page and one example from your own region, and end with one question for your readers. Do not invent a figure.",
+				"model": "Region decides more in the UK than many visitors expect. In Liverpool, as Nadia describes it, the map of the city can be read in the school choices of its parents, because a grammar school is a plan that families make years in advance. In Cardiff the same idea works differently: the curriculum is set in Wales, so Rhys can point to the decision in a document, while his cousin in England had a different history course. In Ohio the arguments in Tobias’s class are about sports, jobs and college, and nobody names class out loud. Our own region adds a fourth picture: our bus route decides who arrives at the afternoon club, and that has little to do with marks. Which school choices does your region make for you, and who decided them?",
+				"criteria": [
+					"Der Text erklärt die Wirkung von Region und Schicht mit zwei Angaben aus dem Material und einem eigenen Beispiel.",
+					"Das eigene Beispiel wird als eigener Fall eingeführt und nicht als Beleg für alle Regionen genutzt.",
+					"Die Schlussfrage bleibt offen und bezieht die Lesenden mit ein."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Was prägt Identität: Region, Schicht oder Schulentscheidung?",
+				"language": "en",
+				"pieces": [
+					{
+						"id": "region",
+						"label": "Region",
+						"note": "Region zeigt sich in Schulwahl, Vereinen, Wortschatz und der Geschichte, die Familien weitererzählen."
+					},
+					{
+						"id": "class",
+						"label": "Class",
+						"note": "Schicht wird im britischen Englisch offener benannt, im US-Englischen eher über Einkommen und Bildung umschrieben."
+					},
+					{
+						"id": "school",
+						"label": "School decisions",
+						"note": "Wer über Schulpolitik entscheidet, ist regional verschieden: die Stadt, die Landesregierung, der Bundesstaat, der Bezirk."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "school",
+					"label": "Who decides about the school system in the three places in the text?",
+					"explanation": "In Cardiff entscheidet die Landesregierung, in Ohio Schule, Staat und Bezirk; in Liverpool nennt der Text keine entscheidende Stelle, nur die Schulwahl der Familien: eine Schule für alle Kinder oder eine Grammar School, für die sie Jahre voraus planen."
+				},
+				{
+					"answer": "region",
+					"label": "Where does Rhys say the difference to his cousin becomes visible?",
+					"explanation": "Er nennt den Geschichtsunterricht: zwei Länder, zwei Curricula, obwohl beide im Vereinigten Königreich liegen."
+				},
+				{
+					"answer": "class",
+					"label": "How does Tobias’s group talk about money instead of class?",
+					"explanation": "Sie nennen Jobs, Studium und Geld; der Begriff Schicht fällt in seiner Klasse nicht."
+				}
+			]
+		}
+	},
+	{
+		"id": "e12-topic-religion-values",
+		"stage": "topics",
+		"title": "Religion, values and norms",
+		"skill": "Religion, Werte und Normen in den Zielkulturen untersuchen und mit eigenen Wertvorstellungen vergleichen.",
+		"bindings": [
+			"5"
+		],
+		"tracks": [
+			"gA",
+			"eA"
+		],
+		"sourceIds": [
+			"lp-ga",
+			"lp-ea",
+			"un-udhr",
+			"bpb"
+		],
+		"paragraphs": [
+			"Religion ist in England, Wales, Schottland und Nordirland etwas anderes als in den USA, und sie ist auch nicht dasselbe wie in einer einzelnen Gemeinde. Institutionell ist das entscheidend: In England gibt es mit der Church of England eine anglikanische Kirche mit besonderem Rechtsstatus, in Wales die Church in Wales, eine anglikanische Kirche, die seit 1920 keine Staatskirche mehr ist, in Schottland die Church of Scotland als presbyterianische Nationalkirche; Nordirland hat keine etablierte Kirche, und in den USA gibt es keine etablierte Religion, denn die Trennung von Staat und Kirche ist verfassungsrechtlich verankert. Prüfe solche Aussagen an einer Quelle, statt sie aus dem Gedächtnis zu übernehmen.",
+			"Werte stehen nicht in der Überschrift, sondern in Handlungen. Ein Fastenmonat, ein Schulfest, ein Gruß, ein Speiseverbot und die Frage, ob man bei einem Unfall zuerst die eigene Familie oder den Nachbarn fragt, zeigen, was in einer Gemeinschaft gilt. Und Normen sind nicht neutral: Sie gelten oft nur für die, die sie nie infrage gestellt haben.",
+			"Beim Vergleich mit der eigenen Haltung hilft eine Frage, die nichts voraussetzt: Welche Regel steht hier zur Debatte, und welche Werte würde sie berühren? So kannst du eine Norm aus einer Zielkultur prüfen, ohne sie zu bewerten oder für allgemeingültig zu erklären. Zahlen zur Religionszugehörigkeit zählen je nach Erhebung verschieden und ändern sich mit jeder Zählung; die amtlichen Stellen stehen in der Quellenliste."
+		],
+		"material": "From the ethics club sheet of Bellhaven International School: six questions about belief, custom and volunteering.\n\nNadiya, sixth-former: During the month of fasting I sit the same exams as everybody else, and my school lets me break my fast at the same break, not at noon. That sounds small, but it decides whether I can keep my concentration. My friends bring food and they do not ask me about it. That is the norm: you do not comment on what somebody does not eat.\n\nMr Doyle, theology teacher: The school assembly is not a service. It is a slot where the head reads something, and we do not treat it as a prayer. What I like about the church in my town is different: it opens its hall in the evening for anybody who needs a warm room, and nobody checks whether you come in.\n\nJonas, ninth-former, no religion: I volunteer on Saturdays at the food bank in the old market hall. The sign at the door says that everybody is welcome, and I never had to explain that I have no religion at all. On my first morning an older woman simply handed me a box and said the tea is over there. We sort, we carry, we talk. If the volunteers had been a church group, I might not have come. That is why the word matters.\n\nEditorial note: Values can be read in the arrangements. A timetable, a door sign and a list of tasks say more about what a community holds to be good than any statement of belief. The figures for religious affiliation differ from country to country and change with every count, so this sheet names no numbers and sends you to the official statistics instead.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"speaking": true,
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Why does Jonas say that the word matters for him?",
+			"answer": "Because if the volunteers had been a church group, he might not have come to help at the food bank.",
+			"wrong": [
+				"Because he does not want to be seen with people who go to church.",
+				"Because the food bank only helps people who belong to a religion."
+			],
+			"explanation": "Jonas nennt genau diese Bedingung: Hätten die Freiwilligen zu einer Kirchengemeinschaft gehört, wäre er vielleicht nicht gekommen. Das zeigt, dass die Wortwahl über die Teilhabe entscheidet."
+		},
+		"takeaway": "Werte zeigen sich in Arrangements und Handlungen, nicht in Bekenntnissen: Benenne die beteiligte Regel, prüfe sie an einer Quelle und halte dein Urteil offen.",
+		"practice": [
+			{
+				"prompt": "My school lets me break my fast at the same break as everybody else, so I can ___ my concentration during the exams.",
+				"answers": [
+					"keep"
+				],
+				"feedback": "keep ist die Folge, die Nadiya nennt: Weil die Pause normal bleibt, kann sie während der Prüfungen konzentriert arbeiten."
+			},
+			{
+				"prompt": "The volunteers at the food bank never asked whether I come to the market hall on Saturdays, because the door sign says ___ is welcome.",
+				"answers": [
+					"everybody"
+				],
+				"feedback": "everybody schließt alle ein; deshalb musste Jonas seine Glaubenszugehörigkeit nicht erklären und konnte mithelfen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Read the ethics club sheet and fill in a grid with three columns (Nadiya, Mr Doyle, Jonas) and three rows: the norm or arrangement, the value behind it, and what the speaker says a newcomer would misunderstand. Use only what the text says and add one sentence of your own.",
+				"model": "Nadiya: norm — the school lets her break her fast at the same break as everybody else during the exam month; value — a rule that keeps her able to concentrate and treats her like everybody else; misunderstanding — that the school makes a special accommodation, when for her the point is that nothing special is visible. Mr Doyle: norm — the assembly is a slot where the head reads something, and the church opens its hall in the evening for anybody who needs a warm room; value — hospitality that does not ask about belief; misunderstanding — that a school assembly is a service, or that his church only helps its own. Jonas: norm — the food bank volunteers on Saturdays and nobody asks about religion; value — help without a test of belief; misunderstanding — that the volunteers would have been a church group and that he would then have stayed away. My own sentence: all three describe arrangements rather than statements, and all three make it easier for a newcomer to take part.",
+				"criteria": [
+					"Für jede der drei Stimmen werden Regel beziehungsweise Arrangement, Wert und mögliche Fehlvorstellung getrennt notiert.",
+					"Jede Zelle stützt sich auf eine Angabe aus dem Text und wird nicht mit allgemeinem Wissen gefüllt.",
+					"Der eigene Satz zieht eine Beobachtung aus den drei Spalten und formuliert sie nicht als allgemeines Gesetz."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Prepare a spoken contribution of about one hundred and twenty words for the school assembly in which you compare one norm from the sheet with a norm from your own family or neighbourhood. Name the rule, the value behind it, and one point where you agree or differ with the people in the sheet. Speak from short notes and do not read your notes out.",
+				"model": "I want to begin with the rule about food in the ethics club sheet: nobody comments on what somebody does not eat. In my family the same rule exists, and it works in the opposite direction. When my grandmother cooks, nobody asks why the pot on the stove is different, and nobody would describe my family by the food we do not eat. The value behind both rules is the same: a person should not have to explain a choice in order to sit down at a table. Where I differ is in the explanation. Nadiya says that the norm protects her during the exam month, and I understand that. But I think the rule also protects the people who notice nothing, because they are spared the question. What would your family do if a new rule came to your table?",
+				"criteria": [
+					"Der mündliche Beitrag benennt eine Regel aus dem Material und eine aus der eigenen Umgebung.",
+					"Der Wert hinter beiden Regeln wird benannt und der eigene Standpunkt an einem konkreten Punkt festgemacht.",
+					"Die Sprechweise stützt sich auf Stichpunkte und bleibt frei formuliert."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Welche Regel, welcher Wert, welches Arrangement?",
+				"language": "en",
+				"pieces": [
+					{
+						"id": "rule",
+						"label": "The rule",
+						"note": "Die konkrete Regel steht im Text: Pause, Speise, Tür, Zeitplan, Ablauf."
+					},
+					{
+						"id": "value",
+						"label": "The value",
+						"note": "Der Wert dahinter wird über die Handlung sichtbar: Gastfreundschaft, Zugehörigkeit, Hilfe ohne Prüfung."
+					},
+					{
+						"id": "arrangement",
+						"label": "The arrangement",
+						"note": "Zeitplan, Türschild und Aufgabenliste verraten mehr über eine Gemeinschaft als jedes Glaubensbekenntnis."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "arrangement",
+					"label": "What in the text shows the value of a community better than a statement of belief?",
+					"explanation": "Der Hinweis auf Zeitplan, Türschild und Aufgabenliste macht den Wert an der Organisation sichtbar, nicht am Bekenntnis."
+				},
+				{
+					"answer": "value",
+					"label": "Which value does the food bank defend?",
+					"explanation": "Hilfe ohne Prüfung der Zugehörigkeit; gerade deshalb ist Jonas überhaupt erst dorthin gekommen."
+				},
+				{
+					"answer": "rule",
+					"label": "Which rule does Nadiya describe?",
+					"explanation": "Dass niemand kommentiert, was jemand isst, und dass sie ihre Fastenpause zur normalen Pause macht."
+				}
+			]
+		}
+	},
+	{
+		"id": "e12-topic-media",
+		"stage": "topics",
+		"title": "Media and media literacy",
+		"skill": "Mediennutzung und Medienlandschaft untersuchen und media literacy an Beispielen anwenden.",
+		"bindings": [
+			"5"
+		],
+		"tracks": [
+			"gA",
+			"eA"
+		],
+		"sourceIds": [
+			"lp-ga",
+			"lp-ea",
+			"fullfact"
+		],
+		"paragraphs": [
+			"Die Medienlandschaft ist keine Liste von Sendern, sondern die Frage, wer wem etwas erzählt. Im UK prägen öffentlich-rechtliche Sender, eine starke Tagespresse und ein dichtes Netz lokaler Angebote das Bild; in den USA dominieren kommerzielle Sender, große Netzwerke und Plattformen. In beiden Ländern erreichen Nachrichten viele junge Menschen zuerst über Plattformen, und was sie sehen, hängt an einem Personalisierungssystem, das sie nicht kontrollieren.",
+			"Medienkompetenz heißt hier mehr als Quellen sammeln. Sie heißt, eine Meldung zu prüfen, bevor du sie weitergibst: Wer hat sie geschrieben, was will sie bewirken, wo steht das Original, welche Zahlen stehen dahinter, und was fehlt? Diese fünf Fragen unterscheiden in wenigen Minuten eine Meldung von einer Behauptung, und sie schützen dich vor der einen Sorte Fehler, die sich am schnellsten verbreitet.",
+			"Alle Zahlen zur Mediennutzung ändern sich mit jeder Erhebung, deshalb nennt diese Lektion keine Anteile. Du findest die aktuellen Werte selbst bei den amtlichen Erhebungsstellen und bei den Fact-Check-Angeboten aus der Quellenliste. Wichtiger als die Zahl ist die Frage, was sie misst: Ein Anteil ohne Angabe von Erhebungsart und Zeitraum sagt wenig und wird trotzdem gern zitiert."
+		],
+		"material": "Radio Bellhaven: ninety seconds on checking a headline.\n\nPresenter: A headline can make you angry before you have read a single sentence. Here is what our media club does.\n\nNina, club member: Step one, we ask who wrote it. Step two, we ask what they are selling or what they want us to do. A headline without a source is not a fact, it is an invitation.\n\nPresenter: And step three?\n\nNina: We look for the original. Not the picture that was posted, but where it comes from. If a video has no date and no place, we do not share it.\n\nPresenter: What about the numbers?\n\nNina: Numbers are the easiest thing to fake and the hardest thing to check. If nobody names the source, we leave the number out. We also ask what the article leaves out, because that is where the story usually is.\n\nPresenter: Three minutes of work that saves an afternoon of arguing.",
+		"materialLabel": "Originales Hörskript, für das Paket verfasst",
+		"materialLanguage": "en",
+		"listening": true,
+		"accent": "en-GB",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "According to the radio piece, what does a headline without a source offer the reader?",
+			"answer": "An invitation to react, not a fact that can be checked.",
+			"wrong": [
+				"A reliable summary of the article behind it.",
+				"A warning that the story is still unconfirmed."
+			],
+			"explanation": "Nina sagt, eine Schlagzeile ohne Quelle sei kein Faktum, sondern eine Einladung; die Prüfung setzt deshalb zuerst bei Urheber und Ursprung an."
+		},
+		"takeaway": "Prüfe Meldungen in fünf Schritten: Urheber, Interesse, Original, Zahl, Lücke — und schreibe nichts weiter, was du nicht belegen kannst.",
+		"practice": [
+			{
+				"prompt": "We look for the original. Not the picture that was posted, but where it ___.",
+				"answers": [
+					"comes from"
+				],
+				"feedback": "comes from nennt die Herkunft; erst der Ausgangspunkt erlaubt überhaupt eine Prüfung von Ort, Zeit und Inhalt."
+			},
+			{
+				"prompt": "Numbers are the easiest thing to fake and the hardest thing to ___.",
+				"answers": [
+					"check"
+				],
+				"feedback": "check meint die Prüfung; ohne genannte Quelle bleibt die Zahl im Text stehen, ohne Aussage."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Listen to the radio piece twice and fill in a table with three columns (who wrote it, what it wants, the original) and three rows: the question the club asks, an example of a post that would fail it, and what you would do next. Add the two further checks from the piece and write one sentence on why the last check is the hardest one for a reader in a hurry.",
+				"model": "Who wrote it: the club asks for the name of the publication or account; a post without a name fails because nobody can be asked who takes responsibility; next step is to write down what we actually know before we send it. What it wants: the club asks whether the headline asks us to buy, to share or to be angry; a headline that wants us to be angry fails because the emotion takes the place of the information; next step is to read the second paragraph before reacting. The original: the club asks where the picture or the claim comes from; a reposted video fails because the moment of the recording is unknown; next step is to look for the first source. The two further checks are the number and what is left out. The last check is the hardest one, because a gap is never marked: a reader in a hurry notices an angry sentence, but not the sentence that is missing.",
+				"criteria": [
+					"Für jede der drei Spalten werden Frage, Gegenbeispiel und nächster Schritt benannt.",
+					"Die beiden weiteren Prüfschritte für Zahlen und Auslassungen werden ergänzt und erläutert.",
+					"Der Schlusssatz begründet die Schwierigkeit der letzten Prüfung an ihrer Wirkung auf Lesende."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "You have found a headline about a decision that affects your town. Write about one hundred and twenty words for the school website: state the claim in one sentence, apply the checks from the radio piece to it, and finish with your verdict and the one check you could not complete. Do not use a figure you cannot name a source for.",
+				"model": "The headline says that the council has closed the swimming pool for repairs until next spring. My first check is the writer: the article names a reporter and the council, so that check passes. The second is the interest: it does not ask me to buy or to be angry. The third is the original: the council notice the article refers to gives the same dates. The fourth is the number: the article gives a cost but does not say where the cost comes from, so the closing is confirmed and the cost is not. The fifth check is the gap: nothing says whether the pool has a plan during the repair, and that is the check I could not complete.",
+				"criteria": [
+					"Die Behauptung wird zuerst in einem Satz festgehalten und danach einzeln geprüft.",
+					"Mindestens drei der fünf Checks aus dem Material werden auf den konkreten Fall angewendet.",
+					"Das Urteil trennt gesicherte Angaben von offenen Punkten und benennt die fehlende Quelle."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Welche Prüfung steht an: Urheber, Zahl oder Lücke?",
+				"language": "en",
+				"pieces": [
+					{
+						"id": "source",
+						"label": "Who wrote it",
+						"note": "Name und Ort der Meldung: ohne Namen kann niemand nachfragen, und ohne Ort nichts vergleichen."
+					},
+					{
+						"id": "number",
+						"label": "The number",
+						"note": "Zahlen ohne genannte Quelle sind Dekoration; die Quelle gehört mitgeschrieben, sonst bleibt die Zahl draußen."
+					},
+					{
+						"id": "gap",
+						"label": "What is missing",
+						"note": "Die Auslassung ist der eigentliche Fund: Dort steht, was die Meldung erreichen und auslösen will."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "source",
+					"label": "Why does the club ask who wrote it before anything else?",
+					"explanation": "Ohne Namen und Ort gibt es niemanden, den man nachfragen könnte; alles Weitere bliebe Vermutung."
+				},
+				{
+					"answer": "number",
+					"label": "What does the club do with a number whose source is not named?",
+					"explanation": "Die Zahl bleibt außen vor; sie weiterzugeben hieße, eine Angabe zu verbreiten, die niemand geprüft hat."
+				},
+				{
+					"answer": "gap",
+					"label": "Where is the story usually to be found, according to the piece?",
+					"explanation": "In dem, was der Text weglässt; deshalb fragt der Club als Letztes danach, denn eine Lücke ist nie markiert."
+				}
+			]
+		}
+	},
+	{
+		"id": "e12-topic-shakespeare",
+		"stage": "topics",
+		"title": "Shakespeare and the Elizabethan stage",
+		"skill": "Theater und Gesellschaft im Elisabethanischen Zeitalter untersuchen und Shakespeare heute einordnen.",
+		"bindings": [
+			"5"
+		],
+		"tracks": [
+			"gA",
+			"eA"
+		],
+		"sourceIds": [
+			"lp-ga",
+			"lp-ea",
+			"folger-works",
+			"folger-sonnets"
+		],
+		"paragraphs": [
+			"Das Theater des Elisabethanischen Zeitalters war öffentliches Publikumserlebnis und zugleich ein Stück Staatsgeschäft: Die Playhouses wurden von Kompanien geführt, die sich auf königliche Protektion stützten, und unterstanden der Zensur des Master of the Revels. Die großen Playhouses waren offene Freilichttheater ohne künstliche Beleuchtung, deshalb fanden die Vorstellungen nachmittags bei Tageslicht statt; Kerzen brauchten erst die überdachten Häuser wie Blackfriars. Diese Rahmenbedingungen erklären, warum die Stücke schnell und kräftig geschrieben waren und warum die Bühne fast leer blieb.",
+			"Das Publikum war nicht still: Zuschauer applaudierten, pfiffen, schliefen, redeten und warfen Gegenstände, und auf der Bühne standen fast nur Männer, denn Frauenrollen übernahmen Knaben. Solche Details sind keine Kuriositäten, sondern Erklärung. Was das Publikum erwartete, bestimmt Form und Inhalt eines Stücks, und die Erwartung änderte sich mit jeder Inszenierung.",
+			"Shakespeare heute einzuordnen heißt, zwei Dinge zu vergleichen: den Text, der um 1600 für dieses Publikum entstand, und die Inszenierungen, die daraus in jeder Zeit gemacht wurden. Ob eine moderne Fassung im Originalton, mit moderner Kleidung oder als Verfilmung läuft, verändert, was der Text beim Publikum auslöst. Belege dafür findest du bei den Aufführungen selbst; Zahlen zu Besucherzahlen ändern sich laufend und stehen deshalb nicht hier."
+		],
+		"material": "Audio guide, the old playhouse, gallery one.\n\nGuide: You are standing where the groundlings stood, the cheapest place in the house. From here you see the stage without a roof over it. The players come in from the street, not through a door.\n\nImogen, student guide: The audience talked, ate and moved during the play. They were not a silent mass. People paid a penny to stand here, the same price whether you were rich or not, as long as you were there before the beginning.\n\nGuide: Look at the stage. There are no curtains and no painted walls. A throne is a chair, and a forest is a few branches.\n\nImogen: And the women you see on stage are boys. The roles of women were played by young men until the ban was lifted.\n\nGuide: The plays survived in print. A folio printed after the author died collected them for the readers of the next century.",
+		"materialLabel": "Originales Hörskript, für das Paket verfasst",
+		"materialLanguage": "en",
+		"listening": true,
+		"accent": "en-GB",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "According to the audio guide, why was the stage almost empty?",
+			"answer": "Because there were no curtains and no painted walls: a throne was a chair and a forest a few branches.",
+			"wrong": [
+				"Because the playhouse had no money for scenery.",
+				"Because the audience would not have seen anything on a bare stage."
+			],
+			"explanation": "Die Führung nennt die leere Bühne als Gestaltungsentscheidung: keine Vorhänge, keine bemalten Wände, ein Thron ist ein Stuhl und ein Wald ein paar Zweige; das Skript nennt kein Geld."
+		},
+		"takeaway": "Erst die Rahmenbedingungen lesen, dann das Stück: Publikum, Bühne, Zensur und Druck erklären, warum der Text so und nicht anders gebaut ist.",
+		"practice": [
+			{
+				"prompt": "A throne is a chair, and a forest is a few ___, so the stage stays almost empty.",
+				"answers": [
+					"branches"
+				],
+				"feedback": "branches bezeichnet die Zweige, die den Wald ersetzen; die Bühne bleibt bewusst arm an Requisiten, damit die Sprache trägt."
+			},
+			{
+				"prompt": "The roles of women were played by young men until the ___ was lifted.",
+				"answers": [
+					"ban"
+				],
+				"feedback": "ban meint das Verbot, Frauen auf der Bühne zu zeigen; erst nach dessen Aufhebung traten wieder Frauen auf."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Listen to the audio guide and fill in a table with three columns (the audience, the stage, the text) and three rows: what the guide describes, why it mattered for the play, and what it means for a modern staging. Use at least two details from the script and add one sentence of your own at the end.",
+				"model": "The audience: what it was — the groundlings stood in the yard for a penny, and the audience talked, ate and moved during the play; why it mattered — a noisy, moving audience pushed the actors to be loud and quick; for a modern staging — a silent seated house changes what the actors can do and what the audience expects. The stage: what it was — no roof, no curtains, no painted walls, a throne was a chair and a forest a few branches; why it mattered — the scene had to be carried by language and by the bodies of the players; for a modern staging — sets and projections do work that the text used to do itself. The text: what it was — the plays survived in print, and a folio collected them after the author died; why it mattered — readers of the next century got texts that the stage alone would have lost; for a modern staging — the printed text is the base that every production argues with. My own sentence: the conditions of the first playhouse are not decoration, they are an instruction for every later staging.",
+				"criteria": [
+					"Für alle drei Spalten werden Beschreibung, Funktion für das Stück und Folge für eine moderne Inszenierung getrennt notiert.",
+					"Jede Zelle verweist auf eine Angabe aus dem Hörskript statt auf allgemeines Wissen zum Elisabethanischen Zeitalter.",
+					"Der eigene Schlusssatz formuliert einen Bezug zwischen historischen Bedingungen und heutiger Inszenierung."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Your class is preparing a programme note for a modern production of an Elizabethan play. Write about one hundred and thirty words in which you explain what the original audience brought with it, name two features of the original staging, and describe how one modern choice changes the effect on the audience. End with one question for your readers.",
+				"model": "The first audience came to a building without a roof, and it came to be loud: they talked, ate and moved during the play. Two features of the original staging explain the play. There was almost no scenery, so a throne was a chair and a forest a few branches; and the women on stage were boys, so the voice you hear is not the voice the character would have. A modern director now has choices the original never had. If the production keeps the bare stage, the audience reads the language as the main event, as it once was. If the same play moves into a flat, the words stay but the intimacy changes, and the audience listens for politics rather than strangeness. What would you want a modern staging to keep?",
+				"criteria": [
+					"Der Text beschreibt das ursprüngliche Publikum mit einer Angabe aus dem Material.",
+					"Zwei Merkmale der historischen Bühne werden benannt und mit ihrer Folge für das Stück verbunden.",
+					"Eine moderne Inszenierungsentscheidung wird beschrieben, und ihre Wirkung wird begründet."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "timeline",
+				"caption": "Vom Playhouse zum gedruckten Text und zur heutigen Inszenierung",
+				"language": "en",
+				"pieces": [
+					{
+						"id": "playhouse",
+						"label": "The playhouse",
+						"note": "Das öffentliche Theater ohne Dach, mit lärmendem Publikum und einer fast leeren Bühne."
+					},
+					{
+						"id": "folio",
+						"label": "The printed folio",
+						"note": "Die Texte überleben auf dem Papier und gesammelt für die Lesenden des nächsten Jahrhunderts."
+					},
+					{
+						"id": "today",
+						"label": "Stagings today",
+						"note": "Jede Zeit macht aus demselben Text eine neue Inszenierung mit eigenen Entscheidungen."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "playhouse",
+					"label": "What did the first audiences bring with them into the playhouse?",
+					"explanation": "Sie brachten Lärm, Bewegung und Erwartung an Tempo mit; daraufhin sind die Stücke der Zeit gebaut."
+				},
+				{
+					"answer": "today",
+					"label": "What does a modern staging decide that the first audience never had to think about?",
+					"explanation": "Bühnenbild, Kostüm, Sprache und Länge; jede dieser Entscheidungen verändert die Wirkung des Textes."
+				},
+				{
+					"answer": "folio",
+					"label": "Why did the plays survive at all?",
+					"explanation": "Weil sie gedruckt wurden und ein Sammelband sie bewahrte, als die Bühne längst still war."
+				}
+			]
+		}
+	},
+	{
+		"id": "e12-topic-current-events",
+		"stage": "topics",
+		"title": "Current events and developments",
+		"skill": "Aktuelle Ereignisse und Entwicklungen in Gesellschaft, Politik und digitaler Welt einordnen und kritisch prüfen.",
+		"bindings": [
+			"5"
+		],
+		"tracks": [
+			"gA",
+			"eA"
+		],
+		"sourceIds": [
+			"lp-ga",
+			"lp-ea",
+			"fullfact",
+			"gov-uk"
+		],
+		"paragraphs": [
+			"Aktuelle Ereignisse kann man nicht auswendig lernen, man kann sie nur strukturiert verfolgen. Entscheidend ist deshalb die Methode: Was ist überhaupt geschehen, wer berichtet es, welche Interessen stehen dahinter, und was ist noch offen? Ein Text über ein Ereignis ist immer auch eine Auswahl, und diese Auswahl folgt einer Absicht. Wer nur die Überschrift liest, übernimmt diese Auswahl, ohne es zu merken.",
+			"Die digitale Welt verändert, was Aktualität bedeutet. Was heute in deinem Feed steht, kann morgen verschwunden sein, während die Suche eine ältere Fassung zeigt. Deshalb gehört zu jeder Meldung das Datum und zu jeder Zahl die Stelle, an der sie steht. Ohne diese beiden Angaben ist eine Aussage nicht überprüfbar, sondern nur glaubwürdig formuliert, und das ist ein Unterschied, den man in der Klausur zeigen muss.",
+			"In Gesellschaft und Politik entstehen die Themen, an denen sich Streit entzündet: Wandel der Bevölkerungsstruktur, Migration, Wohnen, Arbeit und Klima. Behandle solche Themen nicht als Faktenkatalog, sondern als Interessenlage: Wer ist betroffen, wer entscheidet, wer zahlt, und wer hat das letzte Wort. Die Zahlen zu diesen Themen sind im Wandel; die amtlichen Stellen und die Fact-Check-Angebote der Quellenliste zeigen, wo du sie selbst prüfen kannst."
+		],
+		"material": "The guide of the Bellhaven school newspaper: how we follow a story.\n\nReporter A: A story has a life, and most of the mistakes happen in the first hour. When the first message arrives, we know very little: a claim, a picture, no place, no date. If we print that as a fact, we have already made an error we cannot undo.\n\nReporter B: So we mark it. Everything starts as unconfirmed. We look for the original source, we look for a second independent source, and we ask what we still cannot know. Only when two independent sources agree do we write it as a report.\n\nReporter A: And then the story moves on. Often the first version is wrong in a small way, the place or the year, and later the correction comes. We print the correction next to the first text, not quietly in a corner.\n\nReporter B: The digital part makes it faster and less careful. A picture that was taken in one place and posted in another travels with a new caption. A number without a source is decoration.\n\nReporter A: And opinion? A letter to the editor is not a report, however true it sounds. We label it.\n\nReporter B: Our rule is short: we publish what we can show, we name what we cannot show, and we never invent a figure. If the figure matters, we send the reader to the place where it comes from and we say what kind of figure it is.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "According to the guide, when does a story count as a report?",
+			"answer": "When two independent sources agree, and even then only for what can be shown.",
+			"wrong": [
+				"When the first message arrives with a picture and a caption.",
+				"When the newspaper has printed a correction next to the first text."
+			],
+			"explanation": "Die Redaktion schreibt erst dann von einem Bericht, wenn zwei unabhängige Quellen übereinstimmen; die Korrektur gehört zu einem späteren Stadium der Geschichte."
+		},
+		"takeaway": "Aktuelle Entwicklungen prüfst du in vier Schritten: Quelle, Datum, Gegenquelle, Korrektur — und du kennzeichnest, was offen bleibt.",
+		"practice": [
+			{
+				"prompt": "Everything starts as ___. We look for the original source and for a second independent source.",
+				"answers": [
+					"unconfirmed"
+				],
+				"feedback": "unconfirmed markiert den Startzustand; erst zwei unabhängige Quellen erlauben die Formulierung als Bericht."
+			},
+			{
+				"prompt": "We publish what we can show, we name what we cannot show, and we never invent a ___.",
+				"answers": [
+					"figure"
+				],
+				"feedback": "figure meint die Angabe in Zahlen; ohne Beleg bleibt sie eine Behauptung, die den Namen des Absenders tragen würde."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Read the guide and fill in a table with three columns (the first hour, the correction, the digital picture) and three rows: what the reporter does, what can go wrong, and which rule of the paper it follows. Use at least two details from the text and add one sentence of your own.",
+				"model": "The first hour: what the reporter does — everything starts as unconfirmed, the original source and a second independent source are looked for, and only their agreement allows the wording as a report; what can go wrong — a picture with no place and no date is printed as fact, and that error cannot be undone; rule — we publish what we can show. The correction: what the reporter does — a wrong place or year is corrected next to the first text, not quietly in a corner; what can go wrong — a hidden correction lets the first version keep its authority; rule — we name what we cannot show. The digital picture: what the reporter does — the original is searched for and the caption compared with the place the picture comes from; what can go wrong — a picture from one place travels with a new caption; rule — we never invent a figure, and we send the reader to the place where it comes from. My own sentence: the guide is mostly a list of things not to do too early.",
+				"criteria": [
+					"Für alle drei Spalten werden Vorgehen, Risiko und die zugehörige Regel der Zeitung getrennt benannt.",
+					"Jede Zelle stützt sich auf eine Angabe aus dem Text und nicht auf allgemeine Regeln des Journalismus.",
+					"Der eigene Satz formuliert eine Beobachtung zu den drei Spalten und keine Wiederholung der Überschrift."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write about one hundred and thirty words for the school newspaper: choose one current development you have followed this week, describe it in three steps (what is confirmed, what is claimed, what is still open), name the places where a reader can check it, and end with one question you would ask a decision-maker. Do not use a figure you cannot trace to a source.",
+				"model": "The development I followed this week is the plan for the new bus route in our town, which the council announced on Monday. What is confirmed: the route changes in the autumn, the timetable is published, and the council says the change is meant to shorten the journey to the secondary school. What is claimed: the announcement says the new route will serve the whole district, but nobody has published the passenger numbers, so I take this as a claim. What is still open: whether the evening service will run at all. A reader can check the timetable and the council minutes, and the news agency pages of the two regional newspapers carry the announcements. My question to the decision-maker would be this: what happens to pupils who finish the last club session after the last evening departure, and has that been counted in the plan?",
+				"criteria": [
+					"Der Text trennt bestätigte Angaben, Behauptungen und offene Punkte in drei deutlich markierten Schritten.",
+					"Die genannten Prüfstellen sind benannt, und keine Zahl wird ohne Herkunft verwendet.",
+					"Die Schlussfrage ist an eine entscheidende Person gerichtet und aus der Beschreibung ableitbar."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Behauptung, Quellen, Korrektur: was zuerst und was zuletzt?",
+				"language": "en",
+				"pieces": [
+					{
+						"id": "claim",
+						"label": "The first claim",
+						"note": "Die erste Meldung ist eine Behauptung: Bild, Ort und Datum fehlen oft, und genau dort entstehen die Fehler."
+					},
+					{
+						"id": "sources",
+						"label": "Two sources",
+						"note": "Erst wenn zwei unabhängige Quellen dasselbe sagen, darf die Meldung als Bericht erscheinen."
+					},
+					{
+						"id": "correction",
+						"label": "The correction",
+						"note": "Korrekturen stehen neben dem ersten Text, damit die alte Fassung ihre Autorität verliert."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "sources",
+					"label": "What has to happen before a story may be written as a report?",
+					"explanation": "Zwei unabhängige Quellen müssen übereinstimmen; eine Quelle allein bleibt eine Behauptung."
+				},
+				{
+					"answer": "claim",
+					"label": "Why does the guide start every story as unconfirmed?",
+					"explanation": "In der ersten Stunde ist fast nichts bekannt, und ein einmal gedruckter Fehler lässt sich nicht zurücknehmen."
+				},
+				{
+					"answer": "correction",
+					"label": "Where does the paper print a correction?",
+					"explanation": "Direkt neben dem ersten Text, damit die Lesenden die alte Fassung sehen und ihr Urteil korrigieren können."
+				}
+			]
+		}
+	},
+	{
+		"id": "e12-topic-literature-media",
+		"stage": "topics",
+		"title": "Literature and media: novel, drama, film",
+		"skill": "Roman, Drama, Gedichte, short stories und Spielfilm als Gegenstände der Analyse und Interpretation erarbeiten.",
+		"bindings": [
+			"5"
+		],
+		"tracks": [
+			"gA",
+			"eA"
+		],
+		"sourceIds": [
+			"lp-ga",
+			"lp-ea",
+			"poetry-archive",
+			"bfi",
+			"folger-sonnets"
+		],
+		"paragraphs": [
+			"Jede Form beantwortet andere Fragen. Der Roman zeigt eine Erzählstimme, die Zeit und das Wissen einer Figur; das Drama zeigt Figuren, die sprechen, und lässt Bühnenbild und Regie offen; das Gedicht verdichtet in wenigen Zeilen; die short story lässt Lücken; der Film trägt Bedeutung in Bild, Schnitt und Ton. Bevor du deutest, solltest du die Form bestimmen, denn sie ist die erste Bedingung jeder Analyse.",
+			"Für die Arbeit mit mehreren Formen hilft ein gemeinsames Vorgehen: Erst beschreibst du, was das Material zeigt, dann vergleichst du, was eine andere Form aus demselben Stoff macht, und erst danach deutest du. Genau dieser Dreischritt verhindert, dass du ein Thema mit der Form verwechselst und dass eine Deutung ohne Beleg bleibt.",
+			"Die Werke selbst kann die App nicht liefern: Ein Roman als Ganzschrift, ein Drama als Ganzschrift, ein Sonett, Gedichte aus verschiedenen Epochen, short stories aus mindestens zwei englischsprachigen Räumen und ein Spielfilm müssen gelesen, gesehen und im Unterricht ausgewertet werden. Die Lektion übt das Verfahren an kurzen Originalbeispielen, die dieselbe Situation in vier Formen zeigen, damit du die Form an einem Beispiel prüfen kannst, bevor du die Leitwerke öffnest."
+		],
+		"material": "Reading room sheet of Bellhaven International School: one situation in four forms.\n\nA) Novel opening, original practice text\nWhen Marta came back to the flat in September, the rooms had changed without her. The kitchen table stood against the wall where it had never stood, and somebody had washed the window so thoroughly that the street looked like a picture of a street. Her mother said nothing about this. She said the bus had been late, and that the soup was on the table, and that the neighbour had asked after Marta twice. Marta put her bag down and understood that this flat would now be told to her, and that she would have to decide soon whether she wanted to listen.\n\nB) Play scene, original practice text\nA kitchen in the afternoon. A table, two chairs, a window.\nMARTA: You moved the table.\nHER MOTHER: I moved the table.\nMARTA: To the wall.\nHER MOTHER: To the wall.\nMARTA: You washed the window.\nHER MOTHER: I washed the window.\n[Long pause. Marta does not sit down.]\nMARTA: The bus was late.\nHER MOTHER: The bus was late.\nMARTA: Why are you telling me about the bus?\nHER MOTHER: Because you were not here to see the table.\n\nC) Sonnet, original practice text\nThe harbour dries its grey and weathered face,\nand the boats are gone, and the crows have had their day,\nthe gulls go quiet, and the walkers keep pace\nwith a wind that pushes all the litter away.\nA door swings wide, and someone clears a space;\nthe smell of coffee settles in the air.\nTwo chairs are set out, and every trace\nof rain is drying on the steep stone stair.\nI count them, and I tell myself to wait\nfor something that will show me how to go,\nand then the kettle sings, a little late,\nand what I could not name begins to show.\nSo let it leave, the way the light leaves grass,\nand let it come back, like a friend who goes.\n\nD) Film script, original practice script\nEXT. FLAT – DAY\nThe window fills the frame. A hand wipes it in wide arcs. Through the glass: the street, thin and grey.\nINT. KITCHEN – CONTINUOUS\nThe table stands against the wall. A cup is set down hard enough to splash.\nMARTA (V.O.): She had said the bus was late.\nThe mother puts the bowl down. Her hand stays on the table.\nMARTA (V.O.): I understood then that she had been practising.\nCUT TO: the empty chair, waiting.\n\nE) Reading room note\nFour forms, one situation: a daughter comes home, a table has been moved, a window has been washed, and a mother offers an explanation that does not fit. The novel tells you what the daughter thinks. The drama shows you only what is said and what is done, so you have to supply the rest. The sonnet says it in fourteen lines, and the film leaves out words and gives you a hand and a splash instead. Before you interpret anything, decide what your form can show.",
+		"materialLabel": "Originale Übungstexte in vier Formen, für das Paket verfasst",
+		"materialLanguage": "en",
+		"speaking": true,
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "According to the reading room note, what does the drama leave out?",
+			"answer": "What the daughter thinks; it shows only what is said and what is done.",
+			"wrong": [
+				"The time of day, which the stage directions leave out.",
+				"The father’s reason for moving the table, which the play states in the first line."
+			],
+			"explanation": "Die Notiz hält fest, dass das Drama nur Gesprochenes und Getanes zeigt; alles Übrige muss die lesende Person selbst ergänzen."
+		},
+		"takeaway": "Form vor Deutung: Was die Form zeigen kann, entscheidet, was du belegen kannst — also zuerst bestimmen, dann beschreiben, dann deuten.",
+		"practice": [
+			{
+				"prompt": "The drama shows you only what is said and what is ___, so you have to supply the rest.",
+				"answers": [
+					"done"
+				],
+				"feedback": "done meint die Handlung auf der Bühne; Gedanken und Deutung bleiben dem Publikum überlassen."
+			},
+			{
+				"prompt": "Before you ___ anything, decide what your form can show.",
+				"answers": [
+					"interpret"
+				],
+				"feedback": "interpret ist der letzte Schritt; vorher wird beschrieben, was das Material tatsächlich zeigt."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Read the four fragments and fill in a table with four columns (novel opening, play scene, sonnet, film script) and three rows: what the form shows, what it leaves out, and what the reader has to add. Use at least one detail from each fragment and add one sentence of your own at the end.",
+				"model": "Novel opening: shows — the rooms have changed, the table stands against the wall, the window has been washed, and the daughter understands that the flat will now be told to her; leaves out — why the mother did it and what she wants; the reader adds — the silence before the sentence about the bus and the reason the mother wants her daughter to sit down. Play scene: shows — only what is said and what is done, the table against the wall, the window, the repeated answers, the pause and the chair nobody takes; leaves out — every thought of the daughter and the cause of the silence; the reader adds — the pressure of the repetition and the fact that the mother is performing a story. Sonnet: shows — the emptied harbour, the two chairs, the kettle, and a speaker who cannot name what he feels; leaves out — the daughter, the mother and the flat; the reader adds — that the whole scene is the speaker, and that the friendship of the last line is not explained. Film script: shows — the window in wide arcs, the cup splashing, the hand that stays on the table, the empty chair; leaves out — the words of the mother and any explanation; the reader adds — the voice over the image, and the difference between what the mother says and what the daughter hears. My own sentence: the same situation gains a different meaning in every form, and the meaning is carried by what the form is able to show.",
+				"criteria": [
+					"Für jede der vier Formen werden Gezeigtes, Ausgelassenes und Zuschuss der lesenden Person getrennt notiert.",
+					"Jede Spalte verweist auf mindestens eine konkrete Stelle des jeweiligen Fragments.",
+					"Der eigene Satz formuliert einen Vergleich zwischen den Formen und keine Wertung eines einzelnen Textes."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Prepare a spoken interpretation of about one hundred and thirty words for the literature club. Choose one fragment from the sheet, say what its form can show and what it leaves out, refer to one detail, and give your own reading of one line or one shot. Speak from short notes and do not read your notes out.",
+				"model": "I have chosen the play scene, because it says the least and asks the most. The form can show us what is said and what is done: the table, the window, the answers that come back in the same words, and the chair that stays empty. What it leaves out is exactly what the daughter thinks. My detail is the line about the bus. The mother says the line once, right after Marta; she does not repeat it. In a novel we would be told that she is preparing an explanation. On the stage we hear only the echo and the pause in which Marta does not sit down. My reading is that the mother has already decided how it goes, and that the flat she has cleaned is part of that plan. The novel names this for us; the play makes us work it out. Which fragment would you rather analyse, and why?",
+				"criteria": [
+					"Die mündliche Interpretation benennt die Form, ihre Grenze und eine konkrete Stelle aus dem Fragment.",
+					"Die eigene Lesart wird am gewählten Detail entwickelt und als Deutung gekennzeichnet.",
+					"Die Sprechweise stützt sich auf Stichpunkte und bleibt frei formuliert."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Was zeigen die drei Formen: Roman, Drama, Film?",
+				"language": "en",
+				"pieces": [
+					{
+						"id": "novel",
+						"label": "The novel",
+						"note": "Die Erzählstimme liefert Zeit, Ort und das Wissen der Erzählenden, auch das, was niemand ausspricht."
+					},
+					{
+						"id": "drama",
+						"label": "The drama",
+						"note": "Auf der Bühne bleiben Rede und Handlung; das Schweigen und der Zwischenraum tragen die Deutung."
+					},
+					{
+						"id": "film",
+						"label": "The film",
+						"note": "Bild, Schnitt und Ton ersetzen Worte; die Auswahl der Kamera entscheidet mit, was zu sehen ist."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "drama",
+					"label": "What does the play scene show that the novel opening explains?",
+					"explanation": "Die Bühne zeigt Rede, Bewegung und Pause; das Innenleben der Tochter muss das Publikum selbst ergänzen."
+				},
+				{
+					"answer": "film",
+					"label": "Where does the film carry its meaning, if the words are sparse?",
+					"explanation": "In der Auswahl der Bilder, im Schnitt und im Klang, etwa der Hand, die auf dem Tisch liegen bleibt."
+				},
+				{
+					"answer": "novel",
+					"label": "What does the novel give the reader that the other two forms leave out?",
+					"explanation": "Den inneren Blick der Tochter und die Zeitfolge; das Sonett verdichtet beides auf vierzehn Zeilen."
+				}
+			]
+		}
+	}
+]
