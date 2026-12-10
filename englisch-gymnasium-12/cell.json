@@ -1775,11 +1775,11 @@
 					"tier": "tier1_fast",
 					"bloom_level": 1,
 					"question": "In the sentence If I were you, I would test the change for one term, why is the form were used?",
-					"concept": "Because the situation is hypothetical, so the speaker puts the subject into the subjunctive instead of stating a fact.",
+					"concept": "Because the situation is hypothetical, so the speaker uses the subjunctive verb form were instead of the indicative was.",
 					"fast_check": {
 						"type": "binary_choice",
 						"options": [
-							"Because the situation is hypothetical, so the speaker puts the subject into the subjunctive instead of stating a fact.",
+							"Because the situation is hypothetical, so the speaker uses the subjunctive verb form were instead of the indicative was.",
 							"Because the speaker is talking to somebody who is not present in the room."
 						],
 						"correct_index": 0
@@ -1793,7 +1793,7 @@
 					"tier": "tier2_synthesis",
 					"bloom_level": 2,
 					"question": "Write a formal proposal to your school council: name one change you want, put it in a mandative subjunctive, add one unreal conditional with were, and close the letter with a hedged variant of the same suggestion. Explain in one sentence how the three formulations differ in force.",
-					"concept": "Der Subjunctive zeigt die Einstellung: feste Formeln wie if I were you, Vorschläge nach suggest oder insist mit der Basisform und unrealen Bedingungen mit were. Er klingt förmlicher als der Indikativ und markiert Wunsch oder Bewertung statt Tatsache.",
+					"concept": "Der Subjunctive zeigt die Einstellung: feste Formeln wie if I were you, Vorschläge nach suggest oder insist mit der Basisform im that-Satz und unrealen Bedingungen mit were. In der dritten Person wird der Unterschied zur Aussageform sichtbar: I suggest that she leave ist Subjunctive, I suggest that she should leave die britische Umschreibung.",
 					"sample_solution": [
 						{
 							"type": "text",
@@ -3799,7 +3799,7 @@
 					"sample_solution": [
 						{
 							"type": "text",
-							"text": "In my country the parliament makes the laws and the government has to be supported by a majority, which is closer to the British model than to the American one, but the head of state has a different role, because the president is not elected directly and has no political mandate of his own. The institution I would compare is the relationship between parliament and government: in Britain the government is formed from Parliament and can fall if it loses its majority, whereas the American president has his own mandate and can work with a hostile Congress. The misunderstanding I would warn about is that a system without a written constitution is therefore less precise. The British rules exist; they are simply distributed across laws, court decisions and customs."
+							"text": "In my country the parliament makes the laws and the government has to be supported by a majority, which is closer to the British model than to the American one, but the head of state has a different role, because the president is not elected directly and has no political mandate of his own. The institution I would compare is the relationship between parliament and government: in Britain the government is formed from Parliament and can fall if it loses its majority, whereas the American president has his own mandate and can work with a hostile Congress. The misunderstanding I would warn about is that a system without a written constitution is therefore less precise. The British rules exist; they are simply distributed across laws, court decisions and conventions."
 						}
 					],
 					"source_link": "https://academy.zam-os.org/englisch-gymnasium-12/#lesson=e12-topic-politics"
@@ -3875,7 +3875,7 @@
 					"sample_solution": [
 						{
 							"type": "text",
-							"text": "The three partners do not come with the same interests. The United States wants reliable supply chains and stable rules for its own companies. My own assumption about the UK is that it wants to keep control of its own decisions, because the panel never names the United Kingdom; Germany wants the common rules of the union to keep working for its exporters. Between them there is one conflict I expect: the more the rules differ, the more each side pays for the difference, and the quieter the people who depend on the rules lose their say. So I would set one condition before any agreement: the programme may only run if the rules for the exchange itself are written down and shared, and if the pupils who take part can change them. Without that, the exchange would reproduce exactly the asymmetry that Aisha describes."
+							"text": "The three partners do not come with the same interests. The United States wants reliable supply chains and stable rules for its own companies. The panel never names the United Kingdom, so I assume it wants to keep control of its own decisions. Germany wants the common rules of the union to keep working for its exporters. One conflict I expect: the more the rules differ, the more each side pays, and the quieter the people who depend on the rules lose their say. So I would set one condition: the programme may only run if the rules for the exchange are written down and shared, and if the pupils who take part can change them. Without that, the exchange would reproduce the asymmetry Aisha describes."
 						}
 					],
 					"source_link": "https://academy.zam-os.org/englisch-gymnasium-12/#lesson=e12-topic-international"
