@@ -183,12 +183,20 @@ describe("Grade 12/13 Gymnasium package", () => {
 		expect(mapping.rows.filter((r) => r.category === "A")).toHaveLength(6);
 		expect(mapping.rows.filter((r) => r.category === "B")).toHaveLength(6);
 		for (const row of mapping.rows) {
-			expect(row.action).toBe("propose-replace-after-approval");
+			if (row.category === "C") {
+				expect(["keep-active", "propose-retire-after-approval"]).toContain(
+					row.action,
+				);
+			} else {
+				expect(row.action).toBe("propose-replace-after-approval");
+				expect(slugs.has(row.academy_slug)).toBe(true);
+			}
 			expect(row.reason.length).toBeGreaterThan(80);
-			expect(slugs.has(row.academy_slug)).toBe(true);
 		}
 		// Each proposed successor slug exists exactly once in the cell.
-		for (const slug of mapping.rows.map((r) => r.academy_slug)) {
+		for (const slug of mapping.rows
+			.filter((r) => r.category !== "C")
+			.map((r) => r.academy_slug)) {
 			expect(
 				atoms.flatMap((a) => a.practice_items).filter((i) => i.slug === slug),
 			).toHaveLength(1);

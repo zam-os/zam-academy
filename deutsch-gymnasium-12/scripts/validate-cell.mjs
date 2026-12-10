@@ -19,8 +19,15 @@ const newItems = tile.atoms.flatMap((a) => a.practice_items);
 for (const item of newItems) assert.equal(item.replaces, undefined);
 const slugs = new Set(newItems.map((i) => i.slug));
 for (const row of mapping.rows) {
-	assert.equal(row.action, "propose-replace-after-approval");
-	assert.ok(slugs.has(row.academy_slug), `successor ${row.academy_slug} exists`);
+	if (row.category === "C") {
+		assert.ok(
+			["keep-active", "propose-retire-after-approval"].includes(row.action),
+			`C row action: ${row.action}`,
+		);
+	} else {
+		assert.equal(row.action, "propose-replace-after-approval");
+		assert.ok(slugs.has(row.academy_slug), `successor ${row.academy_slug} exists`);
+	}
 }
 
 // Byte-exact snapshots of all three legacy Oberstufe cells.

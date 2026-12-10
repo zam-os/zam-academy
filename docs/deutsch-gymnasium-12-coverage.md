@@ -32,6 +32,10 @@ Abdeckung aller **63 Lektionen** (`63/63`). Die fünf Epochenteil-Expectations
 | D12/13 LB 3 · Schreiben | Alle Ausbildungsrichtungen | 13 | 13 |
 | D12/13 LB 4 · Sprachgebrauch und Sprache untersuchen und reflektieren | Alle Ausbildungsrichtungen | 11 | 10 |
 
+Der Fachlehrplan nennt **keine Wochenstunden je Lernbereich** für die
+Qualifikationsphase; deshalb führt `coverage.json` in `areas[].hours` ehrlich
+`null` statt geratener Stundenzahlen. Die Stundenplanung liegt bei der Schule.
+
 **15 Erwartungen sind `supported`** (42 `implemented`): LB 1 außer 1.3.1 und
 1.3.3 (die beiden Hörtexte, Vortrag, Referat/Rede, Medien, Rhetorik,
 Prüfungsgespräch/Moderation und szenisches Spiel), 2.1.1 (Repertoire erweitern
