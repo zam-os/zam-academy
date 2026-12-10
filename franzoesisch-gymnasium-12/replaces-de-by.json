@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "status": "proposal-only",
-  "approved": null,
+  "status": "approved",
+  "approved": "2026-12-09",
   "source_repository": "https://github.com/zam-os/zam",
   "source_commit": "215ee0dc470436bc38286b52fad5e5f8630db8d4",
-  "source": "Vorschlag zur Abgrenzung des alten F12-/F13-Bestands. Es liegt keine Freigabe durch Thomas vor; A-Nachfolgen bleiben deshalb nur proposal-only und cell.json erklärt weder replaces noch retired_items.",
-  "neighbouring_grade_review": "Die F13-Zelle wird wegen der heutigen F12-Themeninhalte Francophonie, ehemalige Kolonien und Québec mitgeprüft. Ob sie in die F12-Zuordnung gehört oder später in F13 abgeschlossen wird, ist im PR ausdrücklich von Thomas zu entscheiden.",
+  "source": "Thomas (@Josefczak) hat die Kartenzuordnung im Copilot-Chat zu zam-os/zam-academy#318 am 2026-12-09 ausdrücklich freigegeben: „Du darfst als Admin mergen. Mapping freigegeben.“",
+  "neighbouring_grade_review": "Thomas hat am 2026-12-09 die gesamte dargestellte Zuordnung einschließlich des A2/C6-Bestands freigegeben. Die vier F13-Francophonie-Karten bleiben als C aktiv; die Zuordnung betrachtet sie nicht als Historienübertragungen und legt keinen F13-Nachfolger fest.",
   "sources": [
     {
       "file": "tests/fixtures/de-by-gymnasium-12-franzoesisch-societe-banlieue-immigration-integration-kvt.json",
@@ -28,8 +28,8 @@
       "de_by_id": "01K8GCD0000000000000000J01",
       "category": "A",
       "academy_slug": "fr12-la-haine-leitmotiv-check",
-      "action": "propose-replace-after-approval",
-      "reason": "Dieselbe atomare Retrieval-Frage nach dem Leitmotiv von La Haine wird in der dedizierten Filmlektion mit bytegleicher Frage, Antwort und binary fast_check aufgenommen. Vor einer Veröffentlichung des Transfers ist Thomas' ausdrückliche Freigabe erforderlich."
+      "action": "replace",
+      "reason": "Dieselbe atomare Retrieval-Frage nach dem Leitmotiv von La Haine wird in der dedizierten Filmlektion mit bytegleicher Frage, Antwort und binary fast_check aufgenommen. Thomas hat die Zuordnung am 2026-12-09 in PR #318 ausdrücklich freigegeben."
     },
     {
       "de_by_cell": "de-by:gymnasium-12-franzoesisch-societe-banlieue-immigration-integration",
@@ -43,8 +43,8 @@
       "de_by_id": "01K8GCD0000000000000000J03",
       "category": "A",
       "academy_slug": "fr12-laicite-modeles-check",
-      "action": "propose-replace-after-approval",
-      "reason": "Der atomare Abruf fragt identisch nach dem Prinzip der laïcité als Neutralität des Staates und Trennung von Kirchen und Staat. Der Nachfolger übernimmt Frage, Antwort und binary fast_check bytegleich; die schwieriger einzuordnende Rechtsanwendung bleibt davon getrennt."
+      "action": "replace",
+      "reason": "Der atomare Abruf fragt identisch nach dem Prinzip der laïcité als Neutralität des Staates und Trennung von Kirchen und Staat. Der Nachfolger übernimmt Frage, Antwort und binary fast_check bytegleich; Thomas hat die Zuordnung am 2026-12-09 in PR #318 ausdrücklich freigegeben."
     },
     {
       "de_by_cell": "de-by:gymnasium-12-franzoesisch-societe-banlieue-immigration-integration",

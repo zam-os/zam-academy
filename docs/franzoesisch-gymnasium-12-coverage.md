@@ -73,9 +73,11 @@ Die acht Einträge stehen in `replaces-de-by.json`. **A 2 / C 6**:
   pauschale beziehungsweise zeitabhängige Aussagen. Die vier F13-Karten sind
   entweder nicht zwingend benannt oder aktualisierungsbedürftig.
 
-Die Zuordnung ist `proposal-only`, `"approved": null`. `cell.json` veröffentlicht
-weder `replaces` noch `retired_items`. Die Frage, ob die benachbarte F13-Zelle
-inhaltlich in F12 überführt werden soll, bleibt ausdrücklich für Thomas offen.
+Thomas (@Josefczak) hat die Zuordnung am 9. Dezember 2026 im Copilot-Chat zu
+PR #318 ausdrücklich freigegeben: „Du darfst als Admin mergen. Mapping
+freigegeben.“ Deshalb ist die Zuordnung `approved`, `"approved": "2026-12-09"`.
+`cell.json` veröffentlicht exakt die zwei `replaces` für J01 und J03; es gibt
+kein `retired_items`. Die vier F13-Karten bleiben als C aktiv.
 
 ## Artefakte und Prüfungen
 
@@ -106,13 +108,12 @@ Prüfschritte, die bereits ausgeführt wurden:
   `scripts/validate-cells.mjs` die 118 Karten und sämtliche Kuratorenprüfungen;
   `scripts/validate-cell.mjs` bestätigt 118 frische Karten, Idempotenz und
   unveränderten Recall-Verlauf nach Wiederholungsinstallation.
-
-Die beiden A-Zeilen sind bis zur expliziten Freigabe nur Vorschläge; deshalb
-wurde absichtlich kein Migrationsskript registriert.
+- `ZAM_CORE=… node scripts/validate-migration.mjs` bewegt beide A-Historien
+  mit allen FSRS-Feldern und Reviews, hält sechs C-Karten aktiv und prüft die
+  Alt+Neu-Kollision eines Nutzers mit vollständigem Rollback.
 
 ## Offene Prüfung
 
 - Fachliche Freigabe durch eine Lehrkraft der Jahrgangsstufe ist offen;
   `publication.json` bleibt deshalb Version `0.0`.
 - Lehrvideos wurden für das neue Paket nicht ergänzt.
-- Die beiden A-Historienübertragungen brauchen Thomas' ausdrückliche Freigabe.

@@ -163,17 +163,21 @@ describe("curriculum and legacy contracts", () => {
     }
   });
 
-  it("keeps both proposed transfers blocked until Thomas approves", () => {
-    expect(mapping.status).toBe("proposal-only");
-    expect(mapping.approved).toBeNull();
+  it("publishes exactly the two explicitly approved transfers", () => {
+    expect(mapping.status).toBe("approved");
+    expect(mapping.approved).toBe("2026-12-09");
+    expect(mapping.source).toContain("Mapping freigegeben");
     expect(mapping.rows).toHaveLength(8);
     expect(mapping.rows.filter((row) => row.category === "A")).toHaveLength(2);
     expect(mapping.rows.filter((row) => row.category === "C")).toHaveLength(6);
     expect(mapping.rows.filter((row) => row.category === "A").map((row) => row.action)).toEqual([
-      "propose-replace-after-approval",
-      "propose-replace-after-approval",
+      "replace",
+      "replace",
     ]);
-    expect(cell).not.toHaveProperty("replaces");
+    expect(items.filter((item) => item.replaces).map((item) => [item.slug, item.replaces])).toEqual([
+      ["fr12-la-haine-leitmotiv-check", ["01K8GCD0000000000000000J01"]],
+      ["fr12-laicite-modeles-check", ["01K8GCD0000000000000000J03"]],
+    ]);
     expect(cell).not.toHaveProperty("retired_items");
   });
 });

@@ -48,9 +48,9 @@ const missing = coverage.rows
   .map((row) => `${row.track}:${row.code}`);
 assert.deepEqual(missing, [], "Jede Curriculum-Zeile muss wörtlich vorkommen.");
 
-assert.equal(mapping.status, "proposal-only");
-assert.equal(mapping.approved, null);
-assert.equal(cell.replaces, undefined);
+assert.equal(mapping.status, "approved");
+assert.equal(mapping.approved, "2026-12-09");
+assert.match(mapping.source, /Mapping freigegeben/);
 assert.equal(cell.retired_items, undefined);
 assert.equal(mapping.rows.length, 8);
 assert.equal(mapping.rows.filter((row) => row.category === "A").length, 2);
@@ -71,7 +71,7 @@ assert.deepEqual(
 );
 for (const row of mapping.rows) {
   if (row.category === "A" || row.category === "B") {
-    assert.equal(row.action, "propose-replace-after-approval");
+    assert.equal(row.action, "replace");
     assert.equal(itemSlugs.has(row.academy_slug), true, row.academy_slug);
   } else {
     assert.equal(row.action, "keep-active");
@@ -85,9 +85,9 @@ for (const row of mapping.rows.filter((candidate) => candidate.category === "A")
   assert.equal(next.question, oldItem.question);
   assert.equal(next.concept, oldItem.concept);
   assert.deepEqual(next.fast_check, oldItem.fast_check);
-  assert.equal(next.replaces, undefined);
+  assert.deepEqual(next.replaces, [row.de_by_id]);
 }
 
 console.log("ok: 240 verbatim rows (216 expectations, 24 contents); 0 missing.");
 console.log("ok: gA, eA, spät-beginnend und F11-Nachbar-Snapshot match their hashes.");
-console.log("ok: 8 legacy items mapped as proposal-only: 2 A and 6 C; no replaces or retired_items.");
+console.log("ok: 8 legacy items approved: 2 A transfers and 6 C active; no retired_items.");
