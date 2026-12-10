@@ -197,10 +197,12 @@ try {
 			for (const level of [1, 2]) {
 				await tab.route(`#lesson=${lesson.id}&level=${level}`, lesson.title);
 				const result = await tab.evaluate(
-					`({title:document.querySelector('main h1')?.textContent,prompt:document.querySelector('.task-prompt')?.textContent,body:document.querySelector('main')?.innerText,quiz:document.querySelectorAll('.quiz-choice').length,practice:document.querySelectorAll('.practice-input').length,goals:document.querySelectorAll('[data-workshop]').length,nodes:document.querySelectorAll('[data-diagram-node]').length,diagSvg:document.querySelectorAll('.diagram-svg').length,wsSvg:document.querySelectorAll('#workshop-svg').length,over:document.documentElement.scrollWidth>innerWidth,initial:document.querySelector('#workshop-status')?.textContent})`,
+					`({title:document.querySelector('main h1')?.textContent,prompt:document.querySelector('.task-prompt')?.textContent,example:document.querySelector('.worked-example p')?.textContent,takeaway:document.querySelector('.takeaway p')?.textContent,body:document.querySelector('main')?.innerText,quiz:document.querySelectorAll('.quiz-choice').length,practice:document.querySelectorAll('.practice-input').length,goals:document.querySelectorAll('[data-workshop]').length,nodes:document.querySelectorAll('[data-diagram-node]').length,diagSvg:document.querySelectorAll('.diagram-svg').length,wsSvg:document.querySelectorAll('#workshop-svg').length,over:document.documentElement.scrollWidth>innerWidth,initial:document.querySelector('#workshop-status')?.textContent})`,
 				);
 				assert.equal(result.title, lesson.title);
 				assert.equal(result.prompt, lesson.tasks[level].prompt);
+				assert.equal(result.example, lesson.workedExample);
+				assert.equal(result.takeaway, lesson.takeaway);
 				assert.equal(result.quiz, 3);
 				assert.equal(result.practice, 1);
 				assert.equal(result.goals, 3);

@@ -109,6 +109,7 @@ export interface Lesson {
 		explanation: string;
 	};
 	takeaway: string;
+	workedExample: string;
 	practice: Practice[];
 	tasks: Record<Level, Task>;
 	workshop: Workshop;

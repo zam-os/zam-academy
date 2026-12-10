@@ -78,13 +78,34 @@ describe.each(LESSONS)("$id", (lesson) => {
 		}
 	});
 
+	it("gives a separate key rule and worked example and follows text conventions", () => {
+		expect(lesson.takeaway).not.toBe(lesson.quiz.explanation);
+		expect(lesson.workedExample.length).toBeGreaterThan(40);
+		expect(lesson.workedExample).not.toBe(lesson.tasks[1].model);
+		const learnerText = [
+			lesson.title, lesson.skill, ...lesson.paragraphs, lesson.material,
+			lesson.takeaway, lesson.workedExample, lesson.relatedText?.text,
+			...Object.values(lesson.quiz).flat(),
+			...lesson.practice.flatMap((item) => Object.values(item).flat()),
+			...Object.values(lesson.tasks).flatMap((task) => Object.values(task).flat()),
+			lesson.diagram.title, lesson.diagram.caption,
+			...lesson.diagram.parts.flatMap(({ id, ...part }) => Object.values(part)),
+			...lesson.workshop.goals.flatMap((goal) => Object.values(goal).flat()),
+		].join("\n");
+		expect(learnerText).not.toMatch(/\d\.\d/);
+		expect(learnerText).not.toMatch(/(?:\d\s*-\s*\d|(?:^|\s)-\d)/m);
+	});
+
 	it("binds two fixed card IDs to the correct cell scope and lesson", () => {
 		const atom = cell.atoms.find(({ slug }) => slug === lesson.id);
 		const ids = contract[lesson.id as keyof typeof contract];
 		expect([atom?.id, ...atom!.practice_items.map(({ id }) => id)]).toEqual(ids);
 		expect(atom?.source_link).toBe(lessonLink(lesson.id));
 		expect(atom?.curricula[1]).toMatchObject({ grade: 12, subject: "latein" });
-		expect(Object.entries(atom!.curricula[1]).find(([key]) => key === "track")?.[1]).toBe(lesson.elevated ? "eA" : undefined);
+		const sharedOrAdvanced = atom!.curricula.filter(({ provider }) => provider === "lehrplanplus-bayern");
+		expect(sharedOrAdvanced).toHaveLength(1);
+		expect("track" in sharedOrAdvanced[0] ? sharedOrAdvanced[0].track : undefined)
+			.toBe(lesson.elevated ? "eA" : undefined);
 		for (const item of atom!.practice_items) expect(item.source_link).toBe(lessonLink(lesson.id));
 	});
 });

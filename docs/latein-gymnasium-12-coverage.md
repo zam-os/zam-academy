@@ -33,10 +33,17 @@ with the saved source pages, including their SHA-256 checksums.
 [Source checks](../latein-gymnasium-12/source-checks.json) name the 16 page
 titles and record 37 original text fragments compared against the editions.
 
+The two course plans share section codes. The 19 shared atoms therefore use
+one unrestricted LehrplanPLUS binding each. In ZAM, an omitted track matches
+either named course for the same provider, grade and subject. The remaining
+five use an explicit `eA` binding.
+[ZAM scope matching](https://github.com/zam-os/zam/blob/215ee0dc470436bc38286b52fad5e5f8630db8d4/src/kernel/library/bundled-cells.ts#L1503-L1565)
+
 The legacy inventory uses the Grade 12 `de-by` cell in zam-os/zam at
 `215ee0dc470436bc38286b52fad5e5f8630db8d4`. Grade 11's Sallust/Tacitus cell
 and Grade 13's Ovid cell are accounted for in the Grade 11 Academy package.
-The [mapping proposal](../latein-gymnasium-12/replaces-de-by.json) has one A
-candidate for Cicero's `honestum` and `utile`, and three C rows that keep
-their existing cards active. Adopting the A candidate requires Thomas's
-explicit approval. The initial cell ships without history transfers.
+The [approved mapping](../latein-gymnasium-12/replaces-de-by.json) moves
+the existing card for Cicero's `honestum` and `utile` and its review history to
+its Category A successor. The three Category C items stay active.
+`scripts/validate-migration.mjs` checks transfer, repeat installation and
+rollback when a learner already holds both cards.

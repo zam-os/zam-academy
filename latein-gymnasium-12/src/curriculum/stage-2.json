@@ -72,7 +72,7 @@
       "hint": "Prüfe den Text und die drei Befunde in der Entdeckerwerkstatt.",
       "explanation": "Anrede und Gleichgültigkeit erzeugen eine Spannung, die im zweiten Vers zugespitzt wird."
     },
-    "takeaway": "Anrede und Gleichgültigkeit erzeugen eine Spannung, die im zweiten Vers zugespitzt wird.",
+    "takeaway": "Bei politischer Satire kann demonstrative Gleichgültigkeit den erwarteten Respekt entziehen. Lege durch Anrede, Wortwahl und Versende offen, wie die Spitze entsteht.",
     "practice": [
       {
         "prompt": "Welches Wort bedeutet „gefallen“?",
@@ -141,7 +141,8 @@
           "explanation": "Die idiomatische Alternative verschärft die Gleichgültigkeit."
         }
       ]
-    }
+    },
+    "workedExample": "Der Vokativ Caesar ruft die wichtige Person ausdrücklich auf. Nec scire stellt gleich danach sogar das Interesse an ihrer Einordnung in Abrede. Die kurze Form legt den Widerspruch zwischen öffentlicher Bedeutung und gezeigter Gleichgültigkeit frei."
   },
   {
     "id": "l12-catull-cicero",
@@ -208,7 +209,7 @@
       "hint": "Prüfe den Text und die drei Befunde in der Entdeckerwerkstatt.",
       "explanation": "Die Superlative sind nachweisbar; die Absicht dahinter muss interpretiert werden."
     },
-    "takeaway": "Die Superlative sind nachweisbar; die Absicht dahinter muss interpretiert werden.",
+    "takeaway": "Trenne ein beobachtbares Ironiesignal von einer Absicht, die du erst erschließen musst. Prüfe bei mehrdeutigem Lob auch eine aufrichtige Lesart.",
     "practice": [
       {
         "prompt": "Wie lautet der Superlativ zu bonus im letzten Vers?",
@@ -277,7 +278,8 @@
           "explanation": "Die Verbindung der Extreme kann als Ironiesignal wirken."
         }
       ]
-    }
+    },
+    "workedExample": "In pessimus omnium poeta tritt „der schlechteste Dichter von allen“ auf. Optimus omnium patronus antwortet mit dem Gegenextrem. Die Übertreibung stützt eine ironische Lesart, während die direkte Anrede und der formulierte Dank auch als spielerische Höflichkeit funktionieren."
   },
   {
     "id": "l12-catull-distichon",
@@ -291,8 +293,8 @@
       "ea-1.2-05"
     ],
     "paragraphs": [
-      "Ein elegisches Distichon verbindet einen Hexameter mit einem Pentameter. Im zweiten Vers trennt ein fester Einschnitt zwei Halbverse. Lies nec scīr(e) / ut rum / sīs ‖ al bus an / ā ter ho / mō.",
-      "Das e in scire wird vor utrum elidiert; tr kann hier die erste Silbe von utrum lang machen. Nach dem Einschnitt kommen zwei verpflichtende Daktylen und eine Schlusssilbe. Der Einschnitt hebt die Frage nach Caesar heraus."
+      "Ein elegisches Distichon verbindet einen Hexameter mit einem Pentameter. Im zweiten Vers trennt ein fester Einschnitt zwei Halbverse. Striche bezeichnen lange Silben, Bögen kurze. × steht für eine freie Schlussposition.",
+      "Die Versgliederung macht die Pointe hörbar. Nach dem Einschnitt setzt die Redensart albus an ater ein, mit der der Sprecher erklärt, dass ihn selbst Caesars Art gleichgültig lässt."
     ],
     "material": "Nil nimium studeo, Caesar, tibi velle placere,\nnec scire utrum sis albus an ater homo.",
     "materialLabel": "Catull, Carmen 93,1–2 · Original",
@@ -317,7 +319,7 @@
           "id": "part-2",
           "label": "Einschnitt",
           "badge": "sīs ‖ albus",
-          "detail": "Der Punkt markiert die feste Mitte des Pentameters."
+          "detail": "Der Doppelstrich markiert die feste Mitte des Pentameters."
         },
         {
           "id": "part-3",
@@ -338,10 +340,10 @@
       "hint": "Prüfe den Text und die drei Befunde in der Entdeckerwerkstatt.",
       "explanation": "Der Rhythmus des Pentameters ordnet sich in zwei Halbverse."
     },
-    "takeaway": "Der Rhythmus des Pentameters ordnet sich in zwei Halbverse.",
+    "takeaway": "Ein elegisches Distichon besteht aus Hexameter und Pentameter. Im Pentameter trennt ein fester Einschnitt zwei Halbverse. Auf ihn folgen zwei Daktylen und eine Schlusssilbe.",
     "practice": [
       {
-        "prompt": "Welcher Endvokal fällt vor utrum aus? Antworte mit dem ungekürzten lateinischen Wort.",
+        "prompt": "Bei welchem Wort fällt vor utrum der Endvokal aus? Gib die ungekürzte Form an.",
         "answers": [
           "scire"
         ],
@@ -353,7 +355,7 @@
       "1": {
         "language": "de",
         "prompt": "Zeichne den Einschnitt ein, markiere die Elision und sprich den Pentameter laut.",
-        "model": "nec scīr(e) / ut rum / sīs ‖ al bus an / ā ter ho / mō. Die zweite Hälfte beginnt bei albus und trägt die spöttisch gleichgültige Alternative bis homo.",
+        "model": "nec scīr(e) / ut rum / sīs ‖ al bus an / ā ter ho / mō (— — / — — / — ‖ — ◡ ◡ / — ◡ ◡ / ×). Ut und rum sind in diesem Vers beide lang zu messen: ut wegen t + r, rum wegen m + s. Mit kurzem ut ginge der zweite Spondeus nicht auf.",
         "criteria": [
           "Einschnitt nach sis",
           "Elision von e",
@@ -393,7 +395,7 @@
             "nach albus"
           ],
           "answer": "nach sis",
-          "explanation": "Der Punkt markiert die feste Mitte des Pentameters."
+          "explanation": "Der Doppelstrich markiert die feste Mitte des Pentameters."
         },
         {
           "label": "Ordne den Befund zu. Vortrag",
@@ -407,7 +409,8 @@
           "explanation": "Die zweite Hälfte setzt mit zwei Daktylen ein; der Vortrag macht die Gliederung hörbar."
         }
       ]
-    }
+    },
+    "workedExample": "Im ersten Halbvers bilden nec scīr(e) und ut rum zwei Spondeen. Das End-e von scire wird vor utrum elidiert. Ut ist in diesem Vers wegen t + r lang zu messen, rum wegen m + s vor sis. Danach folgt das lange sīs vor dem Einschnitt."
   },
   {
     "id": "l12-petron-erzaehler",
@@ -482,7 +485,7 @@
       "hint": "Prüfe den Text und die drei Befunde in der Entdeckerwerkstatt.",
       "explanation": "Mit „offenbar“ oder „natürlich“ bewertet der Erzähler die Herkunft des Reifs."
     },
-    "takeaway": "Mit „offenbar“ oder „natürlich“ bewertet der Erzähler die Herkunft des Reifs.",
+    "takeaway": "Unterscheide in einer Ich-Erzählung zwischen dem, was die Figur sieht, dem, was sie vermutet, und dem, was andere Figuren wissen könnten.",
     "practice": [
       {
         "prompt": "Welches Adverb unterstreicht die Plötzlichkeit?",
@@ -551,7 +554,8 @@
           "explanation": "Der verspätet sichtbare Gegenstand wird als Bühneneffekt aufgedeckt."
         }
       ]
-    }
+    },
+    "workedExample": "Der Reif wird plötzlich herabgelassen. Encolpius kennzeichnet seine Deutung mit videlicet („offenbar“). Ein Bediensteter könnte den Mechanismus kennen. Der Erzähler berichtet hier, wie er ihn sich erklärt."
   },
   {
     "id": "l12-petron-register",
@@ -628,7 +632,7 @@
       "hint": "Prüfe den Text und die drei Befunde in der Entdeckerwerkstatt.",
       "explanation": "Im Text sticht das Bild des Blubberns heraus; die neutrale Formulierung gibt diesen Ton nicht wieder."
     },
-    "takeaway": "Im Text sticht das Bild des Blubberns heraus; die neutrale Formulierung gibt diesen Ton nicht wieder.",
+    "takeaway": "Übersetze Figurenrede nach Bedeutung und Ton. Markante Umgangssprache zeigt, welche Stimme der Roman einer Figur gibt.",
     "practice": [
       {
         "prompt": "Wie lautet das lateinische Verb der saloppen Todesumschreibung im Text?",
@@ -697,7 +701,8 @@
           "explanation": "Sprachformen charakterisieren Figuren und können die erzählerische Distanz stärken."
         }
       ]
-    }
+    },
+    "workedExample": "Animam ebulliit bedeutet im Zusammenhang „er starb“, enthält aber das Bild des Herausbrodelns. „Er hat den Geist aufgegeben“ bewahrt etwas von der Bildlichkeit. Ein förmliches „er verstarb“ würde Seleucus' markante Stimme glätten."
   },
   {
     "id": "l12-petron-parodie",
@@ -728,8 +733,8 @@
       "Trimalchio entwirft sein Grabmal im Voraus. Schiffe, Amtstracht und Ringe sollen Aufstieg, Handel und Ansehen sichern.",
       "Der Entwurf überbietet die Selbstdarstellung einer römischen Grabinschrift: Sogar seine Geldverteilung soll in Stein sichtbar bleiben. Die Vorlage gehört zu einer Gesellschaft, in der Freigelassene Besitz und Status gewinnen konnten, aber weiterhin auf die Herkunft aus Abhängigkeit festgelegt wurden."
     ],
-    "material": "Te rogo, ut naves etiam in fronte monumenti mei facias plenis velis euntes, et me in tribunali sedentem praetextatum cum anulis aureis quinque et nummos in publico de sacculo effundentem.",
-    "materialLabel": "Petron, Satyrica 71 · Auszug",
+    "material": "Te rogo, ut naves etiam <in fronte> monumenti mei facias plenis velis euntes, et me in tribunali sedentem praetextatum cum anulis aureis quinque et nummos in publico de sacculo effundentem.",
+    "materialLabel": "Petron, Satyrica 71 · Auszug (Spitzklammern markieren eine editorische Ergänzung)",
     "materialLanguage": "la",
     "sourceIds": [
       "petron1",
@@ -772,7 +777,7 @@
       "hint": "Prüfe den Text und die drei Befunde in der Entdeckerwerkstatt.",
       "explanation": "Die Darstellung lässt Trimalchio sämtliche Zeichen der Anerkennung selbst bestellen."
     },
-    "takeaway": "Die Darstellung lässt Trimalchio sämtliche Zeichen der Anerkennung selbst bestellen.",
+    "takeaway": "Eine Parodie nutzt erkennbare Vorbilder für eine neue Wirkung. Achte darauf, welche Zeichen eine Figur häuft und worin die Übertreibung besteht.",
     "practice": [
       {
         "prompt": "Welches Verb bezeichnet das Ausschütten der Münzen?",
@@ -787,7 +792,7 @@
       "1": {
         "language": "de",
         "prompt": "Übersetze te rogo … facias bis euntes und erkläre das Bild der Schiffe.",
-        "model": "„Ich bitte dich, vorn an meinem Grabmal auch Schiffe anzubringen, die mit vollen Segeln fahren.“ Das Bild führt wirtschaftlichen Erfolg und Bewegung vor.",
+        "model": "„Ich bitte dich, auch Schiffe [vorn] an meinem Grabmal anzubringen, die mit vollen Segeln fahren.“ Die Angabe „vorn“ folgt der editorischen Ergänzung in fronte. Die Schiffe unter vollen Segeln führen wirtschaftlichen Erfolg vor.",
         "criteria": [
           "ut als Objektsatz",
           "euntes auf naves",
@@ -846,7 +851,8 @@
       "label": "Petron, Satyrica 59 · Trimalchios Troja-Erzählung in eigener deutscher Kurzfassung",
       "language": "de",
       "text": "Trimalchio erklärt, Diomedes und Ganymed seien Brüder gewesen und Helena ihre Schwester. In seiner Fassung kämpfen die Trojaner gegen die Parentiner. Er beansprucht dafür Homer als Gewährsmann."
-    }
+    },
+    "workedExample": "Goldringe können Rang zeigen. Trimalchio bestimmt ausdrücklich, dass fünf davon auf dem Grabmal erscheinen sollen. Die auffällige genaue Zahl macht aus dem Statuszeichen ein Schaustück und schärft so die Karikatur."
   },
   {
     "id": "l12-horaz-lachend",
@@ -915,7 +921,7 @@
       "hint": "Prüfe den Text und die drei Befunde in der Entdeckerwerkstatt.",
       "explanation": "Der Vergleich mit Lehrern und Süßem erläutert, wie das Angenehme zum Lernen hinführt."
     },
-    "takeaway": "Der Vergleich mit Lehrern und Süßem erläutert, wie das Angenehme zum Lernen hinführt.",
+    "takeaway": "Horaz nutzt den Gesprächston seiner Verssatire für ethische Kritik. Prüfe, wie ein Witz auf eine ernsthafte Einsicht vorbereitet.",
     "practice": [
       {
         "prompt": "Welches Wort bezeichnet in est … in rebus das Maß?",
@@ -985,7 +991,8 @@
         }
       ]
     },
-    "elevated": true
+    "elevated": true,
+    "workedExample": "Horaz vergleicht den Humor mit den kleinen Leckerbissen, die Lehrer Kindern anbieten. Das Gebäck lockt, die Kinder sollen allerdings lesen lernen. Entsprechend öffnet der Witz das Ohr für die Kritik an Maßlosigkeit."
   },
   {
     "id": "l12-horaz-herkunft",
@@ -1050,7 +1057,7 @@
       "hint": "Prüfe den Text und die drei Befunde in der Entdeckerwerkstatt.",
       "explanation": "Der Sprecher setzt seinen Hintergrund in Beziehung zu Maecenas’ Umgang mit Menschen ohne hohe Abstammung."
     },
-    "takeaway": "Der Sprecher setzt seinen Hintergrund in Beziehung zu Maecenas’ Umgang mit Menschen ohne hohe Abstammung.",
+    "takeaway": "Lies autobiographische Angaben in einer Satire auch als Teil ihres Arguments. Das eigene Beispiel kann eine gesellschaftliche Wertung überprüfbar machen.",
     "practice": [
       {
         "prompt": "Welches Partizip bedeutet „geboren“ in der Wendung über den Vater?",
@@ -1120,6 +1127,7 @@
         }
       ]
     },
-    "elevated": true
+    "elevated": true,
+    "workedExample": "Mit libertino patre natum bezeichnet Horaz sich als Sohn eines Freigelassenen. Gleich danach erklärt er, Maecenas frage bei einem Freigeborenen nicht nach dem Rang der Eltern. So führt Horaz die Regel in der eigenen Lebensgeschichte vor."
   }
 ]

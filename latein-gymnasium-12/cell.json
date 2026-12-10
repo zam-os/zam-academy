@@ -391,7 +391,10 @@
               "Ein genügend großer Gewinn macht auch eine ungerechte Handlung sittlich gut."
             ],
             "correct_index": 0
-          }
+          },
+          "replaces": [
+            "01K8GCC0000000000000000J01"
+          ]
         },
         {
           "id": "01M9GRSSP605E0EZXG9JYNJW37",
@@ -913,9 +916,9 @@
           "tier": "tier2_synthesis",
           "bloom_level": 3,
           "question": "Zeichne den Einschnitt ein, markiere die Elision und sprich den Pentameter laut.",
-          "concept": "nec scīr(e) / ut rum / sīs ‖ al bus an / ā ter ho / mō. Die zweite Hälfte beginnt bei albus und trägt die spöttisch gleichgültige Alternative bis homo.",
+          "concept": "nec scīr(e) / ut rum / sīs ‖ al bus an / ā ter ho / mō (— — / — — / — ‖ — ◡ ◡ / — ◡ ◡ / ×). Ut und rum sind in diesem Vers beide lang zu messen: ut wegen t + r, rum wegen m + s. Mit kurzem ut ginge der zweite Spondeus nicht auf.",
           "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-catull-distichon",
-          "sample_solution": "nec scīr(e) / ut rum / sīs ‖ al bus an / ā ter ho / mō. Die zweite Hälfte beginnt bei albus und trägt die spöttisch gleichgültige Alternative bis homo."
+          "sample_solution": "nec scīr(e) / ut rum / sīs ‖ al bus an / ā ter ho / mō (— — / — — / — ‖ — ◡ ◡ / — ◡ ◡ / ×). Ut und rum sind in diesem Vers beide lang zu messen: ut wegen t + r, rum wegen m + s. Mit kurzem ut ginge der zweite Spondeus nicht auf."
         }
       ]
     },
@@ -1105,9 +1108,9 @@
           "tier": "tier2_synthesis",
           "bloom_level": 3,
           "question": "Übersetze te rogo … facias bis euntes und erkläre das Bild der Schiffe.",
-          "concept": "„Ich bitte dich, vorn an meinem Grabmal auch Schiffe anzubringen, die mit vollen Segeln fahren.“ Das Bild führt wirtschaftlichen Erfolg und Bewegung vor.",
+          "concept": "„Ich bitte dich, auch Schiffe [vorn] an meinem Grabmal anzubringen, die mit vollen Segeln fahren.“ Die Angabe „vorn“ folgt der editorischen Ergänzung in fronte. Die Schiffe unter vollen Segeln führen wirtschaftlichen Erfolg vor.",
           "source_link": "https://academy.zam-os.org/latein-gymnasium-12/#lesson=l12-petron-parodie",
-          "sample_solution": "„Ich bitte dich, vorn an meinem Grabmal auch Schiffe anzubringen, die mit vollen Segeln fahren.“ Das Bild führt wirtschaftlichen Erfolg und Bewegung vor."
+          "sample_solution": "„Ich bitte dich, auch Schiffe [vorn] an meinem Grabmal anzubringen, die mit vollen Segeln fahren.“ Die Angabe „vorn“ folgt der editorischen Ergänzung in fronte. Die Schiffe unter vollen Segeln führen wirtschaftlichen Erfolg vor."
         }
       ]
     },

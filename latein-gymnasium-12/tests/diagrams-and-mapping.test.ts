@@ -22,14 +22,14 @@ describe("interactive diagrams", () => {
 });
 
 describe("legacy inventory", () => {
-	it("accounts for all old items without transferring their review histories", () => {
+	it("transfers only the approved Grade 12 ethics item", () => {
 		const items = cell.atoms.flatMap((atom) => atom.practice_items);
 		const ids = [...cell.atoms.map(({ id }) => id), ...items.map(({ id }) => id)];
 		expect(items).toHaveLength(48);
 		expect(new Set(ids).size).toBe(72);
 		expect(ids.every((id) => /^[0-7][0-9A-HJKMNP-TV-Z]{25}$/.test(id))).toBe(true);
-		expect(mapping.approved).toBeNull();
-		expect(mapping.status).toBe("proposal-only");
+		expect(mapping.approved).toBe("2026-12-10");
+		expect(mapping.status).toBe("approved");
 		expect(mapping.rows.map(({ de_by_id }) => de_by_id)).toEqual(
 			legacy.atoms.flatMap((atom) => atom.practice_items.map(({ id }) => id)),
 		);
@@ -40,6 +40,8 @@ describe("legacy inventory", () => {
 				expect(items.filter(({ slug }) => slug === row.academy_slug)).toHaveLength(1);
 		}
 		expect(cell).not.toHaveProperty("retired_items");
-		expect(items.every((item) => !("replaces" in item))).toBe(true);
+		expect(items.flatMap((item) => "replaces" in item ? [[item.slug, item.replaces]] : []))
+			.toEqual([["l12-cicero-pflichten-check", ["01K8GCC0000000000000000J01"]]]);
+		expect(mapping.rows.filter(({ action }) => action === "keep-active")).toHaveLength(3);
 	});
 });

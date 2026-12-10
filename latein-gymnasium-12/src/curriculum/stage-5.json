@@ -64,7 +64,7 @@
       "hint": "Prüfe den Text und die drei Befunde in der Entdeckerwerkstatt.",
       "explanation": "Die Aussage „was für einer du bist“ vermeidet eine unpassende moderne Lesart der Farben."
     },
-    "takeaway": "Die Aussage „was für einer du bist“ vermeidet eine unpassende moderne Lesart der Farben.",
+    "takeaway": "Prüfe Übersetzungen getrennt auf Satzbezug, Bild und Ton. Wähle die Fassung, die im jeweiligen Zusammenhang die entscheidende Wirkung erhält.",
     "practice": [
       {
         "prompt": "Welches Wort eröffnet die indirekte Alternativfrage?",
@@ -133,7 +133,8 @@
           "explanation": "Eine idiomatische Übertragung kann den Seitenhieb für heutige Lesende hörbar machen."
         }
       ]
-    }
+    },
+    "workedExample": "Das Paar „weiß oder schwarz“ hält die Farbwörter von albus an ater fest. „Was für einer du bist“ vermittelt dagegen unmittelbar die beiläufige Abwertung. In einer zweisprachigen Ausgabe kann eine Anmerkung zu dieser zweiten Fassung das antike Bild wieder sichtbar machen."
   },
   {
     "id": "l12-rezeption",
@@ -213,7 +214,7 @@
       "hint": "Prüfe den Text und die drei Befunde in der Entdeckerwerkstatt.",
       "explanation": "Der Vergleich betrifft das Motiv. Petron erzählt aus der Sicht eines Gastes, Molière lässt die Anreden auf der Bühne hörbar werden."
     },
-    "takeaway": "Der Vergleich betrifft das Motiv. Petron erzählt aus der Sicht eines Gastes, Molière lässt die Anreden auf der Bühne hörbar werden.",
+    "takeaway": "Vergleiche bei zwei satirischen Szenen das gemeinsame Motiv und die Mittel jeder Gattung. Für eine direkte literarische Übernahme brauchst du einen eigenen Beleg.",
     "practice": [
       {
         "prompt": "Wer soll das Denkmal nach der Formel nicht erhalten? Antworte mit dem lateinischen Wort aus dem Text.",
@@ -238,7 +239,7 @@
       "2": {
         "language": "de",
         "prompt": "Plane eine zweiminütige Präsentation über käufliches Ansehen. Gib eine überprüfbare Fundstelle pro Werk, einen Bild- oder Dialogimpuls und eine Frage fürs Publikum an.",
-        "model": "Petron, Satyrica 71, liefert die Reihung von Ringen und Münzen. In Molière, Le Bourgeois gentilhomme, Akt II, reagiert Jourdain auf die Anreden mit Trinkgeld. Auf einer Folie stehen Ring und Anrede nebeneinander. Frage: Was ändert sich, wenn ein Publikum die Inszenierung durchschaut?",
+        "model": "Petron, Satyrica 71, liefert die Reihung von Ringen und Münzen. In Molière, Le Bourgeois gentilhomme, Akt II, Szene IX der Louandre-Ausgabe, belohnt Jourdain die steigenden Anreden mit Trinkgeld. Auf einer Folie stehen Ring und Anrede nebeneinander. Frage: Was ändert sich, wenn ein Publikum die Inszenierung durchschaut?",
         "criteria": [
           "zwei nachprüfbare Fundstellen",
           "Visualisierung mit Aussage",
@@ -284,9 +285,10 @@
       ]
     },
     "relatedText": {
-      "label": "Molière, Le Bourgeois gentilhomme, II,5 · Szene in eigener deutscher Kurzfassung",
+      "label": "Molière, Le Bourgeois gentilhomme, Akt II, Schneiderauftritt · Szene IX in der verlinkten Louandre-Ausgabe",
       "language": "de",
-      "text": "Der Geselle nennt Jourdain erst „mein edler Herr“, dann „Euer Gnaden“ und schließlich „Eure Hoheit“. Jourdain gibt ihm jedes Mal Geld und fürchtet, am Ende werde der Geselle ihm noch die ganze Börse abnehmen."
-    }
+      "text": "Der Geselle steigert seine Anreden von Mon gentilhomme über Monseigneur bis Votre Grandeur. Jourdain belohnt jede Stufe mit Geld. Insgeheim sagt er sich, er würde dem Gesellen freiwillig die ganze Börse geben, falls dieser ihn sogar als Altesse („Hoheit“) anredete. So weit geht der Geselle nicht."
+    },
+    "workedExample": "Bei Petron lässt Trimalchio die Zeichen seines Rangs für ein Grabmal entwerfen. Molière lässt die Anreden vor Publikum hörbar anschwellen. Beide Figuren wollen Anerkennung. Der Roman vermittelt den Auftritt durch Erzähler und Figurenrede, das Theater zeigt den Handel mit Schmeichelei unmittelbar."
   }
 ]

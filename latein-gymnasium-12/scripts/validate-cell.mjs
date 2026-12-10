@@ -9,7 +9,7 @@ const tile = JSON.parse(
 	readFileSync(new URL("../cell.json", import.meta.url), "utf8"),
 );
 assert.deepEqual(tile.retired_items ?? [], []);
-assert.ok(tile.atoms.every((atom) => atom.practice_items.every((item) => !item.replaces)));
+// Review history transfers are covered by validate-migration.mjs.
 
 const dir = mkdtempSync(join(tmpdir(), "zam-latein12-"));
 const items = tile.atoms.flatMap((a) => a.practice_items);

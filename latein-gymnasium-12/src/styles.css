@@ -484,6 +484,18 @@ select {
 	color: var(--accent);
 	font-size: 0.75rem;
 }
+.worked-example {
+	margin: 1.25rem 0;
+	padding: 0.1rem 0 0.1rem 0.9rem;
+	border-inline-start: 3px solid hsl(var(--lesson-hue) 50% 50%);
+}
+.worked-example h3 {
+	font-size: 0.95rem;
+	margin: 0 0 0.35rem;
+}
+.worked-example p {
+	margin: 0;
+}
 .takeaway {
 	background: var(--accent-soft);
 	border-radius: 0.5rem;
