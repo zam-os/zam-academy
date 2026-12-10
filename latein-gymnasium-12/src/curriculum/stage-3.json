@@ -1,0 +1,275 @@
+[
+  {
+    "id": "l12-wortfelder",
+    "stage": "woerter",
+    "title": "Wortfelder für Philosophie und Satire",
+    "skill": "Ein lateinisches Wortfeld strukturieren und im Kontext anwenden",
+    "bindings": [
+      "ga-1.1-09",
+      "ga-2.1-01",
+      "ga-2.1-02",
+      "ea-1.1-13",
+      "ea-2.1-01",
+      "ea-2.1-02"
+    ],
+    "paragraphs": [
+      "Lerne thematische Netze statt einzelner Gleichungen. Voluptas und iucunditas können beide „Vergnügen“ bedeuten. Im Argument des Torquatus hat voluptas aber die Funktion eines philosophischen Leitziels.",
+      "Honestum meint je nach Kontext etwa das sittlich Gute, utile das Nützliche. Im sozialen Wortfeld bezeichnet libertus häufig den Freigelassenen im Verhältnis zum früheren Eigentümer und nunmehrigen patronus; libertinus bezeichnet den Status eines Freigelassenen."
+    ],
+    "material": "voluptas · iucunditas · dolor · honestum · utile · fides · patronus · libertus · libertinus",
+    "materialLabel": "Lektürevokabular aus Cicero und Petron",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "fin1",
+      "fin3",
+      "petron1",
+      "ga",
+      "ea"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Wortfelder für Philosophie und Satire",
+      "caption": "Wähle einen Textbefund und sieh dir seine Funktion an.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Philosophie",
+          "badge": "voluptas / dolor",
+          "detail": "Die Gegensätze geben Torquatus einen Maßstab der Wahl."
+        },
+        {
+          "id": "part-2",
+          "label": "Ethik",
+          "badge": "honestum / utile",
+          "detail": "Der Gegensatz zwischen Moral und Vorteil kann sich bei genauer Prüfung als scheinbar erweisen."
+        },
+        {
+          "id": "part-3",
+          "label": "Gesellschaft",
+          "badge": "libertus / patronus",
+          "detail": "Die Begriffe beschreiben eine soziale Beziehung nach der Freilassung."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Welche Übersetzung passt in Ciceros philosophischer Diskussion für honestum?",
+      "answer": "Das sittlich Gute.",
+      "wrong": [
+        "Das gekaufte Amt.",
+        "Die allgemeine Zustimmung."
+      ],
+      "hint": "Prüfe den Text und die drei Befunde in der Entdeckerwerkstatt.",
+      "explanation": "Honestum bezeichnet hier moralische Qualität."
+    },
+    "takeaway": "Lerne Vokabeln in Wortfeldern und unterscheide innerhalb eines Feldes, welche Bedeutung der jeweilige Text braucht.",
+    "practice": [
+      {
+        "prompt": "Gib die deutsche Bedeutung von dolor an.",
+        "answers": [
+          "Schmerz"
+        ],
+        "hint": "Torquatus stellt ihn voluptas gegenüber.",
+        "feedback": "Richtig: Schmerz."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Bilde ein Wortfeld mit libertus, libertinus und patronus. Erkläre an einer Situation den Unterschied.",
+        "model": "Ein Händler wurde freigelassen. Er ist libertinus nach seinem Status und libertus seines ehemaligen Eigentümers, der nun sein patronus ist.",
+        "criteria": [
+          "Status",
+          "Beziehung",
+          "passendes Beispiel"
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Vergleiche, wie du utile als Eigenschaft einer Brücke und im Konflikt mit honestum übersetzen würdest.",
+        "model": "Eine Brücke kann praktisch oder zweckmäßig sein. In Ciceros Konflikt meint utile einen vermeintlichen oder tatsächlichen Nutzen, der am sittlichen Handeln geprüft wird. Dieselbe Übersetzung passt also nicht zwingend zu beiden Textsorten.",
+        "criteria": [
+          "zwei Kontexte",
+          "zwei passende Wiedergaben",
+          "begründete Wahl"
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Ordne den Befund zu. Philosophie",
+          "before": "voluptas / dolor",
+          "after": "",
+          "options": [
+            "Vertrauen und Gerechtigkeit",
+            "Lust und Schmerz"
+          ],
+          "answer": "Lust und Schmerz",
+          "explanation": "Die Gegensätze geben Torquatus einen Maßstab der Wahl."
+        },
+        {
+          "label": "Ordne den Befund zu. Ethik",
+          "before": "honestum / utile",
+          "after": "",
+          "options": [
+            "das Sittliche und das Nützliche",
+            "Ruhm und Schande"
+          ],
+          "answer": "das Sittliche und das Nützliche",
+          "explanation": "Der Gegensatz zwischen Moral und Vorteil kann sich bei genauer Prüfung als scheinbar erweisen."
+        },
+        {
+          "label": "Ordne den Befund zu. Gesellschaft",
+          "before": "libertus / patronus",
+          "after": "",
+          "options": [
+            "zwei gleichrangige Beamte",
+            "Freigelassener und Schutzherr"
+          ],
+          "answer": "Freigelassener und Schutzherr",
+          "explanation": "Die Begriffe beschreiben eine soziale Beziehung nach der Freilassung."
+        }
+      ]
+    },
+    "workedExample": "Libertus sieht den Freigelassenen in seiner Beziehung zu einem patronus. Libertinus nennt seinen sozialen Status. Bei der Frage, wem er nach der Freilassung verbunden bleibt, ist die erste Bezeichnung genauer."
+  },
+  {
+    "id": "l12-wortbildung",
+    "stage": "woerter",
+    "title": "Neue Bedeutungen aus Wortbausteinen erschließen",
+    "skill": "Wortbildung als Hinweis nutzen und im Satz überprüfen",
+    "bindings": [
+      "ga-2.1-01",
+      "ga-2.1-02",
+      "ga-2.1-03",
+      "ga-2.1-04",
+      "ea-1.1-17",
+      "ea-2.1-01",
+      "ea-2.1-02",
+      "ea-2.1-03",
+      "ea-2.1-04"
+    ],
+    "paragraphs": [
+      "Zerlege zuerst, prüfe dann die Satzfunktion und den Kontext. In providentia steckt die Wortfamilie von videre und pro-; im Alltag kann es „Voraussicht“ heißen, in der Stoa „Vorsehung“. Philosophia kommt aus dem Griechischen und verbindet die Wortfamilien von Liebe und Weisheit.",
+      "Bei Petrons ebullire führt bulla („Blase“) zum Bild des Herausbrodelns. Die Bedeutung der ganzen Wendung animam ebullire erschließt erst der Kontext des Todes."
+    ],
+    "material": "providentia · providentem · vidēre · philosophia · divinitus · divinus · ebullire · bulla",
+    "materialLabel": "Lektürevokabular und Wortbildung",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "sen1",
+      "fin1",
+      "petron1",
+      "ga",
+      "ea"
+    ],
+    "diagram": {
+      "kind": "sequence",
+      "title": "Neue Bedeutungen aus Wortbausteinen erschließen",
+      "caption": "Wähle einen Textbefund und sieh dir seine Funktion an.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Bausteine",
+          "badge": "pro- + videre",
+          "detail": "„Voraussehen“ ist ein Ausgangspunkt für providentia."
+        },
+        {
+          "id": "part-2",
+          "label": "Wortart",
+          "badge": "divinitus",
+          "detail": "Die Bildung gehört zu divinus und wird adverbial gebraucht."
+        },
+        {
+          "id": "part-3",
+          "label": "Kontext",
+          "badge": "animam ebullire",
+          "detail": "Das Bild bekommt im Kontext des Begräbnisses die Bedeutung „sterben“."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Wieso genügt die Zerlegung bei animam ebullire nicht allein?",
+      "answer": "Erst der Kontext zeigt, dass das Bild einen Tod umschreibt.",
+      "wrong": [
+        "Man kann nach einer Zerlegung keine Wortart mehr bestimmen.",
+        "Animam ebullire enthält keine erkennbaren Bestandteile."
+      ],
+      "hint": "Prüfe den Text und die drei Befunde in der Entdeckerwerkstatt.",
+      "explanation": "Der Bericht über Chrysanthus legt die idiomatische Deutung nahe."
+    },
+    "takeaway": "Nutze Wortbausteine als ersten Hinweis. Entscheide die Übersetzung erst mit Wortart, Satzfunktion und Kontext.",
+    "practice": [
+      {
+        "prompt": "Mit welchem Grundwort ist ebullire im Unterrichtsmaterial verbunden?",
+        "answers": [
+          "bulla"
+        ],
+        "hint": "Gesucht ist das Wort für „Blase“.",
+        "feedback": "Richtig: bulla."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Erkläre zwei mögliche deutsche Wiedergaben von providentia und nenne jeweils einen Kontext.",
+        "model": "„Voraussicht“ passt zu menschlichem Planen. „Vorsehung“ kann eine vernünftig gedachte göttliche Weltordnung meinen. Die Wortfamilie legt das Vorausblicken nahe, entscheidet aber nicht allein über die Bedeutung.",
+        "criteria": [
+          "Wortfamilie",
+          "menschlicher Kontext",
+          "philosophischer Kontext"
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Erstelle für animam ebullire einen Eintrag in einer Wortkartei, der deutlich macht, was aus den Bausteinen und was aus dem Kontext stammt.",
+        "model": "Zu bulla notiere ich „Blase“ und als Bild „die Seele herausbrodeln“. Der Begräbniskontext liefert die Funktion „sterben“. Als Registerhinweis ergänze ich „drastisch, Figurenrede“ und zitiere Petron, Satyrica 42.",
+        "criteria": [
+          "Wortbildung",
+          "Wendung mit Kontext",
+          "Register und Fundstelle"
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Ordne den Befund zu. Bausteine",
+          "before": "pro- + videre",
+          "after": "",
+          "options": [
+            "Voraussicht",
+            "Vergessen"
+          ],
+          "answer": "Voraussicht",
+          "explanation": "„Voraussehen“ ist ein Ausgangspunkt für providentia."
+        },
+        {
+          "label": "Ordne den Befund zu. Wortart",
+          "before": "divinitus",
+          "after": "",
+          "options": [
+            "die Gottheit als Subjekt",
+            "auf göttliche Weise"
+          ],
+          "answer": "auf göttliche Weise",
+          "explanation": "Die Bildung gehört zu divinus und wird adverbial gebraucht."
+        },
+        {
+          "label": "Ordne den Befund zu. Kontext",
+          "before": "animam ebullire",
+          "after": "",
+          "options": [
+            "den Geist aufgeben",
+            "einen Topf erwärmen"
+          ],
+          "answer": "den Geist aufgeben",
+          "explanation": "Das Bild bekommt im Kontext des Begräbnisses die Bedeutung „sterben“."
+        }
+      ]
+    },
+    "workedExample": "Providentia hängt mit providere („voraussehen“) zusammen. Wer Vorräte für den Winter anlegt, zeigt „Voraussicht“. In einer stoischen Aussage über die vernünftige Weltordnung kommt „Vorsehung“ in Frage. Die Herkunft erklärt die Verwandtschaft beider Bedeutungen."
+  }
+]

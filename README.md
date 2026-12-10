@@ -18,6 +18,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Latin 9 Gymnasium (Bavaria, first foreign language) | [`latein-gymnasium-9-l1/`](latein-gymnasium-9-l1/) | Built by Pages on merge | `zam-academy:latein-gymnasium-9-l1` |
 | Latein 10 Gymnasium (LehrplanPLUS Bayern, 1./2. Fremdsprache) | [`latein-gymnasium-10/`](latein-gymnasium-10/) | Built by Pages on merge | `zam-academy:latein-gymnasium-10` |
 | Latein 11 Gymnasium (LehrplanPLUS Bayern, 1./2. Fremdsprache) | [`latein-gymnasium-11/`](latein-gymnasium-11/) | Built by Pages on merge | `zam-academy:latein-gymnasium-11` |
+| Latin 12 Gymnasium (Bavaria, gA and eA) | [`latein-gymnasium-12/`](latein-gymnasium-12/) | Built by Pages on merge | `zam-academy:latein-gymnasium-12` |
 | English 6 Gymnasium (Bavaria, 2. FS) | [`englisch-2fs-gymnasium-6/`](englisch-2fs-gymnasium-6/) | Built by Pages on merge | `zam-academy:englisch-2fs-gymnasium-6` |
 | English 7 Gymnasium (Bavaria, second foreign language) | [`englisch-2fs-gymnasium-7/`](englisch-2fs-gymnasium-7/) | Built by Pages on merge | `zam-academy:englisch-2fs-gymnasium-7` |
 | English 8 Gymnasium (Bavaria, first foreign language) | [`englisch-gymnasium-8/`](englisch-gymnasium-8/) | Built by Pages on merge | `zam-academy:englisch-gymnasium-8` |
@@ -91,6 +92,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Deutsch 11 Fachoberschule (LehrplanPLUS Bayern, gültig ab Schuljahr 2026/27; [coverage](docs/deutsch-fos-11-coverage.md)) | [`deutsch-fos-11/`](deutsch-fos-11/) | Built by Pages on merge | `zam-academy:deutsch-fos-11` |
 | Französisch 11 Fachoberschule (LehrplanPLUS Bayern, Grundkurs und Aufbaukurs F12/11; [coverage](docs/franzoesisch-fos-11-coverage.md)) | [`franzoesisch-fos-11/`](franzoesisch-fos-11/) | Built by Pages on merge | `zam-academy:franzoesisch-fos-11` |
 | Englisch 11 Fachoberschule (LehrplanPLUS Bayern, gültig ab Schuljahr 2017/18; [coverage](docs/englisch-fos-11-coverage.md)) | [`englisch-fos-11/`](englisch-fos-11/) | Built by Pages on merge | `zam-academy:englisch-fos-11` |
+| Englisch 12 Fachoberschule (LehrplanPLUS Bayern, gültig ab Schuljahr 2018/19; [coverage](docs/englisch-fos-12-coverage.md)) | [`englisch-fos-12/`](englisch-fos-12/) | Built by Pages on merge | `zam-academy:englisch-fos-12` |
 | Physik 9 Realschule (LehrplanPLUS Bayern) | [`physik-realschule-9/`](physik-realschule-9/) | https://academy.zam-os.org/physik-realschule-9/ | `zam-academy:physik-realschule-9` |
 | Relationale Datenbanken und SQL (DE/EN, LehrplanPLUS IT 2.3.1/2.3.2) | [`sql/`](sql/) | https://academy.zam-os.org/sql/ | `zam-academy:sql` |
 | Englisch 5 Realschule (LehrplanPLUS Bayern, für alle Schülerinnen und Schüler) | [`englisch-realschule-5/`](englisch-realschule-5/) | https://academy.zam-os.org/englisch-realschule-5/ | `zam-academy:englisch-realschule-5` |
@@ -306,6 +308,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Deutsch 11 Fachoberschule: cd deutsch-fos-11 (dev server on :5368)
 # Französisch 11 Fachoberschule: cd franzoesisch-fos-11 (dev server on :5369)
 # Englisch 11 Fachoberschule: cd englisch-fos-11 (dev server on :5370)
+# Englisch 12 Fachoberschule: cd englisch-fos-12 (dev server on :5375)
 # Deutsch 11 Gymnasium: cd deutsch-gymnasium-11 (dev server on :5361)
 # Deutsch 12/13 Gymnasium: cd deutsch-gymnasium-12 (dev server on :5376)
 # Geography 5 Realschule: cd geographie-realschule-5 (dev server on :5240)
