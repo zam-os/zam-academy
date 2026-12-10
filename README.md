@@ -18,6 +18,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Latin 9 Gymnasium (Bavaria, first foreign language) | [`latein-gymnasium-9-l1/`](latein-gymnasium-9-l1/) | Built by Pages on merge | `zam-academy:latein-gymnasium-9-l1` |
 | Latein 10 Gymnasium (LehrplanPLUS Bayern, 1./2. Fremdsprache) | [`latein-gymnasium-10/`](latein-gymnasium-10/) | Built by Pages on merge | `zam-academy:latein-gymnasium-10` |
 | Latein 11 Gymnasium (LehrplanPLUS Bayern, 1./2. Fremdsprache) | [`latein-gymnasium-11/`](latein-gymnasium-11/) | Built by Pages on merge | `zam-academy:latein-gymnasium-11` |
+| Latin 12 Gymnasium (Bavaria, gA and eA) | [`latein-gymnasium-12/`](latein-gymnasium-12/) | Built by Pages on merge | `zam-academy:latein-gymnasium-12` |
 | English 6 Gymnasium (Bavaria, 2. FS) | [`englisch-2fs-gymnasium-6/`](englisch-2fs-gymnasium-6/) | Built by Pages on merge | `zam-academy:englisch-2fs-gymnasium-6` |
 | English 7 Gymnasium (Bavaria, second foreign language) | [`englisch-2fs-gymnasium-7/`](englisch-2fs-gymnasium-7/) | Built by Pages on merge | `zam-academy:englisch-2fs-gymnasium-7` |
 | English 8 Gymnasium (Bavaria, first foreign language) | [`englisch-gymnasium-8/`](englisch-gymnasium-8/) | Built by Pages on merge | `zam-academy:englisch-gymnasium-8` |
