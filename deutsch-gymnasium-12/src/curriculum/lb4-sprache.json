@@ -1,0 +1,1429 @@
+[
+	{
+		"id": "d12-varietaeten-mehrsprachigkeit",
+		"stage": "sprache",
+		"title": "Sprachvarietäten, Mehrsprachigkeit und Spracherwerb",
+		"skill": "Untersuche und reflektiere Aspekte des gegenwärtigen Sprachgebrauchs wie Sprachvarietäten, Mehrsprachigkeit und Spracherwerb und vertiefe dein Sprachbewusstsein.",
+		"bindings": [
+			"4.1"
+		],
+		"paragraphs": [
+			"Sprache ist nicht einheitlich: Sie existiert in Varietäten — Dialekt, Regiolekt, Soziolekt (etwa Jugendsprache), Fachsprache und Standardsprache. Mehrsprachigkeit und Sprachenvielfalt prägen den gegenwärtigen Sprachgebrauch; Menschen wechseln zwischen Varietäten und Sprachen (Code-Switching), je nach Situation und Gegenüber. Spracherwerb geschieht nicht nur in der Kindheit, sondern lebenslang, auch beim Erwerb weiterer Sprachen. Wer das untersucht, vertieft sein Sprachbewusstsein und erkennt, dass Varietäten nicht „besser“ oder „schlechter“, sondern funktional verschieden sind.",
+			"Beispiel: Eine Schülerin spricht zu Hause Dialekt, in der Schule Standardsprache und mit Freunden einen Soziolekt mit Anglizismen. Das ist kein Mangel, sondern situationsangemessenes Code-Switching. Mehrsprachige Schüler bringen zusätzlich Wissen aus anderen Sprachen ein. Die Untersuchung fragt: Welche Varietät passt zu welcher Situation, und welche Vorurteile gibt es gegen bestimmte Varietäten?"
+		],
+		"material": "Beobachtung:\n„Eine Schülerin spricht zu Hause Dialekt, in der Schule Standardsprache, mit Freunden einen Soziolekt mit Anglizismen. Untersuche das Code-Switching und reflektiere Vorurteile gegen Varietäten.“",
+		"materialLabel": "Beobachtung",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Untersuche Sprachvarietäten, Mehrsprachigkeit und Spracherwerb und erkenne, dass Varietäten funktional verschieden und nicht besser oder schlechter sind.",
+		"check": {
+			"wrong": "Dialekt und Soziolekt als defizitäre Sprache bewerten",
+			"explanation": "Varietäten sind funktional verschieden und situationsangemessen, nicht defizitär; Code-Switching zeigt sprachliche Kompetenz."
+		},
+		"cases": [
+			{
+				"prompt": "Was ist Code-Switching?",
+				"options": [
+					"Der situationsangemessene Wechsel zwischen Varietäten oder Sprachen.",
+					"Ein Fehler, der Sprachbeherrschung zeigt.",
+					"Der Verlust der Muttersprache."
+				],
+				"answer": "Der situationsangemessene Wechsel zwischen Varietäten oder Sprachen.",
+				"feedback": "Code-Switching ist eine Kompetenz, die situationsangemessen zwischen Varietäten wechselt."
+			},
+			{
+				"prompt": "Wie sind Sprachvarietäten zu bewerten?",
+				"options": [
+					"Funktional verschieden und situationsangemessen, nicht besser oder schlechter.",
+					"Dialekt ist grundsätzlich schlechter als Standardsprache.",
+					"Nur Standardsprache ist vollwertig."
+				],
+				"answer": "Funktional verschieden und situationsangemessen, nicht besser oder schlechter.",
+				"feedback": "Varietäten erfüllen verschiedene Funktionen; ihre Bewertung als defizitär ist ein Vorurteil."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Untersuche das Code-Switching der Schülerin und erkläre, warum der Wechsel zwischen den Varietäten eine Kompetenz ist.",
+				"model": "Die Schülerin wechselt zwischen Dialekt (Zuhause, Nähe), Standardsprache (Schule, Formelles) und Soziolekt (Freunde, Gruppe). Der Wechsel ist situationsangemessen und zeigt, dass sie die Funktionen der Varietäten beherrscht und ihr Register wählen kann. Das ist eine Kompetenz, kein Mangel: Sie passt die Sprache an Situation und Gegenüber an. Mehrsprachigkeit erweitert dieses Repertoire zusätzlich.",
+				"criteria": [
+					"Code-Switching untersucht",
+					"Funktionen der Varietäten erklärt",
+					"Kompetenz statt Defizit"
+				]
+			},
+			"2": {
+				"prompt": "Erörtere, warum Vorurteile gegen bestimmte Varietäten entstehen, und beurteile, wie Sprachbewusstsein ihnen entgegenwirkt.",
+				"model": "Vorurteile entstehen, weil Varietäten mit sozialen Gruppen und Macht verknüpft sind: Dialekt gilt als „unbildsam“, Soziolekt als „nachlässig“, weil man die Sprecher sozial abwertet. Sprachbewusstsein wirkt entgegen, indem es die funktionale Gleichwertigkeit der Varietäten erkennt und die soziale Bewertung von der sprachlichen Beschreibung trennt. Mein Urteil: Wer Varietäten funktional untersucht, durchschaut die Vorurteile als soziale Zuschreibungen statt als sprachliche Tatsachen.",
+				"criteria": [
+					"Entstehung der Vorurteile erklärt",
+					"Sprachbewusstsein als Gegenmittel",
+					"Soziale Zuschreibung erkannt"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Varietäten und ihre Funktionen",
+			"steps": [
+				{
+					"label": "Dialekt",
+					"text": "Nähe und Herkunft",
+					"detail": "Dialekt schafft Nähe und markiert Herkunft.",
+					"blocks": [
+						{
+							"text": "Zuhause",
+							"label": "Nähe",
+							"tone": "subject"
+						},
+						{
+							"text": "Herkunft",
+							"label": "Identität",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Standard",
+					"text": "Formelles und Schule",
+					"detail": "Standardsprache gilt in formellen Kontexten.",
+					"blocks": [
+						{
+							"text": "Schule",
+							"label": "Formell",
+							"tone": "subject"
+						},
+						{
+							"text": "überregional",
+							"label": "Reichweite",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Soziolekt",
+					"text": "Gruppe und Jugendsprache",
+					"detail": "Soziolekt markiert Gruppenzugehörigkeit.",
+					"blocks": [
+						{
+							"text": "Freunde",
+							"label": "Gruppe",
+							"tone": "subject"
+						},
+						{
+							"text": "Anglizismen",
+							"label": "Stil",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Sprache beobachten",
+						"label": "Ausgangsfrage",
+						"tone": "detail"
+					}
+				]
+			}
+		},
+		"lehrplan": "D12 · 4.1"
+	},
+	{
+		"id": "d12-sprachphilosophie",
+		"stage": "sprache",
+		"title": "Sprachphilosophie: Sprache, Wirklichkeit und Denken",
+		"skill": "Ziehe sprachphilosophische Positionen zur Analyse von Sprache heran und reflektiere Zusammenhänge von Sprache, Wirklichkeit, Denken und Identität.",
+		"bindings": [
+			"4.1"
+		],
+		"paragraphs": [
+			"Sprachphilosophie fragt, wie Sprache Wirklichkeit und Denken prägt. Wilhelm von Humboldt sieht Sprache als „bildendes Organ des Gedanken“: Jede Sprache trägt eine eigene Weltansicht. Friedrich Nietzsche radikalisiert die Sprachskepsis: Wahrheit sei „ein bewegliches Heer von Metaphern“, Sprache bilde nicht die Dinge ab, sondern deute sie. Ludwig Wittgenstein untersucht, wie Bedeutung durch Gebrauch entsteht („Sprachspiel“). Diese Positionen helfen, das Verhältnis von Sprache, Wirklichkeit und Denken und die Bedeutung der Sprache für individuelle und gemeinschaftliche Identität zu reflektieren.",
+			"Beispiel: Nietzsche schreibt: „Was ist also Wahrheit? Ein bewegliches Heer von Metaphern, Metonymien, Anthropomorphismen …“. Damit wird Sprache nicht zum Spiegel der Wirklichkeit, sondern zu ihrer Deutung. Humboldts Weltansicht erklärt, warum verschiedene Sprachen die Welt verschieden gliedern. Wer diese Positionen kennt, reflektiert, dass Sprache nicht neutral ist, sondern Denken und Identität formt."
+		],
+		"material": "Nietzsche · Über Wahrheit und Lüge im außermoralischen Sinne (1873):\n„Was ist also Wahrheit? Ein bewegliches Heer von Metaphern, Metonymien, Anthropomorphismen, kurz eine Summe von menschlichen Relationen …“\nHumboldt: Sprache als bildendes Organ des Gedankens. Wittgenstein: Bedeutung durch Gebrauch.",
+		"materialLabel": "Sprachphilosophische Positionen",
+		"sourceIds": [
+			"lehrplan",
+			"nietzsche-wahrheit"
+		],
+		"takeaway": "Reflektiere mit sprachphilosophischen Positionen (Humboldt, Nietzsche, Wittgenstein), wie Sprache Wirklichkeit, Denken und Identität prägt.",
+		"check": {
+			"wrong": "Sprache als neutralen Spiegel der Wirklichkeit verstehen",
+			"explanation": "Sprachphilosophie zeigt, dass Sprache Wirklichkeit deutet und Denken formt, statt sie neutral abzubilden."
+		},
+		"cases": [
+			{
+				"prompt": "Was meint Nietzsches „bewegliches Heer von Metaphern“?",
+				"options": [
+					"Wahrheit und Sprache sind Deutungen, keine neutralen Abbilder der Wirklichkeit.",
+					"Sprache bildet die Dinge exakt und unverändert ab.",
+					"Metaphern sind selten und unwichtig."
+				],
+				"answer": "Wahrheit und Sprache sind Deutungen, keine neutralen Abbilder der Wirklichkeit.",
+				"feedback": "Nietzsche fasst Wahrheit als Summe menschlicher Relationen und Metaphern — Sprache deutet, statt abzubilden."
+			},
+			{
+				"prompt": "Was besagt Humboldts These von der Sprache als bildendem Organ des Gedankens?",
+				"options": [
+					"Jede Sprache trägt eine eigene Weltansicht und formt das Denken.",
+					"Sprache hat keinen Einfluss auf das Denken.",
+					"Alle Sprachen gliedern die Welt identisch."
+				],
+				"answer": "Jede Sprache trägt eine eigene Weltansicht und formt das Denken.",
+				"feedback": "Humboldt sieht Sprache als formend für Denken und Weltansicht, nicht als neutral."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Vergleiche Humboldts und Nietzsches Positionen zum Verhältnis von Sprache und Wirklichkeit und erkläre je die Konsequenz.",
+				"model": "Humboldt: Sprache ist bildendes Organ des Gedankens, jede Sprache trägt eine Weltansicht; Konsequenz: verschiedene Sprachen gliedern die Welt verschieden und formen das Denken. Nietzsche: Wahrheit ist ein bewegliches Heer von Metaphern; Konsequenz: Sprache deutet die Wirklichkeit, statt sie abzubilden, und jede Wahrheit ist eine perspektivische Setzung. Beide verneinen die Neutralität der Sprache, Humboldt mit Blick auf die Vielfalt, Nietzsche mit Blick auf die Deutung.",
+				"criteria": [
+					"Beide Positionen verglichen",
+					"Je Konsequenz erklärt",
+					"Verneinung der Neutralität erkannt"
+				]
+			},
+			"2": {
+				"prompt": "Erörtere, warum Sprache für die individuelle und gemeinschaftliche Identitätsbildung bedeutsam ist, und beurteile die Reichweite der sprachphilosophischen Positionen.",
+				"model": "Sprache formt Identität, weil sie Denken und Weltansicht prägt (Humboldt) und weil Gemeinschaft sich in geteilten Sprachspielen und Deutungen versteht (Wittgenstein); individuell bildet man sich in der Sprache, die man spricht. Die Reichweite der Positionen: Sie erklären die Prägung, führen aber nicht zu der Folgerung, dass Wirklichkeit beliebig wäre — Nietzsche deutet, leugnet aber nicht die Welt. Mein Urteil: Sprache ist identitätsstiftend, ohne die Wirklichkeit aufzulösen; die Positionen erhellen die Prägung, ohne in Beliebigkeit zu führen.",
+				"criteria": [
+					"Identitätsbildung erklärt",
+					"Reichweite der Positionen beurteilt",
+					"Prägung ohne Beliebigkeit"
+				]
+			}
+		},
+		"visual": {
+			"kind": "constellation",
+			"title": "Sprache, Wirklichkeit, Denken",
+			"constellation": {
+				"figures": [
+					"Sprache",
+					"Wirklichkeit",
+					"Denken",
+					"Identität"
+				],
+				"relations": [
+					{
+						"from": 0,
+						"to": 1,
+						"label": "deutet statt abbildet"
+					},
+					{
+						"from": 0,
+						"to": 2,
+						"label": "bildendes Organ"
+					},
+					{
+						"from": 2,
+						"to": 3,
+						"label": "formt Identität"
+					}
+				]
+			},
+			"steps": [
+				{
+					"label": "Deutung",
+					"text": "Sprache deutet Welt",
+					"detail": "Nietzsche: Sprache ist Metapher, nicht Abbild.",
+					"blocks": [
+						{
+							"text": "bewegliches Heer",
+							"label": "Metaphern",
+							"tone": "subject"
+						},
+						{
+							"text": "Deutung",
+							"label": "Wirklichkeit",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Formung",
+					"text": "Sprache formt Denken",
+					"detail": "Humboldt: Sprache ist bildendes Organ des Gedankens.",
+					"blocks": [
+						{
+							"text": "Weltansicht",
+							"label": "Humboldt",
+							"tone": "subject"
+						},
+						{
+							"text": "Denken geformt",
+							"label": "Formung",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Identität",
+					"text": "Sprache stiftet Identität",
+					"detail": "Sprache formt individuelle und gemeinschaftliche Identität.",
+					"blocks": [
+						{
+							"text": "individuell",
+							"label": "Identität",
+							"tone": "subject"
+						},
+						{
+							"text": "gemeinschaftlich",
+							"label": "Sprachspiel",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Sprache reflektieren",
+						"label": "Ausgangslage",
+						"tone": "detail"
+					}
+				]
+			}
+		},
+		"lehrplan": "D12 · 4.1"
+	},
+	{
+		"id": "d12-kommunikation-macht",
+		"stage": "sprache",
+		"title": "Kommunikation, Macht und Dominanz analysieren",
+		"skill": "Untersuche Gelingen und Misslingen von Kommunikation, analysiere verbale, paraverbale und nonverbale Mittel und identifiziere Signale von Macht und Dominanz.",
+		"bindings": [
+			"4.1"
+		],
+		"paragraphs": [
+			"Kommunikationstheorie erklärt Gelingen und Misslingen von Verständigung. Watzlawicks Axiome (etwa „Man kann nicht nicht kommunizieren“, jede Kommunikation hat einen Inhalts- und Beziehungsaspekt) und Schulz von Thuns Vier-Seiten-Modell liefern Kategorien. Du analysierst das Zusammenspiel verbaler, paraverbaler und nonverbaler Mittel und identifizierst Signale für Macht- und Dominanzverhältnisse: Wer unterbricht, wer bestimmt das Thema, wer setzt die Rahmen? Sprachliche Handlungen bewertest du kriterienorientiert in authentischen und fiktiven Situationen.",
+			"Beispiel: In einem Gespräch unterbricht eine Person die andere ständig, bestimmt das Thema und deutet Schweigen als Zustimmung. Das sind Signale von Dominanz: Die Unterbrechung nimmt den Redeplatz, die Themenbestimmung setzt den Rahmen, die Deutung des Schweigens vereinnahmt. Die Analyse zeigt, wie Macht sprachlich ausgeübt wird, und bewertet die Handlungen an Kriterien fairer Kommunikation."
+		],
+		"material": "Gesprächsanalyse:\n„Eine Person unterbricht ständig, bestimmt das Thema und deutet Schweigen als Zustimmung. Identifiziere die Signale von Macht und Dominanz und bewerte sie an Kriterien fairer Kommunikation.“",
+		"materialLabel": "Gesprächsanalyse",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Analysiere Kommunikation über verbale, paraverbale und nonverbale Mittel, identifiziere Macht- und Dominanzsignale und bewerte sprachliche Handlungen kriterienorientiert.",
+		"check": {
+			"wrong": "Schweigen als Zustimmung deuten, ohne es zu prüfen",
+			"explanation": "Schweigen kann vieles bedeuten; es als Zustimmung zu vereinnahmen ist ein Dominanzsignal, kein Zeichen von Einverständnis."
+		},
+		"cases": [
+			{
+				"prompt": "Was ist ein Signal von Dominanz in einem Gespräch?",
+				"options": [
+					"Ständiges Unterbrechen und Bestimmen des Themas.",
+					"Ausredenlassen und Nachfragen.",
+					"Offene, faire Gesprächsführung."
+				],
+				"answer": "Ständiges Unterbrechen und Bestimmen des Themas.",
+				"feedback": "Unterbrechung und Themenbestimmung nehmen Redeplatz und setzen den Rahmen — Dominanzsignale."
+			},
+			{
+				"prompt": "Was besagt Watzlawicks Axiom „Man kann nicht nicht kommunizieren“?",
+				"options": [
+					"Auch Schweigen und Abwesenheit senden eine Botschaft.",
+					"Nur gesprochene Worte zählen.",
+					"Kommunikation ist immer eindeutig."
+				],
+				"answer": "Auch Schweigen und Abwesenheit senden eine Botschaft.",
+				"feedback": "Jedes Verhalten in einer Situation hat Mitteilungscharakter, auch Schweigen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Analysiere das Gespräch auf Macht- und Dominanzsignale und bewerte die sprachlichen Handlungen an Kriterien fairer Kommunikation.",
+				"model": "Die ständigen Unterbrechungen nehmen der anderen Person den Redeplatz (Dominanz), die Themenbestimmung setzt den Rahmen (Macht), die Deutung des Schweigens als Zustimmung vereinnahmt die andere Position. An Kriterien fairer Kommunikation — Ausredenlassen, Themenoffenheit, keine Vereinnahmung — sind diese Handlungen unfair: Sie schränken die Teilhabe ein und sichern einseitige Kontrolle. Die Analyse macht die Machtausübung sprachlich sichtbar.",
+				"criteria": [
+					"Dominanzsignale identifiziert",
+					"Kriterien fairer Kommunikation angewandt",
+					"Bewertung begründet"
+				]
+			},
+			"2": {
+				"prompt": "Erörtere, wie verbale, paraverbale und nonverbale Mittel bei der Ausübung von Macht zusammenwirken, und beurteile, wie man sich dagegen schützt.",
+				"model": "Macht wirkt verbal durch Themenbestimmung und Unterbrechung, paraverbal durch Lautstärke und Ton, nonverbal durch Blick, Geste und Raumnahme; zusammen signalisieren sie Überlegenheit und schränken Teilhabe ein. Schutz: die Ebenen benennen („Du unterbrichst mich“), Redezeit einfordern, den Rahmen hinterfragen und Schweigen nicht als Zustimmung deuten lassen. Mein Urteil: Wer die Mittel durchschaut und benennt, kann der Machtausübung begegnen, ohne sie selbst auszuüben.",
+				"criteria": [
+					"Zusammenwirken der drei Ebenen erklärt",
+					"Schutzstrategien benannt",
+					"Durchschauen statt Ausüben"
+				]
+			}
+		},
+		"visual": {
+			"kind": "constellation",
+			"title": "Macht im Gespräch",
+			"constellation": {
+				"figures": [
+					"Dominante",
+					"Andere",
+					"Thema",
+					"Rahmen"
+				],
+				"relations": [
+					{
+						"from": 0,
+						"to": 1,
+						"label": "Unterbrechung"
+					},
+					{
+						"from": 0,
+						"to": 2,
+						"label": "Themenbestimmung"
+					},
+					{
+						"from": 0,
+						"to": 3,
+						"label": "Rahmen setzen"
+					}
+				]
+			},
+			"steps": [
+				{
+					"label": "Verbal",
+					"text": "Unterbrechen und Thema",
+					"detail": "Verbale Mittel nehmen Redeplatz und bestimmen das Thema.",
+					"blocks": [
+						{
+							"text": "Unterbrechung",
+							"label": "Redeplatz",
+							"tone": "subject"
+						},
+						{
+							"text": "Thema",
+							"label": "Bestimmung",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Paraverbal",
+					"text": "Lautstärke und Ton",
+					"detail": "Paraverbale Mittel signalisieren Überlegenheit.",
+					"blocks": [
+						{
+							"text": "Lautstärke",
+							"label": "Ton",
+							"tone": "subject"
+						},
+						{
+							"text": "Überlegenheit",
+							"label": "Signal",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Nonverbal",
+					"text": "Blick und Raum",
+					"detail": "Nonverbale Mittel nehmen Raum und deuten Schweigen.",
+					"blocks": [
+						{
+							"text": "Blick und Geste",
+							"label": "Raum",
+							"tone": "subject"
+						},
+						{
+							"text": "Schweigen deuten",
+							"label": "Vereinnahmung",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Gespräch analysieren",
+						"label": "Ausgangslage",
+						"tone": "detail"
+					}
+				]
+			}
+		},
+		"lehrplan": "D12 · 4.1"
+	},
+	{
+		"id": "d12-manipulation-persuasion",
+		"stage": "sprache",
+		"title": "Persuasive und manipulative Strategien kritisch bewerten",
+		"skill": "Analysiere persuasive und manipulative Strategien und Mechanismen in öffentlichen, auch digitalen Bereichen und bewerte sie kritisch.",
+		"bindings": [
+			"4.1"
+		],
+		"paragraphs": [
+			"Persuasion will überzeugen, Manipulation will überlisten. Persuasive Strategien (Argumente, Belege, Appelle) lassen die Prüfung zu; manipulative Strategien (Framing, emotionale Erpressung, falsche Alternativen, Autoritätsmissbrauch, Wiederholung ohne Beleg) verschließen sie. In öffentlichen und digitalen Bereichen wirken sie über Reichweite, Empörung und Algorithmen. Du analysierst die Strategien und Mechanismen und bewertest sie kritisch: Dient die Sprache der aufgeklärten Zustimmung oder der Umgehung des Urteils?",
+			"Beispiel: Eine Werbung nennt eine „einmalige Chance“ und erzeugt künstliche Verknappung („nur heute“), ohne Belege für den Nutzen zu liefern. Das ist manipulativ: Die Verknappung umgeht die rationale Prüfung durch Druck. Eine persuasive Anzeige dagegen nennt Belege und lässt abwägen. Die kritische Bewertung fragt, ob die Strategie das Urteil öffnet oder umgeht."
+		],
+		"material": "Strategieanalyse:\n„Eine Werbung erzeugt künstliche Verknappung (‚nur heute‘) ohne Belege. Eine andere nennt Belege und lässt abwägen. Unterscheide Persuasion und Manipulation und bewerte kritisch.“",
+		"materialLabel": "Strategieanalyse",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Unterscheide Persuasion (öffnet die Prüfung) von Manipulation (umgeht das Urteil) und bewerte öffentliche und digitale Strategien kritisch.",
+		"check": {
+			"wrong": "Persuasion und Manipulation als dasselbe behandeln",
+			"explanation": "Persuasion lässt die rationale Prüfung zu, Manipulation umgeht sie; der Unterschied liegt in der Offenheit für das Urteil."
+		},
+		"cases": [
+			{
+				"prompt": "Was kennzeichnet eine manipulative Strategie?",
+				"options": [
+					"Sie umgeht die rationale Prüfung, etwa durch Druck oder falsche Alternativen.",
+					"Sie nennt Belege und lässt abwägen.",
+					"Sie informiert neutral ohne Absicht."
+				],
+				"answer": "Sie umgeht die rationale Prüfung, etwa durch Druck oder falsche Alternativen.",
+				"feedback": "Manipulation verschließt die Prüfung; Persuasion öffnet sie mit Argumenten und Belegen."
+			},
+			{
+				"prompt": "Warum ist künstliche Verknappung („nur heute“) manipulativ?",
+				"options": [
+					"Weil sie durch Druck die rationale Prüfung umgeht statt mit Belegen zu überzeugen.",
+					"Weil sie immer wahr ist.",
+					"Weil sie den Nutzen belegt."
+				],
+				"answer": "Weil sie durch Druck die rationale Prüfung umgeht statt mit Belegen zu überzeugen.",
+				"feedback": "Die Verknappung erzeugt Entscheidungsdruck ohne sachlichen Grund und umgeht das Urteil."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Analysiere zwei öffentliche Texte auf persuasive und manipulative Strategien und bewerte sie am Kriterium der offenen Prüfung.",
+				"model": "Text A (Werbung mit „nur heute“): manipulativ, weil die künstliche Verknappung Druck erzeugt und die Prüfung umgeht, ohne den Nutzen zu belegen. Text B (Anzeige mit Belegen): persuasiv, weil sie Argumente nennt und abwägen lässt. Kriterium der offenen Prüfung: Text A verschließt sie, Text B öffnet sie. Die Bewertung zeigt, dass nicht die Absicht allein, sondern die Offenheit für das Urteil den Unterschied macht.",
+				"criteria": [
+					"Zwei Texte analysiert",
+					"Persuasion und Manipulation unterschieden",
+					"Kriterium der offenen Prüfung angewandt"
+				]
+			},
+			"2": {
+				"prompt": "Erörtere, wie digitale Verstärkung manipulative Strategien begünstigt, und beurteile, wie man sich als mündiger Leser schützt.",
+				"model": "Digitale Verstärkung begünstigt Manipulation, weil Algorithmen Empörung und Reichweite belohnen, Wiederholung ohne Beleg verbreiten und Filterblasen die Prüfung erschweren. Schutz: Quellen und Belege prüfen, den Frame hinterfragen, künstlichen Druck erkennen und Gegenperspektiven suchen. Mein Urteil: Mündigkeit heißt, die Mechanismen zu durchschauen und die offene Prüfung aktiv herzustellen, statt der Verstärkung zu folgen.",
+				"criteria": [
+					"Digitale Begünstigung erklärt",
+					"Schutzstrategien benannt",
+					"Mündigkeit als aktive Prüfung"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Persuasion gegen Manipulation",
+			"steps": [
+				{
+					"label": "Persuasion",
+					"text": "Prüfung öffnen",
+					"detail": "Persuasion überzeugt mit Argumenten und Belegen.",
+					"blocks": [
+						{
+							"text": "Belege",
+							"label": "Argument",
+							"tone": "subject"
+						},
+						{
+							"text": "abwägen lassen",
+							"label": "Offenheit",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Manipulation",
+					"text": "Urteil umgehen",
+					"detail": "Manipulation umgeht die Prüfung durch Druck.",
+					"blocks": [
+						{
+							"text": "nur heute",
+							"label": "Druck",
+							"tone": "subject"
+						},
+						{
+							"text": "falsche Alternative",
+							"label": "Umgehung",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Bewertung",
+					"text": "offene Prüfung",
+					"detail": "Das Kriterium ist die Offenheit für das Urteil.",
+					"blocks": [
+						{
+							"text": "Prüfung offen",
+							"label": "Kriterium",
+							"tone": "subject"
+						},
+						{
+							"text": "kritisch bewerten",
+							"label": "Mündigkeit",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Strategie prüfen",
+						"label": "Ausgangsfrage",
+						"tone": "detail"
+					}
+				]
+			}
+		},
+		"lehrplan": "D12 · 4.1"
+	},
+	{
+		"id": "d12-textgestaltung-medien",
+		"stage": "sprache",
+		"title": "Textbeschaffenheit und Gestaltung in Medien untersuchen",
+		"skill": "Untersuche und reflektiere die Beschaffenheit und Strukturierung von Texten, insbesondere ihre sprachlich-stilistische Gestaltung in unterschiedlichen Medien, und wende Erkenntnisse an.",
+		"bindings": [
+			"4.1"
+		],
+		"paragraphs": [
+			"Texte sind je nach Medium verschieden beschaffen und strukturiert: Ein Chat ist knapp und dialogisch, ein Essay linear und reflektiert, eine Folie verdichtet und visuell, ein hypertextueller Beitrag vernetzt. Du untersuchst die sprachlich-stilistische Gestaltung in unterschiedlichen Medien und reflektierst, wie das Medium die Textbeschaffenheit prägt. Die Erkenntnisse wendest du für die eigene Textproduktion an: Wer für ein Medium schreibt, gestaltet passend zu seiner Logik.",
+			"Beispiel: Ein Sachverhalt wird als Chat knapp und mit Emojis, als Essay ausführlich und argumentativ, als Folie in Stichworten mit Diagramm dargestellt. Die mediale Form prägt Sprache und Stil: Der Chat lebt von Kürze und Nähe, der Essay von Entfaltung, die Folie von Verdichtung. Wer das erkennt, gestaltet den eigenen Text mediengerecht statt eine Form für alles zu nutzen."
+		],
+		"material": "Medienvergleich:\n„Derselbe Sachverhalt als Chat (knapp, Emojis), als Essay (ausführlich, argumentativ), als Folie (Stichworte, Diagramm). Untersuche die Gestaltung und wende sie auf die eigene Produktion an.“",
+		"materialLabel": "Medienvergleich",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Untersuche die sprachlich-stilistische Gestaltung von Texten in unterschiedlichen Medien und wende die Erkenntnisse mediengerecht auf die eigene Textproduktion an.",
+		"check": {
+			"wrong": "Eine Textform für alle Medien nutzen",
+			"explanation": "Jedes Medium prägt die Textbeschaffenheit; eine Form für alles zu nutzen verfehlt die mediale Logik."
+		},
+		"cases": [
+			{
+				"prompt": "Wie prägt das Medium die Textgestaltung?",
+				"options": [
+					"Chat lebt von Kürze, Essay von Entfaltung, Folie von Verdichtung.",
+					"Alle Medien verlangen dieselbe Textform.",
+					"Das Medium hat keinen Einfluss auf die Sprache."
+				],
+				"answer": "Chat lebt von Kürze, Essay von Entfaltung, Folie von Verdichtung.",
+				"feedback": "Die mediale Form prägt Sprache und Stil; jede hat ihre eigene Logik."
+			},
+			{
+				"prompt": "Was heißt mediengerechte Textproduktion?",
+				"options": [
+					"Den Text passend zur Logik des Mediums gestalten.",
+					"Jeden Text gleich gestalten, unabhängig vom Medium.",
+					"Nur die Schriftart an das Medium anpassen."
+				],
+				"answer": "Den Text passend zur Logik des Mediums gestalten.",
+				"feedback": "Mediengerecht heißt, Sprache, Stil und Struktur an die mediale Logik anzupassen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Untersuche denselben Sachverhalt in drei Medien und erkläre, wie das Medium die sprachlich-stilistische Gestaltung prägt.",
+				"model": "Chat: knappe Sätze, Emojis, dialogische Kürze — die Nähe und Schnelligkeit des Mediums prägt den Stil. Essay: ausführliche, argumentative Entfaltung mit Kohäsion — die Reflexionsform verlangt Linie. Folie: Stichworte und Diagramm — die visuelle Verdichtung verlangt Kürze und Bild. Das Medium prägt also Länge, Stil und Struktur; wer mediengerecht schreibt, passt die Gestaltung an diese Logik an.",
+				"criteria": [
+					"Drei Medien untersucht",
+					"Prägung durch das Medium erklärt",
+					"Sprache, Stil, Struktur berücksichtigt"
+				]
+			},
+			"2": {
+				"prompt": "Erörtere, warum die Kenntnis medialer Textgestaltung die eigene Produktion verbessert, und beurteile die Gefahr der Uniformierung.",
+				"model": "Die Kenntnis medialer Gestaltung verbessert die Produktion, weil man den Text passend zur Logik des Mediums formt und so Wirkung und Verständlichkeit steigert. Die Gefahr der Uniformierung: Wer eine Form für alles nutzt oder sich nur an Plattformvorgaben hält, verliert die Vielfalt und die eigene Stimme. Mein Urteil: Mediengerechtigkeit ist nötig, aber sie darf nicht zur Uniformierung führen; die eigene Gestaltung soll die mediale Logik nutzen, ohne in ihr aufzugehen.",
+				"criteria": [
+					"Nutzen der Kenntnis erklärt",
+					"Gefahr der Uniformierung",
+					"Vielfalt bewahrt"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Textgestaltung nach Medium",
+			"steps": [
+				{
+					"label": "Chat",
+					"text": "Kürze und Nähe",
+					"detail": "Der Chat lebt von knapper, dialogischer Sprache.",
+					"blocks": [
+						{
+							"text": "knappe Sätze",
+							"label": "Kürze",
+							"tone": "subject"
+						},
+						{
+							"text": "Emojis",
+							"label": "Nähe",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Essay",
+					"text": "Entfaltung",
+					"detail": "Der Essay entfaltet argumentativ und kohärent.",
+					"blocks": [
+						{
+							"text": "Argumentation",
+							"label": "Entfaltung",
+							"tone": "subject"
+						},
+						{
+							"text": "Kohäsion",
+							"label": "Linie",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Folie",
+					"text": "Verdichtung",
+					"detail": "Die Folie verdichtet in Stichworten und Bild.",
+					"blocks": [
+						{
+							"text": "Stichworte",
+							"label": "Verdichtung",
+							"tone": "subject"
+						},
+						{
+							"text": "Diagramm",
+							"label": "Bild",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Medium wählen",
+						"label": "Ausgangsfrage",
+						"tone": "detail"
+					}
+				]
+			}
+		},
+		"lehrplan": "D12 · 4.1"
+	},
+	{
+		"id": "d12-sprache-system-wandel",
+		"stage": "sprache",
+		"title": "Sprache als dynamisches System und Sprachwandel",
+		"skill": "Beschreibe und reflektiere Sprache als dynamisches System und als Mittel der Darstellung und Verständigung und vertiefe dein Sprachwissen.",
+		"bindings": [
+			"4.2"
+		],
+		"paragraphs": [
+			"Sprache ist ein dynamisches System: Sie wandelt sich in Lautung, Wortschatz, Grammatik und Bedeutung, getrieben durch Kontakt, Bedarf und sozialen Wandel. Sprachwandel ist kein Verfall, sondern Anpassung: Neue Wörter entstehen (etwa durch Technologie), Bedeutungen verschieben sich, Grammatik vereinfacht oder differenziert sich. Wer Sprache als System beschreibt, erkennt ihre Regeln und ihre Beweglichkeit und vertieft Sprachwissen und Sprachbewusstsein.",
+			"Beispiel: Das Wort „Handy“ ist eine deutsche Neubildung für Mobiltelefon, im Englischen so nicht gebräuchlich; Der Anglizismus „downloaden“ ist eine Eindeutschung (deutsche Verbform); „herunterladen“ ist die Verdeutschung (deutsche Entsprechung). Bedeutungen wandeln sich („geil“: althochdeutsch „übermütig, üppig“, dann „wollüstig, lüstern“, jugendsprachlich „toll“). Das zeigt Sprache als dynamisches System, das sich an Bedarf und Kontakt anpasst, ohne beliebig zu werden."
+		],
+		"material": "Sprachwandel-Beispiele:\n„Handy (deutsche Neubildung), downloaden → herunterladen (Eindeutschung), geil (Bedeutungswandel). Beschreibe Sprache als dynamisches System und erkläre die Triebkräfte.“",
+		"materialLabel": "Sprachwandel",
+		"sourceIds": [
+			"lehrplan",
+			"dwds"
+		],
+		"takeaway": "Beschreibe Sprache als dynamisches System, das sich durch Kontakt, Bedarf und sozialen Wandel in Wortschatz, Bedeutung und Grammatik anpasst.",
+		"check": {
+			"wrong": "Sprachwandel als Verfall der Sprache deuten",
+			"explanation": "Sprachwandel ist Anpassung an Bedarf und Kontakt, kein Verfall; er zeigt die Dynamik des Systems."
+		},
+		"cases": [
+			{
+				"prompt": "Was ist Sprachwandel?",
+				"options": [
+					"Die Anpassung des Systems an Bedarf, Kontakt und sozialen Wandel.",
+					"Ein Verfall, der Sprache zerstört.",
+					"Eine völlig beliebige Veränderung ohne Regeln."
+				],
+				"answer": "Die Anpassung des Systems an Bedarf, Kontakt und sozialen Wandel.",
+				"feedback": "Sprachwandel ist systematische Anpassung, kein Verfall und keine Beliebigkeit."
+			},
+			{
+				"prompt": "Was zeigt das Wort „Handy“ als deutsche Neubildung?",
+				"options": [
+					"Sprache bildet neue Wörter nach Bedarf, auch unabhängig von anderen Sprachen.",
+					"Deutsch übernimmt nur englische Wörter unverändert.",
+					"Neubildungen sind immer Fehler."
+				],
+				"answer": "Sprache bildet neue Wörter nach Bedarf, auch unabhängig von anderen Sprachen.",
+				"feedback": "„Handy“ ist eine deutsche Neubildung, die zeigt, dass Sprache eigenständig nach Bedarf formt."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Beschreibe Sprache als dynamisches System an drei Beispielen des Wandels und erkläre die Triebkräfte.",
+				"model": "Wortschatz: „Handy“ als Neubildung nach Bedarf. Entlehnung: „downloaden“ ist Eindeutschung, „herunterladen“ Verdeutschung (Kontakt). Bedeutung: „geil“ wandelt sich von „übermütig, üppig“ über „wollüstig, lüstern“ zu jugendsprachlich „toll“ (sozialer Wandel). Triebkräfte sind Bedarf (neue Dinge), Kontakt (andere Sprachen) und sozialer Wandel (neue Bewertungen). Sprache passt sich systematisch an, ohne beliebig zu werden.",
+				"criteria": [
+					"Drei Beispiele des Wandels",
+					"Triebkräfte erklärt",
+					"System statt Beliebigkeit"
+				]
+			},
+			"2": {
+				"prompt": "Erörtere, warum Sprachwandel kein Verfall ist, und beurteile, wie Sprachbewusstsein mit puristischen Vorurteilen umgeht.",
+				"model": "Sprachwandel ist kein Verfall, weil er das System an neue Bedingungen anpasst und dabei Regeln bewahrt; eine Sprache, die sich nicht wandelt, würde unbrauchbar. Puristische Vorurteile („Verfall durch Anglizismen“) verkennen diese Anpassung und werten soziale Veränderungen sprachlich ab. Sprachbewusstsein beschreibt den Wandel statt ihn zu verurteilen und trennt Beschreibung von Bewertung. Mein Urteil: Wandel ist die Lebensform der Sprache; wer ihn versteht, durchschaut puristische Vorurteile als soziale Abwehr.",
+				"criteria": [
+					"Wandel statt Verfall begründet",
+					"Umgang mit puristischen Vorurteilen",
+					"Beschreibung vor Bewertung"
+				]
+			}
+		},
+		"visual": {
+			"kind": "timeline",
+			"title": "Sprache als dynamisches System",
+			"timeline": {
+				"points": [
+					"Bedarf",
+					"Kontakt",
+					"Wandel",
+					"Anpassung"
+				],
+				"active": [
+					0,
+					1,
+					2
+				]
+			},
+			"steps": [
+				{
+					"label": "Bedarf",
+					"text": "neue Wörter",
+					"detail": "Neue Dinge und Bedürfnisse verlangen neue Wörter.",
+					"blocks": [
+						{
+							"text": "Handy",
+							"label": "Neubildung",
+							"tone": "subject"
+						},
+						{
+							"text": "Bedarf",
+							"label": "Triebkraft",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Kontakt",
+					"text": "Entlehnung",
+					"detail": "Sprachkontakt führt zu Entlehnung und Eindeutschung.",
+					"blocks": [
+						{
+							"text": "downloaden",
+							"label": "Entlehnung",
+							"tone": "subject"
+						},
+						{
+							"text": "herunterladen",
+							"label": "Eindeutschung",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Wandel",
+					"text": "Bedeutung verschiebt sich",
+					"detail": "Sozialer Wandel verschiebt Bedeutungen.",
+					"blocks": [
+						{
+							"text": "geil",
+							"label": "Bedeutungswandel",
+							"tone": "subject"
+						},
+						{
+							"text": "Anpassung",
+							"label": "System",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Sprache beobachten",
+						"label": "Ausgangslage",
+						"tone": "detail"
+					}
+				]
+			}
+		},
+		"lehrplan": "D12 · 4.2"
+	},
+	{
+		"id": "d12-grammatik-semantik",
+		"stage": "sprache",
+		"title": "Komplexe Strukturen: Grammatik, Semantik und Bedeutungsnuancen",
+		"skill": "Erläutere komplexe sprachliche Strukturen und Bedeutungen auf der Basis von Grammatik und Semantik, u. a. Konnotation und Denotation.",
+		"bindings": [
+			"4.2"
+		],
+		"paragraphs": [
+			"Komplexe sprachliche Strukturen erschließt du über Grammatik (Satzbau, Satzglieder, Kongruenz) und Semantik (Bedeutung). Denotation ist die sachliche Grundbedeutung eines Wortes, Konnotation die mitschwingende Wertung oder Assoziation. „Köter“ und „Hund“ denote dasselbe Tier, doch „Köter“ konnotiert abwertend. Bedeutungsnuancen, Synonymie und Ambiguität erklären, warum Wortwahl und Satzbau die Deutung prägen. Wer das erläutert, analysiert Texte tiefer und produziert eigene präziser.",
+			"Beispiel: „Der Politiker behauptete“ vs. „Der Politiker erklärte“: Beide denote eine Äußerung, doch „behauptete“ konnotiert Zweifel, „erklärte“ Neutralität. Die Wortwahl prägt die Deutung, ohne den Sachverhalt zu ändern. Grammatisch zeigt ein Satzgefüge mit „obwohl“ eine Einräumung, die die Bewertung lenkt. So wirken Grammatik und Semantik zusammen."
+		],
+		"material": "Semantik-Beispiel:\n„Der Politiker behauptete / erklärte …“ — gleiche Denotation, verschiedene Konnotation. „Köter“ vs. „Hund“. Erläutere Denotation, Konnotation und die Wirkung der Wortwahl.",
+		"materialLabel": "Semantik-Beispiel",
+		"sourceIds": [
+			"lehrplan",
+			"dwds"
+		],
+		"takeaway": "Erläutere komplexe Strukturen über Grammatik und Semantik, unterscheide Denotation und Konnotation und erkenne die Wirkung von Wortwahl und Satzbau.",
+		"check": {
+			"wrong": "Denotation und Konnotation als dasselbe verstehen",
+			"explanation": "Denotation ist die sachliche Grundbedeutung, Konnotation die mitschwingende Wertung; sie sind zu unterscheiden."
+		},
+		"cases": [
+			{
+				"prompt": "Was unterscheidet „Köter“ von „Hund“?",
+				"options": [
+					"Die Denotation ist gleich, die Konnotation von „Köter“ ist abwertend.",
+					"Beide bezeichnen verschiedene Tiere.",
+					"„Köter“ ist die sachlichere Bezeichnung."
+				],
+				"answer": "Die Denotation ist gleich, die Konnotation von „Köter“ ist abwertend.",
+				"feedback": "Gleiche Grundbedeutung, verschiedene Wertung — das ist der Unterschied von Denotation und Konnotation."
+			},
+			{
+				"prompt": "Was bewirkt „behauptete“ gegenüber „erklärte“?",
+				"options": [
+					"„Behauptete“ konnotiert Zweifel und prägt die Deutung der Äußerung.",
+					"Beide sind völlig neutral und gleich.",
+					"„Erklärte“ konnotiert stärkeren Zweifel."
+				],
+				"answer": "„Behauptete“ konnotiert Zweifel und prägt die Deutung der Äußerung.",
+				"feedback": "Die Wortwahl prägt die Deutung durch Konnotation, ohne den Sachverhalt zu ändern."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Erläutere Denotation und Konnotation an zwei Wortpaaren und erkläre die Wirkung der Wortwahl auf die Deutung.",
+				"model": "„Hund“ / „Köter“: gleiche Denotation (das Tier), aber „Köter“ konnotiert abwertend. „erklärte“ / „behauptete“: gleiche Denotation (Äußerung), aber „behauptete“ konnotiert Zweifel. Die Wortwahl prägt die Deutung, weil die Konnotation eine Wertung mitschwingen lässt, ohne den Sachverhalt zu ändern. Wer präzise schreibt, wählt die Konnotation bewusst.",
+				"criteria": [
+					"Zwei Wortpaare erläutert",
+					"Denotation und Konnotation unterschieden",
+					"Wirkung auf die Deutung erklärt"
+				]
+			},
+			"2": {
+				"prompt": "Erörtere, wie Grammatik und Semantik bei der Textanalyse zusammenwirken, und beurteile die Bedeutung von Bedeutungsnuancen für die eigene Produktion.",
+				"model": "Grammatik und Semantik wirken zusammen, weil der Satzbau die logische Beziehung setzt (etwa „obwohl“ als Einräumung) und die Wortwahl die Wertung (Konnotation); beides prägt die Deutung. Bedeutungsnuancen sind für die eigene Produktion wichtig, weil sie Präzision und Wirkung bestimmen: ein falsch gewähltes Synonym verschiebt die Aussage. Mein Urteil: Wer Grammatik und Semantik beherrscht, analysiert Texte tiefer und schreibt präziser, weil er Form und Bedeutung bewusst gestaltet.",
+				"criteria": [
+					"Zusammenwirken erklärt",
+					"Bedeutungsnuancen für Produktion",
+					"Form und Bedeutung bewusst"
+				]
+			}
+		},
+		"visual": {
+			"kind": "sentence",
+			"title": "Denotation und Konnotation",
+			"steps": [
+				{
+					"label": "Denotation",
+					"text": "Grundbedeutung",
+					"detail": "Die Denotation ist die sachliche Grundbedeutung.",
+					"blocks": [
+						{
+							"text": "Hund",
+							"label": "Tier",
+							"tone": "subject"
+						},
+						{
+							"text": "Äußerung",
+							"label": "Sache",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Konnotation",
+					"text": "Wertung",
+					"detail": "Die Konnotation schwingt als Wertung mit.",
+					"blocks": [
+						{
+							"text": "Köter",
+							"label": "abwertend",
+							"tone": "subject"
+						},
+						{
+							"text": "behauptete",
+							"label": "Zweifel",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Grammatik",
+					"text": "Satzbau lenkt",
+					"detail": "Der Satzbau setzt die logische Beziehung.",
+					"blocks": [
+						{
+							"text": "obwohl",
+							"label": "Einräumung",
+							"tone": "subject"
+						},
+						{
+							"text": "Satzgefüge",
+							"label": "Beziehung",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Bedeutung prüfen",
+						"label": "Ausgangslage",
+						"tone": "detail"
+					}
+				]
+			}
+		},
+		"lehrplan": "D12 · 4.2"
+	},
+	{
+		"id": "d12-verdichtung-abstrahierung",
+		"stage": "sprache",
+		"title": "Verdichtung und Abstrahierung gezielt einsetzen",
+		"skill": "Verwende und reflektiere unterschiedliche Formen der Verdichtung und Abstrahierung sowie deren Funktion.",
+		"bindings": [
+			"4.2"
+		],
+		"paragraphs": [
+			"Verdichtung und Abstrahierung fassen Sprache zusammen und heben sie auf eine allgemeinere Ebene: Nominalisierung („weil er zu spät kam“ → „wegen seiner Verspätung“), Komposition, Zusammenfassung und Abstraktion. Sie dienen der Präzision, der Übersicht und der wissenschaftlichen Darstellung, können aber auch verschleiern, wenn sie Verantwortung oder Akteure tilgen („Es wurde entschieden“ statt „Wer entschied?“). Du verwendest und reflektierst die Formen und ihre Funktion.",
+			"Beispiel: „Die Schüler diskutierten lange“ wird zu „Die lange Diskussion der Schüler“ (Nominalisierung) — verdichtet, aber der Vorgang wird zum Ding. In einer Zusammenfassung fasst du einen Absatz zu einem Satz. Die Funktion ist Übersicht; die Gefahr ist, dass Akteure und Verantwortung verschwinden. Wer reflektiert verdichtet, wählt die Form nach dem Ziel und prüft, was verloren geht."
+		],
+		"material": "Verdichtungsauftrag:\n„Verdichte ‚weil er zu spät kam‘ zu einer Nominalisierung und fasse einen Absatz zusammen. Reflektiere die Funktion und was dabei verloren geht.“",
+		"materialLabel": "Verdichtungsauftrag",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Verwende Nominalisierung, Komposition und Zusammenfassung gezielt zur Verdichtung und reflektiere ihre Funktion und was dabei verloren geht.",
+		"check": {
+			"wrong": "Verdichtung ohne Reflexion des Verlusts einsetzen",
+			"explanation": "Verdichtung dient der Übersicht, kann aber Akteure und Verantwortung tilgen; sie muss reflektiert nach Ziel eingesetzt werden."
+		},
+		"cases": [
+			{
+				"prompt": "Was ist eine Nominalisierung?",
+				"options": [
+					"Die Verwandlung eines Vorgangs in ein Substantiv, etwa ‚Verspätung‘ statt ‚zu spät kam‘.",
+					"Die Verlängerung eines Satzes.",
+					"Die Wiederholung eines Wortes."
+				],
+				"answer": "Die Verwandlung eines Vorgangs in ein Substantiv, etwa ‚Verspätung‘ statt ‚zu spät kam‘.",
+				"feedback": "Nominalisierung verdichtet einen Vorgang zu einem Ding und hebt die Abstraktion."
+			},
+			{
+				"prompt": "Was ist eine Gefahr der Verdichtung?",
+				"options": [
+					"Akteure und Verantwortung können verschwinden.",
+					"Der Text wird immer präziser ohne Verlust.",
+					"Verdichtung hat keine Funktion."
+				],
+				"answer": "Akteure und Verantwortung können verschwinden.",
+				"feedback": "Verdichtung kann verschleiern, wenn sie Akteure tilgt; sie muss reflektiert eingesetzt werden."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Verdichte einen Satz durch Nominalisierung und einen Absatz durch Zusammenfassung und reflektiere Funktion und Verlust.",
+				"model": "Nominalisierung: „weil er zu spät kam“ → „wegen seiner Verspätung“ — verdichtet den Grund, tilgt aber den Akteur und den Vorgang. Zusammenfassung: Ein Absatz über Framing wird zu „Framing prägt die Deutung durch Wortwahl“ — Übersicht, aber die Beispiele gehen verloren. Funktion ist Präzision und Übersicht; Verlust ist Konkretion und Akteur. Wer reflektiert verdichtet, wählt nach Ziel und prüft den Verlust.",
+				"criteria": [
+					"Nominalisierung und Zusammenfassung",
+					"Funktion und Verlust reflektiert",
+					"Zielbezogene Wahl"
+				]
+			},
+			"2": {
+				"prompt": "Erörtere, wann Verdichtung der wissenschaftlichen Darstellung dient und wann sie verschleiert, und beurteile die Verantwortung des Schreibenden.",
+				"model": "Verdichtung dient der Wissenschaft, wenn sie komplexe Sachverhalte präzise und übersichtlich macht, ohne das Wesentliche zu tilgen. Sie verschleiert, wenn sie Akteure und Verantwortung entfernt („Es wurde entschieden“) und so die Zurechenbarkeit aufhebt. Die Verantwortung des Schreibenden: zu prüfen, was die Verdichtung bewahrt und was sie tilgt, und die Form nach dem Ziel zu wählen. Mein Urteil: Verdichtung ist ein Werkzeug der Klarheit, das zur Verschleierung werden kann, wenn man den Verlust nicht reflektiert.",
+				"criteria": [
+					"Nutzen und Verschleierung unterschieden",
+					"Verantwortung des Schreibenden",
+					"Reflexion des Verlusts"
+				]
+			}
+		},
+		"visual": {
+			"kind": "sentence",
+			"title": "Formen der Verdichtung",
+			"steps": [
+				{
+					"label": "Nominalisierung",
+					"text": "Vorgang wird Ding",
+					"detail": "Nominalisierung verwandelt einen Vorgang in ein Substantiv.",
+					"blocks": [
+						{
+							"text": "Verspätung",
+							"label": "Nominalisierung",
+							"tone": "subject"
+						},
+						{
+							"text": "Akteur getilgt",
+							"label": "Verlust",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Zusammenfassung",
+					"text": "Absatz wird Satz",
+					"detail": "Zusammenfassung fasst das Wesentliche.",
+					"blocks": [
+						{
+							"text": "Kernaussage",
+							"label": "Zusammenfassung",
+							"tone": "subject"
+						},
+						{
+							"text": "Beispiele weg",
+							"label": "Verlust",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Reflexion",
+					"text": "Funktion und Verlust",
+					"detail": "Reflexion prüft, was bewahrt und was getilgt wird.",
+					"blocks": [
+						{
+							"text": "Übersicht",
+							"label": "Funktion",
+							"tone": "subject"
+						},
+						{
+							"text": "Verantwortung",
+							"label": "Reflexion",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "verdichten",
+						"label": "Ausgangslage",
+						"tone": "detail"
+					}
+				]
+			}
+		},
+		"lehrplan": "D12 · 4.2"
+	},
+	{
+		"id": "d12-wortschatz-nachschlagewerke",
+		"stage": "sprache",
+		"title": "Wortschatz und Ausdruck mit Nachschlagewerken ausbauen",
+		"skill": "Erweitere deinen aktiven und passiven Wortschatz und dein Ausdrucksvermögen durch anspruchsvolle Texte und Nachschlagewerke.",
+		"bindings": [
+			"4.2"
+		],
+		"paragraphs": [
+			"Ein reicher Wortschatz und Ausdrucksvermögen wachsen durch anspruchsvolle literarische, pragmatische und wissenschaftliche Texte und durch Nachschlagewerke. Das DWDS (Digitale Wörterbuch der deutschen Sprache) liefert Bedeutung, Verwendungsbeispiele, Wortverbindungen und Etymologie. Du erweiterst den passiven Wortschatz (verstehen) und den aktiven (verwenden), indem du neue Wörter in Kontexten erschließt und bewusst einsetzt. Nachschlagewerke machen die Wahl präzise statt zufällig.",
+			"Beispiel: Du liest einen wissenschaftlichen Text und findest „Ambiguität“. Im DWDS erschließt du die Bedeutung (Mehrdeutigkeit), die Verwendung und verwandte Wörter. Dann setzt du das Wort bewusst in einer eigenen Analyse ein. So wird aus einem passiv verstandenen ein aktiv verwendetes Wort, und dein Ausdruck wird präziser."
+		],
+		"material": "Wortschatzauftrag:\n„Erschließe das Wort ‚Ambiguität‘ im DWDS (Bedeutung, Verwendung, Verwandte) und setze es bewusst in einer eigenen Analyse ein.“",
+		"materialLabel": "Wortschatzauftrag",
+		"sourceIds": [
+			"lehrplan",
+			"dwds"
+		],
+		"takeaway": "Erweitere aktiven und passiven Wortschatz durch anspruchsvolle Texte und Nachschlagewerke wie das DWDS und setze neue Wörter bewusst und präzise ein.",
+		"check": {
+			"wrong": "Neue Wörter ohne Kontext und Bedeutung auswendig lernen",
+			"explanation": "Wortschatz wächst durch Erschließen im Kontext und bewussten Einsatz; bloßes Auswendiglernen ohne Bedeutung macht ihn nicht verwendbar."
+		},
+		"cases": [
+			{
+				"prompt": "Was leistet das DWDS für den Wortschatzausbau?",
+				"options": [
+					"Es liefert Bedeutung, Verwendungsbeispiele, Wortverbindungen und Etymologie.",
+					"Es ersetzt das Lesen anspruchsvoller Texte.",
+					"Es liefert nur Übersetzungen."
+				],
+				"answer": "Es liefert Bedeutung, Verwendungsbeispiele, Wortverbindungen und Etymologie.",
+				"feedback": "Das DWDS erschließt Wörter im Kontext und macht die Wahl präzise."
+			},
+			{
+				"prompt": "Was unterscheidet aktiven von passivem Wortschatz?",
+				"options": [
+					"Passiv versteht man Wörter, aktiv verwendet man sie selbst.",
+					"Beide sind identisch.",
+					"Aktiv versteht man, passiv verwendet man."
+				],
+				"answer": "Passiv versteht man Wörter, aktiv verwendet man sie selbst.",
+				"feedback": "Der aktive Wortschatz wird selbst verwendet, der passive nur verstanden."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Erschließe ein neues Wort im DWDS und setze es bewusst in einem eigenen Satz ein; erkläre Bedeutung und Verwendung.",
+				"model": "Wort: Ambiguität. Bedeutung: Mehrdeutigkeit eines Ausdrucks. Verwendung: in der Literatur- und Sprachwissenschaft für Texte oder Wörter mit mehreren Deutungen. Eigener Satz: „Die Ambiguität des Gedichts erlaubt mehrere Deutungen.“ Verwandte: ambig, Mehrdeutigkeit. So wird das passiv verstandene Wort aktiv verwendet und der Ausdruck präziser.",
+				"criteria": [
+					"Wort im DWDS erschlossen",
+					"Bedeutung und Verwendung erklärt",
+					"Bewusster Einsatz im eigenen Satz"
+				]
+			},
+			"2": {
+				"prompt": "Erörtere, warum anspruchsvolle Texte und Nachschlagewerke den Wortschatz wirksamer erweitern als bloßes Auswendiglernen, und beurteile die Rolle des Kontexts.",
+				"model": "Anspruchsvolle Texte und Nachschlagewerke erweitern wirksamer, weil sie Wörter im Kontext erschließen und ihre Verwendung zeigen; bloßes Auswendiglernen liefert isolierte Wörter ohne Gebrauch. Der Kontext ist entscheidend, weil er Bedeutung, Nuance und Kollokationen vermittelt und das Wort verwendbar macht. Mein Urteil: Wortschatz wächst durch Gebrauch im Kontext, nicht durch Listen; Nachschlagewerke unterstützen, ersetzen aber nicht das Lesen und eigene Schreiben.",
+				"criteria": [
+					"Wirksamkeit begründet",
+					"Rolle des Kontexts",
+					"Gebrauch statt Listen"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Wortschatz erweitern",
+			"steps": [
+				{
+					"label": "Lesen",
+					"text": "anspruchsvolle Texte",
+					"detail": "Anspruchsvolle Texte liefern neue Wörter im Kontext.",
+					"blocks": [
+						{
+							"text": "Fachtext",
+							"label": "Kontext",
+							"tone": "subject"
+						},
+						{
+							"text": "neues Wort",
+							"label": "passiv",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Nachschlagen",
+					"text": "DWDS",
+					"detail": "Das DWDS erschließt Bedeutung und Verwendung.",
+					"blocks": [
+						{
+							"text": "Bedeutung",
+							"label": "DWDS",
+							"tone": "subject"
+						},
+						{
+							"text": "Verwendung",
+							"label": "Beispiele",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Einsetzen",
+					"text": "aktiv verwenden",
+					"detail": "Bewusster Einsatz macht das Wort aktiv.",
+					"blocks": [
+						{
+							"text": "eigener Satz",
+							"label": "aktiv",
+							"tone": "subject"
+						},
+						{
+							"text": "präzise",
+							"label": "Ausdruck",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Wortschatz",
+						"label": "Ausgangsfrage",
+						"tone": "detail"
+					}
+				]
+			}
+		},
+		"lehrplan": "D12 · 4.2"
+	},
+	{
+		"id": "d12-rechtschreibung-normen",
+		"stage": "sprache",
+		"title": "Rechtschreibung systematisch anwenden und Normen reflektieren",
+		"skill": "Wende Regelwissen, Rechtschreibstrategien und Fehleranalyse sicher an und reflektiere die Bedeutung sprachlicher Normen für die Studierfähigkeit.",
+		"bindings": [
+			"4.3"
+		],
+		"paragraphs": [
+			"Sichere Rechtschreibung beruht auf grammatischem und orthografischem Regelwissen, Rechtschreibstrategien und Methoden der Fehleranalyse. Du wendest das Amtliche Regelwerk systematisch an, behebst individuelle Schwierigkeiten und nutzt auch digitale Werkzeuge. Zugleich reflektierst du die Bedeutung sprachlicher Normen in unterschiedlichen Kontexten — orthografische und formalsprachliche Kompetenz ist Teil der Studierfähigkeit. Normen sind nicht willkürlich, sondern Verständigungsregeln, die Wandel und Kontext berücksichtigen.",
+			"Beispiel: Bei der Groß- und Kleinschreibung hilft die grammatische Probe (Nominalisierung erkennt man an Artikeln oder Endungen wie -ung, -heit). Bei der Getrennt- und Zusammenschreibung prüfst du die Bedeutung und die Wortart. Ein persönliches Fehlerprofil sammelt deine typischen Fehler; die Fehleranalyse fragt nach der Regel dahinter. Digitale Werkzeuge unterstützen, ersetzen aber nicht das Regelwissen."
+		],
+		"material": "Rechtschreibauftrag:\n„Analysiere deine typischen Fehler (Groß-/Kleinschreibung, Getrennt-/Zusammenschreibung) mit dem Amtlichen Regelwerk und erstelle ein persönliches Fehlerprofil mit Strategien.“",
+		"materialLabel": "Rechtschreibauftrag",
+		"sourceIds": [
+			"lehrplan",
+			"sprache-regelwerk"
+		],
+		"takeaway": "Wende Regelwissen und Fehleranalyse systematisch an, behebe individuelle Schwierigkeiten und reflektiere sprachliche Normen als Teil der Studierfähigkeit.",
+		"check": {
+			"wrong": "Rechtschreibung nur dem digitalen Werkzeug überlassen",
+			"explanation": "Digitale Werkzeuge unterstützen, ersetzen aber nicht das Regelwissen und die Fehleranalyse; sichere Rechtschreibung beruht auf eigenem Können."
+		},
+		"cases": [
+			{
+				"prompt": "Was hilft bei der Groß- und Kleinschreibung?",
+				"options": [
+					"Die grammatische Probe: Nominalisierungen erkennt man an Artikeln oder Endungen.",
+					"Nur das Gefühl.",
+					"Immer alles großschreiben."
+				],
+				"answer": "Die grammatische Probe: Nominalisierungen erkennt man an Artikeln oder Endungen.",
+				"feedback": "Die grammatische Probe und das Regelwissen machen die Schreibung systematisch statt zufällig."
+			},
+			{
+				"prompt": "Warum sind sprachliche Normen Teil der Studierfähigkeit?",
+				"options": [
+					"Weil orthografische und formalsprachliche Kompetenz wissenschaftliches Arbeiten trägt.",
+					"Weil Normen völlig willkürlich sind.",
+					"Weil Rechtschreibung im Studium unwichtig ist."
+				],
+				"answer": "Weil orthografische und formalsprachliche Kompetenz wissenschaftliches Arbeiten trägt.",
+				"feedback": "Normen sind Verständigungsregeln; ihre Beherrschung ist Teil der Studierfähigkeit."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Erstelle ein persönliches Fehlerprofil mit zwei typischen Fehlern, der Regel dahinter und einer Strategie zur Behebung.",
+				"model": "Fehler 1: Kleinschreibung von Nominalisierungen („das lesen“ statt „das Lesen“). Regel: Nominalisierungen werden großgeschrieben, erkennbar am Artikel. Strategie: grammatische Probe (Artikelprobe). Fehler 2: Getrenntschreibung („kennen lernen“ vs. „kennenlernen“). Regel: Bedeutung und Wortart prüfen. Strategie: Regelwerk nachschlagen und Beispielsatz bilden. Das Fehlerprofil macht die Behebung systematisch.",
+				"criteria": [
+					"Zwei typische Fehler mit Regel",
+					"Strategie zur Behebung",
+					"Systematische Fehleranalyse"
+				]
+			},
+			"2": {
+				"prompt": "Erörtere, warum sprachliche Normen trotz Wandels verbindlich bleiben, und beurteile das Verhältnis von Regelwissen und digitalen Werkzeugen.",
+				"model": "Normen bleiben trotz Wandels verbindlich, weil sie Verständigung sichern; das Regelwerk wird aktualisiert, aber die Verständigungsfunktion bleibt. Regelwissen und digitale Werkzeuge: Das Werkzeug unterstützt und findet Fehler, aber das Regelwissen erklärt sie und macht eigenständig korrekt. Wer nur dem Werkzeug vertraut, bleibt abhängig und übersieht kontextuelle Fehler. Mein Urteil: Digitale Werkzeuge sind Hilfsmittel, das Regelwissen ist die Grundlage; beide zusammen machen sicher und selbstständig.",
+				"criteria": [
+					"Verbindlichkeit trotz Wandel begründet",
+					"Verhältnis Regelwissen und Werkzeug",
+					"Selbstständigkeit"
+				]
+			}
+		},
+		"visual": {
+			"kind": "chart",
+			"title": "Fehlerprofil und Strategien",
+			"chart": {
+				"unit": "Häufigkeit (Beispiele)",
+				"max": 100,
+				"ticks": [
+					0,
+					50,
+					100
+				],
+				"bars": [
+					{
+						"label": "Groß/Klein",
+						"value": 60
+					},
+					{
+						"label": "Getrennt/Zusammen",
+						"value": 45
+					},
+					{
+						"label": "Komma",
+						"value": 35
+					},
+					{
+						"label": "Das/dass",
+						"value": 25
+					}
+				],
+				"emphasis": [
+					[
+						0
+					],
+					[
+						1
+					],
+					[
+						2,
+						3
+					]
+				]
+			},
+			"steps": [
+				{
+					"label": "Analysieren",
+					"text": "Fehlerprofil",
+					"detail": "Das Fehlerprofil sammelt typische Fehler.",
+					"blocks": [
+						{
+							"text": "Groß/Klein",
+							"label": "Fehler",
+							"tone": "subject"
+						},
+						{
+							"text": "Getrennt/Zusammen",
+							"label": "Fehler",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Regel",
+					"text": "Regelwissen",
+					"detail": "Die Regel erklärt den Fehler.",
+					"blocks": [
+						{
+							"text": "Artikelprobe",
+							"label": "Grammatik",
+							"tone": "subject"
+						},
+						{
+							"text": "Regelwerk",
+							"label": "Norm",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Strategie",
+					"text": "beheben",
+					"detail": "Eine Strategie behebt den Fehler systematisch.",
+					"blocks": [
+						{
+							"text": "Probe",
+							"label": "Strategie",
+							"tone": "subject"
+						},
+						{
+							"text": "Werkzeug stützt",
+							"label": "digital",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Rechtschreibung",
+						"label": "Ausgangsfrage",
+						"tone": "detail"
+					}
+				]
+			}
+		},
+		"lehrplan": "D12 · 4.3"
+	}
+]
