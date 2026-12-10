@@ -16,6 +16,7 @@ type CellItem = {
   source_link: string;
   concept: string;
   question?: string;
+  replaces?: string[];
   fast_check?: { options: string[]; correct_index: number };
   choice_distractors?: { text: string; reason: string }[];
   sample_solution?: unknown;
