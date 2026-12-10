@@ -1,0 +1,209 @@
+{
+	"checked": "2026-12-09",
+	"stages": [
+		{
+			"id": "communicate",
+			"title": "Communicate with precision",
+			"subtitle": "Hören, Lesen, Sprechen, Schreiben und Sprachmittlung",
+			"icon": "⋯",
+			"hue": 208
+		},
+		{
+			"id": "language",
+			"title": "Shape language and register",
+			"subtitle": "Wortschatz, Grammatik, Intonation, Orthographie und Ausdruck",
+			"icon": "⋯",
+			"hue": 268
+		},
+		{
+			"id": "intercultural",
+			"title": "Meet other perspectives",
+			"subtitle": "Orientierungswissen, Perspektivenwechsel, Werte und Begegnungen",
+			"icon": "⋯",
+			"hue": 18
+		},
+		{
+			"id": "texts-media",
+			"title": "Analyse texts and media",
+			"subtitle": "Zusammenfassen, Analysieren, Deuten und Gestaltungsmittel",
+			"icon": "⋯",
+			"hue": 335
+		},
+		{
+			"id": "methods",
+			"title": "Work on your language",
+			"subtitle": "Sprachsystem, Varietäten, Strategien und Selbstevaluation",
+			"icon": "⋯",
+			"hue": 186
+		},
+		{
+			"id": "topics",
+			"title": "Topics of the two years",
+			"subtitle": "Irland, Nigeria, Kultur, Umwelt, Politik, Medien und Literatur",
+			"icon": "⋯",
+			"hue": 46
+		}
+	],
+	"sources": [
+		{
+			"id": "lp-ga",
+			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/englisch/grundlegend",
+			"label": "LehrplanPLUS - Gymnasium - 12, 13 - Englisch - Fachlehrpläne (gA)"
+		},
+		{
+			"id": "lp-ea",
+			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/englisch/erhoeht",
+			"label": "LehrplanPLUS - Gymnasium - 12, 13 - Englisch - Fachlehrpläne (eA)"
+		},
+		{
+			"id": "lp-11",
+			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/11/englisch",
+			"label": "LehrplanPLUS - Gymnasium - 11 - Englisch - Fachlehrpläne"
+		},
+		{
+			"id": "ted-adichie",
+			"url": "https://www.ted.com/talks/chimamanda_ngozi_adichie_the_danger_of_a_single_story",
+			"label": "Chimamanda Ngozi Adichie: The danger of a single story | TED Talk"
+		},
+		{
+			"id": "ted-talks",
+			"url": "https://www.ted.com/talks",
+			"label": "TED Talks"
+		},
+		{
+			"id": "usa-gov",
+			"url": "https://www.usa.gov/branches-of-government",
+			"label": "Branches of the U.S. government | USAGov"
+		},
+		{
+			"id": "gov-uk",
+			"url": "https://www.gov.uk/government/how-government-works",
+			"label": "How government works - GOV.UK"
+		},
+		{
+			"id": "gov-uk-brexit",
+			"url": "https://www.gov.uk/brexit",
+			"label": "Travel or do business in Europe: Brexit guidance - GOV.UK"
+		},
+		{
+			"id": "ni-assembly",
+			"url": "https://www.niassembly.gov.uk/",
+			"label": "The Northern Ireland Assembly"
+		},
+		{
+			"id": "ireland-ie",
+			"url": "https://www.ireland.ie/",
+			"label": "Ireland.ie | Official international website of Ireland | This is Ireland"
+		},
+		{
+			"id": "cso-ie",
+			"url": "https://www.cso.ie/",
+			"label": "Home - CSO - Central Statistics Office"
+		},
+		{
+			"id": "commonwealth",
+			"url": "https://thecommonwealth.org/",
+			"label": "Commonwealth"
+		},
+		{
+			"id": "bbc-empire",
+			"url": "https://www.bbc.co.uk/history/british/empire_seapower/",
+			"label": "BBC - History: Empire and Seapower"
+		},
+		{
+			"id": "sahistory",
+			"url": "https://www.sahistory.org.za/",
+			"label": "Home Page | South African History Online"
+		},
+		{
+			"id": "nbs-nigeria",
+			"url": "https://www.nigerianstat.gov.ng/",
+			"label": "Home | National Bureau of Statistics"
+		},
+		{
+			"id": "gov-sg",
+			"url": "https://www.gov.sg/",
+			"label": "Home | gov.sg"
+		},
+		{
+			"id": "archives-declaration",
+			"url": "https://www.archives.gov/founding-docs/declaration-transcript",
+			"label": "Declaration of Independence: A Transcription | National Archives"
+		},
+		{
+			"id": "census",
+			"url": "https://www.census.gov/",
+			"label": "Census.gov | U.S. Census Bureau Homepage"
+		},
+		{
+			"id": "un-udhr",
+			"url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights",
+			"label": "Universal Declaration of Human Rights | United Nations"
+		},
+		{
+			"id": "un-sdgs",
+			"url": "https://www.un.org/sustainabledevelopment/",
+			"label": "Home - United Nations Sustainable Development"
+		},
+		{
+			"id": "energy-science",
+			"url": "https://www.energy.gov/science",
+			"label": "Office of Science | Department of Energy"
+		},
+		{
+			"id": "bpb",
+			"url": "https://www.bpb.de/",
+			"label": "Bundeszentrale für politische Bildung | Startseite | bpb.de"
+		},
+		{
+			"id": "isb",
+			"url": "https://www.isb.bayern.de/",
+			"label": "ISB"
+		},
+		{
+			"id": "fullfact",
+			"url": "https://fullfact.org/",
+			"label": "Full Fact"
+		},
+		{
+			"id": "cambridge",
+			"url": "https://dictionary.cambridge.org/dictionary/english/",
+			"label": "Cambridge English Dictionary: Meanings & Definitions"
+		},
+		{
+			"id": "folger-works",
+			"url": "https://www.folger.edu/shakespeares-works/",
+			"label": "Shakespeare's works | Folger Shakespeare Library"
+		},
+		{
+			"id": "folger-sonnets",
+			"url": "https://www.folger.edu/explore/shakespeares-works/shakespeares-sonnets/",
+			"label": "Shakespeare's Sonnets | Folger Shakespeare Library"
+		},
+		{
+			"id": "poetry-archive",
+			"url": "https://www.poetryarchive.org/",
+			"label": "Poetry Archive"
+		},
+		{
+			"id": "bfi",
+			"url": "https://www.bfi.org.uk/",
+			"label": "BFI homepage | BFI"
+		},
+		{
+			"id": "tate",
+			"url": "https://www.tate.org.uk/",
+			"label": "Tate"
+		},
+		{
+			"id": "bbc-history",
+			"url": "https://www.bbc.co.uk/history",
+			"label": "BBC - Programmes categorised as Factual: History"
+		},
+		{
+			"id": "rcaanc",
+			"url": "https://www.rcaanc-cirnac.gc.ca/eng/1100100013778/1609891618123",
+			"label": "Indigenous history in Canada"
+		}
+	]
+}

@@ -1,0 +1,2520 @@
+{
+	"curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/englisch/grundlegend",
+	"curriculum_ea": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/englisch/erhoeht",
+	"checked": "2026-12-09",
+	"curriculum_sha256": "90b64ca993b6ffd492dfd4c173a04f8377969d74ccef5cc071e84a9d13a0f31e",
+	"curriculum_ea_sha256": "f8edc1efeb6c1ffe4477a631425a70970428f37f94cfe6a128aecbea957acb8d",
+	"school_type": "gymnasium",
+	"grades": [
+		12,
+		13
+	],
+	"subject": "englisch",
+	"scope": "Bavaria, Gymnasium grades 12 and 13, English. One joint Fachlehrplan in two variants: grundlegendes (gA) and erhöhtes Anforderungsniveau (eA). No second-foreign-language variant exists at 12/13.",
+	"indexing": "E12-G01–E12-G88 follow the source order of the gA page, E12-E01–E12-E101 the source order of the eA page. Rows of kind „inhalt“ are the Themengebiete of Lernbereich 5; the two umbrella Kompetenzerwartungen of Lernbereich 5 cite all topic lessons of their level.",
+	"tracks": {
+		"gA": "grundlegendes Anforderungsniveau (Lernbereiche 1 bis 5)",
+		"eA": "erhöhtes Anforderungsniveau (vertiefte Lernbereiche 1 bis 5 mit zusätzlichen Kompetenzerwartungen)"
+	},
+	"core_lessons": 50,
+	"ea_only_lessons": 8,
+	"optional_lessons": [],
+	"neighbours": {
+		"grade11": {
+			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/11/englisch",
+			"sha256": "dc85d863bccb6909b902f23fa041427112a3f2aff2d09ae76ad942f5ab2527fe",
+			"note": "Grade 11 revises grammar and introduces postcolonial developments, world cities, globalisation, media and future visions. Grades 12 and 13 add the two Anforderungsniveaus, the topic areas of both years and the written and oral exam formats."
+		}
+	},
+	"rows": [
+		{
+			"id": "E12-G01",
+			"lb": "1.1",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": "Hör- und Hörsehverstehen",
+			"text": "entnehmen einem authentischen Hör- bzw. Hörsehtext die Hauptaussagen oder Einzelinformationen entsprechend der Hör- bzw. Hörseh-Absicht, auch wenn Hintergrundgeräusche oder die Art der Wiedergabe das Verstehen beeinﬂussen.",
+			"lessons": [
+				"e12-listening-gist-detail"
+			],
+			"status": "supported",
+			"evidence": "Die Lektion trainiert das zweistufige Hören an einem Originalskript und macht Globalverständnis und Detailfang überprüfbar; authentische Aufnahmen mit Störgeräuschen bleiben im Unterricht."
+		},
+		{
+			"id": "E12-G02",
+			"lb": "1.1",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": "Hör- und Hörsehverstehen",
+			"text": "kombinieren textinterne Informationen und breites textexternes Wissen und erfassen ggf. die Wirkungsabsicht des Textes.",
+			"lessons": [
+				"e12-listening-stance"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion analysiert die Wirkungsabsicht der Sprechenden an Hedging, Modalverben und Wiederholung und verbindet das mit Hintergrundwissen zum Verfahren der Ratssitzung."
+		},
+		{
+			"id": "E12-G03",
+			"lb": "1.1",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": "Hör- und Hörsehverstehen",
+			"text": "wenden in Abhängigkeit von der jeweiligen Hör-/Hörseh-Absicht Rezeptionsstrategien an, auch unter Berücksichtigung spezifischer audiovisueller Gestaltungsmittel.",
+			"lessons": [
+				"e12-listening-gist-detail"
+			],
+			"status": "implemented",
+			"evidence": "Die Lernenden wählen Rezeptionsstrategien passend zur Hörabsicht, begründen sie und wenden sie am Skript an; die Auswahl wird in Aufgabe und Werkstatt geprüft."
+		},
+		{
+			"id": "E12-G04",
+			"lb": "1.1",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": "Hör- und Hörsehverstehen",
+			"text": "setzen angemessene Strategien zur Lösung von Verständnisproblemen auch bei unbekanntem, nicht immer erschließbarem Sprachmaterial und größeren Abweichungen von der Standardsprache ein.",
+			"lessons": [
+				"e12-listening-gist-detail"
+			],
+			"status": "implemented",
+			"evidence": "Unbekanntes Sprachmaterial wird über Kontext, Signalwort und Satzfunktion erschlossen; die Lektion übt diese Strategien an eigenen Hörnotizen und mit Modellfeedback."
+		},
+		{
+			"id": "E12-G05",
+			"lb": "1.1",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": "Hör- und Hörsehverstehen",
+			"text": "erfassen Stimmungen und Einstellungen der Sprechenden.",
+			"lessons": [
+				"e12-listening-stance"
+			],
+			"status": "supported",
+			"evidence": "Haltungen werden an sprachlichen Signalen geübt und mit Modellen verglichen; die Wahrnehmung von Stimme und Mimik der Sprechenden bleibt im Unterricht."
+		},
+		{
+			"id": "E12-G06",
+			"lb": "1.1",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": "Hör- und Hörsehverstehen",
+			"text": "beziehen gehörte und gesehene Informationen aufeinander und verstehen diese in ihrem kulturellen Zusammenhang.",
+			"lessons": [
+				"e12-listening-stance"
+			],
+			"status": "supported",
+			"evidence": "Gehörtes und Gesehenes wird methodisch verknüpft und am Beispiel gedeutet; die authentische Hörseh-Aufnahme mit Bildmaterial bleibt im Unterricht."
+		},
+		{
+			"id": "E12-G07",
+			"lb": "1.1",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": "Leseverstehen",
+			"text": "erschließen selbständig komplexe, anspruchsvolle und auch längere authentische Texte unterschiedlicher Textsorten und Entstehungszeiten auch zu wenig vertrauten und abstrakteren Themen.",
+			"lessons": [
+				"e12-reading-strategies"
+			],
+			"status": "implemented",
+			"evidence": "Ein anspruchsvoller Originaltext wird erschlossen, wobei die Lesetechnik selbst gewählt und begründet wird; die selbständige Lektüre langer Texte bleibt Aufgabe der Schule."
+		},
+		{
+			"id": "E12-G08",
+			"lb": "1.1",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": "Leseverstehen",
+			"text": "erkennen und schätzen explizite und implizite Aussagen von komplexen Texten sowie deren Wirkungspotenzial ein und analysieren ihre Wirkungsabsicht.",
+			"lessons": [
+				"e12-reading-implicit"
+			],
+			"status": "implemented",
+			"evidence": "Explizite und implizite Aussagen werden am Originaltext getrennt erfasst, ihre Wirkung eingeschätzt und die Wirkungsabsicht analysiert."
+		},
+		{
+			"id": "E12-G09",
+			"lb": "1.1",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": "Leseverstehen",
+			"text": "wählen Texte und Textteile mit Bezug auf ein spezifisches Leseziel selbständig und begründet aus.",
+			"lessons": [
+				"e12-reading-strategies"
+			],
+			"status": "implemented",
+			"evidence": "Textteile werden für ein Leseziel ausgewählt und begründet; die Auswahl wird in der Aufgabe und in der Werkstatt überprüft."
+		},
+		{
+			"id": "E12-G10",
+			"lb": "1.1",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": "Leseverstehen",
+			"text": "wenden der Leseabsicht entsprechende Rezeptionsstrategien selbständig und souverän an.",
+			"lessons": [
+				"e12-reading-strategies"
+			],
+			"status": "implemented",
+			"evidence": "Rezeptionsstrategien werden dem Leseziel entsprechend ausgewählt, angewendet und am Text überprüft."
+		},
+		{
+			"id": "E12-G11",
+			"lb": "1.1",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": "Leseverstehen",
+			"text": "erfassen die Hauptaussagen und deren unterstützende sprachliche und/oder inhaltliche Einzelinformationen und ordnen diese in einen größeren Zusammenhang ein.",
+			"lessons": [
+				"e12-reading-strategies"
+			],
+			"status": "implemented",
+			"evidence": "Hauptaussagen und ihre stützenden Einzelinformationen werden verbunden und in einen größeren Zusammenhang eingeordnet."
+		},
+		{
+			"id": "E12-G12",
+			"lb": "1.1",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": "Leseverstehen",
+			"text": "erkennen die inhaltliche Struktur von komplexen Texten und erfassen und analysieren dabei detailliert Gestaltungsmerkmale in ihrer Funktion und Wirkung.",
+			"lessons": [
+				"e12-reading-implicit"
+			],
+			"status": "implemented",
+			"evidence": "Die inhaltliche Struktur wird am Text rekonstruiert und die Gestaltungsmerkmale in ihrer Funktion und Wirkung analysiert."
+		},
+		{
+			"id": "E12-G13",
+			"lb": "1.1",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": "Leseverstehen",
+			"text": "erkennen und analysieren umfassend die Absicht und Wirkung von Texten in deren zielkulturellen Zusammenhängen.",
+			"lessons": [
+				"e12-reading-implicit"
+			],
+			"status": "supported",
+			"evidence": "Die kulturelle Einordnung wird an einem Beispiel geübt; die Vertiefung mit authentischen Texten der Zielkultur bleibt Recherche und Unterricht."
+		},
+		{
+			"id": "E12-G14",
+			"lb": "1.1",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": "Leseverstehen",
+			"text": "beziehen mehrfach kodierte Texte und Textteile, z. B. in Werbeanzeigen, Plakaten, Flugblättern, aufeinander, erkennen diese in ihrer Einzel- und Gesamtaussage, analysieren sie umfassend und bewerten sie differenziert.",
+			"lessons": [
+				"e12-reading-multimodal"
+			],
+			"status": "implemented",
+			"evidence": "Das mehrfach kodierte Flugblatt wird in seinen Ebenen gelesen, Einzel- und Gesamtaussage erfasst, analysiert und differenziert bewertet."
+		},
+		{
+			"id": "E12-G15",
+			"lb": "1.1",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": "Sprechen",
+			"text": "führen ein flüssiges, auch spontanes, sprachlich korrektes sowie adressatengerechtes und situationsangemessenes Gespräch in der Fremdsprache.",
+			"lessons": [
+				"e12-speaking-conversation"
+			],
+			"status": "supported",
+			"evidence": "Gesprächsverläufe, Reparaturmittel und Rollenkarten trainieren flüssiges Sprechen; das echte spontane Gespräch mit einer Partnerin oder einem Partner bleibt im Unterricht."
+		},
+		{
+			"id": "E12-G16",
+			"lb": "1.1",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": "Sprechen",
+			"text": "wenden ein sehr breites Spektrum an verbalen und nicht-verbalen Gesprächskonventionen situationsangemessen an, um z. B. ein Gespräch oder eine Diskussion zu eröffnen, auf Aussagen anderer Sprecherinnen und Sprecher einzugehen, sich auf Gesprächspartnerinnen und -partner einzustellen und ein Gespräch zu beenden.",
+			"lessons": [
+				"e12-speaking-conversation"
+			],
+			"status": "supported",
+			"evidence": "Gesprächskonventionen wie Begrüßung, Nachfrage, Bestätigung und Abschluss werden geübt und geprüft; ihre Anwendung im echten Gespräch bleibt im Unterricht."
+		},
+		{
+			"id": "E12-G17",
+			"lb": "1.1",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": "Sprechen",
+			"text": "setzen angemessene kommunikative Strategien bewusst ein, um mit Nichtverstehen und Missverständnissen umzugehen.",
+			"lessons": [
+				"e12-speaking-conversation"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion lässt die Lernenden Reparaturraten bewusst auswählen, begründen und in Rollenspielen einsetzen."
+		},
+		{
+			"id": "E12-G18",
+			"lb": "1.1",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": "Sprechen",
+			"text": "beteiligen sich zu vertrauten, in einzelnen Fällen auch weniger vertrauten sowie abstrakten Themen aktiv an Diskussionen und vertreten eigene Positionen.",
+			"lessons": [
+				"e12-speaking-discussion"
+			],
+			"status": "supported",
+			"evidence": "Positionskarten und Rollenspiele bereiten die Diskussion vor; die aktive Teilnahme an der Diskussion in der Lerngruppe bleibt im Unterricht."
+		},
+		{
+			"id": "E12-G19",
+			"lb": "1.1",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": "Sprechen",
+			"text": "drücken persönliche Meinungen in informellen und formellen Situationen unter Beachtung kultureller Gesprächskonventionen überzeugend aus und begründen diese stringent.",
+			"lessons": [
+				"e12-speaking-discussion"
+			],
+			"status": "supported",
+			"evidence": "Formulierungshilfen und Beispielmodelle trainieren überzeugende Begründungen; das Ausdrücken in informellen und formellen Situationen bleibt im Unterricht."
+		},
+		{
+			"id": "E12-G20",
+			"lb": "1.1",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": "Sprechen",
+			"text": "nehmen zu aktuell wie generell bedeutsamen Sachverhalten in Gesprächen oder Diskussionen differenziert und überzeugend Stellung und formulieren ggf. verschiedene Positionen sprachlich differenziert und mühelos.",
+			"lessons": [
+				"e12-speaking-discussion"
+			],
+			"status": "supported",
+			"evidence": "Die Lektion bereitet ein differenziertes Stellungnehmen zu bedeutsamen Sachverhalten vor; die Position im echten Gespräch bleibt im Unterricht."
+		},
+		{
+			"id": "E12-G21",
+			"lb": "1.1",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": "Sprechen",
+			"text": "stellen Sachverhalte bezogen auf ein breites Spektrum von Vorgängen des Alltags sowie Themen fachlichen und persönlichen Interesses strukturiert dar und kommentieren diese gegebenenfalls.",
+			"lessons": [
+				"e12-speaking-discussion"
+			],
+			"status": "implemented",
+			"evidence": "Sachverhalte werden strukturiert dargestellt und kommentiert, etwa in ausformulierten Redebeiträgen und Positionskarten mit Beispielen."
+		},
+		{
+			"id": "E12-G22",
+			"lb": "1.1",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": "Sprechen",
+			"text": "geben sehr klare, überzeugende und differenzierte Begründungen bzw. Erläuterungen für Meinungen, Pläne oder Handlungen.",
+			"lessons": [
+				"e12-speaking-discussion"
+			],
+			"status": "implemented",
+			"evidence": "Begründungen werden schriftlich entwickelt, geprüft und an Kriterien wie Klarheit und Stringenz gemessen."
+		},
+		{
+			"id": "E12-G23",
+			"lb": "1.1",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": "Sprechen",
+			"text": "stellen nicht-literarische und literarische, auch mediale Textvorlagen sprachlich angemessen und kohärent vor.",
+			"lessons": [
+				"e12-speaking-presentation"
+			],
+			"status": "supported",
+			"evidence": "Ein Modellreferat zeigt Textstruktur und Kohärenz; das Vorstellen der eigenen Textvorlage vor einem Publikum bleibt im Unterricht."
+		},
+		{
+			"id": "E12-G24",
+			"lb": "1.1",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": "Sprechen",
+			"text": "planen im Kontext komplexer Aufgabenstellungen effizient eigene mündliche Textproduktionen, z. B. Vorträge, Reden, Teile von Reportagen und Kommentare, tragen diese adressatengerecht vor und nutzen dabei überzeugende Vortrags- und (auch digitale) Präsentationsstrategien.",
+			"lessons": [
+				"e12-speaking-presentation"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion trainiert Planung, Signalwörter und Präsentationsstrategien an einer Vorlage und prüft sie an Kriterien; der Vortrag selbst bleibt im Unterricht."
+		},
+		{
+			"id": "E12-G25",
+			"lb": "1.1",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": "Schreiben",
+			"text": "planen Schreibprozesse selbständig, setzen sie sprachlich korrekt sowie adressatengerecht um und reflektieren darüber.",
+			"lessons": [
+				"e12-writing-process"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion e12-writing-process führt durch Plan, Rohtext und zwei Überarbeitungsdurchgänge an einem Repair-Café-Text; Werkstatt und Aufgaben verlangen Ziel, Adressat und Textsorte im Plan sowie eine notierte Reflexion über gestrichene Sätze. Die Begleitung beim Schreiben mit Lehrkraft bleibt im Unterricht."
+		},
+		{
+			"id": "E12-G26",
+			"lb": "1.1",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": "Schreiben",
+			"text": "verfassen Texte zu einem breiten Spektrum von Themen des fachlichen und persönlichen Interesses in formeller oder persönlich-informeller Sprache und beachten dabei wesentliche Konventionen der jeweiligen Textsorten situations- und adressatengerecht.",
+			"lessons": [
+				"e12-writing-process"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion e12-writing-process verbindet den Plan mit Textsorte, Register und Konventionen und lässt einen Informationstext für die Schülerzeitung mit eigener Überschrift entstehen; die Musterlösung zeigt Aufbau, Fokussierung und Schlusskommentar. Die Auswahl des Themas aus dem persönlichen oder fachlichen Interesse bleibt mit der Lehrkraft abzustimmen."
+		},
+		{
+			"id": "E12-G27",
+			"lb": "1.1",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": "Schreiben",
+			"text": "vermitteln Informationen strukturiert, kohärent, klar und prägnant.",
+			"lessons": [
+				"e12-writing-process"
+			],
+			"status": "implemented",
+			"evidence": "Struktur, Kohärenz, Klarheit und Prägnanz werden in den Lektionen e12-writing-process und e12-writing-noncontinuous geübt: Der Kommentar zur Umfragetabelle folgt dem Muster Überblick, Vergleich, Kommentar, und der Artikel verlangt eine Gliederung mit eigener Überschrift. Das gemeinsame Kürzen langer Texte in der Klasse bleibt Unterrichtsarbeit."
+		},
+		{
+			"id": "E12-G28",
+			"lb": "1.1",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": "Schreiben",
+			"text": "setzen sich argumentativ mit unterschiedlichen Positionen auseinander.",
+			"lessons": [
+				"e12-writing-argument"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion e12-writing-argument hört drei Positionen, notiert zu jedem Antrag Position, Argument und Beleg und lässt anschließend ein begründetes Urteil schreiben; die Werkstatt zwingt zur Gewichtung. Die mündliche Auseinandersetzung im Klassengespräch bleibt im Unterricht."
+		},
+		{
+			"id": "E12-G29",
+			"lb": "1.1",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": "Schreiben",
+			"text": "verfassen Texte zu literarischen und nicht-literarischen Textvorlagen.",
+			"lessons": [
+				"e12-writing-text-based"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion e12-writing-text-based arbeitet mit einer literarischen Textvorlage in Form eines Gedichtsausschnitts und mit einer nicht-literarischen Ansage, die zuerst gehört wird, und lässt daraus einen Bezugstext mit eigener Reaktion entstehen. Die Arbeit mit einem veröffentlichten Romantext bleibt im Unterricht."
+		},
+		{
+			"id": "E12-G30",
+			"lb": "1.1",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": "Schreiben",
+			"text": "verfassen eigene kreative, ideenreich ausgearbeitete Texte, ggf. in Anbindung an eine Textvorlage.",
+			"lessons": [
+				"e12-writing-creative"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion e12-writing-creative lässt aus einem offenen Ausgangstext eine eigene Szene mit Situation, Spannung und Ende entstehen; eine Bausteinaufgabe sichert den Plan vor dem Schreiben, die Transferaufgabe verlangt eine konkrete Szene. Die Veröffentlichung eines eigenen Textes in einer Schülerzeitung bleibt im Unterricht."
+		},
+		{
+			"id": "E12-G31",
+			"lb": "1.1",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": "Schreiben",
+			"text": "verwenden Textsorten zielorientiert und situationsangemessen in eigenen Textproduktionen.",
+			"lessons": [
+				"e12-writing-process"
+			],
+			"status": "implemented",
+			"evidence": "Die Textsorte wird in der Lektion e12-writing-process im Plan festgelegt und in e12-mediation-purpose mit dem E-Mail-Format und dem Register für einen englischen Adressaten geübt; die Aufgaben vergleichen die gewählte Textsorte mit ihren Konventionen. Die Textsorte für ein echtes Fach im Schulalltag wird mit der Lehrkraft festgelegt."
+		},
+		{
+			"id": "E12-G32",
+			"lb": "1.1",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": "Schreiben",
+			"text": "schreiben diskontinuierliche Vorlagen in kontinuierliche Texte um bzw. beschreiben diskontinuierliche Vorlagen, analysieren sie umfassend und kommentieren sie.",
+			"lessons": [
+				"e12-writing-noncontinuous"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion e12-writing-noncontinuous überführt eine Tabelle mit fünf Gruppen in einen Text aus Überblick, Vergleich und Kommentar; die Werkstatt zeigt die Anteile als Balken, und die Analyseaufgabe verlangt einen Vergleich mit Zahlen. Die Auswertung echter Statistiken bleibt Recherche im Unterricht."
+		},
+		{
+			"id": "E12-G33",
+			"lb": "1.1",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": "Sprachmittlung",
+			"text": "übertragen mündlich und schriftlich zusammenfassend und klar strukturiert sowie adressatengerecht und situationsangemessen Informationen aus authentischen mündlichen oder schriftlichen Texten, auch zu komplexeren und ggf. abstrakten Themen, für einen bestimmten Zweck vom Deutschen ins Englische.",
+			"lessons": [
+				"e12-mediation-purpose"
+			],
+			"status": "supported",
+			"evidence": "Die Lektion e12-mediation-purpose überträgt einen deutschen Aushang als gegliederte englische E-Mail: Auswahl nach Zweck, Struktur nach Handlungsbedarf, Register nach Adressat. Die mündliche Übertragung vor einem englischsprachigen Publikum bleibt im Unterricht."
+		},
+		{
+			"id": "E12-G34",
+			"lb": "1.1",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": "Sprachmittlung",
+			"text": "setzen interkulturelle Kompetenz und entsprechende kommunikative Strategien ein, um adressatenrelevante Inhalte und Absichten zu vermitteln.",
+			"lessons": [
+				"e12-mediation-purpose"
+			],
+			"status": "supported",
+			"evidence": "Die Lektionen e12-mediation-purpose und e12-mediation-ea-bridge zeigen, welche Angaben eine englische Zielgruppe braucht und wie ein kulturspezifischer Begriff erklärt wird, ohne die Aussage zu verändern. Das Gespräch mit einem englischsprachigen Partner und das Reagieren auf seine Rückmeldung bleiben im Unterricht."
+		},
+		{
+			"id": "E12-G35",
+			"lb": "1.1",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": "Sprachmittlung",
+			"text": "gehen bei der Vermittlung von Informationen ggf. geschickt und differenziert auf Nachfragen ein.",
+			"lessons": [
+				"e12-mediation-strategies"
+			],
+			"status": "supported",
+			"evidence": "Die Lektion e12-mediation-strategies lässt zwei Rückfragen zu Abfahrtszeiten und Sicherheit beantworten und verlangt an einer unklaren Stelle eine präzise Rückfrage statt eines Raten. Die Reaktion auf echte Nachfragen einer englischsprachigen Gesprächspartnerin bleibt Unterrichtsarbeit."
+		},
+		{
+			"id": "E12-G36",
+			"lb": "1.1",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": "Sprachmittlung",
+			"text": "übertragen sinngemäß sowie adressatengerecht und situationsangemessen Inhalte unter Nutzung von (digitalen) Hilfsmitteln, wie z. B. (Online-)Wörterbüchern, durch Kompensationsstrategien, wie z. B. Paraphrasieren, und ggf. adäquate Nutzung von Gestik und Mimik.",
+			"lessons": [
+				"e12-mediation-strategies"
+			],
+			"status": "supported",
+			"evidence": "Die Lektion e12-mediation-strategies trainiert Paraphrasieren, Umschreiben und Nachfragen an einem deutschen Ausgangstext und nennt Wörterbuch, Gestik und Mimik als Hilfsmittel. Der Einsatz dieser Mittel im echten Gespräch und die Nutzung digitaler Wörterbücher bleiben im Unterricht."
+		},
+		{
+			"id": "E12-G37",
+			"lb": "1.2",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "nutzen einen umfangreichen allgemeinen und thematischen Wortschatz sowie einen breiten Funktions- und Interpretationswortschatz sicher und flexibel, kompensieren auftretende lexikalische Lücken geschickt und verwenden verschiedene Mittel der Textverknüpfung angemessen.",
+			"lessons": [
+				"e12-vocabulary-register"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion e12-vocabulary-register trainiert den umfangreichen allgemeinen und thematischen Wortschatz in drei Schritten: Register nach Empfänger, Nebenbedeutung von Wörtern und Wendungen, Kompensation fehlender Wörter durch Beschreibung und Umschreibung. Die Textverknüpfung wird in der Schreibaufgabe geübt; das freie Produzieren in langen Texten bleibt Aufgabe des Unterrichts."
+		},
+		{
+			"id": "E12-G38",
+			"lb": "1.2",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "verwenden ihre lexikalischen Bestände kontextorientiert, vernetzt sowie idiomatisch, wobei sie sich des Registers und wichtiger Konnotationen bewusst sind, und setzen dabei auch Wörter und Wendungen aus dem Bereich mündlicher Sprachverwendung situations- und adressatengerecht ein.",
+			"lessons": [
+				"e12-vocabulary-register"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion e12-vocabulary-register lässt drei Texte unterschiedlichen Registers (Schulanschreiben, Gruppenchat, Nachricht einer Lehrkraft) vergleichen und die tontragenden Wörter und festen Wendungen benennen, dazu die Kompensation lexikalischer Lücken. Die situative und adressatengerechte Anwendung in echten Gesprächen bleibt Aufgabe des Unterrichts."
+		},
+		{
+			"id": "E12-G39",
+			"lb": "1.2",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "nutzen ein gefestigtes Repertoire vielfältiger grammatikalischer Strukturen für die Realisierung ihrer Sprech- und Schreibabsichten.",
+			"lessons": [
+				"e12-grammar-review"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion e12-grammar-review legt die Strukturen offen, die der Lehrplan verlangt: Zeitenfolge, Aspekte in allen Zeitstufen, Inversion nach only, hardly und never, infinite Konstruktionen und Modalverben. Textanalyse und zwei Schreibaufgaben trainieren den Einsatz für eigene Sprech- und Schreibabsichten; die mündliche Umsetzung bleibt im Unterricht."
+		},
+		{
+			"id": "E12-G40",
+			"lb": "1.2",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "wiederholen, vertiefen und erweitern nach Bedarf, v. a.: Zeitenfolge Aspekte in allen Zeitstufen Inversion nach only, hardly, never (rezeptiv) infinite Konstruktionen Modalverben",
+			"lessons": [
+				"e12-grammar-review"
+			],
+			"status": "implemented",
+			"evidence": "Alle im Lehrplan genannten Strukturen kommen im Material der Lektion e12-grammar-review tatsächlich vor: zurückgetaktete indirekte Rede, Perfekt- und Progressivformen in mehreren Zeitstufen, die Inversionen Only two days before the event did we find out und Had we checked, Infinitivsätze nach decide und it is important to sowie Modalverben mit nacktem Infinitiv und Perfektinfinitiv. Die Inversion wird wie im Lehrplan rezeptiv trainiert, das freie Produzieren bleibt im Unterricht."
+		},
+		{
+			"id": "E12-G41",
+			"lb": "1.2",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "greifen auf ein gefestigtes Repertoire typischer, situationsadäquater Intonationsmuster zurück, zeigen eine klar verständliche, flüssige Aussprache und bringen dadurch auch Bedeutungsnuancen zum Ausdruck.",
+			"lessons": [
+				"e12-intonation-varieties"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion e12-intonation-varieties übt die drei Intonationsmuster fallend, steigend und fallend-steigend an einem Originaltext, markiert die Betonung der Inhaltswörter und schließt mit einer einminütigen Sprechaufgabe, in der die Sprechernotizen den Tonfall an jeder Stelle festhalten. Die Wirkung auf die Bedeutungsnuance wird in beiden Aufgaben ausdrücklich benannt."
+		},
+		{
+			"id": "E12-G42",
+			"lb": "1.2",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "gehen mit repräsentativen Varietäten der Zielsprache um, auch wenn nicht durchgehend klar artikuliert gesprochen wird.",
+			"lessons": [
+				"e12-intonation-varieties"
+			],
+			"status": "supported",
+			"evidence": "Die Lektion e12-intonation-varieties zeigt eine britische Sprecherin und eine Sprecherin aus Nordengland, erklärt, dass mehrere standardnahe Formen korrekt sind, und trainiert Strategien zum Nachfragen. Das echte Gespräch mit Sprecherinnen und Sprechern verschiedener Varietäten kann in der App nicht stattfinden und bleibt ebenso im Unterricht wie die Begegnung mit fremden Sprecherrollen."
+		},
+		{
+			"id": "E12-G43",
+			"lb": "1.2",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "nutzen ihre erweiterten Kenntnisse zu den Regelmäßigkeiten der Orthographie und Zeichensetzung und verwenden ihren produktiven Wortschatz weitgehend idiomatisch.",
+			"lessons": [
+				"e12-orthography-emotion"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion e12-orthography-emotion lässt drei fehlerhafte Zeilen aus einem Schulmagazin korrigieren und verlangt für jeden Fund die Regel, nach der korrigiert wurde: Verdopplung des Konsonanten, Präfixe, ie und ei, britische Schreibweise, Apostroph und Ausrufezeichen. Das Anwenden im eigenen Text ist Teil der Schreibaufgabe, das Korrigieren fremder Texte bleibt Unterrichtsarbeit."
+		},
+		{
+			"id": "E12-G44",
+			"lb": "1.2",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "identifizieren emotional markierte Sprache, schätzen sie ein und reagieren angemessen auf emotionale Äußerungen.",
+			"lessons": [
+				"e12-orthography-emotion"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion e12-orthography-emotion zeigt eine emotional markierte Zeile, ordnet sie als Ironie ein und prüft in der zweiten Aufgabe, wie sachlich und zugleich bestimmt auf einen kritischen Kommentar geantwortet wird. Das Reagieren im echten Austausch mit weiteren Äußerungen bleibt Aufgabe des Unterrichts."
+		},
+		{
+			"id": "E12-G45",
+			"lb": "2",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "wenden ihr Orientierungswissen über die Zielkulturen in vielfältigen Situationen an, u. a. auch in internationalen Begegnungssituationen.",
+			"lessons": [
+				"e12-intercultural-orientation"
+			],
+			"status": "supported",
+			"evidence": "Die Lektion Use what you know wendet Orientierungswissen in konkreten Situationen an: Sie übt, wie Anrede und Begrüßung Distanz und Nähe signalisieren, und lässt Lernende eine E-Mail-Anrede begründen. Die tatsächliche Begegnung im Austausch bleibt im Unterricht."
+		},
+		{
+			"id": "E12-G46",
+			"lb": "2",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "wenden ihr Wissen über Kommunikation an und beachten fremdsprachige Konventionen, u. a. zur Signalisierung von Distanz und Nähe.",
+			"lessons": [
+				"e12-intercultural-orientation"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion Use what you know trainiert die Anwendung von Kommunikationswissen: Zwei Lückenübungen und eine Transferaufgabe lassen Lernende förmliche und nähere Formen wählen, ihre Wirkung begründen und selbst einschätzen. Das eigene Register im echten Gespräch bleibt im Unterricht."
+		},
+		{
+			"id": "E12-G47",
+			"lb": "2",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "erkennen, hinterfragen und relativieren ihre Wahrnehmungen und (Vor-)Urteile und revidieren diese gegebenenfalls.",
+			"lessons": [
+				"e12-intercultural-perspectives"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion Change perspective, check assumptions lässt Lernende die eigene Wahrnehmung beschreiben, die Annahme dahinter benennen und sie am Text revidieren; die Übung verlangt ausdrücklich, die erste Lesart zu überprüfen und nicht zu schützen."
+		},
+		{
+			"id": "E12-G48",
+			"lb": "2",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "vollziehen einen Perspektivenwechsel, vergleichen verschiedene Perspektiven und wägen diese ab.",
+			"lessons": [
+				"e12-intercultural-perspectives"
+			],
+			"status": "implemented",
+			"evidence": "In Change perspective, check assumptions vergleichen Lernende drei Sichtweisen auf denselben Tag, wägen sie gegeneinander ab und trennen Beobachtung, Annahme und Urteil. Das Gespräch über (Vor-)Urteile in der Gruppe bleibt im Unterricht."
+		},
+		{
+			"id": "E12-G49",
+			"lb": "2",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "erkennen Werte, Haltungen und Einstellungen ihrer zielsprachigen Kommunikationspartnerinnen und -partner sicher, verstehen diese unter Berücksichtigung des fremdkulturellen Hintergrundes, ordnen sie reflektiert ein und reagieren ggf. angemessen.",
+			"lessons": [
+				"e12-intercultural-values"
+			],
+			"status": "supported",
+			"evidence": "Die Lektion Read values and human rights lässt Lernende Werte, Haltungen und Einstellungen aus Modalverben und Begründungen einer Schulkonferenz erkennen, sie reflektiert einordnen und eine angemessene Antwort verfassen. Das Gespräch mit einem echten Partner über diese Werte bleibt im Unterricht."
+		},
+		{
+			"id": "E12-G50",
+			"lb": "2",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "erfassen fremdsprachige Texte und Diskurse in ihrer fremdkulturellen Dimension mühelos und bewusst, deuten und bewerten sie.",
+			"lessons": [
+				"e12-intercultural-discourses"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion Read texts in their cultural dimension deutet einen fremdkulturellen Diskurs: Lernende heben die unausgesprochene Regel des Rituals heraus, bewerten die Szene und unterscheiden die Handlung von ihrer Bedeutung. Die gemeinsame Deutung mit der Klasse bleibt im Unterricht."
+		},
+		{
+			"id": "E12-G51",
+			"lb": "2",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "reflektieren fremde und eigene Werte, Haltungen und Einstellungen kritisch und ordnen sie im Hinblick auf international gültige Konventionen (z. B. die Menschenrechte) sicher ein.",
+			"lessons": [
+				"e12-intercultural-values"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion Read values and human rights misst fremde und eigene Werte an international gültigen Konventionen, etwa am Artikel der Menschenrechtserklärung zum Schutz der Privatsphäre, und lässt Lernende die eigene Position prüfen. Die weitergehende Debatte bleibt im Unterricht."
+		},
+		{
+			"id": "E12-G52",
+			"lb": "2",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "nutzen ihr strategisches Wissen, um Missverständnisse und sprachlich-kulturell bedingte Konﬂiktsituationen zu erkennen und zu klären.",
+			"lessons": [
+				"e12-intercultural-discourses"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion Read texts in their cultural dimension trainiert das strategische Wissen: Lernende erkennen das Missverständnis auf beiden Seiten, benennen die konkurrierenden Lesarten und formulieren eine konkrete Klärung. Das Klären im echten Konflikt mit einem Partner bleibt im Unterricht."
+		},
+		{
+			"id": "E12-G53",
+			"lb": "2",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "lassen sich trotz des Wissens um die eigenen begrenzten kommunikativen Mittel auf interkulturelle Kommunikationssituationen ein, reﬂektieren ihr eigenes sprachliches Verhalten in seiner Wirkung kritisch und bewerten es sicher.",
+			"lessons": [
+				"e12-intercultural-encounters"
+			],
+			"status": "supported",
+			"evidence": "Die Lektion Stay open in real encounters übt Reparaturstrategien wie Nachfragen und Verstehen prüfen im schriftlichen Format und lässt Lernende ihr sprachliches Verhalten in einer konkreten Situation reflektieren. Die Begegnung mit einer Partnerin oder einem Partner bleibt im Unterricht."
+		},
+		{
+			"id": "E12-G54",
+			"lb": "2",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "agieren auch in für sie interkulturell herausfordernden Situationen reﬂektiert und souverän, indem sie sprachlich und kulturell Fremdes auf den jeweiligen Hintergrund beziehen und sich konstruktiv-kritisch damit auseinandersetzen.",
+			"lessons": [
+				"e12-intercultural-encounters"
+			],
+			"status": "supported",
+			"evidence": "In Stay open in real encounters agieren Lernende in einer simulierten herausfordernden Situation reflektiert: Sie deuten sprachlich und kulturell Fremdes im Hintergrund, setzen eine Klärungsstrategie ein und begründen sie. Die echte herausfordernde Begegnung bleibt im Unterricht."
+		},
+		{
+			"id": "E12-G55",
+			"lb": "3",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "verstehen sprachlich und inhaltlich komplexe, literarische und nicht-literarische Texte aus einem sehr breiten Themenspektrum auch in ihren nicht expliziten Aussagen und fassen sie strukturiert sowie zielgerichtet zusammen.",
+			"lessons": [
+				"e12-texts-summary"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion trainiert das strukturierte Zusammenfassen eines komplexen Nichtliteraturtexts: Lektionsmaterial mit nicht expliziten Aussagen, eine geführte Zusammenfassung mit Gliederung und eine Abituraufgabe, bei der die Reihenfolge der Begründung erhalten bleiben muss. Im Unterricht bleiben Vortrag der Zusammenfassung und das Abiturformat mit Zeitenangabe."
+		},
+		{
+			"id": "E12-G56",
+			"lb": "3",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "analysieren und deuten mithilfe sprachlichen, inhaltlichen sowie textsortenspezifischen und ggf. stilistisch-rhetorischen Wissens literarische und nicht-literarische Texte aufgabenbezogen und belegen die gewonnenen Aussagen am Text.",
+			"lessons": [
+				"e12-texts-analysis"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion verbindet Textanalyse mit Textbelegen: Originaler Erzähltext, drei ausgewählte Gestaltungsmittel mit je einem Zitat und eine Abituraufgabe mit zwei Belegen und einem Deutungssatz. Die mündliche Textanalyse im Prüfungsgespräch und das Vorstellen vor der Klasse bleiben Unterricht."
+		},
+		{
+			"id": "E12-G57",
+			"lb": "3",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "erkennen und deuten die Wirkung speziﬁscher Gestaltungsmittel medial vermittelter Texte.",
+			"lessons": [
+				"e12-texts-media-effects"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion behandelt Gestaltungsmittel medial vermittelter Texte an einem fiktiven Plakat: Beschreibungsübung mit Tabelle, Werkstatt-Balken zu Häufigkeit von Titeln, Zitaten und Foto sowie Analyseaufgabe mit Wirkung auf den Leser. Die Analyse realer Kampagnen im Unterricht bleibt."
+		},
+		{
+			"id": "E12-G58",
+			"lb": "3",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "setzen sich mit den Perspektiven und Handlungsmustern von Akteuren, Charakteren und Figuren auseinander und vollziehen ggf. einen Perspektivenwechsel.",
+			"lessons": [
+				"e12-texts-perspectives"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion lässt drei Figurenperspektiven desselben Abends im Material gegenüberstellen und ordnet jedem Standpunkt zu, was sie sieht, plant oder repariert und was sie nicht wissen kann; Aufgaben und Werkstatt arbeiten genau diese Handlungsmuster heraus. Die Rollenspiele mit echten Beteiligten bleiben Unterricht."
+		},
+		{
+			"id": "E12-G59",
+			"lb": "3",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "arbeiten bei der Deutung eine eigene Perspektive heraus und stellen diese plausibel dar.",
+			"lessons": [
+				"e12-texts-perspectives"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion lässt eine eigene Deutung begründen: Aufgabe mit Redeentwurf und Notiz zu den Belegen, Kriterien verlangen Begründung, Gegenperspektive und offenen Punkt. Das Vortragen der Rede vor Publikum bleibt Unterricht."
+		},
+		{
+			"id": "E12-G60",
+			"lb": "3",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "erschließen und interpretieren Textvorlagen durch das Verfassen eigener – auch kreativer – Texte und führen sie ggf. weiter.",
+			"lessons": [
+				"e12-texts-creative"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion erschließt eine Textvorlage durch eigene Fortsetzung: Originaltext mit offener Stelle, geführte Absatzaufgabe mit drei Hinweisen und freie Abituraufgabe mit Deutungsnotiz. Der Austausch der Texte im Klassenchat bleibt Unterricht."
+		},
+		{
+			"id": "E12-G61",
+			"lb": "3",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "reﬂektieren selbständig, kritisch und differenziert ihr Erstverstehen, gleichen es mit ihrem Hintergrundwissen ab und relativieren und revidieren es gegebenenfalls.",
+			"lessons": [
+				"e12-texts-tools"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion trainiert das kritische Reflektieren des Erstverständens: Material mit einer lockeren Behauptung, eine dreischrittige Revision von Ansatz, Lücke und korrigiertem Satz sowie ein Kriterium zur Erstreaktion. Die Überprüfung der Quelle selbst bleibt Unterricht."
+		},
+		{
+			"id": "E12-G62",
+			"lb": "3",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "wählen aus einer großen Bandbreite an (digitalen) Hilfsmitteln das adäquate aus und verwenden dieses selbständig, effizient und souverän zum vertieften sprachlichen, inhaltlichen und textuellen Verstehen und Produzieren von Texten.",
+			"lessons": [
+				"e12-texts-tools"
+			],
+			"status": "supported",
+			"evidence": "Die Lektion bereitet die Auswahl des passenden digitalen Hilfsmittels vor und übt, welches Werkzeug welche Frage beantwortet; das tatsächliche Arbeiten mit Wörterbuch, Faktencheck und Datenbank sowie das Produzieren mit diesen Mitteln findet außerhalb der App statt und bleibt Unterricht."
+		},
+		{
+			"id": "E12-G63",
+			"lb": "4",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "erfassen sprachliche Regelmäßigkeiten und Charakteristika des fremdsprachigen Systems an Beispielen selbständig, auch im Vergleich mit der Erstsprache und ggf. weiteren Sprachen, analysieren diese hinsichtlich ihrer Funktion und schätzen Ausdrucksvarianten sicher ein, z. B. Kollokationen, delexicalised verbs (make, get, take etc.), phrasal and prepositional verbs, sprachtypischer Satzbau, Wortstellung im Satz.",
+			"lessons": [
+				"e12-methods-language-system"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion e12-methods-language-system lässt Kollokationen, delexicalised verbs, phrasal und präpositionale Verben sowie die Stellung des Adverbials an einem Originaltext sammeln, mit der Erstsprache vergleichen und nach ihrer Funktion einordnen. Die Anwendung auf eigene Texte und das Gespräch mit Sprechern bleiben im Unterricht."
+		},
+		{
+			"id": "E12-G64",
+			"lb": "4",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "erkennen regionale, soziale und kulturell geprägte Varietäten des Sprachgebrauchs.",
+			"lessons": [
+				"e12-methods-varieties"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion e12-methods-varieties ordnet in einem Hörskript britische Wörter, Registerunterschiede und formelle Formeln den regionalen, sozialen und kulturellen Varietäten zu und begründet jede Zuordnung. Der Umgang mit Sprecherinnen und Sprechern verschiedener Varietäten bleibt im Unterricht."
+		},
+		{
+			"id": "E12-G65",
+			"lb": "4",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "erkennen sprachliche Kommunikationsprobleme und wägen Möglichkeiten ihrer Lösung ab, u. a. durch den Einsatz von Kompensationsstrategien.",
+			"lessons": [
+				"e12-methods-repair"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion e12-methods-repair lässt ein Kommunikationsproblem diagnostizieren und vier Kompensationsstrategien gegen passende und ungeeignete Situationen abwägen, bevor im Rollenspiel repariert wird. Die spontane Bewältigung im echten Gespräch bleibt im Unterricht."
+		},
+		{
+			"id": "E12-G66",
+			"lb": "4",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "belegen und reﬂektieren wichtige Beziehungen zwischen Sprach- und Kulturphänomenen an Beispielen, z. B. Jugendsprache, small talk (formulaic expressions), understatement, euphemisms, British humour.",
+			"lessons": [
+				"e12-methods-culture-language"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion e12-methods-culture-language belegt an fünf Stellen eines Hörskripts die Beziehung zwischen Sprache und Kultur, unterscheidet understatement, euphemism und small talk und lässt beide Muster im eigenen Text einsetzen. Die Erfahrung mit tatsächlich gemeinten Andeutungen bleibt Unterrichtsaufgabe."
+		},
+		{
+			"id": "E12-G67",
+			"lb": "4",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "erkennen und reﬂektieren Gemeinsamkeiten, Unterschiede und Beziehungen zwischen Sprachen, z. B. Verbalisierung im Englischen vs. Nominalisierung im Deutschen, historisch bedingte Konnotationen (z. B. race vs. Rasse, leader vs. Führer).",
+			"lessons": [
+				"e12-methods-contrast"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion e12-methods-contrast ordnet vier deutsche Nominalphrasen englischen Verbformen zu und macht den unterschiedlichen Fokus sichtbar; die historische Konnotation von leader gegenüber Führer wird am Beispiel belegt. Die Wirkung im eigenen Ausdrucksverhalten bleibt im Unterricht."
+		},
+		{
+			"id": "E12-G68",
+			"lb": "4",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "erkennen, analysieren und interpretieren über Sprache gesteuerte, auch subtile Beeinﬂussungsstrategien, z. B. political correctness (geschlechtergerechte Sprache, nicht diskriminierende Sprache), politische Rhetorik.",
+			"lessons": [
+				"e12-methods-influence"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion e12-methods-influence analysiert drei Mitteilungen auf ihre Strategien und benennt, was der Leser annehmen soll, ohne dass der Text es sagt; eine Fassung wird so umgeschrieben, dass sie informiert statt steuert. Die Analyse echter Wahlkampf- oder Werbematerialien bleibt im Unterricht."
+		},
+		{
+			"id": "E12-G69",
+			"lb": "4",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "steuern aufgrund ihrer fundierten Einsichten in die Elemente, Regelmäßigkeiten und Ausdrucksvarianten der Fremdsprache zielgerichtet den eigenen Sprachgebrauch.",
+			"lessons": [
+				"e12-methods-language-system"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion e12-methods-language-system trainiert das gezielte Steuern des eigenen Sprachgebrauchs: Level eins sortiert die Muster, Level zwei analysiert zwei eigene Kollokationen, benennt den Bedeutungsteil, formuliert beide Sätze präzise neu und beschreibt die Wortstellung. Die dauerhafte Umsetzung im freien Sprechen bleibt Unterrichtsaufgabe."
+		},
+		{
+			"id": "E12-G70",
+			"lb": "4",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "reflektieren und optimieren ihr Sprachlernverhalten und ihre Sprachlernprozesse.",
+			"lessons": [
+				"e12-methods-selfevaluation"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion e12-methods-selfevaluation lässt das eigene Lernverhalten an einer konkreten Aufgabe reflektieren: Für vier Kompetenzbereiche entstehen ein Niveau, ein Beleg und ein nächster Schritt, im Portfolio-Bericht wird daraus ein Plan mit Strategie, Werkzeug und Termin. Die Begleitung durch Lehrkräfte bleibt im Unterricht."
+		},
+		{
+			"id": "E12-G71",
+			"lb": "4",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "prüfen ihre rezeptiven und produktiven Kompetenzen und erweitern diese gezielt, z. B. auch durch die souveräne Nutzung geeigneter Strategien und (digitaler) Hilfsmittel, u. a. Nachschlagewerke, gezielte Nutzung des Internets.",
+			"lessons": [
+				"e12-methods-selfevaluation"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion e12-methods-selfevaluation prüft rezeptive und produktive Kompetenz getrennt und erweitert sie gezielt mit Werkzeugen wie Wörterbuch, Kollokationsnachschlag und eigener Aufnahme; die vier Schritte des Materials werden als Plan für eine konkrete Folgeaufgabe genutzt. Die Arbeit an weiteren Materialien bleibt Unterrichtsaufgabe."
+		},
+		{
+			"id": "E12-G72",
+			"lb": "4",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "schätzen das Niveau ihrer Sprachbeherrschung ein, dokumentieren es durch Selbstevaluation in Grundzügen und nutzen die Ergebnisse für die Planung des weiteren Sprachenlernens.",
+			"lessons": [
+				"e12-methods-selfevaluation"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion e12-methods-selfevaluation dokumentiert eine begründete Niveaueinschätzung im Lernportfolio, legt den nächsten Schritt fest, benennt das Werkzeug und setzt einen Termin für die Überprüfung, damit die Einschätzung für die Planung des weiteren Lernens tragfähig wird. Die Begleitung durch Lehrkräfte bleibt im Unterricht."
+		},
+		{
+			"id": "E12-G73",
+			"lb": "4",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "nutzen Begegnungen in der Fremdsprache gezielt und selbständig für das eigene Sprachenlernen, z. B. persönliche Begegnungen, Internetforen, Radio, TV, Filme, Theateraufführungen, Bücher, Zeitschriften.",
+			"lessons": [
+				"e12-methods-encounters"
+			],
+			"status": "supported",
+			"evidence": "Die Lektion e12-methods-encounters plant die Nutzung von Serie, Podcast, Forum, Buch oder Zeitschrift in vier Schritten und macht die Begegnungsmaschine auswertbar. Die eigentliche Begegnung in der Fremdsprache, das Gespräch mit Muttersprachlern und die Arbeit im Forum können in der App nicht stattfinden und bleiben im Unterricht."
+		},
+		{
+			"id": "E12-G74",
+			"lb": "4",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "festigen und erweitern durch Erproben sprachlicher Mittel die eigene sprachliche Kompetenz und nutzen in diesem Zusammenhang die an anderen Sprachen erworbenen Kompetenzen.",
+			"lessons": [
+				"e12-methods-encounters"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion e12-methods-encounters erprobt sprachliche Mittel konkret: Die Lernenden schreiben eigene Sätze mit aufgenommenen Wendungen, beantworten eine Forenfrage und übertragen bereits vorhandene Strukturen aus einer anderen Sprache ins Englische. Das laute sprechen und das Gespräch mit einer Partnerin bleiben im Unterricht."
+		},
+		{
+			"id": "E12-G75",
+			"lb": "5",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "bewältigen Kommunikationssituationen innerhalb der angegebenen Themengebiete mithilfe der in den Lernbereichen 1 – 4 ausgewiesenen Kompetenzen.",
+			"lessons": [
+				"e12-topic-ireland",
+				"e12-topic-nigeria",
+				"e12-topic-cultural-life",
+				"e12-topic-science-environment",
+				"e12-topic-ethnic-groups",
+				"e12-topic-politics",
+				"e12-topic-identities",
+				"e12-topic-religion-values",
+				"e12-topic-media",
+				"e12-topic-shakespeare",
+				"e12-topic-current-events",
+				"e12-topic-literature-media"
+			],
+			"status": "supported",
+			"evidence": "Die zwölf Themengebiets-Lektionen des grundlegenden Niveaus bieten zu jedem Gebiet ein Material, einen Schnellcheck und eine Schreib- oder Sprechaufgabe und rufen dabei die Kompetenzen der Lernbereiche 1 bis 4 ab; echte Kommunikationssituationen mit Gesprächspartnern und Publikum bleiben im Unterricht."
+		},
+		{
+			"id": "E12-G76",
+			"lb": "5",
+			"track": "gA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "setzen sich auf der Grundlage ihrer Kenntnisse bewusst mit der englischen Sprache, den mit ihr verbundenen Kulturräumen und englischsprachigen Literaturen auseinander.",
+			"lessons": [
+				"e12-topic-ireland",
+				"e12-topic-nigeria",
+				"e12-topic-cultural-life",
+				"e12-topic-shakespeare",
+				"e12-topic-literature-media"
+			],
+			"status": "supported",
+			"evidence": "Die Lektionen zu Irland, Nigeria, Kulturleben, Shakespeare und Literatur führen an Materialien, Belegstellen und eigene Deutungen heran und stellen Sprache, Kulturräume und Literatur nebeneinander; vollständige Werke, längere Lesephasen und das Gespräch darüber bleiben im Unterricht."
+		},
+		{
+			"id": "E12-G77",
+			"lb": "5",
+			"track": "gA",
+			"kind": "inhalt",
+			"sub": null,
+			"text": "Irland: Einblicke in Geographie, Geschichte, Gesellschaft und Politik, auch unter Berücksichtigung der Troubles sowie des Brexit, und zukünftige Perspektiven",
+			"lessons": [
+				"e12-topic-ireland"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion Ireland: history, society and the Troubles lässt Lernende Geografie, Geschichte und Gegenwart Irlands an zwei Stimmen analysieren, Belegstellen sammeln und die offene Frage benennen; die Recherche aktueller Daten bleibt im Unterricht."
+		},
+		{
+			"id": "E12-G78",
+			"lb": "5",
+			"track": "gA",
+			"kind": "inhalt",
+			"sub": null,
+			"text": "ein anglophones afrikanisches oder asiatisches Land: Einblicke in Geographie, Gesellschaft und Politik; zukünftige Perspektiven",
+			"lessons": [
+				"e12-topic-nigeria"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion Nigeria: an anglophone African country lässt Lernende Geografie, Gesellschaft und Politik Nigarias anhand dreier Stimmen erfassen, Belegstellen zuordnen und Lücken als Lücke benennen; die Recherche der offiziellen Zahlen bleibt im Unterricht."
+		},
+		{
+			"id": "E12-G79",
+			"lb": "5",
+			"track": "gA",
+			"kind": "inhalt",
+			"sub": null,
+			"text": "Einblicke in das kulturelle Leben (z. B. Theater, Film, Musik, Kunst, Architektur; popular culture) im UK und in den USA",
+			"lessons": [
+				"e12-topic-cultural-life"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion Cultural life in the UK and the USA lässt Lernende Theater, Film, Musik, Kunst und popular culture als Institutionen mit Träger, Finanzierung und Publikum analysieren und eine Haltung zur öffentlichen Förderung begründen; Kultur vor Ort besuchen bleibt im Unterricht."
+		},
+		{
+			"id": "E12-G80",
+			"lb": "5",
+			"track": "gA",
+			"kind": "inhalt",
+			"sub": null,
+			"text": "Einblicke in Wissenschaft, Technologie und Umwelt (z. B. nachhaltige Energiepolitik), auch unter ethischen Aspekten",
+			"lessons": [
+				"e12-topic-science-environment"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion Science, technology and the environment lässt Lernende eine Anlage auf dem Schulgelände anhand von Behauptung, Beleg und ethischer Frage analysieren und eine Empfehlung mit Bedingung formulieren; die Prüfung der Zahlenquellen bleibt im Unterricht."
+		},
+		{
+			"id": "E12-G81",
+			"lb": "5",
+			"track": "gA",
+			"kind": "inhalt",
+			"sub": null,
+			"text": "Zusammenleben ethnischer Gruppen im UK und in Nordamerika: Einwanderung und ihre historischen Hintergründe (v. a. British Empire, Commonwealth, American Dream), Leben in einer multikulturellen Gesellschaft (v. a. Black Britain, Hispanics in den USA, kanadisches Mosaik)",
+			"lessons": [
+				"e12-topic-ethnic-groups"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion Immigration and ethnic groups lässt Lernende historische Anlässe, heutige Erfahrung und offene Debatte an vier Straßenstimmen trennen und eine Antwort an eine Leserin oder einen Leser formulieren; Gespräche mit Familienangehörigen bleiben im Unterricht."
+		},
+		{
+			"id": "E12-G82",
+			"lb": "5",
+			"track": "gA",
+			"kind": "inhalt",
+			"sub": null,
+			"text": "Politik: politische Systeme im UK und in den USA; internationale Beziehungen: v. a. USA – UK – EU/Deutschland (auch Brexit), globale Rolle der USA",
+			"lessons": [
+				"e12-topic-politics"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion Political systems in the UK and the USA lässt Lernende im Hörtext Regeln, Kontrollmechanismus und Wahlbezug zur Regierung für beide Länder gegenübersetzen und den Bezug zu den historischen Grundlagen herstellen; die Verfassungstexte selbst bleiben im Unterricht."
+		},
+		{
+			"id": "E12-G83",
+			"lb": "5",
+			"track": "gA",
+			"kind": "inhalt",
+			"sub": null,
+			"text": "regionale und soziale Identitäten im UK und in den USA, education, social classes",
+			"lessons": [
+				"e12-topic-identities"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion Regional and social identities lässt Lernende an drei Magazinstimmen aus England, Wales und den USA erfassen, wer über Schulpolitik entscheidet, wie sie über soziale Schicht sprechen und was Besucherinnen und Besucher falsch verstehen; Tabelle und Magazinbeitrag mit eigener Regionalbeobachtung gehören dazu. Die Recherche der aktuellen Bildungs- und Schichtdaten bleibt im Unterricht."
+		},
+		{
+			"id": "E12-G84",
+			"lb": "5",
+			"track": "gA",
+			"kind": "inhalt",
+			"sub": null,
+			"text": "Religion, Werte und Normen",
+			"lessons": [
+				"e12-topic-religion-values"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion Religion, values and norms lässt Lernende an drei Stimmen des Ethik-Kreises eine Regel, den Wert dahinter und die mögliche Fehlvorstellung trennen und eine Norm aus der Zielkultur mit der eigenen vergleichen; die Aufgaben enden mit einem eigenen, begründeten Standpunkt. Das Gespräch mit Glaubensgemeinschaften vor Ort bleibt im Unterricht."
+		},
+		{
+			"id": "E12-G85",
+			"lb": "5",
+			"track": "gA",
+			"kind": "inhalt",
+			"sub": null,
+			"text": "Medien in der Informationsgesellschaft: Mediennutzung, Medienlandschaft, media literacy",
+			"lessons": [
+				"e12-topic-media"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion Media and media literacy trainiert die Prüfung von Meldungen im Hörskript: Lernende wenden die fünf Kontrollen auf eine konkrete Schlagzeile an, unterscheiden Beleg, Behauptung und Lücke, kennzeichnen Zahlen ohne Quelle und formulieren ein eigenes Urteil mit offener Prüfstelle. Die Recherche in den amtlichen Erhebungsstellen bleibt im Unterricht."
+		},
+		{
+			"id": "E12-G86",
+			"lb": "5",
+			"track": "gA",
+			"kind": "inhalt",
+			"sub": null,
+			"text": "Theater und Gesellschaft im Elisabethanischen Zeitalter",
+			"lessons": [
+				"e12-topic-shakespeare"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion Shakespeare and the Elizabethan stage lässt Lernende im Hörskript Publikum, Bühne und Überlieferung des elisabethanischen Theaters erfassen, erklären, warum diese Bedingungen Form und Tempo der Stücke prägten, und daraus einen Programmtext für eine moderne Inszenierung entwickeln. Der Besuch einer Aufführung bleibt im Unterricht."
+		},
+		{
+			"id": "E12-G87",
+			"lb": "5",
+			"track": "gA",
+			"kind": "inhalt",
+			"sub": null,
+			"text": "aktuelle Ereignisse und Entwicklungen, z. B. in Gesellschaft, Politik und digitaler Welt",
+			"lessons": [
+				"e12-topic-current-events"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion Current events and developments trainiert das Verfahren des Nachrichtens: Lernende unterscheiden am Zeitungsleitfaden Behauptung, Bericht und Meinung, verlangen eine zweite unabhängige Quelle, verlangen Datum und Herkunft jeder Zahl und unterscheiden bestätigt, behauptet und offen. Die Recherche der jeweils aktuellen Meldungen bleibt im Unterricht."
+		},
+		{
+			"id": "E12-G88",
+			"lb": "5",
+			"track": "gA",
+			"kind": "inhalt",
+			"sub": null,
+			"text": "Literatur und Medien: ein Roman aus dem 20./21. Jahrhundert als Ganzschrift, ggf. weitere Romane in Auszügen; ein Drama aus dem 20./21. Jahrhundert in Auszügen; ein kurzer Auszug aus dem Werk Shakespeares (z. B. Sonett, Monolog); Gedichte aus verschiedenen Epochen; short stories aus mindestens zwei Räumen der englischsprachigen Welt; mindestens ein Spielfilm, ggf. in Auszügen; ggf. Ausschnitte aus weiteren audiovisuellen Inhalten aller Art",
+			"lessons": [
+				"e12-topic-literature-media"
+			],
+			"status": "supported",
+			"evidence": "Die Lektion Literature and media: novel, drama, film übt die Formanalyse an vier Originalfragmenten: Lernende bestimmen, was Roman, Drama, Sonett und Spielfilm jeweils zeigen, auslassen und dem Publikum zumuten, und begründen eine eigene Lesart an einer Stelle. Das Lesen des ganzen Romans, die Gedichte und der Spielfilm bleiben im Unterricht."
+		},
+		{
+			"id": "E12-E01",
+			"lb": "1.1",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": "Hör- und Hörsehverstehen",
+			"text": "entnehmen einem authentischen Hör- bzw. Hörsehtext die Hauptaussagen oder Einzelinformationen entsprechend der Hör- bzw. Hörseh-Absicht, auch wenn Hintergrundgeräusche oder die Art der Wiedergabe das Verstehen beeinﬂussen.",
+			"lessons": [
+				"e12-listening-gist-detail"
+			],
+			"status": "supported",
+			"evidence": "Im erhöhten Niveau trainiert die Lektion das zweistufige Hören an einem Originalskript mit gezielten Detailfragen; echte Aufnahmen mit Hintergrundgeräuschen bleiben im Unterricht."
+		},
+		{
+			"id": "E12-E02",
+			"lb": "1.1",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": "Hör- und Hörsehverstehen",
+			"text": "kombinieren textinterne Informationen und breites textexternes Wissen und erfassen ggf. die Wirkungsabsicht des Textes.",
+			"lessons": [
+				"e12-listening-stance"
+			],
+			"status": "implemented",
+			"evidence": "Im erhöhten Niveau wird die Wirkungsabsicht ausdrücklich analysiert und mit textexternem Wissen zu Verfahren und Rolle der Sprechenden verbunden."
+		},
+		{
+			"id": "E12-E03",
+			"lb": "1.1",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": "Hör- und Hörsehverstehen",
+			"text": "wenden in Abhängigkeit von der jeweiligen Hör-/Hörseh-Absicht Rezeptionsstrategien an, auch unter Berücksichtigung spezifischer audiovisueller Gestaltungsmittel.",
+			"lessons": [
+				"e12-listening-gist-detail"
+			],
+			"status": "implemented",
+			"evidence": "Im erhöhten Niveau werden Rezeptionsstrategien mit Bezug auf die Hörabsicht begründet und am Skript überprüft, auch mit bewusstem Umgang mit Pausen und Sprecherwechseln."
+		},
+		{
+			"id": "E12-E04",
+			"lb": "1.1",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": "Hör- und Hörsehverstehen",
+			"text": "setzen angemessene Strategien zur Lösung von Verständnisproblemen auch bei unbekanntem, nicht immer erschließbarem Sprachmaterial und größeren Abweichungen von der Standardsprache ein.",
+			"lessons": [
+				"e12-listening-gist-detail"
+			],
+			"status": "implemented",
+			"evidence": "Im erhöhten Niveau übt die Lektion Strategien bei unbekanntem und nicht standardsprachlichem Material, etwa durch Umschreiben, Kontexterschließung und begründetes Überspringen."
+		},
+		{
+			"id": "E12-E05",
+			"lb": "1.1",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": "Hör- und Hörsehverstehen",
+			"text": "erfassen und deuten Stimmungen, implizite Einstellungen oder Beziehungen zwischen Sprechenden.",
+			"lessons": [
+				"e12-listening-stance"
+			],
+			"status": "supported",
+			"evidence": "Implizite Einstellungen und Beziehungen zwischen Sprechenden werden an Beispielen geübt; ihre Wahrnehmung im Originalgespräch bleibt im Unterricht."
+		},
+		{
+			"id": "E12-E06",
+			"lb": "1.1",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": "Hör- und Hörsehverstehen",
+			"text": "beziehen gehörte und gesehene Informationen auch zu spezifischen thematischen Aspekten aufeinander und verstehen und deuten diese in ihrem kulturellen Zusammenhang.",
+			"lessons": [
+				"e12-listening-stance"
+			],
+			"status": "supported",
+			"evidence": "Die Verknüpfung von Gehörtem und Gesehenem wird an einem Beispiel geübt und auf ein Thema bezogen; die authentische Hörseh-Aufnahme bleibt im Unterricht."
+		},
+		{
+			"id": "E12-E07",
+			"lb": "1.1",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": "Hör- und Hörsehverstehen",
+			"text": "erschließen komplexe Hör- und Hörsehtexte auch zu unvertrauten Themen.",
+			"lessons": [
+				"e12-listening-implicit"
+			],
+			"status": "supported",
+			"evidence": "Die Lektion erschließt implizite Information an einem anspruchsvollen Originalskript; unvertraute Themen in authentischen Aufnahmen bleiben im Unterricht."
+		},
+		{
+			"id": "E12-E08",
+			"lb": "1.1",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": "Hör- und Hörsehverstehen",
+			"text": "erkennen implizite Informationen, ordnen diese ein, analysieren und interpretieren diese bezüglich ihrer Wirkung umfassend.",
+			"lessons": [
+				"e12-listening-implicit"
+			],
+			"status": "implemented",
+			"evidence": "Implizite Information wird an Auslassungen, Wiederholungen, Ellipsen und Themenwechseln erkannt, eingeordnet und in ihrer Wirkung umfassend analysiert."
+		},
+		{
+			"id": "E12-E09",
+			"lb": "1.1",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": "Hör- und Hörsehverstehen",
+			"text": "verstehen Hör- und Hörsehtexte, auch wenn schnell gesprochen oder nicht Standardsprache verwendet wird.",
+			"lessons": [
+				"e12-listening-implicit"
+			],
+			"status": "supported",
+			"evidence": "Der Umgang mit schnellem und informellem Sprechen wird im Material vorgeführt und geübt; die authentische Aufnahme mit realem Sprechtempo bleibt im Unterricht."
+		},
+		{
+			"id": "E12-E10",
+			"lb": "1.1",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": "Leseverstehen",
+			"text": "erschließen selbständig komplexe, anspruchsvolle und auch längere authentische Texte unterschiedlicher Textsorten und Entstehungszeiten auch zu wenig vertrauten und abstrakteren Themen.",
+			"lessons": [
+				"e12-reading-strategies"
+			],
+			"status": "implemented",
+			"evidence": "Im erhöhten Niveau erschließt die Lektion denselben komplexen Originaltext mit selbst gewählten Techniken und begründetem Vorgehen."
+		},
+		{
+			"id": "E12-E11",
+			"lb": "1.1",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": "Leseverstehen",
+			"text": "erkennen und schätzen explizite und implizite Aussagen von komplexen Texten sowie deren Wirkungspotenzial ein und analysieren ihre Wirkungsabsicht.",
+			"lessons": [
+				"e12-reading-implicit"
+			],
+			"status": "implemented",
+			"evidence": "Im erhöhten Niveau werden explizite und implizite Aussagen getrennt geschätzt und die Wirkungsabsicht umfassend analysiert."
+		},
+		{
+			"id": "E12-E12",
+			"lb": "1.1",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": "Leseverstehen",
+			"text": "wählen Texte und Textteile mit Bezug auf ein spezifisches Leseziel selbständig und begründet aus.",
+			"lessons": [
+				"e12-reading-strategies"
+			],
+			"status": "implemented",
+			"evidence": "Im erhöhten Niveau werden Textteile für ein Leseziel selbständig und begründet ausgewählt; die Auswahl wird anschließend überprüft."
+		},
+		{
+			"id": "E12-E13",
+			"lb": "1.1",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": "Leseverstehen",
+			"text": "wenden der Leseabsicht entsprechende Rezeptionsstrategien selbständig und souverän an.",
+			"lessons": [
+				"e12-reading-strategies"
+			],
+			"status": "implemented",
+			"evidence": "Im erhöhten Niveau wenden die Lernenden dem Leseziel entsprechende Strategien selbständig an und kontrollieren sie am Text."
+		},
+		{
+			"id": "E12-E14",
+			"lb": "1.1",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": "Leseverstehen",
+			"text": "erfassen die Hauptaussagen und deren unterstützende sprachliche und/oder inhaltliche Einzelinformationen und ordnen diese in einen größeren Zusammenhang ein.",
+			"lessons": [
+				"e12-reading-strategies"
+			],
+			"status": "implemented",
+			"evidence": "Im erhöhten Niveau werden Hauptaussagen und unterstützende Einzelinformationen erfasst und in einen größeren Zusammenhang eingeordnet."
+		},
+		{
+			"id": "E12-E15",
+			"lb": "1.1",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": "Leseverstehen",
+			"text": "erkennen die inhaltliche Struktur von komplexen Texten und erfassen und analysieren dabei detailliert Gestaltungsmerkmale in ihrer Funktion und Wirkung.",
+			"lessons": [
+				"e12-reading-implicit"
+			],
+			"status": "implemented",
+			"evidence": "Im erhöhten Niveau wird die Textstruktur detailliert erfasst und jedes Gestaltungsmerkmal in Funktion und Wirkung analysiert."
+		},
+		{
+			"id": "E12-E16",
+			"lb": "1.1",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": "Leseverstehen",
+			"text": "erkennen und analysieren umfassend die Absicht und Wirkung von Texten in deren zielkulturellen Zusammenhängen.",
+			"lessons": [
+				"e12-reading-implicit"
+			],
+			"status": "supported",
+			"evidence": "Die umfassende Analyse von Absicht und Wirkung im zielkulturellen Zusammenhang wird vorbereitet; die Vertiefung mit authentischen Texten bleibt im Unterricht."
+		},
+		{
+			"id": "E12-E17",
+			"lb": "1.1",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": "Leseverstehen",
+			"text": "beziehen mehrfach kodierte Texte und Textteile, z. B. in Werbeanzeigen, Plakaten, Flugblättern, aufeinander, erkennen diese in ihrer Einzel- und Gesamtaussage, analysieren sie umfassend und bewerten sie differenziert.",
+			"lessons": [
+				"e12-reading-multimodal"
+			],
+			"status": "implemented",
+			"evidence": "Im erhöhten Niveau werden die Codes des Flugblatts einzeln analysiert und die Gesamtaussage differenziert bewertet."
+		},
+		{
+			"id": "E12-E18",
+			"lb": "1.1",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": "Sprechen",
+			"text": "führen ein flüssiges, auch spontanes, sprachlich korrektes sowie adressatengerechtes und situationsangemessenes Gespräch in der Fremdsprache.",
+			"lessons": [
+				"e12-speaking-conversation"
+			],
+			"status": "supported",
+			"evidence": "Im erhöhten Niveau wird ein flüssiges, spontanes Gespräch mit Rollenkarten geübt; das echte Gespräch bleibt im Unterricht."
+		},
+		{
+			"id": "E12-E19",
+			"lb": "1.1",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": "Sprechen",
+			"text": "wenden ein sehr breites Spektrum an verbalen und nicht-verbalen Gesprächskonventionen situationsangemessen an, um z. B. ein Gespräch oder eine Diskussion zu eröffnen, auf Aussagen anderer Sprecherinnen und Sprecher einzugehen, sich auf Gesprächspartnerinnen und -partner einzustellen und ein Gespräch zu beenden.",
+			"lessons": [
+				"e12-speaking-conversation"
+			],
+			"status": "supported",
+			"evidence": "Ein breites Spektrum an Gesprächskonventionen wird im Unterrichtsspiel geübt; die Anwendung auf reale Gesprächspartner bleibt im Unterricht."
+		},
+		{
+			"id": "E12-E20",
+			"lb": "1.1",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": "Sprechen",
+			"text": "setzen ein sehr breites Spektrum angemessener kommunikativer Strategien bewusst ein, um mit Nichtverstehen und Missverständnissen souverän umzugehen.",
+			"lessons": [
+				"e12-speaking-conversation"
+			],
+			"status": "implemented",
+			"evidence": "Im erhöhten Niveau werden kommunikative Strategien gegen Missverständnisse ausgewählt und begründet eingesetzt, etwa Wiederholung, Umschreiben und kurze Bestätigung."
+		},
+		{
+			"id": "E12-E21",
+			"lb": "1.1",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": "Sprechen",
+			"text": "beteiligen sich eigeninitiativ an Diskussionen zu vertrauten, nicht vertrauten sowie abstrakten Themen, reagieren souverän auf differenzierte Äußerungen anderer und vertreten eigene Positionen differenziert und überzeugend.",
+			"lessons": [
+				"e12-speaking-discussion"
+			],
+			"status": "supported",
+			"evidence": "Im erhöhten Niveau bereitet die Lektion eigeninitiatives Reagieren auf differenzierte Äußerungen vor; die reale Diskussion bleibt im Unterricht."
+		},
+		{
+			"id": "E12-E22",
+			"lb": "1.1",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": "Sprechen",
+			"text": "drücken persönliche Meinungen in informellen und formellen Situationen unter Beachtung kultureller Gesprächskonventionen überzeugend aus und begründen diese stringent.",
+			"lessons": [
+				"e12-speaking-discussion"
+			],
+			"status": "supported",
+			"evidence": "Im erhöhten Niveau werden stringente Begründungen mit Formulierungshilfen vorbereitet; die mündliche Umsetzung in der Diskussion bleibt im Unterricht."
+		},
+		{
+			"id": "E12-E23",
+			"lb": "1.1",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": "Sprechen",
+			"text": "nehmen zu aktuell wie generell bedeutsamen Sachverhalten in Gesprächen oder Diskussionen differenziert und überzeugend Stellung und formulieren ggf. verschiedene Positionen sprachlich differenziert und mühelos.",
+			"lessons": [
+				"e12-speaking-discussion"
+			],
+			"status": "supported",
+			"evidence": "Im erhöhten Niveau wird ein differenziertes Stellungnehmen zu bedeutsamen Sachverhalten geübt; die Position im echten Gespräch bleibt im Unterricht."
+		},
+		{
+			"id": "E12-E24",
+			"lb": "1.1",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": "Sprechen",
+			"text": "stellen Sachverhalte bezogen auf ein äußerst breites Spektrum von Vorgängen des Alltags sowie Themen fachlichen, persönlichen und kulturellen Interesses strukturiert dar und kommentieren diese ggf. differenziert.",
+			"lessons": [
+				"e12-speaking-discussion"
+			],
+			"status": "supported",
+			"evidence": "Im erhöhten Niveau werden Sachverhalte aus Alltag und kulturellen Interessen strukturiert dargestellt; die mündliche Diskussion mit der Gruppe bleibt im Unterricht."
+		},
+		{
+			"id": "E12-E25",
+			"lb": "1.1",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": "Sprechen",
+			"text": "geben sehr klare, überzeugende und differenzierte Begründungen bzw. Erläuterungen für Meinungen, Pläne oder Handlungen.",
+			"lessons": [
+				"e12-speaking-discussion"
+			],
+			"status": "implemented",
+			"evidence": "Im erhöhten Niveau werden sehr klare Begründungen zu Meinungen, Plänen und Handlungen schriftlich entwickelt und überprüft."
+		},
+		{
+			"id": "E12-E26",
+			"lb": "1.1",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": "Sprechen",
+			"text": "stellen komplexe nicht-literarische und literarische, auch mediale Textvorlagen sprachlich gewandt und durchweg kohärent vor und heben dabei wesentliche Punkte und relevante unterstützende Details differenziert und überzeugend hervor.",
+			"lessons": [
+				"e12-speaking-presentation"
+			],
+			"status": "supported",
+			"evidence": "Im erhöhten Niveau wird eine komplexe Textvorlage kohärent aufgebaut und geübt; das Vortragen vor Publikum bleibt im Unterricht."
+		},
+		{
+			"id": "E12-E27",
+			"lb": "1.1",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": "Sprechen",
+			"text": "planen im Kontext komplexer Aufgabenstellungen effizient eigene mündliche Textproduktionen, z. B. Vorträge, Reden, Teile von Reportagen und Kommentare, tragen diese adressatengerecht vor und nutzen überzeugende Vortrags- und (auch digitale) Präsentationsstrategien.",
+			"lessons": [
+				"e12-speaking-presentation"
+			],
+			"status": "implemented",
+			"evidence": "Im erhöhten Niveau wird die Planung komplexer mündlicher Textproduktionen mit überzeugenden Präsentationsstrategien geübt und überprüft."
+		},
+		{
+			"id": "E12-E28",
+			"lb": "1.1",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": "Sprechen",
+			"text": "tragen eine Präsentation sehr klar strukturiert, ﬂüssig und souverän vor, weichen ggf. spontan vom vorbereiteten Text ab und gehen auf Nachfragen zum Thema flexibel ein.",
+			"lessons": [
+				"e12-speaking-agile"
+			],
+			"status": "supported",
+			"evidence": "Die Lektion bereitet Antworten auf unerwartete Nachfragen vor und trainiert das spontane Abweichen; der Vortrag mit echten Nachfragen bleibt im Unterricht."
+		},
+		{
+			"id": "E12-E29",
+			"lb": "1.1",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": "Schreiben",
+			"text": "planen Schreibprozesse durchgängig selbständig, setzen sie sprachlich korrekt sowie durchgängig adressatengerecht um und reflektieren in allen Phasen darüber.",
+			"lessons": [
+				"e12-writing-process"
+			],
+			"status": "implemented",
+			"evidence": "Über alle drei Phasen der Lektion e12-writing-process hinweg verlangt die App eine eigene Entscheidung: Plan, Rohtext, zwei Überarbeitungsdurchgänge und am Ende zwei notierte Änderungen mit Begründung. Das Feedback einer Lehrkraft auf diese Reflexion bleibt im Unterricht."
+		},
+		{
+			"id": "E12-E30",
+			"lb": "1.1",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": "Schreiben",
+			"text": "verfassen komplexere Texte zu einem breiten Spektrum von Themen des fachlichen und persönlichen Interesses in formeller oder persönlich-informeller Sprache, wobei sie aus einem erweiterten Spektrum eine Textsorte auswählen und dabei die Konventionen der jeweiligen Textsorte situations- und adressatengerecht beachten.",
+			"lessons": [
+				"e12-writing-process"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion e12-writing-focus verbindet die Textsorte Elternbrief mit der Transformation eines flachen Entwurfs zu einem gelenkten Text und prüft Satzbau, Register und Anordnung; e12-mediation-purpose tritt die Textsorte E-Mail mit Register und Adressatenbezug hinzu. Texte für reale Empfänger bleiben in der Klasse."
+		},
+		{
+			"id": "E12-E31",
+			"lb": "1.1",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": "Schreiben",
+			"text": "vermitteln Informationen strukturiert, kohärent, klar und prägnant.",
+			"lessons": [
+				"e12-writing-process"
+			],
+			"status": "implemented",
+			"evidence": "Der Kommentar zur Umfragetabelle in e12-writing-noncontinuous folgt einem festen Muster aus Überblick, Vergleich und Kommentar, und die Werkstatt zwingt zur Auswahl der zwei wichtigsten Gruppen statt zur Wiedergabe aller Werte. Das Kürzen auf eine vorgegebene Länge bleibt mit der Lehrkraft im Unterricht."
+		},
+		{
+			"id": "E12-E32",
+			"lb": "1.1",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": "Schreiben",
+			"text": "setzen sich argumentativ, differenziert und nuanciert mit unterschiedlichen Positionen auseinander.",
+			"lessons": [
+				"e12-writing-argument"
+			],
+			"status": "implemented",
+			"evidence": "In e12-writing-argument entscheidet die Aufgabe ausdrücklich zwischen stärkerem und schwächerem Argument, verlangt eine begründete Gewichtung und eine ausdrücklich genannte Grenze der eigenen Position; die Musterlösung zeigt die Antwort auf das stärkste Gegenargument. Die Rolle im Planspiel mit Gegnern bleibt Unterrichtsarbeit."
+		},
+		{
+			"id": "E12-E33",
+			"lb": "1.1",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": "Schreiben",
+			"text": "verfassen komplexere Texte zu literarischen und nicht-literarischen Textvorlagen.",
+			"lessons": [
+				"e12-writing-text-based"
+			],
+			"status": "implemented",
+			"evidence": "In e12-writing-text-based verlangt die Transferaufgabe einen Bezugstext mit eigener Position, ausgewählten Details und einer eigenen Sicht; in e12-writing-creative tritt die Fortsetzung eines literarischen Textes mit gleichem Erzähler und gleicher Zeitform hinzu. Die Auseinandersetzung mit einem längeren Originalroman bleibt im Unterricht."
+		},
+		{
+			"id": "E12-E34",
+			"lb": "1.1",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": "Schreiben",
+			"text": "verfassen eigene kreative, ideenreich ausgearbeitete Texte, ggf. in Anbindung an eine Textvorlage.",
+			"lessons": [
+				"e12-writing-creative"
+			],
+			"status": "implemented",
+			"evidence": "Die Transferaufgabe in e12-writing-creative verlangt eine Fortsetzung von etwa zweihundert Wörtern, die eine offene Stelle im Ausgangstext konkretisiert, Erzähler und Zeitform beibehält und mit einem wirksamen Schluss endet. Das Schreiben eines längeren eigenen Werks mit Begleitung bleibt im Unterricht."
+		},
+		{
+			"id": "E12-E35",
+			"lb": "1.1",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": "Schreiben",
+			"text": "verwenden ein erweitertes Spektrum von Textsorten zielorientiert und situationsangemessen in eigenen Textproduktionen und beachten dabei die Konventionen der jeweiligen Textsorte durchgängig.",
+			"lessons": [
+				"e12-writing-process"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion e12-mediation-purpose zeigt mit E-Mail und Gliederung zwei Textsorten im selben Format und lässt die Auswahl nach Zweck und Adressat entscheiden, e12-writing-focus prüft dieselbe Entscheidung am Elternbrief. Die Textsorte im eigenen Fachprojekt wird mit der Lehrkraft festgelegt."
+		},
+		{
+			"id": "E12-E36",
+			"lb": "1.1",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": "Schreiben",
+			"text": "schreiben diskontinuierliche Vorlagen in kontinuierliche Texte um bzw. beschreiben diskontinuierliche Vorlagen genau, analysieren sie umfassend und kommentieren sie.",
+			"lessons": [
+				"e12-writing-noncontinuous"
+			],
+			"status": "implemented",
+			"evidence": "Die Aufgaben der Lektion e12-writing-noncontinuous verlangen, alle Gruppen mit Werten zu nennen, zwei ähnlich große Gruppen zu vergleichen und die Auffälligkeit mit Zahlen zu benennen, bevor der Kommentar eine begründete Empfehlung formuliert. Die Arbeit mit amtlichen Statistiken bleibt im Unterricht."
+		},
+		{
+			"id": "E12-E37",
+			"lb": "1.1",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": "Schreiben",
+			"text": "beachten bei der Textgestaltung verschiedene funktionale Gesichtspunkte durchgängig, z. B. Leserlenkung und Fokussierung, und setzen ggf. entsprechende sprachliche und stilistische Mittel wirksam ein.",
+			"lessons": [
+				"e12-writing-focus"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion e12-writing-focus lässt einen bewusst flachen Entwurf in einen gelenkten Text überführen; die Aufgaben verlangen eine begründete Reihenfolge, ein Mittel der Fokussierung wie Satzbau oder Satzlänge und genau einen hervorgehobenen Punkt. Die Auswahl der Angaben für ein echtes Publikum bleibt mit der Lehrkraft abzustimmen."
+		},
+		{
+			"id": "E12-E38",
+			"lb": "1.1",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": "Schreiben",
+			"text": "transformieren komplexere literarische und nicht-literarische Textvorlagen.",
+			"lessons": [
+				"e12-writing-focus"
+			],
+			"status": "supported",
+			"evidence": "Die Lektion e12-writing-focus übt die Transformation einer nicht-literarischen Vorlage: Aus dem flachen Entwurf eines Elternbriefs wird ein gelenkter Text, Anordnung, Satzbau und Register ändern sich, die Fakten bleiben. Die Transformation komplexerer literarischer Vorlagen bleibt in der Textanalyse im Unterricht."
+		},
+		{
+			"id": "E12-E39",
+			"lb": "1.1",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": "Sprachmittlung",
+			"text": "übertragen mündlich und schriftlich zusammenfassend und klar strukturiert sowie adressatengerecht und situationsangemessen Informationen aus authentischen mündlichen oder schriftlichen Texten, auch zu komplexeren und ggf. abstrakten Themen, für einen bestimmten Zweck vom Deutschen ins Englische.",
+			"lessons": [
+				"e12-mediation-purpose"
+			],
+			"status": "supported",
+			"evidence": "Die Transferaufgabe der Lektion e12-mediation-purpose verlangt eine englische E-Mail von etwa hundertachtzig Wörtern für eine Partnerschule in England, mit Handlung und Frist zuerst sowie mit Kostenangaben und erstem Abend für die Familien. Die mündliche Variante der Sprachmittlung bleibt Unterrichtsarbeit."
+		},
+		{
+			"id": "E12-E40",
+			"lb": "1.1",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": "Sprachmittlung",
+			"text": "setzen interkulturelle Kompetenz und ein breites Repertoire kommunikativer Strategien zielgerichtet und sicher ein, um adressatenrelevante Inhalte und Absichten zu vermitteln.",
+			"lessons": [
+				"e12-mediation-purpose"
+			],
+			"status": "supported",
+			"evidence": "Die Lektion e12-mediation-strategies übt Paraphrase, Umschreibung, Beispiel und präzise Rückfrage in Notfallkarten und in einem Rollenspiel mit zwei Rückfragen. Dass die Strategien in einem echten Gespräch sicher greifen, zeigt sich erst im Unterricht mit englischsprachigen Partnerinnen und Partnern."
+		},
+		{
+			"id": "E12-E41",
+			"lb": "1.1",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": "Sprachmittlung",
+			"text": "gehen bei der Vermittlung von Informationen ggf. geschickt und differenziert auf Nachfragen ein.",
+			"lessons": [
+				"e12-mediation-strategies"
+			],
+			"status": "supported",
+			"evidence": "Die Aufgaben der Lektion e12-mediation-strategies verlangen für beide Rückfragen eine Antwort aus dem Ausgangstext, mindestens eine Paraphrase und an einer unklaren Stelle eine präzise Rückfrage, statt zu raten. Das differenzierte Eingehen auf Nachfragen im echten Austausch bleibt im Unterricht."
+		},
+		{
+			"id": "E12-E42",
+			"lb": "1.1",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": "Sprachmittlung",
+			"text": "übertragen sinngemäß sowie adressatengerecht und situationsangemessen komplexere Inhalte unter effizienter Nutzung von (digitalen) Hilfsmitteln, wie z. B. (Online-)Wörterbüchern, durch Kompensationsstrategien, wie z. B. Paraphrasieren, und ggf. adäquate Nutzung von Gestik und Mimik.",
+			"lessons": [
+				"e12-mediation-strategies"
+			],
+			"status": "supported",
+			"evidence": "Die Transferaufgabe der Lektion e12-mediation-strategies verlangt zwei mündliche Antworten mit Paraphrase und präziser Rückfrage, also ein bewusstes Kompensieren ohne erfundene Wörter. Die effiziente Nutzung digitaler Hilfsmittel im Gespräch bleibt Unterrichtsarbeit."
+		},
+		{
+			"id": "E12-E43",
+			"lb": "1.1",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": "Sprachmittlung",
+			"text": "fügen für das Verstehen erforderliche, auch kulturspezifische, Erläuterungen gewandt hinzu.",
+			"lessons": [
+				"e12-mediation-ea-bridge"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion e12-mediation-ea-bridge lässt die kulturellen Lücken im deutschen Text markieren und je mit einer kurzen englischen Erklärung schließen, die in den Fließtext passt und keine Aussage des Ausgangstextes verändert. Die mündliche Erläuterung vor einem Publikum bleibt im Unterricht."
+		},
+		{
+			"id": "E12-E44",
+			"lb": "1.1",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": "Sprachmittlung",
+			"text": "gehen zur Bewältigung der Sprachmittlung kreativ bzw. durchgängig eigenständig mit den beteiligten Sprachen um, indem sie sich von den sprachlichen Formulierungen der Ausgangstexte lösen und gleichzeitig den zu mittelnden Aussagen des Ausgangstextes treu bleiben.",
+			"lessons": [
+				"e12-mediation-ea-bridge"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion e12-mediation-ea-bridge verlangt, den deutschen Text in eigenen englischen Sätzen neu zu bauen, dabei jede Aussage zu erhalten und nur eine kulturelle Lücke zu erklären; die Notizaufgabe zeigt eine bewusst umformulierte Stelle. Der Umfang, den eine große Übertragung verlangt, bleibt im Unterricht."
+		},
+		{
+			"id": "E12-E45",
+			"lb": "1.2",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "nutzen einen umfangreichen allgemeinen und thematischen Wortschatz sowie einen breiten Funktions- und Interpretationswortschatz sicher und flexibel, kompensieren auftretende lexikalische Lücken geschickt und verwenden verschiedene Mittel der Textverknüpfung angemessen.",
+			"lessons": [
+				"e12-vocabulary-register"
+			],
+			"status": "implemented",
+			"evidence": "Auf erhöhtem Niveau trainiert die Lektion e12-vocabulary-register denselben Wortschatz differenzierter: Sie verlangt in der Schreibaufgabe ein durchgehend formelles Register gegenüber einer Lehrkraft und die Kompensation eines fehlenden Wortes durch Beschreibung statt durch Erfindung, sodass Wortwahl und Register zum Adressaten passen."
+		},
+		{
+			"id": "E12-E46",
+			"lb": "1.2",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "verwenden ihre lexikalischen Bestände kontextorientiert, vernetzt sowie idiomatisch, wobei sie sich des Registers und wichtiger Konnotationen bewusst sind, und setzen dabei auch Wörter und Wendungen aus dem Bereich mündlicher Sprachverwendung situations- und adressatengerecht ein.",
+			"lessons": [
+				"e12-vocabulary-register"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion e12-vocabulary-register vertieft die Konnotation über den Vergleich dreier Register und über die Unterscheidung von neutralen und bewertenden Wörtern, und die Transferaufgabe verlangt eine idiomatische, adressatengerechte Formulierung in einer echten Anfrage. Die Anwendung in spontanen Gesprächssituationen bleibt im Unterricht."
+		},
+		{
+			"id": "E12-E47",
+			"lb": "1.2",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "nutzen ein gefestigtes Repertoire vielfältiger grammatikalischer Strukturen für die Realisierung ihrer Sprech- und Schreibabsichten.",
+			"lessons": [
+				"e12-grammar-review"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion e12-grammar-review vertieft die Strukturen auf erhöhtem Niveau durch die Analyse komplexer Sätze und eine Transferaufgabe, die eine zurückgetaktete indirekte Rede, eine Perfektform, eine Modalperfektform und eine Inversion in einem zusammenhängenden Bericht verlangt. Die freie mündliche Umsetzung bleibt Unterricht."
+		},
+		{
+			"id": "E12-E48",
+			"lb": "1.2",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "wiederholen, vertiefen und erweitern nach Bedarf, v. a.: Zeitenfolge Aspekte in allen Zeitstufen Inversion nach only, hardly, never infinite Konstruktionen Modalverben subjunctive",
+			"lessons": [
+				"e12-grammar-review",
+				"e12-language-ea-subjunctive"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion e12-grammar-review deckt alle im Lehrplan genannten Strukturen ab, und die zusätzliche Lektion e12-language-ea-subjunctive führt auf erhöhtem Niveau den Subjunctive ein: feste Formeln wie if I were you, Vorschläge nach suggest, insist und propose mit der Basisform, unreale Bedingungen mit were sowie eine Abstufung der Vorschlagsstärke von I would suggest bis I insist."
+		},
+		{
+			"id": "E12-E49",
+			"lb": "1.2",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "greifen auf ein gefestigtes Repertoire typischer, situationsadäquater Intonationsmuster zurück, zeigen eine klar verständliche, flüssige Aussprache und bringen dadurch auch Bedeutungsnuancen zum Ausdruck.",
+			"lessons": [
+				"e12-intonation-varieties"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion e12-intonation-varieties verlangt auf erhöhtem Niveau, den Tonfall für Regel, Begründung und Beispiel getrennt zu planen, zwischen Fallen und Steigen zu wechseln und die Begründung mitzuliefern. Die flüssige, klar verständliche Umsetzung wird in einer einminütigen Sprechaufgabe mit Sprechnotizen trainiert."
+		},
+		{
+			"id": "E12-E50",
+			"lb": "1.2",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "gehen mit repräsentativen Varietäten der Zielsprache um, auch wenn nicht durchgehend klar artikuliert gesprochen wird.",
+			"lessons": [
+				"e12-intonation-varieties"
+			],
+			"status": "supported",
+			"evidence": "Die Lektion e12-intonation-varieties zeigt, wie sich britische und regionale Sprecherinnen voneinander unterscheiden, und trainiert das Verstehen fremder Varietäten sowie Strategien des Nachfragens. Der Umgang mit repräsentativen Varietäten in echten Begegnungen mit Sprecherinnen und Sprechern verschiedener Herkunft kann die App nicht leisten und bleibt im Unterricht."
+		},
+		{
+			"id": "E12-E51",
+			"lb": "1.2",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "nutzen ihre erweiterten Kenntnisse zu den Regelmäßigkeiten der Orthographie und Zeichensetzung sicher und verwenden ihren produktiven Wortschatz idiomatisch.",
+			"lessons": [
+				"e12-orthography-emotion"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion e12-orthography-emotion lässt auf erhöhtem Niveau nicht nur einen Einzelfehler, sondern nachgestellte Redaktionsfehler korrigieren und begründet jede Korrektur mit der Regel; zusätzlich muss die korrigierte Fassung die Aussage der Vorlage erhalten. Damit wird die Zeichensetzung sicher angewendet, nicht nur erkannt."
+		},
+		{
+			"id": "E12-E52",
+			"lb": "1.2",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "identifizieren emotional markierte Sprache, schätzen sie ein und reagieren angemessen auf emotionale Äußerungen und drücken Emotionen und Zwischentöne selbst adäquat aus.",
+			"lessons": [
+				"e12-orthography-emotion"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion e12-orthography-emotion lässt emotional markierte Sprache erkennen und im erhöhten Niveau selbst ausdrücken: Die Transferaufgabe verlangt eine begeisterte und eine kritische Passage, deren unterschiedliche Gefühlslage in Wortwahl und Zeichensetzung sichtbar wird, und eine sachliche, freundliche Reaktion auf einen kritischen Kommentar."
+		},
+		{
+			"id": "E12-E53",
+			"lb": "2",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "wenden ihr breit gefächertes Orientierungswissen über die Zielkulturen in vielfältigen Situationen an, u. a. auch in internationalen Begegnungssituationen.",
+			"lessons": [
+				"e12-intercultural-orientation"
+			],
+			"status": "supported",
+			"evidence": "Im erhöhten Aniveau nutzt die Lektion Use what you know ein breiter gefächertes Orientierungswissen: Sie vergleicht Register in drei Situationen, arbeitet mit einem Muster für eine flexible Formulierung und prüft die eigene Annahme. Die Begegnungssituation selbst bleibt im Unterricht."
+		},
+		{
+			"id": "E12-E54",
+			"lb": "2",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "wenden ihr Wissen über Kommunikation sicher und flexibel an und beziehen fremdsprachige Konventionen souverän mit ein, u. a. zur Signalisierung von Distanz und Nähe.",
+			"lessons": [
+				"e12-intercultural-orientation"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion Use what you know lässt Lernende fremdsprachige Konventionen souverän einbeziehen: Sie wählen die Form, erklären die Distanz oder Nähe und passen sie flexibel an eine neue Umgebung an. Die Überprüfung dieser Sicherheit in der echten Begegnung bleibt im Unterricht."
+		},
+		{
+			"id": "E12-E55",
+			"lb": "2",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "erkennen und analysieren ihre Wahrnehmungen und (Vor-)Urteile selbständig, hinterfragen diese kritisch, relativieren sie und revidieren sie gegebenenfalls.",
+			"lessons": [
+				"e12-intercultural-perspectives"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion Change perspective, check assumptions verlangt im erhöhten Niveau eine selbständige Analyse der eigenen Wahrnehmung: Lernende begründen ihre erste Lesart, benennen die Annahme und revidieren sie am Text. Die Reflexion im Gespräch bleibt im Unterricht."
+		},
+		{
+			"id": "E12-E56",
+			"lb": "2",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "vollziehen bewusst einen Perspektivenwechsel, erkennen verschiedene Perspektiven sicher, vergleichen und wägen diese kritisch ab.",
+			"lessons": [
+				"e12-intercultural-perspectives"
+			],
+			"status": "implemented",
+			"evidence": "In Change perspective, check assumptions vollziehen Lernende den Perspektivenwechsel bewusst: Sie suchen die Gegenperspektive, vergleichen sie kritisch mit der eigenen Deutung und formulieren ein begründetes Urteil. Die mündliche Abwägung in der Gruppe bleibt im Unterricht."
+		},
+		{
+			"id": "E12-E57",
+			"lb": "2",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "erkennen Werte, Haltungen und Einstellungen ihrer zielsprachigen Kommunikationspartnerinnen und -partner sicher, verstehen diese unter Berücksichtigung des fremdkulturellen Hintergrundes, ordnen sie reflektiert ein und reagieren ggf. angemessen.",
+			"lessons": [
+				"e12-intercultural-values"
+			],
+			"status": "supported",
+			"evidence": "Im erhöhten Aniveau ordnen Lernende in Read values and human rights die Werte sicher ein, verstehen sie im fremdkulturellen Hintergrund und reagieren in der schriftlichen Antwort angemessen auf die Haltung der Gesprächspartner. Die Begegnung mit echten Gesprächspartnern bleibt im Unterricht."
+		},
+		{
+			"id": "E12-E58",
+			"lb": "2",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "erfassen fremdsprachige Texte und Diskurse in ihrer fremdkulturellen Dimension mühelos und bewusst, deuten und bewerten sie.",
+			"lessons": [
+				"e12-intercultural-discourses"
+			],
+			"status": "implemented",
+			"evidence": "Im erhöhten Aniveau erfassen Lernende in Read texts in their cultural dimension den fremdkulturellen Diskurs bewusst, deuten die Ritualregel und bewerten, wie die Beteiligten die Szene deuten. Der Text wird in der Klasse gemeinsam gelesen, die Vorbereitung bleibt in der App."
+		},
+		{
+			"id": "E12-E59",
+			"lb": "2",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "reflektieren fremde und eigene Werte, Haltungen und Einstellungen kritisch und ordnen sie im Hinblick auf international gültige Konventionen (z. B. die Menschenrechte) sicher ein.",
+			"lessons": [
+				"e12-intercultural-values"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion Read values and human rights reflektiert fremde und eigene Werte kritisch, ordnet sie anhand der Menschenrechtserklärung ein und lässt Lernende ihre eigene Haltung formulieren und begründen. Die Auseinandersetzung im Klassenverband bleibt im Unterricht."
+		},
+		{
+			"id": "E12-E60",
+			"lb": "2",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "nutzen ihr strategisches Wissen, um Missverständnisse und sprachlich-kulturell bedingte Konﬂiktsituationen souverän zu erkennen und zu klären bzw. im Vorfeld zu vermeiden.",
+			"lessons": [
+				"e12-intercultural-discourses"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion Read texts in their cultural dimension bereitet das Vermeiden vor: Lernende erkennen den Konflikt, schreiben Regeln für künftige Gäste und planen eine Formulierung, die beide Lesarten trägt. Die Klärung in einer echten Begegnung bleibt im Unterricht."
+		},
+		{
+			"id": "E12-E61",
+			"lb": "2",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "lassen sich trotz des Wissens um die eigenen begrenzten kommunikativen Mittel auf interkulturelle Kommunikationssituationen ein, reﬂektieren ihr eigenes sprachliches Verhalten in seiner Wirkung kritisch und bewerten es sicher.",
+			"lessons": [
+				"e12-intercultural-encounters"
+			],
+			"status": "supported",
+			"evidence": "Im erhöhten Aniveau lässt die Lektion Stay open in real encounters Lernende trotz begrenzter Mittel in die Situation einsteigen, eine Klärungsfrage formulieren und die Wirkung des eigenen sprachlichen Verhaltens kritisch bewerten. Die Begegnung selbst bleibt im Unterricht."
+		},
+		{
+			"id": "E12-E62",
+			"lb": "2",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "agieren auch in für sie interkulturell herausfordernden Situationen reﬂektiert und souverän, indem sie sprachlich und kulturell Fremdes auf den jeweiligen Hintergrund beziehen und sich konstruktiv-kritisch damit auseinandersetzen.",
+			"lessons": [
+				"e12-intercultural-encounters"
+			],
+			"status": "supported",
+			"evidence": "Die Lektion Stay open in real encounters bereitet souveränes Handeln vor: Lernende setzen sich konstruktiv-kritisch mit kulturell Fremdem auseinander und üben die mündliche Reflexion mit Notizen statt mit abgelesenem Text. Die konfrontative Begegnung bleibt im Unterricht."
+		},
+		{
+			"id": "E12-E63",
+			"lb": "3",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "verstehen sprachlich und inhaltlich komplexe, literarische und nicht-literarische Texte aus einem sehr breiten Themenspektrum auch in ihren nicht expliziten Aussagen und fassen sie strukturiert sowie zielgerichtet zusammen.",
+			"lessons": [
+				"e12-texts-summary"
+			],
+			"status": "implemented",
+			"evidence": "Für das erhöhte Anforderungsniveau bietet die Lektion zusätzlich eine Transferaufgabe, in der die nicht explizite Aussage als eigene Formulierung wiedergegeben und der Text als Quelle behandelt werden muss; Bewertung nach genau drei Kriterien. Das Prüfungsgespräch über Vollständigkeit bleibt Unterricht."
+		},
+		{
+			"id": "E12-E64",
+			"lb": "3",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "analysieren und deuten mithilfe fundierten sprachlichen, inhaltlichen sowie textsortenspezifischen und ggf. stilistisch-rhetorischen Wissens literarische und nicht-literarische Texte aufgabenbezogen und belegen die gewonnenen Aussagen präzise und umfassend am Text.",
+			"lessons": [
+				"e12-texts-analysis"
+			],
+			"status": "implemented",
+			"evidence": "Für eA wird die Analyse um die Anforderung erweitert, die einzelnen Belege in einer Deutung des ganzen Textes zu ordnen und die Schlussaussage entsprechend zu formulieren; Kriterien prüfen Mittel, Wirkung und Belege getrennt. Die Prüfungssituation selbst bleibt Unterricht."
+		},
+		{
+			"id": "E12-E65",
+			"lb": "3",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "erkennen, analysieren und interpretieren die Wirkung speziﬁscher Gestaltungsmittel einer sehr großen Bandbreite medial vermittelter Texte und ordnen diese in größere Zusammenhänge ein.",
+			"lessons": [
+				"e12-texts-media-effects"
+			],
+			"status": "implemented",
+			"evidence": "Für das erhöhte Niveau verlangt die Lektion die Analyse einer großen Bandbreite von Gestaltungsmitteln: mindestens drei Mittel, Wirkung auf die Leserschaft, Einordnung der Zielgruppe und Belege aus dem Material. Die Auseinandersetzung mit einem echten Medium bleibt Unterricht."
+		},
+		{
+			"id": "E12-E66",
+			"lb": "3",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "setzen sich, auch unter Einbeziehung von fundiertem Hintergrundwissen, mit den Perspektiven und Handlungsmustern von Akteuren, Charakteren und Figuren selbständig und differenziert auseinander und vollziehen ggf. einen Perspektivenwechsel.",
+			"lessons": [
+				"e12-texts-perspectives"
+			],
+			"status": "implemented",
+			"evidence": "Für eA vertieft die Lektion die Perspektivanalyse: die Gegenperspektive wird nicht als Korrektur, sondern als nachvollziehbare andere Sicht begründet, die eigene Schlussfolgerung benennt Stützen und offene Punkte. Die Begegnung mit anderen Perspektiven bleibt Unterricht."
+		},
+		{
+			"id": "E12-E67",
+			"lb": "3",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "arbeiten bei der Deutung eine inhaltlich fundierte eigene Perspektive heraus, belegen und begründen diese differenziert und stellen sie überzeugend dar.",
+			"lessons": [
+				"e12-texts-perspectives"
+			],
+			"status": "implemented",
+			"evidence": "Für eA verlangt die Lektion eine inhaltlich fundierte eigene Perspektive, die belegt und differenziert begründet wird; das Material bietet dafür mehrere Anknüpfungspunkte und die Werkstatt fragt nach der sichtbaren Deutung. Die mündliche Überzeugungsarbeit bleibt Unterricht."
+		},
+		{
+			"id": "E12-E68",
+			"lb": "3",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "erschließen Textvorlagen durch das Verfassen eigener zielgerichteter und textsortenspezifischer – auch kreativer – Texte tiefer gehend, interpretieren diese differenziert und führen diese ggf. weiter.",
+			"lessons": [
+				"e12-texts-creative"
+			],
+			"status": "implemented",
+			"evidence": "Für eA muss die eigene Fortsetzung textsortenspezifischer und tiefer gehend sein; die Kriterien prüfen Anschluss an Tempus, Haltung und Register sowie die Deutung der eigenen Stelle. Die Bewertung der Texte durch die Lehrkraft bleibt Unterricht."
+		},
+		{
+			"id": "E12-E69",
+			"lb": "3",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "reﬂektieren selbständig, kritisch und differenziert ihr Erstverstehen, gleichen es mit ihrem Hintergrundwissen ab und relativieren und revidieren es gegebenenfalls.",
+			"lessons": [
+				"e12-texts-tools"
+			],
+			"status": "implemented",
+			"evidence": "Für eA wird die Revision als nachvollziehbarer Weg vom Erstverstehen zur geprüften Fassung beschrieben und über ein eigenes Behauptungsbeispiel mit Werkzeugwahl eingebüßt; Kriterien verlangen Zitat, Werkzeugbenennung und offene Restfrage. Die Vertiefung in der Klausur bleibt Unterricht."
+		},
+		{
+			"id": "E12-E70",
+			"lb": "3",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "wählen aus einer großen Bandbreite an (digitalen) Hilfsmitteln das adäquate aus und verwenden dieses selbständig, effizient und souverän zum vertieften sprachlichen, inhaltlichen und textuellen Verstehen und Produzieren von Texten.",
+			"lessons": [
+				"e12-texts-tools"
+			],
+			"status": "supported",
+			"evidence": "Für eA wird die souveräne Nutzung vertieft, indem das gewählte Werkzeug und seine Leistung für die Prüfung benannt werden müssen; die Übung liegt in der App, die Arbeit mit externen Datenbanken und die daraus entstehenden Texte bleiben Unterricht."
+		},
+		{
+			"id": "E12-E71",
+			"lb": "3",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "erkennen vielfältige Gestaltungsmittel in ihrer Wirkung selbständig, interpretieren sie umfassend und bewerten sie fundiert.",
+			"lessons": [
+				"e12-texts-ea-context"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion identifiziert Gestaltungsmittel einer Inschrift umfassend und deutet sie in einem dreistufigen Ablauf von Wortlaut, Auslassung und Kontext; die Werkstatt und die Aufgabe prüfen die Analyse der Mittel und ihre Bewertung. Die Arbeit am Originalgegenstand bleibt Unterricht."
+		},
+		{
+			"id": "E12-E72",
+			"lb": "3",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "reflektieren die von ihnen vollzogenen Deutungs- und Produktionsprozesse eingehend und legen diese strukturiert, differenziert und begründet dar.",
+			"lessons": [
+				"e12-texts-ea-context"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion macht den Deutungsprozess selbst zum Ergebnis: die Abituraufgabe verlangt, die frühere Annahme, die neue Information und die verbleibende Frage offenzulegen, und ein Kriterium prüft genau diesen Weg. Die Reflexion im Unterrichtsgespräch bleibt ergänzend."
+		},
+		{
+			"id": "E12-E73",
+			"lb": "3",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "analysieren und interpretieren Textvorlagen unter Miteinbeziehung von fundiertem Hintergrundwissen in ihrem historischen, politischen, sozialen und weltanschaulichen Kontext und ggf. im Bewusstsein der eigenen subjektiven Perspektive.",
+			"lessons": [
+				"e12-texts-ea-context"
+			],
+			"status": "supported",
+			"evidence": "Die Lektion strukturiert die Kontextanalyse mit verlässlichen Quellen für Geschichte und Politik und verlangt die Einbeziehung des Hintergrundwissens sowie die Markierung der subjektiven Perspektive; das Erarbeiten des historischen und politischen Wissens selbst bleibt Recherche und bleibt Unterricht."
+		},
+		{
+			"id": "E12-E74",
+			"lb": "4",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "erfassen sprachliche Regelmäßigkeiten und Charakteristika des fremdsprachigen Systems an Beispielen selbständig, auch im Vergleich mit der Erstsprache und ggf. weiteren Sprachen, analysieren diese hinsichtlich ihrer Funktion und schätzen Ausdrucksvarianten sicher ein, z. B. Kollokationen, delexicalised verbs (make, get, take etc.), phrasal and prepositional verbs, sprachtypischer Satzbau, Wortstellung im Satz.",
+			"lessons": [
+				"e12-methods-language-system"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion e12-methods-language-system zeigt die im erhöhten Anforderungsniveau geforderte eigenständige Erfassung: Die Lernenden leiten die Regelmäßigkeit aus dem Material ab, vergleichen sie mit der Erstsprache und schätzen Varianten sicher ein, bevor sie eine eigene Form wählen. Gesprächsprobe und Vortrag bleiben im Unterricht."
+		},
+		{
+			"id": "E12-E75",
+			"lb": "4",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "erkennen regionale, soziale und kulturell geprägte Varietäten des Sprachgebrauchs sicher und selbständig und ordnen diese sprachvergleichend ein.",
+			"lessons": [
+				"e12-methods-varieties"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion e12-methods-varieties lässt die Varietäten selbständig einordnen: Die Lernenden sortieren neun Ausdrücke in drei Gruppen, prüfen eine unbekannte Wendung mit einer gezielten Recherche und erklären in einem Transfertext, wie Sprechergruppen auf eine Formulierung reagieren. Gespräche mit Sprechern bleiben Unterrichtsaufgabe."
+		},
+		{
+			"id": "E12-E76",
+			"lb": "4",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "erkennen sprachliche Kommunikationsprobleme und wählen geeignete Möglichkeiten ihrer Lösung zielsicher aus, u. a. durch den souveränen Einsatz von Kompensationsstrategien.",
+			"lessons": [
+				"e12-methods-repair"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion e12-methods-repair zielt auf die zielsichere Auswahl: Jede Reparatur muss zum konkreten Verständnisfehler passen, und die wirksamste Lösung wird anschließend begründet. Die Bewährung unter Zeitdruck in echten Gesprächen bleibt im Unterricht."
+		},
+		{
+			"id": "E12-E77",
+			"lb": "4",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "belegen und reﬂektieren wichtige, auch subtile Beziehungen zwischen Sprach- und Kulturphänomenen an Beispielen selbständig, z. B. Jugendsprache, small talk (formulaic expressions), understatement, euphemisms, British humour.",
+			"lessons": [
+				"e12-methods-culture-language"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion e12-methods-culture-language macht auch subtile Beziehungen selbständig bearbeitbar: Neben der wörtlichen Bedeutung wird die gemeinte Bedeutung notiert, die small-talk-Formel wird als inhaltsleere Eröffnung erkannt und eine eigene Understatement-Formulierung wird begründet. Die Wirkung im Originalgespräch bleibt im Unterricht."
+		},
+		{
+			"id": "E12-E78",
+			"lb": "4",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "erkennen und analysieren selbständig Gemeinsamkeiten, Unterschiede und Beziehungen zwischen Sprachen, z. B. Verbalisierung im Englischen vs. Nominalisierung im Deutschen, historisch bedingte Konnotationen (z. B. race vs. Rasse, leader vs. Führer).",
+			"lessons": [
+				"e12-methods-contrast"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion e12-methods-contrast lässt Gemeinsamkeiten und Unterschiede selbständig analysieren: Ein eigener deutscher Absatz wird mit einer englischen Fassung verglichen, ein Nominalisierungspaar, eine längere englische Umschreibung und ein wort mit abweichender Konnotation werden benannt und für den Leser gedeutet. Der Transfer in Prüfungssituationen bleibt Unterrichtsaufgabe."
+		},
+		{
+			"id": "E12-E79",
+			"lb": "4",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "erkennen, analysieren und interpretieren über Sprache gesteuerte, auch subtile Beeinﬂussungsstrategien, z. B. political correctness (geschlechtergerechte Sprache, nicht diskriminierende Sprache), politische Rhetorik.",
+			"lessons": [
+				"e12-methods-influence"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion e12-methods-influence trainiert das Erkennen, Analysieren und Interpretieren auch subtiler Steuerung an Passiv, weicher Mengenangabe, Suggestivfrage, Metapher und Rahmung, jeweils mit belegten Formulierungen und begründeter Wirkung. Die Bewertung realer Texte in der Klasse bleibt Unterrichtsaufgabe."
+		},
+		{
+			"id": "E12-E80",
+			"lb": "4",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "steuern aufgrund ihrer fundierten Einsichten in die Elemente, Regelmäßigkeiten und Ausdrucksvarianten der Fremdsprache zielgerichtet den eigenen Sprachgebrauch.",
+			"lessons": [
+				"e12-methods-language-system"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion e12-methods-language-system führt zu einer begründeten eigenen Sprachentscheidung: Die Lernenden prüfen ihre Verb und Nomen Paare, benennen die Regel dahinter und halten eine persönliche Regel für den nächsten Text fest. Der Einsatz im Unterrichtsgespräch und in Prüfungssituationen bleibt Lehrkräftearbeit."
+		},
+		{
+			"id": "E12-E81",
+			"lb": "4",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "reﬂektieren die Erfordernisse einer, auch komplexen, kommunikativen Situation (u. a. bezogen auf Medium, Adressatenbezug, Absicht, Stil, Register) umfassend und berücksichtigen diese in ihrem Sprachhandeln sicher, z. B. Konventionen formeller schriftlicher Korrespondenz (Verwendung von Vornamen).",
+			"lessons": [
+				"e12-methods-ea-situation"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion e12-methods-ea-situation führt durch die vier Reflexionsschritte Medium, Adressatenbezug, Absicht und Register, erstellt daraus eine förmliche E-Mail mit Betreff, Anrede, Bitte, Termin und britischer Grußformel und begründet Register, Reihenfolge und Schluss. Der tatsächliche Schriftverkehr mit einer Stelle bleibt im Unterricht."
+		},
+		{
+			"id": "E12-E82",
+			"lb": "4",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "reflektieren und optimieren ihr Sprachlernverhalten und ihre Sprachlernprozesse effizient und gezielt.",
+			"lessons": [
+				"e12-methods-selfevaluation"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion e12-methods-selfevaluation optimiert das Sprachlernverhalten, indem sie aus einer Beobachtung einen wiederholbaren Ablauf macht: belegen, urteilen, einen kleinen Schritt wählen, ein Werkzeug benennen, zu einem festen Termin vergleichen. Die Umsetzung im laufenden Unterricht bleibt Lehrkräftearbeit."
+		},
+		{
+			"id": "E12-E83",
+			"lb": "4",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "prüfen ihre rezeptiven und produktiven Kompetenzen und erweitern diese gezielt, z. B. auch durch die souveräne Nutzung geeigneter Strategien und (digitaler) Hilfsmittel, u. a. Nachschlagewerke, gezielte Nutzung des Internets.",
+			"lessons": [
+				"e12-methods-selfevaluation"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion e12-methods-selfevaluation prüft rezeptive und produktive Kompetenz anhand eigener Aufgaben, erweitert sie mit geeigneten Strategien und digitalen Hilfsmitteln und macht den Zugewinn durch einen Vergleich vor und nach einer Trainingsphase messbar. Die weitere Auswertung mit Lehrkräften bleibt im Unterricht."
+		},
+		{
+			"id": "E12-E84",
+			"lb": "4",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "schätzen das Niveau ihrer eigenen Sprachbeherrschung ein, bewerten es selbstkritisch, dokumentieren es durch Selbstevaluation angemessen und verwenden die Ergebnisse gezielt und effizient für die Planung des weiteren Sprachenlernens.",
+			"lessons": [
+				"e12-methods-selfevaluation"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion e12-methods-selfevaluation verlangt eine selbstkritische Einschätzung des Niveaus mit Belegen aus zwei konkreten Aufgaben, eine benannte Schwachstelle, eine konkrete Strategie samt Werkzeug und einen festen Prüftermin, und macht den Nutzen für die Planung des weiteren Lernens sichtbar. Die Rückmeldung der Lehrkraft bleibt im Unterricht."
+		},
+		{
+			"id": "E12-E85",
+			"lb": "4",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "nutzen Begegnungen in der Fremdsprache gezielt und selbständig für das eigene Sprachenlernen, z. B. persönliche Begegnungen, Internetforen, Radio, TV, Filme, Theateraufführungen, Bücher, Zeitschriften.",
+			"lessons": [
+				"e12-methods-encounters"
+			],
+			"status": "supported",
+			"evidence": "Die Lektion e12-methods-encounters unterstützt die gezielte Nutzung von Begegnungen durch einen Plan mit Material, Notizziel, eigenem Produkt und Prüftermin für Film, Forum, Buch und Zeitschrift. Die Begegnung selbst, das Gespräch mit Sprecherinnen und Sprechern und die Überprüfung an Ort und Stelle bleiben im Unterricht."
+		},
+		{
+			"id": "E12-E86",
+			"lb": "4",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "festigen und erweitern durch planvolles Erproben sprachlicher Mittel und kommunikativer sowie interkultureller Strategien die eigene Sprach- und Sprachhandlungskompetenz gezielt und effizient und nutzen in diesem Zusammenhang die an anderen Sprachen erworbenen Kompetenzen reflektiert.",
+			"lessons": [
+				"e12-methods-encounters"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion e12-methods-encounters plant und reflektiert das Erproben sprachlicher Mittel und die Nutzung von Kompetenzen aus anderen Sprachen für ein konkretes Vorhaben, mit benannter Schwachstelle und überprüfbarer Konsequenz. Die Anwendung im Gespräch und die Wiederholung mit einer Partnerin bleiben im Unterricht."
+		},
+		{
+			"id": "E12-E87",
+			"lb": "5",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "bewältigen Kommunikationssituationen innerhalb der angegebenen Themengebiete mithilfe der in den Lernbereichen 1 – 4 ausgewiesenen Kompetenzen.",
+			"lessons": [
+				"e12-topic-ireland",
+				"e12-topic-nigeria",
+				"e12-topic-cultural-life",
+				"e12-topic-science-environment",
+				"e12-topic-ethnic-groups",
+				"e12-topic-politics",
+				"e12-topic-international",
+				"e12-topic-identities",
+				"e12-topic-religion-values",
+				"e12-topic-media",
+				"e12-topic-shakespeare",
+				"e12-topic-current-events",
+				"e12-topic-literature-media"
+			],
+			"status": "supported",
+			"evidence": "Die dreizehn Themengebiets-Lektionen des erhöhten Niveaus vertiefen Analyse, Vergleich und eigene Produktion und rufen dabei die Kompetenzen der Lernbereiche 1 bis 4 in anspruchsvolleren Aufgaben ab; echte Kommunikationssituationen mit Gesprächspartnern und Publikum bleiben im Unterricht."
+		},
+		{
+			"id": "E12-E88",
+			"lb": "5",
+			"track": "eA",
+			"kind": "kompetenz",
+			"sub": null,
+			"text": "setzen sich auf der Grundlage ihrer Kenntnisse bewusst mit der englischen Sprache, den mit ihr verbundenen Kulturräumen und englischsprachigen Literaturen auseinander.",
+			"lessons": [
+				"e12-topic-ireland",
+				"e12-topic-nigeria",
+				"e12-topic-cultural-life",
+				"e12-topic-shakespeare",
+				"e12-topic-literature-media"
+			],
+			"status": "supported",
+			"evidence": "Im erhöhten Niveau vertiefen die Lektionen zu Irland, Nigeria, Kulturleben, Shakespeare und Literatur die Auseinandersetzung mit Sprache, Kulturräumen und englischsprachiger Literatur durch Vergleiche, Kontextwissen und eigene Deutungen; vollständige Werke und längere Lesephasen bleiben im Unterricht."
+		},
+		{
+			"id": "E12-E89",
+			"lb": "5",
+			"track": "eA",
+			"kind": "inhalt",
+			"sub": null,
+			"text": "Irland: vertiefende Einblicke in Geographie, Geschichte, Gesellschaft und Politik, auch unter Berücksichtigung der Troubles sowie des Brexit, und zukünftige Perspektiven",
+			"lessons": [
+				"e12-topic-ireland"
+			],
+			"status": "implemented",
+			"evidence": "Im erhöhten Niveau vertieft die Lektion Ireland: history, society and the Troubles den Vergleich der geschichtlichen Schichten, wägt die Grenzfrage nach dem Brexit ab und lässt Lernende eine eigene Einführung verfassen; das Gespräch mit Zeitzeugen bleibt im Unterricht."
+		},
+		{
+			"id": "E12-E90",
+			"lb": "5",
+			"track": "eA",
+			"kind": "inhalt",
+			"sub": null,
+			"text": "ein anglophones afrikanisches oder asiatisches Land: vertiefende Einblicke in Geographie, Gesellschaft und Politik; zukünftige Perspektiven",
+			"lessons": [
+				"e12-topic-nigeria"
+			],
+			"status": "implemented",
+			"evidence": "Im erhöhten Niveau wägen Lernende in der Lektion Nigeria: an anglophone African country Zukunftsperspektiven ab, prüfen die Warnung vor der einfachen Geschichte und halten einen mündlichen Magazinbeitrag; die Begegnung mit Partnerinnen und Partnern aus Nigeria bleibt im Unterricht."
+		},
+		{
+			"id": "E12-E91",
+			"lb": "5",
+			"track": "eA",
+			"kind": "inhalt",
+			"sub": null,
+			"text": "Einblicke in das kulturelle Leben (z. B. Theater, Film, Musik, Kunst, Architektur; popular culture) im UK und in den USA: einige wichtige Institutionen, Vertreter und Stilrichtungen, auch unter Berücksichtigung der Wechselwirkungen zwischen Gesellschaft, Kultur und Wirtschaft (z. B. Kulturpolitik, Kunst und Kommerz, Sponsoring)",
+			"lessons": [
+				"e12-topic-cultural-life"
+			],
+			"status": "implemented",
+			"evidence": "Im erhöhten Niveau verknüpft die Lektion Cultural life in the UK and the USA Kulturpolitik, Kunst und Kommerz: Lernende prüfen Sponsoring, Förderung und Preise, vergleichen Vertreter und Strömungen und begründen eine eigene Position; die Recherche aktueller Förderfälle bleibt im Unterricht."
+		},
+		{
+			"id": "E12-E92",
+			"lb": "5",
+			"track": "eA",
+			"kind": "inhalt",
+			"sub": null,
+			"text": "Wissenschaft, Technologie und Umwelt (z. B. nachhaltige Energiepolitik), auch unter ethischen Aspekten",
+			"lessons": [
+				"e12-topic-science-environment"
+			],
+			"status": "implemented",
+			"evidence": "Im erhöhten Niveau vertieft die Lektion Science, technology and the environment die ethische Abwägung: Lernende trennen Kosten, Profite und Beteiligung, prüfen Alternativen und schreiben an eine besorgte Leserin oder einen besorgten Leser; die fachliche Beratung bleibt im Unterricht."
+		},
+		{
+			"id": "E12-E93",
+			"lb": "5",
+			"track": "eA",
+			"kind": "inhalt",
+			"sub": null,
+			"text": "Zusammenleben ethnischer Gruppen im UK und in Nordamerika: Einwanderung und ihre historischen Hintergründe (v. a. British Empire, Commonwealth, American Dream), Leben in einer multikulturellen Gesellschaft (v. a. Black Britain, Hispanics in den USA, kanadisches Mosaik)",
+			"lessons": [
+				"e12-topic-ethnic-groups"
+			],
+			"status": "supported",
+			"evidence": "Die Lektion Immigration and ethnic groups trainiert im erhöhten Niveau den Vergleich von Einwanderungsgeschichte und multikulturellem Leben, etwa zwischen Mosaik und Gemeinschaft; Recherche zu heutigen Bevölkerungsdaten und Gespräche mit Betroffenen bleiben im Unterricht."
+		},
+		{
+			"id": "E12-E94",
+			"lb": "5",
+			"track": "eA",
+			"kind": "inhalt",
+			"sub": null,
+			"text": "politische Systeme im UK und in den USA; wichtige historische Grundlagen (v. a. Magna Carta, Bill of Rights; Declaration of Independence und Constitution)",
+			"lessons": [
+				"e12-topic-politics"
+			],
+			"status": "implemented",
+			"evidence": "Im erhöhten Niveau vergleicht die Lektion Political systems in the UK and the USA die Systeme über ihre Funktionen und ihre historischen Grundlagen und überträgt den Vergleich auf das eigene Land; die Prüfung der Originaldokumente bleibt im Unterricht."
+		},
+		{
+			"id": "E12-E95",
+			"lb": "5",
+			"track": "eA",
+			"kind": "inhalt",
+			"sub": null,
+			"text": "internationale politische Beziehungen: v. a. USA – UK – EU/Deutschland, globale Rolle der USA; UK/USA in supranationalen Organisationen; Entstehung und Lösung von Konflikten in einer globalisierten Welt; Brexit",
+			"lessons": [
+				"e12-topic-international"
+			],
+			"status": "supported",
+			"evidence": "Die Lektion International relations and Brexit trainiert im erhöhten Niveau die Analyse der Beziehungen zwischen USA, UK, EU und Deutschland, von Interessen, Regeln und Beteiligung sowie das Formulieren einer Bedingung; die Recherche aktueller Verhandlungen und das Gespräch mit Vertretern bleiben im Unterricht."
+		},
+		{
+			"id": "E12-E96",
+			"lb": "5",
+			"track": "eA",
+			"kind": "inhalt",
+			"sub": null,
+			"text": "regionale und soziale Identitäten im UK und in den USA, education, social classes, devolution",
+			"lessons": [
+				"e12-topic-identities"
+			],
+			"status": "implemented",
+			"evidence": "Im erhöhten Niveau vertieft die Lektion Regional and social identities den Vergleich: Lernende ordnen die Devolution als eigene Zuständigkeit ein, unterscheiden die Ebenen Stadt, Landesregierung, Bundesstaat und Bezirk und übertragen den Befund auf die eigene Region in einem Magazinbeitrag. Die Prüfung der Originaldaten zu Bildungswegen bleibt im Unterricht."
+		},
+		{
+			"id": "E12-E97",
+			"lb": "5",
+			"track": "eA",
+			"kind": "inhalt",
+			"sub": null,
+			"text": "Religion, Werte und Normen; gesellschaftliches Engagement (volunteering, charity)",
+			"lessons": [
+				"e12-topic-religion-values"
+			],
+			"status": "supported",
+			"evidence": "Die Lektion Religion, values and norms bereitet das gesellschaftliche Engagement vor: Sie analysiert am Ethikbogen, wie eine Türegel und eine Aufgabenliste ehrenamtliche Hilfe ohne Prüfung der Zugehörigkeit öffnen, und lässt Lernende die Norm mit der eigenen Umgebung vergleichen. Das tatsächliche freiwillige Engagement in einer Einrichtung bleibt im Unterricht."
+		},
+		{
+			"id": "E12-E98",
+			"lb": "5",
+			"track": "eA",
+			"kind": "inhalt",
+			"sub": null,
+			"text": "Medien in der Informationsgesellschaft: Mediennutzung, Medienlandschaft, media literacy",
+			"lessons": [
+				"e12-topic-media"
+			],
+			"status": "implemented",
+			"evidence": "Im erhöhten Niveau überträgt die Lektion Media and media literacy die Prüfroutine auf eine eigene Meldung: Lernende legen die Behauptung zuerst in einem Satz fest, prüfen Urheber, Interesse, Original und Zahl und benennen am Ende die eine Kontrolle, die sie nicht abschließen konnten. Die Veröffentlichung im echten Medium bleibt im Unterricht."
+		},
+		{
+			"id": "E12-E99",
+			"lb": "5",
+			"track": "eA",
+			"kind": "inhalt",
+			"sub": null,
+			"text": "aktuelle Ereignisse und Entwicklungen, z. B. in Gesellschaft, Politik und digitaler Welt",
+			"lessons": [
+				"e12-topic-current-events"
+			],
+			"status": "implemented",
+			"evidence": "Im erhöhten Niveau lässt die Lektion Current events and developments Lernende eine eigene aktuelle Entwicklung in drei getrennten Schritten darstellen, die Prüfstellen benennen, auf die Lesende zurückgehen können, und eine begründete Frage an die entscheidende Person stellen. Die Beobachtung der laufenden Berichterstattung bleibt im Unterricht."
+		},
+		{
+			"id": "E12-E100",
+			"lb": "5",
+			"track": "eA",
+			"kind": "inhalt",
+			"sub": null,
+			"text": "Shakespeare: Theater und Gesellschaft im Elisabethanischen Zeitalter; Shakespeare heute",
+			"lessons": [
+				"e12-topic-shakespeare"
+			],
+			"status": "supported",
+			"evidence": "Die Lektion Shakespeare and the Elizabethan stage bereitet die Einordnung von Shakespeare heute vor: Sie vergleicht das Publikum der ersten Playhouse mit dem einer modernen Inszenierung, benennt zwei Merkmale der historischen Bühne und begründet die Wirkung einer heutigen Regieentscheidung. Die Aufführung und ihre Verfilmung selbst bleiben im Unterricht."
+		},
+		{
+			"id": "E12-E101",
+			"lb": "5",
+			"track": "eA",
+			"kind": "inhalt",
+			"sub": null,
+			"text": "Literatur und Medien: ein Roman aus dem 19./20./21. Jahrhundert als Ganzschrift; weitere Romane in Auszügen; ein Drama aus dem 19./20./21. Jahrhundert als Ganzschrift; ein dramatisches Werk Shakespeares in Verbindung mit Theateraufführungen oder Verfilmungen; Gedichte aus verschiedenen Epochen, auch mindestens ein Sonett Shakespeares; short stories aus mindestens zwei Räumen der englischsprachigen Welt; mindestens ein Spielfilm, ggf. in Auszügen; ggf. Ausschnitte aus weiteren audiovisuellen Inhalten aller Art; ggf. Auszüge aus einem Filmskript oder Textbuch",
+			"lessons": [
+				"e12-topic-literature-media"
+			],
+			"status": "supported",
+			"evidence": "Die Lektion Literature and media: novel, drama, film bereitet die Arbeit an den Leitwerken vor: Sie vergleicht Roman, Drama, Gedicht und Film anhand eigener Originalbeispiele, klärt, was die Form jeweils trägt, und lässt Lernende eine mündliche Interpretation mit Beleg und eigener Deutung vorbereiten. Das Lesen der Ganzschriften und die Auswahl der Filme bleiben im Unterricht."
+		}
+	]
+}
