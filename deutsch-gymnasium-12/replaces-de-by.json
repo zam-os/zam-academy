@@ -1,8 +1,8 @@
 {
 	"schema": 1,
-	"status": "proposal-only",
-	"approved": null,
-	"note": "Proposal-only inventory of the three legacy de-by Oberstufe cells whose topics the unified LehrplanPLUS Fachlehrplan Deutsch 12/13 (Qualifikationsphase) teaches: Romanticism/Dark Romanticism/Poetic Realism (2.2.4/2.2.5), literary Modernism with Kafka, Thomas Mann and Hesse (2.2.6), and contemporary literature/Erinnerungskultur with Schlink and Kehlmann (2.2.7/2.2.8). deutsch-gymnasium-11 explicitly kept the Romanticism cell active 'für ein späteres Oberstufenpaket'; deutsch-fos-11 confirmed (Thomas, 2026-12-08) that all three Gymnasium cells stay outside FOS. Six A rows keep the same single retrieval, six B rows keep the whole multi-part prompt, answer and sample solution on one dedicated successor. The cell declares no replaces and no retired_items until Thomas approves; then approved becomes the approval date and the successors declare replaces.",
+	"status": "approved",
+	"approved": "2026-12-10",
+	"note": "Approved inventory (2026-12-10) of the three legacy de-by Oberstufe cells whose topics the unified LehrplanPLUS Fachlehrplan Deutsch 12/13 teaches. Six A rows keep the same single retrieval, six B rows keep the whole multi-part prompt, answer and sample solution on one dedicated successor (two B sample solutions carry a documented quote correction, see reasons). cell.json declares exactly these twelve replaces and no retired_items.",
 	"source_repository": "zam-os/zam",
 	"source_commit": "215ee0dc470436bc38286b52fad5e5f8630db8d4",
 	"sources": [
@@ -31,7 +31,7 @@
 			"de_by_id": "01K8GBC0000000000000000J01",
 			"de_by_question": "Welches zentrale Dingsymbol der Romantik (geprägt von Novalis in 'Heinrich von Ofterdingen') verkörpert die unstillbare metaphysische Sehnsucht nach Liebe, Natur und Unendlichkeit?",
 			"category": "A",
-			"action": "propose-replace-after-approval",
+			"action": "replace",
 			"academy_slug": "d12-romantik-sehnsucht-check",
 			"reason": "Same atomic retrieval: das zentrale Dingsymbol der Romantik (Novalis, Heinrich von Ofterdingen) für die metaphysische Sehnsucht. D11 hat die Karte ausdrücklich für ein späteres Oberstufenpaket aktiv gelassen; der Fachlehrplan D12/13 behandelt die Grundideen von Klassik und Romantik (2.2.4). Der Nachfolger fragt wortgleich mit der Antwort „Die Blaue Blume“."
 		},
@@ -40,7 +40,7 @@
 			"de_by_id": "01K8GBC0000000000000000J02",
 			"de_by_question": "Analysiere die Epoche der Romantik (1795–1835) in ihren geistesgeschichtlichen Dimensionen: 1. Historisch-philosophischer Kontext:   * Gegenbewegung zur rationalistischen Aufklärung und zur strengen Formstrenge der Weimarer Klassik sowie Enttäuschung über den Terror der Französischen Revolution und die beginnende Industrialisierung.   * Romantisierung der Welt (Novalis): 'Indem ich dem Gemeinen einen hohen Sinn, dem Gewöhnlichen ein geheimnisvolles Ansehen, dem Bekannten die Würde des Unbekannten gebe, so romantisiere ich es', 2. Poetologisches Konzept der Frühromantik:   * Progressive Universalpoesie (Friedrich Schlegel, Athenäums-Fragment 116): Die Dichtung soll alle Gattungen (Lyrik, Prosa, Philosophie, Kritik, Naturwissenschaft) verschmelzen, ist ewig im Werden und nie vollendet.   * Romantische Ironie: Der Dichter demonstriert seine souveräne Freiheit über das Werk durch bewusste Illusionsbrüche, 3. Die Leitmotive der Hoch- und Spätromantik (Joseph von Eichendorff):   * Sehnsucht & Fernweh: Flucht aus der Enge des bürgerlichen Alltags (Taugenichts vs. spießbürgerlicher Philister).   * Nacht & Naturmystik: Die Nacht als Raum des Übersinnlichen, der Seelenöffnung und religiösen Geborgenheit (z. B. Eichendorff: Mondnacht).   * Wandermotiv & Volksliedton: Schlichte, volksliedhafte Strophenform mit tiefer musikalischer Sprachmelodie.",
 			"category": "B",
-			"action": "propose-replace-after-approval",
+			"action": "replace",
 			"academy_slug": "d12-romantik-sehnsucht-recall",
 			"reason": "Ganze mehrteilige Epochensynthese zur Romantik (Kontext, Novalis' Romantisierung, Schlegels progressive Universalpoesie und romantische Ironie, Eichendorffs Sehnsucht/Nacht/Wandermotiv). Wird vollständig auf dem einen Nachfolger bewahrt; die Romantik gehört zu D12/13 (2.2.4), wie D11s freigegebener Abgleich festhielt."
 		},
@@ -49,7 +49,7 @@
 			"de_by_id": "01K8GBC0000000000000000J03",
 			"de_by_question": "Welches zentrale Leitmotiv und psychologische Phänomen thematisiert E.T.A. Hoffmann in seiner Schauernovelle 'Der Sandmann' (1816) durch Nathanaels fatale Verliebtheit in die Holzpuppe Olimpia?",
 			"category": "A",
-			"action": "propose-replace-after-approval",
+			"action": "replace",
 			"academy_slug": "d12-schauerromantik-sandmann-check",
 			"reason": "Same atomic retrieval: Leitmotiv und psychologisches Phänomen in Hoffmanns „Der Sandmann“ (Nathanaels Verliebtheit in die Holzpuppe Olimpia). Die Schwarze Romantik gehört im LehrplanPLUS zu D12/13 (2.2.4). Nachfolger mit derselben Frage."
 		},
@@ -72,7 +72,7 @@
 				}
 			],
 			"category": "B",
-			"action": "propose-replace-after-approval",
+			"action": "replace",
 			"academy_slug": "d12-schauerromantik-sandmann-recall",
 			"reason": "Ganze mehrteilige Synthese zu Schwarzer Romantik (Hoffmann, „Der Sandmann“) und dem Übergang zum Poetischen Realismus (Fontane, „Effi Briest“). Wird vollständig auf einem Nachfolger bewahrt; beide Epochen gehören zu D12/13 (2.2.4/2.2.5)."
 		},
@@ -81,7 +81,7 @@
 			"de_by_id": "01K8GCA0000000000000000J01",
 			"de_by_question": "Was bezeichnet der literaturwissenschaftliche Begriff 'kafkaesk' im engeren Sinne?",
 			"category": "A",
-			"action": "propose-replace-after-approval",
+			"action": "replace",
 			"academy_slug": "d12-kafka-verwandlung-check",
 			"reason": "Same atomic retrieval: die Bedeutung des Begriffs „kafkaesk“. Die literarische Moderne gehört zu D12/13 (2.2.6); die Zelle ist nach Jahrgangsstufe 12 benannt. Nachfolger mit derselben Frage."
 		},
@@ -113,7 +113,7 @@
 				}
 			],
 			"category": "B",
-			"action": "propose-replace-after-approval",
+			"action": "replace",
 			"academy_slug": "d12-kafka-verwandlung-recall",
 			"reason": "Ganze mehrteilige Analyse von „Die Verwandlung“ (Einstiegssatz, personale Erzählsituation, Entfremdung der Arbeit, Vater-Sohn-Konflikt, existenzielle Isolation, Ende). Wird vollständig auf einem Nachfolger bewahrt (2.2.6)."
 		},
@@ -122,7 +122,7 @@
 			"de_by_id": "01K8GCA0000000000000000J03",
 			"de_by_question": "Welcher fundamentale geistesgeschichtliche Zusammenhang prägt den vier Generationen umfassenden Untergang der Lübecker Patrizierfamilie in Thomas Manns Roman 'Buddenbrooks' (1901)?",
 			"category": "A",
-			"action": "propose-replace-after-approval",
+			"action": "replace",
 			"academy_slug": "d12-mann-hesse-grossepik-check",
 			"reason": "Same atomic retrieval: der geistesgeschichtliche Zusammenhang des Verfalls in Thomas Manns „Buddenbrooks“ (Dekadenztheorem). Nachfolger mit derselben Frage (2.2.6)."
 		},
@@ -154,7 +154,7 @@
 				}
 			],
 			"category": "B",
-			"action": "propose-replace-after-approval",
+			"action": "replace",
 			"academy_slug": "d12-mann-hesse-grossepik-recall",
 			"reason": "Ganze mehrteilige Synthese zu „Buddenbrooks“ (4 Generationen, Dekadenz, Leitmotivtechnik) und Hesses „Der Steppenwolf“ (Harry Haller, Magisches Theater, Humor als Erlösung). Wird vollständig auf einem Nachfolger bewahrt (2.2.6). Abweichung von der Byte-Exaktheit (Review PR #325): Das in Guillemets gesetzte Thomas-Mann-Zitat der Alt-Musterlösung war kein wörtliches Zitat; es wurde durch die belegte Fassung „Ich weiß, daß oft die äußeren, sichtbarlichen Zeichen des Glückes und Erfolges erst dann erscheinen, wenn in Wahrheit alles schon wieder abwärtsgeht.“ ersetzt. Zuordnung und Umfang der Altkarte bleiben unverändert."
 		},
@@ -163,7 +163,7 @@
 			"de_by_id": "01K8GD90000000000000000J01",
 			"de_by_question": "Welches existenzielle Geheimnis hütet Hanna Schmitz in Bernhard Schlinks Roman 'Der Vorleser', für dessen Geheimhaltung sie im KZ-Prozess sogar lebenslange Haft auf sich nimmt?",
 			"category": "A",
-			"action": "propose-replace-after-approval",
+			"action": "replace",
 			"academy_slug": "d12-erinnerungskultur-vorleser-check",
 			"reason": "Same atomic retrieval: Hannas existenzielles Geheimnis (Analphabetismus) in Schlinks „Der Vorleser“. Aufarbeitung der Vergangenheit und Erinnerungskultur gehören zu D12/13 (2.2.7); die Zelle ist nach Stufe 13 benannt, der Fachlehrplan 12/13 ist jedoch gemeinsam. Nachfolger mit derselben Frage."
 		},
@@ -195,7 +195,7 @@
 				}
 			],
 			"category": "B",
-			"action": "propose-replace-after-approval",
+			"action": "replace",
 			"academy_slug": "d12-erinnerungskultur-vorleser-recall",
 			"reason": "Ganze mehrteilige Analyse von „Der Vorleser“ (dreiteiliger Aufbau, Schuld- und Schamproblem der 68er-Generation, Assmanns Gedächtnistheorie). Wird vollständig auf einem Nachfolger bewahrt (2.2.7). Abweichung von der Byte-Exaktheit (Review PR #325): « Wir liebten unsere Eltern, und wir verachteten sie » ließ sich nicht als wörtliches Zitat aus „Der Vorleser“ verifizieren; die Guillemets wurden entfernt und die Stelle als sinngemäße Paraphrase gekennzeichnet. Zuordnung und Umfang der Altkarte bleiben unverändert."
 		},
@@ -204,7 +204,7 @@
 			"de_by_id": "01K8GD90000000000000000J03",
 			"de_by_question": "Welches stilistische Kennzeichen verwendet Daniel Kehlmann in seinem Erfolgsroman 'Die Vermessung der Welt' (2005) konsequent für fast die gesamte wörtliche Rede der Protagonisten Humboldt und Gauß?",
 			"category": "A",
-			"action": "propose-replace-after-approval",
+			"action": "replace",
 			"academy_slug": "d12-gegenwartsliteratur-kehlmann-check",
 			"reason": "Same atomic retrieval: Kehlmanns stilistisches Kennzeichen (durchgehende indirekte Rede im Konjunktiv I) in „Die Vermessung der Welt“. Die Literatur seit 1989 gehört zu D12/13 (2.2.8). Nachfolger mit derselben Frage."
 		},
@@ -213,7 +213,7 @@
 			"de_by_id": "01K8GD90000000000000000J04",
 			"de_by_question": "Analysiere Daniel Kehlmanns 'Die Vermessung der Welt' und die Merkmale des Postdramatischen Theaters: 1. Daniel Kehlmann – Die Vermessung der Welt (2005):   * Die antipodische Doppelbiographie:     - Alexander von Humboldt: Der empirische Weltreisende; quält sich durch den südamerikanischen Dschungel, vermisst jeden Berg und vermisst dabei das emotionale Leben.     - Carl Friedrich Gauß: Das mathematische Genie im Lehnstuhl; verlässt Göttingen kaum, berechnet die Welt im Kopf, leidet unter der Begrenztheit der Mitmenschen.   * Postmoderne Poetik:     - Entmystifizierung von Genies: Bruch mit dem klassischen Geniekult der Weimarer Klassik (Gauß im Bordell, Humboldt zählt Läuse).     - Konsequenter Konjunktiv I / Indirekte Rede: Erzeugt eine humorvolle, distanzierte Brechung des Geschehens.     - Spiel mit Fiktion und Realität: Historische Fakten werden frei montiert und parodiert, 2. Das Postdramatische Theater (nach Hans-Thies Lehmann, 1999):   * Abkehr vom klassischen Aristotelischen Drama (keine geschlossene Handlung, keine festen Figuren mit psychologischer Motivation, kein Spannungsbogen mit Katharsis).   * Merkmale:     - Textfläche & Chor: Sprache als rhythmisches Klangmaterial (z. B. Elfriede Jelinek).     - Performativität: Die Aufführung als einmaliges, körperliches Live-Ereignis; Einbeziehung des Publikums.     - Multimedialität: Einsatz von Live-Kameras, Videoinstallationen und Mikrofonen auf der Bühne.",
 			"category": "B",
-			"action": "propose-replace-after-approval",
+			"action": "replace",
 			"academy_slug": "d12-gegenwartsliteratur-kehlmann-recall",
 			"reason": "Ganze mehrteilige Synthese zu „Die Vermessung der Welt“ (Doppelbiographie Humboldt/Gauß, Konjunktiv, Entmystifizierung des Geniekults) und dem postdramatischen Theater (Lehmann). Wird vollständig auf einem Nachfolger bewahrt (2.2.8)."
 		}
@@ -229,5 +229,6 @@
 			"decision": "not-taken-over-yet",
 			"note": "Expressionismus-Epochensynthese (J02) und Brecht (J03/J04) sind im freigegebenen Abgleich von deutsch-gymnasium-10 als C/keep-active inventarisiert; J01 (Reihungsstil) wurde bereits von D10 ersetzt. Moderne/Expressionismus gehört zu D12/13 (2.2.6); eine Übernahme der keep-active-Karten ist eine Frage an Thomas."
 		}
-	]
+	],
+	"source": "Thomas, OpenCode-Chat zu zam-os/zam-academy PR #325 am 2026-12-10: „Du darfst als Admin mergen, Mapping-Freigabe erteilt.“ (Freigabe des Vorschlags 6 A / 6 B über die drei Oberstufen-Zellen Romantik/Realismus, Moderne/Kafka/Mann, Gegenwart/Schlink/Kehlmann; die Nachbarzellen D9-Klassik und D10-Expressionismus/Brecht bleiben außen vor.)"
 }

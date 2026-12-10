@@ -1,9 +1,13 @@
 // Disposable library only. Never open a configured or personal library.
+// Approved mapping: the twelve Oberstufe histories transfer (checked in
+// validate-migration.mjs); here we check the fresh install and idempotence.
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import { mkdtempSync, readFileSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
+import { assertMappingApproved } from "../../scripts/mapping-approval.mjs";
+import { fileURLToPath } from "node:url";
 
 const root = new URL("../", import.meta.url);
 const read = (path) => readFileSync(new URL(path, root));
@@ -11,44 +15,38 @@ const zam = await import(process.env.ZAM_CORE ?? "zam-core");
 const tile = JSON.parse(read("cell.json").toString("utf8"));
 const mapping = JSON.parse(read("replaces-de-by.json").toString("utf8"));
 
-// Proposal-only: nothing is replaced or retired until Thomas approves.
-assert.equal(mapping.status, "proposal-only");
-assert.equal(mapping.approved, null);
+assertMappingApproved(fileURLToPath(root), tile, "deutsch-gymnasium-12");
+assert.equal(mapping.status, "approved");
+assert.equal(mapping.approved, "2026-12-10");
 assert.deepEqual(tile.retired_items ?? [], []);
+
+// Byte-exact snapshots of all three legacy Oberstufe cells.
+for (const source of mapping.sources) {
+	assert.equal(
+		createHash("sha256").update(read(source.file)).digest("hex"),
+		source.sha256,
+	);
+}
 const newItems = tile.atoms.flatMap((a) => a.practice_items);
-for (const item of newItems) assert.equal(item.replaces, undefined);
+const replacements = new Map(
+	newItems.flatMap((i) => (i.replaces ?? []).map((id) => [id, i.slug])),
+);
+assert.equal(replacements.size, 12);
 const slugs = new Set(newItems.map((i) => i.slug));
 for (const row of mapping.rows) {
 	if (row.category === "C") {
-		assert.ok(
-			["keep-active", "propose-retire-after-approval"].includes(row.action),
-			`C row action: ${row.action}`,
-		);
+		assert.ok(["keep-active", "propose-retire-after-approval"].includes(row.action));
 	} else {
-		assert.equal(row.action, "propose-replace-after-approval");
-		assert.ok(slugs.has(row.academy_slug), `successor ${row.academy_slug} exists`);
+		assert.equal(row.action, "replace");
+		assert.equal(replacements.get(row.de_by_id), row.academy_slug);
+		assert.ok(slugs.has(row.academy_slug));
 	}
 }
 
-// Byte-exact snapshots of all three legacy Oberstufe cells.
-const legacyTiles = mapping.sources.map((source) => {
-	const bytes = read(source.file);
-	assert.equal(
-		createHash("sha256").update(bytes).digest("hex"),
-		source.sha256,
-	);
-	return JSON.parse(bytes.toString("utf8"));
-});
-const legacyItems = legacyTiles.flatMap((t) =>
-	t.atoms.flatMap((atom) => atom.practice_items),
-);
-assert.equal(legacyItems.length, 12);
-
 const dir = mkdtempSync(join(tmpdir(), "zam-german-gym12-"));
 let db;
-let legacyDb;
 try {
-	// 1. Fresh install + idempotent enrolment of all 126 cards.
+	// Fresh install + idempotent enrolment of all 126 cards (no legacy present).
 	db = await zam.openDatabase({
 		dbPath: join(dir, "library.db"),
 		initialize: true,
@@ -94,44 +92,10 @@ try {
 		for (const item of newItems) await zam.ensureCard(db, item.id, user);
 		assert.deepEqual(await snapshot(db), before);
 	}
-
-	// 2. Legacy non-interference: the 12 Romantik/Moderne/Gegenwart cards and
-	// their reviews stay untouched when installing deutsch-gymnasium-12.
-	legacyDb = await zam.openDatabase({
-		dbPath: join(dir, "legacy.db"),
-		initialize: true,
-		useConfiguredCloud: false,
-	});
-	for (const legacyTile of legacyTiles) await zam.installKvtTile(legacyDb, legacyTile);
-	for (const item of legacyItems) {
-		const card = await zam.ensureCard(legacyDb, item.id, user);
-		await zam.evaluateRating(legacyDb, {
-			cardId: card.id,
-			tokenId: item.id,
-			userId: user,
-			rating: 3,
-			answerFormat: "recall",
-			now: new Date("2026-12-10T12:00:00Z"),
-		});
-	}
-	const legacyBefore = await snapshot(legacyDb);
-	assert.equal(legacyBefore.cards.length, 12);
-	assert.equal(legacyBefore.reviews.length, 12);
-	for (let repeat = 0; repeat < 2; repeat++) {
-		await zam.installKvtTile(legacyDb, tile);
-		assert.deepEqual(await snapshot(legacyDb), legacyBefore);
-	}
-	for (const item of legacyItems) {
-		const token = await zam.getTokenById(legacyDb, item.id);
-		assert.ok(token);
-		assert.equal(Boolean(token.deprecated_at), false);
-	}
-
 	console.log(
-		"ok: install creates no cards; 126 fresh cards enrol; repeated install preserves recall; 12 legacy Oberstufe cards stay untouched (proposal-only).",
+		"ok: approved mapping; install creates no cards; 126 fresh cards enrol; repeated install preserves recall; 12 replaces documented (transfer checked in validate-migration).",
 	);
 } finally {
 	if (db) await db.close();
-	if (legacyDb) await legacyDb.close();
 	rmSync(dir, { recursive: true, force: true });
 }

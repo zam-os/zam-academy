@@ -162,14 +162,15 @@ describe("Grade 12/13 Gymnasium package", () => {
 		expect(coverage.optional_lessons).toEqual([]);
 	});
 
-	it("records a proposal-only inventory of the three Oberstufe cells without shipping replaces", () => {
+	it("records Thomas's approved mapping and ships exactly the twelve replaces", () => {
 		expect(mapping).toMatchObject({
 			schema: 1,
-			status: "proposal-only",
-			approved: null,
+			status: "approved",
+			approved: "2026-12-10",
 			source_repository: "zam-os/zam",
 			source_commit: "215ee0dc470436bc38286b52fad5e5f8630db8d4",
 		});
+		expect(mapping.source).toContain("Mapping-Freigabe erteilt");
 		expect(mapping.sources.map((s) => s.tile_id).sort()).toEqual(
 			legacyTiles.map((t) => t.tile_id).sort(),
 		);
@@ -188,12 +189,12 @@ describe("Grade 12/13 Gymnasium package", () => {
 					row.action,
 				);
 			} else {
-				expect(row.action).toBe("propose-replace-after-approval");
+				expect(row.action).toBe("replace");
 				expect(slugs.has(row.academy_slug)).toBe(true);
 			}
 			expect(row.reason.length).toBeGreaterThan(80);
 		}
-		// Each proposed successor slug exists exactly once in the cell.
+		// Each approved successor slug exists exactly once in the cell.
 		for (const slug of mapping.rows
 			.filter((r) => r.category !== "C")
 			.map((r) => r.academy_slug)) {
@@ -201,10 +202,22 @@ describe("Grade 12/13 Gymnasium package", () => {
 				atoms.flatMap((a) => a.practice_items).filter((i) => i.slug === slug),
 			).toHaveLength(1);
 		}
-		// The cell ships no history changes until Thomas approves.
+		// The cell declares exactly the documented replaces, no retirements.
 		expect(cell).not.toHaveProperty("retired_items");
+		const declared = items.flatMap((i) =>
+			(i.replaces ?? []).map((old) => [old, i.slug]),
+		);
+		expect(declared.map(([old]) => old).sort()).toEqual(
+			mapping.rows
+				.filter((r) => r.category !== "C")
+				.map((r) => r.de_by_id)
+				.sort(),
+		);
+		for (const [old, slug] of declared) {
+			const row = mapping.rows.find((r) => r.de_by_id === old);
+			expect(row?.academy_slug).toBe(slug);
+		}
 		for (const item of items) {
-			expect(item.replaces).toBeUndefined();
 			expect(legacyIds).not.toContain(item.id);
 		}
 	});

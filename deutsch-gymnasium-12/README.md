@@ -57,13 +57,17 @@ their real titles and SHA-256 (Wikisource and Projekt Gutenberg for public-domai
 primary texts, verified encyclopedia pages for copyrighted contemporary works).
 See [../docs/deutsch-gymnasium-12-coverage.md](../docs/deutsch-gymnasium-12-coverage.md).
 
-[replaces-de-by.json](replaces-de-by.json) is `proposal-only` (`approved: null`).
-It inventories the 12 items of the three legacy Oberstufe cells
+[replaces-de-by.json](replaces-de-by.json) is `approved` (`approved: "2026-12-10"`,
+Thomas: „Du darfst als Admin mergen, Mapping-Freigabe erteilt.“, OpenCode-Chat zu
+PR #325). It maps the 12 items of the three legacy Oberstufe cells
 (`de-by:gymnasium-11-deutsch-romantik-…`, `de-by:gymnasium-12-deutsch-literatur-der-moderne-…`,
 `de-by:gymnasium-13-deutsch-gegenwartsliteratur-…`) as 6 A (same single retrieval)
 and 6 B (whole multi-part prompt, answer and sample solution on one dedicated
-successor). `cell.json` declares no `replaces` and no `retired_items` until Thomas
-approves; `scripts/validate-cell.mjs` verifies the 12 legacy cards stay untouched.
+successor). `cell.json` declares exactly those twelve `replaces` and no
+`retired_items`; `scripts/validate-cell.mjs` checks the fresh install and
+`scripts/validate-migration.mjs` checks that the 12 histories transfer unchanged,
+old ids leave active reviews, reinstall is idempotent and a library holding both
+ids refuses the automatic merge.
 
 ## Run and verify
 
@@ -84,4 +88,5 @@ screenshots to `BROWSER_QA_DIR`. Cell validation with the pinned zam-core:
 
 ```bash
 ZAM_CORE=file:///…/zam-core/dist/index.js node scripts/validate-cell.mjs
+ZAM_CORE=file:///…/zam-core/dist/index.js node scripts/validate-migration.mjs
 ```

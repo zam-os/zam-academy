@@ -61,7 +61,9 @@ vertieft (z. B. Gattungen im Epochenwandel, Sprachphilosophie, Semantik).
 
 ## 3. Bestandsabgleich alter ZAM-Karten (`replaces-de-by.json`)
 
-Status: **`proposal-only`** (`approved: null`). Referenz-Commit aus `zam-os/zam`:
+Status: **`approved`** (`approved: "2026-12-10"`). Thomas hat im OpenCode-Chat zu
+PR #325 am 10.12.2026 freigegeben: „Du darfst als Admin mergen, Mapping-Freigabe
+erteilt.“ Referenz-Commit aus `zam-os/zam`:
 `215ee0dc470436bc38286b52fad5e5f8630db8d4`. Drei byte-exakte Snapshots (LF) liegen
 unter [`tests/fixtures/`](../deutsch-gymnasium-12/tests/fixtures/):
 
@@ -74,7 +76,8 @@ unter [`tests/fixtures/`](../deutsch-gymnasium-12/tests/fixtures/):
 Diese drei Zellen gehören zur Gymnasium-Oberstufe: `deutsch-gymnasium-11` hat die
 Romantik-Zelle ausdrücklich „für ein späteres Oberstufenpaket“ aktiv gelassen, und
 `deutsch-fos-11` hat (von Thomas am 8.12.2026 bestätigt) alle drei Gymnasium-Zellen
-ausdrücklich außen vor gelassen. Dieses Paket übernimmt sie als Vorschlag:
+ausdrücklich außen vor gelassen. Dieses Paket übernimmt sie mit Thomas' Freigabe
+vom 10.12.2026:
 
 | Alte Karte | Kategorie | Nachfolger (Slug) | Begründung |
 | --- | --- | --- | --- |
@@ -91,14 +94,18 @@ ausdrücklich außen vor gelassen. Dieses Paket übernimmt sie als Vorschlag:
 | Gegenwart `…J03` Kehlmann/Konjunktiv I | A | `d12-gegenwartsliteratur-kehlmann-check` | Gleicher Einzelabruf (2.2.8). |
 | Gegenwart `…J04` Kehlmann + postdramatisches Theater | B | `d12-gegenwartsliteratur-kehlmann-recall` | Ganze Synthese (2.2.8). |
 
-Gesamtbilanz des Vorschlags: **6 A / 6 B / 0 C** über 12 Bestandsfragen in 3
-Snapshots. `cell.json` deklariert **keine** `replaces` und **keine**
+Gesamtbilanz (freigegeben): **6 A / 6 B / 0 C** über 12 Bestandsfragen in 3
+Snapshots. `cell.json` deklariert **genau diese zwölf** `replaces` und **keine**
 `retired_items`; die Nachfolgerkarten tragen den alten Inhalt (A: gleiche Frage,
-B: ganze Frage, Antwort und Musterlösung), aber noch kein `replaces`.
+B: ganze Frage, Antwort und Musterlösung; zwei B-Musterlösungen mit dokumentierter
+Zitatkorrektur, siehe `reason`).
 [`scripts/validate-cell.mjs`](../deutsch-gymnasium-12/scripts/validate-cell.mjs)
-prüft mit `zam-core@0.54.0` in Wegwerf-Bibliotheken, dass die Installation keine
-Karten anlegt, 126 neue Karten einschreibt, wiederholte Installation den
-Lernstand erhält und alle 12 alten Karten samt Reviews unverändert aktiv bleiben.
+prüft mit `zam-core@0.54.0` die frische Installation (126 Karten, idempotent);
+[`scripts/validate-migration.mjs`](../deutsch-gymnasium-12/scripts/validate-migration.mjs)
+prüft, dass die 12 Karten samt Review-Historien unverändert auf die Nachfolger
+übergehen, die alten Ids die aktiven Reviews verlassen, wiederholte Installation
+nichts ändert und eine Bibliothek mit beiden Ids die automatische Zusammenführung
+verweigert.
 
 ### Nachbarzellen – Frage an Thomas
 
