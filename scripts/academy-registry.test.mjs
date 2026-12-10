@@ -964,7 +964,17 @@ test("package details place the opening link after the title and reset a previou
     assert.deepEqual(link.children, ["Paket öffnen →"]);
     if (node.pkg.grades?.length > 1) {
       const facts = descendants(panel).find((n) => n.attrs?.class === "facts");
-      assert.ok(descendants(facts).some((n) => n.tag === "dd" && n.children.includes("Klassen 6–8")));
+      // The atlas labels a multi-grade package with its own grade range.
+      const grades = node.pkg.grades;
+      const consecutive = grades.every((grade, index) => grade === grades[0] + index);
+      const label = `Klassen ${consecutive ? `${grades[0]}–${grades.at(-1)}` : grades.join(", ")}`;
+      // One literal case keeps the rule itself honest: this package has always
+      // shown this exact range.
+      if (node.pkg.app === "informatik-realschule-8") assert.equal(label, "Klassen 6–8");
+      assert.ok(
+        descendants(facts).some((n) => n.tag === "dd" && n.children.includes(label)),
+        `${node.pkg.app}: grade fact "${label}"`,
+      );
       assert.ok(descendants(panel).some((n) => n.tag === "p" && n.children.includes(node.pkg.desc)));
     }
     const facts = panel.children.find((c) => c.tag === "dl").children.flat(Infinity);

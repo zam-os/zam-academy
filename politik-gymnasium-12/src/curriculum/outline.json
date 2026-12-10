@@ -1,0 +1,1091 @@
+{
+  "stages": [
+    {
+      "lb": 1,
+      "code": {
+        "gA": "LB 1",
+        "eA": "LB 1"
+      },
+      "hours": {
+        "gA": "ca. 12 Std.",
+        "eA": "ca. 24 Std."
+      },
+      "title": "Frieden und Sicherheit als zentrale Motive deutscher Außenpolitik verstehen",
+      "shortTitle": "Frieden & Sicherheit",
+      "icon": "<svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l8 4v5c0 5-3.4 8.5-8 10-4.6-1.5-8-5-8-10V7l8-4Z\"/><path d=\"M8.5 12.5c1.5-2 5.5-2 7 0\"/><path d=\"M12 8v8\"/></svg>"
+    },
+    {
+      "lb": 2,
+      "code": {
+        "gA": "LB 2",
+        "eA": "LB 2"
+      },
+      "hours": {
+        "gA": "ca. 16 Std.",
+        "eA": "ca. 32 Std."
+      },
+      "title": "Das europäische Projekt verstehen und mitgestalten",
+      "shortTitle": "Europa & EU",
+      "icon": "<svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"4.5\" r=\"1\"/><circle cx=\"17.3\" cy=\"6.7\" r=\"1\"/><circle cx=\"19.5\" cy=\"12\" r=\"1\"/><circle cx=\"17.3\" cy=\"17.3\" r=\"1\"/><circle cx=\"12\" cy=\"19.5\" r=\"1\"/><circle cx=\"6.7\" cy=\"17.3\" r=\"1\"/><circle cx=\"4.5\" cy=\"12\" r=\"1\"/><circle cx=\"6.7\" cy=\"6.7\" r=\"1\"/></svg>"
+    },
+    {
+      "lb": 3,
+      "code": {
+        "gA": "—",
+        "eA": "LB 3"
+      },
+      "hours": {
+        "gA": "nur eA",
+        "eA": "ca. 12 Std."
+      },
+      "title": "Politische Theorien und Utopien für die Gestaltung der Zukunft nutzen",
+      "shortTitle": "Theorien & Utopien",
+      "icon": "<svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 18h6\"/><path d=\"M10 21h4\"/><path d=\"M12 3a6 6 0 0 0-4 10.5c.8.8 1 1.6 1 2.5h6c0-.9.2-1.7 1-2.5A6 6 0 0 0 12 3Z\"/></svg>"
+    },
+    {
+      "lb": 4,
+      "code": {
+        "gA": "LB 3",
+        "eA": "LB 4"
+      },
+      "hours": {
+        "gA": "ca. 20 Std.",
+        "eA": "ca. 34 Std."
+      },
+      "title": "Politische Systeme vor dem Hintergrund aktueller Entwicklungen vergleichen und Demokratie wertschätzen",
+      "shortTitle": "Systeme im Vergleich",
+      "icon": "<svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 10h18\"/><path d=\"M5 10V19M10 10V19M14 10V19M19 10V19\"/><path d=\"M3 19h18\"/><path d=\"M3 10l9-6 9 6\"/></svg>"
+    },
+    {
+      "lb": 5,
+      "code": {
+        "gA": "LB 4",
+        "eA": "LB 5"
+      },
+      "hours": {
+        "gA": "ca. 8 Std.",
+        "eA": "ca. 10 Std."
+      },
+      "title": "Möglichkeiten der Demokratieförderung beurteilen",
+      "shortTitle": "Demokratieförderung",
+      "icon": "<svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 21V11\"/><path d=\"M12 11c0-4 3-7 7-7 0 4-3 7-7 7Z\"/><path d=\"M12 14c0-3-2.5-5.5-6-5.5 0 3 2.5 5.5 6 5.5Z\"/><path d=\"M7 21h10\"/></svg>"
+    }
+  ],
+  "sources": [
+    {
+      "id": "lehrplan-ga",
+      "label": "ISB Bayern · LehrplanPLUS PuG 12 (grundlegendes Anforderungsniveau)",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/pug/grundlegend"
+    },
+    {
+      "id": "lehrplan-ea",
+      "label": "ISB Bayern · LehrplanPLUS PuG 12 (erhöhtes Anforderungsniveau)",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/pug/erhoeht"
+    },
+    {
+      "id": "fachprofil",
+      "label": "ISB Bayern · Fachprofil Politik und Gesellschaft Gymnasium",
+      "url": "https://www.lehrplanplus.bayern.de/fachprofil/gymnasium/pug"
+    },
+    {
+      "id": "gg-art1",
+      "label": "Grundgesetz · Art. 1 (Menschenwürde, Menschenrechte, Grundrechtsbindung)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_1.html"
+    },
+    {
+      "id": "gg-art3",
+      "label": "Grundgesetz · Art. 3 (Gleichheit vor dem Gesetz)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_3.html"
+    },
+    {
+      "id": "gg-art5",
+      "label": "Grundgesetz · Art. 5 (Meinungs-, Informations- und Pressefreiheit)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_5.html"
+    },
+    {
+      "id": "gg-art20",
+      "label": "Grundgesetz · Art. 20 (Demokratie, Volkssouveränität, Gewaltenteilung)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_20.html"
+    },
+    {
+      "id": "gg-art23",
+      "label": "Grundgesetz · Art. 23 (Europäische Union)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_23.html"
+    },
+    {
+      "id": "gg-art24",
+      "label": "Grundgesetz · Art. 24 (Systeme gegenseitiger kollektiver Sicherheit)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_24.html"
+    },
+    {
+      "id": "gg-art26",
+      "label": "Grundgesetz · Art. 26 (Friedenssicherung, Kriegswaffen)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_26.html"
+    },
+    {
+      "id": "gg-art35",
+      "label": "Grundgesetz · Art. 35 (Amtshilfe, Katastrophenhilfe)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_35.html"
+    },
+    {
+      "id": "gg-art38",
+      "label": "Grundgesetz · Art. 38 (Wahlrechtsgrundsätze)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_38.html"
+    },
+    {
+      "id": "gg-art45b",
+      "label": "Grundgesetz · Art. 45b (Wehrbeauftragter des Bundestages)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_45b.html"
+    },
+    {
+      "id": "gg-art63",
+      "label": "Grundgesetz · Art. 63 (Wahl des Bundeskanzlers)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_63.html"
+    },
+    {
+      "id": "gg-art67",
+      "label": "Grundgesetz · Art. 67 (Konstruktives Misstrauensvotum)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_67.html"
+    },
+    {
+      "id": "gg-art87a",
+      "label": "Grundgesetz · Art. 87a (Aufstellung und Einsatz der Streitkräfte)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_87a.html"
+    },
+    {
+      "id": "gg-art93",
+      "label": "Grundgesetz · Art. 93 (Zuständigkeit des Bundesverfassungsgerichts)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_93.html"
+    },
+    {
+      "id": "gg-art115a",
+      "label": "Grundgesetz · Art. 115a (Feststellung des Verteidigungsfalles)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_115a.html"
+    },
+    {
+      "id": "parlbg",
+      "label": "Parlamentsbeteiligungsgesetz (ParlBG)",
+      "url": "https://www.gesetze-im-internet.de/parlbg/"
+    },
+    {
+      "id": "krwaffkontrg",
+      "label": "Kriegswaffenkontrollgesetz (KrWaffKontrG)",
+      "url": "https://www.gesetze-im-internet.de/krwaffkontrg/"
+    },
+    {
+      "id": "awg",
+      "label": "Außenwirtschaftsgesetz (AWG)",
+      "url": "https://www.gesetze-im-internet.de/awg_2013/"
+    },
+    {
+      "id": "bverfg-wahlcomputer",
+      "label": "Bundesverfassungsgericht · Urteil vom 3. März 2009 (Wahlcomputer)",
+      "url": "https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2009/03/cs20090303_2bvc000307.html"
+    },
+    {
+      "id": "bverfg-klima",
+      "label": "Bundesverfassungsgericht · Beschluss vom 24. März 2021 (Klimaschutz)",
+      "url": "https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2021/03/rs20210324_1bvr265618.html"
+    },
+    {
+      "id": "euv-art2",
+      "label": "Vertrag über die Europäische Union · Art. 2 EUV (Werte der Union)",
+      "url": "https://dejure.org/gesetze/EU/2.html"
+    },
+    {
+      "id": "euv-art7",
+      "label": "Vertrag über die Europäische Union · Art. 7 EUV (Verletzung der Werte)",
+      "url": "https://dejure.org/gesetze/EU/7.html"
+    },
+    {
+      "id": "euv-art16",
+      "label": "Vertrag über die Europäische Union · Art. 16 EUV (Rat, qualifizierte Mehrheit)",
+      "url": "https://dejure.org/gesetze/EU/16.html"
+    },
+    {
+      "id": "euv-art17",
+      "label": "Vertrag über die Europäische Union · Art. 17 EUV (Kommission)",
+      "url": "https://dejure.org/gesetze/EU/17.html"
+    },
+    {
+      "id": "euv-art31",
+      "label": "Vertrag über die Europäische Union · Art. 31 EUV (Beschlüsse in der GASP)",
+      "url": "https://dejure.org/gesetze/EU/31.html"
+    },
+    {
+      "id": "euv-art49",
+      "label": "Vertrag über die Europäische Union · Art. 49 EUV (Beitritt)",
+      "url": "https://dejure.org/gesetze/EU/49.html"
+    },
+    {
+      "id": "aeuv-art288",
+      "label": "Vertrag über die Arbeitsweise der EU · Art. 288 AEUV (Rechtsakte)",
+      "url": "https://dejure.org/gesetze/AEUV/288.html"
+    },
+    {
+      "id": "aeuv-art294",
+      "label": "Vertrag über die Arbeitsweise der EU · Art. 294 AEUV (Ordentliches Gesetzgebungsverfahren)",
+      "url": "https://dejure.org/gesetze/AEUV/294.html"
+    },
+    {
+      "id": "aeuv-art354",
+      "label": "Vertrag über die Arbeitsweise der EU · Art. 354 AEUV (Abstimmungen nach Art. 7 EUV)",
+      "url": "https://dejure.org/gesetze/AEUV/354.html"
+    },
+    {
+      "id": "kommission",
+      "label": "Europäische Kommission · offizielle Website",
+      "url": "https://commission.europa.eu/index_de"
+    },
+    {
+      "id": "eurobarometer",
+      "label": "Eurobarometer · Umfragen im Auftrag der EU-Organe",
+      "url": "https://europa.eu/eurobarometer/"
+    },
+    {
+      "id": "eci",
+      "label": "Europäische Bürgerinitiative · offizielle Seite",
+      "url": "https://europa.eu/citizens-initiative/_de"
+    },
+    {
+      "id": "eeas",
+      "label": "Europäischer Auswärtiger Dienst (EEAS)",
+      "url": "https://www.eeas.europa.eu/_en"
+    },
+    {
+      "id": "erasmus-plus",
+      "label": "Europäische Kommission · Erasmus+",
+      "url": "https://erasmus-plus.ec.europa.eu/de"
+    },
+    {
+      "id": "erasmusplus-de",
+      "label": "Nationale Agenturen · Erasmus+ in Deutschland",
+      "url": "https://www.erasmusplus.de/"
+    },
+    {
+      "id": "transparenzregister",
+      "label": "Transparenzregister der Europäischen Union",
+      "url": "https://transparency-register.europa.eu/index_de"
+    },
+    {
+      "id": "enlargement",
+      "label": "Europäische Kommission · Enlargement and Eastern Neighbourhood",
+      "url": "https://enlargement.ec.europa.eu/index_en"
+    },
+    {
+      "id": "bundestag-europa",
+      "label": "Deutscher Bundestag · Ausschuss für die Angelegenheiten der EU",
+      "url": "https://www.bundestag.de/europa"
+    },
+    {
+      "id": "auswaertiges-amt",
+      "label": "Auswärtiges Amt · Deutsche Außenpolitik",
+      "url": "https://www.auswaertiges-amt.de/de"
+    },
+    {
+      "id": "bmvg",
+      "label": "Bundesministerium der Verteidigung",
+      "url": "https://www.bmvg.de/de"
+    },
+    {
+      "id": "bundeswehr",
+      "label": "Bundeswehr · offizielle Website",
+      "url": "https://www.bundeswehr.de/de"
+    },
+    {
+      "id": "wehrbeauftragter",
+      "label": "Deutscher Bundestag · Wehrbeauftragter",
+      "url": "https://www.bundestag.de/parlament/wehrbeauftragter"
+    },
+    {
+      "id": "bmz",
+      "label": "Bundesministerium für wirtschaftliche Zusammenarbeit und Entwicklung (BMZ)",
+      "url": "https://www.bmz.de/de"
+    },
+    {
+      "id": "bmz-flucht",
+      "label": "BMZ · Menschen auf der Flucht (Beschäftigungsoffensive Nahost)",
+      "url": "https://www.bmz.de/de/themen/flucht"
+    },
+    {
+      "id": "giz",
+      "label": "Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ)",
+      "url": "https://www.giz.de/de/html/index.html"
+    },
+    {
+      "id": "kfw",
+      "label": "KfW Entwicklungsbank",
+      "url": "https://www.kfw-entwicklungsbank.de/"
+    },
+    {
+      "id": "zfd",
+      "label": "Ziviler Friedensdienst (ZFD)",
+      "url": "https://www.ziviler-friedensdienst.org/de"
+    },
+    {
+      "id": "zif",
+      "label": "Zentrum für Internationale Friedenseinsätze (ZIF Berlin)",
+      "url": "https://www.zif-berlin.org/"
+    },
+    {
+      "id": "frient",
+      "label": "FriEnt · Arbeitsgemeinschaft für Frieden und Entwicklung",
+      "url": "https://www.frient.de/"
+    },
+    {
+      "id": "bsi",
+      "label": "Bundesamt für Sicherheit in der Informationstechnik (BSI)",
+      "url": "https://www.bsi.bund.de/DE/Home/home_node.html"
+    },
+    {
+      "id": "bbk",
+      "label": "Bundesamt für Bevölkerungsschutz und Katastrophenhilfe (BBK)",
+      "url": "https://www.bbk.bund.de/DE/Home/home_node.html"
+    },
+    {
+      "id": "nss",
+      "label": "Nationale Sicherheitsstrategie der Bundesrepublik Deutschland",
+      "url": "https://www.nationalesicherheitsstrategie.de/"
+    },
+    {
+      "id": "hybridcoe",
+      "label": "Hybrid CoE · European Centre of Excellence for Countering Hybrid Threats",
+      "url": "https://www.hybridcoe.fi/"
+    },
+    {
+      "id": "nato",
+      "label": "NATO · North Atlantic Treaty Organization",
+      "url": "https://www.nato.int/cps/en/natohq/index.htm"
+    },
+    {
+      "id": "odihr",
+      "label": "OSZE/ODIHR · Wahlbeobachtung",
+      "url": "https://www.osce.org/odihr/elections"
+    },
+    {
+      "id": "verfassungsschutz",
+      "label": "Bundesamt für Verfassungsschutz",
+      "url": "https://www.verfassungsschutz.de/"
+    },
+    {
+      "id": "exit",
+      "label": "EXIT-Deutschland · Ausstieg aus dem Rechtsextremismus",
+      "url": "https://www.exit-deutschland.de/"
+    },
+    {
+      "id": "unric-charta",
+      "label": "UNRIC · Die Charta der Vereinten Nationen",
+      "url": "https://unric.org/de/die-charta-der-vereinten-nationen/"
+    },
+    {
+      "id": "aemr",
+      "label": "Vereinte Nationen · Allgemeine Erklärung der Menschenrechte (deutsch, PDF)",
+      "url": "https://www.un.org/depts/german/menschenrechte/aemr.pdf"
+    },
+    {
+      "id": "dimr",
+      "label": "Deutsches Institut für Menschenrechte",
+      "url": "https://www.institut-fuer-menschenrechte.de/"
+    },
+    {
+      "id": "brk",
+      "label": "UN-Behindertenrechtskonvention · Text und Erläuterungen",
+      "url": "https://www.behindertenrechtskonvention.info/"
+    },
+    {
+      "id": "freedomhouse",
+      "label": "Freedom House · Freedom in the World",
+      "url": "https://freedomhouse.org/report/freedom-world"
+    },
+    {
+      "id": "freedomhouse-methode",
+      "label": "Freedom House · Research Methodology",
+      "url": "https://freedomhouse.org/reports/freedom-world/freedom-world-research-methodology"
+    },
+    {
+      "id": "bti",
+      "label": "Bertelsmann Transformation Index (BTI)",
+      "url": "https://bti-project.org/de/"
+    },
+    {
+      "id": "bti-methode",
+      "label": "BTI · Methode des Transformationsindex",
+      "url": "https://www.bti-project.org/de/methode"
+    },
+    {
+      "id": "vdem",
+      "label": "V-Dem Institute · Varieties of Democracy",
+      "url": "https://www.v-dem.net/"
+    },
+    {
+      "id": "fsi",
+      "label": "The Fund for Peace · Fragile States Index",
+      "url": "https://fragilestatesindex.org/"
+    },
+    {
+      "id": "idea",
+      "label": "International IDEA · Institute for Democracy and Electoral Assistance",
+      "url": "https://www.idea.int/"
+    },
+    {
+      "id": "sor-smc",
+      "label": "Schule ohne Rassismus – Schule mit Courage",
+      "url": "https://www.schule-ohne-rassismus.org/"
+    },
+    {
+      "id": "bundestag-buergerraete",
+      "label": "Deutscher Bundestag · Bürgerräte",
+      "url": "https://www.bundestag.de/buergerraete"
+    },
+    {
+      "id": "tab",
+      "label": "Büro für Technikfolgen-Abschätzung beim Deutschen Bundestag (TAB)",
+      "url": "https://www.tab-beim-bundestag.de/"
+    },
+    {
+      "id": "bpb-europa",
+      "label": "bpb · Themen: Europa",
+      "url": "https://www.bpb.de/themen/europa/"
+    },
+    {
+      "id": "bpb-eu",
+      "label": "bpb · Themen: Europäische Union",
+      "url": "https://www.bpb.de/themen/europa/europaeische-union/"
+    },
+    {
+      "id": "bpb-europalexikon",
+      "label": "bpb · Das Europalexikon",
+      "url": "https://www.bpb.de/kurz-knapp/lexika/das-europalexikon/"
+    },
+    {
+      "id": "bpb-europawahlen",
+      "label": "bpb · Themen: Europawahlen",
+      "url": "https://www.bpb.de/themen/europa/europawahlen/"
+    },
+    {
+      "id": "bpb-politiklexikon",
+      "label": "bpb · Das Politiklexikon",
+      "url": "https://www.bpb.de/kurz-knapp/lexika/politiklexikon/"
+    },
+    {
+      "id": "bpb-politisches-system",
+      "label": "bpb · Themen: Politisches System",
+      "url": "https://www.bpb.de/themen/politisches-system/"
+    },
+    {
+      "id": "bpb-deutsche-demokratie",
+      "label": "bpb · Deutsche Demokratie",
+      "url": "https://www.bpb.de/themen/politisches-system/deutsche-demokratie/"
+    },
+    {
+      "id": "bpb-kriege",
+      "label": "bpb · Themen: Kriege und Konflikte",
+      "url": "https://www.bpb.de/themen/kriege-konflikte/"
+    },
+    {
+      "id": "bpb-innere-sicherheit",
+      "label": "bpb · Themen: Innere Sicherheit",
+      "url": "https://www.bpb.de/themen/innere-sicherheit/"
+    },
+    {
+      "id": "bpb-rechtsextremismus",
+      "label": "bpb · Themen: Rechtsextremismus",
+      "url": "https://www.bpb.de/themen/rechtsextremismus/"
+    },
+    {
+      "id": "bpb-islamismus",
+      "label": "bpb · Themen: Islamismus",
+      "url": "https://www.bpb.de/themen/islamismus/"
+    },
+    {
+      "id": "bpb-globalisierung",
+      "label": "bpb · Themen: Globalisierung",
+      "url": "https://www.bpb.de/themen/globalisierung/"
+    },
+    {
+      "id": "bpb-medien",
+      "label": "bpb · Themen: Medien und Journalismus",
+      "url": "https://www.bpb.de/themen/medien-journalismus/"
+    },
+    {
+      "id": "bpb-migration",
+      "label": "bpb · Themen: Migration und Integration",
+      "url": "https://www.bpb.de/themen/migration-integration/"
+    },
+    {
+      "id": "wiki-frieden",
+      "label": "Wikipedia · Frieden",
+      "url": "https://de.wikipedia.org/wiki/Frieden"
+    },
+    {
+      "id": "wiki-positiver-frieden",
+      "label": "Wikipedia · Positiver Frieden",
+      "url": "https://de.wikipedia.org/wiki/Positiver_Frieden"
+    },
+    {
+      "id": "wiki-galtung",
+      "label": "Wikipedia · Johan Galtung",
+      "url": "https://de.wikipedia.org/wiki/Johan_Galtung"
+    },
+    {
+      "id": "wiki-strukturelle-gewalt",
+      "label": "Wikipedia · Strukturelle Gewalt",
+      "url": "https://de.wikipedia.org/wiki/Strukturelle_Gewalt"
+    },
+    {
+      "id": "wiki-krieg",
+      "label": "Wikipedia · Krieg",
+      "url": "https://de.wikipedia.org/wiki/Krieg"
+    },
+    {
+      "id": "wiki-asymmetrisch",
+      "label": "Wikipedia · Asymmetrische Kriegführung",
+      "url": "https://de.wikipedia.org/wiki/Asymmetrische_Kriegf%C3%BChrung"
+    },
+    {
+      "id": "wiki-buergerkrieg",
+      "label": "Wikipedia · Bürgerkrieg",
+      "url": "https://de.wikipedia.org/wiki/B%C3%BCrgerkrieg"
+    },
+    {
+      "id": "wiki-hybrider-krieg",
+      "label": "Wikipedia · Hybrider Krieg",
+      "url": "https://de.wikipedia.org/wiki/Hybrider_Krieg"
+    },
+    {
+      "id": "wiki-desinformation",
+      "label": "Wikipedia · Desinformation",
+      "url": "https://de.wikipedia.org/wiki/Desinformation"
+    },
+    {
+      "id": "wiki-doxing",
+      "label": "Wikipedia · Doxing",
+      "url": "https://de.wikipedia.org/wiki/Doxing"
+    },
+    {
+      "id": "wiki-proliferation",
+      "label": "Wikipedia · Proliferation",
+      "url": "https://de.wikipedia.org/wiki/Proliferation"
+    },
+    {
+      "id": "wiki-vernetzte-sicherheit",
+      "label": "Wikipedia · Vernetzte Sicherheit",
+      "url": "https://de.wikipedia.org/wiki/Vernetzte_Sicherheit"
+    },
+    {
+      "id": "wiki-nss",
+      "label": "Wikipedia · Nationale Sicherheitsstrategie (Deutschland)",
+      "url": "https://de.wikipedia.org/wiki/Nationale_Sicherheitsstrategie_(Deutschland)"
+    },
+    {
+      "id": "wiki-bsi",
+      "label": "Wikipedia · Bundesamt für Sicherheit in der Informationstechnik",
+      "url": "https://de.wikipedia.org/wiki/Bundesamt_f%C3%BCr_Sicherheit_in_der_Informationstechnik"
+    },
+    {
+      "id": "wiki-terrorismus",
+      "label": "Wikipedia · Terrorismus",
+      "url": "https://de.wikipedia.org/wiki/Terrorismus"
+    },
+    {
+      "id": "wiki-radikalisierung",
+      "label": "Wikipedia · Radikalisierung",
+      "url": "https://de.wikipedia.org/wiki/Radikalisierung"
+    },
+    {
+      "id": "wiki-gtaz",
+      "label": "Wikipedia · Gemeinsames Terrorismusabwehrzentrum",
+      "url": "https://de.wikipedia.org/wiki/Gemeinsames_Terrorismusabwehrzentrum"
+    },
+    {
+      "id": "wiki-bundeswehr",
+      "label": "Wikipedia · Bundeswehr",
+      "url": "https://de.wikipedia.org/wiki/Bundeswehr"
+    },
+    {
+      "id": "wiki-parlamentsarmee",
+      "label": "Wikipedia · Parlamentsarmee",
+      "url": "https://de.wikipedia.org/wiki/Parlamentsarmee"
+    },
+    {
+      "id": "wiki-parlbg",
+      "label": "Wikipedia · Parlamentsbeteiligungsgesetz",
+      "url": "https://de.wikipedia.org/wiki/Parlamentsbeteiligungsgesetz"
+    },
+    {
+      "id": "wiki-waffenexport",
+      "label": "Wikipedia · Waffenexport",
+      "url": "https://de.wikipedia.org/wiki/Waffenexport"
+    },
+    {
+      "id": "wiki-bundessicherheitsrat",
+      "label": "Wikipedia · Bundessicherheitsrat",
+      "url": "https://de.wikipedia.org/wiki/Bundessicherheitsrat"
+    },
+    {
+      "id": "wiki-zfd",
+      "label": "Wikipedia · Ziviler Friedensdienst",
+      "url": "https://de.wikipedia.org/wiki/Ziviler_Friedensdienst"
+    },
+    {
+      "id": "wiki-zivile-konfliktbearbeitung",
+      "label": "Wikipedia · Zivile Konfliktbearbeitung",
+      "url": "https://de.wikipedia.org/wiki/Zivile_Konfliktbearbeitung"
+    },
+    {
+      "id": "wiki-krisenpraevention",
+      "label": "Wikipedia · Krisenprävention",
+      "url": "https://de.wikipedia.org/wiki/Krisenpr%C3%A4vention"
+    },
+    {
+      "id": "wiki-ez",
+      "label": "Wikipedia · Entwicklungszusammenarbeit",
+      "url": "https://de.wikipedia.org/wiki/Entwicklungszusammenarbeit"
+    },
+    {
+      "id": "wiki-osze",
+      "label": "Wikipedia · Organisation für Sicherheit und Zusammenarbeit in Europa",
+      "url": "https://de.wikipedia.org/wiki/Organisation_f%C3%BCr_Sicherheit_und_Zusammenarbeit_in_Europa"
+    },
+    {
+      "id": "wiki-eulex",
+      "label": "Wikipedia · Rechtsstaatlichkeitsmission der EU im Kosovo (EULEX)",
+      "url": "https://de.wikipedia.org/wiki/EULEX_Kosovo"
+    },
+    {
+      "id": "wiki-eu",
+      "label": "Wikipedia · Europäische Union",
+      "url": "https://de.wikipedia.org/wiki/Europ%C3%A4ische_Union"
+    },
+    {
+      "id": "wiki-lissabon",
+      "label": "Wikipedia · Vertrag von Lissabon",
+      "url": "https://de.wikipedia.org/wiki/Vertrag_von_Lissabon"
+    },
+    {
+      "id": "wiki-schuman",
+      "label": "Wikipedia · Schuman-Plan",
+      "url": "https://de.wikipedia.org/wiki/Schuman-Plan"
+    },
+    {
+      "id": "wiki-grundrechtecharta",
+      "label": "Wikipedia · Charta der Grundrechte der Europäischen Union",
+      "url": "https://de.wikipedia.org/wiki/Charta_der_Grundrechte_der_Europ%C3%A4ischen_Union"
+    },
+    {
+      "id": "wiki-eugh",
+      "label": "Wikipedia · Europäischer Gerichtshof",
+      "url": "https://de.wikipedia.org/wiki/Europ%C3%A4ischer_Gerichtshof"
+    },
+    {
+      "id": "wiki-ep",
+      "label": "Wikipedia · Europäisches Parlament",
+      "url": "https://de.wikipedia.org/wiki/Europ%C3%A4isches_Parlament"
+    },
+    {
+      "id": "wiki-kommission",
+      "label": "Wikipedia · Europäische Kommission",
+      "url": "https://de.wikipedia.org/wiki/Europ%C3%A4ische_Kommission"
+    },
+    {
+      "id": "wiki-europaeischer-rat",
+      "label": "Wikipedia · Europäischer Rat",
+      "url": "https://de.wikipedia.org/wiki/Europ%C3%A4ischer_Rat"
+    },
+    {
+      "id": "wiki-rat-eu",
+      "label": "Wikipedia · Rat der Europäischen Union",
+      "url": "https://de.wikipedia.org/wiki/Rat_der_Europ%C3%A4ischen_Union"
+    },
+    {
+      "id": "wiki-ogv",
+      "label": "Wikipedia · Ordentliches Gesetzgebungsverfahren",
+      "url": "https://de.wikipedia.org/wiki/Ordentliches_Gesetzgebungsverfahren"
+    },
+    {
+      "id": "wiki-verordnung",
+      "label": "Wikipedia · Verordnung (EU)",
+      "url": "https://de.wikipedia.org/wiki/Verordnung_(EU)"
+    },
+    {
+      "id": "wiki-richtlinie",
+      "label": "Wikipedia · Richtlinie (EU)",
+      "url": "https://de.wikipedia.org/wiki/Richtlinie_(EU)"
+    },
+    {
+      "id": "wiki-trilog",
+      "label": "Wikipedia · Trilog",
+      "url": "https://de.wikipedia.org/wiki/Trilog"
+    },
+    {
+      "id": "wiki-dsgvo",
+      "label": "Wikipedia · Datenschutz-Grundverordnung",
+      "url": "https://de.wikipedia.org/wiki/Datenschutz-Grundverordnung"
+    },
+    {
+      "id": "wiki-asylpolitik",
+      "label": "Wikipedia · Asylpolitik der Europäischen Union",
+      "url": "https://de.wikipedia.org/wiki/Gemeinsames_Europ%C3%A4isches_Asylsystem"
+    },
+    {
+      "id": "wiki-lobbyismus",
+      "label": "Wikipedia · Lobbyismus",
+      "url": "https://de.wikipedia.org/wiki/Lobbyismus"
+    },
+    {
+      "id": "wiki-gasp",
+      "label": "Wikipedia · Gemeinsame Außen- und Sicherheitspolitik",
+      "url": "https://de.wikipedia.org/wiki/Gemeinsame_Au%C3%9Fen-_und_Sicherheitspolitik"
+    },
+    {
+      "id": "wiki-gsvp",
+      "label": "Wikipedia · Gemeinsame Sicherheits- und Verteidigungspolitik",
+      "url": "https://de.wikipedia.org/wiki/Gemeinsame_Sicherheits-_und_Verteidigungspolitik"
+    },
+    {
+      "id": "wiki-demokratiedefizit",
+      "label": "Wikipedia · Demokratiedefizit der Europäischen Union",
+      "url": "https://de.wikipedia.org/wiki/Demokratiedefizit_der_Europ%C3%A4ischen_Union"
+    },
+    {
+      "id": "wiki-eci",
+      "label": "Wikipedia · Europäische Bürgerinitiative",
+      "url": "https://de.wikipedia.org/wiki/Europ%C3%A4ische_B%C3%BCrgerinitiative"
+    },
+    {
+      "id": "wiki-erweiterung",
+      "label": "Wikipedia · Erweiterung der Europäischen Union",
+      "url": "https://de.wikipedia.org/wiki/Erweiterung_der_Europ%C3%A4ischen_Union"
+    },
+    {
+      "id": "wiki-kopenhagen",
+      "label": "Wikipedia · Kopenhagener Kriterien",
+      "url": "https://de.wikipedia.org/wiki/Kopenhagener_Kriterien"
+    },
+    {
+      "id": "wiki-szenariotechnik",
+      "label": "Wikipedia · Szenariotechnik",
+      "url": "https://de.wikipedia.org/wiki/Szenariotechnik"
+    },
+    {
+      "id": "wiki-eurobarometer",
+      "label": "Wikipedia · Eurobarometer",
+      "url": "https://de.wikipedia.org/wiki/Eurobarometer"
+    },
+    {
+      "id": "wiki-erasmus",
+      "label": "Wikipedia · Erasmus+",
+      "url": "https://de.wikipedia.org/wiki/Erasmus%2B"
+    },
+    {
+      "id": "wiki-konservatismus",
+      "label": "Wikipedia · Konservatismus",
+      "url": "https://de.wikipedia.org/wiki/Konservatismus"
+    },
+    {
+      "id": "wiki-liberalismus",
+      "label": "Wikipedia · Liberalismus",
+      "url": "https://de.wikipedia.org/wiki/Liberalismus"
+    },
+    {
+      "id": "wiki-sozialismus",
+      "label": "Wikipedia · Sozialismus",
+      "url": "https://de.wikipedia.org/wiki/Sozialismus"
+    },
+    {
+      "id": "wiki-locke",
+      "label": "Wikipedia · John Locke",
+      "url": "https://de.wikipedia.org/wiki/John_Locke"
+    },
+    {
+      "id": "wiki-zwei-abhandlungen",
+      "label": "Wikipedia · Zwei Abhandlungen über die Regierung",
+      "url": "https://de.wikipedia.org/wiki/Zwei_Abhandlungen_%C3%BCber_die_Regierung"
+    },
+    {
+      "id": "wiki-montesquieu",
+      "label": "Wikipedia · Montesquieu",
+      "url": "https://de.wikipedia.org/wiki/Montesquieu"
+    },
+    {
+      "id": "wiki-geist-gesetze",
+      "label": "Wikipedia · Vom Geist der Gesetze",
+      "url": "https://de.wikipedia.org/wiki/Vom_Geist_der_Gesetze"
+    },
+    {
+      "id": "wiki-gewaltenteilung",
+      "label": "Wikipedia · Gewaltenteilung",
+      "url": "https://de.wikipedia.org/wiki/Gewaltenteilung"
+    },
+    {
+      "id": "wiki-volkssouveraenitaet",
+      "label": "Wikipedia · Volkssouveränität",
+      "url": "https://de.wikipedia.org/wiki/Volkssouver%C3%A4nit%C3%A4t"
+    },
+    {
+      "id": "wiki-gesellschaftsvertrag",
+      "label": "Wikipedia · Gesellschaftsvertrag",
+      "url": "https://de.wikipedia.org/wiki/Gesellschaftsvertrag"
+    },
+    {
+      "id": "wiki-utopie",
+      "label": "Wikipedia · Utopie",
+      "url": "https://de.wikipedia.org/wiki/Utopie"
+    },
+    {
+      "id": "wiki-utopia",
+      "label": "Wikipedia · Utopia (Roman)",
+      "url": "https://de.wikipedia.org/wiki/Utopia_(Roman)"
+    },
+    {
+      "id": "wiki-dystopie",
+      "label": "Wikipedia · Dystopie",
+      "url": "https://de.wikipedia.org/wiki/Dystopie"
+    },
+    {
+      "id": "wiki-corpus-delicti",
+      "label": "Wikipedia · Corpus Delicti (Roman)",
+      "url": "https://de.wikipedia.org/wiki/Corpus_Delicti_(Roman)"
+    },
+    {
+      "id": "wiki-qualityland",
+      "label": "Wikipedia · Qualityland",
+      "url": "https://de.wikipedia.org/wiki/QualityLand"
+    },
+    {
+      "id": "wiki-politikberatung",
+      "label": "Wikipedia · Politikberatung",
+      "url": "https://de.wikipedia.org/wiki/Politikberatung"
+    },
+    {
+      "id": "wiki-tfa",
+      "label": "Wikipedia · Technikfolgenabschätzung",
+      "url": "https://de.wikipedia.org/wiki/Technikfolgenabsch%C3%A4tzung"
+    },
+    {
+      "id": "wiki-prognose",
+      "label": "Wikipedia · Prognose",
+      "url": "https://de.wikipedia.org/wiki/Prognose"
+    },
+    {
+      "id": "wiki-enquete",
+      "label": "Wikipedia · Enquete-Kommission",
+      "url": "https://de.wikipedia.org/wiki/Enquete-Kommission"
+    },
+    {
+      "id": "wiki-fdgo",
+      "label": "Wikipedia · Freiheitliche demokratische Grundordnung",
+      "url": "https://de.wikipedia.org/wiki/Freiheitlich-demokratische_Grundordnung"
+    },
+    {
+      "id": "wiki-pluralismus",
+      "label": "Wikipedia · Pluralismus (Politik)",
+      "url": "https://de.wikipedia.org/wiki/Pluralismus_(Politik)"
+    },
+    {
+      "id": "wiki-freedom-house",
+      "label": "Wikipedia · Freedom House",
+      "url": "https://de.wikipedia.org/wiki/Freedom_House"
+    },
+    {
+      "id": "wiki-bti",
+      "label": "Wikipedia · Bertelsmann Transformation Index",
+      "url": "https://de.wikipedia.org/wiki/Bertelsmann_Transformation_Index"
+    },
+    {
+      "id": "wiki-demokratie",
+      "label": "Wikipedia · Demokratie",
+      "url": "https://de.wikipedia.org/wiki/Demokratie"
+    },
+    {
+      "id": "wiki-diktatur",
+      "label": "Wikipedia · Diktatur",
+      "url": "https://de.wikipedia.org/wiki/Diktatur"
+    },
+    {
+      "id": "wiki-totalitarismus",
+      "label": "Wikipedia · Totalitarismus",
+      "url": "https://de.wikipedia.org/wiki/Totalitarismus"
+    },
+    {
+      "id": "wiki-autoritarismus",
+      "label": "Wikipedia · Autoritarismus",
+      "url": "https://de.wikipedia.org/wiki/Autoritarismus"
+    },
+    {
+      "id": "wiki-menschenrechte",
+      "label": "Wikipedia · Menschenrechte",
+      "url": "https://de.wikipedia.org/wiki/Menschenrechte"
+    },
+    {
+      "id": "wiki-verfassungswirklichkeit",
+      "label": "Wikipedia · Verfassungswirklichkeit",
+      "url": "https://de.wikipedia.org/wiki/Verfassungswirklichkeit"
+    },
+    {
+      "id": "wiki-parlamentarisch",
+      "label": "Wikipedia · Parlamentarisches Regierungssystem",
+      "url": "https://de.wikipedia.org/wiki/Parlamentarisches_Regierungssystem"
+    },
+    {
+      "id": "wiki-praesidentiell",
+      "label": "Wikipedia · Präsidentielles Regierungssystem",
+      "url": "https://de.wikipedia.org/wiki/Pr%C3%A4sidentielles_Regierungssystem"
+    },
+    {
+      "id": "wiki-semipraesidentiell",
+      "label": "Wikipedia · Semipräsidentielles Regierungssystem",
+      "url": "https://de.wikipedia.org/wiki/Semipr%C3%A4sidentielles_Regierungssystem"
+    },
+    {
+      "id": "wiki-kohabitation",
+      "label": "Wikipedia · Kohabitation",
+      "url": "https://de.wikipedia.org/wiki/Kohabitation"
+    },
+    {
+      "id": "wiki-frankreich",
+      "label": "Wikipedia · Politisches System Frankreichs",
+      "url": "https://de.wikipedia.org/wiki/Politisches_System_Frankreichs"
+    },
+    {
+      "id": "wiki-usa",
+      "label": "Wikipedia · Politisches System der Vereinigten Staaten",
+      "url": "https://de.wikipedia.org/wiki/Politisches_System_der_Vereinigten_Staaten"
+    },
+    {
+      "id": "wiki-personalisierung",
+      "label": "Wikipedia · Personalisierung (Politik)",
+      "url": "https://de.wikipedia.org/wiki/Personalisierung_(Politik)"
+    },
+    {
+      "id": "wiki-defekte-demokratie",
+      "label": "Wikipedia · Defekte Demokratie",
+      "url": "https://de.wikipedia.org/wiki/Defekte_Demokratie"
+    },
+    {
+      "id": "wiki-verfassungsbeschwerde",
+      "label": "Wikipedia · Verfassungsbeschwerde",
+      "url": "https://de.wikipedia.org/wiki/Verfassungsbeschwerde"
+    },
+    {
+      "id": "wiki-minderheitenschutz",
+      "label": "Wikipedia · Minderheitenschutz",
+      "url": "https://de.wikipedia.org/wiki/Minderheitenschutz"
+    },
+    {
+      "id": "wiki-brk",
+      "label": "Wikipedia · Übereinkommen über die Rechte von Menschen mit Behinderungen",
+      "url": "https://de.wikipedia.org/wiki/%C3%9Cbereinkommen_%C3%BCber_die_Rechte_von_Menschen_mit_Behinderungen"
+    },
+    {
+      "id": "wiki-antisemitismus",
+      "label": "Wikipedia · Antisemitismus",
+      "url": "https://de.wikipedia.org/wiki/Antisemitismus"
+    },
+    {
+      "id": "wiki-frauenquote",
+      "label": "Wikipedia · Frauenquote",
+      "url": "https://de.wikipedia.org/wiki/Frauenquote"
+    },
+    {
+      "id": "wiki-ehe-fuer-alle",
+      "label": "Wikipedia · Gesetz zur Einführung des Rechts auf Eheschließung für Personen gleichen Geschlechts",
+      "url": "https://de.wikipedia.org/wiki/Gesetz_zur_Einf%C3%BChrung_des_Rechts_auf_Eheschlie%C3%9Fung_f%C3%BCr_Personen_gleichen_Geschlechts"
+    },
+    {
+      "id": "wiki-drittes-geschlecht",
+      "label": "Wikipedia · Drittes Geschlecht",
+      "url": "https://de.wikipedia.org/wiki/Drittes_Geschlecht"
+    },
+    {
+      "id": "wiki-ksg",
+      "label": "Wikipedia · Bundes-Klimaschutzgesetz",
+      "url": "https://de.wikipedia.org/wiki/Bundes-Klimaschutzgesetz"
+    },
+    {
+      "id": "wiki-kompromiss",
+      "label": "Wikipedia · Kompromiss",
+      "url": "https://de.wikipedia.org/wiki/Kompromiss"
+    },
+    {
+      "id": "wiki-buergerrat",
+      "label": "Wikipedia · Bürgerrat",
+      "url": "https://de.wikipedia.org/wiki/B%C3%BCrgerrat"
+    },
+    {
+      "id": "wiki-e-voting",
+      "label": "Wikipedia · Elektronische Stimmabgabe",
+      "url": "https://de.wikipedia.org/wiki/Elektronische_Stimmabgabe"
+    },
+    {
+      "id": "wiki-direktwahl",
+      "label": "Wikipedia · Direktwahl",
+      "url": "https://de.wikipedia.org/wiki/Direktwahl"
+    },
+    {
+      "id": "wiki-volksentscheid",
+      "label": "Wikipedia · Volksentscheid",
+      "url": "https://de.wikipedia.org/wiki/Volksentscheid"
+    },
+    {
+      "id": "wiki-gegenoeffentlichkeit",
+      "label": "Wikipedia · Gegenöffentlichkeit",
+      "url": "https://de.wikipedia.org/wiki/Gegen%C3%B6ffentlichkeit"
+    },
+    {
+      "id": "wiki-internetzensur",
+      "label": "Wikipedia · Zensur im Internet",
+      "url": "https://de.wikipedia.org/wiki/Zensur_im_Internet"
+    },
+    {
+      "id": "wiki-schwacher-staat",
+      "label": "Wikipedia · Schwacher Staat (fragile Staatlichkeit)",
+      "url": "https://de.wikipedia.org/wiki/Fragile_Staatlichkeit"
+    },
+    {
+      "id": "wiki-staatszerfall",
+      "label": "Wikipedia · Staatszerfall",
+      "url": "https://de.wikipedia.org/wiki/Staatszerfall"
+    },
+    {
+      "id": "wiki-gewaltmonopol",
+      "label": "Wikipedia · Gewaltmonopol des Staates",
+      "url": "https://de.wikipedia.org/wiki/Gewaltmonopol_des_Staates"
+    },
+    {
+      "id": "wiki-nationenbildung",
+      "label": "Wikipedia · Nationenbildung (Nation- und State-Building)",
+      "url": "https://de.wikipedia.org/wiki/Nationenbildung"
+    },
+    {
+      "id": "wiki-demokratisierung",
+      "label": "Wikipedia · Demokratisierung",
+      "url": "https://de.wikipedia.org/wiki/Demokratisierung"
+    },
+    {
+      "id": "wiki-demokratiefoerderung",
+      "label": "Wikipedia · Demokratieförderung",
+      "url": "https://de.wikipedia.org/wiki/Demokratief%C3%B6rderung"
+    },
+    {
+      "id": "wiki-zivilgesellschaft",
+      "label": "Wikipedia · Zivilgesellschaft",
+      "url": "https://de.wikipedia.org/wiki/Zivilgesellschaft"
+    },
+    {
+      "id": "wiki-ngo",
+      "label": "Wikipedia · Nichtregierungsorganisation",
+      "url": "https://de.wikipedia.org/wiki/Nichtregierungsorganisation"
+    },
+    {
+      "id": "wiki-io",
+      "label": "Wikipedia · Internationale Organisation",
+      "url": "https://de.wikipedia.org/wiki/Internationale_Organisation"
+    },
+    {
+      "id": "wiki-arabischer-fruehling",
+      "label": "Wikipedia · Arabischer Frühling",
+      "url": "https://de.wikipedia.org/wiki/Arabischer_Fr%C3%BChling"
+    }
+  ]
+}
