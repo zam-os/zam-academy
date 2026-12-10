@@ -65,7 +65,6 @@ describe("Published cell contract and proposal-only legacy mapping", () => {
       for (const item of atom.practice_items) {
         expect(item.id).toMatch(idPattern);
         expect(item.source_link).toBe(atom.source_link);
-        expect("replaces" in item).toBe(false);
         if (item.tier === "tier1_fast") {
           const fc = "fast_check" in item ? item.fast_check : undefined;
           expect(fc?.options).toHaveLength(2);
@@ -84,9 +83,10 @@ describe("Published cell contract and proposal-only legacy mapping", () => {
     }
   });
 
-  it("keeps replaces-de-by.json strictly proposal-only without declaring replaces or retired_items in cell.json", () => {
-    expect(mapping.status).toBe("proposal-only");
-    expect(mapping.approved).toBeNull();
+  it("declares the approved A transfers in cell.json and matches replaces-de-by.json", () => {
+    expect(mapping.status).toBe("approved");
+    expect(mapping.approved).toBe("2026-12-10");
+    expect(typeof mapping.source === "string" && mapping.source.includes("Thomas")).toBe(true);
     expect(mapping.sources).toHaveLength(4);
     expect(mapping.rows).toHaveLength(16);
     expect(new Set(mapping.rows.map((row) => row.de_by_id)).size).toBe(mapping.rows.length);
@@ -102,23 +102,35 @@ describe("Published cell contract and proposal-only legacy mapping", () => {
     expect([...mapping.rows.map((row) => row.de_by_id)].sort()).toEqual([...legacyIds].sort());
 
     expect("retired_items" in cell).toBe(false);
-    expect(cards.every((card) => !("replaces" in card))).toBe(true);
 
-    const proposedA = mapping.rows.filter((row) => row.category === "A");
+    const approvedA = mapping.rows.filter((row) => row.category === "A");
     const keepC = mapping.rows.filter((row) => row.category === "C");
-    expect(proposedA).toHaveLength(5);
+    expect(approvedA).toHaveLength(5);
     expect(keepC).toHaveLength(11);
-    expect(new Set(proposedA.map((row) => row.academy_slug)).size).toBe(5);
+    expect(new Set(approvedA.map((row) => row.academy_slug)).size).toBe(5);
+
+    const replacesBySlug = new Map<string, string[]>();
+    const allReplacedIds: string[] = [];
+    for (const card of cards) {
+      const replaces = "replaces" in card ? (card.replaces as string[] | undefined) : undefined;
+      if (replaces && replaces.length > 0) {
+        replacesBySlug.set(card.slug, replaces);
+        allReplacedIds.push(...replaces);
+      }
+    }
+    expect(allReplacedIds).toHaveLength(5);
 
     for (const row of mapping.rows) {
       expect(row.reason.length).toBeGreaterThan(30);
       if (row.category === "A") {
-        expect(row.action).toBe("propose-replace-after-approval");
-        expect(cards.some((card) => card.slug === row.academy_slug)).toBe(true);
+        expect(row.action).toBe("replace");
+        expect(row.academy_slug).not.toBeNull();
+        expect(replacesBySlug.get(row.academy_slug!)).toEqual([row.de_by_id]);
       } else {
         expect(row.category).toBe("C");
         expect(row.action).toBe("keep-active");
         expect(row.academy_slug).toBeNull();
+        expect(allReplacedIds).not.toContain(row.de_by_id);
       }
     }
   });

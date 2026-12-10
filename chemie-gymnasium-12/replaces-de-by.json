@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "status": "proposal-only",
-  "approved": null,
-  "source": null,
-  "note": "Vorschlag zur Zuordnung der vier bestehenden bayerischen KVT-Altbestandszellen im Abgleich mit Chemie 12 Gymnasium (LehrplanPLUS). Die Zelle erscheint zunächst ohne replaces- und retired_items-Deklarationen bis zu Thomas Freigabe. Hinweis zu Nachbarklassen: de-by:gymnasium-12-chemie-saeure-base-gleichgewichte-ph-wert-titration-puffer stammt aus dem früheren G8-Lehrplan und liegt im LehrplanPLUS erst in Jgst. 13 (daher alle 4 Karten Kategorie C, keep-active). Umgekehrt liegt de-by:gymnasium-13-chemie-komplexchemie-ligandenfeldtheorie-chelate-haemoglobin laut Dateinamen in Jgst. 13, die Themen koordinative Bindung und Chelatkomplexe stehen im LehrplanPLUS aber in Chemie 12 eA LB 2.3 (Vorschlag: J03 → c12g-chelateffekt-entropie als Kategorie A zur Prüfung durch Thomas). Die weitere Alt-Zelle zu Farbstoffen (de-by:gymnasium-13-chemie-farbstoffe-mesomerie-chromophore-azofarbstoffe-spektroskopie) verbleibt vollständig in Chemie 13 LB 2.",
+  "status": "approved",
+  "approved": "2026-12-10",
+  "source": "Thomas am 2026-12-10 im Antigravity-Chat zu zam-os/zam-academy#319: „Du darfst als Admin mergen, Kartenübernahme genehmigt“. Die Freigabe gilt den 16 Zuordnungen dieser Datei (5 A, 0 B, 11 C; keine Stilllegung).",
+  "note": "Genehmigte Zuordnung der vier bestehenden bayerischen KVT-Altbestandszellen im Abgleich mit Chemie 12 Gymnasium (LehrplanPLUS). Die fünf A-Ersetzungen (Gleichgewicht J01 → c12g-dynamisches-gleichgewicht, Gleichgewicht J03 → c12g-le-chatelier-temperatur, Elektrochemie J01 → c12g-galvanische-zelle-anode, Elektrochemie J03 → c12g-li-ionen-interkalation, Komplexchemie J03 → c12g-chelateffekt-entropie) werden mit der Erstveröffentlichung in cell.json deklariert; die elf C-Karten bleiben ohne Nachfolger aktiv (keine Stilllegung). Hinweis zu Nachbarklassen: de-by:gymnasium-12-chemie-saeure-base-gleichgewichte-ph-wert-titration-puffer stammt aus dem früheren G8-Lehrplan und liegt im LehrplanPLUS erst in Jgst. 13 (daher alle 4 Karten Kategorie C, keep-active). Umgekehrt liegt de-by:gymnasium-13-chemie-komplexchemie-ligandenfeldtheorie-chelate-haemoglobin laut Dateinamen in Jgst. 13, die Themen koordinative Bindung und Chelatkomplexe stehen im LehrplanPLUS aber in Chemie 12 eA LB 2.3 (J03 → c12g-chelateffekt-entropie am 2026-12-10 freigegeben). Die weitere Alt-Zelle zu Farbstoffen (de-by:gymnasium-13-chemie-farbstoffe-mesomerie-chromophore-azofarbstoffe-spektroskopie) verbleibt vollständig in Chemie 13 LB 2.",
   "source_repository": "zam-os/zam",
   "source_commit": "215ee0dc470436bc38286b52fad5e5f8630db8d4",
   "sources": [
@@ -39,8 +39,8 @@
       "de_by_question": "Was charakterisiert ein homogenes chemisches System im dynamischen Gleichgewichtszustand auf molekularer und makroskopischer Ebene?",
       "category": "A",
       "academy_slug": "c12g-dynamisches-gleichgewicht",
-      "action": "propose-replace-after-approval",
-      "reason": "Identischer Einzelabruf zu Merkmalen eines homogenen chemischen Systems im dynamischen Gleichgewicht auf Teilchen- und Stoffebene (v_hin = v_rück > 0, konstante Konzentrationen); nach Freigabe übernimmt c12g-dynamisches-gleichgewicht die Lernhistorie (Kategorie A)."
+      "action": "replace",
+      "reason": "Identischer Einzelabruf zu Merkmalen eines homogenen chemischen Systems im dynamischen Gleichgewicht auf Teilchen- und Stoffebene (v_hin = v_rück > 0, konstante Konzentrationen); c12g-dynamisches-gleichgewicht übernimmt die Lernhistorie (Kategorie A, freigegeben am 2026-12-10)."
     },
     {
       "de_by_cell": "de-by:gymnasium-12-chemie-chemisches-gleichgewicht-massenwirkungsgesetz-le-chatelier",
@@ -177,8 +177,8 @@
       ],
       "category": "A",
       "academy_slug": "c12g-le-chatelier-temperatur",
-      "action": "propose-replace-after-approval",
-      "reason": "Identischer Einzelabruf zur Verschiebung der Gleichgewichtslage einer exothermen Reaktion (ΔrH < 0) bei Temperaturerhöhung gemäß Le Chatelier (Rückreaktion wird begünstigt); nach Freigabe übernimmt c12g-le-chatelier-temperatur (Kategorie A)."
+      "action": "replace",
+      "reason": "Identischer Einzelabruf zur Verschiebung der Gleichgewichtslage einer exothermen Reaktion (ΔrH < 0) bei Temperaturerhöhung gemäß Le Chatelier (Rückreaktion wird begünstigt); c12g-le-chatelier-temperatur übernimmt die Lernhistorie (Kategorie A, freigegeben am 2026-12-10)."
     },
     {
       "de_by_cell": "de-by:gymnasium-12-chemie-chemisches-gleichgewicht-massenwirkungsgesetz-le-chatelier",
@@ -336,8 +336,8 @@
       "de_by_question": "An welcher Elektrode eines galvanischen Elements (z. B. Daniell-Zelle: Zink/Kupfer) findet stets die Oxidation (Elektronenabgabe) statt?",
       "category": "A",
       "academy_slug": "c12g-galvanische-zelle-anode",
-      "action": "propose-replace-after-approval",
-      "reason": "Identischer Einzelabruf zu Ort der Oxidation (Anode) und Polung (Minuspol) in einem galvanischen Element (Daniell-Zelle); nach Freigabe übernimmt c12g-galvanische-zelle-anode (Kategorie A)."
+      "action": "replace",
+      "reason": "Identischer Einzelabruf zu Ort der Oxidation (Anode) und Polung (Minuspol) in einem galvanischen Element (Daniell-Zelle); c12g-galvanische-zelle-anode übernimmt die Lernhistorie (Kategorie A, freigegeben am 2026-12-10)."
     },
     {
       "de_by_cell": "de-by:gymnasium-12-chemie-elektrochemie-galvanische-zelle-nernst-gleichung-elektrolyse",
@@ -447,8 +447,8 @@
       "de_by_question": "Welches Funktionsprinzip ermöglicht die wiederholte elektrische Aufladung und Entladung moderner Lithium-Ionen-Akkumulatoren ohne metallische Zersetzung der Elektroden?",
       "category": "A",
       "academy_slug": "c12g-li-ionen-interkalation",
-      "action": "propose-replace-after-approval",
-      "reason": "Identischer Einzelabruf zur reversiblen Interkalation von Li+-Ionen in Schichtgitter von Graphit und Metalloxiden als Funktionsprinzip von Lithium-Ionen-Akkus; nach Freigabe übernimmt c12g-li-ionen-interkalation (Kategorie A)."
+      "action": "replace",
+      "reason": "Identischer Einzelabruf zur reversiblen Interkalation von Li+-Ionen in Schichtgitter von Graphit und Metalloxiden als Funktionsprinzip von Lithium-Ionen-Akkus; c12g-li-ionen-interkalation übernimmt die Lernhistorie (Kategorie A, freigegeben am 2026-12-10)."
     },
     {
       "de_by_cell": "de-by:gymnasium-12-chemie-elektrochemie-galvanische-zelle-nernst-gleichung-elektrolyse",
@@ -1292,8 +1292,8 @@
       "de_by_question": "Warum sind Chelatkomplexe mit mehrzähnigen Liganden (wie EDTA 6-zähnig) thermodynamisch um viele Zehnerpotenzen stabiler als analoge Komplexe mit einzähnigen Liganden (Chelateffekt)?",
       "category": "A",
       "academy_slug": "c12g-chelateffekt-entropie",
-      "action": "propose-replace-after-approval",
-      "reason": "Identischer Einzelabruf zur thermodynamischen Stabilisierung von Chelatkomplexen (wie EDTA) gegenüber einzähnigen Liganden durch den Entropiegewinn (ΔS > 0) infolge der Freisetzung vieler Wassermoleküle; im LehrplanPLUS C12 (eA) in LB 2.3 verortet (Frage an Thomas zur Nachbarklassen-Zelle; Kategorie A)."
+      "action": "replace",
+      "reason": "Identischer Einzelabruf zur thermodynamischen Stabilisierung von Chelatkomplexen (wie EDTA) gegenüber einzähnigen Liganden durch den Entropiegewinn (ΔS > 0) infolge der Freisetzung vieler Wassermoleküle; im LehrplanPLUS C12 (eA) in LB 2.3 verortet (Kategorie A, freigegeben am 2026-12-10)."
     },
     {
       "de_by_cell": "de-by:gymnasium-13-chemie-komplexchemie-ligandenfeldtheorie-chelate-haemoglobin",

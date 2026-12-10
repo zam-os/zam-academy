@@ -688,6 +688,9 @@
           "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=komplexe-koordinative-bindung",
           "question": "Warum sind Chelatkomplexe mit mehrzähnigen Liganden (z. B. EDTA⁴⁻) thermodynamisch viel stabiler als Komplexe mit einzähnigen Liganden?",
           "concept": "Wegen des großen Entropiegewinns (ΔS > 0), da bei der Bindung eines Chelatliganden viele einzelne Wassermoleküle freigesetzt werden.",
+          "replaces": [
+            "01K8GD60000000000000000J03"
+          ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
@@ -2934,6 +2937,9 @@
           "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=dynamisches-gleichgewicht",
           "question": "Was charakterisiert ein homogenes chemisches System im dynamischen Gleichgewicht auf Teilchen- und Stoffebene?",
           "concept": "Hin- und Rückreaktion laufen mit exakt gleicher Geschwindigkeit (v_hin = v_rück > 0), sodass alle Konzentrationen makroskopisch konstant bleiben.",
+          "replaces": [
+            "01K8GC50000000000000000J01"
+          ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
@@ -3019,6 +3025,9 @@
           "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=prinzip-le-chatelier",
           "question": "Wie verschiebt sich die Gleichgewichtslage einer exothermen Reaktion (ΔrH < 0) bei Erhöhung der Temperatur?",
           "concept": "Das Gleichgewicht verschiebt sich auf die Seite der Edukte, weil die wärmeaufnehmende (endotherme) Rückreaktion begünstigt wird.",
+          "replaces": [
+            "01K8GC50000000000000000J03"
+          ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
@@ -3396,6 +3405,9 @@
           "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=galvanische-zelle-arbeit",
           "question": "An welcher Elektrode eines galvanischen Elements findet stets die Oxidation statt, und welcher Pol ist sie dort?",
           "concept": "Stets an der Anode, und diese bildet im galvanischen Element den Minuspol (z. B. Zn → Zn²⁺ + 2 e⁻).",
+          "replaces": [
+            "01K8GC70000000000000000J01"
+          ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
@@ -3986,6 +3998,9 @@
           "source_link": "https://academy.zam-os.org/chemie-gymnasium-12/#lesson=kopplung-elektrolyse-akkus",
           "question": "Welches Prinzip ermöglicht das wiederholte Laden und Entladen von Lithium-Ionen-Akkus ohne schnellen Strukturzerfall der Elektroden?",
           "concept": "Die reversible Interkalation (Ein- und Auslagerung) von Li⁺-Ionen in die Schichtgitter von Graphit und Übergangsmetalloxiden.",
+          "replaces": [
+            "01K8GC70000000000000000J03"
+          ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
