@@ -32,7 +32,7 @@ Thomas decides. Package version 0.0 is open for teacher review.
 
 ```sh
 npm ci
-npm run dev         # http://localhost:5379/chemie-fos-12/
+npm run dev         # http://localhost:5380/chemie-fos-12/
 npm run typecheck
 npm test
 npm run build
