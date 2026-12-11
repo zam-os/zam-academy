@@ -3410,6 +3410,33 @@
       "desc": "Bayerischer LehrplanPLUS für Informatik (NTG) und spät beginnende Informatik (HG, SG, MuG, SWG). Graphen, Algorithmik, Codierung, Internet, KI und ein NTG-Vertiefungsprojekt mit Werkstätten, zwei Aufgabenstufen und ZAM-Karten."
     },
     {
+      "id": "informatik-gymnasium-12",
+      "app": "informatik-gymnasium-12",
+      "version": "0.0",
+      "title": "Informatik 12",
+      "fach": "informatik",
+      "grade": 12,
+      "school": "gymnasium",
+      "zweige": "Grundlegend · erhöht · spät beginnend",
+      "lessons": 28,
+      "cards": 58,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Objektorientierte Programmierung",
+        "Rekursion",
+        "Listen",
+        "Bäume",
+        "Graphen",
+        "Funktionsweise eines Rechners",
+        "Betriebssysteme und Nebenläufigkeit",
+        "Informationssicherheit",
+        "Softwareentwicklung"
+      ],
+      "desc": "Bayerischer LehrplanPLUS für alle drei Informatikkurse. Interaktive Werkstätten, zwei Aufgabenstufen, Fachbegriffe und ZAM-Karten."
+    },
+    {
       "id": "geschichte-gymnasium-6",
       "app": "geschichte-gymnasium-6",
       "version": "0.0",
