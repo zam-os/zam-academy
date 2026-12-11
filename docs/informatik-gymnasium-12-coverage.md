@@ -40,17 +40,20 @@ lesson cites the corrected legal text in the BfDI edition of *DSGVO – BDSG*.
 
 ## Legacy card inventory
 
-The [proposal](../informatik-gymnasium-12/replaces-de-by.json) covers the four
-verified legacy snapshots. It proposes A mappings for the grade 10 stack
-overflow and LIFO retrievals. Grade 10 inventoried those cards and kept them
-active. The other 12 proposed rows keep their old cards active. They include
-compound prompts across data structures, sorting and graphs, RSA and
-OSI-specific network topics. Grade 11 already handled the Dijkstra-weight
-and digital-signature transfers. Their ownership stays with the
-[approved grade 11 mapping](../informatik-gymnasium-11/replaces-de-by.json).
-The grade 11 database tile and grade 13 formal-language and computability
-tiles remain outside this proposal.
+The [approved mapping](../informatik-gymnasium-12/replaces-de-by.json) covers
+four verified legacy snapshots. Thomas approved the two atomic transfers
+on 11 December 2026 in the Codex chat for
+[PR #331](https://github.com/zam-os/zam-academy/pull/331). Cell version
+`2026.12.2` assigns both transfers to Grade 12.
 
-The proposal has two suggested successors. Review histories stay with their
-current cards pending approval. A follow-up activating either transfer must
-also update the Grade 10 inventory so the activation has a single owner.
+| Legacy card | Grade 12 successor |
+| --- | --- |
+| `01K8GA90000000000000000J01`, stack overflow when the base case is never reached | `inf12-rekursion-stapelueberlauf` |
+| `01K8GA90000000000000000J03`, stack access by LIFO | `inf12-stapel-warteschlange-lifo` |
+
+The other 12 inventory rows keep their old cards active. They include
+compound prompts across data structures, sorting and graphs, RSA and
+OSI-specific network topics. The Dijkstra-weight and digital-signature
+transfers belong to the [approved Grade 11 mapping](../informatik-gymnasium-11/replaces-de-by.json).
+The Grade 11 database tile and Grade 13 formal-language and computability
+tiles remain outside this mapping.

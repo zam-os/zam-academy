@@ -2,7 +2,7 @@
   "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
   "publisher": "ZAM Academy",
   "tile_id": "zam-academy:informatik-gymnasium-12",
-  "version": "2026.12.1",
+  "version": "2026.12.2",
   "title": "Informatik 12 Gymnasium (ZAM Academy)",
   "description": "Rekursion, Datenstrukturen und Softwareentwicklung auf drei Lernpfaden nach LehrplanPLUS Bayern.",
   "sources": [
@@ -118,7 +118,10 @@
               "Der Aufrufstapel leert sich zwischen den offenen Aufrufen."
             ],
             "correct_index": 0
-          }
+          },
+          "replaces": [
+            "01K8GA90000000000000000J01"
+          ]
         }
       ]
     },
@@ -541,7 +544,10 @@
               "FIFO: Das zuerst eingefügte Element wird zuerst entnommen."
             ],
             "correct_index": 0
-          }
+          },
+          "replaces": [
+            "01K8GA90000000000000000J03"
+          ]
         }
       ]
     },

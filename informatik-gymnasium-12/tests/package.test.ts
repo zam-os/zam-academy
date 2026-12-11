@@ -207,16 +207,17 @@ describe("review cell and legacy planning", () => {
     expect(parseTrainingDeepLink("#lesson=inf12-register&level=2")).toEqual({ lessonId: "inf12-register", level: 2 });
   });
 
-  it("keeps historical card transfers as proposals, without changing reviews", () => {
-    expect(legacy.status).toBe("proposal-only");
-    expect(legacy.approved).toBeNull();
+  it("transfers only the two approved retrievals to their pinned successors", () => {
+    expect(legacy.status).toBe("approved");
+    expect(legacy.approved).toBe("2026-12-11");
     expect(legacy.summary).toEqual({ A: 2, B: 0, C: 12 });
     expect(legacy.existing_transfers).toHaveLength(2);
     const items = cell.atoms.flatMap(({ practice_items }) => practice_items);
-    for (const row of legacy.rows) {
-      const successors = items.filter(({ slug }) => slug === row.academy_slug);
-      expect(successors).toHaveLength(row.category === "A" ? 1 : 0);
-    }
-    expect(JSON.stringify(cell)).not.toMatch(/"(replaces|retired_items)":/);
+    const transfers = items.flatMap((item) => (item.replaces ?? []).map((oldId) => [oldId, item.slug]));
+    expect(transfers.sort()).toEqual(legacy.rows.filter(({ action }) => action === "replace")
+      .map((row) => [row.de_by_id, row.academy_slug]).sort());
+    expect(transfers).toHaveLength(2);
+    expect(legacy.rows.filter(({ action }) => action === "keep-active")).toHaveLength(12);
+    expect(cell).not.toHaveProperty("retired_items");
   });
 });
