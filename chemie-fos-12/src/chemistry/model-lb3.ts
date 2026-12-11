@@ -65,11 +65,20 @@ export interface Gleichgewichtszustand {
   rueck: number;
 }
 
-/** Startmengen der drei Fälle: ohne Störung, Produkt zugegeben, Edukt entzogen. */
+/**
+ * Startmengen der drei Fälle: ohne Störung, Produkt zugegeben, Edukt entzogen.
+ * Beide Störungen starten im Gleichgewicht des ungestörten Falls
+ * (a = b = 20/3, c = d = 40/3), damit die Störung von derselben Lage aus
+ * sichtbar wird. Fall 1 startet mit 10 C-Teilchen mehr: Nur so läuft nach der
+ * Zugabe von Produkt C zuerst die Rückreaktion stärker. Fall 2 startet mit
+ * 4 A-Teilchen weniger (a = 8/3): Im Gleichgewicht liegen nur rund 6,7
+ * A-Teilchen vor, deshalb ist der Entzug kleiner als die Zugabe in Fall 1; die
+ * Rückreaktion baut Produkt ab, C fällt von 13,3 auf rund 11,8 Teilchen.
+ */
 const GLEICHGEWICHTS_START = [
   { a: 20, b: 20, c: 0, d: 0 },
-  { a: 20, b: 20, c: 10, d: 0 },
-  { a: 10, b: 20, c: 0, d: 0 },
+  { a: 20 / 3, b: 20 / 3, c: 70 / 3, d: 40 / 3 },
+  { a: 8 / 3, b: 20 / 3, c: 40 / 3, d: 40 / 3 },
 ];
 
 /** Gleichgewichtskonstante des Modells und Geschwindigkeitskonstante der Rückreaktion. */

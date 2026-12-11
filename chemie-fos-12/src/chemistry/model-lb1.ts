@@ -93,7 +93,7 @@ export const LB1_SERIES: Lab1Series[] = [
     xLabel: "Zahl der C-Atome",
     yLabel: "Siedetemperatur in °C",
     x: [1, 2, 3, 4, 5],
-    y: [64.7, 78.3, 97.2, 117.7, 137.8],
+    y: [64.7, 78.4, 97.2, 117.7, 137.8],
     xStep: 1,
     yStep: 20,
     xMin: 0,
@@ -281,9 +281,10 @@ export const LB1_EQUATIONS: Lab1Equation[] = [
     right: ["CO₂", "H₂O"],
     coefficients: [1, 2, 1, 2],
     balance: [
-      "C-Atome: links 1, rechts 1 → CH₄ und CO₂ bekommen je 1.",
-      "H-Atome: links 4, also 2 H₂O rechts → vor H₂O steht 2.",
-      "O-Atome: rechts 1 + 2 = 3, links also 1,5 O₂ → nach Verdopplung aller Koeffizienten: 2 CH₄ + 4 O₂ → 2 CO₂ + 4 H₂O, gekürzt 1, 2, 1, 2.",
+      "C-Atome: links 1, rechts 1 → vor CH₄ und CO₂ steht je 1.",
+      "H-Atome: links 4, rechts also 2 H₂O → vor H₂O steht 2.",
+      "O-Atome: rechts 2 (im CO₂) + 2 (in den 2 H₂O) = 4, links also 4 → vor O₂ steht 2.",
+      "Gesamtgleichung: CH₄ + 2 O₂ → CO₂ + 2 H₂O.",
     ],
   },
   {

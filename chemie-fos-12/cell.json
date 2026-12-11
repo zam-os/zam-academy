@@ -672,14 +672,14 @@
           "tier": "tier1_fast",
           "bloom_level": 1,
           "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=teil-gesamtgleichungen",
-          "question": "Warum darf man die Koeffizienten einer ausgeglichenen Gleichung nicht kürzen?",
-          "concept": "Weil sich das Mengenverhältnis der Stoffe ändern würde.",
+          "question": "Was passiert, wenn du alle Koeffizienten einer ausgeglichenen Gleichung durch 2 teilst?",
+          "concept": "Das Mengenverhältnis der Stoffe bleibt gleich; die kleinsten ganzen Zahlen wählt man nur aus Konvention.",
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Weil sich das Mengenverhältnis der Stoffe ändern würde.",
-              "Weil gekürzte Gleichungen immer falsch sind."
+              "Das Mengenverhältnis der Stoffe bleibt gleich; die kleinsten ganzen Zahlen wählt man nur aus Konvention.",
+              "Das Mengenverhältnis der Stoffe ändert sich."
             ],
             "correct_index": 0
           }
@@ -750,7 +750,7 @@
           "tier": "tier1_fast",
           "bloom_level": 1,
           "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=quantitative-gesetzmaessigkeiten",
-          "question": "Wie viele signifikante Stellen hat das Ergebnis einer Division von 0,36 mol durch 45 s?",
+          "question": "Mit wie vielen signifikanten Stellen gibst du das Ergebnis an, wenn du 0,36 mol durch 45 s teilst?",
           "concept": "Zwei, wie die Eingangsdaten.",
           "materiality": "material",
           "fast_check": {
@@ -959,12 +959,12 @@
           "bloom_level": 1,
           "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=funktionelle-gruppen-nomenklatur",
           "question": "Welche Gruppe macht ein Molekül zum Alkohol?",
-          "concept": "Die Hydroxidgruppe −OH, die an ein C-Atom gebunden ist.",
+          "concept": "Die Hydroxygruppe −OH, die an ein C-Atom gebunden ist.",
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Die Hydroxidgruppe −OH, die an ein C-Atom gebunden ist.",
+              "Die Hydroxygruppe −OH, die an ein C-Atom gebunden ist.",
               "Die Carboxylgruppe −COOH am Kettenende."
             ],
             "correct_index": 0
@@ -1154,7 +1154,7 @@
           "question": "Warum liefert eine Destillation nicht beliebig viel Benzin?",
           "concept": "Weil die Benzinfraktion nur einen festen Anteil des Rohöls ausmacht.",
           "materiality": "material",
-          "sample_solution": "Die Fraktionen entstehen in festen Massenanteilen, weil die Kohlenwasserstoffe verschiedene Siedebereiche haben. Mehr Benzin entsteht nur auf Umwegen, etwa durch Cracken, das andere Produkte liefert."
+          "sample_solution": "Die Fraktionen entstehen in festen Massenanteilen, weil die Kohlenwasserstoffe verschiedene Siedebereiche haben. Der Anteil kurzer Ketten im Rohöl ist begrenzt; Cracken verkürzt die Ketten, liefert dabei aber auch Alkene."
         }
       ]
     },
@@ -1394,13 +1394,13 @@
           "tier": "tier1_fast",
           "bloom_level": 1,
           "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=halogenkohlenwasserstoffe-bewerten",
-          "question": "Warum sind Fluorkohlenstoffe als Kältemittel in den Hintergrund getreten?",
-          "concept": "Unter UV-Licht zerbrechen sie und katalysieren den Abbau der Ozonschicht.",
+          "question": "Warum werden FCKW als Kältemittel heute nicht mehr eingesetzt?",
+          "concept": "Unter UV-Licht werden aus ihnen Chloratome frei, die den Abbau der Ozonschicht katalysieren.",
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Unter UV-Licht zerbrechen sie und katalysieren den Abbau der Ozonschicht.",
+              "Unter UV-Licht werden aus ihnen Chloratome frei, die den Abbau der Ozonschicht katalysieren.",
               "Weil sie den Kühlschrank zu warm halten."
             ],
             "correct_index": 0
@@ -1598,12 +1598,12 @@
           "bloom_level": 1,
           "source_link": "https://academy.zam-os.org/chemie-fos-12/#lesson=ester-veresterung",
           "question": "Warum sind die meisten Ester schlechter in Wasser löslich als die zugehörigen Alkohole?",
-          "concept": "Der Ester-Sauerstoff kann keine Wasserstoffbrücke aufnehmen.",
+          "concept": "Der Ester kann Wasserstoffbrücken nur aufnehmen, nicht anbieten; dem Alkohol steht beides offen.",
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Der Ester-Sauerstoff kann keine Wasserstoffbrücke aufnehmen.",
+              "Der Ester kann Wasserstoffbrücken nur aufnehmen, nicht anbieten; dem Alkohol steht beides offen.",
               "Weil der Ester eine kleinere Molekülmasse hat."
             ],
             "correct_index": 0
@@ -1619,7 +1619,7 @@
           "question": "Welche Reaktion läuft bei der Veresterung ab, und was bedeutet das für den Umsatz?",
           "concept": "Eine Kondensation unter Wasserabspaltung; sie ist ein Gleichgewicht, der Umsatz bleibt unvollständig.",
           "materiality": "material",
-          "sample_solution": "Aus der O-H-Gruppe des Alkohols und dem H-Atom der Säure entsteht Wasser, die Reste verbinden sich zum Ester. Weil die Rückreaktion möglich ist, entsteht ein Gleichgewicht; ein Überschuss an Säure verschiebt es zur Produktseite."
+          "sample_solution": "Aus der OH-Gruppe der Carbonsäure und dem H-Atom des Alkohols entsteht Wasser; der Sauerstoff des Alkohols bleibt im Ester. Weil die Rückreaktion möglich ist, entsteht ein Gleichgewicht; ein Überschuss an Säure verschiebt es zur Produktseite."
         }
       ]
     },

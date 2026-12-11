@@ -409,7 +409,7 @@ export const loeslichkeitLab: LabDefinition = {
       // Wechselwirkungen.
       for (let i = 0; i < 3; i++) {
         const y = 96 + i * 14;
-        if (wechsel.passt && loestoff.polar && loesemittel.wasserstoffbruecke) {
+        if (wechsel.passt && wechsel.typ === "Wasserstoffbrücken") {
           out += line(250, y, 290, y, "lab-hbond");
         } else if (wechsel.passt) {
           out += line(250, y, 290, y, "lab-vdw");

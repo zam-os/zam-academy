@@ -44,19 +44,20 @@ const ZIFFERN: Record<string, number> = {
 };
 
 /**
- * Zählt die Atome einer Summenformel mit tiefgestellten Ziffern:
- * zaehleAtome("C₂H₆O") → { C: 2, H: 6, O: 1 }.
+ * Zählt die Atome einer Summenformel mit tiefgestellten Ziffern. Ein
+ * mehrstelliges Subskript wird als Zahl gelesen, nicht als Ziffernsumme:
+ * zaehleAtome("C₂H₆O") → { C: 2, H: 6, O: 1 },
+ * zaehleAtome("C₄H₁₀O") → { C: 4, H: 10, O: 1 }.
  */
 export function zaehleAtome(formel: string): Record<string, number> {
   const atome: Record<string, number> = {};
   const muster = /([A-Z][a-z]?)((?:[₀-₉]|\d)*)/g;
   let treffer = muster.exec(formel);
   while (treffer) {
-    const anzahl = [...treffer[2]].reduce((summe, z) => {
-      const wert = ZIFFERN[z] ?? (z >= "0" && z <= "9" ? Number(z) : 0);
-      return summe + wert;
-    }, 0);
-    atome[treffer[1]] = (atome[treffer[1]] ?? 0) + (anzahl || 1);
+    // "₁₀" → "10" → 10; ohne Subskript zählt das Atom einmal.
+    const ziffern = [...treffer[2]].map((z) => String(ZIFFERN[z] ?? z)).join("");
+    const anzahl = ziffern === "" ? 1 : Number(ziffern);
+    atome[treffer[1]] = (atome[treffer[1]] ?? 0) + anzahl;
     treffer = muster.exec(formel);
   }
   return atome;
@@ -127,7 +128,7 @@ export const GRUPPEN: GruppenInfo[] = [
     name: "Ester",
     kennzeichen: "−CO−O−",
     endung: "-ester",
-    eigenschaft: "polar, aber der Ester-Sauerstoff nimmt keine Wasserstoffbrücke an",
+    eigenschaft: "polar; die Sauerstoffatome nehmen Wasserstoffbrücken an (Akzeptor), als Donor fehlt dem Ester das H-Atom am Sauerstoff",
   },
   {
     id: "halogen",
@@ -291,7 +292,7 @@ export function molekuel(kette: number, gruppe: Funktionsgruppe, position: numbe
       return basis(undefined, "Die C=O-Gruppe kann nicht am letzten C-Atom stehen: Dann wäre es ein Aldehyd.");
     }
     if (kette === 3) {
-      return basis(KETON["3"], "Propanon: Die C=O-Gruppe kann nur in der Mitte stehen, deshalb steht keine Positionsangabe im Namen.");
+      return basis(KETON["3"], "Propanon (systematisch Propan-2-on): Die C=O-Gruppe kann nur in der Mitte stehen; der systematische Name nennt die Position 2, verkürzt lässt man sie weg.");
     }
     return basis(KETON[`${kette}-${position}`] ?? KETON["4"], `${gruppenInfo.name}: Die C=O-Gruppe sitzt an C-Atom ${position}, die kleinste mögliche Zahl wird verwendet.`);
   }
@@ -309,7 +310,7 @@ export function molekuel(kette: number, gruppe: Funktionsgruppe, position: numbe
     }
     return basis(
       ESTER[String(kette)],
-      `${gruppenInfo.name}: Methylalkohol plus Carbonsäure mit ${kette} C-Atomen.`,
+      `${gruppenInfo.name}: Der Alkoholteil ist Methyl (1 C-Atom), der Säureteil hat ${kette} C-Atome.`,
       ALKAN[String(kette + 1)] ?? ALKAN["5"],
     );
   }
@@ -328,8 +329,10 @@ export interface LoesemittelInfo {
   name: string;
   formel: string;
   polar: boolean;
-  /** Kann Wasserstoffbrücken bilden (Donor oder Akzeptor). */
+  /** Trägt ein H-Atom an O, N oder F und bietet damit Wasserstoffbrücken an (Donor). */
   wasserstoffbruecke: boolean;
+  /** Hat ein freies Elektronenpaar an O, N oder F und nimmt damit Wasserstoffbrücken an (Akzeptor). */
+  akzeptor: boolean;
   /** Wofür das Lösungsmittel typischerweise eingesetzt wird. */
   beispiel: string;
 }
@@ -340,6 +343,7 @@ export const LOESEMITTEL: LoesemittelInfo[] = [
     formel: "H₂O",
     polar: true,
     wasserstoffbruecke: true,
+    akzeptor: true,
     beispiel: "Salze, ionische Stoffe, polare Arzneistoffe",
   },
   {
@@ -347,6 +351,7 @@ export const LOESEMITTEL: LoesemittelInfo[] = [
     formel: "C₆H₁₄",
     polar: false,
     wasserstoffbruecke: false,
+    akzeptor: false,
     beispiel: "Fette, Öle, Wachs, Reinigungsbenzin",
   },
   {
@@ -354,6 +359,7 @@ export const LOESEMITTEL: LoesemittelInfo[] = [
     formel: "C₂H₆O",
     polar: true,
     wasserstoffbruecke: true,
+    akzeptor: true,
     beispiel: "Riechstoffe, Farbstoffe, Pflanzenauszüge",
   },
   {
@@ -361,6 +367,7 @@ export const LOESEMITTEL: LoesemittelInfo[] = [
     formel: "C₃H₆O",
     polar: true,
     wasserstoffbruecke: false,
+    akzeptor: true,
     beispiel: "Kunststoffe, Lacke, Nagellackentferner",
   },
   {
@@ -368,6 +375,7 @@ export const LOESEMITTEL: LoesemittelInfo[] = [
     formel: "CH₂Cl₂",
     polar: true,
     wasserstoffbruecke: false,
+    akzeptor: false,
     beispiel: "Lacke, Klebstoffe, Textilreinigung",
   },
 ];
@@ -376,6 +384,8 @@ export interface LoestoffInfo {
   name: string;
   formel: string;
   polar: boolean;
+  /** Trägt ein H-Atom an O, N oder F und bietet damit Wasserstoffbrücken an (Donor). */
+  donor: boolean;
   /** Kurzcharakterisierung der Wechselwirkungen des Stoffes. */
   eigenschaft: string;
 }
@@ -385,35 +395,44 @@ export const LOESTOFFE: LoestoffInfo[] = [
     name: "Öl (Triglycerid)",
     formel: "C₅₇H₁₀₄O₆",
     polar: false,
+    donor: false,
     eigenschaft: "unpolar, nur London-Kräfte",
   },
   {
     name: "Iod",
     formel: "I₂",
     polar: false,
+    donor: false,
     eigenschaft: "unpolar, nur London-Kräfte",
   },
   {
     name: "Ethanol",
     formel: "C₂H₆O",
     polar: true,
+    donor: true,
     eigenschaft: "polar, bildet Wasserstoffbrücken",
   },
   {
     name: "Ethansäure",
     formel: "C₂H₄O₂",
     polar: true,
+    donor: true,
     eigenschaft: "polar, bildet Wasserstoffbrücken",
   },
   {
     name: "Benzoesäure",
     formel: "C₇H₆O₂",
     polar: true,
+    donor: true,
     eigenschaft: "polar, bildet Wasserstoffbrücken",
   },
 ];
 
-/** Löslichkeitsstufe von 0 (unlöslich) bis 4 (beliebig) je Stoff und Lösungsmittel. */
+/**
+ * Löslichkeitsstufe von 0 (unlöslich) bis 4 (beliebig) je Stoff und Lösungsmittel.
+ * Ethanol und Ethansäure sind mit Hexan beliebig mischbar (Stufe 4), nicht nur
+ * wenig löslich: Beide tragen neben der polaren Gruppe nur kurze Alkylreste.
+ */
 const LOESLICHKEIT: Record<string, Record<string, number>> = {
   "Öl (Triglycerid)": {
     Wasser: 0, Hexan: 4, Ethanol: 1, Propanon: 3, Dichlormethan: 4,
@@ -422,10 +441,10 @@ const LOESLICHKEIT: Record<string, Record<string, number>> = {
     Wasser: 0, Hexan: 3, Ethanol: 3, Propanon: 3, Dichlormethan: 3,
   },
   Ethanol: {
-    Wasser: 4, Hexan: 1, Ethanol: 4, Propanon: 4, Dichlormethan: 4,
+    Wasser: 4, Hexan: 4, Ethanol: 4, Propanon: 4, Dichlormethan: 4,
   },
   Ethansäure: {
-    Wasser: 4, Hexan: 1, Ethanol: 4, Propanon: 4, Dichlormethan: 4,
+    Wasser: 4, Hexan: 4, Ethanol: 4, Propanon: 4, Dichlormethan: 4,
   },
   Benzoesäure: {
     Wasser: 1, Hexan: 1, Ethanol: 3, Propanon: 3, Dichlormethan: 3,
@@ -490,12 +509,26 @@ export function wechselwirkung(loesemittel: LoesemittelInfo, loestoff: LoestoffI
       passt,
     };
   }
+  // Wasserstoffbrücken brauchen auf einer Seite ein H-Atom an O, N oder F
+  // (Donor) und auf der anderen ein freies Elektronenpaar an O, N oder F
+  // (Akzeptor). Bietet das Lösungsmittel das H-Atom an, nimmt der polare Stoff
+  // mit seinem Sauerstoff an; bietet der Stoff es an, nimmt das Lösungsmittel
+  // mit seinem Akzeptor an.
   if (loesemittel.wasserstoffbruecke) {
     return {
       typ: "Wasserstoffbrücken",
       text: passt
         ? "Beide sind polar und das Lösungsmittel bildet Wasserstoffbrücken: Die Moleküle finden Halt zueinander."
         : `Beide sind polar und das Lösungsmittel bildet Wasserstoffbrücken; der unpolare Teil des Stoffes ist groß, deshalb ist er ${ergebnis}.`,
+      passt,
+    };
+  }
+  if (loestoff.donor && loesemittel.akzeptor) {
+    return {
+      typ: "Wasserstoffbrücken",
+      text: passt
+        ? "Der Stoff trägt ein H-Atom an O, N oder F, und das Lösungsmittel hat ein freies Elektronenpaar an O, N oder F: Zwischen beiden wirken Wasserstoffbrücken."
+        : `Zwischen beiden wirken Wasserstoffbrücken; der unpolare Teil des Stoffes ist groß, deshalb ist er ${ergebnis}.`,
       passt,
     };
   }

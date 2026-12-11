@@ -86,7 +86,7 @@ export const oxidationszahlen = generator("oxidationszahl-bestimmen", (rng, leve
     fields: [
       withSlips(numberField("Elektronen =", electrons, "", 0), [
         reaction.reduction.electrons + 1,
-        "Zähle die Elektronen in der Reduktions-Halbreaktion, nicht die der Oxidation.",
+        "Du hast ein Elektron zu viel gezählt: Zähle die Elektronen der Reduktions-Halbreaktion noch einmal.",
       ]),
       choiceField(rng, "Elektronendonator", reaction.donor, [
         reaction.acceptor,
@@ -413,7 +413,7 @@ export const elektronenmenge = generator("elektronenmenge-berechnen", (rng, leve
       withSlips(numberField("Q =", charge, "C", 0), [current, "Du hast die Zeit vergessen: Q = I · t."]),
       withSlips(numberField("n(e⁻) =", Number(moles.toFixed(6)), "mol", 6), [
         Number((moles * 2).toFixed(6)),
-        "Ein Elektron je Ion: Die Faraday-Konstante gilt für ein Mol Elektronen.",
+        "Du hast die Elektronenmenge verdoppelt: Ein Mol Elektronen trägt die Ladung F, nicht 2 F.",
       ]),
     ],
     steps: [

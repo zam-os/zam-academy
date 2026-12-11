@@ -65,7 +65,10 @@ export const reaktionsgeschwindigkeitMittelwert = generator(
         prompt:
           "Die Konzentration eines Edukts sinkt in einer Messlösung von " +
           `${fmt(fall.c0, 3)} mol/L auf ${fmt(fall.c1, 3)} mol/L. Berechne die mittlere Reaktionsgeschwindigkeit im Zeitfenster.`,
-        given: [`Zeitfenster: ${fall.t} s`, "mittlere Geschwindigkeit v̄ = Δc / Δt"],
+        given: [
+          `c₁ = ${fmt(fall.c0, 3)} mol/L, c₂ = ${fmt(fall.c1, 3)} mol/L`,
+          `Zeitfenster: ${fall.t} s`,
+        ],
         formulaHint: "v̄ = (c₁ − c₂) ÷ (t₂ − t₁)",
         fields: [
           withSlips(

@@ -26,17 +26,17 @@ reactionLesson(GLEICHGEWICHT, {
   title: "Reaktionsgeschwindigkeit aus Diagrammen bestimmen",
   why: "Ob eine Charge im Werk oder im Labor zügig durchläuft, entscheidet über Kosten und Qualität. Du liest die Reaktionsgeschwindigkeit direkt aus dem Zeit-Konzentrations-Diagramm ab und berechnest sie.",
   explanation: [
-    "Die Reaktionsgeschwindigkeit beschreibt, wie schnell eine Stoffmenge umgesetzt wird. Entscheidend ist die Änderung der Stoffmenge beziehungsweise der Konzentration pro Zeiteinheit: v = Δc / Δt. Die Einheit mol/(L·s) sagt dir, wie viele Mol Edukt pro Liter und pro Sekunde verschwinden. Man sagt auch: Die Reaktionsgeschwindigkeit ist der Stoffmengenverbrauch pro Zeit.",
+    "Die Reaktionsgeschwindigkeit beschreibt, wie schnell eine Stoffmenge umgesetzt wird. Entscheidend ist die Abnahme der Konzentration pro Zeiteinheit: v = Δc / Δt. Rechnest du mit der Konzentrationsabnahme, bildest du c₁ − c₂ mit c₁ > c₂ und t₂ > t₁; so bleibt die Geschwindigkeit positiv. Die Einheit mol/(L·s) sagt dir, wie viele Mol Edukt pro Liter und pro Sekunde verschwinden. Man sagt auch: Die Reaktionsgeschwindigkeit ist der Stoffmengenverbrauch pro Zeit.",
     "Aus einem Zeit-Konzentrations-Diagramm liest du zwei Punkte ab und bildest den Quotienten Δc / Δt. Diese mittlere Geschwindigkeit gilt nur für das gewählte Zeitfenster. Je länger das Fenster, desto kleiner wird der Wert, weil die Eduktkonzentration abnimmt und die Reaktion dadurch langsamer wird. Die Tangente beschreibt dagegen die momentane Geschwindigkeit an einer Stelle des Diagramms; am Anfang eines Zeitraums ist sie steiler als die Sekante.",
-    "Beim Aufbau des Diagramms achtest du auf die Achsen: links die Zeit in Sekunden, unten die Konzentration in mol/L. Zu kleine Ausschnitte verfälschen das Ergebnis, zu große mitteln über Zeiten mit ganz unterschiedlichen Geschwindigkeiten. Der Verlauf einer Eduktkurve fällt, die Produktkurve steigt, die Kurve eines Katalysators bleibt waagerecht, weil er nicht verbraucht wird.",
+    "Beim Aufbau des Diagramms achtest du auf die Achsen: unten die Zeit in Sekunden (t / s), links die Konzentration in mol/L (c / (mol/L)). Zu kleine Ausschnitte verfälschen das Ergebnis, zu große mitteln über Zeiten mit ganz unterschiedlichen Geschwindigkeiten. Der Verlauf einer Eduktkurve fällt, die Produktkurve steigt, die Kurve eines Katalysators bleibt waagerecht, weil er nicht verbraucht wird.",
   ],
   example:
-    "In einer Messlösung sinkt die Konzentration von Wasserstoffperoxid in 40 s von 0,200 mol/L auf 0,128 mol/L. Δc = 0,200 mol/L − 0,128 mol/L = 0,072 mol/L, Δt = 40 s. Daraus folgt v̄ = 0,072 mol/L ÷ 40 s = 0,0018 mol/(L·s). Im nächsten Fenster von 40 s bis 80 s sinkt die Konzentration nur noch von 0,128 mol/L auf 0,072 mol/L, also ist die mittlere Geschwindigkeit dort 0,0014 mol/(L·s). Die Reaktion wird langsamer, weil weniger Edukt vorhanden ist.",
+    "In einer Messlösung sinkt die Konzentration von Wasserstoffperoxid in 40 s von 0,200 mol/L auf 0,128 mol/L. Mit c₁ = 0,200 mol/L und c₂ = 0,128 mol/L gilt Δc = c₁ − c₂ = 0,072 mol/L, Δt = t₂ − t₁ = 40 s. Daraus folgt v̄ = 0,072 mol/L ÷ 40 s = 0,0018 mol/(L·s). Im nächsten Fenster von 40 s bis 80 s sinkt die Konzentration nur noch von 0,128 mol/L auf 0,072 mol/L, also ist die mittlere Geschwindigkeit dort 0,0014 mol/(L·s). Die Reaktion wird langsamer, weil weniger Edukt vorhanden ist.",
   rule:
-    "Reaktionsgeschwindigkeit v = Δc / Δt: die Änderung der Konzentration pro Zeiteinheit. Aus dem Diagramm: zwei Punkte ablesen, Δc und Δt bilden, quotieren.",
+    "Reaktionsgeschwindigkeit v = Δc / Δt: die Konzentrationsabnahme pro Zeiteinheit. Aus dem Diagramm: zwei Punkte ablesen, Δc = c₁ − c₂ und Δt = t₂ − t₁ bilden und quotieren (t₂ > t₁, c₁ > c₂).",
   terms: [
-    ["Reaktionsgeschwindigkeit", "v = Δc / Δt", "Änderung der Konzentration pro Zeit, Einheit mol/(L·s)"],
-    ["Mittlere Geschwindigkeit", "v̄ = (c₂ − c₁) / (t₂ − t₁)", "Sekante im Zeit-Konzentrations-Diagramm"],
+    ["Reaktionsgeschwindigkeit", "v = Δc / Δt", "Abnahme der Konzentration pro Zeit, Einheit mol/(L·s)"],
+    ["Mittlere Geschwindigkeit", "v̄ = (c₁ − c₂) / (t₂ − t₁)", "Sekante; Konzentrationsabnahme mit c₁ > c₂ und t₂ > t₁"],
     ["Momentane Geschwindigkeit", "v = Steigung der Tangente", "Geschwindigkeit an einer Stelle der Kurve"],
   ],
   scenes: [
@@ -120,10 +120,10 @@ reactionLesson(GLEICHGEWICHT, {
   explanation: [
     "Wie schnell eine Reaktion abläuft, hängt von den Reaktionsbedingungen ab. Vier Größen sind wichtig: die Konzentration der Edukte, die Temperatur, bei Gasen der Druck und die Oberfläche eines festen Edukts. Jede dieser Größen verändert die Zahl der wirksamen Zusammenstöße pro Sekunde und damit die Reaktionsgeschwindigkeit.",
     "Das Teilchenmodell erklärt das: Eine Reaktion kann nur stattfinden, wenn zwei Teilchen richtig zusammentreffen und dabei genug Energie aufbringen, um die Aktivierungsenergie zu überwinden. Mehr Konzentration bedeutet mehr Teilchen pro Volumen und damit mehr Begegnungen. Höhere Temperatur bedeutet mehr Bewegung und mehr Teilchen mit ausreichender Energie. Größere Oberfläche bedeutet mehr Teilchen des Feststoffes, die reagieren können.",
-    "Der Druck wirkt bei Gasen: Höherer Druck bedeutet mehr Moleküle pro Volumen und damit mehr Zusammenstöße. In der Praxis prüfst du diese Zusammenhänge mit Schülerexperimenten, etwa mit Magnesium in Salzsäure, mit Magnesium in verdünnter Essigsäure oder mit Zink in Salzsäure. Du misst die Zeit bis zur Reaktion und vergleichest die Werte. Wer die Versuche plant, arbeitet sicher.",
+    "Der Druck wirkt bei Gasen: Höherer Druck bedeutet mehr Moleküle pro Volumen und damit mehr Zusammenstöße. In der Praxis prüfst du diese Zusammenhänge mit Schülerexperimenten, etwa mit Magnesium in Salzsäure, mit Magnesium in verdünnter Essigsäure oder mit Zink in Salzsäure. Du misst die Zeit bis zur Reaktion und vergleichst die Werte. Wer die Versuche plant, arbeitet sicher.",
   ],
   example:
-    "Ein Zinkstück mit 20 cm² Oberfläche braucht 45 s, bis es sich in 50 mL Salzsäure mit c = 0,5 mol/L aufgelöst hat. Feineres Zink mit 80 cm² Oberfläche ist nach 12 s verschwunden, bei doppelter Konzentration (1,0 mol/L) nach 23 s. Das Teilchenmodell erklärt alle drei Beobachtungen: mehr Fläche am Feststoff und mehr Teilchen pro Volumen bedeuten mehr wirksame Zusammenstöße pro Sekunde.",
+    "Ein Zinkstück mit 20 cm² Oberfläche braucht 45 s, bis es sich in 50 mL Salzsäure mit c = 0,5 mol/L aufgelöst hat. Feineres Zink mit 80 cm² Oberfläche ist nach 12 s verschwunden, das grobe Zinkstück bei doppelter Konzentration (1,0 mol/L) nach 23 s. Das Teilchenmodell erklärt alle drei Beobachtungen: mehr Fläche am Feststoff und mehr Teilchen pro Volumen bedeuten mehr wirksame Zusammenstöße pro Sekunde.",
   rule:
     "Die Reaktionsgeschwindigkeit hängt ab von Konzentration, Temperatur, Druck (bei Gasen) und Oberfläche. Das Teilchenmodell erklärt: mehr wirksame Zusammenstöße pro Sekunde bedeutet höhere Geschwindigkeit.",
   terms: [
@@ -186,11 +186,11 @@ reactionLesson(GLEICHGEWICHT, {
   transfer: [
     q(
       "Eine Schülerexperiment-Gruppe vergleicht die Reaktion von Zink in Salzsäure bei 20 °C und bei 50 °C. Welche Beobachtung stützt die Erklärung aus dem Teilchenmodell?",
-      "Bei 50 °C setzt die Wasserstoffentwicklung deutlich früher ein.",
-      "Bei 50 °C entsteht mehr Wasserstoff in der Minute.",
-      "Bei 50 °C löst sich die gleiche Zinkmasse vollständig auf.",
-      "Höhere Temperatur liefert mehr wirksame Zusammenstöße, die Reaktion startet früher.",
-      "Was ändert sich beim Erwärmen am Anfang?",
+      "Bei 50 °C entsteht in der Minute mehr Wasserstoff.",
+      "Bei 50 °C entsteht in der Minute weniger Wasserstoff, weil die Teilchen seltener zusammenstoßen.",
+      "Bei 50 °C setzt die Wasserstoffentwicklung deutlich später ein.",
+      "Höhere Temperatur liefert mehr wirksame Zusammenstöße pro Sekunde, deshalb entsteht in der Minute mehr Wasserstoff.",
+      "Woran misst du, ob die Reaktion schneller läuft?",
       ),
     q(
       "Ein Schüler behauptet: Die Reaktion läuft schneller, weil die Teilchen bei höherer Temperatur schneller fliegen. Triffst du seine Aussage?",
@@ -262,7 +262,7 @@ reactionLesson(GLEICHGEWICHT, {
         "Er wandelt Schadstoffe in weniger schädliche Stoffe um und senkt damit die Schadstoffbelastung.",
         "Er erhöht die Leistung des Motors, weil er mehr Sauerstoff liefert.",
         "Er verkleinert den Auspuff, weil dort weniger Stoffe entstehen.",
-        "Der Katalysator sorgt dafür, dass die Kraftstoffverbrennung vollständig ist.",
+        "Der Katalysator sitzt im Abgasstrang und wandelt dort Schadstoffe in weniger schädliche Stoffe um; in der Brennkammer wirkt er nicht.",
         "Was ist die Aufgabe dieses Katalysators im Auspuff?",
       ),
     ],
@@ -392,7 +392,7 @@ reactionLesson(GLEICHGEWICHT, {
   title: "Massenwirkungsgesetz und Gleichgewichtskonstante",
   why: "Damit du im Labor die richtige Menge Edukt einsetzt, musst du wissen, wo das Gleichgewicht liegt. Das Massenwirkungsgesetz gibt dir genau diese Information.",
   explanation: [
-    "Für jede umkehrbare Reaktion gibt es eine Gleichgewichtskonstante K<sub>c</sub>, die nur von der Temperatur abhängt. Ihr Wert ist der Quotient aus den Konzentrationen der Produkte und der Edukte im Gleichgewicht. Für A + B ⇌ C + D gilt K<sub>c</sub> = (c(C) · c(D)) / (c(A) · c(B)); die Exponenten entsprechen den Exponenten in der Reaktionsgleichung.",
+    "Für jede umkehrbare Reaktion gibt es eine Gleichgewichtskonstante K<sub>c</sub>, die nur von der Temperatur abhängt. Ihr Wert ist der Quotient aus den Konzentrationen der Produkte und der Edukte im Gleichgewicht. Für A + B ⇌ C + D gilt K<sub>c</sub> = (c(C) · c(D)) / (c(A) · c(B)); die Exponenten entsprechen den stöchiometrischen Koeffizienten in der Reaktionsgleichung.",
     "Der Wert von K<sub>c</sub> verrät, wo das Gleichgewicht liegt. Ein großes K<sub>c</sub> bedeutet, dass die Produkte bevorzugt werden und das Gleichgewicht rechts liegt. Ein kleines K<sub>c</sub> bedeutet, dass die Edukte bevorzugt werden. Bei K<sub>c</sub> = 1 sind beide Seiten gleich stark beteiligt. Wichtig: K<sub>c</sub> selbst ändert sich bei einer Störung nicht, verschoben wird die Zusammensetzung.",
     "Veränderst du die Konzentration eines Edukts oder Produkts, verschiebt sich das Gleichgewicht: Das System wandert so, dass die Störung verringert wird, das Prinzip von Le Châtelier. Wird ein Edukt zugegeben, läuft die Hinreaktion schneller, bis K<sub>c</sub> wieder gilt. Die Temperatur wirkt anders: Sie verändert K<sub>c</sub> selbst, weil die Gleichgewichtskonstante temperaturabhängig ist.",
   ],
@@ -430,8 +430,8 @@ reactionLesson(GLEICHGEWICHT, {
         "Die Gleichgewichtslage verschiebt sich zum Produkt, K_c bleibt unverändert.",
         "K_c wird größer, weil mehr Edukt vorhanden ist.",
         "Weder die Zusammensetzung noch K_c ändern sich.",
-        "Die Störung wird durch eine stärkere Rückreaktion verringert, K_c bleibt gleich.",
-        "Was bleibt bei einer Störung der Temperatur gleich?",
+        "Die Zugabe von Edukt A wird durch eine stärkere Hinreaktion ausgeglichen, K_c bleibt gleich.",
+        "Was bleibt bei einer Störung der Konzentration gleich?",
       ),
     ],
     [
@@ -462,7 +462,7 @@ reactionLesson(GLEICHGEWICHT, {
       "Für eine Reaktion A + B ⇌ C + D gelten im Gleichgewicht c(A) = 0,20 mol/L, c(B) = 0,30 mol/L, c(C) = 0,12 mol/L und c(D) = 0,24 mol/L. Berechne K_c und begründe, auf welcher Seite das Gleichgewicht liegt.",
       "K_c = 0,48; da K_c kleiner als 1 ist, liegen die Edukte bevorzugt vor.",
       "K_c = 0,48; da K_c kleiner als 1 ist, liegen die Produkte bevorzugt vor.",
-      "K_c = 20; da K_c größer als 1 ist, liegen die Produkte bevorzugt vor.",
+      "K_c = 2,08; da K_c größer als 1 ist, liegen die Produkte bevorzugt vor.",
       "Produkte in den Zähler, Edukte in den Nenner, dann die Lage aus dem Vergleich mit 1.",
       "Wie deutest du einen K_c-Wert unter 1?",
     ),
@@ -666,7 +666,7 @@ reactionLesson(GLEICHGEWICHT, {
   why: "Jede wässrige Lösung, ob sauer, neutral oder basisch, gehorcht demselben Gesetz: dem Ionenprodukt des Wassers. Damit kannst du pH-Werte berechnen.",
   explanation: [
     "Auch in reinem Wasser gibt es Oxonium- und Hydroxid-Ionen: Das Wasser dissoziiert minimal, das nennt man Autoprotolyse. Bei 25 °C gilt c(H₃O⁺) · c(OH⁻) = K<sub>W</sub> = 10⁻¹⁴ mol²/L². Weil in reinem Wasser beide Ionen in gleicher Menge entstehen, ist c(H₃O⁺) = c(OH⁻) = 1,0 · 10⁻⁷ mol/L: Die neutrale Lösung hat den pH-Wert 7 und den pOH-Wert 7.",
-    "Der pH-Wert ist der negative dekadische Logarithmus der Oxoniumkonzentration: pH = −lg(c(H₃O⁺)). Der pOH-Wert gilt entsprechend für die Hydroxidkonzentration. Bei 25 °C ergänzen sich beide Werte zu 14: pH + pOH = 14. Das ist ein logarithmisches Maß: pH 3 bedeutet nicht dreimal so sauer wie pH 1, sondern rund 100-mal so sauer.",
+    "Der pH-Wert ist der negative dekadische Logarithmus der Oxoniumkonzentration: pH = −lg(c(H₃O⁺)). Der pOH-Wert gilt entsprechend für die Hydroxidkonzentration. Bei 25 °C ergänzen sich beide Werte zu 14: pH + pOH = 14. Das ist ein logarithmisches Maß: Zwei pH-Einheiten entsprechen dem Faktor 100, und die kleinere pH-Zahl gehört zur saureren Lösung: pH 1 ist rund 100-mal so sauer wie pH 3.",
     "Starke Säuren und Basen zerfallen vollständig: Bei 0,010 mol/L Salzsäure ist c(H₃O⁺) = 0,010 mol/L, also pH 2. Schwache Säuren und Basen zerfallen nur teilweise, ihre Rechnung führt über das Massenwirkungsgesetz: 0,010 mol/L Essigsäure hat den pH-Wert 3,39, 0,10 mol/L Essigsäure den pH-Wert 2,88. Bei basischen Lösungen gehst du über die Hydroxidkonzentration und bildest den pOH-Wert.",
   ],
   example:

@@ -356,14 +356,14 @@ reactionLesson(ARBEITEN, {
     ],
     [
       "Alltagssprache",
-      "„Ethanol schmilzt im Tee.“",
+      "„Zucker schmilzt im Tee.“",
       "Fachsprache",
-      "Ethanol löst sich",
+      "Zucker löst sich",
       q(
-        "Was ist an „Ethanol schmilzt im Tee“ ungenau?",
-        "Ethanol löst sich; schmelzen hieße, es wird durch Wärme flüssig.",
+        "Was ist an „Zucker schmilzt im Tee“ ungenau?",
+        "Zucker löst sich; schmelzen hieße, er wird durch Wärme flüssig.",
         "Nichts, beide Wörter meinen dasselbe.",
-        "Ethanol verdampft im Tee.",
+        "Zucker verdampft im Tee.",
         "Schmelzen ist ein Übergang von fest zu flüssig desselben Stoffes; beim Lösen entsteht eine Lösung.",
         "Was bleibt beim Schmelzen übrig?",
       ),
@@ -516,17 +516,17 @@ reactionLesson(ARBEITEN, {
   title: "Formelsprache, Reaktionsgleichungen und Gleichgewichtspfeil",
   why: "Auf Etiketten, in Sicherheitsdatenblättern und in der Abschlussprüfung steht die Reaktionsgleichung, bei der Esterbildung zusätzlich der Gleichgewichtspfeil. Wer die Symbolik liest, weiß sofort, was gemeint ist.",
   explanation: [
-    "Die Formelsprache der Chemie ist international: Elementsymbole, Zahlen für die Anzahl der Atome (tiefe Ziffern) und Ladungen (hohe Ziffern). Die Summenformel C₂H₅OH beschreibt einen Stoff auf der Stoffebene; die Valenzstrichformel zeigt zusätzlich die Bindungen und die freien Elektronenpaare. Für Reaktionen unterscheidest du drei Stufen: das Reaktionsschema (Edukte und Produkte mit Pfeil, noch ohne Zahlen), die Reaktionsgleichung (mit den kleinsten ganzzahligen Koeffizienten) und die Teilgleichung, die nur einen Teil der Elektronenübertragung beschreibt.",
+    "Die Formelsprache der Chemie ist international: Elementsymbole, Zahlen für die Anzahl der Atome (tiefe Ziffern) und Ladungen (hohe Ziffern). Die Summenformel C₂H₅OH beschreibt einen Stoff auf der Stoffebene; die Valenzstrichformel zeigt zusätzlich die Bindungen und die freien Elektronenpaare. Für Reaktionen unterscheidest du drei Stufen: das Reaktionsschema (Edukte und Produkte mit Pfeil, noch ohne Zahlen), die Reaktionsgleichung (mit Koeffizienten, üblicherweise den kleinsten ganzzahligen) und die Teilgleichung, die nur einen Teil der Elektronenübertragung beschreibt.",
     "Der Pfeil sagt, was du wissen musst: Ein einfacher Pfeil zeigt eine praktisch vollständig ablaufende Reaktion, ein Doppelpfeil ⇌ weist auf ein Gleichgewicht hin, bei dem Hin- und Rückreaktion gleichzeitig stattfinden. Bei der Bildung eines Esters aus Alkohol und Carbonsäure bleibt deshalb ein Rest aus Edukten und Produkten im Gleichgewicht zurück, weil die Rückreaktion ebenso schnell abläuft wie die Hinreaktion.",
     "Gleichgewichtsreaktionen kennzeichnest du eindeutig: Steht ein Gleichgewicht dahinter, gehört immer ⇌ (oder ⇄) in die Gleichung, nie ein einfacher Pfeil. Für Stoffmengenangaben im Gleichgewicht brauchst du außerdem die Gleichgewichtskonstante, die das Verhältnis von Produkten zu Edukten beschreibt; ihre Berechnung gehört in den Lernbereich 3, zur Symbolik gehört die Schreibweise mit Konzentrationen in eckigen Klammern.",
   ],
   example:
-    "Reaktionsschema: Ethanol + Ethansäure ⇌ Ester + Wasser. Reaktionsgleichung: C₂H₅OH + CH₃COOH ⇌ CH₃COOC₂H₅ + H₂O. Die Koeffizienten sind alle 1, weil auf beiden Seiten je ein Molekül Ethanol, Ethansäure, Ester und Wasser steht. Der Doppelpfeil ⇌ zeigt: Die Bildung des Esters und seine Spaltung durch Wasser laufen gleichzeitig ab, am Ende liegt eine feste Mischung vor.",
+    "Reaktionsschema: Ethanol + Ethansäure ⇌ Ester + Wasser. Reaktionsgleichung: C₂H₅OH + CH₃COOH ⇌ CH₃COOC₂H₅ + H₂O. Die Koeffizienten sind alle 1, weil auf beiden Seiten je ein Molekül Ethanol, Ethansäure, Ester und Wasser steht. Der Doppelpfeil ⇌ zeigt: Die Bildung des Esters und seine Spaltung durch Wasser laufen gleichzeitig ab, am Ende liegt ein Gleichgewichtsgemisch vor.",
   rule:
-    "Schema: Edukte und Produkte. Gleichung: kleinste ganzzahlige Koeffizienten. Gleichgewicht: ⇌, nie ein einfacher Pfeil.",
+    "Schema: Edukte und Produkte. Gleichung: Koeffizienten, üblicherweise die kleinsten ganzzahligen. Gleichgewicht: ⇌, nie ein einfacher Pfeil.",
   terms: [
     ["Reaktionsschema", "Edukte → Produkte", "noch ohne Koeffizienten"],
-    ["Reaktionsgleichung", "kleinste ganzzahlige Koeffizienten", "zum Beispiel 2 H₂ + O₂ → 2 H₂O"],
+    ["Reaktionsgleichung", "kleinste ganzzahlige Koeffizienten (Konvention)", "zum Beispiel 2 H₂ + O₂ → 2 H₂O"],
     ["Gleichgewichtspfeil", "⇌ Hin- und Rückreaktion gleichzeitig", "bei Gleichgewichtsreaktionen"],
     ["Teilgleichung", "nur die Elektronenübertragung", "wird zur Gesamtgleichung addiert"],
   ],
@@ -538,7 +538,7 @@ reactionLesson(ARBEITEN, {
       "mit Koeffizienten",
       q(
         "Was unterscheidet das Reaktionsschema von der Reaktionsgleichung?",
-        "Im Schema fehlen die Koeffizienten, in der Gleichung stehen die kleinsten ganzzahligen.",
+        "Im Schema fehlen die Koeffizienten, in der Gleichung stehen sie, üblicherweise die kleinsten ganzzahligen.",
         "Das Schema nennt die Produkte, die Gleichung die Edukte.",
         "Es gibt keinen Unterschied.",
         "Erst die Koeffizienten machen die Mengenverhältnisse eindeutig.",
@@ -576,20 +576,20 @@ reactionLesson(ARBEITEN, {
   ],
   check: q(
     "Welche Aussage zur Formelsprache ist richtig?",
-    "In einer Reaktionsgleichung stehen die kleinsten ganzzahligen Koeffizienten.",
-    "Die Koeffizienten dürfen beliebig groß sein.",
+    "Nach Konvention schreibt man die kleinsten ganzzahligen Koeffizienten.",
+    "Die Koeffizienten dürfen sich unabhängig voneinander ändern.",
     "Koeffizienten stehen nur vor Gasen.",
-    "Die Koeffizienten geben das Verhältnis der Stoffmengen an.",
+    "Die Koeffizienten geben das Verhältnis der Stoffmengen an; die kleinsten ganzzahligen sind die übliche Schreibweise.",
     "Wofür stehen die Koeffizienten?",
   ),
   transfer: [
     q(
       "Warum schreibt man bei einer Reaktion 2 H₂ + O₂ → 2 H₂O und nicht H₂ + O₂ → H₂O?",
-      "Weil die kleinsten ganzzahligen Koeffizienten die Atombilanz erhalten: links wären sonst vier H-Atome, rechts zwei.",
+      "Weil die Atombilanz stimmen muss: In H₂ + O₂ → H₂O stehen links zwei O-Atome, rechts nur eines.",
       "Weil H₂O nur im Doppel entsteht.",
       "Weil ein Koeffizient immer 2 ist.",
       "Die Koeffizienten müssen die Zahl der Atome auf beiden Seiten angleichen.",
-      "Zähle die H-Atome auf beiden Seiten!",
+      "Zähle die O-Atome auf beiden Seiten!",
     ),
     q(
       "Ein Reaktionsschema zeigt nur Edukte und Produkte. Was fehlt für die Stoffmengenberechnung?",
@@ -616,17 +616,17 @@ reactionLesson(ARBEITEN, {
   why: "Zink in einer Kupfer(II)-Lösung: Aus zwei kleinen Teilgleichungen wird eine große Gesamtgleichung. Wer Elektronen zählen kann, findet die Koeffizienten ohne Raten.",
   explanation: [
     "Bei einer Redoxreaktion gibt ein Stoff Elektronen ab (Oxidation), ein anderer nimmt sie auf (Reduktion). Für beide Vorgänge schreibst du eine Teilgleichung: links stehen die Edukte, rechts die Produkte, und die Elektronen stehen auf der Seite des Stoffes, der sie aufnimmt. Damit die Gesamtgleichung entsteht, addierst du die Teilgleichungen so, dass sich die Elektronen aufheben.",
-    "Der Trick ist das kleinste gemeinsame Vielfache: Gibt das Metall 3 Elektronen ab und nimmt das Ion 2 auf, müssen in beiden Teilgleichungen 6 Elektronen stehen. Dafür wird die eine Teilgleichung zweimal, die andere dreimal genommen. Die Koeffizienten der Gesamtgleichung sind dann die kleinsten möglichen ganzen Zahlen; Kürzen würde das Mengenverhältnis verändern und ist deshalb nicht erlaubt.",
-    "Das Prinzip gilt auch ohne Elektronen: Bei der Verbrennung von Methan oder Ethanol gleicht du die Atome beider Seiten aus, bis links und rechts gleich viele Atome jeder Sorte stehen. Das Vorgehen ist immer gleich: erst die Elemente vergleichen, dann die kleinsten Koeffizienten suchen, am Ende die Gesamtgleichung aufschreiben. Die systematische Behandlung der Redoxreaktionen in wässriger Lösung mit Oxidationszahlen steht im Lernbereich 4.",
+    "Der Trick ist das kleinste gemeinsame Vielfache: Gibt das Metall 3 Elektronen ab und nimmt das Ion 2 auf, müssen in beiden Teilgleichungen 6 Elektronen stehen. Dafür wird die eine Teilgleichung zweimal, die andere dreimal genommen. So erhältst du die Koeffizienten der Gesamtgleichung. Nach Konvention schreibt man sie als kleinste ganze Zahlen; das ist eine Schreibweise, keine Bedingung: 4 : 2 : 4 und 2 : 1 : 2 beschreiben dasselbe Mengenverhältnis, und Kürzen ändert daran nichts.",
+    "Das Prinzip gilt auch ohne Elektronen: Bei der Verbrennung von Methan oder Ethanol gleicht du die Atome beider Seiten aus, bis links und rechts gleich viele Atome jeder Sorte stehen. Das Vorgehen ist immer gleich: erst die Elemente vergleichen, dann die kleinsten ganzzahligen Koeffizienten wählen (nach Konvention), am Ende die Gesamtgleichung aufschreiben. Die systematische Behandlung der Redoxreaktionen in wässriger Lösung mit Oxidationszahlen steht im Lernbereich 4.",
   ],
   example:
     "Teilgleichungen: Al → Al³⁺ + 3 e⁻ (Oxidation) und Cu²⁺ + 2 e⁻ → Cu (Reduktion). Das kleinste gemeinsame Vielfache von 3 und 2 ist 6, also braucht man 6 Elektronen: 2 Al → 2 Al³⁺ + 6 e⁻ und 3 Cu²⁺ + 6 e⁻ → 3 Cu. Beim Addieren kürzen sich die Elektronen heraus: 2 Al + 3 Cu²⁺ → 2 Al³⁺ + 3 Cu. Links und rechts stehen gleich viele Al- und Cu-Atome und gleich viel Ladung.",
   rule:
-    "Erst Teilgleichungen aufstellen, dann die Elektronen auf das kleinste gemeinsame Vielfache bringen, dann addieren. Die Koeffizienten bleiben die kleinsten ganzen Zahlen.",
+    "Erst Teilgleichungen aufstellen, dann die Elektronen auf das kleinste gemeinsame Vielfache bringen, dann addieren. Die Koeffizienten schreibst du als kleinste ganze Zahlen (Konvention).",
   terms: [
     ["Teilgleichung", "Oxidation: Elektronen rechts · Reduktion: Elektronen links", "je ein Vorgang"],
     ["Elektronenausgleich", "kleinstes gemeinsames Vielfaches", "3 und 2 ergeben 6 Elektronen"],
-    ["Gesamtgleichung", "Summe der Teilgleichungen ohne Elektronen", "kleinste ganzzahlige Koeffizienten"],
+    ["Gesamtgleichung", "Summe der Teilgleichungen ohne Elektronen", "kleinste ganzzahlige Koeffizienten (Konvention)"],
   ],
   scenes: [
     [
@@ -673,12 +673,12 @@ reactionLesson(ARBEITEN, {
     ],
   ],
   check: q(
-    "Warum darf man die Koeffizienten einer ausgeglichenen Gleichung nicht kürzen?",
-    "Weil sich das Mengenverhältnis der Stoffe und damit die Aussage der Gleichung ändern würde.",
-    "Weil Kürzen verboten ist.",
-    "Weil gekürzte Gleichungen immer falsch sind.",
-    "Die Koeffizienten geben die Stoffmengenverhältnisse an; Kürzen ändert sie.",
-    "Was bedeuten die Koeffizienten?",
+    "Warum schreibt man 2 Al + 3 Cu²⁺ → 2 Al³⁺ + 3 Cu und nicht 4 Al + 6 Cu²⁺ → 4 Al³⁺ + 6 Cu?",
+    "Beide Formen beschreiben dasselbe Mengenverhältnis; üblich sind die kleinsten ganzzahligen Koeffizienten.",
+    "Weil 4 Al + 6 Cu²⁺ → 4 Al³⁺ + 6 Cu nicht ausgeglichen wäre.",
+    "Weil das Verdoppeln aller Koeffizienten das Mengenverhältnis verändern würde.",
+    "Kürzen ändert das Mengenverhältnis nicht; die kleinsten ganzzahligen Koeffizienten sind eine Konvention.",
+    "Vergleiche 4 : 6 : 4 : 6 mit 2 : 3 : 2 : 3.",
   ),
   transfer: [
     q(
@@ -698,11 +698,11 @@ reactionLesson(ARBEITEN, {
       "Was passiert mit den Elektronen beim Addieren?",
     ),
     q(
-      "Ein Schüler schreibt 4 H₂ + 2 O₂ → 4 H₂O. Was ist sein Fehler?",
-      "Die Koeffizienten sind nicht die kleinsten ganzen Zahlen; richtig ist 2 H₂ + O₂ → 2 H₂O.",
-      "Es fehlt eine Zustandsangabe.",
-      "Die Gleichung ist richtig.",
-      "Gefordert sind die kleinsten ganzzahligen Koeffizienten.",
+      "Ein Schüler schreibt 4 H₂ + 2 O₂ → 4 H₂O. Was ist daran zu beanstanden?",
+      "Nur die Schreibweise: Nach dem Kürzen bleibt 2 H₂ + O₂ → 2 H₂O, und das Mengenverhältnis ist in beiden gleich.",
+      "Die Atombilanz stimmt nicht: Links stehen 8 H-Atome, rechts nur 4.",
+      "Die Gleichung ist falsch, weil man die Koeffizienten nicht verdoppeln darf.",
+      "Gekürzt und ungekürzt beschreiben dasselbe Mengenverhältnis; die kleinsten ganzzahligen Koeffizienten sind eine Konvention.",
       "Kann man alle Zahlen durch 2 teilen?",
     ),
     q(
@@ -727,7 +727,7 @@ reactionLesson(ARBEITEN, {
     "Zum Schluss rundest du sinnvoll: Die angegebene Stellenzahl folgt der Genauigkeit der Eingangsdaten. Aus 0,36 mol und 45 s folgt ein Ergebnis mit zwei signifikanten Stellen, aus einer gemessenen Lösezeit von 60,3 s mit einer Streuung von 0,4 s wird 60,3 s und nicht 60 s. Ein gerundetes Ergebnis, das du nicht begründen kannst, ist wertlos.",
   ],
   example:
-    "Gegeben: In 45 s werden 0,36 mol umgesetzt. Gesucht: die Änderung der Stoffmenge je Sekunde. Rechnung: 0,36 mol ÷ 45 s = 0,008 mol/s. Ergebnis: 0,008 mol/s. Die Einheit mol/s steht links und rechts; ohne sie wäre die Zahl bedeutungslos. Da die Eingangsdaten zwei signifikante Stellen haben, wird das Ergebnis mit zwei signifikanten Stellen angegeben: 0,0080 mol/s.",
+    "Gegeben: In 45 s werden 0,36 mol umgesetzt. Gesucht: die Änderung der Stoffmenge je Sekunde. Rechnung: 0,36 mol ÷ 45 s = 0,008 mol/s. Der Rechenwert 0,008 mol/s trägt nur eine signifikante Stelle. Die Einheit mol/s steht links und rechts; ohne sie wäre die Zahl bedeutungslos. Da die Eingangsdaten 0,36 mol und 45 s je zwei signifikante Stellen haben, wird das Ergebnis mit zwei signifikanten Stellen angegeben: 0,0080 mol/s.",
   rule:
     "Erst Gegebenes und Gesuchtes mit Einheiten, dann Formel oder Proportionalität, dann sinnvoll runden — Einheiten immer mitführen.",
   terms: [
@@ -766,14 +766,14 @@ reactionLesson(ARBEITEN, {
     ],
     [
       "Rundung",
-      "0,008 mol/s",
+      "0,36 mol ÷ 45 s",
       "Stellen",
       "zwei signifikante Stellen",
       q(
-        "Wie viele signifikante Stellen hat das Ergebnis 0,008 mol/s, das aus 0,36 mol und 45 s entsteht?",
-        "Zwei signifikante Stellen, also 0,0080 mol/s.",
-        "Drei signifikante Stellen.",
-        "Sechs signifikante Stellen, weil die Rechnung genau ist.",
+        "Mit wie vielen signifikanten Stellen gibst du das Ergebnis an?",
+        "Mit zwei signifikanten Stellen, also 0,0080 mol/s.",
+        "Mit drei signifikanten Stellen.",
+        "Mit sechs signifikanten Stellen, weil die Rechnung genau ist.",
         "Die Stellenzahl des Ergebnisses folgt den Eingangsdaten, nicht dem Rechenweg.",
         "Welche Zahlen hast du eingegeben?",
       ),
@@ -789,12 +789,12 @@ reactionLesson(ARBEITEN, {
   ),
   transfer: [
     q(
-      "Ein Wert wird mit 0,008 mol/s angegeben, die Messung war auf 0,001 mol/s genau. Wie gibst du das Ergebnis an?",
+      "Eine Messung ergibt 0,008 mol/s, und sie war auf 0,0001 mol/s genau. Mit wie vielen signifikanten Stellen gibst du das Ergebnis an?",
       "Mit zwei signifikanten Stellen: 0,0080 mol/s.",
-      "Mit allen Stellen des Rechenwerts.",
-      "Aufgerundet auf 0,01 mol/s.",
-      "Die Genauigkeit der Eingangsdaten bestimmt die Stellenzahl des Ergebnisses.",
-      "Wie genau ist der Ausgangswert?",
+      "Mit einer signifikanten Stelle: 0,008 mol/s.",
+      "Mit drei signifikanten Stellen: 0,00800 mol/s.",
+      "Die Genauigkeit der Messung bestimmt die Stellenzahl: 0,0001 mol/s heißt, die letzte Stelle steht bei 0,0001 mol/s, also 0,0080 mol/s.",
+      "Bis zu welcher Dezimalstelle ist die Messung genau?",
     ),
     q(
       "Für zwei Messpunkte gilt y = 3,2 · x. Was ist der Wert von y bei x = 5?",

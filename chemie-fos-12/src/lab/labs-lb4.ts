@@ -405,8 +405,11 @@ export const spannungsreiheLab: LabDefinition = {
         out += circle(x, y(metal.potential), 14, "lab-fill-b-strong");
         out += text(x, y(metal.potential) + 4, metal.symbol, "lab-atom-label", "middle");
       });
-      out += arrow(318, y(firstPotential) - 20, 318, y(secondPotential) - 20, "lab-side-a");
-      out += text(318, (y(firstPotential) + y(secondPotential)) / 2 - 20, "e⁻", "lab-text-small", "middle");
+      // Die Elektronen fließen von der Anode (niedrigeres Potential) zur Kathode (höheres).
+      const anodeY = y(Math.min(firstPotential, secondPotential)) - 20;
+      const cathodeY = y(Math.max(firstPotential, secondPotential)) - 20;
+      out += arrow(318, anodeY, 318, cathodeY, "lab-side-a");
+      out += text(318, (anodeY + cathodeY) / 2, "e⁻", "lab-text-small", "middle");
       out += infoBox(380, 90, [
         ["Zellspannung", "lab-text-small"],
         [`${fmt(Math.abs(firstPotential - secondPotential), 2)} V`, "lab-text-big"],

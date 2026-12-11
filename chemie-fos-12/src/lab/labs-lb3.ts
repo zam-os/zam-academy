@@ -465,8 +465,11 @@ export const gleichgewichtLab: LabDefinition = {
     ),
     goal(
       "g-stoerung",
-      "Entziehe Edukt A: das Gleichgewicht verschiebt sich zum Produkt (mehr als 8 C-Teilchen)",
-      (v) => v.stoerung === 2 && v.t === 120 && gleichgewicht(v.stoerung, v.t).nC > 8,
+      "Entziehe Edukt A: das Gleichgewicht verschiebt sich zu den Edukten (weniger C-Teilchen als ohne Störung)",
+      (v) =>
+        v.stoerung === 2 &&
+        v.t === 120 &&
+        gleichgewicht(v.stoerung, v.t).nC < gleichgewicht(0, v.t).nC,
     ),
   ],
   view: {
@@ -607,7 +610,7 @@ export const phRechnerLab: LabDefinition = {
     ),
     goal(
       "g-schwache-saeure",
-      "Berechne den pH-Wert von 0,010 mol/L Essigsäure (pH 3,4)",
+      "Berechne den pH-Wert von 0,010 mol/L Essigsäure (pH 3,39)",
       (v) => v.stoff === 1 && Math.abs(phWert(phZustand(v).ox) - 3.39) <= 0.1,
     ),
   ],

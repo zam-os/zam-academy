@@ -746,7 +746,7 @@ export function contactCorrosion(first: string, second: string): CorrosionCase {
     kathode: `${countedText(cathodeFactor, cathode.ion)} + ${electrons} e⁻ → ${countedText(cathodeFactor, cathode.symbol)}`,
     gesamt: `${countedText(anodeFactor, anode.symbol)} + ${countedText(cathodeFactor, cathode.ion)} → ${countedText(anodeFactor, anode.ion)} + ${countedText(cathodeFactor, cathode.symbol)}`,
     elektronenfluss: `Vom ${anode.name} zum ${cathode.name}; das unedlere Metall ${anode.name} korrodiert`,
-    schutz: `Das unedlere Metall ${anode.name} schützen (Überzug) oder eine Opferanode aus ${anode.name} einsetzen.`,
+    schutz: `Das unedlere Metall ${anode.name} mit einem Überzug schützen; eine Opferanode aus ${anode.name} schützt dagegen das edlere Metall ${cathode.name}.`,
   };
 }
 

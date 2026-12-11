@@ -787,17 +787,19 @@ code {
   color: var(--muted);
 }
 
+/* Ein gemeinsames Raster für alle Zeilen: Die Labelspalte wird mindestens so
+   breit wie das längste Labelwort, dadurch beginnen alle Formeln an derselben
+   Stelle. Die Zeilen-Container reichen ihre Kinder dazu direkt ins Raster. */
 .formula-box dl {
   margin: 0;
   display: grid;
-  gap: 0.4rem;
+  grid-template-columns: minmax(min-content, 0.6fr) minmax(0, 1.4fr);
+  gap: 0.4rem 0.6rem;
+  align-items: baseline;
 }
 
 .formula-box dl > div {
-  display: grid;
-  grid-template-columns: minmax(120px, 0.6fr) 1.4fr;
-  gap: 0.6rem;
-  align-items: baseline;
+  display: contents;
 }
 
 .formula-box dt {
@@ -1606,6 +1608,15 @@ code {
   vertical-align: top;
 }
 
+/* Deutsche Komposita in den Labels nicht mitten im Wort umbrechen: Die
+   Labelspalte der Formelsammlung und die Merksatz-Box werden mindestens so
+   breit wie das längste Labelwort, der Fließtext bricht weiter an Leerzeichen. */
+.formula-table td:first-child strong,
+.formula-box dt {
+  overflow-wrap: normal;
+  word-break: normal;
+}
+
 .formula-table thead th {
   border-top: 0;
   color: var(--muted);
@@ -1887,8 +1898,14 @@ code {
     min-width: 0;
   }
 
-  .formula-box dl > div {
+  .formula-box dl {
     grid-template-columns: 1fr;
+  }
+
+  .formula-box dl > div {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.6rem;
   }
 
   .phase-row {

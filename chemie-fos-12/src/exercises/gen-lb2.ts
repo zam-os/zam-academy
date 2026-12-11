@@ -39,6 +39,16 @@ function formelText(atome: Record<string, number>): string {
   return teile.join("");
 }
 
+/** Atome einer Summenformel als Text: "2 C-Atome, 5 H-Atome und 1 Cl-Atom". */
+function atomeText(atome: Record<string, number>): string {
+  const teile = ["C", "H", "O", "Cl"]
+    .map((symbol) => ({ symbol, anzahl: atome[symbol] ?? 0 }))
+    .filter(({ anzahl }) => anzahl > 0)
+    .map(({ symbol, anzahl }) => `${anzahl} ${symbol}-${anzahl === 1 ? "Atom" : "Atome"}`);
+  const letztes = teile.pop() ?? "";
+  return teile.length > 0 ? `${teile.join(", ")} und ${letztes}` : letztes;
+}
+
 // ─── Nomenklatur ────────────────────────────────────────────────────────
 
 const NAMENSFALL: Array<{ kette: number; gruppe: Funktionsgruppe; position: number }> = [
@@ -68,6 +78,16 @@ const GRUPPEN_TEXT: Record<Funktionsgruppe, string> = {
   halogen: "Halogenkohlenwasserstoff",
 };
 
+/**
+ * Zusatzangaben, die den Namen im Transfer eindeutig machen: Beim Ester hängt
+ * der Name am Alkoholteil, beim Halogenkohlenwasserstoff am Halogen. "{kette}"
+ * wird durch die Zahl der C-Atome im Säureteil ersetzt.
+ */
+const TRANSFER_ZUSATZ: Partial<Record<Funktionsgruppe, string>> = {
+  ester: "Der Ester entsteht aus Methanol und einer Carbonsäure mit {kette} C-Atomen.",
+  halogen: "Das Halogen ist Chlor.",
+};
+
 export const nomenklaturAufgabe = generator("nomenklatur-name-formel", (rng, level) => {
   const fall = rng.pick(NAMENSFALL);
   const m = molekuel(fall.kette, fall.gruppe, fall.position);
@@ -86,8 +106,8 @@ export const nomenklaturAufgabe = generator("nomenklatur-name-formel", (rng, lev
         withSlips(numberField("C-Atome =", c, "", 0), [c + 1, "Du hast die Kettenlänge um ein C-Atom zu lang gezählt."], [c - 1, "Du hast die Kettenlänge um ein C-Atom zu kurz gezählt."]),
       ],
       steps: [
-        `Die Hauptkette hat ${c} C-Atome, die Gruppe ${GRUPPEN_TEXT[fall.gruppe]} bringt weitere Atome dazu.`,
-        `${m.name} besteht aus ${c} C-Atomen, ${h} H-Atomen und ${m.atome.O ?? 0} O-Atomen.`,
+        m.hinweis,
+        `${m.name} enthält ${atomeText(m.atome)}.`,
         `<strong>${m.formel} mit ${c} C-Atomen</strong>`,
       ],
     };
@@ -98,8 +118,9 @@ export const nomenklaturAufgabe = generator("nomenklatur-name-formel", (rng, lev
   const index1 = rng.int(0, alleNamen.length - 1);
   let index2 = rng.int(0, alleNamen.length - 2);
   if (index2 >= index1) index2 += 1;
+  const zusatz = TRANSFER_ZUSATZ[fall.gruppe];
   return {
-    prompt: `Eine Verbindung mit ${c} C-Atomen trägt die Gruppe ${GRUPPEN_TEXT[fall.gruppe]} an C-Atom ${fall.position}. Wie heißt sie, und wie viele H-Atome stehen in ihrer Summenformel?`,
+    prompt: `Eine Verbindung mit ${c} C-Atomen trägt die Gruppe ${GRUPPEN_TEXT[fall.gruppe]} an C-Atom ${fall.position}.${zusatz ? ` ${zusatz.replace("{kette}", String(fall.kette))}` : ""} Wie heißt sie, und wie viele H-Atome stehen in ihrer Summenformel?`,
     given: [],
     formulaHint: "Nomenklatur: Hauptkette zählen, Gruppe benennen, kleinste Positionsangabe wählen.",
     fields: [
@@ -107,7 +128,7 @@ export const nomenklaturAufgabe = generator("nomenklatur-name-formel", (rng, lev
       withSlips(numberField("H-Atome =", h, "", 0), [h + 2, "Du hast zwei H-Atome zu viel gezählt."], [h - 2, "Du hast zwei H-Atome zu wenig gezählt."]),
     ],
     steps: [
-      `Die Hauptkette hat ${c} C-Atome, die funktionelle Gruppe sitzt an C-Atom ${fall.position}.`,
+      m.hinweis,
       `Die Summenformel lautet ${m.formel}.`,
       `<strong>${m.name} mit ${h} H-Atomen</strong>`,
     ],
@@ -178,6 +199,15 @@ const LOES_TRANSFER: Array<{ stoff: string; kandidaten: string[] }> = [
   { stoff: "Benzoesäure", kandidaten: ["Wasser", "Hexan", "Propanon"] },
 ];
 
+/**
+ * Bau der Transferstoffe ohne Nennung der Wechselwirkung: Im Transfer leitet
+ * der Lernende die Wechselwirkung aus der Struktur des Moleküls ab.
+ */
+const STRUKTUR_TEXT: Record<string, string> = {
+  "Öl (Triglycerid)": "drei lange Kohlenwasserstoffketten (Fettsäurereste), die den überwiegenden Teil des Moleküls ausmachen",
+  Benzoesäure: "ein Benzolring, an dem eine Carboxylgruppe (−COOH) sitzt",
+};
+
 /** Zwei verschiedene Wechselwirkungstypen als Distraktoren. */
 function falscheTypen(rng: Rng, richtig: string): string[] {
   const uebrige = WECHSEL_TYPEN.filter((typ) => typ !== richtig);
@@ -230,10 +260,11 @@ export const loeslichkeitAufgabe = generator("loeslichkeit-vergleich", (rng, lev
     LOESEMITTEL.find((l) => l.name === best.name) ?? LOESEMITTEL[0],
     stoff,
   );
+  const struktur = STRUKTUR_TEXT[stoff.name] ?? stoff.eigenschaft;
   return {
-    prompt: `Ein Stoff mit der Molekülstruktur „${stoff.eigenschaft}" soll gelöst werden. Zur Auswahl stehen ${fall.kandidaten.join(", ")}. Welches Lösungsmittel löst ihn am besten, über welche Wechselwirkung gelingt das, und welche Löslichkeitsstufe erreicht er darin?`,
+    prompt: `Ein Stoff mit der Molekülstruktur „${struktur}" soll gelöst werden. Zur Auswahl stehen ${fall.kandidaten.join(", ")}. Welches Lösungsmittel löst ihn am besten, über welche Wechselwirkung gelingt das, und welche Löslichkeitsstufe erreicht er darin?`,
     given: [
-      `Struktur des Stoffes: ${stoff.eigenschaft}`,
+      `Struktur des Stoffes: ${struktur}`,
       `Lösungsmittel zur Auswahl: ${fall.kandidaten.join(", ")}`,
     ],
     formulaHint: "Unpolar löst in unpolar (London-Kräfte), polar in polar (Dipol-Dipol-Kräfte), mit Wasserstoffbrücken am besten in Lösungsmitteln mit Donor und Akzeptor.",
@@ -323,7 +354,7 @@ export const veresterungAufgabe = generator("veresterung-ausbeute", (rng, level)
     const nAlkohol = 1;
     const mEster = ester.masse;
     return {
-      prompt: `Du setzt ${zahl(alkohol.masse, 2)} g ${alkohol.name} (das ist 1,00 mol) mit ${zahl(2 * saeure.masse, 2)} g ${saeure.name} um. Berechne die Stoffmenge des Alkohols und die Masse des entstehenden ${ester.name}.`,
+      prompt: `Du setzt ${zahl(alkohol.masse, 2)} g ${alkohol.name} mit ${zahl(2 * saeure.masse, 2)} g ${saeure.name} um. Berechne die Stoffmenge des Alkohols und die Masse des entstehenden ${ester.name}.`,
       given: [
         `${alkohol.name}: ${zahl(alkohol.masse, 2)} g, molare Masse ${zahl(alkohol.masse, 2)} g/mol`,
         `${saeure.name}: ${zahl(2 * saeure.masse, 2)} g, molare Masse ${zahl(saeure.masse, 2)} g/mol`,

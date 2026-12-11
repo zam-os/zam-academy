@@ -92,7 +92,7 @@ export const lb1Messreihe = generator("lb1-messreihe-auswerten", (rng, level) =>
 const TITRATION_SETS = [
   { label: "einer Ethansäure-Probe", values: [10.0, 10.2, 9.9, 10.1] },
   { label: "einer Kupfer(II)-sulfat-Lösung", values: [8.0, 8.2, 7.9, 8.1] },
-  { label: "einer Ethanol-Probe", values: [15.0, 15.3, 14.8, 15.1] },
+  { label: "einer Natronlauge-Lösung", values: [15.0, 15.3, 14.8, 15.1] },
 ];
 
 /** Spannweite (Level 1) sowie Mittelwert und größte Abweichung (Level 2). */
@@ -164,7 +164,7 @@ export const lb1Gesamtgleichung = generator("lb1-gesamtgleichung", (rng, level) 
       prompt: `${equation.name}: Die Gesamtgleichung lautet ${left} → ${right}. Trage die Koeffizienten ein.`,
       given: [],
       formulaHint:
-        "Links und rechts müssen gleich viele Atome jeder Sorte stehen; die Koeffizienten sind die kleinsten ganzen Zahlen.",
+        "Links und rechts müssen gleich viele Atome jeder Sorte stehen; üblich sind die kleinsten ganzzahligen Koeffizienten.",
       fields: equation.coefficients.map((coefficient, index) =>
         withSlips(
           numberField(`Koeffizient ${species[index]} =`, coefficient, "", 0),
