@@ -32,6 +32,7 @@
   "deutsch-gymnasium-8": {"appChecks": ["check-curriculum", "verify-release", "verify-browser"], "cellChecks": ["validate-cell", "validate-migration"]},
   "deutsch-gymnasium-10": {"appChecks": ["check-curriculum", "verify-release", "verify-browser"], "cellChecks": ["validate-cell", "validate-migration"]},
   "deutsch-gymnasium-11": {"appChecks": ["check-curriculum", "verify-release", "verify-browser"], "cellChecks": ["validate-cell"]},
+  "deutsch-gymnasium-12": {"appChecks": ["check-curriculum", "verify-release", "verify-browser"], "cellChecks": ["validate-cell", "validate-migration"]},
   "deutsch-gymnasium-9": {"appChecks": ["check-curriculum", "verify-release", "verify-browser"], "cellChecks": ["validate-cell", "validate-migration"]},
   "deutsch-mittelschule-5": {"appChecks": ["verify-release", "check-curriculum"]},
   "deutsch-mittelschule-6": {"appChecks": ["verify-release", "check-curriculum"], "dependsOn": ["deutsch-mittelschule-5"]},
@@ -50,6 +51,7 @@
   "englisch-2fs-gymnasium-8": {"appChecks": ["verify-release", "verify-browser"], "cellChecks": ["validate-cell"]},
   "englisch-2fs-gymnasium-9": {"appChecks": ["verify-release", "verify-browser"], "cellChecks": ["validate-cell"]},
   "englisch-fos-11": {"appChecks": ["check-curriculum", "verify-release", "verify-browser"], "cellChecks": ["validate-cell"]},
+  "englisch-fos-12": {"appChecks": ["check-curriculum", "verify-release", "verify-browser"], "cellChecks": ["validate-cell"]},
   "englisch-gymnasium-5": {"appChecks": ["verify-release"], "cellChecks": ["validate-cell", "validate-migration"]},
   "englisch-gymnasium-6": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell", "validate-migration"]},
   "englisch-gymnasium-7": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell", "validate-migration"]},
@@ -87,6 +89,7 @@
   "franzoesisch-realschule-9": {"cellChecks": ["validate-migration"]},
   "geographie-gymnasium-10": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-migration"]},
   "geographie-gymnasium-11": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-migration"]},
+  "geographie-gymnasium-12": {"appChecks": ["verify-release", "check-curriculum"]},
   "geographie-gymnasium-5": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-migration"]},
   "geographie-gymnasium-7": {"cellChecks": ["check-curriculum", "validate-migration"]},
   "geographie-realschule-5": {"appChecks": ["verify-content", "verify-release"]},
@@ -136,6 +139,7 @@
   "latein-gymnasium-9-l1": {"cellChecks": ["validate-cell", "validate-migration"], "dependsOn": ["latein-gymnasium-8-l1"]},
   "latein-gymnasium-10": {"appChecks": ["check-curriculum", "verify-release", "verify-browser"], "cellChecks": ["validate-cell", "validate-migration"]},
   "latein-gymnasium-11": {"appChecks": ["check-curriculum", "verify-release", "verify-browser"], "cellChecks": ["validate-cell", "validate-migration"]},
+  "latein-gymnasium-12": {"appChecks": ["check-curriculum", "verify-release", "verify-browser"], "cellChecks": ["validate-cell", "validate-migration"]},
   "mathematik-fos-11": {"appChecks": ["check-curriculum", "verify-release"], "cellChecks": ["validate-cell"]},
   "mathematik-fos-12": {"appChecks": ["check-curriculum", "verify-release"], "cellChecks": ["validate-cell"]},
   "mathematik-grundschule-4": {"appChecks": ["verify-release"], "cellChecks": ["validate-cell"]},
@@ -189,6 +193,14 @@
   "wirtschaft-recht-gymnasium-9": {"cellChecks": ["validate-migration"]},
   "wirtschaft-recht-gymnasium-10": {"cellChecks": ["validate-migration"]},
   "wirtschaft-recht-gymnasium-11": {"cellChecks": ["validate-migration"]},
+  "wirtschaft-recht-gymnasium-12": {
+    "appChecks": ["verify-release", "check-curriculum", "verify-legacy"],
+    "cellChecks": ["validate-migration"],
+    "appInputs": [
+      "wirtschaft-recht-gymnasium-11/cell.json",
+      "wirtschaft-recht-gymnasium-11/replaces-de-by.json"
+    ]
+  },
   "wirtschaft-recht-realschule-8": {"cellChecks": ["validate-migration"]},
   "wirtschaft-recht-realschule-9": {"cellChecks": ["validate-migration"]}
 }

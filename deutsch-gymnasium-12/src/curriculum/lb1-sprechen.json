@@ -1,0 +1,1497 @@
+[
+	{
+		"id": "d12-zuhoeren-diskurs",
+		"stage": "sprechen",
+		"title": "Komplexen Beiträgen verstehend zuhören",
+		"skill": "Trenne in anspruchsvollen monologischen und dialogischen Beiträgen Aussage, Intention und Argumentation, fertige eigene Aufzeichnungen an und bewerte dein Gesprächsverhalten demokratisch.",
+		"bindings": [
+			"1.1"
+		],
+		"paragraphs": [
+			"In der Qualifikationsphase begegnen dir in Seminaren und Diskussionen Beiträge, die mehrere Behauptungen, Beispiele und versteckte Wertungen verknüpfen. Wer verstehend zuhört, trennt drei Ebenen: Was ist die Kernaussage (These)? Welche Intention verfolgt die sprechende Person? Und mit welcher Argumentation stützt sie ihre Aussage, also mit Fakten, Normen oder Erfahrungen? Erst wenn du diese Schichten auseinanderhältst, antwortest du auf den Kern statt auf eine Nebensache. Eigene Aufzeichnungen in drei Spalten helfen dir, die Ebenen schon während des Zuhörens festzuhalten.",
+			"Beispiel aus einem Kurs über digitale Öffentlichkeit: Lea sagt, dass Filterblasen die Meinungsbildung gefährdeten, weil man nur noch die eigene Sicht bestätigt bekomme; deshalb plädiere sie für einen gezielten Quellenvergleich im Unterricht. Wer wertschätzend und demokratisch rückmeldet, benennt zuerst Leas Kernaussage und ihr Argument, prüft die eigene Offenheit für das Gegenargument und schlägt dann eine konkrete Form vor. So bewertest du auch dein eigenes Gesprächsverhalten: Habe ich ausreden lassen, fair geprüft und sachlich geantwortet?"
+		],
+		"material": "Gesprächsbeitrag von Jonas (zum Vorlesen):\n„Ich finde die Seminararbeit in der zwölften Klasse zwar anstrengend, weil wir ein eigenes Thema über Monate erschließen müssen, aber genau das bereitet auf das Studium vor. Viele klagen nur über den Zeitdruck und übersehen, dass wir dort zum ersten Mal selbst Quellen prüfen und Ergebnisse vor anderen vertreten. Deshalb sollten wir die Quellenkritik nicht erst in der Seminararbeit üben, sondern schon vorher im Deutschunterricht an Sachtexten.“",
+		"materialLabel": "Hörtext zum Vorlesen",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Trenne beim Zuhören Aussage, Intention und Argumentation, gib zuerst eine wertschätzende Wiedergabe und prüfe dein eigenes Gesprächsverhalten an demokratischen Diskursregeln.",
+		"check": {
+			"wrong": "Die Person durch gezielte Zwischenfragen während ihres ersten Satzes unterbrechen",
+			"explanation": "Verstehendes Zuhören sichert zuerst Aussage, Intention und Argumentation des Beitrags und zeigt Wertschätzung, bevor du differenziert Stellung nimmst."
+		},
+		"cases": [
+			{
+				"prompt": "Wie prüfst du dein eigenes Gesprächsverhalten nach Leas Beitrag im Sinne eines demokratischen Diskurses?",
+				"options": [
+					"Ich frage mich, ob ich Leas Hauptargument ausreden ließ und ohne Abwertung darauf eingegangen bin.",
+					"Ich prüfe, ob ich den längsten Redeanteil der gesamten Stunde hatte.",
+					"Ich überlege, mit welcher witzigen Spitze ich den größten Beifall im Kurs bekomme."
+				],
+				"answer": "Ich frage mich, ob ich Leas Hauptargument ausreden ließ und ohne Abwertung darauf eingegangen bin.",
+				"feedback": "Ein demokratischer Diskurs verlangt Respekt vor dem Gegenüber, faires Ausredenlassen und die Bereitschaft, eigene Vorannahmen am fremden Argument zu überprüfen."
+			},
+			{
+				"prompt": "Welche Rückmeldung trifft Aussage, Intention und Begründung von Jonas' Beitrag genau?",
+				"options": [
+					"Du verteidigst die Seminararbeit als Vorbereitung aufs Studium und schlägst vor, Quellenkritik früher zu üben, damit der Zeitdruck sinkt.",
+					"Du hältst die Seminararbeit für sinnlos, weil Monate viel zu lang sind.",
+					"Du willst die Quellenkritik streichen, damit alle im Kurs weniger lesen müssen."
+				],
+				"answer": "Du verteidigst die Seminararbeit als Vorbereitung aufs Studium und schlägst vor, Quellenkritik früher zu üben, damit der Zeitdruck sinkt.",
+				"feedback": "Jonas kritisiert nicht die Seminararbeit selbst, sondern wirbt für eine frühere Vorbereitung auf die Quellenkritik."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Bitte jemanden, dir den Hörtext vorzulesen, bevor du ihn öffnest. Notiere beim ersten Hören Aussage, Intention und Argumentation in drei Stichpunkten und formuliere eine wertschätzende Rückmeldung in vier Sätzen.",
+				"model": "Aussage: Die Seminararbeit ist trotz Zeitdrucks sinnvoll, wenn Quellenkritik vorher geübt wird. Intention: Jonas möchte Mitschülerinnen und Mitschüler für den Nutzen gewinnen und den Ablauf verbessern. Argumentation: Er nennt die selbständige Quellenprüfung als Vorbereitung auf das Studium. Rückmeldung: Ich greife deinen Punkt auf, dass der Zeitdruck am Anfang bremst. Es überzeugt mich, die Seminararbeit beizubehalten und Quellenkritik vorher an einem kurzen Sachtext zu erproben.",
+				"criteria": [
+					"Aussage, Intention und Argumentation getrennt",
+					"Wertschätzende Anknüpfung formuliert",
+					"Vorschlag aus dem Beitrag aufgegriffen"
+				]
+			},
+			"2": {
+				"prompt": "Nimm kritisch zu Jonas' Vorschlag Stellung, indem du zuerst sein stärkstes Argument anerkennst, ein mögliches organisatorisches Gegenargument einbringst und zuletzt dein eigenes Gesprächsverhalten anhand zweier Kriterien eines demokratischen Diskurses reflektierst.",
+				"model": "Jonas benennt zu Recht, dass eigenständige Quellenprüfung direkt auf das Studium vorbereitet. Allerdings steht kurz vor der Seminararbeit oft noch Klausurenphase an, sodass kaum zusätzliche Unterrichtszeit bleibt. Ein Kompromiss wäre eine kompakte Doppelstunde zur Quellenkritik innerhalb der regulären Sachtextanalyse. Für mein eigenes Gesprächsverhalten achte ich darauf, zunächst die Gegenseite präzise wiederzugeben und meinen Einwand sachlich statt pauschal zu begründen.",
+				"criteria": [
+					"Stärkstes Argument fair wiedergegeben",
+					"Einwand sachlich und konkret begründet",
+					"Eigenes Diskursverhalten an zwei Kriterien geprüft"
+				]
+			}
+		},
+		"visual": {
+			"kind": "constellation",
+			"title": "Drei Ebenen einer Rückmeldung",
+			"constellation": {
+				"figures": [
+					"Sprecher",
+					"Zuhörerin",
+					"Kursgruppe"
+				],
+				"relations": [
+					{
+						"from": 0,
+						"to": 1,
+						"label": "Aussage und Intention"
+					},
+					{
+						"from": 1,
+						"to": 2,
+						"label": "Wertschätzendes Feedback"
+					},
+					{
+						"from": 0,
+						"to": 2,
+						"label": "Demokratischer Diskurs"
+					}
+				]
+			},
+			"steps": [
+				{
+					"label": "Erfassen",
+					"text": "Aussage, Absicht, Begründung",
+					"detail": "Beim Zuhören trennst du, was gesagt wird, welches Ziel verfolgt wird und wie es gestützt wird.",
+					"blocks": [
+						{
+							"text": "Quellenkritik vorziehen",
+							"label": "Aussage",
+							"tone": "subject"
+						},
+						{
+							"text": "Studium vorbereiten",
+							"label": "Intention",
+							"tone": "predicate"
+						},
+						{
+							"text": "Zeitdruck am Anfang",
+							"label": "Argumentation",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Rückmelden",
+					"text": "erst bestätigen, dann ergänzen",
+					"detail": "Eine differenzierte Rückmeldung würdigt den Kernpunkt und schlägt auf dieser Basis eine Verbesserung vor.",
+					"blocks": [
+						{
+							"text": "Guter Übergang zum Studium",
+							"label": "Wertschätzung",
+							"tone": "subject"
+						},
+						{
+							"text": "Doppelstunde statt früher",
+							"label": "Differenzierung",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Selbstcheck",
+					"text": "Diskursregeln einhalten",
+					"detail": "Demokratisches Zuhören prüft, ob andere Meinungen ausgehalten, fair geprüft und sachlich beantwortet werden.",
+					"blocks": [
+						{
+							"text": "Ausreden lassen",
+							"label": "Respekt",
+							"tone": "subject"
+						},
+						{
+							"text": "Am Argument bleiben",
+							"label": "Sachlichkeit",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Beitrag gehört",
+						"label": "Ausgangslage",
+						"tone": "detail"
+					}
+				]
+			}
+		},
+		"extension": "Erprobe die dreischrittige Rückmeldung im nächsten Unterrichtsgespräch oder Seminar und hole dir von einer Gesprächspartnerin ein kurzes Feedback zu deiner Zuhörqualität ein.",
+		"lehrplan": "D12 · 1.1"
+	},
+	{
+		"id": "d12-hoertext-vertiefen",
+		"stage": "sprechen",
+		"title": "Gesprochene Texte erläutern und erörtern",
+		"skill": "Erfasse thematische Zusammenhänge, sprachliche Gestaltung und Aussageabsicht gesprochener literarischer und pragmatischer Texte und erörtere strittige Aspekte.",
+		"bindings": [
+			"1.1"
+		],
+		"paragraphs": [
+			"Gesprochene Texte erschließt du über Klang, Rhythmus und Wiederholung (literarisch) und über Zusammenhang, Gestaltung und Aussageabsicht (pragmatisch). Wer einen Hörtext versteht, hört mit wechselndem Fokus: beim literarischen Text zuerst Thema und Grundstimmung, dann Bilder und Klang, dann den Aufbau; beim pragmatischen Text zuerst Kernaussage und Intention, dann Argumentation und strittige Punkte. Danach erläuterst du vertiefende Aspekte und erörterst, was strittig ist, und prüfst Deutungen am Wortlaut.",
+			"Beispiel: Rilkes „Der Panther“ (literarisch) kehrt die Perspektive um: das „Vorübergehn der Stäbe“ macht den Blick müde, bis es „hinter tausend Stäben keine Welt“ gibt; strittig ist, ob das Gedicht Dinggedicht oder Sinnbild eingeschlossenen Bewusstseins ist. Ein kurzer Kommentar zur Bibliothek (pragmatisch) eröffnet mit einer persönlichen Anekdote, wiederholt eine Schlüsselphrase und endet mit einem Appell; die Anekdote schafft Nähe, die Wiederholung verankert die Forderung, der Appell zeigt die persuasive Absicht. Strittig ist, ob die Anekdote ein Argument ersetzt oder nur Stimmung erzeugt."
+		],
+		"material": "A) Literarischer Hörtext (dreimal mit wechselndem Fokus hören):\nRainer Maria Rilke · Der Panther (Neue Gedichte)\nIm Jardin des Plantes, Paris\n\nSein Blick ist vom Vorübergehn der Stäbe\nso müd geworden, daß er nichts mehr hält.\nIhm ist, als ob es tausend Stäbe gäbe\nund hinter tausend Stäben keine Welt.\n\nDer weiche Gang geschmeidig starker Schritte,\nder sich im allerkleinsten Kreise dreht,\nist wie ein Tanz von Kraft um eine Mitte,\nin der betäubt ein großer Wille steht.\n\nNur manchmal schiebt der Vorhang der Pupille\nsich lautlos auf –. Dann geht ein Bild hinein,\ngeht durch der Glieder angespannte Stille –\nund hört im Herzen auf zu sein.\n\nB) Pragmatischer Hörtext (einmal hören, dann kontrollieren):\nKommentar zur Bibliothek: „Ich erinnere mich an meinen ersten Bibliotheksausweis. Ein Stück Pappe, das mir die ganze Welt öffnete. Heute hat jedes Kind ein Smartphone und angeblich die ganze Welt in der Tasche. Aber haben wir wirklich mehr Wissen, oder nur mehr Treffer? Ich sage euch: Eine Bibliothek sortiert, ein Algorithmus bestätigt. Darum lasst uns die Bibliothek stärken, bevor wir sie brauchen.“",
+		"materialLabel": "Hörtexte zum Vorlesen (literarisch und pragmatisch)",
+		"sourceIds": [
+			"lehrplan",
+			"rilke-panther"
+		],
+		"takeaway": "Höre literarische Texte mehrmals mit wechselndem Fokus und pragmatische Texte auf Kernaussage, Intention und strittige Punkte; erörtere Deutungen am Wortlaut.",
+		"check": {
+			"wrong": "Nur den Inhalt zusammenfassen und Klang, Gestaltung und Absicht ignorieren",
+			"explanation": "Gesprochene Texte erschließt du über Klang und Aufbau (literarisch) sowie Zusammenhang, Gestaltung und Absicht (pragmatisch); die Gestaltung trägt die Aussageabsicht."
+		},
+		"cases": [
+			{
+				"prompt": "Warum kehrt die erste Strophe des „Panther“ die Perspektive um?",
+				"options": [
+					"Weil das „Vorübergehn der Stäbe“ den Blick müde macht, statt dass der Panther die Stäben aktiv passiert.",
+					"Weil der Panther die Stäben absichtlich zählt.",
+					"Weil sich die Stäben vor dem Panther bewegen."
+				],
+				"answer": "Weil das „Vorübergehn der Stäbe“ den Blick müde macht, statt dass der Panther die Stäben aktiv passiert.",
+				"feedback": "Die Umkehrung macht die Gefangenschaft zum Ausgangspunkt: Die Umwelt ermüdet den Blick, nicht umgekehrt."
+			},
+			{
+				"prompt": "Welche Aussageabsicht verfolgt der Bibliotheks-Kommentar (Text B) vor allem?",
+				"options": [
+					"Er will überzeugen und zum Handeln für die Bibliothek bewegen.",
+					"Er will neutral über Bibliotheksgeschichte informieren.",
+					"Er will ausschließlich durch eine Anekdote unterhalten."
+				],
+				"answer": "Er will überzeugen und zum Handeln für die Bibliothek bewegen.",
+				"feedback": "Appell und wertende Gegenüberstellung von Bibliothek und Algorithmus zeigen eine persuasive, handlungsorientierte Absicht."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Bitte jemanden, dir Text A („Panther“) dreimal mit wechselndem Fokus vorzulesen. Notiere je Hördurchgang einen anderen Fokus (Thema und Stimmung, Bilder und Klang, Aufbau) und erläutere in fünf Sätzen, wie Klang und Aufbau die Grundstimmung tragen.",
+				"model": "Erstes Hören: Thema Gefangenschaft, Grundstimmung Müdigkeit und Erstarrung. Zweites Hören: Bilder „tausend Stäbe“, „allerkleinster Kreis“, „Tanz von Kraft um eine Mitte“; der regelmäßige Jambus und Kreuzreim wirken wie ein gleichmäßiges Kreisen. Drittes Hören: drei Strophen steigern von Blick über Gang zum erlöschenden Bild. Der ruhige, geschlossene Klang trägt die Erstarrung: Die Form kreist wie der Panther, und das letzte „hört im Herzen auf zu sein“ bricht die Bewegung ab. So tragen Klang und Aufbau die Grundstimmung.",
+				"criteria": [
+					"Drei Hör-Foki benannt",
+					"Klang und Aufbau konkret erläutert",
+					"Wirkung auf die Grundstimmung erklärt"
+				]
+			},
+			"2": {
+				"prompt": "Erörtere am Bibliotheks-Kommentar (Text B), ob die persönliche Anekdote ein Argument ersetzt oder nur Stimmung erzeugt. Beziehe Wiederholung und Appell ein und formuliere ein begründetes Urteil.",
+				"model": "Die Anekdote erzeugt zunächst Nähe und Stimmung, sie ist kein sachliches Argument für die Überlegenheit der Bibliothek. Doch sie illustriert erfahrbar, was der Text behauptet: dass ein geordneter Zugang zur Welt bildet. Zusammen mit der Gegenüberstellung von Sortieren und Bestätigen wird sie zum Beispiel eines Arguments. Der Appell allein wäre reine Stimmung; eingebettet in die Gegenüberstellung stützt er eine begründete Position. Mein Urteil: Die Anekdote ersetzt kein Argument, aber sie macht ein Argument anschaulich.",
+				"criteria": [
+					"Anekdote als Stimmung und als Beispiel geprüft",
+					"Wiederholung und Appell einbezogen",
+					"Begründetes, abgewogenes Urteil formuliert"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Literarisch und pragmatisch hören",
+			"steps": [
+				{
+					"label": "Literarisch",
+					"text": "Klang, Bild, Aufbau",
+					"detail": "Beim literarischen Hörtext wechselst du den Fokus über mehrere Hördurchgänge.",
+					"blocks": [
+						{
+							"text": "tausend Stäbe",
+							"label": "Bild",
+							"tone": "subject"
+						},
+						{
+							"text": "Jambus und Kreuzreim",
+							"label": "Klang",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Pragmatisch",
+					"text": "Kernaussage und Absicht",
+					"detail": "Beim pragmatischen Hörtext erfasst du Kernaussage, Intention und Argumentation.",
+					"blocks": [
+						{
+							"text": "Bibliothek sortiert",
+							"label": "Kernaussage",
+							"tone": "subject"
+						},
+						{
+							"text": "Appell stärkt Bibliothek",
+							"label": "Absicht",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Erörtern",
+					"text": "strittige Deutungen",
+					"detail": "Du erörterst strittige Aspekte und prüfst Deutungen am Wortlaut.",
+					"blocks": [
+						{
+							"text": "Dinggedicht oder Sinnbild",
+							"label": "strittig",
+							"tone": "subject"
+						},
+						{
+							"text": "Anekdote: Argument oder Stimmung",
+							"label": "strittig",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Texte gehört",
+						"label": "Ausgangslage",
+						"tone": "detail"
+					}
+				]
+			}
+		},
+		"lehrplan": "D12 · 1.1"
+	},
+	{
+		"id": "d12-vortrag-interpretierend",
+		"stage": "sprechen",
+		"title": "Texte sinn- und formgerecht vortragen",
+		"skill": "Trage literarische und pragmatische Texte sinn- und formgerecht vor und nutze den interpretierenden Vortrag, um einen literarischen Text zu erschließen.",
+		"bindings": [
+			"1.2"
+		],
+		"paragraphs": [
+			"Ein sinn- und formgerechter Vortrag macht die ästhetische Dimension von Sprache hörbar. Du gestaltest Tempo, Pausen, Betonung und Klang so, dass Inhalt und Aussageabsicht deutlich werden, ohne den Text zu verfälschen. Bei Lyrik achtest du auf Versmaß, Reim und Zeilensprung: Ein Enjambement (Zeilensprung) darf nicht wie ein Satzende klingen, eine Zäsur (Einschnitt im Vers) wird als kurze Ruhe hörbar. So wird der Vortrag selbst zum Werkzeug des Verstehens.",
+			"Beispiel: Eichendorffs „Mondnacht“ lebt von der ruhigen, volksliedhaften Strophe und dem Bild der Seele, die ihre Flügel ausspannt. Wer die ersten vier Zeilen langsam und mit einer weichen Betonung auf „still geküßt“ und „Blütenschimmer“ spricht und vor „Und meine Seele spannte“ eine deutliche Pause setzt, macht die Öffnung des Gedichts vom Naturbild zur inneren Bewegung hörbar. Der interpretierende Vortrag erschließt so den Text, bevor eine Analyse einsetzt."
+		],
+		"material": "Joseph von Eichendorff · Mondnacht (1835), erste und letzte Strophe:\n„Es war, als hätt’ der Himmel / Die Erde still geküßt, / Daß sie im Blütenschimmer / Von ihm nun träumen müßt’.“\n„Und meine Seele spannte / Weit ihre Flügel aus, / Flog durch die stillen Lande, / Als flöge sie nach Haus.“",
+		"materialLabel": "Gedicht zum Vortragen",
+		"sourceIds": [
+			"lehrplan",
+			"eichendorff-mondnacht"
+		],
+		"takeaway": "Gestalte Tempo, Pausen und Betonung sinn- und formgerecht; der interpretierende Vortrag macht die ästhetische Dimension hörbar und erschließt den Text.",
+		"check": {
+			"wrong": "Jede Zeile gleich schnell und gleich laut lesen",
+			"explanation": "Ein formgerechter Vortrag beachtet Versmaß, Zäsur und Zeilensprung und gestaltet Betonung und Pausen so, dass Sinn und Form zusammenwirken."
+		},
+		"cases": [
+			{
+				"prompt": "Wie behandelst du den Zeilensprung „Und meine Seele spannte / Weit ihre Flügel aus“ im Vortrag?",
+				"options": [
+					"Ich lese über den Zeilensprung hinweg ohne starke Pause, weil der Satz erst in der nächsten Zeile vollendet wird.",
+					"Ich setze nach „spannte“ eine lange Pause wie nach einem Satzende.",
+					"Ich betone jede Zeile isoliert und gleich laut."
+				],
+				"answer": "Ich lese über den Zeilensprung hinweg ohne starke Pause, weil der Satz erst in der nächsten Zeile vollendet wird.",
+				"feedback": "Ein Enjambement verbindet die Zeilen syntaktisch; eine starke Pause würde den Satzfluss zerreißen und den Sinn verfälschen."
+			},
+			{
+				"prompt": "Welche Betonung erschließt die Öffnung des Gedichts vom Naturbild zur inneren Bewegung?",
+				"options": [
+					"Eine weiche Betonung auf „still geküßt“ und „Blütenschimmer“ und eine deutliche Pause vor „Und meine Seele spannte“.",
+					"Eine möglichst laute Betonung aller Substantive ohne Pausen.",
+					"Ein gleichmäßiges, schnelles Lesen ohne jede Hervorhebung."
+				],
+				"answer": "Eine weiche Betonung auf „still geküßt“ und „Blütenschimmer“ und eine deutliche Pause vor „Und meine Seele spannte“.",
+				"feedback": "Die ruhige Betonung des Naturbilds und die Pause vor der Seelenbewegung machen den Übergang von äußerer Landschaft zu innerer Sehnsucht hörbar."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Erstelle einen Vortragsplan für die erste Strophe der „Mondnacht“: Markiere Tempo, zwei Pausen und drei Betonungen und begründe jede Entscheidung mit dem Sinn oder der Form des Gedichts.",
+				"model": "Tempo: ruhig und getragen, passend zum volksliedhaften Ton. Pause 1: nach „still geküßt“, um das Bild wirken zu lassen. Pause 2: vor „Daß sie im Blütenschimmer“, um die Traumöffnung abzusetzen. Betonung 1: „still“ (Sanftheit der Berührung). Betonung 2: „Blütenschimmer“ (das leuchtende Naturbild). Betonung 3: „träumen müßt’“ (die Verzauberung der Erde). Jede Entscheidung stützt das Bild einer beseelten, träumenden Natur.",
+				"criteria": [
+					"Tempo, zwei Pausen und drei Betonungen markiert",
+					"Jede Entscheidung mit Sinn oder Form begründet",
+					"Volksliedton und Naturbild berücksichtigt"
+				]
+			},
+			"2": {
+				"prompt": "Vergleiche zwei Vortragsfassungen der letzten Strophe: eine getragene und eine hastige. Erörtere, welche die Aussageabsicht der Sehnsucht besser trägt, und begründe dein Urteil an konkreten Gestaltungsmitteln.",
+				"model": "Die getragene Fassung dehnt „Weit ihre Flügel aus“ und lässt vor „Als flöge sie nach Haus“ eine Ruhe, sodass die Sehnsucht als weite, offene Bewegung hörbar wird. Die hastige Fassung prescht durch die Zeilen und macht aus der Sehnsucht eine Hetze; das Bild der ausspannenden Seele verliert seine Weite. Die Aussageabsicht ist ein stilles, sehnsüchtiges Nach-Haus-Wollen, keine Eile. Deshalb trägt die getragene Fassung die Absicht besser, weil Tempo und Pause die innere Weite abbilden.",
+				"criteria": [
+					"Beide Fassungen an konkreten Mitteln verglichen",
+					"Aussageabsicht der Sehnsucht bestimmt",
+					"Urteil schlüssig am Text begründet"
+				]
+			}
+		},
+		"visual": {
+			"kind": "sentence",
+			"title": "Vortragsgestaltung einer Zeile",
+			"steps": [
+				{
+					"label": "Tempo",
+					"text": "ruhig und getragen",
+					"detail": "Das Tempo folgt dem volksliedhaften, ruhigen Ton des Gedichts.",
+					"blocks": [
+						{
+							"text": "Es war, als hätt’ der Himmel",
+							"label": "getragen",
+							"tone": "subject"
+						},
+						{
+							"text": "Die Erde still geküßt",
+							"label": "langsam",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Pause",
+					"text": "Zäsur und Zeilensprung",
+					"detail": "Pausen markieren Einschnitte; Zeilensprünge werden nicht wie Satzenden gesprochen.",
+					"blocks": [
+						{
+							"text": "still geküßt |",
+							"label": "Pause",
+							"tone": "subject"
+						},
+						{
+							"text": "spannte / Weit ihre Flügel",
+							"label": "Enjambement",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Betonung",
+					"text": "Sinn tragende Wörter",
+					"detail": "Betonung hebt die Bilder und die innere Bewegung hervor.",
+					"blocks": [
+						{
+							"text": "Blütenschimmer",
+							"label": "Bild",
+							"tone": "subject"
+						},
+						{
+							"text": "Seele spannte",
+							"label": "Bewegung",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Text vor mir",
+						"label": "Ausgangslage",
+						"tone": "detail"
+					}
+				]
+			}
+		},
+		"extension": "Trage die „Mondnacht“ jemandem vor und bitte um Rückmeldung, ob Tempo, Pausen und Betonung die Sehnsucht hörbar gemacht haben.",
+		"lehrplan": "D12 · 1.2"
+	},
+	{
+		"id": "d12-referieren-rede",
+		"stage": "sprechen",
+		"title": "Referate und Reden adressatengerecht aufbauen",
+		"skill": "Sprich, referiere und präsentiere situations-, adressaten- und themengerecht, ggf. als Rede, mit schlüssiger Struktur, prägnanten Informationen und differenziertem Fachwortschatz.",
+		"bindings": [
+			"1.2"
+		],
+		"paragraphs": [
+			"Ein gutes Referat oder eine Rede ist nicht eine Ansammlung von Folien, sondern eine durchdachte Argumentation für ein bestimmtes Publikum. Du strukturierst eigenständig und schlüssig: eine Hinführung, die das Thema und die Relevanz eröffnet, einen Hauptteil, der die Kerninformationen in logischer Folge entfaltet, und einen Schluss, der bündelt und eine Pointe oder einen Appell setzt. Wichtige Informationen stellst du prägnant dar, statt alles gleich wichtig zu machen. Ein differenzierter Fachwortschatz zeigt Sachkenntnis, muss aber für das Publikum verständlich bleiben.",
+			"Beispiel: Eine Rede zum Thema „Soll die Schule Handys verbieten?“ beginnt mit einer konkreten Situation aus dem Schulalltag, nennt dann drei klar getrennte Argumente (Ablenkung, Chancengleichheit, Medienkompetenz) mit je einem Beleg und endet mit einem abgewogenen Appell für eine bewusste Nutzungsregel statt eines pauschalen Verbots. Die Struktur führt das Publikum von der Erfahrung über die Prüfung zur Position."
+		],
+		"material": "Rede-Skizze (Auszug):\n„Hinführung: Letzte Woche sah ich eine Zehntklässlerin im Unterricht heimlich eine Serie weiterschauen. Hauptteil: Erstens lenkt das Handy nachweislich ab. Zweitens verschärft es Ungleichheit, weil nicht alle Geräte gleich gut haben. Drittens brauchen wir Medienkompetenz statt Verbote. Schluss: Darum lasst uns eine klare Nutzungsregel vereinbaren, statt pauschal zu verbieten.“",
+		"materialLabel": "Rede-Skizze",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Strukturiere Referat und Rede schlüssig mit Hinführung, Hauptteil und Schluss, stelle Kerninformationen prägnant dar und nutze Fachwortschatz adressatengerecht.",
+		"check": {
+			"wrong": "Alle Informationen gleich gewichten und ohne Schluss enden",
+			"explanation": "Eine schlüssige Struktur gewichtet Kerninformationen, ordnet sie logisch und setzt einen Schluss, der bündelt und eine Pointe oder einen Appell formuliert."
+		},
+		"cases": [
+			{
+				"prompt": "Welche Hinführung eröffnet das Thema für das Publikum am wirksamsten?",
+				"options": [
+					"Eine konkrete Situation aus dem Schulalltag, die das Problem erfahrbar macht.",
+					"Eine lange Definition des Begriffs Mobilfunk ohne Bezug zum Thema.",
+					"Ein sofortiges, pauschales Urteil ohne jede Hinführung."
+				],
+				"answer": "Eine konkrete Situation aus dem Schulalltag, die das Problem erfahrbar macht.",
+				"feedback": "Eine konkrete, publikumsnahe Hinführung schafft Relevanz und öffnet das Thema, statt es abstrakt oder vorschnell zu verhandeln."
+			},
+			{
+				"prompt": "Was leistet ein guter Schluss einer Rede?",
+				"options": [
+					"Er bündelt die Kernargumente und setzt eine Pointe oder einen abgewogenen Appell.",
+					"Er wiederholt wörtlich die gesamte Einleitung.",
+					"Er führt ein völlig neues Thema ein, das noch nicht behandelt wurde."
+				],
+				"answer": "Er bündelt die Kernargumente und setzt eine Pointe oder einen abgewogenen Appell.",
+				"feedback": "Der Schluss bündelt und positioniert; ein neues Thema oder eine bloße Wiederholung der Einleitung würde die Struktur schwächen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Entwirf eine Redestruktur zum Thema „Soll die Schule Handys verbieten?“ mit Hinführung, drei geordneten Hauptargumenten samt je einem Beleg und einem Schluss. Nutze mindestens drei Fachbegriffe adressatengerecht.",
+				"model": "Hinführung: eine beobachtete Ablenkung im Unterricht. Hauptteil: 1. Ablenkung (Beleg: geteilte Aufmerksamkeit senkt die Lernleistung), 2. Chancengleichheit (Beleg: ungleiche Geräteausstattung), 3. Medienkompetenz (Beleg: bewusste Nutzung statt Verbot). Fachbegriffe: Medienkompetenz, Chancengleichheit, Ablenkung. Schluss: abgewogener Appell für eine klare Nutzungsregel. Die Struktur führt von der Erfahrung über die Prüfung zur Position.",
+				"criteria": [
+					"Hinführung, drei geordnete Argumente, Schluss",
+					"Je Argument ein Beleg genannt",
+					"Drei Fachbegriffe adressatengerecht genutzt"
+				]
+			},
+			"2": {
+				"prompt": "Überarbeite die Redeskizze für ein skeptisches Lehrerkollegium: Passe Hinführung, Gewichtung und Schluss an den neuen Adressaten an und begründe zwei Änderungen mit Blick auf die Adressatenorientierung.",
+				"model": "Für ein skeptisches Lehrerkollegium beginne ich nicht mit der Schüleranekdote, sondern mit der gemeinsamen Sorge um Lernzeit und Fairness. Ich gewichte das Argument Chancengleichheit stärker, weil es die pädagogische Verantwortung trifft, und nenne Medienkompetenz als gemeinsame Aufgabe statt als Gegensatz zum Verbot. Den Schluss formuliere ich als Einladung zu einer gemeinsam getragenen Regel. Änderung 1: andere Hinführung, weil das Kollegium Erfahrung mit Unterrichtsdisziplin teilt. Änderung 2: andere Gewichtung, weil Fairness und Auftrag die Adressaten stärker bewegen als die Schülerperspektive.",
+				"criteria": [
+					"Hinführung, Gewichtung und Schluss angepasst",
+					"Zwei Änderungen am Adressaten begründet",
+					"Fachwortschatz und Ton adressatengerecht"
+				]
+			}
+		},
+		"visual": {
+			"kind": "outline",
+			"title": "Gliederung einer Rede",
+			"steps": [
+				{
+					"label": "Hinführung",
+					"text": "Relevanz eröffnen",
+					"detail": "Die Hinführung macht das Thema für das Publikum bedeutsam.",
+					"blocks": [
+						{
+							"text": "Hinführung",
+							"label": "1",
+							"tone": "depth-0"
+						},
+						{
+							"text": "konkrete Situation",
+							"label": "1.1",
+							"tone": "depth-1"
+						}
+					]
+				},
+				{
+					"label": "Hauptteil",
+					"text": "Argumente ordnen",
+					"detail": "Der Hauptteil entfaltet die Kernargumente in logischer Folge mit Belegen.",
+					"blocks": [
+						{
+							"text": "Hauptteil",
+							"label": "2",
+							"tone": "depth-0"
+						},
+						{
+							"text": "Ablenkung",
+							"label": "2.1",
+							"tone": "depth-1"
+						},
+						{
+							"text": "Chancengleichheit",
+							"label": "2.2",
+							"tone": "depth-1"
+						},
+						{
+							"text": "ungleiche Geräte",
+							"label": "2.2.1",
+							"tone": "depth-2"
+						}
+					]
+				},
+				{
+					"label": "Schluss",
+					"text": "bündeln und appellieren",
+					"detail": "Der Schluss bündelt und setzt eine Pointe oder einen Appell.",
+					"blocks": [
+						{
+							"text": "Schluss",
+							"label": "3",
+							"tone": "depth-0"
+						},
+						{
+							"text": "abgewogener Appell",
+							"label": "3.1",
+							"tone": "depth-1"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Redeidee",
+						"label": "0",
+						"tone": "depth-0"
+					}
+				]
+			}
+		},
+		"lehrplan": "D12 · 1.2"
+	},
+	{
+		"id": "d12-medien-praesentation",
+		"stage": "sprechen",
+		"title": "Beiträge mit Medien und Visualisierungen stützen",
+		"skill": "Setze analoge und digitale Medien sowie Präsentationstechniken kontextangemessen, funktional, kreativ und reflektiert ein, um deinen Beitrag zu stützen.",
+		"bindings": [
+			"1.2"
+		],
+		"paragraphs": [
+			"Medien und Visualisierungen sind kein Selbstzweck: Sie sollen einen Beitrag stützen, nicht ersetzen. Du wählst sie kontextangemessen (passt das Medium zu Situation und Publikum?), funktional (erfüllt es einen klaren Zweck?), kreativ (erschließt es etwas neu?) und reflektiert (du kannst begründen, warum gerade dieses Medium). Ein Diagramm zeigt eine Verteilung, eine Tafelskizze eine Struktur, ein kurzes Zitat eine Stimme. Wer jede Folie mit Text füllt, verliert die Aufmerksamkeit; wer ein Medium gezielt einsetzt, gewinnt sie.",
+			"Beispiel: Für die These „Weniger Text, mehr Struktur“ vergleichst du zwei Folien: eine mit fünf vollständigen Sätzen und eine mit einem einzigen Schaubild plus drei Stichworten. Die zweite Folie lenkt den Blick auf die Struktur, während du mündlich erläuterst. Die Wahl ist funktional (das Schaubild zeigt die Beziehung), kontextangemessen (ein Vortrag, kein Lesetext) und reflektiert (du erklärst, warum das Bild trägt)."
+		],
+		"material": "Zwei Folien im Vergleich:\nFolie A: fünf vollständige Sätze zur Mediennutzung, dicht gesetzt.\nFolie B: ein Balkendiagramm zur täglichen Nutzungszeit plus drei Stichworte („Ablenkung“, „Chancen“, „Regeln“).\nFrage: Welche Folie stützt einen mündlichen Beitrag besser und warum?",
+		"materialLabel": "Folienvergleich",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Wähle Medien kontextangemessen, funktional, kreativ und reflektiert; eine Visualisierung soll den Beitrag stützen und nicht den mündlichen Vortrag ersetzen.",
+		"check": {
+			"wrong": "Jede Folie mit vollständigen Sätzen füllen und vorlesen",
+			"explanation": "Medien stützen den Beitrag funktional und kontextangemessen; dicht gesetzter Text, der vorgelesen wird, ersetzt den Vortrag und verliert die Aufmerksamkeit."
+		},
+		"cases": [
+			{
+				"prompt": "Warum stützt Folie B (Diagramm plus drei Stichworte) den mündlichen Beitrag besser als Folie A?",
+				"options": [
+					"Weil das Diagramm die Verteilung zeigt und die Stichworte die Struktur öffnen, während du mündlich erläuterst.",
+					"Weil Folie B mehr Text enthält und dadurch informativer ist.",
+					"Weil Diagramme immer besser sind als Text, unabhängig vom Zweck."
+				],
+				"answer": "Weil das Diagramm die Verteilung zeigt und die Stichworte die Struktur öffnen, während du mündlich erläuterst.",
+				"feedback": "Die Visualisierung erfüllt einen klaren Zweck und lässt Raum für den mündlichen Vortrag; sie stützt, statt zu ersetzen."
+			},
+			{
+				"prompt": "Welche Überlegung zeigt eine reflektierte Medienwahl?",
+				"options": [
+					"Ich begründe, warum gerade dieses Medium für Situation, Publikum und Zweck passt.",
+					"Ich nehme das Medium, das gerade modern ist, ohne den Zweck zu prüfen.",
+					"Ich verwende möglichst viele Medien gleichzeitig, um Eindruck zu machen."
+				],
+				"answer": "Ich begründe, warum gerade dieses Medium für Situation, Publikum und Zweck passt.",
+				"feedback": "Reflektierte Medienwahl heißt, die Entscheidung am Kontext, der Funktion und dem Publikum zu begründen statt einem Trend zu folgen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Wähle für die These „Weniger Text, mehr Struktur“ ein geeignetes Medium und begründe die Wahl anhand der vier Kriterien kontextangemessen, funktional, kreativ und reflektiert.",
+				"model": "Ich wähle ein Balkendiagramm mit drei Stichworten. Kontextangemessen: In einem mündlichen Vortrag soll das Bild die Struktur zeigen, nicht gelesen werden. Funktional: Das Diagramm macht die Nutzungsverteilung auf einen Blick sichtbar. Kreativ: Die Gegenüberstellung von Bild und Stichwort ersetzt die Textfolie durch eine Denkstruktur. Reflektiert: Ich kann begründen, dass das Bild die Beziehung zeigt und der mündliche Teil die Erläuterung trägt.",
+				"criteria": [
+					"Ein Medium passend zur These gewählt",
+					"Alle vier Kriterien angewandt",
+					"Begründung am Zweck und Publikum"
+				]
+			},
+			"2": {
+				"prompt": "Ein Mitschüler schlägt vor, ein kurzes Video statt eines Diagramms zu zeigen. Erörtere, wann das Video den Beitrag besser stützt und wann es ihn schwächt, und formuliere eine begründete Empfehlung.",
+				"model": "Ein Video stützt besser, wenn es eine Bewegung oder einen Prozess zeigt, den ein Standbild nicht erfassen kann, etwa einen Ablauf in Echtzeit. Es schwächt, wenn es nur Informationen wiederholt, die ein Diagramm klarer ordnet, oder wenn es die Aufmerksamkeit auf sich zieht statt auf das Argument. Für die Nutzungsverteilung ist ein Diagramm besser, weil es die Verteilung nüchtern ordnet und Raum für meine Erläuterung lässt. Meine Empfehlung: Diagramm für die Verteilung, ein kurzes Video nur, wenn ein Prozess gezeigt werden soll, der das Argument trägt.",
+				"criteria": [
+					"Stärken und Schwächen des Videos geprüft",
+					"Am Zweck und an der Aufmerksamkeit begründet",
+					"Begründete Empfehlung formuliert"
+				]
+			}
+		},
+		"visual": {
+			"kind": "chart",
+			"title": "Medienwahl nach Zweck",
+			"chart": {
+				"unit": "Eignung (Punkte)",
+				"max": 100,
+				"ticks": [
+					0,
+					50,
+					100
+				],
+				"bars": [
+					{
+						"label": "Diagramm",
+						"value": 90
+					},
+					{
+						"label": "Tafelskizze",
+						"value": 70
+					},
+					{
+						"label": "Textfolie",
+						"value": 30
+					},
+					{
+						"label": "Video",
+						"value": 55
+					}
+				],
+				"emphasis": [
+					[
+						0
+					],
+					[
+						1,
+						2
+					],
+					[
+						3
+					]
+				]
+			},
+			"steps": [
+				{
+					"label": "Struktur zeigen",
+					"text": "Diagramm und Skizze",
+					"detail": "Für Verteilungen und Beziehungen eignen sich Diagramm und Tafelskizze.",
+					"blocks": [
+						{
+							"text": "Diagramm ordnet Verteilung",
+							"label": "funktional",
+							"tone": "subject"
+						},
+						{
+							"text": "Skizze zeigt Struktur",
+							"label": "funktional",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Prozess zeigen",
+					"text": "Video mit Bewegung",
+					"detail": "Ein Video trägt, wenn es einen Prozess in Bewegung zeigt.",
+					"blocks": [
+						{
+							"text": "Ablauf in Echtzeit",
+							"label": "Bewegung",
+							"tone": "subject"
+						},
+						{
+							"text": "sonst Ablenkung",
+							"label": "Risiko",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Text vermeiden",
+					"text": "weniger ist mehr",
+					"detail": "Dicht gesetzter Text ersetzt den Vortrag und schwächt die Aufmerksamkeit.",
+					"blocks": [
+						{
+							"text": "Textfolie überlädt",
+							"label": "Risiko",
+							"tone": "subject"
+						},
+						{
+							"text": "Stichworte öffnen",
+							"label": "besser",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Medium wählen",
+						"label": "Ausgangsfrage",
+						"tone": "detail"
+					}
+				]
+			}
+		},
+		"lehrplan": "D12 · 1.2"
+	},
+	{
+		"id": "d12-rhetorik-wirkung",
+		"stage": "sprechen",
+		"title": "Rhetorische, stimmliche und nonverbale Mittel einsetzen",
+		"skill": "Verwende rhetorische, non- und paraverbale Mittel reflektiert, um Zuhörende von deiner Position zu überzeugen oder dem Gesagten Gewicht zu verleihen.",
+		"bindings": [
+			"1.2"
+		],
+		"paragraphs": [
+			"Überzeugung entsteht nicht nur durch Argumente, sondern auch durch die Art des Sprechens. Rhetorische Mittel wie die Anapher (Wiederholung am Satzanfang), die rhetorische Frage oder die Dreierfigur (Trikolon) strukturieren und gewichten. Paraverbale Mittel (Tempo, Lautstärke, Pausen, Betonung) und nonverbale Mittel (Blick, Gestik, Haltung) verstärken oder unterlaufen das Gesagte. Wer sie reflektiert einsetzt, verleiht dem Inhalt Gewicht; wer sie unbedacht nutzt, wirkt unglaubwürdig oder manipulativ.",
+			"Beispiel: Der Satz „Wir brauchen Mut. Wir brauchen Zeit. Wir brauchen eine Regel.“ nutzt eine Anapher und ein Trikolon, um die Forderung eindringlich zu staffeln. Eine Pause vor „eine Regel“ hebt die Pointe hervor; ein ruhiger Blickkontakt signalisiert Überzeugung. Wer dieselben Worte hastig und ohne Blickkontakt spricht, verliert das Gewicht. Die Mittel wirken also nur im Zusammenspiel mit Inhalt und Situation."
+		],
+		"material": "Rede-Auszug zur Analyse:\n„Wir brauchen Mut. Wir brauchen Zeit. Wir brauchen eine Regel. Fragen wir uns doch: Wollen wir wirklich warten, bis der Schaden da ist? Nein. Handeln wir jetzt.“",
+		"materialLabel": "Rede-Auszug",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Setze rhetorische, paraverbale und nonverbale Mittel reflektiert und im Zusammenspiel ein, um dem Inhalt Gewicht zu verleihen und zu überzeugen.",
+		"check": {
+			"wrong": "Mittel unabhängig von Inhalt und Situation beliebig häufen",
+			"explanation": "Rhetorische, stimmliche und nonverbale Mittel wirken nur im Zusammenspiel mit Inhalt und Situation; beliebig gehäuft wirken sie unglaubwürdig oder manipulativ."
+		},
+		"cases": [
+			{
+				"prompt": "Welches rhetorische Mittel prägt „Wir brauchen Mut. Wir brauchen Zeit. Wir brauchen eine Regel.“?",
+				"options": [
+					"Eine Anapher mit Dreierfigur (Trikolon), die die Forderung staffelt.",
+					"Eine Metapher, die den Mut als Bild ersetzt.",
+					"Eine Ironie, die das Gesagte ins Gegenteil verkehrt."
+				],
+				"answer": "Eine Anapher mit Dreierfigur (Trikolon), die die Forderung staffelt.",
+				"feedback": "Die Wiederholung von „Wir brauchen“ am Satzanfang (Anapher) und die Dreizahl (Trikolon) staffeln und gewichten die Forderung."
+			},
+			{
+				"prompt": "Wie verstärkt eine Pause vor „eine Regel“ die Wirkung?",
+				"options": [
+					"Sie hebt die Pointe hervor und lenkt die Erwartung auf die Kernforderung.",
+					"Sie zeigt Unsicherheit und schwächt die Aussage.",
+					"Sie hat keine Wirkung, weil nur Worte zählen."
+				],
+				"answer": "Sie hebt die Pointe hervor und lenkt die Erwartung auf die Kernforderung.",
+				"feedback": "Eine gezielte Pause ist ein paraverbales Mittel, das Spannung aufbaut und die folgende Pointe gewichtet."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Analysiere den Rede-Auszug: Benenne zwei rhetorische Mittel, ein paraverbales und ein nonverbales Mittel, das du einsetzen würdest, und erkläre je die Wirkung.",
+				"model": "Rhetorisch: Anapher („Wir brauchen“) staffelt die Forderung; rhetorische Frage („Wollen wir wirklich warten?“) bindet das Publikum ein. Paraverbal: eine Pause vor „eine Regel“ hebt die Pointe hervor. Nonverbal: ruhiger Blickkontakt beim Appell „Handeln wir jetzt“ signalisiert Überzeugung. Die Anapher gewichtet, die Frage öffnet Zustimmung, die Pause lenkt die Erwartung, der Blickkontakt macht die Position glaubwürdig.",
+				"criteria": [
+					"Zwei rhetorische Mittel benannt und erklärt",
+					"Je ein paraverbales und nonverbales Mittel",
+					"Wirkung jedes Mittels erläutert"
+				]
+			},
+			"2": {
+				"prompt": "Erörtere, wann der Einsatz rhetorischer Mittel überzeugend und wann er manipulativ wirkt. Nutze den Auszug und formuliere ein Kriterium für den reflektierten Einsatz.",
+				"model": "Überzeugend wirken die Mittel, wenn sie ein sachliches Argument gewichten und dem Publikum die Prüfung lassen: Die rhetorische Frage im Auszug öffnet eine echte Überlegung. Manipulativ werden sie, wenn sie ein fehlendes Argument durch Stimmung ersetzen oder eine Antwort erzwingen, etwa wenn die Frage nur eine erwünschte Antwort zulässt und Abweichung abwertet. Kriterium für reflektierten Einsatz: Das Mittel muss dem Argument dienen und die rationale Prüfung offenlassen, statt sie zu ersetzen oder zu erzwingen.",
+				"criteria": [
+					"Überzeugenden und manipulativen Einsatz unterschieden",
+					"Am Auszug konkret belegt",
+					"Kriterium für reflektierten Einsatz formuliert"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Drei Ebenen der Wirkung",
+			"steps": [
+				{
+					"label": "Rhetorisch",
+					"text": "Anapher, Frage, Trikolon",
+					"detail": "Rhetorische Mittel strukturieren und gewichten den Inhalt.",
+					"blocks": [
+						{
+							"text": "Wir brauchen …",
+							"label": "Anapher",
+							"tone": "subject"
+						},
+						{
+							"text": "Wollen wir warten?",
+							"label": "rhetorische Frage",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Paraverbal",
+					"text": "Tempo, Pause, Betonung",
+					"detail": "Stimmliche Mittel lenken die Erwartung und heben Pointen hervor.",
+					"blocks": [
+						{
+							"text": "Pause vor der Pointe",
+							"label": "Spannung",
+							"tone": "subject"
+						},
+						{
+							"text": "ruhiges Tempo",
+							"label": "Gewicht",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Nonverbal",
+					"text": "Blick, Gestik, Haltung",
+					"detail": "Körpersprache verstärkt oder unterläuft das Gesagte.",
+					"blocks": [
+						{
+							"text": "Blickkontakt beim Appell",
+							"label": "Überzeugung",
+							"tone": "subject"
+						},
+						{
+							"text": "offene Haltung",
+							"label": "Glaubwürdigkeit",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Worte allein",
+						"label": "Ausgangsfrage",
+						"tone": "detail"
+					}
+				]
+			}
+		},
+		"lehrplan": "D12 · 1.2"
+	},
+	{
+		"id": "d12-gespraeche-analysieren",
+		"stage": "sprechen",
+		"title": "Gesprächsverhalten kommunikationstheoretisch analysieren",
+		"skill": "Analysiere eigenes und fremdes Gesprächsverhalten auch im digitalen Raum auf der Basis kommunikationstheoretischer Erkenntnisse und bewerte faire und unfaire Kommunikation.",
+		"bindings": [
+			"1.3"
+		],
+		"paragraphs": [
+			"Kommunikationstheorie liefert Werkzeuge, um Gelingen und Misslingen von Gesprächen zu erklären. Das Vier-Seiten-Modell (Schulz von Thun) unterscheidet Sachinhalt, Selbstoffenbarung, Beziehung und Appell; Watzlawicks Axiom „Man kann nicht nicht kommunizieren“ zeigt, dass auch Schweigen und Abwesenheit eine Botschaft senden. Wer ein Gespräch analysiert, prüft, welche Ebene gerade dominiert und ob die Beteiligten dieselbe Ebene meinen. Viele Konflikte entstehen, weil eine Sachaussage als Beziehungsangriff gehört wird.",
+			"Beispiel: Im Klassenchat schreibt jemand „Na toll, wieder mal nichts gemacht.“ Auf der Sachebene steht eine Feststellung; auf der Beziehungsebene klingt ein Vorwurf an; als Appell fordert es Stellungnahme. Wer nur auf den Vorwurf reagiert, eskaliert; wer die Ebenen trennt und sachlich nachfragt („Was genau fehlt dir?“), deeskaliert. Im digitalen Raum fehlen oft Ton und Mimik, sodass die Beziehungsebene leichter überinterpretiert wird."
+		],
+		"material": "Chat-Auszug zur Analyse:\nA: „Na toll, wieder mal nichts gemacht.“\nB: „Immer diese Vorwürfe!“\nA: „Ich habe doch nur gesagt, dass die Aufgabe noch offen ist.“\nFrage: Welche Ebenen werden verwechselt und wie deeskaliert man?",
+		"materialLabel": "Chat-Auszug",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Analysiere Gespräche mit kommunikationstheoretischen Modellen, trenne die Ebenen einer Nachricht und bewerte faire und unfaire Kommunikation auch im digitalen Raum.",
+		"check": {
+			"wrong": "Jede Nachricht nur auf ihrer Sachebene lesen",
+			"explanation": "Nachrichten tragen mehrere Ebenen (Sachinhalt, Selbstoffenbarung, Beziehung, Appell); Misslingen entsteht oft, weil eine Ebene als eine andere gehört wird."
+		},
+		"cases": [
+			{
+				"prompt": "Warum eskaliert der Chat-Auszug?",
+				"options": [
+					"Weil B die Feststellung von A als Beziehungsangriff hört und auf der Beziehungsebene statt auf der Sachebene antwortet.",
+					"Weil A zu viele Wörter verwendet hat.",
+					"Weil im Chat grundsätzlich keine Kommunikation möglich ist."
+				],
+				"answer": "Weil B die Feststellung von A als Beziehungsangriff hört und auf der Beziehungsebene statt auf der Sachebene antwortet.",
+				"feedback": "Die Ebenen werden verwechselt: A meint eine Sachfeststellung, B hört einen Vorwurf. Wer die Ebenen trennt, kann deeskalieren."
+			},
+			{
+				"prompt": "Welche Antwort deeskaliert am wirksamsten?",
+				"options": [
+					"Eine sachliche Nachfrage, die die Sachebene klärt: „Was genau fehlt dir?“",
+					"Ein Gegenangriff: „Du machst doch selbst nie etwas!“",
+					"Gar keine Antwort, um den Konflikt auszusitzen."
+				],
+				"answer": "Eine sachliche Nachfrage, die die Sachebene klärt: „Was genau fehlt dir?“",
+				"feedback": "Eine sachliche Nachfrage öffnet die Sachebene und nimmt dem vermeintlichen Vorwurf die Schärfe; Schweigen kann nach Watzlawick selbst eine Botschaft sein."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Analysiere den Chat-Auszug mit dem Vier-Seiten-Modell: Bestimme für die erste Nachricht die vier Ebenen und erkläre, welche Ebene B hört und warum das zum Konflikt führt.",
+				"model": "Sachinhalt: Die Aufgabe ist noch offen. Selbstoffenbarung: A ist unzufrieden oder enttäuscht. Beziehung: A klingt vorwurfsvoll („wieder mal“). Appell: A fordert, dass etwas getan wird. B hört vor allem die Beziehungsebene als Angriff („Immer diese Vorwürfe“) und antwortet dort, statt die Sachebene zu klären. Dadurch wird aus einer Feststellung ein Streit über die Beziehung, obwohl A sachlich bleiben wollte.",
+				"criteria": [
+					"Vier Ebenen der ersten Nachricht bestimmt",
+					"Bs gehörte Ebene benannt",
+					"Konfliktentstehung durch Ebenenwechsel erklärt"
+				]
+			},
+			"2": {
+				"prompt": "Erörtere, warum digitale Kommunikation anfälliger für Misslingen ist als ein Gespräch von Angesicht zu Angesicht, und leite zwei faire Gesprächsregeln für den Klassenchat ab.",
+				"model": "Im Digitalen fehlen Ton, Mimik und Gestik, also die paraverbalen und nonverbalen Signale, die die Beziehungsebene einordnen. Eine knappe Nachricht wird deshalb leichter als Vorwurf gelesen; zudem bleibt Geschriebenes stehen und wirkt nach. Regel 1: Bevor ich auf einen vermeintlichen Vorwurf reagiere, frage ich sachlich nach, welche Ebene gemeint ist. Regel 2: Ich formuliere Ich-Botschaften statt pauschaler Du-Vorwürfe, um die Beziehungsebene nicht anzuheizen. Beide Regeln halten die Prüfung offen und deeskalieren.",
+				"criteria": [
+					"Fehlende Signale im Digitalen erklärt",
+					"Zwei faire Regeln abgeleitet",
+					"Regeln am Misslingen begründet"
+				]
+			}
+		},
+		"visual": {
+			"kind": "constellation",
+			"title": "Vier Seiten einer Nachricht",
+			"constellation": {
+				"figures": [
+					"Sender",
+					"Nachricht",
+					"Empfänger"
+				],
+				"relations": [
+					{
+						"from": 0,
+						"to": 1,
+						"label": "Sachinhalt und Appell"
+					},
+					{
+						"from": 1,
+						"to": 2,
+						"label": "gehörte Beziehung"
+					},
+					{
+						"from": 0,
+						"to": 2,
+						"label": "Selbstoffenbarung"
+					}
+				]
+			},
+			"steps": [
+				{
+					"label": "Senden",
+					"text": "vier Ebenen zugleich",
+					"detail": "Jede Nachricht trägt Sachinhalt, Selbstoffenbarung, Beziehung und Appell.",
+					"blocks": [
+						{
+							"text": "Aufgabe noch offen",
+							"label": "Sachinhalt",
+							"tone": "subject"
+						},
+						{
+							"text": "Forderung zu handeln",
+							"label": "Appell",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Hören",
+					"text": "eine Ebene dominiert",
+					"detail": "Der Empfänger hört oft eine andere Ebene, als gemeint war.",
+					"blocks": [
+						{
+							"text": "Vorwurf gehört",
+							"label": "Beziehung",
+							"tone": "subject"
+						},
+						{
+							"text": "Sache überhört",
+							"label": "Fehler",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Klären",
+					"text": "sachlich nachfragen",
+					"detail": "Eine Nachfrage klärt die gemeinte Ebene und deeskaliert.",
+					"blocks": [
+						{
+							"text": "Was genau fehlt dir?",
+							"label": "Nachfrage",
+							"tone": "subject"
+						},
+						{
+							"text": "Ich statt Du",
+							"label": "fair",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Nachricht gesendet",
+						"label": "Ausgangslage",
+						"tone": "detail"
+					}
+				]
+			}
+		},
+		"lehrplan": "D12 · 1.3"
+	},
+	{
+		"id": "d12-pruefung-moderation",
+		"stage": "sprechen",
+		"title": "Prüfungsgespräche vorbereiten und Diskussionen moderieren",
+		"skill": "Bereite dich auf Prüfungsgespräche vor, plane und moderiere Diskussionen und Debatten selbstständig auf der Basis demokratischer Diskursregeln.",
+		"bindings": [
+			"1.3"
+		],
+		"paragraphs": [
+			"Ein Prüfungsgespräch (etwa im Abitur oder einer mündlichen Prüfung) verlangt, dass du einen Standpunkt aspektreich, differenziert und schlüssig darstellst, Gegenargumente berücksichtigst und situativ angemessen reagierst. Du bereitest dich vor, indem du mögliche Fragen antizipierst, deine Position mit Belegen stützt und übst, auch bei Nachfragen ruhig und strukturiert zu bleiben. Eine Diskussion zu moderieren heißt dagegen, den Ablauf zu planen, Redebeiträge fair zu verteilen, Positionen sichtbar zu machen und auf demokratische Regeln zu achten.",
+			"Beispiel: In einer Debatte über ein Handyverbot ordnest du die Beiträge einer Pro- und Contra-Seite zu, fasst Zwischenstände zusammen („Bisher nennen die Befürworter Ablenkung, die Gegner Medienkompetenz“) und achtest darauf, dass auch leise Stimmen gehört werden. Als Moderatorin bleibst du selbst neutral, stellst sicher, dass Gegenargumente Raum bekommen, und lenkst bei Abschweifungen zurück zur Frage. So agierst du situations-, partner- und sachgerecht."
+		],
+		"material": "Moderationsplan (Auszug):\n„1. Frage klären und Regeln nennen. 2. Pro- und Contra-Beiträge sammeln und zuordnen. 3. Zwischenstand zusammenfassen. 4. Gegenargumente gezielt erfragen. 5. Bei Abschweifung zurückführen. 6. Ergebnis offen abschließen.“",
+		"materialLabel": "Moderationsplan",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Bereite Prüfungsgespräche mit antizipierten Fragen und Belegen vor und moderiere Diskussionen neutral, fair und nach demokratischen Diskursregeln.",
+		"check": {
+			"wrong": "Als Moderator die eigene Position durchsetzen",
+			"explanation": "Eine Moderation bleibt neutral, verteilt Redebeiträge fair und macht Positionen sichtbar; die eigene Position durchzusetzen verletzt die demokratische Diskursregel."
+		},
+		"cases": [
+			{
+				"prompt": "Was ist die zentrale Aufgabe einer neutralen Moderation?",
+				"options": [
+					"Redebeiträge fair verteilen, Positionen sichtbar machen und Gegenargumente Raum geben.",
+					"Die eigene Meinung am Ende als Siegerposition durchsetzen.",
+					"Nur die lautesten Beiträge zu Wort kommen lassen."
+				],
+				"answer": "Redebeiträge fair verteilen, Positionen sichtbar machen und Gegenargumente Raum geben.",
+				"feedback": "Neutrale Moderation sichert den fairen Ablauf und die Sichtbarkeit aller Positionen, statt eine eigene Position zu bevorzugen."
+			},
+			{
+				"prompt": "Wie bereitest du dich auf ein Prüfungsgespräch wirksam vor?",
+				"options": [
+					"Du antizipierst mögliche Fragen, stützt deine Position mit Belegen und übst ruhiges, strukturiertes Antworten.",
+					"Du lernst nur eine auswendige Antwort ohne Belege.",
+					"Du vermeidest jede Beschäftigung mit Gegenargumenten."
+				],
+				"answer": "Du antizipierst mögliche Fragen, stützt deine Position mit Belegen und übst ruhiges, strukturiertes Antworten.",
+				"feedback": "Vorbereitung heißt, Fragen zu erwarten, die Position zu belegen und auch bei Nachfragen strukturiert zu bleiben; Gegenargumente gehören dazu."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Erstelle einen Moderationsplan für eine Debatte über ein Handyverbot mit sechs Schritten und formuliere zu Schritt 4 eine konkrete Frage, die ein Gegenargument eröffnet.",
+				"model": "1. Frage klären und Regeln nennen. 2. Pro- und Contra-Beiträge sammeln und zuordnen. 3. Zwischenstand zusammenfassen. 4. Gegenargumente gezielt erfragen. 5. Bei Abschweifung zurückführen. 6. Ergebnis offen abschließen. Frage zu Schritt 4: „Die Befürworter nennen Ablenkung — welches Argument spricht aus Sicht der Gegner dagegen, und wie ließe sich Medienkompetenz statt eines Verbots fördern?“ Diese Frage öffnet die Gegenseite, ohne sie abzuwerten.",
+				"criteria": [
+					"Sechs Schritte geordnet geplant",
+					"Konkrekte Gegenargument-Frage formuliert",
+					"Neutrale, faire Haltung erkennbar"
+				]
+			},
+			"2": {
+				"prompt": "Simuliere schriftlich ein Prüfungsgespräch: Formuliere eine anspruchsvolle Frage, deine differenzierte Antwort mit einem Gegenargument und eine ruhige Reaktion auf eine kritische Nachfrage.",
+				"model": "Frage: „Ist ein Handyverbot an Schulen gerechtfertigt?“ Antwort: „Ein pauschales Verbot ist nur teilweise gerechtfertigt. Für Ablenkung im Unterricht spricht die geteilte Aufmerksamkeit; dagegen spricht, dass Medienkompetenz wichtiger ist als Verbote und ein Verbot Ungleichheit nicht löst. Ich plädiere für eine bewusste Nutzungsregel.“ Nachfrage: „Aber lenken Handys nicht nachweislich ab?“ Reaktion: „Das stimmt für unregulierte Nutzung; genau deshalb schlage ich eine Regel vor, die Ablenkung begrenzt, statt das Gerät pauschal zu verbieten und Medienkompetenz zu verschenken.“",
+				"criteria": [
+					"Anspruchsvolle Frage und differenzierte Antwort",
+					"Gegenargument berücksichtigt",
+					"Ruhige, strukturierte Reaktion auf Nachfrage"
+				]
+			}
+		},
+		"visual": {
+			"kind": "timeline",
+			"title": "Ablauf einer Moderation",
+			"timeline": {
+				"points": [
+					"Frage klären",
+					"Beiträge ordnen",
+					"Gegenargumente",
+					"Ergebnis offen"
+				],
+				"active": [
+					0,
+					1,
+					2
+				]
+			},
+			"steps": [
+				{
+					"label": "Eröffnen",
+					"text": "Frage und Regeln",
+					"detail": "Zu Beginn klärst du die Frage und nennst die demokratischen Regeln.",
+					"blocks": [
+						{
+							"text": "Streitfrage benennen",
+							"label": "Klärung",
+							"tone": "subject"
+						},
+						{
+							"text": "faire Regeln",
+							"label": "Rahmen",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Ordnen",
+					"text": "Positionen sichtbar",
+					"detail": "Du sammelst und ordnest Pro- und Contra-Beiträge und fasst zusammen.",
+					"blocks": [
+						{
+							"text": "Pro und Contra",
+							"label": "Zuordnung",
+							"tone": "subject"
+						},
+						{
+							"text": "Zwischenstand",
+							"label": "Überblick",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Vertiefen",
+					"text": "Gegenargumente öffnen",
+					"detail": "Du erfragst gezielt Gegenargumente und führst bei Abschweifung zurück.",
+					"blocks": [
+						{
+							"text": "Gegenseite erfragen",
+							"label": "Fairness",
+							"tone": "subject"
+						},
+						{
+							"text": "zurück zur Frage",
+							"label": "Fokus",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Debatte beginnt",
+						"label": "Ausgangslage",
+						"tone": "detail"
+					}
+				]
+			}
+		},
+		"extension": "Moderiere eine echte Diskussion im Kurs und bitte anschließend um Rückmeldung, ob du neutral geblieben bist und alle Positionen Raum hatten.",
+		"lehrplan": "D12 · 1.3"
+	},
+	{
+		"id": "d12-meinungsbildung-digital",
+		"stage": "sprechen",
+		"title": "Meinungsbildung in der digitalen Öffentlichkeit reflektieren",
+		"skill": "Reflektiere Mechanismen der Meinungsbildung unter den Bedingungen einer sich dynamisch verändernden Öffentlichkeit im digitalen Zeitalter.",
+		"bindings": [
+			"1.3"
+		],
+		"paragraphs": [
+			"Die digitale Öffentlichkeit verändert, wie Meinungen entstehen. Algorithmen kuratieren, was sichtbar wird; Reichweite und Empörung werden belohnt, während leise, differenzierte Beiträge untergehen. Filterblasen und Echokammern bestätigen die eigene Sicht, und die Geschwindigkeit der Verbreitung überholt oft die Prüfung. Wer Meinungsbildung reflektiert, fragt: Welche Quelle steht hinter einer Aussage, wie wurde sie verstärkt, und welche Perspektiven fehlen? Mündigkeit heißt, diese Mechanismen zu durchschauen statt ihnen zu folgen.",
+			"Beispiel: Ein Beitrag behauptet, eine neue Regel sei „katastrophal“. Innerhalb von Stunden teilen ihn viele, weil die Empörung Reichweite bringt. Wer die Mechanismen prüft, sieht: Die Quelle ist ein anonymer Account, der Beleg fehlt, und Gegenstimmen werden nicht sichtbar, weil der Algorithmus ähnliche Empörung bevorzugt. Eine reflektierte Meinungsbildung sucht gezielt die fehlende Perspektive und prüft die Quelle, bevor sie teilt."
+		],
+		"material": "Beobachtung zur Analyse:\nEin anonymer Account postet „Die neue Regel ist katastrophal!“ und wird tausendmal geteilt. Differenzierte Gegenbeiträge bekommen kaum Reichweite. Frage: Welche Mechanismen der digitalen Öffentlichkeit erklären das, und wie bildest du dir reflektiert eine Meinung?",
+		"materialLabel": "Beobachtung",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Reflektiere Meinungsbildung digital, indem du Quellen prüfst, Verstärkungsmechanismen durchschaust und gezielt fehlende Perspektiven suchst.",
+		"check": {
+			"wrong": "Einen Beitrag teilen, weil er viele Shares hat",
+			"explanation": "Reichweite ist kein Wahrheitsbeweis; reflektierte Meinungsbildung prüft Quelle und Beleg und sucht fehlende Perspektiven, statt der Verstärkung zu folgen."
+		},
+		"cases": [
+			{
+				"prompt": "Warum erhält der empörte Beitrag mehr Reichweite als differenzierte Gegenbeiträge?",
+				"options": [
+					"Weil Algorithmen Empörung und Reichweite belohnen und ähnliche Reaktionen bevorzugen.",
+					"Weil der Beitrag sachlich besser begründet ist.",
+					"Weil differenzierte Beiträge grundsätzlich verboten sind."
+				],
+				"answer": "Weil Algorithmen Empörung und Reichweite belohnen und ähnliche Reaktionen bevorzugen.",
+				"feedback": "Die Plattformlogik verstärkt emotionalisierende Inhalte; das erklärt die Reichweite, ohne den Inhalt wahr zu machen."
+			},
+			{
+				"prompt": "Welcher Schritt zeigt reflektierte Meinungsbildung?",
+				"options": [
+					"Die Quelle und den Beleg prüfen und gezielt die fehlende Gegenperspektive suchen.",
+					"Den Beitrag sofort teilen, weil er die eigene Sicht bestätigt.",
+					"Alle Kommentare als gleich gültig übernehmen."
+				],
+				"answer": "Die Quelle und den Beleg prüfen und gezielt die fehlende Gegenperspektive suchen.",
+				"feedback": "Reflektierte Meinungsbildung durchschaut die Verstärkung, prüft die Quelle und holt die Perspektive ein, die der Algorithmus ausblendet."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Analysiere die Beobachtung: Benenne zwei Mechanismen der digitalen Öffentlichkeit, die die Reichweite erklären, und leite zwei Prüfschritte für deine eigene Meinungsbildung ab.",
+				"model": "Mechanismus 1: Algorithmen belohnen Empörung und Reichweite, sodass der emotionale Beitrag verstärkt wird. Mechanismus 2: Filterblasen bestätigen die eigene Sicht und blenden Gegenstimmen aus. Prüfschritt 1: Quelle und Beleg prüfen — hier anonymer Account ohne Beleg, also skeptisch bleiben. Prüfschritt 2: gezielt die fehlende Gegenperspektive suchen, statt nur die bestätigenden Shares zu lesen. So entsteht eine geprüfte statt einer verstärkten Meinung.",
+				"criteria": [
+					"Zwei Mechanismen benannt und erklärt",
+					"Zwei Prüfschritte abgeleitet",
+					"Am konkreten Fall belegt"
+				]
+			},
+			"2": {
+				"prompt": "Erörtere, ob die digitale Öffentlichkeit die demokratische Meinungsbildung eher stärkt oder gefährdet. Berücksichtige Reichweite, Geschwindigkeit und fehlende Perspektiven und formuliere ein abgewogenes Urteil.",
+				"model": "Stärkend wirkt, dass viele Menschen niedrigschwellig teilnehmen und marginalisierte Perspektiven sichtbar werden können. Gefährdend wirken die Geschwindigkeit, die die Prüfung überholt, die Belohnung von Empörung und Filterblasen, die Gegenperspektiven ausblenden. Entscheidend ist die Nutzung: Wer Quellen prüft und fehlende Perspektiven sucht, nutzt die Vielfalt; wer der Verstärkung folgt, verengt sich. Mein Urteil: Die digitale Öffentlichkeit bietet Chancen zur Teilhabe, gefährdet aber die geprüfte Meinungsbildung, wenn Reflexion und Quellenkritik fehlen.",
+				"criteria": [
+					"Stärkende und gefährdende Aspekte geprüft",
+					"Reichweite, Geschwindigkeit, Perspektiven einbezogen",
+					"Abgewogenes, begründetes Urteil"
+				]
+			}
+		},
+		"visual": {
+			"kind": "chart",
+			"title": "Reichweite nach Beitragsart",
+			"chart": {
+				"unit": "Reichweite (relativ)",
+				"max": 100,
+				"ticks": [
+					0,
+					50,
+					100
+				],
+				"bars": [
+					{
+						"label": "Empörung",
+						"value": 95
+					},
+					{
+						"label": "Zuspitzung",
+						"value": 70
+					},
+					{
+						"label": "Differenzierung",
+						"value": 25
+					},
+					{
+						"label": "Quellenprüfung",
+						"value": 15
+					}
+				],
+				"emphasis": [
+					[
+						0
+					],
+					[
+						2
+					],
+					[
+						3
+					]
+				]
+			},
+			"steps": [
+				{
+					"label": "Verstärkung",
+					"text": "Empörung wird belohnt",
+					"detail": "Algorithmen bevorzugen emotionalisierende Inhalte mit hoher Reaktion.",
+					"blocks": [
+						{
+							"text": "Empörung hohe Reichweite",
+							"label": "Algorithmus",
+							"tone": "subject"
+						},
+						{
+							"text": "Bestätigung der Sicht",
+							"label": "Filterblase",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Ausblendung",
+					"text": "Differenzierung geht unter",
+					"detail": "Leise, differenzierte Beiträge erhalten kaum Sichtbarkeit.",
+					"blocks": [
+						{
+							"text": "Differenzierung wenig Reichweite",
+							"label": "Nachteil",
+							"tone": "subject"
+						},
+						{
+							"text": "Gegenstimmen fehlen",
+							"label": "Lücke",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Gegensteuern",
+					"text": "prüfen und suchen",
+					"detail": "Quellenprüfung und das Suchen fehlender Perspektiven wirken der Verengung entgegen.",
+					"blocks": [
+						{
+							"text": "Quelle prüfen",
+							"label": "Reflexion",
+							"tone": "subject"
+						},
+						{
+							"text": "Gegenperspektive suchen",
+							"label": "Mündigkeit",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Beitrag im Feed",
+						"label": "Ausgangslage",
+						"tone": "detail"
+					}
+				]
+			}
+		},
+		"lehrplan": "D12 · 1.3"
+	},
+	{
+		"id": "d12-szenisch-interpretieren",
+		"stage": "sprechen",
+		"title": "Literarische Texte szenisch interpretieren",
+		"skill": "Nutze Handlungs- oder Produktionsorientierung zur szenischen Interpretation, um ein literarisches Werk vertieft zu verstehen, und setze ggf. Medien ein.",
+		"bindings": [
+			"1.4"
+		],
+		"paragraphs": [
+			"Szenisches Interpretieren macht Deutungen sichtbar: Ein Standbild zeigt Machtverhältnisse durch Nähe, Höhe und Blickrichtung; eine Rollenbiografie erschließt aus dem Text, was eine Figur denkt und will; Regieentscheidungen legen fest, wie ein Satz gesprochen wird. Jede szenische Entscheidung ist eine Deutungshypothese, die du anschließend am Text überprüfst. Offene Dramen wie Büchners „Woyzeck“ bieten sich dafür an, weil ihre kurzen Szenen und abgebrochenen Sätze viele Deutungen zulassen.",
+			"Beispiel: In der Szene „Mariens Kammer“ stellt Woyzeck Marie wegen ihres Verhältnisses mit dem Tambourmajor zur Rede. Er sucht ein sichtbares Zeichen der Untreue („man müßt’s greifen könne mit Fäusten!“), sie weist ihn zurück („Rühr mich an, Franz! Ich hätt’ lieber ein Messer in den Leib als deine Hand auf meiner.“), und er endet mit „Jeder Mensch ist ein Abgrund; es schwindelt einem, wenn man hinabsieht.“ Ein Standbild kann zeigen, wie Woyzeck sich nähert und Marie zurückweicht; eine Großaufnahme hält den Moment fest, in dem Wut in Ratlosigkeit umschlägt."
+		],
+		"material": "Georg Büchner · Woyzeck (Fragment), Szene „Mariens Kammer“, Auszug (Auslassungen mit […] markiert, Bühnenanweisungen der Ausgabe erhalten):\nWoyzeck sieht sie starr an und schüttelt den Kopf: Hm! Ich seh’ nichts, ich seh nichts. O man müßt’s sehen, man müßt’s greifen könne mit Fäusten!\nMarie verschüchter: Was hast du, Franz? – Du bist hirnwütig, Franz.\n[…]\nWoyzeck: Mensch! – Geht auf sie los.\nMarie: Rühr mich an, Franz! Ich hätt’ lieber ein Messer in den Leib als deine Hand auf meiner.\n[…]\nWoyzeck: Weib! – Nein, es müßte was an dir sein! Jeder Mensch ist ein Abgrund; es schwindelt einem, wenn man hinabsieht.",
+		"materialLabel": "Dramenauszug",
+		"sourceIds": [
+			"lehrplan",
+			"buechner-woyzeck"
+		],
+		"takeaway": "Jede szenische Entscheidung (Standbild, Rollenbiografie, Regie) ist eine Deutungshypothese, die du am Text überprüfst.",
+		"check": {
+			"wrong": "Die Szene frei erfinden, ohne sie am Text zu begründen",
+			"explanation": "Szenische Interpretation ist eine Deutung des Werks; jede Entscheidung über Position, Pause und Requisit muss am Text begründet sein, sonst wird sie zur freien Erfindung."
+		},
+		"cases": [
+			{
+				"prompt": "Was deutet ein Standbild, in dem Woyzeck sich nähert und Marie zurückweicht?",
+				"options": [
+					"Es macht das Macht- und Bedrohungsverhältnis sichtbar: seine Annäherung als Druck, ihr Rückweichen als Angst.",
+					"Es zeigt eine einvernehmliche, gleiche Begegnung.",
+					"Es hat keine interpretatorische Bedeutung."
+				],
+				"answer": "Es macht das Macht- und Bedrohungsverhältnis sichtbar: seine Annäherung als Druck, ihr Rückweichen als Angst.",
+				"feedback": "Nähe und Rückweichen deuten das Verhältnis von Druck und Angst; die szenische Entscheidung ist am Text begründet."
+			},
+			{
+				"prompt": "Wie deutet eine Großaufnahme auf den Satz „Jeder Mensch ist ein Abgrund“?",
+				"options": [
+					"Sie hält den Umschlag von Wut in Ratlosigkeit fest und macht die innere Erschütterung sichtbar.",
+					"Sie zeigt nur die äußere Handlung ohne innere Bewegung.",
+					"Sie beweist, dass Woyzeck rational plant."
+				],
+				"answer": "Sie hält den Umschlag von Wut in Ratlosigkeit fest und macht die innere Erschütterung sichtbar.",
+				"feedback": "Die Großaufnahme deutet den Moment, in dem Wut in Ratlosigkeit umschlägt — eine am Text begründete Deutung."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Entwirf eine szenische Skizze für „Mariens Kammer“: Standbild, eine Regieentscheidung für den Abgrund-Satz und eine Rollenbiografie Maries; begründe jede Entscheidung am Text.",
+				"model": "Standbild: Woyzeck nähert sich Marie, sie weicht zurück und hebt abwehrend die Hand — das deutet Druck und Angst („Rühr mich an, Franz!“). Regie: den Satz „Jeder Mensch ist ein Abgrund“ leise und stockend sprechen, nicht laut — die Großaufnahme zeigt Wut, die in Ratlosigkeit umschlägt. Rollenbiografie Marie: sie will Sicherheit und Nähe zum Tambourmajor, fürchtet Woyzecks Eifersucht und weist ihn ab, um sich zu schützen. Jede Entscheidung ist am Wortlaut der Szene begründet, nicht frei erfunden.",
+				"criteria": [
+					"Standbild, Regie, Rollenbiografie entworfen",
+					"Jede Entscheidung am Text begründet",
+					"Machtverhältnis und Umschlag gedeutet"
+				]
+			},
+			"2": {
+				"prompt": "Vergleiche zwei szenische Deutungen des Abgrund-Satzes (laut/anklagend vs. leise/ratlos) und erörtere, welche das Menschenbild Büchners besser trägt.",
+				"model": "Laut und anklagend gelesen wirkt der Satz wie eine Anklage gegen Marie und die Welt; leise und ratlos gelesen zeigt er Woyzecks eigene Erschütterung und die Erkenntnis, dass der Mensch sich selbst fremd ist. Büchners Menschenbild ist das eines Getriebenen, der sich selbst nicht versteht; die leise, ratlose Fassung trägt das besser, weil sie den Abgrund als Erfahrung Woyzecks selbst zeigt, nicht als Vorwurf an andere. Mein Urteil: Beide Deutungen sind am Text möglich, die ratlose Fassung erschließt die tiefere, für Büchner charakteristische Erschütterung.",
+				"criteria": [
+					"Zwei Deutungen verglichen",
+					"Menschenbild Büchners einbezogen",
+					"Begründetes Urteil"
+				]
+			}
+		},
+		"visual": {
+			"kind": "storyboard",
+			"title": "Szenische Deutung in Einstellungen",
+			"frames": [
+				{
+					"label": "Woyzeck nähert sich, Marie weicht zurück",
+					"shot": "totale",
+					"figures": 2
+				},
+				{
+					"label": "Maries Abwehr",
+					"shot": "halbnah"
+				},
+				{
+					"label": "Der Abgrund-Satz",
+					"shot": "detail"
+				}
+			],
+			"steps": [
+				{
+					"label": "Totale",
+					"text": "Macht im Raum",
+					"detail": "Die Totale zeigt Nähe und Rückweichen als Machtverhältnis.",
+					"blocks": [
+						{
+							"text": "Woyzeck nähert sich",
+							"label": "Druck",
+							"tone": "subject"
+						},
+						{
+							"text": "Marie weicht zurück",
+							"label": "Angst",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Halbnah",
+					"text": "Abwehr und Angst",
+					"detail": "Die Halbnahe macht Maries Abwehr sichtbar.",
+					"blocks": [
+						{
+							"text": "Rühr mich an",
+							"label": "Abwehr",
+							"tone": "subject"
+						},
+						{
+							"text": "verschüchtert",
+							"label": "Angst",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Detail",
+					"text": "Umschlag in Ratlosigkeit",
+					"detail": "Das Detail hält den Abgrund-Satz als inneren Umschlag fest.",
+					"blocks": [
+						{
+							"text": "Jeder Mensch ist ein Abgrund",
+							"label": "Satz",
+							"tone": "subject"
+						},
+						{
+							"text": "Wut wird Ratlosigkeit",
+							"label": "Umschlag",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Szene gelesen",
+						"label": "Ausgangslage",
+						"tone": "detail"
+					}
+				]
+			}
+		},
+		"extension": "Spiele die Szene mit einer Partnerin und bitte um Rückmeldung, ob eure szenischen Entscheidungen den Konflikt am Text nachvollziehbar gedeutet haben.",
+		"lehrplan": "D12 · 1.4"
+	}
+]

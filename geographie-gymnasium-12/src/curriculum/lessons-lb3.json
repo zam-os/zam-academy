@@ -1,0 +1,493 @@
+[
+  {
+    "id": "tropenzonen",
+    "lb": 3,
+    "title": "Tropische Ökozonen und Böden",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "In den immerfeuchten Tropen fällt in allen Monaten viel Regen. In den wechselfeuchten Tropen wechseln Regen- und Trockenzeiten; in Richtung trockener Tropen wird die Regenzeit im Allgemeinen kürzer. Relief und Küstenlage verändern das Muster. In Savannen beeinflussen außerdem Feuer und Beweidung das Verhältnis von Bäumen und Gräsern.",
+      "Wärme und Feuchte beschleunigen Zersetzung und Verwitterung. In vielen alten, tief verwitterten Tropenböden sind pflanzenverfügbare Nährstoffe knapp. Der Wald bindet einen großen Teil der zirkulierenden Nährstoffe in seiner Biomasse. Alluviale oder junge vulkanische Böden können deutlich anders aufgebaut und fruchtbarer sein."
+    ],
+    "workedExample": "Ein Profil unter Regenwald kann einen dünnen humosen Oberboden über einem mächtigen rötlichen, stark verwitterten Unterboden zeigen. Eine zeitweise trockene Savanne zeigt bei gleicher Jahreswärme andere Pflanzenstrategien, zum Beispiel Laubabwurf in der Trockenzeit.",
+    "takeaway": "Die Dauer der Wasserverfügbarkeit verbindet Tropenklima und Vegetation. Bodenfruchtbarkeit hängt zusätzlich vom Ausgangsmaterial und von der Verwitterung ab.",
+    "sourceIds": [
+      "nasa",
+      "fao"
+    ],
+    "quiz": {
+      "question": "Warum bleibt der Nährstoffkreislauf unter vielen tropischen Regenwäldern eng an die Vegetation gebunden?",
+      "answer": "Nährstoffe werden nach der Zersetzung rasch wieder von Pflanzen aufgenommen.",
+      "wrong": [
+        "Der Unterboden speichert stets den Großteil der verfügbaren Nährstoffe.",
+        "Ganzjährige Kühle stoppt den Stoffkreislauf."
+      ],
+      "explanation": "Bei Wärme und Feuchte zersetzt sich Streu oft schnell."
+    },
+    "transferCheck": {
+      "question": "Was ist bei gleicher hoher Jahresmitteltemperatur ein Hinweis auf eine wechselfeuchte Savanne?",
+      "answer": "Eine ausgeprägte Trockenzeit mit angepasstem Gras- und Baumbestand.",
+      "wrong": [
+        "Gleichmäßiger Regen in jedem Monat.",
+        "Viele Monate mit Bodenfrost."
+      ],
+      "explanation": "Der Niederschlagsjahresgang unterscheidet die feuchten Tropenzonen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Material ordnen",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu und prüfe deine Zuordnung.",
+      "categories": [
+        "Immerfeucht",
+        "Wechselfeucht",
+        "Trocken"
+      ],
+      "entries": [
+        {
+          "text": "Regenwald bleibt ganzjährig in Wasser versorgt.",
+          "target": 0,
+          "feedback": "Der Niederschlag reicht über das ganze Jahr."
+        },
+        {
+          "text": "Laubabwurf hilft vielen Bäumen in einer ausgeprägten Trockenzeit.",
+          "target": 1,
+          "feedback": "Pflanzen reduzieren den Wasserverlust."
+        },
+        {
+          "text": "Lückige Pflanzendecke und episodischer Niederschlag",
+          "target": 2,
+          "feedback": "Wasser begrenzt das Wachstum über lange Zeiträume."
+        }
+      ],
+      "conclusion": "Die Dauer der Wasserverfügbarkeit verbindet Tropenklima und Vegetation. Bodenfruchtbarkeit hängt zusätzlich vom Ausgangsmaterial und von der Verwitterung ab."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Skizziere einen Weg vom immerfeuchten Wald zur Trockensavanne. Beschrifte Klima und Vegetation.",
+        "hints": [
+          "Vergleiche die Regenzeit.",
+          "Beziehe den Bodenwasserhaushalt ein."
+        ],
+        "model": "Mit kürzerer Regenzeit sinkt die Wasserverfügbarkeit im Jahresverlauf. Der Wald öffnet sich, Gras und trockenheitsangepasste Bäume nehmen zu. Relief, Feuer und Nutzung können die Grenze verschieben.",
+        "criteria": [
+          "Regenzeit verglichen",
+          "Wasser und Vegetation verbunden",
+          "weiteren Einfluss genannt"
+        ]
+      },
+      "2": {
+        "prompt": "Zwei stark verwitterte Profile haben dieselbe Farbe. Eines liegt auf einer Flussterrasse. Prüfe, ob beide Böden gleich nutzbar sind.",
+        "hints": [
+          "Welche Angaben fehlen zur Farbe?",
+          "Unterscheide Wasser und Nährstoffe."
+        ],
+        "model": "Ich vergleiche Horizontfolge, Korngröße, Wasserhaushalt und verfügbare Nährstoffe. Jüngere Flussablagerungen können andere Eigenschaften als ein alter Verwitterungsboden haben. Die Farbe reicht als Vergleich nicht aus.",
+        "criteria": [
+          "Horizonte berücksichtigt",
+          "Wasser und Nährstoffe berücksichtigt",
+          "Schluss aus Farbe begrenzt"
+        ]
+      }
+    },
+    "diagram": [
+      "Regenzeit",
+      "Bodenwasser",
+      "Vegetation"
+    ]
+  },
+  {
+    "id": "regenwald",
+    "lb": 3,
+    "title": "Regenwald nutzen und erhalten",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Tropische Regenwälder speichern Kohlenstoff, recyceln über Verdunstung Wasser und beherbergen viele Arten. Straßen, Holzeinschlag, Rohstoffabbau und Plantagen können Waldstücke zerschneiden. Freigelegter Boden ist erosionsgefährdet. Die ökologische Tragfähigkeit wird überschritten, wenn Nutzung die Erholungsfähigkeit dauerhaft überfordert.",
+      "Agroforst verbindet Nutzpflanzen mit Bäumen. Baumkronen bieten Schatten, Wurzeln stabilisieren Boden, und verschiedene Ernten können Einkommen breiter verteilen. Wie gut das funktioniert, hängt unter anderem von Artenwahl, Landrechten, Absatzwegen und dem erhaltenen ursprünglichen Wald ab. Eine Agroforstfläche ist ökologisch etwas anderes als intakter Primärwald."
+    ],
+    "workedExample": "Im Kakaoanbau auf Sulawesi können Schattenbäume auf bestehenden Feldern den Hitzestress mindern. Mehr Erlös aus einer stabilen Lieferkette kann Investitionen ermöglichen. Wird für eine neue Fläche Wald gerodet, kann dieser Vorteil durch verlorene Lebensräume und Kohlenstoffspeicher überlagert werden.",
+    "takeaway": "Bewerte nachhaltige Nutzung anhand von Fläche, Artenvielfalt, Einkommen und den Rechten der Menschen, die dort leben.",
+    "sourceIds": [
+      "fao",
+      "ipcc"
+    ],
+    "quiz": {
+      "question": "Was ist ein Merkmal eines Agroforstsystems?",
+      "answer": "Die gezielte Kombination von Nutzpflanzen und Bäumen auf einer Fläche.",
+      "wrong": [
+        "Die vollständige Entfernung von Gehölzen rund um Felder.",
+        "Der Anbau einer einzigen Kultur ohne weitere Strukturen."
+      ],
+      "explanation": "Bäume und Nutzpflanzen erfüllen im selben System verschiedene Funktionen."
+    },
+    "transferCheck": {
+      "question": "Eine Kakaoplantage soll in Primärwald entstehen und Schattenbäume behalten. Was muss in das Urteil einfließen?",
+      "answer": "Der Verlust von Waldarten und Kohlenstoff gegenüber dem Ausgangszustand.",
+      "wrong": [
+        "Allein die Anzahl der geernteten Kakaoschoten.",
+        "Die Annahme, dass Schattenbäume jeden Artenverlust ausgleichen."
+      ],
+      "explanation": "Die Wirkung hängt davon ab, welche Landnutzung ersetzt wird."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Material ordnen",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu und prüfe deine Zuordnung.",
+      "categories": [
+        "Ökologie",
+        "Ökonomie",
+        "Soziales"
+      ],
+      "entries": [
+        {
+          "text": "Waldkorridore erhalten Lebensräume und Verbindungen.",
+          "target": 0,
+          "feedback": "Das unterstützt den Artenaustausch."
+        },
+        {
+          "text": "Mehrere Produkte können das Einkommensrisiko verteilen.",
+          "target": 1,
+          "feedback": "Diversifizierung kann Abhängigkeiten senken."
+        },
+        {
+          "text": "Gesicherte Landrechte ermöglichen langfristige Entscheidungen.",
+          "target": 2,
+          "feedback": "Rechte bestimmen, wer über Nutzung und Gewinne verfügt."
+        }
+      ],
+      "conclusion": "Bewerte nachhaltige Nutzung anhand von Fläche, Artenvielfalt, Einkommen und den Rechten der Menschen, die dort leben."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre eine ökologische und eine ökonomische Chance von Schattenkakao auf einer bestehenden Anbaufläche.",
+        "hints": [
+          "Beziehe dich auf Boden oder Arten.",
+          "Wer erhält zusätzliche Produkte?"
+        ],
+        "model": "Baumkronen und Streu schützen Boden und schaffen Struktur. Früchte oder Holz geeigneter Schattenbäume können Einkommen ergänzen. Das setzt passenden Absatz und Nutzungsrechte voraus.",
+        "criteria": [
+          "ökologische Wirkung",
+          "ökonomische Wirkung",
+          "Bedingung benannt"
+        ]
+      },
+      "2": {
+        "prompt": "Vergleiche Holzeinschlag mit Straßenbau und Umwandlung zu einer Plantage. Leite eine Bedingung für eine vertretbare Nutzung ab.",
+        "hints": [
+          "Vergleiche Zerschneidung und Dauer.",
+          "Berücksichtige lokale Mitbestimmung."
+        ],
+        "model": "Straßen öffnen Wald und zerschneiden Lebensräume, selbst wenn Bäume stehen bleiben. Eine Plantage ersetzt den Wald langfristiger. Nutzungsgrenzen, erhaltene Korridore und verbindliche Zustimmung der Betroffenen können eine Nutzung in dafür geeigneten Gebieten begrenzen.",
+        "criteria": [
+          "zwei Eingriffe verglichen",
+          "Raumwirkung begründet",
+          "Bedingung mit Begründung"
+        ]
+      }
+    },
+    "diagram": [
+      "Waldverlust",
+      "Fernwirkungen",
+      "Agroforst"
+    ]
+  },
+  {
+    "id": "sahel",
+    "lb": 3,
+    "title": "Desertifikation im Sahel",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Desertifikation ist Landdegradation in Trockengebieten. Wiederholte Dürre senkt das Pflanzenwachstum. Wo Nutzung die Regeneration übersteigt, nimmt die Bodenbedeckung ab. Oberflächenabfluss und Erosion können zunehmen. Wasser versickert dann schlechter und die Pflanzendecke erholt sich langsamer.",
+      "Der Sahel zeigt, wie Regenvariabilität, Weidedruck, Ackergrenzen und Landrechte zusammenwirken können. Wanderweide kann bei gesichertem Zugang zu Weidekorridoren den Druck räumlich verteilen. Steinwälle quer zum Gefälle bremsen Abfluss. Geschützte natürliche Baumverjüngung stabilisiert Böden, und regionale Absprachen verbessern Ressourcenzugang."
+    ],
+    "workedExample": "Ein Dorf in Niger schützt junge Austriebe und befestigt kleine Steinlinien auf einem Hang. Wasser sammelt sich oberhalb der Linien und kann länger einsickern. Ob sich das Verfahren lohnt, prüfst du über mehrere Regenzeiten mit Bodenbedeckung und Ernteertrag.",
+    "takeaway": "Dürre ist ein Niederschlagsdefizit. Desertifikation bezeichnet länger anhaltenden Verlust von Bodenfunktionen und Produktivität.",
+    "sourceIds": [
+      "unccd",
+      "fao"
+    ],
+    "quiz": {
+      "question": "Weshalb beschleunigt abnehmende Bodenbedeckung häufig Landdegradation?",
+      "answer": "Abfluss und Erosion nehmen bei Starkregen leichter zu.",
+      "wrong": [
+        "Wurzeln stabilisieren den Boden dann stärker.",
+        "Der Boden erhält automatisch mehr Humus."
+      ],
+      "explanation": "Der Schutz durch Blätter und Wurzeln wird geringer."
+    },
+    "transferCheck": {
+      "question": "Welche Maßnahme adressiert gleichzeitig Wasserrückhalt und Erosion am Hang?",
+      "answer": "Steinlinien quer zum Gefälle.",
+      "wrong": [
+        "Vergrößerung kahler Bodenflächen.",
+        "Gerade Abflussrinnen entlang der stärksten Neigung."
+      ],
+      "explanation": "Querlinien reduzieren Fließgeschwindigkeit und fördern Versickerung."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Material ordnen",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu und prüfe deine Zuordnung.",
+      "categories": [
+        "Natürliche Schwankung",
+        "Nutzungsdruck",
+        "Schutz"
+      ],
+      "entries": [
+        {
+          "text": "Zwei Regenzeiten mit wenig Niederschlag",
+          "target": 0,
+          "feedback": "Dürre verringert das Pflanzenwachstum."
+        },
+        {
+          "text": "Zu kurze Erholungszeiten auf einer Weide",
+          "target": 1,
+          "feedback": "Pflanzen können sich bei wiederholter Nutzung schlechter regenerieren."
+        },
+        {
+          "text": "Vereinbarte Weidekorridore und Ruhezeiten",
+          "target": 2,
+          "feedback": "Zugang und Wechsel verringern dauerhaften Druck auf einzelne Flächen."
+        }
+      ],
+      "conclusion": "Dürre ist ein Niederschlagsdefizit. Desertifikation bezeichnet länger anhaltenden Verlust von Bodenfunktionen und Produktivität."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Zeichne eine Kette von Dürre und verkürzter Weideruhe bis zu schlechterer Regeneration.",
+        "hints": [
+          "Was passiert mit der Bodenbedeckung?",
+          "Wo wirkt Erosion zurück?"
+        ],
+        "model": "Dürre und kurze Ruhe senken die Bedeckung. Abfluss und Erosion nehmen zu. Der Boden speichert weniger Wasser, dadurch erholt sich die Vegetation schlechter.",
+        "criteria": [
+          "natürlicher und menschlicher Faktor",
+          "Prozesskette",
+          "Rückkopplung"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Gemeinde legt Steinlinien an. Entwirf eine Bewertung, die zwischen Wirkung der Maßnahme und einem besonders regenreichen Jahr unterscheidet.",
+        "hints": [
+          "Wähle Vergleichsflächen.",
+          "Erfasse mehr als einen Messwert."
+        ],
+        "model": "Ich vergleiche ähnliche Flächen mit und ohne Steinlinien über mehrere Jahre. Ich erfasse Regenmenge, Bodenbedeckung und Abfluss oder Erosionsspuren. Landnutzung und Hangneigung sollten ähnlich sein.",
+        "criteria": [
+          "Vergleichsfläche",
+          "mehrjährige Daten",
+          "Wirkungsindikator"
+        ]
+      }
+    },
+    "diagram": [
+      "Dürre und Nutzung",
+      "Bodenverlust",
+      "Regeneration"
+    ],
+    "review": "Wiederholung aus Geographie 10: Nutzung und Desertifikation im Sahel.",
+    "lab": "erosion"
+  },
+  {
+    "id": "wuesten",
+    "lb": 3,
+    "title": "Wüstentypen und Nutzung",
+    "tracks": [
+      "eA"
+    ],
+    "paragraphs": [
+      "In subtropischen Wendekreiswüsten sinkt trockene Luft ab und erwärmt sich. Das erschwert Wolkenbildung. In Küstenwüsten fördert kaltes Auftriebswasser eine stabile bodennahe Luftschicht. Nebel kann entstehen, aufsteigende feuchte Luft und kräftiger Regen bleiben selten. Relief kann auf der Leeseite zusätzlich einen Regenschatten bilden.",
+      "In Namib und Atacama wirken kalte Küstenströmungen und subtropische Druckverhältnisse zusammen. Bei der Atacama tragen die Anden zur Abschirmung feuchter Luft aus Osten bei. Nebel hängt von Küstenlage, Höhe und Anströmung ab. Eine Wüste kann deshalb nahe am Meer liegen und dennoch extrem niederschlagsarm sein."
+    ],
+    "workedExample": "Nebelfänger können an geeigneten Hängen lokal Wasser liefern. Ein bewässerter Anbau in einer Flussoase braucht dagegen eine verlässliche Zufuhr und eine Salzbilanz. Ohne ausreichenden Abfluss bleiben beim Verdunsten Salze zurück.",
+    "takeaway": "Bestimme den Wüstentyp aus den Mechanismen, die Hebung, Feuchtenachschub und Niederschlag begrenzen.",
+    "sourceIds": [
+      "nasa",
+      "fao"
+    ],
+    "quiz": {
+      "question": "Wie kann kaltes Küstenwasser Wüstenklima begünstigen?",
+      "answer": "Es stabilisiert die bodennahe Luft und erschwert tiefreichende Konvektion.",
+      "wrong": [
+        "Es sorgt unter allen Bedingungen für kräftige Schauer.",
+        "Es verstärkt durch starke Erwärmung der Meeresluft die Verdunstung."
+      ],
+      "explanation": "Über kaltem Wasser bleibt die Luft oft unten kühl und stabil."
+    },
+    "transferCheck": {
+      "question": "An einer Nebelküste wird ein Großbetrieb vorgeschlagen. Was muss vor einer Entscheidung geprüft werden?",
+      "answer": "Ob saisonaler Nebelertrag und Grundwasserneubildung den Bedarf langfristig decken.",
+      "wrong": [
+        "Ob Nebel auf einem einzelnen Foto sichtbar ist.",
+        "Ob der mittlere Jahresniederschlag an der nächsten Station über 200 mm liegt."
+      ],
+      "explanation": "Der mögliche Ertrag und die Wasserbilanz begrenzen die Nutzung."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Material ordnen",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu und prüfe deine Zuordnung.",
+      "categories": [
+        "Absinken",
+        "Küstenauftrieb",
+        "Regenschatten"
+      ],
+      "entries": [
+        {
+          "text": "Subtropische Luft erwärmt sich beim Sinken.",
+          "target": 0,
+          "feedback": "Die relative Feuchte sinkt bei sonst gleichem Wasserdampfgehalt."
+        },
+        {
+          "text": "Kaltes Wasser kühlt Luft direkt über der Küste.",
+          "target": 1,
+          "feedback": "Die Schichtung kann Konvektion hemmen."
+        },
+        {
+          "text": "Feuchte Luft regnet auf der windzugewandten Gebirgsseite ab.",
+          "target": 2,
+          "feedback": "Im Lee steht weniger Feuchte zur Verfügung."
+        }
+      ],
+      "conclusion": "Bestimme den Wüstentyp aus den Mechanismen, die Hebung, Feuchtenachschub und Niederschlag begrenzen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche eine Wendekreiswüste mit einer Küstenwüste anhand der vertikalen Luftbewegung.",
+        "hints": [
+          "Wo sinkt Luft großräumig ab?",
+          "Wo stabilisiert die Oberfläche die Luft?"
+        ],
+        "model": "In der Wendekreiswüste hemmt absinkende Luft Wolkenentwicklung. An der Küste stabilisiert kaltes Auftriebswasser zusätzlich bodennahe Luft. Nebel kann vorhanden sein, tiefe Regenwolken bleiben selten.",
+        "criteria": [
+          "Absinken",
+          "kaltes Auftriebswasser",
+          "Folge für Niederschlag"
+        ]
+      },
+      "2": {
+        "prompt": "Bewerte die Bewässerung neuer Felder in einer Wüstenoase mit begrenzter Grundwasserneubildung.",
+        "hints": [
+          "Vergleiche Entnahme und Neubildung.",
+          "Prüfe, was beim Verdunsten bleibt."
+        ],
+        "model": "Die Nutzung ist dauerhaft nur bei einer tragfähigen Wasserbilanz möglich. Hohe Verdunstung kann Salze im Boden anreichern. Tropfbewässerung und angepasste Kulturen können den Bedarf verringern, ersetzen aber kein Entnahmelimit.",
+        "criteria": [
+          "Wasserbilanz",
+          "Versalzungsrisiko",
+          "Maßnahme mit Grenze"
+        ]
+      }
+    },
+    "diagram": [
+      "Zirkulation",
+      "Lage der Trockenheit",
+      "Nutzung und Grenze"
+    ]
+  },
+  {
+    "id": "tropen-lieferketten",
+    "lb": 3,
+    "title": "Kakao, Rohstoffe und Interessen in den Tropen",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Tropische Rohstoffe verbinden Konsumorte mit Produktionsräumen. Bei Kakao wirken Weltmarktpreise, Verarbeitung, Handel, Landnutzung und Einkommen zusammen. Ein ökologischer Fußabdruck macht beanspruchte produktive Flächen vergleichbar. Die Klimabilanz erfasst Treibhausgase. Beide beantworten unterschiedliche Fragen und hängen von Systemgrenzen ab.",
+      "Im Amazonasraum konkurrieren Schutz, indigene Landrechte, Bergbau, Landwirtschaft und Infrastruktur. Interessen werden lokal und national ausgehandelt, internationale Nachfrage und Klimaverpflichtungen wirken mit. Prüfe Karten zu Nutzung und Schutz sowie Veröffentlichungsjahr und Perspektive der Quellen, bevor du Wirkungen zuschreibst."
+    ],
+    "workedExample": "Ein Betrieb steigert Kakaoerträge auf bestehenden Flächen. Das kann zusätzliche Rodung vermeiden, wenn Landrechte und Schutzregeln eingehalten werden. Steigende Nachfrage oder Gewinne können unter anderen Bedingungen auch zusätzliche Expansion fördern.",
+    "takeaway": "Prüfe bei einer Kaufentscheidung Herkunft, Produktionsweise und soziale Bedingungen. Die Wirkung eines einzelnen Kaufes hängt vom größeren Markt und von Regeln ab.",
+    "sourceIds": [
+      "fao",
+      "unccd"
+    ],
+    "quiz": {
+      "question": "Was macht ein ökologischer Fußabdruck vergleichbar?",
+      "answer": "Den Flächenbedarf für Konsum und die Aufnahme zugeordneter Abfälle im gewählten Modell.",
+      "wrong": [
+        "Alle Menschenrechtsrisiken eines Produkts.",
+        "Den Preisunterschied zwischen zwei Läden."
+      ],
+      "explanation": "Der Indikator übersetzt ausgewählte Ressourcenansprüche in produktive Fläche."
+    },
+    "transferCheck": {
+      "question": "Was zeigt eine Karte, in der Minen und indigene Territorien überlappen?",
+      "answer": "Wo räumliche Interessenkonflikte zu untersuchen sind.",
+      "wrong": [
+        "Welche Partei in jedem Konflikt rechtlich obsiegt hat.",
+        "Dass alle Territorien gleich betroffen sind."
+      ],
+      "explanation": "Überlagerung ist ein Hinweis. Rechte, Genehmigungen und Folgen brauchen weitere Belege."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Material ordnen",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu und prüfe deine Zuordnung.",
+      "categories": [
+        "Nachfrage",
+        "Produktion",
+        "Regulierung"
+      ],
+      "entries": [
+        {
+          "text": "Handel und Konsum verändern bestellte Mengen.",
+          "target": 0,
+          "feedback": "Das kann Preissignale für den Produktionsraum setzen."
+        },
+        {
+          "text": "Ein Kakaobetrieb pflanzt Schattenbäume.",
+          "target": 1,
+          "feedback": "Die Entscheidung wirkt am Anbauort."
+        },
+        {
+          "text": "Überprüfbare Landrechte und Schutzgebietsregeln",
+          "target": 2,
+          "feedback": "Sie begrenzen Eingriffe und verteilen Entscheidungsrechte."
+        }
+      ],
+      "conclusion": "Prüfe bei einer Kaufentscheidung Herkunft, Produktionsweise und soziale Bedingungen. Die Wirkung eines einzelnen Kaufes hängt vom größeren Markt und von Regeln ab."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wähle zwei Angaben, mit denen du die Fernwirkungen einer Kakaotafel besser einschätzen kannst.",
+        "hints": [
+          "Untersuche Herkunft.",
+          "Suche Informationen zu Arbeit oder Landnutzung."
+        ],
+        "model": "Herkunft und Rückverfolgbarkeit verbinden das Produkt mit einem Produktionsraum. Angaben zu früherer Landnutzung oder Arbeitsbedingungen helfen, ökologische und soziale Folgen einzuschätzen.",
+        "criteria": [
+          "Herkunft",
+          "zweite prüfbare Angabe",
+          "Fernwirkung erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Skizziere zu einem im Amazonasraum geplanten Bergbauprojekt Interessen zweier Gruppen und zwei Belege für eine begründete Bewertung.",
+        "hints": [
+          "Wähle verschiedene räumliche Ebenen.",
+          "Prüfe, was eine Karte belegt."
+        ],
+        "model": "Staat und Unternehmen können Einnahmen und Arbeitsplätze erwarten. Lokale Gruppen können Verschmutzung und Verlust von Nutzungsrechten fürchten. Ich prüfe den Genehmigungs- und Konsultationsstand sowie Gewässerdaten ober- und unterhalb des Projekts.",
+        "criteria": [
+          "zwei Interessen",
+          "zwei geeignete Belege",
+          "Maßstab und Wirkung verbunden"
+        ]
+      }
+    },
+    "diagram": [
+      "Nachfrage",
+      "Entscheidungen vor Ort",
+      "Soziale und ökologische Folgen"
+    ]
+  }
+]

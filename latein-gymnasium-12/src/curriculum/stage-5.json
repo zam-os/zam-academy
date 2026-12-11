@@ -1,0 +1,294 @@
+[
+  {
+    "id": "l12-uebersetzungen",
+    "stage": "methode",
+    "title": "Zwei Übersetzungen an einem Original prüfen",
+    "skill": "Wortlaut, Bild und Wirkung von Übersetzungen prüfen",
+    "bindings": [
+      "ga-1.2-07",
+      "ga-2.2-04",
+      "ga-3-02",
+      "ga-3-03",
+      "ea-1.1-07",
+      "ea-1.2-07",
+      "ea-2.2-04",
+      "ea-3-02",
+      "ea-3-03"
+    ],
+    "paragraphs": [
+      "Fassung A lautet „und auch nicht zu wissen, ob du ein weißer oder ein schwarzer Mensch bist“. Fassung B lautet „und schon gar nicht, was für einer du bist“. Beide machen Caesars Einordnung zum Gegenstand.",
+      "A erhält die Lateinfarben, legt heutigen Lesenden aber eine andere Deutung nahe; B erhält die Redensart und die Spitze, glättet jedoch das Bild. Prüfe bei jeder Übersetzung Inhalt, Ton und Wirkung getrennt."
+    ],
+    "material": "nec scire utrum sis albus an ater homo.",
+    "materialLabel": "Catull, Carmen 93,2 · Original",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "catull",
+      "sen1",
+      "ga",
+      "ea"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Zwei Übersetzungen an einem Original prüfen",
+      "caption": "Wähle einen Textbefund und sieh dir seine Funktion an.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Inhalt",
+          "badge": "utrum … an",
+          "detail": "Zwei Alternativen bilden eine indirekte Frage."
+        },
+        {
+          "id": "part-2",
+          "label": "Bild",
+          "badge": "albus an ater",
+          "detail": "Die wörtliche Farbalternative ist Teil der antiken Wendung."
+        },
+        {
+          "id": "part-3",
+          "label": "Wirkung",
+          "badge": "was für einer",
+          "detail": "Eine idiomatische Übertragung kann den Seitenhieb für heutige Lesende hörbar machen."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Was gewinnt Fassung B gegenüber der wörtlichen Fassung?",
+      "answer": "Sie macht die Redensart und die Gleichgültigkeit verständlicher.",
+      "wrong": [
+        "Sie gibt beide lateinischen Farbwörter einzeln wieder.",
+        "Sie übersetzt Caesar als Subjekt des ersten Verses."
+      ],
+      "hint": "Prüfe den Text und die drei Befunde in der Entdeckerwerkstatt.",
+      "explanation": "Die Aussage „was für einer du bist“ vermeidet eine unpassende moderne Lesart der Farben."
+    },
+    "takeaway": "Prüfe Übersetzungen getrennt auf Satzbezug, Bild und Ton. Wähle die Fassung, die im jeweiligen Zusammenhang die entscheidende Wirkung erhält.",
+    "practice": [
+      {
+        "prompt": "Welches Wort eröffnet die indirekte Alternativfrage?",
+        "answers": [
+          "utrum"
+        ],
+        "hint": "Es steht nach scire und wird durch an ergänzt.",
+        "feedback": "Richtig: utrum."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Erkläre anhand von utrum … an und albus an ater, wo sich beide Fassungen treu bleiben und wo sie sich entscheiden müssen.",
+        "model": "Beide fragen nach der Einordnung Caesars. A behält die zwei Alternativen wörtlich, B entscheidet sich für den gemeinten Sinn und den spöttischen Ton; das Farbenbild fehlt dort.",
+        "criteria": [
+          "zwei Belege",
+          "Gemeinsamkeit",
+          "Zielkonflikt"
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Wende die drei Kriterien auf Senecas vindica te tibi an. Vergleiche „Fordere dich für dich zurück“ mit „Hole dir dein eigenes Leben zurück“.",
+        "model": "Die erste Fassung hält Objekts- und Dativpronomen sichtbar und lässt das Rechtsbild anklingen. Die zweite erklärt das Ziel der Selbstbestimmung im guten Deutsch, setzt aber Leben hinzu. Für eine Zeilenanalyse wähle ich die erste mit Erläuterung.",
+        "criteria": [
+          "Inhalt",
+          "sprachlicher Ton",
+          "begründete Wahl je nach Zweck"
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Ordne den Befund zu. Inhalt",
+          "before": "utrum … an",
+          "after": "",
+          "options": [
+            "weil … deswegen",
+            "ob … oder"
+          ],
+          "answer": "ob … oder",
+          "explanation": "Zwei Alternativen bilden eine indirekte Frage."
+        },
+        {
+          "label": "Ordne den Befund zu. Bild",
+          "before": "albus an ater",
+          "after": "",
+          "options": [
+            "Bild erhalten",
+            "indirekte Frage löschen"
+          ],
+          "answer": "Bild erhalten",
+          "explanation": "Die wörtliche Farbalternative ist Teil der antiken Wendung."
+        },
+        {
+          "label": "Ordne den Befund zu. Wirkung",
+          "before": "was für einer",
+          "after": "",
+          "options": [
+            "Personenname ergänzen",
+            "Pointe erhalten"
+          ],
+          "answer": "Pointe erhalten",
+          "explanation": "Eine idiomatische Übertragung kann den Seitenhieb für heutige Lesende hörbar machen."
+        }
+      ]
+    },
+    "workedExample": "Das Paar „weiß oder schwarz“ hält die Farbwörter von albus an ater fest. „Was für einer du bist“ vermittelt dagegen unmittelbar die beiläufige Abwertung. In einer zweisprachigen Ausgabe kann eine Anmerkung zu dieser zweiten Fassung das antike Bild wieder sichtbar machen."
+  },
+  {
+    "id": "l12-rezeption",
+    "stage": "methode",
+    "title": "Vom Gastmahl zur Bühne: Satire vergleichen",
+    "skill": "Statussignale in zwei satirischen Szenen vergleichen",
+    "bindings": [
+      "ga-1.2-08",
+      "ga-1.2-11",
+      "ga-1.2-12",
+      "ga-1.2-13",
+      "ga-1.2-18",
+      "ga-1.2-19",
+      "ga-3-03",
+      "ga-3-04",
+      "ga-3-05",
+      "ga-3-06",
+      "ga-3-07",
+      "ea-1.2-11",
+      "ea-1.2-12",
+      "ea-1.2-14",
+      "ea-1.2-23",
+      "ea-1.2-24",
+      "ea-3-03",
+      "ea-3-04",
+      "ea-3-05",
+      "ea-3-06",
+      "ea-3-07"
+    ],
+    "paragraphs": [
+      "Das Denkmal soll dem Erben nicht zufallen. Die formelhafte juristische Sprache beansprucht Dauer. Vergleiche Trimalchios bestelltes Grabmal mit dem Schneiderauftritt in Molières Le Bourgeois gentilhomme, Akt II.",
+      "Dort genießt Monsieur Jourdain es, durch schmeichelnde Anreden im Rang erhöht zu werden. Die Szenen verbindet der käufliche Schein von Ansehen; aus der Ähnlichkeit folgt allein keine direkte Abhängigkeit."
+    ],
+    "material": "Hoc monumentum heredem non sequatur.",
+    "materialLabel": "Petron, Satyrica 71 · Auszug",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "petron1",
+      "moliere",
+      "catull",
+      "ga",
+      "ea"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Vom Gastmahl zur Bühne: Satire vergleichen",
+      "caption": "Wähle einen Textbefund und sieh dir seine Funktion an.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Antiker Beleg",
+          "badge": "monumentum",
+          "detail": "Die Figur ordnet öffentliches Ansehen als Teil des eigenen Nachlasses."
+        },
+        {
+          "id": "part-2",
+          "label": "Bühnenbeleg",
+          "badge": "Anrede und Trinkgeld",
+          "detail": "Der Schneidergeselle steigert Jourdains Rang mit Schmeichelei und erhält Geld."
+        },
+        {
+          "id": "part-3",
+          "label": "Vergleich",
+          "badge": "Wirkungsweise",
+          "detail": "Vergleiche sichtbare Zeichen, Publikum und Gattung und nenne die jeweilige Fundstelle."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Welcher Vergleich ist sachlich am besten begründet?",
+      "answer": "Beide Szenen inszenieren sozialen Rang mithilfe sichtbarer oder hörbarer Zeichen.",
+      "wrong": [
+        "Trimalchio und Jourdain haben dieselbe historische Laufbahn.",
+        "Der französische Text ist eine Übersetzung des lateinischen Satzes."
+      ],
+      "hint": "Prüfe den Text und die drei Befunde in der Entdeckerwerkstatt.",
+      "explanation": "Der Vergleich betrifft das Motiv. Petron erzählt aus der Sicht eines Gastes, Molière lässt die Anreden auf der Bühne hörbar werden."
+    },
+    "takeaway": "Vergleiche bei zwei satirischen Szenen das gemeinsame Motiv und die Mittel jeder Gattung. Für eine direkte literarische Übernahme brauchst du einen eigenen Beleg.",
+    "practice": [
+      {
+        "prompt": "Wer soll das Denkmal nach der Formel nicht erhalten? Antworte mit dem lateinischen Wort aus dem Text.",
+        "answers": [
+          "heredem"
+        ],
+        "hint": "Das Akkusativobjekt steht vor non sequatur.",
+        "feedback": "Richtig: heredem."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze die Grabformel und sammle je ein beobachtbares Statussignal aus beiden Szenen.",
+        "model": "„Dieses Denkmal soll nicht auf den Erben übergehen.“ Petron lässt Trimalchio Amtstracht und Ringe bestellen. Bei Molière wirkt die gesteigerte Anrede durch den Gesellen, der jedes Mal Geld bekommt.",
+        "criteria": [
+          "jussiver Konjunktiv",
+          "konkreter antiker Beleg",
+          "konkreter Bühnenbeleg"
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Plane eine zweiminütige Präsentation über käufliches Ansehen. Gib eine überprüfbare Fundstelle pro Werk, einen Bild- oder Dialogimpuls und eine Frage fürs Publikum an.",
+        "model": "Petron, Satyrica 71, liefert die Reihung von Ringen und Münzen. In Molière, Le Bourgeois gentilhomme, Akt II, Szene IX der Louandre-Ausgabe, belohnt Jourdain die steigenden Anreden mit Trinkgeld. Auf einer Folie stehen Ring und Anrede nebeneinander. Frage: Was ändert sich, wenn ein Publikum die Inszenierung durchschaut?",
+        "criteria": [
+          "zwei nachprüfbare Fundstellen",
+          "Visualisierung mit Aussage",
+          "offene Frage"
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Ordne den Befund zu. Antiker Beleg",
+          "before": "monumentum",
+          "after": "",
+          "options": [
+            "Erinnerung in Stein",
+            "Verwaltung einer Bibliothek"
+          ],
+          "answer": "Erinnerung in Stein",
+          "explanation": "Die Figur ordnet öffentliches Ansehen als Teil des eigenen Nachlasses."
+        },
+        {
+          "label": "Ordne den Befund zu. Bühnenbeleg",
+          "before": "Anrede und Trinkgeld",
+          "after": "",
+          "options": [
+            "Verweigerung jeder Anrede",
+            "Ansehen als Handel"
+          ],
+          "answer": "Ansehen als Handel",
+          "explanation": "Der Schneidergeselle steigert Jourdains Rang mit Schmeichelei und erhält Geld."
+        },
+        {
+          "label": "Ordne den Befund zu. Vergleich",
+          "before": "Wirkungsweise",
+          "after": "",
+          "options": [
+            "gemeinsames Motiv",
+            "gesicherte direkte Übernahme"
+          ],
+          "answer": "gemeinsames Motiv",
+          "explanation": "Vergleiche sichtbare Zeichen, Publikum und Gattung und nenne die jeweilige Fundstelle."
+        }
+      ]
+    },
+    "relatedText": {
+      "label": "Molière, Le Bourgeois gentilhomme, Akt II, Schneiderauftritt · Szene IX in der verlinkten Louandre-Ausgabe",
+      "language": "de",
+      "text": "Der Geselle steigert seine Anreden von Mon gentilhomme über Monseigneur bis Votre Grandeur. Jourdain belohnt jede Stufe mit Geld. Insgeheim sagt er sich, er würde dem Gesellen freiwillig die ganze Börse geben, falls dieser ihn sogar als Altesse („Hoheit“) anredete. So weit geht der Geselle nicht."
+    },
+    "workedExample": "Bei Petron lässt Trimalchio die Zeichen seines Rangs für ein Grabmal entwerfen. Molière lässt die Anreden vor Publikum hörbar anschwellen. Beide Figuren wollen Anerkennung. Der Roman vermittelt den Auftritt durch Erzähler und Figurenrede, das Theater zeigt den Handel mit Schmeichelei unmittelbar."
+  }
+]

@@ -751,6 +751,29 @@
       "desc": "Kartogramme, Dreiecksdiagramme, Bevölkerungspyramiden, Globalisierung und Lieferketten sowie die Großräume USA, Russland, China und Australien/Ozeanien mit fünf Natural-Earth-Karten, 18 dreiteiligen Entdeckerbildern und zehn Live-Modellen erkunden. Mit Aufgaben auf zwei Niveaus und 56 ZAM-Karten nach LehrplanPLUS Bayern."
     },
     {
+      "id": "geographie-gymnasium-12",
+      "app": "geographie-gymnasium-12",
+      "version": "0.0",
+      "title": "Geographie 12",
+      "fach": "geographie",
+      "grade": 12,
+      "school": "gymnasium",
+      "zweige": "Grundlegendes (gA) und erhöhtes Anforderungsniveau (eA)",
+      "lessons": 28,
+      "cards": 56,
+      "lang": ["de"],
+      "gebiete": [
+        "Geographische Arbeitstechniken",
+        "Klima und Klimawandel",
+        "Mensch und Umwelt in den Tropen",
+        "Subpolare und polare Räume",
+        "Ressourcen in Europa",
+        "Hochgebirgsräume",
+        "Naturgefahren und Risikomanagement"
+      ],
+      "desc": "Geographie in der 12. Klasse Gymnasium Bayern. Klima, Tropen, Polargebiete, Ressourcen und Naturgefahren mit Karten, zwölf Modellen, Aufgaben auf zwei Übungsstufen und 56 ZAM-Karten. 21 Lektionen im grundlegenden und 28 im erhöhten Anforderungsniveau."
+    },
+    {
       "id": "geographie-gymnasium-7",
       "app": "geographie-gymnasium-7",
       "version": "0.0",
@@ -3776,6 +3799,32 @@
       "desc": "Alle vier Lernbereiche der Einführungsphase in 50 interaktiven Lektionen mit live aktualisierten SVG-Grafiken und zwei Aufgabenstufen: verstehendes Zuhören, Vortrag und Wissenschaftswoche, Barock, Aufklärung und Sturm und Drang (Gryphius, Lessing, Goethe, Schiller), Epochenkonstrukt, Framing, Sachtextanalyse, Interpretation, Erörterung, Gegenwartssprache, Organonmodell, Syntax, Verdichtung und Rechtschreibnormen."
     },
     {
+      "id": "deutsch-gymnasium-12",
+      "app": "deutsch-gymnasium-12",
+      "version": "0.1",
+      "title": "Deutsch 12/13",
+      "fach": "deutsch",
+      "grade": 12,
+      "grades": [
+        12,
+        13
+      ],
+      "school": "gymnasium",
+      "zweige": "alle Ausbildungsrichtungen (ein Fachlehrplan, erhöhtes Anforderungsniveau)",
+      "lessons": 63,
+      "cards": 126,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Sprechen und Zuhören",
+        "Lesen und Medien",
+        "Schreiben",
+        "Sprache und Rechtschreibung"
+      ],
+      "desc": "Alle vier Lernbereiche der Qualifikationsphase 12/13 in 63 interaktiven Lektionen mit live aktualisierten SVG-Grafiken und zwei Aufgabenstufen: verstehendes Zuhören, Vortrag, Rede und Prüfungsgespräch, digitale Meinungsbildung; Klassik, Romantik, Realismus, Moderne (Kafka, Mann, Hesse), Exil, Nachkriegszeit, DDR und Gegenwart (Schlink, Kehlmann); Gattungen, Framing, Sachtextanalyse, Interpretation, Erörterung und Essay; Sprachvarietäten, Sprachphilosophie, Kommunikation und Macht, Semantik, Verdichtung und Rechtschreibnormen. Ein gemeinsamer Fachlehrplan für alle Ausbildungsrichtungen; die Kartenübernahme der drei Oberstufen-Zellen bleibt bis zur Freigabe ein Vorschlag."
+    },
+    {
       "id": "wirtschaft-mittelschule-7",
       "app": "wirtschaft-mittelschule-7",
       "version": "0.0",
@@ -4133,6 +4182,30 @@
       "desc": "41 Lektionen für den gemeinsamen Lehrplan der 1. und 2. Fremdsprache: Sallusts Bellum Catilinae, Ciceros Philippicae und Briefe, Ovids Metamorphosen samt daktylischem Hexameter, antike Philosophie bei Cicero und Erasmus von Rotterdam, Lektürevokabular, Formen- und Satzlehre sowie Methodik für Übersetzung und Wissenschaftswoche. Mit interaktiven SVG-Schaubildern, Entdeckerwerkstätten, zwei Aufgabenstufen und 123 ZAM-Karten nach LehrplanPLUS Bayern."
     },
     {
+      "id": "latein-gymnasium-12",
+      "app": "latein-gymnasium-12",
+      "version": "0.0",
+      "title": "Latein 12",
+      "fach": "latein",
+      "grade": 12,
+      "school": "gymnasium",
+      "zweige": "Grundlegendes (gA) und erhöhtes Anforderungsniveau (eA)",
+      "lessons": 24,
+      "cards": 48,
+      "lang": [
+        "de",
+        "la"
+      ],
+      "gebiete": [
+        "Philosophische Haltungen",
+        "Politik und Gesellschaft in der Satire",
+        "Wortschatz",
+        "Formen- und Satzlehre",
+        "Methodik"
+      ],
+      "desc": "24 Lektionen nach LehrplanPLUS Bayern. Cicero, Seneca, Catull und Petron im Grundfach; im Leistungsfach zusätzlich Lukrez und Horaz. Mit Arbeit an Originaltexten, interaktiven Schaubildern, zwei Aufgabenstufen und 48 ZAM-Karten."
+    },
+    {
       "id": "politik-gymnasium-8",
       "app": "politik-gymnasium-8",
       "version": "0.0",
@@ -4338,6 +4411,27 @@
       "desc": "Zwei Lernpfade nach den beiden Fachlehrplänen: Alle lernen Preisfunktionen, Marktversagen, Soziale Marktwirtschaft, Steuern, Kreislauf und BIP, Rechtsstaat und Eigentum, Freihandel, Wechselkurse, Binnenmarkt und Euro sowie Zukunftsszenarien. Das WWG lernt zusätzlich Kapitalmarkt und Geldanlage, Institutionenökonomik mit Spieltheorie und den Profilbereich. 43 Lektionen, 15 interaktive Modelle, Aufgaben in zwei Stufen und 129 ZAM-Karten. LehrplanPLUS Bayern."
     },
     {
+      "id": "wirtschaft-recht-gymnasium-12",
+      "app": "wirtschaft-recht-gymnasium-12",
+      "version": "0.0",
+      "title": "Wirtschaft und Recht 12",
+      "fach": "wirtschaft",
+      "grade": 12,
+      "school": "gymnasium",
+      "zweige": "Grundlegendes (gA) und erhöhtes Anforderungsniveau (eA)",
+      "lessons": 32,
+      "cards": 65,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Betriebswirtschaft",
+        "Volkswirtschaft",
+        "Zivilrecht"
+      ],
+      "desc": "Wirtschaft und Recht in der 12. Klasse Gymnasium Bayern nach LehrplanPLUS. 19 Lektionen im grundlegenden und 32 im erhöhten Anforderungsniveau mit Fallwerkstätten, zwei Übungsniveaus, zehn interaktiven Modellen und 65 ZAM-Karten."
+    },
+    {
       "id": "nt-mittelschule-8",
       "app": "nt-mittelschule-8",
       "version": "0.0",
@@ -4523,6 +4617,31 @@
         "Life, work and the world"
       ],
       "desc": "Englisch in der 11. Klasse der Fachoberschule (alle Ausbildungsrichtungen) in 39 Lektionen: Hören und Lesen, Sprechen und Diskussion, Schreiben und Sprachmittlung, Wortschatz und Grammatik, Aussprache und Intonation, interkulturelle Begegnungen, Text- und Medienarbeit, Lernmethoden, Recherche und Präsentation sowie die Themengebiete Sport und Gesundheit, Schule und Arbeitswelt, Freizeit, Tourismus und Umwelt und aktuelle Ereignisse. Jede Lektion hat eine Entdeckerwerkstatt, zwei Lückensätze und Aufgaben auf zwei Stufen; dazu 78 ZAM-Karten. LehrplanPLUS Bayern, gültig ab Schuljahr 2017/18."
+    },
+    {
+      "id": "englisch-fos-12",
+      "app": "englisch-fos-12",
+      "version": "0.0",
+      "title": "Englisch 12",
+      "fach": "englisch",
+      "grade": 12,
+      "school": "fos",
+      "zweige": "alle Ausbildungsrichtungen",
+      "lessons": 39,
+      "cards": 78,
+      "lang": [
+        "de",
+        "en"
+      ],
+      "gebiete": [
+        "Listen, read, speak, write, mediate",
+        "Words, grammar and voice",
+        "Meet other cultures",
+        "Read, watch and argue",
+        "Learn and research on your own",
+        "Society, media and the world of work"
+      ],
+      "desc": "Englisch in der 12. Klasse der Fachoberschule (alle Ausbildungsrichtungen) in 39 Lektionen: komplexe authentische Hör- und Lesetexte, spontanes Sprechen und Diskussion, längere Argumentation, berufliches Schreiben und Sprachmittlung, differenzierter Wortschatz, Grammatik, Aussprache und Intonation, interkulturelle Perspektiven, Text- und Medienarbeit, Lernmethoden, wissenschaftspropädeutische Recherche und Präsentation sowie Gesellschaft und Medien, Pluralismus, abweichendes Verhalten, Technologie und Strukturwandel der Arbeitswelt und aktuelle Ereignisse. Jede Lektion hat eine Entdeckerwerkstatt, zwei Lückensätze und Aufgaben auf zwei Stufen; dazu 78 ZAM-Karten. LehrplanPLUS Bayern, gültig ab Schuljahr 2018/19."
     }
   ]
 }

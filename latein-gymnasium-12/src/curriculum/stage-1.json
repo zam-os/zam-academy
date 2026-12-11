@@ -1,0 +1,1373 @@
+[
+  {
+    "id": "l12-sokratische-wende",
+    "stage": "denken",
+    "title": "Von der Naturfrage zur Lebensführung",
+    "skill": "Eine philosophische Entwicklung an Ciceros Bildsprache erklären",
+    "bindings": [
+      "ga-1.1-01",
+      "ga-1.1-03",
+      "ga-1.1-05",
+      "ga-1.1-08",
+      "ea-1.1-01",
+      "ea-1.1-03",
+      "ea-1.1-08",
+      "ea-1.1-11",
+      "ea-1.1-12",
+      "ea-1.1-16",
+      "ea-1.1-17"
+    ],
+    "paragraphs": [
+      "Cicero zeichnet eine Wegstrecke vom Himmel bis ins Haus. Vorsokratiker wie Thales fragten nach dem Ursprung der Welt. Mit Sokrates tritt die Frage ins Zentrum, wie Menschen leben sollen.",
+      "Im Hellenismus geben Stoa und Epikureismus darauf unterschiedliche Antworten. Die Epochen überlappen sich, und Naturfragen bleiben auch später wichtig."
+    ],
+    "material": "Socrates autem primus philosophiam devocavit e caelo et in urbibus conlocavit et in domus etiam introduxit et coegit de vita et moribus rebusque bonis et malis quaerere.",
+    "materialLabel": "Cicero, Tusculanae disputationes 5,10 · Auszug",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "tusc5",
+      "raffael",
+      "ga",
+      "ea"
+    ],
+    "diagram": {
+      "kind": "timeline",
+      "title": "Von der Naturfrage zur Lebensführung",
+      "caption": "Wähle einen Textbefund und sieh dir seine Funktion an.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Natur und Ursprung",
+          "badge": "e caelo",
+          "detail": "„Vom Himmel herab“ steht bildlich für den Wechsel der Leitfrage."
+        },
+        {
+          "id": "part-2",
+          "label": "Sokratische Wende",
+          "badge": "in domus",
+          "detail": "Die Philosophie zieht metaphorisch in das menschliche Zusammenleben ein."
+        },
+        {
+          "id": "part-3",
+          "label": "Hellenistische Schulen",
+          "badge": "gelingendes Leben",
+          "detail": "Stoa und Epikureismus entwickeln Wege zu einer beständigen Lebensführung."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Wozu dient der Weg e caelo → in domus?",
+      "answer": "Er macht den Wechsel von Naturfragen zur Ethik anschaulich.",
+      "wrong": [
+        "Er beschreibt Sokrates’ Reise vom Land in die Stadt.",
+        "Er erklärt die politische Gründung der Stoa."
+      ],
+      "hint": "Prüfe den Text und die drei Befunde in der Entdeckerwerkstatt.",
+      "explanation": "Cicero nennt am Satzende Leben, Sitten, Gutes und Schlechtes."
+    },
+    "takeaway": "Verfolge in einem philosophischen Text, welche Frage an die Stelle einer älteren Leitfrage tritt. Bewegungsbilder können diesen Wechsel sichtbar machen.",
+    "practice": [
+      {
+        "prompt": "Welches Verb bezeichnet das Herabrufen?",
+        "answers": [
+          "devocavit"
+        ],
+        "hint": "Das erste finite Verb steht nach philosophiam.",
+        "feedback": "Richtig: devocavit."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze coegit de vita et moribus … quaerere und erkläre die Personifikation.",
+        "model": "„Er zwang sie, nach Leben, Sitten sowie guten und schlechten Dingen zu fragen.“ Cicero behandelt die Philosophie als handelnde Person und inszeniert damit einen Themenwechsel.",
+        "criteria": [
+          "coegit mit Infinitiv",
+          "de mit Ablativ",
+          "Wirkung der Personifikation"
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Vergleiche den Ortswechsel im Text mit Raffaels Schule von Athen. Welche Vorstellung von Philosophie erzeugt jedes Medium?",
+        "model": "Cicero bringt die Philosophie bildlich in Städte und Häuser und betont ihren praktischen Gegenstand. Raffael versammelt Denker in einer Architektur und inszeniert mit Gesten und Gruppen einen Dialog über Zeiten hinweg.",
+        "criteria": [
+          "zwei konkrete Text- oder Bildbelege",
+          "Unterschied der Medien",
+          "eigene Deutung"
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Ordne den Befund zu. Natur und Ursprung",
+          "before": "e caelo",
+          "after": "",
+          "options": [
+            "Wer darf wählen?",
+            "Was ist der Urstoff?"
+          ],
+          "answer": "Was ist der Urstoff?",
+          "explanation": "„Vom Himmel herab“ steht bildlich für den Wechsel der Leitfrage."
+        },
+        {
+          "label": "Ordne den Befund zu. Sokratische Wende",
+          "before": "in domus",
+          "after": "",
+          "options": [
+            "Wie sollen wir leben?",
+            "Wie sind Götter dargestellt?"
+          ],
+          "answer": "Wie sollen wir leben?",
+          "explanation": "Die Philosophie zieht metaphorisch in das menschliche Zusammenleben ein."
+        },
+        {
+          "label": "Ordne den Befund zu. Hellenistische Schulen",
+          "before": "gelingendes Leben",
+          "after": "",
+          "options": [
+            "Wie datieren wir die Republik?",
+            "Wie gewinnen wir ein gutes Leben?"
+          ],
+          "answer": "Wie gewinnen wir ein gutes Leben?",
+          "explanation": "Stoa und Epikureismus entwickeln Wege zu einer beständigen Lebensführung."
+        }
+      ]
+    },
+    "art": "raffael-athen",
+    "workedExample": "In philosophiam devocavit e caelo („er rief die Philosophie vom Himmel herab“) ist die Philosophie das Objekt der Bewegung. In domus introduxit („er führte sie in die Häuser“) verschiebt den Schauplatz in den Alltag. Die Schlussfrage nach vita und mores benennt das neue Thema."
+  },
+  {
+    "id": "l12-cicero-skepsis",
+    "stage": "denken",
+    "title": "Cicero prüft konkurrierende Stimmen",
+    "skill": "Wahrheit, Gewissheit und begründete Zustimmung unterscheiden",
+    "bindings": [
+      "ga-1.1-01",
+      "ga-1.1-02",
+      "ga-1.1-04",
+      "ga-1.1-05",
+      "ga-1.1-11",
+      "ga-1.1-13",
+      "ga-2.1-03",
+      "ga-2.2-03",
+      "ea-1.1-01",
+      "ea-1.1-02",
+      "ea-1.1-06",
+      "ea-1.1-08",
+      "ea-1.1-15",
+      "ea-1.1-17",
+      "ea-1.1-18",
+      "ea-2.1-03",
+      "ea-2.2-03"
+    ],
+    "paragraphs": [
+      "Cicero erklärt in der Krise der späten Republik, warum er griechische Philosophie in lateinischen Dialogen erschließt. Die akademische Skepsis unterscheidet Wahrheit von sicherer Erkennbarkeit. Irrtum und Wahrheit können so ähnlich wirken, dass Gewissheit schwer zu begründen ist.",
+      "Trotzdem kann man nach Abwägung dem Plausiblen folgen. Eklektisches Vorgehen heißt, aus mehreren Schulen begründet Gedanken aufzunehmen."
+    ],
+    "material": "Non enim sumus i, quibus nihil verum esse videatur, sed i, qui omnibus veris falsa quaedam adiuncta esse dicamus tanta similitudine, ut in is nulla insit certa iudicandi et adsentiendi nota.",
+    "materialLabel": "Cicero, De natura deorum 1,12 · Auszug",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "nd1",
+      "ga",
+      "ea"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Cicero prüft konkurrierende Stimmen",
+      "caption": "Wähle einen Textbefund und sieh dir seine Funktion an.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Behauptung",
+          "badge": "nihil verum",
+          "detail": "Den radikalen Satz „nichts ist wahr“ weist Cicero zurück."
+        },
+        {
+          "id": "part-2",
+          "label": "Begründung",
+          "badge": "tanta similitudine",
+          "detail": "Ähnlichkeit der Eindrücke erschwert ein sicheres Urteil."
+        },
+        {
+          "id": "part-3",
+          "label": "Vorläufiges Urteil",
+          "badge": "certa nota",
+          "detail": "Wo Sicherheit fehlt, prüft man weiterhin die Gründe für eine Auffassung."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Was behauptet Cicero im Auszug?",
+      "answer": "Ein sicheres Merkmal kann fehlen, auch wenn es Wahrheit gibt.",
+      "wrong": [
+        "Wahrheit ist grundsätzlich unmöglich.",
+        "Der erste Eindruck garantiert Wahrheit."
+      ],
+      "hint": "Prüfe den Text und die drei Befunde in der Entdeckerwerkstatt.",
+      "explanation": "non … sed grenzt zwei Positionen ab, und ut benennt die Folge."
+    },
+    "takeaway": "Bei Cicero kann eine Auffassung gut begründet sein, auch wenn sie sich nicht mit letzter Sicherheit entscheiden lässt. Vergleiche deshalb die Gründe für konkurrierende Stimmen.",
+    "practice": [
+      {
+        "prompt": "Welches Wort bedeutet hier „Kennzeichen“?",
+        "answers": [
+          "nota"
+        ],
+        "hint": "Suche das Bezugswort des Genitivs iudicandi.",
+        "feedback": "Richtig: nota."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze tanta similitudine, ut … nulla insit … nota und bestimme ut.",
+        "model": "„Bei so großer Ähnlichkeit, dass ihnen kein sicheres Kennzeichen zum Urteilen und Zustimmen innewohnt.“ ut leitet nach tanta einen Konsekutivsatz ein.",
+        "criteria": [
+          "Signal tanta",
+          "Folge ausdrücken",
+          "beide Gerundien"
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Zwei Personen vertreten entgegengesetzte Deutungen eines Gerüchts. Entwirf eine akademisch-skeptische Antwort und binde ein lateinisches Textsignal ein.",
+        "model": "Keine der Stimmen gewinnt durch Selbstsicherheit. Tanta similitudine macht klar, warum ich unabhängige Belege suche und bis dahin nur vorläufig urteile. Ich benenne zudem, welcher neue Beleg meine Einschätzung ändern würde.",
+        "criteria": [
+          "Textbezug",
+          "vorläufiges Urteil",
+          "prüfbares Kriterium"
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Ordne den Befund zu. Behauptung",
+          "before": "nihil verum",
+          "after": "",
+          "options": [
+            "Wahrheit bleibt möglich",
+            "Wahrheit ist ausgeschlossen"
+          ],
+          "answer": "Wahrheit bleibt möglich",
+          "explanation": "Den radikalen Satz „nichts ist wahr“ weist Cicero zurück."
+        },
+        {
+          "label": "Ordne den Befund zu. Begründung",
+          "before": "tanta similitudine",
+          "after": "",
+          "options": [
+            "Wahres erkennt man immer sofort",
+            "Wahres und Falsches ähneln sich"
+          ],
+          "answer": "Wahres und Falsches ähneln sich",
+          "explanation": "Ähnlichkeit der Eindrücke erschwert ein sicheres Urteil."
+        },
+        {
+          "label": "Ordne den Befund zu. Vorläufiges Urteil",
+          "before": "certa nota",
+          "after": "",
+          "options": [
+            "Plausibilität abwägen",
+            "jeder Stimme blind folgen"
+          ],
+          "answer": "Plausibilität abwägen",
+          "explanation": "Wo Sicherheit fehlt, prüft man weiterhin die Gründe für eine Auffassung."
+        }
+      ]
+    },
+    "workedExample": "Cicero sagt, den Eindrücken fehle eine certa nota, ein sicheres Kennzeichen. Das anschließende multa esse probabilia („vieles sei plausibel“) zieht daraus eine praktische Folgerung. Man kann einer Auffassung vorläufig folgen, wenn sie im Vergleich überzeugt."
+  },
+  {
+    "id": "l12-cicero-epikur",
+    "stage": "denken",
+    "title": "Was meint Epikur mit Lust?",
+    "skill": "Epikurs Lustbegriff an einem Argument des Torquatus erklären",
+    "bindings": [
+      "ga-1.1-01",
+      "ga-1.1-02",
+      "ga-1.1-06",
+      "ga-1.1-07",
+      "ga-1.1-10",
+      "ga-1.1-12",
+      "ea-1.1-01",
+      "ea-1.1-02",
+      "ea-1.1-09",
+      "ea-1.1-10",
+      "ea-1.1-11",
+      "ea-1.1-14",
+      "ea-1.1-16"
+    ],
+    "paragraphs": [
+      "Torquatus spricht als Epikureer in Ciceros Dialog. Er begründet, warum man eine Lust manchmal meidet und einen Schmerz vorübergehend auf sich nimmt.",
+      "Maßstab ist das Ergebnis für das Leben: Schmerzfreiheit und seelische Ruhe. Die drei Verben aspernatur, odit und fugit betonen den Unterschied zwischen Lust selbst und ihrer unvernünftigen Verfolgung."
+    ],
+    "material": "Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt.",
+    "materialLabel": "Cicero, De finibus 1,32 · Auszug aus der Rede des Torquatus",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "fin1",
+      "ga",
+      "ea"
+    ],
+    "diagram": {
+      "kind": "flow",
+      "title": "Was meint Epikur mit Lust?",
+      "caption": "Wähle einen Textbefund und sieh dir seine Funktion an.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Ziel",
+          "badge": "voluptas",
+          "detail": "Lust ist das Ziel, im Kern Freiheit von Schmerz und Beunruhigung."
+        },
+        {
+          "id": "part-2",
+          "label": "Abwägung",
+          "badge": "ratione",
+          "detail": "Vernunft prüft kurz- und langfristige Folgen."
+        },
+        {
+          "id": "part-3",
+          "label": "Entscheidung",
+          "badge": "magni dolores",
+          "detail": "Kurzfristige Lust kann man meiden, wenn daraus größerer Schmerz folgt."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Warum lehnt Torquatus manche angenehme Handlung ab?",
+      "answer": "Weil ihr größere Schmerzen folgen können.",
+      "wrong": [
+        "Weil er jede Form von Lust für schlecht hält.",
+        "Weil nur der Ruf bei anderen zählt."
+      ],
+      "hint": "Prüfe den Text und die drei Befunde in der Entdeckerwerkstatt.",
+      "explanation": "sed quia leitet die wirkliche Begründung ein: Entscheidend sind die Folgen."
+    },
+    "takeaway": "Bei Epikur zählt die Bilanz aus Genuss, Schmerz und Unruhe. Manchmal führt der Verzicht auf einen kurzen Genuss zu größerer Ruhe.",
+    "practice": [
+      {
+        "prompt": "Welcher Ablativ bezeichnet die vernünftige Art des Vorgehens?",
+        "answers": [
+          "ratione"
+        ],
+        "hint": "Das Wort steht kurz vor voluptatem sequi.",
+        "feedback": "Richtig: ratione."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze die Aussage ab sed quia und erkläre Torquatus’ Maßstab.",
+        "model": "„Sondern weil große Schmerzen denen folgen, die Lust nicht mit Vernunft zu verfolgen wissen.“ Entscheidend ist, ob der Genuss langfristig Schmerz oder Unruhe nach sich zieht.",
+        "criteria": [
+          "konsequentes Objekt eos",
+          "sequi als Infinitiv",
+          "Abwägung benennen"
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Prüfe, wie Torquatus für und gegen einen schmerzhaften Zahnarzttermin abwägen könnte. Unterscheide seine Position von der Wortbedeutung „Genusssucht“.",
+        "model": "Vorübergehender Schmerz kann vernünftig sein, wenn er spätere, stärkere Schmerzen verhindert. Torquatus verteidigt damit eine reflektierte Auswahl nach Folgen. Genusssucht würde gerade den kurzfristigen Anreiz verabsolutieren.",
+        "criteria": [
+          "Folgen beider Optionen",
+          "Bezug zu ratione",
+          "begründeter Gegensatz"
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Ordne den Befund zu. Ziel",
+          "before": "voluptas",
+          "after": "",
+          "options": [
+            "Ansehen um jeden Preis",
+            "beständiges Wohlbefinden"
+          ],
+          "answer": "beständiges Wohlbefinden",
+          "explanation": "Lust ist das Ziel, im Kern Freiheit von Schmerz und Beunruhigung."
+        },
+        {
+          "label": "Ordne den Befund zu. Abwägung",
+          "before": "ratione",
+          "after": "",
+          "options": [
+            "Folgen vergleichen",
+            "dem stärksten Reiz folgen"
+          ],
+          "answer": "Folgen vergleichen",
+          "explanation": "Vernunft prüft kurz- und langfristige Folgen."
+        },
+        {
+          "label": "Ordne den Befund zu. Entscheidung",
+          "before": "magni dolores",
+          "after": "",
+          "options": [
+            "jede Lust wählen",
+            "auf die Lust verzichten"
+          ],
+          "answer": "auf die Lust verzichten",
+          "explanation": "Kurzfristige Lust kann man meiden, wenn daraus größerer Schmerz folgt."
+        }
+      ]
+    },
+    "workedExample": "In consequuntur magni dolores eos folgen den Menschen große Schmerzen. Eos ist Objekt, magni dolores ist Subjekt. Wenn du etwa zugunsten einer freien Nacht auf ein weiteres Getränk verzichtest, lässt du einen Genuss um der besseren Gesamtbilanz willen aus."
+  },
+  {
+    "id": "l12-cicero-stoa",
+    "stage": "denken",
+    "title": "Cato und das Leben nach der Natur",
+    "skill": "Tugend und äußere Vorteile mit Catos Maßstab unterscheiden",
+    "bindings": [
+      "ga-1.1-01",
+      "ga-1.1-06",
+      "ga-1.1-07",
+      "ga-1.1-09",
+      "ga-1.1-12",
+      "ea-1.1-01",
+      "ea-1.1-09",
+      "ea-1.1-10",
+      "ea-1.1-13"
+    ],
+    "paragraphs": [
+      "In De finibus stellt Cicero mehrere Schulpositionen nebeneinander. Cato erklärt in Buch 3 die Stoa: Mit der Vernunft erkennt der Mensch eine Ordnung, an der er sein Handeln ausrichtet. Der moralische Wert liegt in der tugendhaften Haltung. Gesundheit oder Besitz kann man vernünftigerweise bevorzugen.",
+      "Sie machen die Handlung für sich noch nicht gut. Im Text bezieht sich quod auf ipsum honestum. Die Doppelformulierung rückt sittliches Handeln und das Sittliche selbst ins Zentrum."
+    ],
+    "material": "honeste facta ipsumque honestum, quod solum in bonis ducitur",
+    "materialLabel": "Cicero, De finibus 3,21 · Auszug aus der Rede des Cato",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "fin3",
+      "ga",
+      "ea"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Cato und das Leben nach der Natur",
+      "caption": "Wähle einen Textbefund und sieh dir seine Funktion an.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Natur",
+          "badge": "secundum naturam",
+          "detail": "Der vernunftbegabte Mensch richtet sein Handeln an einer umfassenderen Ordnung aus."
+        },
+        {
+          "id": "part-2",
+          "label": "Gut",
+          "badge": "honestum",
+          "detail": "Den moralischen Wert bestimmt bei den Stoikern die Tugend."
+        },
+        {
+          "id": "part-3",
+          "label": "Äußere Güter",
+          "badge": "Gesundheit",
+          "detail": "Gesundheit kann vorzugswürdig sein und ist kein Maß für Tugend."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Woran hängt der moralische Wert in Catos Darstellung?",
+      "answer": "An der vernünftigen und tugendhaften Haltung.",
+      "wrong": [
+        "Am Erfolg und am Besitz, den eine Handlung verschafft.",
+        "Ausschließlich an der Abwesenheit körperlichen Schmerzes."
+      ],
+      "hint": "Prüfe den Text und die drei Befunde in der Entdeckerwerkstatt.",
+      "explanation": "Solum hebt das sittlich Gute als Maßstab hervor."
+    },
+    "takeaway": "Die Stoa misst das gute Leben an vernünftiger, tugendhafter Entscheidung. Äußere Zustände wie Gesundheit oder Wohlstand sind Gegenstände der Wahl.",
+    "practice": [
+      {
+        "prompt": "Welches substantivierte Adjektiv meint das sittlich Gute?",
+        "answers": [
+          "honestum"
+        ],
+        "hint": "Es steht im Auszug nach ipsum.",
+        "feedback": "Richtig: honestum."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze den Ausschnitt und bestimme quod.",
+        "model": "„Sittlich gute Handlungen und das Sittliche selbst, das allein zu den Gütern gerechnet wird.“ Quod ist ein Relativpronomen und bezieht sich auf ipsum honestum.",
+        "criteria": [
+          "honeste als Adverb",
+          "quod und Bezugswort",
+          "Passiv ducitur"
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Ein Team gewinnt nach einer unfairen Entscheidung. Wie unterscheidet Cato Erfolg und moralischen Wert? Vergleiche kurz mit Torquatus.",
+        "model": "Der Erfolg ist ein äußerer Umstand. Bei Cato entscheidet, ob das Team vernünftig und gerecht handelt. Torquatus prüft ebenfalls die Handlung, begründet Gerechtigkeit aber über die dauerhaften Folgen für ein angstfreies Leben.",
+        "criteria": [
+          "Maßstab der Stoa",
+          "Maßstab des Epikureismus",
+          "Bezug zum Fall"
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Ordne den Befund zu. Natur",
+          "before": "secundum naturam",
+          "after": "",
+          "options": [
+            "vernunftgemäß leben",
+            "jeder Laune folgen"
+          ],
+          "answer": "vernunftgemäß leben",
+          "explanation": "Der vernunftbegabte Mensch richtet sein Handeln an einer umfassenderen Ordnung aus."
+        },
+        {
+          "label": "Ordne den Befund zu. Gut",
+          "before": "honestum",
+          "after": "",
+          "options": [
+            "wirtschaftlich ertragreich",
+            "sittlich gut"
+          ],
+          "answer": "sittlich gut",
+          "explanation": "Den moralischen Wert bestimmt bei den Stoikern die Tugend."
+        },
+        {
+          "label": "Ordne den Befund zu. Äußere Güter",
+          "before": "Gesundheit",
+          "after": "",
+          "options": [
+            "vorzugswürdig",
+            "das einzige wahre Gut"
+          ],
+          "answer": "vorzugswürdig",
+          "explanation": "Gesundheit kann vorzugswürdig sein und ist kein Maß für Tugend."
+        }
+      ]
+    },
+    "workedExample": "Solum in bonis ducitur lässt sich mit „wird allein zu den Gütern gerechnet“ übertragen. Wer bei einer Niederlage fair bleibt, kann damit tugendhaft handeln. Der unerwünschte Ausgang ändert den moralischen Wert der Entscheidung nicht."
+  },
+  {
+    "id": "l12-cicero-pflichten",
+    "stage": "denken",
+    "title": "Kann Unrecht wirklich nützen?",
+    "skill": "Ciceros Unterschied zwischen wahrem und scheinbarem Nutzen erklären",
+    "bindings": [
+      "ga-1.1-09",
+      "ea-1.1-13"
+    ],
+    "paragraphs": [
+      "Cicero richtet De officiis im Jahr 44 v. Chr. an seinen Sohn Marcus. In Buch 3 prüft er den scheinbaren Konflikt zwischen moralisch richtigem Handeln und persönlichem Vorteil.",
+      "Der Gewinn kann eintreten. Ob er wahrhaft nützlich ist, beurteilt Cicero aber auch nach Gerechtigkeit und der Verbundenheit der Menschen. Das macht die Doppelung von utile und esse utile putes sichtbar."
+    ],
+    "material": "Maneat ergo, quod turpe sit, id numquam esse utile, ne tum quidem, cum id, quod utile esse putes, adipiscare.",
+    "materialLabel": "Cicero, De officiis 3,49 · Auszug",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "off3",
+      "ga",
+      "ea"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Kann Unrecht wirklich nützen?",
+      "caption": "Wähle einen Textbefund und sieh dir seine Funktion an.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Erscheinung",
+          "badge": "utile putes",
+          "detail": "Eine Person kann den Gewinn für nützlich halten."
+        },
+        {
+          "id": "part-2",
+          "label": "Prüfung",
+          "badge": "turpe",
+          "detail": "Eine ungerechte Handlung bleibt moralisch verwerflich."
+        },
+        {
+          "id": "part-3",
+          "label": "Urteil",
+          "badge": "numquam utile",
+          "detail": "Das Verwerfliche schließt nach Cicero wahren Nutzen aus."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Wie löst Cicero in De officiis den scheinbaren Konflikt zwischen honestum und utile?",
+      "answer": "Wahrer Nutzen ist mit sittlich gutem Handeln vereinbar; Verwerfliches kann nie wahrhaft nützen.",
+      "wrong": [
+        "Ein genügend großer Gewinn macht auch eine ungerechte Handlung sittlich gut.",
+        "Nutzen und sittliche Güte schließen sich grundsätzlich aus."
+      ],
+      "hint": "Prüfe den Text und die drei Befunde in der Entdeckerwerkstatt.",
+      "explanation": "Cicero bestreitet wahren Nutzen für das moralisch Verwerfliche, selbst wenn der erhoffte Gewinn eintritt."
+    },
+    "takeaway": "Prüfe einen Vorteil am honestum. Wenn seine Erlangung Gerechtigkeit oder Vertrauen verletzt, ist er nach Cicero nur scheinbar nützlich.",
+    "practice": [
+      {
+        "prompt": "Welches Adjektiv bezeichnet das moralisch Verwerfliche?",
+        "answers": [
+          "turpe"
+        ],
+        "hint": "Der erste Relativsatz benennt es.",
+        "feedback": "Richtig: turpe."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze den Ausschnitt und erkläre, woran du den scheinbaren Nutzen erkennst.",
+        "model": "„Es bleibe also dabei, dass Verwerfliches niemals nützlich ist, auch dann nicht, wenn du erreichst, was du für nützlich hältst.“ Putes markiert den subjektiven Eindruck.",
+        "criteria": [
+          "quod … id",
+          "ne tum quidem",
+          "putes als subjektive Einschätzung"
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Eine Verkäuferin kennt einen versteckten Mangel. Prüfe mit Ciceros Maßstab, weshalb Verschweigen auch bei einem erfolgreichen Verkauf keine gute Entscheidung ist.",
+        "model": "Das Verschweigen bringt einen unmittelbaren Preisvorteil. Es untergräbt jedoch Vertrauen und faire Gemeinschaft. Nach Ciceros Gegenüberstellung von turpe und utile ist der Preisvorteil darum nur scheinbar wirklicher Nutzen.",
+        "criteria": [
+          "konkreter Vorteil",
+          "Gerechtigkeit und Vertrauen",
+          "Beleg aus dem Auszug"
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Ordne den Befund zu. Erscheinung",
+          "before": "utile putes",
+          "after": "",
+          "options": [
+            "sichere Pflicht",
+            "vermeintlicher Nutzen"
+          ],
+          "answer": "vermeintlicher Nutzen",
+          "explanation": "Eine Person kann den Gewinn für nützlich halten."
+        },
+        {
+          "label": "Ordne den Befund zu. Prüfung",
+          "before": "turpe",
+          "after": "",
+          "options": [
+            "sittlich verwerflich",
+            "geschäftlich geschickt"
+          ],
+          "answer": "sittlich verwerflich",
+          "explanation": "Eine ungerechte Handlung bleibt moralisch verwerflich."
+        },
+        {
+          "label": "Ordne den Befund zu. Urteil",
+          "before": "numquam utile",
+          "after": "",
+          "options": [
+            "Nutzen bei ausbleibender Strafe",
+            "kein wahrer Nutzen"
+          ],
+          "answer": "kein wahrer Nutzen",
+          "explanation": "Das Verwerfliche schließt nach Cicero wahren Nutzen aus."
+        }
+      ]
+    },
+    "workedExample": "Cicero erzählt vor dem Auszug von Themistokles, der die Schiffe der Verbündeten heimlich verbrennen lassen will. Der Plan könnte Athen einen Vorteil bringen. Aristides lehnt ihn als unehrenhaft ab, und Athen verwirft den Plan. So prüft Cicero Nutzen an der Gerechtigkeit."
+  },
+  {
+    "id": "l12-seneca-zeit",
+    "stage": "denken",
+    "title": "Seneca fordert seine Zeit zurück",
+    "skill": "Die Sprache eines philosophischen Lehrbriefs untersuchen",
+    "bindings": [
+      "ga-1.1-01",
+      "ga-1.1-02",
+      "ga-1.1-03",
+      "ga-1.1-05",
+      "ga-1.1-10",
+      "ga-1.1-11",
+      "ga-1.1-14",
+      "ga-3-01",
+      "ea-1.1-01",
+      "ea-1.1-02",
+      "ea-1.1-03",
+      "ea-1.1-05",
+      "ea-1.1-07",
+      "ea-1.1-08",
+      "ea-1.1-14",
+      "ea-1.1-15",
+      "ea-1.1-21",
+      "ea-3-01"
+    ],
+    "paragraphs": [
+      "Seneca schreibt im frühen Prinzipat an den jüngeren Lucilius. Der persönliche Brief wird zur Anleitung, die auch ein größeres Publikum lesen kann. Aus dem Wortfeld von Besitz und Diebstahl wächst die Vorstellung von Zeit als etwas, das man zurückfordert.",
+      "Danach unterscheidet Seneca offenen Entzug, unbemerkten Verlust und bloßes Verstreichen. Prüfe im Original, wie die Anapher quaedam den Gedankengang gliedert."
+    ],
+    "material": "Ita fac, mi Lucili: vindica te tibi, et tempus quod adhuc aut auferebatur aut subripiebatur aut excidebat collige et serva. Persuade tibi hoc sic esse ut scribo: quaedam tempora eripiuntur nobis, quaedam subducuntur, quaedam effluunt.",
+    "materialLabel": "Seneca, Epistulae morales 1,1 · Auszug",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "sen1",
+      "ga",
+      "ea"
+    ],
+    "diagram": {
+      "kind": "flow",
+      "title": "Seneca fordert seine Zeit zurück",
+      "caption": "Wähle einen Textbefund und sieh dir seine Funktion an.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Ansprache",
+          "badge": "mi Lucili",
+          "detail": "Die Anrede erzeugt Nähe und rahmt die folgenden Imperative."
+        },
+        {
+          "id": "part-2",
+          "label": "Rückforderung",
+          "badge": "vindica te tibi",
+          "detail": "Das Bild stammt aus dem Feld von Anspruch und Besitz."
+        },
+        {
+          "id": "part-3",
+          "label": "Zeitverluste",
+          "badge": "quaedam",
+          "detail": "Die Wiederholung gliedert drei Arten von Verlust."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Welche Funktion hat die Wiederholung quaedam?",
+      "answer": "Sie macht drei Weisen des Zeitverlusts als Reihe erkennbar.",
+      "wrong": [
+        "Sie benennt drei verschiedene Besitzer derselben Uhr.",
+        "Sie trennt eine Anrede an Lucilius von einer Antwort des Lucilius."
+      ],
+      "hint": "Prüfe den Text und die drei Befunde in der Entdeckerwerkstatt.",
+      "explanation": "Jede Wiederholung setzt einen neuen Fall ein: Entzug, Entwendung, Verstreichen."
+    },
+    "takeaway": "Senecas Lehrbrief verbindet persönliche Ansprache, kurze Aufforderungen und anschauliche Bilder. Lies diese Formen als Mittel, mit denen er Lucilius zur Selbstprüfung bringt.",
+    "practice": [
+      {
+        "prompt": "Welche Verbform heißt hier „bewahre“?",
+        "answers": [
+          "serva"
+        ],
+        "hint": "Sie steht unmittelbar nach collige et.",
+        "feedback": "Richtig: serva."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze vindica te tibi und erläutere, warum „Nimm dein Leben selbst in die Hand“ zugleich treffend und weniger bildhaft ist.",
+        "model": "„Fordere dich für dich selbst zurück.“ Die freiere Übertragung bewahrt die Selbstbestimmung, verliert aber den Besitz- und Rechtsklang von vindicare.",
+        "criteria": [
+          "te und tibi",
+          "Kernaussage",
+          "Grenze der freien Übertragung"
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Schreibe einen kurzen Lehrbrief über verloren gegangene Aufmerksamkeit. Übernimm ein Stilmittel und erläutere anschließend die Übertragung.",
+        "model": "„Einiges raubt dir der Lärm, einiges stiehlt dir die nächste Nachricht, einiges verrinnt beim Warten.“ Die Anapher ordnet Verluste und macht die Diagnose merkbar. Ich trenne Störung von eigener Gewohnheit.",
+        "criteria": [
+          "erkennbares Vorbild",
+          "drei unterscheidbare Beispiele",
+          "erläuterte Wirkung"
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Ordne den Befund zu. Ansprache",
+          "before": "mi Lucili",
+          "after": "",
+          "options": [
+            "persönlicher Lehrbrief",
+            "öffentlicher Gesetzestext"
+          ],
+          "answer": "persönlicher Lehrbrief",
+          "explanation": "Die Anrede erzeugt Nähe und rahmt die folgenden Imperative."
+        },
+        {
+          "label": "Ordne den Befund zu. Rückforderung",
+          "before": "vindica te tibi",
+          "after": "",
+          "options": [
+            "dich vor Gericht verteidigen",
+            "dich selbst zurückfordern"
+          ],
+          "answer": "dich selbst zurückfordern",
+          "explanation": "Das Bild stammt aus dem Feld von Anspruch und Besitz."
+        },
+        {
+          "label": "Ordne den Befund zu. Zeitverluste",
+          "before": "quaedam",
+          "after": "",
+          "options": [
+            "Anapher",
+            "Chiasmus"
+          ],
+          "answer": "Anapher",
+          "explanation": "Die Wiederholung gliedert drei Arten von Verlust."
+        }
+      ]
+    },
+    "workedExample": "In collige et serva („sammle und bewahre“) stehen zwei Imperative nebeneinander. Das Objekt tempus macht Zeit zum Gegenstand, den Lucilius gleichsam einsammelt und schützt. So übersetzt Seneca ein abstraktes Problem in eine Handlung."
+  },
+  {
+    "id": "l12-seneca-menschenbild",
+    "stage": "denken",
+    "title": "Menschenwürde und Unfreiheit bei Seneca",
+    "skill": "An einem Brief geteiltes Menschsein und römische Unfreiheit einordnen",
+    "bindings": [
+      "ga-1.1-01",
+      "ga-1.1-03",
+      "ga-1.1-04",
+      "ga-1.1-07",
+      "ga-1.1-10",
+      "ga-1.1-14",
+      "ea-1.1-01",
+      "ea-1.1-03",
+      "ea-1.1-06",
+      "ea-1.1-10",
+      "ea-1.1-14",
+      "ea-1.1-21"
+    ],
+    "paragraphs": [
+      "Seneca setzt im Brief die gängige Bezeichnung servi viermal gegen neue Bezeichnungen. Der Einwand des Gesprächspartners wird von immo korrigiert. Der Schlusssatz begründet das Gegenbild: Fortuna hat Macht über beide Seiten.",
+      "Die Stelle kritisiert den Umgang mit versklavten Menschen. Die Abschaffung der Institution fordert Seneca hier nicht. Prüfe diese Spannung zwischen ethischem Anspruch und sozialer Praxis."
+    ],
+    "material": "Servi sunt. Immo homines. Servi sunt. Immo contubernales. Servi sunt. Immo humiles amici. Servi sunt. Immo conservi, si cogitaveris tantundem in utrosque licere fortunae.",
+    "materialLabel": "Seneca, Epistulae morales 47,1 · Auszug",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "sen47",
+      "ga",
+      "ea"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Menschenwürde und Unfreiheit bei Seneca",
+      "caption": "Wähle einen Textbefund und sieh dir seine Funktion an.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Etikett",
+          "badge": "servi sunt",
+          "detail": "Die Wiederholung inszeniert den Einwand einer anderen Stimme."
+        },
+        {
+          "id": "part-2",
+          "label": "Korrektur",
+          "badge": "immo homines",
+          "detail": "Immo rückt geteiltes Menschsein ins Zentrum."
+        },
+        {
+          "id": "part-3",
+          "label": "Begründung",
+          "badge": "utrosque",
+          "detail": "Fortuna kann beide Seiten treffen; das relativiert den Rang."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Welche Wirkung hat der Wechsel servi sunt / immo?",
+      "answer": "Der Brief inszeniert Einwand und wiederholte Korrektur.",
+      "wrong": [
+        "Der Brief stellt zwei Zeitformen desselben Satzes vor.",
+        "Der Brief erklärt, dass Fortuna nur Freie trifft."
+      ],
+      "hint": "Prüfe den Text und die drei Befunde in der Entdeckerwerkstatt.",
+      "explanation": "Immo baut die Gegenrede auf; utrosque bindet die Folgerung an beide Seiten."
+    },
+    "takeaway": "In Senecas Brief verändert eine neue Bezeichnung die moralische Sicht auf dieselben Menschen. Halte den Rechtsstatus und die ethische Bewertung auseinander.",
+    "practice": [
+      {
+        "prompt": "Welches lateinische Wort korrigiert die vorangegangene Aussage?",
+        "answers": [
+          "immo"
+        ],
+        "hint": "Es eröffnet jeweils Senecas Gegenrede.",
+        "feedback": "Richtig: immo."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze Immo conservi, si cogitaveris … und deute conservi.",
+        "model": "„Vielmehr Mitsklaven, wenn du bedenkst, dass Fortuna über beide gleich viel Macht hat.“ Conservi überträgt Abhängigkeit auf beide Gruppen.",
+        "criteria": [
+          "Bedingung",
+          "utrosque auflösen",
+          "metaphorische Pointe"
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Vergleiche die moralische Haltung des Briefs mit einem heutigen Begriff gleicher Würde. Zeige eine Annäherung und eine Grenze.",
+        "model": "Seneca erinnert an gemeinsames Menschsein unabhängig vom Rang. Das nähert sich der heutigen Idee gleicher Würde. Diese umfasst aber gleiche Rechte, während der Brief hier die institutionelle Versklavung voraussetzt.",
+        "criteria": [
+          "Textbeleg",
+          "konkrete Gemeinsamkeit",
+          "historische Grenze"
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Ordne den Befund zu. Etikett",
+          "before": "servi sunt",
+          "after": "",
+          "options": [
+            "grammatische Zeitstufe",
+            "sozialer Rechtsstatus"
+          ],
+          "answer": "sozialer Rechtsstatus",
+          "explanation": "Die Wiederholung inszeniert den Einwand einer anderen Stimme."
+        },
+        {
+          "label": "Ordne den Befund zu. Korrektur",
+          "before": "immo homines",
+          "after": "",
+          "options": [
+            "„vielmehr Menschen“",
+            "„vielleicht Menschen“"
+          ],
+          "answer": "„vielmehr Menschen“",
+          "explanation": "Immo rückt geteiltes Menschsein ins Zentrum."
+        },
+        {
+          "label": "Ordne den Befund zu. Begründung",
+          "before": "utrosque",
+          "after": "",
+          "options": [
+            "ausschließlich die Herren",
+            "beide Gruppen"
+          ],
+          "answer": "beide Gruppen",
+          "explanation": "Fortuna kann beide Seiten treffen; das relativiert den Rang."
+        }
+      ]
+    },
+    "workedExample": "Contubernales („Hausgenossen“) nennt dieselben Menschen wie servi, rückt aber das Zusammenleben in den Vordergrund. Conservi („Mitsklaven“) greift noch weiter. Die Macht der Fortuna bindet auch die freien Herren in eine gemeinsame Abhängigkeit ein."
+  },
+  {
+    "id": "l12-lukrez-natur",
+    "stage": "denken",
+    "title": "Lukrez erklärt die Natur ohne Göttereingriff",
+    "skill": "Epikureische Physik mit dem Umgang mit Furcht verbinden",
+    "bindings": [
+      "ea-1.1-01",
+      "ea-1.1-02",
+      "ea-1.1-08",
+      "ea-1.1-09",
+      "ea-1.1-10",
+      "ea-1.1-11",
+      "ea-1.1-14",
+      "ea-1.1-19",
+      "ea-1.1-20"
+    ],
+    "paragraphs": [
+      "Lukrez vermittelt Epikurs Naturlehre im lateinischen Lehrgedicht. Körper bestehen aus Atomen und bewegen sich im Leeren. Wenn Erscheinungen natürliche Ursachen haben, braucht man sie nicht als Strafe oder Eingriff von Göttern zu fürchten.",
+      "Das Gedicht bestreitet damit göttliche Einwirkung auf die Natur. Die Existenz von Göttern ist eine andere Frage."
+    ],
+    "material": "principium cuius hinc nobis exordia sumet, nullam rem e nihilo gigni divinitus umquam.",
+    "materialLabel": "Lukrez, De rerum natura 1,149–150 · Auszug",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "lucr1",
+      "ea"
+    ],
+    "diagram": {
+      "kind": "flow",
+      "title": "Lukrez erklärt die Natur ohne Göttereingriff",
+      "caption": "Wähle einen Textbefund und sieh dir seine Funktion an.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Erklärung",
+          "badge": "e nihilo",
+          "detail": "Materie entsteht nicht aus dem Nichts."
+        },
+        {
+          "id": "part-2",
+          "label": "Folgerung",
+          "badge": "divinitus",
+          "detail": "Die Erklärung setzt keinen göttlichen Eingriff voraus."
+        },
+        {
+          "id": "part-3",
+          "label": "Ethik",
+          "badge": "Furcht abbauen",
+          "detail": "Einsicht in Naturursachen ermöglicht größere seelische Ruhe."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Warum hat die Physik bei Lukrez einen ethischen Zweck?",
+      "answer": "Natürliche Ursachen können Angst vor göttlicher Strafe abbauen.",
+      "wrong": [
+        "Natürliche Ursachen beweisen, dass Furcht immer vernünftig ist.",
+        "Natürliche Ursachen führen zu stoischer Pflichterfüllung als einzigem Gut."
+      ],
+      "hint": "Prüfe den Text und die drei Befunde in der Entdeckerwerkstatt.",
+      "explanation": "Der Wechsel von göttlicher zu natürlicher Erklärung verändert den Umgang mit Unbekanntem."
+    },
+    "takeaway": "Lukrez verbindet Physik und Ethik. Wer natürliche Ursachen versteht, hat einen Grund weniger, ein Ereignis als Drohung der Götter zu deuten.",
+    "practice": [
+      {
+        "prompt": "Wie heißt das lateinische Adverb „durch göttliches Wirken“?",
+        "answers": [
+          "divinitus"
+        ],
+        "hint": "Es steht vor umquam.",
+        "feedback": "Richtig: divinitus."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze nullam rem e nihilo gigni divinitus umquam und erkläre, was in der Aussage verneint ist.",
+        "model": "„Niemals wird irgendein Ding durch göttliches Wirken aus dem Nichts erzeugt.“ Das verneint diese Art der Entstehung. Über die Existenz von Göttern entscheidet der Vers nicht.",
+        "criteria": [
+          "AcI als Aussage",
+          "e nihilo",
+          "Reichweite der Verneinung"
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Vergleiche Lukrez’ Erklärung einer Furcht mit der stoischen Naturauffassung. Welcher Unterschied bleibt trotz des gemeinsamen Bezugs zur Natur?",
+        "model": "Lukrez ersetzt den vermuteten Eingriff durch materielle Vorgänge. In der Stoa bezeichnet Natur auch eine vernünftig geordnete Welt, an deren Vernunft sich Handeln ausrichtet. Beide machen Naturerkenntnis für Lebensführung relevant, begründen sie verschieden.",
+        "criteria": [
+          "epikureischer Materialismus",
+          "stoische Ordnung",
+          "gemeinsame praktische Frage"
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Ordne den Befund zu. Erklärung",
+          "before": "e nihilo",
+          "after": "",
+          "options": [
+            "natürliche Ursachen",
+            "Schöpfung aus dem Nichts"
+          ],
+          "answer": "natürliche Ursachen",
+          "explanation": "Materie entsteht nicht aus dem Nichts."
+        },
+        {
+          "label": "Ordne den Befund zu. Folgerung",
+          "before": "divinitus",
+          "after": "",
+          "options": [
+            "jede Naturerscheinung ist ein Zeichen",
+            "keine Einwirkung der Götter"
+          ],
+          "answer": "keine Einwirkung der Götter",
+          "explanation": "Die Erklärung setzt keinen göttlichen Eingriff voraus."
+        },
+        {
+          "label": "Ordne den Befund zu. Ethik",
+          "before": "Furcht abbauen",
+          "after": "",
+          "options": [
+            "weniger Aberglauben",
+            "mehr Angst vor Zeichen"
+          ],
+          "answer": "weniger Aberglauben",
+          "explanation": "Einsicht in Naturursachen ermöglicht größere seelische Ruhe."
+        }
+      ]
+    },
+    "elevated": true,
+    "workedExample": "Ein Blitz wirkt bedrohlich, wenn man ihn für eine Strafe hält. Lukrez sucht für Wettererscheinungen natürliche Erklärungen. Diese Suche nimmt dem Ereignis in seiner Argumentation den Charakter einer persönlichen Warnung der Götter."
+  },
+  {
+    "id": "l12-lukrez-hexameter",
+    "stage": "denken",
+    "title": "Lukrez lehrt im Hexameter",
+    "skill": "Elisionen markieren und den Rhythmus eines Hexameters deuten",
+    "bindings": [
+      "ea-1.1-03",
+      "ea-1.1-04",
+      "ea-1.1-05",
+      "ea-1.1-06",
+      "ea-1.1-07",
+      "ea-1.2-04",
+      "ea-1.2-05"
+    ],
+    "paragraphs": [
+      "Der Hexameter gliedert den Beginn der Szene, in der Epikur sich gegen die bedrückende religio erhebt. Hū mā / n(a) an t(e) o cu / lōs foē / dē cum / vī ta ia / cē ret zeigt zwei Elisionen und drei Spondeen. Cum eröffnet den Hintergrundsatz.",
+      "Die langen Füße können den Eindruck der Last unterstützen. Begründe diese Lesart zusammen mit foede und iaceret."
+    ],
+    "material": "Humana ante oculos foede cum vita iaceret",
+    "materialLabel": "Lukrez, De rerum natura 1,62 · Auszug",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "lucr1",
+      "ea"
+    ],
+    "diagram": {
+      "kind": "flow",
+      "title": "Lukrez lehrt im Hexameter",
+      "caption": "Wähle einen Textbefund und sieh dir seine Funktion an.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Verschleifen",
+          "badge": "human(a) ant(e) oculos",
+          "detail": "Die auslautenden Vokale zählen vor dem Vokalanlaut nicht separat."
+        },
+        {
+          "id": "part-2",
+          "label": "Gliedern",
+          "badge": "— — / — ◡ ◡",
+          "detail": "Die ersten vier Füße können Spondeus oder Daktylus sein."
+        },
+        {
+          "id": "part-3",
+          "label": "Deuten",
+          "badge": "foede iaceret",
+          "detail": "„Hässlich daniederlag“ verbindet Rhythmus und Bild der Bedrängnis."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "la",
+      "question": "Wo elidierst du zweimal?",
+      "answer": "humana ante oculos",
+      "wrong": [
+        "oculos foede cum",
+        "cum vita iaceret"
+      ],
+      "hint": "Prüfe den Text und die drei Befunde in der Entdeckerwerkstatt.",
+      "explanation": "Die Endvokale von humana und ante treffen auf vokalische Anlaute."
+    },
+    "takeaway": "Skandiere zuerst nach Silbenquantität und Elision. Deute den Rhythmus anschließend zusammen mit dem Wortlaut und dem Verlauf der Szene.",
+    "practice": [
+      {
+        "prompt": "Wie heißt ein Fuß mit zwei langen Silben?",
+        "answers": [
+          "Spondeus"
+        ],
+        "hint": "Er steht im Schema als — —.",
+        "feedback": "Richtig: Spondeus."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Markiere beide Elisionen und skandiere den Vers bis zum Schluss. Lies ihn dann laut.",
+        "model": "Hū mā / n(a) an t(e) o cu / lōs foē / dē cum / vī ta ia / cē ret. Im fünften Fuß hat ia konsonantisches i; die Endsilbe bleibt metrisch frei.",
+        "criteria": [
+          "beide Verschleifungen",
+          "sechs Füße",
+          "Schlussfuß"
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Die Übersetzungen „erbärmlich darniederlag“ und „schändlich am Boden lag“ setzen andere Akzente. Vergleiche sie anhand von foede, iaceret und Rhythmus.",
+        "model": "„Erbärmlich“ betont den Zustand der Menschen, „schändlich“ stärker seine Bewertung. „Am Boden lag“ ist direkter als das gehobene „daniederlag“. Der lateinische schwere Rhythmus kann beide stützen, wird im Deutschen aber nicht automatisch erhalten.",
+        "criteria": [
+          "zwei Wortbelege",
+          "Unterschied im Register",
+          "eine metrische Grenze"
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Ordne den Befund zu. Verschleifen",
+          "before": "human(a) ant(e) oculos",
+          "after": "",
+          "options": [
+            "ein Hiatus",
+            "zwei Elisionen"
+          ],
+          "answer": "zwei Elisionen",
+          "explanation": "Die auslautenden Vokale zählen vor dem Vokalanlaut nicht separat."
+        },
+        {
+          "label": "Ordne den Befund zu. Gliedern",
+          "before": "— — / — ◡ ◡",
+          "after": "",
+          "options": [
+            "Spondeus und Daktylus",
+            "Jambus und Trochäus"
+          ],
+          "answer": "Spondeus und Daktylus",
+          "explanation": "Die ersten vier Füße können Spondeus oder Daktylus sein."
+        },
+        {
+          "label": "Ordne den Befund zu. Deuten",
+          "before": "foede iaceret",
+          "after": "",
+          "options": [
+            "ausgelassener Jubel",
+            "gedrückte Schwere"
+          ],
+          "answer": "gedrückte Schwere",
+          "explanation": "„Hässlich daniederlag“ verbindet Rhythmus und Bild der Bedrängnis."
+        }
+      ]
+    },
+    "elevated": true,
+    "workedExample": "Im ersten Fuß hū mā bilden zwei Längen einen Spondeus. Im zweiten Fuß verschleifen die Endvokale von humana und ante. Zusammen mit foede („erbärmlich“) und iaceret („lag danieder“) können die drei Spondeen der Zeile die Vorstellung von Schwere unterstützen."
+  },
+  {
+    "id": "l12-horaz-carpe",
+    "stage": "denken",
+    "title": "Horaz beschränkt die Erwartung",
+    "skill": "Die Bildsprache von Horaz auf antike Lebenshaltungen beziehen",
+    "bindings": [
+      "ea-1.1-22"
+    ],
+    "paragraphs": [
+      "Ode 1,11 spricht Leuconoe an. Im Schluss verwandelt Horaz die Begrenzung der Zeit in konkrete Bilder: Wein klären, Hoffnung zurückschneiden, den Tag pflücken.",
+      "Das kann man mit epikureischer Konzentration auf greifbare Gegenwart verbinden. Die lyrische Aufforderung bleibt gegenüber einer systematischen Lehre eigenständig."
+    ],
+    "material": "vina liques et spatio brevi spem longam reseces. dum loquimur, fugerit invida aetas: carpe diem, quam minimum credula postero.",
+    "materialLabel": "Horaz, Carmina 1,11,6–8 · Auszug",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "horo1",
+      "ea"
+    ],
+    "diagram": {
+      "kind": "sequence",
+      "title": "Horaz beschränkt die Erwartung",
+      "caption": "Wähle einen Textbefund und sieh dir seine Funktion an.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Maß",
+          "badge": "spatio brevi",
+          "detail": "Der knappe Zeitraum steht in Spannung zu spem longam."
+        },
+        {
+          "id": "part-2",
+          "label": "Zeitdruck",
+          "badge": "fugerit",
+          "detail": "Futur II lässt die Zeit beim Reden schon entwichen sein."
+        },
+        {
+          "id": "part-3",
+          "label": "Imperativ",
+          "badge": "carpe diem",
+          "detail": "Carpere meint etwa pflücken; der Tag wird bildlich greifbar."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Warum ist „Pflücke den Tag“ eine tragfähige Übersetzung?",
+      "answer": "Sie erhält das konkrete Bild von carpere.",
+      "wrong": [
+        "Sie gibt fugerit als Futur II wieder.",
+        "Sie ersetzt spem longam durch dieselbe Metapher."
+      ],
+      "hint": "Prüfe den Text und die drei Befunde in der Entdeckerwerkstatt.",
+      "explanation": "Carpe ist ein Imperativ; das Pflücken beschreibt, was du mit dem begrenzten Heute tun kannst."
+    },
+    "takeaway": "Untersuche bei Horaz, wie konkrete Tätigkeiten eine philosophische Haltung erfahrbar machen. Ein Bild kann an philosophisches Denken erinnern und zugleich zur Eigenart einer Ode gehören.",
+    "practice": [
+      {
+        "prompt": "Welches Wort steht semantisch im Gegensatz zu brevi?",
+        "answers": [
+          "longam"
+        ],
+        "hint": "Es bestimmt spem.",
+        "feedback": "Richtig: longam."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze spatio brevi spem longam reseces und erkläre die Bildwahl.",
+        "model": "„Beschneide bei kurzer Zeitspanne die weitreichende Hoffnung.“ Das Verb resecare macht das Begrenzen als konkreten Schnitt anschaulich.",
+        "criteria": [
+          "Gegensatz von brevi und longam",
+          "passende Aufforderung",
+          "Funktion des Bildes"
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Vergleiche Horaz’ Umgang mit der Zeit mit Seneca, Ep. 1. Was entsteht aus Ode, was aus Lehrbrief?",
+        "model": "Horaz verdichtet den Rat in Weinstock- und Erntesprache, Seneca veranschaulicht verlorene Zeit durch Besitz und Entwendung. Beide sprechen direkt an. Der Brief gliedert Ursachen, während die Ode den Augenblick pointiert.",
+        "criteria": [
+          "Beleg bei beiden",
+          "gemeinsamer Gedanke",
+          "Gattungsunterschied"
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Ordne den Befund zu. Maß",
+          "before": "spatio brevi",
+          "after": "",
+          "options": [
+            "Gegensatz kurz und lang",
+            "Beschreibung eines langen Festes"
+          ],
+          "answer": "Gegensatz kurz und lang",
+          "explanation": "Der knappe Zeitraum steht in Spannung zu spem longam."
+        },
+        {
+          "label": "Ordne den Befund zu. Zeitdruck",
+          "before": "fugerit",
+          "after": "",
+          "options": [
+            "abgeschlossene Vergangenheit",
+            "vollendete Zukunft"
+          ],
+          "answer": "vollendete Zukunft",
+          "explanation": "Futur II lässt die Zeit beim Reden schon entwichen sein."
+        },
+        {
+          "label": "Ordne den Befund zu. Imperativ",
+          "before": "carpe diem",
+          "after": "",
+          "options": [
+            "den Tag nutzen",
+            "den Tag zählen"
+          ],
+          "answer": "den Tag nutzen",
+          "explanation": "Carpere meint etwa pflücken; der Tag wird bildlich greifbar."
+        }
+      ]
+    },
+    "elevated": true,
+    "workedExample": "Spem longam reseces verbindet die Erwartung mit einem Schnitt. Horaz spricht sinngemäß davon, eine zu weit reichende Hoffnung zurückzuschneiden. Das vertraute Bild macht Selbstbegrenzung als etwas sichtbar, das Leuconoe selbst tun kann."
+  }
+]
