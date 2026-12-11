@@ -40,9 +40,9 @@ explicit disposition.
 
 | Card suffix | Topic | Disposition |
 | --- | --- | --- |
-| J01 | Missing recursive base case and stack overflow | C, keep active |
+| J01 | Missing recursive base case and stack overflow | Approved Grade 12 transfer |
 | J02 | Compound recursion, call stack, factorial and complexity | C, keep active |
-| J03 | Stack and LIFO retrieval | C, keep active |
+| J03 | Stack and LIFO retrieval | Approved Grade 12 transfer |
 | J04 | Compound list, stack, queue, tree and traversal exercise | C, keep active |
 
 The [Grade 9 review](informatik-gymnasium-9-coverage.md) already recorded all cards of the
@@ -56,5 +56,6 @@ exercise. Both are compound prompts that also retrieve normal forms, aggregates 
 transaction semantics beyond this package. The grade-11 algorithms tile requires
 graph or sorting knowledge beyond this package.
 
-The initial cell carries 0 A, 0 B and 4 C for the audited grade-10 tile.
-It declares no replacement or retirement of any legacy item.
+The [Grade 12 mapping](../informatik-gymnasium-12/replaces-de-by.json) owns the
+approved J01 and J03 transfers. Grade 10 retains J02 and J04 as category C
+and leaves both compound prompts active.
