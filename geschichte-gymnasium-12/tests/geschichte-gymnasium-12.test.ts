@@ -182,16 +182,26 @@ describe("ZAM export", () => {
     }
   });
 
-  it("has two reviewable migration candidates and no live migration instructions", () => {
-    expect(mapping.approved).toBeNull();
+  it("declares exactly the two approved card replacements", () => {
+    expect(mapping.status).toBe("approved");
+    expect(mapping.approved).toMatch(/^\d{4}-\d{2}-\d{2}$/);
     expect(mapping.rows).toHaveLength(4);
     expect(mapping.rows.map((row) => row.category)).toEqual(["A", "C", "A", "C"]);
-    for (const row of mapping.rows.filter((row) => row.category === "A")) {
-      expect(items.filter((item) => item.slug === row.academy_slug)).toHaveLength(1);
-    }
-    for (const record of [cell, ...cell.atoms, ...items]) {
-      expect(record).not.toHaveProperty("replaces");
-      expect(record).not.toHaveProperty("retired_items");
-    }
+    const bySlug = new Map(items.map((item) => [item.slug, item]));
+    const approved = mapping.rows.filter((row) => row.action === "replace").map((row) => {
+      expect(row.category).toBe("A");
+      expect(row.academy_slug).not.toBeNull();
+      const successor = bySlug.get(row.academy_slug!);
+      expect(successor).toHaveProperty("replaces", [row.de_by_id]);
+      return [row.de_by_id, successor?.id];
+    });
+    const replacements = items.flatMap((item) =>
+      "replaces" in item && Array.isArray(item.replaces)
+        ? item.replaces.map((oldId: string) => [oldId, item.id])
+        : [],
+    );
+    expect(replacements).toEqual(approved);
+    for (const record of [cell, ...cell.atoms]) expect(record).not.toHaveProperty("replaces");
+    for (const record of [cell, ...cell.atoms, ...items]) expect(record).not.toHaveProperty("retired_items");
   });
 });

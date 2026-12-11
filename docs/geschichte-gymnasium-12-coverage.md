@@ -40,19 +40,23 @@ orders and European integration.
 
 ## Legacy practice items
 
-[The proposal](../geschichte-gymnasium-12/replaces-de-by.json) inventories
+[The approved mapping](../geschichte-gymnasium-12/replaces-de-by.json) inventories
 all four cards in the legacy Grade 12 Weimar, National Socialism and Shoa
 cell. Its byte-exact fixture comes from the ZAM commit recorded in the
-proposal. It proposes two A successors: the three Weimar constitutional
-provisions and the majority and dissent in the vote on the Enabling Act.
-The two extended multi-part cards remain C/keep-active. Approval is pending.
+mapping. Thomas approved the two A replacements on 2026-12-11. The
+replacements carry the histories for the three Weimar constitutional
+provisions (J01) and the Enabling Act vote (J03). Both extended multi-part
+cards (J02 and J04) stay active. The migration check uses disposable
+libraries to verify review history, scheduling, repeat installation, and
+rollback when a learner already holds both cards.
 
 The Grade 11 Imperial Germany cell has already been inventoried by
 [Grade 8 History](../geschichte-gymnasium-8/replaces-de-by.json). The
 postwar Grade 13 cell has an approved mapping in
 [FOS Grade 11 History](../geschichte-fos-11/replaces-de-by.json). This
-package does not claim either cell. The new tile declares no `replaces`
-or `retired_items`.
+package applies the two item-level replacements only to its Grade 12
+legacy cell. The Grade 8 History and FOS Grade 11 History mappings retain
+ownership of their existing entries.
 
 [gA curriculum]: https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/geschichte/grundlegend
 [eA curriculum]: https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/geschichte/erhoeht
