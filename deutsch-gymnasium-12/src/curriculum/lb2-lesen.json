@@ -3564,7 +3564,7 @@
 			"Die Sachtextanalyse erschließt einen pragmatischen Text über das Zusammenspiel von Textsorte, Adressat, Intention, Argumentation und sprachlich-stilistischer Gestaltung. Du rekonstruierst Thesen, Argumente und Belege und zeigst, wie die Mittel die Wirkung auf genau dieses Publikum verstärken. Ein Mittel ist nicht an sich wirksam, sondern weil es zur Absicht und zum Adressaten passt. Gerade historische Flugschriften machen das sichtbar: Sie wählen Zahlen, Bilder und Sprache für ein bestimmtes, oft wenig gebildetes Publikum.",
 			"Beispiel: Büchners „Der Hessische Landbote“ (1834) richtet sich an die hessische Landbevölkerung. Er rechnet vor, wofür die Steuern der Bauern ausgegeben werden: für das Militär rund 0,9 Millionen Gulden, für den großherzoglichen Hof rund 0,8 Millionen, für die Landstände dagegen nur 16 000 Gulden. Die Zahlen werden mit drastischen Bildern verbunden; die Beamten erscheinen als Menschen, die „die Häute der Bauern an“ haben. Biblische Sprache und die Antithese „Friede den Hütten! Krieg den Pallästen!“ zielen auf ein christlich geprägtes Publikum; die Intention ist der Aufruf zum Widerstand gegen die Fürstenherrschaft."
 		],
-		"material": "Georg Büchner · Der Hessische Landbote (1834), Auszug:\n„Für das Militär wird bezahlt 914,820 Gulden.“\n„Für die Landstände 16,000 Gulden.“\n„Das Volk ist ihre Heerde, sie sind seine Hirten, Melker und Schinder; sie haben die Häute der Bauern an, der Raub der Armen ist in ihrem Hause.“\nLosung: „Friede den Hütten! Krieg den Pallästen!“",
+		"material": "Georg Büchner · Der Hessische Landbote (1834), Auszug:\n„Für das Militär wird bezahlt 914,820 Gulden.“\n„Für die Landstände 16,000 Gulden.“\n„Das Volk ist ihre Heerde, sie sind seine Hirten, Melker und Schinder; sie haben die Häute der Bauern an, der Raub der Armen ist in ihrem Hause.“\nLosung: „Friede den Hütten! Krieg den Pallästen!“\n\nB) Gegenwarts-Kommentar (gebautes Beispiel, zum Vergleich):\n„Die Steuerlast trifft Familien hart. Laut Statistischem Bundesamt geben Haushalte mit Kindern einen größeren Anteil ihres Einkommens für Abgaben aus als kinderlose. Allerdings finanzieren diese Abgaben Schulen und Infrastruktur, von denen Familien überproportional profitieren. Eine Reform sollte deshalb entlasten und gegenfinanzieren, statt pauschal zu kürzen.“",
 		"materialLabel": "Flugschrift-Auszug",
 		"sourceIds": [
 			"lehrplan",
@@ -3608,12 +3608,12 @@
 				]
 			},
 			"2": {
-				"prompt": "Vergleiche den Landboten mit einem heutigen Kommentar zur Steuer- und Lastenverteilung und erörtere, wie Adressat und Medium die Mittel unterscheiden.",
-				"model": "Der Landbote spricht eine christlich geprägte Landbevölkerung an und nutzt biblische Anklage, Antithese und drastische Bilder, um zum Widerstand aufzurufen. Ein heutiger Kommentar spricht eine lesegewandte Öffentlichkeit an und nutzt Belege, Statistiken und abwägende Argumentation, um zu überzeugen. Beide stellen Lastenverteilung dar, aber der Landbote emotionalisiert und appelliert an ein konkretes Publikum, der Kommentar belegt und differenziert für ein anderes. Adressat und Medium bestimmen also die Mittel; die Wirkung entsteht aus der Passung, nicht aus dem Mittel an sich.",
+				"prompt": "Vergleiche den Landboten (A) mit dem Gegenwarts-Kommentar (B) im Material und erörtere, wie Adressat und Medium die Mittel unterscheiden.",
+				"model": "Der Landbote (A) spricht eine christlich geprägte Landbevölkerung an und nutzt biblische Anklage, Antithese und drastische Bilder („Häute der Bauern“), um zum Widerstand aufzurufen. Der Gegenwarts-Kommentar (B) spricht eine lesegewandte Öffentlichkeit an: Er nennt eine Statistik (Haushalte mit Kindern zahlen einen größeren Anteil), räumt mit „Allerdings“ die Gegenleistung ein und folgert abwägend (entlasten und gegenfinanzieren). A emotionalisiert und appelliert, B belegt, räumt ein und differenziert. Adressat und Medium bestimmen die Mittel; die Wirkung entsteht aus der Passung, nicht aus dem Mittel an sich.",
 				"criteria": [
-					"Zwei Texte verglichen",
+					"Beide Materialtexte verglichen",
 					"Adressat und Medium unterschieden",
-					"Passung der Mittel begründet"
+					"Mittel an konkreten Textmerkmalen belegt"
 				]
 			}
 		},
