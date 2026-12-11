@@ -550,11 +550,11 @@ reactionLesson(GLEICHGEWICHT, {
   ),
   transfer: [
     q(
-      "In einer 0,20 mol/L Lösung einer Säure HA misst du c(H₃O⁺) = 2,0 · 10⁻³ mol/L. Berechne pK_S und den pK_B-Wert der korrespondierenden Base.",
-      "K_S = 2,0 · 10⁻⁵ mol/L, pK_S = 4,70, pK_B = 9,30.",
-      "K_S = 4,0 · 10⁻⁵ mol/L, pK_S = 3,40, pK_B = 10,60.",
-      "K_S = 2,0 · 10⁻⁵ mol/L, pK_S = 4,70, pK_B = 18,70.",
-      "Aus den Konzentrationen K_S bilden, dann pK_S = −lg(K_S) und pK_B = 14 − pK_S.",
+      "In einer 0,20 mol/L Lösung einer Säure HA misst du c(H₃O⁺) = 1,0 · 10⁻³ mol/L. Berechne pK_S und den pK_B-Wert der korrespondierenden Base.",
+      "K_S = 5,0 · 10⁻⁶ mol/L, pK_S = 5,30, pK_B = 8,70.",
+      "K_S = 1,0 · 10⁻⁵ mol/L, pK_S = 5,00, pK_B = 9,00.",
+      "K_S = 5,0 · 10⁻⁶ mol/L, pK_S = 5,30, pK_B = 19,30.",
+      "Aus den Konzentrationen K_S bilden: c(HA) = 0,20 − 0,0010 = 0,199 mol/L, K_S = 5,0 · 10⁻⁶ mol/L; dann pK_S = −lg(K_S) = 5,30 und pK_B = 14 − pK_S = 8,70.",
       "Wie hängen K_S und die Konzentrationen zusammen?",
     ),
     q(
