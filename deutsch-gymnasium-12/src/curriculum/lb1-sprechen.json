@@ -170,112 +170,113 @@
 			"1.1"
 		],
 		"paragraphs": [
-			"Gesprochene Texte wirken anders als gelesene: Tempo, Pausen, Betonung und Wiederholung lenken die Aufmerksamkeit, noch bevor du den Inhalt prüfst. Wer einen literarischen oder pragmatischen Hörtext versteht, achtet deshalb auf drei Dinge: den thematischen Zusammenhang (worüber wird gesprochen, wie hängt es zusammen?), die sprachliche Gestaltung (welche Bilder, Wiederholungen, Tonlagen?) und die Aussageabsicht (will der Text informieren, bewegen, unterhalten oder überzeugen?). Erst daraus erschließt du, was der Text eigentlich will.",
-			"Beispiel: Ein vorgetragener Kommentar beginnt mit einer persönlichen Anekdote, wiederholt eine Schlüsselphrase dreimal und endet mit einem Appell. Die Anekdote schafft Nähe, die Wiederholung verankert die Kernforderung, der Appell zeigt die persuasive Absicht. Wer das erläutert, benennt nicht nur den Inhalt, sondern erklärt, wie die Gestaltung die Absicht stützt. Strittig ist dann zu erörtern, ob die Nähe der Anekdote ein Argument ersetzt oder nur Stimmung erzeugt."
+			"Ein gespielter literarischer Hörtext erschließt sich über Klang, Rhythmus und Wiederholung, noch bevor du den Inhalt prüfst. Wer einen Hörtext versteht, hört mehrmals mit wechselndem Fokus: zuerst Thema und Grundstimmung, dann auffällige Bilder und Klangfiguren, dann den Aufbau. Danach erläuterst du Aspekte, die das Verständnis vertiefen, und erörterst, was strittig ist: Lässt der Text mehrere Deutungen zu, prüfst du, welche sich am Wortlaut am besten belegen lässt. So unterscheidest du genaue Beobachtung und Sinnbild, ohne eine Lesart vorschnell auszuschließen.",
+			"Beispiel: Rilkes „Der Panther“ zeigt ein Tier im Pariser Jardin des Plantes. Schon die erste Strophe kehrt die Perspektive um: Nicht der Panther geht an den Stäben vorbei, das „Vorübergehn der Stäbe“ macht seinen Blick müde, bis es scheint, als gäbe es „hinter tausend Stäben keine Welt“. Die zweite Strophe zeigt die gefangene Kraft im „allerkleinsten Kreise“, die dritte einen Moment der Wahrnehmung, der „im Herzen“ erlischt. Strittig ist, ob das Gedicht genaue Tierbeobachtung (Dinggedicht) oder Sinnbild eines eingeschlossenen Bewusstseins ist; eine schlüssige Erörterung zeigt, dass gerade die genaue Beobachtung die zweite Lesart trägt."
 		],
-		"material": "Kommentar zum Vorlesen (Auszug):\n„Ich erinnere mich an meinen ersten Bibliotheksausweis. Ein Stück Pappe, das mir die ganze Welt öffnete. Heute hat jedes Kind ein Smartphone und angeblich die ganze Welt in der Tasche. Aber haben wir wirklich mehr Wissen, oder nur mehr Treffer? Ich sage euch: Eine Bibliothek sortiert, ein Algorithmus bestätigt. Darum lasst uns die Bibliothek stärken, bevor wir sie brauchen.“",
+		"material": "Rainer Maria Rilke · Der Panther (Neue Gedichte), zum Vorlesen:\nIm Jardin des Plantes, Paris\n\nSein Blick ist vom Vorübergehn der Stäbe\nso müd geworden, daß er nichts mehr hält.\nIhm ist, als ob es tausend Stäbe gäbe\nund hinter tausend Stäben keine Welt.\n\nDer weiche Gang geschmeidig starker Schritte,\nder sich im allerkleinsten Kreise dreht,\nist wie ein Tanz von Kraft um eine Mitte,\nin der betäubt ein großer Wille steht.\n\nNur manchmal schiebt der Vorhang der Pupille\nsich lautlos auf –. Dann geht ein Bild hinein,\ngeht durch der Glieder angespannte Stille –\nund hört im Herzen auf zu sein.",
 		"materialLabel": "Hörtext zum Vorlesen",
 		"sourceIds": [
-			"lehrplan"
+			"lehrplan",
+			"rilke-panther"
 		],
-		"takeaway": "Erfasse bei gesprochenen Texten den thematischen Zusammenhang, die sprachliche Gestaltung und die Aussageabsicht und erörtere, wie die Gestaltung die Absicht stützt.",
+		"takeaway": "Höre literarische Hörtexte mehrmals mit wechselndem Fokus (Thema und Stimmung, Bilder und Klang, Aufbau) und erörtere strittige Deutungen am Wortlaut.",
 		"check": {
 			"wrong": "Nur den Inhalt zusammenfassen und die Gestaltung ignorieren",
 			"explanation": "Gesprochene Texte erschließt du über das Zusammenspiel von Zusammenhang, Gestaltung und Absicht; die Gestaltung ist kein Beiwerk, sondern trägt die Aussageabsicht."
 		},
 		"cases": [
 			{
-				"prompt": "Welche Funktion hat die dreimal wiederholte Schlüsselphrase im Kommentar?",
+				"prompt": "Warum kehrt die erste Strophe des „Panther“ die Perspektive um?",
 				"options": [
-					"Sie verankert die Kernforderung und lenkt die Aufmerksamkeit auf die zentrale Botschaft.",
-					"Sie zeigt, dass der Sprecher den Text nicht auswendig kann.",
-					"Sie ersetzt die fehlenden Argumente durch Lautstärke."
+					"Weil das „Vorübergehn der Stäbe“ den Blick müde macht, statt dass der Panther die Stäben aktiv passiert.",
+					"Weil der Panther die Stäben absichtlich zählt.",
+					"Weil sich die Stäben vor dem Panther bewegen."
 				],
-				"answer": "Sie verankert die Kernforderung und lenkt die Aufmerksamkeit auf die zentrale Botschaft.",
-				"feedback": "Wiederholung ist ein paraverbales Gestaltungsmittel, das eine Kernbotschaft hervorhebt und im Gedächtnis verankert."
+				"answer": "Weil das „Vorübergehn der Stäbe“ den Blick müde macht, statt dass der Panther die Stäben aktiv passiert.",
+				"feedback": "Die Umkehrung macht die Gefangenschaft zum Ausgangspunkt: Die Umwelt ermüdet den Blick, nicht umgekehrt."
 			},
 			{
-				"prompt": "Welche Aussageabsicht verfolgt der Kommentar vor allem?",
+				"prompt": "Welche Erörterung trägt die Sinnbild-Lesart am Wortlaut?",
 				"options": [
-					"Er will überzeugen und zum Handeln für die Bibliothek bewegen.",
-					"Er will neutral über Bibliotheksgeschichte informieren.",
-					"Er will ausschließlich durch eine Anekdote unterhalten."
+					"Die genaue Beobachtung der gefangenen Kraft („Tanz von Kraft um eine Mitte“) trägt die Lesart als Sinnbild eingeschlossenen Bewusstseins.",
+					"Das Gedicht ist reine Tierbeschreibung ohne jede Übertragung.",
+					"Die Sinnbild-Lesart lässt sich nur durch Rilkes Biografie belegen, nicht am Text."
 				],
-				"answer": "Er will überzeugen und zum Handeln für die Bibliothek bewegen.",
-				"feedback": "Der Appell am Ende und die wertende Gegenüberstellung von Bibliothek und Algorithmus zeigen eine persuasive, handlungsorientierte Absicht."
+				"answer": "Die genaue Beobachtung der gefangenen Kraft („Tanz von Kraft um eine Mitte“) trägt die Lesart als Sinnbild eingeschlossenen Bewusstseins.",
+				"feedback": "Gerade die präzise Dingbeobachtung liefert die Bilder, die die zweite Lesart am Wortlaut belegen."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Bitte jemanden, dir den Kommentar vorzulesen. Notiere danach den thematischen Zusammenhang, zwei Gestaltungsmittel und die Aussageabsicht und erläutere in fünf Sätzen, wie die Gestaltung die Absicht stützt.",
-				"model": "Zusammenhang: Der Kommentar stellt Bibliothek und Algorithmus als zwei Wege zum Wissen gegenüber. Gestaltung: Die persönliche Anekdote schafft Nähe, die Gegenüberstellung „sortiert“ gegen „bestätigt“ wertet. Absicht: Der Text will für die Bibliothek überzeugen. Die Anekdote macht das Thema erfahrbar, die wertende Gegenüberstellung lenkt die Zustimmung, und der Appell am Ende fordert zum Handeln auf.",
+				"prompt": "Bitte jemanden, dir den „Panther“ vorzulesen. Notiere nach jedem Hören einen anderen Fokus (Thema und Stimmung, Bilder und Klang, Aufbau) und erläutere in fünf Sätzen, wie Klang und Aufbau die Grundstimmung tragen.",
+				"model": "Erstes Hören: Thema Gefangenschaft, Grundstimmung Müdigkeit und Erstarrung. Zweites Hören: Bilder „tausend Stäbe“, „allerkleinster Kreis“, „Tanz von Kraft um eine Mitte“; der regelmäßige Jambus und Kreuzreim wirken wie ein gleichmäßiges Kreisen. Drittes Hören: drei Strophen steigern von Blick über Gang zum erlöschenden Bild. Der ruhige, geschlossene Klang trägt die Erstarrung: Die Form kreist wie der Panther, und das letzte „hört im Herzen auf zu sein“ bricht die Bewegung ab. So tragen Klang und Aufbau die Grundstimmung.",
 				"criteria": [
-					"Zusammenhang, Gestaltung und Absicht benannt",
-					"Zwei Gestaltungsmittel konkret erläutert",
-					"Wirkung der Gestaltung auf die Absicht erklärt"
+					"Drei Hör-Foki benannt",
+					"Klang und Aufbau konkret erläutert",
+					"Wirkung auf die Grundstimmung erklärt"
 				]
 			},
 			"2": {
-				"prompt": "Erörtere strittig, ob die persönliche Anekdote im Kommentar ein Argument ersetzt oder nur Stimmung erzeugt. Beziehe die Wiederholung und den Appell ein und formuliere ein begründetes Urteil.",
-				"model": "Die Anekdote erzeugt zunächst Nähe und Stimmung, sie ist kein sachliches Argument für die Überlegenheit der Bibliothek. Doch sie illustriert erfahrbar, was der Text behauptet: dass ein geordneter Zugang zur Welt bildet. Zusammen mit der Gegenüberstellung von Sortieren und Bestätigen wird sie zum Beispiel eines Arguments. Der Appell allein wäre reine Stimmung; eingebettet in die Gegenüberstellung stützt er eine begründete Position. Mein Urteil: Die Anekdote ersetzt kein Argument, aber sie macht ein Argument anschaulich.",
+				"prompt": "Erörtere strittig, ob der „Panther“ genaue Tierbeobachtung oder Sinnbild eingeschlossenen Bewusstseins ist. Belege beide Lesarten am Wortlaut und formuliere ein begründetes Urteil.",
+				"model": "Als Dinggedicht beobachtet der Text genau: der müde Blick, der geschmeidige Gang im kleinsten Kreis, der lautlose Vorhang der Pupille. Als Sinnbild gelesen zeigt er ein eingeschlossenes Bewusstsein: „hinter tausend Stäben keine Welt“, die betäubte Kraft um eine Mitte, das Bild, das im Herzen erlischt. Beide Lesarten stützen sich auf denselben Wortlaut; die genaue Beobachtung ist nicht Gegensatz, sondern Träger der Übertragung. Mein Urteil: Der Panther ist beides, und gerade die Präzision der Beobachtung macht die Sinnbild-Lesart schlüssig, statt sie zu ersetzen.",
 				"criteria": [
-					"Anekdote als Stimmung und als Beispiel geprüft",
-					"Wiederholung und Appell einbezogen",
-					"Begründetes, abgewogenes Urteil formuliert"
+					"Beide Lesarten am Wortlaut belegt",
+					"Strittigkeit ausgehalten",
+					"Begründetes Urteil zur Verbindung"
 				]
 			}
 		},
 		"visual": {
 			"kind": "comparison",
-			"title": "Drei Zugänge zum Hörtext",
+			"title": "Drei Hör-Foki",
 			"steps": [
 				{
-					"label": "Zusammenhang",
-					"text": "worüber und wie verknüpft",
-					"detail": "Erfasse das Thema und die inneren Bezüge des gesprochenen Textes.",
+					"label": "Thema und Stimmung",
+					"text": "Gefangenschaft und Erstarrung",
+					"detail": "Beim ersten Hören erfasst du Thema und Grundstimmung.",
 					"blocks": [
 						{
-							"text": "Bibliothek gegen Algorithmus",
+							"text": "Gefangenschaft",
 							"label": "Thema",
 							"tone": "subject"
 						},
 						{
-							"text": "zwei Wege zum Wissen",
-							"label": "Bezug",
+							"text": "Müdigkeit",
+							"label": "Stimmung",
 							"tone": "detail"
 						}
 					]
 				},
 				{
-					"label": "Gestaltung",
-					"text": "Bilder, Wiederholung, Ton",
-					"detail": "Achte auf sprachliche und stimmliche Mittel, die Aufmerksamkeit lenken.",
+					"label": "Bilder und Klang",
+					"text": "Stäbe, Kreis, Tanz",
+					"detail": "Beim zweiten Hören achtest du auf Bilder und Klangfiguren.",
 					"blocks": [
 						{
-							"text": "Anekdote schafft Nähe",
+							"text": "tausend Stäbe",
 							"label": "Bild",
 							"tone": "subject"
 						},
 						{
-							"text": "Phrase dreimal wiederholt",
-							"label": "Wiederholung",
+							"text": "Jambus und Kreuzreim",
+							"label": "Klang",
 							"tone": "predicate"
 						}
 					]
 				},
 				{
-					"label": "Absicht",
-					"text": "informieren oder bewegen",
-					"detail": "Bestimme, ob der Text informieren, unterhalten oder überzeugen will.",
+					"label": "Aufbau",
+					"text": "drei Steigerungen",
+					"detail": "Beim dritten Hören prüfst du den Aufbau und die Schlusswendung.",
 					"blocks": [
 						{
-							"text": "Appell am Ende",
-							"label": "Persuasion",
+							"text": "Blick, Gang, Bild",
+							"label": "Aufbau",
 							"tone": "subject"
 						},
 						{
-							"text": "zum Handeln bewegen",
-							"label": "Ziel",
+							"text": "erlischt im Herzen",
+							"label": "Schluss",
 							"tone": "detail"
 						}
 					]
@@ -285,7 +286,7 @@
 				"blocks": [
 					{
 						"text": "Text gehört",
-						"label": "Ausgangsfrage",
+						"label": "Ausgangslage",
 						"tone": "detail"
 					}
 				]
@@ -1353,59 +1354,59 @@
 			"1.4"
 		],
 		"paragraphs": [
-			"Szenisches Spielen macht ein literarisches Werk von innen erfahrbar. Statt nur über Figuren zu sprechen, verkörperst du ihre Konstellation, ihre Sprechweise und ihre Konflikte und triffst Entscheidungen über Blocking (Positionen auf der Bühne), Gestik, Requisiten und Tempo. Diese Handlungs- und Produktionsorientierung zwingt dich, den Text genau zu lesen: Wer steht wem gegenüber, wer spricht zu wem, welche Pause verrät Macht oder Ohnmacht? So vertiefst du das Verständnis, das eine reine Inhaltsangabe nicht erreicht.",
-			"Beispiel: In Schillers „Maria Stuart“ lässt sich die Begegnung der beiden Königinnen szenisch deuten. Wer Maria höher oder zentraler stellt, deutet eine moralische Überlegenheit; wer Elisabeth den Raum geben und Maria an den Rand drängen, deutet politische Macht. Eine bewusste Pause vor einer Anrede, ein abgewandter Blick oder ein Requisit wie ein Brief machen die innere Spannung sichtbar. Die szenische Entscheidung ist damit eine Interpretation, die am Text begründet werden muss."
+			"Szenisches Interpretieren macht Deutungen sichtbar: Ein Standbild zeigt Machtverhältnisse durch Nähe, Höhe und Blickrichtung; eine Rollenbiografie erschließt aus dem Text, was eine Figur denkt und will; Regieentscheidungen legen fest, wie ein Satz gesprochen wird. Jede szenische Entscheidung ist eine Deutungshypothese, die du anschließend am Text überprüfst. Offene Dramen wie Büchners „Woyzeck“ bieten sich dafür an, weil ihre kurzen Szenen und abgebrochenen Sätze viele Deutungen zulassen.",
+			"Beispiel: In der Szene „Mariens Kammer“ stellt Woyzeck Marie wegen ihres Verhältnisses mit dem Tambourmajor zur Rede. Er sucht ein sichtbares Zeichen der Untreue („man müßt’s greifen könne mit Fäusten!“), sie weist ihn zurück („Rühr mich an, Franz! Ich hätt’ lieber ein Messer in den Leib als deine Hand auf meiner.“), und er endet mit „Jeder Mensch ist ein Abgrund; es schwindelt einem, wenn man hinabsieht.“ Ein Standbild kann zeigen, wie Woyzeck sich nähert und Marie zurückweicht; eine Großaufnahme hält den Moment fest, in dem Wut in Ratlosigkeit umschlägt."
 		],
-		"material": "Szenische Skizze zu „Maria Stuart“ (Auszug):\n„Elisabeth betritt den Raum, Maria wartet. Frage: Wer steht zentral, wer am Rand? Wo entsteht eine Pause? Welches Requisit (Brief, Krone) macht den Konflikt sichtbar? Begründe jede Entscheidung am Text.“",
-		"materialLabel": "Szenische Skizze",
+		"material": "Georg Büchner · Woyzeck (Fragment), Szene „Mariens Kammer“, Auszug:\nWoyzeck: Hm! Ich seh’ nichts, ich seh nichts. O man müßt’s sehen, man müßt’s greifen könne mit Fäusten!\nMarie: Was hast du, Franz? – Du bist hirnwütig, Franz.\nWoyzeck: Mensch! – Geht auf sie los.\nMarie: Rühr mich an, Franz! Ich hätt’ lieber ein Messer in den Leib als deine Hand auf meiner.\nWoyzeck: Weib! – Nein, es müßte was an dir sein! Jeder Mensch ist ein Abgrund; es schwindelt einem, wenn man hinabsieht.",
+		"materialLabel": "Dramenauszug",
 		"sourceIds": [
 			"lehrplan",
-			"schiller-maria"
+			"buechner-woyzeck"
 		],
-		"takeaway": "Szenische Interpretation vertieft das Werkverständnis, indem du Figurenkonstellation, Blocking und Requisiten am Text begründet entscheidest.",
+		"takeaway": "Jede szenische Entscheidung (Standbild, Rollenbiografie, Regie) ist eine Deutungshypothese, die du am Text überprüfst.",
 		"check": {
 			"wrong": "Die Szene frei erfinden, ohne sie am Text zu begründen",
 			"explanation": "Szenische Interpretation ist eine Deutung des Werks; jede Entscheidung über Position, Pause und Requisit muss am Text begründet sein, sonst wird sie zur freien Erfindung."
 		},
 		"cases": [
 			{
-				"prompt": "Was deutet es, wenn du Maria zentral und Elisabeth am Rand positionierst?",
+				"prompt": "Was deutet ein Standbild, in dem Woyzeck sich nähert und Marie zurückweicht?",
 				"options": [
-					"Eine Deutung, die Marias moralische Überlegenheit gegenüber Elisabeths politischer Macht hervorhebt.",
-					"Eine neutrale Wiedergabe ohne jede Interpretation.",
-					"Einen Hinweis, dass Maria die politische Siegerin ist."
+					"Es macht das Macht- und Bedrohungsverhältnis sichtbar: seine Annäherung als Druck, ihr Rückweichen als Angst.",
+					"Es zeigt eine einvernehmliche, gleiche Begegnung.",
+					"Es hat keine interpretatorische Bedeutung."
 				],
-				"answer": "Eine Deutung, die Marias moralische Überlegenheit gegenüber Elisabeths politischer Macht hervorhebt.",
-				"feedback": "Blocking ist eine interpretatorische Entscheidung: Die Positionierung deutet das Verhältnis der Figuren und muss am Text begründet werden."
+				"answer": "Es macht das Macht- und Bedrohungsverhältnis sichtbar: seine Annäherung als Druck, ihr Rückweichen als Angst.",
+				"feedback": "Nähe und Rückweichen deuten das Verhältnis von Druck und Angst; die szenische Entscheidung ist am Text begründet."
 			},
 			{
-				"prompt": "Warum vertieft szenisches Spielen das Werkverständnis stärker als eine Inhaltsangabe?",
+				"prompt": "Wie deutet eine Großaufnahme auf den Satz „Jeder Mensch ist ein Abgrund“?",
 				"options": [
-					"Weil es zwingt, Sprechweise, Konstellation und Konflikte genau am Text zu entscheiden und zu verkörpern.",
-					"Weil es den Text durch eine eigene Handlung ersetzt.",
-					"Weil es ohne jede Textlektüre auskommt."
+					"Sie hält den Umschlag von Wut in Ratlosigkeit fest und macht die innere Erschütterung sichtbar.",
+					"Sie zeigt nur die äußere Handlung ohne innere Bewegung.",
+					"Sie beweist, dass Woyzeck rational plant."
 				],
-				"answer": "Weil es zwingt, Sprechweise, Konstellation und Konflikte genau am Text zu entscheiden und zu verkörpern.",
-				"feedback": "Die Handlungs- und Produktionsorientierung macht innere Spannungen erfahrbar, die eine bloße Inhaltsangabe nicht erfasst."
+				"answer": "Sie hält den Umschlag von Wut in Ratlosigkeit fest und macht die innere Erschütterung sichtbar.",
+				"feedback": "Die Großaufnahme deutet den Moment, in dem Wut in Ratlosigkeit umschlägt — eine am Text begründete Deutung."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Entwirf eine szenische Skizze für die Begegnung Marias und Elisabeths: Lege Blocking, eine Pause und ein Requisit fest und begründe jede Entscheidung am Text.",
-				"model": "Blocking: Elisabeth betritt den Raum und nimmt die Mitte ein, Maria wartet am Rand — das deutet Elisabeths politische Macht. Pause: vor Marias erster Anrede entsteht eine lange Pause, die Marias innere Sammlung und Elisabeths Ungeduld zeigt. Requisit: ein Brief liegt zwischen beiden, als Zeichen der schriftlichen Intrige, die die Begegnung belastet. Jede Entscheidung ist am Konflikt der Königinnen und an der Szene begründet, nicht frei erfunden.",
+				"prompt": "Entwirf eine szenische Skizze für „Mariens Kammer“: Standbild, eine Regieentscheidung für den Abgrund-Satz und eine Rollenbiografie Maries; begründe jede Entscheidung am Text.",
+				"model": "Standbild: Woyzeck nähert sich Marie, sie weicht zurück und hebt abwehrend die Hand — das deutet Druck und Angst („Rühr mich an, Franz!“). Regie: den Satz „Jeder Mensch ist ein Abgrund“ leise und stockend sprechen, nicht laut — die Großaufnahme zeigt Wut, die in Ratlosigkeit umschlägt. Rollenbiografie Marie: sie will Sicherheit und Nähe zum Tambourmajor, fürchtet Woyzecks Eifersucht und weist ihn ab, um sich zu schützen. Jede Entscheidung ist am Wortlaut der Szene begründet, nicht frei erfunden.",
 				"criteria": [
-					"Blocking, Pause und Requisit festgelegt",
+					"Standbild, Regie, Rollenbiografie entworfen",
 					"Jede Entscheidung am Text begründet",
-					"Konflikt der Figuren sichtbar gedeutet"
+					"Machtverhältnis und Umschlag gedeutet"
 				]
 			},
 			"2": {
-				"prompt": "Vergleiche zwei szenische Deutungen derselben Szene (Maria zentral vs. Elisabeth zentral) und erörtere, welche Interpretation des Werks jede trägt und welche am Text besser begründbar ist.",
-				"model": "Maria zentral deutet moralische Überlegenheit und Opferrolle; Elisabeth zentral deutet politische Macht und die Last der Entscheidung. Beide sind am Text begründbar, weil Schiller beide Figuren ambivalent zeichnet: Maria ist schuldig und doch würdevoll, Elisabeth mächtig und doch unsicher. Die Deutung mit Elisabeth zentral ist enger am politischen Konflikt der Szene begründet, die mit Maria zentral stärker an der humanistischen Perspektive. Mein Urteil: Beide tragen eine gültige Interpretation; die Wahl hängt davon ab, ob man den politischen oder den moralischen Konflikt betonen will.",
+				"prompt": "Vergleiche zwei szenische Deutungen des Abgrund-Satzes (laut/anklagend vs. leise/ratlos) und erörtere, welche das Menschenbild Büchners besser trägt.",
+				"model": "Laut und anklagend gelesen wirkt der Satz wie eine Anklage gegen Marie und die Welt; leise und ratlos gelesen zeigt er Woyzecks eigene Erschütterung und die Erkenntnis, dass der Mensch sich selbst fremd ist. Büchners Menschenbild ist das eines Getriebenen, der sich selbst nicht versteht; die leise, ratlose Fassung trägt das besser, weil sie den Abgrund als Erfahrung Woyzecks selbst zeigt, nicht als Vorwurf an andere. Mein Urteil: Beide Deutungen sind am Text möglich, die ratlose Fassung erschließt die tiefere, für Büchner charakteristische Erschütterung.",
 				"criteria": [
-					"Beide Deutungen am Text begründet",
-					"Ambivalenz der Figuren erkannt",
-					"Abgewogenes Urteil zur Begründbarkeit"
+					"Zwei Deutungen verglichen",
+					"Menschenbild Büchners einbezogen",
+					"Begründetes Urteil"
 				]
 			}
 		},
@@ -1414,68 +1415,67 @@
 			"title": "Szenische Deutung in Einstellungen",
 			"frames": [
 				{
-					"label": "Elisabeth betritt den Raum",
+					"label": "Woyzeck nähert sich, Marie weicht zurück",
 					"shot": "totale",
 					"figures": 2
 				},
 				{
-					"label": "Maria wartet am Rand",
+					"label": "Maries Abwehr",
 					"shot": "halbnah"
 				},
 				{
-					"label": "Der Brief zwischen beiden",
-					"shot": "detail",
-					"motif": "brief"
+					"label": "Der Abgrund-Satz",
+					"shot": "detail"
 				}
 			],
 			"steps": [
 				{
 					"label": "Totale",
-					"text": "Konstellation im Raum",
-					"detail": "Die Totale zeigt, wer den Raum beherrscht und wer am Rand steht.",
+					"text": "Macht im Raum",
+					"detail": "Die Totale zeigt Nähe und Rückweichen als Machtverhältnis.",
 					"blocks": [
 						{
-							"text": "Elisabeth zentral",
-							"label": "Macht",
+							"text": "Woyzeck nähert sich",
+							"label": "Druck",
 							"tone": "subject"
 						},
 						{
-							"text": "Maria am Rand",
-							"label": "Ohnmacht",
+							"text": "Marie weicht zurück",
+							"label": "Angst",
 							"tone": "detail"
 						}
 					]
 				},
 				{
 					"label": "Halbnah",
-					"text": "Sprechweise und Haltung",
-					"detail": "Die Halbnahe macht Haltung und innere Sammlung der Figur sichtbar.",
+					"text": "Abwehr und Angst",
+					"detail": "Die Halbnahe macht Maries Abwehr sichtbar.",
 					"blocks": [
 						{
-							"text": "Maria gesammelt",
-							"label": "Haltung",
+							"text": "Rühr mich an",
+							"label": "Abwehr",
 							"tone": "subject"
 						},
 						{
-							"text": "Elisabeth ungeduldig",
-							"label": "Spannung",
+							"text": "verschüchtert",
+							"label": "Angst",
 							"tone": "predicate"
 						}
 					]
 				},
 				{
 					"label": "Detail",
-					"text": "Requisit als Zeichen",
-					"detail": "Das Detail auf den Brief macht die Intrige als Ding sichtbar.",
+					"text": "Umschlag in Ratlosigkeit",
+					"detail": "Das Detail hält den Abgrund-Satz als inneren Umschlag fest.",
 					"blocks": [
 						{
-							"text": "Brief zwischen beiden",
-							"label": "Intrige",
+							"text": "Jeder Mensch ist ein Abgrund",
+							"label": "Satz",
 							"tone": "subject"
 						},
 						{
-							"text": "stummes Zeichen",
-							"label": "Deutung",
+							"text": "Wut wird Ratlosigkeit",
+							"label": "Umschlag",
 							"tone": "detail"
 						}
 					]
