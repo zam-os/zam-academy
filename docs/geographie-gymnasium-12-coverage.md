@@ -22,7 +22,7 @@ The two quick checks and the workshop supply one automatically verifiable succes
 
 ## Legacy card inventory
 
-The [proposal-only inventory](../geographie-gymnasium-12/replaces-de-by.json) accounts for all eight items across two ZAM legacy cells, with no automatic transfer. The legacy Grade 12 urban items align with current Grade 13 LB 5. The neighboring legacy Grade 13 cell overlaps with Grade 12 LB 2 and advanced LB 4, but its items are either broader, use a materially different criterion or examine climate policy outside this package. The Grade 10 and 11 legacy geography items already have their own Academy inventories.
+The [approved inventory](../geographie-gymnasium-12/replaces-de-by.json) accounts for all eight items across two ZAM legacy cells. Thomas approved keeping all eight cards active on 11 December 2026. The legacy Grade 12 urban items align with current Grade 13 LB 5. The neighboring legacy Grade 13 cell overlaps with Grade 12 LB 2 and advanced LB 4, but its items are either broader, use a materially different criterion or examine climate policy outside this package. The Grade 10 and 11 legacy geography items already have their own Academy inventories.
 
 | Legacy source | A | B | C kept active |
 | --- | ---: | ---: | ---: |
