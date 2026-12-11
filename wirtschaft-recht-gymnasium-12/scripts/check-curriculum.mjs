@@ -1,10 +1,15 @@
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
+import { gunzipSync } from "node:zlib";
 
 const coverage = JSON.parse(readFileSync(new URL("../coverage.json", import.meta.url), "utf8"));
-const paths = { gA: process.argv[2], eA: process.argv[3] };
-if (!paths.gA || !paths.eA)
-  throw new Error("Usage: node scripts/check-curriculum.mjs <gA HTML> <eA HTML>");
+const args = process.argv.slice(2);
+if (args.length !== 0 && args.length !== 2)
+  throw new Error("Usage: node scripts/check-curriculum.mjs [<gA HTML> <eA HTML>]");
+const paths = {
+  gA: args[0] ?? new URL("../tests/fixtures/lehrplan-grundlegend.html.gz", import.meta.url),
+  eA: args[1] ?? new URL("../tests/fixtures/lehrplan-erhoeht.html.gz", import.meta.url),
+};
 
 const entities = { amp: "&", nbsp: " ", quot: '"', apos: "'", ndash: "–", shy: "\u00ad" };
 const normalize = (text) =>
@@ -20,7 +25,8 @@ const normalize = (text) =>
 
 let failures = 0;
 for (const [track, path] of Object.entries(paths)) {
-  const page = readFileSync(path);
+  const source = readFileSync(path);
+  const page = source[0] === 0x1f && source[1] === 0x8b ? gunzipSync(source) : source;
   const bytesMatch =
     createHash("sha256").update(page).digest("hex") === coverage.curriculum_sha256[track];
   if (!bytesMatch) {

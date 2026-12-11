@@ -39,6 +39,7 @@ export const BWL = [
       "Was ist in der Abwägung wichtig?",
       "Fairness und Mehrkosten über mehrere Zeiträume vergleichen.",
       "Den teuersten Anbieter als automatisch nachhaltig bewerten.",
+      "Ausschließlich den heutigen Einkaufspreis für die Entscheidung verwenden.",
       "Ein höherer Preis belegt für sich weder faire Löhne noch niedrige Emissionen.",
     ],
     guided: [
@@ -98,6 +99,7 @@ export const BWL = [
       "Welche Änderung greift an der Ursache an?",
       "Eine verantwortliche Stelle und einen verbindlichen Buchungsschritt festlegen.",
       "Nur ein neues Organigramm ohne Buchungsregel erstellen.",
+      "Beide Abteilungen sollen ihre Buchungen am Monatsende erneut eingeben.",
       "Zuständigkeit und Ablauf müssen zusammen angepasst werden.",
     ],
     guided: [
@@ -168,6 +170,7 @@ export const BWL = [
       "Wie gehst du vor?",
       "Nachweise und Abhilfemaßnahmen prüfen, bevor du dauerhaft wechselst.",
       "Aus dem günstigen Preis auf faire Arbeitszeiten schließen.",
+      "Den Lieferanten allein nach Lieferzeit und Stückpreis beurteilen.",
       "Der Preis allein belegt keine Einhaltung sozialer Standards.",
     ],
     guided: [
@@ -235,6 +238,7 @@ export const BWL = [
       "Welche Messung zeigt den Erfolg für Kunden?",
       "Die Zeit des gesamten Auftrags bis zur Auslieferung.",
       "Nur die Taktzeit der schnelleren Maschine.",
+      "Nur die Zahl der Teile vor der Endkontrolle messen.",
       "Die lokale Beschleunigung kann den Gesamtdurchsatz wegen des Engpasses unverändert lassen.",
     ],
     guided: [
@@ -252,23 +256,33 @@ export const BWL = [
     ],
   }),
   lesson("break-even", {
-    title: "Break-even, Gewinn und Preisuntergrenze",
+    title: "Break-even und maximaler Gewinn",
     places: bwl("1.2"),
     hook: "Ein Team entwickelt eine Trinkflasche. Wie viele Flaschen müssen verkauft werden, damit die Idee ihre Kosten deckt?",
     explanation: [
       "Bei konstantem Stückpreis p und variablen Stückkosten kᵥ gilt E = p · x und K = K𝒻 + kᵥ · x. Der Deckungsbeitrag je Stück ist p − kᵥ. Ist er positiv, liegt die rechnerische Gewinnschwelle bei K𝒻 : (p − kᵥ). Bei ganzen Stückzahlen rundest du für Kostendeckung auf.",
-      "Der Gewinn E − K steigt bei positivem Deckungsbeitrag bis zur höchsten tatsächlich verkaufbaren Menge. Vertiefung (eA): Kurzfristig deckt ein Preis von kᵥ im einfachen Modell die zusätzlichen variablen Kosten. Langfristig sind bei geplanter Menge auch die Fixkosten zu decken. Konjunktur, Konkurrenz und gesetzliche Auflagen können Preise, Kapazität oder Kosten verändern.",
+      "Der Gewinn E − K steigt bei positivem Deckungsbeitrag bis zur höchsten tatsächlich verkaufbaren Menge. Ändert sich der Preis, ändert sich die Steigung der Erlösgeraden. Geänderte Fixkosten verschieben die Kostengerade.",
     ],
     example:
       "Fixkosten 6 000 €, Preis 35 €, variable Kosten 15 €: Die Gewinnschwelle liegt bei 300 Stück. Bei 500 verkauften Stück beträgt der Gewinn 4 000 €. Sinkt der Preis auf 30 €, steigt die Gewinnschwelle auf 400 Stück.",
     terms: [
       ["Deckungsbeitrag je Stück", "Preis − variable Stückkosten."],
       ["Gewinn", "Erlös − Gesamtkosten."],
-      [
-        "Langfristige Preisuntergrenze",
-        "Im Modell variable Stückkosten + Fixkosten : geplante Absatzmenge.",
-      ],
     ],
+    advanced: {
+      title: "Kurz- und langfristige Preisuntergrenze",
+      paragraphs: [
+        "Kurzfristig deckt ein Preis in Höhe der variablen Stückkosten im einfachen Modell die zusätzlichen variablen Kosten. Langfristig sind bei geplanter Menge auch die Fixkosten zu decken. Konjunktur, Konkurrenz und gesetzliche Auflagen können Preise, Kapazität oder Kosten verändern.",
+        "Beispiel: Bei 6 000 € Fixkosten, 15 € variablen Stückkosten und geplantem Absatz von 400 Stück liegt die kurzfristige Preisuntergrenze bei 15 €. Die langfristige liegt bei 15 € + 6 000 € : 400 = 30 €.",
+      ],
+      terms: [
+        { term: "Kurzfristige Preisuntergrenze", text: "Im Modell die variablen Kosten je Stück." },
+        {
+          term: "Langfristige Preisuntergrenze",
+          text: "Variable Stückkosten + Fixkosten : geplante Absatzmenge.",
+        },
+      ],
+    },
     takeaway: "Vergleiche die berechnete Gewinnschwelle mit Kapazität und realistischer Nachfrage.",
     diagram: [
       "Vom Stückpreis zum Gewinn",
@@ -301,6 +315,7 @@ export const BWL = [
       "Deckt das Vorhaben seine Kosten?",
       "Nein, es fehlen 400 € am maximal erreichbaren Absatz.",
       "Ja, ein positiver Deckungsbeitrag beweist Gewinn.",
+      "Genau, weil der Gewinn auf null sinkt, sobald die Absatzgrenze erreicht ist.",
       "250 · 8 € = 2 000 €, also 400 € weniger als die Fixkosten.",
     ],
     guided: [
@@ -320,35 +335,47 @@ export const BWL = [
     practice: "break-even",
   }),
   lesson("absatz-marktpotenzial", {
-    title: "Absatz, Kundengruppen und Marktpotenzial",
+    title: "Absatz und Kundengruppen",
     places: bwl("1.2"),
-    hook: "Ein Start-up bietet Reparatur-Abos an. Wie groß könnte der Markt sein, und welche Kundschaft lässt sich tatsächlich erreichen?",
+    hook: "Ein Start-up bietet Reparatur-Abos an. Welche Kundschaft lässt sich erreichen und wie entscheidet sich ein Haushalt für ein Abo?",
     explanation: [
-      "Das Marktpotenzial schätzt den möglichen Absatz aller Anbieter bei gegebenem Gebiet, Zeitraum und angenommenen Bedingungen. Marktvolumen ist der tatsächlich realisierte Absatz auf diesem Markt. Der Marktanteil eines Betriebs ist sein Absatz geteilt durch das Marktvolumen.",
+      "Marktvolumen ist der tatsächlich realisierte Absatz aller Anbieter in einem bestimmten Gebiet und Zeitraum. Der Marktanteil eines Betriebs ist sein Absatz geteilt durch das Marktvolumen.",
       "Kundengruppen unterscheiden sich in Bedarf, Zahlungsbereitschaft und Erreichbarkeit. Produkt, Preis, Vertriebsweg und Kommunikation sollen zur Gruppe passen. Transparente Bedingungen und zugängliche Vertriebswege können Kundennutzen und Absatz zugleich verbessern.",
     ],
     example:
-      "In einer Stadt mit 20 000 erreichbaren Haushalten kommen laut einer Modellbefragung 15 % für je ein Abo infrage, also 3 000 Abos im Jahr. Verkaufen alle Anbieter 1 200 und ein Betrieb 180, liegt sein Marktanteil bei 15 %. Die Potenzialschätzung hängt von den Annahmen ab.",
+      "In einer Stadt verkaufen alle Anbieter im Jahr 1 200 Reparatur-Abos. Auf einen Betrieb entfallen 180 Abschlüsse, also 15 %. Der Betrieb prüft eine telefonische Buchung, um Haushalte zu erreichen, die selten online bestellen.",
     terms: [
-      ["Marktpotenzial", "Unter bestimmten Annahmen möglicher Gesamtabsatz."],
+      ["Marktvolumen", "Tatsächlich realisierter Absatz aller Anbieter in einem bestimmten Markt."],
       ["Marktanteil", "Eigener Absatz : Marktvolumen · 100 %."],
     ],
+    advanced: {
+      title: "Marktpotenzial schätzen",
+      paragraphs: [
+        "Das Marktpotenzial schätzt den möglichen Absatz aller Anbieter unter bestimmten Bedingungen. Rechne eine geeignete Befragung auf das abgegrenzte Gebiet und den betrachteten Zeitraum hoch.",
+        "Beispiel: In einer Stadt mit 20 000 erreichbaren Haushalten kommen laut einer Modellbefragung 15 % für je ein Abo infrage. Das ergibt ein Marktpotenzial von 3 000 Abos pro Jahr. 1 200 tatsächlich verkaufte Abos sind das Marktvolumen. Prüfe, ob die Befragten die erreichbaren Haushalte gut abbilden.",
+      ],
+      terms: [{ term: "Marktpotenzial", text: "Unter bestimmten Annahmen möglicher Gesamtabsatz." }],
+    },
     takeaway: "Halte Gebiet, Zeitraum, Einheit und Annahmen fest, bevor du Absatzdaten vergleichst.",
     diagram: [
-      "Vom möglichen zum eigenen Absatz",
-      "Marktpotenzial",
-      "Tatsächliches Marktvolumen",
-      "Eigener Absatz als Anteil",
+      "Kundschaft erreichen und Wirkung prüfen",
+      "Bedarf der Kundengruppe ermitteln",
+      "Vertriebsweg passend zum Bedarf wählen",
+      "Eigene Abschlüsse und Marktvolumen vergleichen",
     ],
     check: [
       "Wodurch teilst du den eigenen Absatz für den Marktanteil?",
       "Durch den tatsächlichen Absatz aller Anbieter im selben Markt.",
       "Durch die Gesamtzahl der Haushalte.",
-      "Durch das geschätzte Marktpotenzial.",
+      "Durch die geplanten Verkäufe des Betriebs.",
       "Zähler und Nenner müssen sich auf denselben Markt und Zeitraum beziehen.",
     ],
     sort: [
-      ["Potenzial", "Bis zu 3 000 Abos wären möglich", "Das ist eine Schätzung unter Annahmen."],
+      [
+        "Vertriebsweg",
+        "Interessierte können telefonisch buchen",
+        "Der Betrieb ergänzt den Zugang zum Angebot.",
+      ],
       ["Volumen", "Alle Anbieter verkaufen 1 200 Abos", "Das ist der realisierte Gesamtabsatz."],
       ["Eigener Absatz", "Ein Start-up verkauft 180 Abos", "Nur die Verkäufe dieses Betriebs zählen."],
     ],
@@ -357,6 +384,7 @@ export const BWL = [
       "Was begrenzt die Hochrechnung?",
       "Die Stichprobe bildet andere Kundengruppen kaum ab.",
       "Eine große Reichweite beseitigt jede Auswahlverzerrung.",
+      "Nur die Zahl der Rückmeldungen ist wichtig, ihre Zusammensetzung nicht.",
       "Reichweite und Repräsentativität der Antworten sind verschiedene Dinge.",
     ],
     guided: [
@@ -421,6 +449,7 @@ export const BWL = [
       "Welche Entscheidung folgt?",
       "Verfügbarkeit extra absichern, obwohl der Verbrauchswert gering ist.",
       "Den Artikel streichen, weil C immer unwichtig bedeutet.",
+      "Die Position als A-Artikel einstufen, weil die ABC-Analyse technische Engpässe misst.",
       "Die ABC-Analyse misst Wertanteile, keine technische Kritikalität.",
     ],
     guided: [
@@ -485,6 +514,7 @@ export const BWL = [
       "Ist das ein Warnsignal?",
       "Ja. Fristen und Einbringlichkeit der Forderungen bleiben zu prüfen.",
       "Nein. 110 % garantieren die pünktliche Zahlung.",
+      "Die Eigenkapitalquote genügt, um die verspäteten Zahlungseingänge zu bewerten.",
       "Die Kennzahl allein enthält keinen Zahlungsplan.",
     ],
     guided: [
@@ -507,23 +537,32 @@ export const BWL = [
     hook: "Zwei Unternehmen verdienen gleich viel. Ist ihr wirtschaftlicher Erfolg gleich groß?",
     explanation: [
       "Die Umsatzrentabilität setzt den Gewinn zum Umsatz in Beziehung, die Eigenkapitalrentabilität zum eingesetzten Eigenkapital. Gib für Kapitalquoten an, ob du Stichtags- oder Durchschnittswerte verwendest. Vergleiche möglichst dieselben Definitionen und Zeiträume.",
-      "Vertiefung (eA): Die Gesamtkapitalrentabilität setzt in der üblichen Schulformel Gewinn plus Fremdkapitalzinsen zum Gesamtkapital in Beziehung. EBIT ist das Ergebnis vor Zinsen und Ertragsteuern. Börsenwert ist bei einer börsennotierten Gesellschaft Aktienkurs mal Aktienzahl; der Substanzwert orientiert sich an bewerteten Vermögensgegenständen abzüglich Schulden.",
     ],
     example:
-      "Umsatz 500 000 €, Gewinn 25 000 €, durchschnittliches Eigenkapital 125 000 €. Umsatzrentabilität 5 %, Eigenkapitalrentabilität 20 %. Bei 5 000 € Fremdkapitalzinsen und 250 000 € Gesamtkapital ergeben sich nach der Schulformel 12 % Gesamtkapitalrentabilität.",
+      "Umsatz 500 000 €, Gewinn 25 000 €, durchschnittliches Eigenkapital 125 000 €. Umsatzrentabilität 5 %, Eigenkapitalrentabilität 20 %.",
     terms: [
       ["Umsatzrentabilität", "Gewinn : Umsatz · 100 %."],
       ["Eigenkapitalrentabilität", "Gewinn : Eigenkapital · 100 %."],
-      ["Gesamtkapitalrentabilität", "(Gewinn + Fremdkapitalzinsen) : Gesamtkapital · 100 %."],
     ],
+    advanced: {
+      title: "Gesamtkapitalrentabilität, EBIT und Unternehmenswerte",
+      paragraphs: [
+        "Die Gesamtkapitalrentabilität setzt in der üblichen Schulformel Gewinn plus Fremdkapitalzinsen zum Gesamtkapital in Beziehung. EBIT ist das Ergebnis vor Zinsen und Ertragsteuern. Börsenwert ist bei einer börsennotierten Gesellschaft Aktienkurs mal Aktienzahl. Der Substanzwert orientiert sich am Wert der Vermögensgegenstände abzüglich Schulden.",
+        "Beispiel: Bei 25 000 € Gewinn, 5 000 € Fremdkapitalzinsen und 250 000 € Gesamtkapital beträgt die Gesamtkapitalrentabilität (25 000 € + 5 000 €) : 250 000 € · 100 % = 12 %.",
+      ],
+      terms: [
+        {
+          term: "Gesamtkapitalrentabilität",
+          text: "(Gewinn + Fremdkapitalzinsen) : Gesamtkapital · 100 %.",
+        },
+        { term: "EBIT", text: "Ergebnis vor Zinsen und Ertragsteuern." },
+        { term: "Börsenwert", text: "Aktienkurs · Zahl der Aktien." },
+        { term: "Substanzwert", text: "Wert der Vermögensgegenstände abzüglich Schulden." },
+      ],
+    },
     takeaway:
-      "Die drei Renditen beantworten verschiedene Fragen. Sondereffekte, Branche und Verschuldung können einen Vergleich verzerren.",
-    diagram: [
-      "Eine Erfolgszahl, verschiedene Bezugsgrößen",
-      "Je 100 € Umsatz",
-      "Je 100 € Eigenkapital",
-      "Je 100 € Gesamtkapital einschließlich Zinskorrektur",
-    ],
+      "Umsatz- und Eigenkapitalrentabilität beantworten verschiedene Fragen. Sondereffekte, Branche und Verschuldung können einen Vergleich verzerren.",
+    diagram: ["Eine Erfolgszahl, verschiedene Bezugsgrößen", "Je 100 € Umsatz", "Je 100 € Eigenkapital"],
     layout: "comparison",
     check: [
       "Was bedeuten 5 % Umsatzrentabilität?",
@@ -544,9 +583,9 @@ export const BWL = [
         "Die Eigentümersicht ist der Bezugspunkt.",
       ],
       [
-        "Börsenwert",
-        "Aktienkurs mal Zahl der Aktien",
-        "Der Marktpreis kann Erwartungen über künftige Erträge enthalten.",
+        "Sondereffekt",
+        "Ein einmaliger Anlagenverkauf erhöht den Jahresgewinn",
+        "Der Gewinn ist für Folgejahre nur eingeschränkt repräsentativ.",
       ],
     ],
     case: [
@@ -554,6 +593,7 @@ export const BWL = [
       "Was prüfst du vor dem Branchenvergleich?",
       "Den Einmaleffekt herausarbeiten und dieselbe Kennzahl vergleichen.",
       "Den Grundstücksverkauf als wiederkehrenden Umsatz ansetzen.",
+      "Nur den Anlagenverkauf als Beleg für den Erfolg des laufenden Geschäfts heranziehen.",
       "Ein einmaliger Gewinn kann die nachhaltige Ertragskraft überzeichnen.",
     ],
     guided: [
@@ -619,6 +659,7 @@ export const BWL = [
       "Was kannst du aus den Zahlen folgern?",
       "A bindet das eingesetzte Kapital laut Modell kürzer.",
       "A ist über ihre gesamte Laufzeit zwingend ertragreicher.",
+      "Beide Anlagen erzielen denselben Gesamtrückfluss, weil sie sich amortisieren.",
       "Die Amortisation ignoriert die Zahlungsüberschüsse nach ihrer Schwelle.",
     ],
     guided: [
@@ -678,6 +719,7 @@ export const BWL = [
       "Wie verändert sich der Kapitalwert?",
       "Er sinkt, weil der spätere Rückfluss stärker abgezinst wird.",
       "Er steigt, weil die Investition einen höheren Zins erhält.",
+      "Er bleibt gleich, solange der nominale Rückfluss unverändert ist.",
       "Der Kalkulationszins ist hier Vergleichsmaßstab, keine zusätzliche Einzahlung.",
     ],
     guided: [
@@ -702,7 +744,7 @@ export const BWL = [
     hook: "Eine Werkstatt will eine zweite Halle. Sie kann eine neue Teilhaberin aufnehmen oder Kredit aufnehmen.",
     explanation: [
       "Eigenfinanzierung erhöht eigenes Kapital etwa durch Einlagen oder einbehaltene Gewinne. Beteiligte tragen Verlustrisiko und können Mitspracherechte erhalten. Fremdfinanzierung schafft eine Rückzahlungsverpflichtung und häufig feste Zins- und Tilgungszahlungen.",
-      "Vergleiche Rentabilität, Liquidität, Sicherheit und Unabhängigkeit. Ein Kredit kann Kontrolle über Stimmrechte erhalten, aber Sicherheiten und vertragliche Auflagen brauchen. Mehr Eigenkapital kann Verluste abfedern und Beteiligung an künftigen Gewinnen bedeuten.",
+      "Vergleiche Rentabilität, Liquidität, Sicherheit und Unabhängigkeit. Bei einem Bankkredit bleiben die Stimmrechte grundsätzlich bei den bisherigen Eigentümern. Die Bank kann Sicherheiten und vertragliche Auflagen verlangen. Zins und Tilgung belasten die Liquidität. Mehr Eigenkapital kann Verluste abfedern und Beteiligung an künftigen Gewinnen bedeuten.",
     ],
     example:
       "Ein Betrieb finanziert 80 000 € zu 5 % mit Kredit. Im ersten Jahr belastet ihn der Zins bei unverändert ausstehender Kreditsumme mit 4 000 €, hinzu kommt die vereinbarte Tilgung. Eine Beteiligung hat keine feste Tilgung, verändert aber die Eigentümerstruktur.",
@@ -738,6 +780,7 @@ export const BWL = [
       "Welche Prüfung ist besonders wichtig?",
       "Eine Liquiditätsvorschau auch bei niedrigen Einnahmen.",
       "Nur die Eigenkapitalrentabilität aus dem letzten Jahr.",
+      "Die Summe der Vermögenswerte mit dem Anschaffungspreis der Halle vergleichen.",
       "Der Betrieb muss die Raten auch in der schwachen Saison zahlen können.",
     ],
     guided: [
@@ -802,6 +845,7 @@ export const BWL = [
       "Was gehört zur Entscheidung?",
       "Krisenszenario mit niedriger Rendite und fälliger Tilgung rechnen.",
       "Nur den positiven Hebel im Basisszenario berücksichtigen.",
+      "Prüfen, ob ein höherer Kreditbetrag das Zinsrisiko automatisch senkt.",
       "Feste Zahlungen können bei niedrigen Erträgen das Risiko erhöhen.",
     ],
     guided: [
@@ -862,6 +906,7 @@ export const BWL = [
       "Welche Strategie passt zunächst?",
       "Fokussierung auf das Segment Bühnenbedarf.",
       "Kostenführerschaft im Massenmarkt ohne Kostenvorsprung.",
+      "Das Sortiment im Massenmarkt verbreitern, um die Sonderanfertigungen auszugleichen.",
       "Die Fähigkeit bringt in einem klar abgegrenzten Segment einen erkennbaren Kundennutzen.",
     ],
     guided: [

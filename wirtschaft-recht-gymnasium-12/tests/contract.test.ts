@@ -10,6 +10,10 @@ import pinned from "./fixtures/public-contract.json";
 import legacy12 from "./fixtures/de-by-gymnasium-12-wirtschaft-recht-mikrooekonomie-marktformen-monopol-marktversagen-kvt.json";
 import legacy13 from "./fixtures/de-by-gymnasium-13-wirtschaft-recht-wirtschaftspolitik-stabilitaetsgesetz-aussenhandel-kvt.json";
 
+const cardAnswers = new Set(
+  cell.atoms.flatMap((atom) => atom.practice_items.map((card) => card.concept)),
+);
+
 describe("curriculum and lesson contract", () => {
   it("maps each curriculum expectation and every lesson in each of its tracks", () => {
     expect(LESSONS.length).toBe(32);
@@ -41,6 +45,15 @@ describe("curriculum and lesson contract", () => {
       expect(l.paragraphs.some((p) => p.startsWith("Beispiel:"))).toBe(true);
       expect(l.visual!.steps.length).toBeGreaterThan(1);
       expect(l.sourceIds.every((id) => SOURCES.some((s) => s.id === id))).toBe(true);
+      expect(l.tracks).toEqual(TRACKS.filter((track) => l.places[track]));
+      for (const track of l.tracks ?? []) {
+        expect(l.lehrplan).toContain(
+          `WR12 LB ${l.places[track]} (${track}): ${UNIT_TITLES[track][l.places[track]!]}`,
+        );
+      }
+      expect(l.takeaway.length).toBeGreaterThan(50);
+      expect(l.quiz.wrong).not.toContain(l.takeaway);
+      expect(cardAnswers.has(l.takeaway)).toBe(false);
       expect(new Set([l.quiz.answer, ...l.quiz.wrong]).size).toBe(3);
       expect(checkWorkshop(l.workshop, [-1, -1, -1])).toEqual([false, false, false]);
       const choices = l.workshop.entries.map((entry) => entry.target);
@@ -48,8 +61,14 @@ describe("curriculum and lesson contract", () => {
       expect(checkWorkshop(l.workshop, choices)).toEqual([true, true, true]);
       const answers = l.casework.steps.map((_, i) => shownOptions(l.casework, i, l.id).answer);
       expect(checkCase(l.casework, l.id, answers)).toEqual(answers.map(() => true));
+      const incorrect = answers.map((correct) => (correct + 1) % 3);
+      expect(checkCase(l.casework, l.id, incorrect)).toEqual(answers.map(() => false));
+      for (const step of l.casework.steps) expect(new Set(step.options).size).toBe(3);
+      for (const task of [l.tasks[1], l.tasks[2]]) {
+        expect(task.model.length).toBeGreaterThan(50);
+        expect(task.criteria).toHaveLength(3);
+      }
       expect(l.tasks[1].prompt).not.toBe(l.tasks[2].prompt);
-      expect(l.tasks[2].criteria).toHaveLength(3);
     },
   );
 });
@@ -62,6 +81,7 @@ describe("ZAM cell and legacy history", () => {
     const ids = new Set<string>();
     cell.atoms.forEach((atom, i) => {
       const lesson = LESSONS[i];
+      expect(atom.title).toBe(lesson.title);
       expect(atom.source_link).toBe(lessonLink(lesson.id));
       expect(pinned[i]).toEqual({
         lesson: lesson.id,
@@ -99,6 +119,7 @@ describe("ZAM cell and legacy history", () => {
     expect(mapping.status).toBe("proposal-only");
     expect(mapping.approved).toBeNull();
     expect(cell).not.toHaveProperty("retired_items");
+    expect(cell).not.toHaveProperty("replaces");
     const legacy = [legacy12, legacy13].flatMap((tile) =>
       tile.atoms.flatMap((atom) => atom.practice_items.map((item) => `${tile.tile_id}:${item.id}`)),
     );

@@ -4,7 +4,14 @@ export type Level = 1 | 2;
 export type Track = "gA" | "eA";
 export const TRACKS: Track[] = ["gA", "eA"];
 
-export type PracticeKind = "break-even" | "kennzahlen" | "investition" | "kapitalwert" | "bip" | "arbeitsmarkt" | "rente";
+export type PracticeKind =
+  | "break-even"
+  | "kennzahlen"
+  | "investition"
+  | "kapitalwert"
+  | "bip"
+  | "arbeitsmarkt"
+  | "rente";
 export type LabKind = PracticeKind | "konjunktur" | "leverage" | "eigentum";
 
 export interface Check {
@@ -59,6 +66,13 @@ export interface LawNote {
   url?: string;
 }
 
+/** Content that is only taught in the advanced track of a shared lesson. */
+export interface AdvancedSection {
+  title: string;
+  paragraphs: string[];
+  terms: Term[];
+}
+
 export interface Lesson {
   /** Public contract: ZAM cards cite it as #lesson=<id>. */
   id: string;
@@ -71,6 +85,7 @@ export interface Lesson {
   intro: string;
   paragraphs: string[];
   terms: Term[];
+  advanced?: AdvancedSection;
   law?: LawNote[];
   takeaway: string;
   visual?: { title: string; layout?: "comparison"; steps: string[] };

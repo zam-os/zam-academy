@@ -1,8 +1,8 @@
 import { expect, it } from "vitest";
-import { checkExercise } from "../src/exercises/checker";
+import { checkExercise, numberMatches } from "../src/exercises/checker";
 import { makeExercise } from "../src/exercises/generators";
 import { createRng } from "../src/exercises/rng";
-import { fmt } from "../src/format";
+import { fmt, money } from "../src/format";
 import { LABS } from "../src/labs";
 import { clampState, goalsReached, initialState } from "../src/labs/engine";
 import {
@@ -84,4 +84,27 @@ it("recomputes the examples in both currencies, returns and macro calculations",
   expect(gdp(200, 55, 65, 80, 70)).toBe(330);
   expect(percentage(600, 10000)).toBe(6);
   expect(financingBalance(360, 300, 120, 1000)).toBe(-12000);
+});
+
+it("rounds exact half cents away from zero without binary multiplication drift", () => {
+  for (const [input, expected] of [
+    [8.575, 8.58],
+    [1.005, 1.01],
+    [2.675, 2.68],
+    [-8.575, -8.58],
+    [-1.005, -1.01],
+    [-2.675, -2.68],
+    [0.001, 0],
+    [1e-7, 0],
+    [10_000_000, 10_000_000],
+  ])
+    expect(money(input)).toBe(expected);
+  expect(numberMatches("−8,575", -8.58)).toBe(true);
+  expect(numberMatches("−8,575", -8.57)).toBe(false);
+});
+
+it("reports the signed change from the original labour market rate", () => {
+  const task = makeExercise("arbeitsmarkt", createRng(7), 2);
+  expect(task.fields[1].answer).toBeLessThan(0);
+  expect(task.solution).toContain(`${fmt(task.fields[1].answer)} Prozentpunkte`);
 });

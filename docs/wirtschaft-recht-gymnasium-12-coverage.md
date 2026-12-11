@@ -1,6 +1,6 @@
 # Grade 12 Economics and Law curriculum review
 
-The package follows both Bavarian Gymnasium Grade 12 plans. The live [gA curriculum](https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/wirtschaft-und-recht/grundlegend) and [eA curriculum](https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/wirtschaft-und-recht/erhoeht) were checked on 2026-12-10. The [coverage matrix](../wirtschaft-recht-gymnasium-12/coverage.json) records the HTML digests, teaching hours and all 37 expectations. [The wording check](../wirtschaft-recht-gymnasium-12/scripts/check-curriculum.mjs) compares the extracted text and row counts with the downloaded HTML.
+The package follows both Bavarian Gymnasium Grade 12 plans. The live [gA curriculum](https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/wirtschaft-und-recht/grundlegend) and [eA curriculum](https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/wirtschaft-und-recht/erhoeht) were checked on 2026-12-10. The [coverage matrix](../wirtschaft-recht-gymnasium-12/coverage.json) records the HTML digests, teaching hours and all 37 expectations. [The wording check](../wirtschaft-recht-gymnasium-12/scripts/check-curriculum.mjs) compares the extracted text and row counts with the pinned HTML snapshots in CI. It also accepts two freshly downloaded source files.
 
 | Learner path | Business administration | Economics | Civil law |
 | --- | --- | --- | --- |
@@ -22,4 +22,4 @@ Seven rows in the matrix are marked `supported`. A factory visit, current bargai
 | C · keep active | 5 | The monopoly, externalities, policy synthesis and trade items do not have a single equivalent retrieval. |
 | Previously mapped | 2 | Their approved successors are in the Grade 11 cell. |
 
-The cell ships with fresh IDs and the proposal remains pending Thomas’s explicit approval. The proposal asks whether the adjacent Grade 13 objectives card belongs in the Grade 12 migration. The unit test reconciles both snapshots, verifies the candidate slug and checks the published cell for pending transfer or retirement declarations.
+The cell ships with fresh IDs and the proposal remains pending Thomas’s explicit approval. The proposal asks whether the adjacent Grade 13 objectives card belongs in the Grade 12 migration. The unit test reconciles the item IDs, verifies the candidate slug and checks the cell for pending transfer or retirement declarations. The CI legacy check verifies both source hashes and the already approved Grade 11 successors.

@@ -12,11 +12,12 @@ interface LessonInput {
   explanation: string[];
   example: string;
   terms: Array<[term: string, definition: string]>;
+  advanced?: Lesson["advanced"];
   takeaway: string;
   diagram: [title: string, ...steps: string[]];
   check: [question: string, answer: string, wrong1: string, wrong2: string, why: string];
   sort: [Route, Route, Route];
-  case: [story: string, question: string, answer: string, wrong: string, why: string];
+  case: [story: string, question: string, answer: string, wrong1: string, wrong2: string, why: string];
   guided: Prompt;
   transfer: Prompt;
   cues: [string, string, string];
@@ -30,7 +31,7 @@ interface LessonInput {
 /** The two assignments share the lesson's assessment criteria but use different cases. */
 export function defineLesson(id: string, input: LessonInput): Lesson {
   const [question, answer, wrong1, wrong2, explanation] = input.check;
-  const [story, caseQuestion, verdict, caseWrong, reason] = input.case;
+  const [story, caseQuestion, verdict, caseWrong1, caseWrong2, reason] = input.case;
   const [diagramTitle, ...steps] = input.diagram;
   const criteria = input.cues;
   const categories = shuffle(
@@ -55,6 +56,7 @@ export function defineLesson(id: string, input: LessonInput): Lesson {
     intro: input.hook,
     paragraphs: [...input.explanation, `Beispiel: ${input.example}`],
     terms: input.terms.map(([term, text]) => ({ term, text })),
+    advanced: input.advanced,
     takeaway: input.takeaway,
     visual: { title: diagramTitle, steps, layout: input.layout },
     sourceIds: [
@@ -74,7 +76,14 @@ export function defineLesson(id: string, input: LessonInput): Lesson {
     casework: {
       title: "Entscheide im Fall",
       story,
-      steps: [{ question: caseQuestion, options: [verdict, caseWrong], answer: 0, explanation: reason }],
+      steps: [
+        {
+          question: caseQuestion,
+          options: [verdict, caseWrong1, caseWrong2],
+          answer: 0,
+          explanation: reason,
+        },
+      ],
       verdict: reason,
     },
     tasks: { 1: toTask(input.guided), 2: toTask(input.transfer) },

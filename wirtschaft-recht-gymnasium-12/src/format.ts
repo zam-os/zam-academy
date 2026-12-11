@@ -6,17 +6,29 @@ const nf = new Intl.NumberFormat("de-DE", { maximumFractionDigits: 2 });
  */
 export const fmt = (value: number): string => nf.format(value + 0).replace("-", "\u2212");
 
-const euroFormat = new Intl.NumberFormat("de-DE", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+const euroFormat = new Intl.NumberFormat("de-DE", {
+  minimumFractionDigits: 2,
+  maximumFractionDigits: 2,
+});
 /** An amount with two decimals and the real minus sign, for example "1.234,50". */
 export const euro = (value: number): string => euroFormat.format(value + 0).replace("-", "\u2212");
 
-export const money = (value: number): number => Math.round((value + Number.EPSILON) * 100) / 100;
+/** Commercial rounding: an exact half cent rounds away from zero. */
+export function money(value: number): number {
+  if (!Number.isFinite(value)) throw new Error("Geldbeträge müssen endliche Zahlen sein.");
+  const [mantissa, exponent = "0"] = String(Math.abs(value)).split("e");
+  const [integer, fraction = ""] = mantissa.split(".");
+  const units = BigInt(integer + fraction);
+  const places = fraction.length - Number(exponent) - 2;
+  const scale = 10n ** BigInt(Math.abs(places));
+  const cents = places > 0 ? (2n * units + scale) / (2n * scale) : units * scale;
+  return cents === 0n ? 0 : (Math.sign(value) * Number(cents)) / 100;
+}
 
 export const esc = (text: string): string =>
   text.replace(
     /[&<>"']/g,
-    (char) =>
-      ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[char] ?? char,
+    (char) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[char] ?? char,
   );
 
 /** Escapes first, then allows **bold** only, so lesson text stays inert HTML. */

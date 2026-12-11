@@ -53,6 +53,7 @@ export const VWL = [
       "Welche Zielbeziehung ist plausibel?",
       "Der Wachstumsimpuls kann mit Preisstabilität in Konflikt geraten.",
       "Mehr Nachfrage senkt bei ausgelasteter Produktion zwangsläufig die Preise.",
+      "Der mögliche Konflikt betrifft ausschließlich den Außenhandel.",
       "Bei knapper Kapazität kann Nachfrage eher Preise als produzierte Menge erhöhen.",
     ],
     guided: [
@@ -112,6 +113,7 @@ export const VWL = [
       "Wie beschreibst du die Lage?",
       "Hohes Niveau bei abwärtsgerichteter Dynamik.",
       "Ein Aufschwung, weil das Niveau über Trend liegt.",
+      "Unterdurchschnittliches Niveau, weil die Produktion in zwei Quartalen sinkt.",
       "Ein hoher Stand und eine negative Veränderung können gleichzeitig auftreten.",
     ],
     guided: [
@@ -179,6 +181,7 @@ export const VWL = [
       "Was ändert sich im Modell?",
       "C und M steigen gleich stark, das BIP bleibt gleich.",
       "Das BIP steigt sofort um den ganzen Kaufpreis.",
+      "Das BIP fällt um 5 Mrd. €, weil allein der Importabzug zählt.",
       "Der Importabzug gleicht den zusätzlichen Konsum im vorgegebenen Modell aus.",
     ],
     guided: [
@@ -248,6 +251,7 @@ export const VWL = [
       "Was folgt für die Wertschöpfung?",
       "Sie wird zwischen den beiden Betrieben anders verteilt.",
       "Sie verdoppelt sich, weil zwei Betriebe beteiligt sind.",
+      "Sie sinkt um den gesamten Rechnungsbetrag des Dienstleisters.",
       "Die Rechnung zieht den eingekauften Dienst beim Fertiger ab und erfasst seine Wertschöpfung beim Anbieter.",
     ],
     guided: [
@@ -321,6 +325,7 @@ export const VWL = [
       "Was prüfst du?",
       "Erwerbstätigkeit und Änderungen der Bezugsgruppe.",
       "Nur die Quote, denn ihr Sinken belegt zusätzliche Stellen.",
+      "Die Zahl offener Stellen genügt, selbst wenn sich die Bezugsgruppe verändert.",
       "Die Quote kann sinken, ohne dass mehr Menschen tatsächlich beschäftigt sind.",
     ],
     guided: [
@@ -392,6 +397,7 @@ export const VWL = [
       "Was ist naheliegend?",
       "Zusätzlich eine allgemeine konjunkturelle Abschwächung prüfen.",
       "Den Anstieg vollständig mit dem Winter erklären.",
+      "Den gesamten Anstieg als kurzfristige Suche zwischen zwei Stellen einordnen.",
       "Der bereinigte, breite Anstieg spricht für eine zusätzliche Ursache.",
     ],
     guided: [
@@ -460,6 +466,7 @@ export const VWL = [
       "Was folgt für den inländischen Wachstumseffekt?",
       "Er kann kleiner sein als die zusätzlichen Ausgaben.",
       "Er entspricht immer dem vollen Zahlungsbetrag.",
+      "Er übersteigt den Betrag allein deshalb, weil ein Teil der Bestellungen importiert wird.",
       "Importierte Leistung ist kein Teil des inländischen Produktionszuwachses.",
     ],
     guided: [
@@ -526,6 +533,7 @@ export const VWL = [
       "Welchen Effekt musst du prüfen?",
       "Den Mitnahmeeffekt und damit den tatsächlich zusätzlichen Nutzen.",
       "Ein sicheres Wachstum in Höhe der gesamten Fördersumme.",
+      "Nur die Höhe der Auszahlung je Antrag prüfen und die frühere Planung ausblenden.",
       "Die Gesamtausgabe entspricht nicht der zusätzlich ausgelösten Investition.",
     ],
     guided: [
@@ -596,6 +604,7 @@ export const VWL = [
       "Was ändert das an der Kostensicht?",
       "Produktivität und bessere Personalbindung können den Lohneffekt teilweise ausgleichen.",
       "Lohnstückkosten steigen zwangsläufig im gleichen Maß wie der Lohn.",
+      "Höhere Produktivität erhöht für sich genommen die Personalkosten je Stück.",
       "Lohnstückkosten hängen auch von produzierter Menge je Arbeitseinheit ab.",
     ],
     guided: [
@@ -658,6 +667,7 @@ export const VWL = [
       "Ist eine unveränderte Lohnquote plausibel?",
       "Ja. Zähler und Nenner können im selben Verhältnis wachsen.",
       "Nein. Jeder Abschluss hebt die Lohnquote um genau die Tarifsteigerung.",
+      "Nein. Steigende Gewinne senken die Lohnquote auch bei gleich stark wachsenden Entgelten.",
       "Der Abschluss allein bestimmt den gesamtwirtschaftlichen Nenner nicht.",
     ],
     guided: [
@@ -722,6 +732,7 @@ export const VWL = [
       "Was musst du für eine sachgerechte Analyse unterscheiden?",
       "Gesundheitskosten und Rentenbezugsdauer haben unterschiedliche Ursachen.",
       "Jeder Anstieg stammt aus derselben Anlageentwicklung.",
+      "Beide Ausgaben ändern sich stets im Verhältnis der Zahl der Beitragszahlenden.",
       "Die Versicherungszweige sichern unterschiedliche Risiken ab.",
     ],
     guided: [
@@ -798,6 +809,7 @@ export const VWL = [
       "Was prüfst du?",
       "Ob Höhe, Zusatzleistungen und Finanzierung den Bedarf abdecken.",
       "Nur, ob alle dieselbe Auszahlung erhalten.",
+      "Nur die Gesamtausgaben vergleichen, um den individuellen Schutz abzulesen.",
       "Gleiche Auszahlung bedeutet bei unterschiedlichen Bedarfen nicht gleiche Absicherung.",
     ],
     guided: [

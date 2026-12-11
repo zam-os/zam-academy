@@ -43,6 +43,22 @@ import {
 } from "./workshop";
 import { parseTrainingDeepLink, zamEnrolRequest } from "./zam/zam-link";
 
+const THEME_KEY = "wr_gy12_academy_theme";
+const themeOptions = { system: "System", light: "Hell", dark: "Dunkel" };
+
+function applyTheme(theme: string | null) {
+  const mode = theme === "light" || theme === "dark" ? theme : "system";
+  if (mode === "system") delete document.documentElement.dataset.theme;
+  else document.documentElement.dataset.theme = mode;
+  return mode;
+}
+
+try {
+  applyTheme(localStorage.getItem(THEME_KEY));
+} catch {
+  // A locked browser ignores saved options and follows its system setting.
+}
+
 const loaded = loadProgress();
 const p = loaded.progress;
 let persistent = loaded.persistent;
@@ -141,7 +157,7 @@ function render() {
   const visible = path();
   const stage = stageOf(lesson, p.track);
   app.innerHTML = `<a class="skip-link" href="#lesson">Zum Lerninhalt</a>
-    <header class="topbar"><a class="brand" href="https://academy.zam-os.org/">ZAM <span>ACADEMY</span></a><span class="course-label">Bayern · Gymnasium · ${esc(TRACK_SHORT[p.track])}</span><button id="menu-button" class="quiet menu-only" aria-controls="sidebar" aria-expanded="${menuOpen}">☰ Lernpfad ${c.done}/${c.total}</button><button id="map-button" class="quiet">🗺️ Lernlandkarte</button><button id="sources-button" class="quiet">Quellen & Praxis</button></header>
+    <header class="topbar"><a class="brand" href="https://academy.zam-os.org/">ZAM <span>ACADEMY</span></a><span class="course-label">Bayern · Gymnasium · ${esc(TRACK_SHORT[p.track])}</span><button id="menu-button" class="quiet menu-only" aria-controls="sidebar" aria-expanded="${menuOpen}">☰ Lernpfad ${c.done}/${c.total}</button><button id="map-button" class="quiet">🗺️ Lernlandkarte</button><button id="sources-button" class="quiet">Quellen & Praxis</button><select id="theme" aria-label="Farbschema">${Object.entries(themeOptions).map(([id, label]) => `<option value="${id}" ${id === (document.documentElement.dataset.theme ?? "system") ? "selected" : ""}>${label}</option>`).join("")}</select></header>
     <div class="shell"><aside id="sidebar" class="sidebar ${menuOpen ? "open" : ""}" aria-label="Lernpfad"><div class="sidebar-heading"><span class="eyebrow">Dein Lernpfad</span><h1>Wirtschaft <span>&amp;</span> Recht 12</h1><label class="small track-select">Anforderungsniveau <select id="track">${TRACKS.map((t) => `<option value="${t}" ${t === p.track ? "selected" : ""}>${esc(TRACK_LABELS[t])}</option>`).join("")}</select></label></div>
       <div class="progress-box"><div><strong id="progress-count">${c.done} / ${c.total}</strong><span>Lektionen</span></div><progress id="progress" max="${c.total}" value="${c.done}" aria-label="Abgeschlossene Lektionen"></progress></div>
       <nav>${stagesOf(p.track).map((s) => {
@@ -171,6 +187,15 @@ function render() {
     menuOpen = false;
     render();
     window.scrollTo({ top: 0, behavior: "instant" });
+  });
+  $<HTMLSelectElement>("#theme").addEventListener("change", (event) => {
+    const mode = applyTheme((event.target as HTMLSelectElement).value);
+    try {
+      if (mode === "system") localStorage.removeItem(THEME_KEY);
+      else localStorage.setItem(THEME_KEY, mode);
+    } catch {
+      // The selected palette still works on this page without storage.
+    }
   });
   $("#sources-button").addEventListener("click", () => {
     const d = $<HTMLDetailsElement>("#practice-note");
@@ -236,14 +261,21 @@ function mapHtml(): string {
   return `<div class="hero"><span class="eyebrow">Lernlandkarte</span><h2>Dein Weg durch Wirtschaft und Recht 12</h2><p>Beide Pfade verbinden Betriebswirtschaft, Volkswirtschaft und Zivilrecht. Im erhöhten Niveau kommen unter anderem Bilanzanalyse, Kapitalwert und Gefährdungshaftung dazu.</p>${chooser}<p>${c.total} Lektionen. ${c.done ? `Bisher geschafft: ${c.done}.` : "Starte, wo du willst."}</p>${next ? `<button class="primary" data-lesson="${next.id}">${c.done ? "Weiterlernen" : "Los geht’s"}: ${esc(next.title)} →</button>` : '<p class="notice">Alle Lektionen sind geschafft. Wiederhole mit ZAM, was du behalten willst.</p>'}</div><div class="map-grid">${cards}</div>`;
 }
 
+function termsHtml(terms: Lesson["terms"]) {
+  if (!terms.length) return "";
+  return `<dl class="terms">${terms.map(({ term, text }) => `<div><dt>${esc(term)}</dt><dd>${rich(text)}</dd></div>`).join("")}</dl>`;
+}
+
 function lessonHtml(lesson: Lesson): string {
   const stage = stageOf(lesson, p.track);
+  const advanced = p.track === "eA" ? lesson.advanced : undefined;
   return `<div class="lesson-band"><span class="band-glyph" aria-hidden="true">${stage.glyph}</span><div><span class="eyebrow">Lernbereich ${esc(lesson.places[p.track] ?? String(stage.lb))} · ${esc(stage.title)}</span><h2 class="lesson-title">${esc(lesson.title)}</h2></div><label class="level-switch">Übungsniveau <select id="level"><option value="1" ${p.level === 1 ? "selected" : ""}>1 · Mit Leitfragen</option><option value="2" ${p.level === 2 ? "selected" : ""}>2 · Übertragen</option></select></label></div>
     <p class="lehrplan-tag">${(lesson.tracks ?? []).map((t) => `<span class="chip">${esc(TRACK_SHORT[t])}</span>`).join("")}<span>${esc(lesson.lehrplan ?? "")}</span></p>
     <p class="intro">${esc(lesson.intro)}</p>
     <div class="reading">${lesson.paragraphs.map((x) => `<p>${rich(x)}</p>`).join("")}</div>
     ${lesson.visual ? visualHtml(lesson.visual) : ""}
-    ${lesson.terms.length ? `<dl class="terms">${lesson.terms.map((t) => `<div><dt>${esc(t.term)}</dt><dd>${rich(t.text)}</dd></div>`).join("")}</dl>` : ""}
+    ${termsHtml(lesson.terms)}
+    ${advanced ? `<section class="panel advanced-lesson"><div class="eyebrow">Vertiefung · eA</div><h3>${esc(advanced.title)}</h3><div class="reading">${advanced.paragraphs.map((text) => `<p>${rich(text)}</p>`).join("")}</div>${termsHtml(advanced.terms)}</section>` : ""}
     ${(lesson.law ?? []).map((l) => `<aside class="law"><span class="law-tag">Im Gesetz</span><strong>${esc(l.ref)}</strong><p>${rich(l.text)}</p>${l.url ? `<a href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">Gesetzestext öffnen ↗</a>` : ""}</aside>`).join("")}
     <div class="takeaway"><span>Zum Mitnehmen</span><p>${rich(lesson.takeaway)}</p></div>
     <div class="evidence" id="evidence"></div>
@@ -556,7 +588,7 @@ function footerHtml() {
     )
     .join(
       "",
-    )}${storageHint()}<label class="criterion"><input id="performed" type="checkbox" ${note.performed ? "checked" : ""}> Ich habe die Maßnahme selbst durchgeführt.</label><p id="note-status" role="status"></p><h2>Mit ZAM behalten</h2><p>Die zugehörige Zelle hält das Gelernte mit Wiederholungskarten fest. Jede Karte führt direkt zur passenden Lektion.</p><p class="small">Die Anfrage an deinen ZAM-Agenten lautet: „${esc(zamEnrolRequest())}“</p><h2>Begriffe und Formeln</h2><div class="reference-lessons">${path().map((lesson) => `<details><summary>${esc(lesson.title)}</summary><dl class="terms">${lesson.terms.map((item) => `<div><dt>${esc(item.term)}</dt><dd>${rich(item.text)}</dd></div>`).join("")}</dl><button type="button" class="quiet" data-lesson="${lesson.id}">Zur Lektion</button></details>`).join("")}</div><h2>Quellen</h2><ul>${SOURCES.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.label)}</a></li>`).join("")}</ul><p class="small">Bayerischer LehrplanPLUS, Gymnasium, Wirtschaft und Recht 12: <a href="${esc(CURRICULUM_URLS.gA)}" target="_blank" rel="noopener noreferrer">Fachlehrplan gA</a> und <a href="${esc(CURRICULUM_URLS.eA)}" target="_blank" rel="noopener noreferrer">Fachlehrplan eA</a>. Stand: ${EDITORIAL_DATE}.</p><section aria-labelledby="for-adults"><h2 id="for-adults">Für Eltern und Lehrkräfte</h2><p>Lernstand, Begründungen und Praxisnotizen bleiben im Browserprofil auf diesem Gerät. Lernende schätzen ihre eigenen Antworten anhand der Beispiele ein. Bei geteilten Benutzerkonten löscht „Fortschritt zurücksetzen“ die Texte und den Lernstand dieses Pakets.</p></section><button type="button" id="reset-progress" class="quiet">Fortschritt zurücksetzen</button></details>`;
+    )}${storageHint()}<label class="criterion"><input id="performed" type="checkbox" ${note.performed ? "checked" : ""}> Ich habe die Maßnahme selbst durchgeführt.</label><p id="note-status" role="status"></p><h2>Mit ZAM behalten</h2><p>Die zugehörige Zelle hält das Gelernte mit Wiederholungskarten fest. Jede Karte führt direkt zur passenden Lektion.</p><p class="small">Die Anfrage an deinen ZAM-Agenten lautet: „${esc(zamEnrolRequest())}“</p><h2>Begriffe und Formeln</h2><div class="reference-lessons">${path().map((lesson) => `<details><summary>${esc(lesson.title)}</summary>${termsHtml(p.track === "eA" ? [...lesson.terms, ...(lesson.advanced?.terms ?? [])] : lesson.terms)}<button type="button" class="quiet" data-lesson="${lesson.id}">Zur Lektion</button></details>`).join("")}</div><h2>Quellen</h2><ul>${SOURCES.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.label)}</a></li>`).join("")}</ul><p class="small">Bayerischer LehrplanPLUS, Gymnasium, Wirtschaft und Recht 12: <a href="${esc(CURRICULUM_URLS.gA)}" target="_blank" rel="noopener noreferrer">Fachlehrplan gA</a> und <a href="${esc(CURRICULUM_URLS.eA)}" target="_blank" rel="noopener noreferrer">Fachlehrplan eA</a>. Stand: ${EDITORIAL_DATE}.</p><section aria-labelledby="for-adults"><h2 id="for-adults">Für Eltern und Lehrkräfte</h2><p>Lernstand, Begründungen und Praxisnotizen bleiben im Browserprofil auf diesem Gerät. Lernende schätzen ihre eigenen Antworten anhand der Beispiele ein. Bei geteilten Benutzerkonten löscht „Fortschritt zurücksetzen“ die Texte und den Lernstand dieses Pakets.</p></section><button type="button" id="reset-progress" class="quiet">Fortschritt zurücksetzen</button></details>`;
 }
 function bindNote() {
   const update = () => {

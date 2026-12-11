@@ -1,3 +1,4 @@
+import { money } from "../format";
 import type { Exercise } from "../model/types";
 
 /** Accept German/English decimals, grouping and an optional trailing unit. */
@@ -29,7 +30,7 @@ export function parseNumbers(raw: string): number[] {
 
 /** Amounts and rates are accepted as the correctly rounded hundredth, never within an error band. */
 export const numberMatches = (raw: string, expected: number): boolean =>
-  parseNumbers(raw).some((n) => Math.abs(n - expected) < 0.005001);
+  parseNumbers(raw).some((n) => money(n) === money(expected));
 
 export function checkExercise(task: Exercise, values: string[]): boolean {
   return (

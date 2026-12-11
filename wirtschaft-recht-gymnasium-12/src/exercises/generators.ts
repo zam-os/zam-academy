@@ -171,7 +171,7 @@ const generators: Record<PracticeKind, Generator> = {
       prompt: `Von ${fmt(people)} zivilen Erwerbspersonen sind ${fmt(unemployed)} registriert arbeitslos. ${fmt(drop)} Arbeitslose ziehen weg und fallen aus der Statistik. Berechne die neue Quote und ihre Veränderung in Prozentpunkten (neu minus alt).`,
       fields: [field("Neue Quote", next, "%"), field("Veränderung", next - initial, "Prozentpunkte")],
       hint: "Verringere Zähler und Nenner. Subtrahiere die alte Quote erst nach der Berechnung der neuen.",
-      solution: `Die Quote sinkt von ${fmt(initial)} % auf ${fmt(next)} %, also um ${fmt(initial - next)} Prozentpunkte. Zusätzliche Beschäftigung entsteht im Modell dadurch nicht.`,
+      solution: `Die Quote sinkt von ${fmt(initial)} % auf ${fmt(next)} %, Die Veränderung (neu minus alt) beträgt ${fmt(next - initial)} Prozentpunkte. Zusätzliche Beschäftigung entsteht im Modell dadurch nicht.`,
     };
   },
   rente: (rng, level) => {

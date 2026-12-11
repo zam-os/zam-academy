@@ -58,6 +58,7 @@ export const RECHT = [
       "Kann Lee bereits Zahlung und Eigentumsübertragung getrennt prüfen?",
       "Ja. Kaufpflichten bestehen, Eigentum setzt ein eigenes Verfügungsgeschäft voraus.",
       "Nein. Der Kaufvertrag ersetzt jede Prüfung der Übereignung.",
+      "Nur die Kaufpreiszahlung zählt. Bis dahin kann auch kein Anspruch bestehen.",
       "Pflichten aus § 433 BGB sind von Eigentumsübertragung nach Sachenrecht zu unterscheiden.",
     ],
     guided: [
@@ -125,6 +126,7 @@ export const RECHT = [
       "Was fehlt?",
       "Anspruchsgrundlage und Begründung anhand konkreter Merkmale.",
       "Nur die Umformulierung in die Vergangenheitsform.",
+      "Ein genaueres Gerechtigkeitsurteil reicht aus, wenn die Anspruchsgrundlage fehlt.",
       "Gerechtigkeitsabwägung ersetzt keine Subsumtion unter geltende Vorschriften.",
     ],
     guided: [
@@ -191,6 +193,7 @@ export const RECHT = [
       "Welche Prüfung ist entscheidend?",
       "Das vereinbarte Besitzrecht kann die sofortige Herausgabe hindern.",
       "Eigentum verdrängt jede noch laufende Leihe automatisch.",
+      "Besitz allein genügt, um jede spätere Rückgabe dauerhaft zu verweigern.",
       "Ein wirksamer Leihvertrag kann gegenüber der Eigentümerin ein Besitzrecht vermitteln.",
     ],
     guided: [
@@ -269,6 +272,7 @@ export const RECHT = [
       "Gegen wen richtet sich die Forderung nach Erlösherausgabe?",
       "Gegen den Nichtberechtigten, der verkauft und den Erlös erhalten hat.",
       "Gegen die Käuferin allein wegen ihres wirksamen Erwerbs.",
+      "Gegen den Nichtberechtigten auf Rückgabe der Kamera, auch wenn dieser sie nicht mehr besitzt.",
       "§ 816 Abs. 1 Satz 1 BGB schöpft beim nichtberechtigt Verfügenden das durch die wirksame Verfügung Erlangte ab.",
     ],
     guided: [
@@ -358,6 +362,7 @@ export const RECHT = [
       "Welche Kosten sind zu prüfen?",
       "Nur der zurechenbar durch den Stoß entstandene Schaden.",
       "Jeder Mangel des Tablets unabhängig vom Entstehungszeitpunkt.",
+      "Nur der ältere Kratzer, wenn seine Reparatur günstiger ist.",
       "Der Ersatz stellt den Zustand ohne das schädigende Ereignis her.",
     ],
     guided: [
@@ -441,6 +446,7 @@ export const RECHT = [
       "Welches Merkmal ist vertieft zu prüfen?",
       "Ob sich beim Aussteigen noch eine dem Fahrzeugbetrieb zurechenbare Gefahr verwirklicht hat.",
       "Ob der Halter den Sturz ausdrücklich wollte.",
+      "Ob allein der Kaufvertrag über das Fahrzeug die Haftung des Halters auslöst.",
       "Das Aussteigen kann noch mit dem Betrieb zusammenhängen. Ort, Zeitpunkt und Zusammenhang sind zu begründen.",
     ],
     guided: [
