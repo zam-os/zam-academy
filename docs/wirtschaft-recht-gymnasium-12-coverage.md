@@ -13,13 +13,13 @@ Seven rows in the matrix are marked `supported`. A factory visit, current bargai
 
 ## Legacy practice items
 
-[The migration proposal](../wirtschaft-recht-gymnasium-12/replaces-de-by.json) inventories eight items in the legacy Grade 12 microeconomics and Grade 13 economic-policy fixtures. The [Grade 11 mapping](wirtschaft-recht-gymnasium-11-coverage.md) already accounts for the two items on public goods and comparative advantage. Both are identified by their existing destination and excluded from this proposal's A/B/C counts.
+[The approved mapping](../wirtschaft-recht-gymnasium-12/replaces-de-by.json) inventories eight items in the legacy Grade 12 microeconomics and Grade 13 economic-policy fixtures. The [Grade 11 mapping](wirtschaft-recht-gymnasium-11-coverage.md) already accounts for the two items on public goods and comparative advantage. Both are identified by their existing destination and excluded from the Grade 12 A/B/C counts.
 
 | Inventory status | Count | Rationale |
 | --- | ---: | --- |
-| A · proposed replacement | 1 | The legacy Grade 13 card on all four § 1 StabG objectives matches the new recall card in Grade 12 LB 2.1. |
+| A · approved replacement | 1 | The legacy Grade 13 card on all four § 1 StabG objectives matches the new recall card in Grade 12 LB 2.1. |
 | B · equivalent full synthesis | 0 | The older composite prompts include additional concepts or materially different claims. |
 | C · keep active | 5 | The monopoly, externalities, policy synthesis and trade items do not have a single equivalent retrieval. |
 | Previously mapped | 2 | Their approved successors are in the Grade 11 cell. |
 
-The cell ships with fresh IDs and the proposal remains pending Thomas’s explicit approval. The proposal asks whether the adjacent Grade 13 objectives card belongs in the Grade 12 migration. The unit test reconciles the item IDs, verifies the candidate slug and checks the cell for pending transfer or retirement declarations. The CI legacy check verifies both source hashes and the already approved Grade 11 successors.
+Thomas approved the mapping on 2026-12-11 in the Codex chat for PR #326. The cell transfers the Grade 13 history through `replaces` on the Grade 12 recall card. The five C rows stay active. The CI checks verify both fixture hashes, the prior Grade 11 successors, the preserved card and review history, repeat installs and rollback if a learner already has both cards.

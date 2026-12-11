@@ -1,8 +1,9 @@
 {
   "schema": 1,
-  "status": "proposal-only",
-  "approved": null,
-  "note": "One proposed equivalent retrieval and five keep-active decisions. Two additional items were mapped in the approved Grade 11 package and are listed only to reconcile the snapshots.",
+  "status": "approved",
+  "approved": "2026-12-11",
+  "source": "Thomas, Codex chat for zam-os/zam-academy PR #326, 2026-12-11: “Zuordnung der Altkarten freigegeben. Du darfst als Admin mergen.”",
+  "note": "Approved: one Grade 13 recall item on the four § 1 StabG objectives moves to Grade 12. Five C items stay active. The two previously mapped items keep their approved Grade 11 successors.",
   "source_repository": "zam-os/zam",
   "source_commit": "215ee0dc470436bc38286b52fad5e5f8630db8d4",
   "sources": [
@@ -69,7 +70,7 @@
       "de_by_question": "Welche 4 gesamtwirtschaftlichen Ziele verankert § 1 des deutschen Stabilitäts- und Wachstumsgesetzes (StabG von 1967) im sogenannten 'Magischen Viereck'?",
       "category": "A",
       "academy_slug": "wrg12-magisches-viereck-ziele",
-      "action": "propose-replace-after-approval",
+      "action": "replace",
       "reason": "Same four statutory policy objectives under § 1 StabG. See WR12 LB 2.1 (gA and eA)."
     },
     {

@@ -193,6 +193,7 @@
   "wirtschaft-recht-gymnasium-11": {"cellChecks": ["validate-migration"]},
   "wirtschaft-recht-gymnasium-12": {
     "appChecks": ["verify-release", "check-curriculum", "verify-legacy"],
+    "cellChecks": ["validate-migration"],
     "appInputs": [
       "wirtschaft-recht-gymnasium-11/cell.json",
       "wirtschaft-recht-gymnasium-11/replaces-de-by.json"

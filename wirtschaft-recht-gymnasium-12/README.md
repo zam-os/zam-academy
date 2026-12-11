@@ -17,4 +17,4 @@ node scripts/check-curriculum.mjs
 node scripts/verify-legacy.mjs
 ```
 
-See the [curriculum and legacy-card review](../docs/wirtschaft-recht-gymnasium-12-coverage.md) for expectations that require external practice and the proposal for existing cards. Version 0.0 is open for teacher review.
+See the [curriculum and legacy-card review](../docs/wirtschaft-recht-gymnasium-12-coverage.md) for expectations that require external practice and the approved mapping for existing cards. Version 0.0 is open for teacher review.

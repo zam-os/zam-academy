@@ -115,9 +115,10 @@ describe("ZAM cell and legacy history", () => {
       }
     });
   });
-  it("accounts for both legacy snapshots without activating transfers", () => {
-    expect(mapping.status).toBe("proposal-only");
-    expect(mapping.approved).toBeNull();
+  it("declares exactly the approved transfer and accounts for both legacy snapshots", () => {
+    expect(mapping.status).toBe("approved");
+    expect(mapping.approved).toBe("2026-12-11");
+    expect(mapping.source).toContain("Zuordnung der Altkarten freigegeben.");
     expect(cell).not.toHaveProperty("retired_items");
     expect(cell).not.toHaveProperty("replaces");
     const legacy = [legacy12, legacy13].flatMap((tile) =>
@@ -129,12 +130,15 @@ describe("ZAM cell and legacy history", () => {
     expect([...reviewed].sort()).toEqual(legacy.sort());
     expect(mapping.rows.filter((r) => r.category === "C")).toHaveLength(5);
     expect(mapping.rows.filter((r) => r.category === "A")).toHaveLength(1);
-    const practice = cell.atoms.flatMap((a) => a.practice_items);
-    for (const item of practice) expect(item).not.toHaveProperty("replaces");
+    const practice: { slug: string; replaces?: string[] }[] = cell.atoms.flatMap(
+      (a) => a.practice_items,
+    );
+    const linked = practice.flatMap((item) => (item.replaces ?? []).map((oldId) => [oldId, item.slug]));
+    expect(linked).toEqual([["01K8GDH0000000000000000J01", "wrg12-magisches-viereck-ziele"]]);
     for (const row of mapping.rows) {
       expect(row.reason).toBeTruthy();
       if (row.category === "A") {
-        expect(row.action).toBe("propose-replace-after-approval");
+        expect(row.action).toBe("replace");
         expect(practice.filter((p) => p.slug === row.academy_slug)).toHaveLength(1);
       } else expect(row.action).toBe("keep-active");
     }
