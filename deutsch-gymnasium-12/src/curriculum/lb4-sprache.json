@@ -8,7 +8,7 @@
 			"4.1"
 		],
 		"paragraphs": [
-			"Sprache ist nicht einheitlich: Sie existiert in Varietäten — Dialekt, Regiolekt, Soziolekt (etwa Jugendsprache), Fachsprache und Standardsprache. Mehrsprachigkeit und Sprachenvielfalt prägen den gegenwärtigen Sprachgebrauch; Menschen wechseln zwischen Varietäten und Sprachen (Code-Switching), je nach Situation und Gegenüber. Spracherwerb geschieht nicht nur in der Kindheit, sondern lebenslang, auch beim Erwerb weiterer Sprachen. Wer das untersucht, vertieft sein Sprachbewusstsein und erkennt, dass Varietäten nicht „besser“ oder „schlechter“, sondern funktional verschieden sind.",
+			"Sprache ist nicht einheitlich: Sie existiert in Varietäten — Dialekt, Regiolekt, Soziolekt (etwa Jugendsprache), Fachsprache und Standardsprache. Mehrsprachigkeit und Sprachenvielfalt prägen den gegenwärtigen Sprachgebrauch; Menschen wechseln zwischen Varietäten und Sprachen (Code-Switching), je nach Situation und Gegenüber. Zum Sprachgebrauch gehört auch der Erwerb: Kinder durchlaufen Lallen, erste Wörter und Zweiwortäußerungen und bilden Regeln; Behaviorismus (Skinner: Nachahmung und Belohnung), Nativismus (Chomsky: angeborene Sprachfähigkeit) und Interaktionismus (Bruner: Unterstützungssystem) erklären ihn verschieden, heute meist als Zusammenwirken. Wer das untersucht, vertieft sein Sprachbewusstsein und erkennt, dass Varietäten nicht „besser“ oder „schlechter“, sondern funktional verschieden sind.",
 			"Beispiel: Eine Schülerin spricht zu Hause Dialekt, in der Schule Standardsprache und mit Freunden einen Soziolekt mit Anglizismen. Das ist kein Mangel, sondern situationsangemessenes Code-Switching. Mehrsprachige Schüler bringen zusätzlich Wissen aus anderen Sprachen ein. Die Untersuchung fragt: Welche Varietät passt zu welcher Situation, und welche Vorurteile gibt es gegen bestimmte Varietäten?"
 		],
 		"material": "Beobachtung:\n„Eine Schülerin spricht zu Hause Dialekt, in der Schule Standardsprache, mit Freunden einen Soziolekt mit Anglizismen. Untersuche das Code-Switching und reflektiere Vorurteile gegen Varietäten.“",
@@ -33,14 +33,14 @@
 				"feedback": "Code-Switching ist eine Kompetenz, die situationsangemessen zwischen Varietäten wechselt."
 			},
 			{
-				"prompt": "Wie sind Sprachvarietäten zu bewerten?",
+				"prompt": "Was zeigen Übergeneralisierungen wie „Ich bin gegeht“ beim Spracherwerb?",
 				"options": [
-					"Funktional verschieden und situationsangemessen, nicht besser oder schlechter.",
-					"Dialekt ist grundsätzlich schlechter als Standardsprache.",
-					"Nur Standardsprache ist vollwertig."
+					"Dass Kinder Regeln bilden (Partizip ge-…-t) und sie auf unregelmäßige Verben anwenden, statt nur nachzuahmen.",
+					"Dass Kinder Sprache ausschließlich durch Nachahmung lernen.",
+					"Dass Kinder keine Regeln erwerben."
 				],
-				"answer": "Funktional verschieden und situationsangemessen, nicht besser oder schlechter.",
-				"feedback": "Varietäten erfüllen verschiedene Funktionen; ihre Bewertung als defizitär ist ein Vorurteil."
+				"answer": "Dass Kinder Regeln bilden (Partizip ge-…-t) und sie auf unregelmäßige Verben anwenden, statt nur nachzuahmen.",
+				"feedback": "Übergeneralisierungen belegen Regelbildung: Die Form wurde nie gehört, also kann sie nicht bloß nachgeahmt sein — ein Argument gegen reinen Behaviorismus."
 			}
 		],
 		"tasks": {

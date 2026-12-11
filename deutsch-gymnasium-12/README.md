@@ -5,7 +5,11 @@ Hands-on training app for German in the Bavarian Gymnasium Qualifikationsphase
 Deutsch 12/13](https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/deutsch/regulaer)
 (erhöhtes Anforderungsniveau, all Ausbildungsrichtungen — there is no separate gA
 plan for Deutsch). 63 lessons in four Lernbereiche, 126 linked ZAM cards
-(63 atoms × 2). Version `0.0`: teacher review is still open.
+(63 atoms × 2). Version `0.1`: teacher review is still open. Version 0.1 adopts
+strengths from the parallel Claude worktree into the existing lessons (authentic
+primary texts: Rilke „Der Panther“, Büchner „Hessischer Landbote“ and „Woyzeck“;
+deeper genre narratology; Vormärz/Naturalismus lineage; language-acquisition
+theories) without changing published lesson/item ids or card text.
 
 - **Sprechen und Zuhören** (10 lessons): verstehendes Zuhören, gesprochene Texte,
   interpretierender Vortrag, Referat und Rede, Medien, Rhetorik,
