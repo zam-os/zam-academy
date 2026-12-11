@@ -488,7 +488,7 @@ reactionLesson(GLEICHGEWICHT, {
     "Dieselbe Rechnung funktioniert für Basen: Für NH₃ + H₂O ⇌ NH₄⁺ + OH⁻ ist K<sub>B</sub> = (c(NH₄⁺) · c(OH⁻)) / c(NH₃). Säure und Base sind dabei nicht starr getrennt: Wasser ist gegenüber NH₃ eine Säure und gegenüber HCl eine Base. Man spricht deshalb von korrespondierenden Säure-Base-Paaren, die sich um genau ein Proton unterscheiden.",
   ],
   example:
-    "In einer 0,10 mol/L Essigsäurelösung misst du c(H₃O⁺) = 1,32 · 10⁻³ mol/L. Weil im Gleichgewicht c(A⁻) = c(H₃O⁺) gilt, folgt K<sub>S</sub> = (1,32 · 10⁻³ mol/L)² / 0,10 mol/L = 1,74 · 10⁻⁵ mol/L. Der pK<sub>S</sub>-Wert ist 4,76, der pK<sub>B</sub>-Wert des Acetat-Ions ist 14 − 4,76 = 9,24.",
+    "In einer 0,10 mol/L Essigsäurelösung misst du c(H₃O⁺) = 1,31 · 10⁻³ mol/L. Im Gleichgewicht gilt c(A⁻) = c(H₃O⁺), und von der Essigsäure bleiben 0,10 − 0,0013 = 0,0987 mol/L undissoziiert. Daraus folgt K<sub>S</sub> = (1,31 · 10⁻³ mol/L)² / 0,0987 mol/L = 1,74 · 10⁻⁵ mol/L. Der pK<sub>S</sub>-Wert ist 4,76, der pK<sub>B</sub>-Wert des Acetat-Ions ist 14 − 4,76 = 9,24.",
   rule:
     "K<sub>S</sub> = (c(H₃O⁺) · c(A⁻)) / c(HA) und pK<sub>S</sub> = −lg(K<sub>S</sub>). Für ein korrespondierendes Paar gilt pK<sub>S</sub> + pK<sub>B</sub> = 14 und K<sub>S</sub> · K<sub>B</sub> = K<sub>W</sub>.",
   terms: [
@@ -763,7 +763,7 @@ reactionLesson(GLEICHGEWICHT, {
     "Für Landwirtschaft und Umwelttechnik ist das wichtig: Ein gut gepufferter Boden verliert seine Fähigkeit, Nährstoffe zu binden, nicht so schnell, und die Pflanzenwurzeln bleiben in einem verträglichen pH-Bereich. Beim praktischen Einsatz musst du den Puffer aber dosieren: Passt die Menge nicht zur Störung, ist eine Seite verbraucht und der pH-Wert schlägt stark um.",
   ],
   example:
-    "Ein Puffer aus 30 mL 0,10 mol/L Essigsäure und 50 mL 0,10 mol/L Natriumacetat enthält n(HA) = 3,0 mmol und n(A⁻) = 5,0 mmol. Daraus folgt pH = 4,76 + lg(5,0 / 3,0) = 4,98. Gibst du 10 mL 1,0 mol/L Salzsäure zu, bindet das Acetat-Ion die Protonen: n(A⁻) = 4,0 mmol und n(HA) = 4,0 mmol, der pH-Wert bleibt bei 4,76.",
+    "Ein Puffer aus 30 mL 0,10 mol/L Essigsäure und 50 mL 0,10 mol/L Natriumacetat enthält n(HA) = 3,0 mmol und n(A⁻) = 5,0 mmol. Daraus folgt pH = 4,76 + lg(5,0 / 3,0) = 4,98. Gibst du 1,0 mL 1,0 mol/L Salzsäure zu (1,0 mmol H⁺), bindet das Acetat-Ion die Protonen: n(A⁻) = 4,0 mmol und n(HA) = 4,0 mmol, der pH-Wert liegt jetzt bei 4,76, also nur 0,22 tiefer.",
   rule:
     "Ein Puffer besteht aus schwacher Säure und korrespondierender Base. Es gilt pH = pK<sub>S</sub> + lg(n(Base) / n(Säure)); Zugaben von Säure oder Base werden abgefangen, der pH-Wert ändert sich nur wenig.",
   terms: [

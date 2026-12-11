@@ -207,7 +207,7 @@ reactionLesson(ORGANIK, {
   why: "Essig ist eine Säure, Alkohol nicht, und doch enthalten beide eine OH-Gruppe. Der Unterschied steckt in der Elektronenverteilung. Wer ihn auf der Teilchenebene erklären kann, versteht viele Reaktionen in Küche, Labor und Technik.",
   explanation: [
     "Säuren geben Protonen ab. Bei Alkoholen und Carbonsäuren ist das H-Atom der OH-Gruppe daran beteiligt, weil der stark polarisierte Sauerstoff das Elektronenpaar der O-H-Bindung anzieht: Das H-Atom kann als Proton abgespalten werden. Bei den Alkoholen ist dieser Vorgang schwierig, bei den Carbonsäuren deutlich leichter. Als Maß dient der pK_S-Wert: Je kleiner er ist, desto stärker ist die Säure. Ethanol hat einen pK_S-Wert von rund 16, die Ethansäure von rund 4,8.",
-    "Der Grund liegt im Carboxylat-Ion. Nimmt eine Carbonsäure ein Proton auf, entsteht ein Anion, dessen negative Ladung zwischen den beiden O-Atomen verteilt ist: Die beiden mesomeren Grenzformen stellen das Carboxylat-Ion dar. Diese Delokalisierung stabilisiert das Ion sehr gut, sodass die Carbonsäure ihr Proton leichter abgibt. Beim Alkoholat-Ion gibt es keine zweite O-Gruppe, die Ladung bleibt an einem O-Atom lokalisiert und ist nicht stabilisiert.",
+    "Der Grund liegt im Carboxylat-Ion. Gibt eine Carbonsäure ein Proton ab, entsteht ein Anion, dessen negative Ladung zwischen den beiden O-Atomen verteilt ist: Die beiden mesomeren Grenzformen stellen das Carboxylat-Ion dar. Diese Delokalisierung stabilisiert das Ion sehr gut, sodass die Carbonsäure ihr Proton leichter abgibt. Beim Alkoholat-Ion gibt es keine zweite O-Gruppe, die Ladung bleibt an einem O-Atom lokalisiert und ist nicht stabilisiert.",
     "Deshalb reagiert eine Carbonsäure schon mit verdünnter Natronlauge sichtbar, ein Alkohol reagiert damit nicht. Fette sind Ester und werden von Lauge unter Verseifung zu Seife und Glycerin umgesetzt. Die Säure-Base-Reaktion ist eine Protonenübertragung: Die Carbonsäure gibt H⁺ ab, die Lauge nimmt es auf und bildet Wasser, zurück bleibt das Carboxylat-Ion, in Lösung das Salz. Vergleiche die Aciditäten über die pK_S-Werte: Eine Differenz von rund 11 Einheiten bedeutet, dass die Carbonsäure rund 10¹¹-mal so stark ist wie der Alkohol.",
   ],
   example: "Du vergleichst Ethanol und Ethansäure mit Universalindikator: Beim Alkohol bleibt der Indikator farblos, bei der Essigsäure färbt er sich rot. Der pK_S-Wert des Ethanols beträgt 16,0, der der Ethansäure 4,8, die Differenz ist 11,2. Die Ethansäure ist damit rund 10¹¹-mal so sauer wie der Alkohol. Auf der Teilchenebene: Beim Abspalten des Protons entsteht aus der Ethansäure ein Carboxylat-Ion mit delokalisierter Ladung, aus dem Ethanol ein Alkoholat-Ion ohne Delokalisierung.",
@@ -435,25 +435,34 @@ function aciditaetZeichnung(example: number): string {
     out += text(260, 266, "pK_S = 4,8 (Ethansäure)", "lab-text-small", "middle");
     return out + "</svg>";
   }
+  // Zwei Grenzformen nebeneinander: Die negative Ladung sitzt jeweils am
+  // einfach gebundenen Sauerstoff, die Doppelbindung am anderen. Der Rest R
+  // steht über dem C-Atom; die Bindungen laufen durch die Mitte der Buchstaben.
   let out = open("Mesomerie des Carboxylat-Ions");
-  out += text(120, 118, "O", "lab-text-big", "middle");
-  out += line(136, 112, 186, 100, "lab-bond");
-  out += line(136, 124, 186, 136, "lab-bond");
-  out += text(210, 118, "C", "lab-text-big", "middle");
-  out += line(226, 118, 276, 118, "lab-bond");
-  out += text(300, 118, "O", "lab-text-big", "middle");
-  out += text(120, 158, "−", "lab-text-big", "middle");
-  out += line(312, 104, 324, 118, "lab-bond");
-  out += line(312, 132, 324, 118, "lab-bond");
-  out += text(400, 110, "O", "lab-text-big", "middle");
-  out += line(386, 116, 336, 126, "lab-bond");
-  out += line(386, 122, 336, 132, "lab-bond");
-  out += text(400, 152, "−", "lab-text-big", "middle");
-  out += text(240, 92, "Grenzform 1", "lab-text-small", "middle");
-  out += text(440, 92, "Grenzform 2", "lab-text-small", "middle");
-  out += arrow(350, 118, 374, 118, "lab-side-b");
-  out += text(260, 210, "Die Ladung ist delokalisiert: das Ion ist stabil", "lab-text", "middle");
-  out += text(260, 238, "Deshalb gibt die Carbonsäure leichter ein Proton ab", "lab-text-small", "middle");
-  out += text(260, 274, "Alkoholat-Ion: Ladung bleibt an einem O-Atom", "lab-text-small", "middle");
+  out += text(130, 70, "Grenzform 1", "lab-text-small", "middle");
+  out += text(130, 100, "R", "lab-text-big", "middle");
+  out += line(130, 108, 130, 130, "lab-bond");
+  out += text(50, 150, "O", "lab-text-big", "middle");
+  out += line(64, 139, 116, 139, "lab-bond");
+  out += line(64, 149, 116, 149, "lab-bond");
+  out += text(130, 150, "C", "lab-text-big", "middle");
+  out += line(144, 144, 196, 144, "lab-bond");
+  out += text(210, 150, "O", "lab-text-big", "middle");
+  out += text(210, 186, "−", "lab-text-big", "middle");
+  out += arrow(244, 144, 276, 144, "lab-side-b");
+  out += arrow(276, 144, 244, 144, "lab-side-b");
+  out += text(390, 70, "Grenzform 2", "lab-text-small", "middle");
+  out += text(390, 100, "R", "lab-text-big", "middle");
+  out += line(390, 108, 390, 130, "lab-bond");
+  out += text(310, 150, "O", "lab-text-big", "middle");
+  out += text(310, 186, "−", "lab-text-big", "middle");
+  out += line(324, 144, 376, 144, "lab-bond");
+  out += text(390, 150, "C", "lab-text-big", "middle");
+  out += line(404, 139, 456, 139, "lab-bond");
+  out += line(404, 149, 456, 149, "lab-bond");
+  out += text(470, 150, "O", "lab-text-big", "middle");
+  out += text(260, 222, "Die Ladung ist delokalisiert: das Ion ist stabil", "lab-text", "middle");
+  out += text(260, 250, "Deshalb gibt die Carbonsäure leichter ein Proton ab", "lab-text-small", "middle");
+  out += text(260, 284, "Alkoholat-Ion: Ladung bleibt an einem O-Atom", "lab-text-small", "middle");
   return out + "</svg>";
 }

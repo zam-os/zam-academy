@@ -289,7 +289,7 @@ export const massenwirkungsgesetzKonstante = generator(
 const SAEUREMESSUNGEN = [
   { cOx: 0.001, cHA: 0.1 },
   { cOx: 0.01, cHA: 0.1 },
-  { cOx: 0.00132, cHA: 0.1 },
+  { cOx: 0.00131, cHA: 0.1 },
   { cOx: 0.002, cHA: 0.2 },
   { cOx: 0.001, cHA: 0.5 },
 ];
@@ -299,7 +299,8 @@ export const saeurekonstanteAusMwg = generator(
   (rng, level) => {
     if (level === 1) {
       const fall = rng.pick(SAEUREMESSUNGEN);
-      const ks = round((fall.cOx * fall.cOx) / fall.cHA, 8);
+      // c(HA) ist die Gleichgewichtskonzentration: c₀ minus dissoziierter Anteil.
+      const ks = round((fall.cOx * fall.cOx) / (fall.cHA - fall.cOx), 8);
       const pks = round(phWert(ks), 2);
       const pkb = round(14 - pks, 2);
       return {
@@ -308,7 +309,7 @@ export const saeurekonstanteAusMwg = generator(
           `${fmt(fall.cHA, 2)} mol/L Lösung einer schwachen Säure HA misst du c(H₃O⁺) = ${fmt(fall.cOx, 5)} mol/L. Berechne die Säuredissoziationskonstante K_S und die zugehörigen pK_S- und pK_B-Werte.`,
         given: [
           "Reaktion: HA + H₂O ⇌ H₃O⁺ + A⁻",
-          "im Gleichgewicht gilt c(A⁻) = c(H₃O⁺)",
+          "im Gleichgewicht gilt c(A⁻) = c(H₃O⁺) und c(HA) = c₀ − c(H₃O⁺)",
           "pK_S + pK_B = 14",
         ],
         formulaHint: "K_S = (c(H₃O⁺) · c(A⁻)) ÷ c(HA), pK_S = −lg(K_S)",
@@ -318,7 +319,7 @@ export const saeurekonstanteAusMwg = generator(
           numberField("pK_B =", pkb, "", 2),
         ],
         steps: [
-          `K_S = (${fmt(fall.cOx, 5)} mol/L)² ÷ ${fmt(fall.cHA, 2)} mol/L = ${wissenschaftlich(ks, 2)} mol/L = ${fmt(ks, 8)} mol/L`,
+          `K_S = (${fmt(fall.cOx, 5)} mol/L)² ÷ (${fmt(fall.cHA, 2)} − ${fmt(fall.cOx, 5)}) mol/L = ${wissenschaftlich(ks, 2)} mol/L = ${fmt(ks, 8)} mol/L`,
           `pK_S = −lg(K_S) = ${fmt(pks, 2)}`,
           `pK_B = 14 − pK_S = 14 − ${fmt(pks, 2)} = ${fmt(pkb, 2)}`,
           `<strong>pK_S = ${fmt(pks, 2)} und pK_B = ${fmt(pkb, 2)}</strong>`,
