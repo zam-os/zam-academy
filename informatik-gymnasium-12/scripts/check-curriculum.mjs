@@ -21,6 +21,7 @@ function clean(html) {
 }
 
 for (const [track, source] of Object.entries(coverage.curriculum)) {
+  // Verify the retrieved HTML bytes after removing the snapshot compression.
   const raw = gunzipSync(readFileSync(new URL("../" + source.snapshot, import.meta.url)));
   const html = raw.toString("utf8");
   assert.equal(createHash("sha256").update(raw).digest("hex"), source.curriculum_sha256, track);

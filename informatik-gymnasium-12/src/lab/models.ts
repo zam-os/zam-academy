@@ -45,27 +45,6 @@ export function fullAdder(a: number, b: number, carry: number) {
   return { sum: a ^ b ^ carry, carry: (a & b) | ((a ^ b) & carry) };
 }
 
-const registerProgram = ["LOAD 10", "JZ 4", "SUB 11", "JMP 1", "HALT"] as const;
-
-export function registerTrace(start: number, decrement: number, limit = 24) {
-  let pc = 0;
-  let accumulator = 0;
-  const frames: { pc: number; instruction: string; accumulator: number; zero: boolean; next: number }[] = [];
-  for (let step = 0; step < limit; step++) {
-    const current = pc;
-    const instruction = registerProgram[current];
-    pc++;
-    if (instruction === "LOAD 10") accumulator = start;
-    if (instruction === "SUB 11") accumulator -= decrement;
-    if (instruction === "JZ 4" && accumulator === 0) pc = 4;
-    if (instruction === "JMP 1") pc = 1;
-    if (instruction === "HALT") pc = current;
-    frames.push({ pc: current, instruction, accumulator, zero: accumulator === 0, next: pc });
-    if (instruction === "HALT") break;
-  }
-  return frames;
-}
-
 const ink = "lab-text-small";
 const axis = "lab-axis";
 
@@ -152,19 +131,4 @@ export function modelDrawing(id: string, trial: number, variant: number): string
     return sumDrawing(a, b, trial === 0 ? undefined : c);
   }
   return undefined;
-}
-
-export function registerDrawing(trace: ReturnType<typeof registerTrace>, step: number): string {
-  const frame = trace[Math.min(step, trace.length - 1)];
-  const instructions = registerProgram.map((code, i) => {
-    const y = 32 + 33 * i;
-    return rect(18, y, 207, 27, i === frame.pc ? "lab-fill-ok" : "lab-fill-a", 'rx="6"')
-      + text(34, y + 18, `${i}   ${code}`, ink);
-  }).join("");
-  return instructions
-    + text(270, 56, `Geholt: ${frame.instruction}`, ink)
-    + text(270, 89, `Akkumulator: ${frame.accumulator.toString().replace("-", "−")}`, ink)
-    + text(270, 122, `Status Z: ${+frame.zero}`, ink)
-    + text(270, 155, `Nächste Adresse: ${frame.next}`, ink)
-    + text(270, 188, `Schritt ${Math.min(step + 1, trace.length)} von ${trace.length}`, ink);
 }

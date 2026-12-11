@@ -1,4 +1,5 @@
 import { topic } from "./topic";
+import { registerLab } from "../lab/register";
 
 export const vonNeumann = topic({
   "id": "von-neumann",
@@ -265,9 +266,9 @@ export const gatter = topic({
         "a,b,c = 1,0,1"
       ],
       [
-        "Es ergibt sich 00",
-        "Es ergibt sich 01",
-        "Es ergibt sich 10"
+        "Summe 0, Übertrag 0",
+        "Summe 1, Übertrag 0",
+        "Summe 0, Übertrag 1"
       ]
     ],
     [
@@ -349,48 +350,7 @@ export const register = topic({
     "10",
     "Zelle 10 liefert per indirekter Adressierung nur die Adresse 12."
   ],
-  "diagram": "bus",
-  "experiments": [
-    [
-      "Lade den direkt gespeicherten Wert 12.",
-      [
-        "LOAD [10]",
-        "JMP 10",
-        "LOAD 10"
-      ],
-      [
-        "Der Wert an Adresse 12 wird geladen",
-        "Der Befehlszähler wird geändert",
-        "Akkumulator enthält Speicherwort 12"
-      ]
-    ],
-    [
-      "Beende die Schleife bei Anfangswert 0.",
-      [
-        "JMP START",
-        "Erst SUB 11 ausführen",
-        "JZ ENDE vor SUB"
-      ],
-      [
-        "Unbedingter Sprung ignoriert das Flag",
-        "Der Akkumulator wird vorher negativ",
-        "Der Sprung geht sofort zu HALT"
-      ]
-    ],
-    [
-      "Verringere den Akkumulator von 3 auf 2.",
-      [
-        "ADD 11",
-        "LOAD 11",
-        "SUB 11"
-      ],
-      [
-        "Der Akkumulator steigt auf 4",
-        "Der Akkumulator wird direkt auf 1 gesetzt",
-        "Das Speicherwort 1 wird abgezogen"
-      ]
-    ]
-  ],
+  "lab": registerLab(),
   "guided": [
     [
       "Welches Register hält den geholten Befehl?",

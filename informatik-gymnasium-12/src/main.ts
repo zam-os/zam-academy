@@ -508,7 +508,7 @@ class InformatikApp {
       <div class="lab-controls">
         ${lab.params.map((param) => controlHtml(param, values)).join("")}
       </div>
-      <dl class="readouts" id="lab-readouts"></dl>
+      <dl class="readouts" id="lab-readouts" aria-live="polite"></dl>
       <div class="goals">
         <h5>Werkstattaufträge</h5>
         <ul id="lab-goals">

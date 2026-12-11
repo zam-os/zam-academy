@@ -3,7 +3,7 @@
 The Bavarian State Institute for School Quality and Educational Research lists
 three separate curricula. The [coverage matrix](../informatik-gymnasium-12/coverage.json)
 maps their competencies and content bullets in published order and records the
-SHA-256 of each page retrieved on 11 December 2026.
+SHA-256 of each uncompressed HTML response retrieved on 11 December 2026.
 [Standard level](https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/informatik/grundlegend) ·
 [Advanced level](https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/informatik/erhoeht) ·
 [Late-starting Computer Science](https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/informatik/grundlegend-spaet)
@@ -33,7 +33,10 @@ Learners can follow model runs, adapt worked examples in an external
 programming environment and use the case studies to prepare implementation,
 testing and design. Team implementation with an actual repository, real
 operating-system settings and independent programming are practical work.
-The security analysis uses fictitious systems and case decisions.
+The security analysis uses fictitious systems and case decisions. The privacy
+lesson cites the corrected legal text in the BfDI edition of *DSGVO – BDSG*.
+[Articles 5 and 6](https://www.bfdi.bund.de/SharedDocs/Downloads/DE/Broschueren/INFO1.pdf?__blob=publicationFile&v=18#page=148) ·
+[Articles 15 to 17](https://www.bfdi.bund.de/SharedDocs/Downloads/DE/Broschueren/INFO1.pdf?__blob=publicationFile&v=18#page=161)
 
 ## Legacy card inventory
 
@@ -49,4 +52,5 @@ The grade 11 database tile and grade 13 formal-language and computability
 tiles remain outside this proposal.
 
 The proposal has two suggested successors. Review histories stay with their
-current cards pending approval.
+current cards pending approval. A follow-up activating either transfer must
+also update the Grade 10 inventory so the activation has a single owner.

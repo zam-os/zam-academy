@@ -5,8 +5,9 @@ import legacy from "../replaces-de-by.json";
 import { ALL_LESSONS, continuationLesson, findLessonById, nextLesson, stagesFor } from "../src/curriculum";
 import { checkTask } from "../src/exercises/checker";
 import { createRng } from "../src/exercises/rng";
-import { computeReadouts, defaultLabValues, enumerateLabGrid, reachedGoals, withChanges } from "../src/lab/engine";
-import { addBits, dfsOrder, euclidTrace, fullAdder, hanoiMoves, registerTrace } from "../src/lab/models";
+import { applyAction, computeReadouts, defaultLabValues, enumerateLabGrid, reachedGoals, withChanges } from "../src/lab/engine";
+import { addBits, dfsOrder, euclidTrace, fullAdder, hanoiMoves } from "../src/lab/models";
+import { registerTrace } from "../src/lab/register";
 import { PATHS, isPath } from "../src/model/types";
 import { mergeLearnerProgress, resetLearnerProgress, solvedCount } from "../src/storage/progress";
 import { lessonLink, parseTrainingDeepLink, ZAM_CELL_ID } from "../src/zam/zam-link";
@@ -146,6 +147,35 @@ describe("computed workshop models", () => {
     expect(registerTrace(3, 2, 12)).toHaveLength(12);
     expect(registerTrace(3, 2, 12).some(({ instruction }) => instruction === "HALT")).toBe(false);
   });
+  it("uses the chosen program and memory in each register workshop station", () => {
+    const lab = findLessonById("inf12-register")!.lesson.lab;
+    const start = defaultLabValues(lab);
+    const observe = (values: ReturnType<typeof defaultLabValues>) => computeReadouts(lab, values).result;
+    const step = (values: ReturnType<typeof defaultLabValues>) => applyAction(lab, values, "next-instruction");
+
+    expect(observe(step(start))).toMatch(/LOAD \[10\].*Akkumulator 7/u);
+    expect(observe(step(withChanges(lab, start, { first: 2 })))).toMatch(/LOAD 10.*Akkumulator 12/u);
+
+    const zero = withChanges(lab, start, { trial: 1, second: 2 });
+    expect(observe(step(zero))).toMatch(/LOAD 10.*Akkumulator 0.*Status Z 1/u);
+    expect(observe(step(step(zero)))).toMatch(/JZ 4.*Nächste Adresse 4/u);
+    const halted = step(step(step(zero)));
+    expect(observe(halted)).toMatch(/Befehl HALT.*Akkumulator 0/u);
+    expect(step(halted)).toEqual(halted);
+
+    const zeroWrong = withChanges(lab, halted, { second: 1 });
+    expect(zeroWrong.cycle).toBe(0);
+    expect(observe(step(step(zeroWrong)))).toMatch(/SUB 11.*Akkumulator −1/u);
+    expect(observe(step(step(step(zeroWrong))))).toMatch(/JZ 4.*Nächste Adresse 3/u);
+
+    const three = withChanges(lab, halted, { trial: 2, third: 2 });
+    expect(observe(step(three))).toMatch(/LOAD 10.*Akkumulator 3/u);
+    expect(observe(step(step(three)))).toMatch(/SUB 11.*Akkumulator 2/u);
+    const addition = withChanges(lab, three, { third: 0 });
+    expect(observe(step(step(addition)))).toMatch(/ADD 11.*Akkumulator 4/u);
+    expect(applyAction(lab, halted, "restart-program")).toEqual(zero);
+  });
+
 });
 
 describe("review cell and legacy planning", () => {
