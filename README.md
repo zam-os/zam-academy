@@ -309,7 +309,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Mathematik 11 Fachoberschule: cd mathematik-fos-11 (dev server on :5359)
 # Mathematik 12 Fachoberschule: cd mathematik-fos-12 (dev server on :5366)
 # Chemie 11 Fachoberschule: cd chemie-fos-11 (dev server on :5360)
-# Chemie 12 Fachoberschule: cd chemie-fos-12 (dev server on :5380)
+# Chemie 12 Fachoberschule: cd chemie-fos-12 (dev server on :5381)
 # KIT 11 Fachoberschule: cd kit-fos-11 (dev server on :5364)
 # Wirtschaft 11 Fachoberschule: cd wirtschaft-fos-11 (dev server on :5366)
 # Geschichte 11 Fachoberschule: cd geschichte-fos-11 (dev server on :5367)
