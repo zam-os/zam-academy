@@ -406,10 +406,12 @@ export const spannungsreiheLab: LabDefinition = {
         out += text(x, y(metal.potential) + 4, metal.symbol, "lab-atom-label", "middle");
       });
       // Die Elektronen fließen von der Anode (niedrigeres Potential) zur Kathode (höheres).
+      // Die Beschriftung steht über der Pfeilspitze: Auf dem Schaft verdeckt sie bei
+      // dicht beieinander liegenden Potentialen (Kupfer und Silber) den ganzen Pfeil.
       const anodeY = y(Math.min(firstPotential, secondPotential)) - 20;
       const cathodeY = y(Math.max(firstPotential, secondPotential)) - 20;
       out += arrow(318, anodeY, 318, cathodeY, "lab-side-a");
-      out += text(318, (anodeY + cathodeY) / 2, "e⁻", "lab-text-small", "middle");
+      out += text(318, cathodeY - 18, "e⁻", "lab-text-small", "middle");
       out += infoBox(380, 90, [
         ["Zellspannung", "lab-text-small"],
         [`${fmt(Math.abs(firstPotential - secondPotential), 2)} V`, "lab-text-big"],
