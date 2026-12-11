@@ -348,7 +348,7 @@ function showZam(): void {
     const url = URL.createObjectURL(new Blob([JSON.stringify(cell, null, 2) + "\n"], { type: "application/json" }));
     const link = document.createElement("a");
     link.href = url;
-    link.download = "geschichte-gymnasium-11-cell.json";
+    link.download = "geschichte-gymnasium-12-cell.json";
     link.click();
     window.setTimeout(() => URL.revokeObjectURL(url), 1000);
   });

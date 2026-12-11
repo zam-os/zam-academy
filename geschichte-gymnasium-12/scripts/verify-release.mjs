@@ -16,6 +16,8 @@ assert.doesNotMatch(
   html.toString(),
   /<script[^>]+src\s*=|<link[^>]+rel=["']stylesheet["']|@import\s|<img[^>]+src=["']https?:/i,
 );
+const cellFilenames = html.toString().match(/geschichte-gymnasium-\d+-cell\.json/g) ?? [];
+assert.deepEqual([...new Set(cellFilenames)], ["geschichte-gymnasium-12-cell.json"]);
 const entries = execFileSync("unzip", ["-Z1", zip], { encoding: "utf8" })
   .trim()
   .split("\n");

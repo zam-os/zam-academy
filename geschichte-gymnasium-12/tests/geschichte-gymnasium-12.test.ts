@@ -162,6 +162,14 @@ describe("ZAM export", () => {
     }
   });
 
+  it("preserves the quoted constitutional rule in the practice item and fast check", () => {
+    const excerpt = findLesson("paulskirche")?.workshop.sourceExcerpts?.find((source) => source.sourceId === "paul");
+    const item = items.find((item) => item.slug === "g12-paulskirche-wissen");
+    expect(excerpt?.text).toBe("Vor dem Gesetze gilt kein Unterschied der Stände.");
+    expect(item?.concept).toBe(excerpt?.text);
+    expect(item?.fast_check?.options[0]).toBe(excerpt?.text);
+  });
+
   it("links prerequisites to earlier atoms in the same path", () => {
     const seen = new Map<string, boolean>();
     for (const atom of cell.atoms) {

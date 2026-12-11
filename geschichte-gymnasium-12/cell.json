@@ -148,12 +148,12 @@
           "materiality": "material",
           "tier": "tier1_fast",
           "bloom_level": 2,
-          "question": "Welcher Grundsatz steht in § 137 der Frankfurter Reichsverfassung?",
-          "concept": "Vor dem Gesetz soll der Stand keinen Unterschied machen.",
+          "question": "Wie lautet der erste Satz von § 137 Abs. 1 der Frankfurter Reichsverfassung von 1849?",
+          "concept": "Vor dem Gesetze gilt kein Unterschied der Stände.",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Vor dem Gesetz soll der Stand keinen Unterschied machen.",
+              "Vor dem Gesetze gilt kein Unterschied der Stände.",
               "Der Adel erhält eine eigene Gerichtsbarkeit."
             ],
             "correct_index": 0
