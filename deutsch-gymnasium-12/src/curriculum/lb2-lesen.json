@@ -716,114 +716,116 @@
 			"2.2"
 		],
 		"paragraphs": [
-			"Die drei Gattungen erschließen sich über das Zusammenwirken von Inhalt, Aufbau und Gestaltung. Epik erzählt eine Welt durch einen Erzähler (Erzählperspektive, Zeitgestaltung, Raum); Drama zeigt Handlung durch Figurenrede auf der Bühne (Sprechsituation, Akt, Szene); Lyrik verdichtet Sprache in Versen (Versmaß, Reim, Bildlichkeit). Du baust auf den Kategorien der Vorjahre auf und beziehst geschichtliche, biografische und poetologische Kontexte ein, um epochentypische Zusammenhänge von der Klassik bis zur Gegenwart zu erfassen.",
-			"Beispiel: Ein und dasselbe Motiv — Sehnsucht — wird gattungsspezifisch gestaltet: In Eichendorffs Lyrik „Mondnacht“ als volksliedhafte Strophe mit Naturbild, in Fontanes Epik „Effi Briest“ als erzählte Lebensgeschichte mit gesellschaftlichem Raum, in Schillers Drama „Maria Stuart“ als Bühnenkonflikt der Königinnen. Die Gattung prägt, wie das Motiv erscheint; die Epoche prägt, wie es gedeutet wird."
+			"Die drei Gattungen erschließt du über das Zusammenwirken von Inhalt, Aufbau und Gestaltung, auf der Basis der Kategorien aus D10/D11. In der Oberstufe fragst du genauer: In der Epik unterscheidest du Autor und Erzählinstanz sowie die Fokalisierung (extern, intern, Null) und die Gedankenwiedergabe (direkte Rede, innerer Monolog, erlebte Rede in der dritten Person Präteritum). Im Drama vergleichst du geschlossene und offene Form (Klotz): einheitliche Handlung, wenige Orte, Vers und hoher Stand gegen gereihte Szenen, Ortswechsel, Umgangssprache und untere Schichten. In der Lyrik deutest du Metrum und Kadenz im Zusammenspiel mit dem Inhalt: strenge Form kann Inhalt bändigen oder in scharfen Kontrast zu ihm treten.",
+			"Beispiel: Kafkas „Die Verwandlung“ bleibt fast durchgehend an Gregors Wahrnehmung gebunden (interne Fokalisierung); „War er ein Tier, da ihn Musik so ergriff?“ ist erlebte Rede — Gregors Frage in der dritten Person, sodass wir das Monströse von innen erleben. Goethes „Iphigenie“ (Blankverse, ein Ort, fünf Aufzüge) ist geschlossene Form, Büchners „Woyzeck“ (kurze Szenen, viele Orte, abgebrochene Sätze) offene Form. Heyms „Der Gott der Stadt“ setzt fünfhebige Jamben mit Kreuzreim gegen den bedrohlichen Stadtgott „Baal“: Die starre Form wirkt wie die starre Ordnung einer Macht, der die Menschen ausgeliefert sind."
 		],
-		"material": "Motivvergleich Sehnsucht:\n„Lyrik: Eichendorff, Mondnacht (Strophe, Naturbild). Epik: Fontane, Effi Briest (Erzählung, Gesellschaftsraum). Drama: Schiller, Maria Stuart (Bühnenkonflikt). Frage: Wie prägt die Gattung die Gestaltung desselben Motivs?“",
-		"materialLabel": "Motivvergleich",
+		"material": "Gattungsvergleich:\n„Epik: Kafka, Die Verwandlung — interne Fokalisierung, erlebte Rede (‚War er ein Tier, da ihn Musik so ergriff?‘). Drama: Goethe, Iphigenie (geschlossen, Blankvers) gegen Büchner, Woyzeck (offen, Szenenreihe). Lyrik: Heym, Der Gott der Stadt — fünfhebige Jamben, Kreuzreim gegen den Stadtgott ‚Baal‘.“",
+		"materialLabel": "Gattungsvergleich",
 		"sourceIds": [
 			"lehrplan",
-			"eichendorff-mondnacht",
-			"schiller-maria"
+			"kafka-verwandlung",
+			"goethe-iphigenie",
+			"buechner-woyzeck",
+			"heym-gott"
 		],
-		"takeaway": "Interpretiere epische, dramatische und lyrische Texte über das Zusammenwirken von Inhalt, Aufbau und Gestaltung und erfasse epochentypische Zusammenhänge.",
+		"takeaway": "Interpretiere Epik über Fokalisierung und erlebte Rede, Drama über geschlossene und offene Form, Lyrik über die Spannung von Form und Bild.",
 		"check": {
 			"wrong": "Alle Gattungen mit denselben Kategorien analysieren",
 			"explanation": "Jede Gattung hat eigene Gestaltungsmittel (Erzählperspektive, Bühnenrede, Versform); die Analyse muss gattungsspezifisch ansetzen."
 		},
 		"cases": [
 			{
-				"prompt": "Welche Kategorie ist für die Epik zentral?",
+				"prompt": "Was ist erlebte Rede am Beispiel „War er ein Tier, da ihn Musik so ergriff?“?",
 				"options": [
-					"Die Erzählperspektive und die Gestaltung von Zeit und Raum.",
-					"Das Versmaß und der Reim.",
-					"Die Bühnenanweisung und der Akt."
+					"Gregors Frage in der dritten Person Präteritum, ohne dass der Erzähler sie als Rede markiert.",
+					"Eine direkte Rede Gregors in Anführungszeichen.",
+					"Ein Bericht des auktorialen Erzählers über Gregors Musikgeschmack."
 				],
-				"answer": "Die Erzählperspektive und die Gestaltung von Zeit und Raum.",
-				"feedback": "Epik erzählt durch einen Erzähler; Versmaß gehört zur Lyrik, Bühnenanweisung zum Drama."
+				"answer": "Gregors Frage in der dritten Person Präteritum, ohne dass der Erzähler sie als Rede markiert.",
+				"feedback": "Erlebte Rede gibt Figurengedanken in der dritten Person Präteritum wieder und bindet die Wahrnehmung an die Figur (interne Fokalisierung)."
 			},
 			{
-				"prompt": "Wie prägt die Gattung die Gestaltung des Motivs Sehnsucht?",
+				"prompt": "Was unterscheidet geschlossene und offene Dramaform?",
 				"options": [
-					"Lyrik verdichtet es im Versbild, Epik erzählt es als Lebensgeschichte, Drama zeigt es als Bühnenkonflikt.",
-					"Alle drei Gattungen gestalten es identisch.",
-					"Nur die Lyrik kann Sehnsucht überhaupt darstellen."
+					"Geschlossen: einheitliche Handlung, wenige Orte, Vers, hoher Stand. Offen: gereihte Szenen, Ortswechsel, Umgangssprache, untere Schichten.",
+					"Geschlossen hat immer mehr Akte als offen.",
+					"Offene Form verzichtet auf jede Sprache."
 				],
-				"answer": "Lyrik verdichtet es im Versbild, Epik erzählt es als Lebensgeschichte, Drama zeigt es als Bühnenkonflikt.",
-				"feedback": "Die Gattung bestimmt die Darstellungsform desselben Motivs; die Epoche bestimmt seine Deutung."
+				"answer": "Geschlossen: einheitliche Handlung, wenige Orte, Vers, hoher Stand. Offen: gereihte Szenen, Ortswechsel, Umgangssprache, untere Schichten.",
+				"feedback": "Klotz' Idealtypen beschreiben Tendenzen; kein Drama entspricht einem Typ vollständig."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Vergleiche, wie das Motiv Sehnsucht in je einem lyrischen, epischen und dramatischen Text gestaltet wird, und benenne die gattungsspezifischen Mittel.",
-				"model": "Lyrik (Mondnacht): volksliedhafte Strophe, Naturbild und Klang verdichten die Sehnsucht zur inneren Bewegung. Epik (Effi Briest): eine erzählte Lebensgeschichte mit Gesellschaftsraum und Erzählperspektive zeigt Sehnsucht als unerfülltes Leben. Drama (Maria Stuart): Bühnenkonflikt und Figurenrede zeigen Sehnsucht als Ringen um Freiheit und Würde. Die Mittel sind gattungsspezifisch: Vers und Bild, Erzählung und Raum, Rede und Bühne.",
+				"prompt": "Bestimme für je ein Beispiel die Fokalisierung und Gedankenwiedergabe (Epik), den Formtyp (Drama) und die Form-Bild-Spannung (Lyrik) und begründe am Text.",
+				"model": "Epik (Verwandlung): interne Fokalisierung an Gregor; „War er ein Tier …?“ ist erlebte Rede (dritte Person Präteritum), wir erleben das Monströse von innen. Drama: Iphigenie geschlossen (ein Ort, fünf Aufzüge, Blankvers, Wahrheit statt List); Woyzeck offen (Szenenreihe, viele Orte, abgebrochene Sätze, armer Soldat). Lyrik (Gott der Stadt): fünfhebige Jamben mit Kreuzreim (ruhige, strenge Form) gegen den bedrohlichen Stadtgott „Baal“ — die Form steht in Spannung zum Inhalt und wirkt wie die starre Ordnung einer Macht.",
 				"criteria": [
-					"Drei Gattungen am Motiv verglichen",
-					"Gattungsspezifische Mittel benannt",
-					"Zusammenwirken von Inhalt, Aufbau, Gestaltung"
+					"Fokalisierung und erlebte Rede bestimmt",
+					"Formtyp Drama begründet",
+					"Form-Bild-Spannung Lyrik erklärt"
 				]
 			},
 			"2": {
-				"prompt": "Erörtere, warum eine Interpretation das Zusammenwirken von Inhalt, Aufbau und Gestaltung und den epochentypischen Kontext einbeziehen muss, statt nur den Inhalt wiederzugeben.",
-				"model": "Eine Interpretation muss das Zusammenwirken erfassen, weil die Bedeutung eines Textes aus dem Zusammenspiel von Inhalt, Aufbau und Gestaltung entsteht, nicht aus dem Inhalt allein; die Form trägt die Deutung. Der epochentypische Kontext erklärt, warum ein Motiv gerade so gestaltet wird — die Sehnsucht der Romantik anders als die der Gegenwart. Ohne beides bleibt die Analyse eine Inhaltsangabe und verfehlt die Mehrdeutigkeit und die epochale Prägung des Textes.",
+				"prompt": "Erörtere, warum die genaue Gattungs- und Formanalyse die Deutung trägt, statt nur den Inhalt wiederzugeben, und beurteile die Grenze der Idealtypen.",
+				"model": "Die Form trägt die Bedeutung: interne Fokalisierung macht das Monströse erfahrbar, geschlossene Form spiegelt ein Weltbild der Ordnung, offene Form das der Haltlosigkeit, strenge Lyrikform kann Inhalt bändigen oder konterkarieren. Ohne Formanalyse bleibt die Deutung Inhaltsangabe. Die Idealtypen (geschlossen/offen) sind Modelle, keine Schubladen: kein Drama entspricht einem Typ vollständig, und Mischformen sind häufig. Mein Urteil: Die genaue Formanalyse trägt die Deutung, aber die Typen bleiben heuristisch und müssen am Text geprüft werden.",
 				"criteria": [
-					"Zusammenwirken statt Inhaltsangabe begründet",
-					"Epochentypischen Kontext einbezogen",
-					"Mehrdeutigkeit berücksichtigt"
+					"Form trägt Bedeutung begründet",
+					"Grenze der Idealtypen erkannt",
+					"Heuristischer Gebrauch"
 				]
 			}
 		},
 		"visual": {
 			"kind": "comparison",
-			"title": "Drei Gattungen, ein Motiv",
+			"title": "Drei Gattungen, genaue Kategorien",
 			"steps": [
 				{
-					"label": "Lyrik",
-					"text": "Vers und Bild",
-					"detail": "Lyrik verdichtet das Motiv in Strophe, Versmaß und Bildlichkeit.",
+					"label": "Epik",
+					"text": "Fokalisierung, erlebte Rede",
+					"detail": "Epik erschließt du über Erzählinstanz, Fokalisierung und Gedankenwiedergabe.",
 					"blocks": [
 						{
-							"text": "Mondnacht",
-							"label": "Strophe",
+							"text": "interne Fokalisierung",
+							"label": "Epik",
 							"tone": "subject"
 						},
 						{
-							"text": "Naturbild und Klang",
-							"label": "Verdichtung",
+							"text": "erlebte Rede",
+							"label": "Gedanken",
 							"tone": "detail"
 						}
 					]
 				},
 				{
-					"label": "Epik",
-					"text": "Erzählte Welt",
-					"detail": "Epik erzählt das Motiv durch Erzählperspektive, Zeit und Raum.",
+					"label": "Drama",
+					"text": "geschlossen vs. offen",
+					"detail": "Drama vergleichst du über geschlossene und offene Form.",
 					"blocks": [
 						{
-							"text": "Effi Briest",
-							"label": "Erzählung",
+							"text": "Iphigenie geschlossen",
+							"label": "Vers",
 							"tone": "subject"
 						},
 						{
-							"text": "Gesellschaftsraum",
-							"label": "Raum",
+							"text": "Woyzeck offen",
+							"label": "Szenenreihe",
 							"tone": "predicate"
 						}
 					]
 				},
 				{
-					"label": "Drama",
-					"text": "Bühnenkonflikt",
-					"detail": "Drama zeigt das Motiv durch Figurenrede und szenische Konstellation.",
+					"label": "Lyrik",
+					"text": "Form-Bild-Spannung",
+					"detail": "Lyrik deutest du über Metrum, Kadenz und Bild im Kontext.",
 					"blocks": [
 						{
-							"text": "Maria Stuart",
-							"label": "Figurenrede",
+							"text": "Jamben, Kreuzreim",
+							"label": "Form",
 							"tone": "subject"
 						},
 						{
-							"text": "Konflikt der Königinnen",
-							"label": "Bühne",
+							"text": "Baal, Stadtgott",
+							"label": "Bild",
 							"tone": "detail"
 						}
 					]
@@ -832,7 +834,7 @@
 			"initial": {
 				"blocks": [
 					{
-						"text": "Motiv Sehnsucht",
+						"text": "Motiv über Gattungen",
 						"label": "Ausgangsfrage",
 						"tone": "detail"
 					}
@@ -1279,7 +1281,7 @@
 			"2.2"
 		],
 		"paragraphs": [
-			"Der Poetische Realismus (ca. 1848–1890, mit Ausläufern bis in die 1890er Jahre) gestaltet die gesellschaftliche Wirklichkeit künstlerisch, statt sie nur abzubilden oder zu verklären. Er kritisiert den Idealismus, setzt sich mit naturwissenschaftlichen Erkenntnissen und politischen Ideen auseinander und poetisiert die Wirklichkeit: Das Wesentliche wird verdichtet, nicht bloß dokumentiert. Theodor Fontane, Theodor Storm und Gottfried Keller sind seine Hauptvertreter. Vom Naturalismus unterscheidet ihn die künstlerische Formung statt der bloßen Schilderung von Elend.",
+			"Der Poetische Realismus (ca. 1848–1890, mit Ausläufern bis in die 1890er Jahre) gestaltet die gesellschaftliche Wirklichkeit künstlerisch, statt sie nur abzubilden oder zu verklären. Er hat Vorgeschichte und Radikalisierung: Im Vormärz (1815–1848) kritisiert Büchner Idealismus und soziale Not („Der Hessische Landbote“, „Woyzeck“); um 1880–1900 radikalisiert der Naturalismus den Realismus unter dem Eindruck von Darwin und Taine (Milieu, Vererbung) und zeigt Armut, Arbeitswelt und Krankheit im Sekundenstil (Holz: „Kunst = Natur − x“; Hauptmanns „Die Weber“ mit Kollektivhelden). Der Poetische Realismus liegt dazwischen: Er poetisiert und verdichtet das Wesentliche, statt Elend bloß zu dokumentieren. Theodor Fontane, Theodor Storm und Gottfried Keller sind seine Hauptvertreter.",
 			"Beispiel: Fontanes „Effi Briest“ (1895), ein Spätwerk des Realismus, ist ein Gesellschaftsroman. Die junge Effi wird mit dem älteren Innstetten verheiratet, vereinsamt und lässt sich auf eine Affäre ein. Jahre später findet Innstetten die Briefe und tötet Crampas im Duell — nicht aus Hass, sondern aus Gehorsam gegenüber dem preußischen Ehrenkodex. Effi zerbricht an der rigiden Moraldoktrin. Fontane kritisiert die erstarrten Konventionen, indem er ein Einzelschicksal poetisch gestaltet."
 		],
 		"material": "Fontane · Effi Briest (1895), Anfang:\n„In Front des schon seit Kurfürst Georg Wilhelm von der Familie von Briest bewohnten Herrenhauses zu Hohen-Cremmen fiel heller Sonnenschein auf die mittagsstille Dorfstraße …“\nEffi wird mit Innstetten verheiratet; das Duell aus Gehorsam gegenüber der Konvention zerstört ihr Leben.",
@@ -1287,9 +1289,11 @@
 		"sourceIds": [
 			"lehrplan",
 			"fontane-effi",
-			"wiki-realismus"
+			"wiki-realismus",
+			"buechner-landbote",
+			"buechner-woyzeck"
 		],
-		"takeaway": "Der Poetische Realismus poetisiert und kritisiert die gesellschaftliche Wirklichkeit; „Effi Briest“ zeigt das Zerbrechen an erstarrten Konventionen.",
+		"takeaway": "Der Poetische Realismus poetisiert und kritisiert die Wirklichkeit zwischen Vormärz-Kritik (Büchner) und naturalistischer Radikalisierung; „Effi Briest“ zeigt das Zerbrechen an Konventionen.",
 		"check": {
 			"wrong": "Realismus mit naturalistischer Elendsschilderung gleichsetzen",
 			"explanation": "Der Poetische Realismus formt und verdichtet die Wirklichkeit künstlerisch; der Naturalismus schildert Elend eher dokumentarisch."
@@ -1328,7 +1332,7 @@
 			},
 			"2": {
 				"prompt": "Erörtere die Idealismus-Kritik des Realismus und beurteile, ob Fontanes Gestaltung der Wirklichkeit eher verklärt oder entlarvt.",
-				"model": "Der Realismus kritisiert den Idealismus, weil er die beschönigte, harmonische Sicht der Wirklichkeit ablehnt und die gesellschaftlichen Zwänge zeigt. Fontane verklärt nicht im Sinne einer Beschönigung: Er poetisiert, indem er das Wesentliche verdichtet, aber er entlarvt die Konvention, die ein Leben zerstört. Die sonnige Eingangsbeschreibung wirkt zunächst idyllisch, doch das Schicksal Effis entlarvt die Härte hinter der Fassade. Mein Urteil: Fontanes Poetisierung ist eine Form der Entlarvung, weil die schöne Form den inhumanen Inhalt umso schärfer hervortreten lässt.",
+				"model": "Der Realismus kritisiert den Idealismus, weil er die beschönigte, harmonische Sicht der Wirklichkeit ablehnt und die gesellschaftlichen Zwänge zeigt; Büchners Vormärz-Kritik und der Naturalismus (Milieu, Sekundenstil) markieren Vorgeschichte und Radikalisierung. Fontane verklärt nicht im Sinne einer Beschönigung: Er poetisiert, indem er das Wesentliche verdichtet, aber er entlarvt die Konvention, die ein Leben zerstört. Die sonnige Eingangsbeschreibung wirkt zunächst idyllisch, doch das Schicksal Effis entlarvt die Härte hinter der Fassade. Mein Urteil: Fontanes Poetisierung ist eine Form der Entlarvung, weil die schöne Form den inhumanen Inhalt umso schärfer hervortreten lässt.",
 				"criteria": [
 					"Idealismus-Kritik erklärt",
 					"Verklärung und Entlarvung unterschieden",
@@ -3557,58 +3561,59 @@
 			"2.3"
 		],
 		"paragraphs": [
-			"Die Sachtextanalyse erschließt einen pragmatischen Text über das Zusammenspiel von Inhalt, Intention, Adressat, Argumentationsweise und sprachlich-stilistischer Gestaltung. Du nutzt dein Textsortenwissen (Kommentar, Rede, Essay, wissenschaftlicher Text) und verdeutlichst, wie die Mittel die Absicht tragen. Eine Analyse informiert nicht nur über den Inhalt, sondern erklärt, wie der Text wirkt: welche Argumente, welche Sprache, welche Adressatenansprache.",
-			"Beispiel: Ein Kommentar zum digitalen Lernen nutzt eine persönliche Anekdote (Adressaten Nähe), eine Gegenüberstellung von Chancen und Risiken (Argumentation) und einen Appell (Intention). Die Analyse zeigt: Die Anekdote schafft Vertrauen, die Gegenüberstellung wirkt ausgewogen, der Appell will bewegen. Sprachlich fallen wertende Adjektive und eine rhetorische Frage auf. So wird der Zusammenhang von Gestaltung und Absicht sichtbar."
+			"Die Sachtextanalyse erschließt einen pragmatischen Text über das Zusammenspiel von Textsorte, Adressat, Intention, Argumentation und sprachlich-stilistischer Gestaltung. Du rekonstruierst Thesen, Argumente und Belege und zeigst, wie die Mittel die Wirkung auf genau dieses Publikum verstärken. Ein Mittel ist nicht an sich wirksam, sondern weil es zur Absicht und zum Adressaten passt. Gerade historische Flugschriften machen das sichtbar: Sie wählen Zahlen, Bilder und Sprache für ein bestimmtes, oft wenig gebildetes Publikum.",
+			"Beispiel: Büchners „Der Hessische Landbote“ (1834) richtet sich an die hessische Landbevölkerung. Er rechnet vor, wofür die Steuern der Bauern ausgegeben werden: für das Militär rund 0,9 Millionen Gulden, für den großherzoglichen Hof rund 0,8 Millionen, für die Landstände dagegen nur 16 000 Gulden. Die Zahlen werden mit drastischen Bildern verbunden; die Beamten erscheinen als Menschen, die „die Häute der Bauern an“ haben. Biblische Sprache und die Antithese „Friede den Hütten! Krieg den Pallästen!“ zielen auf ein christlich geprägtes Publikum; die Intention ist der Aufruf zum Widerstand gegen die Fürstenherrschaft."
 		],
-		"material": "Kommentar (Auszug):\n„Ich habe neulich einem Schüler beim digitalen Lernen zugesehen. Chancen und Risiken liegen nah beieinander. Müssen wir nicht endlich handeln, statt nur zu diskutieren? Lasst uns die Medienkompetenz stärken.“\nAnalysiere Inhalt, Intention, Adressat, Argumentation und Sprache.",
-		"materialLabel": "Kommentar",
+		"material": "Georg Büchner · Der Hessische Landbote (1834), Auszug:\n„Für das Militär wird bezahlt 914,820 Gulden.“\n„Für die Landstände 16,000 Gulden.“\n„Das Volk ist ihre Heerde, sie sind seine Hirten, Melker und Schinder; sie haben die Häute der Bauern an, der Raub der Armen ist in ihrem Hause.“\nLosung: „Friede den Hütten! Krieg den Pallästen!“\n\nB) Gegenwarts-Kommentar (gebautes Beispiel, zum Vergleich):\n„Die Steuerlast trifft Familien hart. Laut Statistischem Bundesamt geben Haushalte mit Kindern einen größeren Anteil ihres Einkommens für Abgaben aus als kinderlose. Allerdings finanzieren diese Abgaben Schulen und Infrastruktur, von denen Familien überproportional profitieren. Eine Reform sollte deshalb entlasten und gegenfinanzieren, statt pauschal zu kürzen.“",
+		"materialLabel": "Flugschrift-Auszug",
 		"sourceIds": [
-			"lehrplan"
+			"lehrplan",
+			"buechner-landbote"
 		],
-		"takeaway": "Analysiere pragmatische Texte über das Zusammenspiel von Inhalt, Intention, Adressat, Argumentation und sprachlich-stilistischer Gestaltung.",
+		"takeaway": "Analysiere pragmatische Texte im Zusammenhang von Textsorte, Adressat, Intention, Argumentation und Sprache und zeige, warum ein Mittel gerade für dieses Publikum wirkt.",
 		"check": {
 			"wrong": "Nur den Inhalt wiedergeben, ohne Gestaltung und Absicht zu erklären",
 			"explanation": "Die Sachtextanalyse erklärt, wie Inhalt, Intention, Adressat, Argumentation und Gestaltung zusammenwirken, nicht nur den Inhalt."
 		},
 		"cases": [
 			{
-				"prompt": "Welche Funktion hat die persönliche Anekdote im Kommentar?",
+				"prompt": "Warum stellt der Landbote die Militärsumme gegen die Landstände-Summe?",
 				"options": [
-					"Sie schafft Nähe und Vertrauen zum Adressaten.",
-					"Sie ersetzt die Argumente vollständig.",
-					"Sie zeigt, dass der Autor keine Meinung hat."
+					"Der Kontrast (rund 0,9 Millionen gegen 16 000 Gulden) macht die Ungleichverteilung sichtbar und empört das Publikum.",
+					"Weil die Landstände mehr Geld erhalten als das Militär.",
+					"Weil Zahlen im Text keine rhetorische Funktion haben."
 				],
-				"answer": "Sie schafft Nähe und Vertrauen zum Adressaten.",
-				"feedback": "Die Anekdote ist ein Mittel der Adressatenansprache, das Nähe und Vertrauen schafft."
+				"answer": "Der Kontrast (rund 0,9 Millionen gegen 16 000 Gulden) macht die Ungleichverteilung sichtbar und empört das Publikum.",
+				"feedback": "Die Gegenrechnung ist ein Argument: Sie zeigt, dass die Bauern für Militär und Hof zahlen, während ihre eigene Vertretung leer ausgeht."
 			},
 			{
-				"prompt": "Was zeigt die rhetorische Frage „Müssen wir nicht endlich handeln?“?",
+				"prompt": "Warum wählt der Landbote biblische Sprache und die Antithese „Friede den Hütten! Krieg den Pallästen!“?",
 				"options": [
-					"Sie lenkt die Zustimmung und unterstreicht die persuasive Intention.",
-					"Sie ist eine echte, offene Forschungsfrage.",
-					"Sie widerlegt die eigene These."
+					"Weil sie an ein christlich geprägtes, wenig gebildetes Publikum anknüpfen und die Botschaft einprägsam zuspitzen.",
+					"Weil sie ausschließlich für gelehrte Leser bestimmt sind.",
+					"Weil sie die Intention des Aufrufs zum Widerstand verdecken."
 				],
-				"answer": "Sie lenkt die Zustimmung und unterstreicht die persuasive Intention.",
-				"feedback": "Die rhetorische Frage erwartet keine Antwort, sondern lenkt Zustimmung und zeigt die Überzeugungsabsicht."
+				"answer": "Weil sie an ein christlich geprägtes, wenig gebildetes Publikum anknüpfen und die Botschaft einprägsam zuspitzen.",
+				"feedback": "Die Mittel passen zum Adressaten: biblische Anklage und Antithese machen den Aufruf für die Landbevölkerung verständlich und einprägsam."
 			}
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Analysiere den Kommentar nach Inhalt, Intention, Adressat, Argumentation und Sprache und erkläre das Zusammenwirken der Mittel.",
-				"model": "Inhalt: Chancen und Risiken digitalen Lernens. Intention: überzeugen und zum Handeln für Medienkompetenz bewegen. Adressat: eine schulnahe Öffentlichkeit, angesprochen durch die Anekdote. Argumentation: Gegenüberstellung von Chancen und Risiken wirkt ausgewogen, der Appell bündelt. Sprache: wertende Adjektive, rhetorische Frage, Appell. Die Anekdote schafft Nähe, die Gegenüberstellung Glaubwürdigkeit, die Frage und der Appell lenken Zustimmung — die Mittel tragen gemeinsam die persuasive Absicht.",
+				"prompt": "Analysiere den Landboten-Auszug nach Textsorte, Adressat, Intention, Argumentation und Sprache und erkläre das Zusammenwirken der Mittel.",
+				"model": "Textsorte: Flugschrift (Aufruf). Adressat: hessische Landbevölkerung. Intention: Aufruf zum Widerstand gegen die Fürstenherrschaft. Argumentation: Gegenrechnung der Haushaltsposten (Militär rund 0,9 Millionen, Hof rund 0,8 Millionen, Landstände nur 16 000 Gulden) als Beleg der Ausbeutung. Sprache: drastische Bilder („Häute der Bauern“), biblische Anklage, Antithese „Friede den Hütten! Krieg den Pallästen!“. Die Zahlen liefern den sachlichen Kern, die Bilder und die biblische Sprache machen ihn für das christlich geprägte Publikum empörend und einprägsam; so tragen die Mittel gemeinsam die Absicht.",
 				"criteria": [
 					"Fünf Aspekte analysiert",
 					"Zusammenwirken der Mittel erklärt",
-					"Textsortenwissen genutzt"
+					"Adressatenbezug begründet"
 				]
 			},
 			"2": {
-				"prompt": "Vergleiche den Kommentar mit einem wissenschaftlichen Text zum selben Thema und erörtere, wie Adressat und Intention die Gestaltung unterscheiden.",
-				"model": "Der Kommentar spricht eine schulnahe Öffentlichkeit an, will bewegen und nutzt Anekdote, wertende Sprache und Appell. Ein wissenschaftlicher Text spricht ein Fachpublikum an, will begründet informieren und nutzt Definitionen, Belege, neutrale Sprache und eine klare Gliederung. Adressat und Intention unterscheiden die Gestaltung: Der Kommentar emotionalisiert und appelliert, der wissenschaftliche Text belegt und differenziert. Beide sind pragmatisch, aber ihre Mittel folgen verschiedenen Absichten.",
+				"prompt": "Vergleiche den Landboten (A) mit dem Gegenwarts-Kommentar (B) im Material und erörtere, wie Adressat und Medium die Mittel unterscheiden.",
+				"model": "Der Landbote (A) spricht eine christlich geprägte Landbevölkerung an und nutzt biblische Anklage, Antithese und drastische Bilder („Häute der Bauern“), um zum Widerstand aufzurufen. Der Gegenwarts-Kommentar (B) spricht eine lesegewandte Öffentlichkeit an: Er nennt eine Statistik (Haushalte mit Kindern zahlen einen größeren Anteil), räumt mit „Allerdings“ die Gegenleistung ein und folgert abwägend (entlasten und gegenfinanzieren). A emotionalisiert und appelliert, B belegt, räumt ein und differenziert. Adressat und Medium bestimmen die Mittel; die Wirkung entsteht aus der Passung, nicht aus dem Mittel an sich.",
 				"criteria": [
-					"Zwei Textsorten verglichen",
-					"Adressat und Intention unterschieden",
-					"Gestaltung am Zweck erklärt"
+					"Beide Materialtexte verglichen",
+					"Adressat und Medium unterschieden",
+					"Mittel an konkreten Textmerkmalen belegt"
 				]
 			}
 		},
@@ -3617,52 +3622,52 @@
 			"title": "Zusammenwirken der Analyseaspekte",
 			"steps": [
 				{
-					"label": "Inhalt",
-					"text": "These und Thema",
-					"detail": "Der Inhalt erfasst These und Thema des Textes.",
+					"label": "Textsorte/Adressat",
+					"text": "Flugschrift für Bauern",
+					"detail": "Textsorte und Adressat bestimmen die Ansprache.",
 					"blocks": [
 						{
-							"text": "Chancen und Risiken",
-							"label": "Inhalt",
+							"text": "Flugschrift",
+							"label": "Sorte",
 							"tone": "subject"
 						},
 						{
-							"text": "digitales Lernen",
-							"label": "Thema",
+							"text": "Landbevölkerung",
+							"label": "Adressat",
 							"tone": "predicate"
 						}
 					]
 				},
 				{
-					"label": "Intention",
-					"text": "Absicht und Adressat",
-					"detail": "Intention und Adressat bestimmen die Wirkung.",
+					"label": "Argumentation",
+					"text": "Gegenrechnung",
+					"detail": "Die Gegenrechnung der Posten belegt die Ausbeutung.",
 					"blocks": [
 						{
-							"text": "überzeugen",
-							"label": "Intention",
+							"text": "Militär rund 0,9 Mio.",
+							"label": "Beleg",
 							"tone": "subject"
 						},
 						{
-							"text": "schulnahe Öffentlichkeit",
-							"label": "Adressat",
+							"text": "Landstände 16 000",
+							"label": "Kontrast",
 							"tone": "detail"
 						}
 					]
 				},
 				{
-					"label": "Gestaltung",
-					"text": "Argumentation und Sprache",
-					"detail": "Argumentation und Sprache tragen die Absicht.",
+					"label": "Sprache",
+					"text": "Bilder und Antithese",
+					"detail": "Biblische Anklage und Antithese tragen die Absicht.",
 					"blocks": [
 						{
-							"text": "Gegenüberstellung",
-							"label": "Argumentation",
+							"text": "Häute der Bauern",
+							"label": "Bild",
 							"tone": "subject"
 						},
 						{
-							"text": "Appell und Frage",
-							"label": "Sprache",
+							"text": "Friede den Hütten",
+							"label": "Antithese",
 							"tone": "predicate"
 						}
 					]
