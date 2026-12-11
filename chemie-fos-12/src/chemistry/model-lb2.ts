@@ -294,7 +294,14 @@ export function molekuel(kette: number, gruppe: Funktionsgruppe, position: numbe
     if (kette === 3) {
       return basis(KETON["3"], "Propanon (systematisch Propan-2-on): Die C=O-Gruppe kann nur in der Mitte stehen; der systematische Name nennt die Position 2, verkürzt lässt man sie weg.");
     }
-    return basis(KETON[`${kette}-${position}`] ?? KETON["4"], `${gruppenInfo.name}: Die C=O-Gruppe sitzt an C-Atom ${position}, die kleinste mögliche Zahl wird verwendet.`);
+    // Butan-2-on steht in der Tabelle nur einmal: Position 2 und 3 sind dasselbe
+    // Molekül. Für eine längere Kette ist kein Keton hinterlegt; ohne den
+    // Rückfall auf Butan-2-on gäbe die Funktion ein falsches Molekül aus.
+    const ketonDaten = KETON[`${kette}-${position}`] ?? (kette === 4 ? KETON["4"] : undefined);
+    if (!ketonDaten) {
+      return basis(undefined, "Für diese Kettenlänge ist im Modell kein Keton hinterlegt.");
+    }
+    return basis(ketonDaten, `${gruppenInfo.name}: Die C=O-Gruppe sitzt an C-Atom ${position}, die kleinste mögliche Zahl wird verwendet.`);
   }
 
   if (gruppe === "carbonsaeure") {

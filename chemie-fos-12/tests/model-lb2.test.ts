@@ -42,6 +42,12 @@ describe("Summenformeln des Lernbereichs 2", () => {
     expect(zaehleAtome("C₂H₅Cl")).toEqual({ C: 2, H: 5, Cl: 1 });
   });
 
+  it("gibt für eine nicht hinterlegte Kettenlänge kein falsches Keton aus", () => {
+    expect(molekuel(4, "keton", 2).name).toBe("Butan-2-on");
+    expect(molekuel(4, "keton", 3).name).toBe("Butan-2-on");
+    expect(molekuel(5, "keton", 2).gueltig).toBe(false);
+  });
+
   it("gibt für jedes Molekül des Modells die Atome seiner Summenformel an", () => {
     let geprueft = 0;
     for (const gruppe of GRUPPEN) {
