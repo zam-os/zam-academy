@@ -84,6 +84,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Mathematik 11 Fachoberschule (LehrplanPLUS Bayern, Technik und ABU, G, S, W, GH, IW) | [`mathematik-fos-11/`](mathematik-fos-11/) | Built by Pages on merge | `zam-academy:mathematik-fos-11` |
 | Mathematik 12 Fachoberschule (LehrplanPLUS Bayern, Technik und ABU, G, S, W, GH, IW) | [`mathematik-fos-12/`](mathematik-fos-12/) | Built by Pages on merge | `zam-academy:mathematik-fos-12` |
 | Chemie 11 Fachoberschule (LehrplanPLUS Bayern, Technik, ABU und Sozialwesen) | [`chemie-fos-11/`](chemie-fos-11/) | Built by Pages on merge | `zam-academy:chemie-fos-11` |
+| Chemie 12 Fachoberschule (LehrplanPLUS Bayern, Technik und ABU; [coverage](docs/chemie-fos-12-coverage.md)) | [`chemie-fos-12/`](chemie-fos-12/) | Built by Pages on merge | `zam-academy:chemie-fos-12` |
 | Künstliche Intelligenz, Informatik und Technologie 11 Fachoberschule (LehrplanPLUS Bayern, gültig ab Schuljahr 2026/27) | [`kit-fos-11/`](kit-fos-11/) | Built by Pages on merge | `zam-academy:kit-fos-11` |
 | Wirtschaft 11 Fachoberschule (LehrplanPLUS Bayern, BWL gültig ab 2026/27 und VWL, Ausbildungsrichtung W) | [`wirtschaft-fos-11/`](wirtschaft-fos-11/) | Built by Pages on merge | `zam-academy:wirtschaft-fos-11` |
 | Geschichte 11 Fachoberschule (LehrplanPLUS Bayern, alle Ausbildungsrichtungen) | [`geschichte-fos-11/`](geschichte-fos-11/) | Built by Pages on merge | `zam-academy:geschichte-fos-11` |
@@ -299,6 +300,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Mathematik 11 Fachoberschule: cd mathematik-fos-11 (dev server on :5359)
 # Mathematik 12 Fachoberschule: cd mathematik-fos-12 (dev server on :5366)
 # Chemie 11 Fachoberschule: cd chemie-fos-11 (dev server on :5360)
+# Chemie 12 Fachoberschule: cd chemie-fos-12 (dev server on :5377)
 # KIT 11 Fachoberschule: cd kit-fos-11 (dev server on :5364)
 # Wirtschaft 11 Fachoberschule: cd wirtschaft-fos-11 (dev server on :5366)
 # Geschichte 11 Fachoberschule: cd geschichte-fos-11 (dev server on :5367)
@@ -718,6 +720,22 @@ snapshots (T 52, ABU 51, S 40; 0 not found). The cell has 49 atoms and 147
 cards; no legacy `de-by` cells exist for FOS Chemie, so it declares no
 `replaces`. Teacher review remains open (`version: "0.0"`). See
 [curriculum and coverage](docs/chemie-fos-11-coverage.md).
+
+The [Chemie 12 Fachoberschule package](chemie-fos-12/) follows the two
+LehrplanPLUS Fachlehrpläne for Chemie 12 at the FOS: Technik (T) and
+Agrarwirtschaft, Bio- und Umwelttechnologie (ABU); there is no Chemie 12 for
+Sozialwesen, Wirtschaft or Gestaltung. The learner chooses the
+Ausbildungsrichtung on the learning path; 38 lessons in four stages give T 31
+and ABU 38 lessons (ABU adds Elementnachweis, Erdöl, Lösemittel, Acidität,
+Puffer und Korrosion). Each lesson has an interactive model with three goals
+and exercises on two levels (`chemie_fos12_academy_progress_v1`).
+`node scripts/check-curriculum.mjs` in the package checks all 72 competence
+rows verbatim against the stored page snapshots (T 32, ABU 40; 0 not found).
+The cell has 38 atoms and 114 cards; no legacy `de-by` cells exist for FOS
+Chemie, so it declares no `replaces`, and its `replaces-de-by.json` stays
+`proposal-only` until Thomas decides. Teacher review remains open
+(`version: "0.0"`). See
+[curriculum and legacy inventory](docs/chemie-fos-12-coverage.md).
 
 The [Geographie 11 Gymnasium package](geographie-gymnasium-11/) covers all six LehrplanPLUS Bayern Lernbereiche for Grade 11 across `28` lessons: geographical working methods (cartograms, ternary diagrams, population pyramids, multi-layered causal and climate profiles, multi-source analysis and scientific publications, model testing and media criticism), globalization (everyday economic, ecological and sociocultural dimensions, maritime corridors, containerization, global supply chains on the example of a smartphone, differentiated appraisal including a Bavarian medium-sized manufacturer), the USA (relief and climate corridor at 40° N, natural hazards and vulnerability, vertical/horizontal agribusiness and the Ogallala Aquifer, Rust Belt to Sun Belt, Silicon Valley IT cluster and Big Data/scoring, modern North American urban model, Global Cities after Saskia Sassen, internal migration and cultural influences), Russia (latitudinal/maritime comparison with the USA, continentality and the fertile *Agrardreieck*, permafrost and peripheral resource extraction in Siberia, energy geopolitics and German gas diversification, satellite detection of taiga fires and thermokarst), China (three-step relief, monsoon vs. Hu-Huanyong Line and Hukou disparities, demographic transition and one-child/three-child policy, SEZs, rare earths and Belt and Road Initiative, environmental protection vs. coal security, Three Gorges Dam and South–North Water Transfer contrasted with flood retention in Passau), and Australia/Oceania (drought/bushfire and atoll sea-level/tsunami vulnerability with a look back at southern Europe, Great Barrier Reef satellite monitoring and zoning, indigenous Country, Cultural Burning and acculturation, and long-distance tourism leakage in Fiji plus Work and Travel / IJFD sustainability). It renders five Natural Earth vector maps (`world`, `usa`, `russia`, `china`, `oceania`), `18` interactive three-part explorer SVGs, `10` live SVG labs (`30` goals), `28` workshops, `56` two-level writing tasks (`geo_gym11_academy_progress_v1`), and `56` linked ZAM cards. Its [coverage matrix](geographie-gymnasium-11/coverage.json) verifies `33` verbatim competence rows (`27` `implemented`, `6` `supported`, `0` not found) and `30` verbatim content items (`0` not found); [`replaces-de-by.json`](geographie-gymnasium-11/replaces-de-by.json) (`status: "proposal-only"`, `approved: null`) inventories all `4` items from `de-by:gymnasium-11-geographie-globalisierung-wirtschaftsraeume-global-cities-disparitaeten` (`2` A, `0` B, `2` C) while leaving `cell.json` without `replaces` or `retired_items` pending Thomas's review. Teacher review and teacher videos remain open (`version: "0.0"`). See [Curriculum coverage and legacy inventory](docs/geographie-gymnasium-11-coverage.md).
 
