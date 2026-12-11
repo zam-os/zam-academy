@@ -112,6 +112,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Geographie 7 Gymnasium (LehrplanPLUS Bayern) | [`geographie-gymnasium-7/`](geographie-gymnasium-7/) | Built by Pages on merge | `zam-academy:geographie-gymnasium-7` |
 | Geographie 10 Gymnasium (LehrplanPLUS Bayern) | [`geographie-gymnasium-10/`](geographie-gymnasium-10/) | Built by Pages on merge | `zam-academy:geographie-gymnasium-10` |
 | Geographie 11 Gymnasium (LehrplanPLUS Bayern) | [`geographie-gymnasium-11/`](geographie-gymnasium-11/) | Built by Pages on merge | `zam-academy:geographie-gymnasium-11` |
+| Geographie 12 Gymnasium (gA and eA) (LehrplanPLUS Bayern) | [`geographie-gymnasium-12/`](geographie-gymnasium-12/) | Built by Pages on merge | `zam-academy:geographie-gymnasium-12` |
 | Biologie 5 Gymnasium: Natur und Technik 5, Schwerpunkt Biologie (LehrplanPLUS Bayern) | [`biologie-gymnasium-5/`](biologie-gymnasium-5/) | Built by Pages on merge | `zam-academy:biologie-gymnasium-5` |
 | Biologie 6 Gymnasium: Natur und Technik 6, Schwerpunkt Biologie (LehrplanPLUS Bayern) | [`biologie-gymnasium-6/`](biologie-gymnasium-6/) | Built by Pages on merge | `zam-academy:biologie-gymnasium-6` |
 | Grade 8 Biology Gymnasium (Bavaria, all tracks) | [`biologie-gymnasium-8/`](biologie-gymnasium-8/) | Built by Pages on merge | `zam-academy:biologie-gymnasium-8` |
