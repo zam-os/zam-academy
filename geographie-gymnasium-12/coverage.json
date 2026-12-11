@@ -1,0 +1,1683 @@
+{
+  "curriculum": {
+    "gA": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/geographie/grundlegend",
+    "eA": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/geographie/erhoeht"
+  },
+  "checked": "2026-12-11",
+  "curriculum_sha256": {
+    "gA": "86fd369556b8ab15bd6cbedb39fb8085ee3d4ee28d7f9f4490163e69bd9afefd",
+    "eA": "b7ef63a07b1f9236b8d4febc0626dafd1b54c5d2b37025af37e526c9c21b01af"
+  },
+  "areas": [
+    {
+      "track": "gA",
+      "lb": 1,
+      "title": "Geographische Arbeitstechniken für Jahrgangsstufe 12 und 13",
+      "hours": null
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "title": "Klima und Klimawandel als Folge atmosphärischer und ozeanischer Prozesse sowie anthropogener Einflüsse",
+      "hours": 12
+    },
+    {
+      "track": "gA",
+      "lb": 3,
+      "title": "Mensch-Umwelt-Beziehungen in den Tropen zwischen Vulnerabilität und Nachhaltigkeit",
+      "hours": 12
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "title": "Globale Bedeutung der Subpolaren und Polaren Zone",
+      "hours": 8
+    },
+    {
+      "track": "gA",
+      "lb": 5,
+      "title": "Ressourcenkonflikte und Ressourcenmanagement in den Mittleren Breiten und Subtropen in Europa",
+      "hours": 10
+    },
+    {
+      "track": "gA",
+      "lb": 6,
+      "title": "Nutzung und Vulnerabilität von Hochgebirgsräumen",
+      "hours": 10
+    },
+    {
+      "track": "gA",
+      "lb": 7,
+      "title": "Gefährdungspotenzial und Risikomanagement am Beispiel eines tektonisch bedingten Ereignisses",
+      "hours": 4
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "title": "Geographische Arbeitstechniken für Jahrgangsstufe 12 und 13",
+      "hours": null
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "title": "Klima und Klimawandel als Folge atmosphärischer und ozeanischer Prozesse sowie anthropogener Einflüsse",
+      "hours": 24
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "title": "Mensch-Umwelt-Beziehungen in den Tropen zwischen Vulnerabilität und Nachhaltigkeit",
+      "hours": 20
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "title": "Globale Bedeutung der Subpolaren und Polaren Zone - Klimaforschung und Geopolitik",
+      "hours": 16
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "title": "Ressourcenkonflikte und Ressourcenmanagement in den Mittleren Breiten und Subtropen in Europa",
+      "hours": 24
+    },
+    {
+      "track": "eA",
+      "lb": 6,
+      "title": "Nutzung und Vulnerabilität von Hochgebirgsräumen",
+      "hours": 16
+    },
+    {
+      "track": "eA",
+      "lb": 7,
+      "title": "Naturkatastrophen im Fokus der geographischen Risikoforschung",
+      "hours": 12
+    }
+  ],
+  "rows": [
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "interpretieren differenziert physisch-geographische und thematische Karten, Diagramme sowie Bilder und Satellitenbilder.",
+      "lessons": [
+        "karten"
+      ],
+      "status": "implemented",
+      "evidence": "Compare a relief map with land use and a model flood extent, then test a land-cover claim from two satellite acquisition dates."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "erläutern regionale Ausprägungen des Klimas anhand von Klimadiagrammen.",
+      "lessons": [
+        "klimadiagramm"
+      ],
+      "status": "implemented",
+      "evidence": "Read paired axes on a documented twelve-month example and sketch contrasting rainfall distributions under a shared scale."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "analysieren Strukturskizzen zu vernetzten Inhalten.",
+      "lessons": [
+        "methoden"
+      ],
+      "status": "implemented",
+      "evidence": "Design paired temperature measurements and make a causal diagram to examine competing explanations."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "interpretieren und bewerten Strukturdaten, Daten aus Statistiken sowie Indices und erstellen daraus eigene graphische Darstellungen.",
+      "lessons": [
+        "klimadiagramm"
+      ],
+      "status": "implemented",
+      "evidence": "Read paired axes on a documented twelve-month example and sketch contrasting rainfall distributions under a shared scale."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "wenden gezielt fachspezifische Strategien an, um komplexe Fragestellungen lösen zu können.",
+      "lessons": [
+        "methoden"
+      ],
+      "status": "implemented",
+      "evidence": "Design paired temperature measurements and make a causal diagram to examine competing explanations."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "interpretieren vielschichtige Modelle und bewerten deren Aussagekraft.",
+      "lessons": [
+        "zirkulation",
+        "methoden"
+      ],
+      "status": "implemented",
+      "evidence": "Use a South Asia map and a circulation model to explain convergence, orographic rain, and delayed summer rainfall in a rice-growing region. Design paired temperature measurements and make a causal diagram to examine competing explanations."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "recherchieren zu ausgewählten aktuellen geographischen Fragestellungen.",
+      "lessons": [
+        "methoden"
+      ],
+      "status": "supported",
+      "evidence": "Pairs a question with public evidence and gives source checks. Finding and evaluating current material remains an independent research task."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "präsentieren aus verschiedenen Materialien gewonnene geographische Erkenntnisse unter Einbeziehung unterschiedlicher, ggf. digitaler, Medien.",
+      "lessons": [
+        "methoden"
+      ],
+      "status": "supported",
+      "evidence": "Combines a map and data in a worked example and gives a presentation brief. Learners prepare and deliver the actual presentation."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "beteiligen sich an Planung, Gestaltung und Durchführung mindestens eines Exkursionstages in Jahrgangsstufe 12 oder 13.",
+      "lessons": [
+        "methoden"
+      ],
+      "status": "supported",
+      "evidence": "Offers a route and measurement plan, protocol criteria and a comparison task. School fieldwork remains one excursion day."
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "competence": "beschreiben den Aufbau der Atmosphäre und den Strahlungshaushalt der Erde in Grundzügen.",
+      "lessons": [
+        "strahlung"
+      ],
+      "status": "implemented",
+      "evidence": "Trace incoming sunlight and outgoing infrared radiation, then compare the effect of loss of snow cover with increased CO₂."
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "competence": "erklären natürliche Klimaschwankungen sowie ihre anthropogen bedingte Verstärkung.",
+      "lessons": [
+        "klimawandel"
+      ],
+      "status": "implemented",
+      "evidence": "Separate climate trends from individual weather observations and justify linked local adaptation and emissions measures."
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "competence": "erläutern unter Verwendung von Satellitenbildern und Diagrammen das Modell der atmosphärischen Zirkulation und deren Bedeutung für den Energieaustausch in der Atmosphäre unter Einbezug von Temperatur- und Druckgegensätzen.",
+      "lessons": [
+        "zirkulation"
+      ],
+      "status": "implemented",
+      "evidence": "Use a South Asia map and a circulation model to explain convergence, orographic rain, and delayed summer rainfall in a rice-growing region."
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "competence": "erläutern Charakteristika des Monsunklimas.",
+      "lessons": [
+        "zirkulation"
+      ],
+      "status": "implemented",
+      "evidence": "Use a South Asia map and a circulation model to explain convergence, orographic rain, and delayed summer rainfall in a rice-growing region."
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "competence": "erklären das Modell der globalen ozeanischen Zirkulation und beschreiben Auswirkungen von kalten und warmen Meeresströmungen auf benachbarte Küstenregionen.",
+      "lessons": [
+        "ozean-enso"
+      ],
+      "status": "implemented",
+      "evidence": "Compare thermocline cross-sections and interpret the dated NASA Pacific surface-temperature anomaly map."
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "competence": "stellen Wechselwirkungen von atmosphärischen und ozeanischen Vorgängen am Beispiel des El Niño Southern Oscillation-Phänomens (ENSO) dar.",
+      "lessons": [
+        "ozean-enso"
+      ],
+      "status": "implemented",
+      "evidence": "Compare thermocline cross-sections and interpret the dated NASA Pacific surface-temperature anomaly map."
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "competence": "reflektieren globale Folgen des rezenten Klimawandels als Resultat eigener und gesellschaftlicher Entscheidungen, diskutieren Vermeidungs- und Anpassungsstrategien und leiten daraus eigene Handlungsoptionen ab.",
+      "lessons": [
+        "klimawandel"
+      ],
+      "status": "implemented",
+      "evidence": "Separate climate trends from individual weather observations and justify linked local adaptation and emissions measures."
+    },
+    {
+      "track": "gA",
+      "lb": 3,
+      "competence": "erläutern die innere Differenzierung der tropischen Ökozonen als Ergebnis des Zusammenwirkens von Geofaktoren.",
+      "lessons": [
+        "tropenzonen"
+      ],
+      "status": "implemented",
+      "evidence": "Connect length of the wet season, soils and vegetation, then compare soil profiles and sketch tropical zonation."
+    },
+    {
+      "track": "gA",
+      "lb": 3,
+      "competence": "legen die Bedeutung der Immerfeuchten Tropen für das Weltklima und die Biodiversität dar.",
+      "lessons": [
+        "regenwald"
+      ],
+      "status": "implemented",
+      "evidence": "Evaluate shade cocoa and compare extraction with permanent conversion, using ecological, economic and social criteria."
+    },
+    {
+      "track": "gA",
+      "lb": 3,
+      "competence": "erläutern die besondere Sensibilität der tropischen Ökosysteme und beurteilen deren Vulnerabilität gegenüber anthropogener Nutzung.",
+      "lessons": [
+        "regenwald",
+        "sahel"
+      ],
+      "status": "implemented",
+      "evidence": "Evaluate shade cocoa and compare extraction with permanent conversion, using ecological, economic and social criteria. Vary ground cover and retention, distinguish rainfall from land use, and design a matched-area comparison of stone lines."
+    },
+    {
+      "track": "gA",
+      "lb": 3,
+      "competence": "analysieren die Wechselwirkungen zwischen menschlichem Handeln und Naturpotenzial in den Tropen.",
+      "lessons": [
+        "regenwald",
+        "sahel"
+      ],
+      "status": "implemented",
+      "evidence": "Evaluate shade cocoa and compare extraction with permanent conversion, using ecological, economic and social criteria. Vary ground cover and retention, distinguish rainfall from land use, and design a matched-area comparison of stone lines."
+    },
+    {
+      "track": "gA",
+      "lb": 3,
+      "competence": "stellen unter Berücksichtigung des Erhalts der Biodiversität beispielhaft eine nachhaltige Nutzungsformen in den Immerfeuchten Tropen vor.",
+      "lessons": [
+        "regenwald"
+      ],
+      "status": "implemented",
+      "evidence": "Evaluate shade cocoa and compare extraction with permanent conversion, using ecological, economic and social criteria."
+    },
+    {
+      "track": "gA",
+      "lb": 3,
+      "competence": "zeigen Folgen nicht angepasster anthropogener Nutzung in den Wechselfeuchten Tropen auf.",
+      "lessons": [
+        "sahel"
+      ],
+      "status": "implemented",
+      "evidence": "Vary ground cover and retention, distinguish rainfall from land use, and design a matched-area comparison of stone lines."
+    },
+    {
+      "track": "gA",
+      "lb": 3,
+      "competence": "präsentieren Strategien der Desertifikationsbekämpfung.",
+      "lessons": [
+        "sahel"
+      ],
+      "status": "supported",
+      "evidence": "Provides worked strategies and evidence criteria; presentation takes place in class."
+    },
+    {
+      "track": "gA",
+      "lb": 3,
+      "competence": "entwickeln das Bewusstsein, dass ihre Kaufentscheidungen Auswirkungen auf Mensch und Natur, v. a. in den Herkunftsländern tropischer Produkte, haben.",
+      "lessons": [
+        "tropen-lieferketten"
+      ],
+      "status": "implemented",
+      "evidence": "Trace cocoa sourcing and evaluate competing Amazon land-use claims with maps, environmental records and land rights."
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "competence": "erläutern die naturgeographischen Besonderheiten der Subpolaren und Polaren Zone.",
+      "lessons": [
+        "polarraeume"
+      ],
+      "status": "implemented",
+      "evidence": "Distinguish thawing ground, floating ice and land ice and test the ice–albedo feedback."
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "competence": "erörtern am Beispiel der Rohstoffgewinnung Chancen und Probleme, die sich aus der Erschließung und der menschlichen Nutzung dieser Ökozonen auf verschiedenen Maßstabsebenen ergeben.",
+      "lessons": [
+        "arktis-nutzung"
+      ],
+      "status": "implemented",
+      "evidence": "Compare a proposed Arctic port across spatial scales and relate protection to the Antarctic Treaty System."
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "competence": "erklären die geopolitische Bedeutung der Subpolaren und Polaren Zone vor dem Hintergrund des rezenten Klimawandels.",
+      "lessons": [
+        "arktis-nutzung",
+        "polarraeume"
+      ],
+      "status": "implemented",
+      "evidence": "Compare a proposed Arctic port across spatial scales and relate protection to the Antarctic Treaty System. Distinguish thawing ground, floating ice and land ice and test the ice–albedo feedback."
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "competence": "vertreten einen eigenen Standpunkt zur Nutzung und zum Schutz der Subpolaren und Polaren Zone.",
+      "lessons": [
+        "arktis-nutzung"
+      ],
+      "status": "implemented",
+      "evidence": "Compare a proposed Arctic port across spatial scales and relate protection to the Antarctic Treaty System."
+    },
+    {
+      "track": "gA",
+      "lb": 5,
+      "competence": "erläutern unter Berücksichtigung des Modells der atmosphärischen Zirkulation klimatische Charakteristika der Mittleren Breiten und Subtropen.",
+      "lessons": [
+        "europa-klima"
+      ],
+      "status": "implemented",
+      "evidence": "Interpret a schematic synoptic weather map in relation to a coastal front and examine seasonal circulation in the Mediterranean."
+    },
+    {
+      "track": "gA",
+      "lb": 5,
+      "competence": "erkennen die Bedeutung der Ressource Wasser, problematisieren den Umgang damit und leiten daraus die Notwendigkeit nachhaltigen Wassermanagements ab.",
+      "lessons": [
+        "wasser-mittelmeer"
+      ],
+      "status": "implemented",
+      "evidence": "Calculate combined irrigation demand and weigh extraction limits alongside agricultural and ecological needs."
+    },
+    {
+      "track": "gA",
+      "lb": 5,
+      "competence": "analysieren die Wechselwirkungen zwischen naturgeographischen Rahmenbedingungen und anthropogenen Eingriffen anhand eines Hochwasserereignisses.",
+      "lessons": [
+        "hochwasser"
+      ],
+      "status": "implemented",
+      "evidence": "Link constraints in the Ahr catchment to a flood hydrograph, compare land-use overlays and propose measures for an exposed settlement."
+    },
+    {
+      "track": "gA",
+      "lb": 5,
+      "competence": "stellen raumplanerische Maßnahmen und Ansätze des Risikomanagements vor.",
+      "lessons": [
+        "hochwasser"
+      ],
+      "status": "implemented",
+      "evidence": "Link constraints in the Ahr catchment to a flood hydrograph, compare land-use overlays and propose measures for an exposed settlement."
+    },
+    {
+      "track": "gA",
+      "lb": 5,
+      "competence": "diskutieren die Bedeutung und Nutzung des Waldes als Ressource und leiten daraus die Notwendigkeit nachhaltigen Waldmanagements ab.",
+      "lessons": [
+        "wald"
+      ],
+      "status": "implemented",
+      "evidence": "Weigh forest functions and compare gradual conversion with larger interventions on a drought-affected slope."
+    },
+    {
+      "track": "gA",
+      "lb": 6,
+      "competence": "erklären die Entstehung und Formung von Gebirgen als Ergebnis endogener und exogener Prozesse.",
+      "lessons": [
+        "alpen-entstehung"
+      ],
+      "status": "implemented",
+      "evidence": "Distinguish crustal deformation from glacial erosion in a cross-section and identify evidence needed to infer uplift."
+    },
+    {
+      "track": "gA",
+      "lb": 6,
+      "competence": "charakterisieren und bewerten das Gefahrenpotenzial geomorphologisch bedingter Naturgefahren in Hochgebirgsräumen.",
+      "lessons": [
+        "alpen-gefahren"
+      ],
+      "status": "implemented",
+      "evidence": "Compare slope processes and evaluate a barrier against relocation using the process path, exposure and design limits."
+    },
+    {
+      "track": "gA",
+      "lb": 6,
+      "competence": "ermitteln Schutz- und Anpassungsstrategien im Umgang mit Gefahren gravitativer Massenbewegungen.",
+      "lessons": [
+        "alpen-gefahren"
+      ],
+      "status": "implemented",
+      "evidence": "Compare slope processes and evaluate a barrier against relocation using the process path, exposure and design limits."
+    },
+    {
+      "track": "gA",
+      "lb": 6,
+      "competence": "beurteilen unter Berücksichtigung der Vulnerabilität der Hochgebirgsökosysteme Chancen und Risiken menschlicher Eingriffe.",
+      "lessons": [
+        "alpen-nutzung",
+        "alpen-gefahren"
+      ],
+      "status": "implemented",
+      "evidence": "Evaluate competing tourism, transit and protection options under declining snow reliability. Compare slope processes and evaluate a barrier against relocation using the process path, exposure and design limits."
+    },
+    {
+      "track": "gA",
+      "lb": 7,
+      "competence": "analysieren ein tektonisch bedingtes Ereignis und bewerten sein Gefährdungspotenzial.",
+      "lessons": [
+        "japan-risiko"
+      ],
+      "status": "implemented",
+      "evidence": "Reconstruct the Tōhoku tsunami, distinguish shaking and inundation impacts and compare evacuation with a design-event barrier."
+    },
+    {
+      "track": "gA",
+      "lb": 7,
+      "competence": "erörtern Möglichkeiten und Grenzen von Risikomanagement.",
+      "lessons": [
+        "japan-risiko"
+      ],
+      "status": "implemented",
+      "evidence": "Reconstruct the Tōhoku tsunami, distinguish shaking and inundation impacts and compare evacuation with a design-event barrier."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "interpretieren differenziert physisch-geographische und thematische Karten, Wetterkarten, Diagramme, Bodenprofile sowie Bilder und Satellitenbilder.",
+      "lessons": [
+        "karten",
+        "europa-klima",
+        "boden-trinkwasser"
+      ],
+      "status": "implemented",
+      "evidence": "Compare a relief map with land use and a model flood extent, then test a land-cover claim from two satellite acquisition dates. Interpret a schematic synoptic weather map in relation to a coastal front and examine seasonal circulation in the Mediterranean. Read a Luvisol profile, trace nitrate to groundwater and compare a brownfield with new land take."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "erläutern regionale Ausprägungen des Klimas anhand von Klimadiagrammen.",
+      "lessons": [
+        "klimadiagramm"
+      ],
+      "status": "implemented",
+      "evidence": "Read paired axes on a documented twelve-month example and sketch contrasting rainfall distributions under a shared scale."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "analysieren und erstellen selbstständig Strukturskizzen zu vernetzten Inhalten und visualisieren Wirkungszusammenhänge.",
+      "lessons": [
+        "methoden",
+        "tropenzonen"
+      ],
+      "status": "implemented",
+      "evidence": "Design paired temperature measurements and make a causal diagram to examine competing explanations. Connect length of the wet season, soils and vegetation, then compare soil profiles and sketch tropical zonation."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "interpretieren und bewerten Strukturdaten, Daten aus Statistiken sowie Indices und erstellen daraus eigene graphische Darstellungen, ggf. mit GIS.",
+      "lessons": [
+        "klimadiagramm",
+        "karten"
+      ],
+      "status": "implemented",
+      "evidence": "Read paired axes on a documented twelve-month example and sketch contrasting rainfall distributions under a shared scale. Compare a relief map with land use and a model flood extent, then test a land-cover claim from two satellite acquisition dates."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "transferieren Informationen aus verschiedenen Quellen in eigene graphische Darstellungen, z. B. in Kausalprofile, Blockbilder, Wirkungsgefüge, Modelle.",
+      "lessons": [
+        "methoden",
+        "alpen-entstehung"
+      ],
+      "status": "implemented",
+      "evidence": "Design paired temperature measurements and make a causal diagram to examine competing explanations. Distinguish crustal deformation from glacial erosion in a cross-section and identify evidence needed to infer uplift."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "wenden gezielt fachspezifische Strategien an, um komplexe Fragestellungen lösen zu können.",
+      "lessons": [
+        "methoden"
+      ],
+      "status": "implemented",
+      "evidence": "Design paired temperature measurements and make a causal diagram to examine competing explanations."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "interpretieren vielschichtige Modelle und bewerten deren Aussagekraft.",
+      "lessons": [
+        "methoden",
+        "zirkulation",
+        "klimamodelle-argo"
+      ],
+      "status": "implemented",
+      "evidence": "Design paired temperature measurements and make a causal diagram to examine competing explanations. Use a South Asia map and a circulation model to explain convergence, orographic rain, and delayed summer rainfall in a rice-growing region. Distinguish observations from scenario-conditioned projections and interpret uncertainty about Atlantic circulation."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "recherchieren zu ausgewählten aktuellen geographischen Fragestellungen mithilfe von Fachliteratur.",
+      "lessons": [
+        "methoden"
+      ],
+      "status": "supported",
+      "evidence": "Provides a research protocol and source criteria. The learner finds and reads current specialist literature."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "entwickeln anhand von Experimenten bzw. Materialien Hypothesen aus geographischer Perspektive und überprüfen diese.",
+      "lessons": [
+        "methoden"
+      ],
+      "status": "supported",
+      "evidence": "Guides a field comparison and formats a testable hypothesis; the learner collects observations and tests it in the chosen setting."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "präsentieren aus verschiedenen Materialien gewonnene geographische Erkenntnisse unter Einbeziehung unterschiedlicher, ggf. digitaler, Medien.",
+      "lessons": [
+        "methoden"
+      ],
+      "status": "supported",
+      "evidence": "Combines a map and data in a worked example and gives a presentation brief. Learners prepare and deliver the actual presentation."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "beteiligen sich an Planung, Gestaltung und Durchführung von mindestens zwei Exkursionstagen in Jahrgangsstufe 12 oder 13 und wenden dabei geographische Arbeitstechniken vor Ort an.",
+      "lessons": [
+        "methoden"
+      ],
+      "status": "supported",
+      "evidence": "Offers a route and measurement plan, protocol criteria and a comparison task. School fieldwork remains two excursion days with techniques on site."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "competence": "beschreiben den Aufbau der Atmosphäre und den Strahlungshaushalt der Erde.",
+      "lessons": [
+        "strahlung"
+      ],
+      "status": "implemented",
+      "evidence": "Trace incoming sunlight and outgoing infrared radiation, then compare the effect of loss of snow cover with increased CO₂."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "competence": "erklären natürliche Klimaschwankungen sowie ihre anthropogen bedingte Verstärkung.",
+      "lessons": [
+        "klimawandel"
+      ],
+      "status": "implemented",
+      "evidence": "Separate climate trends from individual weather observations and justify linked local adaptation and emissions measures."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "competence": "erläutern die Gliederung der Erde in Klima- und Vegetationszonen und erklären klimatische, orographische und ozeanographische Ursachen für Abweichungen von einer zonalen Anordnung.",
+      "lessons": [
+        "jetstream-zonen"
+      ],
+      "status": "implemented",
+      "evidence": "Connect upper-level winds to the temperature contrast and draw a relief section explaining a vegetation boundary."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "competence": "erläutern unter Verwendung von Satellitenbildern und Diagrammen das Modell der atmosphärischen Zirkulation und deren Bedeutung für den Energieaustausch in der Atmosphäre unter Einbezug von Temperatur- und Druckgegensätzen und des Polarfrontjetstreams.",
+      "lessons": [
+        "zirkulation",
+        "jetstream-zonen"
+      ],
+      "status": "implemented",
+      "evidence": "Use a South Asia map and a circulation model to explain convergence, orographic rain, and delayed summer rainfall in a rice-growing region. Connect upper-level winds to the temperature contrast and draw a relief section explaining a vegetation boundary."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "competence": "erläutern Charakteristika des Monsunklimas und erörtern dessen Folgen.",
+      "lessons": [
+        "zirkulation"
+      ],
+      "status": "implemented",
+      "evidence": "Use a South Asia map and a circulation model to explain convergence, orographic rain, and delayed summer rainfall in a rice-growing region."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "competence": "erklären das Modell der globalen ozeanischen Zirkulation und beschreiben Auswirkungen von kalten und warmen Meeresströmungen auf benachbarte Küstenregionen.",
+      "lessons": [
+        "ozean-enso"
+      ],
+      "status": "implemented",
+      "evidence": "Compare thermocline cross-sections and interpret the dated NASA Pacific surface-temperature anomaly map."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "competence": "setzen sich mit wissenschaftlichen Prognosen zur Abschwächung von Meeresströmungen auseinander und erörtern mögliche Folgeszenarien.",
+      "lessons": [
+        "klimamodelle-argo"
+      ],
+      "status": "implemented",
+      "evidence": "Distinguish observations from scenario-conditioned projections and interpret uncertainty about Atlantic circulation."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "competence": "stellen Wechselwirkungen von atmosphärischen und ozeanischen Vorgängen differenziert dar und zeigen Auswirkungen auf den Menschen am Beispiel des El Niño Southern Oscillation-Phänomens (ENSO) auf.",
+      "lessons": [
+        "ozean-enso"
+      ],
+      "status": "implemented",
+      "evidence": "Compare thermocline cross-sections and interpret the dated NASA Pacific surface-temperature anomaly map."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "competence": "stellen Klimamodelle vor und erläutern mögliche Auswirkungen verschiedener Emissionsszenarien.",
+      "lessons": [
+        "klimamodelle-argo"
+      ],
+      "status": "implemented",
+      "evidence": "Distinguish observations from scenario-conditioned projections and interpret uncertainty about Atlantic circulation."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "competence": "stellen mögliche Folgen des rezenten Klimawandels dar, bewerten Vermeidungs- und Anpassungsstrategien und leiten daraus Notwendigkeiten politischen und eigenen Handelns ab.",
+      "lessons": [
+        "klimawandel"
+      ],
+      "status": "implemented",
+      "evidence": "Separate climate trends from individual weather observations and justify linked local adaptation and emissions measures."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "competence": "stellen wissenschaftlich gewonnene Erkenntnisse zur Ozean-Atmosphäre-Wechselwirkung anhand eines aktuellen Forschungsprojekts vor.",
+      "lessons": [
+        "klimamodelle-argo"
+      ],
+      "status": "supported",
+      "evidence": "Introduces Euro-Argo instruments and the limits of profiles. Learners retrieve a recent finding and present it."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "competence": "erläutern anhand einer selbst erstellten strukturierten Darstellung, z. B. (Karten-)Skizze oder Wirkungsgefüge, die innere Differenzierung der tropischen Ökozonen als Ergebnis des Zusammenwirkens von Geofaktoren.",
+      "lessons": [
+        "tropenzonen"
+      ],
+      "status": "implemented",
+      "evidence": "Connect length of the wet season, soils and vegetation, then compare soil profiles and sketch tropical zonation."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "competence": "legen die Bedeutung der Immerfeuchten Tropen für das Weltklima und die Biodiversität dar.",
+      "lessons": [
+        "tropenzonen",
+        "regenwald"
+      ],
+      "status": "implemented",
+      "evidence": "Connect length of the wet season, soils and vegetation, then compare soil profiles and sketch tropical zonation. Evaluate shade cocoa and compare extraction with permanent conversion, using ecological, economic and social criteria."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "competence": "beschreiben Bodenprofile in den Tropen.",
+      "lessons": [
+        "tropenzonen",
+        "boden-trinkwasser"
+      ],
+      "status": "implemented",
+      "evidence": "Connect length of the wet season, soils and vegetation, then compare soil profiles and sketch tropical zonation. Read a Luvisol profile, trace nitrate to groundwater and compare a brownfield with new land take."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "competence": "erläutern die besondere Sensibilität der tropischen Ökosysteme und beurteilen deren Vulnerabilität gegenüber anthropogener Nutzung an zwei ausgewählten Beispielen.",
+      "lessons": [
+        "regenwald",
+        "sahel"
+      ],
+      "status": "implemented",
+      "evidence": "Evaluate shade cocoa and compare extraction with permanent conversion, using ecological, economic and social criteria. Vary ground cover and retention, distinguish rainfall from land use, and design a matched-area comparison of stone lines."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "competence": "analysieren die Wechselwirkungen zwischen menschlichem Handeln und Naturpotenzial in den Tropen.",
+      "lessons": [
+        "regenwald",
+        "sahel"
+      ],
+      "status": "implemented",
+      "evidence": "Evaluate shade cocoa and compare extraction with permanent conversion, using ecological, economic and social criteria. Vary ground cover and retention, distinguish rainfall from land use, and design a matched-area comparison of stone lines."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "competence": "bewerten nachhaltige Nutzungsformen in den Immerfeuchten Tropen unter Berücksichtigung ökologischer, ökonomischer und sozialer Faktoren.",
+      "lessons": [
+        "regenwald"
+      ],
+      "status": "implemented",
+      "evidence": "Evaluate shade cocoa and compare extraction with permanent conversion, using ecological, economic and social criteria."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "competence": "erklären ausgehend von atmosphärischen und marinen Prozessen die Genese ausgewählter Wüstentypen und diskutieren Möglichkeiten deren anthropogener Nutzung.",
+      "lessons": [
+        "wuesten"
+      ],
+      "status": "implemented",
+      "evidence": "Compare subsidence, cold coastal currents and relief shielding, then evaluate irrigation through water and salt balances."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "competence": "zeigen Folgen nicht angepasster anthropogener Nutzung in den Wechselfeuchten Tropen auf.",
+      "lessons": [
+        "sahel"
+      ],
+      "status": "implemented",
+      "evidence": "Vary ground cover and retention, distinguish rainfall from land use, and design a matched-area comparison of stone lines."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "competence": "präsentieren Strategien der Desertifikationsbekämpfung auf unterschiedlichen Maßstabsebenen und diskutieren deren Wirksamkeit.",
+      "lessons": [
+        "sahel"
+      ],
+      "status": "supported",
+      "evidence": "Compares soil-water measures at plot scale and grazing governance at regional scale. Learners present and discuss their effectiveness in class."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "competence": "analysieren und erörtern konkurrierende geopolitische Interessen in den Tropen an einem aktuellen Beispiel.",
+      "lessons": [
+        "tropen-lieferketten"
+      ],
+      "status": "supported",
+      "evidence": "Models an Amazon mining case and prompts checking permits and water data. Learners research and discuss a current documented case."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "competence": "entwickeln ausgehend von der Analyse des eigenen ökologischen Fußabdrucks das Bewusstsein, dass ihre Kaufentscheidungen Auswirkungen auf den Menschen und die Natur, v. a. in den Herkunftsländern tropischer Produkte, haben.",
+      "lessons": [
+        "tropen-lieferketten"
+      ],
+      "status": "supported",
+      "evidence": "Traces cocoa supply-chain effects and provides questions for comparing origins. A personal footprint inventory remains the learner’s work."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "competence": "erläutern die naturgeographischen Besonderheiten der Subpolaren und Polaren Zone.",
+      "lessons": [
+        "polarraeume"
+      ],
+      "status": "implemented",
+      "evidence": "Distinguish thawing ground, floating ice and land ice and test the ice–albedo feedback."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "competence": "erörtern an den Beispielen Rohstoffgewinnung und Nahrungsmittelproduktion Chancen und Probleme, die sich aus der Erschließung und der menschlichen Nutzung dieser Ökozonen auf verschiedenen Maßstabsebenen ergeben.",
+      "lessons": [
+        "arktis-nutzung",
+        "polar-forschung"
+      ],
+      "status": "implemented",
+      "evidence": "Compare a proposed Arctic port across spatial scales and relate protection to the Antarctic Treaty System. Compare ice-core and sediment evidence, explain the Greenland height feedback and evaluate a Southern Ocean fishery trade-off."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "competence": "erklären die geopolitische Bedeutung der Subpolaren und Polaren Zone vor dem Hintergrund des rezenten Klimawandels.",
+      "lessons": [
+        "arktis-nutzung"
+      ],
+      "status": "implemented",
+      "evidence": "Compare a proposed Arctic port across spatial scales and relate protection to the Antarctic Treaty System."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "competence": "arbeiten differenziert Kippelemente und Rückkopplungseffekte im Klimasystem heraus und erläutern deren Bedeutung für den rezenten Klimawandel.",
+      "lessons": [
+        "polar-forschung",
+        "polarraeume"
+      ],
+      "status": "implemented",
+      "evidence": "Compare ice-core and sediment evidence, explain the Greenland height feedback and evaluate a Southern Ocean fishery trade-off. Distinguish thawing ground, floating ice and land ice and test the ice–albedo feedback."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "competence": "stellen Folgen des rezenten Klimawandels in der Subpolaren oder Polaren Zone dar.",
+      "lessons": [
+        "polarraeume",
+        "polar-forschung"
+      ],
+      "status": "implemented",
+      "evidence": "Distinguish thawing ground, floating ice and land ice and test the ice–albedo feedback. Compare ice-core and sediment evidence, explain the Greenland height feedback and evaluate a Southern Ocean fishery trade-off."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "competence": "analysieren die Schlüsselstellung der Polargebiete für Klimaforschung.",
+      "lessons": [
+        "polar-forschung"
+      ],
+      "status": "implemented",
+      "evidence": "Compare ice-core and sediment evidence, explain the Greenland height feedback and evaluate a Southern Ocean fishery trade-off."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "competence": "vertreten einen eigenen Standpunkt zur Nutzung und zum Schutz der Subpolaren und Polaren Zone.",
+      "lessons": [
+        "arktis-nutzung"
+      ],
+      "status": "implemented",
+      "evidence": "Compare a proposed Arctic port across spatial scales and relate protection to the Antarctic Treaty System."
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "competence": "erläutern differenziert unter Berücksichtigung des Modells der atmosphärischen Zirkulation klimatische Charakteristika der Mittleren Breiten und Subtropen.",
+      "lessons": [
+        "europa-klima",
+        "jetstream-zonen"
+      ],
+      "status": "implemented",
+      "evidence": "Interpret a schematic synoptic weather map in relation to a coastal front and examine seasonal circulation in the Mediterranean. Connect upper-level winds to the temperature contrast and draw a relief section explaining a vegetation boundary."
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "competence": "interpretieren Wetterkarten.",
+      "lessons": [
+        "europa-klima"
+      ],
+      "status": "implemented",
+      "evidence": "Interpret a schematic synoptic weather map in relation to a coastal front and examine seasonal circulation in the Mediterranean."
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "competence": "erkennen die Bedeutung der Ressource Wasser, problematisieren den Umgang damit und leiten daraus die Notwendigkeit nachhaltigen Wassermanagements ab.",
+      "lessons": [
+        "wasser-mittelmeer"
+      ],
+      "status": "implemented",
+      "evidence": "Calculate combined irrigation demand and weigh extraction limits alongside agricultural and ecological needs."
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "competence": "erörtern die Wirkungszusammenhänge sowie die Konsequenzen anthropogener Eingriffe in den Wasserhaushalt und entwickeln ein Bewusstsein für Trinkwasserschutz.",
+      "lessons": [
+        "boden-trinkwasser",
+        "wasser-mittelmeer"
+      ],
+      "status": "implemented",
+      "evidence": "Read a Luvisol profile, trace nitrate to groundwater and compare a brownfield with new land take. Calculate combined irrigation demand and weigh extraction limits alongside agricultural and ecological needs."
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "competence": "analysieren und erörtern die Wechselwirkungen zwischen naturgeographischen Rahmenbedingungen und anthropogenen Eingriffen anhand eines Hochwasserereignisses.",
+      "lessons": [
+        "hochwasser"
+      ],
+      "status": "implemented",
+      "evidence": "Link constraints in the Ahr catchment to a flood hydrograph, compare land-use overlays and propose measures for an exposed settlement."
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "competence": "stellen, z. B. mithilfe eines GIS-Projekts, raumplanerische Maßnahmen und Ansätze des Risikomanagements an einem Raumbeispiel aus Deutschland vor.",
+      "lessons": [
+        "hochwasser",
+        "karten"
+      ],
+      "status": "implemented",
+      "evidence": "Link constraints in the Ahr catchment to a flood hydrograph, compare land-use overlays and propose measures for an exposed settlement. Compare a relief map with land use and a model flood extent, then test a land-cover claim from two satellite acquisition dates."
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "competence": "diskutieren und beurteilen die Bedeutung und Nutzung des Waldes als Ressource und leiten daraus die Notwendigkeit nachhaltigen Waldmanagements ab.",
+      "lessons": [
+        "wald"
+      ],
+      "status": "implemented",
+      "evidence": "Weigh forest functions and compare gradual conversion with larger interventions on a drought-affected slope."
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "competence": "analysieren ein Bodenprofil, erklären dessen Genese in Grundzügen, leiten Nutzungspotenziale ab und erläutern die Notwendigkeit von Bodenschutzmaßnahmen.",
+      "lessons": [
+        "boden-trinkwasser"
+      ],
+      "status": "implemented",
+      "evidence": "Read a Luvisol profile, trace nitrate to groundwater and compare a brownfield with new land take."
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "competence": "erörtern das Potenzial der Landwirtschaft für den Klimaschutz.",
+      "lessons": [
+        "boden-trinkwasser"
+      ],
+      "status": "implemented",
+      "evidence": "Read a Luvisol profile, trace nitrate to groundwater and compare a brownfield with new land take."
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "competence": "erläutern und bewerten konkurrierende Interessen bei der Nutzung von Flächenressourcen und entwickeln einen eigenen Vorschlag für nachhaltiges Flächenmanagement im Heimatraum.",
+      "lessons": [
+        "boden-trinkwasser"
+      ],
+      "status": "implemented",
+      "evidence": "Read a Luvisol profile, trace nitrate to groundwater and compare a brownfield with new land take."
+    },
+    {
+      "track": "eA",
+      "lb": 6,
+      "competence": "erklären die Entstehung und Formung von Gebirgen als Ergebnis endogener und exogener Prozesse.",
+      "lessons": [
+        "alpen-entstehung"
+      ],
+      "status": "implemented",
+      "evidence": "Distinguish crustal deformation from glacial erosion in a cross-section and identify evidence needed to infer uplift."
+    },
+    {
+      "track": "eA",
+      "lb": 6,
+      "competence": "charakterisieren und bewerten das Gefahrenpotenzial geomorphologisch bedingter Naturgefahren in Hochgebirgsräumen.",
+      "lessons": [
+        "alpen-gefahren"
+      ],
+      "status": "implemented",
+      "evidence": "Compare slope processes and evaluate a barrier against relocation using the process path, exposure and design limits."
+    },
+    {
+      "track": "eA",
+      "lb": 6,
+      "competence": "ermitteln Schutz- und Anpassungsstrategien im Umgang mit Gefahren gravitativer Massenbewegungen.",
+      "lessons": [
+        "alpen-gefahren"
+      ],
+      "status": "implemented",
+      "evidence": "Compare slope processes and evaluate a barrier against relocation using the process path, exposure and design limits."
+    },
+    {
+      "track": "eA",
+      "lb": 6,
+      "competence": "analysieren Auswirkungen des rezenten Klimawandels auf Hochgebirgsräume.",
+      "lessons": [
+        "alpen-gefahren",
+        "alpen-nutzung"
+      ],
+      "status": "implemented",
+      "evidence": "Compare slope processes and evaluate a barrier against relocation using the process path, exposure and design limits. Evaluate competing tourism, transit and protection options under declining snow reliability."
+    },
+    {
+      "track": "eA",
+      "lb": 6,
+      "competence": "beurteilen unter Berücksichtigung der Vulnerabilität der Hochgebirgsökosysteme Chancen und Risiken menschlicher Eingriffe und reflektieren eigene Verhaltensweisen.",
+      "lessons": [
+        "alpen-nutzung"
+      ],
+      "status": "implemented",
+      "evidence": "Evaluate competing tourism, transit and protection options under declining snow reliability."
+    },
+    {
+      "track": "eA",
+      "lb": 6,
+      "competence": "diskutieren nachhaltige Nutzungsformen und Schutzmaßnahmen in Hochgebirgsökosystemen.",
+      "lessons": [
+        "alpen-nutzung"
+      ],
+      "status": "implemented",
+      "evidence": "Evaluate competing tourism, transit and protection options under declining snow reliability."
+    },
+    {
+      "track": "eA",
+      "lb": 7,
+      "competence": "analysieren ein tektonisch bedingtes Ereignis.",
+      "lessons": [
+        "japan-risiko"
+      ],
+      "status": "implemented",
+      "evidence": "Reconstruct the Tōhoku tsunami, distinguish shaking and inundation impacts and compare evacuation with a design-event barrier."
+    },
+    {
+      "track": "eA",
+      "lb": 7,
+      "competence": "bewerten das Gefährdungspotenzial tektonischer Ereignisse und erörtern Möglichkeiten und Grenzen von Risikoforschung und Risikomanagement.",
+      "lessons": [
+        "japan-risiko",
+        "risikoforschung"
+      ],
+      "status": "implemented",
+      "evidence": "Reconstruct the Tōhoku tsunami, distinguish shaking and inundation impacts and compare evacuation with a design-event barrier. Separate observations, scenarios and early warning and draft a map conveying uncertainty and action."
+    },
+    {
+      "track": "eA",
+      "lb": 7,
+      "competence": "präsentieren aktuelle Erkenntnisse der geographischen Risikoforschung und ihre Auswirkungen auf das Mensch-Umwelt-System unter Einbeziehung geeigneter digitaler Medien.",
+      "lessons": [
+        "risikoforschung"
+      ],
+      "status": "supported",
+      "evidence": "Provides a sourced mapping brief and a worked example. Learners investigate recent results and create and present their own digital map."
+    },
+    {
+      "track": "eA",
+      "lb": 7,
+      "competence": "beurteilen die Vorhersagbarkeit und das Schadenspotenzial tropischer Wirbelstürme als klimatisch bedingtes Naturrisiko unter Einbezug von Fernerkundungsdaten.",
+      "lessons": [
+        "wirbelsturm"
+      ],
+      "status": "implemented",
+      "evidence": "Interpret the forecast cone, use satellite observations and contrast coastal and inland impact despite similar winds."
+    }
+  ],
+  "contents": [
+    {
+      "track": "gA",
+      "lb": 2,
+      "content": "Struktur und Zusammensetzung der unteren Atmosphäre",
+      "lessons": [
+        "strahlung"
+      ]
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "content": "Überblick über den globalen Strahlungshaushalt, natürlicher Treibhauseffekt",
+      "lessons": [
+        "strahlung"
+      ]
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "content": "atmosphärische Zirkulation: Drei-Zellen-Modell",
+      "lessons": [
+        "zirkulation"
+      ]
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "content": "Monsunklima am Raumbeispiel Indiens oder einem anderen, geeigneten Raumbeispiel",
+      "lessons": [
+        "zirkulation"
+      ]
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "content": "Grundlagen der globalen ozeanischen Zirkulation: Ursachen und Wirkungen an einem geeigneten Beispiel, z. B. Nordatlantikdrift",
+      "lessons": [
+        "ozean-enso"
+      ]
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "content": "Ozean-Atmosphäre-Wechselwirkung und ihre Auswirkungen: das El Niño Southern Oscillation-Phänomen (ENSO)",
+      "lessons": [
+        "ozean-enso"
+      ]
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "content": "anthropogene Verstärkung des natürlichen Treibhauseffekts; rezenter Klimawandel",
+      "lessons": [
+        "strahlung",
+        "klimawandel"
+      ]
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "content": "globale Auswirkungen des rezenten Klimawandels, z. B. Meeresspiegelanstieg, Extremwetterlagen; Vermeidungs- und Anpassungsstrategien",
+      "lessons": [
+        "klimawandel"
+      ]
+    },
+    {
+      "track": "gA",
+      "lb": 3,
+      "content": "Ökosysteme der Immerfeuchten, Wechselfeuchten und Trockenen Tropen: Zusammenwirken der Geofaktoren Klima, Boden und Vegetation",
+      "lessons": [
+        "tropenzonen"
+      ]
+    },
+    {
+      "track": "gA",
+      "lb": 3,
+      "content": "globale Bedeutung der Immerfeuchten Tropen: Einfluss auf das Weltklima, Biodiversität",
+      "lessons": [
+        "regenwald"
+      ]
+    },
+    {
+      "track": "gA",
+      "lb": 3,
+      "content": "Eingriffe in das Ökosystem der Immerfeuchten Tropen, z. B. Rohstoffexploration, Forstwirtschaft, Plantagenwirtschaft; nachhaltige Wirtschaftsweisen",
+      "lessons": [
+        "regenwald"
+      ]
+    },
+    {
+      "track": "gA",
+      "lb": 3,
+      "content": "Störung des Ökosystems der Wechselfeuchten Tropen am Beispiel des Zusammenspiels natur- und humangeographischer Faktoren bei der Desertifikation",
+      "lessons": [
+        "sahel"
+      ]
+    },
+    {
+      "track": "gA",
+      "lb": 3,
+      "content": "Strategien der Desertifikationsbekämpfung",
+      "lessons": [
+        "sahel"
+      ]
+    },
+    {
+      "track": "gA",
+      "lb": 3,
+      "content": "Produkte aus tropischen Materialien im Alltag: Verwendung, soziale und ökonomische Fernwirkungen an einem Beispiel, eigener ökologischer Fußabdruck",
+      "lessons": [
+        "tropen-lieferketten"
+      ]
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "content": "Einfluss des Klimas auf Boden und Vegetation in der Subpolaren und Polaren Zone",
+      "lessons": [
+        "polarraeume"
+      ]
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "content": "Bedeutung der (Sub-)Polargebiete für das Weltklima: Permafrostböden als Kohlenstoffsenke, Auswirkungen von Permafrost- und Meereisrückzug",
+      "lessons": [
+        "polarraeume"
+      ]
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "content": "geopolitische Bedeutung der Subpolaren und Polaren Zone, z. B. Rohstoffgewinnung; Probleme der Raumerschließung",
+      "lessons": [
+        "arktis-nutzung"
+      ]
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "content": "Möglichkeiten des Schutzes der Subpolaren und Polaren Zone auf unterschiedlichen Maßstabsebenen, z. B. Antarktisvertrag",
+      "lessons": [
+        "arktis-nutzung"
+      ]
+    },
+    {
+      "track": "gA",
+      "lb": 5,
+      "content": "klimatische Differenzierung der Mittleren Breiten und Subtropen: Westwindzone, Winterregenklima, Einfluss des Golfstroms sowie maritim-kontinentale Überprägung",
+      "lessons": [
+        "europa-klima"
+      ]
+    },
+    {
+      "track": "gA",
+      "lb": 5,
+      "content": "Ressource Wasser an einem Beispiel in den Subtropen: Wasserverfügbarkeit, landwirtschaftliche Nutzung, Wassermanagement",
+      "lessons": [
+        "wasser-mittelmeer"
+      ]
+    },
+    {
+      "track": "gA",
+      "lb": 5,
+      "content": "Ursachen, Folgen und Risikomanagement am Beispiel eines Hochwasserereignisses in Deutschland",
+      "lessons": [
+        "hochwasser"
+      ]
+    },
+    {
+      "track": "gA",
+      "lb": 5,
+      "content": "Ressource Wald in den Mittleren Breiten oder Subtropen: Nutzung, Management und Herausforderungen durch Wechselwirkungen mit dem rezenten Klimawandel",
+      "lessons": [
+        "wald"
+      ]
+    },
+    {
+      "track": "gA",
+      "lb": 6,
+      "content": "Gebirgsbildung als Ergebnis endogener und exogener Prozesse",
+      "lessons": [
+        "alpen-entstehung"
+      ]
+    },
+    {
+      "track": "gA",
+      "lb": 6,
+      "content": "gravitative Massenbewegungen als geomorphologisch bedingte Naturgefahr: Auswirkungen, Schutz- und Anpassungsstrategien",
+      "lessons": [
+        "alpen-gefahren"
+      ]
+    },
+    {
+      "track": "gA",
+      "lb": 6,
+      "content": "ökologische, ökonomische und soziale Folgen von Gletscherrückzug und Permafrostdynamik vor dem Hintergrund des rezenten Klimawandels",
+      "lessons": [
+        "alpen-gefahren"
+      ]
+    },
+    {
+      "track": "gA",
+      "lb": 6,
+      "content": "Chancen und Risiken menschlicher Eingriffe in Hochgebirgsökosysteme: Transitverkehr, touristische Nutzung, z. B. im Alpenraum oder in einem anderen, geeigneten Hochgebirgsraum",
+      "lessons": [
+        "alpen-nutzung"
+      ]
+    },
+    {
+      "track": "gA",
+      "lb": 7,
+      "content": "Risikoanalyse und Risikomanagement an einem plattentektonischen Ereignis: relevante Aspekte der Plattentektonik, Gefährdungspotenzial, Möglichkeiten und Grenzen des Risikomanagements am Raumbeispiel Japans oder einem anderen geeigneten Raumbeispiel",
+      "lessons": [
+        "japan-risiko"
+      ]
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "content": "Struktur und Zusammensetzung der unteren Atmosphäre",
+      "lessons": [
+        "strahlung"
+      ]
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "content": "Überblick über den globalen Strahlungshaushalt, natürlicher Treibhauseffekt",
+      "lessons": [
+        "strahlung"
+      ]
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "content": "atmosphärische Zirkulation: Drei-Zellen-Modell, Polarfrontjetstream",
+      "lessons": [
+        "zirkulation",
+        "jetstream-zonen"
+      ]
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "content": "Herausbildung von Klima- und Vegetationszonen, Ursachen für Abweichungen von einer zonalen Anordnung",
+      "lessons": [
+        "jetstream-zonen"
+      ]
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "content": "Monsunklima und seine agrarökonomischen sowie sozialen Folgen am Raumbeispiel Indiens oder an einem anderen, geeigneten Raumbeispiel; Auswirkungen der Temperatur- und Druckgegensätze",
+      "lessons": [
+        "zirkulation"
+      ]
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "content": "globale ozeanische Zirkulation: Ursachen und Wirkungen an geeigneten Beispielen, u. a. Nordatlantikdrift, mögliche Abschwächung und ihre Folgen",
+      "lessons": [
+        "ozean-enso",
+        "klimamodelle-argo"
+      ]
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "content": "Ozean-Atmosphäre-Wechselwirkungen; Auswirkungen am Beispiel des El Niño Southern Oscillation-Phänomens (ENSO)",
+      "lessons": [
+        "ozean-enso"
+      ]
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "content": "anthropogene Verstärkung des natürlichen Treibhauseffekts; natürlicher und rezenter Klimawandel im Vergleich",
+      "lessons": [
+        "klimawandel"
+      ]
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "content": "globale Auswirkungen des rezenten Klimawandels, z. B. Meeresspiegelanstieg, Extremwetterlagen; Vermeidungs- und Anpassungsstrategien",
+      "lessons": [
+        "klimawandel"
+      ]
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "content": "Klimamodelle auf der Basis unterschiedlicher Emissionsszenarien, z. B. Intergovernmental Panel on Climate Change (IPCC)",
+      "lessons": [
+        "klimamodelle-argo"
+      ]
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "content": "aktuelles Forschungsprojekt zum rezenten Klimawandel, z. B. Geo-Engineering, Euro-ARGO",
+      "lessons": [
+        "klimamodelle-argo"
+      ]
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "content": "Ökosysteme der Immerfeuchten, Wechselfeuchten und Trockenen Tropen: Zusammenwirken der Geofaktoren Klima, Boden, Relief und Vegetation",
+      "lessons": [
+        "tropenzonen"
+      ]
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "content": "globale Bedeutung der Immerfeuchten Tropen: Einfluss auf das Weltklima, Biodiversiät",
+      "lessons": [
+        "regenwald"
+      ]
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "content": "Eingriffe in das Ökosystem der Immerfeuchten Tropen und deren Folgen, z. B. Rohstoffexploration, Forstwirtschaft, Plantagenwirtschaft; Überschreiten der ökologischen Tragfähigkeit",
+      "lessons": [
+        "regenwald"
+      ]
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "content": "nachhaltige Wirtschaftsweisen, z. B. Agroforstwirtschaft",
+      "lessons": [
+        "regenwald"
+      ]
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "content": "Genese von Wüsten in Zusammenhang mit der atmosphärischen und marinen Zirkulation, anthropogene Nutzung an einem ausgewählten Beispiel",
+      "lessons": [
+        "wuesten"
+      ]
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "content": "Störung des Ökosystems der Wechselfeuchten Tropen am Beispiel des Zusammenspiels natur- und humangeographischer Faktoren bei der Desertifikation",
+      "lessons": [
+        "sahel"
+      ]
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "content": "Strategien der Desertifikationsbekämpfung auf unterschiedlichen Maßstabsebenen",
+      "lessons": [
+        "sahel"
+      ]
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "content": "aktuelle geopolitische Spannungsfelder in den Tropen",
+      "lessons": [
+        "tropen-lieferketten"
+      ]
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "content": "Produkte aus tropischen Materialien im Alltag: Verwendung, soziale und ökonomische Fernwirkungen an einem Beispiel; eigener ökologischer Fußabdruck",
+      "lessons": [
+        "tropen-lieferketten"
+      ]
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "content": "Einfluss des Klimas auf Boden und Vegetation in der Subpolaren und Polaren Zone",
+      "lessons": [
+        "polarraeume"
+      ]
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "content": "Permafrostböden als Kohlenstoffsenke; Auswirkungen von Permafrost- sowie Inland- und Meereisrückzug auf unterschiedlichen Maßstabsebenen",
+      "lessons": [
+        "polarraeume",
+        "polar-forschung"
+      ]
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "content": "Bedeutung der antarktischen Meere für das Weltklima und die globale Nahrungsmittelproduktion",
+      "lessons": [
+        "polar-forschung"
+      ]
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "content": "geopolitische Bedeutung der Subpolaren und Polaren Zone, z. B. Rohstoffgewinnung, Handelswege, Territorialansprüche; Probleme der Raumerschließung",
+      "lessons": [
+        "arktis-nutzung"
+      ]
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "content": "Kippelemente des Klimasystems und Rückkopplungseffekte; Folgen des rezenten Klimawandels am Raumbeispiel Grönlands oder an einem anderen, geeigneten Raumbeispiel der Subpolaren bzw. Polaren Zone",
+      "lessons": [
+        "polar-forschung"
+      ]
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "content": "Möglichkeiten des Schutzes der Subpolaren und Polaren Zone auf unterschiedlichen Maßstabsebenen, z. B. Antarktisvertrag, lokales Schutzprojekt",
+      "lessons": [
+        "arktis-nutzung",
+        "polar-forschung"
+      ]
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "content": "Schlüsselstellung der Polaren Zone für die Klimarekonstruktion und -prognose, z. B. Tiefseesedimente, Eisbohrkerne",
+      "lessons": [
+        "polar-forschung"
+      ]
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "content": "klimatische Differenzierung der Mittleren Breiten und Subtropen: Einfluss dynamischer Hoch- und Tiefdruckgebiete der Westwindzone, Winterregenklima, Meeresströmungen, maritim-kontinentale und orographische Überprägung",
+      "lessons": [
+        "europa-klima"
+      ]
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "content": "Ressource Wasser in den Subtropen: Wasserverfügbarkeit, landwirtschaftliche Nutzung und Wassermanagement, Wasserkonflikte, virtuelles Wasser",
+      "lessons": [
+        "wasser-mittelmeer"
+      ]
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "content": "Ressource Wasser in Deutschland: Wasserversorgung und Trinkwasserschutz",
+      "lessons": [
+        "boden-trinkwasser"
+      ]
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "content": "Ursachen, Folgen und Risikomanagement am Beispiel eines Hochwasserereignisses in Deutschland",
+      "lessons": [
+        "hochwasser"
+      ]
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "content": "Ressource Wald in den Mittleren Breiten oder Subtropen: Nutzung, Management und Herausforderungen durch Wechselwirkungen mit dem rezenten Klimawandel",
+      "lessons": [
+        "wald"
+      ]
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "content": "Ressource Boden an einem Beispiel aus dem Heimatraum: Aufbau, Nutzungspotenzial, z. B. für die Landwirtschaft; Gefährdung und Schutz",
+      "lessons": [
+        "boden-trinkwasser"
+      ]
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "content": "Ressource Fläche im Fokus konkurrierender Interessen zwischen Nutzung und Schutz an einer Beispielregion: Flächenkonkurrenz, Flächenversiegelung, Naturschutz",
+      "lessons": [
+        "boden-trinkwasser"
+      ]
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "content": "Rolle der Landwirtschaft für den Klimaschutz",
+      "lessons": [
+        "boden-trinkwasser"
+      ]
+    },
+    {
+      "track": "eA",
+      "lb": 6,
+      "content": "Gebirgsbildung als Ergebnis endogener und exogener Prozesse",
+      "lessons": [
+        "alpen-entstehung"
+      ]
+    },
+    {
+      "track": "eA",
+      "lb": 6,
+      "content": "gravitative Massenbewegungen als geomorphologisch bedingte Naturgefahr: Auswirkungen, Schutz- und Anpassungsstrategien",
+      "lessons": [
+        "alpen-gefahren"
+      ]
+    },
+    {
+      "track": "eA",
+      "lb": 6,
+      "content": "ökologische, ökonomische und soziale Folgen von Gletscherrückzug und Permafrostdynamik vor dem Hintergrund des rezenten Klimawandels",
+      "lessons": [
+        "alpen-gefahren"
+      ]
+    },
+    {
+      "track": "eA",
+      "lb": 6,
+      "content": "Chancen und Risiken menschlicher Eingriffe in Hochgebirgsökosysteme: Großbauprojekte, Transitverkehr, touristische Nutzung, z. B. im Alpenraum oder in einem anderen, geeigneten Hochgebirgsraum",
+      "lessons": [
+        "alpen-nutzung"
+      ]
+    },
+    {
+      "track": "eA",
+      "lb": 6,
+      "content": "nachhaltige Nutzungsmöglichkeiten sensibler Gebirgsräume, Schutzmaßnahmen",
+      "lessons": [
+        "alpen-nutzung"
+      ]
+    },
+    {
+      "track": "eA",
+      "lb": 7,
+      "content": "Entstehung, Ausprägungsformen und Gefährdungspotenzial von tektonisch bedingten Naturgefahren am Beispiel von Vulkanismus, Erdbeben, Tsunamis; relevante Aspekte der Theorie der Plattentektonik",
+      "lessons": [
+        "japan-risiko",
+        "risikoforschung"
+      ]
+    },
+    {
+      "track": "eA",
+      "lb": 7,
+      "content": "Möglichkeiten und Grenzen von Risikoforschung und Risikomanagement tektonischer Ereignisse am Raumbeispiel Japans oder an einem anderen, geeigneten Raumbeispiel",
+      "lessons": [
+        "risikoforschung"
+      ]
+    },
+    {
+      "track": "eA",
+      "lb": 7,
+      "content": "tropische Wirbelstürme als klimatisch bedingtes Naturrisiko: Fernerkundung, Vorhersagbarkeit von Zugbahnen, Schadenspotenzial",
+      "lessons": [
+        "wirbelsturm"
+      ]
+    }
+  ],
+  "optional_lessons": []
+}

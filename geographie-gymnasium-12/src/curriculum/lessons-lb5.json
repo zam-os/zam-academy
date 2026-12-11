@@ -1,0 +1,493 @@
+[
+  {
+    "id": "europa-klima",
+    "lb": 5,
+    "title": "Westwindzone und Mittelmeerklima",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "In den mittleren Breiten Europas ziehen häufig Tiefdruckgebiete ostwärts. Westwinde bringen atlantische Luftmassen. Küsten nahe dem Atlantik haben im Allgemeinen kleinere Temperaturamplituden als das Landesinnere. Die Nordatlantikdrift trägt zum Wärmetransport bei. Gebirgsbarrieren verändern den Niederschlag zwischen Luv und Lee.",
+      "Im subtropischen Mittelmeerraum wirkt im Sommer häufig der subtropische Hochdruckgürtel. Sinkende Luft hemmt Regen. Im Winter reicht die Westwindzone mit ihren Tiefdruckgebieten weiter nach Süden und bringt mehr Niederschlag. Das Winterregenklima hat deshalb oft eine Trockenzeit im warmen Halbjahr."
+    ],
+    "workedExample": "Eine Übungskarte zeigt ein Tief westlich der Britischen Inseln mit Warm- und Kaltfront. An der Warmfront gleitet wärmere Luft langsam über kältere. Die Kaltfront mit steilerem Aufstieg kann schmalere, kräftige Niederschläge bringen. Je enger die Isobaren sind, desto größer ist der horizontale Druckgradient.",
+    "takeaway": "Europas Klima ergibt sich aus der Lage zu den Windgürteln, der Nähe zum Atlantik und dem Relief.",
+    "sourceIds": [
+      "dwd",
+      "nasa"
+    ],
+    "quiz": {
+      "question": "Wodurch wird Sommerdürre im Mittelmeerraum häufig begünstigt?",
+      "answer": "Absinkende Luft unter subtropischem Hochdruckeinfluss.",
+      "wrong": [
+        "Häufige winterliche Atlantiktiefs.",
+        "Ständiger feuchter Südwestmonsun."
+      ],
+      "explanation": "Absinkende Luft erwärmt sich und erschwert Kondensation."
+    },
+    "transferCheck": {
+      "question": "Was zeigen eng benachbarte Isobaren im Vergleich zur Umgebung?",
+      "answer": "Einen größeren horizontalen Druckgradienten.",
+      "wrong": [
+        "Größere Temperaturamplituden im Jahresgang.",
+        "Eine eindeutige Niederschlagssumme."
+      ],
+      "explanation": "Isobaren verbinden Orte gleichen Luftdrucks. Ihr Abstand zeigt, wie schnell sich Druck räumlich ändert."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Material ordnen",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu und prüfe deine Zuordnung.",
+      "categories": [
+        "Westwindzone",
+        "Mittelmeersommer",
+        "Gebirgswirkung"
+      ],
+      "entries": [
+        {
+          "text": "Atlantiktiefs ziehen in den mittleren Breiten oft ostwärts.",
+          "target": 0,
+          "feedback": "Sie gehören zur dynamischen Westwindzone."
+        },
+        {
+          "text": "Subtropisches Hoch sorgt häufig für Trockenheit.",
+          "target": 1,
+          "feedback": "Absinkende Luft erschwert Wolkenbildung."
+        },
+        {
+          "text": "Auf der dem feuchten Wind zugewandten Seite regnet es mehr.",
+          "target": 2,
+          "feedback": "Orographische Hebung verstärkt Niederschlag."
+        }
+      ],
+      "conclusion": "Europas Klima ergibt sich aus der Lage zu den Windgürteln, der Nähe zum Atlantik und dem Relief."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre, weshalb ein Diagramm aus Südeuropa im Winter hohe und im Sommer niedrige Regenbalken zeigt.",
+        "hints": [
+          "Welche Windzone reicht im Winter dorthin?",
+          "Was geschieht mit der Luft im sommerlichen Hoch?"
+        ],
+        "model": "Winterliche Tiefs bringen feuchte Atlantikluft. Im Sommer wirken subtropische Hochdruckgebiete mit absinkender Luft. So fallen große Teile des Jahresregens im kühleren Halbjahr.",
+        "criteria": [
+          "Wintertiefs",
+          "subtropischer Hochdruck",
+          "Jahresgang erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Wetterkarte zeigt westlich einer Küste eine Kaltfront und im Landesinneren ein Hoch. Leite eine räumliche Vorhersage ab und nenne eine Grenze.",
+        "hints": [
+          "Beziehe mögliche Zugrichtung und Wind ein.",
+          "Welche Ortsdaten fehlen?"
+        ],
+        "model": "An der westlichen Küste kann die Front bei Ostverlagerung zuerst Regen bringen. Im Hoch ist zunächst geringere Hebung plausibel. Das Relief und die genaue Zugbahn bestimmen, ob und wann ein bestimmter Ort Regen erhält.",
+        "criteria": [
+          "Front korrekt eingeordnet",
+          "räumliche Folgerung",
+          "Grenze genannt"
+        ]
+      }
+    },
+    "diagram": [
+      "Westwind",
+      "Maritimer Einfluss",
+      "Winterregen"
+    ]
+  },
+  {
+    "id": "wasser-mittelmeer",
+    "lb": 5,
+    "title": "Wasserknappheit und Bewässerung in Südspanien",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "In Südostspanien fallen starke saisonale Unterschiede zwischen Niederschlag und Wasserbedarf zusammen. Bewässerungslandwirtschaft, Haushalte und Ökosysteme beanspruchen Wasser. Entnahme über der Grundwasserneubildung lässt Grundwasserstände sinken. Küstennah kann bei ungünstigem Druckgefälle Salzwasser eindringen.",
+      "Tröpfchenbewässerung bringt Wasser gezielt an Wurzeln und kann bei gleichem Anbau die Verluste reduzieren. Wird zugleich die Anbaufläche ausgeweitet, kann die gesamte Entnahme dennoch steigen. Nachhaltiges Management kombiniert Entnahmelimits, Speicherung, Anbauwahl, Rückgewinnung und Schutz ökologischer Mindestabflüsse."
+    ],
+    "workedExample": "Für Modellflächen mit 100 Bedarfseinheiten pro Saison sinkt der Bedarf durch effizientere Bewässerung auf 70. Bei verdoppelter Fläche werden insgesamt 140 Einheiten gebraucht. Beim Export der Ernte wird das zur Produktion benötigte Wasser als virtuelles Wasser bilanziert, ohne dass diese Menge im Produkt selbst enthalten ist.",
+    "takeaway": "Bewerte Wasserstrategien an der Gesamtentnahme und der lokalen Verfügbarkeit im Jahresverlauf.",
+    "sourceIds": [
+      "eea",
+      "fao"
+    ],
+    "quiz": {
+      "question": "Wie kann Bewässerung effizienter werden und die Gesamtentnahme trotzdem steigen?",
+      "answer": "Wenn mehr Fläche bewässert oder eine wasserintensivere Kultur angebaut wird.",
+      "wrong": [
+        "Wenn der Wasserbedarf jeder Pflanze unverändert bleibt und keine Fläche hinzukommt.",
+        "Wenn die Grundwasserneubildung allein zunimmt."
+      ],
+      "explanation": "Pro-Fläche-Verbrauch und Gesamtverbrauch unterscheiden sich."
+    },
+    "transferCheck": {
+      "question": "Warum kann Grundwasserförderung in Küstennähe problematisch sein?",
+      "answer": "Sinkender Süßwasserdruck kann Salzwasser in den Grundwasserleiter ziehen.",
+      "wrong": [
+        "Salzwasser steigt grundsätzlich nur bei Hochwasser im Gebirge.",
+        "Tiefes Grundwasser kann niemals salzig sein."
+      ],
+      "explanation": "Das Verhältnis von Süßwasser- und Meerwasserdruck beeinflusst die Salzfront."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Material ordnen",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu und prüfe deine Zuordnung.",
+      "categories": [
+        "Verfügbarkeit",
+        "Nachfrage",
+        "Management"
+      ],
+      "entries": [
+        {
+          "text": "Grundwasser erneuert sich saisonal und regional unterschiedlich.",
+          "target": 0,
+          "feedback": "Die Versorgung hängt von der Wasserbilanz ab."
+        },
+        {
+          "text": "Flächenausdehnung erhöht den Wasserbedarf des Anbaus.",
+          "target": 1,
+          "feedback": "Der Gesamteffekt hängt von Bedarf und Fläche ab."
+        },
+        {
+          "text": "Einzugsgebietsbezogene, überwachte Entnahmegrenzen",
+          "target": 2,
+          "feedback": "Sie koppeln Nutzung an Ressourcen und Schutzbedarf."
+        }
+      ],
+      "conclusion": "Bewerte Wasserstrategien an der Gesamtentnahme und der lokalen Verfügbarkeit im Jahresverlauf."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Eine Modellfarm benötigt 80 Einheiten Wasser je Fläche. Nach Umstellung braucht sie 60. Berechne den Bedarf bei drei statt zwei Flächen.",
+        "hints": [
+          "Berechne zuerst den alten Gesamtbedarf.",
+          "Vergleiche danach den neuen."
+        ],
+        "model": "Alt sind 2 · 80 = 160 Einheiten. Neu sind es 3 · 60 = 180 Einheiten. Je Fläche sinkt der Bedarf, insgesamt steigt er um 20 Einheiten.",
+        "criteria": [
+          "alter Bedarf 160",
+          "neuer Bedarf 180",
+          "Unterschied erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile ein Exportprojekt mit Tröpfchenbewässerung und stark wachsender Anbaufläche in einem trockenen Küstenraum.",
+        "hints": [
+          "Beziehe Grundwasser und Einkommen ein.",
+          "Formuliere eine prüfbare Auflage."
+        ],
+        "model": "Das Projekt schafft Einkommen und spart je Fläche Wasser. Ohne Limit könnte die Gesamtentnahme steigen und salziges Wasser eindringen. Ich würde eine überwachte Fördergrenze ansetzen und Mindestabflüsse sowie Wasserqualität beobachten.",
+        "criteria": [
+          "Nutzen",
+          "Risiko samt Mechanismus",
+          "prüfbare Auflage"
+        ]
+      }
+    },
+    "diagram": [
+      "Saisonale Verfügbarkeit",
+      "Entnahme",
+      "Verteilung"
+    ],
+    "lab": "wasserbilanz"
+  },
+  {
+    "id": "hochwasser",
+    "lb": 5,
+    "title": "Hochwasser im Ahrtal und Raumplanung",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Beim Hochwasser im Juli 2021 trafen im Westen Deutschlands intensiver und anhaltender Regen, lokal feuchte Böden und steile, enge Täler aufeinander. Abfluss aus Nebenbächen sammelte sich rasch in der Ahr. In engen Abschnitten kann der Pegel stark steigen. An Engstellen wie Brücken kann Treibgut Wasser aufstauen.",
+      "Besiedlung im Tal erhöht die Exposition. Versiegelung kann Abfluss beschleunigen. Die Wirkung einer einzelnen Fläche ist bei einem großen Ereignis im gesamten Einzugsgebiet begrenzt. Flussnahe Auen, Rückhalteräume und angepasste Bauleitplanung können Abflussspitzen oder Exposition beeinflussen. Warnketten und barrierefreie Evakuierungswege mindern das verbleibende Risiko."
+    ],
+    "workedExample": "In einem Modellort wird eine neue Schule auf der Terrasse außerhalb der Überflutungsfläche geplant. Die Hochwassergefahr im Fluss bleibt erhalten. Der Standortwechsel vermindert aber die Exposition der Schule.",
+    "takeaway": "Verbinde Auslöser, Abflusswege, gefährdete Nutzungen und erreichbare Schutzmaßnahmen.",
+    "sourceIds": [
+      "dwd-ahr",
+      "uba"
+    ],
+    "quiz": {
+      "question": "Warum kann sich Hochwasser in einem engen Tal sehr schnell verschärfen?",
+      "answer": "Nebenbäche führen Wasser rasch zusammen und der Fluss hat wenig Ausbreitungsfläche.",
+      "wrong": [
+        "Engere Täler führen stets zu weniger Abfluss.",
+        "Regen kann im Tal erst nach mehreren Tagen abfließen."
+      ],
+      "explanation": "Relief und Einzugsgebiet beeinflussen Geschwindigkeit und Wasserstand."
+    },
+    "transferCheck": {
+      "question": "Was bewirkt ein Baustopp in einer regelmäßig überfluteten Aue unmittelbar?",
+      "answer": "Er verhindert zusätzliche Exposition neuer Gebäude.",
+      "wrong": [
+        "Er verhindert Starkregen über dem Einzugsgebiet.",
+        "Er vergrößert zwangsläufig die Fließgeschwindigkeit."
+      ],
+      "explanation": "Raumplanung steuert, welche Sachwerte und Personen im Gefahrenraum liegen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Material ordnen",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu und prüfe deine Zuordnung.",
+      "categories": [
+        "Auslöser",
+        "Exposition",
+        "Vorsorge"
+      ],
+      "entries": [
+        {
+          "text": "Intensiver Dauerregen im Einzugsgebiet",
+          "target": 0,
+          "feedback": "Er führt dem Fluss über die Hänge und Bäche Wasser zu."
+        },
+        {
+          "text": "Erdgeschosswohnungen im tiefen Tal",
+          "target": 1,
+          "feedback": "Die Lage setzt sie der Welle aus."
+        },
+        {
+          "text": "Rückhalteflächen und abgestimmter Warnplan",
+          "target": 2,
+          "feedback": "Sie setzen an Wasserabfluss und Schadensbegrenzung an."
+        }
+      ],
+      "conclusion": "Verbinde Auslöser, Abflusswege, gefährdete Nutzungen und erreichbare Schutzmaßnahmen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre den schnellen Abfluss im Ahrtal mit mindestens zwei natürlichen Faktoren.",
+        "hints": [
+          "Beginne beim Niederschlag.",
+          "Beziehe Talform und Zuflüsse ein."
+        ],
+        "model": "Starker Regen führte rasch zu viel Abfluss. Das steile Einzugsgebiet liefert Wasser schnell aus Seitenbächen. Das enge Tal bietet Überschwemmungswasser wenig Raum.",
+        "criteria": [
+          "Starkregen",
+          "schnelle Zuflüsse",
+          "Talform"
+        ]
+      },
+      "2": {
+        "prompt": "Wähle für eine Ahrtal-Gemeinde eine räumliche und eine organisatorische Maßnahme. Erläutere ihre Grenzen.",
+        "hints": [
+          "Nutze eine Gefahrenkarte für Standorte.",
+          "Denke an Personen ohne Smartphone."
+        ],
+        "model": "Ich halte tiefe Flächen für Rückhalt frei und verlege eine empfindliche Nutzung. Ein Sirenen- und Nachbarschaftswarnsystem mit Übungen erreicht mehr Menschen. Bei extremen Wellen bleibt ein Restrisiko, besonders wenn Straßenzugänge früh ausfallen.",
+        "criteria": [
+          "Raumplanung",
+          "Warnkette",
+          "Grenze begründet"
+        ]
+      }
+    },
+    "diagram": [
+      "Starkregen",
+      "Abflusswelle",
+      "Exposition"
+    ],
+    "lab": "hochwasserwelle"
+  },
+  {
+    "id": "wald",
+    "lb": 5,
+    "title": "Waldnutzung und Klimaanpassung",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Wälder liefern Holz, speichern Kohlenstoff, halten Wasser und schaffen Lebensräume. Welche Leistungen im Vordergrund stehen, hängt von Bestand, Standort und Nutzung ab. Klimaänderung kann Dürre, Borkenkäferbefall oder Brandrisiko erhöhen. Auf trockenen Standorten geraten manche Baumarten besonders unter Stress.",
+      "Waldmanagement kann Arten, Altersstufen und Strukturen mischen, auf standortgerechte Naturverjüngung setzen und Rückzugsräume erhalten. Der Umbau dauert Jahrzehnte. Holzverwendung bindet Kohlenstoff bei langlebigen Produkten länger als bei sofortiger Verbrennung. Für ein Gesamturteil zählen Vorräte, Nutzung über die Zeit und die Alternative zum eingesetzten Holz."
+    ],
+    "workedExample": "In einem gleichaltrigen, dürrebelasteten Fichtenbestand prüft ein Forstbetrieb schrittweise Verjüngung mit mehreren am Standort geeigneten Arten. Kleine Eingriffe können verbleibende Beschattung erhalten. Bei starkem Verbiss ist die gewünschte Verjüngung ohne weitere Maßnahmen gefährdet.",
+    "takeaway": "Nachhaltiger Waldumbau wägt Holzproduktion, Anpassungsfähigkeit, Kohlenstoff und Biodiversität über längere Zeiträume ab.",
+    "sourceIds": [
+      "uba",
+      "ipcc"
+    ],
+    "quiz": {
+      "question": "Was kann einen Wald gegen den Ausfall einer einzelnen Baumart robuster machen?",
+      "answer": "Eine standortgerechte Mischung mit unterschiedlichen Empfindlichkeiten.",
+      "wrong": [
+        "Ein gleichaltriger Bestand einer einzigen Baumart.",
+        "Die Entfernung sämtlicher Jungbäume."
+      ],
+      "explanation": "Unterschiedliche Arten reagieren oft unterschiedlich auf Störungen."
+    },
+    "transferCheck": {
+      "question": "Welche Angabe ist für die Klimawirkung genutzten Holzes wichtig?",
+      "answer": "Wie lange der Kohlenstoff in Wald und Produkt gespeichert bleibt.",
+      "wrong": [
+        "Nur die Menge pro Baum zum Zeitpunkt der Ernte.",
+        "Nur die Masse des Holzes beim Verkauf."
+      ],
+      "explanation": "Speicherdauer und nachfolgende Nutzung verändern die Bilanz."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Material ordnen",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu und prüfe deine Zuordnung.",
+      "categories": [
+        "Nutzung",
+        "Belastung",
+        "Anpassung"
+      ],
+      "entries": [
+        {
+          "text": "Stammholz wird für Bauteile verwendet.",
+          "target": 0,
+          "feedback": "Das schafft Erträge und kann Kohlenstoff eine Zeit lang binden."
+        },
+        {
+          "text": "Wiederholte Dürre schwächt Bäume.",
+          "target": 1,
+          "feedback": "Wasserstress kann die Widerstandskraft verringern."
+        },
+        {
+          "text": "Standortgeeignete Baumarten und Altersklassen mischen.",
+          "target": 2,
+          "feedback": "Damit verteilt sich die Anfälligkeit für dieselbe Störung."
+        }
+      ],
+      "conclusion": "Nachhaltiger Waldumbau wägt Holzproduktion, Anpassungsfähigkeit, Kohlenstoff und Biodiversität über längere Zeiträume ab."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Nenne zwei Waldleistungen und erkläre einen möglichen Konflikt bei ihrer Nutzung.",
+        "hints": [
+          "Denke an Verkauf und Lebensraum.",
+          "Formuliere eine räumliche Lösung."
+        ],
+        "model": "Stammholz bringt Einkommen. Alte Bäume und Totholz schaffen Lebensraum. Kernflächen oder Habitatbäume können einen Teil dieser Strukturen sichern, während anderswo Holz geerntet wird.",
+        "criteria": [
+          "zwei Leistungen",
+          "Konflikt",
+          "räumliche Lösung"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Betrieb will einen trockenen Fichtenstandort vollständig verjüngen. Beurteile schrittweisen Umbau und Kahlschlag anhand von zwei Kriterien.",
+        "hints": [
+          "Berücksichtige Bodenschutz.",
+          "Berücksichtige die Gefährdung des Altbestands."
+        ],
+        "model": "Schrittweiser Umbau kann Schatten und Bodendeckung erhalten, wenn der Altbestand stabil genug ist. Nach großflächigem Verlust kann eine rasche Wiederbewaldung nötig sein. Ich würde Bodenwasser, Stabilität und Verjüngung prüfen, bevor ich die Eingriffsgröße festlege.",
+        "criteria": [
+          "Boden berücksichtigt",
+          "Stabilität berücksichtigt",
+          "bedingte Empfehlung"
+        ]
+      }
+    },
+    "diagram": [
+      "Waldleistungen",
+      "Störung",
+      "Management"
+    ]
+  },
+  {
+    "id": "boden-trinkwasser",
+    "lb": 5,
+    "title": "Bodenprofil, Trinkwasser und Flächenkonkurrenz",
+    "tracks": [
+      "eA"
+    ],
+    "paragraphs": [
+      "Bodenhorizonte entstehen unter Einfluss von Ausgangsgestein, Klima, Organismen, Relief und Zeit. In einer typischen mitteleuropäischen Parabraunerde kann über einem tonangereicherten Bt-Horizont ein tonverarmter Al-Horizont liegen. Tonverlagerung, Humus, Poren und Durchwurzelung beeinflussen die Nutzung. Verdichtung und Versiegelung verschlechtern häufig Versickerung und Bodenfunktionen.",
+      "Trinkwasser stammt in vielen Regionen aus Grundwasser. Zu hohe Stickstoffzufuhr kann Nitrat ins Grundwasser verlagern. Schutzgebiete, angepasste Düngung und Bodendeckung mindern Einträge. Klimaschutz in der Landwirtschaft umfasst unter anderem die Verringerung von Lachgasverlusten und den Schutz von Kohlenstoffvorräten. Die Wiedervernässung entwässerter Moore kann langfristig CO₂-Emissionen senken, verändert aber Nutzungsmöglichkeiten."
+    ],
+    "workedExample": "Eine Gemeinde vergleicht eine Neuversiegelung auf einem fruchtbaren Acker mit einem Wohnungsbau auf einer bereits genutzten Fläche. Die Ackerfläche dient der Produktion und der Versickerung. Auf der gebrauchten Fläche prüft sie Altlasten, Erschließung, Kosten und verfügbare Fläche.",
+    "takeaway": "Bewerte Flächen nach ihren Funktionen und nutze messbare Kriterien für die Abwägung zwischen Bedarf und Bodenschutz.",
+    "sourceIds": [
+      "uba",
+      "eea"
+    ],
+    "quiz": {
+      "question": "Was kennzeichnet den Bt-Horizont einer typischen Parabraunerde?",
+      "answer": "Er ist durch Tonanreicherung geprägt.",
+      "wrong": [
+        "Er besteht immer ausschließlich aus frischer Streu.",
+        "Er ist stets die versiegelte Oberfläche."
+      ],
+      "explanation": "Ton kann aus oberen Horizonten in tiefer liegende verlagert werden."
+    },
+    "transferCheck": {
+      "question": "Welche Maßnahme setzt direkt an Nitratrisiken unter Ackerflächen an?",
+      "answer": "Die Düngung am Pflanzenbedarf ausrichten und Auswaschung mindern.",
+      "wrong": [
+        "Stickstoffüberschüsse planmäßig erhöhen.",
+        "Regenwasser von asphaltierten Flächen schneller ableiten."
+      ],
+      "explanation": "Ein geringerer Stickstoffüberschuss kann den Nitrataustrag senken."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Material ordnen",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu und prüfe deine Zuordnung.",
+      "categories": [
+        "Bodenbildung",
+        "Wasserschutz",
+        "Flächenmanagement"
+      ],
+      "entries": [
+        {
+          "text": "Ton wird aus einem Oberboden in einen tieferen Horizont verlagert.",
+          "target": 0,
+          "feedback": "Das verändert die Horizontfolge."
+        },
+        {
+          "text": "Schutzstreifen und standortangepasste Düngung",
+          "target": 1,
+          "feedback": "Sie können Einträge ins Wasser verringern."
+        },
+        {
+          "text": "Eine erschlossene Brachfläche vor einer Neuversiegelung prüfen.",
+          "target": 2,
+          "feedback": "Flächenrecycling kann andere Bodenfunktionen erhalten."
+        }
+      ],
+      "conclusion": "Bewerte Flächen nach ihren Funktionen und nutze messbare Kriterien für die Abwägung zwischen Bedarf und Bodenschutz."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Skizziere einen Wirkungspfad von Stickstoffüberschuss zu Nitrat im Grundwasser und nenne einen Gegenhebel.",
+        "hints": [
+          "Was wird mit dem Sickerwasser verlagert?",
+          "Wo lässt sich der Überschuss senken?"
+        ],
+        "model": "Aus überschüssigem Stickstoff kann Nitrat entstehen. Sickerwasser transportiert es in tiefere Bodenschichten. Bedarfsgerechte Düngung und Zwischenfrüchte können Austräge begrenzen.",
+        "criteria": [
+          "Nitrat",
+          "Transport",
+          "Gegenhebel"
+        ]
+      },
+      "2": {
+        "prompt": "Entwirf eine Bewertung für eine Wohnerweiterung auf Brachen oder Äckern. Ergänze einen Beitrag der Landwirtschaft zum Klima.",
+        "hints": [
+          "Wähle für beide Standorte dieselben Kriterien.",
+          "Beziehe Bodenkohlenstoff oder Lachgas ein."
+        ],
+        "model": "Ich vergleiche Wohnraum, vorhandene Erschließung, Altlasten, Versiegelung und Versickerung. Eine geeignete Brache hält Ackerboden und seine Funktionen frei. In der Landwirtschaft kann bedarfsgerechte Düngung Lachgasverluste senken, während Moorbodenschutz Kohlenstoffverluste begrenzt.",
+        "criteria": [
+          "vergleichbare Kriterien",
+          "begründete Standortwahl",
+          "Klimawirkung benannt"
+        ]
+      }
+    },
+    "diagram": [
+      "Bodeneigenschaft",
+      "Wasserhaushalt",
+      "Flächenentscheidung"
+    ]
+  }
+]
