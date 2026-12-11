@@ -1,0 +1,15 @@
+export const GLOSSARY = [
+  ["Restauration", "Versuche der Fürsten nach 1815, die monarchische Ordnung zu sichern und liberale oder nationale Bewegungen einzuhegen.", "vormaerz"],
+  ["Konstitutionelle Monarchie", "Eine Monarchie, deren Herrschaft durch eine Verfassung begrenzt ist. Wie stark das Parlament mitentscheidet, hängt von der Verfassung und der politischen Praxis ab.", "paulskirche"],
+  ["Soziale Frage", "Probleme um Arbeit, Wohnung, Existenzsicherung und politische Organisation im Industrialisierungsprozess.", "soziale-frage"],
+  ["Präsidialkabinett", "Regierung, die sich in Weimar vor allem auf den Reichspräsidenten und dessen Notverordnungen stützte.", "krise-weimars"],
+  ["Gleichschaltung", "Unterordnung von Ländern, Institutionen und gesellschaftlichen Organisationen unter die nationalsozialistische Herrschaft.", "ns-herrschaft"],
+  ["Shoa", "Völkermord an rund sechs Millionen europäischen Jüdinnen und Juden durch das NS-Regime und seine Helfer.", "shoa"],
+  ["Verfassungswirklichkeit", "Wie Macht und Rechte im politischen Alltag tatsächlich ausgeübt werden.", "zwei-staaten"],
+  ["Deutsche Frage", "Die bis 1990 offene Frage, ob und unter welchen internationalen Bedingungen die beiden deutschen Staaten wieder einen gemeinsamen Staat bilden würden.", "zwei-staaten"],
+  ["„Gastarbeiter“", "Zeitgenössische Bezeichnung für angeworbene Arbeitskräfte aus dem Ausland. Der Begriff ging von einem vorübergehenden Aufenthalt aus, obwohl viele Menschen dauerhaft blieben.", "wirtschaftssysteme"],
+  ["68er-Bewegung", "Protestbewegung der späten 1960er-Jahre. Viele Beteiligte wandten sich gegen autoritäre Strukturen, die unzureichende Aufarbeitung der NS-Zeit und den Vietnamkrieg.", "wirtschaftssysteme"],
+  ["Soziale Marktwirtschaft", "Eine Wettbewerbsordnung mit sozialstaatlichem Ausgleich.", "wirtschaftssysteme"],
+  ["Friedliche Revolution", "Mobilisierung und Umbruch in der DDR 1989/90, die die SED-Herrschaft beendeten und freie Wahlen ermöglichten.", "friedliche-revolution"],
+  ["Erinnerungsort", "Ein symbolisch aufgeladener Bezugspunkt des kollektiven Gedächtnisses, etwa ein Datum, ein Bauwerk oder eine Person.", "erinnerungsbilder"],
+] as const;
