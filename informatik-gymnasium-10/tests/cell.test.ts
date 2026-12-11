@@ -134,7 +134,7 @@ describe("ZAM cell zam-academy:informatik-gymnasium-10", () => {
     }
   });
 
-  it("leaves all off-curriculum legacy cards active with their histories", () => {
+  it("accounts for every legacy card and delegates the two approved transfers to Grade 12", () => {
     expect(mapping.status).toBe("proposal-only");
     expect(mapping.approved).toBeNull();
     expect("retired_items" in cell).toBe(false);
@@ -145,10 +145,15 @@ describe("ZAM cell zam-academy:informatik-gymnasium-10", () => {
     expect(mapping.sources.map((source) => source.tile_id)).toEqual([
       legacy.tile_id,
     ]);
-    expect(mapping.rows.map((row) => row.de_by_id).sort()).toEqual(
+    const audited = [...mapping.rows, ...mapping.existing_transfers];
+    expect(audited.map((row) => row.de_by_id).sort()).toEqual(
       originals.map((item) => item.id).sort(),
     );
-    expect(mapping.summary).toEqual({ A: 0, B: 0, C: 4 });
+    expect(mapping.summary).toEqual({ A: 0, B: 0, C: 2 });
+    expect(mapping.existing_transfers.map(({ de_by_id, owner, academy_slug }) => [de_by_id, owner, academy_slug])).toEqual([
+      ["01K8GA90000000000000000J01", "informatik-gymnasium-12", "inf12-rekursion-stapelueberlauf"],
+      ["01K8GA90000000000000000J03", "informatik-gymnasium-12", "inf12-stapel-warteschlange-lifo"],
+    ]);
     for (const row of mapping.rows) {
       expect(row.category).toBe("C");
       expect(row.action).toBe("keep-active");
