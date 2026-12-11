@@ -119,6 +119,7 @@
   "informatik-gymnasium-9": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-migration"]},
   "informatik-gymnasium-10": {"appChecks": ["verify-release", "check-curriculum", "check-project-sql"]},
   "informatik-gymnasium-11": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-migration"]},
+  "informatik-gymnasium-12": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-migration"]},
   "informatik-mittelschule-6": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
   "informatik-mittelschule-7": {"appChecks": ["verify-release"], "cellChecks": ["validate-cell"]},
   "informatik-mittelschule-8": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},

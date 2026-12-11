@@ -189,6 +189,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Informatik 9 Gymnasium (LehrplanPLUS Bayern, Fachlehrplan Informatik 9, NTG) | [`informatik-gymnasium-9/`](informatik-gymnasium-9/) | Built by Pages on merge | `zam-academy:informatik-gymnasium-9` |
 | Grade 10 Computer Science (Bavarian Gymnasium, NTG) | [`informatik-gymnasium-10/`](informatik-gymnasium-10/) | Built by Pages on merge | `zam-academy:informatik-gymnasium-10` |
 | Grade 11 Computer Science (Bavarian Gymnasium, NTG and late-starting tracks) | [`informatik-gymnasium-11/`](informatik-gymnasium-11/) | Built by Pages on merge | `zam-academy:informatik-gymnasium-11` |
+| Grade 12 Computer Science (Bavarian Gymnasium, all three courses) | [`informatik-gymnasium-12/`](informatik-gymnasium-12/) | Built by Pages on merge | `zam-academy:informatik-gymnasium-12` |
 | Informatik 6 Mittelschule (LehrplanPLUS Bayern) | [`informatik-mittelschule-6/`](informatik-mittelschule-6/) | Built by Pages on merge | `zam-academy:informatik-mittelschule-6` |
 | Informatik 7 Mittelschule (LehrplanPLUS Bayern, R7 and M7) | [`informatik-mittelschule-7/`](informatik-mittelschule-7/) | Built by Pages on merge | `zam-academy:informatik-mittelschule-7` |
 | Informatik 8 Mittelschule (LehrplanPLUS Bayern, R8 and M8) | [`informatik-mittelschule-8/`](informatik-mittelschule-8/) | Built by Pages on merge | `zam-academy:informatik-mittelschule-8` |
@@ -302,6 +303,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Physik 11 Gymnasium: cd physik-gymnasium-11 (dev server on :5226)
 # Physik 12 Gymnasium: cd physik-gymnasium-12 (dev server on :5371)
 # Grade 11 Computer Science: cd informatik-gymnasium-11 (dev server on :5354)
+# Grade 12 Computer Science — cd informatik-gymnasium-12 (dev server on :5380)
 # Physik 11 Fachoberschule: cd physik-fos-11 (dev server on :5353)
 # Biologie 11 Fachoberschule: cd biologie-fos-11 (dev server on :5356)
 # Mathematik 11 Fachoberschule: cd mathematik-fos-11 (dev server on :5359)
