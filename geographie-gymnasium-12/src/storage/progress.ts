@@ -108,8 +108,9 @@ interface PendingChanges {
   workshop: Map<string, number>;
   drafts: Map<string, number>;
   writing: Map<string, number>;
+  lab: Map<string, number>;
 }
-const kinds = ["quiz", "workshop", "drafts", "writing"] as const;
+const kinds = ["quiz", "workshop", "drafts", "writing", "lab"] as const;
 let revision = 0;
 const pending = new WeakMap<Progress, PendingChanges>();
 const emptyChanges = (): PendingChanges => ({
@@ -117,6 +118,7 @@ const emptyChanges = (): PendingChanges => ({
   workshop: new Map(),
   drafts: new Map(),
   writing: new Map(),
+  lab: new Map(),
 });
 function changesFor(progress: Progress): PendingChanges {
   let changes = pending.get(progress);
@@ -146,8 +148,7 @@ function mergeProgress(
   merged.level = local.level;
   merged.track = local.track;
   merged.activeLessonId = local.activeLessonId;
-  // A reached lab goal is never taken back (only a reset clears it).
-  merged.labGoals = [...new Set([...merged.labGoals, ...local.labGoals])];
+  merged.labGoals = [...new Set([...merged.labGoals, ...changes.lab.keys()])];
   for (const id of changes.quiz.keys()) {
     merged.quizDone = merged.quizDone.filter((value) => value !== id);
     if (local.quizDone.includes(id)) merged.quizDone.push(id);
@@ -262,6 +263,7 @@ export function recordWorkshopAnswer(
 }
 export function recordLabGoal(progress: Progress, key: string): boolean {
   if (!labGoalKeys.has(key) || progress.labGoals.includes(key)) return false;
+  mark(progress, "lab", key);
   progress.labGoals.push(key);
   return true;
 }

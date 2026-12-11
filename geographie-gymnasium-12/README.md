@@ -2,7 +2,7 @@
 
 A German-language learning package for Grade 12 at Bavarian Gymnasien. The basic curriculum path (gA) contains 21 lessons. The advanced path (eA) shares those lessons and adds seven extensions. Both paths cover all seven LehrplanPLUS learning areas.
 
-Select your curriculum path on the home screen. Each lesson offers an explanation, a worked example, an interactive workshop, two quick checks and two writing tasks with a comparison answer. The guided and transfer exercises are available in both curriculum paths. Twelve models let learners explore mechanisms such as albedo, ENSO, irrigation demand and flood storage. The app combines regional maps, a climate diagram, a soil profile and a NASA Earth Observatory observation with schematic models.
+Select your curriculum path on the home screen. Each lesson offers an explanation, a worked example, an interactive workshop, two quick checks and two writing tasks with a comparison answer. The guided and transfer exercises are available in both curriculum paths. The two quick checks and workshop count toward completion. Open-ended writing asks for a justified judgment and is self-assessed against criteria. Both writing levels appear in the lesson checklist. Twelve models let learners explore mechanisms such as albedo, ENSO, irrigation demand and flood storage. The app combines regional maps, a climate diagram, a soil profile and a NASA Earth Observatory observation with schematic models.
 
 ## Run locally
 

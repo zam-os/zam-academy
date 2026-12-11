@@ -111,10 +111,7 @@ async function persist(): Promise<void> {
     }
     main.querySelector("#writing-done")!.textContent =
       progress.writingDone.includes(key) ? "✓ Selbst eingeschätzt" : "";
-    main.querySelector("#aside-writing")!.textContent =
-      progress.writingDone.includes(writingKey(progress.activeLessonId, 1))
-        ? "✓ Level 1 selbst eingeschätzt"
-        : "○ Level 1 selbst eingeschätzt";
+    updateWritingChecklist();
   }
   updateProgressBar();
 }
@@ -188,9 +185,23 @@ function renderWorkshop(lesson: Lesson): string {
   const feedback = workshopFeedback.has(lesson.id);
   return `<section class="panel workshop" aria-labelledby="workshop-heading"><div class="panel-heading"><span class="eyebrow">${stepIconSvg("workshop")} WERKSTATT</span><span class="done-mark">${progress.workshopDone.includes(lesson.id) ? "✓ Einmal gelöst" : ""}</span></div><h2 id="workshop-heading">${esc(work.title)}</h2><p>${esc(work.instruction)}</p>
   ${work.material ? `<div class="document"><span class="small">${esc(work.materialLabel ?? "Darstellungstext für diese Übung")}</span><p>${esc(work.material)}</p></div>` : ""}
-  ${work.kind === "timeline" ? `<ol class="timeline">${order.map((entryIndex, position) => `<li><span class="position">${position + 1}</span><span class="event-text">${esc(work.entries[entryIndex].text)}</span><div class="move-buttons"><button type="button" data-move="${position}" data-delta="-1" aria-label="${esc(work.entries[entryIndex].text)} nach oben" ${position === 0 ? "disabled" : ""}>↑</button><button type="button" data-move="${position}" data-delta="1" aria-label="${esc(work.entries[entryIndex].text)} nach unten" ${position === order.length - 1 ? "disabled" : ""}>↓</button></div></li>`).join("")}</ol>` : work.categories.length <= 4 ? `<div class="classification">${order.map((index) => `<div class="entry" role="group" aria-label="${esc(work.entries[index].text)}"><span>${esc(work.entries[index].text)}</span><div class="chip-row">${work.categories.map((category, value) => `<button type="button" class="chip cat-${value}" data-assign="${index}" data-value="${value}" aria-pressed="${answer[index] === value}">${esc(category)}</button>`).join("")}</div></div>`).join("")}</div>` : `<div class="classification">${work.entries.map((entry, index) => `<label><span>${esc(entry.text)}</span><select data-assign="${index}"><option value="-1">Bitte zuordnen</option>${work.categories.map((category, value) => `<option value="${value}" ${answer[index] === value ? "selected" : ""}>${esc(category)}</option>`).join("")}</select></label>`).join("")}</div>`}
+  ${work.kind === "timeline" ? `<ol class="timeline">${order.map((entryIndex, position) => `<li><span class="position">${position + 1}</span><span class="event-text">${esc(work.entries[entryIndex].text)}</span><div class="move-buttons"><button type="button" data-move="${position}" data-delta="-1" aria-label="${esc(work.entries[entryIndex].text)} nach oben" ${position === 0 ? "disabled" : ""}>↑</button><button type="button" data-move="${position}" data-delta="1" aria-label="${esc(work.entries[entryIndex].text)} nach unten" ${position === order.length - 1 ? "disabled" : ""}>↓</button></div></li>`).join("")}</ol>` : work.categories.length <= 4 ? `<div class="classification">${order.map((index) => `<div class="entry" role="group" aria-label="${esc(work.entries[index].text)}"><span>${esc(work.entries[index].text)}</span><div class="chip-row">${work.categories.map((category, value) => `<button type="button" class="chip cat-${value}" data-assign="${index}" data-value="${value}" aria-pressed="${answer[index] === value}">${esc(category)}</button>`).join("")}</div></div>`).join("")}</div>` : `<div class="classification">${order.map((index) => `<label><span>${esc(work.entries[index].text)}</span><select data-assign="${index}"><option value="-1">Bitte zuordnen</option>${work.categories.map((category, value) => `<option value="${value}" ${answer[index] === value ? "selected" : ""}>${esc(category)}</option>`).join("")}</select></label>`).join("")}</div>`}
   <button type="button" id="check-workshop" class="button secondary">Zuordnung prüfen</button>
-  ${feedback ? renderWorkshopFeedback(work, answer) : ""}</section>`;
+  ${feedback ? renderWorkshopFeedback(work, answer, order) : ""}</section>`;
+}
+
+const levels = [1, 2] as const;
+
+function writingStatus(lessonId: string, level: Level): string {
+  const done = progress.writingDone.includes(writingKey(lessonId, level));
+  return `${done ? "✓" : "○"} Schreibaufgabe Level ${level} ${done ? "eingeschätzt" : "offen"}`;
+}
+
+function updateWritingChecklist(): void {
+  for (const level of levels) {
+    const item = main.querySelector(`[data-writing-status="${level}"]`);
+    if (item) item.textContent = writingStatus(progress.activeLessonId, level);
+  }
 }
 
 function renderWriting(lesson: Lesson): string {
@@ -223,7 +234,7 @@ function renderLesson(): string {
     .join("")}<div class="document worked-example"><h2>Beispiel</h2><p>${esc(lesson.workedExample)}</p></div><p class="takeaway"><strong>Merke</strong>${esc(lesson.takeaway)}</p></section>
   ${lesson.lab ? renderLab(LABS[lesson.lab], labState(lesson), labDone(lesson)) : ""}
   <section class="panel quiz"><div class="panel-heading"><h2>${stepIconSvg("quiz")} Schnellcheck · Level ${progress.level}</h2><span class="done-mark">${progress.quizDone.includes(key) ? "✓ Einmal richtig" : ""}</span></div><p>${esc(quiz.question)}</p><div class="quiz-options">${options.map((i) => `<button type="button" data-choice="${i}" class="quiz-choice ${selected === i ? "selected" : ""}" aria-pressed="${selected === i}">${esc(labels[i])}</button>`).join("")}</div>${renderQuizFeedback(quiz, selected)}</section>
-  ${renderWorkshop(lesson)}${renderWriting(lesson)}</div><aside class="lesson-aside"><section class="aside-card"><h2>Dein Lernschritt</h2><ul class="checklist"><li>${progress.quizDone.includes(quizKey(lesson.id, 1)) ? "✓" : "○"} Schnellcheck Level 1</li><li>${progress.quizDone.includes(quizKey(lesson.id, 2)) ? "✓" : "○"} Schnellcheck Level 2</li><li>${progress.workshopDone.includes(lesson.id) ? "✓" : "○"} Werkstatt gelöst</li><li id="aside-writing">${progress.writingDone.includes(writingKey(lesson.id, 1)) ? "✓" : "○"} Level 1 selbst eingeschätzt</li>${lesson.lab ? `<li id="aside-lab">${labLine(lesson)}</li>` : ""}</ul><p class="small">Für den Abschluss zählen beide Schnellchecks und die Werkstatt.</p></section><section class="aside-card"><h2>Belege & weiterlernen</h2><ul class="source-list">${lesson.sourceIds
+  ${renderWorkshop(lesson)}${renderWriting(lesson)}</div><aside class="lesson-aside"><section class="aside-card"><h2>Dein Lernschritt</h2><ul class="checklist"><li>${progress.quizDone.includes(quizKey(lesson.id, 1)) ? "✓" : "○"} Schnellcheck Level 1</li><li>${progress.quizDone.includes(quizKey(lesson.id, 2)) ? "✓" : "○"} Schnellcheck Level 2</li><li>${progress.workshopDone.includes(lesson.id) ? "✓" : "○"} Werkstatt gelöst</li>${levels.map((level) => `<li data-writing-status="${level}">${writingStatus(lesson.id, level)}</li>`).join("")}${lesson.lab ? `<li id="aside-lab">${labLine(lesson)}</li>` : ""}</ul><p class="small">Für den Abschluss zählen beide Schnellchecks und die Werkstatt.</p></section><section class="aside-card"><h2>Belege & weiterlernen</h2><ul class="source-list">${lesson.sourceIds
     .map((id) => SOURCES.find((source) => source.id === id)!)
     .map(
       (source) =>
@@ -387,9 +398,7 @@ function bindLesson(lesson: Lesson): void {
       ? ""
       : "Schreibe zunächst mindestens 20 Zeichen.";
     main.querySelector("#writing-done")!.textContent = "";
-    if (progress.level === 1)
-      main.querySelector("#aside-writing")!.textContent =
-        "○ Level 1 selbst eingeschätzt";
+    updateWritingChecklist();
     void persist();
   });
   main.querySelector("#compare")?.addEventListener("click", () => {
@@ -437,12 +446,7 @@ function bindLesson(lesson: Lesson): void {
     }
     void persist();
     render();
-    showToast(
-      isComplete(progress, lesson.id)
-        ? "Lektion abgeschlossen. Du kannst weiterlernen."
-        : "Deine Selbsteinschätzung wurde gespeichert.",
-      "info",
-    );
+    showToast("Deine Selbsteinschätzung wurde gespeichert.", "info");
   });
   main.querySelector("#revise-writing")?.addEventListener("click", () => {
     comparisons.delete(key);

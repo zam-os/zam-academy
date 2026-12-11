@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import cell from "../cell.json";
 import coverage from "../coverage.json";
+import publicContract from "./fixtures/public-contract.json";
 import { findLesson, LESSONS, lessonsFor, SOURCES, STAGES } from "../src/curriculum";
 import { renderFigure } from "../src/figures";
 import { LABS, reachedGoals, renderLab } from "../src/labs";
@@ -140,6 +141,16 @@ describe("Offline progress and deep links", () => {
 });
 
 describe("ZAM cell", () => {
+  it("pins lesson anchors, atom IDs and practice item IDs and slugs", () => {
+    expect(ids).toEqual(publicContract.map((entry) => entry.lesson));
+    expect(cell.atoms.map((atom) => ({
+      lesson: new URL(atom.source_link).hash.slice("#lesson=".length),
+      atom: atom.id,
+      slug: atom.slug,
+      items: atom.practice_items.map(({ id, slug }) => ({ id, slug })),
+    }))).toEqual(publicContract);
+  });
+
   it("uses distinct ULIDs and a routable atom per lesson with the same track bindings", () => {
     const ulid = /^[0-7][0-9A-HJKMNP-TV-Z]{25}$/;
     const allIds = cell.atoms.flatMap((atom) => [atom.id, ...atom.practice_items.map((item) => item.id)]);

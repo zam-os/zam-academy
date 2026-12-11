@@ -16,11 +16,15 @@ The lessons build on Grade 10 trade winds and tropical land degradation and Grad
 
 The matrix marks 13 rows as supported. These include real excursions, field measurements or experiments, live research, personal footprint inventory and presentations. Learners get protocols, cases and comparison criteria for this work. Teachers choose current case materials and supervise fieldwork and presentations. The maps and models are simplified; the NASA figure uses a blend of satellite and in situ sea-surface temperature observations. Teacher review and videos remain open.
 
+## Lesson completion
+
+The two quick checks and the workshop supply one automatically verifiable success criterion per exercise level and a workshop result. The writing prompts ask learners to explain a mechanism or argue for a defensible decision. Learners compare their own response with a model and a rubric. The checklist shows both self-assessments as practice milestones.
+
 ## Legacy card inventory
 
 The [proposal-only inventory](../geographie-gymnasium-12/replaces-de-by.json) accounts for all eight items across two ZAM legacy cells, with no automatic transfer. The legacy Grade 12 urban items align with current Grade 13 LB 5. The neighboring legacy Grade 13 cell overlaps with Grade 12 LB 2 and advanced LB 4, but its items are either broader, use a materially different criterion or examine climate policy outside this package. The Grade 10 and 11 legacy geography items already have their own Academy inventories.
 
 | Legacy source | A | B | C kept active |
 | --- | ---: | ---: | ---: |
-| Grade 12 urban development | 0 | 0 | 4 |
-| Grade 13 climate and resources | 0 | 0 | 4 |
+| `de-by:gymnasium-12-geographie-stadtentwicklung-charta-von-athen-suburbanisierung-nachhaltige-stadt` | 0 | 0 | 4 |
+| `de-by:gymnasium-13-geographie-klimawandel-kippelemente-ipcc-ressourcen` | 0 | 0 | 4 |

@@ -11,7 +11,7 @@ export function renderFigure(lesson: Lesson): string {
     : "";
   const detail =
     lesson.id === "ozean-enso"
-      ? `<figure class="lesson-figure"><img class="figure-photo" src="${ensoImage}" width="1080" height="660" alt="Links am 1. Januar 2015 schwache warme Abweichung am Äquator. Rechts am 1. November zieht sich ein ausgeprägtes rotes Band vom zentralen Pazifik bis an die südamerikanische Küste."><figcaption><strong>El Niño 2015</strong> · Rot zeigt wärmeres, blau kälteres Oberflächenwasser als im 30-jährigen Mittel der jeweiligen Jahreszeit. NASA Earth Observatory, Michala Garrison, mit MUR-SST-Daten von NASA JPL.</figcaption></figure>`
+      ? `<figure class="lesson-figure"><img class="figure-photo" src="${ensoImage}" width="1080" height="660" alt="Links am 1. Januar 2015 schwache warme Abweichung am Äquator. Rechts am 1. November zieht sich ein ausgeprägtes rotes Band vom zentralen Pazifik bis an die südamerikanische Küste."><figcaption><strong>El Niño 2015</strong> · Rot zeigt wärmeres, blau kälteres Oberflächenwasser als im langfristigen 30-jährigen Mittel. NASA Earth Observatory, Michala Garrison, mit MUR-SST-Daten von NASA JPL.</figcaption></figure>`
       : lesson.id === "klimadiagramm" ? climateDiagram()
       : lesson.id === "boden-trinkwasser" ? soilProfile()
       : lesson.id === "europa-klima" ? weatherMap()
