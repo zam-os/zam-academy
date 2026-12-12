@@ -1,0 +1,713 @@
+[
+  {
+    "id": "sw-messen",
+    "stages": {
+      "T": "sw"
+    },
+    "title": "Schwingungen messen",
+    "period": "Ph12 LB 2 (T) · Mechanische Schwingungen und Wellen",
+    "intro": "Bestimme aus einem Weg-Zeit-Diagramm Amplitude, Periodendauer und Frequenz.",
+    "paragraphs": [
+      "Die Elongation y ist der vorzeichenbehaftete Abstand von der Ruhelage. Die Amplitude A ist ihr maximaler Betrag. Für die Periodendauer T vergleichst du Zustände mit gleicher Position und gleicher Bewegungsrichtung.",
+      "Plane eine Messung mit einem fest montierten Sensor oder Video mit Längenskala. Miss mehrere ganze Perioden, teile die Zeitspanne durch ihre Zahl und vergleiche Wiederholungen.",
+      "Beispiel. Vier volle Schwingungen dauern 3,2 s. Damit sind T = 0,8 s und f = 1,25 Hz."
+    ],
+    "takeaway": "Die Amplitude ist halb so groß wie der Abstand der beiden Umkehrpunkte.",
+    "formulas": [
+      "A = (yₘₐₓ − yₘᵢₙ)/2",
+      "T = Δt/n",
+      "f = 1/T"
+    ],
+    "sourceIds": [
+      "lp-sw"
+    ],
+    "quiz": {
+      "question": "Wann kannst du eine volle Periode im Diagramm ablesen?",
+      "answer": "Zwischen aufeinanderfolgenden Maxima.",
+      "wrong": [
+        "Zwischen einem Maximum und dem nächsten Minimum.",
+        "Zwischen zwei beliebigen Nulldurchgängen."
+      ],
+      "explanation": "Maximum und Minimum liegen eine halbe Periode auseinander."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vertikal ablesen oder Horizontal ablesen?",
+      "instruction": "Ordne die Beobachtungen zu und prüfe deine Begründung.",
+      "categories": [
+        "Vertikal ablesen",
+        "Horizontal ablesen"
+      ],
+      "entries": [
+        {
+          "text": "Abstand der Umkehrpunkte",
+          "target": 0,
+          "feedback": "Die Differenz der Positionen ist 2A."
+        },
+        {
+          "text": "Dauer zwischen zwei Maxima",
+          "target": 1,
+          "feedback": "Die Zeitachse liefert T."
+        },
+        {
+          "text": "Zeit für fünf volle Schwingungen",
+          "target": 1,
+          "feedback": "Teile das Intervall durch fünf."
+        }
+      ],
+      "conclusion": "Die Amplitude ist halb so groß wie der Abstand der beiden Umkehrpunkte."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Eine Wegmessung zeigt einen oberen Umkehrpunkt bei 6 cm und einen unteren bei 2 cm. Bestimme Ruhelage und Amplitude und begründe, warum 6 cm keine Amplitude ist.",
+        "hints": [
+          "Markiere die Mitte zwischen den Umkehrpunkten.",
+          "Miss die Auslenkung von der Ruhelage."
+        ],
+        "model": "Die Ruhelage liegt in der Mitte bei 4 cm. Beide Umkehrpunkte liegen jeweils 2 cm davon entfernt, deshalb ist die Amplitude 2 cm. Die 6 cm sind eine Ortskoordinate.",
+        "criteria": [
+          "Ruhelage 4 cm",
+          "Amplitude 2 cm",
+          "Ortskoordinate von Elongation unterschieden"
+        ]
+      },
+      "2": {
+        "prompt": "Zwei Maxima liegen bei 0,20 s und 0,80 s. Skizziere, wie du T mit dem Video genauer bestimmst.",
+        "hints": [
+          "Zähle die Lücken zwischen Maxima.",
+          "Überprüfe, welche Größen sich gegenüber dem Beispiel verändert haben."
+        ],
+        "model": "T beträgt zunächst 0,60 s. Lies den Zeitabstand über mehrere Maxima ab und teile durch die Anzahl ganzer Perioden. Halte die Kamera fest und notiere die Bildrate.",
+        "criteria": [
+          "T = 0,60 s",
+          "Mehrere Perioden",
+          "Begründete Wahl der Messmethode"
+        ]
+      }
+    },
+    "model": "sw-messen",
+    "calculation": "sw-messen"
+  },
+  {
+    "id": "sw-phase",
+    "stages": {
+      "T": "sw"
+    },
+    "title": "Harmonische Schwingung und Zeiger",
+    "period": "Ph12 LB 2 (T) · Mechanische Schwingungen und Wellen",
+    "intro": "Verknüpfe Zeigerprojektion und Zeitdiagramme.",
+    "paragraphs": [
+      "Beim Zeigerdiagramm dreht sich ein Zeiger der Länge A gleichmäßig. Seine Projektion auf die y-Achse liefert y(t). Der Anfangswinkel φ₀ bestimmt gemeinsam mit A und ω den Startzustand.",
+      "Ein Kosinusstart mit φ₀ = 0 beginnt am positiven Umkehrpunkt. Bei der Sinuskonvention entspricht dem φ₀ = π/2. Leite y nach der Zeit ab, um v und a zu erhalten.",
+      "Beispiel. Mit A = 4 cm und φ₀ = 0 in der Kosinusform ist y nach T/4 null. Dann ist v maximal negativ."
+    ],
+    "takeaway": "Die Beschleunigung ist proportional zur Auslenkung und entgegengesetzt gerichtet.",
+    "formulas": [
+      "y = A cos(ωt + φ₀)",
+      "v = −ωA sin(ωt + φ₀)",
+      "a = −ω²y"
+    ],
+    "sourceIds": [
+      "lp-sw"
+    ],
+    "quiz": {
+      "question": "Wo ist der Betrag der Geschwindigkeit maximal?",
+      "answer": "Beim Durchgang durch die Ruhelage.",
+      "wrong": [
+        "An beiden Umkehrpunkten.",
+        "Eine Viertelperiode nach jedem Nulldurchgang."
+      ],
+      "explanation": "Am Umkehrpunkt wechselt die Bewegung ihre Richtung und v ist null."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Umkehrpunkt oder Ruhelage?",
+      "instruction": "Ordne die Beobachtungen zu und prüfe deine Begründung.",
+      "categories": [
+        "Umkehrpunkt",
+        "Ruhelage"
+      ],
+      "entries": [
+        {
+          "text": "v = 0",
+          "target": 0,
+          "feedback": "Der Körper kehrt um."
+        },
+        {
+          "text": "a = 0",
+          "target": 1,
+          "feedback": "Die Rückstellkraft verschwindet."
+        },
+        {
+          "text": "Betrag von v ist am größten",
+          "target": 1,
+          "feedback": "Dort liegt die maximale kinetische Energie."
+        }
+      ],
+      "conclusion": "Die Beschleunigung ist proportional zur Auslenkung und entgegengesetzt gerichtet."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Setze die Anfangsphase im Modell auf 0°. Lies die drei normierten Anfangswerte ab und ordne sie einem Umkehrpunkt oder einer Ruhelage zu.",
+        "hints": [
+          "Lies bei Zeit null auf der linken Seite des Diagramms.",
+          "Prüfe, ob die Beschleunigung zur Mitte zeigt."
+        ],
+        "model": "Zu Beginn gilt y/A = 1, v/(ωA) = 0 und a/(ω²A) = −1. Das Pendel startet am positiven Umkehrpunkt und beschleunigt zur Ruhelage.",
+        "criteria": [
+          "Normierte Auslenkung 1",
+          "Normiertes Tempo 0 und normierte Beschleunigung −1",
+          "Positiver Umkehrpunkt"
+        ]
+      },
+      "2": {
+        "prompt": "Bei t = 0 durchläuft der Körper die Ruhelage in positiver Richtung. Gib die Kosinusphase und das Vorzeichen von v direkt nach dem Start an.",
+        "hints": [
+          "Setze t = 0 in die Koordinatenfunktionen ein.",
+          "Überprüfe, welche Größen sich gegenüber dem Beispiel verändert haben."
+        ],
+        "model": "φ₀ = −π/2 ist eine mögliche Phase, denn y(0) = 0 und −sin(−π/2) = 1. v ist direkt nach dem Start positiv.",
+        "criteria": [
+          "Ruhelage",
+          "Positive Anfangsgeschwindigkeit",
+          "Phase −π/2 oder äquivalent"
+        ]
+      }
+    },
+    "model": "sw-phase",
+    "calculation": "sw-phase"
+  },
+  {
+    "id": "sw-pendel",
+    "stages": {
+      "T": "sw"
+    },
+    "title": "Rückstellkraft und Periodendauer",
+    "period": "Ph12 LB 2 (T) · Mechanische Schwingungen und Wellen",
+    "intro": "Vergleiche Federpendel, Fadenpendel und Flüssigkeitspendel.",
+    "paragraphs": [
+      "Für ein lineares Kraftgesetz F = −Dy folgt aus Newtons zweitem Gesetz ω₀² = D/m. Beim Federpendel ist D die Federkonstante. Beim Fadenpendel gilt für kleine Winkel und die Bogenkoordinate D ≈ mg/ℓ.",
+      "Im U-Rohr mit konstantem Querschnitt A ergibt eine Spiegelverschiebung y die Höhendifferenz 2y und die Rückstellkraft −2ρgAy. Mit der Flüssigkeitsmasse ρAL folgt T = 2π√(L/(2g)).",
+      "Trage beim Federpendel T² gegen m und beim Fadenpendel T² gegen ℓ auf. Die Steigungen machen den Wurzelzusammenhang messbar.",
+      "Beispiel. Ein 1 m langes Fadenpendel schwingt bei kleiner Auslenkung mit T ≈ 2,01 s."
+    ],
+    "takeaway": "Lineare Rückstellung bedeutet eine harmonische Schwingung. Beim Fadenpendel ist das eine Näherung.",
+    "formulas": [
+      "F = −Dy",
+      "T = 2π√(m/D)",
+      "T = 2π√(ℓ/g) (kleiner Winkel)",
+      "E = DA²/2"
+    ],
+    "sourceIds": [
+      "lp-sw"
+    ],
+    "quiz": {
+      "question": "Wie ändert sich T₀ eines idealen Federpendels bei vierfacher Masse?",
+      "answer": "Es verdoppelt sich.",
+      "wrong": [
+        "Es vervierfacht sich.",
+        "Es halbiert sich."
+      ],
+      "explanation": "T₀ wächst mit √m."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Federpendel oder Fadenpendel bei kleinem Winkel?",
+      "instruction": "Ordne die Beobachtungen zu und prüfe deine Begründung.",
+      "categories": [
+        "Federpendel",
+        "Fadenpendel bei kleinem Winkel"
+      ],
+      "entries": [
+        {
+          "text": "T² hängt von der Masse ab",
+          "target": 0,
+          "feedback": "Die Federkonstante bleibt beim Massentausch gleich."
+        },
+        {
+          "text": "T² ist proportional zur Fadenlänge",
+          "target": 1,
+          "feedback": "T² = 4π²ℓ/g."
+        },
+        {
+          "text": "Aus der Steigung von T² gegen m folgt D",
+          "target": 0,
+          "feedback": "Die Steigung ist 4π²/D."
+        }
+      ],
+      "conclusion": "Lineare Rückstellung bedeutet eine harmonische Schwingung. Beim Fadenpendel ist das eine Näherung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Lies im Modell die beiden Werte für T² bei 0,5 kg ab. Entscheide, welche Feder schneller schwingt und warum.",
+        "hints": [
+          "Lies beide Geraden beim selben Wert der Masse ab.",
+          "Vergleiche T² = 4π²m/D."
+        ],
+        "model": "Bei 10 N/m ist T² rund 1,97 s², bei 20 N/m rund 0,99 s². Die steifere Feder hat eine kürzere Periodendauer, denn T² ist bei gleicher Masse umgekehrt proportional zu D.",
+        "criteria": [
+          "1,97 s² bei 10 N/m",
+          "0,99 s² bei 20 N/m",
+          "Steifere Feder schwingt schneller"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Messreihe am Federpendel liefert 1 s bei 0,2 kg und 2 s bei 0,8 kg. Begründe geeignete Achsen und ermittle D.",
+        "hints": [
+          "Quadriere die gemessenen Perioden.",
+          "Überprüfe, welche Größen sich gegenüber dem Beispiel verändert haben."
+        ],
+        "model": "T² gegen m ergibt eine Ursprungsgerade mit Steigung 5 s²/kg. Dann ist D = 4π²/5 ≈ 7,90 N/m.",
+        "criteria": [
+          "Achsen T² und m",
+          "Steigung 5 s²/kg",
+          "D ≈ 7,90 N/m"
+        ]
+      }
+    },
+    "model": "sw-pendel",
+    "calculation": "sw-pendel"
+  },
+  {
+    "id": "sw-energie",
+    "stages": {
+      "T": "sw"
+    },
+    "title": "Schwingungsenergie und Dämpfung",
+    "period": "Ph12 LB 2 (T) · Mechanische Schwingungen und Wellen",
+    "intro": "Verfolge den Wechsel zwischen kinetischer und potenzieller Energie.",
+    "paragraphs": [
+      "Beim Federpendel ist die potenzielle Energie bezogen auf die Gleichgewichtslage Eₚ = Dy²/2. Als Funktion der Elongation ist sie eine Parabel. Die kinetische Energie Eₖ = mv²/2 ergibt sich als Differenz zur konstanten Gesamtenergie.",
+      "Bei harmonischer Schwingung wechseln die beiden Energien mit der doppelten Schwingungsfrequenz. Dämpfung überträgt mechanische Energie an die Umgebung, häufig als innere Energie. Die Amplitude nimmt ab.",
+      "Beispiel. Für D = 40 N/m und A = 0,10 m ist E = 0,20 J. Bei y = 0,05 m liegen 0,05 J potenziell und 0,15 J kinetisch vor."
+    ],
+    "takeaway": "An den Umkehrpunkten ist die Energie vollständig potenziell, in der Ruhelage vollständig kinetisch.",
+    "formulas": [
+      "Eₚ = Dy²/2",
+      "Eₖ = E − Eₚ",
+      "E = DA²/2 (ungedämpft)"
+    ],
+    "sourceIds": [
+      "lp-sw"
+    ],
+    "quiz": {
+      "question": "Was geschieht mit der Schwingungsenergie eines gedämpften Pendels?",
+      "answer": "Ein Teil geht als andere Energieform an die Umgebung über.",
+      "wrong": [
+        "Sie wächst bei jedem Durchgang durch die Ruhelage.",
+        "Sie bleibt mechanisch vollständig erhalten."
+      ],
+      "explanation": "Die Gesamtenergie des größeren Systems bleibt bei der Umwandlung erhalten."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Umkehrpunkt oder Ruhelage?",
+      "instruction": "Ordne die Beobachtungen zu und prüfe deine Begründung.",
+      "categories": [
+        "Umkehrpunkt",
+        "Ruhelage"
+      ],
+      "entries": [
+        {
+          "text": "Spannenergie maximal",
+          "target": 0,
+          "feedback": "Der Betrag der Auslenkung ist A."
+        },
+        {
+          "text": "Kinetische Energie maximal",
+          "target": 1,
+          "feedback": "Dort ist v betragsmäßig am größten."
+        },
+        {
+          "text": "Kinetische Energie null",
+          "target": 0,
+          "feedback": "Am Umkehrpunkt ist v = 0."
+        }
+      ],
+      "conclusion": "An den Umkehrpunkten ist die Energie vollständig potenziell, in der Ruhelage vollständig kinetisch."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle die Amplitude auf 10 cm. Lies bei einer Viertelperiode beide Energieformen ab und erkläre, warum ihre Summe gleich bleibt.",
+        "hints": [
+          "Finde 0,25 auf der Zeitachse.",
+          "Vergleiche die Kurven für Spannenergie und kinetische Energie."
+        ],
+        "model": "Bei T/4 liegt das Pendel in der Ruhelage. Die Spannenergie ist null, die kinetische Energie beträgt 0,20 J. Ohne Dämpfung bleibt die Summe während der gesamten Schwingung gleich.",
+        "criteria": [
+          "Spannenergie null",
+          "Kinetische Energie 0,20 J",
+          "Energieerhaltung ohne Dämpfung"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Stoßdämpfer senkt die Amplitude einer Feder von 6 cm auf 3 cm. Vergleiche die mechanischen Energien an den Umkehrpunkten.",
+        "hints": [
+          "Quadriere das Verhältnis der Amplituden.",
+          "Überprüfe, welche Größen sich gegenüber dem Beispiel verändert haben."
+        ],
+        "model": "Die neue mechanische Energie beträgt ein Viertel. Drei Viertel wurden übertragen, etwa in innere Energie.",
+        "criteria": [
+          "Abhängigkeit A²",
+          "Ein Viertel verbleibt",
+          "Energieumwandlung"
+        ]
+      }
+    },
+    "model": "sw-energie",
+    "calculation": "sw-energie"
+  },
+  {
+    "id": "sw-welle",
+    "stages": {
+      "T": "sw"
+    },
+    "title": "Längswellen und Querwellen",
+    "period": "Ph12 LB 2 (T) · Mechanische Schwingungen und Wellen",
+    "intro": "Vergleiche ein Momentanbild mit dem Verlauf an einem festen Ort.",
+    "paragraphs": [
+      "Bei einer Transversalwelle schwingen Teilchen quer zur Ausbreitung, bei einer Longitudinalwelle parallel dazu. Eine laufende Störung überträgt Energie. Die Teilchen bleiben im Mittel in der Nähe ihrer Ruhelagen.",
+      "Für eine harmonische Welle nach rechts gilt y(x,t) = A sin(ωt − kx + φ₀). Gleichphasige Orte liegen um ganzzahlige Wellenlängen auseinander. Ein Momentanbild hält t fest, ein Zeitdiagramm x. Zeiger am festen Ort drehen mit ω, ihre Anfangsphase verschiebt sich um −kx.",
+      "Beispiel. Bei T = 0,2 s und λ = 0,8 m läuft die Welle mit 4 m/s. Nach 0,05 s ist das Momentanbild 0,2 m nach rechts gewandert."
+    ],
+    "takeaway": "Die Wellengeschwindigkeit beschreibt das Fortschreiten der Phase.",
+    "formulas": [
+      "c = λf",
+      "k = 2π/λ",
+      "y(x,t) = A sin(ωt − kx + φ₀)"
+    ],
+    "sourceIds": [
+      "lp-sw"
+    ],
+    "quiz": {
+      "question": "Was liest du aus dem Abstand zweier benachbarter Maxima eines Momentanbilds ab?",
+      "answer": "Die Wellenlänge.",
+      "wrong": [
+        "Die Periodendauer.",
+        "Die Amplitude."
+      ],
+      "explanation": "Das Momentanbild verwendet den Ort als horizontale Achse."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Momentanbild oder Zeitdiagramm?",
+      "instruction": "Ordne die Beobachtungen zu und prüfe deine Begründung.",
+      "categories": [
+        "Momentanbild",
+        "Zeitdiagramm"
+      ],
+      "entries": [
+        {
+          "text": "Zu einem bestimmten Zeitpunkt alle Orte betrachten",
+          "target": 0,
+          "feedback": "Die Zeit bleibt fest."
+        },
+        {
+          "text": "Die Periodendauer an einem Sensor ablesen",
+          "target": 1,
+          "feedback": "Der Sensor bleibt an einem Ort."
+        },
+        {
+          "text": "Wellenlänge direkt als Abstand ablesen",
+          "target": 0,
+          "feedback": "Die horizontale Achse ist der Ort."
+        }
+      ],
+      "conclusion": "Die Wellengeschwindigkeit beschreibt das Fortschreiten der Phase."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche im Modell t = 0 mit t = 0,05 s. Beschreibe, wie weit und in welche Richtung sich ein Maximum verschiebt und was sich an der Amplitude ändert.",
+        "hints": [
+          "Vergleiche Startkurve und aktuelle Kurve.",
+          "Verfolge einen Wellenberg abseits der Ränder."
+        ],
+        "model": "Ein Maximum wandert um 0,20 m nach rechts. Die Amplitude bleibt bei 3 cm. Die Laufbewegung der Phase verschiebt das Muster, die maximale Auslenkung bleibt unverändert.",
+        "criteria": [
+          "0,20 m Verschiebung",
+          "Nach rechts",
+          "Amplitude bleibt 3 cm"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Wellenberg erreicht zwei 1,5 m voneinander entfernte Sensoren im Abstand von 0,30 s. Bestimme c und bei f = 4 Hz die Wellenlänge.",
+        "hints": [
+          "Verfolge denselben Wellenberg.",
+          "Überprüfe, welche Größen sich gegenüber dem Beispiel verändert haben."
+        ],
+        "model": "c = 1,5 m / 0,30 s = 5 m/s. λ = c/f = 1,25 m.",
+        "criteria": [
+          "Gleiche Phase verfolgen",
+          "c = 5 m/s",
+          "λ = 1,25 m"
+        ]
+      }
+    },
+    "model": "sw-welle",
+    "calculation": "sw-welle"
+  },
+  {
+    "id": "sw-beugung",
+    "stages": {
+      "T": "sw"
+    },
+    "title": "Beugung am Einfachspalt",
+    "period": "Ph12 LB 2 (T) · Mechanische Schwingungen und Wellen",
+    "intro": "Vergleiche das Wellenbild hinter einer engen und einer weiten Öffnung.",
+    "paragraphs": [
+      "Nach Huygens kannst du jeden Punkt einer Wellenfront als Ausgangspunkt einer Elementarwelle denken. Hinter einem Spalt überlagern sich die von der Öffnung ausgehenden Beiträge.",
+      "Ist die Öffnung klein gegenüber der Wellenlänge, breiten sich die Fronten stark seitlich aus. Bei einer sehr weiten Öffnung bleibt die Front in der Mitte annähernd eben, an den Rändern biegt sie in den Schattenraum.",
+      "Beispiel. Sind in einer Wellenwanne die Fronten 2 cm voneinander entfernt, spreizen sie sich hinter einer 1 cm breiten Öffnung deutlich mehr als hinter einer 10 cm breiten."
+    ],
+    "takeaway": "Entscheidend für die Beugung ist die Spaltbreite im Verhältnis zur Wellenlänge.",
+    "formulas": [],
+    "sourceIds": [
+      "lp-sw"
+    ],
+    "quiz": {
+      "question": "Wann dringt die Welle im Vergleich am stärksten seitlich in den geometrischen Schatten?",
+      "answer": "Wenn der Spalt im Verhältnis zur Wellenlänge eng ist.",
+      "wrong": [
+        "Wenn der Spalt viele Wellenlängen breit ist.",
+        "Bei einem breiten Spalt unabhängig von der Wellenlänge."
+      ],
+      "explanation": "Beiträge einer kleinen Öffnung bilden eine stark gekrümmte Front."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Stark gekrümmt oder In der Mitte fast eben?",
+      "instruction": "Ordne die Beobachtungen zu und prüfe deine Begründung.",
+      "categories": [
+        "Stark gekrümmt",
+        "In der Mitte fast eben"
+      ],
+      "entries": [
+        {
+          "text": "Öffnung ist enger als der Frontabstand",
+          "target": 0,
+          "feedback": "Wenige Öffnungspunkte tragen bei."
+        },
+        {
+          "text": "Öffnung ist viele Frontabstände breit",
+          "target": 1,
+          "feedback": "Im mittleren Bereich bleibt eine näherungsweise ebene Front."
+        },
+        {
+          "text": "Bei gleicher enger Öffnung wird die Frequenz gesenkt und c bleibt gleich",
+          "target": 0,
+          "feedback": "Die Wellenlänge wächst."
+        }
+      ],
+      "conclusion": "Entscheidend für die Beugung ist die Spaltbreite im Verhältnis zur Wellenlänge."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Lass die Wellenlänge gleich und vergleiche die Einstellungen „Schmal“ und „Breit“. Beschreibe die Fronten hinter der Öffnung und den Bereich, den die Welle seitlich erreicht.",
+        "hints": [
+          "Vergleiche zuerst die Mitte der Front, dann ihre Ränder.",
+          "Behalte die Wellenlänge beim Vergleich bei."
+        ],
+        "model": "Der schmale Spalt erzeugt stark gekrümmte Fronten. Dahinter breitet sich die Welle deutlich in den seitlichen Schattenraum aus. Beim breiten Spalt bleiben die Fronten in der Mitte fast eben.",
+        "criteria": [
+          "Gleiche Wellenlänge",
+          "Stark gekrümmte Front hinter schmalem Spalt",
+          "Fast ebene Mitte hinter breitem Spalt"
+        ]
+      },
+      "2": {
+        "prompt": "Du verbreiterst einen Spalt und erhöhst zugleich bei gleicher Ausbreitungsgeschwindigkeit die Frequenz. Sage den qualitativen Effekt auf die Beugung voraus.",
+        "hints": [
+          "Vergleiche Spaltbreite und Wellenlänge gemeinsam.",
+          "Überprüfe, welche Größen sich gegenüber dem Beispiel verändert haben."
+        ],
+        "model": "Der Spalt wird breiter und die Wellenlänge kleiner. Das Verhältnis von Spaltbreite zu Wellenlänge wächst, deshalb nimmt das seitliche Auffächern ab.",
+        "criteria": [
+          "Größere Spaltbreite",
+          "Kleinere Wellenlänge",
+          "Geringeres Auffächern"
+        ]
+      }
+    },
+    "model": "sw-beugung"
+  },
+  {
+    "id": "sw-interferenz",
+    "stages": {
+      "T": "sw"
+    },
+    "title": "Interferenz mit zwei Erregern",
+    "period": "Ph12 LB 2 (T) · Mechanische Schwingungen und Wellen",
+    "intro": "Bestimme Verstärkung und Auslöschung aus den Laufwegen.",
+    "paragraphs": [
+      "Zwei gleichphasige kohärente Erreger haben dieselbe Frequenz und eine feste Phasenbeziehung. Am Beobachtungspunkt bestimmt der Gangunterschied Δs = |s₂ − s₁| die Phasendifferenz. Im Zeigerbild addierst du die beiden Schwingungszeiger vektoriell.",
+      "Bei gleicher Amplitude löschen sich gegenphasige Beiträge aus. Beim Doppelspalt im Fernfeld ist Δs ≈ d sin α. Die Ordnung k zählt die ganzzahligen Wellenlängen für die Maxima.",
+      "Beispiel. Mit λ = 0,4 m und Δs = 0,6 m folgt Δs = 1,5λ. Die Beiträge sind gegenphasig."
+    ],
+    "takeaway": "Bei gleichphasigen Quellen entstehen Maxima bei ganzzahligem Gangunterschied in Einheiten von λ.",
+    "formulas": [
+      "Δφ = 2πΔs/λ",
+      "Maxima: Δs = kλ",
+      "Minima: Δs = (k + ½)λ"
+    ],
+    "sourceIds": [
+      "lp-sw"
+    ],
+    "quiz": {
+      "question": "Was bedeuten entgegengesetzte gleich lange Zeiger am Messort?",
+      "answer": "Vollständige Auslöschung.",
+      "wrong": [
+        "Maximale Verstärkung.",
+        "Keine Überlagerung."
+      ],
+      "explanation": "Die Zeigersumme ist null."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Maximum oder Minimum?",
+      "instruction": "Ordne die Beobachtungen zu und prüfe deine Begründung.",
+      "categories": [
+        "Maximum",
+        "Minimum"
+      ],
+      "entries": [
+        {
+          "text": "Δs = 2λ",
+          "target": 0,
+          "feedback": "Die Phasendifferenz entspricht zwei vollen Umdrehungen."
+        },
+        {
+          "text": "Δs = 0,5λ",
+          "target": 1,
+          "feedback": "Die Beiträge sind um π verschoben."
+        },
+        {
+          "text": "Gleich weit von gleichphasigen Erregern entfernt",
+          "target": 0,
+          "feedback": "Die Wege sind gleich lang."
+        }
+      ],
+      "conclusion": "Bei gleichphasigen Quellen entstehen Maxima bei ganzzahligem Gangunterschied in Einheiten von λ."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Schiebe den Gangunterschied im Modell von 0 m auf 0,20 m. Vergleiche Zeigerrichtungen und resultierende Amplitude.",
+        "hints": [
+          "Die Wellenlänge im Modell ist 0,40 m.",
+          "Setze den zweiten Zeiger gedanklich an die Spitze des ersten."
+        ],
+        "model": "Bei 0 m zeigen beide Zeiger in dieselbe Richtung, die Summe ist 4 cm lang. Bei 0,20 m ist der Gangunterschied eine halbe Wellenlänge. Die gleich langen Zeiger stehen gegeneinander und ergeben 0 cm.",
+        "criteria": [
+          "0 m ergibt 4 cm",
+          "0,20 m ist λ/2",
+          "Gegengerichtete Zeiger löschen sich aus"
+        ]
+      },
+      "2": {
+        "prompt": "Bei einem Doppelspalt treffen gleich starke Wellen mit 0,9 m und 1,5 m Weglänge ein. λ = 0,4 m. Bestimme den Interferenzfall und erkläre die Zeigerlage.",
+        "hints": [
+          "Bilde zuerst die Wegdifferenz.",
+          "Überprüfe, welche Größen sich gegenüber dem Beispiel verändert haben."
+        ],
+        "model": "Der Gangunterschied ist 0,6 m = 1,5λ. Die Zeiger zeigen in entgegengesetzte Richtungen. Ihre Summe ist null.",
+        "criteria": [
+          "Δs = 0,6 m",
+          "Δs = 1,5λ",
+          "Entgegengesetzte Zeiger"
+        ]
+      }
+    },
+    "model": "sw-interferenz",
+    "calculation": "sw-interferenz"
+  },
+  {
+    "id": "sw-resonator",
+    "stages": {
+      "T": "sw"
+    },
+    "title": "Stehende Wellen, Reflexion und Resonanz",
+    "period": "Ph12 LB 2 (T) · Mechanische Schwingungen und Wellen",
+    "intro": "Verändere die Randbedingungen und vergleiche die Grundschwingungen.",
+    "paragraphs": [
+      "Zwei entgegenlaufende Wellen mit gleicher Frequenz und Amplitude überlagern sich zu einer stehenden Welle. Zwischen benachbarten Knoten oder Bäuchen liegt λ/2, zwischen Knoten und Bauch λ/4.",
+      "Am festen Ende kehrt sich bei der Reflexion die Auslenkung um. Dort liegt ein Knoten. Am losen Ende liegt ein Bauch. Für Luftteilchen in einer Pfeife entspricht das geschlossene Ende einem Auslenkungsknoten, das offene einem Bauch.",
+      "Bei zwei gleichen Enden passen n Halbwellen hinein. Bei einem festen und einem losen Ende passen nur ungerade Anzahlen von Viertelwellen. Die zurücklaufende Welle passt nach Hin- und Rücklauf einschließlich Reflexionsphasen zur anregenden Schwingung: Bei einem Phasensprung von π erfordert das ein ganzzahliges Vielfaches von 2π für 2kL + π, wobei k = 2π/λ die Wellenzahl ist.",
+      "Resonanz zeigt sich bei Anregung nahe einer Eigenfrequenz. Dämpfung schwächt die Überhöhung. Eine andere Masse, Steifigkeit oder Erregerfrequenz kann den Betriebszustand aus dem Resonanzbereich verschieben.",
+      "Beispiel. Eine einseitig geschlossene Pfeife mit L = 0,85 m hat bei c = 340 m/s die Grundfrequenz 100 Hz und die nächste Eigenfrequenz 300 Hz."
+    ],
+    "takeaway": "Randbedingungen legen fest, welche Wellenlängen und Eigenfrequenzen möglich sind.",
+    "formulas": [
+      "Knotenabstand = λ/2",
+      "fₙ = nc/(2L) (gleiche Enden)",
+      "fₙ = (2n − 1)c/(4L) (ungleiche Enden)"
+    ],
+    "sourceIds": [
+      "lp-sw"
+    ],
+    "quiz": {
+      "question": "Was entsteht am festen Ende eines schwingenden Seils?",
+      "answer": "Ein Auslenkungsknoten.",
+      "wrong": [
+        "Ein Auslenkungsbauch.",
+        "Eine fortlaufend anwachsende Auslenkung."
+      ],
+      "explanation": "Ein festes Ende kann sich nicht bewegen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Knoten oder Bauch?",
+      "instruction": "Ordne die Beobachtungen zu und prüfe deine Begründung.",
+      "categories": [
+        "Knoten",
+        "Bauch"
+      ],
+      "entries": [
+        {
+          "text": "Festes Seilende",
+          "target": 0,
+          "feedback": "Der Reflexionsbeitrag gleicht die Auslenkung aus."
+        },
+        {
+          "text": "Loses Seilende",
+          "target": 1,
+          "feedback": "Einfallende und reflektierte Auslenkungen verstärken sich dort."
+        },
+        {
+          "text": "Oval mit größter Schwingungsamplitude",
+          "target": 1,
+          "feedback": "Dort liegen die maximalen Auslenkungen."
+        }
+      ],
+      "conclusion": "Randbedingungen legen fest, welche Wellenlängen und Eigenfrequenzen möglich sind."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wähle im Modell eine Pfeife mit einem geschlossenen Ende. Beschreibe die Auslenkung an beiden Enden und nenne den Anteil einer Wellenlänge, der in ihre Grundmode passt.",
+        "hints": [
+          "Lies die Auslenkung an beiden Rändern der Kurve ab.",
+          "Vergleiche den Abstand von Bauch und Knoten."
+        ],
+        "model": "Am offenen Ende liegt ein Bauch, am geschlossenen ein Knoten. Die Grundmode geht vom Bauch zum nächstgelegenen Knoten, also über ein Viertel der Wellenlänge.",
+        "criteria": [
+          "Bauch am offenen Ende",
+          "Knoten am geschlossenen Ende",
+          "L = λ/4"
+        ]
+      },
+      "2": {
+        "prompt": "Zwei gleich lange Orgelpfeifen sind beidseitig offen beziehungsweise einseitig geschlossen. Vergleiche ihre tiefsten möglichen Töne.",
+        "hints": [
+          "Zeichne die Auslenkungsbäuche und -knoten an den Enden.",
+          "Überprüfe, welche Größen sich gegenüber dem Beispiel verändert haben."
+        ],
+        "model": "In die offene Pfeife passt als Grundmode eine halbe Wellenlänge. In die einseitig geschlossene passt eine Viertelwelle. Ihre Grundfrequenz ist daher halb so hoch.",
+        "criteria": [
+          "Offen: zwei Bäuche",
+          "Geschlossen: Knoten und Bauch",
+          "Halbierte Grundfrequenz"
+        ]
+      }
+    },
+    "model": "sw-resonator",
+    "calculation": "sw-resonator"
+  }
+]
