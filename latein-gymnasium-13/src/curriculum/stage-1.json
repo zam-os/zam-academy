@@ -1,0 +1,1366 @@
+[
+  {
+    "id": "l13-prooemium",
+    "stage": "epos",
+    "title": "Waffen und ein Mann",
+    "skill": "Im Proömium Homers Spuren lesen",
+    "bindings": [
+      "ga-1.1-01",
+      "ga-1.1-02",
+      "ga-1.1-03",
+      "ga-1.1-08",
+      "ga-1.1-12",
+      "ea-1.1-01",
+      "ea-1.1-02",
+      "ea-1.1-03",
+      "ea-1.1-09",
+      "ea-1.1-17"
+    ],
+    "paragraphs": [
+      "Vergil (70–19 v. Chr.) schrieb nach den Bürgerkriegen im Umfeld des Maecenas. Sein Epos beginnt mitten auf der Fahrt. Erst in Karthago erzählt Aeneas rückblickend vom Fall Trojas. Du hörst also nicht alles in zeitlicher Reihenfolge.",
+      "Die Bücher I bis VI erinnern mit Irrfahrt und Unterwelt an die Odyssee, VII bis XII mit dem Streit in Italien an die Ilias. Vergil kehrt die Reihenfolge der Stoffe im ersten Wortpaar um. Aeneas sucht im Unterschied zu Odysseus eine neue Heimat."
+    ],
+    "material": "Arma virumque cano, Troiae qui primus ab oris Italiam, fato profugus, Laviniaque venit litora",
+    "materialLabel": "Vergil, Aeneis I, 1–3",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "v1",
+      "ga",
+      "ea"
+    ],
+    "diagram": {
+      "kind": "sequence",
+      "title": "Im Proömium Homers Spuren lesen",
+      "caption": "Wähle einen Ausdruck und prüfe seine Funktion im Zusammenhang.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Stoff",
+          "badge": "arma",
+          "detail": "Der Plural bezeichnet metonymisch das Kriegsgeschehen der zweiten Hälfte."
+        },
+        {
+          "id": "part-2",
+          "label": "Held",
+          "badge": "virum",
+          "detail": "Der Mann erinnert an den Beginn der Odyssee und steht im Zentrum der Fahrt."
+        },
+        {
+          "id": "part-3",
+          "label": "Stimme",
+          "badge": "cano",
+          "detail": "Das Ich kündigt seinen Stoff an; Aeneas spricht hier noch nicht selbst."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Was leistet arma im Proömium der Aeneis?",
+      "answer": "Es kündigt den Krieg in Italien an.",
+      "wrong": [
+        "Es benennt die Flotte des Odysseus.",
+        "Es ruft die Muse an."
+      ],
+      "hint": "Prüfe die zweite Werkhälfte.",
+      "explanation": "Arma steht für die Kämpfe, die den zweiten Teil des Epos prägen."
+    },
+    "takeaway": "Unterscheide die Reihenfolge der Ankündigung von der Reihenfolge der Handlung.",
+    "workedExample": "Lies qui mit virum: „Ich singe von Waffen und dem Mann, der …“. Erst das Relativpronomen macht aus dem Stichwort eine Geschichte.",
+    "practice": [
+      {
+        "prompt": "Welches lateinische Verb bedeutet hier „ich singe“?",
+        "answers": [
+          "cano"
+        ],
+        "hint": "Suche die genaue Form im lateinischen Material.",
+        "feedback": "Richtig: cano."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "prompt": "Übersetze arma virumque cano und deute das angehängte -que.",
+        "model": "„Ich singe von Waffen und dem Mann.“ Das -que verbindet beide Objekte und damit Kriegsstoff und Heldengeschichte.",
+        "criteria": [
+          "cano in der Ichform",
+          "beide Akkusative",
+          "Funktion von -que"
+        ]
+      },
+      "2": {
+        "prompt": "Widerlege die These, Vergil erzähle einfach Homers Odyssee nach. Nutze Werkaufbau und Ziel der Fahrt.",
+        "model": "Die erste Hälfte variiert die Irrfahrt, doch Italien ist keine persönliche Heimat des Helden. Die zweite Hälfte greift mit dem Konflikt um Latium die Ilias auf. Aus Heimkehr wird eine Geschichte künftiger Gründung.",
+        "criteria": [
+          "Aufbau",
+          "Homerbezug",
+          "neues Ziel"
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Stoff",
+          "before": "arma",
+          "after": "",
+          "options": [
+            "Krieg",
+            "Heimkehr"
+          ],
+          "answer": "Krieg",
+          "explanation": "Der Plural bezeichnet metonymisch das Kriegsgeschehen der zweiten Hälfte."
+        },
+        {
+          "label": "Held",
+          "before": "virum",
+          "after": "",
+          "options": [
+            "Einzelheld",
+            "Heer"
+          ],
+          "answer": "Einzelheld",
+          "explanation": "Der Mann erinnert an den Beginn der Odyssee und steht im Zentrum der Fahrt."
+        },
+        {
+          "label": "Stimme",
+          "before": "cano",
+          "after": "",
+          "options": [
+            "Erzähler",
+            "Figurenrede"
+          ],
+          "answer": "Erzähler",
+          "explanation": "Das Ich kündigt seinen Stoff an; Aeneas spricht hier noch nicht selbst."
+        }
+      ]
+    },
+    "translation": "Ich singe von Waffen und dem Mann, der als Erster von Trojas Küsten, vom Schicksal vertrieben, nach Italien und an die Gestade von Lavinium kam."
+  },
+  {
+    "id": "l13-vers",
+    "stage": "epos",
+    "title": "Wo der Vers innehält",
+    "skill": "Den ersten Hexameter gliedern und vortragen",
+    "bindings": [
+      "ga-1.1-03",
+      "ga-1.1-04",
+      "ga-1.1-05",
+      "ea-1.1-03",
+      "ea-1.1-04",
+      "ea-1.1-05"
+    ],
+    "paragraphs": [
+      "Ein Versfuß beginnt lang. In den ersten vier Füßen folgen zwei kurze Silben oder eine lange. Bestimme erst den Schluss: Auf den meist daktylischen fünften Fuß folgt eine Länge mit freier Schlusssilbe. Unterscheide Silbendauer und Wortakzent.",
+      "Ar ist durch r und m positionslang, obwohl der Vokal kurz ist. In Troiae wirkt das konsonantische i zwischen Vokalen längend auf die erste Silbe, ae ist ein Diphthong. Lies ohne Pause an jeder Fußgrenze; nach cano endet dagegen eine Sinneinheit."
+    ],
+    "material": "Arma virumque cano, Troiae qui primus ab oris",
+    "materialLabel": "Vergil, Aeneis I, 1",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "v1",
+      "ga",
+      "ea"
+    ],
+    "diagram": {
+      "kind": "meter",
+      "title": "Den ersten Hexameter gliedern und vortragen",
+      "caption": "Wähle einen Ausdruck und prüfe seine Funktion im Zusammenhang.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Versbeginn",
+          "badge": "Ar ma vi",
+          "detail": "Auf die geschlossene erste Silbe folgen zwei Kürzen."
+        },
+        {
+          "id": "part-2",
+          "label": "Einschnitt",
+          "badge": "cano",
+          "detail": "Das Wort endet nach der ersten Länge des dritten Fußes."
+        },
+        {
+          "id": "part-3",
+          "label": "Kadenz",
+          "badge": "oris",
+          "detail": "Der Ablativ Plural schließt den Vers mit zwei langen Silben."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Wo liegt die Penthemimeres im Hexameter?",
+      "answer": "Nach der ersten Länge des dritten Fußes.",
+      "wrong": [
+        "Nach dem vollständigen dritten Fuß.",
+        "Vor der ersten Länge des zweiten Fußes."
+      ],
+      "hint": "Zähle fünf Halbfüße.",
+      "explanation": "Nach zwei Füßen und der nächsten Länge folgt das Wortende von cano, nicht das Ende des dritten Fußes."
+    },
+    "takeaway": "Suche die Zäsur am Wortende innerhalb eines Fußes, nicht am Strich zwischen zwei Füßen.",
+    "workedExample": "Ar ma vi | rum que ca | nō ‖ Trō | iae quī | prī mus ab | ō rīs. Die ersten beiden Daktylen führen rasch zum Verb, zwei Spondeen geben Troiae Gewicht.",
+    "practice": [
+      {
+        "prompt": "Nach welchem ganzen Wort liegt hier die Hauptzäsur?",
+        "answers": [
+          "cano"
+        ],
+        "hint": "Suche die genaue Form im lateinischen Material.",
+        "feedback": "Richtig: cano."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre, warum Arma vi- in Arma virumque einen Daktylus bildet.",
+        "model": "Auf das a folgen zwei Konsonanten, r und m. Deshalb ist Ar positionslang. Die Silben ma und vi sind kurz: lang, kurz, kurz.",
+        "criteria": [
+          "drei Silben",
+          "Positionslänge",
+          "zwei Kürzen"
+        ]
+      },
+      "2": {
+        "prompt": "Trage den Vers zweimal vor, einmal mit Pause nach jedem Fuß und einmal nach cano. Begründe deine Wahl am Satz und am Rhythmus.",
+        "model": "Nach vi würde ich virumque zerreißen. Nach cano schließe ich den Hauptsatz hörbar ab, ohne den Rhythmus zu verlieren. Die längeren Silben um Troiae lassen den Ausgangsort hervortreten.",
+        "criteria": [
+          "Wortgrenze",
+          "Satzgrenze",
+          "Höreindruck"
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Versbeginn",
+          "before": "Ar ma vi",
+          "after": "",
+          "options": [
+            "Daktylus",
+            "Spondeus"
+          ],
+          "answer": "Daktylus",
+          "explanation": "Auf die geschlossene erste Silbe folgen zwei Kürzen."
+        },
+        {
+          "label": "Einschnitt",
+          "before": "cano",
+          "after": "",
+          "options": [
+            "Penthemimeres",
+            "Versende"
+          ],
+          "answer": "Penthemimeres",
+          "explanation": "Das Wort endet nach der ersten Länge des dritten Fußes."
+        },
+        {
+          "label": "Kadenz",
+          "before": "oris",
+          "after": "",
+          "options": [
+            "Schlussfuß",
+            "fünfter Fuß"
+          ],
+          "answer": "Schlussfuß",
+          "explanation": "Der Ablativ Plural schließt den Vers mit zwei langen Silben."
+        }
+      ]
+    },
+    "translation": "Ich singe von Waffen und dem Mann, der als Erster von Trojas Küsten … Der Satz läuft über das Versende hinaus."
+  },
+  {
+    "id": "l13-pietas",
+    "stage": "epos",
+    "title": "Eine Last für Aeneas?",
+    "skill": "Pietas an einer direkten Rede erklären",
+    "bindings": [
+      "ga-1.1-01",
+      "ga-1.1-06",
+      "ga-1.1-11",
+      "ga-1.1-14",
+      "ga-3-04",
+      "ea-1.1-01",
+      "ea-1.1-06",
+      "ea-1.1-12",
+      "ea-1.1-13",
+      "ea-3-04"
+    ],
+    "paragraphs": [
+      "Im brennenden Troja spricht Aeneas zu seinem Vater Anchises. Später erzählt er Dido selbst davon. Die Rückschau zeigt also auch, wie der Erzähler als Sohn gesehen werden möchte.",
+      "Pietas bindet ihn an Familie, Götter und künftige Gemeinschaft. Anchises nimmt die Heiligtümer mit, der Sohn Ascanius geht mit Aeneas. Die Gruppe verbindet drei Generationen, doch Aeneas verliert seine Frau Creusa auf der Flucht."
+    ],
+    "material": "ergo age, care pater, cervici imponere nostrae; ipse subibo umeris nec me labor iste gravabit",
+    "materialLabel": "Vergil, Aeneis II, 707–708",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "v2",
+      "ga",
+      "ea"
+    ],
+    "diagram": {
+      "kind": "flow",
+      "title": "Pietas an einer direkten Rede erklären",
+      "caption": "Wähle einen Ausdruck und prüfe seine Funktion im Zusammenhang.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Beziehung",
+          "badge": "care pater",
+          "detail": "Der Vokativ zeigt persönliche Nähe zum Vater."
+        },
+        {
+          "id": "part-2",
+          "label": "Betonung",
+          "badge": "ipse",
+          "detail": "Aeneas hebt hervor, dass er selbst die Last übernimmt."
+        },
+        {
+          "id": "part-3",
+          "label": "Ausblick",
+          "badge": "nec … gravabit",
+          "detail": "Die Last wird benannt und zugleich als unwichtig zurückgewiesen."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Welche Bindung zeigt Aeneas beim Tragen des Anchises unmittelbar?",
+      "answer": "Die Pflicht gegenüber dem Vater.",
+      "wrong": [
+        "Die Treue zu Dido.",
+        "Die Gefolgschaft gegenüber Turnus."
+      ],
+      "hint": "Achte auf den Vokativ.",
+      "explanation": "Die Anrede care pater und das Tragen zeigen die Sorge um Anchises."
+    },
+    "takeaway": "Prüfe bei einem Wertbegriff, wem die Handlung gilt und wer aus dem Blick gerät.",
+    "workedExample": "Lies imponere hier als passiven Imperativ mit reflexivem Sinn: „Lass dich auf meine Schultern setzen!“ Ein Infinitiv würde den Zuruf age nicht sinnvoll fortführen.",
+    "practice": [
+      {
+        "prompt": "Schreibe das Wort für „ich selbst“ aus der Rede ab.",
+        "answers": [
+          "ipse"
+        ],
+        "hint": "Suche die genaue Form im lateinischen Material.",
+        "feedback": "Richtig: ipse."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "prompt": "Übersetze nec me labor iste gravabit und erkläre die Haltung des Aeneas.",
+        "model": "„Und diese Mühe wird mich nicht belasten.“ Aeneas nimmt dem Vater die Sorge, er könne dem Sohn zur Last fallen.",
+        "criteria": [
+          "Verneinung",
+          "Futur",
+          "Sorge des Vaters"
+        ]
+      },
+      "2": {
+        "prompt": "Entwirf eine Bildunterschrift zur Flucht aus Sicht des Ascanius. Erläutere, was deine Fassung gegenüber Aeneas’ Bericht verändert.",
+        "model": "„Vater trägt Großvater. Ich muss mit seinen Schritten mithalten. Wo ist Mutter?“ Die erfundene Kinderstimme zeigt neben der Fürsorge die Unsicherheit der Flucht, die Aeneas’ Zuversicht verdeckt.",
+        "criteria": [
+          "Perspektive",
+          "Textsignal",
+          "Grenze der Erfindung"
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Beziehung",
+          "before": "care pater",
+          "after": "",
+          "options": [
+            "Anrede",
+            "Subjekt"
+          ],
+          "answer": "Anrede",
+          "explanation": "Der Vokativ zeigt persönliche Nähe zum Vater."
+        },
+        {
+          "label": "Betonung",
+          "before": "ipse",
+          "after": "",
+          "options": [
+            "Selbsteinsatz",
+            "fremde Hilfe"
+          ],
+          "answer": "Selbsteinsatz",
+          "explanation": "Aeneas hebt hervor, dass er selbst die Last übernimmt."
+        },
+        {
+          "label": "Ausblick",
+          "before": "nec … gravabit",
+          "after": "",
+          "options": [
+            "Verneinung",
+            "Bedingung"
+          ],
+          "answer": "Verneinung",
+          "explanation": "Die Last wird benannt und zugleich als unwichtig zurückgewiesen."
+        }
+      ]
+    },
+    "translation": "Also komm, lieber Vater, lass dich auf meinen Nacken setzen! Ich selbst werde dich auf meine Schultern nehmen, und diese Mühe wird mich nicht belasten."
+  },
+  {
+    "id": "l13-dido",
+    "stage": "epos",
+    "title": "Dido hört einen Abschied",
+    "skill": "Übersetzungen und eine Opernszene vergleichen",
+    "bindings": [
+      "ga-1.1-01",
+      "ga-1.1-03",
+      "ga-1.1-06",
+      "ga-1.1-07",
+      "ga-1.1-11",
+      "ga-1.1-14",
+      "ga-3-02",
+      "ga-3-04",
+      "ea-1.1-01",
+      "ea-1.1-03",
+      "ea-1.1-06",
+      "ea-1.1-07",
+      "ea-1.1-13",
+      "ea-3-02",
+      "ea-3-04"
+    ],
+    "paragraphs": [
+      "Aeneas begründet seinen Aufbruch mit dem Auftrag der Götter. Mit „Nicht freiwillig strebe ich nach Italien“ bestreitet er, aus eigenem Antrieb aufzubrechen. „Ich muss nach Italien“ klingt knapp und zwingend, lässt aber die Verneinung verschwinden.",
+      "Dido redet später die Erinnerungsstücke an. In Purcells Oper Dido and Aeneas bittet sie im Schlussgesang um Erinnerung. Über einer wiederkehrenden absteigenden Basslinie verändert sich die Gesangsstimme. Vergleiche, an wen sich ihr Abschied richtet."
+    ],
+    "material": "Italiam non sponte sequor. […] dulces exuviae, dum fata deusque sinebat, accipite hanc animam meque his exsolvite curis.",
+    "materialLabel": "Vergil, Aeneis IV, 361 und 651–652",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "v4",
+      "ga",
+      "ea"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Übersetzungen und eine Opernszene vergleichen",
+      "caption": "Wähle einen Ausdruck und prüfe seine Funktion im Zusammenhang.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Motiv",
+          "badge": "non sponte",
+          "detail": "Die Verneinung bezieht sich auf die Freiwilligkeit, nicht auf das Reiseziel."
+        },
+        {
+          "id": "part-2",
+          "label": "Verbform",
+          "badge": "sequor",
+          "detail": "Das Deponens bedeutet hier „ich strebe nach“ und verlangt einen Akkusativ."
+        },
+        {
+          "id": "part-3",
+          "label": "Adressat",
+          "badge": "accipite",
+          "detail": "Die zweite Person Plural lässt Gegenstände wie Gesprächspartner wirken."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Was verschiebt „Ich muss nach Italien“ gegenüber Italiam non sponte sequor?",
+      "answer": "Die Pflicht tritt an die Stelle der verneinten Freiwilligkeit.",
+      "wrong": [
+        "Das Reiseziel bleibt ungenannt.",
+        "Die Sprecherin wird Dido."
+      ],
+      "hint": "Suche das Wort, das im Deutschen nicht mehr ausdrücklich verneint wird.",
+      "explanation": "Non sponte verneint einen eigenen Antrieb. „Müssen“ benennt stattdessen einen äußeren Zwang."
+    },
+    "takeaway": "Unterscheide den behaupteten Zwang einer Figur von der Wirkung ihrer Entscheidung auf andere.",
+    "workedExample": "In dulces exuviae ist „liebe Erinnerungsstücke“ treffender als „süße Beute“: Der Kontext sind persönliche Dinge, die Aeneas zurückließ.",
+    "practice": [
+      {
+        "prompt": "Welches Wort bedeutet hier „aus eigenem Antrieb“?",
+        "answers": [
+          "sponte"
+        ],
+        "hint": "Suche die genaue Form im lateinischen Material.",
+        "feedback": "Richtig: sponte."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "prompt": "Übersetze Italiam non sponte sequor und bestimme sequor.",
+        "model": "„Nicht aus freien Stücken strebe ich nach Italien.“ Sequor ist die erste Person Singular Präsens eines Deponens mit aktiver Bedeutung.",
+        "criteria": [
+          "Verneinung",
+          "Person und Tempus",
+          "Deponens"
+        ]
+      },
+      "2": {
+        "prompt": "Vergleiche Didos Anrede mit dem Schlussgesang bei Purcell. Formuliere ein ästhetisches Urteil und prüfe es beim Hören im Kurs.",
+        "model": "Vergils Dido bittet stumme Gegenstände um Erlösung. Die Oper richtet die Bitte um Erinnerung an ein Gegenüber. Auf mich wirkt der wiederkehrende Bass besonders eindringlich, weil die Stimme sich verändert, aber der Grundgang wiederkehrt.",
+        "criteria": [
+          "Adressat",
+          "musikalisches Mittel",
+          "eigenes Urteil"
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Motiv",
+          "before": "non sponte",
+          "after": "",
+          "options": [
+            "äußerer Druck",
+            "eigener Wunsch"
+          ],
+          "answer": "äußerer Druck",
+          "explanation": "Die Verneinung bezieht sich auf die Freiwilligkeit, nicht auf das Reiseziel."
+        },
+        {
+          "label": "Verbform",
+          "before": "sequor",
+          "after": "",
+          "options": [
+            "aktive Bedeutung",
+            "passiver Sinn"
+          ],
+          "answer": "aktive Bedeutung",
+          "explanation": "Das Deponens bedeutet hier „ich strebe nach“ und verlangt einen Akkusativ."
+        },
+        {
+          "label": "Adressat",
+          "before": "accipite",
+          "after": "",
+          "options": [
+            "Anruf der Dinge",
+            "Erzählerbericht"
+          ],
+          "answer": "Anruf der Dinge",
+          "explanation": "Die zweite Person Plural lässt Gegenstände wie Gesprächspartner wirken."
+        }
+      ]
+    },
+    "translation": "Nicht aus freien Stücken strebe ich nach Italien. […] Liebe Erinnerungsstücke, solange Schicksal und Gott es zuließen, nehmt dieses Leben auf und befreit mich von diesen Sorgen!"
+  },
+  {
+    "id": "l13-jupiter",
+    "stage": "epos",
+    "title": "Herrschaft ohne Ende",
+    "skill": "Jupiters Zusage auf Raum und Zeit beziehen",
+    "bindings": [
+      "ga-1.1-01",
+      "ga-1.1-02",
+      "ga-1.1-03",
+      "ga-1.1-06",
+      "ga-1.1-10",
+      "ga-1.1-13",
+      "ea-1.1-01",
+      "ea-1.1-02",
+      "ea-1.1-03",
+      "ea-1.1-06",
+      "ea-1.1-11",
+      "ea-1.1-18"
+    ],
+    "paragraphs": [
+      "Venus sorgt sich um die Zukunft der Trojaner. Jupiter antwortet mit einem Ausblick auf Rom. His meint im unmittelbaren Kontext die Römer. Das Publikum kennt die Expansion, die in der erzählten Zeit noch aussteht.",
+      "Das doppelte nec ordnet räumliche und zeitliche Begrenzung parallel. Das Perfekt dedi stellt die Verleihung als vollzogen dar. Damit verleiht eine göttliche Stimme einem politischen Anspruch besonderes Gewicht."
+    ],
+    "material": "His ego nec metas rerum nec tempora pono; imperium sine fine dedi.",
+    "materialLabel": "Vergil, Aeneis I, 278–279",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "v1",
+      "ga",
+      "ea"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Jupiters Zusage auf Raum und Zeit beziehen",
+      "caption": "Wähle einen Ausdruck und prüfe seine Funktion im Zusammenhang.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Kasusfunktion",
+          "badge": "his",
+          "detail": "Der Dativ nennt diejenigen, denen die Zusage gilt."
+        },
+        {
+          "id": "part-2",
+          "label": "Verknüpfung",
+          "badge": "nec … nec",
+          "detail": "Beide Glieder schließen je eine Begrenzung aus."
+        },
+        {
+          "id": "part-3",
+          "label": "Zeitstufe",
+          "badge": "dedi",
+          "detail": "Die Zusage klingt wie eine bereits getroffene Entscheidung."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Warum bleibt „ewige Herrschaft“ für imperium sine fine unvollständig?",
+      "answer": "Die räumliche Entgrenzung fehlt.",
+      "wrong": [
+        "Die Zeitgrenze wird zu stark betont.",
+        "Das Subjekt wechselt zu Venus."
+      ],
+      "hint": "Vergleiche metas und tempora.",
+      "explanation": "Metas ergänzt tempora um die Vorstellung einer räumlichen Grenze."
+    },
+    "takeaway": "Prüfe, welche Figur einen Herrschaftsanspruch erhebt, bevor du ihn dem Autor zuschreibst.",
+    "workedExample": "Nimm sine fine zunächst wörtlich als „ohne Grenze“. „Ewig“ trifft die Zeit, verliert aber den räumlichen Sinn von metas.",
+    "practice": [
+      {
+        "prompt": "Welcher Ablativ steht nach sine?",
+        "answers": [
+          "fine"
+        ],
+        "hint": "Suche die genaue Form im lateinischen Material.",
+        "feedback": "Richtig: fine."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "prompt": "Übersetze imperium sine fine dedi und erkläre das Tempus der Zusage Jupiters.",
+        "model": "„Ich habe Herrschaft ohne Grenze verliehen.“ Das Perfekt lässt die Entscheidung aus Jupiters Sicht bereits feststehen.",
+        "criteria": [
+          "Grenzenlosigkeit",
+          "Perfekt",
+          "Sicht Jupiters"
+        ]
+      },
+      "2": {
+        "prompt": "Verfasse einen Einwand gegen die Schlagzeile „Vergil garantiert Rom ewige Macht“. Beziehe Sprecher und historischen Blickwinkel ein.",
+        "model": "Jupiter beruhigt Venus, nicht der Dichter seine Leser. Das römische Publikum kann den Aufstieg rückblickend als Erfüllung lesen. Ein göttliches Versprechen im Epos beweist aber keine unbegrenzte historische Zukunft.",
+        "criteria": [
+          "Sprecher",
+          "Zeitperspektive",
+          "Urteil"
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Kasusfunktion",
+          "before": "his",
+          "after": "",
+          "options": [
+            "Empfänger",
+            "Besitzer"
+          ],
+          "answer": "Empfänger",
+          "explanation": "Der Dativ nennt diejenigen, denen die Zusage gilt."
+        },
+        {
+          "label": "Verknüpfung",
+          "before": "nec … nec",
+          "after": "",
+          "options": [
+            "weder … noch",
+            "Aufhebung der Verneinung"
+          ],
+          "answer": "weder … noch",
+          "explanation": "Beide Glieder schließen je eine Begrenzung aus."
+        },
+        {
+          "label": "Zeitstufe",
+          "before": "dedi",
+          "after": "",
+          "options": [
+            "Perfekt",
+            "Futur"
+          ],
+          "answer": "Perfekt",
+          "explanation": "Die Zusage klingt wie eine bereits getroffene Entscheidung."
+        }
+      ]
+    },
+    "translation": "Diesen setze ich weder räumliche Grenzen ihrer Macht noch zeitliche Schranken. Herrschaft ohne Ende habe ich ihnen verliehen."
+  },
+  {
+    "id": "l13-schau",
+    "stage": "epos",
+    "title": "Augustus in der Unterwelt",
+    "skill": "Die Heldenschau mit dem Schild vergleichen",
+    "bindings": [
+      "ga-1.1-01",
+      "ga-1.1-02",
+      "ga-1.1-03",
+      "ga-1.1-06",
+      "ga-1.1-09",
+      "ga-1.1-12",
+      "ga-1.1-13",
+      "ea-1.1-01",
+      "ea-1.1-02",
+      "ea-1.1-03",
+      "ea-1.1-06",
+      "ea-1.1-10",
+      "ea-1.1-17",
+      "ea-1.1-18"
+    ],
+    "paragraphs": [
+      "Anchises zeigt seinem Sohn in der Unterwelt künftige Römer. Augustus erscheint als Nachkomme des vergöttlichten Caesar, dessen Adoptivsohn er war. Die Vorstellung einer erneuten goldenen Zeit deutet seine Herrschaft als Neubeginn.",
+      "Auf dem Schild des Aeneas beschreibt der Erzähler unter anderem Actium. Diese Ekphrasis, eine sprachliche Darstellung eines Kunstwerks, lässt das Publikum mehr erkennen als den Träger. Wie Aeneas eine Zukunft für die Seinen eröffnet, soll Augustus Rom erneuern. Die Figuren bleiben verschieden."
+    ],
+    "material": "Augustus Caesar, divi genus, aurea condet saecula […] miratur rerumque ignarus imagine gaudet attollens umero famamque et fata nepotum.",
+    "materialLabel": "Vergil, Aeneis VI, 792–793 und VIII, 730–731",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "v6",
+      "v8",
+      "ga",
+      "ea"
+    ],
+    "diagram": {
+      "kind": "timeline",
+      "title": "Die Heldenschau mit dem Schild vergleichen",
+      "caption": "Wähle einen Ausdruck und prüfe seine Funktion im Zusammenhang.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Sprecherrolle",
+          "badge": "Anchises",
+          "detail": "Der Vater erklärt Aeneas die Gestalten der Zukunft."
+        },
+        {
+          "id": "part-2",
+          "label": "Zeitebene",
+          "badge": "condet",
+          "detail": "Das Futur setzt die goldene Zeit aus Sicht der Figur noch voraus."
+        },
+        {
+          "id": "part-3",
+          "label": "Wissensstand",
+          "badge": "ignarus",
+          "detail": "Aeneas trägt auf der Schulter, was er historisch noch nicht versteht."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Was bedeutet Ekphrasis in der Schildszene der Aeneis?",
+      "answer": "Ein Bildwerk wird sprachlich entfaltet.",
+      "wrong": [
+        "Ein Gott wird direkt angerufen.",
+        "Der Held erzählt seine Kindheit."
+      ],
+      "hint": "Frage nach dem Medium des beschriebenen Gegenstands.",
+      "explanation": "Der Erzähler verwandelt die sichtbaren Szenen des Schilds in eine Folge von Versen."
+    },
+    "takeaway": "Typologie verknüpft zwei Gestalten über eine gemeinsame Funktion, nicht über Identität.",
+    "workedExample": "Übersetze rerum ignarus als „ohne die Ereignisse zu kennen“. Das Bild erfreut Aeneas, seine historische Bedeutung kennt dagegen Vergils Publikum.",
+    "practice": [
+      {
+        "prompt": "Welches Wort kennzeichnet Aeneas als unwissend?",
+        "answers": [
+          "ignarus"
+        ],
+        "hint": "Suche die genaue Form im lateinischen Material.",
+        "feedback": "Richtig: ignarus."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "prompt": "Übersetze aurea condet saecula und benenne den Zeitbezug in der Heldenschau.",
+        "model": "„Er wird goldene Zeiten begründen.“ Aus Sicht des Anchises ist Augustus Zukunft, für Vergils Publikum Gegenwart.",
+        "criteria": [
+          "goldene Zeit",
+          "Futur",
+          "zwei Zeitebenen"
+        ]
+      },
+      "2": {
+        "prompt": "Vergleiche die politische Wirkung von Heldenschau und Schild. Entscheide, wo der Leser stärker selbst deuten muss.",
+        "model": "Anchises benennt Augustus und wertet seine Zeit als golden. Auf dem Schild sieht Aeneas Bilder, ohne die Ereignisse zu kennen. Gerade dort muss ich als Leser die Lücke zwischen sichtbarem Bild und römischer Geschichte schließen.",
+        "criteria": [
+          "Rede",
+          "Bildbeschreibung",
+          "Wissensgefälle"
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Sprecherrolle",
+          "before": "Anchises",
+          "after": "",
+          "options": [
+            "Deuter",
+            "Schmied"
+          ],
+          "answer": "Deuter",
+          "explanation": "Der Vater erklärt Aeneas die Gestalten der Zukunft."
+        },
+        {
+          "label": "Zeitebene",
+          "before": "condet",
+          "after": "",
+          "options": [
+            "Zukunft",
+            "Vergangenheit"
+          ],
+          "answer": "Zukunft",
+          "explanation": "Das Futur setzt die goldene Zeit aus Sicht der Figur noch voraus."
+        },
+        {
+          "label": "Wissensstand",
+          "before": "ignarus",
+          "after": "",
+          "options": [
+            "Wissenslücke",
+            "Prophetengabe"
+          ],
+          "answer": "Wissenslücke",
+          "explanation": "Aeneas trägt auf der Schulter, was er historisch noch nicht versteht."
+        }
+      ]
+    },
+    "translation": "Augustus Caesar, Spross des Vergöttlichten, wird goldene Zeiten begründen. […] Er staunt und freut sich am Bild, ohne die Ereignisse zu kennen, während er Ruhm und Schicksal seiner Nachkommen auf die Schulter hebt."
+  },
+  {
+    "id": "l13-frieden",
+    "stage": "epos",
+    "title": "Wer bringt den Frieden?",
+    "skill": "Horaz und den Friedensaltar als politische Zeugnisse lesen",
+    "bindings": [
+      "ga-1.1-09",
+      "ga-1.1-10",
+      "ga-1.1-15",
+      "ga-1.1-16",
+      "ea-1.1-10",
+      "ea-1.1-11",
+      "ea-1.1-19",
+      "ea-1.1-20"
+    ],
+    "paragraphs": [
+      "Horaz spricht in seiner Ode Augustus als Caesar an. Die Epoche des Herrschers wird zum handelnden Subjekt. Nach Bürgerkriegen verbindet das Lob Frieden mit einer Alltagserfahrung: Die Felder tragen wieder Früchte.",
+      "Augustus nennt den Senatsbeschluss für einen Friedensaltar anlässlich seiner Rückkehr. An der Ara Pacis rahmt ein ummauerter Bezirk den Altar; Prozessionsreliefs zeigen Amtsträger und Familien, Pflanzenranken füllen die untere Zone. Prüfe, wie politisches Ritual und natürliches Wachstum zusammenwirken."
+    ],
+    "material": "Tua, Caesar, aetas fruges et agris rettulit uberes […] aram Pacis Augustae senatus pro reditu meo consacrandam censuit ad campum Martium",
+    "materialLabel": "Horaz, Carmen IV, 15, 4–5 und Augustus, Res gestae 12",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "h",
+      "rg",
+      "ga",
+      "ea"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Horaz und den Friedensaltar als politische Zeugnisse lesen",
+      "caption": "Wähle einen Ausdruck und prüfe seine Funktion im Zusammenhang.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Satzgegenstand",
+          "badge": "tua aetas",
+          "detail": "Die Epoche vertritt in der Ode die Person des Herrschers."
+        },
+        {
+          "id": "part-2",
+          "label": "Institution",
+          "badge": "senatus",
+          "detail": "Der Senat beschließt die Weihung; Augustus erzählt davon."
+        },
+        {
+          "id": "part-3",
+          "label": "Anlass",
+          "badge": "pro reditu meo",
+          "detail": "Das Possessivpronomen bindet das öffentliche Monument an eine Person."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Welches Bild verwendet Horaz in Ode IV, 15 für erneuerten Wohlstand?",
+      "answer": "Wieder reiche Ernten.",
+      "wrong": [
+        "Eine Flotte im Hafen.",
+        "Einen neuen Senat."
+      ],
+      "hint": "Suche das Bezugswort zu uberes.",
+      "explanation": "Fruges und uberes verbinden den politischen Neubeginn mit landwirtschaftlichem Ertrag."
+    },
+    "takeaway": "Lies Herrscherlob als gestaltete Deutung. Unterscheide Auftraggeber, Darstellungsform und Wirkung.",
+    "workedExample": "Verbinde fruges mit dem abgesetzten uberes: „Deine Zeit, Caesar, brachte auch den Feldern reiche Erträge zurück.“ Das Präfix re- suggeriert Wiederherstellung.",
+    "practice": [
+      {
+        "prompt": "Nenne das lateinische Subjekt zu censuit.",
+        "answers": [
+          "senatus"
+        ],
+        "hint": "Suche die genaue Form im lateinischen Material.",
+        "feedback": "Richtig: senatus."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "prompt": "Übersetze Tua, Caesar, aetas fruges et agris rettulit uberes und deute rettulit.",
+        "model": "„Deine Zeit, Caesar, brachte auch den Feldern reiche Erträge zurück.“ Das Verb stellt Wohlstand als Rückkehr eines früheren Zustands dar.",
+        "criteria": [
+          "Anrede",
+          "Bezug von uberes",
+          "Bedeutung des Präfixes"
+        ]
+      },
+      "2": {
+        "prompt": "Vergleiche die Ranken und die Prozession der Ara Pacis mit Horaz und Jupiters Zusage an Rom. Wo endet die Aussagekraft des Vergleichs?",
+        "model": "Ranken und Ernte lassen Frieden als Wachstum erscheinen, die Prozession gibt ihm ein öffentliches Gesicht. Wie Jupiters Zusage kann das Macht legitimieren. Die Bilder belegen aber weder eine grenzenlose Herrschaft noch Horaz’ persönliche Überzeugung.",
+        "criteria": [
+          "Bildbefund",
+          "Gedichtbezug",
+          "Deutungsgrenze"
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Satzgegenstand",
+          "before": "tua aetas",
+          "after": "",
+          "options": [
+            "handelnde Zeit",
+            "Empfängerin"
+          ],
+          "answer": "handelnde Zeit",
+          "explanation": "Die Epoche vertritt in der Ode die Person des Herrschers."
+        },
+        {
+          "label": "Institution",
+          "before": "senatus",
+          "after": "",
+          "options": [
+            "Beschlussorgan",
+            "Geehrter"
+          ],
+          "answer": "Beschlussorgan",
+          "explanation": "Der Senat beschließt die Weihung; Augustus erzählt davon."
+        },
+        {
+          "label": "Anlass",
+          "before": "pro reditu meo",
+          "after": "",
+          "options": [
+            "Rückkehr",
+            "Amtsantritt"
+          ],
+          "answer": "Rückkehr",
+          "explanation": "Das Possessivpronomen bindet das öffentliche Monument an eine Person."
+        }
+      ]
+    },
+    "translation": "Deine Zeit, Caesar, brachte auch den Feldern reiche Erträge zurück. […] Der Senat beschloss, anlässlich meiner Rückkehr beim Marsfeld einen Altar des augusteischen Friedens weihen zu lassen."
+  },
+  {
+    "id": "l13-vorrede",
+    "stage": "epos",
+    "title": "Was verbürgt Livius?",
+    "skill": "Historisches Urteil und exemplarisches Erzählen trennen",
+    "bindings": [
+      "ea-1.1-01",
+      "ea-1.1-02",
+      "ea-1.1-03",
+      "ea-1.1-05",
+      "ea-1.1-06",
+      "ea-1.1-07",
+      "ea-1.1-09",
+      "ea-1.1-11",
+      "ea-1.1-14",
+      "ea-1.1-15",
+      "ea-3-01",
+      "ea-3-02"
+    ],
+    "paragraphs": [
+      "Livius aus Patavium schrieb im Übergang von der späten Republik zum Prinzipat. Anders als Vergils Epos ordnet sein Geschichtswerk die römische Vergangenheit grundsätzlich nach Jahren. Für die früheste Zeit kennt er aber vor allem ausgeschmückte Erzählungen.",
+      "Die Vorrede trennt die Frage nach der Beweisbarkeit von der nach dem Nutzen. Das wiederholte inde weist dem Leser zwei Wege: nachahmen oder meiden. Auch heutige Darstellungen wählen aus, sollen aber Belege und Unsicherheit für andere überprüfbar machen."
+    ],
+    "material": "ea nec adfirmare nec refellere in animo est. […] inde tibi tuaeque rei publicae quod imitere capias, inde foedum inceptu foedum exitu quod vites.",
+    "materialLabel": "Livius, Praefatio 6 und 10",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "pr",
+      "ea"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Historisches Urteil und exemplarisches Erzählen trennen",
+      "caption": "Wähle einen Ausdruck und prüfe seine Funktion im Zusammenhang.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Rückverweis",
+          "badge": "ea",
+          "detail": "Das Pronomen nimmt die Erzählungen der Vorzeit wieder auf."
+        },
+        {
+          "id": "part-2",
+          "label": "Orientierung",
+          "badge": "imitere",
+          "detail": "Die Form entspricht imiteris und richtet sich an den einzelnen Leser."
+        },
+        {
+          "id": "part-3",
+          "label": "Gegenstück",
+          "badge": "vites",
+          "detail": "Das zweite inde stellt dem Nachahmen die Vermeidung gegenüber."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Warum kann Livius eine Sage trotz offener Wahrheitsfrage erzählen?",
+      "answer": "Sie kann Verhalten zur Diskussion stellen.",
+      "wrong": [
+        "Ihre Nützlichkeit beweist die Fakten.",
+        "Der Jahresaufbau garantiert Wahrheit."
+      ],
+      "hint": "Trenne Beleg und moralisches Urteil.",
+      "explanation": "Livius trennt den Wahrheitsanspruch einer Erzählung von der Möglichkeit, aus ihr zu lernen."
+    },
+    "takeaway": "Unsichere Überlieferung kann als Beispiel wirken, ohne zum gesicherten Fakt zu werden.",
+    "workedExample": "„Ich will das weder bestätigen noch widerlegen“ hält das Urteil offen. „Ich glaube das nicht“ legt dagegen eine Ablehnung fest, die nec … nec gerade vermeidet.",
+    "practice": [
+      {
+        "prompt": "Welches Wort wiederholt Livius am Anfang der beiden Beispielgruppen?",
+        "answers": [
+          "inde"
+        ],
+        "hint": "Suche die genaue Form im lateinischen Material.",
+        "feedback": "Richtig: inde."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "prompt": "Übersetze ea nec adfirmare nec refellere in animo est und benenne die Haltung des Livius.",
+        "model": "„Ich beabsichtige, dies weder zu bestätigen noch zu widerlegen.“ Livius enthält sich bei der Frühgeschichte eines sicheren Urteils.",
+        "criteria": [
+          "beide Infinitive",
+          "parallele Negation",
+          "Urteilsverzicht"
+        ]
+      },
+      "2": {
+        "prompt": "Vergleiche die beiden deutschen Fassungen nach Genauigkeit und einem eigenen Kriterium. Sprich die lateinische Passage vor und entwirf eine moderne Quellenanmerkung.",
+        "model": "Die erste Fassung erhält beide Alternativen und klingt beim Vortrag durch die parallelen Akzente abgewogen. Die zweite ist kürzer, aber ablehnend. Meine Anmerkung: „Für die Frühzeit berichtet Livius sagenhafte Traditionen; eine unabhängige Bestätigung fehlt hier.“",
+        "criteria": [
+          "Kriterien",
+          "Vortrag",
+          "Transparenz"
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Rückverweis",
+          "before": "ea",
+          "after": "",
+          "options": [
+            "frühe Berichte",
+            "Leserschaft"
+          ],
+          "answer": "frühe Berichte",
+          "explanation": "Das Pronomen nimmt die Erzählungen der Vorzeit wieder auf."
+        },
+        {
+          "label": "Orientierung",
+          "before": "imitere",
+          "after": "",
+          "options": [
+            "Vorbild",
+            "Gegenbeweis"
+          ],
+          "answer": "Vorbild",
+          "explanation": "Die Form entspricht imiteris und richtet sich an den einzelnen Leser."
+        },
+        {
+          "label": "Gegenstück",
+          "before": "vites",
+          "after": "",
+          "options": [
+            "Warnung",
+            "Übernahme"
+          ],
+          "answer": "Warnung",
+          "explanation": "Das zweite inde stellt dem Nachahmen die Vermeidung gegenüber."
+        }
+      ]
+    },
+    "elevated": true,
+    "translation": "Ich habe nicht vor, das zu bestätigen oder zu widerlegen. […] Daraus sollst du für dich und dein Gemeinwesen entnehmen, was du nachahmen kannst, daraus auch, was du meiden solltest, weil es in seinem Anfang wie in seinem Ausgang schändlich ist."
+  },
+  {
+    "id": "l13-cocles",
+    "stage": "epos",
+    "title": "Ruhm oder Glaubwürdigkeit?",
+    "skill": "Ein Exemplum mit dem augusteischen Rückblick verbinden",
+    "bindings": [
+      "ea-1.1-01",
+      "ea-1.1-02",
+      "ea-1.1-03",
+      "ea-1.1-06",
+      "ea-1.1-08",
+      "ea-1.1-10",
+      "ea-1.1-11",
+      "ea-1.1-12",
+      "ea-1.1-13",
+      "ea-1.1-15",
+      "ea-1.1-16",
+      "ea-3-04"
+    ],
+    "paragraphs": [
+      "Horatius Cocles rettet in der Erzählung die Gemeinschaft an der Tiberbrücke. Livius bewundert den Mut, deutet aber an, dass spätere Leser den glücklichen Ausgang bezweifeln könnten. Vergleiche damit Macaulays Ballade Horatius: Am Ende erzählen Familien die Tat am Feuer weiter. Wo Livius die Glaubwürdigkeit abwägt, zeigt die Ballade, wie eine Heldengeschichte Gemeinschaft stiftet.",
+      "Von Numas Janustempel springt Livius zum Frieden nach Actium. So erscheint Augustus als Erneuerer einer alten Ordnung. Vergil beschreibt auf dem Schild des Aeneas dagegen die Schlacht selbst. Achte auf hinc („auf dieser Seite“): Der Erzähler führt deinen Blick wie vor einem Bild. Für Aeneas liegt das Ereignis noch in der Zukunft."
+    ],
+    "material": "rem ausus plus famae habituram ad posteros quam fidei. […] post bellum Actiacum ab imperatore Caesare Augusto pace terra marique parta […] hinc Augustus agens Italos in proelia Caesar cum patribus populoque, penatibus et magnis dis, stans celsa in puppi",
+    "materialLabel": "Livius II, 10 und I, 19 · Vergil, Aeneis VIII, 678–680",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "l2",
+      "l1",
+      "v8",
+      "ea"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Ein Exemplum mit dem augusteischen Rückblick verbinden",
+      "caption": "Wähle einen Ausdruck und prüfe seine Funktion im Zusammenhang.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Handlung",
+          "badge": "ausus",
+          "detail": "Das Partizip von audere bezeichnet die gewagte Tat des Cocles."
+        },
+        {
+          "id": "part-2",
+          "label": "Zeithorizont",
+          "badge": "ad posteros",
+          "detail": "Livius nimmt die Reaktion künftiger Leser vorweg."
+        },
+        {
+          "id": "part-3",
+          "label": "Begleitumstand",
+          "badge": "pace … parta",
+          "detail": "Der Ablativus absolutus stellt den Frieden als bereits gewonnen dar."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Was relativiert quam fidei bei Livius über Cocles?",
+      "answer": "Die Glaubwürdigkeit der Tat.",
+      "wrong": [
+        "Den Mut als römischen Wert.",
+        "Die Existenz des Tiber."
+      ],
+      "hint": "Vergleiche die Genitive nach plus.",
+      "explanation": "Fides meint hier, wie viel Glauben die Nachwelt der außergewöhnlichen Tat schenkt."
+    },
+    "takeaway": "Vergleiche, wie Geschichtsschreibung und Epos ihre Zukunftsbilder absichern oder relativieren.",
+    "workedExample": "Plus regiert hier zwei verglichene Genitive: „mehr Ruhm als Glaubwürdigkeit“. Die Pointe liegt am Schluss; lies quam fidei als hörbaren Nachtrag.",
+    "practice": [
+      {
+        "prompt": "Welcher Genitiv bezeichnet hier den Ruhm?",
+        "answers": [
+          "famae"
+        ],
+        "hint": "Suche die genaue Form im lateinischen Material.",
+        "feedback": "Richtig: famae."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "prompt": "Übersetze plus famae … quam fidei und erkläre die Pointe im Bericht über Cocles.",
+        "model": "„Mehr Ruhm als Glaubwürdigkeit“: Die Tat des Cocles taugt gerade wegen ihrer Größe zum Vorbild, weckt aber auch Zweifel.",
+        "criteria": [
+          "Vergleich",
+          "beide Genitive",
+          "Zweifel der Nachwelt"
+        ]
+      },
+      "2": {
+        "prompt": "Vergleiche Livius I, 19 mit Vergils Schildbeschreibung. Wie lenken Zeitperspektive und Wortwahl dein Urteil über Augustus? Belege deine Deutung an beiden Texten. Entwirf danach eine Museumsbeschriftung zu Cocles, die das Glaubwürdigkeitsproblem zeigt.",
+        "model": "Livius blickt auf Actium zurück: Mit pace … parta stellt er das Ergebnis heraus, Augustus als Friedensstifter. Vergils Zukunftsbild zeigt ihn mit agens und stans mitten im Geschehen. Die Reihe von Senat und Volk bis zu den Göttern lässt seine Führung als gemeinsam getragen erscheinen. Meine Beschriftung: „Cocles, Vorbild an der Brücke. Livius bewundert seinen Mut, ohne für jedes Detail einzustehen.“",
+        "criteria": [
+          "Zeitführung",
+          "politische Wirkung",
+          "kritische Beschriftung"
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Handlung",
+          "before": "ausus",
+          "after": "",
+          "options": [
+            "Wagnis",
+            "Gewissheit"
+          ],
+          "answer": "Wagnis",
+          "explanation": "Das Partizip von audere bezeichnet die gewagte Tat des Cocles."
+        },
+        {
+          "label": "Zeithorizont",
+          "before": "ad posteros",
+          "after": "",
+          "options": [
+            "Nachwelt",
+            "Vorfahren"
+          ],
+          "answer": "Nachwelt",
+          "explanation": "Livius nimmt die Reaktion künftiger Leser vorweg."
+        },
+        {
+          "label": "Begleitumstand",
+          "before": "pace … parta",
+          "after": "",
+          "options": [
+            "erreichter Frieden",
+            "erhoffter Frieden"
+          ],
+          "answer": "erreichter Frieden",
+          "explanation": "Der Ablativus absolutus stellt den Frieden als bereits gewonnen dar."
+        }
+      ]
+    },
+    "elevated": true,
+    "translation": "Er wagte eine Tat, die bei der Nachwelt mehr Ruhm als Glauben finden sollte. […] Als der Imperator Caesar Augustus nach dem Krieg von Actium zu Land und zu Wasser Frieden geschaffen hatte … […] Auf dieser Seite steht Augustus Caesar hoch auf dem Heck und führt die Italiker in die Schlacht, mit dem Senat und dem Volk, den Penaten und den großen Göttern."
+  },
+  {
+    "id": "l13-macht",
+    "stage": "epos",
+    "title": "Wie viel Macht gibt Augustus zu?",
+    "skill": "Den Tatenbericht gegen die Verfassungspraxis lesen",
+    "bindings": [
+      "ea-1.1-19"
+    ],
+    "paragraphs": [
+      "Augustus blickt im Tatenbericht auf die Neuordnung von 28 und 27 v. Chr. zurück. Er vergleicht sich mit Kollegen im jeweiligen Amt. Das ist enger als ein Vergleich seiner gesamten Stellung mit der eines beliebigen Bürgers.",
+      "Republikanische Ämter, Volksversammlungen und Senat bestanden fort. Der Princeps verband jedoch langfristig mehrere Befugnisse, darunter tribunizische Gewalt und militärische Kommandogewalt. Das Nebeneinander verschwindet beim Blick auf nur ein Amt."
+    ],
+    "material": "Post id tempus auctoritate omnibus praestiti, potestatis autem nihilo amplius habui quam ceteri qui mihi quoque in magistratu conlegae fuerunt.",
+    "materialLabel": "Augustus, Res gestae 34",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "rg",
+      "ea"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Den Tatenbericht gegen die Verfassungspraxis lesen",
+      "caption": "Wähle einen Ausdruck und prüfe seine Funktion im Zusammenhang.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Vergleichspunkt",
+          "badge": "auctoritate",
+          "detail": "Der Ablativ nennt den Bereich des behaupteten Vorrangs."
+        },
+        {
+          "id": "part-2",
+          "label": "Rechtsbegriff",
+          "badge": "potestatis",
+          "detail": "Der Genitiv steht bei der Mengenangabe amplius."
+        },
+        {
+          "id": "part-3",
+          "label": "Vergleichsgruppe",
+          "badge": "conlegae",
+          "detail": "Der Vergleich bezieht sich auf Kollegen im jeweiligen Amt."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Wie begrenzt Augustus in Res gestae 34 den Vergleich seiner potestas?",
+      "answer": "Er vergleicht sich mit den Kollegen im jeweiligen Amt.",
+      "wrong": [
+        "Er vergleicht sich mit allen Untertanen.",
+        "Er nennt die Befugnisse früherer Könige."
+      ],
+      "hint": "Suche die Bezugsgruppe im Relativsatz.",
+      "explanation": "Conlegae nennt nur die Vergleichsgruppe im jeweiligen Amt, nicht die Gesamtheit seiner Befugnisse."
+    },
+    "takeaway": "Kontrolliere bei politischen Vergleichen immer den Vergleichsmaßstab und die ausgelassene Alternative.",
+    "workedExample": "Praestiti mit dem Dativ omnibus heißt „ich übertraf alle“. Der Ablativ auctoritate beschränkt diese Überlegenheit auf das Ansehen.",
+    "practice": [
+      {
+        "prompt": "Welches Wort leitet den Gegensatz ein?",
+        "answers": [
+          "autem"
+        ],
+        "hint": "Suche die genaue Form im lateinischen Material.",
+        "feedback": "Richtig: autem."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "prompt": "Übersetze auctoritate omnibus praestiti und grenze auctoritas von potestas ab.",
+        "model": "„An Ansehen übertraf ich alle.“ Persönliches Gewicht unterscheidet sich von der rechtlichen Gewalt eines Amtes.",
+        "criteria": [
+          "Dativ bei praestiti",
+          "Ansehen",
+          "Amtsgewalt"
+        ]
+      },
+      "2": {
+        "prompt": "Prüfe die Behauptung „Augustus war nur ein Kollege unter vielen“ mit zwei sprachlichen und einem historischen Befund.",
+        "model": "Omnibus räumt einen umfassenden Vorrang ein, conlegae engt den Gegenvergleich ein. Die Bündelung von Befugnissen verschaffte Augustus auch ohne größere Gewalt im Einzelamt eine Sonderstellung.",
+        "criteria": [
+          "Vorrang",
+          "Einschränkung",
+          "historischer Befund"
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Vergleichspunkt",
+          "before": "auctoritate",
+          "after": "",
+          "options": [
+            "Ansehen",
+            "Gesetzestext"
+          ],
+          "answer": "Ansehen",
+          "explanation": "Der Ablativ nennt den Bereich des behaupteten Vorrangs."
+        },
+        {
+          "label": "Rechtsbegriff",
+          "before": "potestatis",
+          "after": "",
+          "options": [
+            "Amtsgewalt",
+            "Vermögen"
+          ],
+          "answer": "Amtsgewalt",
+          "explanation": "Der Genitiv steht bei der Mengenangabe amplius."
+        },
+        {
+          "label": "Vergleichsgruppe",
+          "before": "conlegae",
+          "after": "",
+          "options": [
+            "Amtskollegen",
+            "alle Bewohner"
+          ],
+          "answer": "Amtskollegen",
+          "explanation": "Der Vergleich bezieht sich auf Kollegen im jeweiligen Amt."
+        }
+      ]
+    },
+    "elevated": true,
+    "translation": "Nach dieser Zeit übertraf ich alle an Ansehen. An Amtsgewalt aber besaß ich nicht mehr als die übrigen, die im jeweiligen Amt meine Kollegen waren."
+  }
+]

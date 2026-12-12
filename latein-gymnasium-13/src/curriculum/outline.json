@@ -1,0 +1,146 @@
+{
+  "stages": [
+    {
+      "id": "epos",
+      "title": "Literatur und Herrschaft",
+      "subtitle": "Vergil und Horaz · im Leistungsfach auch Livius",
+      "iconId": "mythos",
+      "hue": 159
+    },
+    {
+      "id": "staat",
+      "title": "Staatsphilosophie",
+      "subtitle": "Ciceros Republik · im Leistungsfach auch Augustinus",
+      "iconId": "politik",
+      "hue": 13
+    },
+    {
+      "id": "woerter",
+      "title": "Wortschatz",
+      "subtitle": "Von civis zu civitas · politische Wertungen",
+      "iconId": "woerter",
+      "hue": 39
+    },
+    {
+      "id": "satz",
+      "title": "Formen- und Satzlehre",
+      "subtitle": "Formvarianten und Satzperioden",
+      "iconId": "satz",
+      "hue": 222
+    },
+    {
+      "id": "methode",
+      "title": "Methodik",
+      "subtitle": "Übersetzungskritik und Quellenarbeit",
+      "iconId": "methode",
+      "hue": 281
+    }
+  ],
+  "sources": [
+    {
+      "id": "ga",
+      "label": "LehrplanPLUS · Latein 13 gA",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/latein/grundlegend"
+    },
+    {
+      "id": "ea",
+      "label": "LehrplanPLUS · Latein 13 eA",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/latein/erhoeht"
+    },
+    {
+      "id": "v1",
+      "label": "Vergil: Aeneid I",
+      "url": "https://www.thelatinlibrary.com/vergil/aen1.shtml"
+    },
+    {
+      "id": "v2",
+      "label": "P. VERGILI MARONIS AENEIDOS LIBER SECVNDVS",
+      "url": "https://www.thelatinlibrary.com/vergil/aen2.shtml"
+    },
+    {
+      "id": "v4",
+      "label": "Aeneid IV",
+      "url": "https://www.thelatinlibrary.com/vergil/aen4.shtml"
+    },
+    {
+      "id": "v6",
+      "label": "P. VERGILI MARONIS AENEIDOS LIBER SEXTVS",
+      "url": "https://www.thelatinlibrary.com/vergil/aen6.shtml"
+    },
+    {
+      "id": "v8",
+      "label": "P. VERGILI MARONIS AENEIDOS LIBER OCTAVVS",
+      "url": "https://www.thelatinlibrary.com/vergil/aen8.shtml"
+    },
+    {
+      "id": "h",
+      "label": "Horace: Odes IV",
+      "url": "https://www.thelatinlibrary.com/horace/carm4.shtml"
+    },
+    {
+      "id": "rg",
+      "label": "Augustus: Res Gestae I",
+      "url": "https://www.thelatinlibrary.com/resgestae.html"
+    },
+    {
+      "id": "pr",
+      "label": "Livy: Preface",
+      "url": "https://www.thelatinlibrary.com/livy/liv.pr.shtml"
+    },
+    {
+      "id": "l1",
+      "label": "Livy I",
+      "url": "https://www.thelatinlibrary.com/livy/liv.1.shtml"
+    },
+    {
+      "id": "l2",
+      "label": "Livy II",
+      "url": "https://www.thelatinlibrary.com/livy/liv.2.shtml"
+    },
+    {
+      "id": "r1",
+      "label": "Cicero: de Re Publica I",
+      "url": "https://www.thelatinlibrary.com/cicero/repub1.shtml"
+    },
+    {
+      "id": "r2",
+      "label": "Cicero: de Re Publica II",
+      "url": "https://www.thelatinlibrary.com/cicero/repub2.shtml"
+    },
+    {
+      "id": "r3",
+      "label": "Cicero: de Re Publica III",
+      "url": "https://www.thelatinlibrary.com/cicero/repub3.shtml"
+    },
+    {
+      "id": "r6",
+      "label": "Cicero: de Re Publica VI",
+      "url": "https://www.thelatinlibrary.com/cicero/repub6.shtml"
+    },
+    {
+      "id": "o",
+      "label": "Cicero: de Officiis I",
+      "url": "https://www.thelatinlibrary.com/cicero/off1.shtml"
+    },
+    {
+      "id": "a",
+      "label": "Augustine: De Civitate Dei Liber XIV",
+      "url": "https://www.thelatinlibrary.com/augustine/civ14.shtml"
+    },
+    {
+      "id": "a4",
+      "label": "Augustine: De Civitate Dei Liber IV",
+      "url": "https://www.thelatinlibrary.com/augustine/civ4.shtml"
+    },
+    {
+      "id": "isid",
+      "label": "Isidore: Etymologiae XVIII",
+      "url": "https://www.thelatinlibrary.com/isidore/18.shtml"
+    },
+    {
+      "id": "raffael",
+      "label": "Raffael · Die Schule von Athen (Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg"
+    }
+  ]
+}

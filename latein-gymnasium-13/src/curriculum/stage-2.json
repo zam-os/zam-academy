@@ -1,0 +1,1096 @@
+[
+  {
+    "id": "l13-volk",
+    "stage": "staat",
+    "title": "Wann wird eine Menge zum Volk?",
+    "skill": "Scipios Definition in Bedingungen zerlegen",
+    "bindings": [
+      "ga-1.2-01",
+      "ga-1.2-02",
+      "ga-1.2-03",
+      "ga-1.2-04",
+      "ga-1.2-06",
+      "ga-1.2-07",
+      "ea-1.2-01",
+      "ea-1.2-02",
+      "ea-1.2-03",
+      "ea-1.2-04",
+      "ea-1.2-06",
+      "ea-1.2-07",
+      "ea-1.2-13"
+    ],
+    "paragraphs": [
+      "In den fünfziger Jahren v. Chr. versetzt Cicero den Dialog ins Jahr 129 v. Chr. Scipio Aemilianus spricht mit Laelius und Freunden. Vor dem Hintergrund der Konflikte um die Gracchen fragt die Runde, was ein Gemeinwesen trägt.",
+      "Die sechs nur teilweise erhaltenen Bücher führen von Verfassungen und römischer Geschichte (I–II) über Gerechtigkeit und gesellschaftliche Ordnung (III–IV) zur politischen Führung und zum Traum Scipios (V–VI). Die Definition am Anfang liefert einen Prüfmaßstab für den ganzen Dialog."
+    ],
+    "material": "Est igitur, inquit Africanus, res publica res populi, populus autem non omnis hominum coetus quoquo modo congregatus, sed coetus multitudinis iuris consensu et utilitatis communione sociatus.",
+    "materialLabel": "Cicero, De re publica I, 39",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "r1",
+      "ga",
+      "ea"
+    ],
+    "diagram": {
+      "kind": "syntax",
+      "title": "Scipios Definition in Bedingungen zerlegen",
+      "caption": "Wähle einen Ausdruck und prüfe seine Funktion im Zusammenhang.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Grundbegriff",
+          "badge": "coetus",
+          "detail": "Die Menge ist der Ausgangspunkt, aber noch keine hinreichende Bedingung."
+        },
+        {
+          "id": "part-2",
+          "label": "erste Bindung",
+          "badge": "iuris consensu",
+          "detail": "Der erste Ablativ nennt eine Übereinstimmung im Recht."
+        },
+        {
+          "id": "part-3",
+          "label": "zweite Bindung",
+          "badge": "utilitatis communione",
+          "detail": "Der zweite Ablativ ergänzt die Teilhabe am gemeinsamen Nutzen."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Warum ist eine beliebige Menge bei Cicero noch kein populus?",
+      "answer": "Rechtskonsens und gemeinsamer Nutzen müssen sie verbinden.",
+      "wrong": [
+        "Alle müssen dasselbe Amt ausüben.",
+        "Sie braucht zwingend einen König."
+      ],
+      "hint": "Lies beide Ablative bei sociatus.",
+      "explanation": "Die Ablative consensu und communione legen gemeinsam fest, was die Menge verbindet."
+    },
+    "takeaway": "Nicht die Kopfzahl entscheidet, sondern die Verbindung durch gemeinsames Recht und gemeinsamen Nutzen.",
+    "workedExample": "Streiche gedanklich inquit Africanus: „Das Gemeinwesen ist also Sache des Volkes.“ Der folgende Satz definiert erst, wer dieses Volk ist.",
+    "practice": [
+      {
+        "prompt": "Welcher Genitiv bezeichnet in res publica res populi den Träger des Gemeinwesens?",
+        "answers": [
+          "populi"
+        ],
+        "hint": "Frage: Wessen Sache ist das Gemeinwesen?",
+        "feedback": "Populi ist der Genitiv Singular von populus."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "prompt": "Übersetze res publica res populi und nenne Scipios zwei Kriterien für populus.",
+        "model": "„Das Gemeinwesen ist Sache des Volkes.“ Ein Volk verbindet die Übereinstimmung im Recht mit der Gemeinschaft im Nutzen.",
+        "criteria": [
+          "res populi",
+          "Rechtskonsens",
+          "gemeinsamer Nutzen"
+        ]
+      },
+      "2": {
+        "prompt": "Prüfe eine wartende Menge und eine Stadt mit gemeinsamen Gerichten, deren Erträge nur einer Familie zufließen. Welcher Befund fehlt jeweils?",
+        "model": "Das Warten belegt weder Rechtskonsens noch einen dauerhaften gemeinsamen Nutzen. Die Gerichte der Stadt sprechen für eine Rechtsordnung. Der ausschließliche Vorteil einer Familie widerspricht aber der geforderten Teilhabe.",
+        "criteria": [
+          "Menge",
+          "Rechtsordnung",
+          "Nutznießer"
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Grundbegriff",
+          "before": "coetus",
+          "after": "",
+          "options": [
+            "Zusammenschluss",
+            "Einzelperson"
+          ],
+          "answer": "Zusammenschluss",
+          "explanation": "Die Menge ist der Ausgangspunkt, aber noch keine hinreichende Bedingung."
+        },
+        {
+          "label": "erste Bindung",
+          "before": "iuris consensu",
+          "after": "",
+          "options": [
+            "Rechtskonsens",
+            "gleicher Besitz"
+          ],
+          "answer": "Rechtskonsens",
+          "explanation": "Der erste Ablativ nennt eine Übereinstimmung im Recht."
+        },
+        {
+          "label": "zweite Bindung",
+          "before": "utilitatis communione",
+          "after": "",
+          "options": [
+            "gemeinsamer Nutzen",
+            "Alleinvorteil"
+          ],
+          "answer": "gemeinsamer Nutzen",
+          "explanation": "Der zweite Ablativ ergänzt die Teilhabe am gemeinsamen Nutzen."
+        }
+      ]
+    },
+    "translation": "Das Gemeinwesen ist also, sagte Africanus, Sache des Volkes. Ein Volk aber ist nicht jede irgendwie versammelte Menschengruppe, sondern der Zusammenschluss vieler, die durch Übereinstimmung im Recht und Teilhabe am gemeinsamen Nutzen verbunden sind."
+  },
+  {
+    "id": "l13-ursprung",
+    "stage": "staat",
+    "title": "Warum leben Menschen zusammen?",
+    "skill": "Naturanlage und Vertrag als Erklärungen vergleichen",
+    "bindings": [
+      "ga-1.2-01",
+      "ga-1.2-03",
+      "ga-1.2-07",
+      "ga-1.2-09",
+      "ga-1.2-12",
+      "ea-1.2-01",
+      "ea-1.2-03",
+      "ea-1.2-07",
+      "ea-1.2-09",
+      "ea-1.2-14"
+    ],
+    "paragraphs": [
+      "Das Gerundium coeundi fragt nach dem Grund des Zusammenkommens. Scipio gewichtet zwei Antworten: Menschen brauchen Schutz und sie suchen von Natur aus Gemeinschaft. Die zweite Erklärung hat für ihn Vorrang.",
+      "Aristoteles versteht den Menschen als von Natur aus politisches Wesen. Bei Hobbes begründen Menschen durch wechselseitige Vereinbarung eine gemeinsame Gewalt, um Unsicherheit zu entkommen. Ein Gedankenmodell zur Rechtfertigung von Herrschaft ist keine Chronik der ersten Stadt."
+    ],
+    "material": "eius autem prima causa coeundi est non tam inbecillitas quam naturalis quaedam hominum quasi congregatio",
+    "materialLabel": "Cicero, De re publica I, 39",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "r1",
+      "ga",
+      "ea",
+      "raffael"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Naturanlage und Vertrag als Erklärungen vergleichen",
+      "caption": "Wähle einen Ausdruck und prüfe seine Funktion im Zusammenhang.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Vorgang",
+          "badge": "coeundi",
+          "detail": "Der Genitiv erläutert causa und bezeichnet einen Vorgang."
+        },
+        {
+          "id": "part-2",
+          "label": "erster Grund",
+          "badge": "inbecillitas",
+          "detail": "Der erste Erklärungsansatz setzt bei der Bedürftigkeit an."
+        },
+        {
+          "id": "part-3",
+          "label": "zweiter Grund",
+          "badge": "naturalis",
+          "detail": "Das Adjektiv ordnet den Zusammenschluss der menschlichen Natur zu."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Welche Ursache des Zusammenlebens betont Scipio in De re publica I, 39?",
+      "answer": "Die natürliche Neigung zur Gemeinschaft.",
+      "wrong": [
+        "Ausschließlich die eigene Schwäche.",
+        "Einen Erlass des Senats."
+      ],
+      "hint": "Prüfe, was auf quam folgt.",
+      "explanation": "Quam leitet nach non tam den stärker gewichteten Grund ein: naturalis … congregatio."
+    },
+    "takeaway": "Übersetze non tam … quam als Gewichtung und prüfe, welche Erklärung den Vorrang hat.",
+    "workedExample": "Vergleiche non inbecillitas („nicht Schwäche“) mit non tam inbecillitas („nicht so sehr Schwäche“). Erst tam lässt den ersten Grund gelten und kündigt die Gewichtung an.",
+    "practice": [
+      {
+        "prompt": "Gib das lateinische Adjektiv für „natürlich“ aus dem Text an.",
+        "answers": [
+          "naturalis"
+        ],
+        "hint": "Suche die genaue Form im lateinischen Material.",
+        "feedback": "Richtig: naturalis."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "prompt": "Übersetze non tam inbecillitas quam naturalis … congregatio und erkläre die Abstufung.",
+        "model": "„Nicht so sehr Schwäche als vielmehr ein natürlicher Zusammenschluss.“ Die Schwäche wird zurückgestuft, nicht ausgeschlossen.",
+        "criteria": [
+          "erster Grund",
+          "zweiter Grund",
+          "Gewichtung"
+        ]
+      },
+      "2": {
+        "prompt": "Erkläre an einer sicheren, wohlhabenden Insel, was Scipio und Hobbes unterschiedlich fragen würden. Ziehe Aristoteles als Vergleich heran.",
+        "model": "Scipio könnte auch ohne Mangel eine Gemeinschaft erwarten, ähnlich wie Aristoteles. Hobbes würde fragen, welche gemeinsame Gewalt die Sicherheit dauerhaft garantiert. Der Fall trennt den Wunsch nach Gemeinschaft von der Begründung verbindlicher Herrschaft.",
+        "criteria": [
+          "Gedankenexperiment",
+          "Vergleich",
+          "Erklärungsebene"
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Vorgang",
+          "before": "coeundi",
+          "after": "",
+          "options": [
+            "des Zusammenkommens",
+            "des Fortgehens"
+          ],
+          "answer": "des Zusammenkommens",
+          "explanation": "Der Genitiv erläutert causa und bezeichnet einen Vorgang."
+        },
+        {
+          "label": "erster Grund",
+          "before": "inbecillitas",
+          "after": "",
+          "options": [
+            "Schwäche",
+            "Gemeinsinn"
+          ],
+          "answer": "Schwäche",
+          "explanation": "Der erste Erklärungsansatz setzt bei der Bedürftigkeit an."
+        },
+        {
+          "label": "zweiter Grund",
+          "before": "naturalis",
+          "after": "",
+          "options": [
+            "Anlage",
+            "Gesetzeszwang"
+          ],
+          "answer": "Anlage",
+          "explanation": "Das Adjektiv ordnet den Zusammenschluss der menschlichen Natur zu."
+        }
+      ]
+    },
+    "art": "raffael-athen",
+    "relatedText": {
+      "language": "de",
+      "label": "Bildimpuls zur Rezeption",
+      "text": "Raffael stellt Aristoteles neben Platon ins Zentrum. Vergleiche die waagerechte Hand des Aristoteles mit Platons Fingerzeig nach oben. Warum ist das Bild eine Deutung der Renaissance und kein Beleg für Aristoteles’ Wortlaut?"
+    },
+    "translation": "Der erste Grund für diesen Zusammenschluss ist aber nicht so sehr die Schwäche als vielmehr eine Art natürlicher Geselligkeit der Menschen."
+  },
+  {
+    "id": "l13-formen",
+    "stage": "staat",
+    "title": "Wer entscheidet zuletzt?",
+    "skill": "Grundformen und Entartungen unterscheiden",
+    "bindings": [
+      "ga-1.2-02",
+      "ga-1.2-07",
+      "ea-1.2-02",
+      "ea-1.2-07"
+    ],
+    "paragraphs": [
+      "Frage zuerst, bei wem die oberste Entscheidung liegt: bei einem, bei ausgewählten Wenigen oder beim Volk. Erst danach prüfst du, ob die Herrschenden die gemeinsame Sache wahren. Auch eine Monarchie kann für Scipio res publica sein.",
+      "Eine Königsherrschaft kann zur Tyrannis werden, die Herrschaft der Besten zur Herrschaft einer Clique, Volksherrschaft zur Willkür der Menge. In einem Kreislaufmodell kann der Ruf nach Ordnung wieder einen Einzelnen stärken. Das ist keine Vorhersage für jeden Staat."
+    ],
+    "material": "cum penes unum est omnium summa rerum, regem illum unum vocamus […] cum autem est penes delectos, tum illa civitas optimatium arbitrio regi dicitur.",
+    "materialLabel": "Cicero, De re publica I, 42",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "r1",
+      "ga",
+      "ea"
+    ],
+    "diagram": {
+      "kind": "flow",
+      "title": "Grundformen und Entartungen unterscheiden",
+      "caption": "Wähle einen Ausdruck und prüfe seine Funktion im Zusammenhang.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Machtträger",
+          "badge": "unum",
+          "detail": "Der Akkusativ Singular nach penes nennt den Einzelnen."
+        },
+        {
+          "id": "part-2",
+          "label": "Personenkreis",
+          "badge": "delectos",
+          "detail": "Das Partizip nennt eine ausgewählte Gruppe, nicht das genaue Auswahlverfahren."
+        },
+        {
+          "id": "part-3",
+          "label": "Befugnis",
+          "badge": "arbitrio",
+          "detail": "Der Ablativ erklärt, nach wessen Ermessen regiert wird."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Wann kippt bei Cicero ein Königtum in Tyrannis?",
+      "answer": "Wenn der Einzelne zum eigenen Vorteil willkürlich herrscht.",
+      "wrong": [
+        "Sobald nur einer die oberste Gewalt hat.",
+        "Sobald der Senat berät."
+      ],
+      "hint": "Trenne Herrscherzahl und Gemeinwohl.",
+      "explanation": "Alleinherrschaft benennt zunächst nur die Verteilung der Macht. Erst ihr Missbrauch macht sie tyrannisch."
+    },
+    "takeaway": "Unterscheide die Zahl der Herrschenden vom Zweck ihrer Herrschaft.",
+    "workedExample": "Penes unum bedeutet „in der Hand eines Einzelnen“. Erst ein weiterer Befund, etwa dass er nur dem eigenen Vorteil dient, rechtfertigt das Urteil „Tyrann“.",
+    "practice": [
+      {
+        "prompt": "Welches Wort steht für „König“ im Akkusativ?",
+        "answers": [
+          "regem"
+        ],
+        "hint": "Suche die genaue Form im lateinischen Material.",
+        "feedback": "Richtig: regem."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "prompt": "Übersetze cum penes unum est omnium summa rerum und benenne die Staatsform bei einem gerechten Herrscher.",
+        "model": "„Wenn die oberste Gewalt über alles bei einem liegt“: Dient er der gemeinsamen Sache, liegt ein Königtum vor.",
+        "criteria": [
+          "Ort der Entscheidung",
+          "Träger der Macht",
+          "Gemeinwohl"
+        ]
+      },
+      "2": {
+        "prompt": "Entwickle aus der Willkür einer Mehrheit einen möglichen Verfassungswechsel. Begründe, wo eine unabhängige Instanz ihn unterbrechen könnte.",
+        "model": "Unterlegene suchen Schutz bei einem Einzelnen. Er kann die neu gewonnene Macht dauerhaft an sich ziehen. Ein Gericht, das Minderheitenrechte gegen die Mehrheit durchsetzt, könnte den Wunsch nach einem persönlichen Retter abschwächen.",
+        "criteria": [
+          "Auslöser",
+          "Folge",
+          "Gegenmittel"
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Machtträger",
+          "before": "unum",
+          "after": "",
+          "options": [
+            "einer",
+            "alle"
+          ],
+          "answer": "einer",
+          "explanation": "Der Akkusativ Singular nach penes nennt den Einzelnen."
+        },
+        {
+          "label": "Personenkreis",
+          "before": "delectos",
+          "after": "",
+          "options": [
+            "Ausgewählte",
+            "Losverfahren"
+          ],
+          "answer": "Ausgewählte",
+          "explanation": "Das Partizip nennt eine ausgewählte Gruppe, nicht das genaue Auswahlverfahren."
+        },
+        {
+          "label": "Befugnis",
+          "before": "arbitrio",
+          "after": "",
+          "options": [
+            "Entscheidung",
+            "Abstammung"
+          ],
+          "answer": "Entscheidung",
+          "explanation": "Der Ablativ erklärt, nach wessen Ermessen regiert wird."
+        }
+      ]
+    },
+    "translation": "Wenn die oberste Gewalt über alles bei einem liegt, nennen wir diesen einen König. […] Liegt sie aber bei Ausgewählten, dann sagt man, jenes Gemeinwesen werde nach dem Ermessen der Besten regiert."
+  },
+  {
+    "id": "l13-mischung",
+    "stage": "staat",
+    "title": "Roms gemischte Verfassung",
+    "skill": "Institutionen und ihre Grenzen beurteilen",
+    "bindings": [
+      "ga-1.2-02",
+      "ga-1.2-04",
+      "ga-1.2-05",
+      "ga-1.2-07",
+      "ga-1.2-08",
+      "ga-1.2-09",
+      "ga-1.2-12",
+      "ea-1.2-02",
+      "ea-1.2-04",
+      "ea-1.2-05",
+      "ea-1.2-07",
+      "ea-1.2-08",
+      "ea-1.2-09",
+      "ea-1.2-14"
+    ],
+    "paragraphs": [
+      "Scipio bevorzugt eine Mischung. Konsuln stehen für Leitung, der Senat für die dauerhafte Beratung der Führungsschicht, Volksversammlungen für Wahlen und Beschlüsse. Polybios betont ihre wechselseitige Abhängigkeit. Frauen und Versklavte waren von der Abstimmung ausgeschlossen.",
+      "In Buch II beruft sich Scipio auf Cato: Viele Generationen gestalteten Rom. Im Prinzipat blieben Senat und Magistrate sichtbar, aber der Princeps bündelte entscheidende Befugnisse. Die Namen der Organe allein verraten also nicht, wer tatsächlich entscheidet."
+    ],
+    "material": "quartum quoddam genus rei publicae maxime probandum esse sentio […] nostra autem res publica non unius esset ingenio sed multorum",
+    "materialLabel": "Cicero, De re publica I, 45 und II, 2",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "r1",
+      "r2",
+      "ga",
+      "ea"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Institutionen und ihre Grenzen beurteilen",
+      "caption": "Wähle einen Ausdruck und prüfe seine Funktion im Zusammenhang.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Spitzenamt",
+          "badge": "consules",
+          "detail": "Zwei Konsuln teilten das auf ein Jahr begrenzte Spitzenamt."
+        },
+        {
+          "id": "part-2",
+          "label": "Gremium",
+          "badge": "senatus",
+          "detail": "Erfahrung und Ansehen verliehen den Beschlüssen des Senats Gewicht."
+        },
+        {
+          "id": "part-3",
+          "label": "Versammlung",
+          "badge": "comitia",
+          "detail": "Bürger stimmten in gegliederten Versammlungen ab, nicht mit gleichem Stimmgewicht."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Was meint Scipios vierte Verfassungsform?",
+      "answer": "Eine Verbindung der drei Grundformen.",
+      "wrong": [
+        "Ein viertes erbliches Amt.",
+        "Einen regelmäßigen Wechsel der Könige."
+      ],
+      "hint": "Unterscheide gleichzeitige Verbindung und zeitliche Abfolge.",
+      "explanation": "Scipio will die Prinzipien der Leitung durch einen, wenige und viele gleichzeitig verbinden."
+    },
+    "takeaway": "Untersuche bei einer Mischverfassung, wie die Organe einander begrenzen und wer mitwirken darf.",
+    "workedExample": "„Nicht durch die Begabung eines Einzelnen, sondern vieler“: Ergänze bei multorum das gemeinsame Bezugswort ingenio. Historische Vielfalt und institutionelle Mischung sind verwandte, aber verschiedene Argumente.",
+    "practice": [
+      {
+        "prompt": "Welches Wort steht im Gegensatz zu unius?",
+        "answers": [
+          "multorum"
+        ],
+        "hint": "Suche die genaue Form im lateinischen Material.",
+        "feedback": "Richtig: multorum."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "prompt": "Übersetze quartum quoddam genus rei publicae maxime probandum esse sentio und erkläre quartum.",
+        "model": "„Ich meine, dass eine gewisse vierte Staatsform am meisten zu billigen ist.“ Sie verbindet monarchische, aristokratische und demokratische Elemente.",
+        "criteria": [
+          "persönliches Urteil",
+          "Wertung durch probandum",
+          "drei Grundformen"
+        ]
+      },
+      "2": {
+        "prompt": "Entwirf für eine Schülervertretung eine Mischung aus Leitung, Rat und Vollversammlung. Prüfe den Vergleich mit Rom und der heutigen Gewaltenteilung.",
+        "model": "Eine gewählte Leitung setzt Beschlüsse um, ein Rat bereitet sie vor, die Vollversammlung entscheidet Grundfragen. Anders als in Rom sollen alle gleich abstimmen. Eine unabhängige Rechtsprechung fehlt, daher ist dies keine vollständige moderne Gewaltenteilung.",
+        "criteria": [
+          "Zuständigkeiten",
+          "Teilhabe",
+          "Grenze des Vergleichs"
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Spitzenamt",
+          "before": "consules",
+          "after": "",
+          "options": [
+            "Leitung",
+            "Volksversammlung"
+          ],
+          "answer": "Leitung",
+          "explanation": "Zwei Konsuln teilten das auf ein Jahr begrenzte Spitzenamt."
+        },
+        {
+          "label": "Gremium",
+          "before": "senatus",
+          "after": "",
+          "options": [
+            "Beratung",
+            "Volkswahl"
+          ],
+          "answer": "Beratung",
+          "explanation": "Erfahrung und Ansehen verliehen den Beschlüssen des Senats Gewicht."
+        },
+        {
+          "label": "Versammlung",
+          "before": "comitia",
+          "after": "",
+          "options": [
+            "Abstimmung",
+            "Einzelbefehl"
+          ],
+          "answer": "Abstimmung",
+          "explanation": "Bürger stimmten in gegliederten Versammlungen ab, nicht mit gleichem Stimmgewicht."
+        }
+      ]
+    },
+    "translation": "Ich meine, dass eine gewisse vierte Staatsform am meisten zu billigen ist. […] Unser Gemeinwesen aber sei nicht durch die Begabung eines Einzelnen, sondern vieler entstanden."
+  },
+  {
+    "id": "l13-recht",
+    "stage": "staat",
+    "title": "Was heißt bellum iustum?",
+    "skill": "Grund, Verfahren und Ziel bei Cicero prüfen",
+    "bindings": [
+      "ga-1.2-01",
+      "ga-1.2-02",
+      "ga-1.2-03",
+      "ga-1.2-04",
+      "ga-1.2-10",
+      "ea-1.2-01",
+      "ea-1.2-02",
+      "ea-1.2-03",
+      "ea-1.2-04",
+      "ea-1.2-10"
+    ],
+    "paragraphs": [
+      "Das erste Zitat ist über Isidor überliefert. Cicero nennt im Fragment Vergeltung für Unrecht oder Abwehr als Gründe. In De officiis verlangt er als Ziel Frieden ohne Unrecht und nennt im Anschluss unter anderem die vorherige Forderung nach Wiedergutmachung und die förmliche Erklärung.",
+      "Die Schrift über Pflichten richtet sich an Ciceros Sohn Marcus. Anders als im Staatsdialog ist hier der praktische Rat zentral. Vergleiche kritisch: Heutiges Völkerrecht geht vom Gewaltverbot der UN-Charta aus. Antike Vergeltung ist nicht dasselbe wie das Recht auf Selbstverteidigung."
+    ],
+    "material": "Illa iniusta bella sunt quae sunt sine causa suscepta. […] Quare suscipienda quidem bella sunt ob eam causam, ut sine iniuria in pace vivatur",
+    "materialLabel": "Cicero, De re publica III, 35 bei Isidor, Etymologiae XVIII, 1, und De officiis I, 35",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "isid",
+      "o",
+      "ga",
+      "ea"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Grund, Verfahren und Ziel bei Cicero prüfen",
+      "caption": "Wähle einen Ausdruck und prüfe seine Funktion im Zusammenhang.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Kriterium",
+          "badge": "sine causa",
+          "detail": "Die erste Aussage verwirft ein Handeln ohne Grund."
+        },
+        {
+          "id": "part-2",
+          "label": "Satzanschluss",
+          "badge": "ut",
+          "detail": "Ob eam causam weist voraus auf den Zielsatz."
+        },
+        {
+          "id": "part-3",
+          "label": "Friedensbedingung",
+          "badge": "sine iniuria",
+          "detail": "Der Frieden muss eine qualitative Bedingung erfüllen."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Welches Ziel nennt Cicero in De officiis I, 35 für ein bellum iustum?",
+      "answer": "Ein Leben in Frieden ohne Unrecht.",
+      "wrong": [
+        "Eine dauerhafte Vorherrschaft.",
+        "Die bloße Einhaltung einer Form."
+      ],
+      "hint": "Lies den Satz nach ut.",
+      "explanation": "Ut leitet das Ziel ein, und sine iniuria bestimmt die Qualität des Friedens."
+    },
+    "takeaway": "Prüfe behaupteten Grund, rechtliches Verfahren und angestrebten Frieden getrennt.",
+    "workedExample": "Ut … vivatur ist unpersönlich: „damit man in Frieden ohne Unrecht lebt“. Das genannte Ziel ist kein Beweis dafür, dass die Handelnden es wirklich verfolgen.",
+    "practice": [
+      {
+        "prompt": "Welches lateinische Substantiv steht nach sine im zweiten Auszug?",
+        "answers": [
+          "iniuria"
+        ],
+        "hint": "Suche die genaue Form im lateinischen Material.",
+        "feedback": "Richtig: iniuria."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "prompt": "Übersetze Illa iniusta bella sunt quae sunt sine causa suscepta und nenne die Grenze der Aussage.",
+        "model": "„Ungerecht sind jene Kriege, die ohne Grund begonnen wurden.“ Daraus folgt nicht, dass jeder behauptete Grund bereits genügt.",
+        "criteria": [
+          "Relativsatz",
+          "fehlender Grund",
+          "Grenze des Schlusses"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Regierung rechtfertigt Vorherrschaft mit künftigem Frieden. Prüfe diese Aussage an beiden Stellen und grenze sie von heutigem Recht ab.",
+        "model": "Das Friedensversprechen belegt weder einen tragfähigen Grund noch Frieden ohne Unrecht für die Betroffenen. Auch eine förmliche Erklärung genügt nicht. Nach der UN-Charta ist Vorherrschaft kein eigenständiger Ausnahmegrund vom Gewaltverbot.",
+        "criteria": [
+          "Beleg aus dem Fragment",
+          "Zielprüfung",
+          "heutiger Maßstab"
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Kriterium",
+          "before": "sine causa",
+          "after": "",
+          "options": [
+            "fehlender Grund",
+            "fehlender Erfolg"
+          ],
+          "answer": "fehlender Grund",
+          "explanation": "Die erste Aussage verwirft ein Handeln ohne Grund."
+        },
+        {
+          "label": "Satzanschluss",
+          "before": "ut",
+          "after": "",
+          "options": [
+            "Zweck",
+            "Zeitpunkt"
+          ],
+          "answer": "Zweck",
+          "explanation": "Ob eam causam weist voraus auf den Zielsatz."
+        },
+        {
+          "label": "Friedensbedingung",
+          "before": "sine iniuria",
+          "after": "",
+          "options": [
+            "ohne Unrecht",
+            "ohne Widerspruch"
+          ],
+          "answer": "ohne Unrecht",
+          "explanation": "Der Frieden muss eine qualitative Bedingung erfüllen."
+        }
+      ]
+    },
+    "translation": "Ungerecht sind jene Kriege, die ohne Grund begonnen wurden. […] Deshalb darf man Kriege nur mit dem Ziel beginnen, dass man in Frieden ohne Unrecht leben kann."
+  },
+  {
+    "id": "l13-einsatz",
+    "stage": "staat",
+    "title": "Genügt es, gut zu sein?",
+    "skill": "Ciceros Engagement an seinem eigenen Anspruch messen",
+    "bindings": [
+      "ga-1.2-06",
+      "ga-1.2-11",
+      "ea-1.2-06",
+      "ea-1.2-11",
+      "ea-1.2-12"
+    ],
+    "paragraphs": [
+      "Im Vorwort widerspricht Cicero dem Rückzug aus der Politik. Der Schluss des Werks gibt dem Dienst am Gemeinwesen ein kosmisches Bild: Im Traum erfährt der jüngere Scipio vom älteren Africanus, dass Bewahrer des Vaterlands einen Platz im Himmel erhalten.",
+      "Als Konsul ließ Cicero 63 v. Chr. Beteiligte an der Catilinarischen Verschwörung ohne ordentliches Gerichtsverfahren hinrichten. Die Entscheidung blieb umstritten und trug zu seinem Exil bei. Unterscheide die behauptete Rettung des Staates vom Schutz der Rechte Einzelner."
+    ],
+    "material": "virtus in usu sui tota posita est […] omnibus, qui patriam conservaverint, adiuverint, auxerint, certum esse in caelo definitum locum",
+    "materialLabel": "Cicero, De re publica I, 2 und VI, 13",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "r1",
+      "r6",
+      "ga",
+      "ea"
+    ],
+    "diagram": {
+      "kind": "flow",
+      "title": "Ciceros Engagement an seinem eigenen Anspruch messen",
+      "caption": "Wähle einen Ausdruck und prüfe seine Funktion im Zusammenhang.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Wertbegriff",
+          "badge": "virtus",
+          "detail": "Die Qualität der Person steht am Satzanfang."
+        },
+        {
+          "id": "part-2",
+          "label": "Bewährung",
+          "badge": "usus",
+          "detail": "Die Präpositionalgruppe lokalisiert die Tugend im Handeln."
+        },
+        {
+          "id": "part-3",
+          "label": "Empfängerkreis",
+          "badge": "omnibus",
+          "detail": "Der Relativsatz grenzt die Empfänger nach dem Dienst ein, nicht nach dem Amt."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Welche Funktion hat der himmlische Ort im Somnium Scipionis?",
+      "answer": "Er gibt dem Dienst am Gemeinwesen eine überirdische Anerkennung.",
+      "wrong": [
+        "Er belohnt jede beliebige Amtsübernahme.",
+        "Er ersetzt politisches Handeln durch Betrachtung."
+      ],
+      "hint": "Beachte die drei Verben zu patriam.",
+      "explanation": "Der verheißene Ort gilt denen, die dem Vaterland geholfen haben. Das Amt allein reicht nicht."
+    },
+    "takeaway": "Politischer Einsatz braucht einen Maßstab, der auch für die Mittel gilt.",
+    "workedExample": "Tota stimmt mit virtus überein. „Tugend besteht ganz in ihrer Ausübung“ schließt die Vorstellung aus, bloßes Wissen genüge.",
+    "practice": [
+      {
+        "prompt": "Welches Wort stimmt hier mit virtus überein und bedeutet „ganz“?",
+        "answers": [
+          "tota"
+        ],
+        "hint": "Suche die genaue Form im lateinischen Material.",
+        "feedback": "Richtig: tota."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "prompt": "Übersetze virtus in usu sui tota posita est und erläutere sui.",
+        "model": "„Tugend besteht ganz in ihrer Ausübung.“ Sui bezieht sich auf virtus: Es geht darum, die Tugend selbst zu praktizieren.",
+        "criteria": [
+          "Bedeutung von tota",
+          "Bezug von sui",
+          "Praxis statt Besitz"
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile Ciceros Konsulatsentscheidung aus Sicht eines Verteidigers und einer Kritikerin. Formuliere eine Regel für heutiges Engagement.",
+        "model": "Ein Verteidiger betont die Gefahr für die Republik. Eine Kritikerin verweist auf das fehlende Verfahren. Für mich gehört zum Einsatz für die Gemeinschaft, dass gerade in einer Krise unabhängige Kontrolle möglich bleibt.",
+        "criteria": [
+          "Kontext",
+          "Gegenargument",
+          "eigene Regel"
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Wertbegriff",
+          "before": "virtus",
+          "after": "",
+          "options": [
+            "Tüchtigkeit",
+            "Ruhm"
+          ],
+          "answer": "Tüchtigkeit",
+          "explanation": "Die Qualität der Person steht am Satzanfang."
+        },
+        {
+          "label": "Bewährung",
+          "before": "usus",
+          "after": "",
+          "options": [
+            "Ausübung",
+            "Besitz"
+          ],
+          "answer": "Ausübung",
+          "explanation": "Die Präpositionalgruppe lokalisiert die Tugend im Handeln."
+        },
+        {
+          "label": "Empfängerkreis",
+          "before": "omnibus",
+          "after": "",
+          "options": [
+            "allen Bewahrern",
+            "nur Konsuln"
+          ],
+          "answer": "allen Bewahrern",
+          "explanation": "Der Relativsatz grenzt die Empfänger nach dem Dienst ein, nicht nach dem Amt."
+        }
+      ]
+    },
+    "translation": "Tugend besteht ganz in ihrer Ausübung. […] Allen, die das Vaterland bewahrt, unterstützt und vergrößert haben, sei im Himmel ein bestimmter Platz zugewiesen."
+  },
+  {
+    "id": "l13-amt",
+    "stage": "staat",
+    "title": "Wem dient ein Amt?",
+    "skill": "Gerechtigkeit und Eigeninteresse im Dialog prüfen",
+    "bindings": [
+      "ea-1.2-01",
+      "ea-1.2-02",
+      "ea-1.2-03",
+      "ea-1.2-04",
+      "ea-1.2-08",
+      "ea-1.2-11",
+      "ea-1.2-12",
+      "ea-3-01"
+    ],
+    "paragraphs": [
+      "Philus übernimmt im Staatsdialog die Gegenposition zur Gerechtigkeit, die Laelius verteidigt. Seine zugespitzte Alternative lautet: ungerecht herrschen oder gerecht dienen. Die Rede ist ein Prüfstein für den Dialog, nicht ohne Weiteres Ciceros Bekenntnis.",
+      "In De officiis vergleicht Cicero die Staatsführung mit einer Vormundschaft. Der Wechsel von qui zu quibus unterscheidet Schutzbefohlene und Verantwortliche. Im Traum ermahnt Scipios Vater Paullus seinen Sohn. Achte darauf, wie er neben der Gerechtigkeit die Pflicht gegenüber dem Vaterland hervorhebt."
+    ],
+    "material": "nulla est tam stulta civitas, quae non iniuste imperare malit quam servire iuste. […] Ut enim tutela, sic procuratio rei publicae ad eorum utilitatem, qui commissi sunt, non ad eorum, quibus commissa est, gerenda est. […] iustitiam cole et pietatem, quae cum magna in parentibus et propinquis tum in patria maxima est",
+    "materialLabel": "Cicero, De re publica III, 28 (Philus), De officiis I, 85 und De re publica VI, 16 (Paullus)",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "r3",
+      "o",
+      "r6",
+      "ea"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Gerechtigkeit und Eigeninteresse im Dialog prüfen",
+      "caption": "Wähle einen Ausdruck und prüfe seine Funktion im Zusammenhang.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Entscheidung",
+          "badge": "malit",
+          "detail": "Malle stellt zwei Handlungsweisen zur Wahl."
+        },
+        {
+          "id": "part-2",
+          "label": "erste Gruppe",
+          "badge": "qui commissi sunt",
+          "detail": "Der Nominativ Plural bezeichnet die Menschen, die anderen anvertraut sind."
+        },
+        {
+          "id": "part-3",
+          "label": "zweite Gruppe",
+          "badge": "quibus",
+          "detail": "Der Dativ bezeichnet diejenigen, denen die Führung anvertraut wurde."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Warum ist Philus’ Rede gegen die Gerechtigkeit keine direkte Lehrmeinung Ciceros?",
+      "answer": "Philus übernimmt eine argumentative Gegenrolle.",
+      "wrong": [
+        "Philus spricht im Traum des Scipio.",
+        "Philus ist der Adressat von De officiis."
+      ],
+      "hint": "Beachte die Rollenverteilung im Dialog.",
+      "explanation": "Im Dialog wird ein Argument erprobt. Die Gegenrede des Laelius gehört zur Auswertung dazu."
+    },
+    "takeaway": "Prüfe, wer spricht und wem der Nutzen einer politischen Entscheidung zufließt.",
+    "workedExample": "Iniuste imperare und servire iuste spiegeln die Folge Adverb und Infinitiv. Der Chiasmus macht den Gegensatz einprägsam, verdeckt aber die Möglichkeit gerechter Leitung.",
+    "practice": [
+      {
+        "prompt": "Mit welchem lateinischen Wort bezeichnet Cicero im Vergleich die Vormundschaft?",
+        "answers": [
+          "tutela"
+        ],
+        "hint": "Suche die genaue Form im lateinischen Material.",
+        "feedback": "Richtig: tutela."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "prompt": "Übersetze iniuste imperare … quam servire iuste im Zusammenhang mit malit und bestimme die Wortfigur.",
+        "model": "„Lieber ungerecht herrschen als gerecht dienen.“ Adverb, Infinitiv, Infinitiv, Adverb bilden einen Chiasmus.",
+        "criteria": [
+          "Bedeutung von malit",
+          "Gegensatz",
+          "spiegelnde Wortfolge"
+        ]
+      },
+      "2": {
+        "prompt": "Prüfe mit dem Vormundschaftsvergleich und dem Traum Scipios, ob eine erfolgreiche Regierung nur die eigene Anhängerschaft fördern darf. Wähle ein weiteres Kriterium.",
+        "model": "Die Vormundschaft gilt den Anvertrauten. Paullus fordert neben der Bindung ans Vaterland ausdrücklich Gerechtigkeit (iustitiam cole). Mein Kriterium ist gleicher Zugang: Eine Regierung darf öffentliche Leistungen nicht von politischer Treue abhängig machen.",
+        "criteria": [
+          "Analogie",
+          "Traumbezug",
+          "eigenes Kriterium"
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Entscheidung",
+          "before": "malit",
+          "after": "",
+          "options": [
+            "bevorzugt",
+            "verbietet"
+          ],
+          "answer": "bevorzugt",
+          "explanation": "Malle stellt zwei Handlungsweisen zur Wahl."
+        },
+        {
+          "label": "erste Gruppe",
+          "before": "qui commissi sunt",
+          "after": "",
+          "options": [
+            "Anvertraute",
+            "Amtsträger"
+          ],
+          "answer": "Anvertraute",
+          "explanation": "Der Nominativ Plural bezeichnet die Menschen, die anderen anvertraut sind."
+        },
+        {
+          "label": "zweite Gruppe",
+          "before": "quibus",
+          "after": "",
+          "options": [
+            "Verantwortliche",
+            "Schutzbefohlene"
+          ],
+          "answer": "Verantwortliche",
+          "explanation": "Der Dativ bezeichnet diejenigen, denen die Führung anvertraut wurde."
+        }
+      ]
+    },
+    "elevated": true,
+    "translation": "Kein Staat ist so töricht, dass er nicht lieber ungerecht herrschen als gerecht dienen wollte. […] Wie eine Vormundschaft ist die Leitung des Gemeinwesens zum Nutzen derer zu führen, die anvertraut wurden, nicht derer, denen sie anvertraut wurde. […] Pflege Gerechtigkeit und Pflichtbewusstsein. Letzteres ist schon gegenüber Eltern und Verwandten groß, gegenüber dem Vaterland aber am größten."
+  },
+  {
+    "id": "l13-liebe",
+    "stage": "staat",
+    "title": "Was hält zwei civitates zusammen?",
+    "skill": "Augustinus mit Ciceros Volksbegriff vergleichen",
+    "bindings": [
+      "ea-1.2-01",
+      "ea-1.2-02",
+      "ea-1.2-03",
+      "ea-1.2-04",
+      "ea-1.2-08",
+      "ea-1.2-09",
+      "ea-1.2-13",
+      "ea-1.2-14",
+      "ea-3-01"
+    ],
+    "paragraphs": [
+      "Nach der Plünderung Roms 410 n. Chr. setzt sich Augustinus mit der Frage auseinander, ob Roms Schicksal gegen das Christentum spreche. Zwei Grundrichtungen der Liebe bestimmen seine Gemeinschaften. Sie sind in der Geschichte vermischt und nicht einfach mit Staat und Kirche identisch.",
+      "Selbstliebe bis zur Verachtung Gottes steht Gottesliebe bis zur Zurückstellung des eigenen Ichs gegenüber. Während Scipio Rechtskonsens und Nutzen prüft, fragt Augustinus auch nach dem letzten Ziel. Seine Frage nach den Räuberbanden trennt organisierte Macht von Gerechtigkeit."
+    ],
+    "material": "Fecerunt itaque ciuitates duas amores duo, terrenam scilicet amor sui usque ad contemptum Dei, caelestem uero amor Dei usque ad contemptum sui. […] Remota itaque iustitia quid sunt regna nisi magna latrocinia?",
+    "materialLabel": "Augustinus, De civitate Dei XIV, 28 und IV, 4",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "a",
+      "a4",
+      "ea"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Augustinus mit Ciceros Volksbegriff vergleichen",
+      "caption": "Wähle einen Ausdruck und prüfe seine Funktion im Zusammenhang.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Satzglied",
+          "badge": "ciuitates duas",
+          "detail": "Duas markiert eindeutig den Akkusativ Plural."
+        },
+        {
+          "id": "part-2",
+          "label": "Ausrichtung",
+          "badge": "amor sui",
+          "detail": "Der Genitiv bezeichnet hier das Ziel der Liebe."
+        },
+        {
+          "id": "part-3",
+          "label": "Voraussetzung",
+          "badge": "remota iustitia",
+          "detail": "Der Ablativus absolutus setzt versuchsweise die Gerechtigkeit außer Kraft."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Wodurch unterscheiden sich die beiden civitates in De civitate Dei XIV, 28?",
+      "answer": "Durch die Ausrichtung der Liebe.",
+      "wrong": [
+        "Durch römisches oder fremdes Bürgerrecht.",
+        "Durch die Größe ihres Territoriums."
+      ],
+      "hint": "Suche das Subjekt von fecerunt.",
+      "explanation": "Amores duo ist das Subjekt: Zwei verschiedene Ausrichtungen der Liebe begründen die Gemeinschaften."
+    },
+    "takeaway": "Die civitates unterscheiden sich durch die Ausrichtung der Liebe, nicht durch politische Grenzen.",
+    "workedExample": "Amores duo ist trotz der Endstellung Subjekt. „Zwei Arten der Liebe schufen also zwei Gemeinschaften.“ Die Wiederholung der Zweizahl bereitet die parallelen Ergänzungen vor.",
+    "practice": [
+      {
+        "prompt": "Welches lateinische Zahlwort gehört zu amores?",
+        "answers": [
+          "duo"
+        ],
+        "hint": "Suche die genaue Form im lateinischen Material.",
+        "feedback": "Richtig: duo."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "prompt": "Übersetze Remota itaque iustitia quid sunt regna nisi magna latrocinia und erkläre die Frageform.",
+        "model": "„Was sind also Reiche ohne Gerechtigkeit anderes als große Räuberbanden?“ Die rhetorische Frage legt die Gleichsetzung nahe und bestreitet, dass Größe allein legitimiert.",
+        "criteria": [
+          "Ablativus absolutus",
+          "rhetorische Frage",
+          "Machtkritik"
+        ]
+      },
+      "2": {
+        "prompt": "Vergleiche einen gut organisierten Unrechtsstaat aus Scipios und Augustinus’ Perspektive. Begründe, warum das Etikett „irdisch“ allein nicht genügt.",
+        "model": "Bei Scipio wären Rechtskonsens und gemeinsamer Nutzen zu prüfen, nicht nur die Verwaltung. Augustinus fragt nach Gerechtigkeit und letzter Liebe. Da beide Gemeinschaften geschichtlich vermischt sind, weist ein Pass niemanden eindeutig einer civitas zu.",
+        "criteria": [
+          "Rechtskriterium",
+          "Liebesrichtung",
+          "keine Gleichsetzung"
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Satzglied",
+          "before": "ciuitates duas",
+          "after": "",
+          "options": [
+            "Objekt",
+            "Subjekt"
+          ],
+          "answer": "Objekt",
+          "explanation": "Duas markiert eindeutig den Akkusativ Plural."
+        },
+        {
+          "label": "Ausrichtung",
+          "before": "amor sui",
+          "after": "",
+          "options": [
+            "Selbstliebe",
+            "Fremdherrschaft"
+          ],
+          "answer": "Selbstliebe",
+          "explanation": "Der Genitiv bezeichnet hier das Ziel der Liebe."
+        },
+        {
+          "label": "Voraussetzung",
+          "before": "remota iustitia",
+          "after": "",
+          "options": [
+            "ohne Gerechtigkeit",
+            "durch Gerechtigkeit"
+          ],
+          "answer": "ohne Gerechtigkeit",
+          "explanation": "Der Ablativus absolutus setzt versuchsweise die Gerechtigkeit außer Kraft."
+        }
+      ]
+    },
+    "elevated": true,
+    "translation": "Zwei Arten der Liebe schufen also zwei Gemeinschaften: Aus Selbstliebe bis zur Verachtung Gottes entstand die irdische Gemeinschaft, aus Liebe zu Gott bis zur Verachtung seiner selbst die himmlische. […] Was sind also Reiche ohne Gerechtigkeit anderes als große Räuberbanden?"
+  }
+]
