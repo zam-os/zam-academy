@@ -94,7 +94,9 @@ Die drei Gymnasium-12-Zellen zu chemischem Gleichgewicht, Säure-Base-Gleichgewi
 | Elektrochemie | `01K8GC70000000000000000J03` | Welches Funktionsprinzip ermöglicht die wiederholte elektrische Aufladung und Entladung moderner Lithium-Ione… | A | `replace` | `c12g-li-ionen-interkalation` |
 | Elektrochemie | `01K8GC70000000000000000J04` | Analysiere die Elektrolyse, die Faradayschen Gesetze und den Lithium-Ionen-Akkumulator: 1. Die Elektrolyse (E… | C | `keep-active` | — |
 
-**Thomas zu entscheiden:** Soll die FOS-12-Zelle eine der acht noch aktiven Altkarten (Gleichgewicht J02 und J04, Elektrochemie J02 und J04, Säure-Base J01 bis J04) übernehmen, oder bleibt die Zuordnung ausschließlich im Gymnasium-12-Mapping, wie hier umgesetzt? Bis zu dieser Entscheidung wird keine Altkarte eingeereiht, übertragen oder stillgelegt.
+**Entscheidung von Thomas (12. Dezember 2026):** Die FOS-12-Zelle übernimmt keine der acht noch aktiven Altkarten (Gleichgewicht J02 und J04, Elektrochemie J02 und J04, Säure-Base J01 bis J04); die Zuordnung bleibt ausschließlich im Gymnasium-12-Mapping, wie hier umgesetzt. Keine Altkarte wird eingeereiht, übertragen oder stillgelegt.
+
+Geprüft am 2026-12-12: In den 18 thematisch passenden Atomen der FOS-12-Zelle (54 der 114 Karten) trifft keine Karte denselben Einzelabruf wie eine der acht Altkarten; einen Nachfolger der Kategorie A gibt es also nicht. Die vier mehrteiligen Synthesekarten aus Gleichgewicht und Elektrochemie tragen Inhalte, die diese Zelle nicht abbildet (ΔG°, Nernst-Gleichung, Faraday, Elektrolyse); die vier Säure-Base-Karten behandeln Themen, die im LehrplanPLUS erst in Jahrgangsstufe 13 liegen.
 
 Nicht aufgenommen wurden die übrigen Chemie-Altzellen, weil ihre Themen nicht im Fachlehrplan Chemie 12 FOS stehen: `de-by-gymnasium-11-chemie-aminosaeuren-proteine-peptidbindung-enzyme`, `de-by-gymnasium-11-chemie-kunststoffe-polymerisation-polykondensation-duroplaste`, `de-by-gymnasium-11-chemie-naturstoffe-kohlenhydrate-glukose-staerke`, `de-by-gymnasium-13-chemie-farbstoffe-mesomerie-chromophore-azofarbstoffe-spektroskopie`, `de-by-gymnasium-13-chemie-komplexchemie-ligandenfeldtheorie-chelate-haemoglobin`.
 
@@ -102,4 +104,3 @@ Nicht aufgenommen wurden die übrigen Chemie-Altzellen, weil ihre Themen nicht i
 
 - Lehrkraftprüfung steht aus (Paketversion 0.0).
 - Erklärvideos sind bewusst nicht enthalten; sie kommen in einem eigenen Schritt dazu (Entscheidung von Thomas vom 2026-10-22).
-- Die Altbestandsfrage in Abschnitt 3 ist offen.
