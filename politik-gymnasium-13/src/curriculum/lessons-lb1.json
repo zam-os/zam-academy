@@ -1,0 +1,814 @@
+[
+  {
+    "id": "pg13-theorie",
+    "lb": 1,
+    "tracks": [
+      "eA"
+    ],
+    "lehrplan": "PuG13 LB 1 (eA)",
+    "title": "Was erklärt eine soziologische Theorie?",
+    "period": "Soziologie · Vergleichsgruppe",
+    "intro": "Warum wählen Jugendliche aus derselben Klasse so unterschiedliche Berufswege?",
+    "paragraphs": [
+      "Eine Theorie verbindet Begriffe durch Annahmen über Zusammenhänge. Soziologie fragt dabei nach Mustern des Zusammenlebens. Persönliche Motive bleiben wichtig, doch auch Regeln, Ressourcen und Erwartungen prägen Entscheidungen.",
+      "Wenn ehemalige Schüler häufig in der Branche ihrer Eltern arbeiten, könnte der Zugang zu Praktika über Bekannte wirken. Auch geteilte Interessen kommen infrage. Vergleiche deshalb Jugendliche mit ähnlichen Interessen und verschiedenem Zugang zu Betrieben.",
+      "Ein Satz wie „Wer Erfolg hat, wollte ihn besonders stark“ erklärt im Nachhinein jedes Ergebnis. Erst eine unabhängig erhobene Angabe zur Motivation ermöglicht einen Test."
+    ],
+    "takeaway": "Prüfe, welche Beobachtung deine Erklärung widerlegen würde. Formuliere vorher eine Alternative, damit du auch unerwartete Befunde ernst nimmst.",
+    "sourceIds": [
+      "lehrplan-ea",
+      "mod",
+      "profil"
+    ],
+    "grundwissen": [
+      "Vergleichsgruppe",
+      "Beobachtung",
+      "Hypothese",
+      "Prüfung"
+    ],
+    "figures": [
+      "pg13-theorie"
+    ],
+    "diagram": [
+      {
+        "head": "Beobachtung",
+        "body": "Muster beschreiben",
+        "detail": "Welche Personen und welchen Zeitraum umfasst der Befund?"
+      },
+      {
+        "head": "Hypothese",
+        "body": "Erklärung anbieten",
+        "detail": "Was könnte den Zusammenhang außer familiären Kontakten noch erklären?"
+      },
+      {
+        "head": "Prüfung",
+        "body": "Fälle vergleichen",
+        "detail": "Bei welchem Ergebnis würdest du deine Vermutung ändern?"
+      }
+    ],
+    "quiz": {
+      "question": "Was macht eine Hypothese empirisch prüfbar?",
+      "answer": "Man kann einen möglichen Gegenbefund angeben.",
+      "wrong": [
+        "Sie erklärt jeden denkbaren Ausgang.",
+        "Sie entspricht der Erfahrung der Mehrheit."
+      ],
+      "explanation": "Auch ein beliebter Erklärungsansatz muss an Daten scheitern können."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vergleichsgruppe im Fall",
+      "instruction": "Wähle zu jedem Beispiel den treffendsten Begriff.",
+      "categories": [
+        "Beobachtung",
+        "Hypothese",
+        "Prüfung"
+      ],
+      "entries": [
+        {
+          "text": "Viele Auszubildende kennen den Betrieb über Verwandte.",
+          "target": 0,
+          "feedback": "Hier wird eine Häufung festgestellt."
+        },
+        {
+          "text": "Zwei Gruppen mit gleichem Abschluss werden befragt.",
+          "target": 2,
+          "feedback": "Vergleichbare Ausgangslagen begrenzen alternative Erklärungen."
+        },
+        {
+          "text": "Kontakte erleichtern den Einstieg.",
+          "target": 1,
+          "feedback": "Das ist ein prüfbarer Zusammenhang."
+        }
+      ],
+      "conclusion": "Prüfe, welche Beobachtung deine Erklärung widerlegen würde. Formuliere vorher eine Alternative, damit du auch unerwartete Befunde ernst nimmst."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Warum belegt die Berufswahl eines Kindes noch keinen Einfluss der Eltern?",
+        "hints": [
+          "Was zeigt ein einzelner Fall?",
+          "Welche andere Erklärung wäre denkbar?"
+        ],
+        "model": "Ein Einzelfall zeigt eine Entscheidung. Um einen Einfluss abzuschätzen, brauche ich Vergleichsfälle und muss etwa gemeinsame Interessen berücksichtigen.",
+        "criteria": [
+          "Grenze des Einzelfalls erklärt",
+          "Alternative wie gemeinsame Interessen genannt",
+          "Sinn eines Vergleichs begründet"
+        ]
+      },
+      "2": {
+        "prompt": "Entwirf einen Test für die These, Berufsberatung gleiche fehlende Kontakte aus.",
+        "hints": [
+          "Welche Rolle spielt „Vergleichsgruppe“ in diesem Fall?",
+          "Welcher Einwand oder welche Grenze könnte dein Ergebnis verändern?"
+        ],
+        "model": "Ich würde bei ähnlichen Voraussetzungen die Chancen auf ein Praktikum mit und ohne Beratung vergleichen. Schrumpft der Abstand zwischen Jugendlichen mit und ohne Kontakte, stützt das die These. Freiwillige Teilnahme kann das Ergebnis verzerren.",
+        "criteria": [
+          "Auf die konkrete Aufgabenstellung eingegangen",
+          "Wissen zu „Vergleichsgruppe“ auf den Fall übertragen",
+          "Ergebnis mit einem Beleg, einer Grenze oder einem Einwand begründet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg13-modernisierung",
+    "lb": 1,
+    "tracks": [
+      "eA"
+    ],
+    "lehrplan": "PuG13 LB 1 (eA)",
+    "title": "Vier Dimensionen der Modernisierung",
+    "period": "Soziologie · Vier Dimensionen",
+    "intro": "Ein Dorf baut ein Wärmenetz. Was verändert sich außer der Heizung?",
+    "paragraphs": [
+      "Modernisierung bezeichnet langfristigen gesellschaftlichen Wandel. Domestizierung meint die technische Verfügung über Naturprozesse. Differenzierung trennt Aufgaben und Institutionen. Rationalisierung richtet Verfahren an berechenbaren Kriterien aus. Individualisierung löst Lebenswege aus festen Vorgaben und verlangt eigene Entscheidungen.",
+      "Beim Wärmenetz macht Geothermie Erdwärme nutzbar. Eine Genossenschaft übernimmt den Betrieb, Fachbüros berechnen Kosten. Haushalte können über den Beitritt entscheiden, sofern sie Alternativen haben. Ein Vorgang berührt damit mehrere Dimensionen.",
+      "Eine neue Heizung kann effizienter sein und trotzdem höhere Fixkosten verursachen. Modernisierung ist eine Beschreibung von Wandel, kein Urteil über den Wert einer Neuerung."
+    ],
+    "takeaway": "Die vier Dimensionen sind Analysewerkzeuge. Frage nach Naturverfügung, Aufgabenteilung, Berechnung und biografischer Wahl, bevor du den Wandel beurteilst.",
+    "sourceIds": [
+      "lehrplan-ea",
+      "mod",
+      "profil"
+    ],
+    "grundwissen": [
+      "Vier Dimensionen",
+      "Domestizierung",
+      "Differenzierung",
+      "Rationalisierung",
+      "Individualisierung"
+    ],
+    "figures": [
+      "pg13-modernisierung"
+    ],
+    "diagram": [
+      {
+        "head": "Domestizierung",
+        "body": "Natur gestalten",
+        "detail": "Welche Naturbedingungen werden technisch verändert?"
+      },
+      {
+        "head": "Differenzierung",
+        "body": "Aufgaben teilen",
+        "detail": "Welche Aufgabe übernimmt nun eine eigene Organisation?"
+      },
+      {
+        "head": "Rationalisierung",
+        "body": "Mittel kalkulieren",
+        "detail": "Wie werden Alternativen messbar gemacht?"
+      },
+      {
+        "head": "Individualisierung",
+        "body": "Biografie wählen",
+        "detail": "Welche Entscheidung müssen Menschen heute selbst treffen?"
+      }
+    ],
+    "quiz": {
+      "question": "Was bedeutet Differenzierung in der Modernisierungstheorie?",
+      "answer": "Aufgaben verteilen sich auf spezialisierte Bereiche.",
+      "wrong": [
+        "Lebenswege werden stärker selbst gewählt.",
+        "Technik erhöht die Verfügung über Natur."
+      ],
+      "explanation": "Arbeitsteilung, Wahlfreiheit und Naturverfügung sind verschiedene Blickwinkel auf Wandel."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Dimensionen im Fall",
+      "instruction": "Wähle zu jedem Beispiel den treffendsten Begriff.",
+      "categories": [
+        "Domestizierung",
+        "Differenzierung",
+        "Rationalisierung",
+        "Individualisierung"
+      ],
+      "entries": [
+        {
+          "text": "Eine Tochter verlässt den Familienbetrieb für ein Studium.",
+          "target": 3,
+          "feedback": "Der familiär vorgezeichnete Weg verliert an Bindung."
+        },
+        {
+          "text": "Ein Speicher hält Sommerwärme für den Winter vor.",
+          "target": 0,
+          "feedback": "Technik verändert die zeitliche Verfügbarkeit von Wärme."
+        },
+        {
+          "text": "Drei Trassen werden nach ihren Kosten verglichen.",
+          "target": 2,
+          "feedback": "Entscheidend ist der systematische Vergleich."
+        },
+        {
+          "text": "Ein eigenes Büro übernimmt die Abrechnung.",
+          "target": 1,
+          "feedback": "Eine Funktion wird organisatorisch verselbständigt."
+        }
+      ],
+      "conclusion": "Die vier Dimensionen sind Analysewerkzeuge. Frage nach Naturverfügung, Aufgabenteilung, Berechnung und biografischer Wahl, bevor du den Wandel beurteilst."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wie unterscheiden sich Rationalisierung und Domestizierung am Beispiel Landwirtschaft?",
+        "hints": [
+          "Welcher natürliche Prozess wird beeinflusst?",
+          "Wie werden Alternativen abgewogen?"
+        ],
+        "model": "Eine Bewässerungsanlage verringert die Abhängigkeit vom Regen. Wer die Kosten verschiedener Anlagen je Hektar vergleicht, rationalisiert die Entscheidung.",
+        "criteria": [
+          "Naturverfügung erläutert",
+          "Kalkulation erklärt",
+          "Beides auf Landwirtschaft bezogen"
+        ]
+      },
+      "2": {
+        "prompt": "Deute ein digitales Gesundheitszentrum aus zwei Perspektiven und benenne eine Grenze des Fortschritts.",
+        "hints": [
+          "Welche Rolle spielt „Vier Dimensionen“ in diesem Fall?",
+          "Welcher Einwand oder welche Grenze könnte dein Ergebnis verändern?"
+        ],
+        "model": "Getrennte Fachdienste zeigen Differenzierung, standardisierte Terminvergabe zeigt Rationalisierung. Kürzere Wartezeiten wären ein Gewinn, doch Menschen ohne Internet brauchen einen zweiten Zugang.",
+        "criteria": [
+          "Auf die konkrete Aufgabenstellung eingegangen",
+          "Wissen zu „Vier Dimensionen“ auf den Fall übertragen",
+          "Ergebnis mit einem Beleg, einer Grenze oder einem Einwand begründet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg13-vorlesung",
+    "lb": 1,
+    "tracks": [
+      "eA"
+    ],
+    "lehrplan": "PuG13 LB 1 (eA)",
+    "title": "Eine Hochschulvorlesung erschließen",
+    "period": "Soziologie · Fundstelle",
+    "intro": "Wie wird aus einer spannenden Podcastfolge ein überprüfbares Argument?",
+    "paragraphs": [
+      "Wähle im Vorlesungsverzeichnis einer Universität eine öffentliche Soziologievorlesung oder einen Hochschulpodcast zur Modernisierung. Notiere Hochschule, Person, Titel, Datum und Zeitmarke. Halte die zentrale Behauptung in eigenen Worten fest und markiere, was du selbst deutest.",
+      "Ein erfundenes Hörbeispiel lautet sinngemäß, standardisierte Noten machten Bildungswege planbarer. Als Beleg nennt die Sprecherin einheitliche Zulassungsgrenzen. Daraus folgt noch keine Chancengleichheit. Der Zugang zu Nachhilfe könnte trotz gleicher Regeln variieren.",
+      "Notiere auch, was für eine Prüfung noch fehlt. Im Hörbeispiel wären das etwa Daten darüber, wie zuverlässig die Grenzwerte im Voraus bekannt waren."
+    ],
+    "takeaway": "Trenne die These des Vortrags von deinem Urteil. Prüfe, wie gut die angeführten Belege die Reichweite der These tatsächlich tragen.",
+    "sourceIds": [
+      "lehrplan-ea",
+      "weber",
+      "profil"
+    ],
+    "grundwissen": [
+      "Fundstelle",
+      "These",
+      "Beleg",
+      "Einwand"
+    ],
+    "figures": [
+      "pg13-vorlesung"
+    ],
+    "diagram": [
+      {
+        "head": "These",
+        "body": "Was wird behauptet?",
+        "detail": "Welchen Satz möchte die vortragende Person begründen?"
+      },
+      {
+        "head": "Beleg",
+        "body": "Worauf stützt es sich?",
+        "detail": "Handelt es sich um einen Einzelfall oder um Daten vieler Personen?"
+      },
+      {
+        "head": "Einwand",
+        "body": "Was bleibt offen?",
+        "detail": "Unter welchen Bedingungen gilt die Aussage vielleicht nicht?"
+      }
+    ],
+    "quiz": {
+      "question": "Wozu dient eine Zeitmarke beim Auswerten eines Vortrags?",
+      "answer": "Sie macht die Passage im Kontext auffindbar.",
+      "wrong": [
+        "Sie garantiert die Qualität der erhobenen Daten.",
+        "Sie ersetzt die Angabe der Urheberschaft."
+      ],
+      "explanation": "Die Fundstelle erlaubt Nachprüfung, die Methode und die Herkunft prüfst du gesondert."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Fundstelle im Fall",
+      "instruction": "Wähle zu jedem Beispiel den treffendsten Begriff.",
+      "categories": [
+        "These",
+        "Beleg",
+        "Einwand"
+      ],
+      "entries": [
+        {
+          "text": "Eine Hochschule veröffentlicht ihre Zulassungsgrenzen.",
+          "target": 1,
+          "feedback": "Der Fall stützt die Nachvollziehbarkeit der Regel."
+        },
+        {
+          "text": "Wer kann sich Vorbereitungskurse leisten?",
+          "target": 2,
+          "feedback": "Die Frage prüft die Reichweite des Arguments."
+        },
+        {
+          "text": "Einheitliche Verfahren erleichtern die Planung.",
+          "target": 0,
+          "feedback": "Die Aussage beansprucht einen allgemeinen Zusammenhang."
+        }
+      ],
+      "conclusion": "Trenne die These des Vortrags von deinem Urteil. Prüfe, wie gut die angeführten Belege die Reichweite der These tatsächlich tragen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Warum ist ein Beispiel in einer Vorlesung kein allgemeiner Nachweis?",
+        "hints": [
+          "Wofür steht der Beispielsfall?",
+          "Wie wurden die Fälle ausgewählt?"
+        ],
+        "model": "Ein Fall illustriert einen Mechanismus. Ob er sich auf andere Fälle übertragen lässt, hängt von Auswahl und Vergleich ab.",
+        "criteria": [
+          "Veranschaulichung beschrieben",
+          "Reichweite begrenzt",
+          "Vergleich oder Auswahl begründet"
+        ]
+      },
+      "2": {
+        "prompt": "Prüfe eine These deiner gewählten Veranstaltung an einem Gegenfall. Gib die Fundstelle separat an.",
+        "hints": [
+          "Welche Rolle spielt „Fundstelle“ in diesem Fall?",
+          "Welcher Einwand oder welche Grenze könnte dein Ergebnis verändern?"
+        ],
+        "model": "Am Modellfall sprechen veröffentlichte Grenzen für Planbarkeit. Schwanken sie stark zwischen Jahrgängen, helfen alte Werte nur bedingt. Ich würde die Aussage auf unveränderte Zulassungsregeln und ähnliche Nachfrage begrenzen.",
+        "criteria": [
+          "Auf die konkrete Aufgabenstellung eingegangen",
+          "Wissen zu „Fundstelle“ auf den Fall übertragen",
+          "Ergebnis mit einem Beleg, einer Grenze oder einem Einwand begründet"
+        ]
+      }
+    },
+    "kriterien": {
+      "title": "Vorlesungsprotokoll",
+      "steps": [
+        "Notiere Veranstaltung und Zeitmarke.",
+        "Paraphrasiere die These.",
+        "Ordne jedem Beleg eine Aussage zu.",
+        "Formuliere eine offene Frage."
+      ]
+    }
+  },
+  {
+    "id": "pg13-beck",
+    "lb": 1,
+    "tracks": [
+      "eA"
+    ],
+    "lehrplan": "PuG13 LB 1 (eA)",
+    "title": "Ulrich Beck und die Wahlbiografie",
+    "period": "Soziologie · Wahlbiografie",
+    "intro": "Mehr Freiheit bei der Lebensplanung – wer trägt das Risiko?",
+    "paragraphs": [
+      "Nach Beck verlieren traditionelle Bindungen an Herkunft, Klasse und Geschlechterrollen einen Teil ihrer Kraft. Damit schwinden auch vertraute Sicherheiten. Menschen müssen ihre Biografie planen und sind dabei auf Arbeitsmarkt, Bildungsabschlüsse und soziale Sicherung angewiesen.",
+      "Ein Paar wohnt wegen zweier Arbeitsorte getrennt. Es gewinnt berufliche Freiheit, muss aber Pflege und gemeinsame Zeit neu organisieren. Wer sich zwei Wohnungen nicht leisten kann, hat weniger Wahl. Pluralisierung bezeichnet die Vielfalt solcher Lebensformen auf Gesellschaftsebene.",
+      "Prüfe, welche Sicherheiten Wahlfreiheit erst ermöglichen. Eine verlässliche Kinderbetreuung kann zum Beispiel die Entscheidung für eine Ausbildung erleichtern."
+    ],
+    "takeaway": "Individualisierung bedeutet auch, dass Einzelne für Entscheidungen einstehen müssen, deren Rahmen sie nur teilweise beeinflussen können.",
+    "sourceIds": [
+      "lehrplan-ea",
+      "beck",
+      "profil"
+    ],
+    "grundwissen": [
+      "Wahlbiografie",
+      "Freisetzung",
+      "Unsicherheit",
+      "Neue Bindung"
+    ],
+    "figures": [
+      "pg13-beck"
+    ],
+    "diagram": [
+      {
+        "head": "Freisetzung",
+        "body": "Bindungen lockern",
+        "detail": "Welche Tradition verliert an Einfluss auf den Lebenslauf?"
+      },
+      {
+        "head": "Unsicherheit",
+        "body": "Orientierung verlieren",
+        "detail": "Welche vertraute Orientierung geht dabei verloren?"
+      },
+      {
+        "head": "Neue Bindung",
+        "body": "Institutionen prägen",
+        "detail": "Von welchen Einrichtungen hängt die neue Freiheit ab?"
+      }
+    ],
+    "quiz": {
+      "question": "Was meint Individualisierung bei Beck?",
+      "answer": "Mehr Entscheidungsdruck und neue Bindungen.",
+      "wrong": [
+        "Unabhängigkeit von sozialen Institutionen.",
+        "Rückzug aller Menschen aus Gemeinschaften."
+      ],
+      "explanation": "Wahlbiografien brauchen institutionelle Voraussetzungen und lassen neue Gemeinschaften zu."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Wahlbiografie im Fall",
+      "instruction": "Wähle zu jedem Beispiel den treffendsten Begriff.",
+      "categories": [
+        "Freisetzung",
+        "Unsicherheit",
+        "Neue Bindung"
+      ],
+      "entries": [
+        {
+          "text": "Ein vertrauter Lebensplan fehlt.",
+          "target": 1,
+          "feedback": "Die eigene Entscheidung kann überfordern."
+        },
+        {
+          "text": "Für den Wechsel ist ein Zertifikat nötig.",
+          "target": 2,
+          "feedback": "Selbstplanung bleibt von Regeln abhängig."
+        },
+        {
+          "text": "Die Berufswahl folgt nicht mehr dem Elternhaus.",
+          "target": 0,
+          "feedback": "Eine Herkunftsvorgabe verliert an Kraft."
+        }
+      ],
+      "conclusion": "Individualisierung bedeutet auch, dass Einzelne für Entscheidungen einstehen müssen, deren Rahmen sie nur teilweise beeinflussen können."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wie kann Individualisierung die Pluralisierung von Lebensformen fördern?",
+        "hints": [
+          "Welche Vorgaben verlieren an Kraft?",
+          "Was begrenzt die neue Wahlfreiheit?"
+        ],
+        "model": "Schwächere Rollenvorgaben öffnen Wege etwa zu getrennten Haushalten oder gemeinschaftlichem Wohnen. Ressourcen begrenzen die tatsächlich erreichbaren Optionen.",
+        "criteria": [
+          "Rollenvorgaben benannt",
+          "Vielfalt an einem Beispiel gezeigt",
+          "Ressourcengrenze erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile, ob eine freiwillige Wohninitiative den Zusammenhalt stärken kann.",
+        "hints": [
+          "Welche Rolle spielt „Wahlbiografie“ in diesem Fall?",
+          "Welcher Einwand oder welche Grenze könnte dein Ergebnis verändern?"
+        ],
+        "model": "Gemeinsame Kinderbetreuung erzeugt Verlässlichkeit jenseits der Verwandtschaft. Hohe Einlagen schließen aber manche aus. Solidarische Beiträge würden für mich den Ausschlag geben.",
+        "criteria": [
+          "Auf die konkrete Aufgabenstellung eingegangen",
+          "Wissen zu „Wahlbiografie“ auf den Fall übertragen",
+          "Ergebnis mit einem Beleg, einer Grenze oder einem Einwand begründet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg13-weber",
+    "lb": 1,
+    "tracks": [
+      "eA"
+    ],
+    "lehrplan": "PuG13 LB 1 (eA)",
+    "title": "Wenn die Uhr die Arbeit regelt",
+    "period": "Soziologie · Handlungsmotiv",
+    "intro": "Soll eine Pflegekraft für jeden Besuch dieselbe Zeit erhalten?",
+    "paragraphs": [
+      "In Webers Analyse moderner Bürokratie machen feste Zuständigkeiten, Akten und allgemeine Regeln Entscheidungen berechenbar. Zweckrational handelt, wer Mittel, Ziele und Nebenfolgen abwägt. Wertrational orientiert sich am Eigenwert eines Handelns, selbst wenn es Nachteile bringt.",
+      "Ein Pflegedienst vergleicht Fahrzeiten, um mehr Besuche zu ermöglichen. Eine Mitarbeiterin bleibt bei einer trauernden Person, weil sie Beistand als Pflicht versteht. Beides kann begründet sein. Die Kennzahl Besuche pro Tag erfasst die Qualität des Beistands kaum.",
+      "Weber arbeitet mit Idealtypen. In einer konkreten Entscheidung können verschiedene Motive zusammenwirken, etwa Fürsorge und die Erwartung langfristig besserer Behandlungsergebnisse."
+    ],
+    "takeaway": "Eine Kennzahl misst nur einen Ausschnitt. Prüfe, ob das gemessene Ergebnis noch dem ursprünglichen Zweck der Arbeit dient.",
+    "sourceIds": [
+      "lehrplan-ea",
+      "weber",
+      "profil"
+    ],
+    "grundwissen": [
+      "Handlungsmotiv",
+      "Zweckrationalität",
+      "Wertrationalität",
+      "Bürokratie"
+    ],
+    "figures": [
+      "pg13-weber"
+    ],
+    "diagram": [
+      {
+        "head": "Zweckrationalität",
+        "body": "Mittel abwägen",
+        "detail": "Welche Mittel stehen für das Ziel zur Wahl?"
+      },
+      {
+        "head": "Wertrationalität",
+        "body": "Überzeugung folgen",
+        "detail": "Wofür würde jemand sogar einen Nachteil hinnehmen?"
+      },
+      {
+        "head": "Bürokratie",
+        "body": "Verfahren festlegen",
+        "detail": "Welche allgemeine Regel sorgt für gleiche Abläufe?"
+      }
+    ],
+    "quiz": {
+      "question": "Was kennzeichnet zweckrationales Handeln bei Weber?",
+      "answer": "Mittel werden im Hinblick auf Ziele und Folgen abgewogen.",
+      "wrong": [
+        "Eine Tradition wird aus Gewohnheit fortgeführt.",
+        "Eine Pflicht wird unabhängig vom Erfolg erfüllt."
+      ],
+      "explanation": "Gewohnheit und unbedingte Wertbindung folgen anderen Handlungsmotiven."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Handlungsmotiv im Fall",
+      "instruction": "Wähle zu jedem Beispiel den treffendsten Begriff.",
+      "categories": [
+        "Zweckrationalität",
+        "Wertrationalität",
+        "Bürokratie"
+      ],
+      "entries": [
+        {
+          "text": "Für alle Stationen gilt derselbe Dokumentationsweg.",
+          "target": 2,
+          "feedback": "Eine allgemeine Regel macht Abläufe nachvollziehbar."
+        },
+        {
+          "text": "Aus Achtung vor der Würde bleibt die Helferin trotz Zeitverlust.",
+          "target": 1,
+          "feedback": "Der Eigenwert der Handlung trägt die Entscheidung."
+        },
+        {
+          "text": "Die kürzere Route schafft Zeit für einen zusätzlichen Besuch.",
+          "target": 0,
+          "feedback": "Die Wahl dient einem bestimmten Ziel."
+        }
+      ],
+      "conclusion": "Eine Kennzahl misst nur einen Ausschnitt. Prüfe, ob das gemessene Ergebnis noch dem ursprünglichen Zweck der Arbeit dient."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Warum kann ein einheitliches Zeitbudget Pflege zugleich erleichtern und erschweren?",
+        "hints": [
+          "Was wird im Dienstplan berechenbar?",
+          "Was erfasst die Uhr nicht?"
+        ],
+        "model": "Es erleichtert die Einsatzplanung, blendet aber unterschiedliche Bedürfnisse aus. Gerade ein Gespräch in einer Krise braucht Spielraum.",
+        "criteria": [
+          "Planungsvorteil erläutert",
+          "Individuellen Bedarf berücksichtigt",
+          "Spannung im Pflegealltag gezeigt"
+        ]
+      },
+      "2": {
+        "prompt": "Würdest du einen Ausbildungsplatz wählen, an dem Leistung allein nach Fallzahl zählt? Begründe mit Weber.",
+        "hints": [
+          "Welche Rolle spielt „Handlungsmotiv“ in diesem Fall?",
+          "Welcher Einwand oder welche Grenze könnte dein Ergebnis verändern?"
+        ],
+        "model": "Vergleichbare Zahlen erleichtern Rückmeldung. Wenn gründliche Beratung schlechter abschneidet, verdrängt das Mittel den Zweck. Ich würde nach qualitativen Kriterien und begründeten Ausnahmen fragen.",
+        "criteria": [
+          "Auf die konkrete Aufgabenstellung eingegangen",
+          "Wissen zu „Handlungsmotiv“ auf den Fall übertragen",
+          "Ergebnis mit einem Beleg, einer Grenze oder einem Einwand begründet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg13-differenzierung",
+    "lb": 1,
+    "tracks": [
+      "eA"
+    ],
+    "lehrplan": "PuG13 LB 1 (eA)",
+    "title": "Arbeitsteilung und Zusammenhalt",
+    "period": "Soziologie · Übergabe",
+    "intro": "Warum muss eine Patientin ihre Geschichte fünfmal erzählen?",
+    "paragraphs": [
+      "Funktionale Differenzierung bedeutet, dass Teilbereiche wie Medizin, Recht und Wirtschaft eigenen Maßstäben folgen. Auch innerhalb eines Berufs entstehen Spezialgebiete. Expertenwissen wächst, zugleich steigen die Anforderungen an Verständigung und Rollenwechsel.",
+      "Bei der Entlassung klärt die Ärztin die Therapie, der Sozialdienst die Unterstützung und die Kasse die Finanzierung. Eine Lücke entsteht, wenn niemand die Übergabe verantwortet. Untersuche im Fachtext zur Differenzierung die Begriffe und vergleiche sie mit einer Erhebung zu Übergabeproblemen.",
+      "Betrachte auch die Sicht der Betroffenen. Besonders viele Schnittstellen können gerade die Menschen belasten, die am wenigsten Zeit oder Kraft für die Koordination haben."
+    ],
+    "takeaway": "Spezialisierung macht Wissen leistungsfähig und schafft Abhängigkeiten. Achte besonders auf die Stellen, an denen Verantwortung wechselt.",
+    "sourceIds": [
+      "lehrplan-ea",
+      "diff",
+      "profil"
+    ],
+    "grundwissen": [
+      "Übergabe",
+      "Spezialisierung",
+      "Rollenkonflikt",
+      "Entsolidarisierung"
+    ],
+    "figures": [
+      "pg13-differenzierung"
+    ],
+    "diagram": [
+      {
+        "head": "Spezialisierung",
+        "body": "Wissen vertiefen",
+        "detail": "Wer kennt sich mit einem kleinen Teilgebiet besonders gut aus?"
+      },
+      {
+        "head": "Rollenkonflikt",
+        "body": "Erwartungen kollidieren",
+        "detail": "Welche Erwartungen lassen sich schwer miteinander vereinbaren?"
+      },
+      {
+        "head": "Entsolidarisierung",
+        "body": "Verantwortung abgeben",
+        "detail": "Wer fällt durch das Netz getrennter Zuständigkeiten?"
+      }
+    ],
+    "quiz": {
+      "question": "Warum erhöht Spezialisierung oft den Koordinationsbedarf?",
+      "answer": "Getrennte Zuständigkeiten schaffen Schnittstellen.",
+      "wrong": [
+        "Die Fachbereiche verwenden automatisch dieselben Maßstäbe.",
+        "Jede Teilaufgabe umfasst nun den gesamten Prozess."
+      ],
+      "explanation": "Je enger eine Aufgabe abgegrenzt ist, desto wichtiger wird die Übergabe."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Übergabe im Fall",
+      "instruction": "Wähle zu jedem Beispiel den treffendsten Begriff.",
+      "categories": [
+        "Spezialisierung",
+        "Rollenkonflikt",
+        "Entsolidarisierung"
+      ],
+      "entries": [
+        {
+          "text": "Ein Team behandelt ausschließlich seltene Stoffwechselkrankheiten.",
+          "target": 0,
+          "feedback": "Die Aufgabe wird fachlich enger."
+        },
+        {
+          "text": "Als Tochter will sie bleiben, als Ärztin muss sie zum Dienst.",
+          "target": 1,
+          "feedback": "Zwei soziale Positionen stellen unvereinbare Anforderungen."
+        },
+        {
+          "text": "Alle Abteilungen erklären die Not der Familie zur Privatsache.",
+          "target": 2,
+          "feedback": "Hilfe wird trotz erkennbaren Bedarfs verweigert."
+        }
+      ],
+      "conclusion": "Spezialisierung macht Wissen leistungsfähig und schafft Abhängigkeiten. Achte besonders auf die Stellen, an denen Verantwortung wechselt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wie können soziale Unterschiede durch Differenzierung fragmentiert werden?",
+        "hints": [
+          "Welche Merkmale bestimmen sozialen Rang?",
+          "Können ihre Rangfolgen voneinander abweichen?"
+        ],
+        "model": "Berufliches Ansehen, Einkommen und Einfluss können auseinanderfallen. Eine angesehene Fachkraft kann wenig verdienen und geringe Entscheidungsmacht haben.",
+        "criteria": [
+          "Zwei Statusdimensionen genannt",
+          "Auseinanderfallen erläutert",
+          "Passenden Beruf als Beispiel verwendet"
+        ]
+      },
+      "2": {
+        "prompt": "Entwirf eine Erhebung zur Wirkung fester Ansprechpersonen und prüfe eine alternative Erklärung.",
+        "hints": [
+          "Welche Rolle spielt „Übergabe“ in diesem Fall?",
+          "Welcher Einwand oder welche Grenze könnte dein Ergebnis verändern?"
+        ],
+        "model": "Ich würde vor und nach der Einführung nach ungeklärten Fragen bei der Entlassung fragen. Eine Vergleichsstation hilft zu prüfen, ob eine bessere Personalbesetzung den Rückgang erklärt.",
+        "criteria": [
+          "Auf die konkrete Aufgabenstellung eingegangen",
+          "Wissen zu „Übergabe“ auf den Fall übertragen",
+          "Ergebnis mit einem Beleg, einer Grenze oder einem Einwand begründet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg13-natur",
+    "lb": 1,
+    "tracks": [
+      "eA"
+    ],
+    "lehrplan": "PuG13 LB 1 (eA)",
+    "title": "Natur beherrschen oder mit ihr leben?",
+    "period": "Soziologie · Naturbeherrschung",
+    "intro": "Ein Fluss braucht Platz. Wem gehört die Aue?",
+    "paragraphs": [
+      "Domestizierung bezeichnet hier das Bestreben, Natur für menschliche Zwecke verfügbar und berechenbar zu machen. In der Kritik von Horkheimer und Adorno droht instrumentelle Vernunft Natur auf ihren Nutzen zu reduzieren. Auch menschliche Bedürfnisse geraten unter den Druck der Verwertung.",
+      "Ein begradigter Fluss lässt Raum für Bebauung, kann Wasser aber schneller weiterleiten. Eine wieder angeschlossene Aue kann Wasser zurückhalten und Lebensräume schaffen. Dafür verlieren Betriebe nutzbare Fläche. Prüfe, wer über die Ziele entscheidet und wer die Folgen trägt.",
+      "Ein Streit über die Höhe einer Entschädigung lässt sich anders bearbeiten als ein Streit darüber, ob eine Aue überhaupt einen Preis haben sollte."
+    ],
+    "takeaway": "Eine technische Lösung verteilt oft auch Lasten neu. Beurteile ihre Folgen entlang des gesamten Flusslaufs und über mehrere Generationen.",
+    "sourceIds": [
+      "lehrplan-ea",
+      "natur",
+      "profil"
+    ],
+    "grundwissen": [
+      "Naturbeherrschung",
+      "Naturverfügung",
+      "Nebenfolge",
+      "Mitgestaltung"
+    ],
+    "figures": [
+      "pg13-natur"
+    ],
+    "diagram": [
+      {
+        "head": "Naturverfügung",
+        "body": "Prozesse lenken",
+        "detail": "Wie wird eine Landschaft für menschliche Zwecke verändert?"
+      },
+      {
+        "head": "Nebenfolge",
+        "body": "Risiken verlagern",
+        "detail": "Wohin verlagert sich das Risiko und wer trägt es?"
+      },
+      {
+        "head": "Mitgestaltung",
+        "body": "Ziele verhandeln",
+        "detail": "Wer kann Einfluss auf die Entscheidung nehmen?"
+      }
+    ],
+    "quiz": {
+      "question": "Was kritisiert der Begriff instrumentelle Vernunft im Umgang mit Natur?",
+      "answer": "Eine Verengung auf Verwertbarkeit für gesetzte Zwecke.",
+      "wrong": [
+        "Jede Form wissenschaftlicher Untersuchung.",
+        "Die Beteiligung Betroffener an Entscheidungen."
+      ],
+      "explanation": "Entscheidend ist, ob auch die Ziele und Eigenwerte zur Debatte stehen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Naturbeherrschung im Fall",
+      "instruction": "Wähle zu jedem Beispiel den treffendsten Begriff.",
+      "categories": [
+        "Naturverfügung",
+        "Nebenfolge",
+        "Mitgestaltung"
+      ],
+      "entries": [
+        {
+          "text": "Flussabwärts kommt die Hochwasserwelle früher an.",
+          "target": 1,
+          "feedback": "Ein lokaler Vorteil kann andernorts Kosten verursachen."
+        },
+        {
+          "text": "Ein Kanal gibt dem Fluss einen festen Verlauf.",
+          "target": 0,
+          "feedback": "Technik ordnet den Wasserlauf menschlichen Zwecken unter."
+        },
+        {
+          "text": "Anwohner und Landwirte beraten über Ausgleichsflächen.",
+          "target": 2,
+          "feedback": "Betroffene können ihre Interessen einbringen."
+        }
+      ],
+      "conclusion": "Eine technische Lösung verteilt oft auch Lasten neu. Beurteile ihre Folgen entlang des gesamten Flusslaufs und über mehrere Generationen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Warum kann technische Naturbeherrschung neue Abhängigkeiten schaffen?",
+        "hints": [
+          "Was ermöglicht ein Deich zunächst?",
+          "Was braucht die Siedlung später dauerhaft?"
+        ],
+        "model": "Hinter einem Deich entstehen Siedlungen, deren Schutz fortan von dessen Pflege abhängt. Der kurzfristige Gewinn bindet künftige Entscheidungen.",
+        "criteria": [
+          "Technischen Eingriff beschrieben",
+          "Neuen Handlungsspielraum gezeigt",
+          "Folgekosten oder Abhängigkeit erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Vertritt in einer Anhörung eine Position zur Rückverlegung eines Deichs.",
+        "hints": [
+          "Welche Rolle spielt „Naturbeherrschung“ in diesem Fall?",
+          "Welcher Einwand oder welche Grenze könnte dein Ergebnis verändern?"
+        ],
+        "model": "Ich befürworte mehr Raum für den Fluss, wenn die Rückhaltewirkung belegt ist. Betriebe dürfen die Kosten für den Schutz der Region nicht allein tragen. Ein Flächentausch könnte den Konflikt entschärfen.",
+        "criteria": [
+          "Auf die konkrete Aufgabenstellung eingegangen",
+          "Wissen zu „Naturbeherrschung“ auf den Fall übertragen",
+          "Ergebnis mit einem Beleg, einer Grenze oder einem Einwand begründet"
+        ]
+      }
+    }
+  }
+]
