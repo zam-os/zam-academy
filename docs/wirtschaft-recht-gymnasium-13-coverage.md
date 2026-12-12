@@ -15,12 +15,14 @@ Three eA rows in the matrix are marked `supported`: attending a court hearing (L
 
 ## Legacy practice items
 
-[The proposed mapping](../wirtschaft-recht-gymnasium-13/replaces-de-by.json) inventories the four items of the legacy Grade 13 cell `de-by:gymnasium-13-wirtschaft-recht-wirtschaftspolitik-stabilitaetsgesetz-aussenhandel` (zam-os/zam 215ee0dc, byte-exact fixture). Two items already have approved successors: J01 (the four goals of § 1 StabG) in [Grade 12](wirtschaft-recht-gymnasium-12-coverage.md) and J03 (comparative advantage) in Grade 11. They are listed as previously mapped and excluded from the counts below.
+[The approved mapping](../wirtschaft-recht-gymnasium-13/replaces-de-by.json) inventories the four items of the legacy Grade 13 cell `de-by:gymnasium-13-wirtschaft-recht-wirtschaftspolitik-stabilitaetsgesetz-aussenhandel` (zam-os/zam 215ee0dc, byte-exact fixture). Two items already have approved successors: J01 (the four goals of § 1 StabG) in [Grade 12](wirtschaft-recht-gymnasium-12-coverage.md) and J03 (comparative advantage) in Grade 11. They are listed as previously mapped and excluded from the counts below.
 
-| Category | Count | Rationale |
+| Category | Count | Decision |
 | --- | ---: | --- |
 | A · same retrieval | 0 | No remaining item asks for a single fact that a Grade 13 card asks for. |
 | B · whole synthesis | 0 | Both remaining items are multi-part syntheses whose content lies mostly in Grade 11 and 12. |
-| C · keep active | 2 | J02 (magic square with Keynesian versus supply-side policy) and J04 (Ricardo, protectionism and WTO principles). |
+| C · retire with the cell | 2 | J02 (magic square with Keynesian versus supply-side policy) and J04 (Ricardo, protectionism and WTO principles). |
 
-The cell therefore ships without `replaces` and `retired_items`, and the mapping stays `proposal-only` until Thomas confirms it. Because Grade 13 is the last Grade of Economics and Law at the Gymnasium, no later package would take J02 or J04; the PR asks whether they should stay active or be retired with this cell. The other legacy cells were checked as well. The Grade 11 cell on the ECB and fiscal policy is fully decided by the Grade 11 mapping. The Grade 12 cell on monopoly and market failure covers no Grade 13 topic. The Realschule Grade 10 cell on criminal law stays with its own school type.
+Grade 13 is the last grade of Economics and Law at the Gymnasium, so no later package would take J02 or J04. Thomas decided on 2026-12-12 in the Claude Code chat for PR 342 („Mit Zelle stilllegen“) that they leave active reviews together with the Grade 13 cell. When ZAM bundles this cell, its rule of retiring a school cell that an Academy cell covers (school type, grade and subject) retires the Grade 13 cell; J01 and J03 keep their histories through the `replaces` of their Grade 12 and Grade 11 successors. `replaces-de-by.json` marks both rows `retire-with-cell`, and this cell declares no `replaces` and no `retired_items`, so installing it alone keeps J02 and J04 active until ZAM retires the old cell.
+
+The other legacy cells were checked as well. The Grade 11 cell on the ECB and fiscal policy is fully decided by the Grade 11 mapping. The Grade 12 cell on monopoly and market failure covers no Grade 13 topic. The Realschule Grade 10 cell on criminal law stays with its own school type.

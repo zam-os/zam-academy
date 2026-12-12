@@ -136,9 +136,10 @@ describe("ZAM cell and legacy history", () => {
       }
     });
   });
-  it("keeps the legacy mapping a proposal and accounts for every legacy item", () => {
-    expect(mapping.status).toBe("proposal-only");
-    expect(mapping.approved).toBeNull();
+  it("records the approved retirement with the cell and accounts for every legacy item", () => {
+    expect(mapping.status).toBe("approved");
+    expect(mapping.approved).toBe("2026-12-12");
+    expect(mapping.source).toContain("„Mit Zelle stilllegen“");
     expect(cell).not.toHaveProperty("retired_items");
     expect(cell).not.toHaveProperty("replaces");
     const practice: { slug: string; replaces?: string[] }[] = cell.atoms.flatMap(
@@ -156,7 +157,7 @@ describe("ZAM cell and legacy history", () => {
     for (const row of mapping.rows) {
       expect(row.reason.length).toBeGreaterThan(40);
       expect(row.category).toBe("C");
-      expect(["keep-active", "propose-retire-after-approval"]).toContain(row.action);
+      expect(row.action).toBe("retire-with-cell");
       expect(row.academy_slug).toBeNull();
     }
   });

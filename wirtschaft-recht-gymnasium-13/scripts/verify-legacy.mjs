@@ -4,9 +4,9 @@ import { readFileSync } from "node:fs";
 
 const read = (file) => readFileSync(new URL(file, import.meta.url));
 const json = (file) => JSON.parse(read(file));
-const proposal = json("../replaces-de-by.json");
+const mapping = json("../replaces-de-by.json");
 
-for (const legacy of proposal.sources) {
+for (const legacy of mapping.sources) {
   const bytes = read(`../${legacy.file}`);
   const fixture = JSON.parse(bytes);
   assert.equal(createHash("sha256").update(bytes).digest("hex"), legacy.sha256, legacy.file);
@@ -15,7 +15,7 @@ for (const legacy of proposal.sources) {
 }
 
 // Items already owned by an earlier package keep their approved successor there.
-for (const mapped of proposal.previously_mapped) {
+for (const mapped of mapping.previously_mapped) {
   const priorProposal = json(`../../${mapped.owner}/replaces-de-by.json`);
   const priorCell = json(`../../${mapped.owner}/cell.json`);
   assert.equal(priorProposal.status, "approved", mapped.owner);
@@ -36,5 +36,5 @@ for (const mapped of proposal.previously_mapped) {
 }
 
 console.log(
-  `Legacy fixtures: ${proposal.sources.length} matching source digest, ${proposal.previously_mapped.length} approved successors in Grade 11 and 12, ${proposal.rows.length} proposed rows.`,
+  `Legacy fixtures: ${mapping.sources.length} matching source digest, ${mapping.previously_mapped.length} approved successors in Grade 11 and 12, ${mapping.rows.length} rows retired with the old cell.`,
 );

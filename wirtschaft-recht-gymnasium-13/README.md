@@ -17,4 +17,4 @@ node scripts/check-curriculum.mjs
 node scripts/verify-legacy.mjs
 ```
 
-See the [curriculum and legacy-card review](../docs/wirtschaft-recht-gymnasium-13-coverage.md) for the coverage per level, the expectations that need practice outside the app and the proposed mapping of existing cards. Version 0.0 is open for teacher review; teacher videos are added in a separate step.
+See the [curriculum and legacy-card review](../docs/wirtschaft-recht-gymnasium-13-coverage.md) for the coverage per level, the expectations that need practice outside the app and the approved mapping of existing cards. Version 0.0 is open for teacher review; teacher videos are added in a separate step.
