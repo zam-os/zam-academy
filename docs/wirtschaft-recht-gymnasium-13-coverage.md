@@ -1,0 +1,26 @@
+# Grade 13 Economics and Law curriculum review
+
+The package follows both Bavarian Gymnasium Grade 13 plans. The live [gA curriculum](https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/wirtschaft-und-recht/grundlegend) and [eA curriculum](https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/wirtschaft-und-recht/erhoeht) were fetched on 2026-12-12. The [coverage matrix](../wirtschaft-recht-gymnasium-13/coverage.json) records the HTML digests, the teaching hours and all 36 expectations word for word. [The wording check](../wirtschaft-recht-gymnasium-13/scripts/check-curriculum.mjs) compares every row with the pinned HTML snapshots and counts the official expectations; it also accepts two freshly downloaded pages.
+
+| Learner path | Civil law | Criminal law | Money and price level | External trade and currency |
+| --- | --- | --- | --- | --- |
+| gA, 22 lessons | LB 1.1, 18 h, 7 lessons. System of breaches of duty, ancillary duties, delay, defects, remedies, consumer sale and withdrawal. | LB 1.2, 6 h, 4 lessons. Structure of an offence, theft, purposes of punishment, sentencing with day fines and probation. | LB 2.1, 10 h, 6 lessons. Basket and inflation rate, effects of prices and interest, ECB mandate and independence, instruments and transmission, limits, decisions. | LB 2.2, 8 h, 5 lessons. Current account, external equilibrium, exchange-rate formation, causes and effects, trade and currency policy. |
+| eA, 34 lessons | LB 1.1 and 1.2, 32 h, 12 lessons. Adds contract types, impossibility, standard terms, interpretation of open elements and freedom of contract. | LB 1.3, 16 h, 8 lessons. Adds administrative offences, self-defence and necessity, excuses, the Radbruch formula and measures independent of guilt. | LB 2.1, 14 h, 7 lessons. Adds evaluating ECB decisions from several perspectives and current questions on crypto assets, cash, the digital euro and the monetary union. | LB 2.2, 16 h, 6 lessons, and LB 2.3, 6 h, 1 lesson. Adds the financial account, the theoretical adjustment under floating rates, game theory and linked problem solving. |
+
+The two plans number the law units differently: gA 1.1 and 1.2 correspond to eA 1.2 and 1.3, and the eA unit 1.1 adds the general system of breaches of duty and further contract types. The app therefore groups the lessons into stages per field (civil law, criminal law, money, external trade, and for eA the linking stage), each with its own accent colour, and every lesson names its unit in both plans.
+
+The lessons build on earlier grades: the market model, the economic cycle with the state, the euro area and the basics of free trade and exchange rates from Grade 11, and the magic square, the reasoning in the style of an expert opinion and the law of sale and ownership from Grade 12. The Radbruch formula from Grade 11 is applied here to grounds of justification. Every rule a lesson states was checked against the statute on gesetze-im-internet.de on 2026-12-12, including § 356 Abs. 4 BGB (expiry of the withdrawal right), § 43 StGB (two day fines per day of default imprisonment) and § 475b BGB (update duty). Worked examples and model numbers are constructed for teaching; the labs label their simplified rules.
+
+Three eA rows in the matrix are marked `supported`: attending a court hearing (LB 1.3), research on current questions on money (LB 2.1), and developing solutions to current macroeconomic problems with up-to-date data (LB 2.3) need activity outside the app. The app supplies the method, model answers and a practice note for these tasks. The package is version 0.0 with teacher review still open. Teacher videos are added separately.
+
+## Legacy practice items
+
+[The proposed mapping](../wirtschaft-recht-gymnasium-13/replaces-de-by.json) inventories the four items of the legacy Grade 13 cell `de-by:gymnasium-13-wirtschaft-recht-wirtschaftspolitik-stabilitaetsgesetz-aussenhandel` (zam-os/zam 215ee0dc, byte-exact fixture). Two items already have approved successors: J01 (the four goals of § 1 StabG) in [Grade 12](wirtschaft-recht-gymnasium-12-coverage.md) and J03 (comparative advantage) in Grade 11. They are listed as previously mapped and excluded from the counts below.
+
+| Category | Count | Rationale |
+| --- | ---: | --- |
+| A · same retrieval | 0 | No remaining item asks for a single fact that a Grade 13 card asks for. |
+| B · whole synthesis | 0 | Both remaining items are multi-part syntheses whose content lies mostly in Grade 11 and 12. |
+| C · keep active | 2 | J02 (magic square with Keynesian versus supply-side policy) and J04 (Ricardo, protectionism and WTO principles). |
+
+The cell therefore ships without `replaces` and `retired_items`, and the mapping stays `proposal-only` until Thomas confirms it. Because Grade 13 is the last Grade of Economics and Law at the Gymnasium, no later package would take J02 or J04; the PR asks whether they should stay active or be retired with this cell. The other legacy cells were checked as well. The Grade 11 cell on the ECB and fiscal policy is fully decided by the Grade 11 mapping. The Grade 12 cell on monopoly and market failure covers no Grade 13 topic. The Realschule Grade 10 cell on criminal law stays with its own school type.
