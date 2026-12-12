@@ -6,7 +6,7 @@ export type LabBar = [label: string, value: number, color: string];
 
 /**
  * The shared frame of every lab: a state-driven scene on the left
- * (drawn inside translate(18 72), about 430 × 205 units) and up to three
+ * (drawn inside translate(18 72), about 430 × 205 units) and up to four
  * value bars on the right. Tests look for .lab-scene, data-lab-scene and
  * .lab-value-bar.
  */
@@ -25,9 +25,10 @@ export function labSvg(
     <g class="lab-scene" data-lab-scene="${kind}" transform="translate(18 72)">${scene}</g>
     <line x1="462" y1="70" x2="462" y2="280" class="guide"/>
     ${bars
-      .slice(0, 3)
+      .slice(0, 4)
       .map(([label, value, color], index) => {
-        const y = 92 + index * 58;
+        // Three bars keep the wide spacing; a fourth (dihybrid phenotypes) tightens it.
+        const y = bars.length > 3 ? 80 + index * 48 : 92 + index * 58;
         const clamped = Math.max(0, Math.min(100, value));
         return `<text x="490" y="${y + 15}" class="lbl tiny">${esc(label)}</text>
           <rect x="490" y="${y + 23}" width="310" height="20" rx="10" fill="var(--soft)"/>

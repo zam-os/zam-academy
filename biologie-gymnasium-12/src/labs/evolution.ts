@@ -39,7 +39,8 @@ export function cross(kind: string, mode: string): CrossResult {
       const aCount = label.split("").filter((c) => c === "A").length;
       const hasB = label.includes("B");
       let cls: number;
-      if (dihybrid) cls = aCount > 0 ? (hasB ? 0 : 1) : hasB ? 1 : 2;
+      // Dihybrid: A_B_, A_bb, aaB_, aabb stay four separate phenotype classes.
+      if (dihybrid) cls = aCount > 0 ? (hasB ? 0 : 1) : hasB ? 2 : 3;
       else if (mode === "intermediaer") cls = aCount === 2 ? 0 : aCount === 1 ? 1 : 2;
       else cls = aCount > 0 ? 0 : 2;
       return { label, cls };
@@ -48,16 +49,14 @@ export function cross(kind: string, mode: string): CrossResult {
   const cells = grid.flat();
   const share = (c: number) => (cells.filter((cell) => cell.cls === c).length / cells.length) * 100;
   const names = dihybrid
-    ? ["beide Merkmale dominant", "ein Merkmal rezessiv", "beide Merkmale rezessiv"]
+    ? ["A_B_ (beide dominant)", "A_bb (nur A dominant)", "aaB_ (nur B dominant)", "aabb (beide rezessiv)"]
     : mode === "intermediaer"
       ? ["rot (AA)", "rosa (Aa)", "weiß (aa)"]
       : ["dominanter Phänotyp", "", "rezessiver Phänotyp"];
-  const classes = [0, 1, 2].filter((c) => names[c] !== "" && share(c) > 0).map((c) => [names[c], share(c)] as [string, number]);
-  const ratio = dihybrid
-    ? kind === "AaBb×AaBb"
-      ? "9 : 3 : 3 : 1"
-      : "1 : 1 : 1 : 1"
-    : classes.length === 1
+  const classes = [0, 1, 2, 3].filter((c) => names[c] !== "" && share(c) > 0).map((c) => [names[c], share(c)] as [string, number]);
+  // The ratio is counted from the square, never typed in.
+  const ratio =
+    classes.length === 1
       ? "alle gleich"
       : (() => {
           const counts = classes.map(([, v]) => Math.round((v / 100) * cells.length));
@@ -67,6 +66,13 @@ export function cross(kind: string, mode: string): CrossResult {
         })();
   return { classes, grid, ratio };
 }
+
+const names = (s: LabState): string[] =>
+  String(s.kreuzung).includes("B")
+    ? ["A_B_ (beide dominant)", "A_bb (nur A dominant)", "aaB_ (nur B dominant)", "aabb (beide rezessiv)"]
+    : String(s.genwirkung) === "intermediaer"
+      ? ["rot (AA)", "rosa (Aa)", "weiß (aa)"]
+      : ["dominanter Phänotyp", "", "rezessiver Phänotyp"];
 
 export const kreuzung: LabDef = {
   title: "Kreuzungsquadrat für mono- und dihybride Erbgänge",
@@ -100,7 +106,7 @@ export const kreuzung: LabDef = {
     const size = Math.min(44, Math.floor(176 / Math.max(rows, cols)));
     const colors = [P.red, P.amber, P.stone];
     const dihybrid = String(s.kreuzung).includes("B");
-    const palette = dihybrid ? [P.green, P.amber, P.stone] : String(s.genwirkung) === "intermediaer" ? [P.red, P.purple, P.stone] : colors;
+    const palette = dihybrid ? [P.green, P.amber, P.blue, P.stone] : String(s.genwirkung) === "intermediaer" ? [P.red, P.purple, P.stone] : colors;
     const [p1, p2] = PARENTS[String(s.kreuzung)] ?? PARENTS["AA×aa"];
     const ox = 70;
     const oy = 24;
@@ -113,13 +119,13 @@ export const kreuzung: LabDef = {
       .join("");
     const heads = p2.map((g, c) => tx(ox + c * size + size / 2, oy - 6, g, "lbl tiny strong")).join("") + p1.map((g, r) => tx(ox - 18, oy + r * size + size / 2 + 3, g, "lbl tiny strong")).join("");
     const scene = `${heads}${cells}${tx(330, 60, "Verhältnis", "lbl small strong")}${tx(330, 92, result.ratio, "lbl strong")}${tx(330, 130, `${rows * cols} Kombinationen`, "lbl tiny")}${tx(330, 150, "gleich wahrscheinlich", "lbl tiny")}`;
-    return labSvg("kreuzung", "Kombinationsquadrat", "Zeilen: Keimzellen des einen, Spalten: Keimzellen des anderen Elternteils.", scene, result.classes.map(([name, value], i) => [name, value, [palette[0], palette[1], palette[2]][dihybrid || String(s.genwirkung) === "intermediaer" ? i : i === 0 ? 0 : 2]]));
+    return labSvg("kreuzung", "Kombinationsquadrat", "Zeilen: Keimzellen des einen, Spalten: Keimzellen des anderen Elternteils.", scene, result.classes.map(([name, value]) => [name, value, palette[names(s).indexOf(name)]]));
   },
   readout: (s) => {
     const result = cross(String(s.kreuzung), String(s.genwirkung));
     const k = String(s.kreuzung);
     if (k === "AA×aa") return "Reinerbige Eltern: Alle Nachkommen sind Aa und gleich (Uniformitätsregel).";
-    if (k.includes("B")) return `Bei zwei unabhängig vererbten Genen spalten die Nachkommen im Verhältnis ${result.ratio} auf (Gen A hier dominant-rezessiv gerechnet).`;
+    if (k.includes("B")) return `Bei zwei unabhängig vererbten Genen spalten die Nachkommen im Verhältnis ${result.ratio} auf: ${result.classes.map(([n, v]) => `${n} ${fmtDe(v, 2)} %`).join(", ")}. Beide Gene werden dominant-rezessiv gerechnet.`;
     return `Phänotypen im Verhältnis ${result.ratio}: ${result.classes.map(([n, v]) => `${n} ${fmtDe(v)} %`).join(", ")}.`;
   },
 };
@@ -538,7 +544,7 @@ export const hamilton: LabDef = {
       ["0.125", "Cousine (r = 0,125)"],
       ["0", "nicht verwandt (r = 0)"],
     ]),
-    range("nutzen", "Nutzen B (zusätzliche Nachkommen)", 0, 4, 1, (v) => fmtDe(v)),
+    range("nutzen", "Nutzen B (zusätzliche Nachkommen des Empfängers)", 0, 4, 1, (v) => fmtDe(v)),
     range("kosten", "Kosten C (eigene Nachkommen)", 0.5, 2, 0.5, (v) => fmtDe(v, 1)),
   ],
   goals: (s) => {

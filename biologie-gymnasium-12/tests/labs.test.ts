@@ -81,7 +81,13 @@ it("models regulation, PCR, CRISPR and meiosis outcomes", () => {
 it("computes Mendelian ratios in the cross lab", () => {
   expect(cross("Aa×Aa", "dominant").classes.map(([, v]) => v)).toEqual([75, 25]);
   expect(cross("Aa×Aa", "intermediaer").classes.map(([, v]) => v)).toEqual([25, 50, 25]);
-  expect(cross("AaBb×AaBb", "dominant").classes.map(([, v]) => v)).toEqual([56.25, 37.5, 6.25]);
+  // Four separate phenotype classes, so the bars and the ratio both show 9 : 3 : 3 : 1.
+  expect(cross("AaBb×AaBb", "dominant").classes.map(([, v]) => v)).toEqual([56.25, 18.75, 18.75, 6.25]);
+  expect(cross("AaBb×AaBb", "dominant").ratio).toBe("9 : 3 : 3 : 1");
+  expect(cross("AaBb×aabb", "dominant").classes.map(([, v]) => v)).toEqual([25, 25, 25, 25]);
+  const dihybridBars = LABS.kreuzung.draw({ kreuzung: "AaBb×AaBb", genwirkung: "dominant" });
+  expect(dihybridBars.match(/class="lab-value-bar"/g)).toHaveLength(4);
+  for (const text of [">56 %<", ">19 %<", ">6 %<"]) expect(dihybridBars).toContain(text);
   expect(cross("AaBb×AaBb", "dominant").grid.flat()).toHaveLength(16);
   expect(cross("AA×aa", "dominant").classes).toEqual([["dominanter Phänotyp", 100]]);
   expect(cross("AaBb×aabb", "dominant").ratio).toBe("1 : 1 : 1 : 1");

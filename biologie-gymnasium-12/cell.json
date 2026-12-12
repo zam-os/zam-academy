@@ -4618,7 +4618,7 @@
           "source_link": "https://academy.zam-os.org/biologie-gymnasium-12/#lesson=b12-kooperation-altruismus",
           "question": "Ein Helfer verzichtet auf eine eigene Brut (C = 1) und ermöglicht seinen Eltern 3 zusätzliche Geschwister. Prüfe mit der Hamilton-Regel, ob Helfen begünstigt wird.",
           "concept": "Altruismus wird begünstigt, wenn der mit r gewichtete Nutzen die Kosten übersteigt.",
-          "sample_solution": "Für Vollgeschwister gilt r = 0,5. r · B = 0,5 · 3 = 1,5 ist größer als C = 1. Das Helfen erhöht die Gesamtfitness des Helfers und wird durch Verwandtenselektion begünstigt. Bei Halbgeschwistern (r = 0,25) wäre r · B = 0,75 kleiner als 1, und Helfen würde nicht begünstigt."
+          "sample_solution": "Empfänger sind die Eltern, mit denen der Helfer zu r = 0,5 verwandt ist; B sind ihre 3 zusätzlichen Jungen. r · B = 0,5 · 3 = 1,5 ist größer als C = 1. Das Helfen erhöht die Gesamtfitness des Helfers und wird durch Verwandtenselektion begünstigt: Jedes zusätzliche Vollgeschwister trägt seine Allele so wahrscheinlich wie ein eigenes Junges. Hülfe er stattdessen einer Cousine (r = 0,125) zu 3 Jungen, wäre r · B = 0,375 kleiner als 1."
         }
       ]
     },

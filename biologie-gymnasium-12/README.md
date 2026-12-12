@@ -13,6 +13,13 @@ Learners choose their Anforderungsniveau on the learning path. The gA path has 4
 
 Every lesson has an explanation with a worked example and key rule, a four-part explorer figure, a quick check, a workshop (sorting or ordering) and two written tasks: guided practice with hints (Level 1) and transfer (Level 2), each compared with a model answer and three criteria. Nineteen interactive models cover experiment design, the genetic code and mutations, gene expression, HIV therapy, antibiotics and ribosomes, gene regulation, PCR, the cell cycle, meiosis and non-disjunction, CRISPR/Cas, crosses, sampling statistics, pedigrees, gel electrophoresis, allele drift, selection forms, Hamilton's rule, optimal foraging and fight escalation. The reference view collects the key rules.
 
+## Hinweise für Eltern und Lehrkräfte
+
+- **Geteiltes Gerät / Benutzerkonto:** Lernstand, gewähltes Anforderungsniveau und freie Antworttexte bleiben nur im verwendeten Browser; die App liest, bewertet und sendet die Texte nicht. Teilen sich mehrere Lernende ein Benutzerkonto, löscht **Lokalen Fortschritt zurücksetzen** im Lernpfad Abschlüsse und Texte; der Marker „Wo bleibt mein Text?“ direkt neben dem Eingabefeld erinnert daran.
+- **Anforderungsniveau:** Im Lernpfad wählen die Lernenden gA oder eA. Im gA bleiben die 17 eA-Vertiefungen erreichbar, zählen aber nicht zum Fortschritt.
+- **Praktische Unterrichtsanteile:** Sechs Kompetenzerwartungen je Niveau sind in [coverage.json](coverage.json) als `supported` markiert: reale Experimente und Freilandbeobachtungen, Umgang mit Labor- und Freilandgeräten, eigene Recherche, Präsentieren, Diskussion in der Gruppe und das Bestimmen echter Tier- und Pflanzenarten. Die App bereitet sie gedanklich vor; durchgeführt werden sie im Unterricht.
+- **Entwicklungsstand:** Paketversion `0.0`. Fachliche Lehrkraftprüfung und kuratierte Erklärvideos sind noch offen.
+
 ## Run locally or offline
 
 ```bash
