@@ -1,0 +1,557 @@
+[
+  {
+    "id": "b12-fitness-adaptiv",
+    "lb": 4,
+    "section": "4",
+    "tracks": ["gA", "eA"],
+    "title": "Adaptiver Wert von Verhalten und Gesamtfitness",
+    "period": "B12 LB 4 · Verhaltensökologie",
+    "intro": "Warum warnt ein Erdhörnchen andere vor dem Habicht und lenkt dadurch die Aufmerksamkeit auf sich? Die Verhaltensökologie fragt nach dem Beitrag eines Verhaltens zur Weitergabe der eigenen Gene.",
+    "paragraphs": [
+      "Die Verhaltensökologie untersucht den adaptiven Wert von Verhalten, also seinen Beitrag zum Fortpflanzungserfolg. Sie beantwortet ultimate Fragen (Warum hat sich das Verhalten in der Evolution durchgesetzt?), während die Ethologie und die Neurobiologie auch proximate Fragen klären (Welche Reize, Hormone und Nervenvorgänge lösen es aus?).",
+      "Ein Individuum kann seine Gene auf zwei Wegen weitergeben. Die direkte Fitness ergibt sich aus eigenen Nachkommen. Die indirekte Fitness entsteht, wenn es Verwandten hilft, sich fortzupflanzen, weil Verwandte mit einer bestimmten Wahrscheinlichkeit gleiche Allele tragen; diese Wahrscheinlichkeit beschreibt der Verwandtschaftskoeffizient r (Eltern und Kind sowie Geschwister r = 0,5, Halbgeschwister und Enkel r = 0,25).",
+      "Die Gesamtfitness ist die Summe aus direkter und indirekter Fitness. Ein Verhalten kann sich in der Evolution durchsetzen, wenn es die Gesamtfitness seiner Träger erhöht, auch wenn es die direkte Fitness senkt. Verhaltensökologen vergleichen dazu Kosten und Nutzen eines Verhaltens, gemessen in Fortpflanzungserfolg oder in Ersatzgrößen wie Energie und Überlebenswahrscheinlichkeit."
+    ],
+    "example": "Erdhörnchen-Weibchen leben in der Nähe ihrer Mütter, Schwestern und Töchter; Männchen wandern ab. Weibchen stoßen deutlich häufiger Warnrufe aus als Männchen, obwohl das gefährlich ist. Der Nutzen für viele nahe Verwandte erhöht ihre indirekte Fitness und erklärt das riskante Verhalten ultimat.",
+    "takeaway": "Der adaptive Wert eines Verhaltens zeigt sich in seinem Beitrag zur Gesamtfitness, der Summe aus direkter Fitness (eigene Nachkommen) und indirekter Fitness (Fortpflanzung von Verwandten, gewichtet mit dem Verwandtschaftskoeffizienten r).",
+    "sourceIds": ["lehrplan-ga", "lehrplan-ea", "bio13"],
+    "figures": ["b12-fitness-adaptiv"],
+    "quiz": {
+      "question": "Ein Tier hat keine eigenen Jungen, hilft aber bei der Aufzucht von vier Geschwistern, die sonst nicht überlebt hätten. Wie wirkt das auf seine Fitness?",
+      "answer": "Es erhöht seine indirekte Fitness und damit seine Gesamtfitness.",
+      "wrong": [
+        "Seine Fitness ist null, weil nur eigene Nachkommen zählen.",
+        "Es erhöht seine direkte Fitness, weil Geschwister wie eigene Nachkommen zählen."
+      ],
+      "explanation": "Geschwister tragen mit r = 0,5 gleiche Allele; Hilfe bei ihrer Aufzucht trägt indirekt zur Weitergabe der eigenen Gene bei."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Direkte oder indirekte Fitness?",
+      "instruction": "Ordne zu, welche Fitnesskomponente das Verhalten vor allem erhöht.",
+      "categories": ["direkte Fitness", "indirekte Fitness"],
+      "entries": [
+        { "text": "Ein Hirsch verteidigt einen Harem und zeugt viele Junge.", "target": 0, "feedback": "Eigene Nachkommen erhöhen die direkte Fitness." },
+        { "text": "Eine Arbeiterin der Honigbiene füttert Larven ihrer Mutter, der Königin.", "target": 1, "feedback": "Die Larven sind Schwestern der Arbeiterin." },
+        { "text": "Ein junger Graufischer hilft seinen Eltern bei der Aufzucht der Geschwister.", "target": 1, "feedback": "Hilfe bei Verwandten zählt indirekt." },
+        { "text": "Ein Weibchen legt mehr Eier, wenn das Nahrungsangebot hoch ist.", "target": 0, "feedback": "Mehr eigener Nachwuchs." },
+        { "text": "Ein Erdhörnchen-Weibchen warnt seine Schwestern vor einem Habicht.", "target": 1, "feedback": "Schwestern sind Verwandte, aber keine eigenen Nachkommen." }
+      ],
+      "conclusion": "Über die indirekte Fitness lässt sich erklären, warum Tiere Kosten für andere tragen, ohne Gruppen- oder Artzwecke anzunehmen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre mit dem Begriff Gesamtfitness, warum ein Vogel, der selbst nicht brütet, bei der Aufzucht seiner jüngeren Geschwister hilft.",
+        "hints": [
+          "Wie hoch ist der Verwandtschaftskoeffizient zu Vollgeschwistern?",
+          "Welche Chance hätte er, selbst erfolgreich zu brüten?"
+        ],
+        "model": "Vollgeschwister tragen mit der Wahrscheinlichkeit r = 0,5 dieselben Allele wie der Helfer. Hilft er, dass zusätzliche Geschwister überleben, gelangen dadurch Kopien seiner Allele in die nächste Generation: Seine indirekte Fitness steigt. Ist die Chance auf eine eigene erfolgreiche Brut gering, etwa weil Reviere knapp sind oder er unerfahren ist, kann Helfen seine Gesamtfitness stärker erhöhen als ein eigener Brutversuch.",
+        "criteria": [
+          "Ich verwende den Verwandtschaftskoeffizienten.",
+          "Ich unterscheide direkte und indirekte Fitness.",
+          "Ich berücksichtige die Chancen eines eigenen Brutversuchs."
+        ]
+      },
+      "2": {
+        "prompt": "Formuliere zum Warnruf des Erdhörnchens eine proximate und eine ultimate Frage und beantworte beide mit einer Hypothese.",
+        "hints": [
+          "Was löst den Ruf im Tier aus?",
+          "Warum ist das Verhalten bei Weibchen häufiger?"
+        ],
+        "model": "Proximate Frage: Welche Reize und Mechanismen lösen den Warnruf aus? Hypothese: Der Anblick eines Greifvogels aktiviert über Sinnesorgane und Nervensystem ein Rufprogramm, dessen Schwelle durch Hormone beeinflusst wird. Ultimate Frage: Warum hat sich das gefährliche Warnen in der Evolution durchgesetzt? Hypothese: Weibchen leben bei nahen Verwandten; der Ruf schützt Träger gleicher Allele und erhöht die indirekte Fitness stärker, als er die direkte Fitness durch das eigene Risiko senkt.",
+        "criteria": [
+          "Ich formuliere eine proximate und eine ultimate Frage.",
+          "Ich beantworte beide mit passenden Hypothesen.",
+          "Ich verwende den Fitnessbegriff in der ultimaten Antwort."
+        ]
+      }
+    },
+    "review": "Wiederholung aus B12 LB 1 · proximate und ultimate Erklärungen"
+  },
+  {
+    "id": "b12-kosten-nutzen",
+    "lb": 4,
+    "section": "4",
+    "tracks": ["gA", "eA"],
+    "title": "Kosten-Nutzen-Analyse und Optimalitätsmodelle",
+    "period": "B12 LB 4 · Verhaltensökologie",
+    "intro": "Eine Strandkrabbe könnte jede Muschel knacken. Sie frisst aber vor allem mittelgroße. Optimalitätsmodelle erklären, wie Tiere Energie gewinnen und Zeit einteilen.",
+    "paragraphs": [
+      "Jedes Verhalten hat Kosten wie Energieverbrauch, Zeit, Verletzungs- und Feindrisiko, und einen Nutzen wie Nahrung, Schutz oder Paarungschancen. Ein Optimalitätsmodell sagt voraus, bei welcher Verhaltensweise der Nettonutzen am größten ist. Stimmen Beobachtungen mit der Vorhersage überein, wird die Hypothese gestützt, dass Selektion dieses Verhalten begünstigt hat.",
+      "Beim Nahrungserwerb vergleicht man den Energiegewinn pro Zeit. Große Muscheln liefern viel Energie, brauchen aber sehr lange zum Öffnen; kleine sind schnell geöffnet, enthalten aber wenig. Strandkrabben bevorzugen deshalb mittelgroße Muscheln mit dem höchsten Energiegewinn pro Sekunde Bearbeitungszeit. Ähnlich lässt sich vorhersagen, wann ein Tier einen ergiebigen Futterplatz verlässt, um einen neuen zu suchen.",
+      "Auch energieeffizientes Verhalten und Habitatwahl werden so untersucht: Zugvögel fliegen in Formation und sparen Kraft, Tiere wählen Lebensräume mit gutem Verhältnis aus Nahrung und Feindrisiko. Die vergleichende Methode prüft Hypothesen, indem sie verwandte Arten mit unterschiedlicher Lebensweise vergleicht. Modelle vereinfachen jedoch: Tiere optimieren oft mehrere Größen gleichzeitig."
+    ],
+    "example": "Modellwerte für Muscheln dreier Größen: klein 2 J Energie bei 10 s Öffnungszeit (0,2 J/s), mittel 6 J bei 15 s (0,4 J/s), groß 10 J bei 50 s (0,2 J/s). Das Modell sagt eine Bevorzugung mittelgroßer Muscheln voraus; Beobachtungen bestätigen das, große werden vor allem gefressen, wenn mittlere knapp sind.",
+    "takeaway": "Verhaltensökologen vergleichen Kosten und Nutzen eines Verhaltens; Optimalitätsmodelle sagen das Verhalten mit dem größten Nettonutzen voraus (beim Nahrungserwerb meist Energiegewinn pro Zeit), und Beobachtungen prüfen die Vorhersage.",
+    "sourceIds": ["lehrplan-ga", "lehrplan-ea", "bio13"],
+    "figures": ["b12-kosten-nutzen"],
+    "quiz": {
+      "question": "Warum bevorzugen Strandkrabben mittelgroße Muscheln, obwohl große mehr Energie enthalten?",
+      "answer": "Mittelgroße Muscheln liefern den höchsten Energiegewinn pro Zeiteinheit.",
+      "wrong": [
+        "Große Muscheln sind für Krabben giftig.",
+        "Krabben können große Muscheln grundsätzlich nicht öffnen."
+      ],
+      "explanation": "Optimalitätsmodelle vergleichen den Nettogewinn pro Zeit; die lange Bearbeitungszeit großer Muscheln senkt ihren Wert."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Kosten oder Nutzen?",
+      "instruction": "Ein Austernfischer sucht im Watt nach Muscheln. Ordne die Faktoren zu.",
+      "categories": ["Kosten", "Nutzen"],
+      "entries": [
+        { "text": "Energie aus dem Muschelfleisch", "target": 1, "feedback": "Der Energiegewinn ist der Nutzen." },
+        { "text": "Zeit zum Aufhämmern der Schale", "target": 0, "feedback": "Bearbeitungszeit fehlt für anderes." },
+        { "text": "Gefahr, beim Fressen von einem Falken überrascht zu werden", "target": 0, "feedback": "Feindrisiko ist eine Kostenkomponente." },
+        { "text": "Abnutzung des Schnabels an harten Schalen", "target": 0, "feedback": "Körperschäden sind Kosten." },
+        { "text": "Mehr Fettreserven für den Zug", "target": 1, "feedback": "Erhöht die Überlebenschance." }
+      ],
+      "conclusion": "Erst die Verrechnung aller Kosten und Nutzen erlaubt eine Vorhersage, welche Beute optimal ist."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ein Vogel kann zwischen zwei Beutetypen wählen: Raupen (40 J, Suchzeit plus Bearbeitung 20 s) und Käfer (90 J, 60 s). Berechne den Energiegewinn pro Sekunde und sage voraus, welche Beute er bevorzugt.",
+        "hints": [
+          "Teile die Energie durch die Zeit.",
+          "Welcher Wert ist größer?"
+        ],
+        "model": "Raupen: 40 J / 20 s = 2 J/s. Käfer: 90 J / 60 s = 1,5 J/s. Nach dem Optimalitätsmodell sollte der Vogel Raupen bevorzugen, obwohl ein Käfer mehr Energie enthält. Käfer lohnen sich vor allem, wenn Raupen selten werden und die Suchzeit für sie steigt.",
+        "criteria": [
+          "Ich berechne beide Raten richtig.",
+          "Ich leite die Vorhersage aus dem Vergleich ab.",
+          "Ich nenne eine Bedingung, unter der sich die Wahl ändert."
+        ]
+      },
+      "2": {
+        "prompt": "Beobachtungen zeigen, dass Krabben bei Anwesenheit von Möwen auch kleinere Muscheln fressen als das Modell vorhersagt. Erkläre die Abweichung und schlage eine Erweiterung des Modells vor.",
+        "hints": [
+          "Welche Kosten hat langes Hantieren bei Anwesenheit von Fressfeinden?",
+          "Welche Größe fehlt im einfachen Modell?"
+        ],
+        "model": "Das einfache Modell berücksichtigt nur Energie und Zeit. Sind Möwen in der Nähe, steigt das Risiko, beim langen Öffnen einer Muschel gefressen zu werden. Kleinere Muscheln sind schneller geöffnet und verkürzen die gefährliche Zeit; ein etwas geringerer Energiegewinn wird zugunsten der Sicherheit in Kauf genommen. Das Modell sollte das Feindrisiko als zusätzliche Kostengröße aufnehmen, etwa als Wahrscheinlichkeit, pro Sekunde Bearbeitung entdeckt zu werden.",
+        "criteria": [
+          "Ich nenne das Feindrisiko als zusätzliche Kosten.",
+          "Ich erkläre die Verschiebung zu kleineren Muscheln.",
+          "Ich schlage eine konkrete Modellerweiterung vor."
+        ]
+      }
+    },
+    "lab": "optimal"
+  },
+  {
+    "id": "b12-kooperation-altruismus",
+    "lb": 4,
+    "section": "4",
+    "tracks": ["gA", "eA"],
+    "title": "Kooperation und Altruismus",
+    "period": "B12 LB 4 · Verhaltensökologie",
+    "intro": "Löwinnen jagen gemeinsam, Vampirfledermäuse teilen Blut, Helfer ziehen fremde Junge groß. Wie kann sich selbstloses Verhalten in der Evolution durchsetzen?",
+    "paragraphs": [
+      "Kooperation bringt oft allen Beteiligten Vorteile: Gemeinsam jagende Löwinnen erlegen größere Beute, Moschusochsen bilden bei Gefahr einen Abwehrkreis um die Jungtiere, und bei vielen Vogelarten ziehen mehrere Erwachsene gemeinsam Junge groß. Solche Kooperation erhöht die direkte Fitness der Teilnehmenden.",
+      "Altruismus liegt vor, wenn ein Verhalten dem Empfänger nützt, den Handelnden aber in seiner direkten Fitness etwas kostet. Die Verwandtenselektion erklärt ihn mit der Hamilton-Regel: Altruismus wird begünstigt, wenn r · B > C gilt, wobei r der Verwandtschaftskoeffizient, B der Nutzen für den Empfänger und C die Kosten für den Helfer sind, jeweils gemessen in Nachkommen.",
+      "Gegenüber Nicht-Verwandten erklärt reziproker Altruismus Hilfe nach dem Prinzip „Wie du mir, so ich dir“: Vampirfledermäuse würgen Blut für hungrige Gruppenmitglieder hervor, die ihnen früher selbst geholfen haben. Das funktioniert nur, wenn sich Individuen wiedererkennen, oft begegnen und Betrüger, die nur nehmen, ausgeschlossen werden."
+    ],
+    "example": "Ein Helfer verzichtet auf eine eigene Brut mit erwartet 1 Jungen (C = 1) und ermöglicht seinen Eltern 3 zusätzliche Geschwister (B = 3, r = 0,5). r · B = 1,5 ist größer als C = 1: Das Helfen erhöht seine Gesamtfitness. Bei Halbgeschwistern (r = 0,25) wäre r · B = 0,75 kleiner als C, und Helfen würde sich nicht lohnen.",
+    "takeaway": "Kooperation nützt allen Beteiligten; Altruismus gegenüber Verwandten wird durch Verwandtenselektion begünstigt, wenn r · B > C gilt; reziproker Altruismus erklärt Hilfe zwischen Nicht-Verwandten bei wiederholten Begegnungen.",
+    "sourceIds": ["lehrplan-ga", "lehrplan-ea", "bio13"],
+    "figures": ["b12-kooperation-altruismus"],
+    "quiz": {
+      "question": "Ein Tier kann einem Cousin (r = 0,125) helfen; der Nutzen beträgt 4 Nachkommen, die Kosten 1 eigener Nachkomme. Was sagt die Hamilton-Regel?",
+      "answer": "Helfen wird nicht begünstigt, weil r · B = 0,5 kleiner ist als C = 1.",
+      "wrong": [
+        "Helfen wird begünstigt, weil der Nutzen größer ist als die Kosten.",
+        "Die Hamilton-Regel gilt nur für Geschwister und ist hier nicht anwendbar."
+      ],
+      "explanation": "Der Nutzen muss mit der Wahrscheinlichkeit gemeinsamer Allele gewichtet werden: 0,125 · 4 = 0,5 < 1."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Welche Erklärung passt?",
+      "instruction": "Ordne jedes Verhalten der passenden Erklärung zu.",
+      "categories": ["Kooperation mit direktem Nutzen", "Verwandtenselektion", "reziproker Altruismus"],
+      "entries": [
+        { "text": "Löwinnen jagen gemeinsam und teilen große Beute.", "target": 0, "feedback": "Alle Jägerinnen erhalten mehr Nahrung." },
+        { "text": "Arbeiterinnen eines Bienenvolks verzichten auf eigene Fortpflanzung.", "target": 1, "feedback": "Sie fördern die Fortpflanzung naher Verwandter." },
+        { "text": "Vampirfledermäuse teilen Blut bevorzugt mit Tieren, die früher geteilt haben.", "target": 2, "feedback": "Gegenseitigkeit über wiederholte Begegnungen." },
+        { "text": "Moschusochsen bilden einen Kreis um die Kälber.", "target": 0, "feedback": "Der Schutz nützt der ganzen Gruppe einschließlich der eigenen Kälber." },
+        { "text": "Ein Erdhörnchen-Weibchen warnt seine Schwestern.", "target": 1, "feedback": "Der Nutzen für Verwandte überwiegt die Kosten." }
+      ],
+      "conclusion": "Scheinbar selbstloses Verhalten lässt sich über direkte Vorteile, Verwandtschaft oder Gegenseitigkeit erklären, nicht über einen Nutzen für die Art."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Prüfe mit der Hamilton-Regel, ob ein Tier seinem Neffen (r = 0,25) helfen sollte, wenn das 2 zusätzliche Nachkommen des Neffen ermöglicht und es selbst 0,4 Nachkommen kostet.",
+        "hints": [
+          "Berechne r · B.",
+          "Vergleiche mit C."
+        ],
+        "model": "r · B = 0,25 · 2 = 0,5. C = 0,4. Da 0,5 > 0,4 gilt, erhöht das Helfen die Gesamtfitness; nach der Hamilton-Regel wird dieses Verhalten durch Verwandtenselektion begünstigt.",
+        "criteria": [
+          "Ich setze r, B und C richtig ein.",
+          "Ich rechne korrekt.",
+          "Ich ziehe die Schlussfolgerung aus dem Vergleich."
+        ]
+      },
+      "2": {
+        "prompt": "Erkläre, warum reziproker Altruismus bei Vampirfledermäusen funktioniert, bei vielen Insekten mit kurzer Lebensdauer aber kaum vorkommt. Gehe auf das Problem der Betrüger ein.",
+        "hints": [
+          "Welche Voraussetzungen braucht Gegenseitigkeit?",
+          "Was passiert, wenn ein Tier nimmt, aber nie gibt?"
+        ],
+        "model": "Reziproker Altruismus setzt voraus, dass sich Tiere häufig wieder begegnen, sich individuell erkennen und sich an frühere Hilfe erinnern. Vampirfledermäuse leben lange in stabilen Gruppen und erfüllen diese Bedingungen; eine Fledermaus, die ohne Blutmahlzeit bleibt, kann ohne Hilfe nach wenigen Nächten sterben, deshalb ist der Nutzen groß. Betrüger, die nur nehmen, werden nicht mehr versorgt und verlieren den Vorteil. Kurzlebige Insekten ohne individuelles Erkennen könnten Betrüger nicht ausschließen; Hilfe würde ausgenutzt und sich nicht durchsetzen.",
+        "criteria": [
+          "Ich nenne Wiedererkennen und wiederholte Begegnungen als Voraussetzung.",
+          "Ich erkläre den Ausschluss von Betrügern.",
+          "Ich begründe den Unterschied zu kurzlebigen Insekten."
+        ]
+      }
+    },
+    "lab": "hamilton"
+  },
+  {
+    "id": "b12-aggression",
+    "lb": 4,
+    "section": "4",
+    "tracks": ["gA", "eA"],
+    "title": "Aggression und ihre Kontrolle",
+    "period": "B12 LB 4 · Verhaltensökologie",
+    "intro": "Rothirsche röhren, schreiten nebeneinander her und schieben die Geweihe gegeneinander. Ernsthafte Verletzungen sind selten. Warum kämpfen Tiere so vorsichtig?",
+    "paragraphs": [
+      "Aggressives Verhalten dient dem Zugang zu Ressourcen wie Nahrung, Revieren oder Paarungspartnern. Es tritt in Intensitätsstufen auf: Drohen (Imponieren, Laute, Drohgesten) kostet wenig und kann einen Konflikt bereits entscheiden. Im Kommentkampf messen Rivalen ihre Kräfte nach festen Regeln, ohne gefährliche Waffen voll einzusetzen. Der Beschädigungskampf mit Verletzungsabsicht ist selten.",
+      "Die Kosten-Nutzen-Analyse erklärt die Abstufung: Jede Eskalation erhöht das Verletzungs- und Todesrisiko. Unterlegene profitieren davon, früh aufzugeben, wenn sie die Stärke des Gegners einschätzen können; ein Beschädigungskampf lohnt sich vor allem, wenn der Ressourcenwert sehr hoch ist und die Gegner gleich stark sind, etwa bei der einzigen Paarungschance des Jahres.",
+      "Aggression wird in Gruppen und Räumen kontrolliert. In einer Rangordnung kennen die Tiere ihre Position; Auseinandersetzungen werden seltener, weil Rangniedere ausweichen. Bei der Territorialität verteidigt ein Tier ein Revier, oft schon durch Gesang oder Duftmarken; Nachbarn respektieren die Grenzen und sparen so Kampfkosten."
+    ],
+    "example": "Rothirsche in der Brunft: Zuerst röhren sie gegeneinander; die Ruffrequenz gibt Hinweise auf die Kondition. Ist der Rivale nicht unterlegen, folgt ein Parallelmarsch, in dem die Tiere Körpergröße vergleichen. Erst wenn auch das keinen Sieger bringt, verhaken sie die Geweihe zum Schiebekampf. Die meisten Konflikte enden vor dem Geweihkampf.",
+    "takeaway": "Aggression verläuft in Stufen vom Drohen über den Kommentkampf bis zum seltenen Beschädigungskampf; die Kosten-Nutzen-Bilanz bestimmt die Eskalation, Rangordnung und Territorialität kontrollieren Aggression und senken ihre Kosten.",
+    "sourceIds": ["lehrplan-ga", "lehrplan-ea", "bio13"],
+    "figures": ["b12-aggression"],
+    "quiz": {
+      "question": "Warum führen Rivalen meist Kommentkämpfe statt Beschädigungskämpfe?",
+      "answer": "Weil Verletzungen hohe Fitnesskosten verursachen und die Stärke auch ohne Verletzung verglichen werden kann.",
+      "wrong": [
+        "Weil Tiere ihre Artgenossen zum Wohl der Art schonen.",
+        "Weil Tiere ihre Waffen nur gegen Fressfeinde einsetzen können."
+      ],
+      "explanation": "Kommentkämpfe senken die Kosten für beide Rivalen; die Erklärung „zum Wohl der Art“ ist kein Selektionsargument."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Eskalation eines Kampfes",
+      "instruction": "Ordne die Stufen eines Rivalenkonflikts nach steigender Intensität und steigenden Kosten.",
+      "categories": ["1", "2", "3", "4"],
+      "entries": [
+        { "text": "Imponieren und Drohen: Röhren, Aufrichten, Zeigen der Waffen", "target": 0, "feedback": "Geringe Kosten, oft schon entscheidend." },
+        { "text": "Parallelmarsch: Vergleich von Größe und Kondition", "target": 1, "feedback": "Weitere Information ohne Körperkontakt." },
+        { "text": "Kommentkampf: Geweihschieben nach festen Regeln", "target": 2, "feedback": "Kräftemessen mit begrenztem Risiko." },
+        { "text": "Beschädigungskampf mit Verletzungsabsicht", "target": 3, "feedback": "Höchstes Risiko, nur bei hohem Ressourcenwert und Gleichstand." }
+      ],
+      "conclusion": "Jede Stufe liefert Information über den Gegner; wer unterlegen ist, steigt früh aus und spart Kosten."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre, wie eine stabile Rangordnung in einer Hühnerschar Aggression verringert, und nenne einen Vorteil auch für rangniedere Tiere.",
+        "hints": [
+          "Was passiert in den ersten Tagen nach dem Zusammensetzen der Gruppe?",
+          "Was hätte ein rangniederes Tier ohne Rangordnung zu befürchten?"
+        ],
+        "model": "Beim Zusammensetzen der Gruppe hacken die Hühner häufig aufeinander ein, bis jede Beziehung geklärt ist. Danach weicht ein rangniederes Huhn einem ranghöheren aus, ohne dass gekämpft wird; die Zahl der Auseinandersetzungen sinkt deutlich. Rangniedere haben zwar später Zugang zum Futter, vermeiden aber Verletzungen durch ständige Kämpfe, die sie meist verlieren würden, und profitieren weiterhin vom Schutz der Gruppe.",
+        "criteria": [
+          "Ich beschreibe die Entstehung der Rangordnung.",
+          "Ich erkläre die Verringerung der Aggression.",
+          "Ich nenne einen Vorteil für Rangniedere."
+        ]
+      },
+      "2": {
+        "prompt": "See-Elefanten-Bullen tragen in der Paarungszeit heftige Beschädigungskämpfe aus, viele Revierkämpfe bei Singvögeln bleiben dagegen beim Gesang. Erkläre den Unterschied mit einer Kosten-Nutzen-Analyse.",
+        "hints": [
+          "Wie viele Weibchen kann ein siegreicher See-Elefant begatten?",
+          "Was gewinnt ein Singvogel durch ein Revier, und was kostet ihn eine Verletzung?"
+        ],
+        "model": "Ein siegreicher See-Elefant kann einen ganzen Harem begatten, Unterlegene bleiben oft ohne jeden Nachwuchs. Der Ressourcenwert ist also extrem hoch, und das Risiko einer Verletzung wird in Kauf genommen. Bei Singvögeln ist der Unterschied zwischen zwei Revieren meist gering, und es gibt Ausweichmöglichkeiten; eine Verletzung würde dagegen Flug und Nahrungssuche gefährden. Hier überwiegen die Kosten eines Kampfes, und der Gesang als billiges Signal genügt zur Abgrenzung.",
+        "criteria": [
+          "Ich vergleiche den Ressourcenwert in beiden Fällen.",
+          "Ich vergleiche die Kosten einer Eskalation.",
+          "Ich leite das unterschiedliche Verhalten schlüssig ab."
+        ]
+      }
+    },
+    "lab": "aggression"
+  },
+  {
+    "id": "b12-partnerwahl",
+    "lb": 4,
+    "section": "4",
+    "tracks": ["gA", "eA"],
+    "title": "Partnerwahl und Paarungssysteme",
+    "period": "B12 LB 4 · Verhaltensökologie",
+    "intro": "Das Rad des Pfaus ist schwer, auffällig und für Fressfeinde ein Geschenk. Trotzdem hat es sich durchgesetzt. Die sexuelle Selektion erklärt, warum.",
+    "paragraphs": [
+      "Weibchen investieren bei den meisten Tierarten mehr in den Nachwuchs: große, nährstoffreiche Eizellen, Trächtigkeit, Säugen. Ihr Fortpflanzungserfolg ist durch diese Investition begrenzt, der von Männchen vor allem durch die Zahl der Paarungen. Deshalb konkurrieren meist Männchen um Weibchen (intrasexuelle Selektion), und Weibchen wählen unter ihnen aus (intersexuelle Selektion).",
+      "Nach dem Handicap-Prinzip sind auffällige Merkmale wie das Pfauenrad ehrliche Signale: Nur Männchen in guter Kondition und mit guten Erbanlagen können sich die Kosten des Merkmals leisten. Weibchen, die solche Männchen wählen, erhalten Nachkommen mit besseren Überlebens- und Paarungschancen. Ein billiges Signal ließe sich dagegen fälschen und hätte keinen Informationswert.",
+      "Paarungssysteme hängen von der Verteilung der Ressourcen und dem Brutpflegebedarf ab. Bei Monogamie bleibt ein Paar für eine Brut oder länger zusammen; das ist häufig, wenn beide Eltern für die Aufzucht gebraucht werden, etwa bei vielen Singvögeln. Polygamie umfasst Polygynie (ein Männchen, mehrere Weibchen, etwa beim Rothirsch) und die seltenere Polyandrie (ein Weibchen, mehrere Männchen, etwa beim Odinshühnchen, bei dem die Männchen brüten)."
+    ],
+    "example": "In einem Versuch mit Pfauen wurden bei einigen Männchen Augenflecken aus dem Rad entfernt. Diese Männchen wurden seltener gewählt und hatten weniger Paarungen. Außerdem überlebten Junge von Männchen mit prächtigeren Rädern in Gehegeversuchen besser, was das Handicap-Prinzip stützt.",
+    "takeaway": "Höhere elterliche Investition macht Weibchen meist wählerisch und Männchen konkurrierend; nach dem Handicap-Prinzip sind kostspielige Merkmale ehrliche Signale für Qualität. Paarungssysteme (Monogamie, Polygynie, Polyandrie) hängen von Ressourcen und Brutpflegebedarf ab.",
+    "sourceIds": ["lehrplan-ga", "lehrplan-ea", "bio13"],
+    "figures": ["b12-partnerwahl"],
+    "quiz": {
+      "question": "Warum ist ein kostspieliges Merkmal nach dem Handicap-Prinzip ein verlässliches Signal?",
+      "answer": "Nur Männchen in guter Verfassung können sich die Kosten leisten; schwache können es nicht fälschen.",
+      "wrong": [
+        "Weil Weibchen kostspielige Merkmale grundsätzlich schöner finden.",
+        "Weil das Merkmal Fressfeinde fernhält und so das Weibchen schützt."
+      ],
+      "explanation": "Die Kosten machen das Signal ehrlich; der Zusammenhang zwischen Merkmal und Qualität kann nicht billig vorgetäuscht werden."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Paarungssysteme bestimmen",
+      "instruction": "Ordne jede Beschreibung dem Paarungssystem zu.",
+      "categories": ["Monogamie", "Polygynie", "Polyandrie"],
+      "entries": [
+        { "text": "Ein Rothirsch verteidigt in der Brunft ein Rudel aus mehreren Hirschkühen.", "target": 1, "feedback": "Ein Männchen paart sich mit mehreren Weibchen." },
+        { "text": "Ein Schwanenpaar zieht über Jahre gemeinsam Junge groß.", "target": 0, "feedback": "Langfristige Paarbindung." },
+        { "text": "Ein Odinshühnchen-Weibchen legt Gelege für mehrere Männchen, die allein brüten.", "target": 2, "feedback": "Ein Weibchen mit mehreren Männchen." },
+        { "text": "Ein See-Elefanten-Bulle bewacht einen Harem an einem Strand.", "target": 1, "feedback": "Klassische Haremspolygynie." },
+        { "text": "Ein Amselpaar brütet gemeinsam und füttert beide die Jungen.", "target": 0, "feedback": "Beide Eltern werden für die Aufzucht gebraucht." }
+      ],
+      "conclusion": "Wo ein Geschlecht die Brutpflege übernimmt und Ressourcen bündelbar sind, entsteht oft Polygamie; wo beide Eltern nötig sind, Monogamie."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre, warum bei den meisten Tierarten die Männchen um die Weibchen konkurrieren und nicht umgekehrt.",
+        "hints": [
+          "Wer investiert mehr Energie in eine Keimzelle und in den Nachwuchs?",
+          "Was begrenzt jeweils die Zahl der Nachkommen?"
+        ],
+        "model": "Weibchen bilden wenige, große Eizellen und tragen oft die Kosten von Trächtigkeit, Eiablage oder Säugen. Ihr Fortpflanzungserfolg ist durch diese Investition begrenzt, nicht durch die Zahl der Partner. Männchen bilden sehr viele kleine Spermien; ihr Fortpflanzungserfolg steigt mit der Zahl der Paarungen. Weibchen werden so zur begrenzenden Ressource, um die Männchen konkurrieren, und für Weibchen lohnt es sich, wählerisch zu sein.",
+        "criteria": [
+          "Ich vergleiche die Investition beider Geschlechter.",
+          "Ich nenne den begrenzenden Faktor für jeden.",
+          "Ich leite Konkurrenz und Wahl daraus ab."
+        ]
+      },
+      "2": {
+        "prompt": "Beim Odinshühnchen sind die Weibchen bunter gefärbt und kämpfen um Männchen. Erkläre diese Umkehr der Geschlechterrollen.",
+        "hints": [
+          "Wer brütet und versorgt die Küken?",
+          "Was wird dadurch zur begrenzenden Ressource?"
+        ],
+        "model": "Beim Odinshühnchen übernehmen die Männchen das Brüten und die Aufzucht. Ein Männchen kann nur ein Gelege gleichzeitig betreuen; brütende Männchen werden zur begrenzenden Ressource. Weibchen können dagegen mehrere Gelege für verschiedene Männchen legen. Deshalb konkurrieren die Weibchen um Männchen, und sexuelle Selektion hat bei ihnen auffällige Färbung begünstigt. Der Fall bestätigt, dass die elterliche Investition und nicht das Geschlecht an sich über die Rollen entscheidet.",
+        "criteria": [
+          "Ich nenne die Brutpflege durch Männchen.",
+          "Ich erkläre die Männchen als begrenzende Ressource.",
+          "Ich ziehe den allgemeinen Schluss zur elterlichen Investition."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b12-elternaufwand",
+    "lb": 4,
+    "section": "4",
+    "tracks": ["gA", "eA"],
+    "title": "Elternaufwand und Eltern-Kind-Konflikt",
+    "period": "B12 LB 4 · Verhaltensökologie",
+    "intro": "Ein Junges bettelt, obwohl es schon allein fressen könnte, und die Mutter wendet sich ab. Elternaufwand ist eine Investition, bei der Eltern und Kinder unterschiedliche Interessen haben.",
+    "paragraphs": [
+      "Elternaufwand ist jede Investition in einen Nachkommen, die die Überlebenschance dieses Nachkommens erhöht, aber die Fähigkeit der Eltern verringert, in weitere Nachkommen zu investieren: Brüten, Füttern, Säugen, Verteidigen. Brutpflege lohnt sich, wenn der Gewinn an überlebenden Jungen die Kosten für künftige Fortpflanzung übersteigt.",
+      "Wer die Brutpflege übernimmt, hängt von der Fortpflanzungsbiologie ab. Bei Säugetieren säugen die Weibchen; Männchen beteiligen sich nur bei manchen Arten. Bei vielen Fischen mit äußerer Befruchtung bewachen dagegen Männchen das Gelege, etwa der Stichling, der ein Nest baut und Eier mehrerer Weibchen betreut.",
+      "Weil ein Junges mit sich selbst zu 100 % verwandt ist, mit künftigen Geschwistern aber nur zu 50 %, bewertet es die elterliche Investition anders als die Mutter, die mit allen ihren Kindern gleich verwandt ist. Daraus entsteht der Eltern-Kind-Konflikt: Das Junge fordert länger und mehr Versorgung, als für die Mutter optimal ist. Ein Beispiel ist der Entwöhnungskonflikt bei Säugetieren."
+    ],
+    "example": "Ein Paviankind versucht immer wieder zu saugen, als die Mutter es entwöhnt; es schreit und zeigt Wutanfälle. Für die Mutter wäre es günstiger, Energie in das nächste Junge zu stecken, für das Paviankind lohnt sich die zusätzliche Milch noch, weil es sich doppelt so hoch bewertet wie ein künftiges Geschwister.",
+    "takeaway": "Elternaufwand erhöht das Überleben eines Nachkommens auf Kosten künftiger Fortpflanzung; wer pflegt, hängt von der Fortpflanzungsbiologie ab. Weil Junge sich selbst höher bewerten als Geschwister, entsteht ein Eltern-Kind-Konflikt um Dauer und Umfang der Versorgung.",
+    "sourceIds": ["lehrplan-ga", "lehrplan-ea", "bio13"],
+    "figures": ["b12-elternaufwand"],
+    "quiz": {
+      "question": "Warum fordert ein Jungtier oft mehr Versorgung, als für seine Mutter optimal ist?",
+      "answer": "Es ist mit sich selbst näher verwandt als mit künftigen Geschwistern und bewertet die eigene Versorgung deshalb höher.",
+      "wrong": [
+        "Es weiß nicht, wie viel Milch die Mutter noch hat.",
+        "Die Mutter bevorzugt grundsätzlich jüngere Nachkommen, deshalb muss es stärker betteln."
+      ],
+      "explanation": "Für das Junge zählen eigene Vorteile mit r = 1, die der Geschwister mit r = 0,5; die Mutter gewichtet alle Kinder gleich."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Wer betreibt Brutpflege?",
+      "instruction": "Ordne zu, welches Elternteil bei der Art vor allem Brutpflege leistet.",
+      "categories": ["vor allem Weibchen", "vor allem Männchen", "beide Eltern"],
+      "entries": [
+        { "text": "Rothirsch: Hirschkühe säugen und führen die Kälber.", "target": 0, "feedback": "Bei polygynen Säugetieren pflegt meist das Weibchen." },
+        { "text": "Dreistachliger Stichling: Das Männchen baut ein Nest und fächelt den Eiern Wasser zu.", "target": 1, "feedback": "Bei äußerer Befruchtung bleibt oft das Männchen beim Gelege." },
+        { "text": "Kohlmeise: Beide füttern die Nestlinge.", "target": 2, "feedback": "Viele Singvögel brauchen beide Eltern." },
+        { "text": "Seepferdchen: Das Männchen trägt die Eier in einer Bruttasche.", "target": 1, "feedback": "Eine besonders weit gehende Brutpflege durch Männchen." },
+        { "text": "Wildkaninchen: Die Häsin säugt die Jungen im Bau.", "target": 0, "feedback": "Säugen ist an das Weibchen gebunden." }
+      ],
+      "conclusion": "Brutpflege folgt nicht einem festen Geschlechterschema, sondern den Kosten und Nutzen bei der jeweiligen Fortpflanzungsweise."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre, warum bei vielen Fischarten das Männchen und bei Säugetieren meist das Weibchen Brutpflege betreibt.",
+        "hints": [
+          "Wo werden die Eier befruchtet und wer ist dann in der Nähe?",
+          "Wer kann die Jungen bei Säugetieren ernähren?"
+        ],
+        "model": "Bei Fischen mit äußerer Befruchtung legt das Weibchen die Eier ab, und das Männchen besamt sie danach; es ist zuletzt beim Gelege und oft ohnehin in seinem Revier, wo es weitere Weibchen anlocken kann. Brutpflege kostet es deshalb wenig zusätzliche Paarungschancen. Bei Säugetieren wachsen die Jungen im Körper des Weibchens heran und werden gesäugt; nur das Weibchen kann diese Versorgung leisten, und das Männchen kann seine Fitness eher durch weitere Paarungen steigern.",
+        "criteria": [
+          "Ich erkläre die Rolle der äußeren Befruchtung.",
+          "Ich nenne Trächtigkeit und Säugen bei Säugetieren.",
+          "Ich argumentiere mit Kosten und Nutzen für jedes Geschlecht."
+        ]
+      },
+      "2": {
+        "prompt": "Ein Junges kann die Mutter durch 1 Einheit Milch um einen Nutzen von 0,8 Einheiten für sich selbst erhöhen; dieselbe Milch würde einem künftigen Geschwister 1 Einheit nützen. Leite ab, ob Mutter und Junges die Milchgabe unterschiedlich bewerten.",
+        "hints": [
+          "Die Mutter ist mit beiden Kindern zu 0,5 verwandt.",
+          "Das Junge gewichtet sich selbst mit 1 und das Geschwister mit 0,5."
+        ],
+        "model": "Aus Sicht der Mutter: Nutzen für das jetzige Junge 0,5 · 0,8 = 0,4, für das künftige Geschwister 0,5 · 1 = 0,5. Die Mutter sollte die Milch also für das künftige Junge aufsparen. Aus Sicht des Jungen: eigener Nutzen 1 · 0,8 = 0,8, Nutzen für das Geschwister 0,5 · 1 = 0,5. Das Junge sollte die Milch weiter fordern. Die unterschiedliche Bewertung ist der Kern des Eltern-Kind-Konflikts.",
+        "criteria": [
+          "Ich gewichte die Nutzen mit den richtigen Verwandtschaftskoeffizienten.",
+          "Ich vergleiche die Sicht von Mutter und Jungem.",
+          "Ich benenne den Konflikt als Ergebnis."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b12-kommunikation-signale",
+    "lb": 4,
+    "section": "4",
+    "tracks": ["eA"],
+    "title": "Kommunikation: Signale, Ehrlichkeit und Fälschung",
+    "period": "B12 LB 4 · Verhaltensökologie",
+    "intro": "Eine Honigbiene tanzt die Lage einer Futterquelle, eine Schwebfliege sieht aus wie eine Wespe. Kommunikation kann informieren oder täuschen.",
+    "paragraphs": [
+      "Im Sender-Empfänger-Modell codiert ein Sender eine Information in ein Signal, das über einen Kanal übertragen wird: optisch, akustisch, chemisch oder taktil. Der Empfänger nimmt das Signal mit Sinnesorganen auf, decodiert es und ändert sein Verhalten. Kommunikation liegt vor, wenn sich ein Signal in der Evolution entwickelt hat, weil es das Verhalten von Empfängern beeinflusst.",
+      "Ein Signal bleibt nur stabil, wenn es sich für beide Seiten lohnt. Ehrliche Signale sind oft kostspielig oder an körperliche Eigenschaften gebunden, sodass sie kaum zu fälschen sind, wie das tiefe Röhren großer Hirsche. Beim Schwänzeltanz der Honigbiene haben Sender und Empfänger dasselbe Interesse; Richtung und Dauer des Tanzes geben Richtung und Entfernung der Futterquelle an.",
+      "Bei der Signalfälschung nutzt ein Sender ein Signal, das bei Empfängern eine für ihn vorteilhafte Reaktion auslöst. Harmlose Schwebfliegen ahmen die Warnfarbe wehrhafter Wespen nach (Mimikry); weibliche Leuchtkäfer einer Art imitieren die Lichtsignale einer anderen Art und fressen die angelockten Männchen. Fälschungen funktionieren nur, solange sie selten genug sind, dass sich die Reaktion auf das echte Signal für den Empfänger weiter lohnt."
+    ],
+    "example": "Eine Sammelbiene findet eine Futterquelle 60° rechts von der Sonnenrichtung. Auf der senkrechten Wabe tanzt sie die Schwänzelstrecke 60° rechts von der Senkrechten; je länger die Schwänzelphase dauert, desto weiter ist die Quelle entfernt. Stockgenossinnen folgen ihr, nehmen den Duft der Blüten auf und fliegen los.",
+    "takeaway": "Im Sender-Empfänger-Modell überträgt ein Signal Information, die das Verhalten des Empfängers ändert; ehrliche Signale sind kostspielig oder an Eigenschaften gebunden, Signalfälschung (Mimikry, Lockfallen) nutzt die Reaktion des Empfängers aus und bleibt nur stabil, solange sie selten ist.",
+    "sourceIds": ["lehrplan-ea", "bio13"],
+    "figures": ["b12-kommunikation-signale"],
+    "quiz": {
+      "question": "Warum können harmlose Schwebfliegen mit Wespenfärbung nicht beliebig häufig werden, ohne ihren Schutz zu verlieren?",
+      "answer": "Fressen Vögel zu oft harmlose Nachahmer, lohnt sich das Meiden der Warnfärbung für sie nicht mehr.",
+      "wrong": [
+        "Weil Wespen die Schwebfliegen sonst als Konkurrenz vertreiben würden.",
+        "Weil die Warnfarbe bei häufigen Tieren chemisch verblasst."
+      ],
+      "explanation": "Die Fälschung funktioniert parasitisch auf dem ehrlichen Signal; wird sie zu häufig, lernen Empfänger, das Signal zu ignorieren."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Ehrliches Signal oder Fälschung?",
+      "instruction": "Ordne jedes Signal zu.",
+      "categories": ["ehrliches Signal", "Signalfälschung"],
+      "entries": [
+        { "text": "Eine Wespe zeigt schwarz-gelbe Warnfärbung.", "target": 0, "feedback": "Die Färbung zeigt einen echten Stachel an." },
+        { "text": "Eine Schwebfliege ohne Stachel trägt dieselbe Färbung.", "target": 1, "feedback": "Bates’sche Mimikry: Nachahmung ohne Wehrhaftigkeit." },
+        { "text": "Ein großer Hirsch röhrt mit tiefer Stimme.", "target": 0, "feedback": "Die Tonhöhe hängt an der Körpergröße." },
+        { "text": "Ein Leuchtkäferweibchen ahmt die Blinkfolge einer fremden Art nach.", "target": 1, "feedback": "Sie lockt fremde Männchen als Beute an." },
+        { "text": "Eine Honigbiene tanzt die Richtung einer Futterquelle.", "target": 0, "feedback": "Sender und Empfänger haben gemeinsame Interessen." }
+      ],
+      "conclusion": "Ob ein Signal ehrlich bleibt, hängt von Kosten, Bindung an Eigenschaften und gemeinsamen Interessen ab."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Beschreibe den Schwänzeltanz der Honigbiene mit dem Sender-Empfänger-Modell.",
+        "hints": [
+          "Was ist die Information, was das Signal, was der Kanal?",
+          "Wie ändert sich das Verhalten der Empfängerinnen?"
+        ],
+        "model": "Sender ist die Sammelbiene, die Information ist Richtung und Entfernung einer Futterquelle. Sie codiert die Richtung als Winkel der Schwänzelstrecke zur Senkrechten und die Entfernung über die Dauer der Schwänzelphase. Kanäle sind taktil und über Vibrationen im Dunkel des Stocks, ergänzt durch Duft. Die Empfängerinnen folgen der Tänzerin, decodieren den Winkel relativ zur Sonne und fliegen zur Futterquelle.",
+        "criteria": [
+          "Ich benenne Sender, Information, Signal und Empfänger.",
+          "Ich erkläre die Codierung von Richtung und Entfernung.",
+          "Ich beschreibe die Verhaltensänderung der Empfängerinnen."
+        ]
+      },
+      "2": {
+        "prompt": "Erkläre mit Kosten und Nutzen, warum Signalfälschung bei Kuckuckseiern so weit entwickelt ist, und sage voraus, wie sich das Erkennungsvermögen der Wirte entwickelt.",
+        "hints": [
+          "Was verliert ein Wirt, der ein Kuckuckskind aufzieht?",
+          "Welche Wirte haben mehr eigene Nachkommen?"
+        ],
+        "model": "Ein Wirt, der ein Kuckucksküken aufzieht, verliert meist seine ganze Brut; die Kosten der Täuschung sind für ihn sehr hoch. Wirte, die fremde Eier erkennen und entfernen, haben deshalb mehr eigene Nachkommen, und ihr Erkennungsvermögen wird begünstigt. Für Kuckucke bedeutet das, dass nur sehr genaue Fälschungen erfolgreich sind; so werden immer bessere Nachahmungen selektiert. Ich sage ein fortgesetztes Wettrüsten voraus, in dem Wirte feinere Unterschiede erkennen und Kuckucke besser fälschen.",
+        "criteria": [
+          "Ich nenne die hohen Kosten für den Wirt.",
+          "Ich erkläre die Selektion auf Erkennen und auf Fälschen.",
+          "Ich leite eine begründete Vorhersage ab."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b12-primaten-sozialverhalten",
+    "lb": 4,
+    "section": "4",
+    "tracks": ["eA"],
+    "title": "Sozialverhalten von Primaten und Menschen",
+    "period": "B12 LB 4 · Verhaltensökologie",
+    "intro": "Gorillas leben im Harem, Gibbons in Paaren, Bonobos lösen Konflikte durch Zuwendung. Was erklärt diese Vielfalt, und was folgt daraus für den Menschen?",
+    "paragraphs": [
+      "Primaten zeigen sehr unterschiedliche Sozialsysteme: Bei Gorillas lebt ein Silberrücken mit mehreren Weibchen (Polygynie); Schimpansen leben in Gruppen mit mehreren Männchen und Weibchen, in denen sich beide Geschlechter mit mehreren Partnern paaren; Gibbons leben in Paaren. Bonobos, die nächsten Verwandten der Schimpansen, sind weniger aggressiv; Weibchen bilden starke Bündnisse.",
+      "Exogene Ursachen dieser Vielfalt sind Umweltbedingungen wie Verteilung und Menge der Nahrung, Feinddruck und Lebensraum: Verstreute, reichliche Nahrung erlaubt größere, stabilere Gruppen. Endogene Ursachen liegen im Organismus selbst, etwa Hormone, genetische Ausstattung, Körperbau und individuelle Entwicklung. Ein Merkmal wie die relative Hodengröße zeigt die Spermienkonkurrenz: Schimpansen haben große, Gorillas kleine Hoden.",
+      "Beim Menschen weisen geringer Größenunterschied der Geschlechter, hoher väterlicher Aufwand und lange Kindheit auf eine Tendenz zur Paarbindung hin. Menschliches Verhalten ist aber zugleich stark kulturell geprägt und unterscheidet sich zwischen Gesellschaften erheblich. Einseitig biologistische Erklärungen, die Rollenbilder oder Ungleichheit als „natürlich“ rechtfertigen, übersehen Kultur, Lernen und Freiheit und begehen oft einen naturalistischen Fehlschluss."
+    ],
+    "example": "Schimpansenmännchen haben im Verhältnis zum Körper sehr große Hoden, Gorillamännchen trotz ihres hohen Gewichts sehr kleine; der Mensch liegt dazwischen. Das passt zu den Paarungssystemen: Bei Schimpansen konkurrieren Spermien mehrerer Männchen, bei Gorillas sichert der Silberrücken den Zugang zu den Weibchen bereits durch Verhalten.",
+    "takeaway": "Primaten zeigen verschiedene Sozialsysteme, deren Vielfalt exogene (Nahrung, Feinddruck) und endogene Ursachen (Hormone, Gene, Entwicklung) hat; menschliches Sozialverhalten ist biologisch beeinflusst, aber stark kulturell geformt, daher sind einseitig biologistische Erklärungen kritisch zu prüfen.",
+    "sourceIds": ["lehrplan-ea", "humanorigins", "bio13"],
+    "figures": ["b12-primaten-sozialverhalten"],
+    "quiz": {
+      "question": "Welche Aussage über menschliches Sozialverhalten ist fachlich angemessen?",
+      "answer": "Biologische Anlagen beeinflussen es, doch Kultur und Lernen formen es stark und je nach Gesellschaft verschieden.",
+      "wrong": [
+        "Es ist vollständig genetisch festgelegt wie bei Gorillas.",
+        "Biologische Einflüsse spielen beim Menschen überhaupt keine Rolle."
+      ],
+      "explanation": "Menschliches Verhalten entsteht im Zusammenspiel biologischer und kultureller Faktoren; beide Extreme verkürzen den Befund."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Exogen oder endogen?",
+      "instruction": "Ordne jede Ursache für Sozialverhalten zu.",
+      "categories": ["exogene Ursache", "endogene Ursache"],
+      "entries": [
+        { "text": "Früchte stehen nur in einzelnen Bäumen zur Verfügung.", "target": 0, "feedback": "Die Nahrungsverteilung liegt in der Umwelt." },
+        { "text": "Der Testosteronspiegel steigt bei Rangkämpfen.", "target": 1, "feedback": "Hormone wirken im Organismus." },
+        { "text": "Leoparden jagen in der Savanne häufiger als im Wald.", "target": 0, "feedback": "Feinddruck ist ein Umweltfaktor." },
+        { "text": "Eine lange Kindheit ermöglicht viel Lernen.", "target": 1, "feedback": "Ein Merkmal der individuellen Entwicklung." },
+        { "text": "Im Lebensraum gibt es nur wenige sichere Schlafplätze.", "target": 0, "feedback": "Eine Eigenschaft des Lebensraums." }
+      ],
+      "conclusion": "Sozialsysteme entstehen im Zusammenspiel äußerer und innerer Ursachen; keine Ursache allein erklärt sie."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche Gorilla und Schimpanse nach Paarungssystem, Geschlechtsunterschied in der Körpergröße und relativer Hodengröße und erkläre die Zusammenhänge.",
+        "hints": [
+          "Wie viele Männchen paaren sich jeweils mit den Weibchen einer Gruppe?",
+          "Wo findet Konkurrenz statt: zwischen Körpern oder zwischen Spermien?"
+        ],
+        "model": "Gorilla: Polygynie mit einem Silberrücken, starke Konkurrenz zwischen Männchen um die Gruppe, deshalb großer Geschlechtsunterschied in der Körpergröße; da nur ein Männchen paart, gibt es kaum Spermienkonkurrenz, und die Hoden sind relativ klein. Schimpanse: Mehrmännchengruppen, in denen sich Weibchen mit mehreren Männchen paaren; die Konkurrenz verlagert sich zu den Spermien, deshalb sind die Hoden relativ groß, der Größenunterschied der Geschlechter ist geringer als beim Gorilla.",
+        "criteria": [
+          "Ich gebe beide Paarungssysteme korrekt an.",
+          "Ich verknüpfe Körpergröße mit Konkurrenz um Weibchen.",
+          "Ich verknüpfe Hodengröße mit Spermienkonkurrenz."
+        ]
+      },
+      "2": {
+        "prompt": "Ein Ratgeber behauptet: „Männer sind wie Schimpansen auf Rangkämpfe programmiert, deshalb gehören sie in Führungspositionen.“ Setze dich kritisch mit dieser Aussage auseinander.",
+        "hints": [
+          "Ist der Vergleich mit einer einzelnen Primatenart gerechtfertigt?",
+          "Welche Rolle spielen Kultur und welcher Denkfehler liegt vor?"
+        ],
+        "model": "Die Aussage wählt mit dem Schimpansen einseitig eine Art aus; ebenso nah verwandt sind Bonobos mit weibchendominierten, wenig aggressiven Gruppen. Menschliches Sozialverhalten ist zudem stark kulturell geprägt und unterscheidet sich zwischen Gesellschaften deutlich; Führung beruht auf erlernten Fähigkeiten, nicht auf Rangkampf. Schließlich liegt ein naturalistischer Fehlschluss vor: Selbst wenn es eine biologische Tendenz gäbe, folgte daraus keine Norm, wer Führungspositionen haben soll. Die Aussage ist ein biologistischer Erklärungsansatz und fachlich wie ethisch zurückzuweisen.",
+        "criteria": [
+          "Ich kritisiere die einseitige Auswahl des Vergleichs.",
+          "Ich nenne die kulturelle Prägung menschlichen Verhaltens.",
+          "Ich benenne den naturalistischen Fehlschluss."
+        ]
+      }
+    }
+  }
+]

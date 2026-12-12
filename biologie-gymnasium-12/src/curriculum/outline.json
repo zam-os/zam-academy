@@ -1,0 +1,124 @@
+{
+  "stages": [
+    {
+      "lb": 1,
+      "code": "B12 LB 1",
+      "title": "Biologische Sachverhalte und Zusammenhänge betrachten – Erkenntnisse gewinnen – kommunizieren – bewerten",
+      "shortTitle": "Erkennen, kommunizieren, bewerten",
+      "icon": "lb1"
+    },
+    {
+      "lb": 2,
+      "code": "B12 LB 2",
+      "title": "Genetik und Gentechnik",
+      "shortTitle": "Genetik und Gentechnik",
+      "icon": "lb2"
+    },
+    {
+      "lb": 3,
+      "code": "B12 LB 3",
+      "title": "Evolution",
+      "shortTitle": "Evolution",
+      "icon": "lb3"
+    },
+    {
+      "lb": 4,
+      "code": "B12 LB 4",
+      "title": "Verhaltensökologie – Evolution und Angepasstheit von Verhalten",
+      "shortTitle": "Verhaltensökologie",
+      "icon": "lb4"
+    }
+  ],
+  "sources": [
+    {
+      "id": "lehrplan-ga",
+      "label": "ISB · LehrplanPLUS Biologie 12 (grundlegendes Anforderungsniveau)",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/biologie/grundlegend"
+    },
+    {
+      "id": "lehrplan-ea",
+      "label": "ISB · LehrplanPLUS Biologie 12 (erhöhtes Anforderungsniveau)",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/biologie/erhoeht"
+    },
+    {
+      "id": "bio9",
+      "label": "ISB · LehrplanPLUS Biologie 9",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/biologie"
+    },
+    {
+      "id": "bio13",
+      "label": "ISB · LehrplanPLUS Biologie 13 (grundlegendes Anforderungsniveau)",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/biologie/grundlegend"
+    },
+    {
+      "id": "nhgri-glossar",
+      "label": "NHGRI · Talking Glossary of Genetic Terms (englisch)",
+      "url": "https://www.genome.gov/genetics-glossary"
+    },
+    {
+      "id": "nhgri-sequenzierung",
+      "label": "NHGRI · DNA Sequencing Fact Sheet (englisch)",
+      "url": "https://www.genome.gov/about-genomics/fact-sheets/DNA-Sequencing-Fact-Sheet"
+    },
+    {
+      "id": "ethikrat-keimbahn",
+      "label": "Deutscher Ethikrat · Eingriffe in die menschliche Keimbahn",
+      "url": "https://www.ethikrat.org/publikationen/stellungnahmen/eingriffe-in-die-menschliche-keimbahn/"
+    },
+    {
+      "id": "drze",
+      "label": "DRZE · Im Blickpunkt (bioethische Überblicke)",
+      "url": "https://www.drze.de/de/forschung-publikationen/im-blickpunkt"
+    },
+    {
+      "id": "eschg",
+      "label": "Gesetze im Internet · Embryonenschutzgesetz (ESchG)",
+      "url": "https://www.gesetze-im-internet.de/eschg/"
+    },
+    {
+      "id": "stzg",
+      "label": "Gesetze im Internet · Stammzellgesetz (StZG)",
+      "url": "https://www.gesetze-im-internet.de/stzg/"
+    },
+    {
+      "id": "gentg",
+      "label": "Gesetze im Internet · Gentechnikgesetz (GenTG)",
+      "url": "https://www.gesetze-im-internet.de/gentg/"
+    },
+    {
+      "id": "gendg",
+      "label": "Gesetze im Internet · Gendiagnostikgesetz (GenDG)",
+      "url": "https://www.gesetze-im-internet.de/gendg/"
+    },
+    {
+      "id": "familienplanung",
+      "label": "familienplanung.de · Pränataldiagnostik",
+      "url": "https://www.familienplanung.de/schwangerschaft/praenataldiagnostik/"
+    },
+    {
+      "id": "krebsinfo",
+      "label": "DKFZ · Krebsinformationsdienst",
+      "url": "https://www.krebsinformationsdienst.de/"
+    },
+    {
+      "id": "liebesleben",
+      "label": "liebesleben.de · Sexuelle Gesundheit und Safer Sex",
+      "url": "https://www.liebesleben.de/"
+    },
+    {
+      "id": "infektionsschutz",
+      "label": "infektionsschutz.de · Infektionsschutz und Hygiene",
+      "url": "https://www.infektionsschutz.de/"
+    },
+    {
+      "id": "bfn-vielfalt",
+      "label": "BfN · Biologische Vielfalt in Deutschland",
+      "url": "https://www.bfn.de/thema/biologische-vielfalt"
+    },
+    {
+      "id": "humanorigins",
+      "label": "Smithsonian · Human Fossils and Evolution (englisch)",
+      "url": "https://humanorigins.si.edu/evidence/human-fossils/species"
+    }
+  ]
+}
