@@ -101,9 +101,9 @@ Quelle: `zam-os/zam` @ `215ee0dc470436bc38286b52fad5e5f8630db8d4`, Byte-genaue K
 | `01K8GD30000000000000000J02` | C | `keep-active` | — | Astrophysik (Lehrplanalternative), mehrteilige Synthese. Bleibt aktiv. |
 | `01K8GD30000000000000000J03` | C | `keep-active` | — | Kosmologie gehört zur Lehrplanalternative Astrophysik, nicht zu diesem Paket. Bleibt aktiv. |
 | `01K8GD30000000000000000J04` | C | `keep-active` | — | Kosmologie (Lehrplanalternative Astrophysik), mehrteilige Synthese. Bleibt aktiv. |
-| `01K8GD40000000000000000J01` | C | `keep-active` | — | Spezielle Relativitätstheorie steht im LehrplanPLUS in Physik 11 (physik-gymnasium-11), nicht in Physik 13. Ph13 nutzt nur E² = (pc)² + (m₀c²)² als Wiederholung. Bleibt aktiv; ob Physik 11 die Karte übernimmt, ist eine offene Frage an Thomas. |
+| `01K8GD40000000000000000J01` | C | `keep-active` | — | Spezielle Relativitätstheorie steht im LehrplanPLUS in Physik 11 (physik-gymnasium-11), nicht in Physik 13. Thomas entschied am 2026-12-12, dass Physik 11 diese Zelle übernimmt (zam-os/zam-academy#338: A → ph11-zeitdilatation). Physik 13 hat keinen Nachfolger. |
 | `01K8GD40000000000000000J02` | C | `keep-active` | — | Relativitätstheorie (Physik 11), mehrteilige Synthese. Bleibt aktiv. |
-| `01K8GD40000000000000000J03` | C | `keep-active` | — | E₀ = m₀ · c² ist Stoff aus Physik 10 und 11; in Ph13 nur vorausgesetzt. Bleibt aktiv; Zuordnung zu Physik 11 ist eine offene Frage an Thomas. |
+| `01K8GD40000000000000000J03` | C | `keep-active` | — | E₀ = m₀ · c² ist Stoff aus Physik 10 und 11; in Ph13 nur vorausgesetzt. Die Zelle wird von Physik 11 zugeordnet (zam-os/zam-academy#338, dort C keep-active). |
 | `01K8GD40000000000000000J04` | C | `keep-active` | — | Relativistische Dynamik (Physik 11), mehrteilige Synthese. Bleibt aktiv. |
 
 **Zusammenfassung: 4 A / 0 B / 12 C.** Die vier A-Nachfolger tragen `replaces` in `cell.json`; der Photoeffekt-Nachfolger liegt auf dem eA-Atom `qo-photoeffekt`, weil der Photoeffekt im Physik-13-Plan nur im eA steht. [`validate-migration.mjs`](../physik-gymnasium-13/scripts/validate-migration.mjs) läuft als cellCheck in CI. Es prüft: 4 Historien wandern mit allen FSRS-Feldern und Reviews, 12 C-Karten bleiben aktiv, eine wiederholte Installation ändert nichts, und eine Kollision nach einer Vorabversion bricht mit der erwarteten Meldung ab.
@@ -112,7 +112,7 @@ Quelle: `zam-os/zam` @ `215ee0dc470436bc38286b52fad5e5f8630db8d4`, Byte-genaue K
 
 - Die Grade-12-Zellen (Atomphysik, Quantenphysik) listet `physik-gymnasium-12` nur als C keep-active mit dem Hinweis, dass ihr Stoff in Physik 13 liegt; dieses Paket übernimmt sie.
 - Die Grade-10-Kernphysikzelle bleibt bei `physik-gymnasium-10` (J01 und J03 dort bereits übernommen, J02 und J04 keep-active); sie wird hier nicht erneut zugeordnet.
-- Die Grade-13-Relativitätszelle ist hier C keep-active, weil die spezielle Relativitätstheorie im LehrplanPLUS in Physik 11 steht. **Offene Frage an Thomas:** Soll `physik-gymnasium-11` diese Karten übernehmen?
+- Die Grade-13-Relativitätszelle ist hier C keep-active, weil die spezielle Relativitätstheorie im LehrplanPLUS in Physik 11 steht. Thomas entschied am 2026-12-12, dass `physik-gymnasium-11` sie übernimmt ([#338](https://github.com/zam-os/zam-academy/pull/338): 1 A, 3 C).
 - Die Grade-13-Astrophysikzelle bleibt C keep-active für ein mögliches Paket zur Lehrplanalternative Astrophysik.
 
 ## 5. Quellen
