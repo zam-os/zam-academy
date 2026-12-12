@@ -19,6 +19,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Latein 10 Gymnasium (LehrplanPLUS Bayern, 1./2. Fremdsprache) | [`latein-gymnasium-10/`](latein-gymnasium-10/) | Built by Pages on merge | `zam-academy:latein-gymnasium-10` |
 | Latein 11 Gymnasium (LehrplanPLUS Bayern, 1./2. Fremdsprache) | [`latein-gymnasium-11/`](latein-gymnasium-11/) | Built by Pages on merge | `zam-academy:latein-gymnasium-11` |
 | Latin 12 Gymnasium (Bavaria, gA and eA) | [`latein-gymnasium-12/`](latein-gymnasium-12/) | Built by Pages on merge | `zam-academy:latein-gymnasium-12` |
+| Latein 13 Gymnasium (LehrplanPLUS Bayern, gA und eA) | [`latein-gymnasium-13/`](latein-gymnasium-13/) | Built by Pages on merge | `zam-academy:latein-gymnasium-13` |
 | English 6 Gymnasium (Bavaria, 2. FS) | [`englisch-2fs-gymnasium-6/`](englisch-2fs-gymnasium-6/) | Built by Pages on merge | `zam-academy:englisch-2fs-gymnasium-6` |
 | English 7 Gymnasium (Bavaria, second foreign language) | [`englisch-2fs-gymnasium-7/`](englisch-2fs-gymnasium-7/) | Built by Pages on merge | `zam-academy:englisch-2fs-gymnasium-7` |
 | English 8 Gymnasium (Bavaria, first foreign language) | [`englisch-gymnasium-8/`](englisch-gymnasium-8/) | Built by Pages on merge | `zam-academy:englisch-gymnasium-8` |
@@ -380,6 +381,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Latin 9 Gymnasium (first foreign language): cd latein-gymnasium-9-l1 (dev server on :5325)
 # Latein 10 Gymnasium (1./2. Fremdsprache): cd latein-gymnasium-10 (dev server on :5337)
 # Latein 11 Gymnasium (1./2. Fremdsprache): cd latein-gymnasium-11 (dev server on :5363)
+# Latein 13 Gymnasium (gA und eA): cd latein-gymnasium-13 (dev server on :5388)
 # English 6 Gymnasium (2. FS): cd englisch-2fs-gymnasium-6 (dev server on :5281)
 # English 7 Gymnasium (second foreign language): cd englisch-2fs-gymnasium-7 (dev server on :5286)
 # English 8 Gymnasium (first foreign language): cd englisch-gymnasium-8 (dev server on :5310)

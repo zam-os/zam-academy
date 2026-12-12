@@ -1,0 +1,270 @@
+[
+  {
+    "id": "l13-formenlehre",
+    "stage": "satz",
+    "title": "Wenn -re kein Infinitiv ist",
+    "skill": "Formvarianten in Epos und Prosa bestimmen",
+    "bindings": [
+      "ga-2.2-01",
+      "ga-2.2-02",
+      "ga-2.2-04",
+      "ea-2.2-01",
+      "ea-2.2-02",
+      "ea-2.2-04"
+    ],
+    "paragraphs": [
+      "Eine Form auf -re kann ein aktiver Infinitiv, ein passiver Imperativ oder eine Variante der zweiten Person Singular auf -ris sein. Prüfe den Stamm, die Satzumgebung und bei Deponentien die aktive Bedeutung. Wiederhole in deiner Grammatik die Paradigmen von imponere und uti.",
+      "Vergils age und die Anrede lenken auf eine Aufforderung. Bei Cicero verlangt der mit nisi eingeleitete Bedingungssatz ein finites Verb. Utare steht für utaris, zweite Person Singular Konjunktiv Präsens von uti. Das a gehört zum Konjunktiv der konsonantischen Konjugation."
+    ],
+    "material": "ergo age, care pater, cervici imponere nostrae […] Nec vero habere virtutem satis est quasi artem aliquam nisi utare",
+    "materialLabel": "Vergil, Aeneis II, 707 und Cicero, De re publica I, 2",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "v2",
+      "r1",
+      "ga",
+      "ea"
+    ],
+    "diagram": {
+      "kind": "syntax",
+      "title": "Formvarianten in Epos und Prosa bestimmen",
+      "caption": "Wähle einen Ausdruck und prüfe seine Funktion im Zusammenhang.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Anredekontext",
+          "badge": "imponere",
+          "detail": "Der Zuruf an den Vater legt den Imperativ nahe."
+        },
+        {
+          "id": "part-2",
+          "label": "Subjektstelle",
+          "badge": "habere",
+          "detail": "Habere virtutem besetzt die Subjektstelle bei satis est."
+        },
+        {
+          "id": "part-3",
+          "label": "Nebenform",
+          "badge": "utare",
+          "detail": "Die Endung -re kann hier die zweite Person auf -ris ersetzen."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Was ist utare in Ciceros nisi utare?",
+      "answer": "Konjunktiv Präsens eines Deponens.",
+      "wrong": [
+        "Infinitiv Präsens Aktiv.",
+        "Indikativ Perfekt Aktiv."
+      ],
+      "hint": "Ersetze die Endung durch -ris und prüfe das Moduszeichen.",
+      "explanation": "Die Nebenform utaris zeigt die zweite Person. Uti wird trotz passiver Formen aktiv übersetzt."
+    },
+    "takeaway": "Bestimme zuerst die nötige Satzfunktion und prüfe die Form dann am Paradigma.",
+    "workedExample": "Vergleiche habere: „Tugend zu besitzen genügt nicht.“ Hier bildet der Infinitiv mit seinem Objekt das Subjekt zu satis est. Dieselbe Buchstabenfolge am Ende reicht zur Bestimmung nicht aus.",
+    "practice": [
+      {
+        "prompt": "Schreibe utare mit der Endung -ris.",
+        "answers": [
+          "utaris"
+        ],
+        "hint": "Suche die genaue Form im lateinischen Material.",
+        "feedback": "Richtig: utaris."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "prompt": "Übersetze nisi utare im Kontext von virtus und erkläre die Endung.",
+        "model": "„Wenn du sie nicht ausübst.“ Utare steht für utaris. Das Deponens hat passive Endungen, aber aktive Bedeutung.",
+        "criteria": [
+          "Bedingung",
+          "Person und Endung",
+          "aktive Bedeutung"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Wörterbuch schlägt für imponere „auflegen“ vor. Zeige an der Anrede care pater, wie du den Eintrag mit einer Grammatik prüfst. Vergleiche habere bei Cicero.",
+        "model": "Ich prüfe den Imperativ Passiv der dritten Konjugation. Der Vokativ und age passen zu „lass dich aufladen“. Bei habere liefert dagegen satis est den Satzkern; dort ist der Infinitiv sinnvoll.",
+        "criteria": [
+          "Nachschlageweg",
+          "Kontextsignal",
+          "Kontrast"
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Anredekontext",
+          "before": "imponere",
+          "after": "",
+          "options": [
+            "Aufforderung",
+            "Erzähltempus"
+          ],
+          "answer": "Aufforderung",
+          "explanation": "Der Zuruf an den Vater legt den Imperativ nahe."
+        },
+        {
+          "label": "Subjektstelle",
+          "before": "habere",
+          "after": "",
+          "options": [
+            "Infinitiv",
+            "Konjunktiv"
+          ],
+          "answer": "Infinitiv",
+          "explanation": "Habere virtutem besetzt die Subjektstelle bei satis est."
+        },
+        {
+          "label": "Nebenform",
+          "before": "utare",
+          "after": "",
+          "options": [
+            "Variante von utaris",
+            "Variante von utitur"
+          ],
+          "answer": "Variante von utaris",
+          "explanation": "Die Endung -re kann hier die zweite Person auf -ris ersetzen."
+        }
+      ]
+    },
+    "translation": "Also komm, lieber Vater, lass dich auf meinen Nacken setzen! […] Es genügt aber nicht, die Tugend wie irgendeine Fertigkeit zu besitzen, wenn du sie nicht ausübst."
+  },
+  {
+    "id": "l13-periode",
+    "stage": "satz",
+    "title": "Das Gerüst einer Definition",
+    "skill": "Eine Periode zeichnen und auf Deutsch neu gliedern",
+    "bindings": [
+      "ga-1.2-03",
+      "ga-2.2-01",
+      "ga-2.2-03",
+      "ga-2.2-04",
+      "ga-3-01",
+      "ea-1.2-03",
+      "ea-2.2-01",
+      "ea-2.2-03",
+      "ea-2.2-04"
+    ],
+    "paragraphs": [
+      "Suche die beiden Vorkommen von coetus. Zu beiden gehört dasselbe Subjekt populus. Ergänze aus dem vorausgehenden Satz est. Setze nun Klammern um die beiden Partizipialgruppen und ordne jedem Partizip seine Erweiterungen zu.",
+      "Congregatus und sociatus beziehen sich jeweils auf coetus. Der erste Teil weist die beliebige Ansammlung zurück. Der zweite bestimmt durch zwei Ablative, was den Zusammenschluss ausmacht. Im Deutschen können Relativsätze diese dichte Fügung entlasten."
+    ],
+    "material": "populus autem non omnis hominum coetus quoquo modo congregatus, sed coetus multitudinis iuris consensu et utilitatis communione sociatus.",
+    "materialLabel": "Cicero, De re publica I, 39",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "r1",
+      "ga",
+      "ea"
+    ],
+    "diagram": {
+      "kind": "syntax",
+      "title": "Eine Periode zeichnen und auf Deutsch neu gliedern",
+      "caption": "Wähle einen Ausdruck und prüfe seine Funktion im Zusammenhang.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Satzkern",
+          "badge": "est",
+          "detail": "Die Kopula wirkt aus dem vorausgehenden Satz fort."
+        },
+        {
+          "id": "part-2",
+          "label": "Kongruenz",
+          "badge": "congregatus",
+          "detail": "Kasus und Numerus schließen den Genitiv Plural als Bezugswort aus."
+        },
+        {
+          "id": "part-3",
+          "label": "Genitivattribut",
+          "badge": "utilitatis",
+          "detail": "Der Genitiv bestimmt den Inhalt der Gemeinschaft."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Welche Struktur schafft non … sed in Ciceros Volksdefinition?",
+      "answer": "Eine Korrektur zweier paralleler Bestimmungen.",
+      "wrong": [
+        "Eine zeitliche Abfolge.",
+        "Eine Bedingung mit Folge."
+      ],
+      "hint": "Vergleiche die beiden Vorkommen von coetus.",
+      "explanation": "Die erste Beschreibung wird verworfen und durch eine präzisere ersetzt."
+    },
+    "takeaway": "Sichere vor der Übersetzung die parallelen Satzglieder und die Abhängigkeit ihrer Zusätze.",
+    "workedExample": "Zeichne „populus → non [coetus … congregatus] → sed [coetus … sociatus]“. Hänge iuris unter consensu, nicht unter coetus: „durch Übereinstimmung im Recht“.",
+    "practice": [
+      {
+        "prompt": "Nenne das Partizip, das zur zweiten Gruppe um coetus gehört.",
+        "answers": [
+          "sociatus"
+        ],
+        "hint": "Suche die genaue Form im lateinischen Material.",
+        "feedback": "Richtig: sociatus."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "prompt": "Löse coetus multitudinis iuris consensu … sociatus in einen deutschen Relativsatz auf.",
+        "model": "„Ein Zusammenschluss vieler Menschen, der durch Übereinstimmung im Recht verbunden ist.“ Der Relativsatz entfaltet sociatus und behält coetus als Bezug.",
+        "criteria": [
+          "Bezugswort",
+          "Partizip aufgelöst",
+          "Funktion des Ablativs"
+        ]
+      },
+      "2": {
+        "prompt": "Übersetze die ganze Definition ab populus in zwei deutschen Sätzen. Prüfe, was gegenüber dem lateinischen Parallelbau verloren geht.",
+        "model": "„Ein Volk ist nicht jede beliebig zusammengekommene Menschengruppe. Vielmehr ist es ein Zusammenschluss vieler, die gemeinsames Recht und gemeinsamer Nutzen verbinden.“ Die Aufteilung erleichtert das Lesen, lockert aber den direkten Gegensatz von non und sed.",
+        "criteria": [
+          "Vollständigkeit",
+          "Satzteilung",
+          "Stilverlust"
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Satzkern",
+          "before": "est",
+          "after": "",
+          "options": [
+            "zu ergänzen",
+            "geschrieben"
+          ],
+          "answer": "zu ergänzen",
+          "explanation": "Die Kopula wirkt aus dem vorausgehenden Satz fort."
+        },
+        {
+          "label": "Kongruenz",
+          "before": "congregatus",
+          "after": "",
+          "options": [
+            "zu coetus",
+            "zu hominum"
+          ],
+          "answer": "zu coetus",
+          "explanation": "Kasus und Numerus schließen den Genitiv Plural als Bezugswort aus."
+        },
+        {
+          "label": "Genitivattribut",
+          "before": "utilitatis",
+          "after": "",
+          "options": [
+            "zu communione",
+            "zu modo"
+          ],
+          "answer": "zu communione",
+          "explanation": "Der Genitiv bestimmt den Inhalt der Gemeinschaft."
+        }
+      ]
+    },
+    "translation": "Ein Volk aber ist nicht jede irgendwie versammelte Menschengruppe, sondern der Zusammenschluss vieler, die durch Übereinstimmung im Recht und Teilhabe am gemeinsamen Nutzen verbunden sind."
+  }
+]

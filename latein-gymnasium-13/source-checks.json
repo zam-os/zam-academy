@@ -1,0 +1,327 @@
+{
+  "checked": "2026-12-12",
+  "sources": [
+    {
+      "id": "ga",
+      "label": "LehrplanPLUS · Latein 13 gA",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/latein/grundlegend",
+      "title": "LehrplanPLUS - Gymnasium - 13 - Latein - Fachlehrpläne"
+    },
+    {
+      "id": "ea",
+      "label": "LehrplanPLUS · Latein 13 eA",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/latein/erhoeht",
+      "title": "LehrplanPLUS - Gymnasium - 13 - Latein - Fachlehrpläne"
+    },
+    {
+      "id": "v1",
+      "label": "Vergil: Aeneid I",
+      "url": "https://www.thelatinlibrary.com/vergil/aen1.shtml",
+      "title": "Vergil: Aeneid I"
+    },
+    {
+      "id": "v2",
+      "label": "P. VERGILI MARONIS AENEIDOS LIBER SECVNDVS",
+      "url": "https://www.thelatinlibrary.com/vergil/aen2.shtml",
+      "title": "P. VERGILI MARONIS AENEIDOS LIBER SECVNDVS"
+    },
+    {
+      "id": "v4",
+      "label": "Aeneid IV",
+      "url": "https://www.thelatinlibrary.com/vergil/aen4.shtml",
+      "title": "Aeneid IV"
+    },
+    {
+      "id": "v6",
+      "label": "P. VERGILI MARONIS AENEIDOS LIBER SEXTVS",
+      "url": "https://www.thelatinlibrary.com/vergil/aen6.shtml",
+      "title": "P. VERGILI MARONIS AENEIDOS LIBER SEXTVS"
+    },
+    {
+      "id": "v8",
+      "label": "P. VERGILI MARONIS AENEIDOS LIBER OCTAVVS",
+      "url": "https://www.thelatinlibrary.com/vergil/aen8.shtml",
+      "title": "P. VERGILI MARONIS AENEIDOS LIBER OCTAVVS"
+    },
+    {
+      "id": "h",
+      "label": "Horace: Odes IV",
+      "url": "https://www.thelatinlibrary.com/horace/carm4.shtml",
+      "title": "Horace: Odes IV"
+    },
+    {
+      "id": "rg",
+      "label": "Augustus: Res Gestae I",
+      "url": "https://www.thelatinlibrary.com/resgestae.html",
+      "title": "Augustus: Res Gestae I"
+    },
+    {
+      "id": "pr",
+      "label": "Livy: Preface",
+      "url": "https://www.thelatinlibrary.com/livy/liv.pr.shtml",
+      "title": "Livy: Preface"
+    },
+    {
+      "id": "l1",
+      "label": "Livy I",
+      "url": "https://www.thelatinlibrary.com/livy/liv.1.shtml",
+      "title": "Livy I"
+    },
+    {
+      "id": "l2",
+      "label": "Livy II",
+      "url": "https://www.thelatinlibrary.com/livy/liv.2.shtml",
+      "title": "Livy II"
+    },
+    {
+      "id": "r1",
+      "label": "Cicero: de Re Publica I",
+      "url": "https://www.thelatinlibrary.com/cicero/repub1.shtml",
+      "title": "Cicero: de Re Publica I"
+    },
+    {
+      "id": "r2",
+      "label": "Cicero: de Re Publica II",
+      "url": "https://www.thelatinlibrary.com/cicero/repub2.shtml",
+      "title": "Cicero: de Re Publica II"
+    },
+    {
+      "id": "r3",
+      "label": "Cicero: de Re Publica III",
+      "url": "https://www.thelatinlibrary.com/cicero/repub3.shtml",
+      "title": "Cicero: de Re Publica III"
+    },
+    {
+      "id": "r6",
+      "label": "Cicero: de Re Publica VI",
+      "url": "https://www.thelatinlibrary.com/cicero/repub6.shtml",
+      "title": "Cicero: de Re Publica VI"
+    },
+    {
+      "id": "o",
+      "label": "Cicero: de Officiis I",
+      "url": "https://www.thelatinlibrary.com/cicero/off1.shtml",
+      "title": "Cicero: de Officiis I"
+    },
+    {
+      "id": "a",
+      "label": "Augustine: De Civitate Dei Liber XIV",
+      "url": "https://www.thelatinlibrary.com/augustine/civ14.shtml",
+      "title": "Augustine: De Civitate Dei Liber XIV"
+    },
+    {
+      "id": "a4",
+      "label": "Augustine: De Civitate Dei Liber IV",
+      "url": "https://www.thelatinlibrary.com/augustine/civ4.shtml",
+      "title": "Augustine: De Civitate Dei Liber IV"
+    },
+    {
+      "id": "isid",
+      "label": "Isidore: Etymologiae XVIII",
+      "url": "https://www.thelatinlibrary.com/isidore/18.shtml",
+      "title": "Isidore: Etymologiae XVIII"
+    },
+    {
+      "id": "raffael",
+      "label": "Raffael · Die Schule von Athen (Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg",
+      "title": "File:\"The School of Athens\" by Raffaello Sanzio da Urbino.jpg - Wikimedia Commons"
+    }
+  ],
+  "original_passages": {
+    "l13-prooemium": [
+      {
+        "source": "v1",
+        "text": "Arma virumque cano, Troiae qui primus ab oris Italiam, fato profugus, Laviniaque venit litora"
+      }
+    ],
+    "l13-vers": [
+      {
+        "source": "v1",
+        "text": "Arma virumque cano, Troiae qui primus ab oris"
+      }
+    ],
+    "l13-pietas": [
+      {
+        "source": "v2",
+        "text": "ergo age, care pater, cervici imponere nostrae; ipse subibo umeris nec me labor iste gravabit"
+      }
+    ],
+    "l13-dido": [
+      {
+        "source": "v4",
+        "text": "Italiam non sponte sequor."
+      },
+      {
+        "source": "v4",
+        "text": "dulces exuviae, dum fata deusque sinebat, accipite hanc animam meque his exsolvite curis."
+      }
+    ],
+    "l13-jupiter": [
+      {
+        "source": "v1",
+        "text": "His ego nec metas rerum nec tempora pono; imperium sine fine dedi."
+      }
+    ],
+    "l13-schau": [
+      {
+        "source": "v6",
+        "text": "Augustus Caesar, divi genus, aurea condet saecula"
+      },
+      {
+        "source": "v8",
+        "text": "miratur rerumque ignarus imagine gaudet attollens umero famamque et fata nepotum."
+      }
+    ],
+    "l13-frieden": [
+      {
+        "source": "h",
+        "text": "Tua, Caesar, aetas fruges et agris rettulit uberes"
+      },
+      {
+        "source": "rg",
+        "text": "aram Pacis Augustae senatus pro reditu meo consacrandam censuit ad campum Martium"
+      }
+    ],
+    "l13-vorrede": [
+      {
+        "source": "pr",
+        "text": "ea nec adfirmare nec refellere in animo est."
+      },
+      {
+        "source": "pr",
+        "text": "inde tibi tuaeque rei publicae quod imitere capias, inde foedum inceptu foedum exitu quod vites."
+      }
+    ],
+    "l13-cocles": [
+      {
+        "source": "l2",
+        "text": "rem ausus plus famae habituram ad posteros quam fidei."
+      },
+      {
+        "source": "l1",
+        "text": "post bellum Actiacum ab imperatore Caesare Augusto pace terra marique parta"
+      }
+    ],
+    "l13-macht": [
+      {
+        "source": "rg",
+        "text": "Post id tempus auctoritate omnibus praestiti, potestatis autem nihilo amplius habui quam ceteri qui mihi quoque in magistratu conlegae fuerunt."
+      }
+    ],
+    "l13-volk": [
+      {
+        "source": "r1",
+        "text": "Est igitur, inquit Africanus, res publica res populi, populus autem non omnis hominum coetus quoquo modo congregatus, sed coetus multitudinis iuris consensu et utilitatis communione sociatus."
+      }
+    ],
+    "l13-ursprung": [
+      {
+        "source": "r1",
+        "text": "eius autem prima causa coeundi est non tam inbecillitas quam naturalis quaedam hominum quasi congregatio"
+      }
+    ],
+    "l13-formen": [
+      {
+        "source": "r1",
+        "text": "cum penes unum est omnium summa rerum, regem illum unum vocamus"
+      },
+      {
+        "source": "r1",
+        "text": "cum autem est penes delectos, tum illa civitas optimatium arbitrio regi dicitur."
+      }
+    ],
+    "l13-mischung": [
+      {
+        "source": "r1",
+        "text": "quartum quoddam genus rei publicae maxime probandum esse sentio"
+      },
+      {
+        "source": "r2",
+        "text": "nostra autem res publica non unius esset ingenio sed multorum"
+      }
+    ],
+    "l13-recht": [
+      {
+        "source": "isid",
+        "text": "Illa iniusta bella sunt quae sunt sine causa suscepta."
+      },
+      {
+        "source": "o",
+        "text": "Quare suscipienda quidem bella sunt ob eam causam, ut sine iniuria in pace vivatur"
+      }
+    ],
+    "l13-einsatz": [
+      {
+        "source": "r1",
+        "text": "virtus in usu sui tota posita est"
+      },
+      {
+        "source": "r6",
+        "text": "omnibus, qui patriam conservaverint, adiuverint, auxerint, certum esse in caelo definitum locum"
+      }
+    ],
+    "l13-amt": [
+      {
+        "source": "r3",
+        "text": "nulla est tam stulta civitas, quae non iniuste imperare malit quam servire iuste."
+      },
+      {
+        "source": "o",
+        "text": "Ut enim tutela, sic procuratio rei publicae ad eorum utilitatem, qui commissi sunt, non ad eorum, quibus commissa est, gerenda est."
+      },
+      {
+        "source": "r6",
+        "text": "iustitiam cole et pietatem, quae cum magna in parentibus et propinquis tum in patria maxima est"
+      }
+    ],
+    "l13-liebe": [
+      {
+        "source": "a",
+        "text": "Fecerunt itaque ciuitates duas amores duo, terrenam scilicet amor sui usque ad contemptum Dei, caelestem uero amor Dei usque ad contemptum sui."
+      },
+      {
+        "source": "a4",
+        "text": "Remota itaque iustitia quid sunt regna nisi magna latrocinia?"
+      }
+    ],
+    "l13-werte": [
+      {
+        "source": "v6",
+        "text": "tu regere imperio populos, Romane, memento (hae tibi erunt artes), pacique imponere morem, parcere subiectis et debellare superbos"
+      }
+    ],
+    "l13-formenlehre": [
+      {
+        "source": "v2",
+        "text": "ergo age, care pater, cervici imponere nostrae"
+      },
+      {
+        "source": "r1",
+        "text": "Nec vero habere virtutem satis est quasi artem aliquam nisi utare"
+      }
+    ],
+    "l13-periode": [
+      {
+        "source": "r1",
+        "text": "populus autem non omnis hominum coetus quoquo modo congregatus, sed coetus multitudinis iuris consensu et utilitatis communione sociatus."
+      }
+    ],
+    "l13-stimmen": [
+      {
+        "source": "v8",
+        "text": "miratur rerumque ignarus imagine gaudet attollens umero famamque et fata nepotum."
+      }
+    ],
+    "l13-quellen": [
+      {
+        "source": "rg",
+        "text": "aram Pacis Augustae senatus pro reditu meo consacrandam censuit"
+      },
+      {
+        "source": "h",
+        "text": "Tua, Caesar, aetas fruges et agris rettulit uberes"
+      }
+    ]
+  }
+}

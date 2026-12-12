@@ -1,0 +1,269 @@
+[
+  {
+    "id": "l13-begriffe",
+    "stage": "woerter",
+    "title": "Bürger, Bürgerschaft, Staat",
+    "skill": "Politische Fachwörter aus Wortfamilien erschließen",
+    "bindings": [
+      "ga-2.1-01",
+      "ga-2.1-02",
+      "ga-2.1-03",
+      "ea-2.1-01",
+      "ea-2.1-02",
+      "ea-2.1-03"
+    ],
+    "paragraphs": [
+      "In civis (Bürger), civitas (Bürgerschaft, Gemeinwesen) und civilis (bürgerlich) steckt derselbe Stamm civ-. Das Suffix -tas bildet ein Substantiv, -ilis ein Adjektiv. Urbs meint vor allem den städtischen Ort, civitas die politisch organisierte Gemeinschaft oder das Bürgerrecht.",
+      "Republik geht auf res publica zurück. Der moderne Begriff schließt eine Monarchie aus, Ciceros Ausdruck nicht zwingend. Der historische Fachbegriff Prinzipat hängt mit princeps, dem Ersten, zusammen. Das Wort allein verrät wenig über die tatsächlichen Befugnisse."
+    ],
+    "material": "civis · civitas · civilis · urbs · populus · res publica · publicus · princeps · principatus",
+    "materialLabel": "Wortnetz zu Cicero und Augustus, eigene Zusammenstellung",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "r1",
+      "rg",
+      "ga",
+      "ea"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Politische Fachwörter aus Wortfamilien erschließen",
+      "caption": "Wähle einen Ausdruck und prüfe seine Funktion im Zusammenhang.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Grundwort",
+          "badge": "civis",
+          "detail": "Das Grundwort bezeichnet ein Mitglied der Bürgerschaft."
+        },
+        {
+          "id": "part-2",
+          "label": "Ableitung",
+          "badge": "civilis",
+          "detail": "Das Suffix bildet ein Adjektiv der Zugehörigkeit."
+        },
+        {
+          "id": "part-3",
+          "label": "Fachbegriff",
+          "badge": "principatus",
+          "detail": "Der Begriff lässt sich über princeps erschließen."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Was heißt civitas in der Verbindung civitatem dare an eine Person?",
+      "answer": "Bürgerrecht.",
+      "wrong": [
+        "Stadtmauer.",
+        "Staatsverwaltung."
+      ],
+      "hint": "Frage, was einer einzelnen Person verliehen werden kann.",
+      "explanation": "Dare bezeichnet hier die Verleihung einer Rechtsstellung, nicht die Übergabe eines Ortes."
+    },
+    "takeaway": "Wortbildung grenzt Bedeutungen ein. Der Satz entscheidet, welcher deutsche Ausdruck passt.",
+    "workedExample": "Wird eine Mauer repariert, passt „Stadt“ für urbs. Verleiht jemand civitas, ist „Bürgerrecht“ sinnvoller als „Bürgerschaft“. Prüfe das Verb, bevor du dich festlegst.",
+    "practice": [
+      {
+        "prompt": "Gib das lateinische Wort für die Stadt als gebauten Ort an.",
+        "answers": [
+          "urbs"
+        ],
+        "hint": "Suche die genaue Form im lateinischen Material.",
+        "feedback": "Richtig: urbs."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre den Bedeutungsunterschied zwischen civis und civitas anhand der Wortbildung.",
+        "model": "Civis bezeichnet den Bürger. Das Suffix -tas bildet aus dem Stamm ein Substantiv, das hier die Gemeinschaft oder die Rechtsstellung bezeichnet.",
+        "criteria": [
+          "Stamm",
+          "Suffix",
+          "Bedeutungswandel"
+        ]
+      },
+      "2": {
+        "prompt": "Korrigiere die Folgerung „Weil princeps Erster heißt, war der Prinzipat eine republikanische Gleichordnung“. Ziehe ein zweites Fachwort heran.",
+        "model": "Der Name betont Vorrang unter anderen, nicht dessen Umfang. Die Bündelung von Befugnissen konnte Gleichordnung aushöhlen. Auch res publica bezeichnet bei Cicero mehr als die moderne Republik. Wortherkunft ersetzt keine historische Analyse.",
+        "criteria": [
+          "Ableitung",
+          "Gegenbeispiel",
+          "Kontext"
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Grundwort",
+          "before": "civis",
+          "after": "",
+          "options": [
+            "Person",
+            "Gebäude"
+          ],
+          "answer": "Person",
+          "explanation": "Das Grundwort bezeichnet ein Mitglied der Bürgerschaft."
+        },
+        {
+          "label": "Ableitung",
+          "before": "civilis",
+          "after": "",
+          "options": [
+            "Eigenschaft",
+            "Amtsname"
+          ],
+          "answer": "Eigenschaft",
+          "explanation": "Das Suffix bildet ein Adjektiv der Zugehörigkeit."
+        },
+        {
+          "label": "Fachbegriff",
+          "before": "principatus",
+          "after": "",
+          "options": [
+            "Vorrangstellung",
+            "Volksbeschluss"
+          ],
+          "answer": "Vorrangstellung",
+          "explanation": "Der Begriff lässt sich über princeps erschließen."
+        }
+      ]
+    },
+    "translation": "Bürger · Bürgerschaft oder Bürgerrecht · bürgerlich · Stadt · Volk · Gemeinwesen · öffentlich · der Erste · Vorrangstellung oder Prinzipat"
+  },
+  {
+    "id": "l13-werte",
+    "stage": "woerter",
+    "title": "Herrschen, schonen, dienen",
+    "skill": "Das Wortfeld politischer Verantwortung differenzieren",
+    "bindings": [
+      "ga-1.1-11",
+      "ga-2.1-01",
+      "ga-2.1-02",
+      "ga-3-01",
+      "ea-1.1-12",
+      "ea-2.1-01",
+      "ea-2.1-02"
+    ],
+    "paragraphs": [
+      "Anchises weist den Römern im Kontrast zu den Leistungen anderer Völker eine Aufgabe zu. Regere beschreibt das Lenken, imperium die dafür beanspruchte Befehlsgewalt. Ars meint hier eine besondere Fähigkeit und nicht nur bildende Kunst.",
+      "Parcere verlangt den Dativ, debellare den Akkusativ. Die Wortwahl sortiert Menschen bereits nach ihrer Haltung zu Rom. Wer die Gruppen als „Unterworfene“ und „Überhebliche“ bezeichnet, liefert mit der Benennung eine politische Wertung."
+    ],
+    "material": "tu regere imperio populos, Romane, memento (hae tibi erunt artes), pacique imponere morem, parcere subiectis et debellare superbos",
+    "materialLabel": "Vergil, Aeneis VI, 851–853",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "v6",
+      "r1",
+      "ga",
+      "ea"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Das Wortfeld politischer Verantwortung differenzieren",
+      "caption": "Wähle einen Ausdruck und prüfe seine Funktion im Zusammenhang.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Auftrag",
+          "badge": "regere",
+          "detail": "Populos nennt diejenigen, die gelenkt werden sollen."
+        },
+        {
+          "id": "part-2",
+          "label": "Rektion",
+          "badge": "parcere",
+          "detail": "Subiectis bezeichnet die Empfänger der Schonung."
+        },
+        {
+          "id": "part-3",
+          "label": "Wertung",
+          "badge": "superbos",
+          "detail": "Das substantivierte Adjektiv wertet Widerstand aus römischer Sicht."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Was bezeichnet artes in Anchises’ Auftrag an Rom?",
+      "answer": "Besondere Fähigkeiten und Aufgaben.",
+      "wrong": [
+        "Ausschließlich bildende Künste.",
+        "Schriftliche Gesetze."
+      ],
+      "hint": "Lies die umliegenden Infinitive.",
+      "explanation": "Die Infinitive erläutern den politischen Auftrag an Rom und nicht ein künstlerisches Handwerk."
+    },
+    "takeaway": "Notiere bei Verben Bedeutung, Kasus und die im Wort enthaltene Wertung gemeinsam.",
+    "workedExample": "Lies zuerst tu … memento: „Du, Römer, denke daran.“ Ordne dann die Infinitive als Inhalt der Mahnung zu. Im Deutschen kannst du mehrere Aufträge mit „zu“ anschließen.",
+    "practice": [
+      {
+        "prompt": "Welcher lateinische Infinitiv bedeutet „schonen“?",
+        "answers": [
+          "parcere"
+        ],
+        "hint": "Suche die genaue Form im lateinischen Material.",
+        "feedback": "Richtig: parcere."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "prompt": "Übersetze parcere subiectis und begründe den Kasuswechsel im Deutschen.",
+        "model": "„Die Unterworfenen schonen.“ Lateinisches parcere verlangt den Dativ, das deutsche Verb „schonen“ den Akkusativ.",
+        "criteria": [
+          "Verb",
+          "lateinischer Kasus",
+          "deutscher Kasus"
+        ]
+      },
+      "2": {
+        "prompt": "Vergleiche Anchises’ Wortwahl mit Ciceros Forderung nach gemeinsamem Nutzen. Schreibe eine neutrale Alternative zu superbos und erkläre den Gewinn und Verlust.",
+        "model": "„Menschen, die sich Rom widersetzen“ beschreibt ein Verhalten ohne den Hochmut zu unterstellen. Die Wertung der Figur geht verloren. Ciceros Frage nach dem gemeinsamen Nutzen macht sichtbar, dass Anchises vor allem aus Roms Perspektive spricht.",
+        "criteria": [
+          "Alternative",
+          "Wertung",
+          "Vergleich"
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Auftrag",
+          "before": "regere",
+          "after": "",
+          "options": [
+            "lenken",
+            "bitten"
+          ],
+          "answer": "lenken",
+          "explanation": "Populos nennt diejenigen, die gelenkt werden sollen."
+        },
+        {
+          "label": "Rektion",
+          "before": "parcere",
+          "after": "",
+          "options": [
+            "Dativ",
+            "Akkusativ"
+          ],
+          "answer": "Dativ",
+          "explanation": "Subiectis bezeichnet die Empfänger der Schonung."
+        },
+        {
+          "label": "Wertung",
+          "before": "superbos",
+          "after": "",
+          "options": [
+            "die Hochmütigen",
+            "die Sieger"
+          ],
+          "answer": "die Hochmütigen",
+          "explanation": "Das substantivierte Adjektiv wertet Widerstand aus römischer Sicht."
+        }
+      ]
+    },
+    "translation": "Du, Römer, denke daran, mit deiner Befehlsgewalt die Völker zu lenken – dies werden deine besonderen Fähigkeiten sein –, dem Frieden eine Ordnung zu geben, die Unterworfenen zu schonen und die Hochmütigen niederzuringen."
+  }
+]
