@@ -219,6 +219,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Politik und Gesellschaft 10 Gymnasium (alle Ausbildungsrichtungen & SWG, LehrplanPLUS Bayern) | [`politik-gymnasium-10/`](politik-gymnasium-10/) | Built by Pages on merge | `zam-academy:politik-gymnasium-10` |
 | Politik und Gesellschaft 11 Gymnasium (alle Ausbildungsrichtungen & SWG, LehrplanPLUS Bayern) | [`politik-gymnasium-11/`](politik-gymnasium-11/) | Built by Pages on merge | `zam-academy:politik-gymnasium-11` |
 | Politik und Gesellschaft 12 Gymnasium (LehrplanPLUS Bayern, grundlegendes und erhöhtes Anforderungsniveau; [coverage](docs/politik-gymnasium-12-coverage.md)) | [`politik-gymnasium-12/`](politik-gymnasium-12/) | Built by Pages on merge | `zam-academy:politik-gymnasium-12` |
+| Politik und Gesellschaft 13 Gymnasium (Bavarian LehrplanPLUS, basic and advanced courses, [coverage](docs/politik-gymnasium-13-coverage.md)) | [`politik-gymnasium-13/`](politik-gymnasium-13/) | Built by Pages on merge | `zam-academy:politik-gymnasium-13` |
 
 ## How an app and its ZAM cell fit together
 
@@ -447,6 +448,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Politik und Gesellschaft 10 Gymnasium: cd politik-gymnasium-10 (dev server on :5339)
 # Politik und Gesellschaft 11 Gymnasium: cd politik-gymnasium-11 (dev server on :5355)
 # Politik und Gesellschaft 12 Gymnasium: cd politik-gymnasium-12 (dev server on :5373)
+# Politik und Gesellschaft 13 Gymnasium: cd politik-gymnasium-13 (dev server on :5389)
 # Grade 9 Biology Gymnasium: cd biologie-gymnasium-9 (dev server on :5326)
 # Biologie 10 Gymnasium: cd biologie-gymnasium-10 (dev server on :5348)
 # Biologie 12 Gymnasium: cd biologie-gymnasium-12 (dev server on :5384)
