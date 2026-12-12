@@ -17,7 +17,7 @@ Every lesson has an explanation with a worked example and key rule, a four-part 
 
 ```bash
 npm ci
-npm run dev        # http://localhost:5382/biologie-gymnasium-12/
+npm run dev        # http://localhost:5383/biologie-gymnasium-12/
 npm test           # verbatim curriculum check and Vitest suite
 npm run package:zip
 node scripts/verify-browser.mjs   # headless Chrome: every lesson, both levels, both themes, two widths

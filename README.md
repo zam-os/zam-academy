@@ -437,7 +437,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Politik und Gesellschaft 12 Gymnasium: cd politik-gymnasium-12 (dev server on :5373)
 # Grade 9 Biology Gymnasium: cd biologie-gymnasium-9 (dev server on :5326)
 # Biologie 10 Gymnasium: cd biologie-gymnasium-10 (dev server on :5348)
-# Biologie 12 Gymnasium: cd biologie-gymnasium-12 (dev server on :5382)
+# Biologie 12 Gymnasium: cd biologie-gymnasium-12 (dev server on :5383)
 # Grade 11 introductory biology: cd biologie-gymnasium-11 (dev server on :5227)
 npm ci
 npm run dev      # http://localhost:5180/uml/
