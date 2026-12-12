@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import { ALL_LESSONS } from "../src/curriculum/index";
 import { checkTask, wrongAnswerHint } from "../src/exercises/checker";
 import { createRng, seedFrom } from "../src/exercises/rng";
+import { escRich } from "../src/text";
 
 /** ASCII-Notation, die in Lerntexten nicht mehr vorkommen darf. */
 const ASCII_NOTATION = /(?:pK_[SB]|K_[cSBW]|E_A)/;
@@ -37,6 +38,7 @@ describe("All exercise generators across varied seeds and both levels", () => {
             ];
             for (const text of texte) {
               expect(text, `${lesson.id} ${generator.id}: subscripts`).not.toMatch(ASCII_NOTATION);
+              expect(escRich(text), `${lesson.id} ${generator.id}: balanced indices`).not.toMatch(/&lt;\/?(?:sub|sup)&gt;/);
             }
             expect(task.fields.length).toBeGreaterThan(0);
             expect(task.steps.length).toBeGreaterThanOrEqual(3);

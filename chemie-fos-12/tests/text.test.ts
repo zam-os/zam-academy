@@ -34,4 +34,19 @@ describe("Tief- und Hochstellungen in Lerntexten", () => {
     expect(stripFormatting("a</strong>b")).toBe("ab");
     expect(stripFormatting("<em>K<sub>c</sub></em>")).toBe("K<sub>c</sub>");
   });
+
+  it("maskiert ungleichartige Tag-Paare vollständig", () => {
+    expect(escRich("K<sub>a</sup>b")).toBe("K&lt;sub&gt;a&lt;/sup&gt;b");
+    expect(escRich("<sup>a</sub>")).toBe("&lt;sup&gt;a&lt;/sub&gt;");
+    expect(escRich("<sub><sup>a</sub></sup>")).toBe("&lt;sub&gt;&lt;sup&gt;a&lt;/sub&gt;&lt;/sup&gt;");
+    expect(escSvg("K<sub>a</sup>b")).toBe("K&lt;sub&gt;a&lt;/sup&gt;b");
+    expect(escRich("<sub>a<sup>b</sup></sub>")).toBe("<sub>a<sup>b</sup></sub>");
+  });
+
+  it("gibt zusätzlich erlaubte Tags frei", () => {
+    expect(escRich("<strong>K<sub>c</sub></strong> = 0,48", ["strong"])).toBe("<strong>K<sub>c</sub></strong> = 0,48");
+    expect(escRich("<strong>a</strong> & <b>", ["strong"])).toBe("<strong>a</strong> &amp; &lt;b&gt;");
+    expect(escRich("<strong>a</strong>")).toBe("&lt;strong&gt;a&lt;/strong&gt;");
+    expect(escRich("<strong>a", ["strong"])).toBe("&lt;strong&gt;a");
+  });
 });

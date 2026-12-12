@@ -13,6 +13,7 @@ import {
 import { LB_TITLES } from "../src/curriculum/helpers";
 import { TRACKS, type Track } from "../src/model/types";
 import { lessonLink, parseTrainingDeepLink } from "../src/zam/zam-link";
+import { escRich } from "../src/text";
 
 const LESSON_IDS = [
   // Etappe 1: LB 1 (T, ABU)
@@ -59,6 +60,14 @@ describe("The two learning paths of Chemie 12 FOS", () => {
     for (const lesson of ALL_LESSONS) {
       for (const text of stringsOf(lesson)) {
         expect(text, lesson.id).not.toMatch(ASCII_NOTATION);
+      }
+    }
+  });
+
+  it("carries only balanced subscripts and superscripts", () => {
+    for (const lesson of ALL_LESSONS) {
+      for (const text of stringsOf(lesson)) {
+        expect(escRich(text), `${lesson.id}: ${text.slice(0, 60)}`).not.toMatch(/&lt;\/?(?:sub|sup)&gt;/);
       }
     }
   });

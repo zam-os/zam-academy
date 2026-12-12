@@ -54,6 +54,9 @@ import { confirmReset, showStageCelebration, showZamDialog } from "./ui/dialogs"
 import { showToast } from "./ui/toast";
 import { lessonLink, parseTrainingDeepLink } from "./zam/zam-link";
 
+/** Lösungsschritte tragen neben Tief- und Hochstellungen `<strong>`. */
+const SOLUTION_TAGS = ["strong"] as const;
+
 type ActiveView = "path" | "lesson" | "formulas";
 
 const THEME_KEY = "chemie_fos12_theme";
@@ -816,21 +819,21 @@ class ChemieApp {
         <h4>Aufgaben · ${level === 1 ? "Level 1: geführt" : "Level 2: Transfer"} ${done ? "✅" : ""}</h4>
         <span class="exercise-count">${Math.min(solved, lesson.requiredCorrect)} / ${lesson.requiredCorrect} gelöst${solved > lesson.requiredCorrect ? ` (+${solved - lesson.requiredCorrect})` : ""}</span>
       </div>
-      <p class="task-prompt">${task.prompt}</p>
-      ${task.given.length ? `<ul class="task-given">${task.given.map((line) => `<li>${line}</li>`).join("")}</ul>` : ""}
-      ${level === 1 && task.formulaHint ? `<p class="task-hint">Modellhilfe: <span class="formula">${task.formulaHint}</span></p>` : ""}
+      <p class="task-prompt">${escRich(task.prompt)}</p>
+      ${task.given.length ? `<ul class="task-given">${task.given.map((line) => `<li>${escRich(line)}</li>`).join("")}</ul>` : ""}
+      ${level === 1 && task.formulaHint ? `<p class="task-hint">Modellhilfe: <span class="formula">${escRich(task.formulaHint)}</span></p>` : ""}
       <form class="task-form" id="task-form">
         <div class="task-fields">
           ${task.fields
             .map((field, index) => {
               if (field.kind === "choice") {
                 return `<fieldset class="task-choice" data-choice-field="${index}">
-                  <legend>${field.label}</legend>
+                  <legend>${escRich(field.label)}</legend>
                   ${field.options.map((option, optionIndex) => `<button type="button" class="choice-btn ${this.taskInputs[index] === String(optionIndex) ? "is-selected" : ""}" data-option="${optionIndex}" ${locked ? "disabled" : ""}>${escRich(option)}</button>`).join("")}
                 </fieldset>`;
               }
               return `<label class="task-input">
-                <span class="task-label">${field.label}</span>
+                <span class="task-label">${escRich(field.label)}</span>
                 <input type="text" inputmode="decimal" autocomplete="off" data-field="${index}" value="${esc(this.taskInputs[index] ?? "")}" placeholder="z. B. 2,5" ${locked ? "disabled" : ""} />
                 ${field.unit ? `<span class="task-unit">${escRich(field.unit)}</span>` : ""}
               </label>`;
@@ -849,7 +852,7 @@ class ChemieApp {
         <strong>${locked ? "Lösungsweg" : "Tipp"}</strong>
         <ol>${task.steps
           .slice(0, locked ? task.steps.length : this.taskTips)
-          .map((step) => `<li>${step}</li>`)
+          .map((step) => `<li>${escRich(step, SOLUTION_TAGS)}</li>`)
           .join("")}</ol>
       </div>
     `;
