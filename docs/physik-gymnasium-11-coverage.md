@@ -49,22 +49,25 @@ Alle Links in `src/curriculum/sources.ts` wurden am 10.11.2026 mit `curl` abgeru
 
 ## Bestandsabgleich der alten Karten
 
-Abgeglichen wurden fünf `de-by`-Zellen in zam-os/zam (Commit `ea825d1c1147fcc5f37de5817c2d6a7c05e2f7ed`) mit 20 Karten, bytegleich unter `physik-gymnasium-11/tests/fixtures/` mit SHA-256 (`shasum -a 256`) in [replaces-de-by.json](../physik-gymnasium-11/replaces-de-by.json):
+Abgeglichen wurden sechs `de-by`-Zellen in zam-os/zam (Commit `ea825d1c1147fcc5f37de5817c2d6a7c05e2f7ed`) mit 24 Karten, bytegleich unter `physik-gymnasium-11/tests/fixtures/` mit SHA-256 (`shasum -a 256`) in [replaces-de-by.json](../physik-gymnasium-11/replaces-de-by.json):
 
 - drei Zellen „Physik 11 Gymnasium“ (elektrisches Feld, Induktion und Schwingkreis, Magnetfeld). Sie folgen dem Plan des achtjährigen Gymnasiums; im LehrplanPLUS liegen diese Themen in der Qualifikationsphase.
 - zwei Zellen „Physik 10 Gymnasium“ (Kreisbewegung und Gravitation, Wellenlehre). Ihre Themen stehen im LehrplanPLUS in Ph11 und nicht in Ph10.
+- seit dem 12.12.2026 die Zelle „Physik 13 Gymnasium“ zur Relativitätstheorie. Die spezielle Relativitätstheorie steht im LehrplanPLUS in Ph11; das Paket `physik-gymnasium-13` führt die Zelle nur als keep-active.
 
 | Kategorie | Anzahl | Bedeutung |
 | --- | --- | --- |
-| A | 3 | Gleicher Einzelabruf, ein Nachfolger: `01K8GA60000000000000000J01` → `ph11-zentripetalkraft-richtung`, `01K8GA60000000000000000J03` → `ph11-kepler-3`, `01K8GA40000000000000000J01` → `ph11-destruktive-interferenz` |
+| A | 4 | Gleicher Einzelabruf, ein Nachfolger: `01K8GA60000000000000000J01` → `ph11-zentripetalkraft-richtung`, `01K8GA60000000000000000J03` → `ph11-kepler-3`, `01K8GA40000000000000000J01` → `ph11-destruktive-interferenz`, `01K8GD40000000000000000J01` → `ph11-zeitdilatation` |
 | B | 0 | Keine mehrteilige Karte wird ganz übernommen |
-| C | 17 | 12 Karten außerhalb von Ph11, 4 mehrteilige Synthesekarten, 1 Karte zum Doppler-Effekt; alle bleiben aktiv |
+| C | 20 | 12 Karten außerhalb von Ph11, 4 mehrteilige Synthesekarten, 1 Karte zum Doppler-Effekt; aus der Relativitätszelle 2 mehrteilige Synthesekarten und die Karte zu E₀ = m₀ · c², die keine Ph11-Karte abfragt; alle bleiben aktiv |
 
 **Freigegeben am 10.11.2026.** Thomas hat die Zuordnung im Claude-Code-Chat zu zam-os/zam-academy#111 ausdrücklich freigegeben („Freigabe für die Zellen erteile ich“, auf Rückfrage: „3 A, alle fünf Zellen“). `replaces-de-by.json` hat `"status": "approved"` und `"approved": "2026-11-10"`. Die Zelle deklariert mit ihrer ersten Veröffentlichung genau die drei `replaces` der A-Zeilen und kein `retired_items`; die 17 C-Karten bleiben aktiv.
 
+**Ergänzt am 12.12.2026.** Auf die Frage in zam-os/zam-academy#337, ob Physik 11 die alte Relativitätszelle der Jahrgangsstufe 13 übernehmen soll, antwortete Thomas „Yes, Physik 11“. Seither steht die Relativitätszelle hier: 1 A (Zeitdilatation → `ph11-zeitdilatation`) und 3 C. Die Zelle steigt dafür auf Version `2026.12.1`.
+
 Die beiden Physik-10-Zellen bleiben nach Thomas’ Entscheidung in diesem Abgleich, weil ein Paket Physik 10 Gymnasium nach LehrplanPLUS zu Kreisbewegung und Wellen keine Lektion haben wird.
 
-`physik-gymnasium-11/scripts/validate-migration.mjs` probt die Übertragung in wegwerfbaren Bibliotheken und läuft in CI: Die drei Historien wandern mit allen FSRS-Feldern und Reviews, die 17 C-Karten bleiben in der aktiven Wiederholung, eine wiederholte Installation ändert nichts, und wer nach einer Vorabversion Karten auf alter und neuer Kennung hält, bekommt die Installation mit Fehlermeldung verweigert.
+`physik-gymnasium-11/scripts/validate-migration.mjs` probt die Übertragung in wegwerfbaren Bibliotheken und läuft in CI: Die vier Historien wandern mit allen FSRS-Feldern und Reviews, die 20 C-Karten bleiben in der aktiven Wiederholung, eine wiederholte Installation ändert nichts, und wer nach einer Vorabversion Karten auf alter und neuer Kennung hält, bekommt die Installation mit Fehlermeldung verweigert.
 
 ## Nachweise
 

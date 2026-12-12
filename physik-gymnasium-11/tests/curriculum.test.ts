@@ -32,6 +32,7 @@ import waveLegacy from "./fixtures/de-by-gymnasium-10-physik-wellenlehre-akustik
 import fieldLegacy from "./fixtures/de-by-gymnasium-11-physik-elektrisches-feld-kondensator-millikan-kvt.json";
 import inductionLegacy from "./fixtures/de-by-gymnasium-11-physik-induktion-schwingkreis-wechselstrom-kvt.json";
 import magnetLegacy from "./fixtures/de-by-gymnasium-11-physik-magnetfeld-lorentz-massenspektrometer-zyklotron-kvt.json";
+import relativityLegacy from "./fixtures/de-by-gymnasium-13-physik-relativitaetstheorie-zeitdilatation-laengenkontraktion-e-mc2-kvt.json";
 
 interface Item {
   id: string;
@@ -98,6 +99,7 @@ const legacyTiles = [
   fieldLegacy,
   inductionLegacy,
   magnetLegacy,
+  relativityLegacy,
 ] as unknown as Array<{
   tile_id: string;
   atoms: Array<{ practice_items: Array<{ id: string }> }>;
@@ -337,19 +339,19 @@ describe("published lesson and cell contract", () => {
     const legacyIds = legacyTiles.flatMap((tile) =>
       tile.atoms.flatMap((atom) => atom.practice_items.map((item) => item.id)),
     );
-    expect(legacyIds).toHaveLength(20);
+    expect(legacyIds).toHaveLength(24);
     expect(mapping.sources.map((s) => s.tile_id).sort()).toEqual(
       legacyTiles.map((t) => t.tile_id).sort(),
     );
     for (const source of mapping.sources)
       expect(source.sha256).toMatch(/^[0-9a-f]{64}$/);
-    expect(mapping.rows).toHaveLength(20);
+    expect(mapping.rows).toHaveLength(24);
     expect(new Set(mapping.rows.map((r) => r.de_by_id))).toEqual(
       new Set(legacyIds),
     );
-    expect(mapping.rows.filter((r) => r.category === "A")).toHaveLength(3);
+    expect(mapping.rows.filter((r) => r.category === "A")).toHaveLength(4);
     expect(mapping.rows.filter((r) => r.category === "B")).toHaveLength(0);
-    expect(mapping.rows.filter((r) => r.category === "C")).toHaveLength(17);
+    expect(mapping.rows.filter((r) => r.category === "C")).toHaveLength(20);
     const items = cell.atoms.flatMap((a) => a.practice_items);
     for (const row of mapping.rows) {
       expect(row.reason.length).toBeGreaterThan(40);
@@ -368,10 +370,11 @@ describe("published lesson and cell contract", () => {
       .filter((r) => r.category === "A")
       .map((r) => r.academy_slug);
     expect(new Set(successors).size).toBe(successors.length);
-    // Approved by Thomas on 2026-11-10: three A transfers, nothing else moves.
+    // Approved by Thomas on 2026-11-10 (three A); on 2026-12-12 he decided that
+    // Physik 11 also takes the old grade-13 relativity cell (one more A).
     expect(mapping.status).toBe("approved");
     expect(mapping.approved).toBe("2026-11-10");
-    expect(items.filter((i) => (i.replaces?.length ?? 0) > 0)).toHaveLength(3);
+    expect(items.filter((i) => (i.replaces?.length ?? 0) > 0)).toHaveLength(4);
     expect(cell.retired_items ?? []).toEqual([]);
   });
 });
