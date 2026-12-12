@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "status": "proposal-only",
-  "approved": null,
+  "status": "approved",
+  "approved": "2026-12-12",
   "source_repository": "zam-os/zam",
   "source_commit": "215ee0dc470436bc38286b52fad5e5f8630db8d4",
   "sources": [
@@ -25,7 +25,7 @@
       "de_by_cell": "de-by:gymnasium-13-informatik-berechenbarkeit-turingmaschine-halteproblem-p-np",
       "de_by_id": "01K8GD80000000000000000J01",
       "category": "A",
-      "action": "propose-replace-after-approval",
+      "action": "replace",
       "academy_slug": "inf13-halten-abruf",
       "reason": "Same universal decision question about termination."
     },
@@ -41,7 +41,7 @@
       "de_by_cell": "de-by:gymnasium-13-informatik-berechenbarkeit-turingmaschine-halteproblem-p-np",
       "de_by_id": "01K8GD80000000000000000J03",
       "category": "A",
-      "action": "propose-replace-after-approval",
+      "action": "replace",
       "academy_slug": "inf13-np-abruf",
       "reason": "Same polynomial verification of a yes certificate versus deterministic decision."
     },
@@ -51,7 +51,7 @@
       "category": "C",
       "action": "keep-active",
       "academy_slug": null,
-      "reason": "Cook-Levin and NP-completeness exceed this course."
+      "reason": "The extended prompt combines Cook-Levin, NP-complete problems and P versus NP. No single successor covers that combination."
     },
     {
       "de_by_cell": "de-by:gymnasium-13-informatik-formale-sprachen-automaten-chomsky-hierarchie",
@@ -73,7 +73,7 @@
       "de_by_cell": "de-by:gymnasium-13-informatik-formale-sprachen-automaten-chomsky-hierarchie",
       "de_by_id": "01K8GD70000000000000000J03",
       "category": "A",
-      "action": "propose-replace-after-approval",
+      "action": "replace",
       "academy_slug": "inf13-dea-abruf",
       "reason": "Same five components of a deterministic finite automaton."
     },
@@ -90,5 +90,6 @@
     "A": 3,
     "B": 0,
     "C": 5
-  }
+  },
+  "source": "Thomas in the Codex chat for zam-os/zam-academy PR #339 on 2026-12-12 (Europe/Berlin) wrote “Du darfst dann als Admin mergen. Die Zuordnung der Lernkarten ist freigegeben.” The three category A transfers are approved. Five category C items stay active."
 }

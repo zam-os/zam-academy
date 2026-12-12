@@ -230,12 +230,14 @@ const plain = (html: string) =>
 /** Feedback for informatics decisions and calculations; never reveal the result. */
 export function wrongAnswerHint(task: ExerciseTask, result: TaskResult): string {
   if (result.status === "invalid")
-    return "Fülle jedes Feld aus. Dezimalzahlen kannst du mit Komma schreiben.";
+    return task.fields.every(field=>field.kind==="choice") ? "Wähle zuerst eine Antwort." : "Fülle jedes Feld aus. Dezimalzahlen kannst du mit Komma schreiben.";
   if (result.status !== "wrong") return "";
   for (const [index, field] of task.fields.entries()) {
     if (result.fields[index].status !== "wrong") continue;
-    if (field.kind === "choice")
-      return `Prüfe die Auswahl bei „${plain(field.label)}“. Vergleiche sie mit dem Merksatz der Lektion.`;
+    if (field.kind === "choice") {
+      const chosen = field.options[result.fields[index].parsed ?? -1];
+      return field.slips.find(slip => slip.value === chosen)?.hint ?? "Wähle eine der angegebenen Antworten.";
+    }
     if (field.kind === "text") {
       const typed = result.fields[index].typed ?? "";
       for (const slip of field.slips ?? []) {

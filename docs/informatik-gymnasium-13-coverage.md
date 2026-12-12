@@ -34,7 +34,7 @@ and the [Clay Mathematics Institute description of P versus NP](https://www.clay
 
 ## Legacy inventory
 
-The [proposal](../informatik-gymnasium-13/replaces-de-by.json) accounts for
+The [approved mapping](../informatik-gymnasium-13/replaces-de-by.json) accounts for
 all eight items of the two Grade 13 fixtures in zam-os/zam. The curriculum
 checker verifies their original bytes and item IDs. The Grade 12 network
 and cryptography fixtures are already inventoried in the
@@ -42,10 +42,14 @@ and cryptography fixtures are already inventoried in the
 inventory also includes the older Grade 11 sorting and graph tile. This
 package proposes no transfer from those fixtures.
 
-| Source | A proposals | C items remaining active |
+| Source | A transfers | C items remaining active |
 | --- | --- | --- |
 | Formal languages | The five components of a DFA | Pushdown automata, the full hierarchy, the compound construction and pumping proof |
 | Computability | General halting decision, polynomial certificate verification | The compound machine and diagonal proof, the extended NP-completeness prompt |
 
-There are no B proposals. Approval is null. The cell declares no replacements
-or retirements. Review the three A candidates before a future bundled migration.
+Thomas approved the three A transfers on 12 December 2026 in the Codex chat
+for [PR #339](https://github.com/zam-os/zam-academy/pull/339). Cell version
+`2026.12.2` declares these three replacements. No B rows or retirements
+are present. Run `scripts/validate-migration.mjs` with the CI-pinned ZAM_CORE
+to check both learners' card IDs, schedules and review logs, the active
+legacy items, repeated installs and rollback on each possible collision.

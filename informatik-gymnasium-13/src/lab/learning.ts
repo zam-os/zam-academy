@@ -262,7 +262,7 @@ export const learning = {
       return [
         m === 2
           ? "Kein biometrischer Abgleich. Der Verlust der Karte bleibt ein eigenes Risiko."
-          : `Von 20 Berechtigten bleiben ${errors - fixed} abgewiesen. Die Nachprüfung korrigiert im Modell ${fixed} Fälle.`,
+          : `Fehlablehnungen bei 20 Berechtigten nach der Prüfung: ${errors - fixed}. Die Nachprüfung korrigiert im Modell ${fixed} Fälle.`,
         label(260, 28, "20 Berechtigte · Modellgruppe " + (g ? "B" : "A")) +
           Array.from(
             { length: 20 },

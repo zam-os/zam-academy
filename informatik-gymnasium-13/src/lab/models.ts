@@ -57,7 +57,7 @@ const runtime = lab(
     const n = 8 * 2 ** i,
       counts = [1, n, (n + 1) / 2];
     return [
-      fmt(counts[j]) + " Vergleiche. Die Balken zeigen die Zahl der geprüften Einträge.",
+      (counts[j] === 1 ? "1 Vergleich" : fmt(counts[j]) + " Vergleiche") + ". Die Balken zeigen die Zahl der geprüften Einträge.",
       label(260, 30, "Treffer in einer Liste mit " + n + " Einträgen") +
         counts
           .map(

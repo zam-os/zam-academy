@@ -13,16 +13,17 @@ export function choiceField(
   rng: Rng,
   label: string,
   answer: string,
-  others: string[],
+  others: [string, string][],
 ): ChoiceField {
-  const options = rng.shuffle([...new Set([answer, ...others])]);
-  return { kind: "choice", label, options, correctIndex: options.indexOf(answer) };
+  const options = rng.shuffle([answer, ...others.map(([value]) => value)]);
+  const slips = others.map(([value, hint]) => ({ value, hint }));
+  return { kind: "choice", label, options, slips, correctIndex: options.indexOf(answer) };
 }
 
 export interface ChoiceCase {
   prompt: string;
   answer: string;
-  others: string[];
+  others: [string, string][];
   why: string;
   hint: string;
 }
@@ -31,7 +32,7 @@ export interface ChoiceCase {
 export function cc(
   prompt: string,
   answer: string,
-  others: [string, string],
+  others: [string, string][],
   why: string,
   hint: string,
 ): ChoiceCase {
@@ -50,8 +51,8 @@ export function cases(id: string, guided: ChoiceCase[], transfer: ChoiceCase[]):
       const prompt = (item: ChoiceCase) => esc(
         level === 1 ? `${item.prompt} Wähle die passende Antwort.` : item.prompt,
       );
-      const alternatives = pool.filter((item) => prompt(item) !== previousPrompt);
-      const item = rng.pick(alternatives.length ? alternatives : pool);
+      // Start with the authored case. Repeating this generator alternates with its comparison.
+      const item = pool.find((entry) => prompt(entry) !== previousPrompt) ?? pool[0];
       return {
         prompt: prompt(item),
         given: [],
@@ -68,7 +69,6 @@ export interface LessonInput {
   lehrplan: string;
   title: string;
   subtitle: string;
-  why: string;
   /** Explanation with a worked `<div class="example">` and the `<div class="merke">` rule. */
   html: string;
   /** The key rule for the Fachbegriffe view, as HTML. */
@@ -95,7 +95,6 @@ export function lesson(
     subtitle: input.subtitle,
     module,
     lehrplan: input.lehrplan,
-    whyItMatters: input.why,
     explanationHtml: input.html,
     formulas: [
       { name: "Merksatz", html: input.rule, quantities: "" },

@@ -50,9 +50,12 @@ export function registerTrace(start: number, decrement: number, limit = 24) {
   return execute(countdown, { 10: start, 11: decrement }, limit);
 }
 
+type Frame = ReturnType<typeof execute>[number];
+
 const stations = [
   {
     key: "first",
+    achieved: (frame: Frame) => frame.instruction === "LOAD 10" && frame.accumulator === 12,
     goal: "Lade den direkt gespeicherten Wert 12.",
     memory: { 10: 12, 12: 7 },
     choices: [
@@ -63,6 +66,7 @@ const stations = [
   },
   {
     key: "second",
+    achieved: (frame: Frame) => frame.instruction === "HALT" && frame.accumulator === 0,
     goal: "Beende die Schleife bei Anfangswert 0.",
     memory: { 10: 0, 11: 1 },
     choices: [
@@ -73,6 +77,7 @@ const stations = [
   },
   {
     key: "third",
+    achieved: (frame: Frame) => frame.instruction === "SUB 11" && frame.accumulator === 2,
     goal: "Verringere den Akkumulator von 3 auf 2.",
     memory: { 10: 3, 11: 1 },
     choices: [
@@ -81,7 +86,7 @@ const stations = [
       { label: "SUB 11", program: { 0: ["LOAD", 10], 1: ["SUB", 11], 2: halt }, result: "Die Subtraktion verringert den Akkumulator von 3 auf 2." },
     ],
   },
-] satisfies { key: string; goal: string; memory: Memory; choices: { label: string; program: Program; result: string }[] }[];
+] satisfies { achieved: (frame: Frame) => boolean; key: string; goal: string; memory: Memory; choices: { label: string; program: Program; result: string }[] }[];
 
 const scenarios = stations.map(({ choices, memory }) => choices.map(({ program }) => execute(program, memory, 12)));
 
@@ -142,6 +147,14 @@ export function registerLab() {
   ]);
   lab.intro = "Wähle einen Auftrag und eine Einstellung. Führe die Befehle einzeln aus und beobachte die Register.";
   lab.params.push({ type: "state", key: "cycle", value: 0, resetOnChange: true });
+  // Only the active run has executed instructions. A later HALT keeps its earlier work visible.
+  lab.goals.forEach((goal, index) => {
+    const { achieved, key } = stations[index];
+    goal.check = values => values.trial === index && activeTrace(values).slice(0, values.cycle).some(achieved);
+    const program = lab.witnesses![key][key];
+    const step = scenarios[index][program].findIndex(achieved) + 1;
+    goal.witnessActions = Array(step).fill("next-instruction");
+  });
   lab.actions = [
     {
       id: "next-instruction", label: "Nächster Befehl",

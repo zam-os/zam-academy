@@ -73,6 +73,8 @@ export interface LabReadout {
 }
 
 export interface LabGoal {
+  /** Actions to perform after setting the witness controls in a stateful lab. */
+  witnessActions?: string[];
   id: string;
   text: string;
   check: (values: LabValues, readouts: ReadoutValues) => boolean;
@@ -169,6 +171,8 @@ export interface ChoiceField {
   label: string;
   options: string[];
   correctIndex: number;
+  /** Misconceptions follow the option text when answers are shuffled. */
+  slips: Array<{ value: string; hint: string }>;
 }
 
 export type AnswerField = NumberField | TextField | ChoiceField;
@@ -208,8 +212,6 @@ export interface Lesson {
   module: ModuleCode;
   /** Where LehrplanPLUS places it, e.g. "Inf13 LB 2: Funktionsweise eines Rechners". */
   lehrplan: string;
-  /** Official subject tracks served by the lesson. */
-  whyItMatters: string;
   explanationHtml: string;
   formulas: FormulaEntry[];
   quiz: QuizQuestion;

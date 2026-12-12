@@ -9,7 +9,7 @@ import {
   nextLesson,
   stagesFor,
 } from "../src/curriculum";
-import { checkTask } from "../src/exercises/checker";
+import { checkTask, wrongAnswerHint } from "../src/exercises/checker";
 import { createRng } from "../src/exercises/rng";
 import {
   applyAction,
@@ -110,7 +110,12 @@ describe.each(ALL_LESSONS)("$id", (lesson) => {
     }
     for (const goal of lab.goals) {
       const witness = lab.witnesses?.[goal.id] ?? {};
-      expect(reachedGoals(lab, withChanges(lab, start, witness)).map(({ id }) => id)).toEqual([goal.id]);
+      let state = withChanges(lab, start, witness);
+      for (const action of goal.witnessActions ?? []) {
+        expect(reachedGoals(lab, state)).toEqual([]);
+        state = applyAction(lab, state, action);
+      }
+      expect(reachedGoals(lab, state).map(({ id }) => id)).toEqual([goal.id]);
     }
   });
 
@@ -118,20 +123,35 @@ describe.each(ALL_LESSONS)("$id", (lesson) => {
     const allPrompts = new Set<string>();
     for (const generator of lesson.exercises) {
       for (const level of [1, 2] as const) {
-        const task = generator.make(createRng(42), level);
-        allPrompts.add(task.prompt);
-        const field = task.fields[0];
-        if (field.kind !== "choice") throw new Error("Missing choice");
-        expect(new Set(field.options).size).toBe(3);
-        expect(checkTask(task, [String(field.correctIndex)]).status).toBe("correct");
-        expect(checkTask(task, [String((field.correctIndex + 1) % 3)]).status).toBe("wrong");
-        expect(task.steps).toHaveLength(3);
-        expect([task.prompt, task.formulaHint, ...task.steps, ...field.options].join(" ")).not.toMatch(
-          /\d\.\d|(?:^|\s)-\s?\d|\d\s+-\s+\d/u,
-        );
+        let previous: string | undefined;
+        for (const seed of [42, 43, 44, 45]) {
+          const task = generator.make(createRng(seed), level, previous);
+          expect(task.prompt).not.toBe(previous);
+          previous = task.prompt;
+          allPrompts.add(task.prompt);
+          const field = task.fields[0];
+          if (field.kind !== "choice") throw new Error("Missing choice");
+          expect(new Set(field.options).size).toBe(3);
+          expect(checkTask(task, [String(field.correctIndex)]).status).toBe("correct");
+          const hints = new Set<string>();
+          for (const [index, option] of field.options.entries()) {
+            if (index === field.correctIndex) continue;
+            const result = checkTask(task, [String(index)]);
+            expect(result.status).toBe("wrong");
+            const hint = wrongAnswerHint(task, result);
+            expect(hint).toBe(field.slips.find((slip) => slip.value === option)?.hint);
+            expect(hint.length).toBeGreaterThan(10);
+            hints.add(hint);
+          }
+          expect(hints.size).toBe(2);
+          expect(task.steps).toHaveLength(3);
+          expect([task.prompt, task.formulaHint, ...task.steps, ...field.options].join(" ")).not.toMatch(
+            /\d\.\d|(?:^|\s)-\s?\d|\d\s+-\s+\d/u,
+          );
+        }
       }
     }
-    expect(allPrompts.size).toBe(4);
+    expect(allPrompts.size).toBe(8);
   });
 });
 
@@ -187,6 +207,31 @@ describe("computed workshop models", () => {
     expect(registerTrace(3, 2, 12)).toHaveLength(12);
     expect(registerTrace(3, 2, 12).some(({ instruction }) => instruction === "HALT")).toBe(false);
   });
+  it.each([
+    [0, "first", 1, "LOAD 10. Akkumulator 12"],
+    [1, "second", 3, "HALT. Akkumulator 0"],
+    [2, "third", 2, "SUB 11. Akkumulator 2"],
+  ] as const)(
+    "credits register station %i only after its instruction executes",
+    (trial, key, steps, result) => {
+      const lab = findLessonById("inf13-register")!.lesson.lab;
+      const start = defaultLabValues(lab);
+      for (const option of [0, 1, 2]) {
+        // Inactive stations may still have the correct program selected.
+        let state = withChanges(lab, start, { trial, first: 2, second: 2, third: 2, [key]: option });
+        for (let cycle = 0; cycle <= 12; cycle++) {
+          const completed = option === 2 && cycle >= steps;
+          expect(reachedGoals(lab, state).map((g) => g.id)).toEqual(completed ? [key] : []);
+          if (option === 2 && cycle === steps)
+            expect(computeReadouts(lab, state).result).toContain(result);
+          state = applyAction(lab, state, "next-instruction");
+        }
+        expect(reachedGoals(lab, applyAction(lab, state, "restart-program"))).toEqual([]);
+        expect(reachedGoals(lab, withChanges(lab, state, { trial: (trial + 1) % 3 }))).toEqual([]);
+      }
+    },
+  );
+
   it("uses the chosen program and memory in each register workshop station", () => {
     const lab = findLessonById("inf13-register")!.lesson.lab;
     const start = defaultLabValues(lab);
@@ -252,22 +297,30 @@ describe("review cell and legacy planning", () => {
     });
   });
 
-  it("records proposals without moving or retiring histories", () => {
-    expect(legacy.status).toBe("proposal-only");
-    expect(legacy.approved).toBeNull();
+  it("transfers only the approved atomic retrievals and keeps all other histories active", () => {
+    expect(legacy.status).toBe("approved");
+    expect(legacy.approved).toBe("2026-12-12");
     expect(legacy.summary).toEqual({ A: 3, B: 0, C: 5 });
     expect(new Set(legacy.rows.map((r) => r.de_by_id)).size).toBe(8);
-    const items = cell.atoms.flatMap(({ practice_items }) => practice_items);
-    expect(items.some((item) => "replaces" in item)).toBe(false);
+    const items: Array<{ slug: string; replaces?: string[] }> = cell.atoms.flatMap(
+      ({ practice_items }) => practice_items,
+    );
+    const transfers = items.flatMap((item) => (item.replaces ?? []).map((old) => [old, item.slug]));
+    expect(transfers.sort()).toEqual([
+      ["01K8GD70000000000000000J03", "inf13-dea-abruf"],
+      ["01K8GD80000000000000000J01", "inf13-halten-abruf"],
+      ["01K8GD80000000000000000J03", "inf13-np-abruf"],
+    ]);
     expect(cell).not.toHaveProperty("retired_items");
-    const proposed = legacy.rows.filter((row) => row.category === "A");
-    expect(proposed.map((r) => r.academy_slug)).toEqual([
+    const approved = legacy.rows.filter((row) => row.category === "A");
+    expect(approved.map((r) => r.academy_slug)).toEqual([
       "inf13-halten-abruf",
       "inf13-np-abruf",
       "inf13-dea-abruf",
     ]);
-    for (const row of proposed) {
-      expect(row.action).toBe("propose-replace-after-approval");
+    for (const row of approved) {
+      expect(row.action).toBe("replace");
+      expect(transfers).toContainEqual([row.de_by_id, row.academy_slug]);
       expect(items.filter((i) => i.slug === row.academy_slug)).toHaveLength(1);
     }
     expect(legacy.rows.filter((r) => r.category === "C" && r.action === "keep-active")).toHaveLength(5);

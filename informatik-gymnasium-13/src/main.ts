@@ -58,6 +58,7 @@ class InformatikApp {
   private readonly labValues = new Map<string, LabValues>();
   private dragging: { handle: string; pointer: number } | null = null;
   private task: ExerciseTask | null = null;
+  private readonly lastPrompts = new Map<string, string>();
   private taskLessonId = "";
   private taskGeneratorId = "";
   private taskLevel: DifficultyLevel = 1;
@@ -321,6 +322,7 @@ class InformatikApp {
         this.progress = resetLearnerProgress();
         this.ensurePathLesson();
         this.labValues.clear();
+        this.lastPrompts.clear();
         this.resetTask();
         this.syncHeader();
         this.render();
@@ -690,10 +692,9 @@ class InformatikApp {
     const generator = available[(counter - 1) % available.length];
     this.taskGeneratorId = generator.id;
     const rng = createRng(seedFrom(`${lesson.id}:${level}:${counter}`));
-    const previousPrompt = this.taskLessonId === lesson.id && this.taskLevel === level
-      ? this.task?.prompt
-      : undefined;
-    this.task = generator.make(rng, level, previousPrompt);
+    const key = `${lesson.id}:${level}:${generator.id}`;
+    this.task = generator.make(rng, level, this.lastPrompts.get(key));
+    this.lastPrompts.set(key, this.task.prompt);
     this.taskLessonId = lesson.id;
     this.taskLevel = level;
     this.taskInputs = this.task.fields.map(() => "");
