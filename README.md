@@ -78,6 +78,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Chemistry 10 Gymnasium (Bavarian LehrplanPLUS, NTG LB 1–4 and HG, SG, MuG, WWG, SWG LB 1–6) | [`chemie-gymnasium-10/`](chemie-gymnasium-10/) | Built by Pages on merge | `zam-academy:chemie-gymnasium-10` |
 | Chemistry 11 Gymnasium (Bavarian LehrplanPLUS, NTG only, LB 1–3) | [`chemie-gymnasium-11/`](chemie-gymnasium-11/) | Built by Pages on merge | `zam-academy:chemie-gymnasium-11` |
 | Chemie 12 Gymnasium (LehrplanPLUS Bayern, grundlegendes und erhöhtes Anforderungsniveau; [coverage](docs/chemie-gymnasium-12-coverage.md)) | [`chemie-gymnasium-12/`](chemie-gymnasium-12/) | Built by Pages on merge | `zam-academy:chemie-gymnasium-12` |
+| Chemie 13 Gymnasium (LehrplanPLUS Bayern, basic and advanced levels; [coverage](docs/chemie-gymnasium-13-coverage.md)) | [`chemie-gymnasium-13/`](chemie-gymnasium-13/) | Built by Pages on merge | `zam-academy:chemie-gymnasium-13` |
 | Physics 10 Gymnasium (Bavarian LehrplanPLUS, including the NTG profile) | [`physik-gymnasium-10/`](physik-gymnasium-10/) | Built by Pages on merge | `zam-academy:physik-gymnasium-10` |
 | Physik 11 Gymnasium (LehrplanPLUS Bayern, alle Ausbildungsrichtungen, Profilbereich NTG) | [`physik-gymnasium-11/`](physik-gymnasium-11/) | https://academy.zam-os.org/physik-gymnasium-11/ | `zam-academy:physik-gymnasium-11` |
 | Physik 12 Gymnasium (LehrplanPLUS Bayern, grundlegendes und erhöhtes Anforderungsniveau; [coverage](docs/physik-gymnasium-12-coverage.md)) | [`physik-gymnasium-12/`](physik-gymnasium-12/) | Built by Pages on merge | `zam-academy:physik-gymnasium-12` |
@@ -302,6 +303,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Chemistry 10 Gymnasium: cd chemie-gymnasium-10 (dev server on :5341)
 # Chemistry 11 Gymnasium: cd chemie-gymnasium-11 (dev server on :5358)
 # Chemie 12 Gymnasium: cd chemie-gymnasium-12 (dev server on :5374)
+# Chemie 13 Gymnasium: cd chemie-gymnasium-13 (dev server on :5385)
 # Natur und Technik 7 Gymnasium: cd nt-gymnasium-7 (dev server on :5269)
 # Physics 10 Gymnasium: cd physik-gymnasium-10 (dev server on :5338)
 # Physik 11 Gymnasium: cd physik-gymnasium-11 (dev server on :5226)
