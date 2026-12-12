@@ -21,6 +21,14 @@ describe("PuG 13 interactive models", () => {
     expect(LABS.rente.readout({ count: 3, tax: 0 })).toContain("400,00 €");
   });
 
+  it("distinguishes inherited rank from a horizontal job change", () => {
+    const model = LABS.mobilitaet;
+    expect(model.readout(model.init())).toContain("horizontaler Stellenwechsel");
+    expect(model.readout({ ...model.init(), base: "Elternteil" })).toContain(
+      "Status bleibt über Generationen gleich",
+    );
+  });
+
   it.each(Object.keys(LABS) as LabKind[])(
     "visits every control combination and proves all goals reachable in %s",
     (kind) => {

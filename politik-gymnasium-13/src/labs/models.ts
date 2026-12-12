@@ -204,7 +204,9 @@ const mobilitaet: LabDef = {
     (s.base === "Elternteil" ? "Intergenerational" : "Intragenerational") +
     " · " +
     (s.now === ranks[1]
-      ? "horizontaler Stellenwechsel bei gleichem Rang"
+      ? s.base === "Elternteil"
+        ? "Status bleibt über Generationen gleich"
+        : "horizontaler Stellenwechsel bei gleichem Rang"
       : s.now === ranks[0]
         ? "vertikaler Abstieg"
         : "vertikaler Aufstieg") +

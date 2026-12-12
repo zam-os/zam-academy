@@ -87,14 +87,14 @@
       "1": {
         "prompt": "Warum belegt die Berufswahl eines Kindes noch keinen Einfluss der Eltern?",
         "hints": [
-          "Beginne mit dem Begriff „Vergleichsgruppe“.",
-          "Nutze als Anhaltspunkt „Muster beschreiben“."
+          "Was zeigt ein einzelner Fall?",
+          "Welche andere Erklärung wäre denkbar?"
         ],
         "model": "Ein Einzelfall zeigt eine Entscheidung. Um einen Einfluss abzuschätzen, brauche ich Vergleichsfälle und muss etwa gemeinsame Interessen berücksichtigen.",
         "criteria": [
-          "„Vergleichsgruppe“ fachlich richtig eingeordnet",
-          "Zusammenhang in eigenen Worten erklärt",
-          "Folge oder Beispiel passend angeführt"
+          "Grenze des Einzelfalls erklärt",
+          "Alternative wie gemeinsame Interessen genannt",
+          "Sinn eines Vergleichs begründet"
         ]
       },
       "2": {
@@ -212,14 +212,14 @@
       "1": {
         "prompt": "Wie unterscheiden sich Rationalisierung und Domestizierung am Beispiel Landwirtschaft?",
         "hints": [
-          "Beginne mit dem Begriff „Vier Dimensionen“.",
-          "Nutze als Anhaltspunkt „Natur gestalten“."
+          "Welcher natürliche Prozess wird beeinflusst?",
+          "Wie werden Alternativen abgewogen?"
         ],
         "model": "Eine Bewässerungsanlage verringert die Abhängigkeit vom Regen. Wer die Kosten verschiedener Anlagen je Hektar vergleicht, rationalisiert die Entscheidung.",
         "criteria": [
-          "„Vier Dimensionen“ fachlich richtig eingeordnet",
-          "Zusammenhang in eigenen Worten erklärt",
-          "Folge oder Beispiel passend angeführt"
+          "Naturverfügung erläutert",
+          "Kalkulation erklärt",
+          "Beides auf Landwirtschaft bezogen"
         ]
       },
       "2": {
@@ -325,14 +325,14 @@
       "1": {
         "prompt": "Warum ist ein Beispiel in einer Vorlesung kein allgemeiner Nachweis?",
         "hints": [
-          "Beginne mit dem Begriff „Fundstelle“.",
-          "Nutze als Anhaltspunkt „Was wird behauptet?“."
+          "Wofür steht der Beispielsfall?",
+          "Wie wurden die Fälle ausgewählt?"
         ],
         "model": "Ein Fall illustriert einen Mechanismus. Ob er sich auf andere Fälle übertragen lässt, hängt von Auswahl und Vergleich ab.",
         "criteria": [
-          "„Fundstelle“ fachlich richtig eingeordnet",
-          "Zusammenhang in eigenen Worten erklärt",
-          "Folge oder Beispiel passend angeführt"
+          "Veranschaulichung beschrieben",
+          "Reichweite begrenzt",
+          "Vergleich oder Auswahl begründet"
         ]
       },
       "2": {
@@ -447,14 +447,14 @@
       "1": {
         "prompt": "Wie kann Individualisierung die Pluralisierung von Lebensformen fördern?",
         "hints": [
-          "Beginne mit dem Begriff „Wahlbiografie“.",
-          "Nutze als Anhaltspunkt „Bindungen lockern“."
+          "Welche Vorgaben verlieren an Kraft?",
+          "Was begrenzt die neue Wahlfreiheit?"
         ],
         "model": "Schwächere Rollenvorgaben öffnen Wege etwa zu getrennten Haushalten oder gemeinschaftlichem Wohnen. Ressourcen begrenzen die tatsächlich erreichbaren Optionen.",
         "criteria": [
-          "„Wahlbiografie“ fachlich richtig eingeordnet",
-          "Zusammenhang in eigenen Worten erklärt",
-          "Folge oder Beispiel passend angeführt"
+          "Rollenvorgaben benannt",
+          "Vielfalt an einem Beispiel gezeigt",
+          "Ressourcengrenze erklärt"
         ]
       },
       "2": {
@@ -560,14 +560,14 @@
       "1": {
         "prompt": "Warum kann ein einheitliches Zeitbudget Pflege zugleich erleichtern und erschweren?",
         "hints": [
-          "Beginne mit dem Begriff „Handlungsmotiv“.",
-          "Nutze als Anhaltspunkt „Mittel abwägen“."
+          "Was wird im Dienstplan berechenbar?",
+          "Was erfasst die Uhr nicht?"
         ],
         "model": "Es erleichtert die Einsatzplanung, blendet aber unterschiedliche Bedürfnisse aus. Gerade ein Gespräch in einer Krise braucht Spielraum.",
         "criteria": [
-          "„Handlungsmotiv“ fachlich richtig eingeordnet",
-          "Zusammenhang in eigenen Worten erklärt",
-          "Folge oder Beispiel passend angeführt"
+          "Planungsvorteil erläutert",
+          "Individuellen Bedarf berücksichtigt",
+          "Spannung im Pflegealltag gezeigt"
         ]
       },
       "2": {
@@ -673,14 +673,14 @@
       "1": {
         "prompt": "Wie können soziale Unterschiede durch Differenzierung fragmentiert werden?",
         "hints": [
-          "Beginne mit dem Begriff „Übergabe“.",
-          "Nutze als Anhaltspunkt „Wissen vertiefen“."
+          "Welche Merkmale bestimmen sozialen Rang?",
+          "Können ihre Rangfolgen voneinander abweichen?"
         ],
         "model": "Berufliches Ansehen, Einkommen und Einfluss können auseinanderfallen. Eine angesehene Fachkraft kann wenig verdienen und geringe Entscheidungsmacht haben.",
         "criteria": [
-          "„Übergabe“ fachlich richtig eingeordnet",
-          "Zusammenhang in eigenen Worten erklärt",
-          "Folge oder Beispiel passend angeführt"
+          "Zwei Statusdimensionen genannt",
+          "Auseinanderfallen erläutert",
+          "Passenden Beruf als Beispiel verwendet"
         ]
       },
       "2": {
@@ -786,14 +786,14 @@
       "1": {
         "prompt": "Warum kann technische Naturbeherrschung neue Abhängigkeiten schaffen?",
         "hints": [
-          "Beginne mit dem Begriff „Naturbeherrschung“.",
-          "Nutze als Anhaltspunkt „Prozesse lenken“."
+          "Was ermöglicht ein Deich zunächst?",
+          "Was braucht die Siedlung später dauerhaft?"
         ],
         "model": "Hinter einem Deich entstehen Siedlungen, deren Schutz fortan von dessen Pflege abhängt. Der kurzfristige Gewinn bindet künftige Entscheidungen.",
         "criteria": [
-          "„Naturbeherrschung“ fachlich richtig eingeordnet",
-          "Zusammenhang in eigenen Worten erklärt",
-          "Folge oder Beispiel passend angeführt"
+          "Technischen Eingriff beschrieben",
+          "Neuen Handlungsspielraum gezeigt",
+          "Folgekosten oder Abhängigkeit erklärt"
         ]
       },
       "2": {
