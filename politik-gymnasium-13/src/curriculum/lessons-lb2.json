@@ -1,0 +1,1172 @@
+[
+  {
+    "id": "pg13-pluralitaet",
+    "lb": 2,
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "lehrplan": "PuG13 LB 1 (gA) · LB 2 (eA)",
+    "title": "Vielfalt im Alltag untersuchen",
+    "period": "Zusammenleben · Pluralität",
+    "intro": "Warum lehnt ein Kollege regelmäßig die Spätschicht ab?",
+    "paragraphs": [
+      "Pluralität bedeutet, dass unterschiedliche Lebensentwürfe und Wertorientierungen nebeneinander bestehen. Beobachtungen sagen zunächst wenig über Motive. Wer von einer Gruppenzugehörigkeit direkt auf Eigenschaften schließt, nutzt ein Stereotyp und übersieht Unterschiede innerhalb der Gruppe.",
+      "Eine Beschäftigte bittet um feste Dienstzeiten. Betreuung, ein langer Heimweg, ein Ehrenamt oder Weiterbildung könnten dahinterstehen. Die Vermutung, junge Eltern seien weniger engagiert, wäre eine pauschale Abwertung. Besprich mit anderen, wie sich digitale Dienstpläne fair gestalten lassen.",
+      "Eine sinnvolle Gesprächsregel lautet, erst eine Rückfrage zu stellen und dann eine Lösung vorzuschlagen. So wird aus einer Vermutung keine Personalentscheidung."
+    ],
+    "takeaway": "Beschreibe zuerst, was du siehst. Prüfe dann mehrere mögliche Gründe und behandle das Gegenüber als Person mit eigener Entscheidung.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea",
+      "fam"
+    ],
+    "grundwissen": [
+      "Pluralität",
+      "Beobachtung",
+      "Deutung",
+      "Vorurteil"
+    ],
+    "figures": [
+      "pg13-pluralitaet"
+    ],
+    "diagram": [
+      {
+        "head": "Beobachtung",
+        "body": "Sichtbares festhalten",
+        "detail": "Was könnte eine Kamera oder ein Kalender bestätigen?"
+      },
+      {
+        "head": "Deutung",
+        "body": "Motive vermuten",
+        "detail": "Welche andere Erklärung passt ebenso gut zum Geschehen?"
+      },
+      {
+        "head": "Vorurteil",
+        "body": "Pauschal abwerten",
+        "detail": "Wird von einer Gruppenzugehörigkeit auf eine Person geschlossen?"
+      }
+    ],
+    "quiz": {
+      "question": "Was unterscheidet eine Deutung von einer Beobachtung?",
+      "answer": "Sie schreibt einem Befund Bedeutung oder Ursachen zu.",
+      "wrong": [
+        "Sie enthält ausschließlich überprüfte Messwerte.",
+        "Sie wertet zwangsläufig eine Gruppe ab."
+      ],
+      "explanation": "Eine Deutung kann sachlich sein, braucht aber zusätzliche Belege."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Pluralität im Fall",
+      "instruction": "Wähle zu jedem Beispiel den treffendsten Begriff.",
+      "categories": [
+        "Beobachtung",
+        "Deutung",
+        "Vorurteil"
+      ],
+      "entries": [
+        {
+          "text": "Wer Teilzeit arbeitet, ist unzuverlässig.",
+          "target": 2,
+          "feedback": "Einer ganzen Gruppe wird eine negative Eigenschaft zugeschrieben."
+        },
+        {
+          "text": "Sam tauscht drei Abenddienste.",
+          "target": 0,
+          "feedback": "Das Verhalten lässt sich im Plan nachlesen."
+        },
+        {
+          "text": "Vielleicht besucht Sam einen Sprachkurs.",
+          "target": 1,
+          "feedback": "Die Erklärung ist möglich, aber ungeprüft."
+        }
+      ],
+      "conclusion": "Beschreibe zuerst, was du siehst. Prüfe dann mehrere mögliche Gründe und behandle das Gegenüber als Person mit eigener Entscheidung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wie lässt sich ein Wunsch nach festen Schichten vorurteilsfrei besprechen?",
+        "hints": [
+          "Beginne mit dem Begriff „Pluralität“.",
+          "Nutze als Anhaltspunkt „Sichtbares festhalten“."
+        ],
+        "model": "Ich frage nach verfügbaren Zeiten und prüfe gemeinsame Spielregeln. Private Gründe müssen die Betroffenen dabei nicht offenlegen.",
+        "criteria": [
+          "„Pluralität“ fachlich richtig eingeordnet",
+          "Zusammenhang in eigenen Worten erklärt",
+          "Folge oder Beispiel passend angeführt"
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile die Regel, dass alle Beschäftigten abends sofort auf Nachrichten reagieren sollen.",
+        "hints": [
+          "Welche Rolle spielt „Pluralität“ in diesem Fall?",
+          "Welcher Einwand oder welche Grenze könnte dein Ergebnis verändern?"
+        ],
+        "model": "Schnelle Absprachen helfen bei Ausfällen. Dieselbe Regel belastet Menschen mit Sorgepflichten stärker. Ich würde bezahlte Bereitschaften vereinbaren und sonst Antworten am nächsten Arbeitstag zulassen.",
+        "criteria": [
+          "Auf die konkrete Aufgabenstellung eingegangen",
+          "Wissen zu „Pluralität“ auf den Fall übertragen",
+          "Ergebnis mit einem Beleg, einer Grenze oder einem Einwand begründet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg13-familie",
+    "lb": 2,
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "lehrplan": "PuG13 LB 1 (gA) · LB 2 (eA)",
+    "title": "Wer gehört zur Familie?",
+    "period": "Zusammenleben · Familienformen",
+    "intro": "Ein Kind wohnt abwechselnd in zwei Haushalten. Wie viele Familienformen erkennst du?",
+    "paragraphs": [
+      "Vom Leitbild der verheirateten Eltern mit gemeinsamen Kindern hat sich der Blick auf unterschiedliche Sorgegemeinschaften erweitert. Eine Kernfamilie umfasst Eltern und Kinder, Alleinerziehende leben ohne Partner im Haushalt mit Kindern. Patchworkfamilien verbinden frühere und neue Familienbeziehungen. In Regenbogenfamilien gehört mindestens ein Elternteil zur queeren Community.",
+      "Familien übernehmen Reproduktion durch die nächste Generation, Sozialisation durch das Lernen von Regeln und Regeneration durch Erholung. Konsumption meint gemeinsamen Verbrauch, Produktion etwa das Zubereiten von Essen. Kitas teilen heute Erziehungsaufgaben und erleichtern unterschiedliche Erwerbsmodelle. Umgekehrt erhöht Erwerbstätigkeit den Betreuungsbedarf.",
+      "Nutze beim Zeichnen Kreise für Haushalte und Linien für Sorgebeziehungen. Ein Kind kann Betreuung von Menschen erhalten, die in einem anderen Haushalt leben."
+    ],
+    "takeaway": "Familienform, Haushalt und tatsächlich geleistete Sorgearbeit sind drei verschiedene Ebenen. Ein Beziehungsnetz kann sie zugleich zeigen.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea",
+      "fam"
+    ],
+    "grundwissen": [
+      "Familienformen",
+      "Sozialisation",
+      "Regeneration",
+      "Produktion",
+      "Konsumption"
+    ],
+    "figures": [
+      "pg13-familie"
+    ],
+    "diagram": [
+      {
+        "head": "Sozialisation",
+        "body": "Regeln lernen",
+        "detail": "Wie lernen Kinder den Umgang mit anderen?"
+      },
+      {
+        "head": "Regeneration",
+        "body": "Kraft schöpfen",
+        "detail": "Wie finden Familienmitglieder nach einem anstrengenden Tag Ruhe?"
+      },
+      {
+        "head": "Produktion",
+        "body": "Leistungen erbringen",
+        "detail": "Welche Arbeit des Haushalts müsste jemand sonst einkaufen?"
+      },
+      {
+        "head": "Konsumption",
+        "body": "Güter nutzen",
+        "detail": "Welche Güter verbraucht der Haushalt?"
+      }
+    ],
+    "quiz": {
+      "question": "Warum können sich Patchwork- und Regenbogenfamilie überschneiden?",
+      "answer": "Die Begriffe beschreiben verschiedene Merkmale.",
+      "wrong": [
+        "Beide setzen zwei Wohnsitze des Kindes voraus.",
+        "Beide verlangen eine erneute Eheschließung."
+      ],
+      "explanation": "Die Beziehungsgeschichte und die Identität der Eltern sind unabhängige Merkmale."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Familienformen im Fall",
+      "instruction": "Wähle zu jedem Beispiel den treffendsten Begriff.",
+      "categories": [
+        "Sozialisation",
+        "Regeneration",
+        "Produktion",
+        "Konsumption"
+      ],
+      "entries": [
+        {
+          "text": "Ein Kind lernt beim Spielen, sich abzuwechseln.",
+          "target": 0,
+          "feedback": "Es erwirbt soziale Normen."
+        },
+        {
+          "text": "Die Familie repariert gemeinsam das Fahrrad.",
+          "target": 2,
+          "feedback": "Der Haushalt stellt eine nutzbare Leistung her."
+        },
+        {
+          "text": "Alle essen das eingekaufte Obst.",
+          "target": 3,
+          "feedback": "Hier steht der Verbrauch im Mittelpunkt."
+        },
+        {
+          "text": "Nach einer Prüfung findet die Tochter Trost.",
+          "target": 1,
+          "feedback": "Unterstützung ermöglicht Erholung."
+        }
+      ],
+      "conclusion": "Familienform, Haushalt und tatsächlich geleistete Sorgearbeit sind drei verschiedene Ebenen. Ein Beziehungsnetz kann sie zugleich zeigen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wie hängen Familienformen und die Verteilung von Sorgearbeit zusammen?",
+        "hints": [
+          "Beginne mit dem Begriff „Familienformen“.",
+          "Nutze als Anhaltspunkt „Regeln lernen“."
+        ],
+        "model": "Ein alleinerziehender Elternteil kann Betreuung mit einer Kita teilen. Verlässliche Betreuung eröffnet Erwerbsmöglichkeiten, die wiederum Nachfrage nach längeren Öffnungszeiten erzeugen.",
+        "criteria": [
+          "„Familienformen“ fachlich richtig eingeordnet",
+          "Zusammenhang in eigenen Worten erklärt",
+          "Folge oder Beispiel passend angeführt"
+        ]
+      },
+      "2": {
+        "prompt": "Skizziere ein Beziehungsnetz für zwei Mütter, ein Kind aus früherer Beziehung und dessen Vater. Markiere zwei Funktionen.",
+        "hints": [
+          "Welche Rolle spielt „Familienformen“ in diesem Fall?",
+          "Welcher Einwand oder welche Grenze könnte dein Ergebnis verändern?"
+        ],
+        "model": "Ich verbinde das Kind mit allen drei Erwachsenen und kennzeichne die Haushalte getrennt. Gemeinsame Regeln zeigen Sozialisation, Trost nach Streit Regeneration. Patchwork und Regenbogen können zugleich zutreffen.",
+        "criteria": [
+          "Auf die konkrete Aufgabenstellung eingegangen",
+          "Wissen zu „Familienformen“ auf den Fall übertragen",
+          "Ergebnis mit einem Beleg, einer Grenze oder einem Einwand begründet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg13-elterngeld",
+    "lb": 2,
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "lehrplan": "PuG13 LB 1 (gA) · LB 2 (eA)",
+    "title": "Elterngeld im politischen Streit",
+    "period": "Zusammenleben · Elterngeld",
+    "intro": "Wem hilft mehr Spielraum bei der Arbeitszeit?",
+    "paragraphs": [
+      "Elterngeld federt Einkommensausfälle nach der Geburt ab. Elternzeit bezeichnet eine arbeitsrechtliche Freistellung. In der Bundestagsdebatte zur Reform 2020/21 begrüßte Nadine Schön für die Union flexiblere Arbeitszeiten beim Partnerschaftsbonus. Das sollte die Aufteilung von Erwerbsarbeit und Betreuung erleichtern.",
+      "Grigorios Aggelidis von der FDP kritisierte unter anderem den Umgang mit Krankengeld in der Berechnung. Katrin Werner von der Linken beanstandete die damalige Anrechnung auf Hartz IV. Eine Familie mit wechselnden Schichten hat andere Hürden als ein Haushalt mit sehr wenig Einkommen. Prüfe deshalb, welche Gruppe eine Reform erreicht.",
+      "Lies die Debatte als historische Quelle. Unterscheide die damaligen Forderungen der Abgeordneten vom beschlossenen Gesetz und von der heute geltenden Rechtslage."
+    ],
+    "takeaway": "Beurteile Familienpolitik aus Sicht unterschiedlicher Haushalte. Zeitliche Flexibilität und finanzielle Entlastung können verschiedene Gruppen erreichen.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea",
+      "debatte"
+    ],
+    "grundwissen": [
+      "Elterngeld",
+      "Union",
+      "FDP",
+      "Die Linke"
+    ],
+    "figures": [
+      "pg13-elterngeld"
+    ],
+    "diagram": [
+      {
+        "head": "Union",
+        "body": "Arbeitszeiten",
+        "detail": "Wie viel zeitlichen Spielraum brauchen Eltern mit wechselnden Diensten?"
+      },
+      {
+        "head": "FDP",
+        "body": "Berechnungsbasis",
+        "detail": "Was geschieht mit Eltern, die vor der Geburt Einkommensausfälle hatten?"
+      },
+      {
+        "head": "Die Linke",
+        "body": "Anrechnung",
+        "detail": "Wie viel kommt bei Familien mit geringem Einkommen zusätzlich an?"
+      }
+    ],
+    "quiz": {
+      "question": "Was unterscheidet Elterngeld von Elternzeit?",
+      "answer": "Elterngeld ersetzt Einkommen, Elternzeit stellt frei.",
+      "wrong": [
+        "Beides bezeichnet dieselbe Lohnfortzahlung.",
+        "Elternzeit ist ein Zuschlag zum Elterngeld."
+      ],
+      "explanation": "Zeit für Betreuung und finanzielle Absicherung sind zwei getrennte politische Instrumente."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Elterngeld im Fall",
+      "instruction": "Wähle zu jedem Beispiel den treffendsten Begriff.",
+      "categories": [
+        "Union",
+        "FDP",
+        "Die Linke"
+      ],
+      "entries": [
+        {
+          "text": "Ein breiterer Stundenkorridor passe besser zum Berufsalltag.",
+          "target": 0,
+          "feedback": "Schön betont zeitliche Flexibilität."
+        },
+        {
+          "text": "Der Mindestbetrag soll auch bei damaligem Grundsicherungsbezug zusätzlich bleiben.",
+          "target": 2,
+          "feedback": "Werner fragt nach dem verfügbaren Einkommen."
+        },
+        {
+          "text": "Ein krankheitsbedingter Ausfall soll Eltern später nicht schaden.",
+          "target": 1,
+          "feedback": "Aggelidis thematisiert die Einkommensgrundlage."
+        }
+      ],
+      "conclusion": "Beurteile Familienpolitik aus Sicht unterschiedlicher Haushalte. Zeitliche Flexibilität und finanzielle Entlastung können verschiedene Gruppen erreichen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wie unterscheiden sich die Ziele von Flexibilisierung und geringerer Anrechnung beim Elterngeld?",
+        "hints": [
+          "Beginne mit dem Begriff „Elterngeld“.",
+          "Nutze als Anhaltspunkt „Arbeitszeiten“."
+        ],
+        "model": "Flexiblere Stunden erleichtern die Organisation von Betreuung und Erwerbsarbeit. Eine geringere Anrechnung soll das verfügbare Einkommen ärmerer Haushalte erhöhen.",
+        "criteria": [
+          "„Elterngeld“ fachlich richtig eingeordnet",
+          "Zusammenhang in eigenen Worten erklärt",
+          "Folge oder Beispiel passend angeführt"
+        ]
+      },
+      "2": {
+        "prompt": "Welche Reform würdest du bei knappen Mitteln für Alleinerziehende mit geringem Einkommen priorisieren?",
+        "hints": [
+          "Welche Rolle spielt „Elterngeld“ in diesem Fall?",
+          "Welcher Einwand oder welche Grenze könnte dein Ergebnis verändern?"
+        ],
+        "model": "Ich würde zuerst den tatsächlichen Einkommensgewinn sichern. Flexible Arbeitszeiten helfen zwar bei der Betreuung, setzen aber passende Stellen voraus und schließen keine unmittelbare Versorgungslücke.",
+        "criteria": [
+          "Auf die konkrete Aufgabenstellung eingegangen",
+          "Wissen zu „Elterngeld“ auf den Fall übertragen",
+          "Ergebnis mit einem Beleg, einer Grenze oder einem Einwand begründet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg13-wirkung",
+    "lb": 2,
+    "tracks": [
+      "eA"
+    ],
+    "lehrplan": "PuG13 LB 2 (eA)",
+    "title": "Erreicht Familienpolitik ihr Ziel?",
+    "period": "Zusammenleben · Vergleichsgruppe",
+    "intro": "Mehr Väter beziehen Elterngeld. Hat sich die Sorgearbeit dauerhaft verändert?",
+    "paragraphs": [
+      "Eine Evaluation trennt politisches Ziel, Nutzung und Wirkung. Partnermonate sollen Betreuung zwischen Eltern fördern. Die Inanspruchnahme zeigt, wer erreicht wird. Für dauerhafte Aufgabenteilung musst du auch die Zeit nach dem Bezug betrachten und eine plausible Vergleichsgruppe bilden.",
+      "Ein Rechenbeispiel mit erfundenen Daten vergleicht zwei Orte. Nach einem Kita-Ausbau steigt die Erwerbsquote um acht Prozentpunkte, im Vergleichsort um fünf. Drei Punkte Unterschied sind ein Hinweis auf eine Wirkung, falls sich beide Orte sonst ähnlich entwickelt hätten. Öffnungszeiten können die Nutzung begrenzen.",
+      "Achte auf die Einheit. Steigt eine Quote von 50 auf 58 Prozent, sind das acht Prozentpunkte. Relativ zum Ausgangswert beträgt der Anstieg 16 Prozent."
+    ],
+    "takeaway": "Die entscheidende Vergleichsgröße ist die Entwicklung ohne Eingriff. Lege offen, warum dein Vergleichsort dafür ein brauchbarer Maßstab sein könnte.",
+    "sourceIds": [
+      "lehrplan-ea",
+      "debatte",
+      "profil"
+    ],
+    "grundwissen": [
+      "Vergleichsgruppe",
+      "Ziel",
+      "Nutzung",
+      "Wirkung"
+    ],
+    "figures": [
+      "pg13-wirkung"
+    ],
+    "diagram": [
+      {
+        "head": "Ziel",
+        "body": "Gewünschte Änderung",
+        "detail": "Welche Veränderung würde als Erfolg gelten?"
+      },
+      {
+        "head": "Nutzung",
+        "body": "Erreichte Personen",
+        "detail": "Wie viele Berechtigte nehmen das Angebot an?"
+      },
+      {
+        "head": "Wirkung",
+        "body": "Verändertes Verhalten",
+        "detail": "Was verändert sich im Vergleich zu einer plausiblen Alternative?"
+      }
+    ],
+    "quiz": {
+      "question": "Warum braucht eine Wirkungsevaluation einen Vergleich?",
+      "answer": "Sie muss abschätzen, was ohne Maßnahme geschehen wäre.",
+      "wrong": [
+        "Sie muss die Kosten beider Orte gleichsetzen.",
+        "Sie muss nur die Zahl der Anträge zählen."
+      ],
+      "explanation": "Auch ohne Reform können sich Einstellungen oder Arbeitsmärkte verändern."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vergleichsgruppe im Fall",
+      "instruction": "Wähle zu jedem Beispiel den treffendsten Begriff.",
+      "categories": [
+        "Ziel",
+        "Nutzung",
+        "Wirkung"
+      ],
+      "entries": [
+        {
+          "text": "Ein Vater beantragt zwei Monate Unterstützung.",
+          "target": 1,
+          "feedback": "Der Antrag dokumentiert Nachfrage."
+        },
+        {
+          "text": "Eltern sollen Familienarbeit gerechter teilen.",
+          "target": 0,
+          "feedback": "Die Aussage formuliert eine Absicht."
+        },
+        {
+          "text": "Ein Jahr später übernehmen Väter wegen der Förderung mehr Betreuung.",
+          "target": 2,
+          "feedback": "Die Aussage behauptet einen ursächlichen Effekt."
+        }
+      ],
+      "conclusion": "Die entscheidende Vergleichsgröße ist die Entwicklung ohne Eingriff. Lege offen, warum dein Vergleichsort dafür ein brauchbarer Maßstab sein könnte."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Was unterscheidet die Erfolgsindikatoren für Kita-Ausbau und Partnermonate?",
+        "hints": [
+          "Beginne mit dem Begriff „Vergleichsgruppe“.",
+          "Nutze als Anhaltspunkt „Gewünschte Änderung“."
+        ],
+        "model": "Beim Ausbau kann die mögliche Erwerbszeit steigen. Bei Partnermonaten interessiert die Verteilung der Sorgezeit. Beides verlangt mehr als eine Zählung bewilligter Plätze oder Anträge.",
+        "criteria": [
+          "„Vergleichsgruppe“ fachlich richtig eingeordnet",
+          "Zusammenhang in eigenen Worten erklärt",
+          "Folge oder Beispiel passend angeführt"
+        ]
+      },
+      "2": {
+        "prompt": "Vergleiche die Modellrechnung mit den Befunden einer Evaluation. Wie weit darf der Staat private Arbeitsteilung steuern?",
+        "hints": [
+          "Welche Rolle spielt „Vergleichsgruppe“ in diesem Fall?",
+          "Welcher Einwand oder welche Grenze könnte dein Ergebnis verändern?"
+        ],
+        "model": "Der Modellabstand von drei Punkten könnte auch durch neue Arbeitgeber entstehen. Ich würde Vergleichsdaten prüfen und Angebote statt starrer Vorgaben bevorzugen, weil Familien unterschiedliche Pflegepflichten haben.",
+        "criteria": [
+          "Auf die konkrete Aufgabenstellung eingegangen",
+          "Wissen zu „Vergleichsgruppe“ auf den Fall übertragen",
+          "Ergebnis mit einem Beleg, einer Grenze oder einem Einwand begründet"
+        ]
+      }
+    },
+    "kriterien": {
+      "title": "Wirkungen prüfen",
+      "steps": [
+        "Definiere das Ziel.",
+        "Bestimme eine messbare Größe.",
+        "Begründe die Vergleichsgruppe.",
+        "Prüfe alternative Ursachen."
+      ]
+    },
+    "lab": "wirkung"
+  },
+  {
+    "id": "pg13-rollen",
+    "lb": 2,
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "lehrplan": "PuG13 LB 1 (gA) · LB 2 (eA)",
+    "title": "Geschlechterrollen im Werbespot",
+    "period": "Zusammenleben · Geschlechterrolle",
+    "intro": "Ein Vater kocht, eine Mutter erklärt ihm jeden Handgriff. Was hat sich verändert?",
+    "paragraphs": [
+      "Geschlechterrollen sind soziale Erwartungen an Verhalten und Zuständigkeit. Geschlechtsidentität bezeichnet die eigene Zugehörigkeit. Amtliche Angaben wie männlich, weiblich oder divers sagen wenig über Interessen und Fähigkeiten. Emanzipation erweitert die Möglichkeit, Erwartungen zu hinterfragen.",
+      "Im erfundenen Spot steht der Vater am Herd, die Mutter plant das Essen aus dem Büro. Die sichtbare Tätigkeit wechselt, die Organisationslast bleibt. Frage beim Betrachten, wer entscheidet, wer spricht und wer als selbstverständlich kompetent erscheint. Ein Rollenbild kann Mut machen oder einengen.",
+      "Tausche in Gedanken die Rollen im Spot. Wenn dieselbe Handlung plötzlich ungewöhnlich wirkt, hast du eine oft unausgesprochene Erwartung entdeckt."
+    ],
+    "takeaway": "Achte bei Rollenbildern auf die sichtbare Handlung und auf die unsichtbare Verantwortung für Planung und Entscheidungen im Hintergrund.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea",
+      "gleich"
+    ],
+    "grundwissen": [
+      "Geschlechterrolle",
+      "Kontinuität",
+      "Wandel",
+      "Begrenzung"
+    ],
+    "figures": [
+      "pg13-rollen"
+    ],
+    "diagram": [
+      {
+        "head": "Kontinuität",
+        "body": "Alte Zuständigkeit",
+        "detail": "Wer trägt weiter die Verantwortung, obwohl die Tätigkeiten wechseln?"
+      },
+      {
+        "head": "Wandel",
+        "body": "Neuer Spielraum",
+        "detail": "Welche neue Möglichkeit zeigt die Szene?"
+      },
+      {
+        "head": "Begrenzung",
+        "body": "Abweichung bestrafen",
+        "detail": "Welche Reaktion erschwert es, einer Erwartung zu widersprechen?"
+      }
+    ],
+    "quiz": {
+      "question": "Was ist eine Geschlechterrolle?",
+      "answer": "Eine gesellschaftliche Erwartung an Verhalten.",
+      "wrong": [
+        "Eine angeborene berufliche Fähigkeit.",
+        "Ein amtlicher Registereintrag."
+      ],
+      "explanation": "Erwartungen verändern sich mit Zeit und Umfeld und bestimmen keine individuellen Fähigkeiten."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Geschlechterrolle im Fall",
+      "instruction": "Wähle zu jedem Beispiel den treffendsten Begriff.",
+      "categories": [
+        "Kontinuität",
+        "Wandel",
+        "Begrenzung"
+      ],
+      "entries": [
+        {
+          "text": "Sie behält allein alle Termine im Kopf.",
+          "target": 0,
+          "feedback": "Die unsichtbare Planungsarbeit bleibt bei ihr."
+        },
+        {
+          "text": "Die Klasse lacht einen Jungen wegen seines Berufswunschs aus.",
+          "target": 2,
+          "feedback": "Spott erschwert freie Entscheidungen."
+        },
+        {
+          "text": "Er übernimmt eigenständig die Eingewöhnung in der Kita.",
+          "target": 1,
+          "feedback": "Fürsorge wird als väterliche Kompetenz sichtbar."
+        }
+      ],
+      "conclusion": "Achte bei Rollenbildern auf die sichtbare Handlung und auf die unsichtbare Verantwortung für Planung und Entscheidungen im Hintergrund."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Warum kann Werbung zugleich Rollen verändern und festigen?",
+        "hints": [
+          "Beginne mit dem Begriff „Geschlechterrolle“.",
+          "Nutze als Anhaltspunkt „Alte Zuständigkeit“."
+        ],
+        "model": "Ein kochender Vater kann zur Nachahmung anregen. Bleibt die Mutter für alle Entscheidungen zuständig, bestätigt der Spot zugleich eine alte Hierarchie.",
+        "criteria": [
+          "„Geschlechterrolle“ fachlich richtig eingeordnet",
+          "Zusammenhang in eigenen Worten erklärt",
+          "Folge oder Beispiel passend angeführt"
+        ]
+      },
+      "2": {
+        "prompt": "Entwirf eine andere Schlussszene und diskutiere ihre mögliche Wirkung auf die eigene Berufswahl.",
+        "hints": [
+          "Welche Rolle spielt „Geschlechterrolle“ in diesem Fall?",
+          "Welcher Einwand oder welche Grenze könnte dein Ergebnis verändern?"
+        ],
+        "model": "Beide planen das Essen und wechseln sich mit Dienstreisen ab. Das macht Fürsorge und Karriere für beide vorstellbar. Ob sich jemand damit identifiziert, hängt auch von Erfahrungen im eigenen Umfeld ab.",
+        "criteria": [
+          "Auf die konkrete Aufgabenstellung eingegangen",
+          "Wissen zu „Geschlechterrolle“ auf den Fall übertragen",
+          "Ergebnis mit einem Beleg, einer Grenze oder einem Einwand begründet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg13-lohn",
+    "lb": 2,
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "lehrplan": "PuG13 LB 1 (gA) · LB 2 (eA)",
+    "title": "Sexismus und die Lohnlücke",
+    "period": "Zusammenleben · Gender Pay Gap",
+    "intro": "Zwei Abteilungen zahlen nach demselben Tarif. Warum können Verdienstunterschiede bleiben?",
+    "paragraphs": [
+      "Sexismus wertet Menschen aufgrund ihres Geschlechts ab oder benachteiligt sie. Offener Ausschluss ist leichter zu erkennen als informelle Macht. Wenn Beförderungen beim späten Stammtisch vorbereitet werden, haben Beschäftigte mit Sorgepflichten schlechteren Zugang.",
+      "Der unbereinigte Gender Pay Gap setzt den Unterschied der durchschnittlichen Bruttostundenverdienste von Männern und Frauen ins Verhältnis zum Männerverdienst. Bereinigung berücksichtigt beobachtete Merkmale wie Beruf. Die Restlücke allein beweist keine Diskriminierung. Auch die Berufswahl kann bereits durch Barrieren geprägt sein.",
+      "Prüfe bei einer veröffentlichten Lücke das Bezugsjahr, die erfassten Beschäftigten und die verwendeten Merkmale. Ein Vergleich verschiedener Definitionen kann in die Irre führen."
+    ],
+    "takeaway": "Ein Durchschnittsabstand beschreibt einen Befund. Ob eine Maßnahme greift, prüfst du am konkreten Zugang zu Stellen, Löhnen und Beförderungen.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea",
+      "pay",
+      "gleich"
+    ],
+    "grundwissen": [
+      "Gender Pay Gap",
+      "Offene Hierarchie",
+      "Verdeckte Hierarchie",
+      "Gegenmaßnahme"
+    ],
+    "figures": [
+      "pg13-lohn"
+    ],
+    "diagram": [
+      {
+        "head": "Offene Hierarchie",
+        "body": "Direkter Ausschluss",
+        "detail": "Wird eine Ungleichbehandlung ausdrücklich ausgesprochen?"
+      },
+      {
+        "head": "Verdeckte Hierarchie",
+        "body": "Informelle Regeln",
+        "detail": "Wer erhält über inoffizielle Kontakte Zugang zu Chancen?"
+      },
+      {
+        "head": "Gegenmaßnahme",
+        "body": "Zugang verändern",
+        "detail": "An welcher Stelle des Auswahlprozesses setzt eine Regel an?"
+      }
+    ],
+    "quiz": {
+      "question": "Welche Bezugsgröße nutzt der unbereinigte Gender Pay Gap in Deutschland?",
+      "answer": "Den mittleren Bruttostundenverdienst der Männer.",
+      "wrong": [
+        "Den monatlichen Nettolohn der Frauen.",
+        "Den Median des Haushaltseinkommens."
+      ],
+      "explanation": "Der Stundenvergleich begrenzt den Einfluss unterschiedlicher Arbeitszeiten, lässt aber Strukturunterschiede bestehen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Gender Pay Gap im Fall",
+      "instruction": "Wähle zu jedem Beispiel den treffendsten Begriff.",
+      "categories": [
+        "Offene Hierarchie",
+        "Verdeckte Hierarchie",
+        "Gegenmaßnahme"
+      ],
+      "entries": [
+        {
+          "text": "Eine Leitung erklärt Frauen pauschal für ungeeignet.",
+          "target": 0,
+          "feedback": "Geschlecht wird ausdrücklich als Ausschlussgrund benutzt."
+        },
+        {
+          "text": "Eine Quote regelt die Besetzung eines Gremiums.",
+          "target": 2,
+          "feedback": "Die Regel greift bei der Repräsentation an."
+        },
+        {
+          "text": "Nur Mitglieder eines privaten Männernetzwerks erfahren von Stellen.",
+          "target": 1,
+          "feedback": "Der Zugang zu Informationen ist ungleich."
+        }
+      ],
+      "conclusion": "Ein Durchschnittsabstand beschreibt einen Befund. Ob eine Maßnahme greift, prüfst du am konkreten Zugang zu Stellen, Löhnen und Beförderungen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Warum lässt sich die bereinigte Lohnlücke nicht direkt als Maß für Sexismus lesen?",
+        "hints": [
+          "Beginne mit dem Begriff „Gender Pay Gap“.",
+          "Nutze als Anhaltspunkt „Direkter Ausschluss“."
+        ],
+        "model": "Unbeobachtete Merkmale können die Restlücke beeinflussen. Gleichzeitig können bereits berücksichtigte Faktoren wie die berufliche Position durch Benachteiligung entstanden sein.",
+        "criteria": [
+          "„Gender Pay Gap“ fachlich richtig eingeordnet",
+          "Zusammenhang in eigenen Worten erklärt",
+          "Folge oder Beispiel passend angeführt"
+        ]
+      },
+      "2": {
+        "prompt": "Bewerte eine Quote für Leitungspositionen als Mittel gegen verdeckte Benachteiligung.",
+        "hints": [
+          "Welche Rolle spielt „Gender Pay Gap“ in diesem Fall?",
+          "Welcher Einwand oder welche Grenze könnte dein Ergebnis verändern?"
+        ],
+        "model": "Eine Quote kann Zugänge öffnen, ändert aber informelle Vorauswahl nur begrenzt. Ich würde transparente Ausschreibungen ergänzen und Beförderungsquoten bei vergleichbarer Qualifikation prüfen.",
+        "criteria": [
+          "Auf die konkrete Aufgabenstellung eingegangen",
+          "Wissen zu „Gender Pay Gap“ auf den Fall übertragen",
+          "Ergebnis mit einem Beleg, einer Grenze oder einem Einwand begründet"
+        ]
+      }
+    },
+    "lab": "lohn"
+  },
+  {
+    "id": "pg13-werte",
+    "lb": 2,
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "lehrplan": "PuG13 LB 1 (gA) · LB 2 (eA)",
+    "title": "Wertewandel zwischen Sicherheit und Mitsprache",
+    "period": "Zusammenleben · Wertewandel",
+    "intro": "Wofür würdest du dich entscheiden, wenn eine Stadt nur ein Ziel fördern könnte?",
+    "paragraphs": [
+      "Ingleharts Theorie unterscheidet materialistische Prioritäten wie wirtschaftliche Sicherheit von postmaterialistischen wie Mitsprache und Selbstentfaltung. Nach der Mangelhypothese zählt besonders, was knapp ist. Nach der Sozialisationshypothese prägen Erfahrungen in jungen Jahren spätere Prioritäten.",
+      "Notiere deine Rangfolge von Preisstabilität, Ordnung, Mitsprache und freier Meinungsäußerung. Suche im World Values Survey die jüngste verfügbare passende Befragung, prüfe Land, Jahr und Wortlaut. Wenn Ältere anders antworten, können Lebensalter, Generation oder eine gemeinsame Krise mitwirken.",
+      "Unterscheide Ziel und Verhalten. Eine Person kann Umweltschutz sehr wichtig finden und trotzdem auf ein Auto angewiesen sein, weil der letzte Bus vor Schichtende fährt."
+    ],
+    "takeaway": "Ein Unterschied zwischen Altersgruppen hat mehrere mögliche Erklärungen. Vergleiche dieselben Jahrgänge zu verschiedenen Zeitpunkten.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea",
+      "werte"
+    ],
+    "grundwissen": [
+      "Wertewandel",
+      "Alterseffekt",
+      "Kohorteneffekt",
+      "Periodeneffekt"
+    ],
+    "figures": [
+      "pg13-werte"
+    ],
+    "diagram": [
+      {
+        "head": "Alterseffekt",
+        "body": "Lebensphase",
+        "detail": "Wie verändern sich Prioritäten im Verlauf einer Biografie?"
+      },
+      {
+        "head": "Kohorteneffekt",
+        "body": "Prägende Jugend",
+        "detail": "Welche gemeinsame Erfahrung in der Jugend verbindet einen Jahrgang?"
+      },
+      {
+        "head": "Periodeneffekt",
+        "body": "Gemeinsame Krise",
+        "detail": "Was erleben mehrere Generationen gleichzeitig?"
+      }
+    ],
+    "quiz": {
+      "question": "Was besagt Ingleharts Mangelhypothese?",
+      "answer": "Knapp erlebte Güter erhalten hohe Priorität.",
+      "wrong": [
+        "Jüngere Menschen bevorzugen stets Mitsprache.",
+        "Werte bleiben von Lebensbedingungen unabhängig."
+      ],
+      "explanation": "Materielle Sicherheit kann Raum für andere Prioritäten schaffen, ohne die individuelle Wahl festzulegen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Wertewandel im Fall",
+      "instruction": "Wähle zu jedem Beispiel den treffendsten Begriff.",
+      "categories": [
+        "Alterseffekt",
+        "Kohorteneffekt",
+        "Periodeneffekt"
+      ],
+      "entries": [
+        {
+          "text": "Mit dem Ruhestand ändern sich bei vielen die Prioritäten.",
+          "target": 0,
+          "feedback": "Die Veränderung folgt der Lebensphase."
+        },
+        {
+          "text": "Während einer Inflation gewinnt Preisstabilität in allen Altersgruppen.",
+          "target": 2,
+          "feedback": "Ein Ereignis wirkt zur selben Zeit auf mehrere Gruppen."
+        },
+        {
+          "text": "Ein in Knappheit aufgewachsener Jahrgang bleibt besonders sicherheitsorientiert.",
+          "target": 1,
+          "feedback": "Die Prägung bleibt über das Alter hinweg bestehen."
+        }
+      ],
+      "conclusion": "Ein Unterschied zwischen Altersgruppen hat mehrere mögliche Erklärungen. Vergleiche dieselben Jahrgänge zu verschiedenen Zeitpunkten."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Warum belegt ein Altersunterschied in einer Umfrage noch keinen dauerhaften Wertewandel?",
+        "hints": [
+          "Beginne mit dem Begriff „Wertewandel“.",
+          "Nutze als Anhaltspunkt „Lebensphase“."
+        ],
+        "model": "Eine Momentaufnahme vermischt Alter und Geburtsjahrgang. Erst wiederholte Befragungen zeigen, ob Unterschiede mit den Jahrgängen bestehen bleiben.",
+        "criteria": [
+          "„Wertewandel“ fachlich richtig eingeordnet",
+          "Zusammenhang in eigenen Worten erklärt",
+          "Folge oder Beispiel passend angeführt"
+        ]
+      },
+      "2": {
+        "prompt": "Vergleiche deine Rangfolge mit der Umfrage und diskutiere eine Rückwirkung von Umweltwerten auf Konsum.",
+        "hints": [
+          "Welche Rolle spielt „Wertewandel“ in diesem Fall?",
+          "Welcher Einwand oder welche Grenze könnte dein Ergebnis verändern?"
+        ],
+        "model": "Wenn mir Mitsprache wichtiger ist als der Vergleichsgruppe, vertrete ich nur einen Einzelfall. Nachfrage nach Reparaturen kann neue Angebote schaffen. Günstige Werkstätten erleichtern dann auch anderen nachhaltigen Konsum.",
+        "criteria": [
+          "Auf die konkrete Aufgabenstellung eingegangen",
+          "Wissen zu „Wertewandel“ auf den Fall übertragen",
+          "Ergebnis mit einem Beleg, einer Grenze oder einem Einwand begründet"
+        ]
+      }
+    },
+    "kriterien": {
+      "title": "Umfragen lesen",
+      "steps": [
+        "Prüfe Erhebungsjahr und Grundgesamtheit.",
+        "Lies den genauen Fragetext.",
+        "Vergleiche gleichartige Antwortskalen.",
+        "Trenne Alter, Kohorte und Zeitumstände."
+      ]
+    }
+  },
+  {
+    "id": "pg13-digital",
+    "lb": 2,
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "lehrplan": "PuG13 LB 1 (gA) · LB 2 (eA)",
+    "title": "Arbeiten ohne feste Grenzen",
+    "period": "Zusammenleben · Digitalisierung",
+    "intro": "Im Zug noch schnell den Dienstplan ändern – Freiheit oder zusätzliche Arbeit?",
+    "paragraphs": [
+      "Digitalisierung entkoppelt manche Tätigkeiten von festen Orten und Zeiten. Flexibilität ist vor allem dann ein Vorteil, wenn Beschäftigte selbst über sie verfügen. Bei dauernder Erreichbarkeit verschwimmen Erholung und Erwerbsarbeit. Pflege oder Produktion bieten oft weniger Ortsfreiheit als Büroarbeit.",
+      "Ein Betrieb spart Wege durch Videokonferenzen. Wer zu Hause keinen ruhigen Platz hat, profitiert weniger. Neue Programme machen lebenslanges Lernen nötig. Bezahlte Lernzeiten verhindern, dass Weiterbildung vor allem denjenigen offensteht, die privat Zeit und Geld investieren können.",
+      "Frage im Bewerbungsgespräch nach einem typischen Wochenablauf. Konkrete Beispiele zur Vertretung im Urlaub sagen mehr aus als der allgemeine Hinweis auf Flexibilität."
+    ],
+    "takeaway": "Prüfe bei digitalen Arbeitsmodellen, wer Zeit und Ort bestimmt, wer erreichbar sein muss und wer die Kosten neuer Qualifikationen trägt.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea",
+      "arbeit"
+    ],
+    "grundwissen": [
+      "Digitalisierung",
+      "Autonomie",
+      "Entgrenzung",
+      "Qualifizierung"
+    ],
+    "figures": [
+      "pg13-digital"
+    ],
+    "diagram": [
+      {
+        "head": "Autonomie",
+        "body": "Selbst entscheiden",
+        "detail": "Wer darf entscheiden, wann und wo gearbeitet wird?"
+      },
+      {
+        "head": "Entgrenzung",
+        "body": "Freizeit unter Druck",
+        "detail": "Wann wird die Freizeit faktisch zur Arbeitszeit?"
+      },
+      {
+        "head": "Qualifizierung",
+        "body": "Wissen erneuern",
+        "detail": "Wer kann sich unter welchen Bedingungen weiterbilden?"
+      }
+    ],
+    "quiz": {
+      "question": "Wann stärkt zeitliche Flexibilität die Autonomie?",
+      "answer": "Wenn Beschäftigte ihre Zeiten mitbestimmen können.",
+      "wrong": [
+        "Wenn ein Algorithmus Schichten kurzfristig zuteilt.",
+        "Wenn Erreichbarkeit rund um die Uhr erwartet wird."
+      ],
+      "explanation": "Entscheidend ist, wer über Änderungen entscheidet und deren Kosten trägt."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Digitalisierung im Fall",
+      "instruction": "Wähle zu jedem Beispiel den treffendsten Begriff.",
+      "categories": [
+        "Autonomie",
+        "Entgrenzung",
+        "Qualifizierung"
+      ],
+      "entries": [
+        {
+          "text": "Das Team erwartet sonntags Antworten.",
+          "target": 1,
+          "feedback": "Die Arbeit greift in Erholungszeit ein."
+        },
+        {
+          "text": "Der Betrieb bietet jährlich bezahlte Softwarekurse an.",
+          "target": 2,
+          "feedback": "Weiterbildung wird Teil der Arbeitsorganisation."
+        },
+        {
+          "text": "Eine Beschäftigte legt die Arbeitszeit um einen Arzttermin herum.",
+          "target": 0,
+          "feedback": "Sie kontrolliert ihre Zeiteinteilung."
+        }
+      ],
+      "conclusion": "Prüfe bei digitalen Arbeitsmodellen, wer Zeit und Ort bestimmt, wer erreichbar sein muss und wer die Kosten neuer Qualifikationen trägt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wie kann mobiles Arbeiten soziale Ungleichheit verstärken?",
+        "hints": [
+          "Beginne mit dem Begriff „Digitalisierung“.",
+          "Nutze als Anhaltspunkt „Selbst entscheiden“."
+        ],
+        "model": "Unterschiedliche Wohnbedingungen beeinflussen die Konzentration. Zudem bleiben ortsgebundene Berufe von manchen Zeitgewinnen ausgeschlossen.",
+        "criteria": [
+          "„Digitalisierung“ fachlich richtig eingeordnet",
+          "Zusammenhang in eigenen Worten erklärt",
+          "Folge oder Beispiel passend angeführt"
+        ]
+      },
+      "2": {
+        "prompt": "Vergleiche für deine Berufswahl freie Ortswahl ohne Lernzeit mit festen Bürotagen und bezahlter Weiterbildung.",
+        "hints": [
+          "Welche Rolle spielt „Digitalisierung“ in diesem Fall?",
+          "Welcher Einwand oder welche Grenze könnte dein Ergebnis verändern?"
+        ],
+        "model": "Bei langen Wegen wäre Ortsfreiheit wertvoll. In einem schnell wechselnden Beruf würde ich feste Lernzeit vorziehen, weil sie meine Chancen auch bei knappen privaten Ressourcen erhält.",
+        "criteria": [
+          "Auf die konkrete Aufgabenstellung eingegangen",
+          "Wissen zu „Digitalisierung“ auf den Fall übertragen",
+          "Ergebnis mit einem Beleg, einer Grenze oder einem Einwand begründet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg13-ki",
+    "lb": 2,
+    "tracks": [
+      "eA"
+    ],
+    "lehrplan": "PuG13 LB 2 (eA)",
+    "title": "Wer verantwortet die KI-Auswahl?",
+    "period": "Zusammenleben · Diskriminierung",
+    "intro": "Ein Programm sortiert Bewerbungen nach früheren Einstellungsentscheidungen.",
+    "paragraphs": [
+      "Wenn ein Modell aus vergangenen Entscheidungen lernt, kann es historische Benachteiligung fortschreiben. Selbst ohne Geschlechtsangabe können Erwerbsunterbrechungen als Stellvertreter wirken. Bei Robotik verschieben sich zusätzlich Aufgaben von der Ausführung zur Wartung und Aufsicht.",
+      "Nach § 80 Abs. 3 BetrVG gilt die Hinzuziehung eines Sachverständigen als erforderlich, wenn der Betriebsrat zur Erfüllung seiner Aufgaben die Einführung oder Anwendung von KI beurteilen muss. Fachwissen erleichtert die Prüfung. Wer Fehler korrigiert und wie Betroffene Einspruch erheben, muss der Betrieb konkret klären.",
+      "Vergleiche bei der Einführung auch die Aufgaben vor und nach der Umstellung. Neue Tätigkeiten helfen bisherigen Beschäftigten nur, wenn passende Qualifizierung erreichbar ist."
+    ],
+    "takeaway": "Für faire KI-Entscheidungen brauchst du geeignete Daten, überprüfbare Ergebnisse und eine Stelle, die Fehler tatsächlich korrigieren kann.",
+    "sourceIds": [
+      "lehrplan-ea",
+      "ki",
+      "profil"
+    ],
+    "grundwissen": [
+      "Diskriminierung",
+      "Datenproblem",
+      "Prüfung",
+      "Abhilfe"
+    ],
+    "figures": [
+      "pg13-ki"
+    ],
+    "diagram": [
+      {
+        "head": "Datenproblem",
+        "body": "Vergangenheit wirkt",
+        "detail": "Welche früheren Entscheidungen prägen die Trainingsdaten?"
+      },
+      {
+        "head": "Prüfung",
+        "body": "Ergebnisse vergleichen",
+        "detail": "Wie ließen sich zwei ansonsten gleiche Bewerbungen vergleichen?"
+      },
+      {
+        "head": "Abhilfe",
+        "body": "Entscheidung ändern",
+        "detail": "Wer kann einen Fehler nachträglich korrigieren?"
+      }
+    ],
+    "quiz": {
+      "question": "Warum kann KI trotz fehlender Geschlechtsangabe benachteiligen?",
+      "answer": "Andere Merkmale können mit Geschlecht zusammenhängen.",
+      "wrong": [
+        "Ohne die Angabe sind Ergebnisse zwangsläufig neutral.",
+        "Nur ein absichtlich programmiertes Verbot kann benachteiligen."
+      ],
+      "explanation": "Auch mittelbare Zusammenhänge in Trainingsdaten können sich in Entscheidungen niederschlagen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Diskriminierung im Fall",
+      "instruction": "Wähle zu jedem Beispiel den treffendsten Begriff.",
+      "categories": [
+        "Datenproblem",
+        "Prüfung",
+        "Abhilfe"
+      ],
+      "entries": [
+        {
+          "text": "Gleich qualifizierte Testprofile unterscheiden sich nur in der Pflegepause.",
+          "target": 1,
+          "feedback": "Ein gezielter Vergleich macht mögliche Nachteile sichtbar."
+        },
+        {
+          "text": "Eine benannte Stelle prüft Beschwerden und kann neu entscheiden.",
+          "target": 2,
+          "feedback": "Verantwortung erhält praktische Folgen."
+        },
+        {
+          "text": "Frühere Auswahl bevorzugte lückenlose Lebensläufe.",
+          "target": 0,
+          "feedback": "Ein verzerrtes Muster kann übernommen werden."
+        }
+      ],
+      "conclusion": "Für faire KI-Entscheidungen brauchst du geeignete Daten, überprüfbare Ergebnisse und eine Stelle, die Fehler tatsächlich korrigieren kann."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wie stärkt sachverständige Beratung die Rolle des Betriebsrats bei KI?",
+        "hints": [
+          "Beginne mit dem Begriff „Diskriminierung“.",
+          "Nutze als Anhaltspunkt „Vergangenheit wirkt“."
+        ],
+        "model": "Sie hilft, Auswahlkriterien und Fehler zu prüfen. Die Beratung allein erzwingt noch keine Korrektur einzelner Entscheidungen.",
+        "criteria": [
+          "„Diskriminierung“ fachlich richtig eingeordnet",
+          "Zusammenhang in eigenen Worten erklärt",
+          "Folge oder Beispiel passend angeführt"
+        ]
+      },
+      "2": {
+        "prompt": "Bewerte, ob eine menschliche Unterschrift unter jeder automatisierten Auswahl ausreicht.",
+        "hints": [
+          "Welche Rolle spielt „Diskriminierung“ in diesem Fall?",
+          "Welcher Einwand oder welche Grenze könnte dein Ergebnis verändern?"
+        ],
+        "model": "Eine Unterschrift benennt Verantwortung. Ohne Zeit und Befugnis zur Änderung bleibt sie formal. Ich würde zusätzlich Fehlentscheidungen dokumentieren und ein wirksames Einspruchsverfahren prüfen.",
+        "criteria": [
+          "Auf die konkrete Aufgabenstellung eingegangen",
+          "Wissen zu „Diskriminierung“ auf den Fall übertragen",
+          "Ergebnis mit einem Beleg, einer Grenze oder einem Einwand begründet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg13-tarif",
+    "lb": 2,
+    "tracks": [
+      "eA"
+    ],
+    "lehrplan": "PuG13 LB 2 (eA)",
+    "title": "Wer vertritt Beschäftigte im Wandel?",
+    "period": "Zusammenleben · Tarifautonomie",
+    "intro": "Ein Logistikzentrum automatisiert Arbeitsschritte. Wer verhandelt über Lernzeit?",
+    "paragraphs": [
+      "Gewerkschaften bündeln die Interessen freiwillig organisierter Beschäftigter. Die Koalitionsfreiheit nach Art. 9 Abs. 3 GG schützt Zusammenschlüsse zur Wahrung und Förderung der Arbeits- und Wirtschaftsbedingungen. Gewerkschaften können mit Arbeitgebern oder Verbänden Tarifverträge schließen.",
+      "Ein Betriebsrat vertritt die Belegschaft im einzelnen Betrieb. Er kann die praktische Umsetzung von Weiterbildung mitgestalten. Eine Gewerkschaft kann tarifliche Ansprüche über mehrere Betriebe hinweg anstreben. Ihre Verhandlungsmacht hängt auch von Mitgliederbasis und Mobilisierung ab.",
+      "Ein einzelnes Gespräch steht für eine Perspektive. Halte fest, welche Branche, welche Beschäftigtengruppe und welche konkrete Veränderung die befragte Person beschreibt."
+    ],
+    "takeaway": "Unterscheide tarifliche Interessenvertretung von betrieblicher Mitgestaltung. Prüfe, wer verhandelt und für wen die Vereinbarung gilt.",
+    "sourceIds": [
+      "lehrplan-ea",
+      "tarif",
+      "profil"
+    ],
+    "grundwissen": [
+      "Tarifautonomie",
+      "Gewerkschaft",
+      "Betriebsrat",
+      "Arbeitgeberverband"
+    ],
+    "figures": [
+      "pg13-tarif"
+    ],
+    "diagram": [
+      {
+        "head": "Gewerkschaft",
+        "body": "Mitglieder bündeln",
+        "detail": "Wer handelt verbindliche Regeln für Beschäftigte einer Branche aus?"
+      },
+      {
+        "head": "Betriebsrat",
+        "body": "Belegschaft vertreten",
+        "detail": "Wer wird von der Belegschaft im einzelnen Betrieb gewählt?"
+      },
+      {
+        "head": "Arbeitgeberverband",
+        "body": "Unternehmen bündeln",
+        "detail": "Wer bündelt die Interessen der Betriebe?"
+      }
+    ],
+    "quiz": {
+      "question": "Wer kann auf Arbeitnehmerseite einen Tarifvertrag abschließen?",
+      "answer": "Eine tariffähige Gewerkschaft.",
+      "wrong": [
+        "Der Betriebsrat als solcher.",
+        "Eine einzelne Abteilungsleitung."
+      ],
+      "explanation": "Der Betriebsrat ist ein betriebliches Vertretungsorgan mit eigenen Aufgaben."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Tarifautonomie im Fall",
+      "instruction": "Wähle zu jedem Beispiel den treffendsten Begriff.",
+      "categories": [
+        "Gewerkschaft",
+        "Betriebsrat",
+        "Arbeitgeberverband"
+      ],
+      "entries": [
+        {
+          "text": "Beschäftigte verschiedener Firmen wählen eine Tarifkommission ihrer Organisation.",
+          "target": 0,
+          "feedback": "Die Interessenvertretung reicht über einen Betrieb hinaus."
+        },
+        {
+          "text": "Mehrere Firmen verhandeln gemeinsam über die Kosten der Weiterbildung.",
+          "target": 2,
+          "feedback": "Die Unternehmen koordinieren ihre Position."
+        },
+        {
+          "text": "Das gewählte Gremium vor Ort berät mit der Leitung über Kurszeiten.",
+          "target": 1,
+          "feedback": "Es geht um betriebliche Mitgestaltung."
+        }
+      ],
+      "conclusion": "Unterscheide tarifliche Interessenvertretung von betrieblicher Mitgestaltung. Prüfe, wer verhandelt und für wen die Vereinbarung gilt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Warum ist ein Tarifvertrag zur Weiterbildung bei Automatisierung interessant?",
+        "hints": [
+          "Beginne mit dem Begriff „Tarifautonomie“.",
+          "Nutze als Anhaltspunkt „Mitglieder bündeln“."
+        ],
+        "model": "Er kann Lernzeit verbindlich regeln und so individuelle Verhandlungslücken verringern. Entscheidend bleibt, für welche Betriebe und Personen er gilt.",
+        "criteria": [
+          "„Tarifautonomie“ fachlich richtig eingeordnet",
+          "Zusammenhang in eigenen Worten erklärt",
+          "Folge oder Beispiel passend angeführt"
+        ]
+      },
+      "2": {
+        "prompt": "Hole die Einschätzung einer Gewerkschaftsvertretung zur Robotik ein. Prüfe ihre Forderung aus Sicht eines kleinen Betriebs.",
+        "hints": [
+          "Welche Rolle spielt „Tarifautonomie“ in diesem Fall?",
+          "Welcher Einwand oder welche Grenze könnte dein Ergebnis verändern?"
+        ],
+        "model": "Eine denkbare Forderung ist bezahlte Lernzeit. Sie sichert Personal für neue Aufgaben, kann aber kleine Teams überlasten. Ein gemeinsamer Bildungsfonds könnte Kosten verteilen. Prüfe diese Modellposition am Gespräch.",
+        "criteria": [
+          "Auf die konkrete Aufgabenstellung eingegangen",
+          "Wissen zu „Tarifautonomie“ auf den Fall übertragen",
+          "Ergebnis mit einem Beleg, einer Grenze oder einem Einwand begründet"
+        ]
+      }
+    }
+  }
+]

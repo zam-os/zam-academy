@@ -1,0 +1,763 @@
+{
+  "schema": 1,
+  "curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/pug/grundlegend",
+  "curriculum_sha256": "1b5de5b09c0ef1206bcef7f19b8bc1ef8f945f24b8b973404177322d96c2633c",
+  "curriculum_ea": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/pug/erhoeht",
+  "curriculum_ea_sha256": "f0d88c7d75edc2f328452455f94ca60832e5c6cad56ecae34680ad1ebe7cb98c",
+  "checked": "2026-12-12",
+  "school_type": "gymnasium",
+  "grade": 13,
+  "subject": "pug",
+  "tracks": {
+    "gA": "grundlegendes Anforderungsniveau (Lernbereiche 1 bis 4)",
+    "eA": "erhöhtes Anforderungsniveau (Lernbereiche 1 bis 5)"
+  },
+  "scope": "The five stages follow eA. Stages 2–5 correspond to gA areas 1–4.",
+  "optional_lessons": [],
+  "rows": [
+    {
+      "track": "eA",
+      "lb": "1",
+      "section": "PuG13 Lernbereich 1: Soziologische Theorien als Erklärungsansätze für die moderne Gesellschaft nachvollziehen und für die eigene Lebenswelt reflektieren",
+      "position": 1,
+      "competence": "erarbeiten Ansätze der soziologischen Theorie, um Entwicklungen der modernen Gesellschaft zu identifizieren und Erkenntnisse für die eigene Lebensgestaltung davon abzuleiten.",
+      "lessons": [
+        "pg13-theorie"
+      ],
+      "status": "implemented",
+      "evidence": "Was erklärt eine soziologische Theorie? — Entwirf einen Test für die These, Berufsberatung gleiche fehlende Kontakte aus. The workshop and writing rubric support independent practice."
+    },
+    {
+      "track": "eA",
+      "lb": "1",
+      "section": "PuG13 Lernbereich 1: Soziologische Theorien als Erklärungsansätze für die moderne Gesellschaft nachvollziehen und für die eigene Lebenswelt reflektieren",
+      "position": 2,
+      "competence": "vollziehen wissenschaftliche Definitionen für die soziologischen Fachbegriffe Domestizierung, Differenzierung, Rationalisierung und Individualisierung nach, um sich einen Überblick über zentrale Dimensionen der gesellschaftlichen Modernisierung zu verschaffen.",
+      "lessons": [
+        "pg13-modernisierung"
+      ],
+      "status": "implemented",
+      "evidence": "Vier Dimensionen der Modernisierung — Deute ein digitales Gesundheitszentrum aus zwei Perspektiven und benenne eine Grenze des Fortschritts. The workshop and writing rubric support independent practice."
+    },
+    {
+      "track": "eA",
+      "lb": "1",
+      "section": "PuG13 Lernbereich 1: Soziologische Theorien als Erklärungsansätze für die moderne Gesellschaft nachvollziehen und für die eigene Lebenswelt reflektieren",
+      "position": 3,
+      "competence": "setzen sich mit einem Ansatz der soziologischen Theorie in Form einer universitären Veranstaltung ggf. auch als digitales Angebot oder Podcast auseinander.",
+      "lessons": [
+        "pg13-vorlesung"
+      ],
+      "status": "supported",
+      "evidence": "Eine Hochschulvorlesung erschließen — Prüfe eine These deiner gewählten Veranstaltung an einem Gegenfall. Gib die Fundstelle separat an. Attend a university talk or use a university podcast and record the passage."
+    },
+    {
+      "track": "eA",
+      "lb": "1",
+      "section": "PuG13 Lernbereich 1: Soziologische Theorien als Erklärungsansätze für die moderne Gesellschaft nachvollziehen und für die eigene Lebenswelt reflektieren",
+      "position": 4,
+      "competence": "setzen sich am Beispiel der Pluralisierung der Lebensformen mit einer Individualisierungshypothese auseinander, um die Chancen und Herausforderungen der Individualisierung für die eigene Lebensgestaltung und den Zusammenhalt moderner Gesellschaften zu reflektieren.",
+      "lessons": [
+        "pg13-beck"
+      ],
+      "status": "implemented",
+      "evidence": "Ulrich Beck und die Wahlbiografie — Beurteile, ob eine freiwillige Wohninitiative den Zusammenhalt stärken kann. The workshop and writing rubric support independent practice."
+    },
+    {
+      "track": "eA",
+      "lb": "1",
+      "section": "PuG13 Lernbereich 1: Soziologische Theorien als Erklärungsansätze für die moderne Gesellschaft nachvollziehen und für die eigene Lebenswelt reflektieren",
+      "position": 5,
+      "competence": "untersuchen eine ausgewählte Entwicklung in der Arbeitswelt vor dem Hintergrund eines theoretischen Textes zur Rationalisierung, um den Stellenwert des Menschen in der modernen Arbeitswelt zu diskutieren und die Erkenntnisse für die eigene berufliche Orientierung zu nutzen.",
+      "lessons": [
+        "pg13-weber"
+      ],
+      "status": "implemented",
+      "evidence": "Wenn die Uhr die Arbeit regelt — Würdest du einen Ausbildungsplatz wählen, an dem Leistung allein nach Fallzahl zählt? Begründe mit Weber. The workshop and writing rubric support independent practice."
+    },
+    {
+      "track": "eA",
+      "lb": "1",
+      "section": "PuG13 Lernbereich 1: Soziologische Theorien als Erklärungsansätze für die moderne Gesellschaft nachvollziehen und für die eigene Lebenswelt reflektieren",
+      "position": 6,
+      "competence": "untersuchen gesellschaftliche Differenzierungsprozesse anhand von wissenschaftlichen Texten und sozialwissenschaftlichen Erhebungen, um deren Auswirkungen auf Gesellschaft und Individuum zu bewerten.",
+      "lessons": [
+        "pg13-differenzierung"
+      ],
+      "status": "supported",
+      "evidence": "Arbeitsteilung und Zusammenhalt — Entwirf eine Erhebung zur Wirkung fester Ansprechpersonen und prüfe eine alternative Erklärung. Read an academic text and conduct or evaluate a survey in class."
+    },
+    {
+      "track": "eA",
+      "lb": "1",
+      "section": "PuG13 Lernbereich 1: Soziologische Theorien als Erklärungsansätze für die moderne Gesellschaft nachvollziehen und für die eigene Lebenswelt reflektieren",
+      "position": 7,
+      "competence": "analysieren auf Basis ausgewählter Aspekte einer Domestizierungstheorie das Verhältnis von Mensch und Natur an einem konkreten Beispiel, um in der Diskussion über eine nachhaltige Umweltpolitik einen eigenen, reflektierten Standpunkt ggf. in einer Podiumsdiskussion zu vertreten.",
+      "lessons": [
+        "pg13-natur"
+      ],
+      "status": "supported",
+      "evidence": "Natur beherrschen oder mit ihr leben? — Vertritt in einer Anhörung eine Position zur Rückverlegung eines Deichs. Present and debate the environmental position in class."
+    },
+    {
+      "track": "gA",
+      "lb": "1",
+      "section": "PuG13 Lernbereich 1: Modernisierungsprozesse und ihre Auswirkungen auf das Zusammenleben in Deutschland reflektieren",
+      "position": 1,
+      "competence": "diskutieren aktuelle Entwicklungen in privater und beruflicher Lebenswelt, um den differenzierten und vorurteilsfreien Blick auf die gesellschaftliche Pluralität zu schärfen.",
+      "lessons": [
+        "pg13-pluralitaet"
+      ],
+      "status": "supported",
+      "evidence": "Vielfalt im Alltag untersuchen — Beurteile die Regel, dass alle Beschäftigten abends sofort auf Nachrichten reagieren sollen. Discuss the example in class."
+    },
+    {
+      "track": "eA",
+      "lb": "2",
+      "section": "PuG13 Lernbereich 2: Modernisierungsprozesse und ihre Auswirkungen auf das Zusammenleben in Deutschland reflektieren",
+      "position": 1,
+      "competence": "diskutieren aktuelle Entwicklungen in privater und beruflicher Lebenswelt, um den differenzierten und vorurteilsfreien Blick auf die gesellschaftliche Pluralität zu schärfen.",
+      "lessons": [
+        "pg13-pluralitaet"
+      ],
+      "status": "supported",
+      "evidence": "Vielfalt im Alltag untersuchen — Beurteile die Regel, dass alle Beschäftigten abends sofort auf Nachrichten reagieren sollen. Discuss the example in class."
+    },
+    {
+      "track": "gA",
+      "lb": "1",
+      "section": "PuG13 Lernbereich 1: Modernisierungsprozesse und ihre Auswirkungen auf das Zusammenleben in Deutschland reflektieren",
+      "position": 2,
+      "competence": "vollziehen den Wandel des Familienbegriffs in den letzten Jahrzehnten nach und gestalten ein Schaubild zu zeitgenössischen Familienformen, um davon ausgehend die Wechselwirkung zwischen der Pluralität der Familienformen und dem Funktionswandel der Familie zu reflektieren.",
+      "lessons": [
+        "pg13-familie"
+      ],
+      "status": "supported",
+      "evidence": "Wer gehört zur Familie? — Skizziere ein Beziehungsnetz für zwei Mütter, ein Kind aus früherer Beziehung und dessen Vater. Markiere zwei Funktionen. Draw the household and care network in class."
+    },
+    {
+      "track": "eA",
+      "lb": "2",
+      "section": "PuG13 Lernbereich 2: Modernisierungsprozesse und ihre Auswirkungen auf das Zusammenleben in Deutschland reflektieren",
+      "position": 2,
+      "competence": "vollziehen den Wandel des Familienbegriffs in den letzten Jahrzehnten nach und gestalten ein Schaubild zu zeitgenössischen Familienformen, um davon ausgehend die Wechselwirkung zwischen der Pluralität der Familienformen und dem Funktionswandel der Familie zu reflektieren.",
+      "lessons": [
+        "pg13-familie"
+      ],
+      "status": "supported",
+      "evidence": "Wer gehört zur Familie? — Skizziere ein Beziehungsnetz für zwei Mütter, ein Kind aus früherer Beziehung und dessen Vater. Markiere zwei Funktionen. Draw the household and care network in class."
+    },
+    {
+      "track": "gA",
+      "lb": "1",
+      "section": "PuG13 Lernbereich 1: Modernisierungsprozesse und ihre Auswirkungen auf das Zusammenleben in Deutschland reflektieren",
+      "position": 3,
+      "competence": "setzen sich an einem konkreten Beispiel aus der Familienpolitik mit verschiedenen parteipolitischen Positionen auseinander, um vor dem Hintergrund der Pluralität der Familienformen deren Zielsetzung zu diskutieren und sachlich begründet eine Haltung zu vertreten.",
+      "lessons": [
+        "pg13-elterngeld"
+      ],
+      "status": "implemented",
+      "evidence": "Elterngeld im politischen Streit — Welche Reform würdest du bei knappen Mitteln für Alleinerziehende mit geringem Einkommen priorisieren? The workshop and writing rubric support independent practice."
+    },
+    {
+      "track": "eA",
+      "lb": "2",
+      "section": "PuG13 Lernbereich 2: Modernisierungsprozesse und ihre Auswirkungen auf das Zusammenleben in Deutschland reflektieren",
+      "position": 3,
+      "competence": "setzen sich an einem konkreten Beispiel aus der Familienpolitik mit verschiedenen parteipolitischen Positionen auseinander, um vor dem Hintergrund der Pluralität der Familienformen deren Zielsetzung zu diskutieren und sachlich begründet eine Haltung zu vertreten.",
+      "lessons": [
+        "pg13-elterngeld"
+      ],
+      "status": "implemented",
+      "evidence": "Elterngeld im politischen Streit — Welche Reform würdest du bei knappen Mitteln für Alleinerziehende mit geringem Einkommen priorisieren? The workshop and writing rubric support independent practice."
+    },
+    {
+      "track": "eA",
+      "lb": "2",
+      "section": "PuG13 Lernbereich 2: Modernisierungsprozesse und ihre Auswirkungen auf das Zusammenleben in Deutschland reflektieren",
+      "position": 4,
+      "competence": "vergleichen Ziele und tatsächliche Wirkung verschiedener familienpolitischer Maßnahmen, um Möglichkeiten und Grenzen staatlichen Handelns im privaten Bereich zu bewerten.",
+      "lessons": [
+        "pg13-wirkung"
+      ],
+      "status": "supported",
+      "evidence": "Erreicht Familienpolitik ihr Ziel? — Vergleiche die Modellrechnung mit den Befunden einer Evaluation. Wie weit darf der Staat private Arbeitsteilung steuern? Consult an evaluation for observed effects beyond the fictional data."
+    },
+    {
+      "track": "gA",
+      "lb": "1",
+      "section": "PuG13 Lernbereich 1: Modernisierungsprozesse und ihre Auswirkungen auf das Zusammenleben in Deutschland reflektieren",
+      "position": 4,
+      "competence": "analysieren Kontinuität und Veränderung von Geschlechterrollen (z. B. anhand von Karikaturen, Werbefilmen oder Social-Media-Beiträgen), um deren Wirkung auf die eigene Geschlechtsidentität als Identifikationsangebot und als Begrenzung der eigenen Identität zu diskutieren.",
+      "lessons": [
+        "pg13-rollen"
+      ],
+      "status": "supported",
+      "evidence": "Geschlechterrollen im Werbespot — Entwirf eine andere Schlussszene und diskutiere ihre mögliche Wirkung auf die eigene Berufswahl. Discuss personal reactions in class."
+    },
+    {
+      "track": "eA",
+      "lb": "2",
+      "section": "PuG13 Lernbereich 2: Modernisierungsprozesse und ihre Auswirkungen auf das Zusammenleben in Deutschland reflektieren",
+      "position": 5,
+      "competence": "analysieren Kontinuität und Veränderung von Geschlechterrollen (z. B. anhand von Karikaturen, Werbefilmen oder Social-Media-Beiträgen), um deren Wirkung auf die eigene Geschlechtsidentität als Identifikationsangebot und als Begrenzung der eigenen Identität zu diskutieren.",
+      "lessons": [
+        "pg13-rollen"
+      ],
+      "status": "supported",
+      "evidence": "Geschlechterrollen im Werbespot — Entwirf eine andere Schlussszene und diskutiere ihre mögliche Wirkung auf die eigene Berufswahl. Discuss personal reactions in class."
+    },
+    {
+      "track": "gA",
+      "lb": "1",
+      "section": "PuG13 Lernbereich 1: Modernisierungsprozesse und ihre Auswirkungen auf das Zusammenleben in Deutschland reflektieren",
+      "position": 5,
+      "competence": "identifizieren offene und verdeckte Hierarchien zwischen den Geschlechtern am Beispiel des Berufslebens, um die Wirksamkeit politischer Maßnahmen zum Abbau von Sexismus zu reflektieren.",
+      "lessons": [
+        "pg13-lohn"
+      ],
+      "status": "implemented",
+      "evidence": "Sexismus und die Lohnlücke — Bewerte eine Quote für Leitungspositionen als Mittel gegen verdeckte Benachteiligung. The workshop and writing rubric support independent practice."
+    },
+    {
+      "track": "eA",
+      "lb": "2",
+      "section": "PuG13 Lernbereich 2: Modernisierungsprozesse und ihre Auswirkungen auf das Zusammenleben in Deutschland reflektieren",
+      "position": 6,
+      "competence": "identifizieren offene und verdeckte Hierarchien zwischen den Geschlechtern am Beispiel des Berufslebens, um die Wirksamkeit politischer Maßnahmen zum Abbau von Sexismus zu reflektieren.",
+      "lessons": [
+        "pg13-lohn"
+      ],
+      "status": "implemented",
+      "evidence": "Sexismus und die Lohnlücke — Bewerte eine Quote für Leitungspositionen als Mittel gegen verdeckte Benachteiligung. The workshop and writing rubric support independent practice."
+    },
+    {
+      "track": "gA",
+      "lb": "1",
+      "section": "PuG13 Lernbereich 1: Modernisierungsprozesse und ihre Auswirkungen auf das Zusammenleben in Deutschland reflektieren",
+      "position": 6,
+      "competence": "vergleichen eigene Wertvorstellungen mit einer aktuellen Umfrage, um sich davon ausgehend mit einer Theorie des Wertewandels auseinanderzusetzen und dessen Wechselwirkung mit Veränderungen in der Gesellschaft (z. B. im Bereich der Ökologie, der Ernährung, des Konsums oder der Freizeit) zu diskutieren.",
+      "lessons": [
+        "pg13-werte"
+      ],
+      "status": "supported",
+      "evidence": "Wertewandel zwischen Sicherheit und Mitsprache — Vergleiche deine Rangfolge mit der Umfrage und diskutiere eine Rückwirkung von Umweltwerten auf Konsum. Retrieve recent survey data and compare personal priorities."
+    },
+    {
+      "track": "eA",
+      "lb": "2",
+      "section": "PuG13 Lernbereich 2: Modernisierungsprozesse und ihre Auswirkungen auf das Zusammenleben in Deutschland reflektieren",
+      "position": 7,
+      "competence": "vergleichen eigene Wertvorstellungen mit einer aktuellen Umfrage, um sich davon ausgehend mit einer Theorie des Wertewandels auseinanderzusetzen und dessen Wechselwirkung mit Veränderungen in der Gesellschaft (z. B. im Bereich der Ökologie, der Ernährung, des Konsums oder der Freizeit) zu diskutieren.",
+      "lessons": [
+        "pg13-werte"
+      ],
+      "status": "supported",
+      "evidence": "Wertewandel zwischen Sicherheit und Mitsprache — Vergleiche deine Rangfolge mit der Umfrage und diskutiere eine Rückwirkung von Umweltwerten auf Konsum. Retrieve recent survey data and compare personal priorities."
+    },
+    {
+      "track": "gA",
+      "lb": "1",
+      "section": "PuG13 Lernbereich 1: Modernisierungsprozesse und ihre Auswirkungen auf das Zusammenleben in Deutschland reflektieren",
+      "position": 7,
+      "competence": "diskutieren die durch die Digitalisierung der Arbeitswelt entstehenden Herausforderungen und Chancen für das Individuum und die Gesellschaft, um die Ergebnisse bei der eigenen beruflichen Orientierung zu berücksichtigen.",
+      "lessons": [
+        "pg13-digital"
+      ],
+      "status": "implemented",
+      "evidence": "Arbeiten ohne feste Grenzen — Vergleiche für deine Berufswahl freie Ortswahl ohne Lernzeit mit festen Bürotagen und bezahlter Weiterbildung. The workshop and writing rubric support independent practice."
+    },
+    {
+      "track": "eA",
+      "lb": "2",
+      "section": "PuG13 Lernbereich 2: Modernisierungsprozesse und ihre Auswirkungen auf das Zusammenleben in Deutschland reflektieren",
+      "position": 8,
+      "competence": "diskutieren die durch die Digitalisierung der Arbeitswelt entstehenden Herausforderungen und Chancen für das Individuum und die Gesellschaft, um die Ergebnisse bei der eigenen beruflichen Orientierung zu berücksichtigen.",
+      "lessons": [
+        "pg13-digital"
+      ],
+      "status": "implemented",
+      "evidence": "Arbeiten ohne feste Grenzen — Vergleiche für deine Berufswahl freie Ortswahl ohne Lernzeit mit festen Bürotagen und bezahlter Weiterbildung. The workshop and writing rubric support independent practice."
+    },
+    {
+      "track": "eA",
+      "lb": "2",
+      "section": "PuG13 Lernbereich 2: Modernisierungsprozesse und ihre Auswirkungen auf das Zusammenleben in Deutschland reflektieren",
+      "position": 9,
+      "competence": "untersuchen an einem Beispiel politische Maßnahmen zur Bewältigung der durch Robotik und KI verursachten Herausforderungen in der Arbeitswelt und bewerten deren Wirksamkeit.",
+      "lessons": [
+        "pg13-ki"
+      ],
+      "status": "implemented",
+      "evidence": "Wer verantwortet die KI-Auswahl? — Bewerte, ob eine menschliche Unterschrift unter jeder automatisierten Auswahl ausreicht. The workshop and writing rubric support independent practice."
+    },
+    {
+      "track": "eA",
+      "lb": "2",
+      "section": "PuG13 Lernbereich 2: Modernisierungsprozesse und ihre Auswirkungen auf das Zusammenleben in Deutschland reflektieren",
+      "position": 10,
+      "competence": "erarbeiten auch unter Einbeziehung der Einschätzungen von Gewerkschaftsvertreterinnen und -vertretern die Rolle der Gewerkschaften in der modernen Arbeitswelt, um die Möglichkeiten organisierter Interessenvertretung zu beurteilen.",
+      "lessons": [
+        "pg13-tarif"
+      ],
+      "status": "supported",
+      "evidence": "Wer vertritt Beschäftigte im Wandel? — Hole die Einschätzung einer Gewerkschaftsvertretung zur Robotik ein. Prüfe ihre Forderung aus Sicht eines kleinen Betriebs. Interview a union representative or obtain their published assessment."
+    },
+    {
+      "track": "gA",
+      "lb": "2",
+      "section": "PuG13 Lernbereich 2: Formen sowie Auswirkungen sozialer Ungleichheit und sozialer Mobilität reflektieren",
+      "position": 1,
+      "competence": "erfassen Aspekte sozialer Differenzierung und sozialer Mobilität, um deren Auswirkungen für das Zusammenleben in der Gesellschaft zu beurteilen.",
+      "lessons": [
+        "pg13-ungleichheit"
+      ],
+      "status": "implemented",
+      "evidence": "Wann werden Unterschiede zu Ungleichheit? — Bewerte die These, sichtbare Aufstiege sicherten bereits den gesellschaftlichen Zusammenhalt. The workshop and writing rubric support independent practice."
+    },
+    {
+      "track": "eA",
+      "lb": "3",
+      "section": "PuG13 Lernbereich 3: Formen sowie Auswirkungen sozialer Ungleichheit und sozialer Mobilität reflektieren",
+      "position": 1,
+      "competence": "erfassen Aspekte sozialer Ungleichheit und sozialer Mobilität, um deren Auswirkungen für das Zusammenleben in der Gesellschaft zu beurteilen.",
+      "lessons": [
+        "pg13-ungleichheit"
+      ],
+      "status": "implemented",
+      "evidence": "Wann werden Unterschiede zu Ungleichheit? — Bewerte die These, sichtbare Aufstiege sicherten bereits den gesellschaftlichen Zusammenhalt. The workshop and writing rubric support independent practice."
+    },
+    {
+      "track": "gA",
+      "lb": "2",
+      "section": "PuG13 Lernbereich 2: Formen sowie Auswirkungen sozialer Ungleichheit und sozialer Mobilität reflektieren",
+      "position": 2,
+      "competence": "untersuchen ausgewählte, zu sozialer Ungleichheit führende Faktoren und bewerten (z. B. in Form eines Audiobeitrags) deren Beeinflussbarkeit durch individuelles Verhalten und staatliche Maßnahmen.",
+      "lessons": [
+        "pg13-chancen"
+      ],
+      "status": "implemented",
+      "evidence": "Wie entstehen Bildungsbarrieren? — Formuliere einen Radiokommentar zu Mentoring oder Fahrtkostenzuschüssen für ein ländliches Praktikum. The workshop and writing rubric support independent practice."
+    },
+    {
+      "track": "eA",
+      "lb": "3",
+      "section": "PuG13 Lernbereich 3: Formen sowie Auswirkungen sozialer Ungleichheit und sozialer Mobilität reflektieren",
+      "position": 2,
+      "competence": "untersuchen ausgewählte, zu sozialer Ungleichheit führende Faktoren und bewerten (z. B. in Form eines Audiobeitrags) deren Beeinflussbarkeit durch individuelles Verhalten und staatliche Maßnahmen.",
+      "lessons": [
+        "pg13-chancen"
+      ],
+      "status": "implemented",
+      "evidence": "Wie entstehen Bildungsbarrieren? — Formuliere einen Radiokommentar zu Mentoring oder Fahrtkostenzuschüssen für ein ländliches Praktikum. The workshop and writing rubric support independent practice."
+    },
+    {
+      "track": "gA",
+      "lb": "2",
+      "section": "PuG13 Lernbereich 2: Formen sowie Auswirkungen sozialer Ungleichheit und sozialer Mobilität reflektieren",
+      "position": 3,
+      "competence": "vergleichen gängige Modelle sozialer Differenzierung und verorten ihre Lebenswelt darin, um deren Grenzen und Nutzen zu beurteilen.",
+      "lessons": [
+        "pg13-milieus"
+      ],
+      "status": "implemented",
+      "evidence": "Schicht oder Milieu? — Verorte ein fiktives Beispiel aus deinem Umfeld auf beiden Achsen. Welches Modell hilft bei der Planung eines Jugendtreffs? The workshop and writing rubric support independent practice."
+    },
+    {
+      "track": "eA",
+      "lb": "3",
+      "section": "PuG13 Lernbereich 3: Formen sowie Auswirkungen sozialer Ungleichheit und sozialer Mobilität reflektieren",
+      "position": 3,
+      "competence": "vergleichen gängige Modelle sozialer Differenzierung und verorten ihre Lebenswelt darin, um deren Grenzen und Nutzen zu beurteilen.",
+      "lessons": [
+        "pg13-milieus"
+      ],
+      "status": "implemented",
+      "evidence": "Schicht oder Milieu? — Verorte ein fiktives Beispiel aus deinem Umfeld auf beiden Achsen. Welches Modell hilft bei der Planung eines Jugendtreffs? The workshop and writing rubric support independent practice."
+    },
+    {
+      "track": "gA",
+      "lb": "2",
+      "section": "PuG13 Lernbereich 2: Formen sowie Auswirkungen sozialer Ungleichheit und sozialer Mobilität reflektieren",
+      "position": 4,
+      "competence": "lernen anhand von Biografien Formen sozialer Mobilität kennen, um davon ausgehend Aufstiegschancen und -barrieren in Deutschland zu identifizieren und die Durchlässigkeit der Gesellschaft zu reflektieren.",
+      "lessons": [
+        "pg13-mobilitaet"
+      ],
+      "status": "implemented",
+      "evidence": "Aufstieg in zwei Generationen — Beurteile die Durchlässigkeit einer Gesellschaft, in der mehr Kinder als ihre Eltern studieren. The workshop and writing rubric support independent practice."
+    },
+    {
+      "track": "eA",
+      "lb": "3",
+      "section": "PuG13 Lernbereich 3: Formen sowie Auswirkungen sozialer Ungleichheit und sozialer Mobilität reflektieren",
+      "position": 4,
+      "competence": "lernen anhand von Biografien Formen sozialer Mobilität kennen, um davon ausgehend Aufstiegschancen und -barrieren in Deutschland zu identifizieren und die Durchlässigkeit der Gesellschaft zu reflektieren.",
+      "lessons": [
+        "pg13-mobilitaet"
+      ],
+      "status": "implemented",
+      "evidence": "Aufstieg in zwei Generationen — Beurteile die Durchlässigkeit einer Gesellschaft, in der mehr Kinder als ihre Eltern studieren. The workshop and writing rubric support independent practice."
+    },
+    {
+      "track": "gA",
+      "lb": "3",
+      "section": "PuG13 Lernbereich 3: Die Bedeutung des Sozialstaats vor dem Hintergrund aktueller Herausforderungen erkennen",
+      "position": 1,
+      "competence": "erkennen das Spannungsfeld von individueller Verantwortung und gesellschaftlicher Solidarität und erfassen die Bedeutung des Sozialstaats für eine stabile Demokratie.",
+      "lessons": [
+        "pg13-sozialstaat"
+      ],
+      "status": "implemented",
+      "evidence": "Warum braucht Demokratie soziale Sicherheit? — Soll ein kommunaler Härtefonds jede Hilfe an einen hohen Eigenanteil knüpfen? The workshop and writing rubric support independent practice."
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "section": "PuG13 Lernbereich 4: Die Bedeutung des Sozialstaats vor dem Hintergrund aktueller Herausforderungen erkennen",
+      "position": 1,
+      "competence": "erkennen das Spannungsfeld von individueller Verantwortung und gesellschaftlicher Solidarität und erfassen die Bedeutung des Sozialstaats für eine stabile Demokratie.",
+      "lessons": [
+        "pg13-sozialstaat"
+      ],
+      "status": "implemented",
+      "evidence": "Warum braucht Demokratie soziale Sicherheit? — Soll ein kommunaler Härtefonds jede Hilfe an einen hohen Eigenanteil knüpfen? The workshop and writing rubric support independent practice."
+    },
+    {
+      "track": "gA",
+      "lb": "3",
+      "section": "PuG13 Lernbereich 3: Die Bedeutung des Sozialstaats vor dem Hintergrund aktueller Herausforderungen erkennen",
+      "position": 2,
+      "competence": "erfassen am Beispiel sozialstaatlicher Regelungen die Prinzipien des Sozialstaats, um den Ausgleich zwischen Solidarität und Eigenverantwortung vor dem Hintergrund des Sozialstaatsgebotes im Grundgesetz nachzuvollziehen.",
+      "lessons": [
+        "pg13-prinzipien"
+      ],
+      "status": "implemented",
+      "evidence": "Fünf Prinzipien der sozialen Sicherung — Prüfe, ob eine gleiche Rente für alle fünf Prinzipien gleichermaßen erfüllt. The workshop and writing rubric support independent practice."
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "section": "PuG13 Lernbereich 4: Die Bedeutung des Sozialstaats vor dem Hintergrund aktueller Herausforderungen erkennen",
+      "position": 2,
+      "competence": "erfassen am Beispiel sozialstaatlicher Regelungen die Prinzipien des Sozialstaats, um den Ausgleich zwischen Solidarität und Eigenverantwortung vor dem Hintergrund des Sozialstaatsgebots im Grundgesetz nachzuvollziehen.",
+      "lessons": [
+        "pg13-prinzipien"
+      ],
+      "status": "implemented",
+      "evidence": "Fünf Prinzipien der sozialen Sicherung — Prüfe, ob eine gleiche Rente für alle fünf Prinzipien gleichermaßen erfüllt. The workshop and writing rubric support independent practice."
+    },
+    {
+      "track": "gA",
+      "lb": "3",
+      "section": "PuG13 Lernbereich 3: Die Bedeutung des Sozialstaats vor dem Hintergrund aktueller Herausforderungen erkennen",
+      "position": 3,
+      "competence": "setzen sich mit einer ausgewählten Herausforderung des Sozialstaats im 21. Jahrhundert auseinander, um unterschiedliche Lösungsansätze unter Berücksichtigung der Sozialstaatsprinzipien zu beurteilen und den damit verbundenen politischen Prozess ggf. in Form des Politikzyklus nachzuvollziehen.",
+      "lessons": [
+        "pg13-rente"
+      ],
+      "status": "implemented",
+      "evidence": "Der Generationenvertrag unter Druck — Skizziere einen Politikzyklus für einen späteren Rentenbeginn und beurteile die Reform. The workshop and writing rubric support independent practice."
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "section": "PuG13 Lernbereich 4: Die Bedeutung des Sozialstaats vor dem Hintergrund aktueller Herausforderungen erkennen",
+      "position": 3,
+      "competence": "setzen sich mit einer ausgewählten Herausforderung des Sozialstaats im 21. Jahrhundert auseinander, um unterschiedliche Lösungsansätze unter Berücksichtigung der Sozialstaatsprinzipien zu beurteilen und den damit verbundenen politischen Prozess ggf. in Form des Politikzyklus nachzuvollziehen.",
+      "lessons": [
+        "pg13-rente"
+      ],
+      "status": "implemented",
+      "evidence": "Der Generationenvertrag unter Druck — Skizziere einen Politikzyklus für einen späteren Rentenbeginn und beurteile die Reform. The workshop and writing rubric support independent practice."
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "section": "PuG13 Lernbereich 4: Die Bedeutung des Sozialstaats vor dem Hintergrund aktueller Herausforderungen erkennen",
+      "position": 4,
+      "competence": "vergleichen am Beispiel des politischen Umgangs mit einer Herausforderung unterschiedliche Sozialstaatsmodelle hinsichtlich ihrer Wirkungsweise, um die jeweilige Gewichtung von Eigenverantwortung und Solidarität zu erfassen und das Sozialstaatsmodell der Bundesrepublik Deutschland im internationalen Rahmen einzuordnen.",
+      "lessons": [
+        "pg13-modelle"
+      ],
+      "status": "implemented",
+      "evidence": "Drei Wohlfahrtsstaaten im Vergleich — Vergleiche die Modelle für jemanden mit vielen unbezahlten Pflegejahren. The workshop and writing rubric support independent practice."
+    },
+    {
+      "track": "gA",
+      "lb": "3",
+      "section": "PuG13 Lernbereich 3: Die Bedeutung des Sozialstaats vor dem Hintergrund aktueller Herausforderungen erkennen",
+      "position": 4,
+      "competence": "recherchieren einen Vorschlag zur Weiterentwicklung des Sozialstaats, um unterschiedliche Ausgestaltungen sozialer Sicherung und sozialen Ausgleichs zu bewerten und deren Beitrag für eine stabile Demokratie wertzuschätzen.",
+      "lessons": [
+        "pg13-reform"
+      ],
+      "status": "supported",
+      "evidence": "Einen Sozialreformvorschlag prüfen — Vergleiche deinen recherchierten Vorschlag mit einer pauschalen Zahlung. Was stärkt Vertrauen? Research the latest parliamentary record."
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "section": "PuG13 Lernbereich 4: Die Bedeutung des Sozialstaats vor dem Hintergrund aktueller Herausforderungen erkennen",
+      "position": 5,
+      "competence": "recherchieren einen Vorschlag zur Weiterentwicklung des Sozialstaats, um unterschiedliche Ausgestaltungen sozialer Sicherung und sozialen Ausgleichs zu bewerten und deren Beitrag für eine stabile Demokratie wertzuschätzen.",
+      "lessons": [
+        "pg13-reform"
+      ],
+      "status": "supported",
+      "evidence": "Einen Sozialreformvorschlag prüfen — Vergleiche deinen recherchierten Vorschlag mit einer pauschalen Zahlung. Was stärkt Vertrauen? Research the latest parliamentary record."
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "section": "PuG13 Lernbereich 4: Die Bedeutung des Sozialstaats vor dem Hintergrund aktueller Herausforderungen erkennen",
+      "position": 6,
+      "competence": "untersuchen parteipolitische Positionen zu einem gesellschaftlichen Handlungsfeld (z. B. Armut, Krankheit), um die darin begründete Vorstellung von sozialer Gerechtigkeit zu ermitteln und die Bedeutung für den sozialen Frieden nachzuvollziehen.",
+      "lessons": [
+        "pg13-gerechtigkeit"
+      ],
+      "status": "implemented",
+      "evidence": "Was heißt gerecht bei Kinderarmut? — Beurteile mit Bezug auf die Debatte, ob kostenlose Lernorte eine Geldleistung ersetzen können. The workshop and writing rubric support independent practice."
+    },
+    {
+      "track": "gA",
+      "lb": "4",
+      "section": "PuG13 Lernbereich 4: Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren",
+      "position": 1,
+      "competence": "setzen sich mit Konflikten in der internationalen Politik sowie mit deren Akteuren auseinander und diskutieren vor diesem Hintergrund Möglichkeiten und Grenzen des Völkerrechts.",
+      "lessons": [
+        "pg13-konflikt"
+      ],
+      "status": "implemented",
+      "evidence": "Wann wird ein Interessengegensatz zum Konflikt? — Entwickle einen Kompromiss für zwei Staaten, die sich über Fischfang streiten. The workshop and writing rubric support independent practice."
+    },
+    {
+      "track": "eA",
+      "lb": "5",
+      "section": "PuG13 Lernbereich 5: Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren",
+      "position": 1,
+      "competence": "setzen sich mit Konflikten in der internationalen Politik sowie mit deren Akteuren auseinander und diskutieren vor diesem Hintergrund Möglichkeiten und Grenzen des Völkerrechts.",
+      "lessons": [
+        "pg13-konflikt"
+      ],
+      "status": "implemented",
+      "evidence": "Wann wird ein Interessengegensatz zum Konflikt? — Entwickle einen Kompromiss für zwei Staaten, die sich über Fischfang streiten. The workshop and writing rubric support independent practice."
+    },
+    {
+      "track": "gA",
+      "lb": "4",
+      "section": "PuG13 Lernbereich 4: Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren",
+      "position": 2,
+      "competence": "wenden die Methode der Konfliktanalyse auf ein aktuelles Beispiel internationaler Politik an, um Dimensionen des Konflikts, Interessen der Beteiligten und Machtverhältnisse zu erkennen und grafisch darzustellen.",
+      "lessons": [
+        "pg13-nil"
+      ],
+      "status": "supported",
+      "evidence": "Konfliktkarte zum Blauen Nil — Ergänze deine Konfliktkarte um eine aktuelle Forderung und bewerte die Aussagekraft deiner Quelle. Update and draw the map from current evidence."
+    },
+    {
+      "track": "eA",
+      "lb": "5",
+      "section": "PuG13 Lernbereich 5: Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren",
+      "position": 2,
+      "competence": "wenden die Methode der Konfliktanalyse auf ein aktuelles Beispiel internationaler Politik an, um Dimensionen des Konflikts, Interessen der Beteiligten und Machtverhältnisse zu erkennen und grafisch darzustellen.",
+      "lessons": [
+        "pg13-nil"
+      ],
+      "status": "supported",
+      "evidence": "Konfliktkarte zum Blauen Nil — Ergänze deine Konfliktkarte um eine aktuelle Forderung und bewerte die Aussagekraft deiner Quelle. Update and draw the map from current evidence."
+    },
+    {
+      "track": "gA",
+      "lb": "4",
+      "section": "PuG13 Lernbereich 4: Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren",
+      "position": 3,
+      "competence": "untersuchen Gemeinsamkeiten und Unterschiede der Rolle von NGOs, IGOs und Wirtschaftsunternehmen in der internationalen Politik, um den Einfluss nicht staatlicher transnationaler Akteure in Abgrenzung zu staatlichen Akteuren zu diskutieren.",
+      "lessons": [
+        "pg13-akteure"
+      ],
+      "status": "implemented",
+      "evidence": "Wer handelt jenseits der Grenzen? — Soll ein Wasserkonzern bei internationalen Verhandlungen mitentscheiden dürfen? The workshop and writing rubric support independent practice."
+    },
+    {
+      "track": "eA",
+      "lb": "5",
+      "section": "PuG13 Lernbereich 5: Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren",
+      "position": 3,
+      "competence": "untersuchen Gemeinsamkeiten und Unterschiede der Rolle von NGOs, IGOs und Wirtschaftsunternehmen in der internationalen Politik, um den Einfluss nicht staatlicher transnationaler Akteure in Abgrenzung zu staatlichen Akteuren zu diskutieren.",
+      "lessons": [
+        "pg13-akteure"
+      ],
+      "status": "implemented",
+      "evidence": "Wer handelt jenseits der Grenzen? — Soll ein Wasserkonzern bei internationalen Verhandlungen mitentscheiden dürfen? The workshop and writing rubric support independent practice."
+    },
+    {
+      "track": "eA",
+      "lb": "5",
+      "section": "PuG13 Lernbereich 5: Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren",
+      "position": 4,
+      "competence": "setzen sich mit dem Konzept Global Governance auseinander, um an einem Beispiel dessen Beitrag zu einer kooperativen Konfliktbearbeitung zu reflektieren.",
+      "lessons": [
+        "pg13-governance"
+      ],
+      "status": "implemented",
+      "evidence": "Global Governance am Beispiel Klima — Übertrage das Modell auf Plastikmüll im Meer und beurteile eine Grenze. The workshop and writing rubric support independent practice."
+    },
+    {
+      "track": "gA",
+      "lb": "4",
+      "section": "PuG13 Lernbereich 4: Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren",
+      "position": 4,
+      "competence": "untersuchen an einem Beispiel die Bedeutung der Medien und der Öffentlichkeit für die Gestaltung der internationalen Zusammenarbeit, um deren Rolle als Akteure in der internationalen Politik ggf. in einem Beitrag zu einer Online- oder Podiumsdiskussion zu bewerten.",
+      "lessons": [
+        "pg13-medien"
+      ],
+      "status": "implemented",
+      "evidence": "Vom Nachrichtenbild zur politischen Agenda — Entwirf einen Diskussionsbeitrag zur Behauptung, ein Video habe eine Klimazusage verursacht. The workshop and writing rubric support independent practice."
+    },
+    {
+      "track": "eA",
+      "lb": "5",
+      "section": "PuG13 Lernbereich 5: Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren",
+      "position": 5,
+      "competence": "untersuchen an einem Beispiel die Bedeutung der Medien und der Öffentlichkeit für die Gestaltung der internationalen Zusammenarbeit, um deren Rolle als Akteure in der internationalen Politik ggf. in einem Beitrag zu einer Online- oder Podiumsdiskussion zu bewerten.",
+      "lessons": [
+        "pg13-medien"
+      ],
+      "status": "implemented",
+      "evidence": "Vom Nachrichtenbild zur politischen Agenda — Entwirf einen Diskussionsbeitrag zur Behauptung, ein Video habe eine Klimazusage verursacht. The workshop and writing rubric support independent practice."
+    },
+    {
+      "track": "gA",
+      "lb": "4",
+      "section": "PuG13 Lernbereich 4: Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren",
+      "position": 5,
+      "competence": "setzen sich ausgehend von einem konkreten NATO-Einsatz mit aktuellen Entwicklungen der internationalen Kooperation in der Sicherheitspolitik sowie mit Aufbau und Zielen der NATO auseinander, um sich ein differenziertes Urteil über deren Selbstverständnis und Rolle als Akteur in der internationalen Politik zu bilden.",
+      "lessons": [
+        "pg13-nato"
+      ],
+      "status": "supported",
+      "evidence": "KFOR und das Selbstverständnis der NATO — Beurteile die Rolle der NATO im Kosovo anhand von Sicherheit und politischer Akzeptanz. Compare current reporting with the institutional account."
+    },
+    {
+      "track": "eA",
+      "lb": "5",
+      "section": "PuG13 Lernbereich 5: Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren",
+      "position": 6,
+      "competence": "setzen sich ausgehend von einem konkreten NATO-Einsatz mit aktuellen Entwicklungen der internationalen Kooperation in der Sicherheitspolitik sowie mit Aufbau und Zielen der NATO auseinander, um sich ein differenziertes Urteil über deren Selbstverständnis und Rolle als Akteur in der internationalen Politik zu bilden.",
+      "lessons": [
+        "pg13-nato"
+      ],
+      "status": "supported",
+      "evidence": "KFOR und das Selbstverständnis der NATO — Beurteile die Rolle der NATO im Kosovo anhand von Sicherheit und politischer Akzeptanz. Compare current reporting with the institutional account."
+    },
+    {
+      "track": "gA",
+      "lb": "4",
+      "section": "PuG13 Lernbereich 4: Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren",
+      "position": 6,
+      "competence": "erarbeiten wesentliche Kennzeichen des Völkerrechts und begreifen dessen Einfluss auf internationale Beziehungen, um Chancen und Hemmnisse internationaler Kooperation zu diskutieren.",
+      "lessons": [
+        "pg13-voelkerrecht"
+      ],
+      "status": "implemented",
+      "evidence": "Wie bindet Recht souveräne Staaten? — Beurteile, ob eine schwer durchsetzbare Flussvereinbarung wertlos ist. The workshop and writing rubric support independent practice."
+    },
+    {
+      "track": "eA",
+      "lb": "5",
+      "section": "PuG13 Lernbereich 5: Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren",
+      "position": 7,
+      "competence": "erarbeiten wesentliche Kennzeichen des Völkerrechts und begreifen dessen Einfluss auf internationale Beziehungen, um Chancen und Hemmnisse internationaler Kooperation zu diskutieren.",
+      "lessons": [
+        "pg13-voelkerrecht"
+      ],
+      "status": "implemented",
+      "evidence": "Wie bindet Recht souveräne Staaten? — Beurteile, ob eine schwer durchsetzbare Flussvereinbarung wertlos ist. The workshop and writing rubric support independent practice."
+    },
+    {
+      "track": "gA",
+      "lb": "4",
+      "section": "PuG13 Lernbereich 4: Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren",
+      "position": 7,
+      "competence": "vollziehen zentrale völkerrechtliche Entwicklungen im Bereich der Menschenrechte und der Kriegsführung nach, um diese grafisch (z. B. in Form einer Infografik oder einer digitalen Pinnwand) zu präsentieren und das Bemühen um international verbindliche Regelungen als eine Konfliktlösungsstrategie zu reflektieren.",
+      "lessons": [
+        "pg13-schutzrecht"
+      ],
+      "status": "supported",
+      "evidence": "Drei Entwicklungslinien des internationalen Schutzes — Gestalte einen Zeitstrahl mit zwei Spuren und erläutere eine Grenze rechtlicher Konfliktlösung. Create and present an original timeline."
+    },
+    {
+      "track": "eA",
+      "lb": "5",
+      "section": "PuG13 Lernbereich 5: Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren",
+      "position": 8,
+      "competence": "vollziehen zentrale völkerrechtliche Entwicklungen in den Bereichen Menschenrechte und Kriegsführung nach, um diese grafisch (z. B. in Form einer Infografik oder einer digitalen Pinnwand) zu präsentieren und das Bemühen um international verbindliche Regelungen als eine Konfliktlösungsstrategie zu reflektieren.",
+      "lessons": [
+        "pg13-schutzrecht"
+      ],
+      "status": "supported",
+      "evidence": "Drei Entwicklungslinien des internationalen Schutzes — Gestalte einen Zeitstrahl mit zwei Spuren und erläutere eine Grenze rechtlicher Konfliktlösung. Create and present an original timeline."
+    },
+    {
+      "track": "eA",
+      "lb": "5",
+      "section": "PuG13 Lernbereich 5: Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren",
+      "position": 9,
+      "competence": "untersuchen Merkmale und Auswirkungen zunehmender Privatisierung und Kommerzialisierung von Akteuren im Rahmen militärischer Interventionen, um staatliche und völkerrechtliche Kontroll- und Regulierungsmöglichkeiten zu diskutieren.",
+      "lessons": [
+        "pg13-privat"
+      ],
+      "status": "implemented",
+      "evidence": "Wenn Staaten Aufgaben auslagern — Bewerte eine öffentliche Berichtspflicht für private Dienstleister in Krisenregionen. The workshop and writing rubric support independent practice."
+    },
+    {
+      "track": "gA",
+      "lb": "4",
+      "section": "PuG13 Lernbereich 4: Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren",
+      "position": 8,
+      "competence": "untersuchen den Internationalen Strafgerichtshof als Beispiel einer völkerrechtlichen Institution, um die Bedeutung seiner Rechtsetzung vor dem Hintergrund nationaler Souveränität zu beurteilen und dessen Einsatz für Menschenrechte wertzuschätzen.",
+      "lessons": [
+        "pg13-istgh"
+      ],
+      "status": "implemented",
+      "evidence": "Wann darf der Internationale Strafgerichtshof handeln? — Ein Staat eröffnet nur zum Schein ein Verfahren. Beurteile den Einwand nationaler Souveränität. The workshop and writing rubric support independent practice."
+    },
+    {
+      "track": "eA",
+      "lb": "5",
+      "section": "PuG13 Lernbereich 5: Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren",
+      "position": 10,
+      "competence": "untersuchen den Internationalen Strafgerichtshof als Beispiel einer völkerrechtlichen Institution, um die Bedeutung seiner Rechtsetzung vor dem Hintergrund nationaler Souveränität zu beurteilen und dessen Einsatz für Menschenrechte wertzuschätzen.",
+      "lessons": [
+        "pg13-istgh"
+      ],
+      "status": "implemented",
+      "evidence": "Wann darf der Internationale Strafgerichtshof handeln? — Ein Staat eröffnet nur zum Schein ein Verfahren. Beurteile den Einwand nationaler Souveränität. The workshop and writing rubric support independent practice."
+    },
+    {
+      "track": "eA",
+      "lb": "5",
+      "section": "PuG13 Lernbereich 5: Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren",
+      "position": 11,
+      "competence": "befassen sich an einem konkreten Beispiel mit dem Missbrauch von Kindern in kriegerischen Auseinandersetzungen (z. B. als Kindersoldaten oder zu Propagandazwecken), um Möglichkeiten zu deren Schutz zu reflektieren.",
+      "lessons": [
+        "pg13-kinder"
+      ],
+      "status": "implemented",
+      "evidence": "Nach der Freilassung zurück in die Schule — Bewerte die Idee, mit erkennbaren Porträts zurückgekehrter Kinder um Spenden zu werben. The workshop and writing rubric support independent practice."
+    },
+    {
+      "track": "eA",
+      "lb": "5",
+      "section": "PuG13 Lernbereich 5: Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren",
+      "position": 12,
+      "competence": "gestalten ein Projekt zu Chancen und Hemmnissen internationaler Kooperation am Beispiel eines aktuellen Konflikts (ggf. unter Einbeziehung von außerschulischen Expertinnen oder Experten) und präsentieren ihre Ergebnisse im schulischen Rahmen.",
+      "lessons": [
+        "pg13-projekt"
+      ],
+      "status": "supported",
+      "evidence": "Projektwerkstatt für eine Konfliktkonferenz — Formuliere für eure Präsentation eine Empfehlung mit Einwand und überprüfbarem Erfolgskriterium. Research and present a current case as a group."
+    }
+  ]
+}
