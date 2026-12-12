@@ -1,0 +1,406 @@
+{
+  "curriculum": {
+    "T": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/12/physik/t",
+    "ABU": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/12/physik/abu"
+  },
+  "checked": "2026-12-12",
+  "curriculum_sha256": {
+    "T": "914414ff9661b2a2d5aa8ca25b681454075cff08a4a3bd4907480452331b6e44",
+    "ABU": "0b168127da1800802ae994917fd1b7769dc2dc0550407c55d2a4ab811cfbb6dd"
+  },
+  "areas": [
+    {
+      "track": "T",
+      "lb": 1,
+      "title": "Kreisbewegung",
+      "hours": 20,
+      "anchor": "125405"
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "title": "Mechanische Schwingungen und Wellen",
+      "hours": 55,
+      "anchor": "125397"
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "title": "Klassische Felder",
+      "hours": 40,
+      "anchor": "125409"
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "title": "Elektromagnetische Induktion",
+      "hours": 25,
+      "anchor": "125412"
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "title": "Wärme als Energieform",
+      "hours": 40,
+      "anchor": "125639"
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "title": "Dynamik von Flüssigkeiten und Gasen",
+      "hours": 16,
+      "anchor": "125631"
+    }
+  ],
+  "rows": [
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "führen Drehbewegungen von Körpern aus ihrer Alltagserfahrung (z. B. Windrad, Karussell, Datenträger) auf Kreisbewegungen punktförmiger Körper mit konstanter Winkelgeschwindigkeit zurück. Sie verwenden die Größen Umlaufdauer, Frequenz, Bahnradius, Drehwinkel, Bahn‑ und Winkelgeschwindigkeit sowie Zusammenhänge zwischen diesen Größen zur quantitativen Beschreibung dieser Bewegungen und erklären ihre Dynamik mithilfe der Zentripetalbeschleunigung bzw. der Zentripetalkraft.",
+      "lessons": [
+        "kb-umlauf",
+        "kb-radial"
+      ],
+      "status": "implemented",
+      "evidence": "Angular coordinate, tangent velocity and conversions."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "zeigen durch die Auswertung von Messreihen die Zusammenhänge zwischen den Größen Radialbeschleunigung, Radialkraft, Winkelgeschwindigkeit und Radius auf. Dabei formulieren sie mathematische Zusammenhänge unter Verwendung der Newton'schen Gesetze.",
+      "lessons": [
+        "kb-radial"
+      ],
+      "status": "implemented",
+      "evidence": "Compare the quadratic model and its linearised plot, then infer a slope from a measurement pair."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "beschreiben Bewegungen von Körpern aus dem Bereich des Straßenverkehrs als Kreisbewegungen mit konstanten Winkelgeschwindigkeiten und ermitteln die Kräfte, die an einem Körper angreifen und in ihrer Summe als Zentripetalkraft wirken. Auf Grundlage dieser Analysen und geeigneter berechneter Werte hinterfragen und beurteilen sie die Notwendigkeit von Geschwindigkeitsbegrenzungen im Straßenverkehr und Kurvenüberhöhungen.",
+      "lessons": [
+        "kb-kurve"
+      ],
+      "status": "implemented",
+      "evidence": "Compare flat and banked roads and judge the available lateral force."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "modellieren mithilfe des Gravitationsgesetzes von Newton die Bewegung von natürlichen und künstlichen Himmelskörpern (Satelliten) als Kreisbewegung mit konstanter Winkelgeschwindigkeit. Sie beurteilen die Einsatzmöglichkeiten von Satelliten, z. B. Nachrichtenübertragung, Navigation, Wetterbeobachtung, Kartografie.",
+      "lessons": [
+        "kb-orbit"
+      ],
+      "status": "implemented",
+      "evidence": "Calculate circular orbits and compare satellite applications."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "beschreiben Schwingungen mit den physikalischen Größen Amplitude, Periodendauer sowie Frequenz und bestimmen diese Größen in selbst geplanten und durchgeführten Experimenten unter Verwendung eines geeigneten Messverfahrens, z. B. digitale Videoanalyse, Bewegungssensor.",
+      "lessons": [
+        "sw-messen"
+      ],
+      "status": "supported",
+      "evidence": "The measurement model and recording sheet prepare a learner-designed experiment. Sensor operation, data acquisition and repetition happen in class."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "modellieren unter Berücksichtigung der Anfangsbedingungen die zeitliche Entwicklung von Orts‑, Geschwindigkeits‑ und Beschleunigungskoordinaten harmonisch schwingender Körper mit trigonometrischen Funktionen. Sie verwenden für die Beschreibung harmonischer Schwingungen auch Zeigerdiagramme.",
+      "lessons": [
+        "sw-phase"
+      ],
+      "status": "implemented",
+      "evidence": "Link a rotating phase vector to timed displacement, velocity and acceleration."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "identifizieren bei schwingenden Systemen diejenigen Größen, von denen die Periodendauer abhängt und ermitteln mithilfe gezielter grafischer Auswertungen die auftretenden funktionalen Zusammenhänge.",
+      "lessons": [
+        "sw-pendel"
+      ],
+      "status": "implemented",
+      "evidence": "Compare linearised diagrams and identify the dependence of period on pendulum parameters."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "ermitteln bei periodischen Bewegungen die rücktreibende Kraft (Rückstellkraft) und begründen beim Vorliegen eines linearen Kraftgesetzes, dass es sich bei der betrachteten Bewegung um eine harmonische Schwingung handelt, z. B. Federschwerependel, Fadenpendel, Flüssigkeitspendel. Sie identifizieren die Richtgröße harmonischer Schwingungen und stellen Zusammenhänge zwischen dieser und anderen charakteristischen Schwingungsgrößen (Eigenfrequenz, Periodendauer, Schwingungsenergie, Amplitude, Masse) her.",
+      "lessons": [
+        "sw-pendel"
+      ],
+      "status": "implemented",
+      "evidence": "Establish the restoring law for springs, short-angle pendulums and U-tubes."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "erklären die bei Schwingungen ablaufenden Energieumwandlungen und stellen die schwingungsrelevanten Energieformen sowie die gesamte Schwingungsenergie in Abhängigkeit von der Zeit und der Elongation grafisch dar. Auf Grundlage des Energieerhaltungsprinzips führen sie quantitative Energiebetrachtungen durch und erklären qualitativ Dämpfungseffekte, z. B. bei Schwingungsdämpfern.",
+      "lessons": [
+        "sw-energie"
+      ],
+      "status": "implemented",
+      "evidence": "Follow energy exchange and infer the effect of damping."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "beschreiben die Entstehung und das Ausbreitungsverhalten von Longitudinal‑ und Transversalwellen. Sie veranschaulichen grafisch die Phasenlagen zu bestimmten Zeitpunkten und treffen quantitative Vorhersagen über das räumliche Fortschreiten der Welle sowie über das Schwingungsverhalten an einem festen Ort. Dabei nutzen sie Zeigerdiagramme und die Gleichung einer fortschreitenden linearen Welle.",
+      "lessons": [
+        "sw-welle"
+      ],
+      "status": "implemented",
+      "evidence": "Compare snapshots with the propagation of one phase."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "prognostizieren den Einfluss von Hindernissen auf das Phänomen der Beugung einer ebenen Wellenfront. Bei einem Einfachspalt verschiedener Breite nutzen sie dafür das Huygens'sche Prinzip sowie das Superpositionsprinzip und stellen anhand von Simulationen oder auch Experimenten einen qualitativen Zusammenhang zwischen der Veränderung der ebenen Wellenfront und der Spaltbreite her.",
+      "lessons": [
+        "sw-beugung"
+      ],
+      "status": "implemented",
+      "evidence": "Vary slit width and explain the fronts qualitatively."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "führen quantitative Betrachtungen zu Interferenzexperimenten durch. Bei Doppelspaltversuchen bzw. zwei kohärent schwingenden Erregern entscheiden sie durch Rechnung, auch mithilfe von Zeigerdiagrammen, an welchen Orten Interferenzmaxima und Interferenzminima bestimmter Ordnung auftreten. Bei zwei entgegenlaufenden Wellenzügen stellen sie einen Zusammenhang zwischen der Lage von Knoten und Bäuchen bei der resultierenden stehenden Welle und der Wellenlänge der Wellenzüge her.",
+      "lessons": [
+        "sw-interferenz",
+        "sw-resonator"
+      ],
+      "status": "implemented",
+      "evidence": "Use path difference and phase vectors, then relate node distance to wavelength."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "erklären qualitativ das Phänomen der Resonanz schwingungsfähiger Körper bei diskreten Frequenzwerten anhand von Experimenten oder Animationen und beurteilen Maßnahmen, um Resonanzeffekte bei Alltagsphänomenen zu beeinflussen, z. B. Funktionsweise von Musikinstrumenten, Vibrationen bei Fahrzeugen oder Maschinen.",
+      "lessons": [
+        "sw-resonator"
+      ],
+      "status": "implemented",
+      "evidence": "Explain resonance and identify ways of changing the response."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "erläutern für den Fall eindimensionaler Eigenschwingungen das Zustandekommen von Resonanzschwingungen durch die mathematische Betrachtung der Phasenausbreitung. Dabei unterscheiden sie Reflexionen am festen und losen Ende und stellen einen quantitativen Zusammenhang zwischen den Abmessungen eindimensionaler Resonatoren und möglichen Eigenfrequenzen her, um beispielsweise die Tonerzeugung in Orgelpfeifen nachzuvollziehen.",
+      "lessons": [
+        "sw-resonator"
+      ],
+      "status": "implemented",
+      "evidence": "Use reflection phases and boundary conditions to calculate pipe modes."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "fertigen für klassische Felder auf Grundlage experimenteller Befunde oder auch unter Einsatz geeigneter Computersoftware aussagekräftige Feldlinienbilder an. Im Falle von Quellenfeldern verwenden sie dazu insbesondere das ihnen vertraute Superpositionsprinzip. Auf Basis der gewonnenen Feldlinienbilder treffen sie fundierte qualitative Aussagen über spezifische Eigenschaften der analysierten Felder, insbesondere Homogenität und Symmetrie.",
+      "lessons": [
+        "fe-feldlinien",
+        "fe-coulomb",
+        "fe-magnet"
+      ],
+      "status": "implemented",
+      "evidence": "Construct and interpret field pictures using local directions and superposition."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "berechnen ausgehend von einer allgemeinen Feldstärkedefinition die elektrische Feldstärke bzw. die magnetische Flussdichte in einem Raumpunkt im Feld mithilfe der Kraftwirkung auf eine Probeladung bzw. einen stromdurchflossenen Leiter.",
+      "lessons": [
+        "fe-coulomb",
+        "fe-magnet"
+      ],
+      "status": "implemented",
+      "evidence": "Calculate field strength or flux density from electric or magnetic force."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "gewinnen im Falle von homogenen klassischen Quellfeldern aus den Größen Lageenergie und Kraft die funktionalen Abhängigkeiten der feldbeschreibenden Größen Potenzial und Feldstärke. Dazu gehen sie mit den entsprechenden mathematischen Zusammenhängen sicher um.",
+      "lessons": [
+        "fe-potenzial"
+      ],
+      "status": "implemented",
+      "evidence": "Use work and potential difference in a uniform field."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "modellieren den Bewegungsablauf makroskopischer, elektrisch geladener Körper im homogenen elektrostatischen Feld. Dazu setzen sie gezielt ihnen vertraute Prinzipien wie etwa den Energieerhaltungssatz, die Newton'schen Gesetze oder auch die ungestörte Überlagerung von Bewegungen und Arbeitsweisen wie das Erstellen von Kräfteplänen ein.",
+      "lessons": [
+        "fe-bewegung"
+      ],
+      "status": "implemented",
+      "evidence": "Apply Newton’s law and independent component motions to a charged macroscopic body."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "berechnen relevante Größen (Kapazität, Ladung und Energieinhalt von Kondensatoren mit und ohne Dielektrika), um die Dimensionierung von Kondensatoren für vorgegebene Einsatzbereiche als Ladungs‑ oder Energiespeicher abzuschätzen. Dabei berücksichtigen sie verschiedene Bauformen von Kondensatoren, z. B. Drehkondensatoren, Elektrolytkondensatoren, Superkondensatoren.",
+      "lessons": [
+        "fe-kondensator"
+      ],
+      "status": "implemented",
+      "evidence": "Compare capacitor constructions and calculate energy, charge and capacitance."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "planen Experimente zum Kondensator (z. B. Bestimmung der Entladekurve), und führen diese mit dem Ziel durch, signifikante Größen wie Kapazität, Ladung und Energieinhalt unter sicherer Verwendung elektronischer Messgeräte zu ermitteln (auch indirekt).",
+      "lessons": [
+        "fe-entladung"
+      ],
+      "status": "supported",
+      "evidence": "The lesson prepares a circuit and evaluates a simulated discharge. Learners assemble and operate instruments with their teacher."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "ermitteln aus vorgegebenen und experimentell gewonnenen t‑Φ‑Diagrammen den zeitlichen Verlauf der Induktionsspannung. Sie nutzen dabei das Induktionsgesetz und ihre mathematischen Kenntnisse hinsichtlich der Differenzialrechnung.",
+      "lessons": [
+        "in-fluss",
+        "in-generator"
+      ],
+      "status": "implemented",
+      "evidence": "Derive signed voltage from the slope of flux and compare phase curves."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "berechnen Induktionsspannungen mit dem Induktionsgesetz für die Sonderfälle einer zeitlich konstanten magnetischen Flussdichte bzw. einer zeitlich konstanten, vom Magnetfeld durchsetzten Fläche, um die Erzeugung von Spannungen in technisch anwendbaren Größenordnungen zu realisieren.",
+      "lessons": [
+        "in-fluss",
+        "in-generator"
+      ],
+      "status": "implemented",
+      "evidence": "Compare changes in field, area and orientation and calculate the resulting voltage."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "beschreiben für Stromkreise, die eine Spule enthalten, den zeitlichen Verlauf von Spannungen und Stromstärken beim Ein‑ und Ausschalten qualitativ und beurteilen bei technischen Anwendungen Nutzen und Risiken hoher Induktionsspannungen bei Ausschaltvorgängen unter Einbeziehung des Energieinhaltes des Magnetfeldes einer Spule. Bei Einschaltvorgängen ermitteln sie unter Verwendung des Induktionsgesetzes Induktivitäten und Leitungswiderstände realer Spulen.",
+      "lessons": [
+        "in-spule"
+      ],
+      "status": "implemented",
+      "evidence": "Use initial slope and steady current to infer inductance and resistance and explain switching effects."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "unterscheiden die Größen Druck, Volumen, Temperatur und Wärmemenge mit fachsprachlich korrekten Formulierungen, die sie von alltagssprachlichen bewusst trennen. Sie führen dabei einfache Einheitenumrechnungen durch.",
+      "lessons": [
+        "wa-groessen"
+      ],
+      "status": "implemented",
+      "evidence": "Classify state and process variables and convert units."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "ermitteln Mischtemperaturen experimentell, überprüfen ihre gewonnenen Ergebnisse mithilfe des Energieerhaltungssatzes und berücksichtigen neben unterschiedlichen spezifischen Wärmekapazitäten auch Phasenübergänge.",
+      "lessons": [
+        "wa-mischung"
+      ],
+      "status": "supported",
+      "evidence": "The lesson balances energy for mixing and melting. Learners measure their own mixture and compare it with the prediction in class."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "werten experimentell gewonnene Messwerte zur Bestimmung der Abhängigkeiten zwischen den Größen Volumen, Druck und Temperatur aus, stellen diese grafisch dar und entwickeln daraus unter Anleitung die allgemeine Gasgleichung. Sie interpretieren die experimentell gefundenen Zusammenhänge anhand einer Modellvorstellung für ideale Gase.",
+      "lessons": [
+        "wa-gas"
+      ],
+      "status": "supported",
+      "evidence": "The gas model and notebook prepare separate measurement series. Learners collect the data in class."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "berechnen mithilfe der allgemeinen Gasgleichung für ideale Gase die Größen Druck, Temperatur und Volumen, um Beobachtungen aus ihrem Erfahrungsbereich zu erklären, z. B. abgedichteter Kühlschrank, aufsteigende Luftbläschen im Aquarium, Temperaturabhängigkeit des Luftdrucks in Reifen.",
+      "lessons": [
+        "wa-gas",
+        "wa-anwendung"
+      ],
+      "status": "implemented",
+      "evidence": "Apply gas laws to a rigid vessel, tyre and air bubble."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "bestimmen bei Kreisprozessen die Maßzahl des Flächeninhaltes der eingeschlossenen Fläche in einem Volumen-Druck-Diagramm, um diese als den Wert der verrichteten mechanischen Arbeit an oder von einem idealen Gas zu interpretieren.",
+      "lessons": [
+        "wa-kreisprozess"
+      ],
+      "status": "implemented",
+      "evidence": "Interpret oriented cycle area as net mechanical work."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "beurteilen die Auswirkungen von Druck und Temperaturveränderungen auf den Wirkungsgrad realer Prozesse, um damit auch die Qualität von Energieumwandlungen in solchen realen Prozessen mithilfe des Wirkungsgrades zu bewerten.",
+      "lessons": [
+        "wa-kreisprozess"
+      ],
+      "status": "implemented",
+      "evidence": "Compare efficiency under changes in pressure, temperature and heat input."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "präsentieren adressatengerecht und unter Anwendung der Fachsprache Möglichkeiten, den Wärmetransport zu beeinflussen. Hierzu werten sie vorbereitete Quellen zur Wärmeleitung in Natur und Technik aus, z. B. Abkühlkurven bei thermisch isolierten und nicht isolierten Systemen.",
+      "lessons": [
+        "wa-daemmung"
+      ],
+      "status": "supported",
+      "evidence": "The app supplies cooling curves and a comparison task. Presenting the source analysis to an audience happens in class."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "competence": "beschreiben die Abhängigkeit der Strömungsgeschwindigkeiten von Flüssigkeiten und Gasen vom Querschnitt der Durchflussbegrenzung sprachlich und mathematisch, um mit den Ergebnissen die Auswirkungen einer Querschnittsveränderung auf das Strömungsverhalten an Praxisbeispielen zu erläutern. Sie unterscheiden zwischen laminaren und turbulenten Strömungen und erklären die Entstehung von Wirbeln.",
+      "lessons": [
+        "fl-kontinuitaet"
+      ],
+      "status": "implemented",
+      "evidence": "Describe continuity, identify flow regimes and explain separation and vortices."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "competence": "leiten unter Rückgriff auf bekannte Gesetzmäßigkeiten aus der Mechanik das Strömungsgesetz von Bernoulli her und entwickeln daraus die Größe Staudruck.",
+      "lessons": [
+        "fl-bernoulli"
+      ],
+      "status": "implemented",
+      "evidence": "Derive Bernoulli from pressure work and recognise dynamic pressure."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "competence": "erläutern Erscheinungen und Anwendungen, insbesondere das Abdecken eines Hausdaches, die Messung von Strömungsgeschwindigkeiten und das hydrodynamische Paradoxon mithilfe der Kontinuitätsgleichung und dem Gesetz von Bernoulli.",
+      "lessons": [
+        "fl-anwendung"
+      ],
+      "status": "implemented",
+      "evidence": "Compare pressure in a constriction, stagnation probes and the loading of a roof."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "competence": "erklären die Entstehung der Geschwindigkeitsverteilung bei strömenden Medien in Durchflussrohren mithilfe der inneren Reibung und Viskosität, um Rohrquerschnittsfläche und Durchflussrate passend aufeinander abzustimmen.",
+      "lessons": [
+        "fl-viskos"
+      ],
+      "status": "implemented",
+      "evidence": "Read a laminar profile and infer flow from area and average speed."
+    }
+  ],
+  "optional_lessons": []
+}

@@ -1,0 +1,358 @@
+[
+  {
+    "id": "kb-umlauf",
+    "stages": {
+      "T": "kb"
+    },
+    "title": "Umlauf, Winkel und Bahn",
+    "period": "Ph12 LB 1 (T) · Kreisbewegung",
+    "intro": "Lies an einer rotierenden Scheibe ab, wie Winkel und zurückgelegter Bogen zusammenhängen.",
+    "paragraphs": [
+      "Ein Punkt auf der Scheibe bewegt sich auf einem Kreis. Seine Geschwindigkeit zeigt in jedem Moment tangential zur Bahn. Der Ortsvektor zeigt vom Mittelpunkt zum Punkt.",
+      "Nach einer Umlaufdauer T ist der Winkel um 2π gewachsen. Die Frequenz f zählt Umdrehungen pro Sekunde. Alle Punkte derselben starren Scheibe haben dieselbe Winkelgeschwindigkeit ω.",
+      "Beispiel. Eine Scheibe dreht sich zweimal pro Sekunde. Bei r = 0,25 m ergibt sich ω = 4π rad/s und v = π m/s."
+    ],
+    "takeaway": "Bei gleicher Winkelgeschwindigkeit wächst das Bahntempo proportional mit dem Radius.",
+    "formulas": [
+      "f = 1/T",
+      "ω = 2πf",
+      "s = r · φ (φ im Bogenmaß)",
+      "v = ωr"
+    ],
+    "sourceIds": [
+      "lp-kb"
+    ],
+    "quiz": {
+      "question": "Zwei Markierungen sitzen auf derselben starren Scheibe. Welche hat das größere Bahntempo?",
+      "answer": "Die weiter außen liegende Markierung.",
+      "wrong": [
+        "Die weiter innen liegende Markierung.",
+        "Beide haben dasselbe Bahntempo."
+      ],
+      "explanation": "Beide drehen um denselben Winkel, außen ist der Kreisbogen länger."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Gleich oder Vom Radius abhängig?",
+      "instruction": "Ordne die Beobachtungen zu und prüfe deine Begründung.",
+      "categories": [
+        "Gleich",
+        "Vom Radius abhängig"
+      ],
+      "entries": [
+        {
+          "text": "Umlaufdauer",
+          "target": 0,
+          "feedback": "Die Scheibe dreht sich als Ganzes."
+        },
+        {
+          "text": "Länge des Bogens bei einer halben Drehung",
+          "target": 1,
+          "feedback": "Der Bogen ist πr."
+        },
+        {
+          "text": "Frequenz",
+          "target": 0,
+          "feedback": "Beide Punkte brauchen gleich lange pro Umlauf."
+        }
+      ],
+      "conclusion": "Bei gleicher Winkelgeschwindigkeit wächst das Bahntempo proportional mit dem Radius."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Nutze dieses Beispiel: Zwei Punkte rotieren auf einer Scheibe mit f = 3 Hz. B ist doppelt so weit außen wie A. Vergleiche Frequenz, Winkelgeschwindigkeit und Bahntempo.",
+        "hints": [
+          "Zeichne die Kreisbögen einer Umdrehung ein.",
+          "Benenne die Bedingung, unter der das Modell gilt."
+        ],
+        "model": "Beide Punkte haben 3 Hz und ω = 6π rad/s. Das Bahntempo von B ist doppelt so groß, weil v = ωr gilt.",
+        "criteria": [
+          "Gleiche Frequenz",
+          "Gleiche Winkelgeschwindigkeit",
+          "Doppeltes Bahntempo"
+        ]
+      },
+      "2": {
+        "prompt": "Zwei Punkte rotieren auf einer Scheibe mit f = 3 Hz. B ist doppelt so weit außen wie A. Vergleiche Frequenz, Winkelgeschwindigkeit und Bahntempo.",
+        "hints": [
+          "Zeichne die Kreisbögen einer Umdrehung ein.",
+          "Überprüfe, welche Größen sich gegenüber dem Beispiel verändert haben."
+        ],
+        "model": "Beide Punkte haben 3 Hz und ω = 6π rad/s. Das Bahntempo von B ist doppelt so groß, weil v = ωr gilt.",
+        "criteria": [
+          "Gleiche Frequenz",
+          "Gleiche Winkelgeschwindigkeit",
+          "Doppeltes Bahntempo"
+        ]
+      }
+    },
+    "model": "kb-umlauf",
+    "calculation": "kb-umlauf"
+  },
+  {
+    "id": "kb-radial",
+    "stages": {
+      "T": "kb"
+    },
+    "title": "Radialkraft und Messreihen",
+    "period": "Ph12 LB 1 (T) · Kreisbewegung",
+    "intro": "Verknüpfe die Richtung der Kraft mit der Änderung der Geschwindigkeit.",
+    "paragraphs": [
+      "Bei gleichförmiger Kreisbewegung bleibt der Geschwindigkeitsbetrag gleich. Weil die Richtung wechselt, zeigt die Beschleunigung zum Mittelpunkt. Die Zentripetalkraft ist die nach innen gerichtete Resultierende aller Kräfte.",
+      "Halte Masse und Radius fest und trage F gegen ω² auf. Die Steigung ist mr. Für konstantes ω und m ergibt F gegen r eine Ursprungsgerade. Berücksichtige bei realen Messreihen die Streuung.",
+      "Beispiel. Bei r = 0,5 m, m = 0,2 kg und ω = 4 rad/s folgt a = 8 m/s² und F = 1,6 N."
+    ],
+    "takeaway": "Bei konstantem Radius vervierfacht doppeltes ω die notwendige Radialkraft.",
+    "formulas": [
+      "aᵣ = ω²r = v²/r",
+      "Fᵣ = maᵣ"
+    ],
+    "sourceIds": [
+      "lp-kb"
+    ],
+    "quiz": {
+      "question": "Wodurch entsteht die Zentripetalkraft?",
+      "answer": "Durch die radiale Resultierende der tatsächlich wirkenden Kräfte.",
+      "wrong": [
+        "Durch eine zusätzliche Kraft, die nur bei Kreisbewegung entsteht.",
+        "Durch die tangentiale Beschleunigung."
+      ],
+      "explanation": "Die reale Kraft kann zum Beispiel die Seilkraft oder die Haftkraft sein."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Radial nach innen oder Tangential?",
+      "instruction": "Ordne die Beobachtungen zu und prüfe deine Begründung.",
+      "categories": [
+        "Radial nach innen",
+        "Tangential"
+      ],
+      "entries": [
+        {
+          "text": "Geschwindigkeit beim Loslassen einer Schnur",
+          "target": 1,
+          "feedback": "Im Moment des Loslassens behält der Körper seine Geschwindigkeit."
+        },
+        {
+          "text": "Seilkraft einer waagerecht kreisenden Masse",
+          "target": 0,
+          "feedback": "Die Schnur zieht zum Zentrum."
+        },
+        {
+          "text": "Beschleunigung bei konstantem Bahntempo",
+          "target": 0,
+          "feedback": "Nur die Richtung der Geschwindigkeit ändert sich."
+        }
+      ],
+      "conclusion": "Bei konstantem Radius vervierfacht doppeltes ω die notwendige Radialkraft."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Nutze dieses Beispiel: Bei festem Radius und gleicher Masse liefert eine Messung 1 N bei 2 rad/s und 4 N bei 4 rad/s. Welche Achsen ergeben eine Ursprungsgerade und was bedeutet ihre Steigung?",
+        "hints": [
+          "Vergleiche das Verhältnis der Kräfte mit dem Verhältnis der quadrierten Winkelgeschwindigkeiten.",
+          "Benenne die Bedingung, unter der das Modell gilt."
+        ],
+        "model": "Trage F gegen ω² auf. Die Steigung 0,25 kg·m ist das Produkt aus Masse und Radius.",
+        "criteria": [
+          "Quadrierte Winkelgeschwindigkeit",
+          "Kraft auf der Hochachse",
+          "Steigung mr"
+        ]
+      },
+      "2": {
+        "prompt": "Bei festem Radius und gleicher Masse liefert eine Messung 1 N bei 2 rad/s und 4 N bei 4 rad/s. Welche Achsen ergeben eine Ursprungsgerade und was bedeutet ihre Steigung?",
+        "hints": [
+          "Vergleiche das Verhältnis der Kräfte mit dem Verhältnis der quadrierten Winkelgeschwindigkeiten.",
+          "Überprüfe, welche Größen sich gegenüber dem Beispiel verändert haben."
+        ],
+        "model": "Trage F gegen ω² auf. Die Steigung 0,25 kg·m ist das Produkt aus Masse und Radius.",
+        "criteria": [
+          "Quadrierte Winkelgeschwindigkeit",
+          "Kraft auf der Hochachse",
+          "Steigung mr"
+        ]
+      }
+    },
+    "model": "kb-radial",
+    "calculation": "kb-radial"
+  },
+  {
+    "id": "kb-kurve",
+    "stages": {
+      "T": "kb"
+    },
+    "title": "Kurvenfahrt, Schräglage und Überhöhung",
+    "period": "Ph12 LB 1 (T) · Kreisbewegung",
+    "intro": "Untersuche, warum dieselbe Kurve bei höherer Geschwindigkeit mehr Seitenkraft verlangt.",
+    "paragraphs": [
+      "In der ebenen Kurve liefert Haftreibung die Seitenkraft. Ihre maximale Größe ist näherungsweise μₕmg. Regen kann den Haftreibungskoeffizienten senken. Ein Motorrad neigt sich so weit, dass die Resultierende aus Radial- und Vertikalkraft durch den Schwerpunkt geht.",
+      "Bei einer nach innen überhöhten Fahrbahn hat die Normalkraft eine horizontale Komponente. Bei der Auslegungsgeschwindigkeit liefert sie allein die Seitenkraft. Je nach Tempo kann zusätzlich Haftreibung hangauf- oder hangabwärts wirken.",
+      "Beispiel. Bei r = 40 m und v = 10 m/s brauchst du 2,5 m/s² nach innen. Der zugehörige reibungsfreie Neigungswinkel ist rund 14,3°."
+    ],
+    "takeaway": "Der Bedarf an Seitenkraft wächst quadratisch mit dem Tempo.",
+    "formulas": [
+      "Fᵣ = mv²/r",
+      "vₘₐₓ = √(μₕgr) (ebene Fahrbahn im Modell)",
+      "tan α = v²/(rg) (reibungsfreie Überhöhung)"
+    ],
+    "sourceIds": [
+      "lp-kb"
+    ],
+    "quiz": {
+      "question": "Warum hilft eine Überhöhung bei passendem Tempo?",
+      "answer": "Die Normalkraft hat eine Komponente zur Kurvenmitte.",
+      "wrong": [
+        "Das Gewicht wirkt dann waagerecht.",
+        "Der Radius verkleinert sich durch die Überhöhung."
+      ],
+      "explanation": "Die geneigte Fahrbahn drückt senkrecht zur Oberfläche."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Ebene Fahrbahn oder Überhöhung bei Auslegungstempo?",
+      "instruction": "Ordne die Beobachtungen zu und prüfe deine Begründung.",
+      "categories": [
+        "Ebene Fahrbahn",
+        "Überhöhung bei Auslegungstempo"
+      ],
+      "entries": [
+        {
+          "text": "Haftkraft übernimmt die Seitenführung",
+          "target": 0,
+          "feedback": "Ohne Neigung ist die Normalkraft senkrecht."
+        },
+        {
+          "text": "Normalkraft liefert die ganze Radialkraft",
+          "target": 1,
+          "feedback": "Ihre horizontale Komponente steht zur Verfügung."
+        },
+        {
+          "text": "Bei Regen sinkt die Reserve gegen Wegrutschen im ebenen Modell",
+          "target": 0,
+          "feedback": "Die maximal verfügbare Haftkraft sinkt."
+        }
+      ],
+      "conclusion": "Der Bedarf an Seitenkraft wächst quadratisch mit dem Tempo."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Nutze dieses Beispiel: Ein Auto verdoppelt in einer ebenen Kurve sein Tempo, während die Fahrbahn nass wird. Begründe, warum die bisherige Geschwindigkeitsgrenze im Modell keine unveränderte Reserve bietet.",
+        "hints": [
+          "Vergleiche Kraftbedarf und maximal verfügbare Haftkraft getrennt.",
+          "Benenne die Bedingung, unter der das Modell gilt."
+        ],
+        "model": "Die erforderliche Seitenkraft vervierfacht sich. Bei Nässe kann μₕ und damit die verfügbare Haftkraft sinken. Beide Effekte verringern die Reserve.",
+        "criteria": [
+          "Quadratische Abhängigkeit",
+          "Möglicher Rückgang der Haftkraft",
+          "Folge für die Reserve"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Auto verdoppelt in einer ebenen Kurve sein Tempo, während die Fahrbahn nass wird. Begründe, warum die bisherige Geschwindigkeitsgrenze im Modell keine unveränderte Reserve bietet.",
+        "hints": [
+          "Vergleiche Kraftbedarf und maximal verfügbare Haftkraft getrennt.",
+          "Überprüfe, welche Größen sich gegenüber dem Beispiel verändert haben."
+        ],
+        "model": "Die erforderliche Seitenkraft vervierfacht sich. Bei Nässe kann μₕ und damit die verfügbare Haftkraft sinken. Beide Effekte verringern die Reserve.",
+        "criteria": [
+          "Quadratische Abhängigkeit",
+          "Möglicher Rückgang der Haftkraft",
+          "Folge für die Reserve"
+        ]
+      }
+    },
+    "model": "kb-kurve",
+    "calculation": "kb-kurve"
+  },
+  {
+    "id": "kb-orbit",
+    "stages": {
+      "T": "kb"
+    },
+    "title": "Gravitation und Satellitenbahnen",
+    "period": "Ph12 LB 1 (T) · Kreisbewegung",
+    "intro": "Erkläre, warum ein Satellit trotz ständigen Fallens den Boden nicht erreicht.",
+    "paragraphs": [
+      "Bei einer Kreisbahn liefert die Gravitation die Radialkraft. Setzt du GMm/r² = mv²/r, kürzt sich die Satellitenmasse heraus. Der Radius r zählt vom Zentrum des Himmelskörpers.",
+      "Ein geostationärer Satellit umläuft die Erde in Rotationsrichtung über dem Äquator in knapp 24 Stunden. Er bleibt über derselben Stelle und eignet sich etwa für feste Kommunikationsantennen. Tiefe Bahnen erlauben kürzere Signalwege und detailreiche Beobachtung, brauchen für lückenlose Abdeckung aber mehrere Satelliten.",
+      "Beispiel. Mit GM ≈ 3,986 · 10¹⁴ m³/s² und r ≈ 42.164 km erhältst du v ≈ 3,07 km/s und T ≈ 23 h 56 min."
+    ],
+    "takeaway": "Bei weiter außen liegenden Kreisbahnen wird das Bahntempo kleiner und der Umlauf länger.",
+    "formulas": [
+      "Fᴳ = GMm/r²",
+      "v = √(GM/r)",
+      "T = 2πr/v"
+    ],
+    "sourceIds": [
+      "lp-kb"
+    ],
+    "quiz": {
+      "question": "Welche Bedingung gehört zu einer geostationären Bahn?",
+      "answer": "Kreisbahn über dem Äquator in Erdrotationsrichtung.",
+      "wrong": [
+        "Kreisbahn über den Polen mit gleicher Umlaufdauer.",
+        "Stillstand relativ zum Erdmittelpunkt."
+      ],
+      "explanation": "Nur über dem Äquator bleibt der Satellit bei passender Umlaufdauer über demselben Punkt."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Geostationär oder Tiefe Erdumlaufbahn?",
+      "instruction": "Ordne die Beobachtungen zu und prüfe deine Begründung.",
+      "categories": [
+        "Geostationär",
+        "Tiefe Erdumlaufbahn"
+      ],
+      "entries": [
+        {
+          "text": "Antenne kann dauerhaft in dieselbe Richtung zeigen",
+          "target": 0,
+          "feedback": "Der Satellit erscheint ortsfest."
+        },
+        {
+          "text": "Kürzerer Funkweg zum Boden",
+          "target": 1,
+          "feedback": "Der Abstand zur Erdoberfläche ist kleiner."
+        },
+        {
+          "text": "Gute zeitliche Beobachtung derselben Region",
+          "target": 0,
+          "feedback": "Der Blickpunkt ändert sich praktisch nicht."
+        }
+      ],
+      "conclusion": "Bei weiter außen liegenden Kreisbahnen wird das Bahntempo kleiner und der Umlauf länger."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Nutze dieses Beispiel: Für eine Veranstaltung soll eine fest ausgerichtete Antenne dauerhaft Daten empfangen. Begründe die geeignete Bahn und nenne einen Nachteil gegenüber einer tiefen Bahn.",
+        "hints": [
+          "Prüfe, welche Bahn aus Sicht der Antenne ortsfest ist.",
+          "Benenne die Bedingung, unter der das Modell gilt."
+        ],
+        "model": "Eine geostationäre Bahn hält den Satelliten scheinbar an derselben Stelle. Der größere Abstand erhöht die Signallaufzeit. Der Satellit muss sich über dem Äquator in Erdrotationsrichtung bewegen.",
+        "criteria": [
+          "Geostationäre Bahn",
+          "Bedingung und Begründung",
+          "Längerer Signalweg"
+        ]
+      },
+      "2": {
+        "prompt": "Für eine Veranstaltung soll eine fest ausgerichtete Antenne dauerhaft Daten empfangen. Begründe die geeignete Bahn und nenne einen Nachteil gegenüber einer tiefen Bahn.",
+        "hints": [
+          "Prüfe, welche Bahn aus Sicht der Antenne ortsfest ist.",
+          "Überprüfe, welche Größen sich gegenüber dem Beispiel verändert haben."
+        ],
+        "model": "Eine geostationäre Bahn hält den Satelliten scheinbar an derselben Stelle. Der größere Abstand erhöht die Signallaufzeit. Der Satellit muss sich über dem Äquator in Erdrotationsrichtung bewegen.",
+        "criteria": [
+          "Geostationäre Bahn",
+          "Bedingung und Begründung",
+          "Längerer Signalweg"
+        ]
+      }
+    },
+    "model": "kb-orbit",
+    "calculation": "kb-orbit"
+  }
+]
