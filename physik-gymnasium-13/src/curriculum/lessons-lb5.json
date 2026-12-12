@@ -1,0 +1,748 @@
+[
+  {
+    "id": "ex-polarisation",
+    "lb": 5,
+    "title": "Polarisation: Licht hinter zwei Filtern",
+    "period": "Ph13 · Lernbereich 5 · Experimentelles Arbeiten · nur eA",
+    "intro": "Wie hängt die Lichtintensität hinter zwei Polarisationsfiltern vom Winkel zwischen ihnen ab, und wo begegnet dir polarisiertes Licht?",
+    "tracks": [
+      "eA"
+    ],
+    "paragraphs": [
+      "Licht ist eine Transversalwelle (Wiederholung aus Ph12): Das elektrische Feld schwingt senkrecht zur Ausbreitungsrichtung. Ein Linearpolarisationsfilter lässt nur die Komponente durch, die parallel zu seiner Durchlassrichtung schwingt. Hinter dem ersten Filter ist das Licht linear polarisiert mit der Intensität I₀. Ein zweites Filter, um den Winkel α gedreht, lässt die Feldkomponente E₀ · cos α durch. Weil die Intensität proportional zum Quadrat der Feldstärke ist, gilt das Gesetz von Malus: I = I₀ · cos² α. Bei parallelen Filtern geht alles durch, bei gekreuzten nichts.",
+      "Im Schülerexperiment misst du I mit einem Lichtsensor in Schritten von 10° und vergleichst mit der Vorhersage. Plane dabei: Raum abdunkeln oder Dunkelwert messen und abziehen, Winkel sorgfältig ablesen, mehrfach messen. Ein Restwert bei 90° zeigt eine systematische Messabweichung durch nicht ideale Filter oder Streulicht, die Streuung der Wiederholungen eine Messunsicherheit. Polarisiertes Licht findest du in Natur und Technik: Licht des blauen Himmels senkrecht zur Sonnenrichtung ist teilweise polarisiert, Bienen orientieren sich daran; an Wasser- und Glasflächen reflektiertes Licht ist teilweise polarisiert, Polarisationsbrillen unterdrücken solche Blendung; Flüssigkristallbildschirme steuern die Helligkeit jedes Bildpunkts mit gedrehter Polarisation; Spannungsoptik macht Spannungen in durchsichtigen Bauteilen zwischen gekreuzten Filtern als Farbmuster sichtbar.",
+      "Beispiel: Hinter dem ersten Filter misst du I₀ = 400 lx. Ist das zweite Filter um α = 60° gedreht, erwartest du I = 400 lx · cos² 60° = 400 lx · 0,25 = 100 lx. Damit nur noch 10 % durchgehen, muss α = arccos(√0,10) = 71,6° betragen."
+    ],
+    "takeaway": "Hinter zwei Linearpolarisationsfiltern gilt das Gesetz von Malus I = I₀ · cos² α. Abweichungen bei gekreuzten Filtern zeigen systematische Messabweichungen; polarisiertes Licht nutzen Tiere und Techniken wie LCD und Polarisationsbrillen.",
+    "formulas": [
+      "I = I₀ · cos² α",
+      "Feldkomponente: E = E₀ · cos α",
+      "α = arccos(√(I / I₀))"
+    ],
+    "sourceIds": [
+      "lp-ea",
+      "os-polar",
+      "milq",
+      "qp-schule"
+    ],
+    "quiz": {
+      "question": "Wie groß ist die Intensität hinter dem zweiten Filter, wenn es um 45° gegen das erste gedreht ist?",
+      "answer": "Die Hälfte der Intensität hinter dem ersten Filter.",
+      "wrong": [
+        "Etwa 71 % der Intensität hinter dem ersten Filter.",
+        "Ein Viertel der Intensität hinter dem ersten Filter."
+      ],
+      "explanation": "cos² 45° = 0,5. Der Wert 0,71 = cos 45° gilt für die Feldstärke, nicht für die Intensität."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Wo ist das Licht polarisiert?",
+      "instruction": "Ordne jede Erscheinung zu.",
+      "categories": [
+        "Polarisation wird genutzt oder beobachtet",
+        "Keine Polarisation nötig"
+      ],
+      "entries": [
+        {
+          "text": "Polarisationsbrille gegen Blendung auf nassen Straßen",
+          "target": 0,
+          "feedback": "Reflektiertes Licht ist teilweise polarisiert."
+        },
+        {
+          "text": "Bildschirm eines Taschenrechners mit Flüssigkristallen",
+          "target": 0,
+          "feedback": "LCD arbeitet mit Polarisationsfiltern."
+        },
+        {
+          "text": "Orientierung von Bienen am Himmelslicht",
+          "target": 0,
+          "feedback": "Himmelslicht ist teilweise polarisiert."
+        },
+        {
+          "text": "Farbzerlegung von Licht im Prisma",
+          "target": 1,
+          "feedback": "Das ist Dispersion."
+        },
+        {
+          "text": "Spannungsoptik an einem Kunststofflineal",
+          "target": 0,
+          "feedback": "Farbmuster zwischen gekreuzten Filtern."
+        },
+        {
+          "text": "Brille gegen Kurzsichtigkeit",
+          "target": 1,
+          "feedback": "Brechung, keine Polarisation."
+        }
+      ],
+      "conclusion": "Polarisation begegnet dir überall dort, wo Licht reflektiert, gestreut oder gezielt gefiltert wird."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Plane das Schülerexperiment zur Intensität hinter zwei Polarisationsfiltern: Aufbau, Messschritte, Umgang mit Störlicht und Auswertung.",
+        "hints": [
+          "Welche Größe veränderst du, welche misst du?",
+          "Wie trennst du Störlicht vom Messsignal?"
+        ],
+        "model": "Aufbau: Lampe, erstes Filter, zweites drehbares Filter mit Winkelskala, Lichtsensor. Erst den Dunkelwert ohne Lampe messen. Dann α in 10°-Schritten von 0° bis 180° einstellen, je dreimal I messen und mitteln, Dunkelwert abziehen. Auswertung: I / I₀ gegen cos² α auftragen; eine Ursprungsgerade mit Steigung 1 bestätigt das Gesetz von Malus. Restwerte bei 90° als systematische Abweichung diskutieren.",
+        "criteria": [
+          "Aufbau mit allen Komponenten beschrieben",
+          "Messschritte mit Dunkelwert und Wiederholung",
+          "Auswertung durch Linearisierung und Diskussion der Abweichungen"
+        ]
+      },
+      "2": {
+        "prompt": "Erkläre, warum eine Polarisationsbrille Spiegelungen auf einer Wasserfläche dämpft, und gib an, wie ihre Durchlassrichtung orientiert sein muss. Nenne die Art der Quelle, die du zur Prüfung heranziehst.",
+        "hints": [
+          "Wie ist das an Wasser reflektierte Licht polarisiert?",
+          "Welche Quelle ist für diese Frage vertrauenswürdig?"
+        ],
+        "model": "An einer waagrechten Wasserfläche reflektiertes Licht schwingt überwiegend waagrecht. Eine Brille mit senkrechter Durchlassrichtung lässt diese Komponente kaum durch und dämpft die Spiegelung, während das übrige Licht teilweise durchkommt. Prüfen kann ich das mit einem Lehrbuch oder einer Seite eines Physik-Lehrbuchverlags und im eigenen Versuch: Die Spiegelung verschwindet beim Drehen der Brille um 90° fast und erscheint wieder.",
+        "criteria": [
+          "Polarisationsrichtung des Reflexes genannt",
+          "Orientierung der Durchlassrichtung begründet",
+          "Geeignete Quelle oder eigene Prüfung genannt"
+        ]
+      }
+    },
+    "model": "malus",
+    "calculation": "malus"
+  },
+  {
+    "id": "ex-lichtuebertragung",
+    "lb": 5,
+    "title": "Informationsübertragung mit Licht",
+    "period": "Ph13 · Lernbereich 5 · Experimentelles Arbeiten · nur eA",
+    "intro": "Wie bringt man ein Musiksignal auf einen Lichtstrahl, und wie überträgt man mehrere Signale gleichzeitig?",
+    "tracks": [
+      "eA"
+    ],
+    "paragraphs": [
+      "Beim Versuch zur Übertragung eines Audiosignals mit Licht speist man das Signal eines Abspielgeräts über eine Treiberschaltung in eine LED. Ein Gleichstrom I₀ legt den Arbeitspunkt fest; das Audiosignal überlagert ihn mit einem Wechselanteil ΔI. Die Helligkeit der LED schwankt dann im Takt der Musik: Das Licht ist amplitudenmoduliert. Eine Fotodiode oder ein Fototransistor am Empfänger wandelt die Helligkeitsschwankungen in eine Spannung um, ein Verstärker treibt einen Lautsprecher. Der Arbeitspunkt ist wichtig: Wird ΔI größer als I₀, sinkt der Strom zeitweise auf null, die LED erlischt, und das Signal wird abgeschnitten und verzerrt. Der Modulationsgrad m = ΔI / I₀ muss deshalb unter 100 % bleiben.",
+      "Multiplexing überträgt mehrere Signale über dieselbe Strecke. Beim Wellenlängenmultiplex sendet jede Quelle in einer anderen Farbe, und Farbfilter vor zwei Empfängern trennen die Kanäle; im Modellversuch genügen eine rote und eine grüne LED. Beim Frequenzmultiplex moduliert man jedes Signal auf eine eigene Trägerfrequenz und trennt sie im Empfänger mit Filtern; jedes Signal braucht dabei eine bestimmte Bandbreite. Glasfasern in Datennetzen nutzen beides und übertragen so sehr große Datenmengen. Für den eigenen Modellversuch nutzt du eine passgenaue, vorgegebene Anleitung und erklärst die Funktion jeder Komponente: Sender, Übertragungsstrecke, Filter, Empfänger, Verstärker.",
+      "Beispiel: Die LED arbeitet mit I₀ = 20 mA, das Signal ändert den Strom um ΔI = 10 mA. Der Modulationsgrad beträgt m = 10 mA / 20 mA = 50 %, die Übertragung ist unverzerrt. Bei ΔI = 25 mA wäre m = 125 %; die LED wäre zeitweise aus, und die Musik klänge verzerrt. Steht eine Bandbreite von 40 kHz bereit und braucht jedes Audiosignal mit Abstand 10 kHz, passen 4 Signale gleichzeitig hinein."
+    ],
+    "takeaway": "Ein Audiosignal moduliert die Helligkeit einer LED um einen Arbeitspunkt I₀; unverzerrt bleibt es für ΔI < I₀. Multiplexing trennt mehrere Signale über Farbe oder Trägerfrequenz.",
+    "formulas": [
+      "Modulationsgrad m = ΔI / I₀ (unverzerrt für m < 1)",
+      "Wellenlängenmultiplex: Trennung durch Farbfilter",
+      "Frequenzmultiplex: Kanäle = Bandbreite / Kanalbreite"
+    ],
+    "sourceIds": [
+      "lp-ea",
+      "os-photon-e",
+      "os-polar",
+      "qp-schule"
+    ],
+    "quiz": {
+      "question": "Warum braucht die LED beim Übertragen eines Audiosignals einen Gleichstrom-Arbeitspunkt?",
+      "answer": "Damit der Strom trotz Wechselsignal nie null wird und die Helligkeit dem Signal folgen kann.",
+      "wrong": [
+        "Damit die LED heller leuchtet und weiter reicht.",
+        "Damit das Signal am Empfänger lauter wird."
+      ],
+      "explanation": "Ohne Arbeitspunkt würde die LED bei negativen Signalhälften nicht leuchten; das Signal würde abgeschnitten."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Signalweg der Lichtübertragung",
+      "instruction": "Bringe die Stationen des Signals in die richtige Reihenfolge.",
+      "categories": [
+        "Schritt 1",
+        "Schritt 2",
+        "Schritt 3",
+        "Schritt 4",
+        "Schritt 5"
+      ],
+      "entries": [
+        {
+          "text": "Das Abspielgerät liefert ein elektrisches Audiosignal.",
+          "target": 0,
+          "feedback": "Die Quelle."
+        },
+        {
+          "text": "Die Treiberschaltung überlagert es dem Arbeitspunkt I₀ der LED.",
+          "target": 1,
+          "feedback": "Modulation."
+        },
+        {
+          "text": "Die LED sendet Licht mit schwankender Helligkeit aus.",
+          "target": 2,
+          "feedback": "Übertragung durch Licht."
+        },
+        {
+          "text": "Die Fotodiode wandelt die Helligkeit in eine Spannung um.",
+          "target": 3,
+          "feedback": "Empfang."
+        },
+        {
+          "text": "Ein Verstärker treibt den Lautsprecher.",
+          "target": 4,
+          "feedback": "Rückwandlung in Schall."
+        }
+      ],
+      "conclusion": "Jede Komponente wandelt das Signal von einer Form in die nächste."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre die Funktion aller Komponenten des Versuchs zur Übertragung eines Audiosignals mit Licht.",
+        "hints": [
+          "Unterscheide Sender, Strecke und Empfänger.",
+          "Welche Rolle hat der Arbeitspunkt?"
+        ],
+        "model": "Das Abspielgerät liefert das Signal. Die Treiberschaltung stellt mit einem Gleichstrom den Arbeitspunkt der LED ein und addiert den Signalstrom; die LED wandelt Stromschwankungen in Helligkeitsschwankungen um. Die Luftstrecke überträgt das Licht. Die Fotodiode erzeugt einen Strom proportional zur einfallenden Lichtleistung, ein Widerstand wandelt ihn in eine Spannung um. Der Verstärker hebt die Spannung an und betreibt den Lautsprecher.",
+        "criteria": [
+          "Sender mit Arbeitspunkt erklärt",
+          "Empfänger erklärt",
+          "Signalkette vollständig"
+        ]
+      },
+      "2": {
+        "prompt": "Entwickle mithilfe einer vorgegebenen Anleitung einen Modellversuch zum Multiplexing mit zwei Musiksignalen und begründe, wie die Kanäle getrennt werden.",
+        "hints": [
+          "Welche Eigenschaft des Lichts unterscheidet die Kanäle?",
+          "Wie verhindert man, dass ein Empfänger beide Signale aufnimmt?"
+        ],
+        "model": "Zwei Treiberschaltungen modulieren eine rote und eine grüne LED mit je einem Musiksignal; beide Lichtbündel werden auf dieselbe Strecke gerichtet. Am Empfänger stehen zwei Fotodioden, vor der einen ein Rotfilter, vor der anderen ein Grünfilter. Jedes Filter lässt nur die passende Farbe durch, sodass jede Fotodiode nur ein Signal empfängt. Das ist ein Modell für Wellenlängenmultiplex in Glasfasern; die Trennung prüfe ich, indem ich jeweils eine LED abschalte.",
+        "criteria": [
+          "Zwei Kanäle mit verschiedenen Farben aufgebaut",
+          "Trennung durch Filter begründet",
+          "Prüfung der Kanaltrennung beschrieben"
+        ]
+      }
+    },
+    "model": "optlink",
+    "calculation": "optlink"
+  },
+  {
+    "id": "ex-elektronenbeugung-h",
+    "lb": 5,
+    "title": "h aus der Elektronenbeugung mit Messunsicherheit",
+    "period": "Ph13 · Lernbereich 5 · Experimentelles Arbeiten · nur eA",
+    "intro": "Wie genau kannst du h mit der Elektronenbeugungsröhre bestimmen, und welche Messgröße begrenzt die Genauigkeit?",
+    "tracks": [
+      "eA"
+    ],
+    "paragraphs": [
+      "Im Experiment stellst du mehrere Beschleunigungsspannungen U_B ein und misst jeweils den Durchmesser eines Rings auf dem Schirm, am besten von außen nach außen und von innen nach innen, und mittelst. Für kleine Winkel gilt λ ≈ d · r / L, denn sin ϑ ≈ tan ϑ und tan(2ϑ) ≈ 2ϑ. Zusammen mit p = √(2 · m_e · e · U_B) folgt h = λ · p = d · r · √(2 · m_e · e · U_B) / L. Eingangsgrößen sind also der Netzebenenabstand d (vom Hersteller angegeben), der Ringradius r, der Abstand L zwischen Folie und Schirm und die Spannung U_B.",
+      "Die Unsicherheit von h berechnest du aus den Unsicherheiten der Eingangsgrößen. Für ein Produkt und einen Quotienten addieren sich im Größtfehler die relativen Unsicherheiten; eine Größe unter der Wurzel geht mit dem Faktor ½ ein: Δh / h = Δd / d + Δr / r + ΔL / L + ½ · ΔU / U. Meist dominiert der Ringradius, weil der Ring unscharf und der Schirm gewölbt ist; Δr von 0,5 mm bei r = 11 mm sind schon 4,5 %. Messungen bei höherer Spannung liefern kleinere Ringe und damit größere relative Unsicherheiten. Ob dein Ergebnis mit dem Literaturwert verträglich ist, entscheidest du, indem du prüfst, ob er im Intervall h ± Δh liegt.",
+      "Beispiel: Bei U_B = 5,0 kV misst du r = 11,0 mm, L = 135 mm, d = 213 pm. Dann λ ≈ 213 pm · 11,0 / 135 = 17,4 pm, p = 3,82 · 10⁻²³ N·s und h = 6,63 · 10⁻³⁴ J·s. Mit Δr = 0,5 mm (4,5 %), ΔL / L = 1,5 % und ΔU / U = 2 % (halb: 1 %) ist Δh / h = 7,0 %, also h = (6,6 ± 0,5) · 10⁻³⁴ J·s; der Literaturwert liegt im Intervall."
+    ],
+    "takeaway": "h folgt aus h = d · r · √(2 · m_e · e · U_B) / L; im Größtfehler addieren sich die relativen Unsicherheiten, die Spannung zählt halb: Δh / h = Δd / d + Δr / r + ΔL / L + ½ · ΔU / U.",
+    "formulas": [
+      "λ ≈ d · r / L (Kleinwinkelnäherung)",
+      "h = d · r · √(2 · m_e · e · U_B) / L",
+      "Δh / h = Δd / d + Δr / r + ΔL / L + ½ · ΔU / U"
+    ],
+    "sourceIds": [
+      "lp-ea",
+      "os-matter",
+      "milq",
+      "qp-schule"
+    ],
+    "quiz": {
+      "question": "Warum geht die relative Unsicherheit der Spannung nur zur Hälfte in die Unsicherheit von h ein?",
+      "answer": "Weil U_B unter einer Wurzel steht: h ∼ √U_B.",
+      "wrong": [
+        "Weil die Spannung genauer gemessen wird als der Radius.",
+        "Weil nur die Hälfte der Elektronen den Ring erzeugt."
+      ],
+      "explanation": "Für h ∼ U^(1/2) gilt Δh / h = ½ · ΔU / U. Exponenten werden beim Fortpflanzen der relativen Unsicherheit zu Faktoren."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Welche Maßnahme verkleinert die Unsicherheit?",
+      "instruction": "Ordne jede Maßnahme der Eingangsgröße zu, deren Unsicherheit sie verkleinert.",
+      "categories": [
+        "Ringradius r",
+        "Schirmabstand L",
+        "Spannung U_B"
+      ],
+      "entries": [
+        {
+          "text": "Durchmesser außen und innen messen und mitteln",
+          "target": 0,
+          "feedback": "Die Ringbreite wird berücksichtigt."
+        },
+        {
+          "text": "Kleinere Spannungen wählen, damit die Ringe größer werden",
+          "target": 0,
+          "feedback": "Relative Unsicherheit Δr / r sinkt."
+        },
+        {
+          "text": "Abstand Folie–Schirm aus dem Datenblatt statt mit dem Lineal",
+          "target": 1,
+          "feedback": "Herstellerangabe ist genauer."
+        },
+        {
+          "text": "Spannung mit einem kalibrierten Hochspannungsmessgerät messen",
+          "target": 2,
+          "feedback": "Systematische Abweichung der Anzeige entfällt."
+        },
+        {
+          "text": "Bogenlänge auf dem gewölbten Schirm in den Radius umrechnen",
+          "target": 0,
+          "feedback": "Beseitigt eine systematische Abweichung."
+        },
+        {
+          "text": "Spannung während der Messung konstant halten",
+          "target": 2,
+          "feedback": "Weniger Schwankung."
+        }
+      ],
+      "conclusion": "Wer die größte Unsicherheit kennt, weiß, wo sich Verbesserungen lohnen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Berechne h und Δh für die Messung U_B = 4,0 kV, r = 12,3 mm, L = (135 ± 2) mm, d = 213 pm, Δr = 0,5 mm, ΔU / U = 2 %.",
+        "hints": [
+          "λ ≈ d · r / L, p = √(2 · m_e · e · U_B)",
+          "Addiere die relativen Unsicherheiten."
+        ],
+        "model": "λ ≈ 213 pm · 12,3 / 135 = 19,4 pm; p = 3,42 · 10⁻²³ N·s; h = 6,63 · 10⁻³⁴ J·s. Δr / r = 4,1 %, ΔL / L = 1,5 %, ½ · ΔU / U = 1,0 %, Summe 6,6 %. Δh = 0,44 · 10⁻³⁴ J·s, also h = (6,6 ± 0,4) · 10⁻³⁴ J·s.",
+        "criteria": [
+          "h korrekt berechnet",
+          "Relative Unsicherheiten korrekt",
+          "Ergebnis mit Unsicherheit angegeben"
+        ]
+      },
+      "2": {
+        "prompt": "Zwei Gruppen messen bei 3 kV und bei 7 kV mit gleichem Δr = 0,5 mm. Begründe, welche Gruppe die kleinere Unsicherheit für h erwarten kann, und schlage eine Auswertung vor, die alle Messungen nutzt.",
+        "hints": [
+          "Wie groß sind die Ringe bei 3 kV und 7 kV?",
+          "Wie lässt sich h aus vielen Messungen bestimmen?"
+        ],
+        "model": "Bei 3 kV ist r ≈ 14,3 mm, bei 7 kV ≈ 9,3 mm. Gleiches Δr bedeutet 3,5 % gegenüber 5,4 %; die 3-kV-Gruppe hat die kleinere Unsicherheit. Besser ist es, λ gegen 1/p für alle Spannungen aufzutragen und die Steigung einer Ursprungsgeraden zu bestimmen; zufällige Abweichungen gleichen sich aus, und Ausreißer fallen auf.",
+        "criteria": [
+          "Ringgrößen verglichen",
+          "Relative Unsicherheiten begründet verglichen",
+          "Regressionsauswertung vorgeschlagen"
+        ]
+      }
+    },
+    "model": "ehunc",
+    "calculation": "ehunc"
+  },
+  {
+    "id": "ex-gegenfeld",
+    "lb": 5,
+    "title": "h mit der Gegenfeldmethode bestimmen",
+    "period": "Ph13 · Lernbereich 5 · Experimentelles Arbeiten · nur eA",
+    "intro": "Wie gewinnst du aus Gegenspannungen beim Photoeffekt das Planck’sche Wirkungsquantum, und wie minimierst du Messunsicherheiten?",
+    "tracks": [
+      "eA"
+    ],
+    "paragraphs": [
+      "Bei der Gegenfeldmethode fällt Licht einer bekannten Spektrallinie auf die Kathode einer Vakuumfotozelle. Zwischen Kathode und Anode liegt eine Gegenspannung, die die Photoelektronen abbremst. Man erhöht sie, bis kein Strom mehr fließt, oder lässt die Fotozelle einen Kondensator aufladen, bis dessen Spannung die Elektronen stoppt. Diese Grenzspannung U_G erfüllt e · U_G = h · f − W_A. Misst man U_G für mehrere Wellenlängen, etwa die Quecksilberlinien bei 365, 405, 436, 546 und 578 nm, liegen die Punkte im U_G-f-Diagramm auf einer Geraden. Ihre Steigung ist h / e.",
+      "Mehrere Einflüsse vergrößern die Unsicherheit. Zufällige Schwankungen der Spannungsablesung verringerst du durch Wiederholen und durch eine lineare Regression über alle Linien. Eine Kontaktspannung zwischen den verschiedenen Metallen von Kathode und Anode verschiebt alle U_G-Werte um denselben Betrag: Sie verfälscht den Achsenabschnitt und damit W_A, nicht aber die Steigung und h. Gefährlicher sind Streulicht anderer Linien, das man mit Interferenzfiltern unterdrückt, und Elektronen aus der Anode, die einen Gegenstrom erzeugen; dann ist der Punkt verschwindenden Stroms schwer zu bestimmen. Digitale Auswerteroutinen liefern neben der Steigung auch ihre Standardabweichung; daraus gibst du h mit Unsicherheit an.",
+      "Beispiel: Mit einer Cäsiumkathode misst du bei f₁ = 5,49 · 10¹⁴ Hz (546 nm) U_G = 0,33 V und bei f₂ = 7,41 · 10¹⁴ Hz (405 nm) U_G = 1,12 V. Die Steigung ist (1,12 − 0,33) V / (1,92 · 10¹⁴ Hz) = 4,11 · 10⁻¹⁵ V·s, also h = e · 4,11 · 10⁻¹⁵ V·s = 6,6 · 10⁻³⁴ J·s. Aus dem Achsenabschnitt folgt W_A ≈ 1,9 eV."
+    ],
+    "takeaway": "Bei der Gegenfeldmethode liegen die Grenzspannungen U_G über der Frequenz auf einer Geraden mit der Steigung h / e. Eine Kontaktspannung verschiebt nur den Achsenabschnitt; Regression über viele Linien verkleinert die zufällige Unsicherheit.",
+    "formulas": [
+      "e · U_G = h · f − W_A",
+      "h = e · ΔU_G / Δf (Steigung der Geraden)",
+      "Achsenabschnitt: −W_A / e (plus Kontaktspannung)"
+    ],
+    "sourceIds": [
+      "lp-ea",
+      "os-photo",
+      "phet-photo",
+      "milq"
+    ],
+    "quiz": {
+      "question": "Welche Größe wird durch eine Kontaktspannung zwischen Kathode und Anode verfälscht?",
+      "answer": "Der Achsenabschnitt und damit die bestimmte Austrittsarbeit, nicht die Steigung.",
+      "wrong": [
+        "Die Steigung und damit der Wert von h.",
+        "Weder Steigung noch Achsenabschnitt, nur die Stromstärke."
+      ],
+      "explanation": "Die Kontaktspannung addiert sich zu allen Messwerten gleich; eine Parallelverschiebung ändert die Steigung nicht."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Zufällig oder systematisch?",
+      "instruction": "Ordne jede Störung bei der Gegenfeldmethode zu.",
+      "categories": [
+        "Zufällige Messunsicherheit",
+        "Systematische Messabweichung"
+      ],
+      "entries": [
+        {
+          "text": "Die abgelesene Grenzspannung schwankt bei Wiederholung um ±20 mV.",
+          "target": 0,
+          "feedback": "Wiederholung und Regression helfen."
+        },
+        {
+          "text": "Kontaktspannung zwischen Kathode und Anode",
+          "target": 1,
+          "feedback": "Verschiebt alle Werte gleich."
+        },
+        {
+          "text": "Streulicht einer benachbarten Quecksilberlinie",
+          "target": 1,
+          "feedback": "Erhöht U_G immer in dieselbe Richtung."
+        },
+        {
+          "text": "Rauschen des Messverstärkers",
+          "target": 0,
+          "feedback": "Statistische Schwankung."
+        },
+        {
+          "text": "Elektronen aus der Anode erzeugen einen Gegenstrom",
+          "target": 1,
+          "feedback": "Verfälscht die Bestimmung des Nullstroms."
+        }
+      ],
+      "conclusion": "Gegen zufällige Unsicherheit hilft Statistik, gegen systematische Abweichung nur ein besseres Verfahren."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Werte die Messreihe aus: λ in nm: 365, 405, 436, 546, 578; U_G in V: 1,46; 1,12; 0,90; 0,34; 0,21. Bestimme h aus der Regressionsgeraden U_G(f) und die Austrittsarbeit.",
+        "hints": [
+          "Berechne zuerst f = c / λ.",
+          "Steigung · e = h"
+        ],
+        "model": "f in 10¹⁴ Hz: 8,21; 7,41; 6,88; 5,49; 5,19. Die Ausgleichsgerade hat etwa die Steigung (1,46 − 0,21) V / (3,02 · 10¹⁴ Hz) = 4,14 · 10⁻¹⁵ V·s, also h = 6,6 · 10⁻³⁴ J·s. Achsenabschnitt: U_G(0) = 0,21 V − 4,14 · 10⁻¹⁵ V·s · 5,19 · 10¹⁴ Hz = −1,94 V, also W_A ≈ 1,9 eV (ohne Kontaktspannung).",
+        "criteria": [
+          "Frequenzen berechnet",
+          "Steigung und h bestimmt",
+          "Austrittsarbeit aus dem Achsenabschnitt gewonnen"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Gruppe erhält h = 5,4 · 10⁻³⁴ J·s. Die Werte bei kurzen Wellenlängen liegen zu tief. Analysiere mögliche Ursachen und schlage Maßnahmen vor, um die Auswirkungen der Messunsicherheiten zu minimieren.",
+        "hints": [
+          "Welche Störung wirkt vor allem bei großen Gegenspannungen?",
+          "Welche Rolle spielen Filter und Regression?"
+        ],
+        "model": "Zu kleine U_G bei hohen Frequenzen verkleinern die Steigung. Ursache kann ein Gegenstrom von Elektronen aus der beleuchteten Anode sein, der den Nullstrom vortäuscht, oder ein Leckstrom des Messverstärkers bei großen Spannungen. Maßnahmen: Anode abschirmen und nur die Kathode beleuchten, Interferenzfilter gegen Streulicht, Nullstrom aus dem Verlauf der Kennlinie extrapolieren statt ablesen, mehrfach messen und eine Regression mit Fehlerangabe durchführen.",
+        "criteria": [
+          "Wirkung auf die Steigung erkannt",
+          "Plausible Ursache genannt",
+          "Mindestens zwei sinnvolle Maßnahmen"
+        ]
+      }
+    },
+    "model": "gegenfeld",
+    "calculation": "gegenfeld"
+  },
+  {
+    "id": "ex-spektrometer",
+    "lb": 5,
+    "title": "Ein Gitterspektrometer aufbauen und kalibrieren",
+    "period": "Ph13 · Lernbereich 5 · Experimentelles Arbeiten · nur eA",
+    "intro": "Wie baust du aus Spalt, Linse und Gitter ein Spektrometer, und wie genau misst du damit unbekannte Wellenlängen?",
+    "tracks": [
+      "eA"
+    ],
+    "paragraphs": [
+      "Ein einfacher Gitterspektralapparat besteht aus einer Lichtquelle mit Spalt, einer Sammellinse, die den Spalt scharf auf einen Schirm oder Sensor abbildet, und einem Gitter direkt hinter der Linse. Das Gitter beugt jede Wellenlänge in eine eigene Richtung: g · sin α = k · λ mit der Gitterkonstante g. Auf dem Schirm im Abstand D entsteht für jede Spektrallinie ein Bild des Spalts im Abstand x = D · tan α von der Mitte. Ein enger Spalt liefert scharfe, aber dunkle Linien, ein Gitter mit mehr Linien pro Millimeter eine größere Aufspaltung.",
+      "Statt jede Linie mit Winkel und Gittergleichung auszuwerten, kalibriert man das Gerät: Man nimmt das Spektrum einer bekannten Quelle auf, etwa einer Quecksilberlampe mit Linien bei 405, 436, 546 und 578 nm, und bestimmt die Lagen x der Linien. Die Punkte (x, λ) bilden die Kalibrierkurve. Unbekannte Linien anderer Gase liest man dann durch Interpolation zwischen zwei Kalibrierpunkten ab, digital etwa mit linearer Regression. Dabei musst du dich kritisch mit der Kalibrierung auseinandersetzen: Der Zusammenhang zwischen x und λ ist nicht exakt linear, weil x = D · tan(arcsin(λ / g)) gekrümmt ist. Innerhalb des Kalibrierbereichs ist der Fehler klein, bei Extrapolation weit außerhalb kann er groß werden. Mehr Kalibrierlinien, eine angepasste Kurvenform und das Prüfen an einer zusätzlichen bekannten Linie verbessern das Ergebnis.",
+      "Beispiel: Bei einem Gitter mit 600 Linien pro Millimeter ist g = 1,67 µm. Eine grüne Linie erscheint in erster Ordnung unter α = 19,1°; also λ = g · sin α = 1667 nm · 0,327 = 545 nm. Liegt die 436-nm-Linie bei x₁ = 81,3 mm und die 546-nm-Linie bei x₂ = 104,0 mm, so ergibt eine unbekannte Linie bei x = 95,0 mm die interpolierte Wellenlänge λ = 436 nm + (95,0 − 81,3) / (104,0 − 81,3) · 110 nm = 502 nm."
+    ],
+    "takeaway": "Ein Gitterspektrometer beugt nach g · sin α = k · λ; mit einem bekannten Kalibrierspektrum liest man unbekannte Linien durch Interpolation ab. Extrapolation über den Kalibrierbereich hinaus vergrößert die Unsicherheit.",
+    "formulas": [
+      "g · sin α = k · λ",
+      "x = D · tan α",
+      "Lineare Interpolation: λ = λ₁ + (x − x₁) · (λ₂ − λ₁) / (x₂ − x₁)"
+    ],
+    "sourceIds": [
+      "lp-ea",
+      "os-bohr",
+      "phet-hatom",
+      "os-photon-e"
+    ],
+    "quiz": {
+      "question": "Warum ist eine Wellenlänge außerhalb des Bereichs der Kalibrierlinien unsicherer?",
+      "answer": "Weil der Zusammenhang zwischen Lage und Wellenlänge gekrümmt ist und die lineare Kalibrierung dort immer stärker abweicht.",
+      "wrong": [
+        "Weil das Gitter außerhalb dieses Bereichs kein Licht beugt.",
+        "Weil Licht außerhalb des Kalibrierbereichs unsichtbar ist."
+      ],
+      "explanation": "Innerhalb des Bereichs ist eine Gerade eine gute Näherung der gekrümmten Kurve, außerhalb wächst der Abstand zur Kurve schnell."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Spektrometer aufbauen und kalibrieren",
+      "instruction": "Bringe die Arbeitsschritte in eine sinnvolle Reihenfolge.",
+      "categories": [
+        "Schritt 1",
+        "Schritt 2",
+        "Schritt 3",
+        "Schritt 4",
+        "Schritt 5",
+        "Schritt 6"
+      ],
+      "entries": [
+        {
+          "text": "Spalt, Linse und Schirm so ausrichten, dass der Spalt scharf abgebildet wird.",
+          "target": 0,
+          "feedback": "Ohne scharfes Spaltbild keine scharfen Linien."
+        },
+        {
+          "text": "Gitter hinter die Linse stellen und die erste Ordnung suchen.",
+          "target": 1,
+          "feedback": "Die Beugung trennt die Farben."
+        },
+        {
+          "text": "Quecksilberlampe einsetzen und die Lagen der bekannten Linien messen.",
+          "target": 2,
+          "feedback": "Kalibrierpunkte."
+        },
+        {
+          "text": "Kalibrierkurve λ(x) erstellen, digital per Regression.",
+          "target": 3,
+          "feedback": "Zuordnung von Lage zu Wellenlänge."
+        },
+        {
+          "text": "Unbekanntes Gas einsetzen und seine Linien interpolieren.",
+          "target": 4,
+          "feedback": "Die eigentliche Messung."
+        },
+        {
+          "text": "Ergebnis an einer zusätzlichen bekannten Linie überprüfen.",
+          "target": 5,
+          "feedback": "Kontrolle der Kalibrierung."
+        }
+      ],
+      "conclusion": "Eine Messung ist nur so gut wie ihre Kalibrierung und deren Prüfung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erläutere die Funktion jeder Komponente eines Gitterspektralapparats und begründe, warum der Spalt nicht beliebig breit sein darf.",
+        "hints": [
+          "Was bildet die Linse ab?",
+          "Wie hängt die Linienbreite vom Spalt ab?"
+        ],
+        "model": "Der Spalt erzeugt eine schmale Lichtquelle. Die Linse bildet ihn auf den Schirm ab. Das Gitter lenkt jede Wellenlänge um einen eigenen Winkel ab, sodass für jede Linie ein farbiges Spaltbild entsteht. Der Schirm oder Sensor zeigt die Lagen. Ein breiter Spalt liefert breite Spaltbilder, die sich bei benachbarten Linien überlappen; dann lassen sich ihre Lagen nicht mehr trennen.",
+        "criteria": [
+          "Funktion von Spalt, Linse, Gitter und Schirm",
+          "Entstehung der Spaltbilder erklärt",
+          "Einfluss der Spaltbreite auf das Auflösungsvermögen begründet"
+        ]
+      },
+      "2": {
+        "prompt": "Mit zwei Kalibrierlinien (436 nm und 546 nm) misst du eine rote Linie und erhältst 663 nm; nach der Gittergleichung sind es tatsächlich 655 nm. Setze dich kritisch mit der Kalibrierung auseinander und schlage Verbesserungen vor.",
+        "hints": [
+          "Wo liegt die rote Linie relativ zu den Kalibrierlinien?",
+          "Welche Form hat der wahre Zusammenhang?"
+        ],
+        "model": "Die rote Linie liegt weit außerhalb des Kalibrierbereichs; die lineare Kalibrierung wird extrapoliert. Der wahre Zusammenhang λ(x) = g · sin(arctan(x / D)) ist gekrümmt, die Gerade überschätzt λ bei großen x. Verbesserungen: Kalibrierlinien im roten Bereich verwenden (zum Beispiel einer Neon- oder Helium-Lampe), mehr Kalibrierpunkte nutzen, eine an die Gittergleichung angepasste Funktion statt einer Geraden anpassen und mit einer bekannten Linie kontrollieren.",
+        "criteria": [
+          "Extrapolation als Ursache erkannt",
+          "Krümmung des Zusammenhangs begründet",
+          "Mindestens zwei Verbesserungen genannt"
+        ]
+      }
+    },
+    "model": "calibration",
+    "calculation": "calibration"
+  },
+  {
+    "id": "ex-absorption",
+    "lb": 5,
+    "title": "Absorption und Reichweite von β- und γ-Strahlung",
+    "period": "Ph13 · Lernbereich 5 · Experimentelles Arbeiten · nur eA",
+    "intro": "Wie planst du ein Experiment, das das Absorptionsgesetz für Gammastrahlung liefert, und wie unterscheidest du Messunsicherheit von Messabweichung?",
+    "tracks": [
+      "eA"
+    ],
+    "paragraphs": [
+      "Gammastrahlung wird in Materie nicht nach einer festen Reichweite gestoppt, sondern exponentiell geschwächt: N(d) = N₀ · e^(−μ · d). Der Schwächungskoeffizient μ hängt vom Material und von der Photonenenergie ab; jede Halbwertsdicke d½ = ln 2 / μ halbiert die Zählrate. Für 662-keV-Strahlung von Cs-137 beträgt sie bei Blei etwa einen halben Zentimeter, bei Aluminium einige Zentimeter. β-Strahlung verhält sich anders: Die Elektronen verlieren ihre Energie schrittweise und haben eine maximale Reichweite, die vom Q-Wert abhängt; dahinter misst man nur noch den Nulleffekt und schwache Bremsstrahlung.",
+      "Ein gut geplantes Experiment: Präparat, Absorberhalter und Zählrohr fest montieren, damit der Abstand gleich bleibt. Zuerst den Nulleffekt lange messen. Dann für Absorberdicken in festen Schritten jeweils so lange zählen, dass genügend Impulse zusammenkommen, denn die relative statistische Unsicherheit ist 1/√N. Von jeder Zählrate den Nulleffekt abziehen. Digital trägst du ln(N_netto) gegen d auf; eine Gerade mit der Steigung −μ bestätigt das exponentielle Gesetz. Die Streuung der Punkte um die Gerade ist eine Messunsicherheit, die du mit längeren Messzeiten verkleinerst. Eine Messabweichung entsteht dagegen, wenn du den Nulleffekt vergisst oder der Abstand sich verändert; sie verschiebt alle Werte gleichsinnig und verschwindet nicht durch Wiederholung.",
+      "Beispiel: Ohne Absorber misst du netto 600 Impulse pro Minute, mit 1,0 cm Blei noch 181 pro Minute. Dann ist μ = ln(600 / 181) / 1,0 cm = 1,2 cm⁻¹ und d½ = 0,693 / 1,2 cm⁻¹ = 0,58 cm. Hättest du den Nulleffekt von 20 pro Minute nicht abgezogen, erhieltest du μ = ln(620 / 201) / 1,0 cm = 1,13 cm⁻¹, eine systematische Abweichung."
+    ],
+    "takeaway": "γ-Strahlung wird exponentiell geschwächt: N = N₀ · e^(−μd), d½ = ln 2 / μ; β-Strahlung hat eine maximale Reichweite. Nulleffekt abziehen, lange zählen und linearisiert auswerten; Streuung ist Messunsicherheit, ein vergessener Nulleffekt eine Messabweichung.",
+    "formulas": [
+      "N(d) = N₀ · e^(−μ · d)",
+      "d½ = ln 2 / μ",
+      "μ = ln(N₀ / N) / d",
+      "Relative statistische Unsicherheit: 1 / √N"
+    ],
+    "sourceIds": [
+      "lp-ea",
+      "os-detect",
+      "os-radio",
+      "os-bio"
+    ],
+    "quiz": {
+      "question": "Warum zieht man vor der Auswertung den Nulleffekt von jeder Zählrate ab?",
+      "answer": "Weil er zu jeder Messung einen gleichen Beitrag liefert, der nicht vom Präparat stammt und das Ergebnis systematisch verfälscht.",
+      "wrong": [
+        "Weil das Zählrohr ohne Abzug zu wenige Impulse zählt.",
+        "Weil der Nulleffekt bei dickeren Absorbern zunimmt."
+      ],
+      "explanation": "Der Nulleffekt verschiebt alle Werte nach oben und flacht die Kurve ab. Ohne Abzug wird μ zu klein bestimmt."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Messunsicherheit oder Messabweichung?",
+      "instruction": "Ordne jeden Einfluss beim Absorptionsexperiment zu.",
+      "categories": [
+        "Messunsicherheit (zufällig)",
+        "Messabweichung (systematisch)"
+      ],
+      "entries": [
+        {
+          "text": "Die Zählungen bei gleicher Dicke schwanken um etwa √N.",
+          "target": 0,
+          "feedback": "Folge des zufälligen Zerfalls."
+        },
+        {
+          "text": "Der Nulleffekt wurde nicht abgezogen.",
+          "target": 1,
+          "feedback": "Alle Werte sind zu groß."
+        },
+        {
+          "text": "Der Abstand Präparat–Zählrohr wurde beim Absorberwechsel verändert.",
+          "target": 1,
+          "feedback": "Das Abstandsgesetz verfälscht die Werte."
+        },
+        {
+          "text": "Die Messzeit pro Dicke beträgt nur 10 s.",
+          "target": 0,
+          "feedback": "Wenige Impulse, große relative Streuung."
+        },
+        {
+          "text": "Die Absorberdicke ist laut Aufdruck 1 mm zu klein angegeben.",
+          "target": 1,
+          "feedback": "Ein Fehler, der alle Messungen gleich betrifft."
+        }
+      ],
+      "conclusion": "Zufällige Unsicherheit sinkt mit längerer Messzeit, systematische Abweichungen nur durch sorgfältige Planung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Plane ein Experiment, mit dem du die Halbwertsdicke von Aluminium für die Gammastrahlung eines Cs-137-Präparats bestimmst. Gib Messgrößen, Schritte, Messzeiten und Auswertung an.",
+        "hints": [
+          "Woran denkst du vor der eigentlichen Messreihe?",
+          "Wie gewinnst du μ digital?"
+        ],
+        "model": "Präparat, Halter und Zählrohr in festem Abstand montieren. Nulleffekt 10 min messen. Aluminiumplatten von 0 bis 8 cm in Schritten von 1 cm einsetzen, je so lange zählen, dass mindestens 1000 Impulse anfallen (relative Unsicherheit etwa 3 %). Netto-Zählraten bilden, ln(N_netto) gegen d auftragen, Regressionsgerade bestimmen: Steigung −μ, d½ = ln 2 / μ. Die Unsicherheit der Steigung aus der Regression angeben.",
+        "criteria": [
+          "Nulleffekt und feste Geometrie eingeplant",
+          "Messzeit mit statistischer Unsicherheit begründet",
+          "Linearisierte Auswertung beschrieben"
+        ]
+      },
+      "2": {
+        "prompt": "Bei einer Messung mit β-Strahlung durch Aluminium fällt die Zählrate zunächst schnell ab und bleibt ab etwa 2 mm konstant bei 25 pro Minute. Deute den Verlauf und grenze ihn vom Verhalten der γ-Strahlung ab.",
+        "hints": [
+          "Was bedeutet ein konstanter Restwert?",
+          "Hat γ-Strahlung eine maximale Reichweite?"
+        ],
+        "model": "Die β-Teilchen verlieren im Aluminium schrittweise Energie; ab etwa 2 mm sind alle gestoppt, das ist die maximale Reichweite. Der konstante Rest von 25 pro Minute ist der Nulleffekt, eventuell mit schwacher Bremsstrahlung. γ-Strahlung wird dagegen nur exponentiell geschwächt und hat keine feste Reichweite; jede Halbwertsdicke halbiert die Zählrate, aber sie wird nie ganz null.",
+        "criteria": [
+          "Maximale Reichweite der β-Strahlung erkannt",
+          "Restwert als Nulleffekt gedeutet",
+          "Unterschied zur exponentiellen Schwächung der γ-Strahlung erklärt"
+        ]
+      }
+    },
+    "model": "absorber",
+    "calculation": "absorber"
+  },
+  {
+    "id": "ex-alltagsradioaktivitaet",
+    "lb": 5,
+    "title": "Radioaktivität im Alltag messen und bewerten",
+    "period": "Ph13 · Lernbereich 5 · Experimentelles Arbeiten · nur eA",
+    "intro": "Welche Alltagsmaterialien sind radioaktiv, welche Strahlung senden sie aus, und wie gehst du angemessen damit um?",
+    "tracks": [
+      "eA"
+    ],
+    "paragraphs": [
+      "Manche Alltagsmaterialien sind messbar radioaktiv: Kaliumchlorid in Diätsalz enthält das natürliche Isotop K-40, ein β⁻- und γ-Strahler. Alte Uranglas-Gegenstände, die unter UV-Licht grün leuchten, enthalten Uran und seine Folgeprodukte. Auch Granit, Kunstdünger und Paranüsse sind schwach radioaktiv. Mit einem Zählrohr bestimmst du zunächst den Nulleffekt, dann die Zählrate jeder Probe in festem Abstand. Die Strahlungsart erkennst du mit Absorbern: Ein Blatt Papier hält α-Teilchen auf, wenige Millimeter Aluminium β-Teilchen, γ-Strahlung wird erst durch dicke Bleischichten merklich geschwächt.",
+      "Aus den Messungen ziehst du Rückschlüsse auf die Strahlenbelastung. Entscheidend sind Aktivität, Strahlungsart, Abstand und Aufenthaltsdauer und ob ein Stoff in den Körper gelangen kann. Die Aktivität von Kaliumchlorid kannst du berechnen: Kalium enthält 0,0117 % K-40 mit T½ = 1,25 · 10⁹ a. Vergleiche deine Ergebnisse mit vorgegebenen Quellen der Fachbehörden zur natürlichen Strahlenbelastung und entwickle daraus Handlungsoptionen: Uranglas nicht als Trinkgefäß benutzen und nicht beschädigen, Proben nicht essen, Abstand halten und Präparate kennzeichnen; zugleich unnötige Angst vermeiden, wenn die Belastung gering ist. Die Zählraten im Modelllabor sind Modellwerte; echte Messungen protokollierst du mit Messzeit und Nulleffekt.",
+      "Beispiel: 1 g Kaliumchlorid (M = 74,55 g/mol) enthält N(K) = 1 g / 74,55 g/mol · 6,022 · 10²³ mol⁻¹ = 8,08 · 10²¹ Kaliumatome und davon N(K-40) = 1,17 · 10⁻⁴ · 8,08 · 10²¹ = 9,45 · 10¹⁷ Kerne. Mit λ = ln 2 / (1,25 · 10⁹ · 3,156 · 10⁷ s) = 1,76 · 10⁻¹⁷ s⁻¹ ist die Aktivität A = λ · N = 16,6 Bq. Ein 500-g-Paket Diätsalz hat damit etwa 8 kBq."
+    ],
+    "takeaway": "Alltagsmaterialien wie Kaliumchlorid und Uranglas sind messbar radioaktiv; Absorber verraten die Strahlungsart, und mit Aktivität, Abstand, Dauer und Aufnahmeweg leitest du angemessene Handlungsoptionen ab.",
+    "formulas": [
+      "Absorber: Papier stoppt α, wenige mm Aluminium stoppen β, Blei schwächt γ",
+      "N = m / M · N_A · Anteil, A = λ · N",
+      "Netto-Zählrate = Brutto − Nulleffekt"
+    ],
+    "sourceIds": [
+      "lp-ea",
+      "os-detect",
+      "strlschg",
+      "nudat"
+    ],
+    "quiz": {
+      "question": "Hinter einem Blatt Papier sinkt die Zählrate einer Probe deutlich, hinter 3 mm Aluminium fast auf den Nulleffekt. Welche Strahlung sendet die Probe aus?",
+      "answer": "α- und β-Strahlung, kaum γ-Strahlung.",
+      "wrong": [
+        "Nur γ-Strahlung.",
+        "Nur α-Strahlung."
+      ],
+      "explanation": "Papier stoppt den α-Anteil, Aluminium den β-Anteil. Was danach übrig bleibt, wäre γ; hier ist das fast nichts."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Was folgt aus der Messung?",
+      "instruction": "Ordne jede Beobachtung der Schlussfolgerung zu.",
+      "categories": [
+        "α-Anteil vorhanden",
+        "β-Anteil vorhanden",
+        "γ-Anteil vorhanden"
+      ],
+      "entries": [
+        {
+          "text": "Papier senkt die Zählrate deutlich.",
+          "target": 0,
+          "feedback": "Nur α wird von Papier gestoppt."
+        },
+        {
+          "text": "Zwischen Papier und 3 mm Aluminium sinkt die Rate weiter stark.",
+          "target": 1,
+          "feedback": "Aluminium stoppt β."
+        },
+        {
+          "text": "Hinter 3 mm Aluminium bleibt eine Rate über dem Nulleffekt.",
+          "target": 2,
+          "feedback": "Nur γ durchdringt Aluminium."
+        },
+        {
+          "text": "Hinter 5 cm Blei liegt die Rate fast beim Nulleffekt.",
+          "target": 2,
+          "feedback": "Blei schwächt γ stark."
+        },
+        {
+          "text": "Mit Papier bleibt die Rate unverändert, mit Aluminium sinkt sie.",
+          "target": 1,
+          "feedback": "Kein α, aber β."
+        }
+      ],
+      "conclusion": "Die Absorberreihe zerlegt die Zählrate in ihre Strahlungsarten."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Plane die Untersuchung von drei Alltagsproben (Kaliumchlorid, Uranglas, Granit) und begründe, wie du die Strahlungsart und die Intensität bestimmst.",
+        "hints": [
+          "Was misst du vor den Proben?",
+          "In welcher Reihenfolge setzt du Absorber ein?"
+        ],
+        "model": "Zuerst 10 min Nulleffekt messen. Jede Probe in festem Abstand vor das Zählrohr legen und mindestens 5 min zählen, damit genügend Impulse anfallen. Dann nacheinander Papier, 3 mm Aluminium und 5 cm Blei dazwischenstellen und erneut zählen. Aus den Unterschieden folgen die Anteile von α, β und γ. Die Intensität vergleiche ich über die Netto-Zählraten, die Aktivität von Kaliumchlorid zusätzlich über die Rechnung mit dem K-40-Anteil.",
+        "criteria": [
+          "Nulleffekt und ausreichende Messzeit eingeplant",
+          "Absorberreihe zur Bestimmung der Strahlungsart",
+          "Vergleich der Intensitäten mit Netto-Zählraten"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Mitschülerin möchte eine alte Uranglas-Schale als Obstschale benutzen. Entwickle mithilfe deiner Messergebnisse und vorgegebener Quellen begründete Handlungsoptionen.",
+        "hints": [
+          "Welche Strahlungsarten und Aufnahmewege spielen eine Rolle?",
+          "Wie sieht ein angemessener Umgang aus, ohne zu übertreiben?"
+        ],
+        "model": "Die Messung zeigt α-, β- und schwache γ-Strahlung. Von außen stoppen Haut und Luft die α-Teilchen; die Dosis durch kurzes Anfassen ist gering. Gelangt aber abgeriebenes Material in den Körper, wirken die α-Strahler direkt im Gewebe. Handlungsoptionen: Die Schale nicht für Lebensmittel nutzen, nicht beschädigen oder schleifen, als Sammlerstück mit Abstand aufbewahren und kennzeichnen, nach dem Anfassen Hände waschen. Grenzwerte und Hinweise entnehme ich dem Strahlenschutzgesetz und den Informationen der Fachbehörden. Eine Gefahr bei bloßem Ansehen besteht nicht.",
+        "criteria": [
+          "Strahlungsarten und Aufnahmeweg berücksichtigt",
+          "Mindestens drei angemessene Handlungsoptionen",
+          "Bezug auf vorgegebene Quellen und ausgewogene Bewertung"
+        ]
+      }
+    },
+    "model": "everyday",
+    "calculation": "everyday"
+  }
+]
