@@ -1053,26 +1053,57 @@ function spaceTask(rng: Rng, level: DifficultyLevel, lesson: string, variant: nu
       level,
     );
   }
-  const m = integer(rng, 1, 4);
-  const point = [integer(rng, -2, 3), integer(rng, -2, 3), integer(rng, 3, 8)];
-  const footZ = m * point[0];
-  const foot = [point[0], point[1], footZ];
+  const slope = integer(rng, 1, 4);
+  const x = integer(rng, -2, 3);
+  const y = integer(rng, -2, 3);
+  const z = integer(rng, 3, 8);
+  const rampZ = slope * x;
+  const verticalGap = z - rampZ;
+  const normalLength = Math.hypot(slope, 1);
+  const distance = Math.abs(verticalGap) / normalLength;
+  const given = [`P${coord([x, y, z])}`, `Rampe E: z = ${slope === 1 ? "" : slope}x`];
+  const meta = { slope, x, y, z };
+
+  if (level === 1) {
+    const t = verticalGap / (slope ** 2 + 1);
+    const footX = x + slope * t;
+    const footZ = z - t;
+    return finish(
+      {
+        prompt: "Fälle das Lot von P auf die Rampenebene. Berechne die x- und z-Koordinate des Lotfußpunkts sowie den kürzesten Abstand.",
+        given,
+        formulaHint: "Setze die Lotgerade durch P mit Richtungsvektor (m | 0 | −1) in z = mx ein.",
+        fields: [
+          number("x des Lotfußpunkts =", footX, "", 3),
+          number("z des Lotfußpunkts =", footZ, "", 3),
+          number("Abstand =", distance, "", 3),
+        ],
+        steps: [
+          `Die Lotgerade ist X⃗ = ${coord([x, y, z])} + t · ${coord([slope, 0, -1])}.`,
+          `Setze in die Ebene ein. Aus zₚ − t = m(xₚ + mt) folgt t = (zₚ − mxₚ) : (m² + 1) ≈ ${fmt(t, 3)}.`,
+          `Damit gilt F ≈ (${fmt(footX, 3)} | ${fmt(y)} | ${fmt(footZ, 3)}). Aus |t| · √(m² + 1) folgt der Abstand ≈ <strong>${fmt(distance, 3)}</strong>.`,
+        ],
+        meta,
+      },
+      level,
+    );
+  }
+
   return finish(
     {
-      prompt:
-        level === 1
-          ? "Modelliere den senkrechten Kontakt eines Punktes zur geneigten Ebene."
-          : "Eine Rampe wird als Ebene modelliert. Bestimme die vertikale Projektion und prüfe, ob der Modellpunkt über oder unter der Rampe liegt.",
-      given: [`P${coord(point)}`, `Rampe E: z = ${m}x`],
-      formulaHint: "Bei vertikaler Projektion bleiben x und y gleich; setze x in z = mx ein.",
+      prompt: "Ein Abstandssensor misst parallel zur z-Achse. Gib die vorzeichenbehaftete Höhendifferenz und den kürzesten Abstand zur Ebene an. Entscheide, ob P oberhalb, unterhalb oder auf der Rampe liegt.",
+      given,
       fields: [
-        number("z des Rampenpunkts =", footZ, "", 0),
-        number("Höhe P über der Rampe =", point[2] - footZ, "", 0),
+        number("Höhendifferenz zₚ − z der Rampe =", verticalGap, "", 0),
+        number("Kürzester Abstand zur Rampe =", distance, "", 3),
+        choice("Lage von P", ["oberhalb", "unterhalb", "auf der Rampe"], verticalGap > 0 ? 0 : verticalGap < 0 ? 1 : 2),
       ],
       steps: [
-        `Für x = ${point[0]} liegt der Rampenpunkt bei F${coord(foot)}.`,
-        `Die Höhendifferenz ist ${point[2]} − ${footZ} = <strong>${point[2] - footZ}</strong>.`,
+        `Bei der vertikalen Projektion bleiben x und y gleich. Der Rampenpunkt liegt bei ${coord([x, y, rampZ])}.`,
+        `Die Höhendifferenz ist ${fmt(z)} − (${fmt(rampZ)}) = ${fmt(verticalGap)}. Ihr Vorzeichen bestimmt die Lage von P.`,
+        `Für den kürzesten Abstand teilst du den Betrag der Höhendifferenz durch die Länge des Normalenvektors (m | 0 | −1). So erhältst du <strong>${fmt(distance, 3)}</strong>.`,
       ],
+      meta,
     },
     level,
   );

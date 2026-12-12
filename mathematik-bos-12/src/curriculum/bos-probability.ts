@@ -12,7 +12,7 @@ export const EXPERIMENTS: Scenario[] = [
     rule: "Bei zwei unabhängigen Auswahlstufen mit m und n Möglichkeiten ist |Ω| = m · n.",
     quiz: ["Welche Elemente gehören in Ω bei zwei Münzwürfen?", "KK, KZ, ZK, ZZ", "K, Z", "0, 1, 2", "nur KZ und ZK"],
     evaluate: k => ({
-      given: `Urne: ${k} rote und 2 blaue nummerierte Lose. Ziehe zweimal mit Zurücklegen. Notiere beide Nummern.`,
+      given: `Die Urne enthält ${k === 1 ? "ein rotes Los" : `${k} rote Lose`} und 2 blaue Lose. Alle Lose sind nummeriert. Ziehe zweimal mit Zurücklegen. Notiere beide Nummern.`,
       primary: measure("Anzahl aller Ergebnisse", (k + 2) ** 2, "Jede Nummer der ersten Ziehung lässt sich mit jeder Nummer der zweiten kombinieren."),
       transfer: measure("Anzahl der rot-roten Ergebnisse", k * k, "Bei beiden Stufen stehen genau k rote Nummern zur Wahl."),
       drawing: tree(k / (k + 2), k / (k + 2), k / (k + 2)),
@@ -92,7 +92,7 @@ export const PROBABILITY: Scenario[] = [
     rule: "P(A) = |A|/|Ω| bei gleichwahrscheinlichen Ergebnissen; P(Ā) = 1 − P(A).",
     quiz: ["Was muss für die Laplace-Regel gelten?", "Alle gezählten Elementarereignisse sind gleich wahrscheinlich.", "Alle Ereignisse enthalten gleich viele Ergebnisse.", "Nur die Farben müssen verschieden sein.", "Die Trefferzahl muss größer als 1 sein."],
     evaluate: k => ({
-      given: `Eine Box enthält 10 Lose, davon ${k} gelbe; jedes Los wird gleich wahrscheinlich gezogen.`,
+      given: `Eine Box enthält 10 Lose, davon ${k === 1 ? "ein gelbes" : `${k} gelbe`}. Jedes Los wird gleich wahrscheinlich gezogen.`,
       primary: measure("P(gelb)", k / 10, "Zähle die gelben Lose und teile durch alle Lose.", 2),
       transfer: measure("P(nicht gelb)", 1 - k / 10, "Bilde das Gegenereignis zur gelben Farbe.", 2),
       drawing: bars("Laplace-Modell nach Losfarben", [["gelb", k / 10], ["nicht gelb", 1 - k / 10]]),

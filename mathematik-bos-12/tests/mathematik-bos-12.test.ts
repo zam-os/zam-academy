@@ -178,7 +178,18 @@ describe("BOS 12 curriculum contract", () => {
     expect(signatures.size).toBe(78);
   });
 
-  it("has non-template cards with valid curriculum and distractor contracts", () => {
+  it("keeps card solutions readable and binary choices tied to their own lesson", () => {
+    const normalize = (text: string) => text.trim().replace(/\.$/, "");
+    const correctByLesson = new Map<string, Set<string>>();
+    for (const atom of cell.atoms) {
+      for (const item of atom.practice_items) {
+        if (!item.fast_check) continue;
+        const correct = normalize(item.fast_check.options[0]);
+        const lessons = correctByLesson.get(correct) ?? new Set<string>();
+        lessons.add(atom.slug);
+        correctByLesson.set(correct, lessons);
+      }
+    }
     const questions = new Set<string>();
     for (const atom of cell.atoms) {
       const lesson = findLessonById(atom.slug.slice("mbos12-".length))!.lesson;
@@ -188,27 +199,24 @@ describe("BOS 12 curriculum contract", () => {
       expect(curricula.every((entry) => /^lb(?:[1-9]|10|11)$/.test(entry.topic_code))).toBe(true);
       expect(curricula.every(entry => entry.school_type === "bos" && entry.grade === 12)).toBe(true);
       expect(curricula.map((entry) => entry.track).sort()).toEqual([...lesson.tracks].sort());
-      const atomQuestions = atom.practice_items.map((item) =>
-        item.question ??
-        item.question_segments
-          ?.map((segment) => "text" in segment ? segment.text : "")
-          .join("") ??
-        "",
-      );
+      const atomQuestions = atom.practice_items.map((item) => item.question);
       expect(new Set(atomQuestions).size, atom.slug).toBe(3);
-      for (const [index, item] of atom.practice_items.entries()) {
-        const question = atomQuestions[index];
-        expect(questions.has(question), `${item.slug}: unique question`).toBe(false);
-        questions.add(question);
-        if ("choice_distractors" in item && item.choice_distractors) {
-          expect(item.choice_distractors, item.slug).toHaveLength(2);
-          expect(new Set(item.choice_distractors.map((entry) => entry.text)).size).toBe(2);
-        }
+      for (const item of atom.practice_items) {
+        expect(questions.has(item.question), `${item.slug}: unique question`).toBe(false);
+        questions.add(item.question);
         if (item.tier === "tier1_fast") {
-          expect(item.fast_check?.options, item.slug).toHaveLength(2);
-          expect(item.fast_check?.correct_index, item.slug).toBe(0);
+          const check = item.fast_check!;
+          expect(check.options, item.slug).toHaveLength(2);
+          expect(check.correct_index, item.slug).toBe(0);
+          expect(normalize(check.options[0]), item.slug).not.toBe(normalize(check.options[1]));
+          const otherLessons = correctByLesson.get(normalize(check.options[1]));
+          expect([...otherLessons ?? []].filter(slug => slug !== atom.slug), item.slug).toEqual([]);
+          expect(item.sample_solution.length, item.slug).toBeLessThanOrEqual(160);
         }
         expect(item.sample_solution.length, item.slug).toBeGreaterThan(25);
+        expect(item.sample_solution, item.slug).toMatch(/[.!?]$/);
+        expect(item.sample_solution, item.slug).not.toContain("Beispiel: Durchgerechnetes Beispiel:");
+        expect(item.question, item.slug).not.toMatch(/(?<![\d,])1x(?=\b|[²³⁴])/u);
         expect("concept" in item !== "concept_segments" in item, item.slug).toBe(true);
         if ("concept_segments" in item) {
           expect(item.concept_segments?.length).toBeGreaterThan(0);

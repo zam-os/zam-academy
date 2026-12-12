@@ -167,7 +167,7 @@ const specs = [
     title: "Situationen mit Geraden und Ebenen modellieren",
     subtitle: "Sichtlinien, Kanten, Flächen und kürzeste Wege",
     explanation:
-      "Technische und räumliche Probleme werden durch Punkte, Richtungsvektoren, Ebenen und Abstände beschrieben. Zuerst legst du das Koordinatensystem fest, dann übersetzt du die Situation in Objektgleichungen.",
+      "Technische und räumliche Probleme werden durch Punkte, Richtungsvektoren, Ebenen und Abstände beschrieben. Zuerst legst du das Koordinatensystem fest, dann übersetzt du die Situation in Objektgleichungen. Auf einer geneigten Rampe bleiben bei einer vertikalen Messung x und y gleich. Der kürzeste Abstand verläuft entlang der Ebenennormalen.",
     example:
       "Eine Rampe liegt in E: z = 0,2x. Von P(0 | 1 | 4) führt das Lot in Richtung (0,2 | 0 | −1). Aus (0 | 1 | 4) + t(0,2 | 0 | −1) in E folgt 4 − t = 0,04t, also t = 4/1,04 ≈ 3,85. Der Lotfußpunkt ist damit (0,77 | 1 | 0,15).",
     rule:
@@ -175,6 +175,7 @@ const specs = [
     formulas: [
       { name: "Normalenrichtung", html: "ax + by + cz = d → n⃗ = (a | b | c)", quantities: "für Lotgerade zur Ebene" },
       { name: "Abstand", html: "d(P, E) = |n⃗ · P⃗ − d| : |n⃗|", quantities: "Punkt–Ebene" },
+      { name: "Höhendifferenz", html: "Δz = z<sub>P</sub> − mx<sub>P</sub>", quantities: "Vertikale Messung bei E: z = mx" },
     ],
     quiz: {
       question: "Welches Vorgehen ist bei einer räumlichen Modellierungsaufgabe zuerst nötig?",

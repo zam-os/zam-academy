@@ -20,7 +20,7 @@ npm ci
 npm run dev
 ```
 
-Open [the local app](http://localhost:5388/mathematik-bos-12/). Build the
+Open [the local app](http://localhost:5383/mathematik-bos-12/). Build the
 standalone HTML and packaged launchers with `npm run package:zip`. The app
 is set up for [its Academy URL](https://academy.zam-os.org/mathematik-bos-12/)
 after the PR merges.

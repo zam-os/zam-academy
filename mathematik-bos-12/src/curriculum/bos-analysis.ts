@@ -43,9 +43,9 @@ export const POLYNOMIALS: Scenario[] = [
     rule: "Ein Faktor (x − r)ᵐ hat bei x = r eine Nullstelle der Vielfachheit m.",
     quiz: ["Welcher Faktor beschreibt eine doppelte Nullstelle bei −3?", "(x + 3)²", "(x − 3)²", "(x + 3)³", "2(x + 3)"],
     evaluate: k => ({
-      given: `f(x) = (x − ${k})²(x + ${k}) = x³ − ${k}x² − ${k * k}x + ${k ** 3}.`,
+      given: `f(x) = (x − ${k})²(x + ${k}) = x³ − ${k === 1 ? "" : k}x² − ${k === 1 ? "" : k * k}x + ${k ** 3}.`,
       primary: measure("Berührstelle", k, "Die Quadratzahl als Faktor kann das Vorzeichen beim Nulldurchgang nicht wechseln."),
-      transfer: measure("Schnittstelle mit der x-Achse", -k, "Der Linearfaktor x + k wechselt an seiner einfachen Nullstelle das Vorzeichen."),
+      transfer: measure("Schnittstelle mit Vorzeichenwechsel", -k, "Der Linearfaktor x + k wechselt an seiner einfachen Nullstelle das Vorzeichen."),
       drawing: graph("Doppelte und einfache Nullstelle", [-k - 1, k + 1], [{ name: "f", f: x => (x - k) ** 2 * (x + k) }], [[-k, 0], [k, 0]]),
     }),
   },
@@ -59,7 +59,7 @@ export const POLYNOMIALS: Scenario[] = [
     evaluate: k => {
       const r = k + 1;
       return {
-        given: `f(x) = x³ − ${k}x² − ${r * r}x + ${k * r * r}. Bekannt ist f(${k}) = 0.`,
+        given: `f(x) = x³ − ${k === 1 ? "" : k}x² − ${r * r}x + ${k * r * r}. Bekannt ist f(${k}) = 0.`,
         primary: measure("größte Nullstelle", r, `Die Polynomdivision durch x − ${k} ergibt x² − ${r * r}. Die positive Lösung ist ${r}.`),
         transfer: measure("kleinste Nullstelle", -r, "Auch die negative Wurzel erfüllt die quadratische Restgleichung."),
         drawing: graph("Drei Nullstellen nach Polynomdivision", [-r - 1, r + 1], [{ name: "f", f: x => (x - k) * (x * x - r * r) }], [[-r, 0], [r, 0]]),
@@ -74,7 +74,7 @@ export const POLYNOMIALS: Scenario[] = [
     rule: "Der Leitkoeffizient bestimmt das rechte Ende. Der Grad bestimmt, ob das linke Ende dasselbe Vorzeichen hat.",
     quiz: ["Wie verläuft −x³ + 7x² links und rechts?", "Links steigt der Graph, rechts fällt er.", "Beide Enden steigen.", "Beide Enden fallen.", "Links fällt der Graph, rechts steigt er."],
     evaluate: k => ({
-      given: `f(x) = ${k}x⁴ − 3x². Vergleiche x = 2 und x = −3.`,
+      given: `f(x) = ${k === 1 ? "" : k}x⁴ − 3x². Vergleiche x = 2 und x = −3.`,
       primary: measure("f(−2)", 16 * k - 12, "Gerade Potenzen liefern bei −2 dieselben Werte wie bei 2."),
       transfer: measure("f(−3)", 81 * k - 27, "Setze x = −3 ein. Der Term vierten Grades nimmt schneller zu."),
       drawing: graph("Achsensymmetrischer Graph mit dominierendem Leitglied", [-3, 3], [{ name: "f", f: x => k * x ** 4 - 3 * x * x }], [[-2, 16 * k - 12], [2, 16 * k - 12]]),
@@ -133,7 +133,7 @@ export const DERIVATIVE_START: Scenario[] = [
     rule: "Sind die einseitigen Steigungsgrenzwerte verschieden, ist die Funktion dort nicht differenzierbar.",
     quiz: ["Warum ist |x| bei x = 0 nicht differenzierbar?", "Die einseitigen Steigungsgrenzwerte sind verschieden.", "Der Funktionswert ist unendlich.", "Der Graph ist bei 0 unstetig.", "Die rechte Steigung ist 0."],
     evaluate: k => ({
-      given: `f(x) = ${k}|x|, Übergang bei x = 0.`,
+      given: `f(x) = ${k === 1 ? "" : k}|x|, Übergang bei x = 0.`,
       primary: measure("rechtsseitiger Steigungsgrenzwert", k, "Rechts von 0 gilt f(x) = kx."),
       transfer: measure("linksseitiger Steigungsgrenzwert", -k, "Links von 0 gilt f(x) = −kx."),
       drawing: graph("Einseitige Steigungen am Knick", [-2, 2], [{ name: "f", f: x => k * Math.abs(x) }], [[0, 0], [-1, k], [1, k]]),
@@ -177,7 +177,7 @@ export const COMPOSITE: Scenario[] = [{
   rule: "(h(eˣ))′ = h′(eˣ) · eˣ. Multipliziere die äußere Ableitung mit der Ableitung des inneren Terms.",
   quiz: ["Welche Ableitung hat (eˣ − 1)²?", "2(eˣ − 1)eˣ", "2(eˣ − 1)", "2eˣ", "(eˣ − 1)²eˣ"],
   evaluate: k => ({
-    given: `f(x) = ${k}e²ˣ + eˣ. Betrachte x = 0.`,
+    given: `f(x) = ${k === 1 ? "" : k}e²ˣ + eˣ. Betrachte x = 0.`,
     primary: measure("f(0)", k + 1, "Setze e⁰ = 1 in beide Summanden ein."),
     transfer: measure("f′(0)", 2 * k + 1, "Die innere Ableitung von 2x verdoppelt den Koeffizienten des ersten Summanden."),
     drawing: graph("Verkettete Funktion und Ableitung", [-2, 1], [{ name: "f", f: x => k * Math.exp(2 * x) + Math.exp(x) }, { name: "f′", f: x => 2 * k * Math.exp(2 * x) + Math.exp(x) }], [[0, k + 1]]),

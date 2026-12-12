@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { ALL_LESSONS } from "../src/curriculum";
 import { checkTask } from "../src/exercises/checker";
+import { createRng } from "../src/exercises/rng";
 import type { ExerciseTask } from "../src/model/types";
 import { checkLab, checkTasks, checkWriting } from "./contract";
 
@@ -79,5 +80,35 @@ describe("Exact answers of any size", () => {
     expect(statusOf(largeRounded, "1234567,57")).toBe("correct");
     expect(statusOf(largeRounded, "1240000")).toBe("correct");
     expect(statusOf(largeRounded, "1300000")).toBe("wrong");
+  });
+});
+
+describe("Modelling a sloping ramp", () => {
+  it("uses the plane normal at level 1 and separates both distances at level 2", () => {
+    const lesson = ALL_LESSONS.find(({ id }) => id === "r7-modellierung-raum")!;
+    const seen = new Set<number>();
+    for (let seed = 1; seed <= 30; seed++) {
+      const tasks = ([1, 2] as const).map((level) =>
+        lesson.exercises[0].make(createRng(seed), level),
+      );
+      const [guided, transfer] = tasks;
+      const { slope, x, z } = guided.meta!;
+      const [footX, footZ, distance] = guided.fields.map((field) => {
+        if (field.kind !== "number") throw new Error("Expected a numeric answer");
+        return field.answer;
+      });
+      const height = z - slope * x;
+      seen.add(Math.sign(height));
+      expect(footZ).toBeCloseTo(slope * footX);
+      expect(footX - x + slope * (footZ - z)).toBeCloseTo(0);
+      expect(distance).toBeCloseTo(Math.hypot(footX - x, footZ - z));
+      expect(transfer.fields[0]).toMatchObject({ kind: "number", answer: height });
+      expect(transfer.fields[1]).toMatchObject({ kind: "number", answer: distance });
+      expect(transfer.fields[2]).toMatchObject({
+        kind: "choice",
+        correctIndex: height > 0 ? 0 : height < 0 ? 1 : 2,
+      });
+    }
+    expect(seen).toEqual(new Set([-1, 0, 1]));
   });
 });

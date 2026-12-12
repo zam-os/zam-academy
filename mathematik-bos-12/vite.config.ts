@@ -8,7 +8,7 @@ export default defineConfig({
   base: "/mathematik-bos-12/",
   plugins: [viteSingleFile()],
   server: {
-    port: 5388,
+    port: 5383,
     open: false,
   },
   build: {

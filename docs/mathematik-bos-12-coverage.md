@@ -48,6 +48,8 @@ The cell contains one atom and three cards per lesson. The lookup in the
 Academy legacy fixtures and in ZAM's `tests/fixtures/curriculum` and
 `src/kernel/library/bundled-cells.ts` found a BOS optics fixture and no legacy
 BOS mathematics cells. The package uses fresh ULIDs for all atoms and cards.
+The FOS 12 and Gymnasium mathematics cells serve separate school types and
+keep their own card histories.
 
 ## Reproduce the checks
 
