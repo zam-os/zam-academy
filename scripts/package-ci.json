@@ -210,6 +210,15 @@
       "wirtschaft-recht-gymnasium-11/replaces-de-by.json"
     ]
   },
+  "wirtschaft-recht-gymnasium-13": {
+    "appChecks": ["verify-release", "check-curriculum", "verify-legacy"],
+    "appInputs": [
+      "wirtschaft-recht-gymnasium-11/cell.json",
+      "wirtschaft-recht-gymnasium-11/replaces-de-by.json",
+      "wirtschaft-recht-gymnasium-12/cell.json",
+      "wirtschaft-recht-gymnasium-12/replaces-de-by.json"
+    ]
+  },
   "wirtschaft-recht-realschule-8": {"cellChecks": ["validate-migration"]},
   "wirtschaft-recht-realschule-9": {"cellChecks": ["validate-migration"]}
 }
