@@ -151,3 +151,26 @@ it("rounds exact half cents away from zero and reads German and English input", 
   expect(numberMatches("40 Tage", 40)).toBe(true);
   expect(numberMatches("40 Tsd. Stück", 40)).toBe(true);
 });
+
+it("marks a right in the remedies lab only when all its conditions hold", () => {
+  const lab = LABS.leistungsstoerung;
+  const delayStep = (deadline: number, fault: number) =>
+    lab.view({ kind: 0, deadline, fault }).figure.match(/<div class="flow-step flow-(\w+)">(?:(?!<div class="flow-step).)*Verzögerungsschaden/)?.[1];
+  // Without a reminder or calendar date there is no default, even with fault.
+  expect(delayStep(0, 1)).toBe("no");
+  expect(delayStep(1, 0)).toBe("no");
+  expect(delayStep(1, 1)).toBe("ok");
+});
+
+it("lets the inner side decide between attempt and no offence in the offence lab", () => {
+  const lab = LABS.straftat;
+  const text = (s: Record<string, number>) => {
+    const v = lab.view({ objective: 0, intent: 0, justified: 0, age: 0, ...s });
+    return `${v.figure} ${v.readouts.flat().join(" ")}`;
+  };
+  expect(text({ intent: 1 })).toContain("versuchter Körperverletzung");
+  expect(text({ intent: 1 })).not.toContain("Kein Vorsatz");
+  expect(text({ intent: 0 })).not.toMatch(/[Vv]ersuch/);
+  expect(text({ intent: 0 })).toContain("nicht strafbar");
+  expect(text({ objective: 1, intent: 1 })).toContain("Strafbar nach § 223 StGB.");
+});

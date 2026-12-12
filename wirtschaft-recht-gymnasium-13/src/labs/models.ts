@@ -95,11 +95,17 @@ export const LEISTUNGSSTOERUNG: LabDef = {
           ...(kind === 1 ? [step("ok", "Nacherfüllung", "Vorrangig: Reparatur oder neue Sache nach Wahl des Käufers (§ 439 BGB).")] : []),
           step(deadline ? "ok" : "no", "Rücktritt", "§ 323 BGB: erfolglose Frist, kein Vertretenmüssen nötig."),
           step(deadline && fault ? "ok" : "no", "Schadensersatz statt der Leistung", "§§ 280, 281 BGB: erfolglose Frist und Vertretenmüssen."),
-          step(
-            fault ? "ok" : "no",
-            kind === 0 ? "Verzögerungsschaden" : "Schadensersatz neben der Leistung",
-            kind === 0 ? "§§ 280 Abs. 2, 286 BGB, wenn Verzug durch Mahnung oder Kalendertermin vorliegt." : "Für Folgeschäden des Mangels, § 280 Abs. 1 BGB.",
-          ),
+          kind === 0
+            ? step(
+                deadline && fault ? "ok" : "no",
+                "Verzögerungsschaden",
+                !deadline
+                  ? "Verzug fehlt: Dafür braucht es eine Mahnung oder einen Kalendertermin (§ 286 BGB)."
+                  : fault
+                    ? "§§ 280 Abs. 1 und 2, 286 BGB: Die Fristsetzung nach Fälligkeit wirkt zugleich als Mahnung, der Verkäufer ist in Verzug."
+                    : "Ohne Vertretenmüssen kein Verzug (§ 286 Abs. 4 BGB).",
+              )
+            : step(fault ? "ok" : "no", "Schadensersatz neben der Leistung", "Für Folgeschäden des Mangels, § 280 Abs. 1 BGB."),
         ];
     return {
       figure: flow(rows.join("")),
@@ -305,25 +311,27 @@ export const STRAFTAT: LabDef = {
   },
   view: ({ objective, intent, justified, age }) => {
     const tb = objective === 1;
-    const subj = tb && intent === 1;
+    const subj = intent === 1;
     const rw = subj && justified === 0;
     const guilt = rw && age === 0;
-    const verdict = guilt
-      ? "Strafbar nach § 223 StGB."
-      : !tb
-        ? "Keine vollendete Körperverletzung; zu prüfen bliebe ein Versuch."
-        : !subj
-          ? "Kein Vorsatz; zu prüfen bliebe fahrlässige Körperverletzung (§ 229 StGB)."
-          : !rw
-            ? "Durch Notwehr gerechtfertigt (§ 32 StGB), nicht strafbar."
-            : "Schuldunfähig nach § 19 StGB, nicht strafbar.";
+    const verdict = !subj
+      ? tb
+        ? "Kein Vorsatz; zu prüfen bliebe fahrlässige Körperverletzung (§ 229 StGB)."
+        : "Weder Verletzung noch Vorsatz: nicht strafbar. Eine fahrlässige Tat setzt einen eingetretenen Erfolg voraus."
+      : !rw
+        ? "Durch Notwehr gerechtfertigt (§ 32 StGB), nicht strafbar."
+        : !guilt
+          ? "Schuldunfähig nach § 19 StGB, nicht strafbar."
+          : tb
+            ? "Strafbar nach § 223 StGB."
+            : "Strafbar wegen versuchter Körperverletzung (§ 223 Abs. 2 StGB).";
     return {
       figure: flow(
         [
-          step(tb ? "ok" : "no", "Objektiver Tatbestand", tb ? "Handlung, Verletzungserfolg und Kausalität liegen vor." : "Es fehlt der Erfolg."),
-          step(!tb ? "skip" : subj ? "ok" : "no", "Subjektiver Tatbestand", subj ? "Vorsatz: Wissen und Wollen." : "Kein Vorsatz."),
-          step(!subj ? "skip" : rw ? "ok" : "no", "Rechtswidrigkeit", rw ? "Kein Rechtfertigungsgrund." : "Notwehr rechtfertigt die Tat."),
-          step(!rw ? "skip" : guilt ? "ok" : "no", "Schuld", guilt ? "Schuldfähig, kein Entschuldigungsgrund." : "Unter 14 Jahren schuldunfähig."),
+          step(tb ? "ok" : "no", "Objektiver Tatbestand", tb ? "Handlung, Verletzungserfolg und Kausalität liegen vor." : "Kein Verletzungserfolg: Eine vollendete Tat liegt nicht vor."),
+          step(subj ? "ok" : "no", "Subjektiver Tatbestand", subj ? (tb ? "Vorsatz: Wissen und Wollen der Verletzung." : "Vorsatz liegt vor; weil der Erfolg fehlt, wird ein Versuch geprüft.") : "Kein Vorsatz."),
+          step(!subj ? "skip" : rw ? "ok" : "no", "Rechtswidrigkeit", rw ? "Kein Rechtfertigungsgrund." : !subj ? "Entfällt mangels Vorsatz." : "Notwehr rechtfertigt die Tat."),
+          step(!rw ? "skip" : guilt ? "ok" : "no", "Schuld", guilt ? "Schuldfähig, kein Entschuldigungsgrund." : !rw ? "Nicht mehr zu prüfen." : "Unter 14 Jahren schuldunfähig."),
         ].join(""),
       ),
       readouts: [["Ergebnis", verdict]],
