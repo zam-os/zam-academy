@@ -3560,6 +3560,29 @@
       "desc": "Bayerischer LehrplanPLUS für alle drei Informatikkurse. Interaktive Werkstätten, zwei Aufgabenstufen, Fachbegriffe und ZAM-Karten."
     },
     {
+      "id": "informatik-gymnasium-13",
+      "app": "informatik-gymnasium-13",
+      "version": "0.0",
+      "title": "Informatik 13",
+      "fach": "informatik",
+      "grade": 13,
+      "school": "gymnasium",
+      "zweige": "Grundlegend (auch spät beginnend) · erhöht",
+      "lessons": 25,
+      "cards": 50,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Formale Sprachen und Automaten",
+        "Funktionsweise eines Rechners",
+        "Algorithmen und Berechenbarkeit",
+        "Künstliche Intelligenz",
+        "Internet der Dinge"
+      ],
+      "desc": "Entwirf Automaten, trainiere ein kleines Netz und vergleiche Algorithmen. Zwei Lernwege für das grundlegende und das erhöhte Anforderungsniveau."
+    },
+    {
       "id": "geschichte-gymnasium-6",
       "app": "geschichte-gymnasium-6",
       "version": "0.0",

@@ -1,0 +1,976 @@
+{
+  "checked": "2026-12-12",
+  "curriculum": {
+    "gA": {
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/informatik/grundlegend",
+      "snapshot": "tests/fixtures/curriculum-grundlegend.html.gz",
+      "curriculum_sha256": "66380124a7a2c76fbc0734dd93e52c096f0eb120d7d33807dd4c08270a8991ec"
+    },
+    "eA": {
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/informatik/erhoeht",
+      "snapshot": "tests/fixtures/curriculum-erhoeht.html.gz",
+      "curriculum_sha256": "13a17ec3afc5a340327a28eb20cf0aff2932b7e691194aa712297cf34d1d9cd2"
+    }
+  },
+  "areas": [
+    {
+      "track": "gA",
+      "lb": "1",
+      "title": "Formale Sprachen und Automaten",
+      "hours": 16
+    },
+    {
+      "track": "gA",
+      "lb": "2",
+      "title": "Funktionsweise eines Rechners",
+      "hours": 16
+    },
+    {
+      "track": "gA",
+      "lb": "3",
+      "title": "Grenzen der Berechenbarkeit",
+      "hours": 13
+    },
+    {
+      "track": "gA",
+      "lb": "4",
+      "title": "Künstliche Intelligenz",
+      "hours": 18
+    },
+    {
+      "track": "eA",
+      "lb": "1",
+      "title": "Internet der Dinge",
+      "hours": 15
+    },
+    {
+      "track": "eA",
+      "lb": "2",
+      "title": "Künstliche Intelligenz",
+      "hours": 34
+    },
+    {
+      "track": "eA",
+      "lb": "3",
+      "title": "Formale Sprachen und Automaten",
+      "hours": 24
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "title": "Algorithmen, Komplexität und Berechenbarkeit",
+      "hours": 32
+    }
+  ],
+  "rows": [
+    {
+      "track": "gA",
+      "lb": "1",
+      "position": 1,
+      "lessons": [
+        "inf13-sprache"
+      ],
+      "competence": "untersuchen formale Sprachen aus ihrem Alltag (z. B. Autokennzeichen, E-Mail-Adressen, Gleitkommazahlen) und formulieren Regeln, nach denen die Menge der Wörter der jeweiligen Sprache gebildet wird.",
+      "status": "implemented",
+      "evidence": "Locker codes separate syntax from real assignments."
+    },
+    {
+      "track": "gA",
+      "lb": "1",
+      "position": 2,
+      "lessons": [
+        "inf13-grammatik"
+      ],
+      "competence": "definieren Grammatiken zur Erzeugung formaler Sprachen und verwenden zur Notation der Produktionsregeln insbesondere die Erweiterte Backus-Naur-Form (EBNF) und Syntaxdiagramme.",
+      "status": "implemented",
+      "evidence": "An EBNF selector changes a railroad diagram and a derivation tree."
+    },
+    {
+      "track": "gA",
+      "lb": "1",
+      "position": 3,
+      "lessons": [
+        "inf13-dea"
+      ],
+      "competence": "entwerfen zum Erkennen regulärer Sprachen endliche Automaten.",
+      "status": "implemented",
+      "evidence": "A transition-table repair and a Python recognizer test suffixes."
+    },
+    {
+      "track": "gA",
+      "lb": "1",
+      "position": 4,
+      "lessons": [
+        "inf13-dea"
+      ],
+      "competence": "implementieren deterministische endliche Automaten zur automatisierten Überprüfung der Zugehörigkeit von Wörtern zu einer regulären Sprache.",
+      "status": "supported",
+      "evidence": "A transition-table repair and a Python recognizer test suffixes. Adapt the transition table and test the resulting recognizer in a programming environment."
+    },
+    {
+      "track": "gA",
+      "lb": "1",
+      "position": 5,
+      "lessons": [
+        "inf13-klammern"
+      ],
+      "competence": "erläutern anhand von Beispielen wie beliebig tief geschachtelten Klammerausdrücken, dass es Sprachen gibt, die nicht regulär sind. Damit wird ihnen bewusst, dass für die automatisierte Verarbeitung von nicht regulären Sprachen, wie z. B. höheren Programmiersprachen, das Modell des endlichen Automaten nicht ausreicht.",
+      "status": "implemented",
+      "evidence": "A balance trace and a collision argument expose the finite depth limit."
+    },
+    {
+      "track": "gA",
+      "lb": "2",
+      "position": 1,
+      "lessons": [
+        "inf13-von-neumann"
+      ],
+      "competence": "beschreiben die wesentlichen Komponenten eines Computersystems und vergleichen dieses mit der Von-Neumann-Architektur. Dabei erkennen sie, dass die Von-Neumann-Architektur die Grundlage moderner Computersysteme bildet.",
+      "status": "implemented",
+      "evidence": "Follow the direction and meaning of each bus signal."
+    },
+    {
+      "track": "gA",
+      "lb": "2",
+      "position": 2,
+      "lessons": [
+        "inf13-register"
+      ],
+      "competence": "erläutern den Aufbau und die Funktionsweise einer Registermaschine.",
+      "status": "implemented",
+      "evidence": "Single-step LOAD, SUB and conditional branches."
+    },
+    {
+      "track": "gA",
+      "lb": "2",
+      "position": 3,
+      "lessons": [
+        "inf13-register"
+      ],
+      "competence": "erläutern die Abarbeitung eines Programms durch eine Registermaschine und beschreiben den zugrunde liegenden Algorithmus, z. B. in einer höheren Programmiersprache oder einem Struktogramm.",
+      "status": "implemented",
+      "evidence": "Single-step LOAD, SUB and conditional branches."
+    },
+    {
+      "track": "gA",
+      "lb": "2",
+      "position": 4,
+      "lessons": [
+        "inf13-register"
+      ],
+      "competence": "setzen einfache Algorithmen in Assemblersprache um und testen diese Programme mithilfe einer Registermaschinensimulation.",
+      "status": "supported",
+      "evidence": "Single-step LOAD, SUB and conditional branches. The simulator runs selectable instructions. Write a whole assembly program separately."
+    },
+    {
+      "track": "gA",
+      "lb": "3",
+      "position": 1,
+      "lessons": [
+        "inf13-laufzeit"
+      ],
+      "competence": "bewerten durch Zeitmessungen und Zählverfahren (z. B. Zählen der Aufrufe bei der Ausführung rekursiver Algorithmen, Zählen der zeitkritischen Anweisungen) den Laufzeitaufwand von Algorithmen.",
+      "status": "implemented",
+      "evidence": "Count comparisons and time repeated searches locally."
+    },
+    {
+      "track": "gA",
+      "lb": "3",
+      "position": 2,
+      "lessons": [
+        "inf13-suchraum"
+      ],
+      "competence": "begründen, dass ein hoher Laufzeitaufwand sicherheitsrelevant sein kann, z. B. bei der Ermittlung eines Passworts mit dem Brute-Force-Verfahren.",
+      "status": "implemented",
+      "evidence": "Compare growth when adding independent switches."
+    },
+    {
+      "track": "gA",
+      "lb": "3",
+      "position": 3,
+      "lessons": [
+        "inf13-halten"
+      ],
+      "competence": "erläutern exemplarisch durch Plausibilitätsbetrachtungen zum Halteproblem, dass es Probleme gibt, die nicht automatisiert lösbar sind.",
+      "status": "implemented",
+      "evidence": "Invert both predictions for self-application."
+    },
+    {
+      "track": "gA",
+      "lb": "4",
+      "position": 1,
+      "lessons": [
+        "inf13-netz"
+      ],
+      "competence": "erklären den prinzipiellen Aufbau eines künstlichen neuronalen Netzes, führen an einfachen Beispielen eine Forward Propagation zu gegebenen Eingabewerten durch und beschreiben die Zielsetzung der Fehlerrückführung.",
+      "status": "implemented",
+      "evidence": "Compute activation and squared error."
+    },
+    {
+      "track": "gA",
+      "lb": "4",
+      "position": 2,
+      "lessons": [
+        "inf13-training"
+      ],
+      "competence": "analysieren unter Verwendung einer geeigneten Software den Einfluss von Trainingsdaten und Hyperparametern, insbesondere der Anzahl von Schichten und Neuronen, auf den Lernerfolg künstlicher neuronaler Netze.",
+      "status": "implemented",
+      "evidence": "Compare test errors after training at different widths, depths and sampling locations."
+    },
+    {
+      "track": "gA",
+      "lb": "4",
+      "position": 3,
+      "lessons": [
+        "inf13-cluster"
+      ],
+      "competence": "beschreiben die Funktionsweise des k-Means-Algorithmus als Beispiel unüberwachten Lernens und implementieren diesen für ein Beispiel.",
+      "status": "supported",
+      "evidence": "Reassign measurements for different k and data sets. Trace assignment and update, then implement the functions independently."
+    },
+    {
+      "track": "gA",
+      "lb": "4",
+      "position": 4,
+      "lessons": [
+        "inf13-cluster"
+      ],
+      "competence": "analysieren für verschiedene Eingabedaten die Ergebnisse, die der k-Means-Algorithmus in Abhängigkeit von k liefert.",
+      "status": "implemented",
+      "evidence": "Reassign measurements for different k and data sets."
+    },
+    {
+      "track": "gA",
+      "lb": "4",
+      "position": 5,
+      "lessons": [
+        "inf13-lernen"
+      ],
+      "competence": "erläutern die Grundprinzipien überwachten Lernens (supervised learning), unüberwachten Lernens (unsupervised learning) und bestärkenden Lernens (reinforcement learning).",
+      "status": "implemented",
+      "evidence": "Match learning signals with robot tasks."
+    },
+    {
+      "track": "gA",
+      "lb": "4",
+      "position": 6,
+      "lessons": [
+        "inf13-urteil"
+      ],
+      "competence": "nehmen zu aktuellen Einsatzmöglichkeiten des maschinellen Lernens (z. B. Gesichtserkennung, Clustering von Kundendaten zu Marketingzwecken) Stellung, indem sie Chancen und Risiken beschreiben und diese hinsichtlich individueller und gesellschaftlicher Verantwortung bewerten.",
+      "status": "implemented",
+      "evidence": "Compare group errors, alternatives and responsibility at an entrance."
+    },
+    {
+      "track": "eA",
+      "lb": "1",
+      "position": 1,
+      "lessons": [
+        "inf13-sensor"
+      ],
+      "competence": "erläutern den Begriff Internet der Dinge (IoT, Internet of Things) und beschreiben Einsatzmöglichkeiten von IoT-Systemen, z. B. Smarthome.",
+      "status": "implemented",
+      "evidence": "Vary measurements and the actuator threshold."
+    },
+    {
+      "track": "eA",
+      "lb": "1",
+      "position": 2,
+      "lessons": [
+        "inf13-sensor"
+      ],
+      "competence": "entwickeln Anwendungen für eine Physical-Computing-Plattform, z. B. zur Erfassung von Messdaten mit Sensoren und zur Steuerung von Aktoren.",
+      "status": "supported",
+      "evidence": "Vary measurements and the actuator threshold. Implement the threshold controller on a physical board in class."
+    },
+    {
+      "track": "eA",
+      "lb": "1",
+      "position": 3,
+      "lessons": [
+        "inf13-server"
+      ],
+      "competence": "entwickeln im Team eine Client-Server-Anwendung in einem lokalen Netzwerk unter Verwendung einer Physical-Computing-Plattform, um Daten zu erfassen, zu verarbeiten, darzustellen und (persistent) zu speichern, z. B. mithilfe eines Datenbankservers. Dabei verwenden sie geeignete Protokolle.",
+      "status": "supported",
+      "evidence": "Test validation and persistence across a simulated restart. The storage model and interface brief prepare a team implementation on a local network."
+    },
+    {
+      "track": "eA",
+      "lb": "1",
+      "position": 4,
+      "lessons": [
+        "inf13-schutz"
+      ],
+      "competence": "analysieren IoT-Systeme, die auch außerhalb eines lokalen Netzwerks erreichbar sind, insbesondere im Hinblick auf mögliche Angriffsszenarien.",
+      "status": "implemented",
+      "evidence": "Test role decisions and weigh remote access against privacy."
+    },
+    {
+      "track": "eA",
+      "lb": "1",
+      "position": 5,
+      "lessons": [
+        "inf13-schutz"
+      ],
+      "competence": "erweitern ihre entwickelte Client-Server-Anwendung zu einem einfachen IoT-System, auf das auch von außerhalb des lokalen Netzwerks zugegriffen werden kann, und ergreifen dabei Sicherheitsmaßnahmen zum Schutz vor möglichen Angriffen.",
+      "status": "supported",
+      "evidence": "Test role decisions and weigh remote access against privacy. The role model prepares the supervised extension of the classroom installation."
+    },
+    {
+      "track": "eA",
+      "lb": "1",
+      "position": 6,
+      "lessons": [
+        "inf13-schutz"
+      ],
+      "competence": "erläutern Chancen und Risiken des Internets der Dinge aus individueller und gesellschaftlicher Sicht. Dabei reflektieren sie insbesondere ihren eigenen Umgang mit IoT-Systemen.",
+      "status": "implemented",
+      "evidence": "Test role decisions and weigh remote access against privacy."
+    },
+    {
+      "track": "eA",
+      "lb": "2",
+      "position": 1,
+      "lessons": [
+        "inf13-wissen"
+      ],
+      "competence": "erstellen eine Wissensbasis zu einem abgeschlossenen System der realen Welt (z. B. Stammbaum) durch die Angabe von Fakten und Regeln. Dabei verwenden sie auch rekursive Beschreibungen.",
+      "status": "implemented",
+      "evidence": "Choose facts and a query and trace recursive descendants."
+    },
+    {
+      "track": "eA",
+      "lb": "2",
+      "position": 2,
+      "lessons": [
+        "inf13-wissen"
+      ],
+      "competence": "entwerfen Anfragen an eine Wissensbasis mithilfe eines Softwaresystems zur Lösung von Fragestellungen, z. B. Färbung von Landkarten, logische Rätsel.",
+      "status": "implemented",
+      "evidence": "Choose facts and a query and trace recursive descendants."
+    },
+    {
+      "track": "eA",
+      "lb": "2",
+      "position": 3,
+      "lessons": [
+        "inf13-wissen"
+      ],
+      "competence": "untersuchen und beschreiben an Beispielen die Strategie der automatisierten Ableitung von Aussagen durch eine Inferenzmaschine.",
+      "status": "implemented",
+      "evidence": "Choose facts and a query and trace recursive descendants."
+    },
+    {
+      "track": "eA",
+      "lb": "2",
+      "position": 4,
+      "lessons": [
+        "inf13-netz"
+      ],
+      "competence": "erklären den prinzipiellen Aufbau eines künstlichen neuronalen Netzes, führen an einfachen Beispielen eine Forward Propagation zu gegebenen Eingabewerten durch und beschreiben die Zielsetzung der Fehlerrückführung.",
+      "status": "implemented",
+      "evidence": "Compute activation and squared error."
+    },
+    {
+      "track": "eA",
+      "lb": "2",
+      "position": 5,
+      "lessons": [
+        "inf13-training"
+      ],
+      "competence": "analysieren unter Verwendung einer geeigneten Software den Einfluss von Trainingsdaten und Hyperparametern, insbesondere der Anzahl von Schichten und Neuronen, auf den Lernerfolg künstlicher neuronaler Netze.",
+      "status": "implemented",
+      "evidence": "Compare test errors after training at different widths, depths and sampling locations."
+    },
+    {
+      "track": "eA",
+      "lb": "2",
+      "position": 6,
+      "lessons": [
+        "inf13-cluster"
+      ],
+      "competence": "beschreiben die Funktionsweise des k-Means-Algorithmus als Beispiel unüberwachten Lernens und implementieren diesen für ein Beispiel.",
+      "status": "supported",
+      "evidence": "Reassign measurements for different k and data sets. Trace assignment and update, then implement the functions independently."
+    },
+    {
+      "track": "eA",
+      "lb": "2",
+      "position": 7,
+      "lessons": [
+        "inf13-cluster"
+      ],
+      "competence": "analysieren für verschiedene Eingabedaten die Ergebnisse, die der k-Means-Algorithmus in Abhängigkeit von k liefert.",
+      "status": "implemented",
+      "evidence": "Reassign measurements for different k and data sets."
+    },
+    {
+      "track": "eA",
+      "lb": "2",
+      "position": 8,
+      "lessons": [
+        "inf13-lernen"
+      ],
+      "competence": "erläutern die Grundprinzipien überwachten Lernens (supervised learning), unüberwachten Lernens (unsupervised learning) und bestärkenden Lernens (reinforcement learning).",
+      "status": "implemented",
+      "evidence": "Match learning signals with robot tasks."
+    },
+    {
+      "track": "eA",
+      "lb": "2",
+      "position": 9,
+      "lessons": [
+        "inf13-cluster",
+        "inf13-training"
+      ],
+      "competence": "wenden ein maschinelles Lernverfahren auf eine Problemstellung an. Mithilfe geeigneter Softwaresysteme bereiten sie dabei je nach Verfahren Daten vor, variieren Parameter und interpretieren und bewerten ihre Ergebnisse.",
+      "status": "implemented",
+      "evidence": "Reassign measurements for different k and data sets. Compare test errors after training at different widths, depths and sampling locations."
+    },
+    {
+      "track": "eA",
+      "lb": "2",
+      "position": 10,
+      "lessons": [
+        "inf13-urteil"
+      ],
+      "competence": "nehmen zu aktuellen Einsatzmöglichkeiten des maschinellen Lernens (z. B. Gesichtserkennung, Clustering von Kundendaten zu Marketingzwecken) Stellung, indem sie Chancen und Risiken beschreiben und diese hinsichtlich individueller und gesellschaftlicher Verantwortung bewerten.",
+      "status": "implemented",
+      "evidence": "Compare group errors, alternatives and responsibility at an entrance."
+    },
+    {
+      "track": "eA",
+      "lb": "3",
+      "position": 1,
+      "lessons": [
+        "inf13-sprache"
+      ],
+      "competence": "untersuchen formale Sprachen aus ihrem Alltag (z. B. Autokennzeichen, E-Mail-Adressen, Gleitkommazahlen) und formulieren Regeln, nach denen die Menge der Wörter der jeweiligen Sprache gebildet wird.",
+      "status": "implemented",
+      "evidence": "Locker codes separate syntax from real assignments."
+    },
+    {
+      "track": "eA",
+      "lb": "3",
+      "position": 2,
+      "lessons": [
+        "inf13-grammatik"
+      ],
+      "competence": "definieren Grammatiken zur Erzeugung formaler Sprachen. Für geeignete Grammatiken verwenden sie zur Notation der Produktionsregeln insbesondere die Erweiterte Backus-Naur-Form (EBNF) und Syntaxdiagramme.",
+      "status": "implemented",
+      "evidence": "An EBNF selector changes a railroad diagram and a derivation tree."
+    },
+    {
+      "track": "eA",
+      "lb": "3",
+      "position": 3,
+      "lessons": [
+        "inf13-dea"
+      ],
+      "competence": "entwerfen zum Erkennen regulärer Sprachen endliche Automaten.",
+      "status": "implemented",
+      "evidence": "A transition-table repair and a Python recognizer test suffixes."
+    },
+    {
+      "track": "eA",
+      "lb": "3",
+      "position": 4,
+      "lessons": [
+        "inf13-dea"
+      ],
+      "competence": "implementieren deterministische endliche Automaten zur automatisierten Überprüfung der Zugehörigkeit von Wörtern zu einer regulären Sprache.",
+      "status": "supported",
+      "evidence": "A transition-table repair and a Python recognizer test suffixes. Adapt the transition table and test the resulting recognizer in a programming environment."
+    },
+    {
+      "track": "eA",
+      "lb": "3",
+      "position": 5,
+      "lessons": [
+        "inf13-nea"
+      ],
+      "competence": "erläutern das Konzept des Nichtdeterminismus bei Automaten anhand geeigneter Beispiele.",
+      "status": "implemented",
+      "evidence": "Selecting the guessed position distinguishes one run from acceptance."
+    },
+    {
+      "track": "eA",
+      "lb": "3",
+      "position": 6,
+      "lessons": [
+        "inf13-klammern"
+      ],
+      "competence": "erläutern anhand von Beispielen wie beliebig tief geschachtelten Klammerausdrücken, dass es Sprachen gibt, die nicht regulär sind. Damit wird ihnen bewusst, dass für die automatisierte Verarbeitung von nicht regulären Sprachen, wie z. B. höheren Programmiersprachen, das Modell des endlichen Automaten nicht ausreicht.",
+      "status": "implemented",
+      "evidence": "A balance trace and a collision argument expose the finite depth limit."
+    },
+    {
+      "track": "eA",
+      "lb": "3",
+      "position": 7,
+      "lessons": [
+        "inf13-turing"
+      ],
+      "competence": "beschreiben das Modell der Turingmaschine und erläutern anhand von Beispielen ihre Funktionsweise bei der Erkennung von Sprachen.",
+      "status": "implemented",
+      "evidence": "Follow parity states and the tape head."
+    },
+    {
+      "track": "eA",
+      "lb": "3",
+      "position": 8,
+      "lessons": [
+        "inf13-turing"
+      ],
+      "competence": "entwerfen Turingmaschinen für einfache Beispiele Turing-erkennbarer Sprachen.",
+      "status": "supported",
+      "evidence": "Follow parity states and the tape head. Trace a parity machine and adapt its transitions on paper."
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "position": 1,
+      "lessons": [
+        "inf13-inkrement"
+      ],
+      "competence": "erläutern den Begriff Turing-Berechenbarkeit und zeigen für einfache Funktionen (z. B. Inkrement einer Binärzahl, Summe binärer Zahlen) durch Angabe einer passenden Turingmaschine, dass diese Funktionen Turing-berechenbar sind. Sie präzisieren den Algorithmusbegriff und nennen die Äquivalenz verschiedener Berechnungsmodelle (Church-Turing-These).",
+      "status": "implemented",
+      "evidence": "Trace binary carry and relate effective procedures to machine models."
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "position": 2,
+      "lessons": [
+        "inf13-laufzeit"
+      ],
+      "competence": "bewerten durch Zeitmessungen und Zählverfahren (z. B. Zählen der Aufrufe bei der Ausführung rekursiver Algorithmen, Zählen der zeitkritischen Anweisungen) den Laufzeitaufwand von Algorithmen.",
+      "status": "implemented",
+      "evidence": "Count comparisons and time repeated searches locally."
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "position": 3,
+      "lessons": [
+        "inf13-sortieren"
+      ],
+      "competence": "beschreiben das asymptotische Laufzeitverhalten von Algorithmen unter Verwendung der Landau-Notation.",
+      "status": "implemented",
+      "evidence": "Compare measured key comparisons with asymptotic bounds."
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "position": 4,
+      "lessons": [
+        "inf13-suchraum"
+      ],
+      "competence": "begründen, dass ein hoher Laufzeitaufwand sicherheitsrelevant sein kann, z. B. bei der Ermittlung eines Passworts mit dem Brute-Force-Verfahren.",
+      "status": "implemented",
+      "evidence": "Compare growth when adding independent switches."
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "position": 5,
+      "lessons": [
+        "inf13-sortieren",
+        "inf13-rucksack",
+        "inf13-clique"
+      ],
+      "competence": "entwerfen Algorithmen zur Lösung von Problemen und implementieren ausgewählte Beispiele. Dazu wenden sie geeignete Strategien an, wählen passende Datenstrukturen und nutzen ggf. die Möglichkeit, ein Problem auf ein anderes zurückzuführen (z. B. das SAT-Problem auf das Cliquenproblem); sie betrachten dabei auch Algorithmen, die Näherungslösungen liefern, z. B. zur Lösung des Handlungsreisendenproblems.",
+      "status": "supported",
+      "evidence": "Compare measured key comparisons with asymptotic bounds. Compare a greedy selection with the best subset. Select compatible literals and justify both directions of the reduction. Test strategies on small instances. Write and test independent implementations outside the app."
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "position": 6,
+      "lessons": [
+        "inf13-sortieren",
+        "inf13-rucksack"
+      ],
+      "competence": "vergleichen und beurteilen Algorithmen zur Lösung eines Problems u. a. hinsichtlich des Laufzeitverhaltens und schätzen die Komplexität des betrachteten Problems ab.",
+      "status": "implemented",
+      "evidence": "Compare measured key comparisons with asymptotic bounds. Compare a greedy selection with the best subset."
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "position": 7,
+      "lessons": [
+        "inf13-np"
+      ],
+      "competence": "beschreiben die Definition der Komplexitätsklassen P und NP sowie die Bedeutung der Fragestellung P≟NP, insbesondere für moderne Verschlüsselungsverfahren.",
+      "status": "implemented",
+      "evidence": "Check a certificate and discuss the implications of efficient search."
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "position": 8,
+      "lessons": [
+        "inf13-halten"
+      ],
+      "competence": "erläutern das Halteproblem als Beispiel für Probleme, die nicht berechenbar sind.",
+      "status": "implemented",
+      "evidence": "Invert both predictions for self-application."
+    }
+  ],
+  "contents": [
+    {
+      "track": "gA",
+      "lb": "1",
+      "position": 1,
+      "lessons": [
+        "inf13-sprache"
+      ],
+      "content": "formale Sprache als Menge von Wörtern über einem Alphabet: Zeichen, Alphabet (Zeichenvorrat), Wort (Zeichenkette), Syntax, Semantik"
+    },
+    {
+      "track": "gA",
+      "lb": "1",
+      "position": 2,
+      "lessons": [
+        "inf13-grammatik"
+      ],
+      "content": "Grammatik: Terminal, Nichtterminal, Produktionsregel, Startsymbol"
+    },
+    {
+      "track": "gA",
+      "lb": "1",
+      "position": 3,
+      "lessons": [
+        "inf13-grammatik"
+      ],
+      "content": "Notation formaler Sprachen: u. a. Syntaxdiagramm und Erweiterte Backus-Naur-Form (EBNF)"
+    },
+    {
+      "track": "gA",
+      "lb": "1",
+      "position": 4,
+      "lessons": [
+        "inf13-grammatik"
+      ],
+      "content": "Ableitung eines Wortes einer formalen Sprache als Folge von Regelanwendungen, Ableitungsbaum"
+    },
+    {
+      "track": "gA",
+      "lb": "1",
+      "position": 5,
+      "lessons": [
+        "inf13-dea"
+      ],
+      "content": "endlicher Automat: deterministisch, nichtdeterministisch; Zustandsmenge, Eingabealphabet, Zustandsübergang, Startzustand, Endzustand, Fehlerzustand (Fangzustand); reguläre Sprache"
+    },
+    {
+      "track": "gA",
+      "lb": "2",
+      "position": 1,
+      "lessons": [
+        "inf13-von-neumann"
+      ],
+      "content": "Von-Neumann-Architektur als grundlegendes Modell für moderne Rechner: Prozessor (Rechenwerk, Steuerwerk), Speicher, Ein- und Ausgabeeinheit, Bussystem (Datenbus, Steuerbus, Adressbus)"
+    },
+    {
+      "track": "gA",
+      "lb": "2",
+      "position": 2,
+      "lessons": [
+        "inf13-register"
+      ],
+      "content": "Registermaschine: Akkumulator, Befehlsregister, Befehlszähler, Statusregister, Befehlszyklus"
+    },
+    {
+      "track": "gA",
+      "lb": "2",
+      "position": 3,
+      "lessons": [
+        "inf13-register"
+      ],
+      "content": "Kontrollstrukturen in Assemblersprache"
+    },
+    {
+      "track": "gA",
+      "lb": "3",
+      "position": 1,
+      "lessons": [
+        "inf13-laufzeit",
+        "inf13-suchraum"
+      ],
+      "content": "Laufzeitaufwand von Algorithmen (linear, quadratisch als Beispiele für polynomiales Laufzeitverhalten; exponentiell, logarithmisch), Best Case, Average Case, Worst Case"
+    },
+    {
+      "track": "gA",
+      "lb": "3",
+      "position": 2,
+      "lessons": [
+        "inf13-suchraum"
+      ],
+      "content": "Brute-Force-Verfahren"
+    },
+    {
+      "track": "gA",
+      "lb": "3",
+      "position": 3,
+      "lessons": [
+        "inf13-halten"
+      ],
+      "content": "Halteproblem (Widerspruchsbeweis)"
+    },
+    {
+      "track": "gA",
+      "lb": "4",
+      "position": 1,
+      "lessons": [
+        "inf13-netz",
+        "inf13-training"
+      ],
+      "content": "neuronales Netz: Ein-, Ausgabeschicht, verdeckte Schicht, Gewichte; Forward Propagation und Fehlerrückführung (Backpropagation), Kostenfunktion"
+    },
+    {
+      "track": "gA",
+      "lb": "4",
+      "position": 2,
+      "lessons": [
+        "inf13-cluster"
+      ],
+      "content": "Clustering, k-Means-Algorithmus"
+    },
+    {
+      "track": "gA",
+      "lb": "4",
+      "position": 3,
+      "lessons": [
+        "inf13-lernen"
+      ],
+      "content": "maschinelles Lernen: überwachtes Lernen (supervised learning), unüberwachtes Lernen (unsupervised learning), bestärkendes Lernen (reinforcement learning)"
+    },
+    {
+      "track": "gA",
+      "lb": "4",
+      "position": 4,
+      "lessons": [
+        "inf13-urteil"
+      ],
+      "content": "ethische Fragen bei Künstlicher Intelligenz"
+    },
+    {
+      "track": "eA",
+      "lb": "1",
+      "position": 1,
+      "lessons": [
+        "inf13-sensor",
+        "inf13-server"
+      ],
+      "content": "Internet der Dinge (IoT, Internet of Things): u. a. Sensoren, Aktoren, Client, Server"
+    },
+    {
+      "track": "eA",
+      "lb": "1",
+      "position": 2,
+      "lessons": [
+        "inf13-schutz"
+      ],
+      "content": "Sicherheitsmaßnahmen: organisatorisch (z. B. Richtlinien, Passwortregeln), technisch (z. B. Antivirensoftware, Firewall, Verschlüsselung, Sandbox), physisch, z. B. Zugangskontrolle"
+    },
+    {
+      "track": "eA",
+      "lb": "2",
+      "position": 1,
+      "lessons": [
+        "inf13-wissen"
+      ],
+      "content": "wissensbasiertes System: Wissensbasis (Prädikat, Fakt, Regel), Inferenzmaschine"
+    },
+    {
+      "track": "eA",
+      "lb": "2",
+      "position": 2,
+      "lessons": [
+        "inf13-netz",
+        "inf13-training"
+      ],
+      "content": "neuronales Netz: Ein-, Ausgabeschicht, verdeckte Schicht, Gewichte; Forward Propagation und Fehlerrückführung (Backpropagation), Kostenfunktion"
+    },
+    {
+      "track": "eA",
+      "lb": "2",
+      "position": 3,
+      "lessons": [
+        "inf13-cluster"
+      ],
+      "content": "Clustering, k-Means-Algorithmus"
+    },
+    {
+      "track": "eA",
+      "lb": "2",
+      "position": 4,
+      "lessons": [
+        "inf13-lernen"
+      ],
+      "content": "maschinelles Lernen: überwachtes Lernen (supervised learning), unüberwachtes Lernen (unsupervised learning), bestärkendes Lernen (reinforcement learning)"
+    },
+    {
+      "track": "eA",
+      "lb": "2",
+      "position": 5,
+      "lessons": [
+        "inf13-urteil"
+      ],
+      "content": "ethische Fragen bei Künstlicher Intelligenz"
+    },
+    {
+      "track": "eA",
+      "lb": "3",
+      "position": 1,
+      "lessons": [
+        "inf13-sprache"
+      ],
+      "content": "formale Sprache als Menge von Wörtern über einem Alphabet: Zeichen, Alphabet (Zeichenvorrat), Wort (Zeichenkette), Syntax, Semantik"
+    },
+    {
+      "track": "eA",
+      "lb": "3",
+      "position": 2,
+      "lessons": [
+        "inf13-grammatik"
+      ],
+      "content": "Grammatik: Terminal, Nichtterminal, Produktionsregel, Startsymbol"
+    },
+    {
+      "track": "eA",
+      "lb": "3",
+      "position": 3,
+      "lessons": [
+        "inf13-grammatik"
+      ],
+      "content": "Notation formaler Sprachen: u. a. Syntaxdiagramm und Erweiterte Backus-Naur-Form (EBNF)"
+    },
+    {
+      "track": "eA",
+      "lb": "3",
+      "position": 4,
+      "lessons": [
+        "inf13-grammatik"
+      ],
+      "content": "Ableitung eines Wortes einer formalen Sprache als Folge von Regelanwendungen; Ableitungsbaum"
+    },
+    {
+      "track": "eA",
+      "lb": "3",
+      "position": 5,
+      "lessons": [
+        "inf13-dea"
+      ],
+      "content": "endlicher Automat: Zustandsmenge, Eingabealphabet, Zustandsübergang, Startzustand, Endzustand, Fehlerzustand (Fangzustand); reguläre Sprache"
+    },
+    {
+      "track": "eA",
+      "lb": "3",
+      "position": 6,
+      "lessons": [
+        "inf13-nea"
+      ],
+      "content": "Automat: deterministisch, nichtdeterministisch"
+    },
+    {
+      "track": "eA",
+      "lb": "3",
+      "position": 7,
+      "lessons": [
+        "inf13-turing"
+      ],
+      "content": "Turingmaschine: Zustandsmenge, Eingabealphabet, Bandalphabet, Zustandsübergang, Konfiguration; Turing-erkennbare Sprache"
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "position": 1,
+      "lessons": [
+        "inf13-inkrement"
+      ],
+      "content": "Berechenbarkeit: Turing-berechenbar, Algorithmus, Church-Turing-These"
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "position": 2,
+      "lessons": [
+        "inf13-laufzeit",
+        "inf13-suchraum"
+      ],
+      "content": "Laufzeitaufwand von Algorithmen (linear, quadratisch als Beispiele für polynomiales Laufzeitverhalten, exponentiell, logarithmisch), Best Case, Average Case, Worst Case"
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "position": 3,
+      "lessons": [
+        "inf13-sortieren"
+      ],
+      "content": "Algorithmen: u. a. die Sortieralgorithmen Bubblesort, Mergesort"
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "position": 4,
+      "lessons": [
+        "inf13-sortieren"
+      ],
+      "content": "Landausche O-Notation"
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "position": 5,
+      "lessons": [
+        "inf13-rucksack",
+        "inf13-sortieren",
+        "inf13-clique"
+      ],
+      "content": "Lösungsstrategien: Brute-Force, Greedy, Divide and Conquer, Zurückführen auf ein bereits gelöstes Problem"
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "position": 6,
+      "lessons": [
+        "inf13-rucksack",
+        "inf13-sortieren",
+        "inf13-clique"
+      ],
+      "content": "Probleme: Sortierproblem, SAT-Problem, Handlungsreisendenproblem, Rucksackproblem, Cliquenproblem"
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "position": 7,
+      "lessons": [
+        "inf13-sortieren",
+        "inf13-rucksack"
+      ],
+      "content": "Komplexität von Problemen, Komplexität von Algorithmen"
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "position": 8,
+      "lessons": [
+        "inf13-np"
+      ],
+      "content": "Mengen P und NP"
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "position": 9,
+      "lessons": [
+        "inf13-halten"
+      ],
+      "content": "Halteproblem"
+    }
+  ],
+  "optional_lessons": []
+}
