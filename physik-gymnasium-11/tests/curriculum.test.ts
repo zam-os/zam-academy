@@ -370,10 +370,10 @@ describe("published lesson and cell contract", () => {
       .filter((r) => r.category === "A")
       .map((r) => r.academy_slug);
     expect(new Set(successors).size).toBe(successors.length);
-    // Approved by Thomas on 2026-11-10 (three A); on 2026-12-12 he decided that
-    // Physik 11 also takes the old grade-13 relativity cell (one more A).
+    // Approved by Thomas on 2026-11-10 (three A); on 2026-12-12 he approved that
+    // Physik 11 also takes the old grade-13 relativity cell (one more A, three C).
     expect(mapping.status).toBe("approved");
-    expect(mapping.approved).toBe("2026-11-10");
+    expect(mapping.approved).toBe("2026-12-12");
     expect(items.filter((i) => (i.replaces?.length ?? 0) > 0)).toHaveLength(4);
     expect(cell.retired_items ?? []).toEqual([]);
   });

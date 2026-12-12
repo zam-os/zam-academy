@@ -63,7 +63,7 @@ Abgeglichen wurden sechs `de-by`-Zellen in zam-os/zam (Commit `ea825d1c1147fcc5f
 
 **Freigegeben am 10.11.2026.** Thomas hat die Zuordnung im Claude-Code-Chat zu zam-os/zam-academy#111 ausdrücklich freigegeben („Freigabe für die Zellen erteile ich“, auf Rückfrage: „3 A, alle fünf Zellen“). `replaces-de-by.json` hat `"status": "approved"` und `"approved": "2026-11-10"`. Die Zelle deklariert mit ihrer ersten Veröffentlichung genau die drei `replaces` der A-Zeilen und kein `retired_items`; die 17 C-Karten bleiben aktiv.
 
-**Ergänzt am 12.12.2026.** Auf die Frage in zam-os/zam-academy#337, ob Physik 11 die alte Relativitätszelle der Jahrgangsstufe 13 übernehmen soll, antwortete Thomas „Yes, Physik 11“. Seither steht die Relativitätszelle hier: 1 A (Zeitdilatation → `ph11-zeitdilatation`) und 3 C. Die Zelle steigt dafür auf Version `2026.12.1`.
+**Ergänzt am 12.12.2026.** Auf die Frage in zam-os/zam-academy#337, ob Physik 11 die alte Relativitätszelle der Jahrgangsstufe 13 übernehmen soll, antwortete Thomas „Yes, Physik 11“. Seither steht die Relativitätszelle hier: 1 A (Zeitdilatation → `ph11-zeitdilatation`) und 3 C. Diese Einordnung gab Thomas am selben Tag mit „Rows approved“ frei (zam-os/zam-academy#338); `replaces-de-by.json` trägt jetzt `"approved": "2026-12-12"`. Die Zelle steigt dafür auf Version `2026.12.1`.
 
 Die beiden Physik-10-Zellen bleiben nach Thomas’ Entscheidung in diesem Abgleich, weil ein Paket Physik 10 Gymnasium nach LehrplanPLUS zu Kreisbewegung und Wellen keine Lektion haben wird.
 
