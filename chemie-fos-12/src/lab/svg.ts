@@ -1,4 +1,5 @@
 import type { LabValues, ReadoutValues } from "../model/types";
+import { escPlain, escSvg, plainText } from "../text";
 
 /**
  * Small SVG builders the lab drawings share. Colours come from CSS classes
@@ -31,7 +32,7 @@ export function clamp(value: number, min: number, max: number): number {
 }
 
 export function open(label: string): string {
-  return `<svg class="lab-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(label)}" preserveAspectRatio="xMidYMid meet">`;
+  return `<svg class="lab-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="${escPlain(label)}" preserveAspectRatio="xMidYMid meet">`;
 }
 
 export function text(
@@ -41,7 +42,7 @@ export function text(
   cls = "lab-text",
   anchor: "start" | "middle" | "end" = "start",
 ): string {
-  return `<text x="${r1(x)}" y="${r1(y)}" class="${cls}" text-anchor="${anchor}">${esc(content)}</text>`;
+  return `<text x="${r1(x)}" y="${r1(y)}" class="${cls}" text-anchor="${anchor}">${escSvg(content)}</text>`;
 }
 
 export function line(x1: number, y1: number, x2: number, y2: number, cls: string): string {
@@ -179,7 +180,7 @@ export function handle(
   cls = "lab-handle",
 ): string {
   return (
-    `<g class="${cls}" data-handle="${id}" tabindex="0" role="button" aria-label="${esc(label)} (ziehen oder Pfeiltasten)">` +
+    `<g class="${cls}" data-handle="${id}" tabindex="0" role="button" aria-label="${escPlain(label)} (ziehen oder Pfeiltasten)">` +
     `<circle cx="${r1(x)}" cy="${r1(y)}" r="16" class="lab-handle-hit" />` +
     `<circle cx="${r1(x)}" cy="${r1(y)}" r="7.5" class="lab-handle-dot" />` +
     `</g>`
@@ -410,7 +411,9 @@ function fallbackCharWidth(cls: string): number {
 function fallbackWidth(content: string, cls: string): number {
   const base = fallbackCharWidth(cls);
   let sum = 0;
-  for (const ch of content) {
+  // Tief- und Hochstellungen sind schmaler als der Rest; die Schätzung ohne DOM
+  // rechnet mit dem reinen Text und liegt damit auf der sicheren Seite.
+  for (const ch of plainText(content)) {
     sum += base * (NARROW_CHARS.has(ch) ? 0.45 : WIDE_CHARS.has(ch) ? 1.5 : 1);
   }
   // Die Schätzung liegt rund ein Zehntel unter der echten Schriftbreite; mit dem
@@ -464,7 +467,8 @@ export function textWidth(content: string, cls = "lab-text"): number {
   const node = probeNode(cls);
   if (node) {
     try {
-      node.textContent = content;
+      // Mit Markup messen, damit Tief- und Hochstellungen in die Breite eingehen.
+      node.innerHTML = escSvg(content);
       const measured = node.getComputedTextLength();
       if (Number.isFinite(measured) && measured > 0) width = measured;
     } catch {
@@ -474,6 +478,29 @@ export function textWidth(content: string, cls = "lab-text"): number {
   if (width === 0) width = fallbackWidth(content, cls);
   widthCache.set(key, width);
   return width;
+}
+
+/**
+ * Verschiebt eine Schnittstelle so, dass kein Tag zerschnitten wird: Liegt der
+ * Schnitt in einem Tag, wird davor geschnitten; beginnt das Tag am Wortanfang,
+ * dahinter. Der Rest darf nicht mitten in einem Tag beginnen.
+ */
+function safeCut(word: string, at: number): number {
+  if (at <= 0 || at >= word.length) return at;
+  const open = word.lastIndexOf("<", at - 1);
+  const close = word.lastIndexOf(">", at - 1);
+  if (open > close) {
+    if (open > 0) return open;
+    const tagEnd = word.indexOf(">", open);
+    return tagEnd === -1 ? at : Math.min(word.length, tagEnd + 1);
+  }
+  const rest = word.slice(at);
+  const nextOpen = rest.indexOf("<");
+  const nextClose = rest.indexOf(">");
+  if (nextClose !== -1 && (nextOpen === -1 || nextClose < nextOpen)) {
+    return Math.min(word.length, at + nextClose + 1);
+  }
+  return at;
 }
 
 /** Ein Wort, das breiter als die Zeile ist, an Formelgrenzen oder hart teilen. */
@@ -490,7 +517,7 @@ function splitLong(word: string, maxWidth: number, cls: string): string[] {
         break;
       }
     }
-    const at = better > 1 ? better : cut;
+    const at = Math.max(1, safeCut(rest, better > 1 ? better : cut));
     out.push(rest.slice(0, at));
     rest = rest.slice(at);
   }

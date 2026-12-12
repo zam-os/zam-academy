@@ -233,12 +233,12 @@ export const massenwirkungsgesetzKonstante = generator(
       return {
         prompt:
           "Für die Reaktion A + B ⇌ C + D gelten im Gleichgewicht die Konzentrationen " +
-          `c(A) = ${fmt(fall.a, 2)} mol/L, c(B) = ${fmt(fall.b, 2)} mol/L, c(C) = ${fmt(fall.c, 2)} mol/L und c(D) = ${fmt(fall.d, 2)} mol/L. Berechne die Gleichgewichtskonstante K_c.`,
-        given: ["Reaktion: A + B ⇌ C + D", "K_c = (c(C) · c(D)) / (c(A) · c(B))"],
-        formulaHint: "K_c = (c(C) · c(D)) ÷ (c(A) · c(B))",
+          `c(A) = ${fmt(fall.a, 2)} mol/L, c(B) = ${fmt(fall.b, 2)} mol/L, c(C) = ${fmt(fall.c, 2)} mol/L und c(D) = ${fmt(fall.d, 2)} mol/L. Berechne die Gleichgewichtskonstante K<sub>c</sub>.`,
+        given: ["Reaktion: A + B ⇌ C + D", "K<sub>c</sub> = (c(C) · c(D)) / (c(A) · c(B))"],
+        formulaHint: "K<sub>c</sub> = (c(C) · c(D)) ÷ (c(A) · c(B))",
         fields: [
           withSlips(
-            numberField("K_c =", k, "", 2),
+            numberField("K<sub>c</sub> =", k, "", 2),
             [
               round((fall.c * fall.d) / (fall.a + fall.b), 2),
               "Du hast im Nenner addiert. Gesucht ist das Produkt aus c(A) und c(B).",
@@ -252,8 +252,8 @@ export const massenwirkungsgesetzKonstante = generator(
         steps: [
           `Zähler: c(C) · c(D) = ${fmt(fall.c, 2)} · ${fmt(fall.d, 2)} = ${fmt(fall.c * fall.d, 4)}`,
           `Nenner: c(A) · c(B) = ${fmt(fall.a, 2)} · ${fmt(fall.b, 2)} = ${fmt(fall.a * fall.b, 4)}`,
-          `K_c = ${fmt(fall.c * fall.d, 4)} ÷ ${fmt(fall.a * fall.b, 4)}`,
-          `<strong>K_c = ${fmt(k, 2)}</strong>`,
+          `K<sub>c</sub> = ${fmt(fall.c * fall.d, 4)} ÷ ${fmt(fall.a * fall.b, 4)}`,
+          `<strong>K<sub>c</sub> = ${fmt(k, 2)}</strong>`,
         ],
       };
     }
@@ -261,26 +261,26 @@ export const massenwirkungsgesetzKonstante = generator(
     const cA = rng.pick([0.25, 0.5, 0.4]);
     return {
       prompt:
-        "Für die Reaktion A ⇌ B gilt die Gleichgewichtskonstante K_c = " +
-        `${fmt(k, 1)}. Gemessen werden c(A) = ${fmt(cA, 2)} mol/L und c(B) = ${fmt(k * cA, 2)} mol/L. Das Gleichgewicht wird gestört: c(A) wird verdoppelt, c(B) bleibt zunächst unverändert. Bestimme den Quotienten c(B)/c(A) im neuen Gleichgewicht und erkläre, was mit K_c geschieht.`,
-      given: [`K_c = ${fmt(k, 1)} vor der Störung`, "Temperatur bleibt konstant"],
-      formulaHint: "Im neuen Gleichgewicht gilt wieder c(B)/c(A) = K_c.",
+        "Für die Reaktion A ⇌ B gilt die Gleichgewichtskonstante K<sub>c</sub> = " +
+        `${fmt(k, 1)}. Gemessen werden c(A) = ${fmt(cA, 2)} mol/L und c(B) = ${fmt(k * cA, 2)} mol/L. Das Gleichgewicht wird gestört: c(A) wird verdoppelt, c(B) bleibt zunächst unverändert. Bestimme den Quotienten c(B)/c(A) im neuen Gleichgewicht und erkläre, was mit K<sub>c</sub> geschieht.`,
+      given: [`K<sub>c</sub> = ${fmt(k, 1)} vor der Störung`, "Temperatur bleibt konstant"],
+      formulaHint: "Im neuen Gleichgewicht gilt wieder c(B)/c(A) = K<sub>c</sub>.",
       fields: [
         numberField("c(B)/c(A) =", round(k, 1), "", 1),
         choiceField(
           rng,
-          "Was geschieht mit K_c?",
-          "K_c bleibt gleich: nur die Zusammensetzung verschiebt sich, bis das Konzentrationsverhältnis wieder stimmt.",
+          "Was geschieht mit K<sub>c</sub>?",
+          "K<sub>c</sub> bleibt gleich: nur die Zusammensetzung verschiebt sich, bis das Konzentrationsverhältnis wieder stimmt.",
           [
-            "K_c verdoppelt sich, weil die Eduktkonzentration gestiegen ist.",
-            "K_c sinkt, weil das Gleichgewicht nach rechts wandert.",
+            "K<sub>c</sub> verdoppelt sich, weil die Eduktkonzentration gestiegen ist.",
+            "K<sub>c</sub> sinkt, weil das Gleichgewicht nach rechts wandert.",
           ],
         ),
       ],
       steps: [
         "Die Gleichgewichtskonstante hängt nur von der Temperatur ab.",
-        "Nach der Störung läuft die Hinreaktion, bis das Konzentrationsverhältnis wieder K_c entspricht.",
-        `<strong>c(B)/c(A) = ${fmt(k, 1)}, K_c bleibt unverändert</strong>`,
+        "Nach der Störung läuft die Hinreaktion, bis das Konzentrationsverhältnis wieder K<sub>c</sub> entspricht.",
+        `<strong>c(B)/c(A) = ${fmt(k, 1)}, K<sub>c</sub> bleibt unverändert</strong>`,
       ],
     };
   },
@@ -309,23 +309,23 @@ export const saeurekonstanteAusMwg = generator(
       return {
         prompt:
           "In einer " +
-          `${fmt(fall.cHA, 2)} mol/L Lösung einer schwachen Säure HA misst du c(H₃O⁺) = ${fmt(fall.cOx, 5)} mol/L. Berechne die Säuredissoziationskonstante K_S und die zugehörigen pK_S- und pK_B-Werte.`,
+          `${fmt(fall.cHA, 2)} mol/L Lösung einer schwachen Säure HA misst du c(H₃O⁺) = ${fmt(fall.cOx, 5)} mol/L. Berechne die Säuredissoziationskonstante K<sub>S</sub> und die zugehörigen pK<sub>S</sub>- und pK<sub>B</sub>-Werte.`,
         given: [
           "Reaktion: HA + H₂O ⇌ H₃O⁺ + A⁻",
           "im Gleichgewicht gilt c(A⁻) = c(H₃O⁺) und c(HA) = c₀ − c(H₃O⁺)",
-          "pK_S + pK_B = 14",
+          "pK<sub>S</sub> + pK<sub>B</sub> = 14",
         ],
-        formulaHint: "K_S = (c(H₃O⁺) · c(A⁻)) ÷ c(HA), pK_S = −lg(K_S)",
+        formulaHint: "K<sub>S</sub> = (c(H₃O⁺) · c(A⁻)) ÷ c(HA), pK<sub>S</sub> = −lg(K<sub>S</sub>)",
         fields: [
-          numberField("K_S =", ks, "mol/L", 6),
-          numberField("pK_S =", pks, "", 2),
-          numberField("pK_B =", pkb, "", 2),
+          numberField("K<sub>S</sub> =", ks, "mol/L", 6),
+          numberField("pK<sub>S</sub> =", pks, "", 2),
+          numberField("pK<sub>B</sub> =", pkb, "", 2),
         ],
         steps: [
-          `K_S = (${fmt(fall.cOx, 5)} mol/L)² ÷ (${fmt(fall.cHA, 2)} − ${fmt(fall.cOx, 5)}) mol/L = ${wissenschaftlich(ks, 2)} mol/L = ${fmt(ks, 8)} mol/L`,
-          `pK_S = −lg(K_S) = ${fmt(pks, 2)}`,
-          `pK_B = 14 − pK_S = 14 − ${fmt(pks, 2)} = ${fmt(pkb, 2)}`,
-          `<strong>pK_S = ${fmt(pks, 2)} und pK_B = ${fmt(pkb, 2)}</strong>`,
+          `K<sub>S</sub> = (${fmt(fall.cOx, 5)} mol/L)² ÷ (${fmt(fall.cHA, 2)} − ${fmt(fall.cOx, 5)}) mol/L = ${wissenschaftlich(ks, 2)} mol/L = ${fmt(ks, 8)} mol/L`,
+          `pK<sub>S</sub> = −lg(K<sub>S</sub>) = ${fmt(pks, 2)}`,
+          `pK<sub>B</sub> = 14 − pK<sub>S</sub> = 14 − ${fmt(pks, 2)} = ${fmt(pkb, 2)}`,
+          `<strong>pK<sub>S</sub> = ${fmt(pks, 2)} und pK<sub>B</sub> = ${fmt(pkb, 2)}</strong>`,
         ],
       };
     }
@@ -336,24 +336,24 @@ export const saeurekonstanteAusMwg = generator(
     const ph = round(14 - poh, 2);
     return {
       prompt:
-        "Essigsäure hat den pK_S-Wert 4,76, das Acetat-Ion ist ihre korrespondierende Base. " +
-        `Berechne den pK_B-Wert des Acetat-Ions und den pH-Wert einer ${fmt(c, 3)} mol/L Natriumacetat-Lösung.`,
+        "Essigsäure hat den pK<sub>S</sub>-Wert 4,76, das Acetat-Ion ist ihre korrespondierende Base. " +
+        `Berechne den pK<sub>B</sub>-Wert des Acetat-Ions und den pH-Wert einer ${fmt(c, 3)} mol/L Natriumacetat-Lösung.`,
       given: [
-        "pK_S(Essigsäure) = 4,76",
-        "pK_S + pK_B = 14",
+        "pK<sub>S</sub>(Essigsäure) = 4,76",
+        "pK<sub>S</sub> + pK<sub>B</sub> = 14",
         `c(Natriumacetat) = ${fmt(c, 3)} mol/L`,
       ],
-      formulaHint: "K_B = 10⁻ᵖᴷᴮ; c(OH⁻) aus K_B = c(OH⁻)² / c(Base)",
+      formulaHint: "K<sub>B</sub> = 10⁻ᵖᴷᴮ; c(OH⁻) aus K<sub>B</sub> = c(OH⁻)² / c(Base)",
       fields: [
-        numberField("pK_B =", pkb, "", 2),
+        numberField("pK<sub>B</sub> =", pkb, "", 2),
         numberField("pH =", ph, "", 2),
       ],
       steps: [
-        `pK_B = 14 − 4,76 = ${fmt(pkb, 2)}`,
-        `K_B = 5,75 · 10⁻¹⁰ mol/L`,
+        `pK<sub>B</sub> = 14 − 4,76 = ${fmt(pkb, 2)}`,
+        `K<sub>B</sub> = 5,75 · 10⁻¹⁰ mol/L`,
         `c(OH⁻) aus dem Massenwirkungsgesetz: ≈ ${wissenschaftlich(oh, 2)} mol/L`,
         `pOH = −lg(c(OH⁻)) = ${fmt(poh, 2)}, also pH = 14 − ${fmt(poh, 2)} = ${fmt(ph, 2)}`,
-        `<strong>pK_B = ${fmt(pkb, 2)} und pH = ${fmt(ph, 2)}</strong>`,
+        `<strong>pK<sub>B</sub> = ${fmt(pkb, 2)} und pH = ${fmt(ph, 2)}</strong>`,
       ],
     };
   },
@@ -384,10 +384,10 @@ export const saeurestaerkeVergleich = generator(
       return {
         prompt:
           "Zwei Lösungen haben je " +
-          `${fmt(fall.c, 2)} mol/L: eine starke Säure und eine schwache Säure mit pK_S = ${fmt(fall.pks, 2)}. Berechne die pH-Werte beider Lösungen und entscheide, welche Lösung stärker ätzend wirkt.`,
+          `${fmt(fall.c, 2)} mol/L: eine starke Säure und eine schwache Säure mit pK<sub>S</sub> = ${fmt(fall.pks, 2)}. Berechne die pH-Werte beider Lösungen und entscheide, welche Lösung stärker ätzend wirkt.`,
         given: [
           "starke Säure: alle Teilchen zerfallen in Ionen",
-          `schwache Säure: pK_S = ${fmt(fall.pks, 2)}`,
+          `schwache Säure: pK<sub>S</sub> = ${fmt(fall.pks, 2)}`,
         ],
         formulaHint: "starke Säure: pH = −lg(c); schwache Säure: c(H₃O⁺) aus dem Massenwirkungsgesetz",
         fields: [
@@ -418,7 +418,7 @@ export const saeurestaerkeVergleich = generator(
     return {
       prompt:
         "Zwei Alltagsprodukte enthalten je " +
-        `${fmt(fall.c, 2)} mol/L Säure: Produkt A mit pK_S = ${fmt(fall.pksA, 2)}, Produkt B mit pK_S = ${fmt(fall.pksB, 2)}. Berechne die pH-Werte und ihre Differenz und entscheide, welches Produkt stärker ätzend ist.`,
+        `${fmt(fall.c, 2)} mol/L Säure: Produkt A mit pK<sub>S</sub> = ${fmt(fall.pksA, 2)}, Produkt B mit pK<sub>S</sub> = ${fmt(fall.pksB, 2)}. Berechne die pH-Werte und ihre Differenz und entscheide, welches Produkt stärker ätzend ist.`,
       given: [`beide Lösungen: c = ${fmt(fall.c, 2)} mol/L`],
       formulaHint: "c(H₃O⁺) aus dem Massenwirkungsgesetz, dann pH = −lg(c(H₃O⁺))",
       fields: [
@@ -428,9 +428,9 @@ export const saeurestaerkeVergleich = generator(
         choiceField(
           rng,
           "Welches Produkt ist stärker ätzend?",
-          "Das Produkt mit dem kleineren pK_S-Wert, also mit dem niedrigeren pH-Wert.",
+          "Das Produkt mit dem kleineren pK<sub>S</sub>-Wert, also mit dem niedrigeren pH-Wert.",
           [
-            "Das Produkt mit dem größeren pK_S-Wert, weil es mehr Säuremoleküle enthält.",
+            "Das Produkt mit dem größeren pK<sub>S</sub>-Wert, weil es mehr Säuremoleküle enthält.",
             "Beide sind gleich stark ätzend, weil die Konzentration gleich ist.",
           ],
         ),
@@ -481,7 +481,7 @@ export const ionenproduktPhWert = generator(
         prompt:
           "Wie groß sind pH-Wert und pOH-Wert einer " +
           `${fmt(c, 4)} mol/L Salzsäure bei 25 °C?`,
-        given: ["starke Säure: c(H₃O⁺) = c(Säure)", "K_W = 10⁻¹⁴ mol²/L²", "pH + pOH = 14"],
+        given: ["starke Säure: c(H₃O⁺) = c(Säure)", "K<sub>W</sub> = 10⁻¹⁴ mol²/L²", "pH + pOH = 14"],
         formulaHint: "pH = −lg(c(H₃O⁺)), pOH = 14 − pH",
         fields: [
           numberField("pH =", ph, "", 2),
@@ -500,17 +500,17 @@ export const ionenproduktPhWert = generator(
     const phBase = pHSchwacheBase(fall.pkb, fall.c);
     // Der Name der Lösung folgt aus dem pK-Wert, sonst passt die Säure nicht zum Text.
     const saeureName =
-      SAEURE_LOESUNG.get(fall.pks) ?? `Säure mit pK_S = ${fmt(fall.pks, 2)}`;
+      SAEURE_LOESUNG.get(fall.pks) ?? `Säure mit pK<sub>S</sub> = ${fmt(fall.pks, 2)}`;
     const baseName =
-      BASE_LOESUNG.get(fall.pkb) ?? `Base mit pK_B = ${fmt(fall.pkb, 2)}`;
+      BASE_LOESUNG.get(fall.pkb) ?? `Base mit pK<sub>B</sub> = ${fmt(fall.pkb, 2)}`;
     return {
       prompt:
         "Berechne den pH-Wert einer " +
-        `${fmt(fall.c, 2)} mol/L ${saeureName} (pK_S = ${fmt(fall.pks, 2)}) und den pH-Wert einer ${fmt(fall.c, 2)} mol/L ${baseName} (pK_B = ${fmt(fall.pkb, 2)}). Ergänze die Beziehung zwischen Säuren- und Basenkonstante.`,
+        `${fmt(fall.c, 2)} mol/L ${saeureName} (pK<sub>S</sub> = ${fmt(fall.pks, 2)}) und den pH-Wert einer ${fmt(fall.c, 2)} mol/L ${baseName} (pK<sub>B</sub> = ${fmt(fall.pkb, 2)}). Ergänze die Beziehung zwischen Säuren- und Basenkonstante.`,
       given: [
         "schwache Säure: c(H₃O⁺) aus dem Massenwirkungsgesetz",
         "schwache Base: c(OH⁻) aus dem Massenwirkungsgesetz",
-        "K_W = 10⁻¹⁴ mol²/L²",
+        "K<sub>W</sub> = 10⁻¹⁴ mol²/L²",
       ],
       formulaHint: "pH = −lg(c(H₃O⁺)), pOH = 14 − pH",
       fields: [
@@ -519,17 +519,17 @@ export const ionenproduktPhWert = generator(
         choiceField(
           rng,
           "Welche Beziehung gilt für ein korrespondierendes Paar?",
-          "K_S · K_B = K_W = 10⁻¹⁴ mol²/L².",
+          "K<sub>S</sub> · K<sub>B</sub> = K<sub>W</sub> = 10⁻¹⁴ mol²/L².",
           [
-            "K_S · K_B = 14 mol²/L².",
-            "K_S und K_B sind bei jeder Temperatur gleich groß.",
+            "K<sub>S</sub> · K<sub>B</sub> = 14 mol²/L².",
+            "K<sub>S</sub> und K<sub>B</sub> sind bei jeder Temperatur gleich groß.",
           ],
         ),
       ],
       steps: [
         `${saeureName}: c(H₃O⁺) ≈ ${wissenschaftlich(oxoniumKonzentration(fall.c, saeurekonstante(fall.pks)), 2)} mol/L, pH = ${fmt(phSaeure, 2)}`,
         `${baseName}: c(OH⁻) ≈ ${wissenschaftlich(hydroxidKonzentration(fall.c, basenkonstante(fall.pkb)), 2)} mol/L, pH = ${fmt(phBase, 2)}`,
-        "Für ein korrespondierendes Paar gilt K_S · K_B = K_W.",
+        "Für ein korrespondierendes Paar gilt K<sub>S</sub> · K<sub>B</sub> = K<sub>W</sub>.",
         `<strong>pH ${saeureName} = ${fmt(phSaeure, 2)}, pH ${baseName} = ${fmt(phBase, 2)}</strong>`,
       ],
     };
@@ -570,8 +570,8 @@ export const pufferHendersonHasselbalch = generator(
         prompt:
           "Ein Puffer besteht aus " +
           `${fall.vS} mL ${fmt(fall.cS, 2)} mol/L Essigsäure und ${fall.vB} mL ${fmt(fall.cB, 2)} mol/L Natriumacetat. Berechne den pH-Wert dieses Puffers.`,
-        given: ["pK_S(Essigsäure) = 4,76", "Henderson-Hasselbalch: pH = pK_S + lg(n(Base) / n(Säure))"],
-        formulaHint: "pH = pK_S + lg (n(A⁻) ÷ n(HA))",
+        given: ["pK<sub>S</sub>(Essigsäure) = 4,76", "Henderson-Hasselbalch: pH = pK<sub>S</sub> + lg(n(Base) / n(Säure))"],
+        formulaHint: "pH = pK<sub>S</sub> + lg (n(A⁻) ÷ n(HA))",
         fields: [
           numberField("pH =", ph, "", 2),
           choiceField(
@@ -607,7 +607,7 @@ export const pufferHendersonHasselbalch = generator(
         "Ein Puffer aus " +
         `${fall.vS} mL ${fmt(fall.cS, 2)} mol/L Essigsäure und ${fall.vB} mL ${fmt(fall.cB, 2)} mol/L Natriumacetat wird mit ${zugText} versetzt. Berechne den pH-Wert nach der Zugabe.`,
       given: [
-        "pK_S(Essigsäure) = 4,76",
+        "pK<sub>S</sub>(Essigsäure) = 4,76",
         `n(HA) = ${fmt(nS, 1)} mmol, n(A⁻) = ${fmt(nB, 1)} mmol`,
         `Zugabe: ${fmt(nZug, 1)} mmol ${fall.stoerung === "säure" ? "HCl" : "NaOH"}`,
       ],

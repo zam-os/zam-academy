@@ -1,4 +1,5 @@
 import type { ExerciseTask, NumberField } from "../model/types";
+import { stripFormatting } from "../text";
 import { round } from "./format";
 
 /**
@@ -198,8 +199,7 @@ export function checkTask(task: ExerciseTask, inputs: string[]): TaskResult {
 }
 
 const plain = (html: string) =>
-  html
-    .replace(/<[^>]+>/g, "")
+  stripFormatting(html)
     .replace(/\s*=\s*$/, "")
     .trim();
 

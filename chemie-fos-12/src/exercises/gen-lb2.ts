@@ -294,18 +294,18 @@ export const aciditaetAufgabe = generator("aciditaet-pks-vergleich", (rng, level
   if (level === 1) {
     const differenz = alkohol.pks - saeure.pks;
     return {
-      prompt: `Der pK_S-Wert von ${alkohol.name} beträgt ${zahl(alkohol.pks, 1)}, der von ${saeure.name} beträgt ${zahl(saeure.pks, 1)}. Berechne die Differenz der pK_S-Werte und entscheide, welcher Stoff die stärkere Säure ist.`,
-      given: [`pK_S(${alkohol.name}) = ${zahl(alkohol.pks, 1)}`, `pK_S(${saeure.name}) = ${zahl(saeure.pks, 1)}`],
-      formulaHint: "Differenz = pK_S des schwächeren Stoffes − pK_S des stärkeren",
+      prompt: `Der pK<sub>S</sub>-Wert von ${alkohol.name} beträgt ${zahl(alkohol.pks, 1)}, der von ${saeure.name} beträgt ${zahl(saeure.pks, 1)}. Berechne die Differenz der pK<sub>S</sub>-Werte und entscheide, welcher Stoff die stärkere Säure ist.`,
+      given: [`pK<sub>S</sub>(${alkohol.name}) = ${zahl(alkohol.pks, 1)}`, `pK<sub>S</sub>(${saeure.name}) = ${zahl(saeure.pks, 1)}`],
+      formulaHint: "Differenz = pK<sub>S</sub> des schwächeren Stoffes − pK<sub>S</sub> des stärkeren",
       fields: [
-        withSlips(numberField("Differenz pK_S =", differenz, "", 1), [saeure.pks, "Das ist ein einzelner pK_S-Wert, nicht die Differenz beider Werte."], [alkohol.pks, "Das ist der pK_S-Wert des Alkohols, nicht die Differenz."]),
+        withSlips(numberField("Differenz pK<sub>S</sub> =", differenz, "", 1), [saeure.pks, "Das ist ein einzelner pK<sub>S</sub>-Wert, nicht die Differenz beider Werte."], [alkohol.pks, "Das ist der pK<sub>S</sub>-Wert des Alkohols, nicht die Differenz."]),
         choiceField(rng, "Stärkere Säure", saeure.name, [
           alkohol.name,
           "Beide Stoffe sind gleich stark",
         ]),
       ],
       steps: [
-        "Ein kleinerer pK_S-Wert bedeutet die stärkere Säure.",
+        "Ein kleinerer pK<sub>S</sub>-Wert bedeutet die stärkere Säure.",
         `${zahl(alkohol.pks, 1)} − ${zahl(saeure.pks, 1)} = ${zahl(differenz, 1)}`,
         `<strong>Differenz ${zahl(differenz, 1)}; stärkere Säure ist ${saeure.name}</strong>`,
       ],
@@ -326,18 +326,18 @@ export const aciditaetAufgabe = generator("aciditaet-pks-vergleich", (rng, level
   const faktor = 10 ** differenz;
   const gerundet = Math.round(faktor * 10) / 10;
   return {
-    prompt: `Die Säure ${erste.name} hat den pK_S-Wert ${zahl(erste.pks, 1)}, die Säure ${zweite.name} den Wert ${zahl(zweite.pks, 1)}. Um wie viel-mal ist die stärkere Säure stärker als die schwächere?`,
+    prompt: `Die Säure ${erste.name} hat den pK<sub>S</sub>-Wert ${zahl(erste.pks, 1)}, die Säure ${zweite.name} den Wert ${zahl(zweite.pks, 1)}. Um wie viel-mal ist die stärkere Säure stärker als die schwächere?`,
     given: [],
-    formulaHint: "Jede pK_S-Einheit entspricht dem Faktor 10; Faktor = 10 hoch der Differenz",
+    formulaHint: "Jede pK<sub>S</sub>-Einheit entspricht dem Faktor 10; Faktor = 10 hoch der Differenz",
     fields: [
-      withSlips(numberField("Faktor =", gerundet, "", 1), [Math.round(differenz * 10) / 10, "Das ist die Differenz der pK_S-Werte, nicht der Stärkefaktor."], [gerundet + 10, "Der Faktor folgt aus 10 hoch der pK_S-Differenz."]),
+      withSlips(numberField("Faktor =", gerundet, "", 1), [Math.round(differenz * 10) / 10, "Das ist die Differenz der pK<sub>S</sub>-Werte, nicht der Stärkefaktor."], [gerundet + 10, "Der Faktor folgt aus 10 hoch der pK<sub>S</sub>-Differenz."]),
       choiceField(rng, "Stärkere Säure", staerker.name, [
         schwaecher.name,
         "Beide Säuren sind gleich stark",
       ]),
     ],
     steps: [
-      `${schwaecher.name} hat den größeren pK_S-Wert (${zahl(schwaecher.pks, 1)} gegenüber ${zahl(staerker.pks, 1)}) und ist damit die schwächere Säure.`,
+      `${schwaecher.name} hat den größeren pK<sub>S</sub>-Wert (${zahl(schwaecher.pks, 1)} gegenüber ${zahl(staerker.pks, 1)}) und ist damit die schwächere Säure.`,
       `Differenz: ${zahl(differenz, 1)} · Faktor = 10 hoch ${zahl(differenz, 1)} ≈ ${zahl(faktor, 1)}`,
       `<strong>${staerker.name} ist rund ${zahl(faktor, 1)}-mal so stark</strong>`,
     ],

@@ -1285,6 +1285,17 @@ code {
   font-weight: 700;
 }
 
+/* Tief- und Hochstellungen in Zeichnungen: die tspans aus escSvg. */
+.lab-sub {
+  baseline-shift: sub;
+  font-size: 0.72em;
+}
+
+.lab-sup {
+  baseline-shift: super;
+  font-size: 0.72em;
+}
+
 .lab-plot-bg {
   fill: var(--lab-plot-bg);
   stroke: var(--line);

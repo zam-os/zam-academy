@@ -11,6 +11,7 @@ import {
 } from "./curriculum";
 import { checkTask, type TaskResult, wrongAnswerHint } from "./exercises/checker";
 import { esc, fmt, fmtUnit } from "./exercises/format";
+import { escPlain, escRich, escSvg } from "./text";
 import { quizOrder } from "./exercises/quiz-order";
 import { createRng, seedFrom } from "./exercises/rng";
 import {
@@ -275,7 +276,7 @@ class ChemieApp {
                   <option value="alle" ${filter === "alle" ? "selected" : ""}>Alle ${ALL_LESSONS.length} Lektionen (vollständige Übersicht)</option>
                 </select>
               </label>
-              <button type="button" class="btn btn-primary" id="continue-btn">Weiter mit ${esc(active.lesson.title)}</button>
+              <button type="button" class="btn btn-primary" id="continue-btn">Weiter mit ${escRich(active.lesson.title)}</button>
             </div>
             <div class="hero-visual">${HERO_BANNER_SVG}</div>
           </div>
@@ -291,7 +292,7 @@ class ChemieApp {
                 const title = off
                   ? `${stage.badgeTitle}: nicht im Pflichtpfad deiner Ausbildungsrichtung`
                   : stage.badgeTitle;
-                return `<span class="badge ${stageDone ? "is-earned" : ""} ${off ? "is-off" : ""}" data-lb="${stage.stageNumber}" title="${esc(title)}">${stage.iconSvg}</span>`;
+                return `<span class="badge ${stageDone ? "is-earned" : ""} ${off ? "is-off" : ""}" data-lb="${stage.stageNumber}" title="${escPlain(title)}">${stage.iconSvg}</span>`;
               }).join("")}
             </div>
             <button type="button" class="btn btn-ghost btn-sm" id="reset-progress-btn">Fortschritt zurücksetzen</button>
@@ -376,8 +377,8 @@ class ChemieApp {
         <header class="stage-head">
           <span class="stage-icon" aria-hidden="true">${stage.iconSvg}</span>
           <div>
-            <h3>${ordinal ? `Etappe ${ordinal}` : "Etappe"}: ${esc(stage.title)}</h3>
-            <p>${esc(stage.subtitle)} · <span class="muted">${esc(stage.lehrplanLabel)}</span></p>
+            <h3>${ordinal ? `Etappe ${ordinal}` : "Etappe"}: ${escRich(stage.title)}</h3>
+            <p>${escRich(stage.subtitle)} · <span class="muted">${escRich(stage.lehrplanLabel)}</span></p>
           </div>
           <div class="stage-progress">
             <strong>${progressLabel}</strong>
@@ -397,8 +398,8 @@ class ChemieApp {
                 <button type="button" class="lesson-link" data-open-lesson="${lesson.id}">
                   <span class="lesson-state" aria-hidden="true">${complete ? "✅" : "○"}</span>
                   <span class="lesson-text">
-                    <strong>${esc(lesson.title)}</strong>
-                    <small>${esc(lesson.subtitle)}</small>
+                    <strong>${escRich(lesson.title)}</strong>
+                    <small>${escRich(lesson.subtitle)}</small>
                   </span>
                   <span class="lesson-meta">
                     ${lesson.tracks.map((track) => `<span class="chip chip-track">${TRACK_LABELS[track]}</span>`).join("")}
@@ -437,33 +438,33 @@ class ChemieApp {
       <div class="lesson-grid" data-lb="${stage.stageNumber}">
         <section class="guide">
           <div class="stage-pill">${stageLabel} · Lektion ${shownLessons.indexOf(lesson) + 1} von ${shownLessons.length}</div>
-          <h2 class="lesson-title">${esc(lesson.title)}</h2>
-          <p class="lesson-subtitle">${esc(lesson.subtitle)}</p>
+          <h2 class="lesson-title">${escRich(lesson.title)}</h2>
+          <p class="lesson-subtitle">${escRich(lesson.subtitle)}</p>
           <select id="lesson-select" class="lesson-select" aria-label="Lektion wählen">
             ${STAGES.map((st) => {
               const list = relevantLessons(st, filter);
               const items = list.length ? list : st.lessons;
               const number = stageNumberForTrack(st.id, filter);
               const label = number === undefined ? "Ergänzung" : `Etappe ${number}`;
-              return `<optgroup label="${label}: ${esc(st.title)}">${items
+              return `<optgroup label="${label}: ${escPlain(st.title)}">${items
                 .map(
                   (l) =>
-                    `<option value="${l.id}" ${l.id === lesson.id ? "selected" : ""}>${isLessonComplete(this.progress, l) ? "✓ " : ""}${esc(l.title)}</option>`,
+                    `<option value="${l.id}" ${l.id === lesson.id ? "selected" : ""}>${isLessonComplete(this.progress, l) ? "✓ " : ""}${escPlain(l.title)}</option>`,
                 )
                 .join("")}</optgroup>`;
             }).join("")}
           </select>
-          <p class="lehrplan-tag">${lesson.tracks.map((track) => `<span class="chip chip-track">${TRACK_LABELS[track]}</span>`).join("")} <span class="muted">${esc(lesson.lehrplan)}</span></p>
+          <p class="lehrplan-tag">${lesson.tracks.map((track) => `<span class="chip chip-track">${TRACK_LABELS[track]}</span>`).join("")} <span class="muted">${escRich(lesson.lehrplan)}</span></p>
 
-          <div class="why-box"><strong>Warum das wichtig ist:</strong> ${esc(lesson.whyItMatters)}</div>
+          <div class="why-box"><strong>Warum das wichtig ist:</strong> ${escRich(lesson.whyItMatters)}</div>
           <div class="explanation">${lesson.explanationHtml}</div>
 
           <section class="card concept-diagram" id="concept-diagram">
             <div class="concept-diagram-head">
-              <h4>Schaubild: ${esc(lesson.diagram.title)}</h4>
+              <h4>Schaubild: ${escRich(lesson.diagram.title)}</h4>
               <span class="concept-diagram-hint">Teil anklicken oder mit Tab auswählen</span>
             </div>
-            <svg viewBox="0 0 540 132" role="img" aria-label="${esc(lesson.diagram.ariaLabel)}">
+            <svg viewBox="0 0 540 132" role="img" aria-label="${escPlain(lesson.diagram.ariaLabel)}">
               ${lesson.diagram.parts
                 .map((part, idx) => {
                   const x = 6 + idx * 178;
@@ -478,8 +479,8 @@ class ChemieApp {
                     <g class="diagram-part ${active ? "is-active" : ""}" data-diagram-part="${idx}" tabindex="0" role="button" aria-pressed="${active}">
                       <rect x="${x}" y="4" width="160" height="124" rx="10" class="diagram-card" />
                       <rect x="${x + 8}" y="10" width="${badgeWidth}" height="18" rx="9" class="diagram-badge-bg" />
-                      <text x="${x + 8 + badgeWidth / 2}" y="22.5" class="diagram-badge-text" text-anchor="middle">${esc(part.badge)}</text>
-                      <text x="${x + 80}" y="40" class="diagram-part-title" text-anchor="middle">${esc(part.label)}</text>
+                      <text x="${x + 8 + badgeWidth / 2}" y="22.5" class="diagram-badge-text" text-anchor="middle">${escSvg(part.badge)}</text>
+                      <text x="${x + 80}" y="40" class="diagram-part-title" text-anchor="middle">${escSvg(part.label)}</text>
                       <g transform="translate(${x + 5}, 44)">${part.svg}</g>
                     </g>
                     ${arrowMarkup}
@@ -487,35 +488,35 @@ class ChemieApp {
                 })
                 .join("")}
             </svg>
-            <p class="diagram-detail" id="diagram-detail"><strong>${esc(lesson.diagram.parts[activePart].label)}:</strong> ${esc(lesson.diagram.parts[activePart].detail)}</p>
+            <p class="diagram-detail" id="diagram-detail"><strong>${escRich(lesson.diagram.parts[activePart].label)}:</strong> ${escRich(lesson.diagram.parts[activePart].detail)}</p>
           </section>
 
           <div class="formula-box">
             <h4>Merksatz und Modell</h4>
             <dl>
-              ${lesson.formulas.map((f) => `<div><dt>${esc(f.name)}</dt><dd><span class="formula">${f.html}</span>${f.quantities ? `<small>${esc(f.quantities)}</small>` : ""}</dd></div>`).join("")}
+              ${lesson.formulas.map((f) => `<div><dt>${escRich(f.name)}</dt><dd><span class="formula">${f.html}</span>${f.quantities ? `<small>${escRich(f.quantities)}</small>` : ""}</dd></div>`).join("")}
             </dl>
           </div>
 
           <div class="card quiz-card">
             <h4>Schnellcheck ${quizDone ? "✅" : ""}</h4>
-            <p class="quiz-question">${esc(lesson.quiz.question)}</p>
+            <p class="quiz-question">${escRich(lesson.quiz.question)}</p>
             <div class="quiz-options" id="quiz-options">
               ${quizOrder(lesson)
                 .map(
                   (optionIndex, shown) =>
-                    `<button type="button" class="quiz-option ${quizDone && optionIndex === lesson.quiz.correctIndex ? "is-correct" : ""}" data-quiz="${shown}" ${quizDone ? "disabled" : ""}>${esc(lesson.quiz.options[optionIndex])}</button>`,
+                    `<button type="button" class="quiz-option ${quizDone && optionIndex === lesson.quiz.correctIndex ? "is-correct" : ""}" data-quiz="${shown}" ${quizDone ? "disabled" : ""}>${escRich(lesson.quiz.options[optionIndex])}</button>`,
                 )
                 .join("")}
             </div>
-            <p class="quiz-feedback" id="quiz-feedback">${quizDone ? `✅ ${esc(lesson.quiz.explanation)}` : "Wähle eine Antwort. Erst denken, dann klicken."}</p>
+            <p class="quiz-feedback" id="quiz-feedback">${quizDone ? `✅ ${escRich(lesson.quiz.explanation)}` : "Wähle eine Antwort. Erst denken, dann klicken."}</p>
           </div>
 
           <div class="card exercise-card" id="exercise-card"></div>
 
           <nav class="lesson-nav">
-            <button type="button" class="btn btn-secondary btn-sm" id="prev-lesson-btn" ${prev ? "" : "disabled"}>← ${prev ? esc(prev.title) : "Anfang"}</button>
-            <button type="button" class="btn btn-secondary btn-sm" id="next-lesson-btn" ${next ? "" : "disabled"}>${next ? esc(next.title) : "Ende"} →</button>
+            <button type="button" class="btn btn-secondary btn-sm" id="prev-lesson-btn" ${prev ? "" : "disabled"}>← ${prev ? escRich(prev.title) : "Anfang"}</button>
+            <button type="button" class="btn btn-secondary btn-sm" id="next-lesson-btn" ${next ? "" : "disabled"}>${next ? escRich(next.title) : "Ende"} →</button>
           </nav>
         </section>
 
@@ -555,7 +556,7 @@ class ChemieApp {
       const detail = host.querySelector<HTMLElement>("#diagram-detail");
       if (detail) {
         const part = lesson.diagram.parts[idx];
-        detail.innerHTML = `<strong>${esc(part.label)}:</strong> ${esc(part.detail)}`;
+        detail.innerHTML = `<strong>${escRich(part.label)}:</strong> ${escRich(part.detail)}`;
       }
     };
     host.querySelectorAll<SVGGElement>("[data-diagram-part]").forEach((partEl) => {
@@ -593,7 +594,7 @@ class ChemieApp {
         button.disabled = true;
         button.classList.toggle("is-correct", Number(button.dataset.quiz) === shown);
       });
-      if (feedback) feedback.textContent = `✅ ${lesson.quiz.explanation}`;
+      if (feedback) feedback.innerHTML = `✅ ${escRich(lesson.quiz.explanation)}`;
       showToast("Schnellcheck richtig!", "success", 2200);
     } else {
       buttons[shown]?.classList.add("is-wrong");
@@ -615,21 +616,21 @@ class ChemieApp {
 
     container.innerHTML = `
       <div class="lab-head">
-        <h4>Labor: ${esc(lab.title)}</h4>
+        <h4>Labor: ${escRich(lab.title)}</h4>
         <button type="button" class="btn btn-ghost btn-sm" id="lab-reset-btn" title="Alle Regler auf den Anfang">↺ Neu</button>
       </div>
-      <p class="lab-intro">${esc(lab.intro)}</p>
+      <p class="lab-intro">${escRich(lab.intro)}</p>
       ${hasHandles ? `<p class="lab-drag-hint">Die runden Punkte in der Zeichnung kannst du ziehen.</p>` : ""}
       <div class="lab-visual" id="lab-visual"></div>
       <div class="lab-controls">
         ${lab.params.map((param) => controlHtml(param, values)).join("")}
       </div>
-      ${lab.actions?.length ? `<div class="lab-actions">${lab.actions.map((action) => `<button type="button" class="btn btn-secondary btn-sm" data-action="${action.id}">${esc(action.label)}</button>`).join("")}</div>` : ""}
+      ${lab.actions?.length ? `<div class="lab-actions">${lab.actions.map((action) => `<button type="button" class="btn btn-secondary btn-sm" data-action="${action.id}">${escRich(action.label)}</button>`).join("")}</div>` : ""}
       <dl class="readouts" id="lab-readouts"></dl>
       <div class="goals">
         <h5>Laboraufträge</h5>
         <ul id="lab-goals">
-          ${lab.goals.map((goal) => `<li data-goal="${goal.id}"><span class="goal-state">○</span> ${esc(goal.text)}</li>`).join("")}
+          ${lab.goals.map((goal) => `<li data-goal="${goal.id}"><span class="goal-state">○</span> ${escRich(goal.text)}</li>`).join("")}
         </ul>
       </div>
     `;
@@ -751,7 +752,7 @@ class ChemieApp {
             typeof value === "number"
               ? fmtUnit(value, readout.unit ?? "", readout.digits ?? 2)
               : String(value);
-          return `<div class="${readout.emphasis ? "is-emphasis" : ""}"><dt>${esc(readout.label)}</dt><dd>${esc(text)}</dd></div>`;
+          return `<div class="${readout.emphasis ? "is-emphasis" : ""}"><dt>${escRich(readout.label)}</dt><dd>${escRich(text)}</dd></div>`;
         })
         .join("");
     }
@@ -825,13 +826,13 @@ class ChemieApp {
               if (field.kind === "choice") {
                 return `<fieldset class="task-choice" data-choice-field="${index}">
                   <legend>${field.label}</legend>
-                  ${field.options.map((option, optionIndex) => `<button type="button" class="choice-btn ${this.taskInputs[index] === String(optionIndex) ? "is-selected" : ""}" data-option="${optionIndex}" ${locked ? "disabled" : ""}>${esc(option)}</button>`).join("")}
+                  ${field.options.map((option, optionIndex) => `<button type="button" class="choice-btn ${this.taskInputs[index] === String(optionIndex) ? "is-selected" : ""}" data-option="${optionIndex}" ${locked ? "disabled" : ""}>${escRich(option)}</button>`).join("")}
                 </fieldset>`;
               }
               return `<label class="task-input">
                 <span class="task-label">${field.label}</span>
                 <input type="text" inputmode="decimal" autocomplete="off" data-field="${index}" value="${esc(this.taskInputs[index] ?? "")}" placeholder="z. B. 2,5" ${locked ? "disabled" : ""} />
-                ${field.unit ? `<span class="task-unit">${esc(field.unit)}</span>` : ""}
+                ${field.unit ? `<span class="task-unit">${escRich(field.unit)}</span>` : ""}
               </label>`;
             })
             .join("")}
@@ -899,7 +900,7 @@ class ChemieApp {
     const result = checkTask(task, this.taskInputs);
     this.markFields(container, result);
     if (result.status === "invalid") {
-      feedback.textContent = wrongAnswerHint(task, result);
+      feedback.innerHTML = escRich(wrongAnswerHint(task, result));
       feedback.className = "task-feedback is-warning";
       return;
     }
@@ -925,7 +926,7 @@ class ChemieApp {
       return;
     }
     this.taskWrongAttempts += 1;
-    feedback.textContent = `❌ ${wrongAnswerHint(task, result)}${this.taskWrongAttempts >= 2 ? " Ein Tipp zeigt dir den nächsten Schritt." : ""}`;
+    feedback.innerHTML = escRich(`❌ ${wrongAnswerHint(task, result)}${this.taskWrongAttempts >= 2 ? " Ein Tipp zeigt dir den nächsten Schritt." : ""}`);
     feedback.className = "task-feedback is-warning";
     const tip = container.querySelector<HTMLButtonElement>("#task-tip-btn");
     if (tip && this.taskWrongAttempts >= 2) tip.classList.add("btn-secondary");
@@ -945,7 +946,7 @@ class ChemieApp {
   // ─── Status und Abschluss ───────────────────────────────────────────────
 
   private renderStatus(container: HTMLElement, lesson: Lesson): void {
-    container.innerHTML = `<h4>Lektion abschließen</h4><ul class="status-list" id="status-list"></ul><p class="status-done" id="status-done" hidden>🎉 Lektion abgeschlossen. ${esc(lesson.celebrationMessage)}</p>`;
+    container.innerHTML = `<h4>Lektion abschließen</h4><ul class="status-list" id="status-list"></ul><p class="status-done" id="status-done" hidden>🎉 Lektion abgeschlossen. ${escRich(lesson.celebrationMessage)}</p>`;
     this.refreshStatus(lesson);
   }
 
@@ -1021,7 +1022,7 @@ class ChemieApp {
           .map(
             (stage) => `
           <section class="stage-card" data-lb="${stage.stageNumber}">
-            <header class="stage-head"><span class="stage-icon" aria-hidden="true">${stage.iconSvg}</span><div><h3>Etappe ${stageNumberForTrack(stage.id, filter) ?? stage.stageNumber}: ${esc(stage.title)}</h3><p class="muted">${esc(stage.lehrplanLabel)}</p></div></header>
+            <header class="stage-head"><span class="stage-icon" aria-hidden="true">${stage.iconSvg}</span><div><h3>Etappe ${stageNumberForTrack(stage.id, filter) ?? stage.stageNumber}: ${escRich(stage.title)}</h3><p class="muted">${escRich(stage.lehrplanLabel)}</p></div></header>
             <table class="formula-table">
               <thead><tr><th>Merksatz / Modell</th><th>Hinweis</th><th>Lektion</th></tr></thead>
               <tbody>
@@ -1029,9 +1030,9 @@ class ChemieApp {
                   .flatMap((lesson) =>
                     lesson.formulas.map(
                       (formula) => `<tr>
-                        <td><strong>${esc(formula.name)}</strong><br><span class="formula">${formula.html}</span></td>
-                        <td>${esc(formula.quantities)}</td>
-                        <td><button type="button" class="btn btn-ghost btn-sm" data-open-lesson="${lesson.id}">${esc(lesson.title)}</button></td>
+                        <td><strong>${escRich(formula.name)}</strong><br><span class="formula">${formula.html}</span></td>
+                        <td>${escRich(formula.quantities)}</td>
+                        <td><button type="button" class="btn btn-ghost btn-sm" data-open-lesson="${lesson.id}">${escRich(lesson.title)}</button></td>
                       </tr>`,
                     ),
                   )
@@ -1054,14 +1055,14 @@ function controlHtml(param: LabParam, values: LabValues): string {
   if (param.type === "state") return "";
   if (param.type === "choice") {
     return `<label class="lab-control" data-wrap="${param.key}">
-      <span class="lab-label">${esc(param.label)}</span>
+      <span class="lab-label">${escRich(param.label)}</span>
       <select data-param="${param.key}">
-        ${param.options.map((option) => `<option value="${option.value}" ${option.value === values[param.key] ? "selected" : ""}>${esc(option.label)}</option>`).join("")}
+        ${param.options.map((option) => `<option value="${option.value}" ${option.value === values[param.key] ? "selected" : ""}>${escPlain(option.label)}</option>`).join("")}
       </select>
     </label>`;
   }
   return `<label class="lab-control" data-wrap="${param.key}">
-    <span class="lab-label">${esc(param.label)} <output data-output="${param.key}">${fmtUnit(values[param.key], param.unit, param.digits ?? 0)}</output></span>
+    <span class="lab-label">${escRich(param.label)} <output data-output="${param.key}">${fmtUnit(values[param.key], param.unit, param.digits ?? 0)}</output></span>
     <input type="range" data-param="${param.key}" min="${param.min}" max="${param.max}" step="${param.step}" value="${values[param.key]}" />
   </label>`;
 }

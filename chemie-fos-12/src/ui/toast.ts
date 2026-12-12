@@ -1,3 +1,5 @@
+import { escRich } from "../text";
+
 export type ToastTone = "success" | "info" | "warning";
 
 /** A short notice in the corner that closes itself. */
@@ -10,7 +12,8 @@ export function showToast(message: string, tone: ToastTone = "info", durationMs 
   const icon = tone === "success" ? "🎉" : tone === "warning" ? "💡" : "✨";
   const span = document.createElement("span");
   span.className = "toast-text";
-  span.textContent = `${icon} ${message}`;
+  // Der Text darf Tief- und Hochstellungen tragen; alles andere wird maskiert.
+  span.innerHTML = `${icon} ${escRich(message)}`;
   const close = document.createElement("button");
   close.type = "button";
   close.className = "toast-close";

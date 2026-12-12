@@ -38,7 +38,31 @@ const ABU_ONLY = [
 const ROWS: Record<Track, number> = { T: 32, ABU: 40 };
 const PATH_LENGTH: Record<Track, number> = { T: 31, ABU: 38 };
 
+/** ASCII-Notation, die in Lerntexten nicht mehr vorkommen darf. */
+const ASCII_NOTATION = /(?:pK_[SB]|K_[cSBW]|E_A)/;
+
+/** Alle Zeichenketten eines Lektionsobjekts, ohne Funktionen und ohne Zyklen. */
+function stringsOf(value: unknown, seen = new WeakSet<object>(), out: string[] = []): string[] {
+  if (typeof value === "string") out.push(value);
+  else if (value && typeof value === "object") {
+    if (seen.has(value)) return out;
+    seen.add(value);
+    for (const entry of Array.isArray(value) ? value : Object.values(value)) {
+      stringsOf(entry, seen, out);
+    }
+  }
+  return out;
+}
+
 describe("The two learning paths of Chemie 12 FOS", () => {
+  it("shows indices as subscripts and never as ASCII notation", () => {
+    for (const lesson of ALL_LESSONS) {
+      for (const text of stringsOf(lesson)) {
+        expect(text, lesson.id).not.toMatch(ASCII_NOTATION);
+      }
+    }
+  });
+
   it("pins the 38 lesson ids in curriculum order", () => {
     expect(ALL_LESSONS.map((lesson) => lesson.id)).toEqual(LESSON_IDS);
     expect(STAGES.map((stage) => [stage.id, stage.lessons.length])).toEqual([

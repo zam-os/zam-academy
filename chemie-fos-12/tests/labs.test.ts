@@ -9,6 +9,9 @@ import {
 } from "../src/lab/engine";
 import { labView } from "../src/lab/visuals";
 
+/** ASCII-Notation, die in Lerntexten nicht mehr vorkommen darf. */
+const ASCII_NOTATION = /(?:pK_[SB]|K_[cSBW]|E_A)/;
+
 describe("All interactive models", () => {
   for (const { id, lab } of ALL_LESSONS) {
     it(`${id} renders finite readouts and has reachable goals`, () => {
@@ -31,12 +34,16 @@ describe("All interactive models", () => {
         const readouts = computeReadouts(lab, values);
         for (const value of Object.values(readouts)) {
           if (typeof value === "number") expect(Number.isFinite(value)).toBe(true);
-          else expect(value).not.toMatch(/\bNaN\b|\bundefined\b|\bInfinity\b/);
+          else {
+            expect(value).not.toMatch(/\bNaN\b|\bundefined\b|\bInfinity\b/);
+            expect(value, id).not.toMatch(ASCII_NOTATION);
+          }
         }
         const svg = view.render(values, readouts);
         expect(svg).toContain('role="img"');
         expect(svg).toMatch(/<(circle|rect|line|path|polyline)\b/);
         expect(svg).not.toMatch(/\bNaN\b|\bundefined\b|\bInfinity\b/);
+        expect(svg, id).not.toMatch(ASCII_NOTATION);
       }
     });
   }

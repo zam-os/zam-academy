@@ -3,6 +3,9 @@ import { ALL_LESSONS } from "../src/curriculum/index";
 import { checkTask, wrongAnswerHint } from "../src/exercises/checker";
 import { createRng, seedFrom } from "../src/exercises/rng";
 
+/** ASCII-Notation, die in Lerntexten nicht mehr vorkommen darf. */
+const ASCII_NOTATION = /(?:pK_[SB]|K_[cSBW]|E_A)/;
+
 describe("All exercise generators across varied seeds and both levels", () => {
   for (const lesson of ALL_LESSONS) {
     it(lesson.id, () => {
@@ -19,6 +22,21 @@ describe("All exercise generators across varied seeds and both levels", () => {
               expect(text, `${lesson.id} ${generator.id}: real minus sign`).not.toMatch(
                 /(^|[\s(:=>])-\d/,
               );
+            }
+            const texte = [
+              task.prompt,
+              ...task.given,
+              task.formulaHint ?? "",
+              ...task.steps,
+              ...task.fields.flatMap((field) => [
+                field.label,
+                field.kind === "number" ? field.unit ?? "" : "",
+                ...(field.kind === "choice" ? field.options : []),
+                ...(field.kind === "number" ? (field.slips ?? []).map((slip) => slip.hint) : []),
+              ]),
+            ];
+            for (const text of texte) {
+              expect(text, `${lesson.id} ${generator.id}: subscripts`).not.toMatch(ASCII_NOTATION);
             }
             expect(task.fields.length).toBeGreaterThan(0);
             expect(task.steps.length).toBeGreaterThanOrEqual(3);

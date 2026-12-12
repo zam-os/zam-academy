@@ -207,14 +207,14 @@ reactionLesson(ORGANIK, {
   title: "Acidität von Alkoholen und Carbonsäuren",
   why: "Essig ist eine Säure, Alkohol nicht, und doch enthalten beide eine OH-Gruppe. Der Unterschied steckt in der Elektronenverteilung. Wer ihn auf der Teilchenebene erklären kann, versteht viele Reaktionen in Küche, Labor und Technik.",
   explanation: [
-    "Säuren geben Protonen ab. Bei Alkoholen und Carbonsäuren ist das H-Atom der OH-Gruppe daran beteiligt, weil der stark polarisierte Sauerstoff das Elektronenpaar der O-H-Bindung anzieht: Das H-Atom kann als Proton abgespalten werden. Bei den Alkoholen ist dieser Vorgang schwierig, bei den Carbonsäuren deutlich leichter. Als Maß dient der pK_S-Wert: Je kleiner er ist, desto stärker ist die Säure. Ethanol hat einen pK_S-Wert von rund 16, die Ethansäure von rund 4,8.",
+    "Säuren geben Protonen ab. Bei Alkoholen und Carbonsäuren ist das H-Atom der OH-Gruppe daran beteiligt, weil der stark polarisierte Sauerstoff das Elektronenpaar der O-H-Bindung anzieht: Das H-Atom kann als Proton abgespalten werden. Bei den Alkoholen ist dieser Vorgang schwierig, bei den Carbonsäuren deutlich leichter. Als Maß dient der pK<sub>S</sub>-Wert: Je kleiner er ist, desto stärker ist die Säure. Ethanol hat einen pK<sub>S</sub>-Wert von rund 16, die Ethansäure von rund 4,8.",
     "Der Grund liegt im Carboxylat-Ion. Gibt eine Carbonsäure ein Proton ab, entsteht ein Anion, dessen negative Ladung zwischen den beiden O-Atomen verteilt ist: Die beiden mesomeren Grenzformen stellen das Carboxylat-Ion dar. Diese Delokalisierung stabilisiert das Ion sehr gut, sodass die Carbonsäure ihr Proton leichter abgibt. Beim Alkoholat-Ion gibt es keine zweite O-Gruppe, die Ladung bleibt an einem O-Atom lokalisiert und ist nicht stabilisiert.",
-    "Deshalb reagiert eine Carbonsäure schon mit verdünnter Natronlauge sichtbar, ein Alkohol reagiert damit nicht. Fette sind Ester und werden von Lauge unter Verseifung zu Seife und Glycerin umgesetzt. Die Säure-Base-Reaktion ist eine Protonenübertragung: Die Carbonsäure gibt H⁺ ab, die Lauge nimmt es auf und bildet Wasser, zurück bleibt das Carboxylat-Ion, in Lösung das Salz. Vergleiche die Aciditäten über die pK_S-Werte: Eine Differenz von rund 11 Einheiten bedeutet, dass die Carbonsäure rund 10¹¹-mal so stark ist wie der Alkohol.",
+    "Deshalb reagiert eine Carbonsäure schon mit verdünnter Natronlauge sichtbar, ein Alkohol reagiert damit nicht. Fette sind Ester und werden von Lauge unter Verseifung zu Seife und Glycerin umgesetzt. Die Säure-Base-Reaktion ist eine Protonenübertragung: Die Carbonsäure gibt H⁺ ab, die Lauge nimmt es auf und bildet Wasser, zurück bleibt das Carboxylat-Ion, in Lösung das Salz. Vergleiche die Aciditäten über die pK<sub>S</sub>-Werte: Eine Differenz von rund 11 Einheiten bedeutet, dass die Carbonsäure rund 10¹¹-mal so stark ist wie der Alkohol.",
   ],
-  example: "Du vergleichst Ethanol und Ethansäure mit Universalindikator: Beim Alkohol bleibt der Indikator farblos, bei der Essigsäure färbt er sich rot. Der pK_S-Wert des Ethanols beträgt 16,0, der der Ethansäure 4,8, die Differenz ist 11,2. Die Ethansäure ist damit rund 10¹¹-mal so sauer wie der Alkohol. Auf der Teilchenebene: Beim Abspalten des Protons entsteht aus der Ethansäure ein Carboxylat-Ion mit delokalisierter Ladung, aus dem Ethanol ein Alkoholat-Ion ohne Delokalisierung.",
-  rule: "Ein kleinerer pK_S-Wert bedeutet die stärkere Säure. Die Carbonsäure ist stärker, weil ihr Carboxylat-Ion durch Mesomerie stabilisiert ist; der Alkohol hat diese Stabilisierung nicht.",
+  example: "Du vergleichst Ethanol und Ethansäure mit Universalindikator: Beim Alkohol bleibt der Indikator farblos, bei der Essigsäure färbt er sich rot. Der pK<sub>S</sub>-Wert des Ethanols beträgt 16,0, der der Ethansäure 4,8, die Differenz ist 11,2. Die Ethansäure ist damit rund 10¹¹-mal so sauer wie der Alkohol. Auf der Teilchenebene: Beim Abspalten des Protons entsteht aus der Ethansäure ein Carboxylat-Ion mit delokalisierter Ladung, aus dem Ethanol ein Alkoholat-Ion ohne Delokalisierung.",
+  rule: "Ein kleinerer pK<sub>S</sub>-Wert bedeutet die stärkere Säure. Die Carbonsäure ist stärker, weil ihr Carboxylat-Ion durch Mesomerie stabilisiert ist; der Alkohol hat diese Stabilisierung nicht.",
   terms: [
-    ["pK_S-Wert", "pK_S = 16 (Alkohol) · pK_S = 4,8 (Carbonsäure)", "je kleiner, desto stärker die Säure"],
+    ["pK<sub>S</sub>-Wert", "pK<sub>S</sub> = 16 (Alkohol) · pK<sub>S</sub> = 4,8 (Carbonsäure)", "je kleiner, desto stärker die Säure"],
     ["Carboxylat-Ion", "R−COO⁻ mit zwei mesomeren Grenzformen", "die Ladung ist delokalisiert"],
     ["Mesomerie", "Grenzform 1 ↔ Grenzform 2", "eine Delokalisierung, kein Gleichgewicht"],
   ],
@@ -223,7 +223,7 @@ reactionLesson(ORGANIK, {
     ["Indikator", "Ethansäure mit Universalindikator", "Beobachtung", "Farbumschlag nach rot", q("Was zeigt der Farbumschlag bei der Ethansäure?", "Die Säure gibt Protonen ab, sie ist deutlich stärker sauer als der Alkohol.", "Dass die Ethansäure Wasserstoff enthält.", "Dass die Ethansäure löslich ist.", "Ein Farbumschlag zeigt Protonenabgabe an, die Carbonsäure ist deutlich stärker sauer.", "Wofür steht der Farbumschlag?")],
     ["Teilchenebene", "Carboxylat-Ion", "Mesomerie", "zwei Grenzformen", q("Warum ist das Carboxylat-Ion stabiler als das Alkoholat-Ion?", "Die negative Ladung ist auf zwei O-Atome verteilt, dadurch ist das Ion stabilisiert.", "Weil es zwei O-Atome hat und damit mehr Masse.", "Weil es keine freien Elektronenpaare hat.", "Die Delokalisierung der Ladung über zwei O-Atome stabilisiert das Carboxylat-Ion.", "Wo sitzt die negative Ladung?")],
   ],
-  check: q("Ethanol hat den pK_S-Wert 16,0, die Ethansäure den Wert 4,8. Was folgt daraus?", "Die Ethansäure ist rund 10¹¹-mal so stark sauer wie Ethanol.", "Der Ethanol ist die stärkere Säure.", "Beide Säuren sind gleich stark.", "Jede pK_S-Einheit entspricht dem Faktor 10, die Differenz von 11,2 bedeutet also eine rund 10¹¹-fache Acidität.", "Wie wirkt sich die Differenz aus?"),
+  check: q("Ethanol hat den pK<sub>S</sub>-Wert 16,0, die Ethansäure den Wert 4,8. Was folgt daraus?", "Die Ethansäure ist rund 10¹¹-mal so stark sauer wie Ethanol.", "Der Ethanol ist die stärkere Säure.", "Beide Säuren sind gleich stark.", "Jede pK<sub>S</sub>-Einheit entspricht dem Faktor 10, die Differenz von 11,2 bedeutet also eine rund 10¹¹-fache Acidität.", "Wie wirkt sich die Differenz aus?"),
   transfer: [
     q("Warum reagiert Essig mit Backpulver, Ethanol aber nicht?", "Die Carbonsäure gibt Protonen ab und löst das Hydrogencarbonat, der Alkohol ist zu schwach sauer.", "Weil Ethanol neutral ist und Essig basisch ist.", "Weil Backpulver nur mit Alkoholen reagiert.", "Die Säurewirkung der Carbonsäure reicht für die Reaktion, die des Alkohols nicht.", "Welche Eigenschaft entscheidet?"),
     q("Ein Erdnussöl und eine Essigsäure werden mit Natronlauge versetzt. Was erwartest du?", "Beide reagieren: Die Essigsäure neutralisiert die Lauge sofort, das Erdnussöl wird unter Verseifung zu Seife und Glycerin umgesetzt.", "Nur die Essigsäure reagiert sichtbar, das Öl bleibt unverändert.", "Das Öl reagiert zuerst, weil es mehr Moleküle enthält.", "Die Essigsäure neutralisiert die Lauge sofort im Verhältnis 1 : 1. Das Erdnussöl ist ein Triglycerid und damit ein Ester, die Lauge spaltet es unter Verseifung zu Seife und Glycerin.", "Welcher Stoff reagiert, und warum?"),
@@ -416,7 +416,7 @@ function aciditaetZeichnung(example: number): string {
     out += arrow(296, 170, 216, 170, "lab-side-b");
     out += text(256, 192, "Elektronenpaar wandert zum O", "lab-text-tick", "middle");
     out += text(260, 238, "Alkohol: Abspalten des Protons kostet viel Energie", "lab-text", "middle");
-    out += text(260, 266, "pK_S = 16 (Ethanol)", "lab-text-small", "middle");
+    out += text(260, 266, "pK<sub>S</sub> = 16 (Ethanol)", "lab-text-small", "middle");
     return out + "</svg>";
   }
   if (example === 1) {
@@ -433,7 +433,7 @@ function aciditaetZeichnung(example: number): string {
     out += text(354, 190, "H", "lab-text-big", "middle");
     out += text(190, 208, "δ+", "lab-text-small", "middle");
     out += text(260, 238, "Zwei O-Atome: die Ladung kann verteilt werden", "lab-text", "middle");
-    out += text(260, 266, "pK_S = 4,8 (Ethansäure)", "lab-text-small", "middle");
+    out += text(260, 266, "pK<sub>S</sub> = 4,8 (Ethansäure)", "lab-text-small", "middle");
     return out + "</svg>";
   }
   // Zwei Grenzformen nebeneinander: Die negative Ladung sitzt jeweils am
