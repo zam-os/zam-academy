@@ -41,7 +41,7 @@ erfordern Unterricht oder eigene Materialien. Die Matrix bezeichnet diese
 Anteile als `supported`. Es gibt keine eingebetteten Videos.
 
 Das [Quellenregister](../latein-gymnasium-13/source-checks.json) dokumentiert
-21 aufgerufene Seitentitel und 37 Textabschnitte in 23 Lektionen. Für den
+21 aufgerufene Seitentitel und 38 Textabschnitte in 23 der 24 Lektionen. Für den
 Abgleich mit den heruntergeladenen Ausgaben wurden Großschreibung, Makrons,
 Interpunktion, Leerzeichen und eingestreute Versnummern ignoriert. Das
 Wortnetz ist eine eigene Zusammenstellung; alle deutschen Arbeitsfassungen

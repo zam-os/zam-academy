@@ -426,7 +426,7 @@
       "ea-3-04"
     ],
     "paragraphs": [
-      "Aeneas begründet seinen Aufbruch mit dem Auftrag der Götter. „Nicht freiwillig strebe ich nach Italien“ betont seinen Willen; „Ich muss nach Italien“ klingt knapp und zwingend, lässt aber die Verneinung verschwinden.",
+      "Aeneas begründet seinen Aufbruch mit dem Auftrag der Götter. Mit „Nicht freiwillig strebe ich nach Italien“ bestreitet er, aus eigenem Antrieb aufzubrechen. „Ich muss nach Italien“ klingt knapp und zwingend, lässt aber die Verneinung verschwinden.",
       "Dido redet später die Erinnerungsstücke an. In Purcells Oper Dido and Aeneas bittet sie im Schlussgesang um Erinnerung. Über einer wiederkehrenden absteigenden Basslinie verändert sich die Gesangsstimme. Vergleiche, an wen sich ihr Abschied richtet."
     ],
     "material": "Italiam non sponte sequor. […] dulces exuviae, dum fata deusque sinebat, accipite hanc animam meque his exsolvite curis.",
@@ -1117,14 +1117,15 @@
     ],
     "paragraphs": [
       "Horatius Cocles rettet in der Erzählung die Gemeinschaft an der Tiberbrücke. Livius bewundert den Mut, deutet aber an, dass spätere Leser den glücklichen Ausgang bezweifeln könnten. Vergleiche damit Macaulays Ballade Horatius: Am Ende erzählen Familien die Tat am Feuer weiter. Wo Livius die Glaubwürdigkeit abwägt, zeigt die Ballade, wie eine Heldengeschichte Gemeinschaft stiftet.",
-      "Bei der Erzählung von Numas Janustempel springt Livius zum Frieden nach Actium. So lässt sich Augustus als Erneuerer einer alten Ordnung lesen. Das passt zur Aufwertung überlieferter Tugenden, beweist aber keinen Schreibauftrag des Augustus."
+      "Von Numas Janustempel springt Livius zum Frieden nach Actium. So erscheint Augustus als Erneuerer einer alten Ordnung. Vergil beschreibt auf dem Schild des Aeneas dagegen die Schlacht selbst. Achte auf hinc („auf dieser Seite“): Der Erzähler führt deinen Blick wie vor einem Bild. Für Aeneas liegt das Ereignis noch in der Zukunft."
     ],
-    "material": "rem ausus plus famae habituram ad posteros quam fidei. […] post bellum Actiacum ab imperatore Caesare Augusto pace terra marique parta",
-    "materialLabel": "Livius II, 10 und I, 19",
+    "material": "rem ausus plus famae habituram ad posteros quam fidei. […] post bellum Actiacum ab imperatore Caesare Augusto pace terra marique parta […] hinc Augustus agens Italos in proelia Caesar cum patribus populoque, penatibus et magnis dis, stans celsa in puppi",
+    "materialLabel": "Livius II, 10 und I, 19 · Vergil, Aeneis VIII, 678–680",
     "materialLanguage": "la",
     "sourceIds": [
       "l2",
       "l1",
+      "v8",
       "ea"
     ],
     "diagram": {
@@ -1186,8 +1187,8 @@
         ]
       },
       "2": {
-        "prompt": "Vergleiche Livius’ Rückblick auf Actium mit Vergils Schild. Entwirf danach eine Museumsbeschriftung zu einer Darstellung des Cocles, die das Glaubwürdigkeitsproblem zeigt.",
-        "model": "Livius nennt Augustus in einem historischen Rückblick, Vergil zeigt Actium als Zukunftsbild auf dem Schild. Mein Schildtext: „Cocles, Vorbild an der Brücke. Livius bewundert seinen Mut, ohne für jedes Detail einzustehen.“",
+        "prompt": "Vergleiche Livius I, 19 mit Vergils Schildbeschreibung. Wie lenken Zeitperspektive und Wortwahl dein Urteil über Augustus? Belege deine Deutung an beiden Texten. Entwirf danach eine Museumsbeschriftung zu Cocles, die das Glaubwürdigkeitsproblem zeigt.",
+        "model": "Livius blickt auf Actium zurück: Mit pace … parta stellt er das Ergebnis heraus, Augustus als Friedensstifter. Vergils Zukunftsbild zeigt ihn mit agens und stans mitten im Geschehen. Die Reihe von Senat und Volk bis zu den Göttern lässt seine Führung als gemeinsam getragen erscheinen. Meine Beschriftung: „Cocles, Vorbild an der Brücke. Livius bewundert seinen Mut, ohne für jedes Detail einzustehen.“",
         "criteria": [
           "Zeitführung",
           "politische Wirkung",
@@ -1233,7 +1234,7 @@
       ]
     },
     "elevated": true,
-    "translation": "Er wagte eine Tat, die bei der Nachwelt mehr Ruhm als Glauben finden sollte. […] Nachdem nach dem Krieg von Actium der Imperator Caesar Augustus zu Land und zu Wasser Frieden geschaffen hatte …"
+    "translation": "Er wagte eine Tat, die bei der Nachwelt mehr Ruhm als Glauben finden sollte. […] Als der Imperator Caesar Augustus nach dem Krieg von Actium zu Land und zu Wasser Frieden geschaffen hatte … […] Auf dieser Seite steht Augustus Caesar hoch auf dem Heck und führt die Italiker in die Schlacht, mit dem Senat und dem Volk, den Penaten und den großen Göttern."
   },
   {
     "id": "l13-macht",
