@@ -2854,4 +2854,6 @@ article[data-lb] .panel {
 @media (max-width: 600px) {
   .lab-stage .figure-svg .lbl { font-size: 17px; }
   .lab-stage .figure-svg .lbl.tiny { font-size: 15px; }
+  /* Leave room for six adjacent amounts with two decimal places. */
+  .lab-stage .figure-svg .pension-share { font-size: 13px; }
 }

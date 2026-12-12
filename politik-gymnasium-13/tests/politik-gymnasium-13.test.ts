@@ -423,6 +423,13 @@ describe("Coverage matrix, gA/eA ZAM cell, and legacy proposal contract", () => 
     expect(JSON.stringify(cell)).not.toMatch(/"replaces"|"retired_items"/);
   });
 
+  it("uses the arithmetic mean for the gender pay gap in both the lesson and the cell", () => {
+    const lesson = findLesson("pg13-lohn")!;
+    const item = cell.atoms.find((a) => a.slug === lesson.id)!.practice_items[0];
+    expect(lesson.quiz.answer).toBe("Den durchschnittlichen Bruttostundenverdienst der Männer.");
+    expect(item.concept).toBe(lesson.quiz.answer);
+  });
+
   it("records proposal-only replaces-de-by.json with empty legacy rows", () => {
     expect(replaces.status).toBe("proposal-only");
     expect(replaces.approved).toBeNull();

@@ -103,7 +103,7 @@
     },
     {
       "uri": "https://www.worldvaluessurvey.org/WVSContents.jsp",
-      "label": "World Values Survey · Datenbank",
+      "label": "WVS Database",
       "checked": "2026-12-12"
     },
     {
@@ -123,7 +123,7 @@
     },
     {
       "uri": "https://www.icc-cpi.int/about/how-the-court-works",
-      "label": "IStGH · How the Court works",
+      "label": "How the Court works",
       "checked": "2026-12-12"
     },
     {
@@ -1167,23 +1167,23 @@
           "tier": "tier1_fast",
           "bloom_level": 1,
           "question": "Welche Bezugsgröße nutzt der unbereinigte Gender Pay Gap in Deutschland?",
-          "concept": "Den mittleren Bruttostundenverdienst der Männer.",
+          "concept": "Den durchschnittlichen Bruttostundenverdienst der Männer.",
           "source_link": "https://academy.zam-os.org/politik-gymnasium-13/#lesson=pg13-lohn",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Den mittleren Bruttostundenverdienst der Männer.",
-              "Den monatlichen Nettolohn der Frauen."
+              "Den durchschnittlichen Bruttostundenverdienst der Männer.",
+              "Den durchschnittlichen Monatsnettolohn der Frauen."
             ],
             "correct_index": 0
           },
           "choice_distractors": [
             {
-              "text": "Den monatlichen Nettolohn der Frauen.",
+              "text": "Den durchschnittlichen Monatsnettolohn der Frauen.",
               "reason": "Die amtliche Kennzahl vergleicht Stundenverdienste vor Abzügen."
             },
             {
-              "text": "Den Median des Haushaltseinkommens.",
+              "text": "Den Median des monatlichen Haushaltseinkommens.",
               "reason": "Haushaltseinkommen vermischt mehrere Einkommensquellen."
             }
           ]

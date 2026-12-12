@@ -1,6 +1,6 @@
 import { P, arrow, barRow, label, panel, person, svg } from "../figures/draw";
 import type { LabKind } from "../model/types";
-import { fmtDe, num, str, type LabControl, type LabDef } from "./core";
+import { fmtDe, num, str, type LabControl, type LabDef, type LabState } from "./core";
 
 const range = (
   key: string,
@@ -50,7 +50,7 @@ export const gap = (men: number, women: number) => (100 * (men - women)) / men;
 const lohn: LabDef = {
   title: "Lohnlücke unter der Lupe",
   prompt:
-    "Ändere die mittleren Bruttostundenverdienste zweier Modellgruppen. Was bedeutet ein negatives Ergebnis?",
+    "Ändere die durchschnittlichen Bruttostundenverdienste zweier Modellgruppen. Was bedeutet ein negatives Ergebnis?",
   init: () => ({ m: 25, w: 22 }),
   controls: () => [
     range("m", "Männer", 15, 35, " €"),
@@ -118,6 +118,9 @@ const wirkung: LabDef = {
   ],
 };
 
+const pensionShare = (s: LabState) =>
+  fmtDe((1200 - num(s, "tax")) / num(s, "count"), 2) + " €";
+
 const rente: LabDef = {
   title: "Eine Rente gemeinsam finanzieren",
   prompt:
@@ -137,7 +140,8 @@ const rente: LabDef = {
   ],
   draw: (s) => {
     const n = num(s, "count"),
-      tax = num(s, "tax");
+      tax = num(s, "tax"),
+      share = pensionShare(s);
     return svg(
       480,
       150,
@@ -147,7 +151,7 @@ const rente: LabDef = {
           x = 15 + w * (i + 0.5);
         return (
           person(x, 52, 1, i % 2 ? "cloth-b" : "cloth-a") +
-          label(x, 69, fmtDe((1200 - tax) / n, 0) + " €", "lbl small strong")
+          label(x, 69, share, "lbl small strong pension-share")
         );
       }).join("") +
         `<rect x="15" y="88" width="450" height="22" rx="4" fill="${P.teal}"/>
@@ -156,7 +160,7 @@ const rente: LabDef = {
     );
   },
   readout: (s) =>
-    `Pro Person sind ${fmtDe((1200 - num(s, "tax")) / num(s, "count"), 2)} € an Beiträgen nötig. Der Steuerzuschuss verschiebt einen Teil der Last.`,
+    `Pro Person sind auf Cent gerundet ${pensionShare(s)} an Beiträgen nötig. Der Steuerzuschuss verschiebt einen Teil der Last.`,
   goals: (s) => [
     {
       text: "Erreiche 400 € pro Person ohne Zuschuss.",
@@ -201,7 +205,7 @@ const mobilitaet: LabDef = {
     );
   },
   readout: (s) =>
-    (s.base === "Elternteil" ? "Intergenerational" : "Intragenerational") +
+    (s.base === "Elternteil" ? "Intergenerationenmobilität" : "Intragenerationenmobilität") +
     " · " +
     (s.now === ranks[1]
       ? s.base === "Elternteil"
@@ -256,12 +260,18 @@ const nil: LabDef = {
     svg(
       460,
       300,
-      "Flussverlauf des Blauen Nils und des Nils, schematisch",
-      '<path d="M141 273Q51 184 96 138T78 31M16 215L96 138" stroke="#429ac4" stroke-width="8" fill="none" stroke-linecap="round"/>' +
-        label(72, 18, "Mittelmeer", "lbl small") +
-        label(61, 251, "Blauer Nil", "lbl small") +
-        label(45, 181, "Weißer Nil", "lbl tiny") +
-        arrow(80, 54, 78, 27) +
+      "Bei Khartum treffen der Weiße Nil aus Süden und der Blaue Nil aus Südosten aufeinander. Der Nil fließt nach Norden.",
+      '<g fill="none" stroke-width="7" stroke-linecap="round">' +
+        '<path d="M37 287 Q29 198 66 138" stroke="#429ac4"/>' +
+        '<path d="M146 219 Q140 165 66 138" stroke="#2365c1"/>' +
+        '<path d="M66 138 C105 98 57 70 76 32" stroke="#429ac4"/></g>' +
+        '<circle cx="66" cy="138" r="5" fill="currentColor"/>' +
+        label(76, 18, "Mittelmeer", "lbl small") +
+        label(110, 82, "Nil", "lbl small") +
+        label(110, 129, "Khartum", "lbl small strong") +
+        label(95, 209, "Blauer Nil", "lbl small") +
+        label(96, 266, "Weißer Nil", "lbl small") +
+        arrow(70, 53, 76, 27) +
         interests
           .map(([country, need], i) => {
             const y = 235 - i * 85;
@@ -283,7 +293,7 @@ const nil: LabDef = {
     ),
   readout: (s) =>
     interests.find((row) => row[0] === s.country)?.[2] ??
-    "Der Blaue und der Weiße Nil vereinigen sich im Sudan.",
+    "Der Weiße Nil kommt aus Süden, der Blaue Nil aus dem äthiopischen Hochland im Südosten. Bei Khartum im Sudan vereinigen sie sich.",
   goals: (s) =>
     interests.map(([country, need]) => ({
       text: "Finde die Perspektive zum Schwerpunkt „" + need + "“.",

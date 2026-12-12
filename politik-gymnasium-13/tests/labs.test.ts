@@ -21,11 +21,24 @@ describe("PuG 13 interactive models", () => {
     expect(LABS.rente.readout({ count: 3, tax: 0 })).toContain("400,00 €");
   });
 
+  it("shows the same cent-rounded amount per person in the chart and readout", () => {
+    for (let count = 2; count <= 6; count++) {
+      for (let tax = 0; tax <= 600; tax += 100) {
+        const amount = ((1200 - tax) / count).toFixed(2).replace(".", ",") + " €";
+        const chart = LABS.rente.draw({ count, tax });
+        expect(chart.split(">" + amount + "</text>").length - 1).toBe(count);
+        expect(LABS.rente.readout({ count, tax })).toContain(amount);
+      }
+    }
+  });
+
   it("distinguishes inherited rank from a horizontal job change", () => {
     const model = LABS.mobilitaet;
-    expect(model.readout(model.init())).toContain("horizontaler Stellenwechsel");
+    expect(model.readout(model.init())).toContain(
+      "Intragenerationenmobilität · horizontaler Stellenwechsel",
+    );
     expect(model.readout({ ...model.init(), base: "Elternteil" })).toContain(
-      "Status bleibt über Generationen gleich",
+      "Intergenerationenmobilität · Status bleibt über Generationen gleich",
     );
   });
 
