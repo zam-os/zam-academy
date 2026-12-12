@@ -28,7 +28,7 @@ npm ci
 npx tsc --noEmit
 npm test
 npm run build
-npm run dev       # Vite-Dev-Server auf http://localhost:5385/physik-gymnasium-13/
+npm run dev       # Vite-Dev-Server auf http://localhost:5386/physik-gymnasium-13/
 npm run package:zip
 ```
 

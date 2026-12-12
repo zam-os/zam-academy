@@ -306,7 +306,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Physics 10 Gymnasium: cd physik-gymnasium-10 (dev server on :5338)
 # Physik 11 Gymnasium: cd physik-gymnasium-11 (dev server on :5226)
 # Physik 12 Gymnasium: cd physik-gymnasium-12 (dev server on :5371)
-# Physik 13 Gymnasium: cd physik-gymnasium-13 (dev server on :5385)
+# Physik 13 Gymnasium: cd physik-gymnasium-13 (dev server on :5386)
 # Grade 11 Computer Science: cd informatik-gymnasium-11 (dev server on :5354)
 # Grade 12 Computer Science — cd informatik-gymnasium-12 (dev server on :5380)
 # Physik 11 Fachoberschule: cd physik-fos-11 (dev server on :5353)
