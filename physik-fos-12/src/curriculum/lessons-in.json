@@ -17,7 +17,7 @@
     "formulas": [
       "Φ = BA cos α",
       "Uᵢ = −N dΦ/dt",
-      "Uᵢ = −N B dA/dt bei konstanten B und α = 0"
+      "Uᵢ = −N B dA/dt bei konstantem B und α = 0"
     ],
     "sourceIds": [
       "lp-in"
@@ -60,16 +60,16 @@
     },
     "tasks": {
       "1": {
-        "prompt": "Nutze dieses Beispiel: In einem Flussdiagramm folgt auf eine steile steigende Gerade eine waagerechte und dann eine flach fallende Gerade. Skizziere die drei Spannungsabschnitte.",
+        "prompt": "Vergleiche im Modell t = 0,5 s mit t = 1,5 s. Gib die beiden Spannungen an und erkläre, was die Flusskurve über sie verrät.",
         "hints": [
-          "Lies Vorzeichen und Betrag der Steigung getrennt ab.",
-          "Benenne die Bedingung, unter der das Modell gilt."
+          "Vergleiche die Steigungen der beiden Abschnitte.",
+          "Denke an das Minuszeichen in Uᵢ = −N dΦ/dt."
         ],
-        "model": "Zuerst ist Uᵢ konstant negativ, dann null und zuletzt konstant positiv mit geringerem Betrag. Das folgt aus der negativen Steigung mal N.",
+        "model": "Bei 0,5 s steigt der Fluss, daher zeigt das Modell −0,20 V. Bei 1,5 s ist die Flusskurve waagerecht und die Spannung null.",
         "criteria": [
-          "Negatives erstes Plateau",
-          "Nullspannung",
-          "Kleineres positives Plateau"
+          "−0,20 V am ersten Zeitpunkt",
+          "0 V am zweiten Zeitpunkt",
+          "Vorzeichen und Nullwert über die Flusssteigung erklärt"
         ]
       },
       "2": {
@@ -149,16 +149,16 @@
     },
     "tasks": {
       "1": {
-        "prompt": "Nutze dieses Beispiel: Ein Generator dreht bei gleicher Spule doppelt so schnell. Was ändert sich an Frequenz und Scheitelwert?",
+        "prompt": "Stelle den Generator auf 2 Hz. Beschreibe, was in der negativen Halbwelle mit der gleichgerichteten Kurve geschieht und wo beide Kurven gleichzeitig null sind.",
         "hints": [
-          "Vergleiche die Umlaufzeit und die Steigung des Flusses.",
-          "Benenne die Bedingung, unter der das Modell gilt."
+          "Vergleiche die Linien an einem negativen Spitzenwert.",
+          "Verfolge ihren Verlauf an der Nulllinie."
         ],
-        "model": "Beide verdoppeln sich. Die Spule braucht halb so lange pro Periode und das gleiche Flussintervall wird in kürzerer Zeit durchlaufen.",
+        "model": "Die Vollweggleichrichtung spiegelt die negative Halbwelle nach oben. Der Betrag bleibt gleich. Beide Kurven schneiden die Nullachse an denselben Stellen, denn der Betrag von null bleibt null.",
         "criteria": [
-          "Halbe Periodendauer",
-          "Doppelte Frequenz",
-          "Doppelter Scheitelwert"
+          "Negative Halbwelle wird nach oben gespiegelt",
+          "Betrag bleibt gleich",
+          "Gemeinsame Nulldurchgänge"
         ]
       },
       "2": {
@@ -239,16 +239,16 @@
     },
     "tasks": {
       "1": {
-        "prompt": "Nutze dieses Beispiel: Zwei reale Spulen erreichen bei 12 V denselben Endstrom. Bei A steigt der Strom anfänglich langsamer. Vergleiche R und L.",
+        "prompt": "Vergleiche im Modell 0,2 H und 0,6 H. Gib die Anfangssteigungen an und beschreibe, warum der Endstrom trotz des Unterschieds gleich bleibt.",
         "hints": [
-          "Nutze Endwert und Anfangssteigung getrennt.",
-          "Benenne die Bedingung, unter der das Modell gilt."
+          "Teile die 6 V durch L für die Anfangssteigung.",
+          "Prüfe, was dI/dt am Ende ist."
         ],
-        "model": "R ist wegen des gleichen Endstroms gleich. Die kleinere Startsteigung bei A bedeutet eine größere Induktivität.",
+        "model": "Die Startsteigungen betragen 30 A/s und 10 A/s. Der stationäre Strom ist jeweils 0,3 A, weil bei konstantem Strom keine Selbstinduktionsspannung mehr entsteht und nur der Serienwiderstand zählt.",
         "criteria": [
-          "Gleicher Widerstand",
-          "Startsteigung U/L",
-          "A hat größeres L"
+          "30 A/s bei 0,2 H",
+          "10 A/s bei 0,6 H",
+          "Endstrom 0,3 A durch U und R bestimmt"
         ]
       },
       "2": {

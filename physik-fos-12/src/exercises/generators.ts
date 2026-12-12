@@ -215,7 +215,7 @@ const tasks: Record<string, Exercises> = {
       "y = aᵧt²/2. Rechne in cm um.",
     ],
     (n) => [
-      `Ein Teilchen bewegt sich horizontal mit 2 m/s durch einen ${n * 20} cm langen Feldabschnitt. aᵧ = 2 m/s² und vᵧ = 0 beim Eintritt. Bestimme den seitlichen Ausschlag.`,
+      `Ein geladenes Plättchen bewegt sich horizontal mit 2 m/s durch einen ${n * 20} cm langen Feldabschnitt. aᵧ = 2 m/s² und vᵧ = 0 beim Eintritt. Bestimme den seitlichen Ausschlag.`,
       n * n,
       "Berechne t = Strecke / Längsgeschwindigkeit. Verwende y = aᵧt²/2 und gib cm an.",
     ],

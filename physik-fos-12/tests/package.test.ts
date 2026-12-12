@@ -137,6 +137,13 @@ describe("Curriculum and lesson contracts", () => {
         expect(task.model.length).toBeGreaterThan(30);
         expect(task.criteria).toHaveLength(3);
       }
+      const guided = lesson.tasks[1];
+      const transfer = lesson.tasks[2];
+      expect(guided.prompt.replace(/^Nutze dieses Beispiel:\s*/, "")).not.toBe(
+        transfer.prompt,
+      );
+      expect(guided.model).not.toBe(transfer.model);
+      expect(guided.criteria).not.toEqual(transfer.criteria);
       const learnerText = JSON.stringify([
         lesson.paragraphs,
         lesson.takeaway,
@@ -147,6 +154,29 @@ describe("Curriculum and lesson contracts", () => {
       expect(learnerText).not.toMatch(/\d\.\d{1,2}(?!\d)|[= (]-\d/);
     },
   );
+});
+
+describe("Formula notation", () => {
+  it("keeps the Coulomb force magnitude and the plate field relation intact", () => {
+    const coulomb = findLesson("fe-coulomb")!;
+    expect(coulomb.formulas).toContain("F = k |Qq|/r² (Kraftbetrag)");
+    expect(coulomb.formulas).not.toContain("Qq");
+    const plate = findLesson("fe-potenzial")!;
+    expect(plate.formulas).toContain("|E| = |U|/d (homogenes Plattenfeld)");
+    expect(plate.paragraphs).toContainEqual(
+      expect.stringContaining(
+        "Zwischen idealen Platten mit Abstand d gilt |E| = |U|/d.",
+      ),
+    );
+  });
+
+  it("puts the absolute path difference in the interference explanation", () => {
+    const lesson = findLesson("sw-interferenz")!;
+    expect(lesson.paragraphs).toContainEqual(
+      expect.stringContaining("Δs = |s₂ − s₁| die Phasendifferenz"),
+    );
+    expect(lesson.paragraphs).not.toContain("s₂ − s₁");
+  });
 });
 
 describe("ZAM cell", () => {

@@ -59,16 +59,16 @@
     },
     "tasks": {
       "1": {
-        "prompt": "Nutze dieses Beispiel: In einem Lüftungskanal halbiert sich der Durchmesser. Begründe den Geschwindigkeitsfaktor für Luft bei nahezu konstanter Dichte und nenne eine Grenze der Rechnung.",
+        "prompt": "Stelle die Engstelle auf 4 cm². Vergleiche das angezeigte Tempo in Zulauf und Engstelle und erkläre, was mit dem Volumenstrom geschieht.",
         "hints": [
-          "Vergleiche die Flächen statt der Durchmesser.",
-          "Benenne die Bedingung, unter der das Modell gilt."
+          "Vergleiche die Flächen 8 cm² und 4 cm².",
+          "Nimm für den Volumenstrom das Produkt A · v."
         ],
-        "model": "Der Querschnitt sinkt auf ein Viertel, die Geschwindigkeit steigt auf das Vierfache. Große Dichteänderungen erfordern gleichbleibenden Massenstrom statt konstantem Volumenstrom.",
+        "model": "Im Zulauf beträgt das Tempo 1 m/s, in der Engstelle 2 m/s. Die halbierte Fläche wird durch das doppelte Tempo ausgeglichen. Der Volumenstrom bleibt bei 0,8 l/s.",
         "criteria": [
-          "A₂ = A₁/4",
-          "v₂ = 4v₁",
-          "Geltungsgrenze konstante Dichte"
+          "1 m/s vor der Engstelle",
+          "2 m/s in der Engstelle",
+          "Volumenstrom bleibt 0,8 l/s"
         ]
       },
       "2": {
@@ -147,16 +147,16 @@
     },
     "tasks": {
       "1": {
-        "prompt": "Nutze dieses Beispiel: Durch eine waagerechte Wasserleitung nimmt v von 1 auf 3 m/s zu. Berechne die statische Druckänderung im idealen Modell.",
+        "prompt": "Stelle die Geschwindigkeit im Modell auf 4 m/s. Lies beide Druckterme ab und erkläre, welche Größe unabhängig von der Einstellung 160 kPa beträgt.",
         "hints": [
-          "Setze gleiche Höhen ein und vergleiche die beiden v²-Terme.",
-          "Benenne die Bedingung, unter der das Modell gilt."
+          "Lies für beide Kurven denselben x-Wert ab.",
+          "Vergleiche die Summe mit dem Staupunkt bei v = 0."
         ],
-        "model": "Der Staudruckterm wächst um 1.000 · (9 − 1)/2 Pa = 4.000 Pa. Der statische Druck sinkt deshalb um 4 kPa.",
+        "model": "Der Staudruckterm beträgt 8 kPa, der statische Druck 152 kPa. Bei gleicher Höhe und ohne Verluste ist ihre Summe konstant und entspricht dem Gesamtdruck.",
         "criteria": [
-          "Gleiche Höhe",
-          "Zunahme des Staudruckterms um 4 kPa",
-          "Statischer Druck sinkt"
+          "8 kPa Staudruck",
+          "152 kPa statischer Druck",
+          "160 kPa Gesamtdruck"
         ]
       },
       "2": {
@@ -235,16 +235,16 @@
     },
     "tasks": {
       "1": {
-        "prompt": "Nutze dieses Beispiel: In einem Modelltunnel misst ein Staurohr 75 Pa Differenz bei ρ = 1,2 kg/m³. Bestimme das Tempo und erläutere, warum diese Zahl allein keinen Dachschaden vorhersagt.",
+        "prompt": "Eine Sonde hat eine Öffnung vorn und eine seitlich. Beschreibe, welcher Druck an welcher Öffnung anliegt und wie daraus der Staudruck entsteht.",
         "hints": [
-          "Wende zuerst die Staudruckformel an.",
-          "Benenne die Bedingung, unter der das Modell gilt."
+          "Überlege, wo die Strömung effektiv abbremst.",
+          "Wähle die Reihenfolge der Subtraktion so, dass der Staudruck positiv ist."
         ],
-        "model": "v = √125 m/s ≈ 11,18 m/s. Die Last am Dach hängt vom Druckunterschied über der Fläche ab, der unter anderem von Dachform, Öffnungen und Wirbeln abhängt.",
+        "model": "An der vorderen Öffnung wird die Strömung gestaut, dort misst du den Gesamtdruck. Die seitliche Öffnung misst den statischen Druck. Der Staudruck ist Gesamtdruck minus statischer Druck.",
         "criteria": [
-          "Etwa 11,18 m/s",
-          "Druckdifferenz am Dach relevant",
-          "Mindestens ein Einfluss auf die reale Last"
+          "Gesamtdruck vorn",
+          "Statischer Druck seitlich",
+          "Differenz in richtiger Reihenfolge"
         ]
       },
       "2": {
@@ -324,16 +324,16 @@
     },
     "tasks": {
       "1": {
-        "prompt": "Nutze dieses Beispiel: Zwei Rohre haben je 4 cm² Fläche und in der Mitte 1 m/s. Rohr A hat das voll entwickelte laminare Profil. Darf man für Rohr B mit turbulentem Profil denselben Volumenstrom ansetzen?",
+        "prompt": "Stelle im Modell das Achsentempo 1 m/s ein. Lies Randwert und Flächenmittel ab und erkläre mit der Wandhaftung, warum sie verschieden sind.",
         "hints": [
-          "Berechne zuerst den Mittelwert nur für die Parabel.",
-          "Benenne die Bedingung, unter der das Modell gilt."
+          "Suche die Ränder bei r/R = −1 und r/R = 1.",
+          "Lies die horizontale Linie für den Mittelwert ab."
         ],
-        "model": "Für A ist v̄ = 0,5 m/s, also V̇ = 0,2 l/s. Für B muss das andere Profil gemittelt werden. Aus demselben Maximalwert folgt kein gleicher Volumenstrom.",
+        "model": "An der Wand ist das Tempo null, das Flächenmittel beträgt 0,50 m/s. Die Flüssigkeit haftet an der ruhenden Wand. Innere Reibung überträgt das Bremsen an die benachbarten Schichten, sodass das Tempo innerhalb des Rohres zunimmt.",
         "criteria": [
-          "0,5 m/s für A",
-          "0,2 l/s für A",
-          "Mittelwert hängt vom Profil ab"
+          "Null an beiden Wänden",
+          "Mittelwert 0,50 m/s",
+          "Wandhaftung und innere Reibung"
         ]
       },
       "2": {

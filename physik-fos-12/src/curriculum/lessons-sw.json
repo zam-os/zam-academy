@@ -59,16 +59,16 @@
     },
     "tasks": {
       "1": {
-        "prompt": "Nutze dieses Beispiel: Zwei Maxima liegen bei 0,20 s und 0,80 s. Skizziere, wie du T mit dem Video genauer bestimmst.",
+        "prompt": "Eine Wegmessung zeigt einen oberen Umkehrpunkt bei 6 cm und einen unteren bei 2 cm. Bestimme Ruhelage und Amplitude und begründe, warum 6 cm keine Amplitude ist.",
         "hints": [
-          "Zähle die Lücken zwischen Maxima.",
-          "Benenne die Bedingung, unter der das Modell gilt."
+          "Markiere die Mitte zwischen den Umkehrpunkten.",
+          "Miss die Auslenkung von der Ruhelage."
         ],
-        "model": "T beträgt zunächst 0,60 s. Lies den Zeitabstand über mehrere Maxima ab und teile durch die Anzahl ganzer Perioden. Halte die Kamera fest und notiere die Bildrate.",
+        "model": "Die Ruhelage liegt in der Mitte bei 4 cm. Beide Umkehrpunkte liegen jeweils 2 cm davon entfernt, deshalb ist die Amplitude 2 cm. Die 6 cm sind eine Ortskoordinate.",
         "criteria": [
-          "T = 0,60 s",
-          "Mehrere Perioden",
-          "Begründete Wahl der Messmethode"
+          "Ruhelage 4 cm",
+          "Amplitude 2 cm",
+          "Ortskoordinate von Elongation unterschieden"
         ]
       },
       "2": {
@@ -148,16 +148,16 @@
     },
     "tasks": {
       "1": {
-        "prompt": "Nutze dieses Beispiel: Bei t = 0 durchläuft der Körper die Ruhelage in positiver Richtung. Gib die Kosinusphase und das Vorzeichen von v direkt nach dem Start an.",
+        "prompt": "Setze die Anfangsphase im Modell auf 0°. Lies die drei normierten Anfangswerte ab und ordne sie einem Umkehrpunkt oder einer Ruhelage zu.",
         "hints": [
-          "Setze t = 0 in die Koordinatenfunktionen ein.",
-          "Benenne die Bedingung, unter der das Modell gilt."
+          "Lies bei Zeit null auf der linken Seite des Diagramms.",
+          "Prüfe, ob die Beschleunigung zur Mitte zeigt."
         ],
-        "model": "φ₀ = −π/2 ist eine mögliche Phase, denn y(0) = 0 und −sin(−π/2) = 1. v ist direkt nach dem Start positiv.",
+        "model": "Zu Beginn gilt y/A = 1, v/(ωA) = 0 und a/(ω²A) = −1. Das Pendel startet am positiven Umkehrpunkt und beschleunigt zur Ruhelage.",
         "criteria": [
-          "Ruhelage",
-          "Positive Anfangsgeschwindigkeit",
-          "Phase −π/2 oder äquivalent"
+          "Normierte Auslenkung 1",
+          "Normiertes Tempo 0 und normierte Beschleunigung −1",
+          "Positiver Umkehrpunkt"
         ]
       },
       "2": {
@@ -239,16 +239,16 @@
     },
     "tasks": {
       "1": {
-        "prompt": "Nutze dieses Beispiel: Eine Messreihe am Federpendel liefert 1 s bei 0,2 kg und 2 s bei 0,8 kg. Begründe geeignete Achsen und ermittle D.",
+        "prompt": "Lies im Modell die beiden Werte für T² bei 0,5 kg ab. Entscheide, welche Feder schneller schwingt und warum.",
         "hints": [
-          "Quadriere die gemessenen Perioden.",
-          "Benenne die Bedingung, unter der das Modell gilt."
+          "Lies beide Geraden beim selben Wert der Masse ab.",
+          "Vergleiche T² = 4π²m/D."
         ],
-        "model": "T² gegen m ergibt eine Ursprungsgerade mit Steigung 5 s²/kg. Dann ist D = 4π²/5 ≈ 7,90 N/m.",
+        "model": "Bei 10 N/m ist T² rund 1,97 s², bei 20 N/m rund 0,99 s². Die steifere Feder hat eine kürzere Periodendauer, denn T² ist bei gleicher Masse umgekehrt proportional zu D.",
         "criteria": [
-          "Achsen T² und m",
-          "Steigung 5 s²/kg",
-          "D ≈ 7,90 N/m"
+          "1,97 s² bei 10 N/m",
+          "0,99 s² bei 20 N/m",
+          "Steifere Feder schwingt schneller"
         ]
       },
       "2": {
@@ -328,16 +328,16 @@
     },
     "tasks": {
       "1": {
-        "prompt": "Nutze dieses Beispiel: Ein Stoßdämpfer senkt die Amplitude einer Feder von 6 cm auf 3 cm. Vergleiche die mechanischen Energien an den Umkehrpunkten.",
+        "prompt": "Stelle die Amplitude auf 10 cm. Lies bei einer Viertelperiode beide Energieformen ab und erkläre, warum ihre Summe gleich bleibt.",
         "hints": [
-          "Quadriere das Verhältnis der Amplituden.",
-          "Benenne die Bedingung, unter der das Modell gilt."
+          "Finde 0,25 auf der Zeitachse.",
+          "Vergleiche die Kurven für Spannenergie und kinetische Energie."
         ],
-        "model": "Die neue mechanische Energie beträgt ein Viertel. Drei Viertel wurden übertragen, etwa in innere Energie.",
+        "model": "Bei T/4 liegt das Pendel in der Ruhelage. Die Spannenergie ist null, die kinetische Energie beträgt 0,20 J. Ohne Dämpfung bleibt die Summe während der gesamten Schwingung gleich.",
         "criteria": [
-          "Abhängigkeit A²",
-          "Ein Viertel verbleibt",
-          "Energieumwandlung"
+          "Spannenergie null",
+          "Kinetische Energie 0,20 J",
+          "Energieerhaltung ohne Dämpfung"
         ]
       },
       "2": {
@@ -417,16 +417,16 @@
     },
     "tasks": {
       "1": {
-        "prompt": "Nutze dieses Beispiel: Ein Wellenberg erreicht zwei 1,5 m voneinander entfernte Sensoren im Abstand von 0,30 s. Bestimme c und bei f = 4 Hz die Wellenlänge.",
+        "prompt": "Vergleiche im Modell t = 0 mit t = 0,05 s. Beschreibe, wie weit und in welche Richtung sich ein Maximum verschiebt und was sich an der Amplitude ändert.",
         "hints": [
-          "Verfolge denselben Wellenberg.",
-          "Benenne die Bedingung, unter der das Modell gilt."
+          "Vergleiche Startkurve und aktuelle Kurve.",
+          "Verfolge einen Wellenberg abseits der Ränder."
         ],
-        "model": "c = 1,5 m / 0,30 s = 5 m/s. λ = c/f = 1,25 m.",
+        "model": "Ein Maximum wandert um 0,20 m nach rechts. Die Amplitude bleibt bei 3 cm. Die Laufbewegung der Phase verschiebt das Muster, die maximale Auslenkung bleibt unverändert.",
         "criteria": [
-          "Gleiche Phase verfolgen",
-          "c = 5 m/s",
-          "λ = 1,25 m"
+          "0,20 m Verschiebung",
+          "Nach rechts",
+          "Amplitude bleibt 3 cm"
         ]
       },
       "2": {
@@ -502,16 +502,16 @@
     },
     "tasks": {
       "1": {
-        "prompt": "Nutze dieses Beispiel: Du verbreiterst einen Spalt und erhöhst zugleich bei gleicher Ausbreitungsgeschwindigkeit die Frequenz. Sage den qualitativen Effekt auf die Beugung voraus.",
+        "prompt": "Lass die Wellenlänge gleich und vergleiche die Einstellungen „Schmal“ und „Breit“. Beschreibe die Fronten hinter der Öffnung und den Bereich, den die Welle seitlich erreicht.",
         "hints": [
-          "Vergleiche Spaltbreite und Wellenlänge gemeinsam.",
-          "Benenne die Bedingung, unter der das Modell gilt."
+          "Vergleiche zuerst die Mitte der Front, dann ihre Ränder.",
+          "Behalte die Wellenlänge beim Vergleich bei."
         ],
-        "model": "Der Spalt wird breiter und die Wellenlänge kleiner. Das Verhältnis von Spaltbreite zu Wellenlänge wächst, deshalb nimmt das seitliche Auffächern ab.",
+        "model": "Der schmale Spalt erzeugt stark gekrümmte Fronten. Dahinter breitet sich die Welle deutlich in den seitlichen Schattenraum aus. Beim breiten Spalt bleiben die Fronten in der Mitte fast eben.",
         "criteria": [
-          "Größere Spaltbreite",
-          "Kleinere Wellenlänge",
-          "Geringeres Auffächern"
+          "Gleiche Wellenlänge",
+          "Stark gekrümmte Front hinter schmalem Spalt",
+          "Fast ebene Mitte hinter breitem Spalt"
         ]
       },
       "2": {
@@ -539,9 +539,7 @@
     "period": "Ph12 LB 2 (T) · Mechanische Schwingungen und Wellen",
     "intro": "Bestimme Verstärkung und Auslöschung aus den Laufwegen.",
     "paragraphs": [
-      "Zwei gleichphasige kohärente Erreger haben dieselbe Frequenz und eine feste Phasenbeziehung. Am Beobachtungspunkt bestimmt Δs = ",
-      "s₂ − s₁",
-      " die Phasendifferenz. Im Zeigerbild addierst du die beiden Schwingungszeiger vektoriell.",
+      "Zwei gleichphasige kohärente Erreger haben dieselbe Frequenz und eine feste Phasenbeziehung. Am Beobachtungspunkt bestimmt der Gangunterschied Δs = |s₂ − s₁| die Phasendifferenz. Im Zeigerbild addierst du die beiden Schwingungszeiger vektoriell.",
       "Bei gleicher Amplitude löschen sich gegenphasige Beiträge aus. Beim Doppelspalt im Fernfeld ist Δs ≈ d sin α. Die Ordnung k zählt die ganzzahligen Wellenlängen für die Maxima.",
       "Beispiel. Mit λ = 0,4 m und Δs = 0,6 m folgt Δs = 1,5λ. Die Beiträge sind gegenphasig."
     ],
@@ -592,16 +590,16 @@
     },
     "tasks": {
       "1": {
-        "prompt": "Nutze dieses Beispiel: Bei einem Doppelspalt treffen gleich starke Wellen mit 0,9 m und 1,5 m Weglänge ein. λ = 0,4 m. Bestimme den Interferenzfall und erkläre die Zeigerlage.",
+        "prompt": "Schiebe den Gangunterschied im Modell von 0 m auf 0,20 m. Vergleiche Zeigerrichtungen und resultierende Amplitude.",
         "hints": [
-          "Bilde zuerst die Wegdifferenz.",
-          "Benenne die Bedingung, unter der das Modell gilt."
+          "Die Wellenlänge im Modell ist 0,40 m.",
+          "Setze den zweiten Zeiger gedanklich an die Spitze des ersten."
         ],
-        "model": "Der Gangunterschied ist 0,6 m = 1,5λ. Die Zeiger zeigen in entgegengesetzte Richtungen. Ihre Summe ist null.",
+        "model": "Bei 0 m zeigen beide Zeiger in dieselbe Richtung, die Summe ist 4 cm lang. Bei 0,20 m ist der Gangunterschied eine halbe Wellenlänge. Die gleich langen Zeiger stehen gegeneinander und ergeben 0 cm.",
         "criteria": [
-          "Δs = 0,6 m",
-          "Δs = 1,5λ",
-          "Entgegengesetzte Zeiger"
+          "0 m ergibt 4 cm",
+          "0,20 m ist λ/2",
+          "Gegengerichtete Zeiger löschen sich aus"
         ]
       },
       "2": {
@@ -632,7 +630,7 @@
     "paragraphs": [
       "Zwei entgegenlaufende Wellen mit gleicher Frequenz und Amplitude überlagern sich zu einer stehenden Welle. Zwischen benachbarten Knoten oder Bäuchen liegt λ/2, zwischen Knoten und Bauch λ/4.",
       "Am festen Ende kehrt sich bei der Reflexion die Auslenkung um. Dort liegt ein Knoten. Am losen Ende liegt ein Bauch. Für Luftteilchen in einer Pfeife entspricht das geschlossene Ende einem Auslenkungsknoten, das offene einem Bauch.",
-      "Bei zwei gleichen Enden passen n Halbwellen hinein. Bei einem festen und einem losen Ende passen nur ungerade Anzahlen von Viertelwellen. Die zurücklaufende Welle passt nach Hin- und Rücklauf einschließlich Reflexionsphasen zur anregenden Schwingung: Bei einem Phasensprung von π erfordert das 2kL + π als ganzzahliges Vielfaches von 2π.",
+      "Bei zwei gleichen Enden passen n Halbwellen hinein. Bei einem festen und einem losen Ende passen nur ungerade Anzahlen von Viertelwellen. Die zurücklaufende Welle passt nach Hin- und Rücklauf einschließlich Reflexionsphasen zur anregenden Schwingung: Bei einem Phasensprung von π erfordert das ein ganzzahliges Vielfaches von 2π für 2kL + π, wobei k = 2π/λ die Wellenzahl ist.",
       "Resonanz zeigt sich bei Anregung nahe einer Eigenfrequenz. Dämpfung schwächt die Überhöhung. Eine andere Masse, Steifigkeit oder Erregerfrequenz kann den Betriebszustand aus dem Resonanzbereich verschieben.",
       "Beispiel. Eine einseitig geschlossene Pfeife mit L = 0,85 m hat bei c = 340 m/s die Grundfrequenz 100 Hz und die nächste Eigenfrequenz 300 Hz."
     ],
@@ -683,16 +681,16 @@
     },
     "tasks": {
       "1": {
-        "prompt": "Nutze dieses Beispiel: Zwei gleich lange Orgelpfeifen sind beidseitig offen beziehungsweise einseitig geschlossen. Vergleiche ihre tiefsten möglichen Töne.",
+        "prompt": "Wähle im Modell eine Pfeife mit einem geschlossenen Ende. Beschreibe die Auslenkung an beiden Enden und nenne den Anteil einer Wellenlänge, der in ihre Grundmode passt.",
         "hints": [
-          "Zeichne die Auslenkungsbäuche und -knoten an den Enden.",
-          "Benenne die Bedingung, unter der das Modell gilt."
+          "Lies die Auslenkung an beiden Rändern der Kurve ab.",
+          "Vergleiche den Abstand von Bauch und Knoten."
         ],
-        "model": "In die offene Pfeife passt als Grundmode eine halbe Wellenlänge. In die einseitig geschlossene passt eine Viertelwelle. Ihre Grundfrequenz ist daher halb so hoch.",
+        "model": "Am offenen Ende liegt ein Bauch, am geschlossenen ein Knoten. Die Grundmode geht vom Bauch zum nächstgelegenen Knoten, also über ein Viertel der Wellenlänge.",
         "criteria": [
-          "Offen: zwei Bäuche",
-          "Geschlossen: Knoten und Bauch",
-          "Halbierte Grundfrequenz"
+          "Bauch am offenen Ende",
+          "Knoten am geschlossenen Ende",
+          "L = λ/4"
         ]
       },
       "2": {

@@ -1267,6 +1267,21 @@ textarea {
   color: var(--ink);
   font-weight: 600;
 }
+.writing-privacy {
+  margin: 0.65rem 0;
+  color: var(--muted);
+}
+
+.writing-privacy summary {
+  width: fit-content;
+  color: var(--accent);
+  cursor: pointer;
+}
+
+.writing-privacy p {
+  margin: 0.35rem 0 0;
+}
+
 .project-field {
   display: grid;
   gap: 0.4rem;

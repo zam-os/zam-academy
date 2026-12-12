@@ -36,6 +36,12 @@ written profile examination in biology, so only Technik atoms carry
 [Aspekte der Physik](https://www.lehrplanplus.bayern.de/fachlehrplan/fos/12/aph/aph12-g-s-w-gh-iw)
 [Examination subjects](https://www.pi-muenchen.de/wp-content/uploads/dlm_uploads/2023/01/Fachoberschule.pdf#page=13)
 
+The Berufsoberschule is a separate school type with its own Grade 12 plans.
+Its current Technik course has seven areas and its ABU course covers a
+different set of four areas. This package covers the Fachoberschule.
+[BOS Technik](https://www.lehrplanplus.bayern.de/fachlehrplan/bos/12/physik/t)
+[BOS ABU](https://www.lehrplanplus.bayern.de/fachlehrplan/bos/12/physik/abu)
+
 ## Classroom work
 
 Five outcomes are marked `supported` in the matrix. The models and notebook

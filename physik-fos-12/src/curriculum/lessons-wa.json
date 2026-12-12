@@ -60,16 +60,16 @@
     },
     "tasks": {
       "1": {
-        "prompt": "Nutze dieses Beispiel: Zwei Luftproben liegen bei 20 °C und 40 °C. Eine Person behauptet, die zweite sei thermodynamisch doppelt so warm. Prüfe das Verhältnis.",
+        "prompt": "Vergleiche im Modell 0 °C und 20 °C. Gib beide Temperaturen in Kelvin an und erkläre, warum die Differenz denselben Zahlenwert hat.",
         "hints": [
-          "Wandle beide absoluten Temperaturen um.",
-          "Benenne die Bedingung, unter der das Modell gilt."
+          "Lies die zwei Kelvintemperaturen am selben Schieber ab.",
+          "Subtrahiere die beiden Werte."
         ],
-        "model": "Die absoluten Temperaturen betragen 293,15 K und 313,15 K. Das Verhältnis ist rund 1,068. Für Verhältnisse ist der absolute Nullpunkt entscheidend.",
+        "model": "Die Temperaturen entsprechen 273,15 K und 293,15 K. Der Abstand beträgt 20 K. Beide Temperaturen bekommen bei der Umrechnung denselben Zuschlag, der beim Subtrahieren wegfällt.",
         "criteria": [
+          "273,15 K",
           "293,15 K",
-          "313,15 K",
-          "Verhältnis etwa 1,068"
+          "20 K Differenz, gleicher Zuschlag kürzt sich heraus"
         ]
       },
       "2": {
@@ -151,16 +151,16 @@
     },
     "tasks": {
       "1": {
-        "prompt": "Nutze dieses Beispiel: Zu 100 g Wasser bei 15 °C gibst du 25 g Eis bei 0 °C. Prüfe im isolierten Modell, ob alles Eis schmilzt.",
+        "prompt": "Stelle im Modell 100 g kaltes Wasser ein. Lies die Mischtemperatur ab und begründe, warum du hier den Mittelwert der Starttemperaturen bilden kannst.",
         "hints": [
-          "Vergleiche die Energie bis zum Gefrierpunkt mit der vollständigen Schmelzenergie.",
-          "Benenne die Bedingung, unter der das Modell gilt."
+          "Vergleiche die Massen und Stoffe der beiden Portionen.",
+          "Nutze die Starttemperaturen 60 °C und 15 °C."
         ],
-        "model": "Das Wasser liefert bis 0 °C etwa 6,27 kJ. Komplettes Schmelzen benötigt 8,35 kJ. Es bleibt Eis übrig, die Mischung hat 0 °C.",
+        "model": "Die Mischung hat 37,5 °C. Beide Portionen bestehen aus Wasser und wiegen 100 g, deshalb haben sie dieselbe Wärmekapazität. Im ideal isolierten Modell gleichen sich ihre Temperaturänderungen aus.",
         "criteria": [
-          "6,27 kJ verfügbar",
-          "8,35 kJ nötig",
-          "Eis bleibt bei 0 °C"
+          "37,5 °C",
+          "Gleiche Masse und gleicher Stoff",
+          "Ideale Wärmebilanz"
         ]
       },
       "2": {
@@ -239,16 +239,16 @@
     },
     "tasks": {
       "1": {
-        "prompt": "Nutze dieses Beispiel: Ein abgedichteter, nahezu starrer Behälter kühlt von 300 K auf 270 K ab. Prognostiziere seinen Druck, wenn anfangs 100 kPa vorlagen, und erkläre ihn im Teilchenmodell.",
+        "prompt": "Wähle die isotherme Kurve. Vergleiche den Druck bei 1 l und 2 l und begründe, warum sich das Produkt pV nicht ändert.",
         "hints": [
-          "Bestimme zuerst die festgehaltene Zustandsgröße.",
-          "Benenne die Bedingung, unter der das Modell gilt."
+          "Lies im isothermen Diagramm bei zwei Volumina ab.",
+          "Multipliziere jeweils die beiden Zustandsgrößen."
         ],
-        "model": "p₂ beträgt 90 kPa. Bei festem V und n sinkt mit T die mittlere kinetische Energie der Teilchen. Ihre Wandstöße übertragen im Mittel weniger Impuls pro Zeit.",
+        "model": "Bei 1 l zeigt das Modell 200 kPa, bei 2 l 100 kPa. Beide Produkte ergeben 200 kPa·l. Stoffmenge und Temperatur sind konstant, also bleibt pV = nRT gleich.",
         "criteria": [
-          "Isochor und dicht",
-          "90 kPa",
-          "Erklärung über Wandstöße"
+          "200 kPa bei 1 l",
+          "100 kPa bei 2 l",
+          "Gleiches Produkt wegen konstantem n und T"
         ]
       },
       "2": {
@@ -328,16 +328,16 @@
     },
     "tasks": {
       "1": {
-        "prompt": "Nutze dieses Beispiel: Eine Luftblase steigt näherungsweise isotherm von 200 kPa auf 100 kPa absoluten Umgebungsdruck. Was passiert mit ihrem Volumen?",
+        "prompt": "Ein Reifendruckmesser zeigt bei 100 kPa Außendruck 220 kPa an. Bestimme den absoluten Druck und erkläre, welche beiden Drücke du addierst.",
         "hints": [
-          "Vergleiche das Produkt pV an beiden Orten.",
-          "Benenne die Bedingung, unter der das Modell gilt."
+          "Beziehe den absoluten Druck auf das Vakuum.",
+          "Die Anzeige ist eine Druckdifferenz zum Außenraum."
         ],
-        "model": "Das Volumen verdoppelt sich, weil pV konstant bleibt. Die Annahmen schließen dabei Stoffaustausch und starke Temperaturänderungen aus.",
+        "model": "Der absolute Reifendruck beträgt 320 kPa. Die Anzeige nennt nur den Überschuss des Reifendrucks über den Außendruck. Die 100 kPa der Umgebung gehören deshalb dazu.",
         "criteria": [
-          "Absolute Drücke",
-          "pV konstant",
-          "Doppeltes Volumen"
+          "Überdruck 220 kPa",
+          "Außendruck 100 kPa",
+          "Absoluter Druck 320 kPa"
         ]
       },
       "2": {
@@ -417,16 +417,16 @@
     },
     "tasks": {
       "1": {
-        "prompt": "Nutze dieses Beispiel: Eine Wärmekraftmaschine steigert ihre Nettoarbeit von 400 J auf 500 J. Zugleich wächst die Wärmeaufnahme von 1.600 J auf 2.500 J. Bewerte die Änderung.",
+        "prompt": "Stelle den oberen Druck im Kreisprozessmodell auf 250 kPa. Berechne die eingeschlossene Fläche und erkläre anhand der Pfeile, ob das Gas netto Arbeit abgibt.",
         "hints": [
-          "Berechne für beide Zustände den Quotienten aus Arbeit und Wärme.",
-          "Benenne die Bedingung, unter der das Modell gilt."
+          "Lies den unteren Druck und die beiden Volumina ab.",
+          "Nutze 1 kPa·l = 1 J."
         ],
-        "model": "η sinkt von 25 % auf 20 %. Die Arbeit wächst, die zugeführte Wärme wächst relativ stärker.",
+        "model": "Der Druckunterschied beträgt 150 kPa, der Volumenhub 2 l. Die Fläche entspricht 300 J. Der Kreisprozess verläuft im Uhrzeigersinn, also gibt das Gas netto Arbeit ab.",
         "criteria": [
-          "25 % vorher",
-          "20 % danach",
-          "Wärmeaufnahme wächst relativ stärker"
+          "150 kPa und 2 l",
+          "300 J Nettoarbeit",
+          "Uhrzeigersinn bedeutet Arbeit nach außen"
         ]
       },
       "2": {
@@ -506,16 +506,16 @@
     },
     "tasks": {
       "1": {
-        "prompt": "Nutze dieses Beispiel: Bei zwei gleichen Bechern mit gleich viel Wasser ist die Temperaturdifferenz zur Umgebung anfangs gleich. Becher A kühlt zunächst langsamer ab. Erkläre, was du daraus für die Dämmung folgerst.",
+        "prompt": "Wähle für den gedämmten Becher τ = 10 min. Vergleiche genau nach 10 min seine Temperatur mit der des Bezugsbechers und erkläre den Unterschied.",
         "hints": [
-          "Vergleiche die Anfangssteigung bei gleicher treibender Differenz.",
-          "Benenne die Bedingung, unter der das Modell gilt."
+          "Vergleiche exp(−1) und exp(−2) für die beiden Becher.",
+          "Addiere zu beiden Temperaturüberschüssen 20 °C."
         ],
-        "model": "Die kleinere Anfangssteigung im Betrag entspricht weniger Verlustleistung bei gleichem Temperaturunterschied und gleicher Wärmekapazität. A hat den größeren effektiven Wärmewiderstand.",
+        "model": "Der gedämmte Becher hat rund 34,7 °C, der Bezugsbecher rund 25,4 °C. Beim gedämmten Becher ist erst eine Zeitkonstante vergangen, beim Bezugsbecher sind es zwei. Der Temperaturüberschuss sinkt durch die Dämmung langsamer.",
         "criteria": [
-          "Kleinere Anfangssteigung",
-          "Gleiche Vergleichsbedingungen",
-          "Größerer Wärmewiderstand"
+          "34,7 °C gedämmt",
+          "25,4 °C im Bezugsbecher",
+          "Größeres τ bedeutet langsameres Abkühlen"
         ]
       },
       "2": {

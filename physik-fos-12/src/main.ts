@@ -1,3 +1,4 @@
+import { checked as curriculumChecked } from "../coverage.json";
 import {
   anyStageOf,
   curriculumUrl,
@@ -152,6 +153,11 @@ function bindCalculation(lesson: Lesson): void {
       ?.focus({ preventScroll: true });
   });
 }
+/** Native disclosure keeps the account-sharing advice next to the relevant fields. */
+function storageNotice(summary: string, introduction: string): string {
+  return `<details class="small writing-privacy"><summary>${esc(summary)}</summary><p>${esc(introduction)} Hast du dein eigenes Benutzerkonto oder teilst du es mit anderen? Falls du es teilst, lösche am Ende den Lernstand und die Texte über „Lokalen Fortschritt zurücksetzen“ im Lernpfad.</p></details>`;
+}
+
 const experimentLabels = {
   question: "Fragestellung und erwarteter Zusammenhang",
   setup: "Aufbau, veränderte Größe und konstant gehaltene Bedingungen",
@@ -168,12 +174,12 @@ function renderExperiments(): string {
     progress.track === "T"
       ? "In Technik planst und dokumentierst du unter anderem Schwingungsmessungen und einen Kondensatorversuch. Stimme Aufbau und Messgeräte im Unterricht ab."
       : "In ABU gehören Messungen zur Mischtemperatur und zu den Gasgesetzen zum Unterricht. Halte deine eigenen Daten hier fest.";
-  return `<section class="reference">${step(ICONS.flask, "VOM MODELL ZUR MESSUNG")}<h1>Dein Versuchsnotizbuch</h1><p>${esc(trackNote)}</p><p class="feedback hint" id="experiment-status" role="status">${esc(experimentStatus())}</p><p class="small">Simulationen gehören zum Modellvergleich und zählen hier nicht als selbst durchgeführte Experimente. Die Auswahl „selbst durchgeführt“ ist deine eigene Angabe und keine geprüfte Bestätigung. Alle Notizen bleiben in diesem Browser.</p>${EXPERIMENT_SLOTS.filter(
+  return `<section class="reference">${step(ICONS.flask, "VOM MODELL ZUR MESSUNG")}<h1>Dein Versuchsnotizbuch</h1><p>${esc(trackNote)}</p><p class="feedback hint" id="experiment-status" role="status">${esc(experimentStatus())}</p><p class="small">Simulationen gehören zum Modellvergleich und zählen hier nicht als selbst durchgeführte Experimente. Die Auswahl „selbst durchgeführt“ ist deine eigene Angabe und keine geprüfte Bestätigung.</p>${EXPERIMENT_SLOTS.filter(
     (slot) => required.includes(slot.id),
   )
     .map((slot) => {
       const e = progress.experiments.find((entry) => entry.id === slot.id)!;
-      return `<section class="panel" data-stage="${slot.stage}"><h2><span class="stage-icon" aria-hidden="true">${stageIcon(slot.stage)}</span>${esc(slot.title)}${required.includes(slot.id) ? `<span class="tag">Gehört zu deiner Ausbildungsrichtung</span>` : ""}</h2><div class="model-controls"><label>Stand<select data-experiment="${slot.id}" data-field="status"><option value="planned" ${e.status === "planned" ? "selected" : ""}>Geplant</option><option value="done" ${e.status === "done" ? "selected" : ""}>Selbst durchgeführt · eigene Angabe</option></select></label></div>${Object.entries(
+      return `<section class="panel" data-stage="${slot.stage}"><h2><span class="stage-icon" aria-hidden="true">${stageIcon(slot.stage)}</span>${esc(slot.title)}${required.includes(slot.id) ? `<span class="tag">Gehört zu deiner Ausbildungsrichtung</span>` : ""}</h2><div class="model-controls"><label>Stand<select data-experiment="${slot.id}" data-field="status"><option value="planned" ${e.status === "planned" ? "selected" : ""}>Geplant</option><option value="done" ${e.status === "done" ? "selected" : ""}>Selbst durchgeführt · eigene Angabe</option></select></label></div>${storageNotice("Wo bleiben meine Notizen?", "Deine Versuchsnotizen bleiben in diesem Browserprofil. Sie werden weder ausgewertet noch übertragen.")}${Object.entries(
         experimentLabels,
       )
         .map(
@@ -374,7 +380,7 @@ function renderWriting(lesson: Lesson): string {
   const checks = rubricChecks.get(key) ?? [false, false, false];
   return `<section class="panel writing" aria-labelledby="writing-heading"><div class="panel-heading">${step(ICONS.pencil, "03 · SELBST BEGRÜNDEN")}<span class="done-mark" id="writing-done">${progress.writingDone.includes(key) ? "✓ Selbst eingeschätzt" : ""}</span></div><h2 id="writing-heading">${progress.level === 1 ? "Mit Leitfragen arbeiten" : "Auf einen neuen Fall übertragen"}</h2><p class="task-prompt" lang="${"de"}">${esc(task.prompt)}</p>
   ${progress.level === 1 ? `<details><summary>Leitfragen anzeigen</summary><ul>${task.hints.map((hint) => `<li>${esc(hint)}</li>`).join("")}</ul></details>` : `<p class="small">Formuliere erst deinen eigenen Gedankengang. Die Vergleichsantwort folgt danach.</p>`}
-  <label class="answer-label" for="draft">Deine Antwort</label><textarea id="draft" rows="5" maxlength="8000" placeholder="Schreibe zwei bis vier begründete Sätze …">${esc(draft)}</textarea><p class="small">Dein Text bleibt in diesem Browser. Er wird nicht automatisch bewertet.</p><button type="button" id="compare" class="button secondary" ${canReviewDraft(draft) ? "" : "disabled"}>Mit einer möglichen Antwort vergleichen</button><span class="small" id="draft-note">${canReviewDraft(draft) ? "" : "Schreibe zunächst mindestens 20 Zeichen."}</span>
+  <label class="answer-label" for="draft">Deine Antwort</label><textarea id="draft" rows="5" maxlength="8000" placeholder="Schreibe zwei bis vier begründete Sätze …">${esc(draft)}</textarea>${storageNotice("Wo bleibt mein Text?", "Dein Text bleibt in diesem Browserprofil. Du vergleichst ihn selbst mit der Beispielantwort.")}<button type="button" id="compare" class="button secondary" ${canReviewDraft(draft) ? "" : "disabled"}>Mit einer möglichen Antwort vergleichen</button><span class="small" id="draft-note">${canReviewDraft(draft) ? "" : "Schreibe zunächst mindestens 20 Zeichen."}</span>
   ${comparing ? `<div class="model-answer"><h3>Eine mögliche Antwort</h3><p lang="${"de"}">${esc(task.model)}</p><p>Andere Formulierungen und begründete Urteile sind möglich. Vergleiche deinen Text anhand dieser Kriterien:</p><div class="rubric">${task.criteria.map((criterion, i) => `<label><input type="checkbox" data-rubric="${i}" ${checks[i] ? "checked" : ""}>${esc(criterion)}</label>`).join("")}</div><div class="self-actions"><button type="button" class="button accent" id="accept-writing" ${canAcceptSelfAssessment(draft, checks) ? "" : "disabled"}>Meine Antwort erfüllt die Kriterien</button><button type="button" class="text-button" id="revise-writing">Ich überarbeite noch</button></div><p class="small">Diese Einschätzung gibst du selbst ab. Sie ist keine automatische Prüfung und verändert keine ZAM-Karten.</p></div>` : ""}</section>`;
 }
 
@@ -437,6 +443,10 @@ function renderLesson(): string {
   <nav class="lesson-navigation" aria-label="Lektionen">${index > 0 ? `<button type="button" data-open="${visible[index - 1].id}" class="button secondary">← Vorherige Lektion</button>` : "<span></span>"}${index >= 0 && index < visible.length - 1 ? `<button type="button" data-open="${visible[index + 1].id}" class="button accent">Nächste Lektion →</button>` : `<button type="button" data-view="path" class="button accent">Zum Lernpfad</button>`}</nav></article>`;
 }
 function renderReference(): string {
+  const checkedDate = new Intl.DateTimeFormat("de-DE", {
+    dateStyle: "long",
+    timeZone: "UTC",
+  }).format(new Date(curriculumChecked));
   return `<section class="reference">${step(ICONS.book, "NACHSCHLAGEN")}<h1>Formelsammlung und Merksätze</h1><p>Merksätze, Formeln und Fachbegriffe der Lektionen deiner Ausbildungsrichtung. Für Herleitungen, Beispiele und Urteile öffnest du die jeweilige Lektion.</p>${STAGES.map(
     (stage) => {
       const lessons = visibleLessons().filter(
@@ -452,7 +462,7 @@ function renderReference(): string {
     },
   ).join(
     "",
-  )}<section class="panel"><h2>Quellenbasis</h2><p>Lehrplanabgleich und Quellenprüfung: 5. Dezember 2026. Verlinkte Angebote öffnen erst, wenn du darauf klickst. Die App selbst benötigt keine externe Verbindung.</p><ul class="source-list">${SOURCES.map((source) => `<li><a href="${esc(source.url)}" target="_blank" rel="noopener">${esc(source.label)}</a></li>`).join("")}</ul></section></section>`;
+  )}<section class="panel"><h2>Quellenbasis</h2><p>Lehrplanabgleich und Quellenprüfung am ${esc(checkedDate)}. Verlinkte Angebote öffnen erst, wenn du darauf klickst. Die App selbst benötigt keine externe Verbindung.</p><ul class="source-list">${SOURCES.map((source) => `<li><a href="${esc(source.url)}" target="_blank" rel="noopener">${esc(source.label)}</a></li>`).join("")}</ul></section><section class="panel"><h2>Für Eltern und Lehrkräfte</h2><p>Lernstand, Antworten und Versuchsnotizen bleiben in diesem Browserprofil. Bei einem geteilten Benutzerkonto löscht „Lokalen Fortschritt zurücksetzen“ im Lernpfad am Ende der Sitzung den Lernstand und alle Texte.</p></section></section>`;
 }
 function render(): void {
   main.innerHTML =

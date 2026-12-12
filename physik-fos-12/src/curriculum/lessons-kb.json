@@ -60,16 +60,16 @@
     },
     "tasks": {
       "1": {
-        "prompt": "Nutze dieses Beispiel: Zwei Punkte rotieren auf einer Scheibe mit f = 3 Hz. B ist doppelt so weit außen wie A. Vergleiche Frequenz, Winkelgeschwindigkeit und Bahntempo.",
+        "prompt": "Drehe die Scheibe im Modell um 180°. Vergleiche die von den Markierungen zurückgelegten Bogenlängen und beschreibe die Richtung des äußeren Geschwindigkeitspfeils.",
         "hints": [
-          "Zeichne die Kreisbögen einer Umdrehung ein.",
-          "Benenne die Bedingung, unter der das Modell gilt."
+          "Rechne 180° in Radiant um.",
+          "Nutze s = r · φ und schau auf den blauen Pfeil."
         ],
-        "model": "Beide Punkte haben 3 Hz und ω = 6π rad/s. Das Bahntempo von B ist doppelt so groß, weil v = ωr gilt.",
+        "model": "Beide Markierungen drehen sich um π rad. Die innere legt rund 0,79 m zurück, die äußere rund 1,57 m, weil ihr Radius doppelt so groß ist. Der Geschwindigkeitspfeil läuft tangential zur Kreisbahn.",
         "criteria": [
-          "Gleiche Frequenz",
-          "Gleiche Winkelgeschwindigkeit",
-          "Doppeltes Bahntempo"
+          "Halbe Drehung entspricht π rad",
+          "Bogen außen doppelt so lang",
+          "Geschwindigkeit tangential"
         ]
       },
       "2": {
@@ -148,16 +148,16 @@
     },
     "tasks": {
       "1": {
-        "prompt": "Nutze dieses Beispiel: Bei festem Radius und gleicher Masse liefert eine Messung 1 N bei 2 rad/s und 4 N bei 4 rad/s. Welche Achsen ergeben eine Ursprungsgerade und was bedeutet ihre Steigung?",
+        "prompt": "Vergleiche bei 4 rad/s die beiden Radien im Modell. Gib beide Kraftwerte an und begründe ihr Verhältnis.",
         "hints": [
-          "Vergleiche das Verhältnis der Kräfte mit dem Verhältnis der quadrierten Winkelgeschwindigkeiten.",
-          "Benenne die Bedingung, unter der das Modell gilt."
+          "Halte den Regler auf 4 rad/s.",
+          "Vergleiche F = mω²r bei den beiden Radien."
         ],
-        "model": "Trage F gegen ω² auf. Die Steigung 0,25 kg·m ist das Produkt aus Masse und Radius.",
+        "model": "Bei 0,5 m zeigt das Modell 1,6 N, bei 1 m zeigt es 3,2 N. Bei festem ω und gleicher Masse wächst die Radialkraft proportional mit dem Radius.",
         "criteria": [
-          "Quadrierte Winkelgeschwindigkeit",
-          "Kraft auf der Hochachse",
-          "Steigung mr"
+          "1,6 N bei 0,5 m",
+          "3,2 N bei 1 m",
+          "F proportional zu r bei festem m und ω"
         ]
       },
       "2": {
@@ -237,16 +237,16 @@
     },
     "tasks": {
       "1": {
-        "prompt": "Nutze dieses Beispiel: Ein Auto verdoppelt in einer ebenen Kurve sein Tempo, während die Fahrbahn nass wird. Begründe, warum die bisherige Geschwindigkeitsgrenze im Modell keine unveränderte Reserve bietet.",
+        "prompt": "Stelle im Modell 48 km/h auf der ebenen Kurve ein. Vergleiche den Beschleunigungsbedarf mit der Haftgrenze und beschreibe das Ergebnis.",
         "hints": [
-          "Vergleiche Kraftbedarf und maximal verfügbare Haftkraft getrennt.",
-          "Benenne die Bedingung, unter der das Modell gilt."
+          "Lies die Werte beider Linien bei derselben Einstellung ab.",
+          "Überlege, welcher Wert eine Obergrenze ist."
         ],
-        "model": "Die erforderliche Seitenkraft vervierfacht sich. Bei Nässe kann μₕ und damit die verfügbare Haftkraft sinken. Beide Effekte verringern die Reserve.",
+        "model": "Der Bedarf beträgt rund 4,44 m/s². Die Haftreibung liefert im Modell höchstens 3,92 m/s². Sie reicht für diese Kurve bei diesem Tempo nicht aus.",
         "criteria": [
-          "Quadratische Abhängigkeit",
-          "Möglicher Rückgang der Haftkraft",
-          "Folge für die Reserve"
+          "Bedarf rund 4,44 m/s²",
+          "Haftgrenze rund 3,92 m/s²",
+          "Haftung reicht im Modell nicht aus"
         ]
       },
       "2": {
@@ -326,16 +326,16 @@
     },
     "tasks": {
       "1": {
-        "prompt": "Nutze dieses Beispiel: Für eine Veranstaltung soll eine fest ausgerichtete Antenne dauerhaft Daten empfangen. Begründe die geeignete Bahn und nenne einen Nachteil gegenüber einer tiefen Bahn.",
+        "prompt": "Vergleiche im Modell eine Erdumlaufbahn mit 7.000 km Radius und eine mit 28.000 km. Gib das Verhältnis der Bahntempi an und begründe es.",
         "hints": [
-          "Prüfe, welche Bahn aus Sicht der Antenne ortsfest ist.",
-          "Benenne die Bedingung, unter der das Modell gilt."
+          "Der zweite Radius ist viermal so groß.",
+          "Vergleiche die beiden Readouts mit v = √(GM/r)."
         ],
-        "model": "Eine geostationäre Bahn hält den Satelliten scheinbar an derselben Stelle. Der größere Abstand erhöht die Signallaufzeit. Der Satellit muss sich über dem Äquator in Erdrotationsrichtung bewegen.",
+        "model": "Die Bahn mit 7.000 km Radius hat etwa 7,55 km/s, die andere 3,77 km/s. Vierfacher Radius halbiert das Bahntempo, weil v mit 1/√r abnimmt.",
         "criteria": [
-          "Geostationäre Bahn",
-          "Bedingung und Begründung",
-          "Längerer Signalweg"
+          "7,55 km/s bei 7.000 km",
+          "3,77 km/s bei 28.000 km",
+          "Halbes Tempo beim vierfachen Radius"
         ]
       },
       "2": {
