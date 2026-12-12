@@ -2044,6 +2044,38 @@
       "desc": "Mathematik der 12. Klasse an der Fachoberschule: vertiefte Differenzialrechnung, Integrale und Exponentialfunktionen gemeinsam; Technik ergänzt Kurvendiskussion verknüpfter Exponentialfunktionen und Raumgeometrie, die nichttechnischen Richtungen Bernoulli-Ketten, Zufallsgrößen und Hypothesentests. 35 Lektionen für Technik, 34 für NT. Mit interaktiven Laboren, Aufgaben auf zwei Stufen und 144 ZAM-Karten. LehrplanPLUS Bayern, gültig ab Schuljahr 2027/28."
     },
     {
+      "id": "mathematik-bos-12",
+      "app": "mathematik-bos-12",
+      "version": "0.0",
+      "title": "Mathematik 12",
+      "fach": "mathematik",
+      "grade": 12,
+      "school": "bos",
+      "zweige": "Technik (T), Agrarwirtschaft, Bio- und Umwelttechnologie (ABU), Sozialwesen (S), Wirtschaft (W), Gesundheit und Pflege (GH), Informatik und Wirtschaft (IW)",
+      "lessons": 78,
+      "cards": 234,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Ganzrationale Funktionen",
+        "Differenzialrechnung",
+        "Exponentialfunktion und Logarithmus",
+        "Kurvendiskussion mit Exponentialfunktionen",
+        "Integralrechnung",
+        "Vektoren und Gleichungssysteme",
+        "Vektorprodukte",
+        "Geraden und Ebenen im Raum",
+        "Zufallsexperimente",
+        "Wahrscheinlichkeit",
+        "Kombinatorik",
+        "Bernoulli-Ketten",
+        "Zufallsgrößen und Verteilungen",
+        "Hypothesentests"
+      ],
+      "desc": "Mathematik für die bayerische Berufsoberschule im Schuljahr 2026/27. Analysis für alle, Vektoren und Raumgeometrie für Technik, Stochastik und Hypothesentests für die nichttechnischen Richtungen. Mit interaktiven Diagrammen, Aufgaben auf zwei Stufen und verknüpften ZAM-Karten."
+    },
+    {
       "id": "physik-fos-11",
       "app": "physik-fos-11",
       "version": "0.0",

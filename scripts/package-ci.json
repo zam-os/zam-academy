@@ -144,6 +144,7 @@
   "latein-gymnasium-12": {"appChecks": ["check-curriculum", "verify-release", "verify-browser"], "cellChecks": ["validate-cell", "validate-migration"]},
   "mathematik-fos-11": {"appChecks": ["check-curriculum", "verify-release"], "cellChecks": ["validate-cell"]},
   "mathematik-fos-12": {"appChecks": ["check-curriculum", "verify-release"], "cellChecks": ["validate-cell"]},
+  "mathematik-bos-12": {"appChecks": ["check-curriculum", "verify-release"], "cellChecks": ["validate-cell"]},
   "mathematik-grundschule-4": {"appChecks": ["verify-release"], "cellChecks": ["validate-cell"]},
   "mathematik-gymnasium-11": {"cellChecks": ["validate-migration"]},
   "mathematik-gymnasium-12": {"cellChecks": ["validate-migration"]},
