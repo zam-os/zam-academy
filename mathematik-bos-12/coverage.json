@@ -1,0 +1,1029 @@
+{
+  "schema": 1,
+  "checked": "2026-12-12",
+  "curriculum": {
+    "T": "https://www.lehrplanplus.bayern.de/fachlehrplan/bos/12/mathematik/t",
+    "NT": "https://www.lehrplanplus.bayern.de/fachlehrplan/bos/12/mathematik/abu-s-w-gh-iw"
+  },
+  "curriculum_sha256": {
+    "T": "6c2963e129ccfdf4c1214b3cfa9a097ed9505680d3a8efcebe417a182deb3974",
+    "NT": "5151bc245d17d11f86e05c4c7a4f9458a8b1050c2c542773bc06498b2353bc19"
+  },
+  "school_type": "bos",
+  "grade": 12,
+  "subject": "mathematik",
+  "tracks": {
+    "T": "Technik",
+    "NT": "Agrarwirtschaft, Bio- und Umwelttechnologie (ABU), Sozialwesen (S), Wirtschaft (W), Gesundheit und Pflege (GH), Informatik und Wirtschaft (IW)"
+  },
+  "areas": {
+    "T": {
+      "1": {
+        "title": "Ganzrationale Funktionen",
+        "hours": 25
+      },
+      "2": {
+        "title": "Differenzialrechnung bei ganzrationalen Funktionen",
+        "hours": 44
+      },
+      "3": {
+        "title": "Exponentialfunktion und Logarithmus",
+        "hours": 13
+      },
+      "4": {
+        "title": "Kurvendiskussion von Funktionen, die aus Verknüpfung/Verkettung von Exponentialfunktionen mit linearen und quadratischen Funktionen hervorgehen",
+        "hours": 12
+      },
+      "5": {
+        "title": "Integralrechnung",
+        "hours": 8
+      },
+      "6": {
+        "title": "Vektoren im IR^(2) und IR^(3), lineare Unabhängigkeit und lineare Gleichungssysteme",
+        "hours": 14
+      },
+      "7": {
+        "title": "Produkte von Vektoren",
+        "hours": 9
+      },
+      "8": {
+        "title": "Geraden und Ebenen im Raum – Geometrische Anwendungen im IR^(3)",
+        "hours": 15
+      }
+    },
+    "NT": {
+      "1": {
+        "title": "Ganzrationale Funktionen",
+        "hours": 25
+      },
+      "2": {
+        "title": "Differenzialrechnung bei ganzrationalen Funktionen",
+        "hours": 40
+      },
+      "3": {
+        "title": "Exponentialfunktion und Logarithmus",
+        "hours": 15
+      },
+      "4": {
+        "title": "Kurvendiskussion von Funktionen, die aus Verknüpfung von Exponentialfunktionen mit linearen und quadratischen Funktionen hervorgehen",
+        "hours": 14
+      },
+      "5": {
+        "title": "Integralrechnung",
+        "hours": 10
+      },
+      "6": {
+        "title": "Zufallsexperiment und Ereignis",
+        "hours": 5
+      },
+      "7": {
+        "title": "Relative Häufigkeit und Wahrscheinlichkeit",
+        "hours": 8
+      },
+      "8": {
+        "title": "Grundlagen der Kombinatorik",
+        "hours": 4
+      },
+      "9": {
+        "title": "Bernoulli-Ketten",
+        "hours": 4
+      },
+      "10": {
+        "title": "Zufallsgröße und Wahrscheinlichkeitsverteilung",
+        "hours": 10
+      },
+      "11": {
+        "title": "Testen von Hypothesen",
+        "hours": 5
+      }
+    }
+  },
+  "core_lessons": 78,
+  "optional_lessons": [],
+  "scope_note": "Mandatory curriculum effective from 2018/19, as used in school year 2026/27. Elective Additum and the revision beginning in 2027/28 are outside this scope.",
+  "rows": [
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "beschreiben und ermitteln die wesentlichen Eigenschaften von linearen und quadratischen Funktionen und deren Graphen (insbesondere Nullstellen, Steigung und y‑Achsenabschnitt einer Geraden, Scheitelpunkt und Öffnungsrichtung einer Parabel), um die zugehörigen Graphen zu skizzieren.",
+      "lessons": [
+        "p1-gerade-parabel"
+      ],
+      "status": "implemented",
+      "evidence": "Line and parabola parameters, zeros and the vertex in the graph."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "ermitteln die Wertemenge einer ganzrationalen Funktion unter Beachtung ihrer maximalen bzw. eingeschränkten Definitionsmenge.",
+      "lessons": [
+        "p2-wertebereich"
+      ],
+      "status": "implemented",
+      "evidence": "Range on a restricted interval and on the maximal domain."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "ermitteln Nullstellen ganzrationaler Funktionen samt ihrer Vielfachheit mithilfe geeigneter Verfahren: Ausklammern, Anwenden binomischer Formeln, systematisches Probieren, Polynomdivision und Substitution. Sie stellen den Funktionsterm vollständig faktorisiert dar und bestimmen das Vorzeichenverhalten der Funktionswerte in der Umgebung der Nullstellen, um damit den Graphen der Funktion zu skizzieren. Außerdem berechnen sie die Koordinaten der gemeinsamen Punkte zweier Funktionsgraphen.",
+      "lessons": [
+        "p3-nullstellen",
+        "p4-division",
+        "p6-schnitt-und-ungleichung"
+      ],
+      "status": "implemented",
+      "evidence": "Factoring, multiplicities, polynomial division, substitution and graph intersections."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "beschreiben das Verhalten der Funktionswerte ganzrationaler Funktionen für x → ∞ bzw. x → –∞ und entscheiden, ob die Funktionsgraphen eine Symmetrie (Achsensymmetrie zur y‑Achse, Punktsymmetrie zum Koordinatenursprung) aufweisen.",
+      "lessons": [
+        "p5-globalverlauf"
+      ],
+      "status": "implemented",
+      "evidence": "Parity, leading coefficients and both ends of a polynomial graph."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "zeichnen bzw. skizzieren die Graphen von ganzrationalen Funktionen, um z. B. die Lösungsmenge von Ungleichungen, in denen ganzrationale Terme vorkommen, anzugeben. Dabei nutzen sie vorgegebene oder bereits durch Rechnung ermittelte Eigenschaften der Funktionen.",
+      "lessons": [
+        "p3-nullstellen",
+        "p5-globalverlauf",
+        "p6-schnitt-und-ungleichung"
+      ],
+      "status": "implemented",
+      "evidence": "Sign charts and graph-based solutions of polynomial inequalities."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "treffen geeignete Aussagen zu Fragestellungen hinsichtlich anwendungsbezogener Vorgänge, die sich durch ganzrationale Funktionen modellieren lassen.",
+      "lessons": [
+        "p1-gerade-parabel",
+        "p7-modelle"
+      ],
+      "status": "implemented",
+      "evidence": "Interpreting the permissible interval and meaningful values of a polynomial model."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "stellen anhand ausreichend vieler bekannter Informationen über eine ganzrationale Funktion und/oder über ihren Graphen den dazugehörigen Funktionsterm auf, um damit auf weitere Eigenschaften der Funktion und/oder auf den weiteren Verlauf des Graphen zu schließen.",
+      "lessons": [
+        "p7-modelle"
+      ],
+      "status": "implemented",
+      "evidence": "Reconstructing a quadratic function from zeros and one measured point."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "berechnen Werte von Differenzenquotienten und deuten diese geometrisch als Sekantensteigungen. Außerdem interpretieren sie den Differenzenquotienten als mittlere Änderungsrate und nutzen diese Interpretation auch im Sachkontext, z. B. durchschnittliche Steigung eines Wegs, Durchschnittsgeschwindigkeit.",
+      "lessons": [
+        "a1-sekante-tangente"
+      ],
+      "status": "implemented",
+      "evidence": "Secants, difference quotients and average rates of change."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "deuten den Wert eines Differenzialquotienten geometrisch als Tangentensteigung, interpretieren ihn als lokale Änderungsrate und nutzen diese Interpretation auch im Sachkontext (z. B. Momentangeschwindigkeit, größte Abnahmegeschwindigkeit der Konzentration eines Medikamentes im Blut nach der Einnahme des Medikamentes) und argumentieren damit. Sie ermitteln für ganzrationale Funktionen Werte für Differenzialquotienten anschaulich, z. B. grafisch.",
+      "lessons": [
+        "a1-sekante-tangente",
+        "d5-kruemmung-aenderungsrate"
+      ],
+      "status": "implemented",
+      "evidence": "Tangent slope and the instantaneous rate of change."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "erläutern die Bedeutung des Grenzwerts einer Funktion anschaulich auf der Grundlage eines propädeutischen Grenzwertbegriffs, insbesondere für x → ∞, für x → –∞, für x → x_0 und bei der Bestimmung der Ableitung.",
+      "lessons": [
+        "a1-sekante-tangente",
+        "a2-grenzwert-knick"
+      ],
+      "status": "implemented",
+      "evidence": "One-sided and two-sided limits, end behaviour and the secant-to-tangent limit."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "erläutern den Begriff der lokalen Differenzierbarkeit anschaulich anhand von geeigneten Funktionsgraphen. Dabei skizzieren sie auch Graphen von Funktionen, die nicht differenzierbar sind, z. B. den Graphen der Betragsfunktion.",
+      "lessons": [
+        "a2-grenzwert-knick"
+      ],
+      "status": "implemented",
+      "evidence": "One-sided slopes at a corner and the differentiability criterion."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "ermitteln die größtmöglichen Intervalle, in denen der Graph einer ganzrationalen Funktion jeweils gleiches Monotonieverhalten bzw. Krümmungsverhalten aufweist. Dafür berechnen sie Ableitungen, insbesondere mit den Ableitungsregeln. Weiterhin begründen sie damit die Existenz von relativen Extrempunkten und Wendepunkten. Sie bestimmen ferner Art und Koordinaten solcher Punkte.",
+      "lessons": [
+        "d1-relative-extrempunkte",
+        "a3-wendepunkt",
+        "d8-ableitungsgraphen"
+      ],
+      "status": "implemented",
+      "evidence": "Signs of first and second derivatives, monotonicity, curvature, extrema and inflection points."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "entscheiden über die Existenz und Lage von absoluten Extrempunkten und Randextrempunkten eines Funktionsgraphen. Damit ermitteln sie auch die Wertemenge der zugehörigen Funktion.",
+      "lessons": [
+        "d2-rand-absolut",
+        "d3-wertemenge"
+      ],
+      "status": "implemented",
+      "evidence": "Comparing endpoint values with interior extrema to find the range."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "berechnen die Änderungsrate einer Größe mithilfe von Ableitungsfunktionen und bestimmen insbesondere Stellen stärksten Wachstums und stärkster Abnahme.",
+      "lessons": [
+        "d5-kruemmung-aenderungsrate"
+      ],
+      "status": "implemented",
+      "evidence": "Extrema of the derivative as fastest growth or decline."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "entscheiden, ob sich aus vorgegebenen Informationen bzgl. einer ganzrationalen Funktion f und ihrer Ableitungsfunktionen (bzw. deren Graphen) ein zugehöriger Funktionsterm f(x) ermitteln lässt. Damit bestimmen sie weitere Eigenschaften des zugehörigen Graphen von f. Ggf. auftretende Gleichungssysteme lösen sie routiniert mit bekannten Lösungsverfahren.",
+      "lessons": [
+        "d7-term-aus-bedingungen"
+      ],
+      "status": "implemented",
+      "evidence": "Point and slope conditions for establishing and solving a coefficient system."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "lösen anwendungsorientierte Optimierungsprobleme (z. B. das Problem des geringsten Materialverschnitts) mit den Methoden der Differenzialrechnung. Dabei achten sie auf die Verwendung einer sinnvollen Definitionsmenge für die zur Modellierung verwendeten Zielfunktion und berücksichtigen deren ggf. vorhandene Randextrema bezüglich dieser Definitionsmenge.",
+      "lessons": [
+        "d4-modell-extremwert",
+        "d6-parameter-extrema"
+      ],
+      "status": "implemented",
+      "evidence": "Constrained optimisation, checking both endpoints and comparing with interior candidates. Also varies a linear family parameter."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "beschreiben und begründen, wie der Graph einer Funktion mit dem Verlauf des Graphen der zugehörigen Ableitungsfunktion bzw. der zugehörigen Stammfunktion zusammenhängt, um ausgehend vom Graphen einer dieser beiden Funktionen den qualitativen Verlauf des jeweils anderen Funktionsgraphen zu skizzieren.",
+      "lessons": [
+        "a4-stammgraph",
+        "d8-ableitungsgraphen"
+      ],
+      "status": "implemented",
+      "evidence": "The sign of a rate and qualitative shapes of derivative and antiderivative graphs."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "schließen aus dem Term einer Funktion auf die Terme der zugehörigen Stammfunktionen.",
+      "lessons": [
+        "a4-stammgraph"
+      ],
+      "status": "implemented",
+      "evidence": "Reading off the polynomial family of antiderivatives."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "beschreiben und ermitteln die grundlegenden Eigenschaften der Funktion x ↦ a‧b^(c‧(x - d)) + y_0 (b > 0), um bei exponentiellen Vorgängen in Realsituationen Vorhersagen zu treffen.",
+      "lessons": [
+        "e1-exponentialfunktion",
+        "e2-eigenschaften-graph"
+      ],
+      "status": "implemented",
+      "evidence": "Properties of growth and decay curves and their horizontal asymptotes."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "entscheiden, welchen Einfluss eine Veränderung der Werte der Parameter a, b, c, d und y_0 jeweils auf den Verlauf des Graphen der Funktion x ↦ a‧b^(c‧(x - d)) + y_0 (b > 0 und insbesondere b = e) hat. Umgekehrt bestimmen sie anhand eines vorgegebenen Graphen einer solchen Funktion möglichst viele Informationen über den zugehörigen Funktionsterm.",
+      "lessons": [
+        "e3-parameter-exponential",
+        "e4-darstellungsformen",
+        "e5-graph-auslesen"
+      ],
+      "status": "implemented",
+      "evidence": "Effect and reconstruction of exponential parameters, including reparameterisation."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "modellieren den exponentiellen Zusammenhang zweier Größen in anwendungsorientierten Problemstellungen (z. B. Kapitalverzinsung, radioaktiver Zerfall, Bakterienwachstum) durch geeignete Funktionen, um Aussagen über die Entwicklung einer Größe in Abhängigkeit der anderen Größe zu treffen.",
+      "lessons": [
+        "e6-exponentielle-modelle"
+      ],
+      "status": "implemented",
+      "evidence": "Initial values and per-step growth factors in context."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "berechnen, für welche Werte der unabhängigen Größe (z. B. Zeit t) die abhängige exponentiell wachsende Größe (z. B. Anzahl der Bakterien) bestimmte Werte annimmt, um beispielsweise Vorhersagen bezüglich der zeitlichen Entwicklung einer Populationsgröße zu treffen. Beim Lösen der auftretenden Exponentialgleichungen verwenden sie die Logarithmen und die Logarithmusgesetze sicher.",
+      "lessons": [
+        "e4-darstellungsformen",
+        "e7-logarithmus-gleichung"
+      ],
+      "status": "implemented",
+      "evidence": "Base conversion, logarithms and solving for when a threshold is reached."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "diskutieren die Eigenschaften von Funktionen der Form x ↦ f(x)‧e^(g(x)) + y_0 und x ↦ h(e^(x)). Dabei sind f, g und h lineare oder quadratische Funktionen. Die in diesem Zusammenhang auftretenden Ableitungen berechnen sie unter Verwendung der Kettenregel und der Produktregel. Darüber hinaus zeichnen bzw. skizzieren sie die Funktionsgraphen unter Verwendung der diskutierten Eigenschaften dieser Funktionen.",
+      "lessons": [
+        "k2-produkt-kette",
+        "k3-besondere-punkte",
+        "k4-graph-eigenschaften",
+        "x1-verkettung"
+      ],
+      "status": "implemented",
+      "evidence": "Product and chain rules, graph features, limiting behaviour and sketching. Includes composition with h(eˣ)."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "lösen anwendungsorientierte Problemstellungen (z. B. Analyse der Entwicklung der Schadstoffkonzentration in der Atmosphäre), bei denen durch Idealisierung und/oder Modellierung Funktionen der Form x ↦ f(x)‧e^(g(x)) + y_0 auftreten. Dabei sind f und g lineare oder quadratische Funktionen.",
+      "lessons": [
+        "k6-anwendungsmodelle"
+      ],
+      "status": "implemented",
+      "evidence": "Modelling a time-dependent peak with a polynomial times an exponential."
+    },
+    {
+      "track": "T",
+      "lb": 5,
+      "competence": "führen den Nachweis, dass eine vorgegebene Funktion F eine Stammfunktion von f ist.",
+      "lessons": [
+        "i1-stammfunktion-nachweis"
+      ],
+      "status": "implemented",
+      "evidence": "Checking a proposed antiderivative by differentiation."
+    },
+    {
+      "track": "T",
+      "lb": 5,
+      "competence": "bestimmen neben Termen von Stammfunktionen ganzrationaler Funktionen auch Terme von Stammfunktionen für Funktionen der Form x ↦ a‧e^(c‧(x - d)) + y_0 und x ↦ h(e^(x)). h ist dabei eine ganzrationale Funktion vom Grad höchstens zwei.",
+      "lessons": [
+        "i2-stammfunktionen-regeln",
+        "j1-exponential-stammfunktion",
+        "x2-verkettung-integrieren"
+      ],
+      "status": "implemented",
+      "evidence": "Polynomial and exponential antiderivatives, with the inner linear factor and vertical shift. Covers the integrated expansion of h(eˣ)."
+    },
+    {
+      "track": "T",
+      "lb": 5,
+      "competence": "berechnen mithilfe von Stammfunktionen Werte von bestimmten Integralen, um damit Flächenbilanzen und Maßzahlen von Flächeninhalten endlicher Flächenstücke zu bestimmen, die durch vertikale Geraden und/oder Graphen von ganzrationalen Funktionen begrenzt sind, und nutzen ihr Verständnis, dass das bestimmte Integral eine Flächenbilanz beschreibt, für Argumentationen im Sachzusammenhang.",
+      "lessons": [
+        "i4-bestimmtes-integral",
+        "i5-flaechenbilanz",
+        "j2-zwischen-kurven"
+      ],
+      "status": "implemented",
+      "evidence": "Evaluating definite integrals and distinguishing signed balance from geometric area."
+    },
+    {
+      "track": "T",
+      "lb": 6,
+      "competence": "visualisieren die Addition, Subtraktion und skalare Multiplikation von Vektoren des Anschauungsraums mithilfe von geeigneten Repräsentanten, um z. B. grafisch die resultierende Kraft auf einen Körper zu bestimmen, auf den mehrere Teilkräfte wirken.",
+      "lessons": [
+        "v1-vektoren-rechnen"
+      ],
+      "status": "implemented",
+      "evidence": "Arrow addition, subtraction and scalar multiplication."
+    },
+    {
+      "track": "T",
+      "lb": 6,
+      "competence": "stellen die Vektoren des Anschauungsraums durch Spaltenvektoren (bzgl. der Standardbasis) dar und bilden Linearkombinationen von Vektoren, um damit die Koordinaten der Ortsvektoren von speziellen Punkten in geometrischen Objekten (z. B. Schwerpunkt eines Dreiecks) im zwei- oder dreidimensionalen Anschauungsraum zu berechnen.",
+      "lessons": [
+        "v1-vektoren-rechnen",
+        "v2-ortsvektor"
+      ],
+      "status": "implemented",
+      "evidence": "Coordinate vectors, linear combinations and intermediate points."
+    },
+    {
+      "track": "T",
+      "lb": 6,
+      "competence": "entscheiden, ob eine endliche Menge von Vektoren linear abhängig oder linear unabhängig ist und ob sie eine Basis des zugrunde liegenden Vektorraums bildet.",
+      "lessons": [
+        "v3-basis"
+      ],
+      "status": "implemented",
+      "evidence": "Basis tests in two and three dimensions using linear independence and rank."
+    },
+    {
+      "track": "T",
+      "lb": 6,
+      "competence": "berechnen die Lösungsmenge eines linearen Gleichungssystems mit maximal drei Gleichungen und vier Unbekannten, indem sie unter Verwendung der erweiterten Koeffizientenmatrix die elementaren Umformungen des Gauß'schen Eliminationsverfahren (Gauß-Verfahren) anwenden, um auch anwendungsorientierte Aufgaben übersichtlich und rasch zu lösen.",
+      "lessons": [
+        "v4-gauss"
+      ],
+      "status": "implemented",
+      "evidence": "Eliminating equations in an augmented matrix with three rows and four unknowns."
+    },
+    {
+      "track": "T",
+      "lb": 7,
+      "competence": "berechnen das Skalarprodukt zweier Vektoren, um z. B. den Kosinus des Winkels zwischen beiden Vektoren zu bestimmen. Sie folgern daraus die Größe des Winkels zwischen den beiden Vektoren und prüfen, ob die beiden Vektoren orthogonal sind.",
+      "lessons": [
+        "w1-skalarprodukt"
+      ],
+      "status": "implemented",
+      "evidence": "Dot products and angles, including the orthogonality test."
+    },
+    {
+      "track": "T",
+      "lb": 7,
+      "competence": "bestimmen das Vektorprodukt zweier Vektoren sowie dessen Betrag, um damit z. B. einen gemeinsamen Normalenvektor der beiden Vektoren zu bilden sowie Maßzahlen von Flächeninhalten bei Parallelogrammen und Dreiecken zu berechnen.",
+      "lessons": [
+        "w2-vektorprodukt"
+      ],
+      "status": "implemented",
+      "evidence": "Cross products, normal vectors and triangle or parallelogram areas."
+    },
+    {
+      "track": "T",
+      "lb": 7,
+      "competence": "ermitteln das Spatprodukt dreier Vektoren sowie dessen Betrag, um damit u. a. die Maßzahl der Rauminhalte von geometrischen Körpern (z. B. Spat, Pyramide) zu berechnen.",
+      "lessons": [
+        "w3-spatprodukt"
+      ],
+      "status": "implemented",
+      "evidence": "Scalar triple products and volumes of a parallelepiped and pyramids."
+    },
+    {
+      "track": "T",
+      "lb": 8,
+      "competence": "beschreiben Geraden und Ebenen in einem Koordinatensystem des IR^(3) durch geeignete Gleichungen in Parameterform und ermitteln für Ebenen auch mögliche Gleichungen in Koordinatenform und Achsenabschnittsform, z. B. mithilfe des Normalenvektors der Ebene.",
+      "lessons": [
+        "r1-gerade",
+        "r2-ebene-parameterform",
+        "r3-ebenenformen",
+        "y1-achsen-spuren"
+      ],
+      "status": "implemented",
+      "evidence": "Line and plane representations, normals and intercept form."
+    },
+    {
+      "track": "T",
+      "lb": 8,
+      "competence": "bestimmen die gegenseitige Lage zwischen gleichartigen und verschiedenen Objekten (Punkt, Gerade, Ebene) in einem kartesischen Koordinatensystem des IR^(3), berechnen Abstände zwischen ihnen (in der Regel mit der Lotfußpunktmethode) und ermitteln vorhandene Schnittmengen und die Größe von Schnittwinkeln. Damit lösen sie auch anwendungsbezogene Probleme.",
+      "lessons": [
+        "r5-lage-schnitt",
+        "r6-abstand-spiegelung",
+        "r7-modellierung-raum"
+      ],
+      "status": "implemented",
+      "evidence": "Intersection, relative position, angle and distance problems in space."
+    },
+    {
+      "track": "T",
+      "lb": 8,
+      "competence": "berechnen die Koordinaten der Spurpunkte von Geraden, die Koordinaten der Achsenschnittpunkte von Ebenen sowie die Gleichungen der Spurgeraden von Ebenen im Koordinatensystem, um damit die Lagen von Geraden und Ebenen im Koordinatensystem des IR^(3) zu beschreiben.",
+      "lessons": [
+        "y1-achsen-spuren"
+      ],
+      "status": "implemented",
+      "evidence": "Intercepts and traces of lines and planes on coordinate axes or planes."
+    },
+    {
+      "track": "T",
+      "lb": 8,
+      "competence": "folgern aus Geraden- und Ebenengleichungen eventuell vorhandene spezielle Lagen der zugehörigen Geraden und Ebenen im Koordinatensystem des IR^(3) und verbalisieren diese speziellen Lagen. Ebenso fertigen sie damit Schrägbildskizzen dieser Geraden und Ebenen an.",
+      "lessons": [
+        "r4-besondere-lage-schraegbild"
+      ],
+      "status": "implemented",
+      "evidence": "Special positions in an oblique projection and their interpretation."
+    },
+    {
+      "track": "NT",
+      "lb": 1,
+      "competence": "beschreiben und ermitteln die wesentlichen Eigenschaften von linearen und quadratischen Funktionen und deren Graphen (insbesondere Nullstellen, Steigung und y‑Achsenabschnitt einer Geraden, Scheitelpunkt und Öffnungsrichtung einer Parabel), um die zugehörigen Graphen zu skizzieren.",
+      "lessons": [
+        "p1-gerade-parabel"
+      ],
+      "status": "implemented",
+      "evidence": "Line and parabola parameters, zeros and the vertex in the graph."
+    },
+    {
+      "track": "NT",
+      "lb": 1,
+      "competence": "ermitteln die Wertemenge einer ganzrationalen Funktion unter Beachtung ihrer maximalen bzw. eingeschränkten Definitionsmenge.",
+      "lessons": [
+        "p2-wertebereich"
+      ],
+      "status": "implemented",
+      "evidence": "Range on a restricted interval and on the maximal domain."
+    },
+    {
+      "track": "NT",
+      "lb": 1,
+      "competence": "ermitteln Nullstellen ganzrationaler Funktionen samt ihrer Vielfachheit mithilfe geeigneter Verfahren: Ausklammern, Anwenden binomischer Formeln, systematisches Probieren, Polynomdivision und Substitution. Sie stellen den Funktionsterm vollständig faktorisiert dar und bestimmen das Vorzeichenverhalten der Funktionswerte in der Umgebung der Nullstellen, um damit den Graphen der Funktion zu skizzieren. Außerdem berechnen sie die Koordinaten der gemeinsamen Punkte zweier Funktionsgraphen.",
+      "lessons": [
+        "p3-nullstellen",
+        "p4-division",
+        "p6-schnitt-und-ungleichung"
+      ],
+      "status": "implemented",
+      "evidence": "Factoring, multiplicities, polynomial division, substitution and graph intersections."
+    },
+    {
+      "track": "NT",
+      "lb": 1,
+      "competence": "beschreiben das Verhalten der Funktionswerte ganzrationaler Funktionen für x → ∞ bzw. x → –∞ und entscheiden, ob die Funktionsgraphen eine Symmetrie (Achsensymmetrie zur y‑Achse, Punktsymmetrie zum Koordinatenursprung) aufweisen.",
+      "lessons": [
+        "p5-globalverlauf"
+      ],
+      "status": "implemented",
+      "evidence": "Parity, leading coefficients and both ends of a polynomial graph."
+    },
+    {
+      "track": "NT",
+      "lb": 1,
+      "competence": "zeichnen bzw. skizzieren die Graphen von ganzrationalen Funktionen, um z. B. die Lösungsmenge von Ungleichungen, in denen ganzrationalen Terme vorkommen, anzugeben. Dabei nutzen sie vorgegebene oder bereits durch Rechnung ermittelte Eigenschaften der Funktionen.",
+      "lessons": [
+        "p3-nullstellen",
+        "p5-globalverlauf",
+        "p6-schnitt-und-ungleichung"
+      ],
+      "status": "implemented",
+      "evidence": "Sign charts and graph-based solutions of polynomial inequalities."
+    },
+    {
+      "track": "NT",
+      "lb": 1,
+      "competence": "treffen geeignete Aussagen zu Fragestellungen hinsichtlich anwendungsbezogener Vorgänge, die sich durch ganzrationale Funktionen modellieren lassen.",
+      "lessons": [
+        "p1-gerade-parabel",
+        "p7-modelle"
+      ],
+      "status": "implemented",
+      "evidence": "Interpreting the permissible interval and meaningful values of a polynomial model."
+    },
+    {
+      "track": "NT",
+      "lb": 1,
+      "competence": "stellen anhand ausreichend vieler bekannter Informationen über eine ganzrationale Funktion und/oder über ihren Graphen den dazugehörigen Funktionsterm auf, um damit auf weitere Eigenschaften der Funktion und/oder auf den weiteren Verlauf des Graphen zu schließen.",
+      "lessons": [
+        "p7-modelle"
+      ],
+      "status": "implemented",
+      "evidence": "Reconstructing a quadratic function from zeros and one measured point."
+    },
+    {
+      "track": "NT",
+      "lb": 2,
+      "competence": "berechnen Werte von Differenzenquotienten und deuten diese geometrisch als Sekantensteigungen. Außerdem interpretieren sie den Differenzenquotienten als mittlere Änderungsrate und nutzen diese Interpretation auch im Sachkontext, z. B. durchschnittliche Steigung eines Wegs, Durchschnittsgeschwindigkeit.",
+      "lessons": [
+        "a1-sekante-tangente"
+      ],
+      "status": "implemented",
+      "evidence": "Secants, difference quotients and average rates of change."
+    },
+    {
+      "track": "NT",
+      "lb": 2,
+      "competence": "deuten den Wert eines Differenzialquotienten geometrisch als Tangentensteigung, interpretieren ihn als lokale Änderungsrate und nutzen diese Interpretation auch im Sachkontext (z. B. Momentangeschwindigkeit, größte Abnahmegeschwindigkeit der Konzentration eines Medikamentes im Blut nach der Einnahme des Medikamentes) und argumentieren damit. Sie ermitteln für ganzrationale Funktionen Werte für Differenzialquotienten anschaulich, z. B. grafisch.",
+      "lessons": [
+        "a1-sekante-tangente",
+        "d5-kruemmung-aenderungsrate"
+      ],
+      "status": "implemented",
+      "evidence": "Tangent slope and the instantaneous rate of change."
+    },
+    {
+      "track": "NT",
+      "lb": 2,
+      "competence": "erläutern die Bedeutung des Grenzwerts einer Funktion anschaulich auf der Grundlage eines propädeutischen Grenzwertbegriffs, insbesondere für x → ∞, für x → –∞, für x → x_0 und bei der Bestimmung der Ableitung.",
+      "lessons": [
+        "a1-sekante-tangente",
+        "a2-grenzwert-knick"
+      ],
+      "status": "implemented",
+      "evidence": "One-sided and two-sided limits, end behaviour and the secant-to-tangent limit."
+    },
+    {
+      "track": "NT",
+      "lb": 2,
+      "competence": "erläutern den Begriff der lokalen Differenzierbarkeit anschaulich anhand von geeigneten Funktionsgraphen. Dabei skizzieren sie auch Graphen von Funktionen, die nicht differenzierbar sind, z. B. den Graphen der Betragsfunktion.",
+      "lessons": [
+        "a2-grenzwert-knick"
+      ],
+      "status": "implemented",
+      "evidence": "One-sided slopes at a corner and the differentiability criterion."
+    },
+    {
+      "track": "NT",
+      "lb": 2,
+      "competence": "ermitteln die größtmöglichen Intervalle, in denen der Graph einer ganzrationalen Funktion jeweils gleiches Monotonieverhalten bzw. Krümmungsverhalten aufweist. Dafür berechnen sie Ableitungen, insbesondere mit den Ableitungsregeln. Weiterhin begründen sie damit die Existenz von relativen Extrempunkten und Wendepunkten. Sie bestimmen ferner Art und Koordinaten solcher Punkte.",
+      "lessons": [
+        "d1-relative-extrempunkte",
+        "a3-wendepunkt",
+        "d8-ableitungsgraphen"
+      ],
+      "status": "implemented",
+      "evidence": "Signs of first and second derivatives, monotonicity, curvature, extrema and inflection points."
+    },
+    {
+      "track": "NT",
+      "lb": 2,
+      "competence": "entscheiden über die Existenz und Lage von absoluten Extrempunkten und Randextrempunkten eines Funktionsgraphen. Damit ermitteln sie auch die Wertemenge der zugehörigen Funktion.",
+      "lessons": [
+        "d2-rand-absolut",
+        "d3-wertemenge"
+      ],
+      "status": "implemented",
+      "evidence": "Comparing endpoint values with interior extrema to find the range."
+    },
+    {
+      "track": "NT",
+      "lb": 2,
+      "competence": "berechnen die Änderungsrate einer Größe mithilfe von Ableitungsfunktionen und bestimmen insbesondere Stellen stärksten Wachstums und stärkster Abnahme.",
+      "lessons": [
+        "d5-kruemmung-aenderungsrate"
+      ],
+      "status": "implemented",
+      "evidence": "Extrema of the derivative as fastest growth or decline."
+    },
+    {
+      "track": "NT",
+      "lb": 2,
+      "competence": "entscheiden, ob sich aus vorgegebenen Informationen bzgl. einer ganzrationalen Funktion f und ihrer Ableitungsfunktionen (bzw. deren Graphen) ein zugehöriger Funktionsterm f(x) ermitteln lässt. Damit bestimmen sie weitere Eigenschaften des zugehörigen Graphen von f. Ggf. auftretende Gleichungssysteme lösen sie routiniert mit bekannten Lösungsverfahren.",
+      "lessons": [
+        "d7-term-aus-bedingungen"
+      ],
+      "status": "implemented",
+      "evidence": "Point and slope conditions for establishing and solving a coefficient system."
+    },
+    {
+      "track": "NT",
+      "lb": 2,
+      "competence": "lösen anwendungsorientierte Optimierungsprobleme (z. B. das Problem des geringsten Materialverschnitts) mit den Methoden der Differenzialrechnung. Dabei achten sie auf die Verwendung einer sinnvollen Definitionsmenge für die zur Modellierung verwendeten Zielfunktion und berücksichtigen deren ggf. vorhandene Randextrema bezüglich dieser Definitionsmenge.",
+      "lessons": [
+        "d4-modell-extremwert"
+      ],
+      "status": "implemented",
+      "evidence": "Constrained optimisation, checking both endpoints and comparing with interior candidates."
+    },
+    {
+      "track": "NT",
+      "lb": 2,
+      "competence": "beschreiben und begründen, wie der Graph einer Funktion mit dem Verlauf des Graphen der zugehörigen Ableitungsfunktion bzw. der zugehörigen Stammfunktion zusammenhängt, um ausgehend vom Graphen einer dieser beiden Funktionen den qualitativen Verlauf des jeweils anderen Funktionsgraphen zu skizzieren.",
+      "lessons": [
+        "a4-stammgraph",
+        "d8-ableitungsgraphen"
+      ],
+      "status": "implemented",
+      "evidence": "The sign of a rate and qualitative shapes of derivative and antiderivative graphs."
+    },
+    {
+      "track": "NT",
+      "lb": 2,
+      "competence": "schließen aus dem Term einer Funktion auf die Terme der zugehörigen Stammfunktionen.",
+      "lessons": [
+        "a4-stammgraph"
+      ],
+      "status": "implemented",
+      "evidence": "Reading off the polynomial family of antiderivatives."
+    },
+    {
+      "track": "NT",
+      "lb": 3,
+      "competence": "beschreiben und ermitteln die grundlegenden Eigenschaften der Funktion x ↦ a‧b^(c‧(x - d)) + y_0 (b > 0), um bei exponentiellen Vorgängen in Realsituationen Vorhersagen zu treffen.",
+      "lessons": [
+        "e1-exponentialfunktion",
+        "e2-eigenschaften-graph"
+      ],
+      "status": "implemented",
+      "evidence": "Properties of growth and decay curves and their horizontal asymptotes."
+    },
+    {
+      "track": "NT",
+      "lb": 3,
+      "competence": "entscheiden, welchen Einfluss eine Veränderung der Werte der Parameter a, b, c, d und y_0 jeweils auf den Verlauf des Graphen der Funktion x ↦ a‧b^(c‧(x - d)) + y_0 (b > 0 und insbesondere b = e) hat. Umgekehrt bestimmen sie anhand eines vorgegebenen Graphen einer solchen Funktion möglichst viele Informationen über den zugehörigen Funktionsterm.",
+      "lessons": [
+        "e3-parameter-exponential",
+        "e4-darstellungsformen",
+        "e5-graph-auslesen"
+      ],
+      "status": "implemented",
+      "evidence": "Effect and reconstruction of exponential parameters, including reparameterisation."
+    },
+    {
+      "track": "NT",
+      "lb": 3,
+      "competence": "modellieren den exponentiellen Zusammenhang zweier Größen in anwendungsorientierten Problemstellungen (z. B. Kapitalverzinsung, radioaktiver Zerfall, Bakterienwachstum) durch geeignete Funktionen, um Aussagen über die Entwicklung einer Größe in Abhängigkeit der anderen Größe zu treffen.",
+      "lessons": [
+        "e6-exponentielle-modelle"
+      ],
+      "status": "implemented",
+      "evidence": "Initial values and per-step growth factors in context."
+    },
+    {
+      "track": "NT",
+      "lb": 3,
+      "competence": "berechnen, für welche Werte der unabhängigen Größe (z. B. Zeit t) die abhängige exponentiell wachsende Größe (z. B. Anzahl der Bakterien) bestimmte Werte annimmt, um beispielsweise Vorhersagen bezüglich der zeitlichen Entwicklung einer Populationsgröße zu treffen. Beim Lösen der auftretenden Exponentialgleichungen verwenden sie die Logarithmen und die Logarithmusgesetze sicher.",
+      "lessons": [
+        "e4-darstellungsformen",
+        "e7-logarithmus-gleichung"
+      ],
+      "status": "implemented",
+      "evidence": "Base conversion, logarithms and solving for when a threshold is reached."
+    },
+    {
+      "track": "NT",
+      "lb": 4,
+      "competence": "diskutieren die Eigenschaften von Funktionen der Form x ↦ f(x)‧e^(g(x)) + y_0. Dabei sind f und g lineare oder quadratische Funktionen. Die in diesem Zusammenhang auftretenden Ableitungen berechnen sie unter Verwendung der Kettenregel und der Produktregel. Darüber hinaus zeichnen bzw. skizzieren sie die Funktionsgraphen unter Verwendung der diskutierten Eigenschaften dieser Funktionen.",
+      "lessons": [
+        "k2-produkt-kette",
+        "k3-besondere-punkte",
+        "k4-graph-eigenschaften"
+      ],
+      "status": "implemented",
+      "evidence": "Product and chain rules, graph features, limiting behaviour and sketching."
+    },
+    {
+      "track": "NT",
+      "lb": 4,
+      "competence": "lösen anwendungsorientierte Problemstellungen (z. B. Analyse der Entwicklung der Schadstoffkonzentration in der Atmosphäre), bei denen durch Idealisierung und/oder Modellierung Funktionen der Form x ↦ f(x)‧e^(g(x)) + y_0 auftreten. Dabei sind f und g lineare oder quadratische Funktionen.",
+      "lessons": [
+        "k6-anwendungsmodelle"
+      ],
+      "status": "implemented",
+      "evidence": "Modelling a time-dependent peak with a polynomial times an exponential."
+    },
+    {
+      "track": "NT",
+      "lb": 5,
+      "competence": "führen den Nachweis, dass eine vorgegebene Funktion F eine Stammfunktion von f ist.",
+      "lessons": [
+        "i1-stammfunktion-nachweis"
+      ],
+      "status": "implemented",
+      "evidence": "Checking a proposed antiderivative by differentiation."
+    },
+    {
+      "track": "NT",
+      "lb": 5,
+      "competence": "bestimmen neben Termen von Stammfunktionen ganzrationaler Funktionen auch Terme von Stammfunktionen für Funktionen der Form x ↦ a‧e^(c‧(x - d)) + y_0.",
+      "lessons": [
+        "i2-stammfunktionen-regeln",
+        "j1-exponential-stammfunktion"
+      ],
+      "status": "implemented",
+      "evidence": "Polynomial and exponential antiderivatives, with the inner linear factor and vertical shift."
+    },
+    {
+      "track": "NT",
+      "lb": 5,
+      "competence": "berechnen mithilfe von Stammfunktionen Werte von bestimmten Integralen, um damit Flächenbilanzen und Maßzahlen von Flächeninhalten endlicher Flächenstücke zu bestimmen, die durch vertikale Geraden und/oder Graphen von ganzrationalen Funktionen begrenzt sind, und nutzen ihr Verständnis, dass das bestimmte Integral eine Flächenbilanz beschreibt, für Argumentationen im Sachzusammenhang.",
+      "lessons": [
+        "i4-bestimmtes-integral",
+        "i5-flaechenbilanz",
+        "j2-zwischen-kurven"
+      ],
+      "status": "implemented",
+      "evidence": "Evaluating definite integrals and distinguishing signed balance from geometric area."
+    },
+    {
+      "track": "NT",
+      "lb": 6,
+      "competence": "entscheiden für verschiedene Alltagssituationen, ob sich darin Abläufe finden, bei denen es sich um Zufallsexperimente handelt. Sie dokumentieren die Zufallsexperimente insbesondere mit Baumdiagrammen und fassen alle möglichen Ausgänge des Experiments in geeigneten Ergebnisräumen zusammen, deren Mächtigkeit sie ebenfalls bestimmen.",
+      "lessons": [
+        "u1-ergebnisraum"
+      ],
+      "status": "implemented",
+      "evidence": "Identifying random experiments, representing paths in a tree and counting finite outcomes."
+    },
+    {
+      "track": "NT",
+      "lb": 6,
+      "competence": "simulieren realitätsbezogene Zufallsexperimente mit dem Urnenmodell.",
+      "lessons": [
+        "u2-urnenmodell"
+      ],
+      "status": "implemented",
+      "evidence": "Comparing draws with and without replacement in the urn model and running simulated draws."
+    },
+    {
+      "track": "NT",
+      "lb": 6,
+      "competence": "beschreiben Ereignisse eines Zufallsexperiments, deren Gegenereignisse und Verknüpfungen mit Worten und stellen sie als Teilmengen eines geeigneten Ergebnisraums dar (auch mit Venn-Diagrammen). Damit prüfen sie, ob ein Ereignis sicher, möglich oder unmöglich ist, und ob es identisch, vereinbar oder unvereinbar mit einem anderen Ereignis ist oder dieses nach sich zieht. Dabei nutzen sie auch die Gesetze von de Morgan.",
+      "lessons": [
+        "u3-ereignisalgebra"
+      ],
+      "status": "implemented",
+      "evidence": "Venn regions, complements, implications, incompatibility and de Morgan’s laws."
+    },
+    {
+      "track": "NT",
+      "lb": 7,
+      "competence": "ermitteln absolute und relative Häufigkeiten von Ereignissen für eine endliche Anzahl von Wiederholungen eines Zufallsexperiments, auch unter Verwendung des Satzes von Sylvester und der Gegenereignisregel.",
+      "lessons": [
+        "q1-haeufigkeiten"
+      ],
+      "status": "implemented",
+      "evidence": "Absolute and relative frequencies, inclusion–exclusion and complements."
+    },
+    {
+      "track": "NT",
+      "lb": 7,
+      "competence": "bestimmen für zwei Ereignisse unter Verwendung einer Vierfeldertafel die absoluten und relativen Häufigkeiten dafür, dass insbesondere beide Ereignisse gleichzeitig eintreten, genau eines von beiden eintritt bzw. keines von beiden eintritt.",
+      "lessons": [
+        "q1-haeufigkeiten"
+      ],
+      "status": "implemented",
+      "evidence": "Fourfold tables and the counts for both, exactly one, and neither."
+    },
+    {
+      "track": "NT",
+      "lb": 7,
+      "competence": "nutzen unter Bezugnahme auf das empirische Gesetz der großen Zahlen relative Häufigkeiten als sinnvolle Schätzwerte zur Vorhersage von Gewinnchancen bei Zufallsexperimenten.",
+      "lessons": [
+        "q2-grosse-zahlen"
+      ],
+      "status": "implemented",
+      "evidence": "Relative frequencies, pooled estimates, and repeated simulated trials."
+    },
+    {
+      "track": "NT",
+      "lb": 7,
+      "competence": "grenzen anhand von Beispielen Laplace-Experimente von solchen Zufallsexperimenten ab, die sich nicht mithilfe der Annahme der Gleichwahrscheinlichkeit aller Elementarereignisse modellieren lassen, und berechnen Wahrscheinlichkeiten von Ereignissen, die bei Laplace-Experimenten auftreten.",
+      "lessons": [
+        "q3-laplace"
+      ],
+      "status": "implemented",
+      "evidence": "Equally likely elementary outcomes and probability as a ratio of counts."
+    },
+    {
+      "track": "NT",
+      "lb": 7,
+      "competence": "berechnen und interpretieren Wahrscheinlichkeiten von Ereignissen mehrstufiger Zufallsexperimente. Dazu nutzen sie übersichtliche Baumdiagramme, die Pfadregeln und die von den relativen Häufigkeiten übertragbaren Rechenregeln.",
+      "lessons": [
+        "q4-pfadregeln"
+      ],
+      "status": "implemented",
+      "evidence": "Products along paths and sums over disjoint paths."
+    },
+    {
+      "track": "NT",
+      "lb": 7,
+      "competence": "bestimmen bedingte Wahrscheinlichkeiten bei zweistufigen Zufallsexperimenten, um diese in Bezug auf den Sachkontext zu interpretieren.",
+      "lessons": [
+        "q5-bedingt"
+      ],
+      "status": "implemented",
+      "evidence": "Computing and interpreting conditional probabilities in both directions."
+    },
+    {
+      "track": "NT",
+      "lb": 7,
+      "competence": "entscheiden, ob zwei Ereignisse stochastisch abhängig oder unabhängig sind, und erläutern ihre Entscheidung im Sachzusammenhang.",
+      "lessons": [
+        "q6-unabhaengig"
+      ],
+      "status": "implemented",
+      "evidence": "Comparing joint probabilities with the product of the marginals."
+    },
+    {
+      "track": "NT",
+      "lb": 8,
+      "competence": "bestimmen für kombinatorische Problemstellungen die Anzahl der Belegungsmöglichkeiten für ein k-Tupel mithilfe des allgemeinen Zählprinzips. Damit erschließen sie sich unter anderem die Anzahl der Möglichkeiten für die Bildung eines Passworts.",
+      "lessons": [
+        "c1-zaehlprinzip"
+      ],
+      "status": "implemented",
+      "evidence": "Multiplication principle for ordered codes with and without repetition."
+    },
+    {
+      "track": "NT",
+      "lb": 8,
+      "competence": "lösen kombinatorische Probleme aus realen Alltagssituationen. Insbesondere bestimmen sie die Anzahl der Möglichkeiten, aus n unterscheidbaren Kugeln genau k Kugeln ohne Zurücklegen und ohne Beachtung der Reihenfolge zu ziehen sowie die Anzahl der Möglichkeiten, die Buchstaben eines Wortes zu vertauschen.",
+      "lessons": [
+        "c2-auswahl-permutation"
+      ],
+      "status": "implemented",
+      "evidence": "Unordered selection and arrangements with repeated letters."
+    },
+    {
+      "track": "NT",
+      "lb": 9,
+      "competence": "entscheiden, ob es sich bei speziellen Zufallsexperimenten um Bernoulli-Experimente (z. B. Werfen einer Laplace-Münze) oder um Bernoulli-Ketten (z. B. dreimaliges Werfen eines Laplace-Würfels) handelt, und geben ggf. die zugehörige Kettenlänge n und Trefferwahrscheinlichkeit p an.",
+      "lessons": [
+        "s1-bernoulli-experiment"
+      ],
+      "status": "implemented",
+      "evidence": "Recognising a Bernoulli trial and identifying the parameters of a chain."
+    },
+    {
+      "track": "NT",
+      "lb": 9,
+      "competence": "bestimmen die Wahrscheinlichkeiten von Ereignissen, die bei Bernoulli-Ketten auftreten. Sie berechnen z. B. die Wahrscheinlichkeit, dass beim fünfmaligen Drehen eines Glücksrades mindestens einmal ein Treffer angezeigt wird.",
+      "lessons": [
+        "s2-bernoulli-wahrscheinlichkeiten"
+      ],
+      "status": "implemented",
+      "evidence": "Exact probabilities and the complement for at least one success."
+    },
+    {
+      "track": "NT",
+      "lb": 10,
+      "competence": "erläutern anhand geeigneter Realsituationen die Begriffe Zufallsgröße und Zufallswert. Sie stellen den durch eine diskrete Zufallsgröße festgelegten Zusammenhang zwischen den Ergebnissen eines Zufallsexperiments und den Zufallswerten tabellarisch dar.",
+      "lessons": [
+        "z1-zufallsgroesse"
+      ],
+      "status": "implemented",
+      "evidence": "Mapping outcomes to numerical values."
+    },
+    {
+      "track": "NT",
+      "lb": 10,
+      "competence": "berechnen die Wahrscheinlichkeiten dafür, dass eine diskrete Zufallsgröße bestimmte Werte annimmt. Sie stellen die Wahrscheinlichkeitsverteilung einer diskreten Zufallsgröße in Tabellenform sowie in grafischer Darstellung als Stabdiagramm oder Histogramm dar.",
+      "lessons": [
+        "z2-wahrscheinlichkeitsverteilung"
+      ],
+      "status": "implemented",
+      "evidence": "Probability tables and distributions as bar charts."
+    },
+    {
+      "track": "NT",
+      "lb": 10,
+      "competence": "berechnen die charakteristischen Maßzahlen (Erwartungswert, Varianz und Standardabweichung) von Zufallsgrößen und interpretieren diese in Bezug auf den Sachkontext, um z. B. zu beurteilen, ob Spielangebote fair, günstig oder ungünstig sind, oder um über die Vergleichbarkeit zweier Wahrscheinlichkeitsverteilungen zu entscheiden. Bei der Berechnung der Varianz nutzen sie vorteilhaft die Verschiebungsformel.",
+      "lessons": [
+        "z3-masszahlen"
+      ],
+      "status": "implemented",
+      "evidence": "Expectation, variance, standard deviation and interpreting a fair game."
+    },
+    {
+      "track": "NT",
+      "lb": 10,
+      "competence": "entscheiden, ob eine Zufallsgröße binomialverteilt ist, und bestimmen ggf. deren Erwartungswert, Varianz und Standardabweichung.",
+      "lessons": [
+        "z4-binomialverteilung"
+      ],
+      "status": "implemented",
+      "evidence": "Conditions for a binomial model and its characteristic measures."
+    },
+    {
+      "track": "NT",
+      "lb": 10,
+      "competence": "berechnen und veranschaulichen bei Zufallsgrößen, insbesondere bei binomialverteilten Zufallsgrößen, Wahrscheinlichkeiten der Form P(X = k), P(X ≤ k), P(X ≥ k) oder P(a ≤ X ≤ b), auch mit a = μ – nσ und b = μ + nσ.",
+      "lessons": [
+        "z5-kumulierte-bereiche",
+        "z6-sigma-intervalle"
+      ],
+      "status": "implemented",
+      "evidence": "Exact, cumulative and interval probabilities with integer bounds."
+    },
+    {
+      "track": "NT",
+      "lb": 11,
+      "competence": "stellen für Realsituationen Hypothesen bezüglich einer bestimmten Grundgesamtheit auf und erläutern ihr Vorgehen, sich anhand einer Stichprobe aus dieser Grundgesamtheit mithilfe einer sinnvollen Entscheidungsregel für oder gegen diese Hypothesen zu entscheiden.",
+      "lessons": [
+        "h1-testidee",
+        "h5-test-interpretieren"
+      ],
+      "status": "implemented",
+      "evidence": "Hypotheses and interpretation of the decision in context."
+    },
+    {
+      "track": "NT",
+      "lb": 11,
+      "competence": "formulieren die Testgröße (nur binomialverteilt) im Rahmen eines Hypothesentests. Sie entwickeln eine für die Nullhypothese geeignete Entscheidungsregel durch die Angabe eines Annahmebereichs und eines Ablehnungsbereichs, und untersuchen, wie sich das Verändern dieser Bereiche auf fehlerhafte Entscheidungen auswirkt.",
+      "lessons": [
+        "h2-fehlerarten",
+        "h3-entscheidungsregel-aendern"
+      ],
+      "status": "implemented",
+      "evidence": "Acceptance and rejection regions and the trade-off in error probabilities."
+    },
+    {
+      "track": "NT",
+      "lb": 11,
+      "competence": "ermitteln beim einseitigen Signifikanztest mit binomialverteilter Testgröße zu einem vorgegebenen Signifikanzniveau den maximalen Ablehnungs- bzw. Annahmebereich der Nullhypothese. Sie beschreiben die dabei auftretenden Fehler erster und zweiter Art und berechnen und beurteilen deren Wahrscheinlichkeiten (Risiken erster und zweiter Art).",
+      "lessons": [
+        "h4-signifikanzniveau",
+        "h6-linksseitig"
+      ],
+      "status": "implemented",
+      "evidence": "Boundary selection and interpretation of both kinds of errors for one-sided tests."
+    }
+  ]
+}
