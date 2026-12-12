@@ -1,0 +1,794 @@
+{
+  "schema": 1,
+  "status": "proposal-only",
+  "approved": null,
+  "source_repository": "zam-os/zam",
+  "source_commit": "215ee0dc470436bc38286b52fad5e5f8630db8d4",
+  "sources": [
+    {
+      "file": "tests/fixtures/de-by-gymnasium-12-chemie-saeure-base-gleichgewichte-ph-wert-titration-puffer-kvt.json",
+      "tile_id": "de-by:gymnasium-12-chemie-saeure-base-gleichgewichte-ph-wert-titration-puffer",
+      "version": "2026.08.1",
+      "sha256": "7587197a639b5f80544c79f27a27e9a8149bbb740a7dadee17460f4249823af7"
+    },
+    {
+      "file": "tests/fixtures/de-by-gymnasium-13-chemie-farbstoffe-mesomerie-chromophore-azofarbstoffe-spektroskopie-kvt.json",
+      "tile_id": "de-by:gymnasium-13-chemie-farbstoffe-mesomerie-chromophore-azofarbstoffe-spektroskopie",
+      "version": "2026.08.1",
+      "sha256": "be3d782401012580c39826430d17025ce069164b0d73dd630d2411dd3b80ad0f"
+    }
+  ],
+  "rows": [
+    {
+      "de_by_cell": "de-by:gymnasium-12-chemie-saeure-base-gleichgewichte-ph-wert-titration-puffer",
+      "de_by_id": "01K8GC60000000000000000J01",
+      "de_by_question": [
+        {
+          "type": "text",
+          "text": "Wie berechnet sich der pH-Wert einer schwachen einprotonigen Säure (z. B. Essigsäure mit "
+        },
+        {
+          "type": "math",
+          "tex": "pK_s = 4{,}75",
+          "speech": "pK s gleich 4,75"
+        },
+        {
+          "type": "text",
+          "text": ") bei der Anfangskonzentration "
+        },
+        {
+          "type": "math",
+          "tex": "c_0",
+          "speech": "c null"
+        },
+        {
+          "type": "text",
+          "text": " in sehr guter Näherung?"
+        }
+      ],
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The new pH cases interpret concentrations rather than recalling the complete approximation."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-chemie-saeure-base-gleichgewichte-ph-wert-titration-puffer",
+      "de_by_id": "01K8GC60000000000000000J02",
+      "de_by_question": [
+        {
+          "type": "text",
+          "text": "Analysiere Säure-Base-Gleichgewichte nach Brønsted und leite die Formeln zur pH-Wert-Berechnung her: 1. Brønsted-Lowry-Konzept & Autoprotolyse des Wassers:   * Säure = Protonendonator ("
+        },
+        {
+          "type": "math",
+          "tex": "HA \\rightarrow H^+ + A^-",
+          "speech": "H A reagiert zu H plus plus A minus"
+        },
+        {
+          "type": "text",
+          "text": "); Base = Protonenakzeptor ("
+        },
+        {
+          "type": "math",
+          "tex": "B + H^+ \\rightarrow HB^+",
+          "speech": "B plus H plus reagiert zu H B plus"
+        },
+        {
+          "type": "text",
+          "text": ").   * Autoprotolyse: "
+        },
+        {
+          "type": "math",
+          "tex": "2\\,\\text{H}_2\\text{O} \\rightleftharpoons \\text{H}_3\\text{O}^+ + \\text{OH}^-",
+          "speech": "2 H zwei O im Gleichgewicht mit H drei O plus plus O H minus"
+        },
+        {
+          "type": "text",
+          "text": ".   * Ionenprodukt des Wassers ("
+        },
+        {
+          "type": "math",
+          "tex": "25^\\circ\\text{C}",
+          "speech": "25 Grad Celsius"
+        },
+        {
+          "type": "text",
+          "text": "):     "
+        },
+        {
+          "type": "math",
+          "tex": "\\mathbf{K_w = c(\\text{H}_3\\text{O}^+) \\cdot c(\\text{OH}^-) = 10^{-14}\\,\\frac{\\text{mol}^2}{\\text{l}^2} \\iff \\mathbf{pH + pOH = 14}}",
+          "block": true,
+          "speech": "K w gleich c von H drei O plus mal c von O H minus gleich 10 hoch minus 14 Mol Quadrat pro Liter Quadrat, genau dann, wenn pH plus pOH gleich 14"
+        },
+        {
+          "type": "text",
+          "text": " 2. Säurestärke & "
+        },
+        {
+          "type": "math",
+          "tex": "pK_s",
+          "speech": "pK s"
+        },
+        {
+          "type": "text",
+          "text": "-Wert:   * "
+        },
+        {
+          "type": "math",
+          "tex": "HA + \\text{H}_2\\text{O} \\rightleftharpoons \\text{H}_3\\text{O}^+ + A^- \\implies \\mathbf{K_s = \\frac{c(\\text{H}_3\\text{O}^+) \\cdot c(A^-)}{c(HA)}} \\implies \\mathbf{pK_s = -\\log(K_s)}",
+          "speech": "H A plus H zwei O im Gleichgewicht mit H drei O plus plus A minus, daraus folgt K s gleich c von H drei O plus mal c von A minus, geteilt durch c von H A, daraus folgt pK s gleich minus Logarithmus von K s"
+        },
+        {
+          "type": "text",
+          "text": ".   * Je kleiner der "
+        },
+        {
+          "type": "math",
+          "tex": "pK_s",
+          "speech": "pK s"
+        },
+        {
+          "type": "text",
+          "text": "-Wert, desto stärker ist die Säure, 3. Die fundamentalen Berechnungsformeln für den pH-Wert:   * 1. Starke Säuren ("
+        },
+        {
+          "type": "math",
+          "tex": "pK_s < 1",
+          "speech": "pK s kleiner als 1"
+        },
+        {
+          "type": "text",
+          "text": ", z. B. "
+        },
+        {
+          "type": "math",
+          "tex": "HCl, HNO_3",
+          "speech": "H C l, H N O drei"
+        },
+        {
+          "type": "text",
+          "text": "): Vollständige Protolyse "
+        },
+        {
+          "type": "math",
+          "tex": "\\implies \\mathbf{pH = -\\log(c_0)}",
+          "speech": "daraus folgt p H gleich minus Logarithmus von c null"
+        },
+        {
+          "type": "text",
+          "text": ".   * 2. Schwache Säuren ("
+        },
+        {
+          "type": "math",
+          "tex": "pK_s > 4",
+          "speech": "pK s größer als 4"
+        },
+        {
+          "type": "text",
+          "text": ", z. B. "
+        },
+        {
+          "type": "math",
+          "tex": "CH_3COOH",
+          "speech": "C H drei C O O H"
+        },
+        {
+          "type": "text",
+          "text": "): Nur geringer Protolysegrad ("
+        },
+        {
+          "type": "math",
+          "tex": "c(HA) \\approx c_0",
+          "speech": "c von H A ungefähr c null"
+        },
+        {
+          "type": "text",
+          "text": " und "
+        },
+        {
+          "type": "math",
+          "tex": "c(H_3O^+) = c(A^-)",
+          "speech": "c von H drei O plus gleich c von A minus"
+        },
+        {
+          "type": "text",
+          "text": "):     "
+        },
+        {
+          "type": "math",
+          "tex": "K_s = \\frac{c(\\text{H}_3\\text{O}^+)^2}{c_0} \\implies c(\\text{H}_3\\text{O}^+) = \\sqrt{K_s \\cdot c_0} \\implies \\mathbf{pH = \\frac{1}{2}\\left( pK_s - \\log(c_0) \\right)}",
+          "block": true,
+          "speech": "K s gleich c von H drei O plus zum Quadrat durch c null, daraus folgt c von H drei O plus gleich Wurzel aus K s mal c null, daraus folgt pH gleich ein halb mal, pK s minus Logarithmus von c null"
+        }
+      ],
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The derivation and Brønsted concepts span separate lessons."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-chemie-saeure-base-gleichgewichte-ph-wert-titration-puffer",
+      "de_by_id": "01K8GC60000000000000000J03",
+      "de_by_question": "Welcher pH-Wert stellt sich bei der Titration einer schwachen Säure (z. B. Essigsäure) mit einer starken Base exakt am Halbäquivalenzpunkt (HÄP) ein?",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The new examples identify the curve region from a volume rather than recalling the pH equality."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-chemie-saeure-base-gleichgewichte-ph-wert-titration-puffer",
+      "de_by_id": "01K8GC60000000000000000J04",
+      "de_by_question": [
+        {
+          "type": "text",
+          "text": "Analysiere Titrationskurven, Äquivalenzpunkte und Puffersysteme: 1. Titrationskurven im Vergleich:   * Starke Säure / Starke Base ("
+        },
+        {
+          "type": "math",
+          "tex": "HCl",
+          "speech": "H C l"
+        },
+        {
+          "type": "text",
+          "text": " mit "
+        },
+        {
+          "type": "math",
+          "tex": "NaOH",
+          "speech": "N a O H"
+        },
+        {
+          "type": "text",
+          "text": "):     - Start: sehr tiefer pH ("
+        },
+        {
+          "type": "math",
+          "tex": "pH \\approx 1",
+          "speech": "pH ungefähr 1"
+        },
+        {
+          "type": "text",
+          "text": ").     - Langer flacher Verlauf, extremer pH-Sprung von pH 4 auf pH 10.     - Äquivalenzpunkt (ÄP): Liegt exakt bei "
+        },
+        {
+          "type": "math",
+          "tex": "pH = 7{,}0",
+          "speech": "pH gleich 7,0"
+        },
+        {
+          "type": "text",
+          "text": " (neutral, da "
+        },
+        {
+          "type": "math",
+          "tex": "NaCl",
+          "speech": "N a C l"
+        },
+        {
+          "type": "text",
+          "text": " nicht hydrolysiert).   * Schwache Säure / Starke Base ("
+        },
+        {
+          "type": "math",
+          "tex": "CH_3COOH",
+          "speech": "C H drei C O O H"
+        },
+        {
+          "type": "text",
+          "text": " mit "
+        },
+        {
+          "type": "math",
+          "tex": "NaOH",
+          "speech": "N a O H"
+        },
+        {
+          "type": "text",
+          "text": "):     - Start: höherer pH ("
+        },
+        {
+          "type": "math",
+          "tex": "pH \\approx 2{,}9",
+          "speech": "pH ungefähr 2,9"
+        },
+        {
+          "type": "text",
+          "text": ").     - Deutlicher Pufferbereich; Halbäquivalenzpunkt (HÄP) bei "
+        },
+        {
+          "type": "math",
+          "tex": "\\mathbf{pH = pK_s}",
+          "speech": "pH gleich pK s"
+        },
+        {
+          "type": "text",
+          "text": ".     - Äquivalenzpunkt (ÄP): Liegt im Basischen ("
+        },
+        {
+          "type": "math",
+          "tex": "pH \\approx 8{,}5-9",
+          "speech": "pH ungefähr 8,5 bis 9"
+        },
+        {
+          "type": "text",
+          "text": "), da das entstandene Acetat-Anion "
+        },
+        {
+          "type": "math",
+          "tex": "CH_3COO^-",
+          "speech": "C H drei C O O minus"
+        },
+        {
+          "type": "text",
+          "text": " als schwache Base alkalisch reagiert ("
+        },
+        {
+          "type": "math",
+          "tex": "CH_3COO^- + H_2O \\rightleftharpoons CH_3COOH + OH^-",
+          "speech": "C H drei C O O minus plus H zwei O im Gleichgewicht mit C H drei C O O H plus O H minus"
+        },
+        {
+          "type": "text",
+          "text": "), 2. Puffersysteme & Henderson-Hasselbalch-Gleichung (Puffergleichung):   * Ein Puffergemisch aus schwacher Säure ("
+        },
+        {
+          "type": "math",
+          "tex": "HA",
+          "speech": "H A"
+        },
+        {
+          "type": "text",
+          "text": ") und ihrer korrespondierenden Base ("
+        },
+        {
+          "type": "math",
+          "tex": "A^-",
+          "speech": "A minus"
+        },
+        {
+          "type": "text",
+          "text": ") hält den pH-Wert bei Zugabe moderater Mengen starker Säuren oder Basen stabil.   * Herleitung aus dem MWG:     "
+        },
+        {
+          "type": "math",
+          "tex": "K_s = \\frac{c(\\text{H}_3\\text{O}^+) \\cdot c(A^-)}{c(HA)} \\implies c(\\text{H}_3\\text{O}^+) = K_s \\cdot \\frac{c(HA)}{c(A^-)}",
+          "block": true,
+          "speech": "K s gleich c von H drei O plus mal c von A minus, geteilt durch c von H A, daraus folgt c von H drei O plus gleich K s mal c von H A durch c von A minus"
+        },
+        {
+          "type": "text",
+          "text": "     "
+        },
+        {
+          "type": "math",
+          "tex": "\\mathbf{pH = pK_s + \\log_{10}\\left( \\frac{c(A^-)}{c(HA)} \\right)}",
+          "block": true,
+          "speech": "pH gleich pK s plus Logarithmus zur Basis 10 von c von A minus durch c von H A"
+        },
+        {
+          "type": "text",
+          "text": " 3. Biologische Bedeutung:   * Der Kohlensäure-Hydrogencarbonat-Puffer im Blut ("
+        },
+        {
+          "type": "math",
+          "tex": "\\text{CO}_2 + \\text{H}_2\\text{O} \\rightleftharpoons \\text{H}_2\\text{CO}_3 \\rightleftharpoons \\text{H}^+ + \\text{HCO}_3^-",
+          "speech": "C O zwei plus H zwei O im Gleichgewicht mit H zwei C O drei im Gleichgewicht mit H plus plus H C O drei minus"
+        },
+        {
+          "type": "text",
+          "text": ") puffert das Blut exakt im lebensnotwendigen Bereich von "
+        },
+        {
+          "type": "math",
+          "tex": "\\mathbf{pH = 7{,}35 - 7{,}45}",
+          "speech": "pH gleich 7,35 bis 7,45"
+        },
+        {
+          "type": "text",
+          "text": " (Gefahr von Azidose vs. Alkalose)."
+        }
+      ],
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Curve analysis and buffer action are split between lessons."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-chemie-farbstoffe-mesomerie-chromophore-azofarbstoffe-spektroskopie",
+      "de_by_id": "01K8GD50000000000000000J01",
+      "de_by_question": [
+        {
+          "type": "text",
+          "text": "Wie verändert sich die Energie-Differenz "
+        },
+        {
+          "type": "math",
+          "tex": "\\Delta E",
+          "speech": "Delta E"
+        },
+        {
+          "type": "text",
+          "text": " zwischen HOMO und LUMO und die absorbierte Wellenlänge "
+        },
+        {
+          "type": "math",
+          "tex": "\\lambda",
+          "speech": "Lambda"
+        },
+        {
+          "type": "text",
+          "text": ", wenn das konjugierte "
+        },
+        {
+          "type": "math",
+          "tex": "\\pi",
+          "speech": "Pi"
+        },
+        {
+          "type": "text",
+          "text": "-Elektronensystem eines Moleküls verlängert wird?"
+        }
+      ],
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The new spectral comparison uses three wavelengths rather than reconstructing the conjugation argument."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-chemie-farbstoffe-mesomerie-chromophore-azofarbstoffe-spektroskopie",
+      "de_by_id": "01K8GD50000000000000000J02",
+      "de_by_question": [
+        {
+          "type": "text",
+          "text": "Analysiere das quantenchemische Modell der Farbigkeit, die Mesomerie und das Chromophor-Auxochrom-Konzept: 1. Quantenmechanische Ursache der Farbigkeit:   * Lichtabsorption erfolgt, wenn die Photonenenergie exakt der Bandlücke zwischen dem höchsten besetzten Molekülorbital (HOMO) und dem niedrigsten unbesetzten Molekülorbital (LUMO) entspricht:     "
+        },
+        {
+          "type": "math",
+          "tex": "\\mathbf{\\Delta E = E_{\\text{LUMO}} - E_{\\text{HOMO}} = h \\cdot f = \\frac{h \\cdot c}{\\lambda}}",
+          "block": true,
+          "speech": "Delta E gleich E LUMO minus E HOMO gleich h mal f gleich h mal c durch Lambda"
+        },
+        {
+          "type": "text",
+          "text": ".   * Komplementärfarben-Prinzip: Absorbiert ein Stoff z. B. blaues Licht ("
+        },
+        {
+          "type": "math",
+          "tex": "\\approx 450\\,\\text{nm}",
+          "speech": "ungefähr 450 Nanometer"
+        },
+        {
+          "type": "text",
+          "text": "), erscheint er dem menschlichen Auge in der Mischfarbe Gelb/Orange, 2. Das Teilchen-im-Kasten-Modell für delokalisierte "
+        },
+        {
+          "type": "math",
+          "tex": "\\pi",
+          "speech": "Pi"
+        },
+        {
+          "type": "text",
+          "text": "-Elektronen:   * Mit zunehmender Länge "
+        },
+        {
+          "type": "math",
+          "tex": "L",
+          "speech": "L"
+        },
+        {
+          "type": "text",
+          "text": " des Kettensystems sinkt der Abstand benachbarter Energieniveaus ("
+        },
+        {
+          "type": "math",
+          "tex": "E_n \\sim \\frac{n^2}{L^2}",
+          "speech": "E n proportional zu n Quadrat durch L Quadrat"
+        },
+        {
+          "type": "text",
+          "text": ").   * Folge: "
+        },
+        {
+          "type": "math",
+          "tex": "\\Delta E",
+          "speech": "Delta E"
+        },
+        {
+          "type": "text",
+          "text": " sinkt "
+        },
+        {
+          "type": "math",
+          "tex": "\\implies \\lambda",
+          "speech": "daraus folgt Lambda"
+        },
+        {
+          "type": "text",
+          "text": " steigt "
+        },
+        {
+          "type": "math",
+          "tex": "\\implies",
+          "speech": "daraus folgt"
+        },
+        {
+          "type": "text",
+          "text": " Bathochromer Effekt (Rotverschiebung) "
+        },
+        {
+          "type": "math",
+          "tex": "\\implies",
+          "speech": "daraus folgt"
+        },
+        {
+          "type": "text",
+          "text": " Absorption rückt aus dem unsichtbaren UV ins sichtbare Lichtspektrum ("
+        },
+        {
+          "type": "math",
+          "tex": "400-750\\,\\text{nm}",
+          "speech": "400 bis 750 Nanometer"
+        },
+        {
+          "type": "text",
+          "text": "), 3. Das Wittsche Farbstoffmodell (1876):   * Chromophor (Farbträger): System konjugierter Doppelbindungen mit Gruppen wie "
+        },
+        {
+          "type": "math",
+          "tex": "-N=N-",
+          "speech": "Azogruppe N doppelt gebunden an N"
+        },
+        {
+          "type": "text",
+          "text": " (Azo), "
+        },
+        {
+          "type": "math",
+          "tex": "-C=O",
+          "speech": "C doppelt gebunden an O"
+        },
+        {
+          "type": "text",
+          "text": " (Carbonyl), "
+        },
+        {
+          "type": "math",
+          "tex": "-NO_2",
+          "speech": "N O zwei"
+        },
+        {
+          "type": "text",
+          "text": " (Nitro).   * Auxochrome (Elektronendonatoren / "
+        },
+        {
+          "type": "math",
+          "tex": "+M",
+          "speech": "plus M"
+        },
+        {
+          "type": "text",
+          "text": "-Effekt): Gruppen mit freien Elektronenpaaren ("
+        },
+        {
+          "type": "math",
+          "tex": "-OH, -NH_2, -N(CH_3)_2",
+          "speech": "O H, N H zwei und N mit zwei C H drei"
+        },
+        {
+          "type": "text",
+          "text": "), die Elektronendichte ins "
+        },
+        {
+          "type": "math",
+          "tex": "\\pi",
+          "speech": "Pi"
+        },
+        {
+          "type": "text",
+          "text": "-System schieben.   * Antiauxochrome (Elektronenakzeptoren / "
+        },
+        {
+          "type": "math",
+          "tex": "-M",
+          "speech": "minus M"
+        },
+        {
+          "type": "text",
+          "text": "-Effekt): Gruppen mit elektronenziehender Wirkung ("
+        },
+        {
+          "type": "math",
+          "tex": "-NO_2, -SO_3H",
+          "speech": "N O zwei und S O drei H"
+        },
+        {
+          "type": "text",
+          "text": ").   * Push-Pull-System: Kombination aus Auxochrom und Antiauxochrom verstärkt die Delokalisierung und Polarisation extrem "
+        },
+        {
+          "type": "math",
+          "tex": "\\implies",
+          "speech": "daraus folgt"
+        },
+        {
+          "type": "text",
+          "text": " tiefere Farbigkeit."
+        }
+      ],
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The orbital model and chromophore effects are separate retrievals."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-chemie-farbstoffe-mesomerie-chromophore-azofarbstoffe-spektroskopie",
+      "de_by_id": "01K8GD50000000000000000J03",
+      "de_by_question": "Warum muss die Diazotierung eines primären aromatischen Amins zur Herstellung von Azo-Farbstoffen bei niedrigen Temperaturen im Eisbad (0–5 °C) durchgeführt werden?",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The diazotisation case identifies a reaction step and does not ask about thermal stability."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-chemie-farbstoffe-mesomerie-chromophore-azofarbstoffe-spektroskopie",
+      "de_by_id": "01K8GD50000000000000000J04",
+      "de_by_question": [
+        {
+          "type": "text",
+          "text": "Analysiere den zweistufigen Reaktionsmechanismus der Azofarbstoff-Synthese und das Phänomen der Fluoreszenz: 1. 1. Schritt: Diazotierung (Eisbad "
+        },
+        {
+          "type": "math",
+          "tex": "0-5^\\circ\\text{C}",
+          "speech": "0 bis 5 Grad Celsius"
+        },
+        {
+          "type": "text",
+          "text": "):   * Ein primäres aromatisches Amin (z. B. Anilin oder Sulfanilsäure) reagiert in salzsaurer Lösung mit Natriumnitrit ("
+        },
+        {
+          "type": "math",
+          "tex": "NaNO_2 + HCl \\rightarrow HNO_2 + NaCl",
+          "speech": "N a N O zwei plus H C l reagiert zu H N O zwei plus N a C l"
+        },
+        {
+          "type": "text",
+          "text": ").   * Das entstehende elektrophile Nitrosonium-Kation ("
+        },
+        {
+          "type": "math",
+          "tex": "NO^+",
+          "speech": "N O plus"
+        },
+        {
+          "type": "text",
+          "text": ") greift die Aminogruppe an "
+        },
+        {
+          "type": "math",
+          "tex": "\\implies",
+          "speech": "daraus folgt"
+        },
+        {
+          "type": "text",
+          "text": " Wasserabspaltung "
+        },
+        {
+          "type": "math",
+          "tex": "\\implies",
+          "speech": "daraus folgt"
+        },
+        {
+          "type": "text",
+          "text": " Bildung des mesomeriestabilisierten Diazonium-Kations:     "
+        },
+        {
+          "type": "math",
+          "tex": "\\mathbf{\\text{Ar}-\\text{NH}_2 + \\text{HNO}_2 + \\text{H}^+ \\longrightarrow \\text{Ar}-\\text{N}^+ \\equiv \\text{N} + 2\\,\\text{H}_2\\text{O}}",
+          "block": true,
+          "speech": "Ar N H zwei plus H N O zwei plus H plus führt zu Ar N plus dreifach gebunden an N, plus 2 H zwei O"
+        },
+        {
+          "type": "text",
+          "text": ", 2. 2. Schritt: Azo-Kupplung (Elektrophile aromatische Substitution):   * Das Diazonium-Kation fungiert als schwaches Elektrophil und greift einen stark aktivierten Aromaten (Kupplungskomponente: z. B. Phenolat im schwach alkalischen Milieu oder "
+        },
+        {
+          "type": "math",
+          "tex": "N,N",
+          "speech": "N, N"
+        },
+        {
+          "type": "text",
+          "text": "-Dimethylanilin im schwach sauren Milieu) in para-Stellung an:     "
+        },
+        {
+          "type": "math",
+          "tex": "\\mathbf{\\text{Ar}-\\text{N}^+ \\equiv \\text{N} + \\text{Ar}'-\\text{OH} \\longrightarrow \\text{Ar}-\\text{N}=\\text{N}-\\text{Ar}'-\\text{OH} + \\text{H}^+}",
+          "block": true,
+          "speech": "Ar N plus dreifach gebunden an N, plus Ar Strich O H, führt zu Ar N doppelt gebunden an N Ar Strich O H, plus H plus"
+        },
+        {
+          "type": "text",
+          "text": "   * Es entsteht die charakteristische Azogruppe ("
+        },
+        {
+          "type": "math",
+          "tex": "-N=N-",
+          "speech": "Azogruppe N doppelt gebunden an N"
+        },
+        {
+          "type": "text",
+          "text": "), die beide aromatischen "
+        },
+        {
+          "type": "math",
+          "tex": "\\pi",
+          "speech": "Pi"
+        },
+        {
+          "type": "text",
+          "text": "-Elektronensysteme konjugativ verknüpft, 3. Photolumineszenz (Jablonski-Diagramm):   * Fluoreszenz: Nach optischer Anregung ("
+        },
+        {
+          "type": "math",
+          "tex": "S_0 \\rightarrow S_1",
+          "speech": "S null geht über in S eins"
+        },
+        {
+          "type": "text",
+          "text": ") erfolgt strahlungslose Relaxation auf das Schwingungsgrundniveau von "
+        },
+        {
+          "type": "math",
+          "tex": "S_1",
+          "speech": "S eins"
+        },
+        {
+          "type": "text",
+          "text": ", gefolgt von spontaner Photonenemission ("
+        },
+        {
+          "type": "math",
+          "tex": "S_1 \\rightarrow S_0",
+          "speech": "S eins geht über in S null"
+        },
+        {
+          "type": "text",
+          "text": ") innerhalb von Nanosekunden (Stokes-Verschiebung: Emissionslicht ist langwelliger / energieärmer als Anregungslicht!).   * Phosphoreszenz: Intersystem Crossing (Spin-Umkehr in metastabilen Triplett-Zustand "
+        },
+        {
+          "type": "math",
+          "tex": "T_1",
+          "speech": "T eins"
+        },
+        {
+          "type": "text",
+          "text": ") "
+        },
+        {
+          "type": "math",
+          "tex": "\\implies",
+          "speech": "daraus folgt"
+        },
+        {
+          "type": "text",
+          "text": " verbotener Übergang "
+        },
+        {
+          "type": "math",
+          "tex": "T_1 \\rightarrow S_0",
+          "speech": "T eins geht über in S null"
+        },
+        {
+          "type": "text",
+          "text": " dauert Millisekunden bis Stunden (Nachleuchten)."
+        }
+      ],
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The synthesis cases do not preserve the whole multi-part analysis."
+    }
+  ]
+}
