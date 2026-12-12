@@ -1,0 +1,1687 @@
+[
+  {
+    "id": "qo-elektronenbeugung",
+    "lb": 1,
+    "title": "Elektronenbeugungsröhre: Elektronen zeigen Interferenz",
+    "period": "Ph13 · Lernbereich 1 · Eigenschaften von Quantenobjekten · gA & eA",
+    "intro": "Warum entstehen auf dem Leuchtschirm Ringe, wenn ein Elektronenstrahl eine dünne Graphitfolie durchsetzt?",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "In der Elektronenbeugungsröhre treten Elektronen aus einer Glühkathode aus und werden durch die Beschleunigungsspannung U_B zur Anode hin beschleunigt. Durch ein Loch in der Anode fliegen sie mit der Energie e · U_B als feiner Strahl auf eine sehr dünne polykristalline Graphitfolie. Hinter der Folie treffen sie auf einen Leuchtschirm im Abstand L von etwa 13,5 cm. Statt eines einzelnen Flecks siehst du einen hellen Mittelfleck und zwei konzentrische Ringe.",
+      "Ringe kennst du von der Beugung von Licht und Röntgenstrahlung an vielen kleinen Kristallen: Jeder Kristall der Folie liegt anders, deshalb erfüllen viele Netzebenen ringsum die Bragg-Bedingung 2 · d · sin ϑ = k · λ. Die Hypothese lautet daher: Elektronen besitzen Welleneigenschaften, und die Ringe sind Interferenzmaxima an den Netzebenen mit den Abständen d₁ = 213 pm und d₂ = 123 pm. Erhöhst du U_B, werden die Ringe kleiner. Das passt, wenn schnellere Elektronen eine kleinere Wellenlänge haben. Prüfen lässt sich die Hypothese mit einem weiteren Experiment, zum Beispiel dem Doppelspalt für Elektronen oder einem Magneten, der die Ringe als Ganzes verschiebt und so zeigt, dass sie aus Elektronen bestehen und nicht aus Röntgenlicht.",
+      "Beispiel: Bei U_B = 4,0 kV beträgt die De-Broglie-Wellenlänge λ = h / √(2 · m_e · e · U_B) = 19,4 pm. Für d₁ = 213 pm folgt sin ϑ = 19,4 / 426 = 0,0455, also ϑ = 2,61°. Der Strahl wird um 2ϑ = 5,22° abgelenkt, der Ring hat den Radius r = L · tan(2ϑ) = 135 mm · 0,0914 = 12,3 mm. Bei 6,0 kV schrumpft er auf etwa 10,1 mm. Im grundlegenden Niveau genügt die qualitative Deutung des Schirmbilds; im erhöhten Niveau wertest du solche Radien quantitativ aus und begründest die Funktion jeder Komponente der Röhre."
+    ],
+    "takeaway": "Die Ringe der Elektronenbeugungsröhre sind Interferenzmaxima an den Netzebenen der Graphitkristalle: Elektronen besitzen Welleneigenschaften, ihre Wellenlänge sinkt mit wachsender Beschleunigungsspannung.",
+    "formulas": [
+      "Bragg-Bedingung: 2 · d · sin ϑ = k · λ",
+      "Ringradius: r = L · tan(2ϑ)",
+      "λ = h / √(2 · m_e · e · U_B)"
+    ],
+    "sourceIds": [
+      "lp",
+      "lp-ea",
+      "os-matter",
+      "milq"
+    ],
+    "quiz": {
+      "question": "Was beobachtest du, wenn du die Beschleunigungsspannung der Elektronenbeugungsröhre erhöhst?",
+      "answer": "Die Ringe werden kleiner, weil schnellere Elektronen eine kleinere Wellenlänge haben.",
+      "wrong": [
+        "Die Ringe werden größer, weil schnellere Elektronen stärker abgelenkt werden.",
+        "Die Ringe bleiben gleich groß, nur ihre Helligkeit nimmt zu."
+      ],
+      "explanation": "Nach λ = h / p sinkt die Wellenlänge, wenn der Impuls wächst. Kleinere λ bedeuten nach der Bragg-Bedingung kleinere Glanzwinkel und damit kleinere Ringe."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Komponenten und Beobachtungen zuordnen",
+      "instruction": "Ordne jede Aussage dem passenden Teil der Elektronenbeugungsröhre zu.",
+      "categories": [
+        "Erzeugung und Beschleunigung",
+        "Beugungsobjekt",
+        "Nachweis"
+      ],
+      "entries": [
+        {
+          "text": "Die Glühkathode setzt Elektronen frei.",
+          "target": 0,
+          "feedback": "Glühemission liefert die freien Elektronen."
+        },
+        {
+          "text": "Zwischen Kathode und Anode liegt die Spannung U_B.",
+          "target": 0,
+          "feedback": "Sie bestimmt die Energie e · U_B der Elektronen."
+        },
+        {
+          "text": "Viele kleine Kristalle mit zufälliger Ausrichtung bilden die Folie.",
+          "target": 1,
+          "feedback": "Deshalb entstehen Ringe statt einzelner Punkte."
+        },
+        {
+          "text": "Netzebenenabstände von 213 pm und 123 pm.",
+          "target": 1,
+          "feedback": "Zwei Abstände ergeben zwei Ringe."
+        },
+        {
+          "text": "Der Leuchtschirm zeigt einen Mittelfleck und zwei Ringe.",
+          "target": 2,
+          "feedback": "Der Schirm macht die Auftreffpunkte sichtbar."
+        },
+        {
+          "text": "Ein Magnet verschiebt die Ringe.",
+          "target": 2,
+          "feedback": "Das zeigt, dass die Ringe von geladenen Teilchen stammen."
+        }
+      ],
+      "conclusion": "Die Röhre erzeugt schnelle Elektronen, die Folie wirkt als Kristallgitter, der Schirm zeigt das Interferenzmuster."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Beschreibe den Aufbau der Elektronenbeugungsröhre und formuliere eine Hypothese zur Deutung des Schirmbilds.",
+        "hints": [
+          "Welche Teile sorgen für schnelle Elektronen, welches Teil wirkt wie ein Gitter?",
+          "Woran erinnern Ringe aus der Röntgen- und Lichtoptik?"
+        ],
+        "model": "Glühkathode und Anode erzeugen einen Elektronenstrahl mit der Energie e · U_B. Er trifft auf eine polykristalline Graphitfolie, dahinter liegt ein Leuchtschirm. Man sieht einen Mittelfleck und zwei Ringe. Hypothese: Die Elektronen verhalten sich wie Wellen und werden an den Netzebenen der Graphitkristalle gebeugt; die Ringe sind Interferenzmaxima wie bei der Debye-Scherrer-Aufnahme mit Röntgenstrahlung.",
+        "criteria": [
+          "Aufbau mit Kathode, Anode, Folie und Schirm beschrieben",
+          "Schirmbild korrekt beschrieben",
+          "Hypothese der Welleneigenschaft mit Bezug zur Kristallbeugung formuliert"
+        ]
+      },
+      "2": {
+        "prompt": "Plane ein Experiment, das die Hypothese prüft, dass Elektronen Welleneigenschaften besitzen, und begründe, welches Ergebnis die Hypothese stützen würde.",
+        "hints": [
+          "Welche Erscheinung zeigen nur Wellen?",
+          "Wie kannst du ausschließen, dass die Ringe von Röntgenstrahlung stammen?"
+        ],
+        "model": "Ein Elektronenstrahl wird auf einen Doppelspalt mit Spaltabstand im Bereich von 1 µm gelenkt, ein Detektor registriert die Auftrefforte. Zeigt sich ein Streifenmuster, dessen Abstand mit wachsender Spannung abnimmt, stützt das die Hypothese. Ergänzend verschiebt ein Magnet das Muster der Röhre: Röntgenlicht würde nicht abgelenkt, also stammen die Ringe von Elektronen.",
+        "criteria": [
+          "Interferenzexperiment mit Elektronen geplant",
+          "Erwartetes Ergebnis und Abhängigkeit von U_B begründet",
+          "Kontrolle gegen eine andere Erklärung (Röntgenlicht) eingebaut"
+        ]
+      }
+    },
+    "model": "ebeam"
+  },
+  {
+    "id": "qo-de-broglie",
+    "lb": 1,
+    "title": "De-Broglie-Beziehung: Impuls und Wellenlänge",
+    "period": "Ph13 · Lernbereich 1 · Eigenschaften von Quantenobjekten · gA & eA",
+    "intro": "Wie hängt die Wellenlänge eines Elektrons von seinem Impuls ab, und wie bestimmst du daraus h?",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Aus der Elektronenbeugungsröhre erhältst du zu jeder Beschleunigungsspannung U_B einen Ringradius r und damit über die Bragg-Bedingung eine Wellenlänge λ. Den Impuls der Elektronen berechnest du aus der Energie: e · U_B = p² / (2 · m_e), also p = √(2 · m_e · e · U_B). Trägst du λ gegen 1/p auf, liegen die Messpunkte auf einer Ursprungsgeraden. Die Wellenlänge ist also umgekehrt proportional zum Impuls: λ = h / p.",
+      "Die Proportionalitätskonstante ist das Planck’sche Wirkungsquantum h = 6,626 · 10⁻³⁴ J·s. Louis de Broglie hatte 1924 vorgeschlagen, dass jedes Teilchen mit Impuls p eine Wellenlänge λ = h / p besitzt. Messwerte sind nie exakt: Den Ringradius kannst du nur auf etwa einen halben Millimeter genau ablesen, die Spannung hat eine Unsicherheit von wenigen Prozent. Weil U_B unter der Wurzel steht, geht ihre relative Unsicherheit nur halb in p und damit in h ein. Liegt der Literaturwert innerhalb deines Ergebnisses h ± Δh, sind Messung und Beziehung miteinander verträglich.",
+      "Beispiel: Bei U_B = 5,0 kV ist p = √(2 · 9,109 · 10⁻³¹ kg · 1,602 · 10⁻¹⁹ C · 5000 V) = 3,82 · 10⁻²³ N·s. Aus dem Ring liest du λ = 17,3 pm ab. Dann folgt h = λ · p = 17,3 · 10⁻¹² m · 3,82 · 10⁻²³ N·s = 6,61 · 10⁻³⁴ J·s. Mit Δλ/λ = 4 % und ΔU/U = 2 % ergibt sich Δh/h = 4 % + 1 % = 5 %, also h = (6,6 ± 0,3) · 10⁻³⁴ J·s."
+    ],
+    "takeaway": "Für das Quantenobjekt Elektron gilt die De-Broglie-Beziehung λ = h / p; h bestimmst du als Steigung der Ursprungsgeraden im λ-1/p-Diagramm, mit Angabe der Messunsicherheit.",
+    "formulas": [
+      "λ = h / p",
+      "p = √(2 · m_e · e · U_B)",
+      "Δh/h = Δλ/λ + ½ · ΔU/U"
+    ],
+    "sourceIds": [
+      "lp",
+      "lp-ea",
+      "os-matter",
+      "milq"
+    ],
+    "quiz": {
+      "question": "Wie ändert sich die De-Broglie-Wellenlänge eines Elektrons, wenn sich seine Beschleunigungsspannung vervierfacht?",
+      "answer": "Sie halbiert sich, weil der Impuls mit √U_B wächst.",
+      "wrong": [
+        "Sie viertelt sich, weil die Energie viermal so groß ist.",
+        "Sie verdoppelt sich, weil schnellere Teilchen längere Wellen haben."
+      ],
+      "explanation": "p = √(2 · m_e · e · U_B) wächst mit der Wurzel aus U_B. Vierfache Spannung bedeutet doppelten Impuls und nach λ = h / p halbe Wellenlänge."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Messunsicherheit oder Messabweichung?",
+      "instruction": "Entscheide, ob die Aussage eine zufällige Messunsicherheit oder eine systematische Messabweichung beschreibt.",
+      "categories": [
+        "Zufällige Messunsicherheit",
+        "Systematische Messabweichung"
+      ],
+      "entries": [
+        {
+          "text": "Der Ringrand ist unscharf; verschiedene Ablesungen streuen um ±0,5 mm.",
+          "target": 0,
+          "feedback": "Streuung beim Ablesen ist zufällig."
+        },
+        {
+          "text": "Das Lineal misst den Bogen auf dem gewölbten Schirm statt des Radius.",
+          "target": 1,
+          "feedback": "Ein falsches Messverfahren verschiebt alle Werte in dieselbe Richtung."
+        },
+        {
+          "text": "Das Netzgerät zeigt U_B dauerhaft 2 % zu groß an.",
+          "target": 1,
+          "feedback": "Ein Kalibrierfehler wirkt immer gleich."
+        },
+        {
+          "text": "Die Spannung schwankt leicht während der Messung.",
+          "target": 0,
+          "feedback": "Schwankungen um den Mittelwert sind zufällig."
+        },
+        {
+          "text": "Der Schirmabstand L wird für alle Messungen zu klein angenommen.",
+          "target": 1,
+          "feedback": "Ein falscher Parameter verfälscht alle Ergebnisse gleich."
+        }
+      ],
+      "conclusion": "Zufällige Unsicherheiten verkleinerst du durch Wiederholen, systematische Abweichungen nur durch ein besseres Verfahren."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Bei U_B = 3,0 kV misst du λ = 22,4 pm, bei U_B = 6,0 kV λ = 15,8 pm. Zeige, dass beide Messungen zu λ = h / p passen, und bestimme jeweils h.",
+        "hints": [
+          "Berechne p = √(2 · m_e · e · U_B) für beide Spannungen.",
+          "Bilde jeweils das Produkt λ · p."
+        ],
+        "model": "p(3 kV) = 2,96 · 10⁻²³ N·s, p(6 kV) = 4,19 · 10⁻²³ N·s. λ · p ergibt 22,4 · 10⁻¹² m · 2,96 · 10⁻²³ N·s = 6,63 · 10⁻³⁴ J·s und 15,8 · 10⁻¹² m · 4,19 · 10⁻²³ N·s = 6,62 · 10⁻³⁴ J·s. Beide Werte stimmen im Rahmen der Ablesegenauigkeit überein, also ist λ umgekehrt proportional zu p.",
+        "criteria": [
+          "Impulse korrekt berechnet",
+          "Produkt λ · p für beide Messungen gebildet",
+          "Schluss auf λ ∼ 1/p mit der Konstante h gezogen"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Gruppe erhält aus fünf Messungen h = (6,9 ± 0,2) · 10⁻³⁴ J·s. Beurteile das Ergebnis und nenne mögliche Ursachen.",
+        "hints": [
+          "Liegt der Literaturwert im angegebenen Intervall?",
+          "Welche systematischen Abweichungen vergrößern alle λ-Werte?"
+        ],
+        "model": "Der Literaturwert 6,63 · 10⁻³⁴ J·s liegt außerhalb von 6,7 bis 7,1 · 10⁻³⁴ J·s; die Abweichung ist also nicht durch die angegebene Unsicherheit erklärt. Wahrscheinlich liegt eine systematische Messabweichung vor, etwa ein zu groß abgelesener Radius (Bogen statt Radius auf dem gewölbten Schirm), ein falscher Schirmabstand L oder eine falsch angezeigte Spannung. Die Unsicherheit wurde vermutlich unterschätzt.",
+        "criteria": [
+          "Vergleich mit dem Literaturwert über das Intervall",
+          "Schluss auf eine systematische Abweichung begründet",
+          "Mindestens zwei konkrete Ursachen genannt"
+        ]
+      }
+    },
+    "model": "dbfit",
+    "calculation": "dbfit"
+  },
+  {
+    "id": "qo-doppelspalt-elektron",
+    "lb": 1,
+    "title": "Doppelspalt mit einzelnen Elektronen",
+    "period": "Ph13 · Lernbereich 1 · Eigenschaften von Quantenobjekten · gA & eA",
+    "intro": "Wie entsteht ein Interferenzmuster, wenn Elektronen einzeln durch einen Doppelspalt fliegen?",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "In einer Simulation des Doppelspaltexperiments schickst du Elektronen so selten los, dass immer nur eines unterwegs ist. Jedes Elektron erzeugt auf dem Schirm einen einzigen, scharf begrenzten Fleck: Beim Nachweis verhält es sich teilchenartig. Wo das nächste Elektron landet, lässt sich nicht vorhersagen; die Auftrefforte sind zufällig verteilt. Das ist das stochastische Verhalten des Quantenobjekts.",
+      "Nach tausenden Elektronen entsteht dennoch ein Streifenmuster mit Maxima und Minima, wie bei der Interferenz einer Welle an zwei Spalten. Dieses wellenartige Verhalten zeigt sich nur in der Verteilung vieler Nachweise. Ist nur ein Spalt offen, verschwinden die Streifen. Klassisch lässt sich das nicht erklären: Ein Teilchen auf einer Bahn ginge durch genau einen Spalt, und die Verteilung müsste die Summe zweier Einzelspaltverteilungen sein. Die Quantenphysik beschreibt das Elektron deshalb als Quantenobjekt mit einer Wellenfunktion ψ, die durch beide Spalte läuft; |ψ|² gibt an, mit welcher Wahrscheinlichkeit es an einer Stelle nachgewiesen wird.",
+      "Beispiel: Elektronen mit U_B = 100 V haben λ = h / √(2 · m_e · e · U_B) = 123 pm. Bei einem Spaltabstand d = 1,0 µm und dem Schirmabstand a = 1,0 m liegen benachbarte Maxima Δx = λ · a / d = 123 · 10⁻¹² m · 1,0 m / 1,0 · 10⁻⁶ m = 0,12 mm auseinander. Weil die Wellenlänge so klein ist, braucht man sehr feine Spalte und vergrößert das Muster elektronenoptisch, wie es Claus Jönsson 1961 gelang."
+    ],
+    "takeaway": "Ein Quantenobjekt wie das Elektron wird an genau einem Ort nachgewiesen (teilchenartig), der Ort ist zufällig (stochastisch), und viele Nachweise bilden ein Interferenzmuster (wellenartig), das die Wellenfunktion vorhersagt.",
+    "formulas": [
+      "Δx = λ · a / d (Kleinwinkelnäherung)",
+      "λ = h / p",
+      "Nachweiswahrscheinlichkeit ∼ |ψ|²"
+    ],
+    "sourceIds": [
+      "lp",
+      "lp-ea",
+      "phet-qwi",
+      "milq"
+    ],
+    "quiz": {
+      "question": "Was zeigt ein einzelnes Elektron im Doppelspaltexperiment auf dem Schirm?",
+      "answer": "Einen einzelnen Fleck an einem zufälligen Ort.",
+      "wrong": [
+        "Ein schwaches, aber vollständiges Streifenmuster.",
+        "Zwei Flecken, je einen hinter jedem Spalt."
+      ],
+      "explanation": "Ein Quantenobjekt wird immer als Ganzes an einem Ort nachgewiesen. Das Streifenmuster ist eine Eigenschaft der Verteilung vieler Nachweise."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Wellenartig, teilchenartig oder stochastisch?",
+      "instruction": "Ordne jede Beobachtung im Doppelspaltexperiment mit Elektronen dem passenden Verhalten zu.",
+      "categories": [
+        "Wellenartig",
+        "Teilchenartig",
+        "Stochastisch"
+      ],
+      "entries": [
+        {
+          "text": "Nach vielen Elektronen entstehen helle und dunkle Streifen.",
+          "target": 0,
+          "feedback": "Interferenz ist typisch für Wellen."
+        },
+        {
+          "text": "Jedes Elektron erzeugt genau einen Lichtblitz.",
+          "target": 1,
+          "feedback": "Der Nachweis ist lokal und ganzzahlig."
+        },
+        {
+          "text": "Wo das nächste Elektron auftrifft, lässt sich nicht vorhersagen.",
+          "target": 2,
+          "feedback": "Nur die Wahrscheinlichkeit ist festgelegt."
+        },
+        {
+          "text": "Der Streifenabstand sinkt mit wachsender Beschleunigungsspannung.",
+          "target": 0,
+          "feedback": "Kleinere Wellenlänge, engere Streifen."
+        },
+        {
+          "text": "Eine Zählung über eine Minute schwankt von Messung zu Messung.",
+          "target": 2,
+          "feedback": "Die Zahl der Nachweise streut zufällig."
+        },
+        {
+          "text": "Das Elektron kann nicht halbiert nachgewiesen werden.",
+          "target": 1,
+          "feedback": "Es wird nie ein halbes Elektron registriert."
+        }
+      ],
+      "conclusion": "Erst alle drei Eigenschaften zusammen beschreiben das Quantenobjekt; keine klassische Vorstellung allein reicht."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Beschreibe, wie sich das Schirmbild der Simulation entwickelt, wenn nacheinander 10, 100, 1000 und 10 000 Elektronen nachgewiesen werden.",
+        "hints": [
+          "Was siehst du bei sehr wenigen Elektronen?",
+          "Ab wann erkennst du Streifen, und was bleibt zufällig?"
+        ],
+        "model": "Bei 10 Elektronen sieht man einzelne, scheinbar regellos verteilte Punkte. Bei 100 häufen sich die Punkte in einigen Bereichen. Ab etwa 1000 Elektronen erkennt man helle und dunkle Streifen, bei 10 000 ein deutliches Interferenzmuster. Der Auftreffort jedes einzelnen Elektrons bleibt zufällig; vorhersagbar ist nur die Verteilung.",
+        "criteria": [
+          "Entwicklung über die Anzahlen beschrieben",
+          "Einzelnachweise als zufällig erkannt",
+          "Muster als Verteilung vieler Nachweise gedeutet"
+        ]
+      },
+      "2": {
+        "prompt": "Begründe, warum das Doppelspaltexperiment mit einzelnen Elektronen die klassische Teilchenvorstellung und die klassische Wellenvorstellung gleichermaßen widerlegt.",
+        "hints": [
+          "Welche Beobachtung passt nicht zu einem Teilchen auf einer Bahn?",
+          "Welche Beobachtung passt nicht zu einer klassischen Welle?"
+        ],
+        "model": "Ein klassisches Teilchen ginge durch genau einen Spalt; die Verteilung wäre dann die Summe der beiden Einzelspaltmuster ohne Minima, in denen mit einem offenen Spalt Elektronen ankommen. Genau dort bleiben aber bei zwei offenen Spalten Stellen frei. Eine klassische Welle würde ihre Energie kontinuierlich über den Schirm verteilen; tatsächlich kommt jedes Elektron als Ganzes an einem Punkt an. Deshalb braucht man den Begriff Quantenobjekt.",
+        "criteria": [
+          "Widerspruch zur Teilchenbahn erklärt",
+          "Widerspruch zur klassischen Welle erklärt",
+          "Notwendigkeit des Begriffs Quantenobjekt gefolgert"
+        ]
+      }
+    },
+    "model": "qslit",
+    "calculation": "qslit"
+  },
+  {
+    "id": "qo-photon",
+    "lb": 1,
+    "title": "Das Photon als Quantenobjekt",
+    "period": "Ph13 · Lernbereich 1 · Eigenschaften von Quantenobjekten · gA & eA",
+    "intro": "Verhält sich Licht im Doppelspalt genauso wie ein Strom einzelner Elektronen?",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Schwächst du einen Laser so stark ab, dass im Mittel nur noch ein Photon gleichzeitig im Aufbau unterwegs ist, und ersetzt den Schirm durch einen empfindlichen Detektor, beobachtest du dasselbe wie bei Elektronen: Jedes Photon löst an genau einer Stelle einen Nachweis aus, der Ort ist zufällig, und erst viele Nachweise bilden das bekannte Interferenzmuster. Licht ist also weder eine klassische Welle noch ein Strom kleiner Kügelchen.",
+      "Vergleichst du die Simulationen für Elektronen und Photonen, findest du alle drei Eigenschaften wieder: wellenartiges Verhalten im Muster, teilchenartiges Verhalten beim Nachweis und stochastisches Verhalten beim einzelnen Auftreffort. Wird gemessen, durch welchen Spalt ein Photon geht, verschwindet die Interferenz wie beim Elektron. Das Photon ist deshalb ebenfalls ein Quantenobjekt. Seine Energie hängt nur von der Frequenz ab, E = h · f. Eine größere Intensität bedeutet mehr Photonen pro Sekunde, nicht energiereichere Photonen.",
+      "Beispiel: Ein roter Laser mit λ = 633 nm liefert Photonen der Energie E = h · c / λ = 6,626 · 10⁻³⁴ J·s · 2,998 · 10⁸ m/s / 633 · 10⁻⁹ m = 3,14 · 10⁻¹⁹ J = 1,96 eV. Bei der Leistung P = 1,0 mW verlassen ihn N/t = P / E = 3,2 · 10¹⁵ Photonen pro Sekunde. Erst wenn man die Leistung um viele Zehnerpotenzen abschwächt, sind die Photonen einzeln im Aufbau."
+    ],
+    "takeaway": "Das Photon zeigt im Doppelspalt dieselben Eigenschaften wie das Elektron: wellenartig im Muster, teilchenartig beim Nachweis, stochastisch beim einzelnen Ort. Seine Energie ist E = h · f.",
+    "formulas": [
+      "E = h · f = h · c / λ",
+      "Photonenrate: N / t = P / (h · f)",
+      "1 eV = 1,602 · 10⁻¹⁹ J"
+    ],
+    "sourceIds": [
+      "lp",
+      "lp-ea",
+      "os-photon-e",
+      "phet-qwi"
+    ],
+    "quiz": {
+      "question": "Was ändert sich, wenn du die Intensität des Lichts bei gleicher Wellenlänge verdoppelst?",
+      "answer": "Die Zahl der Photonen pro Sekunde verdoppelt sich, ihre Energie bleibt gleich.",
+      "wrong": [
+        "Die Energie jedes Photons verdoppelt sich.",
+        "Die Photonen werden schneller als Lichtgeschwindigkeit."
+      ],
+      "explanation": "Die Photonenenergie E = h · f hängt nur von der Frequenz ab. Mehr Intensität heißt mehr Photonen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Elektron und Photon vergleichen",
+      "instruction": "Ordne die Aussage zu: Gilt sie für beide Quantenobjekte, nur für das Elektron oder nur für das Photon?",
+      "categories": [
+        "Gilt für beide",
+        "Nur für das Elektron",
+        "Nur für das Photon"
+      ],
+      "entries": [
+        {
+          "text": "Im Doppelspalt entsteht aus vielen Einzelnachweisen ein Interferenzmuster.",
+          "target": 0,
+          "feedback": "Beide sind Quantenobjekte."
+        },
+        {
+          "text": "Der Auftreffort eines einzelnen Objekts ist zufällig.",
+          "target": 0,
+          "feedback": "Stochastisches Verhalten zeigen beide."
+        },
+        {
+          "text": "Es besitzt eine Ruhemasse und eine Ladung.",
+          "target": 1,
+          "feedback": "Das Photon hat weder Ruhemasse noch Ladung."
+        },
+        {
+          "text": "Es bewegt sich im Vakuum stets mit c.",
+          "target": 2,
+          "feedback": "Nur masselose Quantenobjekte bewegen sich mit c."
+        },
+        {
+          "text": "Mit Weginformation verschwindet die Interferenz.",
+          "target": 0,
+          "feedback": "Das ist ein Grundprinzip für alle Quantenobjekte."
+        },
+        {
+          "text": "Es lässt sich durch ein elektrisches Feld ablenken.",
+          "target": 1,
+          "feedback": "Nur geladene Objekte werden abgelenkt."
+        }
+      ],
+      "conclusion": "Elektron und Photon unterscheiden sich in Masse und Ladung, aber nicht in ihrem quantenphysikalischen Verhalten."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erläutere anhand der Simulation, woran du erkennst, dass das Photon ein Quantenobjekt ist.",
+        "hints": [
+          "Vergleiche mit dem, was du beim Elektron beobachtet hast.",
+          "Nenne alle drei Verhaltensweisen."
+        ],
+        "model": "Bei sehr geringer Intensität registriert der Detektor einzelne, lokalisierte Nachweise (teilchenartig), deren Ort zufällig ist (stochastisch). Mit vielen Photonen entsteht dasselbe Streifenmuster wie bei klassischem Licht (wellenartig). Mit Weginformation verschwindet es. Das Verhalten stimmt mit dem des Elektrons überein, also ist auch das Photon ein Quantenobjekt.",
+        "criteria": [
+          "Drei Verhaltensweisen benannt",
+          "Vergleich mit dem Elektron gezogen",
+          "Schluss auf das Quantenobjekt begründet"
+        ]
+      },
+      "2": {
+        "prompt": "Ein grüner Laser (λ = 532 nm, P = 5,0 mW) wird um den Faktor 10¹⁰ abgeschwächt. Berechne die Photonenrate und begründe, ob dann im Mittel nur ein Photon im 1,5 m langen Aufbau unterwegs ist.",
+        "hints": [
+          "N/t = P · λ / (h · c)",
+          "Wie lange braucht ein Photon für 1,5 m?"
+        ],
+        "model": "Ungeschwächt: E = 3,73 · 10⁻¹⁹ J, N/t = 5,0 · 10⁻³ W / 3,73 · 10⁻¹⁹ J = 1,3 · 10¹⁶ s⁻¹. Abgeschwächt: 1,3 · 10⁶ s⁻¹, also im Mittel 7,5 · 10⁻⁷ s zwischen zwei Photonen. Die Laufzeit durch den Aufbau beträgt 1,5 m / c = 5 · 10⁻⁹ s. Der mittlere Abstand ist rund 150-mal größer, also ist meist höchstens ein Photon unterwegs.",
+        "criteria": [
+          "Photonenrate korrekt berechnet",
+          "Laufzeit durch den Aufbau bestimmt",
+          "Vergleich der Zeiten richtig gedeutet"
+        ]
+      }
+    },
+    "model": "photonslit",
+    "calculation": "photonslit"
+  },
+  {
+    "id": "qo-photonenimpuls",
+    "lb": 1,
+    "title": "Energie und Impuls des Photons",
+    "period": "Ph13 · Lernbereich 1 · Eigenschaften von Quantenobjekten · gA & eA",
+    "intro": "Wie kann ein Teilchen ohne Ruhemasse einen Impuls besitzen?",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Die Energie eines Photons ist E = h · f. Weil Photonen keine Ruhemasse haben, hilft die klassische Formel p = m · v nicht weiter. Die spezielle Relativitätstheorie aus der Jahrgangsstufe 11 verknüpft Energie und Impuls jedes Teilchens: E² = (p · c)² + (m₀ · c²)². Für das Photon ist m₀ = 0, also E = p · c. Daraus folgt p = E / c = h · f / c = h / λ. Diese Beziehung entspricht der De-Broglie-Beziehung für das Elektron.",
+      "Das Planck’sche Wirkungsquantum taucht damit in beiden Beziehungen auf: in E = h · f und in p = h / λ, für Photonen wie für Elektronen. Es ist eine universelle Naturkonstante, die festlegt, wie fein Energie und Impuls von Quantenobjekten mit Frequenz und Wellenlänge verknüpft sind. Den Photonenimpuls merkst du im Alltag nicht, weil er winzig ist; bei starken Lasern oder bei Sonnenlicht auf großen Sonnensegeln wird der Strahlungsdruck aber messbar. Absorbiert eine Fläche Licht der Leistung P vollständig, erfährt sie die Kraft F = P / c.",
+      "Beispiel: Ein Röntgenphoton mit λ = 100 pm hat den Impuls p = h / λ = 6,626 · 10⁻³⁴ J·s / 1,00 · 10⁻¹⁰ m = 6,63 · 10⁻²⁴ N·s und die Energie E = p · c = 1,99 · 10⁻¹⁵ J = 12,4 keV. Ein Laserstrahl mit P = 1,0 W, der vollständig absorbiert wird, übt die Kraft F = 1,0 W / 3,0 · 10⁸ m/s = 3,3 · 10⁻⁹ N = 3,3 nN aus."
+    ],
+    "takeaway": "Aus E² = (p · c)² + (m₀ · c²)² folgt für das Photon mit m₀ = 0 der Impuls p = E / c = h / λ; h verknüpft bei allen Quantenobjekten Energie mit Frequenz und Impuls mit Wellenlänge.",
+    "formulas": [
+      "E = h · f",
+      "p = E / c = h / λ",
+      "E² = (p · c)² + (m₀ · c²)²",
+      "Strahlungskraft bei Absorption: F = P / c"
+    ],
+    "sourceIds": [
+      "lp",
+      "lp-ea",
+      "os-photon-p",
+      "os-photon-e"
+    ],
+    "quiz": {
+      "question": "Warum besitzt ein Photon einen Impuls, obwohl es keine Ruhemasse hat?",
+      "answer": "Weil nach der Relativitätstheorie E = p · c gilt, wenn die Ruhemasse null ist.",
+      "wrong": [
+        "Weil das Photon eine sehr kleine, aber endliche Ruhemasse hat.",
+        "Weil der Impuls nur bei der Absorption entsteht und vorher nicht existiert."
+      ],
+      "explanation": "Die Energie-Impuls-Beziehung E² = (p · c)² + (m₀ · c²)² gilt für alle Teilchen. Mit m₀ = 0 bleibt E = p · c, also p = h / λ."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Was ändert sich?",
+      "instruction": "Die Wellenlänge des Lichts wird halbiert. Ordne zu, wie sich die Größe ändert.",
+      "categories": [
+        "Wird doppelt so groß",
+        "Bleibt gleich",
+        "Wird halb so groß"
+      ],
+      "entries": [
+        {
+          "text": "Frequenz f des Lichts",
+          "target": 0,
+          "feedback": "f = c / λ"
+        },
+        {
+          "text": "Energie eines Photons",
+          "target": 0,
+          "feedback": "E = h · f"
+        },
+        {
+          "text": "Impuls eines Photons",
+          "target": 0,
+          "feedback": "p = h / λ"
+        },
+        {
+          "text": "Geschwindigkeit der Photonen im Vakuum",
+          "target": 1,
+          "feedback": "Photonen bewegen sich immer mit c."
+        },
+        {
+          "text": "Photonenzahl pro Sekunde bei gleicher Lichtleistung",
+          "target": 2,
+          "feedback": "Jedes Photon trägt doppelt so viel Energie."
+        },
+        {
+          "text": "Das Planck’sche Wirkungsquantum h",
+          "target": 1,
+          "feedback": "h ist eine Naturkonstante."
+        }
+      ],
+      "conclusion": "Energie und Impuls des Photons wachsen mit der Frequenz, die Lichtgeschwindigkeit bleibt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Leite aus der relativistischen Energie-Impuls-Beziehung den Impuls eines Photons her und berechne ihn für sichtbares Licht der Wellenlänge 500 nm.",
+        "hints": [
+          "Setze m₀ = 0 ein.",
+          "Nutze E = h · f und c = λ · f."
+        ],
+        "model": "Aus E² = (p · c)² + (m₀ · c²)² folgt mit m₀ = 0: E = p · c, also p = E / c = h · f / c = h / λ. Für λ = 500 nm ist p = 6,626 · 10⁻³⁴ J·s / 5,00 · 10⁻⁷ m = 1,33 · 10⁻²⁷ N·s.",
+        "criteria": [
+          "Herleitung mit m₀ = 0 korrekt",
+          "Umformung zu p = h / λ",
+          "Zahlenwert korrekt"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Sonnensegel von 100 m² wird senkrecht von Sonnenlicht mit 1,4 kW/m² getroffen und reflektiert es vollständig. Berechne die Kraft und begründe, warum Reflexion die doppelte Kraft wie Absorption liefert.",
+        "hints": [
+          "Welche Leistung trifft das Segel?",
+          "Wie ändert sich der Impuls eines Photons bei Reflexion?"
+        ],
+        "model": "P = 1,4 · 10³ W/m² · 100 m² = 1,4 · 10⁵ W. Bei Absorption wäre F = P / c = 4,7 · 10⁻⁴ N. Bei Reflexion kehrt sich der Impuls jedes Photons um, die Impulsänderung ist 2p; deshalb F = 2P / c = 9,3 · 10⁻⁴ N, also knapp 1 mN.",
+        "criteria": [
+          "Leistung berechnet",
+          "Kraft mit Faktor 2 berechnet",
+          "Impulsumkehr als Begründung genannt"
+        ]
+      }
+    },
+    "model": "photonmomentum",
+    "calculation": "photonmomentum"
+  },
+  {
+    "id": "qo-roentgen-h",
+    "lb": 1,
+    "title": "Röntgenbremsspektrum: h aus der Grenzfrequenz",
+    "period": "Ph13 · Lernbereich 1 · Eigenschaften von Quantenobjekten · nur gA",
+    "intro": "Warum hat das Röntgenbremsspektrum eine scharfe kurzwellige Grenze, und was verrät sie über h?",
+    "tracks": [
+      "gA"
+    ],
+    "paragraphs": [
+      "In einer Röntgenröhre werden Elektronen mit der Spannung U_B beschleunigt und im Anodenmaterial abgebremst. Dabei entsteht Bremsstrahlung mit einem kontinuierlichen Spektrum. Es bricht auf der kurzwelligen Seite bei einer Grenzwellenlänge λ_min scharf ab, die sich mit wachsender Spannung zu kleineren Werten verschiebt und nicht vom Anodenmaterial abhängt. Klassisch erwartet man keine solche Grenze. Die Deutung: Ein Elektron gibt höchstens seine gesamte Energie e · U_B in einem einzigen Abbremsvorgang an ein Photon ab.",
+      "Dann gilt e · U_B = h · f_max = h · c / λ_min. Misst du λ_min bei mehreren Spannungen, liegen die Punkte f_max gegen U_B auf einer Ursprungsgeraden mit der Steigung e / h. Das Planck’sche Wirkungsquantum, das hier als Proportionalitätskonstante zwischen Frequenz und Photonenenergie erscheint, ist dasselbe h wie bei der De-Broglie-Beziehung der Elektronen. Dass eine einzige Konstante Elektronenbeugung und Röntgenstrahlung beschreibt, zeigt ihre universelle Bedeutung. Oberhalb einer materialabhängigen Spannung treten zusätzlich scharfe Linien auf, das charakteristische Spektrum der Anode.",
+      "Beispiel: Bei U_B = 25 kV liest du λ_min = 49,6 pm ab. Dann ist h = e · U_B · λ_min / c = 1,602 · 10⁻¹⁹ C · 2,5 · 10⁴ V · 49,6 · 10⁻¹² m / 2,998 · 10⁸ m/s = 6,63 · 10⁻³⁴ J·s. Umgekehrt erwartest du bei 40 kV die Grenzwellenlänge λ_min = h · c / (e · U_B) = 31,0 pm."
+    ],
+    "takeaway": "An der Grenzfrequenz des Röntgenbremsspektrums gibt ein Elektron seine ganze Energie an ein Photon ab: e · U_B = h · f_max. Daraus folgt das universelle Planck’sche Wirkungsquantum.",
+    "formulas": [
+      "e · U_B = h · f_max = h · c / λ_min",
+      "h = e · U_B · λ_min / c",
+      "f_max ∼ U_B (Ursprungsgerade)"
+    ],
+    "sourceIds": [
+      "lp",
+      "os-xray",
+      "os-photon-e",
+      "up-xray"
+    ],
+    "quiz": {
+      "question": "Wovon hängt die Grenzwellenlänge λ_min des Röntgenbremsspektrums ab?",
+      "answer": "Nur von der Beschleunigungsspannung U_B.",
+      "wrong": [
+        "Vom Anodenmaterial und von der Heizspannung der Kathode.",
+        "Von der Zahl der Elektronen pro Sekunde, also vom Anodenstrom."
+      ],
+      "explanation": "Ein Elektron kann höchstens e · U_B abgeben. λ_min = h · c / (e · U_B) enthält nur Naturkonstanten und U_B."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Bremsspektrum oder charakteristisches Spektrum?",
+      "instruction": "Ordne jede Eigenschaft dem passenden Teil des Röntgenspektrums zu.",
+      "categories": [
+        "Bremsspektrum",
+        "Charakteristisches Spektrum"
+      ],
+      "entries": [
+        {
+          "text": "Kontinuierliche Verteilung über viele Wellenlängen",
+          "target": 0,
+          "feedback": "Abbremsen ist in beliebigen Portionen möglich."
+        },
+        {
+          "text": "Scharfe kurzwellige Grenze λ_min",
+          "target": 0,
+          "feedback": "Sie entspricht der vollen Elektronenenergie."
+        },
+        {
+          "text": "Lage hängt vom Anodenmaterial ab",
+          "target": 1,
+          "feedback": "Die Linien stammen aus der Atomhülle des Anodenmaterials."
+        },
+        {
+          "text": "Verschiebt sich mit wachsender Spannung",
+          "target": 0,
+          "feedback": "λ_min ist umgekehrt proportional zu U_B."
+        },
+        {
+          "text": "Scharfe Linien, die erst ab einer Mindestspannung auftreten",
+          "target": 1,
+          "feedback": "Erst dann können innere Elektronen herausgeschlagen werden."
+        }
+      ],
+      "conclusion": "λ_min liefert h, die Linien verraten das Anodenmaterial."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre die Entstehung der kurzwelligen Grenze des Bremsspektrums und berechne λ_min für U_B = 30 kV.",
+        "hints": [
+          "Was passiert im Extremfall mit der Energie eines Elektrons?",
+          "λ_min = h · c / (e · U_B)"
+        ],
+        "model": "Ein Elektron kann seine kinetische Energie e · U_B höchstens vollständig an ein einziges Photon abgeben. Ein Photon mit größerer Frequenz ist daher unmöglich. λ_min = 6,626 · 10⁻³⁴ J·s · 2,998 · 10⁸ m/s / (1,602 · 10⁻¹⁹ C · 3,0 · 10⁴ V) = 41,3 pm.",
+        "criteria": [
+          "Grenzfall der vollständigen Energieabgabe beschrieben",
+          "Energiebilanz e · U_B = h · c / λ_min aufgestellt",
+          "Zahlenwert korrekt"
+        ]
+      },
+      "2": {
+        "prompt": "Messwerte: U_B = 20 kV: λ_min = 62 pm; 30 kV: 41 pm; 40 kV: 31 pm. Zeige grafisch oder rechnerisch, dass f_max ∼ U_B gilt, und bestimme h. Erläutere, warum dasselbe h wie bei der Elektronenbeugung die universelle Bedeutung der Konstante zeigt.",
+        "hints": [
+          "Berechne f_max = c / λ_min für alle Spannungen.",
+          "Die Steigung von f_max über U_B ist e / h."
+        ],
+        "model": "f_max = 4,84 · 10¹⁸ Hz, 7,31 · 10¹⁸ Hz und 9,67 · 10¹⁸ Hz. Die Quotienten f_max / U_B betragen jeweils etwa 2,42 · 10¹⁴ Hz/V, also liegt eine Ursprungsgerade vor. h = e / 2,42 · 10¹⁴ Hz/V = 6,6 · 10⁻³⁴ J·s. Dieselbe Konstante beschreibt die Wellenlänge von Elektronen (λ = h / p) und die Energie von Photonen (E = h · f); sie gilt also für ganz verschiedene Quantenobjekte und Vorgänge.",
+        "criteria": [
+          "f_max für alle Messungen bestimmt",
+          "Proportionalität geprüft und h bestimmt",
+          "Universelle Bedeutung von h begründet"
+        ]
+      }
+    },
+    "model": "bremsspektrum",
+    "calculation": "bremsspektrum"
+  },
+  {
+    "id": "qo-mach-zehnder",
+    "lb": 1,
+    "title": "Einzelne Photonen im Mach-Zehnder-Interferometer",
+    "period": "Ph13 · Lernbereich 1 · Eigenschaften von Quantenobjekten · nur eA",
+    "intro": "Was geschieht mit einem einzelnen Photon, wenn es zwei Wege zu zwei Detektoren hat?",
+    "tracks": [
+      "eA"
+    ],
+    "paragraphs": [
+      "Im Mach-Zehnder-Interferometer teilt ein Strahlteiler das Licht auf zwei Wege A und B, zwei Spiegel lenken sie zu einem zweiten Strahlteiler um, hinter dem zwei Detektoren D1 und D2 stehen. Einzelne Photonen präpariert man mit der Koinzidenzmethode: Ein Kristall wandelt ein Laserphoton in ein Photonenpaar um. Der Nachweis des einen Photons in einem Detektor kündigt an, dass sich genau ein Partnerphoton im Interferometer befindet. Weil der Ansagedetektor das Messfenster öffnet, werden nur Ereignisse gezählt, bei denen sicher ein Photon unterwegs war.",
+      "Jedes Photon wird entweder in D1 oder in D2 nachgewiesen, nie in beiden. Sind beide Wege offen und gleich lang, landen trotzdem alle Photonen in D1. Verändert man die Weglänge eines Arms, verteilt sich die Wahrscheinlichkeit nach P(D1) = cos²(φ/2), wobei φ der Phasenunterschied ist. Mit Zeigerdiagrammen erklärst du das: Jeder Weg liefert einen Zeiger, die Zeiger werden addiert und das Quadrat der Länge gibt die Wahrscheinlichkeit an. Blockiert man einen Weg, verschwindet die Interferenz: Jeder Detektor erhält dann ein Viertel der Photonen, die Hälfte wird absorbiert.",
+      "Beispiel: Bei φ = 60° ist P(D1) = cos²(30°) = 0,75 und P(D2) = sin²(30°) = 0,25. Von 400 einzeln präparierten Photonen erwartest du etwa 300 in D1 und 100 in D2; die echte Zählung streut zufällig um diese Werte. Ein Phasenunterschied von 60° entspricht bei λ = 600 nm einem Wegunterschied von Δs = 60° / 360° · 600 nm = 100 nm."
+    ],
+    "takeaway": "Ein einzelnes Photon im Mach-Zehnder-Interferometer interferiert mit sich selbst: Ohne Weginformation gilt P(D1) = cos²(φ/2), mit blockiertem Weg verschwindet die Interferenz.",
+    "formulas": [
+      "P(D1) = cos²(φ/2), P(D2) = sin²(φ/2)",
+      "φ = 360° · Δs / λ",
+      "Koinzidenzmethode: Ansagephoton öffnet das Messfenster"
+    ],
+    "sourceIds": [
+      "lp-ea",
+      "milq",
+      "qp-schule",
+      "os-photon-e"
+    ],
+    "quiz": {
+      "question": "Was ändert sich, wenn du im Mach-Zehnder-Interferometer bei φ = 0° einen Weg blockierst?",
+      "answer": "Beide Detektoren registrieren nun gleich oft Photonen; die Interferenz verschwindet.",
+      "wrong": [
+        "D1 registriert weiterhin alle durchkommenden Photonen.",
+        "Die Photonen werden halbiert und erreichen beide Detektoren gleichzeitig."
+      ],
+      "explanation": "Ohne zweiten Weg gibt es nichts, womit die Zeiger interferieren könnten. Jedes durchkommende Photon geht am zweiten Strahlteiler mit 50 % zu D1 oder D2."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Einzelphotonen-Experiment durchführen",
+      "instruction": "Bringe die Schritte des Experiments in eine sinnvolle Reihenfolge.",
+      "categories": [
+        "Schritt 1",
+        "Schritt 2",
+        "Schritt 3",
+        "Schritt 4",
+        "Schritt 5"
+      ],
+      "entries": [
+        {
+          "text": "Ein Laserphoton erzeugt im Kristall ein Photonenpaar.",
+          "target": 0,
+          "feedback": "Die Paarerzeugung ist der Start."
+        },
+        {
+          "text": "Der Ansagedetektor registriert eines der beiden Photonen.",
+          "target": 1,
+          "feedback": "Erst dieser Nachweis kündigt das zweite Photon an."
+        },
+        {
+          "text": "Das Partnerphoton durchläuft das Interferometer.",
+          "target": 2,
+          "feedback": "Nur in diesem Zeitfenster ist sicher genau ein Photon unterwegs."
+        },
+        {
+          "text": "D1 oder D2 registriert das Photon in Koinzidenz mit dem Ansagedetektor.",
+          "target": 3,
+          "feedback": "Gezählt werden nur zeitgleiche Ereignisse."
+        },
+        {
+          "text": "Viele Durchgänge ergeben die Verteilung auf D1 und D2.",
+          "target": 4,
+          "feedback": "Erst die Statistik zeigt die Interferenz."
+        }
+      ],
+      "conclusion": "Die Koinzidenzmethode stellt sicher, dass immer nur ein einzelnes Photon interferiert."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erläutere mit Zeigerdiagrammen, warum bei gleich langen Wegen alle Photonen in D1 nachgewiesen werden.",
+        "hints": [
+          "Zeichne für jeden Weg einen Zeiger zu D1 und zu D2.",
+          "Was bedeutet es, wenn sich zwei Zeiger aufheben?"
+        ],
+        "model": "Für D1 kommen die Zeiger beider Wege mit gleicher Phase an, ihre Summe ist maximal; das Quadrat liefert P(D1) = 1. Für D2 erfährt ein Weg bei den Reflexionen eine zusätzliche Phasenverschiebung um 180°, die Zeiger zeigen entgegengesetzt und heben sich auf: P(D2) = 0. Jedes Photon gelangt deshalb zu D1, obwohl es nie nur einen Weg nimmt.",
+        "criteria": [
+          "Zeiger beider Wege für beide Detektoren betrachtet",
+          "Gleichphasige und gegenphasige Addition korrekt",
+          "Schluss auf P(D1) = 1 gezogen"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Arm wird mit einem Piezo-Spiegel um 150 nm verlängert (λ = 600 nm). Berechne P(D1) und die erwarteten Zählungen bei 2000 Photonen. Erkläre, warum sich die einzelnen Zählergebnisse von Durchgang zu Durchgang unterscheiden.",
+        "hints": [
+          "Der Weg ändert sich um 150 nm, also φ = 360° · 150 / 600.",
+          "Welche Rolle spielt der Zufall beim einzelnen Photon?"
+        ],
+        "model": "φ = 90°, also P(D1) = cos²(45°) = 0,5. Erwartet werden je etwa 1000 Photonen in D1 und D2. Welcher Detektor ein einzelnes Photon nachweist, ist zufällig; deshalb streuen die Zählungen bei Wiederholung um etwa √1000 ≈ 30 um den Erwartungswert.",
+        "criteria": [
+          "Phasenunterschied korrekt bestimmt",
+          "Wahrscheinlichkeit und Erwartungswerte berechnet",
+          "Zufälligkeit der Einzelereignisse als Ursache der Streuung erklärt"
+        ]
+      }
+    },
+    "model": "mzi",
+    "calculation": "mzi"
+  },
+  {
+    "id": "qo-photoeffekt",
+    "lb": 1,
+    "title": "Photoeffekt und Lichtquantenhypothese",
+    "period": "Ph13 · Lernbereich 1 · Eigenschaften von Quantenobjekten · nur eA",
+    "intro": "Warum löst rotes Licht selbst bei großer Helligkeit keine Elektronen aus einer Zinkplatte aus, schwaches UV-Licht dagegen sofort?",
+    "tracks": [
+      "eA"
+    ],
+    "paragraphs": [
+      "Beim Hallwachs-Experiment lädt man eine frisch geschmirgelte Zinkplatte auf einem Elektroskop negativ auf und beleuchtet sie mit einer Quecksilberdampflampe. Das Elektroskop entlädt sich sofort. Hält man eine Glasscheibe in den Strahl, die das UV-Licht absorbiert, bleibt die Ladung erhalten, auch bei sehr heller Beleuchtung. Eine positiv geladene Platte entlädt sich nicht. Das Licht löst also Elektronen aus dem Metall, aber nur oberhalb einer Grenzfrequenz, unabhängig von der Intensität, und ohne messbare Verzögerung.",
+      "Die Wellenvorstellung erwartet das Gegenteil: Eine intensive Welle müsste genügend Energie liefern, wenn man nur lange genug wartet. Einstein deutete 1905 die Beobachtungen mit der Lichtquantenhypothese: Licht der Frequenz f besteht aus Quanten der Energie h · f, und jedes Quant gibt seine Energie an genau ein Elektron ab. Daraus folgt die Einstein-Gleichung E_kin,max = h · f − W_A, wobei die Austrittsarbeit W_A vom Kathodenmaterial abhängt. In der Gegenfeldmethode bremst eine Gegenspannung die Elektronen ab; bei U_G fließt gerade kein Strom mehr, also e · U_G = h · f − W_A. Der Graph von U_G gegen f ist eine Gerade mit der Steigung h / e, für jedes Material mit derselben Steigung.",
+      "Beispiel: Licht mit λ = 436 nm trägt Photonen der Energie h · c / λ = 2,84 eV. Bei einer Cäsiumkathode mit W_A = 1,94 eV (gerundeter Tabellenwert) beträgt die maximale kinetische Energie 2,84 eV − 1,94 eV = 0,90 eV, die Gegenspannung also 0,90 V. Für Zink mit W_A = 4,27 eV liegt die Grenzfrequenz bei f_G = W_A / h = 1,03 · 10¹⁵ Hz, also im UV."
+    ],
+    "takeaway": "Nach Einstein überträgt jedes Photon seine ganze Energie h · f auf ein Elektron: E_kin,max = h · f − W_A. Die Intensität bestimmt nur die Zahl der Elektronen, nicht ihre Energie.",
+    "formulas": [
+      "E_kin,max = h · f − W_A",
+      "e · U_G = h · f − W_A",
+      "Grenzfrequenz: f_G = W_A / h",
+      "Steigung der U_G-f-Geraden: h / e"
+    ],
+    "sourceIds": [
+      "lp-ea",
+      "os-photo",
+      "phet-photo",
+      "milq"
+    ],
+    "quiz": {
+      "question": "Wovon hängt beim Photoeffekt die maximale kinetische Energie der Elektronen ab?",
+      "answer": "Nur von der Frequenz des Lichts und vom Kathodenmaterial.",
+      "wrong": [
+        "Von der Intensität des Lichts und von der Dauer der Bestrahlung.",
+        "Von der Fläche der Kathode und vom Abstand der Lampe."
+      ],
+      "explanation": "E_kin,max = h · f − W_A enthält nur die Frequenz und die Austrittsarbeit. Hellere Beleuchtung löst mehr Elektronen aus, nicht schnellere."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Was erklärt die Lichtquantenhypothese?",
+      "instruction": "Ordne jede Beobachtung zu: Passt sie zur Wellenvorstellung, oder erklärt sie erst die Lichtquantenhypothese?",
+      "categories": [
+        "Widerspricht der Wellenvorstellung, erklärt durch Lichtquanten",
+        "Mit beiden Vorstellungen vereinbar"
+      ],
+      "entries": [
+        {
+          "text": "Unterhalb einer Grenzfrequenz treten keine Elektronen aus, auch nicht bei großer Intensität.",
+          "target": 0,
+          "feedback": "Ein Photon zu kleiner Energie kann kein Elektron lösen."
+        },
+        {
+          "text": "Mehr Licht löst mehr Elektronen aus.",
+          "target": 1,
+          "feedback": "Mehr Intensität heißt mehr Energie oder mehr Photonen."
+        },
+        {
+          "text": "Die maximale Energie der Elektronen hängt nicht von der Intensität ab.",
+          "target": 0,
+          "feedback": "Jedes Photon trägt h · f, egal wie viele kommen."
+        },
+        {
+          "text": "Die Elektronen treten ohne messbare Verzögerung aus.",
+          "target": 0,
+          "feedback": "Eine Welle müsste Energie erst ansammeln."
+        },
+        {
+          "text": "Licht wird von der Glasplatte absorbiert.",
+          "target": 1,
+          "feedback": "Absorption beschreiben beide Vorstellungen."
+        }
+      ],
+      "conclusion": "Gerade die Abhängigkeit von der Frequenz statt von der Intensität macht Lichtquanten nötig."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "In einem Lehrbuchtext heißt es: „Da die kinetische Energie der Elektronen nicht von der Lichtintensität abhängt, muss Licht aus Teilchen bestehen.“ Analysiere die Argumentationsstruktur und verbessere die Aussage.",
+        "hints": [
+          "Welche Beobachtung ist die Prämisse, welcher Schluss wird gezogen?",
+          "Folgt aus dem Photoeffekt, dass Licht nur aus klassischen Teilchen besteht?"
+        ],
+        "model": "Prämisse: E_kin,max ist unabhängig von der Intensität. Schluss: Licht besteht aus Teilchen. Der Schluss geht zu weit, denn Interferenzversuche zeigen weiterhin wellenartiges Verhalten. Korrekt ist: Die Energie des Lichts wird in Portionen h · f übertragen, von denen jede ihre Energie an ein Elektron abgibt. Licht ist ein Quantenobjekt, keine klassische Teilchenströmung.",
+        "criteria": [
+          "Prämisse und Schluss getrennt",
+          "Überdehnung des Schlusses erkannt",
+          "Korrekte Formulierung mit Energieportionen h · f gegeben"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Kaliumkathode (W_A = 2,25 eV) wird nacheinander mit 405 nm und 546 nm beleuchtet. Berechne jeweils die Gegenspannung U_G und begründe, was sich ändert, wenn die Intensität verdoppelt wird. Diskutiere die Bedeutung von h als universeller Naturkonstante.",
+        "hints": [
+          "Photonenenergie h · c / λ in eV.",
+          "Was hängt von der Intensität ab, was nicht?"
+        ],
+        "model": "405 nm: 3,06 eV, U_G = 0,81 V. 546 nm: 2,27 eV, U_G = 0,02 V, also kaum noch Elektronen. Bei doppelter Intensität verdoppelt sich der Photostrom, U_G bleibt gleich. h erscheint als Steigung der U_G-f-Geraden für jedes Kathodenmaterial gleich und ebenso bei Elektronenbeugung und Röntgenstrahlung; es ist eine universelle Konstante der Natur, keine Materialeigenschaft.",
+        "criteria": [
+          "Gegenspannungen korrekt berechnet",
+          "Einfluss der Intensität richtig eingeordnet",
+          "Universelle Bedeutung von h begründet"
+        ]
+      }
+    },
+    "model": "photoeffect",
+    "calculation": "photoeffect"
+  },
+  {
+    "id": "qw-wellenfunktion",
+    "lb": 1,
+    "title": "Wellenfunktion, Superposition und Wahrscheinlichkeit",
+    "period": "Ph13 · Lernbereich 1 · Einblick in das Weltbild der Quantenphysik · gA & eA",
+    "intro": "Was beschreibt die Wellenfunktion, und warum addiert man Wahrscheinlichkeiten nicht einfach?",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Die Quantenphysik beschreibt den Zustand eines Quantenobjekts durch eine Wellenfunktion ψ. Sie ist selbst nicht messbar. Messbar ist, wo das Objekt nachgewiesen wird; das Betragsquadrat |ψ(x)|² gibt die Nachweiswahrscheinlichkeitsdichte an. Für einen kleinen Bereich der Breite Δx ist die Nachweiswahrscheinlichkeit P ≈ |ψ(x)|² · Δx. Wo |ψ|² groß ist, wird das Objekt oft gefunden; wo |ψ|² null ist, nie.",
+      "Gibt es für ein Quantenobjekt mehrere ununterscheidbare Möglichkeiten, wie beim Doppelspalt die beiden Spalte, dann überlagern sich die Anteile: ψ = ψ₁ + ψ₂ (Superposition). Erst danach wird quadriert. |ψ₁ + ψ₂|² enthält deshalb einen Interferenzterm, der je nach Phasenunterschied positiv oder negativ ist. So entstehen Stellen, an denen nie ein Objekt ankommt, obwohl jeder Spalt allein dorthin Objekte schicken würde. Die zeitliche Entwicklung der Wellenfunktion ist dabei vollständig determiniert: Kennt man ψ zu einem Zeitpunkt, liegt ψ für alle späteren Zeiten fest. Zufällig ist nur das einzelne Messergebnis.",
+      "Beispiel: An einer Stelle des Schirms beträgt |ψ|² = 4,0 · 10³ m⁻¹. Ein Detektor der Breite Δx = 0,10 mm misst dort mit der Wahrscheinlichkeit P = 4,0 · 10³ m⁻¹ · 1,0 · 10⁻⁴ m = 0,40. Von 1000 Elektronen erwartest du also etwa 400 in diesem Detektor. Kommen zwei gleich große Anteile mit dem Phasenunterschied 0° an, ist |ψ₁ + ψ₂|² viermal so groß wie bei einem Spalt; bei 180° ist es null."
+    ],
+    "takeaway": "|ψ|² ist die Nachweiswahrscheinlichkeitsdichte. Bei mehreren ununterscheidbaren Möglichkeiten werden die Anteile der Wellenfunktion addiert und erst dann quadriert; ψ entwickelt sich determiniert, das einzelne Messergebnis ist zufällig.",
+    "formulas": [
+      "P ≈ |ψ(x)|² · Δx",
+      "Superposition: ψ = ψ₁ + ψ₂",
+      "|ψ₁ + ψ₂|² = |ψ₁|² + |ψ₂|² + 2 · |ψ₁| · |ψ₂| · cos Δφ"
+    ],
+    "sourceIds": [
+      "lp",
+      "lp-ea",
+      "up-psi",
+      "milq"
+    ],
+    "quiz": {
+      "question": "Was gibt das Betragsquadrat |ψ|² der Wellenfunktion an?",
+      "answer": "Die Nachweiswahrscheinlichkeitsdichte des Quantenobjekts.",
+      "wrong": [
+        "Die Bahn, auf der sich das Quantenobjekt bewegt.",
+        "Die Energie, die das Quantenobjekt am Ort x besitzt."
+      ],
+      "explanation": "Die Wellenfunktion beschreibt keine Bahn. |ψ|² · Δx ist die Wahrscheinlichkeit, das Objekt im Bereich Δx nachzuweisen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Determiniert oder zufällig?",
+      "instruction": "Ordne zu: Ist der Vorgang in der Quantenphysik determiniert oder zufällig?",
+      "categories": [
+        "Determiniert",
+        "Zufällig"
+      ],
+      "entries": [
+        {
+          "text": "Die zeitliche Entwicklung der Wellenfunktion zwischen Präparation und Messung",
+          "target": 0,
+          "feedback": "Die Schrödinger-Gleichung legt ψ eindeutig fest."
+        },
+        {
+          "text": "Der Ort, an dem das nächste Elektron auf dem Schirm ankommt",
+          "target": 1,
+          "feedback": "Nur die Wahrscheinlichkeit ist festgelegt."
+        },
+        {
+          "text": "Die Verteilung, die sich aus sehr vielen Nachweisen ergibt",
+          "target": 0,
+          "feedback": "Sie folgt |ψ|²."
+        },
+        {
+          "text": "Ob ein einzelnes Photon an einem Strahlteiler reflektiert wird",
+          "target": 1,
+          "feedback": "Das einzelne Ergebnis ist zufällig."
+        },
+        {
+          "text": "Die Lage der Minima im Doppelspaltmuster",
+          "target": 0,
+          "feedback": "Sie folgt aus der Superposition."
+        }
+      ],
+      "conclusion": "Die Quantenphysik ist determiniert für Wahrscheinlichkeiten und zufällig für einzelne Ergebnisse."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erläutere am Doppelspalt, warum man nicht einfach die Wahrscheinlichkeiten der beiden Einzelspalte addieren darf.",
+        "hints": [
+          "Was passiert in einem Minimum bei zwei offenen Spalten?",
+          "Wann werden Anteile addiert, wann Wahrscheinlichkeiten?"
+        ],
+        "model": "Wären die Wahrscheinlichkeiten zu addieren, könnte an keiner Stelle weniger ankommen als mit einem Spalt. Im Minimum kommen aber mit zwei Spalten keine Elektronen an, mit einem Spalt schon. Grund: Weil der Weg nicht festgestellt wird, überlagern sich die Anteile ψ₁ und ψ₂ der Wellenfunktion; bei Gegenphase ist |ψ₁ + ψ₂|² = 0. Erst das Quadrat der Summe gibt die Wahrscheinlichkeit.",
+        "criteria": [
+          "Widerspruch der Addition von Wahrscheinlichkeiten erkannt",
+          "Superposition der Anteile beschrieben",
+          "Gegenphase als Ursache der Minima genannt"
+        ]
+      },
+      "2": {
+        "prompt": "Mit nur Spalt 1 zählt ein Detektor 50 Elektronen pro Minute, mit nur Spalt 2 ebenfalls 50. Berechne die Zählrate mit beiden Spalten für einen Phasenunterschied von 0°, 90° und 180° und deute die Ergebnisse.",
+        "hints": [
+          "Nutze |ψ₁ + ψ₂|² = |ψ₁|² + |ψ₂|² + 2 · |ψ₁| · |ψ₂| · cos Δφ.",
+          "Die Zählrate ist proportional zu |ψ|²."
+        ],
+        "model": "0°: 50 + 50 + 2 · 50 = 200 pro Minute (Maximum). 90°: 100 pro Minute, also wie die Summe ohne Interferenz. 180°: 50 + 50 − 100 = 0 (Minimum). Der Interferenzterm verteilt die Nachweise um: Wo er positiv ist, kommen mehr Elektronen an, wo er negativ ist, weniger; im Mittel über den Schirm bleibt die Gesamtzahl gleich.",
+        "criteria": [
+          "Alle drei Zählraten korrekt",
+          "Interferenzterm benannt",
+          "Umverteilung der Nachweise gedeutet"
+        ]
+      }
+    },
+    "model": "psi",
+    "calculation": "psi"
+  },
+  {
+    "id": "qw-komplementaritaet",
+    "lb": 1,
+    "title": "Komplementarität: Weginformation oder Interferenz",
+    "period": "Ph13 · Lernbereich 1 · Einblick in das Weltbild der Quantenphysik · gA & eA",
+    "intro": "Kann man wissen, durch welchen Spalt ein Elektron ging, und trotzdem ein Interferenzmuster sehen?",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Welle und Teilchen sind keine Eigenschaften, die ein Quantenobjekt abwechselnd besitzt. Je nach Versuchsaufbau zeigt sich das eine oder das andere Verhalten, aber nie beides zugleich in vollem Umfang. Niels Bohr nannte das Komplementarität. Ein Versuchsaufbau, der den Weg eines Elektrons durch einen der beiden Spalte festlegt, zeigt das teilchenartige Verhalten; ein Aufbau, in dem beide Wege ununterscheidbar bleiben, zeigt Interferenz.",
+      "Sobald die Weginformation prinzipiell vorhanden ist, verschwindet das Interferenzmuster, auch wenn niemand das Ergebnis abliest. Es kommt nicht auf einen Beobachter an, sondern darauf, ob die Wege unterscheidbar sind. Liegt die Weginformation nur teilweise vor, etwa weil eine Markierung nicht ganz eindeutig ist, sind die Streifen schwächer. Die Sichtbarkeit V = (N_max − N_min) / (N_max + N_min) misst den Kontrast. Über den Lehrplan hinaus fasst die Beziehung V² + D² ≤ 1 zusammen, wie viel Weginformation D und Interferenz höchstens gleichzeitig möglich sind.",
+      "Beispiel: Im Maximum zählst du 180, im benachbarten Minimum 20 Elektronen. Dann ist V = (180 − 20) / (180 + 20) = 0,80. Ohne Weginformation wäre V nahe 1; wird die Weginformation vollständig, sinkt V auf 0, und die Zählungen in Maximum und Minimum werden gleich."
+    ],
+    "takeaway": "Weginformation und Interferenzfähigkeit sind komplementär: Je unterscheidbarer die Wege, desto schwächer das Interferenzmuster, unabhängig davon, ob jemand die Information abliest.",
+    "formulas": [
+      "V = (N_max − N_min) / (N_max + N_min)",
+      "Komplementarität: Weginformation ⇔ keine Interferenz",
+      "Ergänzung: V² + D² ≤ 1"
+    ],
+    "sourceIds": [
+      "lp",
+      "lp-ea",
+      "milq",
+      "qp-schule"
+    ],
+    "quiz": {
+      "question": "Was geschieht mit dem Interferenzmuster, wenn ein Detektor an einem Spalt die Weginformation speichert, die aber niemand liest?",
+      "answer": "Das Muster verschwindet, weil die Wege prinzipiell unterscheidbar sind.",
+      "wrong": [
+        "Das Muster bleibt, solange niemand die Daten anschaut.",
+        "Das Muster wird doppelt so hell, weil mehr Information vorliegt."
+      ],
+      "explanation": "Entscheidend ist, ob die Wege prinzipiell unterscheidbar sind, nicht ob ein Mensch die Information zur Kenntnis nimmt."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Interferenz oder keine Interferenz?",
+      "instruction": "Entscheide für jeden Aufbau, ob ein Interferenzmuster entsteht.",
+      "categories": [
+        "Interferenzmuster",
+        "Kein Interferenzmuster"
+      ],
+      "entries": [
+        {
+          "text": "Beide Spalte offen, keine Markierung der Wege",
+          "target": 0,
+          "feedback": "Die Wege sind ununterscheidbar."
+        },
+        {
+          "text": "An einem Spalt registriert ein Detektor jedes Elektron",
+          "target": 1,
+          "feedback": "Der Weg ist bekannt."
+        },
+        {
+          "text": "Die Photonen erhalten hinter den Spalten zueinander senkrechte Polarisationen",
+          "target": 1,
+          "feedback": "Die Polarisation verrät den Weg."
+        },
+        {
+          "text": "Nur ein Spalt ist offen",
+          "target": 1,
+          "feedback": "Es gibt nur einen Weg."
+        },
+        {
+          "text": "Beide Wege werden gleich polarisiert",
+          "target": 0,
+          "feedback": "Gleiche Polarisation trägt keine Weginformation."
+        }
+      ],
+      "conclusion": "Interferenz verlangt mindestens zwei ununterscheidbare Möglichkeiten."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erläutere das Prinzip der Komplementarität am Beispiel des Doppelspaltexperiments mit Elektronen.",
+        "hints": [
+          "Welcher Aufbau zeigt das Wellenverhalten, welcher das Teilchenverhalten?",
+          "Können beide gleichzeitig vollständig auftreten?"
+        ],
+        "model": "Sind beide Spalte offen und die Wege ununterscheidbar, entsteht ein Interferenzmuster: wellenartiges Verhalten. Wird festgestellt, durch welchen Spalt jedes Elektron fliegt, verschwindet das Muster; man beobachtet Teilchen mit bekanntem Weg. Beide Beschreibungen ergänzen sich, schließen sich aber in ein und demselben Aufbau gegenseitig aus: Das ist Komplementarität.",
+        "criteria": [
+          "Wellenverhalten an Ununterscheidbarkeit gebunden",
+          "Teilchenverhalten an Weginformation gebunden",
+          "Gegenseitiger Ausschluss als Komplementarität benannt"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Markierung liefert nur unvollständige Weginformation. Gemessen werden im Maximum 130 und im Minimum 70 Nachweise. Berechne die Sichtbarkeit und beurteile die Aussage „Jemand hat halb hingeschaut.“",
+        "hints": [
+          "V = (N_max − N_min) / (N_max + N_min)",
+          "Kommt es auf das Hinschauen an?"
+        ],
+        "model": "V = (130 − 70) / 200 = 0,30. Die Streifen sind also deutlich schwächer als ohne Markierung. Die Formulierung ist irreführend: Es kommt nicht auf einen Menschen an, der hinschaut, sondern darauf, wie gut die Wege prinzipiell unterscheidbar sind. Eine teilweise unterscheidbare Markierung verringert die Interferenz, unabhängig davon, ob jemand sie ausliest.",
+        "criteria": [
+          "Sichtbarkeit korrekt berechnet",
+          "Teilweise Weginformation als Ursache benannt",
+          "Beobachter-Formulierung begründet zurückgewiesen"
+        ]
+      }
+    },
+    "model": "whichpath",
+    "calculation": "whichpath"
+  },
+  {
+    "id": "qw-messprozess",
+    "lb": 1,
+    "title": "Der quantenphysikalische Messprozess",
+    "period": "Ph13 · Lernbereich 1 · Einblick in das Weltbild der Quantenphysik · gA & eA",
+    "intro": "Was passiert bei einer Messung an einem Quantenobjekt, und warum ist sie anders als eine klassische Messung?",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Klassisch zeigt eine Messung eine Eigenschaft, die das Objekt schon vorher hatte: Ein Lineal misst die Länge eines Stifts, ohne sie zu verändern. Bei Quantenobjekten ist das anders. Vor der Messung liegt oft eine Superposition mehrerer möglicher Ergebnisse vor, zum Beispiel beim Doppelspalt viele mögliche Auftrefforte. Die Messung wählt zufällig eines dieser Ergebnisse aus und macht es zur Realität. Die Wahrscheinlichkeiten stehen vorher fest, das einzelne Ergebnis nicht.",
+      "Am Doppelspalt bedeutet das: Die Wellenfunktion erstreckt sich über den ganzen Schirm. Beim Nachweis wird das Elektron an genau einer Stelle gefunden, und danach ist sein Zustand ein anderer. Auch bei polarisierten Photonen ist das zu sehen. Ein unter 0° polarisiertes Photon passiert ein Filter unter dem Winkel β mit der Wahrscheinlichkeit cos² β. Hinter dem Filter ist es unter β polarisiert, egal wie es vorher polarisiert war. Wörter aus der Alltagswelt wie „Bahn“, „Ort vor der Messung“ oder „ist eigentlich schon irgendwo“ lassen sich nicht unverändert übertragen; sie verleiten zu falschen Vorstellungen.",
+      "Beispiel: 200 Photonen sind unter 0° polarisiert und treffen auf ein Filter unter 30°. Jedes passiert mit der Wahrscheinlichkeit cos² 30° = 0,75. Du erwartest also etwa 150 Photonen hinter dem Filter, die Zählung streut aber zufällig. Steht hinter dem ersten noch ein zweites Filter unter 90°, kommen von den 150 Photonen mit der Wahrscheinlichkeit cos² 60° = 0,25 etwa 38 durch, obwohl gekreuzte Filter allein kein Licht durchlassen."
+    ],
+    "takeaway": "Die quantenphysikalische Messung wählt zufällig eines der möglichen Ergebnisse aus und verändert den Zustand; vorhersagbar sind nur die Wahrscheinlichkeiten. Alltagsbegriffe wie Bahn passen nicht auf Quantenobjekte.",
+    "formulas": [
+      "P = cos²(α − β) für ein polarisiertes Photon",
+      "Nach der Messung: Zustand entspricht dem Messergebnis",
+      "Erwartungswert N · P, Einzelergebnis zufällig"
+    ],
+    "sourceIds": [
+      "lp",
+      "lp-ea",
+      "os-polar",
+      "milq"
+    ],
+    "quiz": {
+      "question": "Was weißt du über ein unter 45° polarisiertes Photon, bevor es auf ein Filter unter 0° trifft?",
+      "answer": "Nur, dass es mit der Wahrscheinlichkeit 0,5 durchgelassen wird.",
+      "wrong": [
+        "Dass es sicher durchgelassen wird, weil 45° kleiner als 90° ist.",
+        "Dass es halb durchgelassen und halb absorbiert wird."
+      ],
+      "explanation": "Ein Photon wird ganz durchgelassen oder ganz absorbiert. Vorher steht nur die Wahrscheinlichkeit cos² 45° = 0,5 fest."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Klassische oder quantenphysikalische Messung?",
+      "instruction": "Ordne jede Aussage der passenden Art von Messung zu.",
+      "categories": [
+        "Klassische Messung",
+        "Quantenphysikalische Messung"
+      ],
+      "entries": [
+        {
+          "text": "Die Messung liest einen Wert ab, den das Objekt schon vorher hatte.",
+          "target": 0,
+          "feedback": "Das gilt für Alltagsgegenstände."
+        },
+        {
+          "text": "Vor der Messung stehen nur Wahrscheinlichkeiten fest.",
+          "target": 1,
+          "feedback": "Das Einzelergebnis ist zufällig."
+        },
+        {
+          "text": "Nach der Messung ist der Zustand dem Ergebnis angepasst.",
+          "target": 1,
+          "feedback": "Die Messung verändert den Zustand."
+        },
+        {
+          "text": "Eine Wiederholung am selben Objekt liefert ohne Störung denselben Wert.",
+          "target": 0,
+          "feedback": "Klassische Größen bleiben erhalten."
+        },
+        {
+          "text": "Das Ergebnis kann sich auch durch noch so gute Geräte nicht vorher festlegen lassen.",
+          "target": 1,
+          "feedback": "Der Zufall ist grundsätzlich, nicht technisch."
+        }
+      ],
+      "conclusion": "Die Messung eines Quantenobjekts liest keinen vorhandenen Wert ab, sie macht einen möglichen Wert zur Realität."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Beschreibe am Doppelspaltexperiment den Messprozess und vergleiche ihn mit dem Messen der Länge eines Stifts.",
+        "hints": [
+          "Was liegt vor dem Nachweis vor, was danach?",
+          "Was gilt beim Lineal?"
+        ],
+        "model": "Vor dem Nachweis beschreibt eine Wellenfunktion viele mögliche Auftrefforte mit unterschiedlichen Wahrscheinlichkeiten. Beim Nachweis wird zufällig ein Ort Realität, danach ist der Zustand verändert. Beim Lineal liest man eine Länge ab, die der Stift schon vorher hatte und die durch die Messung nicht verändert wird. Die Quantenmessung erzeugt also ein Ergebnis, die klassische Messung stellt es nur fest.",
+        "criteria": [
+          "Zustand vor und nach dem Nachweis beschrieben",
+          "Zufällige Auswahl eines Ergebnisses genannt",
+          "Unterschied zur klassischen Messung herausgearbeitet"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Sachbuch schreibt: „Das Elektron fliegt auf einer unbekannten Bahn durch einen der Spalte; wir wissen nur nicht, durch welchen.“ Beurteile diese Formulierung.",
+        "hints": [
+          "Was müsste beobachtet werden, wenn das Elektron einen bestimmten Spalt nähme?",
+          "Welche Begriffe stammen aus der Anschauungswelt?"
+        ],
+        "model": "Ginge jedes Elektron durch einen bestimmten Spalt, müsste das Schirmbild die Summe zweier Einzelspaltverteilungen sein; die beobachteten Minima wären unerklärlich. Die Formulierung überträgt den Begriff Bahn und die Vorstellung einer verborgenen, festen Eigenschaft aus der Alltagswelt. Richtig ist: Ohne Weginformation besitzt das Elektron keinen bestimmten Weg; die Wellenfunktion umfasst beide Möglichkeiten.",
+        "criteria": [
+          "Widerspruch zum Interferenzmuster erklärt",
+          "Problematische Alltagsbegriffe benannt",
+          "Korrekte quantenphysikalische Formulierung gegeben"
+        ]
+      }
+    },
+    "model": "measurement",
+    "calculation": "measurement"
+  },
+  {
+    "id": "qw-nichtlokalitaet",
+    "lb": 1,
+    "title": "Nicht-Lokalität und verzögerte Entscheidung",
+    "period": "Ph13 · Lernbereich 1 · Einblick in das Weltbild der Quantenphysik · gA & eA",
+    "intro": "Wie können zwei weit entfernte Photonen perfekt korrelierte Messergebnisse liefern, ohne Signale auszutauschen?",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Eine Quelle erzeugt Photonenpaare in einem verschränkten Zustand. Der Zustand des Paares ist genau festgelegt, der Zustand jedes einzelnen Photons dagegen nicht. Misst Alice die Polarisation ihres Photons mit einem Filter unter α und Bob seines unter β, ist jedes einzelne Ergebnis rein zufällig: Etwa die Hälfte der Photonen kommt bei jedem durch. Vergleichen die beiden aber ihre Listen, stimmen die Ergebnisse bei gleicher Filterstellung immer überein, und allgemein mit der Wahrscheinlichkeit cos²(α − β).",
+      "Die Korrelation besteht auch, wenn Alice und Bob so weit entfernt sind, dass kein Signal mit Lichtgeschwindigkeit rechtzeitig vom einen zum anderen gelangen könnte. Experimente zeigen, dass sich das nicht mit vorher festgelegten Eigenschaften der einzelnen Photonen erklären lässt. Diese Nicht-Lokalität bedeutet aber nicht, dass Nachrichten schneller als Licht übertragen werden können: Jede Seite allein sieht nur Zufall. Ähnlich überraschend sind Delayed-Choice-Experimente: Ob im Mach-Zehnder-Interferometer der zweite Strahlteiler eingesetzt wird, entscheidet ein Zufallsgenerator erst, nachdem das Photon den ersten Strahlteiler passiert hat. Trotzdem zeigt sich genau das Verhalten, das zum endgültigen Aufbau passt. Klassisch müsste das Photon sich vorher für Welle oder Teilchen entschieden haben; quantenphysikalisch zählt nur der Aufbau zum Zeitpunkt der Messung.",
+      "Beispiel: Stehen die Filter von Alice und Bob um 30° gegeneinander, ist P(gleich) = cos² 30° = 0,75. Bei 1000 Paaren erwarten sie etwa 750 Paare mit gleichem und 250 mit verschiedenem Ergebnis. Jeder für sich sieht dagegen nur etwa 500 durchgelassene Photonen in zufälliger Reihenfolge."
+    ],
+    "takeaway": "Verschränkte Quantenobjekte zeigen nicht-lokale Korrelationen: Einzelergebnisse sind zufällig, ihr Vergleich zeigt P(gleich) = cos²(α − β). Signale schneller als Licht sind damit nicht möglich.",
+    "formulas": [
+      "P(gleich) = cos²(α − β)",
+      "Einzelergebnis jeder Seite: 50 % zufällig",
+      "Delayed Choice: entscheidend ist der Aufbau zum Messzeitpunkt"
+    ],
+    "sourceIds": [
+      "lp",
+      "lp-ea",
+      "milq",
+      "qp-schule"
+    ],
+    "quiz": {
+      "question": "Kann Alice mit verschränkten Photonen eine Nachricht schneller als Licht an Bob senden?",
+      "answer": "Nein, weil Bob ohne Vergleich mit Alices Ergebnissen nur Zufall sieht.",
+      "wrong": [
+        "Ja, weil sich Bobs Photon sofort nach Alices Messung richtet.",
+        "Ja, aber nur wenn beide Filter parallel stehen."
+      ],
+      "explanation": "Die Korrelation zeigt sich erst beim Vergleich der Listen, und dieser Vergleich braucht einen gewöhnlichen Übertragungsweg."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Was zeigt sich wo?",
+      "instruction": "Ordne zu, ob die Aussage nur beim Vergleich beider Messreihen oder bereits auf einer Seite allein sichtbar ist.",
+      "categories": [
+        "Auf einer Seite allein",
+        "Erst beim Vergleich beider Seiten"
+      ],
+      "entries": [
+        {
+          "text": "Etwa die Hälfte der Photonen passiert das Filter.",
+          "target": 0,
+          "feedback": "Jede Seite sieht reinen Zufall."
+        },
+        {
+          "text": "Bei gleicher Filterstellung stimmen alle Ergebnisse überein.",
+          "target": 1,
+          "feedback": "Übereinstimmung ist eine Eigenschaft des Paares."
+        },
+        {
+          "text": "Die Reihenfolge der Ergebnisse folgt keinem Muster.",
+          "target": 0,
+          "feedback": "Die Einzelergebnisse sind zufällig."
+        },
+        {
+          "text": "Bei 90° Unterschied sind die Ergebnisse immer verschieden.",
+          "target": 1,
+          "feedback": "Die Antikorrelation zeigt sich nur im Vergleich."
+        },
+        {
+          "text": "Der Anteil gleicher Ergebnisse folgt cos²(α − β).",
+          "target": 1,
+          "feedback": "Das ist die Korrelationsfunktion des Paares."
+        }
+      ],
+      "conclusion": "Nicht-Lokalität steckt in den Korrelationen, nicht in den einzelnen Messreihen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erläutere an verschränkten Photonenpaaren, was mit Nicht-Lokalität eines quantenphysikalischen Zustands gemeint ist.",
+        "hints": [
+          "Was ist am Paar festgelegt, was an jedem einzelnen Photon?",
+          "Welche Rolle spielt der Abstand?"
+        ],
+        "model": "Der Zustand des Paares ist festgelegt, nicht der einzelner Photonen. Jedes Einzelergebnis ist zufällig, aber die Ergebnisse sind korreliert, bei gleichen Filtern sogar perfekt. Das gilt auch, wenn die Messungen so weit auseinanderliegen, dass kein Lichtsignal dazwischen möglich ist. Der Zustand lässt sich also nicht in zwei voneinander unabhängige Teile an zwei Orten zerlegen: Er ist nicht lokal.",
+        "criteria": [
+          "Zustand des Paares von Einzelzuständen unterschieden",
+          "Korrelation trotz zufälliger Einzelergebnisse beschrieben",
+          "Rolle des Abstands und fehlender Signalübertragung erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Beim Delayed-Choice-Experiment wird erst nach dem Durchgang des Photons durch den ersten Strahlteiler zufällig entschieden, ob der zweite Strahlteiler eingesetzt wird. Stelle die klassische und die quantenphysikalische Erwartung gegenüber.",
+        "hints": [
+          "Was müsste ein klassisches Objekt am ersten Strahlteiler entscheiden?",
+          "Was beobachtet man tatsächlich?"
+        ],
+        "model": "Klassisch müsste das Photon sich am ersten Strahlteiler entscheiden, ob es als Welle beide Wege oder als Teilchen einen Weg nimmt; eine spätere Änderung käme zu spät. Beobachtet wird: Ist der zweite Strahlteiler bei der Messung eingesetzt, zeigt sich Interferenz; fehlt er, zeigt sich Weginformation, unabhängig davon, wann entschieden wurde. Quantenphysikalisch gibt es vor der Messung keinen festgelegten Weg; das Ergebnis hängt vom Aufbau zum Zeitpunkt der Messung ab.",
+        "criteria": [
+          "Klassische Erwartung formuliert",
+          "Beobachtetes Ergebnis korrekt beschrieben",
+          "Quantenphysikalische Deutung ohne Rückwirkung in die Vergangenheit gegeben"
+        ]
+      }
+    },
+    "model": "entangled",
+    "calculation": "entangled"
+  },
+  {
+    "id": "qw-unbestimmtheit",
+    "lb": 1,
+    "title": "Wellenpakete und Heisenberg’sche Unbestimmtheitsrelation",
+    "period": "Ph13 · Lernbereich 1 · Einblick in das Weltbild der Quantenphysik · nur eA",
+    "intro": "Warum kann ein Elektron nicht gleichzeitig einen scharfen Ort und einen scharfen Impuls haben?",
+    "tracks": [
+      "eA"
+    ],
+    "paragraphs": [
+      "Eine einzelne harmonische Welle mit fester Wellenlänge besitzt nach λ = h / p einen scharfen Impuls, erstreckt sich aber über den ganzen Raum: Ihr Ort ist völlig unbestimmt. Ein lokalisiertes Quantenobjekt beschreibt man durch ein Wellenpaket. Es entsteht, wenn man viele Wellen mit leicht verschiedenen Wellenlängen überlagert: In einem kleinen Bereich verstärken sie sich, außerhalb löschen sie sich aus. Je schmaler das Paket im Ort sein soll, desto breiter muss der Bereich der beteiligten Wellenlängen und damit der Impulse sein.",
+      "Werner Heisenberg fasste diesen Zusammenhang 1927 in der Unbestimmtheitsrelation Δx · Δp ≥ h / (4π) zusammen. Dabei ist Δx die Streuung der Ortsmesswerte und Δp die Streuung der Impulsmesswerte an gleich präparierten Objekten. Ort und Impuls sind komplementäre Größen: Ein Zustand mit scharfem Ort hat einen unscharfen Impuls und umgekehrt. Das ist keine Ungenauigkeit der Messgeräte, sondern eine Eigenschaft der Zustände selbst. Für makroskopische Körper ist die Grenze bedeutungslos klein, für Elektronen in Atomen bestimmt sie die Größenordnungen.",
+      "Beispiel: Ein Elektron ist auf Δx = 0,10 nm lokalisiert, etwa auf die Größe eines Atoms. Dann ist Δp ≥ h / (4π · Δx) = 6,626 · 10⁻³⁴ J·s / (4π · 1,0 · 10⁻¹⁰ m) = 5,3 · 10⁻²⁵ N·s und Δv = Δp / m_e = 5,8 · 10⁵ m/s. Ein Staubkorn der Masse 1 µg, auf 1 µm lokalisiert, hätte dagegen nur Δv ≥ 5 · 10⁻²⁰ m/s."
+    ],
+    "takeaway": "Ein lokalisiertes Quantenobjekt ist ein Wellenpaket aus vielen Impulsen: Δx · Δp ≥ h / (4π). Ort und Impuls sind komplementäre Größen; die Unbestimmtheit ist eine Eigenschaft des Zustands, kein Messfehler.",
+    "formulas": [
+      "Δx · Δp ≥ h / (4π)",
+      "Δv ≥ h / (4π · m · Δx)",
+      "Wellenpaket: Überlagerung vieler Wellen mit verschiedenen λ"
+    ],
+    "sourceIds": [
+      "lp-ea",
+      "up-heis",
+      "os-heis",
+      "milq"
+    ],
+    "quiz": {
+      "question": "Was bedeutet die Heisenberg’sche Unbestimmtheitsrelation?",
+      "answer": "Kein Zustand hat zugleich eine beliebig kleine Ortsstreuung und eine beliebig kleine Impulsstreuung.",
+      "wrong": [
+        "Messgeräte sind grundsätzlich zu ungenau, um Ort und Impuls exakt zu messen.",
+        "Elektronen bewegen sich auf unbekannten, aber festen Bahnen um den Kern."
+      ],
+      "explanation": "Die Relation beschreibt die Zustände selbst: Wenige Wellenlängen geben einen breiten Ort, ein scharfer Ort verlangt viele Wellenlängen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Ortsbreite und Impulsbreite",
+      "instruction": "Ordne zu, wie sich die Ortsbreite Δx des Wellenpakets ändert.",
+      "categories": [
+        "Δx wird kleiner",
+        "Δx wird größer"
+      ],
+      "entries": [
+        {
+          "text": "Es werden Wellen aus einem breiteren Impulsbereich überlagert.",
+          "target": 0,
+          "feedback": "Breiteres Δp, schmaleres Δx."
+        },
+        {
+          "text": "Nur eine einzige Welle mit scharfem Impuls bleibt übrig.",
+          "target": 1,
+          "feedback": "Eine harmonische Welle ist unbegrenzt ausgedehnt."
+        },
+        {
+          "text": "Das Elektron wird durch einen engeren Spalt geschickt.",
+          "target": 0,
+          "feedback": "Der Spalt lokalisiert, dafür wächst Δp."
+        },
+        {
+          "text": "Die Impulsstreuung wird halbiert.",
+          "target": 1,
+          "feedback": "Δx wächst mindestens auf das Doppelte."
+        },
+        {
+          "text": "Das Elektron wird in einem kleineren Potentialtopf eingeschlossen.",
+          "target": 0,
+          "feedback": "Engerer Topf, größere Impulsstreuung."
+        }
+      ],
+      "conclusion": "Ort und Impuls sind komplementär: Was man an der einen Schärfe gewinnt, verliert man an der anderen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre mithilfe von Wellenpaketen, warum Ort und Impuls komplementäre Größen sind.",
+        "hints": [
+          "Wie sieht eine Welle mit genau einem Impuls aus?",
+          "Was braucht man für ein schmales Paket?"
+        ],
+        "model": "Eine Welle mit genau einer Wellenlänge hat nach λ = h / p einen scharfen Impuls, ist aber über den ganzen Raum ausgedehnt. Ein räumlich begrenztes Paket entsteht nur durch Überlagerung vieler Wellen verschiedener Wellenlänge, also verschiedener Impulse. Je schmaler das Paket, desto größer der benötigte Impulsbereich. Deshalb kann kein Zustand zugleich scharfen Ort und scharfen Impuls haben; die Grenze ist Δx · Δp ≥ h / (4π).",
+        "criteria": [
+          "Einzelwelle mit scharfem Impuls und unbestimmtem Ort beschrieben",
+          "Paket als Überlagerung vieler Impulse erklärt",
+          "Unbestimmtheitsrelation als Folge formuliert"
+        ]
+      },
+      "2": {
+        "prompt": "Schätze ab, welche Mindestgeschwindigkeitsstreuung ein Elektron hat, das auf einen Atomkern (Δx = 10 fm) eingeschränkt wäre, und folgere, warum Elektronen nicht im Kern sein können.",
+        "hints": [
+          "Berechne Δp ≥ h / (4π · Δx).",
+          "Wie groß wäre die zugehörige Energie im Vergleich zu typischen Kernenergien?"
+        ],
+        "model": "Δp ≥ 6,626 · 10⁻³⁴ / (4π · 1,0 · 10⁻¹⁴) N·s = 5,3 · 10⁻²¹ N·s. Δv = Δp / m_e wäre 5,8 · 10⁹ m/s, also größer als c; man muss relativistisch rechnen: p · c = 9,9 MeV. Ein so eingesperrtes Elektron hätte eine Energie von etwa 10 MeV, viel mehr, als die elektrische Anziehung des Kerns bindet. Deshalb können Elektronen nicht dauerhaft im Kern sein; β-Elektronen entstehen erst beim Zerfall.",
+        "criteria": [
+          "Impulsunbestimmtheit korrekt",
+          "Unmöglichkeit der klassischen Geschwindigkeit erkannt und Energie abgeschätzt",
+          "Schluss auf die Unmöglichkeit von Elektronen im Kern begründet"
+        ]
+      }
+    },
+    "model": "wavepacket",
+    "calculation": "wavepacket"
+  },
+  {
+    "id": "qw-quantenradierer",
+    "lb": 1,
+    "title": "Der Quantenradierer",
+    "period": "Ph13 · Lernbereich 1 · Einblick in das Weltbild der Quantenphysik · nur eA",
+    "intro": "Kann die Interferenz zurückkehren, wenn man eine bereits vorhandene Weginformation wieder löscht?",
+    "tracks": [
+      "eA"
+    ],
+    "paragraphs": [
+      "Im Mach-Zehnder-Interferometer markiert man die beiden Wege mit Polarisationsfiltern: Weg A lässt nur horizontal (0°), Weg B nur vertikal (90°) polarisiertes Licht durch. Am Ausgang verrät nun die Polarisation, welchen Weg ein Photon genommen hat. Die Zeiger der beiden Wege stehen senkrecht aufeinander und können sich nicht mehr gegenseitig verstärken oder auslöschen: Die Interferenz verschwindet, beide Detektoren zählen gleich viele Photonen, unabhängig vom Phasenunterschied.",
+      "Setzt man vor die Detektoren einen weiteren Polarisator unter 45°, den Quantenradierer, lässt er von beiden Wegen nur noch die Komponente in 45°-Richtung durch. Die durchgelassenen Photonen tragen keine Weginformation mehr, ihre Zeiger sind wieder parallel und interferieren. Für die durchgelassenen Photonen kehrt das Interferenzmuster zurück, dafür wird die Hälfte der Photonen absorbiert. Steht der Radierer unter dem Winkel θ, gilt für die Sichtbarkeit V = |sin(2θ)|: Unter 0° oder 90° bleibt die Weginformation erhalten, unter 45° ist sie vollständig gelöscht.",
+      "Beispiel: Steht der Radierer unter θ = 30°, ist V = |sin 60°| = 0,87. Bei einem Phasenunterschied φ = 0° gilt für den Anteil der Photonen an D1 P(D1) = ¼ · (1 + sin 2θ · cos φ) = ¼ · (1 + 0,87) = 0,47. Unter 45° wäre P(D1) = 0,5, unter 0° nur 0,25, wie ohne Radierer."
+    ],
+    "takeaway": "Wird eine vorhandene Weginformation gelöscht, kehrt für die ausgewählten Photonen die Interferenz zurück; die Sichtbarkeit hängt davon ab, wie vollständig gelöscht wird: V = |sin 2θ|.",
+    "formulas": [
+      "Sichtbarkeit mit Radierer: V = |sin 2θ|",
+      "P(D1) = ¼ · (1 + sin 2θ · cos φ)",
+      "Zeigeraddition nur für parallele Polarisationskomponenten"
+    ],
+    "sourceIds": [
+      "lp-ea",
+      "milq",
+      "qp-schule",
+      "os-polar"
+    ],
+    "quiz": {
+      "question": "Warum zeigt sich mit einem 45°-Polarisator hinter dem markierten Interferometer wieder Interferenz?",
+      "answer": "Er lässt von beiden Wegen nur dieselbe Polarisationskomponente durch, sodass die Wege ununterscheidbar werden.",
+      "wrong": [
+        "Er macht die Photonen energiereicher, sodass sie wieder interferieren können.",
+        "Er entfernt die Polarisationsfilter aus den beiden Wegen."
+      ],
+      "explanation": "Hinter dem 45°-Filter ist die Polarisation für beide Wege gleich; damit fehlt die Weginformation, die Zeiger addieren sich wieder."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Interferenz am Detektor?",
+      "instruction": "Entscheide, ob am Detektor ein von φ abhängiges Interferenzsignal auftritt.",
+      "categories": [
+        "Interferenz",
+        "Keine Interferenz"
+      ],
+      "entries": [
+        {
+          "text": "Keine Polarisationsfilter in den Wegen",
+          "target": 0,
+          "feedback": "Die Wege sind ununterscheidbar."
+        },
+        {
+          "text": "Filter 0° und 90° in den Wegen, kein Radierer",
+          "target": 1,
+          "feedback": "Die Polarisation verrät den Weg."
+        },
+        {
+          "text": "Filter 0° und 90°, Radierer unter 45°",
+          "target": 0,
+          "feedback": "Die Weginformation ist gelöscht."
+        },
+        {
+          "text": "Filter 0° und 90°, Radierer unter 0°",
+          "target": 1,
+          "feedback": "Der Radierer lässt nur Weg A durch und bestätigt damit den Weg."
+        },
+        {
+          "text": "Filter in beiden Wegen unter 0°",
+          "target": 0,
+          "feedback": "Gleiche Polarisation trägt keine Information."
+        }
+      ],
+      "conclusion": "Interferenz hängt nicht von den Filtern an sich ab, sondern von der Unterscheidbarkeit der Wege."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erläutere mit Zeigerdiagrammen, warum die Polarisationsmarkierung die Interferenz zerstört und der 45°-Radierer sie zurückbringt.",
+        "hints": [
+          "Zeichne die Zeiger von Weg A und Weg B als Pfeile in der Polarisationsebene.",
+          "Welche Komponenten lässt der 45°-Filter durch?"
+        ],
+        "model": "Mit Markierung zeigt der Zeiger von Weg A horizontal, der von Weg B vertikal. Senkrechte Zeiger addieren sich unabhängig von der Phase zur gleichen Länge, das Quadrat ist konstant: keine Interferenz. Der 45°-Radierer projiziert beide Zeiger auf die 45°-Richtung. Die Projektionen sind gleich lang und parallel, ihre Summe hängt wieder vom Phasenunterschied ab: Die Interferenz kehrt zurück, mit halber Intensität.",
+        "criteria": [
+          "Senkrechte Zeiger ohne Interferenz beschrieben",
+          "Projektion auf die 45°-Richtung erklärt",
+          "Rückkehr der Interferenz mit halber Intensität begründet"
+        ]
+      },
+      "2": {
+        "prompt": "Berechne für einen Radierer unter θ = 15°, 30° und 45° die Sichtbarkeit und begründe, warum mit dem Radierer nie mehr Photonen an D1 ankommen als ohne Markierung.",
+        "hints": [
+          "V = |sin 2θ|",
+          "Welcher Anteil der Photonen wird am Radierer absorbiert?"
+        ],
+        "model": "V(15°) = 0,50, V(30°) = 0,87, V(45°) = 1,0. Ohne Markierung gelangen bei φ = 0° alle Photonen zu D1. Mit Markierung und Radierer passiert nur die Hälfte den Radierer, P(D1) beträgt höchstens ¼ · (1 + 1) = 0,5. Der Radierer wählt Photonen aus, er erzeugt keine zusätzlichen; die Information wird gelöscht, indem ein Teil der Photonen verworfen wird.",
+        "criteria": [
+          "Drei Sichtbarkeiten korrekt",
+          "Absorption der Hälfte erkannt",
+          "Auswahlcharakter des Radierers erklärt"
+        ]
+      }
+    },
+    "model": "eraser",
+    "calculation": "eraser"
+  },
+  {
+    "id": "qw-dekohaerenz",
+    "lb": 1,
+    "title": "Dekohärenz: vom Quantenobjekt zum Alltagsgegenstand",
+    "period": "Ph13 · Lernbereich 1 · Einblick in das Weltbild der Quantenphysik · nur eA",
+    "intro": "Warum sehen wir bei Fußbällen keine Interferenz, obwohl auch sie aus Quantenobjekten bestehen?",
+    "tracks": [
+      "eA"
+    ],
+    "paragraphs": [
+      "Interferenz setzt voraus, dass mehrere Möglichkeiten ununterscheidbar bleiben. Ein Quantenobjekt ist aber nie völlig isoliert: Es stößt mit Luftmolekülen zusammen, streut Photonen der Umgebung oder sendet selbst Wärmestrahlung aus. Bei jeder solchen Wechselwirkung kann Information über seinen Ort in die Umgebung gelangen. Die Umgebung „misst“ so ständig, auch ohne Beobachter. Dadurch verlieren die Anteile der Wellenfunktion ihre feste Phasenbeziehung: Man spricht von Dekohärenz.",
+      "Je größer ein Objekt, desto häufiger wechselwirkt es mit seiner Umgebung, und desto schneller geht die Interferenzfähigkeit verloren. Zusätzlich wird die De-Broglie-Wellenlänge λ = h / (m · v) für große Massen winzig. Beides zusammen erklärt, warum Alltagsgegenstände sich klassisch verhalten. Experimente zeigen dennoch Interferenz mit erstaunlich großen Objekten: Die Arbeitsgruppe von Anton Zeilinger in Wien wies 1999 Interferenz von C₆₀-Molekülen nach, wenn diese im Hochvakuum flogen. Erwärmt man die Moleküle, sodass sie Wärmestrahlung aussenden, verschwindet das Muster. Quantenphysik gilt also auch im Großen, wird aber durch Dekohärenz verdeckt. Daraus folgt auch: Quantenphysikalische Begriffe lassen sich nicht einfach auf Alltagssituationen übertragen.",
+      "Beispiel: Ein C₆₀-Molekül hat die Masse m = 720 u = 1,20 · 10⁻²⁴ kg. Bei v = 200 m/s beträgt seine Wellenlänge λ = h / (m · v) = 6,626 · 10⁻³⁴ J·s / (1,20 · 10⁻²⁴ kg · 200 m/s) = 2,8 pm, etwa 400-mal kleiner als der Durchmesser des Moleküls. Ein Tennisball mit 58 g und 20 m/s hat λ = 5,7 · 10⁻³⁴ m."
+    ],
+    "takeaway": "Wechselwirkungen mit der Umgebung tragen Weginformation fort und zerstören die Interferenzfähigkeit (Dekohärenz). Deshalb verhalten sich große Objekte klassisch, obwohl die Quantenphysik auch für sie gilt.",
+    "formulas": [
+      "λ = h / (m · v)",
+      "Dekohärenz: Umgebung trägt Weginformation fort",
+      "Interferenzfähigkeit sinkt mit der Zahl der Wechselwirkungen"
+    ],
+    "sourceIds": [
+      "lp-ea",
+      "milq",
+      "os-matter",
+      "qp-schule"
+    ],
+    "quiz": {
+      "question": "Warum zeigt ein Staubkorn in Luft keine Interferenz?",
+      "answer": "Weil es ständig mit Luftmolekülen und Licht wechselwirkt und dabei Weginformation an die Umgebung abgibt.",
+      "wrong": [
+        "Weil die Quantenphysik nur für Objekte kleiner als ein Atom gilt.",
+        "Weil ein Staubkorn keine Wellenlänge besitzt."
+      ],
+      "explanation": "Die Quantenphysik gilt auch für das Staubkorn, aber Dekohärenz zerstört die Phasenbeziehungen sehr schnell; zudem ist λ winzig."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Was fördert oder verhindert Interferenz?",
+      "instruction": "Ordne zu, ob die Maßnahme die Interferenzfähigkeit eher erhält oder eher zerstört.",
+      "categories": [
+        "Erhält Interferenzfähigkeit",
+        "Zerstört Interferenzfähigkeit"
+      ],
+      "entries": [
+        {
+          "text": "Hochvakuum im Interferometer",
+          "target": 0,
+          "feedback": "Weniger Stöße, weniger Weginformation."
+        },
+        {
+          "text": "Erhitzen der Moleküle, sodass sie Wärmestrahlung aussenden",
+          "target": 1,
+          "feedback": "Jedes Photon kann den Ort verraten."
+        },
+        {
+          "text": "Kühlen der Apparatur",
+          "target": 0,
+          "feedback": "Weniger Wärmestrahlung der Umgebung."
+        },
+        {
+          "text": "Größere Masse bei gleicher Geschwindigkeit",
+          "target": 1,
+          "feedback": "Kleinere Wellenlänge, mehr Wechselwirkung."
+        },
+        {
+          "text": "Abschirmung gegen Streulicht",
+          "target": 0,
+          "feedback": "Weniger gestreute Photonen."
+        }
+      ],
+      "conclusion": "Interferenz großer Objekte gelingt nur, wenn man sie sehr gut von der Umgebung isoliert."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erläutere am Beispiel der C₆₀-Interferenz den Übergang von der quantenphysikalischen zur klassischen Beschreibung.",
+        "hints": [
+          "Unter welchen Bedingungen zeigte sich Interferenz?",
+          "Was geschah beim Erwärmen?"
+        ],
+        "model": "Im Hochvakuum fliegen C₆₀-Moleküle fast ungestört; ihre Wege bleiben ununterscheidbar, und es entsteht ein Interferenzmuster mit λ ≈ 3 pm. Erwärmt man die Moleküle, senden sie Wärmestrahlung aus. Jedes Photon kann Information über den Ort tragen, die Anteile der Wellenfunktion verlieren ihre Phasenbeziehung, das Muster verschwindet. Je mehr Wechselwirkungen, desto klassischer das Verhalten: Das ist Dekohärenz.",
+        "criteria": [
+          "Bedingungen der Interferenz beschrieben",
+          "Wirkung der Wärmestrahlung erklärt",
+          "Dekohärenz als Übergang zum klassischen Verhalten gedeutet"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Coach behauptet: „Weil in der Quantenphysik alles mit allem verbunden ist, beeinflussen deine Gedanken die Welt.“ Bewerte die Übertragbarkeit quantenphysikalischer Aussagen auf diese Alltagssituation.",
+        "hints": [
+          "Welche Bedingungen braucht Verschränkung oder Interferenz?",
+          "Was bewirkt Dekohärenz bei warmen, großen Systemen?"
+        ],
+        "model": "Verschränkung und Interferenz sind empfindliche Zustände, die nur bei sehr guter Isolation von der Umgebung bestehen bleiben. Ein menschliches Gehirn ist warm, groß und wechselwirkt ständig mit seiner Umgebung; Dekohärenz zerstört solche Zustände in unmessbar kurzer Zeit. Außerdem lässt sich mit Verschränkung keine Information übertragen. Die Behauptung überträgt Fachbegriffe ohne ihre Voraussetzungen und ist daher fachlich nicht haltbar.",
+        "criteria": [
+          "Voraussetzungen quantenphysikalischer Effekte genannt",
+          "Dekohärenz als Gegenargument angewendet",
+          "Begründete Bewertung der Übertragung"
+        ]
+      }
+    },
+    "model": "decoherence",
+    "calculation": "decoherence"
+  },
+  {
+    "id": "qw-quantentechnik",
+    "lb": 1,
+    "title": "Quantenphysik in Technik und Gesellschaft",
+    "period": "Ph13 · Lernbereich 1 · Einblick in das Weltbild der Quantenphysik · nur eA",
+    "intro": "Was können Quantencomputer und Quantenkryptographie, und woran erkennst du missbräuchliche Argumentation mit der Quantenphysik?",
+    "tracks": [
+      "eA"
+    ],
+    "paragraphs": [
+      "Quantenkryptographie nutzt, dass eine Messung den Zustand eines Quantenobjekts verändert. Beim BB84-Verfahren schickt Alice einzelne Photonen, deren Polarisation sie zufällig in einer von zwei Basen (0°/90° oder ±45°) wählt. Bob misst in einer zufällig gewählten Basis. Danach vergleichen beide öffentlich nur die Basen, nicht die Ergebnisse, und behalten die Bits mit gleicher Basis: den gesiebten Schlüssel. Hört Eve ein Photon ab, muss sie messen und in der Hälfte der Fälle die falsche Basis wählen; dann ist Bobs Bit mit 50 % falsch. Hört Eve alles ab, sind 25 % der gesiebten Bits falsch. Alice und Bob vergleichen eine Stichprobe und erkennen so den Lauscher.",
+      "Quantencomputer rechnen mit Qubits, die in Superpositionen von 0 und 1 sein und miteinander verschränkt werden können. Für bestimmte Aufgaben, etwa das Zerlegen großer Zahlen in Primfaktoren oder die Simulation von Molekülen, sind Algorithmen bekannt, die viel schneller sind als klassische. Sie sind jedoch kein allgemein schnellerer Computer und kämpfen mit Dekohärenz. Gleichzeitig wird das Wort „Quanten“ gern als Werbebegriff missbraucht: „Quantenheilung“, „Quantenwasser“ oder Schwingungsarmbänder berufen sich auf Fachbegriffe, ohne deren Voraussetzungen zu erfüllen. Prüfe solche Texte auf korrekte Fachsprache, belegbare Aussagen, die Intention des Autors und darauf, ob Messungen oder nur Behauptungen vorliegen.",
+      "Beispiel: Eve hört 40 % der Photonen ab. Dann erwarten Alice und Bob die Fehlerrate 0,25 · 0,40 = 10 %. Vergleichen sie 400 Bits ihres gesiebten Schlüssels, finden sie etwa 40 Abweichungen. Ohne Lauscher wären nur die wenigen Fehler der Technik zu erwarten; die Stichprobe deckt den Angriff also auf."
+    ],
+    "takeaway": "Quantentechnik nutzt Superposition, Verschränkung und die Zustandsänderung bei der Messung, etwa zur abhörsicheren Schlüsselverteilung. Aussagen mit Quantenbegriffen prüfst du auf Fachsprache, Belege und Absicht.",
+    "formulas": [
+      "BB84: Fehlerrate durch vollständiges Abhören 25 %",
+      "QBER = 0,25 · Anteil abgehörter Photonen",
+      "Qubit: Superposition von 0 und 1"
+    ],
+    "sourceIds": [
+      "lp-ea",
+      "milq",
+      "qp-schule",
+      "os-polar"
+    ],
+    "quiz": {
+      "question": "Warum bemerken Alice und Bob einen Lauscher bei der Quantenschlüsselverteilung?",
+      "answer": "Weil seine Messungen die Polarisation der Photonen verändern und so Fehler im gesiebten Schlüssel erzeugen.",
+      "wrong": [
+        "Weil jedes abgehörte Photon im Glasfaserkabel ein Alarmsignal auslöst.",
+        "Weil der Lauscher die Photonen kopieren muss und die Kopien heller sind."
+      ],
+      "explanation": "Eine Messung in der falschen Basis verändert den Zustand. Dadurch entstehen Abweichungen, die ein Stichprobenvergleich zeigt."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Seriös oder Scharlatanerie?",
+      "instruction": "Ordne jede Aussage zu.",
+      "categories": [
+        "Fachlich haltbar",
+        "Missbräuchliche Argumentation"
+      ],
+      "entries": [
+        {
+          "text": "Quantenkryptographie kann Lauschangriffe erkennbar machen.",
+          "target": 0,
+          "feedback": "Das folgt aus der Zustandsänderung bei der Messung."
+        },
+        {
+          "text": "Ein Armband bringt die Körperzellen in Quantenresonanz und heilt so.",
+          "target": 1,
+          "feedback": "Keine Messung, kein Mechanismus, nur Fachwörter."
+        },
+        {
+          "text": "Quantencomputer lösen bestimmte Aufgaben wie das Faktorisieren schneller.",
+          "target": 0,
+          "feedback": "Dafür gibt es bekannte Algorithmen."
+        },
+        {
+          "text": "Weil alles verschränkt ist, beeinflussen Gedanken entfernte Menschen.",
+          "target": 1,
+          "feedback": "Verschränkung überträgt keine Information und zerfällt durch Dekohärenz."
+        },
+        {
+          "text": "Laser, LEDs und Transistoren beruhen auf Quantenphysik.",
+          "target": 0,
+          "feedback": "Sie nutzen diskrete Energieniveaus und Bänder."
+        }
+      ],
+      "conclusion": "Seriöse Aussagen nennen Voraussetzungen und Belege, Scharlatanerie nutzt Fachwörter als Aura."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre das BB84-Verfahren und warum ein Lauscher bei vollständigem Abhören 25 % Fehler im gesiebten Schlüssel erzeugt.",
+        "hints": [
+          "Mit welcher Wahrscheinlichkeit wählt Eve die falsche Basis?",
+          "Was passiert dann mit Bobs Ergebnis?"
+        ],
+        "model": "Alice sendet Photonen in zufällig gewählten Basen, Bob misst in zufälligen Basen, danach werden nur die Bits mit gleicher Basis behalten. Eve wählt in der Hälfte der Fälle die falsche Basis; dann sendet sie ein Photon in dieser falschen Basis weiter, und Bob misst in Alices Basis mit 50 % das falsche Ergebnis. 0,5 · 0,5 = 0,25: Ein Viertel der gesiebten Bits ist falsch.",
+        "criteria": [
+          "Ablauf von BB84 beschrieben",
+          "Wahrscheinlichkeiten korrekt verknüpft",
+          "25 % als Ergebnis begründet"
+        ]
+      },
+      "2": {
+        "prompt": "Prüfe den Werbetext „Unser Quantenwasser speichert durch Quantenverschränkung die Heilinformation von Kräutern und gibt sie an deine Zellen weiter“ hinsichtlich Fachsprache, Korrektheit, Vertrauenswürdigkeit und Intention.",
+        "hints": [
+          "Welche Fachbegriffe werden verwendet, und stimmen ihre Voraussetzungen?",
+          "Wer schreibt den Text und mit welchem Ziel?"
+        ],
+        "model": "Der Text verwendet Quantenverschränkung als Schlagwort, ohne Teilchen, Zustand oder Messung zu nennen. Verschränkung zwischen Wasser und Kräutern würde in warmer Umgebung durch Dekohärenz sofort zerstört und kann ohnehin keine Information übertragen. Es fehlen Messdaten und überprüfbare Quellen. Der Text stammt vom Verkäufer und zielt auf Absatz. Er ist fachlich falsch und nicht vertrauenswürdig: missbräuchliche Argumentation mit der Quantenphysik.",
+        "criteria": [
+          "Fachbegriffe und ihre Voraussetzungen geprüft",
+          "Fachliche Fehler begründet",
+          "Quelle, Intention und Vertrauenswürdigkeit bewertet"
+        ]
+      }
+    },
+    "model": "qkd",
+    "calculation": "qkd"
+  }
+]

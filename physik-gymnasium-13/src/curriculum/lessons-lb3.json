@@ -1,0 +1,436 @@
+[
+  {
+    "id": "st-methoden",
+    "lb": 3,
+    "title": "Methoden der Strukturuntersuchung",
+    "period": "Ph13 · Lernbereich 3 · Strukturuntersuchungen zum Aufbau der Materie · gA & eA",
+    "intro": "Mit welchen Methoden blickt die Physik in Kristalle, Atome, Kerne und Protonen hinein?",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Strukturen, die man nicht mehr direkt sehen kann, untersucht man indirekt. Vier Methoden kennst du bereits aus diesem und früheren Schuljahren. Interferenz: Licht, Röntgenstrahlung oder Elektronen werden an regelmäßigen Strukturen gebeugt; aus den Winkeln der Maxima folgen Abstände, etwa Netzebenenabstände im Kristall. Aufnahme und Abgabe von Energie: Spektren und der Franck-Hertz-Versuch verraten die Energieniveaus von Atomhülle und Kern. Streuexperimente: Rutherford schoss α-Teilchen auf eine Goldfolie und schloss aus den wenigen stark abgelenkten Teilchen auf einen winzigen, massereichen Kern. Kollisionsexperimente: In Beschleunigern prallen Teilchen mit sehr hoher Energie aufeinander; aus der Energie entstehen neue Teilchen, deren Spuren Detektoren aufzeichnen.",
+      "Allen Methoden gemeinsam ist eine Grenze: Eine Sonde kann nur Strukturen auflösen, die nicht wesentlich kleiner als ihre Wellenlänge sind. Mit λ = h / p bedeutet das: Je kleiner die Struktur, desto größer muss der Impuls und damit die Energie der Sonde sein. Für Atome (10⁻¹⁰ m) genügen Röntgenphotonen oder Elektronen mit einigen keV, für Kerne (10⁻¹⁴ m) braucht man Teilchen mit vielen MeV, für das Innere der Protonen (10⁻¹⁵ m und kleiner) Elektronen mit GeV-Energien. Bei so hohen Energien rechnet man relativistisch: λ = h · c / (p · c) mit p · c = √(E_kin² + 2 · E_kin · m · c²). Diesen Überblick erarbeitest du eigenverantwortlich: Recherchiere in Quellen verschiedener Niveaus, prüfe sie auf Argumentation, Fachsprache und Relevanz, und belege deine Quellen in einer Präsentation.",
+      "Beispiel: Ein Röntgenphoton mit E = 12,4 keV hat die Wellenlänge λ = h · c / E = 1239,8 eV·nm / 12 400 eV = 0,100 nm und eignet sich für Atomabstände. Ein Elektron mit E_kin = 1,0 GeV hat p · c ≈ 1,0 GeV und λ = 1239,8 eV·nm / 1,0 · 10⁹ eV = 1,24 · 10⁻⁶ nm = 1,24 fm, etwa der Radius eines Protons."
+    ],
+    "takeaway": "Strukturen untersucht man mit Interferenz, Energieaufnahme und -abgabe, Streu- und Kollisionsexperimenten. Je kleiner die Struktur, desto kleiner muss die Wellenlänge und desto größer die Energie der Sonde sein.",
+    "formulas": [
+      "Auflösung: λ ≲ Strukturgröße",
+      "Photon: λ = h · c / E",
+      "Relativistisch: p · c = √(E_kin² + 2 · E_kin · m · c²), λ = h · c / (p · c)"
+    ],
+    "sourceIds": [
+      "lp",
+      "lp-ea",
+      "up-accel",
+      "weltmaschine"
+    ],
+    "quiz": {
+      "question": "Warum braucht man für die Untersuchung des Protoninneren Elektronen mit sehr hoher Energie?",
+      "answer": "Weil nur dann ihre Wellenlänge klein genug ist, um so kleine Strukturen aufzulösen.",
+      "wrong": [
+        "Weil langsame Elektronen vom Proton elektrisch abgestoßen werden.",
+        "Weil man die Elektronen sonst nicht mit Detektoren nachweisen kann."
+      ],
+      "explanation": "Nach λ = h / p sinkt die Wellenlänge mit wachsendem Impuls. Für 10⁻¹⁵ m sind GeV-Energien nötig."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Welche Methode wird genutzt?",
+      "instruction": "Ordne jedes Experiment der Methode der Strukturuntersuchung zu.",
+      "categories": [
+        "Interferenz",
+        "Aufnahme und Abgabe von Energie",
+        "Streuexperiment",
+        "Kollisionsexperiment"
+      ],
+      "entries": [
+        {
+          "text": "Debye-Scherrer-Aufnahme eines Metallpulvers",
+          "target": 0,
+          "feedback": "Beugung an Netzebenen."
+        },
+        {
+          "text": "Linienspektrum einer Gasentladungslampe",
+          "target": 1,
+          "feedback": "Übergänge zwischen Energieniveaus."
+        },
+        {
+          "text": "Rutherfords α-Teilchen an der Goldfolie",
+          "target": 2,
+          "feedback": "Ablenkung zeigt die Ladungsverteilung."
+        },
+        {
+          "text": "Erzeugung des Higgs-Teilchens im LHC",
+          "target": 3,
+          "feedback": "Aus Energie entstehen neue Teilchen."
+        },
+        {
+          "text": "Elektronenbeugungsröhre mit Graphitfolie",
+          "target": 0,
+          "feedback": "Ringe aus Interferenz."
+        },
+        {
+          "text": "Franck-Hertz-Versuch",
+          "target": 1,
+          "feedback": "Energieübertrag in Portionen."
+        }
+      ],
+      "conclusion": "Jede Methode erschließt eine andere Eigenschaft: Abstände, Energieniveaus, Ladungsverteilung oder neue Teilchen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle für eine Präsentation die vier Methoden der Strukturuntersuchung je mit einem Beispiel und der untersuchten Größenordnung zusammen.",
+        "hints": [
+          "Denke an Kristallgitter, Atomhülle, Kern und Proton.",
+          "Welche Sonde und welche Energie gehören jeweils dazu?"
+        ],
+        "model": "Interferenz: Röntgenbeugung an Kristallen, Netzebenenabstände um 10⁻¹⁰ m, Photonen mit etwa 10 keV. Energieaufnahme und -abgabe: Wasserstoffspektrum und Franck-Hertz-Versuch, Energieniveaus der Hülle im eV-Bereich, γ-Spektren für Kerne im MeV-Bereich. Streuung: Rutherford-Versuch, Kernradius um 10⁻¹⁴ m, α-Teilchen mit etwa 5 MeV. Kollision: Beschleuniger wie der LHC, Teilchen mit GeV bis TeV, Strukturen kleiner als 10⁻¹⁵ m und Erzeugung neuer Teilchen.",
+        "criteria": [
+          "Alle vier Methoden mit Beispiel genannt",
+          "Größenordnungen der Strukturen zugeordnet",
+          "Sonden und Energien passend angegeben"
+        ]
+      },
+      "2": {
+        "prompt": "Bewerte zwei Quellen für deine Präsentation: einen Lexikonartikel für Kinder über „das kleinste Teilchen“ und die Seite eines Forschungszentrums zum Standardmodell. Nach welchen Kriterien wählst du aus, und wie belegst du die Quellen?",
+        "hints": [
+          "Argumentationsstruktur, Fachsprache, Relevanz",
+          "Wie kennzeichnest du Zitate?"
+        ],
+        "model": "Der Kinderlexikonartikel ist leicht verständlich, vereinfacht aber stark (etwa „das kleinste Teilchen ist das Atom“) und ist für ein Referat in der Oberstufe fachlich zu ungenau. Die Seite des Forschungszentrums verwendet korrekte Fachsprache, begründet ihre Aussagen mit Experimenten und ist für das Thema relevant; ich wähle sie, prüfe aber Aktualität und vereinfache für mein Publikum. Jede verwendete Quelle nenne ich mit Titel, Herausgeber, Adresse und Abrufdatum; wörtliche Übernahmen setze ich in Anführungszeichen und gebe die Fundstelle an.",
+        "criteria": [
+          "Beide Quellen nach Kriterien bewertet",
+          "Begründete Auswahl getroffen",
+          "Belegen und Kennzeichnen von Zitaten beschrieben"
+        ]
+      }
+    },
+    "model": "probe",
+    "calculation": "probe"
+  },
+  {
+    "id": "st-standardmodell",
+    "lb": 3,
+    "title": "Grundaussagen des Standardmodells",
+    "period": "Ph13 · Lernbereich 3 · Strukturuntersuchungen zum Aufbau der Materie · gA & eA",
+    "intro": "Woraus bestehen Protonen und Neutronen, und welche Kräfte halten die Welt zusammen?",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Nach dem Standardmodell der Teilchenphysik ist die Materie aus zwei Arten elementarer Teilchen aufgebaut: Quarks und Leptonen. Es gibt sechs Quarks und sechs Leptonen, geordnet in drei Teilchenfamilien. Die erste Familie enthält das up-Quark (Ladung +2/3 e), das down-Quark (−1/3 e), das Elektron und das Elektron-Neutrino; aus ihr besteht die gesamte stabile Materie um uns. Die zweite und dritte Familie enthalten schwerere Kopien: charm und strange, Myon und Myon-Neutrino, top und bottom, Tauon und Tau-Neutrino. Zu jedem Teilchen gibt es ein Antiteilchen mit entgegengesetzter Ladung.",
+      "Quarks kommen nie einzeln vor, sondern nur in Hadronen: Baryonen bestehen aus drei Quarks, Mesonen aus einem Quark und einem Antiquark. Das Proton ist uud (2/3 + 2/3 − 1/3 = +1), das Neutron udd (2/3 − 1/3 − 1/3 = 0). Zwischen den Teilchen wirken vier fundamentale Wechselwirkungen, im Standardmodell vermittelt durch Austauschteilchen: die elektromagnetische durch Photonen, die starke durch Gluonen (sie hält die Quarks zusammen), die schwache durch W- und Z-Bosonen (sie ermöglicht den β-Zerfall). Die Gravitation ist im Standardmodell nicht enthalten. Bei allen Reaktionen bleiben die Baryonenzahl (Quarks zählen je +1/3, Antiquarks −1/3) und die Leptonenzahl (Leptonen +1, Antileptonen −1) erhalten.",
+      "Beim β⁻-Zerfall wandelt sich im Neutron ein down-Quark über ein W⁻-Boson in ein up-Quark um: udd wird zu uud, und das W⁻ zerfällt in ein Elektron und ein Elektron-Antineutrino. Die Ladung bleibt erhalten (0 = +1 − 1 + 0), die Baryonenzahl bleibt 1, die Leptonenzahl bleibt 0 = +1 − 1. Ohne das Antineutrino wäre die Leptonenzahl verletzt."
+    ],
+    "takeaway": "Materie besteht aus Quarks und Leptonen in drei Familien; Quarks bilden Hadronen (Proton uud, Neutron udd). Austauschteilchen vermitteln die Wechselwirkungen, Baryonen- und Leptonenzahl bleiben erhalten.",
+    "formulas": [
+      "Proton: uud, Neutron: udd",
+      "Ladung: u = +2/3 e, d = −1/3 e",
+      "Austauschteilchen: Photon, Gluon, W⁺/W⁻/Z⁰",
+      "Erhalten: Ladung, Baryonenzahl, Leptonenzahl"
+    ],
+    "sourceIds": [
+      "lp",
+      "lp-ea",
+      "cern-sm",
+      "os-quarks",
+      "wdp-teilchen"
+    ],
+    "quiz": {
+      "question": "Welche Quarkzusammensetzung hat das Neutron?",
+      "answer": "up, down, down",
+      "wrong": [
+        "up, up, down",
+        "down, down, down"
+      ],
+      "explanation": "u + d + d ergibt +2/3 − 1/3 − 1/3 = 0. uud ist das Proton, ddd das Δ⁻-Teilchen mit der Ladung −1."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Teilchen einordnen",
+      "instruction": "Ordne jedes Teilchen seiner Gruppe im Standardmodell zu.",
+      "categories": [
+        "Quark",
+        "Lepton",
+        "Austauschteilchen",
+        "Hadron (zusammengesetzt)"
+      ],
+      "entries": [
+        {
+          "text": "Elektron-Neutrino",
+          "target": 1,
+          "feedback": "Ein Lepton der ersten Familie."
+        },
+        {
+          "text": "Gluon",
+          "target": 2,
+          "feedback": "Vermittelt die starke Wechselwirkung."
+        },
+        {
+          "text": "strange",
+          "target": 0,
+          "feedback": "Ein Quark der zweiten Familie."
+        },
+        {
+          "text": "Proton",
+          "target": 3,
+          "feedback": "Ein Baryon aus uud."
+        },
+        {
+          "text": "Myon",
+          "target": 1,
+          "feedback": "Ein schweres Lepton der zweiten Familie."
+        },
+        {
+          "text": "W⁻-Boson",
+          "target": 2,
+          "feedback": "Vermittelt die schwache Wechselwirkung."
+        },
+        {
+          "text": "Pion π⁺",
+          "target": 3,
+          "feedback": "Ein Meson aus u und Anti-d."
+        }
+      ],
+      "conclusion": "Elementar sind Quarks, Leptonen und Austauschteilchen; Hadronen sind zusammengesetzt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erläutere die Zusammensetzung von Proton und Neutron aus Quarks und zeige, dass sich die richtigen Ladungen ergeben.",
+        "hints": [
+          "Welche Ladungen haben u und d?",
+          "Addiere die Quarkladungen."
+        ],
+        "model": "Das Proton besteht aus uud: 2/3 e + 2/3 e − 1/3 e = +1 e. Das Neutron besteht aus udd: 2/3 e − 1/3 e − 1/3 e = 0. Beide haben die Baryonenzahl 3 · 1/3 = 1. Zusammengehalten werden die Quarks durch die starke Wechselwirkung, vermittelt durch Gluonen.",
+        "criteria": [
+          "Quarkzusammensetzungen korrekt",
+          "Ladungen addiert",
+          "Starke Wechselwirkung und Gluonen genannt"
+        ]
+      },
+      "2": {
+        "prompt": "Prüfe mit den Erhaltungssätzen, ob die Reaktionen möglich sind: (a) p + p̄ → π⁺ + π⁻, (b) n → p + e⁻, (c) π⁻ → μ⁻ + ν̄_μ.",
+        "hints": [
+          "Prüfe Ladung, Baryonenzahl und Leptonenzahl.",
+          "Antiteilchen haben entgegengesetzte Quantenzahlen."
+        ],
+        "model": "(a) Ladung 1 − 1 = 1 − 1, Baryonenzahl 1 − 1 = 0 + 0, Leptonenzahl 0 = 0: erlaubt. (b) Ladung 0 = 1 − 1, Baryonenzahl 1 = 1, Leptonenzahl 0 ≠ +1: verboten, das Antineutrino fehlt. (c) Ladung −1 = −1 + 0, Baryonenzahl 0 = 0, Leptonenzahl 0 = +1 − 1: erlaubt.",
+        "criteria": [
+          "Alle drei Größen je Reaktion geprüft",
+          "Verbotene Reaktion mit Grund erkannt",
+          "Antiteilchen korrekt berücksichtigt"
+        ]
+      }
+    },
+    "model": "quarks"
+  },
+  {
+    "id": "st-grundlagenforschung",
+    "lb": 3,
+    "title": "Wert der Grundlagenforschung und Großforschungseinrichtungen",
+    "period": "Ph13 · Lernbereich 3 · Strukturuntersuchungen zum Aufbau der Materie · gA & eA",
+    "intro": "Lohnt es sich, Milliarden in Teilchenbeschleuniger zu investieren, deren Ergebnisse keinen unmittelbaren Nutzen haben?",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Grundlagenforschung fragt nicht nach einer Anwendung, sondern danach, wie die Natur funktioniert. In der Teilchenphysik geschieht sie an Großforschungseinrichtungen wie dem CERN bei Genf oder dem DESY in Hamburg, getragen von vielen Staaten. Die Anlagen kosten viel Geld, verbrauchen viel Energie und binden tausende Fachleute. Dafür liefern sie Erkenntnisse, die sonst unerreichbar wären, etwa den Nachweis des Higgs-Teilchens 2012 als letzten fehlenden Baustein des Standardmodells.",
+      "Für eine begründete Bewertung trennst du Sachaussagen von Wertungen und ziehst mehrere Kriterien heran: Erkenntnisgewinn, technische Anwendungen und Spin-offs (das World Wide Web entstand am CERN, Beschleuniger und Detektoren werden in Medizin und Materialforschung eingesetzt), Kosten und Energiebedarf, Ausbildung von Fachkräften und internationale Zusammenarbeit über politische Grenzen hinweg. Eine Nutzwertanalyse macht die Gewichtung sichtbar: Wer Kosten stark gewichtet, kommt zu einem anderen Ergebnis als jemand, der den Erkenntnisgewinn betont. Konkrete Zahlen zu Budgets und Energieverbrauch recherchierst du bei den Einrichtungen selbst und gibst die Quelle an.",
+      "Ein Standpunkt wird überzeugend, wenn er mehrere Kriterien nennt, sie gewichtet und Gegenargumente aufgreift. Etwa so: Der Erkenntnisgewinn ist für mich das wichtigste Kriterium; die Kosten sind hoch, verteilen sich aber auf viele Staaten und Jahrzehnte; Spin-offs sind nicht planbar, waren aber in der Vergangenheit erheblich. Daraus folgt eine Zustimmung mit der Forderung nach Energieeffizienz und öffentlicher Rechenschaft."
+    ],
+    "takeaway": "Den Wert der Grundlagenforschung bewertest du mit mehreren gewichteten Kriterien wie Erkenntnis, Anwendungen, Kosten und Zusammenarbeit; ein begründeter Standpunkt nennt Gewichtung und Gegenargumente.",
+    "formulas": [
+      "Kriterien: Erkenntnis, Anwendungen, Kosten, Ausbildung und Zusammenarbeit",
+      "Nutzwert = Σ (Gewicht · Bewertung) / Σ Gewichte",
+      "Sachaussage ≠ Werturteil"
+    ],
+    "sourceIds": [
+      "lp",
+      "lp-ea",
+      "weltmaschine",
+      "cern-sm"
+    ],
+    "quiz": {
+      "question": "Was zeichnet einen begründeten Standpunkt zu Großforschungseinrichtungen aus?",
+      "answer": "Er nennt mehrere Kriterien, gewichtet sie offen und geht auf Gegenargumente ein.",
+      "wrong": [
+        "Er stützt sich auf ein einziges, möglichst eindrucksvolles Beispiel.",
+        "Er vermeidet Wertungen und zählt nur Fakten auf."
+      ],
+      "explanation": "Eine Bewertung braucht Kriterien und Gewichte. Ohne Gegenargumente bleibt sie einseitig, ohne Wertung ist sie keine Bewertung."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Sachaussage oder Werturteil?",
+      "instruction": "Ordne jede Aussage zu.",
+      "categories": [
+        "Sachaussage (prüfbar)",
+        "Werturteil (Gewichtung)"
+      ],
+      "entries": [
+        {
+          "text": "Das World Wide Web wurde am CERN entwickelt.",
+          "target": 0,
+          "feedback": "Historisch belegbar."
+        },
+        {
+          "text": "Die Erkenntnis über das Higgs-Teilchen rechtfertigt die Kosten.",
+          "target": 1,
+          "feedback": "Abwägung von Kriterien."
+        },
+        {
+          "text": "Teilchenbeschleuniger werden in der Krebstherapie eingesetzt.",
+          "target": 0,
+          "feedback": "Prüfbare Anwendung."
+        },
+        {
+          "text": "Das Geld wäre in der Klimaforschung besser angelegt.",
+          "target": 1,
+          "feedback": "Eine Wertung zwischen Alternativen."
+        },
+        {
+          "text": "Am CERN arbeiten Menschen aus vielen Ländern zusammen.",
+          "target": 0,
+          "feedback": "Überprüfbar."
+        }
+      ],
+      "conclusion": "Gute Urteile trennen prüfbare Fakten von der eigenen Gewichtung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Führe mit den vier Kriterien Erkenntnis, Anwendungen, Kosten und Ausbildung eine Nutzwertanalyse für den Bau eines neuen Großbeschleunigers durch und formuliere einen Standpunkt.",
+        "hints": [
+          "Lege zuerst Gewichte fest und begründe sie.",
+          "Vergleiche mindestens zwei Alternativen."
+        ],
+        "model": "Gewichte: Erkenntnis 3, Anwendungen 2, Kosten 2, Ausbildung 1. Bewertungen (1 bis 5) für den Großbeschleuniger: 5, 4, 1, 5; für kleinere Experimente an Hochschulen: 3, 3, 4, 4. Nutzwert: (15 + 8 + 2 + 5) / 8 = 3,75 gegenüber (9 + 6 + 8 + 4) / 8 = 3,38. Mit meiner Gewichtung spricht mehr für den Großbeschleuniger. Wer Kosten mit 3 gewichtet, kommt näher an einen Gleichstand; ich fordere deshalb eine sorgfältige Kostenkontrolle.",
+        "criteria": [
+          "Gewichte begründet festgelegt",
+          "Nutzwerte nachvollziehbar berechnet",
+          "Standpunkt mit Bezug auf Gewichtung und Gegenposition"
+        ]
+      },
+      "2": {
+        "prompt": "In einer Diskussion sagt jemand: „Grundlagenforschung bringt nichts, solange es Armut gibt.“ Entgegne mit einer strukturierten Argumentation.",
+        "hints": [
+          "Welche Annahme steckt in der Aussage?",
+          "Welche Beispiele zeigen den langfristigen Nutzen?"
+        ],
+        "model": "Die Aussage nimmt an, dass Mittel entweder in Forschung oder in Armutsbekämpfung fließen und Forschung keinen Nutzen hat. Grundlagenforschung ist aber oft Voraussetzung späterer Anwendungen: Quantenphysik führte zu Transistoren und Lasern, Beschleunigerphysik zur Strahlentherapie, das CERN zum World Wide Web. Zudem ist der Anteil der Forschungsausgaben am Staatshaushalt klein, die Zahl recherchiere ich mit Quelle. Beide Ziele schließen sich nicht aus; eine Gesellschaft kann sie gleichzeitig verfolgen und muss die Gewichtung offen aushandeln.",
+        "criteria": [
+          "Verborgene Annahme benannt",
+          "Belegte Beispiele für langfristigen Nutzen genannt",
+          "Abgewogenes Fazit ohne Abwertung der Gegenposition"
+        ]
+      }
+    },
+    "model": "research"
+  },
+  {
+    "id": "st-roentgenstruktur",
+    "lb": 3,
+    "title": "Strukturuntersuchung mit Röntgenstrahlung und Synchrotronstrahlung",
+    "period": "Ph13 · Lernbereich 3 · Strukturuntersuchungen zum Aufbau der Materie · nur eA",
+    "intro": "Wie liest man aus Röntgenbildern Kristallstrukturen und Elemente ab, und warum baut man dafür riesige Ringbeschleuniger?",
+    "tracks": [
+      "eA"
+    ],
+    "paragraphs": [
+      "Röntgenstrahlung hat Wellenlängen im Bereich der Atomabstände und eignet sich deshalb für drei Verfahren. Interferenz: Beim Laue-Verfahren durchstrahlt man einen Einkristall mit vielen Wellenlängen, beim Debye-Scherrer-Verfahren ein feines Pulver mit einer Wellenlänge; nach der Bragg-Bedingung 2 · d · sin ϑ = k · λ entstehen Punkte oder Ringe, aus deren Winkeln die Netzebenenabstände und damit die Gitterstruktur folgen. Fluoreszenz: Röntgenstrahlung schlägt innere Elektronen der Probe heraus, und die Atome senden ihre charakteristischen Linien aus. Röntgenspektralanalyse: Aus diesen Linien, etwa über das Moseley-Gesetz, bestimmt man, welche Elemente in welcher Menge vorhanden sind.",
+      "Eine gute Röntgenquelle für die Strukturforschung muss sehr intensiv und stark gebündelt sein, damit auch winzige Proben wie Proteinkristalle genug Signal liefern, und sie sollte eine frei wählbare Wellenlänge haben. Eine Röntgenröhre liefert nur ein breites Bremsspektrum und wenige Linien. Synchrotronstrahlung erfüllt die Anforderungen: In einem Speicherring kreisen Elektronen fast mit Lichtgeschwindigkeit; in Ablenkmagneten und in Undulatoren, Reihen abwechselnd gepolter Magnete, werden sie beschleunigt und senden dabei einen extrem hellen, eng gebündelten Röntgenstrahl aus, aus dem man mit Kristallmonochromatoren die gewünschte Wellenlänge auswählt. Anlagen wie PETRA III am DESY in Hamburg dienen so der Material-, Bio- und Medizinforschung.",
+      "Beispiel: Kupfer-K_α-Strahlung mit λ = 154 pm wird an Kochsalz unter dem Glanzwinkel ϑ = 15,8° in erster Ordnung reflektiert. Der Netzebenenabstand beträgt d = λ / (2 · sin ϑ) = 154 pm / (2 · 0,272) = 283 pm, passend zum halben Würfelabstand der Kochsalzstruktur. Mit Molybdän-K_α (71 pm) erschiene derselbe Reflex schon unter 7,2°."
+    ],
+    "takeaway": "Röntgeninterferenz liefert Netzebenenabstände (2 · d · sin ϑ = k · λ), Fluoreszenz und Spektralanalyse liefern die Elemente. Synchrotronstrahlung ist intensiv, gebündelt und in der Wellenlänge wählbar und erfüllt so die Anforderungen der Strukturforschung.",
+    "formulas": [
+      "2 · d · sin ϑ = k · λ",
+      "Ablenkung um 2ϑ, Ringradius r = D · tan(2ϑ)",
+      "Fluoreszenz: charakteristische Linien der Probe"
+    ],
+    "sourceIds": [
+      "lp-ea",
+      "desy-petra",
+      "up-xray",
+      "os-xray"
+    ],
+    "quiz": {
+      "question": "Warum eignet sich Synchrotronstrahlung besser für die Strukturuntersuchung kleiner Proteinkristalle als eine Röntgenröhre?",
+      "answer": "Sie ist um viele Größenordnungen heller, eng gebündelt und in der Wellenlänge wählbar.",
+      "wrong": [
+        "Sie besteht aus Elektronen, die tiefer in die Probe eindringen.",
+        "Sie hat eine größere Wellenlänge, die besser zu Proteinen passt."
+      ],
+      "explanation": "Kleine Proben streuen nur wenig; man braucht deshalb eine sehr intensive, gebündelte Quelle mit passender Wellenlänge."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Welches Verfahren liefert die Information?",
+      "instruction": "Ordne die gesuchte Information dem Röntgenverfahren zu.",
+      "categories": [
+        "Interferenz (Beugung)",
+        "Fluoreszenz und Spektralanalyse"
+      ],
+      "entries": [
+        {
+          "text": "Abstand der Netzebenen in einem Metallpulver",
+          "target": 0,
+          "feedback": "Bragg-Bedingung."
+        },
+        {
+          "text": "Bleigehalt in einer Farbschicht eines Gemäldes",
+          "target": 1,
+          "feedback": "Charakteristische Linien von Blei."
+        },
+        {
+          "text": "Struktur eines Proteinkristalls",
+          "target": 0,
+          "feedback": "Beugungsbild des Kristalls."
+        },
+        {
+          "text": "Nachweis von Eisen in einem Bodenprobenpulver",
+          "target": 1,
+          "feedback": "Eisenlinien im Fluoreszenzspektrum."
+        },
+        {
+          "text": "Gitterkonstante eines Halbleiterkristalls",
+          "target": 0,
+          "feedback": "Beugungswinkel ergeben d."
+        }
+      ],
+      "conclusion": "Beugungswinkel verraten die Anordnung, Linienenergien die Art der Atome."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Präsentiere die Möglichkeiten der Strukturuntersuchung mit Röntgenstrahlung in einer übersichtlichen Darstellung (z. B. Tabelle) mit Verfahren, physikalischem Prinzip und Anwendungsbeispiel.",
+        "hints": [
+          "Denke an Laue, Debye-Scherrer, Fluoreszenz und Spektralanalyse.",
+          "Nenne für jedes Verfahren eine Anwendung."
+        ],
+        "model": "Laue-Verfahren: Interferenz eines kontinuierlichen Spektrums am Einkristall, Symmetrie und Ausrichtung von Kristallen. Debye-Scherrer: Interferenz monochromatischer Strahlung am Pulver, Ringe liefern Netzebenenabstände, Identifizierung von Materialien. Röntgenfluoreszenz: Anregung innerer Elektronen, charakteristische Linien, zerstörungsfreie Analyse von Kunstwerken. Röntgenspektralanalyse: Auswertung der Linienenergien und -intensitäten, Bestimmung der Zusammensetzung von Legierungen.",
+        "criteria": [
+          "Mindestens drei Verfahren mit Prinzip genannt",
+          "Passende Anwendungen zugeordnet",
+          "Übersichtliche, geeignete Darstellungsform gewählt"
+        ]
+      },
+      "2": {
+        "prompt": "Formuliere die Anforderungen an eine Röntgenquelle für die Strukturbiologie und erläutere, wie ein Speicherring mit Undulatoren sie erfüllt.",
+        "hints": [
+          "Welche Eigenschaften braucht eine Messung an winzigen Kristallen?",
+          "Was geschieht mit Elektronen in einem Undulator?"
+        ],
+        "model": "Anforderungen: sehr hohe Intensität auf kleiner Fläche, geringe Divergenz des Strahls, wählbare Wellenlänge, möglichst kurze Pulse für zeitaufgelöste Messungen. Im Speicherring kreisen Elektronen mit nahezu c. Im Undulator zwingen abwechselnd gepolte Magnete sie auf eine Wellenbahn; bei jeder Richtungsänderung strahlen sie, und die Beiträge überlagern sich konstruktiv zu einem sehr hellen, eng gebündelten Strahl. Ein Kristallmonochromator wählt danach die passende Wellenlänge aus.",
+        "criteria": [
+          "Mindestens drei Anforderungen genannt",
+          "Erzeugung der Synchrotronstrahlung im Undulator erklärt",
+          "Zuordnung von Eigenschaft und Anforderung gezogen"
+        ]
+      }
+    },
+    "model": "xrd",
+    "calculation": "xrd"
+  }
+]
