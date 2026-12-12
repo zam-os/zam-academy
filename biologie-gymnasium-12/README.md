@@ -29,6 +29,6 @@ Extract `release/ZAM-Academy-Biologie-12-Gymnasium-offline.zip` and open the HTM
 
 [`cell.json`](cell.json) has 58 lesson atoms and 174 cards (three per lesson) with real ULIDs. Atoms of the 17 eA lessons bind `track: "eA"`; shared atoms bind no track, and no shared atom depends on an eA atom. The [coverage matrix](coverage.json) maps all 58 gA and 68 eA Kompetenzerwartungen verbatim.
 
-[`replaces-de-by.json`](replaces-de-by.json) is a proposal (`"status": "proposal-only"`, `"approved": null`) for the 16 items of four legacy cells: 7 A, 0 B, 9 C. The cell declares no `replaces` and no `retired_items` until Thomas approves. See the [curriculum and legacy comparison](../docs/biologie-gymnasium-12-coverage.md).
+[`replaces-de-by.json`](replaces-de-by.json) maps the 16 items of four legacy cells: 7 A, 0 B, 9 C. Thomas approved it on 2026-12-12 ("Mapping approved", in the Claude Code session for PR #334). The seven A successors declare `replaces`; the nine C items stay active, and nothing is retired. [`scripts/validate-migration.mjs`](scripts/validate-migration.mjs) checks the transfer. See the [curriculum and legacy comparison](../docs/biologie-gymnasium-12-coverage.md).
 
 The package version is 0.0: teacher review and teacher videos are open.

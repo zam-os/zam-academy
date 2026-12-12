@@ -887,6 +887,9 @@
         {
           "id": "01M9MGE0VMBCHZSBKE4Z6RBCGF",
           "slug": "b12-alternatives-spleissen-proteinvielfalt",
+          "replaces": [
+            "01K8GCE0000000000000000J03"
+          ],
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 2,
@@ -1563,6 +1566,9 @@
         {
           "id": "01M9MGE0VN2XZSNRDFXD1DHJ6D",
           "slug": "b12-replikation-pcr-polymerase-3-oh",
+          "replaces": [
+            "01K8GCE0000000000000000J01"
+          ],
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 2,
@@ -1581,6 +1587,9 @@
         {
           "id": "01M9MGE0VN2XZSNRDFXD1DHJ6E",
           "slug": "b12-replikation-pcr-temperaturschritte",
+          "replaces": [
+            "01K8GCF0000000000000000J01"
+          ],
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 2,
@@ -2237,6 +2246,9 @@
         {
           "id": "01M9MGE0VN2XZSNRDFXD1DHJ7D",
           "slug": "b12-crispr-leit-rna",
+          "replaces": [
+            "01K8GCF0000000000000000J03"
+          ],
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 2,
@@ -3671,6 +3683,9 @@
         {
           "id": "01M9MGE0VN2XZSNRDFXD1DHJ9H",
           "slug": "b12-evolution-mensch-bipedie",
+          "replaces": [
+            "01K8GDD0000000000000000J03"
+          ],
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 2,
@@ -3923,6 +3938,9 @@
         {
           "id": "01M9MGE0VN2XZSNRDFXD1DHJ9X",
           "slug": "b12-selektionsformen-disruptiv",
+          "replaces": [
+            "01K8GDD0000000000000000J01"
+          ],
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 2,
@@ -4513,6 +4531,9 @@
         {
           "id": "01M9MGE0VN2XZSNRDFXD1DHJAS",
           "slug": "b12-kooperation-altruismus-hamilton-regel",
+          "replaces": [
+            "01K8GDE0000000000000000J01"
+          ],
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 2,

@@ -88,38 +88,34 @@ Neighbouring grades: B9 introduces DNA, protein biosynthesis and Mendel (lessons
 
 [`cell.json`](../biologie-gymnasium-12/cell.json) (`zam-academy:biologie-gymnasium-12`, version `2026.12.1`): 58 atoms and 174 cards, three per lesson (two `tier1_fast` with a binary `fast_check`, one `tier2_synthesis` with a sample solution), 232 unique ULIDs. The 41 shared atoms bind `lehrplanplus-bayern` grade 12 biology without a track; the 17 eA atoms bind `track: "eA"`. Prerequisites follow the learning path; a shared atom never depends on an eA atom. The Hamilton rule card carries its formula as `concept_segments` with TeX and German speech. `node scripts/validate-cells.mjs biologie-gymnasium-12` with zam-core 0.54.0 installs the cell without findings.
 
-## 4. Legacy `de-by` cards (proposal only)
+## 4. Legacy `de-by` cards (approved)
 
 ZAM holds four legacy cells on these topics, snapshotted byte-exact from `zam-os/zam` at commit `215ee0dc470436bc38286b52fad5e5f8630db8d4`. Two are named Grade 12, two Grade 13 (old G8 plan); in the G9 LehrplanPLUS, evolution and behavioural ecology moved to Grade 12, while ecology and biodiversity are taught in B13 LB 4. The Grade 11 cells on neurobiology and metabolism belong to B13 and are not claimed. No other Academy package maps these four cells.
 
-[`replaces-de-by.json`](../biologie-gymnasium-12/replaces-de-by.json) is `proposal-only` with `approved: null`: **7 A, 0 B, 9 C**. The cell ships without `replaces` and `retired_items`; nothing moves until Thomas approves.
+[`replaces-de-by.json`](../biologie-gymnasium-12/replaces-de-by.json): **7 A, 0 B, 9 C**. Thomas approved the mapping on 2026-12-12 with the words "Mapping approved" in the Claude Code desktop session for PR #334, answering whether he approves it as proposed. That covers the two A rows whose successors are eA atoms (alternative splicing, bipedalism), mapping the two Grade 13 cells here, and keeping the biodiversity items active for a later Biologie 13 package.
 
-| Legacy cell | Item | Category | Action | Proposed successor |
+The seven A successors declare `replaces` with the first publication; the nine C items stay active and nothing is retired. [`validate-migration.mjs`](../biologie-gymnasium-12/scripts/validate-migration.mjs), registered as `cellChecks` in `scripts/package-ci.json`, installs the old cells in disposable libraries and checks that the seven histories move with every card and review field unchanged, the old ids leave active reviews, repeated installs change nothing, upgrades from a cell without `replaces` work, and a learner holding cards on both ids of any pair makes the install refuse and roll back.
+
+| Legacy cell | Item | Category | Action | Successor |
 | --- | --- | --- | --- | --- |
-| Gentechnik 12 (`GCF`) | `J01` | **A** | `propose-replace-after-approval` | `b12-replikation-pcr-temperaturschritte` |
+| Gentechnik 12 (`GCF`) | `J01` | **A** | `replace` | `b12-replikation-pcr-temperaturschritte` |
 | Gentechnik 12 (`GCF`) | `J02` | **C** | `keep-active` | — |
-| Gentechnik 12 (`GCF`) | `J03` | **A** | `propose-replace-after-approval` | `b12-crispr-leit-rna` |
+| Gentechnik 12 (`GCF`) | `J03` | **A** | `replace` | `b12-crispr-leit-rna` |
 | Gentechnik 12 (`GCF`) | `J04` | **C** | `keep-active` | — |
-| Molekulargenetik 12 (`GCE`) | `J01` | **A** | `propose-replace-after-approval` | `b12-replikation-pcr-polymerase-3-oh` |
+| Molekulargenetik 12 (`GCE`) | `J01` | **A** | `replace` | `b12-replikation-pcr-polymerase-3-oh` |
 | Molekulargenetik 12 (`GCE`) | `J02` | **C** | `keep-active` | — |
-| Molekulargenetik 12 (`GCE`) | `J03` | **A** | `propose-replace-after-approval` | `b12-alternatives-spleissen-proteinvielfalt` |
+| Molekulargenetik 12 (`GCE`) | `J03` | **A** | `replace` | `b12-alternatives-spleissen-proteinvielfalt` |
 | Molekulargenetik 12 (`GCE`) | `J04` | **C** | `keep-active` | — |
-| Evolution 13 (`GDD`) | `J01` | **A** | `propose-replace-after-approval` | `b12-selektionsformen-disruptiv` |
+| Evolution 13 (`GDD`) | `J01` | **A** | `replace` | `b12-selektionsformen-disruptiv` |
 | Evolution 13 (`GDD`) | `J02` | **C** | `keep-active` | — |
-| Evolution 13 (`GDD`) | `J03` | **A** | `propose-replace-after-approval` | `b12-evolution-mensch-bipedie` |
+| Evolution 13 (`GDD`) | `J03` | **A** | `replace` | `b12-evolution-mensch-bipedie` |
 | Evolution 13 (`GDD`) | `J04` | **C** | `keep-active` | — |
-| Verhalten/Ökologie 13 (`GDE`) | `J01` | **A** | `propose-replace-after-approval` | `b12-kooperation-altruismus-hamilton-regel` |
+| Verhalten/Ökologie 13 (`GDE`) | `J01` | **A** | `replace` | `b12-kooperation-altruismus-hamilton-regel` |
 | Verhalten/Ökologie 13 (`GDE`) | `J02` | **C** | `keep-active` | — |
 | Verhalten/Ökologie 13 (`GDE`) | `J03` | **C** | `keep-active` | — |
 | Verhalten/Ökologie 13 (`GDE`) | `J04` | **C** | `keep-active` | — |
 
 The nine C rows are multi-part synthesis prompts spread over several lessons (no single successor can carry them whole) or biodiversity items that belong to B13.
-
-Open questions for Thomas:
-
-1. Two A rows (`GCE…J03` alternative splicing, `GDD…J03` bipedalism) point to eA-only atoms. Should histories of gA learners move onto eA cards, or should these two stay C?
-2. Should the two Grade 13 cells on evolution and behavioural ecology be mapped here at all, given that the G9 LehrplanPLUS teaches their topics in Grade 12?
-3. Biodiversity items `GDE…J03` and `J04` stay active for a later Biologie 13 package. Agreed?
 
 ## 5. Verification
 
@@ -131,4 +127,5 @@ cd ..
 node --test scripts/*.test.mjs
 node scripts/package-version.mjs check origin/main
 ZAM_CORE=<file URL of zam-core 0.54.0 dist/index.js> node scripts/validate-cells.mjs biologie-gymnasium-12
+ZAM_CORE=<file URL of zam-core 0.54.0 dist/index.js> node biologie-gymnasium-12/scripts/validate-migration.mjs
 ```

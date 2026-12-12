@@ -283,7 +283,6 @@ describe("ZAM cell", () => {
         expect(item.source_link).toBe(lessonLink(lesson.id));
         expect(item.slug.startsWith(`${lesson.id}-`)).toBe(true);
         expect(item).not.toHaveProperty("choice_distractors");
-        expect(item).not.toHaveProperty("replaces");
         if (item.tier === "tier1_fast") {
           expect(item.fast_check?.options).toHaveLength(2);
           expect(item.fast_check?.correct_index).toBe(0);
@@ -299,17 +298,25 @@ describe("ZAM cell", () => {
   });
 });
 
-describe("legacy de-by mapping proposal", () => {
+describe("approved legacy de-by mapping", () => {
   const legacy = [gentechnik, molekular, evolution, verhalten];
   const oldIds = legacy.flatMap((tile) =>
     tile.atoms.flatMap((atom) => atom.practice_items.map((item) => item.id)),
   );
 
-  it("stays a proposal without approval, replaces or retirements", () => {
-    expect(mapping.status).toBe("proposal-only");
-    expect(mapping.approved).toBeNull();
+  it("records Thomas's approval and transfers exactly the seven A rows", () => {
+    expect(mapping.status).toBe("approved");
+    expect(mapping.approved).toBe("2026-12-12");
+    expect(mapping.source).toContain("Mapping approved");
     expect(mapping.sources.map((source) => source.tile_id)).toEqual(legacy.map((tile) => tile.tile_id));
-    expect(items.flatMap((item) => item.replaces ?? [])).toEqual([]);
+    const transfers = items.flatMap((item) => (item.replaces ?? []).map((oldId) => [oldId, item.slug]));
+    expect(transfers.sort()).toEqual(
+      mapping.rows
+        .filter((row) => row.category === "A")
+        .map((row) => [row.de_by_id, row.academy_slug])
+        .sort(),
+    );
+    expect(items.filter((item) => item.replaces).every((item) => item.replaces!.length === 1)).toBe(true);
   });
 
   it("maps every old item exactly once and names existing successors", () => {
@@ -323,7 +330,7 @@ describe("legacy de-by mapping proposal", () => {
         expect(row.action).toBe("keep-active");
         expect(row.academy_slug).toBeNull();
       } else {
-        expect(row.action).toBe("propose-replace-after-approval");
+        expect(row.action).toBe("replace");
         expect(items.filter((item) => item.slug === row.academy_slug)).toHaveLength(1);
       }
     }
