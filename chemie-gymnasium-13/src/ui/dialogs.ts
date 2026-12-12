@@ -47,7 +47,7 @@ export function showZamDialog(): void {
       <div class="phase-row">
         <div class="phase-box">
           <strong>1. Hier üben</strong>
-          <p>Untersuche Quantenzahlen, Orbitale, Analytik, Aromaten, Reaktionskinetik, Gleichgewichte und Redoxenergetik im Modell und löse Aufgaben auf beiden Niveaus.</p>
+          <p>Erkunde Farbigkeit, Säure-Base-Gleichgewichte, Makromoleküle und Nachhaltigkeit. Auf erhöhtem Niveau untersuchst du auch Farbstoffsynthesen, Chiralität und Elektrolyse.</p>
         </div>
         <div class="phase-arrow" aria-hidden="true">➔</div>
         <div class="phase-box is-zam">

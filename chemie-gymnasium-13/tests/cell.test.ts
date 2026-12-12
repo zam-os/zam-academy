@@ -4,14 +4,13 @@ import cell from "../cell.json";
 import coverage from "../coverage.json";
 import mapping from "../replaces-de-by.json";
 import contract from "./fixtures/public-contract.json";
-import legacySaeureBase from "./fixtures/de-by-gymnasium-12-chemie-saeure-base-gleichgewichte-ph-wert-titration-puffer-kvt.json";
 import { ALL_LESSONS } from "../src/curriculum";
 import { lessonLink, ZAM_CELL_ID } from "../src/zam/zam-link";
 
 const cards = cell.atoms.flatMap((atom) => atom.practice_items);
 const idPattern = /^[0-7][0-9A-HJKMNP-TV-Z]{25}$/;
 
-describe("Published cell contract and proposal-only legacy mapping", () => {
+describe("Published cell contract and legacy mapping", () => {
   it("pins lesson links, atom ULIDs and all 82 practice item ULIDs and slugs", () => {
     expect(cell.tile_id).toBe(ZAM_CELL_ID);
     expect(cell.atoms).toHaveLength(ALL_LESSONS.length);
@@ -82,17 +81,18 @@ describe("Published cell contract and proposal-only legacy mapping", () => {
     }
   });
 
-  it("keeps all eight legacy histories active without automatic transfer", () => {
-    const ids = [dyes, legacySaeureBase].flatMap((tile) =>
-      tile.atoms.flatMap((atom) => atom.practice_items.map((item) => item.id)),
-    );
+  it("keeps all four dye histories active without automatic transfer", () => {
+    const ids = dyes.atoms.flatMap((atom) => atom.practice_items.map((item) => item.id));
+    expect(mapping.sources.map((source) => source.tile_id)).toEqual([dyes.tile_id]);
     expect(mapping.rows.map((row) => row.de_by_id).sort()).toEqual(ids.sort());
-    expect(new Set(ids).size).toBe(8);
-    expect(mapping.status).toBe("proposal-only");
-    expect(mapping.approved).toBeNull();
+    expect(new Set(ids).size).toBe(4);
+    expect(mapping.status).toBe("approved");
+    expect(mapping.approved).toBe("2026-12-12");
+    expect(mapping.source).toContain("Thomas");
     expect(cell).not.toHaveProperty("retired_items");
     for (const item of cards) expect(item).not.toHaveProperty("replaces");
     for (const row of mapping.rows) {
+      expect(row.category).toBe("C");
       expect(row.action).toBe("keep-active");
       expect(row.reason.length).toBeGreaterThan(30);
     }

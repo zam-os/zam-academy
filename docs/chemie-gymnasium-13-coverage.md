@@ -16,4 +16,6 @@ Rows marked `supported` require additional work. Learners still need supervised 
 
 ## Previous cards
 
-[Chemistry 12](../chemie-gymnasium-12/replaces-de-by.json) already owns the grade 13 complex chemistry review, including the approved chelate transfer. Its grade 12 acid/base entries remained active because the current curriculum places them in grade 13. The [proposal](../chemie-gymnasium-13/replaces-de-by.json) checks that adjacent-grade set alongside the grade 13 dye set. All eight old items remain active. Their prompts differ in scope, direction or required derivation. No automatic transfer or retirement is requested. Any future change to ownership or history requires a separate decision from Thomas.
+[Chemistry 12](../chemie-gymnasium-12/replaces-de-by.json) retains ownership of the complex chemistry and acid/base sets under its approved mapping. The acid/base material now belongs to the grade 13 syllabus. Its four older cards remain active under grade 12 to avoid duplicate ownership.
+
+The [grade 13 mapping](../chemie-gymnasium-13/replaces-de-by.json) records Thomas’s approval on 2026-12-12. Its four dye items remain active (category C). The new prompts differ in scope, direction or required derivation, so no learner history moves and no card is retired.

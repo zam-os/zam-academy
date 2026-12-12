@@ -302,7 +302,7 @@ class ChemieApp {
           STAGES.some((stage) => stage.lessons.some((lesson) => !relevant.has(lesson.id)))
             ? `<details class="optional-lessons">
                 <summary>Vertiefungen im erhöhten Anforderungsniveau (eA)</summary>
-                <p class="muted">Diese zwölf Vertiefungslektionen gehören zum erhöhten Anforderungsniveau (eA) und lassen sich hier nachschlagen.</p>
+                <p class="muted">Hier kannst du die ${ALL_LESSONS.length - relevant.size} zusätzlichen Lektionen des erhöhten Niveaus nachschlagen.</p>
                 ${STAGES.filter((stage) => stage.lessons.some((lesson) => !relevant.has(lesson.id)))
                   .map((stage) =>
                     this.renderStageCard(
