@@ -1,0 +1,271 @@
+[
+  {
+    "id": "in-fluss",
+    "stages": {
+      "T": "in"
+    },
+    "title": "Magnetischer Fluss, Steigung und Lenz",
+    "period": "Ph12 LB 4 (T) · Elektromagnetische Induktion",
+    "intro": "Lies die Induktionsspannung an der Steigung eines Flussdiagramms ab.",
+    "paragraphs": [
+      "Der Fluss durch eine ebene Windung im homogenen Feld ist Φ = BA cos α. α ist der Winkel zwischen B und dem Flächennormalenvektor. Bei N gleich durchsetzten Windungen ist die induzierte Spannung −N mal die zeitliche Ableitung von Φ.",
+      "Eine waagerechte Stelle im Flussdiagramm ergibt null Spannung. Bei linearer Änderung ist die Induktionsspannung konstant. Lenz erklärt das Vorzeichen: Ein induzierter Strom erzeugt ein Feld, das der Flussänderung entgegenwirkt.",
+      "Bei fester Orientierung und festem B genügt die Flächenänderung. Bei fester Fläche und Orientierung genügt die Änderung von B.",
+      "Beispiel. Steigt der Fluss pro Windung in 0,10 s linear um 3 mWb, entstehen an einer Spule mit 50 Windungen −1,5 V relativ zur gewählten Orientierung."
+    ],
+    "takeaway": "Die Spannung hängt von der Änderungsrate des Flusses ab.",
+    "formulas": [
+      "Φ = BA cos α",
+      "Uᵢ = −N dΦ/dt",
+      "Uᵢ = −N B dA/dt bei konstantem B und α = 0"
+    ],
+    "sourceIds": [
+      "lp-in"
+    ],
+    "quiz": {
+      "question": "Was zeigt ein konstantes, von null verschiedenes Φ an?",
+      "answer": "Keine Induktionsspannung.",
+      "wrong": [
+        "Eine konstante Induktionsspannung ungleich null.",
+        "Eine maximale Induktionsspannung."
+      ],
+      "explanation": "Die Steigung von Φ(t) ist null."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Induktion oder Keine Induktion?",
+      "instruction": "Ordne die Beobachtungen zu und prüfe deine Begründung.",
+      "categories": [
+        "Induktion",
+        "Keine Induktion"
+      ],
+      "entries": [
+        {
+          "text": "Die Windung taucht in ein konstantes Magnetfeld ein",
+          "target": 0,
+          "feedback": "Die durchsetzte Fläche wächst."
+        },
+        {
+          "text": "Eine Windung ruht im unveränderten Magnetfeld",
+          "target": 1,
+          "feedback": "Der Fluss ist zeitlich konstant."
+        },
+        {
+          "text": "Die Feldstärke wächst in einer ruhenden Windung",
+          "target": 0,
+          "feedback": "Der Fluss ändert sich."
+        }
+      ],
+      "conclusion": "Die Spannung hängt von der Änderungsrate des Flusses ab."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche im Modell t = 0,5 s mit t = 1,5 s. Gib die beiden Spannungen an und erkläre, was die Flusskurve über sie verrät.",
+        "hints": [
+          "Vergleiche die Steigungen der beiden Abschnitte.",
+          "Denke an das Minuszeichen in Uᵢ = −N dΦ/dt."
+        ],
+        "model": "Bei 0,5 s steigt der Fluss, daher zeigt das Modell −0,20 V. Bei 1,5 s ist die Flusskurve waagerecht und die Spannung null.",
+        "criteria": [
+          "−0,20 V am ersten Zeitpunkt",
+          "0 V am zweiten Zeitpunkt",
+          "Vorzeichen und Nullwert über die Flusssteigung erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "In einem Flussdiagramm folgt auf eine steile steigende Gerade eine waagerechte und dann eine flach fallende Gerade. Skizziere die drei Spannungsabschnitte.",
+        "hints": [
+          "Lies Vorzeichen und Betrag der Steigung getrennt ab.",
+          "Überprüfe, welche Größen sich gegenüber dem Beispiel verändert haben."
+        ],
+        "model": "Zuerst ist Uᵢ konstant negativ, dann null und zuletzt konstant positiv mit geringerem Betrag. Das folgt aus der negativen Steigung mal N.",
+        "criteria": [
+          "Negatives erstes Plateau",
+          "Nullspannung",
+          "Kleineres positives Plateau"
+        ]
+      }
+    },
+    "model": "in-fluss",
+    "calculation": "in-fluss"
+  },
+  {
+    "id": "in-generator",
+    "stages": {
+      "T": "in"
+    },
+    "title": "Generator und Gleichrichtung",
+    "period": "Ph12 LB 4 (T) · Elektromagnetische Induktion",
+    "intro": "Vergleiche Fluss, Wechselspannung und pulsierende Gleichspannung.",
+    "paragraphs": [
+      "Dreht sich eine Leiterschleife im homogenen Feld, ist Φ(t) = BA cos(ωt). Der Fluss ist maximal, wenn die Flächennormale parallel zu B steht. Dann ist die Ableitung null. Die Ableitung liefert eine sinusförmige Wechselspannung.",
+      "Schleifringe erhalten die wechselnde Polarität der rotierenden Spule an den Klemmen. Ein Kommutator kehrt den Anschluss bei jeder halben Drehung um und liefert idealisiert eine pulsierende Gleichspannung. Eine Diodenbrücke kann die negative Halbwelle ebenfalls umklappen.",
+      "Beispiel. Bei N = 100, B = 0,2 T, A = 0,01 m² und f = 5 Hz beträgt der Scheitelwert rund 6,28 V."
+    ],
+    "takeaway": "Bei gleicher Spule wächst die Spannungsspitze linear mit der Drehfrequenz.",
+    "formulas": [
+      "Φ = BA cos(ωt)",
+      "Uᵢ = NBAω sin(ωt)",
+      "Û = NBAω"
+    ],
+    "sourceIds": [
+      "lp-in"
+    ],
+    "quiz": {
+      "question": "Wann ist die Generatorspannung bei sinusförmigem Fluss betragsmäßig maximal?",
+      "answer": "Beim Nulldurchgang des Flusses.",
+      "wrong": [
+        "Beim positiven Maximum des Flusses.",
+        "Beim negativen Maximum des Flusses."
+      ],
+      "explanation": "Am Nulldurchgang ändert sich der Fluss am schnellsten."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Wechselspannung oder Pulsierende Gleichspannung?",
+      "instruction": "Ordne die Beobachtungen zu und prüfe deine Begründung.",
+      "categories": [
+        "Wechselspannung",
+        "Pulsierende Gleichspannung"
+      ],
+      "entries": [
+        {
+          "text": "Schleifringe ohne Gleichrichter",
+          "target": 0,
+          "feedback": "Die Polarität bleibt an die Spule gekoppelt."
+        },
+        {
+          "text": "Negative Halbwelle wird umgeklappt",
+          "target": 1,
+          "feedback": "Die Polarität am Ausgang bleibt gleich."
+        },
+        {
+          "text": "Zwei Vorzeichen pro Umdrehung der einfachen Spule",
+          "target": 0,
+          "feedback": "Die Ableitung des Flusses wechselt das Vorzeichen."
+        }
+      ],
+      "conclusion": "Bei gleicher Spule wächst die Spannungsspitze linear mit der Drehfrequenz."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle den Generator auf 2 Hz. Beschreibe, was in der negativen Halbwelle mit der gleichgerichteten Kurve geschieht und wo beide Kurven gleichzeitig null sind.",
+        "hints": [
+          "Vergleiche die Linien an einem negativen Spitzenwert.",
+          "Verfolge ihren Verlauf an der Nulllinie."
+        ],
+        "model": "Die Vollweggleichrichtung spiegelt die negative Halbwelle nach oben. Der Betrag bleibt gleich. Beide Kurven schneiden die Nullachse an denselben Stellen, denn der Betrag von null bleibt null.",
+        "criteria": [
+          "Negative Halbwelle wird nach oben gespiegelt",
+          "Betrag bleibt gleich",
+          "Gemeinsame Nulldurchgänge"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Generator dreht bei gleicher Spule doppelt so schnell. Was ändert sich an Frequenz und Scheitelwert?",
+        "hints": [
+          "Vergleiche die Umlaufzeit und die Steigung des Flusses.",
+          "Überprüfe, welche Größen sich gegenüber dem Beispiel verändert haben."
+        ],
+        "model": "Beide verdoppeln sich. Die Spule braucht halb so lange pro Periode und das gleiche Flussintervall wird in kürzerer Zeit durchlaufen.",
+        "criteria": [
+          "Halbe Periodendauer",
+          "Doppelte Frequenz",
+          "Doppelter Scheitelwert"
+        ]
+      }
+    },
+    "model": "in-generator",
+    "calculation": "in-generator"
+  },
+  {
+    "id": "in-spule",
+    "stages": {
+      "T": "in"
+    },
+    "title": "Selbstinduktion beim Schalten",
+    "period": "Ph12 LB 4 (T) · Elektromagnetische Induktion",
+    "intro": "Lies aus Stromkurve und Startsteigung reale Spulendaten ab.",
+    "paragraphs": [
+      "Beim Einschalten begrenzt die Selbstinduktion die Stromzunahme. Im Modell mit L und gesamtem Serienwiderstand R steigt I gegen U/R. Direkt nach dem Einschalten ist I = 0, also beträgt die Steigung U/L. Damit kannst du R aus dem Endwert und L aus der Startsteigung bestimmen.",
+      "Beim Ausschalten hält das Magnetfeld den Strom kurzfristig aufrecht. Ein sehr rascher Stromabfall verlangt eine hohe Gegenspannung, etwa für einen Zündfunken. Wo sie Bauteile schädigen würde, leitet eine passend beschaltete Freilaufdiode den Strom um.",
+      "Beispiel. Bei U = 6 V, I∞ = 0,3 A und Anfangssteigung 12 A/s ergeben sich R = 20 Ω und L = 0,5 H. Die gespeicherte Feldenergie beträgt 22,5 mJ."
+    ],
+    "takeaway": "Der Strom durch eine Spule ändert sich bei endlicher Spannung stetig.",
+    "formulas": [
+      "Uᵢ = −L dI/dt",
+      "L = U/(dI/dt)₀",
+      "R = U/I∞",
+      "E = LI²/2"
+    ],
+    "sourceIds": [
+      "lp-in"
+    ],
+    "quiz": {
+      "question": "Wann kann beim Abschalten die größte Spannung auftreten?",
+      "answer": "Wenn der Strom sehr schnell fällt.",
+      "wrong": [
+        "Wenn der Strom konstant bleibt.",
+        "Wenn L null ist."
+      ],
+      "explanation": "Die Selbstinduktionsspannung ist proportional zur Änderungsrate."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Einschalten oder Ausschalten?",
+      "instruction": "Ordne die Beobachtungen zu und prüfe deine Begründung.",
+      "categories": [
+        "Einschalten",
+        "Ausschalten"
+      ],
+      "entries": [
+        {
+          "text": "Anfangssteigung zusammen mit U liefert L",
+          "target": 0,
+          "feedback": "Anfangs fällt am Serienwiderstand noch keine Spannung ab."
+        },
+        {
+          "text": "Freilaufpfad kann hohen Spannungsspitzen vorbeugen",
+          "target": 1,
+          "feedback": "Der Strom kann über einen geschlossenen Pfad abnehmen."
+        },
+        {
+          "text": "Aus konstantem Endstrom wird R bestimmt",
+          "target": 0,
+          "feedback": "Die induktive Spannung ist dann null."
+        }
+      ],
+      "conclusion": "Der Strom durch eine Spule ändert sich bei endlicher Spannung stetig."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche im Modell 0,2 H und 0,6 H. Gib die Anfangssteigungen an und beschreibe, warum der Endstrom trotz des Unterschieds gleich bleibt.",
+        "hints": [
+          "Teile die 6 V durch L für die Anfangssteigung.",
+          "Prüfe, was dI/dt am Ende ist."
+        ],
+        "model": "Die Startsteigungen betragen 30 A/s und 10 A/s. Der stationäre Strom ist jeweils 0,3 A, weil bei konstantem Strom keine Selbstinduktionsspannung mehr entsteht und nur der Serienwiderstand zählt.",
+        "criteria": [
+          "30 A/s bei 0,2 H",
+          "10 A/s bei 0,6 H",
+          "Endstrom 0,3 A durch U und R bestimmt"
+        ]
+      },
+      "2": {
+        "prompt": "Zwei reale Spulen erreichen bei 12 V denselben Endstrom. Bei A steigt der Strom anfänglich langsamer. Vergleiche R und L.",
+        "hints": [
+          "Nutze Endwert und Anfangssteigung getrennt.",
+          "Überprüfe, welche Größen sich gegenüber dem Beispiel verändert haben."
+        ],
+        "model": "R ist wegen des gleichen Endstroms gleich. Die kleinere Startsteigung bei A bedeutet eine größere Induktivität.",
+        "criteria": [
+          "Gleicher Widerstand",
+          "Startsteigung U/L",
+          "A hat größeres L"
+        ]
+      }
+    },
+    "model": "in-spule",
+    "calculation": "in-spule"
+  }
+]

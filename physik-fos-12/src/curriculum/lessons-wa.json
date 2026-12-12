@@ -1,0 +1,538 @@
+[
+  {
+    "id": "wa-groessen",
+    "stages": {
+      "ABU": "wa"
+    },
+    "title": "Druck, Volumen, Temperatur und Wärme",
+    "period": "Ph12 LB 1 (ABU) · Wärme als Energieform",
+    "intro": "Unterscheide Zustandsgrößen eines Gases von übertragener Energie.",
+    "paragraphs": [
+      "Druck p ist senkrechte Kraft pro Fläche, Volumen V gibt den eingenommenen Raum an. Temperatur T charakterisiert den thermischen Zustand. Ein Temperaturunterschied von 1 °C entspricht 1 K, aber die absoluten Temperaturskalen haben verschiedene Nullpunkte.",
+      "Die innere Energie U gehört zum Zustand des Systems. Wärme Q ist Energieübertragung über eine Temperaturdifferenz. Sie bezeichnet einen Vorgang wie die Arbeitsübertragung.",
+      "Beispiel. 20 °C entsprechen 293,15 K. 2 l entsprechen 0,002 m³ und 105 kPa entsprechen 105.000 Pa."
+    ],
+    "takeaway": "In Gasgleichungen verwendest du absolute Temperaturen in Kelvin.",
+    "formulas": [
+      "p = F/A",
+      "T/K = ϑ/°C + 273,15",
+      "1 l = 10⁻³ m³",
+      "1 bar = 10⁵ Pa"
+    ],
+    "sourceIds": [
+      "lp-wa"
+    ],
+    "quiz": {
+      "question": "Welche Größe beschreibt einen Prozess?",
+      "answer": "Die übertragene Wärme Q.",
+      "wrong": [
+        "Die absolute Temperatur T.",
+        "Das Volumen V."
+      ],
+      "explanation": "Q bezeichnet Energie im Übergang zwischen Systemen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Zustandsgröße oder Prozessgröße?",
+      "instruction": "Ordne die Beobachtungen zu und prüfe deine Begründung.",
+      "categories": [
+        "Zustandsgröße",
+        "Prozessgröße"
+      ],
+      "entries": [
+        {
+          "text": "Volumen eines Gases im Kolben",
+          "target": 0,
+          "feedback": "Das Volumen gehört zum augenblicklichen Zustand."
+        },
+        {
+          "text": "Wärme, die durch die Wand strömt",
+          "target": 1,
+          "feedback": "Wärme wird während eines Vorgangs übertragen."
+        },
+        {
+          "text": "Innere Energie des Gases",
+          "target": 0,
+          "feedback": "U hängt vom Zustand ab."
+        }
+      ],
+      "conclusion": "In Gasgleichungen verwendest du absolute Temperaturen in Kelvin."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche im Modell 0 °C und 20 °C. Gib beide Temperaturen in Kelvin an und erkläre, warum die Differenz denselben Zahlenwert hat.",
+        "hints": [
+          "Lies die zwei Kelvintemperaturen am selben Schieber ab.",
+          "Subtrahiere die beiden Werte."
+        ],
+        "model": "Die Temperaturen entsprechen 273,15 K und 293,15 K. Der Abstand beträgt 20 K. Beide Temperaturen bekommen bei der Umrechnung denselben Zuschlag, der beim Subtrahieren wegfällt.",
+        "criteria": [
+          "273,15 K",
+          "293,15 K",
+          "20 K Differenz, gleicher Zuschlag kürzt sich heraus"
+        ]
+      },
+      "2": {
+        "prompt": "Zwei Luftproben liegen bei 20 °C und 40 °C. Eine Person behauptet, die zweite sei thermodynamisch doppelt so warm. Prüfe das Verhältnis.",
+        "hints": [
+          "Wandle beide absoluten Temperaturen um.",
+          "Überprüfe, welche Größen sich gegenüber dem Beispiel verändert haben."
+        ],
+        "model": "Die absoluten Temperaturen betragen 293,15 K und 313,15 K. Das Verhältnis ist rund 1,068. Für Verhältnisse ist der absolute Nullpunkt entscheidend.",
+        "criteria": [
+          "293,15 K",
+          "313,15 K",
+          "Verhältnis etwa 1,068"
+        ]
+      }
+    },
+    "model": "wa-groessen",
+    "calculation": "wa-groessen"
+  },
+  {
+    "id": "wa-mischung",
+    "stages": {
+      "ABU": "wa"
+    },
+    "title": "Mischtemperatur und Phasenwechsel",
+    "period": "Ph12 LB 1 (ABU) · Wärme als Energieform",
+    "intro": "Bilanziere Wärme für verschiedene Stoffe und für schmelzendes Eis.",
+    "paragraphs": [
+      "Bei isolierter Mischung ohne Phasenwechsel gilt für alle Teile zusammen Σ mc(ϑₘ − ϑ) = 0. Die Stoffe mit größerer Wärmekapazität mc beeinflussen ϑₘ stärker. Berücksichtige auch ein zu Beginn anders temperiertes Gefäß, wenn seine Wärmekapazität relevant ist.",
+      "Bei einem Phasenwechsel wird Energie bei annähernd konstanter Temperatur aufgenommen oder abgegeben. Eis bei 0 °C braucht zunächst mLₛ zum Schmelzen. Prüfe, ob das warme Wasser beim Abkühlen auf 0 °C diese Energie liefern kann. Nur bei einem Überschuss erwärmt sich das Schmelzwasser über 0 °C. Beim Verdampfen gilt entsprechend Q = mLᵥ.",
+      "Miss im Unterricht die Anfangstemperaturen sowie die stabile Mischtemperatur und vergleiche die Energiebilanz mit deinen Daten. Verluste an das Gefäß und die Umgebung verändern das Ergebnis.",
+      "Beispiel. 100 g Wasser bei 60 °C und 200 g Wasser bei 15 °C mischen sich isoliert zu 30 °C. 10 g Eis bei 0 °C brauchen allein zum Schmelzen etwa 3,34 kJ."
+    ],
+    "takeaway": "Bilanziere Temperaturänderung und Phasenwechsel als eigene Energiebeiträge.",
+    "formulas": [
+      "Q = mcΔϑ",
+      "Qₛ = mLₛ",
+      "Qᵥ = mLᵥ",
+      "ΣQ = 0 (ideal isoliert)"
+    ],
+    "sourceIds": [
+      "lp-wa"
+    ],
+    "quiz": {
+      "question": "Was geschieht mit der Temperatur eines Eis-Wasser-Gemischs bei 0 °C, während noch Eis schmilzt?",
+      "answer": "Sie bleibt bei normalem Druck ungefähr konstant.",
+      "wrong": [
+        "Sie steigt mit jeder zugeführten Energiemenge sofort an.",
+        "Sie sinkt unter den Gefrierpunkt."
+      ],
+      "explanation": "Die zugeführte Energie ermöglicht den Phasenwechsel."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Temperaturänderung oder Phasenwechsel?",
+      "instruction": "Ordne die Beobachtungen zu und prüfe deine Begründung.",
+      "categories": [
+        "Temperaturänderung",
+        "Phasenwechsel"
+      ],
+      "entries": [
+        {
+          "text": "Flüssiges Wasser von 20 auf 30 °C erwärmen",
+          "target": 0,
+          "feedback": "Der stoffabhängige Faktor ist c."
+        },
+        {
+          "text": "Eis bei 0 °C zu Wasser bei 0 °C machen",
+          "target": 1,
+          "feedback": "Dafür ist die Schmelzenthalpie maßgeblich."
+        },
+        {
+          "text": "Wasser bei konstanter Siedetemperatur verdampfen",
+          "target": 1,
+          "feedback": "Dafür ist die Verdampfungswärme maßgeblich."
+        }
+      ],
+      "conclusion": "Bilanziere Temperaturänderung und Phasenwechsel als eigene Energiebeiträge."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell 100 g kaltes Wasser ein. Lies die Mischtemperatur ab und begründe, warum du hier den Mittelwert der Starttemperaturen bilden kannst.",
+        "hints": [
+          "Vergleiche die Massen und Stoffe der beiden Portionen.",
+          "Nutze die Starttemperaturen 60 °C und 15 °C."
+        ],
+        "model": "Die Mischung hat 37,5 °C. Beide Portionen bestehen aus Wasser und wiegen 100 g, deshalb haben sie dieselbe Wärmekapazität. Im ideal isolierten Modell gleichen sich ihre Temperaturänderungen aus.",
+        "criteria": [
+          "37,5 °C",
+          "Gleiche Masse und gleicher Stoff",
+          "Ideale Wärmebilanz"
+        ]
+      },
+      "2": {
+        "prompt": "Zu 100 g Wasser bei 15 °C gibst du 25 g Eis bei 0 °C. Prüfe im isolierten Modell, ob alles Eis schmilzt.",
+        "hints": [
+          "Vergleiche die Energie bis zum Gefrierpunkt mit der vollständigen Schmelzenergie.",
+          "Überprüfe, welche Größen sich gegenüber dem Beispiel verändert haben."
+        ],
+        "model": "Das Wasser liefert bis 0 °C etwa 6,27 kJ. Komplettes Schmelzen benötigt 8,35 kJ. Es bleibt Eis übrig, die Mischung hat 0 °C.",
+        "criteria": [
+          "6,27 kJ verfügbar",
+          "8,35 kJ nötig",
+          "Eis bleibt bei 0 °C"
+        ]
+      }
+    },
+    "model": "wa-mischung",
+    "calculation": "wa-mischung"
+  },
+  {
+    "id": "wa-gas",
+    "stages": {
+      "ABU": "wa"
+    },
+    "title": "Gasgesetze aus Messwerten",
+    "period": "Ph12 LB 1 (ABU) · Wärme als Energieform",
+    "intro": "Wechsle die festgehaltene Zustandsgröße und vergleiche die Verläufe.",
+    "paragraphs": [
+      "Bei konstanter Stoffmenge und Temperatur sind p und V umgekehrt proportional. Bei konstantem Volumen ist p proportional zur absoluten Temperatur. Bei konstantem Druck ist V proportional zur absoluten Temperatur. Trage p gegen 1/V, p gegen T oder V gegen T auf, um die Proportionalitäten zu prüfen.",
+      "Aus den drei Spezialfällen folgt für dieselbe Gasmenge pV/T = konstant. Im Teilchenmodell entsteht Druck durch Stöße gegen die Wand. Bei höherem T bewegen sich die Teilchen im Mittel stärker. Kleine Teilchenvolumina und vernachlässigbare Wechselwirkungen sind Modellannahmen.",
+      "Beispiel. Ein Gas hat bei 300 K und 1 bar das Volumen 2 l. Bei gleichem Druck und 330 K nimmt es 2,2 l ein."
+    ],
+    "takeaway": "Halte bei jeder Messreihe Stoffmenge und eine weitere Zustandsgröße fest.",
+    "formulas": [
+      "p₁V₁/T₁ = p₂V₂/T₂",
+      "pV = nRT (R ≈ 8,314 J/(mol·K))"
+    ],
+    "sourceIds": [
+      "lp-wa"
+    ],
+    "quiz": {
+      "question": "Welche Beziehung gilt für eine isotherme Kompression fester Gasmenge?",
+      "answer": "pV ist konstant.",
+      "wrong": [
+        "p/V ist konstant.",
+        "V/T wächst mit p."
+      ],
+      "explanation": "Bei gleicher Temperatur muss der Druck entsprechend dem Kehrwert des Volumens steigen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Isochor oder Isobar?",
+      "instruction": "Ordne die Beobachtungen zu und prüfe deine Begründung.",
+      "categories": [
+        "Isochor",
+        "Isobar"
+      ],
+      "entries": [
+        {
+          "text": "Gas in einem ideal starren dichten Behälter erwärmen",
+          "target": 0,
+          "feedback": "Das Volumen ist festgelegt."
+        },
+        {
+          "text": "Gas unter einem frei beweglichen konstant belasteten Kolben langsam erwärmen",
+          "target": 1,
+          "feedback": "Die Belastung hält den Druck näherungsweise konstant."
+        },
+        {
+          "text": "Druck gegen Temperatur bei konstantem Volumen auftragen",
+          "target": 0,
+          "feedback": "Nur p und T ändern sich."
+        }
+      ],
+      "conclusion": "Halte bei jeder Messreihe Stoffmenge und eine weitere Zustandsgröße fest."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wähle die isotherme Kurve. Vergleiche den Druck bei 1 l und 2 l und begründe, warum sich das Produkt pV nicht ändert.",
+        "hints": [
+          "Lies im isothermen Diagramm bei zwei Volumina ab.",
+          "Multipliziere jeweils die beiden Zustandsgrößen."
+        ],
+        "model": "Bei 1 l zeigt das Modell 200 kPa, bei 2 l 100 kPa. Beide Produkte ergeben 200 kPa·l. Stoffmenge und Temperatur sind konstant, also bleibt pV = nRT gleich.",
+        "criteria": [
+          "200 kPa bei 1 l",
+          "100 kPa bei 2 l",
+          "Gleiches Produkt wegen konstantem n und T"
+        ]
+      },
+      "2": {
+        "prompt": "Ein abgedichteter, nahezu starrer Behälter kühlt von 300 K auf 270 K ab. Prognostiziere seinen Druck, wenn anfangs 100 kPa vorlagen, und erkläre ihn im Teilchenmodell.",
+        "hints": [
+          "Bestimme zuerst die festgehaltene Zustandsgröße.",
+          "Überprüfe, welche Größen sich gegenüber dem Beispiel verändert haben."
+        ],
+        "model": "p₂ beträgt 90 kPa. Bei festem V und n sinkt mit T die mittlere kinetische Energie der Teilchen. Ihre Wandstöße übertragen im Mittel weniger Impuls pro Zeit.",
+        "criteria": [
+          "Isochor und dicht",
+          "90 kPa",
+          "Erklärung über Wandstöße"
+        ]
+      }
+    },
+    "model": "wa-gas",
+    "calculation": "wa-gas"
+  },
+  {
+    "id": "wa-anwendung",
+    "stages": {
+      "ABU": "wa"
+    },
+    "title": "Reifendruck und Luftblasen",
+    "period": "Ph12 LB 1 (ABU) · Wärme als Energieform",
+    "intro": "Setze absolute Drücke in die Gasgleichung ein.",
+    "paragraphs": [
+      "Ein Manometer kann Überdruck relativ zur Atmosphäre anzeigen. Die Gasgleichung verlangt absoluten Druck, also pₐᵦₛ = pᵤₘg + pₘₐₙ. Näherungsweise bleibt beim Erwärmen eines dichten Reifens V konstant.",
+      "Bei einer langsam, annähernd isotherm aufsteigenden Luftblase sinkt der Umgebungsdruck. Der absolute Außendruck umfasst Luftdruck und hydrostatischen Druck ρgh. Wenn Oberflächenspannung und Stoffaustausch klein sind, wächst das Volumen nach dem Boyle-Mariotte-Gesetz.",
+      "Beispiel. Ein Reifen hat bei 300 K absolut 300 kPa, bei 330 K sind es 330 kPa. Bei 100 kPa Umgebung zeigt das Manometer dann 230 kPa."
+    ],
+    "takeaway": "Rechne mit absoluten Drücken und Temperaturen. Ziehe den Umgebungsdruck erst für die Manometeranzeige ab.",
+    "formulas": [
+      "pₐᵦₛ = pᵤₘg + pₘₐₙ",
+      "p(h) = p₀ + ρgh",
+      "pV = konstant (isotherm)"
+    ],
+    "sourceIds": [
+      "lp-wa"
+    ],
+    "quiz": {
+      "question": "Ein Manometer zeigt bei 100 kPa Umgebung 220 kPa an. Welcher Druck gehört in pV = nRT?",
+      "answer": "320 kPa.",
+      "wrong": [
+        "220 kPa.",
+        "120 kPa."
+      ],
+      "explanation": "Der Außendruck addiert sich zum Überdruck."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Direkt in die Gasgleichung oder Erst umrechnen?",
+      "instruction": "Ordne die Beobachtungen zu und prüfe deine Begründung.",
+      "categories": [
+        "Direkt in die Gasgleichung",
+        "Erst umrechnen"
+      ],
+      "entries": [
+        {
+          "text": "Absoluter Druck in Pa",
+          "target": 0,
+          "feedback": "p ist auf Vakuum bezogen."
+        },
+        {
+          "text": "Temperatur in °C",
+          "target": 1,
+          "feedback": "Verwende Kelvin."
+        },
+        {
+          "text": "Manometerüberdruck",
+          "target": 1,
+          "feedback": "Addiere zuerst den absoluten Umgebungsdruck."
+        }
+      ],
+      "conclusion": "Rechne mit absoluten Drücken und Temperaturen. Ziehe den Umgebungsdruck erst für die Manometeranzeige ab."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ein Reifendruckmesser zeigt bei 100 kPa Außendruck 220 kPa an. Bestimme den absoluten Druck und erkläre, welche beiden Drücke du addierst.",
+        "hints": [
+          "Beziehe den absoluten Druck auf das Vakuum.",
+          "Die Anzeige ist eine Druckdifferenz zum Außenraum."
+        ],
+        "model": "Der absolute Reifendruck beträgt 320 kPa. Die Anzeige nennt nur den Überschuss des Reifendrucks über den Außendruck. Die 100 kPa der Umgebung gehören deshalb dazu.",
+        "criteria": [
+          "Überdruck 220 kPa",
+          "Außendruck 100 kPa",
+          "Absoluter Druck 320 kPa"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Luftblase steigt näherungsweise isotherm von 200 kPa auf 100 kPa absoluten Umgebungsdruck. Was passiert mit ihrem Volumen?",
+        "hints": [
+          "Vergleiche das Produkt pV an beiden Orten.",
+          "Überprüfe, welche Größen sich gegenüber dem Beispiel verändert haben."
+        ],
+        "model": "Das Volumen verdoppelt sich, weil pV konstant bleibt. Die Annahmen schließen dabei Stoffaustausch und starke Temperaturänderungen aus.",
+        "criteria": [
+          "Absolute Drücke",
+          "pV konstant",
+          "Doppeltes Volumen"
+        ]
+      }
+    },
+    "model": "wa-anwendung",
+    "calculation": "wa-anwendung"
+  },
+  {
+    "id": "wa-kreisprozess",
+    "stages": {
+      "ABU": "wa"
+    },
+    "title": "Arbeit und Wirkungsgrad im Kreisprozess",
+    "period": "Ph12 LB 1 (ABU) · Wärme als Energieform",
+    "intro": "Lies Richtung und Arbeit eines Zyklus im p-V-Diagramm ab.",
+    "paragraphs": [
+      "Bei Expansion verrichtet das Gas Arbeit, bei Kompression wird Arbeit am Gas verrichtet. Bei isobarer Expansion ist die Arbeit pΔV. Die Nettoarbeit des Kreisprozesses ist die orientierte Fläche zwischen Expansions- und Kompressionskurve. Im üblichen Diagramm mit p senkrecht und V waagerecht liefert ein im Uhrzeigersinn durchlaufener Kreisprozess Arbeit nach außen.",
+      "Nach einem vollständigen Zyklus hat das Gas wieder dieselbe innere Energie. Der Wirkungsgrad einer Wärmekraftmaschine ist die abgegebene Nettoarbeit geteilt durch die aufgenommene Wärme. Eine größere Hochdruckfläche kann die Arbeit pro Zyklus vergrößern. Für den Wirkungsgrad musst du auch die Wärmeaufnahme vergleichen. Reibung und Wärmeverluste mindern den realen Wert. Die theoretische Obergrenze zwischen zwei Reservoiren steigt bei größerem Verhältnis von warmer zu kalter absoluter Temperatur.",
+      "Beispiel. Ein rechteckiger Zyklus zwischen 100 und 300 kPa sowie 1 und 3 l liefert im Uhrzeigersinn 400 J. Bei 1.600 J aufgenommener Wärme beträgt η = 25 %."
+    ],
+    "takeaway": "Die eingeschlossene Fläche allein liefert die Nettoarbeit. Für η brauchst du zusätzlich die aufgenommene Wärme.",
+    "formulas": [
+      "Wₙₑₜₜₒ = (pₕ − pₗ)(Vₘₐₓ − Vₘᵢₙ) (Rechteck)",
+      "η = Wₙₑₜₜₒ/Qₐᵤ𝒻",
+      "ηₘₐₓ = 1 − Tₖ/T𝑤"
+    ],
+    "sourceIds": [
+      "lp-wa"
+    ],
+    "quiz": {
+      "question": "Wo liefert ein rechteckiger Zyklus im p-V-Diagramm positive Nettoarbeit nach außen?",
+      "answer": "Bei Expansion auf der oberen und Kompression auf der unteren Linie.",
+      "wrong": [
+        "Bei Expansion auf der unteren und Kompression auf der oberen Linie.",
+        "Bei zwei isochoren Wegen allein."
+      ],
+      "explanation": "Bei der Expansion ist der Druck dann im Mittel höher als bei der Kompression."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Arbeit nach außen oder Arbeit am Gas?",
+      "instruction": "Ordne die Beobachtungen zu und prüfe deine Begründung.",
+      "categories": [
+        "Arbeit nach außen",
+        "Arbeit am Gas"
+      ],
+      "entries": [
+        {
+          "text": "Expansion bei positivem Druck",
+          "target": 0,
+          "feedback": "Das Gas drückt den Kolben hinaus."
+        },
+        {
+          "text": "Kompression bei positivem Druck",
+          "target": 1,
+          "feedback": "Der Kolben wird nach innen gedrückt."
+        },
+        {
+          "text": "Zyklus im Uhrzeigersinn",
+          "target": 0,
+          "feedback": "Die Expansion überwiegt energetisch."
+        }
+      ],
+      "conclusion": "Die eingeschlossene Fläche allein liefert die Nettoarbeit. Für η brauchst du zusätzlich die aufgenommene Wärme."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle den oberen Druck im Kreisprozessmodell auf 250 kPa. Berechne die eingeschlossene Fläche und erkläre anhand der Pfeile, ob das Gas netto Arbeit abgibt.",
+        "hints": [
+          "Lies den unteren Druck und die beiden Volumina ab.",
+          "Nutze 1 kPa·l = 1 J."
+        ],
+        "model": "Der Druckunterschied beträgt 150 kPa, der Volumenhub 2 l. Die Fläche entspricht 300 J. Der Kreisprozess verläuft im Uhrzeigersinn, also gibt das Gas netto Arbeit ab.",
+        "criteria": [
+          "150 kPa und 2 l",
+          "300 J Nettoarbeit",
+          "Uhrzeigersinn bedeutet Arbeit nach außen"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Wärmekraftmaschine steigert ihre Nettoarbeit von 400 J auf 500 J. Zugleich wächst die Wärmeaufnahme von 1.600 J auf 2.500 J. Bewerte die Änderung.",
+        "hints": [
+          "Berechne für beide Zustände den Quotienten aus Arbeit und Wärme.",
+          "Überprüfe, welche Größen sich gegenüber dem Beispiel verändert haben."
+        ],
+        "model": "η sinkt von 25 % auf 20 %. Die Arbeit wächst, die zugeführte Wärme wächst relativ stärker.",
+        "criteria": [
+          "25 % vorher",
+          "20 % danach",
+          "Wärmeaufnahme wächst relativ stärker"
+        ]
+      }
+    },
+    "model": "wa-kreisprozess",
+    "calculation": "wa-kreisprozess"
+  },
+  {
+    "id": "wa-daemmung",
+    "stages": {
+      "ABU": "wa"
+    },
+    "title": "Wärmeleitung und Abkühlkurven",
+    "period": "Ph12 LB 1 (ABU) · Wärme als Energieform",
+    "intro": "Vergleiche die Abkühlkurven zweier Behälter.",
+    "paragraphs": [
+      "Durch eine ebene Schicht fließt bei stationärer Wärmeleitung umso mehr Energie pro Zeit, je größer Fläche, Temperaturdifferenz und Wärmeleitfähigkeit sind. Eine dickere Schicht verringert den Wärmestrom. Beim realen Wärmedurchgang tragen auch Wärmeübergänge an beiden Oberflächen bei.",
+      "Im Newtonschen Abkühlungsmodell ist die momentane Temperaturänderung proportional zur Differenz zur konstanten Umgebung. Die Differenz sinkt exponentiell. Größerer thermischer Widerstand verlangsamt den Rückgang.",
+      "Vergleiche Versuchskurven nur bei gleichen Gefäßen, Wassermengen, Starttemperaturen und Umgebung. Erkläre an der Kurve, wie eine Dämmung Wärmeverluste beeinflusst, und beschrifte Achsen und Kurven für deine Präsentation.",
+      "Beispiel. Bei 20 °C Umgebung hat ein Körper anfangs 60 °C. Nach einer Zeitkonstante bleibt noch 0,368 · 40 K Überschuss, also etwa 34,7 °C."
+    ],
+    "takeaway": "Eine flachere Kurve bei gleichem Temperaturüberschuss zeigt einen geringeren Wärmeverlust, wenn die Wärmekapazitäten gleich sind.",
+    "formulas": [
+      "P = λAΔT/d (stationär, Schicht)",
+      "ϑ(t) = ϑᵤ + (ϑ₀ − ϑᵤ) exp(−t/τ)"
+    ],
+    "sourceIds": [
+      "lp-wa"
+    ],
+    "quiz": {
+      "question": "Warum flacht eine Abkühlkurve bei konstanter Umgebung ab?",
+      "answer": "Der Temperaturunterschied zur Umgebung schrumpft.",
+      "wrong": [
+        "Die Umgebung muss kälter werden.",
+        "Die Wärmekapazität wird grundsätzlich null."
+      ],
+      "explanation": "Der treibende Temperaturunterschied wird kleiner."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Erhöht den Wärmestrom oder Senkt den Wärmestrom?",
+      "instruction": "Ordne die Beobachtungen zu und prüfe deine Begründung.",
+      "categories": [
+        "Erhöht den Wärmestrom",
+        "Senkt den Wärmestrom"
+      ],
+      "entries": [
+        {
+          "text": "Größere Wandfläche bei sonst gleichem Aufbau",
+          "target": 0,
+          "feedback": "Mehr Fläche lässt mehr Wärmeleistung passieren."
+        },
+        {
+          "text": "Dickere Schicht aus demselben Material",
+          "target": 1,
+          "feedback": "Der Wärmewiderstand steigt."
+        },
+        {
+          "text": "Höhere Wärmeleitfähigkeit der Schicht",
+          "target": 0,
+          "feedback": "Ein gut leitendes Material senkt den Wärmewiderstand."
+        }
+      ],
+      "conclusion": "Eine flachere Kurve bei gleichem Temperaturüberschuss zeigt einen geringeren Wärmeverlust, wenn die Wärmekapazitäten gleich sind."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wähle für den gedämmten Becher τ = 10 min. Vergleiche genau nach 10 min seine Temperatur mit der des Bezugsbechers und erkläre den Unterschied.",
+        "hints": [
+          "Vergleiche exp(−1) und exp(−2) für die beiden Becher.",
+          "Addiere zu beiden Temperaturüberschüssen 20 °C."
+        ],
+        "model": "Der gedämmte Becher hat rund 34,7 °C, der Bezugsbecher rund 25,4 °C. Beim gedämmten Becher ist erst eine Zeitkonstante vergangen, beim Bezugsbecher sind es zwei. Der Temperaturüberschuss sinkt durch die Dämmung langsamer.",
+        "criteria": [
+          "34,7 °C gedämmt",
+          "25,4 °C im Bezugsbecher",
+          "Größeres τ bedeutet langsameres Abkühlen"
+        ]
+      },
+      "2": {
+        "prompt": "Bei zwei gleichen Bechern mit gleich viel Wasser ist die Temperaturdifferenz zur Umgebung anfangs gleich. Becher A kühlt zunächst langsamer ab. Erkläre, was du daraus für die Dämmung folgerst.",
+        "hints": [
+          "Vergleiche die Anfangssteigung bei gleicher treibender Differenz.",
+          "Überprüfe, welche Größen sich gegenüber dem Beispiel verändert haben."
+        ],
+        "model": "Die kleinere Anfangssteigung im Betrag entspricht weniger Verlustleistung bei gleichem Temperaturunterschied und gleicher Wärmekapazität. A hat den größeren effektiven Wärmewiderstand.",
+        "criteria": [
+          "Kleinere Anfangssteigung",
+          "Gleiche Vergleichsbedingungen",
+          "Größerer Wärmewiderstand"
+        ]
+      }
+    },
+    "model": "wa-daemmung",
+    "calculation": "wa-daemmung"
+  }
+]
