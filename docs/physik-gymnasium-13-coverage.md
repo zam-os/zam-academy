@@ -1,4 +1,4 @@
-# Physik 13 Gymnasium – Lehrplanabgleich und Bestandsvorschlag
+# Physik 13 Gymnasium – Lehrplanabgleich und Bestandszuordnung
 
 Stand des Abgleichs: **12. Dezember 2026**.
 
@@ -72,9 +72,11 @@ Wiederholt und vorausgesetzt werden Inhalte aus Physik 10 (Zerfallsgleichungen, 
 
 ## 3. ZAM-Zelle
 
-`zam-academy:physik-gymnasium-13`, Version `0.0.1`: 50 Atome mit je zwei Schnellkarten (`tier1_fast`, binärer `fast_check`) und einer Synthesekarte (`tier2_synthesis` mit Musterlösung). 28 Atome ohne Track-Bindung (gA und eA), 21 Atome mit `track: "eA"`, 1 Atom mit `track: "gA"` (`qo-roentgen-h`; im eA steht h über den Photoeffekt). Voraussetzungen bilden einen azyklischen Graphen; ein Atom eines Niveaus setzt nur Atome desselben Niveaus voraus. Die Zelle deklariert **keine** `replaces` und **keine** `retired_items`.
+`zam-academy:physik-gymnasium-13`, Version `0.0.1`: 50 Atome mit je zwei Schnellkarten (`tier1_fast`, binärer `fast_check`) und einer Synthesekarte (`tier2_synthesis` mit Musterlösung). 28 Atome ohne Track-Bindung (gA und eA), 21 Atome mit `track: "eA"`, 1 Atom mit `track: "gA"` (`qo-roentgen-h`; im eA steht h über den Photoeffekt). Voraussetzungen bilden einen azyklischen Graphen; ein Atom eines Niveaus setzt nur Atome desselben Niveaus voraus. Die Zelle deklariert die vier freigegebenen `replaces` (Abschnitt 4) und **keine** `retired_items`.
 
-## 4. Bestandsvorschlag `replaces-de-by.json` (proposal-only, nicht freigegeben)
+## 4. Bestandszuordnung `replaces-de-by.json` (freigegeben am 2026-12-12)
+
+Thomas hat die Zuordnung am 2026-12-12 in der Claude-Code-Desktopsitzung zu PR 337 freigegeben („Mapping approved“, Antwort auf die Frage nach 4 A / 0 B / 12 C).
 
 Quelle: `zam-os/zam` @ `215ee0dc470436bc38286b52fad5e5f8630db8d4`, Byte-genaue Kopien in `physik-gymnasium-13/tests/fixtures/`:
 
@@ -85,15 +87,15 @@ Quelle: `zam-os/zam` @ `215ee0dc470436bc38286b52fad5e5f8630db8d4`, Byte-genaue K
 | `de-by:gymnasium-13-physik-astrophysik-hrd-sternentwicklung-kosmologie-hubble` | `9dccca91cdc8835f1f3cbb8ecc5bb9219ad06b0e4bca1fc4a8c5ca9778921706` |
 | `de-by:gymnasium-13-physik-relativitaetstheorie-zeitdilatation-laengenkontraktion-e-mc2` | `a4ce3aa8360e0efee8e3a8ede23d2099f077b62d9ce77c71dbfc7c4dbff7b3a8` |
 
-| Alte Karte | Kat. | Vorschlag | Nachfolger | Begründung |
+| Alte Karte | Kat. | Aktion | Nachfolger | Begründung |
 | --- | --- | --- | --- | --- |
-| `01K8GC40000000000000000J01` | A | `propose-replace-after-approval` | `ph13-franck-hertz-diskrete-energie` | Derselbe Einzelabruf: Was zeigen die Stromabfälle im Abstand von 4,9 V beim Franck-Hertz-Versuch mit Quecksilberdampf? Antwort jeweils: diskrete Energieportionen von 4,9 eV durch unelastische Elektronenstöße, also diskrete Energieniveaus der Hülle. Lektion at-franck-hertz (gA und eA). |
+| `01K8GC40000000000000000J01` | A | `replace` | `ph13-franck-hertz-diskrete-energie` | Derselbe Einzelabruf: Was zeigen die Stromabfälle im Abstand von 4,9 V beim Franck-Hertz-Versuch mit Quecksilberdampf? Antwort jeweils: diskrete Energieportionen von 4,9 eV durch unelastische Elektronenstöße, also diskrete Energieniveaus der Hülle. Lektion at-franck-hertz (gA und eA). |
 | `01K8GC40000000000000000J02` | C | `keep-active` | — | Mehrteilige Analyse des Bohr’schen Atommodells mit Postulaten und Rydberg-Formel. Der LehrplanPLUS Physik 13 ersetzt das Bohr-Modell durch Potentialtopf und Orbitale; keine Ph13-Karte hält den ganzen alten Abruf. Bleibt aktiv. |
-| `01K8GC40000000000000000J03` | A | `propose-replace-after-approval` | `ph13-massendefekt-ursache` | Derselbe Einzelabruf: Warum ist die Kernmasse kleiner als die Summe der freien Nukleonenmassen? Antwort jeweils: freigesetzte Bindungsenergie, Δm = E_B / c². Lektion kp-bindungsenergie (gA und eA). Die gleichnamige Grade-10-Karte (G10 J03) ist bereits Physik 10 zugeordnet; hier geht es um die eigene Karte der alten Grade-12-Zelle. |
+| `01K8GC40000000000000000J03` | A | `replace` | `ph13-massendefekt-ursache` | Derselbe Einzelabruf: Warum ist die Kernmasse kleiner als die Summe der freien Nukleonenmassen? Antwort jeweils: freigesetzte Bindungsenergie, Δm = E_B / c². Lektion kp-bindungsenergie (gA und eA). Die gleichnamige Grade-10-Karte (G10 J03) ist bereits Physik 10 zugeordnet; hier geht es um die eigene Karte der alten Grade-12-Zelle. |
 | `01K8GC40000000000000000J04` | C | `keep-active` | — | Mehrteilige Synthese zu Massendefekt, Bindungsenergiekurve, Spaltung und Fusion; die Ph13-Karten zerlegen den Inhalt auf mehrere Abrufe. Eine Geschichte darf nicht auf mehrere Karten verteilt werden. Bleibt aktiv. |
-| `01K8GC30000000000000000J01` | A | `propose-replace-after-approval` | `ph13-photoeffekt-ekin-abhaengigkeit` | Derselbe Einzelabruf: Wovon hängt die maximale kinetische Energie der Photoelektronen ab? Antwort jeweils: nur von Frequenz und Kathodenmaterial, nicht von der Intensität. Nachfolger liegt auf dem eA-Atom qo-photoeffekt, weil der Photoeffekt im LehrplanPLUS Ph13 nur im eA steht; gA-Lernende mit dieser Karte behalten sie über den Nachfolger. |
+| `01K8GC30000000000000000J01` | A | `replace` | `ph13-photoeffekt-ekin-abhaengigkeit` | Derselbe Einzelabruf: Wovon hängt die maximale kinetische Energie der Photoelektronen ab? Antwort jeweils: nur von Frequenz und Kathodenmaterial, nicht von der Intensität. Nachfolger liegt auf dem eA-Atom qo-photoeffekt, weil der Photoeffekt im LehrplanPLUS Ph13 nur im eA steht; gA-Lernende mit dieser Karte behalten sie über den Nachfolger. |
 | `01K8GC30000000000000000J02` | C | `keep-active` | — | Mehrteilige Synthese zu Photoeffekt, Wellentheorie, Einstein-Gleichung und Gegenfeldmethode; die Ph13-Karten zerlegen sie. Bleibt aktiv. |
-| `01K8GC30000000000000000J03` | A | `propose-replace-after-approval` | `ph13-de-broglie-beziehung` | Derselbe Einzelabruf: De-Broglie-Wellenlänge eines Teilchens der Masse m mit Geschwindigkeit v, λ = h / (m · v) = h / p. Lektion qo-de-broglie (gA und eA). |
+| `01K8GC30000000000000000J03` | A | `replace` | `ph13-de-broglie-beziehung` | Derselbe Einzelabruf: De-Broglie-Wellenlänge eines Teilchens der Masse m mit Geschwindigkeit v, λ = h / (m · v) = h / p. Lektion qo-de-broglie (gA und eA). |
 | `01K8GC30000000000000000J04` | C | `keep-active` | — | Mehrteilige Synthese zu Materiewellen, Elektronenbeugung und Heisenberg; im LehrplanPLUS Ph13 ist die Unbestimmtheitsrelation nur eA-Stoff, die Teile liegen auf verschiedenen Ph13-Karten. Bleibt aktiv. |
 | `01K8GD30000000000000000J01` | C | `keep-active` | — | Astrophysik ist im LehrplanPLUS Ph13 nur Lehrplanalternative und nicht Teil dieses Pakets. Bleibt aktiv, bis ein Paket zur Lehrplanalternative Astrophysik sie übernimmt. |
 | `01K8GD30000000000000000J02` | C | `keep-active` | — | Astrophysik (Lehrplanalternative), mehrteilige Synthese. Bleibt aktiv. |
@@ -104,7 +106,7 @@ Quelle: `zam-os/zam` @ `215ee0dc470436bc38286b52fad5e5f8630db8d4`, Byte-genaue K
 | `01K8GD40000000000000000J03` | C | `keep-active` | — | E₀ = m₀ · c² ist Stoff aus Physik 10 und 11; in Ph13 nur vorausgesetzt. Bleibt aktiv; Zuordnung zu Physik 11 ist eine offene Frage an Thomas. |
 | `01K8GD40000000000000000J04` | C | `keep-active` | — | Relativistische Dynamik (Physik 11), mehrteilige Synthese. Bleibt aktiv. |
 
-**Zusammenfassung: 4 A / 0 B / 12 C.** Die vier A-Zeilen werden erst nach Thomas’ ausdrücklicher Freigabe als `replaces` in `cell.json` eingetragen; dann folgen `validate-migration.mjs` und der Eintrag in `scripts/package-ci.json`.
+**Zusammenfassung: 4 A / 0 B / 12 C.** Die vier A-Nachfolger tragen `replaces` in `cell.json`; der Photoeffekt-Nachfolger liegt auf dem eA-Atom `qo-photoeffekt`, weil der Photoeffekt im Physik-13-Plan nur im eA steht. [`validate-migration.mjs`](../physik-gymnasium-13/scripts/validate-migration.mjs) läuft als cellCheck in CI. Es prüft: 4 Historien wandern mit allen FSRS-Feldern und Reviews, 12 C-Karten bleiben aktiv, eine wiederholte Installation ändert nichts, und eine Kollision nach einer Vorabversion bricht mit der erwarteten Meldung ab.
 
 ### Abgrenzung zu Nachbarpaketen
 

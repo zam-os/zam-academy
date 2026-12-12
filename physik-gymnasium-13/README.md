@@ -35,6 +35,6 @@ npm run package:zip
 ## Lehrplanabgleich und ZAM-Bestand
 
 - [`coverage.json`](coverage.json): wortgleicher Abgleich aller **62 Kompetenzerwartungen** (`24` im `gA`, `38` im `eA`) gegen die am 2026-12-12 direkt abgerufenen LehrplanPLUS-Seiten (`0 not found`).
-- [`replaces-de-by.json`](replaces-de-by.json): **Vorschlag** (`status: "proposal-only"`, `approved: null`) für die 16 Karten der vier alten `de-by`-Zellen der Jahrgangsstufen 12 und 13: **4 A / 0 B / 12 C**. Die Zelle deklariert noch keine `replaces` und keine `retired_items`; die Übernahme folgt erst nach Thomas’ Freigabe.
+- [`replaces-de-by.json`](replaces-de-by.json): am 2026-12-12 von Thomas freigegebene Zuordnung (`status: "approved"`) der 16 Karten der vier alten `de-by`-Zellen der Jahrgangsstufen 12 und 13: **4 A / 0 B / 12 C**. Die vier `replaces` stehen in [`cell.json`](cell.json), `retired_items` bleibt leer; [`scripts/validate-migration.mjs`](scripts/validate-migration.mjs) prüft die Übernahme in CI.
 - Details: [`docs/physik-gymnasium-13-coverage.md`](../docs/physik-gymnasium-13-coverage.md).
 - Veröffentlichung: `version: "0.0"` (`status: "ready"`); Fachprüfung durch eine Lehrkraft und Erklärvideos folgen in eigenen Schritten.

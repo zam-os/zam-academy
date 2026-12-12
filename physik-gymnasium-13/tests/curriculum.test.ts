@@ -260,7 +260,7 @@ describe("LehrplanPLUS Physik 13 Gymnasium lessons", () => {
 });
 
 describe("ZAM cell structure and prerequisite DAG", () => {
-  it("holds 50 atoms (28 shared, 21 eA-only, 1 gA-only) with 150 valid ULID cards and no replaces", () => {
+  it("holds 50 atoms (28 shared, 21 eA-only, 1 gA-only) with 150 valid ULID cards and 4 approved replaces", () => {
     const ulid = /^[0-9A-HJKMNP-TV-Z]{26}$/;
     expect(cell.tile_id).toBe(ZAM_CELL_ID);
     expect(cell.atoms).toHaveLength(50);
@@ -270,6 +270,7 @@ describe("ZAM cell structure and prerequisite DAG", () => {
     const itemIds = new Set<string>();
     const slugs = new Set<string>();
     const tracks = { shared: 0, eA: 0, gA: 0 };
+    const replaced: Array<[string, string[]]> = [];
 
     for (const atom of cell.atoms) {
       expect(atom.id).toMatch(ulid);
@@ -306,7 +307,7 @@ describe("ZAM cell structure and prerequisite DAG", () => {
         expect(item.slug).toMatch(/^ph13-[a-z0-9-]+$/);
         itemIds.add(item.id);
         slugs.add(item.slug);
-        expect(item.replaces, item.slug).toBeUndefined();
+        if (item.replaces) replaced.push([item.slug, item.replaces]);
         expect(item.choice_distractors).toBeUndefined();
         expect(item.source_link).toBe(lessonLink(lessonId));
         expect(Boolean(item.question) !== Boolean(item.question_segments)).toBe(
@@ -344,6 +345,12 @@ describe("ZAM cell structure and prerequisite DAG", () => {
     }
     expect(tracks).toEqual({ shared: 28, eA: 21, gA: 1 });
     expect(itemIds.size).toBe(150);
+    expect(replaced.sort(([a], [b]) => a.localeCompare(b))).toEqual([
+      ["ph13-de-broglie-beziehung", ["01K8GC30000000000000000J03"]],
+      ["ph13-franck-hertz-diskrete-energie", ["01K8GC40000000000000000J01"]],
+      ["ph13-massendefekt-ursache", ["01K8GC40000000000000000J03"]],
+      ["ph13-photoeffekt-ekin-abhaengigkeit", ["01K8GC30000000000000000J01"]],
+    ]);
 
     // Acyclic prerequisites
     const adj = new Map(
@@ -365,10 +372,11 @@ describe("ZAM cell structure and prerequisite DAG", () => {
   });
 });
 
-describe("proposal-only legacy card mapping and curriculum coverage", () => {
-  it("proposes one row per legacy item (4 A / 0 B / 12 C) without approval", () => {
-    expect(mapping.status).toBe("proposal-only");
-    expect(mapping.approved).toBeNull();
+describe("approved legacy card mapping and curriculum coverage", () => {
+  it("maps every legacy item once as approved (4 A / 0 B / 12 C)", () => {
+    expect(mapping.status).toBe("approved");
+    expect(mapping.approved).toBe("2026-12-12");
+    expect(mapping.source).toContain("Mapping approved");
     expect(mapping.sources).toHaveLength(4);
     expect(new Set(mapping.sources.map((s) => s.tile_id))).toEqual(
       new Set(legacyTiles.map((t) => t.tile_id)),
@@ -391,19 +399,19 @@ describe("proposal-only legacy card mapping and curriculum coverage", () => {
       counts[row.category]++;
       expect(row.reason.length).toBeGreaterThan(20);
       if (row.category === "A" || row.category === "B") {
-        expect(row.action).toBe("propose-replace-after-approval");
+        expect(row.action).toBe("replace");
         expect(cellSlugs.filter((s) => s === row.academy_slug)).toHaveLength(1);
+        const successor = cell.atoms
+          .flatMap((a) => a.practice_items)
+          .find((i) => i.slug === row.academy_slug);
+        expect(successor?.replaces).toEqual([row.de_by_id]);
       } else {
-        expect(["keep-active", "propose-retire-after-approval"]).toContain(
-          row.action,
-        );
+        expect(row.action).toBe("keep-active");
         expect(row.academy_slug).toBeNull();
       }
     }
     expect(counts).toEqual({ A: 4, B: 0, C: 12 });
-    expect(
-      cell.atoms.some((a) => a.practice_items.some((i) => i.replaces)),
-    ).toBe(false);
+    expect(cell.retired_items).toBeUndefined();
   });
 
   it("covers all 62 LehrplanPLUS competences and every Ph13 lesson without cross-track leaks", () => {

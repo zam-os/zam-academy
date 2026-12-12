@@ -134,6 +134,9 @@
         {
           "id": "01M9N1A49AP2KEQ35VYZC8K0KS",
           "slug": "ph13-de-broglie-beziehung",
+          "replaces": [
+            "01K8GC30000000000000000J03"
+          ],
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 1,
@@ -773,6 +776,9 @@
         {
           "id": "01M9N1A49W6GQHHPVB3KME7RTZ",
           "slug": "ph13-photoeffekt-ekin-abhaengigkeit",
+          "replaces": [
+            "01K8GC30000000000000000J01"
+          ],
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 2,
@@ -2465,6 +2471,9 @@
         {
           "id": "01M9N1A4BFNKGCC10ESZPCAQZN",
           "slug": "ph13-franck-hertz-diskrete-energie",
+          "replaces": [
+            "01K8GC40000000000000000J01"
+          ],
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 2,
@@ -2908,6 +2917,9 @@
         {
           "id": "01M9N1A4BYRS15QVAEZGX4CWHB",
           "slug": "ph13-massendefekt-ursache",
+          "replaces": [
+            "01K8GC40000000000000000J03"
+          ],
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 2,
