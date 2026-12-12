@@ -20,6 +20,7 @@
   "chemie-gymnasium-11": {"appChecks": ["verify-release"], "cellChecks": ["validate-migration"]},
   "chemie-gymnasium-12": {"appChecks": ["check-curriculum", "verify-release"], "cellChecks": ["validate-migration"]},
   "chemie-fos-11": {"appChecks": ["check-curriculum", "verify-release"]},
+  "chemie-fos-12": {"appChecks": ["check-curriculum", "verify-release"]},
   "chemie-realschule-10": {"cellChecks": ["validate-migration"]},
   "chemie-realschule-8": {"appChecks": ["verify-release"], "cellChecks": ["validate-migration"]},
   "chemie-realschule-9": {"cellChecks": ["validate-migration"]},
