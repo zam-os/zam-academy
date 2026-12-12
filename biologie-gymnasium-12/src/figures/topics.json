@@ -1,0 +1,1742 @@
+[
+  {
+    "id": "b12-basiskonzepte",
+    "title": "Mit Basiskonzepten fachlich erklären",
+    "parts": [
+      {
+        "label": "Basiskonzept",
+        "glyph": "document",
+        "caption": "Struktur und Funktion",
+        "detail": "Basiskonzepte ordnen Wissen: Welche Struktur ermöglicht welche Funktion?"
+      },
+      {
+        "label": "Systemebenen",
+        "glyph": "cell",
+        "caption": "Molekül bis Biosphäre",
+        "detail": "Eine Erklärung verknüpft Molekül, Zelle, Organismus und Population."
+      },
+      {
+        "label": "proximat",
+        "glyph": "switch",
+        "caption": "Wie funktioniert es?",
+        "detail": "Proximate Ursachen beschreiben Mechanismen im Organismus."
+      },
+      {
+        "label": "ultimat",
+        "glyph": "tree",
+        "caption": "Warum entstand es?",
+        "detail": "Ultimate Ursachen erklären das Merkmal mit Fortpflanzungserfolg in der Evolution, nie mit einem Ziel."
+      }
+    ]
+  },
+  {
+    "id": "b12-erkenntnisweg",
+    "title": "Hypothesengeleitet untersuchen und auswerten",
+    "parts": [
+      {
+        "label": "Frage",
+        "glyph": "flask",
+        "caption": "Phänomen → Frage",
+        "detail": "Aus einer Beobachtung entsteht eine prüfbare Fragestellung."
+      },
+      {
+        "label": "Hypothese",
+        "glyph": "document",
+        "caption": "Wenn … dann …",
+        "detail": "Die Hypothese verknüpft unabhängige und abhängige Variable mit einer Begründung."
+      },
+      {
+        "label": "Versuch",
+        "glyph": "chart",
+        "caption": "Kontrolle und Wiederholung",
+        "detail": "Variablenkontrolle, Kontrollansatz und Wiederholungen sichern die Daten."
+      },
+      {
+        "label": "Rückbezug",
+        "glyph": "shield",
+        "caption": "Hypothese stützen?",
+        "detail": "Der Hypothesenrückbezug stützt oder widerlegt die Hypothese und nennt Fehlerquellen."
+      }
+    ]
+  },
+  {
+    "id": "b12-wissenschaft-reflektieren",
+    "title": "Wissenschaftliche Erkenntnis kritisch prüfen",
+    "parts": [
+      {
+        "label": "prüfbar",
+        "glyph": "warning",
+        "caption": "falsifizierbar",
+        "detail": "Eine wissenschaftliche Aussage nennt Beobachtungen, die sie widerlegen würden."
+      },
+      {
+        "label": "wiederholbar",
+        "glyph": "flask",
+        "caption": "reproduzierbar",
+        "detail": "Andere erhalten mit gleichem Vorgehen gleiche Ergebnisse."
+      },
+      {
+        "label": "geprüft",
+        "glyph": "people",
+        "caption": "intersubjektiv",
+        "detail": "Unabhängige Fachleute prüfen Methode und Deutung."
+      },
+      {
+        "label": "Modell",
+        "glyph": "dna",
+        "caption": "nützlich, aber begrenzt",
+        "detail": "Modelle vereinfachen bewusst; ihre Grenzen müssen benannt werden."
+      }
+    ]
+  },
+  {
+    "id": "b12-quellen-kommunizieren",
+    "title": "Quellen prüfen und Ergebnisse darstellen",
+    "parts": [
+      {
+        "label": "Recherche",
+        "glyph": "globe",
+        "caption": "gezielt suchen",
+        "detail": "Analoge und digitale Medien gezielt nach passenden Quellen durchsuchen."
+      },
+      {
+        "label": "Quellenprüfung",
+        "glyph": "document",
+        "caption": "Wer, wann, wozu?",
+        "detail": "Herkunft, Qualität, Absicht und Übereinstimmung der Quellen prüfen."
+      },
+      {
+        "label": "Darstellung",
+        "glyph": "chart",
+        "caption": "Tabelle, Diagramm, Schema",
+        "detail": "Die Darstellungsform passt zu den Daten und zum Publikum."
+      },
+      {
+        "label": "Diskussion",
+        "glyph": "people",
+        "caption": "Belege und Gegenargumente",
+        "detail": "Evidenzbasiert argumentieren und den eigenen Standpunkt prüfen."
+      }
+    ]
+  },
+  {
+    "id": "b12-bewerten",
+    "title": "Kriteriengeleitet bewerten und entscheiden",
+    "parts": [
+      {
+        "label": "Sachlage",
+        "glyph": "document",
+        "caption": "deskriptiv",
+        "detail": "Sachaussagen beschreiben, was ist, und lassen sich an Belegen prüfen."
+      },
+      {
+        "label": "Werte",
+        "glyph": "scale",
+        "caption": "normativ",
+        "detail": "Normative Aussagen beruhen auf Werten wie Gesundheit oder Selbstbestimmung."
+      },
+      {
+        "label": "Kriterien",
+        "glyph": "chart",
+        "caption": "gewichten und abwägen",
+        "detail": "Kriterien aus mehreren Perspektiven werden aufgestellt und gewichtet."
+      },
+      {
+        "label": "Folgen",
+        "glyph": "globe",
+        "caption": "kurz- und langfristig",
+        "detail": "Entscheidung und Folgen werden aus persönlicher, gesellschaftlicher und ethischer Sicht reflektiert."
+      }
+    ]
+  },
+  {
+    "id": "b12-dna-rna",
+    "title": "DNA und RNA im Modell vergleichen",
+    "parts": [
+      {
+        "label": "Nukleotid",
+        "glyph": "sequence",
+        "caption": "Zucker, Phosphat, Base",
+        "detail": "Jedes Nukleotid besteht aus Desoxyribose, Phosphat und einer der Basen A, T, G, C."
+      },
+      {
+        "label": "Doppelhelix",
+        "glyph": "dna",
+        "caption": "antiparallel",
+        "detail": "Zwei antiparallele Stränge winden sich zur Doppelhelix."
+      },
+      {
+        "label": "Basenpaarung",
+        "glyph": "mutation",
+        "caption": "A–T und G–C",
+        "detail": "A paart über zwei, G über drei Wasserstoffbrücken mit seinem Partner."
+      },
+      {
+        "label": "RNA",
+        "glyph": "rna",
+        "caption": "Ribose, Uracil",
+        "detail": "RNA enthält Ribose und Uracil und ist meist einzelsträngig."
+      }
+    ]
+  },
+  {
+    "id": "b12-genetischer-code",
+    "title": "Den genetischen Code anwenden",
+    "parts": [
+      {
+        "label": "Codon",
+        "glyph": "sequence",
+        "caption": "drei Basen",
+        "detail": "Drei Basen der mRNA bilden ein Codon für eine Aminosäure."
+      },
+      {
+        "label": "Codesonne",
+        "glyph": "codon",
+        "caption": "von innen lesen",
+        "detail": "Die Codesonne wird vom 5′-Ende her von innen nach außen gelesen."
+      },
+      {
+        "label": "Start und Stopp",
+        "glyph": "ribosome",
+        "caption": "AUG · UAA UAG UGA",
+        "detail": "AUG startet mit Methionin; drei Stoppcodons beenden die Translation."
+      },
+      {
+        "label": "Eigenschaften",
+        "glyph": "document",
+        "caption": "eindeutig, degeneriert",
+        "detail": "Der Code ist eindeutig, degeneriert, kommafrei und nahezu universell."
+      }
+    ]
+  },
+  {
+    "id": "b12-proteinbiosynthese",
+    "title": "Proteinbiosynthese bei Eukaryoten",
+    "parts": [
+      {
+        "label": "Gen",
+        "glyph": "gene",
+        "caption": "Exons und Introns",
+        "detail": "Ein eukaryotisches Gen besteht aus Promotor, Exons und Introns."
+      },
+      {
+        "label": "Transkription",
+        "glyph": "nucleus",
+        "caption": "DNA → prä-mRNA",
+        "detail": "Die RNA-Polymerase bildet im Kern eine prä-mRNA."
+      },
+      {
+        "label": "Prozessierung",
+        "glyph": "rna",
+        "caption": "Kappe, Schwanz, Spleißen",
+        "detail": "Kappe und Poly-A-Schwanz werden angefügt, Introns herausgeschnitten."
+      },
+      {
+        "label": "Translation",
+        "glyph": "ribosome",
+        "caption": "mRNA → Polypeptid",
+        "detail": "Am Ribosom liefern tRNAs passende Aminosäuren für die Peptidkette."
+      }
+    ]
+  },
+  {
+    "id": "b12-genwirkkette",
+    "title": "Proteine und Genwirkketten",
+    "parts": [
+      {
+        "label": "Proteine",
+        "glyph": "protein",
+        "caption": "Enzym, Transport, Struktur",
+        "detail": "Proteine erfüllen als Genprodukte viele Aufgaben."
+      },
+      {
+        "label": "Kette",
+        "glyph": "chain",
+        "caption": "Gen → Enzym → Schritt",
+        "detail": "Jedes Gen codiert ein Enzym für einen Schritt der Stoffwechselkette."
+      },
+      {
+        "label": "Ausfall",
+        "glyph": "warning",
+        "caption": "Zwischenprodukt staut sich",
+        "detail": "Fällt ein Enzym aus, häuft sich sein Substrat an."
+      },
+      {
+        "label": "Merkmal",
+        "glyph": "human",
+        "caption": "Pigment oder Krankheit",
+        "detail": "Das Endprodukt oder sein Fehlen prägt das Merkmal."
+      }
+    ]
+  },
+  {
+    "id": "b12-alternatives-spleissen",
+    "title": "Alternatives Spleißen und Proteinvielfalt",
+    "parts": [
+      {
+        "label": "prä-mRNA",
+        "glyph": "gene",
+        "caption": "viele Exons",
+        "detail": "Die prä-mRNA enthält alle Exons und Introns."
+      },
+      {
+        "label": "Zelltyp A",
+        "glyph": "rna",
+        "caption": "Exons 1, 2, 4",
+        "detail": "In einem Zelltyp wird ein Exon übersprungen."
+      },
+      {
+        "label": "Zelltyp B",
+        "glyph": "rna",
+        "caption": "Exons 1, 3, 4",
+        "detail": "Ein anderer Zelltyp nutzt eine andere Exon-Kombination."
+      },
+      {
+        "label": "Vielfalt",
+        "glyph": "protein",
+        "caption": "ein Gen, mehrere Proteine",
+        "detail": "Aus einem Gen entstehen Proteinvarianten; Selektion kann an ihnen ansetzen."
+      }
+    ]
+  },
+  {
+    "id": "b12-viren-hiv",
+    "title": "HIV: Viren kapern die Proteinbiosynthese",
+    "parts": [
+      {
+        "label": "Bindung",
+        "glyph": "virus",
+        "caption": "gp120 an CD4",
+        "detail": "HIV bindet an CD4 und einen Korezeptor der T-Helferzelle."
+      },
+      {
+        "label": "Umschreiben",
+        "glyph": "rna",
+        "caption": "reverse Transkriptase",
+        "detail": "Die Virus-RNA wird in DNA umgeschrieben."
+      },
+      {
+        "label": "Einbau",
+        "glyph": "dna",
+        "caption": "Integrase, Provirus",
+        "detail": "Die Integrase baut die Virus-DNA ins Wirtsgenom ein."
+      },
+      {
+        "label": "Therapie",
+        "glyph": "pill",
+        "caption": "Kombination von Hemmern",
+        "detail": "Hemmstoffe blockieren Zyklusschritte; Kombinationen verhindern Resistenzen."
+      }
+    ]
+  },
+  {
+    "id": "b12-antisense-knockout",
+    "title": "Gene gezielt stilllegen: Antisense-RNA und Knock-out",
+    "parts": [
+      {
+        "label": "mRNA",
+        "glyph": "rna",
+        "caption": "Sense-Strang",
+        "detail": "Die mRNA trägt die Information für ein Protein."
+      },
+      {
+        "label": "Antisense",
+        "glyph": "sequence",
+        "caption": "komplementär gebunden",
+        "detail": "Antisense-RNA bindet an die mRNA und blockiert die Translation."
+      },
+      {
+        "label": "Knock-down",
+        "glyph": "chart",
+        "caption": "weniger Protein",
+        "detail": "Das Gen bleibt intakt, die Proteinmenge sinkt vorübergehend."
+      },
+      {
+        "label": "Knock-out",
+        "glyph": "scissors",
+        "caption": "Gen dauerhaft aus",
+        "detail": "Ein Knock-out zerstört das Gen und zeigt seine Funktion."
+      }
+    ]
+  },
+  {
+    "id": "b12-antibiotika-ribosomen",
+    "title": "Antibiotika greifen die bakterielle Proteinbiosynthese an",
+    "parts": [
+      {
+        "label": "Bakterium",
+        "glyph": "bacterium",
+        "caption": "70S-Ribosomen",
+        "detail": "Bakterien haben 70S-Ribosomen und keinen Zellkern."
+      },
+      {
+        "label": "Mensch",
+        "glyph": "nucleus",
+        "caption": "80S-Ribosomen",
+        "detail": "Menschliche Zellen bilden Proteine an 80S-Ribosomen."
+      },
+      {
+        "label": "Angriffsort",
+        "glyph": "ribosome",
+        "caption": "30S oder 50S",
+        "detail": "Antibiotika binden an bakterienspezifische Untereinheiten."
+      },
+      {
+        "label": "Resistenz",
+        "glyph": "pill",
+        "caption": "gezielt einsetzen",
+        "detail": "Bakterien werden resistent; Antibiotika werden deshalb gezielt eingesetzt."
+      }
+    ]
+  },
+  {
+    "id": "b12-genregulation",
+    "title": "Genaktivität bei Eukaryoten regulieren",
+    "parts": [
+      {
+        "label": "Promotor",
+        "glyph": "gene",
+        "caption": "Initiationskomplex",
+        "detail": "Am Promotor lagern sich RNA-Polymerase und Faktoren an."
+      },
+      {
+        "label": "Enhancer",
+        "glyph": "switch",
+        "caption": "Aktivator verstärkt",
+        "detail": "Aktivatoren am Enhancer fördern die Transkription über eine DNA-Schleife."
+      },
+      {
+        "label": "Silencer",
+        "glyph": "warning",
+        "caption": "Repressor hemmt",
+        "detail": "Repressoren am Silencer senken die Transkription."
+      },
+      {
+        "label": "Zelltyp",
+        "glyph": "stemcell",
+        "caption": "andere Gene aktiv",
+        "detail": "Verschiedene Faktorkombinationen ergeben verschiedene Zelltypen."
+      }
+    ]
+  },
+  {
+    "id": "b12-epigenetik",
+    "title": "Epigenetik: Methylierung und X-Inaktivierung",
+    "parts": [
+      {
+        "label": "Methylierung",
+        "glyph": "methyl",
+        "caption": "Cytosin markiert",
+        "detail": "Methylgruppen am Promotor legen ein Gen still."
+      },
+      {
+        "label": "Weitergabe",
+        "glyph": "mitosis",
+        "caption": "bei Zellteilung kopiert",
+        "detail": "Methylierungsmuster werden bei Zellteilungen weitergegeben."
+      },
+      {
+        "label": "X-Inaktivierung",
+        "glyph": "xchrom",
+        "caption": "Barr-Körperchen",
+        "detail": "In weiblichen Zellen wird ein X zufällig stillgelegt."
+      },
+      {
+        "label": "Umwelt",
+        "glyph": "globe",
+        "caption": "Ernährung, Stress",
+        "detail": "Umwelteinflüsse können epigenetische Muster verändern."
+      }
+    ]
+  },
+  {
+    "id": "b12-stammzellen",
+    "title": "Stammzellen in Forschung und Medizin bewerten",
+    "parts": [
+      {
+        "label": "totipotent",
+        "glyph": "cell",
+        "caption": "Zygote",
+        "detail": "Aus der Zygote kann ein ganzer Organismus entstehen."
+      },
+      {
+        "label": "pluripotent",
+        "glyph": "stemcell",
+        "caption": "alle Zelltypen",
+        "detail": "Embryonale und iPS-Zellen bilden alle Zelltypen des Körpers."
+      },
+      {
+        "label": "multipotent",
+        "glyph": "nucleus",
+        "caption": "Gewebe-Stammzellen",
+        "detail": "Adulte Stammzellen bilden Zelltypen ihres Gewebes."
+      },
+      {
+        "label": "Ethik",
+        "glyph": "paragraph",
+        "caption": "ESchG und StZG",
+        "detail": "Gesetze regeln den Umgang mit Embryonen und Stammzelllinien."
+      }
+    ]
+  },
+  {
+    "id": "b12-rnai-histone",
+    "title": "RNA-Interferenz und Histonmodifikation",
+    "parts": [
+      {
+        "label": "Histone",
+        "glyph": "chromosome",
+        "caption": "Verpackung der DNA",
+        "detail": "DNA ist um Histone gewickelt."
+      },
+      {
+        "label": "Acetylierung",
+        "glyph": "switch",
+        "caption": "Chromatin locker",
+        "detail": "Acetylierte Histone geben Gene für die Transkription frei."
+      },
+      {
+        "label": "Dicer",
+        "glyph": "scissors",
+        "caption": "dsRNA schneiden",
+        "detail": "Dicer zerlegt doppelsträngige RNA in kurze Stücke."
+      },
+      {
+        "label": "RISC",
+        "glyph": "rna",
+        "caption": "mRNA abbauen",
+        "detail": "RISC baut komplementäre mRNA ab oder blockiert sie."
+      }
+    ]
+  },
+  {
+    "id": "b12-replikation-pcr",
+    "title": "Replikation und PCR vergleichen",
+    "parts": [
+      {
+        "label": "Replikation",
+        "glyph": "fork",
+        "caption": "semikonservativ",
+        "detail": "Helikase, Primase, Polymerase und Ligase kopieren die DNA."
+      },
+      {
+        "label": "Denaturierung",
+        "glyph": "thermo",
+        "caption": "95 °C trennt",
+        "detail": "Hitze trennt die Stränge und ersetzt die Helikase."
+      },
+      {
+        "label": "Primer",
+        "glyph": "sequence",
+        "caption": "Anfang und Ende",
+        "detail": "Synthetische Primer begrenzen den Zielabschnitt."
+      },
+      {
+        "label": "Verdopplung",
+        "glyph": "chart",
+        "caption": "2 hoch n Kopien",
+        "detail": "Jeder Zyklus verdoppelt die Zahl der Zielabschnitte."
+      }
+    ]
+  },
+  {
+    "id": "b12-zellzyklus-mitose",
+    "title": "Zellzyklus und Mitose",
+    "parts": [
+      {
+        "label": "Interphase",
+        "glyph": "cycle",
+        "caption": "G1, S, G2",
+        "detail": "Wachstum, Replikation und Vorbereitung der Teilung."
+      },
+      {
+        "label": "Pro- und Metaphase",
+        "glyph": "chromosome",
+        "caption": "verdichten, anordnen",
+        "detail": "Chromosomen verdichten sich und ordnen sich in der Äquatorialebene."
+      },
+      {
+        "label": "Anaphase",
+        "glyph": "mitosis",
+        "caption": "Chromatiden trennen",
+        "detail": "Spindelfasern ziehen die Schwesterchromatiden zu den Polen."
+      },
+      {
+        "label": "Bedeutung",
+        "glyph": "stemcell",
+        "caption": "Wachstum, Reparatur",
+        "detail": "Identische Tochterzellen ermöglichen Wachstum und Reparatur."
+      }
+    ]
+  },
+  {
+    "id": "b12-dna-reparatur",
+    "title": "Reparaturenzyme schützen die DNA",
+    "parts": [
+      {
+        "label": "Schaden",
+        "glyph": "mutation",
+        "caption": "veränderte Base",
+        "detail": "Eine Base wird chemisch verändert, etwa Cytosin zu Uracil."
+      },
+      {
+        "label": "Erkennen",
+        "glyph": "scissors",
+        "caption": "Glykosylase entfernt",
+        "detail": "Eine Glykosylase entfernt die falsche Base."
+      },
+      {
+        "label": "Auffüllen",
+        "glyph": "fork",
+        "caption": "Vorlage Gegenstrang",
+        "detail": "Die Polymerase setzt die richtige Base nach dem Gegenstrang ein."
+      },
+      {
+        "label": "Schutz",
+        "glyph": "shield",
+        "caption": "Mutationen verhindert",
+        "detail": "Reparatur verhindert, dass Schäden zu Mutationen werden."
+      }
+    ]
+  },
+  {
+    "id": "b12-apoptose-krebs",
+    "title": "Störungen des Zellzyklus: Apoptose und Tumorbildung",
+    "parts": [
+      {
+        "label": "Kontrollpunkt",
+        "glyph": "cycle",
+        "caption": "p53 prüft",
+        "detail": "Kontrollpunkte halten den Zyklus bei DNA-Schäden an."
+      },
+      {
+        "label": "Apoptose",
+        "glyph": "cell",
+        "caption": "geordneter Zelltod",
+        "detail": "Stark geschädigte Zellen sterben geordnet ohne Entzündung."
+      },
+      {
+        "label": "Onkogen",
+        "glyph": "warning",
+        "caption": "Gaspedal klemmt",
+        "detail": "Überaktive Proto-Onkogene treiben die Teilung an."
+      },
+      {
+        "label": "Tumor",
+        "glyph": "mitosis",
+        "caption": "mehrere Mutationen",
+        "detail": "Erst mehrere Mutationen lassen Zellen unkontrolliert wachsen."
+      }
+    ]
+  },
+  {
+    "id": "b12-meiose",
+    "title": "Meiose bei Frau und Mann",
+    "parts": [
+      {
+        "label": "Paarung",
+        "glyph": "chromosome",
+        "caption": "Homologe, Crossing-over",
+        "detail": "In Prophase I paaren sich homologe Chromosomen."
+      },
+      {
+        "label": "Meiose I",
+        "glyph": "mitosis",
+        "caption": "Reduktion 2n → n",
+        "detail": "Die homologen Chromosomen werden getrennt."
+      },
+      {
+        "label": "Meiose II",
+        "glyph": "meiosis",
+        "caption": "Chromatiden trennen",
+        "detail": "Die Schwesterchromatiden werden getrennt."
+      },
+      {
+        "label": "Geschlechter",
+        "glyph": "human",
+        "caption": "4 Spermien · 1 Eizelle",
+        "detail": "Männer bilden vier Spermien, Frauen eine Eizelle und Polkörperchen."
+      }
+    ]
+  },
+  {
+    "id": "b12-neukombination-vielfalt",
+    "title": "Neukombination als Motor der Vielfalt",
+    "parts": [
+      {
+        "label": "Verteilung",
+        "glyph": "meiosis",
+        "caption": "2 hoch 23 Möglichkeiten",
+        "detail": "Homologe werden unabhängig auf die Keimzellen verteilt."
+      },
+      {
+        "label": "Crossing-over",
+        "glyph": "chromosome",
+        "caption": "Abschnitte getauscht",
+        "detail": "Homologe tauschen Abschnitte und kombinieren Allele neu."
+      },
+      {
+        "label": "Befruchtung",
+        "glyph": "cell",
+        "caption": "zufällige Paarung",
+        "detail": "Welche Keimzellen verschmelzen, ist zufällig."
+      },
+      {
+        "label": "Biodiversität",
+        "glyph": "globe",
+        "caption": "Variabilität für Selektion",
+        "detail": "Neu kombinierte Genotypen sind Grundlage für Anpassung."
+      }
+    ]
+  },
+  {
+    "id": "b12-genommutationen",
+    "title": "Genommutationen im Karyogramm erkennen",
+    "parts": [
+      {
+        "label": "Karyogramm",
+        "glyph": "karyogram",
+        "caption": "22 Paare plus XX/XY",
+        "detail": "Chromosomen werden nach Größe und Bandenmuster geordnet."
+      },
+      {
+        "label": "Non-Disjunction",
+        "glyph": "meiosis",
+        "caption": "falsche Trennung",
+        "detail": "Bleiben Chromosomen zusammen, entsteht eine falsche Zahl."
+      },
+      {
+        "label": "Trisomie 21",
+        "glyph": "chromosome",
+        "caption": "47 Chromosomen",
+        "detail": "Chromosom 21 liegt dreifach vor."
+      },
+      {
+        "label": "Ebenen",
+        "glyph": "document",
+        "caption": "Genotyp ≠ Krankheit",
+        "detail": "Eine Genotypänderung ist nicht gleich Krankheit."
+      }
+    ]
+  },
+  {
+    "id": "b12-genmutationen",
+    "title": "Genmutationen und ihre Folgen für Proteine",
+    "parts": [
+      {
+        "label": "Austausch",
+        "glyph": "mutation",
+        "caption": "stumm oder Fehlsinn",
+        "detail": "Ein Basenaustausch ändert ein Codon."
+      },
+      {
+        "label": "Raster",
+        "glyph": "sequence",
+        "caption": "Deletion, Insertion",
+        "detail": "Fehlende oder zusätzliche Basen verschieben das Leseraster."
+      },
+      {
+        "label": "Mutagene",
+        "glyph": "warning",
+        "caption": "UV, Rauch, Strahlung",
+        "detail": "Mutagene erhöhen die Mutationsrate."
+      },
+      {
+        "label": "Vererbung",
+        "glyph": "pedigree",
+        "caption": "nur Keimbahn",
+        "detail": "Nur Keimbahnmutationen werden an Kinder weitergegeben."
+      }
+    ]
+  },
+  {
+    "id": "b12-crispr",
+    "title": "Erbanlagen gezielt verändern: CRISPR/Cas",
+    "parts": [
+      {
+        "label": "Leit-RNA",
+        "glyph": "sequence",
+        "caption": "20 Basen Zielsuche",
+        "detail": "Die Leit-RNA führt Cas9 zur komplementären Sequenz."
+      },
+      {
+        "label": "Schnitt",
+        "glyph": "scissors",
+        "caption": "Cas9 neben PAM",
+        "detail": "Cas9 schneidet beide Stränge neben der PAM."
+      },
+      {
+        "label": "Endverknüpfung",
+        "glyph": "mutation",
+        "caption": "Gen aus",
+        "detail": "Fehlerhafte Reparatur schaltet das Gen aus."
+      },
+      {
+        "label": "Vorlage",
+        "glyph": "dna",
+        "caption": "gezielte Änderung",
+        "detail": "Mit Vorlage wird die gewünschte Sequenz eingebaut."
+      }
+    ]
+  },
+  {
+    "id": "b12-gentechnik-bewerten",
+    "title": "Anwendungen der Gentechnik bewerten",
+    "parts": [
+      {
+        "label": "Medizin",
+        "glyph": "pill",
+        "caption": "Insulin aus Bakterien",
+        "detail": "Veränderte Mikroorganismen produzieren Arzneistoffe."
+      },
+      {
+        "label": "Landwirtschaft",
+        "glyph": "plant",
+        "caption": "Bt-Mais",
+        "detail": "Pflanzen mit neuen Eigenschaften werden gezüchtet."
+      },
+      {
+        "label": "Gentherapie",
+        "glyph": "stemcell",
+        "caption": "somatisch oder Keimbahn",
+        "detail": "Somatische Eingriffe betreffen nur die behandelte Person."
+      },
+      {
+        "label": "Bewertung",
+        "glyph": "scale",
+        "caption": "kein Fehlschluss",
+        "detail": "Natürlich heißt nicht gut, künstlich nicht schlecht."
+      }
+    ]
+  },
+  {
+    "id": "b12-gonosomen-polyploidie",
+    "title": "Gonosomale Abweichungen und Polyploidie",
+    "parts": [
+      {
+        "label": "Turner",
+        "glyph": "xchrom",
+        "caption": "45,X",
+        "detail": "Ein Gonosom fehlt; Betroffene sind weiblich."
+      },
+      {
+        "label": "Klinefelter",
+        "glyph": "chromosome",
+        "caption": "47,XXY",
+        "detail": "Ein zusätzliches X bei männlichem Geschlecht."
+      },
+      {
+        "label": "Ausgleich",
+        "glyph": "methyl",
+        "caption": "X-Inaktivierung",
+        "detail": "Überzählige X werden stillgelegt; die Folgen sind milder."
+      },
+      {
+        "label": "Polyploidie",
+        "glyph": "plant",
+        "caption": "ganze Sätze vervielfacht",
+        "detail": "Bei Pflanzen häufig und züchterisch genutzt."
+      }
+    ]
+  },
+  {
+    "id": "b12-monohybrid",
+    "title": "Monohybride Erbgänge vorhersagen",
+    "parts": [
+      {
+        "label": "Allele",
+        "glyph": "chromosome",
+        "caption": "homo- oder heterozygot",
+        "detail": "Zwei Allele eines Gens bestimmen den Genotyp."
+      },
+      {
+        "label": "Uniformität",
+        "glyph": "pea",
+        "caption": "F1 gleich",
+        "detail": "Kreuzt man Reinerbige, sind alle F1 gleich."
+      },
+      {
+        "label": "Spaltung",
+        "glyph": "punnett",
+        "caption": "3 : 1 oder 1 : 2 : 1",
+        "detail": "Die F2 spaltet nach festen Verhältnissen auf."
+      },
+      {
+        "label": "Kodominanz",
+        "glyph": "human",
+        "caption": "Blutgruppe AB",
+        "detail": "Beim AB0-System prägen sich A und B gemeinsam aus."
+      }
+    ]
+  },
+  {
+    "id": "b12-dihybrid",
+    "title": "Dihybride Erbgänge und die Unabhängigkeitsregel",
+    "parts": [
+      {
+        "label": "zwei Gene",
+        "glyph": "chromosome",
+        "caption": "verschiedene Chromosomen",
+        "detail": "Die Gene liegen auf verschiedenen Chromosomen."
+      },
+      {
+        "label": "Keimzellen",
+        "glyph": "meiosis",
+        "caption": "AB, Ab, aB, ab",
+        "detail": "AaBb bildet vier Keimzelltypen."
+      },
+      {
+        "label": "F2",
+        "glyph": "punnett",
+        "caption": "9 : 3 : 3 : 1",
+        "detail": "Sechzehn Kombinationen ergeben vier Phänotypen."
+      },
+      {
+        "label": "Testkreuzung",
+        "glyph": "pea",
+        "caption": "1 : 1 : 1 : 1",
+        "detail": "Mit aabb lässt sich der Genotyp bestimmen."
+      }
+    ]
+  },
+  {
+    "id": "b12-mendel-erkenntnis",
+    "title": "Wie die Vererbungsregeln entdeckt wurden",
+    "parts": [
+      {
+        "label": "Mischvererbung",
+        "glyph": "document",
+        "caption": "vor Mendel",
+        "detail": "Merkmale sollten sich vermischen."
+      },
+      {
+        "label": "Mendel",
+        "glyph": "pea",
+        "caption": "Erbsen zählen",
+        "detail": "Getrennt bleibende Erbfaktoren werden statistisch erschlossen."
+      },
+      {
+        "label": "Chromosomen",
+        "glyph": "chromosome",
+        "caption": "Sutton und Boveri",
+        "detail": "Chromosomen verhalten sich wie Mendels Faktoren."
+      },
+      {
+        "label": "DNA",
+        "glyph": "dna",
+        "caption": "molekulare Grundlage",
+        "detail": "Die Doppelhelix erklärt die Erbfaktoren molekular."
+      }
+    ]
+  },
+  {
+    "id": "b12-kreuzung-statistik",
+    "title": "Kreuzungsexperimente statistisch auswerten",
+    "parts": [
+      {
+        "label": "Zufall",
+        "glyph": "dice",
+        "caption": "jede Befruchtung",
+        "detail": "Jede Befruchtung ist ein Zufallsereignis."
+      },
+      {
+        "label": "kleine Zahl",
+        "glyph": "chart",
+        "caption": "große Abweichung",
+        "detail": "Wenige Nachkommen weichen oft stark ab."
+      },
+      {
+        "label": "große Zahl",
+        "glyph": "punnett",
+        "caption": "nahe 3 : 1",
+        "detail": "Viele Nachkommen nähern sich dem Erwartungswert."
+      },
+      {
+        "label": "Prüfen",
+        "glyph": "document",
+        "caption": "erwartet und beobachtet",
+        "detail": "Beobachtete und erwartete Zahlen werden verglichen."
+      }
+    ]
+  },
+  {
+    "id": "b12-genkopplung",
+    "title": "Genkopplung und Genaustausch",
+    "parts": [
+      {
+        "label": "Kopplung",
+        "glyph": "chromosome",
+        "caption": "ein Chromosom",
+        "detail": "Gene auf einem Chromosom bleiben zusammen."
+      },
+      {
+        "label": "Crossing-over",
+        "glyph": "chromosome",
+        "caption": "Rekombinanten",
+        "detail": "Austausch zwischen den Genen ergibt neue Kombinationen."
+      },
+      {
+        "label": "Häufigkeit",
+        "glyph": "chart",
+        "caption": "Anteil der Rekombinanten",
+        "detail": "Der Anteil wächst mit dem Abstand der Gene."
+      },
+      {
+        "label": "Genkarte",
+        "glyph": "timeline",
+        "caption": "Reihenfolge der Gene",
+        "detail": "Rekombinationshäufigkeiten ergeben Genkarten."
+      }
+    ]
+  },
+  {
+    "id": "b12-epigenetische-vererbung",
+    "title": "Epigenetische Vererbung und genomische Prägung",
+    "parts": [
+      {
+        "label": "Umwelt",
+        "glyph": "field",
+        "caption": "Ernährung der Mutter",
+        "detail": "Bedingungen in der Schwangerschaft wirken auf das Kind."
+      },
+      {
+        "label": "Markierung",
+        "glyph": "methyl",
+        "caption": "Methylierung ändert sich",
+        "detail": "Epigenetische Muster der Nachkommen verändern sich."
+      },
+      {
+        "label": "Prägung",
+        "glyph": "pedigree",
+        "caption": "nur ein Elternteil aktiv",
+        "detail": "Bei geprägten Genen wird nur ein Allel abgelesen."
+      },
+      {
+        "label": "Grenzen",
+        "glyph": "warning",
+        "caption": "Befunde vorläufig",
+        "detail": "Beim Menschen sind viele Befunde noch vorläufig."
+      }
+    ]
+  },
+  {
+    "id": "b12-stammbaumanalyse",
+    "title": "Erbgänge im Familienstammbaum analysieren",
+    "parts": [
+      {
+        "label": "Symbole",
+        "glyph": "pedigree",
+        "caption": "Quadrat, Kreis",
+        "detail": "Männer als Quadrat, Frauen als Kreis, Betroffene gefüllt."
+      },
+      {
+        "label": "dominant",
+        "glyph": "human",
+        "caption": "jede Generation",
+        "detail": "Betroffene haben betroffene Eltern."
+      },
+      {
+        "label": "rezessiv",
+        "glyph": "people",
+        "caption": "gesunde Überträger",
+        "detail": "Gesunde Eltern können ein betroffenes Kind haben."
+      },
+      {
+        "label": "X-rezessiv",
+        "glyph": "xchrom",
+        "caption": "vor allem Männer",
+        "detail": "Konduktorinnen geben das Allel an Söhne weiter."
+      }
+    ]
+  },
+  {
+    "id": "b12-familienberatung",
+    "title": "Methoden der genetischen Familienberatung",
+    "parts": [
+      {
+        "label": "Stammbaum",
+        "glyph": "pedigree",
+        "caption": "Risiko schätzen",
+        "detail": "Die Familiengeschichte zeigt den Erbgang."
+      },
+      {
+        "label": "Heterozygotentest",
+        "glyph": "sequence",
+        "caption": "Überträger erkennen",
+        "detail": "Ein Gentest zeigt, ob Gesunde ein Allel tragen."
+      },
+      {
+        "label": "Pränataldiagnostik",
+        "glyph": "human",
+        "caption": "invasiv oder nicht",
+        "detail": "Untersuchungen des Ungeborenen mit unterschiedlicher Aussagekraft."
+      },
+      {
+        "label": "Recht",
+        "glyph": "paragraph",
+        "caption": "Beratung, Nichtwissen",
+        "detail": "Das Gendiagnostikgesetz schützt Selbstbestimmung."
+      }
+    ]
+  },
+  {
+    "id": "b12-dna-analytik",
+    "title": "DNA-Analytik: Gelelektrophorese, Fingerabdruck, Sequenzierung",
+    "parts": [
+      {
+        "label": "PCR",
+        "glyph": "thermo",
+        "caption": "STR vervielfältigen",
+        "detail": "Kurze Wiederholungsabschnitte werden vervielfältigt."
+      },
+      {
+        "label": "Gel",
+        "glyph": "gel",
+        "caption": "nach Länge trennen",
+        "detail": "Kleine Fragmente wandern weiter zur Anode."
+      },
+      {
+        "label": "Fingerabdruck",
+        "glyph": "sequence",
+        "caption": "Muster vergleichen",
+        "detail": "Das Muster vieler Orte ist nahezu einzigartig."
+      },
+      {
+        "label": "Ethik",
+        "glyph": "paragraph",
+        "caption": "Daten schützen",
+        "detail": "Gentests verlangen rechtliche und ethische Grenzen."
+      }
+    ]
+  },
+  {
+    "id": "b12-pid-personalisierte-medizin",
+    "title": "Präimplantationsdiagnostik und personalisierte Medizin",
+    "parts": [
+      {
+        "label": "Embryo",
+        "glyph": "cell",
+        "caption": "Zellen untersuchen",
+        "detail": "Vor der Übertragung werden Zellen des Embryos getestet."
+      },
+      {
+        "label": "Ethikkommission",
+        "glyph": "paragraph",
+        "caption": "Ausnahme im ESchG",
+        "detail": "Die PID ist nur ausnahmsweise erlaubt."
+      },
+      {
+        "label": "Tumorgenetik",
+        "glyph": "mutation",
+        "caption": "Ziel des Wirkstoffs",
+        "detail": "Mutationen im Tumor bestimmen die Therapie."
+      },
+      {
+        "label": "Dosis",
+        "glyph": "pill",
+        "caption": "Abbau nach Genotyp",
+        "detail": "Genvarianten beeinflussen den Medikamentenabbau."
+      }
+    ]
+  },
+  {
+    "id": "b12-molekulare-homologien",
+    "title": "Molekulare Homologien und Stammbäume",
+    "parts": [
+      {
+        "label": "Sequenzen",
+        "glyph": "sequence",
+        "caption": "gleiche Gene vergleichen",
+        "detail": "Homologe Sequenzen werden Position für Position verglichen."
+      },
+      {
+        "label": "Unterschiede",
+        "glyph": "chart",
+        "caption": "zählen",
+        "detail": "Mehr Unterschiede bedeuten längere getrennte Evolution."
+      },
+      {
+        "label": "Tabelle",
+        "glyph": "document",
+        "caption": "Paare vergleichen",
+        "detail": "Eine Distanztabelle fasst alle Paare zusammen."
+      },
+      {
+        "label": "Stammbaum",
+        "glyph": "tree",
+        "caption": "nächste zuerst",
+        "detail": "Die ähnlichsten Arten werden zuerst verbunden."
+      }
+    ]
+  },
+  {
+    "id": "b12-kladogramm",
+    "title": "Kladogramme aus ursprünglichen und abgeleiteten Merkmalen",
+    "parts": [
+      {
+        "label": "Außengruppe",
+        "glyph": "fossil",
+        "caption": "ursprüngliche Merkmale",
+        "detail": "Die Außengruppe zeigt den Ausgangszustand."
+      },
+      {
+        "label": "abgeleitet",
+        "glyph": "bird",
+        "caption": "neues Merkmal",
+        "detail": "Abgeleitete Merkmale entstehen in einer Linie neu."
+      },
+      {
+        "label": "Kladogramm",
+        "glyph": "tree",
+        "caption": "Merkmale auf Ästen",
+        "detail": "Jedes abgeleitete Merkmal steht auf genau einem Ast."
+      },
+      {
+        "label": "Gruppe",
+        "glyph": "group",
+        "caption": "monophyletisch",
+        "detail": "Natürliche Gruppen umfassen einen Vorfahren und alle Nachkommen."
+      }
+    ]
+  },
+  {
+    "id": "b12-systematik-artbegriff",
+    "title": "Lebewesen ordnen: von Linné zum natürlichen System",
+    "parts": [
+      {
+        "label": "Linné",
+        "glyph": "document",
+        "caption": "Ähnlichkeit",
+        "detail": "Ordnung nach äußerer Ähnlichkeit, Arten unveränderlich."
+      },
+      {
+        "label": "Darwin",
+        "glyph": "tree",
+        "caption": "Abstammung",
+        "detail": "Das natürliche System ordnet nach Verwandtschaft."
+      },
+      {
+        "label": "Moleküle",
+        "glyph": "dna",
+        "caption": "drei Domänen",
+        "detail": "Sequenzvergleiche veränderten die Großgliederung."
+      },
+      {
+        "label": "Artbegriff",
+        "glyph": "bird",
+        "caption": "morphologisch",
+        "detail": "Arten nach Merkmalen, mit Grenzen bei Zwillingsarten."
+      }
+    ]
+  },
+  {
+    "id": "b12-arten-bestimmen",
+    "title": "Tier- und Pflanzenarten bestimmen",
+    "parts": [
+      {
+        "label": "Merkmal",
+        "glyph": "plant",
+        "caption": "genau beobachten",
+        "detail": "Eindeutige Merkmale werden genau betrachtet."
+      },
+      {
+        "label": "Schlüssel",
+        "glyph": "key",
+        "caption": "zwei Möglichkeiten",
+        "detail": "Jeder Schritt bietet zwei Beschreibungen."
+      },
+      {
+        "label": "App",
+        "glyph": "globe",
+        "caption": "Vorschlag prüfen",
+        "detail": "App-Vorschläge werden mit Merkmalen überprüft."
+      },
+      {
+        "label": "Naturschutz",
+        "glyph": "shield",
+        "caption": "beobachten statt sammeln",
+        "detail": "Im Freiland gelten Schutzregeln."
+      }
+    ]
+  },
+  {
+    "id": "b12-evolution-mensch",
+    "title": "Evolution des Menschen",
+    "parts": [
+      {
+        "label": "Primaten",
+        "glyph": "primate",
+        "caption": "gemeinsamer Vorfahr",
+        "detail": "Mensch, Schimpanse und Bonobo teilen einen Vorfahren."
+      },
+      {
+        "label": "Afrika",
+        "glyph": "fossil",
+        "caption": "aufrechter Gang",
+        "detail": "Frühe Homininen gingen aufrecht."
+      },
+      {
+        "label": "Gattung Homo",
+        "glyph": "human",
+        "caption": "Werkzeuge, Auswanderung",
+        "detail": "Mehrere Menschenarten lebten zeitgleich."
+      },
+      {
+        "label": "Ausbreitung",
+        "glyph": "globe",
+        "caption": "Out of Africa",
+        "detail": "Homo sapiens verbreitete sich von Afrika aus."
+      }
+    ]
+  },
+  {
+    "id": "b12-darwin-lamarck",
+    "title": "Darwin und Lamarck: Erklärungen im Vergleich",
+    "parts": [
+      {
+        "label": "Lamarck",
+        "glyph": "giraffe",
+        "caption": "Gebrauch und Vererbung",
+        "detail": "Erworbene Eigenschaften sollten vererbt werden."
+      },
+      {
+        "label": "Variation",
+        "glyph": "group",
+        "caption": "erbliche Unterschiede",
+        "detail": "Individuen unterscheiden sich erblich."
+      },
+      {
+        "label": "Selektion",
+        "glyph": "bell",
+        "caption": "Angepasste vermehren sich",
+        "detail": "Mehr Nachkommen der Angepassteren verändern die Population."
+      },
+      {
+        "label": "Genetik",
+        "glyph": "dna",
+        "caption": "stützt Darwin",
+        "detail": "Variation entsteht zufällig, Erworbenes wird nicht vererbt."
+      }
+    ]
+  },
+  {
+    "id": "b12-evolutionsfaktoren",
+    "title": "Synthetische Evolutionstheorie: Evolutionsfaktoren",
+    "parts": [
+      {
+        "label": "Mutation",
+        "glyph": "mutation",
+        "caption": "neue Allele",
+        "detail": "Mutationen schaffen neue Allele."
+      },
+      {
+        "label": "Rekombination",
+        "glyph": "meiosis",
+        "caption": "neue Kombinationen",
+        "detail": "Meiose und Befruchtung mischen Allele neu."
+      },
+      {
+        "label": "Selektion",
+        "glyph": "bell",
+        "caption": "Fitness",
+        "detail": "Fortpflanzungserfolg verändert Allelhäufigkeiten gerichtet."
+      },
+      {
+        "label": "Drift",
+        "glyph": "dice",
+        "caption": "Zufall",
+        "detail": "In kleinen Populationen ändern sich Häufigkeiten zufällig."
+      }
+    ]
+  },
+  {
+    "id": "b12-selektionsformen",
+    "title": "Selektionsformen: stabilisierend, transformierend, disruptiv",
+    "parts": [
+      {
+        "label": "stabilisierend",
+        "glyph": "bell",
+        "caption": "Mitte begünstigt",
+        "detail": "Die Verteilung wird schmaler."
+      },
+      {
+        "label": "transformierend",
+        "glyph": "graph",
+        "caption": "Extrem begünstigt",
+        "detail": "Der Mittelwert verschiebt sich."
+      },
+      {
+        "label": "disruptiv",
+        "glyph": "bell",
+        "caption": "zwei Gipfel",
+        "detail": "Beide Extreme werden begünstigt."
+      },
+      {
+        "label": "Umwelt",
+        "glyph": "globe",
+        "caption": "Selektionsfaktor",
+        "detail": "Die Umwelt bestimmt die Selektionsform."
+      }
+    ]
+  },
+  {
+    "id": "b12-artbildung",
+    "title": "Artbildung durch Isolation",
+    "parts": [
+      {
+        "label": "Population",
+        "glyph": "group",
+        "caption": "Genfluss",
+        "detail": "Alle Individuen pflanzen sich miteinander fort."
+      },
+      {
+        "label": "Barriere",
+        "glyph": "island",
+        "caption": "geographische Isolation",
+        "detail": "Eine Barriere trennt die Teilpopulationen."
+      },
+      {
+        "label": "Auseinander",
+        "glyph": "tree",
+        "caption": "Genpools divergieren",
+        "detail": "Unabhängige Evolution verändert die Genpools."
+      },
+      {
+        "label": "neue Art",
+        "glyph": "bird",
+        "caption": "reproduktiv isoliert",
+        "detail": "Bei Kontakt ist keine fruchtbare Paarung mehr möglich."
+      }
+    ]
+  },
+  {
+    "id": "b12-koevolution",
+    "title": "Koevolution: wechselseitige Angepasstheit",
+    "parts": [
+      {
+        "label": "Blüte",
+        "glyph": "flower",
+        "caption": "langer Sporn",
+        "detail": "Lange Sporne werden besser bestäubt."
+      },
+      {
+        "label": "Bestäuber",
+        "glyph": "insect",
+        "caption": "langer Rüssel",
+        "detail": "Lange Rüssel erreichen mehr Nektar."
+      },
+      {
+        "label": "Wettrüsten",
+        "glyph": "nest",
+        "caption": "Kuckuck und Wirt",
+        "detail": "Täuschung und Erkennung verbessern sich wechselseitig."
+      },
+      {
+        "label": "Selektion",
+        "glyph": "scale",
+        "caption": "gegenseitig",
+        "detail": "Jede Art wirkt als Selektionsfaktor für die andere."
+      }
+    ]
+  },
+  {
+    "id": "b12-kulturelle-evolution",
+    "title": "Soziale und kulturelle Evolution des Menschen",
+    "parts": [
+      {
+        "label": "Tradition",
+        "glyph": "primate",
+        "caption": "Werkzeuge lernen",
+        "detail": "Erlerntes Verhalten wird in Gruppen weitergegeben."
+      },
+      {
+        "label": "Sprache",
+        "glyph": "people",
+        "caption": "Wissen teilen",
+        "detail": "Sprache überträgt Wissen genau."
+      },
+      {
+        "label": "Speicher",
+        "glyph": "document",
+        "caption": "Schrift und Daten",
+        "detail": "Wissen wird unabhängig vom Einzelnen gespeichert."
+      },
+      {
+        "label": "Verbreitung",
+        "glyph": "globe",
+        "caption": "alle Kontinente",
+        "detail": "Kultur erlaubt Leben in vielen Lebensräumen."
+      }
+    ]
+  },
+  {
+    "id": "b12-mensch-eingriff-evolution",
+    "title": "Der Mensch verändert Umwelt und Evolution",
+    "parts": [
+      {
+        "label": "Umwelt gestalten",
+        "glyph": "field",
+        "caption": "Ackerbau, Viehzucht",
+        "detail": "Der Mensch passt die Umwelt an sich an."
+      },
+      {
+        "label": "Züchtung",
+        "glyph": "mammal",
+        "caption": "künstliche Selektion",
+        "detail": "Der Mensch wählt Merkmale nach einem Zuchtziel."
+      },
+      {
+        "label": "Genpool",
+        "glyph": "dna",
+        "caption": "Vielfalt geht verloren",
+        "detail": "Hochleistungssorten verdrängen alte Sorten."
+      },
+      {
+        "label": "Missbrauch",
+        "glyph": "warning",
+        "caption": "Sozialdarwinismus",
+        "detail": "Selektion rechtfertigt keine gesellschaftlichen Normen."
+      }
+    ]
+  },
+  {
+    "id": "b12-fitness-adaptiv",
+    "title": "Adaptiver Wert von Verhalten und Gesamtfitness",
+    "parts": [
+      {
+        "label": "Verhalten",
+        "glyph": "bird",
+        "caption": "adaptiver Wert",
+        "detail": "Verhalten wird nach seinem Beitrag zur Fitness untersucht."
+      },
+      {
+        "label": "direkt",
+        "glyph": "nest",
+        "caption": "eigene Nachkommen",
+        "detail": "Eigene Junge erhöhen die direkte Fitness."
+      },
+      {
+        "label": "indirekt",
+        "glyph": "group",
+        "caption": "Verwandte",
+        "detail": "Hilfe für Verwandte erhöht die indirekte Fitness."
+      },
+      {
+        "label": "Gesamtfitness",
+        "glyph": "scale",
+        "caption": "Summe beider",
+        "detail": "Ein Verhalten setzt sich durch, wenn es die Gesamtfitness erhöht."
+      }
+    ]
+  },
+  {
+    "id": "b12-kosten-nutzen",
+    "title": "Kosten-Nutzen-Analyse und Optimalitätsmodelle",
+    "parts": [
+      {
+        "label": "Nutzen",
+        "glyph": "plant",
+        "caption": "Energie, Schutz",
+        "detail": "Nahrung und Sicherheit sind Nutzen eines Verhaltens."
+      },
+      {
+        "label": "Kosten",
+        "glyph": "warning",
+        "caption": "Zeit, Risiko",
+        "detail": "Zeit, Energie und Feindrisiko sind Kosten."
+      },
+      {
+        "label": "Optimum",
+        "glyph": "graph",
+        "caption": "größter Nettonutzen",
+        "detail": "Das Modell sagt das beste Verhalten voraus."
+      },
+      {
+        "label": "Prüfen",
+        "glyph": "chart",
+        "caption": "Beobachtung",
+        "detail": "Beobachtungen bestätigen oder widerlegen das Modell."
+      }
+    ]
+  },
+  {
+    "id": "b12-kooperation-altruismus",
+    "title": "Kooperation und Altruismus",
+    "parts": [
+      {
+        "label": "Kooperation",
+        "glyph": "group",
+        "caption": "gemeinsam jagen",
+        "detail": "Alle Beteiligten profitieren."
+      },
+      {
+        "label": "Altruismus",
+        "glyph": "nest",
+        "caption": "Helfer am Nest",
+        "detail": "Helfer tragen Kosten für andere."
+      },
+      {
+        "label": "Hamilton",
+        "glyph": "scale",
+        "caption": "r · B > C",
+        "detail": "Verwandtenselektion begünstigt Hilfe für Verwandte."
+      },
+      {
+        "label": "Gegenseitigkeit",
+        "glyph": "people",
+        "caption": "reziprok",
+        "detail": "Hilfe wird bei wiederholten Begegnungen erwidert."
+      }
+    ]
+  },
+  {
+    "id": "b12-aggression",
+    "title": "Aggression und ihre Kontrolle",
+    "parts": [
+      {
+        "label": "Drohen",
+        "glyph": "antlers",
+        "caption": "imponieren",
+        "detail": "Drohen kostet wenig und entscheidet oft schon."
+      },
+      {
+        "label": "Kommentkampf",
+        "glyph": "group",
+        "caption": "Kräfte messen",
+        "detail": "Kampf nach Regeln mit begrenztem Risiko."
+      },
+      {
+        "label": "Beschädigung",
+        "glyph": "warning",
+        "caption": "selten",
+        "detail": "Nur bei hohem Wert und Gleichstand."
+      },
+      {
+        "label": "Kontrolle",
+        "glyph": "shield",
+        "caption": "Rang, Revier",
+        "detail": "Rangordnung und Territorialität senken Kampfkosten."
+      }
+    ]
+  },
+  {
+    "id": "b12-partnerwahl",
+    "title": "Partnerwahl und Paarungssysteme",
+    "parts": [
+      {
+        "label": "Investition",
+        "glyph": "nest",
+        "caption": "Weibchen investieren mehr",
+        "detail": "Ungleiche Investition prägt Konkurrenz und Wahl."
+      },
+      {
+        "label": "Wahl",
+        "glyph": "peacock",
+        "caption": "Handicap-Prinzip",
+        "detail": "Kostspielige Merkmale sind ehrliche Signale."
+      },
+      {
+        "label": "Monogamie",
+        "glyph": "bird",
+        "caption": "Paar zieht auf",
+        "detail": "Beide Eltern werden für die Aufzucht gebraucht."
+      },
+      {
+        "label": "Polygamie",
+        "glyph": "group",
+        "caption": "Polygynie, Polyandrie",
+        "detail": "Ein Geschlecht paart sich mit mehreren Partnern."
+      }
+    ]
+  },
+  {
+    "id": "b12-elternaufwand",
+    "title": "Elternaufwand und Eltern-Kind-Konflikt",
+    "parts": [
+      {
+        "label": "Aufwand",
+        "glyph": "nest",
+        "caption": "Füttern, Schützen",
+        "detail": "Investition in Junge kostet künftige Fortpflanzung."
+      },
+      {
+        "label": "Wer pflegt?",
+        "glyph": "mammal",
+        "caption": "nach Fortpflanzungsweise",
+        "detail": "Säugetiere: meist Weibchen; viele Fische: Männchen."
+      },
+      {
+        "label": "Konflikt",
+        "glyph": "scale",
+        "caption": "r = 1 gegen 0,5",
+        "detail": "Junge bewerten sich höher als künftige Geschwister."
+      },
+      {
+        "label": "Entwöhnung",
+        "glyph": "primate",
+        "caption": "Streit um Milch",
+        "detail": "Der Konflikt zeigt sich beim Entwöhnen."
+      }
+    ]
+  },
+  {
+    "id": "b12-kommunikation-signale",
+    "title": "Kommunikation: Signale, Ehrlichkeit und Fälschung",
+    "parts": [
+      {
+        "label": "Sender",
+        "glyph": "wave",
+        "caption": "Signal codieren",
+        "detail": "Ein Sender codiert Information in ein Signal."
+      },
+      {
+        "label": "Empfänger",
+        "glyph": "insect",
+        "caption": "Verhalten ändert sich",
+        "detail": "Der Empfänger decodiert und reagiert."
+      },
+      {
+        "label": "ehrlich",
+        "glyph": "peacock",
+        "caption": "kostspielig",
+        "detail": "Ehrliche Signale sind schwer zu fälschen."
+      },
+      {
+        "label": "Fälschung",
+        "glyph": "warning",
+        "caption": "Mimikry",
+        "detail": "Nachahmer nutzen die Reaktion auf echte Signale aus."
+      }
+    ]
+  },
+  {
+    "id": "b12-primaten-sozialverhalten",
+    "title": "Sozialverhalten von Primaten und Menschen",
+    "parts": [
+      {
+        "label": "Gorilla",
+        "glyph": "primate",
+        "caption": "Harem",
+        "detail": "Ein Silberrücken lebt mit mehreren Weibchen."
+      },
+      {
+        "label": "Schimpanse",
+        "glyph": "group",
+        "caption": "Mehrmännchengruppe",
+        "detail": "Beide Geschlechter haben mehrere Partner."
+      },
+      {
+        "label": "Ursachen",
+        "glyph": "globe",
+        "caption": "exogen und endogen",
+        "detail": "Umwelt sowie Hormone und Gene prägen Sozialsysteme."
+      },
+      {
+        "label": "Mensch",
+        "glyph": "people",
+        "caption": "Biologie und Kultur",
+        "detail": "Menschliches Verhalten ist stark kulturell geprägt."
+      }
+    ]
+  }
+]

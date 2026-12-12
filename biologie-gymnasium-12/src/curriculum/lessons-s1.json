@@ -1,0 +1,354 @@
+[
+  {
+    "id": "b12-basiskonzepte",
+    "lb": 1,
+    "section": "1",
+    "tracks": ["gA", "eA"],
+    "title": "Mit Basiskonzepten fachlich erklären",
+    "period": "B12 LB 1 · Sachkompetenz und Fachsprache",
+    "intro": "Warum ist die Sichelzellanämie in Malariagebieten häufiger? Eine gute biologische Erklärung verbindet Ebenen vom Molekül bis zur Population und trennt „wie“ von „warum“.",
+    "paragraphs": [
+      "Basiskonzepte ordnen biologisches Wissen: Struktur und Funktion, Stoff- und Energieumwandlung, Information und Kommunikation, Steuerung und Regelung, Individuelle und evolutive Entwicklung. Mit ihnen erschließt du neue Sachverhalte, weil du nach wiederkehrenden Mustern fragst, etwa: Welche Struktur ermöglicht diese Funktion?",
+      "Lebende Systeme sind über Systemebenen verknüpft: Molekül, Zelle, Gewebe, Organ, Organismus, Population, Ökosystem und Biosphäre. Eine vollständige Erklärung wechselt bewusst zwischen diesen Ebenen und benennt, welche Prozesse in einem System, zwischen Systemen und zwischen System und Umwelt ablaufen.",
+      "Fachsprache unterscheidet proximate Ursachen (Wie funktioniert etwas im Organismus?) von ultimaten Ursachen (Warum hat sich das Merkmal in der Evolution durchgesetzt?). Finale Begründungen wie „Die Giraffe bekam einen langen Hals, um hohe Blätter zu erreichen“ sind fachlich falsch, weil Evolution kein Ziel verfolgt."
+    ],
+    "example": "Sichelzellanämie: Proximat verändert ein Basenaustausch im Hämoglobin-Gen eine Aminosäure, sodass sich das Hämoglobin bei Sauerstoffmangel zusammenlagert und Erythrocyten sichelförmig werden. Ultimat hatten heterozygote Menschen in Malariagebieten einen Überlebensvorteil, deshalb blieb das Allel dort häufiger.",
+    "takeaway": "Erkläre biologische Phänomene über Basiskonzepte und Systemebenen; trenne proximate und ultimate Ursachen und vermeide zielgerichtete (finale) Begründungen.",
+    "sourceIds": ["lehrplan-ga", "lehrplan-ea", "nhgri-glossar"],
+    "figures": ["b12-basiskonzepte"],
+    "quiz": {
+      "question": "Welche Aussage ist eine fachlich korrekte ultimate Erklärung?",
+      "answer": "Vögel, die im Herbst nach Süden ziehen, hatten früher mehr überlebende Nachkommen als Artgenossen, die blieben.",
+      "wrong": [
+        "Vögel ziehen nach Süden, weil die abnehmende Tageslänge Hormone freisetzt, die Zugunruhe auslösen.",
+        "Vögel ziehen nach Süden, damit sie im Winter genug Nahrung finden wollen."
+      ],
+      "explanation": "Die ultimate Erklärung begründet das Verhalten mit seinem Fortpflanzungserfolg in der Evolution. Die Hormonerklärung ist proximat, die „damit“-Formulierung ist eine unzulässige finale Begründung."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Wie oder warum?",
+      "instruction": "Ordne jede Aussage als proximate Erklärung, ultimate Erklärung oder unzulässige finale Begründung ein.",
+      "categories": ["proximat", "ultimat", "final (unzulässig)"],
+      "entries": [
+        { "text": "Der Pfau schlägt ein Rad, weil Testosteron und Balzreize ein festes Bewegungsmuster auslösen.", "target": 0, "feedback": "Hormone und Reize beschreiben den Wirkmechanismus im Tier: proximat." },
+        { "text": "Pfauenhähne mit großen Rädern wurden häufiger als Partner gewählt und hatten mehr Nachkommen.", "target": 1, "feedback": "Fortpflanzungserfolg über Generationen begründet das Merkmal ultimat." },
+        { "text": "Bakterien bilden Resistenzen, um das Antibiotikum zu überleben.", "target": 2, "feedback": "Bakterien verfolgen kein Ziel; resistente Varianten werden selektiert." },
+        { "text": "Ein veränderter Transporter pumpt das Antibiotikum aus der Bakterienzelle.", "target": 0, "feedback": "Der molekulare Mechanismus erklärt, wie die Resistenz wirkt: proximat." },
+        { "text": "In Populationen mit Antibiotikaeinsatz nahm der Anteil resistenter Varianten zu, weil sie sich stärker vermehrten.", "target": 1, "feedback": "Selektion über Generationen ist die ultimate Erklärung." },
+        { "text": "Die Giraffe streckte sich, damit ihr Hals länger wird.", "target": 2, "feedback": "Ziel- und Absichtsformulierungen sind finale Begründungen und fachlich unzulässig." }
+      ],
+      "conclusion": "Proximate und ultimate Erklärungen schließen sich nicht aus; sie beantworten verschiedene Fragen. Finale Begründungen ersetzt du durch Selektion und Fortpflanzungserfolg."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre, warum Menschen mit Laktasepersistenz auch als Erwachsene Milchzucker verdauen können. Gib eine proximate und eine ultimate Erklärung.",
+        "hints": [
+          "Welches Enzym und welche Genregulation sind beteiligt (wie)?",
+          "Welchen Vorteil hatte das Merkmal bei Menschen mit Milchviehhaltung (warum)?"
+        ],
+        "model": "Proximat: Bei Menschen mit Laktasepersistenz bleibt das Gen für das Enzym Laktase im Dünndarm auch nach dem Abstillen aktiv, weil eine Mutation in einem regulatorischen DNA-Abschnitt die Abschaltung verhindert. Laktase spaltet Laktose in Glucose und Galactose, die resorbiert werden. Ultimat: In Gruppen mit Milchviehhaltung hatten Träger dieses Allels eine zusätzliche Nahrungsquelle und mehr überlebende Nachkommen; deshalb nahm die Allelhäufigkeit dort zu.",
+        "criteria": [
+          "Ich nenne Enzym und Genregulation als proximate Ursache.",
+          "Ich begründe ultimat mit Fortpflanzungserfolg und Allelhäufigkeit.",
+          "Ich verwende keine Formulierung mit Absicht oder Ziel."
+        ]
+      },
+      "2": {
+        "prompt": "Ein Schulbuchsatz lautet: „Kakteen haben Dornen, damit sie nicht gefressen werden.“ Formuliere den Satz fachlich korrekt um und ordne deine Erklärung einem Basiskonzept und zwei Systemebenen zu.",
+        "hints": [
+          "Ersetze das „damit“ durch Variation, Selektion und Fortpflanzungserfolg.",
+          "Struktur und Funktion verbindet Blattumbildung (Organ) mit Fraßdruck (Population, Ökosystem)."
+        ],
+        "model": "Fachlich korrekt: In Kakteenpopulationen variierten Blattformen erblich; Pflanzen mit zu Dornen umgebildeten Blättern wurden seltener gefressen und verloren über die kleine Oberfläche weniger Wasser, deshalb hinterließen sie mehr Nachkommen. Basiskonzept Struktur und Funktion bzw. Variabilität und Angepasstheit: Die Dorne als umgebildetes Blatt (Organebene) senkt Fraß und Transpiration; über Generationen steigt der Anteil dieser Merkmalsträger in der Population (Populationsebene). Das Merkmal ist eine Angepasstheit, kein absichtlich erworbenes Werkzeug.",
+        "criteria": [
+          "Ich ersetze die finale Formulierung durch Variation und Selektion.",
+          "Ich nenne ein passendes Basiskonzept.",
+          "Ich verknüpfe mindestens zwei Systemebenen sachlich."
+        ]
+      }
+    },
+    "review": "Wiederholung aus B9 und B10 · Basiskonzepte und Systemebenen"
+  },
+  {
+    "id": "b12-erkenntnisweg",
+    "lb": 1,
+    "section": "1",
+    "tracks": ["gA", "eA"],
+    "title": "Hypothesengeleitet untersuchen und auswerten",
+    "period": "B12 LB 1 · Erkenntnisgewinnungskompetenz",
+    "intro": "Schädigt UV-Licht Hefezellen? Aus einer Beobachtung wird ein Experiment, wenn du Variablen kontrollierst, Daten auswertest und am Ende sauber auf deine Hypothese zurückkommst.",
+    "paragraphs": [
+      "Am Anfang steht eine Fragestellung, die du aus einer Beobachtung ableitest. Die Hypothese ist eine theoriegeleitete, prüfbare Vermutung: Sie nennt die unabhängige Variable, die du veränderst, und die abhängige Variable, die du misst, und begründet den erwarteten Zusammenhang.",
+      "Im Versuchsplan hältst du alle anderen Bedingungen konstant (Variablenkontrolle), legst einen Kontrollansatz fest und planst Wiederholungen. Du protokollierst Material, Durchführung und Rohdaten; Labor- und Freilandgeräte setzt du nach Anleitung und Sicherheitsregeln ein.",
+      "In der Auswertung suchst du Trends, berechnest Mittelwerte und prüfst die Streuung. Der Hypothesenrückbezug sagt klar, ob die Daten die Hypothese stützen oder widerlegen. Fehlerquellen, Gültigkeit der Daten und Grenzen des Versuchs gehören zur Diskussion."
+    ],
+    "example": "Hypothese: Je länger Hefezellen UV-Licht ausgesetzt sind, desto weniger Kolonien wachsen, weil UV-Strahlung DNA schädigt. Ergebnisse (Mittelwerte aus je drei Platten): 0 s: 120 Kolonien, 30 s: 86, 60 s: 41, 90 s: 12. Der fallende Trend stützt die Hypothese; die unbestrahlte Kontrolle zeigt, dass Plattierung und Nährboden allein nicht die Ursache sind.",
+    "takeaway": "Ein aussagekräftiges Experiment verändert genau eine unabhängige Variable, hat einen Kontrollansatz und Wiederholungen und endet mit einem begründeten Hypothesenrückbezug samt Fehlerdiskussion.",
+    "sourceIds": ["lehrplan-ga", "lehrplan-ea", "bio9"],
+    "figures": ["b12-erkenntnisweg"],
+    "quiz": {
+      "question": "Wozu dient der Kontrollansatz im UV-Versuch mit Hefe?",
+      "answer": "Er zeigt, wie viele Kolonien ohne UV-Bestrahlung unter sonst gleichen Bedingungen wachsen.",
+      "wrong": [
+        "Er erhöht die Zahl der Messwerte, damit der Mittelwert genauer wird.",
+        "Er prüft, ob die Hefe bei längerer Bestrahlung schneller wächst."
+      ],
+      "explanation": "Der Kontrollansatz unterscheidet sich nur in der unabhängigen Variable (keine UV-Strahlung). Erst der Vergleich mit ihm macht einen Effekt der Bestrahlung sichtbar."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Vom Phänomen zum Hypothesenrückbezug",
+      "instruction": "Bringe die Schritte des Erkenntniswegs in die richtige Reihenfolge.",
+      "categories": ["1", "2", "3", "4", "5", "6"],
+      "entries": [
+        { "text": "Beobachtung: Nach einem Sonnentag wachsen auf offenen Hefeplatten weniger Kolonien.", "target": 0, "feedback": "Das Phänomen ist der Ausgangspunkt der Fragestellung." },
+        { "text": "Fragestellung: Beeinflusst die Dauer der UV-Bestrahlung das Wachstum von Hefe?", "target": 1, "feedback": "Die Frage grenzt Variable und Messgröße ein." },
+        { "text": "Hypothese: Mit längerer Bestrahlung sinkt die Koloniezahl, weil UV-Licht DNA schädigt.", "target": 2, "feedback": "Die Hypothese ist begründet und überprüfbar." },
+        { "text": "Planung: Bestrahlungsdauer variieren, Kontrolle ohne UV, je drei Wiederholungen.", "target": 3, "feedback": "Variablenkontrolle und Wiederholungen sichern die Aussage." },
+        { "text": "Durchführung und Auswertung: Kolonien zählen, Mittelwerte und Streuung darstellen.", "target": 4, "feedback": "Daten werden protokolliert und ausgewertet." },
+        { "text": "Hypothesenrückbezug: Die Daten stützen die Hypothese; Fehlerquellen werden diskutiert.", "target": 5, "feedback": "Der Rückbezug schließt den Erkenntnisweg." }
+      ],
+      "conclusion": "Jeder Schritt baut auf dem vorherigen auf; ohne Kontrollansatz und Rückbezug bleibt ein Experiment eine Sammlung von Zahlen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Plane einen Versuch zur Frage, ob die Temperatur die Gärungsaktivität von Hefe beeinflusst. Nenne Hypothese, unabhängige und abhängige Variable, zwei konstante Größen und den Kontrollansatz.",
+        "hints": [
+          "Was veränderst du gezielt, was misst du (zum Beispiel CO₂-Volumen)?",
+          "Welche Bedingungen müssen in allen Ansätzen gleich bleiben?"
+        ],
+        "model": "Hypothese: Bis etwa 35 °C steigt die CO₂-Bildung der Hefe mit der Temperatur, weil Enzymreaktionen schneller ablaufen; bei deutlich höheren Temperaturen sinkt sie durch Denaturierung. Unabhängige Variable: Temperatur (zum Beispiel 10, 20, 30, 40, 50 °C); abhängige Variable: CO₂-Volumen in 20 Minuten. Konstant: Hefemenge, Zuckerkonzentration, Volumen und Messzeit. Kontrollansatz: gleicher Ansatz ohne Hefe, um CO₂-Bildung ohne Hefe auszuschließen. Je Temperatur drei Wiederholungen.",
+        "criteria": [
+          "Ich formuliere eine begründete, prüfbare Hypothese.",
+          "Ich nenne unabhängige und abhängige Variable sowie zwei Konstanten.",
+          "Ich beschreibe einen sinnvollen Kontrollansatz und Wiederholungen."
+        ]
+      },
+      "2": {
+        "prompt": "Eine Gruppe bestrahlt nur eine Platte je Zeitstufe und zählt bei 60 s überraschend mehr Kolonien als bei 30 s. Beurteile die Gültigkeit der Daten und schlage Verbesserungen vor.",
+        "hints": [
+          "Was bedeutet eine einzige Messung für Zufallsschwankungen?",
+          "Welche Fehlerquellen (Zellzahl, Abstand zur Lampe, Zählfehler) sind möglich?"
+        ],
+        "model": "Mit nur einer Platte je Stufe lässt sich Zufall nicht von einem Effekt trennen; der Ausreißer bei 60 s kann durch ungleiche Zellzahl beim Ausstreichen, unterschiedlichen Lampenabstand oder Zählfehler entstanden sein. Die Daten sind deshalb wenig gültig. Verbesserung: mindestens drei Wiederholungen je Stufe, gleiche Verdünnung aus einer gemischten Suspension, fester Abstand zur Lampe, unbestrahlte Kontrolle und Zählung durch zwei Personen. Erst danach ist ein Hypothesenrückbezug sinnvoll.",
+        "criteria": [
+          "Ich beurteile die Datenlage als unsicher und begründe das.",
+          "Ich nenne mindestens zwei konkrete Fehlerquellen.",
+          "Ich schlage Wiederholungen und kontrollierte Bedingungen vor."
+        ]
+      }
+    },
+    "lab": "versuch",
+    "review": "Wiederholung aus B9 und B10 · Variablenkontrolle und Protokoll"
+  },
+  {
+    "id": "b12-wissenschaft-reflektieren",
+    "lb": 1,
+    "section": "1",
+    "tracks": ["gA", "eA"],
+    "title": "Wissenschaftliche Erkenntnis kritisch prüfen",
+    "period": "B12 LB 1 · Erkenntnisgewinnungskompetenz",
+    "intro": "Was macht eine Aussage über Gene oder Evolution wissenschaftlich? Nicht der Ton der Sicherheit, sondern Prüfbarkeit, Wiederholbarkeit und Belege.",
+    "paragraphs": [
+      "Wissenschaftliche Aussagen müssen falsifizierbar sein: Es muss denkbar sein, dass eine Beobachtung sie widerlegt. Ergebnisse gelten erst als belastbar, wenn sie reproduzierbar sind und von anderen Forschenden unabhängig nachvollzogen werden können (Intersubjektivität). Zudem müssen Aussagen logisch widerspruchsfrei sein.",
+      "Biologisches Wissen ist evidenzbasiert und theorieorientiert: Daten werden im Licht von Theorien wie der Evolutionstheorie gedeutet, und Theorien müssen sich an Daten bewähren. Jede Erkenntnis bleibt vorläufig; neue Methoden wie DNA-Sequenzierung haben etwa Stammbäume grundlegend verändert.",
+      "Modelle vereinfachen bewusst, um etwas erklärbar oder vorhersagbar zu machen. Du prüfst, welche Eigenschaften ein Modell abbildet und welche nicht. Bei der Deutung von Befunden ziehst du Wissen aus Chemie, Physik oder Mathematik heran, etwa Wasserstoffbrücken für die Basenpaarung."
+    ],
+    "example": "Das Doppelhelix-Modell aus Draht und Perlen zeigt Basenpaarung und Antiparallelität, aber nicht die Größenverhältnisse, die ständige Bewegung der Moleküle oder die Verpackung um Histone. Deshalb erklärst du mit ihm die Replikation, nicht aber die Genregulation durch Chromatinstruktur.",
+    "takeaway": "Wissenschaftliche Aussagen sind falsifizierbar, reproduzierbar, intersubjektiv prüfbar, logisch konsistent und vorläufig; Modelle sind nützliche Vereinfachungen mit benennbaren Grenzen.",
+    "sourceIds": ["lehrplan-ga", "lehrplan-ea", "nhgri-glossar"],
+    "figures": ["b12-wissenschaft-reflektieren"],
+    "quiz": {
+      "question": "Welche Aussage ist im naturwissenschaftlichen Sinn nicht falsifizierbar?",
+      "answer": "Eine unsichtbare Lebenskraft steuert die Entwicklung jedes Embryos, lässt sich aber nicht messen.",
+      "wrong": [
+        "Bei Mäusen ohne funktionsfähiges Leptin-Gen steigt das Körpergewicht stärker als bei Kontrolltieren.",
+        "Hefezellen bilden bei 30 °C in zehn Minuten mehr CO₂ als bei 10 °C."
+      ],
+      "explanation": "Eine Aussage, die sich grundsätzlich keiner Messung stellt, kann nicht widerlegt werden. Die beiden anderen Aussagen sagen messbare Unterschiede voraus."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Kriterien wissenschaftlicher Erkenntnis",
+      "instruction": "Welches Kriterium wird in jeder Situation geprüft?",
+      "categories": ["Reproduzierbarkeit", "Falsifizierbarkeit", "Intersubjektivität", "Vorläufigkeit"],
+      "entries": [
+        { "text": "Ein zweites Labor wiederholt den Versuch mit gleichem Protokoll und erhält ähnliche Werte.", "target": 0, "feedback": "Gleiches Vorgehen, gleiches Ergebnis: Reproduzierbarkeit." },
+        { "text": "Die Hypothese nennt ein Ergebnis, das sie widerlegen würde.", "target": 1, "feedback": "Eine widerlegbare Vorhersage macht die Aussage falsifizierbar." },
+        { "text": "Gutachterinnen prüfen vor der Veröffentlichung Methode und Auswertung.", "target": 2, "feedback": "Unabhängige Prüfung durch andere sichert Intersubjektivität." },
+        { "text": "Neue Sequenzdaten stellen eine bisher anerkannte Verwandtschaft in Frage.", "target": 3, "feedback": "Erkenntnisse werden bei neuer Evidenz revidiert: Vorläufigkeit." },
+        { "text": "Zwei Personen zählen dieselben Kolonien unabhängig voneinander.", "target": 2, "feedback": "Übereinstimmende Beobachtung verschiedener Personen ist Intersubjektivität." }
+      ],
+      "conclusion": "Die Kriterien greifen ineinander: Erst eine falsifizierbare Hypothese, reproduzierbare Daten und unabhängige Prüfung machen eine vorläufig gesicherte Erkenntnis."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erläutere am Beispiel eines Papiermodells der Proteinbiosynthese, was das Modell zeigt und wo seine Grenzen liegen.",
+        "hints": [
+          "Welche Abfolge (Transkription, Translation) wird gut sichtbar?",
+          "Was fehlt: Geschwindigkeit, Raum, viele Ribosomen gleichzeitig, Energiebedarf?"
+        ],
+        "model": "Das Papiermodell zeigt die Abfolge: Ein DNA-Abschnitt wird in mRNA umgeschrieben, die mRNA wird am Ribosom in Codons gelesen und tRNAs bringen passende Aminosäuren. Es verdeutlicht damit Basenpaarung und das Triplettprinzip. Grenzen: Es zeigt weder die räumliche Faltung der Moleküle noch die hohe Geschwindigkeit, den Energiebedarf, die gleichzeitige Translation durch viele Ribosomen oder die Prozessierung im Zellkern. Für Fragen zu Regulation oder Faltung brauchst du andere Modelle.",
+        "criteria": [
+          "Ich nenne mindestens zwei Aspekte, die das Modell richtig abbildet.",
+          "Ich nenne mindestens zwei Grenzen des Modells.",
+          "Ich leite ab, wofür das Modell geeignet ist und wofür nicht."
+        ]
+      },
+      "2": {
+        "prompt": "Ein Influencer behauptet: „Eine Studie beweist, dass Grüntee Krebs heilt.“ Prüfe die Aussage anhand der Kriterien wissenschaftlicher Erkenntnis.",
+        "hints": [
+          "Was müsste man über Studiendesign, Stichprobe und Wiederholungen wissen?",
+          "Kann eine einzelne Studie etwas beweisen?"
+        ],
+        "model": "Eine einzelne Studie kann eine Hypothese stützen, aber nichts endgültig beweisen; Erkenntnisse sind vorläufig. Ich prüfe, ob die Studie an Menschen oder an Zellkulturen durchgeführt wurde, wie groß die Stichprobe war, ob es eine Kontrollgruppe gab und ob andere Gruppen das Ergebnis reproduziert haben. Ohne diese Angaben und ohne unabhängige Begutachtung ist die Aussage nicht intersubjektiv geprüft. Wahrscheinlich wird ein Zusammenhang aus Zellversuchen unzulässig auf Heilung beim Menschen übertragen.",
+        "criteria": [
+          "Ich stelle klar, dass eine Studie nichts endgültig beweist.",
+          "Ich nenne Reproduzierbarkeit und unabhängige Prüfung als Kriterien.",
+          "Ich benenne mindestens eine konkrete Schwäche der Behauptung."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b12-quellen-kommunizieren",
+    "lb": 1,
+    "section": "1",
+    "tracks": ["gA", "eA"],
+    "title": "Quellen prüfen und Ergebnisse darstellen",
+    "period": "B12 LB 1 · Kommunikationskompetenz",
+    "intro": "Zu Gentherapie oder CRISPR findest du in Sekunden tausend Treffer. Entscheidend ist, welche Quelle vertrauenswürdig ist und wie du Information sachgerecht weitergibst.",
+    "paragraphs": [
+      "Beim Recherchieren wählst du Quellen nach Herkunft, Qualität und Absicht aus: Wer veröffentlicht, mit welchem Interesse, mit welchen Belegen und wann? Fachzeitschriften mit Begutachtung, Behörden und Fachgesellschaften sind meist verlässlicher als Werbung oder anonyme Beiträge. Du vergleichst, ob mehrere unabhängige Quellen übereinstimmen.",
+      "Informationen strukturierst du und überführst sie in passende Darstellungsformen: Tabellen für Rohdaten, Diagramme für Trends, Fließschemata für Abläufe, Stammbäume für Verwandtschaft. Du liest auch komplexe Abbildungen, indem du Achsen, Einheiten, Legende und Stichprobe prüfst.",
+      "Beim Präsentieren richtest du Sprache und Darstellung nach Publikum und Situation aus. Du belegst Quellen, kennzeichnest Zitate und prüfst die Urheberschaft von Abbildungen. In Diskussionen argumentierst du mit Belegen, gehst auf Gegenargumente ein und korrigierst deinen Standpunkt, wenn die Evidenz es verlangt."
+    ],
+    "example": "Für ein Referat über Gentests findest du einen Werbetext eines Testanbieters, das Gendiagnostikgesetz und einen Übersichtsartikel einer Fachgesellschaft. Den Werbetext nutzt du höchstens als Beispiel für eine Interessenlage; Rechtslage und Fachinformation belegst du mit den beiden anderen Quellen samt Datum.",
+    "takeaway": "Prüfe Herkunft, Qualität, Absicht und Übereinstimmung von Quellen, wähle passende Darstellungsformen, belege alle Quellen und argumentiere evidenzbasiert und adressatengerecht.",
+    "sourceIds": ["lehrplan-ga", "lehrplan-ea", "gendg"],
+    "figures": ["b12-quellen-kommunizieren"],
+    "quiz": {
+      "question": "Welche Darstellungsform eignet sich am besten, um die Koloniezahl bei fünf Bestrahlungsdauern mit Streuung zu zeigen?",
+      "answer": "Ein Säulen- oder Punktdiagramm mit Mittelwerten und Fehlerbalken",
+      "wrong": [
+        "Ein Kreisdiagramm mit den Anteilen der fünf Bestrahlungsdauern",
+        "Ein Fließschema mit Pfeilen zwischen den Bestrahlungsdauern"
+      ],
+      "explanation": "Ein Diagramm mit Mittelwerten und Fehlerbalken zeigt Trend und Streuung. Ein Kreisdiagramm zeigt Anteile an einem Ganzen, ein Fließschema einen Ablauf."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Quellen einschätzen",
+      "instruction": "Ordne jede Quelle ein: gut belastbar, nur mit Vorsicht nutzbar oder als Beleg ungeeignet.",
+      "categories": ["gut belastbar", "mit Vorsicht", "ungeeignet als Beleg"],
+      "entries": [
+        { "text": "Begutachteter Übersichtsartikel einer Fachzeitschrift mit Literaturangaben", "target": 0, "feedback": "Begutachtung und Belege machen die Quelle belastbar." },
+        { "text": "Gesetzestext im amtlichen Gesetzesportal", "target": 0, "feedback": "Für die Rechtslage ist der Gesetzestext die Primärquelle." },
+        { "text": "Zeitungsartikel, der eine neue Studie zusammenfasst, ohne sie zu verlinken", "target": 1, "feedback": "Nützlich als Hinweis; die Originalstudie musst du selbst prüfen." },
+        { "text": "Webseite eines Gentest-Anbieters mit Kundenstimmen", "target": 2, "feedback": "Werbung verfolgt ein Verkaufsinteresse; sie belegt keine Fachaussage." },
+        { "text": "Anonymer Forenbeitrag ohne Datum", "target": 2, "feedback": "Ohne Autor, Datum und Belege ist keine Prüfung möglich." },
+        { "text": "Lexikonartikel mit Versionsgeschichte und Einzelnachweisen", "target": 1, "feedback": "Ein Einstieg; die Einzelnachweise sind die eigentlichen Quellen." }
+      ],
+      "conclusion": "Belastbare Quellen nennen Autor, Datum, Methode und Belege und verfolgen kein verdecktes Interesse; im Zweifel gehst du zur Originalquelle."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wandle diese Information in eine geeignete Darstellung um und begründe deine Wahl: In einer Kreuzung erhält man 152 rote, 98 rosa und 50 weiße Blüten.",
+        "hints": [
+          "Geht es um Anteile eines Ganzen oder um einen Verlauf?",
+          "Welche Achsenbeschriftung und Einheit brauchst du?"
+        ],
+        "model": "Geeignet ist ein Säulendiagramm mit den drei Phänotypen auf der x-Achse und der Anzahl der Nachkommen auf der y-Achse, weil drei Kategorien verglichen werden. Alternativ zeigt ein Kreisdiagramm die Anteile am Ganzen (300 Nachkommen: etwa 51 %, 33 % und 17 %). Achsen, Einheit (Anzahl) und Stichprobengröße gehören in die Beschriftung, damit die Darstellung ohne Text verständlich ist.",
+        "criteria": [
+          "Ich wähle eine Darstellung, die zu kategorialen Daten passt.",
+          "Ich beschrifte Achsen, Einheit und Stichprobe.",
+          "Ich begründe meine Wahl gegenüber einer Alternative."
+        ]
+      },
+      "2": {
+        "prompt": "Du sollst Zehntklässlern in drei Minuten erklären, was CRISPR/Cas ist. Plane Aufbau, Sprache und eine Abbildung und erkläre, wie du deine Quellen belegst.",
+        "hints": [
+          "Welche Fachbegriffe brauchst du und wie erklärst du sie anschaulich?",
+          "Wo stehen Quellenangaben bei Folien und Abbildungen?"
+        ],
+        "model": "Aufbau: Problem (gezielte Veränderung eines Gens), Prinzip (Leit-RNA findet die passende DNA-Stelle, Cas schneidet), Folge (Zelle repariert den Schnitt, Gen wird ausgeschaltet oder verändert) und eine offene Frage zur Bewertung. Sprache: kurze Sätze, Fachbegriffe wie Leit-RNA mit einem Vergleich erklärt, aber ohne falsche Vereinfachung. Abbildung: ein beschriftetes Schema von DNA, Leit-RNA und Cas-Protein. Quellen: Kurzbeleg unter jeder Abbildung, vollständige Liste mit Abrufdatum auf der letzten Folie; fremde Grafiken nur mit Angabe der Urheberschaft.",
+        "criteria": [
+          "Ich gliedere den Vortrag adressatengerecht.",
+          "Ich erkläre Fachbegriffe, ohne fachlich falsch zu vereinfachen.",
+          "Ich belege Quellen und Urheberschaft von Abbildungen."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b12-bewerten",
+    "lb": 1,
+    "section": "1",
+    "tracks": ["gA", "eA"],
+    "title": "Kriteriengeleitet bewerten und entscheiden",
+    "period": "B12 LB 1 · Bewertungskompetenz",
+    "intro": "Soll ein Gentest für alle Neugeborenen eingeführt werden? Biologie liefert Fakten, die Entscheidung braucht zusätzlich Werte, Kriterien und den Blick auf Folgen.",
+    "paragraphs": [
+      "Am Anfang einer Bewertung steht die Analyse: Worum geht es, wer ist betroffen und welche Perspektiven gibt es? Deskriptive Aussagen beschreiben, was ist („Der Test erkennt Mukoviszidose“). Normative Aussagen sagen, was sein soll („Jedes Kind sollte getestet werden“); hinter ihnen stehen Werte wie Gesundheit, Selbstbestimmung oder Gerechtigkeit.",
+      "Du stellst Bewertungskriterien auf, auch außerfachliche wie Kosten, Rechtslage oder Datenschutz, gewichtest sie und wägst Handlungsoptionen gegeneinander ab. So triffst du eine begründete Entscheidung auf der Grundlage von Sachinformation und reflektierten Werten.",
+      "Danach reflektierst du kurz- und langfristige, lokale und globale Folgen sowie den Bewertungsprozess selbst. Bei Anwendungen der Biologie fragst du im Sinne nachhaltiger Entwicklung nach ökologischen, ökonomischen, politischen und sozialen Auswirkungen, zum Beispiel beim Schutz und der Nutzung biologischer Vielfalt."
+    ],
+    "example": "Bewertung trockenheitsresistenter, gentechnisch veränderter Maissorten: Kriterien sind Ernteertrag (ökonomisch), Wasserverbrauch und Auswirkungen auf Wildpflanzen (ökologisch), Abhängigkeit von Saatgutfirmen (sozial) und Zulassungsrecht (politisch). Gewichtest du Versorgungssicherheit in Dürregebieten hoch, spricht mehr für einen kontrollierten Anbau mit Monitoring.",
+    "takeaway": "Trenne deskriptive von normativen Aussagen, benenne die zugrunde liegenden Werte, stelle gewichtete Kriterien auf, wäge Optionen ab und reflektiere Folgen und den Bewertungsprozess.",
+    "sourceIds": ["lehrplan-ga", "lehrplan-ea", "drze", "bfn-vielfalt"],
+    "figures": ["b12-bewerten"],
+    "quiz": {
+      "question": "Welche Aussage ist normativ?",
+      "answer": "Embryonale Stammzellen sollten nur für die Grundlagenforschung verwendet werden dürfen.",
+      "wrong": [
+        "Embryonale Stammzellen können sich in alle Zelltypen des Körpers entwickeln.",
+        "Für die Gewinnung embryonaler Stammzellen wird der Embryo zerstört."
+      ],
+      "explanation": "Die richtige Aussage enthält ein Sollen und beruht auf Werten. Die anderen beiden Aussagen beschreiben überprüfbare Sachverhalte und sind deskriptiv."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Deskriptiv oder normativ?",
+      "instruction": "Ordne jede Aussage zu und achte auf versteckte Wertungen.",
+      "categories": ["deskriptiv", "normativ"],
+      "entries": [
+        { "text": "Pränataldiagnostik kann Trisomie 21 vor der Geburt feststellen.", "target": 0, "feedback": "Eine beschreibende, überprüfbare Aussage über ein Verfahren." },
+        { "text": "Eltern haben ein Recht darauf, alles über ihr Kind zu wissen.", "target": 1, "feedback": "Ein Rechtsanspruch ist eine Wertaussage über Selbstbestimmung." },
+        { "text": "Gentechnisch veränderte Pflanzen dürfen in der EU nur nach Zulassung angebaut werden.", "target": 0, "feedback": "Beschreibt die geltende Rechtslage, nicht ob sie gut ist." },
+        { "text": "Der Anbau von Gen-Mais ist unnatürlich und deshalb abzulehnen.", "target": 1, "feedback": "Ein naturalistischer Fehlschluss: Aus „natürlich“ folgt kein „gut“." },
+        { "text": "Ein Gentest hat eine Fehlerrate von unter einem Prozent.", "target": 0, "feedback": "Eine messbare Eigenschaft des Tests." },
+        { "text": "Krankenkassen sollten jeden Gentest bezahlen.", "target": 1, "feedback": "Eine Forderung, die auf Werten wie Gerechtigkeit beruht." }
+      ],
+      "conclusion": "Normative Aussagen sind nicht falsch, aber sie brauchen eine Begründung mit offengelegten Werten; deskriptive Aussagen prüfst du an Belegen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ein Gemeinderat überlegt, eine artenreiche Wiese in ein Gewerbegebiet umzuwandeln. Stelle je ein ökologisches, ökonomisches, soziales und politisches Bewertungskriterium auf.",
+        "hints": [
+          "Was bedeutet die Wiese für Insekten, Boden und Wasser?",
+          "Wer gewinnt und wer verliert durch die Entscheidung?"
+        ],
+        "model": "Ökologisch: Verlust an Lebensraum und Artenvielfalt, besonders für bestäubende Insekten, und Versiegelung des Bodens. Ökonomisch: Gewerbesteuer und Arbeitsplätze gegenüber Kosten für Ausgleichsflächen. Sozial: Naherholung für Anwohnende gegenüber Arbeitsplätzen im Ort. Politisch: Vorgaben des Naturschutzrechts und Ziele zur Flächenversiegelung. Die Kriterien müssen anschließend gewichtet werden, bevor eine Entscheidung fällt.",
+        "criteria": [
+          "Ich nenne Kriterien aus allen vier Perspektiven.",
+          "Jedes Kriterium ist konkret auf den Fall bezogen.",
+          "Ich weise auf die nötige Gewichtung hin."
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile die Forderung „Alle Neugeborenen sollen auf hundert erbliche Krankheiten getestet werden“. Triff eine begründete Entscheidung und reflektiere, welche Werte du dabei gewichtet hast.",
+        "hints": [
+          "Welche Krankheiten sind behandelbar, welche nicht? Was bedeutet ein Befund für die Familie?",
+          "Welche Werte stehen sich gegenüber (Gesundheit, Recht auf Nichtwissen, Datenschutz)?"
+        ],
+        "model": "Für die Forderung spricht, dass früh erkannte, behandelbare Krankheiten wie Phenylketonurie durch Diät oder Therapie gut beherrschbar sind (Wert Gesundheit). Dagegen spricht, dass Befunde zu unbehandelbaren Krankheiten Familien belasten, ohne zu helfen, und das spätere Recht des Kindes auf Nichtwissen verletzen können; zudem entstehen sensible Daten. Ich entscheide mich für ein Screening auf behandelbare Krankheiten mit Einwilligung der Eltern, nicht für einen Test auf alle hundert. Dabei habe ich Gesundheit und Selbstbestimmung höher gewichtet als möglichst vollständiges Wissen.",
+        "criteria": [
+          "Ich wäge Argumente beider Seiten mit Sachinformation ab.",
+          "Ich treffe eine klare, begründete Entscheidung.",
+          "Ich benenne die Werte und ihre Gewichtung in meiner Entscheidung."
+        ]
+      }
+    }
+  }
+]

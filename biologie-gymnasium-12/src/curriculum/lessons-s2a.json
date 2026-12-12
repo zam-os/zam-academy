@@ -1,0 +1,1120 @@
+[
+  {
+    "id": "b12-dna-rna",
+    "lb": 2,
+    "section": "2.1",
+    "tracks": ["gA", "eA"],
+    "title": "DNA und RNA im Modell vergleichen",
+    "period": "B12 LB 2.1 · Speicherung und Realisierung genetischer Information",
+    "intro": "Vier Bausteine reichen, um den Bauplan eines Menschen zu speichern. Wie ist die DNA aufgebaut und warum ist die RNA ihr wandelbarer Arbeitsstoff?",
+    "paragraphs": [
+      "Die DNA ist ein Polynukleotid. Jedes Nukleotid besteht aus dem Zucker Desoxyribose, einem Phosphatrest und einer der vier Basen Adenin, Thymin, Guanin oder Cytosin. Zucker und Phosphat bilden das Rückgrat eines Strangs; die Basen zeigen nach innen. Ein Strang hat ein 5′-Ende mit freiem Phosphat und ein 3′-Ende mit freier OH-Gruppe.",
+      "Zwei Stränge verlaufen antiparallel und sind über komplementäre Basenpaarung verbunden: Adenin paart mit Thymin über zwei Wasserstoffbrücken, Guanin mit Cytosin über drei. Die Basenfolge des einen Strangs legt deshalb die des anderen fest. Zusammen bilden die Stränge eine rechtsgängige Doppelhelix.",
+      "RNA unterscheidet sich in drei Punkten: Sie enthält den Zucker Ribose, die Base Uracil anstelle von Thymin und ist meist einzelsträngig und viel kürzer. Als mRNA trägt sie eine Abschrift eines Gens zum Ribosom, als tRNA bringt sie Aminosäuren, als rRNA ist sie Bestandteil des Ribosoms."
+    ],
+    "example": "Ein DNA-Doppelstrang enthält 30 % Adenin. Wegen der Paarung A–T enthält er auch 30 % Thymin. Die restlichen 40 % teilen sich G und C zu gleichen Teilen: je 20 % Guanin und 20 % Cytosin. Zum Strang 5′-ATGCCG-3′ gehört der Gegenstrang 3′-TACGGC-5′.",
+    "takeaway": "DNA: Desoxyribose, Basen A, T, G, C, zwei antiparallele Stränge mit komplementärer Paarung A–T und G–C über Wasserstoffbrücken. RNA: Ribose, Uracil statt Thymin, meist einzelsträngig.",
+    "sourceIds": ["lehrplan-ga", "lehrplan-ea", "nhgri-glossar", "bio9"],
+    "figures": ["b12-dna-rna"],
+    "quiz": {
+      "question": "Welcher Unterschied zwischen DNA und RNA ist korrekt?",
+      "answer": "RNA enthält Ribose und Uracil, DNA enthält Desoxyribose und Thymin.",
+      "wrong": [
+        "RNA enthält Desoxyribose und Thymin, DNA enthält Ribose und Uracil.",
+        "DNA ist einzelsträngig, RNA bildet immer eine Doppelhelix."
+      ],
+      "explanation": "Der Zucker (Ribose gegenüber Desoxyribose) und die Base Uracil statt Thymin unterscheiden RNA von DNA; DNA liegt meist doppelsträngig vor."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "DNA, RNA oder beide?",
+      "instruction": "Ordne jedes Merkmal der DNA, der RNA oder beiden Nukleinsäuren zu.",
+      "categories": ["nur DNA", "nur RNA", "beide"],
+      "entries": [
+        { "text": "enthält die Base Thymin", "target": 0, "feedback": "Thymin kommt nur in der DNA vor." },
+        { "text": "enthält die Base Uracil", "target": 1, "feedback": "Uracil ersetzt in der RNA das Thymin." },
+        { "text": "Rückgrat aus Zucker und Phosphat", "target": 2, "feedback": "Beide Nukleinsäuren haben ein Zucker-Phosphat-Rückgrat." },
+        { "text": "Zucker Desoxyribose", "target": 0, "feedback": "Der DNA-Zucker trägt am C2 kein OH." },
+        { "text": "liegt meist einzelsträngig vor", "target": 1, "feedback": "mRNA, tRNA und rRNA sind Einzelstränge, die sich teils falten." },
+        { "text": "Basen Adenin, Guanin und Cytosin", "target": 2, "feedback": "Diese drei Basen kommen in beiden vor." }
+      ],
+      "conclusion": "DNA ist der stabile Speicher, RNA die kurzlebige, vielseitige Arbeitskopie; beide nutzen das Prinzip der komplementären Basenpaarung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ergänze zum DNA-Strang 5′-GATTACA-3′ den komplementären DNA-Strang und gib an, wie viele Wasserstoffbrücken die Basenpaare insgesamt bilden.",
+        "hints": [
+          "A paart mit T, G mit C; der Gegenstrang verläuft antiparallel.",
+          "A–T bildet zwei, G–C drei Wasserstoffbrücken."
+        ],
+        "model": "Gegenstrang: 3′-CTAATGT-5′. Der Abschnitt enthält ein G–C-Paar (G an Position eins) und eines mit C an Position sechs, also zwei G–C-Paare mit je drei Brücken (6) sowie fünf A–T-Paare mit je zwei Brücken (10). Insgesamt sind es 16 Wasserstoffbrücken.",
+        "criteria": [
+          "Ich gebe den Gegenstrang komplementär und antiparallel an.",
+          "Ich unterscheide A–T- und G–C-Paare richtig.",
+          "Ich berechne die Zahl der Wasserstoffbrücken nachvollziehbar."
+        ]
+      },
+      "2": {
+        "prompt": "DNA aus Bakterien heißer Quellen enthält oft einen höheren Anteil an G–C-Paaren als DNA aus Bakterien gemäßigter Standorte. Erkläre diesen Befund mit dem DNA-Modell.",
+        "hints": [
+          "Was hält die beiden Stränge zusammen?",
+          "Was passiert mit dem Doppelstrang bei hoher Temperatur?"
+        ],
+        "model": "Die beiden DNA-Stränge werden durch Wasserstoffbrücken zwischen den Basen zusammengehalten. G–C-Paare bilden drei, A–T-Paare nur zwei Brücken; zusätzlich stabilisieren Stapelkräfte zwischen den Basen. DNA mit hohem G–C-Anteil trennt sich deshalb erst bei höherer Temperatur. In heißen Quellen hatten Bakterien mit stabilerer DNA einen Selektionsvorteil. Der Befund ist ein Zusammenhang; andere Anpassungen wie hitzestabile Proteine tragen ebenfalls bei.",
+        "criteria": [
+          "Ich nutze die unterschiedliche Zahl an Wasserstoffbrücken.",
+          "Ich verknüpfe Stabilität mit der Temperatur des Lebensraums.",
+          "Ich begründe ultimat ohne finale Formulierung."
+        ]
+      }
+    },
+    "review": "Wiederholung aus B9 · Bau der DNA"
+  },
+  {
+    "id": "b12-genetischer-code",
+    "lb": 2,
+    "section": "2.1",
+    "tracks": ["gA", "eA"],
+    "title": "Den genetischen Code anwenden",
+    "period": "B12 LB 2.1 · Speicherung und Realisierung genetischer Information",
+    "intro": "64 Codons, 20 Aminosäuren und drei Stoppsignale: Mit der Codesonne übersetzt du eine Basensequenz in ein Protein und rechnest auch rückwärts.",
+    "paragraphs": [
+      "Der genetische Code ordnet je drei aufeinanderfolgenden Basen der mRNA, einem Codon (Triplett), eine Aminosäure zu. Er ist eindeutig (ein Codon steht für genau eine Aminosäure), aber degeneriert: Die meisten Aminosäuren werden von mehreren Codons codiert. Er wird kommafrei und ohne Überlappung gelesen und ist nahezu universell, also bei fast allen Lebewesen gleich.",
+      "Das Startcodon AUG codiert Methionin und legt das Leseraster fest. Die Stoppcodons UAA, UAG und UGA codieren keine Aminosäure und beenden die Translation. In der Codesonne liest du ein Codon von innen nach außen, beginnend mit der ersten Base am 5′-Ende.",
+      "Für Ableitungen gehst du in Schritten vor: Vom codogenen DNA-Strang (3′→5′) bildest du die komplementäre mRNA (5′→3′), teilst sie ab dem Startcodon in Codons und liest die Aminosäuren ab. Rückwärts führt eine Aminosäuresequenz wegen der Degeneration meist zu mehreren möglichen Basensequenzen."
+    ],
+    "example": "Codogener Strang 3′-TAC GGA CTT ATT-5′ → mRNA 5′-AUG CCU GAA UAA-3′ → Met–Pro–Glu, dann Stopp. Rückwärts: Für Met–Trp gibt es genau eine mRNA (AUG UGG), für Met–Leu dagegen sechs, weil Leucin sechs Codons hat.",
+    "takeaway": "Ein Codon aus drei mRNA-Basen codiert eine Aminosäure; der Code ist eindeutig, degeneriert, kommafrei und nahezu universell; AUG startet, UAA, UAG und UGA stoppen.",
+    "sourceIds": ["lehrplan-ga", "lehrplan-ea", "nhgri-glossar"],
+    "figures": ["b12-genetischer-code"],
+    "quiz": {
+      "question": "Was bedeutet „Der genetische Code ist degeneriert“?",
+      "answer": "Viele Aminosäuren werden von mehreren verschiedenen Codons codiert.",
+      "wrong": [
+        "Ein Codon kann je nach Zelle verschiedene Aminosäuren codieren.",
+        "Der Code ist im Laufe der Evolution fehlerhaft geworden und daher unzuverlässig."
+      ],
+      "explanation": "Degeneriert heißt: 61 sinntragende Codons stehen für 20 Aminosäuren, also gibt es Synonyme. Eindeutig bleibt er trotzdem, weil jedes Codon nur eine Aminosäure bedeutet."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Codons lesen",
+      "instruction": "Ordne jedes mRNA-Codon seiner Bedeutung zu.",
+      "categories": ["Start (Methionin)", "Stopp", "andere Aminosäure"],
+      "entries": [
+        { "text": "AUG", "target": 0, "feedback": "AUG codiert Methionin und dient als Startcodon." },
+        { "text": "UAA", "target": 1, "feedback": "UAA ist eines der drei Stoppcodons." },
+        { "text": "UGG", "target": 2, "feedback": "UGG codiert Tryptophan, das einzige Codon dieser Aminosäure." },
+        { "text": "UGA", "target": 1, "feedback": "UGA beendet die Translation." },
+        { "text": "GCU", "target": 2, "feedback": "GCU codiert Alanin." },
+        { "text": "UAG", "target": 1, "feedback": "UAG ist das dritte Stoppcodon." }
+      ],
+      "conclusion": "Drei der 64 Codons sind Stoppsignale, eines ist zugleich Start und Methionin; die übrigen 60 codieren die anderen 19 Aminosäuren."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Leite aus dem codogenen DNA-Strang 3′-TAC AAA CCG ATC-5′ die mRNA und die Aminosäuresequenz ab.",
+        "hints": [
+          "Bilde die komplementäre mRNA mit U statt T; sie verläuft 5′→3′.",
+          "Lies die Codons mit der Codesonne von innen nach außen."
+        ],
+        "model": "mRNA: 5′-AUG UUU GGC UAG-3′. Aminosäuresequenz: Methionin (AUG), Phenylalanin (UUU), Glycin (GGC), dann Stopp (UAG). Das Peptid lautet Met–Phe–Gly.",
+        "criteria": [
+          "Ich bilde die mRNA komplementär mit Uracil.",
+          "Ich teile die mRNA ab dem Startcodon in Codons.",
+          "Ich erkenne das Stoppcodon und nenne drei Aminosäuren."
+        ]
+      },
+      "2": {
+        "prompt": "Ein kurzes Peptid hat die Sequenz Met–Trp–Lys. Gib alle möglichen mRNA-Sequenzen einschließlich eines Stoppcodons an und erkläre, warum die Zahl begrenzt ist.",
+        "hints": [
+          "Wie viele Codons gibt es für Methionin, Tryptophan und Lysin?",
+          "Kombiniere die Möglichkeiten und die drei Stoppcodons."
+        ],
+        "model": "Methionin hat nur AUG, Tryptophan nur UGG, Lysin zwei Codons (AAA, AAG). Mit drei Stoppcodons ergeben sich 1 · 1 · 2 · 3 = 6 mRNA-Sequenzen, zum Beispiel 5′-AUG UGG AAA UAA-3′ oder 5′-AUG UGG AAG UGA-3′. Die Zahl ist klein, weil zwei der drei Aminosäuren nur ein Codon haben; bei Leucin oder Serin mit je sechs Codons wären es viel mehr.",
+        "criteria": [
+          "Ich nenne die Codonzahl jeder Aminosäure richtig.",
+          "Ich berechne die Zahl der Kombinationen einschließlich Stopp.",
+          "Ich erkläre die Begrenzung mit der Degeneration des Codes."
+        ]
+      }
+    },
+    "lab": "code"
+  },
+  {
+    "id": "b12-proteinbiosynthese",
+    "lb": 2,
+    "section": "2.1",
+    "tracks": ["gA", "eA"],
+    "title": "Proteinbiosynthese bei Eukaryoten",
+    "period": "B12 LB 2.1 · Speicherung und Realisierung genetischer Information",
+    "intro": "Vom Gen im Zellkern zum gefalteten Protein im Cytoplasma: Transkription, Prozessierung und Translation verwandeln Information in Struktur.",
+    "paragraphs": [
+      "Ein eukaryotisches Gen besteht aus Promotor, codierenden Exons und nicht codierenden Introns. Bei der Transkription bindet die RNA-Polymerase am Promotor, entwindet die DNA und liest den codogenen Strang in 3′→5′-Richtung. Sie knüpft komplementäre RNA-Nukleotide in 5′→3′-Richtung zur prä-mRNA.",
+      "Bei der Prozessierung im Zellkern erhält die prä-mRNA eine 5′-Kappe und einen Poly-A-Schwanz, die sie schützen und den Export unterstützen. Beim Spleißen werden die Introns entfernt und die Exons verknüpft. Die reife mRNA verlässt den Kern durch die Kernporen.",
+      "Bei der Translation bindet das Ribosom die mRNA und beginnt am Startcodon AUG. tRNAs mit passendem Anticodon bringen ihre Aminosäuren; im Ribosom entstehen Peptidbindungen, während das Ribosom Codon für Codon weiterrückt. Ein Stoppcodon beendet die Synthese. Das Polypeptid faltet sich zum funktionsfähigen Protein, etwa einem Enzym oder einem Strukturprotein."
+    ],
+    "example": "Das Insulin-Gen wird in Zellen der Bauchspeicheldrüse transkribiert. Nach Kappe, Poly-A-Schwanz und dem Herausschneiden der Introns wandert die mRNA ins Cytoplasma, wo Ribosomen am rauen ER ein Vorläuferprotein bilden. Erst nach Faltung und Schneiden entsteht das wirksame Hormon.",
+    "takeaway": "Transkription (DNA → prä-mRNA im Kern), Prozessierung (Kappe, Poly-A-Schwanz, Spleißen der Introns) und Translation (mRNA → Polypeptid am Ribosom mit tRNAs) realisieren die genetische Information.",
+    "sourceIds": ["lehrplan-ga", "lehrplan-ea", "nhgri-glossar"],
+    "figures": ["b12-proteinbiosynthese"],
+    "quiz": {
+      "question": "Was geschieht beim Spleißen?",
+      "answer": "Introns werden aus der prä-mRNA herausgeschnitten und die Exons verbunden.",
+      "wrong": [
+        "Exons werden aus der prä-mRNA herausgeschnitten und die Introns verbunden.",
+        "Die mRNA wird am Ribosom in einzelne Codons zerschnitten."
+      ],
+      "explanation": "Introns sind nicht codierende Abschnitte, die im Zellkern entfernt werden. Die verbundenen Exons bilden die codierende Sequenz der reifen mRNA."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Der Weg vom Gen zum Protein",
+      "instruction": "Ordne die Schritte der Proteinbiosynthese bei Eukaryoten.",
+      "categories": ["1", "2", "3", "4", "5", "6"],
+      "entries": [
+        { "text": "RNA-Polymerase bindet am Promotor und entwindet die DNA.", "target": 0, "feedback": "Die Transkription beginnt am Promotor." },
+        { "text": "Komplementäre RNA-Nukleotide werden zur prä-mRNA verknüpft.", "target": 1, "feedback": "Die prä-mRNA wächst in 5′→3′-Richtung." },
+        { "text": "Kappe und Poly-A-Schwanz werden angefügt, Introns herausgespleißt.", "target": 2, "feedback": "Die Prozessierung findet im Zellkern statt." },
+        { "text": "Die reife mRNA gelangt durch eine Kernpore ins Cytoplasma.", "target": 3, "feedback": "Erst außerhalb des Kerns ist Translation möglich." },
+        { "text": "Das Ribosom startet am AUG; tRNAs liefern passende Aminosäuren.", "target": 4, "feedback": "Anticodon und Codon paaren komplementär." },
+        { "text": "Am Stoppcodon löst sich das Polypeptid und faltet sich.", "target": 5, "feedback": "Die Faltung bestimmt die Funktion des Proteins." }
+      ],
+      "conclusion": "Die räumliche Trennung von Transkription im Kern und Translation im Cytoplasma ermöglicht bei Eukaryoten die Prozessierung der mRNA."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ein Gen besteht aus 1200 Basenpaaren, davon bilden 450 Basenpaare drei Exons. Die restlichen Basenpaare sind Introns. Berechne die Länge der codierenden Sequenz der reifen mRNA und die maximale Zahl der Aminosäuren (Startcodon mitgezählt, Stoppcodon abgezogen).",
+        "hints": [
+          "Nur die Exons bleiben in der reifen mRNA (Kappe und Schwanz zählen hier nicht).",
+          "Drei Basen bilden ein Codon; das Stoppcodon codiert keine Aminosäure."
+        ],
+        "model": "Nach dem Spleißen bleiben die 450 Basen der Exons als codierende Sequenz. 450 Basen ergeben 150 Codons. Zieht man das Stoppcodon ab, codieren höchstens 149 Codons Aminosäuren, das Polypeptid hat also höchstens 149 Aminosäuren einschließlich des Start-Methionins. Die 750 Basenpaare der Introns werden nicht translatiert.",
+        "criteria": [
+          "Ich verwende nur die Exonlänge für die mRNA.",
+          "Ich rechne mit Tripletts und berücksichtige das Stoppcodon.",
+          "Ich gebe das Ergebnis mit Begründung an."
+        ]
+      },
+      "2": {
+        "prompt": "Bakterien besitzen keinen Zellkern. Leite ab, welche Schritte der eukaryotischen Proteinbiosynthese bei ihnen fehlen oder anders ablaufen, und erkläre, warum ein menschliches Gen mit Introns in Bakterien kein funktionsfähiges Protein ergibt.",
+        "hints": [
+          "Wo laufen Transkription und Translation bei Bakterien ab?",
+          "Können Bakterien Introns entfernen?"
+        ],
+        "model": "Bei Bakterien liegen DNA und Ribosomen gemeinsam im Cytoplasma; Transkription und Translation laufen gleichzeitig ab, ein Export durch Kernporen entfällt. Bakterielle Gene enthalten in der Regel keine Introns, und Bakterien besitzen keine Spleißmaschinerie. Ein menschliches Gen mit Introns würde vollständig in mRNA umgeschrieben und mit den Introns translatiert; dadurch entstünden falsche Aminosäuren und meist ein vorzeitiges Stoppcodon. Gentechniker verwenden deshalb eine intronfreie Kopie, die aus reifer mRNA gewonnen wird.",
+        "criteria": [
+          "Ich nenne die fehlende Kernhülle und die Kopplung der Prozesse.",
+          "Ich erkläre das Fehlen des Spleißens als Ursache.",
+          "Ich nenne eine Lösung wie eine intronfreie Genkopie."
+        ]
+      }
+    },
+    "lab": "translation",
+    "review": "Wiederholung aus B9 · Proteinbiosynthese im Überblick"
+  },
+  {
+    "id": "b12-genwirkkette",
+    "lb": 2,
+    "section": "2.1",
+    "tracks": ["gA", "eA"],
+    "title": "Proteine und Genwirkketten",
+    "period": "B12 LB 2.1 · Speicherung und Realisierung genetischer Information",
+    "intro": "Warum führt ein einziger Enzymdefekt zu ganz unterschiedlichen Symptomen? Merkmale entstehen meist durch das Zusammenwirken mehrerer Gene in einer Kette von Reaktionen.",
+    "paragraphs": [
+      "Proteine sind die wichtigsten Genprodukte. Als Enzyme katalysieren sie Stoffwechselreaktionen, als Transportproteine bringen sie Stoffe durch Membranen oder durchs Blut, als Strukturproteine geben sie Festigkeit, als Rezeptoren und Hormone übertragen sie Signale, als Antikörper wehren sie Erreger ab. Ihre Funktion hängt von der Aminosäuresequenz und der daraus folgenden Faltung ab.",
+      "Viele Merkmale entstehen in einer Genwirkkette: Jedes Gen codiert ein Enzym, das einen Schritt einer Stoffwechselkette katalysiert. Erst das Zusammenspiel aller beteiligten Gene führt zum Endprodukt, etwa zum Farbstoff Melanin, der Haut, Haare und Augen färbt.",
+      "Fällt ein Enzym der Kette aus, fehlt das Endprodukt, und das Zwischenprodukt vor dem defekten Schritt kann sich anhäufen. Bei der Phenylketonurie ist das Enzym defekt, das Phenylalanin in Tyrosin umwandelt: Phenylalanin und seine Abbauprodukte reichern sich an und schädigen unbehandelt das Gehirn. Bei einem Defekt der Tyrosinase fehlt dagegen nur Melanin (Albinismus)."
+    ],
+    "example": "Kette: Phenylalanin → (Enzym 1: Phenylalaninhydroxylase) → Tyrosin → (Enzym 2: Tyrosinase) → DOPA → … → Melanin. Ist Enzym 1 defekt, staut sich Phenylalanin, und weniger Tyrosin steht zur Verfügung; eine phenylalaninarme Diät seit der Geburt verhindert die Hirnschädigung weitgehend.",
+    "takeaway": "Proteine erfüllen als Genprodukte vielfältige Aufgaben; in einer Genwirkkette steuert jedes Gen über ein Enzym einen Teilschritt, und der Ausfall eines Glieds verändert das Merkmal.",
+    "sourceIds": ["lehrplan-ga", "lehrplan-ea", "nhgri-glossar"],
+    "figures": ["b12-genwirkkette"],
+    "quiz": {
+      "question": "Warum häuft sich bei Phenylketonurie Phenylalanin an?",
+      "answer": "Das Enzym, das Phenylalanin zu Tyrosin umwandelt, ist durch eine Mutation nicht funktionsfähig.",
+      "wrong": [
+        "Die Tyrosinase arbeitet zu schnell und verbraucht das gesamte Tyrosin.",
+        "Phenylalanin wird nicht mehr aus der Nahrung aufgenommen."
+      ],
+      "explanation": "In der Genwirkkette staut sich das Substrat des defekten Enzyms. Bei Phenylketonurie ist die Phenylalaninhydroxylase betroffen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Welches Glied ist ausgefallen?",
+      "instruction": "Ordne jeden Befund dem Defekt zu, der ihn erklärt.",
+      "categories": ["Enzym 1 defekt", "Enzym 2 defekt", "Kette intakt"],
+      "entries": [
+        { "text": "stark erhöhter Phenylalaninspiegel im Blut", "target": 0, "feedback": "Das Substrat von Enzym 1 staut sich." },
+        { "text": "Tyrosin wird gebildet, aber kein Melanin", "target": 1, "feedback": "Der Schritt nach Tyrosin fällt aus: Albinismus." },
+        { "text": "Phenylketone im Urin", "target": 0, "feedback": "Überschüssiges Phenylalanin wird zu Phenylketonen abgebaut." },
+        { "text": "normale Pigmentierung und normaler Phenylalaninspiegel", "target": 2, "feedback": "Beide Enzyme arbeiten." },
+        { "text": "sehr helle Haare und Augen bei normalem Phenylalaninspiegel", "target": 1, "feedback": "Nur die Melaninbildung ist betroffen." }
+      ],
+      "conclusion": "Die Lage eines Defekts in der Kette erklärt, welche Stoffe fehlen und welche sich anhäufen; daraus leiten sich Diagnose und Therapie ab."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Bei Blüten einer Pflanze entsteht der rote Farbstoff in zwei Schritten: farblose Vorstufe → (Enzym A) → gelbes Zwischenprodukt → (Enzym B) → roter Farbstoff. Sage die Blütenfarbe voraus, wenn Gen A oder Gen B defekt ist.",
+        "hints": [
+          "Welches Produkt entsteht noch, wenn der erste bzw. zweite Schritt ausfällt?",
+          "Welcher Stoff häuft sich an?"
+        ],
+        "model": "Ist Gen A defekt, wird die farblose Vorstufe nicht umgesetzt: Die Blüte bleibt weiß, die Vorstufe häuft sich an. Ist Gen B defekt, entsteht das gelbe Zwischenprodukt, aber kein roter Farbstoff: Die Blüte ist gelb. Nur wenn beide Gene funktionsfähige Enzyme codieren, ist die Blüte rot.",
+        "criteria": [
+          "Ich sage für beide Defekte die richtige Farbe voraus.",
+          "Ich nenne den Stoff, der sich jeweils anhäuft.",
+          "Ich begründe mit der Reihenfolge der Kettenglieder."
+        ]
+      },
+      "2": {
+        "prompt": "Zwei weiße Blütenlinien derselben Art werden gekreuzt, und alle Nachkommen blühen rot. Erkläre diesen Befund mit einer Genwirkkette.",
+        "hints": [
+          "Können beide Eltern an verschiedenen Stellen der Kette defekt sein?",
+          "Was bringt jeder Elternteil an funktionsfähigem Allel mit?"
+        ],
+        "model": "Die beiden weißen Linien sind wahrscheinlich in verschiedenen Genen der Kette defekt, etwa Linie 1 in Gen A (aaCC) und Linie 2 in einem weiteren Gen C, das einen zusätzlichen farblosen Vorschritt steuert (AAcc). Jeder Elternteil liefert ein funktionsfähiges Allel für das Gen, das beim anderen defekt ist. Die Nachkommen (AaCc) besitzen für jeden Schritt mindestens ein intaktes Allel und bilden den roten Farbstoff. Man nennt dies Komplementation; sie zeigt, dass zwei Mutationen in unterschiedlichen Genen liegen.",
+        "criteria": [
+          "Ich nehme Defekte in zwei verschiedenen Kettengliedern an.",
+          "Ich erkläre, dass jeder Elternteil das fehlende Allel ergänzt.",
+          "Ich ziehe den Schluss auf unterschiedliche Gene."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b12-alternatives-spleissen",
+    "lb": 2,
+    "section": "2.1",
+    "tracks": ["eA"],
+    "title": "Alternatives Spleißen und Proteinvielfalt",
+    "period": "B12 LB 2.1 · Speicherung und Realisierung genetischer Information",
+    "intro": "Der Mensch hat nur rund 20 000 proteincodierende Gene, aber weit mehr verschiedene Proteine. Ein Grund liegt in der Art, wie Exons kombiniert werden.",
+    "paragraphs": [
+      "Beim alternativen Spleißen werden aus derselben prä-mRNA unterschiedliche reife mRNAs gebildet, weil bestimmte Exons in einer Zelle eingeschlossen und in einer anderen herausgeschnitten werden. Die Reihenfolge der verbleibenden Exons bleibt dabei erhalten. So codiert ein Gen mehrere Proteinvarianten (Isoformen).",
+      "Welche Exons verwendet werden, hängt von regulatorischen Proteinen ab, die je nach Zelltyp, Entwicklungsstadium oder Signal unterschiedlich vorhanden sind. Ein Großteil der menschlichen Gene mit mehreren Exons wird alternativ gespleißt; die Proteinvielfalt ist deshalb deutlich größer als die Genzahl.",
+      "Für die Evolution ist das bedeutsam: Neue Spleißvarianten entstehen durch Mutationen an Spleißstellen und liefern zusätzliche Proteinvarianten, ohne dass die ursprüngliche Variante verloren geht. Damit wächst die Variabilität, an der Selektion ansetzen kann."
+    ],
+    "example": "Das Calcitonin-Gen besitzt mehrere Exons. In der Schilddrüse wird eine mRNA mit einem bestimmten Endexon gebildet; es entsteht das Hormon Calcitonin, das den Calciumspiegel senkt. In Nervenzellen wird dieses Exon herausgespleißt und ein anderes verwendet; es entsteht das Signalpeptid CGRP, das Blutgefäße erweitert.",
+    "takeaway": "Alternatives Spleißen kombiniert die Exons einer prä-mRNA je nach Zelltyp unterschiedlich; ein Gen liefert so mehrere Proteine, was die Proteinvielfalt erhöht und Variabilität für die Selektion bereitstellt.",
+    "sourceIds": ["lehrplan-ea", "nhgri-glossar"],
+    "figures": ["b12-alternatives-spleissen"],
+    "quiz": {
+      "question": "Welche reife mRNA kann aus der prä-mRNA E1–I1–E2–I2–E3–I3–E4 durch alternatives Spleißen entstehen?",
+      "answer": "E1–E3–E4",
+      "wrong": ["E1–E3–E2–E4", "E1–I1–I2–E4"],
+      "explanation": "Beim Spleißen werden Introns entfernt und Exons in ursprünglicher Reihenfolge verbunden; einzelne Exons können übersprungen werden. Vertauschte Exons oder verbundene Introns entstehen so nicht."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Mögliche Spleißvarianten",
+      "instruction": "Gen mit den Exons E1 bis E4; E1 und E4 sind in jeder Variante enthalten. Welche reifen mRNAs sind möglich?",
+      "categories": ["mögliche reife mRNA", "nicht möglich"],
+      "entries": [
+        { "text": "E1–E2–E3–E4", "target": 0, "feedback": "Alle Exons in Reihenfolge: die vollständige Variante." },
+        { "text": "E1–E2–E4", "target": 0, "feedback": "E3 wurde übersprungen, die Reihenfolge bleibt." },
+        { "text": "E1–E3–E4", "target": 0, "feedback": "E2 wurde übersprungen." },
+        { "text": "E1–E3–E2–E4", "target": 1, "feedback": "Exons werden nicht vertauscht." },
+        { "text": "E2–E3–E4", "target": 1, "feedback": "E1 ist in diesem Gen in jeder Variante enthalten." },
+        { "text": "E1–E4", "target": 0, "feedback": "Beide mittleren Exons können übersprungen werden." }
+      ],
+      "conclusion": "Mit zwei wahlweise genutzten Exons entstehen vier Varianten; so wächst die Zahl möglicher Proteine schnell mit der Zahl alternativer Exons."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ein Gen hat sechs Exons. Exon 1 und Exon 6 sind immer enthalten, die Exons 2 bis 5 können unabhängig voneinander eingeschlossen oder übersprungen werden. Berechne die Zahl möglicher reifer mRNAs.",
+        "hints": [
+          "Jedes der vier variablen Exons hat zwei Möglichkeiten.",
+          "Die Reihenfolge bleibt immer erhalten."
+        ],
+        "model": "Jedes der Exons 2 bis 5 kann enthalten sein oder fehlen, also gibt es 2 · 2 · 2 · 2 = 16 Kombinationen. Da Exon 1 und 6 immer enthalten sind und die Reihenfolge gleich bleibt, sind 16 verschiedene reife mRNAs und damit bis zu 16 Proteinvarianten möglich.",
+        "criteria": [
+          "Ich erkenne zwei Möglichkeiten je variablem Exon.",
+          "Ich multipliziere die Möglichkeiten korrekt.",
+          "Ich berücksichtige feste Exons und unveränderte Reihenfolge."
+        ]
+      },
+      "2": {
+        "prompt": "Erkläre, warum alternatives Spleißen die Evolution neuer Proteinfunktionen erleichtern kann, und grenze es von einer Genduplikation ab.",
+        "hints": [
+          "Was passiert mit der bisherigen Proteinvariante, wenn eine neue Spleißvariante entsteht?",
+          "Wie entsteht bei einer Genduplikation eine zusätzliche Genkopie?"
+        ],
+        "model": "Entsteht durch eine Mutation an einer Spleißstelle eine zusätzliche Spleißvariante, bleibt die bisherige Variante in anderen Zellen oder Anteilen erhalten. Die neue Variante kann eine veränderte Funktion haben, ohne dass das Lebewesen die alte verliert; ist sie vorteilhaft, wird sie durch Selektion begünstigt. Bei einer Genduplikation entsteht dagegen eine zweite Kopie des ganzen Gens, die unabhängig mutieren kann. Beide Wege erhöhen die Proteinvielfalt, alternatives Spleißen jedoch ohne zusätzliche Gene.",
+        "criteria": [
+          "Ich erkläre, dass die bisherige Variante erhalten bleibt.",
+          "Ich verknüpfe neue Varianten mit Selektion.",
+          "Ich grenze alternatives Spleißen sachlich von Genduplikation ab."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b12-viren-hiv",
+    "lb": 2,
+    "section": "2.1",
+    "tracks": ["eA"],
+    "title": "HIV: Viren kapern die Proteinbiosynthese",
+    "period": "B12 LB 2.1 · Speicherung und Realisierung genetischer Information",
+    "intro": "Viren haben keinen eigenen Stoffwechsel. Das HI-Virus nutzt die Proteinbiosynthese seiner Wirtszelle und baut sein Erbgut sogar dauerhaft in deren DNA ein.",
+    "paragraphs": [
+      "Das HI-Virus ist ein Retrovirus: Sein Erbgut besteht aus zwei RNA-Molekülen, dazu enthält es die Enzyme reverse Transkriptase, Integrase und Protease. Mit dem Hüllprotein gp120 bindet es an den CD4-Rezeptor und einen Korezeptor von T-Helferzellen; die Virushülle verschmilzt mit der Zellmembran, und das Kapsid gelangt ins Cytoplasma.",
+      "Die reverse Transkriptase schreibt die Virus-RNA in DNA um. Die Integrase baut diese DNA als Provirus in ein Chromosom der Wirtszelle ein. Die Zelle transkribiert nun die Virusgene mit ihrer eigenen RNA-Polymerase und translatiert die Virus-mRNA an ihren Ribosomen. Die Protease schneidet lange Vorläuferproteine in funktionsfähige Virusproteine; neue Viren knospen aus der Zelle.",
+      "Weil vor allem T-Helferzellen zerstört werden, bricht die spezifische Immunabwehr langsam zusammen; ohne Behandlung treten Jahre später opportunistische Infektionen auf (AIDS). Medikamente hemmen gezielt Schritte des Zyklus: Eintritt, reverse Transkriptase, Integrase oder Protease. Weil die reverse Transkriptase viele Fehler macht, entstehen schnell resistente Varianten; deshalb werden Wirkstoffe kombiniert."
+    ],
+    "example": "Eine Kombinationstherapie aus zwei Hemmstoffen der reversen Transkriptase und einem Integrasehemmer senkt die Viruslast im Blut oft unter die Nachweisgrenze. Ein Virus müsste gleichzeitig gegen alle drei Wirkstoffe resistent werden, was sehr unwahrscheinlich ist. Das Provirus bleibt jedoch in ruhenden Zellen erhalten; deshalb muss die Therapie dauerhaft eingenommen werden.",
+    "takeaway": "HIV bindet an CD4-Zellen, schreibt RNA mit reverser Transkriptase in DNA um, integriert sie als Provirus und lässt die Wirtszelle Virusproteine bilden; Therapien hemmen einzelne Zyklusschritte in Kombination.",
+    "sourceIds": ["lehrplan-ea", "liebesleben", "infektionsschutz"],
+    "figures": ["b12-viren-hiv"],
+    "quiz": {
+      "question": "Welche Aufgabe hat die Integrase im Vermehrungszyklus von HIV?",
+      "answer": "Sie baut die aus Virus-RNA gebildete DNA in ein Chromosom der Wirtszelle ein.",
+      "wrong": [
+        "Sie schreibt die Virus-RNA in DNA um.",
+        "Sie schneidet virale Vorläuferproteine in funktionsfähige Teile."
+      ],
+      "explanation": "Die reverse Transkriptase bildet die DNA, die Integrase fügt sie als Provirus ins Wirtsgenom ein, die Protease schneidet Vorläuferproteine."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Vermehrungszyklus von HIV",
+      "instruction": "Ordne die Schritte des Vermehrungszyklus in einer T-Helferzelle.",
+      "categories": ["1", "2", "3", "4", "5", "6"],
+      "entries": [
+        { "text": "gp120 bindet an CD4 und den Korezeptor; Hülle und Membran verschmelzen.", "target": 0, "feedback": "Der Befall beginnt mit der spezifischen Bindung." },
+        { "text": "Reverse Transkriptase schreibt die Virus-RNA in DNA um.", "target": 1, "feedback": "Retroviren kehren den gewohnten Informationsfluss um." },
+        { "text": "Integrase baut die Virus-DNA als Provirus ins Wirtschromosom ein.", "target": 2, "feedback": "Das Provirus wird mit jeder Zellteilung kopiert." },
+        { "text": "Die Wirtszelle transkribiert Virusgene zu Virus-RNA.", "target": 3, "feedback": "Die Expression nutzt die RNA-Polymerase der Zelle." },
+        { "text": "Wirtsribosomen bilden Vorläuferproteine; die Protease schneidet sie.", "target": 4, "feedback": "Erst geschnittene Proteine sind funktionsfähig." },
+        { "text": "Neue Viren knospen aus der Zellmembran.", "target": 5, "feedback": "Die Virushülle stammt aus der Wirtsmembran." }
+      ],
+      "conclusion": "Jeder Schritt braucht ein bestimmtes Virusprotein oder eine Wirtsstruktur; genau dort setzen antivirale Medikamente an."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ordne drei Medikamentengruppen je einem Schritt des HIV-Zyklus zu und erkläre, warum sie die Wirtszelle kaum schädigen.",
+        "hints": [
+          "Welche Enzyme besitzt nur das Virus, nicht die menschliche Zelle?",
+          "Welcher Schritt fällt jeweils aus?"
+        ],
+        "model": "Hemmstoffe der reversen Transkriptase verhindern das Umschreiben der Virus-RNA in DNA. Integrasehemmer verhindern den Einbau des Provirus ins Wirtsgenom. Proteasehemmer verhindern das Schneiden der Vorläuferproteine, sodass nur unreife, nicht infektiöse Viren entstehen. Menschliche Zellen besitzen keine reverse Transkriptase und keine HIV-Integrase oder HIV-Protease, deshalb wirken die Stoffe weitgehend selektiv; Nebenwirkungen sind dennoch möglich.",
+        "criteria": [
+          "Ich ordne drei Wirkstoffgruppen korrekt Zyklusschritten zu.",
+          "Ich nenne die Folge für die Virusvermehrung.",
+          "Ich begründe die Selektivität mit virusspezifischen Enzymen."
+        ]
+      },
+      "2": {
+        "prompt": "Manche Menschen tragen zwei Allele mit einer Deletion im Gen für den Korezeptor CCR5 und sind gegen die häufigsten HIV-Varianten weitgehend geschützt. Erkläre den Schutz und leite einen Therapieansatz ab.",
+        "hints": [
+          "Welche Funktion hat der Korezeptor beim Befall?",
+          "Wie könnte man diesen Schritt mit einem Medikament nachahmen?"
+        ],
+        "model": "HIV-Varianten, die CCR5 als Korezeptor nutzen, brauchen neben CD4 dieses Membranprotein, um mit der Zellmembran zu verschmelzen. Durch die Deletion entsteht ein verkürztes Protein, das nicht an die Zelloberfläche gelangt; bei zwei solchen Allelen fehlt der Korezeptor, und diese Viren können nicht eindringen. Ein Therapieansatz ist ein Wirkstoff, der CCR5 blockiert und so den Eintritt verhindert. Er wirkt nicht gegen Varianten, die einen anderen Korezeptor nutzen, deshalb wird vorher getestet.",
+        "criteria": [
+          "Ich erkläre die Rolle des Korezeptors beim Eintritt.",
+          "Ich leite die Wirkung der Deletion auf das Protein ab.",
+          "Ich nenne einen Blocker als Therapieansatz mit seiner Grenze."
+        ]
+      }
+    },
+    "lab": "hiv",
+    "review": "Wiederholung aus B10 · Viren und spezifische Immunabwehr"
+  },
+  {
+    "id": "b12-antisense-knockout",
+    "lb": 2,
+    "section": "2.1",
+    "tracks": ["eA"],
+    "title": "Gene gezielt stilllegen: Antisense-RNA und Knock-out",
+    "period": "B12 LB 2.1 · Speicherung und Realisierung genetischer Information",
+    "intro": "Um herauszufinden, was ein Gen tut, schaltet man es ab. Antisense-RNA dämpft die Translation, ein Knock-out entfernt die Funktion des Gens vollständig.",
+    "paragraphs": [
+      "Eine Antisense-RNA ist komplementär zu einer mRNA (der Sense-RNA). Bindet sie an die mRNA, entsteht ein Doppelstrang: Ribosomen können die mRNA nicht mehr ablesen, und die Zelle baut den Doppelstrang oft ab. Natürliche Antisense-RNAs regulieren so Gene in Bakterien und Eukaryoten.",
+      "Künstliche Antisense-Moleküle (kurze, chemisch stabilisierte Nukleinsäurestränge) senken gezielt die Menge eines Proteins. Weil das Gen selbst unverändert bleibt und die Wirkung nachlässt, spricht man von Knock-down. In der Medizin sind einige Medikamente auf dieser Grundlage zugelassen; sie sollen schädliche Proteine vermindern oder die Verarbeitung einer mRNA verändern.",
+      "Bei einem Knock-out wird ein Gen dauerhaft funktionslos gemacht, etwa durch eine gezielte Mutation mit CRISPR/Cas. Knock-out-Mäuse zeigen, welche Folgen die Unterbrechung einer Genwirkkette hat: Fehlt ein Merkmal oder entsteht eine Krankheit, lässt das auf die Funktion des Gens schließen. Weil Gene zusammenwirken, kann ein Ausfall auch durch andere Gene teilweise ausgeglichen werden."
+    ],
+    "example": "mRNA-Abschnitt 5′-AUG GCA UUC-3′ → passende Antisense-RNA 3′-UAC CGU AAG-5′. Mäuse ohne funktionsfähiges Leptin-Gen fressen übermäßig und werden stark übergewichtig; das passt dazu, dass das Hormon Leptin dem Gehirn gefüllte Fettspeicher meldet.",
+    "takeaway": "Antisense-RNA bindet komplementär an mRNA und hemmt die Translation (Knock-down, Gen unverändert); ein Knock-out schaltet das Gen dauerhaft aus und zeigt über die unterbrochene Genwirkkette seine Funktion.",
+    "sourceIds": ["lehrplan-ea", "nhgri-glossar"],
+    "figures": ["b12-antisense-knockout"],
+    "quiz": {
+      "question": "Worin unterscheidet sich ein Knock-down durch Antisense-RNA von einem Knock-out?",
+      "answer": "Beim Knock-down bleibt das Gen unverändert und die Proteinmenge sinkt nur, beim Knock-out ist das Gen dauerhaft funktionslos.",
+      "wrong": [
+        "Beim Knock-down wird das Gen herausgeschnitten, beim Knock-out nur die mRNA blockiert.",
+        "Beide Verfahren verändern die DNA, der Knock-down nur in Keimzellen."
+      ],
+      "explanation": "Antisense-Moleküle wirken auf der Ebene der mRNA und vorübergehend; ein Knock-out verändert die DNA-Sequenz des Gens."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Knock-down oder Knock-out?",
+      "instruction": "Ordne jede Aussage dem passenden Verfahren zu.",
+      "categories": ["Knock-down (Antisense)", "Knock-out"],
+      "entries": [
+        { "text": "Die DNA-Sequenz des Gens wird dauerhaft verändert.", "target": 1, "feedback": "Ein Knock-out greift in das Gen selbst ein." },
+        { "text": "Ein komplementärer Strang bindet an die mRNA.", "target": 0, "feedback": "Antisense-Moleküle paaren mit der mRNA." },
+        { "text": "Die Wirkung lässt nach, wenn kein Wirkstoff mehr zugeführt wird.", "target": 0, "feedback": "Das Gen bleibt intakt; neue mRNA wird wieder translatiert." },
+        { "text": "Die Veränderung wird an Nachkommen vererbt, wenn Keimzellen betroffen sind.", "target": 1, "feedback": "Nur DNA-Veränderungen in der Keimbahn sind erblich." },
+        { "text": "Das Protein wird in geringerer Menge gebildet, aber nicht ganz vermieden.", "target": 0, "feedback": "Knock-down bedeutet herunterregeln." }
+      ],
+      "conclusion": "Beide Verfahren unterbrechen eine Genwirkkette; der Knock-down eignet sich für umkehrbare Therapien, der Knock-out für die Grundlagenforschung an Modellorganismen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Gib zur mRNA 5′-AUG CUU GGA-3′ die passende Antisense-RNA an und erkläre, wie sie die Translation verhindert.",
+        "hints": [
+          "A paart mit U, G mit C; achte auf die Richtung.",
+          "Was kann das Ribosom an einem Doppelstrang nicht tun?"
+        ],
+        "model": "Antisense-RNA: 3′-UAC GAA CCU-5′. Sie bindet über komplementäre Basenpaarung an die mRNA, sodass ein RNA-Doppelstrang entsteht. Das Ribosom kann die Codons nicht mehr ablesen, und doppelsträngige RNA wird in der Zelle häufig abgebaut. Dadurch entsteht weniger oder kein Protein, obwohl das Gen weiter transkribiert wird.",
+        "criteria": [
+          "Ich gebe die Antisense-RNA komplementär und antiparallel an.",
+          "Ich erkläre die Doppelstrangbildung.",
+          "Ich nenne die Folge für Translation und Proteinmenge."
+        ]
+      },
+      "2": {
+        "prompt": "In einer Knock-out-Maus wird ein Gen ausgeschaltet, das ein Enzym einer Stoffwechselkette codiert. Die Maus zeigt keinen erkennbaren Unterschied zur Kontrolle. Nenne zwei mögliche Erklärungen und einen Versuch, um zwischen ihnen zu unterscheiden.",
+        "hints": [
+          "Kann ein anderes Gen dieselbe Aufgabe übernehmen?",
+          "Wird das Merkmal vielleicht nur unter bestimmten Bedingungen sichtbar?"
+        ],
+        "model": "Erstens kann ein verwandtes Gen ein ähnliches Enzym codieren und den Ausfall ausgleichen (Redundanz). Zweitens kann das Gen nur unter bestimmten Bedingungen wichtig sein, etwa bei einer besonderen Ernährung, Stress oder im Alter. Ich würde prüfen, ob das Zwischenprodukt vor dem Enzymschritt im Blut ansteigt, und die Mäuse unter belastenden Bedingungen mit Kontrolltieren vergleichen; zusätzlich könnte ein doppelter Knock-out beider verwandter Gene die Redundanz testen.",
+        "criteria": [
+          "Ich nenne Redundanz als eine Erklärung.",
+          "Ich nenne bedingungsabhängige Wirkung als zweite Erklärung.",
+          "Ich plane einen Versuch mit Kontrolle, der zwischen beiden unterscheidet."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b12-antibiotika-ribosomen",
+    "lb": 2,
+    "section": "2.1",
+    "tracks": ["eA"],
+    "title": "Antibiotika greifen die bakterielle Proteinbiosynthese an",
+    "period": "B12 LB 2.1 · Speicherung und Realisierung genetischer Information",
+    "intro": "Viele Antibiotika töten Bakterien, schonen aber menschliche Zellen. Der Grund liegt in kleinen Unterschieden der Proteinbiosynthese.",
+    "paragraphs": [
+      "Prokaryoten haben keinen Zellkern: Transkription und Translation laufen gleichzeitig im Cytoplasma ab, und die mRNA wird nicht gespleißt. Ihre Ribosomen sind kleiner (70S, aus einer 30S- und einer 50S-Untereinheit) als die 80S-Ribosomen im Cytoplasma der Eukaryoten (40S und 60S). Auch die bakterielle RNA-Polymerase ist anders gebaut als die eukaryotische.",
+      "Antibiotika nutzen diese Unterschiede als Angriffsorte. Tetracycline blockieren an der 30S-Untereinheit die Bindung von tRNAs, Aminoglykoside wie Streptomycin verursachen dort Ablesefehler. An der 50S-Untereinheit blockieren Makrolide wie Erythromycin den Austrittskanal der wachsenden Peptidkette; Chloramphenicol, kein Makrolid, hemmt dort die Knüpfung der Peptidbindung. Rifampicin hemmt die bakterielle RNA-Polymerase und damit die Transkription.",
+      "Ganz ohne Nebenwirkungen sind diese Stoffe nicht: Mitochondrien besitzen eigene Ribosomen, die bakteriellen ähneln, weil sie von Bakterien abstammen. Bakterien können zudem resistent werden, etwa durch veränderte Ribosomen, Pumpen oder abbauende Enzyme; deshalb werden Antibiotika nur gezielt eingesetzt."
+    ],
+    "example": "Tetracyclin hemmt die Proteinbiosynthese im Bakterium, weil es an das 30S-Teilchen des 70S-Ribosoms bindet. Menschliche 80S-Ribosomen binden den Wirkstoff kaum, und Tetracyclin wird von Bakterien stärker aufgenommen als von menschlichen Zellen. Das Bakterium kann keine Proteine mehr bilden und hört auf, sich zu vermehren.",
+    "takeaway": "70S-Ribosomen, gekoppelte Transkription und Translation sowie eine eigene RNA-Polymerase unterscheiden Prokaryoten von Eukaryoten; Antibiotika wie Tetracyclin, Streptomycin, Erythromycin oder Rifampicin greifen genau dort an.",
+    "sourceIds": ["lehrplan-ea", "infektionsschutz"],
+    "figures": ["b12-antibiotika-ribosomen"],
+    "quiz": {
+      "question": "Warum schädigt Erythromycin, das an die 50S-Untereinheit bindet, menschliche Zellen nur wenig?",
+      "answer": "Menschliche Zellen bilden ihre Proteine im Cytoplasma an 80S-Ribosomen ohne 50S-Untereinheit.",
+      "wrong": [
+        "Menschliche Zellen bilden keine Proteine, solange sie sich nicht teilen.",
+        "Menschliche Ribosomen liegen im Zellkern und sind für Antibiotika unerreichbar."
+      ],
+      "explanation": "Die cytoplasmatischen Ribosomen der Eukaryoten bestehen aus 40S- und 60S-Untereinheiten; der Angriffsort des Antibiotikums fehlt dort."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Wo greift das Antibiotikum an?",
+      "instruction": "Ordne jedes Antibiotikum seinem Angriffsort in der Bakterienzelle zu.",
+      "categories": ["30S-Untereinheit", "50S-Untereinheit", "bakterielle RNA-Polymerase"],
+      "entries": [
+        { "text": "Tetracyclin: verhindert die Bindung der tRNA", "target": 0, "feedback": "Die tRNA-Bindestelle liegt an der kleinen 30S-Untereinheit." },
+        { "text": "Streptomycin: verursacht Ablesefehler", "target": 0, "feedback": "Aminoglykoside stören das genaue Ablesen an der 30S-Untereinheit." },
+        { "text": "Erythromycin: blockiert den Austrittskanal der Peptidkette", "target": 1, "feedback": "Makrolide binden an die große 50S-Untereinheit." },
+        { "text": "Chloramphenicol: hemmt die Knüpfung der Peptidbindung", "target": 1, "feedback": "Die Peptidbindung entsteht in der 50S-Untereinheit." },
+        { "text": "Rifampicin: verhindert die Bildung der mRNA", "target": 2, "feedback": "Rifampicin hemmt die Transkription." }
+      ],
+      "conclusion": "Je spezifischer ein Angriffsort für Bakterien ist, desto selektiver wirkt das Antibiotikum."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erstelle eine Tabelle mit drei Unterschieden der Proteinbiosynthese bei Prokaryoten und Eukaryoten und nenne zu jedem Unterschied einen möglichen Angriffsort für Antibiotika.",
+        "hints": [
+          "Denke an Ribosomengröße, Ort der Prozesse und RNA-Polymerase.",
+          "Welche Struktur besitzt nur das Bakterium?"
+        ],
+        "model": "Ribosomen: Prokaryoten 70S (30S + 50S), Eukaryoten im Cytoplasma 80S (40S + 60S); Angriffsort 30S (Tetracyclin, Streptomycin) oder 50S (Erythromycin, Chloramphenicol). RNA-Polymerase: bakterielles Enzym anders gebaut; Angriffsort für Rifampicin. Ort: bei Prokaryoten Transkription und Translation gekoppelt im Cytoplasma, bei Eukaryoten getrennt durch die Kernhülle mit Prozessierung; ein Wirkstoff gegen die gekoppelte Translation würde menschliche Zellen nicht treffen.",
+        "criteria": [
+          "Ich nenne drei korrekte Unterschiede.",
+          "Ich ordne jedem Unterschied einen Angriffsort zu.",
+          "Ich nenne mindestens zwei Beispielwirkstoffe korrekt."
+        ]
+      },
+      "2": {
+        "prompt": "Bestimmte Antibiotika, die an bakterielle Ribosomen binden, können bei hoher Dosis Nebenwirkungen in Organen mit vielen Mitochondrien verursachen, etwa im Innenohr. Erkläre diesen Befund.",
+        "hints": [
+          "Woher stammen Mitochondrien nach der Endosymbiontentheorie?",
+          "Welche Ribosomen besitzen Mitochondrien?"
+        ],
+        "model": "Nach der Endosymbiontentheorie stammen Mitochondrien von Bakterien ab. Sie besitzen eigene DNA und eigene Ribosomen, die den bakteriellen 70S-Ribosomen ähneln. Antibiotika, die an bakterielle Ribosomen binden, können deshalb in hoher Dosis auch die mitochondriale Proteinbiosynthese stören. Zellen mit hohem Energiebedarf wie Haarzellen im Innenohr leiden besonders, wenn weniger Atmungskettenproteine gebildet werden. Deshalb werden Dosis und Dauer der Behandlung begrenzt.",
+        "criteria": [
+          "Ich nenne die bakterielle Herkunft der Mitochondrien.",
+          "Ich verknüpfe die Ähnlichkeit der Ribosomen mit der Wirkung.",
+          "Ich erkläre, warum energiereiche Gewebe besonders betroffen sind."
+        ]
+      }
+    },
+    "lab": "ribosom",
+    "review": "Wiederholung aus B10 · Antibiotika und Resistenz"
+  },
+  {
+    "id": "b12-genregulation",
+    "lb": 2,
+    "section": "2.2",
+    "tracks": ["gA", "eA"],
+    "title": "Genaktivität bei Eukaryoten regulieren",
+    "period": "B12 LB 2.2 · Regulation der Genaktivität",
+    "intro": "Leberzelle und Nervenzelle tragen dieselben Gene. Sie unterscheiden sich, weil in ihnen verschiedene Gene an- und abgeschaltet sind.",
+    "paragraphs": [
+      "Die Transkription eines eukaryotischen Gens beginnt nur, wenn sich am Promotor allgemeine Transkriptionsfaktoren und die RNA-Polymerase zu einem Initiationskomplex zusammenlagern. Wie häufig das geschieht, bestimmen spezifische Transkriptionsfaktoren, die an regulatorische DNA-Abschnitte binden.",
+      "Enhancer sind Verstärkersequenzen: Binden dort aktivierende Transkriptionsfaktoren, faltet sich die DNA zu einer Schleife, und der Initiationskomplex wird stabilisiert. Silencer sind Abschwächersequenzen: Dort gebundene Repressoren hemmen die Transkription. Beide können weit vom Gen entfernt liegen. Welche Faktoren eine Zelle besitzt, entscheidet über ihr Genaktivitätsmuster.",
+      "So erklärt die Genregulation, warum Zellen mit gleicher genetischer Ausstattung verschieden sind: Bei der Entwicklung werden Zellen durch unterschiedliche Kombinationen von Transkriptionsfaktoren spezialisiert (Differenzierung). Umweltsignale wie Hormone, Temperatur oder Nährstoffe aktivieren Transkriptionsfaktoren und passen die Genaktivität flexibel an."
+    ],
+    "example": "Das Stresshormon Cortisol gelangt durch die Zellmembran und bindet an einen Rezeptor im Cytoplasma. Der Hormon-Rezeptor-Komplex wandert als Transkriptionsfaktor in den Kern, bindet an Enhancer bestimmter Gene und steigert die Bildung von Enzymen, die Glucose bereitstellen. Fehlt das Hormon, bleibt die Transkription niedrig.",
+    "takeaway": "Spezifische Transkriptionsfaktoren an Enhancern (verstärkend) und Silencern (abschwächend) steuern, ob die RNA-Polymerase am Promotor startet; so entstehen trotz gleicher Gene verschiedene Zelltypen und Anpassungen an die Umwelt.",
+    "sourceIds": ["lehrplan-ga", "lehrplan-ea", "nhgri-glossar"],
+    "figures": ["b12-genregulation"],
+    "quiz": {
+      "question": "Wodurch unterscheiden sich eine Leberzelle und eine Hautzelle desselben Menschen?",
+      "answer": "Durch die Kombination aktiver Gene, die von unterschiedlichen Transkriptionsfaktoren gesteuert wird.",
+      "wrong": [
+        "Durch unterschiedliche Gene, weil jede Zelle nur die für sie nötigen Gene erhält.",
+        "Durch einen anderen genetischen Code, der in jedem Gewebe anders gelesen wird."
+      ],
+      "explanation": "Körperzellen besitzen dieselbe DNA; ihre Spezialisierung beruht auf unterschiedlicher Genaktivität."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Mehr oder weniger Transkription?",
+      "instruction": "Sage voraus, wie sich die Transkription eines Gens jeweils ändert.",
+      "categories": ["Transkription steigt", "Transkription sinkt"],
+      "entries": [
+        { "text": "Ein Aktivator bindet an den Enhancer des Gens.", "target": 0, "feedback": "Aktivatoren am Enhancer fördern den Initiationskomplex." },
+        { "text": "Ein Repressor bindet an einen Silencer.", "target": 1, "feedback": "Repressoren am Silencer hemmen die Transkription." },
+        { "text": "Ein Hormon aktiviert den passenden Transkriptionsfaktor.", "target": 0, "feedback": "Das Signal schaltet den Faktor an." },
+        { "text": "Eine Mutation zerstört die Bindestelle im Enhancer.", "target": 1, "feedback": "Ohne Bindestelle kann der Aktivator nicht wirken." },
+        { "text": "Der Repressor wird durch ein Signal abgebaut.", "target": 0, "feedback": "Fällt die Hemmung weg, steigt die Transkription." }
+      ],
+      "conclusion": "Genaktivität ist ein Gleichgewicht aus fördernden und hemmenden Einflüssen; Signale verschieben es."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Beschreibe mithilfe der Begriffe Promotor, Enhancer, Transkriptionsfaktor und RNA-Polymerase, wie ein Hormon die Bildung eines Enzyms steigern kann.",
+        "hints": [
+          "Wo bindet der aktivierte Transkriptionsfaktor?",
+          "Was ändert sich am Promotor?"
+        ],
+        "model": "Das Hormon aktiviert einen spezifischen Transkriptionsfaktor, etwa indem es an ihn bindet. Der Faktor bindet an den Enhancer des Enzymgens. Durch Schleifenbildung der DNA tritt er mit dem Initiationskomplex am Promotor in Kontakt und erleichtert die Bindung der RNA-Polymerase. Das Gen wird häufiger transkribiert, mehr mRNA wird translatiert, und die Zelle bildet mehr Enzym.",
+        "criteria": [
+          "Ich verwende alle vier Fachbegriffe korrekt.",
+          "Ich beschreibe die Kette vom Signal bis zur Transkription.",
+          "Ich nenne die Folge für die Enzymmenge."
+        ]
+      },
+      "2": {
+        "prompt": "Eine Mutation in einem Enhancer weit vor einem Gen führt dazu, dass ein Protein nur noch in der Niere fehlt, in anderen Organen aber normal gebildet wird. Erkläre den Befund.",
+        "hints": [
+          "Können verschiedene Gewebe verschiedene Enhancer desselben Gens nutzen?",
+          "Ist die codierende Sequenz verändert?"
+        ],
+        "model": "Die codierende Sequenz ist unverändert, deshalb ist das Protein dort, wo es gebildet wird, normal. Ein Gen kann mehrere Enhancer besitzen, an die in verschiedenen Geweben unterschiedliche Transkriptionsfaktoren binden. Die Mutation zerstört offenbar den Enhancer, den nierenspezifische Transkriptionsfaktoren nutzen. In der Niere wird das Gen deshalb kaum transkribiert, in anderen Organen aktivieren andere Enhancer es weiterhin.",
+        "criteria": [
+          "Ich erkenne, dass das Protein selbst unverändert ist.",
+          "Ich erkläre gewebespezifische Enhancer.",
+          "Ich leite den Ausfall nur in der Niere schlüssig ab."
+        ]
+      }
+    },
+    "lab": "regulation"
+  },
+  {
+    "id": "b12-epigenetik",
+    "lb": 2,
+    "section": "2.2",
+    "tracks": ["gA", "eA"],
+    "title": "Epigenetik: Methylierung und X-Inaktivierung",
+    "period": "B12 LB 2.2 · Regulation der Genaktivität",
+    "intro": "Warum ist eine Schildpattkatze fleckig orange und schwarz, obwohl jede ihrer Zellen dieselben Gene trägt? Epigenetische Markierungen schalten Gene ab, ohne die Basenfolge zu ändern.",
+    "paragraphs": [
+      "Epigenetik untersucht vererbbare Veränderungen der Genaktivität, die nicht auf einer Änderung der DNA-Sequenz beruhen. Bei der DNA-Methylierung hängen Enzyme Methylgruppen an Cytosine, vor allem in CG-Abfolgen im Promotorbereich. Methylierte Promotoren binden Transkriptionsfaktoren schlechter, und das Gen wird stillgelegt.",
+      "Methylierungsmuster werden bei der Zellteilung kopiert und bleiben so in Zelllinien erhalten; sie stabilisieren die Spezialisierung von Zellen. Sie können sich aber durch Umwelteinflüsse wie Ernährung, Stress oder Schadstoffe verändern und erklären so, warum eineiige Zwillinge mit dem Alter epigenetisch verschiedener werden.",
+      "Ein Sonderfall ist die Inaktivierung des X-Chromosoms bei weiblichen Säugetieren: Früh in der Embryonalentwicklung wird in jeder Zelle zufällig eines der beiden X-Chromosomen stark verdichtet und stillgelegt (Barr-Körperchen). Alle Tochterzellen behalten diese Wahl. So wird die Gendosis an die von XY-Männchen angeglichen, und Weibchen sind für X-gebundene Gene ein Mosaik."
+    ],
+    "example": "Bei Katzen liegt ein Fellfarbgen auf dem X-Chromosom. Ein Weibchen mit einem Allel für Orange und einem für Schwarz bildet Flecken: In manchen Hautbereichen ist das X mit dem Orange-Allel aktiv, in anderen das mit dem Schwarz-Allel. Kater haben nur ein X und zeigen deshalb normalerweise keine orange-schwarze Scheckung.",
+    "takeaway": "Epigenetische Mechanismen wie DNA-Methylierung und X-Inaktivierung legen Gene still, ohne die Basensequenz zu ändern; die Muster werden bei Zellteilungen weitergegeben und können durch Umwelteinflüsse verändert werden.",
+    "sourceIds": ["lehrplan-ga", "lehrplan-ea", "nhgri-glossar"],
+    "figures": ["b12-epigenetik"],
+    "quiz": {
+      "question": "Welche Folge hat eine starke Methylierung eines Promotors?",
+      "answer": "Das Gen wird kaum noch transkribiert, obwohl seine Basensequenz unverändert ist.",
+      "wrong": [
+        "Die Basensequenz des Gens wird dauerhaft in eine andere umgewandelt.",
+        "Das Gen wird häufiger transkribiert, weil Methylgruppen die RNA-Polymerase anziehen."
+      ],
+      "explanation": "Methylierte Cytosine im Promotor erschweren die Bindung von Transkriptionsfaktoren; die DNA-Sequenz bleibt gleich."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Genetisch oder epigenetisch?",
+      "instruction": "Entscheide, ob eine Veränderung der DNA-Sequenz (genetisch) oder eine Veränderung der Genaktivität ohne Sequenzänderung (epigenetisch) vorliegt.",
+      "categories": ["genetisch", "epigenetisch"],
+      "entries": [
+        { "text": "Ein Cytosin im Promotor erhält eine Methylgruppe.", "target": 1, "feedback": "Die Base bleibt Cytosin; nur ihre Markierung ändert sich." },
+        { "text": "Ein Guanin wird durch ein Adenin ersetzt.", "target": 0, "feedback": "Ein Basenaustausch ändert die Sequenz: Mutation." },
+        { "text": "Ein X-Chromosom wird zum Barr-Körperchen verdichtet.", "target": 1, "feedback": "X-Inaktivierung ändert die Aktivität, nicht die Sequenz." },
+        { "text": "Drei Nukleotide gehen bei der Replikation verloren.", "target": 0, "feedback": "Eine Deletion verändert die Basenfolge." },
+        { "text": "Eineiige Zwillinge unterscheiden sich im Alter in der Aktivität einzelner Gene.", "target": 1, "feedback": "Gleiche Sequenz, unterschiedliche epigenetische Muster." }
+      ],
+      "conclusion": "Epigenetische Markierungen sind ein zusätzlicher Informationsspeicher über der DNA-Sequenz; sie sind stabil, aber grundsätzlich veränderbar."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre, warum eine Schildpattkatze fast immer weiblich ist und warum zwei Schildpattkatzen mit denselben Allelen unterschiedliche Fleckenmuster haben.",
+        "hints": [
+          "Wie viele X-Chromosomen braucht man für beide Farballele?",
+          "Wann und wie wird entschieden, welches X inaktiv ist?"
+        ],
+        "model": "Das Fellfarbgen liegt auf dem X-Chromosom. Für Orange und Schwarz zugleich braucht ein Tier zwei X-Chromosomen mit verschiedenen Allelen, also in der Regel ein Weibchen. In jeder Körperzelle wird früh in der Entwicklung zufällig ein X stillgelegt, und die Tochterzellen behalten diese Wahl; so entstehen Flecken. Weil die Inaktivierung zufällig ist, unterscheiden sich die Muster selbst bei gleichen Allelen.",
+        "criteria": [
+          "Ich verknüpfe Fellfarbe mit dem X-Chromosom.",
+          "Ich erkläre die zufällige X-Inaktivierung und ihre Weitergabe.",
+          "Ich begründe die unterschiedlichen Muster mit dem Zufall."
+        ]
+      },
+      "2": {
+        "prompt": "Bei Bienen entscheidet die Ernährung der Larve, ob eine Königin oder eine Arbeiterin entsteht; beide haben dasselbe Genom. Fütterungsversuche zeigen, dass Königinnenlarven andere Methylierungsmuster besitzen. Erläutere diesen Befund.",
+        "hints": [
+          "Welche Gene könnten durch Methylierung an- oder abgeschaltet werden?",
+          "Ist das eine Mutation?"
+        ],
+        "model": "Königin und Arbeiterin unterscheiden sich nicht in der DNA-Sequenz, sondern in der Aktivität von Genen. Die besondere Nahrung (Gelée royale) beeinflusst Enzyme, die DNA methylieren. Bei Königinnenlarven bleiben dadurch andere Gene aktiv, etwa solche für Eierstockentwicklung und Wachstum. Die Umwelt wirkt also über epigenetische Markierungen auf den Phänotyp. Es liegt keine Mutation vor, weil die Basenfolge unverändert bleibt.",
+        "criteria": [
+          "Ich stelle das gleiche Genom heraus.",
+          "Ich erkläre den Weg Nahrung → Methylierung → Genaktivität.",
+          "Ich grenze den Befund von einer Mutation ab."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b12-stammzellen",
+    "lb": 2,
+    "section": "2.2",
+    "tracks": ["gA", "eA"],
+    "title": "Stammzellen in Forschung und Medizin bewerten",
+    "period": "B12 LB 2.2 · Regulation der Genaktivität",
+    "intro": "Aus Stammzellen könnten Ersatzgewebe für kranke Organe wachsen. Doch woher sie stammen, entscheidet über die ethische Bewertung.",
+    "paragraphs": [
+      "Stammzellen sind noch undifferenziert: Sie können sich teilen und dabei neue Stammzellen sowie spezialisierte Zellen bilden. Die Zygote und die ersten Furchungszellen sind totipotent, aus ihnen kann ein ganzer Organismus entstehen. Embryonale Stammzellen aus der inneren Zellmasse der Blastocyste sind pluripotent und können alle Zelltypen des Körpers bilden.",
+      "Adulte Stammzellen kommen in vielen Geweben des Erwachsenen vor, etwa im Knochenmark, und sind multipotent: Sie bilden nur Zelltypen ihres Gewebes. Seit einigen Jahren lassen sich Körperzellen durch eingeschleuste Transkriptionsfaktoren zu induzierten pluripotenten Stammzellen (iPS-Zellen) umprogrammieren. Ob eine Stammzelle sich differenziert, hängt von der Genregulation ab.",
+      "Medizinisch etabliert ist die Übertragung von Blutstammzellen, etwa bei Leukämie. Forschende nutzen Stammzellen außerdem für Krankheitsmodelle und Medikamententests. Ethisch umstritten ist die Gewinnung embryonaler Stammzellen, weil dabei ein Embryo zerstört wird. In Deutschland verbietet das Embryonenschutzgesetz die Herstellung von Embryonen zu Forschungszwecken; das Stammzellgesetz erlaubt die Forschung nur mit genehmigten, vor dem 1. Mai 2007 im Ausland gewonnenen Zelllinien."
+    ],
+    "example": "Ein Patient mit Leukämie erhält nach einer Chemotherapie Blutstammzellen eines passenden Spenders. Diese adulten, multipotenten Stammzellen siedeln sich im Knochenmark an und bilden alle Blutzelltypen neu. Embryonen werden dafür nicht benötigt.",
+    "takeaway": "Totipotente, pluripotente (embryonale und iPS-Zellen) und multipotente (adulte) Stammzellen unterscheiden sich in ihrem Entwicklungspotenzial; ihr Einsatz wird nach Nutzen, Herkunft und moralischem Status des Embryos ethisch bewertet.",
+    "sourceIds": ["lehrplan-ga", "lehrplan-ea", "eschg", "stzg", "drze"],
+    "figures": ["b12-stammzellen"],
+    "quiz": {
+      "question": "Welche Stammzellen sind pluripotent, ohne dass dafür ein Embryo zerstört werden muss?",
+      "answer": "Induzierte pluripotente Stammzellen, die aus Körperzellen umprogrammiert wurden",
+      "wrong": [
+        "Blutstammzellen aus dem Knochenmark eines Erwachsenen",
+        "Embryonale Stammzellen aus der inneren Zellmasse der Blastocyste"
+      ],
+      "explanation": "iPS-Zellen werden aus Körperzellen gewonnen und sind pluripotent; Blutstammzellen sind nur multipotent, embryonale Stammzellen erfordern einen Embryo."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Entwicklungspotenzial einordnen",
+      "instruction": "Ordne jeder Zelle ihr Entwicklungspotenzial zu.",
+      "categories": ["totipotent", "pluripotent", "multipotent"],
+      "entries": [
+        { "text": "befruchtete Eizelle (Zygote)", "target": 0, "feedback": "Aus ihr entsteht ein vollständiger Organismus mit Plazenta." },
+        { "text": "Zelle der inneren Zellmasse einer Blastocyste", "target": 1, "feedback": "Sie bildet alle Körperzellen, aber keinen ganzen Organismus." },
+        { "text": "iPS-Zelle aus einer umprogrammierten Hautzelle", "target": 1, "feedback": "Umprogrammierte Zellen erreichen Pluripotenz." },
+        { "text": "Blutstammzelle im Knochenmark", "target": 2, "feedback": "Sie bildet nur die verschiedenen Blutzellen." },
+        { "text": "Stammzelle in der Darmschleimhaut", "target": 2, "feedback": "Sie erneuert nur Zelltypen des Darmepithels." }
+      ],
+      "conclusion": "Je früher eine Zelle in der Entwicklung steht, desto größer ist ihr Potenzial; Differenzierung schränkt es durch Genregulation ein."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche embryonale Stammzellen, adulte Stammzellen und iPS-Zellen in einer Tabelle nach Herkunft, Entwicklungspotenzial und einem ethischen Problem.",
+        "hints": [
+          "Woher stammt jeder Zelltyp?",
+          "Welche Werte könnten bei der Gewinnung jeweils berührt sein?"
+        ],
+        "model": "Embryonale Stammzellen: aus der inneren Zellmasse der Blastocyste, pluripotent; ethisches Problem: Zerstörung des Embryos. Adulte Stammzellen: aus Geweben wie Knochenmark, multipotent; ethisch wenig umstritten, Problem ist eher die begrenzte Verfügbarkeit und Einwilligung der Spender. iPS-Zellen: aus umprogrammierten Körperzellen, pluripotent; kein Embryo nötig, aber Risiken wie Tumorbildung und die Frage, ob aus ihnen Keimzellen erzeugt werden dürfen.",
+        "criteria": [
+          "Ich nenne die Herkunft aller drei Zelltypen korrekt.",
+          "Ich ordne das Entwicklungspotenzial richtig zu.",
+          "Ich nenne für jeden Typ ein ethisches oder praktisches Problem."
+        ]
+      },
+      "2": {
+        "prompt": "Bewerte die Aussage: „Seit es iPS-Zellen gibt, ist Forschung mit embryonalen Stammzellen überflüssig.“ Gehe auf Sachargumente und Werte ein und triff eine eigene Entscheidung.",
+        "hints": [
+          "Sind iPS-Zellen in allen Eigenschaften gleichwertig?",
+          "Welche Werte stehen bei embryonalen Stammzellen im Konflikt?"
+        ],
+        "model": "Sachlich spricht für die Aussage, dass iPS-Zellen pluripotent sind und ohne Zerstörung eines Embryos gewonnen werden. Dagegen spricht, dass iPS-Zellen epigenetische Reste ihrer Ursprungszelle tragen können und häufiger Tumore bilden; embryonale Stammzellen dienen als Vergleichsmaßstab. Wertkonflikt: Schutz des frühen menschlichen Lebens gegenüber Forschungsfreiheit und Heilungschancen für Kranke. Ich halte Forschung mit embryonalen Stammzellen nicht für völlig überflüssig, aber nur in engen Grenzen und mit bestehenden Zelllinien vertretbar, solange iPS-Zellen die offenen Fragen beantworten können.",
+        "criteria": [
+          "Ich nenne Sachargumente für und gegen die Aussage.",
+          "Ich benenne den zugrunde liegenden Wertkonflikt.",
+          "Ich treffe eine begründete eigene Entscheidung."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b12-rnai-histone",
+    "lb": 2,
+    "section": "2.2",
+    "tracks": ["eA"],
+    "title": "RNA-Interferenz und Histonmodifikation",
+    "period": "B12 LB 2.2 · Regulation der Genaktivität",
+    "intro": "Neben der Methylierung der DNA gibt es weitere Schalter: Verpackungsproteine, die Gene zugänglich machen, und kleine RNAs, die fertige mRNA abfangen.",
+    "paragraphs": [
+      "Die DNA ist um Histone gewickelt; zusammen bilden sie das Chromatin. Werden Histone acetyliert, verlieren sie positive Ladungen, binden die negativ geladene DNA schwächer, und das Chromatin lockert sich (Euchromatin). Transkriptionsfaktoren und RNA-Polymerase erreichen dann den Promotor. Entfernen Deacetylasen die Acetylgruppen oder werden bestimmte Histonmethylierungen gesetzt, verdichtet sich das Chromatin zu Heterochromatin, und Gene werden stillgelegt.",
+      "Bei der RNA-Interferenz entstehen in der Zelle kurze doppelsträngige RNAs, etwa aus Vorläufern eigener Gene (microRNA) oder aus eindringenden Viren. Das Enzym Dicer schneidet sie in kurze Stücke. Ein Strang wird in einen Proteinkomplex (RISC) eingebaut und führt ihn zu einer komplementären mRNA, die dann abgebaut oder nicht translatiert wird.",
+      "Histonmodifikation wirkt also vor der Transkription, RNA-Interferenz danach. Beide Mechanismen ergänzen die DNA-Methylierung; Histonmarkierungen können wie Methylierungsmuster bei Zellteilungen weitergegeben werden. Künstliche siRNAs werden in der Forschung genutzt, um gezielt einzelne Gene herunterzuregeln."
+    ],
+    "example": "Eine Pflanze wird von einem RNA-Virus befallen. Bei der Vermehrung des Virus entsteht doppelsträngige RNA, die Dicer zerschneidet. Mit diesen Stücken beladene RISC-Komplexe bauen weitere Virus-RNA gezielt ab; die Infektion breitet sich langsamer aus. RNA-Interferenz wirkt hier als Abwehrmechanismus.",
+    "takeaway": "Acetylierte Histone lockern das Chromatin und ermöglichen Transkription, deacetylierte verdichten es; RNA-Interferenz legt Gene nach der Transkription still, indem kurze RNAs im RISC komplementäre mRNA abbauen oder blockieren.",
+    "sourceIds": ["lehrplan-ea", "nhgri-glossar"],
+    "figures": ["b12-rnai-histone"],
+    "quiz": {
+      "question": "Welche Wirkung hat die Acetylierung von Histonen in einem Genabschnitt?",
+      "answer": "Das Chromatin lockert sich, und die Gene werden für die Transkription zugänglich.",
+      "wrong": [
+        "Das Chromatin verdichtet sich, und die Gene werden stillgelegt.",
+        "Die Basensequenz der DNA wird an der Bindestelle verändert."
+      ],
+      "explanation": "Acetylgruppen neutralisieren positive Ladungen der Histone; die Bindung zur DNA wird schwächer, und Transkriptionsfaktoren gelangen an den Promotor."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Wo greift der Mechanismus?",
+      "instruction": "Ordne jeden Vorgang der Ebene zu, auf der er die Genexpression beeinflusst.",
+      "categories": ["Chromatin (vor der Transkription)", "mRNA (nach der Transkription)"],
+      "entries": [
+        { "text": "Histone werden acetyliert.", "target": 0, "feedback": "Acetylierung verändert die Verpackung der DNA." },
+        { "text": "Dicer schneidet doppelsträngige RNA.", "target": 1, "feedback": "Dicer bereitet die RNA-Interferenz vor." },
+        { "text": "Eine microRNA bindet an eine komplementäre mRNA.", "target": 1, "feedback": "Die mRNA wird blockiert oder abgebaut." },
+        { "text": "Heterochromatin bildet sich durch Histonmethylierung.", "target": 0, "feedback": "Verdichtetes Chromatin hemmt die Transkription." },
+        { "text": "Der RISC-Komplex baut eine Virus-RNA ab.", "target": 1, "feedback": "RISC wirkt auf fertige RNA." }
+      ],
+      "conclusion": "Genexpression wird auf mehreren Ebenen reguliert; Zellen kombinieren diese Ebenen für feine und schnelle Anpassung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre, warum ein Medikament, das Histon-Deacetylasen hemmt, stillgelegte Gene wieder aktivieren kann.",
+        "hints": [
+          "Was tun Deacetylasen mit Histonen?",
+          "Wie wirkt sich mehr Acetylierung auf das Chromatin aus?"
+        ],
+        "model": "Histon-Deacetylasen entfernen Acetylgruppen; die Histone werden wieder stärker positiv geladen, binden die DNA fester, und das Chromatin verdichtet sich. Wird das Enzym gehemmt, bleiben mehr Histone acetyliert. Das Chromatin lockert sich, Transkriptionsfaktoren erreichen die Promotoren, und zuvor stillgelegte Gene können wieder transkribiert werden. Solche Hemmstoffe werden etwa in der Krebstherapie geprüft, um stillgelegte Tumorsuppressorgene zu reaktivieren.",
+        "criteria": [
+          "Ich beschreibe die Funktion der Deacetylasen.",
+          "Ich verknüpfe Acetylierung mit Chromatinstruktur.",
+          "Ich leite die Wirkung auf die Transkription ab."
+        ]
+      },
+      "2": {
+        "prompt": "Forschende schleusen eine siRNA gegen die mRNA eines Pigmentgens in Zebrafischembryonen ein; die Fische sind zunächst hell, nach einigen Tagen wieder dunkel. Erkläre beide Beobachtungen und grenze das Ergebnis von einem Knock-out ab.",
+        "hints": [
+          "Was macht RISC mit der Ziel-mRNA?",
+          "Wird die siRNA bei Zellteilungen nachgebildet?"
+        ],
+        "model": "Die siRNA wird in RISC eingebaut und führt den Komplex zur komplementären mRNA des Pigmentgens, die abgebaut wird. Es entsteht weniger Pigmentprotein, die Fische sind hell. Die eingeschleuste siRNA wird nicht nachgebildet, sondern bei Zellteilungen verdünnt und abgebaut; danach wird die weiterhin unveränderte mRNA wieder translatiert, und die Fische werden dunkel. Bei einem Knock-out wäre das Gen selbst verändert, die Wirkung dauerhaft und erblich.",
+        "criteria": [
+          "Ich erkläre den Abbau der mRNA durch RISC.",
+          "Ich begründe das Nachlassen der Wirkung.",
+          "Ich grenze den Befund klar vom Knock-out ab."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b12-replikation-pcr",
+    "lb": 2,
+    "section": "2.3",
+    "tracks": ["gA", "eA"],
+    "title": "Replikation und PCR vergleichen",
+    "period": "B12 LB 2.3 · Vervielfältigung genetischer Information",
+    "intro": "Die Zelle kopiert ihre DNA mit einer Schar von Enzymen, das Labor in einem Gerät, das nur die Temperatur ändert. Welche Probleme mussten Forschende dafür lösen?",
+    "paragraphs": [
+      "Die Replikation ist semikonservativ: Jede neue Doppelhelix besteht aus einem alten und einem neuen Strang. Die Helikase trennt die Stränge, die Primase setzt kurze RNA-Primer, und die DNA-Polymerase hängt komplementäre Nukleotide an das 3′-Ende eines Primers. Weil sie nur in 5′→3′-Richtung synthetisiert, entsteht der Leitstrang kontinuierlich und der Folgestrang in Okazaki-Fragmenten, die eine Ligase verbindet.",
+      "Die Polymerase-Kettenreaktion (PCR) vervielfältigt einen gewählten DNA-Abschnitt im Reagenzglas. Ein Zyklus besteht aus drei Schritten: Bei etwa 95 °C trennen sich die Stränge (Denaturierung), bei etwa 50 bis 65 °C lagern sich zwei synthetische DNA-Primer an die Enden des Zielabschnitts an, und bei 72 °C verlängert eine hitzestabile DNA-Polymerase die Primer.",
+      "Der Vergleich zeigt, wie man natürliche Prozesse technisch umsetzt: Hitze ersetzt die Helikase, synthetische Primer ersetzen die Primase und begrenzen den Abschnitt, und die Taq-Polymerase aus dem Bakterium Thermus aquaticus übersteht die Hitze. Weil sich die Zahl der Zielabschnitte in jedem Zyklus verdoppelt, wächst die Menge exponentiell."
+    ],
+    "example": "Aus einer einzigen DNA-Doppelhelix entstehen nach 10 Zyklen theoretisch 2¹⁰ = 1024 Kopien, nach 20 Zyklen gut eine Million und nach 30 Zyklen gut eine Milliarde. In der Praxis flacht die Zunahme nach vielen Zyklen ab, weil Primer und Nukleotide verbraucht werden.",
+    "takeaway": "Replikation: semikonservativ mit Helikase, Primase, DNA-Polymerase (nur 5′→3′), Leit- und Folgestrang und Ligase. PCR: Denaturierung, Primeranlagerung, Elongation mit hitzestabiler Polymerase; Verdopplung pro Zyklus.",
+    "sourceIds": ["lehrplan-ga", "lehrplan-ea", "nhgri-glossar", "bio9"],
+    "figures": ["b12-replikation-pcr"],
+    "quiz": {
+      "question": "Warum wird bei der PCR eine DNA-Polymerase aus einem Bakterium heißer Quellen verwendet?",
+      "answer": "Sie übersteht die Denaturierung bei etwa 95 °C, sodass nicht in jedem Zyklus neues Enzym zugegeben werden muss.",
+      "wrong": [
+        "Sie kann ohne Primer an jeder beliebigen Stelle der DNA beginnen.",
+        "Sie trennt die DNA-Stränge selbst und ersetzt so die Denaturierung."
+      ],
+      "explanation": "Die Taq-Polymerase ist hitzestabil. Primer braucht auch sie, und die Strangtrennung erfolgt durch Hitze."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Replikation, PCR oder beide?",
+      "instruction": "Ordne jedes Merkmal dem natürlichen Prozess, dem technischen Prozess oder beiden zu.",
+      "categories": ["nur Replikation", "nur PCR", "beide"],
+      "entries": [
+        { "text": "Strangtrennung durch das Enzym Helikase", "target": 0, "feedback": "In der Zelle trennt ein Enzym die Stränge." },
+        { "text": "Strangtrennung durch Erhitzen auf etwa 95 °C", "target": 1, "feedback": "Die PCR ersetzt die Helikase durch Hitze." },
+        { "text": "DNA-Polymerase verlängert nur am 3′-Ende eines Primers", "target": 2, "feedback": "Jede DNA-Polymerase braucht ein freies 3′-Ende." },
+        { "text": "Primer aus RNA, gebildet von der Primase", "target": 0, "feedback": "In der PCR werden synthetische DNA-Primer zugegeben." },
+        { "text": "Nur ein durch zwei Primer begrenzter Abschnitt wird vervielfältigt", "target": 1, "feedback": "Die Primer legen Anfang und Ende des Produkts fest." },
+        { "text": "Komplementäre Basenpaarung bestimmt den neuen Strang", "target": 2, "feedback": "Beide Prozesse kopieren eine Matrize nach den Paarungsregeln." }
+      ],
+      "conclusion": "Die PCR übernimmt das Prinzip der Replikation und ersetzt jedes Enzym, das Hitze nicht verträgt oder Kontrolle erschwert, durch eine technische Lösung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Berechne, wie viele Kopien eines DNA-Abschnitts nach 25 PCR-Zyklen aus 100 Ausgangsmolekülen theoretisch vorliegen, und nenne einen Grund, warum der reale Wert kleiner ist.",
+        "hints": [
+          "Pro Zyklus verdoppelt sich die Zahl: N = N₀ · 2ⁿ.",
+          "Was wird im Reaktionsgefäß im Lauf der Zyklen knapp?"
+        ],
+        "model": "N = 100 · 2²⁵ = 100 · 33 554 432 = 3 355 443 200, also rund 3,4 Milliarden Kopien. Real bleibt der Wert kleiner, weil Primer und Nukleotide verbraucht werden, die Polymerase mit der Zeit an Aktivität verliert und nicht in jedem Zyklus jedes Molekül kopiert wird.",
+        "criteria": [
+          "Ich verwende die Verdopplung pro Zyklus.",
+          "Ich rechne das Ergebnis richtig aus.",
+          "Ich nenne mindestens einen begrenzenden Faktor."
+        ]
+      },
+      "2": {
+        "prompt": "Erkläre, warum bei der Replikation ein Folgestrang mit Okazaki-Fragmenten entsteht und warum dieses Problem bei der PCR nicht auftritt.",
+        "hints": [
+          "In welche Richtung arbeitet die DNA-Polymerase und wie öffnet sich die Replikationsgabel?",
+          "Gibt es bei der PCR eine wandernde Replikationsgabel?"
+        ],
+        "model": "In der Zelle öffnet sich die DNA an einer wandernden Replikationsgabel. Die Polymerase synthetisiert nur in 5′→3′-Richtung; am Leitstrang folgt sie der Gabel kontinuierlich, am antiparallelen Folgestrang muss sie immer wieder neu an einem Primer ansetzen und von der Gabel weg arbeiten. So entstehen Okazaki-Fragmente, die die Ligase verbindet. Bei der PCR werden die Stränge durch Hitze vollständig getrennt; an jedem Einzelstrang setzt ein Primer an, und die Polymerase verlängert ihn in einem Zug bis zum Ende des Abschnitts.",
+        "criteria": [
+          "Ich nenne die Syntheserichtung der Polymerase.",
+          "Ich erkläre die Fragmente am Folgestrang mit der Gabel.",
+          "Ich begründe, warum die vollständige Trennung bei der PCR das Problem vermeidet."
+        ]
+      }
+    },
+    "lab": "pcr",
+    "review": "Wiederholung aus B9 · Verdopplung der DNA"
+  },
+  {
+    "id": "b12-zellzyklus-mitose",
+    "lb": 2,
+    "section": "2.3",
+    "tracks": ["gA", "eA"],
+    "title": "Zellzyklus und Mitose",
+    "period": "B12 LB 2.3 · Vervielfältigung genetischer Information",
+    "intro": "Jeden Tag ersetzt dein Körper Milliarden Zellen. Damit jede neue Zelle die vollständige Erbinformation erhält, folgt die Teilung einem genauen Zyklus.",
+    "paragraphs": [
+      "Der Zellzyklus besteht aus Interphase und Mitose. In der G1-Phase wächst die Zelle und erfüllt ihre Aufgaben; jedes Chromosom besteht aus einem Chromatid. In der Synthesephase wird die DNA repliziert, danach besteht jedes Chromosom aus zwei identischen Schwesterchromatiden, die am Centromer verbunden sind. In der G2-Phase bereitet sich die Zelle auf die Teilung vor. Ausdifferenzierte Zellen können den Zyklus verlassen (G0).",
+      "In der Prophase verdichten sich die Chromosomen, der Spindelapparat entsteht, und die Kernhülle zerfällt. In der Metaphase ordnen sich die Chromosomen in der Äquatorialebene an. In der Anaphase trennen Spindelfasern die Schwesterchromatiden und ziehen sie zu den Polen. In der Telophase entspiralisieren sich die Chromosomen, neue Kernhüllen bilden sich, und die Zellteilung (Cytokinese) trennt das Cytoplasma.",
+      "Die Mitose liefert zwei genetisch identische Tochterzellen mit vollständigem Chromosomensatz. Das ermöglicht Wachstum vielzelliger Lebewesen, Regeneration und Reparatur von Geweben, etwa bei der Wundheilung, und ungeschlechtliche Fortpflanzung, etwa bei Ausläufern von Erdbeerpflanzen."
+    ],
+    "example": "Eine menschliche Körperzelle hat 46 Chromosomen. In der G1-Phase sind es 46 Ein-Chromatid-Chromosomen, nach der S-Phase 46 Zwei-Chromatid-Chromosomen mit doppelter DNA-Menge. Nach Anaphase und Cytokinese besitzt jede Tochterzelle wieder 46 Ein-Chromatid-Chromosomen.",
+    "takeaway": "Interphase (G1, S mit Replikation, G2) und Mitose (Prophase, Metaphase, Anaphase, Telophase) mit Cytokinese erzeugen genetisch identische Tochterzellen für Wachstum, Reparatur und ungeschlechtliche Fortpflanzung.",
+    "sourceIds": ["lehrplan-ga", "lehrplan-ea", "bio9"],
+    "figures": ["b12-zellzyklus-mitose"],
+    "quiz": {
+      "question": "In welcher Phase werden die Schwesterchromatiden zu den Zellpolen gezogen?",
+      "answer": "In der Anaphase",
+      "wrong": ["In der Metaphase", "In der Synthesephase"],
+      "explanation": "In der Metaphase liegen die Chromosomen in der Äquatorialebene; in der Anaphase werden die Schwesterchromatiden getrennt. In der Synthesephase wird die DNA repliziert."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Der Zellzyklus Schritt für Schritt",
+      "instruction": "Bringe die Phasen in die richtige Reihenfolge, beginnend nach einer Zellteilung.",
+      "categories": ["1", "2", "3", "4", "5", "6"],
+      "entries": [
+        { "text": "G1-Phase: Wachstum, Ein-Chromatid-Chromosomen", "target": 0, "feedback": "Nach der Teilung wächst die Zelle." },
+        { "text": "S-Phase: Replikation der DNA", "target": 1, "feedback": "Erst jetzt entstehen Zwei-Chromatid-Chromosomen." },
+        { "text": "G2-Phase: Vorbereitung auf die Teilung", "target": 2, "feedback": "Proteine für die Teilung werden gebildet." },
+        { "text": "Prophase: Kondensation und Spindelbildung", "target": 3, "feedback": "Die Chromosomen werden sichtbar." },
+        { "text": "Metaphase: Anordnung in der Äquatorialebene", "target": 4, "feedback": "Alle Chromosomen sind an Spindelfasern gebunden." },
+        { "text": "Anaphase und Telophase: Trennung und neue Kerne", "target": 5, "feedback": "Jede Tochterzelle erhält einen vollständigen Satz." }
+      ],
+      "conclusion": "Die Replikation in der S-Phase und die exakte Trennung der Chromatiden in der Anaphase sichern identische Tochterzellen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Gib für eine Zelle mit dem Chromosomensatz 2n = 4 die Zahl der Chromosomen und Chromatiden in der G1-Phase, in der G2-Phase und in jeder Tochterzelle an.",
+        "hints": [
+          "Was ändert sich in der S-Phase?",
+          "Was wird in der Anaphase getrennt?"
+        ],
+        "model": "G1-Phase: 4 Chromosomen mit je einem Chromatid, also 4 Chromatiden. G2-Phase: 4 Chromosomen mit je zwei Schwesterchromatiden, also 8 Chromatiden. Jede Tochterzelle: 4 Chromosomen mit je einem Chromatid. Die Chromosomenzahl bleibt gleich, die DNA-Menge verdoppelt sich in der S-Phase und halbiert sich bei der Teilung.",
+        "criteria": [
+          "Ich unterscheide Chromosomen und Chromatiden.",
+          "Ich gebe alle drei Zeitpunkte richtig an.",
+          "Ich erkläre die Änderung durch S-Phase und Anaphase."
+        ]
+      },
+      "2": {
+        "prompt": "Das Zellgift Colchicin verhindert den Aufbau des Spindelapparats. Sage voraus, in welcher Phase Zellen stehen bleiben und welche Folge eine Behandlung für die Chromosomenzahl haben kann.",
+        "hints": [
+          "Welche Phase braucht als erste die Spindelfasern?",
+          "Was geschieht, wenn sich der Kern ohne Trennung der Chromatiden neu bildet?"
+        ],
+        "model": "Ohne Spindelapparat können sich die Chromosomen nicht in der Äquatorialebene anordnen, und die Chromatiden werden nicht getrennt; die Zellen bleiben in einer metaphaseähnlichen Phase stehen. Bildet sich danach ohne Teilung ein neuer Kern, enthält er die verdoppelte Chromosomenzahl. Colchicin wird deshalb in der Pflanzenzüchtung eingesetzt, um polyploide Pflanzen zu erzeugen, und im Labor, um Chromosomen in der Metaphase für Karyogramme anzureichern.",
+        "criteria": [
+          "Ich nenne die Metaphase als Haltepunkt.",
+          "Ich leite eine Verdopplung der Chromosomenzahl ab.",
+          "Ich nenne eine Anwendung oder Folge begründet."
+        ]
+      }
+    },
+    "lab": "zellzyklus",
+    "review": "Wiederholung aus B9 · Chromosomen und Mitose"
+  },
+  {
+    "id": "b12-dna-reparatur",
+    "lb": 2,
+    "section": "2.3",
+    "tracks": ["eA"],
+    "title": "Reparaturenzyme schützen die DNA",
+    "period": "B12 LB 2.3 · Vervielfältigung genetischer Information",
+    "intro": "Bei jeder Replikation und durch Strahlung oder Chemikalien entstehen täglich tausende DNA-Schäden pro Zelle. Dass daraus nur selten Mutationen werden, verdanken wir Reparaturenzymen.",
+    "paragraphs": [
+      "Schon die DNA-Polymerase kontrolliert ihre Arbeit: Baut sie ein falsches Nukleotid ein, entfernt sie es sofort wieder (Korrekturlesen). Fehlpaarungen, die dennoch übrig bleiben, erkennen Enzyme der Fehlpaarungsreparatur nach der Replikation. Sie unterscheiden den neuen vom alten Strang und ersetzen das falsche Nukleotid im neuen Strang.",
+      "Chemisch veränderte Basen entfernt die Basenexzisionsreparatur. Eine DNA-Glykosylase erkennt die beschädigte Base, etwa ein Uracil, das durch Desaminierung aus Cytosin entstanden ist, und schneidet sie vom Zucker ab. Eine Endonuklease öffnet dann das Rückgrat an der basenlosen Stelle, die DNA-Polymerase setzt das richtige Nukleotid nach der Vorlage des Gegenstrangs ein, und die Ligase schließt den Strang.",
+      "Alle Reparaturwege nutzen die Doppelsträngigkeit: Der unbeschädigte Gegenstrang dient als Vorlage. Fallen Reparaturenzyme durch Mutationen aus, häufen sich Mutationen an, und das Risiko für Krebs steigt deutlich. Bei der PCR fehlen solche Reparatursysteme weitgehend, deshalb entstehen dort Kopierfehler häufiger als in der Zelle."
+    ],
+    "example": "In einem DNA-Abschnitt wird ein Cytosin zu Uracil desaminiert. Ohne Reparatur würde bei der nächsten Replikation gegenüber dem Uracil ein Adenin eingebaut, und aus dem G–C-Paar würde dauerhaft ein A–T-Paar. Die Uracil-DNA-Glykosylase entfernt das Uracil vorher; anhand des Guanins im Gegenstrang wird wieder Cytosin eingesetzt.",
+    "takeaway": "Korrekturlesen der Polymerase, Fehlpaarungsreparatur und Basenexzisionsreparatur (Glykosylase entfernt Base, Endonuklease schneidet, Polymerase füllt nach Vorlage, Ligase verschließt) halten die Mutationsrate niedrig.",
+    "sourceIds": ["lehrplan-ea", "krebsinfo", "nhgri-glossar"],
+    "figures": ["b12-dna-reparatur"],
+    "quiz": {
+      "question": "Welche Information nutzt die Basenexzisionsreparatur, um die richtige Base einzusetzen?",
+      "answer": "Die komplementäre Base im unbeschädigten Gegenstrang",
+      "wrong": [
+        "Die Aminosäuresequenz des codierten Proteins",
+        "Eine Sicherungskopie des Gens auf einem anderen Chromosom"
+      ],
+      "explanation": "Die Polymerase füllt die Lücke nach den Paarungsregeln anhand des Gegenstrangs; deshalb ist die Doppelsträngigkeit für die Reparatur entscheidend."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Basenexzisionsreparatur",
+      "instruction": "Ordne die Schritte der Reparatur einer desaminierten Base.",
+      "categories": ["1", "2", "3", "4", "5"],
+      "entries": [
+        { "text": "Cytosin wird zu Uracil desaminiert; gegenüber steht Guanin.", "target": 0, "feedback": "Der Schaden ist eine falsche Base im DNA-Strang." },
+        { "text": "Die DNA-Glykosylase erkennt das Uracil und entfernt die Base.", "target": 1, "feedback": "Zurück bleibt eine basenlose Stelle." },
+        { "text": "Eine Endonuklease schneidet das Zucker-Phosphat-Rückgrat auf.", "target": 2, "feedback": "Die Lücke wird für die Polymerase zugänglich." },
+        { "text": "Die DNA-Polymerase setzt Cytosin gegenüber dem Guanin ein.", "target": 3, "feedback": "Der Gegenstrang dient als Vorlage." },
+        { "text": "Die Ligase verknüpft das Rückgrat wieder.", "target": 4, "feedback": "Der Strang ist durchgehend und repariert." }
+      ],
+      "conclusion": "Erkennen, Entfernen, Auffüllen nach Vorlage und Verschließen: Dieses Prinzip kehrt bei vielen Reparaturwegen wieder."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erläutere, warum DNA-Schäden möglichst vor der nächsten Replikation repariert werden müssen.",
+        "hints": [
+          "Was baut die Polymerase gegenüber einer veränderten Base ein?",
+          "Woran kann ein Reparaturenzym danach noch erkennen, welche Base falsch ist?"
+        ],
+        "model": "Solange nur eine Base verändert ist, erkennen Reparaturenzyme die ungewöhnliche Base oder Fehlpaarung und nutzen den unbeschädigten Gegenstrang als Vorlage. Wird zuvor repliziert, baut die Polymerase gegenüber der veränderten Base eine neue, dazu passende Base ein. In einer der Tochterzellen entsteht dann ein korrektes, aber verändertes Basenpaar, das kein Reparaturenzym mehr als Fehler erkennt. Der Schaden ist zur dauerhaften Mutation geworden.",
+        "criteria": [
+          "Ich erkläre die Rolle des Gegenstrangs als Vorlage.",
+          "Ich beschreibe, was bei der Replikation gegenüber dem Schaden geschieht.",
+          "Ich begründe, warum danach keine Reparatur mehr möglich ist."
+        ]
+      },
+      "2": {
+        "prompt": "Menschen mit der seltenen Erbkrankheit Xeroderma pigmentosum fehlt ein Reparaturweg für UV-Schäden; sie erkranken schon in jungen Jahren an Hautkrebs. Erkläre den Zusammenhang und leite eine Schutzmaßnahme ab.",
+        "hints": [
+          "Welche Schäden verursacht UV-Licht in der DNA?",
+          "Was passiert mit unreparierten Schäden bei vielen Zellteilungen?"
+        ],
+        "model": "UV-Licht verursacht DNA-Schäden, etwa Verknüpfungen benachbarter Thymine. Fehlt der Reparaturweg, bleiben diese Schäden bestehen und werden bei der Replikation zu Mutationen. In Hautzellen, die sich häufig teilen, sammeln sich so Mutationen an, auch in Genen, die das Zellwachstum kontrollieren; deshalb entstehen früh Tumoren. Schutzmaßnahme: konsequente Vermeidung von UV-Strahlung durch Kleidung, Sonnenschutz und Aufenthalt im Schatten oder Innenräumen.",
+        "criteria": [
+          "Ich nenne UV-bedingte DNA-Schäden.",
+          "Ich verknüpfe fehlende Reparatur mit Mutationen und Krebs.",
+          "Ich leite eine passende Schutzmaßnahme ab."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b12-apoptose-krebs",
+    "lb": 2,
+    "section": "2.3",
+    "tracks": ["eA"],
+    "title": "Störungen des Zellzyklus: Apoptose und Tumorbildung",
+    "period": "B12 LB 2.3 · Vervielfältigung genetischer Information",
+    "intro": "Eine Zelle, die sich nicht mehr an die Regeln des Zellzyklus hält, kann zum Ausgangspunkt eines Tumors werden. Kontrollpunkte und der programmierte Zelltod halten das meist auf.",
+    "paragraphs": [
+      "Der Zellzyklus wird an Kontrollpunkten überwacht, etwa vor der S-Phase und vor der Mitose. Proteine wie p53 erkennen DNA-Schäden, halten den Zyklus an und aktivieren Reparaturenzyme. Ist der Schaden zu groß, lösen sie die Apoptose aus: einen geordneten, programmierten Zelltod, bei dem die Zelle schrumpft, ihre DNA zerlegt und von Fresszellen aufgenommen wird, ohne dass eine Entzündung entsteht.",
+      "Proto-Onkogene codieren Proteine, die die Zellteilung fördern, etwa Wachstumsfaktor-Rezeptoren. Durch eine Mutation können sie zu Onkogenen werden, die dauerhaft aktiv sind, wie ein klemmendes Gaspedal; dafür genügt ein mutiertes Allel. Tumorsuppressorgene (Anti-Onkogene) wie das Gen für p53 bremsen die Teilung oder lösen Apoptose aus; sie fallen meist erst aus, wenn beide Allele defekt sind.",
+      "Krebs entsteht in der Regel erst, wenn sich in einer Zelllinie mehrere Mutationen anhäufen: in Proto-Onkogenen, Tumorsuppressorgenen und Reparaturgenen. Die Zellen teilen sich unkontrolliert und entgehen der Apoptose. Bösartige Tumoren wachsen in umliegendes Gewebe ein und bilden Metastasen. Mutagene wie UV-Strahlung oder Tabakrauch erhöhen das Risiko."
+    ],
+    "example": "In vielen menschlichen Tumoren ist das Gen für p53 in beiden Allelen mutiert. Zellen mit DNA-Schäden werden dann nicht mehr angehalten und nicht in die Apoptose geschickt; weitere Mutationen häufen sich schneller an. Menschen, die bereits ein defektes Allel geerbt haben, erkranken deshalb früher und häufiger an Krebs.",
+    "takeaway": "Kontrollpunkte und Apoptose verhindern, dass geschädigte Zellen sich teilen; Krebs entsteht meist durch mehrere Mutationen, die Proto-Onkogene zu Onkogenen aktivieren und Tumorsuppressorgene ausschalten.",
+    "sourceIds": ["lehrplan-ea", "krebsinfo"],
+    "figures": ["b12-apoptose-krebs"],
+    "quiz": {
+      "question": "Warum reicht bei einem Tumorsuppressorgen meist eine Mutation in einem Allel nicht aus, damit die Zelle entartet?",
+      "answer": "Das intakte zweite Allel bildet weiterhin genug Bremsprotein.",
+      "wrong": [
+        "Das mutierte Allel wird sofort durch Apoptose aus dem Genom entfernt.",
+        "Tumorsuppressorgene liegen nur auf dem Y-Chromosom und sind daher einfach vorhanden."
+      ],
+      "explanation": "Tumorsuppressorgene wirken meist rezessiv: Erst der Verlust beider Allele schaltet die Bremse aus. Onkogene wirken dagegen bereits mit einem mutierten Allel."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Gaspedal, Bremse oder Notausgang?",
+      "instruction": "Ordne jeden Befund einem aktivierten Onkogen, einem ausgefallenen Tumorsuppressorgen oder der Apoptose zu.",
+      "categories": ["Onkogen (Gaspedal klemmt)", "Tumorsuppressor fällt aus (Bremse fehlt)", "Apoptose (Notausgang)"],
+      "entries": [
+        { "text": "Ein Wachstumsfaktor-Rezeptor sendet auch ohne Signal dauerhaft Teilungsbefehle.", "target": 0, "feedback": "Eine Mutation macht das fördernde Protein überaktiv." },
+        { "text": "Beide Allele für p53 sind defekt; geschädigte Zellen teilen sich weiter.", "target": 1, "feedback": "Ohne Bremsprotein fehlt der Kontrollpunkt." },
+        { "text": "Eine Zelle mit schwerem DNA-Schaden schrumpft und wird von Fresszellen aufgenommen.", "target": 2, "feedback": "Programmierter Zelltod verhindert die Weitergabe von Schäden." },
+        { "text": "Ein mutiertes Allel genügt für verstärktes Wachstum.", "target": 0, "feedback": "Onkogene wirken dominant." },
+        { "text": "Erst der Verlust des zweiten Allels führt zu unkontrollierter Teilung.", "target": 1, "feedback": "Tumorsuppressorgene wirken rezessiv." }
+      ],
+      "conclusion": "Tumorzellen haben meist mehrere Sicherungen zugleich verloren: verstärkte Signale, fehlende Bremsen und blockierte Apoptose."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre den Unterschied zwischen Apoptose und dem unkontrollierten Absterben von Zellen bei einer Verletzung (Nekrose) und begründe, warum die Apoptose für den Organismus vorteilhaft ist.",
+        "hints": [
+          "Was geschieht mit dem Zellinhalt in beiden Fällen?",
+          "Welche Rolle spielt die Apoptose bei DNA-Schäden und in der Entwicklung?"
+        ],
+        "model": "Bei der Apoptose baut die Zelle sich geordnet ab: Sie schrumpft, zerlegt ihre DNA und wird in Bläschen verpackt von Fresszellen aufgenommen; ihr Inhalt gelangt nicht ins Gewebe, es entsteht keine Entzündung. Bei der Nekrose platzt die Zelle, ihr Inhalt tritt aus und löst eine Entzündung aus. Die Apoptose entfernt geschädigte oder überflüssige Zellen, etwa Zellen mit DNA-Schäden oder die Zellen zwischen den Fingern beim Embryo, ohne das umliegende Gewebe zu schädigen.",
+        "criteria": [
+          "Ich beschreibe den geordneten Ablauf der Apoptose.",
+          "Ich grenze sie von der Nekrose mit Entzündung ab.",
+          "Ich nenne mindestens eine Funktion der Apoptose."
+        ]
+      },
+      "2": {
+        "prompt": "Das Risiko, an Darmkrebs zu erkranken, steigt mit dem Alter stark an. Erkläre diesen Befund mit dem Mehrschrittmodell der Krebsentstehung.",
+        "hints": [
+          "Wie viele Mutationen braucht eine Zelle, um zur Tumorzelle zu werden?",
+          "Was geschieht mit der Zahl der Mutationen in einer Zelllinie über die Jahre?"
+        ],
+        "model": "Eine Zelle wird meist erst nach mehreren Mutationen in verschiedenen Genen zur Tumorzelle, zum Beispiel in einem Proto-Onkogen, in beiden Allelen eines Tumorsuppressorgens und in Reparaturgenen. Darmzellen teilen sich häufig; bei jeder Teilung und durch Mutagene können neue Mutationen entstehen. Mit den Jahren steigt deshalb die Wahrscheinlichkeit, dass sich in einer Zelllinie alle nötigen Mutationen ansammeln. Früherkennung durch Darmspiegelung kann Vorstufen entdecken, bevor alle Schritte vollzogen sind.",
+        "criteria": [
+          "Ich nenne das Prinzip mehrerer Mutationen.",
+          "Ich verknüpfe Teilungshäufigkeit und Zeit mit der Anhäufung.",
+          "Ich ziehe eine schlüssige Folgerung, etwa zur Früherkennung."
+        ]
+      }
+    }
+  }
+]
