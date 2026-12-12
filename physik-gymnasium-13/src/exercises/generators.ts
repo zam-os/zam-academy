@@ -60,28 +60,6 @@ export function makeExercise(
   });
 
   switch (kind) {
-    case "ebeam": {
-      const u = 2 + a * 0.5;
-      const lam = electronLambda(u * 1000) * 1e12;
-      const ring = b % 2;
-      const r = ebeamRing(u, ring).rMm;
-      return level === 1
-        ? task(
-            `Elektronen werden in einer Elektronenbeugungsröhre mit U_B = ${fmt(u, 1)} kV beschleunigt. Berechne ihre De-Broglie-Wellenlänge in pm (nicht relativistisch).`,
-            lam,
-            "pm",
-            "λ = h / √(2 · m_e · e · U_B)",
-            `p = √(2 · 9,109 · 10⁻³¹ kg · 1,602 · 10⁻¹⁹ C · ${fmt(u * 1000, 0)} V) = ${fmt(Math.sqrt(2 * M_E * E_CHARGE * u * 1000) * 1e23, 3)} · 10⁻²³ N·s; λ = 6,626 · 10⁻³⁴ J·s / p = ${fmt(lam, 3)} pm.`,
-          )
-        : task(
-            `In einer Elektronenbeugungsröhre (Abstand Graphitfolie–Schirm L = 13,5 cm) werden Elektronen mit U_B = ${fmt(u, 1)} kV beschleunigt. Berechne den Radius des Rings, der zu Netzebenen mit d = ${GRAPHITE_D_PM[ring]} pm gehört, in mm. Nutze 2 · d · sin ϑ = λ und r = L · tan(2ϑ).`,
-            r,
-            "mm",
-            "λ = h / p · sin ϑ = λ / (2d) · r = L · tan(2ϑ)",
-            `λ = ${fmt(lam, 3)} pm; sin ϑ = ${fmt(lam, 3)} / ${2 * GRAPHITE_D_PM[ring]} ⇒ ϑ = ${fmt(ebeamRing(u, ring).thetaDeg, 3)}°; r = 135 mm · tan(${fmt(2 * ebeamRing(u, ring).thetaDeg, 3)}°) = ${fmt(r, 3)} mm.`,
-          );
-    }
-
     case "dbfit": {
       const u = 3 + c;
       const lam = electronLambda(u * 1000);

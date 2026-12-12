@@ -12,7 +12,7 @@
     "paragraphs": [
       "In der Elektronenbeugungsröhre treten Elektronen aus einer Glühkathode aus und werden durch die Beschleunigungsspannung U_B zur Anode hin beschleunigt. Durch ein Loch in der Anode fliegen sie mit der Energie e · U_B als feiner Strahl auf eine sehr dünne polykristalline Graphitfolie. Hinter der Folie treffen sie auf einen Leuchtschirm im Abstand L von etwa 13,5 cm. Statt eines einzelnen Flecks siehst du einen hellen Mittelfleck und zwei konzentrische Ringe.",
       "Ringe kennst du von der Beugung von Licht und Röntgenstrahlung an vielen kleinen Kristallen: Jeder Kristall der Folie liegt anders, deshalb erfüllen viele Netzebenen ringsum die Bragg-Bedingung 2 · d · sin ϑ = k · λ. Die Hypothese lautet daher: Elektronen besitzen Welleneigenschaften, und die Ringe sind Interferenzmaxima an den Netzebenen mit den Abständen d₁ = 213 pm und d₂ = 123 pm. Erhöhst du U_B, werden die Ringe kleiner. Das passt, wenn schnellere Elektronen eine kleinere Wellenlänge haben. Prüfen lässt sich die Hypothese mit einem weiteren Experiment, zum Beispiel dem Doppelspalt für Elektronen oder einem Magneten, der die Ringe als Ganzes verschiebt und so zeigt, dass sie aus Elektronen bestehen und nicht aus Röntgenlicht.",
-      "Beispiel: Bei U_B = 4,0 kV beträgt die De-Broglie-Wellenlänge λ = h / √(2 · m_e · e · U_B) = 19,4 pm. Für d₁ = 213 pm folgt sin ϑ = 19,4 / 426 = 0,0455, also ϑ = 2,61°. Der Strahl wird um 2ϑ = 5,22° abgelenkt, der Ring hat den Radius r = L · tan(2ϑ) = 135 mm · 0,0914 = 12,3 mm. Bei 6,0 kV schrumpft er auf etwa 10,1 mm. Im erhöhten Anforderungsniveau wertest du solche Radien quantitativ aus und begründest die Funktion jeder Komponente der Röhre."
+      "Beispiel: Bei U_B = 4,0 kV beträgt die De-Broglie-Wellenlänge λ = h / √(2 · m_e · e · U_B) = 19,4 pm. Für d₁ = 213 pm folgt sin ϑ = 19,4 / 426 = 0,0455, also ϑ = 2,61°. Der Strahl wird um 2ϑ = 5,22° abgelenkt, der Ring hat den Radius r = L · tan(2ϑ) = 135 mm · 0,0914 = 12,3 mm. Bei 6,0 kV schrumpft er auf etwa 10,1 mm. Im grundlegenden Niveau genügt die qualitative Deutung des Schirmbilds; im erhöhten Niveau wertest du solche Radien quantitativ aus und begründest die Funktion jeder Komponente der Röhre."
     ],
     "takeaway": "Die Ringe der Elektronenbeugungsröhre sind Interferenzmaxima an den Netzebenen der Graphitkristalle: Elektronen besitzen Welleneigenschaften, ihre Wellenlänge sinkt mit wachsender Beschleunigungsspannung.",
     "formulas": [
@@ -106,8 +106,7 @@
         ]
       }
     },
-    "model": "ebeam",
-    "calculation": "ebeam"
+    "model": "ebeam"
   },
   {
     "id": "qo-de-broglie",
@@ -1285,7 +1284,7 @@
     "paragraphs": [
       "Eine einzelne harmonische Welle mit fester Wellenlänge besitzt nach λ = h / p einen scharfen Impuls, erstreckt sich aber über den ganzen Raum: Ihr Ort ist völlig unbestimmt. Ein lokalisiertes Quantenobjekt beschreibt man durch ein Wellenpaket. Es entsteht, wenn man viele Wellen mit leicht verschiedenen Wellenlängen überlagert: In einem kleinen Bereich verstärken sie sich, außerhalb löschen sie sich aus. Je schmaler das Paket im Ort sein soll, desto breiter muss der Bereich der beteiligten Wellenlängen und damit der Impulse sein.",
       "Werner Heisenberg fasste diesen Zusammenhang 1927 in der Unbestimmtheitsrelation Δx · Δp ≥ h / (4π) zusammen. Dabei ist Δx die Streuung der Ortsmesswerte und Δp die Streuung der Impulsmesswerte an gleich präparierten Objekten. Ort und Impuls sind komplementäre Größen: Ein Zustand mit scharfem Ort hat einen unscharfen Impuls und umgekehrt. Das ist keine Ungenauigkeit der Messgeräte, sondern eine Eigenschaft der Zustände selbst. Für makroskopische Körper ist die Grenze bedeutungslos klein, für Elektronen in Atomen bestimmt sie die Größenordnungen.",
-      "Beispiel: Ein Elektron ist auf Δx = 0,10 nm lokalisiert, etwa auf die Größe eines Atoms. Dann ist Δp ≥ h / (4π · Δx) = 6,626 · 10⁻³⁴ J·s / (4π · 1,0 · 10⁻¹⁰ m) = 5,3 · 10⁻²⁵ N·s und Δv = Δp / m_e = 5,8 · 10⁵ m/s. Ein Staubkorn der Masse 1 µg, auf 1 µm lokalisiert, hätte dagegen nur Δv ≥ 5 · 10⁻²² m/s."
+      "Beispiel: Ein Elektron ist auf Δx = 0,10 nm lokalisiert, etwa auf die Größe eines Atoms. Dann ist Δp ≥ h / (4π · Δx) = 6,626 · 10⁻³⁴ J·s / (4π · 1,0 · 10⁻¹⁰ m) = 5,3 · 10⁻²⁵ N·s und Δv = Δp / m_e = 5,8 · 10⁵ m/s. Ein Staubkorn der Masse 1 µg, auf 1 µm lokalisiert, hätte dagegen nur Δv ≥ 5 · 10⁻²⁰ m/s."
     ],
     "takeaway": "Ein lokalisiertes Quantenobjekt ist ein Wellenpaket aus vielen Impulsen: Δx · Δp ≥ h / (4π). Ort und Impuls sind komplementäre Größen; die Unbestimmtheit ist eine Eigenschaft des Zustands, kein Messfehler.",
     "formulas": [

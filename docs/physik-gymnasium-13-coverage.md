@@ -15,11 +15,11 @@ Die Seiten wurden direkt von `lehrplanplus.bayern.de` mit Browser-User-Agent gel
 
 Wiederholt und vorausgesetzt werden Inhalte aus Physik 10 (Zerfallsgleichungen, Halbwertszeit, Äquivalenz von Masse und Energie), Physik 11 (Relativitätstheorie, nur E² = (pc)² + (m₀c²)²) und Physik 12 (Wellen, Interferenz, Bragg-Bedingung, Röntgenröhre).
 
-## 2. Lektionsübersicht (50 Lektionen, 50 Modelle, 47 Rechengeneratoren, 150 ZAM-Karten)
+## 2. Lektionsübersicht (50 Lektionen, 50 Modelle, 46 Rechengeneratoren, 150 ZAM-Karten)
 
 | LB | Lektion (`id`) | Titel | Niveaus | Modell | Rechnen | ZAM-Atom |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | `qo-elektronenbeugung` | Elektronenbeugungsröhre: Elektronen zeigen Interferenz | `gA`, `eA` | `ebeam` | `ebeam` | `ph13-qo-elektronenbeugung` |
+| 1 | `qo-elektronenbeugung` | Elektronenbeugungsröhre: Elektronen zeigen Interferenz | `gA`, `eA` | `ebeam` | — | `ph13-qo-elektronenbeugung` |
 | 1 | `qo-de-broglie` | De-Broglie-Beziehung: Impuls und Wellenlänge | `gA`, `eA` | `dbfit` | `dbfit` | `ph13-qo-de-broglie` |
 | 1 | `qo-doppelspalt-elektron` | Doppelspalt mit einzelnen Elektronen | `gA`, `eA` | `qslit` | `qslit` | `ph13-qo-doppelspalt-elektron` |
 | 1 | `qo-photon` | Das Photon als Quantenobjekt | `gA`, `eA` | `photonslit` | `photonslit` | `ph13-qo-photon` |

@@ -60,10 +60,13 @@ export type ModelKind =
   | "absorber"
   | "everyday";
 
-/** Every lesson with tasks to compute has its own generator. */
+/**
+ * Every lesson with tasks to compute has its own generator. The shared
+ * electron-diffraction lesson has none: the gA plan treats the tube qualitatively.
+ */
 export type CalculationKind = Exclude<
   ModelKind,
-  "quarks" | "research" | "conservation"
+  "ebeam" | "quarks" | "research" | "conservation"
 >;
 
 export interface Source {

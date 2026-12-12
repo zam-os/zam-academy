@@ -191,7 +191,7 @@ describe("LehrplanPLUS Physik 13 Gymnasium lessons", () => {
       expect(l.period).toContain(`Lernbereich ${l.lb}`);
     }
     expect(LESSONS.filter((l) => l.tracks.length === 1 && l.tracks[0] === "gA").map((l) => l.id)).toEqual(["qo-roentgen-h"]);
-    expect(LESSONS.filter((l) => l.calculation)).toHaveLength(47);
+    expect(LESSONS.filter((l) => l.calculation)).toHaveLength(46);
     expect(new Set(LESSONS.map((l) => l.model)).size).toBe(50);
   });
 

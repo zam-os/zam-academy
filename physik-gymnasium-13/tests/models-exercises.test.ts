@@ -465,7 +465,7 @@ describe("model controls and comparisons", () => {
   });
 });
 
-describe("47 calculation generators across 80 seeds and two levels", () => {
+describe("46 calculation generators across 80 seeds and two levels", () => {
   const kinds = [
     ...new Set(LESSONS.flatMap((l) => (l.calculation ? [l.calculation] : []))),
   ] as CalculationKind[];
@@ -474,8 +474,8 @@ describe("47 calculation generators across 80 seeds and two levels", () => {
     const used = LESSONS.flatMap((l) =>
       l.calculation ? [l.calculation] : [],
     );
-    expect(used).toHaveLength(47);
-    expect(new Set(used).size).toBe(47);
+    expect(used).toHaveLength(46);
+    expect(new Set(used).size).toBe(46);
     expect([...used].sort()).toEqual([...kinds].sort());
     for (const l of LESSONS) {
       if (l.calculation) expect(l.calculation).toBe(l.model);
@@ -483,7 +483,7 @@ describe("47 calculation generators across 80 seeds and two levels", () => {
   });
 
   it("generates distinct Level 1 and Level 2 tasks accepting rounded German and dot inputs", () => {
-    expect(kinds).toHaveLength(47);
+    expect(kinds).toHaveLength(46);
     for (const kind of kinds) {
       const prompts = new Set<string>();
       for (let seed = 1; seed <= 80; seed++) {

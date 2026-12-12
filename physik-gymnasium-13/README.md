@@ -13,7 +13,7 @@ Die Lehrplanalternative **Astrophysik** gehört nicht in dieses Paket.
 ## Inhalt und Funktionen
 
 - **50 veränderbare Live-SVG-Modelle** mit geführten Vergleichssituationen, darunter Doppelspalt mit einzelnen Elektronen und Photonen, Mach-Zehnder-Interferometer, Quantenradierer, Potentialtöpfe mit Schießverfahren, Wasserstofforbitale, Franck-Hertz-Kurve, Zwei-Töpfe-Kernmodell, Nuklidkarte und Zerfallssimulation
-- **47 zweistufige Aufgabengeneratoren** (Level 1 mit Formelhilfe, Level 2 Transfer im Abiturstil)
+- **46 zweistufige Aufgabengeneratoren** (Level 1 mit Formelhilfe, Level 2 Transfer im Abiturstil)
 - **Werkstätten** (Zuordnen und Reihenfolgen), Schnellchecks und Begründungsaufgaben mit Bewertungskriterien
 - **Formelsammlung und Merksätze** nach gewähltem Anforderungsniveau (`#view=reference`)
 - **Versuchsnotizbuch** (`#view=experiments`): im `eA` die sieben Experimente des LB 5, im `gA` die drei Versuche aus den Kompetenzerwartungen (der gA-Fachlehrplan nennt keine verpflichtenden Schülerexperimente)
