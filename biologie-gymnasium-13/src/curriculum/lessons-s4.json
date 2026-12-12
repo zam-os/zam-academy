@@ -1,0 +1,1450 @@
+[
+  {
+    "id": "b13-biotop",
+    "lb": 4,
+    "section": "4.1",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "title": "Vom Messpunkt zur Lebensgemeinschaft",
+    "period": "B13 LB 4.1 · Dynamische Prozesse in Ökosystemen",
+    "intro": "Wie vergleichst du einen Waldrand mit dem Inneren des Waldes?",
+    "paragraphs": [
+      "Ein Biotop ist der Lebensraum mit abiotischen Faktoren wie Licht, Temperatur und Wasserverfügbarkeit. Zusammen mit der Lebensgemeinschaft bildet es ein Ökosystem. Miss Temperatur mit abgeschirmtem Fühler, Beleuchtungsstärke mit Luxmeter und Bodenfeuchte mit geeigneter Sonde. Halte Höhe oder Tiefe und Uhrzeit vergleichbar.",
+      "Die Biozönose umfasst die Populationen aller Arten am Ort. Erfasse entlang eines Transekts auf gleich großen Flächen die nachgewiesenen Arten als Präsenzliste.",
+      "Vergleiche Artenlisten und Messwerte mehrerer Flächen. Ein fehlender Nachweis kann auch durch Jahreszeit oder geringe Sichtbarkeit erklärt werden."
+    ],
+    "example": "Modellprotokoll mit 15 000 lx am Waldrand und 900 lx im Wald. Nur innen wurde Waldsauerklee gefunden. Das deutet auf eine Beziehung zu Schatten hin, auch Bodenfeuchte könnte mitwirken.",
+    "takeaway": "Vergleiche Lebensgemeinschaften mit gleichem Suchaufwand und dokumentiere die Umweltbedingungen.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea"
+    ],
+    "quiz": {
+      "question": "Was erfasst eine qualitative Artenliste unmittelbar?",
+      "answer": "Welche Arten nachgewiesen wurden.",
+      "wrong": [
+        "Wie viele Individuen insgesamt leben.",
+        "Welche Art den höchsten Energieumsatz hat."
+      ],
+      "explanation": "Vergleiche Lebensgemeinschaften mit gleichem Suchaufwand und dokumentiere die Umweltbedingungen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "Biotop",
+        "Messung",
+        "Biozönose",
+        "Nachweis"
+      ],
+      "entries": [
+        {
+          "text": "Alle Populationen am untersuchten Ort",
+          "target": 2,
+          "feedback": "Biozönose – Die Biozönose umfasst die Populationen aller Arten am Ort. Erfasse entlang eines Transekts auf gleich großen Flächen die nachgewiesenen Arten als Präsenzliste."
+        },
+        {
+          "text": "Gleiche Höhe des Luxmeters",
+          "target": 1,
+          "feedback": "Messung – Miss Temperatur mit abgeschirmtem Fühler, Beleuchtungsstärke mit Luxmeter und Bodenfeuchte mit geeigneter Sonde. Halte Höhe oder Tiefe und Uhrzeit vergleichbar."
+        },
+        {
+          "text": "Mehrere Flächen statt eines einzelnen Fundpunkts",
+          "target": 3,
+          "feedback": "Nachweis – Vergleiche Artenlisten und Messwerte mehrerer Flächen. Ein fehlender Nachweis kann auch durch Jahreszeit oder geringe Sichtbarkeit erklärt werden."
+        },
+        {
+          "text": "Lebensraum mit abiotischen Eigenschaften",
+          "target": 0,
+          "feedback": "Biotop – Ein Biotop ist der Lebensraum mit abiotischen Faktoren wie Licht, Temperatur und Wasserverfügbarkeit. Zusammen mit der Lebensgemeinschaft bildet es ein Ökosystem."
+        }
+      ],
+      "conclusion": "Vergleiche Lebensgemeinschaften mit gleichem Suchaufwand und dokumentiere die Umweltbedingungen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wie vergleichst du einen Waldrand mit dem Inneren des Waldes? Nutze „Biotop“ und „Messung“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "hints": [
+          "Beginne mit „Biotop“. Lebensraum mit abiotischen Eigenschaften",
+          "Welche Rolle spielt „Biozönose“ für deine Erklärung?"
+        ],
+        "model": "Ein Biotop ist der Lebensraum mit abiotischen Faktoren wie Licht, Temperatur und Wasserverfügbarkeit. Zusammen mit der Lebensgemeinschaft bildet es ein Ökosystem. Miss Temperatur mit abgeschirmtem Fühler, Beleuchtungsstärke mit Luxmeter und Bodenfeuchte mit geeigneter Sonde. Halte Höhe oder Tiefe und Uhrzeit vergleichbar. Modellprotokoll mit 15 000 lx am Waldrand und 900 lx im Wald. Nur innen wurde Waldsauerklee gefunden. Das deutet auf eine Beziehung zu Schatten hin, auch Bodenfeuchte könnte mitwirken. Vergleiche Lebensgemeinschaften mit gleichem Suchaufwand und dokumentiere die Umweltbedingungen.",
+        "criteria": [
+          "Biotop fachlich eingeordnet",
+          "Messung im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Klasse misst den Waldrand mittags und den Innenbereich abends. Prüfe den Vergleich und entwirf eine Verbesserung.",
+        "hints": [
+          "Achte auf den Aspekt „Störfaktor“.",
+          "Prüfe auch den Punkt „Standardisierung“."
+        ],
+        "model": "Tageszeit und Standort variieren gemeinsam. Miss beide Orte gleichzeitig mit gleicher Sensorhöhe. Wiederhole die Messungen an mehreren Tagen und Punkten.",
+        "criteria": [
+          "Störfaktor",
+          "Standardisierung",
+          "Wiederholung"
+        ]
+      }
+    },
+    "figures": [
+      "b13-biotop"
+    ]
+  },
+  {
+    "id": "b13-netz",
+    "lb": 4,
+    "section": "4.1",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "title": "Warum kreist Kohlenstoff, aber keine Energie?",
+    "period": "B13 LB 4.1 · Dynamische Prozesse in Ökosystemen",
+    "intro": "Wo bleibt der Kohlenstoff eines gefressenen Blattes?",
+    "paragraphs": [
+      "Pflanzen bauen aus CO₂ organische Substanz auf. Sie bilden die erste Trophieebene und speichern einen Teil der Lichtenergie chemisch. Pfeile führen hier von der Nahrung zum Verbraucher. Eine Raupe frisst Blätter und wird vom Vogel gefressen. Ein Allesfresser kann mehreren Ebenen angehören.",
+      "Pilze und Bakterien nutzen tote Biomasse aller Ebenen. Durch ihre Atmung und die anderer Organismen gelangt Kohlenstoff als CO₂ zurück in die Umwelt.",
+      "Auf jeder Ebene wird Energie in weniger nutzbare Wärme überführt. Nur der in neuer Biomasse gebundene Anteil steht der nächsten Ebene als Zuwachs zur Verfügung."
+    ],
+    "example": "Von 1 000 kJ Pflanzenzuwachs werden im Beispiel 120 kJ zu Raupenzuwachs. Der Übergang beträgt 12 %. Ein Teil bleibt als Detritus im System.",
+    "takeaway": "Kohlenstoffatome können erneut eingebaut werden, nutzbare Energie muss laufend neu zugeführt werden.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea"
+    ],
+    "quiz": {
+      "question": "Welcher Vorgang führt Kohlenstoff aus organischer Substanz unmittelbar als CO₂ zurück?",
+      "answer": "Zellatmung.",
+      "wrong": [
+        "CO₂-Fixierung.",
+        "Wasseraufnahme."
+      ],
+      "explanation": "Kohlenstoffatome können erneut eingebaut werden, nutzbare Energie muss laufend neu zugeführt werden."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "Produzenten",
+        "Konsumenten",
+        "Destruenten",
+        "Energiefluss"
+      ],
+      "entries": [
+        {
+          "text": "Pilze nutzen totes Material",
+          "target": 2,
+          "feedback": "Destruenten – Pilze und Bakterien nutzen tote Biomasse aller Ebenen. Durch ihre Atmung und die anderer Organismen gelangt Kohlenstoff als CO₂ zurück in die Umwelt."
+        },
+        {
+          "text": "Wärme verteilt sich in der Umgebung",
+          "target": 3,
+          "feedback": "Energiefluss – Auf jeder Ebene wird Energie in weniger nutzbare Wärme überführt. Nur der in neuer Biomasse gebundene Anteil steht der nächsten Ebene als Zuwachs zur Verfügung."
+        },
+        {
+          "text": "Eine Raupe wird zur Vogelnahrung",
+          "target": 1,
+          "feedback": "Konsumenten – Pfeile führen hier von der Nahrung zum Verbraucher. Eine Raupe frisst Blätter und wird vom Vogel gefressen. Ein Allesfresser kann mehreren Ebenen angehören."
+        },
+        {
+          "text": "Lichtenergie wird in Zucker gespeichert",
+          "target": 0,
+          "feedback": "Produzenten – Pflanzen bauen aus CO₂ organische Substanz auf. Sie bilden die erste Trophieebene und speichern einen Teil der Lichtenergie chemisch."
+        }
+      ],
+      "conclusion": "Kohlenstoffatome können erneut eingebaut werden, nutzbare Energie muss laufend neu zugeführt werden."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wo bleibt der Kohlenstoff eines gefressenen Blattes? Nutze „Produzenten“ und „Konsumenten“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "hints": [
+          "Beginne mit „Produzenten“. Lichtenergie wird in Zucker gespeichert",
+          "Welche Rolle spielt „Destruenten“ für deine Erklärung?"
+        ],
+        "model": "Pflanzen bauen aus CO₂ organische Substanz auf. Sie bilden die erste Trophieebene und speichern einen Teil der Lichtenergie chemisch. Pfeile führen hier von der Nahrung zum Verbraucher. Eine Raupe frisst Blätter und wird vom Vogel gefressen. Ein Allesfresser kann mehreren Ebenen angehören. Von 1 000 kJ Pflanzenzuwachs werden im Beispiel 120 kJ zu Raupenzuwachs. Der Übergang beträgt 12 %. Ein Teil bleibt als Detritus im System. Kohlenstoffatome können erneut eingebaut werden, nutzbare Energie muss laufend neu zugeführt werden.",
+        "criteria": [
+          "Produzenten fachlich eingeordnet",
+          "Konsumenten im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Vogel frisst Samen und Raupen. Ordne ihn zwei Ebenen zu und verfolge ein C-Atom aus seinem Kot.",
+        "hints": [
+          "Achte auf den Aspekt „Zwei Ebenen“.",
+          "Prüfe auch den Punkt „Abbau“."
+        ],
+        "model": "Bei Samen ist er Primär-, bei Raupen Sekundärkonsument. Ein Destruent kann organischen Kohlenstoff im Kot veratmen. Eine Pflanze kann das CO₂ erneut fixieren.",
+        "criteria": [
+          "Zwei Ebenen",
+          "Abbau",
+          "Rückweg"
+        ]
+      }
+    },
+    "figures": [
+      "b13-netz"
+    ]
+  },
+  {
+    "id": "b13-toleranz",
+    "lb": 4,
+    "section": "4.1",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "title": "Wo kann eine Art dauerhaft leben?",
+    "period": "B13 LB 4.1 · Dynamische Prozesse in Ökosystemen",
+    "intro": "Warum kann ein Ort zum Überleben, aber nicht zur dauerhaften Besiedlung reichen?",
+    "paragraphs": [
+      "Eine Toleranzkurve zeigt Leistung in Abhängigkeit von einem Umweltfaktor. Jenseits von Minimum und Maximum ist Überleben nicht möglich. Am Optimum erreicht die gemessene Leistung ihr Maximum. In Randbereichen, den Pessima, reicht sie oft zum Überleben, aber nicht zur Fortpflanzung.",
+      "Ohne Konkurrenz zeigt sich die physiologische Potenz. Die ökologische Potenz beschreibt den Bereich dauerhafter Fortpflanzung unter natürlichen Konkurrenzbedingungen.",
+      "Ein Spezialist toleriert für den betrachteten Faktor nur eine schmale Spanne, ein Generalist eine breite. Andere Faktoren können das Bild verändern."
+    ],
+    "example": "Im Labor wächst eine Pflanze bei 5 bis 30 °C. Mit Konkurrenten bildet sie nur bei 12 bis 22 °C dauerhaft Samen. Für die Standorteignung zählt der zweite Befund stärker.",
+    "takeaway": "Überleben allein genügt nicht für den dauerhaften Bestand einer sich selbst erhaltenden Population.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea"
+    ],
+    "quiz": {
+      "question": "Was kennzeichnet ein Pessimum?",
+      "answer": "Überleben ist möglich, dauerhafte Fortpflanzung kaum.",
+      "wrong": [
+        "Die Fortpflanzungsrate ist maximal.",
+        "Kein Individuum kann überleben."
+      ],
+      "explanation": "Überleben allein genügt nicht für den dauerhaften Bestand einer sich selbst erhaltenden Population."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "Grenzen",
+        "Optimum",
+        "Potenz",
+        "Breite"
+      ],
+      "entries": [
+        {
+          "text": "Gipfel der Leistungskurve",
+          "target": 1,
+          "feedback": "Optimum – Am Optimum erreicht die gemessene Leistung ihr Maximum. In Randbereichen, den Pessima, reicht sie oft zum Überleben, aber nicht zur Fortpflanzung."
+        },
+        {
+          "text": "Fortpflanzungsbereich unter Konkurrenz",
+          "target": 2,
+          "feedback": "Potenz – Ohne Konkurrenz zeigt sich die physiologische Potenz. Die ökologische Potenz beschreibt den Bereich dauerhafter Fortpflanzung unter natürlichen Konkurrenzbedingungen."
+        },
+        {
+          "text": "Unterscheidung zwischen Spezialist und Generalist",
+          "target": 3,
+          "feedback": "Breite – Ein Spezialist toleriert für den betrachteten Faktor nur eine schmale Spanne, ein Generalist eine breite. Andere Faktoren können das Bild verändern."
+        },
+        {
+          "text": "Äußerste noch ertragene Werte",
+          "target": 0,
+          "feedback": "Grenzen – Eine Toleranzkurve zeigt Leistung in Abhängigkeit von einem Umweltfaktor. Jenseits von Minimum und Maximum ist Überleben nicht möglich."
+        }
+      ],
+      "conclusion": "Überleben allein genügt nicht für den dauerhaften Bestand einer sich selbst erhaltenden Population."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Warum kann ein Ort zum Überleben, aber nicht zur dauerhaften Besiedlung reichen? Nutze „Grenzen“ und „Optimum“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "hints": [
+          "Beginne mit „Grenzen“. Äußerste noch ertragene Werte",
+          "Welche Rolle spielt „Potenz“ für deine Erklärung?"
+        ],
+        "model": "Eine Toleranzkurve zeigt Leistung in Abhängigkeit von einem Umweltfaktor. Jenseits von Minimum und Maximum ist Überleben nicht möglich. Am Optimum erreicht die gemessene Leistung ihr Maximum. In Randbereichen, den Pessima, reicht sie oft zum Überleben, aber nicht zur Fortpflanzung. Im Labor wächst eine Pflanze bei 5 bis 30 °C. Mit Konkurrenten bildet sie nur bei 12 bis 22 °C dauerhaft Samen. Für die Standorteignung zählt der zweite Befund stärker. Überleben allein genügt nicht für den dauerhaften Bestand einer sich selbst erhaltenden Population.",
+        "criteria": [
+          "Grenzen fachlich eingeordnet",
+          "Optimum im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Bei 24 °C überlebt eine Art im Labor. Mit Konkurrenz gibt es bei 16, 20 und 24 °C jeweils 2, 8 und 0 Nachkommen pro Paar. Bewerte 24 °C.",
+        "hints": [
+          "Achte auf den Aspekt „Laborgrenze“.",
+          "Prüfe auch den Punkt „Datenbeleg“."
+        ],
+        "model": "Der Laborbefund belegt nur Überleben. Unter Konkurrenz fehlt bei 24 °C Nachwuchs. Ohne Zuwanderung ist dort bei gleichbleibenden Bedingungen kein dauerhafter Bestand zu erwarten.",
+        "criteria": [
+          "Laborgrenze",
+          "Datenbeleg",
+          "Folgerung"
+        ]
+      }
+    },
+    "figures": [
+      "b13-toleranz"
+    ],
+    "lab": "toleranz"
+  },
+  {
+    "id": "b13-nische",
+    "lb": 4,
+    "section": "4.1",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "title": "Wie teilen Arten einen Lebensraum?",
+    "period": "B13 LB 4.1 · Dynamische Prozesse in Ökosystemen",
+    "intro": "Wie können ähnliche Arten im selben Wald nebeneinander bestehen?",
+    "paragraphs": [
+      "Artgenossen konkurrieren intraspezifisch, verschiedene Arten interspezifisch. Auf Dauer kann die überlegene Art bei gleicher begrenzender Ressource die andere verdrängen. Eine Symbiose bringt beiden Partnern Vorteile. Ein Pilz kann einer Pflanze Mineralstoffe liefern und dafür Zucker erhalten.",
+      "Carnivore fressen Tiere, Herbivore Pflanzenmaterial. Parasiten nutzen einen Wirt meist länger und schädigen ihn. Allen Fällen gemeinsam ist ein Vorteil auf Kosten des anderen.",
+      "Die ökologische Nische umfasst biotische und abiotische Ansprüche und Beziehungen einer Art. Unterschiede in Nahrung oder Aktivitätszeit können Konkurrenz abschwächen und Koexistenz ermöglichen."
+    ],
+    "example": "Zwei Vogelarten suchen am selben Baum nach Insekten. Eine liest Zweigspitzen ab, die andere Rindenspalten. Trotz gemeinsamen Lebensraums unterscheiden sich ihre Nischen.",
+    "takeaway": "Koexistenz wird wahrscheinlicher, wenn Arten knappe Ressourcen unterschiedlich nutzen.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea"
+    ],
+    "quiz": {
+      "question": "Was ist ein Beispiel für intraspezifische Konkurrenz?",
+      "answer": "Zwei Amseln verteidigen Brutplätze gegeneinander.",
+      "wrong": [
+        "Eine Zecke saugt an einer Amsel.",
+        "Eine Amsel frisst einen Wurm."
+      ],
+      "explanation": "Koexistenz wird wahrscheinlicher, wenn Arten knappe Ressourcen unterschiedlich nutzen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "Konkurrenz",
+        "Symbiose",
+        "Prädation",
+        "Nische"
+      ],
+      "entries": [
+        {
+          "text": "Ein Organismus nutzt den anderen zu dessen Nachteil",
+          "target": 2,
+          "feedback": "Prädation – Carnivore fressen Tiere, Herbivore Pflanzenmaterial. Parasiten nutzen einen Wirt meist länger und schädigen ihn. Allen Fällen gemeinsam ist ein Vorteil auf Kosten des anderen."
+        },
+        {
+          "text": "Beide Partner gewinnen beim Stoffaustausch",
+          "target": 1,
+          "feedback": "Symbiose – Eine Symbiose bringt beiden Partnern Vorteile. Ein Pilz kann einer Pflanze Mineralstoffe liefern und dafür Zucker erhalten."
+        },
+        {
+          "text": "Alle Ansprüche und Beziehungen einer Art",
+          "target": 3,
+          "feedback": "Nische – Die ökologische Nische umfasst biotische und abiotische Ansprüche und Beziehungen einer Art. Unterschiede in Nahrung oder Aktivitätszeit können Konkurrenz abschwächen und Koexistenz ermöglichen."
+        },
+        {
+          "text": "Zwei Arten brauchen denselben knappen Brutplatz",
+          "target": 0,
+          "feedback": "Konkurrenz – Artgenossen konkurrieren intraspezifisch, verschiedene Arten interspezifisch. Auf Dauer kann die überlegene Art bei gleicher begrenzender Ressource die andere verdrängen."
+        }
+      ],
+      "conclusion": "Koexistenz wird wahrscheinlicher, wenn Arten knappe Ressourcen unterschiedlich nutzen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wie können ähnliche Arten im selben Wald nebeneinander bestehen? Nutze „Konkurrenz“ und „Symbiose“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "hints": [
+          "Beginne mit „Konkurrenz“. Zwei Arten brauchen denselben knappen Brutplatz",
+          "Welche Rolle spielt „Prädation“ für deine Erklärung?"
+        ],
+        "model": "Artgenossen konkurrieren intraspezifisch, verschiedene Arten interspezifisch. Auf Dauer kann die überlegene Art bei gleicher begrenzender Ressource die andere verdrängen. Eine Symbiose bringt beiden Partnern Vorteile. Ein Pilz kann einer Pflanze Mineralstoffe liefern und dafür Zucker erhalten. Zwei Vogelarten suchen am selben Baum nach Insekten. Eine liest Zweigspitzen ab, die andere Rindenspalten. Trotz gemeinsamen Lebensraums unterscheiden sich ihre Nischen. Koexistenz wird wahrscheinlicher, wenn Arten knappe Ressourcen unterschiedlich nutzen.",
+        "criteria": [
+          "Konkurrenz fachlich eingeordnet",
+          "Symbiose im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Nach Entfernung einer Vogelart nutzt die zweite zusätzlich die Baumkrone. Deute den Befund und nenne eine Kontrollbeobachtung.",
+        "hints": [
+          "Achte auf den Aspekt „Konkurrenz“.",
+          "Prüfe auch den Punkt „Nischenerweiterung“."
+        ],
+        "model": "Die erste Art könnte die zweite durch Konkurrenz eingeschränkt haben. Ihre realisierte Nische erweitert sich nach Wegfall der Konkurrenz. Prüfe an unveränderten Bäumen, ob sich das Nahrungsangebot saisonal verschoben hat.",
+        "criteria": [
+          "Konkurrenz",
+          "Nischenerweiterung",
+          "Kontrolle"
+        ]
+      }
+    },
+    "figures": [
+      "b13-nische"
+    ]
+  },
+  {
+    "id": "b13-population",
+    "lb": 4,
+    "section": "4.1",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "title": "Wie verändert sich eine Population?",
+    "period": "B13 LB 4.1 · Dynamische Prozesse in Ökosystemen",
+    "intro": "Warum wächst ein Bestand bei hoher Dichte oft langsamer?",
+    "paragraphs": [
+      "Nach einer Anlaufphase wächst eine Population bei konstant positiver Pro-Kopf-Rate exponentiell. Geburten und Zuwanderung erhöhen, Todesfälle und Abwanderung senken den Bestand. Mit zunehmender Dichte verstärkt sich Konkurrenz. Im logistischen Modell ist der absolute Zuwachs bei halber Umweltkapazität am größten und sinkt dann.",
+      "Nahe der Umweltkapazität gleichen sich Zu- und Abgänge im Mittel aus. Dürre kann die Grenze senken. Räuber reagieren oft verzögert auf mehr Beute und verursachen Schwankungen.",
+      "Eingeführte Arten können Nahrungsnetze verändern. Beim Menschen verschieben Technik, Verbrauch, Handel und gesellschaftliche Bedingungen die Grenzen einfacher Wachstumsmodelle. Durch menschlichen Einfluss neu angesiedelte Arten heißen Neobiota. Beim Menschen können etwa bessere Versorgung und medizinischer Fortschritt die Sterberate senken, während sinkende Geburtenraten den Zuwachs bremsen."
+    ],
+    "example": "Bei Kapazität 200 steigt der Bestand im Modell bei 100 Individuen am schnellsten. Oberhalb von 200 überwiegen Verluste. Die Kapazität ist keine unüberwindbare Schranke.",
+    "takeaway": "Dichteabhängige Rückkopplung bremst Wachstum, während Umweltänderungen die Kapazität verschieben können.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea"
+    ],
+    "quiz": {
+      "question": "Wann ist im kontinuierlichen logistischen Modell der absolute Zuwachs maximal?",
+      "answer": "Bei halber Umweltkapazität.",
+      "wrong": [
+        "Genau an der Kapazität.",
+        "Bei einem Bestand von null."
+      ],
+      "explanation": "Dichteabhängige Rückkopplung bremst Wachstum, während Umweltänderungen die Kapazität verschieben können."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "Wachstum",
+        "Dichte",
+        "Kapazität",
+        "Veränderung"
+      ],
+      "entries": [
+        {
+          "text": "Zu- und Abgänge gleichen sich im Mittel aus",
+          "target": 2,
+          "feedback": "Kapazität – Nahe der Umweltkapazität gleichen sich Zu- und Abgänge im Mittel aus. Dürre kann die Grenze senken. Räuber reagieren oft verzögert auf mehr Beute und verursachen Schwankungen."
+        },
+        {
+          "text": "Mehr Nachbarn erhöhen die Konkurrenz",
+          "target": 1,
+          "feedback": "Dichte – Mit zunehmender Dichte verstärkt sich Konkurrenz. Im logistischen Modell ist der absolute Zuwachs bei halber Umweltkapazität am größten und sinkt dann."
+        },
+        {
+          "text": "Bei konstant positiver Pro-Kopf-Rate steigt der Bestand exponentiell",
+          "target": 0,
+          "feedback": "Wachstum – Nach einer Anlaufphase wächst eine Population bei konstant positiver Pro-Kopf-Rate exponentiell. Geburten und Zuwanderung erhöhen, Todesfälle und Abwanderung senken den Bestand."
+        },
+        {
+          "text": "Dürre oder neue Arten verschieben die Bedingungen",
+          "target": 3,
+          "feedback": "Veränderung – Eingeführte Arten können Nahrungsnetze verändern. Beim Menschen verschieben Technik, Verbrauch, Handel und gesellschaftliche Bedingungen die Grenzen einfacher Wachstumsmodelle."
+        }
+      ],
+      "conclusion": "Dichteabhängige Rückkopplung bremst Wachstum, während Umweltänderungen die Kapazität verschieben können."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Warum wächst ein Bestand bei hoher Dichte oft langsamer? Nutze „Wachstum“ und „Dichte“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "hints": [
+          "Beginne mit „Wachstum“. Bei konstant positiver Pro-Kopf-Rate steigt der Bestand exponentiell",
+          "Welche Rolle spielt „Kapazität“ für deine Erklärung?"
+        ],
+        "model": "Nach einer Anlaufphase wächst eine Population bei konstant positiver Pro-Kopf-Rate exponentiell. Geburten und Zuwanderung erhöhen, Todesfälle und Abwanderung senken den Bestand. Mit zunehmender Dichte verstärkt sich Konkurrenz. Im logistischen Modell ist der absolute Zuwachs bei halber Umweltkapazität am größten und sinkt dann. Bei Kapazität 200 steigt der Bestand im Modell bei 100 Individuen am schnellsten. Oberhalb von 200 überwiegen Verluste. Die Kapazität ist keine unüberwindbare Schranke. Dichteabhängige Rückkopplung bremst Wachstum, während Umweltänderungen die Kapazität verschieben können.",
+        "criteria": [
+          "Wachstum fachlich eingeordnet",
+          "Dichte im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Ein See trägt zunächst 500 Fische. Nach einer Dürre sinkt seine Kapazität auf 300. Erkläre kurzfristige und langfristige Entwicklung ohne Zuwanderung.",
+        "hints": [
+          "Achte auf den Aspekt „Überschreitung“.",
+          "Prüfe auch den Punkt „Mechanismus“."
+        ],
+        "model": "Zunächst kann der Bestand über 300 liegen. Ressourcenmangel verstärkt die Konkurrenz und die Verluste überwiegen. Unter konstanten Bedingungen nähert sich das Modell 300 an.",
+        "criteria": [
+          "Überschreitung",
+          "Mechanismus",
+          "Annäherung"
+        ]
+      }
+    },
+    "figures": [
+      "b13-population"
+    ],
+    "lab": "population"
+  },
+  {
+    "id": "b13-wiederfang",
+    "lb": 4,
+    "section": "4.1",
+    "tracks": [
+      "eA"
+    ],
+    "title": "Wie viele Tiere leben im Gebiet?",
+    "period": "B13 LB 4.1 · Dynamische Prozesse in Ökosystemen",
+    "intro": "Wie lässt sich die Zahl nicht beobachteter Tiere abschätzen?",
+    "paragraphs": [
+      "Zähle auf repräsentativen gleich großen Probeflächen die Individuen je Art. Mittlere Dichte mal Gesamtfläche schätzt die Anzahl bei vergleichbarer Verteilung. Bei beweglichen Tieren kann man aus zwei Stichproben schätzen. M bezeichnet die im ersten Fang markierten und wieder freigelassenen Individuen.",
+      "Im zweiten Fang von n Individuen seien m markiert. Ist ihr Anteil repräsentativ, entspricht m geteilt durch n ungefähr M geteilt durch die Gesamtzahl.",
+      "Die Schätzung M · n geteilt durch m setzt Durchmischung, gleiche Fangchance, bleibende Markierung und einen geschlossenen Bestand voraus. Wenige Wiederfänge machen sie instabil."
+    ],
+    "example": "Von 40 markierten Tieren erscheinen 10 im zweiten Fang von 50. Ein Fünftel ist markiert, also schätzt du 200 Tiere. Bei null Treffern fehlt ein endlicher Schätzwert nach dieser Methode.",
+    "takeaway": "Der Anteil erkennbar markierter Tiere in der zweiten Stichprobe entscheidet über die Bestandsschätzung.",
+    "sourceIds": [
+      "lehrplan-ea"
+    ],
+    "quiz": {
+      "question": "Was bewirkt ein Verlust von Markierungen bei sonst gleichen Fängen?",
+      "answer": "Der Bestand wird tendenziell überschätzt.",
+      "wrong": [
+        "Der Bestand wird immer unterschätzt.",
+        "Die Schätzung bleibt gleich."
+      ],
+      "explanation": "Der Anteil erkennbar markierter Tiere in der zweiten Stichprobe entscheidet über die Bestandsschätzung."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "Stichprobe",
+        "Markierung",
+        "Wiederfang",
+        "Unsicherheit"
+      ],
+      "entries": [
+        {
+          "text": "Erkennbare Tiere werden wieder freigelassen",
+          "target": 1,
+          "feedback": "Markierung – Bei beweglichen Tieren kann man aus zwei Stichproben schätzen. M bezeichnet die im ersten Fang markierten und wieder freigelassenen Individuen."
+        },
+        {
+          "text": "Nicht alle Tiere sind gleich gut fangbar",
+          "target": 3,
+          "feedback": "Unsicherheit – Die Schätzung M · n geteilt durch m setzt Durchmischung, gleiche Fangchance, bleibende Markierung und einen geschlossenen Bestand voraus. Wenige Wiederfänge machen sie instabil."
+        },
+        {
+          "text": "Im zweiten Fang wird der bekannte Anteil bestimmt",
+          "target": 2,
+          "feedback": "Wiederfang – Im zweiten Fang von n Individuen seien m markiert. Ist ihr Anteil repräsentativ, entspricht m geteilt durch n ungefähr M geteilt durch die Gesamtzahl."
+        },
+        {
+          "text": "Dichte aus mehreren gleich großen Flächen",
+          "target": 0,
+          "feedback": "Stichprobe – Zähle auf repräsentativen gleich großen Probeflächen die Individuen je Art. Mittlere Dichte mal Gesamtfläche schätzt die Anzahl bei vergleichbarer Verteilung."
+        }
+      ],
+      "conclusion": "Der Anteil erkennbar markierter Tiere in der zweiten Stichprobe entscheidet über die Bestandsschätzung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wie lässt sich die Zahl nicht beobachteter Tiere abschätzen? Nutze „Stichprobe“ und „Markierung“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "hints": [
+          "Beginne mit „Stichprobe“. Dichte aus mehreren gleich großen Flächen",
+          "Welche Rolle spielt „Wiederfang“ für deine Erklärung?"
+        ],
+        "model": "Zähle auf repräsentativen gleich großen Probeflächen die Individuen je Art. Mittlere Dichte mal Gesamtfläche schätzt die Anzahl bei vergleichbarer Verteilung. Bei beweglichen Tieren kann man aus zwei Stichproben schätzen. M bezeichnet die im ersten Fang markierten und wieder freigelassenen Individuen. Von 40 markierten Tieren erscheinen 10 im zweiten Fang von 50. Ein Fünftel ist markiert, also schätzt du 200 Tiere. Bei null Treffern fehlt ein endlicher Schätzwert nach dieser Methode. Der Anteil erkennbar markierter Tiere in der zweiten Stichprobe entscheidet über die Bestandsschätzung.",
+        "criteria": [
+          "Stichprobe fachlich eingeordnet",
+          "Markierung im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Bei 30 markierten und 60 erneut gefangenen Tieren sind 6 markiert. Vergleiche mit 3 Treffern und beurteile die Methode für ortsfeste Pflanzen.",
+        "hints": [
+          "Achte auf den Aspekt „Beide Zahlen“.",
+          "Prüfe auch den Punkt „Empfindlichkeit“."
+        ],
+        "model": "Die Schätzungen betragen 300 und 600. Nur drei Treffer Unterschied verdoppeln das Ergebnis. Für ortsfeste Pflanzen sind repräsentative Zählflächen geeigneter, weil eine Durchmischung fehlt.",
+        "criteria": [
+          "Beide Zahlen",
+          "Empfindlichkeit",
+          "Methodenwahl"
+        ]
+      }
+    },
+    "figures": [
+      "b13-wiederfang"
+    ],
+    "lab": "wiederfang"
+  },
+  {
+    "id": "b13-stickstoff",
+    "lb": 4,
+    "section": "4.1",
+    "tracks": [
+      "eA"
+    ],
+    "title": "Wie gelangt Stickstoff zurück in die Luft?",
+    "period": "B13 LB 4.1 · Dynamische Prozesse in Ökosystemen",
+    "intro": "Wie gelangt der Stickstoff eines Blattes wieder in die Atmosphäre?",
+    "paragraphs": [
+      "Bestimmte Mikroorganismen reduzieren N₂ zu Ammoniak, aus dem in Wasser überwiegend Ammonium entsteht. Pflanzen nutzen gebundenen Stickstoff zum Aufbau von Aminosäuren. Destruenten überführen organisch gebundenen Stickstoff aus Resten und Ausscheidungen wieder in Ammonium.",
+      "Unter sauerstoffreichen Bedingungen oxidieren Mikroorganismen Ammonium über Nitrit zu Nitrat. Pflanzen können Nitrat aufnehmen und reduzieren.",
+      "Bei Sauerstoffmangel können Mikroorganismen Nitrat als Elektronenakzeptor nutzen und über Zwischenstufen zu N₂ reduzieren. Damit schließt sich der Kreislauf."
+    ],
+    "example": "Ein Blatt fällt zu Boden. Sein Protein-Stickstoff kann als Ammonium freigesetzt, zu Nitrat oxidiert und von einer anderen Pflanze aufgenommen werden.",
+    "takeaway": "Oxidationsbedingungen und mikrobielle Stoffwechselwege bestimmen die Verfügbarkeit gebundenen Stickstoffs.",
+    "sourceIds": [
+      "lehrplan-ea"
+    ],
+    "quiz": {
+      "question": "Welcher Prozess kann Nitrat in molekularen Stickstoff zurückführen?",
+      "answer": "Denitrifikation.",
+      "wrong": [
+        "Nitrifikation.",
+        "Stickstofffixierung."
+      ],
+      "explanation": "Oxidationsbedingungen und mikrobielle Stoffwechselwege bestimmen die Verfügbarkeit gebundenen Stickstoffs."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "Fixierung",
+        "Ammonifikation",
+        "Nitrifikation",
+        "Denitrifikation"
+      ],
+      "entries": [
+        {
+          "text": "Nitrit ist Zwischenstufe der Oxidation",
+          "target": 2,
+          "feedback": "Nitrifikation – Unter sauerstoffreichen Bedingungen oxidieren Mikroorganismen Ammonium über Nitrit zu Nitrat. Pflanzen können Nitrat aufnehmen und reduzieren."
+        },
+        {
+          "text": "Aus Proteinresten entsteht Ammonium",
+          "target": 1,
+          "feedback": "Ammonifikation – Destruenten überführen organisch gebundenen Stickstoff aus Resten und Ausscheidungen wieder in Ammonium."
+        },
+        {
+          "text": "Nitrat wird bei Sauerstoffmangel zu N₂ reduziert",
+          "target": 3,
+          "feedback": "Denitrifikation – Bei Sauerstoffmangel können Mikroorganismen Nitrat als Elektronenakzeptor nutzen und über Zwischenstufen zu N₂ reduzieren. Damit schließt sich der Kreislauf."
+        },
+        {
+          "text": "N₂ wird zu gebundenem Stickstoff",
+          "target": 0,
+          "feedback": "Fixierung – Bestimmte Mikroorganismen reduzieren N₂ zu Ammoniak, aus dem in Wasser überwiegend Ammonium entsteht. Pflanzen nutzen gebundenen Stickstoff zum Aufbau von Aminosäuren."
+        }
+      ],
+      "conclusion": "Oxidationsbedingungen und mikrobielle Stoffwechselwege bestimmen die Verfügbarkeit gebundenen Stickstoffs."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wie gelangt der Stickstoff eines Blattes wieder in die Atmosphäre? Nutze „Fixierung“ und „Ammonifikation“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "hints": [
+          "Beginne mit „Fixierung“. N₂ wird zu gebundenem Stickstoff",
+          "Welche Rolle spielt „Nitrifikation“ für deine Erklärung?"
+        ],
+        "model": "Bestimmte Mikroorganismen reduzieren N₂ zu Ammoniak, aus dem in Wasser überwiegend Ammonium entsteht. Pflanzen nutzen gebundenen Stickstoff zum Aufbau von Aminosäuren. Destruenten überführen organisch gebundenen Stickstoff aus Resten und Ausscheidungen wieder in Ammonium. Ein Blatt fällt zu Boden. Sein Protein-Stickstoff kann als Ammonium freigesetzt, zu Nitrat oxidiert und von einer anderen Pflanze aufgenommen werden. Oxidationsbedingungen und mikrobielle Stoffwechselwege bestimmen die Verfügbarkeit gebundenen Stickstoffs.",
+        "criteria": [
+          "Fixierung fachlich eingeordnet",
+          "Ammonifikation im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Nach Überschwemmung sinkt der Nitratgehalt. Erkläre zwei biologische Beiträge und eine alternative Ursache.",
+        "hints": [
+          "Achte auf den Aspekt „Nachschub“.",
+          "Prüfe auch den Punkt „Verbrauch“."
+        ],
+        "model": "Wenig Sauerstoff kann die Nitrifikation bremsen und damit Nachschub verringern. Denitrifikation kann Nitrat verbrauchen. Auch Auswaschung ist als physikalischer Verlust denkbar.",
+        "criteria": [
+          "Nachschub",
+          "Verbrauch",
+          "Alternative"
+        ]
+      }
+    },
+    "figures": [
+      "b13-stickstoff"
+    ]
+  },
+  {
+    "id": "b13-raeuber",
+    "lb": 4,
+    "section": "4.1",
+    "tracks": [
+      "eA"
+    ],
+    "title": "Räuber, Beute und Fortpflanzungsstrategien",
+    "period": "B13 LB 4.1 · Dynamische Prozesse in Ökosystemen",
+    "intro": "Warum erreicht die Räuberzahl ihren Gipfel oft später als die Beutezahl?",
+    "paragraphs": [
+      "Frühe Fortpflanzung, viele Nachkommen und wenig Aufwand pro Jungtier können rasche Besiedlung begünstigen. Das r-K-Schema beschreibt idealisierte Pole. Wenige gut versorgte Nachkommen können bei starker Konkurrenz Vorteile haben. Reale Arten kombinieren Merkmale beider Pole.",
+      "Im Lotka-Volterra-Modell wächst die Beute ohne Räuber exponentiell. Mehr Beute lässt die Räuberzahl verzögert steigen, dann sinkt die Beute und später die Räuberzahl.",
+      "Bei konstanten Parametern bleiben die Mittel über volle Perioden stabil. Nach gleichprozentiger Dezimierung aus dem Gleichgewicht erholt sich die Beute zunächst schneller. Ausweichnahrung und Kapazitätsgrenzen fehlen."
+    ],
+    "example": "Liegt das Maximum der Beute im Mai und das der Räuber im Juli, beträgt die Verzögerung zwei Monate. Allein diese Abfolge beweist keine Räuber-Beute-Beziehung.",
+    "takeaway": "Das Zweiermodell erklärt phasenversetzte Schwankungen unter stark vereinfachten Bedingungen.",
+    "sourceIds": [
+      "lehrplan-ea"
+    ],
+    "quiz": {
+      "question": "Warum folgen die Räubermaxima im einfachen Modell den Beutemaxima?",
+      "answer": "Mehr Nahrung erhöht den Räuberbestand erst mit Verzögerung.",
+      "wrong": [
+        "Räuber wachsen ohne Beute unbegrenzt.",
+        "Beide Arten haben immer dieselbe Geburtenrate."
+      ],
+      "explanation": "Das Zweiermodell erklärt phasenversetzte Schwankungen unter stark vereinfachten Bedingungen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "r-Tendenz",
+        "K-Tendenz",
+        "Phasenlage",
+        "Mittelwert"
+      ],
+      "entries": [
+        {
+          "text": "Über vollständige Zyklen bleibt das Niveau stabil",
+          "target": 3,
+          "feedback": "Mittelwert – Bei konstanten Parametern bleiben die Mittel über volle Perioden stabil. Nach gleichprozentiger Dezimierung aus dem Gleichgewicht erholt sich die Beute zunächst schneller. Ausweichnahrung und Kapazitätsgrenzen fehlen."
+        },
+        {
+          "text": "Versatz der beiden Maxima",
+          "target": 2,
+          "feedback": "Phasenlage – Im Lotka-Volterra-Modell wächst die Beute ohne Räuber exponentiell. Mehr Beute lässt die Räuberzahl verzögert steigen, dann sinkt die Beute und später die Räuberzahl."
+        },
+        {
+          "text": "Hoher Aufwand pro Nachkomme",
+          "target": 1,
+          "feedback": "K-Tendenz – Wenige gut versorgte Nachkommen können bei starker Konkurrenz Vorteile haben. Reale Arten kombinieren Merkmale beider Pole."
+        },
+        {
+          "text": "Viele Nachkommen bei frühem Fortpflanzungsbeginn",
+          "target": 0,
+          "feedback": "r-Tendenz – Frühe Fortpflanzung, viele Nachkommen und wenig Aufwand pro Jungtier können rasche Besiedlung begünstigen. Das r-K-Schema beschreibt idealisierte Pole."
+        }
+      ],
+      "conclusion": "Das Zweiermodell erklärt phasenversetzte Schwankungen unter stark vereinfachten Bedingungen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Warum erreicht die Räuberzahl ihren Gipfel oft später als die Beutezahl? Nutze „r-Tendenz“ und „K-Tendenz“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "hints": [
+          "Beginne mit „r-Tendenz“. Viele Nachkommen bei frühem Fortpflanzungsbeginn",
+          "Welche Rolle spielt „Phasenlage“ für deine Erklärung?"
+        ],
+        "model": "Frühe Fortpflanzung, viele Nachkommen und wenig Aufwand pro Jungtier können rasche Besiedlung begünstigen. Das r-K-Schema beschreibt idealisierte Pole. Wenige gut versorgte Nachkommen können bei starker Konkurrenz Vorteile haben. Reale Arten kombinieren Merkmale beider Pole. Liegt das Maximum der Beute im Mai und das der Räuber im Juli, beträgt die Verzögerung zwei Monate. Allein diese Abfolge beweist keine Räuber-Beute-Beziehung. Das Zweiermodell erklärt phasenversetzte Schwankungen unter stark vereinfachten Bedingungen.",
+        "criteria": [
+          "r-Tendenz fachlich eingeordnet",
+          "K-Tendenz im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Die Beute bricht ein, die Räuberzahl bleibt über Jahre stabil. Entwickle eine Modellkritik und eine prüfbare Hypothese.",
+        "hints": [
+          "Achte auf den Aspekt „Annahme“.",
+          "Prüfe auch den Punkt „Alternative“."
+        ],
+        "model": "Das Modell setzt Abhängigkeit von einer Beuteart voraus. Die Räuber könnten andere Arten nutzen. Prüfe, ob deren Anteil an der Nahrung nach dem Einbruch zunimmt.",
+        "criteria": [
+          "Annahme",
+          "Alternative",
+          "Vorhersage"
+        ]
+      }
+    },
+    "figures": [
+      "b13-raeuber"
+    ]
+  },
+  {
+    "id": "b13-vielfalt",
+    "lb": 4,
+    "section": "4.2",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "title": "Welche Vielfalt schützen wir?",
+    "period": "B13 LB 4.2 · Anthropogene Einflüsse auf Ökosysteme und der Wert der Biodiversität",
+    "intro": "Was geht verloren, wenn viele regionale Sorten einer einzigen weichen?",
+    "paragraphs": [
+      "Mutation und Rekombination erzeugen erbliche Variation. Unterschiedliche Varianten einer Art erhöhen die Chance, dass einzelne mit veränderten Bedingungen zurechtkommen. Artbildung und Aussterben verändern den Artenbestand. Neben der Artenzahl spielt die Verteilung der Häufigkeiten eine Rolle.",
+      "Moore, Auen und Trockenrasen tragen unterschiedliche Gemeinschaften. Werden sie durch einheitliche Nutzflächen ersetzt, geht auch Vielfalt der Ökosysteme verloren. Bei je vier Arten ist eine Gemeinschaft mit ähnlich häufigen Arten gleichmäßiger zusammengesetzt als eine mit einer stark dominierenden Art.",
+      "Lebensraumverlust, Übernutzung, Klimawandel, Verschmutzung und invasive Arten gefährden Vielfalt. Vernetzung und angepasste Nutzung können Populationen und ihre Wechselwirkungen erhalten."
+    ],
+    "example": "Eine Streuobstwiese mit zehn Apfelsorten enthält innerhalb einer Art viele Varianten. Hecken schaffen zusätzliche Lebensräume und können weitere Vogelarten beherbergen.",
+    "takeaway": "Eine reine Artenzählung übersieht Unterschiede innerhalb der Arten und zwischen ganzen Ökosystemen.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea"
+    ],
+    "quiz": {
+      "question": "Welche drei Ebenen umfasst Biodiversität?",
+      "answer": "Genetische Vielfalt, Artenvielfalt und Vielfalt der Ökosysteme.",
+      "wrong": [
+        "Individuenzahl, Körpermasse und Flächengröße.",
+        "Produzenten, Konsumenten und Destruenten."
+      ],
+      "explanation": "Verschiedene Sorten einer Art, verschiedene Arten einer Wiese und verschiedene Lebensräume bilden die drei Ebenen ab."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "Gene",
+        "Arten",
+        "Ökosysteme",
+        "Erhalt"
+      ],
+      "entries": [
+        {
+          "text": "Biotopverbund und angepasste Nutzung",
+          "target": 3,
+          "feedback": "Erhalt – Lebensraumverlust, Übernutzung, Klimawandel, Verschmutzung und invasive Arten gefährden Vielfalt. Vernetzung und angepasste Nutzung können Populationen und ihre Wechselwirkungen erhalten."
+        },
+        {
+          "text": "Mehrere Vogelarten desselben Gebiets",
+          "target": 1,
+          "feedback": "Arten – Artbildung und Aussterben verändern den Artenbestand. Neben der Artenzahl spielt die Verteilung der Häufigkeiten eine Rolle."
+        },
+        {
+          "text": "Moor, Wald und Wiese nebeneinander",
+          "target": 2,
+          "feedback": "Ökosysteme – Moore, Auen und Trockenrasen tragen unterschiedliche Gemeinschaften. Werden sie durch einheitliche Nutzflächen ersetzt, geht auch Vielfalt der Ökosysteme verloren."
+        },
+        {
+          "text": "Unterschiedliche Allele in einer Population",
+          "target": 0,
+          "feedback": "Gene – Mutation und Rekombination erzeugen erbliche Variation. Unterschiedliche Varianten einer Art erhöhen die Chance, dass einzelne mit veränderten Bedingungen zurechtkommen."
+        }
+      ],
+      "conclusion": "Eine reine Artenzählung übersieht Unterschiede innerhalb der Arten und zwischen ganzen Ökosystemen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Was geht verloren, wenn viele regionale Sorten einer einzigen weichen? Nutze „Gene“ und „Arten“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "hints": [
+          "Beginne mit „Gene“. Unterschiedliche Allele in einer Population",
+          "Welche Rolle spielt „Ökosysteme“ für deine Erklärung?"
+        ],
+        "model": "Mutation und Rekombination erzeugen erbliche Variation. Unterschiedliche Varianten einer Art erhöhen die Chance, dass einzelne mit veränderten Bedingungen zurechtkommen. Artbildung und Aussterben verändern den Artenbestand. Neben der Artenzahl spielt die Verteilung der Häufigkeiten eine Rolle. Eine Streuobstwiese mit zehn Apfelsorten enthält innerhalb einer Art viele Varianten. Hecken schaffen zusätzliche Lebensräume und können weitere Vogelarten beherbergen. Eine reine Artenzählung übersieht Unterschiede innerhalb der Arten und zwischen ganzen Ökosystemen.",
+        "criteria": [
+          "Gene fachlich eingeordnet",
+          "Arten im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Gemeinde ersetzt fünf regionale Obstsorten durch eine Sorte, die Artenzahl bleibt gleich. Bewerte das und schlage eine Maßnahme vor.",
+        "hints": [
+          "Achte auf den Aspekt „Ebene“.",
+          "Prüfe auch den Punkt „Risiko“."
+        ],
+        "model": "Die genetische Vielfalt kann abnehmen. Gleiche Anfälligkeit kann Ernteausfälle begünstigen. Erhalte mehrere Sorten auf vernetzten Flächen und beobachte ihre Entwicklung.",
+        "criteria": [
+          "Ebene",
+          "Risiko",
+          "Schutz"
+        ]
+      }
+    },
+    "figures": [
+      "b13-vielfalt"
+    ],
+    "review": "Wiederholung aus B12 · Mutation, Rekombination und Artbildung"
+  },
+  {
+    "id": "b13-leistungen",
+    "lb": 4,
+    "section": "4.2",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "title": "Was leistet eine Aue für Menschen?",
+    "period": "B13 LB 4.2 · Anthropogene Einflüsse auf Ökosysteme und der Wert der Biodiversität",
+    "intro": "Was fehlt in einer Bilanz, die nur verkaufte Ernte zählt?",
+    "paragraphs": [
+      "Ökosysteme liefern Güter wie Nahrung, Holz und Wasser. Eine intensive Nutzung kann andere Leistungen schwächen. Überflutungsflächen halten Wasser vorübergehend zurück. Vegetation kann lokal kühlen. Bei mehr Treibhausgasen steigt die Erwärmung und regional können etwa Hitzeschäden teurer werden.",
+      "Bodenbildung und Nährstoffkreisläufe ermöglichen andere Leistungen. Wer Geldwerte addiert, muss vermeiden, dieselbe Wirkung mehrfach anzurechnen.",
+      "Erholung, Bildung und regionale Identität sind kulturelle Leistungen. Ihr Wert hängt vom Zugang und den Bedürfnissen verschiedener Gruppen ab."
+    ],
+    "example": "Eine begradigte Flussstrecke schafft Ackerfläche. Eine naturnahe Aue kann mehr Wasser zurückhalten und Erholung bieten. Ein Vergleich allein nach Ernteerlös unterschätzt diese Leistungen.",
+    "takeaway": "Der Wert eines Ökosystems hängt auch von Leistungen ab, für die kein Marktpreis existiert.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea"
+    ],
+    "quiz": {
+      "question": "Welcher Kategorie gehört der Hochwasserrückhalt einer Aue an?",
+      "answer": "Regulierende Leistung.",
+      "wrong": [
+        "Bereitstellende Leistung.",
+        "Kulturelle Leistung."
+      ],
+      "explanation": "Der Wert eines Ökosystems hängt auch von Leistungen ab, für die kein Marktpreis existiert."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "Bereitstellung",
+        "Regulierung",
+        "Unterstützung",
+        "Kultur"
+      ],
+      "entries": [
+        {
+          "text": "Dämpfung einer Hochwasserwelle",
+          "target": 1,
+          "feedback": "Regulierung – Überflutungsflächen halten Wasser vorübergehend zurück. Vegetation kann lokal kühlen. Bei mehr Treibhausgasen steigt die Erwärmung und regional können etwa Hitzeschäden teurer werden."
+        },
+        {
+          "text": "Bodenbildung als Voraussetzung für Ertrag",
+          "target": 2,
+          "feedback": "Unterstützung – Bodenbildung und Nährstoffkreisläufe ermöglichen andere Leistungen. Wer Geldwerte addiert, muss vermeiden, dieselbe Wirkung mehrfach anzurechnen."
+        },
+        {
+          "text": "Erlebnis einer Wanderung",
+          "target": 3,
+          "feedback": "Kultur – Erholung, Bildung und regionale Identität sind kulturelle Leistungen. Ihr Wert hängt vom Zugang und den Bedürfnissen verschiedener Gruppen ab."
+        },
+        {
+          "text": "Trinkwasser und Holz",
+          "target": 0,
+          "feedback": "Bereitstellung – Ökosysteme liefern Güter wie Nahrung, Holz und Wasser. Eine intensive Nutzung kann andere Leistungen schwächen."
+        }
+      ],
+      "conclusion": "Der Wert eines Ökosystems hängt auch von Leistungen ab, für die kein Marktpreis existiert."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Was fehlt in einer Bilanz, die nur verkaufte Ernte zählt? Nutze „Bereitstellung“ und „Regulierung“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "hints": [
+          "Beginne mit „Bereitstellung“. Trinkwasser und Holz",
+          "Welche Rolle spielt „Unterstützung“ für deine Erklärung?"
+        ],
+        "model": "Ökosysteme liefern Güter wie Nahrung, Holz und Wasser. Eine intensive Nutzung kann andere Leistungen schwächen. Überflutungsflächen halten Wasser vorübergehend zurück. Vegetation kann lokal kühlen. Bei mehr Treibhausgasen steigt die Erwärmung und regional können etwa Hitzeschäden teurer werden. Eine begradigte Flussstrecke schafft Ackerfläche. Eine naturnahe Aue kann mehr Wasser zurückhalten und Erholung bieten. Ein Vergleich allein nach Ernteerlös unterschätzt diese Leistungen. Der Wert eines Ökosystems hängt auch von Leistungen ab, für die kein Marktpreis existiert.",
+        "criteria": [
+          "Bereitstellung fachlich eingeordnet",
+          "Regulierung im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Stadt vergleicht Stadtwald und Holzplantage nur nach verkauftem Holz. Ergänze zwei Kriterien und benenne eine mögliche Doppelzählung.",
+        "hints": [
+          "Achte auf den Aspekt „Leistungen“.",
+          "Prüfe auch den Punkt „Messgrößen“."
+        ],
+        "model": "Vergleiche Kühlung und Erholungszugang. Ermittle etwa Hitzetage und Besucherzahlen. Vermiedene Hitzeschäden dürfen nicht zusätzlich zu einem bereits daraus ermittelten Kühlwert gezählt werden.",
+        "criteria": [
+          "Leistungen",
+          "Messgrößen",
+          "Doppelzählung"
+        ]
+      }
+    },
+    "figures": [
+      "b13-leistungen"
+    ]
+  },
+  {
+    "id": "b13-management",
+    "lb": 4,
+    "section": "4.2",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "title": "Lohnt sich die Renaturierung?",
+    "period": "B13 LB 4.2 · Anthropogene Einflüsse auf Ökosysteme und der Wert der Biodiversität",
+    "intro": "Wie erkennst du, ob eine wiederhergestellte Aue ihre Ziele erreicht?",
+    "paragraphs": [
+      "Vergleiche ein beeinträchtigtes Gebiet mit einer naturnahen Referenz. Vereinbare messbare Ziele etwa für den Wasserstand und das Vorkommen typischer Arten. Vergleiche Investitionen und entgangene Ernten mit vermiedenen Schäden über denselben Zeitraum. Monetarisierung macht einige Folgen vergleichbar, verdeckt aber leicht Eigenwert und Verteilung.",
+      "Renaturierung stellt Bedingungen wieder her. Prozessschutz erlaubt anschließend eigenständige Entwicklung, etwa natürliche Flussverlagerung. Manche Kulturlebensräume erfordern dagegen Pflege.",
+      "Vergleiche Zielwerte mit wiederholten Beobachtungen und einer unbehandelten Fläche. Passe Maßnahmen an, falls die erhoffte Wirkung ausbleibt."
+    ],
+    "example": "Im vereinfachten Zehnjahresmodell ohne Abzinsung kosten Maßnahmen 80 000 €, vermiedene Schäden betragen jährlich 9 000 €. Der Überschuss beträgt 10 000 € vor weiteren Folgen.",
+    "takeaway": "Ökosystemmanagement verbindet messbare Ziele und Abwägung mit wiederholter Kontrolle und Anpassung.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea"
+    ],
+    "quiz": {
+      "question": "Was gehört zur Erfolgskontrolle nach einer Renaturierung?",
+      "answer": "Zielgrößen wiederholt mit Referenzdaten vergleichen.",
+      "wrong": [
+        "Allein die Baukosten feststellen.",
+        "Nur die erste Beobachtung berücksichtigen."
+      ],
+      "explanation": "Ökosystemmanagement verbindet messbare Ziele und Abwägung mit wiederholter Kontrolle und Anpassung."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "Ausgangslage",
+        "Abwägung",
+        "Prozessschutz",
+        "Monitoring"
+      ],
+      "entries": [
+        {
+          "text": "Nach dem Eingriff wiederholt messen",
+          "target": 3,
+          "feedback": "Monitoring – Vergleiche Zielwerte mit wiederholten Beobachtungen und einer unbehandelten Fläche. Passe Maßnahmen an, falls die erhoffte Wirkung ausbleibt."
+        },
+        {
+          "text": "Natürliche Flussverlagerungen zulassen",
+          "target": 2,
+          "feedback": "Prozessschutz – Renaturierung stellt Bedingungen wieder her. Prozessschutz erlaubt anschließend eigenständige Entwicklung, etwa natürliche Flussverlagerung. Manche Kulturlebensräume erfordern dagegen Pflege."
+        },
+        {
+          "text": "Ernteausfälle und vermiedene Schäden vergleichen",
+          "target": 1,
+          "feedback": "Abwägung – Vergleiche Investitionen und entgangene Ernten mit vermiedenen Schäden über denselben Zeitraum. Monetarisierung macht einige Folgen vergleichbar, verdeckt aber leicht Eigenwert und Verteilung."
+        },
+        {
+          "text": "Referenzfläche vor dem Eingriff bestimmen",
+          "target": 0,
+          "feedback": "Ausgangslage – Vergleiche ein beeinträchtigtes Gebiet mit einer naturnahen Referenz. Vereinbare messbare Ziele etwa für den Wasserstand und das Vorkommen typischer Arten."
+        }
+      ],
+      "conclusion": "Ökosystemmanagement verbindet messbare Ziele und Abwägung mit wiederholter Kontrolle und Anpassung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wie erkennst du, ob eine wiederhergestellte Aue ihre Ziele erreicht? Nutze „Ausgangslage“ und „Abwägung“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "hints": [
+          "Beginne mit „Ausgangslage“. Referenzfläche vor dem Eingriff bestimmen",
+          "Welche Rolle spielt „Prozessschutz“ für deine Erklärung?"
+        ],
+        "model": "Vergleiche ein beeinträchtigtes Gebiet mit einer naturnahen Referenz. Vereinbare messbare Ziele etwa für den Wasserstand und das Vorkommen typischer Arten. Vergleiche Investitionen und entgangene Ernten mit vermiedenen Schäden über denselben Zeitraum. Monetarisierung macht einige Folgen vergleichbar, verdeckt aber leicht Eigenwert und Verteilung. Im vereinfachten Zehnjahresmodell ohne Abzinsung kosten Maßnahmen 80 000 €, vermiedene Schäden betragen jährlich 9 000 €. Der Überschuss beträgt 10 000 € vor weiteren Folgen. Ökosystemmanagement verbindet messbare Ziele und Abwägung mit wiederholter Kontrolle und Anpassung.",
+        "criteria": [
+          "Ausgangslage fachlich eingeordnet",
+          "Abwägung im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Projekt kostet einmal 60 000 € und spart jährlich 8 000 € Schäden, kostet aber 3 000 € Ertrag pro Jahr. Bewerte zehn Jahre ohne Abzinsung.",
+        "hints": [
+          "Achte auf den Aspekt „Jahreswert“.",
+          "Prüfe auch den Punkt „Saldo“."
+        ],
+        "model": "Der jährliche Nettovorteil beträgt 5 000 €. Nach zehn Jahren fehlen 10 000 € zum Ausgleich. Arten- und Prozessschutz können dennoch dafür sprechen, sofern die Lasten fair verteilt werden.",
+        "criteria": [
+          "Jahreswert",
+          "Saldo",
+          "Weitere Kriterien"
+        ]
+      }
+    },
+    "figures": [
+      "b13-management"
+    ],
+    "lab": "management"
+  },
+  {
+    "id": "b13-fussabdruck",
+    "lb": 4,
+    "section": "4.2",
+    "tracks": [
+      "eA"
+    ],
+    "title": "Was misst der ökologische Fußabdruck?",
+    "period": "B13 LB 4.2 · Anthropogene Einflüsse auf Ökosysteme und der Wert der Biodiversität",
+    "intro": "Warum kann dieselbe Flächenbilanz mit ganz unterschiedlichen Naturschäden einhergehen?",
+    "paragraphs": [
+      "Der ökologische Fußabdruck übersetzt Konsum und die rechnerische Bindung eines Teils der CO₂-Emissionen in biologisch produktive Fläche. Die Einheit ist der globale Hektar. Biokapazität beschreibt die verfügbare biologische Produktionsfähigkeit. Der Vergleich nutzt einheitlich gewichtete Flächen und denselben Zeitraum.",
+      "Übersteigt der Fußabdruck die eigene Biokapazität, besteht ein rechnerisches Defizit. Importe und Anreicherung von CO₂ können die Differenz mit erklären.",
+      "Der Indikator erfasst etwa lokale Artenverluste oder Giftwirkungen nur unvollständig. Eine anthropozentrische Sicht bewertet Nutzen für Menschen. Eigenwert der Natur braucht eigene Kriterien."
+    ],
+    "example": "Bei modellhaft 3 globalen Hektar Nachfrage und 2 verfügbarer Biokapazität pro Person beträgt das Defizit 1 globaler Hektar pro Person.",
+    "takeaway": "Der Fußabdruck bilanziert Flächenansprüche, ersetzt aber keine Bewertung von Artenverlust und Gerechtigkeit.",
+    "sourceIds": [
+      "lehrplan-ea"
+    ],
+    "quiz": {
+      "question": "Was vergleicht man mit dem ökologischen Fußabdruck, um ein Flächendefizit zu bestimmen?",
+      "answer": "Die Biokapazität in derselben Einheit.",
+      "wrong": [
+        "Nur das Einkommen.",
+        "Die lokale Artenzahl allein."
+      ],
+      "explanation": "Der Fußabdruck bilanziert Flächenansprüche, ersetzt aber keine Bewertung von Artenverlust und Gerechtigkeit."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "Nachfrage",
+        "Biokapazität",
+        "Defizit",
+        "Grenze"
+      ],
+      "entries": [
+        {
+          "text": "Regenerationsleistung produktiver Flächen",
+          "target": 1,
+          "feedback": "Biokapazität – Biokapazität beschreibt die verfügbare biologische Produktionsfähigkeit. Der Vergleich nutzt einheitlich gewichtete Flächen und denselben Zeitraum."
+        },
+        {
+          "text": "Anspruch übersteigt das Angebot",
+          "target": 2,
+          "feedback": "Defizit – Übersteigt der Fußabdruck die eigene Biokapazität, besteht ein rechnerisches Defizit. Importe und Anreicherung von CO₂ können die Differenz mit erklären."
+        },
+        {
+          "text": "Flächenanspruch des Konsums",
+          "target": 0,
+          "feedback": "Nachfrage – Der ökologische Fußabdruck übersetzt Konsum und die rechnerische Bindung eines Teils der CO₂-Emissionen in biologisch produktive Fläche. Die Einheit ist der globale Hektar."
+        },
+        {
+          "text": "Artenverlust bleibt in der Zahl verborgen",
+          "target": 3,
+          "feedback": "Grenze – Der Indikator erfasst etwa lokale Artenverluste oder Giftwirkungen nur unvollständig. Eine anthropozentrische Sicht bewertet Nutzen für Menschen. Eigenwert der Natur braucht eigene Kriterien."
+        }
+      ],
+      "conclusion": "Der Fußabdruck bilanziert Flächenansprüche, ersetzt aber keine Bewertung von Artenverlust und Gerechtigkeit."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Warum kann dieselbe Flächenbilanz mit ganz unterschiedlichen Naturschäden einhergehen? Nutze „Nachfrage“ und „Biokapazität“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "hints": [
+          "Beginne mit „Nachfrage“. Flächenanspruch des Konsums",
+          "Welche Rolle spielt „Defizit“ für deine Erklärung?"
+        ],
+        "model": "Der ökologische Fußabdruck übersetzt Konsum und die rechnerische Bindung eines Teils der CO₂-Emissionen in biologisch produktive Fläche. Die Einheit ist der globale Hektar. Biokapazität beschreibt die verfügbare biologische Produktionsfähigkeit. Der Vergleich nutzt einheitlich gewichtete Flächen und denselben Zeitraum. Bei modellhaft 3 globalen Hektar Nachfrage und 2 verfügbarer Biokapazität pro Person beträgt das Defizit 1 globaler Hektar pro Person. Der Fußabdruck bilanziert Flächenansprüche, ersetzt aber keine Bewertung von Artenverlust und Gerechtigkeit.",
+        "criteria": [
+          "Nachfrage fachlich eingeordnet",
+          "Biokapazität im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Zwei Produkte haben gleichen Fußabdruck, eines zerstört einen seltenen Lebensraum. Begründe eine Entscheidung mit zwei Wertperspektiven.",
+        "hints": [
+          "Achte auf den Aspekt „Kennzahlgrenze“.",
+          "Prüfe auch den Punkt „Nutzen“."
+        ],
+        "model": "Der Flächenindikator verdeckt lokale Unterschiede. Aus menschlicher Sicht können Erholungs- und Schutzfunktionen verloren gehen. Auch der Eigenwert seltener Arten spricht bei sonst gleichen Folgen für das andere Produkt.",
+        "criteria": [
+          "Kennzahlgrenze",
+          "Nutzen",
+          "Eigenwert"
+        ]
+      }
+    },
+    "figures": [
+      "b13-fussabdruck"
+    ]
+  },
+  {
+    "id": "b13-dilemma",
+    "lb": 4,
+    "section": "4.3",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "title": "Ein Zielkonflikt im Alltag",
+    "period": "B13 LB 4.3 · Ökologie der Biosphäre",
+    "intro": "Wie lässt sich eine klimafreundliche Klassenfahrt für alle zugänglich machen?",
+    "paragraphs": [
+      "Bei einer Klassenfahrt stehen Kosten, Reisezeit, Teilhabe und Klimaschutz in Spannung. Formuliere für jede Gruppe ein berechtigtes Anliegen. Physik beschreibt den Strahlungshaushalt, Klimaforschung modelliert Veränderungen und Biologie prüft Folgen für Arten. Vergleiche Emissionen pro Person für die gesamte Strecke bei plausibler Auslastung.",
+      "Eine anthropozentrische Sicht betrachtet menschlichen Nutzen. Ergänze den Eigenwert von Arten. Begründe, welche Grenze du bei Kosten oder Umweltfolgen nicht überschreiten willst.",
+      "Vergleiche eigenes Verhalten mit strukturellen Optionen wie Zuschüssen für klimafreundliche Fahrten. Prüfe, wie neue Informationen dein Urteil ändern würden."
+    ],
+    "example": "Eine Bahnfahrt kostet im Modell 20 € mehr pro Person. Bei 25 Personen fehlen 500 €. Ein Zuschuss in dieser Höhe kann Klimaschutz und gleiche Teilnahme verbinden.",
+    "takeaway": "Eine begründete Entscheidung macht sichtbar, wie überprüfte Folgen und persönliche Wertprioritäten zusammenwirken.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea"
+    ],
+    "quiz": {
+      "question": "Welche Aussage ist normativ?",
+      "answer": "Alle sollen unabhängig vom Einkommen mitfahren können.",
+      "wrong": [
+        "Das Ticket kostet 20 € mehr.",
+        "Die Gruppe umfasst 25 Personen."
+      ],
+      "explanation": "Eine begründete Entscheidung macht sichtbar, wie überprüfte Folgen und persönliche Wertprioritäten zusammenwirken."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "Beteiligte",
+        "Evidenz",
+        "Priorität",
+        "Handlung"
+      ],
+      "entries": [
+        {
+          "text": "Welches Ziel hat im Konflikt Vorrang?",
+          "target": 2,
+          "feedback": "Priorität – Eine anthropozentrische Sicht betrachtet menschlichen Nutzen. Ergänze den Eigenwert von Arten. Begründe, welche Grenze du bei Kosten oder Umweltfolgen nicht überschreiten willst."
+        },
+        {
+          "text": "Vergleich pro Person über die Gesamtstrecke",
+          "target": 1,
+          "feedback": "Evidenz – Physik beschreibt den Strahlungshaushalt, Klimaforschung modelliert Veränderungen und Biologie prüft Folgen für Arten. Vergleiche Emissionen pro Person für die gesamte Strecke bei plausibler Auslastung."
+        },
+        {
+          "text": "Gemeinsamen Zuschuss organisieren",
+          "target": 3,
+          "feedback": "Handlung – Vergleiche eigenes Verhalten mit strukturellen Optionen wie Zuschüssen für klimafreundliche Fahrten. Prüfe, wie neue Informationen dein Urteil ändern würden."
+        },
+        {
+          "text": "Familien und Schule haben verschiedene Interessen",
+          "target": 0,
+          "feedback": "Beteiligte – Bei einer Klassenfahrt stehen Kosten, Reisezeit, Teilhabe und Klimaschutz in Spannung. Formuliere für jede Gruppe ein berechtigtes Anliegen."
+        }
+      ],
+      "conclusion": "Eine begründete Entscheidung macht sichtbar, wie überprüfte Folgen und persönliche Wertprioritäten zusammenwirken."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wie lässt sich eine klimafreundliche Klassenfahrt für alle zugänglich machen? Nutze „Beteiligte“ und „Evidenz“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "hints": [
+          "Beginne mit „Beteiligte“. Familien und Schule haben verschiedene Interessen",
+          "Welche Rolle spielt „Priorität“ für deine Erklärung?"
+        ],
+        "model": "Bei einer Klassenfahrt stehen Kosten, Reisezeit, Teilhabe und Klimaschutz in Spannung. Formuliere für jede Gruppe ein berechtigtes Anliegen. Physik beschreibt den Strahlungshaushalt, Klimaforschung modelliert Veränderungen und Biologie prüft Folgen für Arten. Vergleiche Emissionen pro Person für die gesamte Strecke bei plausibler Auslastung. Eine Bahnfahrt kostet im Modell 20 € mehr pro Person. Bei 25 Personen fehlen 500 €. Ein Zuschuss in dieser Höhe kann Klimaschutz und gleiche Teilnahme verbinden. Eine begründete Entscheidung macht sichtbar, wie überprüfte Folgen und persönliche Wertprioritäten zusammenwirken.",
+        "criteria": [
+          "Beteiligte fachlich eingeordnet",
+          "Evidenz im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Ein günstiges Reiseziel ist nur per Flug erreichbar. Entwickle eine persönliche und eine schulische Alternative und nenne eine Grenze deines Urteils.",
+        "hints": [
+          "Achte auf den Aspekt „Werte“.",
+          "Prüfe auch den Punkt „Zwei Ebenen“."
+        ],
+        "model": "Ich gewichte Teilhabe und Klimaschutz hoch und wähle ein näheres Bahnziel. Die Schule kann Kosten solidarisch ausgleichen. Vor der Entscheidung prüfe ich Barrierefreiheit, Gesamtpreis und Emissionen der konkreten Verbindungen.",
+        "criteria": [
+          "Werte",
+          "Zwei Ebenen",
+          "Prüfbedingung"
+        ]
+      }
+    },
+    "figures": [
+      "b13-dilemma"
+    ]
+  },
+  {
+    "id": "b13-biome",
+    "lb": 4,
+    "section": "4.3",
+    "tracks": [
+      "eA"
+    ],
+    "title": "Wie hängen entfernte Biome zusammen?",
+    "period": "B13 LB 4.3 · Ökologie der Biosphäre",
+    "intro": "Wie können Waldverluste entfernte Lebensräume und ihre Arten verändern?",
+    "paragraphs": [
+      "Ein Biom umfasst großräumig ähnliche Ökosysteme. Ein Wald wirkt als CO₂-Senke, wenn er über den betrachteten Zeitraum mehr Kohlenstoff aufnimmt als abgibt. Evaporation und Transpiration liefern Wasserdampf, den Luftströmungen transportieren. Waldverlust kann Niederschläge in entfernten Regionen verändern und dort Arten unter Druck setzen.",
+      "Wie fehlende Nieten einer Konstruktion können Artenverluste Funktionen schrittweise schwächen. Nach Überschreiten einer Schwelle kann die Leistung stark fallen.",
+      "Ein alternatives Modell schreibt wenigen Arten entscheidende Rollen zu. Der Verlust anderer Arten könnte die betrachtete Funktion zunächst wenig verändern. Andere Funktionen können dennoch betroffen sein."
+    ],
+    "example": "Ein Modellwald bindet 12 und verliert 9 Kohlenstoffeinheiten pro Jahr. Steigt der Verlust nach Bränden auf 14, wird aus der Senke von 3 eine Quelle von 2 Einheiten.",
+    "takeaway": "Wassertransport und Kohlenstoffbilanz verbinden Biome, die Folgen von Artenverlust hängen von funktionellen Rollen ab.",
+    "sourceIds": [
+      "lehrplan-ea"
+    ],
+    "quiz": {
+      "question": "Wann ist ein Wald über ein Jahr eine Netto-Kohlenstoffsenke?",
+      "answer": "Die Aufnahme übersteigt alle Abgaben.",
+      "wrong": [
+        "Der Bestand enthält besonders alte Bäume.",
+        "Die Atmung übersteigt die Bindung."
+      ],
+      "explanation": "Wassertransport und Kohlenstoffbilanz verbinden Biome, die Folgen von Artenverlust hängen von funktionellen Rollen ab."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "Senke",
+        "Wasser",
+        "Nietenhypothese",
+        "Passagierhypothese"
+      ],
+      "entries": [
+        {
+          "text": "Viele kleine Funktionsverluste summieren sich",
+          "target": 2,
+          "feedback": "Nietenhypothese – Wie fehlende Nieten einer Konstruktion können Artenverluste Funktionen schrittweise schwächen. Nach Überschreiten einer Schwelle kann die Leistung stark fallen."
+        },
+        {
+          "text": "Wind verfrachtet verdunstete Feuchtigkeit",
+          "target": 1,
+          "feedback": "Wasser – Evaporation und Transpiration liefern Wasserdampf, den Luftströmungen transportieren. Waldverlust kann Niederschläge in entfernten Regionen verändern und dort Arten unter Druck setzen."
+        },
+        {
+          "text": "Mehr Kohlenstoffaufnahme als Abgabe",
+          "target": 0,
+          "feedback": "Senke – Ein Biom umfasst großräumig ähnliche Ökosysteme. Ein Wald wirkt als CO₂-Senke, wenn er über den betrachteten Zeitraum mehr Kohlenstoff aufnimmt als abgibt."
+        },
+        {
+          "text": "Wenige Schlüsselarten bestimmen die Leistung",
+          "target": 3,
+          "feedback": "Passagierhypothese – Ein alternatives Modell schreibt wenigen Arten entscheidende Rollen zu. Der Verlust anderer Arten könnte die betrachtete Funktion zunächst wenig verändern. Andere Funktionen können dennoch betroffen sein."
+        }
+      ],
+      "conclusion": "Wassertransport und Kohlenstoffbilanz verbinden Biome, die Folgen von Artenverlust hängen von funktionellen Rollen ab."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wie können Waldverluste entfernte Lebensräume und ihre Arten verändern? Nutze „Senke“ und „Wasser“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "hints": [
+          "Beginne mit „Senke“. Mehr Kohlenstoffaufnahme als Abgabe",
+          "Welche Rolle spielt „Nietenhypothese“ für deine Erklärung?"
+        ],
+        "model": "Ein Biom umfasst großräumig ähnliche Ökosysteme. Ein Wald wirkt als CO₂-Senke, wenn er über den betrachteten Zeitraum mehr Kohlenstoff aufnimmt als abgibt. Evaporation und Transpiration liefern Wasserdampf, den Luftströmungen transportieren. Waldverlust kann Niederschläge in entfernten Regionen verändern und dort Arten unter Druck setzen. Ein Modellwald bindet 12 und verliert 9 Kohlenstoffeinheiten pro Jahr. Steigt der Verlust nach Bränden auf 14, wird aus der Senke von 3 eine Quelle von 2 Einheiten. Wassertransport und Kohlenstoffbilanz verbinden Biome, die Folgen von Artenverlust hängen von funktionellen Rollen ab.",
+        "criteria": [
+          "Senke fachlich eingeordnet",
+          "Wasser im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Nach fünf Artenverlusten bleibt die Bestäubung stabil, beim sechsten bricht sie ein. Unterscheide zwei Erklärungen durch ein Gedankenexperiment.",
+        "hints": [
+          "Achte auf den Aspekt „Zwei Modelle“.",
+          "Prüfe auch den Punkt „Reihenfolge“."
+        ],
+        "model": "Eine Schlüsselart könnte zuletzt verschwunden sein oder eine Belastungsgrenze wurde erreicht. Variiere im Modell die Reihenfolge. Folgt der Einbruch stets derselben Art, stützt das ihre Schlüsselrolle.",
+        "criteria": [
+          "Zwei Modelle",
+          "Reihenfolge",
+          "Vorhersage"
+        ]
+      }
+    },
+    "figures": [
+      "b13-biome"
+    ]
+  },
+  {
+    "id": "b13-fernwirkung",
+    "lb": 4,
+    "section": "4.3",
+    "tracks": [
+      "eA"
+    ],
+    "title": "Von der Quelle bis ins Meer",
+    "period": "B13 LB 4.3 · Ökologie der Biosphäre",
+    "intro": "Wie kann ein lokaler Eingriff noch weit entfernt Folgen haben?",
+    "paragraphs": [
+      "Abrieb kann als kleine Kunststoffpartikel mit Regen in Flüsse und Meere gelangen. Strömungen verteilen die Partikel, Tiere können sie aufnehmen. Manche Umweltstoffe können an Hormonrezeptoren binden oder deren Wirkung verändern. Mögliche Folgen für Entwicklung und Fortpflanzung hängen von Stoff, Konzentration und Zeitpunkt ab.",
+      "Schiffsverkehr kann Arten etwa über Ballastwasser über große Entfernungen verfrachten. Nur ein Teil der gebietsfremden Arten etabliert sich und verursacht als invasive Art Schäden.",
+      "Abrieb vermeiden, Abwasser gezielt behandeln und Verschleppung begrenzen greifen an unterschiedlichen Stellen an. Beobachtungen entlang des Transportwegs prüfen die Wirkung."
+    ],
+    "example": "Nach Starkregen steigen Partikelzahlen unterhalb einer Stadt. Messungen oberhalb und an Zuflüssen helfen, lokale Einträge vom bereits mitgeführten Anteil zu trennen.",
+    "takeaway": "Für eine Fernwirkung brauchst du einen plausiblen Transportweg, eine Exposition und einen belegbaren Effekt.",
+    "sourceIds": [
+      "lehrplan-ea"
+    ],
+    "quiz": {
+      "question": "Was unterscheidet invasive von bloß gebietsfremden Arten?",
+      "answer": "Ihre Ausbreitung gefährdet die heimische biologische Vielfalt.",
+      "wrong": [
+        "Sie stammen immer von einem anderen Kontinent.",
+        "Sie kommen nur in Häfen vor."
+      ],
+      "explanation": "Für eine Fernwirkung brauchst du einen plausiblen Transportweg, eine Exposition und einen belegbaren Effekt."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "Mikroplastik",
+        "Hormonsystem",
+        "Invasion",
+        "Vorsorge"
+      ],
+      "entries": [
+        {
+          "text": "Eingeschleppte Art verdrängt heimische Arten",
+          "target": 2,
+          "feedback": "Invasion – Schiffsverkehr kann Arten etwa über Ballastwasser über große Entfernungen verfrachten. Nur ein Teil der gebietsfremden Arten etabliert sich und verursacht als invasive Art Schäden."
+        },
+        {
+          "text": "Ein Fremdstoff aktiviert einen Rezeptor",
+          "target": 1,
+          "feedback": "Hormonsystem – Manche Umweltstoffe können an Hormonrezeptoren binden oder deren Wirkung verändern. Mögliche Folgen für Entwicklung und Fortpflanzung hängen von Stoff, Konzentration und Zeitpunkt ab."
+        },
+        {
+          "text": "Einträge und Verschleppung an der Quelle mindern",
+          "target": 3,
+          "feedback": "Vorsorge – Abrieb vermeiden, Abwasser gezielt behandeln und Verschleppung begrenzen greifen an unterschiedlichen Stellen an. Beobachtungen entlang des Transportwegs prüfen die Wirkung."
+        },
+        {
+          "text": "Abrieb gelangt über Flüsse ins Meer",
+          "target": 0,
+          "feedback": "Mikroplastik – Abrieb kann als kleine Kunststoffpartikel mit Regen in Flüsse und Meere gelangen. Strömungen verteilen die Partikel, Tiere können sie aufnehmen."
+        }
+      ],
+      "conclusion": "Für eine Fernwirkung brauchst du einen plausiblen Transportweg, eine Exposition und einen belegbaren Effekt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wie kann ein lokaler Eingriff noch weit entfernt Folgen haben? Nutze „Mikroplastik“ und „Hormonsystem“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "hints": [
+          "Beginne mit „Mikroplastik“. Abrieb gelangt über Flüsse ins Meer",
+          "Welche Rolle spielt „Invasion“ für deine Erklärung?"
+        ],
+        "model": "Abrieb kann als kleine Kunststoffpartikel mit Regen in Flüsse und Meere gelangen. Strömungen verteilen die Partikel, Tiere können sie aufnehmen. Manche Umweltstoffe können an Hormonrezeptoren binden oder deren Wirkung verändern. Mögliche Folgen für Entwicklung und Fortpflanzung hängen von Stoff, Konzentration und Zeitpunkt ab. Nach Starkregen steigen Partikelzahlen unterhalb einer Stadt. Messungen oberhalb und an Zuflüssen helfen, lokale Einträge vom bereits mitgeführten Anteil zu trennen. Für eine Fernwirkung brauchst du einen plausiblen Transportweg, eine Exposition und einen belegbaren Effekt.",
+        "criteria": [
+          "Mikroplastik fachlich eingeordnet",
+          "Hormonsystem im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "In einem Hafen treten eine neue Muschelart und weniger heimische Muscheln auf. Entwickle eine Hypothese und eine Prüfung gegen eine Alternative.",
+        "hints": [
+          "Achte auf den Aspekt „Konkurrenz“.",
+          "Prüfe auch den Punkt „Vergleich“."
+        ],
+        "model": "Die neue Art könnte um Platz konkurrieren. Vergleiche ähnlich belastete Häfen mit und ohne sie über mehrere Jahre. Erfasse auch Wasserqualität, um eine gemeinsame Umweltursache zu prüfen.",
+        "criteria": [
+          "Konkurrenz",
+          "Vergleich",
+          "Alternativer Faktor"
+        ]
+      }
+    },
+    "figures": [
+      "b13-fernwirkung"
+    ]
+  }
+]

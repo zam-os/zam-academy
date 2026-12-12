@@ -1,0 +1,786 @@
+[
+  {
+    "id": "b13-neuron",
+    "lb": 2,
+    "section": "2",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "title": "Die Nervenzelle als Signalweg",
+    "period": "B13 LB 2 · Neuronale Informationsverarbeitung",
+    "intro": "Wie gelangt eine Information von vielen Kontaktstellen bis zu einem weit entfernten Muskel?",
+    "paragraphs": [
+      "Am verzweigten Dendritenbaum einer typischen Nervenzelle liegen viele Kontakte. Lokale Spannungsänderungen breiten sich zum Zellkörper aus. Der Zellkörper enthält den Kern und Organellen für den Stoffwechsel. Hier laufen viele Signale zusammen.",
+      "Am Übergang vom Axonhügel zum Axon sitzen besonders viele spannungsgesteuerte Natriumkanäle. Erreicht die Spannung die Schwelle, entsteht ein Aktionspotential.",
+      "Der lange Fortsatz leitet Aktionspotentiale zu Endknöpfchen. Dort wird an chemischen Synapsen Transmitter freigesetzt."
+    ],
+    "example": "Ein Motoneuron im Rückenmark erreicht über sein langes Axon einen Fußmuskel. Seine zahlreichen kurzen Dendriten empfangen Signale anderer Nervenzellen.",
+    "takeaway": "Am Initialsegment entscheidet die lokale Spannung darüber, ob das Axon ein Signal weiterleitet.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea"
+    ],
+    "quiz": {
+      "question": "Wo entsteht bei einem typischen Motoneuron das Aktionspotential zuerst?",
+      "answer": "Am Initialsegment.",
+      "wrong": [
+        "Im Zellkern.",
+        "Im synaptischen Spalt."
+      ],
+      "explanation": "Am Initialsegment entscheidet die lokale Spannung darüber, ob das Axon ein Signal weiterleitet."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "Dendriten",
+        "Soma",
+        "Initialsegment",
+        "Axon"
+      ],
+      "entries": [
+        {
+          "text": "Lange Verbindung zu den Endknöpfchen",
+          "target": 3,
+          "feedback": "Axon – Der lange Fortsatz leitet Aktionspotentiale zu Endknöpfchen. Dort wird an chemischen Synapsen Transmitter freigesetzt."
+        },
+        {
+          "text": "Hohe Dichte an Na⁺-Kanälen am Beginn der Leitung",
+          "target": 2,
+          "feedback": "Initialsegment – Am Übergang vom Axonhügel zum Axon sitzen besonders viele spannungsgesteuerte Natriumkanäle. Erreicht die Spannung die Schwelle, entsteht ein Aktionspotential."
+        },
+        {
+          "text": "Verzweigte Empfangsfortsätze",
+          "target": 0,
+          "feedback": "Dendriten – Am verzweigten Dendritenbaum einer typischen Nervenzelle liegen viele Kontakte. Lokale Spannungsänderungen breiten sich zum Zellkörper aus."
+        },
+        {
+          "text": "Kern und Organellen versorgen das Neuron",
+          "target": 1,
+          "feedback": "Soma – Der Zellkörper enthält den Kern und Organellen für den Stoffwechsel. Hier laufen viele Signale zusammen."
+        }
+      ],
+      "conclusion": "Am Initialsegment entscheidet die lokale Spannung darüber, ob das Axon ein Signal weiterleitet."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wie gelangt eine Information von vielen Kontaktstellen bis zu einem weit entfernten Muskel? Nutze „Dendriten“ und „Soma“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "hints": [
+          "Beginne mit „Dendriten“. Verzweigte Empfangsfortsätze",
+          "Welche Rolle spielt „Initialsegment“ für deine Erklärung?"
+        ],
+        "model": "Am verzweigten Dendritenbaum einer typischen Nervenzelle liegen viele Kontakte. Lokale Spannungsänderungen breiten sich zum Zellkörper aus. Der Zellkörper enthält den Kern und Organellen für den Stoffwechsel. Hier laufen viele Signale zusammen. Ein Motoneuron im Rückenmark erreicht über sein langes Axon einen Fußmuskel. Seine zahlreichen kurzen Dendriten empfangen Signale anderer Nervenzellen. Am Initialsegment entscheidet die lokale Spannung darüber, ob das Axon ein Signal weiterleitet.",
+        "criteria": [
+          "Dendriten fachlich eingeordnet",
+          "Soma im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Skizziere ein Motoneuron und begründe, warum eine intakte Eingangsseite allein keine Muskelantwort garantiert.",
+        "hints": [
+          "Achte auf den Aspekt „Beschriftete Richtung“.",
+          "Prüfe auch den Punkt „Schwelle“."
+        ],
+        "model": "Dendriten → Soma → Initialsegment → Axon → Endknöpfchen. Ein Eingang kann unter der Schwelle bleiben. Auch bei Auslösung verhindert eine Leitungsunterbrechung, dass das Signal den Muskel erreicht.",
+        "criteria": [
+          "Beschriftete Richtung",
+          "Schwelle",
+          "Leitungsweg"
+        ]
+      }
+    },
+    "figures": [
+      "b13-neuron"
+    ]
+  },
+  {
+    "id": "b13-membran",
+    "lb": 2,
+    "section": "2",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "title": "Welche Stoffe passieren die Biomembran?",
+    "period": "B13 LB 2 · Neuronale Informationsverarbeitung",
+    "intro": "Warum brauchen Sauerstoff und Natriumionen unterschiedliche Wege in die Zelle?",
+    "paragraphs": [
+      "Im Flüssig-Mosaik-Modell richten Phospholipide ihre hydrophilen Köpfe zum Wasser und ihre unpolaren Schwänze zueinander. Viele eingebettete Proteine bewegen sich seitlich. Kleine unpolare Moleküle wie Sauerstoff diffundieren frei durch die Lipidschicht. Der Nettofluss folgt dem Konzentrationsgefälle.",
+      "Ionen benötigen passende Proteine. Durch offene Kanäle folgen sie passiv ihrem elektrochemischen Gefälle, das Konzentration und elektrische Kräfte umfasst.",
+      "Carrier ändern ihre Form. Manche erleichtern passive Diffusion, andere transportieren gekoppelt an eine Energiequelle auch gegen ein Gefälle."
+    ],
+    "example": "Ein künstliches Bläschen lässt Sauerstoff durch, hält Natriumionen aber weitgehend zurück. Mit einem offenen Natriumkanal wird die Membran selektiv für diese Ionen durchlässig.",
+    "takeaway": "Die Richtung relativ zum elektrochemischen Gefälle unterscheidet passiven von energiegetriebenem Transport.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea"
+    ],
+    "quiz": {
+      "question": "Was kennzeichnet aktiv angetriebenen Ionentransport?",
+      "answer": "Er kann gegen das elektrochemische Gefälle erfolgen.",
+      "wrong": [
+        "Er verläuft immer durch offene Poren.",
+        "Er erfordert nur eine dünne Lipidschicht."
+      ],
+      "explanation": "Die Richtung relativ zum elektrochemischen Gefälle unterscheidet passiven von energiegetriebenem Transport."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "Lipide",
+        "Diffusion",
+        "Kanal",
+        "Pumpe"
+      ],
+      "entries": [
+        {
+          "text": "Geladene Teilchen passieren eine offene Pore",
+          "target": 2,
+          "feedback": "Kanal – Ionen benötigen passende Proteine. Durch offene Kanäle folgen sie passiv ihrem elektrochemischen Gefälle, das Konzentration und elektrische Kräfte umfasst."
+        },
+        {
+          "text": "ATP treibt die Anreicherung gegen ein Gefälle",
+          "target": 3,
+          "feedback": "Pumpe – Carrier ändern ihre Form. Manche erleichtern passive Diffusion, andere transportieren gekoppelt an eine Energiequelle auch gegen ein Gefälle."
+        },
+        {
+          "text": "Sauerstoff passiert die Schicht ohne Protein",
+          "target": 1,
+          "feedback": "Diffusion – Kleine unpolare Moleküle wie Sauerstoff diffundieren frei durch die Lipidschicht. Der Nettofluss folgt dem Konzentrationsgefälle."
+        },
+        {
+          "text": "Polare Köpfe zeigen zum Wasser",
+          "target": 0,
+          "feedback": "Lipide – Im Flüssig-Mosaik-Modell richten Phospholipide ihre hydrophilen Köpfe zum Wasser und ihre unpolaren Schwänze zueinander. Viele eingebettete Proteine bewegen sich seitlich."
+        }
+      ],
+      "conclusion": "Die Richtung relativ zum elektrochemischen Gefälle unterscheidet passiven von energiegetriebenem Transport."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Warum brauchen Sauerstoff und Natriumionen unterschiedliche Wege in die Zelle? Nutze „Lipide“ und „Diffusion“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "hints": [
+          "Beginne mit „Lipide“. Polare Köpfe zeigen zum Wasser",
+          "Welche Rolle spielt „Kanal“ für deine Erklärung?"
+        ],
+        "model": "Im Flüssig-Mosaik-Modell richten Phospholipide ihre hydrophilen Köpfe zum Wasser und ihre unpolaren Schwänze zueinander. Viele eingebettete Proteine bewegen sich seitlich. Kleine unpolare Moleküle wie Sauerstoff diffundieren frei durch die Lipidschicht. Der Nettofluss folgt dem Konzentrationsgefälle. Ein künstliches Bläschen lässt Sauerstoff durch, hält Natriumionen aber weitgehend zurück. Mit einem offenen Natriumkanal wird die Membran selektiv für diese Ionen durchlässig. Die Richtung relativ zum elektrochemischen Gefälle unterscheidet passiven von energiegetriebenem Transport.",
+        "criteria": [
+          "Lipide fachlich eingeordnet",
+          "Diffusion im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Transportprotein bindet Zucker und ändert seine Form. Belegt das aktiven Transport? Nenne einen aussagekräftigeren Befund.",
+        "hints": [
+          "Achte auf den Aspekt „Carrier“.",
+          "Prüfe auch den Punkt „Richtung“."
+        ],
+        "model": "Auch passive Carrier ändern ihre Form. Prüfe bei ungeladenem Zucker die Richtung des Nettoflusses. Eine energieabhängige Anreicherung gegen das Konzentrationsgefälle spricht für aktiven Transport.",
+        "criteria": [
+          "Carrier",
+          "Richtung",
+          "Energie"
+        ]
+      }
+    },
+    "figures": [
+      "b13-membran"
+    ]
+  },
+  {
+    "id": "b13-ruhe",
+    "lb": 2,
+    "section": "2",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "title": "Warum ist das Zellinnere relativ negativ?",
+    "period": "B13 LB 2 · Neuronale Informationsverarbeitung",
+    "intro": "Wie entsteht eine Spannung, obwohl die Lösungen auf beiden Seiten nahezu neutral sind?",
+    "paragraphs": [
+      "Modellwerte in mmol/l innen und außen sind für K⁺ 140 und 5, für Na⁺ 15 und 145. Beide Lösungen sind insgesamt nahezu elektrisch neutral. In Ruhe ist die Membran vor allem für K⁺ durchlässig. K⁺ diffundiert zunächst nach außen, während große negative Teilchen innen bleiben.",
+      "Schon wenige getrennte Ladungen erzeugen eine elektrische Gegenkraft. Eine Innenelektrode misst gegenüber außen etwa −70 mV, auch weil etwas Na⁺ einströmt.",
+      "Pro ATP transportiert die Pumpe drei Na⁺ hinaus und zwei K⁺ hinein. Sie gleicht über längere Zeit Leckströme aus und wirkt selbst leicht elektrogen."
+    ],
+    "example": "Steigt außen K⁺ von 5 auf 10 mmol/l, nimmt die treibende Konzentrationsdifferenz ab. Bei sonst gleicher Leitfähigkeit wird das Ruhepotential meist weniger negativ.",
+    "takeaway": "Kaliumleitfähigkeit prägt den Ruhewert, aktive Pumpen erhalten die dafür nötigen Konzentrationsunterschiede.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea"
+    ],
+    "quiz": {
+      "question": "Was hält die Ionengradienten einer Nervenzelle langfristig aufrecht?",
+      "answer": "Die ATP-abhängige Natrium-Kalium-Pumpe.",
+      "wrong": [
+        "Allein die offenen Kaliumkanäle.",
+        "Die Messung der Spannung."
+      ],
+      "explanation": "Die ATP-Spaltung liefert der Pumpe Energie, um Na⁺ und K⁺ gegen ihre Gradienten zurückzutransportieren."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "Verteilung",
+        "Leckkanal",
+        "Spannung",
+        "Na⁺/K⁺-Pumpe"
+      ],
+      "entries": [
+        {
+          "text": "Offener passiver Weg für Kalium",
+          "target": 1,
+          "feedback": "Leckkanal – In Ruhe ist die Membran vor allem für K⁺ durchlässig. K⁺ diffundiert zunächst nach außen, während große negative Teilchen innen bleiben."
+        },
+        {
+          "text": "Pro Zyklus wird ein ATP eingesetzt",
+          "target": 3,
+          "feedback": "Na⁺/K⁺-Pumpe – Pro ATP transportiert die Pumpe drei Na⁺ hinaus und zwei K⁺ hinein. Sie gleicht über längere Zeit Leckströme aus und wirkt selbst leicht elektrogen."
+        },
+        {
+          "text": "Elektrische Anziehung bremst den Ausstrom",
+          "target": 2,
+          "feedback": "Spannung – Schon wenige getrennte Ladungen erzeugen eine elektrische Gegenkraft. Eine Innenelektrode misst gegenüber außen etwa −70 mV, auch weil etwas Na⁺ einströmt."
+        },
+        {
+          "text": "Innen viel Kalium, außen viel Natrium",
+          "target": 0,
+          "feedback": "Verteilung – Modellwerte in mmol/l innen und außen sind für K⁺ 140 und 5, für Na⁺ 15 und 145. Beide Lösungen sind insgesamt nahezu elektrisch neutral."
+        }
+      ],
+      "conclusion": "Kaliumleitfähigkeit prägt den Ruhewert, aktive Pumpen erhalten die dafür nötigen Konzentrationsunterschiede."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wie entsteht eine Spannung, obwohl die Lösungen auf beiden Seiten nahezu neutral sind? Nutze „Verteilung“ und „Leckkanal“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "hints": [
+          "Beginne mit „Verteilung“. Innen viel Kalium, außen viel Natrium",
+          "Welche Rolle spielt „Spannung“ für deine Erklärung?"
+        ],
+        "model": "Modellwerte in mmol/l innen und außen sind für K⁺ 140 und 5, für Na⁺ 15 und 145. Beide Lösungen sind insgesamt nahezu elektrisch neutral. In Ruhe ist die Membran vor allem für K⁺ durchlässig. K⁺ diffundiert zunächst nach außen, während große negative Teilchen innen bleiben. Steigt außen K⁺ von 5 auf 10 mmol/l, nimmt die treibende Konzentrationsdifferenz ab. Bei sonst gleicher Leitfähigkeit wird das Ruhepotential meist weniger negativ. Kaliumleitfähigkeit prägt den Ruhewert, aktive Pumpen erhalten die dafür nötigen Konzentrationsunterschiede.",
+        "criteria": [
+          "Verteilung fachlich eingeordnet",
+          "Leckkanal im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Bei Energiemangel fällt die Pumpe aus. Warum geht die Spannung nicht sofort auf null und was passiert langfristig?",
+        "hints": [
+          "Achte auf den Aspekt „Vorräte“.",
+          "Prüfe auch den Punkt „Leckströme“."
+        ],
+        "model": "Die Konzentrationsunterschiede bestehen zunächst weiter. Passive Leckströme bauen sie nach und nach ab. Ohne aktiven Rücktransport verliert die Zelle ihr normales Ruhepotential.",
+        "criteria": [
+          "Vorräte",
+          "Leckströme",
+          "Langzeitfolge"
+        ]
+      }
+    },
+    "figures": [
+      "b13-ruhe"
+    ],
+    "lab": "ruhe"
+  },
+  {
+    "id": "b13-impuls",
+    "lb": 2,
+    "section": "2",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "title": "Das Aktionspotential lesen",
+    "period": "B13 LB 2 · Neuronale Informationsverarbeitung",
+    "intro": "Warum kann ein zweiter Reiz direkt nach dem ersten wirkungslos bleiben?",
+    "paragraphs": [
+      "Bei ausreichender Depolarisation öffnen sich spannungsgesteuerte Na⁺-Kanäle. Einströmendes Na⁺ macht die Innenseite positiver und öffnet weitere Kanäle. Na⁺-Kanäle inaktivieren schnell. Verzögert offene K⁺-Kanäle lassen K⁺ austreten und repolarisieren die Membran.",
+      "Weil K⁺-Kanäle langsam schließen, wird das Potential vorübergehend negativer als in Ruhe. In der absoluten Refraktärphase verhindern inaktivierte Na⁺-Kanäle einen neuen Impuls.",
+      "Wenn wieder genügend Na⁺-Kanäle verfügbar sind, kann zunächst ein stärkerer Reiz auslösen. Danach genügt wieder der übliche Schwellenreiz."
+    ],
+    "example": "Eine Modellkurve zeigt −70, −55, +30, −80 und wieder −70 mV. Vom Schwellenwert −55 mV bis zum Gipfel nimmt die Spannung um 85 mV zu.",
+    "takeaway": "Auf den schnellen Natriumeinstrom folgt eine verzögerte Repolarisation durch Kaliumausstrom.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea"
+    ],
+    "quiz": {
+      "question": "Welcher Ionenstrom bewirkt den steilen Anstieg des neuronalen Aktionspotentials?",
+      "answer": "Na⁺ strömt durch spannungsgesteuerte Kanäle ein.",
+      "wrong": [
+        "K⁺ strömt durch Leckkanäle aus.",
+        "Die Pumpe transportiert Na⁺ hinaus."
+      ],
+      "explanation": "Na⁺ strömt entlang seines elektrochemischen Gefälles in die Zelle. Der Zustrom positiver Ladung treibt die Depolarisation weiter an."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "Schwelle",
+        "Gipfel",
+        "Nachpotential",
+        "Erholung"
+      ],
+      "entries": [
+        {
+          "text": "Erneute Auslösung zunächst nur mit stärkerem Reiz",
+          "target": 3,
+          "feedback": "Erholung – Wenn wieder genügend Na⁺-Kanäle verfügbar sind, kann zunächst ein stärkerer Reiz auslösen. Danach genügt wieder der übliche Schwellenreiz."
+        },
+        {
+          "text": "Der Aufstrich endet, die Spannung beginnt zu fallen",
+          "target": 1,
+          "feedback": "Gipfel – Na⁺-Kanäle inaktivieren schnell. Verzögert offene K⁺-Kanäle lassen K⁺ austreten und repolarisieren die Membran."
+        },
+        {
+          "text": "Kurzzeitig negativer als in Ruhe",
+          "target": 2,
+          "feedback": "Nachpotential – Weil K⁺-Kanäle langsam schließen, wird das Potential vorübergehend negativer als in Ruhe. In der absoluten Refraktärphase verhindern inaktivierte Na⁺-Kanäle einen neuen Impuls."
+        },
+        {
+          "text": "Na⁺-Einstrom öffnet weitere Kanäle",
+          "target": 0,
+          "feedback": "Schwelle – Bei ausreichender Depolarisation öffnen sich spannungsgesteuerte Na⁺-Kanäle. Einströmendes Na⁺ macht die Innenseite positiver und öffnet weitere Kanäle."
+        }
+      ],
+      "conclusion": "Auf den schnellen Natriumeinstrom folgt eine verzögerte Repolarisation durch Kaliumausstrom."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Warum kann ein zweiter Reiz direkt nach dem ersten wirkungslos bleiben? Nutze „Schwelle“ und „Gipfel“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "hints": [
+          "Beginne mit „Schwelle“. Na⁺-Einstrom öffnet weitere Kanäle",
+          "Welche Rolle spielt „Nachpotential“ für deine Erklärung?"
+        ],
+        "model": "Bei ausreichender Depolarisation öffnen sich spannungsgesteuerte Na⁺-Kanäle. Einströmendes Na⁺ macht die Innenseite positiver und öffnet weitere Kanäle. Na⁺-Kanäle inaktivieren schnell. Verzögert offene K⁺-Kanäle lassen K⁺ austreten und repolarisieren die Membran. Eine Modellkurve zeigt −70, −55, +30, −80 und wieder −70 mV. Vom Schwellenwert −55 mV bis zum Gipfel nimmt die Spannung um 85 mV zu. Auf den schnellen Natriumeinstrom folgt eine verzögerte Repolarisation durch Kaliumausstrom.",
+        "criteria": [
+          "Schwelle fachlich eingeordnet",
+          "Gipfel im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "In einer Kurve fehlt die Unterschwingung, der Anstieg ist normal. Entwickle eine Hypothese und eine prüfbare Vorhersage.",
+        "hints": [
+          "Achte auf den Aspekt „Anstieg deuten“.",
+          "Prüfe auch den Punkt „Hypothese“."
+        ],
+        "model": "Ein normaler Anstieg spricht für intakten Na⁺-Einstrom. K⁺-Kanäle könnten früher schließen. Dann müsste der erhöhte K⁺-Strom nach der Spitze kürzer anhalten.",
+        "criteria": [
+          "Anstieg deuten",
+          "Hypothese",
+          "Messprognose"
+        ]
+      }
+    },
+    "figures": [
+      "b13-impuls"
+    ],
+    "lab": "impuls"
+  },
+  {
+    "id": "b13-code",
+    "lb": 2,
+    "section": "2",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "title": "Wie werden Reizstärke und Dauer codiert?",
+    "period": "B13 LB 2 · Neuronale Informationsverarbeitung",
+    "intro": "Weshalb sagt die Gesamtzahl der Impulse allein wenig über die Reizstärke aus?",
+    "paragraphs": [
+      "Am selben gesunden Axon löst ein überschwelliger Reiz unter vergleichbaren Bedingungen einen vollständigen Impuls aus. Mehr Reizstärke vergrößert ihn kaum. Bei einem stärker erregten Neuron verkürzen sich häufig die Abstände der Impulse. Ihre Anzahl pro Sekunde gibt die Frequenz in Hertz an.",
+      "Bei wenig adaptierenden Rezeptoren kann die Länge einer Impulsfolge die Reizdauer abbilden. Andere reagieren vor allem auf Änderungen.",
+      "Die absolute Refraktärzeit begrenzt die höchste Frequenz. Deshalb kann die Impulszahl bei sehr starken Reizen ein Plateau erreichen."
+    ],
+    "example": "8 Impulse in 0,2 s entsprechen 40 Hz. 12 Impulse in 0,4 s ergeben trotz höherer Anzahl nur 30 Hz.",
+    "takeaway": "Vergleiche Impulszahlen in gleich langen Zeitfenstern und unterscheide Frequenz von Gesamtdauer.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea"
+    ],
+    "quiz": {
+      "question": "Welche Größe nimmt bei stärkerem Dauerreiz am selben wenig adaptierenden Axon typischerweise zu?",
+      "answer": "Die Impulsfrequenz.",
+      "wrong": [
+        "Die Höhe jedes Impulses.",
+        "Die absolute Refraktärzeit jedes Impulses."
+      ],
+      "explanation": "Vergleiche Impulszahlen in gleich langen Zeitfenstern und unterscheide Frequenz von Gesamtdauer."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "Amplitude",
+        "Frequenz",
+        "Dauer",
+        "Grenze"
+      ],
+      "entries": [
+        {
+          "text": "Zeitspanne der gesamten Serie",
+          "target": 2,
+          "feedback": "Dauer – Bei wenig adaptierenden Rezeptoren kann die Länge einer Impulsfolge die Reizdauer abbilden. Andere reagieren vor allem auf Änderungen."
+        },
+        {
+          "text": "Mindestpause durch inaktivierte Kanäle",
+          "target": 3,
+          "feedback": "Grenze – Die absolute Refraktärzeit begrenzt die höchste Frequenz. Deshalb kann die Impulszahl bei sehr starken Reizen ein Plateau erreichen."
+        },
+        {
+          "text": "Anzahl je Sekunde",
+          "target": 1,
+          "feedback": "Frequenz – Bei einem stärker erregten Neuron verkürzen sich häufig die Abstände der Impulse. Ihre Anzahl pro Sekunde gibt die Frequenz in Hertz an."
+        },
+        {
+          "text": "Höhe einer einzelnen Spitze",
+          "target": 0,
+          "feedback": "Amplitude – Am selben gesunden Axon löst ein überschwelliger Reiz unter vergleichbaren Bedingungen einen vollständigen Impuls aus. Mehr Reizstärke vergrößert ihn kaum."
+        }
+      ],
+      "conclusion": "Vergleiche Impulszahlen in gleich langen Zeitfenstern und unterscheide Frequenz von Gesamtdauer."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Weshalb sagt die Gesamtzahl der Impulse allein wenig über die Reizstärke aus? Nutze „Amplitude“ und „Frequenz“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "hints": [
+          "Beginne mit „Amplitude“. Höhe einer einzelnen Spitze",
+          "Welche Rolle spielt „Dauer“ für deine Erklärung?"
+        ],
+        "model": "Am selben gesunden Axon löst ein überschwelliger Reiz unter vergleichbaren Bedingungen einen vollständigen Impuls aus. Mehr Reizstärke vergrößert ihn kaum. Bei einem stärker erregten Neuron verkürzen sich häufig die Abstände der Impulse. Ihre Anzahl pro Sekunde gibt die Frequenz in Hertz an. 8 Impulse in 0,2 s entsprechen 40 Hz. 12 Impulse in 0,4 s ergeben trotz höherer Anzahl nur 30 Hz. Vergleiche Impulszahlen in gleich langen Zeitfenstern und unterscheide Frequenz von Gesamtdauer.",
+        "criteria": [
+          "Amplitude fachlich eingeordnet",
+          "Frequenz im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "A liefert 20 Impulse in 0,5 s, B liefert 40 in 1 s. Beurteile die Behauptung, B sei doppelt so stark.",
+        "hints": [
+          "Achte auf den Aspekt „Beide Frequenzen“.",
+          "Prüfe auch den Punkt „Dauer“."
+        ],
+        "model": "Beide Mittelwerte betragen 40 Hz. B hält doppelt so lange an. Bei gleicher Codierung fehlt ein Hinweis auf doppelte Stärke, über den zeitlichen Verlauf sagen Mittelwerte wenig.",
+        "criteria": [
+          "Beide Frequenzen",
+          "Dauer",
+          "Aussagegrenze"
+        ]
+      }
+    },
+    "figures": [
+      "b13-code"
+    ],
+    "lab": "code"
+  },
+  {
+    "id": "b13-leitung",
+    "lb": 2,
+    "section": "2",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "title": "Springt die Erregung wirklich?",
+    "period": "B13 LB 2 · Neuronale Informationsverarbeitung",
+    "intro": "Warum leiten auch dünne Fasern mit isolierten Abschnitten schnell?",
+    "paragraphs": [
+      "Lokale Ströme depolarisieren jeweils den nächsten Membranabschnitt. Bei nicht myelinisierten Axonen entsteht dort erneut ein Aktionspotential. Gliazellen umwickeln Axonabschnitte. Der hohe Membranwiderstand verringert Stromverluste, die geringe Kapazität beschleunigt die Spannungsänderung.",
+      "Zwischen den Hüllen liegen Ranvier-Schnürringe mit vielen Na⁺-Kanälen. Strom breitet sich dazwischen passiv aus. Die aktive Neubildung erfolgt saltatorisch an den Ringen.",
+      "Myelin kostet Material, spart aber bei hoher Geschwindigkeit Platz und Pumpenarbeit. Manche Wirbellose erreichen schnelle Leitung stattdessen mit dicken Riesenaxonen."
+    ],
+    "example": "Für 1 m benötigt ein Signal bei 2 m/s eine halbe Sekunde, bei 50 m/s nur 20 ms. Die Myelinhülle erlaubt hohe Geschwindigkeiten auch bei dünnen Fasern.",
+    "takeaway": "Unter Myelin breitet sich Strom passiv aus, an den Schnürringen wird die Erregung aktiv erneuert.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea"
+    ],
+    "quiz": {
+      "question": "Wo wird der Impuls bei saltatorischer Leitung regelmäßig erneuert?",
+      "answer": "An den Ranvier-Schnürringen.",
+      "wrong": [
+        "In jeder Lage der Myelinhülle.",
+        "Ausschließlich im Zellkörper."
+      ],
+      "explanation": "Unter Myelin breitet sich Strom passiv aus, an den Schnürringen wird die Erregung aktiv erneuert."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "Kontinuierlich",
+        "Myelin",
+        "Schnürring",
+        "Aufwand"
+      ],
+      "entries": [
+        {
+          "text": "Lücke mit vielen Natriumkanälen",
+          "target": 2,
+          "feedback": "Schnürring – Zwischen den Hüllen liegen Ranvier-Schnürringe mit vielen Na⁺-Kanälen. Strom breitet sich dazwischen passiv aus. Die aktive Neubildung erfolgt saltatorisch an den Ringen."
+        },
+        {
+          "text": "Materialbedarf gegen Pumpenarbeit abwägen",
+          "target": 3,
+          "feedback": "Aufwand – Myelin kostet Material, spart aber bei hoher Geschwindigkeit Platz und Pumpenarbeit. Manche Wirbellose erreichen schnelle Leitung stattdessen mit dicken Riesenaxonen."
+        },
+        {
+          "text": "Gliazellmembranen verringern Leckströme",
+          "target": 1,
+          "feedback": "Myelin – Gliazellen umwickeln Axonabschnitte. Der hohe Membranwiderstand verringert Stromverluste, die geringe Kapazität beschleunigt die Spannungsänderung."
+        },
+        {
+          "text": "Jeder benachbarte Abschnitt wird aktiv",
+          "target": 0,
+          "feedback": "Kontinuierlich – Lokale Ströme depolarisieren jeweils den nächsten Membranabschnitt. Bei nicht myelinisierten Axonen entsteht dort erneut ein Aktionspotential."
+        }
+      ],
+      "conclusion": "Unter Myelin breitet sich Strom passiv aus, an den Schnürringen wird die Erregung aktiv erneuert."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Warum leiten auch dünne Fasern mit isolierten Abschnitten schnell? Nutze „Kontinuierlich“ und „Myelin“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "hints": [
+          "Beginne mit „Kontinuierlich“. Jeder benachbarte Abschnitt wird aktiv",
+          "Welche Rolle spielt „Schnürring“ für deine Erklärung?"
+        ],
+        "model": "Lokale Ströme depolarisieren jeweils den nächsten Membranabschnitt. Bei nicht myelinisierten Axonen entsteht dort erneut ein Aktionspotential. Gliazellen umwickeln Axonabschnitte. Der hohe Membranwiderstand verringert Stromverluste, die geringe Kapazität beschleunigt die Spannungsänderung. Für 1 m benötigt ein Signal bei 2 m/s eine halbe Sekunde, bei 50 m/s nur 20 ms. Die Myelinhülle erlaubt hohe Geschwindigkeiten auch bei dünnen Fasern. Unter Myelin breitet sich Strom passiv aus, an den Schnürringen wird die Erregung aktiv erneuert.",
+        "criteria": [
+          "Kontinuierlich fachlich eingeordnet",
+          "Myelin im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Warum kann ein zu großer Abstand der Schnürringe trotz guter Isolation die Leitung stoppen?",
+        "hints": [
+          "Achte auf den Aspekt „Abschwächung“.",
+          "Prüfe auch den Punkt „Schwelle“."
+        ],
+        "model": "Auch unter Myelin klingt die lokale Spannung mit der Entfernung ab. Am nächsten Ring wird dann die Schwelle verfehlt. Ohne neues Aktionspotential bricht die Weiterleitung ab.",
+        "criteria": [
+          "Abschwächung",
+          "Schwelle",
+          "Folge"
+        ]
+      }
+    },
+    "figures": [
+      "b13-leitung"
+    ],
+    "lab": "leitung"
+  },
+  {
+    "id": "b13-synapse",
+    "lb": 2,
+    "section": "2",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "title": "Vom Nervenimpuls zur Muskelantwort",
+    "period": "B13 LB 2 · Neuronale Informationsverarbeitung",
+    "intro": "Wie kann eine elektrische Erregung den Spalt zur Muskelfaser überwinden?",
+    "paragraphs": [
+      "Ein Aktionspotential öffnet spannungsgesteuerte Calciumkanäle im Endknöpfchen. Ca²⁺ strömt ein. Calcium löst die Verschmelzung gefüllter Vesikel mit der Membran aus. Acetylcholin diffundiert durch den synaptischen Spalt der motorischen Endplatte.",
+      "Nach dem Schlüssel-Schloss-Prinzip öffnet die Bindung passende Kationenkanäle. Netto strömt positive Ladung in die Muskelfaser. Bei ausreichender Depolarisation entsteht ein Muskelaktionspotential.",
+      "Acetylcholinesterase spaltet den Transmitter. So endet die Wirkung rasch. Stoffe können Freisetzung, Rezeptoren oder Abbau verändern. Auch Medikamente und Suchtmittel greifen in die Übertragung ein. Nikotin aktiviert bestimmte Acetylcholinrezeptoren im Gehirn und kann dort die Dopaminfreisetzung im Belohnungssystem fördern."
+    ],
+    "example": "Wenn ein Stoff den Rezeptor besetzt, ohne ihn zu öffnen, kann trotz normaler Ausschüttung das Endplattenpotential kleiner werden. Die Muskelschwelle wird eventuell verfehlt.",
+    "takeaway": "An der chemischen Synapse verbinden Calcium und Transmitter das elektrische Signal mit der Antwort der Zielzelle.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea",
+      "nikotin"
+    ],
+    "quiz": {
+      "question": "Was löst an der motorischen Endplatte die Vesikelfusion unmittelbar aus?",
+      "answer": "Ein Anstieg der Calciumkonzentration im Endknöpfchen.",
+      "wrong": [
+        "Der Abbau von Acetylcholin im Spalt.",
+        "Ein Natriumausstrom aus dem Muskel."
+      ],
+      "explanation": "An der chemischen Synapse verbinden Calcium und Transmitter das elektrische Signal mit der Antwort der Zielzelle."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "Ca²⁺-Einstrom",
+        "Exocytose",
+        "Rezeptor",
+        "Abbau"
+      ],
+      "entries": [
+        {
+          "text": "Ein Enzym spaltet den Botenstoff",
+          "target": 3,
+          "feedback": "Abbau – Acetylcholinesterase spaltet den Transmitter. So endet die Wirkung rasch. Stoffe können Freisetzung, Rezeptoren oder Abbau verändern."
+        },
+        {
+          "text": "Ein zweifach geladenes Ion erreicht das Endknöpfchen von außen",
+          "target": 0,
+          "feedback": "Ca²⁺-Einstrom – Ein Aktionspotential öffnet spannungsgesteuerte Calciumkanäle im Endknöpfchen. Ca²⁺ strömt ein."
+        },
+        {
+          "text": "Bläschen verschmelzen mit der Zellmembran",
+          "target": 1,
+          "feedback": "Exocytose – Calcium löst die Verschmelzung gefüllter Vesikel mit der Membran aus. Acetylcholin diffundiert durch den synaptischen Spalt der motorischen Endplatte."
+        },
+        {
+          "text": "Ein passendes Molekül öffnet einen Kanal",
+          "target": 2,
+          "feedback": "Rezeptor – Nach dem Schlüssel-Schloss-Prinzip öffnet die Bindung passende Kationenkanäle. Netto strömt positive Ladung in die Muskelfaser. Bei ausreichender Depolarisation entsteht ein Muskelaktionspotential."
+        }
+      ],
+      "conclusion": "An der chemischen Synapse verbinden Calcium und Transmitter das elektrische Signal mit der Antwort der Zielzelle."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wie kann eine elektrische Erregung den Spalt zur Muskelfaser überwinden? Nutze „Ca²⁺-Einstrom“ und „Exocytose“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "hints": [
+          "Beginne mit „Ca²⁺-Einstrom“. Ein zweifach geladenes Ion erreicht das Endknöpfchen von außen",
+          "Welche Rolle spielt „Rezeptor“ für deine Erklärung?"
+        ],
+        "model": "Ein Aktionspotential öffnet spannungsgesteuerte Calciumkanäle im Endknöpfchen. Ca²⁺ strömt ein. Calcium löst die Verschmelzung gefüllter Vesikel mit der Membran aus. Acetylcholin diffundiert durch den synaptischen Spalt der motorischen Endplatte. Wenn ein Stoff den Rezeptor besetzt, ohne ihn zu öffnen, kann trotz normaler Ausschüttung das Endplattenpotential kleiner werden. Die Muskelschwelle wird eventuell verfehlt. An der chemischen Synapse verbinden Calcium und Transmitter das elektrische Signal mit der Antwort der Zielzelle.",
+        "criteria": [
+          "Ca²⁺-Einstrom fachlich eingeordnet",
+          "Exocytose im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Modell zeigt normale Transmittermenge im Spalt, aber keine postsynaptische Antwort. Grenze zwei mögliche Fehlerorte gegeneinander ab.",
+        "hints": [
+          "Achte auf den Aspekt „Freisetzung“.",
+          "Prüfe auch den Punkt „Bindung“."
+        ],
+        "model": "Die Freisetzung hat stattgefunden. Fehlende Bindung könnte an veränderten Rezeptoren liegen. Ist Bindung nachweisbar, prüfe, ob die gekoppelten Kanäle tatsächlich öffnen.",
+        "criteria": [
+          "Freisetzung",
+          "Bindung",
+          "Kanalöffnung"
+        ]
+      }
+    },
+    "figures": [
+      "b13-synapse"
+    ],
+    "lab": "synapse"
+  },
+  {
+    "id": "b13-depression",
+    "lb": 2,
+    "section": "2",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "title": "Depression verstehen und Stigma abbauen",
+    "period": "B13 LB 2 · Neuronale Informationsverarbeitung",
+    "intro": "Warum greift eine Erklärung allein über Serotonin zu kurz?",
+    "paragraphs": [
+      "Anhaltende Niedergeschlagenheit, Interessenverlust und Antriebsmangel können mit Schlafproblemen und sozialem Rückzug einhergehen. Eine Diagnose gehört in fachliche Hände. Das Vulnerabilitäts-Stress-Modell verknüpft individuelle Anfälligkeit, Belastungen und schützende soziale Beziehungen. Gleiche Ereignisse haben unterschiedliche Folgen.",
+      "Die Monoamin-Hypothese betrachtet veränderte Signalübertragung etwa durch Serotonin. Ein einfacher Mangel erklärt die vielfältigen Ursachen einer Depression nicht.",
+      "Selektive Serotonin-Wiederaufnahmehemmer bremsen den Rücktransport in die sendende Zelle. Serotonin bleibt länger verfügbar. Eine mögliche Besserung tritt oft erst später ein. Auch Psychotherapie kann helfen."
+    ],
+    "example": "Eine Freundin sagt Treffen ab und empfindet kaum Freude. „Ich höre dir zu und begleite dich auf Wunsch zur Beratung“ nimmt sie ernst. Schuldzuweisungen können Rückzug verstärken.",
+    "takeaway": "Die Wirkung einer Behandlung allein erklärt die Entstehung einer multifaktoriellen Erkrankung nicht.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea",
+      "depression",
+      "ssri"
+    ],
+    "quiz": {
+      "question": "Was folgt aus einer Besserung unter einem Serotonin-Wiederaufnahmehemmer?",
+      "answer": "Der Signalweg kann therapeutisch relevant sein.",
+      "wrong": [
+        "Ein isolierter Serotoninmangel ist bewiesen.",
+        "Soziale Faktoren sind ausgeschlossen."
+      ],
+      "explanation": "Die Wirkung einer Behandlung allein erklärt die Entstehung einer multifaktoriellen Erkrankung nicht."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "Symptome",
+        "Vulnerabilität",
+        "Monoamine",
+        "Hilfe"
+      ],
+      "entries": [
+        {
+          "text": "Unterschiedliche Anfälligkeit bei gleicher Belastung",
+          "target": 1,
+          "feedback": "Vulnerabilität – Das Vulnerabilitäts-Stress-Modell verknüpft individuelle Anfälligkeit, Belastungen und schützende soziale Beziehungen. Gleiche Ereignisse haben unterschiedliche Folgen."
+        },
+        {
+          "text": "Psychotherapie und fachliche Begleitung",
+          "target": 3,
+          "feedback": "Hilfe – Selektive Serotonin-Wiederaufnahmehemmer bremsen den Rücktransport in die sendende Zelle. Serotonin bleibt länger verfügbar. Eine mögliche Besserung tritt oft erst später ein. Auch Psychotherapie kann helfen."
+        },
+        {
+          "text": "Freudlosigkeit und fehlender Antrieb",
+          "target": 0,
+          "feedback": "Symptome – Anhaltende Niedergeschlagenheit, Interessenverlust und Antriebsmangel können mit Schlafproblemen und sozialem Rückzug einhergehen. Eine Diagnose gehört in fachliche Hände."
+        },
+        {
+          "text": "Hypothese über veränderte Botenstoffwirkung",
+          "target": 2,
+          "feedback": "Monoamine – Die Monoamin-Hypothese betrachtet veränderte Signalübertragung etwa durch Serotonin. Ein einfacher Mangel erklärt die vielfältigen Ursachen einer Depression nicht."
+        }
+      ],
+      "conclusion": "Die Wirkung einer Behandlung allein erklärt die Entstehung einer multifaktoriellen Erkrankung nicht."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Warum greift eine Erklärung allein über Serotonin zu kurz? Nutze „Symptome“ und „Vulnerabilität“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "hints": [
+          "Beginne mit „Symptome“. Freudlosigkeit und fehlender Antrieb",
+          "Welche Rolle spielt „Monoamine“ für deine Erklärung?"
+        ],
+        "model": "Anhaltende Niedergeschlagenheit, Interessenverlust und Antriebsmangel können mit Schlafproblemen und sozialem Rückzug einhergehen. Eine Diagnose gehört in fachliche Hände. Das Vulnerabilitäts-Stress-Modell verknüpft individuelle Anfälligkeit, Belastungen und schützende soziale Beziehungen. Gleiche Ereignisse haben unterschiedliche Folgen. Eine Freundin sagt Treffen ab und empfindet kaum Freude. „Ich höre dir zu und begleite dich auf Wunsch zur Beratung“ nimmt sie ernst. Schuldzuweisungen können Rückzug verstärken. Die Wirkung einer Behandlung allein erklärt die Entstehung einer multifaktoriellen Erkrankung nicht.",
+        "criteria": [
+          "Symptome fachlich eingeordnet",
+          "Vulnerabilität im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Zwei Jugendliche erleben dieselbe Belastung. Einer zieht sich zurück. Entkräfte die Aussage „Er ist einfach willensschwach“ und formuliere ein Angebot.",
+        "hints": [
+          "Achte auf den Aspekt „Mehrere Faktoren“.",
+          "Prüfe auch den Punkt „Keine Schuldzuweisung“."
+        ],
+        "model": "Anfälligkeit und Unterstützung unterscheiden sich. Rückzug kann Ausdruck einer Erkrankung sein und erlaubt keine Ferndiagnose. „Wie geht es dir? Wenn du möchtest, suchen wir gemeinsam fachliche Hilfe.“",
+        "criteria": [
+          "Mehrere Faktoren",
+          "Keine Schuldzuweisung",
+          "Konkrete Hilfe"
+        ]
+      }
+    },
+    "figures": [
+      "b13-depression"
+    ]
+  }
+]
