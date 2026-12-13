@@ -1,0 +1,579 @@
+{
+  "stages": [
+    {
+      "lb": 1,
+      "code": "LB 1",
+      "hours": "in alle Lernbereiche integriert",
+      "title": "Methodenkompetenzen",
+      "shortTitle": "Methoden",
+      "icon": "<svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"10.5\" cy=\"10.5\" r=\"6.5\"/><path d=\"M15.5 15.5L21 21\"/><path d=\"M7.5 12.5v-2M10.5 12.5v-4M13.5 12.5v-3\"/></svg>"
+    },
+    {
+      "lb": 2,
+      "code": "LB 2",
+      "hours": "ca. 16 Std.",
+      "title": "Aktuelle Lebenswirklichkeiten im politischen System der Bundesrepublik Deutschland im Vergleich mit anderen Staaten",
+      "shortTitle": "Politisches System",
+      "icon": "<svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 10h18\"/><path d=\"M5 10V19M10 10V19M14 10V19M19 10V19\"/><path d=\"M3 19h18\"/><path d=\"M3 10l9-6 9 6\"/></svg>"
+    },
+    {
+      "lb": 3,
+      "code": "LB 3",
+      "hours": "ca. 16 Std.",
+      "choiceNote": "Pflichtthema Gesellschaftsstruktur und ein Wahlthema",
+      "title": "Gesellschaftliche Lebenswirklichkeiten des Einzelnen",
+      "shortTitle": "Gesellschaft",
+      "icon": "<svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"8\" cy=\"7\" r=\"3\"/><circle cx=\"17\" cy=\"9\" r=\"2.5\"/><path d=\"M2.5 20c0-3.6 2.5-6 5.5-6s5.5 2.4 5.5 6\"/><path d=\"M14 20c0-2.8 1.3-4.8 3-4.8s4 2 4 4.8\"/></svg>"
+    },
+    {
+      "lb": 4,
+      "code": "LB 4",
+      "hours": "ca. 8 Std.",
+      "choiceNote": "eines von drei Wahlmodulen",
+      "title": "Einflussfaktoren auf die Lebenswirklichkeit",
+      "shortTitle": "Medien, Kultur, Wirtschaft",
+      "icon": "<svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"4\" width=\"13\" height=\"10\" rx=\"2\"/><path d=\"M7 18h5M9.5 14v4\"/><circle cx=\"18.5\" cy=\"16.5\" r=\"3.5\"/><path d=\"M18.5 14.8v3.4\"/></svg>"
+    },
+    {
+      "lb": 5,
+      "code": "LB 5",
+      "hours": "ca. 16 Std.",
+      "choiceNote": "mindestens eine aktuelle Herausforderung",
+      "title": "Aktuelle internationale Herausforderungen und deren Einfluss auf die Lebenswirklichkeiten in Staat und Gesellschaft",
+      "shortTitle": "Internationale Politik",
+      "icon": "<svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><ellipse cx=\"12\" cy=\"12\" rx=\"4\" ry=\"9\"/><path d=\"M3 12h18M4.5 7.5h15M4.5 16.5h15\"/></svg>"
+    }
+  ],
+  "sources": [
+    {
+      "id": "lehrplan",
+      "label": "LehrplanPLUS · Fachoberschule · Politik und Gesellschaft 12",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/12/pug"
+    },
+    {
+      "id": "profil",
+      "label": "LehrplanPLUS · Fachprofil Politik und Gesellschaft (FOS)",
+      "url": "https://www.lehrplanplus.bayern.de/fachprofil/fos/pug"
+    },
+    {
+      "id": "isb-fos",
+      "label": "Bayerisches Kultusministerium · Fachoberschule",
+      "url": "https://www.km.bayern.de/lernen/schularten/fachoberschule"
+    },
+    {
+      "id": "gg-art1",
+      "label": "Grundgesetz Art. 1",
+      "url": "https://www.gesetze-im-internet.de/gg/art_1.html"
+    },
+    {
+      "id": "gg-art3",
+      "label": "Grundgesetz Art. 3",
+      "url": "https://www.gesetze-im-internet.de/gg/art_3.html"
+    },
+    {
+      "id": "gg-art5",
+      "label": "Grundgesetz Art. 5",
+      "url": "https://www.gesetze-im-internet.de/gg/art_5.html"
+    },
+    {
+      "id": "gg-art9",
+      "label": "Grundgesetz Art. 9",
+      "url": "https://www.gesetze-im-internet.de/gg/art_9.html"
+    },
+    {
+      "id": "gg-art12",
+      "label": "Grundgesetz Art. 12",
+      "url": "https://www.gesetze-im-internet.de/gg/art_12.html"
+    },
+    {
+      "id": "gg-art19",
+      "label": "Grundgesetz Art. 19",
+      "url": "https://www.gesetze-im-internet.de/gg/art_19.html"
+    },
+    {
+      "id": "gg-art20",
+      "label": "Grundgesetz Art. 20",
+      "url": "https://www.gesetze-im-internet.de/gg/art_20.html"
+    },
+    {
+      "id": "gg-art21",
+      "label": "Grundgesetz Art. 21",
+      "url": "https://www.gesetze-im-internet.de/gg/art_21.html"
+    },
+    {
+      "id": "gg-art38",
+      "label": "Grundgesetz Art. 38",
+      "url": "https://www.gesetze-im-internet.de/gg/art_38.html"
+    },
+    {
+      "id": "gg-art44",
+      "label": "Grundgesetz Art. 44",
+      "url": "https://www.gesetze-im-internet.de/gg/art_44.html"
+    },
+    {
+      "id": "gg-art67",
+      "label": "Grundgesetz Art. 67",
+      "url": "https://www.gesetze-im-internet.de/gg/art_67.html"
+    },
+    {
+      "id": "gg-art77",
+      "label": "Grundgesetz Art. 77",
+      "url": "https://www.gesetze-im-internet.de/gg/art_77.html"
+    },
+    {
+      "id": "gg-art79",
+      "label": "Grundgesetz Art. 79",
+      "url": "https://www.gesetze-im-internet.de/gg/art_79.html"
+    },
+    {
+      "id": "gg-art93",
+      "label": "Grundgesetz Art. 93 (Bundesverfassungsgericht)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_93.html"
+    },
+    {
+      "id": "gg-art94",
+      "label": "Grundgesetz Art. 94 (Zuständigkeiten des Bundesverfassungsgerichts)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_94.html"
+    },
+    {
+      "id": "bwahlg-1",
+      "label": "Bundeswahlgesetz § 1",
+      "url": "https://www.gesetze-im-internet.de/bwahlg/__1.html"
+    },
+    {
+      "id": "bwahlg-6",
+      "label": "Bundeswahlgesetz § 6 (Zweitstimmendeckung)",
+      "url": "https://www.gesetze-im-internet.de/bwahlg/__6.html"
+    },
+    {
+      "id": "partg",
+      "label": "Parteiengesetz § 1",
+      "url": "https://www.gesetze-im-internet.de/partg/__1.html"
+    },
+    {
+      "id": "stgb-108e",
+      "label": "Strafgesetzbuch § 108e",
+      "url": "https://www.gesetze-im-internet.de/stgb/__108e.html"
+    },
+    {
+      "id": "milog",
+      "label": "Mindestlohngesetz",
+      "url": "https://www.gesetze-im-internet.de/milog/"
+    },
+    {
+      "id": "ksg",
+      "label": "Bundes-Klimaschutzgesetz",
+      "url": "https://www.gesetze-im-internet.de/ksg/"
+    },
+    {
+      "id": "lksg",
+      "label": "Lieferkettensorgfaltspflichtengesetz",
+      "url": "https://www.gesetze-im-internet.de/lksg/"
+    },
+    {
+      "id": "stag",
+      "label": "Staatsangehörigkeitsgesetz",
+      "url": "https://www.gesetze-im-internet.de/stag/"
+    },
+    {
+      "id": "sbgg",
+      "label": "Selbstbestimmungsgesetz",
+      "url": "https://www.gesetze-im-internet.de/sbgg/"
+    },
+    {
+      "id": "sgb8-24",
+      "label": "SGB VIII § 24 (Anspruch auf Förderung in Tageseinrichtungen)",
+      "url": "https://www.gesetze-im-internet.de/sgb_8/__24.html"
+    },
+    {
+      "id": "bgb-1631",
+      "label": "BGB § 1631 (gewaltfreie Erziehung)",
+      "url": "https://www.gesetze-im-internet.de/bgb/__1631.html"
+    },
+    {
+      "id": "bafoeg",
+      "label": "BAföG · Informationsseite des Bundes",
+      "url": "https://www.xn--bafg-7qa.de/"
+    },
+    {
+      "id": "bv-art3",
+      "label": "Verfassung des Freistaates Bayern Art. 3",
+      "url": "https://www.gesetze-bayern.de/Content/Document/BayVerf-3"
+    },
+    {
+      "id": "bv-art74",
+      "label": "Verfassung des Freistaates Bayern Art. 74",
+      "url": "https://www.gesetze-bayern.de/Content/Document/BayVerf-74"
+    },
+    {
+      "id": "bv-art111a",
+      "label": "Verfassung des Freistaates Bayern Art. 111a",
+      "url": "https://www.gesetze-bayern.de/Content/Document/BayVerf-111a"
+    },
+    {
+      "id": "bv-art140",
+      "label": "Verfassung des Freistaates Bayern Art. 140",
+      "url": "https://www.gesetze-bayern.de/Content/Document/BayVerf-140"
+    },
+    {
+      "id": "wrv-text",
+      "label": "documentArchiv.de · Weimarer Reichsverfassung",
+      "url": "http://www.documentarchiv.de/wr/wrv.html"
+    },
+    {
+      "id": "us-constitution",
+      "label": "National Archives · The Constitution of the United States",
+      "url": "https://www.archives.gov/founding-docs/constitution-transcript"
+    },
+    {
+      "id": "euv-art24",
+      "label": "Wikipedia · Gemeinsame Außen- und Sicherheitspolitik",
+      "url": "https://de.wikipedia.org/wiki/Gemeinsame_Au%C3%9Fen-_und_Sicherheitspolitik"
+    },
+    {
+      "id": "un-charta",
+      "label": "UNRIC · Die Charta der Vereinten Nationen",
+      "url": "https://unric.org/de/die-charta-der-vereinten-nationen/"
+    },
+    {
+      "id": "un-sicherheitsrat",
+      "label": "Vereinte Nationen · Security Council",
+      "url": "https://main.un.org/securitycouncil/en"
+    },
+    {
+      "id": "un-wpp",
+      "label": "Vereinte Nationen · World Population Prospects",
+      "url": "https://population.un.org/wpp/"
+    },
+    {
+      "id": "un-8-milliarden",
+      "label": "Vereinte Nationen · Day of Eight Billion",
+      "url": "https://www.un.org/en/dayof8billion"
+    },
+    {
+      "id": "unfccc-paris",
+      "label": "Wikipedia · Übereinkommen von Paris",
+      "url": "https://de.wikipedia.org/wiki/%C3%9Cbereinkommen_von_Paris"
+    },
+    {
+      "id": "unesco-kultur",
+      "label": "Deutsche UNESCO-Kommission · Kulturelle Vielfalt",
+      "url": "https://www.unesco.de/themen/kultur/kulturelle-vielfalt/"
+    },
+    {
+      "id": "nato-den-haag",
+      "label": "NATO · The Hague Summit Declaration 2025",
+      "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2025/06/25/the-hague-summit-declaration"
+    },
+    {
+      "id": "nobel-ican",
+      "label": "Nobelpreis · Friedensnobelpreis 2017 für ICAN",
+      "url": "https://www.nobelprize.org/prizes/peace/2017/ican/facts/"
+    },
+    {
+      "id": "amnesty",
+      "label": "Amnesty International Deutschland",
+      "url": "https://www.amnesty.de/"
+    },
+    {
+      "id": "eu-sanktionen",
+      "label": "Wikipedia · Sanktionen gegen Russland seit dem Überfall auf die Ukraine",
+      "url": "https://de.wikipedia.org/wiki/Sanktionen_gegen_Russland_seit_dem_%C3%9Cberfall_auf_die_Ukraine"
+    },
+    {
+      "id": "aa-vn",
+      "label": "Wikipedia · Deutschland in den Vereinten Nationen",
+      "url": "https://de.wikipedia.org/wiki/Deutschland_in_den_Vereinten_Nationen"
+    },
+    {
+      "id": "bmz-oda",
+      "label": "BMZ · Öffentliche Entwicklungsleistungen (ODA)",
+      "url": "https://www.bmz.de/de/ministerium/zahlen-fakten/oda-zahlen"
+    },
+    {
+      "id": "bverfg-luftsicherheit",
+      "label": "Bundesverfassungsgericht · Luftsicherheitsgesetz (2006)",
+      "url": "https://www.bundesverfassungsgericht.de/SharedDocs/Pressemitteilungen/DE/2006/bvg06-011.html"
+    },
+    {
+      "id": "bverfg-npd-2017",
+      "label": "Bundesverfassungsgericht · NPD-Verbotsverfahren (2017)",
+      "url": "https://www.bundesverfassungsgericht.de/SharedDocs/Pressemitteilungen/DE/2017/bvg17-004.html"
+    },
+    {
+      "id": "bverfg-heimat-2024",
+      "label": "Bundesverfassungsgericht · Die Heimat (vormals NPD) von staatlicher Parteienfinanzierung ausgeschlossen (2024)",
+      "url": "https://www.bundesverfassungsgericht.de/SharedDocs/Pressemitteilungen/DE/2024/bvg24-009.html"
+    },
+    {
+      "id": "bverfg-wahlrecht-2024",
+      "label": "Bundesverfassungsgericht · Bundeswahlgesetz 2023 (2024)",
+      "url": "https://www.bundesverfassungsgericht.de/SharedDocs/Pressemitteilungen/DE/2024/bvg24-064.html"
+    },
+    {
+      "id": "bverfg-geg-2023",
+      "label": "Bundesverfassungsgericht · Eilantrag zum Gebäudeenergiegesetz (2023)",
+      "url": "https://www.bundesverfassungsgericht.de/SharedDocs/Pressemitteilungen/DE/2023/bvg23-063.html"
+    },
+    {
+      "id": "bverfg-klima",
+      "label": "Bundesverfassungsgericht · Klimaschutzgesetz (2021)",
+      "url": "https://www.bundesverfassungsgericht.de/SharedDocs/Pressemitteilungen/DE/2021/bvg21-031.html"
+    },
+    {
+      "id": "bundestag-aufgaben",
+      "label": "Deutscher Bundestag · Aufgaben",
+      "url": "https://www.bundestag.de/parlament/aufgaben"
+    },
+    {
+      "id": "bundestag-gesetzgebung",
+      "label": "Deutscher Bundestag · Gesetzgebung",
+      "url": "https://www.bundestag.de/parlament/aufgaben/gesetzgebung_neu"
+    },
+    {
+      "id": "bundestag-mediathek",
+      "label": "Deutscher Bundestag · Mediathek",
+      "url": "https://www.bundestag.de/mediathek"
+    },
+    {
+      "id": "bundesrat-start",
+      "label": "Bundesrat",
+      "url": "https://www.bundesrat.de/"
+    },
+    {
+      "id": "lobbyregister",
+      "label": "Lobbyregister des Deutschen Bundestages",
+      "url": "https://www.lobbyregister.bundestag.de/startseite"
+    },
+    {
+      "id": "bundeswahlleiterin",
+      "label": "Die Bundeswahlleiterin",
+      "url": "https://www.bundeswahlleiterin.de/"
+    },
+    {
+      "id": "wahl-o-mat",
+      "label": "bpb · Wahl-O-Mat",
+      "url": "https://www.bpb.de/themen/wahl-o-mat/"
+    },
+    {
+      "id": "bpb-start",
+      "label": "Bundeszentrale für politische Bildung",
+      "url": "https://www.bpb.de/"
+    },
+    {
+      "id": "bpb-sozialstruktur",
+      "label": "bpb · Sozialstruktur und sozialer Wandel",
+      "url": "https://www.bpb.de/kurz-knapp/zahlen-und-fakten/soziale-situation-in-deutschland/"
+    },
+    {
+      "id": "bpb-europa",
+      "label": "bpb · Europäische Union",
+      "url": "https://www.bpb.de/themen/europaeische-union/"
+    },
+    {
+      "id": "bpb-usa",
+      "label": "bpb · USA",
+      "url": "https://www.bpb.de/themen/nordamerika/usa/"
+    },
+    {
+      "id": "bpb-medien",
+      "label": "bpb · Medien und Digitales",
+      "url": "https://www.bpb.de/themen/medien-journalismus/"
+    },
+    {
+      "id": "bpb-ukraine",
+      "label": "bpb · Krieg in der Ukraine",
+      "url": "https://www.bpb.de/themen/europa/krieg-in-der-ukraine/"
+    },
+    {
+      "id": "bpb-globalisierung",
+      "label": "bpb · Globalisierung",
+      "url": "https://www.bpb.de/kurz-knapp/zahlen-und-fakten/globalisierung/"
+    },
+    {
+      "id": "bpb-wahlplakate",
+      "label": "bpb · Wahlen in Deutschland",
+      "url": "https://www.bpb.de/themen/politisches-system/wahlen-in-deutschland/"
+    },
+    {
+      "id": "lemo-weimar",
+      "label": "LeMO · Weimarer Republik",
+      "url": "https://www.dhm.de/lemo/kapitel/weimarer-republik"
+    },
+    {
+      "id": "destatis-armut",
+      "label": "Statistisches Bundesamt · Armutsgefährdung",
+      "url": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/Lebensbedingungen-Armutsgefaehrdung/_inhalt.html"
+    },
+    {
+      "id": "destatis-demografie",
+      "label": "Statistisches Bundesamt · Demografischer Wandel",
+      "url": "https://www.destatis.de/DE/Themen/Querschnitt/Demografischer-Wandel/_inhalt.html"
+    },
+    {
+      "id": "destatis-gpg",
+      "label": "Statistisches Bundesamt · Gender Pay Gap",
+      "url": "https://www.destatis.de/DE/Themen/Arbeit/Verdienste/Verdienste-GenderPayGap/_inhalt.html"
+    },
+    {
+      "id": "destatis-migration",
+      "label": "Statistisches Bundesamt · Migration und Integration",
+      "url": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Migration-Integration/_inhalt.html"
+    },
+    {
+      "id": "destatis-aussenhandel",
+      "label": "Statistisches Bundesamt · Außenhandel",
+      "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Aussenhandel/_inhalt.html"
+    },
+    {
+      "id": "arb-bericht",
+      "label": "Armuts- und Reichtumsbericht der Bundesregierung",
+      "url": "https://www.armuts-und-reichtumsbericht.de/"
+    },
+    {
+      "id": "drv-altersgrenze",
+      "label": "Wikipedia · Regelaltersrente",
+      "url": "https://de.wikipedia.org/wiki/Regelaltersrente"
+    },
+    {
+      "id": "bmbfsfj-ganztag",
+      "label": "Bundesministerium · Rechtsanspruch auf Ganztagsbetreuung",
+      "url": "https://www.recht-auf-ganztag.de/"
+    },
+    {
+      "id": "sinus-milieus",
+      "label": "Sinus-Institut · Sinus-Milieus Deutschland",
+      "url": "https://www.sinus-institut.de/sinus-milieus/sinus-milieus-deutschland"
+    },
+    {
+      "id": "rog-rangliste",
+      "label": "Reporter ohne Grenzen · Rangliste der Pressefreiheit",
+      "url": "https://www.reporter-ohne-grenzen.de/rangliste"
+    },
+    {
+      "id": "presserat-kodex",
+      "label": "Deutscher Presserat · Pressekodex",
+      "url": "https://www.presserat.de/pressekodex.html"
+    },
+    {
+      "id": "bsi-deepfakes",
+      "label": "BSI · Deepfakes",
+      "url": "https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Kuenstliche-Intelligenz/Deepfakes/deepfakes_node.html"
+    },
+    {
+      "id": "klicksafe-desinformation",
+      "label": "klicksafe · Desinformation und Meinung",
+      "url": "https://www.klicksafe.de/desinformation-und-meinung"
+    },
+    {
+      "id": "blm",
+      "label": "Bayerische Landeszentrale für neue Medien",
+      "url": "https://www.blm.de/"
+    },
+    {
+      "id": "bundeskartellamt",
+      "label": "Bundeskartellamt",
+      "url": "https://www.bundeskartellamt.de/"
+    },
+    {
+      "id": "stmwi-standort",
+      "label": "Bayerisches Wirtschaftsministerium · Wirtschaftsstandort Bayern",
+      "url": "https://www.stmwi.bayern.de/wirtschaft/"
+    },
+    {
+      "id": "wiki-quellenkritik",
+      "label": "Wikipedia · Quellenkritik",
+      "url": "https://de.wikipedia.org/wiki/Quellenkritik"
+    },
+    {
+      "id": "wiki-peer-review",
+      "label": "Wikipedia · Peer-Review",
+      "url": "https://de.wikipedia.org/wiki/Peer-Review"
+    },
+    {
+      "id": "wiki-karikatur",
+      "label": "Wikipedia · Karikatur",
+      "url": "https://de.wikipedia.org/wiki/Karikatur"
+    },
+    {
+      "id": "wiki-choroplethenkarte",
+      "label": "Wikipedia · Choroplethenkarte",
+      "url": "https://de.wikipedia.org/wiki/Choroplethenkarte"
+    },
+    {
+      "id": "wiki-rhetorisches-stilmittel",
+      "label": "Wikipedia · Rhetorisches Stilmittel",
+      "url": "https://de.wikipedia.org/wiki/Rhetorisches_Stilmittel"
+    },
+    {
+      "id": "wiki-wikipedia-belege",
+      "label": "Wikipedia · Belege",
+      "url": "https://de.wikipedia.org/wiki/Wikipedia:Belege"
+    },
+    {
+      "id": "wiki-volksgesetzgebung-bayern",
+      "label": "Wikipedia · Volksgesetzgebung in Bayern",
+      "url": "https://de.wikipedia.org/wiki/Volksgesetzgebung_in_Bayern"
+    },
+    {
+      "id": "wiki-artenvielfalt",
+      "label": "Wikipedia · Volksbegehren „Artenvielfalt & Naturschönheit in Bayern“",
+      "url": "https://de.wikipedia.org/wiki/Volksbegehren_%E2%80%9EArtenvielfalt_%26_Natursch%C3%B6nheit_in_Bayern%E2%80%9C"
+    },
+    {
+      "id": "wiki-soziale-schichtung",
+      "label": "Wikipedia · Soziale Schichtung",
+      "url": "https://de.wikipedia.org/wiki/Soziale_Schichtung"
+    },
+    {
+      "id": "wiki-gini",
+      "label": "Wikipedia · Gini-Koeffizient",
+      "url": "https://de.wikipedia.org/wiki/Gini-Koeffizient"
+    },
+    {
+      "id": "wiki-pluralismus",
+      "label": "Wikipedia · Pluralismus (Politik)",
+      "url": "https://de.wikipedia.org/wiki/Pluralismus_(Politik)"
+    },
+    {
+      "id": "wiki-risikogesellschaft",
+      "label": "Wikipedia · Risikogesellschaft",
+      "url": "https://de.wikipedia.org/wiki/Risikogesellschaft"
+    },
+    {
+      "id": "wiki-postmaterialismus",
+      "label": "Wikipedia · Postmaterialismus",
+      "url": "https://de.wikipedia.org/wiki/Postmaterialismus"
+    },
+    {
+      "id": "wiki-sozialisation",
+      "label": "Wikipedia · Sozialisation",
+      "url": "https://de.wikipedia.org/wiki/Sozialisation"
+    },
+    {
+      "id": "wiki-agenda-setting",
+      "label": "Wikipedia · Agenda-Setting",
+      "url": "https://de.wikipedia.org/wiki/Agenda-Setting"
+    },
+    {
+      "id": "wiki-jugendkultur",
+      "label": "Wikipedia · Jugendkultur",
+      "url": "https://de.wikipedia.org/wiki/Jugendkultur"
+    },
+    {
+      "id": "wiki-mephisto-beschluss",
+      "label": "Wikipedia · Mephisto-Entscheidung",
+      "url": "https://de.wikipedia.org/wiki/Mephisto-Entscheidung"
+    },
+    {
+      "id": "wiki-soziale-marktwirtschaft",
+      "label": "Wikipedia · Soziale Marktwirtschaft",
+      "url": "https://de.wikipedia.org/wiki/Soziale_Marktwirtschaft"
+    },
+    {
+      "id": "wiki-es-11-1",
+      "label": "Wikipedia · Resolution ES-11/1 der UN-Generalversammlung",
+      "url": "https://de.wikipedia.org/wiki/Resolution_ES-11/1_der_UN-Generalversammlung"
+    }
+  ]
+}

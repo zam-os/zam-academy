@@ -1,0 +1,994 @@
+[
+  {
+    "id": "pf12-textquellen",
+    "lb": 1,
+    "lehrplan": "PuG12 LB 1: Methodenkompetenzen (in alle Lernbereiche integriert)",
+    "title": "Wissenschaftliche Textquellen erschließen",
+    "period": "LB 1 · Textquellen",
+    "intro": "Studie, Gutachten, Fachaufsatz: Wer politisch mitreden will, muss auch anspruchsvolle Texte selbstständig auswerten und beurteilen können.",
+    "review": "Wiederholung: Die formale und inhaltliche Quellenanalyse kennst du aus dem Geschichtsunterricht der 11. Klasse.",
+    "grundwissen": [
+      "Sachurteil",
+      "Werturteil",
+      "Tatsachenbehauptung",
+      "Intention"
+    ],
+    "paragraphs": [
+      "In Politik und Gesellschaft arbeitest du mit vielen Textsorten: Gesetzestexte, Parteiprogramme, Reden, Kommentare und wissenschaftliche Studien. Wissenschaftliche Texte erkennst du an einer klaren Fragestellung, an offengelegten Methoden, an Belegen in Fußnoten oder Literaturangaben und daran, dass sie die Grenzen ihrer Ergebnisse nennen. Der erste Schritt ist immer die formale Einordnung: Wer hat den Text verfasst oder herausgegeben, wann und wo ist er erschienen, um welche Textsorte handelt es sich und an wen richtet er sich?",
+      "Danach analysierst du den Inhalt. Welche Frage stellt der Text, welche These vertritt er, mit welchen Argumenten und Belegen stützt er sie? Unterscheide dabei drei Arten von Aussagen: Tatsachenbehauptungen lassen sich mit Daten überprüfen, Werturteile messen etwas an Maßstäben wie Gerechtigkeit oder Freiheit, Prognosen sagen eine Entwicklung voraus. Signalwörter helfen: „belegt“, „vermutlich“, „sollte“ oder „wird“ zeigen, welche Art von Aussage vorliegt.",
+      "In der Interpretation fragst du nach Perspektive und Intention. Ein Institut, das einem Verband, einer Gewerkschaft oder einer Partei nahesteht, kann sorgfältig arbeiten und trotzdem bestimmte Fragen stellen und andere weglassen. Seriös heißt deshalb nicht automatisch neutral. Prüfe, wie groß die Datenbasis ist, ob eine Stichprobe zufällig gezogen wurde und ob die Schlussfolgerungen über das hinausgehen, was die Daten zeigen.",
+      "Am Ende beurteilst du den Text unter gesellschaftspolitischen Gesichtspunkten. Im Sachurteil prüfst du, ob die Argumentation stimmig und belegt ist. Im Werturteil nimmst du selbst Stellung und legst offen, an welchen Werten du misst. Ein gutes Urteil bezieht die stärkste Gegenposition ein, statt nur die schwächste zu widerlegen."
+    ],
+    "takeaway": "Eine Textquelle erschließt du in vier Schritten: formal einordnen, Inhalt und Argumentation analysieren, Perspektive und Intention deuten, dann Sach- und Werturteil getrennt formulieren. Seriös ist nicht dasselbe wie neutral.",
+    "sourceIds": [
+      "lehrplan",
+      "profil",
+      "wiki-quellenkritik",
+      "wiki-peer-review"
+    ],
+    "figures": [
+      "pf12-textquellen"
+    ],
+    "diagramKind": "chain",
+    "diagram": [
+      {
+        "head": "1 · Einordnen",
+        "body": "Autor, Herausgeber\nDatum, Textsorte",
+        "detail": "Wer spricht, wann, in welcher Form und für wen? Ohne diese Angaben lässt sich kein Text sicher beurteilen."
+      },
+      {
+        "head": "2 · Analysieren",
+        "body": "Frage, These\nArgumente, Belege",
+        "detail": "Zerlege die Argumentation: Welche These wird mit welchen Belegen gestützt? Trenne Tatsachen, Werturteile und Prognosen."
+      },
+      {
+        "head": "3 · Interpretieren",
+        "body": "Perspektive\nIntention",
+        "detail": "Welche Interessen könnten hinter dem Text stehen? Was wird betont, was fehlt?"
+      },
+      {
+        "head": "4 · Beurteilen",
+        "body": "Sachurteil\nWerturteil",
+        "detail": "Erst prüfst du die Stimmigkeit, dann nimmst du nach offengelegten Maßstäben Stellung."
+      }
+    ],
+    "kriterien": {
+      "title": "Kriterienkatalog: Textquelle analysieren",
+      "steps": [
+        "Verfasser, Herausgeber, Datum, Textsorte und Adressaten notieren.",
+        "Fragestellung und zentrale These in einem Satz formulieren.",
+        "Argumente und Belege ordnen; Tatsachen, Werturteile und Prognosen markieren.",
+        "Methode und Datenbasis prüfen: Wer wurde wie befragt oder untersucht?",
+        "Perspektive und mögliche Interessen benennen.",
+        "Sachurteil und begründetes Werturteil getrennt formulieren."
+      ]
+    },
+    "quiz": {
+      "question": "Ein Verband gibt eine Studie heraus, von deren Ergebnis er selbst profitiert. Was folgt daraus für deine Analyse?",
+      "answer": "Die Studie ist nicht automatisch falsch, aber Methode, Datenbasis und Schlussfolgerungen musst du besonders sorgfältig prüfen.",
+      "wrong": [
+        "Die Studie ist wertlos und darf in einer Analyse nicht verwendet werden.",
+        "Die Studie ist besonders glaubwürdig, weil der Verband das Thema am besten kennt."
+      ],
+      "explanation": "Interessen eines Herausgebers sind ein Grund zur genauen Prüfung, kein Urteil über das Ergebnis. Entscheidend sind offengelegte Methoden und Belege."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Aussagen einer Studie unterscheiden",
+      "instruction": "Ordne jede Aussage aus einer Modellstudie zur Wahlbeteiligung einer Aussageart zu.",
+      "categories": [
+        "Tatsachenbehauptung",
+        "Werturteil",
+        "Prognose"
+      ],
+      "entries": [
+        {
+          "text": "In der Modellstadt gaben 54 % der Wahlberechtigten ihre Stimme ab.",
+          "target": 0,
+          "feedback": "Ein Messwert, den du mit dem amtlichen Ergebnis überprüfen kannst."
+        },
+        {
+          "text": "Eine so niedrige Beteiligung ist ein Alarmzeichen für die Demokratie.",
+          "target": 1,
+          "feedback": "„Alarmzeichen“ bewertet den Wert an einem Maßstab."
+        },
+        {
+          "text": "Bei der nächsten Wahl wird die Beteiligung weiter sinken.",
+          "target": 2,
+          "feedback": "Eine Aussage über die Zukunft: Sie lässt sich erst später prüfen."
+        },
+        {
+          "text": "Befragt wurden 1 012 zufällig ausgewählte Wahlberechtigte.",
+          "target": 0,
+          "feedback": "Eine Angabe zur Methode, also eine überprüfbare Tatsache."
+        },
+        {
+          "text": "Die Stadt sollte Wahllokale an Berufsschulen einrichten.",
+          "target": 1,
+          "feedback": "„Sollte“ zeigt eine Forderung, also ein Werturteil."
+        },
+        {
+          "text": "Dürfen Jugendliche früher wählen, steigt langfristig die Beteiligung.",
+          "target": 2,
+          "feedback": "Eine Wenn-dann-Vorhersage über künftige Entwicklungen."
+        }
+      ],
+      "conclusion": "Wer Tatsachen, Werturteile und Prognosen auseinanderhält, erkennt, wo ein Text belegt, wo er bewertet und wo er spekuliert."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre, warum du bei einer wissenschaftlichen Studie zuerst Verfasser, Herausgeber und Methode prüfst, bevor du ihre Ergebnisse übernimmst.",
+        "hints": [
+          "Was verrät der Herausgeber über mögliche Interessen?",
+          "Was kann eine kleine oder nicht zufällige Stichprobe anrichten?"
+        ],
+        "model": "Verfasser und Herausgeber zeigen, aus welcher Perspektive eine Studie entstanden ist; ein interessengeleitetes Institut kann Fragen so stellen, dass ein gewünschtes Ergebnis wahrscheinlicher wird. Die Methode zeigt, wie belastbar die Ergebnisse sind: Eine kleine oder nicht zufällige Stichprobe lässt keine Aussagen über die ganze Bevölkerung zu. Erst wenn beides geprüft ist, kann ich einschätzen, wie weit ich den Ergebnissen trauen und sie in meine Argumentation übernehmen kann.",
+        "criteria": [
+          "Herausgeber und Interessen als Prüfgrund erklärt",
+          "Bedeutung der Methode und Datenbasis erläutert",
+          "Folge für die eigene Verwendung gezogen"
+        ]
+      },
+      "2": {
+        "prompt": "Ein arbeitgebernahes Institut sagt, ein höherer Mindestlohn koste Arbeitsplätze; eine gewerkschaftsnahe Studie kommt zum gegenteiligen Ergebnis. Entwickle ein begründetes Vorgehen, wie du beide Texte beurteilst.",
+        "hints": [
+          "Vergleiche Datenbasis, Zeitraum und Methode beider Studien.",
+          "Suche eine dritte, unabhängige Quelle, etwa eine Evaluation einer staatlichen Kommission."
+        ],
+        "model": "Ich lege beide Studien nebeneinander und prüfe zuerst, ob sie dieselbe Frage mit denselben Daten untersuchen: Zeitraum, Region und Messgröße können Ergebnisse erklären. Dann trenne ich Tatsachenbehauptungen von Prognosen und Werturteilen. Weil beide Herausgeber Interessen haben, ziehe ich eine unabhängige Quelle heran, etwa einen Bericht der Mindestlohnkommission oder eine Übersichtsarbeit, die mehrere Studien zusammenfasst. Mein Urteil stützt sich dann auf die Belege, nicht auf die Nähe zu einer Seite, und nennt offen, was unsicher bleibt.",
+        "criteria": [
+          "Methoden und Datenbasis systematisch verglichen",
+          "Unabhängige Vergleichsquelle einbezogen",
+          "Urteil mit offengelegter Unsicherheit begründet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pf12-visuell",
+    "lb": 1,
+    "lehrplan": "PuG12 LB 1: Methodenkompetenzen (in alle Lernbereiche integriert)",
+    "title": "Schaubilder, Statistiken und Wahlplakate durchschauen",
+    "period": "LB 1 · Visuelle Quellen",
+    "intro": "Ein Balken kann täuschen, ein Foto kann lügen, ein Plakat will verführen. Wer visuelle Quellen analysiert, erkennt Manipulationsversuche und kann ihnen begründet widersprechen.",
+    "grundwissen": [
+      "Achsenbeginn",
+      "Bezugsgröße",
+      "absolute und relative Zahlen",
+      "Bildmanipulation"
+    ],
+    "paragraphs": [
+      "Statistiken und Schaubilder wirken objektiv, sind aber gestaltet. Typische Fallen sind eine y-Achse, die nicht bei null beginnt, ein ausgewählter Zeitraum, der einen Trend übertreibt, fehlende Bezugsgrößen und der Vergleich absoluter Zahlen bei unterschiedlich großen Gruppen. Frage deshalb immer: Wer hat die Daten erhoben, was genau wurde gemessen, in welcher Einheit, für welchen Zeitraum und im Vergleich womit?",
+      "Bei Umfragen kommt die Fehlertoleranz hinzu. Bei rund 1 000 Befragten liegt sie je nach Anteil bei etwa zwei bis drei Prozentpunkten. Liegen zwei Parteien bei 31 % und 29 %, ist der Abstand deshalb statistisch nicht gesichert. Ein Diagramm mit gekürzter Achse lässt ihn trotzdem riesig erscheinen.",
+      "Fotografien und Bilder zeigen einen Ausschnitt. Der Bildausschnitt, die Perspektive, das Licht und die Auswahl des Moments lenken die Deutung, selbst wenn nichts bearbeitet wurde. Hinzu kommen Bearbeitungen und mit künstlicher Intelligenz erzeugte Bilder. Eine Rückwärtssuche nach Bildern zeigt oft, ob ein Foto aus einem anderen Zusammenhang stammt.",
+      "Wahlplakate verbinden Bild, Slogan und Parteilogo zu einer zugespitzten Botschaft. Analysiere, wer abgebildet ist, welche Gefühle Farben und Blicke wecken, was der Slogan verspricht und was er verschweigt. Wer die Technik erkennt, kann argumentativ antworten, etwa indem er nach Zahlen, Quellen oder Folgen eines Versprechens fragt."
+    ],
+    "takeaway": "Prüfe bei jeder visuellen Quelle Herkunft, Messgröße, Achsen, Zeitraum und Bezugsgröße, bei Bildern Ausschnitt und Zusammenhang. Manipulation erkennst du am Abstand zwischen Darstellung und Daten.",
+    "sourceIds": [
+      "lehrplan",
+      "bsi-deepfakes",
+      "bpb-wahlplakate"
+    ],
+    "figures": [
+      "pf12-visuell"
+    ],
+    "diagramKind": "cards",
+    "diagram": [
+      {
+        "head": "Gekürzte Achse",
+        "body": "Achse beginnt nicht bei 0\nkleine Unterschiede wirken groß",
+        "detail": "Ein Säulendiagramm muss bei null beginnen, sonst stimmen die Größenverhältnisse der Säulen nicht."
+      },
+      {
+        "head": "Gewählter Zeitraum",
+        "body": "Start- und Endpunkt\nformen den Trend",
+        "detail": "Wer den Startpunkt geschickt wählt, kann aus einer Schwankung einen Absturz machen."
+      },
+      {
+        "head": "Bildausschnitt",
+        "body": "Perspektive, Moment\nKontext fehlt",
+        "detail": "Ein halbleerer Platz kann aus anderem Winkel voll wirken. Frag nach dem ganzen Bild und nach Ort und Datum."
+      },
+      {
+        "head": "Wahlplakat",
+        "body": "Bild, Slogan, Logo\nGefühl statt Beleg",
+        "detail": "Plakate wirken über Emotionen. Frage, welche Behauptung im Slogan steckt und wie sie sich belegen ließe."
+      }
+    ],
+    "lab": "achse",
+    "kriterien": {
+      "title": "Kriterienkatalog: Schaubild oder Statistik prüfen",
+      "steps": [
+        "Quelle, Erhebungszeitpunkt und Auftraggeber feststellen.",
+        "Messgröße, Einheit und Bezugsgröße bestimmen.",
+        "Achsen, Skalen und Zeitraum kontrollieren.",
+        "Absolute und relative Zahlen unterscheiden.",
+        "Fehlertoleranz bei Umfragen beachten.",
+        "Aussage der Grafik mit den Daten vergleichen und Abweichungen benennen."
+      ]
+    },
+    "quiz": {
+      "question": "Ein Säulendiagramm zeigt 31 % und 29 %, die y-Achse beginnt bei 28 %. Was ist die zentrale Manipulation?",
+      "answer": "Die gekürzte Achse lässt die erste Säule dreimal so hoch wirken, obwohl der Unterschied nur zwei Prozentpunkte beträgt.",
+      "wrong": [
+        "Prozentangaben dürfen in Säulendiagrammen grundsätzlich nicht verwendet werden.",
+        "Das Diagramm ist korrekt, weil die Zahlen an den Säulen stimmen."
+      ],
+      "explanation": "Richtige Zahlen schützen nicht vor einem falschen Eindruck. Bei 28 % Achsenbeginn sind die sichtbaren Säulen 3 und 1 Einheiten hoch."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Manipulationstechniken erkennen",
+      "instruction": "Ordne jeden Befund der passenden Technik zu.",
+      "categories": [
+        "Darstellung der Daten",
+        "Auswahl der Daten",
+        "Bild und Kontext"
+      ],
+      "entries": [
+        {
+          "text": "Die y-Achse eines Balkendiagramms beginnt bei 90 %.",
+          "target": 0,
+          "feedback": "Die Daten stimmen, ihre Darstellung verzerrt die Größenverhältnisse."
+        },
+        {
+          "text": "Eine Kriminalstatistik beginnt im Jahr mit den wenigsten Fällen.",
+          "target": 1,
+          "feedback": "Der gewählte Startpunkt formt den Trend."
+        },
+        {
+          "text": "Ein Foto einer Demonstration von 2015 erscheint als aktuelles Bild.",
+          "target": 2,
+          "feedback": "Echtes Bild, falscher Zusammenhang: Eine Rückwärtssuche deckt so etwas oft auf."
+        },
+        {
+          "text": "Ein Plakat vergleicht absolute Zahlen zweier unterschiedlich großer Länder.",
+          "target": 1,
+          "feedback": "Ohne Bezugsgröße pro Einwohner ist der Vergleich schief."
+        },
+        {
+          "text": "Eine Kreisgrafik ist dreidimensional gekippt, das vordere Stück wirkt größer.",
+          "target": 0,
+          "feedback": "Die 3‑D-Darstellung verändert die wahrgenommenen Flächen."
+        },
+        {
+          "text": "Ein Politiker wird nur von unten fotografiert und wirkt übermächtig.",
+          "target": 2,
+          "feedback": "Die Perspektive lenkt die Wirkung, ohne dass das Bild bearbeitet ist."
+        }
+      ],
+      "conclusion": "Manipulation steckt in Darstellung, Auswahl oder Kontext. Wer gezielt nachfragt, kann mit denselben Daten widersprechen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre am Beispiel einer gekürzten y-Achse, wie ein Schaubild mit richtigen Zahlen einen falschen Eindruck erzeugen kann.",
+        "hints": [
+          "Vergleiche die sichtbaren Säulenhöhen mit den Werten.",
+          "Was müsste eine faire Darstellung zeigen?"
+        ],
+        "model": "Beginnt die y-Achse nicht bei null, zeigt das Diagramm nur die Spitzen der Säulen. Bei 31 % und 29 % und einem Achsenbeginn bei 28 % ist die erste Säule sichtbar drei Einheiten hoch, die zweite nur eine. Das Auge vergleicht Flächen und Längen und liest ein Verhältnis von drei zu eins, obwohl der Unterschied nur zwei Prozentpunkte beträgt. Eine faire Darstellung beginnt bei null oder kennzeichnet die Kürzung deutlich mit einem Achsenbruch.",
+        "criteria": [
+          "Mechanismus der gekürzten Achse erklärt",
+          "Unterschied zwischen Eindruck und Daten benannt",
+          "Faire Darstellung beschrieben"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Wahlplakat zeigt eine Grafik „Explodierende Kosten!“ mit einer steil steigenden Kurve ohne Achsenbeschriftung. Entwirf eine argumentative Antwort, die die Manipulation offenlegt, ohne selbst zu polemisieren.",
+        "hints": [
+          "Welche Angaben fehlen der Grafik?",
+          "Wie kannst du sachlich nachfragen und eine eigene Einordnung anbieten?"
+        ],
+        "model": "Die Grafik behauptet eine Explosion, nennt aber weder Einheit noch Zeitraum noch Quelle. Ich würde fragen: Um welche Kosten geht es, gemessen in Euro oder Prozent, seit wann und im Vergleich womit? Eine Kurve ohne beschriftete Achsen kann jede Steigung zeigen. Sachlich bleibe ich, wenn ich nicht die Partei angreife, sondern die Darstellung prüfe und, wo möglich, die Zahlen aus einer amtlichen Statistik daneben stelle. So kann jede und jeder selbst urteilen.",
+        "criteria": [
+          "Fehlende Angaben präzise benannt",
+          "Sachliche Gegenfragen formuliert",
+          "Eigene Einordnung mit überprüfbarer Quelle vorgeschlagen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pf12-karikatur",
+    "lb": 1,
+    "lehrplan": "PuG12 LB 1: Methodenkompetenzen (in alle Lernbereiche integriert)",
+    "title": "Politische Karikaturen beurteilen",
+    "period": "LB 1 · Karikaturen",
+    "intro": "Eine Karikatur übertreibt, um zuzuspitzen. Sie fordert dich heraus, ihre Aussage zu entschlüsseln und selbst Stellung zu nehmen.",
+    "grundwissen": [
+      "Symbol",
+      "Übertreibung",
+      "Personifikation",
+      "Aussage der Karikatur"
+    ],
+    "paragraphs": [
+      "Politische Karikaturen kommentieren aktuelle Ereignisse mit zeichnerischen Mitteln. Sie arbeiten mit Übertreibung, Vereinfachung und Symbolen: Der Bundesadler steht für den Staat, ein Sternenkranz für die EU, eine Waage für Gerechtigkeit, ein sinkendes Schiff für eine Krise. Personen werden an typischen Merkmalen erkennbar überzeichnet, Staaten oft als Figuren dargestellt.",
+      "Die Analyse beginnt mit der Beschreibung: Was ist zu sehen, wer oder was ist dargestellt, welche Texte, Sprechblasen und Bildunterschriften gibt es? Nenne außerdem Zeichnerin oder Zeichner, Erscheinungsort und Datum. Erst dann deutest du die Symbole und stellst den Bezug zum politischen Ereignis her, auf das die Karikatur anspielt.",
+      "Im dritten Schritt formulierst du die Aussage in einem Satz: Welche Kritik oder Position vertritt die Karikatur? Hier liegt die eigentliche Leistung, denn Karikaturen sagen ihre Botschaft selten wörtlich. Achte darauf, was die Übertreibung verzerrt und welche Gesichtspunkte sie ausblendet.",
+      "Zum Schluss beurteilst du die Aussage und vertrittst begründet eine eigene Position. Ist die Kritik berechtigt, einseitig oder unfair? Eine gute Beurteilung erkennt an, dass Zuspitzung zum Wesen der Karikatur gehört. Sie fragt aber, ob die Zuspitzung einen wahren Kern trifft. Karikaturen sind durch die Meinungs- und Kunstfreiheit geschützt, auch wenn sie Mächtige verspotten."
+    ],
+    "takeaway": "Eine Karikatur analysierst du in vier Schritten: beschreiben, Symbole und Anlass deuten, Aussage in einem Satz formulieren, dann die Aussage beurteilen und eine eigene, begründete Position vertreten.",
+    "sourceIds": [
+      "lehrplan",
+      "wiki-karikatur",
+      "gg-art5"
+    ],
+    "figures": [
+      "pf12-karikatur"
+    ],
+    "diagramKind": "chain",
+    "diagram": [
+      {
+        "head": "Beschreiben",
+        "body": "Figuren, Symbole\nTexte, Quelle",
+        "detail": "Halte fest, was zu sehen ist, ohne schon zu deuten. Nenne Zeichner, Datum und Medium."
+      },
+      {
+        "head": "Deuten",
+        "body": "Symbole entschlüsseln\nAnlass bestimmen",
+        "detail": "Was bedeuten Adler, Waage, Schiff oder Figur? Auf welches Ereignis spielt das Bild an?"
+      },
+      {
+        "head": "Aussage",
+        "body": "Kernkritik\nin einem Satz",
+        "detail": "Formuliere die Botschaft so, dass sie ohne das Bild verständlich ist."
+      },
+      {
+        "head": "Beurteilen",
+        "body": "berechtigt? einseitig?\neigene Position",
+        "detail": "Prüfe den wahren Kern der Zuspitzung und begründe deine eigene Stellungnahme."
+      }
+    ],
+    "kriterien": {
+      "title": "Kriterienkatalog: Karikatur interpretieren",
+      "steps": [
+        "Zeichner, Erscheinungsdatum und Medium nennen.",
+        "Bildelemente, Figuren und Texte beschreiben.",
+        "Symbole und Übertreibungen deuten.",
+        "Politischen Anlass bestimmen.",
+        "Aussage der Karikatur in einem Satz formulieren.",
+        "Aussage beurteilen und eigene Position begründen."
+      ]
+    },
+    "quiz": {
+      "question": "Eine Karikatur zeigt Regierungsmitglieder, die an verschiedenen Enden eines Seils ziehen. Welche Aussage liegt am nächsten?",
+      "answer": "Die Koalition ist zerstritten und blockiert sich gegenseitig.",
+      "wrong": [
+        "Die Regierung betreibt erfolgreich Sport und fördert die Gesundheit.",
+        "Die Regierung arbeitet geschlossen an einem gemeinsamen Ziel."
+      ],
+      "explanation": "Das Tauziehen ist ein klassisches Symbol für Gegeneinander. Die Aussage formulierst du als politische Kritik, nicht als Beschreibung des Bildes."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Symbole in Karikaturen deuten",
+      "instruction": "Ordne jedem Bildelement seine typische Bedeutung zu.",
+      "categories": [
+        "Staat und Institutionen",
+        "Krise und Gefahr",
+        "Werte und Ziele"
+      ],
+      "entries": [
+        {
+          "text": "Bundesadler",
+          "target": 0,
+          "feedback": "Das Wappentier steht für die Bundesrepublik und ihre Organe."
+        },
+        {
+          "text": "Sinkendes Schiff",
+          "target": 1,
+          "feedback": "Ein Schiff in Seenot zeigt eine Krise oder drohendes Scheitern."
+        },
+        {
+          "text": "Waage",
+          "target": 2,
+          "feedback": "Die Waage steht für Gerechtigkeit und Abwägung."
+        },
+        {
+          "text": "Sternenkranz auf blauem Grund",
+          "target": 0,
+          "feedback": "Die zwölf Sterne der Europaflagge stehen für die EU und Europa."
+        },
+        {
+          "text": "Zündschnur an einem Fass",
+          "target": 1,
+          "feedback": "Ein Pulverfass mit brennender Lunte zeigt eine Lage kurz vor der Eskalation."
+        },
+        {
+          "text": "Friedenstaube",
+          "target": 2,
+          "feedback": "Die Taube mit Ölzweig steht für das Ziel Frieden."
+        }
+      ],
+      "conclusion": "Karikaturen nutzen eine gemeinsame Bildsprache. Wer sie kennt, kann die Aussage zuverlässig entschlüsseln."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre, warum du bei einer Karikatur erst beschreibst und dann deutest, und warum die Aussage in einem Satz wichtig ist.",
+        "hints": [
+          "Was passiert, wenn man sofort deutet?",
+          "Warum hilft ein Satz ohne Bildbezug?"
+        ],
+        "model": "Beschreibe ich zuerst, halte ich fest, was tatsächlich zu sehen ist, und vermeide, dass meine Vorannahmen das Bild überlagern. Die Deutung stützt sich dann auf erkennbare Symbole und den Anlass. Die Aussage in einem Satz zwingt mich, die eigentliche Kritik zu benennen, etwa „Die Koalition blockiert sich selbst“. Erst auf dieser Grundlage kann ich prüfen, ob die Kritik berechtigt ist.",
+        "criteria": [
+          "Funktion der Beschreibung erklärt",
+          "Deutung an Symbole und Anlass gebunden",
+          "Nutzen der Aussage in einem Satz begründet"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Karikatur zeigt die EU als schwerfälligen Riesen, der über ein winziges Problem stolpert. Beurteile die Aussage und vertritt eine eigene, begründete Position.",
+        "hints": [
+          "Welcher wahre Kern könnte in der Kritik stecken?",
+          "Welche Gesichtspunkte blendet die Übertreibung aus?"
+        ],
+        "model": "Die Karikatur kritisiert, die EU sei zu groß und zu langsam, um einfache Probleme zu lösen. Ein wahrer Kern liegt darin, dass Entscheidungen unter 27 Staaten oft lange dauern, besonders wo Einstimmigkeit gilt. Die Übertreibung blendet aber aus, dass viele grenzüberschreitende Probleme gerade nicht klein sind und ein einzelner Staat sie nicht lösen kann. Ich halte die Kritik deshalb für teilweise berechtigt: Sie trifft die Verfahren, nicht den Sinn gemeinsamer Lösungen.",
+        "criteria": [
+          "Aussage der Karikatur treffend formuliert",
+          "Wahrer Kern und Ausblendungen abgewogen",
+          "Eigene Position klar begründet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pf12-karten",
+    "lb": 1,
+    "lehrplan": "PuG12 LB 1: Methodenkompetenzen (in alle Lernbereiche integriert)",
+    "title": "Karten zu aktuellen Themen analysieren",
+    "period": "LB 1 · Thematische Karten",
+    "intro": "Karten zeigen nicht nur, wo etwas ist, sondern auch, wie man es sehen soll. Wer Klassen, Farben und Ausschnitt durchschaut, kann mit Karten sauber argumentieren.",
+    "grundwissen": [
+      "thematische Karte",
+      "Legende",
+      "Klassenbildung",
+      "Maßstab"
+    ],
+    "paragraphs": [
+      "Thematische Karten stellen Daten im Raum dar: Wahlergebnisse nach Wahlkreisen, Einkommen nach Landkreisen, Konfliktgebiete oder Migrationsrouten. Ihre wichtigsten Bausteine sind Titel, Legende, Maßstab, Quelle und Datum. Ohne Legende weißt du nicht, was eine Farbe bedeutet; ohne Datum nicht, ob die Lage noch aktuell ist.",
+      "Choroplethenkarten färben Flächen nach Werten ein. Dafür werden die Daten in Klassen eingeteilt. Wo die Klassengrenzen liegen, entscheidet die Kartenautorin. Dieselben Daten können deshalb eine Karte überwiegend dunkel oder überwiegend hell erscheinen lassen. Große, dünn besiedelte Flächen wirken außerdem bedeutender als kleine, dicht besiedelte Städte.",
+      "Bei Karten zu Konflikten und Wanderungen kommen Pfeile, Symbole und Ausschnitt hinzu. Dicke Pfeile wirken bedrohlich, ein enger Ausschnitt lässt Zusammenhänge verschwinden, eine Projektion verzerrt Größenverhältnisse. Frage immer, wer die Karte erstellt hat und wozu.",
+      "Für eine Argumentation beschreibst du zuerst die Verteilung, benennst Schwerpunkte und Ausnahmen, erklärst sie mit Zusatzwissen und ziehst dann eine Schlussfolgerung. Eine schlüssige Stellungnahme trennt das, was die Karte zeigt, von dem, was du aus ihr folgerst."
+    ],
+    "takeaway": "Prüfe bei jeder thematischen Karte Titel, Legende, Quelle, Datum und Klassengrenzen. Dieselben Daten wirken mit anderen Klassen ganz anders; Fläche ist nicht gleich Bevölkerung.",
+    "sourceIds": [
+      "lehrplan",
+      "wiki-choroplethenkarte",
+      "bundeswahlleiterin"
+    ],
+    "figures": [
+      "pf12-karten"
+    ],
+    "diagramKind": "cards",
+    "diagram": [
+      {
+        "head": "Legende",
+        "body": "Farben und Klassen\nerst lesen",
+        "detail": "Die Legende ist der Schlüssel. Ohne sie lassen sich Farben nicht deuten."
+      },
+      {
+        "head": "Klassengrenzen",
+        "body": "gleiche Daten\nanderer Eindruck",
+        "detail": "Wer die Grenzen verschiebt, verändert die Botschaft einer Karte, ohne einen Wert zu ändern."
+      },
+      {
+        "head": "Fläche ≠ Menschen",
+        "body": "Land wirkt groß\nStadt wirkt klein",
+        "detail": "Ein großer Landkreis mit wenigen Einwohnern prägt das Kartenbild stärker als eine Großstadt."
+      },
+      {
+        "head": "Ausschnitt und Pfeile",
+        "body": "Zoom, Projektion\nPfeildicke",
+        "detail": "Ausschnitt und Symbolgröße lenken die Aufmerksamkeit und können dramatisieren."
+      }
+    ],
+    "lab": "karte",
+    "kriterien": {
+      "title": "Kriterienkatalog: Thematische Karte auswerten",
+      "steps": [
+        "Titel, Quelle, Datum und Kartentyp feststellen.",
+        "Legende, Klassengrenzen und Maßstab prüfen.",
+        "Räumliche Verteilung beschreiben: Schwerpunkte und Ausnahmen.",
+        "Verteilung mit Zusatzwissen erklären.",
+        "Gestaltungsentscheidungen auf ihre Wirkung prüfen.",
+        "Schlussfolgerung ziehen und eigene Position begründen."
+      ]
+    },
+    "quiz": {
+      "question": "Zwei Karten zeigen dieselben Daten zur Wahlbeteiligung, wirken aber völlig verschieden. Was ist die wahrscheinlichste Ursache?",
+      "answer": "Die Karten verwenden unterschiedliche Klassengrenzen für die Farbstufen.",
+      "wrong": [
+        "Eine der Karten muss falsche Zahlen enthalten.",
+        "Thematische Karten können Wahldaten grundsätzlich nicht darstellen."
+      ],
+      "explanation": "Klassengrenzen legt die Kartenautorin fest. Sie bestimmen, welche Flächen dunkel oder hell erscheinen, ohne dass sich ein Wert ändert."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Eine Karte in der richtigen Reihenfolge auswerten",
+      "instruction": "Bringe die Arbeitsschritte in eine sinnvolle Reihenfolge.",
+      "categories": [],
+      "entries": [
+        {
+          "text": "Titel, Quelle und Datum der Karte feststellen",
+          "target": 0,
+          "feedback": "Zuerst klärst du, worüber die Karte Auskunft gibt und wie aktuell sie ist."
+        },
+        {
+          "text": "Legende und Klassengrenzen lesen",
+          "target": 1,
+          "feedback": "Erst die Legende macht die Farben verständlich."
+        },
+        {
+          "text": "Räumliche Verteilung mit Schwerpunkten beschreiben",
+          "target": 2,
+          "feedback": "Jetzt beschreibst du, was die Karte zeigt."
+        },
+        {
+          "text": "Verteilung mit Zusatzwissen erklären",
+          "target": 3,
+          "feedback": "Erklärungen kommen erst nach der Beschreibung."
+        },
+        {
+          "text": "Begründet Stellung beziehen",
+          "target": 4,
+          "feedback": "Am Ende steht dein eigenes Urteil."
+        }
+      ],
+      "conclusion": "Erst lesen, dann beschreiben, dann erklären, dann urteilen: So bleibt deine Argumentation nachvollziehbar."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre, warum Klassengrenzen und Flächengrößen die Aussage einer Choroplethenkarte zur Wahlbeteiligung beeinflussen.",
+        "hints": [
+          "Nutze das Labor mit den sechs Modellkreisen.",
+          "Denke an große Landkreise und kleine Städte."
+        ],
+        "model": "Eine Choroplethenkarte teilt Werte in Klassen ein. Liegt die Grenze bei 64 %, erscheinen in meinem Modell drei von sechs Kreisen dunkel; liegt sie bei 72 %, nur einer. Die Daten sind gleich, die Botschaft nicht. Außerdem prägen große Flächen das Bild stärker: Ein dünn besiedelter Landkreis mit niedriger Beteiligung kann die Karte dominieren, obwohl in einer kleinen Stadt mehr Menschen leben. Deshalb müssen Klassengrenzen offen und sachgerecht gewählt sein.",
+        "criteria": [
+          "Wirkung der Klassengrenzen erklärt",
+          "Verhältnis von Fläche und Bevölkerung berücksichtigt",
+          "Folgerung für eine faire Karte gezogen"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Partei veröffentlicht eine Karte, auf der Deutschland in Kreisen mit hoher Kriminalität dunkelrot erscheint. Entwickle Fragen, mit denen du die Karte prüfst, und eine Stellungnahme zu ihrer Verwendung im Wahlkampf.",
+        "hints": [
+          "Welche Angaben zur Messgröße und Bezugsgröße brauchst du?",
+          "Welche Absicht könnte der Herausgeber verfolgen?"
+        ],
+        "model": "Ich frage: Welche Quelle und welches Jahr? Sind es absolute Fallzahlen oder Fälle pro 100 000 Einwohner? Wo liegen die Klassengrenzen, und warum wurde Dunkelrot gewählt? Erfasst die Statistik angezeigte Taten oder tatsächliche Kriminalität? Eine Partei will mit der Karte Aufmerksamkeit und Zustimmung gewinnen; das ist legitim, aber eine Karte ohne offengelegte Bezugsgröße und Klassen dramatisiert. Ich halte sie nur für verwendbar, wenn diese Angaben vorliegen und mit amtlichen Daten übereinstimmen.",
+        "criteria": [
+          "Prüffragen zu Quelle, Bezugsgröße und Klassen gestellt",
+          "Intention des Herausgebers einbezogen",
+          "Begründete Stellungnahme formuliert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pf12-nachrichten",
+    "lb": 1,
+    "lehrplan": "PuG12 LB 1: Methodenkompetenzen (in alle Lernbereiche integriert)",
+    "title": "Film-, Ton- und Nachrichtenquellen beurteilen",
+    "period": "LB 1 · Nachrichten und Videos",
+    "intro": "Ein kurzer Clip, ein Podcast, eine Eilmeldung: Bevor du sie zur Grundlage deiner Meinung machst, prüfst du Absicht, Glaubwürdigkeit und Informationsgehalt.",
+    "grundwissen": [
+      "Nachricht und Kommentar",
+      "Glaubwürdigkeit",
+      "Deepfake",
+      "Desinformation"
+    ],
+    "paragraphs": [
+      "Nachrichtenquellen unterscheiden sich in ihrer Absicht. Eine Nachricht soll informieren, ein Kommentar Meinung bilden, Werbung verkaufen, Propaganda lenken. Seriöser Journalismus trennt Nachricht und Meinung sichtbar und folgt Regeln wie dem Pressekodex: Sorgfalt, Prüfung durch eine zweite Quelle, Richtigstellung von Fehlern. In Videos und Podcasts verschwimmen diese Grenzen leicht, weil Musik, Schnitt und Stimme Gefühle erzeugen.",
+      "Die Glaubwürdigkeit prüfst du an der Herkunft: Wer hat den Beitrag produziert, gibt es ein Impressum, wird die Quelle der Bilder genannt? Wird ein Ereignis von mehreren unabhängigen Redaktionen berichtet? Bei Videos aus sozialen Netzwerken hilft der Blick auf das Konto, auf frühere Beiträge und auf die Frage, ob Bilder aus einem anderen Zusammenhang stammen.",
+      "Neue Technik erschwert die Prüfung. Mit künstlicher Intelligenz lassen sich Stimmen und Gesichter täuschend echt nachbilden. Solche Deepfakes verraten sich manchmal durch unnatürliche Bewegungen, Licht oder Lippenbewegungen, aber nicht zuverlässig. Wichtiger ist deshalb die Frage: Ist es plausibel, dass diese Person das gesagt hat, und berichten seriöse Quellen darüber?",
+      "Den Informationsgehalt misst du daran, wie viele überprüfbare Fakten ein Beitrag enthält und wie viel davon Deutung, Gefühl oder Unterhaltung ist. In deine Meinungsbildung beziehst du Beiträge entsprechend gewichtet ein: Eine gut belegte Reportage zählt mehr als ein emotionaler Kurzclip, auch wenn der Clip mehr Klicks hat."
+    ],
+    "takeaway": "Beurteile Nachrichten, Filme und Tonbeiträge nach Intention, Glaubwürdigkeit und Informationsgehalt. Prüfe Herkunft und Bestätigung durch unabhängige Quellen, bevor ein Beitrag deine Meinung prägt.",
+    "sourceIds": [
+      "lehrplan",
+      "presserat-kodex",
+      "bsi-deepfakes",
+      "klicksafe-desinformation"
+    ],
+    "figures": [
+      "pf12-nachrichten"
+    ],
+    "diagramKind": "cards",
+    "diagram": [
+      {
+        "head": "Intention",
+        "body": "informieren? meinen?\nverkaufen? lenken?",
+        "detail": "Nachricht, Kommentar, Werbung und Propaganda verfolgen unterschiedliche Ziele. Erkenne zuerst, was der Beitrag will."
+      },
+      {
+        "head": "Glaubwürdigkeit",
+        "body": "Herkunft, Impressum\nunabhängige Bestätigung",
+        "detail": "Wer steht hinter dem Beitrag, und berichten andere seriöse Quellen dasselbe?"
+      },
+      {
+        "head": "Informationsgehalt",
+        "body": "überprüfbare Fakten\nvs. Gefühl und Deutung",
+        "detail": "Zähle, was sich belegen lässt, und trenne es von Musik, Schnitt und Stimmungsmache."
+      }
+    ],
+    "kriterien": {
+      "title": "Kriterienkatalog: Nachrichten- oder Videoquelle prüfen",
+      "steps": [
+        "Produzent, Konto oder Sender und Veröffentlichungsdatum feststellen.",
+        "Beitragsart bestimmen: Nachricht, Kommentar, Werbung, Unterhaltung.",
+        "Herkunft von Bildern und Tönen prüfen.",
+        "Bestätigung durch unabhängige seriöse Quellen suchen.",
+        "Überprüfbare Fakten von Deutung und Gefühl trennen.",
+        "Gewicht des Beitrags für die eigene Meinungsbildung festlegen."
+      ]
+    },
+    "quiz": {
+      "question": "Ein Video zeigt angeblich eine Politikerin mit einer skandalösen Aussage. Was ist der verlässlichste erste Prüfschritt?",
+      "answer": "Prüfen, ob seriöse unabhängige Redaktionen über die Aussage berichten und woher das Video stammt.",
+      "wrong": [
+        "Prüfen, wie oft das Video geteilt wurde: Viele Aufrufe sprechen für Echtheit.",
+        "Auf Bildfehler achten: Ohne sichtbare Fehler ist das Video sicher echt."
+      ],
+      "explanation": "Reichweite belegt nichts, und gute Deepfakes zeigen keine sichtbaren Fehler. Herkunft und unabhängige Bestätigung sind die stärksten Prüfsteine."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Beiträge nach ihrer Intention ordnen",
+      "instruction": "Ordne jeden Beitrag seiner vorrangigen Absicht zu.",
+      "categories": [
+        "Informieren",
+        "Meinung bilden",
+        "Lenken oder verkaufen"
+      ],
+      "entries": [
+        {
+          "text": "Kurzmeldung: Der Bundestag hat das Gesetz mit 412 Stimmen beschlossen.",
+          "target": 0,
+          "feedback": "Eine überprüfbare Tatsachenmeldung ohne Wertung."
+        },
+        {
+          "text": "Kommentar: Dieses Gesetz kommt zehn Jahre zu spät.",
+          "target": 1,
+          "feedback": "Eine namentlich gekennzeichnete Meinung."
+        },
+        {
+          "text": "Influencer-Clip mit Rabattcode für ein Produkt und politischem Seitenhieb",
+          "target": 2,
+          "feedback": "Die Werbeabsicht steht im Vordergrund; die Politik dient der Aufmerksamkeit."
+        },
+        {
+          "text": "Staatssender eines autoritären Landes zeigt nur jubelnde Menschen.",
+          "target": 2,
+          "feedback": "Gelenkte Auswahl, die ein Bild erzeugen soll: Propaganda."
+        },
+        {
+          "text": "Interview, in dem eine Expertin ihre Einschätzung begründet",
+          "target": 1,
+          "feedback": "Eine begründete, aber persönliche Einschätzung."
+        },
+        {
+          "text": "Liveübertragung einer Bundestagsdebatte ohne Kommentar",
+          "target": 0,
+          "feedback": "Die Debatte wird dokumentiert, ohne dass die Redaktion wertet."
+        }
+      ],
+      "conclusion": "Wer die Absicht eines Beitrags erkennt, kann ihn richtig gewichten."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre, woran du die Glaubwürdigkeit eines politischen Videos in sozialen Netzwerken prüfen kannst.",
+        "hints": [
+          "Denke an Konto, Herkunft der Bilder und andere Quellen.",
+          "Warum reicht es nicht, auf Bildfehler zu achten?"
+        ],
+        "model": "Ich prüfe zuerst, wer das Video veröffentlicht hat: ein bekanntes Medium mit Impressum oder ein anonymes Konto ohne frühere seriöse Beiträge. Dann suche ich nach der ursprünglichen Quelle der Bilder, etwa mit einer Rückwärtssuche. Am wichtigsten ist, ob unabhängige seriöse Redaktionen dasselbe berichten. Auf Bildfehler allein verlasse ich mich nicht, weil Deepfakes inzwischen so gut sein können, dass man ihnen nichts ansieht.",
+        "criteria": [
+          "Herkunft und Absender als Kriterium erklärt",
+          "Unabhängige Bestätigung als Prüfschritt genannt",
+          "Grenzen der Erkennung von Deepfakes berücksichtigt"
+        ]
+      },
+      "2": {
+        "prompt": "Kurz vor einer Wahl verbreitet sich eine Tonaufnahme, in der ein Kandidat angeblich Wählergruppen beleidigt. Beurteile, wie Medien, Plattformen und du selbst verantwortlich damit umgehen sollten.",
+        "hints": [
+          "Was spricht dafür, vorsichtig zu sein, auch wenn die Aufnahme echt sein könnte?",
+          "Welche Rolle spielen Zeitdruck und Reichweite?"
+        ],
+        "model": "Eine kurz vor der Wahl auftauchende Aufnahme kann echt sein, aber auch ein gezielt gesetzter Deepfake, dessen Widerlegung erst nach der Wahl käme. Seriöse Medien sollten die Herkunft prüfen, den Kandidaten befragen und offenlegen, was gesichert ist. Plattformen sollten ungeprüfte Inhalte kennzeichnen, statt sie durch ihre Algorithmen zu verstärken. Ich selbst teile die Aufnahme nicht, solange sie nicht bestätigt ist, weil ich sonst an einer möglichen Manipulation der Wahl mitwirke.",
+        "criteria": [
+          "Risiko einer gezielten Fälschung erkannt",
+          "Verantwortung von Medien und Plattformen unterschieden",
+          "Eigenes Handeln begründet abgeleitet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pf12-reden",
+    "lb": 1,
+    "lehrplan": "PuG12 LB 1: Methodenkompetenzen (in alle Lernbereiche integriert)",
+    "title": "Politische Reden beurteilen und selbst mitdiskutieren",
+    "period": "LB 1 · Reden und Diskussion",
+    "intro": "Reden wollen überzeugen. Wer ihre Mittel erkennt, kann ihre Bedeutung für das eigene Leben einschätzen und in Diskussionen selbst sachlich und wirksam auftreten.",
+    "grundwissen": [
+      "Rhetorische Mittel",
+      "Argument",
+      "Scheinargument",
+      "Diskussionsregeln"
+    ],
+    "paragraphs": [
+      "Politische Reden haben einen Anlass, ein Publikum und ein Ziel: eine Regierungserklärung im Bundestag, eine Wahlkampfrede auf dem Marktplatz, eine Ansprache des Bundespräsidenten. Zur Analyse gehört deshalb zuerst die Redesituation. Danach fragst du, welche Forderungen oder Ankündigungen die Rede enthält und was sie für dich bedeuten würden, etwa für Ausbildung, Steuern oder Wehrdienst.",
+      "Reden überzeugen mit Argumenten, aber auch mit rhetorischen Mitteln. Dazu gehören die Wir-Form, die Nähe schafft, rhetorische Fragen, Dreierfiguren, Bilder und Vergleiche, Wiederholungen und das gezielte Wecken von Gefühlen wie Stolz, Angst oder Empörung. Diese Mittel sind nicht verwerflich, sie gehören zur Demokratie. Problematisch werden sie, wenn sie Argumente ersetzen.",
+      "Scheinargumente erkennst du daran, dass sie ablenken statt begründen: Angriffe auf die Person statt auf die Sache, falsche Alternativen („entweder wir oder das Chaos“), Strohmann-Argumente, die der Gegenseite eine schwächere Position unterstellen, oder Berufung auf „alle wissen doch“. Wer sie benennt, entzieht ihnen die Wirkung.",
+      "In eigenen Diskussionen hilft eine klare Struktur: Behauptung, Begründung, Beispiel, Folgerung. Höre zu, beziehe dich auf das Gesagte, trenne Person und Sache und lass dich von besseren Argumenten überzeugen. So nimmst du aktiv an politischen Diskussionen teil, in der Klasse, in der Schülervertretung oder bei einer Bürgerversammlung."
+    ],
+    "takeaway": "Beurteile eine Rede nach Situation, Inhalt, Mitteln und Folgen für deine Lebenswelt. Argumente begründen, Scheinargumente lenken ab. In Diskussionen trägst du Behauptung, Begründung, Beispiel und Folgerung vor.",
+    "sourceIds": [
+      "lehrplan",
+      "wiki-rhetorisches-stilmittel",
+      "bundestag-mediathek"
+    ],
+    "figures": [
+      "pf12-reden"
+    ],
+    "diagramKind": "chain",
+    "diagram": [
+      {
+        "head": "Behauptung",
+        "body": "Was ist meine\nPosition?",
+        "detail": "Formuliere klar, wofür oder wogegen du bist."
+      },
+      {
+        "head": "Begründung",
+        "body": "Warum stimmt\ndas?",
+        "detail": "Ein Grund verbindet deine Behauptung mit allgemein geteilten Werten oder Tatsachen."
+      },
+      {
+        "head": "Beispiel",
+        "body": "Woran sieht\nman das?",
+        "detail": "Ein konkreter Fall oder eine Zahl macht die Begründung prüfbar."
+      },
+      {
+        "head": "Folgerung",
+        "body": "Was folgt\ndaraus?",
+        "detail": "Ziehe die Konsequenz und lade zur Gegenrede ein."
+      }
+    ],
+    "kriterien": {
+      "title": "Kriterienkatalog: Politische Rede analysieren",
+      "steps": [
+        "Redner, Anlass, Ort, Datum und Publikum bestimmen.",
+        "Kernaussagen und Forderungen zusammenfassen.",
+        "Argumente und Belege prüfen.",
+        "Rhetorische Mittel und ihre Wirkung benennen.",
+        "Scheinargumente aufdecken.",
+        "Bedeutung für die eigene Lebenswelt beurteilen."
+      ]
+    },
+    "quiz": {
+      "question": "In einer Debatte sagt jemand: „Wer gegen dieses Gesetz ist, dem ist die Sicherheit unserer Kinder egal.“ Welches Scheinargument liegt vor?",
+      "answer": "Eine falsche Alternative, die der Gegenseite eine Haltung unterstellt, statt ihre Gründe zu prüfen.",
+      "wrong": [
+        "Ein Sachargument, weil es um die Sicherheit von Kindern geht.",
+        "Eine rhetorische Frage, die das Publikum zum Nachdenken anregt."
+      ],
+      "explanation": "Die Aussage lässt nur zwei Möglichkeiten zu und unterstellt der Gegenseite Gleichgültigkeit. Dass man das Ziel teilt, aber das Mittel ablehnt, blendet sie aus."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Argument oder Scheinargument?",
+      "instruction": "Ordne jede Äußerung aus einer Diskussion über ein Tempolimit zu.",
+      "categories": [
+        "Sachargument",
+        "Scheinargument"
+      ],
+      "entries": [
+        {
+          "text": "Ein Tempolimit senkt nach Studien des Umweltbundesamtes den Ausstoß von Treibhausgasen.",
+          "target": 0,
+          "feedback": "Eine Behauptung mit überprüfbarer Quelle."
+        },
+        {
+          "text": "Der Kollege fährt doch selbst einen Sportwagen.",
+          "target": 1,
+          "feedback": "Ein Angriff auf die Person statt auf die Sache."
+        },
+        {
+          "text": "Entweder Tempolimit oder der Planet geht unter.",
+          "target": 1,
+          "feedback": "Eine falsche Alternative mit Übertreibung."
+        },
+        {
+          "text": "Auf Strecken mit Tempolimit sinkt die Zahl schwerer Unfälle, wie Auswertungen einzelner Abschnitte zeigen.",
+          "target": 0,
+          "feedback": "Ein begründetes Argument mit Beleg."
+        },
+        {
+          "text": "Die Gegner wollen, dass man überall nur noch 30 fahren darf.",
+          "target": 1,
+          "feedback": "Ein Strohmann: Die Gegenseite fordert das gar nicht."
+        },
+        {
+          "text": "Alle vernünftigen Menschen sind sowieso dafür.",
+          "target": 1,
+          "feedback": "Berufung auf eine angebliche Mehrheit ersetzt keine Begründung."
+        }
+      ],
+      "conclusion": "Sachargumente lassen sich prüfen und widerlegen; Scheinargumente lenken davon ab. Wer sie benennt, verbessert die Diskussion."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre an einem Beispiel, wie ein rhetorisches Mittel die Wirkung einer Rede verstärkt, und unter welcher Bedingung es problematisch wird.",
+        "hints": [
+          "Wähle etwa die Wir-Form oder eine Dreierfigur.",
+          "Wann ersetzt das Mittel ein Argument?"
+        ],
+        "model": "Die Wir-Form, etwa „Wir schaffen das gemeinsam“, stellt Redner und Publikum auf eine Seite und erzeugt Zusammenhalt. Das verstärkt die Zustimmung zu einer Forderung. Problematisch wird das Mittel, wenn es eine Begründung ersetzt: Wenn nur das Wir-Gefühl angesprochen wird, aber nicht gesagt wird, wie ein Problem gelöst werden soll, bleibt die Rede inhaltlich leer und lässt sich nicht prüfen.",
+        "criteria": [
+          "Rhetorisches Mittel korrekt benannt",
+          "Wirkung am Beispiel erklärt",
+          "Grenze zur Manipulation begründet"
+        ]
+      },
+      "2": {
+        "prompt": "Deine Schülervertretung diskutiert, ob die Schule handyfreie Pausen einführen soll. Bereite einen Redebeitrag vor, der der Struktur Behauptung, Begründung, Beispiel, Folgerung folgt und auf ein Gegenargument eingeht.",
+        "hints": [
+          "Nimm eine klare Position ein.",
+          "Greife das stärkste Gegenargument fair auf."
+        ],
+        "model": "Ich bin für handyfreie Pausen an drei Tagen pro Woche. Pausen sollen der Erholung und der Begegnung dienen, und ständiges Scrollen verhindert beides. An unserer Partnerschule berichten Lehrkräfte und Schüler, dass seit der Regel mehr Gespräche und Bewegung auf dem Hof stattfinden. Das Gegenargument, wir seien volljährig oder fast volljährig und könnten selbst entscheiden, nehme ich ernst; deshalb schlage ich nur drei Tage vor und eine Überprüfung nach einem Halbjahr. So entscheiden wir auf Grundlage eigener Erfahrungen.",
+        "criteria": [
+          "Struktur aus Behauptung, Begründung, Beispiel und Folgerung eingehalten",
+          "Stärkstes Gegenargument fair aufgegriffen",
+          "Vorschlag sachlich und diskussionsfähig formuliert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pf12-recherche",
+    "lb": 1,
+    "lehrplan": "PuG12 LB 1: Methodenkompetenzen (in alle Lernbereiche integriert)",
+    "title": "Informationen recherchieren und bewerten",
+    "period": "LB 1 · Recherche",
+    "intro": "Fachbuch, Lexikon, Behördenseite, Blog oder KI-Antwort: Für eine gesellschaftspolitische Frage findest du in Sekunden Material. Die Kunst liegt darin, Absicht und Gehalt sicher zu bewerten.",
+    "grundwissen": [
+      "Primärquelle",
+      "Sekundärquelle",
+      "Lateral Reading",
+      "Impressum"
+    ],
+    "paragraphs": [
+      "Für eine Recherche unterscheidest du Primärquellen wie Gesetzestexte, amtliche Statistiken und Originalreden von Sekundärquellen wie Lexika, Fachbüchern und Zeitungsartikeln, die über etwas berichten. Primärquellen sind näher am Gegenstand, Sekundärquellen ordnen ein. Für ein Referat brauchst du beide und gibst sie vollständig an.",
+      "Lexika wie Wikipedia sind ein guter Einstieg, weil sie einen Überblick geben und auf Belege verweisen. Prüfe aber die Einzelnachweise und greife für zentrale Aussagen auf die Originalquelle zurück. Fachliteratur und Seiten öffentlicher Einrichtungen wie der Bundeszentrale für politische Bildung folgen redaktionellen Standards; Blogs, Foren und Videos können nützlich sein, müssen aber besonders geprüft werden.",
+      "Eine bewährte Technik ist das seitliche Lesen, englisch lateral reading: Statt lange auf einer unbekannten Seite zu bleiben, öffnest du neue Tabs und suchst, was andere über den Anbieter sagen. Wer steht hinter der Seite, wie finanziert sie sich, was sagt das Impressum, welche Interessen sind erkennbar? Professionelle Faktenprüfer arbeiten genau so.",
+      "Antworten von KI-Chatbots klingen sicher, können aber Fakten und Quellen erfinden. Nutze sie höchstens als Ideengeber und überprüfe jede Aussage an einer verlässlichen Quelle. Bewerte am Ende jede Information nach Absicht und Gehalt: Will die Quelle informieren, überzeugen oder verkaufen, und wie gut ist ihre Aussage belegt?"
+    ],
+    "takeaway": "Recherchiere mit Primär- und Sekundärquellen, prüfe unbekannte Anbieter durch seitliches Lesen und überprüfe Lexikon- oder KI-Antworten an Originalquellen. Bewerte jede Information nach Absicht und Gehalt.",
+    "sourceIds": [
+      "lehrplan",
+      "bpb-start",
+      "wiki-wikipedia-belege",
+      "klicksafe-desinformation"
+    ],
+    "figures": [
+      "pf12-recherche"
+    ],
+    "diagramKind": "layers",
+    "diagramCentre": "Belastbare Aussage",
+    "diagram": [
+      {
+        "head": "Ideen sammeln",
+        "body": "Suchmaschine, KI-Chatbot\nnur als Anstoß",
+        "detail": "Erste Treffer und KI-Antworten liefern Stichworte, aber noch keine belastbaren Belege."
+      },
+      {
+        "head": "Überblick gewinnen",
+        "body": "Lexikon, Fachbuch\nbpb-Dossier",
+        "detail": "Sekundärquellen ordnen das Thema ein und verweisen auf Belege."
+      },
+      {
+        "head": "Anbieter prüfen",
+        "body": "seitliches Lesen\nImpressum, Finanzierung",
+        "detail": "Was sagen andere über die Quelle? Welche Interessen hat sie?"
+      },
+      {
+        "head": "Original prüfen",
+        "body": "Gesetz, Statistik\nOriginalrede",
+        "detail": "Zentrale Aussagen belegst du mit der Primärquelle."
+      }
+    ],
+    "kriterien": {
+      "title": "Kriterienkatalog: Information aus dem Internet bewerten",
+      "steps": [
+        "Anbieter und Impressum feststellen.",
+        "Seitlich lesen: Was sagen unabhängige Quellen über den Anbieter?",
+        "Absicht bestimmen: informieren, überzeugen, verkaufen.",
+        "Belege und Aktualität prüfen.",
+        "Zentrale Aussagen an der Primärquelle kontrollieren.",
+        "Quelle vollständig angeben."
+      ]
+    },
+    "quiz": {
+      "question": "Du stößt auf eine dir unbekannte Seite mit erstaunlichen Zahlen zur Zuwanderung. Was bedeutet seitliches Lesen?",
+      "answer": "Du öffnest neue Tabs und prüfst, was unabhängige Quellen über den Anbieter und die Zahlen sagen.",
+      "wrong": [
+        "Du liest die Seite besonders gründlich von oben bis unten, bevor du urteilst.",
+        "Du überfliegst nur die Überschriften, um Zeit zu sparen."
+      ],
+      "explanation": "Faktenprüfer verlassen eine unbekannte Seite schnell und prüfen sie von außen. So erkennen sie Interessen und Zuverlässigkeit besser als durch langes Lesen der Seite selbst."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Primär- oder Sekundärquelle?",
+      "instruction": "Ordne die Fundstücke einer Recherche zum Wahlrecht zu.",
+      "categories": [
+        "Primärquelle",
+        "Sekundärquelle"
+      ],
+      "entries": [
+        {
+          "text": "Text des Bundeswahlgesetzes auf gesetze-im-internet.de",
+          "target": 0,
+          "feedback": "Der Gesetzestext selbst ist die Primärquelle."
+        },
+        {
+          "text": "Lexikonartikel zur Wahlrechtsreform",
+          "target": 1,
+          "feedback": "Ein Lexikon berichtet über das Gesetz und ordnet es ein."
+        },
+        {
+          "text": "Urteil des Bundesverfassungsgerichts zum Wahlrecht",
+          "target": 0,
+          "feedback": "Die Entscheidung im Wortlaut ist eine Primärquelle."
+        },
+        {
+          "text": "Zeitungskommentar zur Reform",
+          "target": 1,
+          "feedback": "Ein Kommentar deutet und bewertet."
+        },
+        {
+          "text": "Amtliches Endergebnis der Bundestagswahl",
+          "target": 0,
+          "feedback": "Das Ergebnis der Wahlbehörde ist eine Primärquelle."
+        },
+        {
+          "text": "Erklärvideo einer Schulplattform",
+          "target": 1,
+          "feedback": "Das Video vermittelt Wissen aus zweiter Hand."
+        }
+      ],
+      "conclusion": "Gute Recherchen verbinden einordnende Sekundärquellen mit Primärquellen, an denen sich zentrale Aussagen überprüfen lassen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre, warum ein Lexikonartikel ein guter Einstieg, aber kein ausreichender Beleg für eine zentrale Aussage in deinem Referat ist.",
+        "hints": [
+          "Was leisten Einzelnachweise?",
+          "Was kann sich zwischen Original und Zusammenfassung verändern?"
+        ],
+        "model": "Ein Lexikonartikel gibt mir schnell einen Überblick, Fachbegriffe und Verweise auf Belege. Für eine zentrale Aussage reicht er aber nicht, weil er selbst eine Zusammenfassung ist, an der jederzeit jemand etwas ändern kann und in der Einzelheiten verloren gehen. Deshalb folge ich den Einzelnachweisen zur Primärquelle, etwa zum Gesetzestext oder zur amtlichen Statistik, und belege meine Aussage dort.",
+        "criteria": [
+          "Stärken eines Lexikons benannt",
+          "Grenzen einer Sekundärquelle erklärt",
+          "Weg zur Primärquelle beschrieben"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Mitschülerin übernimmt für ihr Referat Zahlen aus einer KI-Antwort, ohne Quelle. Beurteile dieses Vorgehen und entwickle eine Arbeitsregel für den Umgang mit KI bei Recherchen.",
+        "hints": [
+          "Welche typischen Fehler machen KI-Chatbots?",
+          "Wie kann KI trotzdem sinnvoll helfen?"
+        ],
+        "model": "Das Vorgehen ist riskant, weil KI-Chatbots Antworten aus Wahrscheinlichkeiten erzeugen und dabei Zahlen und sogar Quellenangaben erfinden können, ohne es kenntlich zu machen. Ohne Quelle kann niemand die Zahlen prüfen. Meine Regel lautet: KI darf Ideen, Gliederungen und Suchbegriffe liefern, aber jede Tatsache im Referat braucht eine selbst geprüfte, verlinkte Quelle, möglichst eine Primärquelle. Wo KI genutzt wurde, wird das offen angegeben.",
+        "criteria": [
+          "Risiken von KI-Antworten korrekt beschrieben",
+          "Bedeutung prüfbarer Quellen begründet",
+          "Klare, umsetzbare Arbeitsregel formuliert"
+        ]
+      }
+    }
+  }
+]
