@@ -173,9 +173,14 @@ async function checkPage(name, width) {
   })`);
   if (state.width > width) {
     const elements = await evaluate(`[...document.querySelectorAll("body *")]
-      .filter(el => el.getBoundingClientRect().right > document.documentElement.clientWidth + 1)
-      .map(el => el.className || el.tagName).slice(0, 8)`);
-    assert.fail(`${name} overflow: ${state.width} > ${width} (${elements.join(", ")})`);
+      .flatMap(el => {
+        const { left, right, width: boxWidth } = el.getBoundingClientRect();
+        const edge = Math.max(right, left + el.scrollWidth);
+        return (boxWidth && edge > ${width} + 1) ? [{
+          selector: el.className || el.tagName, edge: Math.round(edge),
+        }] : [];
+      }).sort((a, b) => b.edge - a.edge).slice(0, 8)`);
+    assert.fail(`${name} overflow: ${state.width} > ${width} (${JSON.stringify(elements)})`);
   }
   assert.doesNotMatch(state.text, /NaN|undefined|\[object Object\]/);
   if (process.env.BROWSER_QA_DIR && width === 1280 && /-(?:home|reference|un-sicherheitsrat-1|medien-2)$/.test(name)) {

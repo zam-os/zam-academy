@@ -846,6 +846,8 @@ dialog::backdrop {
 }
 @media (max-width: 760px) {
   main {
+    overflow-wrap: anywhere;
+    hyphens: auto;
     padding: 1.5rem 1rem 3rem;
   }
   .header {
@@ -889,7 +891,7 @@ dialog::backdrop {
     grid-template-columns: 1fr;
   }
   .lesson-columns {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
   .lesson-aside {
     grid-template-columns: 1fr;
