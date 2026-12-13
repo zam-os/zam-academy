@@ -1,0 +1,591 @@
+[
+  {
+    "id": "bb12-pflanzentransport",
+    "lb": 6,
+    "title": "Leitbündel, Blattbau und Fotosyntheserate",
+    "tracks": {
+      "ABU": "8.3"
+    },
+    "paragraphs": [
+      "Xylem leitet Wasser und gelöste Mineralstoffe überwiegend von der Wurzel nach oben. Transpiration erzeugt einen Sog; Kohäsion hält den Wasserfaden, Adhäsion unterstützt die Wasserbewegung an Wänden. Wurzeldruck und Kapillareffekte tragen je nach Situation bei. Phloem transportiert Zucker aus Quellen wie reifen Blättern zu Verbrauchs- und Speicherorten; Kambium bildet beim Dickenwachstum Leitgewebe.",
+      "Palisadengewebe mit vielen Chloroplasten nutzt Licht. Interzellularräume des Schwammgewebes erleichtern Gasverteilung. Spaltöffnungen regulieren CO₂-Zufuhr und Wasserverlust.",
+      "Fotosyntheseraten reagieren auf Lichtintensität, Wellenlänge, CO₂ und Temperatur. Ein Absorptionsspektrum zeigt Lichtaufnahme eines Pigments; ein Wirkungsspektrum zeigt die Wirkung der Wellenlängen auf die Fotosynthese. Licht- und Schattenblätter unterscheiden sich unter anderem in Aufbau und Lichtbedarf."
+    ],
+    "sourceIds": [
+      "ABU"
+    ],
+    "workshop": {
+      "kind": "classify",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu.",
+      "entries": [
+        {
+          "text": "Wasser gelangt im Leitbündel zur Blattfläche.",
+          "target": 0,
+          "feedback": "Der Transpirationsstrom verläuft im Xylem."
+        },
+        {
+          "text": "Zucker wird in ein Speicherorgan verlagert.",
+          "target": 1,
+          "feedback": "Er gelangt von einer Quelle zu einer Senke."
+        },
+        {
+          "text": "Ein Porenapparat beeinflusst Gaswechsel und Wasserverlust.",
+          "target": 2,
+          "feedback": "Schließzellen regeln die Öffnungsweite."
+        }
+      ],
+      "title": "Vorgänge verorten",
+      "categories": [
+        "Xylem",
+        "Phloem",
+        "Spaltöffnung"
+      ],
+      "conclusion": "Erkläre die Rate im Zusammenhang mit Gastransport, Wasserhaushalt und dem jeweils begrenzenden Faktor."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Verfolge Wasser von der Wurzel bis zur Atmosphäre und nenne zwei Kräfte oder Vorgänge.",
+        "hints": [
+          "Nutze den Begriff Xylem.",
+          "Was passiert am Blatt?"
+        ],
+        "model": "Wasser gelangt ins Xylem. Verdunstung im Blatt erzeugt Zug, Kohäsion hält die Wassersäule. Wasserdampf gelangt aus den Interzellularräumen durch Spaltöffnungen in die Atmosphäre.",
+        "criteria": [
+          "Xylem",
+          "Kohäsion und Sog",
+          "Austritt am Blatt"
+        ]
+      },
+      "2": {
+        "prompt": "Bewerte die Aussage, mehr Licht steigere in einem trockenen Bestand stets den Ertrag. Nenne einen Gegenbefund und erkläre ihn.",
+        "hints": [
+          "Prüfe, ob Licht limitiert.",
+          "Was geschieht mit den Spaltöffnungen?"
+        ],
+        "model": "Wenn die Spaltöffnungen bei Trockenheit weitgehend geschlossen sind, steigt die Rate trotz zusätzlichem Licht wenig. Die CO₂-Zufuhr ist begrenzt; Messungen der Rate bei vergleichbarer Wasserversorgung helfen, den Effekt zu prüfen.",
+        "criteria": [
+          "Überprüfbarer Gegenbefund",
+          "CO₂-Mechanismus",
+          "Geeigneter Vergleich"
+        ]
+      }
+    },
+    "model": {
+      "states": [
+        {
+          "label": "Vergleich",
+          "readout": "Die Lichtkurve nähert sich einer Grenze.",
+          "bars": [
+            {
+              "label": "L₁",
+              "value": 1
+            },
+            {
+              "label": "L₂",
+              "value": 3
+            },
+            {
+              "label": "L₃",
+              "value": 5
+            },
+            {
+              "label": "L₄",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "label": "Mehr CO₂",
+          "readout": "Bei kräftigem Licht kann mehr verfügbares CO₂ die Rate steigern.",
+          "bars": [
+            {
+              "label": "L₁",
+              "value": 1
+            },
+            {
+              "label": "L₂",
+              "value": 4
+            },
+            {
+              "label": "L₃",
+              "value": 7
+            },
+            {
+              "label": "L₄",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "label": "Trockenheit",
+          "readout": "Wassermangel kann Spaltöffnungen schließen und so die CO₂-Zufuhr bremsen.",
+          "bars": [
+            {
+              "label": "L₁",
+              "value": 1
+            },
+            {
+              "label": "L₂",
+              "value": 2
+            },
+            {
+              "label": "L₃",
+              "value": 3
+            },
+            {
+              "label": "L₄",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "label": "Schattenblatt",
+          "readout": "Dieses Modellblatt erreicht die Sättigung bei weniger Licht.",
+          "bars": [
+            {
+              "label": "L₁",
+              "value": 2
+            },
+            {
+              "label": "L₂",
+              "value": 4
+            },
+            {
+              "label": "L₃",
+              "value": 4
+            },
+            {
+              "label": "L₄",
+              "value": 4
+            }
+          ]
+        }
+      ],
+      "title": "Engpässe der Fotosynthese",
+      "prompt": "Vier steigende Lichtstufen, relative Raten."
+    },
+    "intro": "Verknüpfe Blattbau und Transport mit der Abhängigkeit von Umweltfaktoren.",
+    "example": "Bei starker Beleuchtung und knappem CO₂ steigt die Rate trotz noch mehr Licht kaum an. Steigt sie nach höherem CO₂-Angebot, war zuvor CO₂ begrenzend.",
+    "takeaway": "Erkläre die Rate im Zusammenhang mit Gastransport, Wasserhaushalt und dem jeweils begrenzenden Faktor.",
+    "quiz": {
+      "question": "Worin unterscheiden sich Xylem und Phloem?",
+      "answer": "Xylem liefert Wasser und Mineralstoffe, Phloem verteilt Assimilate zwischen Quellen und Senken.",
+      "wrong": [
+        "Xylem transportiert vor allem Zucker, Phloem Wasser zur Blattspitze.",
+        "Beide erfüllen ausschließlich denselben Gastransport."
+      ],
+      "explanation": "Die beiden Leitgewebe haben unterschiedliche Aufgaben."
+    }
+  },
+  {
+    "id": "bb12-fotosynthese",
+    "lb": 6,
+    "title": "Lichtreaktion und Calvin-Zyklus",
+    "tracks": {
+      "ABU": "8.3",
+      "S": "2"
+    },
+    "paragraphs": [
+      "Stapel aus Thylakoiden liegen im Stroma des Chloroplasten. In der Thylakoidmembran regen Lichtquanten Photosysteme an. Wasser liefert Elektronen und setzt Sauerstoff frei. Elektronentransport verstärkt den Protonengradienten zum Thylakoidinnenraum, ATP-Synthase nutzt den Rückfluss. NADP⁺ nimmt Elektronen auf und wird zu NADPH reduziert.",
+      "Die Lichtreaktion lässt sich in Teilbilanzen zerlegen. Die Fotolyse liefert 2 H₂O → O₂ + 4 H⁺ + 4 e⁻. Zwei NADP⁺ binden diese vier Elektronen und zwei Protonen zu zwei NADPH. Der Protonengradient koppelt den Elektronentransport an die Bildung von ATP aus ADP und Pᵢ.",
+      "Im Calvin-Zyklus bindet Rubisco im Stroma CO₂ an RuBP. ATP und NADPH ermöglichen Reduktion zu Triosephosphat, ATP unterstützt die Regeneration des Akzeptors. Für drei CO₂ liefert das Schulmodell netto ein Triosephosphat bei neun ATP und sechs NADPH. Als vereinfachte Gesamtbilanz gilt 6 CO₂ + 6 H₂O + Lichtenergie → C₆H₁₂O₆ + 6 O₂.",
+      "Der Z-förmige Verlauf eines Energieschemas veranschaulicht zwei lichtgetriebene Anhebungen des Elektronenenergieniveaus. Ein Tracer mit markiertem Sauerstoff im Wasser zeigt, woher der abgegebene Sauerstoff stammt. Eine Blockade des Elektronentransports kann ATP- und NADPH-Bildung und damit den Kohlenstoffaufbau beeinträchtigen."
+    ],
+    "sourceIds": [
+      "ABU",
+      "S",
+      "lichtreaktion"
+    ],
+    "workshop": {
+      "kind": "classify",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu.",
+      "entries": [
+        {
+          "text": "Wasser wird gespalten, Sauerstoff wird frei.",
+          "target": 0,
+          "feedback": "Die Fotolyse gehört zu den lichtabhängigen Vorgängen."
+        },
+        {
+          "text": "CO₂ wird an einen Akzeptor gebunden.",
+          "target": 1,
+          "feedback": "Die Fixierung erfolgt im Stroma."
+        },
+        {
+          "text": "Lichtenergie ermöglicht den Aufbau organischer Stoffe aus CO₂ und Wasser.",
+          "target": 2,
+          "feedback": "Die Bilanz fasst beide gekoppelten Teile zusammen."
+        }
+      ],
+      "title": "Vorgänge im Chloroplasten",
+      "categories": [
+        "Lichtreaktion",
+        "Calvin-Zyklus",
+        "Gesamtbilanz"
+      ],
+      "conclusion": "Die Lichtreaktion liefert ATP und NADPH; der Calvin-Zyklus nutzt beide zum Aufbau organischer Stoffe."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre den Weg von Lichtenergie zur Bildung von ATP im Chloroplasten.",
+        "hints": [
+          "Wie entsteht der Gradient?",
+          "Welches Enzym nutzt ihn?"
+        ],
+        "model": "Licht regt Elektronen in Photosystemen an. Der gekoppelte Transport führt zur Anreicherung von Protonen im Thylakoidinnenraum. Ihr Rückfluss durch die ATP-Synthase treibt die Bildung von ATP.",
+        "criteria": [
+          "Anregung",
+          "Gradient",
+          "ATP-Synthase"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Stoff blockiert den Elektronentransport im Chloroplasten. Begründe, warum auch der Aufbau von Triosephosphat sinken kann.",
+        "hints": [
+          "Welche Produkte liefert der Elektronentransport direkt oder indirekt?",
+          "Welche benötigt die Reduktion im Calvin-Zyklus?"
+        ],
+        "model": "Weniger Elektronen erreichen NADP⁺ und der Aufbau des Protonengradienten kann sinken. Dann fehlen NADPH zur Reduktion und ATP für Schritte des Calvin-Zyklus. Deshalb nimmt der Aufbau organischer Verbindungen trotz vorhandenem CO₂ ab.",
+        "criteria": [
+          "NADPH erklärt",
+          "ATP erklärt",
+          "Folge für Kohlenstoffaufbau"
+        ]
+      }
+    },
+    "model": {
+      "states": [
+        {
+          "label": "Übersicht",
+          "readout": "Die energiereichen Zwischenprodukte koppeln die Arbeitsorte.",
+          "nodes": [
+            "Thylakoid",
+            "ATP und NADPH",
+            "Stroma"
+          ]
+        },
+        {
+          "label": "Lichtreaktion",
+          "readout": "Die Protonenbewegung treibt ATP-Bildung an.",
+          "nodes": [
+            "Licht und Wasser",
+            "Elektronentransport",
+            "O₂, ATP und NADPH"
+          ]
+        },
+        {
+          "label": "Calvin-Zyklus",
+          "readout": "Ein Teil des Triosephosphats verlässt den Zyklus, der übrige Teil regeneriert den Akzeptor.",
+          "nodes": [
+            "CO₂-Fixierung",
+            "Reduktion",
+            "Regeneration"
+          ]
+        },
+        {
+          "label": "Tracer",
+          "readout": "Die Markierung stützt Wasser als Quelle des freigesetzten Sauerstoffs.",
+          "nodes": [
+            "Markiertes Wasser",
+            "Fotolyse",
+            "Markiertes O₂"
+          ]
+        }
+      ],
+      "illustration": "chloroplast",
+      "title": "Stoffströme im Chloroplasten",
+      "prompt": "Wähle die Sicht auf Energie, Kohlenstoff oder Tracerbefund."
+    },
+    "intro": "Verfolge ATP, Elektronen und Kohlenstoff durch einen Chloroplasten.",
+    "example": "Auch bei CO₂-Angebot lässt der Kohlenstoffaufbau im Dunkeln nach, weil die Lichtreaktion ATP und NADPH nicht nachliefert.",
+    "takeaway": "Die Lichtreaktion liefert ATP und NADPH; der Calvin-Zyklus nutzt beide zum Aufbau organischer Stoffe.",
+    "quiz": {
+      "question": "Woher kommt der abgegebene Sauerstoff?",
+      "answer": "Aus Wasser, das in der Lichtreaktion gespalten wird.",
+      "wrong": [
+        "Aus den Kohlenstoffatomen des CO₂.",
+        "Aus der Spaltung von Glucose im Calvin-Zyklus."
+      ],
+      "explanation": "Die Wasserspaltung liefert zugleich Elektronen für den weiteren Transport."
+    }
+  },
+  {
+    "id": "bb12-c3-c4-cam",
+    "lb": 6,
+    "title": "C₃-, C₄- und CAM-Pflanzen",
+    "tracks": {
+      "ABU": "8.3"
+    },
+    "paragraphs": [
+      "Bei C₃-Pflanzen fixiert Rubisco CO₂ direkt im Calvin-Zyklus. Bei Wärme und niedrigem CO₂ in der Zelle kann die Oxygenase-Reaktion von Rubisco zunehmen; die Photorespiration kostet Ressourcen.",
+      "Bei C₄-Pflanzen hält ein zusätzlicher Weg CO₂ in der Nähe von Rubisco hoch. Vorfixierung in Mesophyllzellen und CO₂-Freisetzung in Bündelscheidenzellen sind räumlich getrennt. Das kostet ATP, kann sich aber bei Wärme und starkem Licht lohnen.",
+      "CAM-Pflanzen öffnen Spaltöffnungen überwiegend nachts, fixieren CO₂ zunächst in organischen Säuren und setzen es tagsüber für den Calvin-Zyklus frei. Die zeitliche Trennung spart Wasser; Speicherplatz und nächtliche Aufnahme können den täglichen Kohlenstoffgewinn begrenzen."
+    ],
+    "sourceIds": [
+      "ABU"
+    ],
+    "workshop": {
+      "kind": "classify",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu.",
+      "entries": [
+        {
+          "text": "Direkte Fixierung durch Rubisco ohne vorgeschaltete Konzentration.",
+          "target": 0,
+          "feedback": "Das ist der vereinfachte C₃-Grundtyp."
+        },
+        {
+          "text": "Vorfixierung und Freisetzung in unterschiedlichen Zelltypen.",
+          "target": 1,
+          "feedback": "Das ist die räumliche Trennung."
+        },
+        {
+          "text": "Nächtliche Vorfixierung und Freisetzung am Tag.",
+          "target": 2,
+          "feedback": "Das ist die zeitliche Trennung."
+        }
+      ],
+      "title": "Strategien vergleichen",
+      "categories": [
+        "C₃",
+        "C₄",
+        "CAM"
+      ],
+      "conclusion": "C₄ trennt die CO₂-Vorfixierung und den Calvin-Zyklus räumlich, CAM trennt sie zeitlich."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche C₄ und CAM nach Ort und Zeitpunkt der Vorfixierung.",
+        "hints": [
+          "Bei welchem Typ wechseln die Zellen?",
+          "Bei welchem Typ wechseln Tag und Nacht?"
+        ],
+        "model": "C₄-Pflanzen fixieren im Mesophyll vor und setzen CO₂ in der Bündelscheide frei. CAM-Pflanzen fixieren nachts vor und setzen das gespeicherte CO₂ am Tag im selben Gewebe frei.",
+        "criteria": [
+          "Räumlicher Vergleich",
+          "Zeitlicher Vergleich",
+          "Bezug zum Calvin-Zyklus"
+        ]
+      },
+      "2": {
+        "prompt": "Begründe, warum CAM bei trockenem Klima günstig sein kann und weshalb der Vorteil nicht automatisch höchstes Wachstum bedeutet.",
+        "hints": [
+          "Vergleiche Verdunstung bei Tag und Nacht.",
+          "Was begrenzt die CO₂-Speicherung?"
+        ],
+        "model": "Nächtliche Aufnahme spart Wasser, wenn die Verdunstungsbelastung geringer ist. Der Vorrat an gespeicherten organischen Säuren und die Dauer der Aufnahme sind begrenzt, daher kann der tägliche Kohlenstoffgewinn klein bleiben.",
+        "criteria": [
+          "Wasserersparnis erklärt",
+          "Kapazitätsgrenze",
+          "Folge für Wachstum"
+        ]
+      }
+    },
+    "model": {
+      "states": [
+        {
+          "label": "Gemeinsam",
+          "readout": "Alle drei Gruppen nutzen den Calvin-Zyklus.",
+          "nodes": [
+            "Atmosphäre",
+            "CO₂-Fixierung",
+            "Organischer Kohlenstoff"
+          ]
+        },
+        {
+          "label": "C₃",
+          "readout": "Rubisco fixiert CO₂ unmittelbar.",
+          "nodes": [
+            "CO₂",
+            "Rubisco",
+            "C₃-Produkt"
+          ]
+        },
+        {
+          "label": "C₄",
+          "readout": "CO₂ wird in einer zweiten Zellgruppe freigesetzt.",
+          "nodes": [
+            "Mesophyll",
+            "C₄-Säure",
+            "Bündelscheide"
+          ]
+        },
+        {
+          "label": "CAM",
+          "readout": "Dieselbe Zelle trennt die Schritte über den Tagesrhythmus.",
+          "nodes": [
+            "Nachtaufnahme",
+            "Säurespeicher",
+            "Tagesnutzung"
+          ]
+        }
+      ],
+      "title": "CO₂ auf drei Wegen",
+      "prompt": "Wechsle die Pflanzengruppe."
+    },
+    "intro": "Vergleiche die räumliche und zeitliche Trennung bei CO₂-Vorfixierung.",
+    "example": "Mais ist ein C₄-Beispiel; viele Kakteen nutzen CAM. An kühlen, feuchten Standorten können C₃-Pflanzen ohne den energetischen Zusatzaufwand im Vorteil sein.",
+    "takeaway": "C₄ trennt die CO₂-Vorfixierung und den Calvin-Zyklus räumlich, CAM trennt sie zeitlich.",
+    "quiz": {
+      "question": "Welches Merkmal kennzeichnet CAM?",
+      "answer": "CO₂-Aufnahme überwiegend nachts, Calvin-Zyklus tagsüber.",
+      "wrong": [
+        "Vorfixierung und Calvin-Zyklus in verschiedenen Blattzellen.",
+        "Ausschließlich direkte CO₂-Fixierung ohne Zwischenspeicherung."
+      ],
+      "explanation": "Die nächtliche Aufnahme kann bei geöffneten Spaltöffnungen Wasser sparen."
+    }
+  },
+  {
+    "id": "bb12-fotosynthese-versuch",
+    "lb": 6,
+    "title": "Fotosyntheserate aus Messdaten ableiten",
+    "tracks": {
+      "ABU": "8.3"
+    },
+    "intro": "Vergleiche Modellmessungen aus einem Pflanzenversuch und beurteile einen Fall aus dem Gartenbau.",
+    "paragraphs": [
+      "Die Fotosyntheserate lässt sich im Modell über die Änderung des Sauerstoffgehalts pro Zeit erfassen. Bei gleichem Blattmaterial und gleicher Dauer vergleichst du die Steigung. In lebendem Gewebe wird Sauerstoff gleichzeitig durch Atmung verbraucht; ein solcher Versuch erfasst daher die Nettoänderung. Bei wechselnder Beleuchtung hältst du Temperatur und Kohlenstoffdioxid möglichst konstant.",
+      "Bei geringer Lichtintensität nimmt die Nettorate bei mehr Licht häufig zu. Erreicht sie annähernd ein Plateau, kann ein anderer Faktor die Rate mitbestimmen, etwa Kohlenstoffdioxid oder die Temperatur. Das Modell liefert eine Hypothese. Eine zweite, gezielt kontrollierte Vergleichsreihe kann sie prüfen.",
+      "Einige Herbizide stören Prozesse der Fotosynthese, etwa den Elektronentransport in der Lichtreaktion. Bei einer Abwägung im Gartenbau zählen die angestrebte Unkrautkontrolle, Folgen für Nichtzielpflanzen und die Wirksamkeit mechanischer Maßnahmen. Eine beobachtete Blattaufhellung allein zeigt den Angriffspunkt eines Herbizids nicht."
+    ],
+    "example": "Der Sauerstoffgehalt steigt von 6 auf 9 mg/l in 5 min. Die mittlere Nettoänderung beträgt 0,6 mg/(l · min). Der Anstieg lässt sich mit einer zweiten Reihe nur dann sinnvoll vergleichen, wenn Volumen, Material und Messzeit berücksichtigt sind.",
+    "takeaway": "Eine belastbare Erklärung verbindet die Rate mit einer kontrollierten Veränderung und prüft alternative Ursachen.",
+    "sourceIds": [
+      "ABU"
+    ],
+    "quiz": {
+      "question": "Was ist beim Vergleich zweier Beleuchtungsstufen besonders wichtig?",
+      "answer": "Andere Einflussgrößen wie Temperatur und Kohlenstoffdioxid bleiben möglichst gleich.",
+      "wrong": [
+        "Die Blattflächen dürfen sich unterscheiden.",
+        "Die Beobachtungszeit muss für jede Gruppe absichtlich anders sein."
+      ],
+      "explanation": "Wenn mehrere Faktoren gleichzeitig wechseln, lässt sich die Veränderung schwer eindeutig dem Lichtangebot zuordnen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Messwert, Deutung oder Abwägung?",
+      "instruction": "Ordne die Aussage ihrer Rolle im Arbeitsprozess zu.",
+      "categories": [
+        "Messwert",
+        "Hypothese",
+        "Bewertung"
+      ],
+      "entries": [
+        {
+          "text": "In 5 min steigt der Sauerstoffgehalt um 3 mg/l.",
+          "target": 0,
+          "feedback": "Der Satz dokumentiert Messzahl und Zeit."
+        },
+        {
+          "text": "Bei viel Licht könnte Kohlenstoffdioxid die Rate begrenzen.",
+          "target": 1,
+          "feedback": "Die Aussage schlägt einen überprüfbaren Einfluss vor."
+        },
+        {
+          "text": "Eine mechanische Alternative könnte Nichtzielpflanzen besser schützen.",
+          "target": 2,
+          "feedback": "Die Aussage vergleicht Maßnahmen anhand eines Kriteriums."
+        }
+      ],
+      "conclusion": "Trenne bei Unterrichtsversuchen die Beobachtung von ihrer Erklärung und der anschließenden Bewertung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "In zwei Ansätzen steigt der Sauerstoffgehalt in 4 min um 2 und 4 mg/l. Berechne die mittleren Nettoänderungen und vergleiche sie.",
+        "hints": [
+          "Teile jede Änderung durch dieselbe Dauer.",
+          "Formuliere die Einheit als Änderung je Liter und Minute."
+        ],
+        "model": "Die erste Rate beträgt 2 ÷ 4 = 0,5 mg/(l · min). Die zweite Rate beträgt 4 ÷ 4 = 1 mg/(l · min). Die zweite Nettoänderung je Zeit ist doppelt so groß.",
+        "criteria": [
+          "Erste Rate stimmt",
+          "Zweite Rate stimmt",
+          "Verhältnis mit Einheit erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Gartenbaubetrieb vergleicht mechanische Unkrautentfernung und ein Herbizid mit Wirkung auf die Lichtreaktion. Nenne den erwarteten biologischen Effekt des Herbizids und begründe mit zwei Kriterien, welche Informationen für die Wahl nötig sind.",
+        "hints": [
+          "Denke an ATP und NADPH aus der Lichtreaktion.",
+          "Beurteile die Wirksamkeit und die Folgen für Nichtzielpflanzen."
+        ],
+        "model": "Ein Eingriff in den Elektronentransport kann die Bereitstellung von ATP und NADPH einschränken und damit auch den Aufbau organischer Stoffe. Für die Wahl sind unter anderem die Wirksamkeit beider Maßnahmen und beobachtete Folgen für Kultur- und andere Nichtzielpflanzen wichtig.",
+        "criteria": [
+          "Lichtreaktion und Stoffaufbau verbunden",
+          "Wirksamkeit als Kriterium begründet",
+          "Auswirkungen auf Nichtzielpflanzen berücksichtigt"
+        ]
+      }
+    },
+    "model": {
+      "title": "Nettoänderung im Modellversuch",
+      "prompt": "Die fiktiven Balken zeigen die Sauerstoffänderung in mg/l nach jeweils 5 min.",
+      "states": [
+        {
+          "label": "Ausgangsreihe",
+          "readout": "Oberhalb der mittleren Lichtstufe nimmt der Wert im Modell nur noch schwach zu.",
+          "bars": [
+            {
+              "label": "Wenig Licht",
+              "value": 1
+            },
+            {
+              "label": "Mittleres Licht",
+              "value": 3
+            },
+            {
+              "label": "Viel Licht",
+              "value": 3.2
+            }
+          ]
+        },
+        {
+          "label": "Wiederholung",
+          "readout": "Die Wiederholung zeigt den gleichen Trend mit kleinen Abweichungen.",
+          "bars": [
+            {
+              "label": "Wenig Licht",
+              "value": 1.1
+            },
+            {
+              "label": "Mittleres Licht",
+              "value": 2.9
+            },
+            {
+              "label": "Viel Licht",
+              "value": 3.1
+            }
+          ]
+        },
+        {
+          "label": "Zusätzlicher Vergleich mit mehr CO₂",
+          "readout": "Mehr CO₂ erhöht im Modell die Rate besonders bei viel Licht.",
+          "bars": [
+            {
+              "label": "Mittleres Licht",
+              "value": 3.6
+            },
+            {
+              "label": "Viel Licht",
+              "value": 4.7
+            }
+          ]
+        },
+        {
+          "label": "Kontrolle bei viel Licht",
+          "readout": "Bei gleicher Beleuchtung stützt der Unterschied die Hypothese, dass CO₂ mitbestimmt.",
+          "bars": [
+            {
+              "label": "CO₂ unverändert",
+              "value": 3.2
+            },
+            {
+              "label": "CO₂ erhöht",
+              "value": 4.7
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

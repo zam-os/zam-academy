@@ -1,0 +1,354 @@
+[
+  {
+    "id": "bb12-enzyme",
+    "lb": 5,
+    "title": "Enzymwirkung, Temperatur und Sättigung",
+    "tracks": {
+      "ABU": "8.2",
+      "GH": "4"
+    },
+    "paragraphs": [
+      "Enzyme beschleunigen Reaktionen durch einen Weg mit geringerer Aktivierungsenergie. Sie ändern weder die Energiedifferenz zwischen Edukten und Produkten noch die Gleichgewichtslage. Ein Substrat bindet im aktiven Zentrum; die räumliche Passung erklärt Spezifität. Beim Induced-Fit-Modell ändert sich die Enzymform bei Bindung.",
+      "Mehr Substrat erhöht die Anfangsgeschwindigkeit bis zur Sättigung. pH-Werte beeinflussen Ladungen und die Struktur. Erwärmung beschleunigt viele Reaktionen zunächst; die RGT-Regel ist eine Näherung im geeigneten Bereich. Bei starker Erwärmung kann die Denaturierung überwiegen.",
+      "In Beispieldaten zur Katalase kannst du die O₂-Bildung aus Wasserstoffperoxid als Reaktionssignal vergleichen. Für ein belastbares Urteil brauchst du gleiche Enzym- und Substratmengen sowie Kontrollen und Wiederholungen."
+    ],
+    "sourceIds": [
+      "ABU",
+      "GH"
+    ],
+    "workshop": {
+      "kind": "classify",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu.",
+      "entries": [
+        {
+          "text": "Trotz mehr Substrat nimmt die Anfangsgeschwindigkeit kaum noch zu.",
+          "target": 0,
+          "feedback": "Unter diesen Bedingungen sind aktive Zentren weitgehend ausgelastet."
+        },
+        {
+          "text": "Nach starker Erwärmung bleibt die Aktivität auch nach Abkühlung gering.",
+          "target": 1,
+          "feedback": "Der Befund passt zu einem Verlust funktionsfähiger Raumstruktur."
+        },
+        {
+          "text": "Eine Vergleichsprobe ohne Enzym liefert ein Hintergrundsignal.",
+          "target": 2,
+          "feedback": "Kontrollen helfen, den Beitrag des Enzyms zu isolieren."
+        }
+      ],
+      "title": "Enzymdaten erklären",
+      "categories": [
+        "Sättigung",
+        "Denaturierung",
+        "Kontrolle"
+      ],
+      "conclusion": "Enzymaktivität hängt von der Belegung und vom Zustand des aktiven Zentrums ab."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre anhand aktiver Zentren, weshalb eine Reaktion bei steigender Substratkonzentration schließlich kaum schneller wird.",
+        "hints": [
+          "Wie viele Enzymmoleküle sind vorhanden?",
+          "Was geschieht, wenn fast alle Zentren belegt sind?"
+        ],
+        "model": "Bei wenig Substrat entstehen mit mehr Substrat mehr Enzym-Substrat-Komplexe. Bei Sättigung sind die aktiven Zentren weitgehend beschäftigt, daher begrenzt die Enzymmenge die Rate.",
+        "criteria": [
+          "Komplexbildung",
+          "Sättigung",
+          "Enzymmenge"
+        ]
+      },
+      "2": {
+        "prompt": "Bei pH 3 ist ein Enzym langsam. Nach Rückkehr zu pH 7 erreicht es wieder die alte Rate. Begründe, welche Erklärung dadurch plausibler wird und welche Kontrolle hilft.",
+        "hints": [
+          "Ist der Effekt umkehrbar?",
+          "Vergleiche gleich behandelte Proben."
+        ],
+        "model": "Eine reversible Änderung von Ladung oder Bindung ist plausibler als bleibende Denaturierung. Eine gleich alte Probe, die bei pH 7 bleibt, zeigt, ob die Vergleichsrate unabhängig vom pH stabil ist.",
+        "criteria": [
+          "Reversibilität",
+          "Mechanismus",
+          "Passende Kontrolle"
+        ]
+      }
+    },
+    "model": {
+      "states": [
+        {
+          "label": "Temperaturreihe",
+          "readout": "Die Rate steigt und fällt nach dem Maximum wieder ab.",
+          "bars": [
+            {
+              "label": "T₁",
+              "value": 2
+            },
+            {
+              "label": "T₂",
+              "value": 5
+            },
+            {
+              "label": "T₃",
+              "value": 8
+            },
+            {
+              "label": "T₄",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "label": "Viel Substrat",
+          "readout": "Mit steigender Substratmenge nähert sich die Rate einer Grenze.",
+          "bars": [
+            {
+              "label": "10",
+              "value": 3
+            },
+            {
+              "label": "20",
+              "value": 6
+            },
+            {
+              "label": "30",
+              "value": 8
+            },
+            {
+              "label": "40",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "label": "pH-Reihe",
+          "readout": "Die Daten passen zu einem pH-Optimum nahe 7.",
+          "bars": [
+            {
+              "label": "pH 4",
+              "value": 1
+            },
+            {
+              "label": "pH 6",
+              "value": 5
+            },
+            {
+              "label": "pH 7",
+              "value": 8
+            },
+            {
+              "label": "pH 9",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "label": "Kontrolle",
+          "readout": "Der Vergleich hilft, die Änderung der Enzymwirkung zuzuordnen.",
+          "bars": [
+            {
+              "label": "Ohne Enzym",
+              "value": 0
+            },
+            {
+              "label": "Aktiv",
+              "value": 8
+            },
+            {
+              "label": "Erhitzt",
+              "value": 1
+            }
+          ]
+        }
+      ],
+      "title": "Einflüsse auf die Aktivität",
+      "prompt": "Die Balken zeigen relative Anfangsraten in schematischen Messreihen."
+    },
+    "intro": "Erkläre annähernde Sättigung und das Optimum einer Enzymreaktion.",
+    "example": "Die Geschwindigkeiten 2, 4 und 7 bei steigender Temperatur können vom häufigeren wirksamen Zusammentreffen der Teilchen herrühren. Ein anschließender Abfall auf 1 passt zum Verlust funktionsfähiger Enzymstruktur.",
+    "takeaway": "Enzymaktivität hängt von der Belegung und vom Zustand des aktiven Zentrums ab.",
+    "quiz": {
+      "question": "Was ändert ein Enzym im Energieschema?",
+      "answer": "Die Aktivierungsenergie sinkt.",
+      "wrong": [
+        "Die Energie der Produkte steigt immer.",
+        "Die Gleichgewichtslage verschiebt sich dauerhaft zum Produkt."
+      ],
+      "explanation": "Der katalysierte Reaktionsweg hat eine geringere Barriere."
+    }
+  },
+  {
+    "id": "bb12-hemmung",
+    "lb": 5,
+    "title": "Enzymhemmung und Rückkopplung",
+    "tracks": {
+      "ABU": "8.2",
+      "GH": "4"
+    },
+    "paragraphs": [
+      "Ein kompetitiver Hemmstoff konkurriert mit dem Substrat um das aktive Zentrum. Bei hoher Substratkonzentration kann im einfachen reversiblen Modell dieselbe maximale Rate erreicht werden. Ein allosterischer Hemmstoff bindet an anderer Stelle und verändert die Enzymaktivität. Die genaue Kurvenform hängt vom Mechanismus ab.",
+      "Bei Endprodukthemmung drosselt das angesammelte Produkt einen früheren Syntheseschritt. Das spart Ausgangsstoffe und koppelt die Bildung an den Bedarf. Bindung von Schwermetallionen an Proteine kann aktive Enzyme dauerhaft inaktivieren. Einträge in Böden und Gewässer können dadurch Stoffwechsel und ganze Lebensgemeinschaften belasten.",
+      "Medikamente können gezielt einen Reaktionsweg bremsen. Für die Bewertung sind biochemischer Wirkmechanismus, nachgewiesener Nutzen und unerwünschte Wirkungen getrennt zu prüfen. Aus einem isolierten Enzymdiagramm lässt sich keine Aussage zur klinischen Eignung ableiten."
+    ],
+    "sourceIds": [
+      "ABU",
+      "GH"
+    ],
+    "workshop": {
+      "kind": "classify",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu.",
+      "entries": [
+        {
+          "text": "Ein reversibler Hemmstoff wird durch hohes Substratangebot weitgehend verdrängt.",
+          "target": 0,
+          "feedback": "Beide konkurrieren um Zugang zum Zentrum."
+        },
+        {
+          "text": "Ein Endprodukt bindet an einer regulatorischen Stelle.",
+          "target": 1,
+          "feedback": "Die Bindung ändert die Enzymaktivität auf indirektem Weg."
+        },
+        {
+          "text": "Auch nach Entfernen des gelösten Hemmstoffs bleibt eine Probe inaktiv.",
+          "target": 2,
+          "feedback": "Das passt zu einer dauerhaften Veränderung."
+        }
+      ],
+      "title": "Wirkprinzip bestimmen",
+      "categories": [
+        "Kompetitiv",
+        "Allosterisch",
+        "Irreversibel"
+      ],
+      "conclusion": "Vergleiche Bindungsort, Umkehrbarkeit und die Wirkung bei hohem Substratangebot."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ordne eine Hemmung zu, wenn sich die Geschwindigkeiten bei sehr hohem Substratangebot mit und ohne Hemmstoff angleichen.",
+        "hints": [
+          "Vergleiche die oberen Kurvenbereiche.",
+          "Welcher Bindungsort passt dazu?"
+        ],
+        "model": "Das Muster passt zum reversiblen kompetitiven Modell. Substrat und Hemmstoff konkurrieren um das aktive Zentrum; viel Substrat verdrängt den Hemmstoff stärker.",
+        "criteria": [
+          "Modell benannt",
+          "Bindungsort erklärt",
+          "Kurvenbezug"
+        ]
+      },
+      "2": {
+        "prompt": "Wenn viel Endprodukt eines Reaktionswegs vorliegt, bildet eine Zelle davon weniger neu. Erkläre den Regelkreis und den Vorteil bei schwankendem Bedarf.",
+        "hints": [
+          "Wo greift das Endprodukt ein?",
+          "Was folgt, wenn es knapper wird?"
+        ],
+        "model": "Das Produkt bremst ein früheres Enzym. Bei sinkender Produktmenge lässt die Hemmung nach, der Durchsatz kann steigen. Dadurch passt sich die Bildung an den Bedarf an und spart Ausgangsstoffe.",
+        "criteria": [
+          "Rückkopplung",
+          "Aufhebung bei niedrigem Produkt",
+          "Ressourcenvorteil"
+        ]
+      }
+    },
+    "model": {
+      "states": [
+        {
+          "label": "Ohne Hemmung",
+          "readout": "Die Rate nähert sich dem Modellmaximum 10.",
+          "bars": [
+            {
+              "label": "S₁",
+              "value": 2
+            },
+            {
+              "label": "S₂",
+              "value": 6
+            },
+            {
+              "label": "S₃",
+              "value": 9
+            },
+            {
+              "label": "S₄",
+              "value": 10
+            }
+          ]
+        },
+        {
+          "label": "Kompetitiv",
+          "readout": "Bei viel Substrat wird im Modell dasselbe Maximum erreicht.",
+          "bars": [
+            {
+              "label": "S₁",
+              "value": 1
+            },
+            {
+              "label": "S₂",
+              "value": 3
+            },
+            {
+              "label": "S₃",
+              "value": 8
+            },
+            {
+              "label": "S₄",
+              "value": 10
+            }
+          ]
+        },
+        {
+          "label": "Allosterisches Modell",
+          "readout": "In diesem Modell bleibt die erreichbare Rate niedriger.",
+          "bars": [
+            {
+              "label": "S₁",
+              "value": 1
+            },
+            {
+              "label": "S₂",
+              "value": 3
+            },
+            {
+              "label": "S₃",
+              "value": 5
+            },
+            {
+              "label": "S₄",
+              "value": 6
+            }
+          ]
+        },
+        {
+          "label": "Nach Entfernen",
+          "readout": "Die Nachmessung unterscheidet Wiederherstellung und bleibenden Aktivitätsverlust.",
+          "bars": [
+            {
+              "label": "Kontrolle",
+              "value": 10
+            },
+            {
+              "label": "Reversibel",
+              "value": 10
+            },
+            {
+              "label": "Dauerhaft",
+              "value": 3
+            }
+          ]
+        }
+      ],
+      "title": "Reaktionsraten vergleichen",
+      "prompt": "Schematische Raten für vier steigende Substratkonzentrationen."
+    },
+    "intro": "Unterscheide Eingriffe in die Substratbindung von Eingriffen an anderer Stelle.",
+    "example": "Bei wenig Substrat misst man mit Hemmstoff 2 statt 5 Einheiten. Bei sehr viel Substrat erreichen beide Ansätze 10. Das passt zu einer reversiblen kompetitiven Hemmung.",
+    "takeaway": "Vergleiche Bindungsort, Umkehrbarkeit und die Wirkung bei hohem Substratangebot.",
+    "quiz": {
+      "question": "Was passt zum kompetitiven Modell?",
+      "answer": "Substrat und Hemmstoff konkurrieren um die Bindung im aktiven Zentrum.",
+      "wrong": [
+        "Der Hemmstoff bindet stets dauerhaft außerhalb des aktiven Zentrums.",
+        "Die Enzymkonzentration nimmt zwingend ab."
+      ],
+      "explanation": "Die Bindung des einen Partners behindert die Bindung des anderen."
+    }
+  }
+]

@@ -1,0 +1,129 @@
+[
+  {
+    "id": "bb12-biomolekuele",
+    "lb": 11,
+    "title": "Biomoleküle als Baustoffe und Energiespeicher",
+    "tracks": {
+      "ABU": "8.1"
+    },
+    "intro": "Lies einfache Bausteinschemata und begründe die Funktion von Kohlenhydraten, Lipiden und Proteinen.",
+    "paragraphs": [
+      "Glucose und Fructose sind Einfachzucker. Saccharose besteht aus Glucose und Fructose, Maltose aus zwei Glucosebausteinen und Lactose aus Glucose und Galactose. Stärke und Glykogen speichern Glucosebausteine. Cellulose bildet mit anders verknüpften Glucosebausteinen stabile Fasern in pflanzlichen Zellwänden.",
+      "Triacylglycerine entstehen aus Glycerin und drei Fettsäuren durch Kondensationsreaktionen. Gesättigte Fettsäuren besitzen keine C=C-Doppelbindung in der Kohlenwasserstoffkette. Ungesättigte Fettsäuren besitzen mindestens eine. Phospholipide sind wichtige Bestandteile von Biomembranen; Speicherfette lagern in Zellen unter anderem in Lipidtröpfchen.",
+      "Proteine bestehen aus Aminosäuren. Ribosomen verknüpfen die Aminosäuren über Peptidbindungen. Die Reihenfolge ist die Primärstruktur. Lokale Faltungen bilden die Sekundärstruktur, die räumliche Gesamtform einer Kette ist die Tertiärstruktur. Mehrere zusammengehörige Ketten bilden eine Quartärstruktur. Denaturierung kann die für Enzyme, Transportproteine oder Antikörper wichtige Form verändern."
+    ],
+    "example": "Stärke und Cellulose sind Polymere aus Glucose. Die Verknüpfungen sind verschieden, deshalb unterscheiden sich die räumliche Anordnung und die Aufgabe: Stärkekörner dienen in Pflanzenzellen als Speicher, Cellulosefasern stützen die Zellwand.",
+    "takeaway": "Aus Bausteinen, Verknüpfungen und räumlicher Form ergibt sich die Funktion eines Biomoleküls.",
+    "sourceIds": [
+      "ABU"
+    ],
+    "quiz": {
+      "question": "Was unterscheidet Stärke von Cellulose im Modell?",
+      "answer": "Die Verknüpfung der Glucosebausteine.",
+      "wrong": [
+        "Stärke enthält nur Aminosäuren.",
+        "Cellulose besteht aus drei Fettsäuren."
+      ],
+      "explanation": "Beide bestehen aus Glucose. Verschiedene Bindungen ergeben unterschiedliche Molekülformen und Funktionen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Bausteine lesen",
+      "instruction": "Ordne jedem vereinfachten Ausdruck die Stoffgruppe zu.",
+      "categories": [
+        "Kohlenhydrat",
+        "Lipid",
+        "Protein"
+      ],
+      "entries": [
+        {
+          "text": "Glucose + Fructose verbunden",
+          "target": 0,
+          "feedback": "Das ist das Bausteinschema für Saccharose."
+        },
+        {
+          "text": "Glycerin mit drei Fettsäuren verbunden",
+          "target": 1,
+          "feedback": "Das Schema stellt ein Speicherfett dar."
+        },
+        {
+          "text": "Aminosäuren als Peptidkette verbunden",
+          "target": 2,
+          "feedback": "Das Symbolschema zeigt die Primärstruktur eines Proteins."
+        }
+      ],
+      "conclusion": "Ein Bausteinschema zeigt Zusammensetzung. Für Funktion und Löslichkeit brauchst du häufig zusätzlich die räumliche Struktur."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Zeichne in Worten ein Bausteinschema für ein Speicherfett und für ein Protein. Gib je eine Zellfunktion an.",
+        "hints": [
+          "Beschreibe für Fett das Grundgerüst und die Seitenketten.",
+          "Wähle für Protein eine Aufgabe, die von der Faltung abhängt."
+        ],
+        "model": "Ein Speicherfett besteht aus Glycerin mit drei gebundenen Fettsäuren und dient als Energiereserve. Ein Protein ist eine Kette aus Aminosäuren, die sich räumlich faltet und beispielsweise als Enzym eine Reaktion beschleunigt.",
+        "criteria": [
+          "Speicherfett richtig aufgebaut",
+          "Proteinkette und Faltung beschrieben",
+          "Funktion für beide Stoffe genannt"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Modell zeigt eine Aminosäurekette mit einer Helix, eine vollständig gefaltete Kette und einen Verbund aus zwei gefalteten Ketten. Ordne die sichtbaren Strukturen zu und erkläre, welche bei Denaturierung verloren gehen können.",
+        "hints": [
+          "Eine Helix ist eine lokale Faltung.",
+          "Zwei Ketten sind ein eigener Organisationsgrad."
+        ],
+        "model": "Die Helix gehört zur Sekundärstruktur, die Faltung einer ganzen Kette zur Tertiärstruktur und der Verbund mehrerer Ketten zur Quartärstruktur. Bei Denaturierung können räumliche Strukturen verloren gehen. Die Abfolge der Aminosäuren bleibt bei einer typischen Denaturierung erhalten.",
+        "criteria": [
+          "Sekundärstruktur und Tertiärstruktur zugeordnet",
+          "Quartärstruktur erkannt",
+          "Primärstruktur von Denaturierung unterschieden"
+        ]
+      }
+    },
+    "model": {
+      "title": "Biomoleküle im Bausteinschema",
+      "prompt": "Schalte die Stoffgruppen durch und vergleiche die Verbindung ihrer Bausteine.",
+      "states": [
+        {
+          "label": "Überblick",
+          "readout": "Dieselben Grundelemente können verschiedene Strukturen bilden.",
+          "nodes": [
+            "Kohlenhydrate",
+            "Lipide",
+            "Proteine"
+          ]
+        },
+        {
+          "label": "Kohlenhydrat",
+          "readout": "Maltose enthält zwei verknüpfte Glucosebausteine.",
+          "nodes": [
+            "Glucose",
+            "Verknüpfung",
+            "Glucose"
+          ]
+        },
+        {
+          "label": "Speicherfett",
+          "readout": "Drei Fettsäureketten bilden mit Glycerin ein Speicherfett.",
+          "nodes": [
+            "Glycerin",
+            "Drei Fettsäuren",
+            "Energiereserve"
+          ]
+        },
+        {
+          "label": "Protein",
+          "readout": "Die Bausteinreihenfolge beeinflusst die räumliche Faltung.",
+          "nodes": [
+            "Aminosäuren",
+            "Peptidbindung",
+            "Gefaltete Kette"
+          ]
+        }
+      ],
+      "illustration": "molecules"
+    }
+  }
+]
