@@ -1,0 +1,1425 @@
+{
+  "schema": 1,
+  "checked": "2026-12-13",
+  "curriculum": {
+    "T": "https://www.lehrplanplus.bayern.de/fachlehrplan/bos/12/chemie/t",
+    "ABU": "https://www.lehrplanplus.bayern.de/fachlehrplan/bos/12/chemie/abu",
+    "GH": "https://www.lehrplanplus.bayern.de/fachlehrplan/bos/12/chemie/gh"
+  },
+  "curriculum_sha256": {
+    "T": "5443b99078a58a3882a2b3b9ba1a963b1666d6c566b81a80df8d127591d15ce3",
+    "ABU": "cab19aabebfe0680502fa3d55856da832c1ff3495bb17e3cd3e6622341d723ff",
+    "GH": "ac722255740cf4d8686967d06be19b713af606f25b5a8d3033d4c5dbf6a41047"
+  },
+  "school_type": "bos",
+  "grade": 12,
+  "subject": "chemie",
+  "tracks": {
+    "T": "Technik (Fachlehrplan gültig ab Schuljahr 2018/19)",
+    "ABU": "Agrarwirtschaft, Bio- und Umwelttechnologie (Fachlehrplan gültig ab Schuljahr 2018/19)",
+    "GH": "Gesundheit (Fachlehrplan gültig ab Schuljahr 2018/19)"
+  },
+  "learning_areas": {
+    "T": [
+      {
+        "lb": 1,
+        "title": "Wie Chemiker denken und arbeiten",
+        "hours": null
+      },
+      {
+        "lb": 2,
+        "title": "Aufbau des Periodensystems",
+        "hours": 6
+      },
+      {
+        "lb": 3,
+        "title": "Salze und Ionenbindung",
+        "hours": 12
+      },
+      {
+        "lb": 4,
+        "title": "Molekulare Stoffe und Elektronenpaarbindung",
+        "hours": 12
+      },
+      {
+        "lb": 5,
+        "title": "Säure-Base-Reaktionen",
+        "hours": 14
+      },
+      {
+        "lb": 6,
+        "title": "Funktionelle Gruppen und Reaktionsmechanismen der organischen Chemie",
+        "hours": 12
+      }
+    ],
+    "ABU": [
+      {
+        "lb": 1,
+        "title": "Wie Chemiker denken und arbeiten",
+        "hours": null
+      },
+      {
+        "lb": 2,
+        "title": "Aufbau des Periodensystems",
+        "hours": 6
+      },
+      {
+        "lb": 3,
+        "title": "Salze und Ionenbindung",
+        "hours": 14
+      },
+      {
+        "lb": 4,
+        "title": "Molekulare Stoffe und Elektronenpaarbindung",
+        "hours": 14
+      },
+      {
+        "lb": 5,
+        "title": "Säure-Base-Reaktionen",
+        "hours": 16
+      },
+      {
+        "lb": 6,
+        "title": "Funktionelle Gruppen und Reaktionsmechanismen der organischen Chemie",
+        "hours": 18
+      },
+      {
+        "lb": 7,
+        "title": "Reaktionsgeschwindigkeit und chemisches Gleichgewicht",
+        "hours": 16
+      }
+    ],
+    "GH": [
+      {
+        "lb": 1,
+        "title": "Wie Chemiker denken und arbeiten",
+        "hours": null
+      },
+      {
+        "lb": 2,
+        "title": "Aufbau des Periodensystems",
+        "hours": 6
+      },
+      {
+        "lb": 3,
+        "title": "Salze und Ionenbindung",
+        "hours": 12
+      },
+      {
+        "lb": 4,
+        "title": "Molekulare Stoffe und Elektronenpaarbindung",
+        "hours": 14
+      },
+      {
+        "lb": 5,
+        "title": "Säure-Base-Reaktionen",
+        "hours": 12
+      },
+      {
+        "lb": 6,
+        "title": "Grundlagen der organischen Chemie",
+        "hours": 12
+      }
+    ]
+  },
+  "rows": [
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "kennen die Bedeutung der Gefahrstoffkennzeichnung und leiten daraus Maßnahmen zum sicherheitsgerechten Umgang mit Laborchemikalien und deren umweltgerechter Entsorgung ab und setzen diese um.",
+      "lessons": [
+        "gefahrstoffe-laborregeln"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektion erklärt GHS-Piktogramme, Signalwörter, H-/P-Sätze und Entsorgungswege im Modellversuch; Recherche im Sicherheitsdatenblatt und Umsetzung im Fachraum bleiben im Unterricht."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "setzen fachgemäße Arbeitstechniken bei der selbständigen, sicherheitsgerechten Durchführung naturwissenschaftlicher Untersuchungen ein. Dabei nehmen sie mithilfe verschiedener Darstellungsformen die Dokumentation, Auswertung und Veranschaulichung der erhobenen Daten selbständig vor.",
+      "lessons": [
+        "erkenntnisweg-fehler",
+        "formelsprache-darstellung"
+      ],
+      "status": "supported",
+      "evidence": "Das Paket übt Versuchsplanung, Datenauswertung, Tabellen und Diagramme digital; das eigenständige Experimentieren und Dokumentieren realer Messreihen geschieht im Fachraum."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "leiten aus alltäglichen und technischen Phänomenen chemische Fragestellungen ab, planen hypothesengeleitet qualitative Experimente zu deren Beantwortung und führen diese z. T. durch.",
+      "lessons": [
+        "erkenntnisweg-fehler"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektion führt Hypothesenbildung (Wenn-dann-weil) und Variablenkontrolle am Modell vor; die reale Durchführung eigener Experimente bleibt im Unterricht."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "erkennen Trends, Strukturen und Beziehungen in erhobenen oder recherchierten Daten und beurteilen deren Aussagekraft.",
+      "lessons": [
+        "erkenntnisweg-fehler"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion analysiert zufällige und systematische Messfehler sowie Trends im interaktiven Messreihen-Modell mit Aufgaben auf zwei Niveaus."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "beschreiben beispielhaft den naturwissenschaftlichen Erkenntnisweg und erkennen dabei Grenzen des auf diese Weise generierten Wissens.",
+      "lessons": [
+        "erkenntnisweg-fehler"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion stellt den naturwissenschaftlichen Erkenntnisweg von der Fragestellung bis zur Reichweite und Vorläufigkeit von Ergebnissen mit Beispielen und Aufgaben dar."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "verwenden Modelle zur Veranschaulichung von Bindungsverhältnissen, Wechselwirkungen und räumlichen Anordnungen in einfachen Molekülen, um die Reaktivität der jeweiligen Teilchen und die zugehörigen Stoffeigenschaften zu erklären. Dabei bewerten sie die Aussagekraft von Modellen.",
+      "lessons": [
+        "stoff-teilchen-modelle"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektion vergleicht materielle und ideelle Modelle samt Modellgrenzen (u. a. Elektronendichteverteilung); der Einsatz realer Molekülbaukästen und externer 3D-Software bleibt im Unterricht."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "unterscheiden bei der detaillierten Beschreibung chemischer Sachverhalte sicher zwischen Stoff- und Teilchenebene und nutzen die Fach- und Alltagssprache korrekt.",
+      "lessons": [
+        "stoff-teilchen-modelle"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion trennt Stoff- und Teilchenebene systematisch, entlarvt ungenaue Alltagssprache und übt den Ebenenwechsel in Beispielen und Aufgaben."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "nutzen die Symbol- und Formelsprache zur Beschreibung des submikroskopischen Aufbaus von Stoffen aus Atomen, Molekülen und Ionen sowie zur Beschreibung der Teilchenänderungen bei komplexen chemischen Reaktionen sowie zur Beschreibung der Wechselwirkungen zwischen Teilchen und den daraus resultierenden physikalischen Eigenschaften.",
+      "lessons": [
+        "formelsprache-darstellung"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion vergleicht Summen-, Halbstruktur-, Valenzstrich-, Keilstrich- und Skelettformeln sowie Ionen-, Partial- und Formalladungen im interaktiven Modell."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "stellen Teil- und Gesamtgleichungen auf, um einfache chemische Reaktionen (z. B. Salzbildungsreaktionen) zu beschreiben.",
+      "lessons": [
+        "formelsprache-darstellung",
+        "salzbildung-redox"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektionen führen Reaktionsgleichungen sowie Oxidations-, Reduktions- und Gesamtgleichungen schrittweise ein und prüfen sie in Aufgaben."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "beschreiben für Laborversuche und ausgewählte technische Anlagen Möglichkeiten und Grenzen der Beeinflussung chemischer Reaktionen durch Variation von Reaktionsbedingungen.",
+      "lessons": [
+        "reaktionen-bewerten"
+      ],
+      "status": "implemented",
+      "evidence": "Das Paket erklärt Möglichkeiten und Grenzen der Steuerung chemischer Reaktionen über Temperatur, Konzentration, Katalysator und Systemwahl in Labor und Anlagen."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "beschaffen sich Quellen selbständig und überführen fachspezifische Informationen in eine sach-, adressaten-, und situationsgerechte Darstellungsform.",
+      "lessons": [
+        "reaktionen-bewerten",
+        "formelsprache-darstellung"
+      ],
+      "status": "supported",
+      "evidence": "Das Paket schult Quellenkritik und adressatengerechte Darstellungsformen; die eigenständige Literatur- und Internetrecherche findet außerhalb der offline arbeitenden App statt."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "erkennen die ethische Relevanz in lebensweltbezogenen chemischen Sachverhalten und bewerten diese im Rahmen eines Entscheidungsfindungsprozesses hinsichtlich weiterer Aspekte, z. B. ökologische, ressourcenschonende, wirtschaftliche .",
+      "lessons": [
+        "reaktionen-bewerten"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion trainiert Pro- und Kontra-Argumentation sowie gewichtete Entscheidungsfindung (Ökologie, Sicherheit, Ressourcen, Kosten) in der interaktiven Bewertungsmatrix."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "entnehmen dem Periodensystem Daten von Atomen und verwenden Informationen aus dem Periodensystem, um den Feinbau des Atomkerns und der Atomhülle zu erklären.",
+      "lessons": [
+        "atombau-isotope"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion liest Ordnungs- und Nukleonenzahl aus dem Periodensystem, erklärt Protonen, Neutronen, Elektronen und Isotope im Atomkern-Modell und in Rechenaufgaben."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "nutzen das Energiestufenmodell und das Orbitalmodell, um die Verteilung der Elektronen in der Atomhülle sowie den Aufbau des Periodensystems zu beschreiben.",
+      "lessons": [
+        "energiestufen-pse",
+        "orbitale-kaestchen"
+      ],
+      "status": "implemented",
+      "evidence": "Beide Lektionen verknüpfen Schalenbau, Periodensystem und Orbitalbesetzung in Kästchenschreibweise nach Energieprinzip, Pauli-Prinzip und Hund’scher Regel."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "entnehmen aus dem Periodensystem die Valenzelektronenzahl von Hauptgruppen-Atomen und ermitteln durch Vergleich der Valenzelektronenzahl mit der Edelgaskonfiguration die Ladung von Atom-Ionen.",
+      "lessons": [
+        "edelgas-ionenladung"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion leitet aus Hauptgruppe und Edelgaskonfiguration die Ladung von Atom-Ionen im interaktiven Ionenladungs-Modell und in zweistufigen Aufgaben ab."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "stellen einfache Reaktionsgleichungen auf, indem sie Wortgleichungen in die chemische Schreibweise übertragen und die Reaktionsgleichungen stöchiometrisch richtigstellen.",
+      "lessons": [
+        "reaktionsgleichungen"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion überträgt Wortgleichungen in Formelschreibweise und übt stöchiometrisches Ausgleichen in der Waage-Simulation und in Aufgaben."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "beschreiben die Umwandlung von Stoffen sowie den zugehörigen Energieumsatz als Kennzeichen chemischer Reaktionen und grenzen chemische Reaktionen dadurch von physikalischen Vorgängen ab.",
+      "lessons": [
+        "kennzeichen-energie"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion grenzt chemische Reaktionen über Stoffumwandlung und Energieumsatz (exotherm/endotherm, Energiediagramme) von physikalischen Vorgängen ab."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "führen die Salzbildungsreaktion aus den Elementen durch und erläutern die bei der Salzbildung aus den Elementen beobachteten Veränderungen.",
+      "lessons": [
+        "salzbildung-redox"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektion erklärt Salzbildungen (z. B. MgO, FeS, NaCl) auf Stoff- und Teilchenebene im Elektronenübergangs-Modell; das Schülerexperiment selbst findet im Fachraum statt."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "leiten aus dem gekürzten Periodensystem Informationen ab, um die Zusammensetzung von Salzen zu beschreiben. Sie erklären das Bilden und Entladen von Ionen mithilfe des Donator-Akzeptor-Konzepts.",
+      "lessons": [
+        "salzbildung-redox",
+        "verhaeltnisformeln"
+      ],
+      "status": "implemented",
+      "evidence": "Beide Lektionen nutzen das gekürzte Periodensystem und das Donator-Akzeptor-Konzept, um Ionenbildung, Entladung und Salzzusammensetzung zu erklären."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "formulieren einfache Redoxreaktionen mit Teilgleichungen und Gesamtgleichung für verschiedene Salzbildungsreaktionen aus den Elementen und für die Elektrolyse verschiedener wässriger Salzlösungen, um die Elektronenabgabe und Elektronenaufnahme zu verdeutlichen.",
+      "lessons": [
+        "salzbildung-redox"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektion erklärt Salzbildungen (z. B. MgO, FeS, NaCl) auf Stoff- und Teilchenebene im Elektronenübergangs-Modell; das Schülerexperiment selbst findet im Fachraum statt."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "leiten die Reversibilität der Redoxreaktionen durch den Vergleich von erzwungenen Redoxreaktionen und freiwillig ablaufenden Redoxreaktionen ab, um das Be- und Entladen eines Akkus im Alltag zu verstehen.",
+      "lessons": [
+        "elektrolyse-akku"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektion vergleicht erzwungene Elektrolyse und freiwillige Entladung am Zinkiodid-Modell und Akku; das Microscale-Schülerexperiment zur Elektrolyse erfolgt im Fachraum."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "bilden die Verhältnisformel von Salzen mithilfe der Ionenladung von Atom-Ionen und vorgegebenen Molekül-Ionen und leiten aus der Verhältnisformel das Zahlenverhältnis und die Ladung der enthaltenen Ionen ab.",
+      "lessons": [
+        "verhaeltnisformeln"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion bildet Verhältnisformeln aus Haupt- und Nebengruppen-Ionen sowie allen sechs Molekül-Ionen (NH₄⁺, OH⁻, NO₃⁻, CO₃²⁻, SO₄²⁻, PO₄³⁻) im Baukasten."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "begründen die Bildung von Ionengittern bei festen Salzen mit Anziehungskräften zwischen unterschiedlich geladenen Ionen.",
+      "lessons": [
+        "ionengitter-eigenschaften"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion begründet Ionengitter und Salzeigenschaften (Sprödigkeit, Schmelzpunkt, Leitfähigkeit als Schmelze/Lösung) mit elektrostatischen Anziehungskräften im Modell."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "erklären die Bildung von Molekülen aus Nichtmetallatomen mit dem Erreichen der Edelgaskonfiguration durch gemeinsam genutzte Valenzelektronen.",
+      "lessons": [
+        "elektronenpaarbindung"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion erklärt Einfach- und Mehrfachbindungen aus Nichtmetallatomen über gemeinsam genutzte Valenzelektronen und die Edelgasregel im Bindungsbaukasten."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "erstellen auf Basis der Gesamtvalenzelektronenzahl unter Einhaltung der Edelgasregel Valenzstrichformeln von anorganischen und organischen Molekülen bzw. Molekül-Ionen.",
+      "lessons": [
+        "valenzstrichformeln"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion erstellt Valenzstrichformeln aus der Gesamtvalenzelektronenzahl inklusive Formalladungen, Gesamtladung und mesomeren Grenzformeln (u. a. SO₃)."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "benennen anorganische Moleküle, Kohlenwasserstoffe und Alkohole, indem sie die Nomenklaturregeln anwenden.",
+      "lessons": [
+        "molekuele-benennen",
+        "kohlenwasserstoffe-iupac",
+        "alkohole"
+      ],
+      "status": "implemented",
+      "evidence": "Die drei Lektionen vermitteln die Nomenklatur anorganischer Moleküle sowie die IUPAC-Benennung von Alkanen, Alkenen, Alkinen und Alkoholen mit Baukästen."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "leiten aus der Valenzstrichformel unter Anwendung des Elekronenpaarabstoßungsmodells den räumlichen Bau ausgewählter Moleküle und Molekül-Ionen ab und visualisieren diesen in Form von Strukturformeln.",
+      "lessons": [
+        "epa-raeumlicher-bau"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion leitet aus der Valenzstrichformel alle fünf EPA-Geometrien (linear, gewinkelt, trigonal-planar, tetraedrisch, trigonal-pyramidal) und Bindungswinkel ab."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "verwenden die Modellvorstellung der Elektronegativität zur Erklärung der Bindungspolaritäten, leiten aus den Bindungspolaritäten und der Molekülgeometrie die Molekülpolarität ab und visualisieren diese in Form von Partialladungen an der Strukturformel.",
+      "lessons": [
+        "polaritaet-dipol"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion berechnet ΔEN, zeichnet Partialladungen, unterscheidet Bindungs- und Molekülpolarität und deutet die Ablenkung des Wasserstrahls im Modell."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "vergleichen physikalische Eigenschaften molekularer Stoffe, erklären Unterschiede mithilfe ihrer Teilchenstruktur und den auftretenden zwischenmolekularen Wechselwirkungen und beurteilen dadurch die Eignung ausgewählter Stoffe (z. B. Grafit, langkettige Alkane) als Schmiermittel.",
+      "lessons": [
+        "zwischenmolekulare-wechselwirkungen",
+        "loeslichkeit",
+        "destillation",
+        "schmier-loesemittel"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektionen erklären Siedetemperatur, Löslichkeit, Viskosität, Destillation sowie Schmier-/Lösungsmittel über London-, Dipol-Dipol-Kräfte und H-Brücken; reale Destillations- und Löslichkeitsversuche bleiben im Fachraum."
+    },
+    {
+      "track": "T",
+      "lb": 5,
+      "competence": "charakterisieren verschiedene saure und basische Lösungen anhand ihrer Stoffeigenschaften.",
+      "lessons": [
+        "saure-basische-loesungen"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion charakterisiert saure und basische Lösungen aus Alltag, Natur und Technik anhand ihrer Stoffeigenschaften (Leitfähigkeit, Ätzwirkung, Metallreaktion, Indikatoren)."
+    },
+    {
+      "track": "T",
+      "lb": 5,
+      "competence": "beurteilen die Säure-Base-Eigenschaften verschiedener Lösungen mithilfe von Indikatoren und verwenden die pH-Skala als einfaches Hilfsmittel zur quantitativen Angabe des sauren, neutralen oder basischen Charakters von Lösungen.",
+      "lessons": [
+        "indikatoren-ph"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektion ordnet Lösungen mit natürlichen Indikatoren (Rotkohl, Schwarztee) und Universalindikator qualitativ auf der pH-Skala ein; das eigene Schülerexperiment erfolgt im Fachraum."
+    },
+    {
+      "track": "T",
+      "lb": 5,
+      "competence": "nutzen das Brönsted-Konzept zur Einteilung und Beschreibung der Eigenschaften von Säuren und Basen auf der Teilchenebene.",
+      "lessons": [
+        "broensted-saeuren-basen"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion definiert Säuren als Protonendonatoren und Basen als Protonenakzeptoren und beschreibt Protonenübergänge mit Reaktionsgleichungen."
+    },
+    {
+      "track": "T",
+      "lb": 5,
+      "competence": "identifizieren die strukturellen Voraussetzungen für die Eignung eines Teilchens als Säure bzw. Base, indem sie Valenzstrichformeln analysieren.",
+      "lessons": [
+        "broensted-saeuren-basen"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion analysiert Valenzstrichformeln auf polare Bindungen mit acidem H-Atom, freie Elektronenpaare und Ladung im interaktiven Teilchen-Check."
+    },
+    {
+      "track": "T",
+      "lb": 5,
+      "competence": "stellen experimentell saure und basische Lösungen als Produkte der Reaktion von Säuren und Basen mit Wasser dar und grenzen die Begriffe Säure und Base gezielt von den Begriffen saure Lösung und basische Lösung ab.",
+      "lessons": [
+        "saeure-saure-loesung"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektion trennt Säure/Base von saurer/basischer Lösung (H₃O⁺, OH⁻, Ampholyt Wasser) am Springbrunnen-Modell; das Microscale-Schülerexperiment bleibt im Fachraum."
+    },
+    {
+      "track": "T",
+      "lb": 5,
+      "competence": "führen einfache Neutralisationsreaktionen durch, um saure und basische Lösungen fachgerecht zu entsorgen und beschreiben diese auf der Teilchenebene.",
+      "lessons": [
+        "neutralisation"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektion beschreibt die Neutralisation (H₃O⁺ + OH⁻ → 2 H₂O, Äquivalenzpunkt, H₂SO₄ + NaOH) im Titrationsmodell; das fachgerechte Neutralisieren realer Laborreste geschieht im Unterricht."
+    },
+    {
+      "track": "T",
+      "lb": 6,
+      "competence": "ordnen organische Moleküle mit funktionellen Gruppen den jeweiligen Stoffklassen zu, beschreiben deren Eigenschaften und Verwendungsmöglichkeiten und unterscheiden sie von denen der zugrunde liegenden Kohlenwasserstoffe.",
+      "lessons": [
+        "funktionelle-gruppen",
+        "organik-nomenklatur"
+      ],
+      "status": "implemented",
+      "evidence": "Beide Lektionen ordnen Hydroxy-, Carbonyl-, Carboxy-, Ester- (und in ABU Amino-)Gruppen ihren Stoffklassen zu, vergleichen Eigenschaften mit Kohlenwasserstoffen und üben IUPAC-Namen."
+    },
+    {
+      "track": "T",
+      "lb": 6,
+      "competence": "benennen Moleküle mit funktionellen Gruppen, indem sie die Nomenklaturregeln anwenden.",
+      "lessons": [
+        "organik-nomenklatur"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion wendet die IUPAC-Nomenklatur auf Alkohole, Aldehyde, Ketone, Carbonsäuren und Ester (in ABU auch Amine) im Baukasten und in Aufgaben an."
+    },
+    {
+      "track": "T",
+      "lb": 6,
+      "competence": "vergleichen experimentell die Eignung verschiedener Stoffe als Lösungsmittel für organische Substanzen und begründen Unterschiede mithilfe der Molekülstruktur und den auftretenden zwischenmolekularen Wechselwirkungen.",
+      "lessons": [
+        "loesungsmittel-organik"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektion vergleicht Wasser, Benzin und Ethanol (hydrophil, hydrophob, amphiphil) im interaktiven Mischungsmodell; die realen Lösungsversuche finden im Fachraum statt."
+    },
+    {
+      "track": "T",
+      "lb": 6,
+      "competence": "beurteilen die Bedeutung von Erdöl und Erdölprodukten in verschiedenen Einsatzbereichen in Alltag und Technik und schätzen die Konsequenzen des Einsatzes für die Umwelt ab.",
+      "lessons": [
+        "erdoel-produkte"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion behandelt Erdölverarbeitung (fraktionierte Destillation, Cracken, Reformieren), Einsatzbereiche (Kraft-, Schmier-, Lösemittel) und Umweltfolgen inklusive CO₂-Bilanz."
+    },
+    {
+      "track": "T",
+      "lb": 6,
+      "competence": "leiten aus experimentellen Beobachtungen die Bildung von Estern aus Alkoholen und Carbonsäuren ab und begründen die Stoffeigenschaften ausgewählter Ester mithilfe zwischenmolekularer Wechselwirkungen.",
+      "lessons": [
+        "esterkondensation"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektion erklärt die säurekatalysierte Esterkondensation sowie Estereigenschaften über zwischenmolekulare Wechselwirkungen im Modell; die reale Estersynthese erfolgt im Labor."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "kennen die Bedeutung der Gefahrstoffkennzeichnung und leiten daraus Maßnahmen zum sicherheitsgerechten Umgang mit Laborchemikalien und deren umweltgerechter Entsorgung ab und setzen diese um.",
+      "lessons": [
+        "gefahrstoffe-laborregeln"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektion erklärt GHS-Piktogramme, Signalwörter, H-/P-Sätze und Entsorgungswege im Modellversuch; Recherche im Sicherheitsdatenblatt und Umsetzung im Fachraum bleiben im Unterricht."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "setzen fachgemäße Arbeitstechniken bei der selbständigen, sicherheitsgerechten Durchführung naturwissenschaftlicher Untersuchungen ein. Dabei nehmen sie mithilfe verschiedener Darstellungsformen die Dokumentation, Auswertung und Veranschaulichung der erhobenen Daten selbständig vor.",
+      "lessons": [
+        "erkenntnisweg-fehler",
+        "formelsprache-darstellung"
+      ],
+      "status": "supported",
+      "evidence": "Das Paket übt Versuchsplanung, Datenauswertung, Tabellen und Diagramme digital; das eigenständige Experimentieren und Dokumentieren realer Messreihen geschieht im Fachraum."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "leiten aus alltäglichen und agrar-, bio- und umwelttechnischen Phänomenen chemische Fragestellungen ab, planen hypothesengeleitet qualitative Experimente zu deren Beantwortung und führen diese z. T. durch.",
+      "lessons": [
+        "erkenntnisweg-fehler"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektion führt Hypothesenbildung (Wenn-dann-weil) und Variablenkontrolle am Modell vor; die reale Durchführung eigener Experimente bleibt im Unterricht."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "erkennen Trends, Strukturen und Beziehungen in erhobenen oder recherchierten Daten und beurteilen deren Aussagekraft.",
+      "lessons": [
+        "erkenntnisweg-fehler"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion analysiert zufällige und systematische Messfehler sowie Trends im interaktiven Messreihen-Modell mit Aufgaben auf zwei Niveaus."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "beschreiben beispielhaft den naturwissenschaftlichen Erkenntnisweg und erkennen dabei Grenzen des auf diese Weise generierten Wissens.",
+      "lessons": [
+        "erkenntnisweg-fehler"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion stellt den naturwissenschaftlichen Erkenntnisweg von der Fragestellung bis zur Reichweite und Vorläufigkeit von Ergebnissen mit Beispielen und Aufgaben dar."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "verwenden Modelle zur Veranschaulichung von Bindungsverhältnissen, Wechselwirkungen und räumlichen Anordnungen in einfachen Molekülen, um die Reaktivität der jeweiligen Teilchen und die zugehörigen Stoffeigenschaften zu erklären. Dabei bewerten sie die Aussagekraft von Modellen.",
+      "lessons": [
+        "stoff-teilchen-modelle"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektion vergleicht materielle und ideelle Modelle samt Modellgrenzen (u. a. Elektronendichteverteilung); der Einsatz realer Molekülbaukästen und externer 3D-Software bleibt im Unterricht."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "unterscheiden bei der detaillierten Beschreibung chemischer Sachverhalte sicher zwischen Stoff- und Teilchenebene und nutzen die Fach- und Alltagssprache korrekt.",
+      "lessons": [
+        "stoff-teilchen-modelle"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion trennt Stoff- und Teilchenebene systematisch, entlarvt ungenaue Alltagssprache und übt den Ebenenwechsel in Beispielen und Aufgaben."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "nutzen die Symbol- und Formelsprache zur Beschreibung des submikroskopischen Aufbaus von Stoffen aus Atomen, Molekülen und Ionen sowie zur Beschreibung der Teilchenänderungen bei komplexen chemischen Reaktionen sowie zur Beschreibung der Wechselwirkungen zwischen Teilchen und den daraus resultierenden physikalischen Eigenschaften.",
+      "lessons": [
+        "formelsprache-darstellung"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion vergleicht Summen-, Halbstruktur-, Valenzstrich-, Keilstrich- und Skelettformeln sowie Ionen-, Partial- und Formalladungen im interaktiven Modell."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "stellen Teil- und Gesamtgleichungen auf, um einfache chemische Reaktionen (z. B. Salzbildungsreaktionen) zu beschreiben.",
+      "lessons": [
+        "formelsprache-darstellung",
+        "salzbildung-redox"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektionen führen Reaktionsgleichungen sowie Oxidations-, Reduktions- und Gesamtgleichungen schrittweise ein und prüfen sie in Aufgaben."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "beschreiben für Laborversuche und ausgewählte agrar-, bio- und umwelttechnische Anlagen Möglichkeiten und Grenzen der Beeinflussung chemischer Reaktionen durch Variation von Reaktionsbedingungen.",
+      "lessons": [
+        "reaktionen-bewerten",
+        "stoss-temperatur-katalysator"
+      ],
+      "status": "implemented",
+      "evidence": "Das Paket erklärt Möglichkeiten und Grenzen der Steuerung chemischer Reaktionen über Temperatur, Konzentration, Katalysator und Systemwahl in Labor und Anlagen."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "beschreiben Zusammenhänge bei chemischen Reaktionen quantitativ mithilfe mathematischer Gesetzmäßigkeiten und nutzen diese, um Vorhersagen zum Verlauf von Reaktionen zu treffen.",
+      "lessons": [
+        "formelsprache-darstellung",
+        "massenwirkungsgesetz",
+        "stoss-temperatur-katalysator"
+      ],
+      "status": "implemented",
+      "evidence": "Das Paket nutzt Größengleichungen, RGT-Regel, Maxwell-Boltzmann-Verteilung, Massenwirkungsgesetz und pH-Formeln für quantitative Vorhersagen."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "beschaffen sich Quellen selbständig und überführen fachspezifische Informationen in eine sach-, adressaten-, und situationsgerechte Darstellungsform.",
+      "lessons": [
+        "reaktionen-bewerten",
+        "formelsprache-darstellung"
+      ],
+      "status": "supported",
+      "evidence": "Das Paket schult Quellenkritik und adressatengerechte Darstellungsformen; die eigenständige Literatur- und Internetrecherche findet außerhalb der offline arbeitenden App statt."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "erkennen die ethische Relevanz in lebensweltbezogenen chemischen Sachverhalten und bewerten diese im Rahmen eines Entscheidungsfindungsprozesses hinsichtlich weiterer Aspekte, z. B. ökologische, ressourcenschonende, wirtschaftliche .",
+      "lessons": [
+        "reaktionen-bewerten"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion trainiert Pro- und Kontra-Argumentation sowie gewichtete Entscheidungsfindung (Ökologie, Sicherheit, Ressourcen, Kosten) in der interaktiven Bewertungsmatrix."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "competence": "entnehmen dem Periodensystem Daten von Atomen und verwenden Informationen aus dem Periodensystem, um den Feinbau des Atomkerns und der Atomhülle zu erklären.",
+      "lessons": [
+        "atombau-isotope"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion liest Ordnungs- und Nukleonenzahl aus dem Periodensystem, erklärt Protonen, Neutronen, Elektronen und Isotope im Atomkern-Modell und in Rechenaufgaben."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "competence": "nutzen das Energiestufenmodell und das Orbitalmodell, um die Verteilung der Elektronen in der Atomhülle sowie den Aufbau des Periodensystems zu beschreiben.",
+      "lessons": [
+        "energiestufen-pse",
+        "orbitale-kaestchen"
+      ],
+      "status": "implemented",
+      "evidence": "Beide Lektionen verknüpfen Schalenbau, Periodensystem und Orbitalbesetzung in Kästchenschreibweise nach Energieprinzip, Pauli-Prinzip und Hund’scher Regel."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "competence": "entnehmen aus dem Periodensystem die Valenzelektronenzahl von Hauptgruppen-Atomen und ermitteln durch Vergleich der Valenzelektronenzahl mit der Edelgaskonfiguration die Ladung von Atom-Ionen.",
+      "lessons": [
+        "edelgas-ionenladung"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion leitet aus Hauptgruppe und Edelgaskonfiguration die Ladung von Atom-Ionen im interaktiven Ionenladungs-Modell und in zweistufigen Aufgaben ab."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "competence": "stellen einfache Reaktionsgleichungen auf, indem sie Wortgleichungen in die chemische Schreibweise übertragen und die Reaktionsgleichungen stöchiometrisch richtigstellen.",
+      "lessons": [
+        "reaktionsgleichungen"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion überträgt Wortgleichungen in Formelschreibweise und übt stöchiometrisches Ausgleichen in der Waage-Simulation und in Aufgaben."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "competence": "beschreiben die Umwandlung von Stoffen sowie den zugehörigen Energieumsatz als Kennzeichen chemischer Reaktionen und grenzen chemische Reaktionen dadurch von physikalischen Vorgängen ab.",
+      "lessons": [
+        "kennzeichen-energie"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion grenzt chemische Reaktionen über Stoffumwandlung und Energieumsatz (exotherm/endotherm, Energiediagramme) von physikalischen Vorgängen ab."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "competence": "führen eine Salzbildungsreaktion durch und erläutern die bei der Salzbildung aus den Elementen beobachteten Veränderungen.",
+      "lessons": [
+        "salzbildung-redox"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektion erklärt Salzbildungen (z. B. MgO, FeS, NaCl) auf Stoff- und Teilchenebene im Elektronenübergangs-Modell; das Schülerexperiment selbst findet im Fachraum statt."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "competence": "leiten aus dem gekürzten Periodensystem Informationen ab, um die Zusammensetzung von Salzen zu beschreiben. Sie erklären das Bilden und Entladen von Ionen mithilfe des Donator-Akzeptor-Konzepts.",
+      "lessons": [
+        "salzbildung-redox",
+        "verhaeltnisformeln"
+      ],
+      "status": "implemented",
+      "evidence": "Beide Lektionen nutzen das gekürzte Periodensystem und das Donator-Akzeptor-Konzept, um Ionenbildung, Entladung und Salzzusammensetzung zu erklären."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "competence": "formulieren einfache Redoxreaktionen mit Teilgleichungen und Gesamtgleichung für verschiedene Salzbildungsreaktionen aus den Elementen und für die Elektrolyse verschiedener wässriger Salzlösungen, um die Elektronenabgabe und Elektronenaufnahme zu verdeutlichen.",
+      "lessons": [
+        "salzbildung-redox"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektion erklärt Salzbildungen (z. B. MgO, FeS, NaCl) auf Stoff- und Teilchenebene im Elektronenübergangs-Modell; das Schülerexperiment selbst findet im Fachraum statt."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "competence": "leiten die Reversibilität der Redoxreaktionen durch den Vergleich von erzwungenen Redoxreaktionen und freiwillig ablaufenden Redoxreaktionen ab, um das Be- und Entladen eines Akkus im Alltag zu verstehen.",
+      "lessons": [
+        "elektrolyse-akku"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektion vergleicht erzwungene Elektrolyse und freiwillige Entladung am Zinkiodid-Modell und Akku; das Microscale-Schülerexperiment zur Elektrolyse erfolgt im Fachraum."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "competence": "bilden die Verhältnisformel von Salzen mithilfe der Ionenladung von Atom-Ionen und vorgegebenen Molekül-Ionen und leiten aus der Verhältnisformel das Zahlenverhältnis und die Ladung der enthaltenen Ionen ab.",
+      "lessons": [
+        "verhaeltnisformeln"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion bildet Verhältnisformeln aus Haupt- und Nebengruppen-Ionen sowie allen sechs Molekül-Ionen (NH₄⁺, OH⁻, NO₃⁻, CO₃²⁻, SO₄²⁻, PO₄³⁻) im Baukasten."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "competence": "begründen die Bildung von Ionengittern bei festen Salzen mit Anziehungskräften zwischen unterschiedlich geladenen Ionen.",
+      "lessons": [
+        "ionengitter-eigenschaften"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion begründet Ionengitter und Salzeigenschaften (Sprödigkeit, Schmelzpunkt, Leitfähigkeit als Schmelze/Lösung) mit elektrostatischen Anziehungskräften im Modell."
+    },
+    {
+      "track": "ABU",
+      "lb": 4,
+      "competence": "erklären die Bildung von Molekülen aus Nichtmetallatomen mit dem Erreichen der Edelgaskonfiguration durch gemeinsam genutzte Valenzelektronen.",
+      "lessons": [
+        "elektronenpaarbindung"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion erklärt Einfach- und Mehrfachbindungen aus Nichtmetallatomen über gemeinsam genutzte Valenzelektronen und die Edelgasregel im Bindungsbaukasten."
+    },
+    {
+      "track": "ABU",
+      "lb": 4,
+      "competence": "erstellen auf Basis der Gesamtvalenzelektronenzahl unter Einhaltung der Edelgasregel Valenzstrichformeln von anorganischen und organischen Molekülen bzw. Molekül-Ionen.",
+      "lessons": [
+        "valenzstrichformeln"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion erstellt Valenzstrichformeln aus der Gesamtvalenzelektronenzahl inklusive Formalladungen, Gesamtladung und mesomeren Grenzformeln (u. a. SO₃)."
+    },
+    {
+      "track": "ABU",
+      "lb": 4,
+      "competence": "benennen anorganische Moleküle, Kohlenwasserstoffe und Alkohole, indem sie die Nomenklaturregeln anwenden.",
+      "lessons": [
+        "molekuele-benennen",
+        "kohlenwasserstoffe-iupac",
+        "alkohole"
+      ],
+      "status": "implemented",
+      "evidence": "Die drei Lektionen vermitteln die Nomenklatur anorganischer Moleküle sowie die IUPAC-Benennung von Alkanen, Alkenen, Alkinen und Alkoholen mit Baukästen."
+    },
+    {
+      "track": "ABU",
+      "lb": 4,
+      "competence": "leiten aus der Valenzstrichformel unter Anwendung des Elekronenpaarabstoßungsmodells den räumlichen Bau ausgewählter Moleküle und Molekül-Ionen ab und visualisieren diesen in Form von Strukturformeln.",
+      "lessons": [
+        "epa-raeumlicher-bau"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion leitet aus der Valenzstrichformel alle fünf EPA-Geometrien (linear, gewinkelt, trigonal-planar, tetraedrisch, trigonal-pyramidal) und Bindungswinkel ab."
+    },
+    {
+      "track": "ABU",
+      "lb": 4,
+      "competence": "verwenden die Modellvorstellung der Elektronegativität zur Erklärung der Bindungspolaritäten, leiten aus den Bindungspolaritäten und der Molekülgeometrie die Molekülpolarität ab und visualisieren diese in Form von Partialladungen an der Strukturformel.",
+      "lessons": [
+        "polaritaet-dipol"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion berechnet ΔEN, zeichnet Partialladungen, unterscheidet Bindungs- und Molekülpolarität und deutet die Ablenkung des Wasserstrahls im Modell."
+    },
+    {
+      "track": "ABU",
+      "lb": 4,
+      "competence": "vergleichen physikalische Eigenschaften molekularer Stoffe, erklären Unterschiede mithilfe ihrer Teilchenstruktur und den auftretenden zwischenmolekularen Wechselwirkungen und beurteilen dadurch die Eignung ausgewählter Stoffe (z. B. Wasser, langkettige Alkane) als Lösungsmittel.",
+      "lessons": [
+        "zwischenmolekulare-wechselwirkungen",
+        "loeslichkeit",
+        "destillation",
+        "schmier-loesemittel"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektionen erklären Siedetemperatur, Löslichkeit, Viskosität, Destillation sowie Schmier-/Lösungsmittel über London-, Dipol-Dipol-Kräfte und H-Brücken; reale Destillations- und Löslichkeitsversuche bleiben im Fachraum."
+    },
+    {
+      "track": "ABU",
+      "lb": 5,
+      "competence": "charakterisieren verschiedene saure und basische Lösungen anhand ihrer Stoffeigenschaften.",
+      "lessons": [
+        "saure-basische-loesungen"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion charakterisiert saure und basische Lösungen aus Alltag, Natur und Technik anhand ihrer Stoffeigenschaften (Leitfähigkeit, Ätzwirkung, Metallreaktion, Indikatoren)."
+    },
+    {
+      "track": "ABU",
+      "lb": 5,
+      "competence": "beurteilen die Säure-Base-Eigenschaften verschiedener Lösungen mithilfe von Indikatoren und verwenden die pH-Skala als einfaches Hilfsmittel zur quantitativen Angabe des sauren, neutralen oder basischen Charakters von Lösungen.",
+      "lessons": [
+        "indikatoren-ph"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektion ordnet Lösungen mit natürlichen Indikatoren (Rotkohl, Schwarztee) und Universalindikator qualitativ auf der pH-Skala ein; das eigene Schülerexperiment erfolgt im Fachraum."
+    },
+    {
+      "track": "ABU",
+      "lb": 5,
+      "competence": "nutzen das Brönsted-Konzept zur Einteilung und Beschreibung der Eigenschaften von Säuren und Basen auf der Teilchenebene.",
+      "lessons": [
+        "broensted-saeuren-basen"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion definiert Säuren als Protonendonatoren und Basen als Protonenakzeptoren und beschreibt Protonenübergänge mit Reaktionsgleichungen."
+    },
+    {
+      "track": "ABU",
+      "lb": 5,
+      "competence": "identifizieren die strukturellen Voraussetzungen für die Eignung eines Teilchens als Säure bzw. Base, indem sie Valenzstrichformeln analysieren.",
+      "lessons": [
+        "broensted-saeuren-basen"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion analysiert Valenzstrichformeln auf polare Bindungen mit acidem H-Atom, freie Elektronenpaare und Ladung im interaktiven Teilchen-Check."
+    },
+    {
+      "track": "ABU",
+      "lb": 5,
+      "competence": "stellen experimentell saure und basische Lösungen als Produkte der Reaktion von Säuren und Basen mit Wasser dar und grenzen die Begriffe Säure und Base gezielt von den Begriffen saure Lösung und basische Lösung ab.",
+      "lessons": [
+        "saeure-saure-loesung"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektion trennt Säure/Base von saurer/basischer Lösung (H₃O⁺, OH⁻, Ampholyt Wasser) am Springbrunnen-Modell; das Microscale-Schülerexperiment bleibt im Fachraum."
+    },
+    {
+      "track": "ABU",
+      "lb": 5,
+      "competence": "leiten die Reversibilität von Protonenübergängen aus experimentellen Beobachtungen ab und kennzeichnen korrespondierende Säure-Base-Paare in Reaktionsgleichungen.",
+      "lessons": [
+        "korrespondierende-paare"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion zeigt die Reversibilität von Protonenübergängen (u. a. NH₄Cl-Synthese und Thermolyse) und übt korrespondierende Säure-Base-Paare in Gleichungen."
+    },
+    {
+      "track": "ABU",
+      "lb": 5,
+      "competence": "führen einfache Neutralisationsreaktionen durch, um saure und basische Lösungen fachgerecht zu entsorgen und beschreiben diese auf der Teilchenebene.",
+      "lessons": [
+        "neutralisation"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektion beschreibt die Neutralisation (H₃O⁺ + OH⁻ → 2 H₂O, Äquivalenzpunkt, H₂SO₄ + NaOH) im Titrationsmodell; das fachgerechte Neutralisieren realer Laborreste geschieht im Unterricht."
+    },
+    {
+      "track": "ABU",
+      "lb": 6,
+      "competence": "benennen organische Moleküle mit funktionellen Gruppen, indem sie die Nomenklaturregeln anwenden, beschreiben deren Eigenschaften und Verwendungsmöglichkeiten und unterscheiden sie von denen der zugrunde liegenden Kohlenwasserstoffe.",
+      "lessons": [
+        "funktionelle-gruppen",
+        "organik-nomenklatur"
+      ],
+      "status": "implemented",
+      "evidence": "Beide Lektionen ordnen Hydroxy-, Carbonyl-, Carboxy-, Ester- (und in ABU Amino-)Gruppen ihren Stoffklassen zu, vergleichen Eigenschaften mit Kohlenwasserstoffen und üben IUPAC-Namen."
+    },
+    {
+      "track": "ABU",
+      "lb": 6,
+      "competence": "vergleichen experimentell die Eignung verschiedener Stoffe als Lösungsmittel für organische Substanzen und begründen Unterschiede mithilfe der Molekülstruktur und den auftretenden zwischenmolekularen Wechselwirkungen.",
+      "lessons": [
+        "loesungsmittel-organik"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektion vergleicht Wasser, Benzin und Ethanol (hydrophil, hydrophob, amphiphil) im interaktiven Mischungsmodell; die realen Lösungsversuche finden im Fachraum statt."
+    },
+    {
+      "track": "ABU",
+      "lb": 6,
+      "competence": "beurteilen die Bedeutung von Erdöl und Erdölprodukten in verschiedenen Einsatzbereichen in Alltag und Technik und schätzen die Konsequenzen des Einsatzes für die Umwelt ab.",
+      "lessons": [
+        "erdoel-produkte"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion behandelt Erdölverarbeitung (fraktionierte Destillation, Cracken, Reformieren), Einsatzbereiche (Kraft-, Schmier-, Lösemittel) und Umweltfolgen inklusive CO₂-Bilanz."
+    },
+    {
+      "track": "ABU",
+      "lb": 6,
+      "competence": "leiten aus experimentellen Beobachtungen die Bildung von Estern aus Alkoholen und Carbonsäuren ab und begründen die Stoffeigenschaften ausgewählter Ester mithilfe zwischenmolekularer Wechselwirkungen.",
+      "lessons": [
+        "esterkondensation"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektion erklärt die säurekatalysierte Esterkondensation sowie Estereigenschaften über zwischenmolekulare Wechselwirkungen im Modell; die reale Estersynthese erfolgt im Labor."
+    },
+    {
+      "track": "ABU",
+      "lb": 6,
+      "competence": "wenden das Prinzip der Reversibilität chemischer Reaktionen bei Estern an, um Alltagsbeobachtungen zu erklären.",
+      "lessons": [
+        "esterhydrolyse-verseifung"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion stellt die reversible säurekatalysierte Esterhydrolyse der irreversiblen Verseifung (baseninduzierte Hydrolyse) gegenüber und deutet Alltagsbeobachtungen wie ranzige Butter und Seife."
+    },
+    {
+      "track": "ABU",
+      "lb": 7,
+      "competence": "rechnen mit Größengleichungen die Masse eines Stoffes und das Volumen eines Gases in die Stoffmenge um und ermitteln für gelöste Stoffe die Stoffmengenkonzentration.",
+      "lessons": [
+        "stoffmenge-konzentration"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion übt alle Größengleichungen (n = m/M, n = V/Vₘ, n = N/Nₐ, c = n/V) mit Konzentrationsmodell und Rechenaufgaben auf zwei Niveaus."
+    },
+    {
+      "track": "ABU",
+      "lb": 7,
+      "competence": "beschreiben die Reaktionsgeschwindigkeit als Änderung der Stoffmenge pro Zeiteinheit und bestimmen Reaktionsgeschwindigkeiten aus Diagrammen, z. B. Zeit-Konzentrations-Diagrammen .",
+      "lessons": [
+        "reaktionsgeschwindigkeit"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion definiert v̄ = |Δn|/Δt und v̄ = |Δc|/Δt und bestimmt mittlere Reaktionsgeschwindigkeiten über die Sekantensteigung im interaktiven c(t)-Diagramm."
+    },
+    {
+      "track": "ABU",
+      "lb": 7,
+      "competence": "erklären anhand von Schülerexperimenten die Abhängigkeit der Reaktionsgeschwindigkeit von den Reaktionsbedingungen.",
+      "lessons": [
+        "stoss-temperatur-katalysator"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektion erklärt Konzentration, Zerteilungsgrad, Druck, Temperatur (RGT-Regel) und Katalysator über Stoßtheorie und Maxwell-Boltzmann-Modell; die Schülerexperimente bleiben im Fachraum."
+    },
+    {
+      "track": "ABU",
+      "lb": 7,
+      "competence": "charakterisieren auch anhand von Modellen chemische Gleichgewichte auf der Stoff- und Teilchenebene, um den statischen Zustand auf der Stoffebene vom dynamischen Zustand auf der Teilchenebene abzugrenzen.",
+      "lessons": [
+        "chemisches-gleichgewicht"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion grenzt den statischen Zustand auf der Stoffebene (v_netto = 0, konstante Konzentrationen) vom dynamischen Zustand auf der Teilchenebene (v_hin = v_rück > 0) im Gleichgewichtsmodell ab."
+    },
+    {
+      "track": "ABU",
+      "lb": 7,
+      "competence": "wenden das Donator-Akzeptor-Konzept und das Gleichgewichtskonzept auf Säure-Base-Reaktionen an und leiten mithilfe des Massenwirkungsgesetzes die Formeln zur Berechnung von Säure- und Basenkonstanten her.",
+      "lessons": [
+        "massenwirkungsgesetz",
+        "saeure-basen-konstanten"
+      ],
+      "status": "implemented",
+      "evidence": "Beide Lektionen führen das Massenwirkungsgesetz (K_c) ein und leiten daraus K_S und K_B durch Einbeziehung von konstantem c(H₂O) her."
+    },
+    {
+      "track": "ABU",
+      "lb": 7,
+      "competence": "beurteilen die ätzende Wirkung von Alltagsprodukten, indem sie Säure- bzw. Basenkonstanten vergleichen und Zusammenhänge zwischen der Säure-/Basenstärke und der Oxonium-/Hydroxid-Ionenkonzentration einer sauren/basischen Lösung beschreiben.",
+      "lessons": [
+        "saeure-basen-konstanten"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion vergleicht K_S- und K_B-Werte alltäglicher Produkte (Nahrungsmittel, Entkalker, Reinigungsmittel) und verknüpft sie mit c(H₃O⁺), c(OH⁻) und Ätzwirkung."
+    },
+    {
+      "track": "ABU",
+      "lb": 7,
+      "competence": "begründen mit dem Ionenprodukt des Wassers den pH-Wert und pOH-Wert einer neutralen Lösung und berechnen pH-Werte saurer und basischer Lösungen.",
+      "lessons": [
+        "ionenprodukt-ph-berechnung"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion begründet pH = pOH = 7 über K_W = 10⁻¹⁴ mol²/L² und übt exakte sowie Näherungsformeln zur pH- und pOH-Berechnung starker und schwacher Säuren und Basen."
+    },
+    {
+      "track": "GH",
+      "lb": 1,
+      "competence": "recherchieren die Bedeutung der Gefahrstoffkennzeichnung und leiten daraus Maßnahmen zum sicherheitsgerechten Umgang mit Haushalts- und ausgewählten Laborchemikalien und deren umweltgerechter Entsorgung ab und setzen diese um.",
+      "lessons": [
+        "gefahrstoffe-laborregeln"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektion erklärt GHS-Piktogramme, Signalwörter, H-/P-Sätze und Entsorgungswege im Modellversuch; Recherche im Sicherheitsdatenblatt und Umsetzung im Fachraum bleiben im Unterricht."
+    },
+    {
+      "track": "GH",
+      "lb": 1,
+      "competence": "setzen grundlegende naturwissenschaftliche Arbeitstechniken bei der Durchführung einfacher selbst geplanter oder angeleiteter Experimente ein. Dabei nehmen sie mithilfe verschiedener Darstellungsformen zunächst angeleitet und im Jahresverlauf zunehmend selbständig die Dokumentation, Auswertung und Veranschaulichung der erhobenen Daten vor.",
+      "lessons": [
+        "erkenntnisweg-fehler",
+        "formelsprache-darstellung"
+      ],
+      "status": "supported",
+      "evidence": "Das Paket übt Versuchsplanung, Datenauswertung, Tabellen und Diagramme digital; das eigenständige Experimentieren und Dokumentieren realer Messreihen geschieht im Fachraum."
+    },
+    {
+      "track": "GH",
+      "lb": 1,
+      "competence": "leiten aus einfach strukturierten Phänomenen des Alltags chemische Fragestellungen ab, planen hypothesengeleitet qualitative Experimente zu deren Beantwortung und führen diese z. T. durch.",
+      "lessons": [
+        "erkenntnisweg-fehler"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektion führt Hypothesenbildung (Wenn-dann-weil) und Variablenkontrolle am Modell vor; die reale Durchführung eigener Experimente bleibt im Unterricht."
+    },
+    {
+      "track": "GH",
+      "lb": 1,
+      "competence": "interpretieren erhobene oder recherchierte Daten unter Einbezug möglicher Fehlerquellen, setzen die Daten zu den Eingangshypothesen in Beziehung und leiten anschließend Trends und Beziehungen ab.",
+      "lessons": [
+        "erkenntnisweg-fehler"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion analysiert zufällige und systematische Messfehler sowie Trends im interaktiven Messreihen-Modell mit Aufgaben auf zwei Niveaus."
+    },
+    {
+      "track": "GH",
+      "lb": 1,
+      "competence": "beschreiben beispielhaft den naturwissenschaftlichen Erkenntnisweg und erkennen dabei Grenzen des auf diese Weise generierten Wissens.",
+      "lessons": [
+        "erkenntnisweg-fehler"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion stellt den naturwissenschaftlichen Erkenntnisweg von der Fragestellung bis zur Reichweite und Vorläufigkeit von Ergebnissen mit Beispielen und Aufgaben dar."
+    },
+    {
+      "track": "GH",
+      "lb": 1,
+      "competence": "verwenden Modelle zur Veranschaulichung und Erklärung von Aufbau, Eigenschaften und Reaktionen von Stoffen sowie der Wechselwirkungen der Teilchen untereinander. Dabei beurteilen sie die Eignung verschiedener Modelle und erkennen deren Eigenschaften, Aussagekraft und Grenzen.",
+      "lessons": [
+        "stoff-teilchen-modelle"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektion vergleicht materielle und ideelle Modelle samt Modellgrenzen (u. a. Elektronendichteverteilung); der Einsatz realer Molekülbaukästen und externer 3D-Software bleibt im Unterricht."
+    },
+    {
+      "track": "GH",
+      "lb": 1,
+      "competence": "unterscheiden bei der exakten Beschreibung chemischer Zusammenhänge sicher zwischen Stoff- und Teilchenebene und verwenden die Fach- und Alltagssprache korrekt, wobei sie auch Ungenauigkeiten in der Alltagssprache identifizieren.",
+      "lessons": [
+        "stoff-teilchen-modelle"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion trennt Stoff- und Teilchenebene systematisch, entlarvt ungenaue Alltagssprache und übt den Ebenenwechsel in Beispielen und Aufgaben."
+    },
+    {
+      "track": "GH",
+      "lb": 1,
+      "competence": "nutzen die Symbol- und Formelsprache zur Beschreibung des submikroskopischen Aufbaus von Stoffen aus Atomen, Molekülen und Ionen zur Beschreibung der Veränderungen bei chemischen Reaktionen sowie zur Beschreibung der Wechselwirkungen zwischen Teilchen und den daraus resultierenden physikalischen Eigenschaften.",
+      "lessons": [
+        "formelsprache-darstellung"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion vergleicht Summen-, Halbstruktur-, Valenzstrich-, Keilstrich- und Skelettformeln sowie Ionen-, Partial- und Formalladungen im interaktiven Modell."
+    },
+    {
+      "track": "GH",
+      "lb": 1,
+      "competence": "stellen Teil- und Gesamtgleichungen auf, um einfache chemische Reaktionen (z. B. Salzbildungsreaktionen) zu beschreiben.",
+      "lessons": [
+        "formelsprache-darstellung",
+        "salzbildung-redox"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektionen führen Reaktionsgleichungen sowie Oxidations-, Reduktions- und Gesamtgleichungen schrittweise ein und prüfen sie in Aufgaben."
+    },
+    {
+      "track": "GH",
+      "lb": 1,
+      "competence": "unterscheiden zwischen alltags- sowie fachsprachlichen Texten und Bildern und verarbeiten unterschiedliche Quellen zur Beantwortung chemischer Fragestellungen adressaten- und situationsgerecht.",
+      "lessons": [
+        "reaktionen-bewerten",
+        "formelsprache-darstellung"
+      ],
+      "status": "supported",
+      "evidence": "Das Paket schult Quellenkritik und adressatengerechte Darstellungsformen; die eigenständige Literatur- und Internetrecherche findet außerhalb der offline arbeitenden App statt."
+    },
+    {
+      "track": "GH",
+      "lb": 1,
+      "competence": "bewerten selbständig chemische Sachverhalte, indem sie Pro- und Kontra-Argumente finden und vergleichen.",
+      "lessons": [
+        "reaktionen-bewerten"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion trainiert Pro- und Kontra-Argumentation sowie gewichtete Entscheidungsfindung (Ökologie, Sicherheit, Ressourcen, Kosten) in der interaktiven Bewertungsmatrix."
+    },
+    {
+      "track": "GH",
+      "lb": 2,
+      "competence": "entnehmen dem Periodensystem Daten von Atomen und verwenden Informationen aus dem Periodensystem, um den Feinbau des Atomkerns und der Atomhülle zu erklären.",
+      "lessons": [
+        "atombau-isotope"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion liest Ordnungs- und Nukleonenzahl aus dem Periodensystem, erklärt Protonen, Neutronen, Elektronen und Isotope im Atomkern-Modell und in Rechenaufgaben."
+    },
+    {
+      "track": "GH",
+      "lb": 2,
+      "competence": "nutzen das Energiestufenmodell und das Orbitalmodell, um die Verteilung der Elektronen in der Atomhülle sowie den Aufbau des Periodensystems zu beschreiben.",
+      "lessons": [
+        "energiestufen-pse",
+        "orbitale-kaestchen"
+      ],
+      "status": "implemented",
+      "evidence": "Beide Lektionen verknüpfen Schalenbau, Periodensystem und Orbitalbesetzung in Kästchenschreibweise nach Energieprinzip, Pauli-Prinzip und Hund’scher Regel."
+    },
+    {
+      "track": "GH",
+      "lb": 2,
+      "competence": "entnehmen aus dem Periodensystem die Valenzelektronenzahl von Hauptgruppen-Atomen und ermitteln durch Vergleich der Valenzelektronenzahl mit der Edelgaskonfiguration die Ladung von Atom-Ionen.",
+      "lessons": [
+        "edelgas-ionenladung"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion leitet aus Hauptgruppe und Edelgaskonfiguration die Ladung von Atom-Ionen im interaktiven Ionenladungs-Modell und in zweistufigen Aufgaben ab."
+    },
+    {
+      "track": "GH",
+      "lb": 3,
+      "competence": "stellen einfache Reaktionsgleichungen auf, indem sie Wortgleichungen in die chemische Schreibweise übertragen und die Reaktionsgleichungen stöchiometrisch richtigstellen.",
+      "lessons": [
+        "reaktionsgleichungen"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion überträgt Wortgleichungen in Formelschreibweise und übt stöchiometrisches Ausgleichen in der Waage-Simulation und in Aufgaben."
+    },
+    {
+      "track": "GH",
+      "lb": 3,
+      "competence": "beschreiben die Umwandlung von Stoffen sowie den zugehörigen Energieumsatz als Kennzeichen chemischer Reaktionen und grenzen chemische Reaktionen dadurch von physikalischen Vorgängen ab.",
+      "lessons": [
+        "kennzeichen-energie"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion grenzt chemische Reaktionen über Stoffumwandlung und Energieumsatz (exotherm/endotherm, Energiediagramme) von physikalischen Vorgängen ab."
+    },
+    {
+      "track": "GH",
+      "lb": 3,
+      "competence": "führen eine Salzbildungsreaktion durch und erläutern die bei der Salzbildung aus den Elementen beobachteten Veränderungen.",
+      "lessons": [
+        "salzbildung-redox"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektion erklärt Salzbildungen (z. B. MgO, FeS, NaCl) auf Stoff- und Teilchenebene im Elektronenübergangs-Modell; das Schülerexperiment selbst findet im Fachraum statt."
+    },
+    {
+      "track": "GH",
+      "lb": 3,
+      "competence": "leiten aus dem gekürzten Periodensystem Informationen ab, um die Zusammensetzung von Salzen zu beschreiben. Sie erklären das Bilden und Entladen von Ionen mithilfe des Donator-Akzeptor-Konzepts.",
+      "lessons": [
+        "salzbildung-redox",
+        "verhaeltnisformeln"
+      ],
+      "status": "implemented",
+      "evidence": "Beide Lektionen nutzen das gekürzte Periodensystem und das Donator-Akzeptor-Konzept, um Ionenbildung, Entladung und Salzzusammensetzung zu erklären."
+    },
+    {
+      "track": "GH",
+      "lb": 3,
+      "competence": "formulieren einfache Redoxreaktionen mit Teilgleichungen und Gesamtgleichung für verschiedene Salzbildungsreaktionen aus den Elementen, um die Elektronenabgabe und Elektronenaufnahme zu verdeutlichen.",
+      "lessons": [
+        "salzbildung-redox"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektion erklärt Salzbildungen (z. B. MgO, FeS, NaCl) auf Stoff- und Teilchenebene im Elektronenübergangs-Modell; das Schülerexperiment selbst findet im Fachraum statt."
+    },
+    {
+      "track": "GH",
+      "lb": 3,
+      "competence": "vergleichen freiwillig ablaufende Redoxreaktionen und erzwungene Redoxreaktionen (Elektrolyse), um die Reversibilität dieser Reaktionen abzuleiten.",
+      "lessons": [
+        "elektrolyse-akku"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektion vergleicht erzwungene Elektrolyse und freiwillige Entladung am Zinkiodid-Modell und Akku; das Microscale-Schülerexperiment zur Elektrolyse erfolgt im Fachraum."
+    },
+    {
+      "track": "GH",
+      "lb": 3,
+      "competence": "bilden die Verhältnisformel von Salzen mithilfe der Ionenladung von Atom-Ionen und vorgegebenen Molekül-Ionen und leiten aus der Verhältnisformel das Zahlenverhältnis und die Ladung der enthaltenen Ionen ab.",
+      "lessons": [
+        "verhaeltnisformeln"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion bildet Verhältnisformeln aus Haupt- und Nebengruppen-Ionen sowie allen sechs Molekül-Ionen (NH₄⁺, OH⁻, NO₃⁻, CO₃²⁻, SO₄²⁻, PO₄³⁻) im Baukasten."
+    },
+    {
+      "track": "GH",
+      "lb": 3,
+      "competence": "begründen die Bildung von Ionengittern bei festen Salzen mit Anziehungskräften zwischen unterschiedlich geladenen Ionen.",
+      "lessons": [
+        "ionengitter-eigenschaften"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion begründet Ionengitter und Salzeigenschaften (Sprödigkeit, Schmelzpunkt, Leitfähigkeit als Schmelze/Lösung) mit elektrostatischen Anziehungskräften im Modell."
+    },
+    {
+      "track": "GH",
+      "lb": 4,
+      "competence": "erklären die Bildung von Molekülen aus Nichtmetallatomen mit dem Erreichen der Edelgaskonfiguration durch gemeinsam genutzte Valenzelektronen.",
+      "lessons": [
+        "elektronenpaarbindung"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion erklärt Einfach- und Mehrfachbindungen aus Nichtmetallatomen über gemeinsam genutzte Valenzelektronen und die Edelgasregel im Bindungsbaukasten."
+    },
+    {
+      "track": "GH",
+      "lb": 4,
+      "competence": "erstellen auf Basis der Gesamtvalenzelektronenzahl unter Einhaltung der Edelgasregel Valenzstrichformeln von anorganischen und organischen Molekülen bzw. Molekül-Ionen.",
+      "lessons": [
+        "valenzstrichformeln"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion erstellt Valenzstrichformeln aus der Gesamtvalenzelektronenzahl inklusive Formalladungen, Gesamtladung und mesomeren Grenzformeln (u. a. SO₃)."
+    },
+    {
+      "track": "GH",
+      "lb": 4,
+      "competence": "benennen anorganische Moleküle, Kohlenwasserstoffe und Alkohole, indem sie die Nomenklaturregeln anwenden.",
+      "lessons": [
+        "molekuele-benennen",
+        "kohlenwasserstoffe-iupac",
+        "alkohole"
+      ],
+      "status": "implemented",
+      "evidence": "Die drei Lektionen vermitteln die Nomenklatur anorganischer Moleküle sowie die IUPAC-Benennung von Alkanen, Alkenen, Alkinen und Alkoholen mit Baukästen."
+    },
+    {
+      "track": "GH",
+      "lb": 4,
+      "competence": "leiten aus der Valenzstrichformel unter Anwendung des Elekronenpaarabstoßungsmodells den räumlichen Bau ausgewählter Moleküle und Molekül-Ionen ab und visualisieren diesen in Form von Strukturformeln.",
+      "lessons": [
+        "epa-raeumlicher-bau"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion leitet aus der Valenzstrichformel alle fünf EPA-Geometrien (linear, gewinkelt, trigonal-planar, tetraedrisch, trigonal-pyramidal) und Bindungswinkel ab."
+    },
+    {
+      "track": "GH",
+      "lb": 4,
+      "competence": "verwenden die Modellvorstellung der Elektronegativität zur Erklärung der Bindungspolaritäten, leiten aus den Bindungspolaritäten und der Molekülgeometrie die Molekülpolarität ab und visualisieren diese in Form von Partialladungen an der Strukturformel.",
+      "lessons": [
+        "polaritaet-dipol"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion berechnet ΔEN, zeichnet Partialladungen, unterscheidet Bindungs- und Molekülpolarität und deutet die Ablenkung des Wasserstrahls im Modell."
+    },
+    {
+      "track": "GH",
+      "lb": 4,
+      "competence": "vergleichen physikalische Eigenschaften molekularer Stoffe und erklären Unterschiede mithilfe ihrer Teilchenstruktur und den zwischenmolekularen Wechselwirkungen.",
+      "lessons": [
+        "zwischenmolekulare-wechselwirkungen",
+        "loeslichkeit",
+        "destillation"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektionen erklären Siedetemperatur, Löslichkeit, Viskosität, Destillation sowie Schmier-/Lösungsmittel über London-, Dipol-Dipol-Kräfte und H-Brücken; reale Destillations- und Löslichkeitsversuche bleiben im Fachraum."
+    },
+    {
+      "track": "GH",
+      "lb": 5,
+      "competence": "charakterisieren verschiedene saure und basische Lösungen anhand ihrer Stoffeigenschaften und erörtern die Bedeutung von sauren und basischen Lösungen in Alltag, Natur und Technik.",
+      "lessons": [
+        "saure-basische-loesungen"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion charakterisiert saure und basische Lösungen aus Alltag, Natur und Technik anhand ihrer Stoffeigenschaften (Leitfähigkeit, Ätzwirkung, Metallreaktion, Indikatoren)."
+    },
+    {
+      "track": "GH",
+      "lb": 5,
+      "competence": "beurteilen die Säure-Base-Eigenschaften verschiedener Lösungen mithilfe von Indikatoren und verwenden die pH-Skala als einfaches Hilfsmittel zur quantitativen Angabe des sauren, neutralen oder basischen Charakters von Lösungen.",
+      "lessons": [
+        "indikatoren-ph"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektion ordnet Lösungen mit natürlichen Indikatoren (Rotkohl, Schwarztee) und Universalindikator qualitativ auf der pH-Skala ein; das eigene Schülerexperiment erfolgt im Fachraum."
+    },
+    {
+      "track": "GH",
+      "lb": 5,
+      "competence": "nutzen das Brönsted-Konzept zur Einteilung und Beschreibung der Eigenschaften von Säuren und Basen auf der Teilchenebene.",
+      "lessons": [
+        "broensted-saeuren-basen"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion definiert Säuren als Protonendonatoren und Basen als Protonenakzeptoren und beschreibt Protonenübergänge mit Reaktionsgleichungen."
+    },
+    {
+      "track": "GH",
+      "lb": 5,
+      "competence": "identifizieren die strukturellen Voraussetzungen für die Eignung eines Teilchens als Säure bzw. Base, indem sie Valenzstrichformeln analysieren.",
+      "lessons": [
+        "broensted-saeuren-basen"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion analysiert Valenzstrichformeln auf polare Bindungen mit acidem H-Atom, freie Elektronenpaare und Ladung im interaktiven Teilchen-Check."
+    },
+    {
+      "track": "GH",
+      "lb": 5,
+      "competence": "stellen experimentell saure und basische Lösungen als Produkte der Reaktion von Säuren und Basen mit Wasser dar und grenzen die Begriffe Säure und Base gezielt von den Begriffen saure Lösung und basische Lösung ab.",
+      "lessons": [
+        "saeure-saure-loesung"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektion trennt Säure/Base von saurer/basischer Lösung (H₃O⁺, OH⁻, Ampholyt Wasser) am Springbrunnen-Modell; das Microscale-Schülerexperiment bleibt im Fachraum."
+    },
+    {
+      "track": "GH",
+      "lb": 5,
+      "competence": "führen einfache Neutralisationsreaktionen durch, um saure und basische Lösungen fachgerecht zu entsorgen, und beschreiben diese auf der Teilchenebene.",
+      "lessons": [
+        "neutralisation"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektion beschreibt die Neutralisation (H₃O⁺ + OH⁻ → 2 H₂O, Äquivalenzpunkt, H₂SO₄ + NaOH) im Titrationsmodell; das fachgerechte Neutralisieren realer Laborreste geschieht im Unterricht."
+    },
+    {
+      "track": "GH",
+      "lb": 6,
+      "competence": "benennen organische Moleküle mit funktionellen Gruppen, indem sie die Nomenklaturregeln anwenden, beschreiben deren Eigenschaften und Verwendungsmöglichkeiten.",
+      "lessons": [
+        "funktionelle-gruppen",
+        "organik-nomenklatur"
+      ],
+      "status": "implemented",
+      "evidence": "Beide Lektionen ordnen Hydroxy-, Carbonyl-, Carboxy-, Ester- (und in ABU Amino-)Gruppen ihren Stoffklassen zu, vergleichen Eigenschaften mit Kohlenwasserstoffen und üben IUPAC-Namen."
+    },
+    {
+      "track": "GH",
+      "lb": 6,
+      "competence": "beschreiben das Prinzip der Kondensationsreaktion und übertragen es auf die Synthese von Biomolekülen, um Fette, Proteine und Di- oder Polysaccharide anhand des jeweiligen Strukturmerkmals zu identifizieren.",
+      "lessons": [
+        "kondensation-fette",
+        "proteine-peptidbindung",
+        "kohlenhydrate-zucker"
+      ],
+      "status": "implemented",
+      "evidence": "Die drei Lektionen übertragen das Kondensationsprinzip auf Fette (Esterbindung), Proteine (Peptidbindung) und Di-/Polysaccharide (glykosidische Bindung, Glucose-Ringform, Maltose, Stärke)."
+    },
+    {
+      "track": "GH",
+      "lb": 6,
+      "competence": "beurteilen Fette, Kohlenhydrate und Proteine hinsichtlich ihrer ernährungsphysiologischen Bedeutung.",
+      "lessons": [
+        "ernaehrung-biomolekuele"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion beurteilt Fette, Kohlenhydrate und Proteine als Energielieferanten und Baustoffe samt LMIV-Energiefaktoren im interaktiven Nährwertmodell."
+    }
+  ]
+}
