@@ -86,6 +86,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Physik 12 Gymnasium (LehrplanPLUS Bayern, grundlegendes und erhöhtes Anforderungsniveau; [coverage](docs/physik-gymnasium-12-coverage.md)) | [`physik-gymnasium-12/`](physik-gymnasium-12/) | Built by Pages on merge | `zam-academy:physik-gymnasium-12` |
 | Physik 13 Gymnasium (LehrplanPLUS Bayern, grundlegendes und erhöhtes Anforderungsniveau; [coverage](docs/physik-gymnasium-13-coverage.md)) | [`physik-gymnasium-13/`](physik-gymnasium-13/) | Built by Pages on merge | `zam-academy:physik-gymnasium-13` |
 | Physik 11 Fachoberschule (LehrplanPLUS Bayern, Technik und ABU) | [`physik-fos-11/`](physik-fos-11/) | Built by Pages on merge | `zam-academy:physik-fos-11` |
+| Grade 12 Physics, Berufsoberschule (Technik and ABU, [curriculum audit](docs/physik-bos-12-coverage.md)) | [`physik-bos-12/`](physik-bos-12/) | Built by Pages on merge | `zam-academy:physik-bos-12` |
 | Grade 12 Physics, Fachoberschule (LehrplanPLUS Bavaria, Technik and ABU) | [`physik-fos-12/`](physik-fos-12/) | Built by Pages on merge | `zam-academy:physik-fos-12` |
 | Biologie 11 Fachoberschule (LehrplanPLUS Bayern, Ausbildungsrichtung ABU) | [`biologie-fos-11/`](biologie-fos-11/) | Built by Pages on merge | `zam-academy:biologie-fos-11` |
 | Mathematik 11 Fachoberschule (LehrplanPLUS Bayern, Technik und ABU, G, S, W, GH, IW) | [`mathematik-fos-11/`](mathematik-fos-11/) | Built by Pages on merge | `zam-academy:mathematik-fos-11` |
@@ -322,6 +323,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Grade 12 Computer Science — cd informatik-gymnasium-12 (dev server on :5380)
 # Grade 13 Computer Science — cd informatik-gymnasium-13 (dev server on :5387)
 # Physik 11 Fachoberschule: cd physik-fos-11 (dev server on :5353)
+# Grade 12 BOS Physics, cd physik-bos-12 (dev server on :5395)
 # Grade 12 Physics, Fachoberschule: cd physik-fos-12 (dev server on :5381)
 # Biologie 11 Fachoberschule: cd biologie-fos-11 (dev server on :5356)
 # Mathematik 11 Fachoberschule: cd mathematik-fos-11 (dev server on :5359)
