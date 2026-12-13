@@ -1,0 +1,710 @@
+{
+  "lessons": [
+    "bw1-bewertungsmassstaebe",
+    "bw1-bilanzbewertung",
+    "bw1-ergebnisverwendung",
+    "bw1-rechnungslegung",
+    "bw2-kostenverhalten",
+    "bw2-vkr-tkr",
+    "bw2-breakeven",
+    "bw2-zusatzauftrag",
+    "bw2-make-or-buy-menge",
+    "bw2-make-or-buy-nutzwert",
+    "bw2-mehrstufiger-db",
+    "bw3-investitionsanlaesse",
+    "bw3-investitionsrechnung",
+    "bw3-investition-visualisieren",
+    "bw3-finanzierung",
+    "bw4-personalportfolio",
+    "bw4-personalentwicklung",
+    "bw4-personaleinsatz",
+    "bw4-motivation",
+    "bw4-fuehrungsstile",
+    "vw1-konjunktur",
+    "vw1-bip",
+    "vw1-wohlstand",
+    "vw2-gerechtigkeit",
+    "vw2-verteilungsmessung",
+    "vw2-umverteilung",
+    "vw3-geldschoepfung",
+    "vw3-geldwert",
+    "vw3-ezb-politik",
+    "vw4-globalisierung",
+    "vw4-devisenmarkt",
+    "vw4-aussenwirtschaftspolitik"
+  ],
+  "atoms": [
+    {
+      "id": "01M9R8GMNVT10RM2XRRXJK05K3",
+      "slug": "wfos12-bw1-bewertungsmassstaebe",
+      "items": [
+        {
+          "id": "01M9R8GMPV000FYBKR3WPDST1J",
+          "slug": "wfos12-bw1-bewertungsmassstaebe-ak-formel",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw1-bewertungsmassstaebe"
+        },
+        {
+          "id": "01M9R8GMPWYXF0DW67ZAYXYKWP",
+          "slug": "wfos12-bw1-bewertungsmassstaebe-nebenkosten",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw1-bewertungsmassstaebe"
+        },
+        {
+          "id": "01M9R8GMPXFMK6550KCB1AAGN4",
+          "slug": "wfos12-bw1-bewertungsmassstaebe-obergrenze",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw1-bewertungsmassstaebe"
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMNW8MVDG39CB030T082",
+      "slug": "wfos12-bw1-bilanzbewertung",
+      "items": [
+        {
+          "id": "01M9R8GMPY0CDR4GNX7496W0CB",
+          "slug": "wfos12-bw1-bilanzbewertung-nwp-uv",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw1-bilanzbewertung"
+        },
+        {
+          "id": "01M9R8GMPZN6G2DN32H7DSQRF1",
+          "slug": "wfos12-bw1-bilanzbewertung-finanz-aufholung",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw1-bilanzbewertung"
+        },
+        {
+          "id": "01M9R8GMQ0VCTS64H1TE04Q4WX",
+          "slug": "wfos12-bw1-bilanzbewertung-rueckstellung-ausgabe",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw1-bilanzbewertung"
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMNXDD6PRFC7HWCQYK1S",
+      "slug": "wfos12-bw1-ergebnisverwendung",
+      "items": [
+        {
+          "id": "01M9R8GMQ1WM6N1X8X6R7P2HXQ",
+          "slug": "wfos12-bw1-ergebnisverwendung-ges-ruecklage",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw1-ergebnisverwendung"
+        },
+        {
+          "id": "01M9R8GMQ23MFFCWQ7Y7P7AYA8",
+          "slug": "wfos12-bw1-ergebnisverwendung-ek-ausweis",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw1-ergebnisverwendung"
+        },
+        {
+          "id": "01M9R8GMQ3MTW4K99786QF2XXH",
+          "slug": "wfos12-bw1-ergebnisverwendung-interessen",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw1-ergebnisverwendung"
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMNYYYT7A9Q8TF6MDS2H",
+      "slug": "wfos12-bw1-rechnungslegung",
+      "items": [
+        {
+          "id": "01M9R8GMQ4FTPRZP8NY5S3GVEA",
+          "slug": "wfos12-bw1-rechnungslegung-bestandteile",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw1-rechnungslegung"
+        },
+        {
+          "id": "01M9R8GMQ5VVH2EJV690RWWSRW",
+          "slug": "wfos12-bw1-rechnungslegung-wesentlichkeit",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw1-rechnungslegung"
+        },
+        {
+          "id": "01M9R8GMQ67S28HQE5RMN7NT9N",
+          "slug": "wfos12-bw1-rechnungslegung-adressaten",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw1-rechnungslegung"
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMNZ4GW1HR6GA1P5WG1E",
+      "slug": "wfos12-bw2-kostenverhalten",
+      "items": [
+        {
+          "id": "01M9R8GMQ7WJHNXG4JC0HBQ5B3",
+          "slug": "wfos12-bw2-kostenverhalten-diffquotient",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw2-kostenverhalten"
+        },
+        {
+          "id": "01M9R8GMQ8R2QDJK4BTMDJRE0J",
+          "slug": "wfos12-bw2-kostenverhalten-degression",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw2-kostenverhalten"
+        },
+        {
+          "id": "01M9R8GMQ9YMVAB86SW9343BVB",
+          "slug": "wfos12-bw2-kostenverhalten-grenzen-aufspaltung",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw2-kostenverhalten"
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMP08NZDRDDFJKKDT9A9",
+      "slug": "wfos12-bw2-vkr-tkr",
+      "items": [
+        {
+          "id": "01M9R8GMQAPNNTG3W4NE4APNXR",
+          "slug": "wfos12-bw2-vkr-tkr-proportionalisierung",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw2-vkr-tkr"
+        },
+        {
+          "id": "01M9R8GMQBCVYYR53WA3PP0GNF",
+          "slug": "wfos12-bw2-vkr-tkr-einsatzbereich",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw2-vkr-tkr"
+        },
+        {
+          "id": "01M9R8GMQCF71JJ33BG60E5C86",
+          "slug": "wfos12-bw2-vkr-tkr-ergaenzung",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw2-vkr-tkr"
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMP15PAQD5EZRTAVRYS8",
+      "slug": "wfos12-bw2-breakeven",
+      "items": [
+        {
+          "id": "01M9R8GMQDKXNDJWQVSTY3EDRR",
+          "slug": "wfos12-bw2-breakeven-formel",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw2-breakeven"
+        },
+        {
+          "id": "01M9R8GMQEHRKXQN4JJZN4AV6M",
+          "slug": "wfos12-bw2-breakeven-einfluss",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw2-breakeven"
+        },
+        {
+          "id": "01M9R8GMQF9MQRKF1RVCHN9VXZ",
+          "slug": "wfos12-bw2-breakeven-sicherheit",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw2-breakeven"
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMP23D9V81ZW5JN1PRNA",
+      "slug": "wfos12-bw2-zusatzauftrag",
+      "items": [
+        {
+          "id": "01M9R8GMQG9P9F02SZAJM4XX3V",
+          "slug": "wfos12-bw2-zusatzauftrag-pug-kurz",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw2-zusatzauftrag"
+        },
+        {
+          "id": "01M9R8GMQH5SG6THMXRQ7H8Y5Z",
+          "slug": "wfos12-bw2-zusatzauftrag-annahme-bedingung",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw2-zusatzauftrag"
+        },
+        {
+          "id": "01M9R8GMQJ7QVJXDM2REN5RAD9",
+          "slug": "wfos12-bw2-zusatzauftrag-kritik-zusatz",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw2-zusatzauftrag"
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMP30J92A654SQBJJ50G",
+      "slug": "wfos12-bw2-make-or-buy-menge",
+      "items": [
+        {
+          "id": "01M9R8GMQKBJ4TCQ672NTVJR42",
+          "slug": "wfos12-bw2-make-or-buy-menge-formel-krit",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw2-make-or-buy-menge"
+        },
+        {
+          "id": "01M9R8GMQMJXXDYAK4F7388CKK",
+          "slug": "wfos12-bw2-make-or-buy-menge-bereich",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw2-make-or-buy-menge"
+        },
+        {
+          "id": "01M9R8GMQNZY6ABCGT8WV4KS56",
+          "slug": "wfos12-bw2-make-or-buy-menge-nachfragerisiko",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw2-make-or-buy-menge"
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMP4JCQCBJV9X0FXV1H0",
+      "slug": "wfos12-bw2-make-or-buy-nutzwert",
+      "items": [
+        {
+          "id": "01M9R8GMQPT8MGDN02DC8GG9RZ",
+          "slug": "wfos12-bw2-make-or-buy-nutzwert-prinzip",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw2-make-or-buy-nutzwert"
+        },
+        {
+          "id": "01M9R8GMQQFDZ45DV18E2EGY2F",
+          "slug": "wfos12-bw2-make-or-buy-nutzwert-esg-kriterien",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw2-make-or-buy-nutzwert"
+        },
+        {
+          "id": "01M9R8GMQRWNKKEMNKTA4BBJBM",
+          "slug": "wfos12-bw2-make-or-buy-nutzwert-subjektivitaet",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw2-make-or-buy-nutzwert"
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMP5ST1QJRAWY5YPTQC2",
+      "slug": "wfos12-bw2-mehrstufiger-db",
+      "items": [
+        {
+          "id": "01M9R8GMQSH5FG6W7AFWPCZ00Z",
+          "slug": "wfos12-bw2-mehrstufiger-db-stufen",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw2-mehrstufiger-db"
+        },
+        {
+          "id": "01M9R8GMQTPDSBJJNJM614E2N2",
+          "slug": "wfos12-bw2-mehrstufiger-db-elimination",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw2-mehrstufiger-db"
+        },
+        {
+          "id": "01M9R8GMQVKE1MQ7X4WG4848DQ",
+          "slug": "wfos12-bw2-mehrstufiger-db-verbund",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw2-mehrstufiger-db"
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMP6N3V5NJFMKD3R07HN",
+      "slug": "wfos12-bw3-investitionsanlaesse",
+      "items": [
+        {
+          "id": "01M9R8GMQW80ETR7AP2H67A68D",
+          "slug": "wfos12-bw3-investitionsanlaesse-typen",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw3-investitionsanlaesse"
+        },
+        {
+          "id": "01M9R8GMQXK169F0AN6T5D1JP0",
+          "slug": "wfos12-bw3-investitionsanlaesse-ersatz-erweiterung",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw3-investitionsanlaesse"
+        },
+        {
+          "id": "01M9R8GMQYYMA27APX69MD4Y59",
+          "slug": "wfos12-bw3-investitionsanlaesse-risiko-erweiterung",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw3-investitionsanlaesse"
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMP7HAWJVS6T81NWMN54",
+      "slug": "wfos12-bw3-investitionsrechnung",
+      "items": [
+        {
+          "id": "01M9R8GMQZ9K28RSVST9ZMR5Q9",
+          "slug": "wfos12-bw3-investitionsrechnung-rentabilitaet",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw3-investitionsrechnung"
+        },
+        {
+          "id": "01M9R8GMR0CRSXP50P26GGE1P5",
+          "slug": "wfos12-bw3-investitionsrechnung-amortisation",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw3-investitionsrechnung"
+        },
+        {
+          "id": "01M9R8GMR1H79NDE0PG1RNPQ9E",
+          "slug": "wfos12-bw3-investitionsrechnung-scoring-invest",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw3-investitionsrechnung"
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMP8N9859W1JG10Y1HM4",
+      "slug": "wfos12-bw3-investition-visualisieren",
+      "items": [
+        {
+          "id": "01M9R8GMR2XZ4FAYA7J25TM0NB",
+          "slug": "wfos12-bw3-investition-visualisieren-krit-auslastung",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw3-investition-visualisieren"
+        },
+        {
+          "id": "01M9R8GMR3ZVAW9K06GCRWP5FN",
+          "slug": "wfos12-bw3-investition-visualisieren-schnittpunkt-lesen",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw3-investition-visualisieren"
+        },
+        {
+          "id": "01M9R8GMR480WCRKKNH25Q0XVK",
+          "slug": "wfos12-bw3-investition-visualisieren-visualisierung",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw3-investition-visualisieren"
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMP9W56WH0N75AA7ZT91",
+      "slug": "wfos12-bw3-finanzierung",
+      "items": [
+        {
+          "id": "01M9R8GMR58BS9P5Y7XXTR6ZBK",
+          "slug": "wfos12-bw3-finanzierung-systematik",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw3-finanzierung"
+        },
+        {
+          "id": "01M9R8GMR62TJQNE8DWB1AF8NW",
+          "slug": "wfos12-bw3-finanzierung-bezugsrecht",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw3-finanzierung"
+        },
+        {
+          "id": "01M9R8GMR73P4BSN3W2EJ6SSYD",
+          "slug": "wfos12-bw3-finanzierung-zielkonflikte",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw3-finanzierung"
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMPAX35QS8Y4V758NYW6",
+      "slug": "wfos12-bw4-personalportfolio",
+      "items": [
+        {
+          "id": "01M9R8GMR81XY9P6KT8YZ7RQM6",
+          "slug": "wfos12-bw4-personalportfolio-normstrategien",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw4-personalportfolio"
+        },
+        {
+          "id": "01M9R8GMR9H33H7QAAVFZXXRER",
+          "slug": "wfos12-bw4-personalportfolio-mcgregor",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw4-personalportfolio"
+        },
+        {
+          "id": "01M9R8GMRA52AMJ5FY1TEZTHW4",
+          "slug": "wfos12-bw4-personalportfolio-portfolio-kritik",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw4-personalportfolio"
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMPBKYV1AEJN2DBPGJKN",
+      "slug": "wfos12-bw4-personalentwicklung",
+      "items": [
+        {
+          "id": "01M9R8GMRB8HYE3F84S6VCWRX9",
+          "slug": "wfos12-bw4-personalentwicklung-kompetenzen",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw4-personalentwicklung"
+        },
+        {
+          "id": "01M9R8GMRCVP064JPD6AX2C9XM",
+          "slug": "wfos12-bw4-personalentwicklung-massnahmen",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw4-personalentwicklung"
+        },
+        {
+          "id": "01M9R8GMRDPJBCHHFM1XB4852E",
+          "slug": "wfos12-bw4-personalentwicklung-konzept-struktur",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw4-personalentwicklung"
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMPCHJPSGGMR0CFPY0YP",
+      "slug": "wfos12-bw4-personaleinsatz",
+      "items": [
+        {
+          "id": "01M9R8GMREWSS7WE285B0SY86R",
+          "slug": "wfos12-bw4-personaleinsatz-job-gestaltung",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw4-personaleinsatz"
+        },
+        {
+          "id": "01M9R8GMRF94FNQE0ETZZSCF5R",
+          "slug": "wfos12-bw4-personaleinsatz-ort-zeit",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw4-personaleinsatz"
+        },
+        {
+          "id": "01M9R8GMRGGNCSNGEQ0Z6ZYD8G",
+          "slug": "wfos12-bw4-personaleinsatz-perspektiven",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw4-personaleinsatz"
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMPD801BCTV1NXZRK7J9",
+      "slug": "wfos12-bw4-motivation",
+      "items": [
+        {
+          "id": "01M9R8GMRHYQVV66P9KDM7HYN1",
+          "slug": "wfos12-bw4-motivation-locke-latham",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw4-motivation"
+        },
+        {
+          "id": "01M9R8GMRJWCQ6T9ES1KDE1QTW",
+          "slug": "wfos12-bw4-motivation-smart",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw4-motivation"
+        },
+        {
+          "id": "01M9R8GMRK1P1K8RD97HXDHNRW",
+          "slug": "wfos12-bw4-motivation-grenzen-ziele",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw4-motivation"
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMPETR0D70JRPMS368ZY",
+      "slug": "wfos12-bw4-fuehrungsstile",
+      "items": [
+        {
+          "id": "01M9R8GMRM59R8BDFK4KESFWHT",
+          "slug": "wfos12-bw4-fuehrungsstile-gitter-achsen",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw4-fuehrungsstile"
+        },
+        {
+          "id": "01M9R8GMRNBGDH42HCR2W6HXPB",
+          "slug": "wfos12-bw4-fuehrungsstile-stile-erkennen",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw4-fuehrungsstile"
+        },
+        {
+          "id": "01M9R8GMRPNKZHQJRD3KNSQTQ9",
+          "slug": "wfos12-bw4-fuehrungsstile-kultur-situation",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw4-fuehrungsstile"
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMPFZT3NXSCWMXDA3T73",
+      "slug": "wfos12-vw1-konjunktur",
+      "items": [
+        {
+          "id": "01M9R8GMRQXTY4DW7KNTFYBE13",
+          "slug": "wfos12-vw1-konjunktur-indikatoren",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw1-konjunktur"
+        },
+        {
+          "id": "01M9R8GMRRPE6DZT7X9BJ5KVDR",
+          "slug": "wfos12-vw1-konjunktur-phasen",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw1-konjunktur"
+        },
+        {
+          "id": "01M9R8GMRSVDQJYNDV454TF2PM",
+          "slug": "wfos12-vw1-konjunktur-diagnose",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw1-konjunktur"
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMPGGFWA82R8BCMEGBNA",
+      "slug": "wfos12-vw1-bip",
+      "items": [
+        {
+          "id": "01M9R8GMRT6YP8J1MRXF5V7N38",
+          "slug": "wfos12-vw1-bip-verwendung",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw1-bip"
+        },
+        {
+          "id": "01M9R8GMRV7SPRQ9JTWBYD587D",
+          "slug": "wfos12-vw1-bip-real-nominal",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw1-bip"
+        },
+        {
+          "id": "01M9R8GMRWF086GJR7C3SMYQKT",
+          "slug": "wfos12-vw1-bip-qualitativ",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw1-bip"
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMPHVN0QYN5N41MV0KJK",
+      "slug": "wfos12-vw1-wohlstand",
+      "items": [
+        {
+          "id": "01M9R8GMRXVNB26DVRWXRKDD8S",
+          "slug": "wfos12-vw1-wohlstand-blinde-flecken",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw1-wohlstand"
+        },
+        {
+          "id": "01M9R8GMRYJH7NDYRMK3H1N816",
+          "slug": "wfos12-vw1-wohlstand-hdi",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw1-wohlstand"
+        },
+        {
+          "id": "01M9R8GMRZCT4Z92A9ENB13QGJ",
+          "slug": "wfos12-vw1-wohlstand-glueck",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw1-wohlstand"
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMPJKD9C67GPNJ40F2BM",
+      "slug": "wfos12-vw2-gerechtigkeit",
+      "items": [
+        {
+          "id": "01M9R8GMS0VGSKTDTYDNFJ4C9E",
+          "slug": "wfos12-vw2-gerechtigkeit-drei-prinzipien",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw2-gerechtigkeit"
+        },
+        {
+          "id": "01M9R8GMS1AN6AW225MEFXSQ9X",
+          "slug": "wfos12-vw2-gerechtigkeit-chancen-ergebnis",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw2-gerechtigkeit"
+        },
+        {
+          "id": "01M9R8GMS2X6GM6PWPA3C1XM4J",
+          "slug": "wfos12-vw2-gerechtigkeit-abwaegung",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw2-gerechtigkeit"
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMPKKSYV38J53KVKDJ1B",
+      "slug": "wfos12-vw2-verteilungsmessung",
+      "items": [
+        {
+          "id": "01M9R8GMS3KYNYEDZZSJ7GMK3M",
+          "slug": "wfos12-vw2-verteilungsmessung-primaer-sekundaer",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw2-verteilungsmessung"
+        },
+        {
+          "id": "01M9R8GMS47CFKGGR9AXWY64BA",
+          "slug": "wfos12-vw2-verteilungsmessung-gini-skala",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw2-verteilungsmessung"
+        },
+        {
+          "id": "01M9R8GMS5FT7M36BWDXSNQHJA",
+          "slug": "wfos12-vw2-verteilungsmessung-vermoegen-einkommen",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw2-verteilungsmessung"
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMPMSN6ED62J0V212BG4",
+      "slug": "wfos12-vw2-umverteilung",
+      "items": [
+        {
+          "id": "01M9R8GMS6ZWACVMCF4S6EYSXJ",
+          "slug": "wfos12-vw2-umverteilung-progression",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw2-umverteilung"
+        },
+        {
+          "id": "01M9R8GMS7XF2766WQY8A26DEP",
+          "slug": "wfos12-vw2-umverteilung-grenzen-sozialstaat",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw2-umverteilung"
+        },
+        {
+          "id": "01M9R8GMS88NAHDP7DKV90T1D2",
+          "slug": "wfos12-vw2-umverteilung-zielgenauigkeit",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw2-umverteilung"
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMPN1V44P3YR06TH0NV4",
+      "slug": "wfos12-vw3-geldschoepfung",
+      "items": [
+        {
+          "id": "01M9R8GMS99SVZ42BAFG5YTX4R",
+          "slug": "wfos12-vw3-geldschoepfung-multiplikator",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw3-geldschoepfung"
+        },
+        {
+          "id": "01M9R8GMSAV3857WVK1MMK2FB1",
+          "slug": "wfos12-vw3-geldschoepfung-quantitaet",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw3-geldschoepfung"
+        },
+        {
+          "id": "01M9R8GMSB6ABF1TTTHS903R43",
+          "slug": "wfos12-vw3-geldschoepfung-reale-grenzen",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw3-geldschoepfung"
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMPPGSMJRGNZ14MYTHX6",
+      "slug": "wfos12-vw3-geldwert",
+      "items": [
+        {
+          "id": "01M9R8GMSCBN71GFRX0GGZME26",
+          "slug": "wfos12-vw3-geldwert-vpi-formel",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw3-geldwert"
+        },
+        {
+          "id": "01M9R8GMSDVQZQV1GP2X6388YA",
+          "slug": "wfos12-vw3-geldwert-realzins",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw3-geldwert"
+        },
+        {
+          "id": "01M9R8GMSE2M5EH4HFX2J45MTH",
+          "slug": "wfos12-vw3-geldwert-deflation-gefahr",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw3-geldwert"
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMPQ7K8GTA8V469H73MS",
+      "slug": "wfos12-vw3-ezb-politik",
+      "items": [
+        {
+          "id": "01M9R8GMSFJ7BTHQ4X3SW5QBTE",
+          "slug": "wfos12-vw3-ezb-politik-instrumente",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw3-ezb-politik"
+        },
+        {
+          "id": "01M9R8GMSG71NGSB5GM3WDNH78",
+          "slug": "wfos12-vw3-ezb-politik-wirkungskette",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw3-ezb-politik"
+        },
+        {
+          "id": "01M9R8GMSH7NVZQ88TWSWK8V2E",
+          "slug": "wfos12-vw3-ezb-politik-grenzen-ezb",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw3-ezb-politik"
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMPRS6JXCPPYMM0DB0RN",
+      "slug": "wfos12-vw4-globalisierung",
+      "items": [
+        {
+          "id": "01M9R8GMSJM80YQ1J18000H6M1",
+          "slug": "wfos12-vw4-globalisierung-ricardo",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw4-globalisierung"
+        },
+        {
+          "id": "01M9R8GMSKBQCDF1ZXJ9N67M8Q",
+          "slug": "wfos12-vw4-globalisierung-chancen-risiken",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw4-globalisierung"
+        },
+        {
+          "id": "01M9R8GMSMHM27Q5DPRAT35143",
+          "slug": "wfos12-vw4-globalisierung-strategie-global",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw4-globalisierung"
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMPSQYSKAQ5CHGZHY6KR",
+      "slug": "wfos12-vw4-devisenmarkt",
+      "items": [
+        {
+          "id": "01M9R8GMSN93W33Q7CH08MBG3D",
+          "slug": "wfos12-vw4-devisenmarkt-aufwertung",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw4-devisenmarkt"
+        },
+        {
+          "id": "01M9R8GMSPEK88CXHF2VY5W33C",
+          "slug": "wfos12-vw4-devisenmarkt-nachfrage-euro",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw4-devisenmarkt"
+        },
+        {
+          "id": "01M9R8GMSQZNTEVM03B89B36DW",
+          "slug": "wfos12-vw4-devisenmarkt-flexibel-bewerten",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw4-devisenmarkt"
+        }
+      ]
+    },
+    {
+      "id": "01M9R8GMPTBHWSCEP60YT3T8RB",
+      "slug": "wfos12-vw4-aussenwirtschaftspolitik",
+      "items": [
+        {
+          "id": "01M9R8GMSRCET1C7H0DGPN2PVB",
+          "slug": "wfos12-vw4-aussenwirtschaftspolitik-protektionismus",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw4-aussenwirtschaftspolitik"
+        },
+        {
+          "id": "01M9R8GMSSTKV0SP3NNDQ4KYWK",
+          "slug": "wfos12-vw4-aussenwirtschaftspolitik-organisationen",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw4-aussenwirtschaftspolitik"
+        },
+        {
+          "id": "01M9R8GMST2XBKNZM0M6CMC436",
+          "slug": "wfos12-vw4-aussenwirtschaftspolitik-zoll-bewertung",
+          "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=vw4-aussenwirtschaftspolitik"
+        }
+      ]
+    }
+  ]
+}

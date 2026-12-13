@@ -90,6 +90,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Grade 12 History, Politics and Society, Berufsoberschule ([curriculum audit](docs/gpug-bos-12-coverage.md)) | [gpug-bos-12/](gpug-bos-12/) | Built by Pages on merge | `zam-academy:gpug-bos-12` |
 | Grade 12 Physics, Fachoberschule (LehrplanPLUS Bavaria, Technik and ABU) | [`physik-fos-12/`](physik-fos-12/) | Built by Pages on merge | `zam-academy:physik-fos-12` |
 | Biologie 11 Fachoberschule (LehrplanPLUS Bayern, Ausbildungsrichtung ABU) | [`biologie-fos-11/`](biologie-fos-11/) | Built by Pages on merge | `zam-academy:biologie-fos-11` |
+| Biologie 12 Fachoberschule (LehrplanPLUS Bayern, ABU, GH and S) | [`biologie-fos-12/`](biologie-fos-12/) | Built by Pages on merge | `zam-academy:biologie-fos-12` |
 | Mathematik 11 Fachoberschule (LehrplanPLUS Bayern, Technik und ABU, G, S, W, GH, IW) | [`mathematik-fos-11/`](mathematik-fos-11/) | Built by Pages on merge | `zam-academy:mathematik-fos-11` |
 | Mathematik 12 Fachoberschule (LehrplanPLUS Bayern, Technik und ABU, G, S, W, GH, IW) | [`mathematik-fos-12/`](mathematik-fos-12/) | Built by Pages on merge | `zam-academy:mathematik-fos-12` |
 | Grade 12 Mathematics at Bavarian Berufsoberschule (Technik and ABU, S, W, GH, IW; [curriculum audit](docs/mathematik-bos-12-coverage.md)) | [`mathematik-bos-12/`](mathematik-bos-12/) | Built by Pages on merge | `zam-academy:mathematik-bos-12` |
@@ -98,6 +99,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Chemie 12 Berufsoberschule (LehrplanPLUS Bayern, Technik, ABU und Gesundheit; [coverage](docs/chemie-bos-12-coverage.md)) | [`chemie-bos-12/`](chemie-bos-12/) | Built by Pages on merge | `zam-academy:chemie-bos-12` |
 | Künstliche Intelligenz, Informatik und Technologie 11 Fachoberschule (LehrplanPLUS Bayern, gültig ab Schuljahr 2026/27) | [`kit-fos-11/`](kit-fos-11/) | Built by Pages on merge | `zam-academy:kit-fos-11` |
 | Wirtschaft 11 Fachoberschule (LehrplanPLUS Bayern, BWL gültig ab 2026/27 und VWL, Ausbildungsrichtung W) | [`wirtschaft-fos-11/`](wirtschaft-fos-11/) | Built by Pages on merge | `zam-academy:wirtschaft-fos-11` |
+| Wirtschaft 12 Fachoberschule (LehrplanPLUS Bayern, BWL gültig ab 2027/28 und VWL, Ausbildungsrichtung W; [coverage](docs/wirtschaft-fos-12-coverage.md)) | [`wirtschaft-fos-12/`](wirtschaft-fos-12/) | Built by Pages on merge | `zam-academy:wirtschaft-fos-12` |
 | Geschichte 11 Fachoberschule (LehrplanPLUS Bayern, alle Ausbildungsrichtungen) | [`geschichte-fos-11/`](geschichte-fos-11/) | Built by Pages on merge | `zam-academy:geschichte-fos-11` |
 | Deutsch 11 Fachoberschule (LehrplanPLUS Bayern, gültig ab Schuljahr 2026/27; [coverage](docs/deutsch-fos-11-coverage.md)) | [`deutsch-fos-11/`](deutsch-fos-11/) | Built by Pages on merge | `zam-academy:deutsch-fos-11` |
 | Französisch 11 Fachoberschule (LehrplanPLUS Bayern, Grundkurs und Aufbaukurs F12/11; [coverage](docs/franzoesisch-fos-11-coverage.md)) | [`franzoesisch-fos-11/`](franzoesisch-fos-11/) | Built by Pages on merge | `zam-academy:franzoesisch-fos-11` |
@@ -331,6 +333,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Grade 12 BOS History, Politics and Society, cd gpug-bos-12 (dev server on :5398)
 # Grade 12 Physics, Fachoberschule: cd physik-fos-12 (dev server on :5381)
 # Biologie 11 Fachoberschule: cd biologie-fos-11 (dev server on :5356)
+# Biologie 12 Fachoberschule: cd biologie-fos-12 (dev server on :5399)
 # Mathematik 11 Fachoberschule: cd mathematik-fos-11 (dev server on :5359)
 # Mathematik 12 Fachoberschule: cd mathematik-fos-12 (dev server on :5366)
 # Grade 12 BOS Mathematics: cd mathematik-bos-12 (dev server on :5383)
@@ -339,6 +342,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Chemie 12 Berufsoberschule: cd chemie-bos-12 (dev server on :5397)
 # KIT 11 Fachoberschule: cd kit-fos-11 (dev server on :5364)
 # Wirtschaft 11 Fachoberschule: cd wirtschaft-fos-11 (dev server on :5366)
+# Wirtschaft 12 Fachoberschule: cd wirtschaft-fos-12 (dev server on :5400)
 # Geschichte 11 Fachoberschule: cd geschichte-fos-11 (dev server on :5367)
 # Deutsch 11 Fachoberschule: cd deutsch-fos-11 (dev server on :5368)
 # Französisch 11 Fachoberschule: cd franzoesisch-fos-11 (dev server on :5369)
@@ -758,6 +762,8 @@ Teacher review remains open (`version: "0.1"`). See
 [curriculum and legacy inventory](docs/geschichte-gymnasium-11-coverage.md).
 
 The [Biologie 11 Fachoberschule package](biologie-fos-11/) covers all eight Lernbereiche (`B11 LB 1`–`8`, Ausbildungsrichtung Agrarwirtschaft, Bio- und Umwelttechnologie — ABU) of the Bavarian LehrplanPLUS FOS 11 across 34 lessons, 34 interactive four-part SVG scenes, 16 live-updating SVG labs (three goals each), 68 two-level writing tasks (`biologie_fos11_academy_progress_v1`), and 102 linked ZAM cards (`136` unique ULIDs): scientific inquiry, validity and fpA reflection, characteristics of life, taxonomy and evolution, prokaryotic vs. eukaryotic cells, membranes and osmosis, microbiology, fermentation and hygiene, carbohydrates, lipids, proteins and balanced nutrition, cell cycle, mitosis and semiconservative replication, innate and adaptive immunity, vaccination, HIV, blood groups and allergies, plus biological lab practice (microscopy, sterile technique, photosynthesis, leaf pigments, statistics, water/soil ecology and plant systematics). Its [coverage matrix](biologie-fos-11/coverage.json) checks all 47 verbatim LehrplanPLUS rows (`31` `implemented`, `16` `supported`, `0` not found); no legacy `de-by` FOS Biology cells exist in ZAM, so the cell ships without `replaces-de-by.json` or `replaces`/`retired_items`. Teacher review and teacher videos remain open (`version: "0.0"`). See [Curriculum coverage and legacy inventory](docs/biologie-fos-11-coverage.md).
+
+[Biologie 12 Fachoberschule](biologie-fos-12/) provides learning paths for ABU, Gesundheit and Sozialwesen. Its 29 lessons include interactive models, guided and transfer exercises, and 87 linked ZAM cards. [Curriculum coverage and legacy inventory](docs/biologie-fos-12-coverage.md)
 
 The [Geschichte 11 Fachoberschule package](geschichte-fos-11/) covers all
 five Lernbereiche of the single LehrplanPLUS Fachlehrplan for every
