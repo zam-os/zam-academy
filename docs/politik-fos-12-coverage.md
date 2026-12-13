@@ -68,9 +68,15 @@ steht deshalb unverändert in der Zeile zu LB 1.
   Pressemitteilung des Bundesverfassungsgerichts 64/2024 (Grundmandatsklausel
   gilt vorerst fort); Bundestagswahl 2025: 23 Wahlkreissieger ohne Sitz,
   Wahlbeteiligung 82,5 %.
-- **Minderheitenrechte**: Art. 39 Abs. 3 (ein Drittel), Art. 44 Abs. 1 (ein
-  Viertel), Art. 77 Abs. 4 GG (Zurückweisung von Einsprüchen); bei 630
-  Mitgliedern 32, 158 und 210 Abgeordnete.
+- **Minderheitenrechte**: Fraktionsstärke nach § 10 GO-BT (fünf vom Hundert,
+  bei 630 Mitgliedern 32 Abgeordnete) für Große und Kleine Anfragen,
+  Art. 44 Abs. 1 GG und Art. 94 Abs. 1 Nr. 2 GG (ein Viertel, 158) für
+  Untersuchungsausschuss und abstrakte Normenkontrolle, Art. 39 Abs. 3 GG
+  (ein Drittel, 210) für die Einberufung des Bundestages.
+- **Gesetzgebung**: Art. 77 Abs. 4 GG: Gegen einen Einspruch mit der Mehrheit
+  der Bundesratsstimmen braucht der Bundestag die Mehrheit seiner Mitglieder
+  (316), gegen einen Einspruch mit zwei Dritteln zwei Drittel der
+  Abstimmenden, mindestens die Mehrheit seiner Mitglieder.
 - **Parteiverbot**: Art. 21 Abs. 2 bis 4 GG; Pressemitteilungen 4/2017 (NPD)
   und 9/2024 (Die Heimat) des Bundesverfassungsgerichts.
 - **Bayern**: Art. 74 BV (Volksbegehren mit einem Zehntel der

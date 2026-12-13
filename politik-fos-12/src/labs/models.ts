@@ -279,7 +279,8 @@ const parteiverbot: LabDef = {
  * fails without the Bundesrat's consent. Against an Einspruch the Bundestag
  * needs the majority of its members (Art. 77 Abs. 4 Satz 1); against an
  * Einspruch carried by two thirds it needs two thirds of the votes cast,
- * at least the majority of its members (Satz 2).
+ * at least the majority of its members (Satz 2). The option "zweidrittel"
+ * therefore always includes the majority of the members.
  */
 export function gesetzErgebnis(params: {
   art: string;
@@ -311,7 +312,7 @@ const gesetz: LabDef = {
     choice("bundestag", "Bundestag weist zurück mit", [
       ["keine", "keiner besonderen Mehrheit"],
       ["kanzler", "Mehrheit seiner Mitglieder"],
-      ["zweidrittel", "zwei Dritteln der Abstimmenden"],
+      ["zweidrittel", "zwei Dritteln der Abstimmenden, mindestens der Mehrheit der Mitglieder"],
     ]),
   ],
   draw: (s) => {
@@ -354,8 +355,10 @@ const gesetz: LabDef = {
       return "Ohne Zustimmung des Bundesrates scheitert ein Zustimmungsgesetz, gleich welche Mehrheit der Bundestag hat.";
     if (result === "zustande")
       return br === "einspruch23"
-        ? "Gegen einen mit zwei Dritteln beschlossenen Einspruch braucht der Bundestag zwei Drittel der Abstimmenden, mindestens die Mehrheit seiner Mitglieder. Das ist erreicht."
-        : "Der Bundestag weist den Einspruch mit der Mehrheit seiner Mitglieder zurück. Das Gesetz kommt zustande.";
+        ? "Gegen einen mit zwei Dritteln beschlossenen Einspruch braucht der Bundestag zwei Drittel der Abstimmenden, mindestens die Mehrheit seiner Mitglieder. Beides ist erreicht; das Gesetz kommt zustande."
+        : bt === "kanzler"
+          ? "Der Bundestag weist den Einspruch mit der Mehrheit seiner Mitglieder zurück. Das Gesetz kommt zustande."
+          : "Nötig wäre nur die Mehrheit der Mitglieder des Bundestages; die gewählte Mehrheit schließt sie ein. Das Gesetz kommt zustande.";
     return br === "einspruch23" && bt === "kanzler"
       ? "Die Mehrheit der Mitglieder reicht hier nicht: Ein mit zwei Dritteln beschlossener Einspruch verlangt auch im Bundestag zwei Drittel."
       : "Der Einspruch bleibt bestehen, weil der Bundestag ihn nicht mit der nötigen Mehrheit zurückweist.";

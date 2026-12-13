@@ -55,6 +55,12 @@ describe("PuG 12 FOS interactive models", () => {
     expect(r("einspruch", "einspruch23", "kanzler")).toBe("gescheitert");
     expect(r("einspruch", "einspruch23", "zweidrittel")).toBe("zustande");
     expect(r("zustimmung", "zustimmung", "keine")).toBe("zustande");
+    // The two-thirds option includes the majority of members; the readout must not claim otherwise.
+    const twoThirds = LABS.gesetz.readout({ art: "einspruch", bundesrat: "einspruch", bundestag: "zweidrittel" });
+    expect(twoThirds).not.toContain("mit der Mehrheit seiner Mitglieder zurück");
+    expect(twoThirds).toContain("schließt sie ein");
+    const control = LABS.gesetz.controls({ art: "einspruch", bundesrat: "einspruch", bundestag: "keine" })[2];
+    expect(control.type === "choice" && control.options[2].label).toBe("zwei Dritteln der Abstimmenden, mindestens der Mehrheit der Mitglieder");
   });
 
   it("uses the minority thresholds of a Bundestag with 630 members", () => {
