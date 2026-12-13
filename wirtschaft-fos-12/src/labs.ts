@@ -730,7 +730,7 @@ export function evaluateLab(kind: LabKind, v: LabValues): LabEvaluation {
         <text x="392" y="76" font-size="13" font-weight="800" fill="var(--stage-accent)">Gini = ${fmt(r.gini, 3)}</text>
         <text x="392" y="102" font-size="11" fill="var(--ink)">Unterstes Quintil: ${fmt(minAnteil, 1)} %</text>
         <text x="392" y="124" font-size="11" fill="var(--ink)">Oberstes Quintil: ${fmt((Math.max(...qs) / sum) * 100, 1)} %</text>
-        <text x="392" y="150" font-size="10.5" fill="var(--muted)">0,000 = Gleichheit · 1,000 = Max.</text>
+        <text x="392" y="150" font-size="10.5" fill="var(--muted)">0,000 = Gleichheit · 0,800 = Max. (5 Quintile)</text>
       </svg>`;
       const html = table(
         ["Kum. Haushaltsanteil (%)", "Kum. Einkommensanteil (%)"],

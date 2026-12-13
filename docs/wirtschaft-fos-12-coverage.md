@@ -11,16 +11,16 @@ Zwei Fachlehrpläne der Ausbildungsrichtung Wirtschaft (W) an der bayerischen Fa
 
 **Abgrenzung zu anderen Plänen.** Der neue BWL-12-Plan (gültig ab Schuljahr 2027/28) führt direkt den in `wirtschaft-fos-11` umgesetzten BWL-11-Plan (gültig ab Schuljahr 2026/27) fort (analog zur Entscheidung in `mathematik-fos-12` für die ab 2027/28 gültigen FOS-12-Pläne). Der ältere Fachlehrplan [Betriebswirtschaftslehre/Rechnungswesen 12 (W)](https://www.lehrplanplus.bayern.de/fachlehrplan/fos/12/bwl-rechnungswesen) (gültig ab 2018/19, mit Marketing in LB 2 statt Personal in LB 4) gilt für auslaufende Kohorten und ist nicht Grundlage dieses Pakets. Für VWL 12 ist kein neuerer Lehrplan veröffentlicht; der Plan ab 2018/19 gilt unverändert weiter. Das erweiternde Wahlpflichtfach [Wirtschaft und Recht 12/13](https://www.lehrplanplus.bayern.de/fachlehrplan/fos/12/wirtschaft-und-recht) richtet sich an die Ausbildungsrichtungen T, ABU, G und GH (nicht W) und ist kein Teil dieses Pakets.
 
-| Fach | Lernbereich | Stunden | Erwartungen | Lektionen |
+| Fach | Lernbereich (amtlicher Titel) | Stunden | Erwartungen | Lektionen |
 | --- | --- | ---: | ---: | ---: |
-| BWL | 1 Jahresabschluss und Bewertung | 44 | 4 | 4 |
-| BWL | 2 Teilkostenrechnung | 32 | 7 | 7 |
-| BWL | 3 Investition und Finanzierung | 32 | 4 | 4 |
-| BWL | 4 Personal führen und entwickeln | 32 | 5 | 5 |
-| VWL | 1 Wirtschaftswachstum | 22 | 3 | 3 |
-| VWL | 2 Einkommen und Vermögen | 16 | 3 | 3 |
-| VWL | 3 Geldpolitik und Preisniveau | 24 | 3 | 3 |
-| VWL | 4 Internationale Verflechtungen | 22 | 3 | 3 |
+| BWL | 1 Jahresabschlussarbeiten durchführen und das Gesamtergebnis eines Unternehmens ermitteln | 44 | 4 | 4 |
+| BWL | 2 Entscheidungen mithilfe der Teilkostenrechnung vorbereiten und begründet treffen | 32 | 7 | 7 |
+| BWL | 3 Finanzierungs- und Investitionsvorgänge analysieren, liquide Mittel beschaffen und Investitionen tätigen | 32 | 4 | 4 |
+| BWL | 4 Personal sach- und personenorientiert führen und zukunftsorientiert entwickeln | 32 | 5 | 5 |
+| VWL | 1 Das Wirtschaftswachstum als volkswirtschaftliche Größe beurteilen | 22 | 3 | 3 |
+| VWL | 2 Die Einkommens- und Vermögenspolitik als Steuerungsinstrument analysieren und beurteilen | 16 | 3 | 3 |
+| VWL | 3 Geldpolitische Instrumente und Maßnahmen beurteilen | 24 | 3 | 3 |
+| VWL | 4 Internationale Verflechtungen analysieren und beurteilen | 22 | 3 | 3 |
 
 Die 32 Kompetenzerwartungen stehen wortgleich in `coverage.json`. `wirtschaft-fos-12/scripts/check-curriculum.mjs` prüft beide Snapshots und ihre SHA-256-Hashes (`BWL: 20 rows, 0 not found in the snapshot`; `VWL: 12 rows, 0 not found in the snapshot`) und ist in `scripts/package-ci.json` registriert.
 
@@ -73,6 +73,14 @@ ZAM_CORE=<file URL> node wirtschaft-fos-12/scripts/validate-cell.mjs
 - `validate-cells.mjs`: `ok wirtschaft-fos-12/cell.json zam-academy:wirtschaft-fos-12 2026.12.0 (96 items)` und `ok wirtschaft-fos-12/cell.json curated distractors pass zam-core's choice checks`.
 - `validate-cell.mjs`: `ok: 32 atoms / 96 cards installed and verified idempotently.`
 - Browserprüfung (`dist/index.html` in Headless Chrome): DOM-Audit über alle **64 Seiten** (32 Lektionen × 2 Niveaus) meldet `64 pages checked, 0 issues` (Titel, SVG-Schaubild, Live-SVG-Labor wo vorhanden, Schnellcheck, Fallwerkstatt, Niveau-Aufgaben, kein `NaN`/`undefined`). Hell- und Dunkel-Screenshots für Balken-, Kurven-, Matrix- und Fluss-Schaubilder sowie Live-Labore (Anschaffung, Break-even, Annuität, Personalportfolio, Verhaltensgitter, Lorenz-Kurve, Devisenmarkt) wurden visuell geprüft und nachgearbeitet (Abstände, Wortumbruch, Kontrast in Hell/Dunkel, ganzzahlige Jahreszahlen).
+
+## Korrekturen aus den Reviews
+
+- **Ausgabe, Auszahlung und Pensionsrückstellung (`bw1-bilanzbewertung` und Karte `wfos12-bw1-bilanzbewertung-rueckstellung-ausgabe`):** Klarstellung, dass die Bildung einer Pensionsrückstellung eine **Ausgabe ohne sofortige Auszahlung** ist (Zugang einer ungewissen Verbindlichkeit mindert das Geldvermögen; erst die spätere Rentenzahlung ist die Auszahlung) und nach § 253 Abs. 1 Satz 2 und Abs. 2 HGB zum **abgezinsten Erfüllungsbetrag** (10-Jahres-Durchschnittszinssatz) bewertet wird.
+- **Formelsammlung (`src/formulas.ts`):** Jede Gleichung steht jetzt in einer eigenen Zeile (`formulas: string[]`), sodass der Malpunkt `·` ausschließlich als echtes Multiplikationszeichen erscheint und nicht zwischen getrennten Gleichungen.
+- **Lorenz-Labor (`src/labs.ts`):** Hinweis unter der Quintils-Grafik auf das rechnerische Maximum der 5-Quintils-Trapezformel (`0,800 = Max. (5 Quintile)`) präzisiert.
+- **Dev-Port nach Merge von PR #352 (`biologie-fos-12` auf 5399):** Auf den nächsten freien Port **`5400`** umgestellt.
+- **Amtliche Lernbereich-Titel:** In der Übersichtstabelle oben vollständig ergänzt.
 
 ## Offen
 

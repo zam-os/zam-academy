@@ -226,11 +226,11 @@
           "language": "de",
           "tier": "tier2_synthesis",
           "bloom_level": 3,
-          "question": "Wie unterscheiden sich Auszahlung, Ausgabe und die Bildung einer Pensionsrückstellung?",
-          "concept": "Auszahlungen mindern Zahlungsmittel sofort, Ausgaben zusätzlich das Geldvermögen; Pensionsrückstellungen sind Aufwand vor künftiger Auszahlung.",
+          "question": "Wie unterscheiden sich Auszahlung, Ausgabe und die Bildung sowie Bewertung einer Pensionsrückstellung?",
+          "concept": "Die Bildung einer Pensionsrückstellung ist eine Ausgabe ohne sofortige Auszahlung (bewertet zum abgezinsten Erfüllungsbetrag); erst die spätere Rentenzahlung ist die Auszahlung.",
           "source_link": "https://academy.zam-os.org/wirtschaft-fos-12/#lesson=bw1-bilanzbewertung",
           "materiality": "material",
-          "sample_solution": "Eine Auszahlung verringert unmittelbar Kasse oder Bank. Eine Ausgabe entsteht schon beim Zugang einer Verbindlichkeit (z. B. Zielkauf). Die Bildung einer Pensionsrückstellung (§ 249 HGB) erfasst eine ungewisse künftige Verpflichtung heute als Aufwand nach dem Vorsichtsprinzip, obwohl die Auszahlung erst im Ruhestand erfolgt."
+          "sample_solution": "Eine Auszahlung verringert sofort den Zahlungsmittelbestand (Kasse/Bank). Eine Ausgabe mindert dagegen das Geldvermögen bereits beim Zugang einer Verbindlichkeit – genau das geschieht bei der Bildung einer Pensionsrückstellung (§ 249 HGB): Ausgabe ohne Auszahlung. Sie wird nach § 253 Abs. 1 Satz 2 und Abs. 2 HGB zum abgezinsten Erfüllungsbetrag (10-Jahres-Durchschnittszinssatz) bewertet; erst die spätere Rentenzahlung ist die Auszahlung und löst die Rückstellung auf."
         }
       ]
     },

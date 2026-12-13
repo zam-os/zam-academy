@@ -32,7 +32,7 @@ node scripts/verify-release.mjs
 node scripts/check-curriculum.mjs
 ```
 
-Entwicklungsserver: `npm run dev` (Port `5399`).
+Entwicklungsserver: `npm run dev` (Port `5400`).
 
 Die erzeugte Einzeldatei liegt in `dist/index.html`, das Offline-Paket in `release/ZAM-Academy-Wirtschaft-12-FOS-offline.zip`. Die App lädt keine externen Skripte, Fonts oder Medien; Fortschritt, Laborziele und eigene Begründungen bleiben lokal im Browser (`localStorage`).
 

@@ -2,7 +2,7 @@ export interface FormulaGroup {
   stage: string;
   subject: "bwl" | "vwl";
   lb: number;
-  entries: Array<{ term: string; formula: string; note: string }>;
+  entries: Array<{ term: string; formulas: string[]; note: string }>;
 }
 
 export const FORMULA_GROUPS: FormulaGroup[] = [
@@ -13,22 +13,33 @@ export const FORMULA_GROUPS: FormulaGroup[] = [
     entries: [
       {
         term: "Anschaffungskosten (§ 255 Abs. 1 HGB)",
-        formula: "AK = Anschaffungspreis (netto) − Rabatt − Skonto + Anschaffungsnebenkosten",
+        formulas: [
+          "AK = Anschaffungspreis (netto) − Rabatt − Skonto + Anschaffungsnebenkosten",
+        ],
         note: "Ohne Umsatzsteuer bei Vorsteuerabzug; ohne nachträgliche Anschaffungskosten.",
       },
       {
         term: "Lineare Abschreibung (zeitanteilig)",
-        formula: "Jahres-AfA = AK / Nutzungsdauer · Zeitanteilig = Jahres-AfA · (Monate / 12)",
+        formulas: [
+          "Jahres-AfA = AK / Nutzungsdauer",
+          "Zeitanteilige AfA = Jahres-AfA · (Monate / 12)",
+        ],
         note: "Nutzungsmonate inklusive Anschaffungsmonat.",
       },
       {
-        term: "Durchschnittswertverfahren (RHB)",
-        formula: "Ø Preis = Gesamtwert (AB + Zugänge) / Gesamtmenge · Vergleich mit Marktpreis",
-        note: "Strenges Niederstwertprinzip im Umlaufvermögen (§ 253 Abs. 4 HGB).",
+        term: "Durchschnittswertverfahren (RHB) & Pensionsrückstellung",
+        formulas: [
+          "Ø Preis = Gesamtwert (AB + Zugänge) / Gesamtmenge",
+          "Bilanzansatz RHB = Endbestand · min(Ø Preis; Marktpreis)",
+        ],
+        note: "RHB: strenges Niederstwertprinzip (§ 253 Abs. 4 HGB). Pensionsrückstellungen: abgezinster Erfüllungsbetrag (§ 253 Abs. 1–2 HGB, 10-Jahres-Durchschnittszins).",
       },
       {
         term: "Gesetzliche Rücklage (§ 150 Abs. 2 AktG)",
-        formula: "5 % von (Jahresüberschuss − Verlustvortrag), bis (ges. RL + Kapital-RL) = 10 % GK",
+        formulas: [
+          "Pflichteinstellung = 5 % · (Jahresüberschuss − Verlustvortrag)",
+          "Obergrenze: gesetzliche Rücklage + Kapitalrücklage = 10 % · Grundkapital",
+        ],
         note: "Andere Gewinnrücklagen durch Vorstand/AR höchstens 50 % des verbleibenden JÜ (§ 58 Abs. 2 AktG).",
       },
     ],
@@ -40,28 +51,45 @@ export const FORMULA_GROUPS: FormulaGroup[] = [
     entries: [
       {
         term: "Kostenaufspaltung (Differenzenquotient)",
-        formula: "kv = (K₂ − K₁) / (x₂ − x₁) · Kf = K₁ − kv · x₁",
-        note: "Gesamtkostenfunktion: K(x) = Kf + kv · x.",
+        formulas: [
+          "kv = (K₂ − K₁) / (x₂ − x₁)",
+          "Kf = K₁ − kv · x₁",
+          "K(x) = Kf + kv · x",
+        ],
+        note: "Zerlegung der Gesamtkosten in variable Stückkosten und Fixkostenblock.",
       },
       {
         term: "Stückdeckungsbeitrag und Break-even",
-        formula: "db = p − kv · x_BEP = Kf / db · U_BEP = x_BEP · p",
-        note: "Gewinn: G(x) = db · x − Kf.",
+        formulas: [
+          "db = p − kv",
+          "x_BEP = Kf / db",
+          "U_BEP = x_BEP · p",
+          "G(x) = db · x − Kf",
+        ],
+        note: "An der Gewinnschwellenmenge x_BEP deckt der Gesamtdeckungsbeitrag exakt die Fixkosten.",
       },
       {
         term: "Preisuntergrenzen (Zusatzauftrag)",
-        formula: "PUG_kurz = kv (+ Kf_zusatz / x_zusatz) · PUG_lang = kv + Kf / x_normal",
+        formulas: [
+          "PUG_kurz = kv (+ Kf_zusatz / x_zusatz)",
+          "PUG_lang = kv + Kf / x_normal",
+        ],
         note: "Annahme kurzfristig nur bei freier Kapazität und Preis > PUG_kurz.",
       },
       {
         term: "Kritische Menge (Make-or-Buy)",
-        formula: "x_krit = Kf_Eigen / (p_Fremd − kv_Eigen)",
+        formulas: ["x_krit = Kf_Eigen / (p_Fremd − kv_Eigen)"],
         note: "Für x > x_krit ist Eigenfertigung günstiger, für x < x_krit Fremdbezug.",
       },
       {
         term: "Mehrstufiger Deckungsbeitrag",
-        formula: "Umsatz − Kv = DB I · DB I − Erzeugnisfixkosten = DB II · Σ DB II − Bereichsfixkosten = DB III",
-        note: "DB III − Unternehmensfixkosten = Betriebsergebnis.",
+        formulas: [
+          "DB I = Umsatz − variable Kosten",
+          "DB II = DB I − Erzeugnisfixkosten",
+          "DB III = Σ DB II − Bereichsfixkosten",
+          "Betriebsergebnis = DB III − Unternehmensfixkosten",
+        ],
+        note: "Ein negativer DB II signalisiert Prüfbedarf bei Preis, Kosten oder Einstellung.",
       },
     ],
   },
@@ -72,27 +100,40 @@ export const FORMULA_GROUPS: FormulaGroup[] = [
     entries: [
       {
         term: "Kalkulatorische Abschreibung & Zinsen",
-        formula: "AfA = (A₀ − R) / n · Ø Kapital = (A₀ + R) / 2 · Zinsen = Ø Kapital · i",
+        formulas: [
+          "AfA = (A₀ − R) / n",
+          "Ø Kapital = (A₀ + R) / 2",
+          "Zinsen = Ø Kapital · i",
+        ],
         note: "Grundbausteine aller statischen Investitionsrechenverfahren.",
       },
       {
         term: "Rentabilität & Amortisationsdauer",
-        formula: "Rentabilität = (Gewinn + kalk. Zinsen) / Ø Kapital · 100 · t_A = (A₀ − R) / (Gewinn + AfA)",
-        note: "Gesamtkapitalrentabilität der Investition vor Zinsen; Amortisation in Jahren.",
+        formulas: [
+          "Rentabilität = ((Gewinn + kalk. Zinsen) / Ø Kapital) · 100",
+          "t_A = (A₀ − R) / (Gewinn + AfA)",
+        ],
+        note: "Gesamtkapitalrentabilität der Investition vor Zinsen; Amortisation t_A in Jahren.",
       },
       {
         term: "Kritische Auslastungsmenge (2 Anlagen)",
-        formula: "x_krit = (Kf_B − Kf_A) / (kv_A − kv_B)",
+        formulas: ["x_krit = (Kf_B − Kf_A) / (kv_A − kv_B)"],
         note: "Schnittpunkt der Gesamtkostenfunktionen beider Investitionsalternativen.",
       },
       {
         term: "Annuitätendarlehen",
-        formula: "Zinsen_t = Restschuld_(t−1) · i · Tilgung_t = Annuität − Zinsen_t",
+        formulas: [
+          "Zinsen_t = Restschuld_(t−1) · i",
+          "Tilgung_t = Annuität − Zinsen_t",
+        ],
         note: "Gleichbleibende Jahresrate: Zinsanteil sinkt, Tilgungsanteil steigt.",
       },
       {
         term: "Ordentliche Kapitalerhöhung (AG)",
-        formula: "Bezugsrecht B = (K_a − K_n) / (m/n + 1) · Mischkurs K_m = K_a − B",
+        formulas: [
+          "Bezugsrecht B = (K_a − K_n) / (m/n + 1)",
+          "Mischkurs K_m = K_a − B",
+        ],
         note: "m/n = alte Aktien / junge Aktien; Emissionserlös = junge Aktien · Ausgabekurs K_n.",
       },
     ],
@@ -104,17 +145,25 @@ export const FORMULA_GROUPS: FormulaGroup[] = [
     entries: [
       {
         term: "Personalportfolio (4 Normstrategien)",
-        formula: "Hoch/Hoch: Ausbauen · Niedrig/Hoch: Aufbauen · Hoch/Niedrig: Ernten · Niedrig/Niedrig: Abbauen",
+        formulas: [
+          "Hohe Leistung, hohes Potenzial → Ausbauen (Stars)",
+          "Niedrige Leistung, hohes Potenzial → Aufbauen (Fragezeichen)",
+          "Hohe Leistung, niedriges Potenzial → Ernten (Arbeitspferde)",
+          "Niedrige Leistung, niedriges Potenzial → Abbauen (Defizitkräfte)",
+        ],
         note: "Achsen: aktuelle Leistung (waagerecht) und Entwicklungspotenzial (senkrecht).",
       },
       {
         term: "SMART-Zielformulierung & Locke/Latham",
-        formula: "Spezifisch · Messbar · Attraktiv/Akzeptiert · Realistisch · Terminiert",
+        formulas: ["Spezifisch | Messbar | Attraktiv/Akzeptiert | Realistisch | Terminiert"],
         note: "Klare, herausfordernde Ziele mit Rückmeldung steigern Leistung und Motivation.",
       },
       {
         term: "Verhaltensgitter (Blake & Mouton)",
-        formula: "1/1 Überleben · 9/1 Befehl-Gehorsam · 1/9 Glacéhandschuh · 5/5 Organisation · 9/9 Team",
+        formulas: [
+          "1/1 Überleben | 9/1 Befehl-Gehorsam | 1/9 Glacéhandschuh",
+          "5/5 Organisation | 9/9 Teammanagement",
+        ],
         note: "Erste Ziffer = Sachorientierung (1–9), zweite Ziffer = Mitarbeiterorientierung (1–9).",
       },
     ],
@@ -126,12 +175,15 @@ export const FORMULA_GROUPS: FormulaGroup[] = [
     entries: [
       {
         term: "BIP nach Verwendungsrechnung",
-        formula: "BIP = C (privater Konsum) + G (Staatskonsum) + I (Investitionen) + (X − M)",
-        note: "Außenbeitrag = Exporte X − Importe M.",
+        formulas: ["BIP = C + G + I + (X − M)"],
+        note: "Privater Konsum C, Staatskonsum G, Investitionen I und Außenbeitrag (Exporte X − Importe M).",
       },
       {
         term: "Reales BIP & Wachstumsrate",
-        formula: "BIP_real = (BIP_nominal / Preisindex) · 100 · g = ((BIP_t − BIP_(t−1)) / BIP_(t−1)) · 100",
+        formulas: [
+          "BIP_real = (BIP_nominal / Preisindex) · 100",
+          "Wachstumsrate g = ((BIP_t − BIP_(t−1)) / BIP_(t−1)) · 100",
+        ],
         note: "Preisbereinigung trennt Mengenwachstum von Preissteigerungen.",
       },
     ],
@@ -143,13 +195,16 @@ export const FORMULA_GROUPS: FormulaGroup[] = [
     entries: [
       {
         term: "Lohnquote und Gewinnquote",
-        formula: "Lohnquote = (Arbeitnehmerentgelt / Volkseinkommen) · 100 · Gewinnquote = 100 % − Lohnquote",
+        formulas: [
+          "Lohnquote = (Arbeitnehmerentgelt / Volkseinkommen) · 100",
+          "Gewinnquote = 100 % − Lohnquote",
+        ],
         note: "Kennzahlen der funktionellen Primärverteilung.",
       },
       {
         term: "Gini-Koeffizient (aus Lorenz-Kurve)",
-        formula: "G = 1 − 2 · Fläche unter der Lorenz-Kurve (0 = völlige Gleichheit, 1 = maximale Ungleichheit)",
-        note: "Berechnung über kumulierte Einkommensanteile gleicher Bevölkerungsgruppen.",
+        formulas: ["G = 1 − 2 · Fläche unter der Lorenz-Kurve"],
+        note: "0 = völlige Gleichheit; theoretische Obergrenze gegen 1 (bei 5 gleich großen Quintilen max. 0,800).",
       },
     ],
   },
@@ -160,13 +215,21 @@ export const FORMULA_GROUPS: FormulaGroup[] = [
     entries: [
       {
         term: "Geldschöpfungsmultiplikator & Quantitätsgleichung",
-        formula: "m = 1 / r · max. zusätzliches Buchgeld = Überschussreserve / r · M · v = Y · P",
+        formulas: [
+          "Multiplikator m = 1 / r",
+          "Max. zusätzliches Buchgeld = Überschussreserve / r",
+          "Quantitätsgleichung: M · v = Y · P",
+        ],
         note: "Mindestreservesatz r als Dezimalzahl (z. B. 10 % → r = 0,10).",
       },
       {
         term: "Verbraucherpreisindex & Inflationsrate",
-        formula: "VPI = (Warenkorb_t / Warenkorb_Basis) · 100 · π = ((VPI_t − VPI_(t−1)) / VPI_(t−1)) · 100",
-        note: "Realzins näherungsweise: i_real ≈ i_nominal − π.",
+        formulas: [
+          "VPI = (Warenkorb_t / Warenkorb_Basis) · 100",
+          "π = ((VPI_t − VPI_(t−1)) / VPI_(t−1)) · 100",
+          "Realzins näherungsweise: i_real ≈ i_nominal − π",
+        ],
+        note: "Steigt die Inflationsrate über den Nominalzins, sinkt die reale Kaufkraft.",
       },
     ],
   },
@@ -177,12 +240,15 @@ export const FORMULA_GROUPS: FormulaGroup[] = [
     entries: [
       {
         term: "Opportunitätskosten (Ricardo)",
-        formula: "Opportunitätskosten von Gut 1 = Arbeitszeit Gut 1 / Arbeitszeit Gut 2",
+        formulas: ["Opportunitätskosten Gut 1 = Arbeitszeit Gut 1 / Arbeitszeit Gut 2"],
         note: "Jedes Land spezialisiert sich auf das Gut mit den geringeren Opportunitätskosten.",
       },
       {
         term: "Devisenmarkt (Mengennotierung USD/Euro)",
-        formula: "Exportpreis in USD = Preis_Euro · Kurs · Importpreis in Euro = Preis_USD / Kurs",
+        formulas: [
+          "Exportpreis in USD = Preis_Euro · Kurs",
+          "Importpreis in Euro = Preis_USD / Kurs",
+        ],
         note: "Steigender Kurs (z. B. 1,05 → 1,15 USD/€) = Aufwertung des Euro (Exporte teurer, Importe billiger).",
       },
     ],

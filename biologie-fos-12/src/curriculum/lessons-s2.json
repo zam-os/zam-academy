@@ -1,0 +1,760 @@
+[
+  {
+    "id": "bf12-toleranz",
+    "lb": 2,
+    "title": "Umweltfaktoren, Toleranz und Boden",
+    "tracks": {
+      "ABU": "2"
+    },
+    "paragraphs": [
+      "Licht, Temperatur, Wasser, Sauerstoff, pH und Mineralstoffe sind abiotische Faktoren. Auf einer Toleranzkurve begrenzen Minimum und Maximum den ertragbaren Bereich. Im Optimum ist die Leistung am höchsten; im Präferendum hält sich eine Art bevorzugt auf. Im Pessimum kann Überleben möglich sein, obwohl Fortpflanzung ausbleibt.",
+      "Stenöke Arten tolerieren bei einem bestimmten Faktor einen engen Bereich und können als Zeigerarten dienen. Prüfe Konkurrenz und andere Faktoren mit. Bei gleichwarmen verwandten Tieren beschreiben die Bergmannsche und Allensche Regel häufig größere Körper beziehungsweise kürzere Anhänge in kalten Regionen. Beide Regeln haben Ausnahmen.",
+      "Liebigs Minimumgesetz erklärt, weshalb der knappste notwendige Faktor den Ertrag begrenzen kann. Shelfords Toleranzgesetz berücksichtigt auch das Zuviel. Eine Bodenanalyse hilft vor gezielter, ausgewogener Düngung; Überschüsse können ausgewaschen werden."
+    ],
+    "sourceIds": [
+      "ABU"
+    ],
+    "workshop": {
+      "kind": "classify",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu.",
+      "entries": [
+        {
+          "text": "Ein Mineralstoff reicht für die gewünschte Wachstumsrate nicht aus.",
+          "target": 0,
+          "feedback": "Das erforderliche Angebot ist unterschritten."
+        },
+        {
+          "text": "Die Leistung erreicht bei dieser Temperatur den höchsten beobachteten Wert.",
+          "target": 1,
+          "feedback": "Hier liegt das Optimum der Messreihe."
+        },
+        {
+          "text": "Salz verhindert bei hoher Konzentration die Wasseraufnahme.",
+          "target": 2,
+          "feedback": "Auch ein Zuviel kann Leistung und Überleben begrenzen."
+        }
+      ],
+      "title": "Bodenbefunde",
+      "categories": [
+        "Minimum",
+        "Optimum",
+        "Übermaß"
+      ],
+      "conclusion": "Ertrag hängt von der Versorgung mit allen nötigen Faktoren und von deren Toleranzgrenzen ab."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Beschreibe für 0, 3, 8, 3, 0 Leistungseinheiten bei 5, 10, 15, 20, 25 °C die Form und das beobachtete Optimum.",
+        "hints": [
+          "Vergleiche Nachbarwerte.",
+          "Was bedeutet Leistung null hier?"
+        ],
+        "model": "Die Werte steigen bis 15 °C und fallen danach; 15 °C ist das beobachtete Optimum. Null Leistung an den Endpunkten belegt ohne Angaben zur Messgröße keinen Tod.",
+        "criteria": [
+          "Form beschrieben",
+          "15 °C erkannt",
+          "Aussagegrenze benannt"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Versuchswiese verliert nach einer Düngung zwei Arten, die bisher als Zeiger für nährstoffarme Böden galten. Entwickle eine Untersuchung, die Nährstoffwirkung und Konkurrenz unterscheidet.",
+        "hints": [
+          "Welche Vergleichsfläche brauchst du?",
+          "Wie lässt sich Konkurrenz als zweite Einflussgröße prüfen?"
+        ],
+        "model": "Vergleiche gedüngte und ungedüngte Parzellen jeweils mit und ohne dominante Konkurrenzpflanzen. Kontrolliere Wasser, Ausgangsvegetation und Jahreszeit. Fallen die Arten vor allem mit Konkurrenz aus, spricht das für eine indirekte Wirkung über stärkere Konkurrenten.",
+        "criteria": [
+          "Düngung als Faktor",
+          "Konkurrenz getrennt",
+          "Aussage aus Vergleich abgeleitet"
+        ]
+      }
+    },
+    "model": {
+      "states": [
+        {
+          "label": "Vergleich",
+          "readout": "Beispielwerte ohne Einheit, Maximum der gemessenen Leistung bei 20 °C.",
+          "bars": [
+            {
+              "label": "10 °C",
+              "value": 1
+            },
+            {
+              "label": "15 °C",
+              "value": 4
+            },
+            {
+              "label": "20 °C",
+              "value": 8
+            },
+            {
+              "label": "25 °C",
+              "value": 4
+            },
+            {
+              "label": "30 °C",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "label": "Enger Bereich",
+          "readout": "Außerhalb der Mitte fällt die Leistung steil ab.",
+          "bars": [
+            {
+              "label": "10 °C",
+              "value": 0
+            },
+            {
+              "label": "15 °C",
+              "value": 1
+            },
+            {
+              "label": "20 °C",
+              "value": 8
+            },
+            {
+              "label": "25 °C",
+              "value": 1
+            },
+            {
+              "label": "30 °C",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "label": "Weiter Bereich",
+          "readout": "Auch abseits des Optimums bleibt die Art aktiv.",
+          "bars": [
+            {
+              "label": "10 °C",
+              "value": 2
+            },
+            {
+              "label": "15 °C",
+              "value": 5
+            },
+            {
+              "label": "20 °C",
+              "value": 8
+            },
+            {
+              "label": "25 °C",
+              "value": 5
+            },
+            {
+              "label": "30 °C",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "label": "Verschoben",
+          "readout": "Das beobachtete Optimum liegt jetzt bei 25 °C.",
+          "bars": [
+            {
+              "label": "10 °C",
+              "value": 0
+            },
+            {
+              "label": "15 °C",
+              "value": 1
+            },
+            {
+              "label": "20 °C",
+              "value": 4
+            },
+            {
+              "label": "25 °C",
+              "value": 8
+            },
+            {
+              "label": "30 °C",
+              "value": 4
+            }
+          ]
+        }
+      ],
+      "title": "Toleranz in Beispieldaten",
+      "prompt": "Die Balken zeigen relative Leistung entlang einer Temperaturreihe."
+    },
+    "intro": "Erkläre, warum eine Art nur unter bestimmten Bedingungen gut gedeiht.",
+    "example": "Eine Fläche ist bereits gut mit Phosphat versorgt und stickstoffarm. Mehr Phosphat behebt den Stickstoffmangel nicht.",
+    "takeaway": "Ertrag hängt von der Versorgung mit allen nötigen Faktoren und von deren Toleranzgrenzen ab.",
+    "quiz": {
+      "question": "Warum erhöht zusätzliches Phosphat bei starkem Stickstoffmangel den Ertrag oft nicht?",
+      "answer": "Der limitierende Faktor ist weiterhin knapp.",
+      "wrong": [
+        "Jeder Mineralstoff kann Stickstoff ersetzen.",
+        "Ein Minimum betrifft stets den Faktor mit der höchsten Konzentration."
+      ],
+      "explanation": "Der Bedarf relativ zur Versorgung entscheidet, welcher Faktor limitiert."
+    }
+  },
+  {
+    "id": "bf12-wechselbeziehungen",
+    "lb": 2,
+    "title": "Artenbeziehungen, Pflanzengesellschaft und Sukzession",
+    "tracks": {
+      "ABU": "2"
+    },
+    "paragraphs": [
+      "Bei Symbiose profitieren die Partner, etwa Leguminose und Knöllchenbakterien durch den Austausch von Kohlenstoffverbindungen und gebundenem Stickstoff. Konkurrenz schadet den Beteiligten durch eine gemeinsam genutzte knappe Ressource. Parasiten nutzen einen Wirt; Räuber erbeuten andere Individuen.",
+      "Eine physiologische Potenz wird ohne Konkurrenz bestimmt. In einer Gemeinschaft kann die ökologische Potenz enger sein. Im Hohenheimer Grundwasserversuch änderte sich die Verteilung von Wiesengräsern entlang eines Feuchtegradienten, wenn die Arten gemeinsam wuchsen.",
+      "An einem See können Unterwasserpflanzen, Röhricht, Seggen und Gehölze Zonen bilden. Sedimente und Pflanzenreste fördern Verlandung. Die Zonierung liefert Indizien für Sukzession, doch Wasserstandsschwankungen und Pflege können ähnliche Muster verursachen."
+    ],
+    "sourceIds": [
+      "ABU"
+    ],
+    "workshop": {
+      "kind": "classify",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu.",
+      "entries": [
+        {
+          "text": "Ein Pilz erhält Zucker und verbessert die Mineralstoffaufnahme seiner Partnerpflanze.",
+          "target": 0,
+          "feedback": "Beide erhalten einen Nutzen."
+        },
+        {
+          "text": "Zwei Gräser entziehen einander Licht.",
+          "target": 1,
+          "feedback": "Beide nutzen dieselbe begrenzte Ressource."
+        },
+        {
+          "text": "Eine Zecke saugt an einem Säugetier Blut.",
+          "target": 2,
+          "feedback": "Die Zecke profitiert auf Kosten eines lebenden Wirts."
+        },
+        {
+          "text": "Ein Hecht fängt einen kleinen Fisch.",
+          "target": 3,
+          "feedback": "Ein Räuber nutzt erbeutete Individuen als Nahrung."
+        }
+      ],
+      "title": "Wechselbeziehungen zuordnen",
+      "categories": [
+        "Symbiose",
+        "Konkurrenz",
+        "Parasitismus",
+        "Räuber und Beute"
+      ],
+      "conclusion": "Erkläre das Vorkommen einer Art durch Umweltfaktoren und Beziehungen zu anderen Arten."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Bestimme den Beziehungstyp zwischen Leguminose und Knöllchenbakterien und erkläre den Vorteil beider.",
+        "hints": [
+          "Wer liefert Kohlenstoffverbindungen?",
+          "Welche Pflanzennährstoffe sind betroffen?"
+        ],
+        "model": "Die Pflanze liefert energiereiche Kohlenstoffverbindungen, die Bakterien stellen gebundenen Stickstoff zur Verfügung. Beide Partner profitieren, daher handelt es sich um Symbiose.",
+        "criteria": [
+          "Typ richtig",
+          "Nutzen der Pflanze",
+          "Nutzen der Bakterien"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Seeufer hat vor allem Röhricht, aber an einem anderen Abschnitt reicht Wald bis ans Wasser. Begründe, wie du die Verlandung beurteilst.",
+        "hints": [
+          "Welche Vegetationsindizien gibt es?",
+          "Welche alternative Erklärung sollte geprüft werden?"
+        ],
+        "model": "Ich kartiere Vegetationszonen und Wassertiefen in mehreren Profilen und prüfe Sedimentaufbau sowie frühere Uferlinien. Wald am Ufer kann auch auf einen steilen oder gepflegten Uferabschnitt hinweisen. Einzelne Arten erlauben deshalb kein Urteil über den ganzen See.",
+        "criteria": [
+          "Geeignete Daten",
+          "Alternative Erklärung",
+          "Begrenzte Schlussfolgerung"
+        ]
+      }
+    },
+    "model": {
+      "states": [
+        {
+          "label": "Profil",
+          "readout": "Die Abfolge zeigt räumliche Zonen.",
+          "nodes": [
+            "Offenes Wasser",
+            "Röhricht",
+            "Festland"
+          ]
+        },
+        {
+          "label": "Flachufer",
+          "readout": "Ein flaches Profil bietet Platz für ausgedehnte Pflanzenzonen.",
+          "nodes": [
+            "Unterwasserpflanzen",
+            "Röhricht",
+            "Seggen"
+          ]
+        },
+        {
+          "label": "Fortgeschritten",
+          "readout": "Organisches Material und Sediment haben Lebensraum oberhalb der Wasserlinie geschaffen.",
+          "nodes": [
+            "Röhricht",
+            "Nasswiese",
+            "Gehölze"
+          ]
+        },
+        {
+          "label": "Schwankung",
+          "readout": "Auch ein wechselnder Wasserstand kann eine junge Vegetationszone erzeugen.",
+          "nodes": [
+            "Hochwasser",
+            "Freiliegender Boden",
+            "Pionierpflanzen"
+          ]
+        }
+      ],
+      "title": "Vom offenen Wasser zum Ufer",
+      "prompt": "Untersuche Modellprofile verschiedener Ufer."
+    },
+    "intro": "Wieso verändert Konkurrenz den Ort, an dem eine Art vorkommt?",
+    "example": "In Reinkultur wächst ein Gras an feuchten und trockenen Standorten. In Mischkultur hält es sich nur im trockeneren Bereich, wo der stärkere Konkurrent weniger gut wächst.",
+    "takeaway": "Erkläre das Vorkommen einer Art durch Umweltfaktoren und Beziehungen zu anderen Arten.",
+    "quiz": {
+      "question": "Welcher Befund weist auf Verdrängung durch Konkurrenz hin?",
+      "answer": "Die Art wächst am feuchten Standort allein gut, gemeinsam mit einer anderen Art kaum.",
+      "wrong": [
+        "Beide Gruppen derselben Art erhalten unterschiedlich viel Licht.",
+        "Eine Art verliert ohne Konkurrenz oberhalb ihrer Temperaturgrenze an Leistung."
+      ],
+      "explanation": "Der Standort ist geeignet, solange der Konkurrent fehlt."
+    }
+  },
+  {
+    "id": "bf12-population",
+    "lb": 2,
+    "title": "Populationswachstum und Räuber–Beute",
+    "tracks": {
+      "ABU": "2"
+    },
+    "paragraphs": [
+      "Bei konstantem Wachstumsfaktor q gilt Nₜ = N₀ · qᵗ. Exponentielles Wachstum setzt im Modell gleichbleibende Bedingungen voraus. Bei hoher Dichte können Nahrung, Platz und Krankheiten das Wachstum bremsen; logistische Kurven nähern sich einer Kapazitätsgrenze. Reale Kapazitäten ändern sich.",
+      "Das Lotka–Volterra-Modell erwartet periodische Schwankungen, wobei das Beutemaximum dem Räubermaximum vorausgeht. Die langfristigen Mittel bleiben bei gleichbleibenden Bedingungen konstant. Nach einer gleich starken proportionalen Verringerung erholt sich die Beute im Modell zuerst.",
+      "Wechselnde Umwelt, weitere Beutearten, Verstecke und Zu- oder Abwanderung verändern die Kurven. Biologische Schädlingskontrolle kann natürliche Gegenspieler fördern; Wirkung und Nebenwirkungen prüfst du am konkreten Ökosystem."
+    ],
+    "sourceIds": [
+      "ABU"
+    ],
+    "workshop": {
+      "kind": "classify",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu.",
+      "entries": [
+        {
+          "text": "20, 40, 80, 160 Individuen in gleichen Zeitabständen.",
+          "target": 0,
+          "feedback": "Der Wachstumsfaktor bleibt bei 2."
+        },
+        {
+          "text": "Der Zuwachs sinkt in der Nähe der jeweiligen Kapazität.",
+          "target": 1,
+          "feedback": "Begrenzte Ressourcen wirken bei hoher Dichte stärker."
+        },
+        {
+          "text": "Der Räuberbestand erreicht sein Maximum nach dem Beutebestand.",
+          "target": 2,
+          "feedback": "Die zeitversetzte Reaktion entspricht einer Modellvorhersage."
+        }
+      ],
+      "title": "Kurven lesen",
+      "categories": [
+        "Exponentiell",
+        "Dichtereaktion",
+        "Zeitversatz"
+      ],
+      "conclusion": "Rechne exponentiell nur für einen plausibel konstanten Faktor und prüfe bei Räuber–Beute-Kurven die Modellannahmen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Berechne aus 25 Individuen und q = 1,2 den Modellbestand nach zwei Schritten; beschreibe eine Gültigkeitsgrenze.",
+        "hints": [
+          "Quadriere den Faktor.",
+          "Was geschieht bei Nahrungsknappheit?"
+        ],
+        "model": "25 · 1,2² = 36 Individuen. Der Faktor kann bei wachsender Dichte sinken, wenn Nahrung knapp wird.",
+        "criteria": [
+          "Rechenansatz",
+          "36 Individuen",
+          "Konkrete Grenze"
+        ]
+      },
+      "2": {
+        "prompt": "In einem Freilandjahr sinken Räuber und Beute gleichzeitig nach einer Dürre. Erkläre, warum diese Beobachtung zum einfachen Lotka–Volterra-Modell allein nicht gut passt.",
+        "hints": [
+          "Vergleiche den Zeitversatz.",
+          "Welcher Faktor trifft beide?"
+        ],
+        "model": "Das Modell beschreibt gekoppelte, zeitversetzte Änderungen ohne starke äußere Störung. Dürre kann Ressourcen und Überleben beider Populationen gleichzeitig verändern. Zeitreihen mehrerer Jahre und Klimadaten helfen, die Wirkungen zu unterscheiden.",
+        "criteria": [
+          "Modellannahme",
+          "Gemeinsamer externer Faktor",
+          "Zusatzdaten"
+        ]
+      }
+    },
+    "model": {
+      "states": [
+        {
+          "label": "Anfang",
+          "readout": "Die Startansicht zeigt einen gleichbleibenden Bestand.",
+          "bars": [
+            {
+              "label": "t₀",
+              "value": 10
+            },
+            {
+              "label": "t₁",
+              "value": 10
+            },
+            {
+              "label": "t₂",
+              "value": 10
+            },
+            {
+              "label": "t₃",
+              "value": 10
+            }
+          ]
+        },
+        {
+          "label": "Verdopplung",
+          "readout": "Der Faktor 2 bleibt konstant, die absoluten Zuwächse steigen.",
+          "bars": [
+            {
+              "label": "t₀",
+              "value": 10
+            },
+            {
+              "label": "t₁",
+              "value": 20
+            },
+            {
+              "label": "t₂",
+              "value": 40
+            },
+            {
+              "label": "t₃",
+              "value": 80
+            }
+          ]
+        },
+        {
+          "label": "Begrenzung",
+          "readout": "Der Zuwachs fällt am Ende durch Ressourcengrenzen.",
+          "bars": [
+            {
+              "label": "t₀",
+              "value": 10
+            },
+            {
+              "label": "t₁",
+              "value": 19
+            },
+            {
+              "label": "t₂",
+              "value": 35
+            },
+            {
+              "label": "t₃",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "label": "Rückgang",
+          "readout": "Ein konstanter Faktor 0,5 beschreibt exponentielle Abnahme.",
+          "bars": [
+            {
+              "label": "t₀",
+              "value": 80
+            },
+            {
+              "label": "t₁",
+              "value": 40
+            },
+            {
+              "label": "t₂",
+              "value": 20
+            },
+            {
+              "label": "t₃",
+              "value": 10
+            }
+          ]
+        }
+      ],
+      "title": "Wachstum in vier Zeitpunkten",
+      "prompt": "Vergleiche gleich lange Zeitintervalle, Balken zeigen Modellbestände."
+    },
+    "intro": "Lies aus einer Kurve ab, wann Wachstum gebremst wird.",
+    "example": "Aus 40 Individuen werden bei q = 1,5 nach zwei Schritten 40 · 1,5² = 90. Eine beobachtete Abflachung bei hoher Dichte widerspricht einem konstanten q.",
+    "takeaway": "Rechne exponentiell nur für einen plausibel konstanten Faktor und prüfe bei Räuber–Beute-Kurven die Modellannahmen.",
+    "quiz": {
+      "question": "Was spricht für dichteabhängige Regulation?",
+      "answer": "Bei größerem Bestand wird Nahrung pro Individuum knapper.",
+      "wrong": [
+        "Ein Frost trifft jede Dichte in gleicher Stärke.",
+        "Der Bestand vervielfacht sich dauerhaft mit demselben Faktor."
+      ],
+      "explanation": "Die Wirkung der Nahrungsknappheit nimmt mit steigender Dichte zu."
+    }
+  },
+  {
+    "id": "bf12-see-stoffkreise",
+    "lb": 2,
+    "title": "Nahrungsnetze, Jahreszeiten und Stoffkreisläufe",
+    "tracks": {
+      "ABU": "2"
+    },
+    "paragraphs": [
+      "Phytoplankton und Wasserpflanzen sind Produzenten. Konsumenten übernehmen einen Teil ihrer organischen Stoffe. Destruenten bauen Reste ab und setzen Mineralstoffe frei. Pfeile im Nahrungsnetz zeigen vom gefressenen zum fressenden Organismus. Energiepyramiden werden nach oben schmaler, weil Stoffwechsel Energie unter anderem als Wärme abgibt.",
+      "Kohlenstoff zirkuliert durch Fotosynthese, Nahrung, Zellatmung und Speicherung. Stickstoff wird durch Fixierung gebunden, von Pflanzen aufgenommen und durch Zersetzung und Umwandlungen weitergegeben. Denitrifikation führt Stickstoffgas zurück. Im Wasserkreislauf bewegen Verdunstung, Kondensation, Niederschlag und Abfluss das Wasser.",
+      "Im Sommer kann ein tiefer See geschichtet sein. Wenn im Tiefenwasser Abbau Sauerstoff verbraucht und wenig Austausch stattfindet, sinkt der Sauerstoffgehalt. Durchmischung im Frühjahr und Herbst kann Sauerstoff und Nährstoffe verteilen. Aussehen und Stärke der Schichtung hängen vom konkreten See ab."
+    ],
+    "sourceIds": [
+      "ABU"
+    ],
+    "workshop": {
+      "kind": "classify",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu.",
+      "entries": [
+        {
+          "text": "Eine Alge bindet Kohlenstoffdioxid in organischen Verbindungen.",
+          "target": 0,
+          "feedback": "Licht liefert Energie für den Stoffaufbau."
+        },
+        {
+          "text": "Ein Fisch frisst Wasserflöhe.",
+          "target": 1,
+          "feedback": "Organische Stoffe gelangen auf eine höhere Konsumentenstufe."
+        },
+        {
+          "text": "Abgestorbene Blätter werden unter Mineralstofffreisetzung abgebaut.",
+          "target": 2,
+          "feedback": "Der Abbau schließt einen Teil des Stoffkreislaufs."
+        }
+      ],
+      "title": "Prozesse im See",
+      "categories": [
+        "Produktion",
+        "Konsum",
+        "Zersetzung"
+      ],
+      "conclusion": "Stoffe werden umgewandelt und wiederverwendet; Energie durchströmt das Nahrungsnetz und verteilt sich als Wärme."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Zeichne im Kopf eine Kette aus Alge, Wasserfloh und Kleinfisch. Beschreibe die Pfeilrichtung und ergänze die Destruenten.",
+        "hints": [
+          "Beginne beim Produzenten.",
+          "Wo fällt tote Biomasse an?"
+        ],
+        "model": "Die Pfeile zeigen Alge → Wasserfloh → Kleinfisch. Von jeder Stufe gelangt tote Biomasse zu Destruenten, die Mineralstoffe für Produzenten freisetzen.",
+        "criteria": [
+          "Richtung richtig",
+          "Alle Stufen",
+          "Mineralstoffe erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Im Sommer misst du im Tiefenwasser weniger Sauerstoff als im Oberflächenwasser. Erkläre das Muster und prognostiziere eine mögliche Änderung nach Durchmischung.",
+        "hints": [
+          "Wo findet aerober Abbau statt?",
+          "Was transportiert die Durchmischung?"
+        ],
+        "model": "Im Tiefenwasser verbrauchen Destruenten Sauerstoff; durch Schichtung kommt wenig sauerstoffreiches Oberwasser nach. Nach der Durchmischung kann der Sauerstoff im Tiefenwasser steigen, zugleich können Nährstoffe nach oben gelangen.",
+        "criteria": [
+          "Sauerstoffverbrauch",
+          "Schichtung als Ursache",
+          "Begründete Prognose"
+        ]
+      }
+    },
+    "model": {
+      "states": [
+        {
+          "label": "Übersicht",
+          "readout": "Alle Gruppen sind über Nahrung und abgestorbene Biomasse verbunden.",
+          "nodes": [
+            "Produzenten",
+            "Konsumenten",
+            "Destruenten"
+          ]
+        },
+        {
+          "label": "Energiefluss",
+          "readout": "Die verfügbare Energie nimmt entlang der Nahrungskette ab.",
+          "nodes": [
+            "Licht",
+            "Biomasse",
+            "Wärme"
+          ]
+        },
+        {
+          "label": "Kohlenstoff",
+          "readout": "Fotosynthese und Zellatmung verbinden die Kohlenstoffformen.",
+          "nodes": [
+            "CO₂",
+            "Organische Stoffe",
+            "CO₂"
+          ]
+        },
+        {
+          "label": "Sommer",
+          "readout": "Das Tiefenwasser wird bei schwachem Austausch weniger mit Sauerstoff versorgt.",
+          "nodes": [
+            "Warmes Oberwasser",
+            "Schichtung",
+            "O₂-Verbrauch unten"
+          ]
+        }
+      ],
+      "illustration": "lake",
+      "title": "Drei Wege im See",
+      "prompt": "Verfolge verschiedene Flüsse im gleichen Ökosystem."
+    },
+    "intro": "Verfolge im See, wohin Energie und Stoffe gelangen.",
+    "example": "Algen liefern Nahrung für Wasserflöhe; diese dienen kleinen Fischen als Nahrung. Tote Biomasse versorgt Destruenten. Die freigesetzten Mineralstoffe können wieder Algenwachstum tragen.",
+    "takeaway": "Stoffe werden umgewandelt und wiederverwendet; Energie durchströmt das Nahrungsnetz und verteilt sich als Wärme.",
+    "quiz": {
+      "question": "Wohin zeigt der Pfeil zwischen Alge und Wasserfloh?",
+      "answer": "Von der Alge zum Wasserfloh.",
+      "wrong": [
+        "Vom Wasserfloh zur Alge.",
+        "Nur zu den Destruenten."
+      ],
+      "explanation": "Der Pfeil folgt der übertragenen Biomasse und ihrer chemischen Energie."
+    }
+  },
+  {
+    "id": "bf12-eutrophierung",
+    "lb": 2,
+    "title": "Eutrophierung und Abwasserreinigung",
+    "tracks": {
+      "ABU": "2"
+    },
+    "paragraphs": [
+      "Erhöhter Eintrag von Phosphor oder Stickstoff kann Algenwachstum fördern. Viel Biomasse sinkt ab und wird abgebaut. Dabei verbraucht aerober Abbau Sauerstoff. Sauerstoffmangel belastet Tiere; unter bestimmten Bedingungen kann aus Sedimenten zusätzlicher Phosphor freigesetzt werden.",
+      "Im dreistufigen Kläranlagenmodell trennen Rechen und Absetzen grobe und absetzbare Stoffe ab. Die biologische Stufe nutzt Mikroorganismen für den Abbau organischer Stoffe und für Stickstoffumwandlungen. Bei der chemischen Phosphatfällung werden gelöste Phosphate in abtrennbare Feststoffe überführt.",
+      "Vergleiche Maßnahmen an der Eintragsquelle, etwa bedarfsgerechte Düngung und bewachsene Randstreifen, mit nachgeschalteter Behandlung. Welche Maßnahme hilft, hängt davon ab, woher die Nährstoffe kommen und welche Form sie haben."
+    ],
+    "sourceIds": [
+      "ABU",
+      "naehrstoffe"
+    ],
+    "workshop": {
+      "kind": "classify",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu.",
+      "entries": [
+        {
+          "text": "Grobstoffe bleiben am Rechen hängen.",
+          "target": 0,
+          "feedback": "Der Rechen trennt nach Größe."
+        },
+        {
+          "text": "Mikroorganismen setzen organische Stoffe um.",
+          "target": 1,
+          "feedback": "Diese Reinigung beruht auf Stoffwechsel."
+        },
+        {
+          "text": "Gelöstes Phosphat wird als Feststoff abgeschieden.",
+          "target": 2,
+          "feedback": "Die Fällung macht es abtrennbar."
+        }
+      ],
+      "title": "Verfahren der Abwasserreinigung",
+      "categories": [
+        "Mechanisch",
+        "Biologisch",
+        "Chemisch"
+      ],
+      "conclusion": "Weniger Nährstoffeintrag bremst die Ursachen der Eutrophierung; jede Klärstufe hat einen anderen Trenn- oder Abbauzweck."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ordne Rechen, biologischen Abbau und Phosphatfällung den drei Klärstufen zu und erläutere einen Unterschied.",
+        "hints": [
+          "Welche Stufe wandelt gelöste Stoffe um?",
+          "Welche arbeitet mit Abtrennung grober Teile?"
+        ],
+        "model": "Der Rechen wirkt mechanisch, Mikroorganismen bauen in der biologischen Stufe organische Stoffe um, chemische Fällung bindet gelöstes Phosphat an Feststoffe. Mechanische Größentrennung allein erfasst dieses Phosphat nicht.",
+        "criteria": [
+          "Stufen richtig",
+          "Biologischer Abbau",
+          "Gelöst und fest unterschieden"
+        ]
+      },
+      "2": {
+        "prompt": "Hinter Ackerflächen tritt nach Starkregen besonders viel Phosphor im Bach auf. Begründe zwei Maßnahmen und eine Erfolgskontrolle.",
+        "hints": [
+          "Wie gelangt Boden in den Bach?",
+          "Wo kannst du messen?"
+        ],
+        "model": "Bewachsene Randstreifen und Winterbegrünung verringern den Eintrag durch Erosion. Je nach Bodenanalyse kommt angepasste Düngung hinzu. Vergleichbare Regenereignisse vor und nach der Maßnahme sowie Messstellen ober- und unterhalb des Eintrags stützen die Wirkungskontrolle.",
+        "criteria": [
+          "Maßnahmen mit Mechanismus",
+          "Vergleich geeigneter Ereignisse",
+          "Sinnvolle Messstellen"
+        ]
+      }
+    },
+    "model": {
+      "states": [
+        {
+          "label": "Zulauf",
+          "readout": "Alle Stoffgruppen sind im schematischen Zulauf vorhanden.",
+          "nodes": [
+            "Grobstoffe",
+            "Organik",
+            "Phosphat"
+          ]
+        },
+        {
+          "label": "Rechen",
+          "readout": "Gelöste Stoffe passieren den Rechen.",
+          "nodes": [
+            "Zulauf",
+            "Rechen",
+            "Weniger Grobstoffe"
+          ]
+        },
+        {
+          "label": "Belebung",
+          "readout": "Biologischer Abbau und Stickstoffumwandlungen haben getrennte Funktionen.",
+          "nodes": [
+            "Organik",
+            "Mikroorganismen",
+            "Abbauprodukte"
+          ]
+        },
+        {
+          "label": "Fällung",
+          "readout": "Die Phosphorverbindung lässt sich anschließend abtrennen.",
+          "nodes": [
+            "Gelöstes Phosphat",
+            "Feststoff",
+            "Schlamm"
+          ]
+        }
+      ],
+      "title": "Kläranlage im Schnitt",
+      "prompt": "Vergleiche, was in den drei Stufen aus dem Wasser gelangt."
+    },
+    "intro": "Welche Maßnahme verhindert die Ursache einer Algenblüte?",
+    "example": "Gelöstes Phosphat passiert einen Rechen. Die Fällung kann es in Feststoffe überführen, die anschließend mit dem Schlamm entfernt werden.",
+    "takeaway": "Weniger Nährstoffeintrag bremst die Ursachen der Eutrophierung; jede Klärstufe hat einen anderen Trenn- oder Abbauzweck.",
+    "quiz": {
+      "question": "Warum kann nach einer Algenblüte der Sauerstoffgehalt fallen?",
+      "answer": "Der Abbau abgestorbener Biomasse verbraucht Sauerstoff.",
+      "wrong": [
+        "Die Pflanzen entziehen dem Wasser dauerhaft alle Mineralstoffe.",
+        "Rechen in Kläranlagen entfernen gelösten Sauerstoff."
+      ],
+      "explanation": "Die Zersetzung erhöht den Sauerstoffverbrauch, besonders bei schwachem Wasseraustausch."
+    }
+  }
+]

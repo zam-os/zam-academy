@@ -7,7 +7,7 @@ export default defineConfig({
   base: "/wirtschaft-fos-12/",
   plugins: [viteSingleFile()],
   server: {
-    port: 5399,
+    port: 5400,
     open: false,
   },
   build: {

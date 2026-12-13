@@ -112,7 +112,7 @@ function formulaSheetHtml(): string {
     (g) => `<div class="formula-group" data-lb="${g.subject}-${g.lb}"><h3>${stageIconSvg(g.subject, g.lb)} ${esc(g.stage)}</h3><div class="formula-list">${g.entries
       .map(
         (e) =>
-          `<div class="formula-card"><strong>${esc(e.term)}</strong><code>${esc(e.formula)}</code><span class="small">${esc(e.note)}</span></div>`,
+          `<div class="formula-card"><strong>${esc(e.term)}</strong>${e.formulas.map((f) => `<code>${esc(f)}</code>`).join("")}<span class="small">${esc(e.note)}</span></div>`,
       )
       .join("")}</div></div>`,
   ).join("")}</details>`;
