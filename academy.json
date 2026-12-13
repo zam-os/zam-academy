@@ -79,6 +79,37 @@
       ],
       "note": "Gemeinsames Fach der Mittelschule: Über Biologie, Chemie und Physik erreichst du dasselbe Lernangebot.",
       "source": "https://www.gesetze-bayern.de/Content/Document/BayMSO-ANL_1"
+    },
+    {
+      "id": "gpug-fos",
+      "name": "Geschichte/Politik und Gesellschaft",
+      "glyph": "GPuG",
+      "school": "fos",
+      "grades": [
+        13
+      ],
+      "paths": [
+        "geschichte",
+        "pug"
+      ],
+      "note": "Gemeinsames Fach in Jahrgangsstufe 13 der Fachoberschule. Beide Fachpfade führen zum selben Lernangebot.",
+      "source": "https://www.gesetze-bayern.de/Content/Document/BayFOBOSO-ANL_1"
+    },
+    {
+      "id": "gpug-bos",
+      "name": "Geschichte/Politik und Gesellschaft",
+      "glyph": "GPuG",
+      "school": "bos",
+      "grades": [
+        12,
+        13
+      ],
+      "paths": [
+        "geschichte",
+        "pug"
+      ],
+      "note": "Gemeinsames Fach in den Jahrgangsstufen 12 und 13 der Berufsoberschule. Beide Fachpfade führen zum selben Lernangebot.",
+      "source": "https://www.gesetze-bayern.de/Content/Document/BayFOBOSO-ANL_1"
     }
   ],
   "kein_unterricht": [
@@ -234,6 +265,13 @@
       "grade": 11,
       "school": "fos",
       "note": "In der Stundentafel der bayerischen Fachoberschule (FOBOSO, Anlage 1) wird in Jahrgangsstufe 11 Geschichte unterrichtet; Politik und Gesellschaft folgt erst in Jahrgangsstufe 12 und in Jahrgangsstufe 13 als Kombinationsfach Geschichte/Politik und Gesellschaft.",
+      "source": "https://www.gesetze-bayern.de/Content/Document/BayFOBOSO-ANL_1"
+    },
+    {
+      "fach": "geschichte",
+      "grade": 12,
+      "school": "fos",
+      "note": "In Jahrgangsstufe 12 der Fachoberschule steht Politik und Gesellschaft auf dem Stundenplan. Geschichte ist das Fach der Jahrgangsstufe 11. In Jahrgangsstufe 13 gehören beide zum Kombifach.",
       "source": "https://www.gesetze-bayern.de/Content/Document/BayFOBOSO-ANL_1"
     }
   ],
@@ -3843,6 +3881,32 @@
         "Nation und europäische Einigung"
       ],
       "desc": "Untersuche Quellen zu Weltpolitik, Demokratie und europäischer Einigung. 15 Lektionen für gA und 26 für eA mit interaktiven Grafiken, Schreibaufgaben und 52 ZAM-Lernkarten."
+    },
+    {
+      "id": "gpug-bos-12",
+      "app": "gpug-bos-12",
+      "version": "0.0",
+      "title": "Geschichte/Politik und Gesellschaft 12",
+      "fach": "gpug-bos",
+      "grade": 12,
+      "school": "bos",
+      "zweige": "alle Ausbildungsrichtungen",
+      "lessons": 43,
+      "cards": 129,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Quellenarbeit",
+        "Epochen und Lebenswirklichkeiten",
+        "Ideologien und Kalter Krieg",
+        "Deutschland seit 1945",
+        "Erinnerung an Diktaturen",
+        "Gesellschaftlicher Wandel",
+        "Medien, Kultur und Wirtschaft",
+        "Internationale Politik"
+      ],
+      "desc": "43 Lektionen mit Quellenwerkstätten, Schaubildern und Aufgaben auf zwei Niveaus. Mit allen drei Wahlmodulen, einem Abstimmungsmodell zum UN-Sicherheitsrat und 129 ZAM-Lernkarten. LehrplanPLUS Bayern für alle Ausbildungsrichtungen der Berufsoberschule."
     },
     {
       "id": "geschichte-fos-11",

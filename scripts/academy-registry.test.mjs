@@ -466,6 +466,37 @@ test("FOS Politics and Society omits grade 11 and keeps grades 12 and 13", () =>
   }
 });
 
+test("FOS and BOS place History and Politics under the correct standalone and combined offers", () => {
+  const trees = atlasTrees();
+  const offer = (grade, subject, school) =>
+    schoolSubject(trees, grade, subject)?.children.find((node) => node.school?.id === school);
+  assert.equal(offer(11, "geschichte", "fos").pkg.app, "geschichte-fos-11");
+  assert.equal(offer(12, "geschichte", "fos"), undefined);
+  assert.equal(offer(12, "pug", "fos").combination, null);
+  assert.equal(offer(12, "pug", "fos").pkg.app, "politik-fos-12");
+  const fosHistory12 = matrixRow(matrix(registry, "fos").nodes, "geschichte").children[12 - 3].children[0];
+  assert.equal(fosHistory12.attrs.class, "na none");
+  assert.match(fosHistory12.attrs["aria-label"], /Politik und Gesellschaft/);
+  const world = trees.welt.children.flatMap((area) => area.children);
+  const history = world.find((subject) => subject.id === "geschichte");
+  assert.ok(!history.children.some((node) =>
+    node.offerKey === "slot:fos:12:geschichte" || node.offerGroup?.includes("slot:fos:12:geschichte")));
+
+  for (const [school, grade, group] of [["fos", 13, "gpug-fos"], ["bos", 12, "gpug-bos"], ["bos", 13, "gpug-bos"]]) {
+    const historyOffer = offer(grade, "geschichte", school);
+    const politicsOffer = offer(grade, "pug", school);
+    assert.equal(historyOffer.combination.id, group);
+    assert.equal(historyOffer.offerKey, politicsOffer.offerKey);
+    for (const subject of ["geschichte", "pug"]) {
+      assert.ok(world.find((node) => node.id === subject).children.some((node) =>
+        node.grade === grade && node.offerKey === historyOffer.offerKey));
+      const cell = matrixRow(matrix(registry, school).nodes, subject).children[grade - 3].children[0];
+      assert.match(cell.attrs["aria-label"], /Geschichte\/Politik und Gesellschaft/);
+    }
+  }
+  assert.equal(offer(12, "geschichte", "bos").pkg.app, "gpug-bos-12");
+});
+
 test("Geography is limited to Mittelschule, Realschule and Gymnasium and omitted at FOS and BOS", () => {
   const subject = registry.faecher.find((f) => f.id === "geographie");
   assert.deepEqual(subject.schools, ["mittelschule", "realschule", "gymnasium"]);
