@@ -1,0 +1,306 @@
+import { classify, lesson, timeline, withSources } from "./helpers";
+
+export const EUROPE = [
+  lesson("2.2", {
+    id: "nation",
+    title: "Wer gehört zur Nation?",
+    period: "1789 bis 1815",
+    intro: "Muss man dieselbe Sprache sprechen, um politisch zusammenzugehören?",
+    sourceIds: ["rights", "revolution"],
+    paragraphs: [
+      "Die Französische Revolution stellte 1789 der ständischen Ordnung die Nation als Gemeinschaft rechtlich gleicher Bürger gegenüber. Herkunft und Stand sollten politische Privilegien nicht länger begründen. Das versprach Integration, obwohl viele Menschen ohne gleiche politische Rechte blieben.",
+      "In den deutschsprachigen Gebieten gab es um 1800 keinen gemeinsamen Nationalstaat. Nach dem Ende des alten Reichs 1806 förderte die Auseinandersetzung mit Napoleon die Suche nach Zusammengehörigkeit durch Sprache, Kultur, Geschichte und angenommene Abstammung.",
+      "Denke an eine französische Bürgerin mit deutscher Familiensprache im Elsass. Staatszugehörigkeit und Sprachgemeinschaft führen hier zu unterschiedlichen Zuordnungen. Beide Nationsmodelle sind Idealtypen. In Frankreich spielte auch Sprache eine Rolle, in Deutschland gab es politische Freiheitsforderungen.",
+    ],
+    takeaway: "Nenne das Kriterium nationaler Zugehörigkeit und prüfe, wen es einschließt oder ausschließt.",
+    diagram: {
+      kind: "compare", title: "Zwei Begründungen von Zugehörigkeit",
+      steps: [["Politische Nation", "Gemeinsame Rechte und politische Bindung"], ["Kulturnation", "Gemeinsame Sprache, Herkunftserzählungen und Geschichte"]],
+    },
+    check: [
+      "Welche Idee stellte 1789 ständische Vorrechte infrage?",
+      "Die Nation als Gemeinschaft rechtlich gleicher Bürger.",
+      ["Die Nation als Zusammenschluss privilegierter Adelsfamilien.", "Die Nation als ausschließlich sprachliche Gemeinschaft."],
+      "Der politische Nationsbegriff löste die Zugehörigkeit gedanklich vom Geburtsstand.",
+    ],
+    workshop: classify("Woran wird Zugehörigkeit festgemacht?", ["Politische Bindung", "Kulturelle Bindung"], [
+      ["Wir erzählen dieselben Herkunftsgeschichten.", 1, "Eine geteilte Vergangenheit soll verbinden."],
+      ["Wir tragen dieselbe Verfassung.", 0, "Eine gemeinsame politische Ordnung verbindet."],
+      ["Uns verbindet die Sprache.", 1, "Sprache gilt als kulturelles Kriterium."],
+      ["Alle Bürger haben gleiche Rechte.", 0, "Standesunterschiede verlieren ihre rechtliche Bedeutung."]],
+      "Solche Begründungen können sich überlagern."),
+    guided: [
+      "Erkläre die Attraktivität der Kulturnation um 1800 in Deutschland.",
+      ["Welche Einheit fehlte?", "Was konnte Grenzen überbrücken?"],
+      "Die deutschen Territorien bildeten keinen Nationalstaat. Die Vorstellung einer gemeinsamen Sprache und Geschichte stiftete über politische Grenzen hinweg Zugehörigkeit.",
+      ["Ausgangslage", "Kriterium", "Wirkung"],
+    ],
+    transfer: [
+      "Prüfe an einer mehrsprachigen Grenzregion die Forderung „Eine Sprache, eine Nation“.",
+      ["Wie viele Sprachen spricht eine Familie?", "Wie versteht sie sich selbst?"],
+      "Eine zweisprachige Familie könnte nach diesem Maßstab zwei Nationen angehören. Politische Bindung und Selbstverständnis können von der Familiensprache abweichen. Eine Sprachkarte rechtfertigt daher keine Grenzverschiebung.",
+      ["Grenzfall", "Alternative", "Urteil"],
+    ],
+  }),
+
+  lesson("2.2", {
+    id: "einigung",
+    title: "Wer gründet den Nationalstaat?",
+    period: "1848/49 bis 1871",
+    intro: "Weshalb endeten zwei Anläufe zur nationalen Einheit so unterschiedlich?",
+    sourceIds: ["revolution", "reichs"],
+    paragraphs: [
+      "Im Deutschen Bund konkurrierten Österreich und Preußen um Führung. Die Frankfurter Nationalversammlung suchte 1848/49 einen Verfassungsstaat. Eine großdeutsche Lösung war schwierig, weil Österreich seine mehrsprachige Monarchie zusammenhalten wollte. Die Mehrheit entschied sich für eine kleindeutsche konstitutionelle Monarchie.",
+      "Der preußische König lehnte 1849 die angebotene Kaiserkrone ab. Dem Parlament fehlte die Macht zur Durchsetzung. Nach dem preußischen Sieg über Österreich 1866 entstand unter preußischer Führung der Norddeutsche Bund.",
+      "Bismarck nutzte nationale Begeisterung und den Krieg gegen Frankreich 1870/71, um die süddeutschen Staaten einzubinden. 1871 entstand ein föderales Kaiserreich mit gewähltem Reichstag. Der Kaiser ernannte den Kanzler. Vergleiche also das gemeinsame Ziel der Einheit mit der unterschiedlichen Rolle des Parlaments.",
+    ],
+    takeaway: "„Von unten“ und „von oben“ bezeichnen die maßgebliche Initiative. Beide Wege kannten parlamentarische und monarchische Elemente.",
+    diagram: {
+      kind: "sequence", title: "Zwei Wege, ein Streit um Führung",
+      steps: [["1849", "Kaiserkrone abgelehnt"], ["1866", "Österreich aus der deutschen Einigung ausgeschlossen"], ["1871", "Reichsgründung unter preußischer Führung"]],
+    },
+    check: [
+      "Was bezeichnet die kleindeutsche Lösung?",
+      "Die deutsche Einigung ohne Österreich.",
+      ["Einen ausschließlich süddeutschen Staatenbund.", "Die Aufnahme der gesamten Habsburgermonarchie."],
+      "Die territoriale Frage betraf besonders die Stellung Österreichs.",
+    ],
+    workshop: timeline([
+      ["Nationalversammlung in Frankfurt", "1848 begann die Verfassungsberatung."],
+      ["Ablehnung der Kaiserkrone", "1849 verweigerte der preußische König die Annahme."],
+      ["Preußisch-österreichischer Krieg", "1866 wurde die Führungsfrage entschieden."],
+      ["Kaiserproklamation in Versailles", "1871 stand der preußische König an der Spitze."]],
+      "Der gleiche territoriale Grundgedanke konnte auf verschiedenen Wegen verwirklicht werden."),
+    guided: [
+      "Vergleiche die Rolle des preußischen Königtums 1849 und 1871.",
+      ["Wer bot die Krone an?", "Wer führte die spätere Einigung?"],
+      "1849 scheiterte die parlamentarische Initiative auch an der Ablehnung durch Friedrich Wilhelm IV. 1871 übernahm Wilhelm I. die Kaiserwürde im Rahmen einer von Preußen geführten Einigung.",
+      ["Personen", "Initiative", "Unterschied"],
+    ],
+    transfer: [
+      "Bewerte die These „Bismarck erfüllte 1871 das gesamte liberale Programm von 1848“.",
+      ["Welche Einheit entstand?", "Von wem hing der Kanzler ab?"],
+      "Ein kleindeutscher Nationalstaat mit gewähltem Reichstag entsprach wichtigen liberalen Zielen. Die Machtstellung des Kaisers gegenüber dem Kanzler begrenzte aber parlamentarische Kontrolle. Bismarck verband Einheit mit preußischer Vorherrschaft.",
+      ["Übereinstimmung", "Grenze", "Machtinteresse"],
+    ],
+  }),
+
+  lesson("2.2", {
+    id: "polen",
+    advanced: true,
+    title: "Eine Nation ohne eigenen Staat?",
+    period: "1795 bis 1921",
+    intro: "Wie blieb eine polnische Nationalbewegung über Staatsgrenzen hinweg handlungsfähig?",
+    sourceIds: ["pol", "revolution"],
+    paragraphs: [
+      "Mit der dritten Teilung 1795 verschwand Polen-Litauen als eigenständiger Staat. Sprache, Literatur, religiöse Traditionen und Erinnerung an frühere Staatlichkeit stützten polnische Identifikation. Aufstände wie 1830/31 verbanden nationale Selbstbestimmung mit Freiheitsforderungen.",
+      "Der Erste Weltkrieg schwächte die Teilungsmächte. 1918 entstand wieder ein unabhängiger polnischer Staat als Republik. Seine Grenzen ergaben sich aus Verträgen, Abstimmungen und Konflikten. In ihm lebten unter anderem ukrainische, jüdische, deutsche und belarussische Bevölkerungsgruppen.",
+      "Vergleiche Frankreich 1789, Deutschland 1871 und Polen 1918. In Frankreich ging es um die Legitimität eines bestehenden Staates, in Deutschland um die Vereinigung mehrerer Staaten, in Polen um die Wiederherstellung staatlicher Unabhängigkeit. In allen drei Fällen blieb Zugehörigkeit umstritten.",
+    ],
+    takeaway: "Unterscheide politische Selbstbestimmung einer Nation von der Gleichberechtigung aller Menschen im neuen Staat.",
+    diagram: {
+      kind: "compare", title: "Drei Ausgangslagen",
+      steps: [["Frankreich", "Bestehende Monarchie neu legitimieren"], ["Deutschland", "Territorien zu einem Reich verbinden"], ["Polen", "Staatliche Unabhängigkeit wiedergewinnen"]],
+    },
+    check: [
+      "Was ermöglichte 1918 die Wiedererrichtung Polens?",
+      "Der Zusammenbruch oder die Schwächung der Teilungsmächte im Weltkrieg.",
+      ["Der Beitritt Polens zum Deutschen Bund.", "Die vollständige Einigung über die Grenzen vor Kriegsbeginn."],
+      "Das Kriegsende öffnete politischen Spielraum. Die Grenzfrage blieb umkämpft.",
+    ],
+    workshop: classify("Nationale Projekte vergleichen", ["Frankreich", "Deutschland", "Polen"], [
+      ["Unabhängigkeit nach den Teilungen.", 2, "1918 wurde Eigenstaatlichkeit wieder möglich."],
+      ["Angriff auf die ständische Ordnung 1789.", 0, "Die Nation wurde Trägerin der Souveränität."],
+      ["Konkurrenz zwischen Wien und Berlin.", 1, "Die Führungsfrage prägte den Einigungsprozess."]],
+      "Vergleiche Ausgangslage und politisches Ziel."),
+    guided: [
+      "Erkläre, wie nationale Identität ohne eigenen Staat fortbestand.",
+      ["Was änderte sich 1795?", "Welche Bindungen blieben?"],
+      "Die Teilung zerstörte die Eigenstaatlichkeit. Literatur und Erinnerung an frühere Unabhängigkeit verbanden Menschen über die neuen Grenzen hinweg und konnten Widerstand motivieren.",
+      ["Teilung", "Bindung", "Mobilisierung"],
+    ],
+    transfer: [
+      "Beurteile, ob eine Sprachkarte allein eine gerechte polnische Grenze nach 1918 ergeben hätte.",
+      ["Wo lebten Minderheiten?", "Welche Rechte sind nötig?"],
+      "In gemischtsprachigen Regionen hätte jede Linie Minderheiten zurückgelassen. Sprache erfasst auch politische Wünsche nur teilweise. Beteiligung und Minderheitenrechte waren deshalb ebenso wichtig wie die Grenzziehung.",
+      ["Mischgebiete", "Grenze der Karte", "Alternative"],
+    ],
+  }),
+
+  lesson("2.2", {
+    id: "feindbilder",
+    title: "Wie aus Nachbarn „Erbfeinde“ wurden",
+    period: "1870 bis 1945",
+    intro: "Wie konnte derselbe Spiegelsaal von Versailles ganz unterschiedliche Erinnerungen wecken?",
+    sourceIds: ["frank", "reichs", "eu"],
+    paragraphs: [
+      "Die Kaiserproklamation 1871 im besetzten Versailles verband deutsche Einheit mit französischer Niederlage. Die Annexion Elsass-Lothringens durch das Deutsche Reich verstärkte in Frankreich Forderungen nach Rückgewinnung. Nationale Feiern konnten auf beiden Seiten ein einseitiges Bild des Nachbarn festigen.",
+      "Im Ersten Weltkrieg stellten Propagandabilder das eigene Land als Verteidiger und den Gegner als Bedrohung dar. Der Versailler Vertrag von 1919 wurde im selben Saal unterzeichnet. In Deutschland nutzten Nationalisten die Ablehnung des Vertrags gegen die Weimarer Republik.",
+      "Die Verständigung von Locarno 1925 widerspricht der Vorstellung ewiger Feindschaft. 1940 überfiel das nationalsozialistische Deutschland Frankreich und besetzte weite Teile des Landes. Ein Vergleich von Feindbildern darf die Verantwortung für konkrete Angriffe nicht verwischen.",
+    ],
+    takeaway: "Prüfe Urheber, Auswahl und Wirkung eines nationalen Bildes an einem historischen Gegenbeispiel.",
+    diagram: {
+      kind: "sequence", title: "Ein Ort, zwei Erinnerungen",
+      steps: [["1871", "Kaiserproklamation in Versailles"], ["1919", "Unterzeichnung des Friedensvertrags"], ["1925", "Annäherung in Locarno"]],
+    },
+    check: [
+      "Was macht die Rede von einer „Erbfeindschaft“ problematisch?",
+      "Sie stellt historisch veränderbare Beziehungen als naturgegeben dar.",
+      ["Sie berücksichtigt besonders die Kooperation in Locarno.", "Sie trennt präzise Regierungen von Bevölkerungen."],
+      "Phasen der Verständigung widerlegen die angebliche Zwangsläufigkeit.",
+    ],
+    workshop: classify("Befund oder Feindbild?", ["Überprüfbares Ereignis", "Pauschalisierung"], [
+      ["Die Nachbarn wollen seit jeher nur Krieg.", 1, "Das unterstellt eine einheitliche Absicht über Generationen."],
+      ["1919 wurde der Vertrag in Versailles unterzeichnet.", 0, "Ort und Datum sind nachprüfbar."],
+      ["1925 kam es zu Abkommen in Locarno.", 0, "Die Verträge sind ein Gegenbeleg."],
+      ["Alle Menschen jenseits der Grenze denken gleich.", 1, "Das streicht innere Unterschiede."]],
+      "Ein Ereignis rechtfertigt kein Urteil über den Charakter einer Bevölkerung."),
+    guided: [
+      "Erkläre die doppelte Symbolik von Versailles.",
+      ["Was geschah 1871?", "Wer erlebte 1919 eine Niederlage?"],
+      "1871 feierten Fürsten im französischen Schloss die deutsche Reichsgründung nach französischer Niederlage. 1919 stand dort Deutschland als besiegter Staat vor den Friedensbedingungen.",
+      ["Ort", "Rollenwechsel", "Symbolik"],
+    ],
+    transfer: [
+      "Entwirf eine gemeinsame Museumsstation gegen die Vorstellung ewiger Feindschaft.",
+      ["Welche Ereignisse stellst du gegenüber?", "Wie vermeidest du Gleichsetzung?"],
+      "Zwei Tafeln zu Versailles zeigen wechselnde nationale Deutungen. Ein Vertrag aus Locarno eröffnet eine andere Perspektive. Eine dritte Station benennt die deutsche Verantwortung für den Angriff 1940 ausdrücklich.",
+      ["Perspektivwechsel", "Kooperationsbeleg", "Verantwortung"],
+    ],
+  }),
+
+  lesson("2.2", {
+    id: "besatzung",
+    advanced: true,
+    title: "Polen unter deutscher Besatzung",
+    period: "1939 bis 1945",
+    intro: "Wie übersetzten die deutschen Besatzer rassistische Vorstellungen in unterschiedliche Formen von Verfolgung?",
+    sourceIds: ["poland", "ghetto"],
+    paragraphs: [
+      "Deutschland überfiel Polen am 1. September 1939. Kurz darauf marschierte die Sowjetunion von Osten ein. Die deutsche Führung gliederte westliche Gebiete ein und errichtete in weiteren Teilen das Generalgouvernement. Rassistische NS-Ideologie erklärte polnische Menschen für minderwertig und zielte auf die Zerstörung eigenständiger politischer und kultureller Strukturen.",
+      "Deutsche Besatzer ermordeten Angehörige der polnischen Führungsschichten, verschleppten Menschen zur Zwangsarbeit und beschränkten Bildung. Jüdische Polinnen und Polen waren zusätzlich der antisemitischen Vernichtungspolitik ausgesetzt. Die Besatzer zwangen jüdische Familien in Ghettos und deportierten sie in deutsche Vernichtungslager im besetzten Polen.",
+      "In Warschau bedeutete die Abriegelung des Ghettos 1940 Hunger und Krankheit. Ab 1942 deportierten die Deutschen viele Bewohner nach Treblinka und ermordeten sie dort. Der Ghettoaufstand 1943 bezeugt jüdischen Widerstand. Herkunft, Religion und Staatsangehörigkeit waren keine sich ausschließenden Kategorien.",
+    ],
+    takeaway: "Benenne Täter und Verfolgungsziele präzise. Jüdische Opfer der Shoa waren vielfach zugleich polnische Staatsbürger.",
+    diagram: {
+      kind: "sequence", title: "Warschau unter Besatzung",
+      steps: [["1940", "Abriegelung des Ghettos"], ["1942", "Massendeportationen nach Treblinka"], ["1943", "Aufstand im Ghetto"]],
+    },
+    check: [
+      "Was bezeichnet Treblinka II historisch präzise?",
+      "Ein deutsches Vernichtungslager im besetzten Polen.",
+      ["Ein von der polnischen Regierung verwaltetes Lager.", "Ein Wohnbezirk innerhalb Warschaus."],
+      "Der geografische Standort und die Verantwortung für das Lager sind zu unterscheiden.",
+    ],
+    workshop: classify("Ziele und Handlungsspielräume", ["Unterdrückung polnischer Gesellschaft", "Antisemitische Verfolgung", "Jüdischer Widerstand"], [
+      ["Erzwungener Umzug ins Warschauer Ghetto.", 1, "Die Besatzer isolierten jüdische Menschen."],
+      ["Verfolgung polnischer Hochschullehrer als Elite.", 0, "Die Besatzer wollten gesellschaftliche Führung zerstören."],
+      ["Aufstand im Ghetto 1943.", 2, "Menschen leisteten unter extremen Bedingungen Widerstand."]],
+      "Unterscheide Maßnahmen, ohne die Zugehörigkeiten der Opfer künstlich zu trennen."),
+    guided: [
+      "Erkläre an Warschau den Zusammenhang von Ideologie und Verfolgung.",
+      ["Wen isolierten die Besatzer?", "Was folgte 1942?"],
+      "Antisemitische Ausgrenzung führte zur erzwungenen Isolation jüdischer Familien. Ab 1942 deportierten deutsche Besatzer viele aus dem Ghetto nach Treblinka, wo sie ermordet wurden.",
+      ["Ideologie", "Handelnde", "Folgen"],
+    ],
+    transfer: [
+      "Prüfe die Beschriftung „Polen und Juden waren zwei getrennte Opfergruppen“.",
+      ["Welche Zugehörigkeiten überlagerten sich?", "Welches Verfolgungsziel war spezifisch?"],
+      "Viele jüdische Opfer waren polnische Staatsbürger. Die Beschriftung verdeckt diese Überschneidung. Eine genauere Tafel erklärt die Unterdrückung der polnischen Gesellschaft und das spezifische Ziel der Ermordung aller jüdischen Menschen.",
+      ["Überschneidung", "Verfolgungsziele", "Korrektur"],
+    ],
+  }),
+
+  lesson("2.2", {
+    id: "warschau",
+    advanced: true,
+    title: "Eine Geste und drei Verträge",
+    period: "1945 bis 1991",
+    intro: "Was drückte Willy Brandts Kniefall aus? Was ließ sich nur durch einen Vertrag regeln?",
+    sourceIds: ["border", "warsaw"],
+    paragraphs: [
+      "Nach dem Krieg verschoben sich Polens Grenzen nach Westen. Polen verlor Gebiete im Osten an die Sowjetunion und erhielt Gebiete östlich von Oder und Lausitzer Neiße unter seine Verwaltung. Millionen Deutsche flohen oder wurden vertrieben. Auch polnische Familien aus den früheren Ostgebieten mussten ihre Heimat verlassen.",
+      "Die Erinnerung an deutsche Verbrechen und die offene Grenzfrage belasteten die Beziehungen. Die DDR erkannte die Grenze 1950 an. Im Warschauer Vertrag 1970 bestätigten die Bundesrepublik und Polen die Unverletzlichkeit der bestehenden Grenze. Am selben Tag kniete Bundeskanzler Brandt am Denkmal für die Helden des Warschauer Ghettos.",
+      "Die Geste konnte als Bitte um Vergebung verstanden werden. Der Grenzvertrag des vereinten Deutschlands mit Polen bestätigte 1990 die Grenze endgültig. Der Nachbarschaftsvertrag 1991 stärkte Austausch und Zusammenarbeit. Verlässliche Regeln und persönliche Begegnungen ergänzten einander.",
+    ],
+    takeaway: "Unterscheide die deutungsoffene Symbolhandlung von den vereinbarten Pflichten eines Vertrags.",
+    diagram: {
+      kind: "sequence", title: "Annäherung auf mehreren Ebenen",
+      steps: [["1970", "Kniefall und Normalisierungsvertrag"], ["1990", "Grenzbestätigung nach der Einheit"], ["1991", "Zusammenarbeit und Austausch"]],
+    },
+    check: [
+      "Was leistete der Nachbarschaftsvertrag von 1991?",
+      "Er schuf einen Rahmen für Zusammenarbeit und Begegnung.",
+      ["Er regelte erstmals die Westverschiebung Polens.", "Er löste den Kniefall von Warschau aus."],
+      "Die Grenzbestätigung von 1990 ging dem Ausbau der Zusammenarbeit voraus.",
+    ],
+    workshop: timeline([
+      ["Anerkennung der Grenze durch die DDR", "1950 im Görlitzer Abkommen."],
+      ["Brandts Kniefall", "1970 am Denkmal für den Ghettoaufstand."],
+      ["Grenzvertrag des vereinten Deutschlands", "1990 nach der Einheit vom 3. Oktober."],
+      ["Nachbarschaftsvertrag", "1991 rückten Beziehungen im Alltag in den Mittelpunkt."]],
+      "Nicht jeder Vertrag hatte denselben Gegenstand."),
+    guided: [
+      "Vergleiche die beiden Zeichen vom Dezember 1970.",
+      ["Was vereinbarten die Staaten?", "Was konnte die Geste ausdrücken?"],
+      "Der Vertrag bestätigte die Unverletzlichkeit der Grenze. Brandts Kniefall konnte Trauer und Anerkennung deutscher Schuld vermitteln. Seine Bedeutung musste von den Betrachtenden erschlossen werden.",
+      ["Vertrag", "Geste", "Deutung"],
+    ],
+    transfer: [
+      "Ein Austauschprojekt will nur das Foto des Kniefalls zeigen. Begründe zwei Ergänzungen.",
+      ["Welche Vorgeschichte fehlt?", "Was veränderte sich danach?"],
+      "Eine Karte der Westverschiebung erklärt Grenzfragen und Vertreibung im Zusammenhang mit dem deutschen Angriffskrieg. Der Nachbarschaftsvertrag von 1991 zeigt, wie aus Annäherung dauerhafte Zusammenarbeit werden konnte.",
+      ["Kontext", "Vertrag", "Nutzen beider Materialien"],
+    ],
+  }),
+
+  lesson("2.2", {
+    id: "europa",
+    title: "Frieden durch gemeinsame Regeln?",
+    period: "1950 bis 2009",
+    intro: "Warum begann die europäische Einigung ausgerechnet mit Kohle und Stahl?",
+    sourceIds: ["schuman", "eu", "nato"],
+    paragraphs: [
+      "1950 schlug Frankreichs Außenminister Robert Schuman vor, die französische und deutsche Kohle- und Stahlproduktion einer gemeinsamen Hohen Behörde zu unterstellen. Beide Industrien waren für Wiederaufbau und Kriegführung zentral. Gemeinsame Aufsicht sollte Misstrauen verringern und Wohlstand fördern. Adenauer sah darin auch eine Chance zur Westintegration.",
+      "Sechs Staaten unterzeichneten 1951 den Vertrag über die Montanunion. Die Römischen Verträge 1957 vertieften die wirtschaftliche Zusammenarbeit. Der Élysée-Vertrag 1963 stärkte regelmäßige deutsch-französische Konsultationen und Jugendaustausch. Politische Verständigung und persönliche Kontakte stützten einander.",
+      "Der 1992 unterzeichnete Vertrag von Maastricht begründete mit seinem Inkrafttreten 1993 die EU. Polen trat 1999 der NATO und 2004 der EU bei. Das eine Bündnis diente der Sicherheit, die Union eröffnete politische Mitsprache und Zugang zum Binnenmarkt. 2009 trat der Vertrag von Lissabon in Kraft und stärkte das Europäische Parlament.",
+    ],
+    takeaway: "Prüfe die Friedenswirkung gemeinsamer Institutionen an konkreten Interessen, Mitspracherechten und Begegnungen.",
+    diagram: {
+      kind: "sequence", title: "Von zwei Partnern zu gemeinsamen Institutionen",
+      steps: [["1950", "Schuman-Plan"], ["1963", "Élysée-Vertrag"], ["1992/93", "Maastricht"], ["2004", "EU-Beitritt Polens"], ["2009", "Lissabon tritt in Kraft"]],
+    },
+    check: [
+      "Wie sollte der Schuman-Plan Vertrauen schaffen?",
+      "Durch gemeinsame Kontrolle zentraler Industrien.",
+      ["Durch die sofortige Einführung einer gemeinsamen Währung.", "Durch den Zusammenschluss aller nationalen Parlamente."],
+      "Die gemeinsame Aufsicht machte Entscheidungen über Kohle und Stahl für die Partner nachvollziehbar.",
+    ],
+    workshop: withSources(classify("Welches Instrument wirkt hier?", ["Wirtschaftliche Verflechtung", "Begegnung", "Politische Mitwirkung"], [
+      ["Jugendaustausch nach dem Élysée-Vertrag.", 1, "Persönliche Kontakte können Vorurteile korrigieren."],
+      ["Mehr Rechte für das Europäische Parlament.", 2, "Lissabon stärkte gewählte Vertretung."],
+      ["Gemeinsamer Markt für Kohle und Stahl.", 0, "Produzenten arbeiteten unter gemeinsamen Regeln."]],
+      "Friedenssicherung hat gesellschaftliche, wirtschaftliche und politische Voraussetzungen."), {
+      sourceId: "schuman",
+      kind: "summary",
+      title: "Erklärung vom 9. Mai",
+      author: "Robert Schuman",
+      date: "1950",
+      audience: "Europäische Regierungen und Öffentlichkeit",
+      text: "Die Produktion von Kohle und Stahl soll einer gemeinsamen Behörde unterstehen. Weitere europäische Länder sollen sich beteiligen können.",
+      context: "Ein Gründungsvorschlag beschreibt erwartete Wirkungen. Vergleiche ihn mit den späteren Verträgen.",
+    }),
+    guided: [
+      "Erkläre Schumans Vorschlag mit einem konkreten Anreiz.",
+      ["Welche Güter waren wichtig?", "Was sollte sich zwischen Nachbarn ändern?"],
+      "Kohle und Stahl waren für Wiederaufbau und militärische Produktion wichtig. Gemeinsame Aufsicht sollte einseitige Vorbereitung erschweren und Vorteile der Zusammenarbeit sichtbar machen.",
+      ["Güter", "Mechanismus", "Ziel"],
+    ],
+    transfer: [
+      "Entwirf eine deutsch-französisch-polnische Initiative gegen nationale Vorurteile und begründe ihre Grenzen.",
+      ["Welche Rolle spielen Kontakte?", "Was leisten Institutionen?"],
+      "Schulklassen könnten gemeinsam widersprüchliche Erinnerungen an Grenzen auswerten. Austausch knüpft an den Élysée-Vertrag an und bezieht mit Polen einen seit 2004 gleichberechtigten EU-Partner ein. Begegnungen ersetzen keine verbindlichen Regeln für politische Konflikte.",
+      ["konkreter Vorschlag", "historischer Bezug", "Grenze"],
+    ],
+  }),
+];

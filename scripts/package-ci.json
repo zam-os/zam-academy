@@ -109,6 +109,7 @@
   "geschichte-gymnasium-10": {"cellChecks": ["validate-migration"]},
   "geschichte-gymnasium-11": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
   "geschichte-gymnasium-12": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-migration"]},
+  "geschichte-gymnasium-13": {"appChecks": ["verify-release", "check-curriculum", "verify-browser"]},
   "geschichte-fos-11": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-migration"]},
   "geschichte-realschule-10": {"cellChecks": ["validate-migration"]},
   "geschichte-realschule-6": {"appChecks": ["check-curriculum"], "cellChecks": ["validate-migration"]},
