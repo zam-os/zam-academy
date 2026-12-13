@@ -93,6 +93,7 @@
   "geographie-gymnasium-10": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-migration"]},
   "geographie-gymnasium-11": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-migration"]},
   "geographie-gymnasium-12": {"appChecks": ["verify-release", "check-curriculum"]},
+  "geographie-gymnasium-13": {"appChecks": ["verify-release", "check-curriculum"]},
   "geographie-gymnasium-5": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-migration"]},
   "geographie-gymnasium-7": {"cellChecks": ["check-curriculum", "validate-migration"]},
   "geographie-realschule-5": {"appChecks": ["verify-content", "verify-release"]},
