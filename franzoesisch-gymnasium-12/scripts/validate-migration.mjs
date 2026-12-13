@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // Approved mapping (Thomas, 2026-12-09): move the La Haine and laïcité atomics
-// to their F12 successors; keep the remaining six C histories active.
+// to their F12 successors; keep the two other grade-12 C histories active.
+// The grade-13 cell is mapped in franzoesisch-gymnasium-13 since 2026-12-13.
 // Uses disposable libraries only;
 // no learner library or configuration is opened.
 //

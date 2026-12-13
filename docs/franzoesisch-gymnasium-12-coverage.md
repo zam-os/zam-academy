@@ -57,7 +57,7 @@ bewertet keine freien Texte.
 ## Bestandsabgleich
 
 Der ZAM-Bestand wurde am Commit
-`215ee0dc470436bc38286b52fad5e5f8630db8d4` geprüft. Zwei Byte-Snapshots sind
+`215ee0dc470436bc38286b52fad5e5f8630db8d4` geprüft. Zwei Zellen waren
 relevant:
 
 - `de-by:gymnasium-12-franzoesisch-societe-banlieue-immigration-integration`
@@ -65,19 +65,22 @@ relevant:
 - `de-by:gymnasium-13-franzoesisch-francophonie-maghreb-quebec-ben-jelloun`
   mit vier Karten zu Négritude, Francophonie, Québec und Tahar Ben Jelloun
 
-Die acht Einträge stehen in `replaces-de-by.json`. **A 2 / C 6**:
+Ursprünglich standen alle acht Einträge in `replaces-de-by.json` (A 2 / C 6).
+Seit dem 13. Dezember 2026 führt Französisch 13 die Zelle der Jahrgangsstufe 13
+(Thomas' Freigabe in zam-os/zam-academy#344; J01 Négritude wechselt dort per
+`replaces`, J02 bis J04 bleiben aktiv). Hier stehen nur noch die vier Karten der
+Zelle der Jahrgangsstufe 12. **A 2 / C 2**:
 
 - A: Das atomare La-Haine-Leitmotiv und der atomare laïcité-Begriff haben
   identische Frage, Antwort und `fast_check` in `cell.json`.
 - C: Die beiden mehrteiligen F12-Karten verändern Inhalte oder übernehmen
-  pauschale beziehungsweise zeitabhängige Aussagen. Die vier F13-Karten sind
-  entweder nicht zwingend benannt oder aktualisierungsbedürftig.
+  pauschale beziehungsweise zeitabhängige Aussagen.
 
 Thomas (@Josefczak) hat die Zuordnung am 9. Dezember 2026 im Copilot-Chat zu
 PR #318 ausdrücklich freigegeben: „Du darfst als Admin mergen. Mapping
 freigegeben.“ Deshalb ist die Zuordnung `approved`, `"approved": "2026-12-09"`.
 `cell.json` veröffentlicht exakt die zwei `replaces` für J01 und J03; es gibt
-kein `retired_items`. Die vier F13-Karten bleiben als C aktiv.
+kein `retired_items`.
 
 ## Artefakte und Prüfungen
 
@@ -109,7 +112,7 @@ Prüfschritte, die bereits ausgeführt wurden:
   `scripts/validate-cell.mjs` bestätigt 118 frische Karten, Idempotenz und
   unveränderten Recall-Verlauf nach Wiederholungsinstallation.
 - `ZAM_CORE=… node scripts/validate-migration.mjs` bewegt beide A-Historien
-  mit allen FSRS-Feldern und Reviews, hält sechs C-Karten aktiv und prüft die
+  mit allen FSRS-Feldern und Reviews, hält die zwei C-Karten aktiv und prüft die
   Alt+Neu-Kollision eines Nutzers mit vollständigem Rollback.
 
 ## Offene Prüfung
