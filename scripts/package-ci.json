@@ -179,6 +179,7 @@
   "nt-mittelschule-8": {"appChecks": ["verify-release"]},
   "nt-mittelschule-9": {"appChecks": ["verify-release", "check-curriculum"]},
   "nt-mittelschule-10": {"appChecks": ["verify-release", "check-curriculum"]},
+  "physik-bos-12": {"appChecks": ["verify-release", "verify-browser"]},
   "physik-gymnasium-10": {"cellChecks": ["validate-migration"]},
   "physik-gymnasium-11": {"cellChecks": ["validate-migration"]},
   "physik-gymnasium-12": {"cellChecks": ["validate-migration"]},
