@@ -213,6 +213,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | History 10 Gymnasium (Bavaria, all tracks) | [`geschichte-gymnasium-10/`](geschichte-gymnasium-10/) | Built by Pages on merge | `zam-academy:geschichte-gymnasium-10` |
 | Geschichte 11 Gymnasium (LehrplanPLUS Bayern, alle Ausbildungsrichtungen) | [`geschichte-gymnasium-11/`](geschichte-gymnasium-11/) | Built by Pages on merge | `zam-academy:geschichte-gymnasium-11` |
 | Grade 12 History (Bavarian Gymnasium, gA and eA) | [geschichte-gymnasium-12/](geschichte-gymnasium-12/) | Built by Pages on merge | `zam-academy:geschichte-gymnasium-12` |
+| Grade 13 History (Bavarian Gymnasium, gA and eA) | [geschichte-gymnasium-13/](geschichte-gymnasium-13/) | Built by Pages on merge | `zam-academy:geschichte-gymnasium-13` |
 | Wirtschaft und Beruf 7 Mittelschule (LehrplanPLUS Bayern, Regelklasse R7 und M-Zug M7) | [`wirtschaft-mittelschule-7/`](wirtschaft-mittelschule-7/) | Built by Pages on merge | `zam-academy:wirtschaft-mittelschule-7` |
 | Wirtschaft und Beruf 8 Mittelschule (LehrplanPLUS Bayern, Regelklasse R8 und M-Zug M8) | [`wirtschaft-mittelschule-8/`](wirtschaft-mittelschule-8/) | Built by Pages on merge | `zam-academy:wirtschaft-mittelschule-8` |
 | Wirtschaft und Beruf 9 Mittelschule (LehrplanPLUS Bayern, Regelklasse R9 und M-Zug M9) | [`wirtschaft-mittelschule-9/`](wirtschaft-mittelschule-9/) | Built by Pages on merge | `zam-academy:wirtschaft-mittelschule-9` |
@@ -448,6 +449,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # History 10 Gymnasium: cd geschichte-gymnasium-10 (dev server on :5345)
 # Geschichte 11 Gymnasium: cd geschichte-gymnasium-11 (dev server on :5357)
 # Grade 12 History: cd geschichte-gymnasium-12 (dev server on :5379)
+# Grade 13 History: cd geschichte-gymnasium-13 (dev server on :5394)
 # Politik und Gesellschaft 8 Gymnasium: cd politik-gymnasium-8 (dev server on :5293)
 # Politik und Gesellschaft 9 Gymnasium: cd politik-gymnasium-9 (dev server on :5324)
 # Politik und Gesellschaft 10 Gymnasium: cd politik-gymnasium-10 (dev server on :5339)
