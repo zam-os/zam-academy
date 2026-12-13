@@ -1,0 +1,425 @@
+[
+  {
+    "id": "bb12-erkenntnisweg",
+    "lb": 1,
+    "title": "Hypothesen und belastbare Daten",
+    "tracks": {
+      "ABU": "1",
+      "GH": "1",
+      "S": "1"
+    },
+    "paragraphs": [
+      "Eine gute Fragestellung nennt Einfluss- und Messgröße. Die Hypothese sagt begründet voraus, was sich unter festgelegten Bedingungen beobachten lässt. In einem kontrollierten Vergleich änderst du einen Faktor; Zufallszuteilung und Wiederholungen begrenzen Verzerrungen.",
+      "Trage die unabhängige Variable auf der x-Achse und die Messgröße mit Einheit auf der y-Achse ein. Zeige Einzelwerte oder Streuung. Bei unterschiedlichen Ausgangsbedingungen ist eine Differenz zunächst mehrdeutig. Eine Theorie verbindet viele geprüfte Befunde; auch gut gestützte Erklärungen haben einen Geltungsbereich.",
+      "Van Helmont beobachtete, dass eine Weide stark an Masse zunahm, während die Bodenmasse kaum sank. Aus der Bilanz allein folgt kein Nachweis dafür, dass die Masse ausschließlich aus Wasser stammt: Der Gasaustausch fehlte in seiner Bilanz.",
+      "Berufliche Beobachtungen liefern prüfbare Fragen. Eine Gärtnerei meldet zum Beispiel ungleiches Wachstum an zwei Standorten. Beleuchtung, Bewässerung und Boden können gemeinsam variieren. Halte den Befund fest und prüfe mögliche Einflüsse in getrennten Vergleichen."
+    ],
+    "sourceIds": [
+      "ABU",
+      "GH",
+      "S"
+    ],
+    "workshop": {
+      "kind": "classify",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu.",
+      "entries": [
+        {
+          "text": "Gleiche Ausgangsbedingungen für beide Gruppen festlegen.",
+          "target": 0,
+          "feedback": "Die Vergleichbarkeit entsteht vor der Messung."
+        },
+        {
+          "text": "Mittelwert und Streuung gemeinsam betrachten.",
+          "target": 1,
+          "feedback": "Der Mittelwert allein verbirgt Unterschiede innerhalb einer Gruppe."
+        },
+        {
+          "text": "Die Aussage auf die untersuchte Pflanzenart begrenzen.",
+          "target": 2,
+          "feedback": "Eine Übertragung auf andere Arten braucht zusätzliche Befunde."
+        }
+      ],
+      "title": "Prüfschritte",
+      "categories": [
+        "Planung",
+        "Auswertung",
+        "Geltungsgrenze"
+      ],
+      "conclusion": "Begründe die Hypothese, ändere gezielt einen Faktor und begrenze die Aussage auf das, was tatsächlich untersucht wurde."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Formuliere für den Lichtvergleich eine prüfbare Hypothese und nenne zwei konstant zu haltende Größen.",
+        "hints": [
+          "Was veränderst du?",
+          "Was könnte die Höhe ebenfalls beeinflussen?"
+        ],
+        "model": "Wenn gleichartige Keimlinge mehr Licht erhalten, sind sie unter den gewählten Bedingungen nach einer Woche im Mittel höher. Wasserangebot und Ausgangsgröße müssen vergleichbar sein.",
+        "criteria": [
+          "Messbare Vorhersage",
+          "Wasserangebot genannt",
+          "Ausgangsgröße oder geeignete weitere Störgröße genannt"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Klasse untersucht die Keimung bei zwei Temperaturen. Im warmen Ansatz liegen 20 Samen, im kühlen 5. Vergleiche 16 und 4 gekeimte Samen und verbessere das Design.",
+        "hints": [
+          "Berechne die Anteile.",
+          "Warum ist eine sehr kleine Gruppe problematisch?"
+        ],
+        "model": "Beide Ansätze erreichen 80 %. Die absoluten Zahlen spiegeln hier die Gruppengrößen wider. Gleich große, mehrfach angesetzte Gruppen mit zufällig zugeteilten Samen und gleicher Feuchte liefern einen aussagekräftigeren Vergleich.",
+        "criteria": [
+          "Anteile korrekt",
+          "Störquellen erläutert",
+          "Verbesserung begründet"
+        ]
+      }
+    },
+    "model": {
+      "states": [
+        {
+          "label": "Ausgangslage",
+          "readout": "Schematische Mittelwerte in cm. Weitere Gruppenmerkmale sind noch unbekannt.",
+          "bars": [
+            {
+              "label": "Hell",
+              "value": 12
+            },
+            {
+              "label": "Dunkel",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "label": "Kontrolliert",
+          "readout": "Gleiche Wassermenge und zufällige Zuteilung stützen die Zuordnung zum Licht.",
+          "bars": [
+            {
+              "label": "Hell",
+              "value": 12
+            },
+            {
+              "label": "Dunkel",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "label": "Störgröße",
+          "readout": "Die helle Gruppe bekam auch mehr Wasser. Beide Erklärungen sind möglich.",
+          "bars": [
+            {
+              "label": "Hell",
+              "value": 12
+            },
+            {
+              "label": "Dunkel",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "label": "Wiederholt",
+          "readout": "Die Wiederholungen schwanken, stimmen aber in der Richtung des Unterschieds überein.",
+          "bars": [
+            {
+              "label": "Gruppe hell 1",
+              "value": 12
+            },
+            {
+              "label": "Gruppe hell 2",
+              "value": 11
+            },
+            {
+              "label": "Gruppe dunkel 1",
+              "value": 8
+            },
+            {
+              "label": "Gruppe dunkel 2",
+              "value": 9
+            }
+          ]
+        }
+      ],
+      "title": "Modell der Vergleichsgruppen",
+      "prompt": "Achte auf Störgrößen und Streuung."
+    },
+    "intro": "Was verrät ein Unterschied zwischen zwei Gruppen wirklich?",
+    "example": "Zehn gleich behandelte Keimlinge pro Gruppe erhalten unterschiedlich viel Licht. Mittelwerte von 8 und 12 cm stützen eine Wirkung nur unter Berücksichtigung von Streuung, Ausgangsgröße und weiteren Bedingungen.",
+    "takeaway": "Begründe die Hypothese, ändere gezielt einen Faktor und begrenze die Aussage auf das, was tatsächlich untersucht wurde.",
+    "quiz": {
+      "question": "Welcher Vergleich prüft den Einfluss des Lichts auf das Wachstum?",
+      "answer": "Gleichartige Pflanzen unterscheiden sich gezielt nur im Lichtangebot.",
+      "wrong": [
+        "Die hellen Pflanzen bekommen zusätzlich mehr Wasser.",
+        "Eine einzelne helle Pflanze wird mehrmals gemessen."
+      ],
+      "explanation": "Bei gleich gehaltenen Störgrößen lässt sich ein systematischer Unterschied eher dem Licht zuordnen."
+    }
+  },
+  {
+    "id": "bb12-modelle-quellen",
+    "lb": 1,
+    "title": "Modelle, Quellen und begründete Urteile",
+    "tracks": {
+      "ABU": "1",
+      "GH": "1",
+      "S": "1"
+    },
+    "paragraphs": [
+      "Strukturmodelle zeigen Lage und Aufbau, Funktionsmodelle einen Mechanismus. Ein Flussdiagramm ordnet Schritte; ein Diagramm mit zwei Messreihen macht Unterschiede im Verlauf sichtbar. Prüfe, welche Merkmale absichtlich fehlen, etwa Bewegung im Zellmodell. Basiskonzepte verbinden Beispiele: Struktur und Funktion erklärt die Oberflächenvergrößerung, System die Wechselwirkung von Teilen, Entwicklung deren Wandel.",
+      "Gehe bei einer Quelle von der konkreten Behauptung zur Originalstudie zurück. Prüfe Fachkompetenz, Datum, Stichprobe, Messmethode, Vergleichsgruppe und mögliche Interessen. Ein populärwissenschaftlicher Bericht kann verständlich sein, ein Fachartikel zeigt meist mehr zur Datengrundlage.",
+      "Grundlagenforschung untersucht Mechanismen, angewandte Forschung prüft Lösungen. Für ein Urteil trennst du Befunde von Wertmaßstäben, beispielsweise Nutzen, Kosten, Naturschutz und faire Lastenverteilung. Stelle diese Kriterien ausdrücklich aus verschiedenen Perspektiven gegenüber."
+    ],
+    "sourceIds": [
+      "ABU",
+      "GH",
+      "S"
+    ],
+    "workshop": {
+      "kind": "classify",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu.",
+      "entries": [
+        {
+          "text": "Auf einer Untersuchungsfläche wurden zwölf Pflanzenarten gezählt.",
+          "target": 0,
+          "feedback": "Der Satz gibt eine konkrete Beobachtung wieder."
+        },
+        {
+          "text": "Zwei Messreihen teilen sich dieselbe Zeitachse.",
+          "target": 1,
+          "feedback": "Die Wahl erleichtert den direkten Vergleich."
+        },
+        {
+          "text": "Schutz seltener Arten soll bei der Entscheidung besonders schwer wiegen.",
+          "target": 2,
+          "feedback": "Die Priorität ist ein Wertmaßstab."
+        }
+      ],
+      "title": "Evidenz und Bewertung",
+      "categories": [
+        "Befund",
+        "Darstellung",
+        "Wertmaßstab"
+      ],
+      "conclusion": "Wähle Modell und Quelle nach der Frage; nenne Datengrundlage, Grenze und Wertmaßstab deines Urteils."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ordne Zellmodell, Liniendiagramm und Flussschema je einer geeigneten biologischen Frage zu.",
+        "hints": [
+          "Welche Darstellung zeigt räumliche Teile?",
+          "Welche zeigt Zeitverläufe?"
+        ],
+        "model": "Ein Zellmodell beantwortet, wo ein Organell liegt. Ein Liniendiagramm zeigt die Veränderung einer Messgröße über die Zeit. Ein Flussschema zeigt die Abfolge von Teilschritten.",
+        "criteria": [
+          "Räumlicher Zusammenhang",
+          "Zeitlicher Verlauf",
+          "Abfolge begründet"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Hersteller schreibt: Unser Blühmix verdoppelt die Artenvielfalt. Formuliere eine faire Überschrift für einen Vortrag, sobald du weißt: Es wurde nur eine angelegte Fläche vor und nach der Aussaat gezählt.",
+        "hints": [
+          "Was ist beobachtet?",
+          "Welcher Vergleich oder welche Information fehlt?"
+        ],
+        "model": "Auf der beobachteten Fläche stieg die Zahl erfasster Arten nach der Aussaat. Ob der Mix die Ursache war, bleibt bei einer Fläche ohne Vergleich offen. Für eine Bewertung brauche ich mehrere Flächen, vergleichbare Erfassungszeiten und transparente Angaben zum Sponsoring.",
+        "criteria": [
+          "Beobachtung und Ursache getrennt",
+          "Konkrete Designgrenze",
+          "Passende Quellenprüfung"
+        ]
+      }
+    },
+    "model": {
+      "states": [
+        {
+          "label": "Fragestellung",
+          "readout": "Die geeignete Form hängt von der Frage ab.",
+          "nodes": [
+            "Fragestellung",
+            "Darstellung",
+            "Begründung"
+          ]
+        },
+        {
+          "label": "Zellstruktur",
+          "readout": "Ein statisches Modell vereinfacht Lagebeziehungen und zeigt keine Dynamik.",
+          "nodes": [
+            "Schnittbild",
+            "Zellmodell",
+            "Lagebezug"
+          ]
+        },
+        {
+          "label": "Zeitverlauf",
+          "readout": "Eine gemeinsame Achse macht Verlauf und Streuung vergleichbar.",
+          "nodes": [
+            "Messzeit",
+            "Messwert",
+            "Zwei Reihen"
+          ]
+        },
+        {
+          "label": "Entscheidung",
+          "readout": "Ein begründetes Urteil legt offen, welche Werte die Entscheidung tragen.",
+          "nodes": [
+            "Befund",
+            "Kriterien",
+            "Abwägung"
+          ]
+        }
+      ],
+      "title": "Welche Darstellung hilft?",
+      "prompt": "Vergleiche, was die Darstellung hervorhebt."
+    },
+    "intro": "Wähle eine Darstellung, an der deine Begründung überprüfbar wird.",
+    "example": "Ein Bericht verspricht mehr Arten durch einen Blühstreifen. Für einen Kurzvortrag zeigst du Messdaten vergleichbarer Flächen und kennzeichnest Lebensräume, Zeiträume und die Grenzen der Stichprobe.",
+    "takeaway": "Wähle Modell und Quelle nach der Frage; nenne Datengrundlage, Grenze und Wertmaßstab deines Urteils.",
+    "quiz": {
+      "question": "Welche Darstellung eignet sich zum Vergleich zweier Messreihen über vier Zeitpunkte?",
+      "answer": "Ein Diagramm mit gemeinsamer Zeitachse und Legende.",
+      "wrong": [
+        "Ein einzelnes Foto ohne Datum.",
+        "Ein Flussdiagramm, das nur die Probenahme zeigt."
+      ],
+      "explanation": "Gemeinsame Skalierung und Legende machen zeitliche Unterschiede lesbar."
+    }
+  },
+  {
+    "id": "bb12-bildgebung",
+    "lb": 1,
+    "title": "Vom Organbild zum Zellmodell",
+    "tracks": {
+      "GH": "1",
+      "S": "1"
+    },
+    "paragraphs": [
+      "Lichtmikroskope können Zellen, Gewebe und größere Organellen abbilden. Bei Elektronenmikroskopen zeigt das TEM dünne Schnitte mit Innenstrukturen; das REM zeigt Oberflächen. Auflösung ist der kleinste Abstand, bei dem zwei Details getrennt erkennbar bleiben. Starkes Vergrößern bei gleicher Auflösung vergrößert auch die Unschärfe.",
+      "MRT-Schnittbilder und Ultraschallbilder zeigen Strukturen auf Organebene; der Bildkontrast entsteht unterschiedlich. Ein Signaldiagramm ist kein Schnittbild: Seine Achsen können etwa Messzeit und Signalstärke beschreiben.",
+      "Vergleiche immer Maßstab, Schnittrichtung und Präparation. Zellen bilden Gewebe, mehrere Gewebe ein Organ, Organe arbeiten im Organismus zusammen. Ein Modell ordnet diese Ebenen, ein Bild liefert einen begrenzten Befund."
+    ],
+    "sourceIds": [
+      "GH",
+      "S"
+    ],
+    "workshop": {
+      "kind": "classify",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu.",
+      "entries": [
+        {
+          "text": "Zellverband im gefärbten Gewebeschnitt überblicken.",
+          "target": 0,
+          "feedback": "Ein Gewebeschnitt ist im Lichtmikroskop auf Zellebene beurteilbar."
+        },
+        {
+          "text": "Membranen innerhalb eines Organells unterscheiden.",
+          "target": 1,
+          "feedback": "Ein TEM-Dünnschnitt zeigt den Innenaufbau."
+        },
+        {
+          "text": "Räumlichen Eindruck der Zelloberfläche gewinnen.",
+          "target": 2,
+          "feedback": "Das REM bildet die Oberfläche ab."
+        },
+        {
+          "text": "Die Lage eines Organs im Körper anhand eines Schnittbilds erklären.",
+          "target": 3,
+          "feedback": "Die Fragestellung betrifft den Körpermaßstab."
+        }
+      ],
+      "title": "Bildfrage und Verfahren",
+      "categories": [
+        "Lichtmikroskop",
+        "TEM",
+        "REM",
+        "Organbild"
+      ],
+      "conclusion": "Maßstab, Auflösung und Bildentstehung grenzen ein, was du aus einer Aufnahme schließen kannst."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre, weshalb ein größer gedrucktes unscharfes Bild zwei benachbarte Strukturen nicht plötzlich trennt.",
+        "hints": [
+          "Unterscheide Vergrößerung und Auflösung.",
+          "Welche Information fehlt im Original?"
+        ],
+        "model": "Beim Vergrößern wird das vorhandene Bild skaliert. Details unterhalb der Auflösungsgrenze sind bereits im Original verschmolzen und werden durch größeren Druck nicht getrennt.",
+        "criteria": [
+          "Begriffe unterschieden",
+          "Grenze des Originalbilds",
+          "Folge für den Ausdruck"
+        ]
+      },
+      "2": {
+        "prompt": "Du erhältst ein Organbild und einen TEM-Ausschnitt daraus. Erkläre, warum beides für die Frage hilfreich ist, wie ein Muskelorgan aufgebaut ist.",
+        "hints": [
+          "Welche Ebene zeigt welches Bild?",
+          "Welche Ebene fehlt zwischen den Aufnahmen?"
+        ],
+        "model": "Das Organbild zeigt Lage und Grenzen des Muskels, der TEM-Ausschnitt Feinstrukturen ausgewählter Zellen. Ein lichtmikroskopischer Gewebeschnitt verbindet die Maßstäbe und zeigt, wie die Zellen im Verband angeordnet sind.",
+        "criteria": [
+          "Organebene",
+          "Zellfeinstruktur",
+          "Gewebeschnitt als Verbindung"
+        ]
+      }
+    },
+    "model": {
+      "states": [
+        {
+          "label": "Übersicht",
+          "readout": "Je nach Maßstab wechseln die sichtbaren Strukturen.",
+          "nodes": [
+            "Körper",
+            "Gewebe",
+            "Zelle"
+          ]
+        },
+        {
+          "label": "Organ",
+          "readout": "Das Schnittbild zeigt Lage und Grenzen größerer Strukturen.",
+          "nodes": [
+            "MRT",
+            "Organschnitt",
+            "Gewebelagen"
+          ]
+        },
+        {
+          "label": "Gewebe",
+          "readout": "Gefärbte Präparate können Zelltypen im Verband sichtbar machen.",
+          "nodes": [
+            "Lichtmikroskop",
+            "Zellverband",
+            "Zellkerne"
+          ]
+        },
+        {
+          "label": "Organell",
+          "readout": "Eine zweidimensionale Ebene zeigt nur den angeschnittenen Teil.",
+          "nodes": [
+            "TEM",
+            "Dünnschnitt",
+            "Innenmembranen"
+          ]
+        }
+      ],
+      "title": "Zoom durch Organisationsebenen",
+      "prompt": "Wechsle die Perspektive und vergleiche die Aussagekraft."
+    },
+    "intro": "Wähle das Bildverfahren danach, auf welcher Ebene du eine Struktur untersuchen willst.",
+    "example": "Eine graue Struktur mit gefalteter Innenmembran im dünnen Schnitt passt zu einem Mitochondrium. Der Maßstab hilft bei der Zuordnung, und ein beschriftetes Schema erklärt die Oberflächenvergrößerung.",
+    "takeaway": "Maßstab, Auflösung und Bildentstehung grenzen ein, was du aus einer Aufnahme schließen kannst.",
+    "quiz": {
+      "question": "Welche Darstellung eignet sich für die gefaltete Innenmembran eines Mitochondriums?",
+      "answer": "Ein TEM-Dünnschnitt mit Maßstab.",
+      "wrong": [
+        "Eine MRT-Aufnahme des gesamten Organs.",
+        "Ein unspezifisches REM-Oberflächenbild des Gewebes."
+      ],
+      "explanation": "Im TEM lassen sich Innenstrukturen als Details eines dünnen Schnitts erkennen."
+    }
+  }
+]

@@ -1,0 +1,394 @@
+[
+  {
+    "id": "bb12-zelltypen",
+    "lb": 3,
+    "title": "Zelltypen, Organellen und Arbeitsteilung",
+    "tracks": {
+      "ABU": "4",
+      "GH": "2",
+      "S": "2"
+    },
+    "paragraphs": [
+      "Zellen tauschen Stoffe aus und ermöglichen Stoffwechsel, Wachstum und Reaktion auf Reize. Prokaryotische Zellen besitzen keinen membranumhüllten Zellkern; ihre DNA liegt überwiegend im Nucleoid. Membran und Ribosomen haben beide Zellgrundtypen. Eine Zellwand allein unterscheidet Bakterien und Pflanzenzellen nicht.",
+      "Eukaryotische Zellen gliedern Abläufe in Kompartimente. Mitochondrien und Chloroplasten haben Doppelmembranen; ER, Golgi-Apparat und Vakuole sind einfach membranumgeben. Ribosomen sind membranlos. Die Oberfläche einer Pflanzenzelle mit Wurzelhaar begünstigt Stoffaufnahme; Falten vergrößern die innere Membranfläche von Mitochondrien.",
+      "Spezialisierte Zellen bilden Gewebe, diese arbeiten in Organen zusammen. Ein rotes Blutkörperchen zeigt, dass einzelne differenzierte Zellen den typischen Zellkern verlieren können. Zur Einordnung zählt deshalb die Gesamtheit der Befunde."
+    ],
+    "sourceIds": [
+      "ABU",
+      "GH",
+      "S"
+    ],
+    "workshop": {
+      "kind": "classify",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu.",
+      "entries": [
+        {
+          "text": "Nucleoid und Ribosomen, aber kein Kernkompartiment.",
+          "target": 0,
+          "feedback": "Der Aufbau ist prokaryotisch."
+        },
+        {
+          "text": "Zellkern, große Zentralvakuole und Zellwand.",
+          "target": 1,
+          "feedback": "Diese Merkmalskombination passt zur Pflanzenzelle."
+        },
+        {
+          "text": "Zellkern und Mitochondrien, ohne Zellwand oder Chloroplasten.",
+          "target": 2,
+          "feedback": "Das Profil passt zur typischen Tierzelle."
+        }
+      ],
+      "title": "Zellprofile einordnen",
+      "categories": [
+        "Bakterienzelle",
+        "Pflanzenzelle",
+        "Tierzelle"
+      ],
+      "conclusion": "Verbinde Struktur, Kompartiment und Aufgabe; ordne Zellen über mehrere Merkmale zu."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Eine Probe zeigt Ribosomen, DNA und Zellmembran. Warum genügt das zur Einordnung noch nicht und welcher weitere Befund hilft?",
+        "hints": [
+          "Welche Strukturen sind beiden Grundtypen gemeinsam?",
+          "Was umgibt einen Zellkern?"
+        ],
+        "model": "Ribosomen, DNA und Membran kommen bei beiden Grundtypen vor. Ein membranumhüllter Zellkern spricht für eine eukaryotische Zelle; die DNA eines Prokaryoten liegt ohne Kernmembran im Nucleoid.",
+        "criteria": [
+          "Gemeinsamkeiten",
+          "Entscheidendes Merkmal",
+          "Prokaryotisches Gegenstück"
+        ]
+      },
+      "2": {
+        "prompt": "Übertrage das Prinzip Oberflächenvergrößerung von einem Wurzelhaar auf ein Mitochondrium und beschreibe den Unterschied der Aufgaben.",
+        "hints": [
+          "Welche Fläche wird jeweils größer?",
+          "Welche Vorgänge profitieren davon?"
+        ],
+        "model": "Das Wurzelhaar vergrößert die Kontaktfläche zum Boden für Wasser- und Mineralstoffaufnahme. Falten der inneren Mitochondrienmembran schaffen mehr Fläche für Atmungskette und ATP-Synthase. Beide vergrößern eine Funktionsfläche bei begrenztem Platz.",
+        "criteria": [
+          "Wurzelhaar erklärt",
+          "Mitochondrium erklärt",
+          "Gemeinsames Prinzip"
+        ]
+      }
+    },
+    "model": {
+      "states": [
+        {
+          "label": "Gemeinsam",
+          "readout": "Alle drei dargestellten Zelltypen besitzen diese Grundelemente.",
+          "nodes": [
+            "Zellgrenze",
+            "Zellplasma",
+            "Ribosomen"
+          ]
+        },
+        {
+          "label": "Bakterium",
+          "readout": "DNA liegt in einem Bereich ohne Kernmembran.",
+          "nodes": [
+            "Zellwand",
+            "Nucleoid",
+            "Ribosomen"
+          ]
+        },
+        {
+          "label": "Pflanze",
+          "readout": "Die Chloroplasten grüner Zellen betreiben Fotosynthese.",
+          "nodes": [
+            "Zellwand",
+            "Zellkern",
+            "Chloroplast"
+          ]
+        },
+        {
+          "label": "Tier",
+          "readout": "Die Zellgrenze hat bei typischen Tierzellen keine Zellwand.",
+          "nodes": [
+            "Zellmembran",
+            "Zellkern",
+            "Mitochondrium"
+          ]
+        }
+      ],
+      "title": "Bauplanvergleich",
+      "prompt": "Vergleiche Kern, Zellwand und spezialisierte Kompartimente."
+    },
+    "intro": "Erkenne Zelltypen anhand der Kombination ihrer Merkmale.",
+    "example": "Ein lichtmikroskopisches Pflanzenpräparat zeigt Zellwände und Chloroplasten. Eine farblose Zelle mit Zellwand kann dagegen etwa eine Pflanzenwurzelzelle sein; prüfe, ob ein Zellkern erkennbar ist.",
+    "takeaway": "Verbinde Struktur, Kompartiment und Aufgabe; ordne Zellen über mehrere Merkmale zu.",
+    "quiz": {
+      "question": "Welcher Befund spricht besonders deutlich für eine eukaryotische Zelle?",
+      "answer": "Ein membranumhüllter Zellkern.",
+      "wrong": [
+        "Eine Zellmembran.",
+        "Ribosomen im Zellinneren."
+      ],
+      "explanation": "Ein begrenztes Kernkompartiment unterscheidet typische eukaryotische von prokaryotischen Zellen."
+    }
+  },
+  {
+    "id": "bb12-mikroskopische-bilder",
+    "lb": 3,
+    "title": "Lichtmikroskopie und Bildmaßstab",
+    "tracks": {
+      "ABU": "4",
+      "GH": "2",
+      "S": "2"
+    },
+    "intro": "Unterscheide Mikroskoptypen und bestimme Zellgrößen aus einem Maßstabsbalken.",
+    "paragraphs": [
+      "Ein Lichtmikroskop nutzt sichtbares Licht und Glaslinsen. Damit lassen sich ganze Zellen und manche größere Strukturen beobachten. Ein Elektronenmikroskop nutzt einen Elektronenstrahl und kann deutlich feinere Details auflösen. Präparation, Schnittlage und Kontrast bestimmen, welche Strukturen sichtbar werden.",
+      "Vergrößerung und Auflösung beschreiben verschiedene Eigenschaften. Bei stärkerer Vergrößerung erscheint ein Objekt größer. Die Auflösung entscheidet, ob zwei nahe Punkte als zwei Punkte erkennbar bleiben. Eine digitale Vergrößerung des Bildes allein gewinnt keine Details hinzu.",
+      "Eine mikroskopische Aufnahme mit Maßstabsbalken bleibt auch nach dem Skalieren auswertbar. Teile die Bildlänge des Objekts durch die Bildlänge des Balkens und multipliziere mit der angegebenen tatsächlichen Balkenlänge. Die Beschriftung „µm“ steht für Mikrometer. Skizzen geben die wesentlichen Strukturen und den Maßstab an."
+    ],
+    "example": "Auf einem Ausdruck ist eine Zelle 36 mm breit, der Balken für 10 µm misst 12 mm. Die Zelle ist in Wirklichkeit 36 ÷ 12 · 10 µm = 30 µm breit.",
+    "takeaway": "Entscheidend sind die aufgelösten Strukturen und das Verhältnis zum Maßstabsbalken.",
+    "sourceIds": [
+      "ABU",
+      "GH",
+      "S"
+    ],
+    "quiz": {
+      "question": "Wodurch bleiben Größenvergleiche nach dem Drucken möglich?",
+      "answer": "Durch einen Maßstabsbalken, der beim Skalieren mitvergrößert wird.",
+      "wrong": [
+        "Durch beliebiges digitales Vergrößern.",
+        "Durch die Zellfarbe."
+      ],
+      "explanation": "Der Balken und das Objekt ändern im Ausdruck ihre Länge im selben Verhältnis."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Welche Abbildung passt?",
+      "instruction": "Ordne die Beobachtung einer sinnvollen Auswertung zu.",
+      "categories": [
+        "Lichtmikroskop",
+        "Elektronenmikroskop",
+        "Maßstabsrechnung"
+      ],
+      "entries": [
+        {
+          "text": "Übersicht über Zellgrenzen einer Pflanzenhaut.",
+          "target": 0,
+          "feedback": "Ein Lichtmikroskop zeigt den Zellverband."
+        },
+        {
+          "text": "Feine Membranfalten im Inneren eines Mitochondriums.",
+          "target": 1,
+          "feedback": "Dafür ist die höhere Auflösung einer elektronenmikroskopischen Aufnahme erforderlich."
+        },
+        {
+          "text": "Die Zelle ist fünf Balken breit, der Balken entspricht 2 µm.",
+          "target": 2,
+          "feedback": "Die Zelle ist 10 µm breit."
+        }
+      ],
+      "conclusion": "Die Aufnahmeart und der Maßstab liefern unterschiedliche Informationen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Eine Zelle misst im Bild 48 mm, der 20-µm-Balken 16 mm. Berechne die tatsächliche Zellbreite und schreibe den Rechenweg auf.",
+        "hints": [
+          "Bilde zuerst das Verhältnis der Bildlängen.",
+          "Multipliziere erst dann mit dem tatsächlichen Maßstab."
+        ],
+        "model": "48 mm ÷ 16 mm = 3. Die Zelle entspricht drei Maßstabsbalken und ist 3 · 20 µm = 60 µm breit.",
+        "criteria": [
+          "Bildlängen in ein Verhältnis gesetzt",
+          "Maßstabswert eingesetzt",
+          "60 µm mit Einheit angegeben"
+        ]
+      },
+      "2": {
+        "prompt": "Zwei Bilder zeigen gleich groß gezeichnete Strukturen. Bild P zeigt 3 Balken zu je 20 µm, Bild Q 4 Balken zu je 2 µm. Berechne beide Längen und begründe, warum eine feine Membran im Bild Q allein keinen Beweis für den Zelltyp liefert.",
+        "hints": [
+          "Berechne die Längen unabhängig voneinander.",
+          "Eine Membran kommt bei mehreren Zelltypen vor."
+        ],
+        "model": "P zeigt 3 · 20 µm = 60 µm, Q zeigt 4 · 2 µm = 8 µm. Die sichtbare Membran ist beiden Grundtypen gemeinsam. Für die Einordnung bräuchte ich zusätzliche Strukturen, etwa Hinweise auf einen membranumhüllten Zellkern.",
+        "criteria": [
+          "Beide tatsächlichen Längen berechnet",
+          "Gemeinsames Merkmal erkannt",
+          "Zusätzlichen Zellbefund genannt"
+        ]
+      }
+    },
+    "model": {
+      "title": "Maßstab und Auflösung vergleichen",
+      "prompt": "Lies den Maßstabsbalken und prüfe, welche Details die schematischen Ansichten zeigen.",
+      "states": [
+        {
+          "label": "Übersicht",
+          "readout": "Orientiere dich an der Zellgrenze und am Balken.",
+          "nodes": [
+            "Zellumriss",
+            "Maßstabsbalken",
+            "Bildlänge vergleichen"
+          ]
+        },
+        {
+          "label": "Lichtmikroskop",
+          "readout": "In dieser Ansicht liegen mehrere Zellen im Blickfeld.",
+          "nodes": [
+            "Zellverband",
+            "Zellgrenzen",
+            "Zellkern im Schema"
+          ]
+        },
+        {
+          "label": "Elektronenmikroskop",
+          "readout": "Mit höherer Auflösung werden Details im Zellinneren erkennbar.",
+          "nodes": [
+            "Ausschnitt",
+            "Membranen",
+            "Feine Binnenstruktur"
+          ]
+        },
+        {
+          "label": "Bild skaliert",
+          "readout": "Ein größerer Ausdruck verändert die Bildlängen, das Verhältnis bleibt gleich.",
+          "nodes": [
+            "Zelle und Balken größer",
+            "Verhältnis gleich",
+            "Keine neuen Details"
+          ]
+        }
+      ],
+      "illustration": "micrograph"
+    }
+  },
+  {
+    "id": "bb12-biomembran",
+    "lb": 3,
+    "title": "Biomembranen und Stofftransport",
+    "tracks": {
+      "ABU": "4",
+      "GH": "2",
+      "S": "2"
+    },
+    "intro": "Verfolge Wasser, Ionen und gelöste Stoffe durch verschiedene Wege über eine Biomembran.",
+    "paragraphs": [
+      "Phospholipide besitzen einen wasserliebenden Kopf und wassermeidende Schwänze. In wässriger Umgebung bilden sie eine Doppelschicht: Die Köpfe liegen zu den wässrigen Seiten hin, die Schwänze stehen einander innen gegenüber. Bewegliche Lipide und Proteine bilden das Flüssig-Mosaik-Modell.",
+      "Kleine ungeladene Moleküle wie Sauerstoff können durch die Doppelschicht diffundieren. Ionen nutzen passende Kanäle oder Transportproteine. Bei erleichterter Diffusion wandern Teilchen entlang ihres elektrochemischen Gradienten. Aktiver Transport kann Teilchen gegen diesen Gradienten bewegen und bezieht dafür Energie, beispielsweise aus ATP.",
+      "Osmose ist die Nettobewegung von Wasser durch eine selektiv durchlässige Membran. Bei gleich hohem Druck bewegt sich Wasser netto zur Seite mit der höheren Konzentration nicht frei passierender gelöster Stoffe. Getrennte Reaktionsräume in Zellen können ihren pH-Wert und ihre Stoffzusammensetzung unterschiedlich einstellen."
+    ],
+    "example": "Ein in konzentrierter Salzlösung liegendes Pflanzengewebe verliert Wasser. Wasser passiert die Zellmembran schneller als viele gelöste Teilchen, sodass sich der Zellinhalt zusammenzieht und der Turgor abnimmt.",
+    "takeaway": "Die Membran schafft getrennte Reaktionsräume. Stoffeigenschaften und Gradienten bestimmen den Transportweg.",
+    "sourceIds": [
+      "ABU",
+      "GH",
+      "S"
+    ],
+    "quiz": {
+      "question": "Welcher Transport kann einen Gradienten aufbauen?",
+      "answer": "Ein aktiver Transport mit Energiezufuhr.",
+      "wrong": [
+        "Eine freie Diffusion entlang des Gradienten.",
+        "Eine reine Vergrößerung der Membranfläche."
+      ],
+      "explanation": "Mit Energiezufuhr kann der Transport auch gegen einen elektrochemischen Gradienten erfolgen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Finde den Membranweg",
+      "instruction": "Ordne dem jeweiligen Stoff oder Prozess seinen Transportweg zu.",
+      "categories": [
+        "Einfache Diffusion",
+        "Kanalvermittelte Diffusion",
+        "Aktiver Transport"
+      ],
+      "entries": [
+        {
+          "text": "Sauerstoff gelangt in Richtung geringerer Konzentration durch die Lipidschicht.",
+          "target": 0,
+          "feedback": "Sauerstoff kann die Doppelschicht direkt passieren."
+        },
+        {
+          "text": "Ionen bewegen sich mithilfe einer selektiven Pore entlang ihres elektrochemischen Gradienten.",
+          "target": 1,
+          "feedback": "Der Kanal stellt einen passenden Durchgang bereit."
+        },
+        {
+          "text": "Eine Pumpe bringt Ionen unter ATP-Verbrauch gegen ihren Gradienten.",
+          "target": 2,
+          "feedback": "Der Energieeinsatz ermöglicht den Transport gegen den Gradienten."
+        }
+      ],
+      "conclusion": "Entscheide anhand von Richtung, Transportprotein und Energiequelle."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Innen befinden sich viele Natriumionen, außen weniger. Eine Pumpe transportiert weitere Natriumionen nach innen, obwohl das einem vorgegebenen elektrochemischen Gefälle widerspricht. Bestimme den Transporttyp und nenne eine mögliche Energiequelle.",
+        "hints": [
+          "Achte auf die ausdrücklich vorgegebene Richtung.",
+          "Nenne den Energieträger der Zelle."
+        ],
+        "model": "Es handelt sich um aktiven Transport, weil die Ionen gegen ihr elektrochemisches Gefälle bewegt werden. Die Pumpe kann dafür Energie aus der Spaltung von ATP verwenden.",
+        "criteria": [
+          "Aktiven Transport benannt",
+          "Richtung am Gefälle erklärt",
+          "ATP als mögliche Energiequelle genannt"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Pflanzenstück wird in stark konzentrierter Zuckerlösung weich. In reinem Wasser wird es wieder fester. Erkläre beide Beobachtungen mit Osmose und Turgor.",
+        "hints": [
+          "Stelle dir Zucker als für das Modell nicht frei durchlässig vor.",
+          "Verbinde die Richtung des Wasserstroms mit dem Innendruck."
+        ],
+        "model": "In konzentrierter Außenlösung verlässt Wasser netto die Zellen. Die Vakuolen werden kleiner und der Turgor sinkt. In reinem Wasser bewegt sich Wasser netto in die Zellen; der Druck des Zellinhalts gegen die Zellwand steigt und das Gewebe wird fester.",
+        "criteria": [
+          "Wasseraustritt begründet",
+          "Wassereintritt begründet",
+          "Turgor mit der Festigkeit verknüpft"
+        ]
+      }
+    },
+    "model": {
+      "title": "Eine Membran, drei Transportwege",
+      "prompt": "Verfolge im Schema den Pfeil am ausgewählten Membranweg.",
+      "states": [
+        {
+          "label": "Doppelschicht",
+          "readout": "Die polaren Köpfe zeigen jeweils in die wässrige Umgebung.",
+          "nodes": [
+            "Wasser",
+            "Lipiddoppelschicht",
+            "Wasser"
+          ]
+        },
+        {
+          "label": "Sauerstoff",
+          "readout": "Sauerstoff kann ohne Transportprotein diffundieren.",
+          "nodes": [
+            "Außen häufiger",
+            "Direkt durch die Schicht",
+            "Innen seltener"
+          ]
+        },
+        {
+          "label": "Ionenkanal",
+          "readout": "Der Kanal erleichtert den Transport entlang des Gefälles.",
+          "nodes": [
+            "Elektrochemisches Gefälle",
+            "Selektiver Kanal",
+            "Passive Bewegung"
+          ]
+        },
+        {
+          "label": "Pumpe",
+          "readout": "Die Pumpe kann einen Konzentrationsunterschied aufrechterhalten.",
+          "nodes": [
+            "Ionen",
+            "ATP",
+            "Transport gegen das Gefälle"
+          ]
+        }
+      ],
+      "illustration": "membrane"
+    }
+  }
+]
