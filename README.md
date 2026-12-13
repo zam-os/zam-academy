@@ -697,10 +697,11 @@ sustainability, AI, literature, film, music and media. The
 [coverage matrix](franzoesisch-gymnasium-12/coverage.json) checks all 240
 verbatim rows (84 gA, 96 eA, 60 late-starting; 216 expectations and 24 topic
 contents, `0` misses). Its
-[approved inventory](franzoesisch-gymnasium-12/replaces-de-by.json) maps eight
-F12/F13 legacy items as A 2 and C 6. The approved La-Haine and laïcité
-successors publish exactly two `replaces`; the six C histories, including the
-old F13 Francophonie cards, stay active without `retired_items`. See
+[approved inventory](franzoesisch-gymnasium-12/replaces-de-by.json) maps the
+four grade-12 legacy items as A 2 and C 2. The approved La-Haine and laïcité
+successors publish exactly two `replaces`; the two C histories stay active
+without `retired_items`. The old grade-13 Francophonie cell is mapped by
+Französisch 13 since 2026-12-13. See
 [curriculum and legacy record](docs/franzoesisch-gymnasium-12-coverage.md).
 
 The [Französisch 13 Gymnasium package](franzoesisch-gymnasium-13/) is the

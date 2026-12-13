@@ -168,9 +168,10 @@ describe("curriculum and legacy contracts", () => {
     expect(mapping.status).toBe("approved");
     expect(mapping.approved).toBe("2026-12-09");
     expect(mapping.source).toContain("Mapping freigegeben");
-    expect(mapping.rows).toHaveLength(8);
+    expect(mapping.rows).toHaveLength(4);
     expect(mapping.rows.filter((row) => row.category === "A")).toHaveLength(2);
-    expect(mapping.rows.filter((row) => row.category === "C")).toHaveLength(6);
+    expect(mapping.rows.filter((row) => row.category === "C")).toHaveLength(2);
+    expect(mapping.rows.some((row) => row.de_by_cell.includes("gymnasium-13"))).toBe(false);
     expect(mapping.rows.filter((row) => row.category === "A").map((row) => row.action)).toEqual([
       "replace",
       "replace",

@@ -52,9 +52,9 @@ assert.equal(mapping.status, "approved");
 assert.equal(mapping.approved, "2026-12-09");
 assert.match(mapping.source, /Mapping freigegeben/);
 assert.equal(cell.retired_items, undefined);
-assert.equal(mapping.rows.length, 8);
+assert.equal(mapping.rows.length, 4);
 assert.equal(mapping.rows.filter((row) => row.category === "A").length, 2);
-assert.equal(mapping.rows.filter((row) => row.category === "C").length, 6);
+assert.equal(mapping.rows.filter((row) => row.category === "C").length, 2);
 const itemSlugs = new Set(
   cell.atoms.flatMap((atom) => atom.practice_items.map((item) => item.slug)),
 );
@@ -90,4 +90,4 @@ for (const row of mapping.rows.filter((candidate) => candidate.category === "A")
 
 console.log("ok: 240 verbatim rows (216 expectations, 24 contents); 0 missing.");
 console.log("ok: gA, eA, spät-beginnend und F11-Nachbar-Snapshot match their hashes.");
-console.log("ok: 8 legacy items approved: 2 A transfers and 6 C active; no retired_items.");
+console.log("ok: 4 legacy items of the grade-12 cell approved: 2 A transfers and 2 C active; no retired_items. The grade-13 cell is mapped in franzoesisch-gymnasium-13.");

@@ -40,11 +40,12 @@ spät-beginnenden Plan sowie den F11-Nachbar-Snapshot bytegenau.
 alle 177 ULIDs sind in `tests/fixtures/public-contract.json` festgeschrieben.
 Jede Karte verlinkt ihre Lektion.
 
-`replaces-de-by.json` ist freigegeben (`"approved": "2026-12-09"`). Die acht
-alten F12/F13-Karten sind als **2 A / 6 C** dokumentiert. Die beiden A-Nachfolger
+`replaces-de-by.json` ist freigegeben (`"approved": "2026-12-09"`). Die vier
+alten F12-Karten sind als **2 A / 2 C** dokumentiert. Die beiden A-Nachfolger
 für das La-Haine-Leitmotiv und laïcité deklarieren je ein `replaces`;
-`cell.json` enthält kein `retired_items`. Die sechs C-Karten, darunter die
-F13-Francophonie-Karten, bleiben aktiv.
+`cell.json` enthält kein `retired_items`. Die beiden C-Karten bleiben aktiv.
+Die alte Zelle der Jahrgangsstufe 13 (Francophonie) führt seit dem
+13. Dezember 2026 Französisch 13.
 
 ## Lokal entwickeln
 

@@ -5,20 +5,13 @@
   "source_repository": "https://github.com/zam-os/zam",
   "source_commit": "215ee0dc470436bc38286b52fad5e5f8630db8d4",
   "source": "Thomas (@Josefczak) hat die Kartenzuordnung im Copilot-Chat zu zam-os/zam-academy#318 am 2026-12-09 ausdrücklich freigegeben: „Du darfst als Admin mergen. Mapping freigegeben.“",
-  "neighbouring_grade_review": "Thomas hat am 2026-12-09 die gesamte dargestellte Zuordnung einschließlich des A2/C6-Bestands freigegeben. Die vier F13-Francophonie-Karten bleiben als C aktiv; die Zuordnung betrachtet sie nicht als Historienübertragungen und legt keinen F13-Nachfolger fest.",
+  "neighbouring_grade_review": "Thomas hat am 2026-12-09 die damals dargestellte Zuordnung einschließlich des A2/C6-Bestands freigegeben. Die vier Karten der Zelle de-by:gymnasium-13-franzoesisch-francophonie-maghreb-quebec-ben-jelloun standen hier als C keep-active ohne Nachfolger. Am 2026-12-13 hat Thomas die Kartenübernahme für Französisch 13 freigegeben (zam-os/zam-academy#344); seitdem führt franzoesisch-gymnasium-13/replaces-de-by.json diese Zelle (J01 als A mit replaces auf fr13-francophonie-outre-mer-check, J02 bis J04 als C aktiv). Damit keine Karte in zwei Paketen steht, enthält diese Datei nur noch die Zelle der Jahrgangsstufe 12: A 2 / C 2.",
   "sources": [
     {
       "file": "tests/fixtures/de-by-gymnasium-12-franzoesisch-societe-banlieue-immigration-integration-kvt.json",
       "tile_id": "de-by:gymnasium-12-franzoesisch-societe-banlieue-immigration-integration",
       "version": "2026.08.1",
       "sha256": "cda884d9ebeed31d7bf06447c30ea54626834c6119cac15582aaee2c9336eb89",
-      "source_commit": "215ee0dc470436bc38286b52fad5e5f8630db8d4"
-    },
-    {
-      "file": "tests/fixtures/de-by-gymnasium-13-franzoesisch-francophonie-maghreb-quebec-ben-jelloun-kvt.json",
-      "tile_id": "de-by:gymnasium-13-franzoesisch-francophonie-maghreb-quebec-ben-jelloun",
-      "version": "2026.08.1",
-      "sha256": "87780b3a5c1d3f02e501e82e59bd0fd5712ca71faedb4bf9475c5a3ebff203e4",
       "source_commit": "215ee0dc470436bc38286b52fad5e5f8630db8d4"
     }
   ],
@@ -52,34 +45,6 @@
       "category": "C",
       "action": "keep-active",
       "reason": "Die gesamte Sammelkarte verbindet Recht, 1905er Gesetz, 2004er Schulgesetz, republikanischen Universalismus, Multikulturalismus und aktuelle Konflikte. Eine fachlich aktualisierte Antwort wäre kein identischer Whole-item-B-Nachfolger; die Historie bleibt aktiv."
-    },
-    {
-      "de_by_cell": "de-by:gymnasium-13-franzoesisch-francophonie-maghreb-quebec-ben-jelloun",
-      "de_by_id": "01K8GDC0000000000000000J01",
-      "category": "C",
-      "action": "keep-active",
-      "reason": "Négritude ist ein möglicher historischer Vertiefungsinhalt, aber der aktuelle F12-Plan nennt Bewegung, Namen oder diesen atomaren Begriffsabruf nicht ausdrücklich. Das Thema allein begründet keine identische Historienübertragung."
-    },
-    {
-      "de_by_cell": "de-by:gymnasium-13-franzoesisch-francophonie-maghreb-quebec-ben-jelloun",
-      "de_by_id": "01K8GDC0000000000000000J02",
-      "category": "C",
-      "action": "keep-active",
-      "reason": "Die B-Karte bündelt OIF-Zahlen, Maghreb, Subsahara-Afrika, Négritude und Québec samt zeitabhängigen Statistiken. F12 nennt Francophonie und Québec, aber die ganze alte Antwort würde fachliche und statistische Korrekturen benötigen; sie bleibt ungeteilt aktiv."
-    },
-    {
-      "de_by_cell": "de-by:gymnasium-13-franzoesisch-francophonie-maghreb-quebec-ben-jelloun",
-      "de_by_id": "01K8GDC0000000000000000J03",
-      "category": "C",
-      "action": "keep-active",
-      "reason": "Der Prix-Goncourt-Abruf zu Tahar Ben Jelloun ist im aktuellen F12-Plan nicht als verpflichtender Autor, Werk oder atomarer Lerninhalt festgelegt. Ein allgemeiner Literaturkurs ist kein identischer Nachfolger."
-    },
-    {
-      "de_by_cell": "de-by:gymnasium-13-franzoesisch-francophonie-maghreb-quebec-ben-jelloun",
-      "de_by_id": "01K8GDC0000000000000000J04",
-      "category": "C",
-      "action": "keep-active",
-      "reason": "Die lange Sammelkarte zu L'Enfant de sable, Patriarchat, Erzählpolyphonie und Interkulturalität behandelt ein nicht festgelegtes Werk. Ohne ganzen Werk- und Antwortnachfolger darf die Historie weder geteilt noch transferiert werden."
     }
   ]
 }
