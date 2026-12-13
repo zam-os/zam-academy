@@ -7,13 +7,11 @@ import { esc } from "../workshop";
 
 export const f1 = (n: number): string => (Math.round(n * 10) / 10).toString();
 
-/** Formats numbers with German decimal comma and true minus sign (U+2212). */
+/** Groups thousands with spaces and uses a decimal comma and a true minus sign. */
 export function fmtDe(value: number, decimals = 1): string {
-  const fixed = Number.isInteger(value) && decimals === 0
-    ? String(Math.round(value))
-    : value.toFixed(decimals);
-  const comma = fixed.replace(".", ",");
-  return comma.startsWith("-") ? `−${comma.slice(1)}` : comma;
+  const [whole, fraction] = value.toFixed(decimals).split(".");
+  const grouped = whole.replace(/^-/, "−").replace(/\B(?=(\d{3})+$)/g, " ");
+  return fraction ? `${grouped},${fraction}` : grouped;
 }
 
 /** A text label with a halo so it stays readable on maps and scenes. */

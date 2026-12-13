@@ -116,17 +116,25 @@ describe("Interactive models", () => {
     }
   });
 
+  it("groups thousands and only labels rounded reserve lifetimes as approximate", () => {
+    expect(LABS.regen.render({ x: 90, y: 60 })).toContain("Abfluss: 54 000 l");
+    expect(LABS.ladezeit.render({ x: 20, y: 8 })).toContain("1 200 kWh");
+    expect(LABS.vorrat.render({ x: 20, y: 20 })).toContain("ergibt 1 Jahr.");
+    expect(LABS.vorrat.render({ x: 125, y: 10 })).toContain("ergibt 12,5 Jahre.");
+    expect(LABS.vorrat.render({ x: 125, y: 6 })).toContain("ergibt rund 20,8 Jahre.");
+  });
+
   it("reconciles model balances with worked examples and boundary cases", () => {
     expect(LABS.klimavergleich.render({ rain: 44, temp: 22 })).toContain("am Schwellenwert");
     expect(LABS.mittelwert.render({x:90,y:20})).toContain("83 %");
     expect(LABS.reise.render({x:400,y:50})).toContain("Vor Ort: 300,00 €");
     expect(LABS.puffer.render({x:45,y:6})).toContain("Fehlmenge: 15");
     expect(LABS.last.render({x:70,y:30})).toContain("−20 MWh");
-    expect(LABS.vorrat.render({x:120,y:6})).toContain("20,0 Jahre");
+    expect(LABS.vorrat.render({x:120,y:6})).toContain("ergibt 20 Jahre.");
     expect(LABS.ladezeit.render({x:20,y:8})).toContain("150 kW");
     expect(LABS.saldo.render({x:-30,y:10})).toContain("−20");
     expect(LABS.stadt.render({x:-50,y:50})).toContain("<output>0</output>");
-    expect(LABS.szenario.render({x:130,y:10})).toContain("10500 Pers.");
+    expect(LABS.szenario.render({x:130,y:10})).toContain("10 500 Pers.");
     expect(LABS.regen.render({x:30,y:30})).toContain("9,00 m³");
   });
 });

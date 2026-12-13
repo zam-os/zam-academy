@@ -3,7 +3,7 @@
  *
  * Colour model:
  * 1. Base tokens (--bg, --surface, --ink, …) for light and both dark selectors.
- * 2. One accent per Lernbereich: [data-lb="1"]..[data-lb="7"] set --accent,
+ * 2. One accent per Lernbereich: [data-lb="1"]..[data-lb="5"] set --accent,
  *    --accent-soft and --stage-grad. Without [data-lb] the base teal applies.
  * 3. Figure tokens (--f-*) colour every map and drawing (block at the end).
  */
@@ -1016,12 +1016,6 @@ dialog::backdrop {
   --accent-soft: #ede5fc;
   --stage-grad: linear-gradient(135deg, #6a3bc4, #a8329c);
 }
-[data-lb="6"] {
-  --stage-hue: 144;
-  --accent: #1f7340;
-  --accent-soft: #dff2e5;
-  --stage-grad: linear-gradient(135deg, #1f7340, #4d8e28);
-}
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) [data-lb="1"] {
     --accent: #7fd6dc;
@@ -1048,11 +1042,6 @@ dialog::backdrop {
     --accent-soft: #2d2348;
     --stage-grad: linear-gradient(135deg, #4d2b91, #7a2672);
   }
-  :root:not([data-theme="light"]) [data-lb="6"] {
-    --accent: #8ee0a9;
-    --accent-soft: #183825;
-    --stage-grad: linear-gradient(135deg, #185a33, #3c7020);
-  }
 }
 :root[data-theme="dark"] [data-lb="1"] {
   --accent: #7fd6dc;
@@ -1078,11 +1067,6 @@ dialog::backdrop {
   --accent: #c9b2ff;
   --accent-soft: #2d2348;
   --stage-grad: linear-gradient(135deg, #4d2b91, #7a2672);
-}
-:root[data-theme="dark"] [data-lb="6"] {
-  --accent: #8ee0a9;
-  --accent-soft: #183825;
-  --stage-grad: linear-gradient(135deg, #185a33, #3c7020);
 }
 .stage {
   border-top: 5px solid var(--accent);
@@ -3324,21 +3308,6 @@ article[data-lb] .panel {
   :root:not([data-theme="light"]) .figure-svg .geo-reef-arc { stroke: #5eead4; }
 }
 
-[data-lb="7"] {
-  --accent: #21678b;
-  --accent-soft: #dceffa;
-  --stage-grad: #21678b;
-}
-:root[data-theme="dark"] [data-lb="7"] {
-  --accent: #8ed4ff;
-  --accent-soft: #172f49;
-}
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) [data-lb="7"] {
-    --accent: #8ed4ff;
-    --accent-soft: #172f49;
-  }
-}
 .track-chooser {
   display: flex;
   flex-wrap: wrap;

@@ -151,8 +151,14 @@ export const vorrat = experiment(
     ["Verdopple die 20 Jahre bei gleicher Reserve.", (x,y) => x===120 && y===3,120,3],
     ["Unterschreite trotz großer Reserve ab 150 Mio. t zehn Jahre.", (x,y) => x>=150 && x<10*y,160,20],
   ],
-  (x,y) => bars([{label:"Reichweite",value:x/y,max:100,unit:"Jahre"}]) +
-    readout(`${x} geteilt durch ${y} ergibt rund ${fmtDe(x/y)} Jahre.`),
+  (x, y) => {
+    const years = x / y;
+    const unit = years === 1 ? "Jahr" : "Jahre";
+    const value = fmtDe(years, Number.isInteger(years) ? 0 : 1);
+    const prefix = (10 * x) % y === 0 ? "" : "rund ";
+    return bars([{ label: "Reichweite", value: years, max: 100, unit }]) +
+      readout(`${x} geteilt durch ${y} ergibt ${prefix}${value} ${unit}.`);
+  },
 );
 
 export const last = experiment(
@@ -177,7 +183,7 @@ export const ladezeit = experiment(
     ["Überschreite mit zehn Bussen 500 kW.", (x,y) => x===10 && y===1,10,1],
     ["Nutze mit 30 Bussen genau 300 kW.", (x,y) => x===30 && y===6,30,6],
   ],
-  (x,y) => bars([{label:"Mittlere Leistung",value:60*x/y,max:1800,unit:"kW"}]) + readout(`Energiebedarf: ${60*x} kWh.`),
+  (x,y) => bars([{label:"Mittlere Leistung",value:60*x/y,max:1800,unit:"kW"}]) + readout(`Energiebedarf: ${fmtDe(60*x, 0)} kWh.`),
 );
 
 export const saldo = experiment(

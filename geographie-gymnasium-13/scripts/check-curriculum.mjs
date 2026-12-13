@@ -49,8 +49,9 @@ for (const track of ["gA", "eA"]) {
 
 const mapping = json("replaces-de-by.json");
 const cell = json("cell.json");
-assert.equal(mapping.status, "proposal-only");
-assert.equal(mapping.approved, null);
+assert.equal(mapping.status, "approved");
+assert.equal(mapping.approved, "2026-12-13");
+assert.ok(mapping.source?.includes("Freigabe für Kartenübernahmen erteilt."));
 assert.equal(cell.retired_items, undefined);
 assert.ok(cell.atoms.every((atom) => atom.practice_items.every((item) => item.replaces === undefined)));
 const inventoried = [];
