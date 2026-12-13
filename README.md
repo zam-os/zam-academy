@@ -465,7 +465,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Politik und Gesellschaft 12 Gymnasium: cd politik-gymnasium-12 (dev server on :5373)
 # Politik und Gesellschaft 13 Gymnasium: cd politik-gymnasium-13 (dev server on :5389)
 # Politik und Gesellschaft 12 Fachoberschule: cd politik-fos-12 (dev server on :5396)
-# Informatik 12 Fachoberschule: cd informatik-fos-12 (dev server on :5399)
+# Informatik 12 Fachoberschule: cd informatik-fos-12 (dev server on :5401)
 # Grade 9 Biology Gymnasium: cd biologie-gymnasium-9 (dev server on :5326)
 # Biologie 10 Gymnasium: cd biologie-gymnasium-10 (dev server on :5348)
 # Biologie 12 Gymnasium: cd biologie-gymnasium-12 (dev server on :5384)
