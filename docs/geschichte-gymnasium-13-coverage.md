@@ -62,3 +62,9 @@ with the existing Academy inventories. Each fixture hash matches its owner.
 FOS 11 already has approval for J01 and J03 from the last row. J02 and
 J04 remain active under that decision. The new package adds no second
 mapping, replacement or retirement.
+
+The Grade 11 synthesis on German unification also asks about Bismarck’s
+alliance system. The Grade 13 comparison of 1849 and 1871 covers only
+part of that task. Likewise, the new lessons on containment and Warsaw
+cover only parts of the old Grade 13 postwar and reunification prompts.
+Moving any of those histories would give credit for a different task.

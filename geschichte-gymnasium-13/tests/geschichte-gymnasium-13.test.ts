@@ -3,7 +3,6 @@ import cell from "../cell.json";
 import coverage from "../coverage.json";
 import { findLesson, lessonsForTrack, LESSONS, SOURCES, STAGES } from "../src/curriculum";
 import { GLOSSARY } from "../src/curriculum/glossary";
-import type { Track } from "../src/model/types";
 import { completion, freshProgress, isComplete, parseProgress, writingKey } from "../src/storage/progress";
 import { renderVisual } from "../src/visuals";
 import { canAcceptSelfAssessment, canReviewDraft, checkWorkshop, esc, initialOrder, moveEntry } from "../src/workshop";
@@ -151,12 +150,19 @@ describe("ZAM export", () => {
         } else expect(item.sample_solution?.length).toBeGreaterThan(80);
       }
       const bindings = atom.curricula.filter((entry) => entry.provider === "lehrplanplus-bayern");
-      expect(bindings.map((entry) => entry.track)).toEqual(lesson.advanced ? ["eA"] : ["gA", "eA"]);
-      for (const binding of bindings) {
-        expect(binding.grade).toBe(13);
-        expect(binding.subject).toBe("geschichte");
-        expect(binding.topic_code).toBe(`lb${lesson.lb}`);
-        expect(coverage.areas.some((area) => area.lb === lesson.lb && area.track === binding.track as Track)).toBe(true);
+      const areas = coverage.areas.filter((area) => coverage.rows.some((row) =>
+        row.track === area.track && row.lb === area.lb && row.lessons.includes(lesson.id),
+      ));
+      expect(bindings).toHaveLength(areas.length);
+      for (const area of areas) {
+        expect(bindings).toContainEqual(expect.objectContaining({
+          grade: 13,
+          school_type: "gymnasium",
+          subject: "geschichte",
+          track: area.track,
+          topic_code: `lb${area.lb}`,
+          topic_title: area.title,
+        }));
       }
     }
   });

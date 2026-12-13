@@ -129,7 +129,7 @@ export const POWERS = [
       "Drei Jahre nach Stalins Tod verteidigte die Führung weiterhin ihre Vormacht.",
     ],
     workshop: classify("Innenherrschaft und Außenwirkung", ["Innenpolitik der UdSSR", "Blockpolitik"], [
-      ["Zwang zur Kollektivierung sowjetischer Betriebe.", 0, "Der Staat griff in die Eigentumsordnung ein."],
+      ["Zwang zur Kollektivierung der sowjetischen Landwirtschaft.", 0, "Der Staat griff in die Eigentumsordnung ein."],
       ["Eingreifen in Ungarn.", 1, "Moskau begrenzte den Spielraum eines anderen Staates."],
       ["Verfolgung vermeintlicher Parteigegner in Moskau.", 0, "Terror sicherte persönliche Macht."],
       ["Bindung osteuropäischer Regierungen an Moskau.", 1, "Hier geht es um Hegemonie."]],
