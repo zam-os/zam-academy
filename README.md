@@ -102,6 +102,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Französisch 11 Fachoberschule (LehrplanPLUS Bayern, Grundkurs und Aufbaukurs F12/11; [coverage](docs/franzoesisch-fos-11-coverage.md)) | [`franzoesisch-fos-11/`](franzoesisch-fos-11/) | Built by Pages on merge | `zam-academy:franzoesisch-fos-11` |
 | Englisch 11 Fachoberschule (LehrplanPLUS Bayern, gültig ab Schuljahr 2017/18; [coverage](docs/englisch-fos-11-coverage.md)) | [`englisch-fos-11/`](englisch-fos-11/) | Built by Pages on merge | `zam-academy:englisch-fos-11` |
 | Englisch 12 Fachoberschule (LehrplanPLUS Bayern, gültig ab Schuljahr 2018/19; [coverage](docs/englisch-fos-12-coverage.md)) | [`englisch-fos-12/`](englisch-fos-12/) | Built by Pages on merge | `zam-academy:englisch-fos-12` |
+| Politik und Gesellschaft 12 Fachoberschule (LehrplanPLUS Bayern, all Ausbildungsrichtungen, Wahlthemen and Wahlmodule; [coverage](docs/politik-fos-12-coverage.md)) | [`politik-fos-12/`](politik-fos-12/) | Built by Pages on merge | `zam-academy:politik-fos-12` |
 | Physik 9 Realschule (LehrplanPLUS Bayern) | [`physik-realschule-9/`](physik-realschule-9/) | https://academy.zam-os.org/physik-realschule-9/ | `zam-academy:physik-realschule-9` |
 | Relationale Datenbanken und SQL (DE/EN, LehrplanPLUS IT 2.3.1/2.3.2) | [`sql/`](sql/) | https://academy.zam-os.org/sql/ | `zam-academy:sql` |
 | Englisch 5 Realschule (LehrplanPLUS Bayern, für alle Schülerinnen und Schüler) | [`englisch-realschule-5/`](englisch-realschule-5/) | https://academy.zam-os.org/englisch-realschule-5/ | `zam-academy:englisch-realschule-5` |
@@ -325,7 +326,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Grade 13 Computer Science — cd informatik-gymnasium-13 (dev server on :5387)
 # Physik 11 Fachoberschule: cd physik-fos-11 (dev server on :5353)
 # Grade 12 BOS Physics, cd physik-bos-12 (dev server on :5395)
-# Grade 12 BOS History, Politics and Society, cd gpug-bos-12 (dev server on :5396)
+# Grade 12 BOS History, Politics and Society, cd gpug-bos-12 (dev server on :5397)
 # Grade 12 Physics, Fachoberschule: cd physik-fos-12 (dev server on :5381)
 # Biologie 11 Fachoberschule: cd biologie-fos-11 (dev server on :5356)
 # Mathematik 11 Fachoberschule: cd mathematik-fos-11 (dev server on :5359)
@@ -460,6 +461,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Politik und Gesellschaft 11 Gymnasium: cd politik-gymnasium-11 (dev server on :5355)
 # Politik und Gesellschaft 12 Gymnasium: cd politik-gymnasium-12 (dev server on :5373)
 # Politik und Gesellschaft 13 Gymnasium: cd politik-gymnasium-13 (dev server on :5389)
+# Politik und Gesellschaft 12 Fachoberschule: cd politik-fos-12 (dev server on :5396)
 # Grade 9 Biology Gymnasium: cd biologie-gymnasium-9 (dev server on :5326)
 # Biologie 10 Gymnasium: cd biologie-gymnasium-10 (dev server on :5348)
 # Biologie 12 Gymnasium: cd biologie-gymnasium-12 (dev server on :5384)

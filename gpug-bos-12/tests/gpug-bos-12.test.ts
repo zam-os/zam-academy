@@ -194,6 +194,17 @@ describe("historical facts that reviews must not lose", () => {
     expect(text("deutungen-west-ost")).toContain("faschistischen Putschversuch");
   });
 
+  it("describes the Helsinki commitments consistently in the lesson and recall card", () => {
+    const lesson = findLesson("entspannungspolitik")!;
+    const atom = cell.atoms.find(({ slug }) => slug === "gpug12-entspannungspolitik")!;
+    const card = atom.practice_items.find(({ slug }) => slug.endsWith("-helsinki-kompromiss"))!;
+    for (const explanation of [lesson.paragraphs[1], lesson.quiz.explanation, card.concept, card.sample_solution]) {
+      expect(explanation).toContain("Unverletzlichkeit bestehender Grenzen");
+      expect(explanation).toContain("Menschenrechte");
+    }
+    expect(lesson.paragraphs[1]).toContain("friedliche Änderung im gegenseitigen Einvernehmen");
+  });
+
   it("names the criminal-law limit and the three test questions for revisionist theses", () => {
     const revision = text("revisionismus-pruefen");
     for (const term of ["Perspektivität", "Plausibilität", "Triftigkeit", "§ 130"]) expect(revision).toContain(term);

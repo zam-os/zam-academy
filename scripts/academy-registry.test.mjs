@@ -473,6 +473,7 @@ test("FOS and BOS place History and Politics under the correct standalone and co
   assert.equal(offer(11, "geschichte", "fos").pkg.app, "geschichte-fos-11");
   assert.equal(offer(12, "geschichte", "fos"), undefined);
   assert.equal(offer(12, "pug", "fos").combination, null);
+  assert.equal(offer(12, "pug", "fos").pkg.app, "politik-fos-12");
   const fosHistory12 = matrixRow(matrix(registry, "fos").nodes, "geschichte").children[12 - 3].children[0];
   assert.equal(fosHistory12.attrs.class, "na none");
   assert.match(fosHistory12.attrs["aria-label"], /Politik und Gesellschaft/);

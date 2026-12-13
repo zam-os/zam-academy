@@ -1,6 +1,6 @@
 import { classify, lesson, timeline } from "./helpers";
 
-/** Lernbereich 5: Der Umgang mit Diktaturen in Deutschland (ca. 14 Std.) */
+/** Lernbereich 5: Der Umgang mit Diktaturen in Deutschland (ca. 13 Std.) */
 export const DIKTATUREN = [
   lesson(5, {
     id: "ns-aufarbeitung-bundesrepublik",

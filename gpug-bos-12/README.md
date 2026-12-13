@@ -17,7 +17,7 @@ platform launchers. Source links open on request.
 
 ```sh
 npm ci
-npm run dev         # http://localhost:5396/gpug-bos-12/
+npm run dev         # http://localhost:5397/gpug-bos-12/
 npm run typecheck
 npm test
 npm run package:zip

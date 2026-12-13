@@ -1,6 +1,6 @@
 import { classify, lesson, timeline } from "./helpers";
 
-/** Lernbereich 2: Stehen wir am Beginn einer neuen Epoche? (ca. 8 Std.) */
+/** Lernbereich 2: Stehen wir am Beginn einer neuen Epoche? (ca. 6 Std.) */
 export const EPOCHE = [
   lesson(2, {
     id: "regionalgeschichte-fragen",

@@ -1,6 +1,6 @@
 import { classify, lesson, timeline } from "./helpers";
 
-/** Lernbereich 4: Deutsche Geschichte seit dem Ende des Zweiten Weltkriegs (ca. 20 Std.) */
+/** Lernbereich 4: Deutsche Geschichte seit dem Ende des Zweiten Weltkriegs (ca. 18 Std.) */
 export const DEUTSCHLAND = [
   lesson(4, {
     id: "doppelte-staatsgruendung",

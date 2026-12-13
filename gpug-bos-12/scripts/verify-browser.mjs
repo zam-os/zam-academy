@@ -171,7 +171,12 @@ async function checkPage(name, width) {
     width: document.documentElement.scrollWidth,
     text: document.querySelector("main").innerText,
   })`);
-  assert.ok(state.width <= width, `${name} overflow: ${state.width} > ${width}`);
+  if (state.width > width) {
+    const elements = await evaluate(`[...document.querySelectorAll("body *")]
+      .filter(el => el.getBoundingClientRect().right > document.documentElement.clientWidth + 1)
+      .map(el => el.className || el.tagName).slice(0, 8)`);
+    assert.fail(`${name} overflow: ${state.width} > ${width} (${elements.join(", ")})`);
+  }
   assert.doesNotMatch(state.text, /NaN|undefined|\[object Object\]/);
   if (process.env.BROWSER_QA_DIR && width === 1280 && /-(?:home|reference|un-sicherheitsrat-1|medien-2)$/.test(name)) {
     const height = await evaluate("document.documentElement.scrollHeight");
@@ -180,7 +185,7 @@ async function checkPage(name, width) {
 }
 const click = selector => evaluate(`document.querySelector(${JSON.stringify(selector)}).click()`);
 try {
-  for (const width of [1280, 390]) {
+  for (const width of [1280, 390, 320]) {
     await openTab(width, 900, width < 600);
     for (const theme of ["light", "dark"]) {
       await evaluate(`document.documentElement.dataset.theme = "${theme}"`);
@@ -238,7 +243,7 @@ try {
   assert.equal(await evaluate('document.querySelector("#draft").value'), "");
   assert.deepEqual(errors, [], "Browser JavaScript exceptions");
   assert.deepEqual(requests.filter(url => /^https?:/i.test(url)), []);
-  console.log(`${lessons.length * 8} lesson/level/theme/width cases, learning path, reference, Security Council model, progress and reset passed offline.`);
+  console.log(`${lessons.length * 12} lesson/level/theme/width cases, learning path, reference, Security Council model, progress and reset passed offline.`);
 } finally {
   for (const targetId of targets) await send("Target.closeTarget", { targetId }).catch(() => {});
   await send("Browser.close").catch(() => {});

@@ -7,7 +7,7 @@ export default defineConfig({
   base: "/gpug-bos-12/",
   plugins: [viteSingleFile()],
   server: {
-    port: 5396,
+    port: 5397,
     open: false,
   },
   build: {

@@ -1,6 +1,6 @@
 import { classify, lesson, timeline } from "./helpers";
 
-/** Lernbereich 3: Ideen und Ideologien des kurzen 20. Jahrhunderts im globalen Wettstreit (ca. 14 Std.) */
+/** Lernbereich 3: Ideen und Ideologien des kurzen 20. Jahrhunderts im globalen Wettstreit (ca. 13 Std.) */
 export const IDEOLOGIEN = [
   lesson(3, {
     id: "leitideen-usa",
@@ -192,7 +192,7 @@ export const IDEOLOGIEN = [
     intro: "Kann man mit einem Gegner verhandeln, dessen Ordnung man ablehnt?",
     paragraphs: [
       "Nach der Kubakrise suchten beide Supermächte Wege, das Risiko eines Atomkriegs zu verringern. 1963 kamen der heiße Draht und ein Vertrag über das Verbot von Atomtests in der Atmosphäre, im Weltraum und unter Wasser. 1972 unterzeichneten die USA und die UdSSR die ersten Abkommen zur Begrenzung strategischer Waffen, bekannt als SALT I. Entspannungspolitik bedeutete nicht Freundschaft, sondern geregeltes Nebeneinander auf Grundlage gegenseitiger Abschreckung.",
-      "Ein Höhepunkt war die Konferenz über Sicherheit und Zusammenarbeit in Europa, die KSZE. Am 1. August 1975 unterzeichneten 35 Staaten, darunter die USA, Kanada, die Sowjetunion und beide deutschen Staaten, die Schlussakte von Helsinki. Der Osten erhielt die Bestätigung der bestehenden Grenzen, der Westen die Zusage, Menschenrechte und Grundfreiheiten zu achten. Bürgerrechtsgruppen in Osteuropa beriefen sich später auf diese Zusage, etwa die Charta 77 in der Tschechoslowakei.",
+      "Ein Höhepunkt war die Konferenz über Sicherheit und Zusammenarbeit in Europa, die KSZE. Am 1. August 1975 unterzeichneten 35 Staaten, darunter die USA, Kanada, die Sowjetunion und beide deutschen Staaten, die Schlussakte von Helsinki. Die Teilnehmer bekräftigten die Unverletzlichkeit bestehender Grenzen. Eine friedliche Änderung im gegenseitigen Einvernehmen blieb möglich. Sie sagten außerdem zu, Menschenrechte und Grundfreiheiten zu achten. Bürgerrechtsgruppen in Osteuropa beriefen sich später auf diese Zusage, etwa die Charta 77 in der Tschechoslowakei.",
       "Die Entspannung hatte Grenzen. Ende der 1970er-Jahre stationierte die Sowjetunion neue Mittelstreckenraketen, die NATO antwortete 1979 mit dem Doppelbeschluss: Verhandlungen und notfalls eigene Raketen. Im selben Jahr marschierte die Sowjetunion in Afghanistan ein. Es folgte eine Phase neuer Aufrüstung, gegen die in der Bundesrepublik Hunderttausende demonstrierten. Erst 1987 vereinbarten Reagan und Gorbatschow im INF-Vertrag die Abschaffung aller landgestützten Mittelstreckenraketen.",
     ],
     takeaway: "Entspannungspolitik regelte das Nebeneinander der Blöcke durch Verträge wie SALT I und die KSZE-Schlussakte 1975. Sie scheiterte zeitweise an Aufrüstung und Afghanistan, ihre Menschenrechtszusagen wirkten aber langfristig.",
@@ -204,7 +204,7 @@ export const IDEOLOGIEN = [
         "Die Auflösung des Warschauer Pakts.",
         "Die sofortige Wiedervereinigung Deutschlands.",
       ],
-      "Der Osten bekam die Anerkennung der Grenzen, der Westen die Menschenrechtszusagen, auf die sich Oppositionelle später beriefen.",
+      "Die Schlussakte bestätigte die Unverletzlichkeit bestehender Grenzen und bekräftigte die Achtung der Menschenrechte. Oppositionelle beriefen sich später auf diese Zusagen.",
     ],
     workshop: classify(
       "Erfolg oder Rückschlag der Entspannung?",

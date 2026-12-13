@@ -99,7 +99,7 @@ export const SOURCES: Source[] = [
   ["bayern-wirtschaft", "Bayerisches Wirtschaftsministerium · Wirtschaft", "https://www.stmwi.bayern.de/wirtschaft/"],
   ["eu-verfahren", "Rat der EU · Das ordentliche Gesetzgebungsverfahren", "https://www.consilium.europa.eu/de/council-eu/decision-making/ordinary-legislative-procedure/"],
   ["un-abstimmung", "UN-Sicherheitsrat · Voting System", "https://main.un.org/securitycouncil/content/voting-system"],
-  ["un-veto-ukraine", "United Nations · Sicherheitsrat am 25. Februar 2022", "https://digitallibrary.un.org/record/3958806?v=pdf"],
+  ["un-veto-ukraine", "UN-Sicherheitsrat · Sitzungsprotokoll vom 25. Februar 2022", "https://docs.un.org/en/S/PV.8979"],
   ["un-ukraine", "UN-Generalversammlung · Aggression against Ukraine", "https://mandates.un.org/mandate/A/RES/ES-11/1"],
   ["msf-ukraine", "Ärzte ohne Grenzen · Ukraine", "https://www.aerzte-ohne-grenzen.de/unsere-arbeit/einsatzlaender/ukraine"],
   ["uba-hitze", "Umweltbundesamt · Hitze und Gesundheit", "https://www.umweltbundesamt.de/themen/gesundheit/umwelteinfluesse-auf-den-menschen/klimawandel-gesundheit/wirkungskomplex-hitze"],

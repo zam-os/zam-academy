@@ -40,5 +40,5 @@ The new cell declares no history transfers.
 
 The Academy atlas follows [FOBOSO Annex 1](https://www.gesetze-bayern.de/Content/Document/BayFOBOSO-ANL_1).
 FOS 11 has standalone History and FOS 12 has standalone Politics and Society.
-The atlas omits the FOS 12 History slot. FOS 13 and BOS 12–13 use a shared
+The atlas omits the FOS 12 History slot and lists the [FOS 12 Politics and Society package](../politik-fos-12/). FOS 13 and BOS 12–13 use a shared
 offer for each grade, reachable under both History and Politics and Society.
