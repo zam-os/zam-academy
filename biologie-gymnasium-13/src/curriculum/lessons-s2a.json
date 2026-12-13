@@ -28,7 +28,7 @@
         "Im Zellkern.",
         "Im synaptischen Spalt."
       ],
-      "explanation": "Am Initialsegment entscheidet die lokale Spannung darüber, ob das Axon ein Signal weiterleitet."
+      "explanation": "Am Initialsegment sitzen besonders viele spannungsgesteuerte Na⁺-Kanäle. Dort löst die Summe der eintreffenden Signale bei Erreichen der Schwelle eine sich selbst verstärkende Depolarisation aus."
     },
     "workshop": {
       "kind": "classify",
@@ -125,7 +125,7 @@
         "Er verläuft immer durch offene Poren.",
         "Er erfordert nur eine dünne Lipidschicht."
       ],
-      "explanation": "Die Richtung relativ zum elektrochemischen Gefälle unterscheidet passiven von energiegetriebenem Transport."
+      "explanation": "Der Transport eines Ions gegen die gemeinsame Wirkung von Konzentrationsgefälle und elektrischer Spannung kostet Energie. Eine offene Pore allein liefert diese Energie nicht."
     },
     "workshop": {
       "kind": "classify",
@@ -260,7 +260,7 @@
     },
     "tasks": {
       "1": {
-        "prompt": "Wie entsteht eine Spannung, obwohl die Lösungen auf beiden Seiten nahezu neutral sind? Nutze „Verteilung“ und „Leckkanal“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "prompt": "Wie entsteht eine Spannung, obwohl die Lösungen auf beiden Seiten nahezu neutral sind? Beschreibe zuerst, was du im Beispiel beobachtest. Erkläre es dann mit den Begriffen „Verteilung“ und „Leckkanal“.",
         "hints": [
           "Beginne mit „Verteilung“. Innen viel Kalium, außen viel Natrium",
           "Welche Rolle spielt „Spannung“ für deine Erklärung?"
@@ -358,7 +358,7 @@
     },
     "tasks": {
       "1": {
-        "prompt": "Warum kann ein zweiter Reiz direkt nach dem ersten wirkungslos bleiben? Nutze „Schwelle“ und „Gipfel“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "prompt": "Warum kann ein zweiter Reiz direkt nach dem ersten wirkungslos bleiben? Beschreibe zuerst, was du im Beispiel beobachtest. Erkläre es dann mit den Begriffen „Schwelle“ und „Gipfel“.",
         "hints": [
           "Beginne mit „Schwelle“. Na⁺-Einstrom öffnet weitere Kanäle",
           "Welche Rolle spielt „Nachpotential“ für deine Erklärung?"
@@ -418,7 +418,7 @@
         "Die Höhe jedes Impulses.",
         "Die absolute Refraktärzeit jedes Impulses."
       ],
-      "explanation": "Vergleiche Impulszahlen in gleich langen Zeitfenstern und unterscheide Frequenz von Gesamtdauer."
+      "explanation": "Ein stärkerer Dauerreiz kann die Membran nach jedem Impuls schneller wieder bis zur Schwelle bringen. Die Abstände werden kürzer, die Höhe der einzelnen Impulse bleibt annähernd gleich."
     },
     "workshop": {
       "kind": "classify",
@@ -456,7 +456,7 @@
     },
     "tasks": {
       "1": {
-        "prompt": "Weshalb sagt die Gesamtzahl der Impulse allein wenig über die Reizstärke aus? Nutze „Amplitude“ und „Frequenz“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "prompt": "Weshalb sagt die Gesamtzahl der Impulse allein wenig über die Reizstärke aus? Beschreibe zuerst, was du im Beispiel beobachtest. Erkläre es dann mit den Begriffen „Amplitude“ und „Frequenz“.",
         "hints": [
           "Beginne mit „Amplitude“. Höhe einer einzelnen Spitze",
           "Welche Rolle spielt „Dauer“ für deine Erklärung?"
@@ -516,7 +516,7 @@
         "In jeder Lage der Myelinhülle.",
         "Ausschließlich im Zellkörper."
       ],
-      "explanation": "Unter Myelin breitet sich Strom passiv aus, an den Schnürringen wird die Erregung aktiv erneuert."
+      "explanation": "In den Lücken der Myelinhülle sitzen viele spannungsgesteuerte Na⁺-Kanäle. Hier entsteht jeweils ein neues Aktionspotential. Unter der Hülle breitet sich die Spannung passiv aus."
     },
     "workshop": {
       "kind": "classify",
@@ -554,7 +554,7 @@
     },
     "tasks": {
       "1": {
-        "prompt": "Warum leiten auch dünne Fasern mit isolierten Abschnitten schnell? Nutze „Kontinuierlich“ und „Myelin“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "prompt": "Warum leiten auch dünne Fasern mit isolierten Abschnitten schnell? Beschreibe zuerst, was du im Beispiel beobachtest. Erkläre es dann mit den Begriffen „Kontinuierlich“ und „Myelin“.",
         "hints": [
           "Beginne mit „Kontinuierlich“. Jeder benachbarte Abschnitt wird aktiv",
           "Welche Rolle spielt „Schnürring“ für deine Erklärung?"
@@ -615,7 +615,7 @@
         "Der Abbau von Acetylcholin im Spalt.",
         "Ein Natriumausstrom aus dem Muskel."
       ],
-      "explanation": "An der chemischen Synapse verbinden Calcium und Transmitter das elektrische Signal mit der Antwort der Zielzelle."
+      "explanation": "Der Impuls öffnet Calciumkanäle im Endknöpfchen. Das einströmende Ca²⁺ bindet an Sensorproteine der Vesikel und löst so die Verschmelzung mit der Membran aus."
     },
     "workshop": {
       "kind": "classify",
@@ -653,7 +653,7 @@
     },
     "tasks": {
       "1": {
-        "prompt": "Wie kann eine elektrische Erregung den Spalt zur Muskelfaser überwinden? Nutze „Ca²⁺-Einstrom“ und „Exocytose“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "prompt": "Wie kann eine elektrische Erregung den Spalt zur Muskelfaser überwinden? Beschreibe zuerst, was du im Beispiel beobachtest. Erkläre es dann mit den Begriffen „Ca²⁺-Einstrom“ und „Exocytose“.",
         "hints": [
           "Beginne mit „Ca²⁺-Einstrom“. Ein zweifach geladenes Ion erreicht das Endknöpfchen von außen",
           "Welche Rolle spielt „Rezeptor“ für deine Erklärung?"
@@ -715,7 +715,7 @@
         "Ein isolierter Serotoninmangel ist bewiesen.",
         "Soziale Faktoren sind ausgeschlossen."
       ],
-      "explanation": "Die Wirkung einer Behandlung allein erklärt die Entstehung einer multifaktoriellen Erkrankung nicht."
+      "explanation": "Das Medikament verändert die Verfügbarkeit von Serotonin. Hilft es, kann dieser Signalweg an der Besserung beteiligt sein. Daraus lässt sich keine einzelne Ursache der Depression ableiten."
     },
     "workshop": {
       "kind": "classify",

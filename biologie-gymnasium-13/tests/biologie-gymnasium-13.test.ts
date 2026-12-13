@@ -200,6 +200,7 @@ describe("course contract", () => {
       expect(lesson.takeaway.length).toBeGreaterThan(35);
       expect(new Set([lesson.quiz.answer, ...lesson.quiz.wrong]).size).toBe(3);
       expect(lesson.quiz.explanation.length).toBeGreaterThan(25);
+      expect(lesson.quiz.explanation).not.toBe(lesson.takeaway);
       expect(lesson.tasks[1].prompt).not.toBe(lesson.tasks[2].prompt);
       expect(lesson.sourceIds).toContain(
         lesson.tracks.includes("gA") ? "lehrplan-ga" : "lehrplan-ea",
@@ -312,22 +313,32 @@ describe("ZAM cell", () => {
   });
 });
 
-describe("proposed legacy de-by mapping", () => {
+describe("approved legacy de-by mapping", () => {
   const legacy = [legacy0, legacy1, legacy2, legacy3];
   const oldIds = legacy.flatMap((tile) =>
     tile.atoms.flatMap((atom) => atom.practice_items.map((item) => item.id)),
   );
 
-  it("keeps all proposals inactive pending explicit approval", () => {
-    expect(mapping.status).toBe("proposal-only");
-    expect(mapping.approved).toBeNull();
+  it("transfers only the three approved histories to their named successors", () => {
+    expect(mapping.status).toBe("approved");
+    expect(mapping.approved).toBe("2026-12-13");
+    expect(mapping.source).toContain("Freigabe für die Altkarten-Zuordnungen erteilt.");
     expect(mapping.sources.map((source) => source.tile_id)).toEqual(
       legacy.map((tile) => tile.tile_id),
     );
-    expect(items.every((item) => !("replaces" in item))).toBe(true);
+    const pairs = items.flatMap((item) => (item.replaces ?? []).map((oldId) => [oldId, item.slug]));
+    expect(pairs.sort()).toEqual([
+      ["01K8GBG0000000000000000J01", "b13-impuls-kern"],
+      ["01K8GBH0000000000000000J03", "b13-atmung-kern"],
+      ["01K8GDE0000000000000000J03", "b13-vielfalt-kern"],
+    ]);
+    expect(pairs).toEqual(
+      mapping.rows
+        .filter((row) => row.category === "A")
+        .map((row) => [row.de_by_id, row.academy_slug])
+        .sort(),
+    );
     expect(cell).not.toHaveProperty("retired_items");
-    const proposed = mapping.rows.filter((row) => row.category === "A");
-    expect(new Set(proposed.map((row) => row.academy_slug)).size).toBe(proposed.length);
   });
 
   it("maps every old item exactly once and names existing successors", () => {
@@ -341,10 +352,22 @@ describe("proposed legacy de-by mapping", () => {
         expect(row.action).toBe("keep-active");
         expect(row.academy_slug).toBeNull();
       } else {
-        expect(row.action).toBe("propose-replace-after-approval");
+        expect(row.action).toBe("replace");
         expect(items.filter((item) => item.slug === row.academy_slug)).toHaveLength(1);
       }
     }
     expect(counts).toEqual({ A: 3, B: 0, C: 13 });
   });
+});
+
+it("accounts for both turns of the citric acid cycle in all carrier summaries", () => {
+  const lesson = findLesson("b13-abbau")!;
+  const balance = lesson.paragraphs[2];
+  expect(balance).toContain("Glykolyse und die oxidative Decarboxylierung je zwei NADH");
+  expect(balance).toContain(
+    "Zwei Umläufe des Citratzyklus liefern weitere sechs NADH und zwei FADH₂",
+  );
+  expect(balance).toContain("zehn NADH und zwei FADH₂");
+  expect(topics.find((t) => t.id === lesson.id)?.parts[3].detail).toBe(balance);
+  expect(lesson.workshop.entries.find((entry) => entry.target === 3)?.feedback).toContain(balance);
 });

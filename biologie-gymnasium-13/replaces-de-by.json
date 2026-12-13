@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "status": "proposal-only",
-  "approved": null,
-  "source": "Pending review by Thomas. No replacement or retirement is active in this cell.",
+  "status": "approved",
+  "approved": "2026-12-13",
+  "source": "Thomas approved the proposed mapping in the Codex chat for zam-os/zam-academy PR #343 on 2026-12-13: “Freigabe für die Altkarten-Zuordnungen erteilt.”",
   "source_repository": "https://github.com/zam-os/zam",
   "source_commit": "215ee0dc470436bc38286b52fad5e5f8630db8d4",
-  "neighbouring_grade_review": "B12 already owns the evolution and behaviour mappings. B11 owns the photosynthetic oxygen item. This inventory proposes successors only for items that those packages kept active.",
+  "neighbouring_grade_review": "B12 already owns the evolution and behaviour mappings. B11 owns the photosynthetic oxygen item. This inventory assigns successors only for items that those packages kept active.",
   "sources": [
     {
       "file": "tests/fixtures/de-by-gymnasium-13-biologie-evolutionsbiologie-synthetische-theorie-artbildung-hominisation-kvt.json",
@@ -92,7 +92,7 @@
       "de_by_id": "01K8GDE0000000000000000J03",
       "category": "A",
       "academy_slug": "b13-vielfalt-kern",
-      "action": "propose-replace-after-approval",
+      "action": "replace",
       "reason": "Both questions retrieve precisely the three levels of biodiversity, including variation within species."
     },
     {
@@ -108,7 +108,7 @@
       "de_by_id": "01K8GBG0000000000000000J01",
       "category": "A",
       "academy_slug": "b13-impuls-kern",
-      "action": "propose-replace-after-approval",
+      "action": "replace",
       "reason": "Both retrieve the rapid depolarization through opening of voltage-gated sodium channels and inward sodium flux."
     },
     {
@@ -156,7 +156,7 @@
       "de_by_id": "01K8GBH0000000000000000J03",
       "category": "A",
       "academy_slug": "b13-atmung-kern",
-      "action": "propose-replace-after-approval",
+      "action": "replace",
       "reason": "Both ask specifically for molecular oxygen as the final electron acceptor at mitochondrial complex IV."
     },
     {

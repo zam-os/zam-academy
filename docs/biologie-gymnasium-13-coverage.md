@@ -30,17 +30,19 @@ The resting potential illustration holds intracellular concentrations fixed and 
 
 ## Legacy ownership
 
-The [proposal](../biologie-gymnasium-13/replaces-de-by.json) inventories all 16 items from four byte-preserved ZAM fixtures. Grade 13 snapshots come from [215ee0d](https://github.com/zam-os/zam/tree/215ee0dc470436bc38286b52fad5e5f8630db8d4/tests/fixtures/curriculum). The historical Grade 11 snapshots use [ea825d1](https://github.com/zam-os/zam/tree/ea825d1c1147fcc5f37de5817c2d6a7c05e2f7ed/tests/fixtures/curriculum), as recorded per source. The existing [B11 mapping](../biologie-gymnasium-11/replaces-de-by.json) owns the source of photosynthetic oxygen. The [B12 mapping](../biologie-gymnasium-12/replaces-de-by.json) owns the disruptive selection, bipedalism and Hamilton rule transfers. Its Grade 12 genetics cells remain outside this package.
+The [approved mapping](../biologie-gymnasium-13/replaces-de-by.json) inventories all 16 items from four byte-preserved ZAM fixtures. Grade 13 snapshots come from [215ee0d](https://github.com/zam-os/zam/tree/215ee0dc470436bc38286b52fad5e5f8630db8d4/tests/fixtures/curriculum). The historical Grade 11 snapshots use [ea825d1](https://github.com/zam-os/zam/tree/ea825d1c1147fcc5f37de5817c2d6a7c05e2f7ed/tests/fixtures/curriculum), as recorded per source. The existing [B11 mapping](../biologie-gymnasium-11/replaces-de-by.json) owns the source of photosynthetic oxygen. The [B12 mapping](../biologie-gymnasium-12/replaces-de-by.json) owns the disruptive selection, bipedalism and Hamilton rule transfers. Its Grade 12 genetics cells remain outside this package.
 
-Only three previously unclaimed atomic retrievals are proposed for B13. Thomas needs to decide whether these belong here, including both older Grade 11 items.
+Thomas approved the three previously unclaimed retrievals on 13 December 2026 in the Codex chat for PR #343. Both historical Grade 11 items are included.
 
-| Old item | Retrieval | Candidate |
+| Old item | Retrieval | Successor |
 | --- | --- | --- |
 | GBG J01 | Sodium entry during depolarisation | `b13-impuls-kern` |
 | GBH J03 | Final acceptor at complex IV | `b13-atmung-kern` |
 | GDE J03 | Three levels of biodiversity | `b13-vielfalt-kern` |
 
-The inventory has 3 A, 0 B and 13 C rows. A C row means no action by this package and leaves any earlier transfer intact. Multi-part prompts and corrected concepts retain their existing handling. No card declares `replaces` and the cell has no `retired_items`. Resolve the proposal before bundling to avoid learners holding both sides of a later transfer.
+The inventory has 3 A, 0 B and 13 C rows. A C row means no action by this package and leaves any earlier transfer intact. Multi-part prompts and corrected concepts retain their existing handling. Only the three named successors declare `replaces`. Nothing is retired. The combined biodiversity task GDE J04 stays active because no single successor preserves that synthesis. The migration test covers first installation, upgrades, repeat installation, prior B11 and B12 transfers and collision rollback.
+
+The overall photosynthesis equation belongs to the lesson. The cards use plain language and chemical names or symbols without standalone equations.
 
 ## Reproduce the checks
 
@@ -52,4 +54,5 @@ From the repository root with the published CI version of zam-core available thr
 node --test scripts/*.test.mjs
 node scripts/package-version.mjs check origin/main
 node scripts/validate-cells.mjs biologie-gymnasium-13
+node biologie-gymnasium-13/scripts/validate-migration.mjs
 ```

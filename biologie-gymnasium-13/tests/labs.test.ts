@@ -37,6 +37,7 @@ it.each(Object.entries(LABS))(
       expect(graphic).toContain('class="lab-value-bar"');
       expect(graphic).not.toMatch(/NaN|undefined|Infinity/);
       expect(def.readout(state).length).toBeGreaterThan(20);
+      expect(def.readout(state)).not.toMatch(/NaN|undefined|Infinity/);
       def.goals(state).forEach((goal, index) => {
         if (goal.met) reachable.add(index);
       });
@@ -83,3 +84,20 @@ it("checks density dependence, recapture limits and cost accounting", () => {
   expect(LABS.wiederfang.readout({ m: 6 })).toContain("300 Tiere");
   expect(LABS.management.readout({ jahre: 10, hoch: "ja" })).toContain("−10.000 €");
 });
+
+it.each([
+  ["nein", "frei", "kein Transmitter freigesetzt", false, false],
+  ["nein", "blockiert", "kein Transmitter freigesetzt", false, false],
+  ["ja", "frei", "Zielmembran depolarisiert", true, true],
+  ["ja", "blockiert", "löst keine Antwort aus", true, false],
+] as const)(
+  "matches synaptic release and response for %s / %s",
+  (reiz, rezeptor, text, release, response) => {
+    const state = { reiz, rezeptor };
+    const drawing = LABS.synapse.draw(state);
+    expect(LABS.synapse.readout(state)).toContain(text);
+    expect(drawing.includes('class="free-transmitter"')).toBe(release);
+    const widths = [...drawing.matchAll(/class="lab-value-bar"[^>]*width="([0-9.]+)"/g)];
+    expect(widths.map((match) => Number(match[1]) > 0)).toEqual([release, response]);
+  },
+);

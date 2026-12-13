@@ -28,7 +28,7 @@
         "Aus den Wassermolekülen.",
         "Aus dem Sonnenlicht."
       ],
-      "explanation": "Photosynthese verknüpft die Oxidation von Wasser mit der Reduktion von Kohlenstoffdioxid."
+      "explanation": "Rubisco bindet den Kohlenstoff des CO₂ im Calvin-Zyklus. Aus den entstehenden Kohlenstoffgerüsten kann Glucose aufgebaut werden. Licht liefert dafür Energie, Wasser liefert Elektronen."
     },
     "workshop": {
       "kind": "classify",
@@ -125,7 +125,7 @@
         "Die Anzahl der Spaltöffnungen.",
         "Die Absorption eines isolierten Pigments allein."
       ],
-      "explanation": "Welcher Faktor die Rate begrenzt, hängt vom jeweiligen Angebot der übrigen Faktoren ab."
+      "explanation": "Für ein Wirkungsspektrum misst du zum Beispiel die Sauerstoffabgabe bei verschiedenen Wellenlängen und gleicher Photonenstromdichte. Wie viel Licht ein Pigment aufnimmt, zeigt dagegen sein Absorptionsspektrum."
     },
     "workshop": {
       "kind": "classify",
@@ -163,7 +163,7 @@
     },
     "tasks": {
       "1": {
-        "prompt": "Wann würde eine zusätzliche Lampe im Gewächshaus wenig bringen? Nutze „Intensität“ und „CO₂“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "prompt": "Wann würde eine zusätzliche Lampe im Gewächshaus wenig bringen? Beschreibe zuerst, was du im Beispiel beobachtest. Erkläre es dann mit den Begriffen „Intensität“ und „CO₂“.",
         "hints": [
           "Beginne mit „Intensität“. Mehr Photonen pro Zeit und Fläche",
           "Welche Rolle spielt „Temperatur“ für deine Erklärung?"
@@ -223,7 +223,7 @@
         "Das besonders gut vom Laufmittel mitgenommene.",
         "Immer das hellste Pigment."
       ],
-      "explanation": "Die Verteilung zwischen beweglicher und stationärer Phase entscheidet über die Wanderung."
+      "explanation": "Je länger ein Pigment an der stationären Phase haftet, desto weniger Zeit bleibt für die Mitnahme durch das Laufmittel. Deshalb legt es eine kürzere Strecke zurück."
     },
     "workshop": {
       "kind": "classify",
@@ -320,7 +320,7 @@
         "Frei im Stroma.",
         "In der Cuticula."
       ],
-      "explanation": "Vom Blatt bis zur Thylakoidmembran bestimmt die verfügbare Oberfläche den Stoffaustausch und den Lichtfang."
+      "explanation": "Die Photosysteme sind Proteinkomplexe mit Pigmenten, die in der Thylakoidmembran verankert sind. So sind sie direkt mit den Überträgern der Elektronentransportkette verbunden."
     },
     "workshop": {
       "kind": "classify",
@@ -417,7 +417,7 @@
         "Vom Stroma ins Lumen.",
         "Aus dem Zellkern ins Stroma."
       ],
-      "explanation": "Licht treibt den Elektronenfluss an, der Protonengradient treibt die ATP-Synthase an."
+      "explanation": "Durch Wasserspaltung und Elektronentransport sammeln sich Protonen im Lumen. Ihr Rückstrom ins Stroma liefert der ATP-Synthase die Energie zur ATP-Bildung."
     },
     "workshop": {
       "kind": "classify",
@@ -514,7 +514,7 @@
         "Sie spalten Wasser.",
         "Sie erzeugen den gesamten Sauerstoff."
       ],
-      "explanation": "Nur der Überschuss nach Regeneration des Akzeptors steht für den Nettoaufbau von Zucker bereit."
+      "explanation": "Fünf Triosephosphate enthalten zusammen 15 C-Atome. Daraus entstehen drei RuBP mit je fünf C-Atomen. Damit sind wieder drei Akzeptoren für die nächste CO₂-Fixierung verfügbar."
     },
     "workshop": {
       "kind": "classify",
@@ -552,7 +552,7 @@
     },
     "tasks": {
       "1": {
-        "prompt": "Warum verlassen nicht alle neu gebildeten C₃-Moleküle den Zyklus? Nutze „Fixierung“ und „Reduktion“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "prompt": "Warum verlassen nicht alle neu gebildeten C₃-Moleküle den Zyklus? Beschreibe zuerst, was du im Beispiel beobachtest. Erkläre es dann mit den Begriffen „Fixierung“ und „Reduktion“.",
         "hints": [
           "Beginne mit „Fixierung“. Rubisco bindet Kohlenstoffdioxid an RuBP",
           "Welche Rolle spielt „Regeneration“ für deine Erklärung?"
@@ -610,7 +610,7 @@
         "Den Weg der Lichtenergie.",
         "Alle Elektronen aus Wasser."
       ],
-      "explanation": "Die zeitliche Verteilung einer Markierung liefert Hinweise auf Stoffwege und muss mit weiteren Befunden geprüft werden."
+      "explanation": "Das markierte Kohlenstoffisotop bleibt auch nach dem Umbau eines Moleküls erkennbar. Sein Auftreten in verschiedenen Produkten verrät, wohin die markierten Atome gelangt sind."
     },
     "workshop": {
       "kind": "classify",
@@ -705,7 +705,7 @@
         "NADPH.",
         "Sauerstoff."
       ],
-      "explanation": "Der zyklische Elektronentransport um Photosystem I erhöht das ATP-Angebot relativ zu NADPH."
+      "explanation": "Die Elektronen kehren zum Photosystem I zurück. Auf dem Weg verstärken sie den Protonengradienten und ermöglichen so ATP-Bildung. Dabei entstehen weder zusätzliches NADPH noch Sauerstoff."
     },
     "workshop": {
       "kind": "classify",
@@ -800,7 +800,7 @@
         "Im Spaltöffnungsraum.",
         "Auf der Cuticula."
       ],
-      "explanation": "C₄-Pflanzen trennen Vorfixierung und Calvin-Zyklus räumlich und bezahlen die CO₂-Anreicherung mit Energie."
+      "explanation": "Eine C₄-Verbindung bringt den vorfixierten Kohlenstoff aus dem Mesophyll in die Bündelscheide. Dort wird CO₂ direkt am Ort der Rubisco freigesetzt."
     },
     "workshop": {
       "kind": "classify",
@@ -897,7 +897,7 @@
         "Ausschließlich mehr Licht.",
         "Fertige tierische Proteine."
       ],
-      "explanation": "Kohlenstoff aus der Assimilation kann in Reserven, Baustoffe oder den Energiestoffwechsel gelangen."
+      "explanation": "Jede Aminosäure enthält Stickstoff in ihrer Aminogruppe. Zucker enthält nur Kohlenstoff, Wasserstoff und Sauerstoff. Den fehlenden Stickstoff kann die Pflanze etwa aus Nitrat gewinnen."
     },
     "workshop": {
       "kind": "classify",
@@ -994,7 +994,7 @@
         "Rein nichtkompetitive Hemmung.",
         "Zerstörung der Proteinstruktur."
       ],
-      "explanation": "Entscheidend für die Unterscheidung der Hemmtypen ist die erreichbare Rate bei hohem Substratangebot."
+      "explanation": "Bei kompetitiver Hemmung konkurrieren Substrat und Hemmstoff um dasselbe aktive Zentrum. Bei hohem Substratangebot bindet dort häufiger das Substrat, sodass die Rate wieder nahe an das ungehemmte Maximum kommt."
     },
     "workshop": {
       "kind": "classify",
@@ -1032,7 +1032,7 @@
     },
     "tasks": {
       "1": {
-        "prompt": "Wie kann eine Zelle einen Stoffweg bei gefüllten Vorräten drosseln? Nutze „Spezifität“ und „Kompetitiv“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "prompt": "Wie kann eine Zelle einen Stoffweg bei gefüllten Vorräten drosseln? Beschreibe zuerst, was du im Beispiel beobachtest. Erkläre es dann mit den Begriffen „Spezifität“ und „Kompetitiv“.",
         "hints": [
           "Beginne mit „Spezifität“. Räumliche Auswahl des Substrats",
           "Welche Rolle spielt „Nichtkompetitiv“ für deine Erklärung?"
@@ -1090,7 +1090,7 @@
         "Dann entfällt jede Kontrolle.",
         "Am Anfang ist jedes Enzym gesättigt."
       ],
-      "explanation": "Eine aussagekräftige Versuchsreihe variiert gezielt einen Faktor und erfasst vergleichbare Anfangsraten."
+      "explanation": "Zu Beginn ist erst wenig Substrat verbraucht und wenig Produkt entstanden. Die gemessene Rate lässt sich deshalb gut der eingestellten Ausgangskonzentration zuordnen."
     },
     "workshop": {
       "kind": "classify",
@@ -1185,7 +1185,7 @@
         "Sie ersetzen die Lichtreaktion vollständig.",
         "Sie machen die Pflanze unabhängig von Kohlenstoff."
       ],
-      "explanation": "Sekundäre Pflanzenstoffe vermitteln häufig Wechselwirkungen zwischen Pflanzen und anderen Organismen."
+      "explanation": "Farbstoffe und Düfte prägen, welche Bestäuber eine Blüte besuchen. Häufigere Besuche geeigneter Bestäuber können den Fortpflanzungserfolg erhöhen."
     },
     "workshop": {
       "kind": "classify",
@@ -1282,7 +1282,7 @@
         "Sie liefert den gesamten molekularen Sauerstoff.",
         "Sie bildet direkt zusätzliches ATP."
       ],
-      "explanation": "Die Gärung hält die Glykolyse über die Regeneration von NAD⁺ in Gang."
+      "explanation": "Bei der Reduktion von Pyruvat zu Lactat gibt NADH Elektronen ab und wird wieder zu NAD⁺. Die Glykolyse braucht dieses NAD⁺, um weiter ATP liefern zu können."
     },
     "workshop": {
       "kind": "classify",
@@ -1320,7 +1320,7 @@
     },
     "tasks": {
       "1": {
-        "prompt": "Warum wird bei Gärung Zucker verbraucht, obwohl kein Sauerstoff nötig ist? Nutze „Glykolyse“ und „Regeneration“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "prompt": "Warum wird bei Gärung Zucker verbraucht, obwohl kein Sauerstoff nötig ist? Beschreibe zuerst, was du im Beispiel beobachtest. Erkläre es dann mit den Begriffen „Glykolyse“ und „Regeneration“.",
         "hints": [
           "Beginne mit „Glykolyse“. Netto zwei ATP aus einer Glucose",
           "Welche Rolle spielt „Lactat“ für deine Erklärung?"
@@ -1365,7 +1365,7 @@
     "paragraphs": [
       "Die Glykolyse spaltet eine Glucose in zwei C₃-Körper. Transportproteine bringen Pyruvat über die innere Mitochondrienmembran in die Matrix. Bei der oxidativen Decarboxylierung entsteht je Pyruvat ein CO₂ und ein NADH. Der verbleibende C₂-Rest bindet an Coenzym A.",
       "Acetyl-CoA liefert zwei C-Atome an einen C₄-Akzeptor. Über Citrat entstehen pro Umlauf netto zwei CO₂, drei NADH, ein FADH₂ und ein ATP-Äquivalent. Der Akzeptor wird regeneriert.",
-      "Mit Glykolyse und Eintritt entstehen pro Glucose zehn NADH und zwei FADH₂. Ihre Reoxidation in der Atmungskette liefert wieder NAD⁺ und FAD."
+      "Pro Glucose liefern die Glykolyse und die oxidative Decarboxylierung je zwei NADH. Zwei Umläufe des Citratzyklus liefern weitere sechs NADH und zwei FADH₂. Insgesamt entstehen zehn NADH und zwei FADH₂. Ihre Reoxidation in der Atmungskette liefert wieder NAD⁺ und FAD."
     ],
     "example": "Pro Glucose stammen zwei CO₂ aus der oxidativen Decarboxylierung und vier aus zwei Umläufen des Tricarbonsäurezyklus. Das ist eine Nettobilanz, keine Verfolgung einzelner Atome.",
     "takeaway": "Der schrittweise Abbau überträgt einen großen Teil der nutzbaren Energie zunächst auf Elektronenträger.",
@@ -1380,7 +1380,7 @@
         "Bei der Glykolyse.",
         "Erst an der ATP-Synthase."
       ],
-      "explanation": "Der schrittweise Abbau überträgt einen großen Teil der nutzbaren Energie zunächst auf Elektronenträger."
+      "explanation": "Nach der Glykolyse stecken alle sechs C-Atome noch in zwei Pyruvatmolekülen. Erst bei der oxidativen Decarboxylierung verliert jedes Pyruvat ein C-Atom als CO₂. Ein C₂-Rest bleibt zurück."
     },
     "workshop": {
       "kind": "classify",
@@ -1396,7 +1396,7 @@
         {
           "text": "Zehn NADH und zwei FADH₂ je Glucose",
           "target": 3,
-          "feedback": "Bilanz – Mit Glykolyse und Eintritt entstehen pro Glucose zehn NADH und zwei FADH₂. Ihre Reoxidation in der Atmungskette liefert wieder NAD⁺ und FAD."
+          "feedback": "Bilanz – Pro Glucose liefern die Glykolyse und die oxidative Decarboxylierung je zwei NADH. Zwei Umläufe des Citratzyklus liefern weitere sechs NADH und zwei FADH₂. Insgesamt entstehen zehn NADH und zwei FADH₂. Ihre Reoxidation in der Atmungskette liefert wieder NAD⁺ und FAD."
         },
         {
           "text": "Ort der Glykolyse",
@@ -1418,16 +1418,16 @@
     },
     "tasks": {
       "1": {
-        "prompt": "Wie werden aus einem C₆-Körper sechs einzelne Kohlenstoffdioxidmoleküle? Nutze „Cytosol“ und „Eintritt“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "prompt": "Verfolge sechs C-Atome in der Nettobilanz vom Cytosol bis zum Ende des Citratzyklus. Welche Schritte liefern wie viele CO₂, NADH und FADH₂ pro Glucose?",
         "hints": [
-          "Beginne mit „Cytosol“. Ort der Glykolyse",
-          "Welche Rolle spielt „Citratzyklus“ für deine Erklärung?"
+          "Wie viele Pyruvat entstehen bei der Glykolyse?",
+          "Rechne die Bilanz eines Zyklusumlaufs auf beide Acetylreste hoch."
         ],
-        "model": "Die Glykolyse spaltet eine Glucose in zwei C₃-Körper. Transportproteine bringen Pyruvat über die innere Mitochondrienmembran in die Matrix. Bei der oxidativen Decarboxylierung entsteht je Pyruvat ein CO₂ und ein NADH. Der verbleibende C₂-Rest bindet an Coenzym A. Pro Glucose stammen zwei CO₂ aus der oxidativen Decarboxylierung und vier aus zwei Umläufen des Tricarbonsäurezyklus. Das ist eine Nettobilanz, keine Verfolgung einzelner Atome. Der schrittweise Abbau überträgt einen großen Teil der nutzbaren Energie zunächst auf Elektronenträger.",
+        "model": "Im Cytosol entstehen aus einer Glucose zwei Pyruvat und zwei NADH. Alle sechs C-Atome bleiben zunächst erhalten. Die oxidative Decarboxylierung liefert zwei CO₂ und zwei NADH. Zwei Umläufe des Citratzyklus liefern vier CO₂, sechs NADH und zwei FADH₂. Insgesamt sind das sechs CO₂, zehn NADH und zwei FADH₂.",
         "criteria": [
-          "Cytosol fachlich eingeordnet",
-          "Eintritt im Zusammenhang erklärt",
-          "Beispiel mit der Leitfrage verknüpft"
+          "Glykolyse bilanziert",
+          "Oxidative Decarboxylierung von zwei Pyruvat berücksichtigt",
+          "Beide Zyklusumläufe und Gesamtsumme angegeben"
         ]
       },
       "2": {
@@ -1477,7 +1477,7 @@
         "Kohlenstoffdioxid.",
         "NAD⁺."
       ],
-      "explanation": "Die Elektronentransportkette koppelt eine Redoxreaktion über den Protonengradienten an die ATP-Synthese."
+      "explanation": "Am Komplex IV nimmt O₂ die Elektronen aus der Kette auf und reagiert mit Protonen zu Wasser. NAD⁺ entsteht bereits am Anfang der Kette durch Oxidation von NADH."
     },
     "workshop": {
       "kind": "classify",
@@ -1574,7 +1574,7 @@
         "Sie überspringt die gesamte Glykolyse.",
         "Sie verbraucht alle ATP an der Atmungskette."
       ],
-      "explanation": "Unterscheide die ATP-Ausbeute pro Substrat von der Geschwindigkeit der ATP-Bereitstellung."
+      "explanation": "Bei der Gärung wird Glucose nur teilweise oxidiert. Lactat oder Ethanol enthalten noch viel chemische Energie. Daher bleiben der Zelle nur die zwei Netto-ATP aus der Glykolyse."
     },
     "workshop": {
       "kind": "classify",
@@ -1669,7 +1669,7 @@
         "Sauerstoff nimmt nur ein Elektron auf.",
         "ATP-Synthase arbeitet dann rückwärts."
       ],
-      "explanation": "Der Einstiegsort in die Kette bestimmt die nutzbare Energiedifferenz und den Beitrag zum Gradienten."
+      "explanation": "Elektronen aus der Succinatoxidation umgehen Komplex I. Komplex II pumpt selbst keine Protonen. Pro Elektronenpaar gelangen deshalb weniger Protonen in den Intermembranraum und es entsteht weniger ATP."
     },
     "workshop": {
       "kind": "classify",
@@ -1802,7 +1802,7 @@
     },
     "tasks": {
       "1": {
-        "prompt": "Wie hängen Kettenlänge und ATP-Ausbeute einer Fettsäure zusammen? Nutze „β-Oxidation“ und „Endrunde“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "prompt": "Wie hängen Kettenlänge und ATP-Ausbeute einer Fettsäure zusammen? Beschreibe zuerst, was du im Beispiel beobachtest. Erkläre es dann mit den Begriffen „β-Oxidation“ und „Endrunde“.",
         "hints": [
           "Beginne mit „β-Oxidation“. Wiederholte Verkürzung um zwei C-Atome",
           "Welche Rolle spielt „Energiedichte“ für deine Erklärung?"

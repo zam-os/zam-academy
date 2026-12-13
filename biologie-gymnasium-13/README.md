@@ -32,4 +32,4 @@ node scripts/verify-browser.mjs
 
 Set `CHROME_BIN` to the Chrome executable outside macOS. Set `BROWSER_QA_DIR` to save screenshots. Extract `release/ZAM-Academy-Biologie-13-Gymnasium-offline.zip` and open the HTML file directly. External references open only on request.
 
-The [cell](cell.json) contains 55 atoms with two short checks and one synthesis each. The [mapping proposal](replaces-de-by.json) changes no review histories. See the [curriculum and legacy comparison](../docs/biologie-gymnasium-13-coverage.md).
+The [cell](cell.json) contains 55 atoms with two short checks and one synthesis each. The [approved mapping](replaces-de-by.json) transfers three histories on installation and leaves the other 13 items untouched. See the [curriculum and legacy comparison](../docs/biologie-gymnasium-13-coverage.md).

@@ -202,6 +202,29 @@ export const leitung = model(
   },
 );
 
+function synapticCleft(released: boolean, blocked: boolean) {
+  const receptors = [110, 215, 320]
+    .map(
+      (x) =>
+        `<g transform="translate(${x} 0)">
+      <circle cy="44" r="18" stroke="${P.blue}" stroke-width="3" fill="none"/>
+      <circle cy="44" r="7" fill="${P.amber}"/>
+      ${released ? `<circle class="free-transmitter" cy="87" r="7" fill="${P.amber}"/>` : ""}
+      <path d="M-14 112v26h28v-26" fill="none" stroke="${P.purple}" stroke-width="7"/>
+      ${blocked ? `<rect x="-10" y="106" width="20" height="22" rx="3" fill="${P.red}"/>` : ""}
+    </g>`,
+    )
+    .join("");
+  return (
+    tx(215, 15, "Endknöpfchen") +
+    path("40,22 40,68 390,68 390,22") +
+    path("40,126 390,126", P.teal) +
+    receptors +
+    tx(215, 166, blocked ? "Rezeptoren blockiert" : "Rezeptoren frei") +
+    tx(215, 190, released ? "Transmitter im Spalt" : "Kein Transmitter im Spalt")
+  );
+}
+
 export const synapse = model(
   "synapse",
   "Spalt und Zielzelle",
@@ -223,17 +246,18 @@ export const synapse = model(
     const r = s.reiz === "ja",
       b = s.rezeptor === "blockiert";
     return {
-      scene: pair("synapse", "gate", b ? "Bindungsstellen besetzt" : "Bindungsstellen verfügbar"),
+      scene: synapticCleft(r, b),
       bars: [
         ["Freisetzung", r ? 100 : 0, P.blue],
         ["Antwort", r && !b ? 100 : 0, P.teal],
       ],
       unit: "%",
-      message: b
-        ? "Rezeptoren blockiert. Auch freigesetzter Transmitter löst keine Antwort aus."
-        : r
-          ? "Transmitter bindet und die Zielmembran depolarisiert."
-          : "Ohne Impuls fehlt im Modell die Freisetzung.",
+      message: !r
+        ? "Ohne Impuls wird im Modell kein Transmitter freigesetzt. " +
+          (b ? "Die Rezeptoren sind blockiert." : "Die Rezeptoren sind frei.")
+        : b
+          ? "Rezeptoren blockiert. Der freigesetzte Transmitter löst keine Antwort aus."
+          : "Transmitter bindet und die Zielmembran depolarisiert.",
       reached: [r, b, b && !r],
     };
   },

@@ -26,7 +26,7 @@
         "Mehrere Synapsen wirken gleichzeitig.",
         "Zwei Aktionspotentiale verschmelzen zu einem höheren."
       ],
-      "explanation": "Lokale Potentiale können sich überlagern und gemeinsam die Auslöseschwelle erreichen oder verfehlen."
+      "explanation": "Trifft das nächste Signal derselben Synapse ein, bevor das vorherige Potential abgeklungen ist, überlagern sich beide. Beiträge verschiedener Synapsen summieren sich räumlich."
     },
     "workshop": {
       "kind": "classify",
@@ -64,7 +64,7 @@
     },
     "tasks": {
       "1": {
-        "prompt": "Wie können viele kleine Eingänge gemeinsam einen Impuls auslösen oder verhindern? Nutze „EPSP“ und „IPSP“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "prompt": "Wie können viele kleine Eingänge gemeinsam einen Impuls auslösen oder verhindern? Beschreibe zuerst, was du im Beispiel beobachtest. Erkläre es dann mit den Begriffen „EPSP“ und „IPSP“.",
         "hints": [
           "Beginne mit „EPSP“. Ein lokaler Beitrag bringt die Schwelle näher",
           "Welche Rolle spielt „Räumlich“ für deine Erklärung?"
@@ -122,7 +122,7 @@
         "Einzelne Impulse des Sehnervs.",
         "Den Blutdruck in der Aorta."
       ],
-      "explanation": "Die Wahl des Messverfahrens hängt davon ab, welches Gewebe das elektrische Signal erzeugt."
+      "explanation": "Elektroden auf der Haut erfassen Spannungsänderungen, die viele Herzmuskelzellen gemeinsam erzeugen. Der Blutdruck ist eine mechanische Größe und erfordert eine andere Messung."
     },
     "workshop": {
       "kind": "classify",
@@ -160,7 +160,7 @@
     },
     "tasks": {
       "1": {
-        "prompt": "Warum brauchst du zur Messung der Nervenleitgeschwindigkeit zwei Reizorte? Nutze „ENG“ und „Latenz“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "prompt": "Warum brauchst du zur Messung der Nervenleitgeschwindigkeit zwei Reizorte? Beschreibe zuerst, was du im Beispiel beobachtest. Erkläre es dann mit den Begriffen „ENG“ und „Latenz“.",
         "hints": [
           "Beginne mit „ENG“. Periphere Nervenfunktion prüfen",
           "Welche Rolle spielt „EKG“ für deine Erklärung?"
@@ -218,7 +218,7 @@
         "Ein einmalig stärkerer Reiz.",
         "Ein kürzerer Abstand zwischen zwei Impulsen."
       ],
-      "explanation": "Funktionelle Plastizität verändert die Signalwirkung, strukturelle Plastizität die Verschaltung."
+      "explanation": "Ein neuer Kontakt verändert die Verschaltung der Zellen. Ein stärkerer Reiz kann die Aktivität kurzfristig erhöhen, ohne dass ein neuer Kontakt entsteht."
     },
     "workshop": {
       "kind": "classify",
@@ -315,7 +315,7 @@
         "Mehr Isolation an allen Axonen.",
         "Fehlende Acetylcholinrezeptoren aller Muskeln."
       ],
-      "explanation": "Leitungsstörungen und veränderte Botenstoffwirkung können beide die Bewegung beeinträchtigen."
+      "explanation": "Gehen dopaminbildende Nervenzellen der Substantia nigra zugrunde, fehlt den Basalganglien ein Teil ihrer steuernden Signale. Dadurch kann es schwerer werden, Bewegungen einzuleiten."
     },
     "workshop": {
       "kind": "classify",
@@ -410,7 +410,7 @@
         "Adrenalin aus der Hypophyse.",
         "CRH aus dem Nebennierenmark."
       ],
-      "explanation": "Beide Stresswege verbinden Nervensignale mit Hormonen, unterscheiden sich aber in Weg und Zeitverlauf."
+      "explanation": "CRH aus dem Hypothalamus regt zunächst die Hypophyse an. Erst deren ACTH erreicht über das Blut die Nebennierenrinde und fördert dort die Cortisolabgabe."
     },
     "workshop": {
       "kind": "classify",
@@ -505,7 +505,7 @@
         "Die ACTH-Freisetzung steigt dauerhaft.",
         "Die Hypophyse produziert Cortisol."
       ],
-      "explanation": "Ein Endhormon kann seine eigene Bildung bremsen und zugleich einen zweiten Regelkreis beeinflussen."
+      "explanation": "Cortisol hemmt die Hypophyse direkt und senkt zusätzlich die CRH-Abgabe des Hypothalamus. Dadurch erhält die Nebennierenrinde weniger ACTH als Antrieb."
     },
     "workshop": {
       "kind": "classify",
@@ -600,7 +600,7 @@
         "Mehr cGMP öffnet Kationenkanäle.",
         "Das Stäbchen feuert größere Aktionspotentiale."
       ],
-      "explanation": "Im Stäbchen schließt Licht über eine Signalkaskade Kanäle und löst eine Hyperpolarisation aus."
+      "explanation": "Licht senkt die cGMP-Konzentration. Kationenkanäle schließen, das Stäbchen hyperpolarisiert und an seinem synaptischen Ende strömt weniger Calcium ein. Dadurch wird weniger Glutamat freigesetzt."
     },
     "workshop": {
       "kind": "classify",
@@ -695,7 +695,7 @@
         "Jedes Photon erzeugt ein bleibendes Bild.",
         "Die Pupille schließt zwischen den Pulsen."
       ],
-      "explanation": "Seheindrücke hängen vom zeitlichen Verlauf und der vorausgegangenen Reizung ab."
+      "explanation": "Die Antwort auf einen einzelnen Blitz klingt allmählich ab. Folgt der nächste Blitz schnell genug, verschmelzen die Antworten zu einem gleichmäßigen Eindruck."
     },
     "workshop": {
       "kind": "classify",

@@ -28,7 +28,7 @@
         "Wie viele Individuen insgesamt leben.",
         "Welche Art den höchsten Energieumsatz hat."
       ],
-      "explanation": "Vergleiche Lebensgemeinschaften mit gleichem Suchaufwand und dokumentiere die Umweltbedingungen."
+      "explanation": "Eine qualitative Liste dokumentiert die nachgewiesenen Arten. Für Aussagen über deren Häufigkeit müsstest du zusätzlich Individuen zählen oder ihre Dichte schätzen."
     },
     "workshop": {
       "kind": "classify",
@@ -125,7 +125,7 @@
         "CO₂-Fixierung.",
         "Wasseraufnahme."
       ],
-      "explanation": "Kohlenstoffatome können erneut eingebaut werden, nutzbare Energie muss laufend neu zugeführt werden."
+      "explanation": "Bei der Zellatmung werden organische Kohlenstoffverbindungen abgebaut. Die oxidative Decarboxylierung und der Citratzyklus setzen dabei CO₂ frei. Die Fixierung bindet es wieder."
     },
     "workshop": {
       "kind": "classify",
@@ -222,7 +222,7 @@
         "Die Fortpflanzungsrate ist maximal.",
         "Kein Individuum kann überleben."
       ],
-      "explanation": "Überleben allein genügt nicht für den dauerhaften Bestand einer sich selbst erhaltenden Population."
+      "explanation": "Im Pessimum liegt der Umweltfaktor nahe einer Toleranzgrenze. Einzelne Tiere oder Pflanzen können dort noch leben, aber zu wenig Nachwuchs für einen dauerhaften Bestand hervorbringen."
     },
     "workshop": {
       "kind": "classify",
@@ -260,7 +260,7 @@
     },
     "tasks": {
       "1": {
-        "prompt": "Warum kann ein Ort zum Überleben, aber nicht zur dauerhaften Besiedlung reichen? Nutze „Grenzen“ und „Optimum“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "prompt": "Warum kann ein Ort zum Überleben, aber nicht zur dauerhaften Besiedlung reichen? Beschreibe zuerst, was du im Beispiel beobachtest. Erkläre es dann mit den Begriffen „Grenzen“ und „Optimum“.",
         "hints": [
           "Beginne mit „Grenzen“. Äußerste noch ertragene Werte",
           "Welche Rolle spielt „Potenz“ für deine Erklärung?"
@@ -320,7 +320,7 @@
         "Eine Zecke saugt an einer Amsel.",
         "Eine Amsel frisst einen Wurm."
       ],
-      "explanation": "Koexistenz wird wahrscheinlicher, wenn Arten knappe Ressourcen unterschiedlich nutzen."
+      "explanation": "Die beiden Amseln gehören zur selben Art und beanspruchen dieselbe knappe Ressource. Bei Parasitismus und bei einer Räuber-Beute-Beziehung nutzt dagegen eine Art die andere."
     },
     "workshop": {
       "kind": "classify",
@@ -417,7 +417,7 @@
         "Genau an der Kapazität.",
         "Bei einem Bestand von null."
       ],
-      "explanation": "Dichteabhängige Rückkopplung bremst Wachstum, während Umweltänderungen die Kapazität verschieben können."
+      "explanation": "Bei kleinem Bestand gibt es wenige Individuen, die zum Zuwachs beitragen. Nahe der Kapazität begrenzen die Ressourcen den Zuwachs. Bei halber Kapazität ist das Produkt aus Bestand und freiem Kapazitätsanteil am größten."
     },
     "workshop": {
       "kind": "classify",
@@ -455,7 +455,7 @@
     },
     "tasks": {
       "1": {
-        "prompt": "Warum wächst ein Bestand bei hoher Dichte oft langsamer? Nutze „Wachstum“ und „Dichte“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "prompt": "Warum wächst ein Bestand bei hoher Dichte oft langsamer? Beschreibe zuerst, was du im Beispiel beobachtest. Erkläre es dann mit den Begriffen „Wachstum“ und „Dichte“.",
         "hints": [
           "Beginne mit „Wachstum“. Bei konstant positiver Pro-Kopf-Rate steigt der Bestand exponentiell",
           "Welche Rolle spielt „Kapazität“ für deine Erklärung?"
@@ -513,7 +513,7 @@
         "Der Bestand wird immer unterschätzt.",
         "Die Schätzung bleibt gleich."
       ],
-      "explanation": "Der Anteil erkennbar markierter Tiere in der zweiten Stichprobe entscheidet über die Bestandsschätzung."
+      "explanation": "Gehen Markierungen verloren, erscheinen zu wenige Tiere im zweiten Fang als bekannt. Das Modell deutet den kleinen Anteil als Hinweis darauf, dass sich die markierten Tiere auf einen größeren Bestand verteilen."
     },
     "workshop": {
       "kind": "classify",
@@ -551,7 +551,7 @@
     },
     "tasks": {
       "1": {
-        "prompt": "Wie lässt sich die Zahl nicht beobachteter Tiere abschätzen? Nutze „Stichprobe“ und „Markierung“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "prompt": "Wie lässt sich die Zahl nicht beobachteter Tiere abschätzen? Beschreibe zuerst, was du im Beispiel beobachtest. Erkläre es dann mit den Begriffen „Stichprobe“ und „Markierung“.",
         "hints": [
           "Beginne mit „Stichprobe“. Dichte aus mehreren gleich großen Flächen",
           "Welche Rolle spielt „Wiederfang“ für deine Erklärung?"
@@ -609,7 +609,7 @@
         "Nitrifikation.",
         "Stickstofffixierung."
       ],
-      "explanation": "Oxidationsbedingungen und mikrobielle Stoffwechselwege bestimmen die Verfügbarkeit gebundenen Stickstoffs."
+      "explanation": "Bei der Denitrifikation reduzieren Mikroorganismen Nitrat über Zwischenstufen bis zu N₂. Die Stickstofffixierung führt in die Gegenrichtung und bindet Luftstickstoff."
     },
     "workshop": {
       "kind": "classify",
@@ -704,7 +704,7 @@
         "Räuber wachsen ohne Beute unbegrenzt.",
         "Beide Arten haben immer dieselbe Geburtenrate."
       ],
-      "explanation": "Das Zweiermodell erklärt phasenversetzte Schwankungen unter stark vereinfachten Bedingungen."
+      "explanation": "Reichlich Beute verbessert zunächst die Nahrungsversorgung der Räuber. Bis mehr Jungtiere überleben und den Räuberbestand vergrößern, vergeht Zeit."
     },
     "workshop": {
       "kind": "classify",
@@ -899,7 +899,7 @@
         "Bereitstellende Leistung.",
         "Kulturelle Leistung."
       ],
-      "explanation": "Der Wert eines Ökosystems hängt auch von Leistungen ab, für die kein Marktpreis existiert."
+      "explanation": "Eine Aue speichert Wasser vorübergehend und dämpft so die Hochwasserspitze. Sie reguliert damit den Abfluss. Die Bereitstellung eines nutzbaren Guts wäre etwa die Holzernte."
     },
     "workshop": {
       "kind": "classify",
@@ -983,7 +983,7 @@
       "Renaturierung stellt Bedingungen wieder her. Prozessschutz erlaubt anschließend eigenständige Entwicklung, etwa natürliche Flussverlagerung. Manche Kulturlebensräume erfordern dagegen Pflege.",
       "Vergleiche Zielwerte mit wiederholten Beobachtungen und einer unbehandelten Fläche. Passe Maßnahmen an, falls die erhoffte Wirkung ausbleibt."
     ],
-    "example": "Im vereinfachten Zehnjahresmodell ohne Abzinsung kosten Maßnahmen 80 000 €, vermiedene Schäden betragen jährlich 9 000 €. Der Überschuss beträgt 10 000 € vor weiteren Folgen.",
+    "example": "Die Renaturierung kostet einmalig 60 000 €. Jährlich vermeidet sie 8 000 € Schäden, zugleich entgehen den Betrieben 2 000 € Ertrag. Nach zehn Jahren gleichen die jährlichen Vorteile von jeweils 6 000 € die Investition ohne Abzinsung genau aus.",
     "takeaway": "Ökosystemmanagement verbindet messbare Ziele und Abwägung mit wiederholter Kontrolle und Anpassung.",
     "sourceIds": [
       "lehrplan-ga",
@@ -996,7 +996,7 @@
         "Allein die Baukosten feststellen.",
         "Nur die erste Beobachtung berücksichtigen."
       ],
-      "explanation": "Ökosystemmanagement verbindet messbare Ziele und Abwägung mit wiederholter Kontrolle und Anpassung."
+      "explanation": "Erst wiederholte Messungen zeigen, ob die Veränderung anhält. Eine Referenzfläche hilft dir zu erkennen, ob etwa ein nasses Jahr auch ohne Maßnahme denselben Effekt gehabt hätte."
     },
     "workshop": {
       "kind": "classify",
@@ -1034,16 +1034,16 @@
     },
     "tasks": {
       "1": {
-        "prompt": "Wie erkennst du, ob eine wiederhergestellte Aue ihre Ziele erreicht? Nutze „Ausgangslage“ und „Abwägung“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "prompt": "Stelle im Modell den geringeren Ertragsverlust ein. Wann gleichen die Vorteile die Investition aus? Nenne zusätzlich ein ökologisches Ziel und erkläre, wie du es überprüfst.",
         "hints": [
-          "Beginne mit „Ausgangslage“. Referenzfläche vor dem Eingriff bestimmen",
-          "Welche Rolle spielt „Prozessschutz“ für deine Erklärung?"
+          "Ziehe den jährlichen Ertragsverlust von den vermiedenen Schäden ab.",
+          "Was würdest du vor und nach dem Eingriff auf beiden Flächen erheben?"
         ],
-        "model": "Vergleiche ein beeinträchtigtes Gebiet mit einer naturnahen Referenz. Vereinbare messbare Ziele etwa für den Wasserstand und das Vorkommen typischer Arten. Vergleiche Investitionen und entgangene Ernten mit vermiedenen Schäden über denselben Zeitraum. Monetarisierung macht einige Folgen vergleichbar, verdeckt aber leicht Eigenwert und Verteilung. Im vereinfachten Zehnjahresmodell ohne Abzinsung kosten Maßnahmen 80 000 €, vermiedene Schäden betragen jährlich 9 000 €. Der Überschuss beträgt 10 000 € vor weiteren Folgen. Ökosystemmanagement verbindet messbare Ziele und Abwägung mit wiederholter Kontrolle und Anpassung.",
+        "model": "Die Renaturierung kostet einmalig 60 000 €. Jährlich vermeidet sie 8 000 € Schäden, zugleich entgehen den Betrieben 2 000 € Ertrag. Nach zehn Jahren gleichen die jährlichen Vorteile von jeweils 6 000 € die Investition ohne Abzinsung genau aus. Als ökologisches Ziel wähle ich die Rückkehr typischer Auenarten. Ich vergleiche die Artenlisten vor und nach dem Eingriff über mehrere Jahre mit denen einer unbehandelten Fläche.",
         "criteria": [
-          "Ausgangslage fachlich eingeordnet",
-          "Abwägung im Zusammenhang erklärt",
-          "Beispiel mit der Leitfrage verknüpft"
+          "Jährlichen Vorteil ermittelt",
+          "Zeitpunkt des Ausgleichs begründet",
+          "Ökologisches Ziel und Vergleichsfläche genannt"
         ]
       },
       "2": {
@@ -1092,7 +1092,7 @@
         "Nur das Einkommen.",
         "Die lokale Artenzahl allein."
       ],
-      "explanation": "Der Fußabdruck bilanziert Flächenansprüche, ersetzt aber keine Bewertung von Artenverlust und Gerechtigkeit."
+      "explanation": "Der Fußabdruck beschreibt den Flächenbedarf, die Biokapazität das verfügbare Angebot. Nur in derselben Einheit und für denselben Zeitraum lässt sich feststellen, ob der Bedarf das Angebot übersteigt."
     },
     "workshop": {
       "kind": "classify",
@@ -1189,7 +1189,7 @@
         "Das Ticket kostet 20 € mehr.",
         "Die Gruppe umfasst 25 Personen."
       ],
-      "explanation": "Eine begründete Entscheidung macht sichtbar, wie überprüfte Folgen und persönliche Wertprioritäten zusammenwirken."
+      "explanation": "„Alle sollen mitfahren können“ formuliert ein Ziel und gewichtet Teilhabe. Ticketpreis und Gruppengröße beschreiben dagegen überprüfbare Tatsachen."
     },
     "workshop": {
       "kind": "classify",
@@ -1284,7 +1284,7 @@
         "Der Bestand enthält besonders alte Bäume.",
         "Die Atmung übersteigt die Bindung."
       ],
-      "explanation": "Wassertransport und Kohlenstoffbilanz verbinden Biome, die Folgen von Artenverlust hängen von funktionellen Rollen ab."
+      "explanation": "Für eine Senke zählt die Änderung des gespeicherten Kohlenstoffs über das Jahr. Ein alter Wald kann viel Kohlenstoff enthalten und trotzdem durch Atmung und Brände mehr abgeben als aufnehmen."
     },
     "workshop": {
       "kind": "classify",
@@ -1379,7 +1379,7 @@
         "Sie stammen immer von einem anderen Kontinent.",
         "Sie kommen nur in Häfen vor."
       ],
-      "explanation": "Für eine Fernwirkung brauchst du einen plausiblen Transportweg, eine Exposition und einen belegbaren Effekt."
+      "explanation": "Die Herkunft allein sagt wenig über die Folgen aus. Erst wenn die Ausbreitung einer gebietsfremden Art die biologische Vielfalt gefährdet, etwa durch Verdrängung heimischer Arten, spricht man hier von einer invasiven Art."
     },
     "workshop": {
       "kind": "classify",

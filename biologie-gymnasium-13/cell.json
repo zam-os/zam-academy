@@ -163,7 +163,7 @@
             "type": "binary_choice",
             "options": [
               "Die stärkere Lampe erwärmt zugleich das Wasser.",
-              "Die Messdauer bleibt gleich."
+              "Die Sprosse geben bei stärkerem Licht unterschiedlich viel Sauerstoff ab."
             ],
             "correct_index": 0
           }
@@ -736,7 +736,10 @@
               "K⁺ strömt durch Leckkanäle aus."
             ],
             "correct_index": 0
-          }
+          },
+          "replaces": [
+            "01K8GBG0000000000000000J01"
+          ]
         },
         {
           "id": "01M9NVG0JBB86627SF2022QW6B",
@@ -3077,7 +3080,10 @@
               "Kohlenstoffdioxid."
             ],
             "correct_index": 0
-          }
+          },
+          "replaces": [
+            "01K8GBH0000000000000000J03"
+          ]
         },
         {
           "id": "01M9NVG0JD5QSQEGXR59SWPW93",
@@ -4078,7 +4084,10 @@
               "Individuenzahl, Körpermasse und Flächengröße."
             ],
             "correct_index": 0
-          }
+          },
+          "replaces": [
+            "01K8GDE0000000000000000J03"
+          ]
         },
         {
           "id": "01M9NVG0JE8P9VHNA8WGQVJTAS",
