@@ -6,7 +6,7 @@ The package follows the regular Bavarian Grade 12 Biology curricula. The modular
 | --- | --- | ---: | ---: |
 | ABU | Scientific inquiry, foundations of evolution, ecology, cytology, genetics, microbiology, immunology, physiology | 36 | 69 |
 | GH | Scientific inquiry, cell biology, genetics, metabolism, evolution | 22 | 32 |
-| S | Scientific inquiry, cell biology, human genetics, humans as a factor in evolution | 17 | 28 |
+| S | Scientific inquiry, cell biology, human genetics, humans as a factor in evolution | 16 | 28 |
 
 The [coverage matrix](../biologie-bos-12/coverage.json) gives each competence its original wording, teaching area and hours, lesson anchors and evidence. It marks 27 competences as supported where learners work with simulations, schematic images or provided examples and complete the observation, investigation, research, presentation or discussion in class. Lessons shared across tracks count once toward the 41 distinct lessons.
 
@@ -21,4 +21,4 @@ The course uses the Grade 12 FOS app shell and relevant explanations. ABU adds l
 
 ## Legacy inventory and publication
 
-The ZAM legacy fixture paths and bundled cell registry include Biology cells for other school types. The inventory contained no `de-by` Biology cell for BOS Grade 12 or its adjacent grades. The BOS tile uses its own namespace with 41 atoms and 123 cards. Package version 0.0 records that teacher review is pending.
+The ZAM legacy fixture paths and bundled cell registry include Biology cells for other school types. The inventory contained no `de-by` Biology cell for BOS Grade 12 or its adjacent grades. The overlapping Grade 12 and 13 Gymnasium cells on molecular genetics, genetic engineering, evolution and behavioural ecology belong to their respective Academy Gymnasium packages. The BOS tile uses its own namespace with 41 atoms and 123 cards. Package version 0.0 records that teacher review is pending.

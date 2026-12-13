@@ -18,7 +18,7 @@ describe("Course content and ZAM contract", () => {
     for (const id of allIds) expect(id).toMatch(/^[0-7][0-9A-HJKMNP-TV-Z]{25}$/);
   });
 
-  it.each([["ABU", 36], ["GH", 22], ["S", 17]] as const)(
+  it.each([["ABU", 36], ["GH", 22], ["S", 16]] as const)(
     "offers every curriculum area in %s order with %i distinct lessons",
     (track, count) => {
       const lessons = lessonsFor(track);
@@ -31,6 +31,11 @@ describe("Course content and ZAM contract", () => {
       expect(lessons.every((lesson) => track in lesson.tracks)).toBe(true);
     },
   );
+
+  it("keeps enzyme kinetics in ABU and Gesundheit and omits the copied Grade 11 note", () => {
+    expect(findLesson("bb12-enzyme")?.tracks).toEqual({ ABU: "8.2", GH: "4" });
+    for (const lesson of LESSONS) expect(lesson.review ?? "").not.toContain("Biologie 11");
+  });
 
   it("maps every lesson and valid curriculum track to a curriculum row", () => {
     expect(coverage.rows).toHaveLength(129);
@@ -50,6 +55,12 @@ describe("Course content and ZAM contract", () => {
   });
 
   it.each(LESSONS)("provides explanation, two tasks and solvable practice: $id", (lesson) => {
+    const { tracks, ...learnerContent } = lesson;
+    const learnerText = JSON.stringify(learnerContent, (_, value: unknown) =>
+      typeof value === "number" ? null : value,
+    );
+    expect(learnerText).not.toMatch(/\d\.\d/);
+    expect(JSON.stringify(lesson.tasks)).not.toMatch(/(?<![\p{L}\d])-\s*\d/u);
     expect(lesson.paragraphs.length).toBeGreaterThanOrEqual(3);
     expect(lesson.example.length).toBeGreaterThan(30);
     expect(lesson.takeaway.length).toBeGreaterThan(20);

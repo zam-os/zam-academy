@@ -668,7 +668,7 @@
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 2,
-          "question": "Wohin zeigt der Pfeil zwischen Alge und Wasserfloh?",
+          "question": "In welche Richtung zeigt der Pfeil für den Energiefluss zwischen Alge und Wasserfloh?",
           "concept": "Von der Alge zum Wasserfloh.",
           "source_link": "https://academy.zam-os.org/biologie-bos-12/#lesson=bb12-see-stoffkreise",
           "fast_check": {
@@ -2043,16 +2043,6 @@
           "topic_code": "lb4",
           "topic_title": "Stoffwechsel",
           "exam_relevant": true
-        },
-        {
-          "provider": "lehrplanplus-bayern",
-          "school_type": "bos",
-          "grade": 12,
-          "subject": "biologie",
-          "track": "S",
-          "topic_code": "lb3",
-          "topic_title": "Genetik des Menschen",
-          "exam_relevant": true
         }
       ],
       "practice_items": [
@@ -2508,7 +2498,7 @@
             "type": "binary_choice",
             "options": [
               "Andere Einflussgrößen wie Temperatur und Kohlenstoffdioxid bleiben möglichst gleich.",
-              "Die beiden Ansätze haben zusätzlich verschieden große Blattflächen."
+              "Die Blattflächen dürfen sich unterscheiden."
             ],
             "correct_index": 0
           },
@@ -3062,14 +3052,14 @@
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 2,
-          "question": "Was ist ein Mosaikmerkmal-Befund bei einem Fossil?",
-          "concept": "Eine Kombination von Merkmalen, die verschiedene Entwicklungsstadien oder Gruppen vergleichen lässt.",
+          "question": "Welche Merkmale vereint eine fossile Mosaikform?",
+          "concept": "Merkmale, die für unterschiedliche Verwandtschaftsgruppen typisch sind.",
           "source_link": "https://academy.zam-os.org/biologie-bos-12/#lesson=bb12-stammesgeschichte",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Eine Kombination von Merkmalen, die verschiedene Entwicklungsstadien oder Gruppen vergleichen lässt.",
-              "Der Beweis, dass das Fossil zwingend der direkte Vorfahr aller späteren Linien war."
+              "Merkmale, die für unterschiedliche Verwandtschaftsgruppen typisch sind.",
+              "Nur Merkmale einer einzigen Verwandtschaftsgruppe in unterschiedlichen Wachstumsstadien."
             ],
             "correct_index": 0
           }

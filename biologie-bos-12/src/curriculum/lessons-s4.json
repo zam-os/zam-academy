@@ -118,7 +118,6 @@
       "title": "Dichtebanden im Gedankenmodell",
       "prompt": "Schalte zwischen den Vorhersagen des historischen Versuchs."
     },
-    "review": "In ABU: Vertiefung der Grundlagen aus Biologie 11.",
     "intro": "Lies ein DNA-Modell als räumliches und richtungsgebundenes Molekül.",
     "example": "Zu 5′–ATGC–3′ passt im Modell 3′–TACG–5′. Als Folge in 5′-Richtung geschrieben ergibt der Gegenstrang 5′–GCAT–3′.",
     "takeaway": "Komplementäre Paarung erhält die Information; Antiparallelität bestimmt die Orientierung.",
@@ -538,7 +537,6 @@
       "title": "Chromosomen zählen",
       "prompt": "Im Modell starten diploide Zellen jeweils mit vier Chromosomen."
     },
-    "review": "In ABU: Vertiefung der Grundlagen aus Biologie 11.",
     "intro": "Zähle Chromosomen am Centromer und unterscheide homologe Partner von Schwesterchromatiden.",
     "example": "Eine diploide Modellzelle mit 2n = 4 hat nach der S-Phase vier Zwei-Chromatid-Chromosomen. Nach Meiose I hat jede der beiden Zellen zwei Zwei-Chromatid-Chromosomen.",
     "takeaway": "Mitose erhält den Chromosomensatz, Meiose halbiert ihn durch die Trennung homologer Chromosomen.",
@@ -749,7 +747,7 @@
         ],
         "model": "Der dominante A-Phänotyp entsteht bei AA oder Aa mit P = 3/4. bb hat P = 1/4. Bei unabhängiger Verteilung beträgt die gemeinsame Wahrscheinlichkeit 3/16.",
         "criteria": [
-          "3/4 für A_",
+          "3/4 für den dominanten A-Phänotyp (AA oder Aa)",
           "1/4 für bb",
           "Produkt 3/16"
         ]

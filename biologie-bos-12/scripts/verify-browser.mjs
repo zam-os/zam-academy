@@ -12,6 +12,7 @@ if (process.env.BROWSER_QA_DIR) mkdirSync(output, { recursive: true });
 const lessons = Array.from({ length: 11 }, (_, index) =>
   JSON.parse(readFileSync(join(root, `src/curriculum/lessons-s${index + 1}.json`))),
 ).flat();
+const invalidRenderText = /\b(?:NaN|undefined|Infinity)\b/;
 const saveScreenshots = process.env.BROWSER_QA_DIR !== undefined;
 const profile = mkdtempSync(join(tmpdir(), "zam-bb12-browser-"));
 const chrome = spawn(
@@ -181,7 +182,7 @@ async function assertCourse(theme, width) {
   })`), { title: "Biologie 12", hero: true, stages: 11, lessons: lessons.length, overflows: false, theme });
   if (saveScreenshots) await screenshot(`home-${theme}-${width}`);
 
-  for (const [track, count] of Object.entries({ ABU: 36, GH: 22, S: 17 })) {
+  for (const [track, count] of Object.entries({ ABU: 36, GH: 22, S: 16 })) {
     const expected = lessons.filter((lesson) => track in lesson.tracks).map((lesson) => lesson.id).sort();
     await evaluate(`document.querySelector('[data-track="${track}"]').click()`);
     const visible = await evaluate(`[...document.querySelectorAll(".stages [data-open]")].map(b => b.dataset.open).sort()`);
@@ -208,7 +209,7 @@ async function assertCourse(theme, width) {
           buttons: main.querySelectorAll("[data-lab-case]").length,
           scene: main.querySelector("[data-lab-stage]").getBoundingClientRect().width > 150,
           answers: main.querySelectorAll(".quiz [data-choice]").length,
-          invalid: /\\b(?:NaN|undefined)\\b/.test(main.innerText),
+          invalid: ${invalidRenderText}.test(main.innerText),
           overflows: document.documentElement.scrollWidth > window.innerWidth + 1,
         };
       })()`);
@@ -237,6 +238,9 @@ async function assertCourse(theme, width) {
 }
 
 async function assertProgress() {
+  const fosKeys = ["biologie_fos12_theme", "biologie_fos12_track", "biologie_fos12_academy_progress_v1"];
+  await evaluate(`${JSON.stringify(fosKeys)}.forEach(key => localStorage.setItem(key, "FOS marker"))`);
+  await evaluate('document.querySelector("#theme").click()');
   const first = lessons[0];
   const anchor = `#lesson=${first.id}&level=1`;
   await route(anchor);
@@ -283,11 +287,21 @@ async function assertProgress() {
   await route(anchor);
   assert.equal(await evaluate('document.querySelector("#draft").value'), "");
   assert.equal(await evaluate('document.querySelector("#progress-label").textContent'), "0 / 22 Lektionen");
+  assert.deepEqual(
+    await evaluate(`${JSON.stringify(fosKeys)}.map(key => localStorage.getItem(key))`),
+    fosKeys.map(() => "FOS marker"),
+    "BOS theme, progress, track selection and reset preserve FOS storage",
+  );
 }
 
 try {
   for (const width of [1280, 390]) {
     await openTab(width, 1000, width === 390);
+    assert.deepEqual(
+      await evaluate(`["NaN", "undefined", "Infinity", "Zellatmung"].map(text => ${invalidRenderText}.test(text))`),
+      [true, true, true, false],
+      "Rendered text check in the browser",
+    );
     for (const theme of ["light", "dark"]) await assertCourse(theme, width);
   }
   await assertProgress();

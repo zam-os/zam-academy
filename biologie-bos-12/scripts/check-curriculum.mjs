@@ -38,6 +38,12 @@ function extract(html) {
   return areas;
 }
 
+const tracks = Object.keys(siteTrack).sort();
+assert.deepEqual(Object.keys(coverage.extract_sha256).sort(), tracks);
+for (const records of [coverage.areas, coverage.rows]) {
+  assert.deepEqual([...new Set(records.map(({ track }) => track))].sort(), tracks);
+}
+
 for (const [track, hash] of Object.entries(coverage.extract_sha256)) {
   const snapshot = gunzipSync(read(`tests/fixtures/${track.toLowerCase()}.json.gz`));
   assert.equal(sha256(snapshot), hash, `${track} extract hash`);
