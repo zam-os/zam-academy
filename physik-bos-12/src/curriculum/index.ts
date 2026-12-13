@@ -30,8 +30,15 @@ export const LESSONS = [
   ...induction,
 ] as Lesson[];
 export const CORE_LESSONS = LESSONS.filter((lesson) => !lesson.optional);
-export const findLesson = (id: string) =>
-  LESSONS.find((lesson) => lesson.id === id);
+// Keep stable objects for both path navigation and direct card links.
+const abuLessons = LESSONS.map((lesson): Lesson => {
+  if (!lesson.abu) return lesson;
+  return { ...lesson, ...lesson.abu, calculation: lesson.abu.calculation };
+});
+const scopedLessons = (track: Track) =>
+  track === "ABU" ? abuLessons : LESSONS;
+export const findLesson = (id: string, track: Track = "T") =>
+  scopedLessons(track).find((lesson) => lesson.id === id);
 export const stageById = (id: StageId) =>
   STAGES.find((stage) => stage.id === id)!;
 /** The stage of a lesson in one Ausbildungsrichtung, or nothing when it has none there. */
@@ -45,8 +52,12 @@ export const lessonsFor = (track: Track, extra = false) => {
   const order = new Map(
     TRACK_STAGES[track].map((entry, i) => [entry.stage, i]),
   );
-  return LESSONS.filter(
-    (lesson) =>
-      lesson.stages[track] !== undefined && (!lesson.optional || extra),
-  ).sort((a, b) => order.get(a.stages[track]!)! - order.get(b.stages[track]!)!);
+  return scopedLessons(track)
+    .filter(
+      (lesson) =>
+        lesson.stages[track] !== undefined && (!lesson.optional || extra),
+    )
+    .sort(
+      (a, b) => order.get(a.stages[track]!)! - order.get(b.stages[track]!)!,
+    );
 };

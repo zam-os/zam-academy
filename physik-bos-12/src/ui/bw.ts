@@ -780,7 +780,7 @@ export const bodies: Partial<Record<ModelKind, (v: Values) => string>> = {
           ["Ortsänderung erster zu letztem Bild", `${fmt(d.strecke, 3)} m`],
           ["Betrag der mittleren Geschwindigkeit", `${fmt(d.vMittel, 3)} m/s`],
           [
-            "Betrag der momentanen Geschwindigkeit",
+            "Näherung aus dem ersten Bildpaar",
             `${fmt(d.vMomentan[0] ?? 0, 3)} m/s`,
           ],
         ],
@@ -799,7 +799,7 @@ export const bodies: Partial<Record<ModelKind, (v: Values) => string>> = {
       note(
         d.gekruemmt
           ? "Auf der gekrümmten Bahn ist der Betrag der Geschwindigkeit überall gleich, ihre Richtung ändert sich aber. Der Betrag der mittleren Geschwindigkeit ist deshalb kleiner als der Betrag der momentanen Geschwindigkeit."
-          : "Auf der geraden Bahn sind die Abstände zwischen den Punkten gleich groß, wenn die Blitze gleich lang dauern. Der Betrag der mittleren Geschwindigkeit stimmt dann mit dem Betrag der momentanen Geschwindigkeit überein.",
+          : "Im Modell bewegt sich der Wagen gleichförmig. In gleichen Zeitintervallen legt er gleich lange Strecken zurück. Halbiere den zeitlichen Blitzabstand und vergleiche die Ortsangaben.",
       )
     );
   },

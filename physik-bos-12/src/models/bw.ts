@@ -25,7 +25,7 @@ export interface StrobeDaten {
   /** Vektor der mittleren Geschwindigkeit in m/s. */
   vx: number;
   vy: number;
-  /** Betrag der momentanen Geschwindigkeit an den Zwischenzeiten in m/s. */
+  /** Speed estimate from each pair of successive flashes in m/s. */
   vMomentan: number[];
   /** Bogenlänge der Bahn in m. */
   bogen: number;

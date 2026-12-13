@@ -8,7 +8,9 @@ different positions of energy and circular motion.
 Every lesson includes a worked example, a quick check, an interactive model,
 a workshop with feedback and two written tasks. In 47 lessons, learners also
 solve generated numerical problems. Each level requires three independent
-correct calculations where applicable. Opening a solution gives no credit.
+correct calculations where applicable. In the shared force diagram lesson,
+only Technik requires calculations. ABU learners draw and interpret the forces
+and use only straight tracks in the stroboscope lab. Opening a solution gives no credit.
 The formula reference and notebook follow the selected track. The
 [curriculum audit](../docs/physik-bos-12-coverage.md) describes the work
 that still needs classroom equipment or feedback.

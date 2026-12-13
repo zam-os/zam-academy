@@ -3,7 +3,7 @@ import { isComplete, type Progress } from "./storage/progress";
 
 /** A card opens its lesson without changing the learner's chosen curriculum. */
 export function visitLesson(progress: Progress, id: string) {
-  const lesson = findLesson(id);
+  const lesson = findLesson(id, progress.track);
   if (lesson) progress.activeLessonId = lesson.id;
   return lesson;
 }

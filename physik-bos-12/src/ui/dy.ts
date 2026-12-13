@@ -92,49 +92,29 @@ const aufzugFigure = (v: Values): Figure => {
 
 const kraefteplanFigure = (v: Values): Figure => {
   const z = kraefteplanZustand(v.m, v.fZ, v.alpha);
-  const ground = 214,
-    crateX = 186,
-    crateW = 92,
-    crateY = ground - 54,
-    cx = crateX + crateW / 2,
-    cy = crateY + 27,
-    w = rad(v.alpha),
-    anker = { x: crateX + crateW, y: crateY },
-    hand = { x: anker.x + 95 * Math.cos(w), y: anker.y - 95 * Math.sin(w) };
-  let b = "";
-  b += line(40, ground, 440, ground, "mute");
-  b += rect(crateX, crateY, crateW, 54, "mute", "soft");
-  b += line(anker.x, anker.y, hand.x, hand.y, "mute", "thin");
-  b += arrow(anker.x + 5, anker.y - 4, hand.x, hand.y, "f");
-  b += hinweis(hand.x + 8, hand.y - 8, "F_Z", "f", "start");
-  b += arrow(
-    hand.x,
-    hand.y,
-    hand.x - 28 * Math.cos(w),
-    hand.y + 28 * Math.sin(w),
-    "mute",
-  );
-  b += hinweis(
-    hand.x - 30 * Math.cos(w),
-    hand.y + 30 * Math.sin(w),
-    "F_Z'",
-    "mute",
-    "middle",
-  );
-  b += arrow(cx, cy, cx, cy + 56, "f");
-  b += hinweis(cx + 9, cy + 52, "F_G", "f", "start");
-  b += arrow(cx - 22, cy, cx - 22, cy - 54, "f");
-  b += hinweis(cx - 30, cy - 50, "F_N", "f", "end");
-  b += arrow(cx - 96, cy - 94, cx - 16, cy - 94, "a");
-  b += hinweis(cx - 8, cy - 90, "a", "a", "start");
+  // Free-body diagram with one scale for all three forces.
+  const scale = 106 / Math.max(z.fG, v.fZ);
+  const x = 206,
+    y = 138;
+  const pullX = x + z.fX * scale;
+  const pullY = y - v.fZ * Math.sin(rad(v.alpha)) * scale;
+  const normalY = y - z.fN * scale;
+  const body =
+    arrow(x, y, x, y + z.fG * scale, "f") +
+    hinweis(x - 15, y + z.fG * scale, "F_G", "f", "end") +
+    arrow(x, y, x, normalY, "a") +
+    hinweis(x - 15, normalY + 4, "F_N", "a", "end") +
+    arrow(x, y, pullX, pullY, "v") +
+    hinweis(pullX + 14, pullY + 4, "F_Z", "v", "start") +
+    dot(x, y, 3, "ink");
   return {
-    label: `Kiste mit ${fmt(v.m, 0)} kg, die mit ${fmt(v.fZ, 0)} N unter ${fmt(v.alpha, 0)}° gezogen wird: Gewichtskraft ${fmt(z.fG, 1)} N, Normalkraft ${fmt(z.fN, 1)} N, waagerechte Zugkraft ${fmt(z.fX, 1)} N, Beschleunigung ${fmt(z.a, 2)} m/s².`,
+    label: `Kräfte an der Kiste. Gewichtskraft ${fmt(z.fG, 1)} N nach unten, Normalkraft ${fmt(z.fN, 1)} N nach oben, Zugkraft ${fmt(v.fZ, 0)} N unter ${fmt(v.alpha, 0)}° zur Waagrechten nach rechts.`,
     height: 280,
-    body: b,
+    body,
     legend: [
-      ["f", "Kräfte am Körper"],
-      ["mute", "Umgebung und Wechselwirkung"],
-      ["a", "Beschleunigung"],
+      ["f", "Gewichtskraft"],
+      ["a", "Normalkraft"],
+      ["v", "Zugkraft"],
     ],
   };
 };
@@ -488,16 +468,16 @@ export const bodies: Partial<Record<string, (v: Values) => string>> = {
     return (
       kv(
         [
-          ["Gewichtskraft F_G", z.fG],
-          ["Normalkraft F_N", z.fN],
-          ["Waagerechte Zugkraft F_Z, waagerecht", z.fX],
-          ["Resultierende Kraft", z.fRes],
-          ["Beschleunigung", z.a],
+          ["Gewichtskraft F_G", `${fmt(z.fG, 2)} N`],
+          ["Normalkraft F_N", `${fmt(z.fN, 2)} N`],
+          ["Waagerechte Zugkraft", `${fmt(z.fX, 2)} N`],
+          ["Resultierende Kraft", `${fmt(z.fRes, 2)} N`],
+          ["Beschleunigung", `${fmt(z.a, 2)} m/s²`],
         ],
         "Kräfteplan",
       ) +
       note(
-        "Reibung ist hier nicht berücksichtigt. Zieht der Winkel die Kiste vom Boden, wird die Normalkraft kleiner und die Kiste hebt ab.",
+        "Die Kiste bleibt auf dem reibungsfreien Boden. Je steiler das Seil bei gleicher Zugkraft verläuft, desto kleiner werden Normalkraft und waagrechte Beschleunigung.",
       )
     );
   },

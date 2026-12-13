@@ -235,7 +235,11 @@ function lessonModel(lesson: Lesson): string {
 function refreshLessonStatus(lesson: Lesson): void {
   const model = main.querySelector("#aside-model");
   if (model && lesson.model) {
-    const ready = modelReady(lesson.model, progress.explored[lesson.id] ?? []);
+    const ready = modelReady(
+      lesson.model,
+      progress.explored[lesson.id] ?? [],
+      lesson.modelMode,
+    );
     model.textContent = `${ready ? "✓" : "○"} Vergleichssituationen geöffnet`;
     model.classList.toggle("done", ready);
   }
@@ -396,7 +400,7 @@ function paragraph(text: string): string {
 }
 
 function renderLesson(): string {
-  const lesson = findLesson(progress.activeLessonId)!;
+  const lesson = findLesson(progress.activeLessonId, progress.track)!;
   const inTrack = stageOf(lesson, progress.track);
   const stageId = inTrack ?? anyStageOf(lesson);
   const stage = stageById(stageId);
@@ -422,7 +426,11 @@ function renderLesson(): string {
   const check = (done: boolean, id = "") =>
     `<li${id ? ` id="${id}"` : ""}${done ? ' class="done"' : ""}>`;
   const modelDone = lesson.model
-      ? modelReady(lesson.model, progress.explored[lesson.id] ?? [])
+      ? modelReady(
+          lesson.model,
+          progress.explored[lesson.id] ?? [],
+          lesson.modelMode,
+        )
       : false,
     solved =
       progress.calculationDone[writingKey(lesson.id, progress.level)] ?? 0,
@@ -497,6 +505,7 @@ function render(): void {
     });
   });
   main.querySelector("#track")?.addEventListener("change", (event) => {
+    modelStates.clear();
     progress.track = (event.target as HTMLSelectElement).value as Track;
     if (!visibleLessons().some((l) => l.id === progress.activeLessonId))
       progress.activeLessonId = visibleLessons()[0].id;
@@ -512,7 +521,8 @@ function render(): void {
   });
   bindExperiments();
   main.querySelector("#reset")?.addEventListener("click", showReset);
-  if (view === "lesson") bindLesson(findLesson(progress.activeLessonId)!);
+  if (view === "lesson")
+    bindLesson(findLesson(progress.activeLessonId, progress.track)!);
 }
 
 function bindLesson(lesson: Lesson): void {
@@ -685,6 +695,7 @@ function bindModel(lesson: Lesson): void {
         kind,
         modelValues(kind, modelStates.get(lesson.id)!),
         playing.has(lesson.id),
+        lesson.modelMode,
       );
     bindMotion();
   };

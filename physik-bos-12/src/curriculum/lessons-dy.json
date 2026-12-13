@@ -222,17 +222,17 @@
       "T": "dy",
       "ABU": "dy"
     },
-    "title": "Kräftepläne zeichnen und rechnen",
+    "title": "Kräftepläne zeichnen und deuten",
     "period": "Ph12 LB 2 (T) · Dynamik, Newton'sche Gesetze · Ph12 LB 2 (ABU) · Dynamik, Newton'sche Gesetze",
     "intro": "Ein Kräfteplan zeigt alle Kräfte, die auf einen Körper wirken, und keine anderen.",
     "paragraphs": [
       "Ein Kräfteplan (freier Körper) zeigt einen Körper als Punkt und alle Kräfte, die auf diesen Körper wirken, als Pfeile, die vom Punkt ausgehen. Zwei Regeln sind wichtig: Man zeichnet nur die Kräfte, die am gewählten Körper angreifen, und man zeichnet die Kräfte, die auf andere Körper wirken, nicht in denselben Plan.",
-      "Nach dem Wechselwirkungsprinzip wirken Kräfte immer paarweise auf verschiedene Körper: Die Kiste drückt mit F_G auf den Boden, der Boden drückt mit F_N auf die Kiste. Beide Kräfte sind gleich groß, aber entgegengesetzt gerichtet. Ebenso zieht das Seil die Kiste mit F_Z, und die Kiste zieht das Seil mit derselben Kraft zurück.",
+      "Die Kiste drückt auf den Boden, der Boden drückt mit der Normalkraft auf die Kiste. Diese beiden Kräfte sind gleich groß und entgegengesetzt gerichtet. Sie wirken auf verschiedene Körper. In den Kräfteplan der Kiste gehört von diesem Paar nur die Normalkraft. Die Gewichtskraft auf die Kiste übt die Erde aus.",
       "Aus den Pfeillängen liest man die Verhältnisse der Kräfte ab; addiert man die Kraftvektoren, erhält man die resultierende Kraft F_res. Sie ist für den Bewegungszustand verantwortlich, denn F_res = m · a. Die Normalkraft F_N ist die senkrechte Kraft der Unterlage, die Zugkraft F_Z die Kraft des Seils, und die Gewichtskraft F_G = m · g wirkt immer senkrecht nach unten.",
-      "Beispiel: Eine Kiste mit 50 kg wird mit 200 N unter 30° zur Waagerechten gezogen. Die Gewichtskraft beträgt F_G = 50 kg · 9,81 m/s² = 490,5 N. Der senkrechte Anteil der Zugkraft ist F_Z · sin(30°) = 100 N, deshalb wird die Normalkraft F_N = 490,5 N − 100 N = 390,5 N. Der waagerechte Anteil ist F_Z · cos(30°) = 173,2 N; er ist die resultierende Kraft, also gilt a = 173,2 N / 50 kg = 3,46 m/s².",
+      "Beispiel: Eine Kiste mit 50 kg wird auf reibungsfreiem Boden mit 200 N unter 30° zur Waagerechten gezogen. Die Gewichtskraft beträgt F_G = 50 kg · 9,81 m/s² = 490,5 N. Der senkrechte Anteil der Zugkraft ist F_Z · sin(30°) = 100 N, deshalb wird die Normalkraft F_N = 490,5 N − 100 N = 390,5 N. Der waagerechte Anteil ist F_Z · cos(30°) = 173,2 N; er ist die resultierende Kraft, also gilt a = 173,2 N / 50 kg = 3,46 m/s².",
       "Eine schräge Zugkraft in ihre beiden Anteile zu zerlegen nennt man Zerlegung in Komponenten. Als Faustformel gilt: Der waagerechte Anteil ist F_Z · cos(α), der senkrechte Anteil ist F_Z · sin(α). Die beiden Anteile wirken wie zwei getrennte Kräfte, ergeben zusammen aber wieder die ursprüngliche Zugkraft."
     ],
-    "takeaway": "In den Kräfteplan gehören nur die Kräfte, die auf den betrachteten Körper wirken; ihre Summe ist die resultierende Kraft F_res = m · a.",
+    "takeaway": "Zeichne nur Kräfte auf den gewählten Körper. Ihre vektorielle Summe bestimmt die Richtung seiner Beschleunigung.",
     "formulas": [
       "F_res = m · a",
       "F_G = m · g",
@@ -254,7 +254,7 @@
       "kind": "timeline",
       "title": "So entsteht ein Kräfteplan",
       "instruction": "Bringe die Schritte in die richtige Reihenfolge. Jeder Schritt baut auf dem vorherigen auf.",
-      "material": "Der Kräfteplan ist das Werkzeug, mit dem aus einer Situation eine Zahl wird: aus der Zeichnung die resultierende Kraft, daraus die Beschleunigung.",
+      "material": "Eine Kiste wird über einen glatten Boden gezogen. Wie hilft dir ein Kräfteplan, die Richtung der Beschleunigung zu bestimmen?",
       "materialLabel": "Darstellungstext für diese Übung",
       "categories": [],
       "entries": [
@@ -279,48 +279,62 @@
           "feedback": "Nur so lässt sich am Plan ablesen, welche Kraft größer ist und welche Kraft sich aufhebt."
         },
         {
-          "text": "Resultierende Kraft als Summe der Pfeile bestimmen.",
+          "text": "Kraftpfeile zu einem Pfeilzug zusammensetzen und die Resultierende einzeichnen.",
           "target": 4,
-          "feedback": "Die Resultierende ist die einzige Kraft, die den Bewegungszustand verändert. Sie ergibt sich aus der vektoriellen Addition."
+          "feedback": "Verschiebe die Pfeile parallel aneinander. Der Pfeil vom Anfang bis zum Ende des Pfeilzugs ist die Resultierende."
         },
         {
-          "text": "Aus der resultierenden Kraft die Beschleunigung berechnen.",
+          "text": "Aus der Resultierenden auf die Änderung der Bewegung schließen.",
           "target": 5,
-          "feedback": "Erst nach der Resultierenden ist die Rechnung möglich: F_res = m · a liefert die Beschleunigung des Körpers."
+          "feedback": "Die Beschleunigung zeigt in Richtung der Resultierenden. Ist die Summe null, ändert sich die Geschwindigkeit nicht."
         }
       ],
       "conclusion": "Erst der Körper, dann die Kräfte, dann die Längen, dann die Resultierende: In dieser Reihenfolge wird aus der Zeichnung eine belastbare Aussage."
     },
     "tasks": {
       "1": {
-        "prompt": "Ein Kasten mit 80 kg steht auf einer waagerechten Unterlage. Er wird mit 300 N waagerecht gezogen, die Reibung wird vernachlässigt. Beschreibe den Kräfteplan des Kastens und berechne seine Beschleunigung (g = 9,81 m/s²).",
+        "prompt": "Ein Seil zieht eine Kiste auf reibungsfreiem, waagrechtem Boden nach rechts. Das Seil verläuft waagrecht. Zeichne auf Papier den Kräfteplan der Kiste. Beschreibe die Pfeile und begründe die Richtung der Beschleunigung.",
         "hints": [
-          "Welche drei Kräfte wirken auf den Kasten?",
-          "Welche Kraft hebt sich beim waagerechten Zug auf, und welche bleibt übrig?"
+          "Welche Kräfte üben Erde, Boden und Seil aus?",
+          "Vergleiche die beiden senkrechten Pfeile."
         ],
-        "model": "Auf den Kasten wirken die Gewichtskraft F_G = 80 kg · 9,81 m/s² = 784,8 N nach unten, die Normalkraft F_N = 784,8 N nach oben und die Zugkraft F_Z = 300 N waagerecht. Der Kräfteplan zeigt also zwei gleich lange senkrechte Pfeile nach unten und nach oben und einen waagerechten Pfeil nach rechts. Gewichtskraft und Normalkraft heben sich auf, die resultierende Kraft ist F_res = 300 N. Damit gilt a = F_res / m = 300 N / 80 kg = 3,75 m/s².",
+        "model": "Vom selben Punkt aus zeichne ich die Gewichtskraft nach unten, die Normalkraft gleich lang nach oben und die Zugkraft nach rechts. Die senkrechten Kräfte heben sich auf. Die resultierende Kraft zeigt nach rechts, also beschleunigt die Kiste nach rechts.",
         "criteria": [
-          "Die drei Kräfte F_G, F_N und F_Z werden genannt.",
-          "F_G und F_N werden als gleich groß und entgegengesetzt erkannt.",
-          "Es ergibt sich a = 3,75 m/s²."
+          "Drei Kraftpfeile am selben Körper gezeichnet und benannt",
+          "Gleich lange senkrechte Pfeile mit entgegengesetzter Richtung gezeichnet",
+          "Beschleunigung nach rechts mit der Resultierenden begründet"
         ]
       },
       "2": {
-        "prompt": "Ein Kistenwagen mit 60 kg wird auf einer waagerechten Straße mit 250 N in 30° nach oben gezogen. Die Reibung wird vernachlässigt. Berechne die Normalkraft auf den Wagen und seine Beschleunigung (g = 9,81 m/s²).",
+        "prompt": "Das Seil zieht nun mit gleicher Kraft schräg nach rechts oben. Die Kiste bleibt auf dem reibungsfreien, waagrechten Boden. Zeichne den neuen Kräfteplan und erkläre, was sich gegenüber dem waagrechten Zug an der Normalkraft und der Beschleunigung ändert.",
         "hints": [
-          "Der schräge Zug hat einen senkrechten und einen waagerechten Anteil. Welcher davon verkleinert die Normalkraft?",
-          "Welcher Anteil des Seils beschleunigt den Wagen?"
+          "Welche Kraft unterstützt den Boden beim Tragen der Kiste?",
+          "Vergleiche die waagrechte Ausdehnung beider Zugpfeile."
         ],
-        "model": "Die Gewichtskraft beträgt F_G = 60 kg · 9,81 m/s² = 588,6 N. Der senkrechte Anteil der Zugkraft ist F_Z · sin(30°) = 250 N · 0,5 = 125 N und wirkt nach oben, deshalb sinkt die Normalkraft auf F_N = 588,6 N − 125 N = 463,6 N. Der waagerechte Anteil ist F_Z · cos(30°) = 216,5 N und ist die resultierende Kraft, damit gilt a = 216,5 N / 60 kg = 3,61 m/s².",
+        "model": "Der Gewichtspfeil bleibt gleich. Ich drehe den gleich langen Zugpfeil schräg nach oben. Das Seil zieht jetzt auch nach oben, deshalb wird der Pfeil der Normalkraft kürzer. Senkrecht herrscht weiter Gleichgewicht. Nach rechts reicht der Zugpfeil weniger weit, also ist die Beschleunigung nach rechts kleiner.",
         "criteria": [
-          "Der senkrechte Anteil der Zugkraft wird mit sin(30°) bestimmt.",
-          "Es ergibt sich F_N = 463,6 N.",
-          "Es ergibt sich a = 3,61 m/s²."
+          "Richtung und Länge des neuen Zugpfeils richtig dargestellt",
+          "Kürzere Normalkraft mit der Unterstützung durch das Seil begründet",
+          "Kleinere Beschleunigung nach rechts am Kräfteplan erklärt"
         ]
       }
     },
     "model": "kraefteplan",
-    "calculation": "kraefteplan"
+    "calculation": "kraefteplan",
+    "abu": {
+      "paragraphs": [
+        "Ein Kräfteplan (freier Körper) zeigt einen Körper als Punkt und alle Kräfte, die auf diesen Körper wirken, als Pfeile, die vom Punkt ausgehen. Zwei Regeln sind wichtig: Man zeichnet nur die Kräfte, die am gewählten Körper angreifen, und man zeichnet die Kräfte, die auf andere Körper wirken, nicht in denselben Plan.",
+        "Die Kiste drückt auf den Boden, der Boden drückt mit der Normalkraft auf die Kiste. Diese beiden Kräfte sind gleich groß und entgegengesetzt gerichtet. Sie wirken auf verschiedene Körper. In den Kräfteplan der Kiste gehört von diesem Paar nur die Normalkraft. Die Gewichtskraft auf die Kiste übt die Erde aus.",
+        "Zeichne größere Kräfte als längere Pfeile. Verschiebe die Pfeile zur Addition parallel, sodass die Spitze des ersten den Anfang des nächsten berührt. Vom Startpunkt bis zur letzten Spitze zeigt die resultierende Kraft. Schließt sich der Pfeilzug, bleibt die Geschwindigkeit unverändert.",
+        "Beispiel: Eine Kiste steht auf glattem Boden. Ziehst du waagrecht, gleichen sich Gewichtskraft und Normalkraft aus. Ziehst du schräg nach oben, trägt das Seil einen Teil des Gewichts. Solange die Kiste am Boden bleibt, wird der Pfeil für die Normalkraft kürzer. Vergleiche beide Fälle im Modell."
+      ],
+      "formulas": [
+        "Gewichtskraft F_G nach unten",
+        "Normalkraft F_N senkrecht zur Unterlage",
+        "Zugkraft F_Z entlang des Seils"
+      ],
+      "modelMode": "qualitative"
+    }
   },
   {
     "id": "dy-reibung",
@@ -851,7 +865,7 @@
     "intro": "Wie beeinflusst die Dauer des Abbremsens bei gleicher Geschwindigkeitsänderung die mittlere Kraft?",
     "paragraphs": [
       "Bei einem Zusammenstoß ändert ein Körper seine Geschwindigkeit in sehr kurzer Zeit. Die Kraft, die dabei wirkt, ist nach dem zweiten Newtonschen Gesetz F = m · a groß, weil die Beschleunigung groß ist. Die Geschwindigkeitsänderung allein sagt aber wenig über die Gefahr aus: Entscheidend ist, wie lange die Kraft wirkt. Ein längerer Weg, über den die Geschwindigkeit abgebaut wird, verlängert diese Zeit und senkt damit die Kraft.",
-      "Eine Knautschzone ist der vordere Teil eines Fahrzeugs, der bei einem Zusammenstoß verformt wird. Sie nimmt Bewegungsweg und Energie des Fahrzeugs auf, verlängert die Stoßzeit und senkt dadurch die Kraft auf die Insassen. Ein Aufpralldämpfer wirkt schon vor dem Zusammenstoß: Er bremst das Fahrzeug ab und verringert die Aufprallgeschwindigkeit. Die Polsterung im Sturzhelm wirkt wie eine kleine Knautschzone: Sie verlängert die Einwirkzeit und senkt die Kraft auf den Kopf.",
+      "Knautschzone und Aufpralldämpfer verformen sich während des Zusammenstoßes. Sie nehmen dabei Energie auf und verlängern den Bremsweg des Fahrzeugs. Der Gurt hält die Person zurück. So wird sie schon während der Verformung des Fahrzeugs abgebremst und hat dafür mehr Zeit als bei einem abrupten Aufprall im Innenraum. Im Helm verlängert eine verformbare Schicht die Bremszeit des Kopfes.",
       "Für die Rechnung nutzt man die gleichmäßig verzögerte Bewegung: a = v² / (2 · s). Daraus folgen die Bremskraft F = m · a und die Einwirkzeit t = 2 · s / v. Beide hängen vom Weg s ab, über den die Geschwindigkeit abgebaut wird: Je größer dieser Weg, desto kleiner die Kraft und desto länger die Zeit.",
       "Beispiel: Ein Auto mit 1500 kg fährt mit 50 km/h = 13,89 m/s gegen eine starre Wand. Ohne Knautschzone wird es auf 0,05 m abgebremst: a = (13,89 m/s)² / (2 · 0,05 m) = 1929 m/s², also F = 1500 kg · 1929 m/s² = 2894 kN. Mit einer Knautschzone von 0,5 m ist a = 192,9 m/s² und F = 289,4 kN. Die Kraft ist damit zehnmal kleiner, die Einwirkzeit entsprechend länger.",
       "Bei gleichem Anfangstempo halbiert die doppelte Bremszeit den Betrag der mittleren Kraft bis zum Stillstand. Bei gleichem Verformungsweg und konstanter Verzögerung vervierfacht doppeltes Tempo den Kraftbetrag. Kräfte am Fahrzeug und am angeschnallten Menschen musst du getrennt betrachten."
@@ -877,8 +891,8 @@
     "workshop": {
       "kind": "classify",
       "title": "Bauteil und Schutzwirkung",
-      "instruction": "Ordne jedem Bauteil die Schutzwirkung zu, mit der es den Menschen schützt.",
-      "material": "Alle vier Bauteile schützen auf dieselbe Weise: Sie verlängern die Zeit, in der die Geschwindigkeit abgebaut wird, oder sie verringern die Geschwindigkeit selbst. Dadurch sinkt die Kraft F = m · v² / (2 · s).",
+      "instruction": "Welches Bauteil passt zur jeweiligen Beschreibung?",
+      "material": "Bei gleicher Impulsänderung bedeutet eine längere Bremszeit eine kleinere mittlere Kraft. Unterscheide dabei zwischen dem Fahrzeug, der angeschnallten Person und dem Kopf im Helm.",
       "materialLabel": "Darstellungstext für diese Übung",
       "categories": [
         "Knautschzone am Fahrzeug",
@@ -888,14 +902,14 @@
       ],
       "entries": [
         {
-          "text": "Der verformbare Bereich zwischen Motor und Fahrgastraum.",
+          "text": "Vorderer Bereich der Karosserie, der sich gezielt verformt.",
           "target": 0,
-          "feedback": "Das ist die Knautschzone. Sie verformt sich und verlängert damit die Stoßzeit, sodass die Kraft auf den Insassen kleiner wird."
+          "feedback": "Die Knautschzone verlängert durch ihre Verformung den Bremsweg des Fahrzeugs."
         },
         {
-          "text": "Das Bauteil im Bug, das die Geschwindigkeit vor dem Aufprall verringert.",
+          "text": "Dämpferelement hinter dem Stoßfänger, das sich beim Aufprall zusammendrückt.",
           "target": 1,
-          "feedback": "Der Aufpralldämpfer bremst das Fahrzeug vor dem Zusammenstoß ab. Eine kleinere Geschwindigkeit bedeutet weniger Energie und eine kleinere Kraft."
+          "feedback": "Der Aufpralldämpfer nimmt während des Stoßes Energie auf und verlängert den Weg, auf dem das Fahrzeug abgebremst wird."
         },
         {
           "text": "Die weiche Schicht zwischen Kopf und Helmschale.",
@@ -905,20 +919,20 @@
         {
           "text": "Das Bauteil, das den Fahrgast bei einem Unfall am Sitz hält.",
           "target": 3,
-          "feedback": "Der Sicherheitsgurt verhindert, dass der Fahrgast im Fahrgastraum weiterfliegt und verkürzt die Zeit, in der sein Körper abgebremst wird."
+          "feedback": "Der Gurt koppelt die Person früh an die Verzögerung des Fahrzeugs. Gegenüber einem abrupten Aufprall im Innenraum verlängert sich die Bremszeit und die mittlere Kraft sinkt."
         },
         {
-          "text": "Der Teil des Autos, der beim Zusammenstoß zusammengedrückt wird.",
+          "text": "Karosseriebereich mit Längsträgern, die sich beim Aufprall kontrolliert falten.",
           "target": 0,
-          "feedback": "Auch dieser Teil gehört zur Knautschzone: Er nimmt den Zusammenstoß auf und verlängert die Zeit, in der die Kraft wirkt."
+          "feedback": "Die Längsträger gehören zur Knautschzone. Indem sie sich falten, nehmen sie Energie auf."
         },
         {
           "text": "Der Schaumstoff, der den Stoß im Helm abfedert.",
           "target": 2,
-          "feedback": "Der Schaumstoff ist die Polsterung im Sturzhelm. Je weicher und dicker sie ist, desto länger wirkt die Kraft auf den Kopf."
+          "feedback": "Die Polsterung verformt sich und verlängert dadurch den Bremsweg des Kopfes."
         }
       ],
-      "conclusion": "Ganz unterschiedliche Bauteile wirken nach demselben Prinzip: Sie strecken den Zusammenstoß in der Zeit und senken damit die Kraft auf den Menschen."
+      "conclusion": "Vergleiche für denselben Körper jeweils die Zeit bis zum Stillstand. Bei gleicher Impulsänderung halbiert eine doppelt so lange Bremszeit den Betrag der mittleren Kraft."
     },
     "tasks": {
       "1": {

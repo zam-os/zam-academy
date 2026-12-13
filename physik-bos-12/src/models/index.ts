@@ -3,7 +3,7 @@ import * as dy from "./dy";
 import * as en from "./en";
 import * as kb from "./kb";
 import { LABS } from "./labs";
-import type { ModelKind } from "../model/types";
+import type { Lesson, ModelKind } from "../model/types";
 import type { ModelState, Param, Scenario } from "./shared";
 
 export {
@@ -79,8 +79,16 @@ export function recordExploration(
     ),
   ];
 }
-export const modelReady = (kind: ModelKind, seen: string[]): boolean =>
-  MODEL_SCENARIOS[kind].every((s) => seen.includes(s.id));
+export const scenariosFor = (kind: ModelKind, mode?: Lesson["modelMode"]) =>
+  mode === "linear"
+    ? MODEL_SCENARIOS[kind].filter((s) => s.values.bahn === 0)
+    : MODEL_SCENARIOS[kind];
+
+export const modelReady = (
+  kind: ModelKind,
+  seen: string[],
+  mode?: Lesson["modelMode"],
+): boolean => scenariosFor(kind, mode).every((s) => seen.includes(s.id));
 export function setModelValue(
   kind: ModelKind,
   state: ModelState,

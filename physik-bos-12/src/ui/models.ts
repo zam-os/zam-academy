@@ -7,7 +7,7 @@ import type { Lesson, ModelKind } from "../model/types";
 import {
   applyScenario,
   initialModelState,
-  MODEL_SCENARIOS,
+  scenariosFor,
   type ModelState,
   modelReady,
   modelValues,
@@ -34,7 +34,15 @@ export function renderModelOutput(
   kind: ModelKind,
   v: Record<string, number>,
   playing = false,
+  mode?: Lesson["modelMode"],
 ): string {
+  if (mode === "qualitative") {
+    const observation =
+      v.alpha === 0
+        ? "Die senkrechten Pfeile sind gleich lang. Die Zugkraft beschleunigt die Kiste nach rechts."
+        : "Das Seil zieht auch nach oben. Der Pfeil der Normalkraft ist deshalb kürzer als der Gewichtspfeil. Die Kiste beschleunigt nach rechts.";
+    return `<div class="model-output">${renderFigure(kind, v, playing)}<p>${observation}</p></div>`;
+  }
   return `<div class="model-output">${renderFigure(kind, v, playing)}${bodies[kind]?.(v) ?? renderReadouts(kind, v)}</div>`;
 }
 /** The value of a slider the way its label shows it. */
@@ -50,13 +58,22 @@ export function renderModel(
 ): string {
   const kind = lesson.model!,
     v = modelValues(kind, state);
-  return `<section class="panel exploration"><div class="panel-heading"><span class="eyebrow">MODELLLABOR</span><span class="done-mark">${modelReady(kind, seen) ? "✓ Vergleiche geöffnet" : `${seen.length} / ${MODEL_SCENARIOS[kind].length} Vergleiche geöffnet`}</span></div><h2>Verändern, vergleichen, erklären</h2><p>${esc(LABS[kind]?.question ?? "Öffne die Vergleiche. Verändere dann eine Größe und erkläre, was sich in der Zeichnung und an den Messwerten ändert.")}</p><div class="scenario-buttons">${MODEL_SCENARIOS[kind].map((s) => `<button type="button" class="button secondary${seen.includes(s.id) ? " seen" : ""}" data-scenario="${s.id}" aria-pressed="${state.selected === s.id}">${seen.includes(s.id) ? "✓ " : ""}${esc(s.label)}</button>`).join("")}</div><div class="model-controls">${PARAMS[
+  const scenarios = scenariosFor(kind, lesson.modelMode);
+  const opened = scenarios.filter((s) => seen.includes(s.id)).length;
+  const question =
+    lesson.modelMode === "qualitative"
+      ? "Vergleiche die Kraftpfeile bei waagrechtem und schrägem Zug auf reibungsfreiem Boden. Welcher Pfeil wird kürzer, wenn du den Zugwinkel vergrößerst?"
+      : LABS[kind]?.question;
+  return `<section class="panel exploration"><div class="panel-heading"><span class="eyebrow">MODELLLABOR</span><span class="done-mark">${modelReady(kind, seen, lesson.modelMode) ? "✓ Vergleiche geöffnet" : `${opened} / ${scenarios.length} Vergleiche geöffnet`}</span></div><h2>Verändern, vergleichen, erklären</h2><p>${esc(question ?? "Öffne die Vergleiche. Verändere dann eine Größe und erkläre, was sich in der Zeichnung und an den Messwerten ändert.")}</p><div class="scenario-buttons">${scenarios.map((s) => `<button type="button" class="button secondary${seen.includes(s.id) ? " seen" : ""}" data-scenario="${s.id}" aria-pressed="${state.selected === s.id}">${seen.includes(s.id) ? "✓ " : ""}${esc(s.label)}</button>`).join("")}</div><div class="model-controls">${PARAMS[
     kind
   ]
+    .filter((p) => lesson.modelMode !== "linear" || p.key !== "bahn")
     .map((p) =>
       p.options
         ? `<fieldset class="control"><legend>${esc(p.label)}</legend><div class="segmented">${p.options.map((option, i) => `<button type="button" data-model-choice="${p.key}" data-value="${p.min + i * p.step}" aria-pressed="${v[p.key] === p.min + i * p.step}">${esc(option)}</button>`).join("")}</div></fieldset>`
         : `<label class="control"><span class="control-head"><span>${esc(p.label)}</span><output data-value-for="${p.key}">${esc(controlValue(kind, p.key, v[p.key]))}</output></span><input type="range" data-model-range="${p.key}" min="${p.min}" max="${p.max}" step="${p.step}" value="${v[p.key]}"></label>`,
     )
-    .join("")}</div>${renderModelOutput(kind, v, playing)}</section>`;
+    .join(
+      "",
+    )}</div>${renderModelOutput(kind, v, playing, lesson.modelMode)}</section>`;
 }

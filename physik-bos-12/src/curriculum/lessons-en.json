@@ -226,7 +226,7 @@
     "intro": "Im Weg-Kraft-Diagramm ist die Arbeit die Fläche unter dem Graphen.",
     "paragraphs": [
       "Trägt man die Kraft F gegen den Weg x auf, so ist die verrichtete Arbeit der Flächeninhalt unter dem Graphen. Bei konstanter Kraft ist das ein Rechteck mit der Höhe F und der Breite s: W = F · s. Der Vorteil dieser Darstellung: Sie funktioniert auch dann, wenn die Kraft nicht konstant ist. Wächst die Kraft linear von null auf F_H, entsteht ein Dreieck mit der Fläche ½ · F_H · s.",
-      "Zwei Fälle aus dem Unterricht: Beim Spannen einer Feder wächst die Federkraft mit der Auslenkung, F(x) = D · x. Die Fläche unter der Geraden ist ein Dreieck mit der Fläche W = ½ · D · x², das zugleich die Spannenergie ist. Beim Beschleunigen eines Fahrzeugs muss die Antriebskraft neben der Trägheitskraft auch den Luftwiderstand überwinden; dieser wächst mit dem Quadrat der Geschwindigkeit, sodass die Antriebskraft auf dem Weg zunimmt. Die Fläche unter diesem Graphen ist ein Trapez.",
+      "Beim Spannen einer idealen Feder wächst die nötige Kraft proportional zur Auslenkung. Aus der Ruhelage ergibt sich ein Dreieck mit der Fläche W = ½ · D · x². Bei einem Wagen, der aus dem Stand mit konstantem a beschleunigt, gilt v² = 2 · a · s. Bei quadratischem Luftwiderstand wächst die nötige Antriebskraft F = m · a + k · v² deshalb linear mit dem Weg. Die Fläche ist ein Trapez.",
       "Beispiel: Ein Wagen mit m = 1200 kg wird aus dem Stand mit a = 1,5 m/s² über s = 100 m beschleunigt, der Luftwiderstand folgt F_L = k · v² mit k = 1,5 N·s²/m². Am Ende gilt v² = 2 · a · s = 300 m²/s², also F_L = 450 N. Die Antriebskraft steigt linear von 1800 N auf 2250 N; die Fläche unter dem Graphen ist ein Trapez: W = (1800 N + 2250 N) / 2 · 100 m = 202 500 J. Diese Arbeit verteilt sich auf 180 000 J kinetische Energie und 22 500 J Reibungsarbeit.",
       "Zum Vergleich die Feder: Eine Feder mit D = 200 N/m wird um x = 0,4 m zusammengedrückt. Die Kraft steigt linear auf F = D · x = 80 N, die Fläche ist ein Dreieck: W = ½ · 200 N/m · (0,4 m)² = 16 J. Dieselbe Fläche ist die gespeicherte Spannenergie."
     ],
@@ -264,14 +264,14 @@
           "feedback": "Die Kraft ist überall gleich, die Fläche ist ein Rechteck."
         },
         {
-          "text": "Eine Feder wird gleichmäßig aufgezogen, die Kraft steigt linear an.",
+          "text": "Eine ideale Feder wird aus der entspannten Lage gedehnt.",
           "target": 1,
           "feedback": "F(x) = D · x startet bei null, die Fläche ist ein Dreieck."
         },
         {
-          "text": "Ein Fahrzeug beschleunigt, die Antriebskraft muss den wachsenden Luftwiderstand ausgleichen.",
+          "text": "Ein Fahrzeug beschleunigt aus dem Stand mit konstantem a gegen den Luftwiderstand k · v². Betrachte die Antriebskraft.",
           "target": 2,
-          "feedback": "Die Antriebskraft beginnt nicht bei null und steigt linear, es entsteht ein Trapez."
+          "feedback": "Mit v² = 2 · a · s steigt die Antriebskraft linear mit dem Weg vom Anfangswert m · a an. Die Fläche ist ein Trapez."
         },
         {
           "text": "Ein Kran hebt eine Last mit gleichbleibender Geschwindigkeit.",
@@ -279,9 +279,14 @@
           "feedback": "Die Hubkraft ist konstant, die Fläche ist ein Rechteck."
         },
         {
-          "text": "Ein Körper gleitet eine Rampe hinunter, die Hangkraft nimmt gleichmäßig ab.",
+          "text": "Eine zusammengedrückte ideale Feder schiebt einen Wagen, bis sie entspannt ist. Betrachte die Federkraft.",
           "target": 3,
-          "feedback": "Die Kraft sinkt linear, die Fläche liegt unter einer fallenden Geraden."
+          "feedback": "Mit jedem Zentimeter Fahrweg nimmt die Stauchung um einen Zentimeter ab. Die Federkraft sinkt linear bis auf null."
+        },
+        {
+          "text": "Ein Körper gleitet eine gerade Rampe mit festem Neigungswinkel hinab. Betrachte die Hangabtriebskraft.",
+          "target": 0,
+          "feedback": "Bei konstantem Winkel α bleibt die Hangabtriebskraft F_H = m · g · sin α gleich groß. Die Fläche ist ein Rechteck."
         }
       ],
       "conclusion": "Die Form der Kraftkurve entscheidet über die Form der Fläche. Rechne immer über die mittlere Kraft, nicht über den Endwert."

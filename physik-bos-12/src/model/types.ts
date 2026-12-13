@@ -32,7 +32,16 @@ export interface WrittenTask {
   model: string;
   criteria: [string, string, string];
 }
-export interface Lesson {
+interface LessonScope {
+  paragraphs: string[];
+  takeaway?: string;
+  formulas?: string[];
+  modelMode?: "linear" | "qualitative";
+  calculation?: CalculationKind;
+}
+export interface Lesson extends LessonScope {
+  /** The same prompts and card anchors can have different explanations and lab requirements. */
+  abu?: LessonScope;
   /** Stable when first published: every ZAM card cites this anchor. */
   id: string;
   /**
@@ -44,17 +53,13 @@ export interface Lesson {
   /** Lehrplan-Kennung, etwa "Ph12 LB 1 (T) · Ph12 LB 1 (ABU): Bewegung". */
   period: string;
   intro: string;
-  paragraphs: string[];
   takeaway: string;
-  /** Formeln und Fachbegriffe für die Formelsammlung. */
-  formulas?: string[];
   sourceIds: string[];
   quiz: Check;
   workshop: Workshop;
   tasks: Record<Level, WrittenTask>;
   optional?: boolean;
   model?: ModelKind;
-  calculation?: CalculationKind;
 }
 export interface Stage {
   id: StageId;

@@ -35,12 +35,12 @@
       "kind": "classify",
       "title": "Was liefert das Stroboskopbild?",
       "instruction": "Ordne jeder Größe zu, woher du sie bekommst, wenn du ein Stroboskopbild auswertest.",
-      "material": "Ein Stroboskopbild mit sechs Punkten, Blitzabstand 0,04 s, Körper in gleichmäßiger Bewegung.",
+      "material": "Sechs Punkte auf einer Geraden mit Maßstab. Am Gerät ist ein Zeitabstand von 0,04 s zwischen den Blitzen eingestellt.",
       "materialLabel": "Ausgangssituation",
       "categories": [
         "am Bild ablesbar",
         "aus Ort und Zeit berechenbar",
-        "muss man zusätzlich voraussetzen"
+        "als Zusatzangabe nötig"
       ],
       "entries": [
         {
@@ -59,35 +59,35 @@
           "feedback": "Sie entsteht aus der abgelesenen Ortsänderung und der bekannten Zeitdifferenz."
         },
         {
-          "text": "Blitzabstand",
-          "target": 1,
+          "text": "Zeitlicher Blitzabstand",
+          "target": 2,
           "feedback": "Der Blitzabstand steht nicht im Bild, du kennst ihn aus der Einstellung des Stroboskops."
         },
         {
           "text": "Momentangeschwindigkeit als Grenzfall für Δt gegen 0",
-          "target": 2,
-          "feedback": "Man erhält sie, indem man den Abstand zweier Punkte auf eine sehr kleine Zeitdifferenz bezieht."
+          "target": 1,
+          "feedback": "Der Grenzwert von Δx / Δt für Δt gegen null liefert die Momentangeschwindigkeit. Mit endlich vielen Punkten kannst du sie nur näherungsweise bestimmen."
         },
         {
-          "text": "Beschleunigung aus drei aufeinanderfolgenden Bildern",
+          "text": "Näherungswert der Beschleunigung aus drei aufeinanderfolgenden Punkten",
           "target": 1,
-          "feedback": "Sie folgt aus der Änderung der Geschwindigkeit zwischen zwei Zeitpunkten."
+          "feedback": "Berechne für beide Intervalle die mittlere Geschwindigkeit. Teile die Differenz dieser Werte durch den zeitlichen Blitzabstand."
         }
       ],
       "conclusion": "Das Bild liefert Orte und Ortsänderungen; Geschwindigkeiten und Beschleunigungen entstehen erst durch den Vergleich mit der Zeit."
     },
     "tasks": {
       "1": {
-        "prompt": "Ein Stroboskopbild zeigt einen Körper mit einem Blitzabstand von 0,04 s. Zwischen zwei benachbarten Punkten misst du 0,60 m. Berechne die mittlere Geschwindigkeit und prüfe an einem zweiten Abschnitt desselben Bildes, ob die Bewegung gleichförmig ist.",
+        "prompt": "Ein Wagen fährt geradeaus. Drei aufeinanderfolgende Blitze im Abstand von je 0,04 s zeigen ihn bei 0 m, 0,60 m und 1,20 m. Berechne das mittlere Tempo in beiden Intervallen. Beweist das Bild eine gleichförmige Bewegung?",
         "hints": [
           "Bestimme zuerst die Zeitdifferenz zwischen den beiden Punkten.",
           "Die Geschwindigkeit ist die Ortsänderung geteilt durch die Zeitdifferenz."
         ],
-        "model": "Δt = 0,04 s und Δx = 0,60 m. v̄ = Δx / Δt = 0,60 m / 0,04 s = 15,00 m/s. An einem zweiten Abschnitt mit gleichem Abstand ergibt sich derselbe Wert, die Bewegung ist also gleichförmig und die mittlere Geschwindigkeit stimmt mit der momentanen überein.",
+        "model": "In jedem Intervall legt der Wagen 0,60 m in 0,04 s zurück. Das mittlere Tempo beträgt jeweils 0,60 m / 0,04 s = 15 m/s. Das passt zu einer gleichförmigen Bewegung. Zwischen den Blitzen könnte der Wagen aber schneller und wieder langsamer geworden sein.",
         "criteria": [
           "Zeitdifferenz zwischen den Blitzen korrekt verwendet",
           "v̄ = Δx / Δt mit Einheiten gerechnet",
-          "Gleichförmigkeit über den zweiten Abschnitt begründet"
+          "Erklärt, was zwischen zwei Blitzen offenbleibt"
         ]
       },
       "2": {
@@ -105,7 +105,22 @@
       }
     },
     "model": "strobo",
-    "calculation": "strobo"
+    "calculation": "strobo",
+    "abu": {
+      "paragraphs": [
+        "Betrachte einen Wagen auf einer geraden Schiene. Jeder Lichtblitz markiert einen Ort. Lies die Positionen an der Skala ab und bestimme ihren Abstand. Für den Betrag der mittleren Geschwindigkeit spielt es keine Rolle, in welche Richtung der Wagen fährt.",
+        "Zwischen vier Punkten liegen drei Zeitintervalle. Multipliziere diese Anzahl mit dem am Gerät eingestellten Blitzabstand. Teile dann den Abstand zwischen Anfangs- und Endpunkt durch die gesamte Zeit.",
+        "Beispiel: Bei Δt = 0,05 s und drei gleichen Schritten von je 0,40 m auf einer Geraden liegen zwischen dem ersten und vierten Bild 1,20 m. Für die mittlere Geschwindigkeit folgt 1,20 m / (3 · 0,05 s) = 8,00 m/s. Alle drei Intervalle haben das gleiche mittlere Tempo. Was in den Zwischenzeiten geschah, zeigt das Bild allein nicht.",
+        "Vergleiche die beiden geraden Fahrten im Modell. Lies die Skala bei jedem Versuch neu ab. Die Blitzfrequenz verdoppelt sich, das Tempo bleibt gleich. Was passiert mit dem Abstand benachbarter Punkte in Metern?"
+      ],
+      "takeaway": "Auf der Geraden erhältst du den Betrag der mittleren Geschwindigkeit aus dem Abstand der beiden Orte geteilt durch die verstrichene Zeit.",
+      "formulas": [
+        "|v̄| = |x₂ − x₁| / Δt",
+        "Δt = Anzahl der Intervalle · Blitzabstand"
+      ],
+      "modelMode": "linear",
+      "calculation": "strobo"
+    }
   },
   {
     "id": "bw-gleichfoermig",
@@ -714,9 +729,9 @@
     "intro": "Ein waagrechter Wurf ist keine neue Bewegung: Er ist die Überlagerung einer gleichförmigen und einer fallenden Bewegung.",
     "paragraphs": [
       "Beim waagrechten Wurf wirken zwei Bewegungen gleichzeitig: Der Körper bewegt sich waagrecht gleichförmig weiter, weil in dieser Richtung keine beschleunigende Kraft wirkt, und gleichzeitig fällt er senkrecht, weil die Gewichtskraft nach unten zieht. Beide Bewegungen überlagern sich unabhängig voneinander, das ist das Prinzip der Superposition.",
-      "Für das Koordinatensystem mit Ursprung am Boden unter dem Abwurfpunkt ergibt sich damit x(t) = v₀ · t und y(t) = h − ½ · g · t². Die Bahnkurve ist eine Parabel. Der Geschwindigkeitsvektor setzt sich aus der waagrechten Komponente v₀ und der senkrechten Komponente g · t nach unten zusammen; der Beschleunigungsvektor zeigt während des ganzen Fluges senkrecht nach unten und ist konstant.",
+      "Für das Koordinatensystem mit Ursprung am Boden unter dem Abwurfpunkt ergibt sich damit x(t) = v₀ · t und y(t) = h − ½ · g · t². Die Bahnkurve ist eine Parabel. Der Geschwindigkeitsvektor setzt sich aus der waagrechten Komponente v₀ und der senkrechten Komponente vᵧ = −g · t zusammen; der Beschleunigungsvektor zeigt während des ganzen Fluges senkrecht nach unten und ist konstant.",
       "Beispiel: Ein Ball wird mit 12 m/s waagrecht aus 4,905 m Höhe geworfen. Diese Höhe entspricht genau der Fallzeit von 1,00 s, denn t = √(2 · 4,905 m / 9,81 m/s²) = 1,00 s. Die Reichweite beträgt x = 12 m/s · 1,00 s = 12,00 m. Beim Aufprall ist die waagrechte Komponente noch 12 m/s, die senkrechte beträgt 9,81 m/s nach unten. Der Geschwindigkeitsvektor hat damit den Betrag √(12² + 9,81²) m/s = √(240,24) m/s = 15,50 m/s und einen Winkel von 39,3° unter der Horizontalen.",
-      "Der Luftwiderstand stört die Superposition: Dann ist die senkrechte Bewegung keine konstante Beschleunigung mehr und die Bahnkurve keine Parabel, sie wird flacher. In der Praxis rechnet man den waagrechten Wurf deshalb nur näherungsweise so. Der senkrechte Wurf nach oben dagegen bleibt genau ein freier Fall mit umgekehrtem Anfang."
+      "Mit Luftwiderstand nimmt auch die waagrechte Geschwindigkeit ab. Die Bahn weicht von der idealen Parabel ab. Prüfe deshalb vor der Rechnung, ob du den Luftwiderstand vernachlässigen darfst."
     ],
     "takeaway": "Beim waagrechten Wurf überlagern sich eine gleichförmige Bewegung in x und ein freier Fall in y; die Bahnkurve ist eine Parabel.",
     "formulas": [
@@ -740,7 +755,7 @@
       "kind": "classify",
       "title": "Welche Komponente ist das?",
       "instruction": "Ordne die Größen der waagrechten und der senkrechten Bewegung zu.",
-      "material": "Ein waagrechter Wurf mit 12 m/s aus 4,905 m Höhe.",
+      "material": "Waagrechter Wurf mit 12 m/s aus 4,905 m Höhe ohne Luftwiderstand. Die positive y-Richtung zeigt nach oben.",
       "materialLabel": "Wurf",
       "categories": [
         "waagrechte Komponente",
@@ -749,14 +764,14 @@
       ],
       "entries": [
         {
-          "text": "Geschwindigkeit beim Absprung: v₀",
+          "text": "Waagrechte Anfangsgeschwindigkeit v₀",
           "target": 0,
           "feedback": "Die waagrechte Komponente bleibt während des ganzen Fluges gleich."
         },
         {
           "text": "Beschleunigung in x-Richtung: 0",
-          "target": 2,
-          "feedback": "In waagrechter Richtung wirkt keine beschleunigende Kraft, dort gilt für beide Bewegungen a = 0."
+          "target": 0,
+          "feedback": "Nur die Gewichtskraft wirkt. Sie zeigt senkrecht nach unten. Daher gilt aₓ = 0 und aᵧ = −g."
         },
         {
           "text": "Beschleunigung in y-Richtung: −g",
@@ -764,22 +779,22 @@
           "feedback": "Nach unten wirkt die Fallbeschleunigung, sie ist während des Fluges konstant."
         },
         {
-          "text": "Fallzeit bis zum Aufprall",
+          "text": "Gemeinsame Bewegungsdauer vom Abwurf bis zum Aufprall",
           "target": 2,
-          "feedback": "Die Fallzeit hängt nur von der senkrechten Bewegung ab, gilt also für beide Richtungen."
+          "feedback": "Aus der Fallhöhe bestimmst du die Flugzeit. In genau dieser Zeit bewegt sich der Ball auch waagrecht weiter."
         },
         {
-          "text": "Geschwindigkeit beim Aufprall in y-Richtung: g · t",
+          "text": "Senkrechte Geschwindigkeit beim Aufprall vᵧ = −g · t",
           "target": 1,
-          "feedback": "Nach unten wächst die Geschwindigkeit bis zum Aufprall auf g · t an."
+          "feedback": "Der Ball startet ohne senkrechte Geschwindigkeit. Durch die Beschleunigung nach unten wird vᵧ negativ."
         },
         {
           "text": "Reichweite: x = v₀ · t",
           "target": 0,
-          "feedback": "Die Reichweite entsteht allein aus der waagrechten Bewegung."
+          "feedback": "Für die waagrechte Entfernung multiplizierst du v₀ mit der Flugzeit aus der Fallbewegung."
         }
       ],
-      "conclusion": "Waagrecht bleibt die Bewegung gleichförmig, senkrecht wirkt die Fallbeschleunigung; der Betrag des Geschwindigkeitsvektors ist größer als seine waagrechte Komponente."
+      "conclusion": "Waagrecht bleibt vₓ konstant, senkrecht ändert sich vᵧ durch die Schwerkraft. Beide Bewegungen laufen gleichzeitig ab."
     },
     "tasks": {
       "1": {

@@ -202,7 +202,7 @@ try {
       await openTab(width, 860, width < 500);
       await evaluate(`document.documentElement.dataset.theme = "${theme}"`);
       const prefix = width + "-" + theme;
-      for (const track of ["T", "ABU"]) {
+      for (const track of ["ABU", "T"]) {
         await route("#view=path");
         await evaluate(`(() => {
           const field = document.querySelector("#track");
@@ -226,6 +226,21 @@ try {
         await checkView(prefix + track, ".reference dl");
         await route("#view=experiments");
         await checkView(prefix + track, "textarea[data-experiment]");
+        await route("#lesson=bw-stroboskop&level=1");
+        assert.deepEqual(
+          await evaluate(
+            `Array.from(document.querySelectorAll("[data-scenario]"), b => b.dataset.scenario)`,
+          ),
+          track === "ABU" ? ["base", "fein"] : ["base", "fein", "krumm"],
+        );
+        await route("#lesson=dy-kraefteplan&level=1");
+        await checkView(prefix + track, ".exploration .physics-figure");
+        if (saveScreenshots)
+          await screenshotAt(prefix + track + "-forces", ".exploration");
+        assert.equal(
+          await evaluate('!!document.querySelector(".calculation > p")'),
+          track === "T",
+        );
       }
       // Each level has its own tab to keep the navigation rate below Chrome’s limit.
       for (const level of [1, 2]) {

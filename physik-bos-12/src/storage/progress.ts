@@ -191,10 +191,15 @@ export function isComplete(
   id: string,
   level: Level = progress.level,
 ): boolean {
-  const lesson = findLesson(id);
+  const lesson = findLesson(id, progress.track);
   if (!lesson) return false;
   return (
-    (!lesson.model || modelReady(lesson.model, progress.explored[id] ?? [])) &&
+    (!lesson.model ||
+      modelReady(
+        lesson.model,
+        progress.explored[id] ?? [],
+        lesson.modelMode,
+      )) &&
     (!lesson.calculation ||
       (progress.calculationDone[writingKey(id, level)] ?? 0) >= 3) &&
     progress.quizDone.includes(id) &&
