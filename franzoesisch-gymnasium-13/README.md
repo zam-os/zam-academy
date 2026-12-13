@@ -72,7 +72,7 @@ npm test
 npm run dev
 ```
 
-Der feste Entwicklungsport ist `5392`.
+Der feste Entwicklungsport ist `5393`.
 
 ## Release und Prüfen
 

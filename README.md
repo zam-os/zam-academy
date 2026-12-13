@@ -420,7 +420,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # French 10 Gymnasium (1st/2nd foreign language): cd franzoesisch-gymnasium-10 (dev server on :5339)
 # French 11 Gymnasium (1st/2nd foreign language): cd franzoesisch-gymnasium-11 (dev server on :5365)
 # French 12 Gymnasium (gA/eA/late-starting): cd franzoesisch-gymnasium-12 (dev server on :5372)
-# French 13 Gymnasium (gA/eA/late-starting): cd franzoesisch-gymnasium-13 (dev server on :5392)
+# French 13 Gymnasium (gA/eA/late-starting): cd franzoesisch-gymnasium-13 (dev server on :5393)
 # Geography 11 Gymnasium: cd geographie-gymnasium-11 (dev server on :5366)
 # Geography 13 Gymnasium: cd geographie-gymnasium-13 (dev server on :5392)
 # French 6 Gymnasium: cd franzoesisch-gymnasium-6 (dev server on :5263)
