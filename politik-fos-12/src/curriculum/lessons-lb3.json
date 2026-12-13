@@ -1,0 +1,1172 @@
+[
+  {
+    "id": "pf12-gesellschaftsmodelle",
+    "lb": 3,
+    "lehrplan": "PuG12 LB 3: Gesellschaftliche Lebenswirklichkeiten des Einzelnen · Pflichtthema Gesellschaftsstruktur",
+    "title": "Modelle zur Erfassung der Gesellschaft",
+    "period": "LB 3 · Gesellschaftsstruktur",
+    "intro": "Klassen, Schichten, Milieus: Soziologen haben verschiedene Modelle entwickelt, um eine Gesellschaft zu beschreiben. Jedes zeigt etwas und blendet etwas aus.",
+    "grundwissen": [
+      "Klasse",
+      "Schicht",
+      "soziales Milieu",
+      "soziale Lage"
+    ],
+    "paragraphs": [
+      "Gesellschaftsmodelle ordnen Menschen nach Merkmalen, um Strukturen sichtbar zu machen. Das älteste Modell ist das der Klassen: Karl Marx unterschied im 19. Jahrhundert Besitzer von Produktionsmitteln und Lohnarbeiter, deren Interessen gegensätzlich seien. Klassenmodelle betonen Konflikt und wirtschaftliche Macht.",
+      "Schichtmodelle ordnen Menschen nach Merkmalen wie Einkommen, Bildung und Berufsprestige auf einer Stufenleiter von oben nach unten. In der Bundesrepublik wurden sie als Zwiebel oder Haus dargestellt: eine breite Mitte, schmalere Ränder oben und unten. Schichtmodelle zeigen Ungleichheit übersichtlich, sagen aber wenig darüber, wie Menschen leben und denken.",
+      "Milieumodelle verbinden die soziale Lage mit Werten und Lebensstilen. Die Sinus-Milieus des Sinus-Instituts ordnen Gruppen in einem Feld mit zwei Achsen an: senkrecht die soziale Lage, waagerecht die Grundorientierung von Tradition über Modernisierung bis zur Neuorientierung. So zeigt sich, dass Menschen mit ähnlichem Einkommen sehr verschieden leben können, etwa traditionell oder experimentierfreudig.",
+      "Kein Modell ist richtig oder falsch; jedes beantwortet eine andere Frage. Für die Frage nach Armut und Reichtum eignen sich Schichtmodelle, für Wahlverhalten oder Konsum eher Milieus, für Machtfragen Klassenansätze. Wer ein Modell nutzt, sollte deshalb angeben, wozu und mit welchen Merkmalen es gebildet wurde."
+    ],
+    "takeaway": "Klassenmodelle betonen wirtschaftliche Macht und Konflikt, Schichtmodelle ordnen nach Einkommen, Bildung und Beruf, Milieumodelle verbinden soziale Lage mit Werten und Lebensstilen. Welches Modell taugt, hängt von der Frage ab.",
+    "sourceIds": [
+      "lehrplan",
+      "sinus-milieus",
+      "wiki-soziale-schichtung",
+      "bpb-sozialstruktur"
+    ],
+    "figures": [
+      "pf12-gesellschaftsmodelle"
+    ],
+    "diagramKind": "cards",
+    "diagram": [
+      {
+        "head": "Klassen",
+        "body": "Besitz an Produktionsmitteln\nKonflikt der Interessen",
+        "detail": "Klassenmodelle fragen, wer wirtschaftliche Macht hat und wer von Lohnarbeit lebt."
+      },
+      {
+        "head": "Schichten",
+        "body": "Einkommen, Bildung, Beruf\nOben, Mitte, Unten",
+        "detail": "Schichtmodelle ordnen Menschen auf einer Stufenleiter ungleicher Lebenschancen."
+      },
+      {
+        "head": "Milieus",
+        "body": "soziale Lage + Werte\nLebensstile",
+        "detail": "Milieumodelle zeigen, wie Menschen in ähnlicher Lage unterschiedlich leben und denken."
+      }
+    ],
+    "quiz": {
+      "question": "Was können Milieumodelle zeigen, was Schichtmodelle nicht zeigen?",
+      "answer": "Dass Menschen mit ähnlicher sozialer Lage sehr unterschiedliche Werte und Lebensstile haben können.",
+      "wrong": [
+        "Wie hoch das durchschnittliche Einkommen in Deutschland genau ist.",
+        "Dass es in Deutschland keine soziale Ungleichheit mehr gibt."
+      ],
+      "explanation": "Milieumodelle kombinieren die soziale Lage mit der Grundorientierung. So werden Unterschiede innerhalb einer Schicht sichtbar."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Welches Modell beantwortet die Frage?",
+      "instruction": "Ordne jeder Forschungsfrage das am besten geeignete Modell zu.",
+      "categories": [
+        "Klassenmodell",
+        "Schichtmodell",
+        "Milieumodell"
+      ],
+      "entries": [
+        {
+          "text": "Wie viele Menschen leben mit geringem Einkommen und geringer Bildung?",
+          "target": 1,
+          "feedback": "Schichtmodelle ordnen nach genau diesen Merkmalen."
+        },
+        {
+          "text": "Warum kaufen zwei gleich gut verdienende Gruppen ganz unterschiedliche Produkte?",
+          "target": 2,
+          "feedback": "Unterschiedliche Werte und Lebensstile erklären das Konsumverhalten."
+        },
+        {
+          "text": "Wie verteilt sich die Macht zwischen Kapitaleigentümern und Beschäftigten?",
+          "target": 0,
+          "feedback": "Klassenansätze fragen nach Eigentum und Interessengegensätzen."
+        },
+        {
+          "text": "Welche Gruppen erreicht eine Partei mit einer Kampagne zu Heimat und Tradition?",
+          "target": 2,
+          "feedback": "Grundorientierungen wie Tradition sind Kern der Milieus."
+        },
+        {
+          "text": "Wie hat sich der Anteil der Mittelschicht seit den 1990er-Jahren entwickelt?",
+          "target": 1,
+          "feedback": "Eine Frage nach der Verteilung auf Stufen der Leiter."
+        }
+      ],
+      "conclusion": "Gesellschaftsmodelle sind Werkzeuge. Man wählt sie nach der Frage, die man beantworten will."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche ein Schicht- und ein Milieumodell hinsichtlich ihrer Merkmale und ihres Erkenntniswerts.",
+        "hints": [
+          "Nenne jeweils die Merkmale, nach denen geordnet wird.",
+          "Was zeigt das eine Modell, was das andere?"
+        ],
+        "model": "Ein Schichtmodell ordnet Menschen nach Einkommen, Bildung und Berufsprestige von oben nach unten. Es zeigt anschaulich, wie ungleich Lebenschancen verteilt sind. Ein Milieumodell wie das der Sinus-Milieus verbindet die soziale Lage mit Werten und Lebensstilen. Es zeigt, dass Menschen mit ähnlichem Einkommen sehr unterschiedlich leben, etwa traditionell oder neuorientiert. Das Schichtmodell eignet sich daher für Fragen der Verteilung, das Milieumodell für Fragen nach Verhalten und Einstellungen.",
+        "criteria": [
+          "Merkmale beider Modelle genannt",
+          "Erkenntniswert jeweils erläutert",
+          "Einsatzzweck unterschieden"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Partei will junge Erstwählerinnen und Erstwähler erreichen. Beurteile, ob sie ihre Kampagne eher an einem Schicht- oder an einem Milieumodell ausrichten sollte.",
+        "hints": [
+          "Ist die Gruppe nach Einkommen einheitlich?",
+          "Was beeinflusst Wahlentscheidungen junger Menschen?"
+        ],
+        "model": "Junge Erstwähler haben oft noch kein eigenes Einkommen und stehen am Anfang ihrer Bildungs- und Berufswege; ein Schichtmodell würde sie kaum sinnvoll unterscheiden. Ihre Wahlentscheidungen hängen stärker von Werten und Lebensstilen ab, etwa von der Bedeutung von Klimaschutz, Sicherheit oder Freiheit. Deshalb sollte sich die Partei eher an einem Milieumodell orientieren. Für Themen wie Ausbildungsförderung oder Mieten bleibt aber auch die soziale Lage wichtig, sodass eine Verbindung beider Sichtweisen am überzeugendsten ist.",
+        "criteria": [
+          "Besonderheiten der Zielgruppe erkannt",
+          "Eignung beider Modelle abgewogen",
+          "Begründete Empfehlung formuliert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pf12-ungleichheit",
+    "lb": 3,
+    "lehrplan": "PuG12 LB 3: Gesellschaftliche Lebenswirklichkeiten des Einzelnen · Pflichtthema Gesellschaftsstruktur",
+    "title": "Soziale Ungleichheit messen und bewerten",
+    "period": "LB 3 · Soziale Ungleichheit",
+    "intro": "Wer gilt als arm, wer als reich? Die Antwort hängt davon ab, wie man misst. Die Messung entscheidet mit darüber, welche Politik als nötig gilt.",
+    "grundwissen": [
+      "Armutsgefährdungsquote",
+      "Median",
+      "Gini-Koeffizient",
+      "relative und absolute Armut"
+    ],
+    "paragraphs": [
+      "Soziale Ungleichheit liegt vor, wenn Menschen dauerhaft ungleich Zugang zu begehrten Gütern haben: zu Einkommen und Vermögen, Bildung, Gesundheit, Macht und Ansehen. Ungleichheit ist nicht automatisch ungerecht; die Frage ist, ob sie auf Leistung beruht und ob alle faire Chancen haben.",
+      "In reichen Ländern spricht man meist von relativer Armut. Als armutsgefährdet gilt in der Europäischen Union, wer weniger als 60 % des mittleren Einkommens zur Verfügung hat. Gemeint ist der Median, also der Wert, der die Bevölkerung in zwei gleich große Hälften teilt, und das Nettoäquivalenzeinkommen, das die Größe des Haushalts berücksichtigt. Der Median reagiert kaum auf sehr hohe Einkommen; das arithmetische Mittel würde dagegen schon durch wenige Spitzenverdiener steigen.",
+      "Ein Maß für die gesamte Verteilung ist der Gini-Koeffizient. Er liegt zwischen 0, wenn alle gleich viel haben, und 1, wenn einer alles hat. In Deutschland sind Vermögen deutlich ungleicher verteilt als Einkommen, weil Erbschaften und Immobilien eine große Rolle spielen. Aktuelle Werte veröffentlichen das Statistische Bundesamt und der Armuts- und Reichtumsbericht der Bundesregierung.",
+      "Für den Einzelnen wirkt Ungleichheit über Lebenschancen: Kinder aus Haushalten mit wenig Einkommen und Bildung erreichen seltener das Abitur, wohnen beengter und haben im Durchschnitt eine geringere Lebenserwartung. Der Sozialstaat gleicht über Steuern und Transfers aus. Wie viel Ausgleich gerecht ist, bleibt eine Wertfrage, über die Parteien streiten."
+    ],
+    "takeaway": "Armutsgefährdet ist in der EU, wer weniger als 60 % des Medians des Nettoäquivalenzeinkommens hat. Der Median ist robust gegen Spitzeneinkommen. Vermögen sind in Deutschland ungleicher verteilt als Einkommen; über das richtige Maß an Ausgleich wird politisch gestritten.",
+    "sourceIds": [
+      "lehrplan",
+      "destatis-armut",
+      "arb-bericht",
+      "wiki-gini"
+    ],
+    "figures": [
+      "pf12-ungleichheit"
+    ],
+    "diagramKind": "layers",
+    "diagramCentre": "Lebenschancen",
+    "diagram": [
+      {
+        "head": "Einkommen",
+        "body": "Lohn, Renten, Transfers",
+        "detail": "Das verfügbare Einkommen bestimmt den Alltag und ist Grundlage der Armutsgefährdungsquote."
+      },
+      {
+        "head": "Vermögen",
+        "body": "Ersparnisse, Immobilien, Erbschaften",
+        "detail": "Vermögen schützen in Krisen und sind in Deutschland besonders ungleich verteilt."
+      },
+      {
+        "head": "Bildung",
+        "body": "Abschlüsse, Kompetenzen",
+        "detail": "Bildung beeinflusst Einkommen, Gesundheit und Teilhabe."
+      },
+      {
+        "head": "Gesundheit und Teilhabe",
+        "body": "Lebenserwartung, Wohnen, Mitsprache",
+        "detail": "Ungleichheit zeigt sich auch darin, wer gesund lebt und gehört wird."
+      }
+    ],
+    "lab": "armut",
+    "quiz": {
+      "question": "Warum misst die EU Armutsgefährdung am Median und nicht am arithmetischen Mittel der Einkommen?",
+      "answer": "Weil der Median kaum auf sehr hohe Einkommen reagiert und so die Lage der Mitte besser abbildet.",
+      "wrong": [
+        "Weil der Median immer höher liegt als das arithmetische Mittel.",
+        "Weil das arithmetische Mittel nur für Vermögen berechnet werden kann."
+      ],
+      "explanation": "Steigen nur die Spitzeneinkommen, steigt der Mittelwert und damit die Schwelle, obwohl sich für die Mitte nichts ändert. Der Median bleibt stabil, wie das Labor zeigt."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Dimensionen der Ungleichheit",
+      "instruction": "Ordne jeden Befund einer Dimension sozialer Ungleichheit zu.",
+      "categories": [
+        "Einkommen und Vermögen",
+        "Bildung",
+        "Gesundheit"
+      ],
+      "entries": [
+        {
+          "text": "Eine Familie kann sich nach einer Mieterhöhung keinen Urlaub mehr leisten.",
+          "target": 0,
+          "feedback": "Verfügbares Einkommen bestimmt den Spielraum im Alltag."
+        },
+        {
+          "text": "Kinder von Eltern ohne Hochschulabschluss beginnen seltener ein Studium.",
+          "target": 1,
+          "feedback": "Bildungserfolg hängt in Deutschland stark von der Herkunft ab."
+        },
+        {
+          "text": "Menschen mit hohem Einkommen leben im Durchschnitt mehrere Jahre länger.",
+          "target": 2,
+          "feedback": "Ungleichheit zeigt sich bis in die Lebenserwartung."
+        },
+        {
+          "text": "Ein Erbe ermöglicht den Kauf einer Wohnung ohne Kredit.",
+          "target": 0,
+          "feedback": "Vermögen wird oft vererbt und verstärkt Unterschiede."
+        },
+        {
+          "text": "Jugendliche ohne Schulabschluss finden schwerer einen Ausbildungsplatz.",
+          "target": 1,
+          "feedback": "Abschlüsse öffnen oder schließen Türen."
+        }
+      ],
+      "conclusion": "Die Dimensionen hängen zusammen: Wer bei einer benachteiligt ist, ist es oft auch bei anderen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre mit dem Labor, warum die Armutsgefährdungsschwelle am Median gemessen wird.",
+        "hints": [
+          "Vergleiche Median und Mittelwert, wenn nur das Spitzeneinkommen steigt.",
+          "Was würde sich bei einer Messung am Mittelwert ändern?"
+        ],
+        "model": "Im Labor liegt der Median der neun Haushalte bei 2 100 €, die Schwelle also bei 1 260 €. Steigt nur das Einkommen des reichsten Haushalts, bleibt der Median gleich, während der Mittelwert steigt. Bei einer Messung am Mittelwert würden dann plötzlich mehr Haushalte als armutsgefährdet gelten, obwohl sich an ihrer Lage nichts geändert hat. Der Median bildet dagegen die Lage der Mitte stabil ab und eignet sich deshalb als Maßstab.",
+        "criteria": [
+          "Rechenweg zur Schwelle nachvollzogen",
+          "Robustheit des Medians erklärt",
+          "Verzerrung durch den Mittelwert benannt"
+        ]
+      },
+      "2": {
+        "prompt": "„Wer in Deutschland als armutsgefährdet gilt, ist nicht wirklich arm.“ Nimm Stellung zu dieser Aussage.",
+        "hints": [
+          "Unterscheide absolute und relative Armut.",
+          "Denke an Teilhabe, Bildung und Gesundheit."
+        ],
+        "model": "Die Aussage hat einen wahren Kern: Armutsgefährdung in Deutschland bedeutet meist nicht Hunger oder Obdachlosigkeit wie bei absoluter Armut. Sie greift aber zu kurz, weil relative Armut am Lebensstandard der eigenen Gesellschaft gemessen wird. Wer deutlich unter der Mitte lebt, kann oft nicht an Klassenfahrten, Vereinen oder Kultur teilnehmen, wohnt beengt und hat schlechtere Bildungs- und Gesundheitschancen. Ich halte die Aussage daher für verharmlosend: Relative Armut schränkt Teilhabe und Lebenschancen spürbar ein.",
+        "criteria": [
+          "Absolute und relative Armut unterschieden",
+          "Folgen relativer Armut belegt",
+          "Eigene Stellungnahme begründet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pf12-pluralismus",
+    "lb": 3,
+    "lehrplan": "PuG12 LB 3: Gesellschaftliche Lebenswirklichkeiten des Einzelnen · Pflichtthema Gesellschaftsstruktur",
+    "title": "Pluralismus, Individualismus und die Freiheit, mitzugestalten",
+    "period": "LB 3 · Pluralismus und Individualismus",
+    "intro": "Vereine, Initiativen, Parteien, Petitionen: In Deutschland kannst du dich auf viele Arten einbringen. Der Vergleich mit anderen Ländern zeigt, wie wertvoll diese Freiheit ist.",
+    "grundwissen": [
+      "Pluralismus",
+      "Individualisierung",
+      "Zivilgesellschaft",
+      "Vereinigungsfreiheit"
+    ],
+    "paragraphs": [
+      "Pluralismus bedeutet, dass in einer Gesellschaft viele Interessen, Meinungen und Lebensentwürfe nebeneinander bestehen und legitim sind. Der Politikwissenschaftler Ernst Fraenkel beschrieb die pluralistische Demokratie als Wettbewerb von Gruppen, der auf einem gemeinsamen Grundkonsens beruht: Menschenwürde, faire Verfahren und Gewaltverzicht. Das Grundgesetz sichert diesen Wettbewerb durch Meinungs-, Versammlungs- und Vereinigungsfreiheit.",
+      "Individualisierung beschreibt, dass Menschen ihr Leben immer weniger an vorgegebenen Rollen von Herkunft, Stand oder Kirche ausrichten. Der Soziologe Ulrich Beck sprach 1986 von einer Freisetzung aus traditionellen Bindungen: Mehr Wahlmöglichkeiten bedeuten mehr Freiheit, aber auch den Zwang, selbst zu entscheiden und das Risiko des Scheiterns selbst zu tragen.",
+      "In Deutschland kann der Einzelne die Gesellschaft vielfältig mitgestalten: in Vereinen, Bürgerinitiativen, Parteien und Gewerkschaften, mit Petitionen, Demonstrationen, Leserbriefen oder als Schöffin und Wahlhelfer. In autoritären Staaten sind diese Möglichkeiten eingeschränkt. In Russland müssen Organisationen, die angeblich aus dem Ausland beeinflusst werden, sich seit 2012 als „ausländische Agenten“ registrieren lassen; die Kategorie wurde seither stark ausgeweitet. Unabhängige Initiativen werden so stigmatisiert, Proteste mit Haft bestraft.",
+      "Pluralismus hat eine Kehrseite: Er braucht Kompromissbereitschaft und einen gemeinsamen Grundkonsens. Wo Gruppen sich nur noch in eigenen Blasen bewegen und den Grundkonsens infrage stellen, gerät der Wettbewerb in Gefahr. Der Vergleich mit anderen Ländern zeigt, dass die Freiheit zur Mitgestaltung keine Selbstverständlichkeit ist."
+    ],
+    "takeaway": "Pluralismus heißt Vielfalt legitimer Interessen auf der Grundlage eines gemeinsamen Grundkonsenses. Individualisierung bringt mehr Wahlfreiheit und mehr Eigenverantwortung. Die Gestaltungsmöglichkeiten des Einzelnen in Deutschland sind im Vergleich zu autoritären Staaten groß.",
+    "sourceIds": [
+      "lehrplan",
+      "gg-art9",
+      "wiki-pluralismus",
+      "wiki-risikogesellschaft"
+    ],
+    "figures": [
+      "pf12-pluralismus"
+    ],
+    "diagramKind": "layers",
+    "diagramCentre": "Pluralistische Gesellschaft",
+    "diagram": [
+      {
+        "head": "Grundkonsens",
+        "body": "Menschenwürde, faire Verfahren, Gewaltverzicht",
+        "detail": "Ohne gemeinsame Spielregeln wird Vielfalt zum Kampf aller gegen alle."
+      },
+      {
+        "head": "Grundrechte",
+        "body": "Meinungs-, Versammlungs-, Vereinigungsfreiheit",
+        "detail": "Sie geben jeder Gruppe das Recht, sich zu organisieren und zu äußern."
+      },
+      {
+        "head": "Gruppen",
+        "body": "Vereine, Verbände, Parteien, Initiativen",
+        "detail": "Interessen werden gebündelt und treten in Wettbewerb."
+      },
+      {
+        "head": "Einzelne",
+        "body": "Engagement, Petition, Demonstration, Wahl",
+        "detail": "Jeder kann sich auf vielen Wegen einbringen."
+      }
+    ],
+    "quiz": {
+      "question": "Was meint Ulrich Beck mit Individualisierung?",
+      "answer": "Menschen lösen sich aus vorgegebenen Rollen und Bindungen und müssen ihr Leben stärker selbst gestalten und verantworten.",
+      "wrong": [
+        "Menschen ziehen sich vollständig aus der Gesellschaft zurück und leben allein.",
+        "Der Staat schreibt jedem Menschen einen individuellen Lebensweg vor."
+      ],
+      "explanation": "Individualisierung bedeutet mehr Wahlfreiheit, aber auch den Zwang zu entscheiden. Mit Vereinsamung ist sie nicht gleichzusetzen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Gestaltungsmöglichkeiten im Vergleich",
+      "instruction": "Ordne zu: Ist das eine geschützte Gestaltungsmöglichkeit in Deutschland oder eine Einschränkung, wie sie in Russland vorkommt?",
+      "categories": [
+        "Gestaltungsmöglichkeit in Deutschland",
+        "Einschränkung in Russland"
+      ],
+      "entries": [
+        {
+          "text": "Eine Bürgerinitiative sammelt Unterschriften gegen ein Regierungsprojekt.",
+          "target": 0,
+          "feedback": "Petitionen und Initiativen sind durch Grundrechte geschützt."
+        },
+        {
+          "text": "Eine Menschenrechtsorganisation nimmt Spenden aus dem Ausland an und arbeitet frei.",
+          "target": 0,
+          "feedback": "In Russland führt Geld aus dem Ausland leicht zur Einstufung als „ausländischer Agent“."
+        },
+        {
+          "text": "Ein Mann wird festgenommen, weil er allein mit einem Schild gegen den Krieg protestiert.",
+          "target": 1,
+          "feedback": "In Russland wurden seit 2022 selbst solche Einzelproteste bestraft."
+        },
+        {
+          "text": "Unabhängige Wahlbeobachter verfolgen die Auszählung der Stimmen.",
+          "target": 0,
+          "feedback": "Öffentliche Auszählung und freie Beobachtung sind in Deutschland gesichert."
+        },
+        {
+          "text": "Oppositionelle Kandidaten werden nicht zur Wahl zugelassen.",
+          "target": 1,
+          "feedback": "Der Ausschluss von Kandidaten ist ein typisches Mittel autoritärer Systeme."
+        },
+        {
+          "text": "Kritische Medien werden als „ausländische Agenten“ eingestuft.",
+          "target": 1,
+          "feedback": "Die Kennzeichnung soll Medien stigmatisieren und Leser abschrecken."
+        }
+      ],
+      "conclusion": "Der Vergleich zeigt: Pluralismus lebt von Freiheiten, die in autoritären Systemen gezielt eingeschränkt werden."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre, welche Grundrechte dem Einzelnen in Deutschland ermöglichen, die Gesellschaft mitzugestalten, und nenne je ein Beispiel.",
+        "hints": [
+          "Denke an Artikel 5, 8 und 9 GG.",
+          "Verbinde jedes Grundrecht mit einer Form des Engagements."
+        ],
+        "model": "Die Meinungsfreiheit nach Artikel 5 erlaubt mir, öffentlich Kritik zu üben, etwa in einem Leserbrief oder in sozialen Netzwerken. Die Versammlungsfreiheit nach Artikel 8 ermöglicht Demonstrationen, etwa für Klimaschutz. Die Vereinigungsfreiheit nach Artikel 9 erlaubt, Vereine und Initiativen zu gründen, etwa einen Jugendverein oder eine Bürgerinitiative gegen eine Straße. Zusammen sichern diese Rechte, dass viele Interessen in die Politik gelangen.",
+        "criteria": [
+          "Mindestens zwei Grundrechte zutreffend genannt",
+          "Je ein passendes Beispiel gegeben",
+          "Bedeutung für den Pluralismus erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Bewerte vor dem Hintergrund des Vergleichs mit Russland, wie pluralistisch die deutsche Gesellschaft ist, und benenne eine Gefahr für den Pluralismus in Deutschland.",
+        "hints": [
+          "Was unterscheidet die Lage grundsätzlich?",
+          "Denke an ungleiche Ressourcen, Polarisierung oder Hass im Netz."
+        ],
+        "model": "Im Vergleich mit Russland ist die deutsche Gesellschaft deutlich pluralistischer: Vereine, Medien und Initiativen können frei arbeiten, Kritik an der Regierung wird nicht bestraft, und unabhängige Gerichte schützen diese Rechte. Pluralismus ist aber auch hier gefährdet, etwa wenn Engagierte und Kommunalpolitiker durch Hass und Drohungen eingeschüchtert werden und sich zurückziehen, oder wenn finanzstarke Gruppen deutlich mehr Gehör finden. Ich bewerte die deutsche Gesellschaft daher als gefestigt pluralistisch, aber nicht unverletzlich.",
+        "criteria": [
+          "Unterschiede zu einem autoritären Staat belegt",
+          "Konkrete Gefahr in Deutschland benannt",
+          "Differenzierte Bewertung formuliert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pf12-lebensplanung",
+    "lb": 3,
+    "lehrplan": "PuG12 LB 3: Gesellschaftliche Lebenswirklichkeiten des Einzelnen · Pflichtthema Gesellschaftsstruktur",
+    "title": "Chancen und Grenzen der eigenen Lebensplanung",
+    "period": "LB 3 · Lebensplanung",
+    "intro": "Nach der FOS stehen dir viele Wege offen: Studium, Ausbildung, Arbeit, Auslandsjahr. Wie frei bist du wirklich, und was begrenzt deine Planung?",
+    "grundwissen": [
+      "Berufsfreiheit",
+      "Chancengleichheit",
+      "Bildungsmobilität",
+      "soziale Herkunft"
+    ],
+    "paragraphs": [
+      "In einem freiheitlichen, demokratischen und sozialen Staat bestimmt der Einzelne seinen Lebensweg weitgehend selbst. Artikel 12 GG garantiert die freie Wahl von Beruf, Arbeitsplatz und Ausbildungsstätte, Artikel 3 verbietet Benachteiligung wegen Geschlecht, Herkunft oder Behinderung. Das Bildungssystem in Bayern ist durchlässig: Über die Fachoberschule erreichst du nach der 12. Klasse die Fachhochschulreife, nach der 13. Klasse die fachgebundene oder mit einer zweiten Fremdsprache die allgemeine Hochschulreife.",
+      "Der Sozialstaat erweitert die Chancen: BAföG unterstützt Schülerinnen, Schüler und Studierende, deren Eltern die Ausbildung nicht finanzieren können; Aufstiegs-BAföG fördert Meisterkurse; Kindergeld, Elterngeld und Kinderbetreuung erleichtern die Gründung einer Familie. Auch Mobilität innerhalb der Europäischen Union erweitert deinen Handlungsspielraum.",
+      "Grenzen der Lebensplanung entstehen durch Ressourcen und Zufälle. In Deutschland hängt der Bildungserfolg stärker als in vielen anderen Industriestaaten von der sozialen Herkunft ab. Wohnkosten in Städten, regionale Ausbildungsmärkte, Krankheit, Pflege von Angehörigen oder wirtschaftliche Krisen können Pläne durchkreuzen. Auch der Staat setzt Grenzen, etwa durch Zulassungsbeschränkungen in Studiengängen.",
+      "Lebensplanung ist deshalb kein fester Plan, sondern eine Folge von Entscheidungen unter Unsicherheit. Wer Alternativen kennt, Unterstützungsangebote nutzt und Umwege nicht als Scheitern versteht, gewinnt Spielraum. Politisch bleibt die Frage, wie viel der Staat tun soll, damit Herkunft weniger über Lebenswege entscheidet."
+    ],
+    "takeaway": "Berufsfreiheit, Gleichheitsrechte, ein durchlässiges Bildungssystem und soziale Leistungen eröffnen große Gestaltungsräume. Soziale Herkunft, Wohnkosten, Krankheit oder Krisen begrenzen sie. Chancengleichheit bleibt eine politische Aufgabe.",
+    "sourceIds": [
+      "lehrplan",
+      "gg-art12",
+      "bafoeg",
+      "isb-fos"
+    ],
+    "figures": [
+      "pf12-lebensplanung"
+    ],
+    "diagramKind": "cards",
+    "diagram": [
+      {
+        "head": "Chance: Freiheit",
+        "body": "Art. 12 GG\nBerufs- und Ausbildungswahl",
+        "detail": "Du entscheidest selbst über Ausbildung, Studium und Beruf."
+      },
+      {
+        "head": "Chance: Durchlässigkeit",
+        "body": "FOS, BOS, Studium\nZweiter Bildungsweg",
+        "detail": "Abschlüsse lassen sich nachholen und aufbauen."
+      },
+      {
+        "head": "Chance: Sozialstaat",
+        "body": "BAföG, Kindergeld\nAufstiegs-BAföG",
+        "detail": "Leistungen sollen Chancen unabhängig vom Geldbeutel eröffnen."
+      },
+      {
+        "head": "Grenze: Herkunft",
+        "body": "Bildung und Einkommen\nder Eltern",
+        "detail": "In Deutschland hängt Bildungserfolg stark vom Elternhaus ab."
+      },
+      {
+        "head": "Grenze: Zufall und Krisen",
+        "body": "Krankheit, Pflege\nKrisen, Wohnkosten",
+        "detail": "Unvorhersehbares kann Pläne durchkreuzen."
+      }
+    ],
+    "quiz": {
+      "question": "Welcher Abschluss ist an der bayerischen Fachoberschule nach der 12. Klasse möglich?",
+      "answer": "Die Fachhochschulreife.",
+      "wrong": [
+        "Die allgemeine Hochschulreife ohne weitere Voraussetzungen.",
+        "Der mittlere Schulabschluss."
+      ],
+      "explanation": "Nach der 12. Klasse erwirbst du die Fachhochschulreife. Die fachgebundene oder allgemeine Hochschulreife folgt nach der 13. Klasse."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Chance oder Grenze?",
+      "instruction": "Ordne jede Situation ein: Erweitert sie den Spielraum der Lebensplanung oder begrenzt sie ihn?",
+      "categories": [
+        "erweitert den Spielraum",
+        "begrenzt den Spielraum"
+      ],
+      "entries": [
+        {
+          "text": "Eine Studentin erhält BAföG, weil ihre Eltern wenig verdienen.",
+          "target": 0,
+          "feedback": "Förderung gleicht fehlende Mittel aus."
+        },
+        {
+          "text": "Eine Absolventin findet in ihrer Region keinen passenden Ausbildungsplatz.",
+          "target": 1,
+          "feedback": "Regionale Märkte begrenzen die Wahl."
+        },
+        {
+          "text": "Ein Absolvent studiert mit Erasmus ein Semester in Spanien.",
+          "target": 0,
+          "feedback": "EU-Mobilität eröffnet neue Wege."
+        },
+        {
+          "text": "Eine junge Frau pflegt ihren kranken Vater und muss das Studium unterbrechen.",
+          "target": 1,
+          "feedback": "Familiäre Verantwortung kann Pläne verschieben."
+        },
+        {
+          "text": "Die Mieten in der Universitätsstadt sind höher als das BAföG für Wohnen.",
+          "target": 1,
+          "feedback": "Wohnkosten engen die Ortswahl ein."
+        },
+        {
+          "text": "Nach der Ausbildung erwirbt ein Geselle an der BOS die Hochschulreife.",
+          "target": 0,
+          "feedback": "Ein durchlässiges Bildungssystem lässt Umwege zu."
+        }
+      ],
+      "conclusion": "Lebensplanung bewegt sich zwischen rechtlicher Freiheit, sozialer Unterstützung und realen Grenzen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erläutere zwei Chancen und zwei Grenzen der Lebensplanung, die sich für dich nach der FOS ergeben.",
+        "hints": [
+          "Nutze Grundrechte, Bildungswege und Sozialleistungen.",
+          "Denke an Herkunft, Wohnkosten und Zufälle."
+        ],
+        "model": "Eine Chance ist die freie Berufs- und Ausbildungswahl nach Artikel 12 GG: Ich kann mit der Fachhochschulreife studieren oder eine Ausbildung beginnen. Eine zweite Chance ist die Förderung durch BAföG, wenn meine Eltern ein Studium nicht finanzieren können. Eine Grenze sind hohe Mieten in Universitätsstädten, die meine Ortswahl einschränken. Eine weitere Grenze kann die soziale Herkunft sein, weil Kontakte, Vorbilder und finanzielle Rücklagen ungleich verteilt sind.",
+        "criteria": [
+          "Zwei Chancen zutreffend erläutert",
+          "Zwei Grenzen zutreffend erläutert",
+          "Bezug zur eigenen Lebenslage hergestellt"
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile die Aussage: „In Deutschland kann jeder alles werden, wenn er sich nur anstrengt.“",
+        "hints": [
+          "Was spricht für die Aussage, was dagegen?",
+          "Beziehe Daten zum Zusammenhang von Herkunft und Bildung ein."
+        ],
+        "model": "Für die Aussage spricht, dass rechtlich alle Wege offenstehen, das Bildungssystem durchlässig ist und Förderungen wie BAföG Hürden senken. Viele Menschen haben über FOS, BOS oder den zweiten Bildungsweg einen Aufstieg geschafft. Dagegen spricht, dass der Bildungserfolg in Deutschland stärker als in vielen anderen Ländern von der Herkunft abhängt und Krankheit oder Krisen auch Fleißige zurückwerfen. Ich halte die Aussage deshalb für zu einfach: Anstrengung ist notwendig, aber nicht hinreichend; Chancengleichheit muss politisch weiter verbessert werden.",
+        "criteria": [
+          "Argumente für die Aussage gewürdigt",
+          "Gegenargumente mit Belegen genannt",
+          "Differenziertes Urteil formuliert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pf12-wandel",
+    "lb": 3,
+    "lehrplan": "PuG12 LB 3: Gesellschaftliche Lebenswirklichkeiten des Einzelnen · Pflichtthema Gesellschaftsstruktur",
+    "title": "Gesellschaftlicher Wandel als Kennzeichen moderner Gesellschaften",
+    "period": "LB 3 · Gesellschaftlicher Wandel",
+    "intro": "Smartphone, Homeoffice, Patchworkfamilie, alternde Bevölkerung: Moderne Gesellschaften verändern sich ständig. Wie reagierst du mit deinen eigenen Werten darauf?",
+    "grundwissen": [
+      "Wertewandel",
+      "Postmaterialismus",
+      "demografischer Wandel",
+      "Digitalisierung"
+    ],
+    "paragraphs": [
+      "Moderne Gesellschaften sind durch dauernden Wandel gekennzeichnet. Technische Neuerungen, wirtschaftliche Veränderungen, Bildungsexpansion und Migration verändern, wie Menschen arbeiten, zusammenleben und was sie für wichtig halten. Anders als in traditionellen Gesellschaften ist Wandel kein Ausnahmezustand, sondern Normalfall.",
+      "Ein Beispiel ist der Wertewandel. Der Politikwissenschaftler Ronald Inglehart beobachtete seit den 1970er-Jahren, dass Menschen, die in Wohlstand und Sicherheit aufwachsen, postmaterialistische Werte wie Selbstverwirklichung, Mitbestimmung und Umweltschutz höher gewichten als materielle Sicherheit. Andere Forscher betonen, dass viele Menschen alte und neue Werte verbinden, etwa Pflichtbewusstsein und Selbstentfaltung.",
+      "Weitere Beispiele sind der demografische Wandel mit einer älter werdenden Bevölkerung, die Digitalisierung, die Arbeit, Kommunikation und Öffentlichkeit verändert, und die Pluralisierung der Lebensformen: Neben der Ehe mit Kindern stehen Alleinerziehende, Patchwork- und Regenbogenfamilien sowie Alleinlebende.",
+      "Für die eigene Lebensgestaltung bedeutet Wandel neue Freiheiten, aber auch Unsicherheit. Werte, die Eltern selbstverständlich fanden, müssen neu begründet werden. Wer Wandel versteht, kann ihn aktiv gestalten, statt ihn nur zu erleiden, und kann prüfen, welche Werte ihm auch in einer veränderten Welt Orientierung geben."
+    ],
+    "takeaway": "Wandel ist ein Kennzeichen moderner Gesellschaften. Beispiele sind Wertewandel hin zu postmaterialistischen Werten, demografischer Wandel, Digitalisierung und vielfältigere Lebensformen. Er eröffnet Freiheiten und verlangt, eigene Werte bewusst zu begründen.",
+    "sourceIds": [
+      "lehrplan",
+      "wiki-postmaterialismus",
+      "destatis-demografie",
+      "bpb-sozialstruktur"
+    ],
+    "figures": [
+      "pf12-wandel"
+    ],
+    "diagramKind": "cards",
+    "diagram": [
+      {
+        "head": "Wertewandel",
+        "body": "Selbstentfaltung\nneben Pflicht",
+        "detail": "Postmaterialistische Werte gewinnen an Gewicht, ohne alte Werte ganz zu verdrängen."
+      },
+      {
+        "head": "Demografie",
+        "body": "älter, vielfältiger\nweniger Geburten",
+        "detail": "Die Bevölkerung altert, und Zuwanderung prägt die Zusammensetzung."
+      },
+      {
+        "head": "Digitalisierung",
+        "body": "Arbeit, Kommunikation\nÖffentlichkeit",
+        "detail": "Digitale Technik verändert, wie wir lernen, arbeiten und uns informieren."
+      },
+      {
+        "head": "Lebensformen",
+        "body": "Patchwork, Alleinerziehende\nRegenbogenfamilien",
+        "detail": "Neben der klassischen Familie werden viele Formen des Zusammenlebens selbstverständlicher."
+      }
+    ],
+    "quiz": {
+      "question": "Was beschreibt Ronald Inglehart mit dem Begriff des Postmaterialismus?",
+      "answer": "Menschen, die in Wohlstand aufwachsen, gewichten Selbstverwirklichung und Mitbestimmung höher als materielle Sicherheit.",
+      "wrong": [
+        "Menschen verzichten in reichen Ländern vollständig auf Konsum.",
+        "Materielle Werte werden in Krisenzeiten immer unwichtiger."
+      ],
+      "explanation": "Inglehart erklärt den Wertewandel mit den Bedingungen des Aufwachsens. In Krisen können materielle Werte wieder an Bedeutung gewinnen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Formen des Wandels erkennen",
+      "instruction": "Ordne jedes Beispiel einer Form gesellschaftlichen Wandels zu.",
+      "categories": [
+        "Wertewandel",
+        "demografischer Wandel",
+        "Digitalisierung",
+        "Wandel der Lebensformen"
+      ],
+      "entries": [
+        {
+          "text": "Junge Beschäftigte fragen im Vorstellungsgespräch zuerst nach Sinn und Arbeitszeitmodellen.",
+          "target": 0,
+          "feedback": "Selbstverwirklichung gewinnt neben Einkommen an Gewicht."
+        },
+        {
+          "text": "Auf einen Menschen im Rentenalter kommen immer weniger Erwerbstätige.",
+          "target": 1,
+          "feedback": "Die Bevölkerung altert."
+        },
+        {
+          "text": "Die Klasse organisiert ihre Gruppenarbeit über eine Lernplattform.",
+          "target": 2,
+          "feedback": "Digitale Werkzeuge verändern Lernen und Arbeiten."
+        },
+        {
+          "text": "Zwei Väter ziehen gemeinsam ein Kind groß.",
+          "target": 3,
+          "feedback": "Regenbogenfamilien sind Teil der Vielfalt der Lebensformen."
+        },
+        {
+          "text": "Viele Menschen engagieren sich lieber in Projekten als dauerhaft in einem Verein.",
+          "target": 0,
+          "feedback": "Bindungen werden flexibler; Engagement wird projektbezogen."
+        }
+      ],
+      "conclusion": "Wandel zeigt sich gleichzeitig auf vielen Ebenen, die sich gegenseitig verstärken."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Analysiere an einem gegenwärtigen Beispiel, wie sich gesellschaftlicher Wandel auf die Werte von Menschen auswirkt.",
+        "hints": [
+          "Wähle etwa die Arbeitswelt oder das Familienleben.",
+          "Nenne die Veränderung, die Ursache und die Folge für Werte."
+        ],
+        "model": "In der Arbeitswelt ist durch die Digitalisierung mobiles Arbeiten möglich geworden. Viele junge Beschäftigte legen deshalb mehr Wert auf flexible Arbeitszeiten und Sinn in der Arbeit als frühere Generationen, die Sicherheit und Aufstieg betonten. Das entspricht dem von Inglehart beschriebenen Wandel zu postmaterialistischen Werten. Zugleich zeigen Krisen, dass auch materielle Sicherheit wieder an Bedeutung gewinnt, sodass sich alte und neue Werte verbinden.",
+        "criteria": [
+          "Beispiel für Wandel zutreffend beschrieben",
+          "Ursache und Wirkung auf Werte analysiert",
+          "Bezug zu einer Theorie hergestellt"
+        ]
+      },
+      "2": {
+        "prompt": "Diskutiere, welche Konsequenzen der gesellschaftliche Wandel für deine eigene Lebensgestaltung hat, und bewerte, ob er für dich eher Chance oder Belastung ist.",
+        "hints": [
+          "Denke an Wahlfreiheit und Unsicherheit.",
+          "Begründe deine Bewertung mit eigenen Werten."
+        ],
+        "model": "Der Wandel eröffnet mir mehr Möglichkeiten als früheren Generationen: Ich kann Lebensformen, Berufe und Orte freier wählen, und digitale Technik macht Wissen leicht zugänglich. Zugleich muss ich mehr selbst entscheiden und Unsicherheit aushalten, etwa weil sich Berufe schnell verändern und Lebenswege weniger planbar sind. Für mich überwiegt die Chance, weil ich Freiheit und Selbstbestimmung hoch gewichte; ich halte es aber für wichtig, verlässliche Bindungen bewusst zu pflegen, um den Belastungen etwas entgegenzusetzen.",
+        "criteria": [
+          "Konsequenzen für die eigene Lebensgestaltung benannt",
+          "Chancen und Belastungen abgewogen",
+          "Bewertung mit eigenen Werten begründet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pf12-geschlechterrollen",
+    "lb": 3,
+    "choice": "Wahlthema LB 3: Vielfalt der Geschlechterrollen",
+    "lehrplan": "PuG12 LB 3: Gesellschaftliche Lebenswirklichkeiten des Einzelnen (Wahlthema): Vielfalt der Geschlechterrollen",
+    "title": "Vielfalt der Geschlechterrollen",
+    "period": "LB 3 · Wahlthema Geschlechterrollen",
+    "intro": "Bis 1977 durfte eine Ehefrau in der Bundesrepublik laut Gesetz nur erwerbstätig sein, soweit das mit ihren Pflichten in Ehe und Familie vereinbar war. Heute ist Gleichberechtigung Verfassungsauftrag, aber noch nicht überall Wirklichkeit.",
+    "grundwissen": [
+      "Gleichberechtigung (Art. 3 Abs. 2 GG)",
+      "Gender Pay Gap",
+      "Partnermonate",
+      "sexuelle Orientierung"
+    ],
+    "paragraphs": [
+      "Artikel 3 Absatz 2 GG bestimmt seit 1949: Männer und Frauen sind gleichberechtigt. Bis zur Umsetzung dauerte es lange. Erst seit 1977 sieht das Bürgerliche Gesetzbuch keine gesetzliche Aufgabenteilung in der Ehe mehr vor. 1994 wurde der Satz ergänzt, dass der Staat die tatsächliche Durchsetzung der Gleichberechtigung fördert und bestehende Nachteile beseitigt.",
+      "Das Selbstverständnis von Frauen hat sich stark verändert: Frauen erreichen inzwischen häufiger als Männer das Abitur und sind deutlich häufiger erwerbstätig als früher, allerdings viel öfter in Teilzeit als Männer. Daraus und aus der Berufswahl ergibt sich ein großer Teil der Lohnlücke zwischen Frauen und Männern, die das Statistische Bundesamt jedes Jahr als Gender Pay Gap veröffentlicht.",
+      "Auch das Selbstverständnis von Männern wandelt sich. Seit 2007 gibt es Elterngeld mit Partnermonaten, die verfallen, wenn nur ein Elternteil sie nimmt; der Anteil der Väter in Elternzeit ist seither deutlich gestiegen, meist allerdings für kurze Zeit. Rollenbilder vom Mann als alleinigem Ernährer verlieren an Bedeutung, prägen aber noch Erwartungen in Familien und Betrieben.",
+      "Die Vielfalt sexueller Orientierungen und geschlechtlicher Identitäten ist rechtlich zunehmend anerkannt. Seit 2017 können gleichgeschlechtliche Paare heiraten, seit 2024 erlaubt das Selbstbestimmungsgesetz, Geschlechtseintrag und Vornamen durch eine Erklärung beim Standesamt zu ändern. Über diese Fragen wird gesellschaftlich kontrovers diskutiert. Für das Grundgesetz bleibt maßgeblich, dass niemand wegen seines Geschlechts benachteiligt werden darf."
+    ],
+    "takeaway": "Gleichberechtigung ist seit 1949 Verfassungsgebot und seit 1994 ausdrücklicher Förderauftrag. Rollenbilder von Frauen und Männern haben sich stark gewandelt, Unterschiede bei Teilzeit, Löhnen und Sorgearbeit bestehen fort. Die Vielfalt sexueller Orientierungen ist rechtlich anerkannt.",
+    "sourceIds": [
+      "lehrplan",
+      "gg-art3",
+      "destatis-gpg",
+      "sbgg"
+    ],
+    "figures": [
+      "pf12-geschlechterrollen"
+    ],
+    "diagramKind": "chain",
+    "diagram": [
+      {
+        "head": "1949",
+        "body": "Art. 3 Abs. 2 GG\nGleichberechtigung",
+        "detail": "Elisabeth Selbert setzte den Satz im Parlamentarischen Rat durch."
+      },
+      {
+        "head": "1977",
+        "body": "Ende der Hausfrauenehe\nim BGB",
+        "detail": "Das Gesetz schreibt Ehepaaren keine Rollenverteilung mehr vor; beide dürfen erwerbstätig sein."
+      },
+      {
+        "head": "1994",
+        "body": "Förderauftrag\ndes Staates",
+        "detail": "Der Staat fördert die tatsächliche Gleichberechtigung."
+      },
+      {
+        "head": "2007 und 2017",
+        "body": "Elterngeld mit Partnermonaten\nEhe für alle",
+        "detail": "Neue Väterrollen und die Öffnung der Ehe."
+      }
+    ],
+    "quiz": {
+      "question": "Welche Neuerung von 2007 sollte Väter ermutigen, Elternzeit zu nehmen?",
+      "answer": "Partnermonate beim Elterngeld, die verfallen, wenn nur ein Elternteil Elternzeit nimmt.",
+      "wrong": [
+        "Eine gesetzliche Pflicht für alle Väter, ein Jahr zu Hause zu bleiben.",
+        "Die Abschaffung des Mutterschutzes."
+      ],
+      "explanation": "Die Partnermonate setzen einen Anreiz, ohne zu verpflichten. Der Anteil der Väter in Elternzeit ist seither deutlich gestiegen."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Stationen der Gleichberechtigung",
+      "instruction": "Bringe die Stationen in die richtige Reihenfolge.",
+      "categories": [],
+      "entries": [
+        {
+          "text": "Das Grundgesetz bestimmt: Männer und Frauen sind gleichberechtigt.",
+          "target": 0,
+          "feedback": "1949, durchgesetzt unter anderem von Elisabeth Selbert."
+        },
+        {
+          "text": "Das BGB verzichtet auf eine gesetzliche Aufgabenteilung in der Ehe.",
+          "target": 1,
+          "feedback": "1977: Ende der sogenannten Hausfrauenehe."
+        },
+        {
+          "text": "Der Staat wird verpflichtet, die tatsächliche Gleichberechtigung zu fördern.",
+          "target": 2,
+          "feedback": "1994: Ergänzung von Artikel 3 Absatz 2."
+        },
+        {
+          "text": "Elterngeld mit Partnermonaten wird eingeführt.",
+          "target": 3,
+          "feedback": "2007: ein Anreiz für Väter."
+        },
+        {
+          "text": "Gleichgeschlechtliche Paare dürfen heiraten.",
+          "target": 4,
+          "feedback": "2017: Ehe für alle."
+        }
+      ],
+      "conclusion": "Rechtliche Gleichstellung kam schrittweise. Die gesellschaftliche Wirklichkeit folgt ihr nur langsam."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erläutere, wie sich das Selbstverständnis von Frauen und Männern in Deutschland seit den 1970er-Jahren verändert hat.",
+        "hints": [
+          "Denke an Erwerbsarbeit, Bildung und Familie.",
+          "Welche Rolle spielen Gesetze wie das Elterngeld?"
+        ],
+        "model": "Frauen verstehen sich heute weit häufiger als eigenständig erwerbstätig; sie erreichen öfter als Männer das Abitur und sind viel häufiger berufstätig als früher, wenn auch öfter in Teilzeit. Bis 1977 sah das Gesetz noch die Hausfrauenehe vor. Männer verstehen sich zunehmend auch als aktive Väter; das Elterngeld mit Partnermonaten seit 2007 hat dazu beigetragen, dass viel mehr Väter Elternzeit nehmen, wenn auch meist kürzer als Mütter.",
+        "criteria": [
+          "Wandel des Selbstverständnisses von Frauen beschrieben",
+          "Wandel des Selbstverständnisses von Männern beschrieben",
+          "Rolle von Gesetzen einbezogen"
+        ]
+      },
+      "2": {
+        "prompt": "Bewerte, ob in Deutschland Gleichberechtigung erreicht ist, und leite eine Konsequenz für deine eigene Lebensgestaltung ab.",
+        "hints": [
+          "Unterscheide rechtliche und tatsächliche Gleichberechtigung.",
+          "Recherchiere den aktuellen Gender Pay Gap beim Statistischen Bundesamt."
+        ],
+        "model": "Rechtlich ist Gleichberechtigung weitgehend erreicht: Gesetze unterscheiden kaum noch nach Geschlecht, und Diskriminierung ist verboten. Tatsächlich bestehen Unterschiede fort, etwa beim Gender Pay Gap, den das Statistische Bundesamt jährlich ausweist, bei Teilzeit und bei der Verteilung der Sorgearbeit. Ich bewerte die Gleichberechtigung daher als rechtlich verwirklicht, tatsächlich aber unvollständig. Für mich folgt daraus, Aufgaben in einer Partnerschaft bewusst zu verhandeln und bei der Berufswahl nicht auf Rollenbilder zu achten, sondern auf Interessen.",
+        "criteria": [
+          "Rechtliche und tatsächliche Ebene unterschieden",
+          "Bewertung mit aktuellen Daten begründet",
+          "Persönliche Konsequenz abgeleitet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pf12-migration",
+    "lb": 3,
+    "choice": "Wahlthema LB 3: Migration und ihre Auswirkungen auf die Lebenswirklichkeit",
+    "lehrplan": "PuG12 LB 3: Gesellschaftliche Lebenswirklichkeiten des Einzelnen (Wahlthema): Migration und ihre Auswirkungen auf die Lebenswirklichkeit",
+    "title": "Migration und Integration in der eigenen Lebenswelt",
+    "period": "LB 3 · Wahlthema Migration",
+    "intro": "Schau dich in deiner Klasse um: Viele Mitschülerinnen und Mitschüler oder ihre Eltern sind zugewandert. Migration verändert Schulen, Gemeinden und das ganze Land.",
+    "grundwissen": [
+      "Einwanderungsgeschichte",
+      "Integration",
+      "Einbürgerung",
+      "kultureller Wandel"
+    ],
+    "paragraphs": [
+      "Deutschland ist ein Einwanderungsland. Rund ein Viertel der Bevölkerung hat eine Einwanderungsgeschichte, ist also selbst zugewandert oder hat zwei zugewanderte Elternteile. Die Gründe sind vielfältig: Arbeitsmigration seit den Anwerbeabkommen der 1950er- und 1960er-Jahre, Aussiedler, Freizügigkeit in der EU, Flucht vor Krieg und Verfolgung sowie Studium und Fachkräfteeinwanderung.",
+      "Migration verändert die Lebenswirklichkeit vor Ort. In vielen Klassen sprechen Schülerinnen und Schüler mehrere Sprachen, Religionen und Feste werden vielfältiger, neue Geschäfte und Vereine entstehen. In manchen Branchen wie Pflege, Gastronomie und Logistik wären viele Arbeitsplätze ohne Zugewanderte nicht besetzt.",
+      "Integration bedeutet, dass Zugewanderte gleichberechtigt teilhaben: an Bildung, Arbeit, Wohnen und Politik. Gelungene Integration zeigt sich etwa, wenn Kinder zugewanderter Eltern Abschlüsse machen, Betriebe gründen oder sich in Gemeinderäten engagieren. Probleme entstehen durch Sprachbarrieren, fehlende Anerkennung von Abschlüssen, Diskriminierung, beengte Wohnverhältnisse oder wenn sich Gruppen voneinander abschotten.",
+      "2024 wurde das Staatsangehörigkeitsrecht reformiert: Wer eingebürgert wird, muss seine bisherige Staatsangehörigkeit seither grundsätzlich nicht mehr aufgeben. Ob Migration als Bereicherung oder Belastung erlebt wird, hängt stark davon ab, wie gut Integration vor Ort gelingt. Kultureller Wandel betrifft dabei beide Seiten, die Zugewanderten und die Aufnahmegesellschaft."
+    ],
+    "takeaway": "Deutschland ist ein Einwanderungsland: Rund ein Viertel der Bevölkerung hat eine Einwanderungsgeschichte. Migration verändert Schulen, Arbeitswelt und Kultur. Integration heißt gleichberechtigte Teilhabe und gelingt über Sprache, Bildung, Arbeit und Begegnung.",
+    "sourceIds": [
+      "lehrplan",
+      "destatis-migration",
+      "stag"
+    ],
+    "figures": [
+      "pf12-migration"
+    ],
+    "diagramKind": "cards",
+    "diagram": [
+      {
+        "head": "Sprache",
+        "body": "Deutschkurse\nMehrsprachigkeit",
+        "detail": "Sprache öffnet den Zugang zu Bildung, Arbeit und Freundschaften."
+      },
+      {
+        "head": "Bildung",
+        "body": "Schulabschlüsse\nAnerkennung",
+        "detail": "Anerkannte Abschlüsse und Förderung in der Schule entscheiden über Chancen."
+      },
+      {
+        "head": "Arbeit",
+        "body": "Fachkräfte\nUnternehmensgründung",
+        "detail": "Erwerbsarbeit schafft Unabhängigkeit und Kontakte."
+      },
+      {
+        "head": "Teilhabe",
+        "body": "Vereine, Wahlen\nEinbürgerung",
+        "detail": "Wer mitentscheiden darf, fühlt sich zugehörig."
+      }
+    ],
+    "quiz": {
+      "question": "Was änderte die Reform des Staatsangehörigkeitsrechts 2024 für Menschen, die sich einbürgern lassen?",
+      "answer": "Sie müssen ihre bisherige Staatsangehörigkeit grundsätzlich nicht mehr aufgeben.",
+      "wrong": [
+        "Sie dürfen sich überhaupt nicht mehr einbürgern lassen.",
+        "Sie werden automatisch nach einem Jahr Aufenthalt eingebürgert."
+      ],
+      "explanation": "Die Reform erlaubt grundsätzlich die Mehrstaatigkeit. Weitere Voraussetzungen wie Sprachkenntnisse und Lebensunterhalt gelten weiter."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Gelungene Integration oder Integrationsproblem?",
+      "instruction": "Ordne jede Beobachtung aus einer Modellgemeinde zu.",
+      "categories": [
+        "gelungene Integration",
+        "Integrationsproblem",
+        "kultureller Wandel"
+      ],
+      "entries": [
+        {
+          "text": "Die Tochter syrischer Eltern macht an der FOS die Fachhochschulreife.",
+          "target": 0,
+          "feedback": "Bildungserfolg ist ein starkes Zeichen gelingender Integration."
+        },
+        {
+          "text": "Ein Arzt aus dem Ausland wartet zwei Jahre auf die Anerkennung seines Abschlusses.",
+          "target": 1,
+          "feedback": "Fehlende Anerkennung verschwendet Fähigkeiten."
+        },
+        {
+          "text": "Im Fußballverein spielen Jugendliche aus zwölf Herkunftsländern zusammen.",
+          "target": 0,
+          "feedback": "Vereine sind Orte der Begegnung."
+        },
+        {
+          "text": "Auf dem Stadtfest gibt es neben Weißwurst auch Börek und Falafel.",
+          "target": 2,
+          "feedback": "Alltagskultur verändert sich und wird vielfältiger."
+        },
+        {
+          "text": "Bewerber mit ausländisch klingendem Namen erhalten seltener Einladungen.",
+          "target": 1,
+          "feedback": "Diskriminierung erschwert Teilhabe."
+        }
+      ],
+      "conclusion": "Integration ist ein zweiseitiger Prozess. Ihr Gelingen hängt von Zugewanderten und Aufnahmegesellschaft ab."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Beschreibe, wie Migration die Zusammensetzung deiner Klasse, deiner Schule oder deines Heimatortes verändert hat, und erkläre eine Chance und ein Problem.",
+        "hints": [
+          "Denke an Sprachen, Religionen, Vereine, Geschäfte.",
+          "Nenne Bedingungen für gelingende Integration."
+        ],
+        "model": "In meiner Klasse haben mehrere Mitschüler Eltern, die aus anderen Ländern zugewandert sind; wir sprechen zusammen viele Sprachen. Eine Chance liegt darin, andere Sichtweisen kennenzulernen und Sprachkenntnisse zu nutzen, etwa für Austauschprojekte. Ein Problem kann entstehen, wenn Mitschüler wegen geringer Deutschkenntnisse dem Unterricht schwer folgen. Integration gelingt, wenn es frühe Sprachförderung, gemeinsame Aktivitäten und gegenseitigen Respekt gibt.",
+        "criteria": [
+          "Veränderung in der Lebenswelt beschrieben",
+          "Chance und Problem erklärt",
+          "Bedingungen gelingender Integration genannt"
+        ]
+      },
+      "2": {
+        "prompt": "Diskutiere die These, dass Migration für eine alternde Gesellschaft wie Deutschland eher Bereicherung als Belastung ist.",
+        "hints": [
+          "Denke an Arbeitsmarkt, Sozialsysteme und Kultur.",
+          "Berücksichtige Bedingungen, unter denen sich die Bilanz verändert."
+        ],
+        "model": "Für die These spricht, dass Deutschland altert und in Pflege, Handwerk und Industrie Fachkräfte fehlen; Zugewanderte zahlen Beiträge in die Sozialsysteme und bereichern Kultur und Wirtschaft. Dagegen spricht, dass Integration Geld und Zeit kostet und in manchen Städten Wohnungen, Kitas und Schulen überlastet sind. Ich stimme der These unter der Bedingung zu, dass Sprachförderung, Anerkennung von Abschlüssen und schneller Zugang zu Arbeit gelingen; dann überwiegt die Bereicherung deutlich.",
+        "criteria": [
+          "Argumente für die These belegt",
+          "Belastungen fair dargestellt",
+          "Bedingtes Urteil begründet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pf12-lebensalter",
+    "lb": 3,
+    "choice": "Wahlthema LB 3: Lebensalter und seine unterschiedlichen Ausprägungen",
+    "lehrplan": "PuG12 LB 3: Gesellschaftliche Lebenswirklichkeiten des Einzelnen (Wahlthema): Lebensalter und seine unterschiedlichen Ausprägungen",
+    "title": "Kindheit, Erwerbsleben, Alter: Lebensphasen im Wandel",
+    "period": "LB 3 · Wahlthema Lebensalter",
+    "intro": "Die Jugend dauert länger, der Berufseinstieg kommt später, das Rentenalter steigt und das Leben danach wird länger. Lebensphasen verschieben sich.",
+    "grundwissen": [
+      "Lebensphasen",
+      "Erwerbsbiografie",
+      "Regelaltersgrenze",
+      "Generationengerechtigkeit"
+    ],
+    "paragraphs": [
+      "Die Lebensphasen Kindheit, Jugend, Erwachsenenalter und Alter sind keine festen Größen, sondern gesellschaftlich geprägt. Kindheit gilt heute als eigene, schützenswerte Phase; Kinder haben Rechte, etwa auf gewaltfreie Erziehung, die seit 2000 im Bürgerlichen Gesetzbuch steht. Die Jugend hat sich durch längere Bildungswege ausgedehnt, sodass viele erst mit Mitte zwanzig wirtschaftlich selbstständig werden.",
+      "Die Erwerbsbiografie hat sich verändert. Das Modell der lebenslangen Anstellung beim selben Arbeitgeber ist seltener geworden. Viele Menschen wechseln Stellen und Berufe, bilden sich weiter, arbeiten zeitweise in Teilzeit, selbstständig oder in befristeten Verträgen. Brüche durch Arbeitslosigkeit, Elternzeit oder Pflege gehören für viele dazu.",
+      "Das Alter hat sich gewandelt, weil die Lebenserwartung gestiegen ist. Viele Menschen erleben nach dem Ende der Erwerbsarbeit noch zwei Jahrzehnte oder mehr, die ersten davon oft aktiv und gesund. Die Regelaltersgrenze für die gesetzliche Rente steigt bis 2031 schrittweise auf 67 Jahre. Zugleich wächst die Zahl hochbetagter und pflegebedürftiger Menschen.",
+      "Daraus ergeben sich Fragen der Generationengerechtigkeit: Wie lässt sich die umlagefinanzierte Rente sichern, wenn auf jeden Rentner weniger Beitragszahler kommen? Wie werden Pflege und Familie vereinbar? Und wie können Jung und Alt voneinander profitieren, etwa durch Mentoring oder Mehrgenerationenhäuser?"
+    ],
+    "takeaway": "Lebensphasen verschieben sich: Die Jugend verlängert sich, Erwerbsbiografien werden vielfältiger und brüchiger, das Alter dauert länger. Daraus entstehen Fragen der Generationengerechtigkeit, etwa bei Rente und Pflege.",
+    "sourceIds": [
+      "lehrplan",
+      "destatis-demografie",
+      "drv-altersgrenze",
+      "bgb-1631"
+    ],
+    "figures": [
+      "pf12-lebensalter"
+    ],
+    "diagramKind": "chain",
+    "diagram": [
+      {
+        "head": "Kindheit",
+        "body": "Schutzraum\nRechte des Kindes",
+        "detail": "Kinder haben ein Recht auf gewaltfreie Erziehung und Förderung."
+      },
+      {
+        "head": "Jugend",
+        "body": "länger durch Bildung\nspätere Selbstständigkeit",
+        "detail": "Viele bleiben bis Mitte zwanzig in Ausbildung oder Studium."
+      },
+      {
+        "head": "Erwerbsleben",
+        "body": "Wechsel, Weiterbildung\nBrüche",
+        "detail": "Die Normalbiografie mit einem Arbeitgeber wird seltener."
+      },
+      {
+        "head": "Alter",
+        "body": "länger, aktiver\nmehr Pflegebedarf",
+        "detail": "Höhere Lebenserwartung schafft Chancen und Herausforderungen."
+      }
+    ],
+    "quiz": {
+      "question": "Auf welches Alter steigt die Regelaltersgrenze der gesetzlichen Rente schrittweise bis 2031?",
+      "answer": "Auf 67 Jahre.",
+      "wrong": [
+        "Auf 70 Jahre.",
+        "Auf 63 Jahre."
+      ],
+      "explanation": "Die Regelaltersgrenze steigt seit 2012 schrittweise von 65 auf 67 Jahre; für alle ab Jahrgang 1964 gilt 67."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Welche Lebensphase verändert sich?",
+      "instruction": "Ordne jede Beobachtung der Lebensphase zu, die sie betrifft.",
+      "categories": [
+        "Kindheit und Jugend",
+        "Erwerbsleben",
+        "Alter"
+      ],
+      "entries": [
+        {
+          "text": "Viele junge Erwachsene wohnen bis Mitte zwanzig bei ihren Eltern.",
+          "target": 0,
+          "feedback": "Längere Ausbildungszeiten verschieben die Selbstständigkeit."
+        },
+        {
+          "text": "Eine Bankkauffrau lässt sich mit 45 Jahren zur Erzieherin umschulen.",
+          "target": 1,
+          "feedback": "Berufswechsel sind Teil moderner Erwerbsbiografien."
+        },
+        {
+          "text": "Ein Rentner engagiert sich ehrenamtlich als Lesepate.",
+          "target": 2,
+          "feedback": "Das aktive Alter eröffnet neue Rollen."
+        },
+        {
+          "text": "Die Zahl der Menschen über 80 Jahre wächst.",
+          "target": 2,
+          "feedback": "Hochaltrigkeit stellt neue Anforderungen an Pflege."
+        },
+        {
+          "text": "Eltern dürfen ihre Kinder nicht körperlich bestrafen.",
+          "target": 0,
+          "feedback": "Seit 2000 haben Kinder ein Recht auf gewaltfreie Erziehung."
+        },
+        {
+          "text": "Ein Ingenieur arbeitet mehrere Jahre als Selbstständiger, dann wieder angestellt.",
+          "target": 1,
+          "feedback": "Wechsel zwischen Beschäftigungsformen werden häufiger."
+        }
+      ],
+      "conclusion": "Jede Lebensphase hat sich verändert, und Veränderungen in einer Phase wirken auf die anderen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erläutere am Beispiel der Erwerbsbiografie, wie sich eine Lebensphase gewandelt hat, und nenne eine Folge für den Einzelnen.",
+        "hints": [
+          "Vergleiche mit der Generation deiner Großeltern.",
+          "Denke an Weiterbildung und Absicherung."
+        ],
+        "model": "Die Generation meiner Großeltern arbeitete oft jahrzehntelang beim selben Arbeitgeber. Heute wechseln viele Menschen mehrfach Stelle oder Beruf, arbeiten zeitweise selbstständig oder in Teilzeit und unterbrechen für Familie oder Pflege. Für den Einzelnen folgt daraus, dass lebenslanges Lernen nötig wird und die eigene Altersvorsorge sorgfältiger geplant werden muss, weil Lücken in der Erwerbsbiografie die Rente mindern können.",
+        "criteria": [
+          "Wandel der Erwerbsbiografie beschrieben",
+          "Vergleich mit früher hergestellt",
+          "Folge für den Einzelnen erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile, ob eine weitere Anhebung der Regelaltersgrenze über 67 Jahre hinaus gerecht wäre.",
+        "hints": [
+          "Bedenke Lebenserwartung und Beitragszahler.",
+          "Berücksichtige unterschiedliche Berufe."
+        ],
+        "model": "Für eine Anhebung spricht, dass die Lebenserwartung steigt und auf jeden Rentner immer weniger Beitragszahler kommen; eine längere Lebensarbeitszeit würde das Rentensystem entlasten und die jüngere Generation weniger belasten. Dagegen spricht, dass Menschen in körperlich harten Berufen oft nicht so lange arbeiten können und eine kürzere Lebenserwartung haben; für sie wäre eine Anhebung eine verdeckte Rentenkürzung. Ich halte eine pauschale Anhebung deshalb nicht für gerecht, wohl aber flexible Modelle, die längeres Arbeiten belohnen und für belastende Berufe Ausnahmen vorsehen.",
+        "criteria": [
+          "Argumente für die Anhebung benannt",
+          "Gerechtigkeitsprobleme abgewogen",
+          "Begründetes, differenziertes Urteil formuliert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pf12-sozialisation",
+    "lb": 3,
+    "choice": "Wahlthema LB 3: Sozialisation und Bildung",
+    "lehrplan": "PuG12 LB 3: Gesellschaftliche Lebenswirklichkeiten des Einzelnen (Wahlthema): Sozialisation und Bildung",
+    "title": "Sozialisation, Familie und lebenslanges Lernen",
+    "period": "LB 3 · Wahlthema Sozialisation und Bildung",
+    "intro": "Wer du bist, hast du nicht allein entschieden: Familie, Freunde, Schule und Medien haben dich geprägt. Und Lernen hört mit dem Abschluss nicht auf.",
+    "grundwissen": [
+      "Sozialisation",
+      "Familienformen",
+      "frühkindliche Förderung",
+      "lebenslanges Lernen"
+    ],
+    "paragraphs": [
+      "Sozialisation bezeichnet den Prozess, in dem Menschen Werte, Normen und Verhaltensweisen ihrer Gesellschaft erlernen und zugleich ihre eigene Persönlichkeit entwickeln. Die primäre Sozialisation findet vor allem in der Familie statt, die sekundäre in Kita, Schule, Ausbildung und Freundeskreis. Medien und soziale Netzwerke sind heute eine wichtige weitere Instanz.",
+      "Familien sind vielfältiger geworden. Neben verheirateten Eltern mit Kindern gibt es unverheiratete Paare, Alleinerziehende, Patchwork- und Regenbogenfamilien. Für die Entwicklung eines Kindes ist weniger die Form entscheidend als verlässliche Beziehungen, Zuwendung und Anregung. Zugleich prägt das Elternhaus durch Bildung, Sprache und Einkommen die Chancen stark.",
+      "Deshalb setzt die Politik auf frühe Förderung. Seit 2013 haben Kinder ab dem ersten Geburtstag einen Rechtsanspruch auf einen Betreuungsplatz. Ab dem Schuljahr 2026/27 wird schrittweise ein Anspruch auf Ganztagsbetreuung im Grundschulalter eingeführt. Gute Kitas und Ganztagsangebote können Unterschiede ausgleichen, vor allem bei der Sprache, wenn genug qualifiziertes Personal vorhanden ist.",
+      "In einer sich schnell wandelnden Arbeitswelt wird lebenslanges Lernen wichtiger. Weiterbildung, Umschulung, Meisterkurse oder ein späteres Studium gehören zu vielen Biografien. Die FOS selbst ist ein Beispiel für einen Bildungsweg, der Aufstieg ermöglicht. Wer gelernt hat zu lernen, kann sich auf neue Anforderungen einstellen."
+    ],
+    "takeaway": "Sozialisation geschieht in Familie, Kita, Schule, Freundeskreis und Medien. Familienformen sind vielfältiger geworden; entscheidend sind verlässliche Beziehungen. Frühe Förderung soll Herkunftsunterschiede ausgleichen, lebenslanges Lernen hält Chancen offen.",
+    "sourceIds": [
+      "lehrplan",
+      "wiki-sozialisation",
+      "sgb8-24",
+      "bmbfsfj-ganztag"
+    ],
+    "figures": [
+      "pf12-sozialisation"
+    ],
+    "diagramKind": "layers",
+    "diagramCentre": "Persönlichkeit",
+    "diagram": [
+      {
+        "head": "Familie",
+        "body": "primäre Sozialisation, Sprache, Werte",
+        "detail": "In der Familie werden grundlegende Werte, Sprache und Vertrauen gelernt."
+      },
+      {
+        "head": "Kita und Schule",
+        "body": "Regeln, Wissen, Gleichaltrige",
+        "detail": "Bildungseinrichtungen vermitteln Wissen und gesellschaftliche Regeln."
+      },
+      {
+        "head": "Freunde und Medien",
+        "body": "Gruppen, Vorbilder, soziale Netzwerke",
+        "detail": "Peers und Medien prägen Geschmack, Meinungen und Selbstbild."
+      },
+      {
+        "head": "Ausbildung und Beruf",
+        "body": "berufliche Sozialisation, Weiterbildung",
+        "detail": "Auch Erwachsene lernen weiter und verändern sich."
+      }
+    ],
+    "quiz": {
+      "question": "Seit wann haben Kinder ab dem ersten Geburtstag einen Rechtsanspruch auf einen Betreuungsplatz?",
+      "answer": "Seit 2013.",
+      "wrong": [
+        "Seit 1949.",
+        "Seit 2026."
+      ],
+      "explanation": "Der Rechtsanspruch nach § 24 SGB VIII gilt seit dem 1. August 2013. 2026 beginnt die schrittweise Einführung des Ganztagsanspruchs im Grundschulalter."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Sozialisationsinstanzen zuordnen",
+      "instruction": "Ordne jede Erfahrung der Instanz zu, die sie vor allem prägt.",
+      "categories": [
+        "Familie",
+        "Schule",
+        "Gleichaltrige",
+        "Medien"
+      ],
+      "entries": [
+        {
+          "text": "Ein Kind lernt beim Abendessen, anderen zuzuhören.",
+          "target": 0,
+          "feedback": "Alltägliche Regeln lernen Kinder zuerst zu Hause."
+        },
+        {
+          "text": "Eine Schülerin übernimmt die Leitung einer Projektgruppe.",
+          "target": 1,
+          "feedback": "Schule vermittelt auch Kooperation und Verantwortung."
+        },
+        {
+          "text": "Ein Jugendlicher ändert seinen Kleidungsstil, um zur Clique zu passen.",
+          "target": 2,
+          "feedback": "Peers sind in der Jugend besonders einflussreich."
+        },
+        {
+          "text": "Eine Influencerin prägt das Bild davon, was als schön gilt.",
+          "target": 3,
+          "feedback": "Medien vermitteln Vorbilder und Normen."
+        },
+        {
+          "text": "Großeltern erzählen von ihrer Kindheit und vermitteln Traditionen.",
+          "target": 0,
+          "feedback": "Die Familie gibt Werte über Generationen weiter."
+        }
+      ],
+      "conclusion": "Viele Instanzen wirken zugleich, und ihr Gewicht verschiebt sich im Lebenslauf."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erläutere den Unterschied zwischen primärer und sekundärer Sozialisation an Beispielen aus deinem Leben.",
+        "hints": [
+          "Wo hast du deine ersten Werte gelernt?",
+          "Was hat dir die Schule zusätzlich vermittelt?"
+        ],
+        "model": "Primäre Sozialisation findet in der Familie statt: Dort habe ich sprechen gelernt, grundlegende Regeln wie Rücksichtnahme und erste Werte wie Ehrlichkeit. Sekundäre Sozialisation geschieht in Einrichtungen wie Kita, Schule und Ausbildung: In der Schule habe ich gelernt, Leistung zu erbringen, mit Konflikten in einer Gruppe umzugehen und Meinungen sachlich zu vertreten. Beide Ebenen ergänzen sich, können aber auch in Spannung geraten.",
+        "criteria": [
+          "Begriffe korrekt unterschieden",
+          "Passende eigene Beispiele gegeben",
+          "Zusammenwirken der Ebenen erläutert"
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile, ob ein Ausbau von Kitas und Ganztagsschulen geeignet ist, Herkunftsunterschiede bei Bildungschancen zu verringern.",
+        "hints": [
+          "Welche Wirkung haben frühe Sprachförderung und Ganztag?",
+          "Welche Bedingungen müssen erfüllt sein?"
+        ],
+        "model": "Ein Ausbau kann Herkunftsunterschiede verringern, weil Kinder aus bildungsfernen oder nicht deutschsprachigen Familien früh Sprache und Anregung erhalten und im Ganztag Hilfe bei Hausaufgaben bekommen, die zu Hause fehlt. Die Wirkung hängt aber von der Qualität ab: Fehlen Fachkräfte oder sind Gruppen zu groß, bleibt der Ausgleich gering. Ich halte den Ausbau daher für geeignet, wenn er mit gut ausgebildetem Personal und gezielter Förderung verbunden ist; allein schafft er keine Chancengleichheit.",
+        "criteria": [
+          "Wirkungsweise des Ausbaus erklärt",
+          "Bedingungen und Grenzen benannt",
+          "Begründetes Urteil formuliert"
+        ]
+      }
+    }
+  }
+]
