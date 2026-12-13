@@ -1,0 +1,766 @@
+[
+  {
+    "id": "b13-summation",
+    "lb": 2,
+    "section": "2",
+    "tracks": [
+      "eA"
+    ],
+    "title": "Wie verrechnet das Neuron seine Eingänge?",
+    "period": "B13 LB 2 · Neuronale Informationsverarbeitung",
+    "intro": "Wie können viele kleine Eingänge gemeinsam einen Impuls auslösen oder verhindern?",
+    "paragraphs": [
+      "Ein erregendes postsynaptisches Potential depolarisiert die Membran lokal und erhöht die Chance auf einen Impuls. Öffnen sich etwa Chloridkanäle, kann die Membran negativer werden oder nahe dem Ruhewert stabil bleiben. Auch eine abgeschwächte Erregung ohne starke Hyperpolarisation ist Hemmung.",
+      "Gleichzeitige Eingänge an verschiedenen Synapsen wirken am Initialsegment zusammen. Ihre Entfernung und die Leitfähigkeiten beeinflussen das Ergebnis.",
+      "Folgen Potentiale derselben Synapse rasch, ist der erste Beitrag noch nicht abgeklungen. Ein lineares Summenmodell nähert dies nur grob an."
+    ],
+    "example": "Bei −70 mV und einer Schwelle von −55 mV genügen zweimal +8 mV im Additionsmodell. Mit einem zusätzlichen Beitrag von −4 mV endet die Summe bei −58 mV.",
+    "takeaway": "Lokale Potentiale können sich überlagern und gemeinsam die Auslöseschwelle erreichen oder verfehlen.",
+    "sourceIds": [
+      "lehrplan-ea"
+    ],
+    "quiz": {
+      "question": "Was ist zeitliche Summation?",
+      "answer": "Eine Synapse liefert rasch aufeinanderfolgende Beiträge.",
+      "wrong": [
+        "Mehrere Synapsen wirken gleichzeitig.",
+        "Zwei Aktionspotentiale verschmelzen zu einem höheren."
+      ],
+      "explanation": "Trifft das nächste Signal derselben Synapse ein, bevor das vorherige Potential abgeklungen ist, überlagern sich beide. Beiträge verschiedener Synapsen summieren sich räumlich."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "EPSP",
+        "IPSP",
+        "Räumlich",
+        "Zeitlich"
+      ],
+      "entries": [
+        {
+          "text": "Eine geöffnete Chloridpore schwächt die Erregung",
+          "target": 1,
+          "feedback": "IPSP – Öffnen sich etwa Chloridkanäle, kann die Membran negativer werden oder nahe dem Ruhewert stabil bleiben. Auch eine abgeschwächte Erregung ohne starke Hyperpolarisation ist Hemmung."
+        },
+        {
+          "text": "Zwei rasche Signale vom selben Eingang überlappen",
+          "target": 3,
+          "feedback": "Zeitlich – Folgen Potentiale derselben Synapse rasch, ist der erste Beitrag noch nicht abgeklungen. Ein lineares Summenmodell nähert dies nur grob an."
+        },
+        {
+          "text": "Beiträge von drei Orten treffen gleichzeitig ein",
+          "target": 2,
+          "feedback": "Räumlich – Gleichzeitige Eingänge an verschiedenen Synapsen wirken am Initialsegment zusammen. Ihre Entfernung und die Leitfähigkeiten beeinflussen das Ergebnis."
+        },
+        {
+          "text": "Ein lokaler Beitrag bringt die Schwelle näher",
+          "target": 0,
+          "feedback": "EPSP – Ein erregendes postsynaptisches Potential depolarisiert die Membran lokal und erhöht die Chance auf einen Impuls."
+        }
+      ],
+      "conclusion": "Lokale Potentiale können sich überlagern und gemeinsam die Auslöseschwelle erreichen oder verfehlen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wie können viele kleine Eingänge gemeinsam einen Impuls auslösen oder verhindern? Beschreibe zuerst, was du im Beispiel beobachtest. Erkläre es dann mit den Begriffen „EPSP“ und „IPSP“.",
+        "hints": [
+          "Beginne mit „EPSP“. Ein lokaler Beitrag bringt die Schwelle näher",
+          "Welche Rolle spielt „Räumlich“ für deine Erklärung?"
+        ],
+        "model": "Ein erregendes postsynaptisches Potential depolarisiert die Membran lokal und erhöht die Chance auf einen Impuls. Öffnen sich etwa Chloridkanäle, kann die Membran negativer werden oder nahe dem Ruhewert stabil bleiben. Auch eine abgeschwächte Erregung ohne starke Hyperpolarisation ist Hemmung. Bei −70 mV und einer Schwelle von −55 mV genügen zweimal +8 mV im Additionsmodell. Mit einem zusätzlichen Beitrag von −4 mV endet die Summe bei −58 mV. Lokale Potentiale können sich überlagern und gemeinsam die Auslöseschwelle erreichen oder verfehlen.",
+        "criteria": [
+          "EPSP fachlich eingeordnet",
+          "IPSP im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Drei Eingänge liefern je +6 mV bei −70 mV Ruhe und −55 mV Schwelle. Vergleiche gleichzeitiges und weit versetztes Eintreffen.",
+        "hints": [
+          "Achte auf den Aspekt „Summe“.",
+          "Prüfe auch den Punkt „Einzelwert“."
+        ],
+        "model": "Gleichzeitig ergeben sich im linearen Modell −52 mV und ein Impuls. Bei vollständigem Abklingen werden jeweils nur −64 mV erreicht. Die zeitliche Überlappung entscheidet.",
+        "criteria": [
+          "Summe",
+          "Einzelwert",
+          "Schwellenvergleich"
+        ]
+      }
+    },
+    "figures": [
+      "b13-summation"
+    ],
+    "lab": "summation"
+  },
+  {
+    "id": "b13-messung",
+    "lb": 2,
+    "section": "2",
+    "tracks": [
+      "eA"
+    ],
+    "title": "Was messen ENG und EKG?",
+    "period": "B13 LB 2 · Neuronale Informationsverarbeitung",
+    "intro": "Warum brauchst du zur Messung der Nervenleitgeschwindigkeit zwei Reizorte?",
+    "paragraphs": [
+      "Die Elektroneurographie erfasst elektrisch ausgelöste Antworten peripherer Nerven oder zugehöriger Muskeln. Zwei Reizorte erlauben eine Geschwindigkeitsbestimmung. Teile den Abstand der Reizorte durch die Differenz der Antwortzeiten. Gemeinsame Verzögerungen etwa an der Endplatte fallen dabei heraus.",
+      "Das Elektrokardiogramm erfasst an der Körperoberfläche Spannungsänderungen aus dem Herzmuskel. Die QRS-Gruppe steht für die Erregungsausbreitung in den Kammern.",
+      "Abstände aufeinanderfolgender R-Zacken zeigen die zeitliche Folge der Kammererregungen. Eine Aufzeichnung kann Hinweise auf Rhythmusstörungen geben."
+    ],
+    "example": "Bei 20 cm zusätzlichem Leitungsweg und 4 ms zusätzlicher Latenz ergeben 0,20 m geteilt durch 0,004 s eine Nervenleitgeschwindigkeit von 50 m/s.",
+    "takeaway": "Die Wahl des Messverfahrens hängt davon ab, welches Gewebe das elektrische Signal erzeugt.",
+    "sourceIds": [
+      "lehrplan-ea"
+    ],
+    "quiz": {
+      "question": "Was bildet das EKG direkt ab?",
+      "answer": "Elektrische Summenaktivität des Herzens.",
+      "wrong": [
+        "Einzelne Impulse des Sehnervs.",
+        "Den Blutdruck in der Aorta."
+      ],
+      "explanation": "Elektroden auf der Haut erfassen Spannungsänderungen, die viele Herzmuskelzellen gemeinsam erzeugen. Der Blutdruck ist eine mechanische Größe und erfordert eine andere Messung."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "ENG",
+        "Latenz",
+        "EKG",
+        "Rhythmus"
+      ],
+      "entries": [
+        {
+          "text": "Summensignal des Herzmuskels",
+          "target": 2,
+          "feedback": "EKG – Das Elektrokardiogramm erfasst an der Körperoberfläche Spannungsänderungen aus dem Herzmuskel. Die QRS-Gruppe steht für die Erregungsausbreitung in den Kammern."
+        },
+        {
+          "text": "Abstand aufeinanderfolgender R-Zacken",
+          "target": 3,
+          "feedback": "Rhythmus – Abstände aufeinanderfolgender R-Zacken zeigen die zeitliche Folge der Kammererregungen. Eine Aufzeichnung kann Hinweise auf Rhythmusstörungen geben."
+        },
+        {
+          "text": "Periphere Nervenfunktion prüfen",
+          "target": 0,
+          "feedback": "ENG – Die Elektroneurographie erfasst elektrisch ausgelöste Antworten peripherer Nerven oder zugehöriger Muskeln. Zwei Reizorte erlauben eine Geschwindigkeitsbestimmung."
+        },
+        {
+          "text": "Zeit vom Reiz bis zur Antwort",
+          "target": 1,
+          "feedback": "Latenz – Teile den Abstand der Reizorte durch die Differenz der Antwortzeiten. Gemeinsame Verzögerungen etwa an der Endplatte fallen dabei heraus."
+        }
+      ],
+      "conclusion": "Die Wahl des Messverfahrens hängt davon ab, welches Gewebe das elektrische Signal erzeugt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Warum brauchst du zur Messung der Nervenleitgeschwindigkeit zwei Reizorte? Beschreibe zuerst, was du im Beispiel beobachtest. Erkläre es dann mit den Begriffen „ENG“ und „Latenz“.",
+        "hints": [
+          "Beginne mit „ENG“. Periphere Nervenfunktion prüfen",
+          "Welche Rolle spielt „EKG“ für deine Erklärung?"
+        ],
+        "model": "Die Elektroneurographie erfasst elektrisch ausgelöste Antworten peripherer Nerven oder zugehöriger Muskeln. Zwei Reizorte erlauben eine Geschwindigkeitsbestimmung. Teile den Abstand der Reizorte durch die Differenz der Antwortzeiten. Gemeinsame Verzögerungen etwa an der Endplatte fallen dabei heraus. Bei 20 cm zusätzlichem Leitungsweg und 4 ms zusätzlicher Latenz ergeben 0,20 m geteilt durch 0,004 s eine Nervenleitgeschwindigkeit von 50 m/s. Die Wahl des Messverfahrens hängt davon ab, welches Gewebe das elektrische Signal erzeugt.",
+        "criteria": [
+          "ENG fachlich eingeordnet",
+          "Latenz im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Vergleiche bei gleichem Abstand von 30 cm die Latenzpaare 3 und 9 ms sowie 4 und 14 ms. Welche Grenze hat die Deutung?",
+        "hints": [
+          "Achte auf den Aspekt „Zeitdifferenzen“.",
+          "Prüfe auch den Punkt „Geschwindigkeiten“."
+        ],
+        "model": "Die Differenzen betragen 6 und 10 ms. Das ergibt 50 und 30 m/s. Die zweite Leitung ist langsamer, die Ursache lässt sich daraus allein nicht bestimmen.",
+        "criteria": [
+          "Zeitdifferenzen",
+          "Geschwindigkeiten",
+          "Aussagegrenze"
+        ]
+      }
+    },
+    "figures": [
+      "b13-messung"
+    ],
+    "lab": "messung"
+  },
+  {
+    "id": "b13-lernen",
+    "lb": 2,
+    "section": "2",
+    "tracks": [
+      "eA"
+    ],
+    "title": "Wie verändert Übung ein Netzwerk?",
+    "period": "B13 LB 2 · Neuronale Informationsverarbeitung",
+    "intro": "Was kann sich beim Üben ändern, obwohl die Zahl der Nervenzellen gleich bleibt?",
+    "paragraphs": [
+      "Beim Lernen ändern sich Verbindungen in neuronalen Netzen. Wiederholt gemeinsam aktive Zellen können ihre Kopplung verstärken. Bei gleicher Reizung kann die Antwort wachsen, etwa durch mehr postsynaptische Rezeptoren. Verbindungen können auch schwächer werden.",
+      "Langfristig können neue dendritische Dornen und synaptische Kontakte entstehen oder bestehende verschwinden. Diese Umbauten verändern mögliche Signalwege.",
+      "Veränderte Gewichtung und Verschaltung erleichtern die erneute Aktivierung eines Musters. Gedächtnisleistungen nutzen das Zusammenspiel vieler Zellen."
+    ],
+    "example": "Nach Übung löst derselbe Eingang statt 2 nun 4 mV aus. Das zeigt eine Funktionsänderung. Erst zusätzliche Bilddaten könnten neue Kontakte belegen.",
+    "takeaway": "Funktionelle Plastizität verändert die Signalwirkung, strukturelle Plastizität die Verschaltung.",
+    "sourceIds": [
+      "lehrplan-ea"
+    ],
+    "quiz": {
+      "question": "Was belegt strukturelle neuronale Plastizität unmittelbar?",
+      "answer": "Ein neu entstandener synaptischer Kontakt.",
+      "wrong": [
+        "Ein einmalig stärkerer Reiz.",
+        "Ein kürzerer Abstand zwischen zwei Impulsen."
+      ],
+      "explanation": "Ein neuer Kontakt verändert die Verschaltung der Zellen. Ein stärkerer Reiz kann die Aktivität kurzfristig erhöhen, ohne dass ein neuer Kontakt entsteht."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "Netzwerk",
+        "Funktion",
+        "Struktur",
+        "Gedächtnis"
+      ],
+      "entries": [
+        {
+          "text": "Ein bekanntes Aktivitätsmuster wird leichter abgerufen",
+          "target": 3,
+          "feedback": "Gedächtnis – Veränderte Gewichtung und Verschaltung erleichtern die erneute Aktivierung eines Musters. Gedächtnisleistungen nutzen das Zusammenspiel vieler Zellen."
+        },
+        {
+          "text": "Zusätzliche dendritische Dornen",
+          "target": 2,
+          "feedback": "Struktur – Langfristig können neue dendritische Dornen und synaptische Kontakte entstehen oder bestehende verschwinden. Diese Umbauten verändern mögliche Signalwege."
+        },
+        {
+          "text": "Mehr Rezeptoren am selben Kontakt",
+          "target": 1,
+          "feedback": "Funktion – Bei gleicher Reizung kann die Antwort wachsen, etwa durch mehr postsynaptische Rezeptoren. Verbindungen können auch schwächer werden."
+        },
+        {
+          "text": "Gemeinsam aktive Zellverbände",
+          "target": 0,
+          "feedback": "Netzwerk – Beim Lernen ändern sich Verbindungen in neuronalen Netzen. Wiederholt gemeinsam aktive Zellen können ihre Kopplung verstärken."
+        }
+      ],
+      "conclusion": "Funktionelle Plastizität verändert die Signalwirkung, strukturelle Plastizität die Verschaltung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Was kann sich beim Üben ändern, obwohl die Zahl der Nervenzellen gleich bleibt? Nutze „Netzwerk“ und „Funktion“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "hints": [
+          "Beginne mit „Netzwerk“. Gemeinsam aktive Zellverbände",
+          "Welche Rolle spielt „Struktur“ für deine Erklärung?"
+        ],
+        "model": "Beim Lernen ändern sich Verbindungen in neuronalen Netzen. Wiederholt gemeinsam aktive Zellen können ihre Kopplung verstärken. Bei gleicher Reizung kann die Antwort wachsen, etwa durch mehr postsynaptische Rezeptoren. Verbindungen können auch schwächer werden. Nach Übung löst derselbe Eingang statt 2 nun 4 mV aus. Das zeigt eine Funktionsänderung. Erst zusätzliche Bilddaten könnten neue Kontakte belegen. Funktionelle Plastizität verändert die Signalwirkung, strukturelle Plastizität die Verschaltung.",
+        "criteria": [
+          "Netzwerk fachlich eingeordnet",
+          "Funktion im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Bildserie zeigt gleich viele Kontakte vor und nach dem Lernen. Widerlegt das Plastizität? Plane eine ergänzende Beobachtung.",
+        "hints": [
+          "Achte auf den Aspekt „Bilanzgrenze“.",
+          "Prüfe auch den Punkt „Verlauf“."
+        ],
+        "model": "Gleiche Zahlen können Austausch verdecken. Verfolge einzelne Kontakte über die Zeit. Vergleiche zusätzlich die postsynaptische Antwort auf denselben Eingang, um Funktionsänderungen zu erkennen.",
+        "criteria": [
+          "Bilanzgrenze",
+          "Verlauf",
+          "Funktionsmessung"
+        ]
+      }
+    },
+    "figures": [
+      "b13-lernen"
+    ]
+  },
+  {
+    "id": "b13-stoerungen",
+    "lb": 2,
+    "section": "2",
+    "tracks": [
+      "eA"
+    ],
+    "title": "Multiple Sklerose und Parkinson vergleichen",
+    "period": "B13 LB 2 · Neuronale Informationsverarbeitung",
+    "intro": "Warum können sehr unterschiedliche Störungen ähnliche Bewegungsprobleme verursachen?",
+    "paragraphs": [
+      "Bei Multipler Sklerose schädigen Entzündungsprozesse im zentralen Nervensystem unter anderem Myelinscheiden und auch Axone. Lokale Ströme können zu schwach für den nächsten Schnürring werden. Je nach betroffener Bahn sind etwa Sehprobleme oder Muskelschwäche möglich.",
+      "Bei Parkinson gehen unter anderem dopaminbildende Zellen der Substantia nigra verloren. Dadurch verändert sich die Signalverarbeitung in den Basalganglien.",
+      "Gestörte Regelkreise erschweren flüssige Bewegungen. Verlangsamung, Muskelsteifheit und manchmal Ruhezittern sind typische Zeichen."
+    ],
+    "example": "Ein verlangsamtes Signal in einer geschädigten Sehbahn passt zum Verlust von Isolation. Schwierigkeiten beim Bewegungsstart lassen sich dagegen auch durch veränderte Netzsteuerung erklären.",
+    "takeaway": "Leitungsstörungen und veränderte Botenstoffwirkung können beide die Bewegung beeinträchtigen.",
+    "sourceIds": [
+      "lehrplan-ea",
+      "ms",
+      "parkinson"
+    ],
+    "quiz": {
+      "question": "Was verändert bei Parkinson die Bewegungssteuerung besonders?",
+      "answer": "Weniger dopaminerge Signale in den Basalganglien.",
+      "wrong": [
+        "Mehr Isolation an allen Axonen.",
+        "Fehlende Acetylcholinrezeptoren aller Muskeln."
+      ],
+      "explanation": "Gehen dopaminbildende Nervenzellen der Substantia nigra zugrunde, fehlt den Basalganglien ein Teil ihrer steuernden Signale. Dadurch kann es schwerer werden, Bewegungen einzuleiten."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "Myelinschaden",
+        "Leitungsblock",
+        "Dopamin",
+        "Motorik"
+      ],
+      "entries": [
+        {
+          "text": "Weniger Signalstoff aus der Substantia nigra",
+          "target": 2,
+          "feedback": "Dopamin – Bei Parkinson gehen unter anderem dopaminbildende Zellen der Substantia nigra verloren. Dadurch verändert sich die Signalverarbeitung in den Basalganglien."
+        },
+        {
+          "text": "Nächster Schnürring erreicht die Schwelle nicht",
+          "target": 1,
+          "feedback": "Leitungsblock – Lokale Ströme können zu schwach für den nächsten Schnürring werden. Je nach betroffener Bahn sind etwa Sehprobleme oder Muskelschwäche möglich."
+        },
+        {
+          "text": "Entzündlich veränderte Isolierschicht",
+          "target": 0,
+          "feedback": "Myelinschaden – Bei Multipler Sklerose schädigen Entzündungsprozesse im zentralen Nervensystem unter anderem Myelinscheiden und auch Axone."
+        },
+        {
+          "text": "Eine Bewegung beginnt nur zögernd",
+          "target": 3,
+          "feedback": "Motorik – Gestörte Regelkreise erschweren flüssige Bewegungen. Verlangsamung, Muskelsteifheit und manchmal Ruhezittern sind typische Zeichen."
+        }
+      ],
+      "conclusion": "Leitungsstörungen und veränderte Botenstoffwirkung können beide die Bewegung beeinträchtigen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Warum können sehr unterschiedliche Störungen ähnliche Bewegungsprobleme verursachen? Nutze „Myelinschaden“ und „Leitungsblock“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "hints": [
+          "Beginne mit „Myelinschaden“. Entzündlich veränderte Isolierschicht",
+          "Welche Rolle spielt „Dopamin“ für deine Erklärung?"
+        ],
+        "model": "Bei Multipler Sklerose schädigen Entzündungsprozesse im zentralen Nervensystem unter anderem Myelinscheiden und auch Axone. Lokale Ströme können zu schwach für den nächsten Schnürring werden. Je nach betroffener Bahn sind etwa Sehprobleme oder Muskelschwäche möglich. Ein verlangsamtes Signal in einer geschädigten Sehbahn passt zum Verlust von Isolation. Schwierigkeiten beim Bewegungsstart lassen sich dagegen auch durch veränderte Netzsteuerung erklären. Leitungsstörungen und veränderte Botenstoffwirkung können beide die Bewegung beeinträchtigen.",
+        "criteria": [
+          "Myelinschaden fachlich eingeordnet",
+          "Leitungsblock im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Modell setzt alle Bewegungsprobleme mit langsamen Axonen gleich. Prüfe es an beiden Erkrankungen.",
+        "hints": [
+          "Achte auf den Aspekt „Isolation“.",
+          "Prüfe auch den Punkt „Dopamin“."
+        ],
+        "model": "Bei MS kann geschädigtes Myelin die Leitung bremsen. Bei Parkinson verändert Dopaminverlust die Netzaktivität. Ein reines Leitungsmodell übersieht die Steuerung und erlaubt keine Diagnose.",
+        "criteria": [
+          "Isolation",
+          "Dopamin",
+          "Modellgrenze"
+        ]
+      }
+    },
+    "figures": [
+      "b13-stoerungen"
+    ]
+  },
+  {
+    "id": "b13-stress",
+    "lb": 2,
+    "section": "2",
+    "tracks": [
+      "eA"
+    ],
+    "title": "Zwei Wege der Stressantwort",
+    "period": "B13 LB 2 · Neuronale Informationsverarbeitung",
+    "intro": "Warum reagiert das Herz schneller als manche Stoffwechselprozesse auf Stress?",
+    "paragraphs": [
+      "Bewertet das Gehirn eine Situation als belastend, koordiniert der Hypothalamus neuronale und hormonelle Antworten. Nervenimpulse erreichen das Nebennierenmark. Es gibt unter anderem Adrenalin ins Blut ab. Die Herzfrequenz kann rasch steigen.",
+      "Der Hypothalamus setzt CRH frei. Der Hypophysenvorderlappen antwortet mit ACTH, das über das Blut zur Nebennierenrinde gelangt.",
+      "Die Rinde setzt Cortisol frei. Es bindet an intrazelluläre Rezeptoren und beeinflusst unter anderem die Genexpression. Diese Wirkungen setzen langsamer ein und halten länger an."
+    ],
+    "example": "Beim Startsignal eines Rennens steigt der Puls innerhalb kurzer Zeit. Die langsamere hormonelle Achse unterstützt bei anhaltender Belastung die Energiebereitstellung.",
+    "takeaway": "Beide Stresswege verbinden Nervensignale mit Hormonen, unterscheiden sich aber in Weg und Zeitverlauf.",
+    "sourceIds": [
+      "lehrplan-ea"
+    ],
+    "quiz": {
+      "question": "Was stimuliert die Cortisolabgabe aus der Nebennierenrinde?",
+      "answer": "ACTH aus der Hypophyse.",
+      "wrong": [
+        "Adrenalin aus der Hypophyse.",
+        "CRH aus dem Nebennierenmark."
+      ],
+      "explanation": "CRH aus dem Hypothalamus regt zunächst die Hypophyse an. Erst deren ACTH erreicht über das Blut die Nebennierenrinde und fördert dort die Cortisolabgabe."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "Hypothalamus",
+        "Sympathikus",
+        "Hypophyse",
+        "Zielzelle"
+      ],
+      "entries": [
+        {
+          "text": "Nervenimpulse erreichen das Nebennierenmark",
+          "target": 1,
+          "feedback": "Sympathikus – Nervenimpulse erreichen das Nebennierenmark. Es gibt unter anderem Adrenalin ins Blut ab. Die Herzfrequenz kann rasch steigen."
+        },
+        {
+          "text": "ACTH wird ins Blut abgegeben",
+          "target": 2,
+          "feedback": "Hypophyse – Der Hypothalamus setzt CRH frei. Der Hypophysenvorderlappen antwortet mit ACTH, das über das Blut zur Nebennierenrinde gelangt."
+        },
+        {
+          "text": "Zentrale Koordination beider Wege",
+          "target": 0,
+          "feedback": "Hypothalamus – Bewertet das Gehirn eine Situation als belastend, koordiniert der Hypothalamus neuronale und hormonelle Antworten."
+        },
+        {
+          "text": "Cortisol verändert die Genexpression",
+          "target": 3,
+          "feedback": "Zielzelle – Die Rinde setzt Cortisol frei. Es bindet an intrazelluläre Rezeptoren und beeinflusst unter anderem die Genexpression. Diese Wirkungen setzen langsamer ein und halten länger an."
+        }
+      ],
+      "conclusion": "Beide Stresswege verbinden Nervensignale mit Hormonen, unterscheiden sich aber in Weg und Zeitverlauf."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Warum reagiert das Herz schneller als manche Stoffwechselprozesse auf Stress? Nutze „Hypothalamus“ und „Sympathikus“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "hints": [
+          "Beginne mit „Hypothalamus“. Zentrale Koordination beider Wege",
+          "Welche Rolle spielt „Hypophyse“ für deine Erklärung?"
+        ],
+        "model": "Bewertet das Gehirn eine Situation als belastend, koordiniert der Hypothalamus neuronale und hormonelle Antworten. Nervenimpulse erreichen das Nebennierenmark. Es gibt unter anderem Adrenalin ins Blut ab. Die Herzfrequenz kann rasch steigen. Beim Startsignal eines Rennens steigt der Puls innerhalb kurzer Zeit. Die langsamere hormonelle Achse unterstützt bei anhaltender Belastung die Energiebereitstellung. Beide Stresswege verbinden Nervensignale mit Hormonen, unterscheiden sich aber in Weg und Zeitverlauf.",
+        "criteria": [
+          "Hypothalamus fachlich eingeordnet",
+          "Sympathikus im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Modell unterbricht ausschließlich die ACTH-Übertragung. Sage die Folgen für beide Stresswege voraus.",
+        "hints": [
+          "Achte auf den Aspekt „Rinde“.",
+          "Prüfe auch den Punkt „Mark“."
+        ],
+        "model": "Die Rinde bekommt weniger Antrieb zur Cortisolabgabe. Die direkte sympathische Ansteuerung des Marks bleibt erhalten. Eine schnelle Adrenalinantwort ist weiterhin möglich.",
+        "criteria": [
+          "Rinde",
+          "Mark",
+          "Zeitverlauf"
+        ]
+      }
+    },
+    "figures": [
+      "b13-stress"
+    ]
+  },
+  {
+    "id": "b13-cortisol",
+    "lb": 2,
+    "section": "2",
+    "tracks": [
+      "eA"
+    ],
+    "title": "Cortisol und Blutzucker",
+    "period": "B13 LB 2 · Neuronale Informationsverarbeitung",
+    "intro": "Wie kann ein Stresshormon die eigene Bildung bremsen und zugleich die Zuckerbereitstellung erhöhen?",
+    "paragraphs": [
+      "Steigendes Cortisol hemmt im Hypothalamus die CRH- und in der Hypophyse die ACTH-Freisetzung. Sinkt der Spiegel, lässt die Hemmung nach. Cortisol fördert die Glucoseneubildung in der Leber. So stehen bei Belastung zusätzliche Energieträger bereit.",
+      "Bei hohem Blutzucker fördert Insulin die Glucoseaufnahme etwa in Muskelzellen. Bei niedrigem Wert regt Glucagon die Glucosefreisetzung der Leber an.",
+      "Länger erhöhte Cortisolwerte können die Insulinwirkung abschwächen. Zur Stabilisierung des Blutzuckers kann dann mehr Insulin nötig sein."
+    ],
+    "example": "In einem Modell steigen Blutzucker und Insulin zugleich. Das ist bei verminderter Empfindlichkeit möglich, weil dieselbe Insulinmenge weniger Aufnahme bewirkt.",
+    "takeaway": "Ein Endhormon kann seine eigene Bildung bremsen und zugleich einen zweiten Regelkreis beeinflussen.",
+    "sourceIds": [
+      "lehrplan-ea"
+    ],
+    "quiz": {
+      "question": "Was geschieht bei negativer Rückkopplung durch steigendes Cortisol unter sonst gleichen Bedingungen?",
+      "answer": "Die ACTH-Freisetzung sinkt.",
+      "wrong": [
+        "Die ACTH-Freisetzung steigt dauerhaft.",
+        "Die Hypophyse produziert Cortisol."
+      ],
+      "explanation": "Cortisol hemmt die Hypophyse direkt und senkt zusätzlich die CRH-Abgabe des Hypothalamus. Dadurch erhält die Nebennierenrinde weniger ACTH als Antrieb."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "Rückkopplung",
+        "Leber",
+        "Insulin",
+        "Dauerstress"
+      ],
+      "entries": [
+        {
+          "text": "Anhaltende Belastung schwächt die Empfindlichkeit für Insulin",
+          "target": 3,
+          "feedback": "Dauerstress – Länger erhöhte Cortisolwerte können die Insulinwirkung abschwächen. Zur Stabilisierung des Blutzuckers kann dann mehr Insulin nötig sein."
+        },
+        {
+          "text": "Ein Hormon fördert die Aufnahme in Muskelzellen",
+          "target": 2,
+          "feedback": "Insulin – Bei hohem Blutzucker fördert Insulin die Glucoseaufnahme etwa in Muskelzellen. Bei niedrigem Wert regt Glucagon die Glucosefreisetzung der Leber an."
+        },
+        {
+          "text": "Glucose wird neu gebildet",
+          "target": 1,
+          "feedback": "Leber – Cortisol fördert die Glucoseneubildung in der Leber. So stehen bei Belastung zusätzliche Energieträger bereit."
+        },
+        {
+          "text": "ACTH sinkt bei hohem Cortisol",
+          "target": 0,
+          "feedback": "Rückkopplung – Steigendes Cortisol hemmt im Hypothalamus die CRH- und in der Hypophyse die ACTH-Freisetzung. Sinkt der Spiegel, lässt die Hemmung nach."
+        }
+      ],
+      "conclusion": "Ein Endhormon kann seine eigene Bildung bremsen und zugleich einen zweiten Regelkreis beeinflussen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wie kann ein Stresshormon die eigene Bildung bremsen und zugleich die Zuckerbereitstellung erhöhen? Nutze „Rückkopplung“ und „Leber“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "hints": [
+          "Beginne mit „Rückkopplung“. ACTH sinkt bei hohem Cortisol",
+          "Welche Rolle spielt „Insulin“ für deine Erklärung?"
+        ],
+        "model": "Steigendes Cortisol hemmt im Hypothalamus die CRH- und in der Hypophyse die ACTH-Freisetzung. Sinkt der Spiegel, lässt die Hemmung nach. Cortisol fördert die Glucoseneubildung in der Leber. So stehen bei Belastung zusätzliche Energieträger bereit. In einem Modell steigen Blutzucker und Insulin zugleich. Das ist bei verminderter Empfindlichkeit möglich, weil dieselbe Insulinmenge weniger Aufnahme bewirkt. Ein Endhormon kann seine eigene Bildung bremsen und zugleich einen zweiten Regelkreis beeinflussen.",
+        "criteria": [
+          "Rückkopplung fachlich eingeordnet",
+          "Leber im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Modell entfernt die Cortisolrezeptoren der Hypophyse. Erkläre die Folgen und eine verbleibende Bremse.",
+        "hints": [
+          "Achte auf den Aspekt „Rezeptorverlust“.",
+          "Prüfe auch den Punkt „ACTH und Rinde“."
+        ],
+        "model": "Die direkte Hemmung der ACTH-Abgabe wird schwächer. Dadurch kann die Rinde mehr Cortisol bilden. Die Rückkopplung über den Hypothalamus bleibt wirksam.",
+        "criteria": [
+          "Rezeptorverlust",
+          "ACTH und Rinde",
+          "Zweite Bremse"
+        ]
+      }
+    },
+    "figures": [
+      "b13-cortisol"
+    ]
+  },
+  {
+    "id": "b13-sehen",
+    "lb": 2,
+    "section": "2",
+    "tracks": [
+      "eA"
+    ],
+    "title": "Warum wird ein Stäbchen im Licht negativer?",
+    "period": "B13 LB 2 · Neuronale Informationsverarbeitung",
+    "intro": "Welche Schritte verbinden ein einzelnes Photon mit einer veränderten Glutamatabgabe?",
+    "paragraphs": [
+      "Im Dunkeln hält cGMP Kationenkanäle offen. Ein Photon verändert im Rhodopsin des Stäbchens Retinal von der 11-cis- zur all-trans-Form. Über das G-Protein Transducin aktiviert das Signal eine Phosphodiesterase. Sie baut cGMP ab. Kationenkanäle schließen.",
+      "Bei anhaltendem K⁺-Ausstrom wird das Innere negativer. Das abgestufte Rezeptorpotential verringert die Glutamatabgabe an nachgeschaltete Zellen.",
+      "Die Kaskade endet und cGMP wird nachgebildet. Der Sehzyklus mit dem Pigmentepithel liefert wieder 11-cis-Retinal für Rhodopsin."
+    ],
+    "example": "Eine primäre Sinneszelle wie die Riechzelle erzeugt selbst Aktionspotentiale. Das Stäbchen übergibt als sekundäre Sinneszelle sein Signal über eine Synapse. In der Netzhaut feuern Ganglienzellen.",
+    "takeaway": "Im Stäbchen schließt Licht über eine Signalkaskade Kanäle und löst eine Hyperpolarisation aus.",
+    "sourceIds": [
+      "lehrplan-ea"
+    ],
+    "quiz": {
+      "question": "Was passiert im Stäbchen bei Lichteinfall?",
+      "answer": "Die Glutamatabgabe nimmt ab.",
+      "wrong": [
+        "Mehr cGMP öffnet Kationenkanäle.",
+        "Das Stäbchen feuert größere Aktionspotentiale."
+      ],
+      "explanation": "Licht senkt die cGMP-Konzentration. Kationenkanäle schließen, das Stäbchen hyperpolarisiert und an seinem synaptischen Ende strömt weniger Calcium ein. Dadurch wird weniger Glutamat freigesetzt."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "Rhodopsin",
+        "Kaskade",
+        "Hyperpolarisation",
+        "Regeneration"
+      ],
+      "entries": [
+        {
+          "text": "Transducin aktiviert ein Enzym",
+          "target": 1,
+          "feedback": "Kaskade – Über das G-Protein Transducin aktiviert das Signal eine Phosphodiesterase. Sie baut cGMP ab. Kationenkanäle schließen."
+        },
+        {
+          "text": "Der Kationenstrom sinkt bei weiterem K⁺-Ausstrom",
+          "target": 2,
+          "feedback": "Hyperpolarisation – Bei anhaltendem K⁺-Ausstrom wird das Innere negativer. Das abgestufte Rezeptorpotential verringert die Glutamatabgabe an nachgeschaltete Zellen."
+        },
+        {
+          "text": "11-cis-Retinal wird erneut bereitgestellt",
+          "target": 3,
+          "feedback": "Regeneration – Die Kaskade endet und cGMP wird nachgebildet. Der Sehzyklus mit dem Pigmentepithel liefert wieder 11-cis-Retinal für Rhodopsin."
+        },
+        {
+          "text": "Retinal verändert seine Gestalt",
+          "target": 0,
+          "feedback": "Rhodopsin – Im Dunkeln hält cGMP Kationenkanäle offen. Ein Photon verändert im Rhodopsin des Stäbchens Retinal von der 11-cis- zur all-trans-Form."
+        }
+      ],
+      "conclusion": "Im Stäbchen schließt Licht über eine Signalkaskade Kanäle und löst eine Hyperpolarisation aus."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Welche Schritte verbinden ein einzelnes Photon mit einer veränderten Glutamatabgabe? Nutze „Rhodopsin“ und „Kaskade“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "hints": [
+          "Beginne mit „Rhodopsin“. Retinal verändert seine Gestalt",
+          "Welche Rolle spielt „Hyperpolarisation“ für deine Erklärung?"
+        ],
+        "model": "Im Dunkeln hält cGMP Kationenkanäle offen. Ein Photon verändert im Rhodopsin des Stäbchens Retinal von der 11-cis- zur all-trans-Form. Über das G-Protein Transducin aktiviert das Signal eine Phosphodiesterase. Sie baut cGMP ab. Kationenkanäle schließen. Eine primäre Sinneszelle wie die Riechzelle erzeugt selbst Aktionspotentiale. Das Stäbchen übergibt als sekundäre Sinneszelle sein Signal über eine Synapse. In der Netzhaut feuern Ganglienzellen. Im Stäbchen schließt Licht über eine Signalkaskade Kanäle und löst eine Hyperpolarisation aus.",
+        "criteria": [
+          "Rhodopsin fachlich eingeordnet",
+          "Kaskade im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Modell hält die cGMP-Konzentration trotz Licht konstant hoch. Leite den Unterschied zur normalen Reaktion ab.",
+        "hints": [
+          "Achte auf den Aspekt „Kanalzustand“.",
+          "Prüfe auch den Punkt „Spannung“."
+        ],
+        "model": "Die Kationenkanäle bleiben offen. Der Dunkelstrom besteht fort und die normale Hyperpolarisation fehlt. Die Glutamatabgabe sinkt dadurch kaum.",
+        "criteria": [
+          "Kanalzustand",
+          "Spannung",
+          "Transmitter"
+        ]
+      }
+    },
+    "figures": [
+      "b13-sehen"
+    ]
+  },
+  {
+    "id": "b13-nachbild",
+    "lb": 2,
+    "section": "2",
+    "tracks": [
+      "eA"
+    ],
+    "title": "Zeitauflösung und Nachbilder",
+    "period": "B13 LB 2 · Neuronale Informationsverarbeitung",
+    "intro": "Warum können zwei physikalisch gleiche Lichtreize unterschiedlich aussehen?",
+    "paragraphs": [
+      "Photorezeptoren sammeln Licht über ein Zeitfenster. Längere Integration erhöht die Empfindlichkeit, erschwert aber die Trennung rascher Reize. Bei hoher Frequenz überlappen Antworten. Die Grenze, ab der Blitze verschmelzen, hängt etwa von Helligkeit und Netzhautort ab.",
+      "Bei anhaltender Farbreizung reagieren beanspruchte Zapfensysteme und nachgeschaltete Bahnen schwächer. Zapfen erlauben bei hellem Licht eine feinere Zeitauflösung als Stäbchen bei Dämmerung.",
+      "Auf einer neutralen Fläche ist die Balance der Gegenfarbkanäle vorübergehend verschoben. Mit der Erholung verblasst der Eindruck."
+    ],
+    "example": "Auf ein rotes Feld folgt im Modell eine weiße Fläche. Die relativ abgeschwächte Rotantwort begünstigt ein cyanfarbenes Nachbild, obwohl die Fläche gleich bleibt.",
+    "takeaway": "Seheindrücke hängen vom zeitlichen Verlauf und der vorausgegangenen Reizung ab.",
+    "sourceIds": [
+      "lehrplan-ea"
+    ],
+    "quiz": {
+      "question": "Warum erscheinen sehr rasche Lichtpulse als Dauerlicht?",
+      "answer": "Die zeitlichen Antworten überlappen.",
+      "wrong": [
+        "Jedes Photon erzeugt ein bleibendes Bild.",
+        "Die Pupille schließt zwischen den Pulsen."
+      ],
+      "explanation": "Die Antwort auf einen einzelnen Blitz klingt allmählich ab. Folgt der nächste Blitz schnell genug, verschmelzen die Antworten zu einem gleichmäßigen Eindruck."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "Integration",
+        "Flimmerfusion",
+        "Adaptation",
+        "Nachbild"
+      ],
+      "entries": [
+        {
+          "text": "Eine weiße Fläche wirkt kurz farbig",
+          "target": 3,
+          "feedback": "Nachbild – Auf einer neutralen Fläche ist die Balance der Gegenfarbkanäle vorübergehend verschoben. Mit der Erholung verblasst der Eindruck."
+        },
+        {
+          "text": "Bei anhaltendem Farbreiz sinkt die Empfindlichkeit",
+          "target": 2,
+          "feedback": "Adaptation – Bei anhaltender Farbreizung reagieren beanspruchte Zapfensysteme und nachgeschaltete Bahnen schwächer. Zapfen erlauben bei hellem Licht eine feinere Zeitauflösung als Stäbchen bei Dämmerung."
+        },
+        {
+          "text": "Ein Blinksignal erscheint konstant",
+          "target": 1,
+          "feedback": "Flimmerfusion – Bei hoher Frequenz überlappen Antworten. Die Grenze, ab der Blitze verschmelzen, hängt etwa von Helligkeit und Netzhautort ab."
+        },
+        {
+          "text": "Licht wird über einen Zeitraum gesammelt",
+          "target": 0,
+          "feedback": "Integration – Photorezeptoren sammeln Licht über ein Zeitfenster. Längere Integration erhöht die Empfindlichkeit, erschwert aber die Trennung rascher Reize."
+        }
+      ],
+      "conclusion": "Seheindrücke hängen vom zeitlichen Verlauf und der vorausgegangenen Reizung ab."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Warum können zwei physikalisch gleiche Lichtreize unterschiedlich aussehen? Nutze „Integration“ und „Flimmerfusion“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "hints": [
+          "Beginne mit „Integration“. Licht wird über einen Zeitraum gesammelt",
+          "Welche Rolle spielt „Adaptation“ für deine Erklärung?"
+        ],
+        "model": "Photorezeptoren sammeln Licht über ein Zeitfenster. Längere Integration erhöht die Empfindlichkeit, erschwert aber die Trennung rascher Reize. Bei hoher Frequenz überlappen Antworten. Die Grenze, ab der Blitze verschmelzen, hängt etwa von Helligkeit und Netzhautort ab. Auf ein rotes Feld folgt im Modell eine weiße Fläche. Die relativ abgeschwächte Rotantwort begünstigt ein cyanfarbenes Nachbild, obwohl die Fläche gleich bleibt. Seheindrücke hängen vom zeitlichen Verlauf und der vorausgegangenen Reizung ab.",
+        "criteria": [
+          "Integration fachlich eingeordnet",
+          "Flimmerfusion im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Nachtauge integriert über 100 ms, ein Tagauge über 20 ms. Vergleiche ihre Chancen, Pulse im Abstand von 50 ms zu trennen.",
+        "hints": [
+          "Achte auf den Aspekt „Fenstervergleich“.",
+          "Prüfe auch den Punkt „Auflösung“."
+        ],
+        "model": "Beim Nachtauge fallen mehrere Pulse in ein Integrationsfenster. Beim Tagauge ist das Fenster kürzer als der Abstand. Es kann zeitlich feiner auflösen, während das Nachtauge mehr Licht sammelt.",
+        "criteria": [
+          "Fenstervergleich",
+          "Auflösung",
+          "Empfindlichkeit"
+        ]
+      }
+    },
+    "figures": [
+      "b13-nachbild"
+    ]
+  }
+]
