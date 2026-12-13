@@ -119,6 +119,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Geographie 10 Gymnasium (LehrplanPLUS Bayern) | [`geographie-gymnasium-10/`](geographie-gymnasium-10/) | Built by Pages on merge | `zam-academy:geographie-gymnasium-10` |
 | Geographie 11 Gymnasium (LehrplanPLUS Bayern) | [`geographie-gymnasium-11/`](geographie-gymnasium-11/) | Built by Pages on merge | `zam-academy:geographie-gymnasium-11` |
 | Geographie 12 Gymnasium (gA and eA) (LehrplanPLUS Bayern) | [`geographie-gymnasium-12/`](geographie-gymnasium-12/) | Built by Pages on merge | `zam-academy:geographie-gymnasium-12` |
+| Geographie 13 Gymnasium (gA and eA) (LehrplanPLUS Bayern) | [`geographie-gymnasium-13/`](geographie-gymnasium-13/) | Built by Pages on merge | `zam-academy:geographie-gymnasium-13` |
 | Biologie 5 Gymnasium: Natur und Technik 5, Schwerpunkt Biologie (LehrplanPLUS Bayern) | [`biologie-gymnasium-5/`](biologie-gymnasium-5/) | Built by Pages on merge | `zam-academy:biologie-gymnasium-5` |
 | Biologie 6 Gymnasium: Natur und Technik 6, Schwerpunkt Biologie (LehrplanPLUS Bayern) | [`biologie-gymnasium-6/`](biologie-gymnasium-6/) | Built by Pages on merge | `zam-academy:biologie-gymnasium-6` |
 | Grade 8 Biology Gymnasium (Bavaria, all tracks) | [`biologie-gymnasium-8/`](biologie-gymnasium-8/) | Built by Pages on merge | `zam-academy:biologie-gymnasium-8` |
@@ -419,6 +420,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # French 11 Gymnasium (1st/2nd foreign language): cd franzoesisch-gymnasium-11 (dev server on :5365)
 # French 12 Gymnasium (gA/eA/late-starting): cd franzoesisch-gymnasium-12 (dev server on :5372)
 # Geography 11 Gymnasium: cd geographie-gymnasium-11 (dev server on :5366)
+# Geography 13 Gymnasium: cd geographie-gymnasium-13 (dev server on :5392)
 # French 6 Gymnasium: cd franzoesisch-gymnasium-6 (dev server on :5263)
 # French 5 Gymnasium: cd franzoesisch-gymnasium-5 (dev server on :5245)
 # French 9 Gymnasium (2nd foreign language): cd franzoesisch-2fs-gymnasium-9 (dev server on :5325)

@@ -1,0 +1,688 @@
+[
+  {
+    "id": "stadtmodell",
+    "lb": 5,
+    "title": "Wie sich Stadtregionen verändern",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Verstädterung beschreibt unter anderem den wachsenden Anteil der Stadtbevölkerung. Urbanisierung umfasst auch die Ausbreitung städtischer Lebensweisen. Im Phasenmodell konzentriert sich Wachstum zuerst im Kern. Bei Suburbanisierung wandern Bevölkerung oder Betriebe ins Umland. Desurbanisierung bezeichnet im Zyklus den Verlust der ganzen Region an andere Räume, Reurbanisierung die erneute Konzentration im Kern.",
+      "Burgess ordnet Nutzungen in Ringen um ein Zentrum, Hoyt in Sektoren etwa entlang von Verkehrsachsen. Harris und Ullman erklären mehrere Kerne mit spezialisierten Funktionen. Prüfe jedes Modell an historischen Karten. Relief, politische Vorgaben und Altersstruktur können Muster überlagern."
+    ],
+    "workedExample": "Eine Bahnlinie zieht Gewerbe vom Zentrum nach außen. Das spricht für einen Sektor. Ein abgesetztes Büroviertel am Flughafen passt zum Mehrkernmodell. Beide Muster können gleichzeitig auftreten.",
+    "takeaway": "Vergleiche räumliche Muster und zeitliche Prozesse mit verschiedenen Belegen.",
+    "sourceIds": [
+      "atlas",
+      "city"
+    ],
+    "quiz": {
+      "question": "Was beschreibt Suburbanisierung?",
+      "answer": "Verlagerung von Wohnorten oder Funktionen aus der Kernstadt ins Umland.",
+      "wrong": [
+        "Zunahme des Stadtanteils weltweit.",
+        "Rückkehr von Betrieben in die Innenstadt."
+      ],
+      "explanation": "Die Richtung innerhalb einer Stadtregion ist entscheidend."
+    },
+    "transferCheck": {
+      "question": "Die Kernstadt verliert 500 Menschen, das Umland gewinnt 500. Ist der Umzug dieser Personen bewiesen?",
+      "answer": "Nein, es fehlen direkte Wanderungsdaten.",
+      "wrong": [
+        "Ja, die Beträge sind gleich.",
+        "Ja, natürliche Bilanzen spielen regional keine Rolle."
+      ],
+      "explanation": "Gleiche Salden können aus verschiedenen Strömen entstehen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Grundrisse lesen",
+      "instruction": "Ordne jeder Aussage die passende Kategorie zu. Prüfe danach deine Entscheidung.",
+      "categories": [
+        "Ringmodell",
+        "Sektorenmodell",
+        "Mehrkernmodell"
+      ],
+      "entries": [
+        {
+          "text": "Gleichartiger Wohngürtel um die City.",
+          "target": 0,
+          "feedback": "Der Abstand ordnet den Raum."
+        },
+        {
+          "text": "Keilförmiges Gewerbeband entlang der Bahn.",
+          "target": 1,
+          "feedback": "Eine Achse prägt die Nutzung."
+        },
+        {
+          "text": "Eine eigenständige Bürostadt am Flughafen.",
+          "target": 2,
+          "feedback": "Ein zweiter Schwerpunkt entsteht."
+        }
+      ],
+      "conclusion": "Vergleiche räumliche Muster und zeitliche Prozesse mit verschiedenen Belegen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Skizziere einen Hafen mit anschließendem Gewerbeband. Begründe die Modellwahl.",
+        "hints": [
+          "Zeichne den Verkehrsweg ein.",
+          "Was würde ein Ring vorhersagen?"
+        ],
+        "model": "Vom Hafen verläuft ein Keil entlang der Bahn. Das Sektorenmodell passt besser als ein umlaufender Gürtel, weil der Transportweg Standorte bündelt.",
+        "criteria": [
+          "Hafen verortet",
+          "Achse markiert",
+          "Gegenmodell geprüft"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Kernstadt wächst wieder, obwohl die Region schrumpft. Prüfe die Diagnose Reurbanisierung.",
+        "hints": [
+          "Vergleiche relative Anteile.",
+          "Suche alternative Ursachen."
+        ],
+        "model": "Der Anteil des Kerns steigt. Für tatsächliche Rückwanderung prüfe ich Herkunft und Alter der Zugezogenen. Auch ein Geburtenüberschuss im Kern und Alterung am Rand könnten das Muster erzeugen.",
+        "criteria": [
+          "Anteile gedeutet",
+          "Daten gefordert",
+          "Alternative erklärt"
+        ]
+      }
+    },
+    "diagram": [
+      "Kern",
+      "Verkehrsachse",
+      "Nebenzentrum"
+    ],
+    "lab": "stadt"
+  },
+  {
+    "id": "mega",
+    "lb": 5,
+    "title": "Megastädte unter Druck – Lagos und Tokio",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Eine Megastadt ist nach verbreiteter Abgrenzung eine städtische Agglomeration mit mindestens zehn Millionen Menschen. In Lagos konkurrieren Wohnen, Verkehr und Entwässerung um Fläche. Wo erschwinglicher Wohnraum fehlt, entstehen informelle Siedlungen teils an überflutungsgefährdeten Standorten. Unsichere Nutzungsrechte erschweren Investitionen.",
+      "Der informelle Sektor bietet Einkommen, oft mit geringer Absicherung. Marginalisierung entsteht, wenn Menschen etwa von Versorgung und Entscheidungen ausgeschlossen werden. In Tokio schützen auch unterirdische Rückhalteräume vor Hochwasser. Unterschiede bei Finanzierung, Wartung und Bebauung begrenzen die Übertragbarkeit."
+    ],
+    "workedExample": "Ein Modellviertel bekommt Entwässerung und gesicherte Wege. Steigen danach die Mieten, können die bisherigen Bewohner den Nutzen verlieren. Verbinde die Aufwertung deshalb mit bezahlbarem Wohnen und Beteiligung.",
+    "takeaway": "Bewerte Lösungen danach, wer nach dem Umbau geschützt ist und im Viertel bleiben kann.",
+    "sourceIds": [
+      "city",
+      "klima"
+    ],
+    "quiz": {
+      "question": "Woran erkennst du eine Megastadt nach der üblichen quantitativen Definition?",
+      "answer": "Mindestens zehn Millionen Menschen in der Agglomeration.",
+      "wrong": [
+        "Höchste nationale Bevölkerungsdichte.",
+        "Sitz mehrerer Weltkonzerne."
+      ],
+      "explanation": "Die Abgrenzung verwendet die Bevölkerungszahl des städtischen Raums."
+    },
+    "transferCheck": {
+      "question": "Warum ist ein Entwässerungstunnel aus Tokio nicht ohne Prüfung auf Lagos übertragbar?",
+      "answer": "Untergrund, Finanzierung und Wartung können sich unterscheiden.",
+      "wrong": [
+        "Beide Städte liegen am Meer und brauchen daher dieselbe Technik.",
+        "Nur die Bevölkerungszahl entscheidet."
+      ],
+      "explanation": "Eine Anlage wirkt nur im passenden lokalen System."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Überflutung im Viertel",
+      "instruction": "Ordne jeder Aussage die passende Kategorie zu. Prüfe danach deine Entscheidung.",
+      "categories": [
+        "Gefährdung",
+        "Verwundbarkeit",
+        "Anpassung"
+      ],
+      "entries": [
+        {
+          "text": "Starkregen lässt Wasser ansteigen.",
+          "target": 0,
+          "feedback": "Hier wirkt ein Naturprozess."
+        },
+        {
+          "text": "Bewohner können beschädigte Häuser kaum reparieren.",
+          "target": 1,
+          "feedback": "Fehlende Mittel erschweren Erholung."
+        },
+        {
+          "text": "Die Gemeinde sichert Abflusswege.",
+          "target": 2,
+          "feedback": "Die Maßnahme mindert Folgen."
+        }
+      ],
+      "conclusion": "Bewerte Lösungen danach, wer nach dem Umbau geschützt ist und im Viertel bleiben kann."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre eine Kette von Wohnkosten bis Hochwasserschaden in Lagos.",
+        "hints": [
+          "Wer kann sichere Flächen bezahlen?",
+          "Welche Rolle spielen Leitungen?"
+        ],
+        "model": "Teures Wohnen kann Haushalte in tiefe Lagen drängen. Fehlen Abflüsse, beschädigt Starkregen dort leichter Gebäude und Waren.",
+        "criteria": [
+          "Wohnungsmarkt erklärt",
+          "Lage verknüpft",
+          "Schaden benannt"
+        ]
+      },
+      "2": {
+        "prompt": "Vergleiche Umsiedlung und Aufwertung vor Ort für ein gefährdetes Viertel. Beziehe den Arbeitsweg ein.",
+        "hints": [
+          "Was bleibt erreichbar?",
+          "Wie hoch ist das Restrisiko?"
+        ],
+        "model": "Aufwertung erhält Kundschaft und Wege. Bei unbeherrschbarer Gefahr wäre gemeinsam geplante Umsiedlung mit gesicherten Rechten und Verkehrsanschluss sinnvoller. Ich prüfe verbleibende Gefahr und Folgekosten.",
+        "criteria": [
+          "Optionen verglichen",
+          "Existenzgrundlage bedacht",
+          "Kriterium gesetzt"
+        ]
+      }
+    },
+    "diagram": [
+      "Gefährdung",
+      "Verwundbarkeit",
+      "Anpassung"
+    ]
+  },
+  {
+    "id": "global",
+    "lb": 5,
+    "title": "Global Cities als Schaltstellen",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Eine Global City bündelt Entscheidungs-, Steuerungs- und Kontrollfunktionen grenzüberschreitender Netzwerke. Unternehmenszentralen arbeiten mit spezialisierten Diensten etwa für Finanzierung, Recht und Beratung. Diese räumliche Nähe erleichtert die Abstimmung komplexer Geschäfte.",
+      "New York, London und Tokio lassen sich über Standorte internationaler Dienstleister vergleichen. GaWC nutzt solche Firmennetze, um Verflechtung abzuschätzen. Das Modell erfasst informelle Kontakte und politische Macht nur teilweise. Eine große Bevölkerung allein zeigt keine Steuerungsfunktion."
+    ],
+    "workedExample": "Im Modell beauftragt ein Konzern in Tokio eine Londoner Kanzlei und erhält eine Finanzierung aus New York. Die Fertigung liegt anderswo. Zeichne Pfeile für Auftrag, Kapital und Berichtspflicht.",
+    "takeaway": "Megastadt beschreibt Größe, Global City beschreibt Funktionen in einem Netzwerk.",
+    "sourceIds": [
+      "global",
+      "city"
+    ],
+    "quiz": {
+      "question": "Welche Funktion prägt eine Global City?",
+      "answer": "Steuerung internationaler Wirtschaftsprozesse.",
+      "wrong": [
+        "Eine festgelegte Mindesteinwohnerzahl.",
+        "Ein hoher Anteil landwirtschaftlicher Produktion."
+      ],
+      "explanation": "Grenzüberschreitende Entscheidungen und Dienste sind das Kriterium."
+    },
+    "transferCheck": {
+      "question": "Warum sind Filialnetze nur ein Näherungsmaß für Städtemacht?",
+      "answer": "Sie zeigen mögliche Beziehungen, aber keine tatsächlichen Entscheidungsrechte.",
+      "wrong": [
+        "Sie messen alle informellen Kontakte direkt.",
+        "Sie zeigen ausschließlich Einwohnerzahlen."
+      ],
+      "explanation": "Das Netz beschreibt Präsenz und mögliche Verbindungen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Ein Unternehmen expandiert",
+      "instruction": "Ordne jeder Aussage die passende Kategorie zu. Prüfe danach deine Entscheidung.",
+      "categories": [
+        "Steuerung",
+        "Dienstleistung",
+        "Fertigung"
+      ],
+      "entries": [
+        {
+          "text": "Die Zentrale wählt das Zielland.",
+          "target": 0,
+          "feedback": "Sie legt die Richtung fest."
+        },
+        {
+          "text": "Eine Bank organisiert den Kredit.",
+          "target": 1,
+          "feedback": "Sie ermöglicht die Finanzierung."
+        },
+        {
+          "text": "Das Werk montiert die Geräte.",
+          "target": 2,
+          "feedback": "Es setzt den Auftrag um."
+        }
+      ],
+      "conclusion": "Megastadt beschreibt Größe, Global City beschreibt Funktionen in einem Netzwerk."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Skizziere die drei Städte des Beispiels und beschrifte zwei gerichtete Verbindungen.",
+        "hints": [
+          "Wer erteilt den Auftrag?",
+          "Woher kommt Kapital?"
+        ],
+        "model": "Der Auftrag führt von Tokio nach London. Kapital fließt im Modell von New York zum Konzern in Tokio. Die Pfeile stehen für verschiedene Leistungen.",
+        "criteria": [
+          "Städte benannt",
+          "Richtungen korrekt",
+          "Funktionen unterschieden"
+        ]
+      },
+      "2": {
+        "prompt": "Entwirf einen Test für die Behauptung, die größte Stadt eines Landes steuere auch dessen internationale Geschäfte.",
+        "hints": [
+          "Welche Vergleichsstadt brauchst du?",
+          "Wie misst du Kontrolle?"
+        ],
+        "model": "Ich vergleiche die größte Stadt mit einem kleineren Finanzzentrum nach grenzüberschreitenden Mandaten und Hauptsitzen. Mehr Entscheidungsfunktionen am kleineren Ort würden die These schwächen.",
+        "criteria": [
+          "Vergleich angelegt",
+          "Indikatoren begründet",
+          "Gegenbefund genannt"
+        ]
+      }
+    },
+    "diagram": [
+      "Entscheidung",
+      "Finanzierung",
+      "Produktion"
+    ]
+  },
+  {
+    "id": "quartier",
+    "lb": 5,
+    "title": "Wer gestaltet das Viertel mit?",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Segregation bezeichnet die ungleiche räumliche Verteilung sozialer Gruppen. Preise, Diskriminierung und Wohnwünsche können sie beeinflussen. Gentrifizierung verbindet Aufwertung mit sozialem Wandel und möglicher Verdrängung. Gemeinsame Einrichtungen und bezahlbare Wohnungen können Begegnung und Integration erleichtern.",
+      "Auf einem früheren Kasernengelände in Freiburg entstand Vauban. Das Forum Vauban trug die Bürgerbeteiligung und Quartiersarbeit mit. Kurze Wege, Straßenbahn und verkehrsarme Wohnstraßen bieten Alternativen zum Auto. Auch ein ökologisches Viertel muss nach Zugänglichkeit und Wohnkosten beurteilt werden. Steigende Bodenpreise können den Neubau bezahlbarer Wohnungen erschweren. Eine Stadt kann zum Beispiel eigene Flächen für dauerhaft günstige Mietwohnungen reservieren."
+    ],
+    "workedExample": "Übertrage die Idee auf dein Viertel. Kartiere gefährliche Querungen auf dem Schulweg, sammle Erfahrungen von Menschen mit eingeschränkter Mobilität und bringe eine konkrete Änderung in die kommunale Planung ein. Zähle später, wie viele Menschen die Querung nutzen.",
+    "takeaway": "Gelungene Beteiligung braucht Zugang zur Planung und einen erkennbaren Einfluss auf Entscheidungen.",
+    "sourceIds": [
+      "vauban",
+      "city"
+    ],
+    "quiz": {
+      "question": "Was ist sozialräumliche Segregation?",
+      "answer": "Ungleiche Verteilung sozialer Gruppen im Stadtgebiet.",
+      "wrong": [
+        "Jede Sanierung eines Gebäudes.",
+        "Ausschließlich die Trennung von Wohnen und Arbeiten."
+      ],
+      "explanation": "Hier geht es um die räumliche Verteilung der Bevölkerung."
+    },
+    "transferCheck": {
+      "question": "Ein neuer Park steigert Mieten. Wie lässt sich der Nutzen für bisherige Haushalte sichern?",
+      "answer": "Mit dauerhaft bezahlbarem Wohnraum in der Nähe.",
+      "wrong": [
+        "Nur mit höherem Eintritt.",
+        "Durch weniger Zugänge aus dem Viertel."
+      ],
+      "explanation": "Der soziale Nutzen hängt auch vom Verbleib der Haushalte ab."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Quartiersrat",
+      "instruction": "Ordne jeder Aussage die passende Kategorie zu. Prüfe danach deine Entscheidung.",
+      "categories": [
+        "Mitwirkung",
+        "Umsetzung",
+        "Evaluation"
+      ],
+      "entries": [
+        {
+          "text": "Kinder markieren unsichere Wege.",
+          "target": 0,
+          "feedback": "Sie bringen eigene Erfahrung ein."
+        },
+        {
+          "text": "Die Stadt baut eine Querungshilfe.",
+          "target": 1,
+          "feedback": "Der Plan wird realisiert."
+        },
+        {
+          "text": "Eine Klasse zählt die Nutzung vor und nach dem Umbau.",
+          "target": 2,
+          "feedback": "Sie vergleicht Wirkungen."
+        }
+      ],
+      "conclusion": "Gelungene Beteiligung braucht Zugang zur Planung und einen erkennbaren Einfluss auf Entscheidungen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre, wie Beteiligung und Mobilität in Vauban zusammenhängen können.",
+        "hints": [
+          "Wer organisiert Stimmen?",
+          "Welche Alternative zum Auto besteht?"
+        ],
+        "model": "Das Forum gab Bewohnerinteressen einen organisierten Zugang. Verkehrsarme Straßen werden alltagstauglicher, wenn kurze Wege und die Straßenbahn Alternativen bieten.",
+        "criteria": [
+          "Akteur benannt",
+          "Mobilität erklärt",
+          "Bedingung verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Quartiersrat tagt nur werktags am Vormittag. Entwickle eine Änderung und ein Erfolgskriterium.",
+        "hints": [
+          "Wer fehlt?",
+          "Wie wird Einfluss sichtbar?"
+        ],
+        "model": "Ich ergänze Abendtermine und eine mobile Befragung mit Übersetzung. Ein öffentliches Protokoll zeigt, welche Vorschläge aus bisher unterrepräsentierten Gruppen den Plan verändert haben.",
+        "criteria": [
+          "Barriere erklärt",
+          "Zugang erweitert",
+          "Einfluss messbar gemacht"
+        ]
+      }
+    },
+    "diagram": [
+      "Mitsprache",
+      "Entwurf",
+      "Wirkungsprüfung"
+    ]
+  },
+  {
+    "id": "hitze",
+    "lb": 5,
+    "title": "Schwammstadt und nächtliche Wärmeinsel",
+    "tracks": [
+      "eA"
+    ],
+    "paragraphs": [
+      "Stein und Asphalt speichern tagsüber Energie und geben sie nachts ab. Dichte Bebauung kann Luftaustausch und nächtliche Ausstrahlung begrenzen. Wenig pflanzenverfügbares Wasser senkt die Verdunstungskühlung. Während heißer Perioden belastet fehlende nächtliche Abkühlung vor allem empfindliche Gruppen.",
+      "Eine Schwammstadt hält Regen in Mulden, Grünflächen und Substraten zurück. Bäume spenden Schatten, Urban Gardening verbindet Nutzung und Begegnung. Prüfe bei Trockenheit Wasserbedarf und Baumarten sowie bei Starkregen sichere Überläufe. Freie Luftleitbahnen können wichtiger sein als dichte Bepflanzung."
+    ],
+    "workedExample": "Bei 30 mm Regen fallen auf 1 000 m² insgesamt 30 m³ Wasser. Sind 70 % versiegelt und fließt nur dort alles ab, ergeben sich 21 m³ Abfluss. Bei 30 % sind es 9 m³.",
+    "takeaway": "Verbinde die Wasserbilanz eines Quartiers mit seiner Energiebilanz.",
+    "sourceIds": [
+      "klima",
+      "dwd"
+    ],
+    "quiz": {
+      "question": "Warum bleibt eine dicht bebaute Innenstadt nachts oft wärmer?",
+      "answer": "Baustoffe geben gespeicherte Wärme ab.",
+      "wrong": [
+        "Versiegelung verstärkt automatisch die Verdunstung.",
+        "Dichte Bebauung beschleunigt grundsätzlich den Austausch mit kalter Umlandluft."
+      ],
+      "explanation": "Wärmespeicher und eingeschränkter Luftaustausch verzögern die Abkühlung."
+    },
+    "transferCheck": {
+      "question": "Warum überschätzt ein Modell mit vollständigem Rückhalt auf Grünflächen den Schutz bei Dauerregen?",
+      "answer": "Gesättigte Böden können zusätzlichen Regen nur begrenzt aufnehmen.",
+      "wrong": [
+        "Grünflächen sind immer wasserdicht.",
+        "Die Regenmenge sinkt mit dem Grünanteil."
+      ],
+      "explanation": "Der verfügbare Speicher ist endlich."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Einen Schulhof umbauen",
+      "instruction": "Ordne jeder Aussage die passende Kategorie zu. Prüfe danach deine Entscheidung.",
+      "categories": [
+        "Schatten",
+        "Speicher",
+        "Verdunstung"
+      ],
+      "entries": [
+        {
+          "text": "Eine Baumkrone fängt Strahlung ab.",
+          "target": 0,
+          "feedback": "Der Boden erwärmt sich weniger."
+        },
+        {
+          "text": "Eine Mulde sammelt Regen.",
+          "target": 1,
+          "feedback": "Wasser bleibt zunächst am Ort."
+        },
+        {
+          "text": "Blätter geben Wasserdampf ab.",
+          "target": 2,
+          "feedback": "Der Phasenwechsel benötigt Energie."
+        }
+      ],
+      "conclusion": "Verbinde die Wasserbilanz eines Quartiers mit seiner Energiebilanz."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche den Abfluss im Beispiel und nenne eine Grenze der Rechnung.",
+        "hints": [
+          "Subtrahiere die Volumina.",
+          "Prüfe die Annahme für offene Flächen."
+        ],
+        "model": "Der Abfluss sinkt um 12 m³ von 21 auf 9 m³. Bei gesättigtem Boden kann auch die offene Fläche beitragen.",
+        "criteria": [
+          "Werte genannt",
+          "Differenz berechnet",
+          "Grenze erläutert"
+        ]
+      },
+      "2": {
+        "prompt": "Bewerte einen Gemeinschaftsgarten oder einen Baumbestand für einen heißen Platz über einer Tiefgarage.",
+        "hints": [
+          "Denke an Wurzelraum und Statik.",
+          "Wer pflegt die Fläche?"
+        ],
+        "model": "Bäume bieten Schatten, benötigen aber geeigneten Wurzelraum und Tragfähigkeit. Bei dünnem Substrat prüfe ich einen leichteren Garten mit Regenwasserspeicher, Pflegevereinbarung und zusätzlichem Sonnenschutz.",
+        "criteria": [
+          "Standort geprüft",
+          "Wirkungen verglichen",
+          "Pflege berücksichtigt"
+        ]
+      }
+    },
+    "diagram": [
+      "Rückhalt",
+      "Pflanzenwasser",
+      "Verdunstung"
+    ],
+    "lab": "regen"
+  },
+  {
+    "id": "image",
+    "lb": 5,
+    "title": "Stadtmarketing nach dem Großereignis",
+    "tracks": [
+      "eA"
+    ],
+    "paragraphs": [
+      "Ein Megaevent bündelt Investitionen und mediale Aufmerksamkeit. Stadtmarketing will ein Bild von Modernität oder Lebensqualität vermitteln. Prüfe, welche Viertel die Kampagne ausblendet und wer die Folgekosten trägt. Vergleiche mit einer Entwicklung ohne Großereignis.",
+      "Im Osten Londons lässt sich nach Olympia 2012 die Nutzung des Queen Elizabeth Olympic Park untersuchen. In Dubai wird das Gelände der Expo 2020 als Expo City weitergenutzt. Vergleiche Parkzugang und Wohnangebote in London mit der Nutzungsverteilung und Erreichbarkeit in Dubai. Beziehe Klima und Planungskontext ein."
+    ],
+    "workedExample": "Ein Modellstadion ist an zehn Tagen ausverkauft und sonst geschlossen. Volle Ränge auf einem Foto belegen daher keine hohe Jahresauslastung. Prüfe zusätzlich Instandhaltung, Anreise und Nutzung durch Vereine.",
+    "takeaway": "Miss den langfristigen lokalen Nutzen jenseits der medialen Aufmerksamkeit.",
+    "sourceIds": [
+      "city",
+      "sdg"
+    ],
+    "quiz": {
+      "question": "Was bezeichnet Nachnutzung bei einem Megaevent?",
+      "answer": "Funktion der Anlagen nach dem Ereignis.",
+      "wrong": [
+        "Größe des Eröffnungspublikums.",
+        "Werbeausgaben während der Bewerbung."
+      ],
+      "explanation": "Die dauerhafte Nutzung beeinflusst Nutzen und Kosten."
+    },
+    "transferCheck": {
+      "question": "Warum reichen viele Fotos voller Stadien als Nachhaltigkeitsbeleg nicht aus?",
+      "answer": "Sie zeigen ausgewählte Zeitpunkte und keine Folgekosten.",
+      "wrong": [
+        "Sie erfassen den Jahreshaushalt vollständig.",
+        "Die Besucherzahl misst direkt den Baustoffverbrauch."
+      ],
+      "explanation": "Betrieb und Zugang über Jahre bleiben offen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Marketing prüfen",
+      "instruction": "Ordne jeder Aussage die passende Kategorie zu. Prüfe danach deine Entscheidung.",
+      "categories": [
+        "Image",
+        "Messgröße",
+        "Vergleich"
+      ],
+      "entries": [
+        {
+          "text": "„Die grünste Bühne der Welt“",
+          "target": 0,
+          "feedback": "Das ist eine Werbeaussage."
+        },
+        {
+          "text": "Öffentlich zugängliche Parkfläche pro Kopf.",
+          "target": 1,
+          "feedback": "Der Indikator ist überprüfbar."
+        },
+        {
+          "text": "Eine ähnlich große Stadt ohne Event.",
+          "target": 2,
+          "feedback": "Sie ermöglicht eine Gegenprobe."
+        }
+      ],
+      "conclusion": "Miss den langfristigen lokalen Nutzen jenseits der medialen Aufmerksamkeit."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Formuliere je eine Prüffrage für London und Dubai mit gemeinsamem Maßstab.",
+        "hints": [
+          "Denke an Zugang.",
+          "Wähle denselben Zeitraum."
+        ],
+        "model": "Welcher Teil des Londoner Parks und welcher Teil der Expo City ist fünf Jahre nach dem Event ohne Eintritt zugänglich? Ich vergleiche Flächenanteile und Öffnungszeiten.",
+        "criteria": [
+          "Beide Projekte genannt",
+          "Bezugszeit gleich",
+          "Indikator erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile die These, jeder weitergenutzte Pavillon sei nachhaltig. Beziehe zwei Perspektiven ein.",
+        "hints": [
+          "Was hätte ein Neubau gekostet?",
+          "Wer nutzt das Gebäude?"
+        ],
+        "model": "Weiternutzung kann Baustoffe sparen. Bei geringer Nutzung, hohem Kühlbedarf und fehlendem öffentlichem Zugang bleibt der Nutzen fraglich. Ich vergleiche Energie je Nutzungsstunde und lokale Angebote mit einer kleineren Alternative.",
+        "criteria": [
+          "Ressourcen betrachtet",
+          "Teilhabe geprüft",
+          "Alternative verglichen"
+        ]
+      }
+    },
+    "diagram": [
+      "Versprechen",
+      "Investition",
+      "Alltagsnutzen"
+    ]
+  },
+  {
+    "id": "stadtlabor",
+    "lb": 5,
+    "title": "Smart City und Baustoffkreisläufe",
+    "tracks": [
+      "eA"
+    ],
+    "paragraphs": [
+      "Eine Smart City nutzt digitale Daten für städtische Aufgaben. Sensoren können freie Stellplätze melden und Suchverkehr verkürzen. Leichteres Parken kann aber neue Autofahrten anziehen. Prüfe, wer ohne Smartphone Zugang hat und welche Daten erforderlich sind.",
+      "Urban Mining betrachtet den Gebäudebestand als Rohstofflager. Ein Bauteilkataster dokumentiert Material, Lage und mögliche Wiederverwendung. Schadstoffe, fehlende Normmaße oder weite Transporte begrenzen den Nutzen. Recherchiere ein aktuelles Verkehrsprojekt und eine Baustoffbörse anhand kommunaler Dokumente."
+    ],
+    "workedExample": "Im Modell werden aus 200 Türen 120 ausgebaut und 90 wieder eingebaut. Die Wiederverwendungsquote bezogen auf den Bestand ist 45 %. Bezogen auf ausgebaute Türen sind es 75 %. Stelle beide Nenner in einer Grafik dar.",
+    "takeaway": "Beurteile städtische Innovationen mit nachvollziehbarer Bezugsgröße und beobachtbarer Wirkung.",
+    "sourceIds": [
+      "atlas",
+      "city",
+      "bgr"
+    ],
+    "quiz": {
+      "question": "Was versteht man unter Urban Mining?",
+      "answer": "Rückgewinnung von Rohstoffen aus gebauten Beständen.",
+      "wrong": [
+        "Bergbau ausschließlich unter Stadtzentren.",
+        "Entsorgung aller Bauteile einer Stadt."
+      ],
+      "explanation": "Gebäude und Infrastrukturen bilden nutzbare Materiallager."
+    },
+    "transferCheck": {
+      "question": "Die Parkplatzsuche dauert kürzer. Warum ist weniger Verkehr damit nicht belegt?",
+      "answer": "Zusätzliche Fahrten könnten die Einsparung aufheben.",
+      "wrong": [
+        "Die Suchdauer hat grundsätzlich keinen Einfluss auf die Fahrstrecke.",
+        "Die Suchdauer gibt bereits die gesamten Fahrzeugkilometer an."
+      ],
+      "explanation": "Die Veränderung je Fahrt genügt nicht für die Gesamtbilanz."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Belege für den Stadtrat",
+      "instruction": "Ordne jeder Aussage die passende Kategorie zu. Prüfe danach deine Entscheidung.",
+      "categories": [
+        "Bestand",
+        "Prozess",
+        "Ergebnis"
+      ],
+      "entries": [
+        {
+          "text": "200 Türen im Altbau.",
+          "target": 0,
+          "feedback": "Das ist die Ausgangsmenge."
+        },
+        {
+          "text": "120 Türen werden ausgebaut.",
+          "target": 1,
+          "feedback": "Das ist eine Zwischenstufe."
+        },
+        {
+          "text": "90 Türen erhalten einen zweiten Einsatzort.",
+          "target": 2,
+          "feedback": "Die direkte Wiederverwendung ist belegt."
+        }
+      ],
+      "conclusion": "Beurteile städtische Innovationen mit nachvollziehbarer Bezugsgröße und beobachtbarer Wirkung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle die drei Türzahlen als Balken dar. Welche Quote beantwortet die Frage nach dem gesamten Bestand?",
+        "hints": [
+          "Beginne bei null.",
+          "Wähle 200 als Nenner."
+        ],
+        "model": "Die Balken stehen bei 200, 120 und 90. Am gesamten Bestand gemessen sind 90 von 200, also 45 %, erneut eingebaut.",
+        "criteria": [
+          "Balken vergleichbar",
+          "Nenner erklärt",
+          "Quote berechnet"
+        ]
+      },
+      "2": {
+        "prompt": "Bereite einen Kurzvortrag zu einem Parkleitsystem und einer Bauteilbörse vor. Recherchiere je eine aktuelle kommunale Quelle und eine Gegenposition.",
+        "hints": [
+          "Notiere Stand und Herausgeber.",
+          "Zeige je eine Vorher-Nachher-Grafik."
+        ],
+        "model": "Ich vergleiche Fahrzeugkilometer im Quartier und wiederverwendete Bauteile je Rückbau vor und nach dem Start. Betreiberangaben stelle ich Anwohnerberichten und Materialprüfungen gegenüber. Ich nenne Datenlücken auf der Schlussfolie.",
+        "criteria": [
+          "Zwei Fälle dokumentiert",
+          "Grafiken erklärt",
+          "Quellen abgewogen"
+        ]
+      }
+    },
+    "diagram": [
+      "Daten",
+      "Maßnahme",
+      "Bilanz"
+    ]
+  }
+]
