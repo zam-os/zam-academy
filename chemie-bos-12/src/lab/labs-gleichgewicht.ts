@@ -394,14 +394,32 @@ const PH_SOLUTIONS = [
 
 const CONC_STEPS = [1, 0.1, 0.01, 0.001, 0.0001] as const;
 
+function weakIonConc(pK: number, c0: number): number {
+  const k = 10 ** -pK;
+  return (-k + Math.sqrt(k * k + 4 * k * c0)) / 2;
+}
+
 function computePh(v: LabValues): number {
   const sol = PH_SOLUTIONS[v.solution];
   const c0 = CONC_STEPS[v.concIdx];
   if (sol.kind === "neutral") return 7;
   if (sol.kind === "strong-acid") return phStrongAcid(c0);
-  if (sol.kind === "weak-acid") return phWeakAcid(sol.pK, c0);
+  if (sol.kind === "weak-acid") return -Math.log10(weakIonConc(sol.pK, c0));
   if (sol.kind === "strong-base") return phStrongBase(c0);
-  return phWeakBase(sol.pK, c0);
+  return 14 + Math.log10(weakIonConc(sol.pK, c0));
+}
+
+function approxNote(v: LabValues): string {
+  const sol = PH_SOLUTIONS[v.solution];
+  const c0 = CONC_STEPS[v.concIdx];
+  if (sol.kind === "weak-acid" || sol.kind === "weak-base") {
+    const alpha = weakIonConc(sol.pK, c0) / c0;
+    const approx = sol.kind === "weak-acid" ? phWeakAcid(sol.pK, c0) : phWeakBase(sol.pK, c0);
+    return alpha <= 0.05
+      ? `Protolysegrad ${fmt(alpha * 100, 1)} % → Näherungsformel gültig (pH ≈ ${fmt(approx, 2)})`
+      : `Protolysegrad ${fmt(alpha * 100, 1)} % > 5 % → exakte quadratische Gleichung nötig`;
+  }
+  return "Summe: pH + pOH = 14,00";
 }
 
 export const phRechnungLab: LabDefinition = {
@@ -444,7 +462,7 @@ export const phRechnungLab: LabDefinition = {
       out += infoBox(40, 224, [
         [`c(H₃O⁺) = ${sci(10 ** -ph, 2)} mol/L · c(OH⁻) = ${sci(KW_25 / 10 ** -ph, 2)} mol/L`, "lab-text-small"],
         ["Ionenprodukt bei 25 °C: K_W = c(H₃O⁺) · c(OH⁻) = 10⁻¹⁴ mol²/L²", "lab-text"],
-        ["Summe: pH + pOH = 14,00", "lab-text-small"],
+        [approxNote(v), "lab-text-small"],
       ]);
       return out + "</svg>";
     },

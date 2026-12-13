@@ -79,13 +79,35 @@ describe("All exercise generators across varied seeds and both levels", () => {
     });
   }
 
-  it("keeps strong and weak acid/base pH calculations clearly separated between L1 and L2", () => {
+  it("keeps strong and weak acid/base pH calculations clearly separated and within the approximation domain", () => {
     const phGen = ALL_LESSONS.find((l) => l.id === "ionenprodukt-ph-berechnung")!.exercises.find((g) => g.id === "ph-rechnen")!;
-    for (let seed = 0; seed < 60; seed++) {
+    for (let seed = 0; seed < 120; seed++) {
       const l1 = phGen.make(createRng(seedFrom(`${seed}:1:ph`)), 1);
       const l2 = phGen.make(createRng(seedFrom(`${seed}:2:ph`)), 2);
       expect(l1.prompt).toMatch(/Salzsäure|Natronlauge/);
       expect(l2.prompt).toMatch(/Näherungsformel/);
+      // Verify the weak-acid/base approximation stays within 0.01 pH units of the exact quadratic root.
+      const pkMatch = l2.prompt.match(/pK_[SB] = (\d(?:,\d+)?)/);
+      const cMatch = l2.prompt.match(/c₀ = (\d(?:,\d+)?)/);
+      expect(pkMatch && cMatch).toBeTruthy();
+      const pK = Number(pkMatch![1].replace(",", "."));
+      const c0 = Number(cMatch![1].replace(",", "."));
+      const K = 10 ** -pK;
+      const exactIon = (-K + Math.sqrt(K * K + 4 * K * c0)) / 2;
+      const exactPh = l2.prompt.includes("pK_S") ? -Math.log10(exactIon) : 14 + Math.log10(exactIon);
+      const field = l2.fields[0];
+      if (field.kind === "number") {
+        expect(Math.abs(field.answer - exactPh)).toBeLessThan(0.01);
+        expect(exactIon / c0).toBeLessThan(0.05);
+      }
+    }
+  });
+
+  it("never classifies molecular H–F as an ionic bond in delta-en", () => {
+    const deltaGen = ALL_LESSONS.find((l) => l.id === "polaritaet-dipol")!.exercises.find((g) => g.id === "delta-en")!;
+    for (let seed = 0; seed < 200; seed++) {
+      const task = deltaGen.make(createRng(seedFrom(`${seed}:2:delta-en`)), 2);
+      expect(task.prompt).not.toMatch(/Fluorwasserstoff|H–F/);
     }
   });
 

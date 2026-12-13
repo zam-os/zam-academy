@@ -186,7 +186,7 @@ reactionLesson(GLEICHGEWICHT, {
     "Analog folgt für Basen (B + H₂O ⇌ BH⁺ + OH⁻) die Basenkonstante K_B = (c(BH⁺) · c(OH⁻)) / c(B). Weil die Zahlen oft sehr klein sind, nutzt man häufig den negativen dekadischen Logarithmus: pK_S = −lg(K_S / (mol/L)) bzw. pK_B = −lg(K_B / (mol/L)).",
     "Je größer K_S (also je kleiner pK_S), desto stärker liegt das Gleichgewicht auf der Seite der Oxonium-Ionen und desto stärker ist die Säure – und damit bei gleicher Konzentration c₀ auch ihre ätzende Wirkung! Deshalb sind Entkalker mit Ameisensäure (pK_S = 3,75) oder Citronensäure (pK_S = 3,1) wirksamer gegen Kalk als Essig (pK_S = 4,75), während Salzsäure (vollständige Protolyse) stark ätzend wirkt. Analog zeigt ein großes K_B (kleines pK_B) eine hohe OH⁻-Konzentration und starke Ätzwirkung von Laugen (z. B. Rohrreiniger mit NaOH).",
   ],
-  example: "Vergleich bei c₀ = 0,10 mol/L: Salzsäure (stark) liefert c(H₃O⁺) = 0,10 mol/L. Essigsäure (K_S = 1,8 · 10⁻⁵ mol/L, pK_S = 4,75) liefert nur c(H₃O⁺) ≈ 0,0013 mol/L – fast 80-mal weniger Oxonium-Ionen!",
+  example: "Vergleich bei c₀ = 0,10 mol/L: Salzsäure (stark) liefert c(H₃O⁺) = 0,10 mol/L. Essigsäure (K_S = 1,8 · 10⁻⁵ mol/L, pK_S = 4,75) liefert nur c(H₃O⁺) ≈ 0,0013 mol/L – rund 75-mal weniger Oxonium-Ionen!",
   rule: "K_S = (c(H₃O⁺) · c(A⁻)) / c(HA) = K_c · c(H₂O); K_B = (c(BH⁺) · c(OH⁻)) / c(B). Größeres K_S (kleineres pK_S) → mehr H₃O⁺ → stärkere Säure und stärkere Ätzwirkung.",
   terms: [
     ["Säurekonstante K_S", "K_S = (c(H₃O⁺) · c(A⁻)) / c(HA)", "hergeleitet aus MWG mit konstantem c(H₂O)"],
@@ -195,8 +195,8 @@ reactionLesson(GLEICHGEWICHT, {
   ],
   scenes: [
     ["Herleitung", "MWG mit c(H₂O)", "c(H₂O) ≈ konst.", "K_S = K_c · c(H₂O)", q("Warum taucht c(H₂O) nicht mehr im Ausdruck für K_S auf?", "Wasser ist das Lösungsmittel im großen Überschuss; seine Konzentration bleibt praktisch konstant und steckt in K_S.", "Wasser reagiert nicht mit.", "c(H₂O) ist gleich null.", "K_S entsteht durch Multiplikation von K_c mit dem konstanten c(H₂O).", "Wie stark ändert sich die Wassermenge in verdünnter Lösung?")],
-    ["Vergleich", "Ameisensäure (3,75) vs. Essigsäure (4,75)", "kleinerer pK_S", "stärkere Säure", q("Welche Säure ist stärker: Ameisensäure (pK_S = 3,75) oder Essigsäure (pK_S = 4,75)?", "Ameisensäure, weil ihr pK_S-Wert kleiner (ihr K_S-Wert 10-mal größer) ist.", "Essigsäure, weil 4,75 größer ist.", "Beide sind gleich stark.", "Wegen des Minuszeichens in pK_S = −lg(K_S) bedeutet kleinerer pK_S größere Säurestärke.", "Beachte das Minuszeichen beim Logarithmus.")],
-    ["Alltag", "c₀ = 0,1 mol/L HCl vs. CH₃COOH", "Protolysegrad", "HCl viel ätzender", q("Warum verätzt 0,1 mol/L Salzsäure viel stärker als 0,1 mol/L Essigsäure?", "Salzsäure protolysiert vollständig und liefert viel mehr H₃O⁺-Ionen als die schwache Essigsäure.", "Salzsäure enthält mehr Wasser.", "Essigsäure enthält keine H-Atome.", "Für die ätzende Wirkung entscheidet die tatsächliche Konzentration an H₃O⁺-Ionen.", "Wie viel Prozent der Moleküle geben ein Proton ab?")],
+    ["Vergleich", "HCOOH vs. CH₃COOH", "kleinerer pK_S", "stärkere Säure", q("Welche Säure ist stärker: Ameisensäure (pK_S = 3,75) oder Essigsäure (pK_S = 4,75)?", "Ameisensäure, weil ihr pK_S-Wert kleiner (ihr K_S-Wert 10-mal größer) ist.", "Essigsäure, weil 4,75 größer ist.", "Beide sind gleich stark.", "Wegen des Minuszeichens in pK_S = −lg(K_S) bedeutet kleinerer pK_S größere Säurestärke.", "Beachte das Minuszeichen beim Logarithmus.")],
+    ["Alltag", "HCl vs. Essigsäure", "Protolysegrad", "HCl viel ätzender", q("Warum verätzt 0,1 mol/L Salzsäure viel stärker als 0,1 mol/L Essigsäure?", "Salzsäure protolysiert vollständig und liefert viel mehr H₃O⁺-Ionen als die schwache Essigsäure.", "Salzsäure enthält mehr Wasser.", "Essigsäure enthält keine H-Atome.", "Für die ätzende Wirkung entscheidet die tatsächliche Konzentration an H₃O⁺-Ionen.", "Wie viel Prozent der Moleküle geben ein Proton ab?")],
   ],
   check: q("Eine Säure hat K_S = 10⁻⁴ mol/L. Welcher pK_S-Wert gehört dazu?", "pK_S = 4.", "pK_S = −4.", "pK_S = 10.", "pK_S = −lg(10⁻⁴) = 4.", "Wende pK_S = −lg(K_S) an."),
   transfer: [
@@ -209,12 +209,12 @@ reactionLesson(GLEICHGEWICHT, {
 reactionLesson(GLEICHGEWICHT, {
   id: "ionenprodukt-ph-berechnung",
   title: "Ionenprodukt des Wassers, pH- und pOH-Berechnung",
-  why: "Warum hat reines Wasser ausgerechnet pH 7, und welchen pH-Wert hat eine 0,1 mol/L Essigsäure? Mit K_W und den Näherungsformeln berechnest du ihn exakt.",
+  why: "Warum hat reines Wasser ausgerechnet pH 7, und welchen pH-Wert hat eine 0,1 mol/L Essigsäure? Mit K_W berechnest du starke Lösungen exakt und schwach protolysierte Lösungen zuverlässig mit der Näherungsformel (solange c(H₃O⁺) ≪ c₀).",
   bindings: { ABU: 7 },
   explanation: [
     "Auch in reinem Wasser übertragen einzelne Wasser-Moleküle Protonen aufeinander (Autoprotolyse): 2 H₂O ⇌ H₃O⁺ + OH⁻. Wendet man das Massenwirkungsgesetz an und fasst das konstante c(H₂O)² mit K_c zusammen, erhält man das Ionenprodukt des Wassers: K_W = c(H₃O⁺) · c(OH⁻) = 10⁻¹⁴ mol²/L² (bei 25 °C). In reinem, neutralem Wasser gilt c(H₃O⁺) = c(OH⁻) = 10⁻⁷ mol/L.",
     "Daraus folgen die logarithmischen Skalen pH = −lg(c(H₃O⁺) / (mol/L)) und pOH = −lg(c(OH⁻) / (mol/L)). Für neutrales Wasser gilt daher pH = 7 und pOH = 7. Für jede wässrige Lösung bei 25 °C gilt die feste Verknüpfung pH + pOH = 14.",
-    "Zum Berechnen unterscheidest du starke und schwache Elektrolyte: Starke einprotonige Säuren (z. B. HCl) protolysieren vollständig: c(H₃O⁺) = c₀ → pH = −lg(c₀). Bei schwachen Säuren (z. B. Essigsäure) gilt die Näherungsformel c(H₃O⁺) ≈ √(K_S · c₀), also pH = ½ · (pK_S − lg(c₀)). Für starke Basen (NaOH) gilt pOH = −lg(c₀) und pH = 14 − pOH; für schwache Basen (NH₃) pOH = ½ · (pK_B − lg(c₀)) und pH = 14 − pOH.",
+    "Zum Berechnen unterscheidest du starke und schwache Elektrolyte: Starke einprotonige Säuren (z. B. HCl) protolysieren vollständig: c(H₃O⁺) = c₀ → pH = −lg(c₀). Bei schwachen Säuren (z. B. Essigsäure) gilt die Näherungsformel c(H₃O⁺) ≈ √(K_S · c₀), also pH = ½ · (pK_S − lg(c₀)), solange der Protolysegrad klein bleibt (c(H₃O⁺) ≪ c₀, unter ca. 5 % – z. B. Essigsäure ab 0,01 mol/L). Für starke Basen (NaOH) gilt pOH = −lg(c₀) und pH = 14 − pOH; für schwache Basen (NH₃) analog pOH = ½ · (pK_B − lg(c₀)) und pH = 14 − pOH.",
   ],
   example: "1) Salzsäure c₀ = 0,01 mol/L = 10⁻² mol/L: pH = −lg(10⁻²) = 2,0; pOH = 14 − 2 = 12,0. 2) Essigsäure (pK_S = 4,75) mit c₀ = 0,1 mol/L: pH = ½ · (4,75 − lg(0,1)) = ½ · (4,75 + 1) = 2,88.",
   rule: "K_W = c(H₃O⁺) · c(OH⁻) = 10⁻¹⁴ mol²/L² → pH + pOH = 14 (neutral: pH = pOH = 7). Starke Säure: pH = −lg(c₀). Schwache Säure: pH = ½ · (pK_S − lg(c₀)). Basen über pOH und pH = 14 − pOH.",

@@ -1,7 +1,6 @@
 import {
   ELAIDIC_ACID,
   FATTY_ACIDS,
-  acidConcentration,
   energyKj,
   energyShare,
 } from "../chemistry/model";
@@ -10,10 +9,10 @@ import type { LabDefinition, LabKind, LabValues } from "../model/types";
 import { choice, goal, near, range, read } from "./kit";
 import { atomkernLab, ausgleichenLab, elektrolyseLab, elektronenuebergangLab, ionengitterLab, ionenladungLab, kaestchenLab, salzformelLab, schalenLab } from "./labs-atoms";
 import { alkoholLab, bindungLab, darstellungLab, dipolLab, epaLab, kwLab, loeslichkeitLab, nomenklaturLab, siedeLab, valenzstrichLab } from "./labs-molecules";
-import { destillationLab, gasvolumenLab, indikatorLab, massloesungLab, neutralisationLab, oelfleckLab, springbrunnenLab, stoechioLab, stoffmengeLab } from "./labs-quant";
+import { destillationLab, indikatorLab, neutralisationLab, springbrunnenLab } from "./labs-quant";
 import { erdoelLab, esterhydrolyseLab, esterkondensationLab, funktionsgruppenLab, loesungsmittelOrganikLab, organikNomenklaturLab, peptidbindungLab } from "./labs-organik";
 import { gleichgewichtLab, mwgLab, phRechnungLab, reaktionsgeschwindigkeitLab, saeureBasenKonstantenLab, stoffmengeKonzentrationLab, stosstheorieLab } from "./labs-gleichgewicht";
-import { Plot, circle, infoBox, line, open, path, polyline, rect, text } from "./svg";
+import { Plot, circle, infoBox, line, open, polyline, rect, text } from "./svg";
 
 export interface ExperimentCase {
   name: string;
@@ -177,84 +176,6 @@ export const EXPERIMENTS: Partial<Record<LabKind, Experiment>> = {
       },
     ],
   },
-  "laborgeraete": {
-    title: "Das richtige Laborgerät wählen",
-    options: ["Messkolben", "Bürette", "Liebigkühler", "Vollpipette"],
-    cases: [
-      { name: "Du stellst genau 250,0 mL einer Maßlösung her.", observation: "Der Messkolben ist auf ein Volumen bis zur Eichmarke geeicht.", answer: 0 },
-      { name: "Du tropfst Natronlauge zu und liest das verbrauchte Volumen ab.", observation: "Die Bürette hat eine feine Skala und einen Hahn zum tropfenweisen Zugeben.", answer: 1 },
-      { name: "Die Dämpfe bei einer Destillation sollen wieder flüssig werden.", observation: "Im Liebigkühler fließt kaltes Wasser um das Innenrohr; der Dampf kondensiert.", answer: 2 },
-      { name: "Du entnimmst genau 10,00 mL einer Probe für die Titration.", observation: "Die Vollpipette misst ein festes Volumen sehr genau ab.", answer: 3 },
-    ],
-  },
-  "ionennachweis": {
-    title: "Ionen in Wasser- und Bodenproben nachweisen",
-    options: ["Chlorid-Ionen", "Sulfat-Ionen", "Natrium-Ionen", "Carbonat-Ionen"],
-    cases: [
-      {
-        name: "Wasserprobe, angesäuert mit Salpetersäure, plus Silbernitrat-Lösung: weißer, käsiger Niederschlag.",
-        observation: "Ag⁺ + Cl⁻ → AgCl. Silberchlorid ist schwer löslich und fällt aus.",
-        answer: 0,
-      },
-      {
-        name: "Wasserprobe plus Bariumchlorid-Lösung: weißer Niederschlag, der sich auch in Salzsäure nicht löst.",
-        observation: "Ba²⁺ + SO₄²⁻ → BaSO₄. Bariumsulfat ist schwer löslich, auch in saurer Lösung.",
-        answer: 1,
-      },
-      {
-        name: "Salzprobe am Magnesiastäbchen in der Brennerflamme: intensiv gelbe Flamme.",
-        observation: "Natrium-Ionen färben die Flamme gelb (Flammenfärbung).",
-        answer: 2,
-      },
-      {
-        name: "Bodenprobe plus Salzsäure: Ein Gas entweicht und trübt Kalkwasser.",
-        observation: "CO₃²⁻ + 2 H₃O⁺ → CO₂ + 3 H₂O. Kohlenstoffdioxid trübt Kalkwasser.",
-        answer: 3,
-      },
-    ],
-  },
-  "aciditaet": {
-    title: "Acidität von Alkoholen und Carbonsäuren",
-    options: [
-      "sauer: Die Carboxygruppe gibt Protonen an Wasser ab.",
-      "neutral: Die Hydroxygruppe des Alkohols gibt in Wasser praktisch keine Protonen ab.",
-      "basisch: Die Hydroxygruppe gibt Hydroxid-Ionen ab.",
-    ],
-    cases: [
-      { name: "Ethansäure-Lösung plus Universalindikator: orange bis rot.", observation: "Ethansäure-Moleküle geben Protonen an Wasser ab; es entstehen Oxonium-Ionen.", answer: 0 },
-      { name: "Ethanol-Wasser-Gemisch plus Universalindikator: grün.", observation: "Ethanol ist kein Hydroxid: Die OH-Gruppe ist kovalent gebunden und gibt in Wasser praktisch weder Protonen noch Hydroxid-Ionen ab.", answer: 1 },
-      { name: "Ein Ethanol-Wasser-Gemisch leitet den elektrischen Strom praktisch nicht.", observation: "Ohne Ionen keine Leitfähigkeit: Ethanol bildet in Wasser kaum Ionen.", answer: 1 },
-      { name: "Magnesium in Ethansäure-Lösung: langsame Gasentwicklung.", observation: "Die Oxonium-Ionen der sauren Lösung reagieren mit dem unedlen Metall zu Wasserstoff.", answer: 0 },
-    ],
-  },
-  "seife": {
-    title: "Seifen herstellen und ihre Wirkung erklären",
-    options: [
-      "Kernseife: Natriumsalze der Fettsäuren, fest",
-      "Schmierseife: Kaliumsalze der Fettsäuren, weich",
-      "Emulsion: Seifen-Anionen umhüllen Fetttröpfchen",
-    ],
-    cases: [
-      { name: "Kokosfett wird mit Natronlauge erhitzt (basische Esterhydrolyse).", observation: "Es entstehen Glycerin und Natriumsalze der Fettsäuren: feste Kernseife.", answer: 0 },
-      { name: "Olivenöl wird mit Kalilauge erhitzt.", observation: "Es entstehen Glycerin und Kaliumsalze der Fettsäuren: weiche Schmierseife.", answer: 1 },
-      { name: "Öl und Wasser werden mit etwas Seifenlösung geschüttelt; das Öl verteilt sich fein und setzt sich nicht mehr ab.", observation: "Die lipophilen Ketten der Seifen-Anionen ragen ins Öl, die hydrophilen Carboxylatgruppen ins Wasser: Micellen entstehen.", answer: 2 },
-    ],
-  },
-  "denaturierung": {
-    title: "Proteine denaturieren",
-    options: [
-      "Hitze denaturiert: Die Raumstruktur bricht zusammen.",
-      "Säure denaturiert: Ladungen und Wasserstoffbrücken ändern sich.",
-      "Schwermetall-Ionen denaturieren.",
-      "keine Denaturierung",
-    ],
-    cases: [
-      { name: "Ein Hühnerei wird gekocht; das Eiklar wird weiß und fest.", observation: "Hitze zerstört die Raumstruktur der Proteine; die Peptidbindungen bleiben erhalten. Der Vorgang ist nicht umkehrbar.", answer: 0 },
-      { name: "Zitronensaft wird in Milch gegeben; die Milch flockt aus.", observation: "Oxonium-Ionen verändern Ladungen am Protein; Wasserstoffbrücken und Ionenbindungen in der Raumstruktur lösen sich.", answer: 1 },
-      { name: "Eiklar-Lösung plus Kupfer(II)-sulfat-Lösung: Es bildet sich ein Niederschlag.", observation: "Schwermetall-Ionen binden an das Protein und zerstören seine Raumstruktur. Deshalb sind Schwermetalle für Lebewesen giftig.", answer: 2 },
-      { name: "Eiklar wird bei 5 °C im Kühlschrank aufbewahrt.", observation: "Kälte verlangsamt Vorgänge, zerstört die Raumstruktur aber nicht.", answer: 3 },
-    ],
-  },
   "kohlenhydrate": {
     title: "Kohlenhydrate in Lebensmitteln einteilen",
     options: ["Monosaccharid (Einfachzucker)", "Disaccharid (Zweifachzucker)", "Polysaccharid (Vielfachzucker)"],
@@ -315,95 +236,6 @@ export function experimentWitness(kind: LabKind, goalIndex: number): Record<stri
   return { case: goalIndex, prediction: exp.cases[goalIndex].answer + 1, observed: 1 };
 }
 
-// ─── Titration ───────────────────────────────────────────────────────────
-
-interface TitrationSample {
-  name: string;
-  /** Volume at the equivalence point in mL, on the 0,1-mL grid of the slider. */
-  equivalence: number;
-}
-
-interface TitrationSpec {
-  kind: LabKind;
-  title: string;
-  intro: string;
-  titrant: string;
-  indicator: string;
-  before: string;
-  after: string;
-  /** CSS class of the solution before and after the colour change. */
-  beforeClass: string;
-  afterClass: string;
-  max: number;
-  samples: TitrationSample[];
-  result: (sample: number, volume: number) => string;
-}
-
-function titrationLab(spec: TitrationSpec): LabDefinition {
-  const changed = (v: LabValues) => v.volume >= spec.samples[v.sample].equivalence - 1e-9;
-  const atEndpoint = (v: LabValues, i: number) =>
-    v.sample === i && v.volume >= spec.samples[i].equivalence - 1e-9 && v.volume <= spec.samples[i].equivalence + 0.1 + 1e-9;
-  return {
-    kind: spec.kind,
-    title: spec.title,
-    intro: spec.intro,
-    params: [
-      choice("sample", "Probe", spec.samples.map((s) => s.name)),
-      range("volume", `Zugetropft: ${spec.titrant}`, 0, spec.max, 0, 0.1, "mL"),
-    ],
-    readouts: [
-      read("colour", `Farbe mit ${spec.indicator}`, (v) => (changed(v) ? spec.after : spec.before)),
-      read("result", "Auswertung mit diesem Volumen", (v) => spec.result(v.sample, v.volume)),
-      read("hint", "Umschlagpunkt", (v) =>
-        !changed(v)
-          ? "noch nicht erreicht"
-          : atEndpoint(v, v.sample)
-            ? "erster bleibender Farbumschlag: hier ablesen"
-            : "überschritten: der Wert ist zu groß",
-      ),
-    ],
-    goals: spec.samples.map((sample, i) =>
-      goal(`endpoint-${i}`, `${sample.name}: Stoppe genau beim ersten bleibenden Farbumschlag`, (v) => atEndpoint(v, i)),
-    ),
-    view: {
-      render: (v) => {
-        const filled = Math.min(1, v.volume / spec.max);
-        const colourClass = changed(v) ? spec.afterClass : spec.beforeClass;
-        return (
-          open(spec.title) +
-          // Bürette
-          rect(116, 20, 26, 200, "lab-glass") +
-          rect(118, 22 + 196 * filled, 22, 196 * (1 - filled), "lab-sol-clear") +
-          [0, 1, 2, 3, 4, 5].map((i) => line(116, 22 + i * 39, 126, 22 + i * 39, "lab-guide")).join("") +
-          path("M122 220 L129 246 L136 220", "lab-glass") +
-          text(150, 40, spec.titrant, "lab-text-small", "start") +
-          // Kolben
-          path("M104 262 L154 262 L196 324 L62 324 Z", colourClass) +
-          path("M104 252 L104 262 L62 324 L196 324 L154 262 L154 252", "lab-glass") +
-          text(129, 316, spec.indicator, "lab-text-small", "middle") +
-          // Skala des Volumens
-          rect(236, 70, 250, 22, "lab-box", 'rx="11"') +
-          rect(236, 70, 250 * filled, 22, "lab-fill-a", 'rx="11"') +
-          text(361, 60, `V = ${fmt(v.volume, 1)} mL`, "lab-text", "middle") +
-          infoBox(246, 140, [
-            [spec.samples[v.sample].name, "lab-text"],
-            [`Farbe: ${changed(v) ? spec.after : spec.before}`, changed(v) ? "lab-text-ok" : "lab-text-small"],
-            [spec.result(v.sample, v.volume), "lab-text-small"],
-          ]) +
-          "</svg>"
-        );
-      },
-    },
-  };
-}
-
-
-const TITRATION_SAMPLES = [
-  { name: "10,0 mL Salzsäure (c unbekannt)", equivalence: 12.4, protons: 1, volume: 10 },
-  { name: "10,0 mL Schwefelsäure (Labor)", equivalence: 9.6, protons: 2, volume: 10 },
-  { name: "20,0 mL Abfall (Salzsäure)", equivalence: 15.0, protons: 1, volume: 20 },
-];
-
 // ─── Lab views for the other models ──────────────────────────────────────
 
 const MEASUREMENT_PATTERN = [0.9, -0.6, 0.3, -1, 0.5, -0.2, 0.8, -0.7];
@@ -422,19 +254,6 @@ const SCORES = { a: [5, 2, 4], b: [3, 4, 3] };
 const CRITERIA = ["Sicherheit", "Umwelt", "Kosten"];
 const matrixScore = (v: LabValues, option: "a" | "b") =>
   SCORES[option][0] * v.wHealth + SCORES[option][1] * v.wEnv + SCORES[option][2] * v.wCost;
-
-const ELUENTS = [
-  { name: "Petroleumbenzin (unpolar)", rf: [0.85, 0.06, 0.04, 0.02] },
-  { name: "Petroleumbenzin mit etwas Aceton", rf: [0.93, 0.55, 0.42, 0.25] },
-  { name: "Ethanol (polar)", rf: [0.96, 0.93, 0.91, 0.89] },
-];
-const PIGMENTS = [
-  { name: "Carotine", cls: "lab-flame-orange" },
-  { name: "Chlorophyll a", cls: "lab-ind-green" },
-  { name: "Chlorophyll b", cls: "lab-leaf" },
-  { name: "Xanthophylle", cls: "lab-dye-yellow" },
-];
-const FRONT_SPEED = 0.8;
 
 function fattyAcid(v: LabValues) {
   if (v.config === 1) {
@@ -586,12 +405,8 @@ export const LAB_DEFINITIONS: Record<LabKind, LabDefinition> = {
   "dipol-wasserstrahl": dipolLab,
   "siedetemperatur": siedeLab,
   "loeslichkeit": loeslichkeitLab,
+  "destillation": destillationLab,
   "schmier-loesemittel": makeExperimentLab("schmier-loesemittel", "Wähle eine Aufgabe, entscheide, welche Teilcheneigenschaft den Stoff dafür geeignet macht, und starte den Check."),
-
-  // ─── Stöchiometrie ─────────────────────────────────────────────────────
-  "stoffmenge": stoffmengeLab,
-  "gasvolumen": gasvolumenLab,
-  "stoechiometrie": stoechioLab,
 
   // ─── Säure-Base ────────────────────────────────────────────────────────
   "eigenschaften-loesungen": makeExperimentLab("eigenschaften-loesungen", "Wähle eine Beobachtung, ordne die Lösung zu und starte den Check. Lösungen im Labor werden nie probiert."),
@@ -666,8 +481,6 @@ export const LAB_DEFINITIONS: Record<LabKind, LabDefinition> = {
     },
   },
 
-  "seife": makeExperimentLab("seife", "Wähle einen Versuch zur Seife, sage das Ergebnis voraus und starte den Check."),
-  "denaturierung": makeExperimentLab("denaturierung", "Wähle einen Versuch mit Eiweiß, sage voraus, ob und wodurch es denaturiert, und starte den Check."),
   "kohlenhydrate": makeExperimentLab("kohlenhydrate", "Wähle ein Lebensmittel und ordne sein Kohlenhydrat zu."),
   "energiebilanz": {
     kind: "energiebilanz",
@@ -749,86 +562,6 @@ export const LAB_DEFINITIONS: Record<LabKind, LabDefinition> = {
   "mwg-ester": mwgLab,
   "saeure-basen-konstanten": saeureBasenKonstantenLab,
   "ph-rechnung": phRechnungLab,
-
-  // ─── Chemisches Praktikum (Hilfslabore) ────────────────────────────────
-  "laborgeraete": makeExperimentLab("laborgeraete", "Wähle eine Aufgabe im Labor und das passende Gerät."),
-  "oelfleck": oelfleckLab,
-  "ionennachweis": makeExperimentLab("ionennachweis", "Wähle eine Probe, sage voraus, welches Ion der Versuch nachweist, und starte den Check."),
-  "destillation": destillationLab,
-  "blattfarbstoffe": {
-    kind: "blattfarbstoffe",
-    title: "Dünnschichtchromatografie von Blattfarbstoffen",
-    intro:
-      "Ein Extrakt aus Spinatblättern (gewonnen mit einem organischen Lösungsmittel) liegt als Fleck auf der Startlinie einer Kieselgel-Platte (polare stationäre Phase). Wähle das Fließmittel und lass die Front wandern.",
-    params: [
-      choice("eluent", "Fließmittel (mobile Phase)", ELUENTS.map((e) => e.name), 0),
-      range("minutes", "Laufzeit", 0, 10, 0, 1, "min"),
-    ],
-    readouts: [
-      read("front", "Laufstrecke der Front", (v) => FRONT_SPEED * v.minutes, "cm", 1),
-      read("spots", "Getrennte Flecken", (v) => {
-        if (v.minutes === 0) return "noch kein Lauf";
-        const rf = ELUENTS[v.eluent].rf;
-        const distinct = rf.filter((x, i) => rf.every((y, k) => k === i || Math.abs(x - y) >= 0.1)).length;
-        return `${distinct} von 4 deutlich getrennt`;
-      }),
-      read("order", "Reihenfolge von oben", (v) => (v.minutes === 0 ? "–" : "Carotine (orange), Chlorophyll a (blaugrün), Chlorophyll b (gelbgrün), Xanthophylle (gelb)")),
-      read("why", "Erklärung", (v) => {
-        const rf = ELUENTS[v.eluent].rf;
-        if (FRONT_SPEED * v.minutes < 4) return "Front noch zu kurz für eine Auswertung";
-        if (rf[1] < 0.2) return "Fließmittel zu unpolar: Nur die unpolaren Carotine wandern.";
-        if (rf[3] > 0.85) return "Fließmittel zu polar: Alle Farbstoffe laufen mit der Front.";
-        return "Unpolare Farbstoffe wandern weit, polare haften stärker am Kieselgel.";
-      }),
-    ],
-    goals: [
-      goal("g-sep", "Trenne alle vier Farbstoffe: Front mindestens 6 cm, Rf-Abstände mindestens 0,1", (v) => {
-        const rf = ELUENTS[v.eluent].rf;
-        return FRONT_SPEED * v.minutes >= 6 - 1e-9 && rf.every((x, i) => i === 0 || rf[i - 1] - x >= 0.1);
-      }),
-      goal("g-polar", "Zeige ein zu polares Fließmittel: Front mindestens 4 cm", (v) => v.eluent === 2 && FRONT_SPEED * v.minutes >= 4 - 1e-9),
-      goal("g-unpolar", "Zeige ein zu unpolares Fließmittel: Front mindestens 4 cm", (v) => v.eluent === 0 && FRONT_SPEED * v.minutes >= 4 - 1e-9),
-    ],
-    view: {
-      render: (v) => {
-        const start = 290;
-        const scale = 28; // px per cm
-        const front = FRONT_SPEED * v.minutes;
-        const rf = ELUENTS[v.eluent].rf;
-        return (
-          open("Dünnschichtplatte mit Blattfarbstoffen") +
-          rect(170, 40, 140, 280, "lab-paper", 'rx="6"') +
-          line(170, start, 310, start, "lab-guide") +
-          text(318, start + 4, "Start", "lab-text-small") +
-          (front > 0 ? line(170, start - front * scale, 310, start - front * scale, "lab-side-b") + text(318, start - front * scale + 4, `Front ${fmt(front, 1)} cm`, "lab-text-small") : "") +
-          PIGMENTS.map((pigment, i) => circle(240, start - rf[i] * front * scale, 9, pigment.cls)).join("") +
-          infoBox(20, 60, [["Rf = Fleck ÷ Front", "lab-text"]]) +
-          PIGMENTS.map((pigment, i) => circle(28, 92 + i * 24, 7, pigment.cls) + text(42, 97 + i * 24, pigment.name, "lab-text-small")).join("") +
-          "</svg>"
-        );
-      },
-    },
-  },
-
-  "massloesung": massloesungLab,
-  "titration-bos": titrationLab({
-    kind: "titration-bos",
-    title: "Neutralisationstitration mit Natronlauge",
-    intro: "Lass Natronlauge (c = 0,10 mol/L) aus der Bürette zur sauren Probe tropfen. Phenolphthalein schlägt nach dem Äquivalenzpunkt nach Rosa um. Aus dem Verbrauch folgt die Konzentration der Säure.",
-    titrant: "NaOH(aq), 0,10 mol/L",
-    indicator: "Phenolphthalein",
-    before: "farblos",
-    after: "rosa",
-    beforeClass: "lab-sol-clear",
-    afterClass: "lab-ind-pink",
-    max: 20,
-    samples: TITRATION_SAMPLES,
-    result: (sample, volume) => {
-      const s = TITRATION_SAMPLES[sample];
-      return `c(Säure) = 0,10 · ${fmt(volume, 1)} / (${s.protons} · ${fmt(s.volume, 1)}) = ${fmt(acidConcentration(0.1, volume, s.protons, s.volume), 3)} mol/L`;
-    },
-  }),
-  "aciditaet": makeExperimentLab("aciditaet", "Wähle einen Versuch mit Ethanol oder Ethansäure, sage das Ergebnis voraus und starte den Check."),
 };
 
 export function makeLab(kind: LabKind): LabDefinition {

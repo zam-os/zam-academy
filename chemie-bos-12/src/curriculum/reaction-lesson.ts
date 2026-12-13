@@ -1,3 +1,4 @@
+import { esc } from "../exercises/format";
 import { reactionScene, type ReactionScene } from "../lab/reaction-view";
 import { arrow, rect, text } from "../lab/svg";
 import type { LabDefinition, Lesson, LessonDiagram, Stage, Track } from "../model/types";
@@ -106,9 +107,9 @@ export function reactionLesson(stage: Stage, input: ReactionLesson): Lesson {
     title: input.title,
     subtitle: input.terms.map(([name]) => name).join(" · "),
     why: input.why,
-    html: input.explanation.map((paragraph) => `<p>${paragraph}</p>`).join("") +
+    html: input.explanation.map((paragraph) => `<p>${esc(paragraph)}</p>`).join("") +
       (input.figure ?? "") +
-      `<div class="example"><strong>Beispiel</strong><p>${input.example}</p></div><div class="merke">${input.rule}</div>`,
+      `<div class="example"><strong>Beispiel</strong><p>${esc(input.example)}</p></div><div class="merke">${esc(input.rule)}</div>`,
     rule: input.rule,
     terms: input.terms,
     diagram,

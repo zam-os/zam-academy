@@ -272,7 +272,7 @@ export const electronTransfer = generator("elektronenuebergang", (rng, level) =>
 
 const BONDS: Array<[string, string, string]> = [
   ["O", "H", "Wasser"], ["N", "H", "Ammoniak"], ["C", "H", "Methan"], ["C", "O", "Kohlenstoffdioxid"], ["H", "Cl", "Chlorwasserstoff"],
-  ["C", "Cl", "Chlormethan"], ["S", "O", "Schwefeldioxid"], ["Na", "Cl", "Natriumchlorid"], ["C", "N", "Methylamin"], ["H", "F", "Fluorwasserstoff"],
+  ["C", "Cl", "Chlormethan"], ["S", "O", "Schwefeldioxid"], ["Na", "Cl", "Natriumchlorid"], ["C", "N", "Methylamin"], ["K", "Cl", "Kaliumchlorid"],
 ];
 
 /** ΔEN and the bond type. */
@@ -722,18 +722,24 @@ export const phExercise = generator("ph-rechnen", (rng, level) => {
         : [`c(OH⁻) = 10⁻${sup(exp)} mol/L → pOH = ${exp}`, `pH = 14 − ${exp}`, `<strong>pH = ${n(ph, 1)}</strong>`],
     };
   }
-  const isAcid = rng.pick([true, false]);
-  const exp = rng.pick([1, 2, 3]);
+  // Nur im Gültigkeitsbereich der Näherungsformel (Protolysegrad α ≤ 5 %, ΔpH < 0,01):
+  // Essigsäure & Ammoniak (pK = 4,75): c₀ ∈ {1,0; 0,10; 0,010} mol/L; Ameisensäure (pK = 3,75): c₀ ∈ {1,0; 0,10} mol/L.
+  const spec = rng.pick([
+    { isAcid: true, pK: 4.75, label: "Essigsäure", exps: [0, 1, 2] },
+    { isAcid: true, pK: 3.75, label: "Ameisensäure", exps: [0, 1] },
+    { isAcid: false, pK: 4.75, label: "Ammoniak-Lösung", exps: [0, 1, 2] },
+  ]);
+  const { isAcid, pK, label } = spec;
+  const exp = rng.pick(spec.exps);
   const c0 = 10 ** -exp;
-  const pK = isAcid ? rng.pick([4.75, 3.75]) : 4.75;
-  const label = isAcid ? (pK === 4.75 ? "Essigsäure" : "Ameisensäure") : "Ammoniak-Lösung";
   const ph = isAcid ? phWeakAcid(pK, c0) : phWeakBase(pK, c0);
   const wrongStrong = isAcid ? phStrongAcid(c0) : phStrongBase(c0);
   const poh = 14 - ph;
+  const cDigits = Math.max(1, exp);
   return {
-    prompt: `Berechne mit der Näherungsformel den pH-Wert einer ${label} (${isAcid ? "pK_S" : "pK_B"} = ${n(pK, 2)}) der Konzentration c₀ = ${n(c0, exp)} mol/L.`,
+    prompt: `Berechne mit der Näherungsformel den pH-Wert einer ${label} (${isAcid ? "pK_S" : "pK_B"} = ${n(pK, 2)}) der Konzentration c₀ = ${n(c0, cDigits)} mol/L.`,
     given: [],
-    formulaHint: isAcid ? "pH = ½ · (pK_S − lg(c₀))" : "pOH = ½ · (pK_B − lg(c₀)), danach pH = 14 − pOH",
+    formulaHint: isAcid ? "pH = ½ · (pK_S − lg(c₀)) (gültig für c(H₃O⁺) ≪ c₀)" : "pOH = ½ · (pK_B − lg(c₀)), danach pH = 14 − pOH (gültig für c(OH⁻) ≪ c₀)",
     fields: [
       withSlips(
         numberField("pH =", ph, "", 2),

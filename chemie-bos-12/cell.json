@@ -520,7 +520,7 @@
             "type": "binary_choice",
             "options": [
               "Temperatur, Konzentration, Zerteilungsgrad, Katalysator und Systemart.",
-              "Ausschließlich die Farbe des Reaktionsgefäßes."
+              "Ausschließlich die Ausgangsmasse und die Gefäßform."
             ],
             "correct_index": 0
           },
@@ -3912,7 +3912,7 @@
             "type": "binary_choice",
             "options": [
               "Eine Carbonsäure und ein Alkohol (unter Abspaltung von Wasser).",
-              "Ein Alkan und ein Salz."
+              "Ein Alkan und ein Alkohol (unter Abspaltung von Wasserstoff)."
             ],
             "correct_index": 0
           },
@@ -4620,7 +4620,7 @@
             "type": "binary_choice",
             "options": [
               "Zusammenstoß, günstige Orientierung und Energie mindestens gleich Eₐ.",
-              "Ausschließlich eine hohe molare Masse."
+              "Hohe Teilchenzahl ohne Rücksicht auf Energie und Orientierung."
             ],
             "correct_index": 0
           },
@@ -4921,7 +4921,7 @@
           "tier": "tier2_synthesis",
           "bloom_level": 2,
           "question": "Erkläre, warum 0,1 mol/L Salzsäure viel stärker ätzt als 0,1 mol/L Essigsäure (pK_S = 4,75).",
-          "concept": "Salzsäure protolysiert vollständig und liefert fast 80-mal so viele H₃O⁺-Ionen.",
+          "concept": "Salzsäure protolysiert vollständig und liefert rund 75-mal so viele H₃O⁺-Ionen.",
           "materiality": "material",
           "sample_solution": "Essigsäure ist eine schwache Säure mit kleinem K_S, sodass nur ein kleiner Teil der Moleküle Protonen an Wasser abgibt. Für die ätzende Wirkung zählt die tatsächliche Konzentration an H₃O⁺-Ionen.",
           "source_link": "https://academy.zam-os.org/chemie-bos-12/#lesson=saeure-basen-konstanten"
@@ -4980,7 +4980,7 @@
             "type": "binary_choice",
             "options": [
               "Bei c(H₃O⁺) = c(OH⁻) gilt c(H₃O⁺) = 10⁻⁷ mol/L → pH = −lg(10⁻⁷) = 7.",
-              "Weil Wasser aus sieben Teilchen besteht."
+              "Weil Wasser im neutralen Zustand sieben Valenzelektronen besitzt."
             ],
             "correct_index": 0
           },

@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { ALL_LESSONS } from "../src/curriculum";
+import { LAB_DEFINITIONS } from "../src/lab/definitions";
 import { applyAction, computeReadouts, defaultLabValues, enumerateLabGrid, reachedGoals, withChanges } from "../src/lab/engine";
 import { labView } from "../src/lab/visuals";
 
@@ -94,6 +95,13 @@ describe("All interactive models", () => {
         const r = computeReadouts(lab, withChanges(lab, start, { solution, concIdx }));
         expect(Number(r.ph) + Number(r.poh)).toBeCloseTo(14, 5);
       }
+    }
+  });
+
+  it("keeps no unreferenced dead lab definitions in LAB_DEFINITIONS", () => {
+    const used = new Set(ALL_LESSONS.map((l) => l.lab.kind));
+    for (const key of Object.keys(LAB_DEFINITIONS)) {
+      expect(used.has(key), `unreferenced lab definition: ${key}`).toBe(true);
     }
   });
 });
