@@ -1,0 +1,1836 @@
+[
+  {
+    "id": "b13-assimilation",
+    "lb": 3,
+    "section": "3.1",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "title": "Wie wird Licht zu Biomasse?",
+    "period": "B13 LB 3.1 · Aufbau von energiereichen Stoffen (Assimilation)",
+    "intro": "Wie gelangt Kohlenstoff aus der Luft in die Nahrung eines Tieres?",
+    "paragraphs": [
+      "Photoautotrophe Organismen nutzen Lichtenergie, um aus anorganischen Stoffen energiereiche organische Verbindungen aufzubauen. Dieser Aufbau heißt Assimilation. Bei der oxygenen Photosynthese gibt Wasser Elektronen ab. Dabei entstehen Protonen und molekularer Sauerstoff.",
+      "Kohlenstoffdioxid wird zu Kohlenhydrat reduziert. Die vereinfachte Nettogleichung lautet 6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂.",
+      "Ein Teil der eingestrahlten Energie wird chemisch gespeichert. Ein Teil verteilt sich als Wärme. Biomasse versorgt auch heterotrophe Lebewesen mit Baustoffen und Energie."
+    ],
+    "example": "Eine Pflanze nimmt netto 12 mmol CO₂ für den Zuckeraufbau auf. Die Kohlenstoffbilanz entspricht 2 mmol Glucose, auch wenn sie den Zucker anschließend in Stärke einbaut.",
+    "takeaway": "Photosynthese verknüpft die Oxidation von Wasser mit der Reduktion von Kohlenstoffdioxid.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea"
+    ],
+    "quiz": {
+      "question": "Woher stammt der Kohlenstoff neu gebildeter Glucose bei grünen Landpflanzen?",
+      "answer": "Aus aufgenommenem CO₂.",
+      "wrong": [
+        "Aus den Wassermolekülen.",
+        "Aus dem Sonnenlicht."
+      ],
+      "explanation": "Rubisco bindet den Kohlenstoff des CO₂ im Calvin-Zyklus. Aus den entstehenden Kohlenstoffgerüsten kann Glucose aufgebaut werden. Licht liefert dafür Energie, Wasser liefert Elektronen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "Energie",
+        "Oxidation",
+        "Reduktion",
+        "Biomasse"
+      ],
+      "entries": [
+        {
+          "text": "Kohlenstoff aus CO₂ wird reduziert",
+          "target": 2,
+          "feedback": "Reduktion – Kohlenstoffdioxid wird zu Kohlenhydrat reduziert. Die vereinfachte Nettogleichung lautet 6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂."
+        },
+        {
+          "text": "Ein Pflanzenfresser erhält organische Baustoffe",
+          "target": 3,
+          "feedback": "Biomasse – Ein Teil der eingestrahlten Energie wird chemisch gespeichert. Ein Teil verteilt sich als Wärme. Biomasse versorgt auch heterotrophe Lebewesen mit Baustoffen und Energie."
+        },
+        {
+          "text": "Einstrahlung ermöglicht Stoffaufbau",
+          "target": 0,
+          "feedback": "Energie – Photoautotrophe Organismen nutzen Lichtenergie, um aus anorganischen Stoffen energiereiche organische Verbindungen aufzubauen. Dieser Aufbau heißt Assimilation."
+        },
+        {
+          "text": "Wasser gibt Elektronen ab",
+          "target": 1,
+          "feedback": "Oxidation – Bei der oxygenen Photosynthese gibt Wasser Elektronen ab. Dabei entstehen Protonen und molekularer Sauerstoff."
+        }
+      ],
+      "conclusion": "Photosynthese verknüpft die Oxidation von Wasser mit der Reduktion von Kohlenstoffdioxid."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wie gelangt Kohlenstoff aus der Luft in die Nahrung eines Tieres? Nutze „Energie“ und „Oxidation“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "hints": [
+          "Beginne mit „Energie“. Einstrahlung ermöglicht Stoffaufbau",
+          "Welche Rolle spielt „Reduktion“ für deine Erklärung?"
+        ],
+        "model": "Photoautotrophe Organismen nutzen Lichtenergie, um aus anorganischen Stoffen energiereiche organische Verbindungen aufzubauen. Dieser Aufbau heißt Assimilation. Bei der oxygenen Photosynthese gibt Wasser Elektronen ab. Dabei entstehen Protonen und molekularer Sauerstoff. Eine Pflanze nimmt netto 12 mmol CO₂ für den Zuckeraufbau auf. Die Kohlenstoffbilanz entspricht 2 mmol Glucose, auch wenn sie den Zucker anschließend in Stärke einbaut. Photosynthese verknüpft die Oxidation von Wasser mit der Reduktion von Kohlenstoffdioxid.",
+        "criteria": [
+          "Energie fachlich eingeordnet",
+          "Oxidation im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Baum gewinnt viel Trockenmasse, der Boden verliert wenig Masse. Erkläre das und nenne die Rolle des Lichts.",
+        "hints": [
+          "Achte auf den Aspekt „Luft“.",
+          "Prüfe auch den Punkt „Baustoffe“."
+        ],
+        "model": "CO₂ aus der Luft liefert Kohlenstoff. Mit Wasser entstehen organische Stoffe, Mineralstoffe ergänzen den Aufbau. Licht liefert die Energie für die Umwandlung und trägt keine Kohlenstoffatome bei.",
+        "criteria": [
+          "Luft",
+          "Baustoffe",
+          "Energie"
+        ]
+      }
+    },
+    "figures": [
+      "b13-assimilation"
+    ]
+  },
+  {
+    "id": "b13-licht",
+    "lb": 3,
+    "section": "3.1",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "title": "Was begrenzt die Photosyntheserate?",
+    "period": "B13 LB 3.1 · Aufbau von energiereichen Stoffen (Assimilation)",
+    "intro": "Wann würde eine zusätzliche Lampe im Gewächshaus wenig bringen?",
+    "paragraphs": [
+      "Mit der Beleuchtungsstärke steigt zunächst die Photosyntheserate. Am Lichtkompensationspunkt gleichen sich CO₂-Aufnahme und Abgabe durch Atmung aus. Bei Lichtsättigung kann zusätzliches CO₂ die Rate erhöhen, sofern jetzt die Kohlenstoffversorgung begrenzt. Bei geschlossenen Spaltöffnungen sinkt der Nachschub.",
+      "Enzymreaktionen beschleunigen sich zunächst mit steigender Temperatur. Hitze, Wasserverlust und beeinträchtigte Enzymfunktion können die Rate wieder senken.",
+      "Das Absorptionsspektrum zeigt aufgenommenes Licht, das Wirkungsspektrum die Leistung je Wellenlänge bei gleicher Photonenstromdichte. Blau und Rot sind oft besonders wirksam."
+    ],
+    "example": "Verdoppelte Beleuchtung verändert die Modellrate kaum, mehr CO₂ erhöht sie von 6 auf 9. Unter diesen Bedingungen lohnt sich eine zusätzliche Lampe kaum.",
+    "takeaway": "Welcher Faktor die Rate begrenzt, hängt vom jeweiligen Angebot der übrigen Faktoren ab.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea"
+    ],
+    "quiz": {
+      "question": "Was zeigt das Wirkungsspektrum der Photosynthese?",
+      "answer": "Die Leistung bei verschiedenen Wellenlängen.",
+      "wrong": [
+        "Die Anzahl der Spaltöffnungen.",
+        "Die Absorption eines isolierten Pigments allein."
+      ],
+      "explanation": "Für ein Wirkungsspektrum misst du zum Beispiel die Sauerstoffabgabe bei verschiedenen Wellenlängen und gleicher Photonenstromdichte. Wie viel Licht ein Pigment aufnimmt, zeigt dagegen sein Absorptionsspektrum."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "Intensität",
+        "CO₂",
+        "Temperatur",
+        "Spektrum"
+      ],
+      "entries": [
+        {
+          "text": "Vergleich von blauem und rotem Licht",
+          "target": 3,
+          "feedback": "Spektrum – Das Absorptionsspektrum zeigt aufgenommenes Licht, das Wirkungsspektrum die Leistung je Wellenlänge bei gleicher Photonenstromdichte. Blau und Rot sind oft besonders wirksam."
+        },
+        {
+          "text": "Hitze schränkt die Enzymleistung ein",
+          "target": 2,
+          "feedback": "Temperatur – Enzymreaktionen beschleunigen sich zunächst mit steigender Temperatur. Hitze, Wasserverlust und beeinträchtigte Enzymfunktion können die Rate wieder senken."
+        },
+        {
+          "text": "Knapper Kohlenstoffnachschub bei geschlossenen Poren",
+          "target": 1,
+          "feedback": "CO₂ – Bei Lichtsättigung kann zusätzliches CO₂ die Rate erhöhen, sofern jetzt die Kohlenstoffversorgung begrenzt. Bei geschlossenen Spaltöffnungen sinkt der Nachschub."
+        },
+        {
+          "text": "Mehr Photonen pro Zeit und Fläche",
+          "target": 0,
+          "feedback": "Intensität – Mit der Beleuchtungsstärke steigt zunächst die Photosyntheserate. Am Lichtkompensationspunkt gleichen sich CO₂-Aufnahme und Abgabe durch Atmung aus."
+        }
+      ],
+      "conclusion": "Welcher Faktor die Rate begrenzt, hängt vom jeweiligen Angebot der übrigen Faktoren ab."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wann würde eine zusätzliche Lampe im Gewächshaus wenig bringen? Beschreibe zuerst, was du im Beispiel beobachtest. Erkläre es dann mit den Begriffen „Intensität“ und „CO₂“.",
+        "hints": [
+          "Beginne mit „Intensität“. Mehr Photonen pro Zeit und Fläche",
+          "Welche Rolle spielt „Temperatur“ für deine Erklärung?"
+        ],
+        "model": "Mit der Beleuchtungsstärke steigt zunächst die Photosyntheserate. Am Lichtkompensationspunkt gleichen sich CO₂-Aufnahme und Abgabe durch Atmung aus. Bei Lichtsättigung kann zusätzliches CO₂ die Rate erhöhen, sofern jetzt die Kohlenstoffversorgung begrenzt. Bei geschlossenen Spaltöffnungen sinkt der Nachschub. Verdoppelte Beleuchtung verändert die Modellrate kaum, mehr CO₂ erhöht sie von 6 auf 9. Unter diesen Bedingungen lohnt sich eine zusätzliche Lampe kaum. Welcher Faktor die Rate begrenzt, hängt vom jeweiligen Angebot der übrigen Faktoren ab.",
+        "criteria": [
+          "Intensität fachlich eingeordnet",
+          "CO₂ im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Bei Hitze sinkt die CO₂-Aufnahme einer Wildpflanze trotz Sonne. Bewerte Zusatzlicht und Bewässerung für eine vergleichbare Nutzpflanze.",
+        "hints": [
+          "Achte auf den Aspekt „Spaltöffnung“.",
+          "Prüfe auch den Punkt „Limitierung“."
+        ],
+        "model": "Wassermangel kann Spaltöffnungen schließen und CO₂ begrenzen. Mehr Licht behebt das kaum. Bewässerung kann helfen, sofern Wasser fehlt und kein direkter Hitzeschaden vorliegt.",
+        "criteria": [
+          "Spaltöffnung",
+          "Limitierung",
+          "Bedingte Maßnahme"
+        ]
+      }
+    },
+    "figures": [
+      "b13-licht"
+    ],
+    "lab": "licht"
+  },
+  {
+    "id": "b13-pigmente",
+    "lb": 3,
+    "section": "3.1",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "title": "Was verrät ein Chromatogramm?",
+    "period": "B13 LB 3.1 · Aufbau von energiereichen Stoffen (Assimilation)",
+    "intro": "Warum liefert ein grünes Blatt mehrere farbige Zonen?",
+    "paragraphs": [
+      "Ein grünes Blatt enthält neben Chlorophyll a und b gelbliche Carotinoide wie β-Carotin. Unterschiedliche Pigmente erweitern den nutzbaren Spektralbereich. An der festen Schicht werden Pigmente unterschiedlich stark festgehalten. Häufige Bindung verzögert die Wanderung.",
+      "Das Laufmittel bewegt gelöste Pigmente weiter. Entscheidend ist das Verhältnis der Wechselwirkungen mit beiden Phasen.",
+      "Getrennte farbige Zonen belegen verschiedene Bestandteile. Zur Identifikation vergleichst du Farbe und relative Laufstrecke mit Standards unter gleichen Bedingungen."
+    ],
+    "example": "Die Laufmittelfront erreicht 8 cm, eine Bande 6 cm. Ihr Rf-Wert beträgt 6 geteilt durch 8, also 0,75. Der Quotient ist einheitenlos.",
+    "takeaway": "Die Verteilung zwischen beweglicher und stationärer Phase entscheidet über die Wanderung.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea"
+    ],
+    "quiz": {
+      "question": "Welches Pigment wandert unter sonst gleichen Bedingungen am wenigsten weit?",
+      "answer": "Das besonders stark an die feste Phase gebundene.",
+      "wrong": [
+        "Das besonders gut vom Laufmittel mitgenommene.",
+        "Immer das hellste Pigment."
+      ],
+      "explanation": "Je länger ein Pigment an der stationären Phase haftet, desto weniger Zeit bleibt für die Mitnahme durch das Laufmittel. Deshalb legt es eine kürzere Strecke zurück."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "Extrakt",
+        "Stationäre Phase",
+        "Mobile Phase",
+        "Banden"
+      ],
+      "entries": [
+        {
+          "text": "Mitnahme durch das Laufmittel",
+          "target": 2,
+          "feedback": "Mobile Phase – Das Laufmittel bewegt gelöste Pigmente weiter. Entscheidend ist das Verhältnis der Wechselwirkungen mit beiden Phasen."
+        },
+        {
+          "text": "Ausgangsgemisch aus Chlorophyllen und Carotinoiden",
+          "target": 0,
+          "feedback": "Extrakt – Ein grünes Blatt enthält neben Chlorophyll a und b gelbliche Carotinoide wie β-Carotin. Unterschiedliche Pigmente erweitern den nutzbaren Spektralbereich."
+        },
+        {
+          "text": "Festhalten an der Trägerschicht",
+          "target": 1,
+          "feedback": "Stationäre Phase – An der festen Schicht werden Pigmente unterschiedlich stark festgehalten. Häufige Bindung verzögert die Wanderung."
+        },
+        {
+          "text": "Getrennte Zonen mit verschiedenen Laufstrecken",
+          "target": 3,
+          "feedback": "Banden – Getrennte farbige Zonen belegen verschiedene Bestandteile. Zur Identifikation vergleichst du Farbe und relative Laufstrecke mit Standards unter gleichen Bedingungen."
+        }
+      ],
+      "conclusion": "Die Verteilung zwischen beweglicher und stationärer Phase entscheidet über die Wanderung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Warum liefert ein grünes Blatt mehrere farbige Zonen? Nutze „Extrakt“ und „Stationäre Phase“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "hints": [
+          "Beginne mit „Extrakt“. Ausgangsgemisch aus Chlorophyllen und Carotinoiden",
+          "Welche Rolle spielt „Mobile Phase“ für deine Erklärung?"
+        ],
+        "model": "Ein grünes Blatt enthält neben Chlorophyll a und b gelbliche Carotinoide wie β-Carotin. Unterschiedliche Pigmente erweitern den nutzbaren Spektralbereich. An der festen Schicht werden Pigmente unterschiedlich stark festgehalten. Häufige Bindung verzögert die Wanderung. Die Laufmittelfront erreicht 8 cm, eine Bande 6 cm. Ihr Rf-Wert beträgt 6 geteilt durch 8, also 0,75. Der Quotient ist einheitenlos. Die Verteilung zwischen beweglicher und stationärer Phase entscheidet über die Wanderung.",
+        "criteria": [
+          "Extrakt fachlich eingeordnet",
+          "Stationäre Phase im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Zwei Blattextrakte liefern je eine gelbe Zone bei 4 cm. Die Fronten liegen bei 5 und 8 cm. Beurteile die Identität.",
+        "hints": [
+          "Achte auf den Aspekt „Zwei Quotienten“.",
+          "Prüfe auch den Punkt „Vergleich“."
+        ],
+        "model": "Die relativen Strecken sind 0,8 und 0,5. Gleiche absolute Strecke und Farbe genügen nicht. Ich vergleiche beide mit Referenzen im selben Lauf.",
+        "criteria": [
+          "Zwei Quotienten",
+          "Vergleich",
+          "Referenz"
+        ]
+      }
+    },
+    "figures": [
+      "b13-pigmente"
+    ]
+  },
+  {
+    "id": "b13-blatt",
+    "lb": 3,
+    "section": "3.1",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "title": "Blattbau zwischen Licht und Wasserverlust",
+    "period": "B13 LB 3.1 · Aufbau von energiereichen Stoffen (Assimilation)",
+    "intro": "Wie gelingt einem Blatt der Austausch mit der Luft bei begrenztem Wasservorrat?",
+    "paragraphs": [
+      "Schattenblätter sind häufig dünn und großflächig. Sonnenblätter besitzen oft mehrere Lagen chloroplastenreicher Palisadenzellen und erreichen bei starkem Licht höhere Raten pro Fläche. Eine wachsartige Cuticula auf der Epidermis begrenzt den Wasserverlust. Große innere Oberflächen im Schwammgewebe erleichtern den Gasaustausch.",
+      "Geöffnete Spaltöffnungen ermöglichen CO₂-Aufnahme, zugleich entweicht Wasserdampf. Schließen schützt vor Austrocknung und begrenzt die Assimilation.",
+      "Im elektronenmikroskopischen Schnitt erkennst du eine doppelte Hülle und im Stroma Stapel flacher Thylakoide, die Grana. Ihre große Membranfläche trägt die Photosynthesepigmente."
+    ],
+    "example": "Ein dünnes Blatt erreicht schon bei schwachem Licht eine positive Bilanz. Ein dickes Blatt mit höherem Erhaltungsbedarf braucht dafür oft mehr Licht, nutzt starke Einstrahlung aber besser.",
+    "takeaway": "Vom Blatt bis zur Thylakoidmembran bestimmt die verfügbare Oberfläche den Stoffaustausch und den Lichtfang.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea"
+    ],
+    "quiz": {
+      "question": "Wo sitzen die Photosysteme eines Chloroplasten?",
+      "answer": "In der Thylakoidmembran.",
+      "wrong": [
+        "Frei im Stroma.",
+        "In der Cuticula."
+      ],
+      "explanation": "Die Photosysteme sind Proteinkomplexe mit Pigmenten, die in der Thylakoidmembran verankert sind. So sind sie direkt mit den Überträgern der Elektronentransportkette verbunden."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "Blattfläche",
+        "Epidermis",
+        "Stomata",
+        "Chloroplast"
+      ],
+      "entries": [
+        {
+          "text": "Äußeres Abschlussgewebe mit Wachsschicht",
+          "target": 1,
+          "feedback": "Epidermis – Eine wachsartige Cuticula auf der Epidermis begrenzt den Wasserverlust. Große innere Oberflächen im Schwammgewebe erleichtern den Gasaustausch."
+        },
+        {
+          "text": "Öffnung zwischen zwei Schließzellen",
+          "target": 2,
+          "feedback": "Stomata – Geöffnete Spaltöffnungen ermöglichen CO₂-Aufnahme, zugleich entweicht Wasserdampf. Schließen schützt vor Austrocknung und begrenzt die Assimilation."
+        },
+        {
+          "text": "Dünn und ausladend im Schatten",
+          "target": 0,
+          "feedback": "Blattfläche – Schattenblätter sind häufig dünn und großflächig. Sonnenblätter besitzen oft mehrere Lagen chloroplastenreicher Palisadenzellen und erreichen bei starkem Licht höhere Raten pro Fläche."
+        },
+        {
+          "text": "Grana in einem Organell",
+          "target": 3,
+          "feedback": "Chloroplast – Im elektronenmikroskopischen Schnitt erkennst du eine doppelte Hülle und im Stroma Stapel flacher Thylakoide, die Grana. Ihre große Membranfläche trägt die Photosynthesepigmente."
+        }
+      ],
+      "conclusion": "Vom Blatt bis zur Thylakoidmembran bestimmt die verfügbare Oberfläche den Stoffaustausch und den Lichtfang."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wie gelingt einem Blatt der Austausch mit der Luft bei begrenztem Wasservorrat? Nutze „Blattfläche“ und „Epidermis“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "hints": [
+          "Beginne mit „Blattfläche“. Dünn und ausladend im Schatten",
+          "Welche Rolle spielt „Stomata“ für deine Erklärung?"
+        ],
+        "model": "Schattenblätter sind häufig dünn und großflächig. Sonnenblätter besitzen oft mehrere Lagen chloroplastenreicher Palisadenzellen und erreichen bei starkem Licht höhere Raten pro Fläche. Eine wachsartige Cuticula auf der Epidermis begrenzt den Wasserverlust. Große innere Oberflächen im Schwammgewebe erleichtern den Gasaustausch. Ein dünnes Blatt erreicht schon bei schwachem Licht eine positive Bilanz. Ein dickes Blatt mit höherem Erhaltungsbedarf braucht dafür oft mehr Licht, nutzt starke Einstrahlung aber besser. Vom Blatt bis zur Thylakoidmembran bestimmt die verfügbare Oberfläche den Stoffaustausch und den Lichtfang.",
+        "criteria": [
+          "Blattfläche fachlich eingeordnet",
+          "Epidermis im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Blatt hat dicke Cuticula, mehrere Palisadenschichten und mittags geschlossene Poren. Erkläre Standort und Zielkonflikt.",
+        "hints": [
+          "Achte auf den Aspekt „Licht“.",
+          "Prüfe auch den Punkt „Schutz“."
+        ],
+        "model": "Mehrere Palisadenschichten passen zu hoher Einstrahlung. Cuticula und Porenschluss begrenzen Wasserverlust. Der Schutz kostet CO₂-Nachschub und kann die Zuckerbildung senken.",
+        "criteria": [
+          "Licht",
+          "Schutz",
+          "Nachteil"
+        ]
+      }
+    },
+    "figures": [
+      "b13-blatt"
+    ]
+  },
+  {
+    "id": "b13-lichtreaktion",
+    "lb": 3,
+    "section": "3.1",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "title": "Elektronenweg und Protonengradient",
+    "period": "B13 LB 3.1 · Aufbau von energiereichen Stoffen (Assimilation)",
+    "intro": "Wie kann ein Protonenstau die Bildung eines Energieträgers ermöglichen?",
+    "paragraphs": [
+      "Licht hebt Elektronen auf ein höheres Energieniveau. Sie gehen auf Akzeptoren über. Wasserspaltung ersetzt die Elektronen und liefert O₂ und Protonen im Thylakoidlumen. Auf dem Weg zum Photosystem I geben Elektronen schrittweise Energie ab. Gekoppelt daran gelangen weitere Protonen aus dem Stroma ins Lumen.",
+      "Licht hebt das Energieniveau erneut. Über weitere Überträger gelangen die Elektronen auf NADP⁺, mit einem Proton entsteht im Stroma NADPH.",
+      "Protonen strömen entlang ihres elektrochemischen Gradienten ins Stroma zurück. Die ATP-Synthase koppelt diesen Fluss an die Bildung von ATP aus ADP und Phosphat. Das ist Chemiosmose."
+    ],
+    "example": "Wird die Membran für Protonen frei durchlässig, verlieren Lumen und Stroma ihren Unterschied. Trotz Beleuchtung kann die ATP-Bildung stark sinken.",
+    "takeaway": "Licht treibt den Elektronenfluss an, der Protonengradient treibt die ATP-Synthase an.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea"
+    ],
+    "quiz": {
+      "question": "In welche Richtung fließen Protonen durch die chloroplastidäre ATP-Synthase bei der ATP-Bildung?",
+      "answer": "Vom Lumen ins Stroma.",
+      "wrong": [
+        "Vom Stroma ins Lumen.",
+        "Aus dem Zellkern ins Stroma."
+      ],
+      "explanation": "Durch Wasserspaltung und Elektronentransport sammeln sich Protonen im Lumen. Ihr Rückstrom ins Stroma liefert der ATP-Synthase die Energie zur ATP-Bildung."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "Photosystem II",
+        "Transportkette",
+        "Photosystem I",
+        "ATP-Synthase"
+      ],
+      "entries": [
+        {
+          "text": "Rückstrom koppelt ADP und Phosphat",
+          "target": 3,
+          "feedback": "ATP-Synthase – Protonen strömen entlang ihres elektrochemischen Gradienten ins Stroma zurück. Die ATP-Synthase koppelt diesen Fluss an die Bildung von ATP aus ADP und Phosphat. Das ist Chemiosmose."
+        },
+        {
+          "text": "Wasserspaltung ersetzt abgegebene Elektronen",
+          "target": 0,
+          "feedback": "Photosystem II – Licht hebt Elektronen auf ein höheres Energieniveau. Sie gehen auf Akzeptoren über. Wasserspaltung ersetzt die Elektronen und liefert O₂ und Protonen im Thylakoidlumen."
+        },
+        {
+          "text": "Elektronen werden zur NADPH-Bildung erneut angehoben",
+          "target": 2,
+          "feedback": "Photosystem I – Licht hebt das Energieniveau erneut. Über weitere Überträger gelangen die Elektronen auf NADP⁺, mit einem Proton entsteht im Stroma NADPH."
+        },
+        {
+          "text": "Energieabgabe zwischen zwei Anregungen",
+          "target": 1,
+          "feedback": "Transportkette – Auf dem Weg zum Photosystem I geben Elektronen schrittweise Energie ab. Gekoppelt daran gelangen weitere Protonen aus dem Stroma ins Lumen."
+        }
+      ],
+      "conclusion": "Licht treibt den Elektronenfluss an, der Protonengradient treibt die ATP-Synthase an."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wie kann ein Protonenstau die Bildung eines Energieträgers ermöglichen? Nutze „Photosystem II“ und „Transportkette“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "hints": [
+          "Beginne mit „Photosystem II“. Wasserspaltung ersetzt abgegebene Elektronen",
+          "Welche Rolle spielt „Photosystem I“ für deine Erklärung?"
+        ],
+        "model": "Licht hebt Elektronen auf ein höheres Energieniveau. Sie gehen auf Akzeptoren über. Wasserspaltung ersetzt die Elektronen und liefert O₂ und Protonen im Thylakoidlumen. Auf dem Weg zum Photosystem I geben Elektronen schrittweise Energie ab. Gekoppelt daran gelangen weitere Protonen aus dem Stroma ins Lumen. Wird die Membran für Protonen frei durchlässig, verlieren Lumen und Stroma ihren Unterschied. Trotz Beleuchtung kann die ATP-Bildung stark sinken. Licht treibt den Elektronenfluss an, der Protonengradient treibt die ATP-Synthase an.",
+        "criteria": [
+          "Photosystem II fachlich eingeordnet",
+          "Transportkette im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Modell unterbricht den Elektronenweg zwischen beiden Photosystemen. Sage die Folgen für NADPH und ATP aus linearem Transport voraus.",
+        "hints": [
+          "Achte auf den Aspekt „Elektronennachschub“.",
+          "Prüfe auch den Punkt „Reduktion“."
+        ],
+        "model": "Photosystem I erhält keinen dauerhaften Nachschub. Die NADPH-Bildung kommt zum Erliegen. Der Protonengradient wird nicht weiter durch linearen Fluss aufgebaut, daher sinkt auch dessen ATP-Ertrag.",
+        "criteria": [
+          "Elektronennachschub",
+          "Reduktion",
+          "Gradient"
+        ]
+      }
+    },
+    "figures": [
+      "b13-lichtreaktion"
+    ]
+  },
+  {
+    "id": "b13-calvin",
+    "lb": 3,
+    "section": "3.1",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "title": "Wo bleibt der fixierte Kohlenstoff?",
+    "period": "B13 LB 3.1 · Aufbau von energiereichen Stoffen (Assimilation)",
+    "intro": "Warum verlassen nicht alle neu gebildeten C₃-Moleküle den Zyklus?",
+    "paragraphs": [
+      "Im Stroma verbindet Rubisco CO₂ mit dem C₅-Akzeptor RuBP. Das kurzlebige C₆-Produkt zerfällt in zwei C₃-Moleküle 3-Phosphoglycerat. ATP liefert Energie und NADPH liefert Reduktionskraft für die Bildung von Triosephosphat. ADP und NADP⁺ stehen wieder für die Lichtreaktionen bereit.",
+      "Nach drei Fixierungen entstehen sechs C₃-Einheiten. Fünf werden unter ATP-Verbrauch zu drei C₅-Akzeptoren umgebaut.",
+      "Eine C₃-Einheit bleibt netto verfügbar. Zwei solcher Einheiten ermöglichen den Aufbau eines Hexosemoleküls. Ohne Nachschub an ATP und NADPH stockt der Zyklus auch ohne direkte Lichtpflicht."
+    ],
+    "example": "Für drei CO₂ verbraucht der idealisierte Zyklus 9 ATP und 6 NADPH. Ein Glucoseäquivalent erfordert damit sechs CO₂, 18 ATP und 12 NADPH.",
+    "takeaway": "Nur der Überschuss nach Regeneration des Akzeptors steht für den Nettoaufbau von Zucker bereit.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea"
+    ],
+    "quiz": {
+      "question": "Weshalb werden fünf von sechs Triosephosphaten im Calvin-Zyklus zurückgeführt?",
+      "answer": "Sie regenerieren drei C₅-Akzeptoren.",
+      "wrong": [
+        "Sie spalten Wasser.",
+        "Sie erzeugen den gesamten Sauerstoff."
+      ],
+      "explanation": "Fünf Triosephosphate enthalten zusammen 15 C-Atome. Daraus entstehen drei RuBP mit je fünf C-Atomen. Damit sind wieder drei Akzeptoren für die nächste CO₂-Fixierung verfügbar."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "Fixierung",
+        "Reduktion",
+        "Regeneration",
+        "Nettoertrag"
+      ],
+      "entries": [
+        {
+          "text": "NADPH liefert Elektronen für den Aufbau",
+          "target": 1,
+          "feedback": "Reduktion – ATP liefert Energie und NADPH liefert Reduktionskraft für die Bildung von Triosephosphat. ADP und NADP⁺ stehen wieder für die Lichtreaktionen bereit."
+        },
+        {
+          "text": "Fünf C₃-Einheiten liefern drei C₅-Körper",
+          "target": 2,
+          "feedback": "Regeneration – Nach drei Fixierungen entstehen sechs C₃-Einheiten. Fünf werden unter ATP-Verbrauch zu drei C₅-Akzeptoren umgebaut."
+        },
+        {
+          "text": "Rubisco bindet Kohlenstoffdioxid an RuBP",
+          "target": 0,
+          "feedback": "Fixierung – Im Stroma verbindet Rubisco CO₂ mit dem C₅-Akzeptor RuBP. Das kurzlebige C₆-Produkt zerfällt in zwei C₃-Moleküle 3-Phosphoglycerat."
+        },
+        {
+          "text": "Eine von sechs Einheiten bleibt verfügbar",
+          "target": 3,
+          "feedback": "Nettoertrag – Eine C₃-Einheit bleibt netto verfügbar. Zwei solcher Einheiten ermöglichen den Aufbau eines Hexosemoleküls. Ohne Nachschub an ATP und NADPH stockt der Zyklus auch ohne direkte Lichtpflicht."
+        }
+      ],
+      "conclusion": "Nur der Überschuss nach Regeneration des Akzeptors steht für den Nettoaufbau von Zucker bereit."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Warum verlassen nicht alle neu gebildeten C₃-Moleküle den Zyklus? Beschreibe zuerst, was du im Beispiel beobachtest. Erkläre es dann mit den Begriffen „Fixierung“ und „Reduktion“.",
+        "hints": [
+          "Beginne mit „Fixierung“. Rubisco bindet Kohlenstoffdioxid an RuBP",
+          "Welche Rolle spielt „Regeneration“ für deine Erklärung?"
+        ],
+        "model": "Im Stroma verbindet Rubisco CO₂ mit dem C₅-Akzeptor RuBP. Das kurzlebige C₆-Produkt zerfällt in zwei C₃-Moleküle 3-Phosphoglycerat. ATP liefert Energie und NADPH liefert Reduktionskraft für die Bildung von Triosephosphat. ADP und NADP⁺ stehen wieder für die Lichtreaktionen bereit. Für drei CO₂ verbraucht der idealisierte Zyklus 9 ATP und 6 NADPH. Ein Glucoseäquivalent erfordert damit sechs CO₂, 18 ATP und 12 NADPH. Nur der Überschuss nach Regeneration des Akzeptors steht für den Nettoaufbau von Zucker bereit.",
+        "criteria": [
+          "Fixierung fachlich eingeordnet",
+          "Reduktion im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Modell exportiert nach drei Fixierungen zwei der sechs C₃-Einheiten. Prüfe, ob der Zyklus dauerhaft läuft.",
+        "hints": [
+          "Achte auf den Aspekt „Restbilanz“.",
+          "Prüfe auch den Punkt „Bedarf“."
+        ],
+        "model": "Vier C₃-Einheiten enthalten zwölf C-Atome. Drei RuBP erfordern fünfzehn. Ohne weitere Kohlenstoffquelle schrumpft der Akzeptorvorrat und die Fixierungsrate sinkt.",
+        "criteria": [
+          "Restbilanz",
+          "Bedarf",
+          "Langzeitwirkung"
+        ]
+      }
+    },
+    "figures": [
+      "b13-calvin"
+    ],
+    "lab": "calvin"
+  },
+  {
+    "id": "b13-tracer",
+    "lb": 3,
+    "section": "3.1",
+    "tracks": [
+      "eA"
+    ],
+    "title": "Wie lässt sich der Weg eines Atoms verfolgen?",
+    "period": "B13 LB 3.1 · Aufbau von energiereichen Stoffen (Assimilation)",
+    "intro": "Wie findest du heraus, welche Verbindung früh im Kohlenstoffweg entsteht?",
+    "paragraphs": [
+      "Ein Tracer macht ausgewählte Atome wiedererkennbar. Isotopenmarkiertes CO₂ liefert Kohlenstoff, dessen Weg sich durch Stoffwechselprodukte verfolgen lässt. Nach einem kurzen Markierungspuls folgt gewöhnliches CO₂. Zeitlich gestaffelte Proben zeigen, wie sich das Signal zwischen Stoffen verschiebt.",
+      "Die Stoffe werden getrennt und auf Markierung geprüft. Früh markierte Produkte liegen häufig nahe am Eintritt des Kohlenstoffs.",
+      "Spätere Markierung kann Weitergabe oder Rückführung im Zyklus anzeigen. Poolgrößen und parallele Wege erschweren eine eindeutige Reihenfolge."
+    ],
+    "example": "Zuerst markiertes 3-Phosphoglycerat und später markierter Zucker stützen bei C₃-Pflanzen die Fixierung vor dem Zuckeraufbau.",
+    "takeaway": "Die zeitliche Verteilung einer Markierung liefert Hinweise auf Stoffwege und muss mit weiteren Befunden geprüft werden.",
+    "sourceIds": [
+      "lehrplan-ea"
+    ],
+    "quiz": {
+      "question": "Was verfolgt ein Kohlenstoff-Tracer im Calvin-Zyklus?",
+      "answer": "Den Weg markierter C-Atome.",
+      "wrong": [
+        "Den Weg der Lichtenergie.",
+        "Alle Elektronen aus Wasser."
+      ],
+      "explanation": "Das markierte Kohlenstoffisotop bleibt auch nach dem Umbau eines Moleküls erkennbar. Sein Auftreten in verschiedenen Produkten verrät, wohin die markierten Atome gelangt sind."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "Markierung",
+        "Zeitreihe",
+        "Nachweis",
+        "Deutung"
+      ],
+      "entries": [
+        {
+          "text": "Getrennte Produkte auf ein Signal prüfen",
+          "target": 2,
+          "feedback": "Nachweis – Die Stoffe werden getrennt und auf Markierung geprüft. Früh markierte Produkte liegen häufig nahe am Eintritt des Kohlenstoffs."
+        },
+        {
+          "text": "Eine frühe Markierung als Hinweis interpretieren",
+          "target": 3,
+          "feedback": "Deutung – Spätere Markierung kann Weitergabe oder Rückführung im Zyklus anzeigen. Poolgrößen und parallele Wege erschweren eine eindeutige Reihenfolge."
+        },
+        {
+          "text": "Kurzer Puls gefolgt von unmarkiertem Angebot",
+          "target": 1,
+          "feedback": "Zeitreihe – Nach einem kurzen Markierungspuls folgt gewöhnliches CO₂. Zeitlich gestaffelte Proben zeigen, wie sich das Signal zwischen Stoffen verschiebt."
+        },
+        {
+          "text": "Wiedererkennbarer Kohlenstoff",
+          "target": 0,
+          "feedback": "Markierung – Ein Tracer macht ausgewählte Atome wiedererkennbar. Isotopenmarkiertes CO₂ liefert Kohlenstoff, dessen Weg sich durch Stoffwechselprodukte verfolgen lässt."
+        }
+      ],
+      "conclusion": "Die zeitliche Verteilung einer Markierung liefert Hinweise auf Stoffwege und muss mit weiteren Befunden geprüft werden."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wie findest du heraus, welche Verbindung früh im Kohlenstoffweg entsteht? Nutze „Markierung“ und „Zeitreihe“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "hints": [
+          "Beginne mit „Markierung“. Wiedererkennbarer Kohlenstoff",
+          "Welche Rolle spielt „Nachweis“ für deine Erklärung?"
+        ],
+        "model": "Ein Tracer macht ausgewählte Atome wiedererkennbar. Isotopenmarkiertes CO₂ liefert Kohlenstoff, dessen Weg sich durch Stoffwechselprodukte verfolgen lässt. Nach einem kurzen Markierungspuls folgt gewöhnliches CO₂. Zeitlich gestaffelte Proben zeigen, wie sich das Signal zwischen Stoffen verschiebt. Zuerst markiertes 3-Phosphoglycerat und später markierter Zucker stützen bei C₃-Pflanzen die Fixierung vor dem Zuckeraufbau. Die zeitliche Verteilung einer Markierung liefert Hinweise auf Stoffwege und muss mit weiteren Befunden geprüft werden.",
+        "criteria": [
+          "Markierung fachlich eingeordnet",
+          "Zeitreihe im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Nur eine späte Probe zeigt Markierung in Stärke und RuBP. Belegt das eine direkte Umwandlung von Stärke in RuBP?",
+        "hints": [
+          "Achte auf den Aspekt „Herkunft“.",
+          "Prüfe auch den Punkt „Alternativen“."
+        ],
+        "model": "Der gemeinsame Marker zeigt eine Kohlenstoffquelle. Zwischenprodukte und Rückführung sind möglich. Eine Zeitreihe mit frühen Proben könnte die Wege eingrenzen.",
+        "criteria": [
+          "Herkunft",
+          "Alternativen",
+          "Zusatzdaten"
+        ]
+      }
+    },
+    "figures": [
+      "b13-tracer"
+    ]
+  },
+  {
+    "id": "b13-zyklisch",
+    "lb": 3,
+    "section": "3.1",
+    "tracks": [
+      "eA"
+    ],
+    "title": "Warum können Elektronen zurückkehren?",
+    "period": "B13 LB 3.1 · Aufbau von energiereichen Stoffen (Assimilation)",
+    "intro": "Wie kann ein Chloroplast zusätzlich ATP gewinnen, wenn schon genug NADPH vorliegt?",
+    "paragraphs": [
+      "Pigmente in Lichtsammelkomplexen absorbieren unterschiedliche Wellenlängen und übertragen Anregungsenergie zum Reaktionszentrum. Beim linearen Elektronentransport wirken beide Photosysteme zusammen. Wasserspaltung liefert Elektronen, NADPH und ATP entstehen im Gesamtprozess.",
+      "Vom Photosystem I angeregte Elektronen können über Teile der Transportkette zurückkehren. Dieser Weg verstärkt den Protonengradienten ohne Netto-NADPH-Bildung oder Wasserspaltung.",
+      "Zusätzlicher Protonenrückstrom kann ATP liefern, wenn der Bedarf relativ zu NADPH steigt. Die Stoffwechselwege ergänzen sich."
+    ],
+    "example": "Für 3 CO₂ braucht der Calvin-Zyklus 9 ATP und 6 NADPH. Liefert ein Modell 8 ATP und 6 NADPH, fehlt ein ATP. Zyklischer Fluss kann die Lücke schließen.",
+    "takeaway": "Der zyklische Elektronentransport um Photosystem I erhöht das ATP-Angebot relativ zu NADPH.",
+    "sourceIds": [
+      "lehrplan-ea"
+    ],
+    "quiz": {
+      "question": "Welches Produkt entsteht durch rein zyklischen Elektronentransport zusätzlich?",
+      "answer": "ATP.",
+      "wrong": [
+        "NADPH.",
+        "Sauerstoff."
+      ],
+      "explanation": "Die Elektronen kehren zum Photosystem I zurück. Auf dem Weg verstärken sie den Protonengradienten und ermöglichen so ATP-Bildung. Dabei entstehen weder zusätzliches NADPH noch Sauerstoff."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "Antenne",
+        "Linear",
+        "Zyklisch",
+        "Verhältnis"
+      ],
+      "entries": [
+        {
+          "text": "Elektronen wandern aus Wasser bis zum Endakzeptor",
+          "target": 1,
+          "feedback": "Linear – Beim linearen Elektronentransport wirken beide Photosysteme zusammen. Wasserspaltung liefert Elektronen, NADPH und ATP entstehen im Gesamtprozess."
+        },
+        {
+          "text": "Energie von Pigment zu Pigment übertragen",
+          "target": 0,
+          "feedback": "Antenne – Pigmente in Lichtsammelkomplexen absorbieren unterschiedliche Wellenlängen und übertragen Anregungsenergie zum Reaktionszentrum."
+        },
+        {
+          "text": "Elektronen gelangen wieder zu Photosystem I",
+          "target": 2,
+          "feedback": "Zyklisch – Vom Photosystem I angeregte Elektronen können über Teile der Transportkette zurückkehren. Dieser Weg verstärkt den Protonengradienten ohne Netto-NADPH-Bildung oder Wasserspaltung."
+        },
+        {
+          "text": "Der Anteil von ATP gegenüber NADPH steigt",
+          "target": 3,
+          "feedback": "Verhältnis – Zusätzlicher Protonenrückstrom kann ATP liefern, wenn der Bedarf relativ zu NADPH steigt. Die Stoffwechselwege ergänzen sich."
+        }
+      ],
+      "conclusion": "Der zyklische Elektronentransport um Photosystem I erhöht das ATP-Angebot relativ zu NADPH."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wie kann ein Chloroplast zusätzlich ATP gewinnen, wenn schon genug NADPH vorliegt? Nutze „Antenne“ und „Linear“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "hints": [
+          "Beginne mit „Antenne“. Energie von Pigment zu Pigment übertragen",
+          "Welche Rolle spielt „Zyklisch“ für deine Erklärung?"
+        ],
+        "model": "Pigmente in Lichtsammelkomplexen absorbieren unterschiedliche Wellenlängen und übertragen Anregungsenergie zum Reaktionszentrum. Beim linearen Elektronentransport wirken beide Photosysteme zusammen. Wasserspaltung liefert Elektronen, NADPH und ATP entstehen im Gesamtprozess. Für 3 CO₂ braucht der Calvin-Zyklus 9 ATP und 6 NADPH. Liefert ein Modell 8 ATP und 6 NADPH, fehlt ein ATP. Zyklischer Fluss kann die Lücke schließen. Der zyklische Elektronentransport um Photosystem I erhöht das ATP-Angebot relativ zu NADPH.",
+        "criteria": [
+          "Antenne fachlich eingeordnet",
+          "Linear im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Ein beleuchteter Chloroplast bildet vorübergehend ATP ohne messbare Nettofreisetzung von Sauerstoff. Begründe eine Hypothese und eine zweite Messung.",
+        "hints": [
+          "Achte auf den Aspekt „Hypothese“.",
+          "Prüfe auch den Punkt „Sauerstoffbilanz“."
+        ],
+        "model": "Zyklischer Elektronenfluss könnte einen Gradienten aufbauen. Er benötigt keine neue Wasserspaltung. Prüfe zusätzlich, ob eine entsprechende Netto-NADPH-Bildung ausbleibt.",
+        "criteria": [
+          "Hypothese",
+          "Sauerstoffbilanz",
+          "Prüfung"
+        ]
+      }
+    },
+    "figures": [
+      "b13-zyklisch"
+    ]
+  },
+  {
+    "id": "b13-c4",
+    "lb": 3,
+    "section": "3.1",
+    "tracks": [
+      "eA"
+    ],
+    "title": "Mais und Weizen unter Trockenstress",
+    "period": "B13 LB 3.1 · Aufbau von energiereichen Stoffen (Assimilation)",
+    "intro": "Was macht die Kohlenstofffixierung von Mais trotz zusätzlicher Energiekosten vorteilhaft?",
+    "paragraphs": [
+      "Bei Weizen fixiert Rubisco CO₂ im Mesophyll. Bei Hitze und knapper CO₂-Versorgung steigt die Konkurrenz durch O₂ und damit die verlustreiche Photorespiration. Bei Mais bindet die PEP-Carboxylase zunächst Hydrogencarbonat an einen C₃-Akzeptor. Eine C₄-Verbindung transportiert den Kohlenstoff weiter.",
+      "Kranzförmig angeordnete Zellen um die Leitbündel erhalten die C₄-Verbindung. Freigesetztes CO₂ erhöht dort die Konzentration an Rubisco. Der Calvin-Zyklus bleibt nötig.",
+      "Die Regeneration des ersten Akzeptors kostet Energie. Bei viel Licht, Wärme und mäßiger Wasserknappheit kann die verringerte Photorespiration den Mehraufwand aufwiegen."
+    ],
+    "example": "In einem kühlen Schattenbestand spart die CO₂-Pumpe wenig Photorespiration. Dort kann eine C₃-Pflanze mit dem begrenzten Licht günstiger wirtschaften.",
+    "takeaway": "C₄-Pflanzen trennen Vorfixierung und Calvin-Zyklus räumlich und bezahlen die CO₂-Anreicherung mit Energie.",
+    "sourceIds": [
+      "lehrplan-ea"
+    ],
+    "quiz": {
+      "question": "Wo konzentriert Mais CO₂ für Rubisco?",
+      "answer": "In den Bündelscheidenzellen.",
+      "wrong": [
+        "Im Spaltöffnungsraum.",
+        "Auf der Cuticula."
+      ],
+      "explanation": "Eine C₄-Verbindung bringt den vorfixierten Kohlenstoff aus dem Mesophyll in die Bündelscheide. Dort wird CO₂ direkt am Ort der Rubisco freigesetzt."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "C₃-Pflanze",
+        "Mesophyll",
+        "Bündelscheide",
+        "Preis"
+      ],
+      "entries": [
+        {
+          "text": "CO₂ wird am Ort des Calvin-Zyklus freigesetzt",
+          "target": 2,
+          "feedback": "Bündelscheide – Kranzförmig angeordnete Zellen um die Leitbündel erhalten die C₄-Verbindung. Freigesetztes CO₂ erhöht dort die Konzentration an Rubisco. Der Calvin-Zyklus bleibt nötig."
+        },
+        {
+          "text": "Regeneration des ersten Akzeptors verbraucht Energie",
+          "target": 3,
+          "feedback": "Preis – Die Regeneration des ersten Akzeptors kostet Energie. Bei viel Licht, Wärme und mäßiger Wasserknappheit kann die verringerte Photorespiration den Mehraufwand aufwiegen."
+        },
+        {
+          "text": "Direkte CO₂-Fixierung durch Rubisco beim Weizen",
+          "target": 0,
+          "feedback": "C₃-Pflanze – Bei Weizen fixiert Rubisco CO₂ im Mesophyll. Bei Hitze und knapper CO₂-Versorgung steigt die Konkurrenz durch O₂ und damit die verlustreiche Photorespiration."
+        },
+        {
+          "text": "PEP-Carboxylase bildet den ersten C₄-Körper",
+          "target": 1,
+          "feedback": "Mesophyll – Bei Mais bindet die PEP-Carboxylase zunächst Hydrogencarbonat an einen C₃-Akzeptor. Eine C₄-Verbindung transportiert den Kohlenstoff weiter."
+        }
+      ],
+      "conclusion": "C₄-Pflanzen trennen Vorfixierung und Calvin-Zyklus räumlich und bezahlen die CO₂-Anreicherung mit Energie."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Was macht die Kohlenstofffixierung von Mais trotz zusätzlicher Energiekosten vorteilhaft? Nutze „C₃-Pflanze“ und „Mesophyll“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "hints": [
+          "Beginne mit „C₃-Pflanze“. Direkte CO₂-Fixierung durch Rubisco beim Weizen",
+          "Welche Rolle spielt „Bündelscheide“ für deine Erklärung?"
+        ],
+        "model": "Bei Weizen fixiert Rubisco CO₂ im Mesophyll. Bei Hitze und knapper CO₂-Versorgung steigt die Konkurrenz durch O₂ und damit die verlustreiche Photorespiration. Bei Mais bindet die PEP-Carboxylase zunächst Hydrogencarbonat an einen C₃-Akzeptor. Eine C₄-Verbindung transportiert den Kohlenstoff weiter. In einem kühlen Schattenbestand spart die CO₂-Pumpe wenig Photorespiration. Dort kann eine C₃-Pflanze mit dem begrenzten Licht günstiger wirtschaften. C₄-Pflanzen trennen Vorfixierung und Calvin-Zyklus räumlich und bezahlen die CO₂-Anreicherung mit Energie.",
+        "criteria": [
+          "C₃-Pflanze fachlich eingeordnet",
+          "Mesophyll im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Bei kühl-feuchtem Wetter liegt die Modellrate von Weizen über der von Mais, bei trockener Hitze darunter. Deute den Wechsel.",
+        "hints": [
+          "Achte auf den Aspekt „Kosten“.",
+          "Prüfe auch den Punkt „Porenschluss“."
+        ],
+        "model": "Bei Kühle belastet die zusätzliche ATP-Investition den Mais. Bei Hitze und teilweise geschlossenen Poren nimmt die Photorespiration bei Weizen zu. Die CO₂-Pumpe des Maises mindert diesen Verlust.",
+        "criteria": [
+          "Kosten",
+          "Porenschluss",
+          "Vorteil"
+        ]
+      }
+    },
+    "figures": [
+      "b13-c4"
+    ]
+  },
+  {
+    "id": "b13-biomasse",
+    "lb": 3,
+    "section": "3.2",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "title": "Was wird aus dem Zucker?",
+    "period": "B13 LB 3.2 · Umbau von Stoffen",
+    "intro": "Wie kann dieselbe Zuckerquelle feste Fasern und bewegliche Tiere versorgen?",
+    "paragraphs": [
+      "Pflanzen bauen aus Glucoseeinheiten Stärke als wenig osmotisch wirksamen Vorrat auf. Saccharose dient häufig dem Transport zwischen Blättern und Speicherorganen. Eine andere Verknüpfung von Glucosebausteinen ergibt zugfeste Cellulosefasern. Holz und Pflanzenfasern sind nachwachsende Rohstoffe.",
+      "Enzyme leiten Kohlenstoffgerüste in die Fettbildung oder in die Synthese von Aminosäuren. Für Letztere benötigt die Pflanze zusätzlich gebundenen Stickstoff.",
+      "Heterotrophe Organismen gewinnen aus organischen Stoffen Energie und Baustoffe und bauen daraus körpereigene Reserven und Strukturen auf."
+    ],
+    "example": "Ein Keimling ohne grüne Blätter mobilisiert Stärke. Ein Teil der Zucker wird veratmet, ein anderer liefert Bausteine für neue Zellwände.",
+    "takeaway": "Kohlenstoff aus der Assimilation kann in Reserven, Baustoffe oder den Energiestoffwechsel gelangen.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea"
+    ],
+    "quiz": {
+      "question": "Was braucht eine Pflanze zusätzlich zu Zucker für die Bildung von Aminosäuren zwingend?",
+      "answer": "Eine Stickstoffquelle.",
+      "wrong": [
+        "Ausschließlich mehr Licht.",
+        "Fertige tierische Proteine."
+      ],
+      "explanation": "Jede Aminosäure enthält Stickstoff in ihrer Aminogruppe. Zucker enthält nur Kohlenstoff, Wasserstoff und Sauerstoff. Den fehlenden Stickstoff kann die Pflanze etwa aus Nitrat gewinnen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "Stärke",
+        "Cellulose",
+        "Umbau",
+        "Konsument"
+      ],
+      "entries": [
+        {
+          "text": "Aus Kohlenstoffgerüsten und Stickstoff entstehen Aminosäuren",
+          "target": 2,
+          "feedback": "Umbau – Enzyme leiten Kohlenstoffgerüste in die Fettbildung oder in die Synthese von Aminosäuren. Für Letztere benötigt die Pflanze zusätzlich gebundenen Stickstoff."
+        },
+        {
+          "text": "Ein Tier nutzt pflanzliche Nahrung",
+          "target": 3,
+          "feedback": "Konsument – Heterotrophe Organismen gewinnen aus organischen Stoffen Energie und Baustoffe und bauen daraus körpereigene Reserven und Strukturen auf."
+        },
+        {
+          "text": "Zugfeste Fasern der Zellwand",
+          "target": 1,
+          "feedback": "Cellulose – Eine andere Verknüpfung von Glucosebausteinen ergibt zugfeste Cellulosefasern. Holz und Pflanzenfasern sind nachwachsende Rohstoffe."
+        },
+        {
+          "text": "Osmotisch günstiger Glucosevorrat",
+          "target": 0,
+          "feedback": "Stärke – Pflanzen bauen aus Glucoseeinheiten Stärke als wenig osmotisch wirksamen Vorrat auf. Saccharose dient häufig dem Transport zwischen Blättern und Speicherorganen."
+        }
+      ],
+      "conclusion": "Kohlenstoff aus der Assimilation kann in Reserven, Baustoffe oder den Energiestoffwechsel gelangen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wie kann dieselbe Zuckerquelle feste Fasern und bewegliche Tiere versorgen? Nutze „Stärke“ und „Cellulose“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "hints": [
+          "Beginne mit „Stärke“. Osmotisch günstiger Glucosevorrat",
+          "Welche Rolle spielt „Umbau“ für deine Erklärung?"
+        ],
+        "model": "Pflanzen bauen aus Glucoseeinheiten Stärke als wenig osmotisch wirksamen Vorrat auf. Saccharose dient häufig dem Transport zwischen Blättern und Speicherorganen. Eine andere Verknüpfung von Glucosebausteinen ergibt zugfeste Cellulosefasern. Holz und Pflanzenfasern sind nachwachsende Rohstoffe. Ein Keimling ohne grüne Blätter mobilisiert Stärke. Ein Teil der Zucker wird veratmet, ein anderer liefert Bausteine für neue Zellwände. Kohlenstoff aus der Assimilation kann in Reserven, Baustoffe oder den Energiestoffwechsel gelangen.",
+        "criteria": [
+          "Stärke fachlich eingeordnet",
+          "Cellulose im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Sämling wird im Dunkeln länger, verliert aber Trockenmasse. Erkläre den scheinbaren Widerspruch.",
+        "hints": [
+          "Achte auf den Aspekt „Streckung“.",
+          "Prüfe auch den Punkt „Atmung“."
+        ],
+        "model": "Wasseraufnahme streckt Zellen. Reserven liefern Baustoffe und werden teilweise zu CO₂ veratmet. Ohne Photosynthese fehlt der Ersatz für abgegebenen Kohlenstoff.",
+        "criteria": [
+          "Streckung",
+          "Atmung",
+          "Bilanz"
+        ]
+      }
+    },
+    "figures": [
+      "b13-biomasse"
+    ]
+  },
+  {
+    "id": "b13-enzyme",
+    "lb": 3,
+    "section": "3.2",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "title": "Wie reguliert die Zelle Stoffströme?",
+    "period": "B13 LB 3.2 · Umbau von Stoffen",
+    "intro": "Wie kann eine Zelle einen Stoffweg bei gefüllten Vorräten drosseln?",
+    "paragraphs": [
+      "Die räumliche Passung erklärt im Schlüssel-Schloss-Modell die Substratauswahl. Tatsächlich sind Enzyme beweglich. Sie senken die Aktivierungsenergie einer Reaktion. Ein reversibler kompetitiver Hemmstoff konkurriert mit dem Substrat am aktiven Zentrum. Viel Substrat kann ihn weitgehend verdrängen.",
+      "Im rein nichtkompetitiven Modell vermindert Bindung an anderer Stelle die maximale Rate. Auch bei sehr viel Substrat bleibt der Effekt bestehen.",
+      "Regulatoren stabilisieren aktive oder inaktive Formen. Hemmt das Endprodukt ein frühes Enzym, sinkt der Stofffluss bei gefüllten Vorräten und steigt nach Verbrauch wieder."
+    ],
+    "example": "Ein Enzym erreicht ohne Hemmung 80 Einheiten. Mit Stoff X nähert es sich bei hohem Substrat ebenfalls 80, mit Y nur 40. X passt zur Konkurrenz, Y zu verringerter Maximalleistung.",
+    "takeaway": "Entscheidend für die Unterscheidung der Hemmtypen ist die erreichbare Rate bei hohem Substratangebot.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea"
+    ],
+    "quiz": {
+      "question": "Welche reversible Hemmung lässt sich im einfachen Modell durch Substratüberschuss weitgehend aufheben?",
+      "answer": "Kompetitive Hemmung.",
+      "wrong": [
+        "Rein nichtkompetitive Hemmung.",
+        "Zerstörung der Proteinstruktur."
+      ],
+      "explanation": "Bei kompetitiver Hemmung konkurrieren Substrat und Hemmstoff um dasselbe aktive Zentrum. Bei hohem Substratangebot bindet dort häufiger das Substrat, sodass die Rate wieder nahe an das ungehemmte Maximum kommt."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "Spezifität",
+        "Kompetitiv",
+        "Nichtkompetitiv",
+        "Regulation"
+      ],
+      "entries": [
+        {
+          "text": "Die Maximalrate bleibt trotz Substratüberschuss vermindert",
+          "target": 2,
+          "feedback": "Nichtkompetitiv – Im rein nichtkompetitiven Modell vermindert Bindung an anderer Stelle die maximale Rate. Auch bei sehr viel Substrat bleibt der Effekt bestehen."
+        },
+        {
+          "text": "Substratüberschuss verdrängt den Hemmstoff",
+          "target": 1,
+          "feedback": "Kompetitiv – Ein reversibler kompetitiver Hemmstoff konkurriert mit dem Substrat am aktiven Zentrum. Viel Substrat kann ihn weitgehend verdrängen."
+        },
+        {
+          "text": "Räumliche Auswahl des Substrats",
+          "target": 0,
+          "feedback": "Spezifität – Die räumliche Passung erklärt im Schlüssel-Schloss-Modell die Substratauswahl. Tatsächlich sind Enzyme beweglich. Sie senken die Aktivierungsenergie einer Reaktion."
+        },
+        {
+          "text": "Das Endprodukt bremst einen frühen Schritt",
+          "target": 3,
+          "feedback": "Regulation – Regulatoren stabilisieren aktive oder inaktive Formen. Hemmt das Endprodukt ein frühes Enzym, sinkt der Stofffluss bei gefüllten Vorräten und steigt nach Verbrauch wieder."
+        }
+      ],
+      "conclusion": "Entscheidend für die Unterscheidung der Hemmtypen ist die erreichbare Rate bei hohem Substratangebot."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wie kann eine Zelle einen Stoffweg bei gefüllten Vorräten drosseln? Beschreibe zuerst, was du im Beispiel beobachtest. Erkläre es dann mit den Begriffen „Spezifität“ und „Kompetitiv“.",
+        "hints": [
+          "Beginne mit „Spezifität“. Räumliche Auswahl des Substrats",
+          "Welche Rolle spielt „Nichtkompetitiv“ für deine Erklärung?"
+        ],
+        "model": "Die räumliche Passung erklärt im Schlüssel-Schloss-Modell die Substratauswahl. Tatsächlich sind Enzyme beweglich. Sie senken die Aktivierungsenergie einer Reaktion. Ein reversibler kompetitiver Hemmstoff konkurriert mit dem Substrat am aktiven Zentrum. Viel Substrat kann ihn weitgehend verdrängen. Ein Enzym erreicht ohne Hemmung 80 Einheiten. Mit Stoff X nähert es sich bei hohem Substrat ebenfalls 80, mit Y nur 40. X passt zur Konkurrenz, Y zu verringerter Maximalleistung. Entscheidend für die Unterscheidung der Hemmtypen ist die erreichbare Rate bei hohem Substratangebot.",
+        "criteria": [
+          "Spezifität fachlich eingeordnet",
+          "Kompetitiv im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Nach Entfernen eines Hemmstoffs kehrt die Aktivität zurück. Beweist das Konkurrenz am aktiven Zentrum? Entwirf einen Vergleich.",
+        "hints": [
+          "Achte auf den Aspekt „Reversibilität“.",
+          "Prüfe auch den Punkt „Messreihe“."
+        ],
+        "model": "Die Rückkehr zeigt Reversibilität. Vergleiche Raten mit und ohne Hemmstoff bei wachsender Substratmenge. Gleiche Grenzraten stützen Konkurrenz, dauerhaft verschiedene sprechen dagegen.",
+        "criteria": [
+          "Reversibilität",
+          "Messreihe",
+          "Vorhersage"
+        ]
+      }
+    },
+    "figures": [
+      "b13-enzyme"
+    ],
+    "lab": "enzyme"
+  },
+  {
+    "id": "b13-enzymversuch",
+    "lb": 3,
+    "section": "3.2",
+    "tracks": [
+      "eA"
+    ],
+    "title": "Ein Experiment zur Enzymaktivität planen",
+    "period": "B13 LB 3.2 · Umbau von Stoffen",
+    "intro": "Worauf musst du achten, wenn du den Einfluss eines einzelnen Faktors untersuchst?",
+    "paragraphs": [
+      "Formuliere eine prüfbare Hypothese, etwa zur Sättigung bei steigendem Substratangebot. Halte Enzymmenge, pH-Wert und Temperatur konstant. Wärme begünstigt zunächst wirksame Zusammenstöße. Hohe Temperaturen können das Protein entfalten. Vergleiche bei einheitlicher Beobachtungsdauer.",
+      "Der pH-Wert verändert Ladungen im aktiven Zentrum und damit Bindung oder Katalyse. Verschiedene Enzyme haben unterschiedliche Optima.",
+      "Vergleiche den frühen Produktzuwachs je Zeit, korrigiere mit einem Blindwert ohne aktives Enzym und prüfe unabhängige Wiederholungen."
+    ],
+    "example": "Im Modell entstehen in 20 s mit Enzym 12 und ohne Enzym 2 Einheiten. Nach Abzug ergeben sich 10 Einheiten in 20 s, also 0,5 pro Sekunde.",
+    "takeaway": "Eine aussagekräftige Versuchsreihe variiert gezielt einen Faktor und erfasst vergleichbare Anfangsraten.",
+    "sourceIds": [
+      "lehrplan-ea"
+    ],
+    "quiz": {
+      "question": "Warum vergleicht man häufig Anfangsraten?",
+      "answer": "Das Substratangebot hat sich noch wenig verändert.",
+      "wrong": [
+        "Dann entfällt jede Kontrolle.",
+        "Am Anfang ist jedes Enzym gesättigt."
+      ],
+      "explanation": "Zu Beginn ist erst wenig Substrat verbraucht und wenig Produkt entstanden. Die gemessene Rate lässt sich deshalb gut der eingestellten Ausgangskonzentration zuordnen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "Messreihe",
+        "Temperatur",
+        "pH-Wert",
+        "Anfangsrate"
+      ],
+      "entries": [
+        {
+          "text": "Geänderte Protonierung im aktiven Zentrum",
+          "target": 2,
+          "feedback": "pH-Wert – Der pH-Wert verändert Ladungen im aktiven Zentrum und damit Bindung oder Katalyse. Verschiedene Enzyme haben unterschiedliche Optima."
+        },
+        {
+          "text": "Früher Produktzuwachs je Sekunde",
+          "target": 3,
+          "feedback": "Anfangsrate – Vergleiche den frühen Produktzuwachs je Zeit, korrigiere mit einem Blindwert ohne aktives Enzym und prüfe unabhängige Wiederholungen."
+        },
+        {
+          "text": "Mehrere gezielte Abstufungen derselben Größe",
+          "target": 0,
+          "feedback": "Messreihe – Formuliere eine prüfbare Hypothese, etwa zur Sättigung bei steigendem Substratangebot. Halte Enzymmenge, pH-Wert und Temperatur konstant."
+        },
+        {
+          "text": "Entfaltung bei starker Erwärmung",
+          "target": 1,
+          "feedback": "Temperatur – Wärme begünstigt zunächst wirksame Zusammenstöße. Hohe Temperaturen können das Protein entfalten. Vergleiche bei einheitlicher Beobachtungsdauer."
+        }
+      ],
+      "conclusion": "Eine aussagekräftige Versuchsreihe variiert gezielt einen Faktor und erfasst vergleichbare Anfangsraten."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Worauf musst du achten, wenn du den Einfluss eines einzelnen Faktors untersuchst? Nutze „Messreihe“ und „Temperatur“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "hints": [
+          "Beginne mit „Messreihe“. Mehrere gezielte Abstufungen derselben Größe",
+          "Welche Rolle spielt „pH-Wert“ für deine Erklärung?"
+        ],
+        "model": "Formuliere eine prüfbare Hypothese, etwa zur Sättigung bei steigendem Substratangebot. Halte Enzymmenge, pH-Wert und Temperatur konstant. Wärme begünstigt zunächst wirksame Zusammenstöße. Hohe Temperaturen können das Protein entfalten. Vergleiche bei einheitlicher Beobachtungsdauer. Im Modell entstehen in 20 s mit Enzym 12 und ohne Enzym 2 Einheiten. Nach Abzug ergeben sich 10 Einheiten in 20 s, also 0,5 pro Sekunde. Eine aussagekräftige Versuchsreihe variiert gezielt einen Faktor und erfasst vergleichbare Anfangsraten.",
+        "criteria": [
+          "Messreihe fachlich eingeordnet",
+          "Temperatur im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Gruppe ändert gleichzeitig Temperatur und pH-Wert. Plane eine Untersuchung, die eine Wechselwirkung erkennen lässt.",
+        "hints": [
+          "Achte auf den Aspekt „Kombinationen“.",
+          "Prüfe auch den Punkt „Kontrollen“."
+        ],
+        "model": "Prüfe jede Temperatur bei jedem gewählten pH-Wert, mit konstantem Substrat- und Enzymangebot. Ermittle wiederholte korrigierte Anfangsraten. Ändert sich der Temperatureffekt je nach pH-Wert, spricht das für eine Wechselwirkung.",
+        "criteria": [
+          "Kombinationen",
+          "Kontrollen",
+          "Interpretation"
+        ]
+      }
+    },
+    "figures": [
+      "b13-enzymversuch"
+    ]
+  },
+  {
+    "id": "b13-sekundaer",
+    "lb": 3,
+    "section": "3.2",
+    "tracks": [
+      "eA"
+    ],
+    "title": "Sekundäre Pflanzenstoffe und Nutzung",
+    "period": "B13 LB 3.2 · Umbau von Stoffen",
+    "intro": "Warum kann eine Pflanze von Stoffen profitieren, die Energie für Wachstum kosten?",
+    "paragraphs": [
+      "Aus Zwischenprodukten des Grundstoffwechsels entstehen sekundäre Pflanzenstoffe. Ihre Bildung benötigt Kohlenstoffgerüste, Enzyme und Energie. Bittere Stoffe können bestimmte Pflanzenfresser abschrecken. Spezialisierte Arten können dennoch mit der Pflanze zurechtkommen.",
+      "Farbstoffe und Düfte können Bestäuber anlocken. Der Nutzen hängt von den beteiligten Arten und der Umwelt ab.",
+      "Pflanzliche Arzneimittel heißen Phytopharmaka. Schwankende Zusammensetzung erfordert Qualitätskontrolle. Die Herkunft allein belegt weder Wirkung noch Sicherheit."
+    ],
+    "example": "Eine farblose Blütenvariante erhält im Modell weniger Besuche. Das spricht für eine Signalwirkung, falls Duft und Nektarmenge vergleichbar sind.",
+    "takeaway": "Sekundäre Pflanzenstoffe vermitteln häufig Wechselwirkungen zwischen Pflanzen und anderen Organismen.",
+    "sourceIds": [
+      "lehrplan-ea"
+    ],
+    "quiz": {
+      "question": "Was ist ein möglicher ökologischer Nutzen sekundärer Pflanzenstoffe?",
+      "answer": "Sie verändern die Attraktivität für Bestäuber.",
+      "wrong": [
+        "Sie ersetzen die Lichtreaktion vollständig.",
+        "Sie machen die Pflanze unabhängig von Kohlenstoff."
+      ],
+      "explanation": "Farbstoffe und Düfte prägen, welche Bestäuber eine Blüte besuchen. Häufigere Besuche geeigneter Bestäuber können den Fortpflanzungserfolg erhöhen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "Herkunft",
+        "Abwehr",
+        "Signal",
+        "Nutzung"
+      ],
+      "entries": [
+        {
+          "text": "Qualitätsprüfung pflanzlicher Arzneimittel",
+          "target": 3,
+          "feedback": "Nutzung – Pflanzliche Arzneimittel heißen Phytopharmaka. Schwankende Zusammensetzung erfordert Qualitätskontrolle. Die Herkunft allein belegt weder Wirkung noch Sicherheit."
+        },
+        {
+          "text": "Kohlenstoffgerüste aus dem Grundstoffwechsel",
+          "target": 0,
+          "feedback": "Herkunft – Aus Zwischenprodukten des Grundstoffwechsels entstehen sekundäre Pflanzenstoffe. Ihre Bildung benötigt Kohlenstoffgerüste, Enzyme und Energie."
+        },
+        {
+          "text": "Bitterstoffe mindern Fraß",
+          "target": 1,
+          "feedback": "Abwehr – Bittere Stoffe können bestimmte Pflanzenfresser abschrecken. Spezialisierte Arten können dennoch mit der Pflanze zurechtkommen."
+        },
+        {
+          "text": "Blütenduft lockt Tiere an",
+          "target": 2,
+          "feedback": "Signal – Farbstoffe und Düfte können Bestäuber anlocken. Der Nutzen hängt von den beteiligten Arten und der Umwelt ab."
+        }
+      ],
+      "conclusion": "Sekundäre Pflanzenstoffe vermitteln häufig Wechselwirkungen zwischen Pflanzen und anderen Organismen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Warum kann eine Pflanze von Stoffen profitieren, die Energie für Wachstum kosten? Nutze „Herkunft“ und „Abwehr“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "hints": [
+          "Beginne mit „Herkunft“. Kohlenstoffgerüste aus dem Grundstoffwechsel",
+          "Welche Rolle spielt „Signal“ für deine Erklärung?"
+        ],
+        "model": "Aus Zwischenprodukten des Grundstoffwechsels entstehen sekundäre Pflanzenstoffe. Ihre Bildung benötigt Kohlenstoffgerüste, Enzyme und Energie. Bittere Stoffe können bestimmte Pflanzenfresser abschrecken. Spezialisierte Arten können dennoch mit der Pflanze zurechtkommen. Eine farblose Blütenvariante erhält im Modell weniger Besuche. Das spricht für eine Signalwirkung, falls Duft und Nektarmenge vergleichbar sind. Sekundäre Pflanzenstoffe vermitteln häufig Wechselwirkungen zwischen Pflanzen und anderen Organismen.",
+        "criteria": [
+          "Herkunft fachlich eingeordnet",
+          "Abwehr im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Sorte bildet doppelt so viel Bitterstoff, wächst aber langsamer. Bewerte sie für zwei Standorte.",
+        "hints": [
+          "Achte auf den Aspekt „Kosten“.",
+          "Prüfe auch den Punkt „Hoher Fraßdruck“."
+        ],
+        "model": "Die Synthese kann Ressourcen binden. Bei starkem Fraß kann der Schutz den Wachstumsnachteil überwiegen. Bei geringem Fraß könnte die schneller wachsende Sorte mehr Ertrag liefern.",
+        "criteria": [
+          "Kosten",
+          "Hoher Fraßdruck",
+          "Geringer Fraßdruck"
+        ]
+      }
+    },
+    "figures": [
+      "b13-sekundaer"
+    ]
+  },
+  {
+    "id": "b13-gaerung",
+    "lb": 3,
+    "section": "3.3",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "title": "Warum läuft die Glykolyse ohne Sauerstoff weiter?",
+    "period": "B13 LB 3.3 · Abbau von energiereichen Stoffen (Dissimilation)",
+    "intro": "Warum wird bei Gärung Zucker verbraucht, obwohl kein Sauerstoff nötig ist?",
+    "paragraphs": [
+      "Im Cytosol entstehen aus einer Glucose zwei Pyruvatmoleküle, die Anionen der Brenztraubensäure. Nach Einsatz von zwei und Bildung von vier ATP bleiben zwei ATP und zwei NADH. Ohne ausreichende Reoxidation fehlt NAD⁺ für die Glykolyse. Gärung überträgt Elektronen von NADH auf organische Akzeptoren und regeneriert NAD⁺.",
+      "Bei der Milchsäuregärung wird Pyruvat zu Lactat reduziert. Dabei entsteht kein CO₂. Ein großer Teil der chemischen Energie bleibt im Produkt.",
+      "Bei alkoholischer Gärung wird von Pyruvat CO₂ abgespalten. Der entstandene Ethanal wird zu Ethanol reduziert. Das Gas lockert Hefeteig."
+    ],
+    "example": "Drei Glucosemoleküle ergeben bei alkoholischer Gärung sechs Ethanol, sechs CO₂ und netto sechs ATP. Die ATP stammen aus der Glykolyse.",
+    "takeaway": "Die Gärung hält die Glykolyse über die Regeneration von NAD⁺ in Gang.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea"
+    ],
+    "quiz": {
+      "question": "Wozu dient die Reduktion von Pyruvat bei der Lactatgärung?",
+      "answer": "Sie regeneriert NAD⁺ für die Glykolyse.",
+      "wrong": [
+        "Sie liefert den gesamten molekularen Sauerstoff.",
+        "Sie bildet direkt zusätzliches ATP."
+      ],
+      "explanation": "Bei der Reduktion von Pyruvat zu Lactat gibt NADH Elektronen ab und wird wieder zu NAD⁺. Die Glykolyse braucht dieses NAD⁺, um weiter ATP liefern zu können."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "Glykolyse",
+        "Regeneration",
+        "Lactat",
+        "Ethanol"
+      ],
+      "entries": [
+        {
+          "text": "Drei C-Atome im Endprodukt der Muskelzelle",
+          "target": 2,
+          "feedback": "Lactat – Bei der Milchsäuregärung wird Pyruvat zu Lactat reduziert. Dabei entsteht kein CO₂. Ein großer Teil der chemischen Energie bleibt im Produkt."
+        },
+        {
+          "text": "Ein oxidierter Elektronenträger wird wieder verfügbar",
+          "target": 1,
+          "feedback": "Regeneration – Ohne ausreichende Reoxidation fehlt NAD⁺ für die Glykolyse. Gärung überträgt Elektronen von NADH auf organische Akzeptoren und regeneriert NAD⁺."
+        },
+        {
+          "text": "Zwei C-Atome im organischen Endprodukt der Hefe",
+          "target": 3,
+          "feedback": "Ethanol – Bei alkoholischer Gärung wird von Pyruvat CO₂ abgespalten. Der entstandene Ethanal wird zu Ethanol reduziert. Das Gas lockert Hefeteig."
+        },
+        {
+          "text": "Netto zwei ATP aus einer Glucose",
+          "target": 0,
+          "feedback": "Glykolyse – Im Cytosol entstehen aus einer Glucose zwei Pyruvatmoleküle, die Anionen der Brenztraubensäure. Nach Einsatz von zwei und Bildung von vier ATP bleiben zwei ATP und zwei NADH."
+        }
+      ],
+      "conclusion": "Die Gärung hält die Glykolyse über die Regeneration von NAD⁺ in Gang."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Warum wird bei Gärung Zucker verbraucht, obwohl kein Sauerstoff nötig ist? Beschreibe zuerst, was du im Beispiel beobachtest. Erkläre es dann mit den Begriffen „Glykolyse“ und „Regeneration“.",
+        "hints": [
+          "Beginne mit „Glykolyse“. Netto zwei ATP aus einer Glucose",
+          "Welche Rolle spielt „Lactat“ für deine Erklärung?"
+        ],
+        "model": "Im Cytosol entstehen aus einer Glucose zwei Pyruvatmoleküle, die Anionen der Brenztraubensäure. Nach Einsatz von zwei und Bildung von vier ATP bleiben zwei ATP und zwei NADH. Ohne ausreichende Reoxidation fehlt NAD⁺ für die Glykolyse. Gärung überträgt Elektronen von NADH auf organische Akzeptoren und regeneriert NAD⁺. Drei Glucosemoleküle ergeben bei alkoholischer Gärung sechs Ethanol, sechs CO₂ und netto sechs ATP. Die ATP stammen aus der Glykolyse. Die Gärung hält die Glykolyse über die Regeneration von NAD⁺ in Gang.",
+        "criteria": [
+          "Glykolyse fachlich eingeordnet",
+          "Regeneration im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Bei fehlender Atmung kann eine Modellzelle NADH nicht mehr oxidieren. Erkläre, warum zusätzliches Glucoseangebot wenig hilft.",
+        "hints": [
+          "Achte auf den Aspekt „Redoxpartner“.",
+          "Prüfe auch den Punkt „Engpass“."
+        ],
+        "model": "Der Vorrat an NAD⁺ wird aufgebraucht. Der Oxidationsschritt der Glykolyse stockt trotz Glucose. Die weitere ATP-Bildung auf diesem Weg fällt aus.",
+        "criteria": [
+          "Redoxpartner",
+          "Engpass",
+          "ATP-Folge"
+        ]
+      }
+    },
+    "figures": [
+      "b13-gaerung"
+    ],
+    "lab": "gaerung"
+  },
+  {
+    "id": "b13-abbau",
+    "lb": 3,
+    "section": "3.3",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "title": "Sechs Kohlenstoffatome auf dem Weg zum CO₂",
+    "period": "B13 LB 3.3 · Abbau von energiereichen Stoffen (Dissimilation)",
+    "intro": "Wie werden aus einem C₆-Körper sechs einzelne Kohlenstoffdioxidmoleküle?",
+    "paragraphs": [
+      "Die Glykolyse spaltet eine Glucose in zwei C₃-Körper. Transportproteine bringen Pyruvat über die innere Mitochondrienmembran in die Matrix. Bei der oxidativen Decarboxylierung entsteht je Pyruvat ein CO₂ und ein NADH. Der verbleibende C₂-Rest bindet an Coenzym A.",
+      "Acetyl-CoA liefert zwei C-Atome an einen C₄-Akzeptor. Über Citrat entstehen pro Umlauf netto zwei CO₂, drei NADH, ein FADH₂ und ein ATP-Äquivalent. Der Akzeptor wird regeneriert.",
+      "Pro Glucose liefern die Glykolyse und die oxidative Decarboxylierung je zwei NADH. Zwei Umläufe des Citratzyklus liefern weitere sechs NADH und zwei FADH₂. Insgesamt entstehen zehn NADH und zwei FADH₂. Ihre Reoxidation in der Atmungskette liefert wieder NAD⁺ und FAD."
+    ],
+    "example": "Pro Glucose stammen zwei CO₂ aus der oxidativen Decarboxylierung und vier aus zwei Umläufen des Tricarbonsäurezyklus. Das ist eine Nettobilanz, keine Verfolgung einzelner Atome.",
+    "takeaway": "Der schrittweise Abbau überträgt einen großen Teil der nutzbaren Energie zunächst auf Elektronenträger.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea"
+    ],
+    "quiz": {
+      "question": "Wo geht beim üblichen aeroben Glucoseabbau erstmals Kohlenstoff als CO₂ ab?",
+      "answer": "Beim Übergang von Pyruvat zu Acetyl-CoA.",
+      "wrong": [
+        "Bei der Glykolyse.",
+        "Erst an der ATP-Synthase."
+      ],
+      "explanation": "Nach der Glykolyse stecken alle sechs C-Atome noch in zwei Pyruvatmolekülen. Erst bei der oxidativen Decarboxylierung verliert jedes Pyruvat ein C-Atom als CO₂. Ein C₂-Rest bleibt zurück."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "Cytosol",
+        "Eintritt",
+        "Citratzyklus",
+        "Bilanz"
+      ],
+      "entries": [
+        {
+          "text": "Zehn NADH und zwei FADH₂ je Glucose",
+          "target": 3,
+          "feedback": "Bilanz – Pro Glucose liefern die Glykolyse und die oxidative Decarboxylierung je zwei NADH. Zwei Umläufe des Citratzyklus liefern weitere sechs NADH und zwei FADH₂. Insgesamt entstehen zehn NADH und zwei FADH₂. Ihre Reoxidation in der Atmungskette liefert wieder NAD⁺ und FAD."
+        },
+        {
+          "text": "Ort der Glykolyse",
+          "target": 0,
+          "feedback": "Cytosol – Die Glykolyse spaltet eine Glucose in zwei C₃-Körper. Transportproteine bringen Pyruvat über die innere Mitochondrienmembran in die Matrix."
+        },
+        {
+          "text": "Zwei CO₂ je Umlauf",
+          "target": 2,
+          "feedback": "Citratzyklus – Acetyl-CoA liefert zwei C-Atome an einen C₄-Akzeptor. Über Citrat entstehen pro Umlauf netto zwei CO₂, drei NADH, ein FADH₂ und ein ATP-Äquivalent. Der Akzeptor wird regeneriert."
+        },
+        {
+          "text": "Pyruvat verliert vor dem Zyklus ein C-Atom",
+          "target": 1,
+          "feedback": "Eintritt – Bei der oxidativen Decarboxylierung entsteht je Pyruvat ein CO₂ und ein NADH. Der verbleibende C₂-Rest bindet an Coenzym A."
+        }
+      ],
+      "conclusion": "Der schrittweise Abbau überträgt einen großen Teil der nutzbaren Energie zunächst auf Elektronenträger."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Verfolge sechs C-Atome in der Nettobilanz vom Cytosol bis zum Ende des Citratzyklus. Welche Schritte liefern wie viele CO₂, NADH und FADH₂ pro Glucose?",
+        "hints": [
+          "Wie viele Pyruvat entstehen bei der Glykolyse?",
+          "Rechne die Bilanz eines Zyklusumlaufs auf beide Acetylreste hoch."
+        ],
+        "model": "Im Cytosol entstehen aus einer Glucose zwei Pyruvat und zwei NADH. Alle sechs C-Atome bleiben zunächst erhalten. Die oxidative Decarboxylierung liefert zwei CO₂ und zwei NADH. Zwei Umläufe des Citratzyklus liefern vier CO₂, sechs NADH und zwei FADH₂. Insgesamt sind das sechs CO₂, zehn NADH und zwei FADH₂.",
+        "criteria": [
+          "Glykolyse bilanziert",
+          "Oxidative Decarboxylierung von zwei Pyruvat berücksichtigt",
+          "Beide Zyklusumläufe und Gesamtsumme angegeben"
+        ]
+      },
+      "2": {
+        "prompt": "Der Pyruvattransport in die Matrix stoppt. Erkläre die Bilanz für eine Zelle, die nur Glucose und Lactatgärung als Ausweichweg nutzt.",
+        "hints": [
+          "Achte auf den Aspekt „Kompartiment“.",
+          "Prüfe auch den Punkt „Unterbrechung“."
+        ],
+        "model": "Die Glykolyse liefert weiter Pyruvat. Ohne Eintritt entfällt der Weg über Acetyl-CoA und Citratzyklus aus diesem Pyruvat. Lactatbildung regeneriert NAD⁺, netto bleiben zwei ATP je Glucose.",
+        "criteria": [
+          "Kompartiment",
+          "Unterbrechung",
+          "Ausweichbilanz"
+        ]
+      }
+    },
+    "figures": [
+      "b13-abbau"
+    ]
+  },
+  {
+    "id": "b13-atmung",
+    "lb": 3,
+    "section": "3.3",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "title": "Wie treibt Sauerstoff die ATP-Bildung an?",
+    "period": "B13 LB 3.3 · Abbau von energiereichen Stoffen (Dissimilation)",
+    "intro": "Wie hängt die ATP-Bildung in der Matrix mit dem Sauerstoffangebot zusammen?",
+    "paragraphs": [
+      "NADH und FADH₂ übertragen Elektronen auf die Atmungskette der inneren Mitochondrienmembran. NAD⁺ und FAD stehen wieder zur Verfügung. Beim stufenweisen Elektronentransport wird Energie frei. Mehrere Komplexe pumpen damit Protonen aus der Matrix in den Intermembranraum.",
+      "Am Ende nimmt Sauerstoff Elektronen auf und reagiert mit Protonen zu Wasser. Ohne Endakzeptor staut sich die Kette.",
+      "Protonen fließen durch die ATP-Synthase zurück in die Matrix. Das ermöglicht ATP-Bildung aus ADP und Phosphat. Ein Teil der Energie verteilt sich als Wärme."
+    ],
+    "example": "Die gefaltete Innenmembran bietet Platz für viele Komplexe. Wie im Chloroplasten treiben Elektronentransport und Gradient die ATP-Bildung, hier mit Rückstrom zur Matrix statt zum Stroma.",
+    "takeaway": "Die Elektronentransportkette koppelt eine Redoxreaktion über den Protonengradienten an die ATP-Synthese.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea"
+    ],
+    "quiz": {
+      "question": "Welcher Stoff nimmt am Komplex IV der mitochondrialen Atmungskette als letzter Elektronen auf?",
+      "answer": "Molekularer Sauerstoff.",
+      "wrong": [
+        "Kohlenstoffdioxid.",
+        "NAD⁺."
+      ],
+      "explanation": "Am Komplex IV nimmt O₂ die Elektronen aus der Kette auf und reagiert mit Protonen zu Wasser. NAD⁺ entsteht bereits am Anfang der Kette durch Oxidation von NADH."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "Donoren",
+        "Protonenpumpen",
+        "Komplex IV",
+        "Chemiosmose"
+      ],
+      "entries": [
+        {
+          "text": "Sauerstoff wird zu Wasser reduziert",
+          "target": 2,
+          "feedback": "Komplex IV – Am Ende nimmt Sauerstoff Elektronen auf und reagiert mit Protonen zu Wasser. Ohne Endakzeptor staut sich die Kette."
+        },
+        {
+          "text": "Ein Rückstrom ermöglicht Phosphorylierung",
+          "target": 3,
+          "feedback": "Chemiosmose – Protonen fließen durch die ATP-Synthase zurück in die Matrix. Das ermöglicht ATP-Bildung aus ADP und Phosphat. Ein Teil der Energie verteilt sich als Wärme."
+        },
+        {
+          "text": "NADH und FADH₂ liefern Elektronen",
+          "target": 0,
+          "feedback": "Donoren – NADH und FADH₂ übertragen Elektronen auf die Atmungskette der inneren Mitochondrienmembran. NAD⁺ und FAD stehen wieder zur Verfügung."
+        },
+        {
+          "text": "H⁺ gelangt in den Intermembranraum",
+          "target": 1,
+          "feedback": "Protonenpumpen – Beim stufenweisen Elektronentransport wird Energie frei. Mehrere Komplexe pumpen damit Protonen aus der Matrix in den Intermembranraum."
+        }
+      ],
+      "conclusion": "Die Elektronentransportkette koppelt eine Redoxreaktion über den Protonengradienten an die ATP-Synthese."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wie hängt die ATP-Bildung in der Matrix mit dem Sauerstoffangebot zusammen? Nutze „Donoren“ und „Protonenpumpen“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "hints": [
+          "Beginne mit „Donoren“. NADH und FADH₂ liefern Elektronen",
+          "Welche Rolle spielt „Komplex IV“ für deine Erklärung?"
+        ],
+        "model": "NADH und FADH₂ übertragen Elektronen auf die Atmungskette der inneren Mitochondrienmembran. NAD⁺ und FAD stehen wieder zur Verfügung. Beim stufenweisen Elektronentransport wird Energie frei. Mehrere Komplexe pumpen damit Protonen aus der Matrix in den Intermembranraum. Die gefaltete Innenmembran bietet Platz für viele Komplexe. Wie im Chloroplasten treiben Elektronentransport und Gradient die ATP-Bildung, hier mit Rückstrom zur Matrix statt zum Stroma. Die Elektronentransportkette koppelt eine Redoxreaktion über den Protonengradienten an die ATP-Synthese.",
+        "criteria": [
+          "Donoren fachlich eingeordnet",
+          "Protonenpumpen im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Modellmembran wird für Protonen durchlässig. Warum kann der Sauerstoffverbrauch hoch bleiben, während die ATP-Ausbeute sinkt?",
+        "hints": [
+          "Achte auf den Aspekt „Elektronenfluss“.",
+          "Prüfe auch den Punkt „Leck“."
+        ],
+        "model": "Elektronen können weiter bis zum Sauerstoff fließen. Protonen umgehen die ATP-Synthase und der Gradient sinkt. Weniger Energie wird in ATP gebunden, mehr als Wärme abgegeben.",
+        "criteria": [
+          "Elektronenfluss",
+          "Leck",
+          "Energiebilanz"
+        ]
+      }
+    },
+    "figures": [
+      "b13-atmung"
+    ]
+  },
+  {
+    "id": "b13-bilanz",
+    "lb": 3,
+    "section": "3.3",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "title": "Zellatmung und Gärung im Vergleich",
+    "period": "B13 LB 3.3 · Abbau von energiereichen Stoffen (Dissimilation)",
+    "intro": "Warum kann ein schneller Abbauweg trotz geringer Ausbeute vorteilhaft sein?",
+    "paragraphs": [
+      "Vollständige aerobe Oxidation liefert in eukaryotischen Zellen modellhaft etwa 30 bis 32 ATP je Glucose. Transportwege und Protonenverluste verändern die Ausbeute. Sechs CO₂ und sechs Wasser entstehen netto aus Glucose und sechs O₂. Bei Gärung verbleibt viel Energie in Lactat oder Ethanol, netto entstehen zwei ATP.",
+      "Bei kurzfristig hohem Bedarf kann rasche Glykolyse viel ATP je Zeit liefern. Die geringe Ausbeute je Glucose erfordert hohen Stoffdurchsatz.",
+      "Photosynthese speichert Lichtenergie, Atmung macht chemische Energie nutzbar. Beide nutzen Membranflächen, Enzyme, Elektronentransport, Protonengradienten und Zyklen mit regenerierten Akzeptoren."
+    ],
+    "example": "Bei angenommenen 30 ATP pro Glucose erfordern 60 ATP zwei Glucose aerob oder dreißig über Gärung. Die Rechnung vergleicht Stoffmengen, keine Geschwindigkeiten.",
+    "takeaway": "Unterscheide die ATP-Ausbeute pro Substrat von der Geschwindigkeit der ATP-Bereitstellung.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea"
+    ],
+    "quiz": {
+      "question": "Warum liefert Gärung weniger ATP je Glucose?",
+      "answer": "Die organischen Endprodukte enthalten noch viel chemische Energie.",
+      "wrong": [
+        "Sie überspringt die gesamte Glykolyse.",
+        "Sie verbraucht alle ATP an der Atmungskette."
+      ],
+      "explanation": "Bei der Gärung wird Glucose nur teilweise oxidiert. Lactat oder Ethanol enthalten noch viel chemische Energie. Daher bleiben der Zelle nur die zwei Netto-ATP aus der Glykolyse."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "Ausbeute",
+        "Endprodukte",
+        "Durchsatz",
+        "Vergleich"
+      ],
+      "entries": [
+        {
+          "text": "Energie bleibt in Lactat gebunden",
+          "target": 1,
+          "feedback": "Endprodukte – Sechs CO₂ und sechs Wasser entstehen netto aus Glucose und sechs O₂. Bei Gärung verbleibt viel Energie in Lactat oder Ethanol, netto entstehen zwei ATP."
+        },
+        {
+          "text": "ATP pro Sekunde",
+          "target": 2,
+          "feedback": "Durchsatz – Bei kurzfristig hohem Bedarf kann rasche Glykolyse viel ATP je Zeit liefern. Die geringe Ausbeute je Glucose erfordert hohen Stoffdurchsatz."
+        },
+        {
+          "text": "ATP pro eingesetztem Zuckermolekül",
+          "target": 0,
+          "feedback": "Ausbeute – Vollständige aerobe Oxidation liefert in eukaryotischen Zellen modellhaft etwa 30 bis 32 ATP je Glucose. Transportwege und Protonenverluste verändern die Ausbeute."
+        },
+        {
+          "text": "Ähnliche Prinzipien in zwei Organellen",
+          "target": 3,
+          "feedback": "Vergleich – Photosynthese speichert Lichtenergie, Atmung macht chemische Energie nutzbar. Beide nutzen Membranflächen, Enzyme, Elektronentransport, Protonengradienten und Zyklen mit regenerierten Akzeptoren."
+        }
+      ],
+      "conclusion": "Unterscheide die ATP-Ausbeute pro Substrat von der Geschwindigkeit der ATP-Bereitstellung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Warum kann ein schneller Abbauweg trotz geringer Ausbeute vorteilhaft sein? Nutze „Ausbeute“ und „Endprodukte“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "hints": [
+          "Beginne mit „Ausbeute“. ATP pro eingesetztem Zuckermolekül",
+          "Welche Rolle spielt „Durchsatz“ für deine Erklärung?"
+        ],
+        "model": "Vollständige aerobe Oxidation liefert in eukaryotischen Zellen modellhaft etwa 30 bis 32 ATP je Glucose. Transportwege und Protonenverluste verändern die Ausbeute. Sechs CO₂ und sechs Wasser entstehen netto aus Glucose und sechs O₂. Bei Gärung verbleibt viel Energie in Lactat oder Ethanol, netto entstehen zwei ATP. Bei angenommenen 30 ATP pro Glucose erfordern 60 ATP zwei Glucose aerob oder dreißig über Gärung. Die Rechnung vergleicht Stoffmengen, keine Geschwindigkeiten. Unterscheide die ATP-Ausbeute pro Substrat von der Geschwindigkeit der ATP-Bereitstellung.",
+        "criteria": [
+          "Ausbeute fachlich eingeordnet",
+          "Endprodukte im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Blatt im Dunkeln gibt CO₂ ab. Beurteile die These, Photosynthese laufe nachts rückwärts.",
+        "hints": [
+          "Achte auf den Aspekt „Lichtreaktion“.",
+          "Prüfe auch den Punkt „Atmung“."
+        ],
+        "model": "Ohne Licht fehlen die Produkte der Lichtreaktion bald. Zellatmung baut weiterhin Reserven ab und setzt CO₂ frei. Ähnliche entgegengesetzte Gesamtbilanzen beruhen auf verschiedenen Enzymwegen.",
+        "criteria": [
+          "Lichtreaktion",
+          "Atmung",
+          "Wegvergleich"
+        ]
+      }
+    },
+    "figures": [
+      "b13-bilanz"
+    ]
+  },
+  {
+    "id": "b13-energie",
+    "lb": 3,
+    "section": "3.3",
+    "tracks": [
+      "eA"
+    ],
+    "title": "Energieniveaus und flexible Stoffwechselwege",
+    "period": "B13 LB 3.3 · Abbau von energiereichen Stoffen (Dissimilation)",
+    "intro": "Warum können Atmung und Gärung in derselben Zelle gleichzeitig stattfinden?",
+    "paragraphs": [
+      "Elektronen aus NADH geben auf dem Weg zum Sauerstoff freie Energie ab. Komplexe I, III und IV nutzen Teile davon für Protonentransport. Elektronen aus der Succinatoxidation gelangen über FAD und Komplex II in die Kette. Sie umgehen Komplex I. Entsprechend werden weniger Protonen transportiert.",
+      "Bei hoher Belastung kann die Glykolyse mehr NADH liefern, als oxidativ umgesetzt wird. Lactatbildung ermöglicht zusätzlichen Durchsatz auch bei vorhandenem Sauerstoff.",
+      "Bäckerhefe kann bei viel Zucker auch mit Sauerstoff Ethanol bilden. Bei wenig Zucker und guter Sauerstoffversorgung kann aerober Abbau überwiegen."
+    ],
+    "example": "Im Näherungsmodell liefern zehn gepumpte Protonen bei vier Protonenäquivalenten je ATP rund 2,5 ATP für NADH, sechs ergeben etwa 1,5 für den Einstieg über Komplex II.",
+    "takeaway": "Der Einstiegsort in die Kette bestimmt die nutzbare Energiedifferenz und den Beitrag zum Gradienten.",
+    "sourceIds": [
+      "lehrplan-ea"
+    ],
+    "quiz": {
+      "question": "Warum liefert der Einstieg über Komplex II weniger ATP pro Elektronenpaar?",
+      "answer": "Eine protonentransportierende Stufe wird umgangen.",
+      "wrong": [
+        "Sauerstoff nimmt nur ein Elektron auf.",
+        "ATP-Synthase arbeitet dann rückwärts."
+      ],
+      "explanation": "Elektronen aus der Succinatoxidation umgehen Komplex I. Komplex II pumpt selbst keine Protonen. Pro Elektronenpaar gelangen deshalb weniger Protonen in den Intermembranraum und es entsteht weniger ATP."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "Energiegefälle",
+        "Nebeneinstieg",
+        "Muskel",
+        "Hefe"
+      ],
+      "entries": [
+        {
+          "text": "Ethanolbildung bei Zuckerüberschuss",
+          "target": 3,
+          "feedback": "Hefe – Bäckerhefe kann bei viel Zucker auch mit Sauerstoff Ethanol bilden. Bei wenig Zucker und guter Sauerstoffversorgung kann aerober Abbau überwiegen."
+        },
+        {
+          "text": "Lactat trotz vorhandenen Sauerstoffs",
+          "target": 2,
+          "feedback": "Muskel – Bei hoher Belastung kann die Glykolyse mehr NADH liefern, als oxidativ umgesetzt wird. Lactatbildung ermöglicht zusätzlichen Durchsatz auch bei vorhandenem Sauerstoff."
+        },
+        {
+          "text": "Elektronen umgehen Komplex I",
+          "target": 1,
+          "feedback": "Nebeneinstieg – Elektronen aus der Succinatoxidation gelangen über FAD und Komplex II in die Kette. Sie umgehen Komplex I. Entsprechend werden weniger Protonen transportiert."
+        },
+        {
+          "text": "Stufenweise Abgabe freier Energie",
+          "target": 0,
+          "feedback": "Energiegefälle – Elektronen aus NADH geben auf dem Weg zum Sauerstoff freie Energie ab. Komplexe I, III und IV nutzen Teile davon für Protonentransport."
+        }
+      ],
+      "conclusion": "Der Einstiegsort in die Kette bestimmt die nutzbare Energiedifferenz und den Beitrag zum Gradienten."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Warum können Atmung und Gärung in derselben Zelle gleichzeitig stattfinden? Nutze „Energiegefälle“ und „Nebeneinstieg“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "hints": [
+          "Beginne mit „Energiegefälle“. Stufenweise Abgabe freier Energie",
+          "Welche Rolle spielt „Muskel“ für deine Erklärung?"
+        ],
+        "model": "Elektronen aus NADH geben auf dem Weg zum Sauerstoff freie Energie ab. Komplexe I, III und IV nutzen Teile davon für Protonentransport. Elektronen aus der Succinatoxidation gelangen über FAD und Komplex II in die Kette. Sie umgehen Komplex I. Entsprechend werden weniger Protonen transportiert. Im Näherungsmodell liefern zehn gepumpte Protonen bei vier Protonenäquivalenten je ATP rund 2,5 ATP für NADH, sechs ergeben etwa 1,5 für den Einstieg über Komplex II. Der Einstiegsort in die Kette bestimmt die nutzbare Energiedifferenz und den Beitrag zum Gradienten.",
+        "criteria": [
+          "Energiegefälle fachlich eingeordnet",
+          "Nebeneinstieg im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Probe enthält gleichzeitig Sauerstoff und Lactat. Entkräfte die Behauptung, eine der Messungen müsse falsch sein.",
+        "hints": [
+          "Achte auf den Aspekt „Sauerstoffangebot“.",
+          "Prüfe auch den Punkt „Kapazität“."
+        ],
+        "model": "Sauerstoff ermöglicht Atmung. Bei hohem Glykolysedurchsatz kann die oxidative Kapazität dennoch begrenzen. Ein Teil des Pyruvats wird dann parallel zu Lactat reduziert.",
+        "criteria": [
+          "Sauerstoffangebot",
+          "Kapazität",
+          "Parallele Wege"
+        ]
+      }
+    },
+    "figures": [
+      "b13-energie"
+    ]
+  },
+  {
+    "id": "b13-fett",
+    "lb": 3,
+    "section": "3.3",
+    "tracks": [
+      "eA"
+    ],
+    "title": "Warum speichern Tiere Energie als Fett?",
+    "period": "B13 LB 3.3 · Abbau von energiereichen Stoffen (Dissimilation)",
+    "intro": "Wie hängen Kettenlänge und ATP-Ausbeute einer Fettsäure zusammen?",
+    "paragraphs": [
+      "Aktivierte Fettsäuren werden in der Mitochondrienmatrix schrittweise verkürzt. Bei geradzahligen gesättigten Ketten entstehen pro Runde NADH, FADH₂ und ein abgespaltener Acetylrest. Die letzte Spaltung eines C₄-Rests ergibt zwei Acetyl-CoA. Diese treten wie die Produkte des Glucoseabbaus in den Citratzyklus ein.",
+      "Fettsäuren besitzen viele C-H-Bindungen und liefern je Gramm mehr Elektronen als Kohlenhydrate. Ihre vollständige Oxidation braucht entsprechend viel Sauerstoff.",
+      "Neutralfette speichern Energie fast wasserfrei. Glykogen bindet Wasser, ist aber für rasche Glykolyse verfügbar."
+    ],
+    "example": "Palmitat mit 16 C-Atomen liefert in sieben Runden acht Acetyl-CoA. Mit 10 ATP je Acetyl-CoA und 4 je Runde, abzüglich 2 für Aktivierung, ergeben sich modellhaft 106 ATP gegenüber etwa 30 bis 32 je Glucose.",
+    "takeaway": "Fett speichert viel Energie pro Masse durch den hohen Reduktionsgrad und die wasserarme Lagerung.",
+    "sourceIds": [
+      "lehrplan-ea"
+    ],
+    "quiz": {
+      "question": "Wie viele Acetyl-CoA entstehen beim vollständigen Abbau einer gesättigten C₁₆-Fettsäure durch β-Oxidation?",
+      "answer": "Acht.",
+      "wrong": [
+        "Sieben.",
+        "Sechzehn."
+      ],
+      "explanation": "Die Kette enthält 16 C-Atome. Jeder Acetylrest enthält zwei. Die letzte Spaltung liefert zwei Reste auf einmal."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "β-Oxidation",
+        "Endrunde",
+        "Energiedichte",
+        "Speicher"
+      ],
+      "entries": [
+        {
+          "text": "Viele Elektronen aus C-H-Bindungen",
+          "target": 2,
+          "feedback": "Energiedichte – Fettsäuren besitzen viele C-H-Bindungen und liefern je Gramm mehr Elektronen als Kohlenhydrate. Ihre vollständige Oxidation braucht entsprechend viel Sauerstoff."
+        },
+        {
+          "text": "Wiederholte Verkürzung um zwei C-Atome",
+          "target": 0,
+          "feedback": "β-Oxidation – Aktivierte Fettsäuren werden in der Mitochondrienmatrix schrittweise verkürzt. Bei geradzahligen gesättigten Ketten entstehen pro Runde NADH, FADH₂ und ein abgespaltener Acetylrest."
+        },
+        {
+          "text": "Lagerung fast ohne Wasser",
+          "target": 3,
+          "feedback": "Speicher – Neutralfette speichern Energie fast wasserfrei. Glykogen bindet Wasser, ist aber für rasche Glykolyse verfügbar."
+        },
+        {
+          "text": "Aus vier C-Atomen entstehen zwei Acetylreste",
+          "target": 1,
+          "feedback": "Endrunde – Die letzte Spaltung eines C₄-Rests ergibt zwei Acetyl-CoA. Diese treten wie die Produkte des Glucoseabbaus in den Citratzyklus ein."
+        }
+      ],
+      "conclusion": "Fett speichert viel Energie pro Masse durch den hohen Reduktionsgrad und die wasserarme Lagerung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wie hängen Kettenlänge und ATP-Ausbeute einer Fettsäure zusammen? Beschreibe zuerst, was du im Beispiel beobachtest. Erkläre es dann mit den Begriffen „β-Oxidation“ und „Endrunde“.",
+        "hints": [
+          "Beginne mit „β-Oxidation“. Wiederholte Verkürzung um zwei C-Atome",
+          "Welche Rolle spielt „Energiedichte“ für deine Erklärung?"
+        ],
+        "model": "Aktivierte Fettsäuren werden in der Mitochondrienmatrix schrittweise verkürzt. Bei geradzahligen gesättigten Ketten entstehen pro Runde NADH, FADH₂ und ein abgespaltener Acetylrest. Die letzte Spaltung eines C₄-Rests ergibt zwei Acetyl-CoA. Diese treten wie die Produkte des Glucoseabbaus in den Citratzyklus ein. Palmitat mit 16 C-Atomen liefert in sieben Runden acht Acetyl-CoA. Mit 10 ATP je Acetyl-CoA und 4 je Runde, abzüglich 2 für Aktivierung, ergeben sich modellhaft 106 ATP gegenüber etwa 30 bis 32 je Glucose. Fett speichert viel Energie pro Masse durch den hohen Reduktionsgrad und die wasserarme Lagerung.",
+        "criteria": [
+          "β-Oxidation fachlich eingeordnet",
+          "Endrunde im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Berechne für eine gesättigte C₁₈-Fettsäure den ATP-Ertrag mit 10 ATP je Acetyl-CoA, 4 je Runde und 2 Aktivierungskosten. Beurteile den Einsatz ohne Sauerstoff.",
+        "hints": [
+          "Achte auf den Aspekt „Runden“.",
+          "Prüfe auch den Punkt „Bilanz“."
+        ],
+        "model": "Neun Acetyl-CoA entstehen in acht Runden. 90 plus 32 abzüglich 2 ergeben 120 ATP. Ohne Sauerstoff fehlt die dauerhafte Reoxidation der Elektronenträger über die Atmungskette.",
+        "criteria": [
+          "Runden",
+          "Bilanz",
+          "Sauerstoffbedarf"
+        ]
+      }
+    },
+    "figures": [
+      "b13-fett"
+    ],
+    "lab": "fett"
+  }
+]

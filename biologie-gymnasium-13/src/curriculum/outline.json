@@ -1,0 +1,69 @@
+{
+  "stages": [
+    {
+      "lb": 1,
+      "code": "B13 LB 1",
+      "title": "Biologische Sachverhalte und Zusammenhänge betrachten – Erkenntnisse gewinnen – kommunizieren – bewerten",
+      "shortTitle": "Erkennen, kommunizieren, bewerten",
+      "icon": "lb1"
+    },
+    {
+      "lb": 2,
+      "code": "B13 LB 2",
+      "title": "Neuronale Informationsverarbeitung",
+      "shortTitle": "Nervensystem",
+      "icon": "lb2"
+    },
+    {
+      "lb": 3,
+      "code": "B13 LB 3",
+      "title": "Stoffwechselphysiologie der Zelle",
+      "shortTitle": "Stoffwechsel",
+      "icon": "lb3"
+    },
+    {
+      "lb": 4,
+      "code": "B13 LB 4",
+      "title": "Ökologie und Biodiversität",
+      "shortTitle": "Ökologie und Biodiversität",
+      "icon": "lb4"
+    }
+  ],
+  "sources": [
+    {
+      "id": "lehrplan-ga",
+      "label": "ISB · LehrplanPLUS Biologie 13 (grundlegendes Anforderungsniveau)",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/biologie/grundlegend"
+    },
+    {
+      "id": "lehrplan-ea",
+      "label": "ISB · LehrplanPLUS Biologie 13 (erhöhtes Anforderungsniveau)",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/biologie/erhoeht"
+    },
+    {
+      "id": "depression",
+      "label": "Depression: Symptome, Ursachen, Therapie | gesund.bund.de",
+      "url": "https://gesund.bund.de/depression"
+    },
+    {
+      "id": "parkinson",
+      "label": "Parkinson-Erkrankung (Morbus Parkinson) | gesund.bund.de",
+      "url": "https://gesund.bund.de/parkinson-erkrankung"
+    },
+    {
+      "id": "ms",
+      "label": "Multiple Sklerose (MS): Verlauf, Therapie | gesund.bund.de",
+      "url": "https://gesund.bund.de/multiple-sklerose"
+    },
+    {
+      "id": "ssri",
+      "label": "Wie wirksam sind Antidepressiva? | Gesundheitsinformation.de",
+      "url": "https://www.gesundheitsinformation.de/wie-wirksam-sind-antidepressiva.html"
+    },
+    {
+      "id": "nikotin",
+      "label": "drugcom.de: Nikotin",
+      "url": "https://www.drugcom.de/drogenlexikon/buchstabe-n/nikotin/"
+    }
+  ]
+}
