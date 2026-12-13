@@ -1,0 +1,1107 @@
+[
+  {
+    "id": "bf12-dna",
+    "lb": 4,
+    "title": "DNA, RNA und Verdopplung",
+    "tracks": {
+      "ABU": "3",
+      "GH": "2",
+      "S": "3"
+    },
+    "paragraphs": [
+      "Ein Nucleotid besteht aus Phosphat, Zucker und Base. Die DNA hat Desoxyribose und zwei gegenläufige Stränge mit einem Zucker-Phosphat-Rückgrat. Wasserstoffbrücken verbinden A mit T und G mit C. Die Stränge verlaufen 5′ → 3′ beziehungsweise 3′ → 5′. Verpackung mit Proteinen organisiert die lange DNA.",
+      "RNA enthält Ribose und Uracil statt Thymin und ist überwiegend einzelsträngig. mRNA trägt Information, tRNA verbindet Codon und Aminosäure, rRNA ist ein funktioneller Bestandteil des Ribosoms.",
+      "Bei der semikonservativen Replikation dient jeder alte Strang als Vorlage für einen neuen; neue DNA wächst 5′ → 3′. Der Meselson–Stahl-Versuch unterscheidet Modelle durch Dichtebanden: Eine Hybridbande nach der ersten Runde widerspricht dem konservativen Modell, eine zusätzliche leichte Bande in der zweiten Runde dem einfachen dispersiven Modell."
+    ],
+    "sourceIds": [
+      "ABU",
+      "GH",
+      "S",
+      "replikation"
+    ],
+    "workshop": {
+      "kind": "classify",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu.",
+      "entries": [
+        {
+          "text": "Meist zwei antiparallele Stränge mit Thymin.",
+          "target": 0,
+          "feedback": "Das ist das typische DNA-Bauprinzip."
+        },
+        {
+          "text": "Ribose und Uracil.",
+          "target": 1,
+          "feedback": "Beides kennzeichnet RNA im Vergleich zur DNA."
+        },
+        {
+          "text": "Zucker, Phosphat und Base als Bausteingruppen.",
+          "target": 2,
+          "feedback": "Beides sind Nucleinsäuren aus Nucleotiden."
+        }
+      ],
+      "title": "DNA und RNA unterscheiden",
+      "categories": [
+        "DNA",
+        "RNA",
+        "Beide"
+      ],
+      "conclusion": "Komplementäre Paarung erhält die Information; Antiparallelität bestimmt die Orientierung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Notiere den zu 5′–ACGT–3′ komplementären Strang in Gegenrichtung und erkläre die Basenpaarung.",
+        "hints": [
+          "Setze A zu T und G zu C.",
+          "Beschrifte beide Enden."
+        ],
+        "model": "Der Gegenstrang lautet 3′–TGCA–5′. Die passenden Basenpaare werden durch Wasserstoffbrücken zusammengehalten; die Stränge verlaufen antiparallel.",
+        "criteria": [
+          "Basenfolge korrekt",
+          "Enden korrekt",
+          "Paarung erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Nach einer Replikationsrunde liegt nur eine Hybridbande vor. Erkläre, welches Modell damit ausscheidet und welche Beobachtung in Runde zwei zusätzlich nötig ist.",
+        "hints": [
+          "Wie sähe konservative Verdopplung aus?",
+          "Welche Bande kommt semikonservativ hinzu?"
+        ],
+        "model": "Das konservative Modell ergäbe in Runde eins eine schwere und eine leichte Bande. In Runde zwei stützt eine zusätzliche leichte Bande neben der Hybridbande die semikonservative Erklärung gegenüber dem einfachen dispersiven Modell.",
+        "criteria": [
+          "Erste Runde richtig",
+          "Zweite Runde richtig",
+          "Modelle getrennt"
+        ]
+      }
+    },
+    "model": {
+      "states": [
+        {
+          "label": "Start",
+          "readout": "Zu Beginn sind beide Stränge dicht markiert.",
+          "nodes": [
+            "Schwer",
+            "Schwer",
+            "Nur schwere Bande"
+          ]
+        },
+        {
+          "label": "Erste Runde",
+          "readout": "Jeder Doppelstrang hat einen schweren und einen leichten Strang.",
+          "nodes": [
+            "Alt",
+            "Neu",
+            "Hybridbande"
+          ]
+        },
+        {
+          "label": "Zweite Runde",
+          "readout": "Ein Teil bleibt hybrid, ein Teil enthält zwei leichte Stränge.",
+          "nodes": [
+            "Hybrid",
+            "Leicht",
+            "Zwei Banden"
+          ]
+        },
+        {
+          "label": "Konservativ",
+          "readout": "Das konservative Modell hätte schon nach der ersten Runde schwere und leichte DNA getrennt gezeigt.",
+          "nodes": [
+            "Schwer",
+            "Leicht",
+            "Zwei frühe Banden"
+          ]
+        }
+      ],
+      "illustration": "replication",
+      "title": "Dichtebanden im Gedankenmodell",
+      "prompt": "Schalte zwischen den Vorhersagen des historischen Versuchs."
+    },
+    "review": "In ABU: Vertiefung der Grundlagen aus Biologie 11.",
+    "intro": "Lies ein DNA-Modell als räumliches und richtungsgebundenes Molekül.",
+    "example": "Zu 5′–ATGC–3′ passt im Modell 3′–TACG–5′. Als Folge in 5′-Richtung geschrieben ergibt der Gegenstrang 5′–GCAT–3′.",
+    "takeaway": "Komplementäre Paarung erhält die Information; Antiparallelität bestimmt die Orientierung.",
+    "quiz": {
+      "question": "Was enthält ein DNA-Doppelstrang unmittelbar nach semikonservativer Replikation?",
+      "answer": "Einen alten und einen neu aufgebauten Strang.",
+      "wrong": [
+        "Zwei alte oder zwei neue Stränge.",
+        "Zwei Stränge mit willkürlich gemischten alten Nucleotiden."
+      ],
+      "explanation": "Jeder Elternstrang bleibt erhalten und dient als Vorlage für seinen Partner."
+    }
+  },
+  {
+    "id": "bf12-proteinbiosynthese",
+    "lb": 4,
+    "title": "Vom Gen zum funktionsfähigen Protein",
+    "tracks": {
+      "ABU": "3",
+      "GH": "2",
+      "S": "3"
+    },
+    "paragraphs": [
+      "Bei der Transkription entsteht RNA anhand des DNA-Matrizenstrangs. Bei eukaryotischen proteincodierenden Genen werden aus der Vorläufer-RNA beim Spleißen Introns entfernt und Exons verbunden. Die reife mRNA wird am Ribosom in vom 5′- zum 3′-Ende in Tripletts gelesen.",
+      "AUG codiert Methionin und dient typischerweise als Startcodon. Passende tRNAs liefern Aminosäuren, bis ein Stoppcodon die Translation beendet. Mehrere Codons können dieselbe Aminosäure bezeichnen. Die Reihenfolge der Aminosäuren beeinflusst Faltung und Funktion, etwa bei Enzymen, Antikörpern und Strukturproteinen.",
+      "Proteine können Teil einer Genwirkkette sein. Fällt ein Enzym eines Abbauwegs aus, kann sich sein Substrat anreichern. Bei Phenylketonurie betrifft dies häufig den Umbau von Phenylalanin. Phänotypische Merkmale können von mehreren Genen abhängen; ein Gen kann mehrere Merkmale beeinflussen. Umweltbedingte Modifikationen verändern die DNA-Sequenz nicht."
+    ],
+    "sourceIds": [
+      "ABU",
+      "GH",
+      "S"
+    ],
+    "workshop": {
+      "kind": "classify",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu.",
+      "entries": [
+        {
+          "text": "Eine RNA entsteht komplementär zur DNA-Vorlage.",
+          "target": 0,
+          "feedback": "Die Basenfolge wird in RNA übertragen."
+        },
+        {
+          "text": "RNA-Abschnitte werden getrennt und neu verbunden.",
+          "target": 1,
+          "feedback": "Das ist Teil der RNA-Reifung."
+        },
+        {
+          "text": "Ein Ribosom verknüpft Aminosäuren.",
+          "target": 2,
+          "feedback": "Der Aufbau der Kette folgt den Codons."
+        },
+        {
+          "text": "Das gefaltete Enzym erleichtert eine bestimmte Reaktion.",
+          "target": 3,
+          "feedback": "Die räumliche Struktur beeinflusst die Funktion."
+        }
+      ],
+      "title": "Vom Genprodukt zur Funktion",
+      "categories": [
+        "Transkription",
+        "Prozessierung",
+        "Translation",
+        "Proteinwirkung"
+      ],
+      "conclusion": "Transkription erzeugt RNA; Translation liest die mRNA in Codons, bis ein Stoppcodon folgt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Übersetze die mRNA AUG UUU UGA, wenn UUU für Phenylalanin steht. Gib den Zweck von AUG und UGA an.",
+        "hints": [
+          "Lies von 5′ nach 3′.",
+          "Ein Stoppsignal ist keine Aminosäure."
+        ],
+        "model": "AUG markiert hier den Start und codiert Methionin. UUU codiert Phenylalanin. UGA beendet die Translation, daher besteht der kurze Modellausschnitt aus zwei Aminosäuren.",
+        "criteria": [
+          "Start erklärt",
+          "Aminosäuren korrekt",
+          "Stopp korrekt"
+        ]
+      },
+      "2": {
+        "prompt": "In einem vereinfachten Stoffwechselweg wandelt Enzym A Stoff X in Y und Enzym B Y in Z um. Begründe die Folgen eines Ausfalls von B für Y und Z.",
+        "hints": [
+          "Welches Enzym arbeitet weiter?",
+          "Welche Stoffströme fehlen?"
+        ],
+        "model": "Y entsteht weiterhin durch A, wird aber vom fehlenden Enzym B nicht mehr zu Z umgesetzt. Daher kann sich Y anreichern und Z abnehmen, sofern keine anderen Abbau- oder Bildungswege einspringen.",
+        "criteria": [
+          "Y begründet",
+          "Z begründet",
+          "Modellannahme"
+        ]
+      }
+    },
+    "model": {
+      "states": [
+        {
+          "label": "Übersicht",
+          "readout": "Die dargestellte Richtung beschreibt Genexpression.",
+          "nodes": [
+            "DNA",
+            "RNA",
+            "Protein"
+          ]
+        },
+        {
+          "label": "Abschrift",
+          "readout": "Gezeigt ist der codierende DNA-Strang, bei RNA steht U statt T.",
+          "nodes": [
+            "ATG GAA TAA",
+            "AUG GAA UAA",
+            "Reife mRNA"
+          ]
+        },
+        {
+          "label": "Übersetzung",
+          "readout": "Das Modell ergibt Methionin, Glutamat und anschließend das Stoppsignal.",
+          "nodes": [
+            "AUG",
+            "GAA",
+            "UAA"
+          ]
+        },
+        {
+          "label": "Funktionsverlust",
+          "readout": "Ein blockierter Schritt kann vor- und nachgelagerte Konzentrationen beeinflussen.",
+          "nodes": [
+            "Enzym fehlt",
+            "Substrat steigt",
+            "Produkt sinkt"
+          ]
+        }
+      ],
+      "title": "Informationsfluss",
+      "prompt": "Verfolge eine synthetische Kurzsequenz durch die Zelle."
+    },
+    "intro": "Übersetze eine Modellsequenz und erkläre, warum ihre Reihenfolge zählt.",
+    "example": "Aus dem codierenden Modellstrang 5′–ATG GAA TAA–3′ ergibt sich mRNA 5′–AUG GAA UAA–3′: Methionin, Glutamat, Stopp. Das ist ein frei erfundener kurzer Leseausschnitt.",
+    "takeaway": "Transkription erzeugt RNA; Translation liest die mRNA in Codons, bis ein Stoppcodon folgt.",
+    "quiz": {
+      "question": "Was erfährt ein Intron beim typischen eukaryotischen Spleißen?",
+      "answer": "Es wird aus der Vorläufer-RNA entfernt.",
+      "wrong": [
+        "Es wird als zusätzliche Aminosäure eingebaut.",
+        "Es ersetzt das Stoppcodon im Ribosom."
+      ],
+      "explanation": "Spleißen verbindet die in der reifen RNA verbleibenden Exons."
+    }
+  },
+  {
+    "id": "bf12-genregulation",
+    "lb": 4,
+    "title": "Genregulation und Reaktionsnorm",
+    "tracks": {
+      "ABU": "3"
+    },
+    "paragraphs": [
+      "Im Operon-Modell reguliert ein Repressor den Zugang zu einem DNA-Abschnitt mit gemeinsam abgelesenen Genen. Ein Regulator bindet am Operator und kann die Transkription blockieren. So kann eine Zelle Proteine bedarfsgerecht bilden, ohne dafür ihre DNA-Folge zu ändern.",
+      "Im vereinfachten lac-Modell wirkt ein Abkömmling der Lactose als Signal, das den Repressor hemmt. Starke Ablesung hängt zusätzlich von der Zuckerumgebung ab. Im vereinfachten trp-Modell aktiviert viel Tryptophan den Repressor, sodass weniger Enzyme für seine Synthese gebildet werden.",
+      "Reaktionsnorm meint die möglichen Merkmalsausprägungen eines Genotyps unter verschiedenen Umweltbedingungen. Eine modifizierte Blattform etwa kann durch Licht beeinflusst sein; sie zeigt allein keine Mutation."
+    ],
+    "sourceIds": [
+      "ABU"
+    ],
+    "workshop": {
+      "kind": "classify",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu.",
+      "entries": [
+        {
+          "text": "Ein vorhandenes Gen wird seltener abgelesen.",
+          "target": 0,
+          "feedback": "Die Nutzung der Information ändert sich."
+        },
+        {
+          "text": "Eine Base wird dauerhaft durch eine andere ersetzt.",
+          "target": 1,
+          "feedback": "Die DNA-Sequenz hat sich geändert."
+        },
+        {
+          "text": "Ein Blatt desselben Genotyps wird im Halbschatten dünner.",
+          "target": 2,
+          "feedback": "Die Umwelt beeinflusst die Merkmalsausprägung."
+        }
+      ],
+      "title": "Drei Wirkungsebenen",
+      "categories": [
+        "Regulation",
+        "Mutation",
+        "Modifikation"
+      ],
+      "conclusion": "Regulation ändert die Nutzung genetischer Information; eine Mutation ändert ihre materielle Grundlage."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre am vereinfachten trp-Modell, warum eine Zelle bei viel Endprodukt weniger Syntheseenzyme bildet.",
+        "hints": [
+          "Welche Rolle spielt Tryptophan?",
+          "Was verhindert der aktive Repressor?"
+        ],
+        "model": "Tryptophan aktiviert im Modell den Repressor. Dieser blockiert die Ablesung der Synthesegene, sodass weniger Enzyme gebildet werden und der Aufwand für unnötige Synthese sinkt.",
+        "criteria": [
+          "Endproduktsignal",
+          "Repressorwirkung",
+          "Folge für Enzyme"
+        ]
+      },
+      "2": {
+        "prompt": "Pflanzengeschwister desselben Genotyps zeigen bei unterschiedlichem Licht verschiedene Blattformen. Ordne den Befund ein und nenne einen geeigneten Vergleich für die nächste Generation.",
+        "hints": [
+          "Wie trennst du Umwelt und Vererbung?",
+          "Was bedeutet Reaktionsnorm hier?"
+        ],
+        "model": "Der Befund passt zur Reaktionsnorm und einer lichtbedingten Modifikation. Ziehe Nachkommen beider Gruppen unter vergleichbaren Lichtbedingungen auf und prüfe, ob der Unterschied verschwindet. Ein bleibender Unterschied erforderte zusätzliche Erklärungen und Daten.",
+        "criteria": [
+          "Modifikation begründet",
+          "Kontrollierte Nachzucht",
+          "Vorsichtige Interpretation"
+        ]
+      }
+    },
+    "model": {
+      "states": [
+        {
+          "label": "Ausgangslage",
+          "readout": "Das Schema trennt Signal, Schalter und Ergebnis.",
+          "nodes": [
+            "Umweltsignal",
+            "Regulator",
+            "Transkription"
+          ]
+        },
+        {
+          "label": "Substrat vorhanden",
+          "readout": "Das Substratsignal erleichtert im lac-Modell die Bildung passender Enzyme.",
+          "nodes": [
+            "Induktor",
+            "Repressor gelöst",
+            "Ablesung möglich"
+          ]
+        },
+        {
+          "label": "Viel Endprodukt",
+          "readout": "Im trp-Modell drosselt das vorhandene Endprodukt den Syntheseweg.",
+          "nodes": [
+            "Tryptophan",
+            "Repressor aktiv",
+            "Weniger Ablesung"
+          ]
+        },
+        {
+          "label": "Wenig Endprodukt",
+          "readout": "Bei knappem Endprodukt kann die Biosynthese ansteigen.",
+          "nodes": [
+            "Wenig Tryptophan",
+            "Repressor inaktiv",
+            "Ablesung möglich"
+          ]
+        }
+      ],
+      "title": "Signal und Ablesung",
+      "prompt": "Verfolge das Prinzip natürlicher Regulation."
+    },
+    "intro": "Unterscheide Änderungen der Genaktivität von Änderungen der DNA-Folge.",
+    "example": "Bei gleichem Genotyp sind Blätter unterschiedlicher Lichtlagen verschieden dick. Vergleiche Nachkommen unter gleichen Bedingungen, bevor du Vererblichkeit annimmst.",
+    "takeaway": "Regulation ändert die Nutzung genetischer Information; eine Mutation ändert ihre materielle Grundlage.",
+    "quiz": {
+      "question": "Was ändert sich bei der kurzfristigen Repressorwirkung im Modell?",
+      "answer": "Die Transkriptionsaktivität der regulierten Gene.",
+      "wrong": [
+        "Die Reihenfolge der Basen in diesen Genen.",
+        "Die Chromosomenzahl in jeder Tochterzelle."
+      ],
+      "explanation": "Die DNA dient unverändert als Vorlage, wird aber unterschiedlich stark abgelesen."
+    }
+  },
+  {
+    "id": "bf12-zellteilung",
+    "lb": 4,
+    "title": "Chromosomen, Mitose und Meiose",
+    "tracks": {
+      "ABU": "3",
+      "GH": "2",
+      "S": "3"
+    },
+    "paragraphs": [
+      "Ein Chromosom enthält DNA und Proteine. Homologe Chromosomen haben dieselben Genorte, können jedoch verschiedene Allele tragen. Das menschliche Karyogramm ordnet typische 46 Chromosomen in 22 Autosomenpaare und zwei Gonosomen. Die Chromosomenzahl anderer Arten kann höher oder niedriger sein und misst keine Komplexität.",
+      "In der Interphase liegt die S-Phase der Replikation. Danach besteht jedes Chromosom aus zwei Schwesterchromatiden. In der Mitose kondensieren die Chromosomen, ordnen sich in der Äquatorialebene an, trennen die Schwestern und bilden Tochterkerne; die Cytokinese teilt das Zellplasma.",
+      "In der Meiose I trennen sich homologe Chromosomen, in der Meiose II Schwesterchromatiden. Crossing-over zwischen Nichtschwesterchromatiden und unabhängige Verteilung erzeugen Vielfalt. Bei der Spermatogenese entstehen gewöhnlich vier haploide Zellen; bei der Oogenese erhält eine Zelle den größten Teil des Cytoplasmas und es entstehen Polkörperchen."
+    ],
+    "sourceIds": [
+      "ABU",
+      "GH",
+      "S"
+    ],
+    "workshop": {
+      "kind": "classify",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu.",
+      "entries": [
+        {
+          "text": "Die DNA-Menge verdoppelt sich, die Chromosomenzahl bleibt gleich.",
+          "target": 0,
+          "feedback": "Jedes Chromosom erhält eine zweite Schwesterchromatide."
+        },
+        {
+          "text": "Zwei Tochterkerne behalten den diploiden Ausgangssatz.",
+          "target": 1,
+          "feedback": "Schwesterchromatiden werden gleichmäßig verteilt."
+        },
+        {
+          "text": "Homologe Partner verlassen die Äquatorialebene in entgegengesetzte Richtungen.",
+          "target": 2,
+          "feedback": "Hier wird der Chromosomensatz halbiert."
+        },
+        {
+          "text": "Schwesterchromatiden trennen sich in einer haploiden Zelle.",
+          "target": 3,
+          "feedback": "Die zweite meiotische Teilung trennt die Schwestern."
+        }
+      ],
+      "title": "Replikation und Teilung",
+      "categories": [
+        "S-Phase",
+        "Mitose",
+        "Meiose I",
+        "Meiose II"
+      ],
+      "conclusion": "Mitose erhält den Chromosomensatz, Meiose halbiert ihn durch die Trennung homologer Chromosomen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Eine Zelle besitzt 2n = 6. Zähle Chromosomen und Chromatiden nach der S-Phase und nach Meiose I pro Tochterzelle.",
+        "hints": [
+          "Zähle Centromere.",
+          "Wann werden die homologen Partner getrennt?"
+        ],
+        "model": "Nach S-Phase: sechs Chromosomen und zwölf Chromatiden. Nach Meiose I: drei Chromosomen und sechs Chromatiden pro Tochterzelle.",
+        "criteria": [
+          "Zahl nach S-Phase",
+          "Zahl nach Meiose I",
+          "Zählregel erkennbar"
+        ]
+      },
+      "2": {
+        "prompt": "Vergleiche Mitose und Meiose so, dass du erklären kannst, warum zwei Geschwister trotz derselben Eltern genetisch verschieden sind.",
+        "hints": [
+          "Vergleiche homologe Partner und Schwestern.",
+          "Wo entsteht Neukombination?"
+        ],
+        "model": "Bei der Mitose entstehen im Regelfall genetisch weitgehend identische Tochterkerne. Die Meiose mischt durch Crossing-over und unabhängige Verteilung die elterlichen Varianten; bei der Befruchtung kommen zusätzlich unterschiedliche Keimzellen zusammen.",
+        "criteria": [
+          "Mitose abgegrenzt",
+          "Zwei Meiosemechanismen",
+          "Befruchtung berücksichtigt"
+        ]
+      }
+    },
+    "model": {
+      "states": [
+        {
+          "label": "Vor Replikation",
+          "readout": "Jedes der vier Chromosomen enthält eine Chromatide.",
+          "bars": [
+            {
+              "label": "Chromosomen",
+              "value": 4
+            },
+            {
+              "label": "Chromatiden",
+              "value": 4
+            }
+          ]
+        },
+        {
+          "label": "Nach S-Phase",
+          "readout": "Die Kopie verdoppelt die Chromatidzahl.",
+          "bars": [
+            {
+              "label": "Chromosomen",
+              "value": 4
+            },
+            {
+              "label": "Chromatiden",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "label": "Nach Meiose I",
+          "readout": "Pro Tochterzelle zählen zwei Centromere, beide Chromosomen haben zwei Chromatiden.",
+          "bars": [
+            {
+              "label": "Chromosomen",
+              "value": 2
+            },
+            {
+              "label": "Chromatiden",
+              "value": 4
+            }
+          ]
+        },
+        {
+          "label": "Nach Meiose II",
+          "readout": "Pro haploider Zelle verbleiben zwei Ein-Chromatid-Chromosomen.",
+          "bars": [
+            {
+              "label": "Chromosomen",
+              "value": 2
+            },
+            {
+              "label": "Chromatiden",
+              "value": 2
+            }
+          ]
+        }
+      ],
+      "illustration": "chromosomes",
+      "title": "Chromosomen zählen",
+      "prompt": "Im Modell starten diploide Zellen jeweils mit vier Chromosomen."
+    },
+    "review": "In ABU: Vertiefung der Grundlagen aus Biologie 11.",
+    "intro": "Zähle Chromosomen am Centromer und unterscheide homologe Partner von Schwesterchromatiden.",
+    "example": "Eine diploide Modellzelle mit 2n = 4 hat nach der S-Phase vier Zwei-Chromatid-Chromosomen. Nach Meiose I hat jede der beiden Zellen zwei Zwei-Chromatid-Chromosomen.",
+    "takeaway": "Mitose erhält den Chromosomensatz, Meiose halbiert ihn durch die Trennung homologer Chromosomen.",
+    "quiz": {
+      "question": "Was trennt sich in der Meiose I?",
+      "answer": "Homologe Chromosomen.",
+      "wrong": [
+        "Je zwei Schwesterchromatiden.",
+        "Alle DNA-Stränge voneinander."
+      ],
+      "explanation": "Die homologen Partner wandern in verschiedene Tochterzellen, ihre Schwesterchromatiden bleiben zunächst verbunden."
+    }
+  },
+  {
+    "id": "bf12-mutation",
+    "lb": 4,
+    "title": "Mutationsebenen und ihre Folgen",
+    "tracks": {
+      "ABU": "3",
+      "GH": "2",
+      "S": "3"
+    },
+    "paragraphs": [
+      "Genmutationen ändern die DNA-Sequenz eines Gens. Ein Basenaustausch kann synonym bleiben, eine andere Aminosäure oder ein Stoppsignal verursachen. Einschub oder Verlust mit einer Länge, die nicht durch drei teilbar ist, verschiebt im codierenden Bereich meist das Leseraster.",
+      "Chromosomenmutationen verändern Abschnitte: Deletion ist Verlust, Inversion eine Umkehrung, Translokation eine Umlagerung zwischen Chromosomen. Genommutationen ändern die Zahl von Chromosomen oder ganzen Sätzen. Trisomie 21 ist ein Beispiel für Aneuploidie; Polyploidie tritt unter anderem bei Pflanzen auf. Karyogramme zeigen Zahl und große Strukturänderungen, typischerweise keine Punktmutation.",
+      "UV-Strahlung und andere mutagene Einflüsse können DNA schädigen. Eine DNA-Schädigung wird bei Reparatur nicht zwingend zur dauerhaften Mutation. Keimbahnvarianten können vererbt werden, somatische Varianten bleiben in der betroffenen Zelllinie. Folgen reichen je nach Ort und Kontext von unauffällig bis schwerwiegend."
+    ],
+    "sourceIds": [
+      "ABU",
+      "GH",
+      "S"
+    ],
+    "workshop": {
+      "kind": "classify",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu.",
+      "entries": [
+        {
+          "text": "Der Verlust eines Nucleotids verschiebt ein Leseraster.",
+          "target": 0,
+          "feedback": "Eine lokale Basenänderung liegt auf Genebene."
+        },
+        {
+          "text": "Ein größerer Chromosomenabschnitt liegt umgekehrt vor.",
+          "target": 1,
+          "feedback": "Die Inversion verändert die Anordnung."
+        },
+        {
+          "text": "Eine diploide Pflanze bildet eine Linie mit vier vollständigen Chromosomensätzen.",
+          "target": 2,
+          "feedback": "Polyploidie betrifft die Zahl der ganzen Sätze."
+        }
+      ],
+      "title": "Mutationsebene bestimmen",
+      "categories": [
+        "Genmutation",
+        "Chromosomenmutation",
+        "Genommutation"
+      ],
+      "conclusion": "Bestimme, ob Sequenz, Chromosomenstruktur oder Chromosomenzahl betroffen sind, und leite erst danach mögliche Folgen ab."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche Folgen einer Deletion von einer und von drei Basen in einer codierenden Sequenz.",
+        "hints": [
+          "Wie viele Basen hat ein Codon?",
+          "Kann auch eine nicht verschobene Folge verändert sein?"
+        ],
+        "model": "Eine einzelne fehlende Base verschiebt meist das Leseraster. Drei fehlende Basen erhalten das nachfolgende Raster, entfernen oder verändern aber Aminosäuren an der betroffenen Stelle.",
+        "criteria": [
+          "Ein-Base-Folge",
+          "Drei-Basen-Folge",
+          "Proteinfolgen unterschieden"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Karyogramm ist unauffällig, dennoch wird ein vererbter Enzymdefekt vermutet. Erkläre, was das Karyogramm prüft und welche Erklärung offenbleibt.",
+        "hints": [
+          "Vergleiche Maßstäbe.",
+          "Welche kleinen Änderungen können die Funktion betreffen?"
+        ],
+        "model": "Das Karyogramm zeigt Zahl und größere Strukturen der Chromosomen. Eine Punktmutation oder kleine Sequenzänderung in einem Gen kann trotzdem die Aminosäurefolge und damit die Enzymfunktion verändern.",
+        "criteria": [
+          "Auflösung des Karyogramms",
+          "Passende Mutation",
+          "Funktionsbezug"
+        ]
+      }
+    },
+    "model": {
+      "states": [
+        {
+          "label": "Ebenen",
+          "readout": "Die Ebenen unterscheiden sich im Umfang.",
+          "nodes": [
+            "Basenfolge",
+            "Chromosom",
+            "Satz"
+          ]
+        },
+        {
+          "label": "Sequenz",
+          "readout": "Die Auswirkung kann je nach Codon verschieden sein.",
+          "nodes": [
+            "Codon",
+            "Basentausch",
+            "Codonvariante"
+          ]
+        },
+        {
+          "label": "Abschnitt",
+          "readout": "Die Merkmale des Beispiels bleiben vorhanden, ihre Reihenfolge ändert sich.",
+          "nodes": [
+            "A–B–C",
+            "A–C–B",
+            "Inversion"
+          ]
+        },
+        {
+          "label": "Anzahl",
+          "readout": "Drei statt zwei Exemplare eines Chromosoms sind Aneuploidie.",
+          "nodes": [
+            "21",
+            "21",
+            "21 zusätzlich"
+          ]
+        }
+      ],
+      "title": "Veränderungsebenen im Überblick",
+      "prompt": "Wechsle die Skala des vereinfachten Erbgutmodells."
+    },
+    "intro": "Entscheide zuerst, auf welcher Ebene sich das Erbgut verändert hat.",
+    "example": "Ein vereinfachtes Karyogramm enthält drei Exemplare von Chromosom 21. Das Beispiel zeigt eine Änderung der Chromosomenzahl, nicht bloß eine Veränderung eines Gens.",
+    "takeaway": "Bestimme, ob Sequenz, Chromosomenstruktur oder Chromosomenzahl betroffen sind, und leite erst danach mögliche Folgen ab.",
+    "quiz": {
+      "question": "Welche Veränderung ist eine Genommutation?",
+      "answer": "Ein zusätzliches Chromosom 21.",
+      "wrong": [
+        "Ein Basenaustausch in einem Gen.",
+        "Der Verlust eines Abschnitts eines Chromosoms."
+      ],
+      "explanation": "Aneuploidie bezeichnet eine Abweichung der Zahl einzelner Chromosomen."
+    }
+  },
+  {
+    "id": "bf12-mendel",
+    "lb": 4,
+    "title": "Kreuzungsquadrate und Blutgruppen",
+    "tracks": {
+      "ABU": "3",
+      "GH": "2"
+    },
+    "paragraphs": [
+      "Ein diploider Organismus trägt an einem einzelnen Genort meist zwei Allele. A und a eines heterozygoten Elternteils werden bei der Keimzellbildung getrennt. Bei Aa × Aa sind AA, Aa, Aa, aa gleichwahrscheinliche Modellfelder. Vollständige Dominanz führt zu einem Phänotypverhältnis von 3 : 1, während die Genotypen im Verhältnis 1 : 2 : 1 stehen.",
+      "Bei intermediärer Vererbung zeigt der Heterozygot eine Zwischenform; bei Kodominanz sind beide Ausprägungen erkennbar. Im AB0-System sind Iᴬ und Iᴮ kodominant, das Allel i ist gegenüber beiden rezessiv. Iᴬi × Iᴮi kann im vereinfachten Modell alle vier Blutgruppen ergeben.",
+      "Dihybrid gilt für zwei unabhängig verteilte Genorte: AaBb liefert AB, Ab, aB, ab. Bei AaBb × AaBb ergeben sich bei vollständiger Dominanz 9 : 3 : 3 : 1 Phänotypen. Kopplung, kleine Stichproben und weitere Einflüsse können von Modellverhältnissen abweichen."
+    ],
+    "sourceIds": [
+      "ABU",
+      "GH"
+    ],
+    "workshop": {
+      "kind": "classify",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu.",
+      "entries": [
+        {
+          "text": "Aa zeigt das gleiche Merkmal wie AA.",
+          "target": 0,
+          "feedback": "Eine Allelwirkung reicht für diesen Phänotyp."
+        },
+        {
+          "text": "Die heterozygote Blüte hat im Modell einen mittleren Farbton.",
+          "target": 1,
+          "feedback": "Der Phänotyp liegt zwischen beiden Homozygoten."
+        },
+        {
+          "text": "IᴬIᴮ trägt beide erkennbaren Merkmalsausprägungen.",
+          "target": 2,
+          "feedback": "Beide Allele werden im Phänotyp sichtbar."
+        }
+      ],
+      "title": "Genwirkung erkennen",
+      "categories": [
+        "Vollständig dominant",
+        "Intermediär",
+        "Kodominant"
+      ],
+      "conclusion": "Schreibe zuerst die Keimzelltypen auf. Multipliziere Einzelwahrscheinlichkeiten nur bei unabhängigen Ereignissen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Berechne bei Aa × aa Genotypen und Phänotypen, wenn A vollständig dominant ist.",
+        "hints": [
+          "Schreibe die Keimzellen beider Eltern hin.",
+          "Welche Kombination enthält A?"
+        ],
+        "model": "Aa liefert A oder a, aa nur a. Aa und aa entstehen je zur Hälfte, also bei vollständiger Dominanz 50 % dominanter und 50 % rezessiver Phänotyp.",
+        "criteria": [
+          "Keimzelltypen",
+          "Genotypen",
+          "Phänotypen"
+        ]
+      },
+      "2": {
+        "prompt": "Bei AaBb × AaBb sollen Individuen A zeigen und bb tragen. Berechne die Wahrscheinlichkeit bei unabhängiger Verteilung und vollständiger Dominanz.",
+        "hints": [
+          "Bestimme P(A_) und P(bb).",
+          "Multipliziere bei Unabhängigkeit."
+        ],
+        "model": "Der dominante A-Phänotyp entsteht bei AA oder Aa mit P = 3/4. bb hat P = 1/4. Bei unabhängiger Verteilung beträgt die gemeinsame Wahrscheinlichkeit 3/16.",
+        "criteria": [
+          "3/4 für A_",
+          "1/4 für bb",
+          "Produkt 3/16"
+        ]
+      }
+    },
+    "model": {
+      "states": [
+        {
+          "label": "Elternwahl",
+          "readout": "Jeder Elternteil liefert genau ein Allel für den Genort.",
+          "nodes": [
+            "Aa",
+            "Aa",
+            "Keimzellen A oder a"
+          ]
+        },
+        {
+          "label": "Aa × Aa",
+          "readout": "Die vier Felder ergeben 25 % AA, 50 % Aa und 25 % aa.",
+          "nodes": [
+            "AA",
+            "Aa",
+            "Aa",
+            "aa"
+          ],
+          "cross": {
+            "rows": [
+              "A",
+              "a"
+            ],
+            "columns": [
+              "A",
+              "a"
+            ]
+          }
+        },
+        {
+          "label": "Aa × aa",
+          "readout": "Mit vollständiger Dominanz zeigt die Hälfte der Nachkommen den rezessiven Phänotyp.",
+          "nodes": [
+            "Aa",
+            "Aa",
+            "aa",
+            "aa"
+          ],
+          "cross": {
+            "rows": [
+              "A",
+              "a"
+            ],
+            "columns": [
+              "a",
+              "a"
+            ]
+          }
+        },
+        {
+          "label": "AB0",
+          "readout": "Aus Iᴬi und Iᴮi entstehen im Modell AB, A, B und 0 zu je 25 %.",
+          "nodes": [
+            "IᴬIᴮ",
+            "Iᴬi",
+            "Iᴮi",
+            "ii"
+          ],
+          "cross": {
+            "rows": [
+              "Iᴬ",
+              "i"
+            ],
+            "columns": [
+              "Iᴮ",
+              "i"
+            ]
+          }
+        }
+      ],
+      "title": "Kreuzungsquadrat",
+      "prompt": "Spalten und Zeilen stehen für die möglichen Keimzellen der Eltern."
+    },
+    "intro": "Leite Wahrscheinlichkeiten aus möglichen Keimzellen ab.",
+    "example": "P(aa und bb) bei AaBb × AaBb beträgt bei Unabhängigkeit 1/4 · 1/4 = 1/16.",
+    "takeaway": "Schreibe zuerst die Keimzelltypen auf. Multipliziere Einzelwahrscheinlichkeiten nur bei unabhängigen Ereignissen.",
+    "quiz": {
+      "question": "Wie groß ist P(aa) bei Aa × Aa unter den Mendel-Annahmen?",
+      "answer": "1/4.",
+      "wrong": [
+        "1/2.",
+        "3/4."
+      ],
+      "explanation": "Nur die Kombination a aus beiden Eltern ergibt aa."
+    }
+  },
+  {
+    "id": "bf12-stammbaum",
+    "lb": 4,
+    "title": "Stammbäume als Hypothesentest",
+    "tracks": {
+      "ABU": "3",
+      "GH": "2",
+      "S": "3"
+    },
+    "paragraphs": [
+      "Beginne mit sicheren Zuordnungen: Bei einem einfachen autosomal-rezessiven Erbgang hat ein betroffenes Kind zwei rezessive Allele. Sind beide Eltern unauffällig, müssen sie unter den Modellannahmen heterozygot sein. Autosomal-dominante Varianten können in aufeinanderfolgenden Generationen auftreten; Familiengröße, Neumutation und unvollständige Penetranz begrenzen einfache Regeln.",
+      "Bei X-chromosomaler Vererbung gibt ein Vater sein X an Töchter und sein Y an Söhne weiter, wenn das vereinfachte XX/XY-Modell gilt. Vater-Sohn-Weitergabe derselben Variante widerspricht darin einem X-chromosomalen Erbgang. Ein Muster in einer kleinen Familie liefert oft nur Hinweise.",
+      "Wahrscheinlichkeiten sind bedingt durch angenommene Genotypen und unabhängig je Schwangerschaft im Modell. Familienberatung erklärt Möglichkeiten, Grenzen und Entscheidungsoptionen anhand geprüfter Befunde."
+    ],
+    "sourceIds": [
+      "ABU",
+      "GH",
+      "S"
+    ],
+    "workshop": {
+      "kind": "classify",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu.",
+      "entries": [
+        {
+          "text": "In einer Modellfamilie haben zwei unauffällige Eltern eine betroffene Tochter.",
+          "target": 0,
+          "feedback": "Das ist bei Aa × Aa ohne weitere Zusatzannahmen möglich."
+        },
+        {
+          "text": "Ein väterliches X soll unmittelbar an seinen Sohn weitergegeben worden sein.",
+          "target": 1,
+          "feedback": "Im XX/XY-Modell gibt er dem Sohn sein Y."
+        },
+        {
+          "text": "Eine Familie hat nur ein auffälliges und ein unauffälliges Mitglied.",
+          "target": 2,
+          "feedback": "Mehrere Erbgänge können zu so wenigen Daten passen."
+        }
+      ],
+      "title": "Hinweise einordnen",
+      "categories": [
+        "Autosomal-rezessiv gut vereinbar",
+        "Gegen X-chromosomale Weitergabe",
+        "Keine Entscheidung möglich"
+      ],
+      "conclusion": "Begründe einen Erbgang mit Gegenproben und nenne die Bedingungen deiner Wahrscheinlichkeitsaussage."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Begründe, warum zwei nicht betroffene Eltern bei einem einfachen autosomal-rezessiven Modell ein betroffenes Kind haben können.",
+        "hints": [
+          "Welche zwei Allele trägt das Kind?",
+          "Woher stammen sie?"
+        ],
+        "model": "Wenn beide Eltern Aa sind, geben sie unabhängig je mit Wahrscheinlichkeit 1/2 ein a weiter. Ein Kind kann daher aa sein, mit Wahrscheinlichkeit 1/4 unter den Modellannahmen.",
+        "criteria": [
+          "Eltern Aa",
+          "Kind aa",
+          "1/4 erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Unter den Kindern zweier Träger Aa ist ein Kind nachweislich phänotypisch unauffällig. Berechne seine Trägerwahrscheinlichkeit für das vollständig penetrante Modell.",
+        "hints": [
+          "Schließe aa aus.",
+          "Zähle die übrigen gleichwahrscheinlichen Felder."
+        ],
+        "model": "Die drei verbleibenden Felder sind AA, Aa, Aa. Zwei davon sind Träger, somit beträgt die bedingte Wahrscheinlichkeit 2/3.",
+        "criteria": [
+          "Betroffener Genotyp ausgeschlossen",
+          "Drei Felder",
+          "Ergebnis 2/3"
+        ]
+      }
+    },
+    "model": {
+      "states": [
+        {
+          "label": "Fallwahl",
+          "readout": "Nutze die Vorhersage, um eine Erbhypothese zu prüfen.",
+          "nodes": [
+            "Beobachtung",
+            "Genotypannahme",
+            "Vorhersage"
+          ]
+        },
+        {
+          "label": "Rezessiv",
+          "readout": "Beide Eltern sind im Modell Träger.",
+          "nodes": [
+            "Aa × Aa",
+            "aa möglich",
+            "25 % je Kind"
+          ]
+        },
+        {
+          "label": "X-rezessiv",
+          "readout": "Die Zahl bezieht sich nur auf Söhne im vereinfachten Modell.",
+          "nodes": [
+            "Mutter Trägerin",
+            "Vater unauffällig",
+            "50 % der Söhne betroffen"
+          ]
+        },
+        {
+          "label": "X-Gegenprobe",
+          "readout": "Die väterliche Variante auf X kann auf diesem Weg nicht an den Sohn gelangen.",
+          "nodes": [
+            "Vater X und Y",
+            "Sohn erhält Y",
+            "Kein väterliches X"
+          ]
+        }
+      ],
+      "title": "Erbgänge vergleichen",
+      "prompt": "Wechsle die angenommene Kombination und prüfe die Aussagen."
+    },
+    "intro": "Prüfe mehrere Erbgänge an einem fiktiven Stammbaum.",
+    "example": "Zwei unauffällige Träger Aa haben pro Kind eine Modellwahrscheinlichkeit von 25 % für aa. Für ein bereits als unauffällig bekanntes Kind ist die Trägerwahrscheinlichkeit 2/3, weil aa aus den möglichen Fällen entfällt.",
+    "takeaway": "Begründe einen Erbgang mit Gegenproben und nenne die Bedingungen deiner Wahrscheinlichkeitsaussage.",
+    "quiz": {
+      "question": "Zwei unauffällige Träger Aa haben bereits ein betroffenes Kind aa. Wie groß ist P(aa) für ein weiteres Kind im Modell?",
+      "answer": "25 %.",
+      "wrong": [
+        "0 %.",
+        "50 %."
+      ],
+      "explanation": "Die Allelkombinationen werden pro Keimzellvereinigung neu gebildet."
+    }
+  },
+  {
+    "id": "bf12-diagnostik",
+    "lb": 4,
+    "title": "Genetische Diagnostik und begründete Entscheidungen",
+    "tracks": {
+      "ABU": "3",
+      "GH": "2",
+      "S": "3"
+    },
+    "paragraphs": [
+      "Nach der Befruchtung folgen Furchungsteilungen und Einnistung. Pränatale Untersuchungen finden während der Schwangerschaft statt. Ultraschall beurteilt etwa sichtbare Strukturen; nichtinvasive Bluttests liefern Hinweise auf bestimmte Chromosomenabweichungen. Bei invasiven Verfahren wird Untersuchungsmaterial zum Beispiel aus Fruchtwasser gewonnen. Kein einzelner Test erfasst alle möglichen Merkmale.",
+      "Bei In-vitro-Fertilisation erfolgt die Befruchtung außerhalb des Körpers. Präimplantationsdiagnostik untersucht unter besonderen Voraussetzungen Zellen eines frühen Embryos vor dem Transfer. Diese Situation unterscheidet sich zeitlich und ethisch von der Untersuchung einer bestehenden Schwangerschaft.",
+      "PCR vervielfältigt ausgewählte DNA-Abschnitte, eine Gelelektrophorese trennt DNA-Fragmente nach Laufverhalten. Vergleichbare Banden sind ein Hinweis, dessen Stärke von untersuchten Merkmalen, Probenqualität und Vergleichsdaten abhängt. Bei einer Abwägung zählen etwa Aussagekraft, körperliche Belastung, Privatsphäre, Selbstbestimmung und psychosoziale Folgen."
+    ],
+    "sourceIds": [
+      "ABU",
+      "GH",
+      "S",
+      "praenatal"
+    ],
+    "workshop": {
+      "kind": "classify",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu.",
+      "entries": [
+        {
+          "text": "Zellen eines frühen Embryos werden nach Befruchtung außerhalb des Körpers untersucht.",
+          "target": 0,
+          "feedback": "Das Beispiel gehört zur Präimplantationsdiagnostik."
+        },
+        {
+          "text": "Ein Ultraschall macht ausgewählte Strukturen des Fetus sichtbar.",
+          "target": 1,
+          "feedback": "Die Untersuchung erfolgt während einer Schwangerschaft."
+        },
+        {
+          "text": "Modellbanden werden nach ihrer Lage verglichen.",
+          "target": 2,
+          "feedback": "Ein Bandenvergleich prüft die ausgewählten Merkmale."
+        }
+      ],
+      "title": "Verfahren sinnvoll zuordnen",
+      "categories": [
+        "Vor dem Transfer",
+        "Während einer Schwangerschaft",
+        "Auswertung ausgewählter DNA"
+      ],
+      "conclusion": "Prüfe zuerst, was ein Befund aussagt; begründe danach ein Urteil mit medizinischen und ethischen Kriterien."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche Präimplantationsdiagnostik und pränatales Screening nach Zeitpunkt und Aussage.",
+        "hints": [
+          "Was geschieht vor dem Transfer?",
+          "Warum ist ein Hinweis keine vollständige Diagnose?"
+        ],
+        "model": "Präimplantationsdiagnostik untersucht ausgewählte Merkmale vor dem Embryotransfer nach Befruchtung außerhalb des Körpers. Pränatales Screening findet während der Schwangerschaft statt und liefert Hinweise auf definierte Auffälligkeiten.",
+        "criteria": [
+          "Zeitpunkt beider Verfahren",
+          "Untersuchungsziel",
+          "Grenze des Screenings"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Person möchte möglichst früh Gewissheit, die andere fürchtet Belastung durch missverständliche Ergebnisse. Formuliere zwei sachliche Fragen und erkläre einen Wertkonflikt.",
+        "hints": [
+          "Beziehe mögliche Befunde ein.",
+          "Welche Entscheidung bleibt den Betroffenen?"
+        ],
+        "model": "Ich frage, was der Test erkennen kann und welche Folgeschritte bei einem auffälligen Befund möglich sind. Frühere Information kann Vorbereitung erleichtern, aber unklare Hinweise können belasten; Selbstbestimmung umfasst auch, auf bestimmte Informationen zu verzichten.",
+        "criteria": [
+          "Zwei sachliche Fragen",
+          "Abwägung",
+          "Selbstbestimmung"
+        ]
+      }
+    },
+    "model": {
+      "states": [
+        {
+          "label": "Orientierung",
+          "readout": "Ein korrekt eingeordneter Befund beginnt bei der Fragestellung.",
+          "nodes": [
+            "Zeitpunkt",
+            "Probe oder Bild",
+            "Aussage"
+          ]
+        },
+        {
+          "label": "Präimplantation",
+          "readout": "Das Beispiel liegt zeitlich vor dem Transfer.",
+          "nodes": [
+            "Befruchtung außerhalb",
+            "Frühe Zellen",
+            "Bestimmtes Merkmal"
+          ]
+        },
+        {
+          "label": "Screening",
+          "readout": "Ein Hinweis betrifft nur die gewählte Fragestellung.",
+          "nodes": [
+            "Schwangerschaft",
+            "Nichtinvasiv",
+            "Hinweis"
+          ]
+        },
+        {
+          "label": "Bandenmodell",
+          "readout": "Ähnliche Muster können auch bei begrenzter Information auftreten.",
+          "nodes": [
+            "DNA-Abschnitte",
+            "Getrennte Banden",
+            "Mustervergleich"
+          ]
+        }
+      ],
+      "title": "Drei Ebenen diagnostischer Aussagen",
+      "prompt": "Vergleiche Zeitpunkt und mögliches Ergebnis."
+    },
+    "intro": "Trenne Zeitpunkt, Erkenntnismöglichkeit und Entscheidungskriterien.",
+    "example": "Ein auffälliger Screeningbefund ist ein Hinweis. Ob und wie er abgeklärt wird, ist Gegenstand ergebnisoffener fachlicher Beratung.",
+    "takeaway": "Prüfe zuerst, was ein Befund aussagt; begründe danach ein Urteil mit medizinischen und ethischen Kriterien.",
+    "quiz": {
+      "question": "Was leistet ein nichtinvasives Screening typischerweise?",
+      "answer": "Es gibt Hinweise auf bestimmte untersuchte Abweichungen.",
+      "wrong": [
+        "Es beweist sämtliche genetischen Eigenschaften des Kindes.",
+        "Es verändert die Chromosomen im Embryo."
+      ],
+      "explanation": "Ein Screening ist auf konkrete Merkmale begrenzt und bedarf je nach Fragestellung der Abklärung."
+    }
+  }
+]

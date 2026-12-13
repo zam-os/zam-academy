@@ -1,0 +1,128 @@
+[
+  {
+    "id": "bf12-zelltypen",
+    "lb": 3,
+    "title": "Zelltypen, Organellen und Arbeitsteilung",
+    "tracks": {
+      "S": "2"
+    },
+    "paragraphs": [
+      "Zellen tauschen Stoffe aus und ermöglichen Stoffwechsel, Wachstum und Reaktion auf Reize. Prokaryotische Zellen besitzen keinen membranumhüllten Zellkern; ihre DNA liegt überwiegend im Nucleoid. Membran und Ribosomen haben beide Zellgrundtypen. Eine Zellwand allein unterscheidet Bakterien und Pflanzenzellen nicht.",
+      "Eukaryotische Zellen gliedern Abläufe in Kompartimente. Mitochondrien und Chloroplasten haben Doppelmembranen; ER, Golgi-Apparat und Vakuole sind einfach membranumgeben. Ribosomen sind membranlos. Die Oberfläche einer Pflanzenzelle mit Wurzelhaar begünstigt Stoffaufnahme; Falten vergrößern die innere Membranfläche von Mitochondrien.",
+      "Spezialisierte Zellen bilden Gewebe, diese arbeiten in Organen zusammen. Ein rotes Blutkörperchen zeigt, dass einzelne differenzierte Zellen den typischen Zellkern verlieren können. Zur Einordnung zählt deshalb die Gesamtheit der Befunde."
+    ],
+    "sourceIds": [
+      "S"
+    ],
+    "workshop": {
+      "kind": "classify",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu.",
+      "entries": [
+        {
+          "text": "Nucleoid und Ribosomen, aber kein Kernkompartiment.",
+          "target": 0,
+          "feedback": "Der Aufbau ist prokaryotisch."
+        },
+        {
+          "text": "Zellkern, große Zentralvakuole und Zellwand.",
+          "target": 1,
+          "feedback": "Diese Merkmalskombination passt zur Pflanzenzelle."
+        },
+        {
+          "text": "Zellkern und Mitochondrien, ohne Zellwand oder Chloroplasten.",
+          "target": 2,
+          "feedback": "Das Profil passt zur typischen Tierzelle."
+        }
+      ],
+      "title": "Zellprofile einordnen",
+      "categories": [
+        "Bakterienzelle",
+        "Pflanzenzelle",
+        "Tierzelle"
+      ],
+      "conclusion": "Verbinde Struktur, Kompartiment und Aufgabe; ordne Zellen über mehrere Merkmale zu."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Eine Probe zeigt Ribosomen, DNA und Zellmembran. Warum genügt das zur Einordnung noch nicht und welcher weitere Befund hilft?",
+        "hints": [
+          "Welche Strukturen sind beiden Grundtypen gemeinsam?",
+          "Was umgibt einen Zellkern?"
+        ],
+        "model": "Ribosomen, DNA und Membran kommen bei beiden Grundtypen vor. Ein membranumhüllter Zellkern spricht für eine eukaryotische Zelle; die DNA eines Prokaryoten liegt ohne Kernmembran im Nucleoid.",
+        "criteria": [
+          "Gemeinsamkeiten",
+          "Entscheidendes Merkmal",
+          "Prokaryotisches Gegenstück"
+        ]
+      },
+      "2": {
+        "prompt": "Übertrage das Prinzip Oberflächenvergrößerung von einem Wurzelhaar auf ein Mitochondrium und beschreibe den Unterschied der Aufgaben.",
+        "hints": [
+          "Welche Fläche wird jeweils größer?",
+          "Welche Vorgänge profitieren davon?"
+        ],
+        "model": "Das Wurzelhaar vergrößert die Kontaktfläche zum Boden für Wasser- und Mineralstoffaufnahme. Falten der inneren Mitochondrienmembran schaffen mehr Fläche für Atmungskette und ATP-Synthase. Beide vergrößern eine Funktionsfläche bei begrenztem Platz.",
+        "criteria": [
+          "Wurzelhaar erklärt",
+          "Mitochondrium erklärt",
+          "Gemeinsames Prinzip"
+        ]
+      }
+    },
+    "model": {
+      "states": [
+        {
+          "label": "Gemeinsam",
+          "readout": "Alle drei dargestellten Zelltypen besitzen diese Grundelemente.",
+          "nodes": [
+            "Zellgrenze",
+            "Zellplasma",
+            "Ribosomen"
+          ]
+        },
+        {
+          "label": "Bakterium",
+          "readout": "DNA liegt in einem Bereich ohne Kernmembran.",
+          "nodes": [
+            "Zellwand",
+            "Nucleoid",
+            "Ribosomen"
+          ]
+        },
+        {
+          "label": "Pflanze",
+          "readout": "Die Chloroplasten grüner Zellen betreiben Fotosynthese.",
+          "nodes": [
+            "Zellwand",
+            "Zellkern",
+            "Chloroplast"
+          ]
+        },
+        {
+          "label": "Tier",
+          "readout": "Die Zellgrenze hat bei typischen Tierzellen keine Zellwand.",
+          "nodes": [
+            "Zellmembran",
+            "Zellkern",
+            "Mitochondrium"
+          ]
+        }
+      ],
+      "title": "Bauplanvergleich",
+      "prompt": "Vergleiche Kern, Zellwand und spezialisierte Kompartimente."
+    },
+    "intro": "Erkenne Zelltypen anhand der Kombination ihrer Merkmale.",
+    "example": "Ein lichtmikroskopisches Pflanzenpräparat zeigt Zellwände und Chloroplasten. Eine farblose Zelle mit Zellwand kann dagegen etwa eine Pflanzenwurzelzelle sein; prüfe, ob ein Zellkern erkennbar ist.",
+    "takeaway": "Verbinde Struktur, Kompartiment und Aufgabe; ordne Zellen über mehrere Merkmale zu.",
+    "quiz": {
+      "question": "Welcher Befund spricht besonders deutlich für eine eukaryotische Zelle?",
+      "answer": "Ein membranumhüllter Zellkern.",
+      "wrong": [
+        "Eine Zellmembran.",
+        "Ribosomen im Zellinneren."
+      ],
+      "explanation": "Ein begrenztes Kernkompartiment unterscheidet typische eukaryotische von prokaryotischen Zellen."
+    }
+  }
+]
