@@ -114,7 +114,7 @@ export function makeBaseExercise(kind: BasePracticeKind, rng: Rng, level: Level)
         const menge = rng.int(2, 10) * 100;
         const [row] = bestellkostenTabelle(jahresbedarf, bestellkosten, einstand, lagerhaltungssatz, [menge]);
         task.prompt = `Jahresbedarf ${jahresbedarf} Stück, Bestellkosten ${fmt(bestellkosten)} Euro je Bestellung, Einstandspreis ${fmt(einstand)} Euro je Stück, Lagerhaltungssatz ${lagerhaltungssatz} Prozent. Der Betrieb bestellt jeweils ${menge} Stück. Berechne die Bestellkosten, die Lagerhaltungskosten und die Gesamtkosten dieses Jahres.`;
-        task.hint = "Bestellkosten = (Jahresbedarf / Bestellmenge) · Bestellkosten je Bestellung; Lagerkosten = (Bestellmenge / 2) · Einstandspreis · Lagerhaltungssatz.";
+        task.hint = "Bestellkosten = (Jahresbedarf / Bestellmenge) · Bestellkosten je Bestellung; Lagerkosten = (Bestellmenge / 2) · Einstandspreis · (Lagerhaltungssatz / 100).";
         field("Bestellkosten", row.bestellkosten);
         field("Lagerhaltungskosten", row.lagerkosten);
         field("Gesamtkosten", row.gesamt);
@@ -148,7 +148,7 @@ export function makeBaseExercise(kind: BasePracticeKind, rng: Rng, level: Level)
       if (level === 1) {
         const r = lagerkennzahlen(anfang, ende, verbrauch);
         task.prompt = `Der Lagerbestand eines Werkstoffs betrug am Jahresanfang ${fmt(anfang)} Euro und am Jahresende ${fmt(ende)} Euro. Der Jahresverbrauch liegt bei ${fmt(verbrauch)} Euro. Berechne den durchschnittlichen Lagerbestand, die Lagerumschlagshäufigkeit und die durchschnittliche Lagerdauer (360 Tage).`;
-        task.hint = "Durchschnitt = (Anfang + Ende) / 2; Umschlag = Verbrauch / Durchschnitt; Lagerdauer = 360 / Umschlag.";
+        task.hint = "Durchschnitt = (Anfang + Ende) / 2; Umschlag = Verbrauch / Durchschnitt; Lagerdauer = (Durchschnitt · 360) / Verbrauch.";
         field("Durchschnittlicher Lagerbestand", r.durchschnitt);
         field("Lagerumschlagshäufigkeit", r.umschlag, "mal");
         field("Durchschnittliche Lagerdauer", r.lagerdauer, "Tage");
@@ -157,7 +157,7 @@ export function makeBaseExercise(kind: BasePracticeKind, rng: Rng, level: Level)
         const r1 = lagerkennzahlen(anfang, ende, verbrauch),
           r2 = lagerkennzahlen(anfang, ende2, verbrauch);
         task.prompt = `Jahresverbrauch ${fmt(verbrauch)} Euro. Vorher: Anfangsbestand ${fmt(anfang)}, Endbestand ${fmt(ende)} Euro. Nach einer Bestandssenkung: Endbestand ${fmt(ende2)} Euro (Anfang unverändert). Berechne die durchschnittliche Lagerdauer vorher und nachher.`;
-        task.hint = "Je Bestand den Durchschnitt und die Lagerdauer (360 / Umschlag) berechnen.";
+        task.hint = "Je Bestand den Durchschnitt und die Lagerdauer = (Durchschnitt · 360) / Verbrauch berechnen.";
         field("Lagerdauer vorher", r1.lagerdauer, "Tage");
         field("Lagerdauer nachher", r2.lagerdauer, "Tage");
       }
@@ -345,7 +345,7 @@ export function makeBaseExercise(kind: BasePracticeKind, rng: Rng, level: Level)
         const verrechnet = money((basis * satz) / 100);
         const r = kostenabweichung(ist, verrechnet);
         task.prompt = `Ein Gemeinkostenzuschlagssatz von ${satz} Prozent wird auf eine Bezugsgröße von ${fmt(basis)} Euro angewandt. Tatsächlich fallen ${fmt(ist)} Euro Gemeinkosten an. Berechne die verrechneten Sollgemeinkosten und die Abweichung (Ist minus Soll).`;
-        task.hint = "Sollgemeinkosten = Bezugsgröße · Zuschlagssatz; dann Ist − Soll.";
+        task.hint = "Sollgemeinkosten = Bezugsgröße · (Zuschlagssatz / 100); dann Ist − Soll.";
         field("Sollgemeinkosten", verrechnet);
         field("Abweichung", r.abweichung);
       }

@@ -687,10 +687,10 @@ export const LESSONS_BWL_1_2: Lesson[] = [
     "title": "Lagerhaltung analysieren",
     "intro": "Kennzahlen zeigen, ob das Lager zu viel Kapital bindet.",
     "paragraphs": [
-      "Drei Kennzahlen beschreiben die Lagerhaltung. Der durchschnittliche Lagerbestand ist vereinfacht (Anfangsbestand + Endbestand) / 2. Die Lagerumschlagshäufigkeit gibt an, wie oft der Bestand im Jahr verbraucht wird: Jahresverbrauch / durchschnittlicher Lagerbestand. Die durchschnittliche Lagerdauer ist 360 Tage / Lagerumschlagshäufigkeit; sie sagt, wie lange ein Werkstoff im Mittel liegt.",
+      "Drei Kennzahlen beschreiben die Lagerhaltung. Der durchschnittliche Lagerbestand ist vereinfacht (Anfangsbestand + Endbestand) / 2. Die Lagerumschlagshäufigkeit gibt an, wie oft der Bestand im Jahr verbraucht wird: Jahresverbrauch / durchschnittlicher Lagerbestand. Die durchschnittliche Lagerdauer ist (durchschnittlicher Lagerbestand · 360) / Jahresverbrauch (entspricht 360 / ungerundete Umschlagshäufigkeit); sie sagt, wie lange ein Werkstoff im Mittel liegt.",
       "Beispiel: Anfangsbestand 20.000 Euro, Endbestand 10.000 Euro, Jahresverbrauch 60.000 Euro. Durchschnittlicher Bestand = 15.000 Euro, Lagerumschlagshäufigkeit = 60.000 / 15.000 = 4, durchschnittliche Lagerdauer = 360 / 4 = 90 Tage. Eine lange Lagerdauer bindet Kapital und kostet. Maßnahmen zur Verbesserung sind Just-in-Time, kleinere Bestellmengen, ein Abbau von Sicherheitsbeständen oder die Straffung des Sortiments – jeweils abgewogen gegen die Lieferbereitschaft."
     ],
-    "takeaway": "Durchschnittlicher Lagerbestand = (Anfang + Ende) / 2; Lagerumschlagshäufigkeit = Verbrauch / Durchschnitt; durchschnittliche Lagerdauer = 360 / Umschlagshäufigkeit.",
+    "takeaway": "Durchschnittlicher Lagerbestand = (Anfang + Ende) / 2; Lagerumschlagshäufigkeit = Verbrauch / Durchschnitt; durchschnittliche Lagerdauer = (Durchschnitt · 360) / Verbrauch (= 360 / ungerundeter Umschlag).",
     "sourceIds": [
       "lp-bwl"
     ],

@@ -84,6 +84,16 @@ node scripts/build-catalog.mjs <Pfad außerhalb des Repositorys>
 - `build-catalog.mjs`: 229 Zellen im Katalog.
 - Browserprüfung (`dist/index.html` in Headless Chrome): DOM-Audit über alle **124 Seiten** (62 Lektionen × 2 Niveaus) meldet `124 pages checked, 0 issues` (Titel, SVG-Schaubild, Live-SVG-Labor wo vorhanden, Schnellcheck, Fallwerkstatt, Niveau-Aufgaben, kein `NaN`/`undefined`). Hell- und Dunkel-Screenshots für Fluss-, Balken-, Kurven- und Markt-Schaubilder und Live-SVG-Labore (`bw1-funktionsbereiche`, `bw2-bestellmenge`, `bw3-guv`, `bw4-kalkulation`, `vw2-markt`, `vw3-staatseingriffe`, `vw5-verteilungsmessung`) wurden visuell geprüft; Überlappungen in den Balken-Schaubildern, im Andler-Schaubild und im Markt-Labor-Label wurden im zweiten Durchlauf behoben und per v2-Screenshots bestätigt.
 
+## Korrekturen aus den Reviews
+
+Zwei unabhängige Reviews auf Commit `5268c597` haben fachliche Details und Randfälle in den Generatoren benannt; sämtliche Befunde wurden behoben und durch Regressionstests abgesichert:
+
+- **Prozentfaktor bei Sollgemeinkosten und Lagerhaltungssatz:** `bw4-abweichungen` (Text, Merksatz, Schnellcheck, Musterlösung), die Karte `wbos12-bw4-abweichungen-check`, das Schaubild, die Formelsammlung sowie die Hinweise in `abweichung` (L2) und `bestellmenge` (L2) schreiben nun ausdrücklich `Bezugsgröße · (Zuschlagssatz / 100)` bzw. `(Lagerhaltungssatz / 100)`.
+- **Umsatzergebnis vs. Betriebsergebnis (`bw4-erfolg`):** Lektionstext, Merksatz, Rechenbeispiel (Umsatzergebnis 70.000 € bei Normalkosten vs. Betriebsergebnis 66.000 € nach 4.000 € Unterdeckung) und Aufgabe 2 trennen vorkalkuliertes Umsatzergebnis und tatsächliches Betriebsergebnis nun eindeutig.
+- **Lagerdauer ohne Zwischenrundungsfalle (`bw2-lagerkennzahlen`, `lager` L1/L2):** Hinweis, Lektion und Formelsammlung führen ausdrücklich `(Ø Lagerbestand · 360) / Jahresverbrauch` (= `360 / ungerundeter Umschlag`).
+- **Generator-Härtung (200-Seed-Regressionstest):** `verteilung` L2 zieht streng aufsteigende Quintile (`q1 < q2 < q3 < q4 < q5`); `ergebnisverwendung` L2 wählt Dividenden strikt innerhalb des Bilanzgewinns; `mehrstufigdb` L2 garantiert einen positiven DB II für Produkt A; `kostenvorteile` L2 garantiert den komparativen Vorteil von Land A bei Maschinen / Land B bei Stoff und nennt die 50/50-Ausgangsaufteilung ausdrücklich.
+- **Feinschliff & Bidirektionale Lehrplanprüfung:** `vw1-knappheit` Merksatz korrigiert; `bewertungHgb` präzisiert die Begründung im Umlaufvermögen bei `Buchwert < AK`; VWL-Tippfehler und „Mangel (Nachfrageüberhang)“ bereinigt; `bw3-bilanz`-Schaubild auf das Lektionsbeispiel (40 % EK / 60 % Rückstellungen & Verbindlichkeiten) abgestimmt; ungenutzten `bevoelkerungMio = 80`-Default entfernt; `check-curriculum.mjs` prüft jetzt zusätzlich die Rückrichtung (Snapshot → `coverage.json`).
+
 ## Offen
 
 - **Lehrkraftprüfung:** Paket startet auf Version `0.0` (`Lehrkraftprüfung offen`); eine Erhöhung auf `1.0` erfolgt erst nach fachlicher Abnahme durch eine Lehrkraft und ausdrückliche Freigabe durch Thomas.

@@ -250,8 +250,8 @@ export const DIAGRAMS_BASE: Record<string, LessonDiagram> = {
       },
       {
         label: "Ø Lagerdauer",
-        short: "360 Tage / Umschlagshäufigkeit",
-        metric: "Liegezeit je Werkstoff",
+        short: "(Ø Bestand · 360) / Verbrauch",
+        metric: "Liegezeit je Werkstoff (= 360 / ungerundeter Umschlag)",
         detail:
           "Die durchschnittliche Lagerdauer nennt die Liegezeit in Tagen. Durch kürzere Bestellintervalle, Sicherheitsbestandsprüfung oder Just-in-Time lässt sie sich gezielt senken.",
       },
@@ -260,30 +260,30 @@ export const DIAGRAMS_BASE: Record<string, LessonDiagram> = {
 
   /* ---------------------------------------------------------------- BWL 3a */
   "bw3-bilanz": {
-    title: "Bilanz einer Aktiengesellschaft nach § 266 HGB (Bilanzgleichung)",
+    title: "Bilanz einer Aktiengesellschaft nach § 266 HGB (Beispiel: 500.000 €)",
     layout: "bars",
-    weights: [100, 45, 55],
+    weights: [100, 40, 60],
     parts: [
       {
         label: "Aktiva · Mittelverwendung",
-        short: "100 % (AV + UV)",
-        metric: "Grob nach zunehmender Liquidität",
+        short: "500.000 €",
+        metric: "AV 300.000 € + UV 200.000 €",
         detail:
           "Die Aktivseite zeigt, worin das Kapital steckt: Anlagevermögen dient dauerhaft (Maschinen, Gebäude), Umlaufvermögen schlägt sich kurzfristig um (Vorräte, Forderungen, Bank).",
       },
       {
         label: "Passiva · Eigenkapital",
-        short: "45 % (Beispiel)",
+        short: "200.000 € (40 %)",
         metric: "Gez. Kapital, Rücklagen, JÜ",
         detail:
           "Das Eigenkapital stammt von den Aktionären oder aus einbehaltenen Gewinnen. Es haftet gegenüber Gläubigern und steht dem Unternehmen unbefristet zur Verfügung.",
       },
       {
-        label: "Passiva · Fremdkapital",
-        short: "55 % (Beispiel)",
-        metric: "Aktiva = Eigen- + Fremdkapital",
+        label: "Passiva · Rückst. & Verbindl.",
+        short: "300.000 € (60 %)",
+        metric: "Rückst. 50.000 € + Verbindl. 250.000 €",
         detail:
-          "Die Passivseite ist nach zunehmender Fristigkeit gegliedert. Weil jeder Vermögenswert finanziert sein muss, gilt stets exakt: Summe Aktiva = Summe Passiva.",
+          "Die Passivseite ist nach zunehmender Fristigkeit gegliedert. Weil jeder Vermögenswert finanziert sein muss, gilt stets: Aktiva = Eigenkapital + Rückstellungen + Verbindlichkeiten.",
       },
     ],
   },
@@ -437,7 +437,7 @@ export const DIAGRAMS_BASE: Record<string, LessonDiagram> = {
       {
         label: "Normalkosten (Vorkalkulation)",
         short: "20.000 €",
-        metric: "Normalzuschlag · Bezugsgröße",
+        metric: "Bezugsgröße · (Normalzuschlag / 100)",
         detail:
           "Für Angebote rechnet der Betrieb vorab mit Erfahrungswerten (Normalzuschlagssätzen), da die tatsächlichen Kosten der Periode erst am Ende feststehen.",
       },

@@ -139,6 +139,10 @@ export function bewertungHgb(
     if (stichtagswert < buchwertVorStichtag) {
       bilanzansatz = stichtagswert;
       regel = "Strenges Niederstwertprinzip (§ 253 Abs. 4 HGB): im Umlaufvermögen zwingend auf den niedrigeren Marktpreis abwerten.";
+    } else if (buchwertVorStichtag < ak && stichtagswert > buchwertVorStichtag) {
+      bilanzansatz = buchwertVorStichtag;
+      regel =
+        "Im Labor bleibt der bisherige Buchwert unverändert (Wertaufholung wird laut Lehrplan bei Finanzanlagen behandelt; für RHB stehen Durchschnittswertverfahren und strenges Niederstwertprinzip im Fokus).";
     } else {
       bilanzansatz = Math.min(ak, buchwertVorStichtag);
       regel = "Anschaffungskostenprinzip: im Umlaufvermögen gelten die Anschaffungskosten als Obergrenze.";
@@ -414,7 +418,7 @@ export function statischeInvestition(params: {
   const stueckkosten = roundTo(gesamtkosten / menge, 2);
   const erloese = money(stueckpreis * menge);
   const gewinn = money(erloese - gesamtkosten);
-  // Schulstandard Bayern FOS: Rentabilität = (Gewinn + kalk. Zinsen) / Ø gebundenes Kapital × 100
+  // Schulstandard Bayern BOS: Rentabilität = (Gewinn + kalk. Zinsen) / Ø gebundenes Kapital × 100
   const rentabilitaet = roundTo(((gewinn + zinsen) / durchschnittKapital) * 100, 2);
   const rueckfluss = money(gewinn + afa);
   const amortisation = rueckfluss > 0 ? roundTo((anschaffung - restwert) / rueckfluss, 2) : Number.POSITIVE_INFINITY;
@@ -572,16 +576,13 @@ export function bipRealUndWachstum(
   bipNominal: number,
   preisindex: number,
   bipRealVorjahr: number,
-  bevoelkerungMio = 80,
 ) {
-  if (!positive(bipNominal) || !positive(preisindex) || !positive(bipRealVorjahr) || !positive(bevoelkerungMio))
-    throw new Error("BIP, Preisindex, Vorjahreswert und Bevölkerung prüfen.");
+  if (!positive(bipNominal) || !positive(preisindex) || !positive(bipRealVorjahr))
+    throw new Error("BIP, Preisindex und Vorjahreswert prüfen.");
   const bipRealExakt = (bipNominal / preisindex) * 100;
   const bipReal = money(bipRealExakt);
   const wachstumsrate = roundTo(((bipRealExakt - bipRealVorjahr) / bipRealVorjahr) * 100, 2);
-  // bipReal in Mrd. Euro, bevoelkerungMio in Mio. → * 1000 ergibt Euro je Einwohner
-  const bipProKopf = money((bipRealExakt * 1000) / bevoelkerungMio);
-  return { bipReal, wachstumsrate, bipProKopf };
+  return { bipReal, wachstumsrate };
 }
 
 /* ------------------------------------------------------------------ VWL 2 */
@@ -693,7 +694,7 @@ export function preisniveauUndInflation(
   const vpiVorjahr = roundTo(vpiVorjahrExakt, 2);
   const vpiAktuell = roundTo(vpiAktuellExakt, 2);
   const inflationsrate = roundTo(((vpiAktuellExakt - vpiVorjahrExakt) / vpiVorjahrExakt) * 100, 2);
-  // Realzins-Näherung (FOS-Standard: i_real ≈ i_nom − π)
+  // Realzins-Näherung (BOS-Standard: i_real ≈ i_nom − π)
   const realzinsNaeherung = roundTo(nominalzinsProzent - inflationsrate, 2);
   const kaufkraft1000 = money(1000 / (1 + inflationsrate / 100));
   return { vpiVorjahr, vpiAktuell, inflationsrate, realzinsNaeherung, kaufkraft1000 };

@@ -11,7 +11,7 @@ export const LESSONS_VWL_1_3: Lesson[] = [
       "Wirtschaftssubjekte – Haushalte, Unternehmen und der Staat – stehen vor dem Grundproblem der Knappheit: Die Bedürfnisse sind unbegrenzt, die Güter und Mittel begrenzt. Deshalb muss gewählt werden. Das ökonomische Prinzip verlangt entweder, ein gegebenes Ziel mit minimalem Mitteleinsatz zu erreichen (Minimalprinzip), oder mit gegebenen Mitteln den größten Erfolg zu erzielen (Maximalprinzip). Der Homo oeconomicus ist ein Modell des rationalen, nutzenmaximierenden Wirtschaftssubjekts.",
       "Jede Wahl hat Opportunitätskosten: den entgangenen Vorteil der besten nicht gewählten Alternative. Beispiel: Du hast 50 Euro und kannst ein Buch (Nutzen 40) oder ein Spiel (Nutzen 60) kaufen. Wählst du das Buch, sind die Opportunitätskosten 60 – der entgangene Nutzen des Spiels. Eine Kosten-Nutzen-Analyse wägt Vorteile und Kosten ab; das Prinzip der Nachhaltigkeit verlangt, auch ökologische und soziale Folgen einzubeziehen, nicht nur den eigenen kurzfristigen Nutzen."
     ],
-    "takeaway": "Knappheit zwingt zur Wahl; das ökonomische Prinzip fordert Minimal- oder Maximaleinsatz, Opportunitätskosten sind der entgangene beste Vorteil der nicht gewählten Alternative.",
+    "takeaway": "Knappheit zwingt zur Wahl; das ökonomische Prinzip fordert das Minimalprinzip (festes Ziel mit minimalem Einsatz) oder das Maximalprinzip (feste Mittel mit maximalem Ergebnis), Opportunitätskosten sind der entgangene beste Vorteil der nicht gewählten Alternative.",
     "sourceIds": [
       "lp-vwl"
     ],
@@ -501,7 +501,7 @@ export const LESSONS_VWL_1_3: Lesson[] = [
       "Das Marktmodell des vollkommenen Markts unterstellt viele Anbieter und Nachfrager, homogene Güter, keine persönlichen, räumlichen oder zeitlichen Präferenzen, vollkommene Information und freien Marktzutritt. Die Nachfragekurve fällt, die Angebotskurve steigt; ihr Schnittpunkt ist der Gleichgewichtspreis P* mit der Gleichgewichtsmenge Q*. Oberhalb von P* entsteht ein Überschuss (Anbieter konkurrieren, der Preis sinkt), unterhalb ein Mangel (Nachfrager konkurrieren, der Preis steigt).",
       "Beispiel: Nachfrage Qd = 100 − 2·P, Angebot Qs = −20 + 4·P. Gleichsetzen: 100 − 2P = −20 + 4P, also 120 = 6P und P* = 20 Euro; Q* = 100 − 2·20 = 60 Stück. Die Prämissen sind in der Realität selten erfüllt (Information ist unvollkommen, Güter sind heterogen, es gibt Präferenzen); das Modell ist eine Idealisierung, die die Preisbildung dennoch erklärt."
     ],
-    "takeaway": "Im vollkommenen Markt bestimmen fallende Nachfrage und steigendes Angebot den Gleichgewichtspreis P* = (a + c)/(b + d); Überschuss und Mangel treiben den Preis zurück zum Gleichgewicht.",
+    "takeaway": "Im vollkommenen Markt bestimmen fallende Nachfrage (Qd = a − b·P) und steigendes Angebot (Qs = −c + d·P) den Gleichgewichtspreis P* = (a + c)/(b + d); Überschuss und Mangel treiben den Preis zurück zum Gleichgewicht.",
     "sourceIds": [
       "lp-vwl"
     ],
@@ -509,7 +509,7 @@ export const LESSONS_VWL_1_3: Lesson[] = [
       "question": "Was entsteht bei einem Preis oberhalb des Gleichgewichtspreises?",
       "answer": "Ein Angebotsüberschuss",
       "wrong": [
-        "Ein Nachfragemangel",
+        "Ein Mangel (Nachfrageüberhang)",
         "Das Gleichgewicht"
       ],
       "explanation": "Oberhalb des Gleichgewichtspreises übersteigt das Angebot die Nachfrage – ein Überschuss."
@@ -666,7 +666,7 @@ export const LESSONS_VWL_1_3: Lesson[] = [
     "intro": "Viele Anbieter – aber Präferenzen geben Preisspielräume.",
     "paragraphs": [
       "Auf dem unvollkommenen Polypol gibt es viele Anbieter und Nachfrager, aber die Güter sind nicht homogen: Es bestehen persönliche, räumliche und zeitliche Präferenzen. Dadurch besitzt jeder Anbieter ein akquisitorisches Potenzial – einen Stamm Kunden, die ihn bevorzugen – und einen Preisspielraum, innerhalb dessen er den Preis ändern kann, ohne alle Kunden zu verlieren.",
-      "Das Marktmodell wird abgewandelt: Statt einer horizontalen Nachfragekurve (vollkommener Markt) steht jeder Anbieter einer fallenden individuellen Nachfragekurve gegenüber. Er kann den Preisin einem bestimmten Bereich über den Marktpreis heben, ohne dass alle Kunden abwandern – ein monopolistischer Bereich. Beispiel: Die Isarwerk AG verkauft Fahrräder in einem Markt mit vielen Händlern; weil Kunden ihre Nähe und Beratung schätzen, kann sie den Preis leicht über den Wettbewerbspreis heben, ohne alle Käufer zu verlieren."
+      "Das Marktmodell wird abgewandelt: Statt einer horizontalen Nachfragekurve (vollkommener Markt) steht jeder Anbieter einer fallenden individuellen Nachfragekurve gegenüber. Er kann den Preis in einem bestimmten Bereich über den Marktpreis heben, ohne dass alle Kunden abwandern – ein monopolistischer Bereich. Beispiel: Die Isarwerk AG verkauft Fahrräder in einem Markt mit vielen Händlern; weil Kunden ihre Nähe und Beratung schätzen, kann sie den Preis leicht über den Wettbewerbspreis heben, ohne alle Käufer zu verlieren."
     ],
     "takeaway": "Im unvollkommenen Polypol schaffen Präferenzen ein akquisitorisches Potenzial und Preisspielräume; der Anbieter steht einer fallenden individuellen Nachfragekurve gegenüber.",
     "sourceIds": [
@@ -719,7 +719,7 @@ export const LESSONS_VWL_1_3: Lesson[] = [
         "model": "Weil Kunden Präferenzen haben (etwa räumliche Nähe), bleiben sie auch bei einem etwas höheren Preis; der Anbieter hat ein akquisitorisches Potenzial. Eine räumliche Präferenz ist etwa, dass Kunden das nächstgelegene Geschäft bevorzugen und nicht für einen kleinen Preisvorteil weiter fahren.",
         "criteria": [
           "Den Preisspielraum erklären",
-          "Das akquisitoriale Potenzial nennen",
+          "Das akquisitorische Potenzial nennen",
           "Eine Präferenzart nennen"
         ]
       },
@@ -729,7 +729,7 @@ export const LESSONS_VWL_1_3: Lesson[] = [
           "Die Kurven vergleichen",
           "Den monopolistischen Bereich begründen"
         ],
-        "model": "Im vollkommenen Polypol ist die individuelle Nachfragekurve horizontal (der Anbieter kann zum Marktpreis beliebig viel verkaufen, bei höherem Preis nichts). Im unvollkommenen Polypol fällt sie, weil Präferenzen Kunden binden; deshalb kann der Anbieter den Preisin einem bestimmten Bereich heben – das ist sein monopolistischer Bereich.",
+        "model": "Im vollkommenen Polypol ist die individuelle Nachfragekurve horizontal (der Anbieter kann zum Marktpreis beliebig viel verkaufen, bei höherem Preis nichts). Im unvollkommenen Polypol fällt sie, weil Präferenzen Kunden binden; deshalb kann der Anbieter den Preis in einem bestimmten Bereich heben – das ist sein monopolistischer Bereich.",
         "criteria": [
           "Die Kurven vergleichen",
           "Die Präferenzen einbeziehen",
@@ -816,7 +816,7 @@ export const LESSONS_VWL_1_3: Lesson[] = [
           "Die Preisdifferenzierung erklären",
           "Den Zweck nennen"
         ],
-        "model": "Der Monopolist differenziert personell nach Kundengruppen, um die unterschiedliche Zahlungsbereitschaft abzuschöpfen und mehr Absatz zu erzielen. Im vollkommenen Wettbewerb wäre das nicht möglich, weilhomogene Güter zum einheitlichen Marktpreis gehandelt werden und Kunden sonst zum billigeren Anbieter wechseln.",
+        "model": "Der Monopolist differenziert personell nach Kundengruppen, um die unterschiedliche Zahlungsbereitschaft abzuschöpfen und mehr Absatz zu erzielen. Im vollkommenen Wettbewerb wäre das nicht möglich, weil homogene Güter zum einheitlichen Marktpreis gehandelt werden und Kunden sonst zum billigeren Anbieter wechseln.",
         "criteria": [
           "Die Preisdifferenzierung erklären",
           "Den Zweck der Abschöpfung nennen",
@@ -841,7 +841,7 @@ export const LESSONS_VWL_1_3: Lesson[] = [
     ],
     "quiz": {
       "question": "Was erzeugt ein Höchstpreis unter dem Gleichgewichtspreis?",
-      "answer": "Einen Nachfragemangel",
+      "answer": "Einen Mangel (Nachfrageüberhang)",
       "wrong": [
         "Einen Angebotsüberschuss",
         "Das Gleichgewicht"

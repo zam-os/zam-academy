@@ -77,4 +77,47 @@ describe("generated tasks", () => {
     skipAttempt(recovered, next);
     expect(recovered.serial[next.key]).toBe(2);
   });
+  it("keeps generator hints, quintile order, dividend cap, DB II sign and Ricardo advantage exact across 200 seeds", () => {
+    for (let seed = 1; seed <= 200; seed++) {
+      const lager1 = makeExercise("lager", createRng(seed), 1);
+      expect(lager1.hint).toContain("(Durchschnitt · 360) / Verbrauch");
+      const bestell2 = makeExercise("bestellmenge", createRng(seed), 2);
+      expect(bestell2.hint).toContain("(Lagerhaltungssatz / 100)");
+      const abw2 = makeExercise("abweichung", createRng(seed), 2);
+      expect(abw2.hint).toContain("(Zuschlagssatz / 100)");
+
+      const vert2 = makeExercise("verteilung", createRng(seed), 2);
+      const qMatch = vert2.prompt.match(/(\d+) Prozent, (\d+) Prozent, (\d+) Prozent, (\d+) Prozent und (\d+) Prozent/);
+      expect(qMatch).not.toBeNull();
+      if (qMatch) {
+        const qs = qMatch.slice(1).map(Number);
+        expect(qs.reduce((a, b) => a + b, 0)).toBe(100);
+        for (let i = 1; i < qs.length; i++) expect(qs[i]).toBeGreaterThan(qs[i - 1]);
+        expect(vert2.fields[0].answer).toBe(qs[0] + qs[1] + qs[2]);
+      }
+
+      const erg2 = makeExercise("ergebnisverwendung", createRng(seed), 2);
+      expect(erg2.fields[0].answer).toBeGreaterThanOrEqual(0);
+      expect(erg2.solution).toContain("Gewinnvortrag neu");
+
+      const mdb2 = makeExercise("mehrstufigdb", createRng(seed), 2);
+      expect(mdb2.fields[0].answer).toBeLessThan(0);
+      const aMatch = mdb2.prompt.match(/Produkt A erzielt bei (\d+) Stück \(p = ([\d.,]+) Euro, kv = ([\d.,]+) Euro\) und ([\d.,]+) Euro/);
+      expect(aMatch).not.toBeNull();
+      if (aMatch) {
+        const parseDe = (s: string) => Number(s.replace(/\./g, "").replace(",", "."));
+        const db2A = Number(aMatch[1]) * (parseDe(aMatch[2]) - parseDe(aMatch[3])) - parseDe(aMatch[4]);
+        expect(db2A).toBeGreaterThan(0);
+      }
+
+      const ric2 = makeExercise("kostenvorteile", createRng(seed), 2);
+      expect(ric2.prompt).toContain("je die Hälfte");
+      const nums = ric2.prompt.match(/Land A \((\d+) Std\. Maschine, (\d+) Std\. Stoff\), Land B \((\d+) Std\. Maschine, (\d+) Std\. Stoff\)/);
+      expect(nums).not.toBeNull();
+      if (nums) {
+        const [a1, a2, b1, b2] = nums.slice(1).map(Number);
+        expect(b2 / b1).toBeLessThan(a2 / a1);
+      }
+    }
+  });
 });

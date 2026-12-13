@@ -355,21 +355,21 @@ export const LESSONS_BWL_4: Lesson[] = [
     "title": "Vorkalkulation und Istkosten",
     "intro": "Abweichungen zeigen, wo die Planung nicht eingehalten wurde.",
     "paragraphs": [
-      "Mit gegebenen Gemeinkostenzuschlagssätzen werden die Gemeinkosten der Vorkalkulation (Sollgemeinkosten) ermittelt: verrechnete Gemeinkosten = Bezugsgröße · Zuschlagssatz. Nach der Periode werden sie mit den tatsächlich angefallenen Istgemeinkosten verglichen. Die Abweichung (Ist minus Soll) zeigt, ob mehr oder weniger verbraucht wurde als geplant.",
-      "Beispiel: Ein Fertigungsgemeinkostenzuschlag von 20 Prozent auf Fertigungseinzelkosten von 100.000 Euro ergibt Sollgemeinkosten von 20.000 Euro. Fallen tatsächlich 22.000 Euro an, beträgt die Abweichung +2.000 Euro (+10 Prozent). Solche Abweichungen werden analysiert: Eine Verbrauchsabweichung entsteht durch Mehrverbrauch bei gleicher Beschäftigung, eine Beschäftigungsabweichung durch abweichende Auslastung. Die Analyse mit Normalkosten macht die Ursachen sichtbar und steuert gegen."
+      "Mit gegebenen Gemeinkostenzuschlagssätzen werden die Gemeinkosten der Vorkalkulation (Sollgemeinkosten) ermittelt: verrechnete Gemeinkosten = Bezugsgröße · (Zuschlagssatz / 100). Nach der Periode werden sie mit den tatsächlich angefallenen Istgemeinkosten verglichen. Die Abweichung (Ist minus Soll) zeigt, ob mehr oder weniger verbraucht wurde als geplant.",
+      "Beispiel: Ein Fertigungsgemeinkostenzuschlag von 20 Prozent auf Fertigungseinzelkosten von 100.000 Euro ergibt Sollgemeinkosten von 100.000 · (20 / 100) = 20.000 Euro. Fallen tatsächlich 22.000 Euro an, beträgt die Abweichung +2.000 Euro (+10 Prozent). Solche Abweichungen werden analysiert: Eine Verbrauchsabweichung entsteht durch Mehrverbrauch bei gleicher Beschäftigung, eine Beschäftigungsabweichung durch abweichende Auslastung. Die Analyse mit Normalkosten macht die Ursachen sichtbar und steuert gegen."
     ],
-    "takeaway": "Sollgemeinkosten = Bezugsgröße · Zuschlagssatz; die Abweichung Ist minus Soll (in Euro und Prozent) wird auf Verbrauchs- und Beschäftigungsursachen analysiert.",
+    "takeaway": "Sollgemeinkosten = Bezugsgröße · (Zuschlagssatz in % / 100); die Abweichung Ist minus Soll (in Euro und Prozent) wird auf Verbrauchs- und Beschäftigungsursachen analysiert.",
     "sourceIds": [
       "lp-bwl"
     ],
     "quiz": {
       "question": "Wie entstehen die Sollgemeinkosten der Vorkalkulation?",
-      "answer": "Bezugsgröße mal Zuschlagssatz",
+      "answer": "Bezugsgröße mal (Zuschlagssatz / 100)",
       "wrong": [
-        "Istkosten mal Zuschlagssatz",
+        "Istkosten mal (Zuschlagssatz / 100)",
         "Gemeinkosten geteilt durch Bezugsgröße"
       ],
-      "explanation": "Die verrechneten Sollgemeinkosten sind Bezugsgröße · Zuschlagssatz; die Istkosten werden erst später verglichen."
+      "explanation": "Die verrechneten Sollgemeinkosten sind Bezugsgröße · (Zuschlagssatz in % / 100); die Istkosten werden erst später verglichen."
     },
     "workshop": {
       "kind": "classify",
@@ -405,7 +405,7 @@ export const LESSONS_BWL_4: Lesson[] = [
           "Die Sollgemeinkosten berechnen",
           "Die Abweichung berechnen"
         ],
-        "model": "Sollgemeinkosten = 80.000 · 0,25 = 20.000 Euro; Abweichung = 23.000 − 20.000 = +3.000 Euro, in Prozent 3.000/20.000 · 100 = +15 Prozent. Es wurde mehr verbraucht als verrechnet.",
+        "model": "Sollgemeinkosten = 80.000 · (25 / 100) = 20.000 Euro; Abweichung = 23.000 − 20.000 = +3.000 Euro, in Prozent 3.000/20.000 · 100 = +15 Prozent. Es wurde mehr verbraucht als verrechnet.",
         "criteria": [
           "Die Sollgemeinkosten berechnen",
           "Die Abweichung in Euro berechnen",
@@ -435,10 +435,10 @@ export const LESSONS_BWL_4: Lesson[] = [
     "title": "Kostenträgerzeitrechnung",
     "intro": "Die kurzfristige Erfolgsrechnung zeigt den Periodenerfolg.",
     "paragraphs": [
-      "Die Kostenträgerzeitrechnung (kurzfristige Erfolgsrechnung) ermittelt den Erfolg einer Periode für das ganze Unternehmen oder einzelne Kostenträger. Die Gesamtleistung besteht aus den Umsatzerlösen zuzüglich Bestandsveränderungen an unfertigen und fertigen Erzeugnissen und aktivierten Eigenleistungen. Davon werden die Gesamtkosten abgezogen; das ergibt das Betriebsergebnis (Umsatzergebnis).",
-      "Man rechnet vorkalkuliert mit Normalkosten und tatsächlich mit Istkosten; die Differenz zeigt die Abweichung. Beispiel: Umsatzerlöse 500.000 Euro plus Bestandsveränderung 20.000 Euro ergeben eine Gesamtleistung von 520.000 Euro; minus Gesamtkosten 450.000 Euro beträgt das Betriebsergebnis 70.000 Euro. Bestandsmehrungen erhöhen die Leistung, Bestandsminderungen mindern sie, weil produzierte, aber nicht verkaufte Erzeugnisse im Lager bleiben."
+      "Die Kostenträgerzeitrechnung (kurzfristige Erfolgsrechnung) ermittelt den Erfolg einer Periode für das ganze Unternehmen oder einzelne Kostenträger. Die Gesamtleistung besteht aus den Umsatzerlösen zuzüglich Bestandsveränderungen an unfertigen und fertigen Erzeugnissen und aktivierten Eigenleistungen. Zieht man davon die vorkalkulierten Normalkosten ab, erhält man das Umsatzergebnis (vorkalkulierter Erfolg); erst nach Korrektur um Kostenüber- und -unterdeckungen (also mit den tatsächlichen Istkosten) entsteht das tatsächliche Betriebsergebnis.",
+      "Beispiel: Umsatzerlöse 500.000 Euro plus Bestandsmehrung 20.000 Euro ergeben eine Gesamtleistung von 520.000 Euro. Mit Normalkosten von 450.000 Euro beträgt das vorkalkulierte Umsatzergebnis 70.000 Euro. Fallen tatsächlich 454.000 Euro Istkosten an (Kostenunterdeckung 4.000 Euro), sinkt das tatsächliche Betriebsergebnis auf 70.000 − 4.000 = 66.000 Euro (bei einer Kostenüberdeckung läge es entsprechend über dem Umsatzergebnis). Bestandsmehrungen erhöhen die Leistung, Bestandsminderungen mindern sie."
     ],
-    "takeaway": "Gesamtleistung = Umsatzerlöse + Bestandsveränderungen + aktivierte Eigenleistungen; Gesamtleistung − Gesamtkosten = Betriebsergebnis, vorkalkuliert und tatsächlich vergleichbar.",
+    "takeaway": "Gesamtleistung − Normalkosten = Umsatzergebnis (vorkalkuliert); Umsatzergebnis + Überdeckungen − Unterdeckungen = tatsächliches Betriebsergebnis (Gesamtleistung − Istkosten).",
     "sourceIds": [
       "lp-bwl"
     ],
@@ -493,12 +493,12 @@ export const LESSONS_BWL_4: Lesson[] = [
         ]
       },
       "2": {
-        "prompt": "Die Gesamtleistung betrage 430.000 Euro. Mit Normalkosten von 380.000 Euro und Istkosten von 395.000 Euro: berechne das vorkalkulierte und das tatsächliche Betriebsergebnis und deute die Differenz.",
+        "prompt": "Die Gesamtleistung betrage 430.000 Euro. Mit Normalkosten von 380.000 Euro und Istkosten von 395.000 Euro: berechne das vorkalkulierte Umsatzergebnis und das tatsächliche Betriebsergebnis und deute die Differenz.",
         "hints": [
-          "Beide Ergebnisse berechnen",
-          "Die Differenz deuten"
+          "Umsatzergebnis (Normalkosten) und Betriebsergebnis (Istkosten) berechnen",
+          "Die Kostenabweichung deuten"
         ],
-        "model": "Vorkalkuliert: 430.000 − 380.000 = 50.000 Euro; tatsächlich: 430.000 − 395.000 = 35.000 Euro; Differenz −15.000 Euro. Die Istkosten lagen über den Normalkosten, der tatsächliche Erfolg ist geringer – eine ungünstige Abweichung, die analysiert werden muss.",
+        "model": "Vorkalkuliertes Umsatzergebnis: 430.000 − 380.000 = 50.000 Euro; tatsächliches Betriebsergebnis: 430.000 − 395.000 = 35.000 Euro (Differenz −15.000 Euro Kostenunterdeckung). Die Istkosten lagen über den Normalkosten, der tatsächliche Erfolg ist geringer als vorkalkuliert – eine ungünstige Abweichung, die analysiert werden muss.",
         "criteria": [
           "Beide Ergebnisse berechnen",
           "Die Differenz berechnen",

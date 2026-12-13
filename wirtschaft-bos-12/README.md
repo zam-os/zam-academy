@@ -9,7 +9,7 @@ Insgesamt umfasst das Paket **62 Lektionen** in **14 Lernbereichen**, **62 inter
 
 ## Inhalt im Überblick
 
-| Fach | Lernbereich | Stunden | Lektionen |
+| Fach | Lernbereich (Kurztitel) | Stunden | Lektionen |
 | --- | --- | ---: | ---: |
 | BWL | 1 Unternehmen und Ziele | 10 | 4 |
 | BWL | 2 Material beschaffen | 18 | 5 |

@@ -69,7 +69,7 @@ export const LAB_GOALS: Record<LabKind, [LabGoal, LabGoal, LabGoal]> = {
     { id: "skonto-sparen", label: "Erhöhe den Skonto-Abzug auf mindestens 2.500 Euro." },
   ],
   bewertung: [
-    { id: "aufholung", label: "Löse bei Finanzanlagen eine Wertaufholung bis auf die AK (80.000 Euro) aus." },
+    { id: "aufholung", label: "Löse bei Finanzanlagen eine Wertaufholung bis auf die Anschaffungskosten aus." },
     { id: "abwertung-uv", label: "Prüfe das strenge Niederstwertprinzip im Umlaufvermögen mit einer Abwertung." },
     { id: "voruebergehend-av", label: "Zeige beim abnutzbaren AV das Abschreibungsverbot bei vorübergehender Wertminderung." },
   ],

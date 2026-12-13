@@ -132,7 +132,11 @@ export function makeExercise(kind: PracticeKind, rng: Rng, level: Level): Exerci
         dividendeJeAktie: 0,
         aktienAnzahl: aktien,
       });
-      const divJeAktie = Math.max(0.5, Math.floor((rBase.bilanzgewinn / aktien) * 2) / 2 - 0.5);
+      const maxDivJeAktie = rBase.bilanzgewinn / aktien;
+      const divJeAktie =
+        maxDivJeAktie >= 1
+          ? Math.floor(maxDivJeAktie * 2) / 2 - 0.5
+          : Math.max(0.05, Math.floor(maxDivJeAktie * 20) / 20 - 0.05);
       const r = ergebnisverwendungAG({
         jahresueberschuss: jue,
         verlustvortrag: 0,
@@ -344,7 +348,8 @@ export function makeExercise(kind: PracticeKind, rng: Rng, level: Level): Exerci
       const m1 = rng.int(6, 14) * 100;
       const p1 = rng.int(60, 95);
       const kv1 = p1 - rng.int(20, 35);
-      const f1 = rng.int(8, 16) * 1000;
+      const db1A = m1 * (p1 - kv1);
+      const f1 = Math.min(rng.int(8, 16) * 1000, Math.max(2000, db1A - 4000));
       const m2 = rng.int(4, 10) * 100;
       const p2 = rng.int(45, 70);
       const kv2 = p2 - rng.int(10, 20);
@@ -548,10 +553,10 @@ export function makeExercise(kind: PracticeKind, rng: Rng, level: Level): Exerci
           solution: `${hint} Volkseinkommen = ${fmt(r.volkseinkommen)} Mrd. Euro; Lohnquote = ${fmt(r.lohnquote)} Prozent (Gewinnquote = ${fmt(r.gewinnquote)} Prozent).`,
         };
       }
-      const q1 = rng.int(4, 10);
-      const q2 = q1 + rng.int(4, 8);
-      const q3 = q2 + rng.int(5, 8);
-      const q4 = q3 + rng.int(6, 10);
+      const q1 = rng.int(5, 8);
+      const q2 = q1 + rng.int(3, 5);
+      const q3 = q2 + rng.int(3, 5);
+      const q4 = q3 + rng.int(3, 5);
       const q5 = 100 - (q1 + q2 + q3 + q4);
       const r = lorenzUndGini([q1, q2, q3, q4, q5]);
       const hint = "Kumulierte Einkommensanteile je 20-Prozent-Quintil bilden, Trapezfläche unter der Lorenz-Kurve berechnen und Gini = 1 − 2 · Fläche bestimmen.";
@@ -665,10 +670,10 @@ export function makeExercise(kind: PracticeKind, rng: Rng, level: Level): Exerci
     }
 
     case "kostenvorteile": {
-      const a1 = rng.int(2, 5);
-      const a2 = rng.int(4, 8);
+      const a1 = rng.int(2, 4);
+      const a2 = a1 + rng.int(2, 4);
       const b1 = a1 + rng.int(3, 6);
-      const b2 = a2 + rng.int(1, 3);
+      const b2 = a2 + rng.int(0, 2);
       const r = kostenvorteileRicardo(a1, a2, b1, b2);
       if (level === 1) {
         const hint = "Opportunitätskosten für 1 Einheit Gut 1 = Arbeitszeit Gut 1 / Arbeitszeit Gut 2 (Verzicht auf Einheiten von Gut 2).";
@@ -687,13 +692,13 @@ export function makeExercise(kind: PracticeKind, rng: Rng, level: Level): Exerci
       const vollA = roundTo(stunden / a1, 2);
       const hint = "Opportunitätskosten für 1 Einheit Stoff = Arbeitszeit Stoff / Arbeitszeit Maschine; bei voller Spezialisierung auf Maschinen produziert Land A (Gesamtzeit / Stunden je Maschine).";
       return {
-        prompt: `Arbeitsaufwand je Stück: Land A (${a1} Std. Maschine, ${a2} Std. Stoff), Land B (${b1} Std. Maschine, ${b2} Std. Stoff). Jedes Land verfügt über ${stunden} Arbeitsstunden. Berechne die Opportunitätskosten eines Ballens Stoff in Land B (in Maschinen) sowie die Maschinenmenge von Land A bei vollständiger Spezialisierung auf Maschinen.`,
+        prompt: `Arbeitsaufwand je Stück: Land A (${a1} Std. Maschine, ${a2} Std. Stoff), Land B (${b1} Std. Maschine, ${b2} Std. Stoff). Jedes Land verfügt über ${stunden} Arbeitsstunden (ohne Spezialisierung je die Hälfte für beide Güter). Berechne die Opportunitätskosten eines Ballens Stoff in Land B (in Maschinen) sowie die Maschinenmenge von Land A bei vollständiger Spezialisierung auf Maschinen.`,
         hint,
         fields: [
           { label: "Opportunitätskosten Stoff (Land B)", answer: r.oppBGut2, unit: "Einheiten" },
           { label: "Maschinen Land A (spezialisiert)", answer: vollA, unit: "Stück" },
         ],
-        solution: `${hint} Land B verzichtet je Ballen Stoff auf ${b2}/${b1} = ${fmt(r.oppBGut2)} Maschinen (weniger als Land A mit ${fmt(r.oppAGut2)}); Land A fertigt voll spezialisiert ${fmt(vollA)} statt ${fmt(vorA)} Maschinen.`,
+        solution: `${hint} Land B verzichtet je Ballen Stoff auf ${b2}/${b1} = ${fmt(r.oppBGut2)} Maschinen (weniger als Land A mit ${fmt(r.oppAGut2)}); Land A fertigt voll spezialisiert ${fmt(vollA)} statt ${fmt(vorA)} Maschinen (bei halber Arbeitszeit).`,
       };
     }
 

@@ -56,7 +56,7 @@ export const FORMULA_GROUPS: FormulaGroup[] = [
         formulas: [
           "Ø Lagerbestand = (Anfangsbestand + Endbestand) / 2",
           "Lagerumschlag = Jahresverbrauch / Ø Lagerbestand",
-          "Ø Lagerdauer = 360 / Lagerumschlag",
+          "Ø Lagerdauer = (Ø Lagerbestand · 360) / Jahresverbrauch (= 360 / ungerundeter Umschlag)",
         ],
         note: "Höherer Umschlag und kürzere Lagerdauer senken die Kapitalbindung.",
       },
@@ -120,6 +120,7 @@ export const FORMULA_GROUPS: FormulaGroup[] = [
       {
         term: "Kostenabweichung & Angebotskalkulation",
         formulas: [
+          "Sollgemeinkosten = Bezugsgröße · (Zuschlagssatz / 100)",
           "Abweichung = Istgemeinkosten − Normalgemeinkosten",
           "Zielpreis = Barverkaufspreis · 100 / (100 − Skonto)",
           "Listenverkaufspreis = Zielpreis · 100 / (100 − Rabatt)",

@@ -1933,15 +1933,15 @@
           "tier": "tier1_fast",
           "bloom_level": 2,
           "question": "Wie entstehen die Sollgemeinkosten der Vorkalkulation?",
-          "concept": "Bezugsgröße mal Zuschlagssatz",
+          "concept": "Bezugsgröße mal (Zuschlagssatz / 100)",
           "source_link": "https://academy.zam-os.org/wirtschaft-bos-12/#lesson=bw4-abweichungen",
           "materiality": "material",
-          "sample_solution": "Die verrechneten Sollgemeinkosten sind Bezugsgröße · Zuschlagssatz; die Istkosten werden erst später verglichen.",
+          "sample_solution": "Die verrechneten Sollgemeinkosten sind Bezugsgröße · (Zuschlagssatz in % / 100); die Istkosten werden erst später verglichen.",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Bezugsgröße mal Zuschlagssatz",
-              "Istkosten mal Zuschlagssatz"
+              "Bezugsgröße mal (Zuschlagssatz / 100)",
+              "Istkosten mal (Zuschlagssatz / 100)"
             ],
             "correct_index": 0
           }
@@ -4543,7 +4543,7 @@
             "type": "binary_choice",
             "options": [
               "Ein Angebotsüberschuss",
-              "Ein Nachfragemangel"
+              "Ein Mangel (Nachfrageüberhang)"
             ],
             "correct_index": 0
           }
@@ -4927,14 +4927,14 @@
           "tier": "tier1_fast",
           "bloom_level": 2,
           "question": "Was erzeugt ein Höchstpreis unter dem Gleichgewichtspreis?",
-          "concept": "Einen Nachfragemangel",
+          "concept": "Einen Mangel (Nachfrageüberhang)",
           "source_link": "https://academy.zam-os.org/wirtschaft-bos-12/#lesson=vw3-staatseingriffe",
           "materiality": "material",
           "sample_solution": "Ein Höchstpreis unter P* lässt die Nachfrage das Angebot übersteigen – es entsteht ein Mangel.",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Einen Nachfragemangel",
+              "Einen Mangel (Nachfrageüberhang)",
               "Einen Angebotsüberschuss"
             ],
             "correct_index": 0
