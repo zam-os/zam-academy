@@ -30,7 +30,7 @@ export const computergeschichte = topic({
   example:
     "<p>Intel 4004 (1971): 2 300 Transistoren. Nach Moores Regel verdoppelt sich die Zahl alle zwei Jahre, nach 18 Jahren also 9-mal: 2 300 · 2<sup>9</sup> = 1 177 600. Tatsächlich hatte der Intel 486 von 1989 rund 1,2 Millionen Transistoren.</p>",
   rule:
-    "Rechnergenerationen: Röhre, Transistor, integrierter Schaltkreis, Mikroprozessor. Moores Regel: Verdopplung der Transistoren je Chip etwa alle zwei Jahren, also N = N₀ · 2<sup>t : 2</sup> mit t in Jahren.",
+    "Rechnergenerationen: Röhre, Transistor, integrierter Schaltkreis, Mikroprozessor. Moores Regel: Verdopplung der Transistoren je Chip etwa alle zwei Jahre, also N = N₀ · 2<sup>t : 2</sup> mit t in Jahren.",
   terms: [
     ["Z3 (1941)", "Konrad Zuses programmgesteuerter Digitalrechner mit Relais im Dualsystem."],
     ["Moore'sches Gesetz", "Transistorzahl je Chip verdoppelt sich etwa alle zwei Jahre."],
@@ -281,16 +281,16 @@ export const protokolle = topic({
   workshop: "Werkstatt: Feste IP-Adresse für den Drucker",
   paragraphs: [
     "Ein <strong>Protokoll</strong> legt Regeln für die Kommunikation fest. Das Internet nutzt das <strong>TCP/IP-Modell</strong> mit vier Schichten: Anwendungsschicht (z. B. <strong>HTTP/HTTPS</strong> für Webseiten, <strong>SMTP</strong> und <strong>IMAP</strong> für E-Mail, <strong>DNS</strong> für Namen, <strong>DHCP</strong> für die automatische Adressvergabe), Transportschicht (<strong>TCP</strong> zuverlässig mit Bestätigung, <strong>UDP</strong> schnell ohne Bestätigung), Internetschicht (<strong>IP</strong>, Adressierung und Weiterleitung) und Netzzugangsschicht (Ethernet, WLAN).",
-    "Eine <strong>IPv4-Adresse</strong> hat 32 Bit, geschrieben als vier Zahlen von 0 bis 255, z. B. <code>192.168.10.23</code>. Die <strong>Subnetzmaske</strong> trennt Netzteil und Hostteil: Bei <code>/24</code> (<code>255.255.255.0</code>) bilden die ersten drei Zahlen das Netz, die letzte das Gerät. Geräte im selben Netz erreichen sich direkt, andere Netze nur über einen Router (Gateway). Im /24-Netz sind 2<sup>8</sup> − 2 = 254 Geräteadressen möglich, weil die Netzadresse (.0) und die Broadcast-Adresse (.255) wegfallen. IPv6 nutzt 128 Bit.",
+    "Eine <strong>IPv4-Adresse</strong> hat 32 Bit, geschrieben als vier Zahlen von 0 bis 255, z. B. <code>192.168.10.23</code>. Die <strong>Subnetzmaske</strong> trennt Netzanteil und Hostanteil: Bei <code>/24</code> (<code>255.255.255.0</code>) bilden die ersten drei Zahlen das Netz, die letzte das Gerät. Geräte im selben Netz erreichen sich direkt, andere Netze nur über einen Router (Gateway). Im /24-Netz sind 2<sup>8</sup> − 2 = 254 Geräteadressen möglich, weil die Netzadresse (.0) und die Broadcast-Adresse (.255) wegfallen. IPv6 nutzt 128 Bit.",
     "Clients bekommen ihre Adresse meist automatisch per DHCP aus einem Bereich. Server, Drucker und Router erhalten eine <strong>statische IP</strong>, damit sie immer unter derselben Adresse erreichbar sind; sie muss im richtigen Netz, eindeutig und außerhalb des DHCP-Bereichs liegen. DNS übersetzt Namen wie <code>www.example.org</code> in IP-Adressen.",
   ],
   example:
     "<p>Netz <code>192.168.10.0/24</code>, Router <code>.1</code>, DHCP-Bereich <code>.100</code> bis <code>.199</code>. Der Drucker bekommt <code>192.168.10.50</code>: gleiches Netz, kein anderes Gerät, nicht im DHCP-Bereich. Mit <code>192.168.20.50/24</code> läge er in einem anderen Netz und wäre ohne Router nicht erreichbar.</p>",
   rule:
-    "Protokolle regeln die Kommunikation in Schichten. Geräte im selben Netz haben denselben Netzteil der IP-Adresse; ein /p-Netz bietet 2<sup>32 − p</sup> − 2 Geräteadressen. Statische Adressen liegen im Netz, sind eindeutig und außerhalb des DHCP-Bereichs.",
+    "Protokolle regeln die Kommunikation in Schichten. Geräte im selben Netz haben denselben Netzanteil der IP-Adresse; ein /p-Netz bietet 2<sup>32 − p</sup> − 2 Geräteadressen. Statische Adressen liegen im Netz, sind eindeutig und außerhalb des DHCP-Bereichs.",
   terms: [
     ["DHCP und DNS", "DHCP vergibt Adressen automatisch, DNS übersetzt Namen in IP-Adressen."],
-    ["Subnetzmaske", "trennt Netzteil und Hostteil, z. B. /24 = 255.255.255.0."],
+    ["Subnetzmaske", "trennt Netzanteil und Hostanteil, z. B. /24 = 255.255.255.0."],
     ["TCP und UDP", "TCP: zuverlässig mit Bestätigung; UDP: schnell ohne Bestätigung."],
   ],
   quiz: [
@@ -331,7 +331,7 @@ export const protokolle = topic({
     ["Warum bekommt ein Netzwerkdrucker eine statische IP-Adresse?", "damit er immer unter derselben Adresse erreichbar ist", "damit er schneller druckt", "weil Drucker DHCP verbieten", "Rechner finden den Drucker sonst nach einer neuen Vergabe nicht mehr.", "Was passiert, wenn sich die Adresse ändert?"],
   ],
   transfer: [
-    ["Ein PC hat 192.168.10.70/24, ein Drucker 192.168.11.70/24. Warum druckt der PC nicht direkt?", "Die Geräte liegen in verschiedenen Netzen.", "Der Drucker braucht IPv6.", "Die Hostteile sind gleich.", "Bei /24 muss die dritte Zahl übereinstimmen.", "Vergleiche den Netzteil."],
+    ["Ein PC hat 192.168.10.70/24, ein Drucker 192.168.11.70/24. Warum druckt der PC nicht direkt?", "Die Geräte liegen in verschiedenen Netzen.", "Der Drucker braucht IPv6.", "Die Hostteile sind gleich.", "Bei /24 muss die dritte Zahl übereinstimmen.", "Vergleiche den Netzanteil."],
     ["Webseiten laufen über IP-Adressen, aber nicht über Namen. Welcher Dienst ist vermutlich gestört?", "DNS", "DHCP", "TCP", "Ohne DNS werden Namen nicht in Adressen übersetzt.", "Was übersetzt Namen?"],
     ["Bei einem Videoanruf ist es besser, ein verlorenes Bild zu überspringen als es neu zu senden. Welches Transportprotokoll passt?", "UDP", "TCP", "SMTP", "UDP verzichtet auf Wiederholungen und Bestätigungen; das spart Zeit.", "Zuverlässig oder schnell?"],
     ["Ein Admin gibt einem Server die Adresse 192.168.10.150, der DHCP-Bereich ist .100 bis .199. Was kann passieren?", "Der DHCP-Server vergibt dieselbe Adresse an einen Client: Adresskonflikt.", "Nichts, statische Adressen haben Vorrang im ganzen Netz.", "Der Server wird schneller.", "Statische Adressen gehören außerhalb des DHCP-Bereichs.", "Wer vergibt Adressen aus diesem Bereich?"],

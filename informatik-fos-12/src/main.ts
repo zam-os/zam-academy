@@ -259,7 +259,7 @@ class InformatikApp {
           <div class="hero-copy">
             <h2>Informatik 12 an der Fachoberschule</h2>
             <p>Entwirf Datenbanken und frage sie mit SQL ab, programmiere mit Verzweigungen, Schleifen und Klassen, plane Netze, simuliere Modelle und bearbeite Geschäftsfälle in einer ERP-Software.</p>
-            <p class="muted">Der Lehrplan ist in Module geteilt: Wähle deine Ausbildungsrichtung. Pflichtmodule sind markiert; welche Wahlmodule ihr belegt, legt eure Schule fest (zusammen 56 Stunden im Jahr).</p>
+            <p class="muted">Der Lehrplan ist in Module geteilt: Wähle deine Ausbildungsrichtung. Pflichtmodule sind markiert; welche Wahlmodule deine Klasse belegt, legt deine Schule fest (zusammen 56 Stunden im Jahr).</p>
             <div class="hero-row">
               <label class="track-pill">Ausbildungsrichtung
                 <select id="path-select" class="lesson-select">

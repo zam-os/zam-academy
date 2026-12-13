@@ -345,7 +345,7 @@ export const schleifen = topic({
       const faktor = rng.pick([1.5, 2]);
       const n = durchlaeufe(p, faktor);
       return {
-        prompt: `Ein Sparplan: <code>kapital = 1000</code>, <code>jahre = 0</code>, <code>while kapital &lt; ${fmt(1000 * faktor, 0)}: kapital = kapital * ${fmt(1 + p / 100, 2)}; jahre = jahre + 1</code>. Welchen Wert gibt <code>print(jahre)</code> aus?`,
+        prompt: `Ein Sparplan: <code>kapital = 1000</code>, <code>jahre = 0</code>, <code>while kapital &lt; ${1000 * faktor}: kapital = kapital * ${(1 + p / 100).toFixed(2)}; jahre = jahre + 1</code>. Welchen Wert gibt <code>print(jahre)</code> aus?`,
         given: [],
         fields: [numberField("jahre =", n, "", 0, [{ value: n - 1, hint: `Nach ${n - 1} Jahren ist das Kapital noch unter dem Ziel; es folgt ein weiterer Durchlauf.` }])],
         steps: [`Nach ${n - 1} Jahren: ${fmt(kapital(p, n - 1), 2)} € &lt; ${fmt(1000 * faktor, 0)} €`, `Nach ${n} Jahren: ${fmt(kapital(p, n), 2)} € – Bedingung falsch`, `<strong>${n}</strong>`],

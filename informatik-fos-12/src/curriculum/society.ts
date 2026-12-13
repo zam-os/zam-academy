@@ -300,7 +300,7 @@ export const ergonomie = topic({
   example:
     "<p>Statt „Fehler 0x80004005“ zeigt ein besserer Dialog: „Die Datei konnte nicht gespeichert werden, weil der USB-Stick entfernt wurde. Stecke ihn wieder ein und klicke auf Erneut versuchen.“ Das erfüllt Selbstbeschreibungsfähigkeit und Robustheit gegen Benutzungsfehler; „Abbrechen“ sichert die Steuerbarkeit.</p>",
   rule:
-    "Gute Software ist aufgabenangemessen, selbstbeschreibend, erwartungskonform, erlernbar, steuerbar und robust gegen Benutzungsfehler. Fehlermeldungen nennen Ursache und Lösung in Klartext.",
+    "Gute Software ist aufgabenangemessen, selbstbeschreibend, erwartungskonform, erlernbar, steuerbar, robust gegen Benutzungsfehler und fördert die Benutzerbindung. Fehlermeldungen nennen Ursache und Lösung in Klartext.",
   terms: [
     ["Selbstbeschreibungsfähigkeit", "Man erkennt jederzeit, wo man ist, was passiert und was möglich ist."],
     ["Steuerbarkeit", "Nutzer bestimmen Ablauf und Tempo, können abbrechen und rückgängig machen."],

@@ -505,7 +505,7 @@ export const vererbung = topic({
     "Vererbung lohnt sich, wenn die „ist ein“-Beziehung wirklich gilt. Ein Kunde ist kein Konto, er hat eines: Das ist eine Assoziation, keine Vererbung.",
   ],
   example:
-    "<pre><code>public class Sparkonto extends Konto {\n  private double zinssatz;\n\n  public Sparkonto(double zinssatz) {\n    super();\n    this.zinssatz = zinssatz;\n  }\n\n  public void verzinsen() {\n    einzahlen(getKontostand() * zinssatz);\n  }\n}</code></pre><p>Ein Sparkonto mit 1 000 € und Zinssatz 0,02 hat nach <code>verzinsen()</code> 1 020 €. einzahlen und getKontostand sind geerbt.</p>",
+    "<pre><code>public class Sparkonto extends Konto {\n  private double zinssatz;\n\n  public Sparkonto(double zinssatz) {\n    super();\n    this.zinssatz = zinssatz;\n  }\n\n  public void verzinsen() {\n    einzahlen(getKontostand() * zinssatz);\n  }\n}</code></pre><p>Auf ein neues Sparkonto mit Zinssatz 0,02 werden mit <code>einzahlen(1000)</code> 1 000 € eingezahlt; nach <code>verzinsen()</code> hat es 1 020 €. einzahlen und getKontostand sind geerbt.</p>",
   rule:
     "Unterklasse erbt Attribute und Methoden der Basisklasse, ergänzt eigene und kann Methoden überschreiben. Nur bei echter „ist ein“-Beziehung vererben. UML: hohle Dreiecksspitze zeigt zur Basisklasse.",
   terms: [

@@ -56,7 +56,7 @@ export function quadratLab(): LabDefinition {
       render(v) {
         const z = zweig(v);
         const d = diskriminante(v.a, v.b, v.c);
-        let svg = open(`a = ${v.a}, b = ${v.b}, c = ${v.c}. ${loesungen(v)}`);
+        let svg = open(`a = ${fmt(v.a, 0)}, b = ${fmt(v.b, 0)}, c = ${fmt(v.c, 0)}. ${loesungen(v)}`);
         const blocks: Block[] = [
           { kind: "do", text: "Eingabe a, b, c", on: true },
           {

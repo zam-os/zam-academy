@@ -17,7 +17,8 @@ Beide Seiten wurden am 2026-12-13 live abgerufen (`curl -sL --compressed -A "Moz
 
 - 56 Unterrichtsstunden je Schuljahr, modular. Fassung W, IW, S, ABU, G, GH: LB 1 und LB 2 (je 16 Std.) Pflicht, dazu Wahlmodule für 24 Std. Fassung T: LB 1 Grundlagen der Softwareentwicklung (24 Std.) Pflicht, der Rest Wahlmodule.
 - Die Fassung T enthält 14 der 16 Module unter anderen Nummern. Modellbildung und Simulation (W LB 12) und Objektorientierte Analyse (W LB 13) sind für T Pflicht in Jahrgangsstufe 13 und fehlen in T 12.
-- Die App enthält alle Module, weil die Schule die Wahlmodule festlegt. Jede Etappe trägt „Pflichtmodul“ oder „Wahlmodul“ und das Label `Inf12 LB n · ca. h Std.` der gewählten Fassung. Die ZAM-Atome binden jede Lektion an alle sieben Ausbildungsrichtungen (W, IW, S, ABU, G, GH mit der W-Nummer, T mit der T-Nummer).
+- Die App enthält alle Module, weil die Schule die Wahlmodule festlegt. Jede Etappe trägt „Pflichtmodul“ oder „Wahlmodul“ und das Label `Inf12 LB n · ca. h Std. · Pflichtmodul` bzw. `· Wahlmodul` der gewählten Fassung. Die ZAM-Atome binden jede Lektion an die Ausbildungsrichtungen, deren Fassung sie enthält: W, IW, S, ABU, G, GH mit der W-Nummer und T mit der T-Nummer. Die fünf Lektionen der Module Modellbildung und Simulation und Objektorientierte Analyse sind nur an die sechs Richtungen der Fassung W gebunden.
+- Alle Lehrplanbindungen tragen `exam_relevant: false`. Die ISB-Snapshots enthalten keine Prüfungsangaben; nach unserem Stand ist Informatik in Jahrgangsstufe 12 kein Fach der Fachabiturprüfung. Das ist bei der Lehrkraftprüfung zu bestätigen.
 
 | Modul | W | T | Std. | Lektionen |
 | --- | ---: | ---: | ---: | --- |

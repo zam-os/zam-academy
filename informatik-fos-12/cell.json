@@ -2469,7 +2469,7 @@
           "question": "Welche Bedingungen muss eine statische IP-Adresse für einen Drucker erfüllen?",
           "concept": "Sie liegt im Netz des Routers, ist eindeutig und außerhalb des DHCP-Bereichs.",
           "materiality": "material",
-          "sample_solution": "Der Netzteil muss zum Netz passen, kein anderes Gerät darf die Adresse haben, und sie darf nicht im Bereich liegen, aus dem der DHCP-Server Adressen vergibt."
+          "sample_solution": "Der Netzanteil muss zum Netz passen, kein anderes Gerät darf die Adresse haben, und sie darf nicht im Bereich liegen, aus dem der DHCP-Server Adressen vergibt."
         }
       ]
     },
@@ -6015,7 +6015,7 @@
           "tier": "tier1_fast",
           "bloom_level": 1,
           "source_link": "https://academy.zam-os.org/informatik-fos-12/#lesson=fi12-projektmanagement",
-          "question": "Was bestimmt die Dauer eines Projekts im Gantt-Diagramm?",
+          "question": "Was bestimmt bei der Projektplanung die Dauer eines Projekts?",
           "concept": "der kritische Pfad",
           "materiality": "material",
           "fast_check": {

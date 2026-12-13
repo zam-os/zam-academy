@@ -202,7 +202,7 @@ export const sqlJoin = topic({
     "Der <code>INNER JOIN</code> lässt Datensätze ohne Partner weg. Der <code>LEFT JOIN</code> behält alle Datensätze der linken Tabelle; fehlt der Partner, stehen dessen Spalten auf <code>NULL</code>. So findet man z. B. Kunden ohne Bestellung. Bei drei Tabellen verbindet man Schritt für Schritt: Kunde mit Bestellung, das Ergebnis mit Position.",
   ],
   example:
-    "<pre><code>SELECT Kunde.Name, Bestellung.BNr\nFROM Kunde INNER JOIN Bestellung\n  ON Kunde.KNr = Bestellung.KNr\nWHERE Kunde.Ort = 'Augsburg';</code></pre><p>Ergebnis: Huber 101, Huber 103, Brandl 105. Ohne <code>ON</code>-Bedingung kämen 25 Paare heraus.</p>",
+    "<pre><code>SELECT Kunde.Name, Bestellung.BNr\nFROM Kunde INNER JOIN Bestellung\n  ON Kunde.KNr = Bestellung.KNr\nWHERE Kunde.Ort = 'Augsburg';</code></pre><p>Ergebnis: Huber 101, Huber 103, Brandl 105. Ohne <code>ON</code>-Bedingung, aber mit derselben <code>WHERE</code>-Bedingung kämen 2 · 5 = 10 Zeilen heraus, 7 davon mit fremden Bestellungen; ohne beide Bedingungen wären es alle 25 Paare.</p>",
   rule:
     "Tabellen verbindet man über Primär- und Fremdschlüssel. Ohne Verbundbedingung entsteht das kartesische Produkt; INNER JOIN behält nur passende Paare, LEFT JOIN zusätzlich alle Zeilen der linken Tabelle.",
   terms: [

@@ -305,7 +305,7 @@ export const erpProzesse = topic({
         svg += line(40, y(30), 480, y(30), "lab-bad-stroke") + text(484, y(30) - 4, "Mindestbestand 30", "lab-text-small", "end");
         const bestelltag = (280 - melde) / 20;
         const ankunft = 280 - 20 * (bestelltag + 5);
-        svg += text(40, 200, `Bestellung an Tag ${fmt(bestelltag, 1)}, Ware kommt bei Bestand ${ankunft}`, `lab-text-small ${ankunft >= 30 ? "lab-text-ok" : "lab-text-bad"}`);
+        svg += text(40, 200, `Bestellung an Tag ${fmt(bestelltag, 1)}, ${ankunft >= 0 ? `Ware kommt bei Bestand ${fmt(ankunft, 0)}` : `Lager ${fmt(-ankunft / 20, 1)} Tage leer, bevor die Ware kommt`}`, `lab-text-small ${ankunft >= 30 ? "lab-text-ok" : "lab-text-bad"}`);
         return svg + verdict(214, ["Lieferlücke: Mindestbestand unterschritten.", "Mindestbestand angegriffen.", "Ware kommt, wenn genau der Mindestbestand erreicht ist."][choice], choice === 2);
       },
     },
