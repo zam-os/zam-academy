@@ -169,26 +169,27 @@ describe("curriculum and legacy contracts", () => {
     }
   });
 
-  it("keeps the legacy mapping a proposal and publishes no history change", () => {
-    expect(mapping.status).toBe("proposal-only");
-    expect(mapping.approved).toBeNull();
+  it("publishes exactly the approved Négritude transfer", () => {
+    expect(mapping.status).toBe("approved");
+    expect(mapping.approved).toBe("2026-12-13");
+    expect(mapping.source).toContain("Freigabe für Kartenübernahmen erteilt");
     expect(mapping.rows).toHaveLength(4);
     expect(new Set(mapping.rows.map((row) => row.de_by_id)).size).toBe(4);
-    const proposals = mapping.rows.filter((row) => row.category === "A" || row.category === "B");
-    expect(proposals.map((row) => [row.de_by_id, row.academy_slug, row.action])).toEqual([
-      ["01K8GDC0000000000000000J01", "fr13-francophonie-outre-mer-check", "propose-replace-after-approval"],
+    const transfers = mapping.rows.filter((row) => row.category === "A" || row.category === "B");
+    expect(transfers.map((row) => [row.de_by_id, row.academy_slug, row.action])).toEqual([
+      ["01K8GDC0000000000000000J01", "fr13-francophonie-outre-mer-check", "replace"],
     ]);
     for (const row of mapping.rows.filter((entry) => entry.category === "C")) {
       expect(row.action).toBe("keep-active");
       expect(row.academy_slug).toBeNull();
     }
-    for (const row of proposals)
-      expect(items.filter((item) => item.slug === row.academy_slug)).toHaveLength(1);
-    expect(items.some((item) => item.replaces)).toBe(false);
+    expect(items.filter((item) => item.replaces).map((item) => [item.slug, item.replaces])).toEqual([
+      ["fr13-francophonie-outre-mer-check", ["01K8GDC0000000000000000J01"]],
+    ]);
     expect(cell).not.toHaveProperty("retired_items");
   });
 
-  it("proposes a byte-identical atomic successor for the Négritude card", () => {
+  it("keeps the Négritude successor byte-identical to the old card", () => {
     const old = legacy.atoms
       .flatMap((atom) => atom.practice_items)
       .find((item) => item.id === "01K8GDC0000000000000000J01") as unknown as CellItem;

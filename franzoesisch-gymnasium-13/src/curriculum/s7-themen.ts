@@ -14,7 +14,7 @@ const specs: LessonSpec[] = [
     title: "Die Ve République: Präsident, Regierung, Parlament",
     intro: "Wer regiert Frankreich? Du erklärst die Institutionen der Verfassung von 1958 und vergleichst sie mit dem deutschen System.",
     explanation:
-      "Die Verfassung der Fünften Republik stammt vom 4. Oktober 1958 und wurde unter Charles de Gaulle geschaffen. Der Président de la République wird nach Artikel 6 für fünf Jahre direkt vom Volk gewählt und darf höchstens zwei Amtszeiten nacheinander ausüben. Er ernennt den Premier ministre (Artikel 8), kann die Assemblée nationale auflösen (Artikel 12) und ist Oberbefehlshaber. Die Regierung unter dem Premier ministre bestimmt und führt die Politik der Nation und ist dem Parlament verantwortlich. Das Parlament hat zwei Kammern: Die Assemblée nationale mit höchstens 577 direkt gewählten députés und den Sénat mit höchstens 348 indirekt gewählten sénateurs. Die Assemblée kann die Regierung mit einer motion de censure stürzen. Nach Artikel 49 Absatz 3 kann die Regierung bestimmte Gesetze ohne Abstimmung durchbringen, wenn kein Misstrauensantrag Erfolg hat. Gehören Präsident und Parlamentsmehrheit verschiedenen Lagern an, spricht man von cohabitation. Der Conseil constitutionnel mit neun Mitgliedern prüft Gesetze auf ihre Verfassungsmäßigkeit. Anders als der deutsche Bundespräsident hat der französische Präsident große politische Macht: Man spricht von einem semi-präsidentiellen System.",
+      "Die Verfassung der Fünften Republik stammt vom 4. Oktober 1958 und wurde unter Charles de Gaulle geschaffen. Der Président de la République wird nach Artikel 6 für fünf Jahre direkt vom Volk gewählt und darf höchstens zwei Amtszeiten nacheinander ausüben. Er ernennt den Premier ministre (Artikel 8), kann die Assemblée nationale auflösen (Artikel 12) und ist Oberbefehlshaber. Die Regierung unter dem Premier ministre bestimmt und führt die Politik der Nation und ist dem Parlament verantwortlich. Das Parlament hat zwei Kammern: Die Assemblée nationale mit höchstens 577 direkt gewählten députés und den Sénat mit höchstens 348 indirekt gewählten sénateurs. Die Assemblée kann die Regierung mit einer motion de censure stürzen. Nach Artikel 49 Absatz 3 kann die Regierung bestimmte Gesetze ohne Abstimmung durchbringen, wenn kein Misstrauensantrag Erfolg hat. Gehören Präsident und Parlamentsmehrheit verschiedenen Lagern an, spricht man von cohabitation. Der Conseil constitutionnel prüft Gesetze auf ihre Verfassungsmäßigkeit; er hat neun ernannte Mitglieder, dazu gehören ihm ehemalige Präsidenten der Republik von Rechts wegen auf Lebenszeit an. Anders als der deutsche Bundespräsident hat der französische Präsident große politische Macht: Man spricht von einem semi-präsidentiellen System.",
     takeaway:
       "In der Ve République wählt das Volk den mächtigen Präsidenten direkt für fünf Jahre; er ernennt den Premierminister, die Regierung ist der Assemblée nationale verantwortlich, und der Conseil constitutionnel prüft die Gesetze.",
     terms: [
@@ -312,7 +312,7 @@ const specs: LessonSpec[] = [
       transfer:
         "Schreibe einen kurzen Text auf Französisch über die Négritude: Wer, wann, wo, wogegen, und warum ist die Bewegung bis heute wichtig?",
       guidedModel:
-        "« La Réunion n'est pas une colonie, mais un département et région d'outre-mer (DROM) depuis 1946. Ses habitants sont des citoyens français. Elle fait partie de la France et donc de l'Union européenne ; on y paie en euros. »",
+        "« La Réunion n'est plus une colonie : la loi du 19 mars 1946 en a fait un département d'outre-mer. Aujourd'hui, c'est un département et région d'outre-mer (DROM). Ses habitants sont des citoyens français. Elle fait partie de la France et donc de l'Union européenne ; on y paie en euros. »",
       transferModel:
         "« Dans les années 1930, à Paris, des étudiants noirs comme Aimé Césaire, Léopold Sédar Senghor et Léon-Gontran Damas fondent la Négritude. Ils refusent le mépris colonial et affirment avec fierté les cultures noires. Senghor deviendra le premier président du Sénégal. Le mouvement reste important, car il a donné une voix aux peuples colonisés. »",
     },
@@ -481,9 +481,9 @@ const specs: LessonSpec[] = [
     ],
     example: {
       title: "Ein Gespräch über die Zeit nach dem bac",
-      text: "Inès: « J'ai fait mes vœux sur Parcoursup : une licence d'informatique et un BUT en alternance. » Malik: « Moi, je vise une prépa, mais j'ai peur que l'IA change complètement mon futur métier. »",
+      text: "Inès: « J'ai fait mes vœux sur Parcoursup : une licence d'informatique et un BUT en alternance. » Malik: « Moi, je vise une prépa, mais j'ai peur que l'IA fasse disparaître mon futur métier. »",
       analysis:
-        "Das Gespräch nutzt Schlüsselwörter der französischen Studienwahl: « vœux » auf Parcoursup, « licence », « BUT », « alternance », « prépa ». Maliks Sorge zeigt, dass KI heute Teil der Berufswahl ist; nach « j'ai peur que » steht der subjonctif « change ».",
+        "Das Gespräch nutzt Schlüsselwörter der französischen Studienwahl: « vœux » auf Parcoursup, « licence », « BUT », « alternance », « prépa ». Maliks Sorge zeigt, dass KI heute Teil der Berufswahl ist; nach « j'ai peur que » steht der subjonctif, sichtbar an « fasse » statt « fait ».",
     },
     quiz: {
       question: "Was ist Parcoursup?",
@@ -654,7 +654,7 @@ const specs: LessonSpec[] = [
       title: "Eine eigene Übungs-nouvelle in drei Sätzen",
       text: "« Chaque matin, la vieille dame attendait le facteur, qui ne lui apportait jamais de lettre. Un jour, il frappa enfin à sa porte, une enveloppe à la main. C'était la lettre qu'elle avait écrite à son fils, quarante ans plus tôt, revenue avec la mention “destinataire inconnu”. »",
       analysis:
-        "Die nouvelle konzentriert sich auf eine Figur und ein Ereignis. Die Erwartung eines Briefes wird aufgebaut und in der chute umgedreht: Der Brief kommt nicht vom Sohn, sondern zurück. Plus-que-parfait und passé simple strukturieren die Zeit.",
+        "Die nouvelle konzentriert sich auf eine Figur und ein Ereignis. Die Erwartung eines Briefes wird aufgebaut und in der chute umgedreht: Der Brief kommt nicht vom Sohn, sondern zurück. Das imparfait (« attendait », « apportait ») beschreibt die Gewohnheit im Hintergrund, das passé simple (« frappa ») setzt das einmalige Ereignis davor; das plus-que-parfait (« avait écrite ») holt die Vorgeschichte von vor vierzig Jahren herein.",
     },
     quiz: {
       question: "Was ist die chute einer nouvelle?",
@@ -683,6 +683,24 @@ const specs: LessonSpec[] = [
         "Chapitre 3. Action : la narratrice quitte sa ville natale pour travailler à Paris. Personnages : la narratrice, sa sœur, sa nouvelle collègue. Motifs : la solitude, la ville, l'espoir. Citation : une phrase clé recopiée avec le numéro de page. Évolution : la narratrice devient plus sûre d'elle.",
       transferModel:
         "« Tous les soirs, Léo laissait la lumière de sa chambre allumée. Ses parents pensaient qu'il avait peur du noir. Un soir, son père éteignit la lampe. Le lendemain, la voisine d'en face, une vieille femme seule, sonna à la porte : “Votre fils va bien ? D'habitude, sa lumière me tient compagnie.” » La chute révèle que la lumière n'était pas pour Léo, mais pour la voisine.",
+    },
+    workshop: {
+      kind: "mark",
+      title: "Hintergrund, Ereignis, Vorgeschichte",
+      instruction: "Markiere in der Übungs-nouvelle, welche Verbformen den Hintergrund, das einmalige Ereignis und die Vorgeschichte erzählen. Die übrigen Teile bleiben unmarkiert.",
+      labels: ["imparfait: Hintergrund", "passé simple: Ereignis", "plus-que-parfait: Vorgeschichte"],
+      text: [
+        { t: "Chaque matin, la vieille dame " },
+        { t: "attendait", label: 0, feedback: "Eine wiederholte Gewohnheit im Hintergrund: imparfait." },
+        { t: " le facteur. Un jour, il " },
+        { t: "frappa", label: 1, feedback: "Das einmalige Ereignis, das die Handlung vorantreibt: passé simple." },
+        { t: " à sa porte. C'était la lettre qu'elle " },
+        { t: "avait écrite", label: 2, feedback: "Etwas, das vor der erzählten Zeit geschah: plus-que-parfait." },
+        { t: " quarante ans plus tôt. Elle " },
+        { t: "ouvrit", label: 1, feedback: "Wieder eine einzelne Handlung im Vordergrund: passé simple." },
+        { t: " l'enveloppe en tremblant." },
+      ],
+      conclusion: "Die Zeiten bauen die Pointe: Der Hintergrund weckt eine Erwartung, das passé simple bringt den Umschwung, das plus-que-parfait erklärt ihn.",
     },
     sourceIds: ["larousse"],
   },

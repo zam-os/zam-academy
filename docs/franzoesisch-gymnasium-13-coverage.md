@@ -39,8 +39,8 @@ Material statt einer Kopie:
   Franglais und loi Toubon, Euphemismus und inklusive Sprache, Selbstevaluation
   nach CECR
 
-Ob diese Aufteilung auf zwei Pakete gewünscht ist, ist eine Frage an Thomas
-im PR.
+Thomas hat das Paket nach den Reviews am 13. Dezember 2026 zum Merge
+freigegeben.
 
 ## Abdeckung
 
@@ -63,11 +63,13 @@ eA-only sind „Absolutismus und Revolution“ und „Klassiker, Drama und Lyrik
 19. Jahrhunderts, Drama und Lyrik, ea:073 mit Kontextdeutung). Neun
 Themenlektionen bedienen auch die spät beginnende Fremdsprache.
 
-55 Zeilen haben `"status": "supported"`: echtes Hören, Gespräche,
-Diskussionen, Präsentationen, Aussprache, Begegnungen und die Wahl aktueller
-Anlässe. Die Lektionen bereiten sie mit Strategien, Wendungen und
-Musterantworten vor; die Praxis selbst bleibt im Unterricht. Die übrigen 181
-sind `implemented`.
+67 Zeilen haben `"status": "supported"`: echtes Hören, Gespräche,
+Diskussionen, Präsentationen, Aussprache, mündliches Mitteln, gesprochene
+Varietäten, Begegnungen, die Wahl aktueller Anlässe sowie Spielfilm,
+Ganzschrift, Theateraufführung oder Verfilmung, die die Lehrkraft wählt. Die
+Lektionen bereiten sie mit Strategien, Wendungen und Musteranalysen vor; die
+Praxis selbst bleibt im Unterricht. Die übrigen 169 sind `implemented`; ihr
+Beleg nennt die Lektion und ihren Merksatz.
 
 Aktuelle Zahlen (OIF-Mitglieder, Energieanteile, Bevölkerung) nennt das Paket
 nicht; die Lektionen verweisen auf datierte offizielle Quellen. Daten und
@@ -94,23 +96,29 @@ Französisch am Gymnasium genau eine Zelle:
 (Snapshot-SHA-256 `87780b3a…ff203e4`, byte-gleich mit dem Snapshot in
 Französisch 12).
 
-`replaces-de-by.json` ist `proposal-only` (`approved: null`):
+`replaces-de-by.json` ist freigegeben (`"approved": "2026-12-13"`). Thomas
+(@Josefczak) hat am 13. Dezember 2026 im Claude-Code-Chat zu PR #344
+geschrieben: „Reviews sind fertig. Du darfst danach als Admin mergen.
+Freigabe für Kartenübernahmen erteilt.“
 
-| Karte | Kategorie | Vorschlag |
+| Karte | Kategorie | Zuordnung |
 | --- | --- | --- |
-| J01 Négritude (atomar) | A | `propose-replace-after-approval` auf `fr13-francophonie-outre-mer-check`; Frage, concept und fast_check bytegleich |
+| J01 Négritude (atomar) | A | `replace` durch `fr13-francophonie-outre-mer-check`; Frage, concept und fast_check bytegleich |
 | J02 Francophonie-Synthese mit Zahlen | C | keep-active: zeitabhängige Statistiken, nicht teilbar |
 | J03 Prix Goncourt Ben Jelloun | C | keep-active: Autor und Werk nicht im Plan festgelegt |
 | J04 L'Enfant de sable | C | keep-active: Werk nicht im Plan festgelegt |
 
-Diese vier Karten stehen bereits in `franzoesisch-gymnasium-12/replaces-de-by.json`,
-dort am 9. Dezember 2026 von Thomas als C keep-active ohne Nachfolger
-freigegeben. Damit keine Karte in zwei Paketen geführt wird, schlägt
-Französisch 13 vor, die nach Jahrgangsstufe 13 benannte Zelle hierher zu
-übernehmen. Genehmigt Thomas das, folgen in eigenen PRs die Anpassung der
-F12-Zeilen und hier das `replaces` für J01 mit `validate-migration.mjs`.
-Bis dahin erklärt `cell.json` weder `replaces` noch `retired_items`; der
-Katalog-Gate braucht keine Freigabe.
+`cell.json` erklärt genau ein `replaces` und kein `retired_items`.
+`scripts/validate-migration.mjs` (in `cellChecks`) installiert die alte Zelle,
+erzeugt Lernstände und zeigt mit `zam-core@0.54.0`: Die J01-Historie wandert mit
+allen FSRS-Feldern und Reviews, die drei C-Karten bleiben aktiv, eine
+wiederholte Installation ändert nichts, und ein Lernender mit Karten auf alter
+und neuer ID lässt die Installation mit vollständigem Rollback abbrechen.
+
+Die vier Karten standen bisher in `franzoesisch-gymnasium-12/replaces-de-by.json`
+als C keep-active ohne Nachfolger. Mit der Freigabe führt Französisch 13 die
+nach Jahrgangsstufe 13 benannte Zelle; die F12-Zeilen werden in einem eigenen
+PR darauf verwiesen, damit keine Karte in zwei Paketen geführt wird.
 
 Die Zelle der Jahrgangsstufe 12 (Banlieue, laïcité) bleibt vollständig bei
 Französisch 12.
@@ -122,7 +130,7 @@ Französisch 12.
   grün (Struktur und Schreibkonventionen jeder Lektion, lösbare Werkstätten,
   Übungspools auf zwei Niveaus ohne gemeinsame Sätze, Abschluss jeder
   Lektion über die Oberfläche in jsdom, Vertrag aller IDs, Matrix in beide
-  Richtungen, Quellenregister, Mapping-Vorschlag).
+  Richtungen, Quellenregister, freigegebene Zuordnung).
 - `npm run package:zip`: 335 kB Single-File-HTML; die ZIP enthält es mit drei
   Startern, `verify-release.mjs` besteht.
 - `node scripts/verify-browser.mjs` (Chrome headless): 255 Zustände über alle
@@ -138,5 +146,4 @@ Französisch 12.
 
 - Fachliche Freigabe durch eine Lehrkraft der Jahrgangsstufe; Version `0.0`.
 - Lehrvideos werden in einem eigenen Schritt ergänzt.
-- Entscheidung über den Mapping-Vorschlag und die Zuordnung der
-  gymnasium-13-Zelle.
+- Verweis der vier F12-Zeilen auf diese Zuordnung (eigener PR).

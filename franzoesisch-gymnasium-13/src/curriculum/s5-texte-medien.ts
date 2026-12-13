@@ -187,6 +187,20 @@ const specs: LessonSpec[] = [
       transferModel:
         "« À mon avis, Driss incarne la liberté face aux conventions. Il refuse la pitié, plaisante même sur le handicap de Philippe et le traite comme un égal. Pourtant, son passé montre aussi ses fragilités. J'ai d'abord vu en lui un personnage comique, puis les scènes avec sa famille m'ont fait nuancer cette lecture. »",
     },
+    workshop: {
+      kind: "classify",
+      title: "Direkt oder indirekt charakterisiert?",
+      instruction: "Ordne jede Textstelle aus eigenen Übungstexten der Art der Charakterisierung zu.",
+      categories: ["caractérisation directe", "caractérisation indirecte"],
+      entries: [
+        { text: "« Claire était une femme timide et secrète. »", target: 0, feedback: "Der Erzähler sagt ausdrücklich, wie sie ist." },
+        { text: "« Claire servit le café sans un mot. »", target: 1, feedback: "Ihr Schweigen beim Handeln lässt auf sie schließen." },
+        { text: "« Julie, égoïste comme toujours, parlait de Paris. »", target: 0, feedback: "Das Urteil « égoïste » steht direkt im Text." },
+        { text: "« “Oh, moi, comme d'habitude”, répondit Claire. »", target: 1, feedback: "Ihre ausweichende Antwort zeigt Rückzug, ohne ihn zu benennen." },
+        { text: "« Le père, que tous jugeaient dur, payait en secret les dettes. »", target: 1, feedback: "Die Handlung widerspricht dem Urteil der anderen und zeigt ihn selbst." },
+      ],
+      conclusion: "Direkte Urteile sagt der Erzähler, indirekte erschließt du aus Handeln, Reden und Schweigen und belegst sie mit dem Zitat.",
+    },
     sourceIds: ["larousse"],
   },
   {

@@ -56,11 +56,13 @@ Snapshots und des F12-Plans der spät beginnenden Fremdsprache.
 eine Schnellkarte mit zwei begründeten Distraktoren und eine Synthesekarte.
 Alle 153 ULIDs sind in `tests/fixtures/public-contract.json` festgeschrieben.
 
-`replaces-de-by.json` ist ein Vorschlag (`"status": "proposal-only"`,
-`"approved": null`). Er betrifft die alte Zelle
+`replaces-de-by.json` ist freigegeben (`"approved": "2026-12-13"`). Es
+betrifft die alte Zelle
 `de-by:gymnasium-13-franzoesisch-francophonie-maghreb-quebec-ben-jelloun`:
-1 A (die Négritude-Karte) und 3 C (aktiv). `cell.json` erklärt weder
-`replaces` noch `retired_items`.
+1 A (die Négritude-Karte) und 3 C (aktiv). Der A-Nachfolger
+`fr13-francophonie-outre-mer-check` erklärt das einzige `replaces`; es gibt kein
+`retired_items`. `ZAM_CORE=… node scripts/validate-migration.mjs` prüft den
+Übergang der Lernhistorie.
 
 ## Lokal entwickeln
 
