@@ -1,4 +1,3 @@
-import { fmt } from "../exercises/format";
 import { TRACKS, type ExerciseGenerator, type Stage } from "../model/types";
 import { STAGE_ICONS } from "../ui/icons";
 import {
@@ -111,13 +110,35 @@ const exSqlUmsatzRechnen: ExerciseGenerator = {
   },
 };
 
-const exSqlKeyword: ExerciseGenerator = {
-  id: "sql-keyword",
+const exSqlSelectKeyword: ExerciseGenerator = {
+  id: "sql-select-keyword",
   make(rng, level, previousPrompt) {
     const bank1 = [
       { p: "Mit welchem SQL-Schlüsselwort filterst du einzelne Zeilen vor einer Gruppierung?", a: ["WHERE"], h: "Zeilenfilter stehen direkt nach FROM." },
       { p: "Mit welchem SQL-Schlüsselwort wählst du Spalten in einer Abfrage aus?", a: ["SELECT"], h: "Jede lesende SQL-Abfrage beginnt mit diesem Wort." },
+    ];
+    const bank2 = [
+      { p: "Mit welcher SQL-Klausel sortierst du das Abfrageergebnis auf- oder absteigend?", a: ["ORDER BY"], h: "Zwei englische Wörter für ‚ordnen nach‘." },
+      { p: "Mit welchem SQL-Schlüsselwort sortierst du nach ORDER BY absteigend vom größten zum kleinsten Wert?", a: ["DESC"], h: "Abkürzung für ‚descending‘." },
+    ];
+    const pool = level === 1 ? bank1 : bank2;
+    const pick = rng.pick(pool.filter((x) => x.p !== previousPrompt));
+    return {
+      prompt: pick.p,
+      given: ["Standardisierte Abfragesprache SQL (Groß-/Kleinschreibung egal)"],
+      formulaHint: pick.h,
+      fields: [textField("SQL-Schlüsselwort =", pick.a, "z. B. SELECT")],
+      steps: [pick.h, "Das gesuchte SQL-Schlüsselwort lautet:", `<strong>${pick.a[0]}</strong>`],
+    };
+  },
+};
+
+const exSqlJoinKeyword: ExerciseGenerator = {
+  id: "sql-join-keyword",
+  make(rng, level, previousPrompt) {
+    const bank1 = [
       { p: "Mit welchem SQL-Schlüsselwort verknüpfst du Datensätze aus zwei Tabellen über Schlüssel?", a: ["JOIN", "INNER JOIN"], h: "Das englische Wort für ‚verbinden‘." },
+      { p: "Mit welcher SQL-Klausel fasst du Datensätze mit gleichem Wert (z. B. Ort) zu Gruppen zusammen?", a: ["GROUP BY"], h: "Zwei englische Wörter für ‚gruppieren nach‘." },
     ];
     const bank2 = [
       { p: "Du gruppierst Bestellungen nach Ort und willst nur Orte mit mehr als 5 Bestellungen anzeigen. Welches SQL-Schlüsselwort filtert die Gruppen?", a: ["HAVING"], h: "WHERE filtert Zeilen, für Gruppen braucht SQL eine eigene Klausel." },
@@ -130,8 +151,8 @@ const exSqlKeyword: ExerciseGenerator = {
       prompt: pick.p,
       given: ["Standardisierte Abfragesprache SQL (Groß-/Kleinschreibung egal)"],
       formulaHint: pick.h,
-      fields: [textField("SQL-Schlüsselwort =", pick.a, "z. B. SELECT")],
-      steps: [pick.h, `Das gesuchte SQL-Schlüsselwort lautet:`, `<strong>${pick.a[0]}</strong>`],
+      fields: [textField("SQL-Schlüsselwort =", pick.a, "z. B. HAVING")],
+      steps: [pick.h, "Das gesuchte SQL-Schlüsselwort lautet:", `<strong>${pick.a[0]}</strong>`],
     };
   },
 };
@@ -142,23 +163,22 @@ const exRechnungBrutto: ExerciseGenerator = {
     let prompt = "";
     let p1 = 100;
     let p2 = 200;
+    const fmt2 = (val: number) => val.toFixed(2).replace(".", ",");
     for (let i = 0; i < 8; i++) {
       p1 = rng.int(2, 8) * 50;
       p2 = rng.int(1, 6) * 50;
-      const netto = p1 + p2;
       prompt =
         level === 1
-          ? `Ein Rechnungsbericht fasst zwei Positionen mit ${p1} € und ${p2} € netto im Gruppenfuß zusammen. Berechne den Bruttobetrag bei 19 % Umsatzsteuer.`
-          : `Im Gruppenfuß eines Datenbankberichts stehen zwei Positionen (${p1} € und ${p2} € netto). Nach Abzug von 0 € Rabatt addiert der Bericht 19 % Umsatzsteuer. Welcher Bruttobetrag (auf Cent genau) wird ausgegeben?`;
+          ? `Ein Rechnungsbericht fasst zwei Positionen mit ${fmt2(p1)} € und ${fmt2(p2)} € netto im Gruppenfuß zusammen. Berechne den Bruttobetrag bei 19 % Umsatzsteuer.`
+          : `Im Gruppenfuß eines Datenbankberichts stehen zwei Positionen (${fmt2(p1)} € und ${fmt2(p2)} € netto). Der Bericht berechnet darauf 19 % Umsatzsteuer. Welcher Bruttobetrag (auf Cent genau) wird ausgegeben?`;
       if (prompt !== previousPrompt) break;
-      void netto;
     }
     const netto = p1 + p2;
     const ust = Math.round(netto * 0.19 * 100) / 100;
     const brutto = Math.round((netto + ust) * 100) / 100;
     return {
       prompt,
-      given: [`Position 1: ${fmt(p1, 2)} €`, `Position 2: ${fmt(p2, 2)} €`, "Umsatzsteuer: 19 %"],
+      given: [`Position 1: ${fmt2(p1)} €`, `Position 2: ${fmt2(p2)} €`, "Umsatzsteuer: 19 %"],
       formulaHint: "Netto = Pos 1 + Pos 2; Brutto = Netto · 1,19.",
       fields: [
         numberField("Bruttobetrag =", brutto, "€", 2, {
@@ -170,9 +190,9 @@ const exRechnungBrutto: ExerciseGenerator = {
         }),
       ],
       steps: [
-        `Nettosumme im Gruppenfuß: ${fmt(p1, 2)} € + ${fmt(p2, 2)} € = ${fmt(netto, 2)} €.`,
-        `Umsatzsteuer (19 %): ${fmt(netto, 2)} € · 0,19 = ${fmt(ust, 2)} €.`,
-        `Bruttobetrag: ${fmt(netto, 2)} € + ${fmt(ust, 2)} € = <strong>${fmt(brutto, 2)} €</strong>.`,
+        `Nettosumme im Gruppenfuß: ${fmt2(p1)} € + ${fmt2(p2)} € = ${fmt2(netto)} €.`,
+        `Umsatzsteuer (19 %): ${fmt2(netto)} € · 0,19 = ${fmt2(ust)} €.`,
+        `Bruttobetrag: ${fmt2(netto)} € + ${fmt2(ust)} € = <strong>${fmt2(brutto)} €</strong>.`,
       ],
     };
   },
@@ -208,7 +228,7 @@ export const STAGES_DB: Stage[] = [
           layout: "flow",
           parts: [
             {
-              id: "redundanz",
+              id: "aenderungsanomalie",
               shortLabel: "Änderungsanomalie",
               title: "Änderungsanomalie & Inkonsistenz",
               summary: "Wird eine mehrfach gespeicherte Information nur an einer Stelle geändert, widersprechen sich die Datensätze.",
@@ -232,11 +252,11 @@ export const STAGES_DB: Stage[] = [
         },
         html: explain(
           [
-            "In einer tabellarischen Liste (z. B. einer Tabellenkalkulation) stehen oft Kunden-, Artikel- und Bestelldaten gemeinsam in jeder Zeile. Sobald ein Kunde mehrfach bestellt, werden Firmenname und Adresse wiederholt gespeichert. Diese überflüssige Mehrfachspeicherung nennt man <strong>Redundanz</strong>.",
+            "In einer tabellarischen Liste (z. B. einer Tabellenkalkulation) stehen oft Kunden-, Artikel- und Bestelldaten gemeinsam in jeder Zeile. Sobald ein Kunde mehrfach bestellt, werden Firmenname und Adresse wiederholt gespeichert. Diese überflüssige Mehrfachspeicherung heißt <strong>Redundanz</strong>.",
             "Redundanz kostet nicht nur Speicherplatz, sondern verursacht <strong>Datenbank-Anomalien</strong>: Bei einer <em>Änderungsanomalie</em> entsteht <strong>Inkonsistenz</strong> (widersprüchliche Einträge), bei einer <em>Einfügeanomalie</em> können neue Stammdaten ohne zugehörigen Vorgang nicht angelegt werden, und bei einer <em>Löschanomalie</em> gehen Stammdaten beim Löschen des letzten Vorgangs verloren.",
             "Eine <strong>relationale Datenbank</strong> löst dieses Problem, indem sie Daten nach Sachgebieten auf getrennte Tabellen (Relationen) verteilt und über Schlüssel verknüpft. Jede Stammangabe steht dann genau einmal.",
           ],
-          "Bestellen 3 Kunden je 4-mal, enthält eine flache Liste mit Name und Ort 3 · 4 · 2 = 24 Adresszellen. Trennt man in <code>Kunde</code> und <code>Bestellung</code>, genügen 3 · 2 = 6 Adresszellen – eine Einsparung von 18 Zellen (75 %).",
+          "Bestellen 3 Kunden je 4-mal, enthält eine flache Liste mit Name und Ort 3 · 4 · 2 = 24 Adresszellen. Trennst du in <code>Kunde</code> und <code>Bestellung</code>, genügen 3 · 2 = 6 Adresszellen – eine Einsparung von 18 Zellen (75 %).",
           "Flache Listen erzeugen Redundanz, Inkonsistenz sowie Einfüge-, Änderungs- und Löschanomalien. Relationale Datenbanken trennen Daten thematisch in Tabellen und verknüpfen sie über Schlüssel.",
         ),
         rule: "Relationale Datenbanken vermeiden Redundanz, Inkonsistenz und Anomalien durch thematisch getrennte, über Schlüssel verknüpfte Tabellen.",
@@ -261,7 +281,7 @@ export const STAGES_DB: Stage[] = [
               cc("Ein neuer Artikel soll im System erfasst werden, aber die flache Tabelle verlangt zwingend eine ausgefüllte Bestellnummer.", "Einfügeanomalie", ["Löschanomalie", "Änderungsanomalie"], "Der Artikel kann ohne zugehörige Bestellung nicht gespeichert werden.", "Prüfe, welche Operation blockiert wird."),
             ],
             [
-              cc("Nach der Stornierung des einzigen Kurses eines Dozenten existieren dessen Kontaktdaten in der Schulungsliste nicht mehr. Welche Ursache und Abhilfe treffen zu?", "Löschanomalie – Dozenten in eigener Tabelle über Schlüssel verknüpfen", ["Einfügeanomalie – mehr Pflichtfelder in der Liste anlegen", "Änderungsanomalie – die Tabelle alphabetisch sortieren"], "Durch die Trennung von Dozent und Kurs bleiben Dozentendaten unabhängig von Kursbuchungen erhalten.", "Welche Daten gingen verloren und wie trennt man sie strukturell?"),
+              cc("Nach der Stornierung des einzigen Kurses eines Dozenten existieren dessen Kontaktdaten in der Schulungsliste nicht mehr. Welche Ursache und Abhilfe treffen zu?", "Löschanomalie – Dozenten in eigener Tabelle über Schlüssel verknüpfen", ["Einfügeanomalie – mehr Pflichtfelder in der Liste anlegen", "Änderungsanomalie – die Tabelle alphabetisch sortieren"], "Durch die Trennung von Dozent und Kurs bleiben Dozentendaten unabhängig von Kursbuchungen erhalten.", "Welche Daten gingen verloren und wie trennst du sie strukturell?"),
               cc("In einer Vereinsliste steht die IBAN eines Mitglieds bei jeder Beitragszahlung erneut. Warum reicht bloßes Suchen-und-Ersetzen im Alltag nicht als saubere Lösung?", "Redundanz bleibt bestehen und neue Schreibfehler erzeugen sofort wieder Inkonsistenz", ["Weil Tabellenkalkulationen maximal 100 Zeilen speichern können", "Weil Primärschlüssel in Listen automatisch gelöscht werden"], "Nur die strukturelle Auslagerung in eine eigene Mitgliedertabelle beseitigt die Ursache der Redundanz.", "Unterscheide zwischen Symptom-Korrektur und struktureller Vermeidung."),
             ],
           ),
@@ -293,7 +313,7 @@ export const STAGES_DB: Stage[] = [
               shortLabel: "Semantisches Modell (ER)",
               title: "Entity-Relationship-Modell (ERM)",
               summary: "Entitätstypen (Rechtecke), Attribute (Ovale) und Beziehungen (Rauten) mit Kardinalitäten (1:1, 1:n, n:m) bilden den Realitätsausschnitt ab.",
-              example: "Kunde (1) — erteilt — (n) Bestellung; Bestellung (n) — enthaelt — (m) Artikel.",
+              example: "Kunde (1) — erteilt — (n) Bestellung; Bestellung (n) — enthält — (m) Artikel.",
             },
             {
               id: "relational",
@@ -335,7 +355,7 @@ export const STAGES_DB: Stage[] = [
               cc("Ein Administrator legt einen B-Baum-Index auf der SSD an, um Abfragen zu beschleunigen, ohne Tabellen oder Sichten zu verändern. Welche Ebene betrifft das?", "Interne Ebene", ["Externe Ebene", "Konzeptionelle Ebene"], "Physische Speicherstrukturen und Indizes gehören zur internen Ebene.", "Wo wird festgelegt, wie Daten physisch auf dem Datenträger liegen?"),
             ],
             [
-              cc("Ein Krankenhaus möchte, dass jede Ärztin beliebig viele Patientinnen behandelt und jede Patientin von mehreren Ärztinnen betreut werden kann – inklusive Behandlungsdatum. Wie viele Tabellen entstehen minimal im relationalen Modell?", "3 Tabellen (Aerztin, Patientin und Behandlung als Beziehungstabelle)", ["2 Tabellen mit Fremdschlüssel bei Patientin", "1 gemeinsame Tabelle mit Aufzählung aller Ärztinnen"], "Eine n:m-Beziehung mit eigenem Beziehungsattribut (Datum) erfordert eine eigene Beziehungstabelle.", "Bestimme zuerst die Kardinalität zwischen Aerztin und Patientin."),
+              cc("Ein Krankenhaus möchte, dass jede Ärztin beliebig viele Patientinnen behandelt und jede Patientin von mehreren Ärztinnen betreut werden kann – inklusive Behandlungsdatum. Wie viele Tabellen entstehen minimal im relationalen Modell?", "3 Tabellen (Ärztin, Patientin und Behandlung als Beziehungstabelle)", ["2 Tabellen mit Fremdschlüssel bei Patientin", "1 gemeinsame Tabelle mit Aufzählung aller Ärztinnen"], "Eine n:m-Beziehung mit eigenem Beziehungsattribut (Datum) erfordert eine eigene Beziehungstabelle.", "Bestimme zuerst die Kardinalität zwischen Ärztin und Patientin."),
               cc("In einer Werkstattsituation hat jedes Fahrzeug genau einen Besitzer, aber ein Besitzer kann mehrere Fahrzeuge besitzen. Wo liegt der Fremdschlüssel?", "BesitzerNr als Fremdschlüssel in der Tabelle Fahrzeug", ["FahrzeugNr als Fremdschlüssel in der Tabelle Besitzer", "In einer verpflichtenden dritten Zwischentabelle"], "Besitzer (1) zu Fahrzeug (n): Der Primärschlüssel der 1-Seite wandert auf die n-Seite (Fahrzeug).", "Bestimme 1-Seite und n-Seite der Beziehung."),
             ],
           ),
@@ -492,7 +512,7 @@ export const STAGES_DB: Stage[] = [
             "Mit einer standardisierten Abfragesprache (<strong>SQL</strong>) gewinnst du zielgerichtet Informationen: <code>SELECT</code> bestimmt die Spalten (Projektion), <code>FROM</code> nennt die Tabelle, <code>WHERE</code> filtert die Zeilen nach Kriterien oder Parametern (Selektion), und <code>ORDER BY</code> sortiert das Ergebnis (<code>ASC</code> aufsteigend, <code>DESC</code> absteigend).",
             "Du kannst direkt in <code>SELECT</code> Formeln wie <code>Menge * Preis AS Umsatz</code> berechnen und Bedingungen mit <code>AND</code> (beide gelten) oder <code>OR</code> (mindestens eine gilt) kombinieren.",
           ],
-          "<pre>SELECT BestNr, Kunde, Menge * Preis AS Umsatz\nFROM Bestellung\nWHERE Ort = 'München' AND Menge * Preis &gt;= 300\nORDER BY Umsatz DESC;</pre>Aus unseren 6 Beispielbestellungen erfüllen BestNr 101 (360 €) und 106 (360 €) beide Kriterien; BestNr 103 (96 €) fällt wegen des Mindestumsatzes heraus.",
+          "<pre>SELECT BestNr, Kunde, Menge * Preis AS Umsatz\nFROM Bestellung\nWHERE Ort = 'München' AND Menge * Preis &gt;= 300\nORDER BY Umsatz DESC;</pre>In der Werkstatt unten erfüllen aus den 6 Beispielbestellungen BestNr 101 (360 €) und 106 (360 €) beide Kriterien; BestNr 103 (96 €) fällt wegen des Mindestumsatzes heraus.",
           "Beim Implementieren zuerst 1-Seiten-Tabellen, Beziehungen und dann Daten anlegen. Einfache SQL-Abfragen folgen der Struktur SELECT … FROM … WHERE … ORDER BY ….",
         ),
         rule: "Implementierungsreihenfolge: erst Tabellen & Beziehungen, dann 1-Seiten-Daten, dann n-Seiten-Daten. Abfrage: SELECT – FROM – WHERE – ORDER BY.",
@@ -511,7 +531,7 @@ export const STAGES_DB: Stage[] = [
         lab: labSqlSelect,
         exercises: [
           exSqlUmsatzRechnen,
-          exSqlKeyword,
+          exSqlSelectKeyword,
         ],
       }),
       buildLesson("db-sql", "2", 2, {
@@ -539,7 +559,7 @@ export const STAGES_DB: Stage[] = [
               shortLabel: "GROUP BY & HAVING",
               title: "Aggregieren und Gruppen filtern",
               summary: "SUM, COUNT, AVG, MIN und MAX fassen Gruppen zusammen; HAVING filtert anschließend nach dem Gruppenergebnis.",
-              example: "GROUP BY k.Ort HAVING SUM(b.Menge * b.Preis) >= 700",
+              example: "GROUP BY k.Ort HAVING SUM(p.Menge * a.Preis) >= 700",
             },
             {
               id: "action",
@@ -585,7 +605,7 @@ export const STAGES_DB: Stage[] = [
               cc("Du willst für das Jahr 2026 den Umsatz pro Kunde berechnen, aber nur Kunden mit mehr als 2 Bestellungen ausgeben. Wo stehen Jahresfilter und Bestellanzahl-Filter?", "Jahr = 2026 in WHERE, COUNT(*) > 2 in HAVING nach GROUP BY KNr", ["Beide Bedingungen gemeinsam in WHERE", "Beide Bedingungen gemeinsam in HAVING ohne GROUP BY"], "Das Jahr ist ein Einzelzeilenmerkmal (WHERE), die Bestellanzahl pro Kunde ein Gruppenmerkmal (HAVING).", "Trenne Einzelzeilenkriterium von Gruppenkriterium."),
             ],
           ),
-          exSqlKeyword,
+          exSqlJoinKeyword,
         ],
       }),
     ],
@@ -671,7 +691,7 @@ export const STAGES_DB: Stage[] = [
             ],
             [
               cc("Beim Testen eines neuen Eingabeformulars springt der Cursor beim Drücken der Tab-Taste wirr zwischen Kopfzeile, Fußbereich und Mitte hin und her. Welcher Ergonomiemangel liegt vor?", "Unlogische Aktivierreihenfolge (Tab-Index) der Eingabefelder", ["Verletzung der 3. Normalform in der Tabelle", "Fehlende Verschlüsselung der Netzwerkverbindung"], "Eine saubere Tab-Reihenfolge von oben nach unten (bzw. links nach rechts) beschleunigt Tastatureingaben und senkt Ermüdung.", "Was steuert die Bewegung des Eingabefokus bei der Tab-Taste?"),
-              cc("Ein kleines Unternehmen möchte, dass Praktikantinnen nur Bestellungen erfassen, aber versehentlich keine Tabellenstrukturen ändern können. Welche Maßnahme im Datenmanagement hilft direkt?", "Ein Startformular als Navigation einrichten und direkte Tabellenansichten ausblenden", ["Allen Nutzerinnen die SQL-Konsole als Startbildschirm öffnen", "Die Beziehungen zwischen den Tabellen entfernen"], "Eine geführte Formular-Navigation schützt Struktur und Daten vor Bedienfehlern.", "Wie führt man Endnutzer sicher durch eine Datenbankanwendung?"),
+              cc("Ein kleines Unternehmen möchte, dass Praktikantinnen nur Bestellungen erfassen, aber versehentlich keine Tabellenstrukturen ändern können. Welche Maßnahme im Datenmanagement hilft direkt?", "Ein Startformular als Navigation einrichten und direkte Tabellenansichten ausblenden", ["Allen Nutzerinnen die SQL-Konsole als Startbildschirm öffnen", "Die Beziehungen zwischen den Tabellen entfernen"], "Eine geführte Formular-Navigation schützt Struktur und Daten vor Bedienfehlern.", "Wie führst du Endnutzer sicher durch eine Datenbankanwendung?"),
             ],
           ),
           cases(
@@ -751,7 +771,7 @@ export const STAGES_DB: Stage[] = [
           cases(
             "bericht-praxis",
             [
-              cc("In einer gedruckten Umsatzliste taucht der Firmenname des Kunden in jeder der 15 Artikelzeilen erneut auf und Zahlen sind linksbündig statt rechtsbündig ausgerichtet. Wie optimierst du den Bericht?", "Nach Kunde gruppieren (Name einmal in den Gruppenkopf) und Beträge rechtsbündig mit einheitlicher Nachkommastelle formatieren", ["Alle Artikel in eine einzige Textzelle zusammenkopieren", "Den Bericht als unformatierte CSV-Rohdatei an den Kunden senden"], "Gruppierung schafft Übersicht, rechtsbündige Währungsformate erleichtern das Vergleichen von Beträgen.", "Wie gliedert man wiederkehrende Kopfdaten und Zahlenkolonnen sauber?"),
+              cc("In einer gedruckten Umsatzliste taucht der Firmenname des Kunden in jeder der 15 Artikelzeilen erneut auf und Zahlen sind linksbündig statt rechtsbündig ausgerichtet. Wie optimierst du den Bericht?", "Nach Kunde gruppieren (Name einmal in den Gruppenkopf) und Beträge rechtsbündig mit einheitlicher Nachkommastelle formatieren", ["Alle Artikel in eine einzige Textzelle zusammenkopieren", "Den Bericht als unformatierte CSV-Rohdatei an den Kunden senden"], "Gruppierung schafft Übersicht, rechtsbündige Währungsformate erleichtern das Vergleichen von Beträgen.", "Wie gliederst du wiederkehrende Kopfdaten und Zahlenkolonnen sauber?"),
               cc("Warum sollte der Gesamtbetrag einer Rechnung im Bericht berechnet und nicht zusätzlich als fester Wert in der Tabelle gespeichert werden?", "Weil sich berechnete Summen bei Änderungen automatisch aktualisieren und keine Inkonsistenz entsteht", ["Weil Datenbanken keine Kommazahlen speichern können", "Weil Berichte keine Tabellenfelder lesen dürfen"], "Gespeicherte Summen veralten leicht, sobald eine Positionsmenge korrigiert wird.", "Denke an Redundanz und Aktualität."),
             ],
             [

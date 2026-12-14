@@ -90,7 +90,7 @@ export const labWirkungsplan: LabDefinition = {
           out += arrow(198, 70, 322, 70, "lab-axis");
           out += text(260, 62, "+ (gleichsinnig)", "lab-text-small lab-text-strong", "middle");
           out += arrow(322, 96, 198, 96, "lab-axis");
-          out += text(260, 114, "+ (erhöht Bestand)", "lab-text-small lab-text-strong", "middle");
+          out += text(260, 114, "+ (gleichsinnig)", "lab-text-small lab-text-strong", "middle");
           out += cardBox(46, 154, 428, 138, "Wortmodell (positive Rückkopplung)", [
             "Je höher das Kapital, desto höher die jährlichen Zinsen (+).",
             "Je höher die Zinsen, desto stärker wächst das Kapital (+).",
@@ -173,7 +173,7 @@ export const labSimulationGraphen: LabDefinition = {
         { value: 3, label: "Quadratisch: Freier Fall s = ½·g·t²" },
       ],
     },
-    { type: "range", key: "param", label: "Steuerparameter (Zins % / Rate % / g)", unit: "", min: 2, max: 14, step: 2, value: 6 },
+    { type: "range", key: "param", label: "Steuerparameter (Zins / Rate / Dynamik / g)", unit: "", min: 2, max: 14, step: 2, value: 6 },
     { type: "range", key: "schritte", label: "Zeitschritte (t)", unit: "", min: 6, max: 16, step: 2, value: 10 },
   ],
   readouts: [
@@ -183,7 +183,8 @@ export const labSimulationGraphen: LabDefinition = {
       emphasis: true,
       compute: (v) => {
         const modes = ["zins", "begrenzt", "raeuber", "fall"] as const;
-        const pVal = v.modell === 1 ? v.param * 4 : v.modell === 3 ? (v.param >= 10 ? 9.81 : v.param) : v.param;
+        const gByParam: Record<number, number> = { 2: 1.62, 4: 3.72, 6: 6.0, 8: 8.87, 10: 9.81, 12: 11.15, 14: 24.79 };
+        const pVal = v.modell === 1 ? v.param * 4 : v.modell === 3 ? (gByParam[v.param] ?? v.param) : v.param;
         const sim = simulateSeries(modes[v.modell], pVal, v.schritte);
         const last = sim.points[sim.points.length - 1];
         if (v.modell === 2 && sim.secondary) {
@@ -212,13 +213,13 @@ export const labSimulationGraphen: LabDefinition = {
     },
     {
       id: "raeuber-schwingung",
-      text: "Beobachte die gekoppelte Schwingung im Räuber-Beute-Modell",
+      text: "Beobachte die phasenverschobenen Maxima im Räuber-Beute-Modell",
       check: (v) => v.modell === 2,
     },
     {
       id: "freier-fall",
-      text: "Simuliere den quadratischen Verlauf beim freien Fall (Parameter >= 10 → g = 9,81)",
-      check: (v) => v.modell === 3 && v.param >= 10,
+      text: "Simuliere den quadratischen Verlauf beim freien Fall auf der Erde (Parameter 10 → g = 9,81 m/s²)",
+      check: (v) => v.modell === 3 && v.param === 10,
     },
   ],
   witnesses: {
@@ -229,7 +230,17 @@ export const labSimulationGraphen: LabDefinition = {
   view: {
     render(v) {
       const modes = ["zins", "begrenzt", "raeuber", "fall"] as const;
-      const pVal = v.modell === 1 ? v.param * 4 : v.modell === 3 ? (v.param >= 10 ? 9.81 : v.param) : v.param;
+      const gByParam: Record<number, { g: number; body: string }> = {
+        2: { g: 1.62, body: "Mond" },
+        4: { g: 3.72, body: "Mars" },
+        6: { g: 6.0, body: "Planet" },
+        8: { g: 8.87, body: "Venus" },
+        10: { g: 9.81, body: "Erde" },
+        12: { g: 11.15, body: "Neptun" },
+        14: { g: 24.79, body: "Jupiter" },
+      };
+      const fallInfo = gByParam[v.param] ?? { g: v.param, body: "Körper" };
+      const pVal = v.modell === 1 ? v.param * 4 : v.modell === 3 ? fallInfo.g : v.param;
       const sim = simulateSeries(modes[v.modell], pVal, v.schritte);
       const allVals = [...sim.points, ...(sim.secondary ?? [])];
       const maxY = Math.max(10, ...allVals) * 1.1;
@@ -248,7 +259,15 @@ export const labSimulationGraphen: LabDefinition = {
         ]);
 
       let out = open("Simulationsgraph für exponentielles, begrenztes, oszillierendes und quadratisches Wachstum");
-      out += text(20, 26, `${sim.label} (t = 0..${v.schritte})`, "lab-text-small lab-text-strong");
+      const paramText =
+        v.modell === 0
+          ? `p = ${pVal} %`
+          : v.modell === 1
+            ? `k = ${pVal} %`
+            : v.modell === 2
+              ? `Dynamik ${pVal}`
+              : `${fallInfo.body}: g = ${fmt(pVal, 2)} m/s²`;
+      out += text(20, 26, `${sim.label} (${paramText}, t = 0..${v.schritte})`, "lab-text-small lab-text-strong");
       out += rect(16, 36, 488, 240, "lab-fill-a", 'rx="10"');
 
       // Axes & grid
@@ -268,15 +287,15 @@ export const labSimulationGraphen: LabDefinition = {
 
       if (sim.secondary) {
         const pts2 = toPts(sim.secondary);
-        out += polyline(pts2, "lab-curve-secondary");
+        out += polyline(pts2, "lab-curve-secondary", 'stroke-dasharray="6 4"');
         out += text(right - 8, top + 14, "— Beute   --- Räuber", "lab-text-small lab-text-strong", "end");
       }
 
       const critique = [
         "Exponentiell: ungebremstes Wachstum → real meist zeitlich begrenzt.",
-        "Begrenzt: nähert sich asymptotisch der Kapazitätsgrenze S = 1.000.",
+        `Begrenzt (k = ${pVal} %): nähert sich asymptotisch der Grenze S = 1.000.`,
         "Räuber-Beute: Räubermaximum folgt zeitversetzt auf Beutemaximum.",
-        `Freier Fall (g = ${fmt(pVal, 2)} m/s²): Parabel s = ½·g·t² ohne Luftreibung.`,
+        `Freier Fall (${fallInfo.body}, g = ${fmt(pVal, 2)} m/s²): Parabel s = ½·g·t² ohne Luftreibung.`,
       ][v.modell];
       out += rect(16, 286, 488, 42, "lab-fill-c", 'rx="8"');
       out += text(28, 311, critique, "lab-text-small lab-text-strong");
@@ -329,7 +348,12 @@ export const labOoaUml: LabDefinition = {
     {
       key: "art",
       label: "Modellkategorie",
-      compute: (v) => (v.sicht === 1 ? "Statisches Strukturmodell" : "Dynamisches Verhaltensmodell"),
+      compute: (v) =>
+        v.sicht === 0
+          ? "Funktionales Anforderungsmodell (Akteure & Anwendungsfälle)"
+          : v.sicht === 1
+            ? "Statisches Strukturmodell"
+            : "Dynamisches Verhaltensmodell",
     },
   ],
   goals: [
@@ -384,9 +408,9 @@ export const labOoaUml: LabDefinition = {
         }
       } else if (v.sicht === 1) {
         out += text(20, 24, "Klassendiagramm mit Assoziationen (statische Struktur)", "lab-text-small lab-text-strong");
-        out += umlClassBox(18, 52, 146, "Kunde", ["− kNr : int", "− name : String"], ["+ ausleihen()"], "lab-fill-a");
-        out += umlClassBox(190, 52, 146, "Ausleihe", ["− start : Datum", "− dauer : int"], ["+ preis() : double"], "lab-fill-ok");
-        out += umlClassBox(362, 52, 140, "Fahrrad", ["− radNr : int", "− frei : boolean"], ["+ sperren()"], "lab-fill-a");
+        out += umlClassBox(18, 52, 146, "Kunde", ["- kNr : int", "- name : String"], ["+ ausleihen()"], "lab-fill-a");
+        out += umlClassBox(190, 52, 146, "Ausleihe", ["- start : Datum", "- dauer : int"], ["+ preis() : double"], "lab-fill-ok");
+        out += umlClassBox(362, 52, 140, "Fahrrad", ["- radNr : int", "- frei : boolean"], ["+ sperren()"], "lab-fill-a");
         out += line(164, 116, 190, 116, "lab-axis");
         out += text(172, 108, "1", "lab-text-small", "middle");
         out += text(184, 130, "0..*", "lab-text-small", "middle");
@@ -396,7 +420,7 @@ export const labOoaUml: LabDefinition = {
         out += cardBox(18, 214, 484, 96, "Ableitung aus der Fachbeschreibung", [
           "Substantive → Klassen (Kunde, Ausleihe, Fahrrad) & Attribute.",
           "Verben → Methoden (ausleihen, preis, sperren) & Assoziationen.",
-          v.detail === 1 ? "Zusatzklasse Defektmeldung optional an Fahrrad (1 : 0..*)." : "Multiplizitäten sichern die logischen Beziehungen ab.",
+          v.detail === 1 ? "Erweiterung: Ausleihe prüft frei und ruft sperren() bzw. preis() auf." : "Multiplizitäten sichern die logischen Beziehungen ab.",
         ], "lab-fill-c");
       } else {
         out += text(20, 24, "Aktivitätsdiagramm: Ablauf „Fahrrad ausleihen“ (dynamisch)", "lab-text-small lab-text-strong");
@@ -789,10 +813,11 @@ export const labErpMrp: LabDefinition = {
       const netto = mrpNetRequirement(v.brutto, v.lager, v.offen, v.sicherheit);
       const maxScale = 200;
 
+      const diff = gesamtBedarf - deckung;
       let out = open("Maßstäbliche Balkengrafik zur MRP-Nettobedarfsrechnung im ERP-System");
       out += cardBox(16, 12, 488, 66, "MRP-Formel (Material Requirements Planning)", [
         `Nettobedarf = max(0; Bruttobedarf + Sicherheitsbestand − Lager − offene Bestellungen)`,
-        `Rechnung: ${v.brutto} + ${v.sicherheit} − ${v.lager} − ${v.offen} = ${gesamtBedarf - deckung}  →  Bestellvorschlag: ${netto} Stk.`,
+        `Rechnung: max(0; ${v.brutto} + ${v.sicherheit} − ${v.lager} − ${v.offen}) = max(0; ${fmt(diff, 0)}) = ${netto} Stk.`,
       ], "lab-fill-c");
 
       out += rect(16, 92, 488, 232, "lab-fill-a", 'rx="10"');
@@ -1014,9 +1039,14 @@ export const labVorgehensmodelle: LabDefinition = {
       }
 
       const fit = (v.aenderung === 0 && v.modell <= 1) || (v.aenderung === 1 && v.modell >= 2);
+      const advice = fit
+        ? "Dieses Modell passt gut zu den Rahmenbedingungen des Projekts."
+        : v.aenderung === 0
+          ? "Bei stabilen, klaren Vorgaben bieten Wasserfall- oder V-Modell weniger Abstimmungsaufwand."
+          : "Bei häufigen Änderungen besser ein iteratives/agiles Modell (Spiralmodell oder Scrum) wählen.";
       out += rect(16, 250, 488, 74, fit ? "lab-fill-ok" : "lab-fill-c", 'rx="8"');
       out += text(28, 276, `Situation: ${v.aenderung === 0 ? "Stabile Anforderungen" : "Häufige Änderungen"} → Passung: ${fit ? "Hoch ✓" : "Gering ⚠"}`, "lab-text-small lab-text-strong");
-      out += text(28, 302, fit ? "Dieses Modell passt gut zu den Rahmenbedingungen des Projekts." : "Bei häufigen Änderungen besser ein iteratives/agiles Modell (Spiralmodell oder Scrum) wählen.", "lab-text-small");
+      out += text(28, 302, advice, "lab-text-small");
       return out + "</svg>";
     },
   },

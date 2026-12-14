@@ -107,7 +107,7 @@ const exErpMrpRechnen: ExerciseGenerator = {
     for (let i = 0; i < 8; i++) {
       brutto = rng.int(5, 14) * 10;
       lager = rng.int(1, 6) * 10;
-      offen = rng.int(0, 3) * 10;
+      offen = rng.int(1, 3) * 10;
       sicherheit = level === 1 ? 10 : rng.pick([15, 20, 25]);
       if (brutto + sicherheit <= lager + offen) continue;
       prompt =
@@ -159,7 +159,7 @@ const exGanttDauer: ExerciseGenerator = {
       t = rng.int(1, 3);
       prompt =
         level === 1
-          ? `Ein IT-Projekt hat folgende Phasen: Analyse (${a} Wo.), Entwurf (${e} Wo.), danach PARALLEL Datenbank (${b} Wo.) und Oberfläche (${f} Wo.), abschließend Test (${t} Wo.). Berechne die minimale Gesamtdauer in Wochen.`
+          ? `Ein IT-Projekt hat folgende Phasen: Analyse (${a} Wo.), Entwurf (${e} Wo.), danach parallel Datenbank (${b} Wo.) und Oberfläche (${f} Wo.), abschließend Test (${t} Wo.). Berechne die minimale Gesamtdauer in Wochen.`
           : `Für die Projektplanung im Gantt-Diagramm folgen aufeinander: Analyse (${a} Wo.) → Entwurf (${e} Wo.) → parallele Umsetzung (Backend ${b} Wo. und Frontend ${f} Wo.) → Abnahmetest (${t} Wo.). Bestimme die Gesamtdauer entlang des kritischen Pfads.`;
       if (prompt !== previousPrompt) break;
     }
@@ -168,7 +168,7 @@ const exGanttDauer: ExerciseGenerator = {
       prompt,
       given: [
         `Sequenziell: Analyse ${a} Wo., Entwurf ${e} Wo., Test ${t} Wo.`,
-        `Parallel: Datenbank ${b} Wo. || Oberfläche ${f} Wo.`,
+        `Parallel: Datenbank (${b} Wo.) und Oberfläche (${f} Wo.)`,
       ],
       formulaHint: "Bei parallelen Arbeitspaketen zählt immer die längere Dauer: max(Datenbank, Oberfläche).",
       fields: [
@@ -257,10 +257,10 @@ export const STAGES_MOD_ERP_PROJ: Stage[] = [
         ],
         quiz: [
           "In einem geschlossenen Wirkungskreis wirken zwei Pfeile: ‚Mehr Beute führt zu mehr Räubern (+)‘ und ‚Mehr Räuber führen zu weniger Beute (−)‘. Welche Art von Rückkopplung liegt vor?",
-          "Eine negative (ausgleichende) Rückkopplung",
+          "Eine negative (ausgleichende) Rückkopplung, die mit Verzögerung zu Schwingungen führt",
           "Eine rein positive (unbegrenzt verstärkende) Rückkopplung",
           "Gar keine Rückkopplung, weil es nur zwei Größen sind",
-          "Eine ungerade Anzahl von Minuszeichen in der Schleife ergibt eine negative, gegensteuernde Rückkopplung.",
+          "Eine ungerade Anzahl von Minuszeichen in der Schleife ergibt eine negative, gegensteuernde Rückkopplung; im Räuber-Beute-System erzeugt die Verzögerung charakteristische Schwingungen.",
         ],
         lab: labWirkungsplan,
         exercises: [
@@ -272,13 +272,13 @@ export const STAGES_MOD_ERP_PROJ: Stage[] = [
             ],
             [
               cc("Ein Heizungsthermostat misst die Raumtemperatur: Steigt die Temperatur über den Sollwert, sinkt die Heizleistung (−); geringere Heizleistung lässt die Temperatur wieder sinken (+). Welches Systemverhalten folgt daraus?", "Negative Rückkopplung – die Temperatur pendelt sich stabil am Sollwert ein", ["Unbegrenztes exponentielles Aufheizen", "Dauerhafter Abfall auf 0 °C"], "Negative Rückkopplung regelt Abweichungen zurück auf das Gleichgewicht.", "Multipliziere die Wirkungs-Vorzeichen im geschlossenen Kreis."),
-              cc("Warum lässt man bei einem ersten Wortmodell zum freien Fall zunächst Wind, Erdkrümmung und Luftfeuchtigkeit weg?", "Bewusste Abstraktion: Man beschränkt sich auf die wesentlichen Einflussgrößen und erweitert das Modell erst, wenn die Abweichung zu groß ist", ["Weil Computer maximal zwei Variablen verarbeiten können", "Weil Luftwiderstand in der Realität nicht existiert"], "Gute Modellierung beginnt einfach, prüft am realen System und verfeinert gezielt.", "Was bedeutet Abstraktion in der Modellbildung?"),
+              cc("Warum lässt du bei einem ersten Wortmodell zum freien Fall zunächst Wind, Erdkrümmung und Luftfeuchtigkeit weg?", "Bewusste Abstraktion: Du beschränkst dich auf die wesentlichen Einflussgrößen und erweiterst das Modell erst, wenn die Abweichung zu groß ist", ["Weil Computer maximal zwei Variablen verarbeiten können", "Weil Luftwiderstand in der Realität nicht existiert"], "Gute Modellierung beginnt einfach, prüft am realen System und verfeinert gezielt.", "Was bedeutet Abstraktion in der Modellbildung?"),
             ],
           ),
           cases(
             "modellstufen-zuordnen",
             [
-              cc("In welcher Reihenfolge konkretisierst du ein Simulationsmodell systematisch?", "Systemanalyse → Wortmodell → Kausaldiagramm/Wirkungsplan → Flussdiagramm & Modellgleichungen", ["Modellgleichungen → Systemanalyse → Wortmodell", "Simulation → Systemanalyse → Kausaldiagramm"], "Man arbeitet sich von der verbalen Problembeschreibung schrittweise bis zur rechnerischen Form vor.", "Welcher Schritt steht ganz am Anfang jeder Modellierung?"),
+              cc("In welcher Reihenfolge konkretisierst du ein Simulationsmodell systematisch?", "Systemanalyse → Wortmodell → Kausaldiagramm/Wirkungsplan → Flussdiagramm & Modellgleichungen", ["Modellgleichungen → Systemanalyse → Wortmodell", "Simulation → Systemanalyse → Kausaldiagramm"], "Du arbeitest dich von der verbalen Problembeschreibung schrittweise bis zur rechnerischen Form vor.", "Welcher Schritt steht ganz am Anfang jeder Modellierung?"),
               cc("Was unterscheidet einen Parameter (z. B. Zinssatz p = 5 %) von einer Zustandsgröße (z. B. Kapital K)?", "Der Parameter bleibt während eines Simulationslaufs als Stellgröße fest (oder wird variiert), während sich die Zustandsgröße in jedem Zeitschritt ändert", ["Parameter können niemals Zahlen sein", "Zustandsgrößen verändern sich während der Simulation nicht"], "Über Parameter untersuchst du verschiedene Szenarien (‚Was wäre wenn?‘).", "Welche Größe änderst du vor dem Lauf als Szenario-Einstellung?"),
             ],
             [
@@ -455,7 +455,7 @@ export const STAGES_MOD_ERP_PROJ: Stage[] = [
               cc("Was stellt eine Raute im UML-Aktivitätsdiagramm dar?", "Eine Verzweigung (Entscheidung) oder Zusammenführung mit Bedingungen in eckigen Klammern, z. B. [frei]", ["Eine Datenbanktabelle", "Einen menschlichen Akteur"], "Rauten lenken den Kontrollfluss anhand von Wächterbedingungen (Guards).", "Welches Symbol kennen wir auch schon aus dem PAP für Entscheidungen?"),
             ],
             [
-              cc("Ein Team zeichnet im Klassendiagramm eine direkte Assoziation zwischen <code>Student</code> (0..*) und <code>Pruefung</code> (0..*), muss aber zusätzlich pro Prüfungsversuch eine Note und ein Datum speichern. Wie löst man das in der OOA?", "Eine eigene Fachklasse (oder Assoziationsklasse) ‚Pruefungsversuch‘ mit Attributen note und datum zwischen Student und Pruefung einführen", ["Die Note als Liste in der Klasse Student speichern", "Auf die Speicherung des Datums verzichten"], "Merkmale, die erst aus der Kombination zweier Objekte entstehen, gehören in eine eigene Verbindungs-/Fachklasse.", "Wohin gehören Attribute, die nur für eine konkrete Paarung gelten?"),
+              cc("Ein Team zeichnet im Klassendiagramm eine direkte Assoziation zwischen <code>Student</code> (0..*) und <code>Pruefung</code> (0..*), muss aber zusätzlich pro Prüfungsversuch eine Note und ein Datum speichern. Wie löst du das in der OOA?", "Eine eigene Fachklasse (oder Assoziationsklasse) ‚Pruefungsversuch‘ mit Attributen note und datum zwischen Student und Pruefung einführen", ["Die Note als Liste in der Klasse Student speichern", "Auf die Speicherung des Datums verzichten"], "Merkmale, die erst aus der Kombination zweier Objekte entstehen, gehören in eine eigene Verbindungs-/Fachklasse.", "Wohin gehören Attribute, die nur für eine konkrete Paarung gelten?"),
               cc("Worin unterscheidet sich die Objektorientierte Analyse (OOA) vom späteren objektorientierten Entwurf / der Implementierung?", "Die OOA klärt sprachunabhängig die fachlichen Anforderungen (WAS soll das System leisten?), Entwurf & Code klären die technische Umsetzung (WIE in Java/C#/SQL?)", ["In der OOA schreibt man sofort fertigen Maschinencode", "Die OOA verzichtet vollständig auf Diagramme"], "Die saubere Trennung verhindert, dass technische Details die fachliche Klärung mit dem Kunden überdecken.", "Unterscheide ‚Was (fachlich)‘ und ‚Wie (technisch)‘."),
             ],
           ),
@@ -625,7 +625,7 @@ export const STAGES_MOD_ERP_PROJ: Stage[] = [
             "erp-fibu-auswerten",
             [
               cc("Ein Kunde begleicht seine offene Rechnung über 1.190 € per Banküberweisung. Wie wird dieser Vorgang im ERP verbucht und was ändert sich in der OP-Liste?", "Bank (Soll) an Forderungen / Debitor (Haben) 1.190 €; der Offene Posten gilt als ausgeglichen", ["Umsatzerlöse werden noch einmal um 1.190 € erhöht", "Die ursprüngliche Rechnung wird gelöscht"], "Die Zahlung tauscht Forderung gegen Bankguthaben (Aktivtausch) und schließt den Offenen Posten revisionssicher.", "Was passiert mit der Forderung, wenn der Kunde bezahlt?"),
-              cc("Warum darf eine bereits festgeschriebene fehlerhafte Buchung in einem ERP-System nicht einfach spurlos gelöscht werden?", "Wegen der Revisionssicherheit (GoBD): Korrekturen erfolgen nachvollziehbar über eine Stornobuchung und Neubuchung", ["Weil die Taste Entf in ERP-Programmen defekt ist", "Weil Stornobuchungen mehr Speicherplatz sparen"], "Jede Änderung im Rechnungswesen muss lückenlos prüfbar bleiben.", "Wie korrigiert man Fehler in der Buchhaltung ordnungsgemäß?"),
+              cc("Warum darf eine bereits festgeschriebene fehlerhafte Buchung in einem ERP-System nicht einfach spurlos gelöscht werden?", "Wegen der Revisionssicherheit (GoBD): Korrekturen erfolgen nachvollziehbar über eine Stornobuchung und Neubuchung", ["Weil die Taste Entf in ERP-Programmen defekt ist", "Weil Stornobuchungen mehr Speicherplatz sparen"], "Jede Änderung im Rechnungswesen muss lückenlos prüfbar bleiben.", "Wie korrigierst du Fehler in der Buchhaltung ordnungsgemäß?"),
             ],
             [
               cc("In der OP-Liste der Debitoren stehen drei überfällige Rechnungen eines Stammkunden über insgesamt 8.400 €. Welche betriebliche Auswertung und Maßnahme unterstützt das ERP-Modul direkt?", "Automatischer Mahnvorschlag (Mahnwesen) und Prüfung des Kreditlimits vor neuen Lieferungen", ["Automatisches Löschen des Kundenstammsatzes", "Umwandlung des Debitors in einen Artikel"], "Die OP-Auswertung verbindet FiBu direkt mit Risikosteuerung und Mahnwesen.", "Welche Folgeaktion stützt sich auf überfällige Offene Posten?"),
@@ -860,7 +860,7 @@ export const STAGES_MOD_ERP_PROJ: Stage[] = [
         },
         html: explain(
           [
-            "Ein <strong>IT-Projekt</strong> ist ein einmaliges, zeitlich begrenztes Vorhaben mit klarem Ziel und konkretem Bezug zur Ausbildungsrichtung. Zu Beginn stehen <strong>Projektorganisation</strong> (Teambildung, verbindliche Rollen, Kommunikationsregeln, Projektphasen) und eine messbare <strong>Zielformulierung</strong> (z. B. nach SMART: spezifisch, messbar, ausführbar, realistisch, terminiert).",
+            "Ein <strong>IT-Projekt</strong> ist ein einmaliges, zeitlich begrenztes Vorhaben mit klarem Ziel und konkretem Bezug zur Ausbildungsrichtung. Zu Beginn stehen <strong>Projektorganisation</strong> (Teambildung, verbindliche Rollen, Kommunikationsregeln, Projektphasen) und eine messbare <strong>Zielformulierung</strong> (z. B. nach SMART: spezifisch, messbar, attraktiv, realistisch, terminiert).",
             "In der <strong>Projektdokumentation</strong> unterscheidest du zwei zentrale Dokumente: Das <strong>Lastenheft</strong> stammt vom Auftraggeber und beschreibt <em>WAS</em> das System leisten soll und <em>WOFÜR</em> es gebraucht wird. Das <strong>Pflichtenheft</strong> erstellt der Auftragnehmer (das Projektteam) als verbindliche Antwort: Es präzisiert <em>WIE</em> und <em>WOMIT</em> die Anforderungen technisch umgesetzt werden und dient später als Maßstab für die Abnahme.",
             "Für die Zeitplanung nutzt du ein <strong>Gantt-Diagramm</strong> (Balkenplan): Jedes Arbeitspaket liegt als maßstäblicher Balken auf der Zeitachse, Abhängigkeiten und Meilensteine sind sichtbar. Bei parallelen Arbeitspaketen bestimmt das längere Paket die Gesamtdauer. Die längste Kette ohne Zeitpuffer heißt <strong>kritischer Pfad</strong> – verzögert sich dort ein Paket um eine Woche, verschiebt sich der gesamte Abgabetermin um eine Woche.",
           ],
@@ -1020,7 +1020,7 @@ export const STAGES_MOD_ERP_PROJ: Stage[] = [
           [
             "Eine <strong>iterative Vorgehensweise</strong> zerlegt die Umsetzung deines IT-Projekts in mehrere überschaubare Durchläufe (Iterationen): Schon früh existiert ein lauffähiger Kern, der in jeder Runde erweitert, getestet und gezielt verbessert wird. So deckst du technische Hürden oder Missverständnisse auf, solange noch Zeit zum Nachsteuern bleibt.",
             "Begleitend <strong>dokumentierst und evaluierst</strong> du die Bearbeitungsschritte laufend statt erst am Abend vor der Abgabe: Kurze Protokolle zu Entscheidungen, aufgetretenen Fehlern, Änderungen am Zeitplan und Testprotokolle gegen das Pflichtenheft machen den Weg nachvollziehbar und sichern die Qualität objektiv ab.",
-            "Zum Abschluss <strong>präsentierst</strong> du die Projektergebnisse adressatengerecht (Problemstellung → Lösungsarchitektur → vorbereitete Live-Demo mit Backup → Fazit) und <strong>reflektierst</strong> die Bearbeitung <em>kritisch, aber wertschätzend</em>: Was hat im Team und technisch überzeugt? Wo lagen echte Risiken oder Zeitfresser? Welche konkreten Verbesserungen nehmt ihr fürs nächste Projekt mit?",
+            "Zum Abschluss <strong>präsentierst</strong> du die Projektergebnisse adressatengerecht (Problemstellung → Lösungsarchitektur → vorbereitete Live-Demo mit Backup → Fazit) und <strong>reflektierst</strong> die Bearbeitung <em>kritisch, aber wertschätzend</em>: Was hat im Team und technisch überzeugt? Wo lagen echte Risiken oder Zeitfresser? Welche konkreten Verbesserungen nimmst du fürs nächste Projekt mit?",
           ],
           "In der Projektreflexion formuliert das Team statt ‚Das Zeitmanagement war schlecht‘ konkret und wertschätzend: ‚Die Datenbankmodellierung in Iteration 1 war sehr gründlich und hat die SQL-Abfragen erleichtert. In Iteration 2 haben wir den Testaufwand um 3 Tage unterschätzt – beim nächsten Projekt planen wir dafür von Beginn an einen festen Puffer ein.‘",
           "Iteratives Arbeiten mit laufender Dokumentation und Soll-Ist-Evaluation sichert Qualität; eine klare Präsentation und eine sachlich-wertschätzende Reflexion runden jedes IT-Projekt professionell ab.",

@@ -169,7 +169,12 @@ export const labArchitekturEr: LabDefinition = {
       key: "tabellen",
       label: "Anzahl relationaler Tabellen",
       emphasis: true,
-      compute: (v) => (v.kardinalitaet === 2 ? "3 Tabellen (inkl. Beziehungstabelle)" : "2 Tabellen (Fremdschlüssel auf n-Seite / Partnerseite)"),
+      compute: (v) =>
+        v.kardinalitaet === 2
+          ? "3 Tabellen (inkl. Beziehungstabelle)"
+          : v.kardinalitaet === 0
+            ? "2 Tabellen (Fremdschlüssel mit UNIQUE) oder 1 Tabelle"
+            : "2 Tabellen (Fremdschlüssel auf der n-Seite)",
     },
     {
       key: "regel",
@@ -207,9 +212,9 @@ export const labArchitekturEr: LabDefinition = {
     render(v) {
       let out = open("ER-Diagramm und Abbildung in relationale Tabellen plus Drei-Ebenen-Architektur");
       const pairs = [
-        { left: "Schueler", right: "Ausweis", rel: "besitzt", cL: "1", cR: "1" },
+        { left: "Schüler", right: "Ausweis", rel: "besitzt", cL: "1", cR: "1" },
         { left: "Kunde", right: "Bestellung", rel: "erteilt", cL: "1", cR: "n" },
-        { left: "Bestellung", right: "Artikel", rel: "enthaelt", cL: "n", cR: "m" },
+        { left: "Bestellung", right: "Artikel", rel: "enthält", cL: "n", cR: "m" },
       ];
       const p = pairs[v.kardinalitaet];
 
@@ -346,8 +351,8 @@ export const labNormalformen: LabDefinition = {
     render(v) {
       let out = open("Normalisierung von 0NF bis 3NF und Integritätsbedingungen");
       const titles = [
-        "0NF: BestNr | ArtikelListe | KNr | PLZ | Ort",
-        "1NF: PK(BestNr, ArtNr) | ArtName | KNr | PLZ | Ort",
+        "0NF: BestNr | ArtikelListe | Menge | KNr | PLZ | Ort",
+        "1NF: PK(BestNr, ArtNr) | ArtName | Menge | KNr | PLZ | Ort",
         "2NF: Pos(BestNr, ArtNr, Menge) + Art(ArtNr, ArtName) + Kunde(KNr, PLZ, Ort)",
         "3NF: + Ort(PLZ, OrtName) ausgegliedert – keine transitive Abhängigkeit",
       ];
@@ -362,9 +367,9 @@ export const labNormalformen: LabDefinition = {
 
       out += cardBox(20, 58, 480, 128, titles[v.stufe],
         v.stufe === 0
-          ? ["Zeile 1: 101 | 'Switch, Kabel' | K01 | 80331 | München", "Verstoß: Mehrere Werte in einer Zelle (nicht atomar).", "Lösung: Eine Position pro Zeile, zusammengesetzter PK (BestNr, ArtNr)."]
+          ? ["Zeile 1: 101 | 'Switch, Kabel' | '2, 12' | K01 | 80331 | München", "Verstoß: Mehrere Werte in einer Zelle (nicht atomar).", "Lösung: Eine Position pro Zeile, zusammengesetzter PK (BestNr, ArtNr)."]
           : v.stufe === 1
-            ? ["Position: (101, A1) | Switch | K01 | 80331 | München", "Verstoß: ArtName hängt nur von ArtNr (Teil des PK) ab.", "Lösung: Tabelle Artikel(ArtNr, ArtName) auslagern."]
+            ? ["Position: (101, A1) | Switch | 2 | K01 | 80331 | München", "Verstoß: ArtName hängt nur von ArtNr (Teil des PK) ab.", "Lösung: Tabelle Artikel(ArtNr, ArtName) auslagern."]
             : v.stufe === 2
               ? ["Kunde(KNr, Name, PLZ, Ort): K01 → 80331 → München", "Verstoß: Ort hängt transitiv über PLZ von KNr ab.", "Lösung: Tabelle Ort(PLZ, OrtName) auslagern."]
               : ["Position(BestNr, ArtNr, Menge) · Artikel(ArtNr, ArtName)", "Kunde(KNr, Name, FK: PLZ) · Ort(PLZ, OrtName)", "Ergebnis: Atomar, voll funktional abhängig, nicht transitiv."],
@@ -524,8 +529,8 @@ export const labSqlJoinAgg: LabDefinition = {
         { value: 2, label: "Kunde" },
       ],
     },
-    { type: "range", key: "havingMin", label: "HAVING SUM(Umsatz) >=", unit: "€", min: 0, max: 900, step: 100, value: 0 },
-    { type: "range", key: "rabatt", label: "Aktionsabfrage UPDATE: Preisänderung", unit: "%", min: -20, max: 20, step: 5, value: 0 },
+    { type: "range", key: "havingMin", label: "HAVING SUM(Umsatz) ≥", unit: "€", min: 0, max: 900, step: 100, value: 0 },
+    { type: "range", key: "rabatt", label: "Aktionsabfrage UPDATE (Kategorie Netzwerk)", unit: "%", min: -20, max: 20, step: 5, value: 0 },
   ],
   readouts: [
     {
@@ -534,7 +539,12 @@ export const labSqlJoinAgg: LabDefinition = {
       emphasis: true,
       compute: (v) => {
         const fields = ["ort", "kategorie", "kunde"] as const;
-        const scaled = SAMPLE_ORDERS.map((r) => ({ ...r, preis: Math.round(r.preis * (1 + v.rabatt / 100) * 100) / 100 }));
+        const factor = 1 + v.rabatt / 100;
+        const scaled = SAMPLE_ORDERS.map((r) =>
+          r.kategorie === "Netzwerk"
+            ? { ...r, preis: Math.round(r.preis * factor * 100) / 100 }
+            : r,
+        );
         const groups = groupOrderRevenue(scaled, fields[v.gruppierung]).filter((g) => g.total >= v.havingMin);
         return `${groups.length} Gruppe(n)`;
       },
@@ -544,9 +554,16 @@ export const labSqlJoinAgg: LabDefinition = {
       label: "Umsatzstärkste Gruppe",
       compute: (v) => {
         const fields = ["ort", "kategorie", "kunde"] as const;
-        const scaled = SAMPLE_ORDERS.map((r) => ({ ...r, preis: Math.round(r.preis * (1 + v.rabatt / 100) * 100) / 100 }));
+        const factor = 1 + v.rabatt / 100;
+        const scaled = SAMPLE_ORDERS.map((r) =>
+          r.kategorie === "Netzwerk"
+            ? { ...r, preis: Math.round(r.preis * factor * 100) / 100 }
+            : r,
+        );
         const groups = groupOrderRevenue(scaled, fields[v.gruppierung]).filter((g) => g.total >= v.havingMin);
-        return groups[0] ? `${groups[0].group} (${fmt(groups[0].total, 0)} €)` : "keine";
+        if (!groups[0]) return "keine";
+        const dec = Number.isInteger(groups[0].total) ? 0 : 2;
+        return `${groups[0].group} (${fmt(groups[0].total, dec)} €)`;
       },
     },
   ],
@@ -563,7 +580,7 @@ export const labSqlJoinAgg: LabDefinition = {
     },
     {
       id: "update-aktion",
-      text: "Simuliere eine UPDATE-Preiserhöhung um 10 %",
+      text: "Simuliere eine UPDATE-Preiserhöhung um 10 % für Kategorie 'Netzwerk'",
       check: (v) => v.rabatt === 10,
     },
   ],
@@ -578,7 +595,11 @@ export const labSqlJoinAgg: LabDefinition = {
       const labels = ["Ort", "Kategorie", "Kunde"];
       const key = fields[v.gruppierung];
       const factor = 1 + v.rabatt / 100;
-      const scaled = SAMPLE_ORDERS.map((r) => ({ ...r, preis: Math.round(r.preis * factor * 100) / 100 }));
+      const scaled = SAMPLE_ORDERS.map((r) =>
+        r.kategorie === "Netzwerk"
+          ? { ...r, preis: Math.round(r.preis * factor * 100) / 100 }
+          : r,
+      );
       const groups = groupOrderRevenue(scaled, key);
       const maxVal = Math.max(1000, ...groups.map((g) => g.total));
 
@@ -586,7 +607,7 @@ export const labSqlJoinAgg: LabDefinition = {
       const updateNote =
         v.rabatt === 0
           ? "Keine UPDATE-Änderung aktiv."
-          : `UPDATE Artikel SET Preis = Preis * ${fmt(factor, 2)};`;
+          : `UPDATE Artikel SET Preis = Preis * ${factor.toFixed(2)} WHERE Kategorie = 'Netzwerk';`;
       out += cardBox(16, 12, 488, 76, "SQL mit JOIN, GROUP BY & HAVING", [
         `SELECT ${labels[v.gruppierung]}, COUNT(*), SUM(Menge * Preis) FROM ... JOIN ...`,
         `GROUP BY ${labels[v.gruppierung]}${v.havingMin > 0 ? ` HAVING SUM(Menge * Preis) >= ${v.havingMin}` : ""};`,
@@ -598,14 +619,16 @@ export const labSqlJoinAgg: LabDefinition = {
       groups.slice(0, 4).forEach((g, idx) => {
         const y = 152 + idx * 42;
         const passes = g.total >= v.havingMin;
+        const totDec = Number.isInteger(g.total) ? 0 : 2;
+        const avgDec = Number.isInteger(g.avg) ? 0 : 2;
         out += hBar(
           28,
           y,
           464,
           18,
           g.total / maxVal,
-          `${g.group} (${g.count} Pos., Ø ${fmt(g.avg, 0)} €)`,
-          `${fmt(g.total, 0)} € ${passes ? "✓" : "(ausgefiltert)"}`,
+          `${g.group} (${g.count} Pos., Ø ${fmt(g.avg, avgDec)} €)`,
+          `${fmt(g.total, totDec)} € ${passes ? "✓" : "(ausgefiltert)"}`,
           passes ? "lab-fill-ok" : "lab-ghost-cell",
         );
       });
@@ -665,7 +688,12 @@ export const labFormulareNavigation: LabDefinition = {
     {
       key: "risiko",
       label: "Fehlerrisiko bei Eingabe",
-      compute: (v) => (v.eingabe === 1 && v.unterformular === 1 ? "Niedrig (Klartext-Auswahl & feste Verknüpfung)" : "Erhöht (Tippfehler bei Fremdschlüsseln möglich)"),
+      compute: (v) =>
+        v.eingabe === 1 && v.unterformular === 1
+          ? "Niedrig (Klartext-Auswahl & feste 1 : n-Verknüpfung)"
+          : v.eingabe === 1
+            ? "Mittel (Klartext verhindert FK-Tippfehler, aber Fensterwechsel nötig)"
+            : "Erhöht (Tippfehler bei Fremdschlüsseln möglich)",
     },
   ],
   goals: [

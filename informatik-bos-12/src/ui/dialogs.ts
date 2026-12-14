@@ -92,7 +92,7 @@ export function showStageCelebration(
     `
     <div class="dialog-inner celebration">
       <div class="celebration-icon" aria-hidden="true">${stage.icon}</div>
-      <span class="dialog-kicker">ETAPPE ${stage.stageNumber} GESCHAFFT</span>
+      <span class="dialog-kicker">LERNBEREICH ${esc(stage.module)} GESCHAFFT</span>
       <h2 class="dialog-title">${esc(stage.badgeTitle)}</h2>
       <p>Du hast alle ${lessonCount} Lektionen von „${esc(stage.title)}“ abgeschlossen: Schnellcheck, Werkstattaufträge und Aufgaben.</p>
       <p class="dialog-alt">Damit es bleibt: In ZAM fragt dich eine Karte nach jedem Punkt dieser Etappe genau dann, wenn du ihn vergessen würdest.</p>

@@ -1,7 +1,7 @@
 import { fmt } from "../exercises/format";
 import type { LabDefinition } from "../model/types";
 import { compoundInterest, sumLoopTrace } from "./computing";
-import { arrow, cardBox, hBar, line, open, rect, text, umlClassBox } from "./svg";
+import { arrow, cardBox, hBar, line, open, rect, text, umlClassBox, wrapText } from "./svg";
 
 // ─── Lab 8 · Struktogramm und PAP (Analyse & Darstellung) ───────────────────
 
@@ -61,7 +61,7 @@ export const labAnalyseDarstellung: LabDefinition = {
     },
     {
       id: "quadratisch",
-      text: "Analysiere die quadratische Gleichung mit Diskriminante D > 0 (Parameter >= 4)",
+      text: "Analysiere die quadratische Gleichung mit Diskriminante D > 0 (Parameter ≥ 4)",
       check: (v) => v.problem === 1 && v.eingabe >= 4,
     },
     {
@@ -83,27 +83,35 @@ export const labAnalyseDarstellung: LabDefinition = {
 
       if (v.form === 0) {
         // PAP boxes
-        out += rect(170, 36, 180, 32, "lab-fill-ok", 'rx="16"');
-        out += text(260, 56, "Start / Eingabe", "lab-text-small lab-text-strong", "middle");
-        out += arrow(260, 68, 260, 92, "lab-axis");
-
         if (v.problem === 0) {
-          out += rect(140, 92, 240, 36, "lab-fill-a", 'rx="4"');
-          out += text(260, 114, `K ← 1000; Jahr ← 1`, "lab-text-small lab-code", "middle");
-          out += arrow(260, 128, 260, 148, "lab-axis");
-          out += `<polygon points="260,148 360,178 260,208 160,178" class="lab-fill-c" />`;
-          out += text(260, 182, `Jahr <= ${v.eingabe}?`, "lab-text-small lab-text-strong", "middle");
-          out += arrow(360, 178, 435, 178, "lab-axis");
-          out += text(395, 170, "ja", "lab-text-small", "middle");
-          out += rect(390, 212, 118, 44, "lab-fill-a", 'rx="4"');
-          out += text(449, 231, "K ← K · 1,05", "lab-text-small lab-code", "middle");
-          out += text(449, 247, "Jahr ← Jahr + 1", "lab-text-small lab-code", "middle");
-          out += arrow(435, 178, 435, 212, "lab-axis");
-          out += arrow(260, 208, 260, 264, "lab-axis");
-          out += text(238, 238, "nein", "lab-text-small", "end");
-          out += rect(130, 264, 260, 38, "lab-fill-ok", 'rx="16"');
-          out += text(260, 287, `Ausgabe: ${fmt(compoundInterest(1000, 5, v.eingabe), 2)} €`, "lab-text-small lab-text-strong", "middle");
+          out += rect(130, 34, 180, 30, "lab-fill-ok", 'rx="15"');
+          out += text(220, 53, "Start / Eingabe", "lab-text-small lab-text-strong", "middle");
+          out += arrow(220, 64, 220, 84, "lab-axis");
+          out += rect(100, 84, 240, 32, "lab-fill-a", 'rx="4"');
+          out += text(220, 104, "K ← 1000; Jahr ← 1", "lab-text-small lab-code", "middle");
+          out += arrow(220, 116, 220, 148, "lab-axis");
+          out += `<polygon points="220,148 308,178 220,208 132,178" class="lab-fill-c" />`;
+          out += text(220, 182, `Jahr ≤ ${v.eingabe}?`, "lab-text-small lab-text-strong", "middle");
+          // Loop body ("ja") + DIN 66001 return arrow back to loop entry
+          out += line(308, 178, 418, 178, "lab-axis");
+          out += text(360, 170, "ja", "lab-text-small lab-text-strong", "middle");
+          out += arrow(418, 178, 418, 204, "lab-axis");
+          out += rect(352, 204, 132, 46, "lab-fill-a", 'rx="4"');
+          out += text(418, 223, "K ← K · 1,05", "lab-text-small lab-code", "middle");
+          out += text(418, 239, "Jahr ← Jahr + 1", "lab-text-small lab-code", "middle");
+          out += line(484, 227, 504, 227, "lab-axis");
+          out += line(504, 227, 504, 132, "lab-axis");
+          out += arrow(504, 132, 222, 132, "lab-axis");
+          out += text(500, 125, "Rücksprung", "lab-text-small", "end");
+          // Exit ("nein")
+          out += arrow(220, 208, 220, 266, "lab-axis");
+          out += text(204, 238, "nein", "lab-text-small lab-text-strong", "end");
+          out += rect(90, 266, 260, 38, "lab-fill-ok", 'rx="16"');
+          out += text(220, 289, `Ausgabe: ${fmt(compoundInterest(1000, 5, v.eingabe), 2)} €`, "lab-text-small lab-text-strong", "middle");
         } else if (v.problem === 1) {
+          out += rect(170, 36, 180, 32, "lab-fill-ok", 'rx="16"');
+          out += text(260, 56, "Start / Eingabe", "lab-text-small lab-text-strong", "middle");
+          out += arrow(260, 68, 260, 92, "lab-axis");
           const d = v.eingabe - 3;
           out += rect(140, 92, 240, 36, "lab-fill-a", 'rx="4"');
           out += text(260, 114, `D ← b² − 4·a·c  (hier D = ${d < 0 ? "−" + Math.abs(d) : d})`, "lab-text-small lab-code", "middle");
@@ -116,10 +124,13 @@ export const labAnalyseDarstellung: LabDefinition = {
           out += text(95, 250, "ja: 2 Lösungen", "lab-text-small lab-text-strong", "middle");
           out += arrow(355, 178, 425, 178, "lab-axis");
           out += arrow(425, 178, 425, 224, "lab-axis");
-          out += rect(340, 224, 160, 44, d <= 0 ? "lab-fill-ok" : "lab-fill-a", 'rx="6"');
-          out += text(420, 244, d === 0 ? "nein: D = 0 → 1 Lsg." : "nein: D < 0 → 0 Lsg.", "lab-text-small lab-text-strong", "middle");
-          out += text(420, 260, "(weitere Prüfung D = 0)", "lab-text-small", "middle");
+          out += rect(330, 224, 174, 48, d <= 0 ? "lab-fill-ok" : "lab-fill-a", 'rx="6"');
+          out += text(417, 244, "nein: D ≤ 0", "lab-text-small lab-text-strong", "middle");
+          out += text(417, 262, "D = 0 → 1 Lsg., D < 0 → 0 Lsg.", "lab-text-small", "middle");
         } else {
+          out += rect(170, 36, 180, 32, "lab-fill-ok", 'rx="16"');
+          out += text(260, 56, "Start / Eingabe", "lab-text-small lab-text-strong", "middle");
+          out += arrow(260, 68, 260, 92, "lab-axis");
           out += rect(130, 92, 260, 40, "lab-fill-a", 'rx="4"');
           out += text(260, 116, `Eingabe: v = 12 m/s, t = ${v.eingabe} s`, "lab-text-small lab-code", "middle");
           out += arrow(260, 132, 260, 164, "lab-axis");
@@ -138,8 +149,8 @@ export const labAnalyseDarstellung: LabDefinition = {
           out += rect(36, 82, 448, 148, "lab-fill-c");
           out += text(50, 106, `Zähle Jahr von 1 bis ${v.eingabe}:`, "lab-text-small lab-text-strong");
           out += rect(74, 120, 410, 110, "lab-fill-a");
-          out += text(90, 152, "K ← K · (1 + p / 100)", "lab-text-small lab-code");
-          out += text(90, 178, `Nach ${v.eingabe} Durchläufen: K = ${fmt(compoundInterest(1000, 5, v.eingabe), 2)} €`, "lab-text-small");
+          out += text(90, 158, "K ← K · (1 + p / 100)", "lab-text-small lab-code");
+          out += text(90, 184, "(wird je Schleifendurchlauf genau einmal ausgeführt)", "lab-text-small");
         } else if (v.problem === 1) {
           const d = v.eingabe - 3;
           out += rect(36, 82, 448, 56, "lab-fill-c");
@@ -158,7 +169,7 @@ export const labAnalyseDarstellung: LabDefinition = {
           out += text(50, 148, `s ← v · t  =  12 · ${v.eingabe}  =  ${12 * v.eingabe} m`, "lab-text-small lab-code");
         }
         out += rect(36, 230, 448, 78, "lab-fill-ok");
-        out += text(50, 272, v.problem === 0 ? `Ausgabe: Endkapital = ${fmt(compoundInterest(1000, 5, v.eingabe), 2)} €` : v.problem === 1 ? "Ausgabe: Lösungsmenge" : `Ausgabe: Strecke s = ${12 * v.eingabe} m`, "lab-text-small lab-text-strong");
+        out += text(50, 272, v.problem === 0 ? `Ausgabe: Endkapital nach ${v.eingabe} Jahren = ${fmt(compoundInterest(1000, 5, v.eingabe), 2)} €` : v.problem === 1 ? "Ausgabe: Lösungsmenge" : `Ausgabe: Strecke s = ${12 * v.eingabe} m`, "lab-text-small lab-text-strong");
       }
       return out + "</svg>";
     },
@@ -218,7 +229,7 @@ export const labDatentypen: LabDefinition = {
     },
     {
       id: "bool-false",
-      text: "Erzeuge mit Datentyp boolean das Ergebnis false (a <= b)",
+      text: "Erzeuge mit Datentyp boolean das Ergebnis false (a ≤ b)",
       check: (v) => v.typ === 3 && v.a <= v.b,
     },
   ],
@@ -233,7 +244,7 @@ export const labDatentypen: LabDefinition = {
       const exprs = [`${v.a} div ${v.b}`, `${v.a} / ${v.b}`, `"${v.a}" + "${v.b}"`, `${v.a} > ${v.b}`];
       const results = [
         `${Math.trunc(v.a / v.b)}  (Nachkommastellen abgeschnitten!)`,
-        `${fmt(v.a / v.b, 3)}  (genauer Quotient)`,
+        `${fmt(v.a / v.b, 2)}  (Quotient auf 2 Nachkommastellen)`,
         `"${v.a}${v.b}"  (Texte werden aneinandergehängt)`,
         `${v.a > v.b ? "true" : "false"}  (Ergebnis eines Vergleichs)`,
       ];
@@ -249,7 +260,13 @@ export const labDatentypen: LabDefinition = {
       out += cardBox(36, 154, 448, 156, `Zielvariable erg : ${typeNames[v.typ]}`, [
         `Zuweisung:  erg = ${exprs[v.typ]}`,
         `Speicherinhalt:  ${results[v.typ]}`,
-        v.typ === 0 ? `Modulo-Rest: ${v.a} mod ${v.b} = ${v.a % v.b}` : v.typ === 2 ? "Achtung: '+' addiert Zahlen, aber verkettet Zeichenketten." : v.typ === 3 ? "Wahrheitswerte steuern Verzweigungen und Schleifen." : "Gleitkommazahlen speichern Nachkommastellen für Mess- und Geldbeträge.",
+        v.typ === 0
+          ? `Modulo-Rest: ${v.a} mod ${v.b} = ${v.a % v.b}`
+          : v.typ === 2
+            ? "Achtung: '+' addiert Zahlen, aber verkettet Zeichenketten."
+            : v.typ === 3
+              ? "Wahrheitswerte steuern Verzweigungen und Schleifen."
+              : "Gleitkommazahlen für Messwerte (Geld exakt als Cent/Festkomma).",
       ], "lab-fill-ok");
       return out + "</svg>";
     },
@@ -314,7 +331,7 @@ export const labVerzweigungenSchleifen: LabDefinition = {
       // Trace table
       out += rect(16, 90, 488, 174, "lab-fill-a", 'rx="10"');
       const cols = [28, 118, 210, 326];
-      ["Durchlauf", "i", "i <= n ?", "summe neu"].forEach((h, i) => {
+      ["Durchlauf", "i", "i ≤ n ?", "summe neu"].forEach((h, i) => {
         out += text(cols[i], 112, h, "lab-text-small lab-text-strong");
       });
       out += line(24, 120, 496, 120, "lab-axis");
@@ -377,7 +394,7 @@ export const labDokuTests: LabDefinition = {
       emphasis: true,
       compute: (v) => {
         if (v.code === 1) return "BESTANDEN: Ist-Ausgabe stimmt mit Soll-Ausgabe überein.";
-        if (v.fall === 1) return "FEHLGESCHLAGEN: Bei 100 € fehlt der Rabatt (> statt >=)!";
+        if (v.fall === 1) return "FEHLGESCHLAGEN: Bei 100 € fehlt der Rabatt (> statt ≥)!";
         if (v.fall === 3) return "FEHLGESCHLAGEN: Negativer Betrag wurde nicht abgefangen!";
         return "Scheinbar bestanden – aber Grenz- und Fehlerfälle noch ungeprüft!";
       },
@@ -540,12 +557,17 @@ export const labProzeduralScope: LabDefinition = {
         v.modus === 1 ? "Einzeln prüfbar & wiederverwendbar" : "Abhängig von Aufrufreihenfolge!",
       ], v.modus === 1 ? "lab-fill-ok" : "lab-fill-c");
 
-      out += cardBox(16, 246, 488, 78, "Gültigkeitsbereich (Scope) im Vergleich",
+      const scopeLines =
         v.modus === 1
-          ? ["Lokale Variablen gelten nur in ihrer Funktion → klare Schnittstelle (Parameter → Rückgabe).", "Teilprobleme lassen sich unabhängig entwickeln, testen und im Hauptprogramm zusammensetzen."]
-          : ["Globale Variablen sind überall sichtbar und veränderbar → versteckte Abhängigkeiten.", "Tipp: Nutze lokale Variablen und Parameter, globale Werte nur für echte Konstanten (z. B. UST = 0,19)."],
-        v.modus === 1 ? "lab-fill-ok" : "lab-fill-c",
-      );
+          ? [
+              ...wrapText("Lokale Variablen gelten nur in ihrer Funktion → klare Schnittstelle (Parameter → Rückgabe).", 64),
+              ...wrapText("Teilprobleme lassen sich unabhängig testen und zusammensetzen.", 64),
+            ]
+          : [
+              ...wrapText("Globale Variablen sind überall änderbar → versteckte Abhängigkeiten.", 64),
+              ...wrapText("Tipp: Parameter/lokale Variablen nutzen; global nur für Konstanten.", 64),
+            ];
+      out += cardBox(16, 244, 488, 86, "Gültigkeitsbereich (Scope) im Vergleich", scopeLines, v.modus === 1 ? "lab-fill-ok" : "lab-fill-c");
       return out + "</svg>";
     },
   },
@@ -573,7 +595,7 @@ export const labOopKlassenObjekte: LabDefinition = {
     {
       type: "choice",
       key: "kapselung",
-      label: "Zugriffsschutz auf inhalt",
+      label: "Zugriffsschutz auf Attribute",
       value: 0,
       options: [
         { value: 0, label: "public (direkte Zuweisung ohne Prüfung)" },
@@ -608,8 +630,8 @@ export const labOopKlassenObjekte: LabDefinition = {
     },
     {
       id: "kapselung-schuetzt",
-      text: "Aktiviere private-Kapselung und prüfe, wie tankA bei 70 L auf 60 L begrenzt wird",
-      check: (v) => v.kapselung === 1 && v.tankenA >= 70,
+      text: "Aktiviere private-Kapselung und prüfe bei tankA (mindestens 70 L), wie auf 60 L begrenzt wird",
+      check: (v) => v.kapselung === 1 && v.objekt === 0 && v.tankenA >= 70,
     },
     {
       id: "zweites-objekt",
@@ -628,7 +650,7 @@ export const labOopKlassenObjekte: LabDefinition = {
       const capB = 40;
       const valA = v.kapselung === 1 ? Math.min(capA, v.tankenA) : v.tankenA;
       const valB = v.kapselung === 1 ? Math.min(capB, v.tankenB) : v.tankenB;
-      const vis = v.kapselung === 1 ? "−" : "+";
+      const vis = v.kapselung === 1 ? "-" : "+";
 
       let out = open("UML-Klassendiagramm Tank und zwei unabhängige Objektinstanzen tankA und tankB");
       out += umlClassBox(18, 18, 224, "Tank (Klasse / Bauplan)", [
@@ -657,7 +679,7 @@ export const labOopKlassenObjekte: LabDefinition = {
       out += text(292, 202, `kapazitaet = 40 L · inhalt = ${valB} L`, "lab-text-small lab-code");
       out += hBar(292, 236, 198, 18, Math.min(1, valB / capB), "Füllstand tankB", errB ? `${valB} L > 40 L!` : `${Math.round((valB / capB) * 100)} %`, errB ? "lab-fill-c" : "lab-fill-ok");
 
-      out += text(18, 318, v.kapselung === 1 ? "Kapselung (− private): Nur Methoden der Klasse ändern inhalt und halten Invarianten ein." : "Ohne Kapselung (+ public): Fremder Code kann ungültige Werte wie 70 L in einen 60-L-Tank schreiben.", "lab-text-small");
+      out += text(18, 318, v.kapselung === 1 ? "Kapselung (- private): Nur Methoden ändern inhalt und wahren Invarianten." : "Ohne Kapselung (+ public): Fremder Code setzt ungültige Werte wie 70 L!", "lab-text-small");
       return out + "</svg>";
     },
   },
@@ -717,7 +739,7 @@ export const labOopVererbung: LabDefinition = {
     {
       id: "basis-ablehnung",
       text: "Prüfe bei der Basisklasse Konto die Ablehnung bei 700 € Abhebung (Startstand 500 €)",
-      check: (v) => v.unterklasse === 0 && v.betrag >= 600,
+      check: (v) => v.unterklasse === 0 && v.betrag === 700,
     },
   ],
   witnesses: {
@@ -730,20 +752,21 @@ export const labOopVererbung: LabDefinition = {
       let out = open("UML-Vererbungshierarchie mit Basisklasse Konto und abgeleiteten Klassen Girokonto und Sparkonto");
       out += umlClassBox(140, 14, 240, "Konto (Basisklasse)", [
         "# kontostand : double = 500",
-        "− inhaber : String",
+        "- inhaber : String",
       ], [
         "+ einzahlen(betrag) : void",
         "+ abheben(betrag) : boolean",
       ], v.unterklasse === 0 ? "lab-fill-ok" : "lab-fill-a");
 
-      // Inheritance arrows (hollow triangle at base class)
-      out += line(135, 166, 220, 134, "lab-axis");
-      out += line(385, 166, 300, 134, "lab-axis");
-      out += `<polygon points="224,132 211,131 217,142" fill="none" class="lab-axis" stroke-width="2" />`;
-      out += `<polygon points="296,132 309,131 303,142" fill="none" class="lab-axis" stroke-width="2" />`;
+      // UML generalization tree with hollow triangle touching base class bottom (y = 124)
+      out += `<polygon points="260,124 251,138 269,138" fill="none" class="lab-axis" stroke-width="2" />`;
+      out += line(260, 138, 260, 152, "lab-axis");
+      out += line(134, 152, 386, 152, "lab-axis");
+      out += line(134, 152, 134, 168, "lab-axis");
+      out += line(386, 152, 386, 168, "lab-axis");
 
       out += umlClassBox(18, 168, 232, "Girokonto (abgeleitet)", [
-        "− dispoLimit : double = 200",
+        "- dispoLimit : double = 200",
         "(geerbt: kontostand, inhaber)",
       ], [
         "+ abheben(betrag) : boolean",
@@ -751,7 +774,7 @@ export const labOopVererbung: LabDefinition = {
       ], v.unterklasse === 1 ? "lab-fill-ok" : "lab-fill-a");
 
       out += umlClassBox(270, 168, 232, "Sparkonto (abgeleitet)", [
-        "− zinssatz : double = 0,03",
+        "- zinssatz : double = 0.03",
         "(geerbt: kontostand, inhaber)",
       ], [
         "+ zinsenGutschreiben() : void",

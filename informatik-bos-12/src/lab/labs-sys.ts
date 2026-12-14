@@ -63,7 +63,7 @@ export const labSozialeNetze: LabDefinition = {
     },
     {
       id: "netiquette-ok",
-      text: "Formuliere eine adressatengerechte, respektvolle Nachricht nach Netiquette",
+      text: "Wähle den adressatengerechten, respektvollen Kommunikationsstil nach Netiquette",
       check: (v) => v.ton === 1,
     },
   ],
@@ -279,7 +279,7 @@ export const labVonNeumann: LabDefinition = {
       label: "Technologischer Sprung",
       compute: (v) =>
         [
-          "Raumgroß, hoher Stromverbrauch, programmierbare Binärtechnik.",
+          "Raumgroß, hoher Stromverbrauch; erste Rechenautomaten (Z3 binär, ENIAC dezimal).",
           "Miniaturisierung, höhere Zuverlässigkeit, sinkende Kosten.",
           "Milliarden Transistoren pro Chip, weltweite Vernetzung.",
         ][v.epoche],
@@ -481,7 +481,7 @@ export const labNetzTopologien: LabDefinition = {
         { value: 2, label: "Ausfall des zentralen Verteilers" },
       ],
     },
-    { type: "range", key: "knoten", label: "Anzahl Endgeräte / Knoten (n)", unit: "", min: 4, max: 8, step: 1, value: 5 },
+    { type: "range", key: "knoten", label: "Anzahl Knoten im Netz (n)", unit: "", min: 4, max: 8, step: 1, value: 5 },
   ],
   readouts: [
     {
@@ -499,10 +499,24 @@ export const labNetzTopologien: LabDefinition = {
       label: "Ausfallsicherheit",
       compute: (v) => {
         if (v.stoerung === 0) return "Alle Stationen erreichbar.";
-        if (v.topo === 0) return "Kritisch: Kabelbruch legt das gesamte Busnetz lahm!";
-        if (v.topo === 1) return v.stoerung === 1 ? "Nur 1 Endgerät betroffen – übriger Stern läuft weiter." : "Kritisch: Fällt der zentrale Switch aus, steht der Stern!";
-        if (v.topo === 2) return v.stoerung === 1 ? "Nur betroffener Teilzweig fällt aus." : "Ausfall der Wurzel trennt Teilbäume voneinander.";
-        return "Sehr hoch: Verkehr weicht automatisch über andere Maschen-Pfade aus!";
+        if (v.topo === 0) {
+          return v.stoerung === 1
+            ? "Kritisch: Kabelbruch legt das gesamte Busnetz lahm!"
+            : "Bus hat keinen zentralen Verteiler (Ausfall nur bei Bruch der Hauptleitung).";
+        }
+        if (v.topo === 1) {
+          return v.stoerung === 1
+            ? "Nur 1 Endgerät betroffen – übriger Stern läuft weiter."
+            : "Kritisch: Fällt der zentrale Switch aus, steht der Stern!";
+        }
+        if (v.topo === 2) {
+          return v.stoerung === 1
+            ? "Nur betroffener Teilzweig fällt aus."
+            : "Ausfall des Wurzel-Routers trennt die Teilbäume voneinander.";
+        }
+        return v.stoerung === 1
+          ? "Sehr hoch: Verkehr weicht automatisch über andere Maschen-Pfade aus!"
+          : "Kein zentraler Verteiler vorhanden: Vollmasche bleibt vollständig erreichbar!";
       },
     },
   ],
@@ -530,53 +544,92 @@ export const labNetzTopologien: LabDefinition = {
   },
   view: {
     render(v) {
+      const n = v.knoten;
+      const names = ["bus", "stern", "baum", "masche"] as const;
+      const edges = topologyEdgeCount(names[v.topo], n);
       let out = open("Schematische Darstellung von Bus-, Stern-, Baum- und Maschentopologie");
       out += rect(16, 12, 488, 224, "lab-fill-a", 'rx="10"');
-      const labels = ["Bus-Topologie", "Stern-Topologie (Switch)", "Baum-Topologie", "Maschen-Topologie (Vollmasche)"];
-      out += text(28, 34, `${labels[v.topo]} · n = ${v.knoten} Knoten`, "lab-text-small lab-text-strong");
+      const titles = [
+        `Bus-Topologie · n = ${n} Stationen am gemeinsamen Kabel`,
+        `Stern-Topologie · n = ${n} Knoten (1 Switch + ${n - 1} Endgeräte → ${edges} Leitungen)`,
+        `Baum-Topologie · n = ${n} Knoten (1 Router, 2 Switches, ${n - 3} Endgeräte → ${edges} Leitungen)`,
+        `Vollmasche · n = ${n} Knoten → ${edges} Direktverbindungen`,
+      ];
+      out += text(28, 34, titles[v.topo], "lab-text-small lab-text-strong");
 
       if (v.topo === 0) {
-        const fail = v.stoerung > 0;
-        out += line(50, 128, 470, 128, fail ? "lab-curve-secondary" : "lab-curve-primary");
-        for (let i = 0; i < 5; i++) {
-          const x = 80 + i * 90;
-          out += line(x, 82, x, 128, "lab-axis");
-          out += circle(x, 76, 14, fail ? "lab-fill-c" : "lab-fill-ok");
-          out += text(x, 80, `P${i + 1}`, "lab-text-small", "middle");
+        const fail = v.stoerung === 1;
+        out += line(44, 140, 476, 140, fail ? "lab-curve-secondary" : "lab-curve-primary");
+        for (let i = 0; i < n; i++) {
+          const x = 68 + (i * (452 - 68)) / Math.max(1, n - 1);
+          const cy = 82;
+          const r = 13;
+          out += line(x, cy + r, x, 140, "lab-axis");
+          out += circle(x, cy, r, fail ? "lab-fill-c" : "lab-fill-ok");
+          out += text(x, cy + 4, `P${i + 1}`, "lab-text-small", "middle");
         }
-        if (fail) out += text(260, 168, "✗ Bus-Unterbrechung: gesamtes Netz gestört", "lab-text-small lab-text-strong", "middle");
+        if (fail) {
+          out += text(260, 178, "✗ Bus-Unterbrechung: gesamtes Netz gestört", "lab-text-small lab-text-strong", "middle");
+        } else if (v.stoerung === 2) {
+          out += text(260, 178, "Kein zentraler Verteiler im Busnetz vorhanden (Hauptleitung intakt).", "lab-text-small", "middle");
+        }
       } else if (v.topo === 1) {
         const cx = 260;
-        const cy = 128;
-        const pts: Array<[number, number]> = [[110, 74], [410, 74], [110, 186], [410, 186], [260, 56]];
-        pts.forEach(([x, y], i) => {
+        const cy = 136;
+        const spokes = n - 1;
+        const rx = 166;
+        const ry = 72;
+        for (let i = 0; i < spokes; i++) {
+          const angle = -Math.PI / 2 + (2 * Math.PI * i) / spokes;
+          const x = cx + rx * Math.cos(angle);
+          const y = cy + ry * Math.sin(angle);
           const broken = (v.stoerung === 1 && i === 0) || v.stoerung === 2;
           out += line(cx, cy, x, y, broken ? "lab-curve-secondary" : "lab-axis");
-          out += circle(x, y, 14, broken ? "lab-fill-c" : "lab-fill-ok");
+          out += circle(x, y, 13, broken ? "lab-fill-c" : "lab-fill-ok");
           out += text(x, y + 4, `P${i + 1}`, "lab-text-small", "middle");
-        });
-        out += rect(cx - 28, cy - 16, 56, 32, v.stoerung === 2 ? "lab-fill-c" : "lab-fill-ok", 'rx="6"');
+        }
+        out += rect(cx - 28, cy - 15, 56, 30, v.stoerung === 2 ? "lab-fill-c" : "lab-fill-ok", 'rx="6"');
         out += text(cx, cy + 4, "Switch", "lab-text-small lab-text-strong", "middle");
       } else if (v.topo === 2) {
-        out += line(260, 68, 140, 124, v.stoerung === 2 ? "lab-curve-secondary" : "lab-axis");
-        out += line(260, 68, 380, 124, v.stoerung === 2 ? "lab-curve-secondary" : "lab-axis");
-        out += line(140, 124, 86, 186, v.stoerung === 1 ? "lab-curve-secondary" : "lab-axis");
-        out += line(140, 124, 194, 186, "lab-axis");
-        out += line(380, 124, 326, 186, "lab-axis");
-        out += line(380, 124, 434, 186, "lab-axis");
-        out += rect(226, 52, 68, 28, v.stoerung === 2 ? "lab-fill-c" : "lab-fill-ok", 'rx="6"');
-        out += text(260, 70, "Router", "lab-text-small lab-text-strong", "middle");
-        out += rect(108, 110, 64, 26, "lab-fill-a", 'rx="5"');
-        out += text(140, 127, "Sw 1", "lab-text-small", "middle");
-        out += rect(348, 110, 64, 26, "lab-fill-a", 'rx="5"');
-        out += text(380, 127, "Sw 2", "lab-text-small", "middle");
-        [86, 194, 326, 434].forEach((x, i) => {
-          const down = (v.stoerung === 1 && i === 0) || v.stoerung === 2;
-          out += circle(x, 190, 13, down ? "lab-fill-c" : "lab-fill-ok");
-          out += text(x, 194, `P${i + 1}`, "lab-text-small", "middle");
+        const leaves = n - 3; // 1..5 leaves so Router + 2 Switches + leaves = n nodes
+        const leftCount = Math.ceil(leaves / 2);
+        const rightCount = leaves - leftCount;
+        out += line(260, 74, 146, 118, v.stoerung === 2 ? "lab-curve-secondary" : "lab-axis");
+        out += line(260, 74, 374, 118, v.stoerung === 2 ? "lab-curve-secondary" : "lab-axis");
+
+        const leftXs =
+          leftCount === 1 ? [146] : leftCount === 2 ? [94, 198] : [68, 146, 224];
+        const rightXs =
+          rightCount === 0 ? [] : rightCount === 1 ? [374] : [322, 426];
+
+        leftXs.forEach((x, idx) => {
+          const broken = (v.stoerung === 1 && idx === 0) || v.stoerung === 2;
+          out += line(146, 134, x, 185, broken ? "lab-curve-secondary" : "lab-axis");
+          out += circle(x, 198, 13, broken ? "lab-fill-c" : "lab-fill-ok");
+          out += text(x, 202, `P${idx + 1}`, "lab-text-small", "middle");
         });
+        rightXs.forEach((x, idx) => {
+          const down = v.stoerung === 2;
+          out += line(374, 134, x, 185, down ? "lab-curve-secondary" : "lab-axis");
+          out += circle(x, 198, 13, down ? "lab-fill-c" : "lab-fill-ok");
+          out += text(x, 202, `P${leftCount + idx + 1}`, "lab-text-small", "middle");
+        });
+
+        out += rect(226, 48, 68, 26, v.stoerung === 2 ? "lab-fill-c" : "lab-fill-ok", 'rx="6"');
+        out += text(260, 65, "Router", "lab-text-small lab-text-strong", "middle");
+        out += rect(114, 110, 64, 24, v.stoerung === 2 ? "lab-fill-c" : "lab-fill-a", 'rx="5"');
+        out += text(146, 126, "Sw 1", "lab-text-small", "middle");
+        out += rect(342, 110, 64, 24, v.stoerung === 2 ? "lab-fill-c" : "lab-fill-a", 'rx="5"');
+        out += text(374, 126, "Sw 2", "lab-text-small", "middle");
       } else {
-        const pts: Array<[number, number]> = [[260, 56], [392, 102], [344, 196], [176, 196], [128, 102]];
+        const cx = 260;
+        const cy = 136;
+        const rx = 166;
+        const ry = 74;
+        const pts: Array<[number, number]> = Array.from({ length: n }, (_, i) => {
+          const angle = -Math.PI / 2 + (2 * Math.PI * i) / n;
+          return [cx + rx * Math.cos(angle), cy + ry * Math.sin(angle)];
+        });
         for (let i = 0; i < pts.length; i++) {
           for (let j = i + 1; j < pts.length; j++) {
             const broken = v.stoerung === 1 && i === 0 && j === 1;
@@ -584,16 +637,17 @@ export const labNetzTopologien: LabDefinition = {
           }
         }
         pts.forEach(([x, y], i) => {
-          out += circle(x, y, 14, "lab-fill-ok");
+          out += circle(x, y, 12, "lab-fill-ok");
           out += text(x, y + 4, `K${i + 1}`, "lab-text-small", "middle");
         });
+        if (v.stoerung === 2) {
+          out += text(260, 228, "Kein zentraler Verteiler vorhanden → kein Ausfall!", "lab-text-small lab-text-strong", "middle");
+        }
       }
 
       // Proportional bar of edges vs max (28 for n=8 full mesh)
-      const names = ["bus", "stern", "baum", "masche"] as const;
-      const edges = topologyEdgeCount(names[v.topo], v.knoten);
       out += hBar(16, 274, 488, 22, edges / 28, "Verkabelungsaufwand (Verbindungen bei n Knoten)", `${edges} / max. 28`, edges > 12 ? "lab-fill-c" : "lab-fill-ok");
-      out += text(16, 322, "Switch (MAC, gezielt) > Hub (Broadcast) · Router verbindet IP-Netze.", "lab-text-small");
+      out += text(16, 322, "Switch (MAC, gezielt) statt Hub (Broadcast) · Router verbindet IP-Netze.", "lab-text-small");
       return out + "</svg>";
     },
   },
@@ -659,7 +713,7 @@ export const labNetzSchutzNachhaltigkeit: LabDefinition = {
     },
     {
       id: "energie-sparen",
-      text: "Senke den Stromverbrauch durch Nachtabschaltung auf <= 12 Std./Tag",
+      text: "Senke den Stromverbrauch durch Nachtabschaltung auf höchstens 12 Std./Tag",
       check: (v) => v.stunden <= 12,
     },
   ],
@@ -716,18 +770,18 @@ export const labDatenVisualisierung: LabDefinition = {
       value: 0,
       options: [
         { value: 0, label: "Rohdaten (alle 18 Messwerte inkl. Ausreißer 88)" },
-        { value: 1, label: "Bereinigt (Ausreißer > 75 ausgefiltert → 17 Werte)" },
+        { value: 1, label: "Bereinigt (Ausreißer über 75 ausgefiltert → 17 Werte)" },
       ],
     },
     {
       type: "choice",
       key: "breite",
       label: "Klassenbreite im Histogramm",
-      value: 20,
+      value: 15,
       options: [
-        { value: 10, label: "10 Einheiten (fein, 9 Klassen)" },
-        { value: 20, label: "20 Einheiten (ausgewogen)" },
-        { value: 30, label: "30 Einheiten (grob, 3 Klassen)" },
+        { value: 10, label: "10 Einheiten (fein, 9 gleiche Klassen)" },
+        { value: 15, label: "15 Einheiten (ausgewogen, 6 gleiche Klassen)" },
+        { value: 30, label: "30 Einheiten (grob, 3 gleiche Klassen)" },
       ],
     },
   ],
@@ -756,7 +810,7 @@ export const labDatenVisualisierung: LabDefinition = {
   goals: [
     {
       id: "ausreisser-filtern",
-      text: "Bereinige den Datensatz durch Herausfiltern des Ausreißers (> 75)",
+      text: "Bereinige den Datensatz durch Herausfiltern des Ausreißers (über 75)",
       check: (v) => v.filter === 1,
     },
     {
@@ -771,19 +825,22 @@ export const labDatenVisualisierung: LabDefinition = {
     },
   ],
   witnesses: {
-    "ausreisser-filtern": { filter: 1, breite: 20 },
+    "ausreisser-filtern": { filter: 1, breite: 15 },
     "feine-klassen": { filter: 0, breite: 10 },
     "grobe-klassen": { filter: 0, breite: 30 },
   },
   view: {
     render(v) {
       const data = v.filter === 1 ? MESSWERTE.filter((x) => x <= 75) : MESSWERTE;
-      const bins = buildHistogram(data, 10, 100, v.breite);
+      const minX = 10;
+      const maxX = 100;
+      const span = maxX - minX;
+      const bins = buildHistogram(data, minX, maxX, v.breite);
       const maxCount = Math.max(1, ...bins.map((b) => b.count));
 
       let out = open("Maßstäbliches Histogramm zur Datenaufbereitung und Visualisierung");
       out += cardBox(16, 10, 488, 56, "Datenpipeline: Filterung → Sortierung → Aggregation → Histogramm", [
-        `Aktiv: ${v.filter === 1 ? "Filter <= 75 aktiv (17 Werte)" : "Ungefiltert (18 Werte)"} · Klassenbreite = ${v.breite}`,
+        `Aktiv: ${v.filter === 1 ? "Filter ≤ 75 aktiv (17 Werte)" : "Ungefiltert (18 Werte)"} · Klassenbreite = ${v.breite}`,
       ], "lab-fill-c");
 
       // Chart frame
@@ -796,20 +853,21 @@ export const labDatenVisualisierung: LabDefinition = {
       out += line(left, bottom, right, bottom, "lab-axis");
       out += text(left, top - 10, "Häufigkeit", "lab-text-small", "start");
 
-      const barAreaW = right - left - 8;
-      const barW = barAreaW / bins.length;
-      bins.forEach((b, idx) => {
+      const barAreaW = right - left;
+      bins.forEach((b) => {
         const h = (b.count / maxCount) * (bottom - top - 16);
-        const x = left + 4 + idx * barW;
+        const x = left + ((b.from - minX) / span) * barAreaW;
+        const bw = ((b.to - b.from) / span) * barAreaW;
         const y = bottom - h;
-        out += rect(x, y, Math.max(8, barW - 2), h, b.count > 0 ? "lab-fill-ok" : "lab-ghost-cell", 'rx="2"');
+        // Zero gap between adjacent bins ("lückenlose Säulen"), width proportional to interval width
+        out += rect(x, y, bw, h, b.count > 0 ? "lab-fill-ok" : "lab-ghost-cell");
         if (b.count > 0) {
-          out += text(x + barW / 2 - 1, y - 5, String(b.count), "lab-text-small lab-text-strong", "middle");
+          out += text(x + bw / 2, y - 5, String(b.count), "lab-text-small lab-text-strong", "middle");
         }
-        out += text(x + barW / 2 - 1, bottom + 15, `${b.from}`, "lab-text-small", "middle");
+        out += text(x, bottom + 15, `${b.from}`, "lab-text-small", "middle");
       });
-      out += text(right - 4, bottom + 15, "100", "lab-text-small", "end");
-      out += text(270, 312, "Klassenintervalle (Wertebereich) · lückenlose Säulen kennzeichnen das Histogramm", "lab-text-small", "middle");
+      out += text(right, bottom + 15, `${maxX}`, "lab-text-small", "end");
+      out += text(270, 312, "Klassenintervalle [10; 100] · maßstäbliche, lückenlose Säulen", "lab-text-small", "middle");
       return out + "</svg>";
     },
   },
@@ -846,12 +904,12 @@ export const labErgonomieBarrierefreiheit: LabDefinition = {
   goals: [
     {
       id: "wcag-aa",
-      text: "Erreiche mindestens WCAG AA (Kontrast >= 4,5 : 1)",
+      text: "Erreiche mindestens WCAG AA (Kontrast ≥ 4,5 : 1)",
       check: (v) => wcagContrastRatio(v.fg, v.bg) >= 4.5,
     },
     {
       id: "wcag-aaa",
-      text: "Erreiche sogar WCAG AAA (Kontrast >= 7,0 : 1)",
+      text: "Erreiche sogar WCAG AAA (Kontrast ≥ 7,0 : 1)",
       check: (v) => wcagContrastRatio(v.fg, v.bg) >= 7.0,
     },
     {
@@ -882,12 +940,23 @@ export const labErgonomieBarrierefreiheit: LabDefinition = {
       out += `<rect x="38" y="124" width="160" height="28" rx="6" fill="none" stroke="${fgRgb}" stroke-width="2" />`;
       out += `<text x="118" y="142" fill="${fgRgb}" font-size="13" font-weight="600" text-anchor="middle">Absenden (Tab-Fokus)</text>`;
 
-      // Proportional contrast bar (scale 1..21, markers at 4.5 and 7)
-      out += rect(20, 180, 480, 142, "lab-fill-a", 'rx="10"');
-      out += hBar(32, 212, 456, 22, Math.min(1, cr / 15), "WCAG-Kontrastverhältnis (Ziel AA >= 4,5 : 1, AAA >= 7 : 1)", `${fmt(cr, 2)} : 1`, okAA ? "lab-fill-ok" : "lab-fill-c");
-      out += text(32, 264, `AA-Prüfung (4,5 : 1): ${okAA ? "✓ erfüllt" : "✗ zu schwach"}   ·   AAA-Prüfung (7,0 : 1): ${okAAA ? "✓ erfüllt" : "○ offen"}`, "lab-text-small lab-text-strong");
-      out += text(32, 290, "ISO 9241-110: Aufgabenangemessenheit, Selbstbeschreibungsfähigkeit,", "lab-text-small");
-      out += text(32, 308, "Erwartungskonformität, Fehlertoleranz & Individualisierbarkeit (z. B. Vorlagen, Zoom).", "lab-text-small");
+      // Proportional contrast bar (scale 0..21 with explicit AA 4.5 and AAA 7.0 markers)
+      out += rect(20, 180, 480, 146, "lab-fill-a", 'rx="10"');
+      const barX = 32;
+      const barW = 456;
+      const barY = 208;
+      const barH = 22;
+      out += hBar(barX, barY, barW, barH, Math.min(1, cr / 21), "WCAG-Kontrastverhältnis (Skala bis 21 : 1)", `${fmt(cr, 2)} : 1`, okAA ? "lab-fill-ok" : "lab-fill-c");
+      const xAA = barX + (4.5 / 21) * barW;
+      const xAAA = barX + (7 / 21) * barW;
+      out += line(xAA, barY - 2, xAA, barY + barH + 4, "lab-axis");
+      out += text(xAA, barY + barH + 15, "AA 4,5", "lab-text-small", "middle");
+      out += line(xAAA, barY - 2, xAAA, barY + barH + 4, "lab-axis");
+      out += text(xAAA + 10, barY + barH + 15, "AAA 7,0", "lab-text-small", "start");
+      out += text(barX + barW, barY + barH + 15, "21 : 1", "lab-text-small", "end");
+      out += text(32, 268, `AA-Prüfung (4,5 : 1): ${okAA ? "✓ erfüllt" : "✗ zu schwach"}   ·   AAA-Prüfung (7,0 : 1): ${okAAA ? "✓ erfüllt" : "○ offen"}`, "lab-text-small lab-text-strong");
+      out += text(32, 294, "ISO 9241-110: Aufgabenangemessenheit, Selbstbeschreibungsfähigkeit,", "lab-text-small");
+      out += text(32, 312, "Erwartungskonformität, Erlernbarkeit, Steuerbarkeit, Fehlerrobustheit, Bindung.", "lab-text-small");
       return out + "</svg>";
     },
   },

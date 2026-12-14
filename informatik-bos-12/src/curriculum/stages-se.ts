@@ -30,8 +30,8 @@ const exZinseszinsRechnen: ExerciseGenerator = {
       jahre = level === 1 ? 2 : 3;
       prompt =
         level === 1
-          ? `Ein Zinseszins-Struktogramm startet mit K = ${fmt(kapital, 0)} € und multipliziert in einer Schleife ${jahre}-mal mit (1 + ${p} / 100). Welches Endkapital gibt das Programm aus?`
-          : `Ein Programm verzinst ein Startkapital von ${fmt(kapital, 0)} € über ${jahre} Jahre zu jährlich ${p} % Zinsen mit Zinseszins. Berechne das Endkapital (auf Cent genau), gegen das dein Testfall prüft.`;
+          ? `Ein Zinseszins-Struktogramm startet mit K = ${fmt(kapital, 0)} € und multipliziert in einer Schleife ${jahre}-mal mit (1 + ${p} / 100). Welches Endkapital gibt das Programm aus (kaufmännisch auf Cent gerundet)?`
+          : `Ein Programm verzinst ein Startkapital von ${fmt(kapital, 0)} € über ${jahre} Jahre zu jährlich ${p} % Zinsen mit Zinseszins. Berechne das Endkapital (kaufmännisch auf Cent gerundet), gegen das dein Testfall prüft.`;
       if (prompt !== previousPrompt) break;
     }
     const answer = compoundInterest(kapital, p, jahre);
@@ -77,7 +77,7 @@ const exSchleifeSumme: ExerciseGenerator = {
     const trace = sumLoopTrace(start, ende, schritt);
     return {
       prompt,
-      given: [`Start i = ${start}, Bedingung i <= ${ende}, Schrittweite = ${schritt}`],
+      given: [`Start i = ${start}, Bedingung i ≤ ${ende}, Schrittweite = ${schritt}`],
       formulaHint: "Liste alle durchlaufenen Werte von i auf und addiere sie.",
       fields: [
         numberField("Endwert sum =", trace.sum, "", 0, {
@@ -110,13 +110,16 @@ const exDiskriminante: ExerciseGenerator = {
       prompt =
         level === 1
           ? `Ein Programm zur quadratischen Gleichung berechnet D = b² − 4·a·c für a = ${a}, b = ${b}, c = ${c}. Wie viele reelle Lösungen liefert die Verzweigung (0, 1 oder 2)?`
-          : `Im Testfall für eine Gleichungslöser-Funktion werden a = ${a}, b = ${b} und c = ${c} übergeben. Berechne die Diskriminante D und gib die erwartete Anzahl reeller Lösungen an.`;
+          : `Im Testfall für eine Gleichungslöser-Funktion werden a = ${a}, b = ${b} und c = ${c} übergeben. Bestimme mithilfe der Diskriminante D die erwartete Anzahl reeller Lösungen (0, 1 oder 2).`;
       if (prompt !== previousPrompt) break;
     }
     const { d, solutionCount } = quadraticDiscriminant(a, b, c);
     return {
       prompt,
-      given: [`a = ${a}, b = ${b}, c = ${c}`, "Regel: D > 0 → 2 Lösungen, D = 0 → 1 Lösung, D < 0 → 0 Lösungen"],
+      given:
+        level === 1
+          ? [`a = ${a}, b = ${b}, c = ${c}`, "Regel: D > 0 → 2 Lösungen, D = 0 → 1 Lösung, D < 0 → 0 Lösungen"]
+          : [`a = ${a}, b = ${b}, c = ${c}`],
       formulaHint: `D = ${b}² − 4 · ${a} · ${c}`,
       fields: [
         numberField("Anzahl reeller Lösungen =", solutionCount, "", 0),
@@ -136,9 +139,10 @@ const exDatentypDivision: ExerciseGenerator = {
     let prompt = "";
     let a = 11;
     let b = 4;
-    for (let i = 0; i < 8; i++) {
+    for (let i = 0; i < 20; i++) {
       b = rng.pick([3, 4, 5]);
       a = b * rng.int(2, 5) + rng.int(1, b - 1);
+      if (Math.trunc(a / b) === a % b) continue;
       prompt =
         level === 1
           ? `In einem Programm wird ganzzahlig gerechnet: <code>int q = ${a} / ${b};</code> (Ganzzahl-Division ohne Nachkommastellen). Welcher Wert steht in <code>q</code>?`
@@ -166,22 +170,45 @@ const exDatentypDivision: ExerciseGenerator = {
   },
 };
 
-const exOopKeyword: ExerciseGenerator = {
-  id: "oop-begriff-text",
+const exOopGrundbegriff: ExerciseGenerator = {
+  id: "oop-grundbegriff-text",
   make(rng, level, previousPrompt) {
     const bank1 = [
-      { p: "Mit welchem Zugriffsmodifizierer (englisch, kleingeschrieben) kapselst du ein Attribut, sodass nur Methoden derselben Klasse direkt darauf zugreifen?", a: ["private"], h: "Im UML-Klassendiagramm entspricht das dem Minuszeichen (−)." },
-      { p: "Wie nennt man den Bauplan in der objektorientierten Programmierung, aus dem einzelne Objekte erzeugt werden?", a: ["Klasse"], h: "Aus ihr werden konkrete Instanzen erzeugt." },
+      { p: "Mit welchem Zugriffsmodifizierer (englisch, kleingeschrieben) kapselst du ein Attribut, sodass nur Methoden derselben Klasse direkt darauf zugreifen?", a: ["private"], h: "Im UML-Klassendiagramm entspricht das dem Bindestrich (-)." },
+      { p: "Wie heißt der Bauplan in der objektorientierten Programmierung, aus dem einzelne Objekte erzeugt werden?", a: ["Klasse"], h: "Aus ihr werden konkrete Instanzen erzeugt." },
     ];
     const bank2 = [
-      { p: "Welches Fachwort bezeichnet das Ableiten einer spezialisierten Unterklasse von einer vorhandenen Basisklasse?", a: ["Vererbung"], h: "Im UML-Klassendiagramm dargestellt als Pfeil mit nicht ausgefüllter Dreiecksspitze." },
       { p: "Wie heißt das Prinzip, Attribute vor direktem Fremdzugriff zu schützen und Änderungen nur über kontrollierte Methoden zuzulassen?", a: ["Kapselung", "Datenkapselung"], h: "Sichert gültige Objektzustände (z. B. kein negativer Tankinhalt)." },
+      { p: "Wie heißt ein konkretes Exemplar einer Klasse im Arbeitsspeicher mit eigenen Attributwerten?", a: ["Objekt", "Instanz"], h: "Wird zur Laufzeit mit dem Konstruktor (z. B. new) erzeugt." },
     ];
     const pool = level === 1 ? bank1 : bank2;
     const pick = rng.pick(pool.filter((x) => x.p !== previousPrompt));
     return {
       prompt: pick.p,
       given: ["Fachbegriff aus der objektorientierten Programmierung"],
+      formulaHint: pick.h,
+      fields: [textField("Begriff =", pick.a, "Fachbegriff")],
+      steps: [pick.h, "Gesuchter Fachbegriff:", `<strong>${pick.a[0]}</strong>`],
+    };
+  },
+};
+
+const exOopVererbungKeyword: ExerciseGenerator = {
+  id: "oop-vererbung-text",
+  make(rng, level, previousPrompt) {
+    const bank1 = [
+      { p: "Welches Fachwort bezeichnet das Ableiten einer spezialisierten Unterklasse von einer vorhandenen Basisklasse?", a: ["Vererbung"], h: "Im UML-Klassendiagramm dargestellt als Pfeil mit nicht ausgefüllter Dreiecksspitze." },
+      { p: "Wie heißt die spezielle Methode, die beim Erzeugen eines Objekts mit new die Anfangswerte der Attribute setzt?", a: ["Konstruktor"], h: "Trägt in Java/C++ denselben Namen wie die Klasse." },
+    ];
+    const bank2 = [
+      { p: "Welcher Zugriffsmodifizierer (englisch, kleingeschrieben, UML #) erlaubt direkten Zugriff für die eigene Klasse und abgeleitete Klassen, sperrt aber fremden Code aus?", a: ["protected"], h: "Liegt zwischen private (-) und public (+)." },
+      { p: "Wie heißt die allgemeinere Oberklasse (z. B. Konto), von der Girokonto und Sparkonto gemeinsame Merkmale erben?", a: ["Basisklasse", "Oberklasse", "Superklasse"], h: "Der UML-Vererbungspfeil zeigt immer auf diese Klasse." },
+    ];
+    const pool = level === 1 ? bank1 : bank2;
+    const pick = rng.pick(pool.filter((x) => x.p !== previousPrompt));
+    return {
+      prompt: pick.p,
+      given: ["Fachbegriff aus Implementierung & Vererbung (OOP)"],
       formulaHint: pick.h,
       fields: [textField("Begriff =", pick.a, "Fachbegriff")],
       steps: [pick.h, "Gesuchter Fachbegriff:", `<strong>${pick.a[0]}</strong>`],
@@ -286,8 +313,8 @@ export const STAGES_SE: Stage[] = [
               id: "zahlen",
               shortLabel: "int & float/double",
               title: "Ganzzahlen und Gleitkommazahlen",
-              summary: "int speichert exakte ganze Zahlen (Stückzahlen, Zähler); float/double speichert Kommazahlen (Preise, Messwerte).",
-              example: "int anzahl = 5;  double preis = 12,50;",
+              summary: "int speichert exakte ganze Zahlen (Stückzahlen, Zähler); float/double speichert Kommazahlen für Messwerte (für exakte Geldbeträge: Cent/Festkomma).",
+              example: "int anzahl = 5;  double strecke = 12.50;",
             },
             {
               id: "text",
@@ -311,7 +338,7 @@ export const STAGES_SE: Stage[] = [
             "Eine <strong>Zuweisung</strong> wie <code>gesamt = menge * preis</code> wertet immer zuerst die rechte Seite aus und speichert das Ergebnis in der Variable links. Achte auf den Unterschied zwischen Zuweisung (<code>=</code> bzw. im Struktogramm <code>←</code>) und Vergleich auf Gleichheit (<code>==</code>).",
             "Bei <strong>Grundfunktionen</strong> spielen die Operationen auf dem gewählten Datentyp sowie <strong>Ein- und Ausgabe</strong> zusammen: Benutzereingaben liegen oft zunächst als Text (<code>String</code>) vor und müssen vor Rechenoperationen in eine Zahl umgewandelt (geparst) werden. Bei Ganzzahl-Division (<code>7 div 2 = 3</code>) gehen Nachkommastellen verloren; der Modulo-Operator (<code>7 mod 2 = 1</code>) liefert den Rest.",
           ],
-          "Für <code>int a = 7</code> und <code>int b = 2</code> gilt: Ganzzahl-Division <code>a div b = 3</code>, Modulo <code>a mod b = 1</code>, Gleitkomma-Division <code>7,0 / 2,0 = 3,5</code>, Textverkettung <code>\"7\" + \"2\" = \"72\"</code> und Vergleich <code>7 &gt; 2</code> ergibt <code>true</code>.",
+          "Für <code>int a = 7</code> und <code>int b = 2</code> gilt: Ganzzahl-Division <code>a div b = 3</code>, Modulo <code>a mod b = 1</code>, Gleitkomma-Division <code>7.0 / 2.0</code> ergibt 3,5, Textverkettung <code>\"7\" + \"2\" = \"72\"</code> und Vergleich <code>7 &gt; 2</code> ergibt <code>true</code>.",
           "Wähle den Datentyp passend zur Fachgröße: int für Zählwerte, float/double für Mess- und Kommawerte, String für Texte und Postleitzahlen, boolean für Bedingungen.",
         ),
         rule: "Datentyp legt Wertebereich und Operationen fest: int (div/mod), float/double (Kommazahlen), String (Textverkettung), boolean (Vergleiche).",
@@ -321,7 +348,7 @@ export const STAGES_SE: Stage[] = [
           ["Typumwandlung (Parsing)", "Umwandeln von Eingabetext in int/double", "nötig, damit aus Texteingaben gerechnet werden kann"],
         ],
         quiz: [
-          "Warum speichert man eine deutsche Postleitzahl wie 01067 (Dresden) besser als String statt als int?",
+          "Warum speicherst du eine deutsche Postleitzahl wie 01067 (Dresden) besser als String statt als int?",
           "Weil bei int die führende Null verloren geht und mit Postleitzahlen nicht gerechnet wird",
           "Weil int keine fünfstelligen Zahlen speichern kann",
           "Weil Strings weniger Speicher brauchen als ein einzelnes Bit",
@@ -337,7 +364,7 @@ export const STAGES_SE: Stage[] = [
               cc("Ein Programm liest die Eingabe \"12\" und \"8\" als Text ein und berechnet <code>eingabe1 + eingabe2</code> ohne Typumwandlung. Was ist das Ergebnis?", "\"128\" (Zeichenketten-Verkettung)", ["20", "4"], "Auf zwei Strings wirkt + als Verkettung statt als arithmetische Addition.", "Prüfe den Datentyp der beiden Operanden."),
             ],
             [
-              cc("Ein Programm berechnet den Durchschnitt dreier ganzzahliger Punktzahlen mit <code>double mittel = (p1 + p2 + p3) / 3;</code> in Java/C++. Für 4, 5, 5 gibt es 4,0 statt 4,67 aus. Warum?", "Weil (p1 + p2 + p3) und 3 beide int sind und die Ganzzahl-Division vor der Zuweisung an double stattfindet", ["Weil double keine Nachkommastellen speichern kann", "Weil die Klammern falsch gesetzt sind"], "Erst durch 3,0 (Gleitkommaliteral) oder einen Cast auf double wird reell dividiert.", "Mit welchen Datentypen wird der Ausdruck rechts vom Gleichheitszeichen ausgewertet?"),
+              cc("Ein Programm berechnet den Durchschnitt dreier ganzzahliger Punktzahlen mit <code>double mittel = (p1 + p2 + p3) / 3;</code> in Java/C++. Für 4, 5, 5 gibt es 4,0 statt 4,67 aus. Warum?", "Weil (p1 + p2 + p3) und 3 beide int sind und die Ganzzahl-Division vor der Zuweisung an double stattfindet", ["Weil double keine Nachkommastellen speichern kann", "Weil die Klammern falsch gesetzt sind"], "Erst durch <code>3.0</code> (Gleitkommaliteral) oder einen Cast auf double wird reell dividiert.", "Mit welchen Datentypen wird der Ausdruck rechts vom Gleichheitszeichen ausgewertet?"),
               cc("Was bewirkt die Anweisung <code>zaehler = zaehler + 1;</code> im Speicher?", "Der alte Wert von zaehler wird gelesen, um 1 erhöht und zurück in zaehler gespeichert", ["Sie prüft mathematisch, ob zaehler gleich zaehler + 1 ist (immer falsch)", "Sie legt eine zweite Variable namens zaehler an"], "Das einfache = ist eine Zuweisung (keine mathematische Gleichung): zuerst rechte Seite berechnen, dann links speichern.", "Unterscheide Zuweisung (=) von Gleichheitsprüfung (==)."),
             ],
           ),
@@ -368,7 +395,7 @@ export const STAGES_SE: Stage[] = [
               shortLabel: "Zählerschleife (for)",
               title: "Zählergesteuerte Schleife",
               summary: "Eignet sich, wenn die Anzahl der Wiederholungen vorab bekannt ist (Startwert, Abbruchbedingung, Schrittweite).",
-              example: "for (int jahr = 1; jahr <= 5; jahr++) kapital *= 1,05;",
+              example: "for (int jahr = 1; jahr <= 5; jahr++) kapital *= 1.05;",
             },
             {
               id: "bedingung",
@@ -435,7 +462,7 @@ export const STAGES_SE: Stage[] = [
               shortLabel: "Übersichtlicher Code",
               title: "Sprechende Bezeichner & Einrückung",
               summary: "Eindeutige Variablennamen (endkapital statt x1), konsistente Einrückung und Leerzeilen machen die Logik sofort lesbar.",
-              example: "const double RABATT_SCHWELLE = 100,0;",
+              example: "const double RABATT_SCHWELLE = 100.0;",
             },
             {
               id: "kommentar",
@@ -485,18 +512,18 @@ export const STAGES_SE: Stage[] = [
             ],
             [
               cc("Ein Programm zur Notenberechnung hat alle 5 Normalfall-Tests mit Werten zwischen 20 und 80 Punkten bestanden. Warum kann es trotzdem noch einen schweren Fehler enthalten?", "Weil Grenzfälle (0 und 100 Punkte) sowie Fehlerfälle (negative Punkte oder > 100) nicht getestet wurden", ["Weil 5 Testfälle technisch nicht gleichzeitig laufen dürfen", "Weil Kommentare noch nicht übersetzt wurden"], "Fehler verstecken sich besonders häufig an Bereichsgrenzen und bei unerwarteten Eingaben.", "Welche Testfall-Kategorien fehlen im Testprotokoll?"),
-              cc("Du liest in einem fremden Programm: <code>double r = a * 0.19; double g = a + r;</code>. Wie verbesserst du Lesbarkeit und Wartbarkeit am wirksamsten?", "Sprechende Bezeichner (netto, ustSatz, umsatzsteuer, brutto) und eine benannte Konstante UST_SATZ = 0,19 verwenden", ["Alle Anweisungen ohne Leerzeichen in eine einzige Zeile schreiben", "Hinter jedes Zeichen einen Kommentar setzen"], "Sprechende Namen und Konstanten machen den Code selbsterklärend und bei Steuersatzänderungen leicht pflegbar.", "Wie vermeidet man kryptische Abkürzungen und magische Zahlen?"),
+              cc("Du liest in einem fremden Programm: <code>double r = a * 0.19; double g = a + r;</code>. Wie verbesserst du Lesbarkeit und Wartbarkeit am wirksamsten?", "Sprechende Bezeichner (netto, ustSatz, umsatzsteuer, brutto) und eine benannte Konstante UST_SATZ = 0.19 verwenden", ["Alle Anweisungen ohne Leerzeichen in eine einzige Zeile schreiben", "Hinter jedes Zeichen einen Kommentar setzen"], "Sprechende Namen und Konstanten machen den Code selbsterklärend und bei Steuersatzänderungen leicht pflegbar.", "Wie vermeidest du kryptische Abkürzungen und magische Zahlen?"),
             ],
           ),
           cases(
             "testprotokoll-bewerten",
             [
               cc("Was gehört zwingend in einen vollständigen Testfall?", "Testeingabe, erwartete Soll-Ausgabe und tatsächliche Ist-Ausgabe (inkl. Befund)", ["Nur die Eingabe ohne erwartetes Ergebnis", "Nur der Name des Betriebssystems"], "Ohne vorher festgelegte Soll-Ausgabe lässt sich nicht objektiv prüfen, ob das Programm korrekt arbeitet.", "Woran erkennst du objektiv, ob ein Test bestanden ist?"),
-              cc("Warum sollte man Testfälle idealerweise aus der Problembeschreibung ableiten und nicht erst aus dem eigenen fertigen Code ablesen?", "Weil sonst Denkfehler aus dem Code unbemerkt in die Testfälle übernommen werden", ["Weil der Code beim Testen sonst gelöscht wird", "Weil Programmiersprachen keine Testfälle zulassen"], "Fachliche Anforderungen liefern unabhängige Soll-Werte (Black-Box-Sicht).", "Woher stammen die verbindlichen fachlichen Soll-Ergebnisse?"),
+              cc("Warum solltest du Testfälle idealerweise aus der Problembeschreibung ableiten und nicht erst aus dem eigenen fertigen Code ablesen?", "Weil sonst Denkfehler aus dem Code unbemerkt in die Testfälle übernommen werden", ["Weil der Code beim Testen sonst gelöscht wird", "Weil Programmiersprachen keine Testfälle zulassen"], "Fachliche Anforderungen liefern unabhängige Soll-Werte (Black-Box-Sicht).", "Woher stammen die verbindlichen fachlichen Soll-Ergebnisse?"),
             ],
             [
               cc("Eine Funktion berechnet die Geschwindigkeit v = s / t. Welcher Fehlerfall muss unbedingt getestet werden?", "t = 0 (Division durch null) sowie negative Zeitwerte", ["s = 100 und t = 10", "s = 50 und t = 5"], "Eine Division durch t = 0 führt ohne Abfangprüfung zum Absturz oder zu ungültigen Ergebnissen.", "Welche Eingabe ist mathematisch oder physikalisch unzulässig?"),
-              cc("Nach einer Fehlerbehebung im Rabattcode bestehen die neuen Grenzwerttests. Was sollte man zusätzlich tun?", "Alle bisherigen Testfälle erneut ausführen (Regressionstest), um sicherzustellen, dass nichts anderes kaputtging", ["Die alten Testfälle sofort löschen", "Kommentare entfernen, um Speicher zu sparen"], "Wiederholtes Ausführen aller Testfälle verhindert, dass eine Korrektur an anderer Stelle neue Bugs einführt.", "Wie stellst du sicher, dass frühere Funktionen intakt bleiben?"),
+              cc("Nach einer Fehlerbehebung im Rabattcode bestehen die neuen Grenzwerttests. Was solltest du zusätzlich tun?", "Alle bisherigen Testfälle erneut ausführen (Regressionstest), um sicherzustellen, dass nichts anderes kaputtging", ["Die alten Testfälle sofort löschen", "Kommentare entfernen, um Speicher zu sparen"], "Wiederholtes Ausführen aller Testfälle verhindert, dass eine Korrektur an anderer Stelle neue Bugs einführt.", "Wie stellst du sicher, dass frühere Funktionen intakt bleiben?"),
             ],
           ),
         ],
@@ -541,7 +568,7 @@ export const STAGES_SE: Stage[] = [
               shortLabel: "Funktion & Schnittstelle",
               title: "Parameter rein, Rückgabewert raus",
               summary: "Funktionen (Routinen/Prozeduren) erhalten Eingaben als Parameter und liefern ihr Ergebnis über return zurück – mehrfach wiederverwendbar.",
-              example: "double rabattPreis(double netto, double prozent) { return netto * (1 − prozent/100); }",
+              example: "double rabattPreis(double netto, double prozent) { return netto * (1 - prozent / 100); }",
             },
             {
               id: "scope",
@@ -584,7 +611,7 @@ export const STAGES_SE: Stage[] = [
             ],
             [
               cc("In einem Programm ändern drei verschiedene Funktionen dieselbe globale Variable <code>ergebnis</code>. Nach einem Umbau liefert Funktion B plötzlich falsche Werte. Was ist die wahrscheinlichste Ursache?", "Ein Seiteneffekt durch veränderte Aufrufreihenfolge auf der globalen Variable – Abhilfe: Parameter und Rückgabewert nutzen", ["Funktionen dürfen in prozeduralen Sprachen keine Parameter erhalten", "Die CPU unterstützt nur zwei Funktionen pro Programm"], "Gemeinsamer veränderbarer globaler Zustand koppelt Funktionen unsichtbar aneinander.", "Welche Gefahr entsteht bei mehreren Schreibzugriffen auf eine globale Variable?"),
-              cc("Du hast ein Problem in drei Funktionen <code>einlesen()</code>, <code>berechnen(werte)</code> und <code>ausgeben(erg)</code> zerlegt. Wie verifizierst du die korrekte Gesamtlösung zuverlässig?", "Zuerst jede Einzelfunktion (v. a. berechnen) mit Testfällen prüfen und dann das Zusammenspiel im Hauptprogramm verifizieren", ["Nur prüfen, ob das Programm ohne Syntaxfehler startet", "Alle Funktionen wieder in eine einzige lange Datei zusammenkopieren"], "Erst Modul- und Integrationstest zusammen sichern ab, dass sowohl die Teile als auch das Ganze stimmen.", "Wie prüft man ein modular aufgebautes Programm?"),
+              cc("Du hast ein Problem in drei Funktionen <code>einlesen()</code>, <code>berechnen(werte)</code> und <code>ausgeben(erg)</code> zerlegt. Wie verifizierst du die korrekte Gesamtlösung zuverlässig?", "Zuerst jede Einzelfunktion (v. a. berechnen) mit Testfällen prüfen und dann das Zusammenspiel im Hauptprogramm verifizieren", ["Nur prüfen, ob das Programm ohne Syntaxfehler startet", "Alle Funktionen wieder in eine einzige lange Datei zusammenkopieren"], "Erst Modul- und Integrationstest zusammen sichern ab, dass sowohl die Teile als auch das Ganze stimmen.", "Wie prüfst du ein modular aufgebautes Programm?"),
             ],
           ),
           cases(
@@ -644,9 +671,9 @@ export const STAGES_SE: Stage[] = [
             },
             {
               id: "kapselung",
-              shortLabel: "Kapselung (− / +)",
+              shortLabel: "Kapselung (- / +)",
               title: "Datenkapselung schützt Invarianten",
-              summary: "Attribute sind private (−), der Zugriff läuft über öffentliche (+) Methoden (Getter/Setter/Fachmethoden), die ungültige Werte abweisen.",
+              summary: "Attribute sind private (-), der Zugriff läuft über öffentliche (+) Methoden (Getter/Setter/Fachmethoden), die ungültige Werte abweisen.",
               example: "tanken(70) begrenzt inhalt sicher auf maximal 60 L.",
             },
           ],
@@ -655,35 +682,35 @@ export const STAGES_SE: Stage[] = [
           [
             "In der <strong>objektorientierten Programmierung (OOP)</strong> (z. B. mit Java, C#, C++ oder JavaScript) bildest du reale und abstrakte Gegenstände – etwa <code>Sparschwein</code>, <code>Tank</code>, <code>Kunde</code> oder Grafikobjekte – direkt als <strong>Objekte</strong> ab. Ein Objekt vereint seinen Zustand (<strong>Attribute</strong>) und sein Verhalten (<strong>Methoden</strong>) in einer Einheit.",
             "Wichtig ist die klare Abgrenzung: Eine <strong>Klasse</strong> ist der allgemeine Bauplan, ein <strong>Objekt</strong> (eine Instanz) ist ein konkretes Exemplar dieses Bauplans im Arbeitsspeicher. Aus einer einzigen Klasse <code>Tank</code> kannst du beliebig viele unabhängige Objekte (<code>tankA</code>, <code>tankB</code>) mit unterschiedlichen Füllständen erzeugen.",
-            "Ein zentrales Paradigma der OOP ist die <strong>Kapselung</strong>: Attribute werden als <code>private</code> (im <strong>UML-Klassendiagramm</strong> mit <code>−</code>) vor direktem Fremdzugriff geschützt. Nur öffentliche Methoden (<code>public</code>, in UML <code>+</code>) dürfen den Zustand verändern und stellen dabei sicher, dass fachliche Regeln (z. B. Füllstand nie negativ und nie über der Kapazität) jederzeit gelten.",
+            "Ein zentrales Paradigma der OOP ist die <strong>Kapselung</strong>: Attribute werden als <code>private</code> (im <strong>UML-Klassendiagramm</strong> mit <code>-</code>) vor direktem Fremdzugriff geschützt. Nur öffentliche Methoden (<code>public</code>, in UML <code>+</code>) dürfen den Zustand verändern und stellen dabei sicher, dass fachliche Regeln (z. B. Füllstand nie negativ und nie über der Kapazität) jederzeit gelten.",
           ],
-          "Im UML-Klassendiagramm hat <code>Tank</code> drei Abschnitte: oben der Klassenname <code>Tank</code>, in der Mitte die Attribute <code>− kapazitaet : int</code> und <code>− inhalt : int</code>, unten die Methoden <code>+ tanken(liter : int) : void</code> und <code>+ getInhalt() : int</code>.",
-          "Eine Klasse ist der Bauplan, ein Objekt eine konkrete Instanz mit eigenen Attributwerten. Kapselung schützt private Attribute (−) hinter geprüften öffentlichen Methoden (+).",
+          "Im UML-Klassendiagramm hat <code>Tank</code> drei Abschnitte: oben der Klassenname <code>Tank</code>, in der Mitte die Attribute <code>- kapazitaet : int</code> und <code>- inhalt : int</code>, unten die Methoden <code>+ tanken(liter : int) : void</code> und <code>+ getInhalt() : int</code>.",
+          "Eine Klasse ist der Bauplan, ein Objekt eine konkrete Instanz mit eigenen Attributwerten. Kapselung schützt private Attribute (-) hinter geprüften öffentlichen Methoden (+).",
         ),
-        rule: "Klasse = Bauplan, Objekt = konkrete Instanz mit Zustand (Attributen) und Verhalten (Methoden). Kapselung: Attribute private (−), Schnittstelle public (+).",
+        rule: "Klasse = Bauplan, Objekt = konkrete Instanz mit Zustand (Attributen) und Verhalten (Methoden). Kapselung: Attribute private (-), Schnittstelle public (+).",
         terms: [
           ["Klasse vs. Objekt", "Bauplan vs. konkrete Instanz im Speicher", "mehrere Objekte einer Klasse haben eigene Attributwerte"],
-          ["Kapselung", "private (−) Attribute, public (+) Methoden", "verhindert ungültige Objektzustände von außen"],
+          ["Kapselung", "private (-) Attribute, public (+) Methoden", "verhindert ungültige Objektzustände von außen"],
           ["UML-Klassendiagramm", "Dreigeteilter Kasten: Name / Attribute / Methoden", "standardisierte grafische Modellierung in der OOP"],
         ],
         quiz: [
-          "Was bedeutet das Minuszeichen (−) vor einem Attribut im UML-Klassendiagramm?",
+          "Was bedeutet das Zeichen (-) vor einem Attribut im UML-Klassendiagramm?",
           "Das Attribut ist private (gekapselt) und nur innerhalb der eigenen Klasse direkt zugreifbar",
           "Das Attribut speichert ausschließlich negative Zahlen",
           "Das Attribut darf nicht in einem Konstruktor initialisiert werden",
-          "In UML steht − für private, + für public und # für protected.",
+          "In UML steht - für private, + für public und # für protected.",
         ],
         lab: labOopKlassenObjekte,
         exercises: [
-          exOopKeyword,
+          exOopGrundbegriff,
           cases(
             "oop-klasse-objekt",
             [
               cc("In einer Vereinssoftware gibt es <code>Kunde</code> sowie <code>kunde1 = new Kunde(\"Berger GmbH\")</code> und <code>kunde2 = new Kunde(\"Linde AG\")</code>. Was ist hier die Klasse und was sind die Objekte?", "Kunde ist die Klasse; kunde1 und kunde2 sind zwei Objekte (Instanzen) dieser Klasse", ["kunde1 ist die Klasse; Kunde ist das Objekt", "Alle drei sind Attribute desselben Objekts"], "Die Klasse definiert den Bauplan, new erzeugt daraus konkrete, voneinander unabhängige Objekte.", "Unterscheide Bauplan und konkrete Exemplare."),
-              cc("Warum darf fremder Code bei einem <code>Sparschwein</code>-Objekt nicht direkt <code>schwein.betrag = −50</code> setzen können?", "Weil Kapselung (private) das Attribut schützt und nur Methoden wie einzahlen()/entnehmen() gültige Zustände zulassen", ["Weil Attribute in OOP grundsätzlich keinen Wert ändern dürfen", "Weil Geldbeträge nur als boolean gespeichert werden"], "Die Methode prüft die fachliche Regel (Betrag >= 0) an genau einer Stelle.", "Welches OOP-Paradigma verhindert ungültige Zustände?"),
+              cc("Warum darf fremder Code bei einem <code>Sparschwein</code>-Objekt nicht direkt <code>schwein.betrag = −50</code> setzen können?", "Weil Kapselung (private) das Attribut schützt und nur Methoden wie einzahlen()/entnehmen() gültige Zustände zulassen", ["Weil Attribute in OOP grundsätzlich keinen Wert ändern dürfen", "Weil Geldbeträge nur als boolean gespeichert werden"], "Die Methode prüft die fachliche Regel (Betrag ≥ 0) an genau einer Stelle.", "Welches OOP-Paradigma verhindert ungültige Zustände?"),
             ],
             [
-              cc("Du analysierst ein Bibliotheksbuch für ein UML-Klassendiagramm. Welche Zuordnung in Attribute und Methoden ist fachlich sauber?", "Attribute: − titel : String, − ausgeliehen : boolean; Methoden: + ausleihen() : boolean, + zurueckgeben() : void", ["Attribute: + ausleihen(), + lesen(); Methoden: − titel, − seitenzahl", "Attribute und Methoden werden alle ungetrennt in die Kopfzeile geschrieben"], "Eigenschaften (Zustand) sind Attribute (Substantive/Adjektive), Aktionen (Verhalten) sind Methoden (Verben).", "Trenne Zustand (Was weiß das Objekt?) von Verhalten (Was kann das Objekt?)."),
+              cc("Du analysierst ein Bibliotheksbuch für ein UML-Klassendiagramm. Welche Zuordnung in Attribute und Methoden ist fachlich sauber?", "Attribute: - titel : String, - ausgeliehen : boolean; Methoden: + ausleihen() : boolean, + zurueckgeben() : void", ["Attribute: + ausleihen(), + lesen(); Methoden: - titel, - seitenzahl", "Attribute und Methoden werden alle ungetrennt in die Kopfzeile geschrieben"], "Eigenschaften (Zustand) sind Attribute (Substantive/Adjektive), Aktionen (Verhalten) sind Methoden (Verben).", "Trenne Zustand (Was weiß das Objekt?) von Verhalten (Was kann das Objekt?)."),
               cc("Zwei Objekte <code>t1</code> und <code>t2</code> wurden aus derselben Klasse <code>Tank</code> erzeugt. Danach wird <code>t1.tanken(25)</code> aufgerufen. Wie verändert sich <code>t2.inhalt</code>?", "Gar nicht – jedes Objekt verwaltet seine eigenen Instanzattribute unabhängig", ["t2.inhalt erhöht sich ebenfalls um 25", "t2 wird automatisch gelöscht"], "Instanzattribute gehören jeweils genau zu einem Objekt im Speicher.", "Teilen sich zwei Instanzen ihre normalen Instanzattribute?"),
             ],
           ),
@@ -760,7 +787,7 @@ export const STAGES_SE: Stage[] = [
               cc("Ein Entwickler testet seine neue Klasse <code>Girokonto</code> (Startstand 500 €, Dispo 200 €). Welches Testpaar prüft die überschriebene Methode <code>abheben()</code> am treffendsten?", "abheben(700) → erlaubt (Stand −200 €) und abheben(701) → abgelehnt", ["einzahlen(100) und einzahlen(200)", "abheben(10) und abheben(20)"], "Die Grenze des Dispolimits liegt bei exakt 700 € Abhebung; genau dort trennt sich korrektes von fehlerhaftem Verhalten.", "Wo liegt der exakte Grenzwert der überschriebenen Regel?"),
             ],
           ),
-          exOopKeyword,
+          exOopVererbungKeyword,
         ],
       }),
     ],

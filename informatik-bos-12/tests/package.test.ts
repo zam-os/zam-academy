@@ -141,6 +141,13 @@ describe.each(ALL_LESSONS)("$id", (lesson) => {
             expect(checkTask(task, [rounded]).status).toBe("correct");
             expect(checkTask(task, [rounded.replace(".", ",")]).status).toBe("correct");
             expect(checkTask(task, [String(field.answer + 9999)]).status).toBe("wrong");
+            for (const slip of field.slips ?? []) {
+              const tol = field.absTolerance ?? 1e-9;
+              expect(
+                Math.abs(slip.value - field.answer),
+                `${lesson.id}:${generator.id} L${level} seed ${seed} slip equals answer`,
+              ).toBeGreaterThan(tol);
+            }
           } else {
             expect(checkTask(task, [field.answers[0]]).status).toBe("correct");
             expect(checkTask(task, ["___falsch___"]).status).toBe("wrong");

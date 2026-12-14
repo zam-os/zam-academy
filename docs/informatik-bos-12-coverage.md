@@ -43,6 +43,10 @@ Für jede `supported`-Zeile benennt `evidence` in `coverage.json` ausdrücklich,
 Am 2026-12-14 wurden `tests/fixtures/curriculum/` und `src/kernel/library/bundled-cells.ts` im Repository `zam-os/zam` auf vorhandene `de-by:*`-Alt-Zellen für BOS, FOS und Informatik geprüft:
 
 - Einzige vorhandene `de-by:bos-*`-Zelle: `de-by:bos-10-optik` (*Grundlagen der Optik, BOS Vorklasse 10* — Physik, fachfremd).
-- Vorhandene `de-by:*`-Informatik-Zellen betreffen ausschließlich das Gymnasium (`de-by:gymnasium-8-informatik-relationale-datenbanken-sql-modellierung`, `de-by:gymnasium-12-informatik-*`, `de-by:gymnasium-13-informatik-*`) und gehören nicht zur Berufsoberschule.
+- Thematisch verwandte Informatik-Altzellen betreffen ausschließlich die Schulart Gymnasium, insbesondere `de-by:gymnasium-8-informatik-relationale-datenbanken-sql-modellierung` (Datenbanken/SQL, bereits von [`informatik-gymnasium-9`](../informatik-gymnasium-9/) abgedeckt) sowie `de-by:gymnasium-12-informatik-rechnernetze-osi-modell-tcp-ip-routing-dns` (Rechnernetze, bereits von [`informatik-gymnasium-12`](../informatik-gymnasium-12/) abgedeckt) und `de-by:gymnasium-13-informatik-*`. Sie bleiben bei der Schulart Gymnasium und werden **nicht** von `informatik-bos-12` beansprucht, damit keine Altkarte von zwei Paketen doppelt abgebildet wird.
 
 Es existieren daher **keine** abzulösenden Altkarten für BOS 12 Informatik. `informatik-bos-12/cell.json` deklariert weder `replaces` noch `retired_items`; eine `replaces-de-by.json` ist nicht erforderlich.
+
+### Hinweis zu `exam_relevant`
+
+In `informatik-bos-12/cell.json` sind die verpflichtenden Lernbereiche jeder Ausprägung (W/IW/S/ABU/GH: LB 1–2 Relationale Datenbanken; T: LB 1 Grundlagen der Softwareentwicklung) mit `exam_relevant: true` und alle schulspezifisch wählbaren optionalen Lernbereiche mit `exam_relevant: false` gekennzeichnet. Die endgültige Festlegung erfolgt im Rahmen der Lehrkraftprüfung (Version `0.0`).

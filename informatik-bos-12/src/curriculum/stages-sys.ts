@@ -28,7 +28,7 @@ const exMascheKanten: ExerciseGenerator = {
       prompt =
         level === 1
           ? `Ein Standortnetz verbindet n = ${n} Standorte als Vollmasche (jeder direkt mit jedem). Berechne die Anzahl der benötigten Direktverbindungen mit n · (n − 1) / 2.`
-          : `Im Rechenzentrum sollen ${n} Kern-Switches redundant vollvermascht werden. Wie viele Direktkabel sind dafür nötig – und wie viele weniger bräuchte eine Sterntopologie mit einem zusätzlichen zentralen Switch? Gib die Kabelzahl der Vollmasche an.`;
+          : `Im Rechenzentrum sollen ${n} Kern-Switches redundant vollvermascht werden (jeder direkt mit jedem). Berechne die benötigte Anzahl an Direktkabeln für diese Vollmasche.`;
       if (prompt !== previousPrompt) break;
     }
     const ans = topologyEdgeCount("masche", n);
@@ -40,7 +40,7 @@ const exMascheKanten: ExerciseGenerator = {
         numberField("Verbindungen =", ans, "Leitungen", 0, {
           slips: [
             { value: n * (n - 1), hint: "Du hast jede Verbindung doppelt gezählt (A→B und B→A) – teile durch 2." },
-            { value: n - 1, hint: "Das ist die Leitungszahl eines Baums/Sterns, nicht der Vollmasche." },
+            { value: n - 1, hint: "Das ist die Leitungszahl eines Baums/Sterns aus insgesamt n Knoten (ohne zusätzlichen Switch), nicht der Vollmasche." },
           ],
         }),
       ],
@@ -117,7 +117,7 @@ const exAggregationMittel: ExerciseGenerator = {
     const avg = sum / valid.length;
     return {
       prompt,
-      given: [`Werte: ${werte.join(", ")}`, level === 2 ? `Filter: nur Werte <= ${filterMax}` : "Ohne Ausreißer"],
+      given: [`Werte: ${werte.join(", ")}`, level === 2 ? `Filter: nur Werte ≤ ${filterMax}` : "Ohne Ausreißer"],
       formulaHint: "Mittelwert = Summe der gültigen Werte / Anzahl der gültigen Werte.",
       fields: [
         numberField("Mittelwert =", avg, "", 1, {
@@ -696,14 +696,14 @@ export const STAGES_SYS: Stage[] = [
               shortLabel: "Aufbereiten",
               title: "Filterung, Sortierung & Bereinigung",
               summary: "Messfehler, Duplikate und irrelevante Zeilen werden gezielt gefiltert und dokumentiert; Sortierung zeigt Extremwerte sofort.",
-              example: "Defekten Sensorwert 88 (> 75) erkennen und dokumentiert herausfiltern.",
+              example: "Defekten Sensorwert 88 (über 75) erkennen und dokumentiert herausfiltern.",
             },
             {
               id: "aggregieren",
               shortLabel: "Aggregieren",
               title: "Zusammenfassen in Kennzahlen & Klassen",
               summary: "Summe, Mittelwert, Median, Minimum/Maximum oder Häufigkeitsklassen verdichten Einzelwerte zu überschaubaren Größen.",
-              example: "18 Einzelwerte in Klassen der Breite 20 zu Häufigkeiten bündeln.",
+              example: "18 Einzelwerte in gleich breite Klassen der Breite 15 zu Häufigkeiten bündeln.",
             },
             {
               id: "darstellen",
@@ -717,10 +717,10 @@ export const STAGES_SYS: Stage[] = [
         html: explain(
           [
             "Bevor aus Rohdaten ein Diagramm entsteht, bereitest du die Daten systematisch auf: Durch <strong>Filterung</strong> grenzt du relevante Teilmengen ein oder entfernst nachweisliche Messfehler (stets dokumentiert!), durch <strong>Sortierung</strong> erkennst du Rangfolgen und Ausreißer, und durch <strong>Aggregation</strong> fasst du viele Einzelwerte zu Summen, Mittelwerten oder Klassenhäufigkeiten zusammen.",
-            "Danach wählst du eine <strong>zielgruppenorientierte Visualisierung</strong>: Ein <strong>Histogramm</strong> stellt die Häufigkeitsverteilung stetiger bzw. klassierter Messwerte in lückenlos aneinandergrenzenden Säulen dar – die gewählte <em>Klassenbreite</em> beeinflusst stark, ob man Muster klar sieht oder Details verliert. Ein <em>Liniendiagramm</em> eignet sich für zeitliche Entwicklungen, ein <em>Säulen-/Balkendiagramm</em> für den Vergleich getrennter Kategorien, und ein <em>Streudiagramm</em> für Zusammenhänge zweier Größen.",
+            "Danach wählst du eine <strong>zielgruppenorientierte Visualisierung</strong>: Ein <strong>Histogramm</strong> stellt die Häufigkeitsverteilung stetiger bzw. klassierter Messwerte in lückenlos aneinandergrenzenden Säulen dar – die gewählte <em>Klassenbreite</em> beeinflusst stark, ob du Muster klar siehst oder Details verlierst. Ein <em>Liniendiagramm</em> eignet sich für zeitliche Entwicklungen, ein <em>Säulen-/Balkendiagramm</em> für den Vergleich getrennter Kategorien, und ein <em>Streudiagramm</em> für Zusammenhänge zweier Größen.",
             "Gute Visualisierungen bleiben ehrlich und verständlich: aussagekräftiger Titel, beschriftete Achsen mit Einheiten, sinnvolle Skalierung (bei Balken/Säulen Beginn bei 0, damit Längen maßstäblich bleiben) und passende Verdichtung für die jeweilige Zielgruppe.",
           ],
-          "Bei unseren 18 Messwerten (12 bis 88) hebt der Ausreißer 88 das arithmetische Mittel von <code>37,9</code> auf <code>40,7</code>. Im Histogramm mit Klassenbreite 20 erkennt man sofort den Schwerpunkt im Bereich <code>[30; 50)</code>; bei zu grober Breite (30) verschwimmt diese Struktur.",
+          "Bei unseren 18 Messwerten (12 bis 88) hebt der Ausreißer 88 das arithmetische Mittel von <code>37,9</code> auf <code>40,7</code>. Im Histogramm mit gleich breiten Klassen der Breite 15 erkennst du sofort den Schwerpunkt im Bereich <code>[25; 40)</code> (6 Werte); bei zu grober Breite (30) verschwimmt diese Struktur.",
           "Daten erst filtern, sortieren und aggregieren, dann den passenden Diagrammtyp (z. B. Histogramm für Verteilungen) mit klaren Achsen, Einheiten und unverzerrter Skala wählen.",
         ),
         rule: "Datenpipeline: Filtern → Sortieren → Aggregieren → passend Visualisieren (Histogramm = lückenlose Klassenverteilung; Balken stets maßstäblich ab 0).",
@@ -742,11 +742,11 @@ export const STAGES_SYS: Stage[] = [
           cases(
             "diagramm-wahl",
             [
-              cc("Du willst die Entwicklung des monatlichen Stromverbrauchs einer Schule über 12 Monate darstellen. Welcher Diagrammtyp passt am besten?", "Liniendiagramm (Zeit auf der x-Achse, Verbrauch in kWh auf der y-Achse)", ["Kreisdiagramm mit 12 unbeschrifteten Segmenten", "Ungeordnete Punktwolke ohne Zeitachse"], "Zeitliche Verläufe und Trends liest man im Liniendiagramm sofort ab.", "Welcher Diagrammtyp zeigt zeitliche Entwicklungen am klarsten?"),
+              cc("Du willst die Entwicklung des monatlichen Stromverbrauchs einer Schule über 12 Monate darstellen. Welcher Diagrammtyp passt am besten?", "Liniendiagramm (Zeit auf der x-Achse, Verbrauch in kWh auf der y-Achse)", ["Kreisdiagramm mit 12 unbeschrifteten Segmenten", "Ungeordnete Punktwolke ohne Zeitachse"], "Zeitliche Verläufe und Trends liest du im Liniendiagramm sofort ab.", "Welcher Diagrammtyp zeigt zeitliche Entwicklungen am klarsten?"),
               cc("Ein Balkendiagramm vergleicht Umsätze von 980 € und 1.000 €, beginnt auf der y-Achse aber erst bei 970 €, sodass der zweite Balken dreimal so hoch wirkt. Welcher Fehler liegt vor?", "Verzerrte Darstellung durch abgeschnittene y-Achse (nicht maßstäblich)", ["Zu feine Klassenbreite", "Fehlende Sortierung"], "Bei Balken und Säulen liest das Auge die Höhe als Anteil; eine abgeschnittene Achse täuscht enorme Unterschiede vor.", "Warum sollte die Wertachse bei Säulen bei 0 starten?"),
             ],
             [
-              cc("Du analysierst die Prüfungszeiten von 120 Schülerinnen (zwischen 25 und 90 Minuten) und willst erkennen, wo sich die Zeiten häufen. Welche Aufbereitung und Grafik wählst du?", "In sinnvolle Zeitklassen (z. B. 10-Minuten-Intervalle) aggregieren und als Histogramm darstellen", ["Jede der 120 Personen als eigenes Tortenstück in ein Kreisdiagramm zeichnen", "Alle 120 Werte alphabetisch sortieren"], "Klassierung und Histogramm machen Verteilungen vieler Messwerte auf einen Blick sichtbar.", "Wie visualisiert man die Verteilung vieler stetiger Messwerte?"),
+              cc("Du analysierst die Prüfungszeiten von 120 Schülerinnen (zwischen 25 und 90 Minuten) und willst erkennen, wo sich die Zeiten häufen. Welche Aufbereitung und Grafik wählst du?", "In sinnvolle Zeitklassen (z. B. 10-Minuten-Intervalle) aggregieren und als Histogramm darstellen", ["Jede der 120 Personen als eigenes Tortenstück in ein Kreisdiagramm zeichnen", "Alle 120 Werte alphabetisch sortieren"], "Klassierung und Histogramm machen Verteilungen vieler Messwerte auf einen Blick sichtbar.", "Wie visualisierst du die Verteilung vieler stetiger Messwerte?"),
               cc("Ein Diagramm soll der Geschäftsführung in 30 Sekunden zeigen, welche drei Artikelgruppen 80 % des Umsatzes bringen. Welche Aufbereitung hilft der Zielgruppe am meisten?", "Nach Umsatz aggregieren, absteigend sortieren und übersichtliche Balken mit Prozentwerten anzeigen", ["Alle 5.000 Einzelrechnungen chronologisch als Rohliste drucken", "Die Kategorien zufällig anordnen und die y-Achse ohne Einheiten lassen"], "Zielgruppenorientierte Visualisierung verdichtet Details auf die entscheidende Aussage.", "Was braucht eine Entscheidungsträgerin auf einen Blick?"),
             ],
           ),
@@ -783,15 +783,15 @@ export const STAGES_SYS: Stage[] = [
             {
               id: "ergo",
               shortLabel: "Softwareergonomie",
-              title: "Grundsätze der Dialoggestaltung (ISO 9241-110)",
-              summary: "Aufgabenangemessenheit, Selbstbeschreibungsfähigkeit, Erwartungskonformität, Fehlertoleranz (Rückgängig-Funktion) und Steuerbarkeit.",
+              title: "Interaktionsprinzipien (DIN EN ISO 9241-110)",
+              summary: "Die sieben Prinzipien: Aufgabenangemessenheit, Selbstbeschreibungsfähigkeit, Erwartungskonformität, Erlernbarkeit, Steuerbarkeit, Robustheit gegen Benutzungsfehler (früher: Fehlertoleranz) und Benutzerbindung.",
               example: "Speichern liegt erwartungskonform auf Strg+S; Löschen fragt vorher nach.",
             },
             {
               id: "a11y",
               shortLabel: "Barrierefreiheit (WCAG)",
               title: "Zugänglich für alle Benutzergruppen",
-              summary: "Hoher Farbkontrast (>= 4,5 : 1), volle Tastaturbedienbarkeit mit sichtbarem Fokus, Alternativtexte für Bilder, klare Überschriftenstruktur, Info nie nur über Farbe.",
+              summary: "Hoher Farbkontrast (≥ 4,5 : 1), volle Tastaturbedienbarkeit mit sichtbarem Fokus, Alternativtexte für Bilder, klare Überschriftenstruktur, Info nie nur über Farbe.",
               example: "Fehlermeldung mit Symbol + Text + Rahmen statt nur rotem Rand.",
             },
             {
@@ -805,14 +805,14 @@ export const STAGES_SYS: Stage[] = [
         },
         html: explain(
           [
-            "<strong>Softwareergonomie</strong> verfolgt das Ziel, IT-Anwendungen an den Menschen anzupassen – nicht umgekehrt. Zentrale Grundsätze (nach DIN EN ISO 9241-110) sind <em>Aufgabenangemessenheit</em> (kein überflüssiger Ballast), <em>Selbstbeschreibungsfähigkeit</em> (verständliche Beschriftungen und Rückmeldungen), <em>Erwartungskonformität</em> (bekannte Symbole und Tastenkürzel), <em>Fehlertoleranz</em> (klare Korrekturhilfen und Rückgängig-Funktion) sowie <em>Individualisierbarkeit</em>.",
+            "<strong>Softwareergonomie</strong> verfolgt das Ziel, IT-Anwendungen an den Menschen anzupassen – nicht umgekehrt. Die aktuelle Norm <strong>DIN EN ISO 9241-110</strong> nennt sieben Interaktionsprinzipien: <em>Aufgabenangemessenheit</em>, <em>Selbstbeschreibungsfähigkeit</em>, <em>Erwartungskonformität</em>, <em>Erlernbarkeit</em>, <em>Steuerbarkeit</em>, <em>Robustheit gegen Benutzungsfehler</em> (in älteren Lehrbüchern: <em>Fehlertoleranz</em>) und <em>Benutzerbindung</em> (ergänzt durch <em>Individualisierbarkeit</em> bei persönlichen Voreinstellungen).",
             "<strong>Barrierefreiheit</strong> sorgt dafür, dass Webseiten und Apps auch von Menschen mit Seh-, Hör- oder motorischen Einschränkungen uneingeschränkt genutzt werden können – und verbessert den Komfort zugleich für alle (z. B. bei Sonnenlicht auf dem Smartphone). Konkrete Prüfregeln nach <strong>WCAG</strong> sind: Textkontrast mindestens <code>4,5 : 1</code> (Stufe AA) bzw. <code>7,0 : 1</code> (AAA), vollständige Bedienbarkeit per Tastatur mit sichtbarem Fokusrahmen, Alternativtexte für Bilder und die Regel, Statusinformationen niemals ausschließlich über Farbe (Rot/Grün) zu vermitteln.",
             "Über die <strong>individuelle Gestaltung</strong> von IT-Anwendungen – etwa Programm-Grundeinstellungen (Dunkelmodus, Schriftgröße, Standard-Speicherort), Dokumentvorlagen, Tastaturkürzel oder übersichtliche Startseiten – richtest du deine eigene Arbeitsumgebung gesundheits- und konzentrationsfördernd ein.",
           ],
           "Hellgrauer Text (Grauwert 120) auf grauem Hintergrund (Grauwert 205) erreicht nur einen Kontrast von <code>2,78 : 1</code> – zu schwach für WCAG AA. Dunkler Text (Grauwert 20) auf sehr hellem Hintergrund (Grauwert 250) erreicht dagegen <code>17,65 : 1</code> (weit über AAA).",
-          "Softwareergonomie reduziert Fehler und Belastung; Barrierefreiheit (Kontrast >= 4,5 : 1, Tastaturfokus, Alt-Texte, nicht nur Farbe) öffnet IT für alle; individuelle Voreinstellungen fördern komfortables Arbeiten.",
+          "Softwareergonomie (ISO 9241-110) reduziert Fehler und Belastung; Barrierefreiheit (Kontrast ≥ 4,5 : 1, Tastaturfokus, Alt-Texte, nicht nur Farbe) öffnet IT für alle; individuelle Voreinstellungen fördern komfortables Arbeiten.",
         ),
-        rule: "Ergonomie (Aufgabenangemessenheit, Erwartungskonformität, Fehlertoleranz) + Barrierefreiheit (WCAG >= 4,5 : 1, Tastatur, Alt-Texte, nie nur Farbe) + Individualisierung.",
+        rule: "Ergonomie (ISO 9241-110: 7 Interaktionsprinzipien) + Barrierefreiheit (WCAG ≥ 4,5 : 1, Tastatur, Alt-Texte, nie nur Farbe) + Individualisierung.",
         terms: [
           ["WCAG-Kontrast", "Mindestens 4,5 : 1 (AA) bzw. 7,0 : 1 (AAA)", "sichert Lesbarkeit für normalen Text"],
           ["Fehlertoleranz", "Fehler verhindern oder leicht rückgängig machen", "z. B. Sicherheitsabfrage vor Löschen, Undo"],
@@ -845,7 +845,7 @@ export const STAGES_SYS: Stage[] = [
               cc("Warum profitieren auch Menschen ohne Behinderung von barrierefreien Oberflächen?", "Z. B. durch gute Lesbarkeit bei hellem Sonnenlicht, schnelle Tastatursteuerung und klar strukturierte Inhalte", ["Sie profitieren überhaupt nicht davon", "Nur weil barrierefreie Seiten keine Bilder enthalten dürfen"], "Barrierefreiheit verbessert die Gebrauchstauglichkeit (Usability) für sämtliche Nutzungssituationen.", "Denke an den Curb-Cut-Effekt (abgesenkter Bordstein hilft auch Kinderwagen und Koffern)."),
             ],
             [
-              cc("Ein Bestellformular löscht beim kleinsten Tippfehler in der Postleitzahl alle bereits ausgefüllten 12 Felder kommentarlos. Welcher Ergonomiegrundsatz ist grob verletzt – und wie verbessert man das?", "Fehlertoleranz – Eingaben erhalten, nur das fehlerhafte Feld klar markieren und konkret benennen, wie das Format aussehen muss", ["Individualisierbarkeit – das Formular sollte mehr Farben verwenden", "Datenunabhängigkeit – die Postleitzahl als int speichern"], "Fehlertolerante Systeme bewahren die Arbeit der Nutzer und helfen gezielt bei der Korrektur.", "Wie reagiert eine fehlertolerante Anwendung auf eine Fehleingabe?"),
+              cc("Ein Bestellformular löscht beim kleinsten Tippfehler in der Postleitzahl alle bereits ausgefüllten 12 Felder kommentarlos. Welcher Ergonomiegrundsatz ist grob verletzt – und wie verbesserst du das?", "Robustheit gegen Benutzungsfehler (Fehlertoleranz) – Eingaben erhalten, nur das fehlerhafte Feld klar markieren und konkret benennen, wie das Format aussehen muss", ["Individualisierbarkeit – das Formular sollte mehr Farben verwenden", "Datenunabhängigkeit – die Postleitzahl als int speichern"], "Fehlerrobuste Systeme bewahren die Arbeit der Nutzer und helfen gezielt bei der Korrektur.", "Wie reagiert eine fehlerrobuste Anwendung auf eine Fehleingabe?"),
               cc("Eine Web-App unterstützt Zoom bis 200 % ohne horizontales Scrollen und respektiert die System-Einstellung ‚Hell/Dunkel‘. Welche beiden Aspekte verbindet sie damit?", "Barrierefreiheit (für Sehbehinderte) und individuelle Ergonomie nach persönlichen Präferenzen", ["Redundanz und Inkonsistenz", "Kapselung und Vererbung"], "Skalierbares Layout und Farbschema-Anpassung vereinen Zugänglichkeit und Arbeitskomfort.", "Welche beiden Ziele aus LB 11 werden gleichzeitig erreicht?"),
             ],
           ),
