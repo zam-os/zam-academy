@@ -24,7 +24,7 @@ Comprehension, Material-Based Writing and oral group negotiation. The reading
 practice uses three original short texts. The writing practice combines a chart
 with English and German sources and includes a complete model essay. The group
 practice has four roles and a change of circumstances. These sets practise the
-formats at lesson length. [FOS curriculum](https://www.lehrplanplus.bayern.de/fachlehrplan/fos/12/englisch), [Weilheim’s exam format overview](https://www.fos-bos-weilheim.de/faecher/englisch/).
+formats at lesson length. [FOS curriculum](https://www.lehrplanplus.bayern.de/fachlehrplan/fos/12/englisch), [Bamberg’s exam format overview](https://www.bos-bamberg.de/englisch/).
 
 The Vorklasse introduces comprehension and interaction around familiar
 experiences, including sport and eating habits. Grade 12 asks learners to combine

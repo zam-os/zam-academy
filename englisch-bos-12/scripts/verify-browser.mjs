@@ -9,6 +9,8 @@ const root = fileURLToPath(new URL("../", import.meta.url));
 const output = process.env.BROWSER_QA_DIR ?? join(tmpdir(), "zam-englisch-bos12-browser");
 mkdirSync(output, { recursive: true });
 const outline = JSON.parse(readFileSync(`${root}/src/curriculum/outline.json`));
+const cell = JSON.parse(readFileSync(`${root}/cell.json`));
+const cardCount = cell.atoms.flatMap((atom) => atom.practice_items).length;
 const lessons = outline.stages.flatMap(({ id }) =>
 	JSON.parse(readFileSync(`${root}/src/curriculum/stages/${id}.json`)),
 );
@@ -250,9 +252,18 @@ try {
 		targets.pop();
 	}
 
-	// Interactive workshop verification (including direct SVG hotspot clicks) across all lessons
+	// The offline app should show the same card count as the published cell.
 	const workTab = await openTab(1280, 1150, false);
 	session = workTab.sessionId;
+	await evaluate('document.querySelector("#zam").click()');
+	assert.equal(await evaluate('document.querySelector("#dialog").open'), true);
+	assert.match(
+		await evaluate('document.querySelector("#dialog").textContent'),
+		new RegExp(`Für dieses Paket sind ${cardCount} Wiederholungsfragen`),
+	);
+	await evaluate('document.querySelector("#close-dialog").click()');
+
+	// Verify each workshop, including direct SVG hotspot clicks.
 	for (const lesson of lessons) {
 		await route(`#lesson=${lesson.id}&level=1`);
 		const result = await evaluate(`(() => {
@@ -346,7 +357,7 @@ try {
 		[],
 	);
 	console.log(
-		`ok: ${states} lesson states across 1280/720/375px light & dark, all ${lessons.length} interactive workshops (${lessons.length * 3} goals + SVG hotspots), grammar reference, full practice, saved draft, and cross-tab reset; no page errors or HTTP requests.`,
+		`ok: ${states} lesson states across 1280/720/375px light & dark, all ${lessons.length} interactive workshops (${lessons.length * 3} goals + SVG hotspots), grammar reference, ZAM card count, full practice, saved draft, and cross-tab reset; no page errors or HTTP requests.`,
 	);
 } finally {
 	for (const targetId of targets) {
