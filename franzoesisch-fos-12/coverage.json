@@ -1,0 +1,3088 @@
+{
+  "curriculum": {
+    "AHR": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/12/franzoesisch/franzoesisch_ahr",
+    "G": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/12/franzoesisch/franzoesisch_grundkurs",
+    "A": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/12/franzoesisch/franzoesisch_aufbaukurs",
+    "F": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/12/franzoesisch/franzoesisch_fortgefuehrt"
+  },
+  "checked": "2026-12-14",
+  "curriculum_sha256": {
+    "AHR": "d80bd3543aba2bf93c2efc7d912c97ab5a2a40d54f99684b3ebaf281edba0b96",
+    "G": "3f563b2a9ecff21361785b75f5226bd5f65b4caed63139d3424f6311bcb8a409",
+    "A": "3c23731784c3db7447652d8080df9c89d4b6ff3dac1e0a771bd3581caa781418",
+    "F": "a06c778a047e862f59ed8a48d3911b1c611ac3776e666edb85d72e2885a45e7f"
+  },
+  "curriculum_file": {
+    "AHR": "tests/fixtures/curriculum-ahr.html.gz",
+    "G": "tests/fixtures/curriculum-grundkurs.html.gz",
+    "A": "tests/fixtures/curriculum-aufbaukurs.html.gz",
+    "F": "tests/fixtures/curriculum-fortgefuehrt.html.gz"
+  },
+  "core_lessons": 87,
+  "rows": [
+    {
+      "code": "G-1.1.1",
+      "track": "G",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "verstehen, je nach Situation und (Hör‑)Absicht global oder im Detail, kurze und einfache Mitteilungen, Äußerungen und Gespräche über vertraute allgemeine sowie berufliche Themen (siehe Themengebiete) mit weitgehend bekanntem oder leicht erschließbarem Wortschatz, wenn deutlich artikulierte Standardsprache relativ langsam gesprochen wird und die Möglichkeit zu wiederholtem Hören bzw. Nachfragen besteht.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-liefertermin-telefon",
+        "frfos12-hoeren-global-detail"
+      ],
+      "status": "supported",
+      "evidence": "„Eine Lieferänderung am Telefon weitergeben“, „Längere Hörtexte global und im Detail verstehen“ übt mit Hörbeispiel, Transkript und gezieltem Informationsauftrag. Authentisches audiovisuelles Material und Gespräche mit Nachfragen ergänzen die Übung im Unterricht."
+    },
+    {
+      "code": "G-1.1.2",
+      "track": "G",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "entnehmen gezielt die Hauptinformationen aus Gesprächen, Äußerungen, Mitteilungen und audiovisuellem Material (z. B. Nachricht auf Anrufbeantworter, Telefongespräch, Durchsage, Wetterbericht, Werbespot), um unkomplizierte Situationen des privaten sowie beruflichen Alltags (z. B. Kennenlernen, Terminabsprache, Einkauf, Fahrkarten- und Ticketkauf, Wegbeschreibung, Wohnungssuche, Restaurantbesuch) zu bewältigen.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-liefertermin-telefon",
+        "frfos12-hoeren-global-detail"
+      ],
+      "status": "supported",
+      "evidence": "„Eine Lieferänderung am Telefon weitergeben“, „Längere Hörtexte global und im Detail verstehen“ übt mit Hörbeispiel, Transkript und gezieltem Informationsauftrag. Authentisches audiovisuelles Material und Gespräche mit Nachfragen ergänzen die Übung im Unterricht."
+    },
+    {
+      "code": "G-1.1.3",
+      "track": "G",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "nutzen die gehörten Informationen als Basis für situationsangemessenes Handeln, z. B. Erstellen einer kurzen Notiz.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-liefertermin-telefon",
+        "frfos12-hoeren-global-detail"
+      ],
+      "status": "implemented",
+      "evidence": "„Eine Lieferänderung am Telefon weitergeben“, „Längere Hörtexte global und im Detail verstehen“ verbindet eine französische Tonaufnahme mit einer konkreten Notiz und einer vergleichbaren Musterlösung."
+    },
+    {
+      "code": "G-1.1.4",
+      "track": "G",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "verstehen global und in wichtigen Details kurze, einfache Texte, die in geringem Umfang unbekanntes, aber leicht erschließbares Sprachmaterial enthalten und in denen es um vertraute allgemeine sowie berufliche Themen (siehe Themengebiete) geht.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-lesen-textsorte-absicht"
+      ],
+      "status": "implemented",
+      "evidence": "„Texte lesen: Textsorte und Aussageabsicht erkennen“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "G-1.1.5",
+      "track": "G",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "entnehmen Texten des privaten sowie beruflichen Alltags (z. B. Kurznachricht, E-Mail, Blog-Eintrag, Annonce, Werbematerial, Speisekarte, Fahrplan, Programm, Zeitungsmeldung), je nach Situation und Leseabsicht, gezielt Informationen.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-lesen-textsorte-absicht",
+        "frfos12-angebot-vergleichen"
+      ],
+      "status": "implemented",
+      "evidence": "„Texte lesen: Textsorte und Aussageabsicht erkennen“, „Zwei Angebote für den Betrieb vergleichen“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "G-1.1.6",
+      "track": "G",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "nutzen gelesene Informationen als Basis für Entscheidungen und Handlungen, z. B. Ausfüllen von einfachen Formularen, Anfertigen von kurzen Notizen, Weitergabe von Informationen.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-lesen-textsorte-absicht",
+        "frfos12-statistik-teilnahme",
+        "frfos12-angebot-vergleichen"
+      ],
+      "status": "implemented",
+      "evidence": "„Texte lesen: Textsorte und Aussageabsicht erkennen“, „Eine Grafik in einen präzisen Satz übersetzen“, „Zwei Angebote für den Betrieb vergleichen“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "G-1.1.7",
+      "track": "G",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "verständigen sich in unkomplizierten Situationen des privaten sowie beruflichen Alltags, z. B. Kennenlernen, Wegbeschreibung, Einkauf, Restaurantbesuch, Verkehrsmittelnutzung, Terminvereinbarung, Smalltalk.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-liefertermin-telefon",
+        "frfos12-dienstleistung-konflikt"
+      ],
+      "status": "supported",
+      "evidence": "„Eine Lieferänderung am Telefon weitergeben“, „Konflikt- und Dienstleistungsgespräche führen“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "G-1.1.8",
+      "track": "G",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "tauschen in Gesprächen des privaten sowie beruflichen Alltags Informationen über vertraute Themen aus (siehe Themengebiete, z. B. zur eigenen Person, zu Familie, Hobbys, Tagesablauf, Beruf/Praktikum, Ausbildung), indem sie Fragen stellen und in kurzen, zusammenhängenden Sätzen Auskunft geben.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-erfahrungen-plaene"
+      ],
+      "status": "supported",
+      "evidence": "„Erfahrungen, Träume, Hoffnungen und Pläne beschreiben“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "G-1.1.9",
+      "track": "G",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "drücken ihre persönliche Meinung aus, begründen diese und nehmen kurz zu Standpunkten anderer Stellung.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-meinung-gefuehle"
+      ],
+      "status": "supported",
+      "evidence": "„Meinungen und Gefühle differenziert ausdrücken“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "G-1.1.10",
+      "track": "G",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "verwenden idiomatische Ausdrücke und Wendungen, um ein Gespräch zu beginnen und zu beenden.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-sprachmittler-probleme"
+      ],
+      "status": "supported",
+      "evidence": "„Als Sprachmittler in Problemsituationen“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "G-1.1.11",
+      "track": "G",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "stellen ein ihnen vertrautes Thema (z. B. Tagesablauf, Tätigkeiten im Beruf/im Praktikum, Freizeit, Planung für Exkursionen und Reisen) in einer sehr kurzen, vorbereiteten Präsentation mithilfe von Stichpunkten und gezieltem Medieneinsatz vor.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-kurzpraesentation"
+      ],
+      "status": "supported",
+      "evidence": "„Eine Kurzpräsentation vorbereiten und halten“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "G-1.1.12",
+      "track": "G",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "artikulieren und betonen Wörter und Sätze trotz erkennbarem Einfluss der Muttersprache im Allgemeinen klar und verständlich.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-aussprache"
+      ],
+      "status": "supported",
+      "evidence": "„Aussprache: Laut und Schrift, Intonation und digitale Hilfen“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "G-1.1.13",
+      "track": "G",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "verfassen kurze, einfache Texte für schriftlich zu bewältigende private sowie berufliche Alltagssituationen (Kurznachrichten, Notizen, Annoncen, Grußkarten, Glückwünsche, Blog-Einträge, E-Mails, informelles Bewerbungsschreiben).",
+      "lb": 1,
+      "lessons": [
+        "frfos12-forum-schuelerzeitung"
+      ],
+      "status": "implemented",
+      "evidence": "„Längere Texte für Forum, Schülerzeitung und Reisebericht“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "G-1.1.14",
+      "track": "G",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "schreiben in einfachen, zusammenhängenden Sätzen über alltägliche Aspekte des eigenen, auch beruflichen Umfelds, geben Informationen sowie persönliche Erlebnisse wieder und beschreiben Orte und Personen. Sie drücken ihre Meinung und ihre Gefühle aus.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-strukturwoerter"
+      ],
+      "status": "implemented",
+      "evidence": "„Strukturwörter und komplexe Sätze“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "G-1.1.15",
+      "track": "G",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "verwenden je nach Schreibabsicht und Textsorte angemessene sprachliche Mittel (Anrede und Grußformel, Ausdruck von Dank, Entschuldigung und Bitte, Abkürzungen).",
+      "lb": 1,
+      "lessons": [
+        "frfos12-stellung-nehmen"
+      ],
+      "status": "implemented",
+      "evidence": "„Stellung nehmen: Gründe, Vor- und Nachteile“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "G-1.1.16",
+      "track": "G",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "wenden grundlegende Rechtschreibregeln sowie gängige Regeln der Zeichensetzung an.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-rechtschreibung"
+      ],
+      "status": "implemented",
+      "evidence": "„Rechtschreibung: Akzente, Angleichung und gleich klingende Wörter“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "G-1.1.17",
+      "track": "G",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "vermitteln in einfachen Routinesituationen der privaten sowie beruflichen Erfahrungswelt (z. B. im Hotel, im Restaurant, beim Einkauf, auf Reisen), indem sie Inhalte kurzer Gespräche (z. B. Kennenlerngespräch, Verabredung, Wegbeschreibung) sinngemäß, ggf. zusammenfassend oder vereinfachend, in der jeweils anderen Sprache mündlich wiedergeben.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-liefertermin-telefon",
+        "frfos12-sprachmittlung-atelier",
+        "frfos12-mediation-deutsch"
+      ],
+      "status": "supported",
+      "evidence": "„Eine Lieferänderung am Telefon weitergeben“, „Eine Werkstattregel für Gäste vermitteln“, „Französische Texte auf Deutsch sinngemäß wiedergeben“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "G-1.1.18",
+      "track": "G",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "verwenden bei der Sprachmittlung situations- und adressatengerecht einfache sprachliche Strukturen und wenden grundlegende Kompensationsstrategien (z. B. Internationalismen, Antonyme, einfache Umschreibungen) an.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-sprachmittlung-atelier",
+        "frfos12-sprachmittler-probleme"
+      ],
+      "status": "supported",
+      "evidence": "„Eine Werkstattregel für Gäste vermitteln“, „Als Sprachmittler in Problemsituationen“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "G-1.1.19",
+      "track": "G",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "übertragen je nach Anforderung der Situation mündlich oder schriftlich Informationen aus kurzen und einfachen, auch bildgestützten Texten (z. B. Durchsagen, Anzeigen, Plakate, Hinweisschilder, Fahrpläne, einfache Korrespondenz, Webseiten, Programmhinweise, Speisekarten, Rezepte) sinngemäß, ggf. zusammenfassend, in die jeweils andere Sprache.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-uebersetzen"
+      ],
+      "status": "implemented",
+      "evidence": "„Übersetzen: Wortgleichungen und ihre Grenzen“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "G-1.2.1.1",
+      "track": "G",
+      "unit": "1.2.1",
+      "kind": "expectation",
+      "competence": "verfügen über einen angemessenen Wortschatz, um in vertrauten Situationen des privaten sowie beruflichen Alltags und in Bezug auf vertraute Themen (siehe Themengebiete) routinemäßige, alltägliche Kommunikationssituationen zu bewältigen.",
+      "lb": 3,
+      "lessons": [
+        "frfos12-wortschatz-bewerbung",
+        "frfos12-wortschatz-umwelt-engagement",
+        "frfos12-wortschatz-berufswunsch"
+      ],
+      "status": "implemented",
+      "evidence": "„Wortschatz: Bewerbung und Vorstellungsgespräch“, „Wortschatz: Umweltschutz und soziales Engagement“, „Eigener Wortschatz: Berufswünsche und Interessen“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "G-1.2.1.2",
+      "track": "G",
+      "unit": "1.2.1",
+      "kind": "expectation",
+      "competence": "verwenden in der Kommunikation (z. B. mit Freunden, Verkaufs- und Servicepersonal) situationsgerecht gängige Formulierungen und feste Wendungen.",
+      "lb": 3,
+      "lessons": [
+        "frfos12-wortschatz-bewerbung",
+        "frfos12-wortschatz-umwelt-engagement",
+        "frfos12-wortschatz-berufswunsch",
+        "frfos12-konnektoren-meme-si"
+      ],
+      "status": "implemented",
+      "evidence": "„Wortschatz: Bewerbung und Vorstellungsgespräch“, „Wortschatz: Umweltschutz und soziales Engagement“, „Eigener Wortschatz: Berufswünsche und Interessen“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "G-1.2.1.3",
+      "track": "G",
+      "unit": "1.2.1",
+      "kind": "expectation",
+      "competence": "lösen wortschatzbedingte Kommunikationsprobleme mit grundlegenden Umschreibungs- und (auch nichtsprachlichen) Kompensationsstrategien.",
+      "lb": 3,
+      "lessons": [
+        "frfos12-umschreiben",
+        "frfos12-wortbildung"
+      ],
+      "status": "implemented",
+      "evidence": "„Umschreiben: Synonyme, Antonyme und Erklärungen“, „Wörter erschließen: Präfixe, Suffixe und Wortfamilien“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "G-1.2.2.1",
+      "track": "G",
+      "unit": "1.2.2",
+      "kind": "expectation",
+      "competence": "benennen und beschreiben Personen, Gegenstände, Orte sowie Sachverhalte, setzen diese zueinander in Beziehung und werten sie: Substantiv (Singular, Plural und Genus) Artikel (bestimmt, unbestimmt und Teilungsartikel) Possessivbegleiter Indefinitbegleiter tout Relativpronomen qui, que, où Adjektiv (veränderlich und unveränderlich, Stellung, vieux, nouveau, beau) il faut c’est, ce sont, il y a Verneinung mit ne … pas, ne … plus, ne … jamais Präpositionen",
+      "lb": 2,
+      "lessons": [
+        "frfos12-ne-pas-non-plus-ne-que",
+        "frfos12-ce-qui-ce-que",
+        "frfos12-adverbes",
+        "frfos12-wdh-adjektiv",
+        "frfos12-wdh-verneinung",
+        "frfos12-noms-articles-tout",
+        "frfos12-relations-presentatifs"
+      ],
+      "status": "implemented",
+      "evidence": "„ne … pas non plus und ne … que“, „Die Relativpronomen ce qui und ce que“, „Adverbien auf -ment und unregelmäßige Adverbien“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "G-1.2.2.2",
+      "track": "G",
+      "unit": "1.2.2",
+      "kind": "expectation",
+      "competence": "sprechen über bereits Genanntes und vermeiden Wiederholungen: betonte und unbetonte Personalpronomen direkte und indirekte Objektpronomen Demonstrativbegleiter",
+      "lb": 2,
+      "lessons": [
+        "frfos12-wdh-objektpronomen",
+        "frfos12-pronoms-personnels-toniques"
+      ],
+      "status": "implemented",
+      "evidence": "„Wiederholung: direkte und indirekte Objektpronomen“, „Betonte Personal- und Demonstrativbegleiter verwenden“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "G-1.2.2.3",
+      "track": "G",
+      "unit": "1.2.2",
+      "kind": "expectation",
+      "competence": "beschreiben Handlungen und Abläufe in Gegenwart, Zukunft und Vergangenheit: regelmäßige und unregelmäßige Verben Hilfsverben avoir, être Modalverben pouvoir, vouloir, devoir, savoir reflexive Verben Zeiten: présent, futur composé, passé composé (mit avoir und être)",
+      "lb": 2,
+      "lessons": [
+        "frfos12-courir-recevoir",
+        "frfos12-suivre-vivre",
+        "frfos12-wdh-zeiten-modi"
+      ],
+      "status": "implemented",
+      "evidence": "„Die unregelmäßigen Verben courir und recevoir“, „Die unregelmäßigen Verben suivre und vivre“, „Wiederholung: Zeiten und Modi sicher wählen“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "G-1.2.2.4",
+      "track": "G",
+      "unit": "1.2.2",
+      "kind": "expectation",
+      "competence": "geben und erfragen Informationen, äußern Bitten, Aufforderungen und Verbote: Aussage- und Fragesatz Interrogativbegleiter und -pronomen quel Imperativ",
+      "lb": 2,
+      "lessons": [
+        "frfos12-questions-quel",
+        "frfos12-imperatif-etre-avoir"
+      ],
+      "status": "implemented",
+      "evidence": "„Aussage-, Frage- und Aufforderungssätze mit « quel »“, „Ratschläge und Befehle: Sois calme! N’aie pas peur!“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "G-1.2.2.5",
+      "track": "G",
+      "unit": "1.2.2",
+      "kind": "expectation",
+      "competence": "geben Mengen und Daten an: Grund- und Ordnungszahlen Uhrzeit Datumsangabe Mengenangaben",
+      "lb": 2,
+      "lessons": [
+        "frfos12-donnees-heures-quantites"
+      ],
+      "status": "implemented",
+      "evidence": "„Zahlen, Zeit, Datum und Mengen sicher angeben“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "G-1.2.2.6",
+      "track": "G",
+      "unit": "1.2.2",
+      "kind": "expectation",
+      "competence": "geben Äußerungen anderer in der Gegenwart wieder: indirekte Rede im Präsens",
+      "lb": 2,
+      "lessons": [
+        "frfos12-discours-indirect"
+      ],
+      "status": "implemented",
+      "evidence": "„Indirekte Rede und indirekte Fragen“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "G-2.1",
+      "track": "G",
+      "unit": "2",
+      "kind": "expectation",
+      "competence": "nutzen ihr Wissen über französischsprachige Länder (zu Festen und Bräuchen, Geographie, Sehenswürdigkeiten, Lebensgewohnheiten und aktuellen Ereignissen), um sich dort zurechtzufinden sowie um neue Erfahrungen und Informationen einzuordnen.",
+      "lb": 4,
+      "lessons": [
+        "frfos12-zeitgeschehen",
+        "frfos12-persoenlichkeiten"
+      ],
+      "status": "supported",
+      "evidence": "„Zeitgeschehen in französischsprachigen Ländern einordnen“, „Herausragende französische Persönlichkeiten“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "G-2.2",
+      "track": "G",
+      "unit": "2",
+      "kind": "expectation",
+      "competence": "wenden ihr Wissen in relevanten Situationen an, z. B. in Gesprächen, zum weiteren Wissenserwerb, zum Vergleich mit Gegebenheiten in anderen Ländern.",
+      "lb": 4,
+      "lessons": [
+        "frfos12-deutsch-franzoesisch"
+      ],
+      "status": "supported",
+      "evidence": "„Die deutsch-französische Freundschaft und Europa“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "G-2.3",
+      "track": "G",
+      "unit": "2",
+      "kind": "expectation",
+      "competence": "zeigen auf der Grundlage ihrer Kenntnisse über kulturelle Unterschiede und Gemeinsamkeiten in Verhalten und Lebensweise (z. B. Tagesablauf, Arbeitsalltag, Esskultur) sowie ihres Wissens um die kulturelle Prägung des eigenen Denkens und Handelns Aufgeschlossenheit und Respekt im Kontakt mit Menschen aus französischsprachigen Ländern.",
+      "lb": 4,
+      "lessons": [
+        "frfos12-deutsch-franzoesisch",
+        "frfos12-meinungen-respektieren"
+      ],
+      "status": "supported",
+      "evidence": "„Die deutsch-französische Freundschaft und Europa“, „Andere Meinungen respektieren und die eigene prüfen“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "G-2.4",
+      "track": "G",
+      "unit": "2",
+      "kind": "expectation",
+      "competence": "bewältigen einfache Situationen des privaten und beruflichen Alltags (z. B. Kennenlernen, Benutzen öffentlicher Verkehrsmittel, Einkauf, Restaurant-/Bar-/Cafébesuch) und beachten dabei grundlegende Konventionen des gesellschaftlichen Umgangs, z. B. hinsichtlich Begrüßung und Verabschiedung, Anrede, Höflichkeit, Direktheit.",
+      "lb": 4,
+      "lessons": [
+        "frfos12-meinungen-respektieren"
+      ],
+      "status": "supported",
+      "evidence": "„Andere Meinungen respektieren und die eigene prüfen“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "G-2.5",
+      "track": "G",
+      "unit": "2",
+      "kind": "expectation",
+      "competence": "begegnen Menschen aus französischsprachigen Ländern und der jeweiligen Kultur aufgeschlossen und interessiert, indem sie z. B. gezielt kulturelle Angebote wahrnehmen, Musik hören, Filme und Videoclips ansehen, Kontakt aufnehmen (auch in sozialen Netzwerken), Aufenthalte planen.",
+      "lb": 4,
+      "lessons": [
+        "frfos12-persoenlichkeiten"
+      ],
+      "status": "supported",
+      "evidence": "„Herausragende französische Persönlichkeiten“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "G-2.6",
+      "track": "G",
+      "unit": "2",
+      "kind": "expectation",
+      "competence": "gehen mit den geläufigsten Stereotypen und Klischees über Deutschland und französischsprachige Länder bewusst um, indem sie diese erkennen und hinterfragen.",
+      "lb": 4,
+      "lessons": [
+        "frfos12-meinungen-respektieren"
+      ],
+      "status": "implemented",
+      "evidence": "„Andere Meinungen respektieren und die eigene prüfen“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "G-3.1",
+      "track": "G",
+      "unit": "3",
+      "kind": "expectation",
+      "competence": "erschließen anhand ihrer bisher erworbenen Sprachkenntnisse (auch anderer Sprachen) und elementarer Kenntnisse über Wortbildung (Wortstamm, Präfixe, Suffixe) sowie mithilfe des Kontexts die Bedeutung von unbekannten Wörtern in einfachen Texten.",
+      "lb": 5,
+      "lessons": [
+        "frfos12-textfragen"
+      ],
+      "status": "implemented",
+      "evidence": "„Längere Texte erschließen und Fragen beantworten“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "G-3.2",
+      "track": "G",
+      "unit": "3",
+      "kind": "expectation",
+      "competence": "setzen Lesetechniken zum globalen, selektiven und detaillierten Verstehen (z. B. Überschriften finden, Schlüsselwörter und wesentliche Informationen markieren) gezielt ein, um kurzen Texten der alltäglichen Lebenswelt (z. B. Plakate, Broschüren, Fahrpläne, Koch- und Backrezepte, Eingangsseiten von Homepages, Beschreibungen von Personen und Orten, Erfahrungsberichte, Fernseh- oder Veranstaltungsprogramme) Informationen zu entnehmen.",
+      "lb": 5,
+      "lessons": [
+        "frfos12-textfragen",
+        "frfos12-argumentation"
+      ],
+      "status": "implemented",
+      "evidence": "„Längere Texte erschließen und Fragen beantworten“, „Argumentieren: Pro und Contra abwägen“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "G-3.3",
+      "track": "G",
+      "unit": "3",
+      "kind": "expectation",
+      "competence": "wenden Techniken des Hör- und Hörsehverstehens (Sprachmelodie beachten, grundlegende Text-Bild-Beziehungen erfassen) an, um je nach Situation einfachen, kurzen Hör- oder Hörsehtexten (z. B. Durchsagen, Kurznachrichten und Ansagen im Fernsehen, Wetterbericht, Werbespot, Videoclip, Zeichentrickfilm) Informationen zu entnehmen.",
+      "lb": 5,
+      "lessons": [
+        "frfos12-liefertermin-telefon",
+        "frfos12-zusammenfassen"
+      ],
+      "status": "supported",
+      "evidence": "„Eine Lieferänderung am Telefon weitergeben“, „Textpassagen auf Französisch zusammenfassen“ übt mit Hörbeispiel, Transkript und gezieltem Informationsauftrag. Authentisches audiovisuelles Material und Gespräche mit Nachfragen ergänzen die Übung im Unterricht."
+    },
+    {
+      "code": "G-3.4",
+      "track": "G",
+      "unit": "3",
+      "kind": "expectation",
+      "competence": "entnehmen bildlichen und grafischen Darstellungen zu bekannten Themen (z. B. Cartoons, Comics, Hinweisschilder, Stadtpläne, Werbebotschaften und einfache Statistiken) wesentliche Informationen und versprachlichen diese, wenn es Kontext und Situation erfordern.",
+      "lb": 5,
+      "lessons": [
+        "frfos12-statistik-teilnahme",
+        "frfos12-rollenspiel"
+      ],
+      "status": "implemented",
+      "evidence": "„Eine Grafik in einen präzisen Satz übersetzen“, „Rollenspiel: Problemsituationen simulieren“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "G-3.5",
+      "track": "G",
+      "unit": "3",
+      "kind": "expectation",
+      "competence": "nutzen ihre Kenntnisse über grundlegende Merkmale verschiedener Textsorten zur Texterschließung (z. B. Aufbau, Grußformeln, Unterschiede zwischen mündlichem und schriftlichem Sprachgebrauch) und setzen diese weitgehend bei ihrer eigenen Textproduktion um. Dabei beachten sie grundlegende Gestaltungskonventionen, z. B. äußere Form von Briefen, Anschrift auf dem Briefumschlag, Gebrauch von Abkürzungen.",
+      "lb": 5,
+      "lessons": [
+        "frfos12-formelle-briefe"
+      ],
+      "status": "implemented",
+      "evidence": "„Formelle Schreiben: Beschwerde, Anfrage, Leserbrief“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "G-3.6",
+      "track": "G",
+      "unit": "3",
+      "kind": "expectation",
+      "competence": "bereiten mündliche und schriftliche Textproduktionen in geeigneter Weise (z. B. durch Brainstorming, Mindmap) vor und strukturieren diese textsorten- und adressatengerecht.",
+      "lb": 5,
+      "lessons": [
+        "frfos12-rollenspiel",
+        "frfos12-chat-kreativ"
+      ],
+      "status": "implemented",
+      "evidence": "„Rollenspiel: Problemsituationen simulieren“, „Kreativ schreiben: Chatbeiträge mit Bildern“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "G-3.7",
+      "track": "G",
+      "unit": "3",
+      "kind": "expectation",
+      "competence": "verwenden geeignete Informationen aus Texten und anderen Quellen als Grundlage für die Erstellung von eigenen Texten und Dokumenten, z. B. Flyer, Beschreibungen, kurze Berichte und Zusammenfassungen.",
+      "lb": 5,
+      "lessons": [
+        "frfos12-formelle-briefe",
+        "frfos12-argumentation"
+      ],
+      "status": "supported",
+      "evidence": "„Formelle Schreiben: Beschwerde, Anfrage, Leserbrief“, „Argumentieren: Pro und Contra abwägen“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "G-3.8",
+      "track": "G",
+      "unit": "3",
+      "kind": "expectation",
+      "competence": "nutzen je nach Situation und Absicht verschiedene Medien zur gestalterischen Umsetzung eigener Ideen, z. B. Speisekarten, Einladungen, Veranstaltungsplakate, Flyer, Kleinanzeigen.",
+      "lb": 5,
+      "lessons": [
+        "frfos12-chat-kreativ"
+      ],
+      "status": "implemented",
+      "evidence": "„Kreativ schreiben: Chatbeiträge mit Bildern“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "G-4.1",
+      "track": "G",
+      "unit": "4",
+      "kind": "expectation",
+      "competence": "vernetzen, strukturieren, memorieren und wiederholen sprachliche Inhalte anhand von Methoden, mit deren Hilfe sie effizient lernen, z. B. thematische Wortfelder erstellen, Wortfamilien zusammenstellen, Synonyme/Antonyme finden, Bildern Vokabeln zuordnen, Lernkartei nutzen, „Eselsbrücken“ erfinden.",
+      "lb": 6,
+      "lessons": [
+        "frfos12-vokabelnetze"
+      ],
+      "status": "implemented",
+      "evidence": "„Wortschatz nachhaltig festigen: Vokabelnetze“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "G-4.2",
+      "track": "G",
+      "unit": "4",
+      "kind": "expectation",
+      "competence": "wenden, ggf. unter Anleitung, Grammatiken und zweisprachige Wörterbücher (beides auch in digitaler Form) zur Erweiterung ihres Repertoires an sprachlichen Mitteln an.",
+      "lb": 6,
+      "lessons": [
+        "frfos12-pruefungsvorbereitung"
+      ],
+      "status": "implemented",
+      "evidence": "„Hilfsmittel zum Lernen und Nachschlagen nutzen“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "G-4.3",
+      "track": "G",
+      "unit": "4",
+      "kind": "expectation",
+      "competence": "setzen vorhandene Kenntnisse aus der Muttersprache und aus anderen Fremdsprachen bewusst zum Erwerb der neuen Sprache ein, indem sie unter Anleitung Strukturen und Wortschatz (z. B. Internationalismen, Lehnwörter) in verschiedenen Sprachen vergleichen, um Gemeinsamkeiten und Unterschiede zu erkennen.",
+      "lb": 6,
+      "lessons": [
+        "frfos12-sprachvergleich"
+      ],
+      "status": "implemented",
+      "evidence": "„Sprachen vergleichen: Adjektiv und Adverb in Deutsch, Englisch, Französisch“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "G-4.4",
+      "track": "G",
+      "unit": "4",
+      "kind": "expectation",
+      "competence": "wenden unter Anleitung verschiedene Worterschließungstechniken (z. B. Erkennen von Nominalisierungen, Prä- und Suffixen) an, um unbekanntes Vokabular zu erschließen und ihren Wortschatz zu erweitern.",
+      "lb": 6,
+      "lessons": [
+        "frfos12-quellen"
+      ],
+      "status": "implemented",
+      "evidence": "„Quellen zur Informationsbeschaffung nutzen“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "G-4.5",
+      "track": "G",
+      "unit": "4",
+      "kind": "expectation",
+      "competence": "verbessern ihre Sprachkompetenz, indem sie eigene Fehler erkennen, dokumentieren und korrigieren (z. B. durch das Anlegen eines Fehlertagebuchs oder -protokolls) und, ggf. unter Anleitung, geeignete Hilfsmittel (z. B. Lernsoftware, Übungsmaterial) verwenden.",
+      "lb": 6,
+      "lessons": [
+        "frfos12-strategien"
+      ],
+      "status": "implemented",
+      "evidence": "„Strategien für Verstehen, Sprechen und Schreiben“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "G-4.6",
+      "track": "G",
+      "unit": "4",
+      "kind": "expectation",
+      "competence": "nutzen unter Anleitung Möglichkeiten, um den eigenen Lernfortschritt zu dokumentieren, z. B. Portfolio, Selbstevaluationsbögen.",
+      "lb": 6,
+      "lessons": [
+        "frfos12-fehlerprotokoll"
+      ],
+      "status": "implemented",
+      "evidence": "„Fehler erkennen: Fehlerprotokoll und fiches d’écriture“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "G-5.1",
+      "track": "G",
+      "unit": "5",
+      "kind": "expectation",
+      "competence": "setzen sich auf der Grundlage ihrer Kenntnisse bewusst mit der französischen Sprache und den mit ihr verbundenen Kulturräumen auseinander.",
+      "lb": 7,
+      "lessons": [
+        "frfos12-soziales-engagement",
+        "frfos12-stars",
+        "frfos12-errungenschaften",
+        "frfos12-berufswelt",
+        "frfos12-frankophonie",
+        "frfos12-aktuelle-themen",
+        "frfos12-vie-jeunes"
+      ],
+      "status": "supported",
+      "evidence": "„Soziales Engagement in Frankreich“, „Französischsprachige Stars aus Kultur, Sport und Medien“, „Französische Errungenschaften in Kunst und Wissenschaft“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "G-5.2",
+      "track": "G",
+      "unit": "5",
+      "kind": "expectation",
+      "competence": "bewältigen Kommunikationssituationen zu den folgenden Themengebieten mithilfe der in den Lernbereichen 1 - 4 ausgewiesenen Kompetenzen:",
+      "lb": 7,
+      "lessons": [
+        "frfos12-soziales-engagement",
+        "frfos12-stars",
+        "frfos12-errungenschaften",
+        "frfos12-berufswelt",
+        "frfos12-frankophonie",
+        "frfos12-aktuelle-themen",
+        "frfos12-vie-jeunes"
+      ],
+      "status": "supported",
+      "evidence": "„Soziales Engagement in Frankreich“, „Französischsprachige Stars aus Kultur, Sport und Medien“, „Französische Errungenschaften in Kunst und Wissenschaft“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "G-5.3",
+      "track": "G",
+      "unit": "5",
+      "kind": "content",
+      "competence": "Individuum und tägliches Leben: Angaben zur Person Familie und Freunde Schule, Freizeit und Reisen Gewohnheiten und Tätigkeiten im Alltag (z. B. Essen, Einkaufen, Restaurantbesuch)",
+      "lb": 7,
+      "lessons": [
+        "frfos12-vie-jeunes"
+      ],
+      "status": "implemented",
+      "evidence": "„Lebensstil, Ausbildung, Zukunft und Beziehungen“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "G-5.4",
+      "track": "G",
+      "unit": "5",
+      "kind": "content",
+      "competence": "Gesellschaft und aktuelles Geschehen: Lebenswelt von Jugendlichen und jungen Erwachsenen (z. B. Interessen, Beziehungen, Wohnen, Sport) aktuelle Ereignisse",
+      "lb": 7,
+      "lessons": [
+        "frfos12-soziales-engagement",
+        "frfos12-aktuelle-themen"
+      ],
+      "status": "implemented",
+      "evidence": "„Soziales Engagement in Frankreich“, „Aktuelle Themen: Nachrichten verstehen und diskutieren“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "G-5.5",
+      "track": "G",
+      "unit": "5",
+      "kind": "content",
+      "competence": "Wirtschaft und Arbeitsleben: Ausbildung und Praktikum Berufe Erfahrungen in der Arbeitswelt (z. B. Nebenjob, Ferienarbeit)",
+      "lb": 7,
+      "lessons": [
+        "frfos12-liefertermin-telefon",
+        "frfos12-angebot-vergleichen",
+        "frfos12-berufswelt"
+      ],
+      "status": "implemented",
+      "evidence": "„Eine Lieferänderung am Telefon weitergeben“, „Zwei Angebote für den Betrieb vergleichen“, „Berufs- und Arbeitswelt in Frankreich“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "G-5.6",
+      "track": "G",
+      "unit": "5",
+      "kind": "content",
+      "competence": "französischsprachige Welt: einzelne Regionen, Städte, Sehenswürdigkeiten wichtige Feste, Feiertage und Traditionen",
+      "lb": 7,
+      "lessons": [
+        "frfos12-stars",
+        "frfos12-errungenschaften",
+        "frfos12-frankophonie"
+      ],
+      "status": "implemented",
+      "evidence": "„Französischsprachige Stars aus Kultur, Sport und Medien“, „Französische Errungenschaften in Kunst und Wissenschaft“, „Die Frankophonie: Französisch in Afrika und in Übersee“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "A-1.1.1",
+      "track": "A",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "verstehen, je nach Situation und (Hör‑)Absicht global oder im Detail, längere und etwas komplexere Äußerungen und Gespräche zu vertrauten allgemeinen sowie beruflichen Themenbereichen (siehe Themengebiete) mit teils unbekanntem, aber erschließbarem Wortschatz, wenn Standardsprache gesprochen wird und die Möglichkeit zu wiederholtem Hören bzw. Nachfragen besteht.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-podcast-reparaturcafe",
+        "frfos12-hoeren-global-detail"
+      ],
+      "status": "supported",
+      "evidence": "„Im Podcast Vorschlag und Einwand erkennen“, „Längere Hörtexte global und im Detail verstehen“ übt mit Hörbeispiel, Transkript und gezieltem Informationsauftrag. Authentisches audiovisuelles Material und Gespräche mit Nachfragen ergänzen die Übung im Unterricht."
+    },
+    {
+      "code": "A-1.1.2",
+      "track": "A",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "entnehmen gezielt Informationen aus längeren, klar strukturierten Gesprächen, Äußerungen und audiovisuellem Material (z. B. Podcast, Videoclip, Filmausschnitt, Kurzfilm, Nachrichten, Werbespot, Reisebericht, Reportage), um Standardsituationen des privaten sowie beruflichen Alltags (z. B. Interview, Smalltalk, Telefongespräch, Dienstleistungsgespräch, einfache Diskussion, Grußwort, Kurzvortrag, Präsentation von Arbeitsergebnissen) zu bewältigen.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-podcast-reparaturcafe",
+        "frfos12-hoeren-global-detail"
+      ],
+      "status": "supported",
+      "evidence": "„Im Podcast Vorschlag und Einwand erkennen“, „Längere Hörtexte global und im Detail verstehen“ übt mit Hörbeispiel, Transkript und gezieltem Informationsauftrag. Authentisches audiovisuelles Material und Gespräche mit Nachfragen ergänzen die Übung im Unterricht."
+    },
+    {
+      "code": "A-1.1.3",
+      "track": "A",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "nutzen die gehörten Informationen als Basis für situationsangemessenes Handeln, z. B. Erstellen einer Notiz, Weitergabe von Informationen.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-podcast-reparaturcafe",
+        "frfos12-hoeren-global-detail"
+      ],
+      "status": "implemented",
+      "evidence": "„Im Podcast Vorschlag und Einwand erkennen“, „Längere Hörtexte global und im Detail verstehen“ verbindet eine französische Tonaufnahme mit einer konkreten Notiz und einer vergleichbaren Musterlösung."
+    },
+    {
+      "code": "A-1.1.4",
+      "track": "A",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "verstehen global sowie im Detail längere und etwas komplexere Texte, die auch unbekanntes, aber größtenteils erschließbares Sprachmaterial enthalten, auch zu weniger vertrauten Themen des gesellschaftlichen sowie beruflichen Lebens (siehe Themengebiete).",
+      "lb": 1,
+      "lessons": [
+        "frfos12-lesen-textsorte-absicht"
+      ],
+      "status": "implemented",
+      "evidence": "„Texte lesen: Textsorte und Aussageabsicht erkennen“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "A-1.1.5",
+      "track": "A",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "entnehmen Texten aus der alltäglichen privaten sowie beruflichen Lebenswelt (z. B. Korrespondenz, Werbematerial, Bericht, Zeitungsartikel, Statistik, Internetauftritt), je nach Situation und Leseabsicht, gezielt auch umfangreichere Informationen.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-lesen-textsorte-absicht",
+        "frfos12-statistik-teilnahme",
+        "frfos12-angebot-vergleichen"
+      ],
+      "status": "implemented",
+      "evidence": "„Texte lesen: Textsorte und Aussageabsicht erkennen“, „Eine Grafik in einen präzisen Satz übersetzen“, „Zwei Angebote für den Betrieb vergleichen“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "A-1.1.6",
+      "track": "A",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "erkennen Argumente, Meinungen und Schlussfolgerungen in klar strukturierten Texten (z. B. persönlicher Erfahrungsbericht, Zeitungsartikel, Leserbrief, Kommentar) und nutzen diese zur eigenen Meinungsbildung.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-lesen-textsorte-absicht"
+      ],
+      "status": "implemented",
+      "evidence": "„Texte lesen: Textsorte und Aussageabsicht erkennen“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "A-1.1.7",
+      "track": "A",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "nutzen gelesene Informationen als Basis für Entscheidungen und Handlungen, z. B. Ausfüllen von Formularen, Anfertigen von Notizen, Weitergabe von Informationen.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-lesen-textsorte-absicht",
+        "frfos12-angebot-vergleichen"
+      ],
+      "status": "implemented",
+      "evidence": "„Texte lesen: Textsorte und Aussageabsicht erkennen“, „Zwei Angebote für den Betrieb vergleichen“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "A-1.1.8",
+      "track": "A",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "beteiligen sich mit einiger Sicherheit aktiv an Gesprächen in Situationen des privaten sowie beruflichen Alltags (z. B. Alltagsdiskussionen, Smalltalk mit Kunden und Besuchern, unkomplizierte Telefongespräche) und wenden dabei je nach Situation und Gesprächspartner passende sprachliche Mittel (z. B. geeignete Höflichkeitsformen, Anrede, Verwendung von Du- und Sie-Formen) an.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-praktikum-interview",
+        "frfos12-dienstleistung-konflikt"
+      ],
+      "status": "supported",
+      "evidence": "„Im Praktikumsgespräch eine Stärke belegen“, „Konflikt- und Dienstleistungsgespräche führen“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "A-1.1.9",
+      "track": "A",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "berichten zusammenhängend über Interessen, Erfahrungen und Sachverhalte, z. B. über Gewohnheiten, Reisen, Schule, Beruf, Praktikum, Mediennutzung, aktuelle Ereignisse (siehe Themengebiete).",
+      "lb": 1,
+      "lessons": [
+        "frfos12-erfahrungen-plaene"
+      ],
+      "status": "implemented",
+      "evidence": "„Erfahrungen, Träume, Hoffnungen und Pläne beschreiben“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "A-1.1.10",
+      "track": "A",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "tauschen im Gespräch Meinungen und Informationen zu bekannten Themen (siehe Themengebiete) aus und begründen dabei ihren eigenen Standpunkt.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-meinung-gefuehle"
+      ],
+      "status": "supported",
+      "evidence": "„Meinungen und Gefühle differenziert ausdrücken“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "A-1.1.11",
+      "track": "A",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "drücken in Gesprächen Gefühle und Wünsche aus und formulieren Ratschläge. Dabei gehen sie auch auf die Aussagen anderer Sprecher ein.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-meinung-gefuehle"
+      ],
+      "status": "supported",
+      "evidence": "„Meinungen und Gefühle differenziert ausdrücken“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "A-1.1.12",
+      "track": "A",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "geben in einem Interview, beispielsweise im Rahmen eines Vorstellungsgesprächs, konkrete Auskünfte zu ihrer Person, ihren Fähigkeiten und beruflichen Erfahrungen, Absichten und Beweggründen.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-praktikum-interview"
+      ],
+      "status": "supported",
+      "evidence": "„Im Praktikumsgespräch eine Stärke belegen“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "A-1.1.13",
+      "track": "A",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "setzen gezielt geeignete Redemittel zum Beginnen, Aufrechterhalten und Beenden von Gesprächen ein.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-praktikum-interview",
+        "frfos12-sprachmittler-probleme"
+      ],
+      "status": "supported",
+      "evidence": "„Im Praktikumsgespräch eine Stärke belegen“, „Als Sprachmittler in Problemsituationen“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "A-1.1.14",
+      "track": "A",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "halten zu einem breiteren Spektrum von Themen (z. B. aktuelle Ereignisse und Probleme; Länder, Sehenswürdigkeiten, Regionen und Städte; Unternehmen, Personen und Organisationen) weitgehend frei und mithilfe ausgewählter Medien eine vorbereitete, kurze, adressatengerechte Präsentation.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-kurzpraesentation"
+      ],
+      "status": "supported",
+      "evidence": "„Eine Kurzpräsentation vorbereiten und halten“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "A-1.1.15",
+      "track": "A",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "wenden die Aussprache- und Intonationsregeln der Standardsprache auch bei unbekannten Wörtern, die bekannten Aussprachemustern folgen, weitgehend sicher an.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-aussprache"
+      ],
+      "status": "supported",
+      "evidence": "„Aussprache: Laut und Schrift, Intonation und digitale Hilfen“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "A-1.1.16",
+      "track": "A",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "artikulieren und betonen Wörter und Sätze im Allgemeinen klar, verständlich und an zielsprachlichen Standards orientiert.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-aussprache"
+      ],
+      "status": "supported",
+      "evidence": "„Aussprache: Laut und Schrift, Intonation und digitale Hilfen“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "A-1.1.17",
+      "track": "A",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "verfassen strukturierte, zusammenhängende Texte für den privaten sowie beruflichen Alltag (z. B. private und formelle Briefe und E-Mails, Anfragen, Reservierungen, Blog-Einträge, Bewerbungsschreiben, Lebenslauf, Erfahrungsberichte, detaillierte Beschreibungen, Flyer) zu vertrauten Themen (siehe Themengebiete).",
+      "lb": 1,
+      "lessons": [
+        "frfos12-forum-schuelerzeitung"
+      ],
+      "status": "implemented",
+      "evidence": "„Längere Texte für Forum, Schülerzeitung und Reisebericht“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "A-1.1.18",
+      "track": "A",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "geben in ihren Texten Sachinformationen detailliert oder zusammenfassend wieder, drücken ihre Gefühle differenziert aus und äußern und begründen ihre eigene Meinung. Sie stellen vertraute Themen (siehe Themengebiete) auch abwägend dar.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-strukturwoerter"
+      ],
+      "status": "implemented",
+      "evidence": "„Strukturwörter und komplexe Sätze“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "A-1.1.19",
+      "track": "A",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "halten sich an Textkonventionen, z. B. Betreffzeile und Grußfloskeln in privaten und formellen Briefen und E-Mails, Formulierungen für Einleitungen und Schlussgedanken in erzählenden, beschreibenden und kommentierenden Texten. Sie verwenden dabei ein angemessen breites Repertoire an sprachlichen Mitteln.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-stellung-nehmen"
+      ],
+      "status": "implemented",
+      "evidence": "„Stellung nehmen: Gründe, Vor- und Nachteile“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "A-1.1.20",
+      "track": "A",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "schreiben orthographisch korrekt und wenden die wichtigsten Regeln der Zeichensetzung an.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-rechtschreibung"
+      ],
+      "status": "implemented",
+      "evidence": "„Rechtschreibung: Akzente, Angleichung und gleich klingende Wörter“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "A-1.1.21",
+      "track": "A",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "vermitteln in Standardsituationen des privaten sowie beruflichen Alltags (z. B. Alltagsdiskussionen, Smalltalk mit Kunden und Besuchern, Terminvereinbarung, Interview, Dienstleistungsgespräch, Klärung von Missverständnissen und Problemen auf Reisen), indem sie die relevanten Gesprächsinhalte sinngemäß, ggf. zusammenfassend, in der jeweils anderen Sprache mündlich wiedergeben.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-sprachmittlung-atelier",
+        "frfos12-mediation-deutsch"
+      ],
+      "status": "supported",
+      "evidence": "„Eine Werkstattregel für Gäste vermitteln“, „Französische Texte auf Deutsch sinngemäß wiedergeben“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "A-1.1.22",
+      "track": "A",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "kompensieren bei der Sprachmittlung sprachliche Defizite durch Umschreibungen und die Verwendung von Synonymen und Antonymen.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-sprachmittlung-atelier",
+        "frfos12-sprachmittler-probleme"
+      ],
+      "status": "implemented",
+      "evidence": "„Eine Werkstattregel für Gäste vermitteln“, „Als Sprachmittler in Problemsituationen“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "A-1.1.23",
+      "track": "A",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "übertragen je nach Anforderung der Situation mündlich oder schriftlich die relevanten Inhalte von längeren und etwas komplexeren Texten (z. B. journalistische Texte, Ton- und Filmbeiträge, Korrespondenz, Informations- bzw. Werbematerial und Internetauftritte von Institutionen, Organisationen sowie Unternehmen) sinngemäß, ggf. zusammenfassend, in die jeweils andere Sprache.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-sprachmittlung-atelier",
+        "frfos12-uebersetzen"
+      ],
+      "status": "supported",
+      "evidence": "„Eine Werkstattregel für Gäste vermitteln“, „Übersetzen: Wortgleichungen und ihre Grenzen“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "A-1.2.1.1",
+      "track": "A",
+      "unit": "1.2.1",
+      "kind": "expectation",
+      "competence": "verfügen über einen ausreichend großen Wortschatz und idiomatische Wendungen, um die genannten kommunikativen Aktivitäten des privaten sowie beruflichen Alltags und die ausgewiesenen Themen (siehe Themengebiete) sprachlich angemessen zu bewältigen.",
+      "lb": 3,
+      "lessons": [
+        "frfos12-wortschatz-bewerbung",
+        "frfos12-wortschatz-umwelt-engagement",
+        "frfos12-wortschatz-berufswunsch"
+      ],
+      "status": "implemented",
+      "evidence": "„Wortschatz: Bewerbung und Vorstellungsgespräch“, „Wortschatz: Umweltschutz und soziales Engagement“, „Eigener Wortschatz: Berufswünsche und Interessen“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "A-1.2.1.2",
+      "track": "A",
+      "unit": "1.2.1",
+      "kind": "expectation",
+      "competence": "verwenden in der Kommunikation (z. B. mit Freunden, Kollegen, Vorgesetzten) Formulierungen und feste Wendungen situations- und adressatengerecht.",
+      "lb": 3,
+      "lessons": [
+        "frfos12-praktikum-interview",
+        "frfos12-wortschatz-bewerbung",
+        "frfos12-wortschatz-umwelt-engagement",
+        "frfos12-wortschatz-berufswunsch",
+        "frfos12-konnektoren-meme-si"
+      ],
+      "status": "implemented",
+      "evidence": "„Im Praktikumsgespräch eine Stärke belegen“, „Wortschatz: Bewerbung und Vorstellungsgespräch“, „Wortschatz: Umweltschutz und soziales Engagement“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "A-1.2.1.3",
+      "track": "A",
+      "unit": "1.2.1",
+      "kind": "expectation",
+      "competence": "lösen wortschatzbedingte Kommunikationsprobleme mit geeigneten Umschreibungs-und Kompensationsstrategien, z. B. Paraphrasieren, Verwendung von Synonymen, Antonymen, Hyperonymen und Internationalismen.",
+      "lb": 3,
+      "lessons": [
+        "frfos12-umschreiben",
+        "frfos12-wortbildung"
+      ],
+      "status": "implemented",
+      "evidence": "„Umschreiben: Synonyme, Antonyme und Erklärungen“, „Wörter erschließen: Präfixe, Suffixe und Wortfamilien“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "A-1.2.2.1",
+      "track": "A",
+      "unit": "1.2.2",
+      "kind": "expectation",
+      "competence": "setzen Personen, Gegenstände, Orte, Sachverhalte und Tätigkeiten zueinander in Beziehung, werten sie und drücken Besitzverhältnisse aus: Relativsatz mit dont Präposition + lequel Demonstrativ- und Possessivpronomen",
+      "lb": 2,
+      "lessons": [
+        "frfos12-pronoms-demonstratifs",
+        "frfos12-relatifs-dont-prepositions",
+        "frfos12-pronoms-possessifs"
+      ],
+      "status": "implemented",
+      "evidence": "„Demonstrativbegleiter und Demonstrativpronomen“, „« Dont », « préposition + qui » und « préposition + lequel »“, „Possessivpronomen bilden und von Begleitern unterscheiden“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "A-1.2.2.2",
+      "track": "A",
+      "unit": "1.2.2",
+      "kind": "expectation",
+      "competence": "stellen zeitliche Bezüge zwischen Handlungen her: plus-que-parfait",
+      "lb": 2,
+      "lessons": [
+        "frfos12-temps-modes-revision",
+        "frfos12-plus-que-parfait"
+      ],
+      "status": "implemented",
+      "evidence": "„Zeiten und Modi gezielt wiederholen“, „Das plus-que-parfait bilden und seine Vorzeitigkeit lesen“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "A-1.2.2.3",
+      "track": "A",
+      "unit": "1.2.2",
+      "kind": "expectation",
+      "competence": "sprechen über bereits Genanntes und vermeiden Wiederholungen: Angleichung des Partizips bei vorausgehendem Objekt Stellung von zwei Objektpronomen (auch in Kombination mit y und en)",
+      "lb": 2,
+      "lessons": [
+        "frfos12-wdh-objektpronomen",
+        "frfos12-deux-pronoms-y-en"
+      ],
+      "status": "implemented",
+      "evidence": "„Wiederholung: direkte und indirekte Objektpronomen“, „Zwei Objektpronomen sowie « y » und « en » ordnen“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "A-1.2.2.4",
+      "track": "A",
+      "unit": "1.2.2",
+      "kind": "expectation",
+      "competence": "äußern Wünsche und Zweifel, geben Ratschläge, drücken Gefühle aus, formulieren Hypothesen und nicht mehr erfüllbare Bedingungen: subjonctif présent (nach gebräuchlichen Ausdrücken) conditionnel du passé Bedingungssatz Typ 3",
+      "lb": 2,
+      "lessons": [
+        "frfos12-conditionnel-formes",
+        "frfos12-conditionnel-emploi",
+        "frfos12-si-irreel",
+        "frfos12-conditionnel-passe-type3",
+        "frfos12-subjonctif-wendungen"
+      ],
+      "status": "implemented",
+      "evidence": "„Der conditionnel présent: Formen“, „Der conditionnel: Wünsche, Bitten und Ratschläge“, „Nicht erfüllbare Bedingungen: si + imparfait, conditionnel“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "A-1.2.2.5",
+      "track": "A",
+      "unit": "1.2.2",
+      "kind": "expectation",
+      "competence": "verstehen stilistisch anspruchsvollere Texte la voix passive (rezeptiv) gérondif (rezeptiv) participe présent (rezeptiv)",
+      "lb": 2,
+      "lessons": [
+        "frfos12-gerondif",
+        "frfos12-formes-avancees-receptives",
+        "frfos12-passiv-ersatz"
+      ],
+      "status": "implemented",
+      "evidence": "„Das gérondif für Gleichzeitigkeit, Art und Bedingung“, „Passiv, gérondif und participe présent in Texten erkennen“, „Das deutsche Passiv französisch wiedergeben“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "A-2.1",
+      "track": "A",
+      "unit": "2",
+      "kind": "expectation",
+      "competence": "setzen ihr Wissen über französischsprachige Länder (z. B. zu Politik, Geschichte, Kultur, Wirtschaft, länderspezifischen und regionalen Besonderheiten, Bildungs- und Ausbildungssystem, Arbeitswelt) in relevanten Situationen gezielt ein, z. B. zur Kommunikation, zur Einordnung neuer Informationen und aktueller Ereignisse, zu vertiefendem Wissenserwerb.",
+      "lb": 4,
+      "lessons": [
+        "frfos12-zeitgeschehen",
+        "frfos12-persoenlichkeiten"
+      ],
+      "status": "supported",
+      "evidence": "„Zeitgeschehen in französischsprachigen Ländern einordnen“, „Herausragende französische Persönlichkeiten“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "A-2.2",
+      "track": "A",
+      "unit": "2",
+      "kind": "expectation",
+      "competence": "nehmen Gemeinsamkeiten und Unterschiede in der privaten und beruflichen Lebenswelt in Deutschland und in französischsprachigen Ländern bewusst wahr (z. B. hinsichtlich Arbeitsalltag, Berufsleben, Freizeitverhalten, Mediennutzung, Lebensentwürfen), akzeptieren und reflektieren diese.",
+      "lb": 4,
+      "lessons": [
+        "frfos12-deutsch-franzoesisch"
+      ],
+      "status": "implemented",
+      "evidence": "„Die deutsch-französische Freundschaft und Europa“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "A-2.3",
+      "track": "A",
+      "unit": "2",
+      "kind": "expectation",
+      "competence": "verhalten sich aufgrund ihrer Vertrautheit mit grundlegenden Aspekten der anderen kulturellen Denkweise (z. B. Stellenwert von Familie, Partnerschaft und Beziehungen, Rollenverständnis, Zeitverständnis) ihren Kommunikationspartnern gegenüber aufgeschlossen und kooperativ.",
+      "lb": 4,
+      "lessons": [
+        "frfos12-deutsch-franzoesisch",
+        "frfos12-meinungen-respektieren"
+      ],
+      "status": "supported",
+      "evidence": "„Die deutsch-französische Freundschaft und Europa“, „Andere Meinungen respektieren und die eigene prüfen“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "A-2.4",
+      "track": "A",
+      "unit": "2",
+      "kind": "expectation",
+      "competence": "bewältigen private und berufliche Begegnungssituationen mit französischen Muttersprachlern, indem sie wichtige kulturspezifische Konventionen des gesellschaftlichen Umgangs (z. B. angemessene Höflichkeit, Inhalt und Umfang von Smalltalk im privaten und beruflichen Kontext, Verhalten bei Einladungen) beachten.",
+      "lb": 4,
+      "lessons": [
+        "frfos12-meinungen-respektieren"
+      ],
+      "status": "supported",
+      "evidence": "„Andere Meinungen respektieren und die eigene prüfen“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "A-2.5",
+      "track": "A",
+      "unit": "2",
+      "kind": "expectation",
+      "competence": "achten für das Gelingen der Kommunikation auch auf kulturspezifische nichtsprachliche Mittel (Gestik und Mimik).",
+      "lb": 4,
+      "lessons": [
+        "frfos12-persoenlichkeiten"
+      ],
+      "status": "supported",
+      "evidence": "„Herausragende französische Persönlichkeiten“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "A-2.6",
+      "track": "A",
+      "unit": "2",
+      "kind": "expectation",
+      "competence": "gehen mit stereotypen Vorstellungen und Vorurteilen problembewusst um, indem sie diese hinterfragen und ggf. angemessen reagieren.",
+      "lb": 4,
+      "lessons": [
+        "frfos12-meinungen-respektieren"
+      ],
+      "status": "implemented",
+      "evidence": "„Andere Meinungen respektieren und die eigene prüfen“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "A-3.1",
+      "track": "A",
+      "unit": "3",
+      "kind": "expectation",
+      "competence": "nutzen zur Erschließung unbekannter Wörter ihre Mutter- und Fremdsprachenkenntnisse, ihr erweitertes Wissen über Wortbildung und Wortfamilien sowie den Kontext.",
+      "lb": 5,
+      "lessons": [
+        "frfos12-textfragen"
+      ],
+      "status": "implemented",
+      "evidence": "„Längere Texte erschließen und Fragen beantworten“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "A-3.2",
+      "track": "A",
+      "unit": "3",
+      "kind": "expectation",
+      "competence": "setzen Techniken des Leseverstehens zum globalen, selektiven und detaillierten Lesen (z. B. Struktur- und Schlüsselwörter erkennen bzw. markieren, Stichpunkte notieren) ein, um komplexeren Texten aus der alltäglichen privaten sowie beruflichen Lebenswelt (z. B. Flyer, Werbematerial, (Reise‑)Bericht, Korrespondenz, Zeitungsartikel, Internetauftritt) gezielt Informationen zu entnehmen.",
+      "lb": 5,
+      "lessons": [
+        "frfos12-textfragen",
+        "frfos12-argumentation"
+      ],
+      "status": "implemented",
+      "evidence": "„Längere Texte erschließen und Fragen beantworten“, „Argumentieren: Pro und Contra abwägen“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "A-3.3",
+      "track": "A",
+      "unit": "3",
+      "kind": "expectation",
+      "competence": "entnehmen Hör- und Hörsehtexten (z. B. Nachrichten, Reportage, Podcast, Interview, Kurzvortrag, Grußwort, Präsentation, Kurzfilm, Filmausschnitt, Videoclip, Werbespot) gezielt Informationen, indem sie Techniken des Hör- und Hörsehverstehens (z. B. Schlüsselbegriffe wahrnehmen, Text-Bild-Beziehungen sowie nonverbale und extraverbale Elemente erfassen) einsetzen.",
+      "lb": 5,
+      "lessons": [
+        "frfos12-podcast-reparaturcafe",
+        "frfos12-zusammenfassen"
+      ],
+      "status": "supported",
+      "evidence": "„Im Podcast Vorschlag und Einwand erkennen“, „Textpassagen auf Französisch zusammenfassen“ übt mit Hörbeispiel, Transkript und gezieltem Informationsauftrag. Authentisches audiovisuelles Material und Gespräche mit Nachfragen ergänzen die Übung im Unterricht."
+    },
+    {
+      "code": "A-3.4",
+      "track": "A",
+      "unit": "3",
+      "kind": "expectation",
+      "competence": "entnehmen bildlichen und grafischen Darstellungen (z. B. Karikaturen, Statistiken, Infografiken, Plakate, Werbeanzeigen, Fotos) Informationen, versprachlichen und interpretieren diese.",
+      "lb": 5,
+      "lessons": [
+        "frfos12-statistik-teilnahme",
+        "frfos12-rollenspiel"
+      ],
+      "status": "implemented",
+      "evidence": "„Eine Grafik in einen präzisen Satz übersetzen“, „Rollenspiel: Problemsituationen simulieren“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "A-3.5",
+      "track": "A",
+      "unit": "3",
+      "kind": "expectation",
+      "competence": "erfassen Funktion und Wirkung von Texten, indem sie wichtige formale und sprachliche Gestaltungsmerkmale (z. B. Aufbau, Sprachebene, medien- und textsortenspezifischer Sprachgebrauch beispielsweise im elektronischen Informationsaustausch) erkennen. Bei der eigenen Textproduktion setzen sie Gestaltungsmittel gezielt ein.",
+      "lb": 5,
+      "lessons": [
+        "frfos12-formelle-briefe"
+      ],
+      "status": "implemented",
+      "evidence": "„Formelle Schreiben: Beschwerde, Anfrage, Leserbrief“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "A-3.6",
+      "track": "A",
+      "unit": "3",
+      "kind": "expectation",
+      "competence": "planen (z. B. mittels Stoffsammlung, Gliederung) und gestalten mündliche und schriftliche Texte textsorten- und adressatengerecht und überarbeiten diese bei Bedarf.",
+      "lb": 5,
+      "lessons": [
+        "frfos12-rollenspiel",
+        "frfos12-chat-kreativ"
+      ],
+      "status": "implemented",
+      "evidence": "„Rollenspiel: Problemsituationen simulieren“, „Kreativ schreiben: Chatbeiträge mit Bildern“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "A-3.7",
+      "track": "A",
+      "unit": "3",
+      "kind": "expectation",
+      "competence": "wählen gezielt Informationen aus verschiedenen geeigneten zielsprachigen Quellen (z. B. Nachschlagewerke, Internet, Sprachzeitschriften) aus und verarbeiten diese (z. B. durch Vereinfachung, Zusammenfassung, Umstrukturierung) für die Erstellung eigener Texte.",
+      "lb": 5,
+      "lessons": [
+        "frfos12-formelle-briefe",
+        "frfos12-argumentation"
+      ],
+      "status": "supported",
+      "evidence": "„Formelle Schreiben: Beschwerde, Anfrage, Leserbrief“, „Argumentieren: Pro und Contra abwägen“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "A-3.8",
+      "track": "A",
+      "unit": "3",
+      "kind": "expectation",
+      "competence": "wenden beim Erschließen und Erstellen von Texten ihr Wissen über zielkulturelle Textkonventionen (z. B. Aufbau und Gestaltung von Briefen/Korrespondenz) an.",
+      "lb": 5,
+      "lessons": [
+        "frfos12-chat-kreativ"
+      ],
+      "status": "implemented",
+      "evidence": "„Kreativ schreiben: Chatbeiträge mit Bildern“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "A-4.1",
+      "track": "A",
+      "unit": "4",
+      "kind": "expectation",
+      "competence": "wenden eigenständig Methoden der Selbstkorrektur und individuell geeignete und effektive Techniken zum Erlernen, Vertiefen und Wiederholen von sprachlichen Mitteln an, z. B. Wortschatz themenorientiert strukturieren.",
+      "lb": 6,
+      "lessons": [
+        "frfos12-vokabelnetze"
+      ],
+      "status": "implemented",
+      "evidence": "„Wortschatz nachhaltig festigen: Vokabelnetze“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "A-4.2",
+      "track": "A",
+      "unit": "4",
+      "kind": "expectation",
+      "competence": "wenden selbständig Grammatiken und zweisprachige Wörterbücher (beides auch in digitaler Form) zum Verständnis von Wörtern und Strukturen, zur Wiederholung und Erweiterung ihres Repertoires an sprachlichen Mitteln und zur Überprüfung selbstverfasster Texte an.",
+      "lb": 6,
+      "lessons": [
+        "frfos12-pruefungsvorbereitung"
+      ],
+      "status": "implemented",
+      "evidence": "„Hilfsmittel zum Lernen und Nachschlagen nutzen“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "A-4.3",
+      "track": "A",
+      "unit": "4",
+      "kind": "expectation",
+      "competence": "nutzen vorhandene Sprachkenntnisse und Erkenntnisse aus dem kontrastiven Vergleich mit der Muttersprache und anderen bereits erworbenen Fremdsprachen für das eigene Sprachenlernen.",
+      "lb": 6,
+      "lessons": [
+        "frfos12-sprachvergleich"
+      ],
+      "status": "implemented",
+      "evidence": "„Sprachen vergleichen: Adjektiv und Adverb in Deutsch, Englisch, Französisch“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "A-4.4",
+      "track": "A",
+      "unit": "4",
+      "kind": "expectation",
+      "competence": "erschließen selbständig unbekannte Wörter aus dem situativen Zusammenhang, dem sprachlichen Kontext und mithilfe von Wortbildungsmustern (z. B. Präfixe und Suffixe, Wortfamilien), um ihren Wortschatz zu erweitern.",
+      "lb": 6,
+      "lessons": [
+        "frfos12-quellen"
+      ],
+      "status": "implemented",
+      "evidence": "„Quellen zur Informationsbeschaffung nutzen“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "A-4.5",
+      "track": "A",
+      "unit": "4",
+      "kind": "expectation",
+      "competence": "wenden ihr fremdsprachenspezifisches Methodenrepertoire auch bei authentischen Quellen und komplexeren Aufgaben an.",
+      "lb": 6,
+      "lessons": [
+        "frfos12-strategien"
+      ],
+      "status": "implemented",
+      "evidence": "„Strategien für Verstehen, Sprechen und Schreiben“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "A-4.6",
+      "track": "A",
+      "unit": "4",
+      "kind": "expectation",
+      "competence": "verbessern ihre Sprachkompetenz, indem sie ihren Lernprozess reflektieren, die Arbeitsergebnisse auswerten und selbständig geeignete Hilfsmittel (z. B. Lernsoftware, Übungsmaterial) verwenden.",
+      "lb": 6,
+      "lessons": [
+        "frfos12-fehlerprotokoll"
+      ],
+      "status": "implemented",
+      "evidence": "„Fehler erkennen: Fehlerprotokoll und fiches d’écriture“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "A-4.7",
+      "track": "A",
+      "unit": "4",
+      "kind": "expectation",
+      "competence": "nutzen eigenständig Möglichkeiten, um ihren Lernfortschritt zu dokumentieren und zu evaluieren, z. B. Lerntagebuch, Portfolio.",
+      "lb": 6,
+      "lessons": [
+        "frfos12-fehlerprotokoll"
+      ],
+      "status": "supported",
+      "evidence": "„Fehler erkennen: Fehlerprotokoll und fiches d’écriture“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "A-5.1",
+      "track": "A",
+      "unit": "5",
+      "kind": "expectation",
+      "competence": "setzen sich auf der Grundlage ihrer Kenntnisse bewusst mit der französischen Sprache und den mit ihr verbundenen Kulturräumen auseinander.",
+      "lb": 7,
+      "lessons": [
+        "frfos12-soziales-engagement",
+        "frfos12-stars",
+        "frfos12-errungenschaften",
+        "frfos12-berufswelt",
+        "frfos12-frankophonie",
+        "frfos12-aktuelle-themen",
+        "frfos12-vie-jeunes"
+      ],
+      "status": "supported",
+      "evidence": "„Soziales Engagement in Frankreich“, „Französischsprachige Stars aus Kultur, Sport und Medien“, „Französische Errungenschaften in Kunst und Wissenschaft“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "A-5.2",
+      "track": "A",
+      "unit": "5",
+      "kind": "expectation",
+      "competence": "bewältigen Kommunikationssituationen zu den folgenden Themengebieten mithilfe der in den Lernbereichen 1 - 4 ausgewiesenen Kompetenzen:",
+      "lb": 7,
+      "lessons": [
+        "frfos12-soziales-engagement",
+        "frfos12-stars",
+        "frfos12-errungenschaften",
+        "frfos12-berufswelt",
+        "frfos12-frankophonie",
+        "frfos12-aktuelle-themen",
+        "frfos12-vie-jeunes"
+      ],
+      "status": "supported",
+      "evidence": "„Soziales Engagement in Frankreich“, „Französischsprachige Stars aus Kultur, Sport und Medien“, „Französische Errungenschaften in Kunst und Wissenschaft“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "A-5.3",
+      "track": "A",
+      "unit": "5",
+      "kind": "content",
+      "competence": "Individuum und tägliches Leben: Lebensbedingungen Zukunftspläne und Erfahrungen Gesundheit und Ernährung",
+      "lb": 7,
+      "lessons": [
+        "frfos12-vie-jeunes"
+      ],
+      "status": "implemented",
+      "evidence": "„Lebensstil, Ausbildung, Zukunft und Beziehungen“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "A-5.4",
+      "track": "A",
+      "unit": "5",
+      "kind": "content",
+      "competence": "Gesellschaft und aktuelles Geschehen: soziale und globale Belange (z. B. ehrenamtliches Engagement, (Jugend‑)Arbeitslosigkeit, Migration, Umweltschutz, Mediennutzung) aktuelle politische und gesellschaftliche Ereignisse",
+      "lb": 7,
+      "lessons": [
+        "frfos12-soziales-engagement",
+        "frfos12-aktuelle-themen"
+      ],
+      "status": "implemented",
+      "evidence": "„Soziales Engagement in Frankreich“, „Aktuelle Themen: Nachrichten verstehen und diskutieren“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "A-5.5",
+      "track": "A",
+      "unit": "5",
+      "kind": "content",
+      "competence": "Wirtschaft und Arbeitsleben: Ausbildung, Studium und Berufswahl Arbeitsbedingungen Unternehmen, Produkte und Branchen (z. B. Modeindustrie, Automobilindustrie, Landwirtschaft, Tourismus) Wirtschaftssektoren",
+      "lb": 7,
+      "lessons": [
+        "frfos12-angebot-vergleichen",
+        "frfos12-berufswelt"
+      ],
+      "status": "implemented",
+      "evidence": "„Zwei Angebote für den Betrieb vergleichen“, „Berufs- und Arbeitswelt in Frankreich“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "A-5.6",
+      "track": "A",
+      "unit": "5",
+      "kind": "content",
+      "competence": "französischsprachige Welt und internationale Beziehungen: ausgewählte Regionen, Städte und Traditionen bedeutende Persönlichkeiten im historischen Kontext (z. B. aus Politik, Kunst, Kultur, Wissenschaft) deutsch-französische Beziehungen Francophonie",
+      "lb": 7,
+      "lessons": [
+        "frfos12-stars",
+        "frfos12-errungenschaften",
+        "frfos12-frankophonie"
+      ],
+      "status": "implemented",
+      "evidence": "„Französischsprachige Stars aus Kultur, Sport und Medien“, „Französische Errungenschaften in Kunst und Wissenschaft“, „Die Frankophonie: Französisch in Afrika und in Übersee“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "AHR-1.1.1",
+      "track": "AHR",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "verstehen, je nach Situation und (Hör‑)Absicht global oder im Detail, kurze und einfache Mitteilungen, Äußerungen und Gespräche über vertraute, alltagsnahe Themen (siehe Themengebiete) mit weitgehend bekanntem oder leicht erschließbarem Wortschatz, wenn deutlich artikulierte Standardsprache relativ langsam gesprochen wird und die Möglichkeit zu wiederholtem Hören bzw. Nachfragen besteht.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-gare-durchsage"
+      ],
+      "status": "supported",
+      "evidence": "„Am Bahnhof die richtige Bahn finden“ übt mit Hörbeispiel, Transkript und gezieltem Informationsauftrag. Authentisches audiovisuelles Material und Gespräche mit Nachfragen ergänzen die Übung im Unterricht."
+    },
+    {
+      "code": "AHR-1.1.2",
+      "track": "AHR",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "entnehmen gezielt die Hauptinformationen aus Gesprächen, Äußerungen, Mitteilungen und audiovisuellem Material (z. B. Durchsage, Wetterbericht, Werbespot), um Standardsituationen (z. B. Kennenlernen, Einkauf, Fahrkarten- und Ticketkauf, Wegbeschreibung, Wohnungssuche, Restaurantbesuch) zu bewältigen.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-gare-durchsage"
+      ],
+      "status": "supported",
+      "evidence": "„Am Bahnhof die richtige Bahn finden“ übt mit Hörbeispiel, Transkript und gezieltem Informationsauftrag. Authentisches audiovisuelles Material und Gespräche mit Nachfragen ergänzen die Übung im Unterricht."
+    },
+    {
+      "code": "AHR-1.1.3",
+      "track": "AHR",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "nutzen die gehörten Informationen als Basis für situationsangemessenes Handeln, z. B. Erstellen einer kurzen Notiz.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-gare-durchsage"
+      ],
+      "status": "implemented",
+      "evidence": "„Am Bahnhof die richtige Bahn finden“ verbindet eine französische Tonaufnahme mit einer konkreten Notiz und einer vergleichbaren Musterlösung."
+    },
+    {
+      "code": "AHR-1.1.4",
+      "track": "AHR",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "verstehen global und in wichtigen Details kurze, einfache Texte, die in geringem Umfang unbekanntes, aber leicht erschließbares Sprachmaterial enthalten und in denen es um vertraute, alltagsnahe Themen (siehe Themengebiete) geht.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-stadtplan-umleitung"
+      ],
+      "status": "implemented",
+      "evidence": "„Mit Plan und Aushang zur Sporthalle“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "AHR-1.1.5",
+      "track": "AHR",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "entnehmen Alltagstexten (z. B. Brief, Blog-Eintrag, Mitteilung, Annonce, Werbematerial, Speisekarte, Fahrplan, Programm, Zeitungsmeldung), je nach Situation und Leseabsicht gezielt Informationen.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-stadtplan-umleitung"
+      ],
+      "status": "implemented",
+      "evidence": "„Mit Plan und Aushang zur Sporthalle“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "AHR-1.1.6",
+      "track": "AHR",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "nutzen gelesene Informationen als Basis für Entscheidungen und Handlungen, z. B. Ausfüllen von einfachen Formularen, Anfertigen von kurzen Notizen, Weitergabe von Informationen.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-stadtplan-umleitung"
+      ],
+      "status": "implemented",
+      "evidence": "„Mit Plan und Aushang zur Sporthalle“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "AHR-1.1.7",
+      "track": "AHR",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "verständigen sich in einfachen, routinemäßigen Situationen, z. B. Kennenlernen, Wegbeschreibung, Einkauf, Restaurantbesuch, Verkehrsmittelnutzung, Terminvereinbarung, Smalltalk.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-sich-vorstellen",
+        "frfos12-cafe-bestellung"
+      ],
+      "status": "supported",
+      "evidence": "„Dich vorstellen und ein Gespräch beginnen“, „Höflich im Café bestellen“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "AHR-1.1.8",
+      "track": "AHR",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "tauschen in Alltagsgesprächen Informationen über vertraute Themen aus (siehe Themengebiete, z. B. zur eigenen Person, zu Familie, Hobbys, Tagesablauf, Beruf / Praktikum, Ausbildung), indem sie Fragen stellen und in kurzen, zusammenhängenden Sätzen Auskunft geben. Übergreifende Ziele: Sprachliche Bildung",
+      "lb": 1,
+      "lessons": [
+        "frfos12-sich-vorstellen",
+        "frfos12-cafe-bestellung"
+      ],
+      "status": "supported",
+      "evidence": "„Dich vorstellen und ein Gespräch beginnen“, „Höflich im Café bestellen“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "AHR-1.1.9",
+      "track": "AHR",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "drücken ihre persönliche Meinung aus, begründen diese und nehmen kurz zu Standpunkten anderer Stellung. Übergreifende Ziele: Soziales Lernen",
+      "lb": 1,
+      "lessons": [
+        "frfos12-nachricht-zum-treffen"
+      ],
+      "status": "supported",
+      "evidence": "„Ein Treffen vorschlagen und verschieben“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "AHR-1.1.10",
+      "track": "AHR",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "verwenden idiomatische Ausdrücke und Wendungen, um ein Gespräch zu beginnen und zu beenden. Übergreifende Ziele: Soziales Lernen",
+      "lb": 1,
+      "lessons": [
+        "frfos12-sich-vorstellen",
+        "frfos12-cafe-bestellung"
+      ],
+      "status": "supported",
+      "evidence": "„Dich vorstellen und ein Gespräch beginnen“, „Höflich im Café bestellen“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "AHR-1.1.11",
+      "track": "AHR",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "stellen ein ihnen vertrautes Thema (z. B. Tagesablauf, Freizeit, Planen von Exkursionen und Reisen) in einer sehr kurzen, vorbereiteten Präsentation mithilfe von Stichpunkten und gezieltem Medieneinsatz vor.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-nachricht-zum-treffen"
+      ],
+      "status": "supported",
+      "evidence": "„Ein Treffen vorschlagen und verschieben“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "AHR-1.1.12",
+      "track": "AHR",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "artikulieren und betonen Wörter und Sätze trotz erkennbarem Einfluss der Muttersprache im Allgemeinen klar und verständlich.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-sich-vorstellen",
+        "frfos12-aussprache"
+      ],
+      "status": "supported",
+      "evidence": "„Dich vorstellen und ein Gespräch beginnen“, „Aussprache: Laut und Schrift, Intonation und digitale Hilfen“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "AHR-1.1.13",
+      "track": "AHR",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "verfassen kurze, einfache Texte für schriftlich zu bewältigende Alltagssituationen (Kurznachrichten, Kleinanzeigen, Angaben in Formularen, Notizen, Grußkarten, Briefe und E-Mails).",
+      "lb": 1,
+      "lessons": [
+        "frfos12-nachricht-zum-treffen"
+      ],
+      "status": "implemented",
+      "evidence": "„Ein Treffen vorschlagen und verschieben“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "AHR-1.1.14",
+      "track": "AHR",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "schreiben in einfachen, zusammenhängenden Sätzen über alltägliche Aspekte des eigenen Umfelds, geben Informationen sowie persönliche Erlebnisse wieder und beschreiben Orte und Personen. Sie drücken auch ihre Gefühle und Meinungen aus.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-nachricht-zum-treffen"
+      ],
+      "status": "implemented",
+      "evidence": "„Ein Treffen vorschlagen und verschieben“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "AHR-1.1.15",
+      "track": "AHR",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "verwenden je nach Schreibabsicht und Textsorte angemessene sprachliche Mittel (Anrede und Grußformeln für private Korrespondenz, Ausdruck von Dank, Entschuldigung und Bitte, Abkürzungen).",
+      "lb": 1,
+      "lessons": [
+        "frfos12-nachricht-zum-treffen"
+      ],
+      "status": "implemented",
+      "evidence": "„Ein Treffen vorschlagen und verschieben“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "AHR-1.1.16",
+      "track": "AHR",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "wenden grundlegende Rechtschreibregeln sowie gängige Regeln der Zeichensetzung an.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-nachricht-zum-treffen",
+        "frfos12-rechtschreibung"
+      ],
+      "status": "implemented",
+      "evidence": "„Ein Treffen vorschlagen und verschieben“, „Rechtschreibung: Akzente, Angleichung und gleich klingende Wörter“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "AHR-1.1.17",
+      "track": "AHR",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "vermitteln in einfachen Routinesituationen der privaten und beruflichen Erfahrungswelt (z. B. im Hotel, im Restaurant, beim Einkauf, auf Reisen), indem sie Inhalte kurzer Gespräche (z. B. Kennenlerngespräch, Verabredung, Wegbeschreibung) sinngemäß, ggf. zusammenfassend oder vereinfachend, in der jeweils anderen Sprache mündlich wiedergeben.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-stadtplan-umleitung"
+      ],
+      "status": "supported",
+      "evidence": "„Mit Plan und Aushang zur Sporthalle“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "AHR-1.1.18",
+      "track": "AHR",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "verwenden bei der Sprachmittlung situations- und adressatengerecht einfache sprachliche Strukturen und wenden grundlegende Kompensationsstrategien (z. B. Internationalismen, Antonyme, einfache Umschreibungen) an.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-stadtplan-umleitung"
+      ],
+      "status": "implemented",
+      "evidence": "„Mit Plan und Aushang zur Sporthalle“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "AHR-1.1.19",
+      "track": "AHR",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "übertragen je nach Anforderung der Situation mündlich oder schriftlich Informationen aus kurzen und einfachen, auch bildgestützten Texten (z. B. Durchsagen, Anzeigen, Plakate, Hinweisschilder, Fahrpläne, einfache Korrespondenz, Webseiten, Programmhinweise, Speisekarten, Rezepte) sinngemäß, ggf. zusammenfassend, in die jeweils andere Sprache.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-stadtplan-umleitung"
+      ],
+      "status": "supported",
+      "evidence": "„Mit Plan und Aushang zur Sporthalle“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "AHR-1.2.1.1",
+      "track": "AHR",
+      "unit": "1.2.1",
+      "kind": "expectation",
+      "competence": "verfügen über einen angemessenen Wortschatz, um in vertrauten Situationen und in Bezug auf vertraute Themen (siehe Themengebiete) routinemäßige, alltägliche Kommunikationssituationen zu bewältigen.",
+      "lb": 3,
+      "lessons": [
+        "frfos12-cafe-bestellung"
+      ],
+      "status": "implemented",
+      "evidence": "„Höflich im Café bestellen“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "AHR-1.2.1.2",
+      "track": "AHR",
+      "unit": "1.2.1",
+      "kind": "expectation",
+      "competence": "verwenden in der Kommunikation (z. B. mit Freunden, Verkaufs- und Servicepersonal) situationsgerecht gängige Formulierungen und feste Wendungen.",
+      "lb": 3,
+      "lessons": [
+        "frfos12-cafe-bestellung"
+      ],
+      "status": "implemented",
+      "evidence": "„Höflich im Café bestellen“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "AHR-1.2.1.3",
+      "track": "AHR",
+      "unit": "1.2.1",
+      "kind": "expectation",
+      "competence": "lösen wortschatzbedingte Kommunikationsprobleme mit grundlegenden Umschreibungs- und (auch nichtsprachlichen) Kompensationsstrategien.",
+      "lb": 3,
+      "lessons": [
+        "frfos12-umschreiben",
+        "frfos12-woerterbuch-und-lernplan"
+      ],
+      "status": "implemented",
+      "evidence": "„Umschreiben: Synonyme, Antonyme und Erklärungen“, „Eine Bedeutung prüfen und behalten“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "AHR-1.2.2.1",
+      "track": "AHR",
+      "unit": "1.2.2",
+      "kind": "expectation",
+      "competence": "benennen und beschreiben Personen, Gegenstände, Orte sowie Sachverhalte, setzen diese zueinander in Beziehung und werten sie: Substantiv (Singular, Plural und Genus) Artikel (bestimmt, unbestimmt und Teilungsartikel) Possessivbegleiter Indefinitbegleiter tout Relativpronomen qui, que, où Adjektiv (veränderlich und unveränderlich, Stellung, vieux, nouveau, beau ) il faut c’est, ce sont, il y a Verneinung mit ne … pas, ne … plus, ne … jamais Präpositionen",
+      "lb": 2,
+      "lessons": [
+        "frfos12-adverbes",
+        "frfos12-wdh-adjektiv",
+        "frfos12-wdh-verneinung",
+        "frfos12-noms-articles-tout",
+        "frfos12-relations-presentatifs"
+      ],
+      "status": "implemented",
+      "evidence": "„Adverbien auf -ment und unregelmäßige Adverbien“, „Wiederholung: Stellung und Angleichung des Adjektivs“, „Wiederholung: Verneinungen und ihre Stellung“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "AHR-1.2.2.2",
+      "track": "AHR",
+      "unit": "1.2.2",
+      "kind": "expectation",
+      "competence": "sprechen über bereits Genanntes und vermeiden Wiederholungen: betonte und unbetonte Personalpronomen direkte und indirekte Objektpronomen Demonstrativbegleiter",
+      "lb": 2,
+      "lessons": [
+        "frfos12-wdh-objektpronomen",
+        "frfos12-pronoms-personnels-toniques"
+      ],
+      "status": "implemented",
+      "evidence": "„Wiederholung: direkte und indirekte Objektpronomen“, „Betonte Personal- und Demonstrativbegleiter verwenden“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "AHR-1.2.2.3",
+      "track": "AHR",
+      "unit": "1.2.2",
+      "kind": "expectation",
+      "competence": "beschreiben Handlungen und Abläufe in der Gegenwart, Zukunft und Vergangenheit: regelmäßige und unregelmäßige Verben Hilfsverben avoir, être Modalverben pouvoir, vouloir, devoir, savoir reflexive Verben Zeiten: présent, futur composé, passé composé (mit avoir und être)",
+      "lb": 2,
+      "lessons": [
+        "frfos12-courir-recevoir",
+        "frfos12-suivre-vivre",
+        "frfos12-wdh-zeiten-modi"
+      ],
+      "status": "implemented",
+      "evidence": "„Die unregelmäßigen Verben courir und recevoir“, „Die unregelmäßigen Verben suivre und vivre“, „Wiederholung: Zeiten und Modi sicher wählen“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "AHR-1.2.2.4",
+      "track": "AHR",
+      "unit": "1.2.2",
+      "kind": "expectation",
+      "competence": "geben und erfragen Informationen, äußern Bitten, Aufforderungen und Verbote: Aussage- und Fragesatz Interrogativbegleiter und ‑pronomen quel Imperativ",
+      "lb": 2,
+      "lessons": [
+        "frfos12-questions-quel",
+        "frfos12-imperatif-etre-avoir"
+      ],
+      "status": "implemented",
+      "evidence": "„Aussage-, Frage- und Aufforderungssätze mit « quel »“, „Ratschläge und Befehle: Sois calme! N’aie pas peur!“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "AHR-1.2.2.5",
+      "track": "AHR",
+      "unit": "1.2.2",
+      "kind": "expectation",
+      "competence": "geben Mengen und Daten an: Grund- und Ordnungszahlen Uhrzeit Datumsangabe Mengenangaben",
+      "lb": 2,
+      "lessons": [
+        "frfos12-donnees-heures-quantites"
+      ],
+      "status": "implemented",
+      "evidence": "„Zahlen, Zeit, Datum und Mengen sicher angeben“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "AHR-1.2.2.6",
+      "track": "AHR",
+      "unit": "1.2.2",
+      "kind": "expectation",
+      "competence": "geben Äußerungen anderer in der Gegenwart wieder: indirekte Rede im Präsens",
+      "lb": 2,
+      "lessons": [
+        "frfos12-discours-indirect"
+      ],
+      "status": "implemented",
+      "evidence": "„Indirekte Rede und indirekte Fragen“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "AHR-2.1",
+      "track": "AHR",
+      "unit": "2",
+      "kind": "expectation",
+      "competence": "nutzen ihr Wissen über Frankreich (zu Festen und Bräuchen, Geographie, Sehenswürdigkeiten, Lebensgewohnheiten und aktuellen Ereignissen), um sich dort zurechtzufinden sowie um neue Erfahrungen und Informationen einzuordnen. Sie wenden ihr Wissen in relevanten Situationen an, z. B. in Gesprächen, zum weiteren Wissenserwerb, zum Vergleich mit Gegebenheiten in anderen Ländern.",
+      "lb": 4,
+      "lessons": [
+        "frfos12-frankreich-feier-kalender"
+      ],
+      "status": "supported",
+      "evidence": "„Ein Festprogramm lesen und vergleichen“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "AHR-2.2",
+      "track": "AHR",
+      "unit": "2",
+      "kind": "expectation",
+      "competence": "zeigen auf der Grundlage ihrer Kenntnisse über kulturelle Unterschiede und Gemeinsamkeiten in Verhalten und Lebensweise (z. B. Tagesablauf, Esskultur) sowie ihres Wissens um die kulturelle Prägung des eigenen Denkens und Handelns Aufgeschlossenheit und Respekt im Kontakt mit Menschen aus französischsprachigen Ländern.",
+      "lb": 4,
+      "lessons": [
+        "frfos12-cafe-bestellung"
+      ],
+      "status": "supported",
+      "evidence": "„Höflich im Café bestellen“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "AHR-2.3",
+      "track": "AHR",
+      "unit": "2",
+      "kind": "expectation",
+      "competence": "bewältigen einfache Situationen des Alltagslebens (z. B. Kennenlernen, Benutzen öffentlicher Verkehrsmittel, Einkauf, Restaurant-/Bar-/Cafébesuch) und beachten dabei grundlegende Konventionen des gesellschaftlichen Umgangs, z. B. hinsichtlich Begrüßung und Verabschiedung, Anrede, Höflichkeit, Direktheit.",
+      "lb": 4,
+      "lessons": [
+        "frfos12-cafe-bestellung"
+      ],
+      "status": "supported",
+      "evidence": "„Höflich im Café bestellen“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "AHR-2.4",
+      "track": "AHR",
+      "unit": "2",
+      "kind": "expectation",
+      "competence": "begegnen Menschen aus französischsprachigen Ländern und der jeweiligen Kultur aufgeschlossen und interessiert, indem sie z. B. gezielt kulturelle Angebote wahrnehmen, Musik hören, Filme und Videoclips ansehen, Kontakt aufnehmen (auch in sozialen Netzwerken), Aufenthalte planen.",
+      "lb": 4,
+      "lessons": [
+        "frfos12-frankreich-feier-kalender"
+      ],
+      "status": "supported",
+      "evidence": "„Ein Festprogramm lesen und vergleichen“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "AHR-2.5",
+      "track": "AHR",
+      "unit": "2",
+      "kind": "expectation",
+      "competence": "gehen mit den geläufigsten Stereotypen und Klischees über Deutschland und Frankreich bewusst um, indem sie diese erkennen und hinterfragen.",
+      "lb": 4,
+      "lessons": [
+        "frfos12-frankreich-feier-kalender"
+      ],
+      "status": "implemented",
+      "evidence": "„Ein Festprogramm lesen und vergleichen“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "AHR-3.1",
+      "track": "AHR",
+      "unit": "3",
+      "kind": "expectation",
+      "competence": "erschließen anhand ihrer bisher erworbenen Sprachkenntnisse (auch anderer Sprachen) und elementarer Kenntnisse über Wortbildung (Wortstamm, Präfixe, Suffixe) sowie mithilfe des Kontexts die Bedeutung von unbekannten Wörtern in einfachen Texten. Übergreifende Ziele: Sprachliche Bildung",
+      "lb": 5,
+      "lessons": [
+        "frfos12-woerterbuch-und-lernplan"
+      ],
+      "status": "implemented",
+      "evidence": "„Eine Bedeutung prüfen und behalten“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "AHR-3.2",
+      "track": "AHR",
+      "unit": "3",
+      "kind": "expectation",
+      "competence": "setzen Lesetechniken zum globalen, selektiven und detaillierten Verstehen (z. B. Überschriften finden, Schlüsselwörter und wesentliche Informationen markieren) gezielt ein, um kurzen Texten der alltäglichen Lebenswelt (z. B. Plakaten, Broschüren, Fahrplänen, Koch- und Backrezepten, Eingangsseiten von Homepages, Beschreibungen von Personen und Orten, Erfahrungsberichten, Fernseh- / Veranstaltungsprogrammen) Informationen zu entnehmen.",
+      "lb": 5,
+      "lessons": [
+        "frfos12-stadtplan-umleitung"
+      ],
+      "status": "implemented",
+      "evidence": "„Mit Plan und Aushang zur Sporthalle“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "AHR-3.3",
+      "track": "AHR",
+      "unit": "3",
+      "kind": "expectation",
+      "competence": "wenden Techniken des Hör‑ und Hörsehverstehens (Sprachmelodie beachten, grundlegende Text-Bild-Beziehungen erfassen) an, um je nach Situation einfachen, kurzen Hör‑ oder Hörsehtexten (z. B. Durchsagen, Kurznachrichten und Ansagen im Fernsehen, Wetterbericht, Werbespot, Videoclip, Zeichentrickfilm) Informationen zu entnehmen.",
+      "lb": 5,
+      "lessons": [
+        "frfos12-gare-durchsage"
+      ],
+      "status": "supported",
+      "evidence": "„Am Bahnhof die richtige Bahn finden“ übt mit Hörbeispiel, Transkript und gezieltem Informationsauftrag. Authentisches audiovisuelles Material und Gespräche mit Nachfragen ergänzen die Übung im Unterricht."
+    },
+    {
+      "code": "AHR-3.4",
+      "track": "AHR",
+      "unit": "3",
+      "kind": "expectation",
+      "competence": "entnehmen bildlichen und grafischen Darstellungen zu bekannten Themen (z. B. Cartoons, Comics, Hinweisschildern, Stadtplänen, Werbebotschaften und einfachen Statistiken) wesentliche Informationen und versprachlichen diese, wenn es Kontext und Situation erfordern. Übergreifende Ziele: Medienbildung",
+      "lb": 5,
+      "lessons": [
+        "frfos12-statistik-teilnahme",
+        "frfos12-stadtplan-umleitung"
+      ],
+      "status": "implemented",
+      "evidence": "„Eine Grafik in einen präzisen Satz übersetzen“, „Mit Plan und Aushang zur Sporthalle“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "AHR-3.5",
+      "track": "AHR",
+      "unit": "3",
+      "kind": "expectation",
+      "competence": "nutzen ihre Kenntnisse über grundlegende Merkmale verschiedener Textsorten zur Texterschließung (z. B. Aufbau, Grußformeln, Unterschiede zwischen mündlichem und schriftlichem Sprachgebrauch) und setzen diese weitgehend bei ihrer eigenen Textproduktion um. Dabei beachten sie grundlegende Gestaltungskonventionen, z. B. äußere Form von Briefen, Anschrift auf dem Briefumschlag, Gebrauch von Abkürzungen.",
+      "lb": 5,
+      "lessons": [
+        "frfos12-nachricht-zum-treffen"
+      ],
+      "status": "implemented",
+      "evidence": "„Ein Treffen vorschlagen und verschieben“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "AHR-3.6",
+      "track": "AHR",
+      "unit": "3",
+      "kind": "expectation",
+      "competence": "bereiten mündliche und schriftliche Textproduktionen in geeigneter Weise (z. B. durch Brainstorming, Mindmap) vor und strukturieren diese textsorten- und adressatengerecht.",
+      "lb": 5,
+      "lessons": [
+        "frfos12-nachricht-zum-treffen"
+      ],
+      "status": "implemented",
+      "evidence": "„Ein Treffen vorschlagen und verschieben“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "AHR-3.7",
+      "track": "AHR",
+      "unit": "3",
+      "kind": "expectation",
+      "competence": "verwenden geeignete Informationen aus Texten und anderen Quellen als Grundlage für die Erstellung von eigenen Texten und Dokumenten, z. B. Flyer, Beschreibungen, kurze Berichte und Zusammenfassungen.",
+      "lb": 5,
+      "lessons": [
+        "frfos12-nachricht-zum-treffen"
+      ],
+      "status": "implemented",
+      "evidence": "„Ein Treffen vorschlagen und verschieben“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "AHR-3.8",
+      "track": "AHR",
+      "unit": "3",
+      "kind": "expectation",
+      "competence": "nutzen je nach Situation und Absicht verschiedene Medien zur gestalterischen Umsetzung eigener Ideen, z. B. Speisekarten, Einladungen, Veranstaltungsplakate, Flyer, Kleinanzeigen.",
+      "lb": 5,
+      "lessons": [
+        "frfos12-nachricht-zum-treffen"
+      ],
+      "status": "supported",
+      "evidence": "„Ein Treffen vorschlagen und verschieben“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "AHR-4.1",
+      "track": "AHR",
+      "unit": "4",
+      "kind": "expectation",
+      "competence": "vernetzen, strukturieren, memorieren und wiederholen sprachliche Inhalte anhand von Methoden, mit deren Hilfe sie effizient lernen, z. B. thematische Wortfelder erstellen, Wortfamilien zusammenstellen, Synonyme / Antonyme finden, Bildern Vokabeln zuordnen, Lernkartei nutzen, „Eselsbrücken“ erfinden.",
+      "lb": 6,
+      "lessons": [
+        "frfos12-woerterbuch-und-lernplan",
+        "frfos12-vokabelnetze"
+      ],
+      "status": "implemented",
+      "evidence": "„Eine Bedeutung prüfen und behalten“, „Wortschatz nachhaltig festigen: Vokabelnetze“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "AHR-4.2",
+      "track": "AHR",
+      "unit": "4",
+      "kind": "expectation",
+      "competence": "wenden ggf. unter Anleitung Grammatiken und zweisprachige Wörterbücher (beides auch in digitaler Form) zur Erweiterung ihres Repertoires an sprachlichen Mitteln an. Übergreifende Ziele: Sprachliche Bildung",
+      "lb": 6,
+      "lessons": [
+        "frfos12-woerterbuch-und-lernplan"
+      ],
+      "status": "implemented",
+      "evidence": "„Eine Bedeutung prüfen und behalten“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "AHR-4.3",
+      "track": "AHR",
+      "unit": "4",
+      "kind": "expectation",
+      "competence": "setzen vorhandene Kenntnisse aus der Muttersprache und aus anderen Fremdsprachen bewusst zum Erwerb der neuen Sprache ein, indem sie unter Anleitung Strukturen und Wortschatz (z. B. Internationalismen, Lehnwörter) in verschiedenen Sprachen vergleichen, um Gemeinsamkeiten und Unterschiede zu erkennen. Übergreifende Ziele: Sprachliche Bildung",
+      "lb": 6,
+      "lessons": [
+        "frfos12-woerterbuch-und-lernplan",
+        "frfos12-sprachvergleich"
+      ],
+      "status": "implemented",
+      "evidence": "„Eine Bedeutung prüfen und behalten“, „Sprachen vergleichen: Adjektiv und Adverb in Deutsch, Englisch, Französisch“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "AHR-4.4",
+      "track": "AHR",
+      "unit": "4",
+      "kind": "expectation",
+      "competence": "wenden unter Anleitung verschiedene Worterschließungstechniken (z. B. Erkennen von Nominalisierungen, Prä- und Suffixen) an, um unbekanntes Vokabular zu erschließen und ihren Wortschatz zu erweitern. Übergreifende Ziele: Sprachliche Bildung",
+      "lb": 6,
+      "lessons": [
+        "frfos12-woerterbuch-und-lernplan"
+      ],
+      "status": "implemented",
+      "evidence": "„Eine Bedeutung prüfen und behalten“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "AHR-4.5",
+      "track": "AHR",
+      "unit": "4",
+      "kind": "expectation",
+      "competence": "verbessern ihre Sprachkompetenz, indem sie ihre Fehler erkennen, dokumentieren und korrigieren (z. B. durch das Anlegen eines Fehlertagebuchs oder ‑protokolls) und ggf. unter Anleitung geeignete Hilfsmittel (z. B. Lernsoftware, Übungsmaterial) verwenden.",
+      "lb": 6,
+      "lessons": [
+        "frfos12-woerterbuch-und-lernplan",
+        "frfos12-fehlerprotokoll"
+      ],
+      "status": "implemented",
+      "evidence": "„Eine Bedeutung prüfen und behalten“, „Fehler erkennen: Fehlerprotokoll und fiches d’écriture“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "AHR-4.6",
+      "track": "AHR",
+      "unit": "4",
+      "kind": "expectation",
+      "competence": "nutzen unter Anleitung Möglichkeiten, um den eigenen Lernfortschritt zu dokumentieren, z. B. Portfolio, Selbstevaluationsbögen.",
+      "lb": 6,
+      "lessons": [
+        "frfos12-woerterbuch-und-lernplan",
+        "frfos12-fehlerprotokoll"
+      ],
+      "status": "implemented",
+      "evidence": "„Eine Bedeutung prüfen und behalten“, „Fehler erkennen: Fehlerprotokoll und fiches d’écriture“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "AHR-5.1",
+      "track": "AHR",
+      "unit": "5",
+      "kind": "expectation",
+      "competence": "setzen sich auf der Grundlage ihrer Kenntnisse bewusst mit der französischen Sprache und den mit ihr verbundenen Kulturräumen auseinander.",
+      "lb": 7,
+      "lessons": [
+        "frfos12-frankreich-feier-kalender"
+      ],
+      "status": "supported",
+      "evidence": "„Ein Festprogramm lesen und vergleichen“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "AHR-5.2",
+      "track": "AHR",
+      "unit": "5",
+      "kind": "expectation",
+      "competence": "bewältigen Kommunikationssituationen zu den folgenden Themengebieten mithilfe der in den Lernbereichen 1–4 ausgewiesenen Kompetenzen.",
+      "lb": 7,
+      "lessons": [
+        "frfos12-frankreich-feier-kalender"
+      ],
+      "status": "supported",
+      "evidence": "„Ein Festprogramm lesen und vergleichen“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "AHR-5.3",
+      "track": "AHR",
+      "unit": "5",
+      "kind": "content",
+      "competence": "Individuum und tägliches Leben: Angaben zur Person Familie und Freunde Schule, Freizeit und Ferien Tagesablauf und Gewohnheiten (z. B. Essen, Einkaufen, Restaurantbesuch)",
+      "lb": 7,
+      "lessons": [
+        "frfos12-sich-vorstellen",
+        "frfos12-cafe-bestellung"
+      ],
+      "status": "implemented",
+      "evidence": "„Dich vorstellen und ein Gespräch beginnen“, „Höflich im Café bestellen“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "AHR-5.4",
+      "track": "AHR",
+      "unit": "5",
+      "kind": "content",
+      "competence": "Gesellschaft und aktuelles Geschehen: Lebenswelt von Jugendlichen und jungen Erwachsenen (z. B. Interessen, Beziehungen, Wohnen, Sport) berufliche Erfahrungen aktuelle Ereignisse",
+      "lb": 7,
+      "lessons": [
+        "frfos12-stadtplan-umleitung",
+        "frfos12-aktuelle-themen"
+      ],
+      "status": "implemented",
+      "evidence": "„Mit Plan und Aushang zur Sporthalle“, „Aktuelle Themen: Nachrichten verstehen und diskutieren“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "AHR-5.5",
+      "track": "AHR",
+      "unit": "5",
+      "kind": "content",
+      "competence": "Landeskunde: einzelne Regionen, Städte, Sehenswürdigkeiten wichtige Feste, Feiertage und Traditionen",
+      "lb": 7,
+      "lessons": [
+        "frfos12-frankreich-feier-kalender"
+      ],
+      "status": "implemented",
+      "evidence": "„Ein Festprogramm lesen und vergleichen“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "F-1.1.1",
+      "track": "F",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "verstehen, je nach Situation und (Hör‑)Absicht global oder im Detail, längere und etwas komplexere Äußerungen und Gespräche zu vertrauten Themenbereichen (siehe Themengebiete) mit teils unbekanntem, aber erschließbarem Wortschatz, wenn klar artikulierte Standardsprache gesprochen wird und die Möglichkeit zu wiederholtem Hören bzw. Nachfragen besteht.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-podcast-reparaturcafe",
+        "frfos12-hoeren-global-detail"
+      ],
+      "status": "supported",
+      "evidence": "„Im Podcast Vorschlag und Einwand erkennen“, „Längere Hörtexte global und im Detail verstehen“ übt mit Hörbeispiel, Transkript und gezieltem Informationsauftrag. Authentisches audiovisuelles Material und Gespräche mit Nachfragen ergänzen die Übung im Unterricht."
+    },
+    {
+      "code": "F-1.1.2",
+      "track": "F",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "entnehmen gezielt Informationen aus längeren, klar strukturierten Gesprächen, Äußerungen und audiovisuellem Material (z. B. Podcast, Videoclip, Filmausschnitt, Nachrichten, Werbespot, Reisebericht, Reportage), um Alltagssituationen und berufliche Standardsituationen (z. B. Interview, Smalltalk, einfache Diskussion, Grußwort, Kurzvortrag) zu bewältigen.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-podcast-reparaturcafe",
+        "frfos12-hoeren-global-detail"
+      ],
+      "status": "supported",
+      "evidence": "„Im Podcast Vorschlag und Einwand erkennen“, „Längere Hörtexte global und im Detail verstehen“ übt mit Hörbeispiel, Transkript und gezieltem Informationsauftrag. Authentisches audiovisuelles Material und Gespräche mit Nachfragen ergänzen die Übung im Unterricht."
+    },
+    {
+      "code": "F-1.1.3",
+      "track": "F",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "nutzen die gehörten Informationen als Basis für situationsangemessenes Handeln, z. B. Erstellen einer Notiz, Weitergabe von Informationen.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-podcast-reparaturcafe",
+        "frfos12-hoeren-global-detail"
+      ],
+      "status": "implemented",
+      "evidence": "„Im Podcast Vorschlag und Einwand erkennen“, „Längere Hörtexte global und im Detail verstehen“ verbindet eine französische Tonaufnahme mit einer konkreten Notiz und einer vergleichbaren Musterlösung."
+    },
+    {
+      "code": "F-1.1.4",
+      "track": "F",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "verstehen global sowie im Detail längere und etwas komplexere Texte, die auch unbekanntes, aber größtenteils erschließbares Sprachmaterial enthalten, auch zu weniger vertrauten Themen (siehe Themengebiete).",
+      "lb": 1,
+      "lessons": [
+        "frfos12-lesen-textsorte-absicht"
+      ],
+      "status": "implemented",
+      "evidence": "„Texte lesen: Textsorte und Aussageabsicht erkennen“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "F-1.1.5",
+      "track": "F",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "entnehmen Texten aus der alltäglichen und beruflichen Lebenswelt (z. B. Korrespondenz, Werbematerial, Bericht, Zeitungsartikel, Statistik, Internetauftritt) je nach Situation und Leseabsicht gezielt auch umfangreichere Informationen.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-lesen-textsorte-absicht",
+        "frfos12-statistik-teilnahme",
+        "frfos12-angebot-vergleichen"
+      ],
+      "status": "implemented",
+      "evidence": "„Texte lesen: Textsorte und Aussageabsicht erkennen“, „Eine Grafik in einen präzisen Satz übersetzen“, „Zwei Angebote für den Betrieb vergleichen“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "F-1.1.6",
+      "track": "F",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "erkennen Argumente, Meinungen und Schlussfolgerungen in klar strukturierten Texten (z. B. persönlicher Erfahrungsbericht, Zeitungsartikel, Leserbrief, Kommentar) und nutzen diese zur eigenen Meinungsbildung.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-lesen-textsorte-absicht"
+      ],
+      "status": "implemented",
+      "evidence": "„Texte lesen: Textsorte und Aussageabsicht erkennen“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "F-1.1.7",
+      "track": "F",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "nutzen gelesene Informationen als Basis für Entscheidungen und Handlungen, z. B. Ausfüllen von Formularen, Anfertigen von Notizen, Weitergabe von Informationen.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-lesen-textsorte-absicht",
+        "frfos12-angebot-vergleichen"
+      ],
+      "status": "implemented",
+      "evidence": "„Texte lesen: Textsorte und Aussageabsicht erkennen“, „Zwei Angebote für den Betrieb vergleichen“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "F-1.1.8",
+      "track": "F",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "beteiligen sich mit einiger Sicherheit aktiv an Gesprächen in Situationen des Alltags und der beruflichen Lebenswelt (z. B. Alltagsdiskussionen, Smalltalk mit Kunden und Besuchern, unkomplizierte Telefongespräche) und wenden dabei je nach Situation und Gesprächspartner passende sprachliche Mittel (z. B. geeignete Höflichkeitsformen, Anrede, Verwendung von Du‑ und Sie-Formen) an. Übergreifende Ziele: Berufliche Orientierung | Sprachliche Bildung",
+      "lb": 1,
+      "lessons": [
+        "frfos12-praktikum-interview",
+        "frfos12-dienstleistung-konflikt"
+      ],
+      "status": "supported",
+      "evidence": "„Im Praktikumsgespräch eine Stärke belegen“, „Konflikt- und Dienstleistungsgespräche führen“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "F-1.1.9",
+      "track": "F",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "berichten zusammenhängend über Interessen, Erfahrungen und Sachverhalte, z. B. über Gewohnheiten, Reisen, Schule, Beruf, Praktikum, Mediennutzung, aktuelle Ereignisse (siehe Themengebiete).",
+      "lb": 1,
+      "lessons": [
+        "frfos12-erfahrungen-plaene"
+      ],
+      "status": "implemented",
+      "evidence": "„Erfahrungen, Träume, Hoffnungen und Pläne beschreiben“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "F-1.1.10",
+      "track": "F",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "tauschen im Gespräch Meinungen und Informationen zu bekannten Themen (siehe Themengebiete) aus und begründen dabei ihren eigenen Standpunkt. Übergreifende Ziele: Soziales Lernen",
+      "lb": 1,
+      "lessons": [
+        "frfos12-meinung-gefuehle"
+      ],
+      "status": "supported",
+      "evidence": "„Meinungen und Gefühle differenziert ausdrücken“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "F-1.1.11",
+      "track": "F",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "drücken in Gesprächen Gefühle und Wünsche aus und formulieren Ratschläge. Dabei gehen sie auch auf die Aussagen anderer Sprecher ein. Übergreifende Ziele: Soziales Lernen",
+      "lb": 1,
+      "lessons": [
+        "frfos12-meinung-gefuehle"
+      ],
+      "status": "supported",
+      "evidence": "„Meinungen und Gefühle differenziert ausdrücken“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "F-1.1.12",
+      "track": "F",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "geben in einem Interview, beispielsweise im Rahmen eines Vorstellungsgesprächs, konkrete Auskünfte zu ihrer Person, ihren Fähigkeiten und Erfahrungen, Absichten und Beweggründen.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-praktikum-interview"
+      ],
+      "status": "supported",
+      "evidence": "„Im Praktikumsgespräch eine Stärke belegen“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "F-1.1.13",
+      "track": "F",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "setzen gezielt geeignete Redemittel zum Beginnen, Aufrechterhalten und Beenden von Gesprächen ein. Übergreifende Ziele: Soziales Lernen",
+      "lb": 1,
+      "lessons": [
+        "frfos12-praktikum-interview",
+        "frfos12-sprachmittler-probleme"
+      ],
+      "status": "supported",
+      "evidence": "„Im Praktikumsgespräch eine Stärke belegen“, „Als Sprachmittler in Problemsituationen“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "F-1.1.14",
+      "track": "F",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "halten zu einem breiteren Spektrum von Themen (z. B. aktuelle Ereignisse und Probleme; Länder, Sehenswürdigkeiten, Regionen und Städte; Unternehmen, Personen und Organisationen) weitgehend frei und mithilfe ausgewählter Medien eine vorbereitete, kurze, adressatengerechte Präsentation.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-kurzpraesentation"
+      ],
+      "status": "supported",
+      "evidence": "„Eine Kurzpräsentation vorbereiten und halten“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "F-1.1.15",
+      "track": "F",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "wenden die Aussprache‑ und Intonationsregeln der Standard‑Zielsprache auch bei unbekannten Wörtern, die bekannten Aussprachemustern folgen, weitgehend sicher an.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-aussprache"
+      ],
+      "status": "supported",
+      "evidence": "„Aussprache: Laut und Schrift, Intonation und digitale Hilfen“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "F-1.1.16",
+      "track": "F",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "artikulieren und betonen Wörter und Sätze im Allgemeinen klar, verständlich und an zielsprachlichen Standards orientiert.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-aussprache"
+      ],
+      "status": "supported",
+      "evidence": "„Aussprache: Laut und Schrift, Intonation und digitale Hilfen“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "F-1.1.17",
+      "track": "F",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "verfassen strukturierte, zusammenhängende Texte (z. B. private und formelle Briefe und E‑Mails, Blog-Einträge, Bewerbungsschreiben, Lebenslauf, Erfahrungsberichte, detaillierte Beschreibungen, Flyer) zu vertrauten Themen (siehe Themengebiete).",
+      "lb": 1,
+      "lessons": [
+        "frfos12-forum-schuelerzeitung"
+      ],
+      "status": "implemented",
+      "evidence": "„Längere Texte für Forum, Schülerzeitung und Reisebericht“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "F-1.1.18",
+      "track": "F",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "geben in ihren Texten Sachinformationen detailliert oder zusammenfassend wieder, drücken ihre Gefühle differenziert aus und äußern und begründen ihre eigene Meinung. Sie stellen vertraute Themen (siehe Themengebiete) auch abwägend dar.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-strukturwoerter"
+      ],
+      "status": "implemented",
+      "evidence": "„Strukturwörter und komplexe Sätze“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "F-1.1.19",
+      "track": "F",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "halten sich an Textkonventionen, z. B. Betreffzeile und Grußfloskeln in privaten und formellen Briefen und E‑Mails, Formulierungen für Einleitungen und Schlussgedanken in erzählenden, beschreibenden und kommentierenden Texten. Sie verwenden dabei ein angemessen breites Repertoire an sprachlichen Mitteln.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-stellung-nehmen"
+      ],
+      "status": "implemented",
+      "evidence": "„Stellung nehmen: Gründe, Vor- und Nachteile“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "F-1.1.20",
+      "track": "F",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "schreiben orthographisch korrekt und wenden die wichtigsten Regeln der Zeichensetzung an.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-rechtschreibung"
+      ],
+      "status": "implemented",
+      "evidence": "„Rechtschreibung: Akzente, Angleichung und gleich klingende Wörter“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "F-1.1.21",
+      "track": "F",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "vermitteln in Standardsituationen des privaten und beruflichen Alltags (z. B. Alltagsdiskussionen, Smalltalk mit Kunden und Besuchern, Terminvereinbarungen, Interviews, Dienstleistungsgespräche, Klärung von Missverständnissen und Problemen auf Reisen), indem sie die relevanten Gesprächsinhalte sinngemäß, ggf. zusammenfassend, in der jeweils anderen Sprache mündlich wiedergeben.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-sprachmittlung-atelier",
+        "frfos12-mediation-deutsch"
+      ],
+      "status": "supported",
+      "evidence": "„Eine Werkstattregel für Gäste vermitteln“, „Französische Texte auf Deutsch sinngemäß wiedergeben“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "F-1.1.22",
+      "track": "F",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "kompensieren bei der Sprachmittlung sprachliche Defizite durch Umschreibungen und die Verwendung von Synonymen und Antonymen.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-sprachmittlung-atelier",
+        "frfos12-sprachmittler-probleme"
+      ],
+      "status": "implemented",
+      "evidence": "„Eine Werkstattregel für Gäste vermitteln“, „Als Sprachmittler in Problemsituationen“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "F-1.1.23",
+      "track": "F",
+      "unit": "1.1",
+      "kind": "expectation",
+      "competence": "übertragen je nach Anforderung der Situation mündlich oder schriftlich die relevanten Inhalte von längeren und etwas komplexeren Texten (z. B. journalistische Texte, Ton- und Filmbeiträge, Korrespondenz, Informationsmaterial und Internetauftritte von Institutionen, Organisationen und Unternehmen) sinngemäß, ggf. zusammenfassend, in die jeweils andere Sprache.",
+      "lb": 1,
+      "lessons": [
+        "frfos12-sprachmittlung-atelier",
+        "frfos12-uebersetzen"
+      ],
+      "status": "supported",
+      "evidence": "„Eine Werkstattregel für Gäste vermitteln“, „Übersetzen: Wortgleichungen und ihre Grenzen“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "F-1.2.1.1",
+      "track": "F",
+      "unit": "1.2.1",
+      "kind": "expectation",
+      "competence": "verfügen über einen ausreichend großen Wortschatz und idiomatische Wendungen, um die genannten kommunikativen Aktivitäten und Themen (siehe Themengebiete) sprachlich angemessen zu bewältigen.",
+      "lb": 3,
+      "lessons": [
+        "frfos12-wortschatz-bewerbung",
+        "frfos12-wortschatz-umwelt-engagement",
+        "frfos12-wortschatz-berufswunsch"
+      ],
+      "status": "implemented",
+      "evidence": "„Wortschatz: Bewerbung und Vorstellungsgespräch“, „Wortschatz: Umweltschutz und soziales Engagement“, „Eigener Wortschatz: Berufswünsche und Interessen“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "F-1.2.1.2",
+      "track": "F",
+      "unit": "1.2.1",
+      "kind": "expectation",
+      "competence": "verwenden in der Kommunikation (z. B. mit Freunden, Kollegen, Vorgesetzten) Formulierungen und feste Wendungen situations- und adressatengerecht.",
+      "lb": 3,
+      "lessons": [
+        "frfos12-praktikum-interview",
+        "frfos12-wortschatz-bewerbung",
+        "frfos12-wortschatz-umwelt-engagement",
+        "frfos12-wortschatz-berufswunsch",
+        "frfos12-konnektoren-meme-si"
+      ],
+      "status": "implemented",
+      "evidence": "„Im Praktikumsgespräch eine Stärke belegen“, „Wortschatz: Bewerbung und Vorstellungsgespräch“, „Wortschatz: Umweltschutz und soziales Engagement“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "F-1.2.1.3",
+      "track": "F",
+      "unit": "1.2.1",
+      "kind": "expectation",
+      "competence": "lösen wortschatzbedingte Kommunikationsprobleme mit geeigneten Umschreibungs- und Kompensationsstrategien, z. B. Paraphrasieren, Verwendung von Synonymen, Antonymen und Oberbegriffen.",
+      "lb": 3,
+      "lessons": [
+        "frfos12-umschreiben",
+        "frfos12-wortbildung"
+      ],
+      "status": "implemented",
+      "evidence": "„Umschreiben: Synonyme, Antonyme und Erklärungen“, „Wörter erschließen: Präfixe, Suffixe und Wortfamilien“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "F-1.2.2.1",
+      "track": "F",
+      "unit": "1.2.2",
+      "kind": "expectation",
+      "competence": "setzen Personen, Gegenstände, Orte, Sachverhalte und Tätigkeiten zueinander in Beziehung, werten sie und drücken Besitzverhältnisse aus: Relativsatz mit dont Präposition + lequel Demonstrativ- und Possessivpronomen",
+      "lb": 2,
+      "lessons": [
+        "frfos12-pronoms-demonstratifs",
+        "frfos12-relatifs-dont-prepositions",
+        "frfos12-pronoms-possessifs"
+      ],
+      "status": "implemented",
+      "evidence": "„Demonstrativbegleiter und Demonstrativpronomen“, „« Dont », « préposition + qui » und « préposition + lequel »“, „Possessivpronomen bilden und von Begleitern unterscheiden“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "F-1.2.2.2",
+      "track": "F",
+      "unit": "1.2.2",
+      "kind": "expectation",
+      "competence": "stellen zeitliche Bezüge zwischen Handlungen her: plus-que-parfait",
+      "lb": 2,
+      "lessons": [
+        "frfos12-temps-modes-revision",
+        "frfos12-plus-que-parfait"
+      ],
+      "status": "implemented",
+      "evidence": "„Zeiten und Modi gezielt wiederholen“, „Das plus-que-parfait bilden und seine Vorzeitigkeit lesen“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "F-1.2.2.3",
+      "track": "F",
+      "unit": "1.2.2",
+      "kind": "expectation",
+      "competence": "sprechen über bereits Genanntes und vermeiden Wiederholungen: Angleichung des Partizips bei vorausgehendem Objekt Stellung von zwei Objektpronomen (auch in Kombination mit y und en)",
+      "lb": 2,
+      "lessons": [
+        "frfos12-wdh-objektpronomen",
+        "frfos12-deux-pronoms-y-en"
+      ],
+      "status": "implemented",
+      "evidence": "„Wiederholung: direkte und indirekte Objektpronomen“, „Zwei Objektpronomen sowie « y » und « en » ordnen“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "F-1.2.2.4",
+      "track": "F",
+      "unit": "1.2.2",
+      "kind": "expectation",
+      "competence": "äußern Wünsche und Zweifel, geben Ratschläge, drücken Gefühle aus, formulieren Hypothesen und nicht mehr erfüllbare Bedingungen: subjonctif présent (nach gebräuchlichen Ausdrücken) conditionnel du passé Bedingungssatz Typ 3",
+      "lb": 2,
+      "lessons": [
+        "frfos12-conditionnel-formes",
+        "frfos12-conditionnel-emploi",
+        "frfos12-si-irreel",
+        "frfos12-conditionnel-passe-type3",
+        "frfos12-subjonctif-wendungen"
+      ],
+      "status": "implemented",
+      "evidence": "„Der conditionnel présent: Formen“, „Der conditionnel: Wünsche, Bitten und Ratschläge“, „Nicht erfüllbare Bedingungen: si + imparfait, conditionnel“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "F-1.2.2.5",
+      "track": "F",
+      "unit": "1.2.2",
+      "kind": "expectation",
+      "competence": "verstehen stilistisch anspruchsvollere Texte: la voix passive (rezeptiv) gérondif (rezeptiv) participe présent (rezeptiv)",
+      "lb": 2,
+      "lessons": [
+        "frfos12-gerondif",
+        "frfos12-formes-avancees-receptives",
+        "frfos12-passiv-ersatz"
+      ],
+      "status": "implemented",
+      "evidence": "„Das gérondif für Gleichzeitigkeit, Art und Bedingung“, „Passiv, gérondif und participe présent in Texten erkennen“, „Das deutsche Passiv französisch wiedergeben“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "F-2.1",
+      "track": "F",
+      "unit": "2",
+      "kind": "expectation",
+      "competence": "setzen ihr Wissen über französischsprachige Länder (z. B. zu Politik, Geschichte, Kultur, Wirtschaft, länderspezifischen und regionalen Besonderheiten, Bildungssystem und Arbeitswelt) in relevanten Situationen gezielt ein, z. B. zur Kommunikation, zur Einordnung neuer Informationen und aktueller Ereignisse, zu vertiefendem Wissenserwerb.",
+      "lb": 4,
+      "lessons": [
+        "frfos12-zeitgeschehen",
+        "frfos12-persoenlichkeiten"
+      ],
+      "status": "supported",
+      "evidence": "„Zeitgeschehen in französischsprachigen Ländern einordnen“, „Herausragende französische Persönlichkeiten“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "F-2.2",
+      "track": "F",
+      "unit": "2",
+      "kind": "expectation",
+      "competence": "nehmen Gemeinsamkeiten und Unterschiede im Alltag und der Lebenswelt junger Menschen in Deutschland und in französischsprachigen Ländern bewusst wahr (z. B. hinsichtlich Arbeitswelt / Berufsleben, Freizeitverhalten, Lebensentwürfen), akzeptieren und reflektieren diese.",
+      "lb": 4,
+      "lessons": [
+        "frfos12-deutsch-franzoesisch"
+      ],
+      "status": "implemented",
+      "evidence": "„Die deutsch-französische Freundschaft und Europa“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "F-2.3",
+      "track": "F",
+      "unit": "2",
+      "kind": "expectation",
+      "competence": "verhalten sich aufgrund ihrer Vertrautheit mit grundlegenden Aspekten der anderen kulturellen Denkweise (z. B. Stellenwert der Familie, Beziehungen, Rollenverständnis, Zeitverständnis) ihren Kommunikationspartnern gegenüber aufgeschlossen und kooperativ.",
+      "lb": 4,
+      "lessons": [
+        "frfos12-deutsch-franzoesisch",
+        "frfos12-meinungen-respektieren"
+      ],
+      "status": "supported",
+      "evidence": "„Die deutsch-französische Freundschaft und Europa“, „Andere Meinungen respektieren und die eigene prüfen“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "F-2.4",
+      "track": "F",
+      "unit": "2",
+      "kind": "expectation",
+      "competence": "bewältigen Begegnungssituationen mit französischen Muttersprachlern, indem sie wichtige kulturspezifische Konventionen des gesellschaftlichen Umgangs (z. B. angemessene Höflichkeit, Art und Umfang von Smalltalk im privaten und beruflichen Kontext, Verhalten bei Einladungen) beachten.",
+      "lb": 4,
+      "lessons": [
+        "frfos12-praktikum-interview",
+        "frfos12-meinungen-respektieren"
+      ],
+      "status": "supported",
+      "evidence": "„Im Praktikumsgespräch eine Stärke belegen“, „Andere Meinungen respektieren und die eigene prüfen“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "F-2.5",
+      "track": "F",
+      "unit": "2",
+      "kind": "expectation",
+      "competence": "achten für das Gelingen der Kommunikation auch auf kulturspezifische nichtsprachliche Mittel (Gestik und Mimik).",
+      "lb": 4,
+      "lessons": [
+        "frfos12-persoenlichkeiten"
+      ],
+      "status": "supported",
+      "evidence": "„Herausragende französische Persönlichkeiten“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "F-2.6",
+      "track": "F",
+      "unit": "2",
+      "kind": "expectation",
+      "competence": "gehen mit stereotypen Vorstellungen und Vorurteilen problembewusst um, indem sie diese hinterfragen und ggf. angemessen reagieren.",
+      "lb": 4,
+      "lessons": [
+        "frfos12-meinungen-respektieren"
+      ],
+      "status": "implemented",
+      "evidence": "„Andere Meinungen respektieren und die eigene prüfen“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "F-3.1",
+      "track": "F",
+      "unit": "3",
+      "kind": "expectation",
+      "competence": "nutzen zur Erschließung unbekannter Wörter ihre Mutter‑ und Fremdsprachenkenntnisse, ihr erweitertes Wissen über Wortbildung und Wortfamilien sowie den Kontext. Übergreifende Ziele: Sprachliche Bildung",
+      "lb": 5,
+      "lessons": [
+        "frfos12-textfragen"
+      ],
+      "status": "implemented",
+      "evidence": "„Längere Texte erschließen und Fragen beantworten“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "F-3.2",
+      "track": "F",
+      "unit": "3",
+      "kind": "expectation",
+      "competence": "setzen Techniken des Leseverstehens zum globalen, selektiven und detaillierten Lesen (z. B. Struktur‑ und Schlüsselwörter erkennen bzw. markieren, Stichpunkte notieren) ein, um komplexeren Texten aus der alltäglichen und beruflichen Lebenswelt (z.B. Flyer, Werbematerial, (Reise‑)Bericht, Korrespondenz, Zeitungsartikel, Internetauftritt) gezielt Informationen zu entnehmen.",
+      "lb": 5,
+      "lessons": [
+        "frfos12-textfragen",
+        "frfos12-argumentation"
+      ],
+      "status": "implemented",
+      "evidence": "„Längere Texte erschließen und Fragen beantworten“, „Argumentieren: Pro und Contra abwägen“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "F-3.3",
+      "track": "F",
+      "unit": "3",
+      "kind": "expectation",
+      "competence": "entnehmen Hör‑ und Hörsehtexten (z. B. Nachrichten, Reportage, Podcast, Interview, Kurzvortrag, Grußwort, Präsentation, Kurzfilm, Filmausschnitt, Videoclip, Werbespot) gezielt Informationen, indem sie Techniken des Hör- und Hörsehverstehens (z. B. Schlüsselbegriffe wahrnehmen, Text-Bild-Beziehungen sowie nonverbale und extraverbale Elemente erfassen) einsetzen.",
+      "lb": 5,
+      "lessons": [
+        "frfos12-podcast-reparaturcafe",
+        "frfos12-zusammenfassen"
+      ],
+      "status": "supported",
+      "evidence": "„Im Podcast Vorschlag und Einwand erkennen“, „Textpassagen auf Französisch zusammenfassen“ übt mit Hörbeispiel, Transkript und gezieltem Informationsauftrag. Authentisches audiovisuelles Material und Gespräche mit Nachfragen ergänzen die Übung im Unterricht."
+    },
+    {
+      "code": "F-3.4",
+      "track": "F",
+      "unit": "3",
+      "kind": "expectation",
+      "competence": "entnehmen bildlichen und grafischen Darstellungen (z. B. Karikaturen, Statistiken, Plakaten, Werbeanzeigen, Fotos) Informationen, versprachlichen und interpretieren diese. Übergreifende Ziele: Medienbildung",
+      "lb": 5,
+      "lessons": [
+        "frfos12-statistik-teilnahme",
+        "frfos12-rollenspiel"
+      ],
+      "status": "implemented",
+      "evidence": "„Eine Grafik in einen präzisen Satz übersetzen“, „Rollenspiel: Problemsituationen simulieren“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "F-3.5",
+      "track": "F",
+      "unit": "3",
+      "kind": "expectation",
+      "competence": "erfassen Funktion und Wirkung von Texten, indem sie wichtige formale und sprachliche Gestaltungsmerkmale (z. B. Aufbau, Sprachebene, medien‑ und textsortenspezifischer Sprachgebrauch, etwa im elektronischen Informationsaustausch) erkennen. Bei der eigenen Textproduktion setzen sie Gestaltungsmittel gezielt ein. Übergreifende Ziele: Medienbildung",
+      "lb": 5,
+      "lessons": [
+        "frfos12-formelle-briefe"
+      ],
+      "status": "implemented",
+      "evidence": "„Formelle Schreiben: Beschwerde, Anfrage, Leserbrief“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "F-3.6",
+      "track": "F",
+      "unit": "3",
+      "kind": "expectation",
+      "competence": "planen (z. B. mittels Stoffsammlung, Gliederung) und gestalten mündliche und schriftliche Texte textsorten‑ und adressatengerecht und überarbeiten diese bei Bedarf.",
+      "lb": 5,
+      "lessons": [
+        "frfos12-rollenspiel",
+        "frfos12-chat-kreativ"
+      ],
+      "status": "implemented",
+      "evidence": "„Rollenspiel: Problemsituationen simulieren“, „Kreativ schreiben: Chatbeiträge mit Bildern“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "F-3.7",
+      "track": "F",
+      "unit": "3",
+      "kind": "expectation",
+      "competence": "wählen gezielt Informationen aus verschiedenen geeigneten zielsprachigen Quellen (z. B. Nachschlagewerke, Internet, Sprachzeitschriften) aus und verarbeiten diese (z. B. durch Vereinfachung, Zusammenfassung, Umstrukturierung) für die Erstellung eigener Texte.",
+      "lb": 5,
+      "lessons": [
+        "frfos12-formelle-briefe",
+        "frfos12-argumentation"
+      ],
+      "status": "supported",
+      "evidence": "„Formelle Schreiben: Beschwerde, Anfrage, Leserbrief“, „Argumentieren: Pro und Contra abwägen“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "F-3.8",
+      "track": "F",
+      "unit": "3",
+      "kind": "expectation",
+      "competence": "wenden beim Erschließen und Erstellen von Texten ihr Wissen über zielkulturelle Textkonventionen (z. B. Aufbau und Gestaltung von Briefen / Korrespondenz) an.",
+      "lb": 5,
+      "lessons": [
+        "frfos12-chat-kreativ"
+      ],
+      "status": "implemented",
+      "evidence": "„Kreativ schreiben: Chatbeiträge mit Bildern“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "F-4.1",
+      "track": "F",
+      "unit": "4",
+      "kind": "expectation",
+      "competence": "wenden eigenständig Methoden der Selbstkorrektur und individuell geeignete und effektive Techniken zum Erlernen, Vertiefen und Wiederholen von sprachlichen Mitteln an, z. B. Wortschatz themenorientiert strukturieren.",
+      "lb": 6,
+      "lessons": [
+        "frfos12-vokabelnetze"
+      ],
+      "status": "implemented",
+      "evidence": "„Wortschatz nachhaltig festigen: Vokabelnetze“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "F-4.2",
+      "track": "F",
+      "unit": "4",
+      "kind": "expectation",
+      "competence": "wenden selbständig Grammatiken und zweisprachige Wörterbücher (beides auch in digitaler Form) zum Verständnis von Wörtern und Strukturen, zur Wiederholung und Erweiterung ihres Repertoires an sprachlichen Mitteln und zur Überprüfung selbst verfasster Texte an. Übergreifende Ziele: Sprachliche Bildung",
+      "lb": 6,
+      "lessons": [
+        "frfos12-pruefungsvorbereitung"
+      ],
+      "status": "implemented",
+      "evidence": "„Hilfsmittel zum Lernen und Nachschlagen nutzen“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "F-4.3",
+      "track": "F",
+      "unit": "4",
+      "kind": "expectation",
+      "competence": "nutzen vorhandene Sprachkenntnisse und Erkenntnisse aus dem kontrastiven Vergleich mit der Muttersprache und anderen bereits erworbenen Fremdsprachen für das eigene Sprachenlernen. Übergreifende Ziele: Sprachliche Bildung",
+      "lb": 6,
+      "lessons": [
+        "frfos12-sprachvergleich"
+      ],
+      "status": "implemented",
+      "evidence": "„Sprachen vergleichen: Adjektiv und Adverb in Deutsch, Englisch, Französisch“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "F-4.4",
+      "track": "F",
+      "unit": "4",
+      "kind": "expectation",
+      "competence": "erschließen selbständig unbekannte Wörter aus dem situativen Zusammenhang, dem sprachlichen Kontext und mithilfe von Wortbildungsmustern (z. B. Präfixe und Suffixe, Wortfamilien), um ihren Wortschatz zu erweitern. Übergreifende Ziele: Sprachliche Bildung",
+      "lb": 6,
+      "lessons": [
+        "frfos12-quellen"
+      ],
+      "status": "implemented",
+      "evidence": "„Quellen zur Informationsbeschaffung nutzen“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "F-4.5",
+      "track": "F",
+      "unit": "4",
+      "kind": "expectation",
+      "competence": "verbessern ihre Sprachkompetenz, indem sie ihren Lernprozess reflektieren, die Arbeitsergebnisse auswerten und selbständig geeignete Hilfsmittel (z. B. Lernsoftware, Übungsmaterial) verwenden.",
+      "lb": 6,
+      "lessons": [
+        "frfos12-equipe-deadline",
+        "frfos12-strategien"
+      ],
+      "status": "implemented",
+      "evidence": "„Eine Recherche im Team planen“, „Strategien für Verstehen, Sprechen und Schreiben“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "F-4.6",
+      "track": "F",
+      "unit": "4",
+      "kind": "expectation",
+      "competence": "nutzen eigenständig Möglichkeiten, um ihren Lernfortschritt zu dokumentieren und zu evaluieren, z. B. Lerntagebuch, Portfolio.",
+      "lb": 6,
+      "lessons": [
+        "frfos12-equipe-deadline",
+        "frfos12-fehlerprotokoll"
+      ],
+      "status": "implemented",
+      "evidence": "„Eine Recherche im Team planen“, „Fehler erkennen: Fehlerprotokoll und fiches d’écriture“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "F-4.7",
+      "track": "F",
+      "unit": "4",
+      "kind": "expectation",
+      "competence": "organisieren individuell oder in der Gruppe selbständig Lern‑ und Arbeitsprozesse, wobei sie Techniken des Zeit‑ und Selbstmanagements nutzen.",
+      "lb": 6,
+      "lessons": [
+        "frfos12-equipe-deadline"
+      ],
+      "status": "supported",
+      "evidence": "„Eine Recherche im Team planen“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "F-5.1",
+      "track": "F",
+      "unit": "5",
+      "kind": "expectation",
+      "competence": "setzen sich auf der Grundlage ihrer Kenntnisse bewusst mit dem Französischen und den mit dieser Sprache verbundenen Kulturräumen auseinander.",
+      "lb": 7,
+      "lessons": [
+        "frfos12-soziales-engagement",
+        "frfos12-stars",
+        "frfos12-errungenschaften",
+        "frfos12-berufswelt",
+        "frfos12-frankophonie",
+        "frfos12-aktuelle-themen",
+        "frfos12-vie-jeunes"
+      ],
+      "status": "supported",
+      "evidence": "„Soziales Engagement in Frankreich“, „Französischsprachige Stars aus Kultur, Sport und Medien“, „Französische Errungenschaften in Kunst und Wissenschaft“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "F-5.2",
+      "track": "F",
+      "unit": "5",
+      "kind": "expectation",
+      "competence": "bewältigen Kommunikationssituationen zu den folgenden Themengebieten mithilfe der in den Lernbereichen 1–4 ausgewiesenen Kompetenzen:",
+      "lb": 7,
+      "lessons": [
+        "frfos12-soziales-engagement",
+        "frfos12-stars",
+        "frfos12-errungenschaften",
+        "frfos12-berufswelt",
+        "frfos12-frankophonie",
+        "frfos12-aktuelle-themen",
+        "frfos12-vie-jeunes"
+      ],
+      "status": "supported",
+      "evidence": "„Soziales Engagement in Frankreich“, „Französischsprachige Stars aus Kultur, Sport und Medien“, „Französische Errungenschaften in Kunst und Wissenschaft“ bereitet die Anwendung mit Fallmaterial und Kriterien vor. Die eigene Durchführung im Gespräch, Vortrag oder Projekt und die Rückmeldung dazu erfolgen im Unterricht."
+    },
+    {
+      "code": "F-5.3",
+      "track": "F",
+      "unit": "5",
+      "kind": "content",
+      "competence": "Individuum und tägliches Leben: Lebensbedingungen Interessen, Erfahrungen und Zukunftspläne",
+      "lb": 7,
+      "lessons": [
+        "frfos12-vie-jeunes"
+      ],
+      "status": "implemented",
+      "evidence": "„Lebensstil, Ausbildung, Zukunft und Beziehungen“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "F-5.4",
+      "track": "F",
+      "unit": "5",
+      "kind": "content",
+      "competence": "Gesellschaft und aktuelles Geschehen: soziale und globale Belange (z. B. ehrenamtliches Engagement, Migration, Umweltschutz, Mediennutzung) aktuelle politische und gesellschaftliche Ereignisse",
+      "lb": 7,
+      "lessons": [
+        "frfos12-podcast-reparaturcafe",
+        "frfos12-soziales-engagement",
+        "frfos12-aktuelle-themen"
+      ],
+      "status": "implemented",
+      "evidence": "„Im Podcast Vorschlag und Einwand erkennen“, „Soziales Engagement in Frankreich“, „Aktuelle Themen: Nachrichten verstehen und diskutieren“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "F-5.5",
+      "track": "F",
+      "unit": "5",
+      "kind": "content",
+      "competence": "Wirtschaft und Arbeitsleben: Ausbildung und Studium Berufe und Arbeitswelt Unternehmen, Produkte und Branchen",
+      "lb": 7,
+      "lessons": [
+        "frfos12-angebot-vergleichen",
+        "frfos12-berufswelt"
+      ],
+      "status": "implemented",
+      "evidence": "„Zwei Angebote für den Betrieb vergleichen“, „Berufs- und Arbeitswelt in Frankreich“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    },
+    {
+      "code": "F-5.6",
+      "track": "F",
+      "unit": "5",
+      "kind": "content",
+      "competence": "Landeskunde und internationale Beziehungen: ausgewählte Regionen, Städte und Traditionen wichtige Persönlichkeiten (z. B. aus Geschichte, Politik, Kunst, Kultur, Wissenschaft) deutsch-französische Beziehungen Frankophonie",
+      "lb": 7,
+      "lessons": [
+        "frfos12-stars",
+        "frfos12-errungenschaften",
+        "frfos12-frankophonie"
+      ],
+      "status": "implemented",
+      "evidence": "„Französischsprachige Stars aus Kultur, Sport und Medien“, „Französische Errungenschaften in Kunst und Wissenschaft“, „Die Frankophonie: Französisch in Afrika und in Übersee“ vermittelt die Teilkompetenz anhand von französischen Beispielen, Rückmeldung und Aufgaben mit Musterlösungen."
+    }
+  ],
+  "optional_lessons": []
+}
