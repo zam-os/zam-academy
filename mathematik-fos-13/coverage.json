@@ -1,0 +1,995 @@
+{
+  "schema": 1,
+  "checked": "2026-12-14",
+  "curriculum": {
+    "T": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/13/mathematik/t_gueltig_ab_28_29",
+    "NT": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/13/mathematik/abu-g_s-w-gh-iw_gueltig_ab_28_29"
+  },
+  "curriculum_sha256": {
+    "T": "152684bf927f2cc7848509067b5d315b428b6983edca939c8ef7fe5dea5ad3f9",
+    "NT": "38c0b49c91a7e876bee4cb775cf22fd21c3aabd48aaf02df393a65d10e39255e"
+  },
+  "school_type": "fos",
+  "grade": 13,
+  "subject": "mathematik",
+  "tracks": {
+    "T": "Technik (Fachlehrplan gültig ab Schuljahr 2028/29)",
+    "NT": "Agrarwirtschaft, Bio- und Umwelttechnologie, Gestaltung, Sozialwesen, Wirtschaft, Gesundheit und Pflege, Informatik und Wirtschaft (Fachlehrplan gültig ab Schuljahr 2028/29)"
+  },
+  "core_lessons": 44,
+  "optional_lessons": [],
+  "scope_note": "Zwei getrennte Fachlehrpläne, beide gültig ab Schuljahr 2028/29. Technik umfasst elf Lernbereiche: Umkehrfunktionen, Vertiefung des Integralbegriffs, Integrationsverfahren, Anwendungen der Differenzial- und Integralrechnung, gewöhnliche Differenzialgleichungen sowie Grundlagen der Wahrscheinlichkeitsrechnung, bedingte Wahrscheinlichkeit, Kombinatorik, Bernoulli-Ketten, Zufallsgrößen und Hypothesentests (24 Lektionen). Die nichttechnischen Ausbildungsrichtungen umfassen sechs Lernbereiche: gebrochenrationale Funktionen, ln-Funktion, Kurvendiskussion verknüpfter Exponential- und Logarithmusfunktionen, Vektoren und lineare Gleichungssysteme, Produkte von Vektoren sowie Geraden und Ebenen im Raum (20 Lektionen). Die 97 Kompetenzerwartungen stammen wortgleich aus den beiden direkt abgerufenen, LF-normalisierten Snapshots; Formelbilder sind durch ihren Alternativtext wiedergegeben. Werkzeug-only-Erwartungen und das eigene Durchführen von Zufallsexperimenten tragen den Status supported; ihre Durchführung mit externer Software oder in der Klasse bleibt dort.",
+  "rows": [
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "beurteilen, ob eine Funktion umkehrbar ist, insbesondere bei beschränkter Definitionsmenge, und prüfen ggf., ob eine andere vorgegebene Funktion ihre Umkehrfunktion ist.",
+      "lessons": [
+        "t1-umkehrbarkeit"
+      ],
+      "status": "implemented",
+      "evidence": "t1-umkehrbarkeit: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "schließen vom Graphen einer umkehrbaren Funktion auf den Graphen der zugehörigen Umkehrfunktion, um u. a. die wesentlichen Eigenschaften der Umkehrfunktion graphisch zu ermitteln und zu begründen.",
+      "lessons": [
+        "t2-umkehrfunktion-graph-term"
+      ],
+      "status": "implemented",
+      "evidence": "t2-umkehrfunktion-graph-term: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "schließen von den Eigenschaften einer umkehrbaren Funktion auf die wesentlichen Eigenschaften der Umkehrfunktion.",
+      "lessons": [
+        "t1-umkehrbarkeit"
+      ],
+      "status": "implemented",
+      "evidence": "t1-umkehrbarkeit: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "ermitteln für eine umkehrbare Funktion f, bei der sich die Gleichung y ist gleich f(x) explizit nach x umformen lässt, den Term der zugehörigen Umkehrfunktion, auch mithilfe von digitalen Werkzeugen (z. B. Mathematiksoftware, KI-Tools).",
+      "lessons": [
+        "t2-umkehrfunktion-graph-term"
+      ],
+      "status": "implemented",
+      "evidence": "t2-umkehrfunktion-graph-term: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "beschreiben die Wurzelfunktion, die ln‑Funktion und die arctan‑Funktion als Umkehrfunktionen der Quadratfunktion, der e‑Funktion bzw. der tan‑Funktion, und ermitteln deren Ableitungsfunktionen auch mithilfe der Umkehrregel.",
+      "lessons": [
+        "t3-umkehrregel-wurzel-ln-arctan"
+      ],
+      "status": "implemented",
+      "evidence": "t3-umkehrregel-wurzel-ln-arctan: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "ermitteln zu einer umkehrbaren Funktion die Steigung einer Geraden, die den Graphen der Umkehrfunktion in einem vorgegebenen Punkt berührt, unter Verwendung der Umkehrregel, auch mithilfe von digitalen Werkzeugen (z. B. Mathematiksoftware, KI-Tools).",
+      "lessons": [
+        "t3-umkehrregel-wurzel-ln-arctan"
+      ],
+      "status": "implemented",
+      "evidence": "t3-umkehrregel-wurzel-ln-arctan: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "schätzen den Flächeninhalt einer endlichen Fläche ab, die in y‑Richtung von einem Funktionsgraphen und der x‑Achse begrenzt wird und in x‑Richtung von den Grenzen eines geschlossenen Intervalls, indem sie Ober‑ und Untersummen durch Berechnung der einzelnen Summanden bestimmen. Sie bestimmen den Flächeninhalt dieser endlichen Fläche, indem sie mithilfe von digitalen Werkzeugen (z. B. Mathematiksoftware, KI-Tools) die Ober‑ und Untersummen für unendlich viele Summanden berechnen.",
+      "lessons": [
+        "t4-ober-untersumme"
+      ],
+      "status": "implemented",
+      "evidence": "t4-ober-untersumme: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "bestimmen den Funktionswert einer Integralfunktion an einer bestimmen Stelle näherungsweise anhand des Graphen der Integrandenfunktion und interpretieren die Bedeutung des Funktionswerts für den Graphen der Integralfunktion.",
+      "lessons": [
+        "t5-integralfunktion-hauptsatz"
+      ],
+      "status": "implemented",
+      "evidence": "t5-integralfunktion-hauptsatz: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "beschreiben, ermitteln und begründen wesentliche Eigenschaften von Integralfunktionen und ihrer Graphen, indem sie den Hauptsatz der Differenzial‑ und Integralrechnung nutzen. Sie argumentieren mit diesen Eigenschaften auch dann, wenn sich der zugehörige Funktionsterm der Integralfunktion nicht integralfrei darstellen lässt.",
+      "lessons": [
+        "t5-integralfunktion-hauptsatz"
+      ],
+      "status": "implemented",
+      "evidence": "t5-integralfunktion-hauptsatz: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "ermitteln integralfreie Darstellungen der Terme von Integralfunktionen, auch mithilfe von digitalen Werkzeugen (z. B. Mathematiksoftware, KI-Tools).",
+      "lessons": [
+        "t5-integralfunktion-hauptsatz"
+      ],
+      "status": "implemented",
+      "evidence": "t5-integralfunktion-hauptsatz: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "bestimmen Stammfunktionen integrierbarer Funktionen mithilfe bekannter sowie zusätzlicher Integrationsverfahren, um damit bestimmte Integrale bzw. Flächeninhalte und Flächenbilanzen zu berechnen.",
+      "lessons": [
+        "t6-partielle-integration",
+        "t7-substitution-partialbruch"
+      ],
+      "status": "implemented",
+      "evidence": "t6-partielle-integration, t7-substitution-partialbruch: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "bilden die integralfreien Darstellungen auch von unbestimmten Integralen, die sich jeweils auf einen speziellen Typ zurückführen lassen.",
+      "lessons": [
+        "t7-substitution-partialbruch"
+      ],
+      "status": "implemented",
+      "evidence": "t7-substitution-partialbruch: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "untersuchen, ob Flächeninhalte von Flächen, die in x‑ bzw. y‑Richtung unbegrenzt sind, eine endliche Maßzahl haben, und berechnen diese ggf. auch mithilfe von digitalen Werkzeugen (z. B. Mathematiksoftware, KI-Tools).",
+      "lessons": [
+        "t8-uneigentliche-integrale"
+      ],
+      "status": "implemented",
+      "evidence": "t8-uneigentliche-integrale: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "veranschaulichen den Körper, der durch die Rotation eines Funktionsgraphen um die x‑Achse bzw. die y‑Achse beschrieben werden kann. Sie berechnen unter Verwendung der Integralrechnung das Volumen eines solchen Rotationskörpers.",
+      "lessons": [
+        "t9-rotationskoerper"
+      ],
+      "status": "implemented",
+      "evidence": "t9-rotationskoerper: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "beschreiben, ermitteln und begründen wesentliche Eigenschaften ausgewählter verknüpfter/verketteter Funktionen und ihrer Graphen auch bei beschränkter Definitionsmenge. Sie berechnen im Zusammenhang mit diesen Funktionen Flächeninhalte und Flächenbilanzen mithilfe der Integralrechnung. Dabei setzen sie auch digitale Werkzeuge (z. B. Mathematiksoftware, KI-Tools) sachgerecht ein.",
+      "lessons": [
+        "t10-verknuepfte-funktionen-grenzwerte"
+      ],
+      "status": "implemented",
+      "evidence": "t10-verknuepfte-funktionen-grenzwerte: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "bestimmen rechnerisch das Verhalten der Funktionswerte einer ausgewählten verknüpften/verketteten Funktion in der Umgebung der Definitionslücken der Funktion und für x gegen minus unendlich bzw. x gegen plus unendlich und beschreiben es mithilfe der Limesschreibweise. Sie begründen, ob der Funktionsgraph Asymptoten besitzt und auf welche Weise sich der Funktionsgraph jeweils an diese Asymptoten annähert. Sie bestimmen Art und Gleichungen der vorhandenen Asymptoten.",
+      "lessons": [
+        "t10-verknuepfte-funktionen-grenzwerte"
+      ],
+      "status": "implemented",
+      "evidence": "t10-verknuepfte-funktionen-grenzwerte: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "lösen Probleme, die sich unter Verwendung ausgewählter verknüpfter/verketteter Funktionen aus idealisierten und modellierten Anwendungssituationen ergeben.",
+      "lessons": [
+        "t10-verknuepfte-funktionen-grenzwerte"
+      ],
+      "status": "implemented",
+      "evidence": "t10-verknuepfte-funktionen-grenzwerte: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "stellen geeignete Ausschnitte der Graphen von ausgewählten verknüpften/verketteten Funktionen unter Verwendung vorgegebener oder bereits durch Rechnung ermittelter Eigenschaften der Funktionen bzw. ihrer Graphen und ggf. unter Verwendung einer Wertetabelle dar.",
+      "lessons": [
+        "t10-verknuepfte-funktionen-grenzwerte"
+      ],
+      "status": "implemented",
+      "evidence": "t10-verknuepfte-funktionen-grenzwerte: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "setzen digitale Werkzeuge (z. B. Mathematiksoftware, KI-Tools) sachgerecht ein, um Fragestellungen zu verknüpften/verketteten Funktionen bzw. deren Graphen zu beantworten.",
+      "lessons": [
+        "t10-verknuepfte-funktionen-grenzwerte"
+      ],
+      "status": "supported",
+      "evidence": "t10-verknuepfte-funktionen-grenzwerte: Labor und Aufgaben prüfen Eigenschaften verknüpfter Funktionen; Auswahl und Bewertung externer Mathematiksoftware oder KI-Tools bleiben in der Klasse."
+    },
+    {
+      "track": "T",
+      "lb": 5,
+      "competence": "beschreiben eine Gleichung der Form allgemeine Form einer Differenzialgleichung bzw. weitere Darstellung einer Differenzialgleichung als gewöhnliche Differenzialgleichung n‑ter Ordnung.",
+      "lessons": [
+        "t11-dgl-begriff-loesungen"
+      ],
+      "status": "implemented",
+      "evidence": "t11-dgl-begriff-loesungen: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "T",
+      "lb": 5,
+      "competence": "überprüfen, ob vorgegebene Funktionen Lösungen einer gewöhnlichen Differenzialgleichung sind.",
+      "lessons": [
+        "t11-dgl-begriff-loesungen"
+      ],
+      "status": "implemented",
+      "evidence": "t11-dgl-begriff-loesungen: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "T",
+      "lb": 5,
+      "competence": "schließen unmittelbar aus einer vorgegebenen gewöhnlichen Differenzialgleichung erster Ordnung auf besondere Eigenschaften der Lösungsfunktionen bzw. auf Eigenschaften der Graphen der Lösungsfunktionen.",
+      "lessons": [
+        "t12-separation-anfangswert"
+      ],
+      "status": "implemented",
+      "evidence": "t12-separation-anfangswert: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "T",
+      "lb": 5,
+      "competence": "beurteilen, ob eine gewöhnliche Differenzialgleichung erster Ordnung separierbar ist, und bestimmen ggf. die allgemeine Lösung der separierbaren Differenzialgleichung.",
+      "lessons": [
+        "t12-separation-anfangswert"
+      ],
+      "status": "implemented",
+      "evidence": "t12-separation-anfangswert: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "T",
+      "lb": 5,
+      "competence": "ermitteln ausgehend von der allgemeinen Lösung einer gewöhnlichen Differenzialgleichung erster Ordnung die spezielle Lösung für ein Anfangswertproblem auch bei anwendungsorientierten Situationen (z. B. radioaktiver Zerfall).",
+      "lessons": [
+        "t12-separation-anfangswert"
+      ],
+      "status": "implemented",
+      "evidence": "t12-separation-anfangswert: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "T",
+      "lb": 6,
+      "competence": "beurteilen, ob es sich bei bestimmten Abläufen in Alltagssituationen um Zufallsexperimente handelt.",
+      "lessons": [
+        "t13-zufallsexperiment-ereignisse"
+      ],
+      "status": "implemented",
+      "evidence": "t13-zufallsexperiment-ereignisse: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "T",
+      "lb": 6,
+      "competence": "beschreiben unter Berücksichtigung der Fachbegriffe ein- und mehrstufige Zufallsexperimente. Sie führen diese Zufallsexperimente auch auf Urnenmodelle zurück. Sie veranschaulichen mehrstufige Zufallsexperimente, auch solche, bei denen Unregelmäßigkeiten auftreten, in Baumdiagrammen und fassen alle möglichen Ausgänge jeweils in einem geeigneten Ergebnisraum zusammen.",
+      "lessons": [
+        "t13-zufallsexperiment-ereignisse"
+      ],
+      "status": "implemented",
+      "evidence": "t13-zufallsexperiment-ereignisse: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "T",
+      "lb": 6,
+      "competence": "beschreiben Ereignisse eines Zufallsexperiments, deren Gegenereignisse und Verknüpfungen mit Worten und als Teilmengen eines geeigneten Ergebnisraums. Sie stellen die Verknüpfungen zweier Ereignisse in Venn-Diagrammen dar. Sie prüfen auch, ob ein Ereignis eine besondere Eigenschaft aufweist bzw. zwei Ereignisse in einem besonderen Verhältnis zueinander stehen. Dabei verwenden sie erforderliche Rechengesetze.",
+      "lessons": [
+        "t13-zufallsexperiment-ereignisse"
+      ],
+      "status": "implemented",
+      "evidence": "t13-zufallsexperiment-ereignisse: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "T",
+      "lb": 6,
+      "competence": "führen ein Zufallsexperiment mehrmals selbst durch und ermitteln für Ereignisse dieses Zufallsexperiments die absoluten und relativen Häufigkeiten auch mithilfe eines Tabellenkalkulationsprogramms. Dabei berücksichtigen sie die Eigenschaften von relativen Häufigkeiten.",
+      "lessons": [
+        "t14-haeufigkeiten-grosse-zahlen"
+      ],
+      "status": "supported",
+      "evidence": "t14-haeufigkeiten-grosse-zahlen: Das Paket zeigt absolute und relative Häufigkeiten an simulierten Daten und prüft ihre Regeln; das eigene wiederholte Durchführen des Zufallsexperiments und die Auswertung mit einem Tabellenkalkulationsprogramm bleiben in der Klasse."
+    },
+    {
+      "track": "T",
+      "lb": 6,
+      "competence": "erläutern die Aussage des empirischen Gesetzes der großen Zahlen anhand konkreter Beispiele. Sie nutzen relative Häufigkeiten als Schätzwerte für Wahrscheinlichkeiten und übertragen dabei die Eigenschaften relativer Häufigkeiten auf Wahrscheinlichkeiten.",
+      "lessons": [
+        "t14-haeufigkeiten-grosse-zahlen"
+      ],
+      "status": "implemented",
+      "evidence": "t14-haeufigkeiten-grosse-zahlen: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "T",
+      "lb": 6,
+      "competence": "beurteilen, ob es sich bei einem Zufallsexperiment um ein Laplace-Experiment handelt, und berechnen die dabei auftretenden Laplace-Wahrscheinlichkeiten.",
+      "lessons": [
+        "t15-laplace-baumdiagramm"
+      ],
+      "status": "implemented",
+      "evidence": "t15-laplace-baumdiagramm: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "T",
+      "lb": 6,
+      "competence": "berechnen und interpretieren Wahrscheinlichkeiten von Ereignissen mehrstufiger Zufallsexperimente mithilfe von Baumdiagrammen unter Verwendung der Eigenschaften von Wahrscheinlichkeiten und der erforderlichen Rechenregeln.",
+      "lessons": [
+        "t15-laplace-baumdiagramm"
+      ],
+      "status": "implemented",
+      "evidence": "t15-laplace-baumdiagramm: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "T",
+      "lb": 6,
+      "competence": "bestimmen für zwei Ereignisse und deren Gegenereignisse unter Verwendung einer Vierfeldertafel die absoluten und relativen Häufigkeiten sowie Wahrscheinlichkeiten ihrer Verknüpfungen.",
+      "lessons": [
+        "t16-vierfeldertafel"
+      ],
+      "status": "implemented",
+      "evidence": "t16-vierfeldertafel: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "T",
+      "lb": 7,
+      "competence": "beschreiben, inwiefern bei einem Zufallsexperiment das Eintreten eines Ereignisses B die Wahrscheinlichkeit für das Eintreten eines Ereignisses A beeinflusst. Sie berechnen die damit verbundene bedingte Wahrscheinlichkeit P von A unter der Bedingung B, auch unter Verwendung verschiedener Darstellungsformen des zugrunde liegenden Zufallsexperiments.",
+      "lessons": [
+        "t17-bedingte-wahrscheinlichkeit"
+      ],
+      "status": "implemented",
+      "evidence": "t17-bedingte-wahrscheinlichkeit: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "T",
+      "lb": 7,
+      "competence": "unterscheiden zwischen den Wahrscheinlichkeiten P von A unter der Bedingung B, P von B unter der Bedingung A und A geschnitten B und interpretieren diese im Sachkontext.",
+      "lessons": [
+        "t17-bedingte-wahrscheinlichkeit"
+      ],
+      "status": "implemented",
+      "evidence": "t17-bedingte-wahrscheinlichkeit: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "T",
+      "lb": 7,
+      "competence": "beurteilen auch in Sachkontexten, ob zwei Ereignisse stochastisch abhängig oder unabhängig sind. Sie begründen dies mithilfe von Berechnungen bzw. verschiedenen Darstellungsformen der zugrunde liegenden Zufallsexperimente. Sie nutzen die stochastische Unabhängigkeit von Ereignissen beim Anfertigen von Vierfeldertafeln bzw. Baumdiagrammen.",
+      "lessons": [
+        "t18-unabhaengigkeit-fehlinterpretation"
+      ],
+      "status": "implemented",
+      "evidence": "t18-unabhaengigkeit-fehlinterpretation: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "T",
+      "lb": 7,
+      "competence": "beurteilen u. a. bei politischen oder gesellschaftlichen Ereignissen kritisch, ob Folgerungen aus Statistiken richtig sind oder ob Fehlinterpretationen vorliegen.",
+      "lessons": [
+        "t18-unabhaengigkeit-fehlinterpretation"
+      ],
+      "status": "implemented",
+      "evidence": "t18-unabhaengigkeit-fehlinterpretation: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "T",
+      "lb": 8,
+      "competence": "beurteilen für geeignete reale Situationen, in denen nach der Anzahl bestimmter Möglichkeiten gefragt wird, welche Art kombinatorischer Problemstellung jeweils vorliegt. Sie bestimmen mithilfe der dafür geeigneten Formel die Anzahl dieser Möglichkeiten. Dabei beziehen sie sich ggf. auf Urnenmodelle.",
+      "lessons": [
+        "t19-kombinatorik"
+      ],
+      "status": "implemented",
+      "evidence": "t19-kombinatorik: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "T",
+      "lb": 8,
+      "competence": "wenden in konkreten Alltagssituationen kombinatorische Formeln an, um damit Wahrscheinlichkeiten von Ereignissen zu berechnen. Daraus leiten sie für ausgewählte Situationen (z. B. Generieren eines sicheren Passwortes, Teilnahme an Glücksspielen) Handlungsempfehlungen ab.",
+      "lessons": [
+        "t19-kombinatorik"
+      ],
+      "status": "implemented",
+      "evidence": "t19-kombinatorik: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "T",
+      "lb": 9,
+      "competence": "beurteilen, ob es sich bei einem Zufallsexperiment um ein Bernoulli-Experiment (z. B. Werfen einer Laplace-Münze) bzw. um eine Bernoulli-Kette (z. B. dreimaliges Werfen eines Laplace-Würfels) handelt, und geben ggf. die zugehörigen Parameter an.",
+      "lessons": [
+        "t20-bernoulli-ketten"
+      ],
+      "status": "implemented",
+      "evidence": "t20-bernoulli-ketten: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "T",
+      "lb": 9,
+      "competence": "bestimmen die Wahrscheinlichkeiten von Ereignissen einer Bernoulli-Kette unter Zuhilfenahme geeigneter Formeln oder anderer kombinatorischer Überlegungen bei Einschränkung der möglichen Anordnungen von Treffern und Nieten (z. B. Treffer und Niete wechseln sich ab, zwei Treffer folgen aufeinander …).",
+      "lessons": [
+        "t20-bernoulli-ketten"
+      ],
+      "status": "implemented",
+      "evidence": "t20-bernoulli-ketten: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "T",
+      "lb": 10,
+      "competence": "erläutern anhand geeigneter Realsituationen die Begriffe Zufallsgröße und Zufallswert. Sie stellen den durch eine diskrete Zufallsgröße festgelegten Zusammenhang zwischen den Ergebnissen eines Zufallsexperiments und den Zufallswerten dar.",
+      "lessons": [
+        "t21-zufallsgroesse-masszahlen"
+      ],
+      "status": "implemented",
+      "evidence": "t21-zufallsgroesse-masszahlen: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "T",
+      "lb": 10,
+      "competence": "berechnen die Wahrscheinlichkeiten dafür, dass eine diskrete Zufallsgröße bestimmte Werte annimmt. Sie stellen die Wahrscheinlichkeitsverteilung einer diskreten Zufallsgröße dar.",
+      "lessons": [
+        "t21-zufallsgroesse-masszahlen"
+      ],
+      "status": "implemented",
+      "evidence": "t21-zufallsgroesse-masszahlen: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "T",
+      "lb": 10,
+      "competence": "berechnen die charakteristischen Maßzahlen von Zufallsgrößen und interpretieren diese auch im Sachkontext, um u. a. zu beurteilen, ob Spielangebote fair, günstig oder ungünstig sind, oder um über die Vergleichbarkeit zweier Wahrscheinlichkeitsverteilungen zu entscheiden.",
+      "lessons": [
+        "t21-zufallsgroesse-masszahlen"
+      ],
+      "status": "implemented",
+      "evidence": "t21-zufallsgroesse-masszahlen: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "T",
+      "lb": 10,
+      "competence": "beurteilen, ob eine Zufallsgröße binomialverteilt ist, und ermitteln ggf. deren charakteristische Maßzahlen.",
+      "lessons": [
+        "t22-binomial-kumuliert"
+      ],
+      "status": "implemented",
+      "evidence": "t22-binomial-kumuliert: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "T",
+      "lb": 10,
+      "competence": "ermitteln die Wahrscheinlichkeit dafür, dass eine Zufallsgröße Werte annimmt, die in einem vorgegebenen Bereich liegen, auch mithilfe von digitalen Werkzeugen (z. B. Mathematiksoftware, KI-Tools). Hierbei verwenden sie auch die kumulierte Binomialverteilung sowie die Gegenereignisregel und veranschaulichen diese Wahrscheinlichkeit.",
+      "lessons": [
+        "t22-binomial-kumuliert"
+      ],
+      "status": "implemented",
+      "evidence": "t22-binomial-kumuliert: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "T",
+      "lb": 11,
+      "competence": "stellen für Realsituationen Hypothesen darüber auf, ob der prozentuale Anteil eines bestimmten Merkmals in einer Grundgesamtheit größer bzw. kleiner als ein bestimmter Wert ist. Sie entwickeln einen einseitigen Hypothesentest mit binomialverteilter Testgröße, um sich anhand einer Stichprobe aus dieser Grundgesamtheit mithilfe einer sinnvollen Entscheidungsregel für oder gegen diese Hypothesen zu entscheiden.",
+      "lessons": [
+        "t23-hypothesentest-fehler"
+      ],
+      "status": "implemented",
+      "evidence": "t23-hypothesentest-fehler: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "T",
+      "lb": 11,
+      "competence": "beschreiben, welche Fehlerarten bei der Anwendung der Entscheidungsregel auftreten können, und berechnen die Wahrscheinlichkeiten der verschiedenen Fehler ggf. unter Annahme der Gültigkeit einer konkreten alternativen Hypothese auch mithilfe von digitalen Werkzeugen (z. B. Mathematiksoftware, KI-Tools). Sie verwenden digitale Werkzeuge, um die Fehlerwahrscheinlichkeiten zu veranschaulichen.",
+      "lessons": [
+        "t23-hypothesentest-fehler"
+      ],
+      "status": "implemented",
+      "evidence": "t23-hypothesentest-fehler: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "T",
+      "lb": 11,
+      "competence": "erläutern, wie sich eine Veränderung der Entscheidungsregel auf fehlerhafte Entscheidungen auswirkt.",
+      "lessons": [
+        "t23-hypothesentest-fehler"
+      ],
+      "status": "implemented",
+      "evidence": "t23-hypothesentest-fehler: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "T",
+      "lb": 11,
+      "competence": "ermitteln beim einseitigen Signifikanztest zu einem vorgegebenen Signifikanzniveau den maximalen Ablehnungsbereich und den zugehörigen Annahmebereich der Nullhypothese.",
+      "lessons": [
+        "t24-signifikanzniveau-interpretation"
+      ],
+      "status": "implemented",
+      "evidence": "t24-signifikanzniveau-interpretation: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "T",
+      "lb": 11,
+      "competence": "interpretieren Ergebnisse einseitiger Signifikanztests im Sachzusammenhang (z. B. Umfragen vor Wahlen) und erkennen Fehlinterpretationen.",
+      "lessons": [
+        "t24-signifikanzniveau-interpretation"
+      ],
+      "status": "implemented",
+      "evidence": "t24-signifikanzniveau-interpretation: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "NT",
+      "lb": 1,
+      "competence": "beschreiben eine Funktion, die sich in der Form z von x geteilt durch z von n mit den ganzrationalen Termen z von x und n von x darstellen lässt, als gebrochenrationale Funktion und ermitteln deren größtmögliche Definitionsmenge.",
+      "lessons": [
+        "n1-gebrochenrational-grundlagen"
+      ],
+      "status": "implemented",
+      "evidence": "n1-gebrochenrational-grundlagen: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "NT",
+      "lb": 1,
+      "competence": "beschreiben, ermitteln und begründen die wesentlichen Eigenschaften von echt und unecht gebrochenrationalen Funktionen und deren Graphen.",
+      "lessons": [
+        "n1-gebrochenrational-grundlagen"
+      ],
+      "status": "implemented",
+      "evidence": "n1-gebrochenrational-grundlagen: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "NT",
+      "lb": 1,
+      "competence": "verwenden verschiedene Darstellungsformen der Funktionsterme gebrochenrationaler Funktionen und führen diese ggf. ineinander über.",
+      "lessons": [
+        "n1-gebrochenrational-grundlagen"
+      ],
+      "status": "implemented",
+      "evidence": "n1-gebrochenrational-grundlagen: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "NT",
+      "lb": 1,
+      "competence": "bestimmen die stetige Fortsetzung einer gebrochenrationalen Funktion zusammen mit deren größtmöglicher Definitionsmenge.",
+      "lessons": [
+        "n2-definitionsluecken-asymptoten"
+      ],
+      "status": "implemented",
+      "evidence": "n2-definitionsluecken-asymptoten: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "NT",
+      "lb": 1,
+      "competence": "bestimmen rechnerisch und argumentativ das Verhalten der Funktionswerte einer gebrochenrationalen Funktion in der Umgebung ihrer Definitionslücken sowie für x geht gegen minus unendlich bzw. x geht gegen plus unendlich und beschreiben es mithilfe der Limesschreibweise. Sie begründen, ob der zugehörige Funktionsgraph Asymptoten besitzt und auf welche Weise er sich jeweils an diese Asymptoten annähert. Sie bestimmen Art und Gleichung der vorhandenen Asymptoten und berechnen ggf. die Koordinaten der Schnittpunkte des Graphen mit seinen Asymptoten.",
+      "lessons": [
+        "n2-definitionsluecken-asymptoten"
+      ],
+      "status": "implemented",
+      "evidence": "n2-definitionsluecken-asymptoten: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "NT",
+      "lb": 1,
+      "competence": "ermitteln die Terme von Ableitungsfunktionen einer gebrochenrationalen Funktion mithilfe bereits bekannter sowie weiterer Ableitungsregeln, um weitere Eigenschaften der Funktion und des Graphen zu bestimmen.",
+      "lessons": [
+        "n3-ableitung-terme-graph"
+      ],
+      "status": "implemented",
+      "evidence": "n3-ableitung-terme-graph: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "NT",
+      "lb": 1,
+      "competence": "stellen geeignete Ausschnitte der Graphen von gebrochenrationalen Funktionen und deren Asymptoten unter Verwendung vorgegebener oder bereits durch Rechnung ermittelter Eigenschaften der Funktionen bzw. ihrer Graphen und ggf. unter Verwendung von Wertetabellen dar.",
+      "lessons": [
+        "n3-ableitung-terme-graph"
+      ],
+      "status": "implemented",
+      "evidence": "n3-ableitung-terme-graph: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "NT",
+      "lb": 1,
+      "competence": "ermitteln anhand ausreichend vieler Informationen über eine gebrochenrationale Funktion bzw. ihres Graphen einen geeigneten Funktionsterm.",
+      "lessons": [
+        "n3-ableitung-terme-graph"
+      ],
+      "status": "implemented",
+      "evidence": "n3-ableitung-terme-graph: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "NT",
+      "lb": 1,
+      "competence": "weisen erforderliche Stammfunktionen von gebrochenrationalen Funktionen durch Anwendung geeigneter Ableitungsregeln nach und bestimmen damit Flächenbilanzen und Flächeninhalte von Flächen mit endlicher Breite und Höhe, die in y‑Richtung von Funktionsgraphen und in x‑Richtung von den Grenzen eines geschlossenen Intervalls begrenzt werden.",
+      "lessons": [
+        "n4-stammfunktion-flaeche-anwendung"
+      ],
+      "status": "implemented",
+      "evidence": "n4-stammfunktion-flaeche-anwendung: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "NT",
+      "lb": 1,
+      "competence": "lösen anwendungsorientierte Probleme, die sich auf gebrochenrationale Funktionen zurückführen lassen (z. B. Materialkosten für die Herstellung einer zylinderförmigen Dose) und nutzen für Argumentationen im Sachkontext ihr Verständnis, dass das bestimmte Integral eine Flächenbilanz beschreibt.",
+      "lessons": [
+        "n4-stammfunktion-flaeche-anwendung"
+      ],
+      "status": "implemented",
+      "evidence": "n4-stammfunktion-flaeche-anwendung: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "NT",
+      "lb": 1,
+      "competence": "setzen digitale Werkzeuge (z. B. Mathematiksoftware, KI-Tools) sachgerecht ein, um Fragestellungen zu gebrochenrationalen Funktionen bzw. deren Graphen zu beantworten.",
+      "lessons": [
+        "n4-stammfunktion-flaeche-anwendung"
+      ],
+      "status": "supported",
+      "evidence": "n4-stammfunktion-flaeche-anwendung: Das Paket stellt Labor und Aufgaben als digitale Werkzeuge bereit; die sachgerechte Bedienung und Bewertung externer Mathematiksoftware oder KI-Tools bleibt in der Klasse."
+    },
+    {
+      "track": "NT",
+      "lb": 2,
+      "competence": "beschreiben die ln-Funktion als Umkehrfunktion der e‑Funktion. Sie nutzen diesen Zusammenhang und die Rechengesetze für den natürlichen Logarithmus, um zu berechnen, für welche Belegung einer Variablen eine von ihr abhängige, exponentiell wachsende Größe einen bestimmten Wert annimmt.",
+      "lessons": [
+        "n5-ln-umkehr-rechengesetze"
+      ],
+      "status": "implemented",
+      "evidence": "n5-ln-umkehr-rechengesetze: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "NT",
+      "lb": 2,
+      "competence": "beschreiben, ermitteln und begründen für eine Funktion der Form x wird abgebildet auf a mal ln von b mal x-c plus d mit vorgegebenen Werten für a, b, c, d die wesentlichen Eigenschaften der Funktion bzw. ihres Graphen und argumentieren dabei u. a. mit den Werten von a, b, c, d. Damit stellen sie einen geeigneten Ausschnitt des zugehörigen Funktionsgraphen zusammen mit seiner Asymptote dar.",
+      "lessons": [
+        "n6-ln-eigenschaften-parameter"
+      ],
+      "status": "implemented",
+      "evidence": "n6-ln-eigenschaften-parameter: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "NT",
+      "lb": 2,
+      "competence": "entscheiden für die Funktion der Form x wird abgebildet auf a mal ln von b mal x-c plus d, welchen Einfluss eine Veränderung der Werte der Parameter a, b, c, d jeweils auf die Eigenschaften der Funktion und ihres Graphen hat.",
+      "lessons": [
+        "n6-ln-eigenschaften-parameter"
+      ],
+      "status": "implemented",
+      "evidence": "n6-ln-eigenschaften-parameter: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "NT",
+      "lb": 2,
+      "competence": "ermitteln anhand eines vorgegebenen Graphen einer Funktion der Form x wird abgebildet auf a mal ln von b mal x-c plus d und dessen Asymptote möglichst viele Informationen über die Werte von a, b, c, d.",
+      "lessons": [
+        "n6-ln-eigenschaften-parameter"
+      ],
+      "status": "implemented",
+      "evidence": "n6-ln-eigenschaften-parameter: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "NT",
+      "lb": 2,
+      "competence": "ermitteln die Terme von Ableitungsfunktionen einer Funktion der Form x wird abgebildet auf a mal ln von b mal x-c plus d mithilfe erforderlicher Ableitungsregeln.",
+      "lessons": [
+        "n7-ln-ableitung-sachkontext"
+      ],
+      "status": "implemented",
+      "evidence": "n7-ln-ableitung-sachkontext: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "NT",
+      "lb": 2,
+      "competence": "beschreiben Sachkontexte durch Funktionen der Form x wird abgebildet auf a mal ln von b mal x-c plus d. Sie ermitteln die in diesem Zusammenhang relevanten Eigenschaften der Funktionen bzw. ihrer Graphen, interpretieren und prüfen die Ergebnisse im Sachkontext.",
+      "lessons": [
+        "n7-ln-ableitung-sachkontext"
+      ],
+      "status": "implemented",
+      "evidence": "n7-ln-ableitung-sachkontext: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "NT",
+      "lb": 2,
+      "competence": "setzen digitale Werkzeuge (z. B. Mathematiksoftware, KI-Tools) sachgerecht ein, um Fragestellungen zu Funktionen vom Typ x wird abgebildet auf a mal ln von b mal x-c plus d bzw. deren Graphen zu beantworten.",
+      "lessons": [
+        "n7-ln-ableitung-sachkontext"
+      ],
+      "status": "supported",
+      "evidence": "n7-ln-ableitung-sachkontext: Das Paket stellt Labor und Aufgaben als digitale Werkzeuge bereit; die sachgerechte Bedienung und Bewertung externer Mathematiksoftware oder KI-Tools bleibt in der Klasse."
+    },
+    {
+      "track": "NT",
+      "lb": 3,
+      "competence": "beschreiben, ermitteln und begründen wesentliche Eigenschaften ausgewählter verknüpfter/verketteter Funktionen und ihrer Graphen auch bei beschränkter Definitionsmenge. Dabei wenden sie die bereits erlernten Ableitungsregeln an und setzen auch digitale Werkzeuge (z. B. Mathematiksoftware, KI-Tools) sachgerecht ein.",
+      "lessons": [
+        "n8-verknuepfte-kurvendiskussion"
+      ],
+      "status": "implemented",
+      "evidence": "n8-verknuepfte-kurvendiskussion: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "NT",
+      "lb": 3,
+      "competence": "sie stellen geeignete Ausschnitte der Graphen ausgewählter verknüpfter/verketteter Funktionen unter Verwendung vorgegebener oder bereits durch Rechnung ermittelter Eigenschaften der Funktionen bzw. ihrer Graphen und ggf. unter Verwendung einer Wertetabelle dar.",
+      "lessons": [
+        "n8-verknuepfte-kurvendiskussion"
+      ],
+      "status": "implemented",
+      "evidence": "n8-verknuepfte-kurvendiskussion: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "NT",
+      "lb": 3,
+      "competence": "weisen erforderliche Stammfunktionen ausgewählter verknüpfter/verketteter Funktionen durch Anwendung von Ableitungsregeln nach. Damit bestimmen sie Flächenbilanzen und Flächeninhalte von Flächen endlicher Breite und Höhe, die in y‑Richtung von Funktionsgraphen und in x‑Richtung von den Grenzen eines abgeschlossenen Intervalls begrenzt werden.",
+      "lessons": [
+        "n9-verknuepfte-stammfunktion-flaeche"
+      ],
+      "status": "implemented",
+      "evidence": "n9-verknuepfte-stammfunktion-flaeche: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "NT",
+      "lb": 3,
+      "competence": "bestimmen rechnerisch das Verhalten der Funktionswerte einer ausgewählten verknüpften/verketteten Funktion an den Rändern ihrer Definitionsmenge und beschreiben es mithilfe der Limesschreibweise. Sie begründen, ob der zugehörige Funktionsgraph Asymptoten besitzt und auf welche Weise er sich jeweils an diese Asymptoten annähert. Sie bestimmen Art und Gleichung der vorhandenen Asymptoten.",
+      "lessons": [
+        "n10-verknuepfte-grenzwerte-modell"
+      ],
+      "status": "implemented",
+      "evidence": "n10-verknuepfte-grenzwerte-modell: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "NT",
+      "lb": 3,
+      "competence": "beurteilen die Eignung einer vorgegebenen ausgewählten verknüpften/verketteten Funktion als Modell zur Beschreibung einer Realsituation (z. B. durchhängende Kette, Medikamentenkonzentration). Sie passen den zugehörigen Funktionsterm durch Bestimmung von maximal zwei Parametern so an, dass sie vorgegebene Bedingungen (z. B. Messwerte, langfristiges Verhalten etc.) berücksichtigen. Sie untersuchen die für den Sachkontext relevanten Eigenschaften der angepassten Funktion bzw. ihres Graphen und interpretieren ihre Ergebnisse im Sachkontext.",
+      "lessons": [
+        "n10-verknuepfte-grenzwerte-modell"
+      ],
+      "status": "implemented",
+      "evidence": "n10-verknuepfte-grenzwerte-modell: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "NT",
+      "lb": 3,
+      "competence": "setzen digitale Werkzeuge (z. B. Mathematiksoftware, KI-Tools) sachgerecht ein, um Fragestellungen zu ausgewählten verknüpften/verketteten Funktionen bzw. deren Graphen zu beantworten.",
+      "lessons": [
+        "n10-verknuepfte-grenzwerte-modell"
+      ],
+      "status": "supported",
+      "evidence": "n10-verknuepfte-grenzwerte-modell: Das Paket stellt Labor und Aufgaben als digitale Werkzeuge bereit; die sachgerechte Bedienung und Bewertung externer Mathematiksoftware oder KI-Tools bleibt in der Klasse."
+    },
+    {
+      "track": "NT",
+      "lb": 4,
+      "competence": "zeichnen Punkte und Polygone im dreidimensionalen kartesischen Koordinatensystem in einem Schrägbild.",
+      "lessons": [
+        "n11-punkte-schraegbild-symmetrie"
+      ],
+      "status": "implemented",
+      "evidence": "n11-punkte-schraegbild-symmetrie: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "NT",
+      "lb": 4,
+      "competence": "beurteilen anhand der Koordinaten eines Punkts, ob er eine besondere Lage im kartesischen Koordinatensystem hat.",
+      "lessons": [
+        "n11-punkte-schraegbild-symmetrie"
+      ],
+      "status": "implemented",
+      "evidence": "n11-punkte-schraegbild-symmetrie: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "NT",
+      "lb": 4,
+      "competence": "beurteilen anhand der Koordinaten zweier Punkte im kartesischen Koordinatensystem, ob sie eine besondere symmetrische Lage zueinander haben.",
+      "lessons": [
+        "n11-punkte-schraegbild-symmetrie"
+      ],
+      "status": "implemented",
+      "evidence": "n11-punkte-schraegbild-symmetrie: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "NT",
+      "lb": 4,
+      "competence": "beschreiben einen Vektor des Anschauungsraums als Menge aller Pfeile mit gleicher Richtung, Orientierung und Länge. Sie stellen die Vektoren des Anschauungsraums durch Spaltenvektoren dar und berechnen deren Beträge.",
+      "lessons": [
+        "n12-vektoren-betrag-ortsvektoren"
+      ],
+      "status": "implemented",
+      "evidence": "n12-vektoren-betrag-ortsvektoren: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "NT",
+      "lb": 4,
+      "competence": "visualisieren geeignete Repräsentanten in einem zwei‑ und dreidimensionalen kartesischen Koordinatensystem. Zudem beschreiben sie die Lage von Punkten im kartesischen Koordinatensystem mithilfe von Ortsvektoren.",
+      "lessons": [
+        "n12-vektoren-betrag-ortsvektoren"
+      ],
+      "status": "implemented",
+      "evidence": "n12-vektoren-betrag-ortsvektoren: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "NT",
+      "lb": 4,
+      "competence": "ermitteln den aus einer Linearkombination resultierenden Vektor. Dabei nutzen sie die Rechengesetze für die jeweiligen Vektorverknüpfungen.",
+      "lessons": [
+        "n13-linearkombination-lage"
+      ],
+      "status": "implemented",
+      "evidence": "n13-linearkombination-lage: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "NT",
+      "lb": 4,
+      "competence": "überprüfen rechnerisch, ob sich ein Vektor als Linearkombination von maximal drei gegebenen Vektoren darstellen lässt, und geben ggf. eine solche Linearkombination an.",
+      "lessons": [
+        "n13-linearkombination-lage"
+      ],
+      "status": "implemented",
+      "evidence": "n13-linearkombination-lage: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "NT",
+      "lb": 4,
+      "competence": "untersuchen die gegenseitige Lage der Repräsentanten von Vektoren im Anschauungsraum.",
+      "lessons": [
+        "n13-linearkombination-lage"
+      ],
+      "status": "implemented",
+      "evidence": "n13-linearkombination-lage: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "NT",
+      "lb": 4,
+      "competence": "ermitteln die Lösungsmenge eines linearen Gleichungssystems. Dabei setzen sie auch digitale Werkzeuge (z. B. Mathematiksoftware, KI-Tools) sachgerecht ein.",
+      "lessons": [
+        "n14-lgs-loesen-sachkontext"
+      ],
+      "status": "implemented",
+      "evidence": "n14-lgs-loesen-sachkontext: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "NT",
+      "lb": 4,
+      "competence": "stellen auch anwendungsorientierte Sachverhalte und Linearkombinationen von Vektoren mithilfe von linearen Gleichungssystemen dar und interpretieren die Lösungen im Sachkontext.",
+      "lessons": [
+        "n14-lgs-loesen-sachkontext"
+      ],
+      "status": "implemented",
+      "evidence": "n14-lgs-loesen-sachkontext: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "NT",
+      "lb": 5,
+      "competence": "berechnen den Wert des Skalarprodukts zweier Vektoren, um u. a. die Größe des Winkels zwischen zwei Vektoren zu bestimmen bzw. die Orthogonalität zweier Vektoren zu untersuchen. Dabei berücksichtigen sie die entsprechenden Rechengesetze.",
+      "lessons": [
+        "n15-skalarprodukt-winkel-parameter"
+      ],
+      "status": "implemented",
+      "evidence": "n15-skalarprodukt-winkel-parameter: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "NT",
+      "lb": 5,
+      "competence": "bestimmen mithilfe des Skalarprodukts für einen Vektor, dessen Koordinaten von einem linearen Parameter abhängen, sämtliche Werte des Parameters, für die der Vektor einen bestimmten Betrag hat bzw. orthogonal zu einem anderen Vektor ist.",
+      "lessons": [
+        "n15-skalarprodukt-winkel-parameter"
+      ],
+      "status": "implemented",
+      "evidence": "n15-skalarprodukt-winkel-parameter: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "NT",
+      "lb": 5,
+      "competence": "bestimmen mithilfe des Kreuzprodukts zweier Vektoren einen zu beiden Vektoren orthogonalen Vektor. Sie berechnen damit u. a. auch Flächeninhalte geeigneter ebener Figuren bzw. nutzen es zur Untersuchung der Kollinearität zweier Vektoren. Dabei berücksichtigen sie die entsprechenden Rechengesetze.",
+      "lessons": [
+        "n16-kreuzprodukt-parameter"
+      ],
+      "status": "implemented",
+      "evidence": "n16-kreuzprodukt-parameter: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "NT",
+      "lb": 5,
+      "competence": "bestimmen mithilfe des Kreuzprodukts für einen Vektor, dessen Koordinaten von einem linearen Parameter abhängen, sämtliche Werte des Parameters, für die der Vektor kollinear zu einem anderen Vektor ist bzw. mit einem anderen Vektor ein Dreieck oder Parallelogramm mit festgelegtem Flächeninhalt aufspannt.",
+      "lessons": [
+        "n16-kreuzprodukt-parameter"
+      ],
+      "status": "implemented",
+      "evidence": "n16-kreuzprodukt-parameter: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "NT",
+      "lb": 5,
+      "competence": "berechnen mithilfe des Spatprodukts dreier Vektoren das Volumen eines Spats bzw. einer Pyramide bzw. untersuchen damit die Komplanarität der drei Vektoren.",
+      "lessons": [
+        "n17-spatprodukt-parameter"
+      ],
+      "status": "implemented",
+      "evidence": "n17-spatprodukt-parameter: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "NT",
+      "lb": 5,
+      "competence": "bestimmen mithilfe des Spatprodukts für einen Vektor, dessen Koordinaten von einem linearen Parameter abhängen, sämtliche Werte des Parameters, für die der Vektor komplanar zu zwei anderen Vektoren ist bzw. mit zwei anderen Vektoren einen Spat oder eine Pyramide mit festgelegtem Volumen aufspannt.",
+      "lessons": [
+        "n17-spatprodukt-parameter"
+      ],
+      "status": "implemented",
+      "evidence": "n17-spatprodukt-parameter: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "NT",
+      "lb": 6,
+      "competence": "beschreiben Geraden und Ebenen im dreidimensionalen Raum durch geeignete Gleichungen.",
+      "lessons": [
+        "n18-geraden-ebenen-gleichungen"
+      ],
+      "status": "implemented",
+      "evidence": "n18-geraden-ebenen-gleichungen: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "NT",
+      "lb": 6,
+      "competence": "untersuchen, ob eine Gerade bzw. eine Ebene eine besondere Lage im kartesischen Koordinatensystem hat.",
+      "lessons": [
+        "n19-lagebesonderheiten-schnitt"
+      ],
+      "status": "implemented",
+      "evidence": "n19-lagebesonderheiten-schnitt: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "NT",
+      "lb": 6,
+      "competence": "veranschaulichen die Lage von Geraden und Ebenen im dreidimensionalen kartesischen Koordinatensystem in einem Schrägbild.",
+      "lessons": [
+        "n19-lagebesonderheiten-schnitt"
+      ],
+      "status": "implemented",
+      "evidence": "n19-lagebesonderheiten-schnitt: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "NT",
+      "lb": 6,
+      "competence": "bestimmen die Lagebeziehung zweier Objekte und ermitteln ggf. deren Schnittmenge und Schnittwinkel.",
+      "lessons": [
+        "n19-lagebesonderheiten-schnitt"
+      ],
+      "status": "implemented",
+      "evidence": "n19-lagebesonderheiten-schnitt: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "NT",
+      "lb": 6,
+      "competence": "bestimmen den Lotfußpunkt eines Punktes bzgl. einer Geraden bzw. einer Ebene. Sie ermitteln den Abstand zweier Objekte und die Spiegelbilder von Punkten oder Geraden bzgl. vorgegebener Ebenen oder Geraden u. a. mithilfe der Lotfußpunktmethode.",
+      "lessons": [
+        "n20-lot-abstand-spiegelung-modell"
+      ],
+      "status": "implemented",
+      "evidence": "n20-lot-abstand-spiegelung-modell: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "NT",
+      "lb": 6,
+      "competence": "modellieren mithilfe von Geraden und Ebenen anwendungsbezogene Situationen und lösen dabei auftretende Problemstellungen.",
+      "lessons": [
+        "n20-lot-abstand-spiegelung-modell"
+      ],
+      "status": "implemented",
+      "evidence": "n20-lot-abstand-spiegelung-modell: Erklärung, Labor und Aufgaben decken die Kompetenzerwartung mit berechenbaren Beispielen, erreichbaren Laborzielen und Aufgaben auf zwei Niveaus ab."
+    },
+    {
+      "track": "NT",
+      "lb": 6,
+      "competence": "setzen digitale Werkzeuge (z. B. Mathematiksoftware, KI-Tools) sachgerecht ein, um damit Lagebeziehungen, Schnittmengen und Abstände zweier Objekte zu visualisieren und zu ermitteln.",
+      "lessons": [
+        "n20-lot-abstand-spiegelung-modell"
+      ],
+      "status": "supported",
+      "evidence": "n20-lot-abstand-spiegelung-modell: Das Paket stellt Labor und Aufgaben als digitale Werkzeuge bereit; die sachgerechte Bedienung und Bewertung externer Mathematiksoftware oder KI-Tools bleibt in der Klasse."
+    }
+  ]
+}
