@@ -89,6 +89,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Grade 12 Physics, Berufsoberschule (Technik and ABU, [curriculum audit](docs/physik-bos-12-coverage.md)) | [`physik-bos-12/`](physik-bos-12/) | Built by Pages on merge | `zam-academy:physik-bos-12` |
 | Grade 12 History, Politics and Society, Berufsoberschule ([curriculum audit](docs/gpug-bos-12-coverage.md)) | [gpug-bos-12/](gpug-bos-12/) | Built by Pages on merge | `zam-academy:gpug-bos-12` |
 | Grade 12 Physics, Fachoberschule (LehrplanPLUS Bavaria, Technik and ABU) | [`physik-fos-12/`](physik-fos-12/) | Built by Pages on merge | `zam-academy:physik-fos-12` |
+| Physik 13 Fachoberschule (LehrplanPLUS Bayern, gültig ab 2028/29, Technik (T); [coverage](docs/physik-fos-13-coverage.md)) | [`physik-fos-13/`](physik-fos-13/) | Built by Pages on merge | `zam-academy:physik-fos-13` |
 | Biologie 11 Fachoberschule (LehrplanPLUS Bayern, Ausbildungsrichtung ABU) | [`biologie-fos-11/`](biologie-fos-11/) | Built by Pages on merge | `zam-academy:biologie-fos-11` |
 | Biologie 12 Fachoberschule (LehrplanPLUS Bayern, ABU, GH and S) | [`biologie-fos-12/`](biologie-fos-12/) | Built by Pages on merge | `zam-academy:biologie-fos-12` |
 | Grade 12 Biology, Berufsoberschule (LehrplanPLUS Bavaria, ABU, GH and S) | [`biologie-bos-12/`](biologie-bos-12/) | Built by Pages on merge | `zam-academy:biologie-bos-12` |
@@ -341,6 +342,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Grade 12 BOS Physics, cd physik-bos-12 (dev server on :5395)
 # Grade 12 BOS History, Politics and Society, cd gpug-bos-12 (dev server on :5398)
 # Grade 12 Physics, Fachoberschule: cd physik-fos-12 (dev server on :5381)
+# Physik 13 Fachoberschule: cd physik-fos-13 (dev server on :5413)
 # Biologie 11 Fachoberschule: cd biologie-fos-11 (dev server on :5356)
 # Biologie 12 Fachoberschule: cd biologie-fos-12 (dev server on :5399)
 # Grade 12 Biology, Berufsoberschule: cd biologie-bos-12 (dev server on :5402)

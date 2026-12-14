@@ -1,0 +1,512 @@
+[
+  {
+    "id": "kp-kernaufbau",
+    "stages": { "T": "kp" },
+    "title": "Kernaufbau, starke Kernkraft und Bindungsenergie",
+    "period": "Ph13 LB 4 (T) · Kernphysik",
+    "intro": "Erkläre Stabilität und Energiegewinn bei Kernspaltung und Kernfusion mit der Bindungsenergie pro Nukleon.",
+    "paragraphs": [
+      "Ein Atomkern besteht aus Z Protonen und N Neutronen; beide heißen Nukleonen. Die Gesamtzahl der Nukleonen ist die Massenzahl A = Z + N. Kerne mit gleicher Protonenzahl, aber verschiedener Neutronenzahl heißen Isotope. Im Nuklidkarten-Diagramm trägt man Z gegen N auf: Stabile Kerne liegen in einem schmalen Band, das für schwere Kerne mehr Neutronen als Protonen enthält, weil die elektrische Abstoßung der Protonen mit der Kernladungszahl wächst.",
+      "Zusammengehalten werden die Nukleonen von der starken Kernkraft. Sie hat eine sehr kurze Reichweite von nur wenigen Femtometern, ist aber viel stärker als die elektrische Abstoßung. Dabei ist sie ladungsunabhängig: Proton-Proton-, Neutron-Neutron- und Proton-Neutron-Paare werden im gleichen Abstand gleich stark angezogen. Bei noch kleineren Abständen wirkt eine abstoßende Komponente; oberhalb von etwa 83 Protonen überwiegt die Coulomb-Abstoßung so stark, dass es keine stabilen Kerne mehr gibt.",
+      "Die Masse eines Kerns ist kleiner als die Summe der Massen seiner freien Protonen und Neutronen. Diese fehlende Masse heißt Massendefekt Δm. Nach der Äquivalenz von Masse und Energie entspricht sie der Bindungsenergie E_B = Δm c². Mit der atomaren Masseneinheit u gilt 1 u = 1,66054 · 10⁻²⁷ kg = 931,5 MeV/c². Die Bindungsenergie pro Nukleon E_B/A ist ein Maß für die Stabilität eines Kerns. Sie steigt bei leichten Kernen stark an, erreicht beim Eisen-56 mit etwa 8,8 MeV pro Nukleon ihr Maximum und sinkt bei schweren Kernen langsam ab.",
+      "Beispiel. Ein Helium-4-Kern besteht aus zwei Protonen und zwei Neutronen. Mit den Atom- und Neutronmassen ergibt sich Δm = 2 · 1,007825 u + 2 · 1,008665 u − 4,002603 u = 0,030377 u. Das entspricht E_B = 0,030377 · 931,5 MeV ≈ 28,30 MeV, also E_B/A ≈ 7,08 MeV pro Nukleon. Verschmelzen leichte Kerne zu Kernen näher am Eisenmaximum, wird Bindungsenergie frei (Kernfusion). Spaltet ein schwerer Kern in mittelschwere Bruchstücke, steigt ebenfalls die Bindungsenergie pro Nukleon und Energie wird frei (Kernspaltung)."
+    ],
+    "takeaway": "Die kurzreichweitige, ladungsunabhängige starke Kernkraft bindet die Nukleonen; die Bindungsenergie pro Nukleon ist ein Maß für Stabilität und treibt Fusion leichter sowie Spaltung schwerer Kerne an.",
+    "formulas": [
+      "A = Z + N (Massenzahl, Protonen- und Neutronenzahl)",
+      "Δm = Z m_p + N m_n − m_Kern (Massendefekt)",
+      "E_B = Δm c²",
+      "1 u = 1,66054 · 10⁻²⁷ kg = 931,5 MeV/c²",
+      "E_B/A = Bindungsenergie pro Nukleon"
+    ],
+    "sourceIds": ["lp-kp", "wiki-kernkraft", "wiki-kernspaltung", "wiki-kernfusion"],
+    "quiz": {
+      "question": "Warum setzen sowohl Kernfusion leichter Kerne als auch Kernspaltung schwerer Kerne Energie frei?",
+      "answer": "Weil beide Wege zu Kernen mit größerer Bindungsenergie pro Nukleon führen, die näher am Eisenmaximum liegen.",
+      "wrong": [
+        "Weil bei beiden Prozessen Masse aus dem Nichts entsteht.",
+        "Weil die starke Kernkraft bei schweren Kernen stärker wird als bei leichten."
+      ],
+      "explanation": "Beide Prozesse verschieben die Nukleonen in Richtung des Maximums der Bindungsenergie pro Nukleon; die Differenz der Bindungsenergien wird frei."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Kernspaltung oder Kernfusion?",
+      "instruction": "Ordne die Beschreibung dem passenden Kernprozess zu.",
+      "categories": ["Kernspaltung", "Kernfusion"],
+      "entries": [
+        {
+          "text": "Ein schwerer Kern zerfällt in mittelschwere Bruchstücke.",
+          "target": 0,
+          "feedback": "Dabei entstehen mittelschwere Kerne mit höherer Bindungsenergie pro Nukleon."
+        },
+        {
+          "text": "Leichte Kerne verschmelzen zu einem schwereren Kern.",
+          "target": 1,
+          "feedback": "Bei sehr hohen Temperaturen können leichte Kerne die Coulomb-Abstoßung überwinden."
+        },
+        {
+          "text": "läuft in der Sonne bei extrem hohen Temperaturen ab",
+          "target": 1,
+          "feedback": "Die Sonnenenergie stammt aus der Kernfusion von Wasserstoff zu Helium."
+        }
+      ],
+      "conclusion": "Fusion und Spaltung setzen Energie frei, weil sie Kerne näher an das Maximum der Bindungsenergie pro Nukleon bringen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell die Massenzahl auf 56 und auf 240 ein. Vergleiche die Bindungsenergie pro Nukleon und erkläre, warum Spaltung schwerer Kerne Energie liefert.",
+        "hints": [
+          "Lies die Werte für Eisen-56 und einen schweren Kern ab.",
+          "Mittelschwere Spaltprodukte liegen näher am Maximum um A = 56."
+        ],
+        "model": "Bei A = 56 zeigt das Modell das Maximum von etwa 8,8 MeV pro Nukleon, bei A = 240 nur noch etwa 7,6 MeV pro Nukleon. Spaltet ein schwerer Kern in zwei mittelschwere Bruchstücke, steigt die Bindungsenergie pro Nukleon um rund 1 bis 2 MeV; die Differenz mal der Zahl der Nukleonen wird als Energie frei.",
+        "criteria": [
+          "Werte bei A = 56 und A = 240 abgelesen",
+          "Maximum der Bindungsenergie pro Nukleon bei mittelschweren Kernen genannt",
+          "Energiegewinn bei der Spaltung mit dem Anstieg der Bindungsenergie erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Berechne für einen Kern mit 12 Protonen und 12 Neutronen den Massendefekt und die Bindungsenergie pro Nukleon in MeV. Verwende m_H = 1,007825 u, m_n = 1,008665 u und die Atommasse 23,985 u für Magnesium-24.",
+        "hints": [
+          "Berechne die Summe aus 12 Wasserstoffatom-Massen und 12 Neutronenmassen; die Elektronen sind in der Atommasse enthalten.",
+          "Δm = Summe der Bausteine − Atommasse; multipliziere mit 931,5 MeV/u."
+        ],
+        "model": "Die Summe der Bausteine ist 12 · 1,007825 u + 12 · 1,008665 u = 24,197880 u. Mit der Atommasse von 23,985 u folgt Δm ≈ 0,21288 u. Die Bindungsenergie beträgt E_B = 0,21288 · 931,5 MeV ≈ 198,3 MeV, pro Nukleon also 198,3/24 ≈ 8,26 MeV.",
+        "criteria": [
+          "Massendefekt ≈ 0,213 u berechnet",
+          "E_B ≈ 198 MeV mit 931,5 MeV/u bestimmt",
+          "E_B/A ≈ 8,26 MeV pro Nukleon berechnet"
+        ]
+      }
+    },
+    "model": "kp-kernaufbau",
+    "calculation": "kp-kernaufbau"
+  },
+  {
+    "id": "kp-radioaktivitaet",
+    "stages": { "T": "kp" },
+    "title": "Radioaktive Strahlung und Kernumwandlung",
+    "period": "Ph13 LB 4 (T) · Kernphysik",
+    "intro": "Ordne α-, β- und γ-Strahlung den Kernumwandlungen zu und erkläre ihren Ursprung im Kernpotenzial.",
+    "paragraphs": [
+      "Instabile Kerne wandeln sich spontan in andere Kerne um und senden dabei radioaktive Strahlung aus. Beim α-Zerfall hinterlässt ein schwerer Kern ein Helium-4-Kern ^4_2He, also zwei Protonen und zwei Neutronen; Massenzahl und Ladungszahl des Tochterkerns sinken um 4 beziehungsweise 2. Im Modell eines eindimensionalen endlich hohen Potenzialtopfs sitzt der Alpha-Kern bereits im Kern; seine Energie reicht nicht über die elektrische Coulomb-Barriere, er kann sie aber durch den Tunneleffekt mit einer gewissen Wahrscheinlichkeit durchdringen. Deshalb hängen die Halbwertszeiten von Alpha-Strahlern sehr stark von der Zerfallsenergie ab.",
+      "Beim β⁻-Zerfall wandelt sich ein Neutron in ein Proton um: n → p + e⁻ + ν̄ₑ. Der Kern verliert ein Neutron und gewinnt ein Proton; die Massenzahl A bleibt gleich, die Kernladungszahl Z steigt um 1. Das emittierte Elektron heißt Betastrahlung; zusätzlich entweicht ein Antineutrino. Beim β⁺-Zerfall wird ein Proton in ein Neutron umgewandelt: p → n + e⁺ + νₑ; die Kernladungszahl sinkt um 1. Das Positron ist das Antiteilchen des Elektrons. Bei beiden Prozessen wirkt die schwache Wechselwirkung; die Elektronen stammen nicht aus der Atomhülle. Ein angeregter Tochterkern gibt überschüssige Energie als γ-Quant ab, ohne A oder Z zu ändern.",
+      "Die Strahlungsarten lassen sich durch ihre Ladung, Masse und Wechselwirkung unterscheiden. α-Teilchen sind schwer, doppelt positiv geladen und ionisieren sehr stark; sie werden bereits von Papier oder Haut aufgehalten. β⁻-Teilchen sind leichte, einfach negative Elektronen und durchdringen einige Millimeter Aluminium; β⁺-Teilchen zerstrahlen nach kurzer Zeit mit Hüllenelektronen zu zwei γ-Quanten von je 511 keV. γ-Strahlung ist elektromagnetisch, ungeladen und wird erst von mehreren Zentimetern Blei deutlich geschwächt. Im elektrischen oder magnetischen Feld werden α- und β-Strahlung abgelenkt, γ-Strahlung nicht. Detektoren wie Zählrohr, Szintillationszähler, Nebelkammer oder Halbleiterspektrometer weisen die Strahlung nach und messen Energien.",
+      "Beispiel. Uran-238 zerfällt unter Emission eines Alpha-Teilchens zu Thorium-234: ^238_92U → ^234_90Th + ^4_2He. Kohlenstoff-14 zerfällt unter β⁻-Emission zu Stickstoff-14: ^14_6C → ^14_7N + e⁻ + ν̄ₑ. Ein angeregter Tochterkern, der nach einem Zerfall ein Gammaquant aussendet, ändert dabei weder Massenzahl noch Protonenzahl."
+    ],
+    "takeaway": "α-Zerfall ist das Tunneln eines Heliumkerns durch die Coulomb-Barriere; β-Umwandlungen ändern ein Nukleon in ein anderes, γ-Strahlung begleitet angeregte Tochterkerne.",
+    "formulas": [
+      "α-Zerfall: ^A_ZX → ^{A−4}_{Z−2}Y + ^4_2He",
+      "β⁻-Zerfall: n → p + e⁻ + ν̄ₑ; ^A_ZX → ^A_{Z+1}Y + e⁻ + ν̄ₑ",
+      "β⁺-Zerfall: p → n + e⁺ + νₑ; ^A_ZX → ^A_{Z−1}Y + e⁺ + νₑ",
+      "γ-Übergang: angeregter Kern → Grundzustand + γ (A und Z unverändert)",
+      "Nachweis: Ablenkung im Feld, Absorption, Zählrohr, Spektrometer"
+    ],
+    "sourceIds": ["lp-kp", "wiki-radioaktivitaet", "wiki-tunneleffekt"],
+    "quiz": {
+      "question": "Welche Strahlung wird in einem Magnetfeld nicht abgelenkt und durchdringt mehrere Zentimeter Blei?",
+      "answer": "Gammastrahlung, weil sie ungeladen ist und als energiereiches Photon erst von viel Material geschwächt wird.",
+      "wrong": [
+        "Alphastrahlung, weil sie aus schweren Kernen besteht.",
+        "Betastrahlung, weil Elektronen kein Magnetfeld spüren."
+      ],
+      "explanation": "Geladene Teilchen werden im Magnetfeld abgelenkt. Gammaquanten sind neutral und haben die größte Reichweite in Materie."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Geladen oder ungeladen?",
+      "instruction": "Ordne die Strahlungsart nach ihrer Ladung und Ablenkbarkeit im Feld zu.",
+      "categories": ["Geladen und im Feld ablenkbar", "Ungeladen und nicht im Feld ablenkbar"],
+      "entries": [
+        {
+          "text": "Alphastrahlung aus Heliumkernen",
+          "target": 0,
+          "feedback": "Ein Alpha-Teilchen trägt die Ladung +2e."
+        },
+        {
+          "text": "Gammastrahlung aus angeregten Kernen",
+          "target": 1,
+          "feedback": "Gammaquanten sind elektrisch neutral."
+        },
+        {
+          "text": "Betastrahlung aus schnellen Elektronen oder Positronen",
+          "target": 0,
+          "feedback": "Elektronen und Positronen tragen die Ladung −e beziehungsweise +e."
+        }
+      ],
+      "conclusion": "α- und β-Strahlung bestehen aus geladenen Teilchen und werden im Feld abgelenkt; γ-Strahlung ist neutrale elektromagnetische Strahlung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell nacheinander α-, β- und γ-Strahlung ein. Vergleiche die Schwächung nach 5 mm Absorber und die typischen Abschirmmaßnahmen und erkläre die Unterschiede mit Ladung und Masse.",
+        "hints": [
+          "Alpha-Teilchen sind groß, schwer und doppelt geladen; sie ionisieren sehr stark.",
+          "Gammaquanten wechselwirken nur über elektromagnetische Prozesse und werden deshalb erst in dicken Schichten geschwächt."
+        ],
+        "model": "Bei 5 mm zeigt das Modell für Alpha-Strahlung praktisch keine Intensität, für Beta-Strahlung eine deutliche Abschwächung und für Gamma-Strahlung noch einen hohen Anteil. Alpha-Teilchen verlieren ihre Energie auf kurzer Strecke durch starke Ionisation, Betateilchen durch mittlere Ionisation und Streuung, Gammaquanten durch seltene Fotoeffekte, Compton-Streuung und Paarbildung.",
+        "criteria": [
+          "Schwächung für alle drei Strahlungsarten verglichen",
+          "Unterschiede mit Ladung, Masse und Wechselwirkung erklärt",
+          "Typische Abschirmmaterialien passend zugeordnet"
+        ]
+      },
+      "2": {
+        "prompt": "Vervollständige die Zerfallsgleichungen: ^226_88Ra → ^222_86Rn + ? und ^32_15P → ^32_16S + ?. Bestimme jeweils die Strahlungsart und begründe, warum beim ersten Zerfall ein Tunneln durch die Coulomb-Barriere nötig ist.",
+        "hints": [
+          "Prüfe Massenzahl und Ladungszahl links und rechts.",
+          "Beim ersten Zerfall fehlt ein Helium-4-Kern; beim zweiten entsteht ein Elektron und ein Antineutrino."
+        ],
+        "model": "Beim Radium-Zerfall fehlt ^4_2He, also ein Alpha-Teilchen; 226 = 222 + 4 und 88 = 86 + 2. Das Alpha-Teilchen muss die elektrische Abstoßung des Tochterkerns überwinden; seine Energie liegt unter der Barrierehöhe, deshalb kann es den Kern nur durch den Tunneleffekt verlassen. Beim Phosphor-32 fehlt ein Elektron plus Antineutrino: ^32_15P → ^32_16S + e⁻ + ν̄ₑ, das ist ein β⁻-Zerfall mit Umwandlung eines Neutrons in ein Proton.",
+        "criteria": [
+          "α-Zerfall mit ^4_2He ergänzt",
+          "β⁻-Zerfall mit e⁻ und ν̄ₑ ergänzt",
+          "Tunneleffekt bei Alpha-Zerfall begründet"
+        ]
+      }
+    },
+    "model": "kp-radioaktivitaet"
+  },
+  {
+    "id": "kp-kernreaktionen",
+    "stages": { "T": "kp" },
+    "title": "Kernreaktionen und Energiebilanz",
+    "period": "Ph13 LB 4 (T) · Kernphysik",
+    "intro": "Stelle Kernreaktionsgleichungen auf und klassifiziere sie mit Massendefekt und Q-Wert.",
+    "paragraphs": [
+      "Bei jeder Kernreaktion bleiben die Massenzahl A und die Ladungszahl Z erhalten: Die Summe der Nukleonenzahlen auf beiden Seiten ist gleich, ebenso die Summe der Protonenzahlen. Auch Energie, Impuls und Drehimpuls sind erhalten. Man schreibt Kerne mit Massenzahl oben und Ladungszahl unten, etwa ^14_7N für Stickstoff-14, und ergänzt Projektile und Produkte. Elementarteilchen wie Neutronen, Protonen, Elektronen, Positronen und Photonen haben eigene Symbole.",
+      "Beispiele sind Kernreaktionen durch Beschuss: ^14_7N + ^4_2He → ^17_8O + ^1_1H, die induzierte Spaltung ^235_92U + ^1_0n → ^141_56Ba + ^92_36Kr + 3 ^1_0n oder die Fusion ^2_1H + ^3_1H → ^4_2He + ^1_0n. Bei allen Gleichungen prüfst du zuerst die Nukleonenzahl und die Protonenzahl. Stimmen beide Summen, ist die Reaktionsgleichung formal ausgeglichen.",
+      "Die freiwerdende oder benötigte Energie folgt aus der Massendifferenz zwischen Ausgangsteilchen und Produkten. Mit Δm = m_Anfang − m_Ende gilt Q = Δm c². Ist Q positiv, sind die Produkte leichter als die Ausgangsteilchen; die Reaktion ist exotherm und setzt Energie als kinetische Energie der Produkte oder als Strahlung frei. Ist Q negativ, müssen die Ausgangsteilchen mindestens die fehlende Energie mitbringen; die Reaktion ist endotherm. Für Rechnungen mit atomaren Massen nutzt du 1 u = 931,5 MeV/c². Die Elektronenmassen sind in atomaren Massen enthalten und kürzen sich, wenn die Ladungsbilanzen stimmen.",
+      "Beispiel. Bei der Fusion von Deuterium (2,014102 u) und Tritium (3,016049 u) entstehen Helium-4 (4,002603 u) und ein Neutron (1,008665 u). Die Masse der Ausgangsteilchen ist 5,030151 u, die der Produkte 5,011268 u. Die Massendifferenz beträgt 0,018883 u, also Q = 0,018883 · 931,5 MeV ≈ 17,6 MeV. Die Reaktion ist exotherm; wegen der Impulserhaltung trägt das leichte Neutron den größten Teil der kinetischen Energie davon."
+    ],
+    "takeaway": "Bei jeder Kernreaktion bleiben Massenzahl und Ladungszahl erhalten; die Massendifferenz mal c² ergibt den Q-Wert, positiv bei exothermen Reaktionen.",
+    "formulas": [
+      "Erhaltung: ΣA links = ΣA rechts, ΣZ links = ΣZ rechts",
+      "Q = (m_Anfang − m_Ende) c² = Δm c²",
+      "1 u = 931,5 MeV/c²",
+      "Q > 0: exotherm (Energie freigesetzt)",
+      "Q < 0: endotherm (Energie muss zugeführt werden)"
+    ],
+    "sourceIds": ["lp-kp", "wiki-kernreaktion"],
+    "quiz": {
+      "question": "Was bedeutet ein positiver Q-Wert einer Kernreaktion?",
+      "answer": "Die Produkte sind leichter als die Ausgangskerne; die Massendifferenz tritt als Energie auf.",
+      "wrong": [
+        "Die Reaktion benötigt zusätzliche Energie von außen.",
+        "Die Massenzahl der Produkte ist größer als die der Ausgangskerne."
+      ],
+      "explanation": "Q = (m_Anfang − m_Ende)c². Ein positiver Wert heißt Massenverlust und damit Energiefreisetzung."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Exotherm oder endotherm?",
+      "instruction": "Beurteile die Energiebilanz der Kernreaktion.",
+      "categories": ["Exotherm", "Endotherm"],
+      "entries": [
+        {
+          "text": "Die Masse der Produkte ist kleiner als die Masse der Ausgangsteilchen.",
+          "target": 0,
+          "feedback": "Die fehlende Masse wird nach E = mc² als Energie frei."
+        },
+        {
+          "text": "Q = 2,2 MeV",
+          "target": 0,
+          "feedback": "Ein positiver Q-Wert bedeutet Energiegewinn."
+        },
+        {
+          "text": "Die Reaktion kann nur ablaufen, wenn den Ausgangsteilchen Energie zugeführt wird.",
+          "target": 1,
+          "feedback": "Dann ist Q negativ und die Produkte sind schwerer als die Ausgangsteilchen."
+        }
+      ],
+      "conclusion": "Das Vorzeichen des Q-Werts entscheidet, ob eine Kernreaktion Energie liefert oder Energiezufuhr verlangt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell eine Massendifferenz von 0,020 u ein. Lies den Q-Wert ab und berechne ihn mit 1 u = 931,5 MeV/c². Erkläre, was ein negatives Vorzeichen von Δm bedeuten würde.",
+        "hints": [
+          "Multipliziere die Massendifferenz mit 931,5 MeV/u.",
+          "Δm ist hier als m_Anfang − m_Ende definiert."
+        ],
+        "model": "Bei Δm = 0,020 u zeigt das Modell Q ≈ 18,63 MeV. Die Rechnung 0,020 · 931,5 MeV = 18,63 MeV bestätigt den Wert; die Reaktion ist exotherm. Ein negatives Δm würde bedeuten, dass die Produkte schwerer sind als die Ausgangsteilchen; dann wäre Q negativ und die Reaktion endotherm.",
+        "criteria": [
+          "Q ≈ 18,6 MeV abgelesen und berechnet",
+          "Vorzeichen von Δm mit exotherm verknüpft",
+          "Endothermer Fall bei negativem Δm erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Ergänze das fehlende Teilchen und berechne den Q-Wert in MeV: ^14_7N + ^4_2He → ^17_8O + ?. Verwende m(^14N) = 14,003074 u, m(^4He) = 4,002603 u, m(^17O) = 16,999132 u und m(^1H) = 1,007825 u.",
+        "hints": [
+          "Massenzahlen: 14 + 4 = 18, rechts sind es 17 + ?; Ladungszahlen: 7 + 2 = 9, rechts 8 + ?.",
+          "Das fehlende Teilchen hat A = 1 und Z = 1, also ein Proton beziehungsweise Wasserstoffatom."
+        ],
+        "model": "Das fehlende Teilchen ist ^1_1H. Die Masse links beträgt 14,003074 + 4,002603 = 18,005677 u, rechts 16,999132 + 1,007825 = 18,006957 u. Die Produkte sind um 0,001280 u schwerer; Q = −0,001280 · 931,5 MeV ≈ −1,19 MeV. Die Reaktion ist endotherm und benötigt mindestens diese Energie.",
+        "criteria": [
+          "Fehlendes ^1_1H über A- und Z-Erhaltung bestimmt",
+          "Massen beider Seiten korrekt addiert",
+          "Q ≈ −1,19 MeV berechnet und als endotherm eingeordnet"
+        ]
+      }
+    },
+    "model": "kp-kernreaktionen",
+    "calculation": "kp-kernreaktionen"
+  },
+  {
+    "id": "kp-zerfallsspektren",
+    "stages": { "T": "kp" },
+    "title": "Energiespektren bei α- und β-Zerfall",
+    "period": "Ph13 LB 4 (T) · Kernphysik",
+    "intro": "Erkläre kontinuierliche Betaspektren, scharfe Alphalinien und die Gamma-Strahlung angeregter Tochterkerne.",
+    "paragraphs": [
+      "Beim α-Zerfall zerfällt ein ruhender Kern in einen Tochterkern und ein Alpha-Teilchen. Weil nur zwei Körper entstehen, sind Energie und Impuls des Alpha-Teilchens durch die Zerfallsenergie Q eindeutig festgelegt. Das Alphaspektrum besteht deshalb aus scharfen Linien. Der Impuls lässt sich nur mit entgegengesetzten Impulsen von Tochterkern und Alpha-Teilchen null halten; der leichte Alpha-Kern trägt den größten Teil der Energie, der schwere Tochterkern nur einen kleinen Rückstoßanteil.",
+      "Kann der Tochterkern in verschiedenen angeregten Zuständen entstehen, treten mehrere Alpha-Gruppen mit etwas verschiedenen Energien auf. Die Differenzen entsprechen den Abständen der Kernniveaus. Ein angeregter Tochterkern geht meist sehr schnell unter Aussendung eines oder mehrerer γ-Quanten in den Grundzustand über. Diese γ-Linien sind diskret, weil auch die Energieniveaus gebundener Kernzustände diskret sind.",
+      "Beim β-Zerfall entstehen dagegen drei Teilchen: Tochterkern, Elektron oder Positron und ein Neutrino beziehungsweise Antineutrino. Energie und Impuls verteilen sich auf drei Partner, und das Neutrino kann einen beliebigen Anteil der verfügbaren Energie übernehmen. Deshalb ist das Energiespektrum der Betateilchen kontinuierlich von null bis zu einer maximalen Energie E_max. Das Fehlen der fehlenden Energie in frühen Messungen war ein wichtiges Argument für die Existenz des Neutrinos. Ein angeregter Tochterkern kann auch beim β-Zerfall anschließend γ-Strahlung aussenden.",
+      "Beispiel. Kobalt-60 zerfällt durch β⁻-Zerfall; die Betaelektronen haben ein kontinuierliches Spektrum mit einer Maximalenergie von etwa 0,32 MeV. Der Tochterkern Nickel-60 entsteht überwiegend angeregt und sendet nacheinander zwei γ-Quanten mit etwa 1,17 MeV und 1,33 MeV aus. Ihre Summe von 2,50 MeV entspricht dem Energieabstand zum Grundzustand. Am-241 zeigt dagegen eine scharfe Alpha-Linie bei etwa 5,49 MeV."
+    ],
+    "takeaway": "Alphaspektren sind diskret, weil zwei Körper den Q-Wert teilen; Betaspektren sind kontinuierlich, weil das Antineutrino einen variablen Teil trägt; Gammalinien zeigen diskrete Kernniveaus.",
+    "formulas": [
+      "α-Zerfall: Q = E_α + E_Rückstoß, E_α/E_R = m_R/m_α",
+      "β⁻: Q = (m_Atom,Anfang − m_Atom,Ende) c²",
+      "β⁺: Q = (m_Atom,Anfang − m_Atom,Ende − 2 m_e) c²",
+      "β-Spektrum: E_e + E_ν̄ = Q (kontinuierlich, E_e von 0 bis E_max)",
+      "γ-Linie: E_γ = E_oben − E_unten = h f (diskret)"
+    ],
+    "sourceIds": ["lp-kp", "wiki-radioaktivitaet"],
+    "quiz": {
+      "question": "Warum ist das Energiespektrum der Betaelektronen kontinuierlich, das der Alphateilchen aber diskret?",
+      "answer": "Beim Betazerfall teilen sich drei Teilchen die Energie; das Antineutrino trägt einen variablen Anteil. Beim Alphazerfall gibt es nur Tochterkern und Alphateilchen.",
+      "wrong": [
+        "Weil die Alphateilchen aus dem Tunneln stammen und deshalb nur bestimmte Energien haben; Betateilchen werden kontinuierlich beschleunigt.",
+        "Weil Betateilchen eine kontinuierliche Masse besitzen."
+      ],
+      "explanation": "Bei zwei Endkörpern sind Energien und Impulse eindeutig festgelegt. Bei drei Endkörpern bleibt ein kontinuierlicher Freiheitsgrad, den das Neutrino ausfüllt."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Diskret oder kontinuierlich?",
+      "instruction": "Ordne das Spektrum der passenden Form zu.",
+      "categories": ["Diskretes Spektrum", "Kontinuierliches Spektrum"],
+      "entries": [
+        {
+          "text": "Alphateilchen aus Americium-241",
+          "target": 0,
+          "feedback": "Der Zweikörperzerfall liefert scharfe Alphalinien."
+        },
+        {
+          "text": "Betaelektronen aus Kobalt-60",
+          "target": 1,
+          "feedback": "Das Antineutrino teilt die Energie, deshalb ist das Spektrum stetig."
+        },
+        {
+          "text": "Gammaphotonen beim Übergang eines angeregten Tochterkerns in den Grundzustand",
+          "target": 0,
+          "feedback": "Die Differenz diskreter Kernniveaus ergibt eine scharfe Gammalinie."
+        }
+      ],
+      "conclusion": "Zweikörper- und γ-Übergänge liefern diskrete Linien; der Dreikörper-Betazerfall liefert ein kontinuierliches Spektrum."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell das Alpha-, Beta- und Gamma-Spektrum ein. Beschreibe für jedes Spektrum die Form und lies die maximale Energie beziehungsweise die Linienenergien ab.",
+        "hints": [
+          "Achte darauf, ob die Kurve eine breite Verteilung oder scharfe Spitzen zeigt.",
+          "Die Alpha-Linie von Am-241 liegt bei etwa 5,49 MeV, die Gamma-Linien von Co-60 bei 1,17 und 1,33 MeV."
+        ],
+        "model": "Das Alphaspektrum zeigt eine scharfe Linie bei etwa 5,49 MeV. Das Betaspektrum ist eine breite Verteilung von null bis etwa 0,32 MeV. Das Gammaspektrum zeigt zwei getrennte scharfe Linien bei etwa 1,17 MeV und 1,33 MeV. Die Formen folgen aus der Zahl der Endteilchen und der Diskretion der Kernniveaus.",
+        "criteria": [
+          "Alle drei Spektren in der Form beschrieben",
+          "Energien abgelesen und zugeordnet",
+          "Zusammenhang mit Zwei- oder Drei-Teilchen-Endzustand hergestellt"
+        ]
+      },
+      "2": {
+        "prompt": "Ein angeregter Tochterkern hat oberhalb des Grundzustands die Niveaus bei 0,66 MeV und bei 2,50 MeV. Er fällt vom 2,50-MeV-Niveau über das 0,66-MeV-Niveau in den Grundzustand. Berechne die Energien und Wellenlängen der beiden Gammaquanten in pm.",
+        "hints": [
+          "Der erste Übergang hat die Energie 2,50 MeV − 0,66 MeV, der zweite 0,66 MeV.",
+          "Nutze λ = hc/E mit hc = 1,23984 MeV·pm."
+        ],
+        "model": "Der erste Übergang setzt 2,50 − 0,66 = 1,84 MeV frei, der zweite 0,66 MeV. Mit hc = 1,23984 MeV·pm folgt λ₁ = 1,23984/1,84 pm ≈ 0,674 pm und λ₂ = 1,23984/0,66 pm ≈ 1,88 pm. Beide Werte liegen im Gammabereich.",
+        "criteria": [
+          "Übergangsenergien 1,84 MeV und 0,66 MeV berechnet",
+          "Wellenlängen 0,674 pm und 1,88 pm bestimmt",
+          "Gamma-Bereich eingeordnet"
+        ]
+      }
+    },
+    "model": "kp-zerfallsspektren",
+    "calculation": "kp-zerfallsspektren"
+  },
+  {
+    "id": "kp-zerfallsgesetz",
+    "stages": { "T": "kp" },
+    "title": "Abklingkurven und Halbwertszeit",
+    "period": "Ph13 LB 4 (T) · Kernphysik",
+    "intro": "Werte Messreihen eines radioaktiven Zerfalls aus und bestimme Halbwertszeit und Aktivität.",
+    "paragraphs": [
+      "Radioaktiver Zerfall ist ein statistischer Vorgang. Für jedes einzelne Nuklid lässt sich nicht vorhersagen, wann es zerfällt; für eine große Zahl von Kernen ist die Zahl der Zerfälle pro Zeit aber proportional zur noch vorhandenen Kernzahl. Mit der Zerfallskonstanten λ gilt N(t) = N₀ e^{−λt}. Die Aktivität A ist die Zahl der Zerfälle pro Sekunde: A(t) = λ N(t) = A₀ e^{−λt}. Ihre Einheit ist Becquerel (1 Bq = 1 Zerfall pro Sekunde).",
+      "Die Halbwertszeit T₁/₂ ist die Zeit, in der sich die Zahl der Kerne und die Aktivität halbieren. Aus e^{−λT₁/₂} = ½ folgt T₁/₂ = ln 2/λ. Nach n Halbwertszeiten sind noch N₀/2ⁿ Kerne vorhanden. Trägt man die Aktivität halblogarithmisch gegen die Zeit auf, ergibt sich eine Gerade mit der Steigung −λ. In Messreihen ziehst du zuerst die Nulllinie des Detektors (Untergrund) ab und mittelst über mehrere Zeitintervalle, bevor du λ oder T₁/₂ bestimmst.",
+      "Die Halbwertszeit ist eine Eigenschaft des jeweiligen Nuklids und hängt nicht von Temperatur, Druck oder chemischer Bindung ab, weil der Zerfall im Kern stattfindet. Sie reicht von Sekundenbruchteilen bis zu Milliarden Jahren. Deshalb lassen sich langlebige Nuklide zur Altersbestimmung nutzen, etwa Kohlenstoff-14 mit T₁/₂ ≈ 5730 Jahren, während kurzlebige Nuklide wie Technetium-99m mit T₁/₂ ≈ 6 Stunden in der Medizin verwendet werden. Die exponentielle Abnahme gilt nur für die Kernzahl; die Messung hängt zusätzlich von Geometrie und Nachweiseffizienz ab.",
+      "Beispiel. Eine Probe hat die Halbwertszeit 8,0 Tage und anfangs eine Aktivität von 1200 Bq. Nach 24 Tagen sind drei Halbwertszeiten vergangen; die Aktivität beträgt dann 1200 Bq/2³ = 150 Bq. Die Zerfallskonstante ist λ = ln 2/(8,0 · 86400 s) ≈ 1,00 · 10⁻⁶ s⁻¹, die anfängliche Kernzahl N₀ = A₀/λ ≈ 1,2 · 10⁹."
+    ],
+    "takeaway": "Radioaktiver Zerfall folgt N(t) = N₀ e^{−λt}; nach jeder Halbwertszeit T₁/₂ = ln 2/λ halbieren sich Kernzahl und Aktivität.",
+    "formulas": [
+      "N(t) = N₀ e^{−λ t}",
+      "A(t) = λ N(t) = A₀ e^{−λ t}",
+      "T₁/₂ = ln 2/λ",
+      "N nach n Halbwertszeiten: N₀/2ⁿ",
+      "1 Bq = 1 Zerfall pro Sekunde"
+    ],
+    "sourceIds": ["lp-kp", "wiki-halbwertszeit", "wiki-radioaktivitaet"],
+    "quiz": {
+      "question": "Eine Probe hat die Halbwertszeit 10 Tage. Welcher Anteil der ursprünglichen Aktivität ist nach 30 Tagen noch vorhanden?",
+      "answer": "Ein Achtel, weil 30 Tage drei Halbwertszeiten sind.",
+      "wrong": [
+        "Ein Drittel, weil 30 durch 10 geteilt wird.",
+        "Die Hälfte, weil die Halbwertszeit konstant ist."
+      ],
+      "explanation": "Nach jeder Halbwertszeit halbiert sich die Aktivität: ½ · ½ · ½ = 1/8."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Halbwertszeit oder Aktivität?",
+      "instruction": "Ordne die Aussage der passenden Größe zu.",
+      "categories": ["Halbwertszeit", "Aktivität"],
+      "entries": [
+        {
+          "text": "Zeit, nach der die Hälfte der Kerne zerfallen ist",
+          "target": 0,
+          "feedback": "Das ist die Definition der Halbwertszeit."
+        },
+        {
+          "text": "gemessen in Becquerel, ein Zerfall pro Sekunde",
+          "target": 1,
+          "feedback": "Die Aktivität zählt die Zerfälle pro Zeit."
+        },
+        {
+          "text": "nach drei solchen Zeiträumen auf ein Achtel gesunken",
+          "target": 0,
+          "feedback": "Gemeint ist die Halbierung der Aktivität nach jeweils einer Halbwertszeit."
+        }
+      ],
+      "conclusion": "Die Halbwertszeit beschreibt die Zeitachse des Zerfalls, die Aktivität die augenblickliche Zerfallsrate."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell die Zeit auf 8 Tage und 24 Tage ein. Lies die relative Aktivität ab und prüfe beide Werte mit A/A₀ = (1/2)^{t/T} für T = 8 Tage.",
+        "hints": [
+          "8 Tage sind eine Halbwertszeit, 24 Tage sind drei Halbwertszeiten.",
+          "Berechne (1/2)¹ und (1/2)³."
+        ],
+        "model": "Bei 8 Tagen zeigt das Modell die relative Aktivität 0,50, bei 24 Tagen 0,125. Die Rechnung ergibt (1/2)¹ = 0,50 und (1/2)³ = 0,125. Bei einer Anfangsaktivität von 1200 Bq wären das 600 Bq beziehungsweise 150 Bq.",
+        "criteria": [
+          "Relative Aktivität bei 8 und 24 Tagen abgelesen",
+          "Werte mit Potenzen von ½ geprüft",
+          "Bezug zu einer Beispielaktivität hergestellt"
+        ]
+      },
+      "2": {
+        "prompt": "Bei einer Messreihe sinkt die um den Untergrund korrigierte Aktivität in 18 Tagen von 800 Bq auf 100 Bq. Bestimme die Halbwertszeit und die Zerfallskonstante in 10⁻⁶ s⁻¹.",
+        "hints": [
+          "800/100 = 8 = 2³, also sind drei Halbwertszeiten vergangen.",
+          "λ = ln 2/T mit T in Sekunden."
+        ],
+        "model": "Der Faktor 8 entspricht drei Halbwertszeiten. Also ist 3 T₁/₂ = 18 Tage und T₁/₂ = 6 Tage. In Sekunden sind 6 Tage = 6 · 86400 s = 518 400 s. Damit ist λ = 0,6931/518 400 s ≈ 1,34 · 10⁻⁶ s⁻¹.",
+        "criteria": [
+          "Faktor 8 als drei Halbwertszeiten erkannt",
+          "T₁/₂ = 6 Tage bestimmt",
+          "λ ≈ 1,34 · 10⁻⁶ s⁻¹ berechnet"
+        ]
+      }
+    },
+    "model": "kp-zerfallsgesetz",
+    "calculation": "kp-zerfallsgesetz"
+  },
+  {
+    "id": "kp-abschirmung",
+    "stages": { "T": "kp" },
+    "title": "Abschirmung und Halbwertsdicke",
+    "period": "Ph13 LB 4 (T) · Kernphysik",
+    "intro": "Werte Abschirmkurven aus und bestimme Halbwertsdicke und Wechselwirkungen der Strahlung mit Materie.",
+    "paragraphs": [
+      "Dringt Strahlung in Materie ein, verliert sie an Intensität. Geladene Teilchen wie α- und β-Strahlung ionisieren und regen Atome entlang ihrer Bahn an; sie verlieren ihre Energie dadurch nahezu kontinuierlich und haben eine endliche Reichweite. Photonen werden aus einem schmalen Bündel durch drei Prozesse entfernt: Beim Fotoeffekt absorbiert ein gebundenes Elektron das Photon vollständig; bei der Compton-Streuung gibt das Photon einen Teil seiner Energie an ein Elektron ab und wird abgelenkt; bei der Paarbildung ab 1,022 MeV entstehen in der Nähe eines Kerns Elektron und Positron. Bremsstrahlung kann als Sekundärstrahlung entstehen, wenn schnelle Elektronen abgebremst werden.",
+      "Für ein schmales Bündel von Röntgen- oder Gammastrahlung nimmt die Intensität mit der Absorberdicke x exponentiell ab: I(x) = I₀ e^{−μx}. Der Absorptionskoeffizient μ hängt von Material und Photonenenergie ab. Die Halbwertsdicke d₁/₂ ist die Dicke, bei der die Intensität auf die Hälfte sinkt: d₁/₂ = ln 2/μ. Nach n Halbwertsdicken ist I = I₀/2ⁿ. Bei Messreihen ziehst du den Untergrund ab und trägst I halblogarithmisch gegen x auf; die Steigung der Geraden liefert −μ. Für geladene Teilchen beschreibt man die Reichweite oft besser durch eine maximale Eindringtiefe als durch eine Halbwertsdicke.",
+      "Für den Strahlenschutz gilt: Alpha-Strahlung wird schon von Papier oder der Haut aufgehalten, ist aber beim Einatmen oder Verschlucken gefährlich. Betastrahlung lässt sich mit einigen Millimetern Aluminium oder Kunststoff abschirmen; hoch-Z-Material erzeugt dabei mehr Bremsstrahlung, deshalb kombiniert man Kunststoff mit einer dünnen Bleischicht. Gammastrahlung braucht dicke Schichten aus Blei oder Beton. Neben der Abschirmung senken ein großer Abstand und eine kurze Aufenthaltszeit die Dosis.",
+      "Beispiel. Ein Gammabündel wird in 4,0 mm Aluminium auf die Hälfte geschwächt. Dann ist d₁/₂ = 4,0 mm und μ = ln 2/4,0 mm ≈ 0,173 mm⁻¹. Nach 12 mm, also drei Halbwertsdicken, sind nur noch I₀/8 ≈ 12,5 % der Intensität vorhanden. Nach 6 mm wären es I₀/2^{1,5} ≈ 35 %."
+    ],
+    "takeaway": "In einem schmalen Bündel sinkt die Intensität mit der Dicke exponentiell: I = I₀ e^{−μx}; nach jeder Halbwertsdicke d₁/₂ = ln 2/μ halbiert sie sich.",
+    "formulas": [
+      "I(x) = I₀ e^{−μ x}",
+      "μ = ln 2/d₁/₂",
+      "d₁/₂ = ln 2/μ (Halbwertsdicke)",
+      "nach n Halbwertsdicken: I = I₀/2ⁿ",
+      "Wechselwirkung: Fotoeffekt, Compton-Streuung, Paarbildung; Ionisation, Bremsstrahlung"
+    ],
+    "sourceIds": ["lp-kp", "wiki-abschirmung", "wiki-halbwertszeit"],
+    "quiz": {
+      "question": "Was geschieht mit der Halbwertsdicke eines Absorbers, wenn du eine höhere Gammastrahlungsenergie verwendest?",
+      "answer": "Sie wird meist größer, weil hochenergetische Photonen schwerer absorbiert werden.",
+      "wrong": [
+        "Sie wird immer kleiner, weil höhere Energie stärker wechselwirkt.",
+        "Sie bleibt für alle Materialien und Energien exakt gleich."
+      ],
+      "explanation": "Mit steigender Photonenenergie sinken die Wirkungsquerschnitte für Fotoeffekt und Compton-Streuung; die Strahlung dringt tiefer ein."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Photonenwechselwirkung zuordnen",
+      "instruction": "Ordne die Beschreibung der passenden Wechselwirkung zu.",
+      "categories": ["Fotoeffekt oder Compton-Streuung", "Paarbildung"],
+      "entries": [
+        {
+          "text": "Ein Photon schlägt ein Elektron aus der Atomhülle heraus und verschwindet dabei.",
+          "target": 0,
+          "feedback": "Das ist der Fotoeffekt; die Photonenenergie wird vollständig auf das Elektron übertragen."
+        },
+        {
+          "text": "Ein Photon streut an einem Elektron und verliert dabei einen Teil seiner Energie.",
+          "target": 0,
+          "feedback": "Bei der Compton-Streuung bleibt das Photon erhalten, wird aber längerwellig."
+        },
+        {
+          "text": "Ein Photon mit mehr als 1,022 MeV erzeugt nahe einem Kern ein Elektron-Positron-Paar.",
+          "target": 1,
+          "feedback": "Die Ruheenergie des Paares muss aus der Photonenenergie aufgebracht werden."
+        }
+      ],
+      "conclusion": "Fotoeffekt und Compton-Streuung entfernen Photonen aus dem Bündel; oberhalb von 1,022 MeV kommt die Paarbildung hinzu."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell die Absorberdicke auf 4 mm und 12 mm ein. Lies die relative Intensität ab und prüfe die Werte mit d₁/₂ = 4 mm sowie I/I₀ = 2^{−x/d₁/₂}.",
+        "hints": [
+          "4 mm ist eine Halbwertsdicke, 12 mm sind drei Halbwertsdicken.",
+          "Berechne 2^{−1} und 2^{−3}."
+        ],
+        "model": "Bei 4 mm zeigt das Modell die relative Intensität 0,50, bei 12 mm 0,125. Die Rechnung bestätigt 2^{−1} = 0,50 und 2^{−3} = 0,125. Bei einer Anfangsintensität von 800 Impulsen pro Minute blieben 400 beziehungsweise 100 Impulse pro Minute übrig.",
+        "criteria": [
+          "Relative Intensitäten bei 4 und 12 mm abgelesen",
+          "Werte mit der Halbwertsdicke geprüft",
+          "Beispiel mit Anfangsintensität ergänzt"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Messreihe mit Bleiplatten zeigt bei 0 mm 640 Impulse pro Minute, bei 6 mm 160 Impulse pro Minute und bei 12 mm 40 Impulse pro Minute (Untergrund bereits abgezogen). Bestimme die Halbwertsdicke und den Absorptionskoeffizienten μ in cm⁻¹.",
+        "hints": [
+          "Vergleiche 640 mit 160: Der Faktor 4 entspricht zwei Halbwertsdicken.",
+          "In 6 mm stecken also zwei Halbwertsdicken; daraus folgt d₁/₂ = 3 mm.",
+          "Rechne d₁/₂ in cm um und berechne μ = ln 2/d₁/₂."
+        ],
+        "model": "Zwischen 0 mm und 6 mm sinkt die Intensität auf ein Viertel, also um zwei Halbwertsdicken. Damit ist d₁/₂ = 6 mm/2 = 3 mm = 0,30 cm. Der Absorptionskoeffizient beträgt μ = ln 2/0,30 cm ≈ 2,31 cm⁻¹. Die Messung bei 12 mm passt dazu: Nach vier Halbwertsdicken bleibt 640/16 = 40.",
+        "criteria": [
+          "Faktor 4 als zwei Halbwertsdicken erkannt",
+          "d₁/₂ = 3 mm bestimmt",
+          "μ ≈ 2,31 cm⁻¹ berechnet und Messwert bei 12 mm geprüft"
+        ]
+      }
+    },
+    "model": "kp-abschirmung",
+    "calculation": "kp-abschirmung"
+  }
+]

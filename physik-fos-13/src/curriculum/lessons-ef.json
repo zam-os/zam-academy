@@ -1,0 +1,505 @@
+[
+  {
+    "id": "ef-beschleunigen",
+    "stages": { "T": "ef" },
+    "title": "Geladene Teilchen im elektrischen Feld",
+    "period": "Ph13 LB 1 (T) · Geladene mikroskopische Teilchen in elektrischen und magnetischen Feldern",
+    "intro": "Beschleunige ein Elektron oder Proton im Plattenkondensator und vergleiche die erreichte Geschwindigkeit.",
+    "paragraphs": [
+      "Zwischen zwei großen Platten herrscht nahezu ein homogenes elektrisches Feld. Seine Stärke ist der Betrag E = U/d. Auf eine Ladung q wirkt die konstante Kraft F = qE = qU/d. Zeigt die Anfangsgeschwindigkeit senkrecht zu den Platten, bewegt sich das Teilchen geradlinig und wird gleichmäßig beschleunigt.",
+      "Auf dem Weg durch die Spannung U verrichtet das Feld die Arbeit W = qU. Startet das Teilchen aus der Ruhe, wird diese Arbeit vollständig in kinetische Energie umgesetzt: qU = mv²/2. Für ein Elektron ist q die Elementarladung e; die Energie e · 1 V heißt ein Elektronvolt (1 eV).",
+      "Die Endgeschwindigkeit hängt bei gleicher Spannung von der Masse ab, weil v = √(2qU/m). Ein Proton ist rund 1836-mal so schwer wie ein Elektron und erreicht deshalb bei gleicher Spannung eine viel kleinere Geschwindigkeit. Die Kraftrichtung hängt dagegen nur vom Vorzeichen der Ladung und der Feldrichtung ab.",
+      "Beispiel. Ein Elektron durchläuft aus der Ruhe eine Spannung von 200 V. Dann ist seine kinetische Energie 200 eV = 3,2 · 10⁻¹⁷ J, und mit seiner Masse 9,11 · 10⁻³¹ kg folgt v = √(2 · 1,602 · 10⁻¹⁹ C · 200 V / 9,11 · 10⁻³¹ kg) ≈ 8,39 · 10⁶ m/s."
+    ],
+    "takeaway": "Im Feld der Spannung U gewinnt ein geladenes Teilchen die Energie qU; seine Geschwindigkeit hängt zusätzlich von der Masse ab.",
+    "formulas": [
+      "E = U/d (homogenes Plattenfeld)",
+      "F = qE = qU/d",
+      "qU = m v²/2 (Start aus der Ruhe)",
+      "v = √(2qU/m)",
+      "1 eV = 1,602 · 10⁻¹⁹ J"
+    ],
+    "sourceIds": ["lp-ef", "wiki-beschleuniger"],
+    "quiz": {
+      "question": "Ein Elektron wird aus der Ruhe durch die doppelte Spannung beschleunigt. Wie ändert sich seine Endgeschwindigkeit?",
+      "answer": "Sie wächst auf das √2-Fache.",
+      "wrong": [
+        "Sie verdoppelt sich.",
+        "Sie bleibt gleich, weil die Ladung gleich bleibt."
+      ],
+      "explanation": "Die kinetische Energie verdoppelt sich; weil v proportional zu √U ist, steigt die Geschwindigkeit nur um den Faktor √2."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Elektron oder Proton?",
+      "instruction": "Ordne die Aussagen zum Beschleunigen im selben Plattenfeld zu.",
+      "categories": ["Elektron", "Proton"],
+      "entries": [
+        {
+          "text": "wird zur positiven Platte hin beschleunigt",
+          "target": 0,
+          "feedback": "Das Elektron ist negativ geladen und wird von der positiven Platte angezogen."
+        },
+        {
+          "text": "trägt eine positive Ladung",
+          "target": 1,
+          "feedback": "Ein Proton besteht aus zwei Up- und einem Down-Quark und ist positiv geladen."
+        },
+        {
+          "text": "hat bei gleicher Spannung die kleinere Endgeschwindigkeit",
+          "target": 1,
+          "feedback": "Wegen der größeren Masse ist v = √(2qU/m) beim Proton viel kleiner."
+        }
+      ],
+      "conclusion": "Die Energie qU ist bei Elektron und Proton gleich groß, die Geschwindigkeit unterscheidet sich wegen der Masse."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell die Spannung auf 200 V. Lies die Geschwindigkeit des Elektrons ab und prüfe mit qU = mv²/2, ob der Modellwert dazu passt.",
+        "hints": [
+          "Rechne 200 eV in Joule um oder setze die Zahlen direkt in v = √(2qU/m) ein.",
+          "Achte darauf, dass im Nenner die Elektronenmasse 9,11 · 10⁻³¹ kg steht."
+        ],
+        "model": "Das Modell zeigt für 200 V etwa 8,39 · 10⁶ m/s. Mit q = 1,602 · 10⁻¹⁹ C, U = 200 V und m = 9,11 · 10⁻³¹ kg ergibt √(2qU/m) denselben Wert. Die Energie beträgt 200 eV, also rund 3,2 · 10⁻¹⁷ J.",
+        "criteria": [
+          "Modellwert bei 200 V abgelesen",
+          "Rechnung mit qU = mv²/2 nachvollzogen",
+          "Energie in eV und Joule richtig verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Proton und ein Elektron starten gemeinsam aus der Ruhe zwischen denselben Platten mit 300 V Spannung. Vergleiche ihre kinetischen Energien und ihre Geschwindigkeiten und begründe den Unterschied.",
+        "hints": [
+          "Beide haben denselben Ladungsbetrag e.",
+          "Vergleiche die Massen: Ein Proton ist etwa 1836-mal schwerer."
+        ],
+        "model": "Beide erhalten dieselbe Energie von 300 eV. Weil das Proton rund 1836-mal schwerer ist, ist seine Geschwindigkeit nur etwa √1836 ≈ 43-mal so groß wie die des Elektrons, also deutlich kleiner. Das Elektron erreicht mit 300 V etwa 1,03 · 10⁷ m/s, das Proton etwa 2,4 · 10⁵ m/s.",
+        "criteria": [
+          "Gleiche kinetische Energie von 300 eV genannt",
+          "Geschwindigkeitsunterschied mit der Masse begründet",
+          "Verhältnis oder Zahlenwerte plausibel angegeben"
+        ]
+      }
+    },
+    "model": "ef-beschleunigen",
+    "calculation": "ef-beschleunigen"
+  },
+  {
+    "id": "ef-lorentz",
+    "stages": { "T": "ef" },
+    "title": "Lorentzkraft und Kreisbahn",
+    "period": "Ph13 LB 1 (T) · Geladene mikroskopische Teilchen in elektrischen und magnetischen Feldern",
+    "intro": "Leite aus der Leiterkraft die Kraft auf ein bewegtes Teilchen ab und beschreibe seine Kreisbahn.",
+    "paragraphs": [
+      "Fließt in einem geraden Leiter der Länge ℓ der Strom I senkrecht zu einem Magnetfeld B, wirkt auf den Leiter die Kraft F = IℓB. Im Leiter bewegen sich Ladungsträger mit der Geschwindigkeit v. Ersetzt man I durch die Zahl der Ladungen, die pro Sekunde einen Querschnitt passieren, folgt für eine einzelne Ladung q die Lorentzkraft F_L = qvB, wenn v senkrecht zu B steht.",
+      "Die Lorentzkraft steht senkrecht auf der Geschwindigkeit und auf dem Magnetfeld. Bei einer positiven Ladung findest du ihre Richtung mit der Drei-Finger-Regel der rechten Hand: Daumen in Richtung v, Zeigefinger in Richtung B, Mittelfinger in Richtung der Kraft. Bei negativen Ladungen zeigt die Kraft entgegengesetzt. Steht v parallel zu B, ist die Kraft null.",
+      "Im Fadenstrahlrohr wird der Elektronenstrahl in einem homogenen Magnetfeld sichtbar zu einem Kreis gekrümmt; aus Radius, Beschleunigungsspannung und Flussdichte lässt sich die spezifische Ladung e/m bestimmen. Weil die Lorentzkraft immer senkrecht zur Geschwindigkeit wirkt, verrichtet sie keine Arbeit und ändert den Betrag der Geschwindigkeit nicht. Sie lenkt das Teilchen aber ab und macht die Bahn kreisförmig. Die Lorentzkraft liefert die Zentripetalkraft: qvB = mv²/r. Damit gilt r = mv/(qB). Die spezifische Ladung q/m lässt sich aus Radius und Geschwindigkeit bestimmen.",
+      "Beispiel. Ein Elektron fliegt mit v = 2,0 · 10⁶ m/s senkrecht in ein Feld von B = 5,0 mT. Mit m = 9,11 · 10⁻³¹ kg und e = 1,602 · 10⁻¹⁹ C ergibt sich r = mv/(eB) ≈ 2,27 mm. Für eine halbe Umdrehung braucht es nur wenige Pikosekunden."
+    ],
+    "takeaway": "Die Lorentzkraft steht senkrecht auf v und B; sie krümmt die Bahn, ohne den Betrag der Geschwindigkeit zu ändern.",
+    "formulas": [
+      "F_L = q v B (v senkrecht zu B)",
+      "q v B = m v²/r",
+      "r = m v/(q B)",
+      "q/m = v/(r B)"
+    ],
+    "sourceIds": ["lp-ef", "wiki-lorentz"],
+    "quiz": {
+      "question": "Welche Arbeit verrichtet die Lorentzkraft an einem geladenen Teilchen?",
+      "answer": "Keine, weil sie immer senkrecht zur Geschwindigkeit steht.",
+      "wrong": [
+        "Positive Arbeit, weil sie das Teilchen ständig antreibt.",
+        "Die Arbeit wächst mit der Zahl der Umläufe."
+      ],
+      "explanation": "Arbeit ist Kraft mal Weg in Kraftrichtung. Senkrecht zur Bewegung ist der Weganteil null, also wird keine Energie übertragen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Kraft oder keine Kraft?",
+      "instruction": "Prüfe für jedes Teilchen, ob die Lorentzkraft wirkt.",
+      "categories": ["Kraft wirkt", "Keine Kraft"],
+      "entries": [
+        {
+          "text": "Elektron fliegt parallel zu den Feldlinien",
+          "target": 1,
+          "feedback": "Für v parallel zu B ist sin α = 0, also verschwindet die Lorentzkraft."
+        },
+        {
+          "text": "Proton fliegt senkrecht zu den Feldlinien",
+          "target": 0,
+          "feedback": "Hier steht v senkrecht zu B; die Kraft ist maximal und krümmt die Bahn."
+        },
+        {
+          "text": "Neutron fliegt quer zu den Feldlinien",
+          "target": 1,
+          "feedback": "Ein Neutron ist ungeladen. Magnetfelder üben auf ruhende oder neutrale Teilchen keine Lorentzkraft vom Typ qvB aus."
+        }
+      ],
+      "conclusion": "Die Lorentzkraft braucht Ladung, Geschwindigkeit und einen Winkel zwischen v und B."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell das Feld auf 5 mT. Lies den Bahnradius eines Elektrons mit 2,0 · 10⁶ m/s ab und prüfe ihn mit r = mv/(eB).",
+        "hints": [
+          "Setze m = 9,11 · 10⁻³¹ kg, v = 2,0 · 10⁶ m/s, e = 1,602 · 10⁻¹⁹ C und B = 5,0 · 10⁻³ T ein.",
+          "Rechne das Ergebnis in Millimeter um."
+        ],
+        "model": "Das Modell zeigt bei 5 mT rund 2,27 mm. Die Rechnung r = (9,11 · 10⁻³¹ · 2,0 · 10⁶)/(1,602 · 10⁻¹⁹ · 5,0 · 10⁻³) m ergibt 2,27 · 10⁻³ m, also 2,27 mm.",
+        "criteria": [
+          "Bahnradius bei 5 mT abgelesen",
+          "Formel r = mv/(qB) korrekt eingesetzt",
+          "Ergebnis in mm angegeben"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Proton und ein Elektron haben dieselbe Geschwindigkeit und fliegen senkrecht in dasselbe Magnetfeld. Vergleiche ihre Bahnradien und erkläre, warum die spezifische Ladung die Kreisbahn bestimmt.",
+        "hints": [
+          "Beide haben denselben Ladungsbetrag e, aber sehr verschiedene Massen.",
+          "Aus r = mv/(qB) folgt r proportional zu m bei gleichem v, q und B."
+        ],
+        "model": "Der Protonenradius ist rund 1836-mal so groß wie der Elektronenradius, weil das Proton bei gleicher Ladung die viel größere Masse hat. Allgemein gilt r = (m/q) · v/B: Bei gleicher Geschwindigkeit und Flussdichte wächst der Radius proportional zum Verhältnis m/q.",
+        "criteria": [
+          "Radius um Faktor etwa 1836 verschieden",
+          "r proportional zu m/q erkannt",
+          "Gleiche Ladung und gleiche Flussdichte vorausgesetzt"
+        ]
+      }
+    },
+    "model": "ef-lorentz",
+    "calculation": "ef-lorentz"
+  },
+  {
+    "id": "ef-filter",
+    "stages": { "T": "ef" },
+    "title": "Geschwindigkeitsfilter",
+    "period": "Ph13 LB 1 (T) · Geladene mikroskopische Teilchen in elektrischen und magnetischen Feldern",
+    "intro": "Stelle elektrische und magnetische Kraft so ein, dass nur Teilchen einer Geschwindigkeit geradeaus passieren.",
+    "paragraphs": [
+      "Im Geschwindigkeitsfilter überlagern sich ein homogenes elektrisches Feld E und ein homogenes Magnetfeld B. Beide stehen senkrecht aufeinander und senkrecht zur Flugrichtung der Teilchen. Auf eine Ladung q wirken dann zwei entgegengesetzte Kräfte: die elektrische Kraft qE und die Lorentzkraft qvB.",
+      "Geradlinig fliegen nur Teilchen, bei denen sich die Kräfte aufheben: qE = qvB. Die Ladung q kürzt sich heraus, und es bleibt v = E/B. Die ausgewählte Geschwindigkeit hängt also weder von der Masse noch vom Vorzeichen der Ladung ab. Bei negativer Ladung drehen sich beide Kräfte um, sodass die Bedingung gleich bleibt.",
+      "Teilchen, die schneller als E/B sind, erfahren eine zu große Magnetkraft und werden in die eine Richtung abgelenkt. Langsamere Teilchen werden von der elektrischen Kraft in die andere Richtung gedrückt. Durch einen engen Spalt tritt deshalb nur ein schmaler Geschwindigkeitsbereich aus. Im Plattenkondensator gilt E = U/d.",
+      "Beispiel. Zwischen Platten mit 2,0 cm Abstand liegen 200 V, also E = 1,0 · 10⁴ V/m. Bei B = 5,0 mT passieren nur Teilchen mit v = E/B = (1,0 · 10⁴)/(5,0 · 10⁻³) m/s = 2,0 · 10⁶ m/s den Spalt geradeaus."
+    ],
+    "takeaway": "Im gekreuzten Feld passieren nur Teilchen mit v = E/B geradlinig; Ladung und Masse kürzen sich in der Bedingung heraus.",
+    "formulas": [
+      "qE = qvB → v = E/B",
+      "E = U/d",
+      "schneller als E/B: Magnetkraft überwiegt",
+      "langsamer als E/B: elektrische Kraft überwiegt"
+    ],
+    "sourceIds": ["lp-ef", "wiki-geschwindigkeitsfilter"],
+    "quiz": {
+      "question": "Warum hängt die ausgewählte Geschwindigkeit im Filter nicht von der Ladung ab?",
+      "answer": "Weil q in der Gleichung qE = qvB auf beiden Seiten vorkommt und sich kürzt.",
+      "wrong": [
+        "Weil die Masse die elektrische Kraft immer aufhebt.",
+        "Weil Magnetfelder nur auf neutrale Teilchen wirken."
+      ],
+      "explanation": "Beide Kräfte sind proportional zu q. Nur das Verhältnis E/B bestimmt die Geschwindigkeit."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Zu schnell, zu langsam oder passend?",
+      "instruction": "Vergleiche die Teilchen mit der Filtergeschwindigkeit E/B.",
+      "categories": ["Zu schnell", "Zu langsam"],
+      "entries": [
+        {
+          "text": "Die Magnetkraft ist größer als die elektrische Kraft.",
+          "target": 0,
+          "feedback": "Bei v > E/B wächst qvB über qE hinaus."
+        },
+        {
+          "text": "Die elektrische Kraft ist größer als die Magnetkraft.",
+          "target": 1,
+          "feedback": "Bei v < E/B ist qE stärker als qvB."
+        },
+        {
+          "text": "Die Geschwindigkeit ist kleiner als E/B.",
+          "target": 1,
+          "feedback": "Genau dann überwiegt die elektrische Kraft."
+        }
+      ],
+      "conclusion": "Geradeaus fliegt nur, wer genau die Geschwindigkeit E/B besitzt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell 200 V bei 2 cm Plattenabstand ein. Lies die Filtergeschwindigkeit ab und berechne, welches Magnetfeld man für 1,0 · 10⁶ m/s bräuchte.",
+        "hints": [
+          "Berechne zuerst E = U/d.",
+          "Forme v = E/B nach B um."
+        ],
+        "model": "Bei 200 V und 2 cm ist E = 1,0 · 10⁴ V/m. Das Modell zeigt bei B = 5 mT die Geschwindigkeit 2,0 · 10⁶ m/s. Für 1,0 · 10⁶ m/s müsste B = E/v = 1,0 · 10⁴ / 1,0 · 10⁶ T = 1,0 · 10⁻² T = 10 mT betragen.",
+        "criteria": [
+          "E = 1,0 · 10⁴ V/m berechnet",
+          "Modellwert 2,0 · 10⁶ m/s abgelesen",
+          "B = 10 mT für die kleinere Geschwindigkeit bestimmt"
+        ]
+      },
+      "2": {
+        "prompt": "Ein doppelt geladenes Ion und ein einfach geladenes Ion fliegen mit derselben Geschwindigkeit in den Filter. Prüfe, ob beide passieren, und erkläre, was bei doppelter Spannung mit der Filtergeschwindigkeit geschieht.",
+        "hints": [
+          "Setze für das doppelt geladene Ion 2q in beide Kräfte ein.",
+          "Bei doppelter Spannung verdoppelt sich E bei gleichem d."
+        ],
+        "model": "Beide Ionen passieren, weil sich die Ladung in 2qE = 2qvB wieder herauskürzt und dieselbe Geschwindigkeit E/B gleich bleibt. Bei doppelter Spannung wird E doppelt so groß; die Filtergeschwindigkeit verdoppelt sich ebenfalls, sofern B unverändert bleibt.",
+        "criteria": [
+          "Ladung kürzt sich auch bei 2q heraus",
+          "Beide Ionen passieren bei gleichem v",
+          "Doppelte Spannung verdoppelt v = E/B"
+        ]
+      }
+    },
+    "model": "ef-filter",
+    "calculation": "ef-filter"
+  },
+  {
+    "id": "ef-massenspektrometer",
+    "stages": { "T": "ef" },
+    "title": "Massenspektrometer",
+    "period": "Ph13 LB 1 (T) · Geladene mikroskopische Teilchen in elektrischen und magnetischen Feldern",
+    "intro": "Verfolge, wie der Radius der Kreisbahn die Masse eines Ions verrät.",
+    "paragraphs": [
+      "Im Massenspektrometer werden Atome oder Moleküle zunächst ionisiert. Ein einfach geladenes Ion trägt q = e. Beschleunigt man es aus der Ruhe mit der Spannung U₀, erhält es die kinetische Energie qU₀ = mv²/2 und damit die Geschwindigkeit v = √(2qU₀/m).",
+      "Anschließend tritt das Ion senkrecht in ein homogenes Magnetfeld ein. Die Lorentzkraft krümmt die Bahn zu einem Kreis oder Halbkreis mit r = mv/(qB). Setzt man v ein, folgt r = (1/B)√(2mU₀/q). Bei gleicher Ladung und gleicher Beschleunigungsspannung wächst der Radius also mit der Wurzel der Masse.",
+      "Misst man r bei bekanntem B und U₀, lässt sich das Verhältnis m/q berechnen: m/q = B²r²/(2U₀). Schwere Ionen landen weiter außen als leichte Ionen mit gleicher Ladung. Ein Detektor hinter dem Feld zeichnet die Häufigkeit in Abhängigkeit von m/q als Massenspektrum auf. Isotope mit gleicher Ladung, aber verschiedener Masse ergeben getrennte Peaks.",
+      "Beispiel. Ein einfach geladenes Ion mit der Masse eines Protons (1,67 · 10⁻²⁷ kg) wird mit 500 V beschleunigt und tritt in B = 0,20 T ein. Dann ist r = √(2 · 1,67 · 10⁻²⁷ · 500 / 1,602 · 10⁻¹⁹)/0,20 m ≈ 1,6 cm."
+    ],
+    "takeaway": "Bei gleicher Ladung und Beschleunigungsspannung trennt das Magnetfeld Ionen nach m/q; der Bahnradius wächst mit √m.",
+    "formulas": [
+      "qU₀ = m v²/2 (Beschleunigung aus der Ruhe)",
+      "r = m v/(q B)",
+      "r = (1/B) √(2mU₀/q)",
+      "m/q = B²r²/(2U₀)"
+    ],
+    "sourceIds": ["lp-ef", "wiki-massenspektrometer"],
+    "quiz": {
+      "question": "Zwei einfach geladene Ionen treten mit gleicher Geschwindigkeit in dasselbe Magnetfeld. Ion B hat die doppelte Masse von Ion A. Wie groß ist sein Bahnradius?",
+      "answer": "Doppelt so groß.",
+      "wrong": ["Halb so groß.", "Vierfach so groß."],
+      "explanation": "Bei gleichem v, q und B gilt r = mv/(qB), also ist r proportional zur Masse."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Leichtes oder schweres Ion?",
+      "instruction": "Vergleiche jedes Ion mit einem einfach geladenen Ion derselben Spannung und Flussdichte.",
+      "categories": ["Leichter als das Vergleichsion", "Schwerer als das Vergleichsion"],
+      "entries": [
+        {
+          "text": "fliegt auf einem kleineren Kreisradius",
+          "target": 0,
+          "feedback": "Nach r proportional zu √m gehört der kleinere Radius zur kleineren Masse."
+        },
+        {
+          "text": "hat bei gleichem Radius eine größere Masse",
+          "target": 1,
+          "feedback": "Bei festem Radius, B und U₀ wächst m mit r²."
+        },
+        {
+          "text": "hat eine kleinere spezifische Ladung q/m",
+          "target": 1,
+          "feedback": "Bei gleicher Ladung bedeutet mehr Masse eine kleinere spezifische Ladung."
+        }
+      ],
+      "conclusion": "Das Massenspektrometer sortiert Ionen räumlich nach ihrem Verhältnis m/q."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell ein Ion mit 4 u Masse ein. Lies den Radius ab und vergleiche ihn mit dem Wasserstoffion bei 1 u. Prüfe das Verhältnis mit r proportional zu √m.",
+        "hints": [
+          "Lies die Radien für 1 u und 4 u ab.",
+          "Bei vierfacher Masse erwartest du den doppelten Radius."
+        ],
+        "model": "Das Wasserstoffion landet bei etwa 1,6 cm, das Ion mit 4 u bei etwa 3,2 cm. Der Radius hat sich verdoppelt, weil √4 = 2 ist. Die Formel r = (1/B)√(2mU₀/q) bestätigt den Zusammenhang.",
+        "criteria": [
+          "Beide Radien am Modell abgelesen",
+          "Verhältnis 2 zu 1 erkannt",
+          "Zusammenhang r proportional zu √m begründet"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Isotopengemisch enthält einfach geladene Ionen mit 20 u und 22 u. Erkläre, wie du im Massenspektrum die beiden Sorten unterscheidest, und berechne das Verhältnis ihrer Radien bei gleicher Spannung und Flussdichte.",
+        "hints": [
+          "Beide Ionen werden mit derselben Spannung beschleunigt.",
+          "Bilde das Verhältnis r₂₂/r₂₀ = √(22/20)."
+        ],
+        "model": "Die beiden Isotope erscheinen als getrennte Peaks, wobei das schwerere Ion 22 u weiter außen auftrifft. Das Radiusverhältnis beträgt √(22/20) ≈ 1,049; der Radius ist also nur rund 4,9 % größer. Zur Trennung braucht das Spektrometer genügend Auflösung, weil die Radien dicht beieinanderliegen.",
+        "criteria": [
+          "Getrennte Peaks im Massenspektrum genannt",
+          "Schwereres Ion weiter außen",
+          "Radiusverhältnis √(22/20) ≈ 1,049 berechnet"
+        ]
+      }
+    },
+    "model": "ef-massenspektrometer",
+    "calculation": "ef-massenspektrometer"
+  },
+  {
+    "id": "ef-bucherer",
+    "stages": { "T": "ef" },
+    "title": "Bucherer-Versuch und relativistische Effekte",
+    "period": "Ph13 LB 1 (T) · Geladene mikroskopische Teilchen in elektrischen und magnetischen Feldern",
+    "intro": "Vergleiche die Vorhersage der klassischen Mechanik mit den Messdaten schneller Elektronen.",
+    "paragraphs": [
+      "Beim Bucherer-Versuch werden schnelle Elektronen aus einer radioaktiven Quelle in gekreuzte elektrische und magnetische Felder geschickt. Durch die Felder lässt sich ihre Geschwindigkeit als v = E/B bestimmen, während ein zusätzliches Magnetfeld oder die Krümmung der Bahn den Radius misst. Aus Radius, Feld und Geschwindigkeit folgt die spezifische Ladung e/m des Elektrons.",
+      "Die klassische Mechanik sagt voraus, dass e/m für alle Geschwindigkeiten konstant bleibt. Die Messungen von Bucherer und späteren Versuchen zeigen dagegen, dass der effektive Wert bei hohen Geschwindigkeiten abnimmt. Das passt zur relativistischen Dynamik: Der Impuls ist p = γm₀v mit dem Lorentzfaktor γ = 1/√(1 − v²/c²), wobei m₀ die Ruhemasse ist.",
+      "Auch die Energie folgt einer neuen Beziehung. Die Ruheenergie E₀ = m₀c² steckt bereits im Teilchen; die Gesamtenergie ist E = γm₀c² und die kinetische Energie E_kin = (γ − 1)m₀c². Für ein Teilchen mit Impuls p gilt E² = (pc)² + (m₀c²)². Die Vakuumlichtgeschwindigkeit c ist die Grenzgeschwindigkeit; je näher v an c rückt, desto stärker wachsen γ, Impuls und Energie.",
+      "Beispiel. Ein Elektron hat die Ruheenergie 0,511 MeV. Bei einer Gesamtenergie von 1,533 MeV ist γ = 3,0. Daraus folgt v/c = √(1 − 1/γ²) = √(8/9) ≈ 0,943. Seine kinetische Energie beträgt (3 − 1) · 0,511 MeV = 1,022 MeV."
+    ],
+    "takeaway": "Bei hohen Geschwindigkeiten gelten p = γm₀v und E = γm₀c²; die Lichtgeschwindigkeit ist die Grenzgeschwindigkeit.",
+    "formulas": [
+      "γ = 1/√(1 − v²/c²)",
+      "p = γ m₀ v",
+      "E = γ m₀ c² = m₀c² + E_kin",
+      "E² = (pc)² + (m₀c²)²",
+      "E₀ = m₀ c² (Ruheenergie)"
+    ],
+    "sourceIds": ["lp-ef", "wiki-lorentz", "wiki-beschleuniger"],
+    "quiz": {
+      "question": "Was sagt der Bucherer-Versuch über die spezifische Ladung schneller Elektronen aus?",
+      "answer": "Ihr wirksamer Wert sinkt mit der Geschwindigkeit, wie es die relativistische Dynamik vorhersagt.",
+      "wrong": [
+        "Sie ist für alle Geschwindigkeiten exakt konstant wie in der klassischen Mechanik.",
+        "Sie steigt proportional mit der Geschwindigkeit an."
+      ],
+      "explanation": "Die klassische Rechnung erwartet e/m = konstant. Die Messung zeigt die relativistische Abhängigkeit über γ."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Klassisch oder relativistisch?",
+      "instruction": "Ordne die Aussagen der passenden Beschreibung zu.",
+      "categories": ["Klassische Mechanik", "Relativistische Mechanik"],
+      "entries": [
+        {
+          "text": "Der Impuls ist p = m₀v unabhängig von der Geschwindigkeit.",
+          "target": 0,
+          "feedback": "Diese Formel gilt nur für v viel kleiner als c."
+        },
+        {
+          "text": "Die kinetische Energie ist (γ − 1)m₀c².",
+          "target": 1,
+          "feedback": "Hier steckt die Ruheenergie und der Lorentzfaktor in der Energie."
+        },
+        {
+          "text": "Die Lichtgeschwindigkeit ist eine unüberwindbare Grenzgeschwindigkeit.",
+          "target": 1,
+          "feedback": "Für v gegen c wächst γ über jede Grenze; c selbst ist nicht erreichbar."
+        }
+      ],
+      "conclusion": "Für langsame Teilchen genügt die klassische Mechanik; bei hohen Geschwindigkeiten brauchst du γ, relativistischen Impuls und relativistische Energie."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell v/c = 0,60 ein. Lies γ und die kinetische Energie eines Elektrons ab und prüfe γ mit der Formel.",
+        "hints": [
+          "Setze 0,60 in γ = 1/√(1 − v²/c²) ein.",
+          "Die Ruheenergie eines Elektrons beträgt 511 keV."
+        ],
+        "model": "Bei 0,60c ist γ = 1/√(1 − 0,36) = 1/0,8 = 1,25. Die kinetische Energie ist (1,25 − 1) · 511 keV ≈ 128 keV. Das Modell zeigt dieselben Werte.",
+        "criteria": [
+          "γ = 1,25 berechnet",
+          "E_kin ≈ 128 keV abgelesen",
+          "Ruheenergie 511 keV verwendet"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Elektron hat die Gesamtenergie 2,044 MeV. Bestimme γ, v/c und den Impuls in MeV/c. Begründe, warum die klassische Formel p = m₀v hier unbrauchbar wird.",
+        "hints": [
+          "Teile die Gesamtenergie durch 0,511 MeV.",
+          "Nutze p = √(E² − (m₀c²)²)/c oder p = γm₀v."
+        ],
+        "model": "γ = 2,044/0,511 = 4,0. Damit ist v/c = √(1 − 1/16) = √(15/16) ≈ 0,968. Der Impuls beträgt p = √(4² − 1) · 0,511 MeV/c ≈ 1,98 MeV/c. Die klassische Rechnung würde mit m₀v einen deutlich kleineren Impuls liefern, weil sie den Faktor γ ≈ 4 nicht berücksichtigt.",
+        "criteria": [
+          "γ = 4,0 bestimmt",
+          "v/c ≈ 0,968 berechnet",
+          "Impuls ≈ 1,98 MeV/c und Fehler der klassischen Formel begründet"
+        ]
+      }
+    },
+    "model": "ef-bucherer",
+    "calculation": "ef-bucherer"
+  },
+  {
+    "id": "ef-beschleuniger",
+    "stages": { "T": "ef" },
+    "title": "Teilchenbeschleuniger und Synchrotron",
+    "period": "Ph13 LB 1 (T) · Geladene mikroskopische Teilchen in elektrischen und magnetischen Feldern",
+    "intro": "Bestimme, wie Felder Elektronen auf immer höhere Energien bringen und warum die Ringe so groß werden.",
+    "paragraphs": [
+      "Ein Linearbeschleuniger beschleunigt Teilchen durch eine Folge von Spalten oder Hohlraumresonatoren mit hochfrequenter Wechselspannung. Jedes Mal, wenn ein Teilchen im richtigen Moment ein Feld durchläuft, gewinnt es Energie qU. Damit es nicht wieder abgebremst wird, muss die Spannung ihre Richtung synchron zur Flugzeit wechseln.",
+      "Im Zyklotron und im Synchrotron hält ein Magnetfeld die Teilchen auf einer Kreisbahn. Im nichtrelativistischen Zyklotron ist die Umlaufdauer T = 2πm/(qB) unabhängig von der Geschwindigkeit. Bei sehr hohen Geschwindigkeiten wächst aber der relativistische Impuls p = γm₀v; die Umlaufdauer ändert sich, und ein Synchrotron muss Magnetfeld und Hochfrequenz laufend anpassen.",
+      "Für ein geladenes Teilchen auf einer Ringbahn mit Radius r liefert die Lorentzkraft die Zentripetalkraft. In relativistischer Form gilt p = qBr. Die Gesamtenergie folgt aus E² = (pc)² + (m₀c²)². Für Elektronen mit Energien im GeV-Bereich ist die Ruheenergie von 0,511 MeV vernachlässigbar, sodass E ≈ pc gilt. Wegen der starken Synchrotronstrahlung bei Elektronen werden hohe Energien oft in großen Ringen oder Linearbeschleunigern erreicht.",
+      "Beispiel. Ein Elektron im Synchrotron hat den Impuls p = 2,0 GeV/c auf einer Ringbahn mit r = 50 m. Dann ist B = p/(er). Mit p = 2,0 · 10⁹ · 1,602 · 10⁻¹⁹ / (3,00 · 10⁸) kg·m/s ≈ 1,07 · 10⁻¹⁸ kg·m/s folgt B ≈ 0,13 T. Die Gesamtenergie ist wegen E ≈ pc etwa 2,0 GeV."
+    ],
+    "takeaway": "Magnete krümmen schnelle Teilchen; aus Radius und Flussdichte folgt p = qBr, aus der Relativität die Energie.",
+    "formulas": [
+      "p = q B r",
+      "E² = (pc)² + (m₀c²)²",
+      "E ≈ p c für E ≫ m₀c²",
+      "T = 2πm/(qB) (nichtrelativistisches Zyklotron)"
+    ],
+    "sourceIds": ["lp-ef", "wiki-beschleuniger"],
+    "quiz": {
+      "question": "Warum reicht ein klassisches Zyklotron mit fester Hochfrequenz für extrem hohe Elektronenenergien nicht aus?",
+      "answer": "Weil der relativistische Impuls die Umlaufdauer ändert und die feste Wechselspannung nicht mehr synchron ist.",
+      "wrong": [
+        "Weil das Magnetfeld die Elektronen abstößt.",
+        "Weil die elektrische Feldkraft mit der Geschwindigkeit verschwindet."
+      ],
+      "explanation": "Mit wachsendem γ wird die Umlaufzeit länger. Ein Synchrotron passt Frequenz und Magnetfeld laufend an."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Linear oder Ring?",
+      "instruction": "Ordne die Merkmale der passenden Beschleunigerart zu.",
+      "categories": ["Linearbeschleuniger", "Synchrotron"],
+      "entries": [
+        {
+          "text": "beschleunigt in einer geraden Reihe von Spalten",
+          "target": 0,
+          "feedback": "Die Teilchen fliegen geradeaus durch aufeinanderfolgende Beschleunigungsstrecken."
+        },
+        {
+          "text": "hält die Teilchen mit veränderlichem Magnetfeld auf einer Ringbahn",
+          "target": 1,
+          "feedback": "Im Synchrotron wächst B mit dem Impuls, damit der Radius konstant bleibt."
+        },
+        {
+          "text": "kommt ohne geschlossene Umlaufbahn aus",
+          "target": 0,
+          "feedback": "Linearbeschleuniger nutzen eine gerade Bahn und keine Ringmagnete."
+        }
+      ],
+      "conclusion": "Ringbeschleuniger sparen Platz, brauchen aber synchrone Magnetfelder und verlieren bei Elektronen Energie durch Synchrotronstrahlung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell den Impuls auf 4 GeV/c ein. Lies die benötigte Flussdichte bei r = 100 m ab und prüfe sie mit p = qBr.",
+        "hints": [
+          "Rechne 4 GeV/c in kg·m/s um: p = 4 · 10⁹ · 1,602 · 10⁻¹⁹ / c.",
+          "Forme p = qBr nach B um."
+        ],
+        "model": "Das Modell zeigt für 4 GeV/c bei 100 m etwa 0,133 T. Die Rechnung B = p/(er) = (4 · 10⁹ · 1,602 · 10⁻¹⁹ / 3,00 · 10⁸)/(1,602 · 10⁻¹⁹ · 100) T = 0,133 T bestätigt den Wert.",
+        "criteria": [
+          "Modellwert bei 4 GeV/c abgelesen",
+          "Impuls in SI-Einheiten umgerechnet",
+          "B = p/(q r) korrekt angewendet"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Proton besitzt die Gesamtenergie 3,0 GeV. Bestimme γ, seinen Impuls in GeV/c und die Flussdichte, die es auf einem Ring mit r = 20 m benötigt. Die Ruheenergie des Protons beträgt 938 MeV.",
+        "hints": [
+          "Wandle 938 MeV in 0,938 GeV um und berechne γ = E/E₀.",
+          "Berechne p = √(E² − E₀²)/c und danach B = p/(e r)."
+        ],
+        "model": "γ = 3,0/0,938 ≈ 3,20. Der Impuls ist p = √(3,0² − 0,938²) GeV/c ≈ 2,85 GeV/c. Für r = 20 m folgt B = p/(er). Mit p in SI ergibt sich B ≈ 0,475 T.",
+        "criteria": [
+          "γ ≈ 3,20 berechnet",
+          "Impuls ≈ 2,85 GeV/c aus der Energie-Relation",
+          "Flussdichte ≈ 0,48 T für 20 m Ringradius"
+        ]
+      }
+    },
+    "model": "ef-beschleuniger",
+    "calculation": "ef-beschleuniger"
+  }
+]
