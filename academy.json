@@ -2,257 +2,40 @@
   "schema": 1,
   "goal": "Bis Ende 2026: alle Themen der Klassen 5 bis 13 in Bayern",
   "schulen": [
-    {
-      "id": "grundschule",
-      "name": "Grundschule",
-      "wo": "an der Grundschule",
-      "short": "GS",
-      "from": 4,
-      "to": 4
-    },
-    {
-      "id": "realschule",
-      "name": "Realschule",
-      "wo": "an der Realschule",
-      "short": "Real",
-      "from": 5,
-      "to": 10
-    },
-    {
-      "id": "gymnasium",
-      "name": "Gymnasium",
-      "wo": "am Gymnasium",
-      "short": "Gym",
-      "from": 5,
-      "to": 13
-    },
-    {
-      "id": "mittelschule",
-      "name": "Mittelschule",
-      "wo": "an der Mittelschule",
-      "short": "MS",
-      "from": 5,
-      "to": 10
-    },
-    {
-      "id": "fos",
-      "name": "Fachoberschule",
-      "wo": "an der Fachoberschule",
-      "short": "FOS",
-      "from": 11,
-      "to": 13
-    },
-    {
-      "id": "bos",
-      "name": "Berufsoberschule",
-      "wo": "an der Berufsoberschule",
-      "short": "BOS",
-      "from": 12,
-      "to": 13
-    }
+    { "id": "grundschule", "name": "Grundschule", "wo": "an der Grundschule", "short": "GS", "from": 4, "to": 4 },
+    { "id": "realschule", "name": "Realschule", "wo": "an der Realschule", "short": "Real", "from": 5, "to": 10 },
+    { "id": "gymnasium", "name": "Gymnasium", "wo": "am Gymnasium", "short": "Gym", "from": 5, "to": 13 },
+    { "id": "mittelschule", "name": "Mittelschule", "wo": "an der Mittelschule", "short": "MS", "from": 5, "to": 10 },
+    { "id": "fos", "name": "Fachoberschule", "wo": "an der Fachoberschule", "short": "FOS", "from": 11, "to": 13 },
+    { "id": "bos", "name": "Berufsoberschule", "wo": "an der Berufsoberschule", "short": "BOS", "from": 12, "to": 13 }
   ],
   "bereiche": [
-    {
-      "id": "sprachen",
-      "name": "Sprachen",
-      "glyph": "Aa"
-    },
-    {
-      "id": "mathematik",
-      "name": "Mathematik",
-      "glyph": "∑"
-    },
-    {
-      "id": "naturwissenschaften",
-      "name": "Naturwissenschaften",
-      "glyph": "⚛"
-    },
-    {
-      "id": "informatik",
-      "name": "Informatik",
-      "glyph": "</>"
-    },
-    {
-      "id": "gesellschaft",
-      "name": "Gesellschaft",
-      "glyph": "⌛"
-    },
-    {
-      "id": "wirtschaft",
-      "name": "Wirtschaft",
-      "glyph": "€"
-    }
+    { "id": "sprachen", "name": "Sprachen", "glyph": "Aa" },
+    { "id": "mathematik", "name": "Mathematik", "glyph": "∑" },
+    { "id": "naturwissenschaften", "name": "Naturwissenschaften", "glyph": "⚛" },
+    { "id": "informatik", "name": "Informatik", "glyph": "</>" },
+    { "id": "gesellschaft", "name": "Gesellschaft", "glyph": "⌛" },
+    { "id": "wirtschaft", "name": "Wirtschaft", "glyph": "€" }
   ],
   "faecher": [
-    {
-      "id": "deutsch",
-      "name": "Deutsch",
-      "bereich": "sprachen",
-      "glyph": "Aa",
-      "hue": 340,
-      "from": 4
-    },
-    {
-      "id": "englisch",
-      "name": "Englisch",
-      "bereich": "sprachen",
-      "glyph": "EN",
-      "hue": 8,
-      "from": 5
-    },
-    {
-      "id": "englisch-2fs",
-      "name": "Englisch (2. Fremdsprache)",
-      "bereich": "sprachen",
-      "glyph": "EN²",
-      "hue": 20,
-      "from": 6,
-      "to": 9,
-      "schools": [
-        "gymnasium"
-      ]
-    },
-    {
-      "id": "franzoesisch",
-      "name": "Französisch",
-      "bereich": "sprachen",
-      "glyph": "FR",
-      "hue": 322,
-      "from": 5
-    },
-    {
-      "id": "franzoesisch-2fs",
-      "name": "Französisch (2. Fremdsprache)",
-      "bereich": "sprachen",
-      "glyph": "FR²",
-      "hue": 310,
-      "from": 6,
-      "to": 9,
-      "schools": [
-        "gymnasium"
-      ]
-    },
-    {
-      "id": "latein",
-      "name": "Latein",
-      "bereich": "sprachen",
-      "glyph": "LA",
-      "hue": 48,
-      "from": 5,
-      "schools": [
-        "gymnasium"
-      ]
-    },
-    {
-      "id": "latein-2fs",
-      "name": "Latein (2. Fremdsprache)",
-      "bereich": "sprachen",
-      "glyph": "LA²",
-      "hue": 58,
-      "from": 6,
-      "to": 8,
-      "schools": [
-        "gymnasium"
-      ]
-    },
-    {
-      "id": "mathematik",
-      "name": "Mathematik",
-      "bereich": "mathematik",
-      "glyph": "a²+b²=c²",
-      "hue": 215,
-      "from": 4
-    },
-    {
-      "id": "physik",
-      "name": "Physik",
-      "bereich": "naturwissenschaften",
-      "glyph": "F=m·a",
-      "hue": 258,
-      "from": 6
-    },
-    {
-      "id": "chemie",
-      "name": "Chemie",
-      "bereich": "naturwissenschaften",
-      "glyph": "H₂O",
-      "hue": 168,
-      "from": 8
-    },
-    {
-      "id": "biologie",
-      "name": "Biologie",
-      "bereich": "naturwissenschaften",
-      "glyph": "DNA",
-      "hue": 130,
-      "from": 5
-    },
-    {
-      "id": "informatik",
-      "name": "Informatik",
-      "bereich": "informatik",
-      "glyph": "</>",
-      "hue": 190,
-      "from": 6
-    },
-    {
-      "id": "kit",
-      "name": "Künstliche Intelligenz, Informatik und Technologie",
-      "bereich": "informatik",
-      "glyph": "KI",
-      "hue": 210,
-      "from": 11,
-      "to": 11,
-      "schools": [
-        "fos"
-      ]
-    },
-    {
-      "id": "geschichte",
-      "name": "Geschichte",
-      "bereich": "gesellschaft",
-      "glyph": "1918",
-      "hue": 30,
-      "from": 6
-    },
-    {
-      "id": "geographie",
-      "name": "Geographie",
-      "bereich": "gesellschaft",
-      "glyph": "N↑",
-      "hue": 76,
-      "from": 5,
-      "schools": [
-        "mittelschule",
-        "realschule",
-        "gymnasium"
-      ]
-    },
-    {
-      "id": "hsu",
-      "name": "Heimat- und Sachunterricht",
-      "bereich": "gesellschaft",
-      "glyph": "HSU",
-      "hue": 110,
-      "from": 4,
-      "to": 4
-    },
-    {
-      "id": "wirtschaft",
-      "name": "Wirtschaft",
-      "bereich": "wirtschaft",
-      "glyph": "€",
-      "hue": 296,
-      "from": 7
-    },
-    {
-      "id": "pug",
-      "name": "Politik und Gesellschaft",
-      "bereich": "gesellschaft",
-      "glyph": "§",
-      "hue": 205,
-      "from": 8
-    }
+    { "id": "deutsch", "name": "Deutsch", "bereich": "sprachen", "glyph": "Aa", "hue": 340, "from": 4 },
+    { "id": "englisch", "name": "Englisch", "bereich": "sprachen", "glyph": "EN", "hue": 8, "from": 5 },
+    { "id": "englisch-2fs", "name": "Englisch (2. Fremdsprache)", "bereich": "sprachen", "glyph": "EN²", "hue": 20, "from": 6, "to": 9, "schools": ["gymnasium"] },
+    { "id": "franzoesisch", "name": "Französisch", "bereich": "sprachen", "glyph": "FR", "hue": 322, "from": 5 },
+    { "id": "franzoesisch-2fs", "name": "Französisch (2. Fremdsprache)", "bereich": "sprachen", "glyph": "FR²", "hue": 310, "from": 6, "to": 9, "schools": ["gymnasium"] },
+    { "id": "latein", "name": "Latein", "bereich": "sprachen", "glyph": "LA", "hue": 48, "from": 5, "schools": ["gymnasium"] },
+    { "id": "latein-2fs", "name": "Latein (2. Fremdsprache)", "bereich": "sprachen", "glyph": "LA²", "hue": 58, "from": 6, "to": 8, "schools": ["gymnasium"] },
+    { "id": "mathematik", "name": "Mathematik", "bereich": "mathematik", "glyph": "a²+b²=c²", "hue": 215, "from": 4 },
+    { "id": "physik", "name": "Physik", "bereich": "naturwissenschaften", "glyph": "F=m·a", "hue": 258, "from": 6 },
+    { "id": "chemie", "name": "Chemie", "bereich": "naturwissenschaften", "glyph": "H₂O", "hue": 168, "from": 8 },
+    { "id": "biologie", "name": "Biologie", "bereich": "naturwissenschaften", "glyph": "DNA", "hue": 130, "from": 5 },
+    { "id": "informatik", "name": "Informatik", "bereich": "informatik", "glyph": "</>", "hue": 190, "from": 6 },
+    { "id": "kit", "name": "Künstliche Intelligenz, Informatik und Technologie", "bereich": "informatik", "glyph": "KI", "hue": 210, "from": 11, "to": 11, "schools": ["fos"] },
+    { "id": "geschichte", "name": "Geschichte", "bereich": "gesellschaft", "glyph": "1918", "hue": 30, "from": 6 },
+    { "id": "geographie", "name": "Geographie", "bereich": "gesellschaft", "glyph": "N↑", "hue": 76, "from": 5, "schools": ["mittelschule", "realschule", "gymnasium"] },
+    { "id": "hsu", "name": "Heimat- und Sachunterricht", "bereich": "gesellschaft", "glyph": "HSU", "hue": 110, "from": 4, "to": 4 },
+    { "id": "wirtschaft", "name": "Wirtschaft", "bereich": "wirtschaft", "glyph": "€", "hue": 296, "from": 7 },
+    { "id": "pug", "name": "Politik und Gesellschaft", "bereich": "gesellschaft", "glyph": "§", "hue": 205, "from": 8 }
   ],
   "fachverbunde": [
     {
@@ -504,14 +287,8 @@
       "zweige": "I",
       "lessons": 24,
       "cards": 73,
-      "lang": [
-        "de"
-      ],
-      "gebiete": [
-        "Mechanik",
-        "Optik",
-        "Magnetismus und Elektrizitätslehre"
-      ],
+      "lang": ["de"],
+      "gebiete": ["Mechanik", "Optik", "Magnetismus und Elektrizitätslehre"],
       "desc": "24 Lektionen mit beschrifteten Diagrammen, 14 veränderbaren Modellen, Werkstätten und zwei Aufgabenlevels. LehrplanPLUS für Wahlpflichtfächergruppe I; in II/III beginnt Physik erst in Klasse 8."
     },
     {
@@ -614,16 +391,8 @@
       "school": "grundschule",
       "lessons": 40,
       "cards": 159,
-      "lang": [
-        "de"
-      ],
-      "gebiete": [
-        "Zahlenwald",
-        "Messmarkt",
-        "Formenbucht",
-        "Zufallsgarten",
-        "Inselexpeditionen"
-      ],
+      "lang": ["de"],
+      "gebiete": ["Zahlenwald", "Messmarkt", "Formenbucht", "Zufallsgarten", "Inselexpeditionen"],
       "desc": "Entdeckerlektionen mit Milo: Zahlen und Rechnen, Größen, Geometrie, Daten und Zufall, dazu drei gemischte Expeditionen."
     },
     {
@@ -636,18 +405,8 @@
       "school": "grundschule",
       "lessons": 45,
       "cards": 135,
-      "lang": [
-        "de"
-      ],
-      "gebiete": [
-        "Wörterwerkstatt",
-        "Satzbahnhof",
-        "Detektivbüro",
-        "Wörterschatz",
-        "Lesewerkstatt",
-        "Schreibwerkstatt",
-        "Sprachlabor"
-      ],
+      "lang": ["de"],
+      "gebiete": ["Wörterwerkstatt", "Satzbahnhof", "Detektivbüro", "Wörterschatz", "Lesewerkstatt", "Schreibwerkstatt", "Sprachlabor"],
       "desc": "Sprache untersuchen, richtig schreiben, den Grundwortschatz üben, Texte verstehen und eigene Texte planen mit Tinto. Freie Texte bewertet die App nicht."
     },
     {
@@ -660,17 +419,8 @@
       "school": "grundschule",
       "lessons": 20,
       "cards": 61,
-      "lang": [
-        "de"
-      ],
-      "gebiete": [
-        "Demokratie und Gesellschaft",
-        "Körper und Gesundheit",
-        "Natur und Umwelt",
-        "Zeit und Wandel",
-        "Raum und Mobilität",
-        "Technik und Kultur"
-      ],
+      "lang": ["de"],
+      "gebiete": ["Demokratie und Gesellschaft", "Körper und Gesundheit", "Natur und Umwelt", "Zeit und Wandel", "Raum und Mobilität", "Technik und Kultur"],
       "desc": "Entdeckerstationen mit Lotta zu allen sechs Lernbereichen des Heimat- und Sachunterrichts."
     },
     {
@@ -683,17 +433,8 @@
       "school": null,
       "lessons": 24,
       "cards": 26,
-      "lang": [
-        "de",
-        "en"
-      ],
-      "gebiete": [
-        "Use Cases",
-        "Klassendiagramme",
-        "Sequenzdiagramme",
-        "Zustandsdiagramme",
-        "Komponentendiagramme"
-      ],
+      "lang": ["de", "en"],
+      "gebiete": ["Use Cases", "Klassendiagramme", "Sequenzdiagramme", "Zustandsdiagramme", "Komponentendiagramme"],
       "desc": "Von Anwendungsfällen bis zu Komponentendiagrammen: 6 Etappen, jahrgangsübergreifend."
     },
     {
@@ -706,15 +447,8 @@
       "school": "realschule",
       "lessons": 20,
       "cards": 40,
-      "lang": [
-        "de",
-        "en"
-      ],
-      "gebiete": [
-        "Planen",
-        "Programmieren",
-        "Fehler suchen"
-      ],
+      "lang": ["de", "en"],
+      "gebiete": ["Planen", "Programmieren", "Fehler suchen"],
       "desc": "Planen, programmieren und Fehler finden in einer lokalen Werkstatt. LehrplanPLUS IT 2.6.1, jahrgangsübergreifend."
     },
     {
@@ -727,15 +461,8 @@
       "school": "realschule",
       "lessons": 19,
       "cards": 38,
-      "lang": [
-        "de",
-        "en"
-      ],
-      "gebiete": [
-        "Netzwerk konfigurieren",
-        "Webanfrage verfolgen",
-        "HTTPS"
-      ],
+      "lang": ["de", "en"],
+      "gebiete": ["Netzwerk konfigurieren", "Webanfrage verfolgen", "HTTPS"],
       "desc": "Ein Netzwerk einrichten und eine Webanfrage Schritt für Schritt verfolgen. LehrplanPLUS IT 2.5.1, HTTPS als Ergänzung."
     },
     {
@@ -749,16 +476,8 @@
       "zweige": "Zweig I und II/III",
       "lessons": 18,
       "cards": 68,
-      "lang": [
-        "de",
-        "en"
-      ],
-      "gebiete": [
-        "Tabellen und Schlüssel",
-        "Abfragen",
-        "Joins",
-        "Berichte"
-      ],
+      "lang": ["de", "en"],
+      "gebiete": ["Tabellen und Schlüssel", "Abfragen", "Joins", "Berichte"],
       "desc": "Tabellen, Abfragen, Joins und Berichte mit einer SQLite-Sandbox im Browser. LehrplanPLUS IT 2.3.1/2.3.2."
     },
     {
@@ -1017,9 +736,7 @@
       "school": "gymnasium",
       "lessons": 24,
       "cards": 73,
-      "lang": [
-        "de"
-      ],
+      "lang": ["de"],
       "gebiete": [
         "Erkenntnisse gewinnen – kommunizieren – bewerten",
         "Ökosystem Mensch",
@@ -1038,9 +755,7 @@
       "school": "gymnasium",
       "lessons": 30,
       "cards": 60,
-      "lang": [
-        "de"
-      ],
+      "lang": ["de"],
       "gebiete": [
         "Geographische Arbeitstechniken",
         "Leben in der Einen Welt",
@@ -1062,9 +777,7 @@
       "school": "gymnasium",
       "lessons": 28,
       "cards": 56,
-      "lang": [
-        "de"
-      ],
+      "lang": ["de"],
       "gebiete": [
         "Geographische Arbeitstechniken",
         "Einblick in die Globalisierung",
@@ -1086,9 +799,7 @@
       "zweige": "Grundlegendes (gA) und erhöhtes Anforderungsniveau (eA)",
       "lessons": 28,
       "cards": 56,
-      "lang": [
-        "de"
-      ],
+      "lang": ["de"],
       "gebiete": [
         "Geographische Arbeitstechniken",
         "Klima und Klimawandel",
@@ -1111,9 +822,7 @@
       "zweige": "Grundlegendes (gA) und erhöhtes Anforderungsniveau (eA)",
       "lessons": 33,
       "cards": 66,
-      "lang": [
-        "de"
-      ],
+      "lang": ["de"],
       "gebiete": [
         "Geographische Arbeitstechniken",
         "Weltwirtschaft und Tourismus",
@@ -1133,9 +842,7 @@
       "school": "gymnasium",
       "lessons": 23,
       "cards": 46,
-      "lang": [
-        "de"
-      ],
+      "lang": ["de"],
       "gebiete": [
         "Geographische Arbeitstechniken",
         "Einheit und Vielfalt in Europa",
@@ -2088,18 +1795,8 @@
       "zweige": "Zweig I und II/III",
       "lessons": 41,
       "cards": 141,
-      "lang": [
-        "de"
-      ],
-      "gebiete": [
-        "Dreiecke und Vierecke",
-        "Drehung",
-        "Raumgeometrie",
-        "Terme und Gleichungen",
-        "Bruchterme",
-        "Funktionen",
-        "Daten und Zufall"
-      ],
+      "lang": ["de"],
+      "gebiete": ["Dreiecke und Vierecke", "Drehung", "Raumgeometrie", "Terme und Gleichungen", "Bruchterme", "Funktionen", "Daten und Zufall"],
       "desc": "Dreiecke konstruieren, Figuren drehen, Körper im Raum, Terme und Extremwerte, Bruchgleichungen, Geraden und Häufigkeiten: 41 Lektionen mit Laboren und Aufgaben für Zweig I und II/III nach LehrplanPLUS Bayern."
     },
     {
@@ -2113,16 +1810,8 @@
       "zweige": "Zweig I und II/III",
       "lessons": 29,
       "cards": 108,
-      "lang": [
-        "de"
-      ],
-      "gebiete": [
-        "Rechtwinklige Dreiecke",
-        "Kreis und Körper",
-        "Lineare Gleichungssysteme",
-        "Quadratische Funktionen",
-        "Daten und Zufall"
-      ],
+      "lang": ["de"],
+      "gebiete": ["Rechtwinklige Dreiecke", "Kreis und Körper", "Lineare Gleichungssysteme", "Quadratische Funktionen", "Daten und Zufall"],
       "desc": "Labor zum Ziehen und Aufgaben zu Trigonometrie, Körpern, Gleichungssystemen und Zufall. LehrplanPLUS Bayern."
     },
     {
@@ -2136,18 +1825,8 @@
       "zweige": "Zweig I und II/III",
       "lessons": 45,
       "cards": 148,
-      "lang": [
-        "de"
-      ],
-      "gebiete": [
-        "Trigonometrie",
-        "Vektoren und Abbildungen",
-        "Potenzfunktionen",
-        "Exponential- und Logarithmusfunktionen",
-        "Raumgeometrie",
-        "Quadratische Funktionen",
-        "Daten und Zufall"
-      ],
+      "lang": ["de"],
+      "gebiete": ["Trigonometrie", "Vektoren und Abbildungen", "Potenzfunktionen", "Exponential- und Logarithmusfunktionen", "Raumgeometrie", "Quadratische Funktionen", "Daten und Zufall"],
       "desc": "Labore zum Ziehen, Aufgaben in zwei Stufen und geprüfte Erklärvideos zu allen Lernbereichen beider Zweige. LehrplanPLUS Bayern."
     },
     {
@@ -2160,15 +1839,8 @@
       "school": "gymnasium",
       "lessons": 27,
       "cards": 84,
-      "lang": [
-        "de"
-      ],
-      "gebiete": [
-        "Flächeninhalt und bestimmtes Integral",
-        "Normalverteilung",
-        "Geraden und Ebenen im Raum",
-        "Anwendungen der Differential- und Integralrechnung"
-      ],
+      "lang": ["de"],
+      "gebiete": ["Flächeninhalt und bestimmtes Integral", "Normalverteilung", "Geraden und Ebenen im Raum", "Anwendungen der Differential- und Integralrechnung"],
       "desc": "Die vier Lernbereiche des Fachlehrplans M13 (erhöhtes Anforderungsniveau) in 27 Lektionen: Flächenbilanz und Hauptsatz, Normalverteilung und Sigma-Regeln, analytische Geometrie im Raum, Extremwerte und Anwendungen. Mit Laboren, Aufgaben auf zwei Stufen und ZAM-Karten; Lehrervideos folgen."
     },
     {
@@ -2182,14 +1854,8 @@
       "zweige": "alle Schülerinnen und Schüler (Natur und Technik 7, Schwerpunkt Physik)",
       "lessons": 21,
       "cards": 63,
-      "lang": [
-        "de"
-      ],
-      "gebiete": [
-        "Ein erster Blick auf die physikalischen Spielregeln der Natur",
-        "Optische Phänomene",
-        "Elektrische Stromkreise"
-      ],
+      "lang": ["de"],
+      "gebiete": ["Ein erster Blick auf die physikalischen Spielregeln der Natur", "Optische Phänomene", "Elektrische Stromkreise"],
       "desc": "Natur und Technik 7, Schwerpunkt Physik (NT7 Lernbereich 1) in 21 Lektionen: Magnete, Elementarmagnete und Kompass, Dichte messen und berechnen, Sehvorgang, Farben, Schatten, Mondphasen und Finsternisse, Ladung, Strom und Schaltungen. 20 veränderbare Modelle mit Zeichnung, Rechenaufgaben auf zwei Stufen und ein Versuchsnotizbuch für die sechs Schülerexperimente."
     },
     {
@@ -2203,15 +1869,8 @@
       "zweige": "Alle Ausbildungsrichtungen, Profilbereich für das NTG",
       "lessons": 20,
       "cards": 60,
-      "lang": [
-        "de"
-      ],
-      "gebiete": [
-        "Elektrischer Strom",
-        "Optik",
-        "Mechanik",
-        "Profilbereich am NTG"
-      ],
+      "lang": ["de"],
+      "gebiete": ["Elektrischer Strom", "Optik", "Mechanik", "Profilbereich am NTG"],
       "desc": "Untersuche Schaltbilder, Lichtstrahlen und Kraftpfeile in 17 Lektionen für alle Ausbildungsrichtungen. Im NTG-Profil kommen zwei Lektionen zu Solarzellen und Elektrizitätsquellen sowie ein wählbarer Forschungsauftrag hinzu. Mit veränderbaren Modellen, Aufgaben auf zwei Stufen und Versuchsnotizbuch. LehrplanPLUS Bayern."
     },
     {
@@ -2225,15 +1884,8 @@
       "zweige": "Alle Ausbildungsrichtungen, Profilbereich für das NTG",
       "lessons": 31,
       "cards": 93,
-      "lang": [
-        "de"
-      ],
-      "gebiete": [
-        "Energie als Erhaltungsgröße",
-        "Atome",
-        "Wärmelehre und Klima",
-        "Profilbereich am NTG"
-      ],
+      "lang": ["de"],
+      "gebiete": ["Energie als Erhaltungsgröße", "Atome", "Wärmelehre und Klima", "Profilbereich am NTG"],
       "desc": "Mechanische und elektrische Energie, Photonen, Spektren und Energiestufen, Teilchenmodell, Wärmetransport, Treibhauseffekt und Klimaschutz in 27 Lektionen für alle Ausbildungsrichtungen. Im NTG-Profil kommen drei Lektionen zu Ozeanen, Rückkopplungen und der Klimadebatte sowie ein wählbares Dämmprojekt hinzu. Mit veränderbaren Modellen, Aufgaben auf zwei Stufen und Versuchsnotizbuch. LehrplanPLUS Bayern."
     },
     {
@@ -2247,15 +1899,8 @@
       "zweige": "NTG (Chemie 8 nur im naturwissenschaftlich-technologischen Gymnasium), mit Profilbereich",
       "lessons": 39,
       "cards": 117,
-      "lang": [
-        "de"
-      ],
-      "gebiete": [
-        "Wie Chemiker denken und arbeiten",
-        "Stoffe und ihre Eigenschaften",
-        "Chemische Reaktion",
-        "Chemische Verbindungen und ihre Eigenschaften"
-      ],
+      "lang": ["de"],
+      "gebiete": ["Wie Chemiker denken und arbeiten", "Stoffe und ihre Eigenschaften", "Chemische Reaktion", "Chemische Verbindungen und ihre Eigenschaften"],
       "desc": "Chemie 8 im NTG in 39 Lektionen: Stoffe, Gemische und Trennverfahren, Gasnachweise und Gehalt, Energie bei Reaktionen, Daltons Atome, Avogadro und Atommassen, Stoffumsatz und Energieträger, Metalle, Salze, Ionennachweise und Kern-Hülle-Modell. Mit farbigen Modellen, Modellversuchen und Aufgaben auf zwei Stufen. LehrplanPLUS Bayern."
     },
     {
@@ -2269,9 +1914,7 @@
       "zweige": "NTG (LB 1–5) sowie HG, SG, MuG, WWG, SWG (LB 1, 5, 6)",
       "lessons": 35,
       "cards": 105,
-      "lang": [
-        "de"
-      ],
+      "lang": ["de"],
       "gebiete": [
         "Wie Chemiker denken und arbeiten",
         "Atombau und gekürztes Periodensystem",
@@ -2387,19 +2030,8 @@
       "zweige": "Technik (T), Agrarwirtschaft, Bio- und Umwelttechnologie (ABU) und Sozialwesen (S)",
       "lessons": 49,
       "cards": 147,
-      "lang": [
-        "de"
-      ],
-      "gebiete": [
-        "Wie Chemiker denken und arbeiten",
-        "Aufbau des Periodensystems",
-        "Salze und Ionenbindung",
-        "Molekulare Stoffe und Elektronenpaarbindung",
-        "Stöchiometrie",
-        "Säure-Base-Reaktionen",
-        "Biomoleküle",
-        "Chemisches Praktikum"
-      ],
+      "lang": ["de"],
+      "gebiete": ["Wie Chemiker denken und arbeiten", "Aufbau des Periodensystems", "Salze und Ionenbindung", "Molekulare Stoffe und Elektronenpaarbindung", "Stöchiometrie", "Säure-Base-Reaktionen", "Biomoleküle", "Chemisches Praktikum"],
       "desc": "Chemie der 11. Klasse an der Fachoberschule nach den drei Fachlehrplänen für Technik, ABU und Sozialwesen: Isotope, Energiestufen und Orbitale, Salzbildung als Redoxreaktion, Verhältnisformeln und Ionengitter, Elektrolyse und Akku, Valenzstrichformeln, EPA-Modell, Polarität und Wasserstoffbrücken; dazu Stöchiometrie und Chemisches Praktikum (Ölfleckversuch, Ionennachweise, Titration) für T und ABU, Fette, Seifen, Proteine und Kohlenhydrate für S. 49 Lektionen (T 43, ABU 41, S 36) mit 49 Modellen, Aufgaben auf zwei Stufen und 147 ZAM-Karten. LehrplanPLUS Bayern."
     },
     {
@@ -2413,15 +2045,8 @@
       "zweige": "Technik (T) und Agrarwirtschaft, Bio- und Umwelttechnologie (ABU)",
       "lessons": 38,
       "cards": 114,
-      "lang": [
-        "de"
-      ],
-      "gebiete": [
-        "Wie Chemiker denken und arbeiten",
-        "Funktionelle Gruppen und Reaktionsmechanismen der organischen Chemie",
-        "Reaktionsgeschwindigkeit und chemisches Gleichgewicht",
-        "Redoxreaktionen und Elektrochemie"
-      ],
+      "lang": ["de"],
+      "gebiete": ["Wie Chemiker denken und arbeiten", "Funktionelle Gruppen und Reaktionsmechanismen der organischen Chemie", "Reaktionsgeschwindigkeit und chemisches Gleichgewicht", "Redoxreaktionen und Elektrochemie"],
       "desc": "Chemie der 12. Klasse an der Fachoberschule nach den beiden Fachlehrplänen für Technik und ABU: Gefahrstoffe und Erkenntnisweg, Stoff- und Teilchenebene, Formelsprache und Quellenbewertung; funktionelle Gruppen, Nomenklatur, Halogenierung, Acidität und Ester; Reaktionsgeschwindigkeit, Katalyse, chemisches Gleichgewicht, Massenwirkungsgesetz, Säure-Base-Gleichgewichte und pH-Wert; Oxidationszahlen, Redoxteilgleichungen, Nachweise, Korrosion, Spannungsreihe, galvanische Zellen und Batterien. 38 Lektionen (T 31, ABU 38) mit 38 Modellen, Aufgaben auf zwei Stufen und 114 ZAM-Karten. LehrplanPLUS Bayern."
     },
     {
@@ -2435,16 +2060,8 @@
       "zweige": "Alle Ausbildungsrichtungen, Profilbereich für das NTG",
       "lessons": 22,
       "cards": 66,
-      "lang": [
-        "de"
-      ],
-      "gebiete": [
-        "Elektromagnetismus",
-        "Impulserhaltung",
-        "Bewegungen und ihre Modellierung",
-        "Kernphysik",
-        "Profilbereich am NTG"
-      ],
+      "lang": ["de"],
+      "gebiete": ["Elektromagnetismus", "Impulserhaltung", "Bewegungen und ihre Modellierung", "Kernphysik", "Profilbereich am NTG"],
       "desc": "19 Lektionen für alle Ausbildungsrichtungen: Magnetfelder, Induktion, Stöße, waagrechter Wurf, Anhalteweg und Kernphysik. Im NTG-Profil kommen Diode, Transistor und ein wählbares Wirbelstromprojekt hinzu. Mit Modelllaboren, Aufgaben auf zwei Stufen, Formelsammlung und Versuchsnotizbuch. LehrplanPLUS Bayern."
     },
     {
@@ -2480,9 +2097,7 @@
       "zweige": "Grundlegendes (gA) und erhöhtes Anforderungsniveau (eA)",
       "lessons": 42,
       "cards": 126,
-      "lang": [
-        "de"
-      ],
+      "lang": ["de"],
       "gebiete": [
         "Statische elektrische und magnetische Felder",
         "Elektromagnetische Induktion und Schwingungen",
@@ -2525,19 +2140,8 @@
       "zweige": "Technik (T) und Agrarwirtschaft, Bio- und Umwelttechnologie (ABU), Gestaltung (G), Sozialwesen (S), Wirtschaft (W), Gesundheit und Pflege (GH), Informatik und Wirtschaft (IW)",
       "lessons": 52,
       "cards": 156,
-      "lang": [
-        "de"
-      ],
-      "gebiete": [
-        "Lineare und quadratische Funktionen",
-        "Ganzrationale Funktionen",
-        "Differenzialrechnung",
-        "Vektoren und lineare Gleichungssysteme",
-        "Produkte von Vektoren",
-        "Wahrscheinlichkeitsrechnung",
-        "Bedingte Wahrscheinlichkeit",
-        "Kombinatorik"
-      ],
+      "lang": ["de"],
+      "gebiete": ["Lineare und quadratische Funktionen", "Ganzrationale Funktionen", "Differenzialrechnung", "Vektoren und lineare Gleichungssysteme", "Produkte von Vektoren", "Wahrscheinlichkeitsrechnung", "Bedingte Wahrscheinlichkeit", "Kombinatorik"],
       "desc": "Mathematik der 11. Klasse an der Fachoberschule: lineare und quadratische Funktionen, ganzrationale Funktionen und Differenzialrechnung für beide Ausbildungsrichtungen, dazu Vektoren und Vektorprodukte für Technik sowie Wahrscheinlichkeitsrechnung und Kombinatorik für ABU, G, S, W, GH und IW. 39 Lektionen für Technik, 37 für die anderen, 24 gemeinsame. Mit veränderbaren Laboren, Rechenaufgaben auf zwei Stufen und 156 ZAM-Karten. LehrplanPLUS Bayern, gültig ab Schuljahr 2026/27."
     },
     {
@@ -2551,19 +2155,8 @@
       "zweige": "Grundkurs (G) und Aufbaukurs (A)",
       "lessons": 73,
       "cards": 146,
-      "lang": [
-        "de",
-        "fr"
-      ],
-      "gebiete": [
-        "Verstehen, sprechen und vermitteln",
-        "Grammatik für Alltag und Beruf",
-        "Wortschatz und Wendungen",
-        "Interkulturelle Kompetenz",
-        "Texte und Medien",
-        "Lern- und Prüfstrategien",
-        "Lebenswelt und Arbeitswelt"
-      ],
+      "lang": ["de", "fr"],
+      "gebiete": ["Verstehen, sprechen und vermitteln", "Grammatik für Alltag und Beruf", "Wortschatz und Wendungen", "Interkulturelle Kompetenz", "Texte und Medien", "Lern- und Prüfstrategien", "Lebenswelt und Arbeitswelt"],
       "desc": "Französisch in der 11. Klasse der Fachoberschule nach den offiziellen gemeinsamen LehrplanPLUS-Plänen F12/11: 73 Lektionen für Grundkurs und Aufbaukurs mit Kommunikation, beruflichem Alltag, vollständig ausgeschriebener Grammatik, Wortschatz, Francophonie, Texten, Medien und Lernstrategien. Jede Lektion verbindet eine Werkstatt, Textfall, Schnellcheck und Aufgaben auf zwei Stufen mit 146 ZAM-Karten."
     },
     {
@@ -2577,19 +2170,8 @@
       "zweige": "Technik (T) und Agrarwirtschaft, Bio- und Umwelttechnologie (ABU), Gestaltung (G), Sozialwesen (S), Wirtschaft (W), Gesundheit und Pflege (GH), Informatik und Wirtschaft (IW)",
       "lessons": 48,
       "cards": 144,
-      "lang": [
-        "de"
-      ],
-      "gebiete": [
-        "Vertiefte Differenzialrechnung",
-        "Integralrechnung",
-        "Exponentialfunktion und Logarithmus",
-        "Verknüpfte Exponentialfunktionen",
-        "Geraden und Ebenen im Raum",
-        "Bernoulli-Ketten",
-        "Zufallsgrößen und Verteilungen",
-        "Hypothesentests"
-      ],
+      "lang": ["de"],
+      "gebiete": ["Vertiefte Differenzialrechnung", "Integralrechnung", "Exponentialfunktion und Logarithmus", "Verknüpfte Exponentialfunktionen", "Geraden und Ebenen im Raum", "Bernoulli-Ketten", "Zufallsgrößen und Verteilungen", "Hypothesentests"],
       "desc": "Mathematik der 12. Klasse an der Fachoberschule: vertiefte Differenzialrechnung, Integrale und Exponentialfunktionen gemeinsam; Technik ergänzt Kurvendiskussion verknüpfter Exponentialfunktionen und Raumgeometrie, die nichttechnischen Richtungen Bernoulli-Ketten, Zufallsgrößen und Hypothesentests. 35 Lektionen für Technik, 34 für NT. Mit interaktiven Laboren, Aufgaben auf zwei Stufen und 144 ZAM-Karten. LehrplanPLUS Bayern, gültig ab Schuljahr 2027/28."
     },
     {
@@ -2635,16 +2217,8 @@
       "zweige": "Technik (T) und Agrarwirtschaft, Bio- und Umwelttechnologie (ABU)",
       "lessons": 37,
       "cards": 111,
-      "lang": [
-        "de"
-      ],
-      "gebiete": [
-        "Bewegung",
-        "Dynamik",
-        "Energie und Arbeit",
-        "Kreisbewegung",
-        "Experimentelles Arbeiten"
-      ],
+      "lang": ["de"],
+      "gebiete": ["Bewegung", "Dynamik", "Energie und Arbeit", "Kreisbewegung", "Experimentelles Arbeiten"],
       "desc": "Physik der 11. Klasse an der Fachoberschule: Bewegung, Dynamik, Energie und Arbeit, dazu Kreisbewegung für ABU und experimentelles Arbeiten für Technik. 27 Lektionen für T, 25 für ABU, 15 gemeinsame. Mit 33 veränderbaren Modellen, Rechenaufgaben auf zwei Stufen, Versuchsnotizbuch und 111 ZAM-Karten. LehrplanPLUS Bayern."
     },
     {
@@ -2658,18 +2232,8 @@
       "zweige": "Technik (T) und Agrarwirtschaft, Bio- und Umwelttechnologie (ABU)",
       "lessons": 52,
       "cards": 156,
-      "lang": [
-        "de"
-      ],
-      "gebiete": [
-        "Bewegungen",
-        "Dynamik",
-        "Energie und Arbeit",
-        "Kreisbewegung",
-        "Mechanische Schwingungen und Wellen",
-        "Klassische Felder",
-        "Elektromagnetische Induktion"
-      ],
+      "lang": ["de"],
+      "gebiete": ["Bewegungen", "Dynamik", "Energie und Arbeit", "Kreisbewegung", "Mechanische Schwingungen und Wellen", "Klassische Felder", "Elektromagnetische Induktion"],
       "desc": "Wie entsteht eine Wurfbahn? Welche Kräfte wirken in der Kurve? In Technik und ABU untersuchst du Bewegungen, Kräfte und Energie. Technik vertieft Schwingungen, Wellen, Felder und Induktion. Mit 52 interaktiven Modellen, zwei Aufgabenstufen und Versuchsnotizbuch."
     },
     {
@@ -2683,17 +2247,8 @@
       "zweige": "Technik (T) und Agrarwirtschaft, Bio- und Umwelttechnologie (ABU)",
       "lessons": 32,
       "cards": 96,
-      "lang": [
-        "de"
-      ],
-      "gebiete": [
-        "Kreisbewegung",
-        "Mechanische Schwingungen und Wellen",
-        "Klassische Felder",
-        "Elektromagnetische Induktion",
-        "Wärme als Energieform",
-        "Dynamik von Flüssigkeiten und Gasen"
-      ],
+      "lang": ["de"],
+      "gebiete": ["Kreisbewegung", "Mechanische Schwingungen und Wellen", "Klassische Felder", "Elektromagnetische Induktion", "Wärme als Energieform", "Dynamik von Flüssigkeiten und Gasen"],
       "desc": "Physik der bayerischen Fachoberschule im Schuljahr 2026/27. Technik lernt Kreisbewegung, Schwingungen, Wellen, Felder und Induktion in 22 Lektionen. ABU lernt in 10 Lektionen über Wärme und Strömung. Mit Modelllaboren, Aufgaben auf zwei Stufen, Versuchsnotizbuch und 96 ZAM-Karten."
     },
     {
@@ -2707,17 +2262,8 @@
       "zweige": "Zweig I und II/III",
       "lessons": 47,
       "cards": 152,
-      "lang": [
-        "de"
-      ],
-      "gebiete": [
-        "Mechanik",
-        "Optik",
-        "Magnetismus und Elektrizität",
-        "Mechanik und Energie",
-        "Wärmelehre",
-        "Akustik und Astronomie (Wahl)"
-      ],
+      "lang": ["de"],
+      "gebiete": ["Mechanik", "Optik", "Magnetismus und Elektrizität", "Mechanik und Energie", "Wärmelehre", "Akustik und Astronomie (Wahl)"],
       "desc": "7 Etappen mit Labor und Aufgaben nach dem LehrplanPLUS Bayern: Zweig II/III lernt Mechanik, Optik und Magnetismus, Zweig I Energie, Wärme und Elektrizität."
     },
     {
@@ -2731,15 +2277,8 @@
       "zweige": "Zweig I und II/III",
       "lessons": 21,
       "cards": 70,
-      "lang": [
-        "de"
-      ],
-      "gebiete": [
-        "Druck",
-        "Mechanik und Energie",
-        "Wärmelehre",
-        "Elektrizitätslehre"
-      ],
+      "lang": ["de"],
+      "gebiete": ["Druck", "Mechanik und Energie", "Wärmelehre", "Elektrizitätslehre"],
       "desc": "4 Etappen mit Labor und Aufgaben nach dem LehrplanPLUS Bayern."
     },
     {
@@ -2753,15 +2292,8 @@
       "zweige": "Zweig I und II/III",
       "lessons": 36,
       "cards": 72,
-      "lang": [
-        "de"
-      ],
-      "gebiete": [
-        "Mechanik",
-        "Elektrizität",
-        "Atom- und Kernphysik",
-        "Energieversorgung"
-      ],
+      "lang": ["de"],
+      "gebiete": ["Mechanik", "Elektrizität", "Atom- und Kernphysik", "Energieversorgung"],
       "desc": "Zehn veränderbare Modelle, Rechenaufgaben, eigene Begründungen und ein Versuchsnotizbuch."
     },
     {
@@ -2775,16 +2307,8 @@
       "zweige": "Zweig I",
       "lessons": 32,
       "cards": 66,
-      "lang": [
-        "de"
-      ],
-      "gebiete": [
-        "Stoffe und Trennverfahren",
-        "Aufbau der Materie",
-        "Chemische Reaktionen und Energie",
-        "Stoffumsatz und Verbrennung",
-        "Atombau und Periodensystem"
-      ],
+      "lang": ["de"],
+      "gebiete": ["Stoffe und Trennverfahren", "Aufbau der Materie", "Chemische Reaktionen und Energie", "Stoffumsatz und Verbrennung", "Atombau und Periodensystem"],
       "desc": "32 Labormodelle und Aufgaben auf zwei Niveaus zu Stoffen, Teilchenverbänden, Stöchiometrie, Verbrennung und Atombau. LehrplanPLUS Bayern (Zweig I)."
     },
     {
@@ -2798,16 +2322,8 @@
       "zweige": "Zweig I und II/III",
       "lessons": 35,
       "cards": 77,
-      "lang": [
-        "de"
-      ],
-      "gebiete": [
-        "Stoffe und Reaktionen",
-        "Atombau",
-        "Bindungen",
-        "Redoxchemie",
-        "Protonenübergänge"
-      ],
+      "lang": ["de"],
+      "gebiete": ["Stoffe und Reaktionen", "Atombau", "Bindungen", "Redoxchemie", "Protonenübergänge"],
       "desc": "Digitale Modelle und Aufgaben, getrennte Lernpfade für beide Zweige. LehrplanPLUS Bayern."
     },
     {
@@ -2821,17 +2337,8 @@
       "zweige": "Zweig I und II/III",
       "lessons": 40,
       "cards": 100,
-      "lang": [
-        "de"
-      ],
-      "gebiete": [
-        "Säuren, Basen und Neutralisation",
-        "Elektronenübergänge",
-        "Fotosynthese und Rohstoffe",
-        "Organische Reaktionen",
-        "Biomoleküle",
-        "Kunststoffe und Silikone"
-      ],
+      "lang": ["de"],
+      "gebiete": ["Säuren, Basen und Neutralisation", "Elektronenübergänge", "Fotosynthese und Rohstoffe", "Organische Reaktionen", "Biomoleküle", "Kunststoffe und Silikone"],
       "desc": "Getrennte Lernpfade für beide Zweige, 40 Labore (29 Modelle, 11 Modellversuche), Aufgaben auf zwei Niveaus und alle Wahlbereiche."
     },
     {
@@ -2844,17 +2351,8 @@
       "school": "gymnasium",
       "lessons": 28,
       "cards": 84,
-      "lang": [
-        "de"
-      ],
-      "gebiete": [
-        "Erkenntnisgewinnung und Bewertung",
-        "Zellbiologie",
-        "Mensch als Ökosystem",
-        "Stoff- und Energieumwandlung",
-        "Genetik",
-        "Verhalten"
-      ],
+      "lang": ["de"],
+      "gebiete": ["Erkenntnisgewinnung und Bewertung", "Zellbiologie", "Mensch als Ökosystem", "Stoff- und Energieumwandlung", "Genetik", "Verhalten"],
       "desc": "Für die Einführungsklasse am bayerischen Gymnasium, wenn Biologie angeboten wird. Du untersuchst Zellen, Immunabwehr, Stoffwechsel, Genetik und Verhalten mit Werkstätten, zwölf Modellen und Aufgaben auf zwei Stufen."
     },
     {
@@ -2868,15 +2366,8 @@
       "zweige": "Grundlegendes und erhöhtes Anforderungsniveau (gA: 41 Lektionen · eA: 58 Lektionen; LB 1–4)",
       "lessons": 58,
       "cards": 174,
-      "lang": [
-        "de"
-      ],
-      "gebiete": [
-        "Biologische Sachverhalte und Zusammenhänge betrachten – Erkenntnisse gewinnen – kommunizieren – bewerten",
-        "Genetik und Gentechnik",
-        "Evolution",
-        "Verhaltensökologie – Evolution und Angepasstheit von Verhalten"
-      ],
+      "lang": ["de"],
+      "gebiete": ["Biologische Sachverhalte und Zusammenhänge betrachten – Erkenntnisse gewinnen – kommunizieren – bewerten", "Genetik und Gentechnik", "Evolution", "Verhaltensökologie – Evolution und Angepasstheit von Verhalten"],
       "desc": "Biologie 12 am bayerischen Gymnasium (gA und eA) nach LehrplanPLUS: Basiskonzepte, Erkenntnisweg und Bewertung, DNA und genetischer Code, Proteinbiosynthese, Genregulation und Epigenetik, Stammzellen, Replikation und PCR, Zellzyklus, Meiose, Genom- und Genmutationen, CRISPR/Cas, Vererbung und Stammbaumanalyse, DNA-Analytik, molekulare Stammbäume, Evolutionsfaktoren, Selektion, Artbildung, Koevolution sowie Verhaltensökologie; eA-Vertiefungen zu Spleißen, HIV, Antibiotika, Reparatur, Krebs, Kopplung, PID, Humanevolution und Kommunikation. 58 Lektionen (41 gA + 17 eA) mit 19 interaktiven Modellen, Aufgaben auf zwei Stufen und 174 ZAM-Karten."
     },
     {
@@ -2890,15 +2381,8 @@
       "zweige": "Grundlegendes und erhöhtes Anforderungsniveau (gA: 34 Lektionen · eA: 55 Lektionen; LB 1–4)",
       "lessons": 55,
       "cards": 165,
-      "lang": [
-        "de"
-      ],
-      "gebiete": [
-        "Biologische Sachverhalte und Zusammenhänge betrachten – Erkenntnisse gewinnen – kommunizieren – bewerten",
-        "Neuronale Informationsverarbeitung",
-        "Stoffwechselphysiologie der Zelle",
-        "Ökologie und Biodiversität"
-      ],
+      "lang": ["de"],
+      "gebiete": ["Biologische Sachverhalte und Zusammenhänge betrachten – Erkenntnisse gewinnen – kommunizieren – bewerten", "Neuronale Informationsverarbeitung", "Stoffwechselphysiologie der Zelle", "Ökologie und Biodiversität"],
       "desc": "Biologie 13 am bayerischen Gymnasium nach LehrplanPLUS. Verfolge Nervenimpulse, erkläre Photosynthese und Zellatmung und beurteile Veränderungen in Ökosystemen. 34 gemeinsame Lektionen und 21 eA-Vertiefungen mit 16 interaktiven Modellen, Aufgaben auf zwei Stufen und 165 ZAM-Karten."
     },
     {
@@ -2955,16 +2439,8 @@
       "school": "realschule",
       "lessons": 46,
       "cards": 93,
-      "lang": [
-        "de"
-      ],
-      "gebiete": [
-        "Genetik",
-        "Ökosysteme",
-        "Verantwortungsvolle Elternschaft",
-        "Nervensystem",
-        "Evolution"
-      ],
+      "lang": ["de"],
+      "gebiete": ["Genetik", "Ökosysteme", "Verantwortungsvolle Elternschaft", "Nervensystem", "Evolution"],
       "desc": "Interaktive Modelle, Ökosystembogen und begründete Urteile; Auffrischungen zu Nervensystem und Evolution."
     },
     {
@@ -2977,18 +2453,8 @@
       "school": "realschule",
       "lessons": 39,
       "cards": 78,
-      "lang": [
-        "de",
-        "en"
-      ],
-      "gebiete": [
-        "Imperialismus",
-        "Weltkriege",
-        "Weimar",
-        "Nationalsozialismus",
-        "Jugendkultur",
-        "Menschenrechte"
-      ],
+      "lang": ["de", "en"],
+      "gebiete": ["Imperialismus", "Weltkriege", "Weimar", "Nationalsozialismus", "Jugendkultur", "Menschenrechte"],
       "desc": "Quellenwerkstatt, Zeitleisten und begründete Urteile; vier optionale englische Vertiefungen."
     },
     {
@@ -3002,20 +2468,8 @@
       "zweige": "alle Zweige",
       "lessons": 53,
       "cards": 159,
-      "lang": [
-        "de",
-        "en"
-      ],
-      "gebiete": [
-        "Nachkriegszeit",
-        "Deutsche Teilung",
-        "Kalter Krieg",
-        "Deutsche Einheit",
-        "Europa",
-        "Gegenwartskonflikte",
-        "Migration",
-        "Geschichtskultur"
-      ],
+      "lang": ["de", "en"],
+      "gebiete": ["Nachkriegszeit", "Deutsche Teilung", "Kalter Krieg", "Deutsche Einheit", "Europa", "Gegenwartskonflikte", "Migration", "Geschichtskultur"],
       "desc": "Von 1945 bis heute: Quellen, Zeitleisten, echte Daten und begründete Urteile in 49 Kernlektionen, dazu vier englische Vertiefungen."
     },
     {
@@ -3102,18 +2556,8 @@
       "school": "realschule",
       "lessons": 45,
       "cards": 91,
-      "lang": [
-        "de",
-        "en"
-      ],
-      "gebiete": [
-        "Landschaft",
-        "Klima",
-        "Landwirtschaft",
-        "Städte",
-        "Bevölkerung",
-        "Grenzen"
-      ],
+      "lang": ["de", "en"],
+      "gebiete": ["Landschaft", "Klima", "Landwirtschaft", "Städte", "Bevölkerung", "Grenzen"],
       "desc": "Karten, Modelle und ein eigenes Nahraumprojekt; sieben englische Vertiefungen."
     },
     {
@@ -3127,9 +2571,7 @@
       "zweige": "Zweig II und IIIa",
       "lessons": 36,
       "cards": 72,
-      "lang": [
-        "de"
-      ],
+      "lang": ["de"],
       "gebiete": [
         "Privater Haushalt",
         "Unternehmen",
@@ -3150,16 +2592,8 @@
       "zweige": "Zweig II",
       "lessons": 46,
       "cards": 92,
-      "lang": [
-        "de"
-      ],
-      "gebiete": [
-        "Unternehmensführung",
-        "Anlagen",
-        "Finanzierung",
-        "Kapitalanlage",
-        "Forderungsbewertung"
-      ],
+      "lang": ["de"],
+      "gebiete": ["Unternehmensführung", "Anlagen", "Finanzierung", "Kapitalanlage", "Forderungsbewertung"],
       "desc": "Rechen- und Buchungswerkstatt, vier interaktive Modelle und Praxisnotizen. LehrplanPLUS Bayern."
     },
     {
@@ -3173,17 +2607,8 @@
       "zweige": "Zweig II",
       "lessons": 44,
       "cards": 117,
-      "lang": [
-        "de",
-        "en"
-      ],
-      "gebiete": [
-        "Gütermarkt",
-        "Verbraucherschutz",
-        "Jugendliche und Recht",
-        "Eigentums- und Vertragsrecht",
-        "Berufliche Orientierung"
-      ],
+      "lang": ["de", "en"],
+      "gebiete": ["Gütermarkt", "Verbraucherschutz", "Jugendliche und Recht", "Eigentums- und Vertragsrecht", "Berufliche Orientierung"],
       "desc": "39 Kernlektionen und fünf bilinguale Vertiefungen. Untersuche Preise und den Wirtschaftskreislauf, entscheide in Verbraucher- und Rechtsfällen und plane dein Praktikum. LehrplanPLUS Bayern, Zweig II."
     },
     {
@@ -3197,17 +2622,8 @@
       "zweige": "Zweig I und III",
       "lessons": 50,
       "cards": 150,
-      "lang": [
-        "de",
-        "en"
-      ],
-      "gebiete": [
-        "Berufliche Orientierung",
-        "Soziale Marktwirtschaft",
-        "Verbraucherschutz",
-        "Kaufvertrag",
-        "Strafrecht"
-      ],
+      "lang": ["de", "en"],
+      "gebiete": ["Berufliche Orientierung", "Soziale Marktwirtschaft", "Verbraucherschutz", "Kaufvertrag", "Strafrecht"],
       "desc": "Fälle lösen, Märkte verschieben, Kredite vergleichen und Strafbarkeit prüfen, mit elf interaktiven Modellen. LehrplanPLUS Bayern."
     },
     {
@@ -3309,16 +2725,8 @@
       "zweige": "alle Zweige",
       "lessons": 53,
       "cards": 159,
-      "lang": [
-        "de"
-      ],
-      "gebiete": [
-        "Sprechen und Zuhören",
-        "Lesen und Medien",
-        "Schreiben",
-        "Sprache untersuchen",
-        "Rechtschreibung"
-      ],
+      "lang": ["de"],
+      "gebiete": ["Sprechen und Zuhören", "Lesen und Medien", "Schreiben", "Sprache untersuchen", "Rechtschreibung"],
       "desc": "Zuhören, Texte erschließen, Texte schreiben und überarbeiten, Stilmittel finden und Kommas setzen, mit Textwerkstatt und Übungsrunden. LehrplanPLUS Bayern."
     },
     {
@@ -3331,18 +2739,8 @@
       "school": "realschule",
       "lessons": 43,
       "cards": 86,
-      "lang": [
-        "de",
-        "en"
-      ],
-      "gebiete": [
-        "Englisch als Weltsprache & UK",
-        "Alltagsleben in Großbritannien",
-        "Schule in Großbritannien",
-        "Freizeit, Reisen & Medien",
-        "Sprachwerkstatt",
-        "Geschichten & Gedichte"
-      ],
+      "lang": ["de", "en"],
+      "gebiete": ["Englisch als Weltsprache & UK", "Alltagsleben in Großbritannien", "Schule in Großbritannien", "Freizeit, Reisen & Medien", "Sprachwerkstatt", "Geschichten & Gedichte"],
       "desc": "43 Lektionen mit englischen Materialien zu den Britischen Inseln, Alltags- und Schulleben, Freizeit, Grammatik von to be bis Simple Past, drei lokalen Hörskripten, zwei Grafiken, einem Gartenbild zum Beschreiben, je drei Kurzaufgaben pro Lektion und eigenen Sprachaufgaben auf zwei Stufen. Natürliche Hörtexte, Gespräche und eine Ganzschrift ergänzen die App."
     },
     {
@@ -3356,10 +2754,7 @@
       "zweige": "alle Wahlpflichtfächergruppen",
       "lessons": 42,
       "cards": 126,
-      "lang": [
-        "de",
-        "en"
-      ],
+      "lang": ["de", "en"],
       "gebiete": [
         "First stops in the USA",
         "London: Life in a metropolis",
@@ -3383,10 +2778,7 @@
       "zweige": "alle Wahlpflichtfächergruppen",
       "lessons": 45,
       "cards": 135,
-      "lang": [
-        "de",
-        "en"
-      ],
+      "lang": ["de", "en"],
       "gebiete": [
         "Highlights of British & Irish history",
         "Ireland: Part of Europe",
@@ -3411,19 +2803,8 @@
       "zweige": "alle Wahlpflichtfächergruppen",
       "lessons": 51,
       "cards": 102,
-      "lang": [
-        "de",
-        "en"
-      ],
-      "gebiete": [
-        "Geschichte Nordamerikas",
-        "USA",
-        "New York und Metropolen",
-        "Kanada",
-        "Sprachwerkstatt",
-        "Jugendliteratur",
-        "Eigene Projekte"
-      ],
+      "lang": ["de", "en"],
+      "gebiete": ["Geschichte Nordamerikas", "USA", "New York und Metropolen", "Kanada", "Sprachwerkstatt", "Jugendliteratur", "Eigene Projekte"],
       "desc": "51 Lektionen mit englischen Materialien von Jamestown bis Nunavut: Passiv, if-clauses type 3 und weitere Grammatik, drei lokale Hörskripte, Grafiken, ein Bild zum Beschreiben, 153 Kurzaufgaben und eigene Sprachaufgaben auf zwei Stufen. Natürliche Hörtexte, Gespräche und eine ganze Lektüre ergänzen die App."
     },
     {
@@ -3462,18 +2843,8 @@
       "zweige": "Wahlpflichtfächergruppe IIIa",
       "lessons": 56,
       "cards": 168,
-      "lang": [
-        "de"
-      ],
-      "gebiete": [
-        "Verstehen und sich mitteilen",
-        "Grammatik",
-        "Wortschatz und Aussprache",
-        "Frankreich erleben",
-        "Texte und Medien",
-        "Lernen lernen",
-        "Themengebiete"
-      ],
+      "lang": ["de"],
+      "gebiete": ["Verstehen und sich mitteilen", "Grammatik", "Wortschatz und Aussprache", "Frankreich erleben", "Texte und Medien", "Lernen lernen", "Themengebiete"],
       "desc": "Grammatik von Relativsatz bis Bedingung, Wortschatz, Lesen, Schreiben und Sprachmittlung, Paris, Schule und Praktikum, mit Werkstätten, Übungsrunden und eigenen Texten. LehrplanPLUS Bayern, zweite Fremdsprache."
     },
     {
@@ -3487,18 +2858,8 @@
       "zweige": "Wahlpflichtfächergruppe IIIa",
       "lessons": 57,
       "cards": 171,
-      "lang": [
-        "de"
-      ],
-      "gebiete": [
-        "Verstehen und sich mitteilen",
-        "Grammatik",
-        "Wortschatz und Aussprache",
-        "Frankreich und Europa",
-        "Texte und Medien",
-        "Lernen lernen",
-        "Themengebiete"
-      ],
+      "lang": ["de"],
+      "gebiete": ["Verstehen und sich mitteilen", "Grammatik", "Wortschatz und Aussprache", "Frankreich und Europa", "Texte und Medien", "Lernen lernen", "Themengebiete"],
       "desc": "Conditionnel und irreale Bedingung, Wendungen mit Subjonctif, Sprachmittlung, Beschwerde und Argumentation, deutsch-französische Freundschaft und Frankophonie, mit Werkstätten, Übungsrunden und eigenen Texten. LehrplanPLUS Bayern, zweite Fremdsprache."
     },
     {
@@ -3512,9 +2873,7 @@
       "zweige": "Schulisches Wahlmodulangebot, jahrgangsübergreifend",
       "lessons": 36,
       "cards": 72,
-      "lang": [
-        "de"
-      ],
+      "lang": ["de"],
       "gebiete": [
         "Datennetze II",
         "Objektorientierte Softwareentwicklung",
@@ -3584,15 +2943,8 @@
       "zweige": "Zweig II",
       "lessons": 38,
       "cards": 76,
-      "lang": [
-        "de"
-      ],
-      "gebiete": [
-        "Periodenabgrenzung und Rückstellungen",
-        "Abschluss und Kennzahlen",
-        "Vollkostenrechnung",
-        "Teilkostenrechnung"
-      ],
+      "lang": ["de"],
+      "gebiete": ["Periodenabgrenzung und Rückstellungen", "Abschluss und Kennzahlen", "Vollkostenrechnung", "Teilkostenrechnung"],
       "desc": "Abgrenzen, Bilanz auswerten, kalkulieren und mit Deckungsbeiträgen entscheiden: 36 Kernlektionen und zwei Auffrischungen, 34 Rechen- und Buchungsfamilien auf zwei Niveaus, sieben veränderbare Modelle und eine Formelsammlung."
     },
     {
@@ -3692,11 +3044,7 @@
       "title": "Informatik 6–8",
       "fach": "informatik",
       "grade": 8,
-      "grades": [
-        6,
-        7,
-        8
-      ],
+      "grades": [6, 7, 8],
       "school": "realschule",
       "zweige": "Alle Wahlpflichtfächergruppen",
       "lessons": 40,
@@ -3728,19 +3076,8 @@
       "zweige": "Alle Wahlpflichtfächergruppen",
       "lessons": 42,
       "cards": 126,
-      "lang": [
-        "de"
-      ],
-      "gebiete": [
-        "Methoden",
-        "Steinzeit und Kelten",
-        "Ägypten",
-        "Griechische Antike",
-        "Imperium Romanum",
-        "Frühmittelalter",
-        "Technik im Längsschnitt",
-        "Menschen machen Geschichte"
-      ],
+      "lang": ["de"],
+      "gebiete": ["Methoden", "Steinzeit und Kelten", "Ägypten", "Griechische Antike", "Imperium Romanum", "Frühmittelalter", "Technik im Längsschnitt", "Menschen machen Geschichte"],
       "desc": "42 Lektionen von der Steinzeit bis Karl dem Großen: Werkstätten, 21 Schaubilder, Zeitstreifen und Geschichtsfries, Aufgaben auf zwei Niveaus. LehrplanPLUS Bayern."
     },
     {
@@ -3754,20 +3091,8 @@
       "zweige": "Alle Wahlpflichtfächergruppen",
       "lessons": 41,
       "cards": 123,
-      "lang": [
-        "de",
-        "en"
-      ],
-      "gebiete": [
-        "Methoden",
-        "Mittelalter",
-        "Wandel zur Neuzeit",
-        "Reformation und Konfessionalisierung",
-        "Dreißigjähriger Krieg und Absolutismus",
-        "Bauwerke im Längsschnitt",
-        "Handel und Kulturtransfer",
-        "Bilingual History (optional)"
-      ],
+      "lang": ["de", "en"],
+      "gebiete": ["Methoden", "Mittelalter", "Wandel zur Neuzeit", "Reformation und Konfessionalisierung", "Dreißigjähriger Krieg und Absolutismus", "Bauwerke im Längsschnitt", "Handel und Kulturtransfer", "Bilingual History (optional)"],
       "desc": "38 Kernlektionen und drei optionale englische Vertiefungen vom Mittelalter bis zum Absolutismus: Werkstätten, 23 Schaubilder, Zeitstreifen und Geschichtsfries, Aufgaben auf zwei Niveaus. LehrplanPLUS Bayern."
     },
     {
@@ -4237,15 +3562,8 @@
       "zweige": "alle Ausbildungsrichtungen",
       "lessons": 12,
       "cards": 36,
-      "lang": [
-        "de"
-      ],
-      "gebiete": [
-        "Vernetzte Informationsstrukturen",
-        "Chancen und Risiken digitaler Kommunikation",
-        "Algorithmen",
-        "Projekt"
-      ],
+      "lang": ["de"],
+      "gebiete": ["Vernetzte Informationsstrukturen", "Chancen und Risiken digitaler Kommunikation", "Algorithmen", "Projekt"],
       "desc": "Gemeinsamer Einstieg in Natur und Technik 7 am bayerischen Gymnasium. Informatik bietet 12 Lektionen und 36 ZAM-Lernkarten. Der Schwerpunkt Physik führt zum bestehenden Physikpaket mit 21 Lektionen."
     },
     {
@@ -4280,15 +3598,8 @@
       "zweige": "Naturwissenschaftlich-technologisches Gymnasium (NTG)",
       "lessons": 19,
       "cards": 57,
-      "lang": [
-        "de"
-      ],
-      "gebiete": [
-        "Funktionen und Tabellenkalkulation",
-        "Datenbanken und SQL",
-        "Objektorientierte Programmierung",
-        "Datenschutz"
-      ],
+      "lang": ["de"],
+      "gebiete": ["Funktionen und Tabellenkalkulation", "Datenbanken und SQL", "Objektorientierte Programmierung", "Datenschutz"],
       "desc": "Fachlehrplan Informatik 9 am NTG in 19 Lektionen: Funktionen und Datenflussdiagramme, Zellbezüge und WENN, Tabellenschema und SQL-Abfragen, Klassen, Methoden, Algorithmen und Vererbung in Java, Datenschutz und Data-Mining. 19 Werkstätten, zwei Aufgabenstufen und 57 ZAM-Karten nach LehrplanPLUS Bayern."
     },
     {
@@ -5252,10 +4563,7 @@
       "zweige": "Grundlegendes (gA) und erhöhtes Anforderungsniveau (eA)",
       "lessons": 24,
       "cards": 48,
-      "lang": [
-        "de",
-        "la"
-      ],
+      "lang": ["de", "la"],
       "gebiete": [
         "Literatur und Herrschaft",
         "Staatsphilosophie",
@@ -5276,9 +4584,7 @@
       "zweige": "Sozialwissenschaftliches Gymnasium (SWG)",
       "lessons": 44,
       "cards": 88,
-      "lang": [
-        "de"
-      ],
+      "lang": ["de"],
       "gebiete": [
         "Jugendphase & Sozialisation",
         "Grundwerte, Normen & Konflikte",
@@ -5303,9 +4609,7 @@
       "zweige": "Sozialwissenschaftliches Gymnasium (SWG)",
       "lessons": 28,
       "cards": 56,
-      "lang": [
-        "de"
-      ],
+      "lang": ["de"],
       "gebiete": [
         "Politik für & von Jugendlichen",
         "Gesellschaftlicher Wandel & Gleichheit",
@@ -5325,9 +4629,7 @@
       "zweige": "Alle Ausbildungsrichtungen (einstündig) und SWG (zweistündig)",
       "lessons": 30,
       "cards": 60,
-      "lang": [
-        "de"
-      ],
+      "lang": ["de"],
       "gebiete": [
         "Werte, Grundrechte & Grundgesetz",
         "Medien, Parteien & Bundestagswahl",
@@ -5347,9 +4649,7 @@
       "zweige": "Alle Ausbildungsrichtungen (zweistündig) und SWG (dreistündig)",
       "lessons": 42,
       "cards": 84,
-      "lang": [
-        "de"
-      ],
+      "lang": ["de"],
       "gebiete": [
         "Demografie & Werte",
         "Medien & Diskurs",
@@ -5370,9 +4670,7 @@
       "zweige": "Grundlegendes (gA) und erhöhtes Anforderungsniveau (eA)",
       "lessons": 48,
       "cards": 96,
-      "lang": [
-        "de"
-      ],
+      "lang": ["de"],
       "gebiete": [
         "Frieden & Sicherheit",
         "Europa & EU",
@@ -5393,9 +4691,7 @@
       "zweige": "Grundlegendes (gA) und erhöhtes Anforderungsniveau (eA)",
       "lessons": 39,
       "cards": 78,
-      "lang": [
-        "de"
-      ],
+      "lang": ["de"],
       "gebiete": [
         "Soziologische Theorien (eA)",
         "Familie, Werte und Arbeitswelt",
@@ -5416,9 +4712,7 @@
       "zweige": "Wirtschaftswissenschaftliches Gymnasium (WWG)",
       "lessons": 45,
       "cards": 109,
-      "lang": [
-        "de"
-      ],
+      "lang": ["de"],
       "gebiete": [
         "Konsum entscheiden",
         "Geld und Zahlungsarten",
@@ -5559,9 +4853,7 @@
       "zweige": "Regelklasse und Mittlere-Reife-Klasse",
       "lessons": 73,
       "cards": 219,
-      "lang": [
-        "de"
-      ],
+      "lang": ["de"],
       "gebiete": [
         "Naturwissenschaftliches Arbeiten",
         "Lebensgrundlage Energie",
@@ -5874,6 +5166,31 @@
         "Society, media and the world of work"
       ],
       "desc": "Englisch in der 12. Klasse der Fachoberschule (alle Ausbildungsrichtungen) in 39 Lektionen: komplexe authentische Hör- und Lesetexte, spontanes Sprechen und Diskussion, längere Argumentation, berufliches Schreiben und Sprachmittlung, differenzierter Wortschatz, Grammatik, Aussprache und Intonation, interkulturelle Perspektiven, Text- und Medienarbeit, Lernmethoden, wissenschaftspropädeutische Recherche und Präsentation sowie Gesellschaft und Medien, Pluralismus, abweichendes Verhalten, Technologie und Strukturwandel der Arbeitswelt und aktuelle Ereignisse. Jede Lektion hat eine Entdeckerwerkstatt, zwei Lückensätze und Aufgaben auf zwei Stufen; dazu 78 ZAM-Karten. LehrplanPLUS Bayern, gültig ab Schuljahr 2018/19."
+    },
+    {
+      "id": "englisch-bos-12",
+      "app": "englisch-bos-12",
+      "version": "0.0",
+      "title": "Englisch 12",
+      "fach": "englisch",
+      "grade": 12,
+      "school": "bos",
+      "zweige": "alle Ausbildungsrichtungen",
+      "lessons": 44,
+      "cards": 88,
+      "lang": [
+        "de",
+        "en"
+      ],
+      "gebiete": [
+        "Listen, read, speak, write, mediate",
+        "Words, grammar and voice",
+        "Meet other cultures",
+        "Read, watch and argue",
+        "Learn and research on your own",
+        "Health, tourism, society and work"
+      ],
+      "desc": "Englisch 12 an der bayerischen Berufsoberschule für alle Ausbildungsrichtungen. 44 Lektionen und 88 ZAM-Karten zu Hören, Lesen, Sprechen, Schreiben und Sprachmittlung, Wortschatz, Grammatik und Aussprache, interkulturellen Begegnungen, Text- und Medienarbeit, Sport und Gesundheit, Gesellschaft, Tourismus und Umwelt sowie Arbeitswelt. Mit Fachabiturtraining für Reading Comprehension, Material-Based Writing und mündliche Gruppendiskussion."
     },
     {
       "id": "politik-fos-12",
