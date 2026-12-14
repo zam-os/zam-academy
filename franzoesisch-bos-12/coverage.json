@@ -30,7 +30,7 @@
   },
   "core_lessons": 75,
   "optional_lessons": [],
-  "scope_note": "LehrplanPLUS führt für die Berufsoberschule Jahrgangsstufe 12 vier offizielle Französisch-Fachlehrpläne: Grundkurs IW (G), Aufbaukurs IW (A), Wahlpflichtfach AHR (AHR) und Fortgeführt 12/13 (F). 75 gemeinsame oder kursgebundene Lektionen decken alle 222 wörtlichen Zeilen (168 implemented, 54 supported) lückenlos ab. Reale Hör-, Sprech-, Begegnungs- und Gruppenpraxis bleibt im Unterricht und ist ehrlich als supported ausgewiesen.",
+  "scope_note": "LehrplanPLUS führt für die Berufsoberschule Jahrgangsstufe 12 vier offizielle Französisch-Fachlehrpläne: Grundkurs IW (G), Aufbaukurs IW (A), Wahlpflichtfach AHR (AHR) und Fortgeführt 12/13 (F). 75 gemeinsame oder kursgebundene Lektionen decken alle 222 wörtlichen Zeilen (158 implemented, 64 supported) lückenlos ab. Reale Hör-, Sprech-, Begegnungs- und Gruppenpraxis sowie mündliche Teile gemischter Kompetenzen bleiben im Unterricht und sind ehrlich als supported ausgewiesen.",
   "rows": [
     {
       "track": "G",
@@ -276,8 +276,8 @@
       "lessons": [
         "frbos12-uebersetzen"
       ],
-      "status": "implemented",
-      "evidence": "„Übersetzen: Wortgleichungen und ihre Grenzen“: Erklärung, interaktives Schaubild, Schnellcheck, fachspezifische Werkstatt, Textfall, zwei Schreibniveaus und Übungsrunden bilden die Kompetenz in der App ab."
+      "status": "supported",
+      "evidence": "„Übersetzen: Wortgleichungen und ihre Grenzen“: Der schriftliche Teil (Planung, Strukturierung, schriftliche Übertragung/Produktion mit Werkstatt, Textfall und zwei Schreibniveaus) wird in der App geübt; die mündliche Umsetzung bleibt im Unterricht."
     },
     {
       "track": "G",
@@ -569,8 +569,8 @@
         "frbos12-rollenspiel",
         "frbos12-chat-kreativ"
       ],
-      "status": "implemented",
-      "evidence": "„Rollenspiel: Problemsituationen simulieren“; „Kreativ schreiben: Chatbeiträge mit Bildern“: Erklärung, interaktives Schaubild, Schnellcheck, fachspezifische Werkstatt, Textfall, zwei Schreibniveaus und Übungsrunden bilden die Kompetenz in der App ab."
+      "status": "supported",
+      "evidence": "„Rollenspiel: Problemsituationen simulieren“; „Kreativ schreiben: Chatbeiträge mit Bildern“: Der schriftliche Teil (Planung, Strukturierung, schriftliche Übertragung/Produktion mit Werkstatt, Textfall und zwei Schreibniveaus) wird in der App geübt; die mündliche Umsetzung bleibt im Unterricht."
     },
     {
       "track": "G",
@@ -620,10 +620,11 @@
       "kind": "expectation",
       "competence": "wenden, ggf. unter Anleitung, Grammatiken und zweisprachige Wörterbücher (beides auch in digitaler Form) zur Erweiterung ihres Repertoires an sprachlichen Mitteln an.",
       "lessons": [
-        "frbos12-pruefungsvorbereitung"
+        "frbos12-pruefungsvorbereitung",
+        "frbos12-quellen"
       ],
       "status": "implemented",
-      "evidence": "„Hilfsmittel zum Lernen und Nachschlagen nutzen“: Erklärung, interaktives Schaubild, Schnellcheck, fachspezifische Werkstatt, Textfall, zwei Schreibniveaus und Übungsrunden bilden die Kompetenz in der App ab."
+      "evidence": "„Hilfsmittel zum Lernen und Nachschlagen nutzen“; „Quellen zur Informationsbeschaffung nutzen“: Erklärung, interaktives Schaubild, Schnellcheck, fachspezifische Werkstatt, Textfall, zwei Schreibniveaus und Übungsrunden bilden die Kompetenz in der App ab."
     },
     {
       "track": "G",
@@ -646,10 +647,10 @@
       "kind": "expectation",
       "competence": "wenden unter Anleitung verschiedene Worterschließungstechniken (z. B. Erkennen von Nominalisierungen, Prä- und Suffixen) an, um unbekanntes Vokabular zu erschließen und ihren Wortschatz zu erweitern.",
       "lessons": [
-        "frbos12-quellen"
+        "frbos12-wortbildung"
       ],
       "status": "implemented",
-      "evidence": "„Quellen zur Informationsbeschaffung nutzen“: Erklärung, interaktives Schaubild, Schnellcheck, fachspezifische Werkstatt, Textfall, zwei Schreibniveaus und Übungsrunden bilden die Kompetenz in der App ab."
+      "evidence": "„Wörter erschließen: Präfixe, Suffixe und Wortfamilien“: Erklärung, interaktives Schaubild, Schnellcheck, fachspezifische Werkstatt, Textfall, zwei Schreibniveaus und Übungsrunden bilden die Kompetenz in der App ab."
     },
     {
       "track": "G",
@@ -899,8 +900,8 @@
       "lessons": [
         "frbos12-meinung-gefuehle"
       ],
-      "status": "implemented",
-      "evidence": "„Meinungen und Gefühle differenziert ausdrücken“: Erklärung, interaktives Schaubild, Schnellcheck, fachspezifische Werkstatt, Textfall, zwei Schreibniveaus und Übungsrunden bilden die Kompetenz in der App ab."
+      "status": "supported",
+      "evidence": "„Meinungen und Gefühle differenziert ausdrücken“: Die App bereitet die Kompetenz mit Schaubild, Transkript, Redemitteln, Werkstatt, Textfall und Kriterien vor; reale Hör-, Sprech-, Begegnungs- oder Gruppenpraxis bleibt im Unterricht."
     },
     {
       "track": "A",
@@ -1068,8 +1069,8 @@
       "lessons": [
         "frbos12-uebersetzen"
       ],
-      "status": "implemented",
-      "evidence": "„Übersetzen: Wortgleichungen und ihre Grenzen“: Erklärung, interaktives Schaubild, Schnellcheck, fachspezifische Werkstatt, Textfall, zwei Schreibniveaus und Übungsrunden bilden die Kompetenz in der App ab."
+      "status": "supported",
+      "evidence": "„Übersetzen: Wortgleichungen und ihre Grenzen“: Der schriftliche Teil (Planung, Strukturierung, schriftliche Übertragung/Produktion mit Werkstatt, Textfall und zwei Schreibniveaus) wird in der App geübt; die mündliche Umsetzung bleibt im Unterricht."
     },
     {
       "track": "A",
@@ -1348,8 +1349,8 @@
         "frbos12-rollenspiel",
         "frbos12-chat-kreativ"
       ],
-      "status": "implemented",
-      "evidence": "„Rollenspiel: Problemsituationen simulieren“; „Kreativ schreiben: Chatbeiträge mit Bildern“: Erklärung, interaktives Schaubild, Schnellcheck, fachspezifische Werkstatt, Textfall, zwei Schreibniveaus und Übungsrunden bilden die Kompetenz in der App ab."
+      "status": "supported",
+      "evidence": "„Rollenspiel: Problemsituationen simulieren“; „Kreativ schreiben: Chatbeiträge mit Bildern“: Der schriftliche Teil (Planung, Strukturierung, schriftliche Übertragung/Produktion mit Werkstatt, Textfall und zwei Schreibniveaus) wird in der App geübt; die mündliche Umsetzung bleibt im Unterricht."
     },
     {
       "track": "A",
@@ -1400,10 +1401,11 @@
       "kind": "expectation",
       "competence": "wenden selbständig Grammatiken und zweisprachige Wörterbücher (beides auch in digitaler Form) zum Verständnis von Wörtern und Strukturen, zur Wiederholung und Erweiterung ihres Repertoires an sprachlichen Mitteln und zur Überprüfung selbstverfasster Texte an.",
       "lessons": [
-        "frbos12-pruefungsvorbereitung"
+        "frbos12-pruefungsvorbereitung",
+        "frbos12-quellen"
       ],
       "status": "implemented",
-      "evidence": "„Hilfsmittel zum Lernen und Nachschlagen nutzen“: Erklärung, interaktives Schaubild, Schnellcheck, fachspezifische Werkstatt, Textfall, zwei Schreibniveaus und Übungsrunden bilden die Kompetenz in der App ab."
+      "evidence": "„Hilfsmittel zum Lernen und Nachschlagen nutzen“; „Quellen zur Informationsbeschaffung nutzen“: Erklärung, interaktives Schaubild, Schnellcheck, fachspezifische Werkstatt, Textfall, zwei Schreibniveaus und Übungsrunden bilden die Kompetenz in der App ab."
     },
     {
       "track": "A",
@@ -1426,10 +1428,10 @@
       "kind": "expectation",
       "competence": "erschließen selbständig unbekannte Wörter aus dem situativen Zusammenhang, dem sprachlichen Kontext und mithilfe von Wortbildungsmustern (z. B. Präfixe und Suffixe, Wortfamilien), um ihren Wortschatz zu erweitern.",
       "lessons": [
-        "frbos12-quellen"
+        "frbos12-wortbildung"
       ],
       "status": "implemented",
-      "evidence": "„Quellen zur Informationsbeschaffung nutzen“: Erklärung, interaktives Schaubild, Schnellcheck, fachspezifische Werkstatt, Textfall, zwei Schreibniveaus und Übungsrunden bilden die Kompetenz in der App ab."
+      "evidence": "„Wörter erschließen: Präfixe, Suffixe und Wortfamilien“: Erklärung, interaktives Schaubild, Schnellcheck, fachspezifische Werkstatt, Textfall, zwei Schreibniveaus und Übungsrunden bilden die Kompetenz in der App ab."
     },
     {
       "track": "A",
@@ -1815,8 +1817,8 @@
       "lessons": [
         "frbos12-uebersetzen"
       ],
-      "status": "implemented",
-      "evidence": "„Übersetzen: Wortgleichungen und ihre Grenzen“: Erklärung, interaktives Schaubild, Schnellcheck, fachspezifische Werkstatt, Textfall, zwei Schreibniveaus und Übungsrunden bilden die Kompetenz in der App ab."
+      "status": "supported",
+      "evidence": "„Übersetzen: Wortgleichungen und ihre Grenzen“: Der schriftliche Teil (Planung, Strukturierung, schriftliche Übertragung/Produktion mit Werkstatt, Textfall und zwei Schreibniveaus) wird in der App geübt; die mündliche Umsetzung bleibt im Unterricht."
     },
     {
       "track": "AHR",
@@ -2096,8 +2098,8 @@
         "frbos12-rollenspiel",
         "frbos12-chat-kreativ"
       ],
-      "status": "implemented",
-      "evidence": "„Rollenspiel: Problemsituationen simulieren“; „Kreativ schreiben: Chatbeiträge mit Bildern“: Erklärung, interaktives Schaubild, Schnellcheck, fachspezifische Werkstatt, Textfall, zwei Schreibniveaus und Übungsrunden bilden die Kompetenz in der App ab."
+      "status": "supported",
+      "evidence": "„Rollenspiel: Problemsituationen simulieren“; „Kreativ schreiben: Chatbeiträge mit Bildern“: Der schriftliche Teil (Planung, Strukturierung, schriftliche Übertragung/Produktion mit Werkstatt, Textfall und zwei Schreibniveaus) wird in der App geübt; die mündliche Umsetzung bleibt im Unterricht."
     },
     {
       "track": "AHR",
@@ -2147,10 +2149,11 @@
       "kind": "expectation",
       "competence": "wenden ggf. unter Anleitung Grammatiken und zweisprachige Wörterbücher (beides auch in digitaler Form) zur Erweiterung ihres Repertoires an sprachlichen Mitteln an.",
       "lessons": [
-        "frbos12-pruefungsvorbereitung"
+        "frbos12-pruefungsvorbereitung",
+        "frbos12-quellen"
       ],
       "status": "implemented",
-      "evidence": "„Hilfsmittel zum Lernen und Nachschlagen nutzen“: Erklärung, interaktives Schaubild, Schnellcheck, fachspezifische Werkstatt, Textfall, zwei Schreibniveaus und Übungsrunden bilden die Kompetenz in der App ab."
+      "evidence": "„Hilfsmittel zum Lernen und Nachschlagen nutzen“; „Quellen zur Informationsbeschaffung nutzen“: Erklärung, interaktives Schaubild, Schnellcheck, fachspezifische Werkstatt, Textfall, zwei Schreibniveaus und Übungsrunden bilden die Kompetenz in der App ab."
     },
     {
       "track": "AHR",
@@ -2173,10 +2176,10 @@
       "kind": "expectation",
       "competence": "wenden unter Anleitung verschiedene Worterschließungstechniken (z. B. Erkennen von Nominalisierungen, Prä- und Suffixen) an, um unbekanntes Vokabular zu erschließen und ihren Wortschatz zu erweitern.",
       "lessons": [
-        "frbos12-quellen"
+        "frbos12-wortbildung"
       ],
       "status": "implemented",
-      "evidence": "„Quellen zur Informationsbeschaffung nutzen“: Erklärung, interaktives Schaubild, Schnellcheck, fachspezifische Werkstatt, Textfall, zwei Schreibniveaus und Übungsrunden bilden die Kompetenz in der App ab."
+      "evidence": "„Wörter erschließen: Präfixe, Suffixe und Wortfamilien“: Erklärung, interaktives Schaubild, Schnellcheck, fachspezifische Werkstatt, Textfall, zwei Schreibniveaus und Übungsrunden bilden die Kompetenz in der App ab."
     },
     {
       "track": "AHR",
@@ -2414,8 +2417,8 @@
       "lessons": [
         "frbos12-meinung-gefuehle"
       ],
-      "status": "implemented",
-      "evidence": "„Meinungen und Gefühle differenziert ausdrücken“: Erklärung, interaktives Schaubild, Schnellcheck, fachspezifische Werkstatt, Textfall, zwei Schreibniveaus und Übungsrunden bilden die Kompetenz in der App ab."
+      "status": "supported",
+      "evidence": "„Meinungen und Gefühle differenziert ausdrücken“: Die App bereitet die Kompetenz mit Schaubild, Transkript, Redemitteln, Werkstatt, Textfall und Kriterien vor; reale Hör-, Sprech-, Begegnungs- oder Gruppenpraxis bleibt im Unterricht."
     },
     {
       "track": "F",
@@ -2583,8 +2586,8 @@
       "lessons": [
         "frbos12-uebersetzen"
       ],
-      "status": "implemented",
-      "evidence": "„Übersetzen: Wortgleichungen und ihre Grenzen“: Erklärung, interaktives Schaubild, Schnellcheck, fachspezifische Werkstatt, Textfall, zwei Schreibniveaus und Übungsrunden bilden die Kompetenz in der App ab."
+      "status": "supported",
+      "evidence": "„Übersetzen: Wortgleichungen und ihre Grenzen“: Der schriftliche Teil (Planung, Strukturierung, schriftliche Übertragung/Produktion mit Werkstatt, Textfall und zwei Schreibniveaus) wird in der App geübt; die mündliche Umsetzung bleibt im Unterricht."
     },
     {
       "track": "F",
@@ -2863,8 +2866,8 @@
         "frbos12-rollenspiel",
         "frbos12-chat-kreativ"
       ],
-      "status": "implemented",
-      "evidence": "„Rollenspiel: Problemsituationen simulieren“; „Kreativ schreiben: Chatbeiträge mit Bildern“: Erklärung, interaktives Schaubild, Schnellcheck, fachspezifische Werkstatt, Textfall, zwei Schreibniveaus und Übungsrunden bilden die Kompetenz in der App ab."
+      "status": "supported",
+      "evidence": "„Rollenspiel: Problemsituationen simulieren“; „Kreativ schreiben: Chatbeiträge mit Bildern“: Der schriftliche Teil (Planung, Strukturierung, schriftliche Übertragung/Produktion mit Werkstatt, Textfall und zwei Schreibniveaus) wird in der App geübt; die mündliche Umsetzung bleibt im Unterricht."
     },
     {
       "track": "F",
@@ -2915,10 +2918,11 @@
       "kind": "expectation",
       "competence": "wenden selbständig Grammatiken und zweisprachige Wörterbücher (beides auch in digitaler Form) zum Verständnis von Wörtern und Strukturen, zur Wiederholung und Erweiterung ihres Repertoires an sprachlichen Mitteln und zur Überprüfung selbst verfasster Texte an.",
       "lessons": [
-        "frbos12-pruefungsvorbereitung"
+        "frbos12-pruefungsvorbereitung",
+        "frbos12-quellen"
       ],
       "status": "implemented",
-      "evidence": "„Hilfsmittel zum Lernen und Nachschlagen nutzen“: Erklärung, interaktives Schaubild, Schnellcheck, fachspezifische Werkstatt, Textfall, zwei Schreibniveaus und Übungsrunden bilden die Kompetenz in der App ab."
+      "evidence": "„Hilfsmittel zum Lernen und Nachschlagen nutzen“; „Quellen zur Informationsbeschaffung nutzen“: Erklärung, interaktives Schaubild, Schnellcheck, fachspezifische Werkstatt, Textfall, zwei Schreibniveaus und Übungsrunden bilden die Kompetenz in der App ab."
     },
     {
       "track": "F",
@@ -2941,10 +2945,10 @@
       "kind": "expectation",
       "competence": "erschließen selbständig unbekannte Wörter aus dem situativen Zusammenhang, dem sprachlichen Kontext und mithilfe von Wortbildungsmustern (z. B. Präfixe und Suffixe, Wortfamilien), um ihren Wortschatz zu erweitern.",
       "lessons": [
-        "frbos12-quellen"
+        "frbos12-wortbildung"
       ],
       "status": "implemented",
-      "evidence": "„Quellen zur Informationsbeschaffung nutzen“: Erklärung, interaktives Schaubild, Schnellcheck, fachspezifische Werkstatt, Textfall, zwei Schreibniveaus und Übungsrunden bilden die Kompetenz in der App ab."
+      "evidence": "„Wörter erschließen: Präfixe, Suffixe und Wortfamilien“: Erklärung, interaktives Schaubild, Schnellcheck, fachspezifische Werkstatt, Textfall, zwei Schreibniveaus und Übungsrunden bilden die Kompetenz in der App ab."
     },
     {
       "track": "F",
@@ -2955,10 +2959,11 @@
       "competence": "verbessern ihre Sprachkompetenz, indem sie ihren Lernprozess reflektieren, die Arbeitsergebnisse auswerten und selbständig geeignete Hilfsmittel (z. B. Lernsoftware, Übungsmaterial) verwenden.",
       "lessons": [
         "frbos12-strategien",
-        "frbos12-fehlerprotokoll"
+        "frbos12-fehlerprotokoll",
+        "frbos12-zeit-selbstmanagement"
       ],
       "status": "implemented",
-      "evidence": "„Strategien für Verstehen, Sprechen und Schreiben“; „Fehler erkennen: Fehlerprotokoll und fiches d’écriture“: Erklärung, interaktives Schaubild, Schnellcheck, fachspezifische Werkstatt, Textfall, zwei Schreibniveaus und Übungsrunden bilden die Kompetenz in der App ab."
+      "evidence": "„Strategien für Verstehen, Sprechen und Schreiben“; „Fehler erkennen: Fehlerprotokoll und fiches d’écriture“; „Lernprozesse steuern: Zeit- und Selbstmanagement“: Erklärung, interaktives Schaubild, Schnellcheck, fachspezifische Werkstatt, Textfall, zwei Schreibniveaus und Übungsrunden bilden die Kompetenz in der App ab."
     },
     {
       "track": "F",

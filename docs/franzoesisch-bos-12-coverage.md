@@ -32,15 +32,18 @@ numerischer HTML-Entitäten (z. B. `&#x2011`) sowie vereinzelte CMS-Markierungen
 (`[Lang]`, `[/decision]`) normalisiert, ohne den Wortlaut zu verändern.
 
 **Umsetzungstiefe (`implemented` vs. `supported`):**
-- **168 Zeilen** sind `implemented`: Leseverstehen, Schreiben, Orthographie,
+- **158 Zeilen** sind `implemented`: Leseverstehen, Schreiben, Orthographie,
   schriftliche Sprachmittlung, gesamte Basis- und Aufbaugrammatik, Wortschatz,
-  Text- und Medienarbeit, Landeskunde/Stereotypenreflexion sowie Lern- und
+  Text- und Medienanalyse, Landeskunde/Stereotypenreflexion sowie Lern- und
   Korrekturstrategien.
-- **54 Zeilen** sind ehrlich als `supported` ausgewiesen: reales Hör- und
-  Hörsehverstehen mit Fremdton, freies Sprechen, mündliche Präsentationen,
-  Aussprache/Intonation, mündliche Gesprächsmittlung, reale interkulturelle
-  Begegnung (Gestik/Mimik, Musik/Filme/Aufenthalte) sowie Gruppenorganisation
-  (`F-4.7`). Die App bereitet diese Kompetenzen mit Schaubildern, Transkripten,
+- **64 Zeilen** sind ehrlich als `supported` ausgewiesen: reales Hör- und
+  Hörsehverstehen mit Fremdton, freies Sprechen, Meinungsaustausch im Gespräch
+  (`A/F-1.1.10`), mündliche Präsentationen, Aussprache/Intonation, mündliche
+  Gesprächsmittlung, gemischt mündlich/schriftliche Sprachmittlung und
+  Textproduktion (`G/AHR-1.1.19`, `A/F-1.1.23`, `G/A/AHR/F-3.6` – schriftlicher
+  Anteil in der App, mündlicher im Unterricht), reale interkulturelle Begegnung
+  (Gestik/Mimik, Musik/Filme/Aufenthalte) sowie Gruppenorganisation (`F-4.7`).
+  Die App bereitet diese Kompetenzen mit Schaubildern, Transkripten,
   Redemitteln, Werkstätten, Textfällen und Checklisten vor; reale Audio-,
   Sprech- und Gruppenpraxis bleibt im Unterricht.
 

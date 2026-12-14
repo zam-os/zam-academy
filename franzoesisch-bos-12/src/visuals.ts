@@ -145,7 +145,7 @@ export function lessonExplorerHtml(lesson: Lesson, active = 0): string {
         <rect x="${x}" y="22" width="204" height="114" rx="14" class="exp-box"/>
         <rect x="${x + 12}" y="34" width="180" height="22" rx="11" class="exp-pill"/>
         <text x="${cx}" y="49" text-anchor="middle" class="exp-step">${esc(part.step)}</text>
-        <text x="${cx}" y="82" text-anchor="middle" class="exp-head">${esc(clip(part.heading, 21))}</text>
+        <text x="${cx}" y="82" text-anchor="middle" class="exp-head">${esc(clip(part.heading, 25))}</text>
         <text x="${cx}" y="114" text-anchor="middle" class="exp-chip">${esc(part.chip)}</text>
       </g>`;
     })

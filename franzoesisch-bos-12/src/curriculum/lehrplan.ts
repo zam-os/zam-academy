@@ -354,7 +354,7 @@ export const LESSON_OVERRIDES: Record<
   "frbos12-wortbildung": {
     lb: 3,
     unit: "1.2.1",
-    covers: all4("1.2.1.3"),
+    covers: [...all4("1.2.1.3"), ...all4("4.4")],
     tracks: ["G", "A", "AHR", "F"],
   },
   "frbos12-zeitgeschehen": {
@@ -457,7 +457,7 @@ export const LESSON_OVERRIDES: Record<
   "frbos12-quellen": {
     lb: 6,
     unit: "4",
-    covers: [...all4("4.4"), "A-4.5"],
+    covers: [...all4("4.2"), "A-4.5"],
     tracks: ["G", "A", "AHR", "F"],
   },
   "frbos12-fehlerprotokoll": {
@@ -469,7 +469,7 @@ export const LESSON_OVERRIDES: Record<
   "frbos12-zeit-selbstmanagement": {
     lb: 6,
     unit: "4",
-    covers: ["G-4.6", "A-4.6", "A-4.7", "AHR-4.6", "F-4.6", "F-4.7"],
+    covers: ["G-4.6", "A-4.6", "A-4.7", "AHR-4.6", "F-4.5", "F-4.6", "F-4.7"],
     tracks: ["G", "A", "AHR", "F"],
   },
   "frbos12-vie-jeunes": {

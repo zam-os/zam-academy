@@ -161,7 +161,7 @@ export interface Lesson {
   casework: CaseFile;
   tasks: Record<Level, WrittenTask>;
   practice?: Practice;
-  /** Set by the curriculum index, for example "F9 LB 1.2: Grammatik". */
+  /** Set by the curriculum index, for example "BOS12 LB 1.2: Sprachliche Mittel: Grammatik (G/AHR)". */
   lehrplan?: string;
 }
 
