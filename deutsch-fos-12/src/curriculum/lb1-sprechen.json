@@ -1,0 +1,1608 @@
+[
+	{
+		"id": "dfos12-zuhoeren-mitschrift",
+		"stage": "sprechen",
+		"title": "Zuhören, mitschreiben, zurückmelden",
+		"skill": "Erfasse mündliche Beiträge in Aussage, Intention und Argumentation, halte sie in einer strukturierten Mitschrift fest und gib konstruktives, wertschätzendes Feedback.",
+		"bindings": [
+			"1.1"
+		],
+		"paragraphs": [
+			"Wer einem längeren mündlichen Beitrag folgt, muss drei Ebenen auseinanderhalten: die Aussage, also das, was behauptet wird, die Intention, also das, was die sprechende Person beim Publikum erreichen will, und die Argumentation, also die Stützung, mit der die Aussage getragen wird. Dazu kommen paraverbale Signale wie Lautstärke, Tempo, Pause und Tonhöhe sowie nonverbale Signale wie Blick, Gestik und Haltung. Erst wenn diese Ebenen getrennt erfasst sind, kannst du zu einem Beitrag Stellung nehmen, ohne seine Absicht mit deiner eigenen zu verwechseln. Eine strukturierte Mitschrift ist das Werkzeug dafür: Sie hält fest, was gesagt wurde, worauf es hinausläuft, wie es begründet wird und wie es gewirkt hat. Sie ordnet die Beiträge einer Diskussion und markiert, wo die Argumentation eine Lücke lässt. Nach dem Mitschreiben folgt das Feedback. Ein gutes Feedback ist wertschätzend, weil es den Kern des Beitrags zuerst in eigenen Worten wiedergibt, dann die tragende Begründung benennt und erst zuletzt einen konkreten Vorschlag oder eine Frage nachreicht. So kann die sprechende Person hören, dass zugehört wurde, ohne sich korrigiert zu fühlen. Das ist in Prüfungssituationen wichtig, weil ein differenziertes Feedback zur Aussageerfassung gezielt eingesetzt wird.",
+			"Beispiel: In einer Kursgruppenberatung zur Frage, ob die Fachhochschulreifeprüfung an der FOS durch eine verpflichtende Simulation ersetzt werden soll, hält Mira Sagir, Sprecherin der Schülervertretung, einen Beitrag von etwa einer Minute. Ihre Aussage: Eine Simulation wäre für alle verbindlich und würde den Ernst der Prüfung sichtbar machen. Ihre Intention: Sie will nicht gegen Prüfungen protestieren, sondern die Prüfungssituation früher erfahrbar machen, damit die Kursgruppe sich gezielt vorbereiten kann. Ihre Argumentation: Sie stützt sich auf zwei Punkte, nämlich auf die ungleiche Erfahrung der Kursmitglieder mit Prüfungssituationen und auf den Zeitpunkt, zu dem eine Simulation noch sinnvoll ist. Paraverbal fällt auf, dass sie am Anfang langsam spricht und ihre letzte Frage an das Publikum richtet. Die Mitschrift hält diese vier Punkte getrennt fest: Aussage, Intention, Stützung und Wirkung. Das Feedback beginnt mit dem Satz, dass Mira mit der Simulation nicht die Prüfung abschafft, sondern sie früher erfahrbar machen will. Danach greift es den Vorschlag der Kursgruppe auf, die Simulation erst nach den Weihnachtsferien zu halten, und schlägt vor, sie stattdessen im Januar mit den Prüfungstrainings der Fachhochschulen zu verbinden. So wird ein Einwand zum gemeinsamen Anliegen."
+		],
+		"material": "Hörtext (zum Vorlesen):\nMira Sagir, Sprecherin der Schülervertretung, in der Kursgruppenberatung:\n„Ich möchte mit einer Frage beginnen: Wie viele von euch haben schon einmal in einer Prüfungssituation gearbeitet, die so gewirkt hat wie die Prüfung am Ende der zwölften Klasse? Sehr wenige, das ist klar. Und genau das ist mein Anliegen. Ich bin nicht gegen Prüfungen, im Gegenteil. Ich bin dafür, dass wir die Prüfung früher erfahrbar machen, solange wir noch etwas ändern können. Eine Simulation im Januar wäre für alle verbindlich, und sie würde uns die Zeit geben, unsere Schwächen zu sehen, bevor sie zählen. Ich weiß, dass das Angst macht. Aber Angst, die man einmal kennt, ist etwas anderes als Angst, die man zum ersten Mal in der Prüfung entdeckt. Ich schlage deshalb vor, die Simulation mit den Prüfungstrainings der Fachhochschulen zu verbinden. Dann bekommen wir von dort Rückmeldung, wie unsere Arbeit tatsächlich wirkt. Ich frage euch: Welche Rückmeldung wollt ihr im Januar bekommen?“",
+		"materialLabel": "Hörtext zum Vorlesen",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Halte beim Zuhören Aussage, Intention, Argumentation und die Signale der Stimme getrennt fest und beginne dein Feedback mit einer wertschätzenden Wiedergabe des Kerns.",
+		"lehrplan": "D12 · 1.1",
+		"check": {
+			"wrong": "Die Argumentation zuerst bewerten und die Intention der sprechenden Person erst danach erschließen",
+			"explanation": "Ohne die getrennte Erfassung von Aussage, Intention und Argumentation verwechselst du Zustimmung und Ablehnung. Erst die Wiedergabe des Kerns macht das Feedback wertschätzend und prüfbar."
+		},
+		"cases": [
+			{
+				"prompt": "Was ist Miras Intention in ihrem Beitrag?",
+				"options": [
+					"Sie will die Prüfungssituation früher und verbindlicher erfahrbar machen.",
+					"Sie will die Prüfung abschaffen, weil sie zu viele Stressfaktoren enthält.",
+					"Sie will die Schülervertretung zum Nachfolger für die Schulleitung machen."
+				],
+				"answer": "Sie will die Prüfungssituation früher und verbindlicher erfahrbar machen.",
+				"feedback": "Mira wendet sich nicht gegen Prüfungen. Sie nennt die Angst vor der ersten echten Prüfungssituation als Grund und schlägt einen Termin im Januar vor, damit die Kursgruppe noch reagieren kann."
+			},
+			{
+				"prompt": "Womit beginnt ein wertschätzendes Feedback in der Kursgruppenberatung?",
+				"options": [
+					"Mit einer Bewertung der Argumente, damit die Stärke der Position sofort sichtbar ist.",
+					"Mit einem Urteil über die Angst, die im Raum herrscht.",
+					"Mit der Wiedergabe des Kerns der Aussage in eigenen Worten."
+				],
+				"answer": "Mit der Wiedergabe des Kerns der Aussage in eigenen Worten.",
+				"feedback": "Ein Feedback, das zuerst bewertet, löst Abwehr aus. Erst die Wiedergabe des Kerns zeigt, dass zugehört wurde, und schafft die Grundlage für einen konkreten Vorschlag."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Bitte eine andere Person, dir den Hörtext vorzulesen, bevor du ihn öffnest. Notiere beim ersten Hören vier getrennte Stichpunkte zu Aussage, Intention, Argumentation und paraverbalen Signalen. Formuliere danach ein Feedback in vier Sätzen: zuerst der Kern in eigenen Worten, dann die Stützung, dann ein konkreter Vorschlag, zuletzt eine Frage.",
+				"model": "Meine Mitschrift: Aussage: Eine verpflichtende Simulation im Januar macht die Prüfungssituation für alle erfahrbar. Intention: Mira will die Prüfung nicht abschaffen, sondern uns früher zeigen, wo wir Schwächen haben, damit wir noch reagieren können. Argumentation: Sie stützt sich auf die ungleichen Erfahrungen der Kursmitglieder mit Prüfungssituationen und auf den Zeitpunkt, zu dem eine Simulation noch etwas ändern kann. Signale: Sie spricht am Anfang langsam und richtet ihre letzte Frage an das Publikum. Mein Feedback: Mira möchte die Prüfung nicht abschaffen, sondern uns die Prüfungssituation früher erfahrbar machen. Sie begründet das damit, dass wir die Angst vor der ersten echten Prüfung sonst erst dort entdecken. Ich halte den Vorschlag für sinnvoll, weil er uns Zeit gibt, nachzubessern. Ich schlage vor, die Simulation mit den Prüfungstrainings der Fachhochschulen zu verbinden, und möchte wissen, welche Rückmeldung ihr euch im Januar wünscht.",
+				"criteria": [
+					"Aussage, Intention, Argumentation und Signale getrennt notiert",
+					"Feedback beginnt mit der wertschätzenden Wiedergabe des Kerns",
+					"Ein konkreter Vorschlag aus dem Beitrag aufgegriffen"
+				]
+			},
+			"2": {
+				"prompt": "Führe eine Kursgruppenberatung zum Thema verbindliche Prüfungssimulationen durch. Übernimm die Rolle eines Kursmitglieds, das Bedenken gegen die Simulation hat. Greife Miras Argument auf, bewerte es wertschätzend, bringe einen sachlichen Einwand ein und ende mit einem Vorschlag, den die Kursgruppe gemeinsam entscheiden kann. Fasse das Gesprächsergebnis in drei Sätzen zusammen.",
+				"model": "Mein Beitrag beginnt mit dem Aufgreifen: Mira will die Prüfung nicht abschaffen, sondern uns die Prüfungssituation früher erfahrbar machen, damit wir noch Zeit zum Nacharbeiten haben. Diese Absicht teile ich, weil sie den Ernst der Prüfung ernst nimmt, ohne ihn abzuschwächen. Mein Einwand richtet sich nicht gegen die Simulation selbst, sondern gegen den Zeitpunkt: Wenn sie im Januar stattfindet, liegen die Prüfungstrainings der Fachhochschulen noch nicht vor, und wir wüssten zu früh, dass wir noch nicht auf dem richtigen Stand sind. Mein Vorschlag: Die Kursgruppe beschließt, dass die Simulation erst nach den Prüfungstrainings stattfindet und dass jede Rückmeldung gemeinsam besprochen wird. Das Gesprächsergebnis fasse ich so zusammen: Die Kursgruppe trägt die Simulation mit, verschiebt sie auf einen Termin nach den Prüfungstrainings und beschließt, die Rückmeldungen gemeinsam auszuwerten. Damit bleibt die Absicht der Schülervertretung erhalten und die Belastung ist für alle gleich.",
+				"criteria": [
+					"Argument der Gegenseite zuerst fair wiedergegeben",
+					"Einwand sachlich und am konkreten Punkt begründet",
+					"Ergebnis in drei Sätzen mit einem gemeinsamen Beschluss zusammengefasst"
+				]
+			}
+		},
+		"visual": {
+			"kind": "timeline",
+			"title": "Vom Hören zum Feedback",
+			"timeline": {
+				"points": [
+					"Hören und mithalten",
+					"Aussage notieren",
+					"Intention und Stützung",
+					"Signale deuten",
+					"Feedback formulieren"
+				],
+				"active": [
+					0,
+					2,
+					4
+				]
+			},
+			"steps": [
+				{
+					"label": "Mithören",
+					"text": "Erst aufnehmen",
+					"detail": "Beim ersten Hören hältst du den Wortlaut fest und merkst dir, wo die sprechende Person betont, pausiert oder das Publikum einbezieht.",
+					"blocks": [
+						{
+							"text": "Aussage im Wortlaut sichern",
+							"label": "Aussage",
+							"tone": "subject"
+						},
+						{
+							"text": "Stützung mit Beispiel",
+							"label": "Stützung",
+							"tone": "predicate"
+						},
+						{
+							"text": "Stimmlage und Tempo notieren",
+							"label": "Signale",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Trennen",
+					"text": "Ebenen auseinanderhalten",
+					"detail": "Du schreibst Aussage, Intention und Argumentation in getrennte Spalten. Wo eine Begründung fehlt, markierst du die Lücke, statt sie zu ergänzen.",
+					"blocks": [
+						{
+							"text": "Was soll erreicht werden",
+							"label": "Intention",
+							"tone": "subject"
+						},
+						{
+							"text": "Was stützt die Aussage",
+							"label": "Argumentation",
+							"tone": "predicate"
+						},
+						{
+							"text": "Offene Stelle markieren",
+							"label": "Lücke",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Rückmelden",
+					"text": "Kern zuerst, Vorschlag danach",
+					"detail": "Das Feedback gibt den Kern in eigenen Worten wieder, greift die Stützung auf und endet mit einem Vorschlag oder einer Frage.",
+					"blocks": [
+						{
+							"text": "Kern in eigenen Worten",
+							"label": "Wertschätzung",
+							"tone": "subject"
+						},
+						{
+							"text": "Vorschlag aus dem Beitrag",
+							"label": "Anschluss",
+							"tone": "predicate"
+						},
+						{
+							"text": "Frage statt Urteil",
+							"label": "Dialog",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Was behauptet, was will sie?",
+						"label": "Frage",
+						"tone": "subject"
+					},
+					{
+						"text": "Vier Spalten in der Mitschrift",
+						"label": "Mitschrift",
+						"tone": "detail"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "dfos12-hoertext-position",
+		"stage": "sprechen",
+		"title": "Hörtext: verdichten, Intention prüfen, Position beziehen",
+		"skill": "Fasse die wesentlichen Aussagen eines komplexen Gehörten in eigenen Worten zusammen, lege die Intention offen und entwickle eine eigene, eigenständig begründete Position.",
+		"bindings": [
+			"1.1"
+		],
+		"paragraphs": [
+			"Ein komplexer gesprochener Text verlangt mehr, als einzelne Sätze zu notieren. Wer einen literarischen oder pragmatischen Text hört, muss die wesentlichen Aussagen erfassen, sie in eigenen Worten zusammenfassen und dabei die Intention offlegen: Was will die sprechende Person mit ihrem Text bewirken? Formuliert wird das oft nicht ausdrücklich. Es steckt in der Auswahl der Themen, in der Verschiebung von Akzenten und in dem, was am Ende unausgesprochen bleibt. Danach geht es um die eigene Position. Sie muss eigenständig begründet sein und sich von der Position der sprechenden Person unterscheiden, sonst ist sie nur ein Echo. Drei Wege sind üblich: Du bestätigst die Grundsatzposition und ergänzt sie um eine Bedingung, du widersprichst einem bestimmten Punkt und begründest das mit einem eigenen Argument, oder du öffnest eine Frage, die der Text offen lässt, und beantwortest sie mit einer eigenen Einschätzung. In allen drei Fällen trennst du klar, was der Text sagt, was du daraus ableitest und was du selbst hinzufügst. Diese Trennung ist der Kern der Aufgabe, weil sie zeigt, dass du den Text verstanden hast, ohne ihn für deine Meinung vereinnahmt zu haben.",
+			"Beispiel: Vorgelesen wird ein Auszug aus dem fiktiven Roman Die Reise ohne Ankunft von Pia Lindqvist. Erzählt wird eine Frau, die seit Jahren an einem Bahnhof auf einen Menschen wartet, der nicht mehr kommt. Sie richtet sich nach dem Zugfahrplan, kennt den Wagen, in dem er früher saß, und hält die Gewohnheit für eine Form von Hoffnung. Gegen Ende des Auszugs sagt sie: „Ich warte nicht mehr auf ihn. Ich warte nur noch auf den nächsten Zug.“ Der Satz klingt nach einer Lösung, ist aber ein Geständnis: Sie hat die Hoffnung verloren, ohne es sich einzugestehen. Die Intention der Erzählerin ist damit nicht, die Leserin zu trösten, sondern sie auf eine Frage zu setzen, ob Geduld und Hoffnung dieselbe Sache sind. Eine eigene Position kann lauten: Ich halte das Warten für eine eigene Leistung, die man nicht mit dem Hoffen verwechseln sollte, weil das Warten sonst nie endet und die eigene Zeit mit wächst. Diese Position unterscheidet sich von der Erzählerin, weil sie Geduld als bewusste Entscheidung deutet, während der Text sie als Rückstand zeigt."
+		],
+		"material": "Hörtext (zum Vorlesen):\nAus dem fiktiven Roman „Die Reise ohne Ankunft“ von Pia Lindqvist (frei erfunden):\n„Sie kam jeden Nachmittag um vier Uhr fünfzehn, weil der Zug um vier Uhr zwanzig fuhr, und sie hatte gelernt, dass zwanzig Minuten für einen Weg reichen, wenn man sich beeilt. Der Wagen war der dritte von hinten, das hatte sich nicht geändert, seit sie den Zug zum ersten Mal genommen hatte. Sie suchte den Platz am Fenster, obwohl sie wusste, dass er von hinten kam. Als sie ihn später im Jahr sah, saß dort immer jemand anderes und schaute im Fenster nach der Landschaft. Ihre Mutter hatte einmal gesagt, Warten sei billig, und hatte damit gemeint, es koste nichts außer Zeit. Jetzt wusste sie, dass das falsch war. Sie konnte nicht mehr sagen, ob sie noch wartete oder ob sie nur noch an einem Ort geblieben war, an dem etwas auf sie wartete. An dem Tag, an dem der Zug um vier Uhr zwanzig wieder einmal nicht kam, stand sie am Bahnsteig und dachte: Ich warte nicht mehr auf ihn. Ich warte nur noch auf den nächsten Zug.“",
+		"materialLabel": "Hörtext zum Vorlesen",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Fasse zuerst Inhalt und Intention des Gehörten in eigenen Worten zusammen und entwickle erst danach eine eigene Position, die du von der Position der sprechenden Person klar trennst.",
+		"lehrplan": "D12 · 1.1",
+		"check": {
+			"wrong": "Die eigene Position sofort nennen und die Intention des Textes erst im Nachhinein aus dem fertigen Urteil ableiten",
+			"explanation": "Ohne die vorgelagerte Zusammenfassung bleibt unklar, was der Text selbst sagt. Erst wenn Inhalt und Intention feststehen, lässt sich die eigene Position eigenständig begründen und von der Position der sprechenden Person abgrenzen."
+		},
+		"cases": [
+			{
+				"prompt": "Was ist die Intention der Erzählerin am Ende des Auszugs?",
+				"options": [
+					"Sie will die Leserin trösten und die Wartezeit als gelungenes Durchhalten feiern.",
+					"Sie will die Leserin überzeugen, das Warten endlich aufzugeben.",
+					"Sie will die Leserin auf die Frage setzen, ob Hoffen und Geduld dasselbe sind."
+				],
+				"answer": "Sie will die Leserin auf die Frage setzen, ob Hoffen und Geduld dasselbe sind.",
+				"feedback": "Der Satz klingt wie ein Abschluss, meint aber ein Geständnis: Die Erzählerin hat die Hoffnung verloren, ohne es sich einzugestehen. Die Intention lädt deshalb zum Nachdenken ein und nicht zum Trost."
+			},
+			{
+				"prompt": "Wodurch wird eine eigene Position zum Gehörten eigenständig?",
+				"options": [
+					"Dadurch, dass sie ein eigenes Argument nennt und sich von der Position der Textquelle abgrenzt.",
+					"Dadurch, dass sie die Position der sprechenden Person in eigenen Worten zusammenfasst.",
+					"Dadurch, dass sie die stärkste Formulierung des Textes übernimmt."
+				],
+				"answer": "Dadurch, dass sie ein eigenes Argument nennt und sich von der Position der Textquelle abgrenzt.",
+				"feedback": "Eine Zusammenfassung ist noch keine Position. Eigenständig wird sie erst durch ein eigenes Argument und die Angabe, worin sie sich von der Position der sprechenden Person unterscheidet."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Bitte eine andere Person, dir den Hörtext vorzulesen, bevor du ihn öffnest. Höre den Auszug zweimal. Markiere beim ersten Hören die Wendungen, die die Erwartung der Erzählerin verändern, und notiere daneben jeweils die Intention dieser Stelle. Fasse danach Inhalt und Intention in je zwei Sätzen in eigenen Worten zusammen und formuliere anschließend eine eigene Position mit einem eigenen Argument in einem Satz.",
+				"model": "Meine Markierungen: Bei der Angabe, dass der Zug um vier Uhr zwanzig fuhr, ordnet die Erzählerin ihr Warten in den Fahrplan ein; die Intention dieser Stelle ist, das Warten als selbstverständliche Routine erscheinen zu lassen. Bei der Stelle, dass sie später im Jahr immer jemand anderen am Fenster sitzen sah, kippt die Erwartung; die Intention ist, das Scheitern der Hoffnung anzudeuten, ohne es auszusprechen. Bei der Mutterbemerkung, Warten sei billig, schreibt die Erzählerin der Hoffnung eine Rechnung zu; die Intention ist, den Preis des Wartens sichtbar zu machen. Der letzte Satz ist die eigentliche Enthüllung; hier gibt sie zu, dass sie die Hoffnung verloren hat. Inhalt: Die Erzählerin wartet seit Jahren an einem Bahnhof auf einen Menschen, der nicht mehr kommt, und hält die Gewohnheit für Hoffnung. Intention: Der Text will die Leserin fragen, ob Geduld und Hoffnung dieselbe Sache sind. Meine Position: Ich halte das Warten für eine bewusste Leistung, die sich nicht mit Hoffen verwechseln lässt, weil das Warten sonst kein Ende findet.",
+				"criteria": [
+					"Wendungen mit veränderter Erwartung markiert",
+					"Inhalt und Intention in eigenen Worten getrennt zusammengefasst",
+					"Eigene Position mit einem eigenen Argument formuliert"
+				]
+			},
+			"2": {
+				"prompt": "Der Auszug war ein literarischer Text. Höre nun einen pragmatischen Text: einen kurzen Redebeitrag, in dem jemand eine Entscheidung der Schule fordert. Fasse auch hier Inhalt und Intention zusammen, lege deine eigene Position dar und begründe sie mit einem eigenen Argument. Gib außerdem an, worin sich deine Position von der geforderten unterscheidet.",
+				"model": "Meine Zusammenfassung: Inhalt: Die Sprecherin fordert, dass die Kursgruppe einen festen Lernnachmittag pro Woche einführt, damit die Stunden, in denen niemand etwas lernt, nicht ständig neu verteilt werden. Intention: Sie will keine zusätzliche Stunde, sondern eine geschützte Zeit, in der alle denselben Stoff bearbeiten, und sie stellt das als Frage nach Organisation, nicht als Kritik an der Kursgruppe. Meine Position: Ich halte die Forderung für sinnvoll, aber nur, wenn die Lernzeit freiwillig bleibt und nicht wie eine weitere Pflichtstunde wirkt. Ich begründet das damit, dass feste Zeiten an der Schulzeit scheitern, wenn sie wie eine Kontrolle erlebt werden. Meine Position unterscheidet sich von der der Sprecherin, weil sie einen festen Termin fordert, während ich eine freiwillige, aber geschützte Zeit bevorzuge. Den Vorschlag halte ich nur für tragfähig, wenn die Kursgruppe am Ende der Probezeit auswertet, ob die Lernzeit wirklich genutzt wurde.",
+				"criteria": [
+					"Inhalt und Intention des neuen Textes getrennt zusammengefasst",
+					"Eigene Position mit einem eigenen Argument formuliert",
+					"Unterschied zur Position der Sprecherin ausdrücklich benannt"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Drei Wege zur eigenen Position",
+			"steps": [
+				{
+					"label": "Zustimmung",
+					"text": "Bestätigen und ergänzen",
+					"detail": "Du teilst die Grundsatzposition und fügst eine Bedingung an, unter der sie für dich trägt. So entsteht deine Position, ohne die des Textes zu ersetzen.",
+					"blocks": [
+						{
+							"text": "Grundposition wird geteilt",
+							"label": "Zustimmung",
+							"tone": "subject"
+						},
+						{
+							"text": "Eigene Bedingung ergänzt",
+							"label": "Bedingung",
+							"tone": "predicate"
+						},
+						{
+							"text": "Unterschied wird benannt",
+							"label": "Abgrenzung",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Widerspruch",
+					"text": "Einen Punkt bestreiten",
+					"detail": "Du benennst genau den Punkt, dem du widersprichst, und lieferst ein eigenes Argument. Die Gegenposition bleibt dabei stehen.",
+					"blocks": [
+						{
+							"text": "Streitpunkt genau benannt",
+							"label": "Punkt",
+							"tone": "subject"
+						},
+						{
+							"text": "Eigenes Argument liefert",
+							"label": "Argument",
+							"tone": "predicate"
+						},
+						{
+							"text": "Gegenposition bleibt stehen",
+							"label": "Fairness",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Neue Frage",
+					"text": "Offenes im Text öffnen",
+					"detail": "Du nennst die Stelle, die der Text offen lässt, und beantwortest sie mit einer eigenen Einschätzung, die über den Text hinausgeht.",
+					"blocks": [
+						{
+							"text": "Offene Stelle im Text benannt",
+							"label": "Offen",
+							"tone": "subject"
+						},
+						{
+							"text": "Eigene Einschätzung dazu",
+							"label": "Einschätzung",
+							"tone": "predicate"
+						},
+						{
+							"text": "Antwort über den Text hinaus",
+							"label": "Eigenes",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Wie finde ich meine Position?",
+						"label": "Grundfrage",
+						"tone": "subject"
+					},
+					{
+						"text": "Erst Gehörtes sichern",
+						"label": "Schritt",
+						"tone": "detail"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "dfos12-vortragen-sinngestaltend",
+		"stage": "sprechen",
+		"title": "Vortragen: Inhalt und Aussageabsicht verdeutlichen",
+		"skill": "Trage literarische und pragmatische Texte formgerecht und sinngestaltend vor und verdeutliche damit Inhalt und Aussageabsicht des Textes.",
+		"bindings": [
+			"1.2"
+		],
+		"paragraphs": [
+			"Formgerecht und sinngestaltend sind zwei Ansprüche, die zusammengehören. Formgerecht heißt, du sprichst deutlich, gibst jedem Satz ein Ende, gliederst in verständliche Abschnitte und hältst dich an die geschriebene Form. Sinngestaltend heißt, du setzt Pausen, Betonung, Tempo und Lautstärke dort ein, wo sie die Bedeutung des Textes tragen. Damit wird der Vortrag zur Auslegung: Du legst offen, wie du den Text verstanden hast. In der zwölften Klasse rückt dabei die Aussageabsicht in den Mittelpunkt. Ein Text fordert, bittet, stellt fest, warnt oder bietet an, und diese Textfunktion ist meist nicht ausdrücklich benannt. Sie ergibt sich aus der Stellung des Textes, aus der Adressatengruppe und aus einzelnen Formulierungen. Wer einen Text vorträgt, muss deshalb klären, welche Funktion er hat und welche Haltung dahinter steht. An dieser Klärung hängt der gesamte Vortrag: Eine Warnung, die im Ton einer Empfehlung vorgetragen wird, kehrt die Aussage um, ohne ein einziges Wort zu ändern. Erst die Auslegung im Vortrag macht hörbar, was der Text behauptet und wozu er auffordert. Für die Prüfung heißt das: Der Text ist nicht nur Vorlage für eine Rede, sondern Gegenstand einer Deutung, die du im Sprechen sichtbar machst.",
+			"Beispiel: Vorgelesen wird eine Stellungnahme eines Schülers vor dem Schulausschuss, in dem es um die Verlängerung der Öffnungszeiten der Schulbibliothek geht. Der Text beginnt: „Wir haben inzwischen gelernt, dass man in der Pause keine Ruhe findet.“ Das klingt nach Klage, ist aber der Einstieg einer Bitte: Der Sprecher erzählt zunächst eine Folge, die erlebt hat, dann schildert er den Zustand, dann formuliert er die Forderung. Wer den Text nur gleichmäßig vorträgt, hört eine Klage; wer ihn sinngestaltend vorträgt, macht hörbar, dass die Bitte im Vordergrund steht. An drei Stellen ändert sich die Gestaltung: Vor dem Satz, dass man in der Pause keine Ruhe findet, setzt eine kleine Pause, weil erst dieser Satz den Erfahrungszeitraum absteckt. Das Verb, das die Öffnung meint, wird in der Schlussformulierung betont, weil es die Handlung benennt, die von den Verantwortlichen verlangt wird. Am Ende sinkt die Stimme leicht ab, weil der Text mit einer offenen Frage an den Schulausschuss endet. Wer diese drei Stellen beim Probelauf nicht findet, hat den Text noch nicht verstanden; erst die Auslegung des Textes macht das Vortragen möglich."
+		],
+		"material": "Stellungnahme eines Schülers vor dem Schulausschuss (fiktiv, zum Vorlesen):\n„Wir haben inzwischen gelernt, dass man in der Pause keine Ruhe findet. Wer in der Schulpause sitzt, hat inzwischen den Schulhof, den Flur oder das Treppenhaus vor sich, und er lernt dort wenig. Dreißig Minuten Pause, und am Ende steht man mit dem Gefühl da, mehr gelernt zu haben, obwohl man nur geschnarcht hat. Ich habe letztes Jahr fast jeden Freitag in der Bibliothek gesessen, weil ich dort etwas von mir ablegen konnte, und ich habe im Januar gemerkt, dass die Öffnungszeiten gekürzt wurden, weil die Aufsicht fehlt. Es geht mir nicht darum, die Bibliothek länger offen zu halten, weil sie schön ist. Es geht darum, dass es in der Schule einen Ort geben soll, an dem man in Ruhe arbeiten kann. Ich bitte den Schulausschuss deshalb, die Öffnungszeiten der Schulbibliothek wieder so zu gestalten, dass eine Aufsicht aus der Kursgruppe sie möglich macht. Wie könnte ein solcher Vorschlag in Ihre Planung passen?“",
+		"materialLabel": "Stellungnahme vor dem Schulausschuss",
+		"sourceIds": [
+			"lehrplan",
+			"tucholsky-ratschlaege"
+		],
+		"takeaway": "Erschließe vor dem Vortrag die Aussageabsicht des Textes und setze Pausen, Betonung und Tempowechsel genau dort, wo sie die Textfunktion hörbar machen.",
+		"lehrplan": "D12 · 1.2",
+		"check": {
+			"wrong": "Den Text gleichmäßig von Anfang bis Ende vortragen, weil die Aussageabsicht sich auch ohne Gestaltung zeigt",
+			"explanation": "Ohne gesetzte Pausen, Betonung und Tempowechsel bleibt die Textfunktion im Hintergrund. Erst die bewusste Gestaltung macht hörbar, ob der Text fordert, bittet oder warnt, und deckt auf, wo das eigene Verständnis noch nicht trägt."
+		},
+		"cases": [
+			{
+				"prompt": "Was bedeutet es, einen Text sinngestaltend vorzutragen?",
+				"options": [
+					"Du setzt Pausen, Betonung und Tempo dort bewusst ein, wo sie die Bedeutung tragen.",
+					"Du liest gleichmäßig und deutlich, damit alle im Raum dich verstehen.",
+					"Du liest möglichst langsam, damit du dich nicht versprichst."
+				],
+				"answer": "Du setzt Pausen, Betonung und Tempo dort bewusst ein, wo sie die Bedeutung tragen.",
+				"feedback": "Gleichmäßiges und deutliches Lesen ist Teil der Form, nicht der Gestaltung. Sinngestaltend heißt, die Mittel an der Stelle einzusetzen, an der die Aussageabsicht liegt."
+			},
+			{
+				"prompt": "Woran erkennst du die Aussageabsicht eines pragmatischen Textes?",
+				"options": [
+					"An der Textsorte, am Adressaten und an der Formulierung der Kernstelle.",
+					"An der Anzahl der Absätze.",
+					"An der Länge der Sätze, weil kurze Sätze immer fordern."
+				],
+				"answer": "An der Textsorte, am Adressaten und an der Formulierung der Kernstelle.",
+				"feedback": "Die Textsorte und der Adressatenkreis zeigen die erwartete Funktion, und die Formulierung an der Kernstelle bestätigt sie. Absatzzahl und Satzlänge allein lassen keinen Rückschluss zu."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Lies die Stellungnahme zweimal. Markiere beim ersten Lesen die drei Stellen, an denen die Textfunktion kippt, und notiere daneben, welche Funktion die Stelle hat: Feststellung, Bitte oder Frage. Trage den Text beim zweiten Mal mit diesen Markierungen vor und notiere danach, an welcher Stelle dein Verständnis noch nicht sicher war.",
+				"model": "Meine Markierungen: Vor dem Satz, dass man in der Pause keine Ruhe findet, setze ich eine kleine Pause, weil erst dieser Satz den Erfahrungszeitraum absteckt; die Funktion ist eine Feststellung aus Erfahrung. Vor dem Satz über das Schnarchen bleibt die Stimme ruhig, die Funktion ist die Veranschaulichung der Folge; ich betone das Verb, damit die Ironie hörbar wird, ohne dass ich sie erkläre. Vor der Bitte, die Öffnungszeiten wieder so zu gestalten, dass eine Aufsicht aus der Kursgruppe sie möglich macht, senke ich die Stimme leicht ab, weil die Textfunktion hier von der Klage zur Bitte wechselt. Das Verb, das die Öffnung meint, betone ich, weil es die Handlung benennt, die von den Verantwortlichen verlangt wird. Meine letzte Frage spreche ich langsamer, damit sie als Frage und nicht als Abschlusssatz wirkt. Am unsichersten war ich bei der Stelle über das Schnarchen, weil ich die Ironie erst beim zweiten Lesen erkannt habe.",
+				"criteria": [
+					"Drei kippende Stellen mit Textfunktion benannt",
+					"Markierungen im Vortrag tatsächlich umgesetzt",
+					"Unsichere Stelle benannt und geklärt"
+				]
+			},
+			"2": {
+				"prompt": "Der Text war eine Stellungnahme mit einer Bitte. Wähle einen Text aus deinem Kurs, der eine andere Aussageabsicht trägt, etwa eine Ankündigung, eine Warnung oder eine Erzählung. Trage einen Abschnitt daraus vor und halte in drei Sätzen fest, welche Textfunktion dieser Abschnitt hat und mit welchen Mitteln du sie hörbar machst.",
+				"model": "Ich habe einen Abschnitt aus einer Erzählung gewählt, in dem eine Figur einen Abschied ankündigt. Die Textfunktion ist Ankündigung, nicht Abschied: Die Figur kündigt an, dass sie gehen wird, und der Abschnitt endet mit dem Satz, dass sie den Wagen holen müsse, der auf der anderen Seite wartet. Die Funktion zeigt sich an zwei Stellen. Erstens kündigt die Figur an, statt Abschied zu nehmen, weil sie den Wagen nennt und nicht den Abschied. Zweitens trägt das Modalverb eine Ankündigung, keine Absicht. Meine Gestaltung: Ich setze vor dem Modalverb eine Pause, weil erst die Pause den Abschied als Ankündigung hörbar macht. Ich betone das Verb, das das Weggehen benennt, und senke die Stimme am Ende ab, weil der Text nicht schließt, sondern öffnet. So trägt die Stimme die Textfunktion, ohne dass ich sie erklären muss.",
+				"criteria": [
+					"Textfunktion des gewählten Abschnitts benannt",
+					"Abschnitt an zwei Stellen sinngestaltend vorgetragen",
+					"Wirkung der eingesetzten Mittel in drei Sätzen begründet"
+				]
+			}
+		},
+		"visual": {
+			"kind": "sentence",
+			"title": "Vom Text zur sinngestaltenden Stimme",
+			"steps": [
+				{
+					"label": "Erschließen",
+					"text": "Textfunktion bestimmen",
+					"detail": "Du klärst zuerst, ob der Text fordert, bittet, feststellt oder warnt. Erst diese Bestimmung entscheidet, welche Mittel du setzen willst.",
+					"blocks": [
+						{
+							"text": "Forderung, Bitte oder Frage",
+							"label": "Funktion",
+							"tone": "subject"
+						},
+						{
+							"text": "Adressaten und Textsorte",
+							"label": "Kontext",
+							"tone": "predicate"
+						},
+						{
+							"text": "Kernstelle im Text finden",
+							"label": "Stelle",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Setzen",
+					"text": "Mittel bewusst wählen",
+					"detail": "Jede Markierung bekommt ein Mittel: eine Pause vor der Wendung, eine Betonung auf dem Schlüsselverb, ein Tempowechsel an der Änderung.",
+					"blocks": [
+						{
+							"text": "Pause vor der Wendung",
+							"label": "Pause",
+							"tone": "subject"
+						},
+						{
+							"text": "Betonung des Schlüsselverbs",
+							"label": "Betonung",
+							"tone": "predicate"
+						},
+						{
+							"text": "Tempo an der Textfunktion",
+							"label": "Tempo",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Prüfen",
+					"text": "Wirkung prüfen",
+					"detail": "Nach dem Vortrag prüfst du, ob die Zuhörenden die Wendung bemerkt haben. Fehlt die Wirkung, liegt die Markierung noch nicht auf der richtigen Höhe.",
+					"blocks": [
+						{
+							"text": "Gestaltung passt zum Text",
+							"label": "Passung",
+							"tone": "subject"
+						},
+						{
+							"text": "Vortrag vor der Gruppe",
+							"label": "Probe",
+							"tone": "predicate"
+						},
+						{
+							"text": "Unsichere Stelle wiederholen",
+							"label": "Nacharbeit",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Text erschließen",
+						"label": "Start",
+						"tone": "subject"
+					},
+					{
+						"text": "Pause, Betonung, Tempo setzen",
+						"label": "Mittel",
+						"tone": "predicate"
+					},
+					{
+						"text": "Textfunktion hörbar machen",
+						"label": "Ziel",
+						"tone": "detail"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "dfos12-frei-sprechen-fachwortschatz",
+		"stage": "sprechen",
+		"title": "Frei sprechen mit Fachwortschatz",
+		"skill": "Sprich frei, strukturiert und themengerecht über ein Thema und setze Fachwortschatz so ein, dass dein Publikum ihn versteht und anwenden kann.",
+		"bindings": [
+			"1.2"
+		],
+		"paragraphs": [
+			"Frei sprechen heißt, einen vorbereiteten Plan im Kopf zu tragen und nicht abzulesen. Der Plan besteht aus wenigen angekündigten Schritten, damit die Zuhörenden jederzeit wissen, wo sie sich befinden: ein Einstieg, der das Thema öffnet, die Position, die Argumente, ein Gegenargument mit Entkräftung und ein Fazit, das eine Entscheidung anstößt. Fachwortschatz setzt du zielgerichtet ein. In der zwölften Klasse heißt das: Du verwendest die Begriffe, die in deinem Kurs einheitlich benutzt werden, und erklärst sie so, dass dein Publikum sie mit dem eigenen Wissen verbinden kann. Ein Begriff, den du nur nennst, wirkt wie auswendig gelerntes Wissen; ein Begriff, den du am Beispiel erläuterst, wirkt wie Werkzeugkenntnis. Entscheidend ist die Auswahl: Für einen freien Vortrag genügen wenige zentrale Begriffe, die du tragen kannst. Wer fünf Begriffe nennt und keinen erklärt, wirkt unsicher, wer zwei Begriffe sicher nutzt, wirkt fachlich. Neben dem Wortschatz zählt die Anrede: Du wählst die Erklärung, die deine Zuhörenden brauchen, und du überprüfst am Ende, ob dein Publikum die Aussage ohne Fachsprache wiedergeben könnte.",
+			"Beispiel: Deniz Aydin hält in der Kursgruppe einen freien Vortrag über den Einsatz von künstlicher Intelligenz im Deutschunterricht. Ihr Plan hat fünf Schritte: ein Beispiel aus dem Alltag als Einstieg, ihre Position, zwei Argumente, ein Gegenargument mit Entkräftung und eine Empfehlung, über die die Kursgruppe abstimmt. Ihr erster Fachbegriff ist die Rezeptionshaltung, also die Haltung, mit der ein Text aufgenommen wird. Sie erklärt ihn, indem sie einen erfundenen Chatverlauf zeigt, in dem dieselbe Meldung einmal sarkastisch und einmal aufrichtig gelesen wird. Ihr zweiter Begriff ist das Textsortenwissen, also die Erwartung, die an eine Textsorte geknüpft ist. Sie erläutert es am Vergleich zwischen einer Nachricht und einem Werbetext: Dieselbe Information wirkt in der einen Gattung glaubwürdig und in der anderen nicht. Den Rückzug hält sie sprachlich einfach: Sie nennt die Fachbegriffe nur dort, wo sie etwas tragen, und ersetzt sie sonst durch Alltagswörter. So klingt ihr Vortrag fachlich, ohne abzulesen, und die Kursgruppe kann beide Begriffe in eigenen Worten wiedergeben."
+		],
+		"material": "Freier Vortrag von Deniz Aydin in der Kursgruppe (fiktiver Auszug):\n„Ich beginne mit etwas, das euch allen passiert ist: Ihr habt eine Nachricht bekommen und habt sie gleich gelesen, ohne weiter nachzudenken. Genau das will ich heute ansprechen. Meine Position: Künstliche Intelligenz kann im Deutschunterricht nützlich sein, aber sie darf nicht bestimmen, was ein Text bedeutet. Zwei Argumente: Erstens spart ein Werkzeug Zeit, die wir sonst für das Lesen brauchen. Zweitens erzeugt es Texte, die glatt klingen und trotzdem wenig tragen. Ein Gegenargument: Ich habe gehört, wer sich beim Formulieren helfen lässt, verliere den eigenen Stil. Das stimmt, wenn man die Formulierung abgibt. Deshalb nenne ich zwei Begriffe: Die Rezeptionshaltung meint die Haltung, mit der ein Text aufgenommen wird. Erklären kann ich das mit einem erfundenen Chatverlauf, in dem dieselbe Meldung einmal sarkastisch und einmal aufrichtig gelesen wird; die Meldung bleibt gleich, die Haltung ändert sich. Und das Textsortenwissen meint die Erwartung, die an eine Textsorte geknüpft ist: Dieselbe Information wirkt in einer Nachricht glaubwürdig und in einem Werbetext nicht. Meine Empfehlung: Die Kursgruppe probiert ein Werkzeug zwei Wochen lang nur für das Formulieren aus und stimmt danach ab, ob es bleibt.“",
+		"materialLabel": "Freier Vortrag mit zwei Fachbegriffen",
+		"sourceIds": [
+			"lehrplan",
+			"dwds"
+		],
+		"takeaway": "Ankündige wenige Schritte, trage nur Fachbegriffe, die du erklären kannst, und prüfe am Ende, ob dein Publikum sie mit eigenen Worten wiedergeben könnte.",
+		"lehrplan": "D12 · 1.2",
+		"check": {
+			"wrong": "So viele Fachbegriffe wie möglich nennen, damit die fachliche Kompetenz sichtbar wird",
+			"explanation": "Fachwortschatz wirkt nur, wenn er erklärt und angewendet wird. Wenige sicher genutzte Begriffe zeigen Fachwissen, ein unerklärter Haufen von Begriffen wirkt dagegen wie auswendig gelerntes Wissen."
+		},
+		"cases": [
+			{
+				"prompt": "Wodurch wird ein freier Vortrag strukturiert?",
+				"options": [
+					"Dadurch, dass die Zuhörenden jederzeit erkennen, welcher Schritt kommt und warum.",
+					"Dadurch, dass jeder Satz mit einem Fachbegriff beginnt.",
+					"Dadurch, dass der Vortrag möglichst kurz gehalten wird."
+				],
+				"answer": "Dadurch, dass die Zuhörenden jederzeit erkennen, welcher Schritt kommt und warum.",
+				"feedback": "Struktur entsteht durch angekündigte Schritte und nachvollziehbare Übergänge. Fachbegriffe in jedem Satz oder Kürze ersetzen den roten Faden nicht."
+			},
+			{
+				"prompt": "Wie erklärst du einen Fachbegriff so, dass dein Publikum ihn nutzen kann?",
+				"options": [
+					"Mit einem Beispiel, das die Besonderheit des Begriffs sichtbar macht.",
+					"Mit der Definition aus dem Lehrbuch, wortgetreu vorgetragen.",
+					"Gar nicht, denn Fachbegriffe richten sich nur an Fachleute."
+				],
+				"answer": "Mit einem Beispiel, das die Besonderheit des Begriffs sichtbar macht.",
+				"feedback": "Ein Beispiel aus der Erfahrungswelt des Publikums zeigt den Begriff am Kontrast und macht ihn anwendbar. Eine Lehrbuchdefinition bleibt für die Zuhörenden meist unverbunden."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Analysiere den Vortrag von Deniz. Markiere jeden angekündigten Schritt und notiere daneben die Ankündigungsformulierung. Suche anschließend beide Fachbegriffe heraus, notiere ihre Erklärung und das Beispiel, an dem sie erklärt werden. Stelle den roten Faden in einer Karte mit fünf Stichpunkten dar.",
+				"model": "Meine Analyse: Schritt eins ist der Einstieg, angekündigt mit dem Satz, dass ich mit etwas beginne, das euch allen passiert ist. Schritt zwei ist die Position, angekündigt mit den Worten Meine Position. Schritt drei sind die beiden Argumente, angekündigt mit Erstens und Zweitens. Schritt vier ist das Gegenargument mit Entkräftung, angekündigt mit dem Satz, ich habe gehört. Schritt fünf ist die Empfehlung, angekündigt mit Meine Empfehlung. Der erste Fachbegriff ist die Rezeptionshaltung, erklärt über den erfundenen Chatverlauf, in dem dieselbe Meldung einmal sarkastisch und einmal aufrichtig gelesen wird. Der zweite Begriff ist das Textsortenwissen, erklärt am Vergleich zwischen Nachricht und Werbetext. Meine Karte: Einstieg aus dem Alltag, Position, zwei Argumente, Gegenargument mit Entkräftung, Abstimmungsempfehlung.",
+				"criteria": [
+					"Alle fünf Schritte mit Ankündigungsformulierung erfasst",
+					"Beide Fachbegriffe mit Erklärung und Beispiel benannt",
+					"Roter Faden als Karte mit fünf Stichpunkten dargestellt"
+				]
+			},
+			"2": {
+				"prompt": "Halte einen freien Vortrag von zwei Minuten über ein Thema aus deinem Kurs. Wähle zwei Fachbegriffe, die in deinem Unterricht einheitlich benutzt werden, kündige fünf Schritte an, erläutere beide Begriffe an je einem Beispiel und ende mit einer Empfehlung, über die die Kursgruppe entscheiden kann.",
+				"model": "Mein Thema ist die Textsorten in Prüfungsklausuren. Mein Einstieg: Ihr habt im Deutschunterricht schon Texte unterschiedlicher Sorten gelesen, ohne sie so zu nennen; heute will ich darüber sprechen, warum das mehr bringt. Meine Position: Wer die Textsorte erkennt, liest gezielter und schreibt sicherer. Mein erstes Argument: Eine Nachricht und ein Werbetext liefern dieselbe Information, aber nur die Nachricht gilt als glaubwürdig; das erklärt das Textsortenwissen. Mein zweites Argument: Wer den Text auf seine Rezeptionshaltung hin liest, erkennt schneller, ob er überzeugen oder nur unterhalten soll. Mein Gegenargument: Die Bestimmung der Textsorte kostet Zeit, die wir im Klausurstreppeln nicht haben. Ich räume ein, dass das stimmt, halte es aber für lösbar, wenn ein Satz zur Textsorte genügt. Meine Empfehlung: Die Kursgruppe kennzeichnet in jeder Klausur zuerst die Textsorte und entscheidet danach, welcher Hinweis zu ihr passt.",
+				"criteria": [
+					"Fünf Schritte sind angekündigt und gehen logisch ineinander über",
+					"Beide Fachbegriffe sind am Beispiel erklärt",
+					"Fazit formuliert eine Entscheidung für die Kursgruppe"
+				]
+			}
+		},
+		"visual": {
+			"kind": "outline",
+			"title": "Der rote Faden eines freien Vortrags",
+			"steps": [
+				{
+					"label": "Aufbau",
+					"text": "Von der Frage zur Position",
+					"detail": "Der Einstieg holt die Zuhörenden ab, die Position steht vor dem ersten Argument. Beides wird angesagt, damit der rote Faden für alle sichtbar ist.",
+					"blocks": [
+						{
+							"label": "1",
+							"text": "Einstieg aus dem Alltag",
+							"tone": "depth-0"
+						},
+						{
+							"label": "1.1",
+							"text": "Beobachtung, die das Thema öffnet",
+							"tone": "depth-1"
+						},
+						{
+							"label": "2",
+							"text": "Position in einem Satz",
+							"tone": "depth-0"
+						},
+						{
+							"label": "2.1",
+							"text": "Position vor dem ersten Argument",
+							"tone": "depth-1"
+						}
+					]
+				},
+				{
+					"label": "Stützung",
+					"text": "Argumente und Gegenargument",
+					"detail": "Jedes Argument wird mit einem Beispiel belegt, damit es überprüfbar bleibt. Ein Gegenargument zeigt, dass du die Debatte kennst und nicht gegen eine schwache Fassung argumentierst.",
+					"blocks": [
+						{
+							"label": "3",
+							"text": "Argumente mit Beispiel",
+							"tone": "depth-0"
+						},
+						{
+							"label": "3.1",
+							"text": "Erstes Argument mit Alltagsbeispiel",
+							"tone": "depth-1"
+						},
+						{
+							"label": "3.2",
+							"text": "Zweites Argument mit Gegenprobe",
+							"tone": "depth-2"
+						},
+						{
+							"label": "4",
+							"text": "Gegenargument und Entkräftung",
+							"tone": "depth-0"
+						},
+						{
+							"label": "4.1",
+							"text": "Einwand zuerst anerkennen",
+							"tone": "depth-1"
+						}
+					]
+				},
+				{
+					"label": "Schluss",
+					"text": "Fazit und Empfehlung",
+					"detail": "Das Fazit greift die Position noch einmal auf und mündet in einer Empfehlung, die die Zuhörenden mitentscheiden können. So endet der Vortrag offen und handlungsfähig.",
+					"blocks": [
+						{
+							"label": "5",
+							"text": "Fazit greift die Position auf",
+							"tone": "depth-0"
+						},
+						{
+							"label": "5.1",
+							"text": "Fazit in eigenen Worten",
+							"tone": "depth-1"
+						},
+						{
+							"label": "5.2",
+							"text": "Empfehlung für die Kursgruppe",
+							"tone": "depth-2"
+						},
+						{
+							"label": "6",
+							"text": "Anschluss an die Diskussion",
+							"tone": "depth-0"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"label": "1",
+						"text": "Thema und Publikum klären",
+						"tone": "depth-0"
+					},
+					{
+						"label": "1.1",
+						"text": "Worum geht es und wen interessiert",
+						"tone": "depth-1"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "dfos12-referieren-materialien",
+		"stage": "sprechen",
+		"title": "Referieren mit Materialien und Medien",
+		"skill": "Referiere über ein komplexes Thema und binde Materialien und Medien so ein, dass sie deinen Vortrag tragen und die Zuhörenden nicht ablenken.",
+		"bindings": [
+			"1.2"
+		],
+		"paragraphs": [
+			"Referieren heißt, über ein komplexes Thema zu sprechen und dabei fremde Materialien so einzubeziehen, dass die Zuhörenden sie einordnen können. Dazu brauchst du für jedes Medium drei Angaben: Was zeigt es, wozu dient es, und woher stammt es. Die erste Angabe bindet das Medium an die Stelle im Vortrag, die zweite gibt ihm eine Aufgabe, die dritte macht es überprüfbar. Fehlt eine der drei Angaben, entsteht eines von zwei Problemen: Das Medium wird zur bloßen Dekoration, oder die Zuhörenden wissen nicht, worauf sie achten sollen. Unterschiedliche Gattungen tragen unterschiedliche Aufgaben. Eine Übersicht zeigt die Struktur, ein Beleg stützt eine einzelne Aussage, und ein Anschauungsbild macht einen Ort oder Gegenstand sichtbar. In der zwölften Klasse kommt eine vierte Aufgabe hinzu: Material muss zu den Adressaten passen. Ein Auszug, den die Zuhörenden nicht einordnen können, braucht einen kurzen Hinweis auf Gattung und Ort, sonst bleibt er folgenlos. Außerdem lohnt der Blick auf den Rhythmus: Das Medium erscheint dort, wo es eine Frage beantwortet oder vertieft, und die Zuhörenden sehen es genau dann, wenn sie es brauchen. Nicht jedes Medium muss sichtbar sein: Ein Handout kann die Nacharbeit tragen, statt den Vortrag zu unterbrechen.",
+			"Beispiel: Tarek Özdemir referiert über die Frage, ob die Stadt den Schulweg der Kursgruppe verändern soll, und bindet drei Materialien ein. Die erste Folie ist eine Karte mit drei möglichen Wegen und erfüllt die Aufgabe Übersicht; er sagt dazu: Diese Karte zeigt euch zuerst, welche drei Wege wir diskutieren. Die zweite Folie ist eine Tabelle mit Ergebnissen einer fiktiven Befragung der Kursgruppe; sie ist ein Beleg, und er nennt die Herkunft: Die Zahlen stammen aus einer Befragung von 34 Schülerinnen und Schülern unserer Oberstufe, die wir im November durchgeführt haben. Das dritte Medium ist ein Foto des betroffenen Fußwegs; es ist eine Anschauung, und er sagt ausdrücklich: Das Bild zeigt nur den Ort, es ist kein Beleg. So weiß das Publikum bei jedem Medium, wozu es da ist. In der Planung notiert er zusätzlich, an welcher Stelle des Vortrags welches Medium erscheint und was er sagt, während es eingeblendet wird. Die Handout-Frage entscheidet er so: Das Handout bekommt ihr am Ende, weil es die Zahlen enthält, die ich nur kurz zeige."
+		],
+		"material": "Referatsskript von Tarek Özdemir (fiktiv, Auszug aus dem Referat „Drei Wege zum Schulweg“):\n„Ich zeige euch zuerst diese Karte. Sie zeigt die drei Wege, die wir heute diskutieren: der direkte Weg am Fluss, der Weg über die alte Pflanzbrücke und der Busweg über den Markt. Die Karte ist eine Übersicht, sie gibt unseren roten Faden vor. Als Nächstes kommt diese Tabelle. Sie zeigt, wie lange die drei Wege bei Regen und bei trockener Witterung dauern. Die Zahlen stammen aus einer Befragung von 34 Schülerinnen und Schülern unserer Oberstufe, die wir im November durchgeführt haben; sie ist also ein Beleg für meine Aussage, dass der Umweg nicht immer der schnellste Weg ist. Jetzt das Bild: Es zeigt den Abschnitt des Weges, um den es geht, mit dem alten Pflanzbrückenbogen im Hintergrund. Das Bild ist eine Anschauung. Es belegt nichts, es macht nur den Ort sichtbar, über den wir sprechen. Die vollständige Tabelle mit allen Werten bekommt ihr als Handout am Ende, damit ihr sie in der Pause in Ruhe ansehen könnt.“",
+		"materialLabel": "Referatsskript mit drei Medien",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Sag zu jedem Medium, was es zeigt, wozu es dient und woher es stammt, und blende es dort ein, wo es eine Frage beantwortet.",
+		"lehrplan": "D12 · 1.2",
+		"check": {
+			"wrong": "Viele Folien einbauen, damit der Vortrag nach Material aussieht und die Zuhörenden etwas zu sehen bekommen",
+			"explanation": "Material ohne Funktion lenkt vom Vortrag ab. Erst die drei Angaben zu zeigen, wozu und woher machen den Einsatz nachvollziehbar und verhindern, dass eine Folie nur Dekoration bleibt."
+		},
+		"cases": [
+			{
+				"prompt": "Welche Angaben brauchst du zu jedem eingeblendeten Medium?",
+				"options": [
+					"Was es zeigt, wozu es dient und woher es stammt.",
+					"Wie lange es eingeblendet wird und welche Schriftgröße du wählst.",
+					"Dass es ohne Umwege erklärbar ist, damit keine Rückfragen entstehen."
+				],
+				"answer": "Was es zeigt, wozu es dient und woher es stammt.",
+				"feedback": "Diese drei Angaben verbinden das Medium mit deiner Aussage. Schriftgröße und Dauer sind technische Angaben; sie sagen nichts darüber, welche Aufgabe das Medium im Vortrag trägt."
+			},
+			{
+				"prompt": "Wozu dient das Foto des Fußwegs in Tareks Referat?",
+				"options": [
+					"Es veranschaulicht den Ort und ist ausdrücklich kein Beleg.",
+					"Es belegt die Wirksamkeit des Umwegs.",
+					"Es ersetzt die Tabelle, damit der Vortrag kürzer wird."
+				],
+				"answer": "Es veranschaulicht den Ort und ist ausdrücklich kein Beleg.",
+				"feedback": "Tarek unterscheidet Anschauung und Beleg. Ein Bild kann einen Ort zeigen, trägt aber keine Wirkungsaussage über Wege oder Zeiten, und es ersetzt auch die Tabelle nicht."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Markiere im Referatsskript jede Stelle, an der ein Medium eingebunden wird. Ordne jedem Medium die Aufgabe Übersicht, Beleg oder Anschauung zu und notiere jeweils die Herkunftsangabe. Formuliere anschließend einen Satz, der das Handout als Material für die Zuhörenden begründet.",
+				"model": "Die Karte erscheint nach dem ersten Satz und erfüllt die Aufgabe Übersicht; Tarek sagt, sie zeigt die drei Wege, die wir diskutieren, und gebe unseren roten Faden vor. Die Tabelle folgt mit dem Hinweis, dass sie die Dauer der Wege zeigt; sie ist ein Beleg, und ihre Herkunft nennt er: Sie stammen aus einer Befragung von 34 Schülerinnen und Schülern der Oberstufe, die im November durchgeführt wurde. Das Bild ist eine Anschauung, und Tarek grenzt es selbst ab: Es zeigt nur den Ort, es belegt nichts. Der Satz zum Handout lautet: Die vollständige Tabelle mit allen Werten bekommt ihr am Ende, weil sie die Werte enthält, die ich im Vortrag nur kurz zeige. Damit trägt das Handout die Nacharbeit, ohne den Vortrag zu unterbrechen.",
+				"criteria": [
+					"Jedes Medium einer Aufgabe zugeordnet",
+					"Herkunftsangaben benannt",
+					"Handout als Material für die Zuhörenden begründet"
+				]
+			},
+			"2": {
+				"prompt": "Entwirf für dein eigenes Referat eine Medienliste mit drei Medien aus unterschiedlichen Gattungen. Formuliere zu jedem Medium einen Ankersatz, eine Aufgabe und die Herkunftsangabe. Notiere außerdem, an welcher Stelle deines Vortrags es erscheint und was du sagst, während es eingeblendet ist.",
+				"model": "Mein Thema ist der Schulhof in der Pause. Als Übersicht zeige ich eine Skizze mit drei Zonen: Sitzfläche, Spielfläche und Rückzugsort. Dazu sage ich: Diese Skizze zeigt euch zuerst, wovon ich rede und wo die Pausenzeit bisher hingeht. Als Beleg verwende ich eine Tabelle mit der Auswertung einer fiktiven Pausenbeobachtung, die ich in drei Klassen durchgeführt habe; die Herkunft nenne ich: Die Zahlen stammen aus einer Beobachtung von 41 Pausen in drei Kursen der Oberstufe im November. Als Anschauung zeige ich ein Foto der überfüllten Treppe, und ich sage: Das Bild macht nur die Situation sichtbar, es ist kein Beleg. Die Skizze erscheint nach dem Einstieg, die Tabelle im zweiten Teil, wenn es um die Folgen geht, das Foto unmittelbar vor meiner Empfehlung. Das Handout enthält Tabelle und Skizze.",
+				"criteria": [
+					"Drei Medien verschiedener Gattungen mit je einer Aufgabe",
+					"Zu jedem Medium Ankersatz und Herkunft angegeben",
+					"Einsatzort im Vortrag und Kommentar festgehalten"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Drei Medien, drei Aufgaben",
+			"steps": [
+				{
+					"label": "Übersicht",
+					"text": "Struktur sichtbar machen",
+					"detail": "Eine Übersicht kommt an den Anfang, damit die Zuhörenden sofort wissen, wie der Vortrag aufgebaut ist. Du sagst dazu, welche Gliederung sie sehen.",
+					"blocks": [
+						{
+							"text": "Gliederung oder Grafik",
+							"label": "Medium",
+							"tone": "subject"
+						},
+						{
+							"text": "Zeigt den roten Faden",
+							"label": "Aufgabe",
+							"tone": "predicate"
+						},
+						{
+							"text": "Kommt an den Anfang",
+							"label": "Ort",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Beleg",
+					"text": "Aussage stützen",
+					"detail": "Ein Beleg stützt die Aussage, an der du gerade arbeitest. Du nennst die Herkunft im selben Moment, damit die Stützung nachvollziehbar bleibt.",
+					"blocks": [
+						{
+							"text": "Tabelle oder Auszug",
+							"label": "Medium",
+							"tone": "subject"
+						},
+						{
+							"text": "Stützt genau eine Aussage",
+							"label": "Aufgabe",
+							"tone": "predicate"
+						},
+						{
+							"text": "Herkunft wird genannt",
+							"label": "Ort",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Anschauung",
+					"text": "Ort sichtbar machen",
+					"detail": "Eine Anschauung macht den Ort oder Gegenstand begreiflich. Du grenzt sie im Vortrag ausdrücklich ab, damit sie nicht als Beleg gelesen wird.",
+					"blocks": [
+						{
+							"text": "Foto oder Ansichtskarte",
+							"label": "Medium",
+							"tone": "subject"
+						},
+						{
+							"text": "Macht den Ort begreiflich",
+							"label": "Aufgabe",
+							"tone": "predicate"
+						},
+						{
+							"text": "Ausdrücklich kein Beleg",
+							"label": "Grenze",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Wozu dient das Medium?",
+						"label": "Grundfrage",
+						"tone": "subject"
+					},
+					{
+						"text": "Jede Angabe im Vortrag",
+						"label": "Regel",
+						"tone": "detail"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "dfos12-vortrag-mittel-wirkung",
+		"stage": "sprechen",
+		"title": "Sprachliche, nonverbale und paraverbale Mittel im Vortrag",
+		"skill": "Setze sprachliche, nonverbale und paraverbale Mittel gezielt ein, um Interesse zu wecken, Verständlichkeit zu sichern und deinen Standpunkt überzeugend darzulegen.",
+		"bindings": [
+			"1.2"
+		],
+		"paragraphs": [
+			"Zu einem Vortrag gehört mehr als der Inhalt: Die Stimme trägt die Aussage, der Körper zeigt die Haltung, und die Wortwahl setzt den Rahmen. Sprachliche Mittel sind alles, was du am Wortlaut änderst: Wortwahl, Satzbau, Wiederholung, Contrast und Wiederaufnahme. Nonverbale Mittel sind Stand, Blick, Gestik und Mimik. Paraverbale Mittel sind alles, was die Stimme betrifft: Lautstärke, Tempo, Pause, Tonhöhe und Stimmqualität. Die drei Ebenen wirken nur zusammen. Eine leise, gepresste Stimme wirkt drängend, senkt aber die Verständlichkeit, wenn der Raum groß ist. Eine aufgestreckte Hand mitten im Satz kann die Aussage brechen. Umgekehrt kann ein Satz mit einer betonten Wendung und einer kurzen Pause genau den Punkt machen, an dem die Zuhörenden zweifelten. Deshalb beginnt die Vorbereitung mit der Frage: Welche Wirkung will ich an dieser Stelle? Nicht mit der Frage, welche Mittel mir gefallen. Zu jeder Stelle gehören also zwei Angaben: die beabsichtigte Wirkung und das passende Mittel. Erst dann übst du, und erst dann prüfst du, ob die Zuhörenden die beabsichtigte Wirkung bemerken. Das ist der Unterschied zwischen Sprechen und Führen.",
+			"Beispiel: Nils Ferreira eröffnet sein Schulreferat über die Ausstattung des Sportplatzes mit dem Satz: Ich beginne mit einer Frage: Wer hat auf diesem Platz schon einmal einen Ball verloren? Für die Zuhörenden ist der Satz entweder eine echte Frage oder ein rhetorischer Köder, und genau daran entscheidet sich, ob sie zuhören. In der sachlichen Variante spricht er gleichmäßig, hält den Stand ruhig, schaut in die Reihen und senkt am Satzende die Stimme leicht ab: Die Frage klingt dann wie eine Einladung, mitzudenken, und die Aussage des Referats steht ruhig im Raum. In der drängenden Variante wird die Stimme am Ende leiser, die Hand bleibt offen, und ein Schritt nach vorn schließt den Satz ab: Die Frage fordert jetzt eine Antwort, und die Zuhörenden spüren, dass sie gefragt sind. In der humorvollen Variante setzt er vor der Frage eine längere Pause, hebt die Brauen und lässt die Formulierung stehen: Die Anwesenden ergänzen die Pointe selbst, und die Gruppe lacht mit, statt daneben zu stehen. Der Wortlaut bleibt in allen drei Varianten gleich, nur die Mittel ändern sich. Was die Übung am Ende sichtbar macht, ist die Stelle, an der die Beabsichtigung noch nicht stimmig war."
+		],
+		"material": "Referatsskript von Nils Ferreira (fiktiv, Auszug aus dem Schulreferat „Unser Sportplatz“):\n„Ich beginne mit einer Frage: Wer hat auf diesem Platz schon einmal einen Ball verloren? Ich stelle die Frage deshalb, weil wir über Zahlen gesprochen haben und nicht darüber, wie sich der Platz anfühlt. Belegt ist, dass der Platz seit zwei Jahren ohne Pflege bleibt, und trotzdem stehen dort an jedem Nachmittag Kinder. Unser Platz ist also nicht das Problem, sondern unsere Entscheidung, ihn so zu lassen. Am Ende zeige ich euch drei Vorschläge, die alle innerhalb von vier Wochen umsetzbar wären. Ich beginne mit einer Frage: Wer hat auf diesem Platz schon einmal einen Ball verloren?“",
+		"materialLabel": "Referatsskript eines Schülers",
+		"sourceIds": [
+			"lehrplan",
+			"tucholsky-ratschlaege"
+		],
+		"takeaway": "Lege vor dem Vortrag an jeder Stelle die beabsichtigte Wirkung fest und wähle dazu die passenden sprachlichen, paraverbalen und nonverbalen Mittel.",
+		"lehrplan": "D12 · 1.2",
+		"check": {
+			"wrong": "Stimme, Haltung und Wortwahl möglichst gleichmäßig halten, damit die Zuhörenden nichts überdeuten",
+			"explanation": "Wirkung entsteht aus dem Zusammenspiel der drei Ebenen. Wer alles gleich macht, kann den Unterschied zwischen sachlich, drängend und humorvoll nicht herstellen und verliert die Führung über die Aufmerksamkeit der Zuhörenden."
+		},
+		"cases": [
+			{
+				"prompt": "Welche Mittel gehören zu den paraverbalen Mitteln?",
+				"options": [
+					"Lautstärke, Tempo, Pause und Tonhöhe.",
+					"Stand, Gestik und Mimik.",
+					"Wortwahl, Wiederholung und Satzbau."
+				],
+				"answer": "Lautstärke, Tempo, Pause und Tonhöhe.",
+				"feedback": "Paraverbal betrifft die Stimme, nonverbal den Körper und den Blick; die Wort- und Satzebene ist die sprachliche Ebene."
+			},
+			{
+				"prompt": "Was bewirkt eine kurze Pause nach einer Frage an die Zuhörenden?",
+				"options": [
+					"Sie gibt den Zuhörenden Zeit zum Nachdenken und lässt die Frage wirken.",
+					"Sie verkürzt deinen Vortrag auf die zur Verfügung stehende Zeit.",
+					"Sie signalisiert, dass du die Frage selbst beantworten willst."
+				],
+				"answer": "Sie gibt den Zuhörenden Zeit zum Nachdenken und lässt die Frage wirken.",
+				"feedback": "Die Pause richtet die Aufmerksamkeit auf die Anwesenden; als Ausweg aus der Frage verleugnet sie gerade die eigene Verantwortung für den Vortrag."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Vortrage den Einstieg aus dem Skript dreimal: einmal sachlich, einmal drängend, einmal humorvoll. Notiere für jede Variante, welches sprachliche, welches paraverbale und welches nonverbale Mittel die Wirkung erzeugt, und begründe deine Wahl mit einer Stelle im Text.",
+				"model": "Sachlich: Ich spreche gleichmäßig, bleibe ruhig stehen, schaue in die Reihen und senke am Satzende die Stimme leicht ab. Das sprachliche Mittel ist die unveränderte Formulierung der Frage, das paraverbale sind das ruhige Tempo und das leise Satzende, das nonverbale der ruhige Stand mit dem Blick in die Reihen. Die Wirkung ist, dass die Frage als Einladung zum Mitdenken wirkt. Drängend: Die Stimme wird am Ende leiser, die Hand bleibt offen, und ein Schritt nach vorn schließt den Satz ab. Das sprachliche Mittel ist die Betonung von verloren, das paraverbale sind die sinkende Stimme und die kurze Pause, das nonverbale der Schritt nach vorn. Die Wirkung ist, dass die Zuhörenden eine Antwort erwarten. Humorvoll: Ich setze vor der Frage eine längere Pause, hebe die Brauen und lasse den Satz ohne Erklärung stehen. Das sprachliche Mittel ist die doppelte Bedeutung von verloren, das paraverbale die längere Pause, das nonverbale die gehobenen Brauen. Die Gruppe ergänzt die Pointe selbst und lacht mit.",
+				"criteria": [
+					"Drei Varianten mit je eigener Mittelkombination",
+					"Wirkung an einer konkreten Textstelle begründet",
+					"Unterschied zwischen sprachlich, paraverbal und nonverbal benannt"
+				]
+			},
+			"2": {
+				"prompt": "Entwirf die ersten drei Sätze eines eigenen Vortrags über ein Thema aus deinem Kurs. Lege für jeden Satz fest, welche Wirkung er haben soll und welches Mittel du dafür einsetzt. Führe die Wirkung anschließend mit einer Gruppe durch und frage nach, was angekommen ist.",
+				"model": "Mein Thema ist die Einführung digitaler Lerngeräte. Satz eins soll neugierig machen: Ich beginne mit einer Frage aus unserem Alltag, halte den Blickkontakt und senke die Stimme am Ende. Satz zwei soll sachlich orientieren: Ich nenne zuerst die Zahl der Geräte, die wir haben, und bleibe dabei ruhig stehen. Satz drei soll Position beziehen: Ich sage leise und deutlich, dass die Zahl allein nichts entscheidet. Die Gruppe meldet zurück, dass Frage und Position angekommen sind, der zweite Satz aber zu trocken klang. Darum überarbeite ich ihn und setze dort eine kurze Pause sowie ein Beispiel aus der Pause zwischen den Kursen ein, damit die Zahl hängen bleibt.",
+				"criteria": [
+					"Jeder der drei Sätze hat eine benannte Zielwirkung",
+					"Zu jedem Satz passt ein stimmliches, körperliches oder sprachliches Mittel",
+					"Rückmeldung der Gruppe fließt in die Überarbeitung ein"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Ein Satz, drei Wirkungen",
+			"steps": [
+				{
+					"label": "Sachlich",
+					"text": "Gleichmäßig und ruhig",
+					"detail": "Die sachliche Variante setzt auf Verlässlichkeit. Stimme und Stand bleiben ruhig, und die Frage wirkt als Einstieg, nicht als Aufforderung zum Widerspruch.",
+					"blocks": [
+						{
+							"text": "Gleichmäßig, ohne Spitze",
+							"label": "Sachlich",
+							"tone": "subject"
+						},
+						{
+							"text": "Stimme ruhig, Blick zur Reihe",
+							"label": "Stimme",
+							"tone": "predicate"
+						},
+						{
+							"text": "Frage klingt wie Einladung",
+							"label": "Wirkung",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Drängend",
+					"text": "Leise, kurz, nah",
+					"detail": "Die drängende Variante will eine Reaktion. Leiser werdende Stimme, ein Schritt nach vorn und eine kurze Pause richten die Aufmerksamkeit auf die Anwesenden.",
+					"blocks": [
+						{
+							"text": "Leise, langsam, kurze Pause",
+							"label": "Drängend",
+							"tone": "subject"
+						},
+						{
+							"text": "Offene Hand, Schritt nach vorn",
+							"label": "Körper",
+							"tone": "predicate"
+						},
+						{
+							"text": "Die Frage fordert eine Antwort",
+							"label": "Wirkung",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Humorvoll",
+					"text": "Pause, Brauen, offenes Ende",
+					"detail": "Die humorvolle Variante nutzt die längere Pause und die gehobenen Brauen, damit die Anwesenden selbst auf die Frage reagieren. Der doppelte Sinn im Text trägt die Ironie.",
+					"blocks": [
+						{
+							"text": "Pause, Brauen, offenes Ende",
+							"label": "Humorvoll",
+							"tone": "subject"
+						},
+						{
+							"text": "Doppelte Bedeutung im Text",
+							"label": "Sprache",
+							"tone": "predicate"
+						},
+						{
+							"text": "Die Gruppe lacht mit",
+							"label": "Wirkung",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Welche Wirkung ist geplant?",
+						"label": "Grundfrage",
+						"tone": "subject"
+					},
+					{
+						"text": "Dann Mittel auswählen",
+						"label": "Regel",
+						"tone": "detail"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "dfos12-gespraech-wertschaetzend",
+		"stage": "sprechen",
+		"title": "Gespräche wertschätzend und gewandt führen",
+		"skill": "Führe Gespräche wertschätzend und gewandt, greife die Beiträge deines Gegenübers gezielt auf und stelle deine Meinung differenziert und überzeugend dar.",
+		"bindings": [
+			"1.3"
+		],
+		"paragraphs": [
+			"Ein Gespräch gelingt, wenn beide Seiten ihre Beiträge aufnehmen: Du greifst auf, was dein Gegenüber gesagt hat, nimmst es wertschätzend auf und antwortest darauf. Erst danach kommt deine eigene Meinung, und zwar differenziert: Sie berücksichtigt Einräumungen, benennt eine Grenze und endet oft mit einem Kompromiss oder einer offenen Frage. Neben dem Inhalt spielen paraverbale und nonverbale Mittel eine Rolle. Eine offene Hand, ein ruhiger Blick und eine angemessene Sprechgeschwindigkeit zeigen, dass du zuhörst, und nicht, dass du deinen Punkt durchsetzen willst. Wer die Unterbrechung der anderen Person nicht abwartet, wirkt unhöflich, auch wenn der Einwand sachlich berechtigt ist. Umgekehrt kannst du durch eine gezielte Rückfrage zeigen, dass du wirklich zugehört hast, weil du dich auf ein Detail im Beitrag beziehst. In Debatten, Diskussionen und literarischen Gesprächen ist das die Grundlage: Wertschätzung und Klarheit sind kein Gegensatz, sondern zwei Seiten derselben Sache. Wer dem anderen zuhört, kann widersprechen; wer widerspricht, ohne zuzuhören, verliert die Auseinandersetzung.",
+			"Beispiel: In einem literarischen Gespräch über eine Kurzgeschichte sprechen zwei Kursmitglieder über die Figur, die am Ende den Bus besteigt und die Nachricht zurücklässt. Lea Sommer sagt: Ich finde, sie hat einfach aufgegeben. Baran Yildiz widerspricht: Aufgeben ist zu einfach; sie hat sich für eine Entscheidung entschieden, die sie selbst tragen muss. Ein guter Beitrag von Lea greift Barans Punkt auf, bevor sie ihre eigene Meinung sagt: Du hast recht, es ist eine Entscheidung, und das ist der schwierigere Teil. Ich sehe das anders, weil die Nachricht bei mir nicht als Entscheidung ankommt, sondern als Aufschub. Und ich frage nach: Was, glaubst du, hat sie in der Zwischenzeit aufgegeben? So bleibt das Gespräch in der Sache, ohne dass einer dem anderen ausweicht, und beide Positionen sind prüfbar. Wertschätzend heißt dabei nicht, dass man den Einwand übernimmt, sondern dass man ihn benennt, bevor man widerspricht."
+		],
+		"material": "Protokoll eines literarischen Gesprächs in der Kursgruppe (fiktiv, Auszug):\nLea Sommer: „Ich finde, die Figur gibt am Ende einfach auf. Sie lässt die Nachricht liegen, sie steigt ein, erledigt.“\nBaran Yildiz: „Aufgeben ist zu einfach. Sie hat sich für eine Entscheidung entschieden, die sie selbst tragen muss. Das ist etwas anderes.“\nLea Sommer: „Das ist doch dasselbe. Man kann sich auch fürs Aufgeben entscheiden.“\nBaran Yildiz: „Nein, weil Aufgeben kein Ergebnis ist, sondern eine Abwesenheit. Sie hat ein Ergebnis, auch wenn es ihr nicht gefällt. Ich meine, wer so entscheidet, übernimmt die Verantwortung für das eigene Leben, und das ist unbequem.“\nBaran Yildiz: „Entschuldige, das war jetzt zugespitzt.“\nLea Sommer: „Nein, es stimmt. Nur zeigt sie die Verantwortung nie. Sie trägt sie, aber man sieht sie nicht, und deshalb kann man sie nicht bewerten. Meine Frage wäre: Sollte sie am Ende doch noch einmal umkehren?“",
+		"materialLabel": "Protokoll eines literarischen Gesprächs",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Greife den Beitrag deines Gegenübers zuerst wertschätzend auf, bevor du widersprichst, und ende deine Antwort mit einer Frage oder einem prüfbaren Kompromiss.",
+		"lehrplan": "D12 · 1.3",
+		"check": {
+			"wrong": "Direkt widersprechen, wenn du die Meinung des Gegenübers für falsch hältst, weil das Gespräch sonst zu lange dauert",
+			"explanation": "Wertschätzendes Aufgreifen zeigt, dass du zugehört hast, und macht sichtbar, an welchem Punkt deine eigene Position steht. Ohne diesen Schritt wirkt der Widerspruch wie ein Angriff auf die Person und die Aussage bleibt ungeprüft."
+		},
+		"cases": [
+			{
+				"prompt": "Wie beginnt ein überzeugender Beitrag im literarischen Gespräch?",
+				"options": [
+					"Mit dem Aufgreifen der Position des Gegenübers, um den eigenen Standpunkt daran zu verankern.",
+					"Mit einem eigenen Gegenbeispiel, das mit dem vorherigen Beitrag nichts zu tun hat.",
+					"Mit einem Widerspruch, damit die eigene Meinung früh sichtbar wird."
+				],
+				"answer": "Mit dem Aufgreifen der Position des Gegenübers, um den eigenen Standpunkt daran zu verankern.",
+				"feedback": "Das Aufgreifen signalisiert Zuhören und macht das Gespräch nachvollziehbar. Ein sachfremdes Beispiel oder ein sofortiger Widerspruch löst den Bezug auf und verliert die Verbindung zum Gespräch."
+			},
+			{
+				"prompt": "Was bedeutet es, wertschätzend zu widersprechen?",
+				"options": [
+					"Den Einwand übergehen und stattdessen die eigene Meinung ausführlicher darstellen.",
+					"Die Gegenposition in eigenem Ton wiederholen, damit sie schwächer wirkt.",
+					"Den Punkt des Gegenübers benennen und anerkennen, bevor die eigene Position kommt."
+				],
+				"answer": "Den Punkt des Gegenübers benennen und anerkennen, bevor die eigene Position kommt.",
+				"feedback": "Wertschätzend widersprechen heißt den Punkt zuerst benennen und anerkennen, dass er trägt. Wer die Gegenposition schwächer wiederholt, verliert die Sachlichkeit des Gesprächs."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Analysiere das Gesprächsprotokoll. Markiere jede Stelle, an der ein Beitrag aufgegriffen, wertschätzend anerkannt oder widersprochen wird, und ordne jeder Stelle die Gesprächsfunktion zu. Formuliere anschließend eine eigene Rückfrage, die an der schwächsten Stelle des Gesprächs ansetzt.",
+				"model": "Meine Analyse: Barans erster Einwand greift Leas Position auf, wenn er Aufgaben als zu einfach bezeichnet, und entkräftet sie mit einem Gegenbegriff, der Verantwortung. Leas Erwiderung nimmt seinen Begriff Aufgeben wieder auf und versucht, ihn auszutauschen; das ist ein Aufgreifen, aber ohne Wertschätzung, weil sie seine Unterscheidung nicht gelten lässt. Barans zweite Runde greift Leas Kernbegriff auf, wenn er die Verantwortung betont, und korrigiert sich anschließend selbst mit dem Hinweis, das sei jetzt zugespitzt. Lea Sommer greift seinen Punkt am Ende auf, wenn sie sagt, die Verantwortung werde getragen, aber nie sichtbar; damit nimmt sie seinen Gedanken an und verschiebt die Frage. Die schwächste Stelle ist Leas Satz, man könne sich auch für das Aufgeben entscheiden, weil er die Unterscheidung zwischen Entscheidung und Aufgeben verwischt. Meine Rückfrage lautet: Woran erkennst du eigentlich, ob sie sich für eine Entscheidung oder für das Aufgeben entschieden hat?",
+				"criteria": [
+					"Aufgreifen, Anerkennen und Widerspruch getrennt markiert",
+					"Jeder Markierung die Gesprächsfunktion zugeordnet",
+					"Rückfrage setzt an der schwächsten Stelle an"
+				]
+			},
+			"2": {
+				"prompt": "Führe in der Kursgruppe ein literarisches Gespräch über eine Figur aus einem Text deines Kurses. Greife zweimal den Beitrag deines Gegenübers auf, nenne zweimal eine Einräumung und ende deine Position mit einem prüfbaren Vorschlag oder einer offenen Frage. Halte fest, welche paraverbalen und nonverbalen Mittel du eingesetzt hast.",
+				"model": "Mein Gesprächspartner war eine Kursmitglied, die die Hauptfigur des Textes für feige hält. Ich habe ihren ersten Beitrag so aufgegriffen: Du sagst, sie flieht, und ich sehe das genauso, weil sie die Entscheidung nicht selbst trägt, sondern sie aufschiebt. Meine Einräumung: Ich gebe zu, dass der Text ihr keinen leichteren Ausgang anbietet, deshalb wirkt jeder Rückzug wie Feigheit. Dann habe ich genauer differenziert: Für mich ist entscheidend, dass sie am Ende nicht zurückweicht, sondern die Konsequenz des eigenen Handelns trägt, auch wenn sie leidet. Am Ende habe ich eine offene Frage gestellt: Müsste eine Figur, die sich einmal für die Wahrheit entschieden hat, diesen Preis jedes Mal neu bezahlen? Bei meinem Gespräch habe ich ruhig gesprochen, die Hände offengehalten und gewartet, bis mein Gegenüber den Gedanken beendet hatte, bevor ich eingegriffen habe.",
+				"criteria": [
+					"Beiträge des Gegenübers zweimal aufgegriffen",
+					"Zwei Einräumungen formuliert und in die Position eingearbeitet",
+					"Position endet mit prüfbarem Vorschlag oder offener Frage"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Drei Wege im Gespräch",
+			"steps": [
+				{
+					"label": "Aufgreifen",
+					"text": "Punkt benennen und anerkennen",
+					"detail": "Du bezeichnest zuerst den Punkt deines Gegenübers und zeigst, dass er trägt. Erst danach bringst du deine eigene Meinung.",
+					"blocks": [
+						{
+							"text": "Kern der Position benennen",
+							"label": "Aufgriff",
+							"tone": "subject"
+						},
+						{
+							"text": "Wertschätzung im Ton",
+							"label": "Ton",
+							"tone": "predicate"
+						},
+						{
+							"text": "Eigene Meinung danach",
+							"label": "Reihenfolge",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Einräumen",
+					"text": "Teil der Position gelten lassen",
+					"detail": "Du räumst ein, was an der Position des Gegenübers trägt, und benennst danach die Grenze. Deine Position wird dadurch differenzierter, nicht schwächer.",
+					"blocks": [
+						{
+							"text": "Teil der Gegenposition gilt",
+							"label": "Zugabe",
+							"tone": "subject"
+						},
+						{
+							"text": "Grenze genau benennen",
+							"label": "Grenze",
+							"tone": "predicate"
+						},
+						{
+							"text": "Position wird differenzierter",
+							"label": "Folge",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Fragen",
+					"text": "Offen bleiben und weiterführen",
+					"detail": "Du nennst die Stelle, an der das Gespräch offen ist, und beendest mit einer Frage. So entlässt du das Publikum in eine Prüfung, nicht in einen Abbruch.",
+					"blocks": [
+						{
+							"text": "Offene Stelle im Text",
+							"label": "Ansatz",
+							"tone": "subject"
+						},
+						{
+							"text": "Prüfbare Frage am Ende",
+							"label": "Frage",
+							"tone": "predicate"
+						},
+						{
+							"text": "Gespräch läuft weiter",
+							"label": "Wirkung",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Wie nehme ich den Beitrag auf?",
+						"label": "Grundfrage",
+						"tone": "subject"
+					},
+					{
+						"text": "Wertschätzend, aber klar",
+						"label": "Regel",
+						"tone": "detail"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "dfos12-debatte-vorbereiten",
+		"stage": "sprechen",
+		"title": "Debatten vorbereiten, führen und zusammenfassen",
+		"skill": "Bereite eine Debatte vor, tritt in der Durchführung situations- und sachgerecht auf und fasse das Gesprächsergebnis zusammen.",
+		"bindings": [
+			"1.3"
+		],
+		"paragraphs": [
+			"Eine Debatte beginnt lange vor dem ersten Wort. Die Vorbereitung klärt drei Dinge: Worum genau wird gestritten, welche Positionen vertreten werden und welches Ergebnis am Ende stehen soll. Dazu gehört, die Argumente der Gegenseite zu kennen, nicht nur die eigenen. Wer nur die eigene Position vorbereitet, reagiert in der Debatte; wer die Gegenposition kennt, kann sie aufgreifen, anerkennen und entkräften. Während der Durchführung entscheidest du, wann du sprichst und wie lang: Ein kurzer, präziser Beitrag in der richtigen Minute wirkt stärker als ein langer, der die Struktur der Debatte durcheinanderbringt. In der Debatte selbst gelten Regeln: eine Person spricht, andere hören zu; du greifst den vorherigen Beitrag auf, statt ein neues Thema zu beginnen; Einwände formulierst du an der Sache, nicht an der Person. Am Ende steht eine Aufgabe, die oft unterschätzt wird: das Gesprächsergebnis zusammenfassen. Eine Zusammenfassung nennt die Punkte, auf die man sich geeinigt hat, die offenen Streitpunkte und den nächsten Schritt. Sie ersetzt das Nachfragen nicht, sie macht die Debatte für die Kursgruppe anschlussfähig.",
+			"Beispiel: Die Kursgruppe 12b bereitet eine Debatte zum Thema vor, ob die Fachhochschulreifeprüfung in Form einer Simulation an der FOS stattfinden soll. Mira Sagir vertritt die Pro-Position, Baran Yildiz die Kontra-Position. In der Vorbereitung sammelt Mira nicht nur ihre eigenen Argumente, sondern schreibt die Gegenargumente auf: zu viele Prüfungssituationen, Stress für schwächere Lernende, zusätzliche Zeitbelastung für die Lehrkräfte. Für jedes Gegenargument notiert sie eine Antwort: Die Zeitbelastung ließe sich umgehen, wenn die Simulation in den Stundenplan der Vorklasse statt in die Freizeit fiele. In der Debatte greift sie Barans Argument auf, dass schwächere Lernende unter zusätzlichem Stress leiden, und schlägt vor, die Simulation zunächst mit freiwilligen Zusatzterminen zu erproben. Die Moderation hält fest, dass die Kursgruppe sich auf eine Erprobung mit freiwilliger Teilnahme verständigt. Miras Zusammenfassung am Ende lautet: Die Kursgruppe lehnt die verpflichtende Simulation vorerst ab, einigt sich aber auf eine Erprobung mit freiwilligen Zusatzterminen, die im Januar stattfindet und ausgewertet wird. Offen bleibt, wie die Ergebnisse der Erprobung in die Planung einfließen."
+		],
+		"material": "Debattenprotokoll der Kursgruppe 12b (fiktiv, Auszug aus der Debatte über eine verpflichtende Prüfungssimulation):\nModeration: „Unser Thema: Soll die Fachhochschulreifeprüfung an der FOS verpflichtend simuliert werden? Bitte nennt eure Position und die stärkste Begründung, die ihr dafür habt.“\nMira Sagir: „Ich bin dafür, weil die Prüfungssituation früher erfahrbar sein muss. Wer sie zum ersten Mal in der echten Prüfung erlebt, hat keine Zeit mehr zu reagieren. Mein stärkstes Argument ist die Rückmeldung der Fachhochschulen: Sie sehen an den Prüfungen, dass wir ihre Anforderungen nicht kennen.“\nBaran Yildiz: „Ich bin dagegen. Meine stärkste Begründung ist die Belastung: Eine Simulation ersetzt keine Vorbereitung, sie nimmt ihr Zeit, und die betrifft zuerst die Lernenden, die am meisten üben müssen. Zwei, drei zusätzliche Termine sind für diejenigen ein Problem, die neben dem Praktikum noch Verantwortung tragen.“\nMira Sagir: „Das nehme ich dir ab, die Zeit ist knapp. Mein Gegenargument dazu ist, dass eine Simulation in den Stundenplan gehört und nicht in die Freizeit.“\nBaran Yildiz: „Und wenn sie in den Stundenplan gehört, dann ist der Unterricht in der Vorklasse weg, und den brauchen wir für die Stoffvermittlung. Dann tauschen wir Vorbereitung gegen Vorbereitung aus.“\nModeration: „Dann halten wir fest: Simulation nur mit freiwilliger Teilnahme, Erprobung im Januar, Auswertung in der Kursgruppe. Mira, bitte fasst du das Ergebnis zusammen.“",
+		"materialLabel": "Debattenprotokoll einer Kursgruppe",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Bereite Position, Gegenargumente und Ergebnis vor, greife in der Debatte den vorherigen Beitrag auf und fasse am Ende Einigung, offene Punkte und nächsten Schritt zusammen.",
+		"lehrplan": "D12 · 1.3",
+		"check": {
+			"wrong": "Nur die eigene Position vorbereiten und im Gespräch spontan auf alles reagieren, was die Gegenseite sagt",
+			"explanation": "Die Vorbereitung der Gegenposition ermöglicht es, den Einwand aufzugreifen und zu entkräften. Wer sie nicht kennt, reagiert nur. Die Zusammenfassung am Ende macht aus der Debatte ein Ergebnis, an dem die Kursgruppe weiterarbeiten kann."
+		},
+		"cases": [
+			{
+				"prompt": "Was gehört zu einer guten Vorbereitung auf eine Debatte?",
+				"options": [
+					"Die eigene Position, die Argumente der Gegenseite und das gewünschte Ergebnis.",
+					"Nur die eigene Position, damit man im Gespräch überrascht wirkt.",
+					"Ein auswendig gelerntes Zitat, das die Gegenseite verunsichert."
+				],
+				"answer": "Die eigene Position, die Argumente der Gegenseite und das gewünschte Ergebnis.",
+				"feedback": "Wer die Gegenposition kennt, kann ihren Einwand aufgreifen, anerkennen und beantworten. Ein auswendig gelerntes Zitat ersetzt die Auseinandersetzung mit dem Argument."
+			},
+			{
+				"prompt": "Was muss die Zusammenfassung am Ende einer Debatte leisten?",
+				"options": [
+					"Sie nennt die Einigung, die offenen Punkte und den nächsten Schritt.",
+					"Sie wiederholt die stärksten Argumente aller Rednerinnen und Redner.",
+					"Sie benennt die Stelle, an der die Debatte am emotionalsten wurde."
+				],
+				"answer": "Sie nennt die Einigung, die offenen Punkte und den nächsten Schritt.",
+				"feedback": "Erst die Einigung, der offene Streitpunkt und der nächste Schritt machen aus der Debatte ein Ergebnis, mit dem die Kursgruppe weiterarbeiten kann. Eine Argumentwiederholung bleibt in der Debatte stehen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Analysiere das Debattenprotokoll. Markiere jede Stelle, an der ein Beitrag aufgegriffen, ein Einwand entkräftet oder ein Ergebnis festgehalten wird, und notiere daneben den genauen Satz. Formuliere anschließend die Schlusszusammenfassung in drei Sätzen: Einigung, offener Punkt, nächster Schritt.",
+				"model": "Meine Markierungen: Mira Sagir greift Barans Argument auf, wenn sie sagt, das nehme ich dir ab, die Zeit ist knapp, und entkräftet es mit dem Vorschlag, eine Simulation in den Stundenplan zu legen. Baran Yildiz greift wiederum auf, wenn er die Simulation im Stundenplan der Vorklasse als Wegfall des Unterrichts fasst, und zeigt die Grenze. Die Moderation hält das Ergebnis fest: Simulation nur mit freiwilliger Teilnahme, Erprobung im Januar, Auswertung in der Kursgruppe. Meine Zusammenfassung: Die Kursgruppe verzichtet vorerst auf eine verpflichtende Simulation und einigt sich auf eine Erprobung mit freiwilligen Zusatzterminen im Januar. Offen bleibt, wie die Ergebnisse der Erprobung in die Planung einfließen. Der nächste Schritt ist, dass die Kursgruppe die freiwilligen Zusatztermine im Januar anbietet und die Rückmeldungen anschließend gemeinsam auswertet.",
+				"criteria": [
+					"Aufgreifen, Entkräften und Festhalten getrennt markiert",
+					"Jeder Markierung der konkrete Satz zugeordnet",
+					"Zusammenfassung nennt Einigung, offenen Punkt und nächsten Schritt"
+				]
+			},
+			"2": {
+				"prompt": "Bereite eine Debatte zum Thema vor, ob die Kursgruppe verbindliche Prüfungssimulationen an der FOS durchführen soll, und zwar mit einer Pro- und einer Kontra-Position. Notiere zu beiden Seiten die stärkste Begründung und eine mögliche Schwäche. Führe anschließend drei Redebeiträge in der Debatte durch und fasse das Ergebnis in vier Sätzen zusammen.",
+				"model": "Meine Pro-Position: Eine verpflichtende Simulation macht die Prüfungssituation erfahrbar und schützt diejenigen, die sie zum ersten Mal erleben. Meine stärkste Begründung ist die Rückmeldung der Fachhochschulen über ungeklärte Anforderungen; meine mögliche Schwäche ist der Zeitaufwand für Lernende mit Verantwortung neben der Schule. Meine Kontra-Position: Simulationen kosten Vorbereitungszeit, die gerade die Lernenden brauchen, die am meisten üben müssen. Meine stärkste Begründung ist die Belastung durch zusätzliche Termine; meine Schwäche ist, dass ich den Nutzen der Rückmeldung zu klein veranschlage. In der Debatte habe ich die Gegenseite zuerst aufgegriffen, dann eingeräumt, dass die Belastung real ist, und vorgeschlagen, die Simulation in den Stundenplan und zunächst freiwillig zu legen. Mein Ergebnis in vier Sätzen: Die Kursgruppe stimmt der Simulation grundsätzlich zu, aber nur freiwillig und im Januar. Die Belastung der Lernenden wird als ernster Einwand anerkannt. Offen bleibt die Frage der verbindlichen Teilnahme. Der nächste Schritt ist ein Testbetrieb mit Auswertung in der Kursgruppe.",
+				"criteria": [
+					"Zu beiden Positionen Begründung und Schwäche notiert",
+					"Im Gespräch wurde zuerst aufgegriffen und eingeräumt",
+					"Ergebnis nennt Einigung, offene Frage und nächsten Schritt"
+				]
+			}
+		},
+		"visual": {
+			"kind": "timeline",
+			"title": "Vom Thema zur Debatte",
+			"timeline": {
+				"points": [
+					"Thema und Positionen klären",
+					"Gegenargumente sammeln",
+					"Antworten vorbereiten",
+					"Beiträge und Regeln",
+					"Ergebnis fassen"
+				],
+				"active": [
+					0,
+					2,
+					4
+				]
+			},
+			"steps": [
+				{
+					"label": "Vorbereiten",
+					"text": "Position und Gegenargumente",
+					"detail": "Du klärst, worüber gestritten wird, sammst die Gegenargumente und notierst zu jedem eine Antwort. Ohne diese Antworten wirst du in der Debatte überrascht.",
+					"blocks": [
+						{
+							"text": "Worum wird gestritten",
+							"label": "Thema",
+							"tone": "subject"
+						},
+						{
+							"text": "Argumente der Gegenseite",
+							"label": "Gegen",
+							"tone": "predicate"
+						},
+						{
+							"text": "Antwort für jeden Einwand",
+							"label": "Antwort",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Durchführen",
+					"text": "Aufgreifen und entkräften",
+					"detail": "Im Gespräch greifst du den vorherigen Beitrag auf und formulierst deinen Einwand an der Sache. Erst danach setzt du deine eigene Position.",
+					"blocks": [
+						{
+							"text": "Beitrag zuerst aufgreifen",
+							"label": "Aufgriff",
+							"tone": "subject"
+						},
+						{
+							"text": "Einwand an der Sache",
+							"label": "Regel",
+							"tone": "predicate"
+						},
+						{
+							"text": "Eigene Position setzen",
+							"label": "Position",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Fassen",
+					"text": "Ergebnis für die Gruppe",
+					"detail": "Am Ende fasst du zusammen: worauf man sich geeinigt hat, was offen blieb und was als Nächstes geschieht. Diese drei Angaben machen die Debatte anschlussfähig.",
+					"blocks": [
+						{
+							"text": "Einigung benennen",
+							"label": "Einigung",
+							"tone": "subject"
+						},
+						{
+							"text": "Offenen Punkt nennen",
+							"label": "Offen",
+							"tone": "predicate"
+						},
+						{
+							"text": "Nächsten Schritt festlegen",
+							"label": "Schritt",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Worum wird genau gestritten?",
+						"label": "Ausgangsfrage",
+						"tone": "subject"
+					},
+					{
+						"text": "Drei Vorbereitungsschritte",
+						"label": "Plan",
+						"tone": "detail"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "dfos12-szenisch-interpretieren",
+		"stage": "sprechen",
+		"title": "Szenische Verfahren zur Interpretation",
+		"skill": "Nutze szenische Verfahren, um einen literarischen Text zu interpretieren, und reflektiere, wie deine eingenommene Rolle auf das Publikum wirkt.",
+		"bindings": [
+			"1.4"
+		],
+		"paragraphs": [
+			"Szenische Verfahren holen einen literarischen Text aus der Buchstäblichkeit heraus. Statt zu erklären, wie eine Figur handeln könnte, spielst du die Rolle: Du sprichst die Figur, du hältst ihre Haltung, du setzt deine Stimme so ein, dass eine andere Lesart des Textes sichtbar wird. Dafür brauchst du eine Vorstellung davon, was die Figur will, was sie zurückhält und was sie über sich selbst denkt. Das ist die Grundlage der Interpretation: Du deutest, indem du eine Lesart durchspielst und die Wirkung beobachtest. Das Publikum ist dabei kein Statist, sondern ein Gegenüber, auf das du reagierst. Nach der Aufführung folgt die Reflexion, und die ist der eigentlich wichtige Teil: Was hat deine Rolle bewirkt, wie haben die Zuhörenden reagiert, welche Textstelle wurde durch deine Umsetzung überhaupt erst verständlich? Erst diese Reflexion macht aus dem Spielen einen Erkenntnisgewinn für die Textanalyse. Typische szenische Verfahren sind die Figurenperspektive, das szenische Lesen mit mehreren Stimmen, das Spielen einer Gegenrolle und die szenische Collage.",
+			"Beispiel: Nora Emmerich spielt in einer Kursgruppe die Rolle der Erzählerin in einer erfundenen Kurzgeschichte, in der eine Frau nachts einen Brief schreibt, den sie nie abschickt. Sie stellt sich seitlich ins Klassenzimmer, hält die Hand mit dem imaginären Brief und lässt zwischen zwei Sätzen immer wieder Pause. Die Zuhörenden merken, dass die Frau abschreibt, weil sie immer wieder ansetzt. An einer Stelle wechselt Nora die Stimme: Sie spricht die Frau mit einer ruhigen, fast sorglosen Stimme und den inneren Gedanken mit einer höheren, hastigeren. Dadurch tritt der Unterschied zwischen dem, was die Frau sich selbst sagt, und dem, was sie sich zutraut, deutlich hervor. In der Reflexion hält die Gruppe fest: Erst durch die Rollenstimme wurde sichtbar, dass die Frau sich selbst belügt. Zugleich kritisiert die Gruppe, dass die Pause am Ende zu lang war, weil das Publikum das Schweigen als Verlegenheit las statt als Entschlossenheit. Genau an diesem Punkt wird die Interpretation präziser: Die Umsetzung, nicht der Text allein, trägt die Deutung."
+		],
+		"material": "Szenische Umsetzung in der Kursgruppe (fiktiv):\nDie Kursgruppe 12b spielt eine erfundene Kurzgeschichte mit dem Titel „Der abgeschriebene Brief“ in zwei Rollen und einem Erzähler. Textgrundlage ist die Erzählung: Eine Frau sitzt nachts am Küchentisch und schreibt einen Brief, den sie nie abschickt; sie versucht dreimal anzusetzen, kommt über zwei Sätze hinaus und beginnt von vorn. Am Ende hebt sie den Kopf, faltet den Brief zusammen und schiebt ihn in die Schublade.\nRegieanweisung: Die Rolle der Frau steht seitlich, hält den imaginären Brief in der linken Hand und setzt vor jedem neuen Satzversuch eine Pause. Der Erzähler liest die Rahmengeschichte, die Stimme der Frau übernimmt nur die inneren Gedanken. Die Gruppe liest den Text vorher gemeinsam, markiert die Stellen, an denen die Frau abbricht, und entscheidet sich für eine gemeinsame Pause am Schluss, die genau so lang sein soll, wie das Zurückgleiten des Stuhls dauert.",
+		"materialLabel": "Szenische Umsetzung einer Kurzgeschichte",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Spiele die Rolle mit einer klaren Vorstellung von Haltung und Stimme und reflektiere danach, welche Textstelle erst durch deine Umsetzung verständlich wurde.",
+		"lehrplan": "D12 · 1.4",
+		"check": {
+			"wrong": "Die Rolle möglichst gefühllos und gleichmäßig sprechen, damit die eigene Interpretation nicht auffällt",
+			"explanation": "Ohne Haltung und Stimme trägt die Umsetzung nichts zur Interpretation bei. Erst eine bewusste Rollenführung macht sichtbar, welche Lesart des Textes gespielt wird, und die Reflexion macht sie überprüfbar."
+		},
+		"cases": [
+			{
+				"prompt": "Was macht die szenische Umsetzung für die Interpretation wertvoll?",
+				"options": [
+					"Sie zeigt eine gespielte Lesart des Textes und macht deren Wirkung am Publikum sichtbar.",
+					"Sie ersetzt das Lesen, weil der Text in der Aufführung ohnehin neu geschrieben wird.",
+					"Sie ersetzt die Textanalyse, weil Hören mehr über den Text sagt als Lesen."
+				],
+				"answer": "Sie zeigt eine gespielte Lesart des Textes und macht deren Wirkung am Publikum sichtbar.",
+				"feedback": "Die Umsetzung macht eine Lesart des Textes sichtbar und zeigt, wie sie beim Publikum wirkt. Sie ersetzt weder das Lesen noch die Analyse, sondern liefert ihnen einen zusätzlichen Zugang."
+			},
+			{
+				"prompt": "Was gehört zur Reflexion nach der szenischen Umsetzung?",
+				"options": [
+					"Die Beobachtung, welche Textstelle erst durch deine Stimme und Haltung verständlich wurde.",
+					"Die Einschätzung, ob die eigenen gefühllosen Stellen die Figur gut getroffen haben.",
+					"Die Notiz, wie lange die Aufführung gedauert hat und wer gesprochen hat."
+				],
+				"answer": "Die Beobachtung, welche Textstelle erst durch deine Stimme und Haltung verständlich wurde.",
+				"feedback": "Die Reflexion zielt auf den Erkenntnisgewinn: Welche Stelle wurde durch Stimme, Pause oder Haltung überhaupt erst lesbar? Dauer und Besetzung gehören zur Vorbereitung, nicht zur Auswertung."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Markiere im Material die Textstellen, an denen die Figur abbricht, und ordne jeder Stelle die Rolle zu, die sie trägt: Haltung, Stimme oder Pause. Halte fest, wie die Erzählerin und die innere Stimme der Frau unterschieden bleiben. Formuliere anschließend eine Beobachtung, welche Textstelle durch die Umsetzung erst verständlich wurde.",
+				"model": "Meine Markierungen: Vor dem ersten Ansatz steht eine Pause, weil die Frau den Satz beginnt und ihn verwirft; die Rolle trägt die Pause, sichtbar am zurückgleitenden Stuhl. Beim zweiten Ansatz übernimmt die Erzählerin die Stimme, weil das Sprechen leichter wird, während die innere Stimme der Frau schneller bleibt, weil sie gegen die Ausreden der Frau spricht. Vor dem Falten des Briefes liegt die letzte Pause, hier trägt sie die Dauer des Schweigens. Meine Beobachtung: Erst durch die Rollenstimme wurde sichtbar, dass die Frau sich selbst belügt, denn beide Stimmen widersprechen einander an derselben Stelle. Ohne die Trennung hätte man die Selbsttäuschung für das bloße Zögern einer unsicheren Person gehalten.",
+				"criteria": [
+					"Abbruchstellen markiert und der Rolle zugeordnet",
+					"Erzählerin und innere Stimme unterschieden",
+					"Textstelle benannt, die erst durch die Umsetzung verständlich wurde"
+				]
+			},
+			"2": {
+				"prompt": "Spiele eine Figur aus einem Text deines Kurses in einer szenischen Umsetzung vor der Kursgruppe. Halte vor der Probe drei Angaben fest: Was die Figur will, was sie zurückhält, was sie über sich selbst denkt. Führe die Rolle danach zwei Minuten lang aus und notiere anschließend, wie das Publikum reagiert hat und welche Textstelle dadurch neu gelesen werden konnte.",
+				"model": "Meine Figur ist die Erzählerin der erfundenen Novelle, die dem Leser den Rückzug als Vernunft verkauft. Meine drei Angaben: Sie will den Leser davon überzeugen, dass ihr Rückzug vernünftig war. Sie hält zurück, dass sie den Brief nie abgeschickt hat. Über sich selbst denkt sie, dass Warten keine Schwäche sei. In der Probe habe ich diese drei Punkte in genau dieser Reihenfolge benutzt: zuerst eine sachliche, fast amtliche Stimme, dann ein leises Stocken vor dem Satz über das Warten, zuletzt ein fast flüsternder Satz über die Geduld, den ich bewusst unverständlich für die Figur halte. Das Publikum reagierte mit einer längeren Pause, bevor es antwortete, und eine Kursmitgliedin sagte, sie habe den Brief am Ende zuerst verstanden. Damit ist die Textstelle über den nicht abgeschickten Brief erst durch meine Umsetzung neu lesbar geworden, und genau das reflektiere ich in der Gruppe.",
+				"criteria": [
+					"Die drei Angaben zur Figur vor der Probe festgehalten",
+					"Rolle zwei Minuten lang ausgeführt",
+					"Reaktion des Publikums und neu lesbare Textstelle reflektiert"
+				]
+			}
+		},
+		"visual": {
+			"kind": "timeline",
+			"title": "Vom Text zur szenischen Umsetzung",
+			"timeline": {
+				"points": [
+					"Text lesen und erschließen",
+					"Figur und Haltung bestimmen",
+					"Stimme und Pause planen",
+					"Probe vor der Gruppe",
+					"Wirkung reflektieren"
+				],
+				"active": [
+					0,
+					2,
+					4
+				]
+			},
+			"steps": [
+				{
+					"label": "Erschließen",
+					"text": "Figur und Haltung",
+					"detail": "Du hältst fest, was die Figur will, was sie zurückhält und was sie über sich denkt. Aus diesen drei Angaben entstehen später Stimme, Haltung und Pausen.",
+					"blocks": [
+						{
+							"text": "Was die Figur will",
+							"label": "Ziel",
+							"tone": "subject"
+						},
+						{
+							"text": "Was sie zurückhält",
+							"label": "Verbergen",
+							"tone": "predicate"
+						},
+						{
+							"text": "Haltung und Stimme wählen",
+							"label": "Mittel",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Umsetzen",
+					"text": "Sprechend spielen",
+					"detail": "Beim Spielen trennst du Figur und innere Stimme, setzt Pausen an den Abbruchstellen und beobachtest, wie das Publikum reagiert.",
+					"blocks": [
+						{
+							"text": "Pause vor jedem Ansatz",
+							"label": "Pause",
+							"tone": "subject"
+						},
+						{
+							"text": "Zwei Stimmen unterscheiden",
+							"label": "Stimme",
+							"tone": "predicate"
+						},
+						{
+							"text": "Reaktion des Publikums",
+							"label": "Wirkung",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Reflektieren",
+					"text": "Erkenntnis sichern",
+					"detail": "Nach der Probe notierst du die Reaktion und die Textstelle, die erst durch deine Umsetzung lesbar wurde. Daraus formulierst du deine Deutung.",
+					"blocks": [
+						{
+							"text": "Reaktion notieren",
+							"label": "Reaktion",
+							"tone": "subject"
+						},
+						{
+							"text": "Neu lesbare Stelle benennen",
+							"label": "Erkenntnis",
+							"tone": "predicate"
+						},
+						{
+							"text": "Deutung präzisieren",
+							"label": "Deutung",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Welche Lesart spiele ich?",
+						"label": "Ausgangsfrage",
+						"tone": "subject"
+					},
+					{
+						"text": "Haltung, Stimme und Pause",
+						"label": "Mittel",
+						"tone": "detail"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "dfos12-szenisch-themen",
+		"stage": "sprechen",
+		"title": "Szenische Verfahren zur Aufbereitung von Themen",
+		"skill": "Bereite Themen mit unterschiedlichen szenischen Verfahren kreativ auf und begründe, warum das gewählte Verfahren zum Thema passt.",
+		"bindings": [
+			"1.4"
+		],
+		"paragraphs": [
+			"Szenische Verfahren können nicht nur Texte erschließen, sie können auch Themen aufbereiten. Der Unterschied liegt im Ziel: Beim Interpretieren geht es darum, einen vorhandenen Text verständlich zu machen, beim Themenaufbereiten darum, ein Thema so zu gestalten, dass andere es verstehen, diskutieren oder weiterspielen können. Dazu stehen verschiedene Verfahren zur Verfügung: die szenische Collage, bei der ein Thema aus kurzen, zugespitzten Szenen besteht; das Rollenspiel, bei dem Positionen in Handlung übersetzt werden; das Pantomimentage, das Worte durch Bewegung ersetzt; die szenische Lesung mit verteilten Stimmen; und die Umformung in eine Rede an ein Publikum. Die Wahl folgt aus dem Thema: Ein Konflikt über Rechte und Pflichten eignet sich für das Rollenspiel, ein Thema mit vielen Perspektiven für die Collage, ein Thema über Stimme und Wirkung für die szenische Lesung. Entscheiden heißt, eine Frage zu beantworten: Was soll das Publikum danach tun, zustimmen, streiten oder handeln? Vorbereiten heißt, Szenen mit klarer Haltung, sichtbarem Konflikt und einem Ende zu schreiben, das eine Frage offen lässt. Entscheidend ist die Begründung: Eine Collage ohne Haltung ist ein Bilderreigen ohne Aussage, ein Rollenspiel ohne Konflikt ein Gespräch ohne Ergebnis.",
+			"Beispiel: Die Kursgruppe 12b bereitet das Thema vor, ob die FOS Prüfungssimulationen verbindlich einführen soll. Sie wählt nicht die Collage, sondern das Rollenspiel, weil es beim Thema um Rechte und Pflichten geht und weil die Zuhörenden nur dann eine Position beurteilen können, wenn sie die Folgen für einzelne Gruppen durchspielen. Die Gruppe teilt vier Rollen: eine Schülerin ohne zusätzliche Betreuung zu Hause, eine Schülerin mit Pflegeaufgaben in der Familie, eine Lehrkraft, die Simulationen betreut, und eine Schülerin, die sich für Prüfungsvorbereitung stark engagiert. Jede Rolle bekommt einen Bogen mit Ziel, Sorge und einer Bedingung, unter der sie zustimmen würde. Jede Szene endet mit einer offenen Frage an das Publikum: Was müsste sich ändern, damit Sie zustimmen? Bei der Probe zeigt sich, dass die stärkste Szene diejenige der Lehrkraft ist, weil dort die Zeitknappheit zum eigentlichen Konflikt wird. Das Verfahren hat also nicht nur den Standpunkt der Schülervertretung inszeniert, sondern den Konflikt in seiner Verteilung sichtbar gemacht."
+		],
+		"material": "Storyboard-Entwurf der Kursgruppe 12b für das Rollenspiel „Simulation“ (fiktiv):\nZweck: Die Kursgruppe erprobt das Rollenspiel, weil die Zuhörenden nur dann eine Position zum Thema Prüfungssimulation beurteilen können, wenn sie die Folgen für einzelne Gruppen durchspielen. Vier Rollen: Lotte, Schülerin ohne zusätzliche Betreuung zu Hause; Selin, Schülerin mit Pflegeaufgaben in der Familie; Frau Dr. Adeyemi, Lehrkraft, die Simulationen betreut; Sara, Schülerin, die sich für Prüfungsvorbereitung stark engagiert. Jeder Rollenbogen enthält: Wunsch, Sorge, Bedingung für Zustimmung.\nBild 1 (Totale): Das Klassenzimmer, die vier Plätze stehen im Halbkreis, auf jedem Platz liegt ein Rollenbogen, an der Tafel steht die Frage: Wann sind Prüfungssimulationen für Sie fair?\nBild 2 (HalbNah): Selin hebt den Bogen und sagt ihren Wunsch auf: Zeit, in der sie lernen kann, ohne die Pflegeaufgaben zu verschieben. Die Gruppe reagiert mit einem kurzen Schweigen.\nBild 3 (Detail): Der Rollenbogen von Frau Dr. Adeyemi mit der Bedingung: Nur wenn ein festes Zeitfenster im Stundenplan liegt. Daneben der Stempel des Schulausschusses auf der Einladung zur Erprobung.\nDie Regie legt fest: Jede Szene endet mit der offenen Frage an das Publikum, und die stärkste Szene wird nach der Probe an den Anfang gezogen.",
+		"materialLabel": "Storyboard-Entwurf eines Rollenspiels",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Wähle das szenische Verfahren nach dem Ziel der Aufbereitung, schreibe Szenen mit klarer Haltung und offenem Ende und begründe die Wahl in einem Satz.",
+		"lehrplan": "D12 · 1.4",
+		"check": {
+			"wrong": "Ein szenisches Verfahren wählen, das besonders kreativ wirkt, ohne dass du das Thema und das gewünschte Ergebnis bedenkst",
+			"explanation": "Die Wahl des Verfahrens folgt dem Ziel: Ein Rollenspiel zeigt Folgen für einzelne Gruppen, eine Collage stellt mehrere Perspektiven nebeneinander. Ohne diese Begründung bleibt die Inszenierung Dekoration ohne Erkenntnisgewinn."
+		},
+		"cases": [
+			{
+				"prompt": "Wovon hängt die Wahl des szenischen Verfahrens ab?",
+				"options": [
+					"Vom gewünschten Ergebnis beim Publikum: zustimmen, streiten oder handeln.",
+					"Von den technischen Möglichkeiten der Kursgruppe.",
+					"Davon, wie originell die Aufführung wirken soll."
+				],
+				"answer": "Vom gewünschten Ergebnis beim Publikum: zustimmen, streiten oder handeln.",
+				"feedback": "Ein Rollenspiel eignet sich, wenn die Zuhörenden die Folgen für einzelne Gruppen durchspielen sollen, eine Collage, wenn mehrere Perspektiven nebeneinander stehen sollen. Technik und Originalität sind Nebensachen."
+			},
+			{
+				"prompt": "Was braucht eine Szene in jedem Fall?",
+				"options": [
+					"Eine klare Haltung, einen sichtbaren Konflikt und ein offenes Ende.",
+					"Ein auswendig gelernter Dialog und ein Applaus am Ende.",
+					"Möglichst viele Figuren, damit die Bühne gefüllt wirkt."
+				],
+				"answer": "Eine klare Haltung, einen sichtbaren Konflikt und ein offenes Ende.",
+				"feedback": "Ohne Haltung bleibt die Szene beliebig, ohne Konflikt wird sie zur Vorstellung, ohne offenes Ende bleibt beim Publikum kein Nachdenken übrig. Figurenzahl und Applaus ersetzen diese drei Elemente nicht."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Analysiere den Storyboard-Entwurf. Ordne die vier Rollen nach dem Ziel der Aufbereitung, das die Gruppe verfolgt, und notiere zu jeder Rolle Wunsch, Sorge und Bedingung. Erkläre anschließend, warum die Gruppe das Rollenspiel gewählt hat und nicht die Collage. Formuliere die Regieanweisung in drei Sätzen aus.",
+				"model": "Meine Zuordnung: Lotte steht für die Lernende, die ohne zusätzliche Betreuung zu Hause ihre Zeit selbst organisieren muss und deshalb unter einem festen Termin keine zusätzliche Belastung akzeptiert. Frau Dr. Adeyemi steht für die Lehrkraft, für die Simulationszeit im Stundenplan zusätzliche Vorbereitung bedeutet. Sara steht für die Engagierte, die die Simulation als Vorbereitung nutzt, damit die Anforderungen der Fachhochschulen früher sichtbar werden. Selin steht für die Lernende ohne Verpflichtungen, die vor allem früh warnen möchte. Die Gruppe hat das Rollenspiel gewählt, weil es beim Thema Prüfungssimulation um Rechte und Pflichten geht und weil die Zuhörenden die Folgen nur durchspielen können, wenn sie eine Rolle übernehmen. Die Collage hätte die Positionen nebeneinandergestellt, aber nicht erfahrbar gemacht. Meine Regieanweisung in drei Sätzen: Jede Szene endet mit der offenen Frage an das Publikum. Die stärkste Szene wird nach der Probe an den Anfang gezogen. Die Rollenbögen bleiben sichtbar liegen, damit die Bedingungen der Figuren ablesbar bleiben.",
+				"criteria": [
+					"Rollen nach dem Ziel der Aufbereitung geordnet",
+					"Wunsch, Sorge und Bedingung jeder Rolle notiert",
+					"Verfahrenswahl begründet und Regieanweisung formuliert"
+				]
+			},
+			"2": {
+				"prompt": "Bereite ein anderes Thema aus deinem Kurs mit einem anderen szenischen Verfahren auf. Wähle die Verfahrensart, schreibe zwei Szenen mit klarer Haltung, sichtbarem Konflikt und offenem Ende, und begründe deine Wahl in drei Sätzen. Halte außerdem fest, was dein Publikum danach tun soll.",
+				"model": "Mein Thema ist die Frage, ob die Fachoberschule digitale Lerngeräte dauerhaft einführt. Ich wähle die szenische Collage, weil es beim Thema um mehrere Perspektiven geht und weil die Zuhörenden nach den Szenen entscheiden sollen, welche Sichtweise für sie trägt. Meine erste Szene: Lernende sprechen über die Nutzung, eine Szene, in der ein Gerät fehlt und die Zeit trotzdem reicht. Meine zweite Szene: Lehrkräfte sprechen über Datenschutz und Wartungszeit, mit einer Szene, in der ein Gerät nicht funktioniert und der Unterricht weitergeht. In beiden Szenen steht die Haltung der Gruppe im Bild, etwa eine Aushändigung, die nicht bedient wird. Beide Szenen enden offen, mit der Frage an das Publikum, wem der Nachteil zuerst auffällt. Nach den Szenen soll das Publikum die Perspektiven vergleichen und eine eigene Entscheidung vorbereiten, die es in der Kursgruppe abstimmt.",
+				"criteria": [
+					"Verfahrensart passend zum Thema gewählt",
+					"Zwei Szenen mit Haltung, Konflikt und offenem Ende",
+					"Wirkung auf das Publikum und nächster Schritt benannt"
+				]
+			}
+		},
+		"visual": {
+			"kind": "storyboard",
+			"title": "Drei Bilder für das Rollenspiel",
+			"frames": [
+				{
+					"label": "Halbkreis mit vier Rollenbögen",
+					"shot": "totale",
+					"figures": 2
+				},
+				{
+					"label": "Selin hebt den Rollenbogen",
+					"shot": "halbnah"
+				},
+				{
+					"label": "Bedingung im Rollenbogen",
+					"shot": "detail",
+					"motif": "blatt"
+				}
+			],
+			"steps": [
+				{
+					"label": "Ankommen",
+					"text": "Totale öffnet das Thema",
+					"detail": "Die Totale zeigt den Raum und die Requisiten. Sie beantwortet die erste Frage der Zuschauer: Wer spielt hier, und um was geht es?",
+					"blocks": [
+						{
+							"text": "Vier Plätze im Halbkreis",
+							"label": "Raum",
+							"tone": "subject"
+						},
+						{
+							"text": "Bogen liegt auf jedem Platz",
+							"label": "Requisite",
+							"tone": "predicate"
+						},
+						{
+							"text": "Frage an der Tafel",
+							"label": "Impuls",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Handeln",
+					"text": "Halbnahe zeigt die Szene",
+					"detail": "Die Halbnahe richtet den Blick auf die Figur und ihren Bogen. Hier trägt die Haltung der Rolle die Szene.",
+					"blocks": [
+						{
+							"text": "Figur hebt den Bogen",
+							"label": "Aktion",
+							"tone": "subject"
+						},
+						{
+							"text": "Wunsch wird hörbar",
+							"label": "Wunsch",
+							"tone": "predicate"
+						},
+						{
+							"text": "Schweigen der Gruppe",
+							"label": "Reaktion",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Offen",
+					"text": "Detail endet die Vorbereitung",
+					"detail": "Das Detailbild macht die Bedingung der Figur lesbar und lässt offen, was das Publikum daraus macht. Die offene Frage trägt die Szene.",
+					"blocks": [
+						{
+							"text": "Bedingung im Bogen",
+							"label": "Bedingung",
+							"tone": "subject"
+						},
+						{
+							"text": "Stempel nennt die Herkunft",
+							"label": "Herkunft",
+							"tone": "predicate"
+						},
+						{
+							"text": "Offene Frage ans Publikum",
+							"label": "Ende",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Wann sind Simulationen fair?",
+						"label": "Ausgangsfrage",
+						"tone": "subject"
+					},
+					{
+						"text": "Format und Rollen offen",
+						"label": "Frage",
+						"tone": "detail"
+					}
+				]
+			}
+		}
+	}
+]

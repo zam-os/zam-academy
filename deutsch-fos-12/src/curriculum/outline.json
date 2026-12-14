@@ -1,0 +1,70 @@
+	{
+	 "stages": [
+	  {
+	   "id": "sprechen",
+	   "title": "Sprechen und Zuhören",
+	   "subtitle": "Zuhören und Mitschrift, Vortrag und Referat, Debatte und Gesprächsführung, szenisches Spiel",
+	   "icon": "sprechen"
+	  },
+	  {
+	   "id": "lesen",
+	   "title": "Lesen und Medien",
+	   "subtitle": "Lesetechniken, literarische Texte des 20. und 21. Jahrhunderts, pragmatische Texte, Medien und digitale Hilfsmittel",
+	   "icon": "lesen"
+	  },
+	  {
+	   "id": "schreiben",
+	   "title": "Schreiben",
+	   "subtitle": "Schreibfunktionen, Planung und Überarbeitung, argumentative und informative Texte, Interpretation und produktives Schreiben",
+	   "icon": "schreiben"
+	  },
+	  {
+	   "id": "sprache",
+	   "title": "Sprache und Rechtschreibung",
+	   "subtitle": "Gegenwartssprache, Meinungsbildung, Kommunikationstheorie, Grammatik, Wortschatz und Rechtschreibnormen",
+	   "icon": "sprache"
+	  }
+	 ],
+	 "sources": [
+	  {
+	   "id": "lehrplan",
+	   "label": "LehrplanPLUS · Deutsch 12, Fachoberschule (gültig ab Schuljahr 2027/28)",
+	   "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/12/deutsch/gueltig_ab_27_28"
+	  },
+	  {
+	   "id": "kafka-verwandlung",
+	   "label": "Franz Kafka · Die Verwandlung (1915) · Wikisource",
+	   "url": "https://de.wikisource.org/wiki/Die_Verwandlung"
+	  },
+	  {
+	   "id": "kafka-vor-dem-gesetz",
+	   "label": "Franz Kafka · Vor dem Gesetz (1915) · Wikisource",
+	   "url": "https://de.wikisource.org/wiki/Vor_dem_Gesetz"
+	  },
+	  {
+	   "id": "hoddis-weltende",
+	   "label": "Jakob van Hoddis · Weltende (1911) · Wikisource",
+	   "url": "https://de.wikisource.org/wiki/Weltende"
+	  },
+	  {
+	   "id": "trakl-grodek",
+	   "label": "Georg Trakl · Grodek (1914) · Wikisource",
+	   "url": "https://de.wikisource.org/wiki/Grodek"
+	  },
+	  {
+	   "id": "tucholsky-ratschlaege",
+	   "label": "Kurt Tucholsky · Ratschläge für einen schlechten Redner (1930) · Wikisource",
+	   "url": "https://de.wikisource.org/wiki/Ratschläge_für_einen_schlechten_Redner"
+	  },
+	  {
+	   "id": "sprache-regelwerk",
+	   "label": "Amtliches Regelwerk · Rat für deutsche Rechtschreibung",
+	   "url": "https://www.rechtschreibrat.com/regeln-und-woerterverzeichnis/"
+	  },
+	  {
+	   "id": "dwds",
+	   "label": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+	   "url": "https://www.dwds.de/"
+	  }
+	 ]
+	}
