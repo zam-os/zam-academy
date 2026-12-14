@@ -1,6 +1,6 @@
 # Deutsch 12 Fachoberschule: Lehrplan, Umfang und Nachweise
 
-Stand: 13. Dezember 2026. Das Paket umfasst 63 Lektionen in 4 Etappen mit 63 Atomen und 126 Karten.
+Stand: 14. Dezember 2026 (Lehrplanabruf am 13. Dezember 2026, Lektorat aller Lektionen und Karten am 14. Dezember 2026). Das Paket umfasst 63 Lektionen in 4 Etappen mit 63 Atomen und 126 Karten.
 
 ## Offizielle Grundlage
 
@@ -30,7 +30,7 @@ Die Erwartungen stehen wortgleich in `coverage.json`. Geprüft wird das mit `nod
 
 ## Fachliche Entscheidungen
 
-**Ein Plan für alle Ausbildungsrichtungen.** Der Fachlehrplan unterscheidet weder Zweige noch Ausbildungsrichtungen und hat keinen Profilbereich; die App braucht deshalb keine Richtungsauswahl. Die Zelle bindet `exam_relevant: false`, weil die 12. Klasse der FOS keine Abschlussprüfung schreibt.
+**Ein Plan für alle Ausbildungsrichtungen.** Der Fachlehrplan unterscheidet weder Zweige noch Ausbildungsrichtungen und hat keinen Profilbereich; die App braucht deshalb keine Richtungsauswahl. Die Zelle bindet `exam_relevant: true`: Am Ende der Jahrgangsstufe 12 steht die Fachabiturprüfung, in der Deutsch schriftlich geprüft wird (wie in `mathematik-fos-12`). Der gespeicherte Fachlehrplan nennt die Prüfung nicht; die Angabe ist bei der Lehrkraftprüfung zu bestätigen.
 
 **Szenisches Spiel ist im Plan optional.** Der Abschnitt 1.4 trägt im Plan die Kennzeichnung „(optional)". Das Paket enthält die beiden Lektionen trotzdem, weil sie mit der Gesprächsführung und der Interpretation zusammenhängen; `optional_lessons` bleibt leer, und die Zeilen 1.4.1 und 1.4.2 stehen als `supported` in der Matrix.
 

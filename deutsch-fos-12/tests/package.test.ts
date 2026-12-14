@@ -138,7 +138,7 @@ describe("Grade 12 Fachoberschule package", () => {
 				grade: 12,
 				subject: "deutsch",
 				topic_code: `lb${stage}`,
-				exam_relevant: false,
+				exam_relevant: true,
 			});
 			expect(binding && "track" in binding).toBe(false);
 			expect(lesson.lehrplan.startsWith("D12 · ")).toBe(true);
