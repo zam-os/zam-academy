@@ -29,7 +29,7 @@ const html = gunzipSync(read("tests/fixtures/zam-deutsch-bos12-lehrplan.html.gz"
 assert.equal(hash(html), coverage.curriculum_sha256);
 
 // The neighbouring grades are pinned as snapshots, so that the package can say
-// what it builds on (grade 11) and what it leaves to grade 13.
+// what it builds on (the Vorklasse, grade 10) and what it leaves to grade 13.
 for (const neighbour of coverage.neighbours) {
 	const snapshot = gunzipSync(
 		read(`tests/fixtures/zam-deutsch-bos12-lehrplan-${neighbour.grade}.html.gz`),

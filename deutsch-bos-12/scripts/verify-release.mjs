@@ -39,7 +39,7 @@ const instructions = execFileSync(
 assert.match(instructions, /^ZAM ACADEMY · DEUTSCH 12 BERUFSOBERSCHULE\n/);
 assert.doesNotMatch(
 	instructions,
-	/REALSCHULE|MITTELSCHULE|GYMNASIUM|DEUTSCH 5|DEUTSCH 6|DEUTSCH 7|DEUTSCH 8|DEUTSCH 9|DEUTSCH 10\b/i,
+	/FACHOBERSCHULE|REALSCHULE|MITTELSCHULE|GYMNASIUM|DEUTSCH 5|DEUTSCH 6|DEUTSCH 7|DEUTSCH 8|DEUTSCH 9|DEUTSCH 10\b/i,
 );
 const lessons = ["lb1-sprechen", "lb2-lesen", "lb3-schreiben", "lb4-sprache"].flatMap(
 	(file) => JSON.parse(readFileSync(join(root, `src/curriculum/${file}.json`), "utf8")),

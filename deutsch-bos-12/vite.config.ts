@@ -7,7 +7,7 @@ export default defineConfig({
 	base: "/deutsch-bos-12/",
 	plugins: [viteSingleFile()],
 	server: {
-		port: 5409,
+		port: 5410,
 		strictPort: true,
 		open: false,
 	},

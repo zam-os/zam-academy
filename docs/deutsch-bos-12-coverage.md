@@ -33,11 +33,13 @@ An die Lernenden der BOS angepasst wurden drei Lektionen, deren Beispiele die fa
 
 | Lektion | FOS 12 | BOS 12 |
 | --- | --- | --- |
-| `dbos12-lesetechniken-ziel` | Ratgeber „Was ein guter Praktikumsbericht ausmacht" | Ratgeber „Was eine gute Bewerbung für ein duales Studium ausmacht"; Fristen, Checkliste und Musterlösungen passend umgeschrieben |
+| `dbos12-lesetechniken-ziel` | Ratgeber „Was ein guter Praktikumsbericht ausmacht", nur beschrieben | Ratgeber „Was eine gute Bewerbung für ein duales Studium ausmacht" im vollen Wortlaut (Fristen, sieben Regeln, Checkliste), damit Lernende intensiv lesen und die Musterlösung prüfen können; die Level-1-Musterlösung nennt eine verzichtbare Strategie |
 | `dbos12-gliederung-struktur` (Level 2) | Erfahrung „aus dem Praktikum der 11. Klasse" | Erfahrung „aus meiner eigenen Ausbildung" |
-| `dbos12-wortschatz-fachwortschatz` (Level 2) | drei Fachbegriffe „aus deiner fachpraktischen Ausbildung in der 11. Klasse" | drei Fachbegriffe „aus deiner Ausbildung"; die Musterlösung führt jetzt wirklich drei Begriffe ein (Fehlmenge, Wareneingangsbuchung, Kommissionierung) und lässt einen vierten bewusst weg |
+| `dbos12-wortschatz-fachwortschatz` (Level 2) | drei Fachbegriffe „aus deiner fachpraktischen Ausbildung in der 11. Klasse" | drei Fachbegriffe aus Ausbildung oder Berufstätigkeit; die Musterlösung ist ein Bericht von 193 Wörtern mit Wareneingangsbuchung, Fehlmenge und Kommissionierung, gefolgt von der verlangten Begründung in drei Sätzen; die Kriterien passen zur Aufgabe |
 
-Die Musterlösung der dritten Lektion verwendete in der FOS-Fassung nur zwei der drei verlangten Fachbegriffe; dieser Fehler steckt noch in `deutsch-fos-12` und gehört in einen eigenen PR für jenes Paket.
+Die Musterlösung der dritten Lektion verwendete in der FOS-Fassung nur zwei der drei verlangten Fachbegriffe und beschrieb den Bericht, statt ihn zu zeigen; dieser Fehler steckt noch in `deutsch-fos-12` und gehört in einen eigenen PR für jenes Paket.
+
+Nach den Reviews zu PR 362 wurden außerdem Beispiele angepasst, die an der BOS nicht passen: Im Schulforum (`dbos12-gegenwartssprache-konflikte`) fragt Mira nach Rundschreiben statt nach Elternbriefen, und auf dem Stadtfest (`dbos12-informieren-pragmatisch`) stellt die Fotogruppe der Berufsoberschule aus statt eines Kunstkurses. Der Praxishinweis auf dem Lernpfad nennt Quellen für ein Referat statt für die Wissenschaftswoche des Gymnasiums.
 
 ## Was das Paket leistet und was im Unterricht bleibt
 
@@ -60,10 +62,10 @@ Die Pläne der Vorklasse und der Jahrgangsstufe 13 wurden am 14.12.2026 abgerufe
 
 | Jahrgang | Fachlehrplan | SHA-256 |
 | --- | --- | --- |
-| Vorklasse (LehrplanPLUS: Jahrgangsstufe 10) | [bos/10/deutsch/vorklasse](https://www.lehrplanplus.bayern.de/fachlehrplan/bos/10/deutsch/vorklasse), gültig ab 2017/18 | `89f955cd8393b09eea621a5ca664c1e4aea4f7a879346574420b93e2a654464e` |
+| Vorklasse (LehrplanPLUS: Jahrgangsstufe 10) | [bos/10/deutsch/vorklasse_gueltig_ab_26_27](https://www.lehrplanplus.bayern.de/fachlehrplan/bos/10/deutsch/vorklasse_gueltig_ab_26_27), gültig ab 2026/27 | `05193c33a76f5bcfa8dd5af4d9c3aa95ad894b16c565d6b02b8bf5bb2750a560` |
 | 13 | [bos/13/deutsch/gueltig_ab_28_29](https://www.lehrplanplus.bayern.de/fachlehrplan/bos/13/deutsch/gueltig_ab_28_29) | `8fe3e55ac5550cb6eb3700cd710da322a47be4fc3b8ce461304c45793b70efa7` |
 
-Nicht alle Lernenden besuchen die Vorklasse; viele kommen nach Mittlerem Schulabschluss und Berufsausbildung direkt in die 12. Klasse. Die Lektionen setzen deshalb kein Vorklassenwissen voraus: Jede erklärt ihre Fachbegriffe in den eigenen Absätzen. Das Academy-Repository hat kein Paket für die Vorklasse. Der Plan der 13. Klasse vertieft dieselben vier Lernbereiche; was erst dort steht, bleibt außen vor. Er weicht vom FOS-13-Plan in einem Wort ab („sowie" statt „und" in 3.1).
+Nicht alle Lernenden besuchen die Vorklasse; viele kommen nach Mittlerem Schulabschluss und Berufsausbildung oder Berufserfahrung direkt in die 12. Klasse. Gepinnt ist der Vorklassenplan, der ab 2026/27 gilt, weil sein erster Jahrgang 2027/28 in die neue 12. Klasse kommt; er führt Lesestrategien, Mit- und Herausschreiben, kriteriengeleitetes Feedback, materialgestütztes Argumentieren und Strategien gegen eigene Fehlerschwerpunkte ein (die ältere Fassung `bos/10/deutsch/vorklasse` gilt seit 2017/18). Die Lektionen setzen deshalb kein Vorklassenwissen voraus: Jede erklärt ihre Fachbegriffe in den eigenen Absätzen. Das Academy-Repository hat kein Paket für die Vorklasse. Der Plan der 13. Klasse vertieft dieselben vier Lernbereiche; was erst dort steht, bleibt außen vor. Er weicht vom FOS-13-Plan in einem Wort ab („sowie" statt „und" in 3.1).
 
 ## Quellen
 
