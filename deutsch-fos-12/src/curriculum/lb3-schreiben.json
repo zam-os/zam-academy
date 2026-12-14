@@ -19,7 +19,7 @@
 		"takeaway": "Beim Mitschreiben hältst du Gehörtes in geordneten Stichworten fest, beim Herausschreiben übernimmst du Textstellen zu einer Arbeitsfrage mit Fundstelle; deine eigene Deutung steht getrennt daneben und wird zur Grundlage deiner Hypothese.",
 		"lehrplan": "D12 · 3.1",
 		"check": {
-			"wrong": "Beide Verfahren schreiben den Wortlaut ab; eigene Kommentare stören dabei nur.",
+			"wrong": "Mitschreiben fasst einen Text zusammen, Herausschreiben deutet ihn.",
 			"explanation": "Mitschreiben hält Gehörtes in Stichworten fest, Herausschreiben folgt einer Arbeitsfrage. Erst die getrennt notierten eigenen Kommentare machen beides zur Grundlage für eigene Hypothesen."
 		},
 		"cases": [
@@ -191,8 +191,8 @@
 		"takeaway": "Jede literarische Technik braucht eine erkennbare Funktion für die Lesenden; technische Vielfalt ohne Haltung ist Dekoration.",
 		"lehrplan": "D12 · 3.1",
 		"check": {
-			"wrong": "Ein literarischer Text darf ohne jede Erklärung stehen, solange die Stimmung stimmt.",
-			"explanation": "Stimmung allein trägt keinen komplexen Gedanken: Jede Technik muss eine überprüfbare Wirkung auf Perspektive und Verständnis haben."
+			"wrong": "Er ersetzt die Beschreibung von Ort und Zeit.",
+			"explanation": "Der innere Monolog gibt die Gedanken einer Figur in ihrer eigenen Sprache wieder. Er macht ihre Bewertungen zugänglich, ersetzt aber weder Handlung noch die Darstellung von Ort und Zeit."
 		},
 		"cases": [
 			{
@@ -348,7 +348,7 @@
 		"takeaway": "Eine Reflexion gewinnt erst dann, wenn aus der Erfahrung eine neue, begründete Haltung für künftige Situationen folgt.",
 		"lehrplan": "D12 · 3.1",
 		"check": {
-			"wrong": "Eine Reflexion endet mit dem Urteil über die fremde Sicht, weil nur so eine klare Haltung sichtbar wird.",
+			"wrong": "Die Reflexion bewertet die fremde Sicht und weist sie zurück.",
 			"explanation": "Die fremde Sicht wird in der Reflexion nachvollzogen und in die eigene Haltung eingearbeitet; ein Urteil an ihrer Stelle nimmt der Erfahrung die Tiefe."
 		},
 		"cases": [
@@ -505,7 +505,7 @@
 		"takeaway": "Wähle die Schreibform nach Verantwortung und Zeit, nicht nach Gewohnheit, und halte jede Entscheidung und jede offene Frage für die ganze Gruppe sichtbar.",
 		"lehrplan": "D12 · 3.1",
 		"check": {
-			"wrong": "Beim kollaborativen Schreiben muss jede Person gleich viele Wörter schreiben, damit die Arbeit gerecht verteilt ist.",
+			"wrong": "Beim kollaborativen Schreiben schreibt jede Person gleich viele Wörter.",
 			"explanation": "Gerechtigkeit im kollaborativen Schreiben entsteht durch sichtbare Beteiligung an den Entscheidungen, nicht durch gleiche Wortzahlen."
 		},
 		"cases": [
@@ -662,7 +662,7 @@
 		"takeaway": "Richte jeden Auftrag an eine KI-Anwendung auf dein eigenes Material aus und übernimm nur Angaben, die du selbst geprüft und belegt hast.",
 		"lehrplan": "D12 · 3.1",
 		"check": {
-			"wrong": "Wenn die Antwort einer KI-Anwendung flüssig formuliert ist, kannst du sie ohne weitere Prüfung übernehmen.",
+			"wrong": "Du fragst die Anwendung selbst, ob ihre Antwort stimmt.",
 			"explanation": "Flüssige Formulierung ist kein Beleg für Richtigkeit; jede Zahl, jede Quelle und jede Aussage muss einzeln überprüft werden."
 		},
 		"cases": [
@@ -819,8 +819,8 @@
 		"takeaway": "Trenne Vorgabe und eigene Absicht, formuliere den Schwerpunkt als Position, Hypothese oder Frage und prüfe die Zielsetzung mit dem Titeltest.",
 		"lehrplan": "D12 · 3.2",
 		"check": {
-			"wrong": "Die Zielsetzung ist richtig, wenn sie alle Vorgaben des Auftrags nennt und möglichst viele davon ausformuliert.",
-			"explanation": "Die Zielsetzung ist eine begründete Absicht mit einem Schwerpunkt; das bloße Auflisten der Vorgaben ist noch keine Zielsetzung."
+			"wrong": "Daran, dass sie einen eigenen Schwerpunkt setzt.",
+			"explanation": "Eine Zielsetzung ist zu weit, wenn sie keinen Schwerpunkt setzt; der Titeltest zeigt das, weil unter einem zu weiten Titel viele andere Texte stehen könnten. Ein eigener Schwerpunkt ist gerade das Ziel, nicht der Fehler."
 		},
 		"cases": [
 			{
@@ -976,7 +976,7 @@
 		"takeaway": "Sammle breit, prüfe streng und ordne nach Funktion: Material, das du nicht belegen kannst, gehört nicht in den Text.",
 		"lehrplan": "D12 · 3.2",
 		"check": {
-			"wrong": "Alles gesammelte Material ist für den Text verwendbar, wenn es zum Thema passt.",
+			"wrong": "Nach dem Themenbezug allein, denn alles Passende ist verwendbar.",
 			"explanation": "Themenbezug allein genügt nicht: Material muss belegbar sein, zum Schwerpunkt passen und für die Zielgruppe verständlich bleiben."
 		},
 		"cases": [
@@ -1185,8 +1185,8 @@
 		"takeaway": "Erprobe Strategien an derselben Aufgabe und entscheide erst nach dem Vergleich, welche zu deinem Auftrag und zu deiner Arbeitsweise passt.",
 		"lehrplan": "D12 · 3.2",
 		"check": {
-			"wrong": "Für jeden Text eignet sich am besten die Strategie, die du bisher immer verwendet hast.",
-			"explanation": "Die Strategie muss zum Auftrag, zum Material und zu deiner Arbeitsweise passen; das zeigt erst der Vergleich zweier Versuche."
+			"wrong": "Das Überarbeiten nach festen Kriterien.",
+			"explanation": "Beim assoziativen Schreiben notierst du ohne Vorplanung, was dir einfällt, und gewinnst so Material. Geplantes Schreiben und Überarbeiten setzen voraus, dass schon Material da ist."
 		},
 		"cases": [
 			{
@@ -1342,7 +1342,7 @@
 		"takeaway": "Wähle die thematische Entfaltung passend zur Textsorte, dokumentiere die Gliederung sichtbar und begründe, welche Alternative du verworfen hast.",
 		"lehrplan": "D12 · 3.2",
 		"check": {
-			"wrong": "Die Gliederung ist am besten, wenn sie möglichst viele Unterpunkte enthält, damit nichts fehlt.",
+			"wrong": "Durch die Zahl der Unterpunkte, die sie enthalten.",
 			"explanation": "Viele Unterpunkte sind kein Qualitätsmerkmal; eine Gliederung trägt, wenn sie Reihenfolge, Schwerpunkt und Leserführung begründet."
 		},
 		"cases": [
@@ -1514,8 +1514,8 @@
 		"takeaway": "Jede sprachliche Form verfolgt eine Absicht: Wenn du Tempus, Satzbau oder Register nicht begründen kannst, ändere sie bewusst oder gar nicht.",
 		"lehrplan": "D12 · 3.2",
 		"check": {
-			"wrong": "Wer sprachlich korrekt schreibt, kann auf die Wahl von Tempus, Register und Satzbau verzichten.",
-			"explanation": "Korrektheit ist die Voraussetzung; die bewusste Wahl der Formen trägt die Absicht des Textes und die Führung der Lesenden."
+			"wrong": "Er zeigt, dass die Handlung schon lange abgeschlossen ist.",
+			"explanation": "Das Präteritum ist das übliche Erzähltempus und schafft Abstand. Ein Wechsel ins Präsens lässt die Lesenden einen Moment miterleben, als geschähe er gerade; Vorzeitigkeit zeigt dagegen das Plusquamperfekt."
 		},
 		"cases": [
 			{
@@ -1660,7 +1660,7 @@
 			"3.2"
 		],
 		"paragraphs": [
-			"Ein Beleg ist eine nachprüfbare Stelle, die deine Aussage stützt. Die Formen des Zitierens unterscheiden sich danach, wie eng du dich an den Wortlaut bindest und wie viel Raum der Beleg im Text einnimmt. Das direkte Zitat gibt den Originalwortlaut wieder; es steht in Anführungszeichen und braucht eine genaue Fundstelle, weil es sonst wirkt wie eine freie Erfindung. Das indirekte Zitat oder die sinngemäße Wiedergabe fasst eine fremde Aussage in deinen Worten zusammen und verlangt denselben Beleg, aber ohne Anführungszeichen. Beide Formen lassen sich mischen: Du zitierst die entscheidende Formulierung wörtlich und erläuterst sie im Fließtext. Wichtig ist, dass die Zitierform zum Text passt: In einem Bericht trägt der kurze Beleg im Fließtext, in einer Untersuchung gehört die vollständige Angabe an das Ende. Beim Zitieren änderst du den Wortlaut nicht. Kürzt du etwas, kennzeichnest du die Auslassung, und zwar so, dass klar bleibt, was fehlt. Jede übernommene Aussage braucht außerdem eine Quellenangabe mit Bezeichnung, Fundstelle und, falls vorhanden, Datum. Auch Hilfsmittel gibst du an: Wenn eine KI-Anwendung Anregungen geliefert hat, gibst du das im Anhang oder in einer Fußnote an, statt es zu verschweigen. Methodisch korrekt heißt außerdem: keine Belege, die es nicht gibt.",
+			"Ein Beleg ist eine nachprüfbare Stelle, die deine Aussage stützt. Die Formen des Zitierens unterscheiden sich danach, wie eng du dich an den Wortlaut bindest und wie viel Raum der Beleg im Text einnimmt. Das direkte Zitat gibt den Originalwortlaut wieder; es steht in Anführungszeichen und braucht eine genaue Fundstelle, weil es sonst wirkt wie eine freie Erfindung. Das indirekte Zitat gibt eine fremde Aussage in indirekter Rede wieder, meist im Konjunktiv I (»Sie betont, für gutes Schreiben brauche man …«); die Paraphrase fasst sie in eigenen Worten im Indikativ zusammen. Beide verlangen denselben Beleg, aber keine Anführungszeichen. Beide Formen lassen sich mischen: Du zitierst die entscheidende Formulierung wörtlich und erläuterst sie im Fließtext. Wichtig ist, dass die Zitierform zum Text passt: In einem Bericht trägt der kurze Beleg im Fließtext, in einer Untersuchung gehört die vollständige Angabe an das Ende. Beim Zitieren änderst du den Wortlaut nicht. Kürzt du etwas, kennzeichnest du die Auslassung, und zwar so, dass klar bleibt, was fehlt. Jede übernommene Aussage braucht außerdem eine Quellenangabe mit Bezeichnung, Fundstelle und, falls vorhanden, Datum. Auch Hilfsmittel gibst du an: Wenn eine KI-Anwendung Anregungen geliefert hat, gibst du das im Anhang oder in einer Fußnote an, statt es zu verschweigen. Methodisch korrekt heißt außerdem: keine Belege, die es nicht gibt.",
 			"Im Beispiel zitiert Ilayda einen Vortrag, den ihre Deutschlehrerin in der Klasse gehalten hat. Der erste Beleg steht als kurzes direktes Zitat im Fließtext, weil er die zentrale Aussage des Vortrags trifft: „Für gutes Schreiben braucht man nicht mehr Zeit, sondern eine klare Aufgabe.“ Danach gibt sie den nächsten Teil sinngemäß wieder, in dem die Lehrerin erklärt hatte, wie sie die Rückmeldung in der Klasse organisiert. Ihre Deutung des Zitats steht in einem eigenen Satz und ist als solche erkennbar, weil sie in der Ich-Form und mit eigenem Bezug formuliert ist. Die vollständige Quellenangabe steht am Ende des Textes, mit Bezeichnung des Vortrags, der Klasse und des Datums. Eine Aussage aus einer KI-Antwort übernimmt sie nicht, weil sie deren Herkunft nicht belegen kann. Stattdessen hält sie im Anhang fest, dass sie die Anwendung für Vorschläge zu einer Überschrift befragt hat. So bleibt der Text methodisch sauber, und die Verantwortung für die Belege bleibt bei ihr."
 		],
 		"material": "Erfundene Quelle (Beispiel): Vortrag der Deutschlehrerin Frau Demir in der Klasse 12b am 6. Mai zum Thema »Bedingungen guten Schreibens«. Wörtliche Passage auf Folie 3: „Für gutes Schreiben braucht man nicht mehr Zeit, sondern eine klare Aufgabe.“ Auf Folie 4 beschreibt sie, wie sie die Rückmeldung in der Klasse organisiert. Fundstelle: Handout mit den Folien des Vortrags. Nicht belegbar: die Aussage einer KI-Anwendung, die Textqualität verdopple sich durch mehr Zeit.",
@@ -1671,8 +1671,8 @@
 		"takeaway": "Zitiere den Wortlaut unverändert, gib die Fundstelle an und trenne deine Deutung sichtbar vom fremden Beleg; was du nicht belegen kannst, gehört nicht in den Text.",
 		"lehrplan": "D12 · 3.2",
 		"check": {
-			"wrong": "Beim Zitieren darf der Wortlaut verändert werden, solange die Aussage sinngemäß stimmt.",
-			"explanation": "Der Wortlaut bleibt unverändert; wer kürzt, kennzeichnet die Auslassung, und wer umschreibt, macht das an der Zitierform kenntlich."
+			"wrong": "Das direkte Zitat steht im Fließtext, das indirekte immer in einer Fußnote.",
+			"explanation": "Das direkte Zitat übernimmt den Wortlaut in Anführungszeichen. Das indirekte Zitat gibt die Aussage in indirekter Rede wieder, meist im Konjunktiv I. Beide brauchen eine Fundstelle, an einer Fußnote hängt der Unterschied nicht."
 		},
 		"cases": [
 			{
@@ -1699,7 +1699,7 @@
 		"tasks": {
 			"1": {
 				"prompt": "Sichere den Beleg aus dem Beispiel. Notiere eine Stelle, an der du direkt zitierst, eine, an der du sinngemäß wiedergibst, und die vollständige Quellenangabe. Markiere außerdem die Aussage, die du nicht übernehmen darfst.",
-				"model": "Direktes Zitat im Fließtext: Frau Demir betont: „Für gutes Schreiben braucht man nicht mehr Zeit, sondern eine klare Aufgabe.“ (Vortrag, Folie 3). Diese Formulierung trifft die zentrale Aussage des Vortrags, deshalb bleibt sie wörtlich stehen. Sinngemäße Wiedergabe: Anschließend erklärte sie, wie sie die Rückmeldung in der Klasse organisiert, damit alle Texte in derselben Runde besprochen werden (vgl. Vortrag, Folie 4). Hier genügt die Zusammenfassung in eigenen Worten, der Beleg bleibt aber nötig. Vollständige Quellenangabe: Demir, Vortrag »Bedingungen guten Schreibens«, Klasse 12b, 6. Mai, Handout mit Folien. Nicht übernehmen darf ich die Aussage, die Textqualität verdopple sich durch mehr Zeit, weil sie aus einer KI-Antwort stammt und nicht belegbar ist.",
+				"model": "Direktes Zitat im Fließtext: Frau Demir betont: „Für gutes Schreiben braucht man nicht mehr Zeit, sondern eine klare Aufgabe.“ (Vortrag, Folie 3). Diese Formulierung trifft die zentrale Aussage des Vortrags, deshalb bleibt sie wörtlich stehen. Indirektes Zitat: Anschließend erklärte sie, wie sie die Rückmeldung in der Klasse organisiere (vgl. Vortrag, Folie 4). Hier genügt die indirekte Rede im Konjunktiv I, der Beleg bleibt aber nötig. Vollständige Quellenangabe: Demir, Vortrag »Bedingungen guten Schreibens«, Klasse 12b, 6. Mai, Handout mit Folien. Nicht übernehmen darf ich die Aussage, die Textqualität verdopple sich durch mehr Zeit, weil sie aus einer KI-Antwort stammt und nicht belegbar ist.",
 				"criteria": [
 					"Die wörtliche Stelle ist unverändert und mit Fundstelle wiedergegeben",
 					"Die sinngemäße Wiedergabe ist als solche erkennbar",
@@ -1743,17 +1743,17 @@
 					]
 				},
 				{
-					"label": "Paraphrase",
-					"text": "Die Aussage in eigenen Worten",
-					"detail": "Bei der sinngemäßen Wiedergabe steht die fremde Aussage in deinen Worten, der Beleg bleibt trotzdem verpflichtend.",
+					"label": "Indirekt",
+					"text": "Indirekte Rede oder eigene Worte",
+					"detail": "Das indirekte Zitat gibt die Aussage in indirekter Rede wieder, meist im Konjunktiv I; die Paraphrase fasst sie in eigenen Worten zusammen. Der Beleg bleibt in beiden Fällen nötig.",
 					"blocks": [
 						{
-							"text": "Indirektes Zitat",
+							"text": "Indirektes Zitat oder Paraphrase",
 							"label": "Start",
 							"tone": "subject"
 						},
 						{
-							"text": "in eigenen Worten",
+							"text": "Konjunktiv I oder eigene Worte",
 							"label": "Kern",
 							"tone": "predicate"
 						},
@@ -1828,7 +1828,7 @@
 		"takeaway": "Nenne zuerst das Kriterium, dann den Anker im Text, dann die Wirkung und zuletzt deinen Vorschlag; ohne Anker bleibt Feedback eine Meinung.",
 		"lehrplan": "D12 · 3.2",
 		"check": {
-			"wrong": "Konstruktives Feedback wirkt am besten, wenn es die Schwächen des Textes deutlicher benennt als die Vorzüge.",
+			"wrong": "Die Rückmeldung nennt vor allem die Schwächen des Textes.",
 			"explanation": "Kriteriengeleitetes Feedback benennt zuerst das Kriterium und den Anker im Text; eine reine Abwertung ersetzt die überprüfbare Beobachtung."
 		},
 		"cases": [
@@ -2156,7 +2156,7 @@
 		"takeaway": "Prüfe jeden Abschnitt deines Textes gegen die bekannten Kriterien, sammle zuerst das, was trägt, und behebe dann die Lücken genau an den Stellen, an denen das Kriterium verfehlt wird.",
 		"lehrplan": "D12 · 3.2",
 		"check": {
-			"wrong": "Indem du den ganzen Text in einem Durchgang neu schreibst, statt Abschnitt für Abschnitt zu arbeiten",
+			"wrong": "Du schreibst den ganzen Text in einem Durchgang neu",
 			"explanation": "Ein einmaliges Neuschreiben verdeckt, welche Änderung welches Kriterium betrifft, und verliert die tragenden Stellen des Originals. Die abschnittsweise Prüfung macht jede Korrektur nachvollziehbar."
 		},
 		"cases": [
@@ -2474,7 +2474,7 @@
 		],
 		"paragraphs": [
 			"Ein argumentativer, meinungsbildender Text vertritt eine Position und begründet sie, statt nur zu berichten. Seine tragende Gliederung umfasst vier Schritte: Position, Argumentation, Gegenargument, Schluss. Die Position muss schon im ersten Absatz erkennbar sein; eine Formulierung der eigenen Haltung mit einem Verb des Positionierens macht sie sichtbar, sie muss aber zur Textart passen. Jedes Argument besteht aus drei Teilen: einer Behauptung, einer Begründung und einem Beleg aus dem Material. Der Beleg ist das Bindeglied zur Auseinandersetzung mit den Materialien, ohne ihn bleibt die Begründung eine Behauptung. Das Gegenargument ist kein Schwachpunkt, sondern ein Zeichen eines ernsthaften Textes. Du nennst es fair und zeigst, warum es die Position nicht trägt, zum Beispiel durch eine Bedingung oder einen Beleg. Der Schluss zieht eine Folge und verweist zurück auf die Position, statt eine neue These aufzumachen. Die Sprache richtet sich nach den Adressaten: In einem Kommentar der Schülerzeitung schreibst du für die Schulgemeinschaft, in einer Fachzeitschrift für Fachleute. Zwei Fehler schwächen solche Texte: die Generalisierung ohne Beleg, etwa mit immer oder alle, und die Vermischung von Tatsache und Meinung, wenn eine Wertung nicht als solche kenntlich gemacht wird.",
-			"Im Beispielmaterial stehen zwei Positionen zur Frage, ob die Stadt einen Fahrradweg am Fluss bauen soll: eine von der örtlichen Interessengemeinschaft und eine von einer Vereinigung, die den Flussraum erhalten will. Du entscheidest dich für den Ausbau, aber nicht pauschal. Dein Kommentar beginnt mit einem Satz, der Frage und Haltung nennt: Ich halte den Fahrradweg am Fluss für sinnvoll, weil er den täglichen Weg in die Stadt sicherer und schneller macht. Damit ist der Adressat eingebunden, weil die Begründung eine Folge für die Leserinnen und Leser benennt. Dann folgt die Argumentation: zuerst der stärkste Beleg aus dem Material, dann ein Beispiel, das die Wirkung zeigt. Das Gegenargument der Vereinigung, der Flussraum müsse eine ruhige Zone bleiben, nennst du in einem Satz und weist es mit einer Bedingung zurück, weil der Weg nur an einer Seite gebaut wird und die Zugänge zum Wasser frei bleiben. Der Schluss zieht die Folge und benennt die Bedingung, unter der deine Haltung gilt. So trägt der Text eine Position, ein Gegenargument und einen Adressatenbezug."
+			"Im Beispielmaterial stehen zwei Positionen zur Frage, ob die Stadt einen Fahrradweg am Fluss bauen soll: eine von der örtlichen Interessengemeinschaft und eine von einer Vereinigung, die den Flussraum erhalten will. Du entscheidest dich für den Ausbau, aber nicht pauschal. Dein Kommentar beginnt mit einem Satz, der Frage und Haltung nennt: Ich halte den Fahrradweg am Fluss für sinnvoll, weil er den täglichen Weg in die Stadt sicherer und schneller macht. Damit ist der Adressat eingebunden, weil die Begründung eine Folge für die Leserinnen und Leser benennt. Dann folgt die Argumentation: zuerst der stärkste Beleg aus dem Material, dann ein Beispiel, das die Wirkung zeigt. Das Gegenargument der Vereinigung, der Flussraum müsse eine ruhige Zone bleiben, nennst du in einem Satz und beantwortest es mit einer Bedingung: Ein schmaler, unbeleuchteter Kiesweg mit nur zwei Zufahrten lässt den Fluss ruhig, und eine Verlegung auf das andere Ufer würde das Problem nur verschieben. Der Schluss zieht die Folge und benennt die Bedingung, unter der deine Haltung gilt. So trägt der Text eine Position, ein Gegenargument und einen Adressatenbezug."
 		],
 		"material": "Beispielmaterial (frei erfunden für den Unterricht), zwei Beiträge aus einer fiktiven Stadtzeitung, Thema: Fahrradweg am Fluss\nDie Interessengemeinschaft Fehrfeld schreibt: Der geplante Fahrradweg am Fluss wird von uns seit Jahren gefordert. Viele Beschwerden über Radfahrer in der Fußgängerzone gehen darauf zurück, dass es keinen anderen durchgehenden Weg gibt. Ein durchgehender Radweg am Fluss wäre eine Antwort, die allen hilft, die täglich in die Stadt fahren.\nDie Vereinigung Grüne Bänder schreibt: Der Fluss ist heute das letzte ruhige Stück der Stadt. Eine trennende Befestigung an einem Ufer, noch dazu mit Zufahrten für die Räder, würde diesen Raum zerstören. Wir fordern, dass die Planung auf das andere Ufer verlegt wird, wenn sie weitergeführt wird.\nHinweis für den Kurs: Die Schülerzeitung der Fachoberschule Fehrfeld bittet um einen Kommentar zu dieser Debatte. Die Redaktion erwartet einen Kommentar von ungefähr zweihundertfünfzig Wörtern, der die eigene Haltung begründet, ein Gegenargument berücksichtigt und sich an die Leserinnen und Leser in der Stadt richtet.",
 		"materialLabel": "Zwei Beiträge zur Frage nach dem Fahrradweg",
@@ -2484,7 +2484,7 @@
 		"takeaway": "Ein meinungsbildender Text trägt, wenn Position, Begründung mit Beleg, fair behandeltes Gegenargument und ein zum Adressaten passender Schluss klar voneinander zu unterscheiden sind.",
 		"lehrplan": "D12 · 3.3",
 		"check": {
-			"wrong": "Indem du auf ein Gegenargument verzichtest, damit deine Meinung klar und unverwässert bleibt",
+			"wrong": "Eine Position ohne Gegenargument, damit die Meinung unverwässert bleibt",
 			"explanation": "Ohne Gegenargument wirkt ein Kommentar schwach, weil die Leserinnen und Leser ihre Einwände nicht wiedererkennen. Die Position wird erst glaubwürdig, wenn sie einer tragfähigen Gegenrede standhält."
 		},
 		"cases": [
@@ -2512,7 +2512,7 @@
 		"tasks": {
 			"1": {
 				"prompt": "Arbeite die vier Schritte am Beispielmaterial durch. Notiere zuerst in einem Satz deine Position und die Frage, auf die sie antwortet. Sammle dann zwei Argumente mit je einem Beleg aus dem Material. Formuliere anschließend das Gegenargument der Gegenseite in einem Satz und deine Antwort darauf. Wähle zum Schluss eine Formulierung für den Schluss, die an den Adressatenbezug anknüpft.",
-				"model": "Position und Frage: Ich halte den Fahrradweg am Fluss für sinnvoll, wenn die Zugänge zum Wasser frei bleiben. Die Frage lautet, ob der Flussraum zugunsten des Radwegs verändert werden darf. Argument eins: Ein durchgehender Radweg entlastet die Fußgängerzone, weil Radfahrerinnen und Radfahrer dort nicht mehr durchfahren müssen. Beleg: Die Interessengemeinschaft führt die Beschwerden über Radfahrer in der Fußgängerzone auf den fehlenden Weg zurück. Argument zwei: Die Planung kann Wege verlagern, ohne den Flussraum zu zerstören. Beleg: Die Forderung der Vereinigung, das Projekt auf das andere Ufer zu verlegen, zeigt, dass eine veränderte Planung im Gespräch ist. Gegenargument: Der Fluss ist das letzte ruhige Stück der Stadt und soll nicht durch eine Befestigung mit Zufahrten zerstört werden. Meine Antwort: Der Weg wird nur an einem Ufer gebaut, die Zugänge zum Wasser bleiben frei, und Zufahrten gibt es nur an wenigen festen Punkten; das andere Ufer bleibt ganz ruhig. Schluss mit Adressatenbezug: Für alle, die heute zu Fuß oder mit dem Rad in die Stadt kommen, wäre dieser Weg eine spürbare Erleichterung, solange die ruhigen Ufer bleiben.",
+				"model": "Position und Frage: Ich halte den Fahrradweg am Fluss für sinnvoll, wenn die Zugänge zum Wasser frei bleiben. Die Frage lautet, ob der Flussraum zugunsten des Radwegs verändert werden darf. Argument eins: Ein durchgehender Radweg entlastet die Fußgängerzone, weil Radfahrerinnen und Radfahrer dort nicht mehr durchfahren müssen. Beleg: Die Interessengemeinschaft führt die Beschwerden über Radfahrer in der Fußgängerzone auf den fehlenden Weg zurück. Argument zwei: Die Planung kann Wege verlagern, ohne den Flussraum zu zerstören. Beleg: Die Forderung der Vereinigung, das Projekt auf das andere Ufer zu verlegen, zeigt, dass eine veränderte Planung im Gespräch ist. Gegenargument: Der Fluss ist das letzte ruhige Stück der Stadt und soll nicht durch eine Befestigung mit Zufahrten zerstört werden. Meine Antwort: Die Ruhe am Fluss bleibt auch mit dem Weg erhalten, wenn er als schmaler, unbeleuchteter Kiesweg mit nur zwei Zufahrten gebaut wird. Eine Verlegung auf das andere Ufer würde das Problem nur verschieben, weil dort dieselbe Befestigung nötig wäre. Schluss mit Adressatenbezug: Für alle, die heute zu Fuß oder mit dem Rad in die Stadt kommen, wäre dieser Weg eine spürbare Erleichterung, solange die ruhigen Ufer bleiben.",
 				"criteria": [
 					"Die Position benennt die Frage und ihre Antwort in einem Satz",
 					"Jedes Argument ist mit einem Beleg aus dem Material verbunden",
@@ -2666,7 +2666,7 @@
 		"takeaway": "Werte die Materialien nach Absicht, Zeitpunkt und Interesse der Quellen, bevor du sie kombinierst, und kennzeichne jede Wertung als deine eigene Aussage.",
 		"lehrplan": "D12 · 3.3",
 		"check": {
-			"wrong": "Indem du alle Angaben aus allen Materialien gleich gewichtest und der Reihe nach übernimmst",
+			"wrong": "Du übernimmst alle Angaben gleich gewichtet in der Reihenfolge der Materialien",
 			"explanation": "Die Quellen verfolgen verschiedene Absichten und haben verschiedene Schwächen. Erst ihre Prüfung erlaubt es, auszuwählen, zu ergänzen und Wertungen als eigene Aussagen zu kennzeichnen."
 		},
 		"cases": [
@@ -2823,7 +2823,7 @@
 		"takeaway": "Erfasse bei einem pragmatischen Text Thema, Kernaussagen und Intention getrennt und gewichte die Angaben so, dass die Leserinnen und Leser mit deinem Text eine Entscheidung treffen können.",
 		"lehrplan": "D12 · 3.3",
 		"check": {
-			"wrong": "Indem du den Text möglichst vollständig in der Reihenfolge seines Aufbaus wiedergibst",
+			"wrong": "Du gibst den Text vollständig in der Reihenfolge seines Aufbaus wieder",
 			"explanation": "Prägnanz entsteht durch Auswahl. Eine vollständige Wiedergabe in der Reihenfolge des Originals nimmt den Leserinnen und Lesern die Entscheidung ab, die sie mit deinem Text treffen sollen."
 		},
 		"cases": [
@@ -3005,7 +3005,7 @@
 		"takeaway": "Analysiere Lesersteuerung immer an einer Textstelle und mit Bezug zur Intention des Textes, nicht über den bloßen Einsatz des Etiketts.",
 		"lehrplan": "D12 · 3.3",
 		"check": {
-			"wrong": "Indem du die Strategie benennst, ohne sie an einer Textstelle nachzuweisen",
+			"wrong": "Du nennst die Strategie, ohne sie an einer Textstelle nachzuweisen",
 			"explanation": "Ein Etikett ohne Beleg bleibt eine Vermutung. Erst die konkrete Textstelle zeigt, wie die Strategie wirkt und ob sie zur Intention des Verfassers passt."
 		},
 		"cases": [
@@ -3162,7 +3162,7 @@
 		"takeaway": "Formuliere eine Deutungshypothese als These, belege sie an Sprachform, Handlung, Auslassung oder Motiv und entscheide erst dann, welche Lesart der Text trägt.",
 		"lehrplan": "D12 · 3.3",
 		"check": {
-			"wrong": "Indem du zuerst den Ausgang der Handlung errätst und die Deutung danach daraus ableitest",
+			"wrong": "Du leitest sie aus dem erratenen Ausgang der Handlung ab",
 			"explanation": "Wer die Handlung zuerst auflöst, deutet nur noch nach. Die Hypothese entsteht vor der Auflösung und ist an ihr zu prüfen, sonst verliert die Deutung ihren Erkenntniswert."
 		},
 		"cases": [
@@ -3242,7 +3242,7 @@
 					"detail": "Du beschreibst zuerst, was die Figuren tun, und wählst daraus eine Deutungshypothese. Erst die Handlung trägt die Deutung, nicht das Motiv.",
 					"blocks": [
 						{
-							"text": "Geht hinunter, schweigt",
+							"text": "Geht hinunter, weicht aus",
 							"label": "Nuri",
 							"tone": "subject"
 						},
@@ -3344,7 +3344,7 @@
 		"takeaway": "Informiere über einen epischen Text in vier Schritten, mit Inhalt, Struktur, Thema und Gestaltungsmerkmal, und zwar so abstrahiert, dass der Text nachvollziehbar bleibt, ohne nacherzählt zu sein.",
 		"lehrplan": "D12 · 3.3",
 		"check": {
-			"wrong": "Indem du den Text abschnittsweise in eigenen Worten nacherzählst",
+			"wrong": "Mit einer abschnittsweisen Nacherzählung in eigenen Worten",
 			"explanation": "Nacherzählen gibt die Einzelheiten wieder und verliert die Ordnung. Die Information über einen Text braucht Abstraktion, damit Struktur, Thema und Gestaltungsmerkmale sichtbar werden."
 		},
 		"cases": [
@@ -3713,7 +3713,7 @@
 		"takeaway": "Produktives Schreiben erfüllt die Vorgaben der Textvorlage: Figurenperspektive, Handlungszusammenhang, Ton und Motive bestimmen, was du schreiben kannst, und offen bleiben muss, was offen war.",
 		"lehrplan": "D12 · 3.3",
 		"check": {
-			"wrong": "Indem du die Leerstelle so füllst, dass die Spannung sicher aufgelöst wird",
+			"wrong": "Eine sichere Auflösung der Spannung, die die Vorlage offenlässt",
 			"explanation": "Der Ausgangstext lässt die Spannung offen. Eine sichere Auflösung verändert den Handlungszusammenhang und zerstört genau die Haltung, die eine stimmige Fassung bewahren müsste."
 		},
 		"cases": [

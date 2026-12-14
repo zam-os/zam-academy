@@ -106,7 +106,7 @@ describe("Grade 12 Fachoberschule package", () => {
 		expect(coverage.rows).toHaveLength(61);
 		expect(
 			coverage.rows.filter((row) => row.status === "supported"),
-		).toHaveLength(14);
+		).toHaveLength(15);
 		expect(coverage.areas.map(({ lb, hours }) => [lb, hours])).toEqual(
 			[1, 2, 3, 4].map((lb) => [lb, null]),
 		);

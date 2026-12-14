@@ -25,8 +25,8 @@ Die Erwartungen stehen wortgleich in `coverage.json`. Geprüft wird das mit `nod
 
 ## Was das Paket leistet und was im Unterricht bleibt
 
-- `implemented` (47 Zeilen): Erklärung, Modell, Fälle und Aufgaben decken die Erwartung ab.
-- `supported` (14 Zeilen): Das Paket liefert Wissen, Modelle und Übungen zur Vorbereitung; die Tätigkeit selbst geschieht im Unterricht. Das betrifft das Zuhören in echten Gesprächen und das Zurückmelden (1.1.1, 1.1.2), das Vortragen, freie Sprechen und Referieren vor einer Klasse (1.2.1 bis 1.2.4), die Gesprächsführung und die Debatte (1.3.1, 1.3.2), das szenische Spiel (1.4.1, 1.4.2), die Lektüre einer Ganzschrift (2.2.6), die Herstellung eines Medienprodukts (2.4.3), das gemeinsame Schreiben in einer Gruppe (3.1.4) und die Beobachtung echter Gespräche (4.1.3).
+- `implemented` (46 Zeilen): Erklärung, Modell, Fälle und Aufgaben decken die Erwartung ab.
+- `supported` (15 Zeilen): Das Paket liefert Wissen, Modelle und Übungen zur Vorbereitung; die Tätigkeit selbst geschieht im Unterricht. Das betrifft das Zuhören in echten Gesprächen und das Zurückmelden (1.1.1, 1.1.2), das Vortragen, freie Sprechen und Referieren vor einer Klasse (1.2.1 bis 1.2.4), die Gesprächsführung und die Debatte (1.3.1, 1.3.2), das szenische Spiel (1.4.1, 1.4.2), das Rollenspiel als handlungsorientiertes Verfahren (2.2.4), die Lektüre einer Ganzschrift (2.2.6), die Herstellung eines Medienprodukts (2.4.3), das gemeinsame Schreiben in einer Gruppe (3.1.4) und die Beobachtung echter Gespräche (4.1.3).
 
 ## Fachliche Entscheidungen
 
