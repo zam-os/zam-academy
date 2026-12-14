@@ -91,19 +91,19 @@
             {
               "type": "math",
               "tex": "f(x_1)=f(x_2)\\Rightarrow x_1=x_2",
-              "speech": "f(x₁) = f(x₂) ⇒ x₁ = x₂"
+              "speech": "f von x₁ gleich f von x₂, daraus folgt x₁ gleich x₂"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "f(x₁) = f(x₂) ⇒ x₁ = x₂",
+              "f von x₁ gleich f von x₂, daraus folgt x₁ gleich x₂",
               "f⁻¹(x) = x²"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Umkehrbarkeit“ lautet: f(x₁) = f(x₂) ⇒ x₁ = x₂. Jeder Wert der Wertemenge hat genau ein Urbild."
+          "sample_solution": "Die Formel „Umkehrbarkeit“ lautet: f von x₁ gleich f von x₂, daraus folgt x₁ gleich x₂. Jeder Wert der Wertemenge hat genau ein Urbild."
         },
         {
           "id": "01M9TZM42T32NG1TA31GB2K56F",
@@ -190,19 +190,19 @@
             {
               "type": "math",
               "tex": "(a\\mid b)\\in G_f\\Leftrightarrow(b\\mid a)\\in G_{f^{-1}}",
-              "speech": "(a | b) ∈ G_f ⇔ (b | a) ∈ G_f⁻¹"
+              "speech": "Der Punkt (a | b) liegt auf dem Graphen von f genau dann, wenn (b | a) auf dem Graphen der Umkehrfunktion liegt"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "(a | b) ∈ G_f ⇔ (b | a) ∈ G_f⁻¹",
+              "Der Punkt (a | b) liegt auf dem Graphen von f genau dann, wenn (b | a) auf dem Graphen der Umkehrfunktion liegt",
               "(a | b) wird zu (−a | −b)"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Spiegelung“ lautet: (a | b) ∈ G_f ⇔ (b | a) ∈ G_f⁻¹. Spiegelung an der Geraden y = x."
+          "sample_solution": "Die Formel „Spiegelung“ lautet: Der Punkt (a | b) liegt auf dem Graphen von f genau dann, wenn (b | a) auf dem Graphen der Umkehrfunktion liegt. Spiegelung an der Geraden y = x."
         },
         {
           "id": "01M9TZM42THK7TVXGWZ0JQVY0G",
@@ -289,19 +289,19 @@
             {
               "type": "math",
               "tex": "(f^{-1})'(y)=\\frac{1}{f'(x)}\\text{ mit }y=f(x)",
-              "speech": "(f⁻¹)′(y) = 1 / f′(x) mit y = f(x)"
+              "speech": "Ableitung der Umkehrfunktion an der Stelle y gleich eins geteilt durch f-Strich von x, mit y gleich f von x"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "(f⁻¹)′(y) = 1 / f′(x) mit y = f(x)",
+              "Ableitung der Umkehrfunktion an der Stelle y gleich eins geteilt durch f-Strich von x, mit y gleich f von x",
               "(f⁻¹)′(y) = f′(x)"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Umkehrregel“ lautet: (f⁻¹)′(y) = 1 / f′(x) mit y = f(x). F′(x) ≠ 0."
+          "sample_solution": "Die Formel „Umkehrregel“ lautet: Ableitung der Umkehrfunktion an der Stelle y gleich eins geteilt durch f-Strich von x, mit y gleich f von x. F′(x) ≠ 0."
         },
         {
           "id": "01M9TZM42T42ZNHPFKBSMRJRS8",
@@ -388,19 +388,19 @@
             {
               "type": "math",
               "tex": "\\Delta x=\\frac{b-a}{n}",
-              "speech": "Δx = (b − a)/n"
+              "speech": "Delta x gleich Klammer b minus a Klammer zu geteilt durch n"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Δx = (b − a)/n",
+              "Delta x gleich Klammer b minus a Klammer zu geteilt durch n",
               "Δx = b − a"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Teilintervallbreite“ lautet: Δx = (b − a)/n. N gleich lange Teilintervalle auf [a; b]."
+          "sample_solution": "Die Formel „Teilintervallbreite“ lautet: Delta x gleich Klammer b minus a Klammer zu geteilt durch n. N gleich lange Teilintervalle auf [a; b]."
         },
         {
           "id": "01M9TZM42TAK427B8MZXVNFCZJ",
@@ -487,19 +487,19 @@
             {
               "type": "math",
               "tex": "F(x)=\\int_a^x f(t)\\,dt",
-              "speech": "F(x) = ∫_a^(x) f(t) dt"
+              "speech": "F von x gleich Integral von a bis x über f von t dt"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "F(x) = ∫_a^(x) f(t) dt",
+              "F von x gleich Integral von a bis x über f von t dt",
               "F(x) = f(x) − f(a)"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Integralfunktion“ lautet: F(x) = ∫_a^(x) f(t) dt. Orientierte Fläche von a bis x."
+          "sample_solution": "Die Formel „Integralfunktion“ lautet: F von x gleich Integral von a bis x über f von t dt. Orientierte Fläche von a bis x."
         },
         {
           "id": "01M9TZM42TE7RMFY24F87P7BJB",
@@ -586,19 +586,19 @@
             {
               "type": "math",
               "tex": "\\int u(x)v'(x)\\,dx=u(x)v(x)-\\int u'(x)v(x)\\,dx",
-              "speech": "∫ u(x)·v′(x) dx = u(x)·v(x) − ∫ u′(x)·v(x) dx"
+              "speech": "Integral u von x mal v-Strich von x dx gleich u von x mal v von x minus Integral u-Strich von x mal v von x dx"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "∫ u(x)·v′(x) dx = u(x)·v(x) − ∫ u′(x)·v(x) dx",
+              "Integral u von x mal v-Strich von x dx gleich u von x mal v von x minus Integral u-Strich von x mal v von x dx",
               "∫ u(x)v′(x) dx = u′(x)v(x) + ∫ u(x)v′(x) dx"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Partielle Integration“ lautet: ∫ u(x)·v′(x) dx = u(x)·v(x) − ∫ u′(x)·v(x) dx. U und v sind differenzierbare Funktionen."
+          "sample_solution": "Die Formel „Partielle Integration“ lautet: Integral u von x mal v-Strich von x dx gleich u von x mal v von x minus Integral u-Strich von x mal v von x dx. U und v sind differenzierbare Funktionen."
         },
         {
           "id": "01M9TZM42TMKAKZX8V7NCXS7XJ",
@@ -685,19 +685,19 @@
             {
               "type": "math",
               "tex": "\\int f(g(x))g'(x)\\,dx=\\int f(u)\\,du\\text{ mit }u=g(x)",
-              "speech": "∫ f(g(x))·g′(x) dx = ∫ f(u) du mit u = g(x)"
+              "speech": "Integral f von g von x mal g-Strich von x dx gleich Integral f von u du, mit u gleich g von x"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "∫ f(g(x))·g′(x) dx = ∫ f(u) du mit u = g(x)",
+              "Integral f von g von x mal g-Strich von x dx gleich Integral f von u du, mit u gleich g von x",
               "∫ f(g(x)) dx = ∫ f(u) du ohne g′(x)"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Substitution“ lautet: ∫ f(g(x))·g′(x) dx = ∫ f(u) du mit u = g(x). Du = g′(x) dx."
+          "sample_solution": "Die Formel „Substitution“ lautet: Integral f von g von x mal g-Strich von x dx gleich Integral f von u du, mit u gleich g von x. Du = g′(x) dx."
         },
         {
           "id": "01M9TZM42TY0XS01ZWCX8AGFCR",
@@ -784,19 +784,19 @@
             {
               "type": "math",
               "tex": "\\int_a^\\infty f(x)\\,dx=\\lim_{B\\to\\infty}\\int_a^B f(x)\\,dx",
-              "speech": "∫_a^(∞) f(x) dx = lim_B→∞ ∫_a^(B) f(x) dx"
+              "speech": "Integral von a bis unendlich über f von x dx gleich Grenzwert für B gegen unendlich von Integral von a bis B über f von x dx"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "∫_a^(∞) f(x) dx = lim_B→∞ ∫_a^(B) f(x) dx",
+              "Integral von a bis unendlich über f von x dx gleich Grenzwert für B gegen unendlich von Integral von a bis B über f von x dx",
               "∫ von a bis unendlich über f(x) dx = ∫ von a bis B über f(x) dx"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Uneigentliches Integral erster Art“ lautet: ∫_a^(∞) f(x) dx = lim_B→∞ ∫_a^(B) f(x) dx. Unbegrenztes Intervall."
+          "sample_solution": "Die Formel „Uneigentliches Integral erster Art“ lautet: Integral von a bis unendlich über f von x dx gleich Grenzwert für B gegen unendlich von Integral von a bis B über f von x dx. Unbegrenztes Intervall."
         },
         {
           "id": "01M9TZM42T16EN7S4C29CGX6XR",
@@ -883,19 +883,19 @@
             {
               "type": "math",
               "tex": "V=\\pi\\int_a^b (f(x))^2\\,dx",
-              "speech": "V = π · ∫_a^(b) (f(x))² dx"
+              "speech": "V gleich pi mal Integral von a bis b über f von x Quadrat dx"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "V = π · ∫_a^(b) (f(x))² dx",
+              "V gleich pi mal Integral von a bis b über f von x Quadrat dx",
               "V = π ∫ von a bis b über f(x) dx"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Volumen um die x-Achse“ lautet: V = π · ∫_a^(b) (f(x))² dx. F(x) ≥ 0 auf [a; b]."
+          "sample_solution": "Die Formel „Volumen um die x-Achse“ lautet: V gleich pi mal Integral von a bis b über f von x Quadrat dx. F(x) ≥ 0 auf [a; b]."
         },
         {
           "id": "01M9TZM42T4YXMTNJCSJ7AH3JT",
@@ -982,19 +982,19 @@
             {
               "type": "math",
               "tex": "\\lim_{x\\to\\infty}x\\cdot e^{-x}=0,\\quad\\lim_{x\\to\\infty}\\frac{\\ln x}{x}=0",
-              "speech": "lim_x→∞ x·e^(−x) = 0, lim_x→∞ ln(x)/x = 0"
+              "speech": "Grenzwert für x gegen unendlich von x mal e hoch minus x gleich null, und Grenzwert von ln x geteilt durch x gleich null"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "lim_x→∞ x·e^(−x) = 0, lim_x→∞ ln(x)/x = 0",
+              "Grenzwert für x gegen unendlich von x mal e hoch minus x gleich null, und Grenzwert von ln x geteilt durch x gleich null",
               "lim x gegen unendlich von x·e^(−x) = unendlich"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Dominanz für Grenzwerte“ lautet: lim_x→∞ x·e^(−x) = 0, lim_x→∞ ln(x)/x = 0. E-Funktion dominiert Potenzen, Potenzen dominieren ln."
+          "sample_solution": "Die Formel „Dominanz für Grenzwerte“ lautet: Grenzwert für x gegen unendlich von x mal e hoch minus x gleich null, und Grenzwert von ln x geteilt durch x gleich null. E-Funktion dominiert Potenzen, Potenzen dominieren ln."
         },
         {
           "id": "01M9TZM42TQDWGD1WGNXM7SKDK",
@@ -1081,19 +1081,19 @@
             {
               "type": "math",
               "tex": "F(x,y,y',\\dots,y^{(n)})=0",
-              "speech": "F(x, y, y′, …, y^(n)) = 0"
+              "speech": "F von x, y, y-Strich, bis y mit oberem Index n, gleich null"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "F(x, y, y′, …, y^(n)) = 0",
+              "F von x, y, y-Strich, bis y mit oberem Index n, gleich null",
               "F(y) = 0 mit nur einer Variablen"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Gewöhnliche DGL n-ter Ordnung“ lautet: F(x, y, y′, …, y^(n)) = 0. N ist die höchste vorkommende Ableitung."
+          "sample_solution": "Die Formel „Gewöhnliche DGL n-ter Ordnung“ lautet: F von x, y, y-Strich, bis y mit oberem Index n, gleich null. N ist die höchste vorkommende Ableitung."
         },
         {
           "id": "01M9TZM42TD03QX0VAXK66AQG8",
@@ -1179,20 +1179,20 @@
           "concept_segments": [
             {
               "type": "math",
-              "tex": "y'=g(x)h(y)\\Rightarrow\\int\\frac{dy}{h(y)}=\\int g(x)\\,dx+C",
-              "speech": "y′ = g(x)·h(y) ⇒ ∫ 1/h(y) dy = ∫ g(x) dx + C"
+              "tex": "y'=g(x)h(y)\\Rightarrow\\int\\frac{1}{h(y)}\\,dy=\\int g(x)\\,dx+C",
+              "speech": "y-Strich gleich g von x mal h von y, daraus folgt Integral eins geteilt durch h von y dy gleich Integral g von x dx plus C"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "y′ = g(x)·h(y) ⇒ ∫ 1/h(y) dy = ∫ g(x) dx + C",
+              "y-Strich gleich g von x mal h von y, daraus folgt Integral eins geteilt durch h von y dy gleich Integral g von x dx plus C",
               "y′ = g(x) + h(y) ⇒ ∫ dy = ∫ g(x) dx + ∫ h(y) dx"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Separierbare DGL“ lautet: y′ = g(x)·h(y) ⇒ ∫ 1/h(y) dy = ∫ g(x) dx + C. H(y) ≠ 0."
+          "sample_solution": "Die Formel „Separierbare DGL“ lautet: y-Strich gleich g von x mal h von y, daraus folgt Integral eins geteilt durch h von y dy gleich Integral g von x dx plus C. H(y) ≠ 0."
         },
         {
           "id": "01M9TZM42TCBCRXHRY78BFX7G7",
@@ -1279,19 +1279,19 @@
             {
               "type": "math",
               "tex": "\\bar A=\\Omega\\setminus A",
-              "speech": "Ā = Ω ohne A"
+              "speech": "A quer gleich Omega ohne A"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Ā = Ω ohne A",
+              "A quer gleich Omega ohne A",
               "Ā = A"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Gegenereignis“ lautet: Ā = Ω ohne A. Alle Ergebnisse, die nicht zu A gehören."
+          "sample_solution": "Die Formel „Gegenereignis“ lautet: A quer gleich Omega ohne A. Alle Ergebnisse, die nicht zu A gehören."
         },
         {
           "id": "01M9TZM42TSERMFWXCFA0YY24G",
@@ -1378,19 +1378,19 @@
             {
               "type": "math",
               "tex": "h(A)=\\frac{H(A)}{n}",
-              "speech": "h(A) = H(A) / n"
+              "speech": "h von A gleich H von A geteilt durch n"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "h(A) = H(A) / n",
+              "h von A gleich H von A geteilt durch n",
               "h(A) = n/H(A)"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Relative Häufigkeit“ lautet: h(A) = H(A) / n. H(A) absolute Häufigkeit bei n Versuchen."
+          "sample_solution": "Die Formel „Relative Häufigkeit“ lautet: h von A gleich H von A geteilt durch n. H(A) absolute Häufigkeit bei n Versuchen."
         },
         {
           "id": "01M9TZM42T2MPAJ6RDJR7B79VN",
@@ -1477,19 +1477,19 @@
             {
               "type": "math",
               "tex": "P(A)=\\frac{|A|}{|\\Omega|}",
-              "speech": "P(A) = |A| / |Ω|"
+              "speech": "P von A gleich Betrag von A geteilt durch Betrag von Omega"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "P(A) = |A| / |Ω|",
+              "P von A gleich Betrag von A geteilt durch Betrag von Omega",
               "P(A) = |Ω|/|A|"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Laplace-Wahrscheinlichkeit“ lautet: P(A) = |A| / |Ω|. Wenn alle Ergebnisse gleich wahrscheinlich sind."
+          "sample_solution": "Die Formel „Laplace-Wahrscheinlichkeit“ lautet: P von A gleich Betrag von A geteilt durch Betrag von Omega. Wenn alle Ergebnisse gleich wahrscheinlich sind."
         },
         {
           "id": "01M9TZM42TRDC8P0NZRDT52P0R",
@@ -1576,19 +1576,19 @@
             {
               "type": "math",
               "tex": "A\\cap B,\\ A\\cap\\bar B,\\ \\bar A\\cap B,\\ \\bar A\\cap\\bar B",
-              "speech": "A ∩ B, A ∩ B̄, Ā ∩ B, Ā ∩ B̄"
+              "speech": "A geschnitten B, A geschnitten nicht B, nicht A geschnitten B, nicht A geschnitten nicht B"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "A ∩ B, A ∩ B̄, Ā ∩ B, Ā ∩ B̄",
+              "A geschnitten B, A geschnitten nicht B, nicht A geschnitten B, nicht A geschnitten nicht B",
               "P(A ∪ B) = P(A) + P(B)"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Verteilung in der Tafel“ lautet: A ∩ B, A ∩ B̄, Ā ∩ B, Ā ∩ B̄. Die vier inneren Felder."
+          "sample_solution": "Die Formel „Verteilung in der Tafel“ lautet: A geschnitten B, A geschnitten nicht B, nicht A geschnitten B, nicht A geschnitten nicht B. Die vier inneren Felder."
         },
         {
           "id": "01M9TZM42T8P0DKNF9T9HQXDZ1",
@@ -1675,19 +1675,19 @@
             {
               "type": "math",
               "tex": "P(A\\mid B)=\\frac{P(A\\cap B)}{P(B)}",
-              "speech": "P(A | B) = P(A ∩ B) / P(B)"
+              "speech": "P von A unter der Bedingung B gleich P von A geschnitten B geteilt durch P von B"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "P(A | B) = P(A ∩ B) / P(B)",
+              "P von A unter der Bedingung B gleich P von A geschnitten B geteilt durch P von B",
               "P(A | B) = P(A∩B)/P(A)"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Bedingte Wahrscheinlichkeit“ lautet: P(A | B) = P(A ∩ B) / P(B). P(B) > 0."
+          "sample_solution": "Die Formel „Bedingte Wahrscheinlichkeit“ lautet: P von A unter der Bedingung B gleich P von A geschnitten B geteilt durch P von B. P(B) > 0."
         },
         {
           "id": "01M9TZM42TXRJ3X15ATV7K6V7T",
@@ -1774,19 +1774,19 @@
             {
               "type": "math",
               "tex": "P(A\\cap B)=P(A)\\cdot P(B)",
-              "speech": "P(A ∩ B) = P(A) · P(B)"
+              "speech": "P von A geschnitten B gleich P von A mal P von B"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "P(A ∩ B) = P(A) · P(B)",
+              "P von A geschnitten B gleich P von A mal P von B",
               "P(A ∩ B) = P(A) + P(B)"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Unabhängigkeit“ lautet: P(A ∩ B) = P(A) · P(B). Multiplikationskriterium."
+          "sample_solution": "Die Formel „Unabhängigkeit“ lautet: P von A geschnitten B gleich P von A mal P von B. Multiplikationskriterium."
         },
         {
           "id": "01M9TZM42TKA8PNQ5SD65HQPSW",
@@ -1873,19 +1873,19 @@
             {
               "type": "math",
               "tex": "\\text{Anzahl}=m_1\\cdot m_2\\cdot\\ldots\\cdot m_k",
-              "speech": "Anzahl = m₁ · m₂ · … · mₖ"
+              "speech": "Anzahl gleich m₁ mal m₂ mal bis mₖ"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Anzahl = m₁ · m₂ · … · mₖ",
+              "Anzahl gleich m₁ mal m₂ mal bis mₖ",
               "Anzahl = m₁ + m₂ + … + mₖ"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Allgemeines Zählprinzip“ lautet: Anzahl = m₁ · m₂ · … · mₖ. Produkt der Möglichkeiten je Schritt."
+          "sample_solution": "Die Formel „Allgemeines Zählprinzip“ lautet: Anzahl gleich m₁ mal m₂ mal bis mₖ. Produkt der Möglichkeiten je Schritt."
         },
         {
           "id": "01M9TZM42TTFG9T523SC7H736V",
@@ -1972,19 +1972,19 @@
             {
               "type": "math",
               "tex": "P(X=k)=\\binom{n}{k}p^k(1-p)^{n-k}",
-              "speech": "P(X = k) = (n über k) · p^(k) · (1 − p)^(n−k)"
+              "speech": "P von X gleich k gleich n über k mal p hoch k mal eins minus p hoch n minus k"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "P(X = k) = (n über k) · p^(k) · (1 − p)^(n−k)",
+              "P von X gleich k gleich n über k mal p hoch k mal eins minus p hoch n minus k",
               "P(X = k) = n·p^k(1 − p)^(n − k)"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Bernoulli-Formel“ lautet: P(X = k) = (n über k) · p^(k) · (1 − p)^(n−k). Genau k Treffer in n unabhängigen Stufen."
+          "sample_solution": "Die Formel „Bernoulli-Formel“ lautet: P von X gleich k gleich n über k mal p hoch k mal eins minus p hoch n minus k. Genau k Treffer in n unabhängigen Stufen."
         },
         {
           "id": "01M9TZM42TRB7RFY7066J8NRAX",
@@ -2070,20 +2070,20 @@
           "concept_segments": [
             {
               "type": "math",
-              "tex": "\\mu=E(X)=\\sum_i x_i\\cdot P(X=x_i)",
-              "speech": "μ = E(X) = Σ x_i · P(X = x_i)"
+              "tex": "\\mu=E(X)=\\sum x_i\\cdot P(X=x_i)",
+              "speech": "mü gleich E von X gleich Summe über xᵢ mal P von X gleich xᵢ"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "μ = E(X) = Σ x_i · P(X = x_i)",
+              "mü gleich E von X gleich Summe über xᵢ mal P von X gleich xᵢ",
               "μ = Σ P(X = xᵢ) ohne xᵢ"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Erwartungswert“ lautet: μ = E(X) = Σ x_i · P(X = x_i). Gewichteter Mittelwert der Zufallswerte."
+          "sample_solution": "Die Formel „Erwartungswert“ lautet: mü gleich E von X gleich Summe über xᵢ mal P von X gleich xᵢ. Gewichteter Mittelwert der Zufallswerte."
         },
         {
           "id": "01M9TZM42VCADWMCYFDTPHARCD",
@@ -2169,20 +2169,20 @@
           "concept_segments": [
             {
               "type": "math",
-              "tex": "P(X=k)=\\binom{n}{k}p^k(1-p)^{n-k}",
-              "speech": "X ~ B(n; p): P(X = k) = (n über k)·p^(k)·(1 − p)^(n−k)"
+              "tex": "X\\sim B(n;p):\\ P(X=k)=\\binom{n}{k}p^k(1-p)^{n-k}",
+              "speech": "X ist binomialverteilt mit n und p; P von X gleich k gleich n über k mal p hoch k mal eins minus p hoch n minus k"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "X ~ B(n; p): P(X = k) = (n über k)·p^(k)·(1 − p)^(n−k)",
+              "X ist binomialverteilt mit n und p; P von X gleich k gleich n über k mal p hoch k mal eins minus p hoch n minus k",
               "P(X = k) = p^k(1 − p)^n"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Binomialverteilung“ lautet: X ~ B(n; p): P(X = k) = (n über k)·p^(k)·(1 − p)^(n−k). Anzahl der Treffer in einer Bernoulli-Kette."
+          "sample_solution": "Die Formel „Binomialverteilung“ lautet: X ist binomialverteilt mit n und p; P von X gleich k gleich n über k mal p hoch k mal eins minus p hoch n minus k. Anzahl der Treffer in einer Bernoulli-Kette."
         },
         {
           "id": "01M9TZM42VSWPGG1FNFEP47YPX",
@@ -2269,19 +2269,19 @@
             {
               "type": "math",
               "tex": "X\\sim B(n;p_0)",
-              "speech": "X ~ B(n; p₀)"
+              "speech": "X folgt der Binomialverteilung mit n und p₀"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "X ~ B(n; p₀)",
+              "X folgt der Binomialverteilung mit n und p₀",
               "X ~ B(n; p₁)"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Testgröße“ lautet: X ~ B(n; p₀). Anzahl der Treffer in der Stichprobe unter H₀."
+          "sample_solution": "Die Formel „Testgröße“ lautet: X folgt der Binomialverteilung mit n und p₀. Anzahl der Treffer in der Stichprobe unter H₀."
         },
         {
           "id": "01M9TZM42VWAG016M1GHEG4ENJ",
@@ -2368,19 +2368,19 @@
             {
               "type": "math",
               "tex": "H_0:p\\le p_0\\text{ gegen }H_1:p>p_0",
-              "speech": "H₀: p ≤ p₀ gegen H₁: p > p₀"
+              "speech": "Nullhypothese: p kleiner oder gleich p₀ gegen Alternativhypothese: p größer als p₀"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "H₀: p ≤ p₀ gegen H₁: p > p₀",
+              "Nullhypothese: p kleiner oder gleich p₀ gegen Alternativhypothese: p größer als p₀",
               "H₀: p = p₀ gegen H₁: p ≠ p₀"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Rechtsseitiger Test“ lautet: H₀: p ≤ p₀ gegen H₁: p > p₀. Ablehnungsbereich X ≥ k mit P unter p₀ von X ≥ k höchstens α."
+          "sample_solution": "Die Formel „Rechtsseitiger Test“ lautet: Nullhypothese: p kleiner oder gleich p₀ gegen Alternativhypothese: p größer als p₀. Ablehnungsbereich X ≥ k mit P unter p₀ von X ≥ k höchstens α."
         },
         {
           "id": "01M9TZM42V475PWC2518QF0QXJ",
@@ -2463,19 +2463,19 @@
             {
               "type": "math",
               "tex": "f(x)=\\frac{z(x)}{n(x)}",
-              "speech": "f(x) = z(x)/n(x)"
+              "speech": "f von x gleich z von x geteilt durch n von x"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "f(x) = z(x)/n(x)",
+              "f von x gleich z von x geteilt durch n von x",
               "f(x) = z(x)·n(x)"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Gebrochenrationale Funktion“ lautet: f(x) = z(x)/n(x). Z und n sind ganzrationale Terme, n nicht das Nullpolynom."
+          "sample_solution": "Die Formel „Gebrochenrationale Funktion“ lautet: f von x gleich z von x geteilt durch n von x. Z und n sind ganzrationale Terme, n nicht das Nullpolynom."
         },
         {
           "id": "01M9TZM42VHCG2Y6M42BTNY0N8",
@@ -2561,20 +2561,20 @@
           "concept_segments": [
             {
               "type": "math",
-              "tex": "f(x)=\\frac{(x-x_0)z_1(x)}{(x-x_0)n_1(x)}=\\frac{z_1(x)}{n_1(x)}\\text{ für }x\\ne x_0",
-              "speech": "f(x) = (x − x₀)·z₁(x) / ((x − x₀)·n₁(x)) = z₁(x)/n₁(x)"
+              "tex": "f(x)=\\frac{(x-x_0)z_1(x)}{(x-x_0)n_1(x)}=\\frac{z_1(x)}{n_1(x)}",
+              "speech": "f von x gleich x minus x₀ mal z₁ von x geteilt durch x minus x₀ mal n₁ von x gleich z₁ von x geteilt durch n₁ von x"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "f(x) = (x − x₀)·z₁(x) / ((x − x₀)·n₁(x)) = z₁(x)/n₁(x)",
+              "f von x gleich x minus x₀ mal z₁ von x geteilt durch x minus x₀ mal n₁ von x gleich z₁ von x geteilt durch n₁ von x",
               "f(x) = z₁(x)/n₁(x) auch an x = x₀ ohne Kürzen"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Stetige Fortsetzung“ lautet: f(x) = (x − x₀)·z₁(x) / ((x − x₀)·n₁(x)) = z₁(x)/n₁(x). Für x ≠ x₀; Wert an x₀ als Grenzwert."
+          "sample_solution": "Die Formel „Stetige Fortsetzung“ lautet: f von x gleich x minus x₀ mal z₁ von x geteilt durch x minus x₀ mal n₁ von x gleich z₁ von x geteilt durch n₁ von x. Für x ≠ x₀; Wert an x₀ als Grenzwert."
         },
         {
           "id": "01M9TZM42VX39KZ42D4WTB5GJ2",
@@ -2661,19 +2661,19 @@
             {
               "type": "math",
               "tex": "f'(x)=\\frac{z'(x)n(x)-z(x)n'(x)}{(n(x))^2}",
-              "speech": "f′(x) = (z′(x)·n(x) − z(x)·n′(x)) / (n(x))²"
+              "speech": "f-Strich von x gleich z-Strich von x mal n von x minus z von x mal n-Strich von x, geteilt durch n von x zum Quadrat"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "f′(x) = (z′(x)·n(x) − z(x)·n′(x)) / (n(x))²",
+              "f-Strich von x gleich z-Strich von x mal n von x minus z von x mal n-Strich von x, geteilt durch n von x zum Quadrat",
               "f′(x) = (z′(x)·n′(x))/(n(x))²"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Quotientenregel“ lautet: f′(x) = (z′(x)·n(x) − z(x)·n′(x)) / (n(x))². Für f(x) = z(x)/n(x)."
+          "sample_solution": "Die Formel „Quotientenregel“ lautet: f-Strich von x gleich z-Strich von x mal n von x minus z von x mal n-Strich von x, geteilt durch n von x zum Quadrat. Für f(x) = z(x)/n(x)."
         },
         {
           "id": "01M9TZM42VEHGX5S3FC8TVTXFD",
@@ -2760,19 +2760,19 @@
             {
               "type": "math",
               "tex": "\\int\\frac{1}{x-c}\\,dx=\\ln|x-c|+C",
-              "speech": "∫ 1/(x − c) dx = ln|x − c| + C"
+              "speech": "Integral eins geteilt durch x minus c dx gleich ln Betrag von x minus c plus C"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "∫ 1/(x − c) dx = ln|x − c| + C",
+              "Integral eins geteilt durch x minus c dx gleich ln Betrag von x minus c plus C",
               "∫ 1/(x − c) dx = −1/(x − c)² + C"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Logarithmisches Grundintegral“ lautet: ∫ 1/(x − c) dx = ln|x − c| + C. X ≠ c."
+          "sample_solution": "Die Formel „Logarithmisches Grundintegral“ lautet: Integral eins geteilt durch x minus c dx gleich ln Betrag von x minus c plus C. X ≠ c."
         },
         {
           "id": "01M9TZM42VS337SPR7QX4Q8SRT",
@@ -2859,19 +2859,19 @@
             {
               "type": "math",
               "tex": "\\ln(e^x)=x,\\quad e^{\\ln x}=x",
-              "speech": "ln(e^(x)) = x, e^(ln x) = x"
+              "speech": "ln von e hoch x gleich x, und e hoch ln x gleich x"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "ln(e^(x)) = x, e^(ln x) = x",
+              "ln von e hoch x gleich x, und e hoch ln x gleich x",
               "ln(e^x) = e·ln(x)"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Umkehrung“ lautet: ln(e^(x)) = x, e^(ln x) = x. Für alle x ∈ ℝ bzw. x > 0."
+          "sample_solution": "Die Formel „Umkehrung“ lautet: ln von e hoch x gleich x, und e hoch ln x gleich x. Für alle x ∈ ℝ bzw. x > 0."
         },
         {
           "id": "01M9TZM42V7ZQ10TQJFJCJY640",
@@ -2958,19 +2958,19 @@
             {
               "type": "math",
               "tex": "b\\cdot x-c>0\\Rightarrow x>\\frac{c}{b}",
-              "speech": "b·x − c > 0 ⇒ x > c/b"
+              "speech": "b mal x minus c größer als null, daraus folgt x größer als c geteilt durch b"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "b·x − c > 0 ⇒ x > c/b",
+              "b mal x minus c größer als null, daraus folgt x größer als c geteilt durch b",
               "b·x − c ≥ 0 ⇒ x ≥ c/b"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Definitionsmenge“ lautet: b·x − c > 0 ⇒ x > c/b. Für b > 0."
+          "sample_solution": "Die Formel „Definitionsmenge“ lautet: b mal x minus c größer als null, daraus folgt x größer als c geteilt durch b. Für b > 0."
         },
         {
           "id": "01M9TZM42V3EB46TRSZP2KPQ1M",
@@ -3057,19 +3057,19 @@
             {
               "type": "math",
               "tex": "(\\ln x)'=\\frac{1}{x}",
-              "speech": "(ln x)′ = 1/x"
+              "speech": "Ableitung von ln x gleich eins geteilt durch x"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "(ln x)′ = 1/x",
+              "Ableitung von ln x gleich eins geteilt durch x",
               "(ln x)′ = x"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Ableitung des natürlichen Logarithmus“ lautet: (ln x)′ = 1/x. X > 0."
+          "sample_solution": "Die Formel „Ableitung des natürlichen Logarithmus“ lautet: Ableitung von ln x gleich eins geteilt durch x. X > 0."
         },
         {
           "id": "01M9TZM42VB5ED0ZTZK0VHWXDM",
@@ -3156,19 +3156,19 @@
             {
               "type": "math",
               "tex": "(u\\cdot v)'=u'v+uv'",
-              "speech": "(u·v)′ = u′·v + u·v′"
+              "speech": "Ableitung von u mal v gleich u-Strich mal v plus u mal v-Strich"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "(u·v)′ = u′·v + u·v′",
+              "Ableitung von u mal v gleich u-Strich mal v plus u mal v-Strich",
               "(u·v)′ = u′·v′"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Ableitung eines Produkts“ lautet: (u·v)′ = u′·v + u·v′. Z. B. f(x) = x²·e^(−x)."
+          "sample_solution": "Die Formel „Ableitung eines Produkts“ lautet: Ableitung von u mal v gleich u-Strich mal v plus u mal v-Strich. Z. B. f(x) = x²·e^(−x)."
         },
         {
           "id": "01M9TZM42VN37GGZ0N38251CJ7",
@@ -3255,19 +3255,19 @@
             {
               "type": "math",
               "tex": "\\int u\\,v'\\,dx=u\\,v-\\int u'\\,v\\,dx",
-              "speech": "∫ u·v′ dx = u·v − ∫ u′·v dx"
+              "speech": "Integral u mal v-Strich dx gleich u mal v minus Integral u-Strich mal v dx"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "∫ u·v′ dx = u·v − ∫ u′·v dx",
+              "Integral u mal v-Strich dx gleich u mal v minus Integral u-Strich mal v dx",
               "∫ u·v′ dx = u′·v + ∫ u·v′ dx"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Partielle Integration“ lautet: ∫ u·v′ dx = u·v − ∫ u′·v dx. Z. B. für x·e^x oder x²·e^(−x)."
+          "sample_solution": "Die Formel „Partielle Integration“ lautet: Integral u mal v-Strich dx gleich u mal v minus Integral u-Strich mal v dx. Z. B. für x·e^x oder x²·e^(−x)."
         },
         {
           "id": "01M9TZM42V3Z6FQJ9TWQ7ZCSV3",
@@ -3353,20 +3353,20 @@
           "concept_segments": [
             {
               "type": "math",
-              "tex": "\\lim_{t\\to\\infty}t\\cdot e^{-bt}=0\\ (b>0)",
-              "speech": "lim_t→∞ t·e^(−bt) = 0 für b > 0"
+              "tex": "\\lim_{t\\to\\infty}t\\cdot e^{-bt}=0\\ \\text{für }b>0",
+              "speech": "Grenzwert für t gegen unendlich von t mal e hoch minus b t gleich null für b größer als null"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "lim_t→∞ t·e^(−bt) = 0 für b > 0",
+              "Grenzwert für t gegen unendlich von t mal e hoch minus b t gleich null für b größer als null",
               "lim t gegen unendlich von t·e^(−bt) = unendlich für b > 0"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Grenzwert mit Dominanz“ lautet: lim_t→∞ t·e^(−bt) = 0 für b > 0. E-Funktion dominiert den polynomialen Faktor."
+          "sample_solution": "Die Formel „Grenzwert mit Dominanz“ lautet: Grenzwert für t gegen unendlich von t mal e hoch minus b t gleich null für b größer als null. E-Funktion dominiert den polynomialen Faktor."
         },
         {
           "id": "01M9TZM42V85XBHNX175975A1Y",
@@ -3453,19 +3453,19 @@
             {
               "type": "math",
               "tex": "P(x\\mid y\\mid z)",
-              "speech": "P(x | y | z)"
+              "speech": "Punkt P mit den Koordinaten x, y und z"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "P(x | y | z)",
+              "Punkt P mit den Koordinaten x, y und z",
               "P(x; y) mit nur zwei Koordinaten"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Punkt im Raum“ lautet: P(x | y | z). X-, y- und z-Koordinate."
+          "sample_solution": "Die Formel „Punkt im Raum“ lautet: Punkt P mit den Koordinaten x, y und z. X-, y- und z-Koordinate."
         },
         {
           "id": "01M9TZM42VVZ3P9G8730KQ8FSG",
@@ -3552,19 +3552,19 @@
             {
               "type": "math",
               "tex": "|\\vec a|=\\sqrt{x^2+y^2+z^2}",
-              "speech": "|a→| = √(x² + y² + z²)"
+              "speech": "Betrag von Vektor a gleich Wurzel aus x Quadrat plus y Quadrat plus z Quadrat"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "|a→| = √(x² + y² + z²)",
+              "Betrag von Vektor a gleich Wurzel aus x Quadrat plus y Quadrat plus z Quadrat",
               "|a→| = x + y + z"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Betrag eines Raumvektors“ lautet: |a→| = √(x² + y² + z²). Länge des Vektors a→ = (x; y; z)."
+          "sample_solution": "Die Formel „Betrag eines Raumvektors“ lautet: Betrag von Vektor a gleich Wurzel aus x Quadrat plus y Quadrat plus z Quadrat. Länge des Vektors a→ = (x; y; z)."
         },
         {
           "id": "01M9TZM42VVQH536T12YVDVAB9",
@@ -3651,19 +3651,19 @@
             {
               "type": "math",
               "tex": "r\\cdot(x;y;z)=(rx;ry;rz)",
-              "speech": "r·(x; y; z) = (r·x; r·y; r·z)"
+              "speech": "r mal Vektor x y z gleich Vektor r x, r y, r z"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "r·(x; y; z) = (r·x; r·y; r·z)",
+              "r mal Vektor x y z gleich Vektor r x, r y, r z",
               "r·(x;y;z) = (x+r; y+r; z+r)"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Skalare Multiplikation“ lautet: r·(x; y; z) = (r·x; r·y; r·z). R ∈ ℝ."
+          "sample_solution": "Die Formel „Skalare Multiplikation“ lautet: r mal Vektor x y z gleich Vektor r x, r y, r z. R ∈ ℝ."
         },
         {
           "id": "01M9TZM42VFHC5Y5R6V5GNQBBA",
@@ -3750,19 +3750,19 @@
             {
               "type": "math",
               "tex": "[A\\mid b]",
-              "speech": "[A | b]"
+              "speech": "erweiterte Koeffizientenmatrix A Strich b"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "[A | b]",
+              "erweiterte Koeffizientenmatrix A Strich b",
               "[A] ohne rechte Seite b"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Erweiterte Koeffizientenmatrix“ lautet: [A | b]. Koeffizienten der Unbekannten links, rechte Seite rechts."
+          "sample_solution": "Die Formel „Erweiterte Koeffizientenmatrix“ lautet: erweiterte Koeffizientenmatrix A Strich b. Koeffizienten der Unbekannten links, rechte Seite rechts."
         },
         {
           "id": "01M9TZM42V3HFZ1MX6SJHTBV4B",
@@ -3849,19 +3849,19 @@
             {
               "type": "math",
               "tex": "\\vec a\\cdot\\vec b=xu+yv+zw",
-              "speech": "a→ · b→ = x·u + y·v + z·w"
+              "speech": "Skalarprodukt Vektor a mal Vektor b gleich x mal u plus y mal v plus z mal w"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "a→ · b→ = x·u + y·v + z·w",
+              "Skalarprodukt Vektor a mal Vektor b gleich x mal u plus y mal v plus z mal w",
               "a→ · b→ = (x+u)(y+v)(z+w)"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Skalarprodukt“ lautet: a→ · b→ = x·u + y·v + z·w. Für a→ = (x; y; z), b→ = (u; v; w)."
+          "sample_solution": "Die Formel „Skalarprodukt“ lautet: Skalarprodukt Vektor a mal Vektor b gleich x mal u plus y mal v plus z mal w. Für a→ = (x; y; z), b→ = (u; v; w)."
         },
         {
           "id": "01M9TZM42V7TSC0S3GBBCBYZPF",
@@ -3948,19 +3948,19 @@
             {
               "type": "math",
               "tex": "\\vec a\\times\\vec b=(yw-zv;\\ zu-xw;\\ xv-yu)",
-              "speech": "a→ × b→ = (y·w − z·v; z·u − x·w; x·v − y·u)"
+              "speech": "Kreuzprodukt Vektor a mal Vektor b gleich Vektor mit y w minus z v, z u minus x w, x v minus y u"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "a→ × b→ = (y·w − z·v; z·u − x·w; x·v − y·u)",
+              "Kreuzprodukt Vektor a mal Vektor b gleich Vektor mit y w minus z v, z u minus x w, x v minus y u",
               "a→ × b→ = (xu; yv; zw)"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Kreuzprodukt“ lautet: a→ × b→ = (y·w − z·v; z·u − x·w; x·v − y·u). Für a→ = (x; y; z), b→ = (u; v; w)."
+          "sample_solution": "Die Formel „Kreuzprodukt“ lautet: Kreuzprodukt Vektor a mal Vektor b gleich Vektor mit y w minus z v, z u minus x w, x v minus y u. Für a→ = (x; y; z), b→ = (u; v; w)."
         },
         {
           "id": "01M9TZM42VDR524WZ5CK35F3DM",
@@ -4047,19 +4047,19 @@
             {
               "type": "math",
               "tex": "(\\vec a\\times\\vec b)\\cdot\\vec c",
-              "speech": "(a→ × b→) · c→"
+              "speech": "Spatprodukt: Klammer Vektor a Kreuz Vektor b Klammer zu mal Vektor c"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "(a→ × b→) · c→",
+              "Spatprodukt: Klammer Vektor a Kreuz Vektor b Klammer zu mal Vektor c",
               "a→ · b→ · c→"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Spatprodukt“ lautet: (a→ × b→) · c→. Determinante der drei Vektoren."
+          "sample_solution": "Die Formel „Spatprodukt“ lautet: Spatprodukt: Klammer Vektor a Kreuz Vektor b Klammer zu mal Vektor c. Determinante der drei Vektoren."
         },
         {
           "id": "01M9TZM42VV03F19VNR1M4HPP9",
@@ -4145,20 +4145,20 @@
           "concept_segments": [
             {
               "type": "math",
-              "tex": "g:\\vec x=\\vec p+t\\cdot\\vec u",
-              "speech": "g: x→ = p→ + t·u→, t ∈ ℝ"
+              "tex": "g:\\vec x=\\vec p+t\\cdot\\vec u,\\ t\\in\\mathbb{R}",
+              "speech": "Gerade g: Vektor x gleich Vektor p plus t mal Vektor u"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "g: x→ = p→ + t·u→, t ∈ ℝ",
+              "Gerade g: Vektor x gleich Vektor p plus t mal Vektor u",
               "g: x→ = p→ · t + u→"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Gerade in Parameterform“ lautet: g: x→ = p→ + t·u→, t ∈ ℝ. Aufpunkt p→, Richtungsvektor u→ ≠ 0→."
+          "sample_solution": "Die Formel „Gerade in Parameterform“ lautet: Gerade g: Vektor x gleich Vektor p plus t mal Vektor u. Aufpunkt p→, Richtungsvektor u→ ≠ 0→."
         },
         {
           "id": "01M9TZM42V5FR8XS7KFDCBEZ2A",
@@ -4244,20 +4244,20 @@
           "concept_segments": [
             {
               "type": "math",
-              "tex": "kollinear\\Rightarrow\\text{parallel oder identisch}",
-              "speech": "kollinear ⇒ parallel oder identisch; sonst Gleichungssystem lösen"
+              "tex": "kollinear\\Rightarrow\\text{parallel oder identisch};\\ \\text{sonst Gleichungssystem lösen}",
+              "speech": "Kollineare Richtungen bedeuten parallel oder identisch; sonst Gleichungssystem lösen"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "kollinear ⇒ parallel oder identisch; sonst Gleichungssystem lösen",
+              "Kollineare Richtungen bedeuten parallel oder identisch; sonst Gleichungssystem lösen",
               "kollinear bedeutet immer windschief"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Lage zweier Geraden“ lautet: kollinear ⇒ parallel oder identisch; sonst Gleichungssystem lösen. Lösung: Schnittpunkt; keine Lösung: windschief."
+          "sample_solution": "Die Formel „Lage zweier Geraden“ lautet: Kollineare Richtungen bedeuten parallel oder identisch; sonst Gleichungssystem lösen. Lösung: Schnittpunkt; keine Lösung: windschief."
         },
         {
           "id": "01M9TZM42VERBZ58M8WWV1CY65",
@@ -4344,19 +4344,19 @@
             {
               "type": "math",
               "tex": "d(P,E)=\\frac{|n_1p_1+n_2p_2+n_3p_3-d|}{|\\vec n|}",
-              "speech": "d(P, E) = |n₁p₁ + n₂p₂ + n₃p₃ − d| / |n→|"
+              "speech": "Abstand von Punkt P zur Ebene E gleich Betrag von n₁ p₁ plus n₂ p₂ plus n₃ p₃ minus d, geteilt durch Betrag des Normalenvektors n"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "d(P, E) = |n₁p₁ + n₂p₂ + n₃p₃ − d| / |n→|",
+              "Abstand von Punkt P zur Ebene E gleich Betrag von n₁ p₁ plus n₂ p₂ plus n₃ p₃ minus d, geteilt durch Betrag des Normalenvektors n",
               "d(P,E) = |n₁p₁ + n₂p₂ + n₃p₃ − d|·|n→|"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Abstand Punkt–Ebene“ lautet: d(P, E) = |n₁p₁ + n₂p₂ + n₃p₃ − d| / |n→|. E in Koordinatenform n₁x + n₂y + n₃z = d."
+          "sample_solution": "Die Formel „Abstand Punkt–Ebene“ lautet: Abstand von Punkt P zur Ebene E gleich Betrag von n₁ p₁ plus n₂ p₂ plus n₃ p₃ minus d, geteilt durch Betrag des Normalenvektors n. E in Koordinatenform n₁x + n₂y + n₃z = d."
         },
         {
           "id": "01M9TZM42VWN9R0P0VTZ1MQ4RX",

@@ -41,6 +41,179 @@ const LB_BY_ID: Record<string, number> = {
 };
 const lbOf = (lessonId: string) => LB_BY_ID[lessonId.split("-")[0]];
 
+
+const SUP: Record<string, string> = { "⁰":"0","¹":"1","²":"2","³":"3","⁴":"4","⁵":"5","⁶":"6","⁷":"7","⁸":"8","⁹":"9","⁻":"-","⁺":"+","ⁿ":"n","ˣ":"x" };
+const SUB: Record<string, string> = { "₀":"0","₁":"1","₂":"2","₃":"3","₄":"4","₅":"5","₆":"6","₇":"7","₈":"8","₉":"9","ᵢ":"i","ₖ":"k","ₙ":"n","ₐ":"a","ᵦ":"β","ₜ":"t" };
+
+function unicodeScriptsToAscii(text: string): string {
+  let out = "";
+  for (let i = 0; i < text.length; ) {
+    const ch = text[i];
+    if (ch in SUP || ch in SUB) {
+      const isSup = ch in SUP;
+      const map = isSup ? SUP : SUB;
+      let run = "";
+      while (i < text.length && text[i] in map) {
+        run += map[text[i]];
+        i++;
+      }
+      out += (isSup ? "^" : "_") + run;
+    } else {
+      out += ch;
+      i++;
+    }
+  }
+  return out;
+}
+
+function normalizeFormula(text: string): string {
+  return unicodeScriptsToAscii(text)
+    .replace(/·/g, "")
+    .replace(/′/g, "'")
+    .replace(/−/g, "-")
+    .replace(/[\s\t\n()[\]{}]/g, "")
+    .toLowerCase();
+}
+
+function htmlFormulaCanonical(raw: string): string {
+  const text = raw
+    .replace(/<sup>([\s\S]*?)<\/sup>/g, (_m, content: string) => `^${content}`)
+    .replace(/<sub>([\s\S]*?)<\/sub>/g, (_m, content: string) => `_${content}`)
+    .replace(/<[^>]+>/g, " ")
+    .replace(/&amp;/g, "&")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;/g, "'")
+    .replace(/&nbsp;/g, " ");
+  return normalizeFormula(text);
+}
+
+function readTexGroup(s: string, at: number): [string, number] {
+  if (s[at] !== "{") throw new Error(`expected { at ${at} in ${s}`);
+  let depth = 0;
+  for (let j = at; j < s.length; j++) {
+    if (s[j] === "{") depth++;
+    else if (s[j] === "}") {
+      depth--;
+      if (depth === 0) return [s.slice(at + 1, j), j + 1];
+    }
+  }
+  throw new Error(`unclosed group in ${s}`);
+}
+
+const TEX_MACROS: Array<[string, string]> = [
+  ["\\Rightarrow", "⇒"], ["\\Leftrightarrow", "⇔"], ["\\setminus", "\\"],
+  ["\\infty", "∞"], ["\\Delta", "Δ"], ["\\ldots", "…"], ["\\dots", "…"],
+  ["\\quad", " "], ["\\times", "×"], ["\\cdot", "·"], ["\\text", ""],
+  ["\\frac", ""], ["\\sqrt", ""], ["\\binom", ""], ["\\left", ""], ["\\right", ""],
+  ["\\mid", "|"], ["\\lim", "lim"], ["\\int", "∫"], ["\\sum", "Σ"],
+  ["\\ln", "ln"], ["\\le", "≤"], ["\\ge", "≥"], ["\\ne", "≠"], ["\\sim", "~"],
+  ["\\to", "→"], ["\\pi", "π"], ["\\mu", "μ"], ["\\Omega", "Ω"], ["\\alpha", "α"], ["\\beta", "β"], ["\\sigma", "σ"], ["\\in", "∈"], ["\\cap", "∩"], ["\\cup", "∪"],
+  ["\\ ", " "],
+].sort((a, b) => b[0].length - a[0].length) as Array<[string, string]>;
+
+function texToPlain(tex: string): string {
+  let out = "";
+  let i = 0;
+  while (i < tex.length) {
+    if (tex[i] === "\\") {
+      if (tex.startsWith("\\frac", i)) {
+        const [a, next] = readTexGroup(tex, i + 5);
+        const [b, end] = readTexGroup(tex, next);
+        out += `(${texToPlain(a)})/(${texToPlain(b)})`;
+        i = end;
+        continue;
+      }
+      if (tex.startsWith("\\sqrt", i)) {
+        const [a, end] = readTexGroup(tex, i + 5);
+        out += `√(${texToPlain(a)})`;
+        i = end;
+        continue;
+      }
+      if (tex.startsWith("\\binom", i)) {
+        const [a, next] = readTexGroup(tex, i + 6);
+        const [b, end] = readTexGroup(tex, next);
+        out += `(${texToPlain(a)} über ${texToPlain(b)})`;
+        i = end;
+        continue;
+      }
+      if (tex.startsWith("\\text", i)) {
+        const [a, end] = readTexGroup(tex, i + 5);
+        out += a;
+        i = end;
+        continue;
+      }
+      if (tex.startsWith("\\mathbb", i)) {
+        const [a, end] = readTexGroup(tex, i + 7);
+        out += a === "R" ? "ℝ" : a;
+        i = end;
+        continue;
+      }
+      if (tex.startsWith("\\left", i)) {
+        i += 5;
+        continue;
+      }
+      if (tex.startsWith("\\right", i)) {
+        i += 6;
+        continue;
+      }
+      if (tex.startsWith("\\vec", i) || tex.startsWith("\\bar", i)) {
+        const kind = tex.startsWith("\\vec", i) ? "vec" : "bar";
+        i += 4;
+        while (tex[i] === " ") i++;
+        if (tex[i] === "{") {
+          const [a, end] = readTexGroup(tex, i);
+          out += texToPlain(a) + (kind === "vec" ? "→" : "̄");
+          i = end;
+        } else {
+          out += tex[i] + (kind === "vec" ? "→" : "̄");
+          i++;
+        }
+        continue;
+      }
+      if (tex.startsWith("\\,", i) || tex.startsWith("\\;", i) || tex.startsWith("\\!", i)) {
+        i += 2;
+        continue;
+      }
+      let matched = false;
+      for (const [macro, replacement] of TEX_MACROS) {
+        if (tex.startsWith(macro, i)) {
+          out += replacement;
+          i += macro.length;
+          matched = true;
+          break;
+        }
+      }
+      if (matched) continue;
+      throw new Error(`unknown TeX macro at ${tex.slice(i)}`);
+    }
+    const ch = tex[i];
+    if (ch === "{" || ch === "}") {
+      i++;
+      continue;
+    }
+    if (ch === "_" || ch === "^") {
+      if (tex[i + 1] === "{") {
+        const [a, end] = readTexGroup(tex, i + 1);
+        out += ch + texToPlain(a);
+        i = end;
+      } else {
+        out += ch;
+        i++;
+      }
+      continue;
+    }
+    out += ch;
+    i++;
+  }
+  return out;
+}
+
+function texFormulaCanonical(tex: string): string {
+  return normalizeFormula(texToPlain(tex));
+}
+
 describe("FOS 13 curriculum contract", () => {
   it("contains seventeen stages and 44 stable lesson ids", () => {
     expect(STAGES).toHaveLength(17);
@@ -245,7 +418,6 @@ describe("FOS 13 curriculum contract", () => {
         .replace(/&nbsp;/g, " ")
         .replace(/\s+/g, " ")
         .trim();
-    const speechOf = (html: string) => strip(html).replace(/\\/g, " ohne ").replace(/\s+/g, " ").trim();
     const cap = (text: string) => (text ? text[0].toUpperCase() + text.slice(1) : text);
     for (const atom of cell.atoms) {
       const lesson = findLessonById(atom.slug.slice("mfos13-".length))!.lesson;
@@ -266,11 +438,16 @@ describe("FOS 13 curriculum contract", () => {
         .map((segment) => ("text" in segment ? segment.text : ""))
         .join("");
       expect(questionText, `${atom.slug} formula question`).toContain(`„${formula.name}“`);
-      expect(formulaItem.concept_segments?.[0], `${atom.slug} math segment`).toMatchObject({
-        type: "math",
-        speech: speechOf(formula.html),
-      });
-      expect(formulaItem.fast_check?.options[0], `${atom.slug} fast check`).toBe(speechOf(formula.html));
+      const mathSegment = formulaItem.concept_segments?.[0];
+      expect(mathSegment, `${atom.slug} math segment`).toMatchObject({ type: "math" });
+      if (!mathSegment || mathSegment.type !== "math") throw new Error(`${atom.slug}: no math segment`);
+      expect(texFormulaCanonical(mathSegment.tex), `${atom.slug}: TeX matches formula.html`).toBe(
+        htmlFormulaCanonical(formula.html),
+      );
+      const speech = mathSegment.speech;
+      expect(speech.length, `${atom.slug} speech`).toBeGreaterThan(10);
+      expect(speech, `${atom.slug} German reading, no raw notation`).not.toMatch(/[\\$<_^]/);
+      expect(formulaItem.fast_check?.options[0], `${atom.slug} fast check`).toBe(speech);
       expect(formulaItem.sample_solution, `${atom.slug} formula answer`).toContain(
         `Die Formel „${formula.name}“ lautet:`,
       );
