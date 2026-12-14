@@ -411,7 +411,7 @@ export const S6: Lesson[] = [
     casework: {
       title: "Recherche für ein Referat über die Frankophonie",
       story:
-        "Für dein Referat suchst du, wie viele Menschen weltweit Französisch sprechen. Ein Blog schreibt « 500 millions », die Seite der Organisation internationale de la Francophonie nennt rund 320 Millionen.",
+        "Für dein Referat suchst du, wie viele Menschen weltweit Französisch sprechen. Ein Blog nennt eine Zahl ohne Datum. Ein Bericht der OIF nennt eine andere Schätzung und erläutert Bezugsjahr und Zählweise.",
       steps: [
         {
           question: "Welcher Zahl vertraust du eher?",
@@ -421,9 +421,9 @@ export const S6: Lesson[] = [
         },
         {
           question: "Wie nennst du die Quelle im Referat?",
-          options: ["Selon l’OIF, environ 320 millions de personnes parlent français.", "Tout le monde sait que 320 millions de gens parlent français.", "Il y a 320 millions de francophones, c’est sûr et certain."],
+          options: ["Selon le rapport de l’OIF, il s’agit d’une estimation.", "Tout le monde connaît le nombre exact de francophones.", "Le chiffre donné par le premier blog est forcément juste."],
           answer: 0,
-          explanation: "Selon l’OIF nennt die Quelle; environ zeigt, dass es eine gerundete Zahl ist.",
+          explanation: "Selon le rapport de l’OIF nennt die Quelle und une estimation kennzeichnet die Zahl als Schätzung.",
         },
         {
           question: "Was gehört auf deine Quellenliste?",

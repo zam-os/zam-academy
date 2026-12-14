@@ -65,9 +65,14 @@ const beginnerCovers: Record<string, string[]> = {
 };
 
 function additionalCoverage(lesson: Lesson, covers: string[]): string[] {
-  const continued = covers
-    .filter((code) => code.startsWith("A-") && code !== "A-4.7")
-    .map((code) => code.replace(/^A-/, "F-"));
+  const continued = covers.flatMap((code) => {
+    // The elective omits the Aufbaukurs row on applying methods to sources.
+    // The next two rows shift up, and the elective adds team planning at F-4.7.
+    if (!code.startsWith("A-") || code === "A-4.5") return [];
+    if (code === "A-4.6") return ["F-4.5"];
+    if (code === "A-4.7") return ["F-4.6"];
+    return [code.replace(/^A-/, "F-")];
+  });
   const grammar = lesson.lb === 2 && !AHR_GRAMMAR_SUPPLEMENTS.has(lesson.id)
     ? covers.filter((code) => code.startsWith("G-")).map((code) => code.slice(2))
     : [];

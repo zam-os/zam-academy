@@ -371,9 +371,9 @@ export const S7: Lesson[] = [
     covers: ["5.1", "5.2"],
     title: "Die Frankophonie: Französisch in Afrika und in Übersee",
     intro:
-      "Rund 320 Millionen Menschen sprechen Französisch, die meisten nicht in Europa. Die Frankophonie verbindet Länder auf allen Kontinenten.",
+      "Französisch verbindet Menschen über Kontinente hinweg. Entdecke Beispiele aus Afrika, Amerika und dem Indischen Ozean.",
     paragraphs: [
-      "**La Francophonie** bezeichnet zweierlei: alle Menschen und Länder, die Französisch sprechen, und die **Organisation internationale de la Francophonie (OIF)**, in der sich viele Staaten und Regierungen zusammengeschlossen haben. Nach Angaben der OIF sprechen weltweit rund **320 Millionen Menschen** Französisch. Die Mehrheit derer, die Französisch täglich verwenden, lebt in **Afrika**. Am **20. März** wird der Internationale Tag der Frankophonie gefeiert.",
+      "**La Francophonie** bezeichnet zweierlei: alle Menschen und Länder, die Französisch sprechen, und die **Organisation internationale de la Francophonie (OIF)**, in der sich viele Staaten und Regierungen zusammengeschlossen haben. Französisch wird auf mehreren Kontinenten verwendet, oft neben weiteren Sprachen. Die OIF veröffentlicht regelmäßig Schätzungen zur Verbreitung des Französischen. Am **20. März** wird der Internationale Tag der Frankophonie gefeiert.",
       "In vielen afrikanischen Ländern ist Französisch Amtssprache oder Bildungssprache, oft neben afrikanischen Sprachen wie Wolof im Senegal oder Lingala im Kongo. **Kinshasa** in der Demokratischen Republik Kongo gehört zu den größten französischsprachigen Städten der Welt. Ein wichtiger Name ist **Léopold Sédar Senghor**, Dichter und erster Präsident des Senegal, der die Idee einer Gemeinschaft französischsprachiger Länder mitprägte.",
       "Zu Frankreich gehören die **départements et régions d’outre-mer**: **Guadeloupe** und **Martinique** in der Karibik, **Guyane** in Südamerika (mit dem Weltraumbahnhof Kourou), **La Réunion** und **Mayotte** im Indischen Ozean. Dort leben französische Staatsbürger, man zahlt mit dem Euro und wählt das französische Parlament mit. Daneben gibt es weitere Gebiete wie Neukaledonien im Pazifik mit eigenem Status.",
       "Die Frankophonie zeigt, dass Französisch eine **Weltsprache** ist, die überall etwas anders klingt: In Québec sagt man « faire du magasinage » für einkaufen, in Belgien und der Schweiz « septante » für 70. Diese Vielfalt bereichert die Sprache. Typische Fehler: Französisch nur mit Frankreich gleichsetzen, afrikanische Länder als ein Land behandeln oder Überseegebiete für unabhängige Staaten halten.",
@@ -385,14 +385,14 @@ export const S7: Lesson[] = [
       { term: "20 mars", text: "Der Internationale Tag der Frankophonie (Journée internationale de la Francophonie)." },
     ],
     takeaway:
-      "Rund 320 Millionen Menschen sprechen Französisch, die Mehrheit der täglichen Sprecher lebt in Afrika. OIF, Tag der Frankophonie am 20. März, Senghor. Überseegebiete (Guadeloupe, Martinique, Guyane, La Réunion, Mayotte) gehören zu Frankreich. Französisch klingt regional verschieden.",
+      "Die Frankophonie verbindet französischsprachige Menschen und Regionen weltweit. Die OIF ist ihr zwischenstaatlicher Zusammenschluss. Der Internationale Tag der Frankophonie ist am 20. März.",
     sourceIds: ["lp"],
     quiz: {
-      question: "Auf welchem Kontinent lebt die Mehrheit der Menschen, die täglich Französisch sprechen?",
+      question: "Auf welchem Kontinent liegt der Senegal?",
       answer: "In Afrika.",
       wrong: ["In Europa.", "In Nordamerika."],
       explanation:
-        "Nach Angaben der OIF lebt die Mehrheit derer, die Französisch täglich verwenden, in Afrika.",
+        "Der Senegal liegt in Westafrika. Dort ist Französisch Amtssprache.",
     },
     workshop: {
       kind: "classify",
@@ -439,11 +439,11 @@ export const S7: Lesson[] = [
     tasks: {
       1: {
         prompt:
-          "Erkläre auf Französisch in vier Sätzen, was die Frankophonie ist: wie viele Menschen Französisch sprechen, wo die meisten leben, welche Organisation es gibt und wann der Tag der Frankophonie ist.",
-        hints: ["Nutze environ für die Zahl.", "Nenne die OIF und den 20 mars."],
+          "Erkläre auf Französisch in vier Sätzen, was die Frankophonie ist. Nenne zwei Regionen, die OIF und den Internationalen Tag der Frankophonie.",
+        hints: ["Nenne zwei französischsprachige Orte aus verschiedenen Regionen.", "Nenne die OIF und den 20 mars."],
         model:
-          "La Francophonie, c’est l’ensemble des personnes et des pays qui parlent français. Selon l’OIF, environ 320 millions de personnes parlent français dans le monde. La majorité des personnes qui l’utilisent tous les jours vit en Afrique. La Journée internationale de la Francophonie a lieu le 20 mars.",
-        criteria: ["Zahl, Kontinent, Organisation und Datum sind richtig.", "Die Zahl ist als ungefähr gekennzeichnet.", "Die Sätze sind sprachlich richtig."],
+          "La Francophonie, c’est l’ensemble des personnes et des pays qui parlent français. On parle français par exemple à Dakar et à Montréal. L’Organisation internationale de la Francophonie réunit des États et des gouvernements. La Journée internationale de la Francophonie a lieu le 20 mars.",
+        criteria: ["Du nennst zwei Orte und erklärst die Rolle der OIF.", "Der Internationale Tag ist am 20. März.", "Die Sätze sind sprachlich richtig."],
       },
       2: {
         prompt:

@@ -5124,7 +5124,7 @@
     {
       "id": "deutsch-fos-11",
       "app": "deutsch-fos-11",
-      "version": "0.0",
+      "version": "0.1",
       "title": "Deutsch 11",
       "fach": "deutsch",
       "grade": 11,
@@ -5142,6 +5142,28 @@
         "Sprache und Rechtschreibung"
       ],
       "desc": "Deutsch in der 11. Klasse der Fachoberschule (Vorklasse, alle Ausbildungsrichtungen) in 59 Lektionen: Zuhören und Mitschrift, Vortrag und Referat, Debatte, Lesestrategien, digitale Texte, Epik, Drama und Lyrik, Sachtexte und Medienkritik, Schreibfunktionen, Planung und Überarbeitung, Stellungnahme, Information und Interpretation, Stilebenen, digitale Kommunikation, Textkohärenz, Grammatik, Wortschatz und Rechtschreibnormen. Jede Lektion hat ein interaktives Modell, zwei Fälle und Aufgaben auf zwei Stufen; dazu 118 ZAM-Karten. LehrplanPLUS Bayern, gültig ab Schuljahr 2026/27."
+    },
+    {
+      "id": "deutsch-fos-12",
+      "app": "deutsch-fos-12",
+      "version": "0.0",
+      "title": "Deutsch 12",
+      "fach": "deutsch",
+      "grade": 12,
+      "school": "fos",
+      "zweige": "alle Ausbildungsrichtungen",
+      "lessons": 63,
+      "cards": 126,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Sprechen und Zuhören",
+        "Lesen und Medien",
+        "Schreiben",
+        "Sprache und Rechtschreibung"
+      ],
+      "desc": "Deutsch in der 12. Klasse der Fachoberschule (alle Ausbildungsrichtungen) in 63 Lektionen: Zuhören und Mitschrift, Vortrag und Referat, Debatte und Gesprächsführung, szenisches Spiel, Lesetechniken, Literatur des 20. und 21. Jahrhunderts, Epik, Drama und Lyrik, Ganzschrift, Sachtexte und Medien, Schreibfunktionen, Planung, Feedback und Überarbeitung, argumentative und informative Texte, Interpretation und produktives Schreiben, Gegenwartssprache, Kommunikationstheorie, Textkohärenz, Grammatik, Wortschatz und Rechtschreibstrategien. Jede Lektion hat ein interaktives Modell, zwei Fälle und Aufgaben auf zwei Stufen; dazu 126 ZAM-Karten. LehrplanPLUS Bayern, gültig ab Schuljahr 2027/28."
     },
     {
       "id": "englisch-fos-11",
@@ -5299,6 +5321,32 @@
         "IT-Projekt"
       ],
       "desc": "Informatik der 12. Klasse an der Fachoberschule nach beiden Fassungen des modularen Fachlehrplans: Profilfach W und Wahlpflichtfach IW, S, ABU, G, GH (Pflicht: relationale Datenbanken) sowie Wahlpflichtfach T (Pflicht: Grundlagen der Softwareentwicklung), dazu alle Wahlmodule. Anomalien, ER-Modell, Normalformen, SQL mit JOIN und GROUP BY, Formulare und Berichte, Urheberrecht und Verschlüsselung, Rechnerarchitektur und Netze, Histogramme, Struktogramm, Verzweigungen und Schleifen, Funktionen, Klassen und Vererbung, Barrierefreiheit, Wachstumsmodelle und Räuber-Beute-Simulation, UML, ERP-Buchungen und Stücklisten, Gantt-Diagramm und Scrum. 43 Lektionen (W 43, T 38) mit 43 Werkstätten, Aufgaben auf zwei Stufen und 129 ZAM-Karten. LehrplanPLUS Bayern."
+    },
+    {
+      "id": "informatik-bos-12",
+      "app": "informatik-bos-12",
+      "version": "0.0",
+      "title": "Informatik 12",
+      "fach": "informatik",
+      "grade": 12,
+      "school": "bos",
+      "zweige": "W, IW, S, ABU, GH · T",
+      "lessons": 32,
+      "cards": 96,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Relationale Datenbanken und SQL",
+        "Datenmanagement",
+        "Grundlagen der Softwareentwicklung",
+        "Gesellschaft und Technische Grundlagen",
+        "Netzwerke und Datenvisualisierung",
+        "Prozedurale und Objektorientierte Programmierung",
+        "IT-Ergonomie, Modellbildung und OOA",
+        "ERP-Systeme und IT-Projekt"
+      ],
+      "desc": "Informatik 12 an der bayerischen Berufsoberschule in beiden Ausprägungen (Profilfach W / IW, S, ABU, GH mit Pflichtbereich Datenbanken sowie vertiefendes Wahlpflichtfach T mit Pflichtbereich Softwareentwicklung) in 32 Lektionen über alle 16 Lernbereiche. Jede Lektion bietet ein dreiteiliges interaktives SVG-Schaubild, eine live aktualisierte SVG-Werkstatt, Schnellcheck und Aufgaben auf zwei Stufen; dazu 96 ZAM-Karten. LehrplanPLUS Bayern."
     }
   ]
 }

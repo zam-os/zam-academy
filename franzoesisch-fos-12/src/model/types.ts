@@ -162,7 +162,7 @@ export interface Lesson {
   casework: CaseFile;
   tasks: Record<Level, WrittenTask>;
   practice?: Practice;
-  /** Set by the curriculum index, for example "F9 LB 1.2: Grammatik". */
+  /** Set by the curriculum index, for example "FOS12 LB 1.2: Sprachliche Mittel". */
   lehrplan?: string;
 }
 

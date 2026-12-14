@@ -85,7 +85,7 @@ export const AHR_CASES: Application[] = [
     paragraphs: [
       "Der französische Nationalfeiertag fällt auf den 14. Juli. Städte können Feiern, Konzerte oder andere Veranstaltungen an unterschiedlichen Tagen und Orten anbieten.",
       "Im lokalen Programm geben Datum, Ort und Bedingungen den Ausschlag. « Entrée libre » lässt dich ohne Eintrittszahlung hinein. « Sur réservation » fordert eine Anmeldung.",
-      "Vergleiche, was in den konkreten Programmen steht. Eine Beobachtung aus einer Stadt lässt sich nicht ohne weitere Belege auf alle Menschen oder Städte übertragen.",
+      "Vergleiche konkrete Programme. « In Frankreich gibt es überall ein Feuerwerk » und « In Deutschland feiern alle gleich » sind Klischees. Nenne Ort und Veranstaltung, um überprüfbare Aussagen zu machen.",
     ],
     rule: "Trenne Feiertag, örtliches Programm und persönliche Erfahrung. Nutze beim Vergleich überprüfbare Angaben aus beiden Programmen.",
     phases: [["Datum", "Dimanche 14 juillet", "Am Datum erkennst du, für welchen Kalendertag der Eintrag gilt."], ["Ort", "Concert sur la place du Marché", "Die Ortsangabe führt zum Marktplatz."], ["Zugang", "Entrée libre, sur réservation", "Der Eintritt ist frei, der Platz muss trotzdem reserviert werden."]],

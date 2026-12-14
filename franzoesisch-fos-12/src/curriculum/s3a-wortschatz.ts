@@ -58,9 +58,9 @@ export const S3A: Lesson[] = [
       steps: [
         {
           question: "Wie stellst du dich passend vor?",
-          options: ["J’ai seize ans et je suis en dixième classe d’une Fachoberschule.", "Je suis seize ans et je vais dans une école en Bavière.", "Salut! Moi, c’est Max, et toi, tu t’appelles comment?"],
+          options: ["J’ai dix-huit ans et je prépare le Fachabitur dans un lycée professionnel bavarois.", "Je suis dix-huit ans et je fréquente un établissement scolaire en Bavière.", "Salut! Moi, c’est Max, et toi, tu t’appelles comment?"],
           answer: 0,
-          explanation: "Alter mit avoir, dazu die Schule. Je suis seize ans ist falsch, salut und toi sind zu locker.",
+          explanation: "Alter mit avoir, dazu die Schule. Je suis dix-huit ans ist falsch, salut und toi sind zu locker.",
         },
         {
           question: "Wie begründest du deine Bewerbung?",
@@ -92,7 +92,7 @@ export const S3A: Lesson[] = [
           "Schreibe eine kurze lettre de motivation (acht bis zehn Sätze) für ein vierwöchiges Praktikum in einer Buchhandlung in Lyon: Anrede, Bezug auf die Anzeige, Motivation, zwei Stärken, Verfügbarkeit, höflicher Schluss.",
         hints: ["Beginne mit Madame, Monsieur und beziehe dich auf l’offre parue sur votre site.", "Schließe mit Je vous prie d’agréer, Madame, Monsieur, mes salutations distinguées."],
         model:
-          "Madame, Monsieur, j’ai lu avec intérêt votre offre de stage parue sur votre site. Je suis élève en dixième classe dans une Fachoberschule en Bavière et j’apprends le français depuis quatre ans. J’adore les livres et je voudrais découvrir le métier de libraire. Je suis curieuse et j’aime conseiller les gens. De plus, je suis ponctuelle et je travaille bien en équipe. Ce stage me permettrait aussi d’améliorer mon français. Je suis disponible du 1er au 28 août. Je serais très heureuse de vous rencontrer pour un entretien. Je vous prie d’agréer, Madame, Monsieur, mes salutations distinguées. Anna Berger",
+          "Madame, Monsieur, j’ai lu avec intérêt votre offre de stage parue sur votre site. Je prépare le Fachabitur dans un lycée professionnel en Bavière et j’apprends le français depuis quatre ans. J’adore les livres et je voudrais découvrir le métier de libraire. Je suis curieuse et j’aime conseiller les gens. De plus, je suis ponctuelle et je travaille bien en équipe. Ce stage me permettrait aussi d’améliorer mon français. Je suis disponible du 1er au 28 août. Je serais très heureuse de vous rencontrer pour un entretien. Je vous prie d’agréer, Madame, Monsieur, mes salutations distinguées. Anna Berger",
         criteria: ["Alle Teile eines Anschreibens sind vorhanden.", "Motivation und zwei Stärken sind konkret.", "Ton und Formeln sind formell."],
       },
     },

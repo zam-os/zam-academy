@@ -189,7 +189,7 @@ try {
       ["AHR", 29, "frfos12-sich-vorstellen"],
       ["G", 63, "frfos12-liefertermin-telefon"],
       ["A", 63, "frfos12-podcast-reparaturcafe"],
-      ["F", 64, "frfos12-podcast-reparaturcafe"],
+      ["F", 63, "frfos12-podcast-reparaturcafe"],
     ]) {
       const result = await evaluate(`(() => {
         const button = document.querySelector('[data-course="${course}"]');

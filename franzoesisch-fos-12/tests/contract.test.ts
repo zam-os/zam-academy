@@ -122,6 +122,13 @@ describe("public FOS French contract", () => {
     }
   });
 
+  it("keeps learner-facing card text specific to the current grade and closes quotations", () => {
+    for (const item of items) {
+      const text = JSON.stringify([item.question, item.concept, item.sample_solution]);
+      expect(text, item.slug).not.toMatch(/FOS[- ]11|dixième classe|320 millions|320 Millionen|Abschließend prüfst du Adressat/);
+      expect(item.question.match(/«/g)?.length ?? 0, item.slug).toBe(item.question.match(/»/g)?.length ?? 0);
+    }
+  });
   it("keeps both useful retrieval tiers valid and migration-free", () => {
     for (const item of items) {
       expect(item.question.length).toBeGreaterThan(12);
@@ -167,6 +174,14 @@ describe("curriculum contract", () => {
     expect(coverage.optional_lessons).toEqual([]);
   });
 
+  it("assigns the continued-course methods rows by competence instead of by Aufbaukurs number", () => {
+    expect(coverage.rows.filter((row) => ["F-4.5", "F-4.6", "F-4.7"].includes(row.code))
+      .map(({ code, status, lessons }) => ({ code, status, lessons }))).toEqual([
+        { code: "F-4.5", status: "implemented", lessons: ["frfos12-fehlerprotokoll"] },
+        { code: "F-4.6", status: "supported", lessons: ["frfos12-fehlerprotokoll"] },
+        { code: "F-4.7", status: "supported", lessons: ["frfos12-equipe-deadline"] },
+      ]);
+  });
   it("uses only displayed curriculum sources with hashes", () => {
     expect(sourceChecks.map(({ id, url }) => ({ id, url }))).toEqual(
       SOURCES.map(({ id, url }) => ({ id, url })),

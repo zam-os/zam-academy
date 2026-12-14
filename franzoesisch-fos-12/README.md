@@ -20,7 +20,7 @@ npm run package:zip
 npm run test:browser
 ```
 
-The development server uses port 5406. `npm run package:zip` produces
+The development server uses port 5408. `npm run package:zip` produces
 `release/ZAM-Academy-Franzoesisch-12-offline.zip`, with a self-contained HTML
 file and starters for Windows, macOS and Linux. Browser verification uses
 Chrome. Set `CHROME_BIN` if Chrome is outside the default macOS path.

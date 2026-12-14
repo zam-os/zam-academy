@@ -62,7 +62,7 @@ export const WORK_CASES: Application[] = [
   },
   {
     id: "equipe-deadline", unit: "4", tracks: ["F"],
-    covers: ["F-4.5", "F-4.6", "F-4.7"],
+    covers: ["F-4.7"],
     title: "Eine Recherche im Team planen",
     intro: "Plane eine französische Kurzpräsentation mit klaren Zuständigkeiten und einem Termin vor der Abgabe.",
     paragraphs: [

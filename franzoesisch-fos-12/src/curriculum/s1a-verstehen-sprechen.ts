@@ -3,8 +3,7 @@ import type { Lesson } from "../model/types";
 /**
  * Stufe 1, erster Teil: Kommunikative Fertigkeiten (Kompetenzerwartungen 1.1.1 bis 1.1.6): längere Hör-
  * und Hörsehtexte, anspruchsvollere Lesetexte, Konflikt- und Dienstleistungsgespräche, Kurzpräsentation,
- * Erfahrungen und Pläne, Meinungen und Gefühle. Die App spielt keinen Ton ab und nimmt keine Sprache auf:
- * Hören und Sprechen übst du mit Transkripten, Gesprächsbausteinen und schriftlichen Planungen.
+ * Erfahrungen und Pläne, Meinungen und Gefühle. Diese Lektion nutzt ein Transkript. Andere Lektionen bieten Hörbeispiele mit Transkript.
  */
 export const S1A: Lesson[] = [
   {
@@ -19,7 +18,7 @@ export const S1A: Lesson[] = [
       "In Jahrgangsstufe 12 der FOS werden die Hör- und Hörsehtexte länger: Radiosendungen, **flash info** (Kurznachrichten), Umfragen auf der Straße (**micro-trottoir**) und Gespräche, in denen etwas schiefgeht. Du verstehst sie in zwei Schritten. **Global** heißt: Worum geht es, wer spricht, was ist die Absicht (informieren, überzeugen, sich beschweren)? **Im Detail** heißt: Welche Zahl, welcher Ort, welcher Grund, welche Meinung genau?",
       "Lies vor dem Hören die Aufgaben und unterstreiche die Fragewörter. So weißt du, worauf du achten musst. Beim ersten Hören achtest du auf das Thema und die Sprecher, beim zweiten auf die gefragten Details. Wörter, die den Text gliedern, helfen dir: d’abord, ensuite, enfin für Reihenfolgen, mais, par contre, pourtant für Gegensätze, parce que, c’est pourquoi für Gründe und Folgen.",
       "In Umfragen sagen mehrere Personen ihre Meinung. Notiere für jede Person ein Plus oder Minus und ein Stichwort zum Grund. Achte auf Verneinungen und Einschränkungen: « Je ne suis pas contre, mais … » ist keine Zustimmung ohne Bedingung. In Nachrichten zählen Zahlen und Zeitangaben: « un train sur deux », « à partir de demain », « jusqu’à vingt heures ».",
-      "Typische Fallen in Prüfungsaufgaben: Ein Wort aus dem Text steht in einer falschen Antwort (der Sprecher erwähnt es, aber verneint es), oder eine Antwort ist allgemein richtig, aber nicht das, was der Sprecher sagt. Entscheide immer nach dem Hörtext, nicht nach deinem Weltwissen. Die App spielt keinen Ton ab: Du übst mit Transkripten und hörst echte Sendungen im Unterricht oder in Mediatheken.",
+      "Typische Fallen in Prüfungsaufgaben: Ein Wort aus dem Text steht in einer falschen Antwort (der Sprecher erwähnt es, aber verneint es), oder eine Antwort ist allgemein richtig, aber nicht das, was der Sprecher sagt. Entscheide immer nach dem Hörtext, nicht nach deinem Weltwissen. Hier übst du mit einem Transkript. Die Hörübungen im Lernpfad und echte Sendungen im Unterricht helfen dir, dieselbe Strategie beim Zuhören anzuwenden.",
     ],
     terms: [
       { term: "Globalverstehen", text: "Du erfasst Thema, Sprecher und Absicht eines Hörtexts, ohne jedes Wort zu verstehen." },
