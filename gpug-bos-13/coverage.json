@@ -1,0 +1,462 @@
+{
+  "curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/bos/13/gpug-fosbos",
+  "checked": "2026-12-14",
+  "curriculum_sha256": "90b9585c24e63c93d45785b5928cf7338c9b60d1f85cee7c3d3ac29a8f4917ee",
+  "note": "Ein Fachlehrplan gilt für alle Ausbildungsrichtungen der Berufsoberschule (Kombinationsfach Geschichte/Politik und Gesellschaft). Lernbereich 1 wird integriert unterrichtet; aus Lernbereich 2 (2.1–2.7) ist ein Wahlmodul verpflichtend; in Lernbereich 3.1 ist Naher Osten Pflicht und in 3.2 mindestens eine der sechs Weltregionen. Das Paket deckt alle sieben Wahlmodule und alle sechs Weltregionen vollständig ab.",
+  "areas": [
+    {
+      "lb": "1",
+      "title": "Methodenkompetenzen",
+      "hours": null
+    },
+    {
+      "lb": "2",
+      "title": "Lebenswirklichkeiten in einer historischen Epoche",
+      "hours": null
+    },
+    {
+      "lb": "2.1",
+      "title": "Lebenswirklichkeiten in der Antike: Attische Polis (optional)",
+      "hours": 18
+    },
+    {
+      "lb": "2.2",
+      "title": "Lebenswirklichkeiten in der Antike: Rom (optional)",
+      "hours": 18
+    },
+    {
+      "lb": "2.3",
+      "title": "Lebenswirklichkeiten im Mittelalter (optional)",
+      "hours": 18
+    },
+    {
+      "lb": "2.4",
+      "title": "Lebenswirklichkeiten vom Beginn der Neuzeit bis zum Westfälischen Frieden (optional)",
+      "hours": 18
+    },
+    {
+      "lb": "2.5",
+      "title": "Lebenswirklichkeiten in der Aufklärung und im napoleonischen Zeitalter (optional)",
+      "hours": 18
+    },
+    {
+      "lb": "2.6",
+      "title": "Lebenswirklichkeiten im 19. Jahrhundert (optional)",
+      "hours": 18
+    },
+    {
+      "lb": "2.7",
+      "title": "Lebenswirklichkeiten im Vergleich – Längsschnitt durch die Epochen (optional)",
+      "hours": 18
+    },
+    {
+      "lb": "3",
+      "title": "Lebenswirklichkeiten in der gegenwärtigen Welt",
+      "hours": null
+    },
+    {
+      "lb": "3.1",
+      "title": "Lebenswirklichkeiten im Nahen Osten",
+      "hours": 18
+    },
+    {
+      "lb": "3.2",
+      "title": "Weltpolitische Dynamik als Bestimmungsfaktor für die Lebenswirklichkeit",
+      "hours": 18
+    }
+  ],
+  "rows": [
+    {
+      "lb": "1",
+      "competence": "erschließen eigenständig wissenschaftliche Texte sowie komplexe historische und zeitgenössische Quellen, um die Vielschichtigkeit sowohl historischer als auch gesellschaftspolitischer Prozesse zu erfassen.",
+      "lessons": [
+        "wissenschaftstexte-quellen"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion trennt Primärquelle und wissenschaftliche Darstellung, übt Textanalyse und Gegenprüfung an der Balfour-Deklaration und wissenschaftlichen Fachartikeln."
+    },
+    {
+      "lb": "1",
+      "competence": "analysieren visuelle Quellen (z. B. Bilder, Fotografien, Schaubilder, Statistiken und Wahlplakate), um sie zielgerichtet in den historischen und gesellschaftspolitischen Kontext einzuordnen und hinsichtlich ihrer Intention zu erörtern.",
+      "lessons": [
+        "visuelle-quellen-analysieren"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektion bietet das interaktive Achsen-Verzerrungs-Labor und die vier Prüfebenen für Bilder, Plakate und Statistiken; die Analyse originaler Fotografien und Plakate ergänzt der Unterricht."
+    },
+    {
+      "lb": "1",
+      "competence": "werten historische und aktuelle Karikaturen aus, um darauf aufbauend eine reflektierte und schlüssige Argumentation zu historischen oder aktuellen Sachverhalten zu vertreten.",
+      "lessons": [
+        "karikaturen-argumentation"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektion trainiert Beschreiben, Kontextualisieren, Symboldeutung und Gegenargumentation; originale historische und aktuelle Karikaturen werden im Unterricht ausgewertet."
+    },
+    {
+      "lb": "1",
+      "competence": "werten komplexe thematische Karten zu historischen und aktuellen Themen aus, um dazu eigenständige Thesen zu entwickeln und reflektiert zu diskutieren.",
+      "lessons": [
+        "thematische-karten-thesen"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektion übt Legendenkritik, Klassengrenzen und Thesenbildung an thematischen Karten; die Arbeit mit vollständigen Atlas- und Onlinekarten sowie Kursdiskussionen ergänzt die App."
+    },
+    {
+      "lb": "1",
+      "competence": "nutzen Methoden der Medienkritik zur Beurteilung von Film-, Ton- oder Nachrichtenquellen, um ihre eigene Meinungsbildung immer wieder zu hinterfragen.",
+      "lessons": [
+        "medienkritik-nachrichten"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektion schult die getrennte Prüfung von Bild, Ton, Schnitt, Absender und Bestätigungsneigung; konkrete Film-, Ton- und Nachrichtenbeiträge werden über verlinkte Angebote oder im Unterricht analysiert."
+    },
+    {
+      "lb": "1",
+      "competence": "beurteilen die Bedeutung historischer und aktueller politscher Reden und Aussagen bezüglich deren Auswirkung auf eigene und fremde Lebenswirklichkeiten und sind in der Lage, selbst an politischen Diskussionen aktiv teilzunehmen.",
+      "lessons": [
+        "politische-reden-diskussion"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektion übt Analyse rhetorischer Strategien und Folgen für Lebenswirklichkeiten sowie das Formulieren sachlicher Erwiderungen; die aktive Teilnahme an politischen Diskussionen findet im Kurs statt."
+    },
+    {
+      "lb": "2.1",
+      "competence": "analysieren die gesellschaftspolitische Ordnung der attischen Polis sowie deren innere Entwicklung, um ihre historische Bedeutung als erste Demokratie richtig einzuschätzen und um ihre Bedeutung für die Ausgestaltung moderner Demokratien zu bewerten.",
+      "lessons": [
+        "attische-polis-demokratie"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion zeichnet die Reformen von Solon, Kleisthenes, Ephialtes und Perikles nach und vergleicht die attische Demokratie strukturell mit dem Grundgesetz."
+    },
+    {
+      "lb": "2.1",
+      "competence": "nutzen ihre Kenntnisse über die Grenzen der Isonomie und beurteilen so die Lebenswirklichkeiten in der attischen Gesellschaft.",
+      "lessons": [
+        "isonomie-und-erbe-griechenlands"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion untersucht die Grenzen der Isonomie für Frauen, Metöken und Versklavte mit der interaktiven Teilhabe-Waage (Polis Athen vs. Art. 38 GG)."
+    },
+    {
+      "lb": "2.1",
+      "competence": "begreifen das geistige Erbe des antiken Griechenland als Grundlage für die Entstehung eines europäischen Kulturraums und freiheitlich-demokratischer Werte. Sie beurteilen vor diesem Hintergrund kulturelle Leistungen der griechischen Antike.",
+      "lessons": [
+        "isonomie-und-erbe-griechenlands"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion beurteilt Philosophie, öffentliches Theater, Geschichtsschreibung und Architektur der griechischen Antike als Grundlagen des europäischen Kulturraums."
+    },
+    {
+      "lb": "2.2",
+      "competence": "analysieren die Herrschaftslegimation und -ausübung in Republik und Prinzipat, um die Auswirkungen der Ausdehnung des Römischen Reiches auf die Herrschaftsstrukturen zu beurteilen.",
+      "lessons": [
+        "rom-republik-prinzipat"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion vergleicht Annuität und Kollegialität der Römischen Republik mit dem Prinzipat des Augustus und analysiert die Krise durch die Expansion zur Weltmacht."
+    },
+    {
+      "lb": "2.2",
+      "competence": "untersuchen die gesellschaftspolitische Ordnung, um deren Auswirkungen auf Politik und auf die Lebenswirklichkeit der Bewohner des Imperium Romanums zu bewerten.",
+      "lessons": [
+        "rom-gesellschaft-pax-romana"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion untersucht Ständeordnung, Klientelwesen, römisches Recht und Sklaverei sowie deren Folgen für den Alltag der Bewohner des Imperium Romanum."
+    },
+    {
+      "lb": "2.2",
+      "competence": "erfassen die Dimension des römischen Weltreichs als Grundmuster für nachfolgende imperiale Herrschaftsvorstellungen.",
+      "lessons": [
+        "rom-republik-prinzipat"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion ordnet das römische Kaisertum und imperiale Symbole als Grundmuster nachfolgender europäischer Herrschaftsvorstellungen historisch-kritisch ein."
+    },
+    {
+      "lb": "2.2",
+      "competence": "bewerten die Pax Romana als grundlegend für die Entstehung eines europäischen Kulturraums.",
+      "lessons": [
+        "rom-gesellschaft-pax-romana"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion bewertet Pax Romana, Infrastruktur, römisches Recht und die Romanisierung am bayerischen Beispiel der Provinz Raetien (Augsburg, Regensburg)."
+    },
+    {
+      "lb": "2.3",
+      "competence": "analysieren, unter welchen Bedingungen sich im Mittelalter Reiche etablierten und welche Faktoren für ihr erfolgreiches Bestehen notwendig waren. Anhand dessen bewerten sie, welche Bedeutung die religiösen und politisch-geographischen Grundlagen für das gegenwärtige Europa haben.",
+      "lessons": [
+        "mittelalter-reiche-kirche"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion analysiert Reisekönigtum, Reichskirchensystem, Wahlmonarchie und Goldene Bulle und bewertet die Folgen der dezentralen Struktur für Europa und den Föderalismus."
+    },
+    {
+      "lb": "2.3",
+      "competence": "verfolgen den Weg von der Symbiose zur Trennung von Staat und Kirche, um dadurch Grundlagen des heutigen Staatsverständnisses westlicher Demokratien zu bewerten.",
+      "lessons": [
+        "mittelalter-reiche-kirche"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion verfolgt am Investiturstreit und am Wormser Konkordat (1122) die Entflechtung von geistlichem Amt und weltlicher Gewalt als Grundlage westlicher Demokratien."
+    },
+    {
+      "lb": "2.3",
+      "competence": "untersuchen die unterschiedlichen Lebenswirklichkeiten im Mittelalter, um die wirtschaftlichen und gesellschaftlichen Ursachen der sich wandelnden Lebensbedingungen und deren Auswirkungen bis heute zu beurteilen.",
+      "lessons": [
+        "mittelalter-alltag-stadt-kultur"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion untersucht Lehnswesen, ländliche Grundherrschaft und die mittelalterliche Stadt („Stadtluft macht frei“) als Motoren gesellschaftlichen Wandels."
+    },
+    {
+      "lb": "2.3",
+      "competence": "analysieren die während des Mittelalters errungenen kulturellen Leistungen, um ihr Fortwirken in der heutigen (Populär-)Kultur und Lebenswelt einzuordnen.",
+      "lessons": [
+        "mittelalter-alltag-stadt-kultur"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektion ordnet Romanik, Gotik, Universitäten und mittelhochdeutsche Literatur sowie heutige Mittelalterbilder ein; der Besuch regionaler Bauwerke und die Medienanalyse ergänzen dies im Unterricht."
+    },
+    {
+      "lb": "2.4",
+      "competence": "nutzen ihr Wissen über die religiösen und politischen Auseinandersetzungen im Zuge der konfessionellen Spaltung, um die Auswirkungen des Verhältnisses von Religion und Politik auf die Herrschaftsstrukturen und das Leben der Menschen zu bewerten.",
+      "lessons": [
+        "renaissance-reformation-frieden"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion analysiert Reformation, konfessionelle Spaltung, Dreißigjährigen Krieg und Westfälischen Frieden (1648) sowie das Verhältnis von Religion und Herrschaft."
+    },
+    {
+      "lb": "2.4",
+      "competence": "erfassen das Welt- und Gesellschaftsbild der Renaissance als eine wesentliche Grundlage für den Wandel vom Mittelalter zur Neuzeit.",
+      "lessons": [
+        "renaissance-reformation-frieden"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion arbeitet das neue Menschen- und Gesellschaftsbild von Renaissance und Humanismus sowie die Wirkung des Buchdrucks für den Epochenwandel heraus."
+    },
+    {
+      "lb": "2.4",
+      "competence": "bewerten Motive und Folgen des Kontakts mit anderen Kulturen, um wirtschaftliche und kulturelle Auswirkungen bis in die Gegenwart zu beurteilen.",
+      "lessons": [
+        "europa-und-die-welt-fruehe-neuzeit"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion bewertet Motive und Folgen der überseeischen Expansion (Kolonialisierung, Sklavenhandel, Columbian Exchange) sowie der Nachbarschaft zum Osmanischen Reich bis heute."
+    },
+    {
+      "lb": "2.5",
+      "competence": "erkennen die durch Aufklärung und Französische Revolution geschaffenen Grundlagen für freiheitlich-demokratische Wertvorstellungen sowie moderne bürgerliche Gesellschaften, um vor diesem Hintergrund aktuelle Gefährdungen dieser Wertvorstellungen zu bewerten.",
+      "lessons": [
+        "aufklaerung-franzoesische-revolution"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion verknüpft Staatsphilosophie der Aufklärung und Menschenrechtserklärung von 1789 mit der Bewertung aktueller Gefährdungen freiheitlich-demokratischer Werte."
+    },
+    {
+      "lb": "2.5",
+      "competence": "analysieren gesellschaftliche und politische Ursachen und den Verlauf der Französischen Revolution, um an diesem Beispiel die Multikausalität von Revolutionen zu erfassen.",
+      "lessons": [
+        "aufklaerung-franzoesische-revolution"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion analysiert Finanz-, Agrar-, Stände- und Legitimationskrise sowie den Verlauf bis zur Terreur als Beispiel für die Multikausalität von Revolutionen."
+    },
+    {
+      "lb": "2.5",
+      "competence": "nutzen ihre Kenntnisse über das napoleonische Zeitalter, um zu erkennen, welche Folgen die Weltpolitik auf Bayern hatte. Vor diesem Hintergrund beurteilen sie die Bedeutung der Reformen Montgelas’ für die Schaffung eines modernen bayerischen Staates.",
+      "lessons": [
+        "napoleon-und-montgelas-bayern"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion zeigt die Folgen von Napoleons Europapolitik auf das Alte Reich und Bayern (1803/1806) und beurteilt die Reformen Montgelas’ sowie die Verfassungen von 1808 und 1818."
+    },
+    {
+      "lb": "2.5",
+      "competence": "analysieren die kulturellen Errungenschaften des Zeitalters der Aufklärung und bewerten ihre Beiträge für das Entstehen moderner Gesellschaften.",
+      "lessons": [
+        "aufklaerung-franzoesische-revolution"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion untersucht Verlags-, Zeitschriftenwesen, Lesegesellschaften und Theater der Aufklärung als Grundlagen einer kritischen bürgerlichen Öffentlichkeit."
+    },
+    {
+      "lb": "2.6",
+      "competence": "vergleichen verschiedene Modelle der Herrschaftslegitimation des 19. Jahrhunderts hinsichtlich deren Akzeptanz in verschiedenen gesellschaftlichen Gruppen und beurteilen die Auswirkung der Legitimationsmodelle auf heutige politische Systeme in Europa.",
+      "lessons": [
+        "neunzehntes-jahrhundert-herrschaft"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion vergleicht Gottesgnadentum, konstitutionelle und parlamentarische Monarchie sowie Liberalismus, Demokratie und Nationalismus hinsichtlich ihrer Akzeptanz und Wirkung bis heute."
+    },
+    {
+      "lb": "2.6",
+      "competence": "untersuchen Einflussfaktoren auf den gesellschaftlichen Wandel im 19. Jahrhundert, um dessen Bedeutung und Auswirkung auf die heutige Gesellschaft einzuordnen.",
+      "lessons": [
+        "neunzehntes-jahrhundert-wandel-kultur"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion untersucht Industrialisierung, Soziale Frage, Bismarcks Sozialgesetze, Emanzipationsbewegungen und Sozialimperialismus und ordnet deren Folgen für heute ein."
+    },
+    {
+      "lb": "2.6",
+      "competence": "bewerten den Einfluss von Politik und Gesellschaft auf die kulturellen Entwicklungen des 19. Jahrhunderts und ordnen deren Auswirkungen auf heutige kulturelle Leistungen ein.",
+      "lessons": [
+        "neunzehntes-jahrhundert-wandel-kultur"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion bewertet Klassizismus (u. a. München), Romantik, Biedermeier und Historismus im politischen Kontext des 19. Jahrhunderts und ihr Fortwirken heute."
+    },
+    {
+      "lb": "2.7",
+      "competence": "untersuchen verschiedene Formen der Herrschaftslegitimation in Antike, Mittelalter und Neuzeit, um zu beurteilen, inwiefern deren historischer Kontext die jeweiligen Herrschaftskonzepte beeinflusst. Vor diesem Hintergrund bewerten sie heutige Legitimationsmodelle. (optional)",
+      "lessons": [
+        "laengsschnitt-herrschaft"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion vergleicht Herrschaftslegitimation von Polis und Prinzipat über mittelalterliches Gottesgnadentum und Aufklärung bis zu Artikel 20 GG."
+    },
+    {
+      "lb": "2.7",
+      "competence": "untersuchen das Spannungsfeld von Individuum und Gesellschaft in Antike, Mittelalter und Neuzeit, um zu beurteilen, inwiefern dessen historischer Kontext die jeweiligen Lebenswirklichkeiten beeinflusst. Vor diesem Hintergrund bewerten sie das heutige Verhältnis von Individuum und Gesellschaft. (optional)",
+      "lessons": [
+        "laengsschnitt-individuum-gesellschaft"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion untersucht Familie, Stellung der Frau, Kindheit und persönliche Freiheit durch die Epochen und bewertet heutige Individualität und Konformität."
+    },
+    {
+      "lb": "2.7",
+      "competence": "untersuchen kulturelle Leistungen in Antike, Mittelalter und Neuzeit, um zu beurteilen, inwiefern deren historischer Kontext die jeweiligen kulturellen Errungenschaften formt. Vor diesem Hintergrund bewerten sie die jeweiligen Auswirkungen auf heutige kulturelle Erscheinungen. (optional)",
+      "lessons": [
+        "laengsschnitt-kultur"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion analysiert Architektur, Literatur, Musik und Kunst im jeweiligen historischen Kontext von der Antike bis zur Kunstfreiheit nach Artikel 5 GG."
+    },
+    {
+      "lb": "3.1",
+      "competence": "erkennen, dass der Nahost-Konflikt als weltpolitischer Konflikt nur unter der Berücksichtigung historischer Entwicklungen, Entscheidungen und Interessen eingeordnet werden kann. Sie nutzen diese Erkenntnis, um zu heutigen komplexen politischen und gesellschaftlichen Problemen begründet Stellung zu nehmen.",
+      "lessons": [
+        "nahost-wurzeln-weichenstellungen",
+        "nahost-staatsgruendung-kriege"
+      ],
+      "status": "implemented",
+      "evidence": "Die beiden Lektionen erarbeiten Zionismus, Panarabismus, Sykes-Picot, Balfour-Deklaration, Mandatszeit, UN-Teilungsplan, Staatsgründung Israels und zentrale Kriege bis 1979 als Grundlage begründeter Stellungnahmen."
+    },
+    {
+      "lb": "3.1",
+      "competence": "ordnen Erscheinungen und Ereignisse reflektiert in den Gesamtzusammenhang der Geschichte des Nahost-Konflikts ein und erkennen unterschiedliche Perspektiven und Narrative, um kritisch und selbstbestimmt mit medial vermittelten Darstellungen umzugehen.",
+      "lessons": [
+        "nahost-narrative-lebensbedingungen",
+        "nahost-staatsgruendung-kriege"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektionen ordnen Ereignisse in den Gesamtzusammenhang ein und kontrastieren jüdisch-israelische („Unabhängigkeitskrieg“) und palästinensische („Nakba“) Narrative; der laufende Vergleich tagesaktueller Medienberichte ergänzt dies."
+    },
+    {
+      "lb": "3.1",
+      "competence": "nutzen ihre Kenntnisse über gegenwärtige Lebensbedingungen, Parteien und Gruppierungen im Nahen Osten, um sich in dem Konflikt zu orientieren.",
+      "lessons": [
+        "nahost-narrative-lebensbedingungen"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion stellt die politische Vielfalt Israels, die Spaltung zwischen Fatah/Autonomiebehörde und Hamas sowie die realen Lebensbedingungen beider Zivilbevölkerungen sachlich dar."
+    },
+    {
+      "lb": "3.1",
+      "competence": "diskutieren die internationale Dimension des Nahostkonflikts und erkennen die unterschiedlichen Interessen verschiedener Nationen und Gruppen. Sie beurteilen die Folgen des Konflikts für die internationale Politik.",
+      "lessons": [
+        "nahost-internationale-dimension"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektion vergleicht Interessen und Mittel von USA, EU/Deutschland, UN, arabischen Staaten und Iran sowie globale wirtschaftliche und gesellschaftliche Folgen; die kontroverse Diskussion im Kurs ergänzt die Schreibaufgaben."
+    },
+    {
+      "lb": "3.1",
+      "competence": "erörtern anhand konkreter Beispiele Chancen und Risiken im Friedensprozess, um gegenwärtige Positionen einschätzen zu können. Sie erkennen dabei die Radikalisierung als Gefahr für die Verständigung.",
+      "lessons": [
+        "nahost-friedensprozess-radikalisierung"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion erörtert Oslo-Abkommen, Camp David 2000, Siedlungsbau und die Eskalation seit dem 7. Oktober 2023 mit dem interaktiven Oslo-Kernfragen-Kompass und zeigt Radikalisierung als Gefahr für Verständigung."
+    },
+    {
+      "lb": "3.2",
+      "competence": "nutzen eine tiefgreifende Untersuchung des historischen Hintergrunds einer Weltregion, um einen eigenen reflektierten Standpunkt bezüglich aktueller Tendenzen und Entwicklungen dieser Region auszubilden.",
+      "lessons": [
+        "weltregionen-analysekompass",
+        "weltregion-nordamerika",
+        "weltregion-lateinamerika",
+        "weltregion-osteuropa",
+        "weltregion-arabische-welt",
+        "weltregion-afrika",
+        "weltregion-asien-pazifik"
+      ],
+      "status": "implemented",
+      "evidence": "Der Analysekompass und alle sechs Wahlregionen erschließen historische Hintergründe jeder Weltregion als Basis für eine reflektierte eigene Position."
+    },
+    {
+      "lb": "3.2",
+      "competence": "vergleichen vertieft die Blickwinkel von Staaten oder gesellschaftlichen Gruppen auf aktuelle Herausforderungen der Weltregion. Sie wägen die Perspektiven politischer und gesellschaftlicher Antworten auf diese Herausforderungen ab.",
+      "lessons": [
+        "weltregionen-analysekompass",
+        "weltregion-nordamerika",
+        "weltregion-lateinamerika",
+        "weltregion-osteuropa",
+        "weltregion-arabische-welt",
+        "weltregion-afrika",
+        "weltregion-asien-pazifik"
+      ],
+      "status": "supported",
+      "evidence": "Alle sechs Weltregionen vergleichen Perspektiven beteiligter Staaten und gesellschaftlicher Gruppen; vertiefende tagesaktuelle Recherchen und Debatten finden ergänzend im Unterricht statt."
+    },
+    {
+      "lb": "3.2",
+      "competence": "analysieren die Machtverhältnisse innerhalb einer Weltregion unter dem Gesichtspunkt der regionalen Machtverteilung und beurteilen die sich daraus ergebenden Folgen für die Gestaltungsmöglichkeiten einzelner Staaten oder Gruppen.",
+      "lessons": [
+        "weltregionen-analysekompass",
+        "weltregion-nordamerika",
+        "weltregion-lateinamerika",
+        "weltregion-osteuropa",
+        "weltregion-arabische-welt",
+        "weltregion-afrika",
+        "weltregion-asien-pazifik"
+      ],
+      "status": "implemented",
+      "evidence": "Jede Wahlregion analysiert regionale Machtverteilung (z. B. USA, Russland/EU/NATO, Golfstaaten/Iran, AfCFTA, China/USA/ASEAN) und deren Folgen für Gestaltungsspielräume."
+    },
+    {
+      "lb": "3.2",
+      "competence": "nutzen ihr Wissen über soziale und wirtschaftliche Entwicklungen einer Weltregion, um sich deren Folgen bewusst zu machen, sowohl für verschiedene Gruppen innerhalb der Weltregion als auch für die Staatengemeinschaft insgesamt.",
+      "lessons": [
+        "weltregionen-analysekompass",
+        "weltregion-nordamerika",
+        "weltregion-lateinamerika",
+        "weltregion-osteuropa",
+        "weltregion-arabische-welt",
+        "weltregion-afrika",
+        "weltregion-asien-pazifik"
+      ],
+      "status": "implemented",
+      "evidence": "Alle Weltregionen verknüpfen soziale und wirtschaftliche Entwicklungen (Demografie, Megacitys, Transformation, Energie, Rohstoffe, Tigerstaaten) mit Folgen nach innen und für die Staatengemeinschaft."
+    },
+    {
+      "lb": "3.2",
+      "competence": "vergleichen unter Einbeziehung des erworbenen Wissens zukünftige Chancen und Herausforderungen einer Weltregion und beziehen Stellung zu den möglichen Folgen für einzelne Staaten oder Gruppen der Region und der Welt insgesamt.",
+      "lessons": [
+        "weltregionen-analysekompass",
+        "weltregion-nordamerika",
+        "weltregion-lateinamerika",
+        "weltregion-osteuropa",
+        "weltregion-arabische-welt",
+        "weltregion-afrika",
+        "weltregion-asien-pazifik"
+      ],
+      "status": "supported",
+      "evidence": "Alle Weltregionen leiten auf Level 2 begründete Stellungnahmen zu zukünftigen Chancen und Risiken an; aktuelle Kennzahlen recherchieren die Lernenden eigenständig über die verlinkten Portale."
+    }
+  ]
+}

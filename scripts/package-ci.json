@@ -125,6 +125,7 @@
   "geschichte-realschule-8": {"appChecks": ["verify-release"], "cellChecks": ["validate-cell"]},
   "geschichte-realschule-9": {"cellChecks": ["validate-migration"]},
   "gpug-bos-12": {"appChecks": ["check-curriculum", "verify-release", "verify-browser"]},
+  "gpug-bos-13": {"appChecks": ["check-curriculum", "verify-release", "verify-browser"]},
   "gpg-mittelschule-5": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
   "gpg-mittelschule-8": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
   "gpg-mittelschule-9": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
