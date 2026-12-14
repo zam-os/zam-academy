@@ -5295,6 +5295,32 @@
         "IT-Projekt"
       ],
       "desc": "Informatik der 12. Klasse an der Fachoberschule nach beiden Fassungen des modularen Fachlehrplans: Profilfach W und Wahlpflichtfach IW, S, ABU, G, GH (Pflicht: relationale Datenbanken) sowie Wahlpflichtfach T (Pflicht: Grundlagen der Softwareentwicklung), dazu alle Wahlmodule. Anomalien, ER-Modell, Normalformen, SQL mit JOIN und GROUP BY, Formulare und Berichte, Urheberrecht und Verschlüsselung, Rechnerarchitektur und Netze, Histogramme, Struktogramm, Verzweigungen und Schleifen, Funktionen, Klassen und Vererbung, Barrierefreiheit, Wachstumsmodelle und Räuber-Beute-Simulation, UML, ERP-Buchungen und Stücklisten, Gantt-Diagramm und Scrum. 43 Lektionen (W 43, T 38) mit 43 Werkstätten, Aufgaben auf zwei Stufen und 129 ZAM-Karten. LehrplanPLUS Bayern."
+    },
+    {
+      "id": "informatik-bos-12",
+      "app": "informatik-bos-12",
+      "version": "0.0",
+      "title": "Informatik 12",
+      "fach": "informatik",
+      "grade": 12,
+      "school": "bos",
+      "zweige": "W, IW, S, ABU, GH · T",
+      "lessons": 32,
+      "cards": 96,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Relationale Datenbanken und SQL",
+        "Datenmanagement",
+        "Grundlagen der Softwareentwicklung",
+        "Gesellschaft und Technische Grundlagen",
+        "Netzwerke und Datenvisualisierung",
+        "Prozedurale und Objektorientierte Programmierung",
+        "IT-Ergonomie, Modellbildung und OOA",
+        "ERP-Systeme und IT-Projekt"
+      ],
+      "desc": "Informatik 12 an der bayerischen Berufsoberschule in beiden Ausprägungen (Profilfach W / IW, S, ABU, GH mit Pflichtbereich Datenbanken sowie vertiefendes Wahlpflichtfach T mit Pflichtbereich Softwareentwicklung) in 32 Lektionen über alle 16 Lernbereiche. Jede Lektion bietet ein dreiteiliges interaktives SVG-Schaubild, eine live aktualisierte SVG-Werkstatt, Schnellcheck und Aufgaben auf zwei Stufen; dazu 96 ZAM-Karten. LehrplanPLUS Bayern."
     }
   ]
 }
