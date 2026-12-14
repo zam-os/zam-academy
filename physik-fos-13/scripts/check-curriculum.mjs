@@ -3,18 +3,15 @@ import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 
 /**
- * Checks coverage.json against the byte-exact LehrplanPLUS snapshot in
+ * Checks coverage.json against the byte-exact LehrplanPLUS snapshots in
  * tests/fixtures: every competence row is found verbatim in the text of its
  * Fachlehrplan (formula images replaced by their alt text, whitespace
- * normalised), and the snapshot still has the SHA-256 the audit recorded.
+ * normalised), and both snapshots still have the SHA-256 the audit recorded.
  *
  *   node scripts/check-curriculum.mjs
  */
 const read = (path) => readFileSync(new URL(`../${path}`, import.meta.url));
 const coverage = JSON.parse(read("coverage.json"));
-const sources = {
-  T: read("tests/fixtures/curriculum-t.html"),
-};
 
 const entities = {
   nbsp: " ",
@@ -64,30 +61,29 @@ const stripHtml = (raw) =>
     ),
   );
 
-for (const [track, raw] of Object.entries(sources)) {
+let total = 0;
+for (const plan of ["alt", "neu"]) {
+  const source = coverage.curricula[plan];
+  const raw = read(source.file);
   const hash = createHash("sha256").update(raw).digest("hex");
   assert.equal(
     hash,
-    coverage.curriculum_sha256[track],
-    `snapshot of Fachlehrplan ${track} changed: ${hash}`,
+    source.sha256,
+    `snapshot of Fachlehrplan ${plan} changed: ${hash}`,
   );
-}
-
-let total = 0;
-for (const track of Object.keys(sources)) {
-  const text = stripHtml(sources[track]);
-  const rows = coverage.rows.filter((row) => row.track === track);
-  const missing = rows.filter(
-    (row) => !text.includes(normalise(row.competence)),
-  );
+  const text = stripHtml(raw);
+  const rows = coverage.rows.filter((row) => row.plan === plan);
+  const missing = rows.filter((row) => !text.includes(normalise(row.competence)));
   assert.deepEqual(
     missing.map((row) => row.competence),
     [],
-    `${missing.length} competence row(s) of ${track} are not verbatim in the snapshot`,
+    `${missing.length} competence row(s) of plan ${plan} are not verbatim in the snapshot`,
   );
+  const areas = coverage.areas.filter((area) => area.plan === plan);
+  assert.ok(areas.length === 4, `plan ${plan} must have four areas`);
   total += rows.length;
-  console.log(`${track}: ${rows.length} rows, 0 not found in the snapshot`);
+  console.log(`${plan}: ${rows.length} rows, 0 not found in the snapshot`);
 }
 console.log(
-  `${total} verbatim competence rows in total; snapshot SHA-256 matches coverage.json.`,
+  `${total} verbatim competence rows in total; both snapshot SHA-256 hashes match coverage.json.`,
 );

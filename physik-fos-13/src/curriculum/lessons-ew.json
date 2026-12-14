@@ -22,6 +22,7 @@
       "U_C + U_L = 0 → d²Q/dt² + Q/(LC) = 0"
     ],
     "sourceIds": [
+      "lp-ew-alt",
       "lp-ew",
       "wiki-schwingkreis"
     ],
@@ -115,6 +116,7 @@
       "E_ges = E_el + E_mag = konstant"
     ],
     "sourceIds": [
+      "lp-ew-alt",
       "lp-ew",
       "wiki-schwingkreis"
     ],
@@ -161,7 +163,7 @@
           "Bei 90° hat die Spannung gerade einen Nulldurchgang.",
           "Aus E = CÛ²/2 und E = LÎ²/2 kannst du Û und Î bestimmen."
         ],
-        "model": "Bei 90° zeigt das Modell E_el = 0 und E_mag = 10 mJ, zusammen also 10 mJ. Aus 10 mJ = CÛ²/2 folgt Û = √(2E/C) = √(0,02/2,0 · 10⁻⁶) V = 100 V. Ebenso ist Î = √(2E/L) = √(0,02/0,20) A = 0,316 A.",
+        "model": "Bei 90° zeigt das Modell E_el = 0 und E_mag = 10 mJ, zusammen also 10 mJ. Aus 10 mJ = CÛ²/2 folgt Û = √(2E/C) = √(0,02/(2,0 · 10⁻⁶)) V = 100 V. Ebenso ist Î = √(2E/L) = √(0,02/0,20) A = 0,316 A.",
         "criteria": [
           "Bei 90° elektrische Energie null, magnetische maximal",
           "Summe bleibt 10 mJ",
@@ -207,6 +209,7 @@
       "idealer Kreis: keine Dämpfung, konstante Amplitude"
     ],
     "sourceIds": [
+      "lp-ew-alt",
       "lp-ew",
       "wiki-schwingkreis"
     ],
@@ -285,7 +288,7 @@
     "period": "Ph13 LB 2 (T) · Elektromagnetische Schwingungen und Wellen",
     "intro": "Übertrage die Vorgänge im geschlossenen Schwingkreis auf einen geraden Stabdipol.",
     "paragraphs": [
-      "Öffnet man die Platten eines Kondensators immer weiter zu einem geraden Stab, entsteht ein offener Schwingkreis. Bei einer Länge von einer halben Wellenlänge heißt er λ/2-Dipol. Die Ladungen schwingen zwischen den beiden Enden hin und her. Die Amplituden der stehenden Welle auf dem Stab verteilen sich räumlich: Die Spannungsamplitude ist an den Enden maximal und in der Mitte null, die Stromamplitude ist an den Enden null und in der Mitte maximal.",
+      "Öffnet man die Platten eines Kondensators immer weiter zu einem geraden Stab, entsteht ein offener Schwingkreis. Bei einer Länge von einer halben Wellenlänge heißt er λ/2-Dipol (auch Hertz’scher Dipol). Die Ladungen schwingen zwischen den beiden Enden hin und her. Die Amplituden der stehenden Welle auf dem Stab verteilen sich räumlich: Die Spannungsamplitude ist an den Enden maximal und in der Mitte null, die Stromamplitude ist an den Enden null und in der Mitte maximal.",
       "Zeitlich sind Strom und Spannung um eine Viertelperiode phasenverschoben. In dem Moment, in dem die Spannung an den Enden maximal ist und die Ladungsansammlungen am größten sind, ist der Strom im ganzen Stab null. Eine Viertelperiode später ist die Spannung überall null, und der Strom erreicht in der Mitte seine maximale Amplitude. Die räumliche Verteilung entspricht einer stehenden Welle auf dem Stab.",
       "Weil die Ladungen ständig beschleunigt werden, löst sich ein Teil der Felder vom Dipol und breitet sich als elektromagnetische Welle aus. Im Nahbereich laufen elektrische Feldlinien von einem Ende zum anderen und krümmen sich nach außen; um den Stab bilden sich geschlossene magnetische Feldlinien. Im Fernbereich sind E und B senkrecht zueinander und senkrecht zur Ausbreitungsrichtung.",
       "Beispiel. Ein Dipol für 100 MHz hat die Wellenlänge λ = c/f = (3,0 · 10⁸ m/s)/(1,0 · 10⁸ Hz) = 3,0 m. Seine Gesamtlänge beträgt ℓ = λ/2 = 1,5 m. Genau in dem Moment, in dem die Spannung an den Enden maximal ist, fließt im ganzen Stab kein Strom."
@@ -298,6 +301,7 @@
       "Spannungsbauch an den Enden, Spannungsknoten in der Mitte"
     ],
     "sourceIds": [
+      "lp-ew-alt",
       "lp-ew",
       "wiki-dipolantenne"
     ],
@@ -389,6 +393,7 @@
       "Fernfeld: E ⊥ B ⊥ Ausbreitungsrichtung, E = cB"
     ],
     "sourceIds": [
+      "lp-ew-alt",
       "lp-ew",
       "wiki-dipolantenne"
     ],
@@ -470,7 +475,7 @@
     "paragraphs": [
       "Zwei Dipole, die von derselben Quelle mit fester Frequenz und fester Phasenbeziehung angeregt werden, senden kohärente Wellen aus. An einem weit entfernten Empfänger überlagern sich beide Wellen. Entscheidend ist der Gangunterschied Δs = |s₂ − s₁| der beiden Wege. Er erzeugt eine Phasendifferenz Δφ = 2π · Δs/λ.",
       "Beträgt der Gangunterschied ein ganzzahliges Vielfaches der Wellenlänge, verstärken sich die Wellen: Δs = kλ mit k = 0, 1, 2, … (Maximum). Bei einem ungeraden Vielfachen der halben Wellenlänge löschen sie sich aus: Δs = (k + ½)λ (Minimum). Liegen zwei gleichphasige Sender im Abstand d nebeneinander und beobachtet man unter dem Winkel θ gegenüber der Senkrechten, so gilt für weit entfernte Punkte Δs = d sinθ. Daraus folgen die Maxima bei d sinθ = kλ und die Minima bei d sinθ = (k + ½)λ.",
-      "Im Experiment mit Mikrowellen oder Dipolstrahlung misst man die Feldstärke in Abhängigkeit vom Ort oder Winkel. Aus dem Abstand zweier benachbarter Maxima und dem bekannten Senderabstand lässt sich die Wellenlänge bestimmen. Für einen Schirm im Abstand L und kleine Winkel gilt sinθ ≈ y/L; die Maxima liegen dann bei y_k = kλL/d, und der Abstand benachbarter Maxima ist Δy = λL/d.",
+      "Reflektiert man eine Welle an einer Metallwand, überlagert sich die einlaufende mit der reflektierten Welle; bei passender Geometrie entsteht eine stehende Welle mit Knoten und Bäuchen. Im Experiment mit Mikrowellen oder Dipolstrahlung misst man die Feldstärke in Abhängigkeit vom Ort oder Winkel. Aus dem Abstand zweier benachbarter Maxima und dem bekannten Senderabstand lässt sich die Wellenlänge bestimmen. Für einen Schirm im Abstand L und kleine Winkel gilt sinθ ≈ y/L; die Maxima liegen dann bei y_k = kλL/d, und der Abstand benachbarter Maxima ist Δy = λL/d.",
       "Beispiel. Zwei Dipole haben den Abstand d = 20 cm und strahlen mit λ = 4,0 cm. Für das Maximum 1. Ordnung gilt sinθ = λ/d = 0,20, also θ ≈ 11,5°. Das erste Minimum liegt bei sinθ = 0,5 · λ/d = 0,10, also bei θ ≈ 5,7°. Auf einem Schirm in 2,0 m Entfernung liegen die Maxima näherungsweise 40 cm auseinander."
     ],
     "takeaway": "Gleichphasige Quellen liefern Maxima bei Δs = kλ und Minima bei Δs = (k + ½)λ; beim Doppelspalt ist Δs = d sinθ.",
@@ -482,6 +487,7 @@
       "λ = d Δy/L (Δy Abstand benachbarter Maxima)"
     ],
     "sourceIds": [
+      "lp-ew-alt",
       "lp-ew",
       "wiki-doppelspalt"
     ],
@@ -561,7 +567,7 @@
     "period": "Ph13 LB 2 (T) · Elektromagnetische Schwingungen und Wellen",
     "intro": "Vergleiche Beugung, Interferenz, Brechung und Polarisation von Dipolstrahlung und Licht.",
     "paragraphs": [
-      "Dipolstrahlung zeigt Beugung an Hindernissen, Interferenz bei zwei Quellen, Brechung beim Übergang in ein anderes Medium und Polarisation. Genau dieselben Erscheinungen beobachtet man mit Licht: Licht wird an einem engen Einzelspalt gebeugt – je schmaler der Spalt im Vergleich zur Wellenlänge, desto stärker weicht es in den Schattenbereich aus, und es entsteht ein breites Zentralmaximum –, bildet hinter einem Doppelspalt oder Gitter Interferenzstreifen, wird an einer Grenzfläche gebrochen und lässt sich durch Polarisationsfilter auslöschen. Diese Übereinstimmung zeigt, dass Licht eine elektromagnetische Welle ist.",
+      "Dipolstrahlung zeigt Beugung an Hindernissen, Interferenz bei zwei Quellen, Brechung und Reflexion beim Übergang beziehungsweise an Grenzflächen sowie Polarisation. Genau dieselben Erscheinungen beobachtet man mit Licht: Licht wird an einem engen Einzelspalt gebeugt – je schmaler der Spalt im Vergleich zur Wellenlänge, desto stärker weicht es in den Schattenbereich aus, und es entsteht ein breites Zentralmaximum –, bildet hinter einem Doppelspalt oder Gitter Interferenzstreifen, wird an einer Grenzfläche gebrochen und lässt sich durch Polarisationsfilter auslöschen. Diese Übereinstimmung zeigt, dass Licht eine elektromagnetische Welle ist.",
       "Elektromagnetische Wellen sind Transversalwellen: Das elektrische Feld und das magnetische Feld stehen senkrecht aufeinander und senkrecht zur Ausbreitungsrichtung. Nur Transversalwellen lassen sich polarisieren. Bei unpolarisiertem Licht schwingt das elektrische Feld in allen Querrichtungen; ein Polarisationsfilter lässt nur eine Schwingungsrichtung durch. Ein zweiter, um 90° gedrehter Filter sperrt das Licht dann vollständig.",
       "Im Vakuum breitet sich Licht mit der Lichtgeschwindigkeit c = 3,0 · 10⁸ m/s aus. In einem Medium mit Brechungsindex n ist die Ausbreitungsgeschwindigkeit v = c/n kleiner. Beim schrägen Übergang zwischen zwei Medien ändert sich die Richtung, weil die Wellenfronten auf einer Seite schneller laufen als auf der anderen. Die Frequenz bleibt beim Übergang erhalten; mit v = λf ändert sich deshalb die Wellenlänge im Medium.",
       "Beispiel. Grünes Licht hat die Wellenlänge λ = 550 nm. Seine Frequenz beträgt f = c/λ = (3,0 · 10⁸)/(550 · 10⁻⁹) Hz ≈ 5,5 · 10¹⁴ Hz. In Glas mit n = 1,5 ist die Geschwindigkeit v = 2,0 · 10⁸ m/s; die Wellenlänge verkürzt sich dort auf etwa 367 nm."
@@ -574,6 +580,7 @@
       "Polarisation ist nur bei Transversalwellen möglich"
     ],
     "sourceIds": [
+      "lp-ew-alt",
       "lp-ew",
       "wiki-doppelspalt",
       "wiki-gitter"
@@ -667,6 +674,7 @@
       "d = 1/(Linien pro Länge)"
     ],
     "sourceIds": [
+      "lp-ew-alt",
       "lp-ew",
       "wiki-gitter",
       "wiki-doppelspalt"
@@ -761,6 +769,7 @@
       "Absorptionslinien: fehlende Wellenlängen im kontinuierlichen Spektrum"
     ],
     "sourceIds": [
+      "lp-ew-alt",
       "lp-ew",
       "wiki-gitter"
     ],
@@ -830,5 +839,408 @@
     },
     "model": "ew-spektren",
     "calculation": "ew-spektren"
+  },
+  {
+    "id": "ew-rueckkopplung",
+    "stages": {
+      "T": "ew"
+    },
+    "plans": [
+      "alt"
+    ],
+    "title": "Rückkopplung und ungedämpfte Schwingungen",
+    "period": "Ph13 LB 2 (T) · Elektromagnetische Schwingungen und Wellen",
+    "intro": "Erkläre, wie eine Rückkopplung dem Schwingkreis Energie zuführt und die Schwingung aufrechterhält.",
+    "paragraphs": [
+      "Ein realer Schwingkreis verliert bei jeder Periode Energie durch den Widerstand und durch Abstrahlung; seine Schwingung ist gedämpft. Für eine dauerhaft ungedämpfte Schwingung muss ein Verstärker dem Kreis phasenrichtig Energie zuführen. Dazu koppelt man einen Teil der Ausgangsspannung auf den Eingang zurück (Rückkopplung). Damit die Schwingung nicht abklingt, muss die rückgekoppelte Spannung die Schwingung unterstützen (positive Rückkopplung, Phasenbedingung) und die Verstärkung die Verluste mindestens ausgleichen (Amplitudenbedingung).",
+      "Eine historische Umsetzung ist die Rückkopplungsschaltung nach der Idee von Alexander Meißner: Ein Schwingkreis aus Spule und Kondensator bestimmt über die Thomson-Gleichung die Frequenz, eine Verstärkerröhre oder ein Transistor verstärkt das Signal, und eine induktive Kopplung führt einen passend gerichteten Teil der Ausgangsschwingung in den Schwingkreis zurück. Sobald die Verstärkung die Verluste übersteigt, wächst die Amplitude, bis die Verstärkerstufe begrenzt; dann stellt sich eine stabile, ungedämpfte Schwingung ein.",
+      "Für die Planung eines Schwingkreises auf eine gewünschte Frequenz f wählt man L und C mit f = 1/(2π√(LC)), also C = 1/(4π²f²L) oder L = 1/(4π²f²C). Die Rückkopplung verändert die Frequenz nur wenig, solange die Kopplung schwach bleibt. Anwendungen sind Sender und Empfänger, Taktgeber, Signalgeneratoren und drahtlose Übertragungsstrecken. In der Nähe der Schwingfrequenz muss die Phase der Rückkopplung besonders sorgfältig eingestellt werden, weil sonst die Schwingung gedämpft oder in einer anderen Frequenz angeregt wird.",
+      "Beispiel. Ein Schwingkreis mit L = 0,10 H und C = 1,0 µF schwingt mit etwa 503 Hz. Ohne Rückkopplung fällt die Amplitude innerhalb weniger Perioden deutlich ab. Mit einer phasenrichtigen Rückkopplung, die die Verluste ausgleicht, bleibt die Amplitude dagegen konstant; die Frequenz wird weiterhin durch L und C bestimmt."
+    ],
+    "takeaway": "Eine Rückkopplung führt dem Schwingkreis phasenrichtig Energie zu; bei ausreichender Verstärkung entsteht eine ungedämpfte Schwingung mit der Frequenz des LC-Kreises.",
+    "formulas": [
+      "f = 1/(2π√(LC)) (Thomson-Gleichung)",
+      "Phasenbedingung: Rückkopplung in Phase (positive Rückkopplung)",
+      "Amplitudenbedingung: zugeführte Energie ≥ Verluste je Periode",
+      "L = 1/(4π²f²C) beziehungsweise C = 1/(4π²f²L)"
+    ],
+    "sourceIds": [
+      "lp-ew-alt",
+      "wiki-rueckkopplung",
+      "wiki-meissner",
+      "wiki-schwingkreis"
+    ],
+    "quiz": {
+      "question": "Warum braucht ein realer Schwingkreis für eine dauerhafte ungedämpfte Schwingung eine Rückkopplung?",
+      "answer": "Weil die Rückkopplung die Verluste durch Widerstand und Abstrahlung phasenrichtig ausgleicht.",
+      "wrong": [
+        "Weil die Rückkopplung die Kapazität ständig vergrößert.",
+        "Weil ohne Rückkopplung die Thomson-Gleichung ihre Gültigkeit verliert."
+      ],
+      "explanation": "Ohne Energiezufuhr wird die Amplitude durch die Verluste kleiner. Die Rückkopplung liefert die fehlende Energie in der richtigen Phase."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Verstärkt oder dämpft die Rückkopplung?",
+      "instruction": "Beurteile, wie die rückgekoppelte Spannung auf die Schwingung wirkt.",
+      "categories": [
+        "Unterstützt die Schwingung (in Phase)",
+        "Dämpft die Schwingung (Gegenphase)"
+      ],
+      "entries": [
+        {
+          "text": "Die rückgekoppelte Spannung unterstützt den Strom in der Spule.",
+          "target": 0,
+          "feedback": "In Phase zugeführt Energie erhöht die Schwingungsenergie."
+        },
+        {
+          "text": "Die rückgekoppelte Spannung wirkt der momentanen Schwingung entgegen.",
+          "target": 1,
+          "feedback": "Gegenphasige Rückkopplung entzieht dem Kreis Energie und verstärkt die Dämpfung."
+        },
+        {
+          "text": "Der Verstärker gibt gerade so viel Energie ab, wie der Kreis in einer Periode verliert.",
+          "target": 0,
+          "feedback": "Dann bleibt die Amplitude bei ausreichender Verstärkung konstant."
+        },
+        {
+          "text": "Die Rückkopplung dreht die Phase um 180° gegenüber der unterstützenden Richtung.",
+          "target": 1,
+          "feedback": "Das ist negative Rückkopplung; sie bremst die Schwingung."
+        }
+      ],
+      "conclusion": "Positive Rückkopplung in Phase mit ausreichender Verstärkung erzeugt eine ungedämpfte Schwingung; Gegenphase dämpft sie."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche im Modell die Kurven für Gegenphase und für ausreichende Rückkopplung in Phase. Lies die Amplitude nach fünf Perioden ab und erkläre, wie die Phasenlage die Schwingung beeinflusst.",
+        "hints": [
+          "Achte auf die Einhüllende der Schwingung.",
+          "In Phase mit ausreichender Verstärkung bleibt die Amplitude konstant."
+        ],
+        "model": "Bei Gegenphase sinkt die Amplitude nach fünf Perioden auf etwa 29 % des Startwerts; die Rückkopplung wirkt wie eine zusätzliche Dämpfung. Bei ausreichender Rückkopplung in Phase bleibt die Amplitude bei 100 %, weil der Verstärker die Verluste jeder Periode genau ausgleicht. Die Phasenlage entscheidet, ob Energie zugeführt oder entzogen wird.",
+        "criteria": [
+          "Beide Kurven verglichen und Amplituden abgelesen",
+          "Phasenlage mit Energiezufuhr oder Energieentzug erklärt",
+          "Amplitudenbedingung genannt"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Sender soll mit einem LC-Schwingkreis bei f = 1,0 MHz arbeiten. Die Spule hat L = 100 µH. Berechne die nötige Kapazität und erläutere, warum die Rückkopplung die Frequenz nur wenig verändern darf.",
+        "hints": [
+          "Forme f = 1/(2π√(LC)) nach C um.",
+          "Rechne L in H und die Frequenz in Hz um."
+        ],
+        "model": "Aus C = 1/(4π²f²L) folgt mit f = 1,0 · 10⁶ Hz und L = 1,0 · 10⁻⁴ H eine Kapazität von etwa 2,5 · 10⁻¹⁰ F = 253 pF. Eine zu starke Rückkopplung verschiebt die wirksame Resonanzfrequenz und kann unerwünschte Nebenschwingungen anregen; deshalb koppelt man nur schwach zurück und stellt die Phase sauber ein.",
+        "criteria": [
+          "C ≈ 253 pF berechnet",
+          "Thomson-Gleichung umgestellt",
+          "Bedeutung schwacher Kopplung für stabile Frequenz erklärt"
+        ]
+      }
+    },
+    "model": "ew-rueckkopplung"
+  },
+  {
+    "id": "ew-gekoppelt",
+    "stages": {
+      "T": "ew"
+    },
+    "plans": [
+      "alt"
+    ],
+    "title": "Induktiv gekoppelte Schwingkreise und drahtlose Energieübertragung",
+    "period": "Ph13 LB 2 (T) · Elektromagnetische Schwingungen und Wellen",
+    "intro": "Messe, wie Erregerfrequenz, Resonatorspannung und Phasenverschiebung bei zwei gekoppelten Schwingkreisen zusammenhängen.",
+    "paragraphs": [
+      "Zwei Schwingkreise heißen induktiv gekoppelt, wenn das magnetische Wechselfeld der einen Spule einen Teil der anderen Spule durchsetzt (Gegeninduktion). Schließt man einen Erregerkreis an eine Wechselspannungsquelle mit veränderlicher Frequenz, entsteht im Resonatorkreis eine Wechselspannung. Die Stärke der Übertragung hängt von der Erregerfrequenz, der Eigenfrequenz des Resonators und der Kopplung ab.",
+      "Die Resonatorspannung erreicht ihr Maximum, wenn die Erregerfrequenz mit der Eigenfrequenz des Resonatorkreises übereinstimmt: f_Erreger = f_Resonator = 1/(2π√(L₂C₂)). Dann ist der Resonator in Resonanz, und die Energieübertragung zwischen den Spulen ist besonders effizient. Neben der Amplitude lässt sich die Phasenverschiebung zwischen Erreger- und Resonatorspannung messen. Im Resonanzfall beträgt sie im Modell 90°; oberhalb und unterhalb der Resonanzfrequenz weicht sie davon ab.",
+      "Für eine optimale drahtlose Energieübertragung stimmt man beide Kreise auf dieselbe Frequenz ab und hält die Kopplung so, dass die Verluste klein bleiben. Eine Verstimmung lässt die Resonatorspannung stark sinken und die übertragene Leistung einbrechen. Man nutzt dieses Prinzip bei Resonanztransformatoren, induktiven Ladesystemen und RFID-Systemen. Die Energie wird dabei über das magnetische Nahfeld übertragen und nicht als elektromagnetische Welle abgestrahlt.",
+      "Beispiel. Zwei gleiche Schwingkreise mit L = 100 µH und C = 100 pF haben die Eigenfrequenz f₀ = 1/(2π√(1,0 · 10⁻¹⁴)) Hz ≈ 1,59 MHz. Bei einer Erregerfrequenz von 1,59 MHz zeigt der Resonator die maximale Spannung und 90° Phasenverschiebung; bei deutlicher Verstimmung, etwa 2,0 MHz, sinkt die Resonatorspannung stark ab."
+    ],
+    "takeaway": "Zwei induktiv gekoppelte Schwingkreise übertragen Energie besonders effizient, wenn Erregerfrequenz und Resonanzfrequenz übereinstimmen; dann ist die Resonatorspannung maximal.",
+    "formulas": [
+      "f₀ = 1/(2π√(LC))",
+      "Resonanzbedingung: f_Erreger = f_Resonator",
+      "Kopplung über gemeinsamen magnetischen Fluss (Gegeninduktion)",
+      "im Resonanzfall: maximale Energieübertragung und 90° Phasenverschiebung zwischen Erreger- und Resonatorschwingung (Modell)"
+    ],
+    "sourceIds": [
+      "lp-ew-alt",
+      "wiki-schwingkreis",
+      "wiki-gegeninduktion",
+      "wiki-resonanztransformator"
+    ],
+    "quiz": {
+      "question": "Bei welcher Erregerfrequenz wird zwischen zwei identischen, induktiv gekoppelten Schwingkreisen die größte Leistung übertragen?",
+      "answer": "Bei der gemeinsamen Eigenfrequenz der beiden Schwingkreise.",
+      "wrong": [
+        "Bei der doppelten Eigenfrequenz.",
+        "Bei möglichst niedriger Frequenz nahe null."
+      ],
+      "explanation": "Im Resonanzfall sind Erreger- und Resonatorfrequenz gleich; die Resonatorspannung wird maximal und die Übertragung optimal."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Nahe Resonanz oder stark verstimmt?",
+      "instruction": "Ordne die Beobachtungen der passenden Betriebsart zu.",
+      "categories": [
+        "Nahe Resonanz",
+        "Stark verstimmt"
+      ],
+      "entries": [
+        {
+          "text": "Die Resonatorspannung hat ihr Maximum.",
+          "target": 0,
+          "feedback": "Das Maximum der Resonanzkurve liegt bei der Eigenfrequenz des Resonators."
+        },
+        {
+          "text": "Die Phasenverschiebung weicht deutlich vom Resonanzwert ab.",
+          "target": 1,
+          "feedback": "Mit der Verstimmung ändert sich die Phase ebenfalls deutlich."
+        },
+        {
+          "text": "Erregerfrequenz und Eigenfrequenz des Resonators stimmen überein.",
+          "target": 0,
+          "feedback": "Dann ist der Resonator resonant angeregt."
+        },
+        {
+          "text": "Die übertragene Leistung bricht stark ein.",
+          "target": 1,
+          "feedback": "Außerhalb der Resonanz bleibt nur wenig Energie im Resonator."
+        }
+      ],
+      "conclusion": "Maximale drahtlose Energieübertragung erfordert abgestimmte Schwingkreise und eine Erregerfrequenz nahe der Resonanzfrequenz."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell die Erregerfrequenz auf 50 kHz, 100 kHz und 150 kHz. Lies jeweils die relative Resonatorspannung und die Phasenverschiebung ab und beschreibe den Verlauf um die Resonanz.",
+        "hints": [
+          "Die Resonanzfrequenz des Modells liegt bei 100 kHz.",
+          "Achte auf das Maximum der Resonatorspannung und den Wert 90° bei Resonanz."
+        ],
+        "model": "Bei 100 kHz ist die relative Resonatorspannung 1,0 und die Phasenverschiebung 90°. Bei 50 kHz und 150 kHz sinkt die Spannung deutlich ab, und die Phase weicht nach unten beziehungsweise oben von 90° ab. Die Kurve zeigt ein ausgeprägtes Maximum bei der Resonanzfrequenz.",
+        "criteria": [
+          "Werte bei 50, 100 und 150 kHz abgelesen",
+          "Maximum und Phasenwert bei Resonanz beschrieben",
+          "Verstimmung mit sinkender Übertragung verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Resonator hat L = 100 µH und C = 100 pF. Berechne seine Eigenfrequenz. Erkläre, wie du mit einer Messreihe aus Resonatorspannung und Phasenverschiebung die optimale Frequenz für die drahtlose Energieübertragung bestimmst.",
+        "hints": [
+          "Setze L und C in die Thomson-Gleichung ein.",
+          "Suche in der Messreihe das Maximum der Spannung und prüfe die Phase."
+        ],
+        "model": "Mit L = 1,0 · 10⁻⁴ H und C = 1,0 · 10⁻¹⁰ F ist f₀ = 1/(2π√(1,0 · 10⁻¹⁴)) Hz ≈ 1,59 MHz. In der Messreihe trägt man die Resonatorspannung gegen die Erregerfrequenz auf; das Maximum markiert die Resonanz. Dort prüft man zusätzlich die Phasenverschiebung (im Modell 90°) und wählt diese Frequenz für die Energieübertragung.",
+        "criteria": [
+          "f₀ ≈ 1,59 MHz berechnet",
+          "Auswertung der Resonanzkurve beschrieben",
+          "Phasenverschiebung zur Kontrolle einbezogen"
+        ]
+      }
+    },
+    "model": "ew-gekoppelt"
+  },
+  {
+    "id": "ew-strahlung",
+    "stages": {
+      "T": "ew"
+    },
+    "plans": [
+      "alt"
+    ],
+    "title": "Nichtionisierende Strahlung: Risiken und Schutzmaßnahmen",
+    "period": "Ph13 LB 2 (T) · Elektromagnetische Schwingungen und Wellen",
+    "intro": "Bewerte Risiken und Schutzmaßnahmen bei Radio-, Mikrowellen- und sichtbarem Licht.",
+    "paragraphs": [
+      "Elektromagnetische Strahlung im Radio-, Mikrowellen-, Infrarot- und sichtbaren Bereich heißt nichtionisierend, weil die Energie eines einzelnen Photons nicht ausreicht, um Elektronen aus Atomen oder Molekülen herauszulösen. Die Photonenenergie E = hf ist bei 2,4 GHz mit etwa 10 µeV millionenfach kleiner als typische Ionisierungsenergien von einigen Elektronvolt. Wirkungen entstehen vor allem durch Erwärmung und bei gebündeltem Licht durch Schädigung der Netzhaut.",
+      "Die Intensität einer Quelle nimmt mit dem Abstand ab. Bei einer kugelförmig strahlenden Quelle gilt I = P/(4πr²); verdoppelt sich der Abstand, sinkt die Intensität auf ein Viertel. Bei Mobilfunk und WLAN sind Sendeleistungen und Grenzwerte so festgelegt, dass die Erwärmung des Gewebes begrenzt bleibt. Bei Mikrowellenherden hält das Gehäuse die Strahlung zurück. Bei Lasern kann dagegen schon eine kleine Leistung im fokussierten Strahl die Netzhaut schädigen; deshalb gibt es Laserklassen und Schutzbrillen.",
+      "Risiken lassen sich nicht mit einem einfachen „gut“ oder „schlecht“ bewerten. Man vergleicht die Exposition (Frequenz, Leistung, Dauer, Abstand), die bekannten Wirkungen und die Unsicherheiten mit dem Nutzen der Technik. Schutzmaßnahmen setzen zuerst an der Quelle an (Leistung begrenzen, abschirmen), dann an der Umgebung (Abstand, Abschirmung) und beim Menschen (kurze Aufenthaltsdauer, Schutzbrille, nicht in den Strahl blicken).",
+      "Beispiel. Eine 1-W-Quelle strahlt im Abstand von 0,50 m mit I = 1 W/(4π · (0,50 m)²) ≈ 0,32 W/m². Bei 2,0 m Abstand sind es nur noch etwa 0,020 W/m². Die Photonenenergie von 2,4 GHz bleibt mit rund 10 µeV unverändert winzig; der Schutz vor Erwärmung beruht hier auf Leistungsbegrenzung und Abstand."
+    ],
+    "takeaway": "Nichtionisierende Strahlung ionisiert keine Atome; ihre Risiken entstehen vor allem durch Erwärmung und bei gebündeltem Licht durch Netzhautschäden, die sich durch Leistungsbegrenzung, Abstand und Schutzmaßnahmen verringern lassen.",
+    "formulas": [
+      "E_Ph = h f (Photonenenergie)",
+      "Ionisierend wird Strahlung erst, wenn E_Ph für das Herauslösen von Elektronen ausreicht",
+      "I = P/(4πr²) (Intensität einer kugelförmig strahlenden Quelle)",
+      "Schutz: Leistung begrenzen, abschirmen, Abstand halten, Aufenthaltsdauer verkürzen, Laserschutzbrille"
+    ],
+    "sourceIds": [
+      "lp-ew-alt",
+      "wiki-nichtionisierend",
+      "wiki-dipolantenne"
+    ],
+    "quiz": {
+      "question": "Warum kann Mikrowellenstrahlung Gewebe erwärmen, aber keine Atome ionisieren?",
+      "answer": "Ihre Photonenenergie ist viel zu klein für Ionisation, wird aber von Molekülen als Schwingungs- und Wärmeenergie aufgenommen.",
+      "wrong": [
+        "Weil Mikrowellen keine elektromagnetische Strahlung sind.",
+        "Weil nur Röntgenstrahlung Energie transportiert."
+      ],
+      "explanation": "Die Energiemenge hängt von der Frequenz ab. Bei Mikrowellen reicht h f nicht für Ionisation, aber die Felder regen molekulare Bewegungen an."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Risiko oder Schutzmaßnahme?",
+      "instruction": "Ordne die Aussagen der passenden Kategorie zu.",
+      "categories": [
+        "Risiko oder hohe Exposition",
+        "Schutzmaßnahme"
+      ],
+      "entries": [
+        {
+          "text": "Direkt in einen Laserstrahl blicken.",
+          "target": 0,
+          "feedback": "Der fokussierte Strahl kann die Netzhaut schädigen."
+        },
+        {
+          "text": "Laser der passenden Schutzklasse verwenden und eine Schutzbrille tragen.",
+          "target": 1,
+          "feedback": "Leistungsbegrenzung und Augenschutz verringern das Risiko."
+        },
+        {
+          "text": "Ein Sender mit hoher Leistung arbeitet lange dicht am Körper.",
+          "target": 0,
+          "feedback": "Hohe Intensität und lange Dauer erhöhen die aufgenommene Energie."
+        },
+        {
+          "text": "Abstand vergrößern, Sendeleistung begrenzen und Abschirmung verwenden.",
+          "target": 1,
+          "feedback": "Diese Maßnahmen senken die Intensität am Aufenthaltsort."
+        }
+      ],
+      "conclusion": "Das Risiko hängt von Frequenz, Leistung, Dauer und Abstand ab; wirksamer Schutz beginnt bei der Quelle und beim Abstand."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell den Abstand auf 0,20 m, 0,50 m und 2,0 m. Lies jeweils die Intensität ab und prüfe das Abstandsgesetz. Erkläre, warum die Photonenenergie bei 2,4 GHz keine Ionisation bewirkt.",
+        "hints": [
+          "Die Intensität sinkt mit 1/r².",
+          "Rechne die Photonenenergie in eV um und vergleiche sie mit einigen eV."
+        ],
+        "model": "Bei 0,20 m zeigt das Modell rund 2,0 W/m², bei 0,50 m etwa 0,32 W/m² und bei 2,0 m etwa 0,020 W/m²; bei vierfachem Abstand sinkt die Intensität auf ein Sechzehntel. Die Photonenenergie bei 2,4 GHz beträgt nur etwa 10 µeV und liegt damit weit unter der Ionisierungsenergie von einigen eV. Deshalb steht bei Mikrowellen die Erwärmung im Vordergrund.",
+        "criteria": [
+          "Intensitäten abgelesen und als 1/r² geprüft",
+          "Photonenenergie von etwa 10 µeV genannt",
+          "Vergleich mit Ionisierungsenergie und Folgerung für Risiko"
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile für einen Laserpointer im Unterricht und für ein WLAN-Gerät zu Hause je ein Risiko und eine Schutzmaßnahme. Nenne die Kriterien, nach denen du die Risiken vergleichst.",
+        "hints": [
+          "Vergleiche Wellenlänge, Leistung, Bündelung und Aufenthaltsdauer.",
+          "Ein Laserstrahl ist stark gebündelt, WLAN-Strahlung wird schwach und räumlich verteilt abgegeben."
+        ],
+        "model": "Beim Laserpointer ist der Strahl stark gebündelt und kann bei direktem Blick ins Auge die Netzhaut schädigen; Schutzmaßnahme: nur zulässige Laserklasse verwenden, nicht auf Personen richten, keine Schutzbrille umgehen und Aufsicht beachten. Beim WLAN ist die Leistung gering und die Strahlung wird räumlich verteilt; die Photonenenergie ist viel kleiner als bei Licht, die Hauptwirkung wäre Erwärmung, die bei den geringen Intensitäten weit unter der Schwelle liegt. Schutz: übliche Geräte verwenden, nicht dicht am Körper dauerhaft mit maximaler Leistung senden. Vergleichskriterien sind Frequenz beziehungsweise Photonenenergie, Leistung und Bündelung, Dauer und Abstand sowie die Art der biologischen Wirkung.",
+        "criteria": [
+          "Risiko und Schutz für Laserpointer begründet",
+          "Risiko und Schutz für WLAN begründet",
+          "Vergleichskriterien Frequenz, Leistung, Bündelung, Dauer und Abstand genannt"
+        ]
+      }
+    },
+    "model": "ew-strahlung"
+  },
+  {
+    "id": "ew-anwendung",
+    "stages": {
+      "T": "ew"
+    },
+    "plans": [
+      "alt"
+    ],
+    "title": "Gitterkonstanten periodischer Strukturen bestimmen",
+    "period": "Ph13 LB 2 (T) · Elektromagnetische Schwingungen und Wellen",
+    "intro": "Plane ein Interferenzexperiment an einem optischen Datenträger und bestimme die Spurbreite.",
+    "paragraphs": [
+      "Periodische Strukturen mit Abständen in der Größenordnung der Wellenlänge von Licht wirken als Beugungsgitter. Dazu gehören optische Gitter, feine Gewebe und die Spuren optischer Datenträger. Fällt Laserlicht senkrecht auf einen Datenträger, wird es an den parallel verlaufenden Spuren reflektiert und gebeugt. Auf einem Schirm entstehen neben dem reflektierten Strahl Beugungsmaxima; für den Abstand d der Spuren gilt d sinθ_k = k λ.",
+      "Für die Planung eines Experiments legst du den Laser senkrecht zur Oberfläche fest, misst den Abstand L zwischen Datenträger und Schirm und bestimmst für mehrere Ordnungen k den Abstand x_k des Maximums von der Mitte. Aus x und L folgt sinθ = x/√(x² + L²), daraus die Spurweite d = k λ/sinθ_k. Mehrere Messungen und verschiedene Abstände erhöhen die Zuverlässigkeit. Achte auf Augenschutz: Der Laserstrahl darf nicht ins Auge gelangen, und der reflektierte Strahl ist ebenfalls zu beachten.",
+      "Kleinere Spurabstände erlauben eine höhere Speicherdichte, weil mehr Spuren auf dieselbe Fläche passen. Die Wellenlänge des Lasers und die numerische Apertur der Optik begrenzen jedoch, wie fein die Strukturen noch aufgelöst werden können. Periodische Strukturen werden außerdem in Spektrometern, holografischen Sicherheitsmerkmalen und optischen Sensoren genutzt. Bei der Bewertung vergleichst du Nutzen, Auflösungsgrenzen, Herstellungskosten und Sicherheitsaspekte.",
+      "Beispiel. Ein Laser mit λ = 650 nm trifft senkrecht auf eine Scheibe mit parallelen Spuren. Auf einem Schirm im Abstand L = 10,0 cm erscheint das Maximum 1. Ordnung bei x = 4,44 cm. Dann ist sinθ = 4,44/√(4,44² + 10,0²) ≈ 0,406 und d = 650 nm/0,406 ≈ 1600 nm = 1,6 µm. Das Maximum 2. Ordnung läge bei größerem Winkel und wäre für eine genauere Kontrolle geeignet."
+    ],
+    "takeaway": "Aus den Beugungswinkeln von Laserlicht an einer periodischen Struktur lässt sich mit d sinθ_k = kλ die Spurbreite d bestimmen; kleinere Spurbreiten ermöglichen höhere Datendichten.",
+    "formulas": [
+      "d sin θ_k = k λ",
+      "sin θ = x/√(x² + L²) (Schirmabstand L, Abstand x von der Mitte)",
+      "d = k λ / sin θ_k",
+      "Spurabstand d kleiner bedeutet höhere Datendichte pro Fläche (qualitativ)"
+    ],
+    "sourceIds": [
+      "lp-ew-alt",
+      "wiki-gitter",
+      "wiki-compact-disc"
+    ],
+    "quiz": {
+      "question": "Welche Größe bestimmst du aus dem Winkel des Maximums 1. Ordnung eines Beugungsversuchs an einem optischen Datenträger?",
+      "answer": "Den Abstand der periodischen Spuren d über d = λ/sinθ.",
+      "wrong": [
+        "Die Masse des Datenträgers.",
+        "Die Lichtgeschwindigkeit im Laser."
+      ],
+      "explanation": "Die Spuren wirken als Reflexionsgitter; bei bekannter Wellenlänge und gemessenem Winkel liefert die Gitterbedingung den Spurabstand."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Sinnvolle Planung oder Fehlerquelle?",
+      "instruction": "Beurteile die Maßnahmen für das Experiment mit Laser und optischem Datenträger.",
+      "categories": [
+        "Sinnvolle Maßnahme",
+        "Fehlerquelle"
+      ],
+      "entries": [
+        {
+          "text": "Mehrere Beugungsordnungen vermessen und die Ergebnisse mitteln.",
+          "target": 0,
+          "feedback": "Mehrere Messungen verringern den Einfluss zufälliger Ablesefehler."
+        },
+        {
+          "text": "Den Laser direkt auf das Auge richten, um den Punkt einzustellen.",
+          "target": 1,
+          "feedback": "Das kann die Netzhaut schwer schädigen; der Laser darf nie auf Personen gerichtet werden."
+        },
+        {
+          "text": "Schirmabstand L und Abstand x zur Mitte sauber messen.",
+          "target": 0,
+          "feedback": "Aus diesen beiden Längen wird der Winkel zuverlässig bestimmt."
+        },
+        {
+          "text": "Den Winkel nur grob schätzen, statt x und L zu messen.",
+          "target": 1,
+          "feedback": "Eine grobe Schätzung macht die berechnete Spurweite unbrauchbar ungenau."
+        }
+      ],
+      "conclusion": "Ein sicheres und genaues Experiment kombiniert Augenschutz, saubere Längenmessungen und mehrere Beugungsordnungen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell den Abstand x auf 4,4 cm ein. Lies sinθ und die Spurweite d ab und prüfe mit d sinθ = λ. Erkläre, warum die Spurweite kleiner wird, wenn x zunimmt.",
+        "hints": [
+          "Bei festem L wird sinθ größer, wenn x wächst.",
+          "d ist umgekehrt proportional zu sinθ bei festem k und λ."
+        ],
+        "model": "Bei x = 4,4 cm, L = 10 cm und λ = 650 nm zeigt das Modell sinθ ≈ 0,403 und d ≈ 1,61 µm; d · sinθ = 1,61 µm · 0,403 ≈ 0,65 µm = 650 nm. Größeres x bedeutet größeren Beugungswinkel und damit größeres sinθ; nach d = kλ/sinθ wird die berechnete Spurweite d dann kleiner.",
+        "criteria": [
+          "sinθ und d am Modell abgelesen",
+          "Gitterbedingung mit λ geprüft",
+          "Zusammenhang zwischen x, sinθ und d erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Ein optischer Datenträger mit einer Spurbreite von 1,6 µm wird mit einem Laser der Wellenlänge 650 nm senkrecht bestrahlt. Berechne den Abstand x des Maximums 2. Ordnung auf einem Schirm im Abstand 10,0 cm von der Mitte. Beurteile, ob sich der Versuch für die Bestimmung einer noch feineren Spurbreite eignet.",
+        "hints": [
+          "Berechne sinθ = kλ/d für k = 2.",
+          "Bestimme daraus tanθ und x = L tanθ."
+        ],
+        "model": "Mit d = 1,6 µm und λ = 0,65 µm folgt für k = 2: sinθ = 2 · 0,65/1,6 = 0,8125. Daraus ist tanθ = sinθ/√(1 − sin²θ) ≈ 1,394 und x = 10,0 cm · 1,394 ≈ 13,9 cm. Für eine feinere Spurbreite wird sinθ noch größer; bei k = 2 kann der Winkel nahe an 90° rücken und das Maximum schwer messbar werden. Dann verwendet man besser die 1. Ordnung oder einen größeren Schirmabstand.",
+        "criteria": [
+          "sinθ = 0,8125 und tanθ ≈ 1,394 berechnet",
+          "x ≈ 13,9 cm bestimmt",
+          "Grenzen bei feineren Strukturen und Alternative genannt"
+        ]
+      }
+    },
+    "model": "ew-anwendung",
+    "calculation": "ew-anwendung"
   }
 ]

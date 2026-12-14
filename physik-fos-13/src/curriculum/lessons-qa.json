@@ -22,6 +22,7 @@
       "h = 6,626 · 10⁻³⁴ J·s"
     ],
     "sourceIds": [
+      "lp-qa-alt",
       "lp-qa",
       "wiki-quantenobjekt",
       "wiki-doppelspalt"
@@ -105,6 +106,7 @@
       "Ein Quantenobjekt zeigt am Doppelspalt Interferenz, solange die beiden Wege nicht unterschieden werden können. Versucht man mit einem Detektor festzustellen, durch welchen Spalt das Objekt geht, verschwinden die Interferenzstreifen. Auf dem Schirm entsteht dann eine Verteilung, die der Summe der beiden Wege entspricht. Welcher-Weg-Information und Interferenzfähigkeit sind komplementär: Beide sind nicht gleichzeitig vollständig ausgeprägt.",
       "Die Messung muss nicht durch einen bewussten Beobachter erfolgen. Jede Markierung des Weges, etwa ein gestreutes Photon oder eine unterschiedliche Polarisation an den beiden Spalten, hinterlässt Information in der Umgebung. Dabei wird das Quantenobjekt mit dem Messsystem verschränkt; die feste Phasenbeziehung zwischen den beiden Wegen geht verloren. Man nennt diesen Vorgang Dekohärenz. Ein Quantenradierer kann die Markierung nachträglich wieder auslöschen und die Interferenz zurückbringen, ohne dabei Informationen schneller als Licht zu übertragen.",
       "Die Quantenphysik veränderte im 20. Jahrhundert das physikalische Weltbild. Die klassische Vorstellung von genau bestimmten Bahnen wurde durch Wahrscheinlichkeitsaussagen ersetzt: Ein Quantenobjekt besitzt Eigenschaften wie Ort, Impuls oder Weg nicht unabhängig von der Messanordnung. Planck, Einstein, Bohr, de Broglie, Schrödinger, Heisenberg und Born entwickelten die Grundlagen. Grenzen klassischer Modelle zeigen sich gerade bei Experimenten wie dem Doppelspalt, dem Quantenradierer oder der Unbestimmtheitsrelation.",
+      "Die Unbestimmtheitsrelation von Heisenberg verknüpft die Unschärfen komplementärer Größen wie Ort x und Impuls p: Δx · Δp ≥ ħ/2 = h/(4π). Je genauer der Ort eines Quantenobjekts festgelegt wird, desto unbestimmter bleibt sein Impuls – und umgekehrt. Das ist keine Grenze der Messgeräte, sondern eine Eigenschaft der Quantenobjekte und markiert eine Grenze klassischer Bahnvorstellungen.",
       "Beispiel. Werden Elektronen vor dem Doppelspalt mit Photonen beleuchtet, die den Spalt verraten, so verschwindet das Interferenzmuster. Löscht man die Spuren dieser Photonen mit einem geeigneten Quantenradierer, bevor die Weginformation endgültig festgelegt ist, können die Interferenzstreifen wieder sichtbar werden. Die Gesamtzahl der Elektronen ändert sich dabei nicht."
     ],
     "takeaway": "Welcher-Weg-Information und Interferenzfähigkeit schließen sich aus: Sobald der Weg eindeutig messbar ist, verschwinden die Interferenzstreifen.",
@@ -112,9 +114,12 @@
       "Komplementarität: Welcher-Weg-Information ↔ Interferenzfähigkeit",
       "Interferenz: beide Wege kohärent überlagert",
       "Welcher-Weg-Messung: Wege unterscheidbar, keine Kreuzterme",
-      "Quantenradierer: Löschen der Wegmarkierung kann Interferenz wiederherstellen"
+      "Quantenradierer: Löschen der Wegmarkierung kann Interferenz wiederherstellen",
+      "Δx · Δp ≥ ħ/2 = h/(4π) (Heisenbergsche Unbestimmtheitsrelation)",
+      "ħ = h/(2π)"
     ],
     "sourceIds": [
+      "lp-qa-alt",
       "lp-qa",
       "wiki-quantenradierer",
       "wiki-quantenobjekt"
@@ -197,6 +202,7 @@
       "In einer Elektronenbeugungsröhre beschleunigt eine Spannung U die Elektronen aus einer Glühkathode. Der Strahl trifft senkrecht auf eine dünne Graphitfolie; im Graphit liegen viele kleine Kristallite mit regelmäßigen Netzebenen im Abstand d. An den Ebenen werden die Elektronenwellen gebeugt, und auf dem Leuchtschirm entstehen charakteristische Ringe, weil die Kristallite in alle Richtungen gedreht sind.",
       "Die Elektronen verhalten sich dabei wie Wellen mit der De-Broglie-Wellenlänge λ = h/p. Für den nichtrelativistischen Fall gilt p = √(2 m e U), also λ = h/√(2 m e U). Verstärkung entsteht, wenn der Gangunterschied zwischen Wellen, die an benachbarten Netzebenen gestreut werden, ein ganzzahliges Vielfaches der Wellenlänge ist: 2 d sinθ = nλ mit dem Bragg-Winkel θ zwischen Strahl und Netzebene. Der abgelenkte Strahl bildet mit der Einfallsrichtung den doppelten Winkel 2θ.",
       "Auf dem Schirm im Abstand L hinter der Folie hat der Ring zum Winkel 2θ den Radius R = L tan(2θ). Für kleine Winkel gilt tan(2θ) ≈ 2θ, sinθ ≈ θ und damit λ ≈ d R/L für die 1. Ordnung. Bestimmt man R bei bekannter Spannung U, L und Netzebenabstand d, lässt sich λ mit der Bragg-Beziehung auswerten und mit h/√(2 m e U) vergleichen. Die Übereinstimmung ist eine direkte Bestätigung der De-Broglie-Gleichung.",
+      "Für schwere Quantenobjekte wie Fullerene ist die de-Broglie-Wellenlänge bei derselben Geschwindigkeit wegen der großen Masse extrem klein. Ihren Wellencharakter nachzuweisen verlangt deshalb besonders empfindliche Beugungsexperimente und sehr kleine Geschwindigkeiten; darin liegt eine technische Herausforderung bei der Bestimmung der Wellenlänge großer Quantenobjekte.",
       "Beispiel. Bei U = 4,0 kV beträgt λ = 1,226 nm/√4000 ≈ 0,0194 nm = 19,4 pm. Für Graphit mit d = 0,213 nm folgt R/L ≈ λ/d ≈ 0,091. Bei L = 13,5 cm liegt der innere Ring also bei R ≈ 12,3 mm."
     ],
     "takeaway": "Elektronen werden am Kristallgitter wie Wellen gebeugt; aus Ringen und Bragg-Bedingung bestimmst du λ und prüfst λ = h/p.",
@@ -208,6 +214,7 @@
       "kleine Winkel, 1. Ordnung: λ ≈ d R/L"
     ],
     "sourceIds": [
+      "lp-qa-alt",
       "lp-qa",
       "wiki-bragg",
       "wiki-quantenobjekt"
@@ -302,6 +309,7 @@
       "e U_G = E_kin,max"
     ],
     "sourceIds": [
+      "lp-qa-alt",
       "lp-qa",
       "wiki-photoeffekt"
     ],
@@ -396,6 +404,7 @@
       "e⁻ + e⁺ → 2 γ (je 511 keV)"
     ],
     "sourceIds": [
+      "lp-qa-alt",
       "lp-qa",
       "wiki-compton",
       "wiki-paarbildung"
@@ -489,6 +498,7 @@
       "Photonenabsorption nur bei h f = ΔE (Resonanz)"
     ],
     "sourceIds": [
+      "lp-qa-alt",
       "lp-qa",
       "wiki-franck-hertz"
     ],
@@ -582,6 +592,7 @@
       "λ in nm ≈ 1240 / (ΔE in eV)"
     ],
     "sourceIds": [
+      "lp-qa-alt",
       "lp-qa",
       "wiki-wasserstoffspektrum",
       "wiki-wasserstoffatom"
@@ -676,6 +687,7 @@
       "∫₀ᴸ |ψ_n(x)|² dx = 1"
     ],
     "sourceIds": [
+      "lp-qa-alt",
       "lp-qa",
       "wiki-potenzialtopf",
       "wiki-schroedinger"
@@ -769,6 +781,7 @@
       "Absorption: ΔE = E_frei − E_besetzt = h c/λ"
     ],
     "sourceIds": [
+      "lp-qa-alt",
       "lp-qa",
       "wiki-potenzialtopf",
       "wiki-wasserstoffatom"
@@ -849,20 +862,21 @@
     "period": "Ph13 LB 3 (T) · Quanten- und Atomphysik",
     "intro": "Vergleiche Energieniveaus verschiedener Potenzialformen mit dem Wasserstoffspektrum.",
     "paragraphs": [
-      "Nicht jedes gebundene System hat die quadratisch anwachsenden Niveaus des unendlich hohen Kastens. Bei einem endlich hohen Potenzialtopf können die Wellenfunktionen in die Wände eindringen; sie klingen dort exponentiell ab. Das verändert die erlaubten Energien, und bei zu geringer Tiefe oder Breite bleibt nur ein einziger gebundener Zustand oder gar keiner übrig. Für einen harmonischen Oszillator mit dem Potenzial V = ½ m ω² x² sind die Niveaus dagegen gleichmäßig gestuft: E_n = (n + ½) ħω.",
-      "Das Wasserstoffatom besitzt ein Coulomb-Potenzial V ∝ −1/r. Seine Niveaus E_n = −13,6 eV/n² rücken nach oben hin zusammen und laufen gegen die Ionisationsgrenze 0 eV. Übergänge zwischen ihnen erzeugen die bekannten Serien des Wasserstoffspektrums mit 1/λ = R∞(1/n₁² − 1/n₂²). Die Energieniveaus und Wellenfunktionen des Wasserstoffatoms lassen sich mit digitalen Simulationen numerisch bestimmen; der Vergleich mit der Serienformel prüft die Theorie.",
+      "Nicht jedes gebundene System hat die quadratisch anwachsenden Niveaus des unendlich hohen Kastens. Bei einem endlich hohen Potenzialtopf können die Wellenfunktionen in die Wände eindringen; sie klingen dort exponentiell ab. Das verändert die erlaubten Energien. Ein attraktiver endlicher Topf mit positiver Breite und Tiefe hat in einer Dimension immer mindestens einen gebundenen Grundzustand; wird er flacher oder schmaler, können angeregte Zustände verschwinden. Für einen harmonischen Oszillator mit dem Potenzial V = ½ m ω² x² sind die Niveaus dagegen gleichmäßig gestuft: E_n = (n − ½) ħω für n = 1, 2, 3, …",
+      "Das Wasserstoffatom besitzt ein Coulomb-Potenzial V ∝ −1/r. Seine Niveaus E_n = −13,6 eV/n² rücken nach oben hin zusammen und laufen gegen die Ionisationsgrenze 0 eV. Übergänge zwischen ihnen erzeugen die bekannten Serien des Wasserstoffspektrums mit 1/λ = R∞(1/n₁² − 1/n₂²). Die Energieniveaus und Wellenfunktionen des Wasserstoffatoms lassen sich mit digitalen Simulationen numerisch bestimmen; der Vergleich mit der Serienformel und mit gemessenen Absorptions- und Emissionslinien prüft die Theorie. Abweichungen zeigen zugleich die Grenzen des vereinfachten Modells, etwa durch endliche Kernmasse, Feinstruktur oder relativistische Korrekturen.",
       "Digitale Simulationen zeigen Wellenfunktionen und Aufenthaltswahrscheinlichkeiten für einfache eindimensionale Potenziale und erlauben, Wellenbreite, Masse oder Potenzialhöhe zu verändern. Dabei erkennst du gemeinsame Muster: Gebundene Zustände sind diskret, die Zahl der Knoten wächst mit der Energie, und die Abstände hängen stark von der Potenzialform ab. Gleichzeitig musst du Grenzen der Modelle beachten: Eindimensionale Näherungen vernachlässigen Spin, Mehrelektronenwechselwirkung und relativistische Effekte; Ergebnisse hängen von der Genauigkeit des numerischen Verfahrens ab.",
       "Beispiel. Beim Wasserstoff gilt E₁ = −13,6 eV, E₂ = −3,40 eV und E₃ ≈ −1,51 eV. Der Übergang 2 → 1 hat ΔE = 10,2 eV und erzeugt die Lyman-α-Linie bei λ ≈ 122 nm. Im unendlich hohen Topf wären die Niveaus dagegen im Verhältnis 1 : 4 : 9 gestuft, beim harmonischen Oszillator lägen sie im gleichen Abstand."
     ],
     "takeaway": "Potenzialform und Randbedingungen bestimmen die Lage und Abstände der Energieniveaus; beim Wasserstoff ergeben E_n = −13,6 eV/n² genau die beobachteten Serien.",
     "formulas": [
       "unendlicher Topf: E_n ∝ n²",
-      "harmonischer Oszillator: E_n = (n + ½) ħω (gleiche Abstände)",
+      "harmonischer Oszillator: E_n = (n − ½) ħω für n = 1, 2, 3, … (gleiche Abstände)",
       "Wasserstoff: E_n = −13,6 eV/n²",
       "Serienformel: 1/λ = R∞ (1/n₁² − 1/n₂²)",
       "endlicher Topf: endlich viele gebundene Zustände, Wellenfunktion dringt in die Wand ein"
     ],
     "sourceIds": [
+      "lp-qa-alt",
       "lp-qa",
       "wiki-potenzialtopf",
       "wiki-schroedinger",
@@ -875,7 +889,7 @@
         "Beide haben mit n² wachsende Abstände.",
         "Beim harmonischen Oszillator gibt es keine diskreten Niveaus."
       ],
-      "explanation": "E_n = (n + ½) ħω hat den konstanten Abstand ħω; E_n ∝ n² hat wachsende Abstände (2n + 1)E₁."
+      "explanation": "E_n = (n − ½) ħω hat den konstanten Abstand ħω; E_n ∝ n² hat wachsende Abstände (2n + 1)E₁."
     },
     "workshop": {
       "kind": "classify",
@@ -957,6 +971,7 @@
       "Bragg: 2 d sin θ = n λ (Kristall als Beugungsgitter)"
     ],
     "sourceIds": [
+      "lp-qa-alt",
       "lp-qa",
       "wiki-roentgenstrahlung",
       "wiki-roentgenroehre",
@@ -1029,5 +1044,107 @@
     },
     "model": "qa-roentgen",
     "calculation": "qa-roentgen"
+  },
+  {
+    "id": "qa-mehrdimensional",
+    "stages": {
+      "T": "qa"
+    },
+    "plans": [
+      "alt"
+    ],
+    "title": "Potenzialtopf in zwei und drei Dimensionen",
+    "period": "Ph13 LB 3 (T) · Quanten- und Atomphysik",
+    "intro": "Erkläre, wie zusätzliche Raumrichtungen die Energieniveaus und ihre Entartung verändern.",
+    "paragraphs": [
+      "Schließt man ein Quantenobjekt in einen quaderförmigen Kasten mit den Kantenlängen Lx, Ly und Lz ein, lassen sich die drei Raumrichtungen trennen. Die Wellenfunktion ist das Produkt aus drei Sinusfunktionen, und die Energie ist die Summe der drei eindimensionalen Beiträge: E_{nx,ny,nz} = (h²/(8m)) · (nx²/Lx² + ny²/Ly² + nz²/Lz²). Die Quantenzahlen nx, ny und nz laufen jeweils unabhängig voneinander durch 1, 2, 3, ….",
+      "Für einen Würfel mit gleicher Kantenlänge L gilt E = (h²/(8mL²)) · (nx² + ny² + nz²). Die Energie hängt dann nur von der Summe der Quadrate der Quantenzahlen ab. Deshalb können verschiedene Zustände dieselbe Energie besitzen: (1,1,2), (1,2,1) und (2,1,1) liefern alle die Summe 6 und sind dreifach entartet. Im zweidimensionalen Quadrat sind (1,2) und (2,1) zweifach entartet. Die Entartung ist eine Folge der Symmetrie; wird der Kasten zum Quader verzerrt oder wirkt ein äußeres Feld, spalten die Niveaus auf.",
+      "Die Wahrscheinlichkeitsdichte |ψ_{nx,ny,nz}|² ist ein Produkt der drei Richtungsanteile. Zusätzliche Nullflächen (Knotenebenen) entstehen, sobald eine der Quantenzahlen größer als 1 ist. Räumliche Potentialtöpfe beschreiben zum Beispiel Elektronen in Nanostrukturen (Quantenpunkte) oder einfache Modelle für Atome; der eindimensionale Topf ist nur eine Vereinfachung. Für ein Elektron im Würfel der Kante L = 1,0 nm beträgt die Grundenergie E₁ = h²/(8mL²) ≈ 0,376 eV; der Würfelgrundzustand (1,1,1) liegt damit bei 3E₁ ≈ 1,13 eV.",
+      "Beispiel. Ein Elektron befindet sich in einem Würfel der Kante L = 1,0 nm. Für (1,1,1) ist E = 3E₁ ≈ 1,13 eV. Der Zustand (1,1,2) hat die Energie 6E₁ ≈ 2,26 eV und ist mit (1,2,1) und (2,1,1) dreifach entartet. Würde man den Kasten zu einem Quader mit verschieden langen Kanten verformen, hätten diese drei Zustände unterschiedliche Energien."
+    ],
+    "takeaway": "In zwei oder drei Dimensionen addieren sich die Energiebeiträge der einzelnen Richtungen; verschiedene Quantenzahl-Kombinationen können dieselbe Energie besitzen (Entartung), die bei Symmetriebrechung aufspaltet.",
+    "formulas": [
+      "2D: E_{nx,ny} = (h²/(8m))(nx²/Lx² + ny²/Ly²)",
+      "3D: E_{nx,ny,nz} = (h²/(8m))(nx²/Lx² + ny²/Ly² + nz²/Lz²)",
+      "Würfel der Kante L: E = (h²/(8mL²))(nx² + ny² + nz²)",
+      "Entartung: mehrere Zustände mit gleicher Energie",
+      "ψ_{nx,ny,nz} = Produkt der drei Sinusfunktionen"
+    ],
+    "sourceIds": [
+      "lp-qa-alt",
+      "wiki-potenzialtopf",
+      "wiki-quantenpunkt"
+    ],
+    "quiz": {
+      "question": "Warum haben im Würfel die Zustände (1,1,2), (1,2,1) und (2,1,1) dieselbe Energie?",
+      "answer": "Weil die Energie nur von der Summe nx² + ny² + nz² abhängt und die Vertauschung der Quantenzahlen diese Summe nicht ändert.",
+      "wrong": [
+        "Weil die drei Zustände dieselbe Wellenfunktion besitzen.",
+        "Weil im Würfel nur ein Quantenzahl-Tripel erlaubt ist."
+      ],
+      "explanation": "Bei gleicher Kantenlänge in allen drei Richtungen sind die Beiträge symmetrisch; die drei Zustände sind verschieden, aber entartet."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Gleiche Energie oder verschieden?",
+      "instruction": "Prüfe die Energieniveaus im quadratischen und im quaderförmigen Kasten.",
+      "categories": [
+        "Gleiche Energie (entartet)",
+        "Verschiedene Energie"
+      ],
+      "entries": [
+        {
+          "text": "Im Würfel: (1,1,2) und (2,1,1)",
+          "target": 0,
+          "feedback": "Beide haben die Summe 1² + 1² + 2² = 6."
+        },
+        {
+          "text": "Im Würfel: (1,1,1) und (1,1,2)",
+          "target": 1,
+          "feedback": "Die Summen 3 und 6 sind verschieden."
+        },
+        {
+          "text": "Im Quadrat: (1,2) und (2,1)",
+          "target": 0,
+          "feedback": "Bei gleicher Kantenlänge sind die beiden Richtungen symmetrisch."
+        },
+        {
+          "text": "Im Quader mit Lx ≠ Ly: (1,2) und (2,1)",
+          "target": 1,
+          "feedback": "Die unterschiedlichen Kantenlängen heben die Entartung auf."
+        }
+      ],
+      "conclusion": "Entartung entsteht durch Symmetrie der Raumrichtungen; eine Verzerrung des Kastens spaltet die Niveaus auf."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell die Kantenlänge auf 1,0 nm ein. Lies die Energien von (1,1,1) und (1,1,2) ab und prüfe sie mit E₁ = 0,376 eV. Erkläre, warum (1,1,2) dreifach entartet ist.",
+        "hints": [
+          "Im Würfel ist E(1,1,1) = 3E₁ und E(1,1,2) = 6E₁.",
+          "Vertausche die Quantenzahlen 2 und 1."
+        ],
+        "model": "Bei L = 1,0 nm zeigt das Modell E(1,1,1) ≈ 1,13 eV und E(1,1,2) ≈ 2,26 eV. Mit E₁ ≈ 0,376 eV ergeben 3E₁ und 6E₁ dieselben Werte. Die drei Zustände (1,1,2), (1,2,1) und (2,1,1) besitzen dieselbe Summe 6 und damit dieselbe Energie; sie unterscheiden sich in der Richtung, in der die zweite halbe Welle liegt.",
+        "criteria": [
+          "Energien bei L = 1,0 nm abgelesen",
+          "Werte mit 3E₁ und 6E₁ geprüft",
+          "Dreifache Entartung durch Vertauschung der Quantenzahlen erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Elektron befindet sich in einem quadratischen Kasten mit L = 1,0 nm in beiden Richtungen. Vergleiche die Energien der Zustände (1,1), (1,2) und (2,2) mit dem eindimensionalen Topf derselben Breite. Erkläre, was bei einer Verlängerung einer Kante geschieht.",
+        "hints": [
+          "Im Quadrat ist E = (h²/(8mL²))(nx² + ny²) = (nx² + ny²)E₁.",
+          "Bei Lx ≠ Ly werden die Beiträge x und y verschieden gewichtet."
+        ],
+        "model": "Im Quadrat ist E(1,1) = 2E₁ ≈ 0,75 eV, E(1,2) = E(2,1) = 5E₁ ≈ 1,88 eV und E(2,2) = 8E₁ ≈ 3,01 eV. Im eindimensionalen Topf derselben Breite wären E₁ ≈ 0,376 eV und E₂ = 4E₁ ≈ 1,50 eV; die zweite Raumrichtung erhöht die Grundenergie und erzeugt zusätzliche Zustände. Verlängert man eine Kante, wird der Beitrag dieser Richtung kleiner; die Entartung von (1,2) und (2,1) wird aufgehoben.",
+        "criteria": [
+          "Energien (1,1), (1,2) und (2,2) mit E₁ berechnet",
+          "Vergleich mit dem eindimensionalen Topf gezogen",
+          "Aufhebung der Entartung bei ungleichen Kanten erklärt"
+        ]
+      }
+    },
+    "model": "qa-mehrdimensional",
+    "calculation": "qa-mehrdimensional"
   }
 ]

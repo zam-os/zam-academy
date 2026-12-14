@@ -43,6 +43,9 @@ describe("Interactive models", () => {
         seen = recordExploration(kind, seen, scenario.id);
       }
       expect(modelReady(kind, seen)).toBe(true);
+      expect(MODEL_SCENARIOS[kind][0].values).not.toEqual(
+        MODEL_SCENARIOS[kind][1].values,
+      );
       expect(setModelValue(kind, start, "x", param.max + param.step)).toEqual(
         start,
       );
@@ -65,6 +68,16 @@ describe("Interactive models", () => {
     expect(LABS["ef-beschleunigen"].readouts(200)[0][1]).toBeCloseTo(8.39, 2);
     expect(LABS["ef-filter"].readouts(200)[0][1]).toBeCloseTo(2.0, 3);
     expect(LABS["ef-lorentz"].readouts(5)[0][1]).toBeCloseTo(2.27, 2);
+    expect(LABS["ef-lorentz"].readouts(5)[2][1]).toBeCloseTo(1.602, 2);
+    expect(LABS["ef-beschleuniger"].readouts(4)[0][1]).toBeCloseTo(0.133, 2);
+    expect(LABS["ef-ladung"].readouts(5)[0][1]).toBeCloseTo(8.011, 2);
+    expect(LABS["ew-gekoppelt"].readouts(100)[0][1]).toBeCloseTo(1, 5);
+    expect(LABS["ew-gekoppelt"].readouts(100)[1][1]).toBeCloseTo(90, 5);
+    expect(LABS["qa-mehrdimensional"].readouts(1)[1][1]).toBeCloseTo(2.256, 2);
+    expect(LABS["kp-strahlenschutz"].readouts(10)[1][1]).toBeCloseTo(200, 5);
+    expect(LABS["kp-streuung"].readouts(100)[0][1]).toBeCloseTo(12.31, 1);
+    expect(LABS["ew-energie"].readouts(90)[0][1]).toBeCloseTo(0, 5);
+    expect(LABS["ew-energie"].readouts(90)[1][1]).toBeCloseTo(10, 5);
     expect(LABS["ef-bucherer"].readouts(0.6)[0][1]).toBeCloseTo(1.25, 3);
     expect(LABS["ew-dipol-interferenz"].readouts(2)[0][1]).toBeCloseTo(0, 5);
     expect(LABS["ew-lichtwelle"].readouts(0)[0][1]).toBeCloseTo(1, 5);
@@ -111,6 +124,64 @@ describe("Exercises", () => {
       expect(prompts[1].size).toBeGreaterThanOrEqual(6);
     },
   );
+
+  it("uses the requested transfer unit in every Level 2 task", () => {
+    const expected: Record<string, string> = {
+      "ef-beschleunigen": "km/s",
+      "ef-lorentz": "10⁶ m/s",
+      "ef-filter": "kV/m",
+      "ef-massenspektrometer": "u",
+      "ef-bucherer": "MeV/c",
+      "ef-beschleuniger": "GeV/c",
+      "ew-schwingkreis": "mH",
+      "ew-energie": "A",
+      "ew-abstrahlung": "MHz",
+      "ew-dipol-interferenz": "cm",
+      "ew-gitter": "nm",
+      "ew-spektren": "nm",
+      "qa-doppelspalt": "pm",
+      "qa-elektronenbeugung": "pm",
+      "qa-fotoeffekt": "nm",
+      "qa-compton": "pm",
+      "qa-atomanregung": "eV",
+      "qa-wasserstoff": "eV",
+      "qa-potenzialtopf": "nm",
+      "qa-mehrelektronen": "eV",
+      "qa-roentgen": "°",
+      "kp-kernaufbau": "MeV",
+      "kp-kernreaktionen": "10⁻³ u",
+      "kp-zerfallsspektren": "pm",
+      "kp-zerfallsgesetz": "Tage",
+      "kp-abschirmung": "mm",
+      "ef-ladung": "10¹¹ C/kg",
+      "ew-anwendung": "cm",
+      "qa-mehrdimensional": "eV",
+      "kp-streuung": "fm",
+      "kp-strahlenschutz": "mGy",
+    };
+    for (const lesson of LESSONS.filter((entry) => entry.calculation)) {
+      const kind = lesson.calculation!;
+      expect(expected[kind], kind).toBeDefined();
+      const task = makeExercise(kind, createRng(7), 2);
+      expect(task.unit, kind).toBe(expected[kind]);
+      expect(task.solutionHtml.endsWith(` ${task.unit}.`), kind).toBe(true);
+    }
+  });
+
+  it("defaults to the old curriculum plan and restores a stored plan", () => {
+    const base = freshProgress();
+    expect(base.plan).toBe("alt");
+    expect(parseProgress(JSON.stringify({ ...base, plan: "neu" })).plan).toBe(
+      "neu",
+    );
+    expect(parseProgress(JSON.stringify({ ...base, plan: "alt" })).plan).toBe(
+      "alt",
+    );
+    expect(parseProgress(JSON.stringify({ ...base, plan: "unbekannt" })).plan).toBe(
+      "alt",
+    );
+    expect(parseProgress(null).plan).toBe("alt");
+  });
 
   it("persists two independent exercise counts and skips assisted results", () => {
     const lesson = LESSONS[0];

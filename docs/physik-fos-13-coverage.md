@@ -1,146 +1,248 @@
-# Physik 13 Fachoberschule: Lehrplan, Umfang und Nachweise
+# Physik 13 Fachoberschule: Lehrpläne, Umfang und Nachweise
 
-Stand: 14. Dezember 2026. Das Paket umfasst 32 Lektionen in vier Etappen,
-32 Atome und 96 Karten. Es folgt dem Fachlehrplan Physik 13 für die
-Ausbildungsrichtung **Technik (T)**, gültig ab Schuljahr 2028/29. Die übrigen
-Ausbildungsrichtungen haben an der bayerischen Fachoberschule keinen
-Fachlehrplan Physik 13; das Paket hat daher genau einen Lernpfad.
+Stand: 14. Dezember 2026. Das Paket unterstützt **beide Fachlehrpläne** für
+Physik 13 an der bayerischen Fachoberschule in der Ausbildungsrichtung
+**Technik (T)** und lässt sie in der App umschalten:
+
+- **Lehrplan bis 2027/28** (gültig ab 2019/20, Standard): 41 Lektionen,
+  29 Kompetenzerwartungen, 140 Stunden.
+- **Lehrplan ab 2028/29**: 32 Lektionen, 26 Kompetenzerwartungen, 140 Stunden.
+
+Insgesamt enthält das Paket **41 Lektionen**, **41 Atome** und **123 Karten**.
+32 Lektionen sind beiden Lehrplänen gemeinsam; 9 Lektionen sind nur im alten
+Lehrplan enthalten. Die anderen Ausbildungsrichtungen haben keinen
+Fachlehrplan Physik 13.
 
 ## Offizielle Grundlage
 
-Der Fachlehrplan wurde am 14.12.2026 mit dem Browser-User-Agent direkt
-abgerufen. Der LF-normalisierte Snapshot steht in
-`physik-fos-13/tests/fixtures/curriculum-t.html`; der SHA-256-Wert in
-`coverage.json` bezieht sich exakt auf diese Datei.
+Beide Fachlehrpläne wurden am 14.12.2026 mit dem Browser-User-Agent direkt
+abgerufen. Die LF-normalisierten Snapshots stehen in `physik-fos-13/tests/fixtures/`;
+die SHA-256-Werte in `coverage.json` beziehen sich exakt auf diese Dateien.
 
-- Technik: [Fachlehrplan Physik 13 (T), gültig ab 2028/29](https://www.lehrplanplus.bayern.de/fachlehrplan/fos/13/physik/t_gueltig_ab_28_29), SHA-256 `c40a73d4106452b24aa8b33798f0b002da6b4cfb1ec9063df14e99137add2fb8`
+- **Alt:** [Fachlehrplan Physik 13 (T), gültig ab 2019/20](https://www.lehrplanplus.bayern.de/fachlehrplan/fos/13/physik/t), Snapshot `curriculum-t-2019.html`, SHA-256 `644fc2965efa9c423ef6ff47011373c29bf6bf2fb3c3412a75ecdc6b7895e3ab`.
+- **Neu:** [Fachlehrplan Physik 13 (T), gültig ab 2028/29](https://www.lehrplanplus.bayern.de/fachlehrplan/fos/13/physik/t_gueltig_ab_28_29), Snapshot `curriculum-t.html`, SHA-256 `c40a73d4106452b24aa8b33798f0b002da6b4cfb1ec9063df14e99137add2fb8`.
 
-| Ausbildungsrichtung | Lernbereich | Stunden | Erwartungen | Lektionen |
-| --- | --- | ---: | ---: | ---: |
-| T | 1 Geladene mikroskopische Teilchen in elektrischen und magnetischen Feldern | 20 | 4 | 6 |
-| T | 2 Elektromagnetische Schwingungen und Wellen | 45 | 8 | 9 |
-| T | 3 Quanten- und Atomphysik | 55 | 9 | 11 |
-| T | 4 Kernphysik | 20 | 5 | 6 |
-| **Summe** | | **140** | **26** | **32** |
+### Lehrplan bis 2027/28 (gültig ab 2019/20)
 
-`coverage.json` enthält 26 Zeilen, alle für Technik, mit den Ankern 365863,
-365866, 365867 und 365868. `scripts/check-curriculum.mjs` normalisiert den
-sichtbaren Text des Snapshots (Dialoge und Formelbilder eingeschlossen) und
-meldet „26 rows, 0 not found“; der Snapshot-Hash stimmt. Die
-Kompetenzerwartungen stehen wortgleich in der Matrix.
+| Lernbereich | Stunden | Erwartungen | Lektionen |
+| --- | ---: | ---: | ---: |
+| 1 Geladene Teilchen in elektrischen und magnetischen Feldern | 20 | 3 | 8 |
+| 2 Elektromagnetische Schwingungen und Wellen | 40 | 11 | 13 |
+| 3 Quanten- und Atomphysik | 55 | 8 | 12 |
+| 4 Kernphysik | 25 | 7 | 8 |
+| **Summe** | **140** | **29** | **41** |
 
-**Abgrenzung zum bisherigen Plan.** Für die Jahrgänge bis 2027/28 gilt noch
-der 2019/20 in Kraft getretene Fachlehrplan Physik 13 (T). Wie bei
-Mathematik 13 (gültig ab 2028/29) folgt dieses Paket dem neuen, am 14.12.2026
-veröffentlichten Nachfolgeplan. Der neue Plan ersetzt unter anderem die
-Rückkopplung und gekoppelte Schwingkreise durch eine stärkere Betonung der
-Quanten- und Atomphysik: Schrödingergleichung, eindimensionaler Potenzialtopf,
-Pauli-Prinzip, digitale Potenzialsimulation, Röntgenspektren mit Moseley-Gesetz
-und Kristallmethoden. Der alte Plan und der neue Plan 12 (gültig ab
-2027/28, siehe `docs/physik-fos-12-coverage.md`) sind nicht Grundlage dieses
-Pakets.
+### Lehrplan ab 2028/29
+
+| Lernbereich | Stunden | Erwartungen | Lektionen |
+| --- | ---: | ---: | ---: |
+| 1 Geladene mikroskopische Teilchen in elektrischen und magnetischen Feldern | 20 | 4 | 6 |
+| 2 Elektromagnetische Schwingungen und Wellen | 45 | 8 | 9 |
+| 3 Quanten- und Atomphysik | 55 | 9 | 11 |
+| 4 Kernphysik | 20 | 5 | 6 |
+| **Summe** | **140** | **26** | **32** |
+
+`coverage.json` enthält 55 Zeilen (29 alt, 26 neu) und 8 Bereiche. Die Anker
+sind alt 125484, 125457, 125482, 125495 und neu 365863, 365866, 365867,
+365868. `scripts/check-curriculum.mjs` normalisiert den sichtbaren Text beider
+Snapshots und meldet „alt: 29 rows, 0 not found“, „neu: 26 rows, 0 not found“;
+beide SHA-256-Werte stimmen. Die Kompetenzerwartungen stehen wortgleich in der
+Matrix.
+
+## Wie unterschiedlich sind die Lehrpläne?
+
+Die beiden Pläne sind **nicht völlig verschieden, aber deutlich verschieden**.
+Vier Lernbereiche, viele Grundbegriffe und 32 Lektionen sind gemeinsam; der
+alte Plan hat 3 Kompetenzerwartungen mehr (29 statt 26), andere Stundengewichte
+(LB 2: 40 statt 45 Stunden, LB 4: 25 statt 20 Stunden) und neun zusätzliche
+Lektionen. Die wesentlichen Unterschiede:
+
+- **Lernbereich 1 (20 Stunden):** Der alte Plan betont Millikan-Versuch,
+  Ladungsquantelung, Elementarladung, Fadenstrahlrohr und die Bedeutung von
+  Großanlagen wie CERN einschließlich gesellschaftspolitischer Bewertung
+  (`ef-ladung`, `ef-forschung`). Der neue Plan formuliert stattdessen die
+  Modellierung der elektrischen Beschleunigung und die Herleitung der
+  Lorentzkraft aus der Leiterkraft stärker als eigene Erwartungen; Bucherer
+  und relativistische Effekte sind in beiden Plänen enthalten.
+- **Lernbereich 2 (alt 40, neu 45 Stunden):** Der alte Plan hat 11 statt 8
+  Erwartungen. Zusätzlich verlangt er Rückkopplung nach Alexander Meißner zur
+  Erzeugung ungedämpfter Schwingungen, induktiv gekoppelte Schwingkreise und
+  drahtlose Energieübertragung, die Bewertung von Risiken und Schutzmaßnahmen
+  nichtionisierender Strahlung sowie selbständig geplante Interferenzexperimente
+  zur Bestimmung von Gitterkonstanten periodischer Strukturen (z. B. optische
+  Datenträger). Dafür wurden `ew-rueckkopplung`, `ew-gekoppelt`, `ew-strahlung`
+  und `ew-anwendung` ergänzt. Der neue Plan betont Gang- und Phasenunterschied
+  sowie die Hauptmaxima am Gitter und lässt die genannten Anwendungen weg.
+- **Lernbereich 3 (55 Stunden in beiden Plänen):** Der alte Plan nennt die
+  Heisenbergsche Unbestimmtheitsrelation für Ort und Impuls, Fullerene als
+  schwere Quantenobjekte sowie zwei- und dreidimensionale Potenzialtöpfe
+  (`qa-mehrdimensional`) und die Auswertung von Computerprogrammen. Der neue
+  Plan teilt das Pauli-Prinzip und die Absorptions-/Emissionslinien der
+  Mehrelektronensysteme deutlicher ab, ergänzt die digitale Erkundung weiterer
+  eindimensionaler Potenziale und des Wasserstoffs im Vergleich zur
+  Serienformel und nennt bei Röntgenstrahlung ausdrücklich Ein- und
+  Drehkristallmethode.
+- **Lernbereich 4 (alt 25, neu 20 Stunden):** Der alte Plan hat 7 statt 5
+  Erwartungen. Zusätzlich verlangt er relativistische Energien für
+  Streuexperimente zur Auflösung subatomarer Strukturen (insbesondere
+  Rutherford-Streuung; `kp-streuung`), die Umwandlung von Quarks beim
+  β-Zerfall sowie die Bewertung biologischer Strahlenwirkung, von
+  Dosisgrößen, Messgeräten, nuklearmedizinischen Verfahren und
+  Strahlenschutzmaßnahmen (`kp-strahlenschutz`). Der neue Plan konzentriert
+  sich auf Kernkraft/Bindungsenergie, Kernumwandlungen, Kernreaktionen,
+  Zerfallsspektren und Abkling-/Abschirmvorgänge; beide Pläne enthalten
+  Kernspaltung, Kernfusion, Tunneleffekt, Halbwertszeit und Halbwertsdicke.
+
+Die App macht den Unterschied sichtbar: Im Lernpfad wählt man oben zwischen
+„Bis 2027/28 (gültig ab 2019/20)“ und „Ab 2028/29“. Der
+alte Plan ist Standard, weil er aktuell in der Schule gilt. Beim Umschalten
+bleibt der Fortschritt erhalten; die Lektionenzahl, die Formelsammlung, die
+Quellen des Lernbereichs und der Fußzeilen-Lehrplanlink passen sich an.
+32 Lektionen erscheinen in beiden Plänen, 9 weitere nur im alten Plan.
 
 ## Abdeckung und Grenzen
 
-- **22 Zeilen** haben den Status `implemented`: Erklärung, Modelllabor und
-  Aufgaben decken die Erwartung ab.
-- **4 Zeilen** haben den Status `supported`, weil sie ausdrücklich eigene
-  Experimente oder Messreihen verlangen:
-  - LB 2 Nr. 5 (Interferenz mit Dipolstrahlung, experimentelle
-    Wellenlängenbestimmung): quantitative Betrachtungen, Maxima/Minima und
-    Rechenaufgaben sind im Paket; das reale Dipol-Interferenzexperiment bleibt
-    im Unterricht.
-  - LB 3 Nr. 3 (Auswertung der Elektronenbeugungsröhre): Bragg-Bedingung,
-    De-Broglie-Beziehung und Auswertung von Ringradien werden an Modell- und
-    Beispieldaten geübt; Aufbau und Messung an der Röhre bleiben im Unterricht.
-  - LB 3 Nr. 4 (Fotoeffekt-Daten, Austrittsarbeit, Grenzfrequenz, h sowie
-    Compton- und Paarbildungsbilanz): Zusammenhang und Bilanz werden erklärt
-    und mit Modellwerten berechnet; die eigene Messreihe am Fotoeffekt bleibt
-    im Unterricht.
-  - LB 4 Nr. 5 (Abkling- und Abschirmvorgänge): exponentielle Kurven,
-    Halbwertszeit und Halbwertsdicke werden an Modell- und Beispieldaten
-    ausgewertet; die eigene Messreihe mit Zählrohr und Absorberplatten bleibt
-    im Unterricht.
+**Alter Lehrplan (29 Zeilen): 21 `implemented`, 8 `supported`.** `supported`
+sind:
+- LB 1 Nr. 3 (`ef-forschung`): CERN, Grundlagenforschung und
+  gesellschaftspolitische Kritik werden mit Material und Bewertungsaufgaben
+  behandelt; die eigene Recherche in vorgegebenen Quellen und die Diskussion
+  bleiben im Unterricht.
+- LB 2 Nr. 5 (`ew-dipol`): Grundschwingung, räumliche Verteilung und
+  Phasenlage werden erklärt; die qualitativen Feldlinienbilder des elektrischen
+  und magnetischen Nahfelds zu mehreren Zeitpunkten bleiben als Skizzenaufgabe
+  im Unterricht.
+- LB 2 Nr. 7 (`ew-dipol-interferenz`, `ew-lichtwelle`): quantitative
+  Interferenz, stehende Welle durch Reflexion und Ausbreitungsgeschwindigkeit
+  in Materie sind im Paket; die experimentelle Wellenlängenbestimmung mit
+  Dipolstrahlung bleibt im Unterricht.
+- LB 2 Nr. 10 (`ew-spektren`): Methoden der Spektralzerlegung, Vergleich der
+  Lichtquellen und Wellenlängenberechnungen sind im Paket; die eigene
+  experimentelle Spektralanalyse bleibt im Unterricht.
+- LB 2 Nr. 11 (`ew-gitter`, `ew-anwendung`): Planung, Auswertung und
+  technische Bewertung von Gitterkonstanten periodischer Strukturen sind im
+  Paket; das selbständig durchgeführte Interferenzexperiment bleibt im
+  Unterricht.
+- LB 3 Nr. 3 (`qa-elektronenbeugung`): Auswertung von Beugungsringen,
+  Bragg-Bedingung, De-Broglie-Gleichung und Fullerene werden an Modell- und
+  Beispieldaten bearbeitet; die Messung an der realen Röhre bleibt im
+  Unterricht.
+- LB 3 Nr. 4 (`qa-fotoeffekt`, `qa-compton`): Fotoeffekt, Austrittsarbeit,
+  Grenzfrequenz, h und Wechselwirkungen mit Materie werden erklärt und mit
+  Modellwerten berechnet; die eigene Messreihe bleibt im Unterricht.
+- LB 4 Nr. 6 (`kp-zerfallsgesetz`, `kp-abschirmung`): Abkling- und
+  Abschirmkurven, Halbwertszeit, Halbwertsdicke und technische Anwendungen
+  werden an Modell- und Beispieldaten ausgewertet; die eigene Messreihe bleibt
+  im Unterricht.
+
+**Neuer Lehrplan (26 Zeilen): 20 `implemented`, 6 `supported`.** `supported`
+sind LB 2 Nr. 3 (`ew-dipol`, Feldlinienbilder), LB 2 Nr. 5
+(`ew-dipol-interferenz`, reale Wellenlängenmessung), LB 3 Nr. 3
+(`qa-elektronenbeugung`, reale Röhre), LB 3 Nr. 4 (`qa-fotoeffekt`,
+`qa-compton`, eigene Messreihe), LB 3 Nr. 8 (`qa-potenziale`, räumliche
+Wellenfunktionen weiterer Potenziale und numerische Wasserstoffniveaus in
+einer externen Simulation) und LB 4 Nr. 5 (`kp-zerfallsgesetz`,
+`kp-abschirmung`, eigene Messreihe).
+
 - Reale Schülerexperimente, Präsentationen und Diskussionen werden nicht als
   App-Leistung behauptet. Das Versuchsnotizbuch unterstützt Planung und
   Protokollierung; die fachliche Bewertung geschieht im Unterricht.
-- **Qualitativ bleibt qualitativ.** Die Dämpfung des realen Schwingkreises
-  (LB 2 Nr. 1), das Feldlinienbild des Dipols (LB 2 Nr. 3), der Tunneleffekt
-  beim α-Zerfall (LB 4 Nr. 2) und die Beugung am Einfachspalt werden
-  qualitativ behandelt. Der Compton-Effekt erscheint mit Energie- und
-  Impulsbilanz, die Paarbildung mit der Energiebilanz ab 1,022 MeV.
+- **Qualitativ bleibt qualitativ.** Die Dämpfung des realen Schwingkreises,
+  die Feldlinienbilder des Dipols, der Tunneleffekt beim α-Zerfall und die
+  Beugung am Einfachspalt werden qualitativ behandelt. Der Compton-Effekt
+  erscheint mit Energie- und Impulsbilanz, die Paarbildung mit der
+  Energiebilanz ab 1,022 MeV.
 - Das Paket enthält keine Lehrervideos.
 
 ## Fachliche Entscheidungen
 
-**Ein Lernpfad.** Physik 13 gibt es nur in Technik (T). Die App zeigt keinen
-Ausbildungswahlschalter; jede Lektion trägt `stages: { "T": … }` und jede
-Zelle bindet `school_type: "fos"`, `grade: 13`, `track: "T"` und
-`exam_relevant: true` (Physik ist in Technik schriftliches Prüfungsfach). Die
-vier Etappen entsprechen den vier Lernbereichen.
+**Ein Lernpfad, zwei Lehrpläne.** Physik 13 gibt es nur in Technik (T). Jede
+Lektion trägt `stages: { "T": … }`; Lektionen mit `plans: ["alt"]` gehören nur
+zum alten Lehrplan, alle übrigen zu beiden. Die Zelle bindet jede Lektion mit
+`school_type: "fos"`, `grade: 13`, `track: "T"` und `exam_relevant: true`;
+die beiden Lehrpläne werden in `coverage.json` getrennt geführt.
 
 **Voraussetzungen.** FOS 11 (Bewegung, Newton'sche Gesetze, Energie) und FOS
-12 Technik (Kreisbewegung, mechanische Wellen, elektrische und magnetische
-Felder, Induktion) liefern die Grundlagen. Das Paket knüpft daran an:
-Beschleunigung im Feld, Lorentzkraft und Kreisbahn, Schwingkreis und Thomson-
-Gleichung, Interferenz am Doppelspalt, Energiebilanz und Exponentialgesetze.
-Inhalte aus Gymnasium 13 (etwa relativistische Quantenfeldtheorie,
-Kernmodelle außerhalb des eindimensionalen Potenzialtopfs oder
-Quantentechnologie) liegen außerhalb des FOS-Plans und fehlen bewusst.
+12 Technik (Kreisbewegung, mechanische Wellen, elektromagnetische Felder,
+Induktion) liefern die Grundlagen. Der alte Lehrplan führt zusätzlich zu
+Millikan, Rückkopplung, gekoppelten Kreisen, nichtionisierender Strahlung,
+mehrdimensionalen Töpfen, Streuexperimenten und Strahlenschutz. Inhalte aus
+Gymnasium 13 außerhalb der FOS-Pläne fehlen bewusst.
 
-**Laborfamilien.** Alle 32 Lektionen besitzen ein veränderbares Modelllabor
-mit zwei Vergleichssituationen. Die Labore zeigen unter anderem
-Geschwindigkeit gegen Spannung, Bahnradius gegen Flussdichte,
-Filtergeschwindigkeit, Massenspektrum, Lorentzfaktor, Schwingkreis- und
-Energieverläufe, Dipol-Strom- und Spannungsverteilung, Abstrahlungslänge,
-Interferenzkontrast, Polarisationsintensität, Gitter- und Spektralwinkel,
-Ereignisakkumulation am Doppelspalt, Welcher-Weg-Kontrast,
-Elektronenbeugungsringe, Fotoeffekt-Schwellen, Compton-Verschiebung,
-Anregungsschwelle, Wasserstoffserie, Wellenfunktionen im Potenzialtopf,
-Besetzung von Mehrelektronenniveaus, Potenzialvergleich, Röntgenspektrum,
-Bindungsenergiekurve, Strahlungsabsorption, Q-Wert, Kernspektren,
-Zerfallskurve und Abschirmkurve. Jedes Labor beginnt mit keinem erfüllten
-Ziel; die Tests öffnen beide Vergleichssituationen und belegen, dass jede
-Zielsignatur erreichbar ist. Die Rastertests prüfen jeden Regler- oder
-Auswahlwert auf endliche Zeichnung und endliche Anzeigen.
+**Laborfamilien.** Alle 41 Lektionen besitzen ein veränderbares Modelllabor mit
+zwei Vergleichssituationen. Neu für den alten Lehrplan sind unter anderem
+Millikan-Ladungsstufen, Auflösungswellenlänge, Rückkopplungs-Amplituden,
+Resonanzkurve und Phase gekoppelter Kreise, Intensitätsabfall einer Quelle,
+CD-Beugungsspurbreite, Würfel-Niveaus und Entartung, Elektronenstreuwellenlänge
+sowie Gamma-/Alpha-Äquivalentdosis. Jedes Labor beginnt mit keinem erfüllten
+Ziel; die Tests öffnen beide Vergleichssituationen und prüfen jeden Regler-
+oder Auswahlwert auf endliche Zeichnung und Anzeigen.
 
-**Rechenaufgaben.** 26 Lektions-IDs besitzen je zwei Generatoren mit eigener
-Level-1- und Level-2-Logik; sechs Lektionen bleiben ohne Rechengenerator, weil
-sie qualitativ oder experimentell angelegt sind (`ew-daempfung`, `ew-dipol`,
-`ew-lichtwelle`, `qa-welcher-weg`, `qa-potenziale`, `kp-radioaktivitaet`).
-Level 1 ist geführt mit Formelhilfe und Werten, Level 2 wechselt in
-Sachkontext, Umkehraufgabe, Einheitenwechsel oder Parameteränderung. Jeder
-Generator wird mit 80 Startwerten pro Level geprüft; die Antworten werden mit
-Dezimalkomma und Dezimalpunkt akzeptiert. Die sechs Lektionen ohne Generator
-haben weiterhin je zwei Schreibaufgaben auf zwei Niveaus.
+**Rechenaufgaben.** 31 Lektions-IDs besitzen je zwei Generatoren mit eigener
+Level-1- und Level-2-Logik (26 im neuen, 31 im alten Lehrplan); zehn Lektionen
+bleiben ohne Rechengenerator, weil sie qualitativ oder experimentell angelegt
+sind (`ew-daempfung`, `ew-dipol`, `ew-lichtwelle`, `qa-welcher-weg`,
+`qa-potenziale`, `kp-radioaktivitaet`, `ef-forschung`, `ew-rueckkopplung`,
+`ew-gekoppelt`, `ew-strahlung`). Jeder Generator wird mit 80 Startwerten pro
+Level geprüft, jede Level-2-Einheit wird über eine Einheitenprüfung mit der
+Aufgabenstellung abgeglichen; Dezimalkomma und Dezimalpunkt werden akzeptiert.
 
 ## Quellen
 
-`src/curriculum/sources.ts` nennt die vier Lehrplan-Anker des Snapshots sowie
-31 deutschsprachige Wikipedia-Seiten zu den Fachbegriffen. Am 14.12.2026 wurden
-alle 31 Wikipedia-Adressen mit `curl -sL -A "Mozilla/5.0"` abgerufen; jede
-lieferte Status 200, und die gespeicherten Titel stimmen mit den Labels in
-der App überein (Beispiele: „Lorentzkraft – Wikipedia“, „Massenspektrometrie –
+`src/curriculum/sources.ts` nennt die vier Lehrplan-Anker des alten und die
+vier des neuen Plans sowie 47 deutschsprachige Wikipedia-Seiten zu den
+Fachbegriffen. Am 14.12.2026 wurden alle 47 Wikipedia-Adressen mit
+`curl -sL -A "Mozilla/5.0"` abgerufen; jede lieferte Status 200, keine ist eine
+Begriffsklärung, und die gespeicherten Titel stimmen mit den Labels in der App
+überein (unter anderem „Lorentzkraft – Wikipedia“, „Massenspektrometrie –
 Wikipedia“, „Schrödinger-Gleichung – Wikipedia“, „Rydberg-Formel – Wikipedia“,
-„Abschirmung (Strahlung) – Wikipedia“). LEIFIphysik beantwortet automatische
-Abrufe mit 403 und ist nicht verlinkt. Die App lädt externe Seiten erst beim
-Klick auf den Link; zur Laufzeit gibt es keine externen Anfragen.
+„Abschirmung (Strahlung) – Wikipedia“, „Millikan-Versuch – Wikipedia“,
+„Starke Wechselwirkung – Wikipedia“, „Paarbildung (Physik) – Wikipedia“,
+„Nichtionisierende Strahlung – Wikipedia“ und „Rutherford-Streuung –
+Wikipedia“). LEIFIphysik beantwortet automatische Abrufe mit 403 und ist nicht
+verlinkt. Die App lädt externe Seiten erst beim Klick auf den Link; zur
+Laufzeit gibt es keine externen Anfragen.
 
 ## ZAM und Bestandsabgleich
 
-Die 32 Atome enthalten je drei Karten: zwei schnelle Abrufe (`tier1_fast`,
-davon 17 Formelkarten mit `concept_segments` in TeX und deutscher Sprechform)
-und eine Transferkarte (`tier2_synthesis`) mit `sample_solution`. Jede Karte
-verweist auf ihre Lektion `https://academy.zam-os.org/physik-fos-13/#lesson=<id>`.
-Atom- und Karten-IDs sind einmal erzeugte Crockford-Base32-ULIDs; die
-Voraussetzungskette verbindet nur auf frühere Atome. Karten und Atome
-erscheinen ausschließlich in `cell.json`.
+Die 41 Atome enthalten je drei Karten (123 Karten): zwei schnelle Abrufe
+(`tier1_fast`, davon 22 Formelkarten mit `concept_segments` in TeX und
+deutscher Sprechform) und eine Transferkarte (`tier2_synthesis`) mit
+`sample_solution`. Jede Karte verweist auf ihre Lektion
+`https://academy.zam-os.org/physik-fos-13/#lesson=<id>`. Atom- und Karten-IDs
+sind einmal erzeugte Crockford-Base32-ULIDs; die Voraussetzungskette verbindet
+nur auf frühere Atome. Karten und Atome erscheinen ausschließlich in
+`cell.json`.
 
 Eine Suche nach „Fachoberschule“, `"fos"` und `school_type: "fos"` in allen
 268 vorhandenen `*/tests/fixtures/de-by-*.json`-Schnappschüssen ergab keine
-Treffer. Deshalb gibt es keine Altkarten, `replaces`, `retired_items`,
-`replaces-de-by.json` oder `validate-migration.mjs`. Eine spätere Zuordnung zu
-einer Nachbarzelle braucht Thomas' ausdrückliche Freigabe.
+Treffer. Dieser Befund allein belegt keinen fehlenden Themenbezug, weil die
+alten `de-by`-Zellen Gymnasium, Realschule und Mittelschule betreffen.
+Maßgeblich ist die Themenüberlappung mit den Nachbarzellen:
+
+| Alte Zelle in `de-by` | Berührte Lektionen | `replaces` aus |
+| --- | --- | --- |
+| `de-by:gymnasium-11-physik-magnetfeld-lorentz-massenspektrometer-zyklotron` | `ef-lorentz`, `ef-massenspektrometer`, `ef-beschleuniger` | `physik-gymnasium-12` (2 von 4 Items) |
+| `de-by:gymnasium-11-physik-induktion-schwingkreis-wechselstrom` | `ew-schwingkreis`, `ew-energie` | `physik-gymnasium-12` (1 von 4 Items) |
+| `de-by:gymnasium-12-physik-atomphysik-bohrsches-atommodell-linien-spektren-kernspaltung` | `qa-wasserstoff`, `ew-spektren`, `kp-kernreaktionen` | `physik-gymnasium-13` (2 von 4 Items) |
+| `de-by:gymnasium-12-physik-quantenphysik-lichtelektrischer-effekt-de-broglie-heisenberg` | `qa-fotoeffekt`, `qa-elektronenbeugung`, `qa-welcher-weg` | `physik-gymnasium-13` (2 von 4 Items) |
+| `de-by:gymnasium-10-physik-kernphysik-radioaktivitaet-zerfallsgesetz` | `kp-radioaktivitaet`, `kp-zerfallsgesetz` | `physik-gymnasium-10` (2 von 4 Items) |
+| `de-by:realschule-10-physik-kernphysik-strahlung` | `kp-*` | `physik-realschule-10` (3 von 8 Items) |
+| `de-by:gymnasium-13-physik-relativitaetstheorie-zeitdilatation-laengenkontraktion-e-mc2` | `ef-bucherer` (Ruheenergie, Masse) | `physik-gymnasium-11` (1 von 4 Items) |
+
+Die bereits vergebenen Historien liegen damit bei den Gymnasium- bzw.
+Realschule-Paketen; eine erneute Beanspruchung derselben Altkarten durch
+dieses Paket wäre nach der Regel „keine Karte wird von zwei Paketen gemappt“
+ausgeschlossen. Deshalb enthält das Paket derzeit weder `replaces` noch
+`retired_items`, kein `replaces-de-by.json` und kein `validate-migration.mjs`.
+
+**Offene Frage an Thomas (Regel 6).** Mehrere der genannten Zellen sind nur
+teilweise zugeordnet; ihre übrigen Items haben keinen `replaces`-Verweis.
+Gehören eine dieser Nachbarzellen oder ihre nicht vergebenen Restitems in die
+Zuständigkeit dieses Pakets, oder bleiben sie vollständig bei den
+Gymnasium-/Realschule-Paketen? Ein Ja/Nein je Zeile genügt. Das Ergebnis wird
+nach seiner Entscheidung hier festgehalten und, falls zutreffend, in einer
+späteren Mapping-Freigabe umgesetzt; die Freigabe kann nur Thomas erteilen.
 
 ## Nachweise
 
@@ -164,40 +266,45 @@ node scripts/build-catalog.mjs /tmp/zam-academy-pfos13-catalog.json
 
 Ergebnisse:
 
-- Typprüfung ohne Befund; **96 Tests grün** (32 Modelllabore mit Raster- und
-  Zielprüfungen, 26 Aufgabengeneratoren mit je 80 Startwerten pro Level,
-  Vertragstests für Lektionen, Coverage, Quellen und Zelle).
-- **26 wortgleiche Kompetenzerwartungen, 0 fehlend**, Snapshot-Hash
-  `c40a73d4…37add2fb8` bestätigt.
-- `validate-cells.mjs` und `validate-cell.mjs` melden **32 Atome und 96 Karten**;
+- Typprüfung ohne Befund; **121 Tests grün** (41 Modelllabore mit Raster- und
+  Zielprüfungen, 31 Aufgabengeneratoren mit je 80 Startwerten pro Level und
+  einer Einheitenprüfung für Level 2, Planstandard und Planwechsel in der
+  Speicherung, Vertragstests für Lektionen, Coverage, Quellen und Zelle).
+- **55 wortgleiche Kompetenzerwartungen, 0 fehlend** (29 alt, 26 neu); beide
+  Snapshot-Hashes stimmen (`644fc296…7895e3ab`, `c40a73d4…37add2fb8`).
+- `validate-cells.mjs` und `validate-cell.mjs` melden **41 Atome und 123 Karten**;
   jede Karte wird eingeschrieben, die zweite Installation ändert nichts, alle
   Karten verweisen auf ihre Lektion, keine Ersetzungen oder Stilllegungen.
 - Beide Paketprüfungen (`app` und `cells`) laufen grün; die Root-Suite hat
   **89/89 Tests** bestanden; `package-version.mjs` meldet „Every changed
-  package raised its version.“; der Katalog enthält 238 Zellen.
-- `dist/index.html` hat 287,29 kB (gzip 86,71 kB); das Offline-ZIP
+  package raised its version.“; der Katalog enthält 240 Zellen.
+- `dist/index.html` hat 357,12 kB (gzip 106,78 kB); das Offline-ZIP
   `ZAM-Academy-Physik-13-FOS-offline.zip` enthält dieselbe Einzeldatei und
   `verify-release.mjs` bestätigt den Abschluss.
+- **Quellen:** Alle 47 Wikipedia-Adressen lieferten Status 200, keine ist eine
+  Begriffsklärung; alle Labels stimmen mit den echten Seitentiteln überein.
+  Beide Lehrplan-URLs liefern Status 200.
 
-**Gebaute App.** Headless Chrome hat alle 32 Lektionen auf Level 1 und 2
-(64 Seiten) mit `--dump-dom` geprüft: Jede Seite enthält den erwarteten
+**Gebaute App.** Headless Chrome hat alle 41 Lektionen auf Level 1 und 2
+(**82 Seiten**) mit `--dump-dom` geprüft: Jede Seite enthält den erwarteten
 Lektionstitel, die Aufgabenstellung des Levels, das Modell-SVG, Schnellcheck,
 Werkstatt und die passende Rechen- oder Schreibaufgabe; `NaN`, `undefined`,
-`Infinity` und doppelt codierte Entities fehlen im gerenderten `<main>`.
-Lernpfad, Formelsammlung, Versuchsnotizbuch und Lektionen (`ef-beschleunigen`
-hell, `qa-roentgen` dunkel) wurden zusätzlich als Bildschirmfotos geprüft:
-Überschriften, Diagramme, Regler, Aufgaben und Navigation sind in beiden
-Farbschemata sichtbar; die vier Etappen tragen ihre eigenen Akzentfarben.
+`Infinity` und doppelt codierte Entities fehlen im gerenderten `<main>` — 82
+Seiten, 0 Befunde. Zusätzlich wurden die Lernpfade für beide Pläne geprüft:
+Der Standard zeigt 41 Lektionen im alten Lehrplan, `?plan=neu` zeigt 32
+Lektionen im neuen Lehrplan, der Umschalter steht auf dem passenden Wert und
+der Fußzeilen-Lehrplanlink wechselt mit. Bildschirmfotos des Lernpfads (alt und
+neu) sowie der alten Lektion `ef-ladung` wurden angesehen.
 
 ## Offen
 
 - Kein Lehrer und keine Lehrerin hat die Inhalte geprüft; Version 0.0 zeigt
   die offene Lehrkraftprüfung.
-- Das Paket folgt dem Plan gültig ab 2028/29. Für einen Einsatz in den
-  Schuljahren bis 2027/28 wäre der alte Plan (2019/20) mit seinen
-  zusätzlichen Inhalten zu prüfen.
-- Die vier `supported`-Zeilen mit eigenem Experimentanteil werden erst im
+- Beide Lehrpläne sind umschaltbar; der alte Lehrplan (gültig ab 2019/20) ist
+  Standard, weil er aktuell in der Schule verwendet wird. Der neue Lehrplan
+  (gültig ab 2028/29) ist vollständig mit 32 Lektionen enthalten.
+- Die 8 `supported`-Zeilen des alten und 6 `supported`-Zeilen des neuen
+  Lehrplans mit Experiment-, Skizzen- oder Simulationsanteil werden erst im
   Unterricht vollständig erreicht; das Paket behauptet keine Durchführung.
-- Eine Zuordnung von Nachbarzellen (etwa künftiger BOS-13- oder alter
-  `de-by`-Karten) ist nicht Teil dieses Pakets und wäre Thomas zur Entscheidung
-  vorzulegen.
+- Die Zuordnung der überlappenden Nachbarzellen bzw. ihrer nicht vergebenen
+  Restitems wartet auf Thomas' Entscheidung (Tabelle und Frage oben).

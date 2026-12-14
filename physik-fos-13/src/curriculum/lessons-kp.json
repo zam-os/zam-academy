@@ -1,12 +1,14 @@
 [
   {
     "id": "kp-kernaufbau",
-    "stages": { "T": "kp" },
+    "stages": {
+      "T": "kp"
+    },
     "title": "Kernaufbau, starke Kernkraft und Bindungsenergie",
     "period": "Ph13 LB 4 (T) · Kernphysik",
     "intro": "Erkläre Stabilität und Energiegewinn bei Kernspaltung und Kernfusion mit der Bindungsenergie pro Nukleon.",
     "paragraphs": [
-      "Ein Atomkern besteht aus Z Protonen und N Neutronen; beide heißen Nukleonen. Die Gesamtzahl der Nukleonen ist die Massenzahl A = Z + N. Kerne mit gleicher Protonenzahl, aber verschiedener Neutronenzahl heißen Isotope. Im Nuklidkarten-Diagramm trägt man Z gegen N auf: Stabile Kerne liegen in einem schmalen Band, das für schwere Kerne mehr Neutronen als Protonen enthält, weil die elektrische Abstoßung der Protonen mit der Kernladungszahl wächst.",
+      "Ein Atomkern besteht aus Z Protonen und N Neutronen; beide heißen Nukleonen. Protonen und Neutronen bestehen aus Quarks: Ein Proton setzt sich aus zwei Up-Quarks und einem Down-Quark zusammen, ein Neutron aus einem Up-Quark und zwei Down-Quarks. Die Gesamtzahl der Nukleonen ist die Massenzahl A = Z + N. Kerne mit gleicher Protonenzahl, aber verschiedener Neutronenzahl heißen Isotope. Im Nuklidkarten-Diagramm trägt man Z gegen N auf: Stabile Kerne liegen in einem schmalen Band, das für schwere Kerne mehr Neutronen als Protonen enthält, weil die elektrische Abstoßung der Protonen mit der Kernladungszahl wächst.",
       "Zusammengehalten werden die Nukleonen von der starken Kernkraft. Sie hat eine sehr kurze Reichweite von nur wenigen Femtometern, ist aber viel stärker als die elektrische Abstoßung. Dabei ist sie ladungsunabhängig: Proton-Proton-, Neutron-Neutron- und Proton-Neutron-Paare werden im gleichen Abstand gleich stark angezogen. Bei noch kleineren Abständen wirkt eine abstoßende Komponente; oberhalb von etwa 83 Protonen überwiegt die Coulomb-Abstoßung so stark, dass es keine stabilen Kerne mehr gibt.",
       "Die Masse eines Kerns ist kleiner als die Summe der Massen seiner freien Protonen und Neutronen. Diese fehlende Masse heißt Massendefekt Δm. Nach der Äquivalenz von Masse und Energie entspricht sie der Bindungsenergie E_B = Δm c². Mit der atomaren Masseneinheit u gilt 1 u = 1,66054 · 10⁻²⁷ kg = 931,5 MeV/c². Die Bindungsenergie pro Nukleon E_B/A ist ein Maß für die Stabilität eines Kerns. Sie steigt bei leichten Kernen stark an, erreicht beim Eisen-56 mit etwa 8,8 MeV pro Nukleon ihr Maximum und sinkt bei schweren Kernen langsam ab.",
       "Beispiel. Ein Helium-4-Kern besteht aus zwei Protonen und zwei Neutronen. Mit den Atom- und Neutronmassen ergibt sich Δm = 2 · 1,007825 u + 2 · 1,008665 u − 4,002603 u = 0,030377 u. Das entspricht E_B = 0,030377 · 931,5 MeV ≈ 28,30 MeV, also E_B/A ≈ 7,08 MeV pro Nukleon. Verschmelzen leichte Kerne zu Kernen näher am Eisenmaximum, wird Bindungsenergie frei (Kernfusion). Spaltet ein schwerer Kern in mittelschwere Bruchstücke, steigt ebenfalls die Bindungsenergie pro Nukleon und Energie wird frei (Kernspaltung)."
@@ -19,7 +21,13 @@
       "1 u = 1,66054 · 10⁻²⁷ kg = 931,5 MeV/c²",
       "E_B/A = Bindungsenergie pro Nukleon"
     ],
-    "sourceIds": ["lp-kp", "wiki-kernkraft", "wiki-kernspaltung", "wiki-kernfusion"],
+    "sourceIds": [
+      "lp-kp-alt",
+      "lp-kp",
+      "wiki-kernkraft",
+      "wiki-kernspaltung",
+      "wiki-kernfusion"
+    ],
     "quiz": {
       "question": "Warum setzen sowohl Kernfusion leichter Kerne als auch Kernspaltung schwerer Kerne Energie frei?",
       "answer": "Weil beide Wege zu Kernen mit größerer Bindungsenergie pro Nukleon führen, die näher am Eisenmaximum liegen.",
@@ -33,7 +41,10 @@
       "kind": "classify",
       "title": "Kernspaltung oder Kernfusion?",
       "instruction": "Ordne die Beschreibung dem passenden Kernprozess zu.",
-      "categories": ["Kernspaltung", "Kernfusion"],
+      "categories": [
+        "Kernspaltung",
+        "Kernfusion"
+      ],
       "entries": [
         {
           "text": "Ein schwerer Kern zerfällt in mittelschwere Bruchstücke.",
@@ -86,13 +97,15 @@
   },
   {
     "id": "kp-radioaktivitaet",
-    "stages": { "T": "kp" },
+    "stages": {
+      "T": "kp"
+    },
     "title": "Radioaktive Strahlung und Kernumwandlung",
     "period": "Ph13 LB 4 (T) · Kernphysik",
     "intro": "Ordne α-, β- und γ-Strahlung den Kernumwandlungen zu und erkläre ihren Ursprung im Kernpotenzial.",
     "paragraphs": [
       "Instabile Kerne wandeln sich spontan in andere Kerne um und senden dabei radioaktive Strahlung aus. Beim α-Zerfall hinterlässt ein schwerer Kern ein Helium-4-Kern ^4_2He, also zwei Protonen und zwei Neutronen; Massenzahl und Ladungszahl des Tochterkerns sinken um 4 beziehungsweise 2. Im Modell eines eindimensionalen endlich hohen Potenzialtopfs sitzt der Alpha-Kern bereits im Kern; seine Energie reicht nicht über die elektrische Coulomb-Barriere, er kann sie aber durch den Tunneleffekt mit einer gewissen Wahrscheinlichkeit durchdringen. Deshalb hängen die Halbwertszeiten von Alpha-Strahlern sehr stark von der Zerfallsenergie ab.",
-      "Beim β⁻-Zerfall wandelt sich ein Neutron in ein Proton um: n → p + e⁻ + ν̄ₑ. Der Kern verliert ein Neutron und gewinnt ein Proton; die Massenzahl A bleibt gleich, die Kernladungszahl Z steigt um 1. Das emittierte Elektron heißt Betastrahlung; zusätzlich entweicht ein Antineutrino. Beim β⁺-Zerfall wird ein Proton in ein Neutron umgewandelt: p → n + e⁺ + νₑ; die Kernladungszahl sinkt um 1. Das Positron ist das Antiteilchen des Elektrons. Bei beiden Prozessen wirkt die schwache Wechselwirkung; die Elektronen stammen nicht aus der Atomhülle. Ein angeregter Tochterkern gibt überschüssige Energie als γ-Quant ab, ohne A oder Z zu ändern.",
+      "Beim β⁻-Zerfall wandelt sich ein Neutron in ein Proton um: n → p + e⁻ + ν̄ₑ. Auf Quarkebene geht dabei ein Down-Quark in ein Up-Quark über; beim β⁺-Zerfall wird umgekehrt ein Up-Quark in ein Down-Quark umgewandelt. Der Kern verliert ein Neutron und gewinnt ein Proton; die Massenzahl A bleibt gleich, die Kernladungszahl Z steigt um 1. Das emittierte Elektron heißt Betastrahlung; zusätzlich entweicht ein Antineutrino. Beim β⁺-Zerfall wird ein Proton in ein Neutron umgewandelt: p → n + e⁺ + νₑ; die Kernladungszahl sinkt um 1. Das Positron ist das Antiteilchen des Elektrons. Bei beiden Prozessen wirkt die schwache Wechselwirkung; die Elektronen stammen nicht aus der Atomhülle. Ein angeregter Tochterkern gibt überschüssige Energie als γ-Quant ab, ohne A oder Z zu ändern.",
       "Die Strahlungsarten lassen sich durch ihre Ladung, Masse und Wechselwirkung unterscheiden. α-Teilchen sind schwer, doppelt positiv geladen und ionisieren sehr stark; sie werden bereits von Papier oder Haut aufgehalten. β⁻-Teilchen sind leichte, einfach negative Elektronen und durchdringen einige Millimeter Aluminium; β⁺-Teilchen zerstrahlen nach kurzer Zeit mit Hüllenelektronen zu zwei γ-Quanten von je 511 keV. γ-Strahlung ist elektromagnetisch, ungeladen und wird erst von mehreren Zentimetern Blei deutlich geschwächt. Im elektrischen oder magnetischen Feld werden α- und β-Strahlung abgelenkt, γ-Strahlung nicht. Detektoren wie Zählrohr, Szintillationszähler, Nebelkammer oder Halbleiterspektrometer weisen die Strahlung nach und messen Energien.",
       "Beispiel. Uran-238 zerfällt unter Emission eines Alpha-Teilchens zu Thorium-234: ^238_92U → ^234_90Th + ^4_2He. Kohlenstoff-14 zerfällt unter β⁻-Emission zu Stickstoff-14: ^14_6C → ^14_7N + e⁻ + ν̄ₑ. Ein angeregter Tochterkern, der nach einem Zerfall ein Gammaquant aussendet, ändert dabei weder Massenzahl noch Protonenzahl."
     ],
@@ -104,7 +117,12 @@
       "γ-Übergang: angeregter Kern → Grundzustand + γ (A und Z unverändert)",
       "Nachweis: Ablenkung im Feld, Absorption, Zählrohr, Spektrometer"
     ],
-    "sourceIds": ["lp-kp", "wiki-radioaktivitaet", "wiki-tunneleffekt"],
+    "sourceIds": [
+      "lp-kp-alt",
+      "lp-kp",
+      "wiki-radioaktivitaet",
+      "wiki-tunneleffekt"
+    ],
     "quiz": {
       "question": "Welche Strahlung wird in einem Magnetfeld nicht abgelenkt und durchdringt mehrere Zentimeter Blei?",
       "answer": "Gammastrahlung, weil sie ungeladen ist und als energiereiches Photon erst von viel Material geschwächt wird.",
@@ -118,7 +136,10 @@
       "kind": "classify",
       "title": "Geladen oder ungeladen?",
       "instruction": "Ordne die Strahlungsart nach ihrer Ladung und Ablenkbarkeit im Feld zu.",
-      "categories": ["Geladen und im Feld ablenkbar", "Ungeladen und nicht im Feld ablenkbar"],
+      "categories": [
+        "Geladen und im Feld ablenkbar",
+        "Ungeladen und nicht im Feld ablenkbar"
+      ],
       "entries": [
         {
           "text": "Alphastrahlung aus Heliumkernen",
@@ -170,7 +191,9 @@
   },
   {
     "id": "kp-kernreaktionen",
-    "stages": { "T": "kp" },
+    "stages": {
+      "T": "kp"
+    },
     "title": "Kernreaktionen und Energiebilanz",
     "period": "Ph13 LB 4 (T) · Kernphysik",
     "intro": "Stelle Kernreaktionsgleichungen auf und klassifiziere sie mit Massendefekt und Q-Wert.",
@@ -188,7 +211,11 @@
       "Q > 0: exotherm (Energie freigesetzt)",
       "Q < 0: endotherm (Energie muss zugeführt werden)"
     ],
-    "sourceIds": ["lp-kp", "wiki-kernreaktion"],
+    "sourceIds": [
+      "lp-kp-alt",
+      "lp-kp",
+      "wiki-kernreaktion"
+    ],
     "quiz": {
       "question": "Was bedeutet ein positiver Q-Wert einer Kernreaktion?",
       "answer": "Die Produkte sind leichter als die Ausgangskerne; die Massendifferenz tritt als Energie auf.",
@@ -202,7 +229,10 @@
       "kind": "classify",
       "title": "Exotherm oder endotherm?",
       "instruction": "Beurteile die Energiebilanz der Kernreaktion.",
-      "categories": ["Exotherm", "Endotherm"],
+      "categories": [
+        "Exotherm",
+        "Endotherm"
+      ],
       "entries": [
         {
           "text": "Die Masse der Produkte ist kleiner als die Masse der Ausgangsteilchen.",
@@ -255,7 +285,9 @@
   },
   {
     "id": "kp-zerfallsspektren",
-    "stages": { "T": "kp" },
+    "stages": {
+      "T": "kp"
+    },
     "title": "Energiespektren bei α- und β-Zerfall",
     "period": "Ph13 LB 4 (T) · Kernphysik",
     "intro": "Erkläre kontinuierliche Betaspektren, scharfe Alphalinien und die Gamma-Strahlung angeregter Tochterkerne.",
@@ -273,7 +305,11 @@
       "β-Spektrum: E_e + E_ν̄ = Q (kontinuierlich, E_e von 0 bis E_max)",
       "γ-Linie: E_γ = E_oben − E_unten = h f (diskret)"
     ],
-    "sourceIds": ["lp-kp", "wiki-radioaktivitaet"],
+    "sourceIds": [
+      "lp-kp-alt",
+      "lp-kp",
+      "wiki-radioaktivitaet"
+    ],
     "quiz": {
       "question": "Warum ist das Energiespektrum der Betaelektronen kontinuierlich, das der Alphateilchen aber diskret?",
       "answer": "Beim Betazerfall teilen sich drei Teilchen die Energie; das Antineutrino trägt einen variablen Anteil. Beim Alphazerfall gibt es nur Tochterkern und Alphateilchen.",
@@ -287,7 +323,10 @@
       "kind": "classify",
       "title": "Diskret oder kontinuierlich?",
       "instruction": "Ordne das Spektrum der passenden Form zu.",
-      "categories": ["Diskretes Spektrum", "Kontinuierliches Spektrum"],
+      "categories": [
+        "Diskretes Spektrum",
+        "Kontinuierliches Spektrum"
+      ],
       "entries": [
         {
           "text": "Alphateilchen aus Americium-241",
@@ -340,7 +379,9 @@
   },
   {
     "id": "kp-zerfallsgesetz",
-    "stages": { "T": "kp" },
+    "stages": {
+      "T": "kp"
+    },
     "title": "Abklingkurven und Halbwertszeit",
     "period": "Ph13 LB 4 (T) · Kernphysik",
     "intro": "Werte Messreihen eines radioaktiven Zerfalls aus und bestimme Halbwertszeit und Aktivität.",
@@ -358,7 +399,12 @@
       "N nach n Halbwertszeiten: N₀/2ⁿ",
       "1 Bq = 1 Zerfall pro Sekunde"
     ],
-    "sourceIds": ["lp-kp", "wiki-halbwertszeit", "wiki-radioaktivitaet"],
+    "sourceIds": [
+      "lp-kp-alt",
+      "lp-kp",
+      "wiki-halbwertszeit",
+      "wiki-radioaktivitaet"
+    ],
     "quiz": {
       "question": "Eine Probe hat die Halbwertszeit 10 Tage. Welcher Anteil der ursprünglichen Aktivität ist nach 30 Tagen noch vorhanden?",
       "answer": "Ein Achtel, weil 30 Tage drei Halbwertszeiten sind.",
@@ -372,7 +418,10 @@
       "kind": "classify",
       "title": "Halbwertszeit oder Aktivität?",
       "instruction": "Ordne die Aussage der passenden Größe zu.",
-      "categories": ["Halbwertszeit", "Aktivität"],
+      "categories": [
+        "Halbwertszeit",
+        "Aktivität"
+      ],
       "entries": [
         {
           "text": "Zeit, nach der die Hälfte der Kerne zerfallen ist",
@@ -425,7 +474,9 @@
   },
   {
     "id": "kp-abschirmung",
-    "stages": { "T": "kp" },
+    "stages": {
+      "T": "kp"
+    },
     "title": "Abschirmung und Halbwertsdicke",
     "period": "Ph13 LB 4 (T) · Kernphysik",
     "intro": "Werte Abschirmkurven aus und bestimme Halbwertsdicke und Wechselwirkungen der Strahlung mit Materie.",
@@ -443,7 +494,12 @@
       "nach n Halbwertsdicken: I = I₀/2ⁿ",
       "Wechselwirkung: Fotoeffekt, Compton-Streuung, Paarbildung; Ionisation, Bremsstrahlung"
     ],
-    "sourceIds": ["lp-kp", "wiki-abschirmung", "wiki-halbwertszeit"],
+    "sourceIds": [
+      "lp-kp-alt",
+      "lp-kp",
+      "wiki-abschirmung",
+      "wiki-halbwertszeit"
+    ],
     "quiz": {
       "question": "Was geschieht mit der Halbwertsdicke eines Absorbers, wenn du eine höhere Gammastrahlungsenergie verwendest?",
       "answer": "Sie wird meist größer, weil hochenergetische Photonen schwerer absorbiert werden.",
@@ -457,7 +513,10 @@
       "kind": "classify",
       "title": "Photonenwechselwirkung zuordnen",
       "instruction": "Ordne die Beschreibung der passenden Wechselwirkung zu.",
-      "categories": ["Fotoeffekt oder Compton-Streuung", "Paarbildung"],
+      "categories": [
+        "Fotoeffekt oder Compton-Streuung",
+        "Paarbildung"
+      ],
       "entries": [
         {
           "text": "Ein Photon schlägt ein Elektron aus der Atomhülle heraus und verschwindet dabei.",
@@ -508,5 +567,213 @@
     },
     "model": "kp-abschirmung",
     "calculation": "kp-abschirmung"
+  },
+  {
+    "id": "kp-streuung",
+    "stages": {
+      "T": "kp"
+    },
+    "plans": [
+      "alt"
+    ],
+    "title": "Streuexperimente und Auflösung subatomarer Strukturen",
+    "period": "Ph13 LB 4 (T) · Kernphysik",
+    "intro": "Berechne, welche Energie nötig ist, um kleinere Strukturen mit Teilchenstrahlen aufzulösen.",
+    "paragraphs": [
+      "Im Rutherford-Streuexperiment schießt man Alpha-Teilchen aus einer radioaktiven Quelle auf eine sehr dünne Goldfolie. Die meisten Teilchen fliegen nahezu ungehindert durch die Folie; ein kleiner Bruchteil wird jedoch stark abgelenkt, einige sogar um mehr als 90° zurückgestreut. Rutherford schloss daraus, dass die positive Ladung und fast die gesamte Masse des Atoms in einem sehr kleinen Kern konzentriert sind, während der größte Teil des Atomvolumens leer ist.",
+      "Um immer kleinere Strukturen zu untersuchen, braucht man Teilchen mit immer kürzerer de-Broglie-Wellenlänge λ = h/p. Eine Struktur kann nur dann aufgelöst werden, wenn die Wellenlänge höchstens so groß wie die Struktur ist. Für ein Teilchen mit Impuls p gilt p c = √(E_gesamt² − (m₀c²)²); bei hohen Energien ist E_gesamt näherungsweise p c und die Wellenlänge λ ≈ h c/E_gesamt. Mit h c ≈ 1239,84 MeV·fm = 1,23984 GeV·fm lässt sich die erforderliche Energie abschätzen.",
+      "Beschleuniger erhöhen den Impuls geladener Teilchen mit elektrischen Feldern und halten sie mit Magneten auf der Bahn; für die Kreisbahn gilt p = qBr. Für die Auflösung eines Atomkerns von einigen Femtometern genügen Elektronen mit einigen zehn bis hundert Megaelektronvolt. Um Quarks und innere Strukturen der Nukleonen bei etwa 0,001 fm zu untersuchen, sind Energien im GeV-Bereich und entsprechend große Beschleuniger nötig. Rutherford-Streuung ist damit das historische Vorbild moderner Streuexperimente.",
+      "Beispiel. Ein Elektron mit der kinetischen Energie 100 MeV hat näherungsweise den Impuls p c ≈ 100 MeV. Seine de-Broglie-Wellenlänge beträgt λ ≈ 1239,84 MeV·fm / 100 MeV ≈ 12,4 fm. Sie ist damit vergleichbar mit einem mittelgroßen Atomkern und deutlich kleiner als ein Atom; um eine Struktur von 1 fm aufzulösen, braucht man entsprechend etwa die zehnfache Energie, also rund 1 GeV."
+    ],
+    "takeaway": "Die Auflösung einer Streuanordnung ist durch die de-Broglie-Wellenlänge λ = h/p begrenzt; je kleiner die zu untersuchende Struktur, desto größer müssen Impuls und Energie sein.",
+    "formulas": [
+      "λ = h/p = h c/(p c)",
+      "p c = √(E_gesamt² − (m₀c²)²)",
+      "E_gesamt = E_kin + m₀ c²",
+      "p = q B r (Ablenkung im Magnetfeld)",
+      "h c ≈ 1239,84 MeV·fm = 1,23984 GeV·fm"
+    ],
+    "sourceIds": [
+      "lp-kp-alt",
+      "wiki-rutherford",
+      "wiki-beschleuniger"
+    ],
+    "quiz": {
+      "question": "Warum benötigt man für die Untersuchung immer kleinerer Strukturen höhere Teilchenenergien?",
+      "answer": "Weil die de-Broglie-Wellenlänge mit wachsendem Impuls kleiner wird und nur Wellenlängen kleiner als die Struktur sie auflösen können.",
+      "wrong": [
+        "Weil höhere Energie die Ladung der Teilchen vergrößert.",
+        "Weil die Lichtgeschwindigkeit in Beschleunigern überschritten wird."
+      ],
+      "explanation": "λ = h/p: Mehr Energie bedeutet mehr Impuls und damit kürzere Wellenlänge; kleinere Strukturen brauchen kürzere Wellen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Beobachtung oder Folgerung?",
+      "instruction": "Ordne die Aussagen zum Rutherford-Experiment der passenden Kategorie zu.",
+      "categories": [
+        "Beobachtung am Experiment",
+        "Folgerung für das Atommodell"
+      ],
+      "entries": [
+        {
+          "text": "Die meisten Alpha-Teilchen fliegen nahezu ungehindert durch die Goldfolie.",
+          "target": 0,
+          "feedback": "Das beobachtet man direkt am Leuchtschirm."
+        },
+        {
+          "text": "Im Atom konzentriert sich die positive Ladung in einem sehr kleinen Kern.",
+          "target": 1,
+          "feedback": "Das ist Rutherfords Schluss aus den großen Ablenkwinkeln."
+        },
+        {
+          "text": "Ein kleiner Bruchteil der Alpha-Teilchen wird um mehr als 90° zurückgestreut.",
+          "target": 0,
+          "feedback": "Diese seltenen Ereignisse wurden am Schirm beobachtet."
+        },
+        {
+          "text": "Der größte Teil des Atomvolumens ist leer.",
+          "target": 1,
+          "feedback": "Daraus erklärt sich, warum die meisten Teilchen die Folie fast unbehindert durchqueren."
+        }
+      ],
+      "conclusion": "Aus den überwiegend geraden Durchgängen und den seltenen großen Ablenkungen folgte das Kern-Hülle-Modell des Atoms."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell die kinetische Energie des Elektrons auf 100 MeV ein. Lies den Impuls und die Wellenlänge ab und prüfe λ mit h c ≈ 1239,84 MeV·fm. Vergleiche mit einem Atomkern von etwa 10 fm Durchmesser.",
+        "hints": [
+          "Für ein Elektron ist die Ruheenergie 0,511 MeV, bei 100 MeV ist p c fast gleich der kinetischen Energie.",
+          "Teile 1239,84 MeV·fm durch p c in MeV."
+        ],
+        "model": "Bei 100 MeV zeigt das Modell p c ≈ 100,7 MeV und λ ≈ 12,3 fm. Die Rechnung 1239,84/100,7 ≈ 12,3 bestätigt den Wert. Die Wellenlänge ist etwas größer als ein typischer Atomkern von etwa 10 fm Durchmesser; für eine klarere Auflösung wäre eine etwas höhere Energie nötig.",
+        "criteria": [
+          "p c und λ am Modell abgelesen",
+          "λ mit h c/p c nachgerechnet",
+          "Auflösungsbedingung λ ≤ Strukturgröße angewendet"
+        ]
+      },
+      "2": {
+        "prompt": "Um eine Struktur von 1,0 fm aufzulösen, soll ein Elektron mit einer de-Broglie-Wellenlänge von höchstens 1,0 fm verwendet werden. Berechne den nötigen Impuls p c und die Gesamtenergie in GeV. Vergleiche mit der Ruheenergie des Elektrons und erkläre, warum die Näherung E ≈ p c hier gut ist.",
+        "hints": [
+          "Nutze p c = h c/λ mit h c = 1239,84 MeV·fm.",
+          "Die Gesamtenergie folgt aus E² = (p c)² + (m₀c²)² mit m₀c² = 0,511 MeV."
+        ],
+        "model": "Für λ = 1,0 fm ist p c = 1239,84 MeV ≈ 1,24 GeV. Die Ruheenergie des Elektrons ist mit 0,511 MeV rund 2400-mal kleiner; deshalb ist E ≈ p c ≈ 1,24 GeV und die relativistische Näherung E ≈ p c ist hier sehr gut. Die kinetische Energie liegt fast bei 1,24 GeV.",
+        "criteria": [
+          "p c ≈ 1,24 GeV berechnet",
+          "Vergleich mit der Ruheenergie von 0,511 MeV",
+          "Begründung der Näherung E ≈ p c genannt"
+        ]
+      }
+    },
+    "model": "kp-streuung",
+    "calculation": "kp-streuung"
+  },
+  {
+    "id": "kp-strahlenschutz",
+    "stages": {
+      "T": "kp"
+    },
+    "plans": [
+      "alt"
+    ],
+    "title": "Strahlungsdosis, Medizin und Strahlenschutz",
+    "period": "Ph13 LB 4 (T) · Kernphysik",
+    "intro": "Bewerte die Wirkung ionisierender Strahlung auf Gewebe und begründe Strahlenschutzmaßnahmen.",
+    "paragraphs": [
+      "Ionisierende Strahlung wie Alpha-, Beta- und Gammastrahlung oder Röntgenstrahlung kann Atome und Moleküle im Gewebe ionisieren. Treffer in der DNA können Zellen schädigen oder abtöten; bei hohen Dosen entstehen deterministische Schäden wie Verbrennungen, bei kleinen Dosen über längere Zeit ist das Risiko für Krebs oder Erbschäden stochastisch. Die biologische Wirkung hängt von der Strahlungsart, der übertragenen Energie, der Dosisleistung und der Empfindlichkeit des Gewebes ab.",
+      "Zur Beschreibung nutzt man Aktivität, Energiedosis und Äquivalentdosis. Die Aktivität A ist die Zahl der Zerfälle pro Sekunde und wird in Becquerel (Bq) angegeben. Die Energiedosis D = E_abs/m beschreibt die vom Gewebe aufgenommene Energie pro Masse in Gray (1 Gy = 1 J/kg). Weil Alpha-Strahlung im Gewebe viel dichter ionisiert als Gammastrahlung, wird die biologische Wirkung mit dem Strahlungs-Wichtungsfaktor w_R bewertet: Äquivalentdosis H = w_R · D, Einheit Sievert (Sv). Für Beta- und Gammastrahlung ist w_R ≈ 1, für Alpha-Strahlung ≈ 20.",
+      "Messgeräte zeigen Aktivität oder Dosis an. Eine Ionisationskammer misst die Ladung der erzeugten Ionenpaare und eignet sich für Dosisleistungen; ein Geiger-Müller-Zählrohr zählt einzelne Ionisationsereignisse und zeigt die Aktivität einer Probe; Dosimeter wie Film- oder OSL-Dosimeter erfassen die persönliche Dosis. In der Medizin wird Strahlung gezielt eingesetzt: Röntgenaufnahmen und CT liefern Bilder, die Strahlentherapie zerstört Tumorgewebe mit hoher Dosis, und in der Nuklearmedizin dienen Gamma-Strahler zur Diagnostik sowie Positronen-Strahler in der PET (Nachweis der beiden 511-keV-Photonen) zur Bildgebung.",
+      "Beispiel. Ein Gewebe erhält durch Alpha-Strahlung eine Energiedosis von D = 0,010 Gy = 10 mGy. Mit w_R = 20 beträgt die Äquivalentdosis H = 20 · 10 mGy = 200 mSv. Dieselbe Energiedosis durch Gammastrahlung ergäbe mit w_R = 1 nur 10 mSv. Für den Strahlenschutz gilt: Nutzen und Risiko abwägen, Dosis so niedrig wie möglich halten (ALARA), Abstand vergrößern, Aufenthaltszeit verkürzen und passende Abschirmung verwenden."
+    ],
+    "takeaway": "Die Energiedosis D = E/m in Gray beschreibt die übertragene Energie pro Masse; die Äquivalentdosis H = w_R · D in Sievert berücksichtigt die Strahlungsart und damit die biologische Wirkung.",
+    "formulas": [
+      "A = λ N (Aktivität in Bq)",
+      "D = E_abs/m (Energiedosis in Gy = J/kg)",
+      "H = w_R · D (Äquivalentdosis in Sv; w_R ≈ 1 für β/γ, ≈ 20 für α)",
+      "Strahlenschutz: Rechtfertigung, Optimierung (ALARA), Abstand, Zeit, Abschirmung",
+      "Detektoren: Ionisationskammer, Geiger-Müller-Zählrohr, Dosimeter"
+    ],
+    "sourceIds": [
+      "lp-kp-alt",
+      "wiki-strahlenschutz",
+      "wiki-strahlendosis",
+      "wiki-aequivalentdosis",
+      "wiki-zaehlrohr",
+      "wiki-ionisationskammer",
+      "wiki-pet"
+    ],
+    "quiz": {
+      "question": "Warum kann dieselbe Energiedosis durch Alpha-Strahlung eine größere Äquivalentdosis ergeben als durch Gammastrahlung?",
+      "answer": "Weil Alpha-Strahlung einen höheren Strahlungs-Wichtungsfaktor hat und im Gewebe stärker ionisiert.",
+      "wrong": [
+        "Weil Alpha-Strahlung immer eine größere Masse hat als das Gewebe.",
+        "Weil die Äquivalentdosis die Anzahl der Zerfälle pro Sekunde angibt."
+      ],
+      "explanation": "H = w_R · D. Der Faktor w_R berücksichtigt die unterschiedliche biologische Wirksamkeit der Strahlungsart."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Energiedosis oder Äquivalentdosis?",
+      "instruction": "Ordne die Aussage der passenden Dosisgröße zu.",
+      "categories": [
+        "Energiedosis D (Gy)",
+        "Äquivalentdosis H (Sv)"
+      ],
+      "entries": [
+        {
+          "text": "E_abs/m in J/kg",
+          "target": 0,
+          "feedback": "Das ist die Definition der Energiedosis."
+        },
+        {
+          "text": "w_R · D",
+          "target": 1,
+          "feedback": "Der Wichtungsfaktor bezieht die Strahlungsart ein."
+        },
+        {
+          "text": "Einheit Gray",
+          "target": 0,
+          "feedback": "1 Gy entspricht 1 J/kg."
+        },
+        {
+          "text": "Einheit Sievert",
+          "target": 1,
+          "feedback": "Sievert ist die Einheit der Äquivalentdosis."
+        }
+      ],
+      "conclusion": "Energiedosis beschreibt die aufgenommene Energie pro Masse, Äquivalentdosis bewertet zusätzlich die Strahlungsart."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell die Energiedosis auf 10 mGy ein. Lies die Äquivalentdosis für Gamma- und für Alpha-Strahlung ab und erkläre den Unterschied mit dem Wichtungsfaktor.",
+        "hints": [
+          "Für Gamma- und Betastrahlung ist w_R = 1, für Alpha-Strahlung w_R = 20.",
+          "H = w_R · D."
+        ],
+        "model": "Bei 10 mGy zeigt das Modell für Gammastrahlung 10 mSv und für Alpha-Strahlung 200 mSv; das Verhältnis ist 20. Der Wichtungsfaktor w_R = 20 berücksichtigt, dass Alpha-Teilchen auf kurzer Strecke besonders dicht ionisieren und dadurch biologisch wirksamer sind.",
+        "criteria": [
+          "Werte für Gamma und Alpha abgelesen",
+          "Zusammenhang H = w_R · D angewendet",
+          "Biologische Wirkung von Alpha-Strahlung begründet"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Patient erhält bei einer Untersuchung eine Äquivalentdosis von 2,0 mSv. Vergleiche Nutzen und Risiko einer Röntgenaufnahme und einer PET-Untersuchung und nenne zwei Strahlenschutzmaßnahmen, die beim Personal wirksam sind.",
+        "hints": [
+          "Röntgen nutzt äußere Strahlung, PET nutzt Positronenstrahler im Körper mit 511-keV-Photonen.",
+          "Strahlenschutz: Abstand, Aufenthaltszeit, Abschirmung, Rechtfertigung und Optimierung."
+        ],
+        "model": "Bei einer Röntgenaufnahme ist die Dosis meist klein, während sie bei einer CT oder PET höher sein kann; deshalb muss jede Untersuchung medizinisch begründet sein und die Dosis so niedrig wie möglich gehalten werden. Die PET liefert Stoffwechselinformationen mit radioaktiven Markern, die im Körper zerfallen und 511-keV-Photonen aussenden; der Nutzen für die Diagnose wird gegen das Strahlenrisiko abgewogen. Beim Personal senken kurze Aufenthaltszeit, möglichst großer Abstand und geeignete Abschirmung (zum Beispiel Bleischürze bei Röntgen) die Dosis; zusätzlich gelten Rechtfertigung und Optimierung nach dem ALARA-Prinzip.",
+        "criteria": [
+          "Nutzen und Risiko von Röntgen und PET abgewogen",
+          "Zwei wirksame Schutzmaßnahmen genannt",
+          "Rechtfertigung und Optimierung erwähnt"
+        ]
+      }
+    },
+    "model": "kp-strahlenschutz",
+    "calculation": "kp-strahlenschutz"
   }
 ]

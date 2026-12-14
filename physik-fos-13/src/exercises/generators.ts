@@ -17,7 +17,7 @@ type Exercises = [
   unit: string,
   guided: Context,
   transfer: Context,
-  transferUnit?: string,
+  transferUnit: string,
 ];
 const F = fmt;
 const RYDBERG = 1.097373156816e7;
@@ -44,6 +44,7 @@ const tasks: Record<string, Exercises> = {
         "Setze q = e, m = mₚ = 1,67 · 10⁻²⁷ kg und U in V in v = √(2qU/m) ein. Rechne m/s in km/s um.",
       ];
     },
+    "km/s",
   ],
   "ef-lorentz": [
     "cm",
@@ -67,6 +68,7 @@ const tasks: Record<string, Exercises> = {
         "Forme r = mv/(qB) nach v um: v = (q/m) · B · r mit q/m = 1,76 · 10¹¹ C/kg. Rechne r in m und das Ergebnis in 10⁶ m/s um.",
       ];
     },
+    "10⁶ m/s",
   ],
   "ef-filter": [
     "10⁵ m/s",
@@ -88,6 +90,7 @@ const tasks: Record<string, Exercises> = {
         "Forme v = E/B nach E um: E = v · B. Setze B in T ein und teile durch 1000 für kV/m.",
       ];
     },
+    "kV/m",
   ],
   "ef-massenspektrometer": [
     "cm",
@@ -113,6 +116,7 @@ const tasks: Record<string, Exercises> = {
         "Forme m/q = B²r²/(2U) um: m = qB²r²/(2U). Rechne r in m ein und teile die Masse in kg durch 1,66 · 10⁻²⁷ kg/u.",
       ];
     },
+    "u",
   ],
   "ef-bucherer": [
     "c",
@@ -130,6 +134,7 @@ const tasks: Record<string, Exercises> = {
         "Die Gesamtenergie ist E = E_kin + 0,511 MeV, also γ = (n + 1). Aus E² = (pc)² + E₀² folgt pc = √(γ² − 1) · 0,511 MeV.",
       ];
     },
+    "MeV/c",
   ],
   "ef-beschleuniger": [
     "T",
@@ -146,6 +151,7 @@ const tasks: Record<string, Exercises> = {
         "Rechne mT in T um. Aus p = eBr folgt in den Einheiten p in GeV/c: p = 0,2998 · B · r mit B in T und r in m.",
       ];
     },
+    "GeV/c",
   ],
   "ew-schwingkreis": [
     "ms",
@@ -169,6 +175,7 @@ const tasks: Record<string, Exercises> = {
         "Forme f = 1/(2π√(LC)) nach L um: L = 1/(4π²f²C). Setze C in F ein und rechne H in mH um.",
       ];
     },
+    "mH",
   ],
   "ew-energie": [
     "mJ",
@@ -193,6 +200,7 @@ const tasks: Record<string, Exercises> = {
         "Aus CU²/2 = LI²/2 folgt Î = U · √(C/L). Rechne mH in H um.",
       ];
     },
+    "A",
   ],
   "ew-abstrahlung": [
     "m",
@@ -212,6 +220,7 @@ const tasks: Record<string, Exercises> = {
         "Aus ℓ = c/(2f) folgt f = c/(2ℓ). Rechne cm in m um und Hz in MHz.",
       ];
     },
+    "MHz",
   ],
   "ew-dipol-interferenz": [
     "°",
@@ -234,6 +243,7 @@ const tasks: Record<string, Exercises> = {
         "Für kleine Winkel gilt Δy = λL/d, also λ = d · Δy/L. Rechne L in cm um.",
       ];
     },
+    "cm",
   ],
   "ew-gitter": [
     "°",
@@ -254,6 +264,7 @@ const tasks: Record<string, Exercises> = {
         "Die Gitterkonstante ist d = 1/500 mm = 2000 nm. Aus d sinθ = kλ mit k = 2 folgt λ = d sinθ/2.",
       ];
     },
+    "nm",
   ],
   "ew-spektren": [
     "nm",
@@ -275,6 +286,7 @@ const tasks: Record<string, Exercises> = {
         "Die Gitterkonstante ist d = 1 mm/400 = 2500 nm. Aus d sinθ = 2λ folgt λ = d sinθ/2.",
       ];
     },
+    "nm",
   ],
   "qa-doppelspalt": [
     "pm",
@@ -296,6 +308,7 @@ const tasks: Record<string, Exercises> = {
         "λ = h/(mv). Setze die Elektronenmasse und die Geschwindigkeit in m/s ein und rechne m in pm um.",
       ];
     },
+    "pm",
   ],
   "qa-elektronenbeugung": [
     "pm",
@@ -319,6 +332,7 @@ const tasks: Record<string, Exercises> = {
         "Setze L, R und d in dieselbe Längeneinheit um und berechne λ ≈ dR/L. Rechne das Ergebnis in pm um.",
       ];
     },
+    "pm",
   ],
   "qa-fotoeffekt": [
     "eV",
@@ -339,6 +353,7 @@ const tasks: Record<string, Exercises> = {
         "Aus W = hf_G = hc/λ_G folgt λ_G = hc/W. Setze W in eV ein.",
       ];
     },
+    "nm",
   ],
   "qa-compton": [
     "pm",
@@ -355,6 +370,7 @@ const tasks: Record<string, Exercises> = {
         "Aus E = hc/λ folgt λ = hc/E. Setze E in keV ein und nutze hc = 1239,84 keV·pm.",
       ];
     },
+    "pm",
   ],
   "qa-atomanregung": [
     "nm",
@@ -374,6 +390,7 @@ const tasks: Record<string, Exercises> = {
         "E = hc/λ. Setze λ in nm und hc in eV·nm ein.",
       ];
     },
+    "eV",
   ],
   "qa-wasserstoff": [
     "nm",
@@ -395,6 +412,7 @@ const tasks: Record<string, Exercises> = {
         "ΔE = E_n₂ − E_n₁ = 13,6 eV · (1/n₁² − 1/n₂²). Setze n₁ = 1 und n₂ ein.",
       ];
     },
+    "eV",
   ],
   "qa-potenzialtopf": [
     "meV",
@@ -415,6 +433,7 @@ const tasks: Record<string, Exercises> = {
         "Die Energien sind E_n = n²E₁. Berechne ΔE = (n² − (n − 1)²)E₁ und daraus λ = hc/ΔE.",
       ];
     },
+    "nm",
   ],
   "qa-mehrelektronen": [
     "eV",
@@ -436,6 +455,7 @@ const tasks: Record<string, Exercises> = {
         "Die Anregung kostet ΔE = E_n − E_(n−1) = (n² − (n − 1)²) · E₁ = (2n − 1)E₁.",
       ];
     },
+    "eV",
   ],
   "qa-roentgen": [
     "pm",
@@ -453,6 +473,7 @@ const tasks: Record<string, Exercises> = {
         "Rechne λ und d in dieselbe Einheit um. Aus 2d sinθ = λ folgt sinθ = λ/(2d); berechne θ mit dem Arkussinus.",
       ];
     },
+    "°",
   ],
   "kp-kernaufbau": [
     "MeV",
@@ -470,6 +491,7 @@ const tasks: Record<string, Exercises> = {
         "Teile die Bindungsenergie durch die Massenzahl A.",
       ];
     },
+    "MeV",
   ],
   "kp-kernreaktionen": [
     "MeV",
@@ -486,6 +508,7 @@ const tasks: Record<string, Exercises> = {
         "Forme Q = Δm · 931,5 MeV/u nach Δm um und rechne das Ergebnis von u in 10⁻³ u um.",
       ];
     },
+    "10⁻³ u",
   ],
   "kp-zerfallsspektren": [
     "MeV",
@@ -499,6 +522,7 @@ const tasks: Record<string, Exercises> = {
       1.239841984 / n,
       "Aus E = hf = hc/λ folgt λ = hc/E. Setze E in MeV ein.",
     ],
+    "pm",
   ],
   "kp-zerfallsgesetz": [
     "%",
@@ -515,6 +539,7 @@ const tasks: Record<string, Exercises> = {
         "1600/400 = 4 = 2². Nach zwei Halbwertszeiten ist die Aktivität auf ein Viertel gesunken, also T = t/2.",
       ];
     },
+    "Tage",
   ],
   "kp-abschirmung": [
     "%",
@@ -531,6 +556,100 @@ const tasks: Record<string, Exercises> = {
         "800/100 = 8 = 2³. Nach drei Halbwertsdicken bleibt ein Achtel übrig, also d₁/₂ = x/3.",
       ];
     },
+    "mm",
+  ],
+  "ef-ladung": [
+    "10⁻¹⁹ C",
+    (n) => [
+      `Ein Öltröpfchen der Masse m = ${n} · 1,63 · 10⁻¹⁵ kg schwebt bei U = 500 V zwischen Platten im Abstand d = 5,0 mm. Berechne seine Ladung in 10⁻¹⁹ C. Verwende g = 9,81 m/s².`,
+      ((n * 1.63e-15 * 9.81 * 0.005) / 500) * 1e19,
+      "Im Gleichgewicht gilt qU/d = mg, also q = mgd/U. Setze die Masse in kg, d in m und U in V ein und multipliziere das Ergebnis mit 10¹⁹.",
+    ],
+    (n) => {
+      const U = n * 100;
+      const B = 1e-3;
+      const r = 0.048;
+      return [
+        `Im Fadenstrahlrohr werden Elektronen mit U = ${n * 100} V beschleunigt und laufen bei B = 1,0 mT auf einem Kreis mit r = 4,8 cm. Berechne die spezifische Ladung e/m in 10¹¹ C/kg.`,
+        (2 * U) / (B * B * r * r) / 1e11,
+        "Aus qU = mv²/2 und r = mv/(qB) folgt q/m = 2U/(B²r²). Setze B in T und r in m ein und teile das Ergebnis durch 10¹¹.",
+      ];
+    },
+    "10¹¹ C/kg",
+  ],
+  "ew-anwendung": [
+    "µm",
+    (n) => [
+      `Ein Laser mit λ = 650 nm erzeugt auf einem Schirm im Abstand L = 10 cm das Maximum 1. Ordnung bei x = ${n} cm von der Mitte. Berechne die Spurbreite d in µm.`,
+      (0.65 * Math.sqrt(n * n + 100)) / n,
+      "Berechne sinθ = x/√(x² + L²) mit x und L in cm. Aus d sinθ = λ folgt d = λ/sinθ; mit λ = 650 nm = 0,65 µm.",
+    ],
+    (n) => {
+      const sin = (2 * 0.65) / 1.6;
+      const tan = sin / Math.sqrt(1 - sin * sin);
+      return [
+        `Ein optischer Datenträger hat die Spurbreite d = 1,6 µm. Mit λ = 650 nm erscheint das Maximum 2. Ordnung auf einem Schirm im Abstand L = ${n * 5} cm von der Mitte bei welchem Abstand x in cm?`,
+        n * 5 * tan,
+        "Berechne sinθ = kλ/d = 2 · 0,65/1,6 = 0,8125. Daraus folgt tanθ = sinθ/√(1 − sin²θ) und x = L · tanθ mit L in cm.",
+      ];
+    },
+    "cm",
+  ],
+  "qa-mehrdimensional": [
+    "eV",
+    (n) => {
+      const L = n * 0.5;
+      return [
+        `Ein Elektron befindet sich in einem Würfel der Kantenlänge L = ${n} · 0,50 nm. Berechne die Energie des Grundzustands (1,1,1) in eV. Verwende E₁ = 0,376 eV/(L in nm)².`,
+        (3 * E1_BOX_NM) / (L * L),
+        "Für den Würfel ist E(1,1,1) = (1² + 1² + 1²)E₁ = 3E₁. Berechne E₁ mit L in nm und multipliziere mit 3.",
+      ];
+    },
+    (n) => {
+      const L = n * 0.5;
+      return [
+        `Ein Elektron befindet sich in einem Würfel der Kantenlänge L = ${n} · 0,50 nm. Berechne die Energie des Zustands (1,1,2) in eV. Verwende E₁ = 0,376 eV/(L in nm)².`,
+        (6 * E1_BOX_NM) / (L * L),
+        "Für den Würfel ist E(1,1,2) = (1² + 1² + 2²)E₁ = 6E₁. Berechne E₁ mit L in nm und multipliziere mit 6.",
+      ];
+    },
+    "eV",
+  ],
+  "kp-streuung": [
+    "fm",
+    (n) => {
+      const E = n * 20;
+      const pc = Math.sqrt((E + 0.511) ** 2 - 0.511 ** 2);
+      return [
+        `Ein Elektron hat die kinetische Energie E = ${n * 20} MeV. Berechne seine de-Broglie-Wellenlänge in fm. Verwende hc = 1239,84 MeV·fm und m₀c² = 0,511 MeV.`,
+        1239.841984 / pc,
+        "Berechne p c = √((E + m₀c²)² − (m₀c²)²) und dann λ = h c/(p c). Setze E und m₀c² in MeV ein.",
+      ];
+    },
+    (n) => {
+      const E = n * 5;
+      const pc = Math.sqrt(2 * 938.27 * E);
+      return [
+        `Ein Proton hat die kinetische Energie E = ${n * 5} MeV (nichtrelativistisch). Berechne seine de-Broglie-Wellenlänge in fm. Verwende hc = 1239,84 MeV·fm und mₚc² = 938,27 MeV.`,
+        1239.841984 / pc,
+        "Nichtrelativistisch ist p c = √(2 · mₚc² · E). Setze E und mₚc² in MeV ein und berechne λ = h c/(p c).",
+      ];
+    },
+    "fm",
+  ],
+  "kp-strahlenschutz": [
+    "mSv",
+    (n) => [
+      `Ein Gewebe erhält durch Alpha-Strahlung eine Energiedosis D = ${n} mGy. Berechne die Äquivalentdosis H in mSv. Verwende w_R = 20.`,
+      20 * n,
+      "Für die Äquivalentdosis gilt H = w_R · D. Setze D in mGy ein; das Ergebnis hat die Einheit mSv.",
+    ],
+    (n) => [
+      `Ein Organ der Masse 2,0 kg nimmt bei einer Untersuchung die Energie E = ${n} · 0,1 J auf. Berechne die Energiedosis D in mGy.`,
+      (n * 0.1 / 2) * 1000,
+      "D = E/m mit E in J und m in kg ergibt Gy. Multipliziere das Ergebnis mit 1000 für mGy.",
+    ],
+    "mGy",
   ],
 };
 
@@ -539,7 +658,7 @@ export function makeExercise(
   rng: Rng,
   level: Level,
 ): ExerciseTask {
-  const [guidedUnit, guided, transfer, transferUnit = guidedUnit] = tasks[kind];
+  const [guidedUnit, guided, transfer, transferUnit] = tasks[kind];
   const [prompt, answer, steps] = (level === 1 ? guided : transfer)(
     rng.int(2, 8),
   );

@@ -1,5 +1,5 @@
-import { findLesson, LESSONS, lessonsFor } from "../curriculum";
-import type { Level, StageId, Track } from "../model/types";
+import { DEFAULT_PLAN, findLesson, LESSONS, lessonsFor } from "../curriculum";
+import type { Level, Plan, StageId, Track } from "../model/types";
 import { MODEL_SCENARIOS, modelReady } from "../models";
 export const STORAGE_KEY = "physik_fos13_academy_progress_v1";
 
@@ -53,6 +53,7 @@ export interface Progress {
   activeLessonId: string;
   level: Level;
   track: Track;
+  plan: Plan;
   includeExtra: boolean;
   explored: Record<string, string[]>;
   quizDone: string[];
@@ -82,6 +83,7 @@ export function freshProgress(): Progress {
     activeLessonId: LESSONS[0].id,
     level: 1,
     track: "T",
+    plan: DEFAULT_PLAN,
     includeExtra: false,
     explored: {},
     quizDone: [],
@@ -127,8 +129,9 @@ export function parseProgress(raw: string | null): Progress {
           output[key] = Math.min(value, limit);
       return output;
     };
+    const plan: Plan = v.plan === "neu" ? "neu" : DEFAULT_PLAN;
     const includeExtra = v.includeExtra === true;
-    const visible = lessonsFor("T", includeExtra);
+    const visible = lessonsFor(plan, includeExtra);
     // A stored notebook entry keeps its slot, whatever order the slots have.
     const stored = new Map(
       (Array.isArray(v.experiments) ? v.experiments : []).map((entry) => [
@@ -152,6 +155,7 @@ export function parseProgress(raw: string | null): Progress {
     });
     return {
       ...base,
+      plan,
       includeExtra,
       activeLessonId:
         typeof v.activeLessonId === "string" &&
@@ -206,7 +210,7 @@ export function isComplete(
   );
 }
 export function completion(progress: Progress) {
-  const lessons = lessonsFor(progress.track).filter((l) => !l.optional),
+  const lessons = lessonsFor(progress.plan).filter((l) => !l.optional),
     completed = lessons.filter((l) => isComplete(progress, l.id)).length;
   return {
     completed,

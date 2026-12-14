@@ -1,9 +1,11 @@
 [
   {
     "id": "ef-beschleunigen",
-    "stages": { "T": "ef" },
+    "stages": {
+      "T": "ef"
+    },
     "title": "Geladene Teilchen im elektrischen Feld",
-    "period": "Ph13 LB 1 (T) · Geladene mikroskopische Teilchen in elektrischen und magnetischen Feldern",
+    "period": "Ph13 LB 1 (T) · Geladene Teilchen in Feldern",
     "intro": "Beschleunige ein Elektron oder Proton im Plattenkondensator und vergleiche die erreichte Geschwindigkeit.",
     "paragraphs": [
       "Zwischen zwei großen Platten herrscht nahezu ein homogenes elektrisches Feld. Seine Stärke ist der Betrag E = U/d. Auf eine Ladung q wirkt die konstante Kraft F = qE = qU/d. Zeigt die Anfangsgeschwindigkeit senkrecht zu den Platten, bewegt sich das Teilchen geradlinig und wird gleichmäßig beschleunigt.",
@@ -19,7 +21,11 @@
       "v = √(2qU/m)",
       "1 eV = 1,602 · 10⁻¹⁹ J"
     ],
-    "sourceIds": ["lp-ef", "wiki-beschleuniger"],
+    "sourceIds": [
+      "lp-ef-alt",
+      "lp-ef",
+      "wiki-beschleuniger"
+    ],
     "quiz": {
       "question": "Ein Elektron wird aus der Ruhe durch die doppelte Spannung beschleunigt. Wie ändert sich seine Endgeschwindigkeit?",
       "answer": "Sie wächst auf das √2-Fache.",
@@ -33,7 +39,10 @@
       "kind": "classify",
       "title": "Elektron oder Proton?",
       "instruction": "Ordne die Aussagen zum Beschleunigen im selben Plattenfeld zu.",
-      "categories": ["Elektron", "Proton"],
+      "categories": [
+        "Elektron",
+        "Proton"
+      ],
       "entries": [
         {
           "text": "wird zur positiven Platte hin beschleunigt",
@@ -73,7 +82,7 @@
           "Beide haben denselben Ladungsbetrag e.",
           "Vergleiche die Massen: Ein Proton ist etwa 1836-mal schwerer."
         ],
-        "model": "Beide erhalten dieselbe Energie von 300 eV. Weil das Proton rund 1836-mal schwerer ist, ist seine Geschwindigkeit nur etwa √1836 ≈ 43-mal so groß wie die des Elektrons, also deutlich kleiner. Das Elektron erreicht mit 300 V etwa 1,03 · 10⁷ m/s, das Proton etwa 2,4 · 10⁵ m/s.",
+        "model": "Beide erhalten dieselbe Energie von 300 eV. Weil das Proton rund 1836-mal schwerer ist, ist der Betrag seiner Geschwindigkeit nur etwa 1/√1836 ≈ 1/43 so groß wie der des Elektrons; das Elektron ist also etwa 43-mal schneller. Das Elektron erreicht mit 300 V etwa 1,03 · 10⁷ m/s, das Proton etwa 2,4 · 10⁵ m/s.",
         "criteria": [
           "Gleiche kinetische Energie von 300 eV genannt",
           "Geschwindigkeitsunterschied mit der Masse begründet",
@@ -86,15 +95,17 @@
   },
   {
     "id": "ef-lorentz",
-    "stages": { "T": "ef" },
+    "stages": {
+      "T": "ef"
+    },
     "title": "Lorentzkraft und Kreisbahn",
-    "period": "Ph13 LB 1 (T) · Geladene mikroskopische Teilchen in elektrischen und magnetischen Feldern",
+    "period": "Ph13 LB 1 (T) · Geladene Teilchen in Feldern",
     "intro": "Leite aus der Leiterkraft die Kraft auf ein bewegtes Teilchen ab und beschreibe seine Kreisbahn.",
     "paragraphs": [
       "Fließt in einem geraden Leiter der Länge ℓ der Strom I senkrecht zu einem Magnetfeld B, wirkt auf den Leiter die Kraft F = IℓB. Im Leiter bewegen sich Ladungsträger mit der Geschwindigkeit v. Ersetzt man I durch die Zahl der Ladungen, die pro Sekunde einen Querschnitt passieren, folgt für eine einzelne Ladung q die Lorentzkraft F_L = qvB, wenn v senkrecht zu B steht.",
       "Die Lorentzkraft steht senkrecht auf der Geschwindigkeit und auf dem Magnetfeld. Bei einer positiven Ladung findest du ihre Richtung mit der Drei-Finger-Regel der rechten Hand: Daumen in Richtung v, Zeigefinger in Richtung B, Mittelfinger in Richtung der Kraft. Bei negativen Ladungen zeigt die Kraft entgegengesetzt. Steht v parallel zu B, ist die Kraft null.",
       "Im Fadenstrahlrohr wird der Elektronenstrahl in einem homogenen Magnetfeld sichtbar zu einem Kreis gekrümmt; aus Radius, Beschleunigungsspannung und Flussdichte lässt sich die spezifische Ladung e/m bestimmen. Weil die Lorentzkraft immer senkrecht zur Geschwindigkeit wirkt, verrichtet sie keine Arbeit und ändert den Betrag der Geschwindigkeit nicht. Sie lenkt das Teilchen aber ab und macht die Bahn kreisförmig. Die Lorentzkraft liefert die Zentripetalkraft: qvB = mv²/r. Damit gilt r = mv/(qB). Die spezifische Ladung q/m lässt sich aus Radius und Geschwindigkeit bestimmen.",
-      "Beispiel. Ein Elektron fliegt mit v = 2,0 · 10⁶ m/s senkrecht in ein Feld von B = 5,0 mT. Mit m = 9,11 · 10⁻³¹ kg und e = 1,602 · 10⁻¹⁹ C ergibt sich r = mv/(eB) ≈ 2,27 mm. Für eine halbe Umdrehung braucht es nur wenige Pikosekunden."
+      "Beispiel. Ein Elektron fliegt mit v = 2,0 · 10⁶ m/s senkrecht in ein Feld von B = 5,0 mT. Mit m = 9,11 · 10⁻³¹ kg und e = 1,602 · 10⁻¹⁹ C ergibt sich r = mv/(eB) ≈ 2,27 mm. Für eine halbe Umdrehung braucht es t = πr/v ≈ 3,6 ns, also einige Nanosekunden."
     ],
     "takeaway": "Die Lorentzkraft steht senkrecht auf v und B; sie krümmt die Bahn, ohne den Betrag der Geschwindigkeit zu ändern.",
     "formulas": [
@@ -103,7 +114,11 @@
       "r = m v/(q B)",
       "q/m = v/(r B)"
     ],
-    "sourceIds": ["lp-ef", "wiki-lorentz"],
+    "sourceIds": [
+      "lp-ef-alt",
+      "lp-ef",
+      "wiki-lorentz"
+    ],
     "quiz": {
       "question": "Welche Arbeit verrichtet die Lorentzkraft an einem geladenen Teilchen?",
       "answer": "Keine, weil sie immer senkrecht zur Geschwindigkeit steht.",
@@ -117,7 +132,10 @@
       "kind": "classify",
       "title": "Kraft oder keine Kraft?",
       "instruction": "Prüfe für jedes Teilchen, ob die Lorentzkraft wirkt.",
-      "categories": ["Kraft wirkt", "Keine Kraft"],
+      "categories": [
+        "Kraft wirkt",
+        "Keine Kraft"
+      ],
       "entries": [
         {
           "text": "Elektron fliegt parallel zu den Feldlinien",
@@ -170,9 +188,11 @@
   },
   {
     "id": "ef-filter",
-    "stages": { "T": "ef" },
+    "stages": {
+      "T": "ef"
+    },
     "title": "Geschwindigkeitsfilter",
-    "period": "Ph13 LB 1 (T) · Geladene mikroskopische Teilchen in elektrischen und magnetischen Feldern",
+    "period": "Ph13 LB 1 (T) · Geladene Teilchen in Feldern",
     "intro": "Stelle elektrische und magnetische Kraft so ein, dass nur Teilchen einer Geschwindigkeit geradeaus passieren.",
     "paragraphs": [
       "Im Geschwindigkeitsfilter überlagern sich ein homogenes elektrisches Feld E und ein homogenes Magnetfeld B. Beide stehen senkrecht aufeinander und senkrecht zur Flugrichtung der Teilchen. Auf eine Ladung q wirken dann zwei entgegengesetzte Kräfte: die elektrische Kraft qE und die Lorentzkraft qvB.",
@@ -187,7 +207,11 @@
       "schneller als E/B: Magnetkraft überwiegt",
       "langsamer als E/B: elektrische Kraft überwiegt"
     ],
-    "sourceIds": ["lp-ef", "wiki-geschwindigkeitsfilter"],
+    "sourceIds": [
+      "lp-ef-alt",
+      "lp-ef",
+      "wiki-geschwindigkeitsfilter"
+    ],
     "quiz": {
       "question": "Warum hängt die ausgewählte Geschwindigkeit im Filter nicht von der Ladung ab?",
       "answer": "Weil q in der Gleichung qE = qvB auf beiden Seiten vorkommt und sich kürzt.",
@@ -201,7 +225,10 @@
       "kind": "classify",
       "title": "Zu schnell, zu langsam oder passend?",
       "instruction": "Vergleiche die Teilchen mit der Filtergeschwindigkeit E/B.",
-      "categories": ["Zu schnell", "Zu langsam"],
+      "categories": [
+        "Zu schnell",
+        "Zu langsam"
+      ],
       "entries": [
         {
           "text": "Die Magnetkraft ist größer als die elektrische Kraft.",
@@ -254,9 +281,11 @@
   },
   {
     "id": "ef-massenspektrometer",
-    "stages": { "T": "ef" },
+    "stages": {
+      "T": "ef"
+    },
     "title": "Massenspektrometer",
-    "period": "Ph13 LB 1 (T) · Geladene mikroskopische Teilchen in elektrischen und magnetischen Feldern",
+    "period": "Ph13 LB 1 (T) · Geladene Teilchen in Feldern",
     "intro": "Verfolge, wie der Radius der Kreisbahn die Masse eines Ions verrät.",
     "paragraphs": [
       "Im Massenspektrometer werden Atome oder Moleküle zunächst ionisiert. Ein einfach geladenes Ion trägt q = e. Beschleunigt man es aus der Ruhe mit der Spannung U₀, erhält es die kinetische Energie qU₀ = mv²/2 und damit die Geschwindigkeit v = √(2qU₀/m).",
@@ -271,18 +300,28 @@
       "r = (1/B) √(2mU₀/q)",
       "m/q = B²r²/(2U₀)"
     ],
-    "sourceIds": ["lp-ef", "wiki-massenspektrometer"],
+    "sourceIds": [
+      "lp-ef-alt",
+      "lp-ef",
+      "wiki-massenspektrometer"
+    ],
     "quiz": {
       "question": "Zwei einfach geladene Ionen treten mit gleicher Geschwindigkeit in dasselbe Magnetfeld. Ion B hat die doppelte Masse von Ion A. Wie groß ist sein Bahnradius?",
       "answer": "Doppelt so groß.",
-      "wrong": ["Halb so groß.", "Vierfach so groß."],
+      "wrong": [
+        "Halb so groß.",
+        "Vierfach so groß."
+      ],
       "explanation": "Bei gleichem v, q und B gilt r = mv/(qB), also ist r proportional zur Masse."
     },
     "workshop": {
       "kind": "classify",
       "title": "Leichtes oder schweres Ion?",
       "instruction": "Vergleiche jedes Ion mit einem einfach geladenen Ion derselben Spannung und Flussdichte.",
-      "categories": ["Leichter als das Vergleichsion", "Schwerer als das Vergleichsion"],
+      "categories": [
+        "Leichter als das Vergleichsion",
+        "Schwerer als das Vergleichsion"
+      ],
       "entries": [
         {
           "text": "fliegt auf einem kleineren Kreisradius",
@@ -335,9 +374,11 @@
   },
   {
     "id": "ef-bucherer",
-    "stages": { "T": "ef" },
+    "stages": {
+      "T": "ef"
+    },
     "title": "Bucherer-Versuch und relativistische Effekte",
-    "period": "Ph13 LB 1 (T) · Geladene mikroskopische Teilchen in elektrischen und magnetischen Feldern",
+    "period": "Ph13 LB 1 (T) · Geladene Teilchen in Feldern",
     "intro": "Vergleiche die Vorhersage der klassischen Mechanik mit den Messdaten schneller Elektronen.",
     "paragraphs": [
       "Beim Bucherer-Versuch werden schnelle Elektronen aus einer radioaktiven Quelle in gekreuzte elektrische und magnetische Felder geschickt. Durch die Felder lässt sich ihre Geschwindigkeit als v = E/B bestimmen, während ein zusätzliches Magnetfeld oder die Krümmung der Bahn den Radius misst. Aus Radius, Feld und Geschwindigkeit folgt die spezifische Ladung e/m des Elektrons.",
@@ -353,7 +394,12 @@
       "E² = (pc)² + (m₀c²)²",
       "E₀ = m₀ c² (Ruheenergie)"
     ],
-    "sourceIds": ["lp-ef", "wiki-lorentz", "wiki-beschleuniger"],
+    "sourceIds": [
+      "lp-ef-alt",
+      "lp-ef",
+      "wiki-lorentz",
+      "wiki-beschleuniger"
+    ],
     "quiz": {
       "question": "Was sagt der Bucherer-Versuch über die spezifische Ladung schneller Elektronen aus?",
       "answer": "Ihr wirksamer Wert sinkt mit der Geschwindigkeit, wie es die relativistische Dynamik vorhersagt.",
@@ -367,7 +413,10 @@
       "kind": "classify",
       "title": "Klassisch oder relativistisch?",
       "instruction": "Ordne die Aussagen der passenden Beschreibung zu.",
-      "categories": ["Klassische Mechanik", "Relativistische Mechanik"],
+      "categories": [
+        "Klassische Mechanik",
+        "Relativistische Mechanik"
+      ],
       "entries": [
         {
           "text": "Der Impuls ist p = m₀v unabhängig von der Geschwindigkeit.",
@@ -420,9 +469,11 @@
   },
   {
     "id": "ef-beschleuniger",
-    "stages": { "T": "ef" },
+    "stages": {
+      "T": "ef"
+    },
     "title": "Teilchenbeschleuniger und Synchrotron",
-    "period": "Ph13 LB 1 (T) · Geladene mikroskopische Teilchen in elektrischen und magnetischen Feldern",
+    "period": "Ph13 LB 1 (T) · Geladene Teilchen in Feldern",
     "intro": "Bestimme, wie Felder Elektronen auf immer höhere Energien bringen und warum die Ringe so groß werden.",
     "paragraphs": [
       "Ein Linearbeschleuniger beschleunigt Teilchen durch eine Folge von Spalten oder Hohlraumresonatoren mit hochfrequenter Wechselspannung. Jedes Mal, wenn ein Teilchen im richtigen Moment ein Feld durchläuft, gewinnt es Energie qU. Damit es nicht wieder abgebremst wird, muss die Spannung ihre Richtung synchron zur Flugzeit wechseln.",
@@ -437,7 +488,11 @@
       "E ≈ p c für E ≫ m₀c²",
       "T = 2πm/(qB) (nichtrelativistisches Zyklotron)"
     ],
-    "sourceIds": ["lp-ef", "wiki-beschleuniger"],
+    "sourceIds": [
+      "lp-ef-alt",
+      "lp-ef",
+      "wiki-beschleuniger"
+    ],
     "quiz": {
       "question": "Warum reicht ein klassisches Zyklotron mit fester Hochfrequenz für extrem hohe Elektronenenergien nicht aus?",
       "answer": "Weil der relativistische Impuls die Umlaufdauer ändert und die feste Wechselspannung nicht mehr synchron ist.",
@@ -451,7 +506,10 @@
       "kind": "classify",
       "title": "Linear oder Ring?",
       "instruction": "Ordne die Merkmale der passenden Beschleunigerart zu.",
-      "categories": ["Linearbeschleuniger", "Synchrotron"],
+      "categories": [
+        "Linearbeschleuniger",
+        "Synchrotron"
+      ],
       "entries": [
         {
           "text": "beschleunigt in einer geraden Reihe von Spalten",
@@ -501,5 +559,206 @@
     },
     "model": "ef-beschleuniger",
     "calculation": "ef-beschleuniger"
+  },
+  {
+    "id": "ef-ladung",
+    "stages": {
+      "T": "ef"
+    },
+    "plans": [
+      "alt"
+    ],
+    "title": "Millikan-Versuch und Elementarladung",
+    "period": "Ph13 LB 1 (T) · Geladene Teilchen in Feldern",
+    "intro": "Bestimme aus schwebenden Öltröpfchen die Elementarladung und erkenne die Ladungsquantelung.",
+    "paragraphs": [
+      "Im Millikan-Versuch werden winzige Öltröpfchen zwischen zwei Platten eines Kondensators beobachtet. Die Tröpfchen werden durch Reibung oder Ionisation aufgeladen. Ohne elektrisches Feld sinken sie langsam; schaltet man eine Spannung U an, wirkt auf ein geladenes Tröpfchen die elektrische Kraft qE mit E = U/d. Schwebt das Tröpfchen, heben sich Gewichtskraft mg und elektrische Kraft auf: qU/d = mg. Damit lässt sich die Ladung q aus Masse, Plattenabstand und Spannung bestimmen.",
+      "Millikan und seine Mitarbeiter maßen die Ladungen vieler Tröpfchen und fanden, dass alle Ladungen ganzzahlige Vielfache derselben kleinsten Ladung sind: q = n · e mit n = 1, 2, 3, … und e = 1,602 · 10⁻¹⁹ C. Diese Elementarladung ist die kleinste frei vorkommende Ladung; Proton und Elektron tragen betragsmäßig genau diese Ladung. Die Messungen lieferten damit einen direkten Beleg für die Quantelung der elektrischen Ladung.",
+      "Die spezifische Ladung e/m eines Elektrons wird im Fadenstrahlrohr bestimmt. Elektronen werden mit der Spannung U beschleunigt und fliegen senkrecht in ein homogenes Magnetfeld B; die Lorentzkraft lenkt sie auf eine Kreisbahn mit Radius r. Aus qU = mv²/2 und r = mv/(qB) folgt q/m = 2U/(B²r²); für das Elektron ergibt sich e/m ≈ 1,76 · 10¹¹ C/kg. Zusammen mit der von Millikan bestimmten Elementarladung e erhält man die Elektronenmasse mₑ = e/(e/m). Der Bucherer-Versuch bestätigt später, dass die spezifische Ladung bei sehr schnellen Elektronen relativistisch verändert erscheint.",
+      "Beispiel. Ein Öltröpfchen der Masse m = 8,2 · 10⁻¹⁵ kg schwebt bei U = 500 V zwischen Platten im Abstand d = 5,0 mm. Mit g = 9,81 m/s² ist q = mgd/U = (8,2 · 10⁻¹⁵ kg · 9,81 m/s² · 5,0 · 10⁻³ m)/500 V ≈ 8,0 · 10⁻¹⁹ C, also q ≈ 5e. Im Fadenstrahlrohr ergibt sich bei U = 200 V, B = 1,0 mT und r = 4,8 cm die spezifische Ladung e/m = 2 · 200 V/((1,0 · 10⁻³ T)² · (4,8 · 10⁻² m)²) ≈ 1,74 · 10¹¹ C/kg."
+    ],
+    "takeaway": "Millikan zeigt q = n · e mit ganzzahligem n; Fadenstrahlrohr und Massenspektrometer messen q/m; zusammen ergeben sich Elementarladung und Elektronenmasse.",
+    "formulas": [
+      "qU/d = mg (schwebendes Tröpfchen)",
+      "q = m g d/U",
+      "q = n e mit n = 1, 2, 3, …",
+      "e = 1,602 · 10⁻¹⁹ C (Elementarladung)",
+      "e/m = 2U/(B²r²) (Fadenstrahlrohr)"
+    ],
+    "sourceIds": [
+      "lp-ef-alt",
+      "wiki-millikan",
+      "wiki-lorentz"
+    ],
+    "quiz": {
+      "question": "Warum ergeben die Messungen an Öltröpfchen immer Vielfache derselben kleinsten Ladung?",
+      "answer": "Weil die Ladung gequantelt ist: Jedes Tröpfchen trägt ein ganzzahliges Vielfaches der Elementarladung e.",
+      "wrong": [
+        "Weil die Öltröpfchen immer dieselbe Masse besitzen.",
+        "Weil das elektrische Feld nur ganzzahlige Spannungen zulässt."
+      ],
+      "explanation": "Die gemessenen Ladungen sind q = n e mit ganzzahligem n; die Elementarladung ist die kleinste frei vorkommende Ladungsmenge."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Millikan-Versuch oder Fadenstrahlrohr?",
+      "instruction": "Ordne die Aussagen der passenden Versuchsanordnung zu.",
+      "categories": [
+        "Millikan-Versuch",
+        "Fadenstrahlrohr"
+      ],
+      "entries": [
+        {
+          "text": "Bestimmt die Ladung eines Tröpfchens aus dem Schweben im Plattenkondensator.",
+          "target": 0,
+          "feedback": "Im Gleichgewicht gilt qU/d = mg."
+        },
+        {
+          "text": "Bestimmt e/m aus einer Kreisbahn im Magnetfeld.",
+          "target": 1,
+          "feedback": "Beschleunigungsspannung und Lorentzkraft liefern q/m = 2U/(B²r²)."
+        },
+        {
+          "text": "Zeigt die Quantelung der Ladung in ganzzahligen Vielfachen von e.",
+          "target": 0,
+          "feedback": "Die gemessenen Tröpfchenladungen sind Vielfache der Elementarladung."
+        },
+        {
+          "text": "Nutzt die Lorentzkraft als Zentripetalkraft für einen sichtbaren Elektronenstrahl.",
+          "target": 1,
+          "feedback": "Im Fadenstrahlrohr wird der Elektronenstrahl durch das Magnetfeld auf eine Kreisbahn gelenkt."
+        }
+      ],
+      "conclusion": "Beide Versuche ergänzen sich: Der Millikan-Versuch liefert e, das Fadenstrahlrohr liefert e/m."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell n = 5 Elementarladungen ein. Lies Ladung und Schwebespannung ab und prüfe q = mgd/U mit m = 8,2 · 10⁻¹⁵ kg, d = 5,0 mm und g = 9,81 m/s².",
+        "hints": [
+          "Bei fünf Elementarladungen ist q = 5 · 1,602 · 10⁻¹⁹ C.",
+          "Forme q = mgd/U nach U um: U = mgd/q."
+        ],
+        "model": "Bei n = 5 zeigt das Modell q ≈ 8,01 · 10⁻¹⁹ C und eine Schwebespannung von etwa 502 V. Die Rechnung U = mgd/q = (8,2 · 10⁻¹⁵ · 9,81 · 0,005)/(8,01 · 10⁻¹⁹) V ≈ 502 V bestätigt den Wert. Die Ladung ist das Fünffache der Elementarladung.",
+        "criteria": [
+          "Ladung und Spannung bei n = 5 abgelesen",
+          "Zusammenhang q = mgd/U angewendet",
+          "Deutung als fünffache Elementarladung genannt"
+        ]
+      },
+      "2": {
+        "prompt": "Im Fadenstrahlrohr werden Elektronen mit 300 V beschleunigt und laufen in einem Magnetfeld von 1,0 mT auf einem Kreis mit dem Radius 5,8 cm. Berechne e/m und vergleiche das Ergebnis mit dem Literaturwert 1,76 · 10¹¹ C/kg.",
+        "hints": [
+          "Nutze e/m = 2U/(B²r²).",
+          "Rechne r in m und B in T ein."
+        ],
+        "model": "Mit U = 300 V, B = 1,0 · 10⁻³ T und r = 0,058 m folgt e/m = 600 V/(1,0 · 10⁻⁶ T² · 0,003364 m²) ≈ 1,78 · 10¹¹ C/kg. Das Ergebnis stimmt im Rahmen der Messgenauigkeit mit dem Literaturwert 1,76 · 10¹¹ C/kg überein.",
+        "criteria": [
+          "Formel e/m = 2U/(B²r²) verwendet",
+          "Wert ≈ 1,78 · 10¹¹ C/kg berechnet",
+          "Vergleich mit 1,76 · 10¹¹ C/kg gezogen"
+        ]
+      }
+    },
+    "model": "ef-ladung",
+    "calculation": "ef-ladung"
+  },
+  {
+    "id": "ef-forschung",
+    "stages": {
+      "T": "ef"
+    },
+    "plans": [
+      "alt"
+    ],
+    "title": "Teilchenbeschleuniger und Grundlagenforschung",
+    "period": "Ph13 LB 1 (T) · Geladene Teilchen in Feldern",
+    "intro": "Beurteile, warum Großanlagen wie CERN für das physikalische Weltbild des 20. Jahrhunderts wichtig sind.",
+    "paragraphs": [
+      "Großtechnische Anlagen der Hochenergiephysik wie das CERN in Genf beschleunigen geladene Teilchen auf sehr hohe Energien und lassen sie kontrolliert zusammenstoßen. Die Detektoren um die Kollisionspunkte zeichnen die entstehenden Teilchenspuren auf. Je höher die Energie und damit der Impuls der Teilchen, desto kleiner ist ihre de-Broglie-Wellenlänge und desto kleinere Strukturen lassen sich mit Streuexperimenten untersuchen. So führte die Entwicklung von Rutherfords Streuversuchen über Teilchenbeschleuniger der 1930er-Jahre bis zu modernen Collidern wie dem Large Hadron Collider.",
+      "Im 20. Jahrhundert veränderte die Hochenergiephysik das physikalische Weltbild grundlegend: Aus Streuexperimenten wurden neue Elementarteilchen und Wechselwirkungen entdeckt, und das Standardmodell der Teilchenphysik konnte experimentell geprüft werden. Die Entdeckung des Higgs-Bosons am LHC im Jahr 2012 bestätigte einen zentralen Baustein dieses Modells. Großanlagen zeigen zugleich, wie Grundlagenforschung heute als internationale Zusammenarbeit tausender Wissenschaftlerinnen und Wissenschaftler organisiert ist.",
+      "Die Bedeutung solcher Anlagen wird kontrovers beurteilt. Für den Nutzen sprechen der Erkenntnisgewinn über die Grundlagen der Materie, die Ausbildung von Fachkräften und technologische Spin-offs etwa in Medizintechnik, Detektorentwicklung, Kryotechnik und Datenverarbeitung; auch das World Wide Web entstand am CERN. Kritik richtet sich auf die hohen Bau- und Betriebskosten, den großen Energie- und Flächenbedarf, mögliche Verdrängung anderer Forschung und die Frage, wer über Prioritäten entscheidet. Eine begründete Beurteilung wägt Erkenntnisgewinn, Kosten, Nutzen, Risiken und gesellschaftspolitische Folgen gegeneinander ab und nennt die verwendeten Quellen.",
+      "Beispiel. Für eine Auflösung von 1 fm bei einer Energie von etwa 1,24 GeV diskutiert man am LHC Strukturen, die noch einmal tausendmal kleiner sind und Energien im TeV-Bereich verlangen. Ein Argument für die Anlage ist der Erkenntnisgewinn über die Bausteine der Materie; ein Gegenargument sind die hohen Kosten. Eine ausgewogene Stellungnahme nennt beide Seiten, belegt sie mit Quellen und begründet, welches Gewicht man dem Erkenntnisgewinn gegenüber anderen öffentlichen Aufgaben gibt."
+    ],
+    "takeaway": "Großanlagen wie CERN verbinden Grundlagenforschung, internationale Zusammenarbeit und technologische Anwendungen; ihre Bedeutung wird mit Erkenntnisgewinn, Kosten, Nutzen und gesellschaftlichen Folgen begründet beurteilt.",
+    "formulas": [
+      "Teilchenbeschleuniger: Energiezufuhr durch elektrische Felder, Bahnführung durch Magnete",
+      "Auflösung: kleinere de-Broglie-Wellenlänge bei größerem Impuls",
+      "Bewertungskriterien: Erkenntnisgewinn, Kosten, Nutzen, Risiken, internationale Zusammenarbeit, Transparenz"
+    ],
+    "sourceIds": [
+      "lp-ef-alt",
+      "wiki-cern",
+      "wiki-beschleuniger"
+    ],
+    "quiz": {
+      "question": "Welche Aussage beschreibt die Bedeutung von Anlagen wie CERN für die Grundlagenforschung am treffendsten?",
+      "answer": "Sie ermöglichen Experimente bei sehr hohen Energien, mit denen sich kleinste Strukturen und neue Elementarteilchen untersuchen lassen.",
+      "wrong": [
+        "Sie dienen ausschließlich der industriellen Produktion von Elektrizität.",
+        "Sie ersetzen die theoretische Physik, weil Experimente allein alle Fragen beantworten."
+      ],
+      "explanation": "Hochenergiebeschleuniger liefern die Energien für Streuexperimente an den kleinsten bekannten Strukturen; Theorie und Experiment ergänzen sich."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Argument für Nutzen oder Kritik?",
+      "instruction": "Ordne die Aussagen zur Bewertung großer Forschungsanlagen zu.",
+      "categories": [
+        "Argument für Nutzen und Erkenntnis",
+        "Argument der Kritik oder des Risikos"
+      ],
+      "entries": [
+        {
+          "text": "Ermöglicht die Untersuchung von Elementarteilchen und neuen Gesetzen der Natur.",
+          "target": 0,
+          "feedback": "Das ist der zentrale Erkenntnisgewinn der Grundlagenforschung."
+        },
+        {
+          "text": "Hohe Bau- und Betriebskosten binden öffentliche Forschungsmittel.",
+          "target": 1,
+          "feedback": "Die Verteilung knapper Mittel ist ein wichtiger Kritikpunkt."
+        },
+        {
+          "text": "Detektor-, Medizin- und Datentechnik entstehen als Spin-offs.",
+          "target": 0,
+          "feedback": "Technologische Anwendungen werden als Nutzen genannt."
+        },
+        {
+          "text": "Großer Energie- und Flächenbedarf muss gesellschaftlich begründet werden.",
+          "target": 1,
+          "feedback": "Ressourcenverbrauch und Akzeptanz sind Teil der gesellschaftspolitischen Debatte."
+        }
+      ],
+      "conclusion": "Eine begründete Beurteilung nennt Erkenntnisgewinn und technologische Nutzen ebenso wie Kosten, Ressourcen und gesellschaftliche Folgen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Nenne je zwei Argumente für den Nutzen und gegen die hohen Kosten von Anlagen wie CERN. Erkläre, wie du zu einer begründeten Stellungnahme kommst.",
+        "hints": [
+          "Nutze die Absätze zu Erkenntnisgewinn, Spin-offs und Kritik.",
+          "Eine Stellungnahme nennt Kriterien, Quellen und eine Abwägung."
+        ],
+        "model": "Für den Nutzen sprechen der Erkenntnisgewinn über die Bausteine der Materie und die Prüfung des Standardmodells sowie technologische Spin-offs in Medizin-, Detektor- und Computertechnik. Gegen die hohen Kosten sprechen die Belastung öffentlicher Forschungsbudgets, der Energie- und Flächenbedarf und die Frage nach Alternativen. Eine begründete Stellungnahme nennt die verwendeten Quellen, wägt Erkenntnisgewinn, Nutzen, Kosten und Risiken ab und macht die eigenen Wertmaßstäbe transparent.",
+        "criteria": [
+          "Je zwei Pro- und Contra-Argumente genannt",
+          "Kriterien der Abwägung erklärt",
+          "Quellenbezug und begründete Stellungnahme gefordert"
+        ]
+      },
+      "2": {
+        "prompt": "In einer Diskussion behauptet jemand: „Großanlagen wie CERN sind reine Geldverschwendung, weil sie keinen direkten Nutzen für die Gesellschaft haben.“ Beurteile diese Aussage anhand von mindestens drei Kriterien und formuliere eine ausgewogene Gegenposition oder Zustimmung.",
+        "hints": [
+          "Prüfe, ob die Behauptung den Nutzen zu eng auf direkte Produkte beschränkt.",
+          "Nenne Erkenntnisgewinn, Spin-offs, Kosten und gesellschaftliche Folgen getrennt."
+        ],
+        "model": "Die Aussage ist zu pauschal. Sie übersieht den Erkenntnisgewinn über die Naturgesetze und die langfristigen Spin-offs, etwa in Detektor- und Medizintechnik sowie in der Datenverarbeitung. Zugleich sind die Kosten, der Ressourcenverbrauch und die Prioritätensetzung gegenüber anderen gesellschaftlichen Aufgaben ernstzunehmende Kritikpunkte. Eine ausgewogene Beurteilung vergleicht diese Punkte mit nachvollziehbaren Kriterien und kommt je nach Gewichtung zu einer begründeten Zustimmung oder Ablehnung, ohne die Gegenargumente zu verschweigen.",
+        "criteria": [
+          "Pauschale Behauptung begründet relativiert",
+          "Mindestens drei Kriterien getrennt behandelt",
+          "Ausgewogene, begründete Position formuliert"
+        ]
+      }
+    },
+    "model": "ef-forschung"
   }
 ]

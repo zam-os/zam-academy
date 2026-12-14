@@ -1,12 +1,19 @@
 import { checked as curriculumChecked } from "../coverage.json";
 import {
   anyStageOf,
+  areaFor,
   curriculumUrl,
   findLesson,
   lbOf,
-  LESSONS,
+  lessonInPlan,
   lessonsFor,
-  SOURCES,
+  periodFor,
+  planLabel,
+  planShortLabel,
+  planValidity,
+  PLANS,
+  sourcesForLesson,
+  sourcesForPlan,
   stageById,
   stageOf,
   STAGES,
@@ -215,7 +222,7 @@ function bindExperiments(): void {
     });
 }
 function visibleLessons(): Lesson[] {
-  return lessonsFor(progress.track, progress.includeExtra);
+  return lessonsFor(progress.plan, progress.includeExtra);
 }
 function lessonModel(lesson: Lesson): string {
   if (!lesson.model) return "";
@@ -288,14 +295,14 @@ function persist(): void {
   }
   const stats = completion(progress);
   document.getElementById("progress-label")!.textContent =
-    `${stats.completed} / ${stats.total} Lektionen · ${trackLabel(progress.track)}`;
+    `${stats.completed} / ${stats.total} Lektionen · ${trackLabel(progress.track)} · ${planShortLabel(progress.plan)}`;
   (document.getElementById("progress") as HTMLProgressElement).value =
     stats.percent;
   const curriculum = document.getElementById(
     "curriculum-link",
   ) as HTMLAnchorElement;
-  curriculum.href = curriculumUrl(progress.track);
-  curriculum.textContent = "LehrplanPLUS Bayern · Physik 13 (T) · gültig ab 2028/29";
+  curriculum.href = curriculumUrl(progress.plan);
+  curriculum.textContent = `LehrplanPLUS Bayern · Physik 13 (T) · ${planValidity(progress.plan)}`;
 }
 
 function openLesson(id: string): void {
@@ -327,8 +334,9 @@ function status(lesson: Lesson): string {
 function renderPath(): string {
   const stats = completion(progress);
   const resume = pathLesson(progress);
-  return `<section class="hero"><div class="hero-copy"><span class="eyebrow">PHYSIK 13 · FACHOBERSCHULE BAYERN · TECHNIK (T)</span><h1>Von <span data-stage="ef">Feldern</span>, <span data-stage="ew">Wellen</span><br> und <span data-stage="qa">Quanten</span></h1><p>Beschleunige Teilchen im Feld, untersuche Schwingkreise, Interferenz und Potenzialtöpfe oder bilanziere Kernreaktionen. Alle Lektionen sind für die Ausbildungsrichtung Technik (T) aufgebaut.</p><div class="hero-actions"><button type="button" class="button accent large" data-open="${esc(resume.id)}">${ICONS.play}${stats.completed ? "Weiterlernen" : "Loslegen"}</button><span class="hero-resume">${stats.completed ? "Weiter mit" : "Start mit"}: ${esc(resume.title)}</span></div></div><aside class="hero-card">${HERO_ART}<ul class="hero-facts"><li><b>${lessonsFor("T").length}</b> Lektionen in Technik (T)</li><li><b>${LESSONS.filter((l) => l.model).length}</b> Modelllabore zum Verändern</li><li><b>26</b> Kompetenzerwartungen in vier Lernbereichen</li></ul></aside></section>
-  <div class="path-heading"><div><h2>Dein Lernpfad</h2><p>Alle Lektionen sind frei zugänglich. Physik 13 wird an der Fachoberschule in der Ausbildungsrichtung Technik (T) unterrichtet.</p></div></div>
+  const visible = visibleLessons();
+  return `<section class="hero"><div class="hero-copy"><span class="eyebrow">PHYSIK 13 · FACHOBERSCHULE BAYERN · TECHNIK (T)</span><h1>Von <span data-stage="ef">Feldern</span>, <span data-stage="ew">Wellen</span><br> und <span data-stage="qa">Quanten</span></h1><p>Beschleunige Teilchen im Feld, untersuche Schwingkreise, Interferenz und Potenzialtöpfe oder bilanziere Kernreaktionen. Wähle den Lehrplan, der in deinem Jahrgang gilt.</p><div class="hero-actions"><button type="button" class="button accent large" data-open="${esc(resume.id)}">${ICONS.play}${stats.completed ? "Weiterlernen" : "Loslegen"}</button><span class="hero-resume">${stats.completed ? "Weiter mit" : "Start mit"}: ${esc(resume.title)}</span></div></div><aside class="hero-card">${HERO_ART}<ul class="hero-facts"><li><b>${visible.length}</b> Lektionen im gewählten Lehrplan</li><li><b>${visible.filter((l) => l.model).length}</b> Modelllabore zum Verändern</li><li><b>${visible.filter((l) => l.calculation).length}</b> Rechengeneratoren auf zwei Stufen</li></ul></aside></section>
+  <div class="path-heading"><div><h2>Dein Lernpfad</h2><p>Alle Lektionen sind frei zugänglich. Wähle den Lehrplan, der in deinem Jahrgang gilt; dein Fortschritt bleibt beim Wechsel erhalten.</p></div><div class="path-filters"><label>Lehrplan <select id="plan">${PLANS.map((plan) => `<option value="${plan}" ${progress.plan === plan ? "selected" : ""}>${esc(planLabel(plan))}</option>`).join("")}</select></label></div></div>
   <div class="stages">${STAGES.map((stage) => {
     const lessons = visibleLessons().filter(
       (l) => stageOf(l, progress.track) === stage.id,
@@ -336,7 +344,7 @@ function renderPath(): string {
     if (lessons.length === 0) return "";
     const core = lessons.filter((l) => !l.optional),
       complete = core.filter((l) => isComplete(progress, l.id)).length;
-    return `<section class="stage" data-stage="${stage.id}"><div class="stage-header"><span class="stage-icon" aria-hidden="true">${stageIcon(stage.id)}</span><div class="stage-title"><span class="eyebrow">LERNBEREICH ${lbOf(progress.track, stage.id)}</span><h3>${esc(stage.shortTitle)}</h3><p class="small">${esc(stage.title)}</p></div><div class="stage-meter"><span class="stage-count">${complete} / ${core.length}</span><span class="meter" aria-hidden="true"><span style="width:${core.length ? Math.round((100 * complete) / core.length) : 0}%"></span></span></div></div><ol>${lessons
+    return `<section class="stage" data-stage="${stage.id}"><div class="stage-header"><span class="stage-icon" aria-hidden="true">${stageIcon(stage.id)}</span><div class="stage-title"><span class="eyebrow">LERNBEREICH ${lbOf(stage.id)}</span><h3>${esc(stage.shortTitle)}</h3><p class="small">${esc(areaFor(progress.plan, stage.id).title)}</p></div><div class="stage-meter"><span class="stage-count">${complete} / ${core.length}</span><span class="meter" aria-hidden="true"><span style="width:${core.length ? Math.round((100 * complete) / core.length) : 0}%"></span></span></div></div><ol>${lessons
       .map((lesson, i) => {
         const done = isComplete(progress, lesson.id);
         return `<li><button type="button" class="lesson-link ${done ? "complete" : ""}" data-open="${lesson.id}"><span class="lesson-dot" aria-hidden="true">${done ? "✓" : i + 1}</span><span class="lesson-text"><strong>${esc(lesson.title)}</strong><small>${lesson.optional ? "Zusatz · optional" : esc(lesson.intro)}</small></span><span class="lesson-tags">${lesson.model ? `<span class="tag">${ICONS.lab}Modell</span>` : ""}${lesson.calculation ? `<span class="tag">${ICONS.calculator}Rechnen</span>` : ""}<span class="lesson-status">${status(lesson)}</span></span></button></li>`;
@@ -345,7 +353,7 @@ function renderPath(): string {
   }).join("")}</div>
   <aside class="scope-note"><h2>${ICONS.flask}Vom Modell zum echten Versuch</h2><p>${
     "Schwingkreis, Elektronenbeugung, Fotoeffekt und Abschirmung kannst du im Unterricht mit eigenen Messungen untersuchen."
-  } Die Modelle hier ersetzen kein Experiment. Im Versuchsnotizbuch hältst du Planung und eigene Messungen fest; besprich sie im Unterricht.</p><button type="button" class="button secondary" data-view="experiments">Versuchsnotizbuch öffnen</button><a href="${curriculumUrl(progress.track)}" target="_blank" rel="noopener">Zum offiziellen Fachlehrplan</a></aside><button type="button" id="reset" class="text-button">Lokalen Fortschritt zurücksetzen</button>`;
+  } Die Modelle hier ersetzen kein Experiment. Im Versuchsnotizbuch hältst du Planung und eigene Messungen fest; besprich sie im Unterricht.</p><button type="button" class="button secondary" data-view="experiments">Versuchsnotizbuch öffnen</button><a href="${curriculumUrl(progress.plan)}" target="_blank" rel="noopener">Zum offiziellen Fachlehrplan</a></aside><button type="button" id="reset" class="text-button">Lokalen Fortschritt zurücksetzen</button>`;
 }
 function renderWorkshop(lesson: Lesson): string {
   const work = lesson.workshop;
@@ -388,10 +396,14 @@ function paragraph(text: string): string {
 
 function renderLesson(): string {
   const lesson = findLesson(progress.activeLessonId)!;
-  const inTrack = stageOf(lesson, progress.track);
+  const inTrack = stageOf(lesson, "T");
   const stageId = inTrack ?? anyStageOf(lesson);
   const stage = stageById(stageId);
-  const lb = lbOf("T", stageId);
+  const lb = lbOf(stageId);
+  const shownInPlan = lessonInPlan(lesson, progress.plan);
+  const sourcePlan = shownInPlan
+    ? progress.plan
+    : (lesson.plans?.[0] ?? progress.plan);
   const options = shuffle([0, 1, 2], `${lesson.id}:quiz`);
   const labels = [lesson.quiz.answer, ...lesson.quiz.wrong];
   const selected = quizSelections.get(lesson.id);
@@ -400,7 +412,9 @@ function renderLesson(): string {
   const inStage = visible.filter(
     (entry) => stageOf(entry, progress.track) === stageId,
   );
-  const scopeNotice = "";
+  const scopeNotice = shownInPlan
+      ? ""
+      : "Diese Lektion gehört zum anderen Lehrplan. Dein Lernpfad bleibt beim gewählten Lehrplan; du kannst sie hier zusätzlich lesen.";
   const check = (done: boolean, id = "") =>
     `<li${id ? ` id="${id}"` : ""}${done ? ' class="done"' : ""}>`;
   const modelDone = lesson.model
@@ -414,18 +428,15 @@ function renderLesson(): string {
       writingKey(lesson.id, progress.level),
     );
   return `<article lang="de" data-stage="${stageId}"><div class="lesson-top"><button type="button" class="text-button" data-view="path">← Zum Lernpfad</button><label class="level-select">Arbeitsweise <select id="level"><option value="1" ${progress.level === 1 ? "selected" : ""}>Level 1 · mit Leitfragen</option><option value="2" ${progress.level === 2 ? "selected" : ""}>Level 2 · Transfer</option></select></label></div>
-  <header class="lesson-heading"><div class="lesson-kicker"><span class="stage-icon" aria-hidden="true">${stageIcon(stageId)}</span><span class="eyebrow">Lernbereich ${lb} · ${esc(stage.shortTitle)}${lesson.optional ? " · ZUSATZ" : ""}</span>${index >= 0 ? `<span class="lesson-count">Lektion ${inStage.indexOf(lesson) + 1} von ${inStage.length}</span>` : ""}</div><h1 lang="de">${esc(lesson.title)}</h1><p class="period">${esc(lesson.period)}</p><p class="intro">${esc(lesson.intro)}</p>${scopeNotice ? `<p class="feedback hint">${esc(scopeNotice)}</p>` : ""}</header>
+  <header class="lesson-heading"><div class="lesson-kicker"><span class="stage-icon" aria-hidden="true">${stageIcon(stageId)}</span><span class="eyebrow">Lernbereich ${lb} · ${esc(stage.shortTitle)}${lesson.optional ? " · ZUSATZ" : ""}</span>${index >= 0 ? `<span class="lesson-count">Lektion ${inStage.indexOf(lesson) + 1} von ${inStage.length}</span>` : ""}</div><h1 lang="de">${esc(lesson.title)}</h1><p class="period">${esc(periodFor(lesson, sourcePlan))}</p><p class="intro">${esc(lesson.intro)}</p>${scopeNotice ? `<p class="feedback hint">${esc(scopeNotice)}</p>` : ""}</header>
   <div class="lesson-columns"><div class="lesson-content"><section class="panel reading" lang="de">${step(ICONS.book, "01 · VERSTEHEN")}${lesson.paragraphs.map(paragraph).join("\n")}<p class="takeaway"><span class="step-icon" aria-hidden="true">${ICONS.bulb}</span><strong>Merke</strong><span>${esc(lesson.takeaway)}</span></p>${lesson.formulas?.length ? `<div class="formula-strip"><span class="eyebrow">Formeln und Begriffe</span><ul>${lesson.formulas.map((formula) => `<li>${esc(formula)}</li>`).join("")}</ul></div>` : ""}</section>
   <section class="panel quiz" lang="de"><div class="panel-heading"><h2 class="icon-heading"><span class="step-icon" aria-hidden="true">${ICONS.quiz}</span>Schnellcheck</h2><span class="done-mark">${quizDone ? "✓ Einmal richtig" : ""}</span></div><p>${esc(lesson.quiz.question)}</p><div class="quiz-options">${options.map((i, position) => `<button type="button" data-choice="${i}" class="quiz-choice ${selected === i ? `selected ${i === 0 ? "correct" : "wrong"}` : ""}" aria-pressed="${selected === i}"><span class="choice-key" aria-hidden="true">${selected === i ? (i === 0 ? "✓" : "✗") : "ABC"[position]}</span><span>${esc(labels[i])}</span></button>`).join("")}</div>${selected !== undefined ? `<p class="feedback ${selected === 0 ? "success" : "hint"}" role="status"><strong>${selected === 0 ? "Richtig. " : "Prüfe noch einmal. "}</strong>${esc(lesson.quiz.explanation)}</p>` : ""}</section>
-  ${lessonModel(lesson)}${renderWorkshop(lesson)}${renderCalculation(lesson)}${renderWriting(lesson)}</div><aside class="lesson-aside"><section class="aside-card"><h2>Dein Lernschritt</h2><ul class="checklist">${lesson.model ? `${check(modelDone, "aside-model")}${modelDone ? "✓" : "○"} Vergleichssituationen geöffnet</li>` : ""}${lesson.calculation ? `${check(solved >= 3, "aside-calculation")}${solved} / 3 Rechenaufgaben in Level ${progress.level}</li>` : ""}${check(quizDone)}${quizDone ? "✓" : "○"} Schnellcheck</li>${check(workshopDone)}${workshopDone ? "✓" : "○"} Werkstatt gelöst</li>${check(writingDone, "aside-writing")}${writingDone ? "✓" : "○"} Level ${progress.level} selbst eingeschätzt</li></ul><p class="small" id="lesson-status">${isComplete(progress, lesson.id, progress.level) ? `✓ Level ${progress.level} abgeschlossen.` : "Bearbeite die offenen Lernschritte. Deine Texte schätzt du selbst ein."}</p><p class="small">Der Fortschritt im Lernpfad zählt Level 1. Level 2 hat seinen eigenen Übungsstand.</p></section><section class="aside-card"><h2>Belege & weiterlernen</h2><ul class="source-list">${lesson.sourceIds
-    .map((id) => SOURCES.find((source) => source.id === id)!)
+  ${lessonModel(lesson)}${renderWorkshop(lesson)}${renderCalculation(lesson)}${renderWriting(lesson)}</div><aside class="lesson-aside"><section class="aside-card"><h2>Dein Lernschritt</h2><ul class="checklist">${lesson.model ? `${check(modelDone, "aside-model")}${modelDone ? "✓" : "○"} Vergleichssituationen geöffnet</li>` : ""}${lesson.calculation ? `${check(solved >= 3, "aside-calculation")}${solved} / 3 Rechenaufgaben in Level ${progress.level}</li>` : ""}${check(quizDone)}${quizDone ? "✓" : "○"} Schnellcheck</li>${check(workshopDone)}${workshopDone ? "✓" : "○"} Werkstatt gelöst</li>${check(writingDone, "aside-writing")}${writingDone ? "✓" : "○"} Level ${progress.level} selbst eingeschätzt</li></ul><p class="small" id="lesson-status">${isComplete(progress, lesson.id, progress.level) ? `✓ Level ${progress.level} abgeschlossen.` : "Bearbeite die offenen Lernschritte. Deine Texte schätzt du selbst ein."}</p><p class="small">Der Fortschritt im Lernpfad zählt Level 1. Level 2 hat seinen eigenen Übungsstand.</p></section><section class="aside-card"><h2>Belege & weiterlernen</h2><ul class="source-list">${sourcesForLesson(lesson, sourcePlan)
     .map(
       (source) =>
         `<li><a href="${esc(source.url)}" target="_blank" rel="noopener">${esc(source.label)} ↗</a></li>`,
     )
-    .join(
-      "",
-    )}</ul><p class="small">Die Texte und Übungsdaten sind eigens verfasst. Die verlinkten Fachquellen ermöglichen eine weitere Prüfung.</p></section><section class="aside-card zam"><h2>Damit es bleibt</h2><p class="small">ZAM hält das Wissen mit kurzen Wiederholungen fest. Jede Karte führt hierher zurück.</p><button type="button" class="button secondary" data-zam>${ICONS.cards}In ZAM festigen</button></section></aside></div>
+    .join("")}</ul><p class="small">Die Texte und Übungsdaten sind eigens verfasst. Die verlinkten Fachquellen ermöglichen eine weitere Prüfung.</p></section><section class="aside-card zam"><h2>Damit es bleibt</h2><p class="small">ZAM hält das Wissen mit kurzen Wiederholungen fest. Jede Karte führt hierher zurück.</p><button type="button" class="button secondary" data-zam>${ICONS.cards}In ZAM festigen</button></section></aside></div>
   <nav class="lesson-navigation" aria-label="Lektionen">${index > 0 ? `<button type="button" data-open="${visible[index - 1].id}" class="button secondary">← Vorherige Lektion</button>` : "<span></span>"}${index >= 0 && index < visible.length - 1 ? `<button type="button" data-open="${visible[index + 1].id}" class="button accent">Nächste Lektion →</button>` : `<button type="button" data-view="path" class="button accent">Zum Lernpfad</button>`}</nav></article>`;
 }
 function renderReference(): string {
@@ -433,7 +444,7 @@ function renderReference(): string {
     dateStyle: "long",
     timeZone: "UTC",
   }).format(new Date(curriculumChecked));
-  return `<section class="reference">${step(ICONS.book, "NACHSCHLAGEN")}<h1>Formelsammlung und Merksätze</h1><p>Merksätze, Formeln und Fachbegriffe der Lektionen für Technik (T). Für Herleitungen, Beispiele und Urteile öffnest du die jeweilige Lektion.</p>${STAGES.map(
+  return `<section class="reference">${step(ICONS.book, "NACHSCHLAGEN")}<h1>Formelsammlung und Merksätze</h1><p>Merksätze, Formeln und Fachbegriffe der Lektionen für Technik (T) im gewählten Lehrplan. Für Herleitungen, Beispiele und Urteile öffnest du die jeweilige Lektion.</p>${STAGES.map(
     (stage) => {
       const lessons = visibleLessons().filter(
         (lesson) => stageOf(lesson, progress.track) === stage.id,
@@ -448,7 +459,7 @@ function renderReference(): string {
     },
   ).join(
     "",
-  )}<section class="panel"><h2>Quellenbasis</h2><p>Lehrplanabgleich und Quellenprüfung am ${esc(checkedDate)}. Verlinkte Angebote öffnen erst, wenn du darauf klickst. Die App selbst benötigt keine externe Verbindung.</p><ul class="source-list">${SOURCES.map((source) => `<li><a href="${esc(source.url)}" target="_blank" rel="noopener">${esc(source.label)}</a></li>`).join("")}</ul></section><section class="panel"><h2>Für Eltern und Lehrkräfte</h2><p>Lernstand, Antworten und Versuchsnotizen bleiben in diesem Browserprofil. Bei einem geteilten Benutzerkonto löscht „Lokalen Fortschritt zurücksetzen“ im Lernpfad am Ende der Sitzung den Lernstand und alle Texte.</p></section></section>`;
+  )}<section class="panel"><h2>Quellenbasis</h2><p>Lehrplanabgleich und Quellenprüfung am ${esc(checkedDate)}. Verlinkte Angebote öffnen erst, wenn du darauf klickst. Die App selbst benötigt keine externe Verbindung.</p><ul class="source-list">${sourcesForPlan(progress.plan).map((source) => `<li><a href="${esc(source.url)}" target="_blank" rel="noopener">${esc(source.label)}</a></li>`).join("")}</ul></section><section class="panel"><h2>Für Eltern und Lehrkräfte</h2><p>Lernstand, Antworten und Versuchsnotizen bleiben in diesem Browserprofil. Bei einem geteilten Benutzerkonto löscht „Lokalen Fortschritt zurücksetzen“ im Lernpfad am Ende der Sitzung den Lernstand und alle Texte.</p></section></section>`;
 }
 function render(): void {
   main.innerHTML =
@@ -474,6 +485,13 @@ function render(): void {
     button.addEventListener("click", () => {
       switchView(button.dataset.view as typeof view);
     });
+  });
+  main.querySelector("#plan")?.addEventListener("change", (event) => {
+    progress.plan = (event.target as HTMLSelectElement).value as typeof progress.plan;
+    if (!visibleLessons().some((l) => l.id === progress.activeLessonId))
+      progress.activeLessonId = visibleLessons()[0].id;
+    persist();
+    render();
   });
   main.querySelector("#include-extra")?.addEventListener("change", (event) => {
     progress.includeExtra = (event.target as HTMLInputElement).checked;
@@ -745,7 +763,7 @@ function showZam(): void {
   const request = zamEnrolRequest();
   const element = dialog(
     "Physik mit ZAM behalten",
-    `<p>Hier erarbeitest du Zusammenhänge. ZAM erinnert dich später mit kurzen Fragen daran. Jede Karte führt zur passenden Lektion zurück. Die Zelle enthält ${CELL_STATS.cards} Karten zu allen ${CELL_STATS.lessons} Lektionen für Technik (T). Das Angebot erscheint in ZAM, sobald ZAM die Academy-Zelle übernommen hat.</p><ol><li>Öffne ZAM Studio → Lern-Karten → Importieren → „Aus der ZAM Academy“.</li><li>Wähle „${esc(ZAM_CELL_TITLE)}“ und „Aufnehmen“.</li></ol><p>Oder sage deinem Agenten in ZAM:</p><div class="request"><code>${esc(request)}</code><button type="button" class="button secondary" id="copy">Kopieren</button></div><p class="small" id="copy-status" role="status">Dein App-Fortschritt und deine Texte werden dabei nicht übertragen.</p><button type="button" class="button accent" data-close>Weiterlernen</button>`,
+    `<p>Hier erarbeitest du Zusammenhänge. ZAM erinnert dich später mit kurzen Fragen daran. Jede Karte führt zur passenden Lektion zurück. Die Zelle enthält ${CELL_STATS.cards} Karten zu allen ${CELL_STATS.lessons} Lektionen beider Lehrpläne (bis 2027/28 und ab 2028/29) für Technik (T). Das Angebot erscheint in ZAM, sobald ZAM die Academy-Zelle übernommen hat.</p><ol><li>Öffne ZAM Studio → Lern-Karten → Importieren → „Aus der ZAM Academy“.</li><li>Wähle „${esc(ZAM_CELL_TITLE)}“ und „Aufnehmen“.</li></ol><p>Oder sage deinem Agenten in ZAM:</p><div class="request"><code>${esc(request)}</code><button type="button" class="button secondary" id="copy">Kopieren</button></div><p class="small" id="copy-status" role="status">Dein App-Fortschritt und deine Texte werden dabei nicht übertragen.</p><button type="button" class="button accent" data-close>Weiterlernen</button>`,
   );
   element.querySelector("#copy")!.addEventListener("click", async () => {
     try {
@@ -784,6 +802,12 @@ function showReset(): void {
 
 function applyDeepLink(): void {
   const link = parseTrainingDeepLink(location.hash, location.search);
+  const planParam =
+    new URLSearchParams(location.search).get("plan") ??
+    new URLSearchParams(location.hash.slice(1)).get("plan");
+  if (planParam === "alt" || planParam === "neu") progress.plan = planParam;
+  if (!lessonsFor(progress.plan, progress.includeExtra).some((l) => l.id === progress.activeLessonId))
+    progress.activeLessonId = lessonsFor(progress.plan, progress.includeExtra)[0].id;
   if (link.level) progress.level = link.level;
   if (link.lessonId) {
     const lesson = visitLesson(progress, link.lessonId);

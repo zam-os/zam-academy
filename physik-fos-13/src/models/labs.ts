@@ -174,7 +174,7 @@ export const LABS: Record<string, Lab> = {
     readouts: (B) => [
       ["Elektron (2,0 · 10⁶ m/s) in mm", electronRadius(2e6, B * 1e-3) * 1000],
       ["Proton (2,0 · 10⁶ m/s) in m", protonRadius(2e6, B * 1e-3)],
-      ["Kraft auf Elektron in N", E_CHARGE * 2e6 * B * 1e-3],
+      ["Kraft auf Elektron in fN", E_CHARGE * 2e6 * B * 1e-3 * 1e15],
     ],
   },
   "ef-filter": relation(
@@ -214,7 +214,7 @@ export const LABS: Record<string, Lab> = {
     ["1 GeV/c", "10 GeV/c"],
     "Vergleiche die nötige Flussdichte für einen Ring mit 100 m Radius. Warum wächst B linear mit dem Impuls?",
     "Flussdichte in T bei r = 100 m",
-    series("B = p/(e r)", (p) => (p * 0.299792458) / 100),
+    series("B = p/(e r)", (p) => p / (0.299792458 * 100)),
   ),
   "ew-schwingkreis": {
     input: input("Kapazität", "µF", 0.5, 5, 0.5),
@@ -247,8 +247,8 @@ export const LABS: Record<string, Lab> = {
   },
   "ew-energie": {
     input: input("Phasenwinkel", "°", 0, 360, 15),
-    cases: ["Spannung maximal", "Nach einer Periode"],
-    caseValues: [0, 360],
+    cases: ["Spannung maximal", "Strom maximal"],
+    caseValues: [0, 90],
     question:
       "Verfolge die beiden Energieanteile über eine Periode. Wann ist die elektrische, wann die magnetische Energie maximal?",
     plot: (deg) =>
@@ -880,6 +880,203 @@ export const LABS: Record<string, Lab> = {
       ["Relative Intensität", 2 ** (-x / 4)],
       ["Anzahl Halbwertsdicken", x / 4],
       ["Intensität bei I₀ = 800 Imp/min", 800 * 2 ** (-x / 4)],
+    ],
+  },
+  "ef-ladung": {
+    input: input("Anzahl Elementarladungen n", "", 1, 5, 1),
+    cases: ["n = 1", "n = 5"],
+    question:
+      "Vergleiche die Schwebespannung bei n = 1 und n = 5. Warum sind nur ganzzahlige Vielfache von e möglich?",
+    plot: (n) =>
+      plot(
+        "Anzahl Elementarladungen n",
+        "Ladung q in 10⁻¹⁹ C",
+        1,
+        5,
+        [series("q = n · e", (x) => (x * E_CHARGE) / 1e-19)],
+        n,
+      ),
+    readouts: (n) => {
+      const mass = 8.2e-15;
+      const d = 0.005;
+      const voltage = (mass * g * d) / (n * E_CHARGE);
+      return [
+        ["Ladung in 10⁻¹⁹ C", (n * E_CHARGE) / 1e-19],
+        ["Schwebespannung in V", voltage],
+        ["Anzahl Elementarladungen n", n],
+      ];
+    },
+  },
+  "ef-forschung": {
+    input: input("Schwerpunktsenergie", "GeV", 1, 20, 1),
+    cases: ["1 GeV", "20 GeV"],
+    question:
+      "Vergleiche die Wellenlänge bei 1 und 20 GeV. Warum braucht man hohe Energien für die Untersuchung kleiner Strukturen?",
+    plot: (E) =>
+      plot(
+        "Energie in GeV",
+        "de-Broglie-Wellenlänge in fm",
+        1,
+        20,
+        [series("λ = h c/E", (x) => 1.239841984 / x)],
+        E,
+      ),
+    readouts: (E) => [
+      ["de-Broglie-Wellenlänge in fm", 1.239841984 / E],
+      ["Energie in GeV", E],
+      ["Vergleich Atomkern (1 bis 10 fm)", 1.239841984 / E <= 10 ? "kleiner als 10 fm" : "größer als 10 fm"],
+    ],
+  },
+  "ew-rueckkopplung": {
+    input: choice("Rückkopplung", [
+      "Gegenphase (dämpfend)",
+      "Ohne wirksame Rückkopplung",
+      "In Phase, ausreichend",
+    ]),
+    cases: ["Gegenphase (dämpfend)", "In Phase, ausreichend"],
+    caseValues: [0, 2],
+    question:
+      "Vergleiche die drei Kurven. Wie wirkt sich die Phasenlage der Rückkopplung auf die Amplitude aus?",
+    plot: (mode) => {
+      const decay = [0.25, 0.08, 0][mode] ?? 0.25;
+      return plot(
+        "Zeit in Perioden",
+        "Normierte Spannung U/U₀",
+        0,
+        5,
+        [
+          series("Schwingung mit Rückkopplung", (t) =>
+            Math.exp(-decay * t) * Math.cos(tau * t),
+          ),
+          series("Einhüllende", (t) => Math.exp(-decay * t)),
+        ],
+      );
+    },
+    readouts: (mode) => {
+      const decay = [0.25, 0.08, 0][mode] ?? 0.25;
+      return [
+        [
+          "Rückkopplung",
+          ["Gegenphase", "Ohne wirksame Rückkopplung", "In Phase, ausreichend"][
+            mode
+          ] ?? "",
+        ],
+        ["Amplitude nach 1 Periode", Math.exp(-decay)],
+        ["Amplitude nach 5 Perioden", Math.exp(-decay * 5)],
+      ];
+    },
+  },
+  "ew-gekoppelt": {
+    input: input("Erregerfrequenz", "kHz", 50, 150, 10),
+    cases: ["50 kHz (verstimmt)", "100 kHz (Resonanz)"],
+    caseValues: [50, 100],
+    question:
+      "Vergleiche 100 kHz mit 50 kHz. Bei welcher Frequenz ist die Resonatorspannung maximal, und wie ändert sich die Phasenverschiebung?",
+    plot: (f) => {
+      const f0 = 100;
+      const Q = 4;
+      const det = (x: number) => Q * (x / f0 - f0 / x);
+      return plot(
+        "Erregerfrequenz in kHz",
+        "Relative Werte",
+        50,
+        150,
+        [
+          series(
+            "Resonatorspannung U_R/U_max",
+            (x) => 1 / Math.sqrt(1 + det(x) ** 2),
+          ),
+          series(
+            "Phasenverschiebung / 90°",
+            (x) => (90 + (180 / Math.PI) * Math.atan(det(x))) / 90,
+          ),
+        ],
+        f,
+      );
+    },
+    readouts: (f) => {
+      const f0 = 100;
+      const Q = 4;
+      const det = Q * (f / f0 - f0 / f);
+      return [
+        ["Resonatorspannung U_R/U_max", 1 / Math.sqrt(1 + det ** 2)],
+        ["Phasenverschiebung in °", 90 + (180 / Math.PI) * Math.atan(det)],
+        ["Verstimmung in kHz", f - f0],
+      ];
+    },
+  },
+  "ew-strahlung": relation(
+    input("Abstand von einer 1-W-Quelle", "m", 0.2, 4, 0.2),
+    ["0,2 m", "4,0 m"],
+    "Vergleiche die Intensität bei kleinem und großem Abstand. Warum schützt Abstand, und warum ionisiert WLAN-Strahlung nicht?",
+    "Intensität in W/m²",
+    series("I = P/(4πr²) mit P = 1 W", (r) => 1 / (4 * Math.PI * r * r)),
+  ),
+  "ew-anwendung": relation(
+    input("Abstand x des Maximums auf dem Schirm", "cm", 2, 8, 0.5),
+    ["x = 2 cm", "x = 8 cm"],
+    "Vergleiche die berechnete Spurbreite bei x = 2 cm und x = 8 cm. Wie hängt d mit dem Beugungswinkel zusammen?",
+    "Spurbreite d in µm",
+    series("λ = 650 nm, L = 10 cm, k = 1", (x) => 0.65 * Math.sqrt(x * x + 100) / x),
+  ),
+  "qa-mehrdimensional": {
+    input: input("Kantenlänge L", "nm", 0.5, 2, 0.25),
+    cases: ["0,5 nm", "2,0 nm"],
+    question:
+      "Vergleiche die Energien von (1,1,1) und (1,1,2). Warum sind (1,1,2), (1,2,1) und (2,1,1) im Würfel entartet?",
+    plot: (L) =>
+      plot(
+        "Kantenlänge L in nm",
+        "Energie in eV",
+        0.5,
+        2,
+        [
+          series("E(1,1,1) = 3E₁", (x) => (3 * E1_BOX_NM) / (x * x)),
+          series("E(1,1,2) = 6E₁", (x) => (6 * E1_BOX_NM) / (x * x)),
+        ],
+        L,
+      ),
+    readouts: (L) => {
+      const E1 = E1_BOX_NM / (L * L);
+      return [
+        ["E(1,1,1) in eV", 3 * E1],
+        ["E(1,1,2) in eV", 6 * E1],
+        ["E₁ in eV", E1],
+        ["Entartung von (1,1,2)", 3],
+      ];
+    },
+  },
+  "kp-streuung": relation(
+    input("Kinetische Energie des Elektrons", "MeV", 10, 200, 10),
+    ["10 MeV", "200 MeV"],
+    "Vergleiche die Wellenlänge bei 10 MeV und 200 MeV. Warum braucht man für kleinere Strukturen höhere Energien?",
+    "de-Broglie-Wellenlänge in fm",
+    series("λ = h c/(p c) für ein Elektron", (E) => {
+      const pc = Math.sqrt((E + 0.511) ** 2 - 0.511 ** 2);
+      return 1239.841984 / pc;
+    }),
+  ),
+  "kp-strahlenschutz": {
+    input: input("Energiedosis", "mGy", 1, 20, 1),
+    cases: ["1 mGy", "20 mGy"],
+    question:
+      "Vergleiche die Äquivalentdosis für Gamma- und Alpha-Strahlung bei gleicher Energiedosis. Warum ist der Wichtungsfaktor unterschiedlich?",
+    plot: (D) =>
+      plot(
+        "Energiedosis D in mGy",
+        "Äquivalentdosis H in mSv",
+        1,
+        20,
+        [
+          series("Gamma- und Betastrahlung (w_R = 1)", (x) => x),
+          series("Alpha-Strahlung (w_R = 20)", (x) => 20 * x),
+        ],
+        D,
+      ),
+    readouts: (D) => [
+      ["Äquivalentdosis Gamma in mSv", D],
+      ["Äquivalentdosis Alpha in mSv", 20 * D],
+      ["Verhältnis Alpha zu Gamma", 20],
     ],
   },
 };

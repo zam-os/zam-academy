@@ -9,7 +9,7 @@ export function visitLesson(progress: Progress, id: string) {
 }
 
 export function pathLesson(progress: Progress) {
-  const lessons = lessonsFor(progress.track, progress.includeExtra);
+  const lessons = lessonsFor(progress.plan, progress.includeExtra);
   return (
     lessons.find((lesson) => lesson.id === progress.activeLessonId) ??
     lessons.find((lesson) => !isComplete(progress, lesson.id)) ??
