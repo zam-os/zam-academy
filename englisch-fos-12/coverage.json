@@ -1,0 +1,448 @@
+{
+	"curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/12/englisch",
+	"plan": "Englisch 12, Fachoberschule, ein Fachlehrplan für alle Ausbildungsrichtungen, gültig ab Schuljahr 2018/19",
+	"school_type": "fos",
+	"grade": 12,
+	"subject": "englisch",
+	"checked": "2026-12-10",
+	"curriculum_sha256": "f28395a1b07400f4b89ca66076da917ef952a76cd17862d39e69fbf2fd629d9d",
+	"scope": "Bayern, Fachoberschule, Jahrgangsstufe 12, Englisch. Der eine Fachlehrplan gilt für alle Ausbildungsrichtungen; einen Profilbereich gibt es nicht.",
+	"indexing": "Die Kennungen folgen der Reihenfolge der Quelle: Lernbereich, Abschnitt, Position.",
+	"areas": [
+		{
+			"lb": 1,
+			"title": "Kommunikative Kompetenzen",
+			"hours": null
+		},
+		{
+			"lb": 2,
+			"title": "Interkulturelle Kompetenzen",
+			"hours": null
+		},
+		{
+			"lb": 3,
+			"title": "Text- und Medienkompetenzen",
+			"hours": null
+		},
+		{
+			"lb": 4,
+			"title": "Methodische Kompetenzen",
+			"hours": null
+		},
+		{
+			"lb": 5,
+			"title": "Themengebiete",
+			"hours": null
+		}
+	],
+	"topics": [
+		"Gesellschaft und Medien: soziale Netzwerke, Internet, mediale Beeinflussung des Verhaltens (z. B. Konsumverhalten), Meinungsbildung",
+		"gesellschaftliche Herausforderungen: Pluralismus (z. B. Multikulturalität, Lebensentwürfe), abweichendes Verhalten, wie z. B. Kriminalität, Sucht",
+		"Wirtschaft und Arbeitswelt: technologische Entwicklung, Strukturwandel, Arbeitsbedingungen, Arbeitslosigkeit",
+		"aktuelle Ereignisse und Entwicklungen"
+	],
+	"optional_lessons": [],
+	"rows": [
+		{
+			"id": "1.1.1",
+			"lb": 1,
+			"section": "1.1",
+			"group": "Hör- und Hörsehverstehen",
+			"position": 1,
+			"competence": "verstehen komplexere authentische Sprachäußerungen, Gespräche und Diskussionen zu einem breiten Spektrum inhaltlich anspruchsvoller Themen, die in den gängigen Varietäten (z. B. der Commonwealth Staaten) und unter realistischen Bedingungen (z. B. authentisches Sprechtempo, Hintergrundgeräusche) gesprochen werden.",
+			"lessons": [
+				"efos12-listening-accents"
+			],
+			"status": "supported",
+			"evidence": "Das Hörskript trainiert gängige Varietäten, authentisches Tempo und störende Hintergrundsignale mit Notiz- und Kompensationsstrategien. Echte spontane Gespräche bleiben Unterricht."
+		},
+		{
+			"id": "1.1.2",
+			"lb": 1,
+			"section": "1.1",
+			"group": "Hör- und Hörsehverstehen",
+			"position": 2,
+			"competence": "entnehmen komplexeren authentischen Hör- und Hörsehtexten (z. B. Reden, Radio- und Fernsehsendungen, Dokumentationen und Spielfilme) Detail- und Globalinformationen. Dabei erfassen und analysieren sie auf der Grundlage ihres soziokulturellen Orientierungswissens Stimmungen, Standpunkte und Einstellungen der Sprecher und Charaktere.",
+			"lessons": [
+				"efos12-listening-gist-detail",
+				"efos12-listening-attitude"
+			],
+			"status": "supported",
+			"evidence": "Zwei Lektionen verbinden Global- und Detailverständnis mit Stimmungen, Standpunkten und Einstellungen aus Sprache und beschriebenen filmischen Mitteln. Authentische Sendungen bleiben Unterricht."
+		},
+		{
+			"id": "1.1.3",
+			"lb": 1,
+			"section": "1.1",
+			"group": "Leseverstehen",
+			"position": 3,
+			"competence": "erschließen selbständig längere komplexere authentische Sachtexte zu einem breiten Spektrum der genannten Themengebiete sowie Auszüge aus zeitgenössischen literarischen Texten. Dabei entnehmen sie diesen Informationen inhaltlicher und sprachlicher Art zur Bewältigung gesellschaftlich relevanter Fragestellungen und werten diese ggf. als Quelle für eigene Texte und Präsentationen aus.",
+			"lessons": [
+				"efos12-reading-report",
+				"efos12-reading-short-story"
+			],
+			"status": "implemented",
+			"evidence": "Ein längerer Sachtext und ein zeitgenössischer Übungsauszug werden auf Inhalt, Sprache, Aufbau und gesellschaftliche Fragestellung ausgewertet und für eigene Texte verwendet."
+		},
+		{
+			"id": "1.1.4",
+			"lb": 1,
+			"section": "1.1",
+			"group": "Sprechen",
+			"position": 4,
+			"competence": "bewältigen spontan und fließend eine Vielfalt von komplexeren Kommunikationssituationen formeller und informeller Art zu Themen des allgemeinen Interesses, sodass ein Gespräch mit einem Muttersprachler ohne größere Anstrengung auf beiden Seiten möglich ist.",
+			"lessons": [
+				"efos12-speaking-situations",
+				"efos12-speaking-repair"
+			],
+			"status": "supported",
+			"evidence": "Die Lektionen modellieren spontane formelle und informelle Situationen, Reparatur und adressatengerechte Rückfragen. Das flüssige Gespräch mit Muttersprachlern bleibt Unterricht."
+		},
+		{
+			"id": "1.1.5",
+			"lb": 1,
+			"section": "1.1",
+			"group": "Sprechen",
+			"position": 5,
+			"competence": "nehmen aktiv an Gesprächen und Diskussionen zu gesellschaftlich relevanten Themen teil. Dabei argumentieren sie strukturiert und überzeugend und reagieren adressaten- und situationsgerecht auch auf unvorhergesehene Gesprächsverläufe.",
+			"lessons": [
+				"efos12-speaking-discussion"
+			],
+			"status": "supported",
+			"evidence": "Die Diskussionslektion übt Position, Beleg, Reaktion auf einen unerwarteten Beitrag und strukturierte Zusammenfassung. Echte Gesprächsverläufe werden im Unterricht erprobt."
+		},
+		{
+			"id": "1.1.6",
+			"lb": 1,
+			"section": "1.1",
+			"group": "Schreiben",
+			"position": 6,
+			"competence": "analysieren und diskutieren in längeren komplexeren Texten auch argumentativer Form Themen von allgemeinem gesellschaftlichen Interesse in strukturierter schriftlicher Form. Dabei berücksichtigen sie ggf. auch Informationen aus der Analyse diskontinuierlicher Texte, z. B. Bilder, Statistiken, Karikaturen.",
+			"lessons": [
+				"efos12-writing-discussion"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion erstellt aus einer komplexen Fragestellung eine längere strukturierte Argumentation, bezieht ein diskontinuierliches Beispiel ein und fordert eigenen Beleg und Schluss."
+		},
+		{
+			"id": "1.1.7",
+			"lb": 1,
+			"section": "1.1",
+			"group": "Schreiben",
+			"position": 7,
+			"competence": "erfassen und analysieren die Hauptaussagen verschiedener auch diskontinuierlicher Texte (z. B. Bilder, Statistiken, Karikaturen) in Bezug auf eine konkrete Fragestellung. Sie stellen relevante Informationen prägnant und strukturiert in schriftlicher Form dar.",
+			"lessons": [
+				"efos12-writing-cartoon"
+			],
+			"status": "supported",
+			"evidence": "Ein eigens beschriebenes diskontinuierliches Material wird nach Fragestellung, Hauptaussage und Evidenz ausgewertet und prägnant für eine argumentierende Textfassung verdichtet."
+		},
+		{
+			"id": "1.1.8",
+			"lb": 1,
+			"section": "1.1",
+			"group": "Schreiben",
+			"position": 8,
+			"competence": "bewältigen selbständig unter Berücksichtigung der für die jeweilige Textsorte geltenden Konventionen eine Vielfalt privater wie beruflicher Schreibanlässe (z. B. Infobroschüre) situationsadäquat und adressatengerecht.",
+			"lessons": [
+				"efos12-writing-brochure",
+				"efos12-writing-email"
+			],
+			"status": "implemented",
+			"evidence": "Brief, E-Mail und Informationsbroschüre werden nach Zweck, Adressat, Konvention, Register und überprüfbarer Handlung im Paket geplant, verfasst und mit Kriterien verglichen."
+		},
+		{
+			"id": "1.1.9",
+			"lb": 1,
+			"section": "1.1",
+			"group": "Sprachmittlung",
+			"position": 9,
+			"competence": "agieren sprachmittelnd in mündlichen Kommunikationssituationen zu gesellschaftlich relevanten Themen. Dabei setzen sie zunehmend auch Kompensationsstrategien [/decision](z. B. Verwendung von Synonymen) ein.",
+			"lessons": [
+				"efos12-mediation-speaking"
+			],
+			"status": "supported",
+			"evidence": "Die Sprachmittlungslektion übt Auswahl, Verständlichkeit und Paraphrase an einer mündlichen Situation. Das adressatengerechte Gespräch mit echten Personen bleibt Unterricht."
+		},
+		{
+			"id": "1.1.10",
+			"lb": 1,
+			"section": "1.1",
+			"group": "Sprachmittlung",
+			"position": 10,
+			"competence": "übertragen aus komplexeren authentischen (Hör- und Hörseh-)Texten Hauptaussagen und Zusammenhänge (z. B. Ursache-Wirkung-Beziehungen, Argumentationsstrukturen) ins Deutsche.",
+			"lessons": [
+				"efos12-mediation-text"
+			],
+			"status": "supported",
+			"evidence": "Die Lektion überträgt Hauptaussagen, Ursache-Wirkung-Beziehungen und Argumentationsstrukturen eines längeren englischen Textes ausgewählt, geordnet und registergerecht ins Deutsche."
+		},
+		{
+			"id": "1.2.1",
+			"lb": 1,
+			"section": "1.2",
+			"group": "Wortschatz",
+			"position": 1,
+			"competence": "setzen einen differenzierten Wortschatz rezeptiv und produktiv in komplexeren unmittelbaren sowie medial vermittelten Kommunikationssituationen sicher und intentionsadäquat ein.",
+			"lessons": [
+				"efos12-vocabulary-precision"
+			],
+			"status": "implemented",
+			"evidence": "Bedeutungsnuancen, Kollokationen, Register und funktionaler Wortschatz werden an zwei Textaufgaben produktiv und rezeptiv geprüft, nicht nur als Wortgleichungen gelernt."
+		},
+		{
+			"id": "1.2.2",
+			"lb": 1,
+			"section": "1.2",
+			"group": "Wortschatz",
+			"position": 2,
+			"competence": "erweitern ihren allgemeinen und thematischen sowie funktionalen Wortschatz kontinuierlich, um sich zu gesellschaftlich relevanten Themen differenziert zu äußern.",
+			"lessons": [
+				"efos12-vocabulary-topics"
+			],
+			"status": "implemented",
+			"evidence": "Die Wortschatzlektion baut Wortfelder zu Medien, Pluralismus und Arbeitswelt mit Wortfamilien, Kollokationen und eigenen argumentierenden Sätzen systematisch aus."
+		},
+		{
+			"id": "1.2.3",
+			"lb": 1,
+			"section": "1.2",
+			"group": "Grammatik",
+			"position": 3,
+			"competence": "wenden ein zunehmend breites Repertoire an differenzierten grammatikalischen Strukturen sicher an, um komplexere authentische Texte und Gesprächsinhalte zu verstehen. Sie reagieren auf diese adäquat und verwirklichen verschiedenste Sprech- und Schreibabsichten (z. B. Diskussion, Statistik, Essay) korrekt, intentionsangemessen und zunehmend differenziert.",
+			"lessons": [
+				"efos12-grammar-aspect",
+				"efos12-grammar-conditionals",
+				"efos12-grammar-passive",
+				"efos12-grammar-linking"
+			],
+			"status": "implemented",
+			"evidence": "Vier Grammatiklektionen wenden Zeit und Aspekt, Bedingung, Passiv und Satzverbindung in Diskussion, Statistik, Prozessbeschreibung und Essay statt isoliert an."
+		},
+		{
+			"id": "1.2.4",
+			"lb": 1,
+			"section": "1.2",
+			"group": "Aussprache und Intonation",
+			"position": 4,
+			"competence": "intonieren Wörter und Strukturen in einer der Standardvarietäten flüssig und korrekt, übertragen ihnen bereits bekannte Intonationsmuster auch auf vergleichbare Äußerungen und Strukturen und setzen diese sicher und bewusst auch im Rahmen wirkungsvollen Referierens und Diskutierens ein.",
+			"lessons": [
+				"efos12-intonation-presenting"
+			],
+			"status": "supported",
+			"evidence": "Die Lektion plant Betonung, Pausen und Satzbogen in einer vollständigen Präsentation; beobachtete Wirkung und freies Referieren vor Publikum bleiben Unterricht."
+		},
+		{
+			"id": "1.2.5",
+			"lb": 1,
+			"section": "1.2",
+			"group": "Aussprache und Intonation",
+			"position": 5,
+			"competence": "identifizieren, interpretieren und verwenden in vielfältigen unmittelbaren sowie medial vermittelten Kommunikationssituationen (z. B. Diskussion, Hörtext) emotional markierte Sprache (z. B. Ironie, Erstaunen), schätzen diese richtig ein und reagieren darauf angemessen.",
+			"lessons": [
+				"efos12-intonation-irony"
+			],
+			"status": "implemented",
+			"evidence": "Zwei Stufen der Aufgabe unterscheiden Ironie, Erstaunen und wertende Verstärkung im Kontext und verlangen eine passende, bewusst formulierte Reaktion."
+		},
+		{
+			"id": "2.1",
+			"lb": 2,
+			"section": "2",
+			"group": null,
+			"position": 1,
+			"competence": "begegnen Gesprächspartnern im interkulturellen Kontext vorurteilsfrei, wobei sie Einfühlungsvermögen für kulturelle Unterschiede unter Beweis stellen und die Bedeutung kultureller Vielfalt zunehmend differenziert reflektieren.",
+			"lessons": [
+				"efos12-culture-openness"
+			],
+			"status": "supported",
+			"evidence": "Die Lektion prüft kulturelle Erwartung, Vorurteil und empathische Rückfrage an einer Begegnung. Eine tatsächliche Begegnung und die dort gezeigte Haltung bleiben Unterricht."
+		},
+		{
+			"id": "2.2",
+			"lb": 2,
+			"section": "2",
+			"group": null,
+			"position": 2,
+			"competence": "setzen sich auf der Basis ihres soziokulturellen Orientierungswissens mit kulturellen Gemeinsamkeiten und Unterschieden differenziert auseinander. Dabei identifizieren, kontrastieren und analysieren sie unterschiedliche Sicht- und Wahrnehmungsweisen der eigenen und der Zielkultur zu gesellschaftlich relevanten Themen (z. B. soziale Absicherung, Umweltschutz), wobei sie auch die kulturelle Prägung des eigenen Denkens differenziert beurteilen.",
+			"lessons": [
+				"efos12-culture-compare"
+			],
+			"status": "implemented",
+			"evidence": "Ein Perspektivenvergleich zu sozialer Absicherung, Umwelt und Lebensentwürfen trennt Fakten, kulturelle Deutungen und die Prägung der eigenen Wahrnehmung."
+		},
+		{
+			"id": "2.3",
+			"lb": 2,
+			"section": "2",
+			"group": null,
+			"position": 3,
+			"competence": "kommunizieren in komplexen interkulturellen Begegnungssituationen flexibel und adressatengerecht in der Zielsprache. Dabei versetzen sie sich bewusst in den Gesprächspartner hinein, antizipieren bzw. klären eventuelle Missverständnisse und handeln zunehmend interkulturell versiert.",
+			"lessons": [
+				"efos12-culture-misunderstanding"
+			],
+			"status": "supported",
+			"evidence": "Die Lektion plant flexiblen Perspektivwechsel, Antizipation und Klärung eines möglichen Missverständnisses; das realisierte Gespräch in der Zielsprache bleibt Unterricht."
+		},
+		{
+			"id": "3.1",
+			"lb": 3,
+			"section": "3",
+			"group": null,
+			"position": 1,
+			"competence": "erfassen und analysieren diskontinuierliche Texte (z. B. Karikaturen, Bilder, Statistiken) in mündlicher und schriftlicher Form, wobei sie die wesentlichen Aspekte entnehmen und strukturieren. Im Rahmen einer komplexeren soziokulturellen Problemstellung verwenden sie diese relevanten Aussagen argumentativ.",
+			"lessons": [
+				"efos12-writing-cartoon"
+			],
+			"status": "supported",
+			"evidence": "Die Werkstatt erschließt Bild, Statistik und Karikaturenbeschreibung nach Struktur und Aussage. Die Analyse einer echten, urheberrechtlich freigegebenen Vorlage bleibt Unterricht."
+		},
+		{
+			"id": "3.2",
+			"lb": 3,
+			"section": "3",
+			"group": null,
+			"position": 2,
+			"competence": "bereiten komplexere authentische Lese-, Hör- und Hörsehtexte durch die Nutzung der ihnen bekannten Hilfsmittel (z. B. Wörterbücher) auf, indem sie strukturiert deren Argumentationsaufbau und Inhalt erschließen. Dabei differenzieren sie zwischen Globalverständnis und der Entnahme komplexer Detailinformationen.",
+			"lessons": [
+				"efos12-text-tools"
+			],
+			"status": "implemented",
+			"evidence": "Längere komplexe Übungstexte werden mit Wörterbuchhilfe nach Globalverständnis, Argumentationsaufbau, Details, Haltung und sprachlicher Wirkung erschlossen."
+		},
+		{
+			"id": "3.3",
+			"lb": 3,
+			"section": "3",
+			"group": null,
+			"position": 3,
+			"competence": "bereiten eine Arbeitsgrundlage (z. B. Gliederung, Mindmap, Pro-/Contra-Liste) für die Erstellung längerer argumentativer Texte vor. Dabei berücksichtigen sie ggf. auch die Kernaussagen verschiedener diskontinuierlicher Texte. Sie gliedern ihre Argumente nach Relevanz und logischem Aufbau, bringen sie in einen sinnvollen Zusammenhang und reflektieren sie ggf. kritisch aus verschiedenen Perspektiven.",
+			"lessons": [
+				"efos12-outline-arguments"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion erstellt eine Mindmap und Gliederung aus mehreren Perspektiven, prüft Relevanz und Gegenargumente und ordnet diskontinuierliche Belege logisch ein."
+		},
+		{
+			"id": "3.4",
+			"lb": 3,
+			"section": "3",
+			"group": null,
+			"position": 4,
+			"competence": "verfassen selbständig, auf der Basis erworbener Inhalte und einer erstellten Arbeitsgrundlage, längere argumentative Texte adressaten- und situationsadäquat. Sie gliedern die Texte sinnvoll, bauen ihre Argumentation strukturiert und kohärent auf, analysieren Sachverhalte logisch und reflektieren Standpunkte multiperspektivisch und kritisch.",
+			"lessons": [
+				"efos12-argumentative-text"
+			],
+			"status": "implemented",
+			"evidence": "Die Schreiblektion verlangt einen längeren kohärenten Argumentationstext mit These, Belegen, Gegenargument, multiperspektivischer Abwägung und Konsequenz."
+		},
+		{
+			"id": "3.5",
+			"lb": 3,
+			"section": "3",
+			"group": null,
+			"position": 5,
+			"competence": "wenden selbständig ein erweitertes Spektrum an Strategien zur Informationsbeschaffung an, indem sie analoge und digitale Medien für ihre Recherche verwenden, ihre Ergebnisse kritisch überprüfen und wesentliche Informationen gezielt herausfiltern.",
+			"lessons": [
+				"efos12-research-check"
+			],
+			"status": "supported",
+			"evidence": "Die Werkstatt plant analoge und digitale Recherche, Quellenprüfung und gezieltes Filtern; das eigenständige Abrufen und Bewerten realer Medien bleibt Unterricht."
+		},
+		{
+			"id": "4.1",
+			"lb": 4,
+			"section": "4",
+			"group": null,
+			"position": 1,
+			"competence": "wenden selbständig ein erweitertes Spektrum an Strategien der mündlichen und schriftlichen Sprachproduktion an, indem sie unter anderem Vermeidungsstrategien wie die Umschreibung von Wörtern und Wendungen sowie adäquate Synonyme gezielt einsetzen, um sprachliche Hürden zu überwinden und komplexe Sachverhalte präzise zu kommunizieren.",
+			"lessons": [
+				"efos12-speaking-repair"
+			],
+			"status": "supported",
+			"evidence": "Die Lektion übt Umschreibung, Synonyme und Präzisionsentscheidungen schriftlich und als Sprechskizze. Die spontane Anwendung in echten Gesprächen bleibt Unterricht."
+		},
+		{
+			"id": "4.2",
+			"lb": 4,
+			"section": "4",
+			"group": null,
+			"position": 2,
+			"competence": "vergegenwärtigen sich ihren Lerntyp (auditiv, visuell, kommunikativ, haptisch) und wenden selbständig und reflektiert adäquate Hilfsmittel (z. B. Wörterbücher, Mindmaps, Schaubilder) und Arbeitstechniken (z. B. Unterstreichungen, Selbstgespräche, Karteikarten, Computer-Lernprogramme, Lern-Apps) beim Wortschatzerwerb an.",
+			"lessons": [
+				"efos12-learning-vocabulary"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion verbindet Lerntypreflexion mit einem überprüfbaren Set aus Wörterbuch, Mindmap, Karteikarten, Schaubildern und digitalem Wiederholungsplan."
+		},
+		{
+			"id": "4.3",
+			"lb": 4,
+			"section": "4",
+			"group": null,
+			"position": 3,
+			"competence": "organisieren, reflektieren und optimieren ihren Lernprozess (z. B. Zeitmanagement, strukturiertes Arbeiten) und übernehmen Verantwortung für ihren eigenen und den kollektiven Lernfortschritt. Sie setzen zur selbständigen Texterschließung und Textproduktion reflektiert ein erweitertes Spektrum an Strategien und Arbeitstechniken (z. B. SQ3R-Methode, Mindmapping) ein.",
+			"lessons": [
+				"efos12-study-plan"
+			],
+			"status": "implemented",
+			"evidence": "Zeitplan, SQ3R, Mindmapping und Teamverantwortung werden in einem konkreten Wochenplan für Texterschließung und Textproduktion organisiert und reflektiert."
+		},
+		{
+			"id": "4.4",
+			"lb": 4,
+			"section": "4",
+			"group": null,
+			"position": 4,
+			"competence": "wenden wissenschaftspropädeutische Methoden an, bewerten verschiedene Quellen kritisch nach Herkunft und Glaubwürdigkeit und zitieren aus diesen formgerecht.",
+			"lessons": [
+				"efos12-sources-credibility"
+			],
+			"status": "implemented",
+			"evidence": "Die Lektion bewertet Herkunft, Methode und Glaubwürdigkeit, trianguliert Aussagen und zitiert mit Autor, Titel, Datum, Url und Abrufdatum formgerecht."
+		},
+		{
+			"id": "4.5",
+			"lb": 4,
+			"section": "4",
+			"group": null,
+			"position": 5,
+			"competence": "setzen analoge und digitale Medien ein, um Präsentationen zu komplexen Themen frei, flüssig sowie situations- und adressatengerecht zu halten. Dabei strukturieren sie die dargestellten Inhalte klar und reagieren zunehmend souverän auf Nachfragen.",
+			"lessons": [
+				"efos12-present-media"
+			],
+			"status": "supported",
+			"evidence": "Die Präsentationslektion plant Storyline, Medien, freie Stichworte, Quellen und Antworten auf Nachfragen. Vortrag, Medienbedienung und Publikum bleiben Unterricht."
+		},
+		{
+			"id": "5.1",
+			"lb": 5,
+			"section": "5",
+			"group": null,
+			"position": 1,
+			"competence": "bewältigen Kommunikationssituationen innerhalb der angegebenen Themengebiete mithilfe der in den Lernbereichen 1–4 ausgewiesenen Kompetenzen.",
+			"lessons": [
+				"efos12-topic-media-society",
+				"efos12-topic-pluralism-lifestyles",
+				"efos12-topic-deviance",
+				"efos12-topic-work-technology",
+				"efos12-topic-current-events"
+			],
+			"status": "supported",
+			"evidence": "Fünf Lektionen nutzen die Fertigkeiten in Gesellschaft und Medien, Pluralismus und abweichendem Verhalten, Wirtschaft und Arbeitswelt sowie aktuellen Ereignissen; Echtkommunikation bleibt Unterricht."
+		},
+		{
+			"id": "5.2",
+			"lb": 5,
+			"section": "5",
+			"group": null,
+			"position": 2,
+			"competence": "setzen sich auf der Grundlage ihrer Kenntnisse bewusst mit der englischen Sprache und den mit ihr verbundenen Kulturräumen (z. B. USA, Großbritannien, Australien) auseinander.",
+			"lessons": [
+				"efos12-english-world"
+			],
+			"status": "implemented",
+			"evidence": "USA, Großbritannien und Australien werden als englischsprachige Kulturräume mit Varietäten, Perspektiven und kulturellen Gemeinsamkeiten verglichen und zur eigenen Position gebracht."
+		}
+	]
+}

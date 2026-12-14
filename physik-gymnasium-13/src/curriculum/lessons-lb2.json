@@ -1,0 +1,970 @@
+[
+  {
+    "id": "at-potentialtopf",
+    "lb": 2,
+    "title": "Elektron im unendlich hohen Potentialtopf",
+    "period": "Ph13 · Lernbereich 2 · Ein Atommodell der Quantenphysik · gA & eA",
+    "intro": "Warum hat ein eingesperrtes Elektron nur ganz bestimmte Energien?",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Der eindimensionale Potentialtopf mit unendlich hohen Wänden ist das einfachste Modell für ein räumlich eingeschränktes Elektron, etwa in einem langen Farbstoffmolekül oder einem Nanodraht. Innerhalb der Breite L ist die potentielle Energie null, an den Wänden unendlich groß. Das Elektron kann den Topf nicht verlassen; seine Wellenfunktion muss an beiden Wänden null sein. Wie bei einer eingespannten Saite passen deshalb nur stehende Wellen hinein, deren halbe Wellenlänge ganzzahlig in L passt: L = n · λ/2 mit n = 1, 2, 3 …",
+      "Mit λ = h / p folgt p = n · h / (2L), und mit E = p² / (2 · m_e) erhält man die diskreten Energiewerte E_n = n² · h² / (8 · m_e · L²). Die Energie wächst mit n², die Abstände der Niveaus werden nach oben größer. Ein kleinerer Topf hat größere Energien: Halbe Breite bedeutet vierfache Energie. Die Wellenfunktionen ψ_n sind Sinusbögen mit n − 1 Knoten; ihre Quadrate |ψ_n|² zeigen, wo das Elektron mit welcher Wahrscheinlichkeit nachgewiesen wird. Im Grundzustand ist das in der Mitte am wahrscheinlichsten, im Zustand n = 2 genau in der Mitte nie. Der kleinste Wert E₁ ist nicht null: Ein eingesperrtes Elektron kann nie ruhen.",
+      "Beispiel: Für L = 1,0 nm ist E₁ = (6,626 · 10⁻³⁴ J·s)² / (8 · 9,109 · 10⁻³¹ kg · (1,0 · 10⁻⁹ m)²) = 6,02 · 10⁻²⁰ J = 0,376 eV. Dann ist E₂ = 4 · E₁ = 1,50 eV und E₃ = 9 · E₁ = 3,38 eV. Beim Übergang von n = 2 nach n = 1 wird ein Photon mit ΔE = 1,13 eV und λ = 1239,8 eV·nm / 1,13 eV = 1,10 µm frei, also im Infraroten."
+    ],
+    "takeaway": "Im unendlich hohen Potentialtopf passen nur stehende Wellen mit L = n · λ/2: Die Energien sind diskret, E_n = n² · h² / (8 · m_e · L²), und schon der Grundzustand hat eine Energie größer als null.",
+    "formulas": [
+      "L = n · λ/2",
+      "E_n = n² · h² / (8 · m_e · L²)",
+      "ψ_n(x) = √(2/L) · sin(n · π · x / L)"
+    ],
+    "sourceIds": [
+      "lp",
+      "lp-ea",
+      "up-box",
+      "phet-bound"
+    ],
+    "quiz": {
+      "question": "Wie ändert sich die Grundzustandsenergie, wenn die Topfbreite halbiert wird?",
+      "answer": "Sie wird viermal so groß.",
+      "wrong": [
+        "Sie wird doppelt so groß.",
+        "Sie halbiert sich."
+      ],
+      "explanation": "E₁ ist umgekehrt proportional zu L². Halbe Breite heißt halbe Wellenlänge, doppelter Impuls und vierfache Energie."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Zustände im Topf",
+      "instruction": "Ordne jede Eigenschaft dem passenden Zustand im unendlich hohen Topf zu.",
+      "categories": [
+        "n = 1",
+        "n = 2",
+        "n = 3"
+      ],
+      "entries": [
+        {
+          "text": "Die Wellenfunktion hat keinen Knoten innerhalb des Topfs.",
+          "target": 0,
+          "feedback": "Ein halber Sinusbogen."
+        },
+        {
+          "text": "In der Topfmitte wird das Elektron nie nachgewiesen.",
+          "target": 1,
+          "feedback": "Dort liegt der einzige Knoten."
+        },
+        {
+          "text": "Die Energie beträgt 9 · E₁.",
+          "target": 2,
+          "feedback": "E_n ∼ n²."
+        },
+        {
+          "text": "Die Wellenlänge ist genau L.",
+          "target": 1,
+          "feedback": "L = 2 · λ/2."
+        },
+        {
+          "text": "Die Wellenfunktion hat zwei Knoten im Innern.",
+          "target": 2,
+          "feedback": "n − 1 Knoten."
+        },
+        {
+          "text": "Die Nachweiswahrscheinlichkeit ist in der Mitte am größten.",
+          "target": 0,
+          "feedback": "|ψ₁|² hat dort sein Maximum."
+        }
+      ],
+      "conclusion": "Mit wachsendem n kommen Knoten hinzu, und die Energie steigt mit n²."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Skizziere für L = 1,0 nm die Wellenfunktionen und die Aufenthaltswahrscheinlichkeitsdichten der Zustände n = 1 und n = 2 und berechne ihre Energien.",
+        "hints": [
+          "Wie viele halbe Wellenlängen passen jeweils in den Topf?",
+          "E_n = n² · E₁ mit E₁ = 0,376 eV"
+        ],
+        "model": "n = 1: ein halber Sinusbogen ohne Knoten, |ψ₁|² hat das Maximum in der Mitte; E₁ = 0,376 eV. n = 2: ein voller Sinusbogen mit Knoten in der Mitte, |ψ₂|² hat zwei Maxima bei L/4 und 3L/4 und in der Mitte den Wert null; E₂ = 1,50 eV.",
+        "criteria": [
+          "Wellenfunktionen mit richtiger Knotenzahl skizziert",
+          "Dichten |ψ|² mit Maxima und Nullstellen skizziert",
+          "Energien korrekt berechnet"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Farbstoffmolekül wird als Topf für ein Elektron modelliert. Das Molekül absorbiert Licht der Wellenlänge 600 nm beim Übergang n = 1 → n = 2. Bestimme die Länge L, die das Modell liefert, und beurteile das Ergebnis.",
+        "hints": [
+          "ΔE = 3 · h² / (8 · m_e · L²) = h · c / λ",
+          "Löse nach L auf."
+        ],
+        "model": "ΔE = 1239,8 eV·nm / 600 nm = 2,07 eV. Aus 3 · h² / (8 · m_e · L²) = 2,07 eV folgt L = √(3 · h² / (8 · m_e · ΔE)) = 0,74 nm. Das liegt in der Größenordnung eines Moleküls. Das Modell vernachlässigt aber, dass viele Elektronen im Molekül sind und die Wände nicht unendlich hoch sind; es liefert nur eine Abschätzung.",
+        "criteria": [
+          "ΔE aus der Wellenlänge berechnet",
+          "Länge L korrekt bestimmt",
+          "Grenzen des Modells benannt"
+        ]
+      }
+    },
+    "model": "well",
+    "calculation": "well"
+  },
+  {
+    "id": "at-schroedinger",
+    "lb": 2,
+    "title": "Die stationäre Schrödinger-Gleichung im Potentialtopf",
+    "period": "Ph13 · Lernbereich 2 · Ein Atommodell der Quantenphysik · nur eA",
+    "intro": "Welche Gleichung legt die erlaubten Wellenfunktionen fest, und warum folgen daraus diskrete Energien?",
+    "tracks": [
+      "eA"
+    ],
+    "paragraphs": [
+      "Die stationäre Schrödinger-Gleichung beschreibt Zustände fester Energie E. In einer Dimension lautet sie −ħ² / (2 · m) · ψ″(x) + V(x) · ψ(x) = E · ψ(x) mit ħ = h / (2π). Im Innern des unendlich hohen Topfs ist V = 0, also ψ″ = −k² · ψ mit k² = 2 · m · E / ħ². Lösungen dieser Differentialgleichung sind Sinus- und Kosinusfunktionen. Wegen ψ(0) = 0 bleibt ψ(x) = A · sin(k · x).",
+      "Die zweite Randbedingung ψ(L) = 0 verlangt sin(k · L) = 0, also k · L = n · π. Nur diese Werte von k und damit von E sind erlaubt: E_n = ħ² · k² / (2 · m) = n² · h² / (8 · m · L²). Für jede andere Energie gibt es zwar eine Lösung der Gleichung, die bei x = 0 startet, sie endet aber bei x = L nicht auf null. Das Modelllabor zeigt dieses Schießverfahren: Nur bei E = n² · E₁ trifft die Lösung den Rand. Die Konstante A folgt aus der Normierung: Das Elektron ist sicher irgendwo im Topf, also ∫ |ψ|² dx = 1 über die Topfbreite, und daraus A = √(2/L).",
+      "Beispiel: Wie wahrscheinlich ist es, das Elektron im Grundzustand im ersten Viertel des Topfs zu finden? P = ∫ (2/L) · sin²(π · x / L) dx von 0 bis L/4 = 1/4 − 1/(2π) = 0,25 − 0,159 = 0,091, also 9,1 %. Ohne Quanteneffekte, bei gleichverteilter Aufenthaltswahrscheinlichkeit, wären es 25 %. Im Zustand n = 2 sind es genau 25 %, weil |ψ₂|² in jedem Viertel gleich viel Fläche hat."
+    ],
+    "takeaway": "Aus der stationären Schrödinger-Gleichung mit den Randbedingungen ψ(0) = ψ(L) = 0 folgen ψ_n = √(2/L) · sin(n · π · x / L) und die diskreten Energien E_n = n² · h² / (8 · m · L²).",
+    "formulas": [
+      "−ħ² / (2m) · ψ″ + V · ψ = E · ψ",
+      "Im Topf: ψ″ = −k² · ψ mit k = n · π / L",
+      "Normierung: ∫ |ψ|² dx = 1, A = √(2/L)"
+    ],
+    "sourceIds": [
+      "lp-ea",
+      "up-schr",
+      "up-box",
+      "phet-bound"
+    ],
+    "quiz": {
+      "question": "Warum sind im unendlich hohen Potentialtopf nur bestimmte Energien erlaubt?",
+      "answer": "Weil die Lösung der Schrödinger-Gleichung an beiden Wänden null sein muss.",
+      "wrong": [
+        "Weil das Elektron nur ganzzahlige Geschwindigkeiten haben kann.",
+        "Weil die Schrödinger-Gleichung für andere Energien keine Lösungen besitzt."
+      ],
+      "explanation": "Für jede Energie gibt es Lösungen, aber nur für E = n² · E₁ erfüllen sie auch die Randbedingung ψ(L) = 0."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Vom Ansatz zu den Energiewerten",
+      "instruction": "Bringe die Schritte der Herleitung in die richtige Reihenfolge.",
+      "categories": [
+        "Schritt 1",
+        "Schritt 2",
+        "Schritt 3",
+        "Schritt 4",
+        "Schritt 5"
+      ],
+      "entries": [
+        {
+          "text": "Im Topf ist V = 0; die Gleichung wird zu ψ″ = −k² · ψ.",
+          "target": 0,
+          "feedback": "Zuerst wird die Gleichung im Innern vereinfacht."
+        },
+        {
+          "text": "Lösungsansatz ψ(x) = A · sin(k · x) wegen ψ(0) = 0.",
+          "target": 1,
+          "feedback": "Die linke Randbedingung wählt den Sinus."
+        },
+        {
+          "text": "Randbedingung ψ(L) = 0 liefert k · L = n · π.",
+          "target": 2,
+          "feedback": "Die rechte Wand quantisiert k."
+        },
+        {
+          "text": "Einsetzen in E = ħ² · k² / (2m) ergibt E_n = n² · h² / (8 · m · L²).",
+          "target": 3,
+          "feedback": "Aus k folgt die Energie."
+        },
+        {
+          "text": "Normierung liefert A = √(2/L).",
+          "target": 4,
+          "feedback": "Zuletzt legt die Wahrscheinlichkeit 1 die Amplitude fest."
+        }
+      ],
+      "conclusion": "Die Diskretheit der Energie folgt aus den Randbedingungen, nicht aus der Gleichung allein."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Zeige durch Einsetzen, dass ψ(x) = A · sin(n · π · x / L) die stationäre Schrödinger-Gleichung im Topf löst, und bestimme die zugehörige Energie.",
+        "hints": [
+          "Bilde die zweite Ableitung ψ″.",
+          "Vergleiche mit −2 · m · E / ħ² · ψ."
+        ],
+        "model": "ψ″ = −(n · π / L)² · A · sin(n · π · x / L) = −(n · π / L)² · ψ. Einsetzen in −ħ² / (2m) · ψ″ = E · ψ ergibt ħ² / (2m) · (n · π / L)² · ψ = E · ψ, also E = ħ² · n² · π² / (2 · m · L²) = n² · h² / (8 · m · L²).",
+        "criteria": [
+          "Zweite Ableitung korrekt",
+          "Einsetzen in die Gleichung",
+          "Energie E_n hergeleitet"
+        ]
+      },
+      "2": {
+        "prompt": "Berechne für den Zustand n = 3 die Wahrscheinlichkeit, das Elektron im mittleren Drittel des Topfs (L/3 bis 2L/3) nachzuweisen, und vergleiche mit dem Grundzustand.",
+        "hints": [
+          "P(0 bis a) = a/L − sin(2 · n · π · a / L) / (2 · n · π)",
+          "Bilde die Differenz für a = 2L/3 und a = L/3."
+        ],
+        "model": "Für n = 3: P(0 bis L/3) = 1/3 − sin(2π) / (6π) = 1/3 und P(0 bis 2L/3) = 2/3 − sin(4π) / (6π) = 2/3. Im mittleren Drittel also 1/3 = 33 %, weil jeder der drei Sinusbögen gleich viel Fläche hat. Für n = 1: P(0 bis L/3) = 1/3 − sin(2π/3) / (2π) = 0,196, P(0 bis 2L/3) = 0,804; im mittleren Drittel 0,61 = 61 %. Der Grundzustand ist stärker in der Mitte konzentriert.",
+        "criteria": [
+          "Formel für die Teilwahrscheinlichkeit korrekt angewendet",
+          "Ergebnis für n = 3 bestimmt",
+          "Vergleich mit n = 1 gezogen"
+        ]
+      }
+    },
+    "model": "shooting",
+    "calculation": "shooting"
+  },
+  {
+    "id": "at-weitere-potentiale",
+    "lb": 2,
+    "title": "Endlich tiefe Töpfe, Coulomb-Potential und Tunneleffekt",
+    "period": "Ph13 · Lernbereich 2 · Ein Atommodell der Quantenphysik · gA & eA",
+    "intro": "Was ändert sich, wenn die Wände nicht unendlich hoch sind, und wie lassen sich Atome damit beschreiben?",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Reale Elektronen sitzen in Töpfen mit endlich hohen Wänden. Simulationen zeigen: Die Wellenfunktion bricht an der Wand nicht ab, sondern fällt in der Wand exponentiell ab. Das Elektron wird mit kleiner Wahrscheinlichkeit dort nachgewiesen, wo es klassisch gar nicht sein dürfte. Die Eindringtiefe δ = ħ / √(2 · m · (V₀ − E)) ist umso größer, je näher die Energie am Rand liegt. Weil die Welle effektiv mehr Platz hat, liegen die Energien tiefer als im unendlichen Topf, und es gibt nur endlich viele gebundene Zustände. Ist eine Wand dünn, kann das Elektron hindurchgelangen: der Tunneleffekt. Seine Wahrscheinlichkeit sinkt etwa wie e^(−2b/δ) mit der Wandbreite b.",
+      "Für das Wasserstoffatom ersetzt man den Kasten durch das Coulomb-Potential V(r) = −e² / (4π · ε₀ · r) des Kerns, einen Trichter, der nach innen beliebig tief wird und nach außen langsam flach wird. Auch hier entstehen stehende Wellen mit diskreten, negativen Energien, deren Abstände nach oben immer kleiner werden. Liegen zwei solche Töpfe nebeneinander, wie bei zwei Protonen im Wasserstoffmolekül, kann sich die Wellenfunktion über beide erstrecken. Der niedrigste Zustand liegt dann tiefer als in einem einzelnen Atom, weil das Elektron mehr Platz hat und sich zwischen den Kernen aufhält. Diese Energieabsenkung macht die Atombindung plausibel.",
+      "Beispiel: Liegt ein Elektron 1,0 eV unter dem Rand der Wand, dann ist δ = 1,055 · 10⁻³⁴ J·s / √(2 · 9,109 · 10⁻³¹ kg · 1,602 · 10⁻¹⁹ J) = 1,95 · 10⁻¹⁰ m = 195 pm. Bei einer Wandbreite von b = 0,20 nm beträgt die Tunnelwahrscheinlichkeit grob T ≈ e^(−2 · 200 / 195) = 0,13. Bei 4,0 eV Abstand wäre δ nur halb so groß und T ≈ 0,017."
+    ],
+    "takeaway": "Bei endlich hohen Wänden dringt die Wellenfunktion in die Wand ein: Die Energien sinken, die Zahl gebundener Zustände ist endlich, dünne Wände werden durchtunnelt. Coulomb-Potential und Doppeltopf erklären Atom und Bindung.",
+    "formulas": [
+      "Eindringtiefe: δ = ħ / √(2 · m · (V₀ − E))",
+      "Tunnelwahrscheinlichkeit: T ≈ e^(−2b/δ)",
+      "Coulomb-Potential: V(r) = −e² / (4π · ε₀ · r)"
+    ],
+    "sourceIds": [
+      "lp",
+      "lp-ea",
+      "phet-bound",
+      "up-tunnel"
+    ],
+    "quiz": {
+      "question": "Warum liegt die Grundzustandsenergie im endlich tiefen Topf unter der im unendlich tiefen Topf gleicher Breite?",
+      "answer": "Weil die Wellenfunktion in die Wände eindringt und effektiv eine größere Wellenlänge hat.",
+      "wrong": [
+        "Weil das Elektron im endlichen Topf langsamer schwingt, da es weniger Platz hat.",
+        "Weil der endliche Topf eine kleinere Masse des Elektrons bewirkt."
+      ],
+      "explanation": "Die Welle passt nicht mehr exakt zwischen die Wände, sondern reicht etwas hinein. Größere Wellenlänge heißt kleinerer Impuls und kleinere Energie."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Was bewirkt die Änderung?",
+      "instruction": "Ordne die Änderung am endlich tiefen Topf ihrer Wirkung zu.",
+      "categories": [
+        "Mehr gebundene Zustände",
+        "Größere Tunnelwahrscheinlichkeit",
+        "Kleinere Tunnelwahrscheinlichkeit"
+      ],
+      "entries": [
+        {
+          "text": "Der Topf wird tiefer.",
+          "target": 0,
+          "feedback": "Mehr Energieniveaus passen unter den Rand."
+        },
+        {
+          "text": "Der Topf wird breiter.",
+          "target": 0,
+          "feedback": "Die Niveaus rücken zusammen."
+        },
+        {
+          "text": "Die Wand wird dünner.",
+          "target": 1,
+          "feedback": "T sinkt exponentiell mit b."
+        },
+        {
+          "text": "Das Elektron liegt näher am oberen Rand.",
+          "target": 1,
+          "feedback": "Die Eindringtiefe δ wächst."
+        },
+        {
+          "text": "Statt eines Elektrons tunnelt ein Proton.",
+          "target": 2,
+          "feedback": "Größere Masse, kleineres δ."
+        }
+      ],
+      "conclusion": "Die Zahl gebundener Zustände hängt von Tiefe und Breite ab, das Tunneln von Wandbreite, Masse und Abstand zum Rand."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche den unendlich und den endlich tiefen Potentialtopf gleicher Breite hinsichtlich Wellenfunktion, Energien und Zahl der Zustände.",
+        "hints": [
+          "Was geschieht mit der Wellenfunktion an der Wand?",
+          "Wie viele Zustände gibt es jeweils?"
+        ],
+        "model": "Im unendlichen Topf ist ψ an den Wänden null; es gibt unendlich viele Zustände mit E_n = n² · E₁. Im endlichen Topf fällt ψ in der Wand exponentiell ab, das Elektron kann dort nachgewiesen werden. Die Energien liegen etwas tiefer, und es gibt nur so viele gebundene Zustände, wie unter den Rand V₀ passen; darüber ist das Elektron frei.",
+        "criteria": [
+          "Verhalten der Wellenfunktion an der Wand verglichen",
+          "Energieverschiebung begründet",
+          "Endliche Zahl gebundener Zustände erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Erkläre mit dem Doppeltopfmodell, warum zwei Wasserstoffatome ein Molekül bilden können.",
+        "hints": [
+          "Welche Möglichkeiten hat ein Elektron, wenn zwei Töpfe dicht nebeneinanderliegen?",
+          "Was bedeutet ein tieferer Energiezustand für die Bindung?"
+        ],
+        "model": "Liegen zwei Coulomb-Töpfe dicht beieinander, kann die Wellenfunktion sich über beide Töpfe erstrecken, weil die trennende Wand niedrig und dünn ist. Der symmetrische Zustand hat zwischen den Kernen eine erhöhte Aufenthaltswahrscheinlichkeit und liegt energetisch tiefer als der Grundzustand eines einzelnen Atoms. Um die Atome zu trennen, muss man diese Energiedifferenz zuführen: Die Atome sind gebunden.",
+        "criteria": [
+          "Ausdehnung der Wellenfunktion über beide Töpfe beschrieben",
+          "Absenkung der Energie begründet",
+          "Schluss auf Bindungsenergie gezogen"
+        ]
+      }
+    },
+    "model": "finitewell",
+    "calculation": "finitewell"
+  },
+  {
+    "id": "at-orbitale",
+    "lb": 2,
+    "title": "Orbitale und Quantenzahlen des Wasserstoffatoms",
+    "period": "Ph13 · Lernbereich 2 · Ein Atommodell der Quantenphysik · gA & eA",
+    "intro": "Wie sehen die Zustände des Elektrons im dreidimensionalen Atom aus, und was bedeuten n, l und m?",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Im Atom ist das Elektron in allen drei Raumrichtungen eingeschränkt. Analog zur schwingenden Saite (eine Dimension), zum schwingenden Trommelfell (zwei Dimensionen) und zu Schallwellen in einem kugelförmigen Gefäß (drei Dimensionen) entstehen dreidimensionale stehende Wellen. Ihre Aufenthaltswahrscheinlichkeitsdichten heißen Orbitale. Eine Simulation zeigt sie als Punktwolken oder Flächen gleicher Dichte. Jedes Orbital wird durch drei Quantenzahlen gekennzeichnet: die Hauptquantenzahl n = 1, 2, 3 …, die Nebenquantenzahl l = 0, 1, …, n − 1 und die Magnetquantenzahl m = −l, …, +l.",
+      "Die Quantenzahlen legen die Struktur fest. Ein Orbital hat insgesamt n − 1 Knotenflächen: l davon gehen durch den Kern (Ebenen oder Kegel), n − l − 1 sind Kugelflächen. s-Orbitale (l = 0) sind kugelsymmetrisch, p-Orbitale (l = 1) hantelförmig mit drei Ausrichtungen, d-Orbitale (l = 2) haben fünf Formen. Beim Wasserstoffatom hängt die Energie nur von n ab: E_n = −13,6 eV / n². Zu jedem n gehören n² Orbitale, und weil jedes Elektron zusätzlich einen Spin mit zwei Einstellungen hat, 2n² Zustände. Die Energiewerte kannst du einer Simulation entnehmen und mit der Formel vergleichen.",
+      "Beispiel: Zur Schale n = 2 gehören ein 2s-Orbital (l = 0, m = 0) und drei 2p-Orbitale (l = 1, m = −1, 0, +1), zusammen 4 Orbitale und 8 Zustände. Alle haben beim Wasserstoff die Energie E₂ = −13,6 eV / 4 = −3,40 eV. Das 2s-Orbital besitzt eine kugelförmige Knotenfläche, jedes 2p-Orbital eine Knotenebene durch den Kern."
+    ],
+    "takeaway": "Orbitale sind dreidimensionale stehende Wellen; n, l und m legen Energie, Form und Ausrichtung fest. Beim Wasserstoff gilt E_n = −13,6 eV / n², und zu jedem n gehören 2n² Zustände.",
+    "formulas": [
+      "l = 0 … n − 1, m = −l … +l",
+      "Knotenflächen: n − 1 (davon l durch den Kern)",
+      "E_n = −13,6 eV / n²",
+      "Zustände je Schale: 2n²"
+    ],
+    "sourceIds": [
+      "lp",
+      "lp-ea",
+      "phet-hatom",
+      "up-hatom",
+      "os-qnum"
+    ],
+    "quiz": {
+      "question": "Welche Kombination von Quantenzahlen ist nicht erlaubt?",
+      "answer": "n = 2, l = 2, m = 0",
+      "wrong": [
+        "n = 3, l = 2, m = −2",
+        "n = 1, l = 0, m = 0"
+      ],
+      "explanation": "Die Nebenquantenzahl l darf höchstens n − 1 sein. Für n = 2 gibt es nur l = 0 und l = 1."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Quantenzahlen zuordnen",
+      "instruction": "Ordne jede Eigenschaft der Quantenzahl zu, die sie festlegt.",
+      "categories": [
+        "Hauptquantenzahl n",
+        "Nebenquantenzahl l",
+        "Magnetquantenzahl m"
+      ],
+      "entries": [
+        {
+          "text": "Energie des Wasserstoffzustands",
+          "target": 0,
+          "feedback": "E_n hängt nur von n ab."
+        },
+        {
+          "text": "Grundform des Orbitals (s, p, d)",
+          "target": 1,
+          "feedback": "l bestimmt die Form."
+        },
+        {
+          "text": "Ausrichtung eines p-Orbitals im Raum",
+          "target": 2,
+          "feedback": "m unterscheidet die drei p-Orbitale."
+        },
+        {
+          "text": "Anzahl der Knotenflächen durch den Kern",
+          "target": 1,
+          "feedback": "Es sind genau l."
+        },
+        {
+          "text": "Mittlere Größe des Orbitals",
+          "target": 0,
+          "feedback": "Höheres n, größeres Orbital."
+        },
+        {
+          "text": "Werte von −l bis +l",
+          "target": 2,
+          "feedback": "2l + 1 Möglichkeiten."
+        }
+      ],
+      "conclusion": "n legt Energie und Größe fest, l die Form, m die Ausrichtung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Gib alle Orbitale der Schale n = 3 mit ihren Quantenzahlen an und bestimme die Zahl der Zustände.",
+        "hints": [
+          "Welche Werte kann l annehmen, welche m?",
+          "Denke an den Spin."
+        ],
+        "model": "l = 0: 3s (m = 0); l = 1: drei 3p (m = −1, 0, +1); l = 2: fünf 3d (m = −2 … +2). Das sind 9 Orbitale; mit zwei Spinstellungen 18 Zustände, wie 2n² = 18 verlangt.",
+        "criteria": [
+          "Alle l-Werte genannt",
+          "Zahl der m-Werte je l korrekt",
+          "Zahl der Zustände mit Spin bestimmt"
+        ]
+      },
+      "2": {
+        "prompt": "In einer Simulation des Wasserstoffatoms liest du die Energien −13,6 eV, −3,4 eV und −1,5 eV ab. Zeige, dass sie zu E_n = −13,6 eV / n² passen, und erkläre, warum 2s und 2p beim Wasserstoff dieselbe Energie haben, bei Lithium aber nicht.",
+        "hints": [
+          "Setze n = 1, 2, 3 ein.",
+          "Was ist bei Atomen mit mehreren Elektronen anders?"
+        ],
+        "model": "−13,6 / 1 = −13,6 eV, −13,6 / 4 = −3,4 eV, −13,6 / 9 = −1,51 eV: Die Werte stimmen. Beim Wasserstoff spürt das einzige Elektron das reine Coulomb-Potential des Kerns; darin hängt die Energie nur von n ab. Bei Lithium schirmen die inneren 1s-Elektronen den Kern ab. Ein 2s-Elektron hält sich öfter nahe am Kern auf als ein 2p-Elektron und ist deshalb stärker gebunden.",
+        "criteria": [
+          "Energien mit der Formel verglichen",
+          "Abhängigkeit nur von n beim Wasserstoff begründet",
+          "Abschirmung bei Mehrelektronenatomen erklärt"
+        ]
+      }
+    },
+    "model": "orbital",
+    "calculation": "orbital"
+  },
+  {
+    "id": "at-wasserstoffspektrum",
+    "lb": 2,
+    "title": "Wasserstoffspektrum bestätigt das Energieniveauschema",
+    "period": "Ph13 · Lernbereich 2 · Ein Atommodell der Quantenphysik · gA & eA",
+    "intro": "Wie prüfst du mit dem Linienspektrum des Wasserstoffs die Energiewerte aus dem Modell?",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Erhitztes oder elektrisch angeregtes Wasserstoffgas sendet Licht nur bei ganz bestimmten Wellenlängen aus. Im Sichtbaren sind das vier Linien bei 656 nm (rot), 486 nm (türkis), 434 nm und 410 nm (violett), die Balmer-Serie. Weitere Serien liegen im Ultravioletten (Lyman) und im Infraroten (Paschen, Brackett). Mit einem Gitterspektrometer kannst du die sichtbaren Linien selbst vermessen.",
+      "Das Modell liefert die Energieniveaus E_n = −13,6 eV / n². Fällt das Elektron von einem höheren Niveau n₂ auf ein tieferes n₁, wird ein Photon mit der Energie ΔE = E_n₂ − E_n₁ = 13,6 eV · (1/n₁² − 1/n₂²) und der Wellenlänge λ = h · c / ΔE ausgesandt. Alle Übergänge auf n₁ = 2 bilden die Balmer-Serie, auf n₁ = 1 die Lyman-Serie, auf n₁ = 3 die Paschen-Serie. Die berechneten Wellenlängen stimmen mit den gemessenen auf Bruchteile eines Prozents überein. Damit ist das Energieniveauschema des Modells durch das Experiment bestätigt. Je größer n₂, desto dichter liegen die Linien einer Serie; sie drängen sich gegen die Seriengrenze, die dem Übergang aus dem ungebundenen Zustand entspricht.",
+      "Beispiel: Für die rote Linie H_α (n₂ = 3 → n₁ = 2) gilt ΔE = 13,6 eV · (1/4 − 1/9) = 1,89 eV und λ = 1239,8 eV·nm / 1,89 eV = 656 nm. Für Lyman-α (2 → 1) ergibt sich ΔE = 10,2 eV und λ = 122 nm. Die Seriengrenze der Balmer-Serie liegt bei λ = 1239,8 eV·nm / 3,40 eV = 365 nm."
+    ],
+    "takeaway": "Die Linien des Wasserstoffspektrums entsprechen genau den Übergängen ΔE = 13,6 eV · (1/n₁² − 1/n₂²) zwischen den Niveaus des Modells: Das Spektrum bestätigt das Energieniveauschema.",
+    "formulas": [
+      "ΔE = 13,6 eV · (1/n₁² − 1/n₂²)",
+      "λ = h · c / ΔE",
+      "Balmer: n₁ = 2, Lyman: n₁ = 1, Paschen: n₁ = 3"
+    ],
+    "sourceIds": [
+      "lp",
+      "lp-ea",
+      "os-bohr",
+      "phet-hatom"
+    ],
+    "quiz": {
+      "question": "Welcher Übergang erzeugt die rote Balmer-Linie H_α bei 656 nm?",
+      "answer": "Von n = 3 nach n = 2.",
+      "wrong": [
+        "Von n = 2 nach n = 1.",
+        "Von n = 4 nach n = 2."
+      ],
+      "explanation": "Alle Balmer-Linien enden bei n = 2. Die energieärmste, also langwelligste, kommt vom nächsthöheren Niveau n = 3."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Serie und Spektralbereich",
+      "instruction": "Ordne jeden Übergang im Wasserstoffatom der Serie zu.",
+      "categories": [
+        "Lyman (UV)",
+        "Balmer (sichtbar und nahes UV)",
+        "Paschen (IR)"
+      ],
+      "entries": [
+        {
+          "text": "n = 2 → n = 1",
+          "target": 0,
+          "feedback": "Endet im Grundzustand."
+        },
+        {
+          "text": "n = 4 → n = 2",
+          "target": 1,
+          "feedback": "Türkise Linie bei 486 nm."
+        },
+        {
+          "text": "n = 5 → n = 3",
+          "target": 2,
+          "feedback": "Endet auf n = 3."
+        },
+        {
+          "text": "n = 3 → n = 1",
+          "target": 0,
+          "feedback": "Lyman-β bei 103 nm."
+        },
+        {
+          "text": "n = 6 → n = 2",
+          "target": 1,
+          "feedback": "Violette Linie bei 410 nm."
+        },
+        {
+          "text": "n = 4 → n = 3",
+          "target": 2,
+          "feedback": "1875 nm im Infraroten."
+        }
+      ],
+      "conclusion": "Das Endniveau bestimmt die Serie, der Abstand der Niveaus die Wellenlänge."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Berechne die Wellenlängen der Balmer-Linien mit n₂ = 4 und n₂ = 5 und vergleiche mit den gemessenen Werten 486,1 nm und 434,0 nm.",
+        "hints": [
+          "ΔE = 13,6 eV · (1/4 − 1/n₂²)",
+          "λ = 1239,8 eV·nm / ΔE"
+        ],
+        "model": "n₂ = 4: ΔE = 13,6 eV · (0,25 − 0,0625) = 2,55 eV, λ = 486 nm. n₂ = 5: ΔE = 13,6 eV · (0,25 − 0,04) = 2,86 eV, λ = 434 nm. Beide stimmen mit den Messwerten auf weniger als 0,1 % überein.",
+        "criteria": [
+          "Energiedifferenzen korrekt",
+          "Wellenlängen korrekt",
+          "Vergleich mit den Messwerten gezogen"
+        ]
+      },
+      "2": {
+        "prompt": "Mit einem Gitterspektrometer misst du eine Linie bei 397 nm. Prüfe, ob sie zur Balmer-Serie gehören kann, und bestimme gegebenenfalls n₂.",
+        "hints": [
+          "Berechne ΔE aus λ.",
+          "Löse 13,6 eV · (1/4 − 1/n₂²) = ΔE nach n₂ auf."
+        ],
+        "model": "ΔE = 1239,8 eV·nm / 397 nm = 3,12 eV. 1/n₂² = 0,25 − 3,12 / 13,6 = 0,0205, also n₂² = 48,7 und n₂ ≈ 7. Probe: n₂ = 7 liefert 397,0 nm. Die Linie ist die Balmer-Linie 7 → 2 (H_ε).",
+        "criteria": [
+          "Photonenenergie berechnet",
+          "Gleichung nach n₂ aufgelöst",
+          "Ganzzahliges n₂ geprüft und Linie zugeordnet"
+        ]
+      }
+    },
+    "model": "hspec",
+    "calculation": "hspec"
+  },
+  {
+    "id": "at-wasserstoffaehnlich",
+    "lb": 2,
+    "title": "Wasserstoffähnliche Systeme und das Moseley-Gesetz",
+    "period": "Ph13 · Lernbereich 2 · Ein Atommodell der Quantenphysik · nur eA",
+    "intro": "Wie lässt sich das Wasserstoffmodell auf Ionen mit einem Elektron und auf Röntgenlinien schwerer Atome übertragen?",
+    "tracks": [
+      "eA"
+    ],
+    "paragraphs": [
+      "Ein wasserstoffähnliches System besitzt einen Kern mit der Ladung Z · e und genau ein Elektron, zum Beispiel He⁺ (Z = 2) oder Li²⁺ (Z = 3). Die Coulomb-Kraft ist Z-mal so groß, das Elektron sitzt näher am Kern, und alle Energien werden mit Z² skaliert: E_n = −13,6 eV · Z² / n². Die Spektrallinien von He⁺ liegen deshalb bei einem Viertel der Wellenlängen der entsprechenden Wasserstofflinien. Solche Linien beobachtet man in heißen Sternatmosphären und Plasmen.",
+      "Für Atome mit vielen Elektronen gilt das Modell streng nicht mehr, weil sich die Elektronen gegenseitig abstoßen und abschirmen. Eine Ausnahme bilden die innersten Elektronen. Schlägt ein schnelles Elektron in der Röntgenröhre ein 1s-Elektron heraus, fällt ein 2p-Elektron in die Lücke und sendet die K_α-Linie aus. Das verbleibende 1s-Elektron schirmt etwa eine Kernladung ab; das 2p-Elektron spürt deshalb ungefähr Z − 1. Henry Moseley fand 1913: Die Frequenz der K_α-Linie wächst mit (Z − 1)², also E_Kα ≈ 13,6 eV · (Z − 1)² · (1 − 1/4). Damit ließ sich die Ordnungszahl eines Elements direkt messen. Die Grenzen der Modellierung zeigen sich an den Abweichungen von einigen Prozent und daran, dass äußere Elektronen nicht wasserstoffähnlich beschrieben werden können.",
+      "Beispiel: Für He⁺ beim Übergang 2 → 1 ist ΔE = 13,6 eV · 4 · (1 − 1/4) = 40,8 eV und λ = 1239,8 eV·nm / 40,8 eV = 30,4 nm. Für Kupfer (Z = 29) schätzt das Moseley-Gesetz E_Kα ≈ 13,6 eV · 28² · 0,75 = 8,00 keV, also λ = 155 pm. Gemessen werden 154 pm."
+    ],
+    "takeaway": "Für Systeme mit einem Elektron gilt E_n = −13,6 eV · Z² / n². Die K_α-Linie schwerer Atome folgt näherungsweise dem Moseley-Gesetz E_Kα ≈ 13,6 eV · (Z − 1)² · ¾; die Abschirmung durch das zweite 1s-Elektron begrenzt die Genauigkeit.",
+    "formulas": [
+      "E_n = −13,6 eV · Z² / n²",
+      "Moseley: E_Kα ≈ 13,6 eV · (Z − 1)² · (1 − 1/4)",
+      "f_Kα ∼ (Z − 1)²"
+    ],
+    "sourceIds": [
+      "lp-ea",
+      "up-xray",
+      "os-xray",
+      "phet-hatom"
+    ],
+    "quiz": {
+      "question": "Warum rechnet das Moseley-Gesetz mit Z − 1 statt mit Z?",
+      "answer": "Weil das verbliebene 1s-Elektron etwa eine Kernladung abschirmt.",
+      "wrong": [
+        "Weil ein Proton des Kerns bei der Anregung verloren geht.",
+        "Weil das Elektron nach dem Übergang den Kern verlässt."
+      ],
+      "explanation": "Für das 2p-Elektron sitzt zwischen ihm und dem Kern noch ein 1s-Elektron. Es sieht deshalb ungefähr die Ladung (Z − 1) · e."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Gilt das Wasserstoffmodell?",
+      "instruction": "Entscheide, wie gut das Modell E_n ∼ Z² / n² den Fall beschreibt.",
+      "categories": [
+        "Exakt (ein Elektron)",
+        "Näherungsweise (innere Elektronen)",
+        "Nicht anwendbar"
+      ],
+      "entries": [
+        {
+          "text": "Li²⁺-Ion",
+          "target": 0,
+          "feedback": "Nur ein Elektron."
+        },
+        {
+          "text": "K_α-Linie von Eisen",
+          "target": 1,
+          "feedback": "Mit Abschirmung durch ein 1s-Elektron."
+        },
+        {
+          "text": "Natrium-D-Linie bei 589 nm",
+          "target": 2,
+          "feedback": "Ein äußeres Elektron, stark abgeschirmt."
+        },
+        {
+          "text": "He⁺ in einer Sternatmosphäre",
+          "target": 0,
+          "feedback": "Ein Elektron, Z = 2."
+        },
+        {
+          "text": "Ionisierungsenergie des neutralen Heliumatoms",
+          "target": 2,
+          "feedback": "Zwei Elektronen stoßen sich ab."
+        }
+      ],
+      "conclusion": "Das Modell ist exakt für ein Elektron und nur noch eine Näherung, wenn andere Elektronen abschirmen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Berechne die Ionisierungsenergie von Li²⁺ aus dem Grundzustand und die Wellenlänge seiner Linie 3 → 2. Vergleiche mit Wasserstoff.",
+        "hints": [
+          "E_n = −13,6 eV · Z² / n² mit Z = 3",
+          "λ = h · c / ΔE"
+        ],
+        "model": "Ionisierungsenergie: 13,6 eV · 9 = 122 eV (Wasserstoff: 13,6 eV). Übergang 3 → 2: ΔE = 13,6 eV · 9 · (1/4 − 1/9) = 17,0 eV, λ = 72,9 nm. Beim Wasserstoff liegt diese Linie bei 656 nm, also neunmal langwelliger, wie Z² = 9 verlangt.",
+        "criteria": [
+          "Ionisierungsenergie korrekt",
+          "Wellenlänge der Linie korrekt",
+          "Faktor Z² im Vergleich erkannt"
+        ]
+      },
+      "2": {
+        "prompt": "Eine unbekannte Probe sendet eine K_α-Linie bei 179 pm aus. Bestimme die Ordnungszahl mit dem Moseley-Gesetz und diskutiere die Grenzen dieser Bestimmung.",
+        "hints": [
+          "Berechne E aus λ und löse nach (Z − 1)² auf.",
+          "Wie genau ist die Abschirmung durch genau eine Ladung?"
+        ],
+        "model": "E = 1239,8 eV·nm / 0,179 nm = 6,93 keV. (Z − 1)² = 6930 eV / (13,6 eV · 0,75) = 679, Z − 1 = 26,1, also Z ≈ 27 (Cobalt). Die Abschirmung ist nur näherungsweise eine Ladung, zudem spalten Linien fein auf. Weil Z ganzzahlig ist, genügt die Genauigkeit aber, um das Element eindeutig zu bestimmen.",
+        "criteria": [
+          "Photonenenergie bestimmt",
+          "Ordnungszahl berechnet und gerundet",
+          "Grenzen der Abschirmannahme diskutiert"
+        ]
+      }
+    },
+    "model": "hlike",
+    "calculation": "hlike"
+  },
+  {
+    "id": "at-emission-absorption",
+    "lb": 2,
+    "title": "Emission und Absorption: das Energieniveauschema der Atomhülle",
+    "period": "Ph13 · Lernbereich 2 · Ein Atommodell der Quantenphysik · gA & eA",
+    "intro": "Warum leuchtet jedes Gas in seinen eigenen Farben, und warum fehlen genau diese Farben im Sonnenspektrum?",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Die Atomhülle als Ganzes besitzt diskrete Energieniveaus, die man in einem Energieniveauschema darstellt: Der Grundzustand liegt unten, darüber die angeregten Zustände, ganz oben die Ionisierungsgrenze. Ein Atom kann nur Energieportionen aufnehmen oder abgeben, die genau einem Abstand zweier Niveaus entsprechen. Fällt es von einem angeregten Zustand in einen tieferen, sendet es ein Photon mit ΔE = h · f aus. Jedes Element hat ein eigenes Schema und daher ein eigenes Linienspektrum, das wie ein Fingerabdruck wirkt.",
+      "Schickt man weißes Licht durch ein kühles Gas, absorbieren die Atome genau die Photonen, deren Energie zu einem Übergang aus dem Grundzustand passt. Sie geben die Energie anschließend in alle Richtungen wieder ab; in Durchlassrichtung fehlen diese Wellenlängen, es entsteht ein Absorptionsspektrum mit dunklen Linien, wie die Fraunhofer-Linien im Sonnenlicht. Dasselbe Prinzip gilt für die inneren Schalen: Werden in der Anode einer Röntgenröhre Elektronen der innersten Schale herausgeschlagen, füllen äußere Elektronen die Lücke und senden Photonen im keV-Bereich aus. Das ist das charakteristische Röntgenspektrum, an dem man das Anodenmaterial erkennt.",
+      "Beispiel: Natriumdampf leuchtet gelb bei 589 nm. Die beteiligten Niveaus liegen also ΔE = 1239,8 eV·nm / 589 nm = 2,10 eV auseinander. Schickt man weißes Licht durch kalten Natriumdampf, fehlt genau diese Farbe; eine Flamme mit Natrium wirft im gelben Natriumlicht sogar einen Schatten."
+    ],
+    "takeaway": "Atome emittieren und absorbieren nur Photonen, deren Energie einem Abstand im Energieniveauschema der Hülle entspricht: ΔE = h · f. Emissions- und Absorptionslinien eines Elements liegen deshalb bei denselben Wellenlängen.",
+    "formulas": [
+      "ΔE = E_oben − E_unten = h · f",
+      "λ = h · c / ΔE",
+      "Charakteristische Röntgenstrahlung: Übergänge in innere Schalen"
+    ],
+    "sourceIds": [
+      "lp",
+      "lp-ea",
+      "os-bohr",
+      "os-xray"
+    ],
+    "quiz": {
+      "question": "Warum sieht man im Sonnenspektrum dunkle Linien?",
+      "answer": "Gase in der Sonnenatmosphäre absorbieren Photonen passender Energie und strahlen sie in alle Richtungen wieder ab.",
+      "wrong": [
+        "Die Sonne erzeugt bei diesen Wellenlängen grundsätzlich kein Licht.",
+        "Die Erdatmosphäre streut diese Farben vollständig weg."
+      ],
+      "explanation": "Absorbierte Photonen werden wieder ausgesandt, aber in alle Richtungen. In Blickrichtung fehlt deshalb Licht dieser Wellenlängen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Emission, Absorption oder keins von beiden?",
+      "instruction": "Ein Atom habe die Niveaus 0 eV, 2,1 eV und 3,2 eV, die Ionisierungsgrenze liegt bei 5,1 eV. Was geschieht?",
+      "categories": [
+        "Photon wird absorbiert",
+        "Photon wird nicht absorbiert",
+        "Photon wird emittiert"
+      ],
+      "entries": [
+        {
+          "text": "Ein Photon mit 2,1 eV trifft auf das Atom im Grundzustand.",
+          "target": 0,
+          "feedback": "Passt genau zum Übergang 0 → 2,1 eV."
+        },
+        {
+          "text": "Ein Photon mit 2,5 eV trifft auf das Atom im Grundzustand.",
+          "target": 1,
+          "feedback": "Kein Übergang passt."
+        },
+        {
+          "text": "Das Atom fällt von 3,2 eV auf 2,1 eV.",
+          "target": 2,
+          "feedback": "Es sendet ein Photon mit 1,1 eV aus."
+        },
+        {
+          "text": "Ein Photon mit 6,0 eV trifft auf das Atom im Grundzustand.",
+          "target": 0,
+          "feedback": "Es ionisiert das Atom; der Rest wird kinetische Energie."
+        },
+        {
+          "text": "Ein Photon mit 1,0 eV trifft auf das Atom im Grundzustand.",
+          "target": 1,
+          "feedback": "Zu wenig Energie für jeden Übergang."
+        }
+      ],
+      "conclusion": "Absorbiert werden nur passende Energien oder solche oberhalb der Ionisierungsgrenze."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre mit einem Energieniveauschema, warum Natriumdampf gelb leuchtet und ein gelbes Natriumlicht im kalten Natriumdampf geschwächt wird.",
+        "hints": [
+          "Was geschieht beim Anregen und beim Zurückfallen?",
+          "Welche Photonen kann kalter Dampf absorbieren?"
+        ],
+        "model": "In der heißen Flamme werden Natriumatome angeregt; beim Zurückfallen vom ersten angeregten Niveau in den Grundzustand senden sie Photonen mit 2,10 eV, also 589 nm. Kalter Natriumdampf befindet sich im Grundzustand und kann genau diese Photonen absorbieren. Die Energie wird in alle Richtungen wieder abgestrahlt, deshalb fehlt sie in Durchlassrichtung: Der Dampf wirkt für dieses Licht wie ein Schatten.",
+        "criteria": [
+          "Emission als Übergang nach unten beschrieben",
+          "Absorption aus dem Grundzustand beschrieben",
+          "Abstrahlung in alle Richtungen als Ursache des Schattens erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Atom besitzt die Niveaus 0 eV, 4,9 eV, 6,7 eV und die Ionisierungsgrenze 10,4 eV. Bestimme alle Wellenlängen, die das Atom nach Anregung auf 6,7 eV aussenden kann, und erkläre, welche davon man im Absorptionsspektrum des kalten Gases findet.",
+        "hints": [
+          "Welche Übergänge nach unten sind möglich?",
+          "Von welchem Niveau aus wird im kalten Gas absorbiert?"
+        ],
+        "model": "Mögliche Übergänge: 6,7 → 0 eV (185 nm), 6,7 → 4,9 eV (1,8 eV, 689 nm), 4,9 → 0 eV (253 nm). Im kalten Gas sind die Atome im Grundzustand; absorbiert werden nur Übergänge aus dem Grundzustand, also 253 nm und 185 nm. Die Linie bei 689 nm fehlt im Absorptionsspektrum. In realen Atomen tritt zudem nicht jeder rechnerisch mögliche Übergang auf.",
+        "criteria": [
+          "Drei Emissionswellenlängen berechnet",
+          "Absorption nur aus dem Grundzustand erkannt",
+          "Unterschied zwischen Emissions- und Absorptionsspektrum erklärt"
+        ]
+      }
+    },
+    "model": "levels",
+    "calculation": "levels"
+  },
+  {
+    "id": "at-pauli",
+    "lb": 2,
+    "title": "Mehrere Elektronen: Pauli-Prinzip und Energieniveauschema",
+    "period": "Ph13 · Lernbereich 2 · Ein Atommodell der Quantenphysik · nur eA",
+    "intro": "Wie verteilen sich viele Elektronen auf die Zustände eines Atoms, und was hat das mit LEDs zu tun?",
+    "tracks": [
+      "eA"
+    ],
+    "paragraphs": [
+      "In Atomen mit mehreren Elektronen kann man in erster Näherung die Zustände eines einzelnen Elektrons verwenden und sie nacheinander besetzen. Dabei gilt das Pauli-Prinzip: Zwei Elektronen eines Atoms stimmen nie in allen vier Quantenzahlen n, l, m und Spin überein. Jedes Orbital nimmt deshalb höchstens zwei Elektronen mit entgegengesetztem Spin auf. Die Besetzung von unten nach oben ergibt die Elektronenkonfiguration, etwa 1s² 2s² 2p⁶ für Neon. Abgeschlossene Schalen erklären die Reaktionsträgheit der Edelgase, ein einzelnes Außenelektron die Reaktionsfreude der Alkalimetalle.",
+      "Das Einelektronen-Bild ist eine Näherung, weil sich die Elektronen gegenseitig abstoßen. Für Spektren verwendet man deshalb das Energieniveauschema der Atomhülle als Ganzes, das man aus Messungen gewinnt; es enthält die Energien der ganzen Hülle in ihren möglichen Zuständen. Beide Darstellungen ergänzen sich: Das Einelektronen-Bild erklärt den Aufbau des Periodensystems, das Gesamtschema beschreibt genau, welche Photonen ein Atom aussendet. Dieselben Ideen gelten für andere quantenphysikalische Strukturen: In einem Halbleiter bilden die Zustände vieler Atome Bänder, die durch eine Energielücke E_g getrennt sind. In einer LED fällt ein Elektron über diese Lücke und sendet ein Photon mit h · f ≈ E_g aus. In winzigen Quantenpunkten hängt die Lücke von der Größe ab, wie im Potentialtopf.",
+      "Beispiel: Eine rote LED mit E_g = 1,9 eV sendet Licht der Wellenlänge λ = 1239,8 eV·nm / 1,9 eV = 650 nm aus. Ein Elektron in einem Quantenpunkt, modelliert als Topf mit L = 3,0 nm, braucht für den Übergang n = 1 → 2 die Energie ΔE = 3 · h² / (8 · m_e · L²) = 0,13 eV; je kleiner der Quantenpunkt, desto größer die Energie und desto blauer das Licht."
+    ],
+    "takeaway": "Nach dem Pauli-Prinzip besetzen Elektronen die Zustände einzeln mit verschiedenen Quantenzahlen, je Orbital höchstens zwei. Das Gesamtschema der Hülle beschreibt die Spektren; in Halbleitern bestimmt die Energielücke die Farbe einer LED.",
+    "formulas": [
+      "Pauli-Prinzip: keine zwei Elektronen mit gleichem (n, l, m, s)",
+      "Je Orbital höchstens 2 Elektronen",
+      "LED: λ ≈ h · c / E_g"
+    ],
+    "sourceIds": [
+      "lp-ea",
+      "os-pauli",
+      "os-qnum",
+      "up-hatom"
+    ],
+    "quiz": {
+      "question": "Was besagt das Pauli-Prinzip?",
+      "answer": "Zwei Elektronen eines Atoms können nicht in allen vier Quantenzahlen übereinstimmen.",
+      "wrong": [
+        "Elektronen besetzen immer zuerst die Zustände mit der höchsten Energie.",
+        "In jedem Orbital befinden sich genau zwei Elektronen."
+      ],
+      "explanation": "Das Pauli-Prinzip verbietet doppelt besetzte Zustände. Ein Orbital kann leer sein, ein oder zwei Elektronen enthalten."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Einelektronen-Bild oder Gesamtschema?",
+      "instruction": "Ordne zu, welche Darstellung die Aussage am besten beschreibt.",
+      "categories": [
+        "Besetzung der Einelektronen-Niveaus",
+        "Energieniveauschema der Hülle als Ganzes"
+      ],
+      "entries": [
+        {
+          "text": "Neon hat die Konfiguration 1s² 2s² 2p⁶.",
+          "target": 0,
+          "feedback": "Besetzung nach dem Pauli-Prinzip."
+        },
+        {
+          "text": "Natrium sendet eine Linie bei 589 nm aus.",
+          "target": 1,
+          "feedback": "Gemessene Übergänge der ganzen Hülle."
+        },
+        {
+          "text": "Lithium hat ein einzelnes Außenelektron.",
+          "target": 0,
+          "feedback": "Erklärt aus der Besetzung."
+        },
+        {
+          "text": "Quecksilber wird beim Franck-Hertz-Versuch um 4,9 eV angeregt.",
+          "target": 1,
+          "feedback": "Ein Übergang der Hülle als Ganzes."
+        },
+        {
+          "text": "Die Edelgase haben abgeschlossene Schalen.",
+          "target": 0,
+          "feedback": "Volle Unterschalen."
+        }
+      ],
+      "conclusion": "Das Einelektronen-Bild ordnet das Periodensystem, das Gesamtschema beschreibt die Spektren."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Gib die Elektronenkonfigurationen von Kohlenstoff (Z = 6) und Natrium (Z = 11) an und erkläre damit, warum Natrium sehr leicht ein Elektron abgibt.",
+        "hints": [
+          "Besetze 1s, 2s, 2p, 3s nacheinander.",
+          "Wie viele Elektronen stehen außerhalb einer abgeschlossenen Schale?"
+        ],
+        "model": "Kohlenstoff: 1s² 2s² 2p². Natrium: 1s² 2s² 2p⁶ 3s¹. Bei Natrium steht ein einzelnes Elektron in der dritten Schale außerhalb der abgeschlossenen Neonschale. Es ist durch die inneren Elektronen stark abgeschirmt und daher schwach gebunden; Natrium gibt es leicht ab.",
+        "criteria": [
+          "Beide Konfigurationen korrekt",
+          "Einzelnes Außenelektron erkannt",
+          "Abschirmung als Grund der schwachen Bindung genannt"
+        ]
+      },
+      "2": {
+        "prompt": "Vergleiche die Aussagen des Einelektronen-Bilds und des Gesamtschemas der Hülle am Beispiel des Heliumatoms und erkläre, warum man für Spektren das Gesamtschema braucht.",
+        "hints": [
+          "Was sagt das Einelektronen-Bild über die Energie, wenn man beide Elektronen einzeln betrachtet?",
+          "Welche Rolle spielt die Abstoßung der Elektronen?"
+        ],
+        "model": "Im Einelektronen-Bild säßen beide Elektronen im 1s-Zustand eines Kerns mit Z = 2, jedes mit −54,4 eV; die Gesamtenergie wäre −109 eV. Gemessen werden −79 eV, weil sich die Elektronen abstoßen. Ein Photon verändert den Zustand der ganzen Hülle; seine Energie ist die Differenz zweier Gesamtzustände. Diese Differenzen gibt das gemessene Gesamtschema richtig an, das Einelektronen-Bild nur ungefähr.",
+        "criteria": [
+          "Einelektronen-Abschätzung durchgeführt",
+          "Abweichung durch Abstoßung erklärt",
+          "Notwendigkeit des Gesamtschemas für Spektren begründet"
+        ]
+      }
+    },
+    "model": "pauli",
+    "calculation": "pauli"
+  },
+  {
+    "id": "at-franck-hertz",
+    "lb": 2,
+    "title": "Franck-Hertz-Versuch: Anregung durch Elektronenstöße",
+    "period": "Ph13 · Lernbereich 2 · Ein Atommodell der Quantenphysik · gA & eA",
+    "intro": "Wie zeigt ein Stromverlauf, dass Quecksilberatome Energie nur in Portionen von 4,9 eV aufnehmen?",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "In einer Röhre mit Quecksilberdampf werden Elektronen aus einer Glühkathode durch die Spannung U_B zu einem Gitter beschleunigt. Hinter dem Gitter liegt die Auffängerelektrode, die gegenüber dem Gitter um eine kleine Gegenspannung U_G negativ ist. Nur Elektronen, die am Gitter noch mindestens die Energie e · U_G besitzen, erreichen den Auffänger und tragen zum Strom I bei. Ein Ofen hält den Quecksilberdampf auf einem Druck, bei dem die Elektronen auf ihrem Weg viele Atome treffen. Man misst I in Abhängigkeit von U_B.",
+      "Zunächst steigt der Strom mit U_B. Hat ein Elektron kurz vor dem Gitter 4,9 eV erreicht, kann es ein Quecksilberatom durch einen unelastischen Stoß anregen und verliert dabei genau diese Energie. Danach reicht seine Energie nicht mehr, um gegen U_G den Auffänger zu erreichen: Der Strom sinkt. Steigt U_B weiter, nehmen die Elektronen nach dem Stoß erneut Energie auf, der Strom steigt wieder, bis bei etwa 9,8 V zwei Stöße möglich sind. Die Maxima liegen deshalb im Abstand von 4,9 V. Die angeregten Atome fallen in den Grundzustand zurück und senden ultraviolettes Licht mit 253 nm aus. Anders als ein Photon, dessen Energie genau passen muss, kann ein Elektron mit beliebiger Energie oberhalb von 4,9 eV ein Atom anregen und behält den Rest als kinetische Energie.",
+      "Beispiel: Die emittierte Strahlung hat λ = h · c / ΔE = 1239,8 eV·nm / 4,9 eV = 253 nm. Ein Elektron, das gerade 4,9 eV besitzt, ist v = √(2 · 4,9 · 1,602 · 10⁻¹⁹ J / 9,109 · 10⁻³¹ kg) = 1,31 · 10⁶ m/s schnell. Bis U_B = 15 V kann ein Elektron höchstens drei unelastische Stöße ausführen."
+    ],
+    "takeaway": "Beim Franck-Hertz-Versuch geben Elektronen Energie nur in Portionen von 4,9 eV an Quecksilberatome ab: Die Atomhülle hat diskrete Energieniveaus. Elektronenstöße können mit jeder Energie oberhalb der Schwelle anregen, Photonen nur mit genau passender Energie.",
+    "formulas": [
+      "Abstand der Maxima: ΔU = 4,9 V (Hg)",
+      "λ = h · c / (4,9 eV) = 253 nm",
+      "Elektronenstoß: E_kin ≥ ΔE, Rest bleibt beim Elektron"
+    ],
+    "sourceIds": [
+      "lp",
+      "lp-ea",
+      "os-bohr",
+      "os-quant"
+    ],
+    "quiz": {
+      "question": "Warum sinkt der Strom bei der Franck-Hertz-Röhre kurz nach U_B = 4,9 V?",
+      "answer": "Weil die Elektronen bei unelastischen Stößen 4,9 eV abgeben und dann die Gegenspannung nicht mehr überwinden.",
+      "wrong": [
+        "Weil die Quecksilberatome bei 4,9 V ionisiert werden und die Elektronen einfangen.",
+        "Weil die Kathode bei dieser Spannung weniger Elektronen aussendet."
+      ],
+      "explanation": "Die Gegenspannung U_G hält Elektronen ab, die nach dem Stoß zu wenig Energie haben. Deshalb sinkt der Strom gerade dann, wenn viele Elektronen anregen."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Der Weg eines Elektrons erzeugt das erste Strommaximum und -minimum",
+      "instruction": "Bringe die Vorgänge bei steigender Spannung in die richtige Reihenfolge.",
+      "categories": [
+        "Schritt 1",
+        "Schritt 2",
+        "Schritt 3",
+        "Schritt 4",
+        "Schritt 5",
+        "Schritt 6"
+      ],
+      "entries": [
+        {
+          "text": "Die Glühkathode setzt Elektronen frei.",
+          "target": 0,
+          "feedback": "Der Ausgangspunkt."
+        },
+        {
+          "text": "Die Elektronen werden zum Gitter beschleunigt und stoßen nur elastisch mit Atomen.",
+          "target": 1,
+          "feedback": "Unter 4,9 eV ist kein Energieübertrag möglich."
+        },
+        {
+          "text": "Der Strom steigt, weil die Elektronen die Gegenspannung überwinden.",
+          "target": 2,
+          "feedback": "Mehr Energie, mehr Elektronen am Auffänger."
+        },
+        {
+          "text": "Kurz vor dem Gitter erreichen die Elektronen 4,9 eV und regen Atome unelastisch an.",
+          "target": 3,
+          "feedback": "Jetzt geben sie Energie ab."
+        },
+        {
+          "text": "Ohne Restenergie scheitern sie an der Gegenspannung; der Strom sinkt.",
+          "target": 4,
+          "feedback": "Das erste Minimum."
+        },
+        {
+          "text": "Die angeregten Atome senden UV-Licht mit 253 nm aus.",
+          "target": 5,
+          "feedback": "Rückkehr in den Grundzustand."
+        }
+      ],
+      "conclusion": "Ein kausal und chronologisch geordneter Ablauf erklärt die Form der Kurve."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erläutere Aufbau, Durchführung und Auswertung des Franck-Hertz-Versuchs in kausal und chronologisch richtiger Reihenfolge.",
+        "hints": [
+          "Nenne Kathode, Gitter, Auffänger, Gegenspannung und Ofen.",
+          "Was misst du, und was liest du aus der Kurve ab?"
+        ],
+        "model": "Eine Glühkathode setzt Elektronen frei, die durch U_B zum Gitter beschleunigt werden. Der Auffänger liegt um U_G negativ gegenüber dem Gitter; der Ofen sorgt für ausreichend Quecksilberdampf. Man erhöht U_B schrittweise und misst den Auffängerstrom I. I steigt zunächst, fällt nach je 4,9 V deutlich ab und steigt wieder an. Auswertung: Der Abstand der Maxima beträgt 4,9 V; Elektronen geben also nur Energieportionen von 4,9 eV ab. Die Hülle des Quecksilbers hat ein angeregtes Niveau bei 4,9 eV, bestätigt durch die UV-Strahlung bei 253 nm.",
+        "criteria": [
+          "Aufbau mit Funktion der Komponenten",
+          "Durchführung und Kurvenverlauf kausal beschrieben",
+          "Auswertung mit Schluss auf diskrete Niveaus"
+        ]
+      },
+      "2": {
+        "prompt": "Erläutere den grundlegenden Unterschied zwischen der Anregung eines Quecksilberatoms durch Photonenabsorption und durch einen Elektronenstoß. Welche Energie hat ein Elektron mit 6,0 eV nach dem Stoß?",
+        "hints": [
+          "Muss die Energie genau passen?",
+          "Was geschieht mit dem Rest?"
+        ],
+        "model": "Ein Photon wird nur absorbiert, wenn seine Energie genau einem Übergang entspricht, denn es verschwindet dabei vollständig. Ein Elektron bleibt nach dem Stoß erhalten; es kann jeden Betrag oberhalb von 4,9 eV mitbringen und behält den Rest als kinetische Energie. Ein Elektron mit 6,0 eV regt das Atom auf 4,9 eV an und fliegt mit 1,1 eV weiter.",
+        "criteria": [
+          "Bedingung der exakten Photonenenergie genannt",
+          "Restenergie beim Elektronenstoß erklärt",
+          "Restenergie 1,1 eV berechnet"
+        ]
+      }
+    },
+    "model": "franckhertz",
+    "calculation": "franckhertz"
+  }
+]

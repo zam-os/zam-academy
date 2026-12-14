@@ -1,0 +1,405 @@
+[
+  {
+    "id": "bf12-zellatmung",
+    "lb": 7,
+    "title": "Zellatmung, Gärung und ATP-Bilanz",
+    "tracks": {
+      "ABU": "4.3",
+      "GH": "3",
+      "S": "2"
+    },
+    "paragraphs": [
+      "In der Glykolyse entsteht aus Glucose (6 C) im Zellplasma zweimal Pyruvat (je 3 C), außerdem netto 2 ATP und NADH. Bei Milchsäuregärung entsteht Lactat (3 C); bei alkoholischer Gärung Ethanol (2 C) und CO₂ (1 C je Pyruvat). Beide regenerieren NAD⁺ und halten damit Glykolyse ohne sauerstoffabhängige Atmungskette aufrecht.",
+      "Aerob wird Pyruvat im Mitochondrium zu Acetyl-CoA (2 C) umgewandelt; CO₂ wird frei. Im Citratzyklus wird Kohlenstoff insgesamt weiter zu CO₂ oxidiert. NADH gibt Elektronen an die Atmungskette ab, Sauerstoff wird als Endakzeptor zu Wasser reduziert. Ein Protonengradient an der gefalteten Innenmembran treibt die ATP-Synthase an.",
+      "Die Summenbilanz lautet C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O, unter Freisetzung nutzbarer Energie für ATP sowie Wärme. Modellrechnungen nehmen für aerobe Zellatmung häufig etwa 30 bis 32 ATP pro Glucose an, abhängig von Zelltyp und Bilanzannahme; der Gärungsweg bleibt bei 2 ATP aus der Glykolyse.",
+      "In den Summenbilanzen sind die Stoffseiten von Fotosynthese und Zellatmung vertauscht. Beide nutzen Elektronentransport und Chemiosmose, aber Energiequelle, Zellort und Reaktionsschritte unterscheiden sich."
+    ],
+    "sourceIds": [
+      "ABU",
+      "GH",
+      "S",
+      "energie"
+    ],
+    "workshop": {
+      "kind": "classify",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu.",
+      "entries": [
+        {
+          "text": "Glucose wird zu zwei C₃-Körpern abgebaut.",
+          "target": 0,
+          "feedback": "Die Spaltung und ein Teil der ATP-Bildung erfolgen im Zellplasma."
+        },
+        {
+          "text": "Sauerstoff nimmt als letzter Akzeptor Elektronen auf.",
+          "target": 1,
+          "feedback": "Damit kann der Elektronentransport aerob ablaufen."
+        },
+        {
+          "text": "Pyruvat wird zu Lactat reduziert.",
+          "target": 2,
+          "feedback": "Die Reaktion regeneriert NAD⁺ ohne Sauerstoff als Endakzeptor."
+        }
+      ],
+      "title": "Orte und Wege",
+      "categories": [
+        "Glykolyse",
+        "Atmungskette",
+        "Gärung"
+      ],
+      "conclusion": "Sauerstoff hält die Atmungskette als Endakzeptor in Gang; Gärung regeneriert NAD⁺ mit kleiner ATP-Ausbeute."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche die Modell-ATP-Ausbeute von vier Glucosemolekülen bei 30 ATP aerob und 2 ATP unter Gärungsbedingungen.",
+        "hints": [
+          "Multipliziere beide Werte mit vier.",
+          "Was leistet die Gärung hier?"
+        ],
+        "model": "Aerob ergeben sich 120 ATP, beim Gärungsweg 8 ATP. Gärung regeneriert NAD⁺ und ermöglicht damit weitere Glykolyse bei niedriger ATP-Ausbeute.",
+        "criteria": [
+          "120 ATP",
+          "8 ATP",
+          "NAD⁺ als Erklärung"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Zelle besitzt weiterhin Glucose, bekommt aber keinen Sauerstoff. Erkläre, weshalb ATP rasch knapp wird und wie die Zelle im Modell kurzfristig weiter ATP bilden kann.",
+        "hints": [
+          "Was geschieht an der Atmungskette?",
+          "Welcher Weg funktioniert im Zellplasma?"
+        ],
+        "model": "Die Atmungskette verliert ihren Endakzeptor, ihr Protonengradient schwindet und die mitochondriale ATP-Synthese sinkt. Wenn die Zelle NAD⁺ durch Gärung regeneriert, kann sie mit Glykolyse je Glucose weiterhin netto 2 ATP bereitstellen.",
+        "criteria": [
+          "Endakzeptor",
+          "Gradient und ATP",
+          "Glykolyse und NAD⁺"
+        ]
+      }
+    },
+    "model": {
+      "states": [
+        {
+          "label": "Übersicht",
+          "readout": "Die Glykolyse ist der gemeinsame Eintritt in die betrachteten Wege.",
+          "nodes": [
+            "Glucose",
+            "Pyruvat",
+            "Abbauweg"
+          ]
+        },
+        {
+          "label": "Aerob",
+          "readout": "2 ATP sind im Gesamtwert enthalten; der größte Beitrag stammt aus oxidativer Phosphorylierung.",
+          "bars": [
+            {
+              "label": "Glykolyse",
+              "value": 2
+            },
+            {
+              "label": "Gesamt",
+              "value": 30
+            }
+          ]
+        },
+        {
+          "label": "Gärung",
+          "readout": "Der Folgeschritt hält die Glykolyse durch NAD⁺-Regeneration aufrecht.",
+          "bars": [
+            {
+              "label": "Glykolyse",
+              "value": 2
+            },
+            {
+              "label": "Gesamt",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "label": "Stoffbilanz",
+          "readout": "Die Gesamtbilanz der Zellatmung stellt die Stoffseiten der Fotosynthese um.",
+          "nodes": [
+            "Glucose und O₂",
+            "Elektronentransport",
+            "CO₂ und H₂O"
+          ]
+        }
+      ],
+      "title": "Energieausbeute als Modell",
+      "prompt": "Vergleiche Bilanzwerte und ihren Zusammenhang mit dem Abbauweg."
+    },
+    "review": "In ABU: Vertiefung der Grundlagen aus Biologie 11.",
+    "intro": "Bilanziere Kohlenstoff und Energie bei verschiedenen Abbauwegen.",
+    "example": "Nach Schulmodell liefern drei Glucosemoleküle bei 30 ATP pro Glucose aerob 90 ATP, unter Gärungsbedingungen 6 ATP.",
+    "takeaway": "Sauerstoff hält die Atmungskette als Endakzeptor in Gang; Gärung regeneriert NAD⁺ mit kleiner ATP-Ausbeute.",
+    "quiz": {
+      "question": "Welche direkte Aufgabe erfüllt Gärung nach der Glykolyse?",
+      "answer": "Sie regeneriert NAD⁺.",
+      "wrong": [
+        "Sie liefert den größten Teil des mitochondrialen ATP.",
+        "Sie oxidiert stets alle Kohlenstoffatome zu CO₂."
+      ],
+      "explanation": "Verfügbares NAD⁺ ist für erneute Glykolyse nötig."
+    }
+  },
+  {
+    "id": "bf12-nahrung",
+    "lb": 7,
+    "title": "Verdauung, Resorption und Nährstoffbilanz",
+    "tracks": {
+      "ABU": "4.3"
+    },
+    "paragraphs": [
+      "Peristaltik befördert Nahrung. Im Mund beginnt die Spaltung von Stärke, im Magen der Proteinabbau. Im Dünndarm spalten Enzyme aus Bauchspeicheldrüse und Darm unter anderem Kohlenhydrate, Proteine und Fette. Galle emulgiert Fett und vergrößert die Kontaktfläche für Lipasen.",
+      "Zotten und Mikrovilli vergrößern die Resorptionsfläche. Viele lösliche Bausteine gelangen ins Blut; ein großer Teil der aus Nahrungsfetten stammenden Stoffe wird zunächst über die Lymphe transportiert. Der Dickdarm nimmt weiteres Wasser und Elektrolyte auf.",
+      "Kohlenhydrate, Fette und Proteine sind Makronährstoffe; Vitamine und Mineralstoffe gehören zu den Mikronährstoffen. Ein ausgewogenes Beispiel beurteilst du anhand von Vielfalt, Nährstoffdichte, Lebenssituation und längerfristiger Energieversorgung, statt an einem einzelnen Essen."
+    ],
+    "sourceIds": [
+      "ABU"
+    ],
+    "workshop": {
+      "kind": "classify",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu.",
+      "entries": [
+        {
+          "text": "Amylase im Speichel beginnt den Stärkeabbau.",
+          "target": 0,
+          "feedback": "Die chemische Verdauung beginnt bereits im Mund."
+        },
+        {
+          "text": "Saures Milieu begünstigt Pepsin.",
+          "target": 1,
+          "feedback": "Hier beginnt der enzymatische Proteinabbau."
+        },
+        {
+          "text": "Viele Nährstoffbausteine werden über Zotten aufgenommen.",
+          "target": 2,
+          "feedback": "Die Oberfläche unterstützt die Resorption."
+        },
+        {
+          "text": "Wasser wird aus dem verbleibenden Darminhalt aufgenommen.",
+          "target": 3,
+          "feedback": "Das ist eine typische Funktion des Dickdarms."
+        }
+      ],
+      "title": "Vorgänge zuordnen",
+      "categories": [
+        "Mund",
+        "Magen",
+        "Dünndarm",
+        "Dickdarm"
+      ],
+      "conclusion": "Verdauung zerlegt Nahrung, Resorption überführt die Bausteine in Körperflüssigkeiten."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Verfolge ein Nahrungsprotein vom Magen bis ins Blut.",
+        "hints": [
+          "Wo beginnt die Spaltung?",
+          "Welche Teilchen gelangen durch die Darmwand?"
+        ],
+        "model": "Im Magen beginnt der Abbau zu kürzeren Peptiden. Enzyme im Dünndarm spalten weiter; Aminosäuren gelangen durch das Darmepithel ins Blut.",
+        "criteria": [
+          "Magen",
+          "Dünndarm",
+          "Resorption"
+        ]
+      },
+      "2": {
+        "prompt": "Zwei modellhafte Mittagsmenüs liefern gleich viel Energie, eines besteht fast nur aus süßem Gebäck. Nenne zwei Kriterien für eine ausgewogene Wochenplanung und begründe den Vergleich.",
+        "hints": [
+          "Was sagt Energie allein aus?",
+          "Welche Quellen fehlen bei einseitiger Auswahl?"
+        ],
+        "model": "Gleiche Energie bedeutet nicht gleiche Versorgung mit Protein, Ballaststoffen, Vitaminen und Mineralstoffen. Ich würde Vielfalt und Nährstoffdichte über die Woche prüfen, etwa verschiedene Gemüse-, Getreide- und Proteinquellen einplanen und die Portionen an die Aktivität anpassen.",
+        "criteria": [
+          "Energie und Nährstoffdichte getrennt",
+          "Konkrete Kriterien",
+          "Vergleich über die Woche"
+        ]
+      }
+    },
+    "model": {
+      "states": [
+        {
+          "label": "Übersicht",
+          "readout": "Transport, Verdauung und Resorption arbeiten zusammen.",
+          "nodes": [
+            "Mund",
+            "Magen",
+            "Dünndarm und Dickdarm"
+          ]
+        },
+        {
+          "label": "Stärke",
+          "readout": "Stärke wird zunächst in kleinere Einheiten zerlegt.",
+          "nodes": [
+            "Mund",
+            "Amylase",
+            "Kürzere Zuckerketten"
+          ]
+        },
+        {
+          "label": "Fette",
+          "readout": "Emulgierung und Enzymwirkung erfüllen unterschiedliche Aufgaben.",
+          "nodes": [
+            "Dünndarm",
+            "Galle und Lipase",
+            "Resorbierbare Bausteine"
+          ]
+        },
+        {
+          "label": "Wasser",
+          "readout": "Wasseraufnahme erfolgt auch im Dünndarm, setzt sich hier aber fort.",
+          "nodes": [
+            "Dickdarm",
+            "Resorption",
+            "Elektrolyte und Wasser"
+          ]
+        }
+      ],
+      "title": "Stationen der Nahrung",
+      "prompt": "Wähle einen Verdauungsabschnitt."
+    },
+    "intro": "Erkläre, wie aus Nahrung resorbierbare Bausteine werden.",
+    "example": "Eine Schulkantine bietet täglich nur eine kleine Auswahl. Ein wechselndes Angebot pflanzlicher Lebensmittel und verschiedener Proteinquellen kann Portionsgröße und Nährstoffvielfalt unabhängig voneinander verbessern.",
+    "takeaway": "Verdauung zerlegt Nahrung, Resorption überführt die Bausteine in Körperflüssigkeiten.",
+    "quiz": {
+      "question": "Warum erleichtert Galle den Fettabbau?",
+      "answer": "Kleinere Fetttröpfchen bieten Lipasen mehr Kontaktfläche.",
+      "wrong": [
+        "Galle ersetzt alle Fett spaltenden Enzyme.",
+        "Galle transportiert Glucose direkt ins Blut."
+      ],
+      "explanation": "Emulgierung ist ein physikalischer Vorbereitungsschritt."
+    }
+  },
+  {
+    "id": "bf12-fastenstoffwechsel",
+    "lb": 7,
+    "title": "Fette, Proteine und Glucose im Fastenstoffwechsel",
+    "tracks": {
+      "GH": "3"
+    },
+    "paragraphs": [
+      "Bei geringer Nährstoffzufuhr puffert Leberglykogen den Blutglucosespiegel zunächst. Bei längerem Bedarf bildet die Leber, und später auch stärker die Niere, Glucose neu. Die Gluconeogenese kann Lactat, Glycerol und bestimmte Aminosäuren als Ausgangsstoffe nutzen.",
+      "Fettsäuren liefern durch β‑Oxidation Acetyl-CoA und Reduktionsäquivalente. In der Leber kann bei längerer niedriger Kohlenhydratzufuhr aus Acetyl-CoA ein Teil des Brennstoffs als Ketonkörper bereitgestellt werden. Aus geradzahligen Fettsäuren entsteht beim Menschen kein Netto-Glucosegewinn über Acetyl-CoA.",
+      "Das Gehirn kann bei längerem Fasten einen Teil seines Energiebedarfs aus Ketonkörpern decken. Erythrozyten ohne Mitochondrien bleiben auf Glucoseabbau im Zellplasma angewiesen."
+    ],
+    "sourceIds": [
+      "GH",
+      "gluconeogenese",
+      "ketogenese"
+    ],
+    "workshop": {
+      "kind": "classify",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu.",
+      "entries": [
+        {
+          "text": "Kohlenstoff aus Lactat wird in Glucose zurückgeführt.",
+          "target": 0,
+          "feedback": "Das ist Glucoseneubildung."
+        },
+        {
+          "text": "Fettsäuren werden schrittweise zu Acetyl-CoA abgebaut.",
+          "target": 1,
+          "feedback": "Das ist die β‑Oxidation."
+        },
+        {
+          "text": "Die Leber bildet transportierbare Brennstoffe aus Acetyl-CoA.",
+          "target": 2,
+          "feedback": "Ketonkörper können von anderen Organen genutzt werden."
+        }
+      ],
+      "title": "Stoffwechselwege ordnen",
+      "categories": [
+        "Gluconeogenese",
+        "β‑Oxidation",
+        "Ketonkörperbildung"
+      ],
+      "conclusion": "Unterscheide Glucoseneubildung, Fettsäureabbau und Bereitstellung von Ketonkörpern."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre den Unterschied zwischen Gluconeogenese und β‑Oxidation anhand von Ausgangsstoff und Produkt.",
+        "hints": [
+          "Woher kommt der Kohlenstoff?",
+          "Welche Aufgabe hat der Weg?"
+        ],
+        "model": "Gluconeogenese bildet aus Lactat, Glycerol oder geeigneten Aminosäuren Glucose. β‑Oxidation baut Fettsäuren unter anderem zu Acetyl-CoA ab.",
+        "criteria": [
+          "Ausgangsstoffe richtig",
+          "Produkte richtig",
+          "Aufgaben unterschieden"
+        ]
+      },
+      "2": {
+        "prompt": "Erkläre, warum bei längerer niedriger Zufuhr im Modell Glucose für rote Blutkörperchen bereitstehen muss, obwohl Ketonkörper verfügbar sind.",
+        "hints": [
+          "Welche Organellen fehlen?",
+          "Welcher Glucoseabbau liegt im Zellplasma?"
+        ],
+        "model": "Erythrozyten fehlen Mitochondrien; sie können Ketonkörper nicht über mitochondriale Wege als Brennstoff nutzen. Glykolyse liefert im Zellplasma ATP, deshalb benötigen sie weiterhin Glucose aus dem Blut.",
+        "criteria": [
+          "Mitochondrien fehlen",
+          "Glykolyse genannt",
+          "Glucosebedarf begründet"
+        ]
+      }
+    },
+    "model": {
+      "states": [
+        {
+          "label": "Übersicht",
+          "readout": "Unterschiedliche Wege helfen bei der Energieversorgung.",
+          "nodes": [
+            "Speicherstoffe",
+            "Zwischenprodukte",
+            "Organverbrauch"
+          ]
+        },
+        {
+          "label": "Glycerol",
+          "readout": "Glycerol liefert Kohlenstoff für die Gluconeogenese.",
+          "nodes": [
+            "Fettabbau",
+            "Glycerol",
+            "Glucose"
+          ]
+        },
+        {
+          "label": "Fettsäure",
+          "readout": "Der Abbau stellt Acetyl-CoA und Reduktionsäquivalente bereit.",
+          "nodes": [
+            "Fettsäure",
+            "β‑Oxidation",
+            "Acetyl-CoA"
+          ]
+        },
+        {
+          "label": "Ketonkörper",
+          "readout": "Bei längerem Fasten kann auch das Gehirn teilweise Ketonkörper nutzen.",
+          "nodes": [
+            "Leber",
+            "Ketonkörper",
+            "Andere Organe"
+          ]
+        }
+      ],
+      "title": "Brennstoffwege im Vergleich",
+      "prompt": "Verfolge den Weg verschiedener Ausgangsstoffe."
+    },
+    "intro": "Ordne Speicherstoffe, Organe und Zwischenprodukte im Modell.",
+    "example": "Glycerol aus Fett kann zur Gluconeogenese beitragen, während Fettsäureanteile vor allem über β‑Oxidation und daraus gebildete Ketonkörper genutzt werden.",
+    "takeaway": "Unterscheide Glucoseneubildung, Fettsäureabbau und Bereitstellung von Ketonkörpern.",
+    "quiz": {
+      "question": "Welcher Stoff kann direkt als Ausgangsstoff für die Glucoseneubildung dienen?",
+      "answer": "Glycerol.",
+      "wrong": [
+        "Acetyl-CoA aus geradzahligen Fettsäuren als Netto-Glucosequelle.",
+        "Molekularer Sauerstoff als Kohlenstoffquelle."
+      ],
+      "explanation": "Glycerol kann in Zwischenprodukte der Gluconeogenese überführt werden."
+    }
+  }
+]

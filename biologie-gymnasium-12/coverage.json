@@ -1,0 +1,1699 @@
+{
+  "schema": 1,
+  "checked": "2026-12-12",
+  "curriculum": {
+    "gA": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/biologie/grundlegend",
+    "eA": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/biologie/erhoeht"
+  },
+  "curriculum_sha256": {
+    "gA": "a780bb1c99174269c2835a15bc4c82cfb46319b1fe0808d758495f19ac31d73e",
+    "eA": "155103835d15483abf15a91bbc7e1a79103d93cb22303b7f2d393859c52751bd"
+  },
+  "note": "Beide Fachlehrpläne (Biologie 12 gA und eA) wurden am 2026-12-12 direkt von lehrplanplus.bayern.de abgerufen und liegen gzip-komprimiert in tests/fixtures. Lernbereich 1 begleitet das ganze Jahr und hat keine eigenen Stunden. Jede Kompetenzerwartung ist wortgleich übernommen; scripts/check-curriculum.mjs prüft das.",
+  "learning_areas": {
+    "gA": [
+      {
+        "lb": 1,
+        "title": "Biologische Sachverhalte und Zusammenhänge betrachten – Erkenntnisse gewinnen – kommunizieren – bewerten",
+        "hours": null
+      },
+      {
+        "lb": 2,
+        "title": "Genetik und Gentechnik",
+        "hours": 51
+      },
+      {
+        "lb": 3,
+        "title": "Evolution",
+        "hours": 18
+      },
+      {
+        "lb": 4,
+        "title": "Verhaltensökologie – Evolution und Angepasstheit von Verhalten",
+        "hours": 15
+      }
+    ],
+    "eA": [
+      {
+        "lb": 1,
+        "title": "Biologische Sachverhalte und Zusammenhänge betrachten – Erkenntnisse gewinnen – kommunizieren – bewerten",
+        "hours": null
+      },
+      {
+        "lb": 2,
+        "title": "Genetik und Gentechnik",
+        "hours": 86
+      },
+      {
+        "lb": 3,
+        "title": "Evolution",
+        "hours": 30
+      },
+      {
+        "lb": 4,
+        "title": "Verhaltensökologie – Evolution und Angepasstheit von Verhalten",
+        "hours": 24
+      }
+    ]
+  },
+  "optional_lessons": [],
+  "rows": [
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1",
+      "position": 1,
+      "competence": "beschreiben und erläutern biologische Sachverhalte, Phänomene und Anwendungen der Biologie sachgerecht. Zur Strukturierung und Erschließung nutzen sie Basiskonzepte und binden fachübergreifende Aspekte ein.",
+      "lessons": [
+        "b12-basiskonzepte",
+        "b12-proteinbiosynthese",
+        "b12-evolutionsfaktoren"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektionen üben fachsprachliche Erklärungen mit Basiskonzepten an Proteinbiosynthese und Evolutionsfaktoren und verbinden fachübergreifende Bezüge."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1",
+      "position": 2,
+      "competence": "formulieren zu biologischen Phänomenen sowie Anwendungen der Biologie theoriegeleitet Hypothesen und Aussagen.",
+      "lessons": [
+        "b12-erkenntnisweg",
+        "b12-dihybrid"
+      ],
+      "status": "implemented",
+      "evidence": "Zum UV-Versuch und zu unerwarteten Kreuzungsergebnissen formulieren die Lernenden begründete Hypothesen, etwa zur Genkopplung."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1",
+      "position": 3,
+      "competence": "erschließen und erläutern mithilfe von Basiskonzepten strukturiert die Eigenschaften lebender Systeme unter qualitativen und quantitativen Aspekten. Dabei stellen sie Vernetzungen zwischen Systemebenen (Molekular- bis Biosphärenebene) her.",
+      "lessons": [
+        "b12-basiskonzepte",
+        "b12-genregulation",
+        "b12-neukombination-vielfalt"
+      ],
+      "status": "implemented",
+      "evidence": "Basiskonzepte und Systemebenen strukturieren die Erklärungen von Sichelzellanämie, Zelldifferenzierung und genetischer Vielfalt."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1",
+      "position": 4,
+      "competence": "erläutern Prozesse in und zwischen lebenden Systemen sowie zwischen lebenden Systemen und ihrer Umwelt.",
+      "lessons": [
+        "b12-basiskonzepte",
+        "b12-koevolution",
+        "b12-kosten-nutzen"
+      ],
+      "status": "implemented",
+      "evidence": "Wechselwirkungen in Organismen, zwischen Arten (Koevolution) und zwischen Tier und Umwelt (Nahrungserwerb) werden erläutert."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1",
+      "position": 5,
+      "competence": "erläutern die Entstehung und Bedeutung von Biodiversität sowie Gründe für deren Schutz und nachhaltige Nutzung.",
+      "lessons": [
+        "b12-bewerten",
+        "b12-neukombination-vielfalt",
+        "b12-artbildung"
+      ],
+      "status": "implemented",
+      "evidence": "Neukombination und Artbildung erklären die Entstehung von Vielfalt; die Bewertungslektion behandelt Schutz und nachhaltige Nutzung."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1",
+      "position": 6,
+      "competence": "identifizieren und entwickeln ausgehend von Phänomenen und Beobachtungen Fragestellungen zu biologischen Sachverhalten und stellen theoriegeleitet Hypothesen zu ihrer Bearbeitung auf.",
+      "lessons": [
+        "b12-erkenntnisweg"
+      ],
+      "status": "implemented",
+      "evidence": "Aus der Beobachtung geschädigter Hefeplatten wird eine Fragestellung mit Hypothese entwickelt; die Werkstatt ordnet den Erkenntnisweg."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1",
+      "position": 7,
+      "competence": "planen und führen hypothesengeleitete Beobachtungen, Vergleiche, Experimente und Modellierungen unter Berücksichtigung des jeweiligen Variablengefüges bzw. der Variablenkontrolle durch und protokollieren sie.",
+      "lessons": [
+        "b12-erkenntnisweg",
+        "b12-kosten-nutzen"
+      ],
+      "status": "supported",
+      "evidence": "Das Versuchsmodell plant Variablenkontrolle, Kontrollansatz und Wiederholungen; das Optimalitätsmodell ist eine Modellierung mit Vorhersage.",
+      "in_class": "Durchführung und Protokoll realer Experimente sowie Freilandbeobachtungen finden im Unterricht statt."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1",
+      "position": 8,
+      "competence": "nehmen qualitative und quantitative Daten auch mithilfe digitaler Werkzeuge auf und werten sie aus.",
+      "lessons": [
+        "b12-erkenntnisweg",
+        "b12-molekulare-homologien",
+        "b12-kosten-nutzen"
+      ],
+      "status": "implemented",
+      "evidence": "Koloniezahlen, Sequenzunterschiede und Energieraten werden aufgenommen, berechnet und in den digitalen Modellen ausgewertet."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1",
+      "position": 9,
+      "competence": "wenden Labor- und freilandbiologische Geräte und Techniken sachgerecht und unter Berücksichtigung der Sicherheitsbestimmungen an.",
+      "lessons": [
+        "b12-erkenntnisweg",
+        "b12-arten-bestimmen",
+        "b12-dna-analytik"
+      ],
+      "status": "supported",
+      "evidence": "Das Paket bereitet Plattenversuche, Bestimmungsschlüssel und Gelelektrophorese gedanklich vor und nennt Sicherheits- und Naturschutzregeln.",
+      "in_class": "Der praktische Umgang mit Geräten, Lupe, Binokular und Elektrophoresekammer geschieht im Fachraum und im Freiland."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1",
+      "position": 10,
+      "competence": "finden in erhobenen oder recherchierten Daten Strukturen, Beziehungen und Trends, erklären diese theoriebezogen und ziehen Schlussfolgerungen.",
+      "lessons": [
+        "b12-erkenntnisweg",
+        "b12-molekulare-homologien",
+        "b12-selektionsformen"
+      ],
+      "status": "implemented",
+      "evidence": "Trends in Messreihen, Distanztabellen und Merkmalsverteilungen werden erkannt, theoriebezogen erklärt und gedeutet."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1",
+      "position": 11,
+      "competence": "reflektieren die eigenen Ergebnisse und den eigenen Prozess der Erkenntnisgewinnung, indem sie die Gültigkeit von Daten beurteilen, mögliche Fehlerquellen ermitteln sowie Möglichkeiten und Grenzen von Modellen diskutieren.",
+      "lessons": [
+        "b12-erkenntnisweg",
+        "b12-wissenschaft-reflektieren"
+      ],
+      "status": "implemented",
+      "evidence": "Gültigkeit der Daten, Fehlerquellen bei Einzelplatten und Grenzen von Modellen werden ausdrücklich beurteilt."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1",
+      "position": 12,
+      "competence": "widerlegen oder stützen die Hypothese (Hypothesenrückbezug).",
+      "lessons": [
+        "b12-erkenntnisweg",
+        "b12-dihybrid"
+      ],
+      "status": "implemented",
+      "evidence": "Der Hypothesenrückbezug ist Schritt der Werkstatt und Aufgabe beim Vergleich erwarteter und beobachteter Kreuzungszahlen."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1",
+      "position": 13,
+      "competence": "stellen bei der Interpretation von Untersuchungsbefunden fachübergreifende Bezüge her.",
+      "lessons": [
+        "b12-wissenschaft-reflektieren",
+        "b12-dna-rna"
+      ],
+      "status": "implemented",
+      "evidence": "Wasserstoffbrücken und Temperatur (Chemie, Physik) deuten Befunde zur DNA-Stabilität und Modelle der Doppelhelix."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1",
+      "position": 14,
+      "competence": "reflektieren Möglichkeiten und Grenzen des konkreten Erkenntnisgewinnungsprozesses sowie der gewonnenen Erkenntnisse (z. B. Reproduzierbarkeit, Falsifizierbarkeit, Intersubjektivität, logische Konsistenz, Vorläufigkeit).",
+      "lessons": [
+        "b12-wissenschaft-reflektieren",
+        "b12-molekulare-homologien"
+      ],
+      "status": "implemented",
+      "evidence": "Reproduzierbarkeit, Falsifizierbarkeit, Intersubjektivität und Vorläufigkeit werden an Studien und an revidierten Stammbäumen geprüft."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1",
+      "position": 15,
+      "competence": "reflektieren die Kriterien wissenschaftlicher Wissensproduktion (Evidenzbasierung, Theorieorientierung) sowie die Bedingungen und Eigenschaften biologischer Erkenntnisgewinnung.",
+      "lessons": [
+        "b12-wissenschaft-reflektieren",
+        "b12-darwin-lamarck",
+        "b12-mendel-erkenntnis"
+      ],
+      "status": "implemented",
+      "evidence": "Evidenzbasierung und Theorieorientierung werden an Mendels Methode, an Darwin und Lamarck und an nicht falsifizierbaren Behauptungen reflektiert."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1",
+      "position": 16,
+      "competence": "recherchieren zu biologischen Sachverhalten und anwendungsbezogenen Fragestellungen zielgerichtet in analogen und digitalen Medien. Sie wählen aus für ihre Zwecke passenden Quellen relevante und aussagekräftige Informationen und Daten aus. Dabei erschließen sie Informationen aus Darstellungsformen unterschiedlicher Komplexität.",
+      "lessons": [
+        "b12-quellen-kommunizieren"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektion übt Kriterien für zielgerichtete Recherche und das Erschließen komplexer Darstellungen; geprüfte Quellen sind verlinkt.",
+      "in_class": "Eigenständige Recherchen in Bibliothek und Internet planen und führen die Lernenden im Unterricht durch."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1",
+      "position": 17,
+      "competence": "analysieren Herkunft, Qualität und Vertrauenswürdigkeit von verwendeten Quellen und Medien sowie darin enthaltene Darstellungsformen im Zusammenhang mit der Intention der Autorin/des Autors. Sie prüfen die Übereinstimmung verschiedener Quellen im Hinblick auf deren Aussagen.",
+      "lessons": [
+        "b12-quellen-kommunizieren"
+      ],
+      "status": "implemented",
+      "evidence": "Die Werkstatt ordnet Quellen nach Herkunft, Qualität und Absicht ein; Aufgaben prüfen Übereinstimmung und Interessenlage."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1",
+      "position": 18,
+      "competence": "strukturieren und interpretieren ausgewählte Informationen und leiten Schlussfolgerungen ab. Dazu nutzen sie geeignete Darstellungsformen und überführen diese ineinander.",
+      "lessons": [
+        "b12-quellen-kommunizieren",
+        "b12-stammbaumanalyse"
+      ],
+      "status": "implemented",
+      "evidence": "Daten werden in Diagramme überführt; Stammbäume werden gelesen, strukturiert und in Wahrscheinlichkeiten übersetzt."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1",
+      "position": 19,
+      "competence": "unterscheiden zwischen Alltags- und Fachsprache sowie zwischen funktionalen und kausalen Erklärungen. Sie erklären Sachverhalte aus proximater und ultimater Sicht, ohne dabei finale Begründungen zu nutzen.",
+      "lessons": [
+        "b12-basiskonzepte",
+        "b12-darwin-lamarck",
+        "b12-fitness-adaptiv"
+      ],
+      "status": "implemented",
+      "evidence": "Proximate und ultimate Erklärungen werden getrennt, finale Begründungen erkannt und fachlich korrekt umformuliert."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1",
+      "position": 20,
+      "competence": "verarbeiten sach-, adressaten- und situationsgerecht Informationen zu biologischen Sachverhalten.",
+      "lessons": [
+        "b12-quellen-kommunizieren"
+      ],
+      "status": "implemented",
+      "evidence": "Die Transferaufgabe plant eine adressatengerechte Erklärung von CRISPR/Cas für jüngere Lernende."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1",
+      "position": 21,
+      "competence": "präsentieren biologische Sachverhalte sowie Lern- und Arbeitsergebnisse unter Einsatz sach-, adressaten- und situationsgerechter Darstellungsformen mithilfe analoger und digitaler Medien.",
+      "lessons": [
+        "b12-quellen-kommunizieren"
+      ],
+      "status": "supported",
+      "evidence": "Aufbau, Sprache, Abbildungen und Quellenbelege einer Präsentation werden geplant und an Kriterien geprüft.",
+      "in_class": "Das Präsentieren selbst vor einer Gruppe findet im Unterricht statt."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1",
+      "position": 22,
+      "competence": "prüfen die Urheberschaft, belegen verwendete Quellen und kennzeichnen Zitate.",
+      "lessons": [
+        "b12-quellen-kommunizieren"
+      ],
+      "status": "implemented",
+      "evidence": "Belegen von Quellen, Kennzeichnen von Zitaten und Urheberschaft von Abbildungen sind Teil der Erklärung und der Aufgaben."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1",
+      "position": 23,
+      "competence": "tauschen sich mit anderen konstruktiv über biologische Sachverhalte aus. Sie argumentieren dabei wissenschaftlich kriterien- und evidenzbasiert sowie situationsgerecht. Sie vertreten, reflektieren und korrigieren gegebenenfalls den eigenen Standpunkt.",
+      "lessons": [
+        "b12-quellen-kommunizieren",
+        "b12-bewerten"
+      ],
+      "status": "supported",
+      "evidence": "Evidenzbasiertes Argumentieren mit Gegenargumenten und das Revidieren des Standpunkts werden in schriftlichen Aufgaben geübt.",
+      "in_class": "Der mündliche Austausch und die Diskussion in der Lerngruppe finden im Unterricht statt."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1",
+      "position": 24,
+      "competence": "analysieren Sachverhalte im Hinblick auf ihre Bewertungsrelevanz und betrachten relevante Sachverhalte aus unterschiedlichen Perspektiven.",
+      "lessons": [
+        "b12-bewerten",
+        "b12-stammzellen"
+      ],
+      "status": "implemented",
+      "evidence": "Bewertungsfälle wie Neugeborenen-Screening und Stammzellforschung werden aus mehreren Perspektiven analysiert."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1",
+      "position": 25,
+      "competence": "unterscheiden deskriptive und normative Aussagen und identifizieren Werte, die den normativen Aussagen zugrunde liegen.",
+      "lessons": [
+        "b12-bewerten",
+        "b12-gentechnik-bewerten"
+      ],
+      "status": "implemented",
+      "evidence": "Die Werkstatt trennt deskriptive und normative Aussagen; der naturalistische Fehlschluss wird an Gentechnik erkannt."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1",
+      "position": 26,
+      "competence": "beurteilen Quellen hinsichtlich ihrer Herkunft und in Bezug auf spezifische Interessenlagen.",
+      "lessons": [
+        "b12-quellen-kommunizieren",
+        "b12-bewerten"
+      ],
+      "status": "implemented",
+      "evidence": "Werbeseiten, Gesetzestexte und Fachartikel werden nach Herkunft und Interessenlage beurteilt."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1",
+      "position": 27,
+      "competence": "beurteilen Möglichkeiten und Grenzen biologischer Sichtweisen.",
+      "lessons": [
+        "b12-bewerten",
+        "b12-gentechnik-bewerten"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektionen zeigen, dass biologische Fakten Entscheidungen informieren, aber Werturteile nicht ersetzen."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1",
+      "position": 28,
+      "competence": "stellen Bewertungskriterien auf, auch unter Berücksichtigung außerfachlicher Aspekte.",
+      "lessons": [
+        "b12-bewerten",
+        "b12-gentechnik-bewerten"
+      ],
+      "status": "implemented",
+      "evidence": "Ökologische, ökonomische, soziale und politische Kriterien werden für Flächennutzung und Gentechnik aufgestellt."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1",
+      "position": 29,
+      "competence": "bilden sich kriteriengeleitet Meinungen, indem sie die Handlungsoptionen auf der Basis reflektierter Wertvorstellungen abwägen, und treffen so Entscheidungen auf der Grundlage von Sachinformationen und Werten.",
+      "lessons": [
+        "b12-bewerten",
+        "b12-stammzellen",
+        "b12-familienberatung"
+      ],
+      "status": "implemented",
+      "evidence": "Transferaufgaben verlangen eine begründete Entscheidung mit offengelegter Gewichtung der Werte."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1",
+      "position": 30,
+      "competence": "reflektieren kurz- und langfristige, lokale und globale Folgen eigener und gesellschaftlicher Entscheidungen.",
+      "lessons": [
+        "b12-bewerten",
+        "b12-gentechnik-bewerten"
+      ],
+      "status": "implemented",
+      "evidence": "Folgen von Screening, Flächenversiegelung und Gentechnik werden kurz- und langfristig sowie lokal und global reflektiert."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1",
+      "position": 31,
+      "competence": "reflektieren den Prozess der Bewertung aus persönlicher, gesellschaftlicher und ethischer Perspektive.",
+      "lessons": [
+        "b12-bewerten",
+        "b12-familienberatung"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lernenden reflektieren ihre Gewichtung aus persönlicher, gesellschaftlicher und ethischer Sicht."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1",
+      "position": 32,
+      "competence": "beurteilen und bewerten Auswirkungen von Anwendungen der Biologie im Sinne einer nachhaltigen Entwicklung aus ökologischer, ökonomischer, politischer und sozialer Perspektive.",
+      "lessons": [
+        "b12-bewerten",
+        "b12-gentechnik-bewerten"
+      ],
+      "status": "implemented",
+      "evidence": "Bt-Mais und neue Züchtungstechniken werden aus vier Perspektiven im Sinne nachhaltiger Entwicklung bewertet."
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "section": "2.1",
+      "position": 1,
+      "competence": "beschreiben ein Modell zum Bau der DNA und vergleichen es mit einem entsprechenden Modell zum Bau der RNA.",
+      "lessons": [
+        "b12-dna-rna"
+      ],
+      "status": "implemented",
+      "evidence": "Nukleotid, Doppelhelix, antiparallele Stränge und Basenpaarung werden beschrieben und mit RNA verglichen."
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "section": "2.1",
+      "position": 2,
+      "competence": "leiten aus Basensequenzen der DNA Aminosäuresequenzen von Proteinen sowie aus der Aminosäuresequenz von Proteinen mögliche Basensequenzen für eine codierende DNA ab, indem sie den genetischen Code anwenden.",
+      "lessons": [
+        "b12-genetischer-code",
+        "b12-genmutationen"
+      ],
+      "status": "implemented",
+      "evidence": "Ableitungen in beide Richtungen mit der Codesonne; das Mutationsmodell übersetzt veränderte Sequenzen."
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "section": "2.1",
+      "position": 3,
+      "competence": "beschreiben den Mechanismus der Bildung von Proteinen durch die Proteinbiosynthese und erklären deren Bedeutung für das Leben.",
+      "lessons": [
+        "b12-proteinbiosynthese"
+      ],
+      "status": "implemented",
+      "evidence": "Transkription, Prozessierung und Translation werden im Modell schrittweise durchlaufen und in ihrer Bedeutung erklärt."
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "section": "2.1",
+      "position": 4,
+      "competence": "erläutern die Aufgaben von Proteinen sowie das Zusammenwirken von Genen in einer Genwirkkette bei der Ausbildung von Merkmalen.",
+      "lessons": [
+        "b12-genwirkkette"
+      ],
+      "status": "implemented",
+      "evidence": "Aufgaben von Proteinen und die Genwirkkette der Melaninbildung werden mit Defekten an einzelnen Gliedern erläutert."
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "section": "2.2",
+      "position": 1,
+      "competence": "beschreiben mögliche Mechanismen zur Regulation der Genaktivität, um zu erklären, warum trotz gleicher genetischer Ausstattung von Zellen diese unterschiedliche Eigenschaften aufweisen können und so eine flexible Anpassung an Umweltbedingungen sowie eine Entwicklung und Spezialisierung in lebendigen Systemen möglich ist.",
+      "lessons": [
+        "b12-genregulation",
+        "b12-epigenetik"
+      ],
+      "status": "implemented",
+      "evidence": "Transkriptionsfaktoren, Enhancer, Silencer und Epigenetik werden im Regulationsmodell erprobt; eA ergänzt RNA-Interferenz und Histonmodifikation."
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "section": "2.2",
+      "position": 2,
+      "competence": "beurteilen die Bedeutung von Stammzellen für die Forschung und für medizinische Anwendungen und bewerten deren Einsatz aus ethischer Sicht.",
+      "lessons": [
+        "b12-stammzellen"
+      ],
+      "status": "implemented",
+      "evidence": "Stammzelltypen, Anwendungen und deutsche Rechtslage werden dargestellt und ethisch bewertet."
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "section": "2.3",
+      "position": 1,
+      "competence": "vergleichen den natürlichen Prozess der DNA-Replikation mit dem technischen Prozess der Polymerase-Kettenreaktion (PCR), um an diesem Beispiel Probleme und Lösungen in der technischen Umsetzung natürlicher Prozesse zu erklären.",
+      "lessons": [
+        "b12-replikation-pcr"
+      ],
+      "status": "implemented",
+      "evidence": "Replikation und PCR werden verglichen, das PCR-Modell zeigt Temperaturschritte und Verdopplung; eA ergänzt Reparaturenzyme."
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "section": "2.3",
+      "position": 2,
+      "competence": "beschreiben die Phasen des Zellzyklus und erklären seine biologische Bedeutung für Wachstum, Reparatur und ungeschlechtliche Reproduktion.",
+      "lessons": [
+        "b12-zellzyklus-mitose"
+      ],
+      "status": "implemented",
+      "evidence": "Das Zellzyklusmodell zeigt Chromosomen und DNA-Gehalt in jeder Phase; Aufgaben erklären die Bedeutung der Mitose."
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "section": "2.4",
+      "position": 1,
+      "competence": "beschreiben den Ablauf der Meiose bei den unterschiedlichen Geschlechtern und erklären ihre Bedeutung für die geschlechtliche Fortpflanzung.",
+      "lessons": [
+        "b12-meiose"
+      ],
+      "status": "implemented",
+      "evidence": "Reduktions- und Äquationsteilung, Unterschiede der Keimzellbildung bei Frau und Mann und ihre Bedeutung werden beschrieben."
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "section": "2.4",
+      "position": 2,
+      "competence": "erklären den Zusammenhang zwischen genetischen Neukombinationsprozessen und der Evolution der bisherigen sowie zukünftigen Biodiversität.",
+      "lessons": [
+        "b12-neukombination-vielfalt"
+      ],
+      "status": "implemented",
+      "evidence": "Inter- und intrachromosomale Rekombination werden berechnet und mit Selektion und Biodiversität verknüpft."
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "section": "2.4",
+      "position": 3,
+      "competence": "leiten aus der Auswertung von Karyogrammen verschiedene Typen von Genommutationen ab, beschreiben deren Auswirkungen auf das Lebewesen und differenzieren zwischen einer Änderung des Genotyps, des Phänotyps und einer Krankheit.",
+      "lessons": [
+        "b12-genommutationen"
+      ],
+      "status": "implemented",
+      "evidence": "Non-Disjunction im Modell, Trisomie 21 und die Unterscheidung von Genotyp, Phänotyp und Krankheit; eA ergänzt gonosomale Abweichungen und Polyploidie."
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "section": "2.4",
+      "position": 4,
+      "competence": "unterscheiden verschiedene durch mutagene Einflüsse ausgelöste Genmutationen und erläutern deren Auswirkung auf die Funktion des codierten Proteins, um für die Bedeutung des Schutzes vor mutagenen Einflüssen sensibilisiert zu sein.",
+      "lessons": [
+        "b12-genmutationen"
+      ],
+      "status": "implemented",
+      "evidence": "Austausch, Verlust und Einschub werden im Code-Modell erzeugt; Mutagene, Reparatur und Keimbahn werden erläutert."
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "section": "2.4",
+      "position": 5,
+      "competence": "erläutern die prinzipielle Verfahrensweise zur künstlichen Veränderung von Erbanlagen sowie verschiedene Anwendungen von gentechnischen Verfahren und bewerten deren gesellschaftliche Auswirkungen.",
+      "lessons": [
+        "b12-crispr",
+        "b12-gentechnik-bewerten"
+      ],
+      "status": "implemented",
+      "evidence": "Das Prinzip gentechnischer Veränderung und CRISPR/Cas als konkrete Technik werden im Modell erprobt; Anwendungen werden bewertet."
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "section": "2.5",
+      "position": 1,
+      "competence": "treffen Vorhersagen zur Genotypen- und Phänotypenverteilung bei Kreuzungen, indem sie Gesetzmäßigkeiten der Vererbung auf mono- und dihybride Erbgänge anwenden.",
+      "lessons": [
+        "b12-monohybrid",
+        "b12-dihybrid"
+      ],
+      "status": "implemented",
+      "evidence": "Das Kreuzungsmodell sagt mono- und dihybride Verteilungen voraus; eA ergänzt Kopplung und Crossing-over."
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "section": "2.5",
+      "position": 2,
+      "competence": "beschreiben die Veränderung des Wissens und die Bedeutung neuer Erkenntnisse bei der Erklärung von biologischen Phänomenen am Beispiel der Aufdeckung von Gesetzmäßigkeiten der Vererbung.",
+      "lessons": [
+        "b12-mendel-erkenntnis"
+      ],
+      "status": "implemented",
+      "evidence": "Von der Mischvererbung über Mendel und die Chromosomentheorie bis zur DNA wird der Wandel des Wissens beschrieben."
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "section": "2.6",
+      "position": 1,
+      "competence": "analysieren Erbgänge mithilfe von Familienstammbäumen und treffen so Vorhersagen über Wahrscheinlichkeiten des Auftretens unterschiedlicher genetisch bedingter Krankheiten.",
+      "lessons": [
+        "b12-stammbaumanalyse"
+      ],
+      "status": "implemented",
+      "evidence": "Das Stammbaummodell prüft Hypothesen an drei Familien; Aufgaben berechnen Wahrscheinlichkeiten für Kinder."
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "section": "2.6",
+      "position": 2,
+      "competence": "grenzen Methoden der genetischen Familienberatung gegeneinander ab, um ihre Vor- und Nachteile zu bewerten und in entsprechenden Entscheidungssituationen eine begründete Entscheidung auch aus ethischer Sicht treffen zu können.",
+      "lessons": [
+        "b12-familienberatung"
+      ],
+      "status": "implemented",
+      "evidence": "Stammbaumanalyse, Heterozygotentest und Pränataldiagnostik werden abgegrenzt und ethisch bewertet; eA ergänzt die PID."
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "section": "2.6",
+      "position": 3,
+      "competence": "erläutern die Bedeutung der DNA-Analytik beim Menschen in medizinischen sowie gesellschaftlichen Kontexten. Sie analysieren und bewerten die DNA-Analytik unter ethischen Gesichtspunkten.",
+      "lessons": [
+        "b12-dna-analytik"
+      ],
+      "status": "implemented",
+      "evidence": "Gelelektrophorese, Fingerabdruck und Sequenzierung werden im Gelmodell angewendet und ethisch beurteilt; eA ergänzt personalisierte Medizin."
+    },
+    {
+      "track": "gA",
+      "lb": 3,
+      "section": "3.1",
+      "position": 1,
+      "competence": "erstellen für ausgewählte Gruppen von Lebewesen einen Stammbaum (auch Kladogramm), indem sie molekulare Merkmale vergleichen.",
+      "lessons": [
+        "b12-molekulare-homologien",
+        "b12-kladogramm"
+      ],
+      "status": "implemented",
+      "evidence": "Aus Sequenzdaten und abgeleiteten Merkmalen werden Stammbäume und Kladogramme erstellt."
+    },
+    {
+      "track": "gA",
+      "lb": 3,
+      "section": "3.1",
+      "position": 2,
+      "competence": "vergleichen unterschiedliche historische und aktuelle Ansätze zur Systematisierung von Lebewesen und beurteilen deren Aussagekraft.",
+      "lessons": [
+        "b12-systematik-artbegriff"
+      ],
+      "status": "implemented",
+      "evidence": "Ordnungsprinzipien von Aristoteles über Linné bis zur molekularen Systematik werden verglichen und beurteilt."
+    },
+    {
+      "track": "gA",
+      "lb": 3,
+      "section": "3.1",
+      "position": 3,
+      "competence": "bestimmen unterschiedliche Tier- und Pflanzenarten.",
+      "lessons": [
+        "b12-arten-bestimmen",
+        "b12-kladogramm"
+      ],
+      "status": "supported",
+      "evidence": "Ein dichotomer Laubbaumschlüssel, ein eigener Tierschlüssel und der Umgang mit Bestimmungs-Apps werden geübt.",
+      "in_class": "Das Bestimmen echter Pflanzen und Tiere im Gelände oder an Präparaten erfolgt im Unterricht."
+    },
+    {
+      "track": "gA",
+      "lb": 3,
+      "section": "3.2",
+      "position": 1,
+      "competence": "beurteilen die Aussagekraft verschiedener Erklärungsansätze zu Mechanismen der Evolution und überprüfen ihre Vereinbarkeit mit dem heutigen Wissensstand der Genetik.",
+      "lessons": [
+        "b12-darwin-lamarck"
+      ],
+      "status": "implemented",
+      "evidence": "Lamarck und Darwin werden verglichen und an der Genetik geprüft; nicht naturwissenschaftliche Erklärungen werden abgegrenzt."
+    },
+    {
+      "track": "gA",
+      "lb": 3,
+      "section": "3.2",
+      "position": 2,
+      "competence": "wenden die synthetische Evolutionstheorie an, um die Entstehung der Biodiversität sowie die Entstehung von Arten als Zusammenspiel der Evolutionsfaktoren zu erklären.",
+      "lessons": [
+        "b12-evolutionsfaktoren",
+        "b12-selektionsformen",
+        "b12-artbildung"
+      ],
+      "status": "implemented",
+      "evidence": "Drift- und Selektionsmodell, Artbildung durch Isolation; eA wendet die Theorie auf Primaten an."
+    },
+    {
+      "track": "gA",
+      "lb": 3,
+      "section": "3.2",
+      "position": 3,
+      "competence": "erklären wechselseitige Angepasstheiten zwischen interagierenden artfremden Lebewesen als Ergebnis einer Koevolution.",
+      "lessons": [
+        "b12-koevolution"
+      ],
+      "status": "implemented",
+      "evidence": "Mutualistische und antagonistische Koevolution werden an Orchidee, Kuckuck und Giftmolch erklärt."
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "section": "4",
+      "position": 1,
+      "competence": "erklären das Auftreten verschiedener Verhaltensweisen, indem sie deren Einfluss auf die Gesamtfitness des Lebewesens beurteilen.",
+      "lessons": [
+        "b12-fitness-adaptiv",
+        "b12-kooperation-altruismus",
+        "b12-elternaufwand"
+      ],
+      "status": "implemented",
+      "evidence": "Direkte, indirekte und Gesamtfitness erklären Warnrufe, Helfer am Nest und Elternaufwand."
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "section": "4",
+      "position": 2,
+      "competence": "wenden Methoden der verhaltensökologischen Forschung an, um Verhaltensweisen zum Überleben des Individuums bei Kooperation, Aggression und Fortpflanzung zu analysieren und deren Bedeutung für die Weitergabe der genetischen Information zu erklären.",
+      "lessons": [
+        "b12-kosten-nutzen",
+        "b12-kooperation-altruismus",
+        "b12-aggression",
+        "b12-partnerwahl",
+        "b12-elternaufwand"
+      ],
+      "status": "implemented",
+      "evidence": "Kosten-Nutzen-Analysen und Optimalitätsmodelle werden in Futter-, Hamilton- und Kampfmodell angewendet; eA ergänzt Kommunikation."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1",
+      "position": 1,
+      "competence": "beschreiben und erläutern biologische Sachverhalte, Phänomene und Anwendungen der Biologie sachgerecht. Zur Strukturierung und Erschließung nutzen sie Basiskonzepte und binden fachübergreifende Aspekte ein.",
+      "lessons": [
+        "b12-basiskonzepte",
+        "b12-proteinbiosynthese",
+        "b12-evolutionsfaktoren"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektionen üben fachsprachliche Erklärungen mit Basiskonzepten an Proteinbiosynthese und Evolutionsfaktoren und verbinden fachübergreifende Bezüge."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1",
+      "position": 2,
+      "competence": "formulieren zu biologischen Phänomenen sowie Anwendungen der Biologie theoriegeleitet Hypothesen und Aussagen.",
+      "lessons": [
+        "b12-erkenntnisweg",
+        "b12-dihybrid"
+      ],
+      "status": "implemented",
+      "evidence": "Zum UV-Versuch und zu unerwarteten Kreuzungsergebnissen formulieren die Lernenden begründete Hypothesen, etwa zur Genkopplung."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1",
+      "position": 3,
+      "competence": "erschließen und erläutern mithilfe von Basiskonzepten strukturiert die Eigenschaften lebender Systeme unter qualitativen und quantitativen Aspekten. Dabei stellen sie Vernetzungen zwischen Systemebenen (Molekular- bis Biosphärenebene) her.",
+      "lessons": [
+        "b12-basiskonzepte",
+        "b12-genregulation",
+        "b12-neukombination-vielfalt"
+      ],
+      "status": "implemented",
+      "evidence": "Basiskonzepte und Systemebenen strukturieren die Erklärungen von Sichelzellanämie, Zelldifferenzierung und genetischer Vielfalt."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1",
+      "position": 4,
+      "competence": "erläutern Prozesse in und zwischen lebenden Systemen sowie zwischen lebenden Systemen und ihrer Umwelt.",
+      "lessons": [
+        "b12-basiskonzepte",
+        "b12-koevolution",
+        "b12-kosten-nutzen"
+      ],
+      "status": "implemented",
+      "evidence": "Wechselwirkungen in Organismen, zwischen Arten (Koevolution) und zwischen Tier und Umwelt (Nahrungserwerb) werden erläutert."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1",
+      "position": 5,
+      "competence": "erläutern die Entstehung und Bedeutung von Biodiversität sowie Gründe für deren Schutz und nachhaltige Nutzung.",
+      "lessons": [
+        "b12-bewerten",
+        "b12-neukombination-vielfalt",
+        "b12-artbildung"
+      ],
+      "status": "implemented",
+      "evidence": "Neukombination und Artbildung erklären die Entstehung von Vielfalt; die Bewertungslektion behandelt Schutz und nachhaltige Nutzung."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1",
+      "position": 6,
+      "competence": "identifizieren und entwickeln ausgehend von Phänomenen und Beobachtungen Fragestellungen zu biologischen Sachverhalten und stellen theoriegeleitet Hypothesen zu ihrer Bearbeitung auf.",
+      "lessons": [
+        "b12-erkenntnisweg"
+      ],
+      "status": "implemented",
+      "evidence": "Aus der Beobachtung geschädigter Hefeplatten wird eine Fragestellung mit Hypothese entwickelt; die Werkstatt ordnet den Erkenntnisweg."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1",
+      "position": 7,
+      "competence": "planen und führen hypothesengeleitete Beobachtungen, Vergleiche, Experimente und Modellierungen unter Berücksichtigung des jeweiligen Variablengefüges bzw. der Variablenkontrolle durch und protokollieren sie.",
+      "lessons": [
+        "b12-erkenntnisweg",
+        "b12-kosten-nutzen"
+      ],
+      "status": "supported",
+      "evidence": "Das Versuchsmodell plant Variablenkontrolle, Kontrollansatz und Wiederholungen; das Optimalitätsmodell ist eine Modellierung mit Vorhersage.",
+      "in_class": "Durchführung und Protokoll realer Experimente sowie Freilandbeobachtungen finden im Unterricht statt."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1",
+      "position": 8,
+      "competence": "nehmen qualitative und quantitative Daten auch mithilfe digitaler Werkzeuge auf und werten sie aus.",
+      "lessons": [
+        "b12-erkenntnisweg",
+        "b12-molekulare-homologien",
+        "b12-kosten-nutzen"
+      ],
+      "status": "implemented",
+      "evidence": "Koloniezahlen, Sequenzunterschiede und Energieraten werden aufgenommen, berechnet und in den digitalen Modellen ausgewertet."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1",
+      "position": 9,
+      "competence": "wenden Labor- und freilandbiologische Geräte und Techniken sachgerecht und unter Berücksichtigung der Sicherheitsbestimmungen an.",
+      "lessons": [
+        "b12-erkenntnisweg",
+        "b12-arten-bestimmen",
+        "b12-dna-analytik"
+      ],
+      "status": "supported",
+      "evidence": "Das Paket bereitet Plattenversuche, Bestimmungsschlüssel und Gelelektrophorese gedanklich vor und nennt Sicherheits- und Naturschutzregeln.",
+      "in_class": "Der praktische Umgang mit Geräten, Lupe, Binokular und Elektrophoresekammer geschieht im Fachraum und im Freiland."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1",
+      "position": 10,
+      "competence": "finden in erhobenen oder recherchierten Daten Strukturen, Beziehungen und Trends, erklären diese theoriebezogen und ziehen Schlussfolgerungen.",
+      "lessons": [
+        "b12-erkenntnisweg",
+        "b12-molekulare-homologien",
+        "b12-selektionsformen"
+      ],
+      "status": "implemented",
+      "evidence": "Trends in Messreihen, Distanztabellen und Merkmalsverteilungen werden erkannt, theoriebezogen erklärt und gedeutet."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1",
+      "position": 11,
+      "competence": "reflektieren die eigenen Ergebnisse und den eigenen Prozess der Erkenntnisgewinnung, indem sie die Gültigkeit von Daten beurteilen, mögliche Fehlerquellen ermitteln sowie Möglichkeiten und Grenzen von Modellen diskutieren.",
+      "lessons": [
+        "b12-erkenntnisweg",
+        "b12-wissenschaft-reflektieren"
+      ],
+      "status": "implemented",
+      "evidence": "Gültigkeit der Daten, Fehlerquellen bei Einzelplatten und Grenzen von Modellen werden ausdrücklich beurteilt."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1",
+      "position": 12,
+      "competence": "widerlegen oder stützen die Hypothese (Hypothesenrückbezug).",
+      "lessons": [
+        "b12-erkenntnisweg",
+        "b12-dihybrid"
+      ],
+      "status": "implemented",
+      "evidence": "Der Hypothesenrückbezug ist Schritt der Werkstatt und Aufgabe beim Vergleich erwarteter und beobachteter Kreuzungszahlen."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1",
+      "position": 13,
+      "competence": "stellen bei der Interpretation von Untersuchungsbefunden fachübergreifende Bezüge her.",
+      "lessons": [
+        "b12-wissenschaft-reflektieren",
+        "b12-dna-rna"
+      ],
+      "status": "implemented",
+      "evidence": "Wasserstoffbrücken und Temperatur (Chemie, Physik) deuten Befunde zur DNA-Stabilität und Modelle der Doppelhelix."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1",
+      "position": 14,
+      "competence": "reflektieren Möglichkeiten und Grenzen des konkreten Erkenntnisgewinnungsprozesses sowie der gewonnenen Erkenntnisse (z. B. Reproduzierbarkeit, Falsifizierbarkeit, Intersubjektivität, logische Konsistenz, Vorläufigkeit).",
+      "lessons": [
+        "b12-wissenschaft-reflektieren",
+        "b12-molekulare-homologien"
+      ],
+      "status": "implemented",
+      "evidence": "Reproduzierbarkeit, Falsifizierbarkeit, Intersubjektivität und Vorläufigkeit werden an Studien und an revidierten Stammbäumen geprüft."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1",
+      "position": 15,
+      "competence": "reflektieren die Kriterien wissenschaftlicher Wissensproduktion (Evidenzbasierung, Theorieorientierung), sowie die Bedingungen und Eigenschaften biologischer Erkenntnisgewinnung.",
+      "lessons": [
+        "b12-wissenschaft-reflektieren",
+        "b12-darwin-lamarck",
+        "b12-mendel-erkenntnis"
+      ],
+      "status": "implemented",
+      "evidence": "Evidenzbasierung und Theorieorientierung werden an Mendels Methode, an Darwin und Lamarck und an nicht falsifizierbaren Behauptungen reflektiert."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1",
+      "position": 16,
+      "competence": "recherchieren zu biologischen Sachverhalten und anwendungsbezogenen Fragestellungen zielgerichtet in analogen und digitalen Medien. Sie wählen aus für ihre Zwecke passenden Quellen relevante und aussagekräftige Informationen und Daten aus. Dabei erschließen sie Informationen aus Darstellungsformen unterschiedlicher Komplexität.",
+      "lessons": [
+        "b12-quellen-kommunizieren"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektion übt Kriterien für zielgerichtete Recherche und das Erschließen komplexer Darstellungen; geprüfte Quellen sind verlinkt.",
+      "in_class": "Eigenständige Recherchen in Bibliothek und Internet planen und führen die Lernenden im Unterricht durch."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1",
+      "position": 17,
+      "competence": "analysieren Herkunft, Qualität und Vertrauenswürdigkeit von verwendeten Quellen und Medien sowie darin enthaltene Darstellungsformen im Zusammenhang mit der Intention der Autorin/des Autors. Sie prüfen die Übereinstimmung verschiedener Quellen im Hinblick auf deren Aussagen.",
+      "lessons": [
+        "b12-quellen-kommunizieren"
+      ],
+      "status": "implemented",
+      "evidence": "Die Werkstatt ordnet Quellen nach Herkunft, Qualität und Absicht ein; Aufgaben prüfen Übereinstimmung und Interessenlage."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1",
+      "position": 18,
+      "competence": "strukturieren und interpretieren ausgewählte Informationen und leiten Schlussfolgerungen ab. Dazu nutzen sie geeignete Darstellungsformen und überführen diese ineinander.",
+      "lessons": [
+        "b12-quellen-kommunizieren",
+        "b12-stammbaumanalyse"
+      ],
+      "status": "implemented",
+      "evidence": "Daten werden in Diagramme überführt; Stammbäume werden gelesen, strukturiert und in Wahrscheinlichkeiten übersetzt."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1",
+      "position": 19,
+      "competence": "unterscheiden zwischen Alltags- und Fachsprache sowie zwischen funktionalen und kausalen Erklärungen. Sie erklären Sachverhalte aus proximater und ultimater Sicht, ohne dabei finale Begründungen zu nutzen.",
+      "lessons": [
+        "b12-basiskonzepte",
+        "b12-darwin-lamarck",
+        "b12-fitness-adaptiv"
+      ],
+      "status": "implemented",
+      "evidence": "Proximate und ultimate Erklärungen werden getrennt, finale Begründungen erkannt und fachlich korrekt umformuliert."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1",
+      "position": 20,
+      "competence": "verarbeiten sach-, adressaten- und situationsgerecht Informationen zu biologischen Sachverhalten.",
+      "lessons": [
+        "b12-quellen-kommunizieren"
+      ],
+      "status": "implemented",
+      "evidence": "Die Transferaufgabe plant eine adressatengerechte Erklärung von CRISPR/Cas für jüngere Lernende."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1",
+      "position": 21,
+      "competence": "präsentieren biologische Sachverhalte sowie Lern- und Arbeitsergebnisse unter Einsatz sach-, adressaten- und situationsgerechter Darstellungsformen mithilfe analoger und digitaler Medien.",
+      "lessons": [
+        "b12-quellen-kommunizieren"
+      ],
+      "status": "supported",
+      "evidence": "Aufbau, Sprache, Abbildungen und Quellenbelege einer Präsentation werden geplant und an Kriterien geprüft.",
+      "in_class": "Das Präsentieren selbst vor einer Gruppe findet im Unterricht statt."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1",
+      "position": 22,
+      "competence": "prüfen die Urheberschaft, belegen verwendete Quellen und kennzeichnen Zitate.",
+      "lessons": [
+        "b12-quellen-kommunizieren"
+      ],
+      "status": "implemented",
+      "evidence": "Belegen von Quellen, Kennzeichnen von Zitaten und Urheberschaft von Abbildungen sind Teil der Erklärung und der Aufgaben."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1",
+      "position": 23,
+      "competence": "tauschen sich mit anderen konstruktiv über biologische Sachverhalte aus. Sie argumentieren dabei wissenschaftlich kriterien- und evidenzbasiert sowie situationsgerecht. Sie vertreten, reflektieren und korrigieren gegebenenfalls den eigenen Standpunkt.",
+      "lessons": [
+        "b12-quellen-kommunizieren",
+        "b12-bewerten"
+      ],
+      "status": "supported",
+      "evidence": "Evidenzbasiertes Argumentieren mit Gegenargumenten und das Revidieren des Standpunkts werden in schriftlichen Aufgaben geübt.",
+      "in_class": "Der mündliche Austausch und die Diskussion in der Lerngruppe finden im Unterricht statt."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1",
+      "position": 24,
+      "competence": "analysieren Sachverhalte im Hinblick auf ihre Bewertungsrelevanz und betrachten relevante Sachverhalte aus unterschiedlichen Perspektiven.",
+      "lessons": [
+        "b12-bewerten",
+        "b12-stammzellen"
+      ],
+      "status": "implemented",
+      "evidence": "Bewertungsfälle wie Neugeborenen-Screening und Stammzellforschung werden aus mehreren Perspektiven analysiert."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1",
+      "position": 25,
+      "competence": "unterscheiden deskriptive und normative Aussagen und identifizieren Werte, die den normativen Aussagen zugrunde liegen.",
+      "lessons": [
+        "b12-bewerten",
+        "b12-gentechnik-bewerten"
+      ],
+      "status": "implemented",
+      "evidence": "Die Werkstatt trennt deskriptive und normative Aussagen; der naturalistische Fehlschluss wird an Gentechnik erkannt."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1",
+      "position": 26,
+      "competence": "beurteilen Quellen hinsichtlich ihrer Herkunft und in Bezug auf spezifische Interessenlagen.",
+      "lessons": [
+        "b12-quellen-kommunizieren",
+        "b12-bewerten"
+      ],
+      "status": "implemented",
+      "evidence": "Werbeseiten, Gesetzestexte und Fachartikel werden nach Herkunft und Interessenlage beurteilt."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1",
+      "position": 27,
+      "competence": "beurteilen Möglichkeiten und Grenzen biologischer Sichtweisen.",
+      "lessons": [
+        "b12-bewerten",
+        "b12-gentechnik-bewerten"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektionen zeigen, dass biologische Fakten Entscheidungen informieren, aber Werturteile nicht ersetzen."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1",
+      "position": 28,
+      "competence": "stellen Bewertungskriterien auf, auch unter Berücksichtigung außerfachlicher Aspekte.",
+      "lessons": [
+        "b12-bewerten",
+        "b12-gentechnik-bewerten"
+      ],
+      "status": "implemented",
+      "evidence": "Ökologische, ökonomische, soziale und politische Kriterien werden für Flächennutzung und Gentechnik aufgestellt."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1",
+      "position": 29,
+      "competence": "bilden sich kriteriengeleitet Meinungen, indem sie die Handlungsoptionen auf der Basis reflektierter Wertvorstellungen abwägen, und treffen so Entscheidungen auf der Grundlage von Sachinformationen und Werten.",
+      "lessons": [
+        "b12-bewerten",
+        "b12-stammzellen",
+        "b12-familienberatung"
+      ],
+      "status": "implemented",
+      "evidence": "Transferaufgaben verlangen eine begründete Entscheidung mit offengelegter Gewichtung der Werte."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1",
+      "position": 30,
+      "competence": "reflektieren kurz- und langfristige, lokale und globale Folgen eigener und gesellschaftlicher Entscheidungen.",
+      "lessons": [
+        "b12-bewerten",
+        "b12-gentechnik-bewerten"
+      ],
+      "status": "implemented",
+      "evidence": "Folgen von Screening, Flächenversiegelung und Gentechnik werden kurz- und langfristig sowie lokal und global reflektiert."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1",
+      "position": 31,
+      "competence": "reflektieren den Prozess der Bewertung aus persönlicher, gesellschaftlicher und ethischer Perspektive.",
+      "lessons": [
+        "b12-bewerten",
+        "b12-familienberatung"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lernenden reflektieren ihre Gewichtung aus persönlicher, gesellschaftlicher und ethischer Sicht."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1",
+      "position": 32,
+      "competence": "beurteilen und bewerten Auswirkungen von Anwendungen der Biologie im Sinne einer nachhaltigen Entwicklung aus ökologischer, ökonomischer, politischer und sozialer Perspektive.",
+      "lessons": [
+        "b12-bewerten",
+        "b12-gentechnik-bewerten"
+      ],
+      "status": "implemented",
+      "evidence": "Bt-Mais und neue Züchtungstechniken werden aus vier Perspektiven im Sinne nachhaltiger Entwicklung bewertet."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "section": "2.1",
+      "position": 1,
+      "competence": "beschreiben ein Modell zum Bau der DNA und vergleichen es mit einem entsprechenden Modell zum Bau der RNA.",
+      "lessons": [
+        "b12-dna-rna"
+      ],
+      "status": "implemented",
+      "evidence": "Nukleotid, Doppelhelix, antiparallele Stränge und Basenpaarung werden beschrieben und mit RNA verglichen."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "section": "2.1",
+      "position": 2,
+      "competence": "leiten aus Basensequenzen der DNA Aminosäuresequenzen von Proteinen sowie aus der Aminosäuresequenz von Proteinen mögliche Basensequenzen für eine codierende DNA ab, indem sie den genetischen Code anwenden.",
+      "lessons": [
+        "b12-genetischer-code",
+        "b12-genmutationen"
+      ],
+      "status": "implemented",
+      "evidence": "Ableitungen in beide Richtungen mit der Codesonne; das Mutationsmodell übersetzt veränderte Sequenzen."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "section": "2.1",
+      "position": 3,
+      "competence": "beschreiben den Mechanismus der Bildung von Proteinen durch die Proteinbiosynthese und erklären deren Bedeutung für das Leben.",
+      "lessons": [
+        "b12-proteinbiosynthese"
+      ],
+      "status": "implemented",
+      "evidence": "Transkription, Prozessierung und Translation werden im Modell schrittweise durchlaufen und in ihrer Bedeutung erklärt."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "section": "2.1",
+      "position": 4,
+      "competence": "erklären die Bedeutung des alternativen Spleißens für die Erhöhung der Proteinvielfalt bei Eukaryoten, die eine Voraussetzung für Selektionsprozesse in der Evolution darstellt.",
+      "lessons": [
+        "b12-alternatives-spleissen"
+      ],
+      "status": "implemented",
+      "evidence": "Spleißvarianten, das Calcitonin-Beispiel und die Bedeutung für Selektion werden erklärt und berechnet."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "section": "2.1",
+      "position": 5,
+      "competence": "beschreiben den Eingriff von Viren in die Proteinbiosynthese ihres Wirts und den Vermehrungszyklus von Viren, um Auswirkungen auf den Wirt und mögliche Therapieansätze erläutern zu können.",
+      "lessons": [
+        "b12-viren-hiv"
+      ],
+      "status": "implemented",
+      "evidence": "Der HIV-Zyklus, die Folgen für das Immunsystem und Angriffspunkte von Medikamenten werden im Modell untersucht."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "section": "2.1",
+      "position": 6,
+      "competence": "erläutern die Wirkung von Antisense-RNA auf die Proteinbiosynthese, um daraus Anwendungsmöglichkeiten in der Medizin abzuleiten.",
+      "lessons": [
+        "b12-antisense-knockout"
+      ],
+      "status": "implemented",
+      "evidence": "Antisense-RNA und Knock-down werden erklärt und medizinische Anwendungen abgeleitet."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "section": "2.1",
+      "position": 7,
+      "competence": "leiten mögliche Angriffsorte in Prokaryoten für Antibiotika aus Unterschieden zwischen der Proteinbiosynthese bei Prokaryoten und Eukaryoten ab.",
+      "lessons": [
+        "b12-antibiotika-ribosomen"
+      ],
+      "status": "implemented",
+      "evidence": "Unterschiede von 70S- und 80S-Ribosomen und RNA-Polymerase führen im Modell zu den Angriffsorten von Antibiotika."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "section": "2.1",
+      "position": 8,
+      "competence": "erläutern die Aufgaben von Proteinen sowie das Zusammenwirken von Genen in einer Genwirkkette bei der Ausbildung von Merkmalen und erklären die Auswirkungen der Unterbrechung einer Genwirkkette.",
+      "lessons": [
+        "b12-genwirkkette",
+        "b12-antisense-knockout"
+      ],
+      "status": "implemented",
+      "evidence": "Die Unterbrechung von Genwirkketten wird an Phenylketonurie, Albinismus und Knock-out-Organismen erklärt."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "section": "2.2",
+      "position": 1,
+      "competence": "beschreiben mögliche Mechanismen zur Regulation der Genaktivität, um zu erklären, warum trotz gleicher genetischer Ausstattung von Zellen diese unterschiedliche Eigenschaften aufweisen können und so eine flexible Anpassung an Umweltbedingungen sowie eine Entwicklung und Spezialisierung in lebendigen Systemen möglich ist.",
+      "lessons": [
+        "b12-genregulation",
+        "b12-epigenetik",
+        "b12-rnai-histone"
+      ],
+      "status": "implemented",
+      "evidence": "Transkriptionsfaktoren, Enhancer, Silencer und Epigenetik werden im Regulationsmodell erprobt; eA ergänzt RNA-Interferenz und Histonmodifikation."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "section": "2.2",
+      "position": 2,
+      "competence": "beurteilen die Bedeutung von Stammzellen für die Forschung und für medizinische Anwendungen und bewerten deren Einsatz aus ethischer Sicht.",
+      "lessons": [
+        "b12-stammzellen"
+      ],
+      "status": "implemented",
+      "evidence": "Stammzelltypen, Anwendungen und deutsche Rechtslage werden dargestellt und ethisch bewertet."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "section": "2.3",
+      "position": 1,
+      "competence": "vergleichen den natürlichen Prozess der DNA-Replikation mit dem technischen Prozess der Polymerase-Kettenreaktion (PCR), um an diesem Beispiel Probleme und Lösungen in der technischen Umsetzung natürlicher Prozesse zu erklären. Hierbei beschreiben sie die Bedeutung von Reparaturenzymen bei der natürlichen DNA-Replikation.",
+      "lessons": [
+        "b12-replikation-pcr",
+        "b12-dna-reparatur"
+      ],
+      "status": "implemented",
+      "evidence": "Replikation und PCR werden verglichen, das PCR-Modell zeigt Temperaturschritte und Verdopplung; eA ergänzt Reparaturenzyme."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "section": "2.3",
+      "position": 2,
+      "competence": "beschreiben die Phasen des Zellzyklus und erklären seine biologische Bedeutung für Wachstum, Reparatur und ungeschlechtliche Reproduktion.",
+      "lessons": [
+        "b12-zellzyklus-mitose"
+      ],
+      "status": "implemented",
+      "evidence": "Das Zellzyklusmodell zeigt Chromosomen und DNA-Gehalt in jeder Phase; Aufgaben erklären die Bedeutung der Mitose."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "section": "2.3",
+      "position": 3,
+      "competence": "erklären am Beispiel der Tumorbildung Ursachen und Auswirkungen von Störungen des Zellzyklus und der Apoptose auf einen Organismus.",
+      "lessons": [
+        "b12-apoptose-krebs"
+      ],
+      "status": "implemented",
+      "evidence": "Kontrollpunkte, Apoptose, Onkogene und Tumorsuppressorgene erklären die Tumorbildung."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "section": "2.4",
+      "position": 1,
+      "competence": "beschreiben den Ablauf der Meiose bei den unterschiedlichen Geschlechtern und erklären ihre Bedeutung für die geschlechtliche Fortpflanzung.",
+      "lessons": [
+        "b12-meiose"
+      ],
+      "status": "implemented",
+      "evidence": "Reduktions- und Äquationsteilung, Unterschiede der Keimzellbildung bei Frau und Mann und ihre Bedeutung werden beschrieben."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "section": "2.4",
+      "position": 2,
+      "competence": "erklären den Zusammenhang zwischen genetischen Neukombinationsprozessen und der Evolution der bisherigen sowie zukünftigen Biodiversität.",
+      "lessons": [
+        "b12-neukombination-vielfalt"
+      ],
+      "status": "implemented",
+      "evidence": "Inter- und intrachromosomale Rekombination werden berechnet und mit Selektion und Biodiversität verknüpft."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "section": "2.4",
+      "position": 3,
+      "competence": "leiten aus der Auswertung von Karyogrammen verschiedene Typen von Genommutationen ab, beschreiben deren Auswirkungen auf das Lebewesen auf verschiedenen Organisationsebenen und differenzieren zwischen einer Änderung des Genotyps, des Phänotyps und einer Krankheit.",
+      "lessons": [
+        "b12-genommutationen",
+        "b12-gonosomen-polyploidie"
+      ],
+      "status": "implemented",
+      "evidence": "Non-Disjunction im Modell, Trisomie 21 und die Unterscheidung von Genotyp, Phänotyp und Krankheit; eA ergänzt gonosomale Abweichungen und Polyploidie."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "section": "2.4",
+      "position": 4,
+      "competence": "unterscheiden verschiedene durch mutagene Einflüsse ausgelöste Genmutationen und erläutern deren Auswirkung auf die Funktion des codierten Proteins, um für die Bedeutung des Schutzes vor mutagenen Einflüssen sensibilisiert zu sein.",
+      "lessons": [
+        "b12-genmutationen",
+        "b12-apoptose-krebs",
+        "b12-dna-reparatur"
+      ],
+      "status": "implemented",
+      "evidence": "Austausch, Verlust und Einschub werden im Code-Modell erzeugt; Mutagene, Reparatur und Keimbahn werden erläutert."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "section": "2.4",
+      "position": 5,
+      "competence": "erläutern die prinzipielle Verfahrensweise und eine konkrete Technik zur künstlichen Veränderung von Erbanlagen sowie verschiedene Anwendungen von gentechnischen Verfahren und bewerten deren gesellschaftliche Auswirkungen.",
+      "lessons": [
+        "b12-crispr",
+        "b12-gentechnik-bewerten"
+      ],
+      "status": "implemented",
+      "evidence": "Das Prinzip gentechnischer Veränderung und CRISPR/Cas als konkrete Technik werden im Modell erprobt; Anwendungen werden bewertet."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "section": "2.5",
+      "position": 1,
+      "competence": "werten (ggf. selbst durchgeführte) Kreuzungsexperimente aus, um den statistischen Charakter der Vererbung abzuleiten.",
+      "lessons": [
+        "b12-kreuzung-statistik"
+      ],
+      "status": "implemented",
+      "evidence": "Das Statistikmodell erzeugt Kreuzungsergebnisse verschiedener Größe; Aufgaben werten beobachtete gegen erwartete Zahlen aus."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "section": "2.5",
+      "position": 2,
+      "competence": "treffen Vorhersagen zur Genotypen- und Phänotypenverteilung bei Kreuzungen, indem sie Gesetzmäßigkeiten der Vererbung auf mono- und dihybride Erbgänge anwenden.",
+      "lessons": [
+        "b12-monohybrid",
+        "b12-dihybrid",
+        "b12-genkopplung"
+      ],
+      "status": "implemented",
+      "evidence": "Das Kreuzungsmodell sagt mono- und dihybride Verteilungen voraus; eA ergänzt Kopplung und Crossing-over."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "section": "2.5",
+      "position": 3,
+      "competence": "erklären den direkten Einfluss von Umweltbedingungen auf die Genaktivität der nächsten Generation als Folge epigenetischer Regulationsmechanismen.",
+      "lessons": [
+        "b12-epigenetische-vererbung"
+      ],
+      "status": "implemented",
+      "evidence": "Agouti-Maus, Hungerwinter-Befunde und genomische Prägung erklären epigenetische Einflüsse auf die nächste Generation."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "section": "2.5",
+      "position": 4,
+      "competence": "beschreiben die Veränderung des Wissens und die Bedeutung neuer Erkenntnisse bei der Erklärung von biologischen Phänomenen am Beispiel der Aufdeckung von Gesetzmäßigkeiten der Vererbung.",
+      "lessons": [
+        "b12-mendel-erkenntnis"
+      ],
+      "status": "implemented",
+      "evidence": "Von der Mischvererbung über Mendel und die Chromosomentheorie bis zur DNA wird der Wandel des Wissens beschrieben."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "section": "2.6",
+      "position": 1,
+      "competence": "analysieren Erbgänge mithilfe von Familienstammbäumen und treffen so Vorhersagen über Wahrscheinlichkeiten des Auftretens unterschiedlicher genetisch bedingter Krankheiten.",
+      "lessons": [
+        "b12-stammbaumanalyse"
+      ],
+      "status": "implemented",
+      "evidence": "Das Stammbaummodell prüft Hypothesen an drei Familien; Aufgaben berechnen Wahrscheinlichkeiten für Kinder."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "section": "2.6",
+      "position": 2,
+      "competence": "grenzen Methoden der genetischen Familienberatung gegeneinander ab, um ihre Vor- und Nachteile zu bewerten und in entsprechenden Entscheidungssituationen eine begründete Entscheidung auch aus ethischer Sicht treffen zu können.",
+      "lessons": [
+        "b12-familienberatung",
+        "b12-pid-personalisierte-medizin"
+      ],
+      "status": "implemented",
+      "evidence": "Stammbaumanalyse, Heterozygotentest und Pränataldiagnostik werden abgegrenzt und ethisch bewertet; eA ergänzt die PID."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "section": "2.6",
+      "position": 3,
+      "competence": "erläutern die Bedeutung der DNA-Analytik beim Menschen in medizinischen sowie gesellschaftlichen Kontexten. Sie analysieren und bewerten die DNA-Analytik unter ethischen Gesichtspunkten.",
+      "lessons": [
+        "b12-dna-analytik",
+        "b12-pid-personalisierte-medizin"
+      ],
+      "status": "implemented",
+      "evidence": "Gelelektrophorese, Fingerabdruck und Sequenzierung werden im Gelmodell angewendet und ethisch beurteilt; eA ergänzt personalisierte Medizin."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "section": "3.1",
+      "position": 1,
+      "competence": "erstellen für ausgewählte Gruppen von Lebewesen einen Stammbaum (auch Kladogramm), indem sie molekulare Merkmale vergleichen.",
+      "lessons": [
+        "b12-molekulare-homologien",
+        "b12-kladogramm",
+        "b12-evolution-mensch"
+      ],
+      "status": "implemented",
+      "evidence": "Aus Sequenzdaten und abgeleiteten Merkmalen werden Stammbäume und Kladogramme erstellt."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "section": "3.1",
+      "position": 2,
+      "competence": "vergleichen unterschiedliche historische und aktuelle Ansätze zur Systematisierung von Lebewesen und beurteilen deren Aussagekraft.",
+      "lessons": [
+        "b12-systematik-artbegriff"
+      ],
+      "status": "implemented",
+      "evidence": "Ordnungsprinzipien von Aristoteles über Linné bis zur molekularen Systematik werden verglichen und beurteilt."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "section": "3.1",
+      "position": 3,
+      "competence": "bestimmen unterschiedliche Tier- und Pflanzenarten.",
+      "lessons": [
+        "b12-arten-bestimmen",
+        "b12-kladogramm"
+      ],
+      "status": "supported",
+      "evidence": "Ein dichotomer Laubbaumschlüssel, ein eigener Tierschlüssel und der Umgang mit Bestimmungs-Apps werden geübt.",
+      "in_class": "Das Bestimmen echter Pflanzen und Tiere im Gelände oder an Präparaten erfolgt im Unterricht."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "section": "3.2",
+      "position": 1,
+      "competence": "beurteilen die Aussagekraft verschiedener Erklärungsansätze zu Mechanismen der Evolution und überprüfen ihre Vereinbarkeit mit dem heutigen Wissensstand der Genetik.",
+      "lessons": [
+        "b12-darwin-lamarck"
+      ],
+      "status": "implemented",
+      "evidence": "Lamarck und Darwin werden verglichen und an der Genetik geprüft; nicht naturwissenschaftliche Erklärungen werden abgegrenzt."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "section": "3.2",
+      "position": 2,
+      "competence": "wenden die synthetische Evolutionstheorie an, um die Entstehung der Biodiversität sowie die Entstehung von Arten u. a. in der Ordnung der Primaten als Zusammenspiel der Evolutionsfaktoren zu erklären.",
+      "lessons": [
+        "b12-evolutionsfaktoren",
+        "b12-selektionsformen",
+        "b12-artbildung",
+        "b12-evolution-mensch"
+      ],
+      "status": "implemented",
+      "evidence": "Drift- und Selektionsmodell, Artbildung durch Isolation; eA wendet die Theorie auf Primaten an."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "section": "3.2",
+      "position": 3,
+      "competence": "erklären u. a. auch beim Menschen wechselseitige Angepasstheiten zwischen interagierenden artfremden Lebewesen als Ergebnis einer Koevolution.",
+      "lessons": [
+        "b12-koevolution",
+        "b12-mensch-eingriff-evolution"
+      ],
+      "status": "implemented",
+      "evidence": "Koevolution wird an Tieren und Pflanzen und beim Menschen an Laktasepersistenz und Milchvieh erklärt."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "section": "3.2",
+      "position": 4,
+      "competence": "leiten Selektionsvorteile des Menschen ab, die sich durch die v. a. sprachliche Weitergabe von erlerntem Verhalten und Wissen an andere und an nachfolgende Generationen ergeben und erklären so die Bedeutung der sozialen und kulturellen Evolution des Menschen und seine weltweite Verbreitung.",
+      "lessons": [
+        "b12-kulturelle-evolution"
+      ],
+      "status": "implemented",
+      "evidence": "Sprachliche Weitergabe, Traditionen und Informationsspeicher erklären kulturelle Evolution und die Verbreitung des Menschen."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "section": "3.2",
+      "position": 5,
+      "competence": "beschreiben, wie der Mensch seine Umwelt an seine Bedürfnisse aktiv anpasst, vergleichen dies mit den Mechanismen zur Entstehung von Angepasstheiten durch die natürliche Selektion und zeigen Grenzen und Gefahren eines menschlichen Eingriffs in natürliche Evolutionsprozesse auf.",
+      "lessons": [
+        "b12-mensch-eingriff-evolution"
+      ],
+      "status": "implemented",
+      "evidence": "Ackerbau, Viehzucht, Züchtung und ihre Grenzen wie Überzüchtung, verarmte Genpools und Sozialdarwinismus werden beurteilt."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "section": "4",
+      "position": 1,
+      "competence": "erklären das Auftreten verschiedener Verhaltensweisen, indem sie deren Einfluss auf die Gesamtfitness des Lebewesens beurteilen.",
+      "lessons": [
+        "b12-fitness-adaptiv",
+        "b12-kooperation-altruismus",
+        "b12-elternaufwand"
+      ],
+      "status": "implemented",
+      "evidence": "Direkte, indirekte und Gesamtfitness erklären Warnrufe, Helfer am Nest und Elternaufwand."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "section": "4",
+      "position": 2,
+      "competence": "wenden Methoden der verhaltensökologischen Forschung an, um Verhaltensweisen zum Überleben des Individuums bei Kooperation, Kommunikation, Aggression und Fortpflanzung zu analysieren und deren Bedeutung für die Weitergabe der genetischen Information zu erklären.",
+      "lessons": [
+        "b12-kosten-nutzen",
+        "b12-kooperation-altruismus",
+        "b12-aggression",
+        "b12-partnerwahl",
+        "b12-elternaufwand",
+        "b12-kommunikation-signale"
+      ],
+      "status": "implemented",
+      "evidence": "Kosten-Nutzen-Analysen und Optimalitätsmodelle werden in Futter-, Hamilton- und Kampfmodell angewendet; eA ergänzt Kommunikation."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "section": "4",
+      "position": 3,
+      "competence": "analysieren das Sozialverhalten der Primaten im Hinblick auf exogene und endogene Ursachen, um ausgewählte menschliche Verhaltensweisen zu erklären. Dabei treten sie einseitig biologistischen Erklärungsansätzen kritisch gegenüber.",
+      "lessons": [
+        "b12-primaten-sozialverhalten"
+      ],
+      "status": "implemented",
+      "evidence": "Sozialsysteme von Gorilla, Schimpanse, Bonobo und Mensch werden nach exogenen und endogenen Ursachen analysiert; biologistische Aussagen werden kritisiert."
+    }
+  ]
+}

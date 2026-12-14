@@ -1,0 +1,121 @@
+{
+  "stages": [
+    {
+      "id": "denken",
+      "title": "Philosophische Haltungen",
+      "subtitle": "Cicero und Seneca · Lukrez und Horaz im Leistungsfach",
+      "iconId": "denken",
+      "hue": 159
+    },
+    {
+      "id": "satire",
+      "title": "Politik und Gesellschaft in der Satire",
+      "subtitle": "Catull und Petron · Horaz im Leistungsfach",
+      "iconId": "politik",
+      "hue": 13
+    },
+    {
+      "id": "woerter",
+      "title": "Wortschatz",
+      "subtitle": "Wortfelder, Wortbildung und Register",
+      "iconId": "woerter",
+      "hue": 39
+    },
+    {
+      "id": "satz",
+      "title": "Formen- und Satzlehre",
+      "subtitle": "Satzgefüge und Sprachwandel",
+      "iconId": "satz",
+      "hue": 222
+    },
+    {
+      "id": "methode",
+      "title": "Methodik",
+      "subtitle": "Übersetzungsvergleich, Rezeption und Quellenarbeit",
+      "iconId": "methode",
+      "hue": 281
+    }
+  ],
+  "sources": [
+    {
+      "id": "ga",
+      "label": "LehrplanPLUS · Latein 12 gA",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/latein/grundlegend"
+    },
+    {
+      "id": "ea",
+      "label": "LehrplanPLUS · Latein 12 eA",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/latein/erhoeht"
+    },
+    {
+      "id": "tusc5",
+      "label": "Cicero · Tusculanae disputationes, Buch 5",
+      "url": "https://www.thelatinlibrary.com/cicero/tusc5.shtml"
+    },
+    {
+      "id": "nd1",
+      "label": "Cicero · De natura deorum, Buch 1",
+      "url": "https://www.thelatinlibrary.com/cicero/nd1.shtml"
+    },
+    {
+      "id": "fin1",
+      "label": "Cicero · De finibus, Buch 1",
+      "url": "https://www.thelatinlibrary.com/cicero/fin1.shtml"
+    },
+    {
+      "id": "fin3",
+      "label": "Cicero · De finibus, Buch 3",
+      "url": "https://www.thelatinlibrary.com/cicero/fin3.shtml"
+    },
+    {
+      "id": "off3",
+      "label": "Cicero · De officiis, Buch 3",
+      "url": "https://www.thelatinlibrary.com/cicero/off3.shtml"
+    },
+    {
+      "id": "sen1",
+      "label": "Seneca · Epistulae morales 1",
+      "url": "https://www.thelatinlibrary.com/sen/seneca.ep1.shtml"
+    },
+    {
+      "id": "sen47",
+      "label": "Seneca · Epistulae morales 47",
+      "url": "https://www.lateinlex.de/?call=Puc&permalink=Sen_epist_5_47"
+    },
+    {
+      "id": "lucr1",
+      "label": "Lukrez · De rerum natura, Buch 1",
+      "url": "https://www.thelatinlibrary.com/lucretius/lucretius1.shtml"
+    },
+    {
+      "id": "horo1",
+      "label": "Horaz · Carmina, Buch 1",
+      "url": "https://www.thelatinlibrary.com/horace/carm1.shtml"
+    },
+    {
+      "id": "hors1",
+      "label": "Horaz · Sermones, Buch 1",
+      "url": "https://www.thelatinlibrary.com/horace/serm1.shtml"
+    },
+    {
+      "id": "catull",
+      "label": "Catull · Carmina",
+      "url": "https://www.thelatinlibrary.com/catullus.shtml"
+    },
+    {
+      "id": "petron1",
+      "label": "Petron · Satyrica",
+      "url": "https://www.thelatinlibrary.com/petronius1.html"
+    },
+    {
+      "id": "raffael",
+      "label": "Raffael · Die Schule von Athen (Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg"
+    },
+    {
+      "id": "moliere",
+      "label": "Molière · Le Bourgeois gentilhomme, Akt II (Wikisource)",
+      "url": "https://fr.wikisource.org/wiki/Le_Bourgeois_gentilhomme/%C3%89dition_Louandre,_1910/Acte_II"
+    }
+  ]
+}

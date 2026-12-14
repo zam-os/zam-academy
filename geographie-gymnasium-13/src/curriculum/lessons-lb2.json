@@ -1,0 +1,688 @@
+[
+  {
+    "id": "disparitaeten",
+    "lb": 2,
+    "title": "Was ein Länderindex verdeckt",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Das Bruttoinlandsprodukt je Kopf beschreibt die Wirtschaftsleistung im Inland pro Person. Der Index der menschlichen Entwicklung (HDI) verbindet Lebenserwartung, Bildung und kaufkraftbereinigtes Bruttonationaleinkommen je Kopf. Seine drei normierten Dimensionen gehen als geometrisches Mittel ein. Schwächen einer Dimension drücken den Gesamtwert.",
+      "Disparitäten sind räumliche Ungleichheiten. Vergleiche Länder zum selben Zeitpunkt und Zeitreihen aus derselben Berichtsausgabe. Wechsle dann in die Region und ins Quartier. Der nationale HDI verrät wenig über die Verteilung von Chancen oder über ökologische Kosten."
+    ],
+    "workedExample": "Im Modell steigt der HDI in A von 0,60 auf 0,70 und in B von 0,75 auf 0,80. B liegt weiter vorn, A hat aber doppelt so viele Indexpunkte gewonnen.",
+    "takeaway": "Unterscheide Entwicklungsstand, Veränderung und Verteilung.",
+    "sourceIds": [
+      "hdi",
+      "atlas"
+    ],
+    "quiz": {
+      "question": "Welche Dimensionen verbindet der HDI?",
+      "answer": "Gesundheit, Bildung und Einkommen.",
+      "wrong": [
+        "Produktion, Export und Konsum.",
+        "Bildung, Klimaschutz und Einkommen."
+      ],
+      "explanation": "Die Lebenserwartung steht für Gesundheit. Emissionen gehen nicht direkt ein."
+    },
+    "transferCheck": {
+      "question": "Ein Staat steigt im HDI auf. Ist der Abstand seiner Regionen gesunken?",
+      "answer": "Das zeigen erst vergleichbare Regionaldaten.",
+      "wrong": [
+        "Ja, das geometrische Mittel misst regionale Gleichheit.",
+        "Ja, sobald das Einkommen gestiegen ist."
+      ],
+      "explanation": "Die Zusammenfassung der Dimensionen enthält keine räumliche Verteilung."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Ländervergleich lesen",
+      "instruction": "Ordne jeder Aussage die passende Kategorie zu. Prüfe danach deine Entscheidung.",
+      "categories": [
+        "Niveau",
+        "Dynamik",
+        "Verteilung"
+      ],
+      "entries": [
+        {
+          "text": "B erreicht am Ende 0,80.",
+          "target": 0,
+          "feedback": "Das ist ein Zeitpunkt."
+        },
+        {
+          "text": "A gewinnt 0,10 Punkte.",
+          "target": 1,
+          "feedback": "Das ist eine Differenz über die Zeit."
+        },
+        {
+          "text": "Im Hinterland sind Schulwege länger als in der Hauptstadt.",
+          "target": 2,
+          "feedback": "Hier vergleichst du Teilräume."
+        }
+      ],
+      "conclusion": "Unterscheide Entwicklungsstand, Veränderung und Verteilung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Zeichne für A und B zwei Linien zwischen Anfangs- und Endwert. Beschreibe die Lücke.",
+        "hints": [
+          "Nutze dieselbe Achse.",
+          "B minus A."
+        ],
+        "model": "Der Abstand fällt von 0,15 auf 0,10 Punkte. A holt auf, bleibt aber unter B.",
+        "criteria": [
+          "Achse beschriftet",
+          "Differenzen berechnet",
+          "Trend gedeutet"
+        ]
+      },
+      "2": {
+        "prompt": "Prüfe mit UNDP-Daten für Indien und Deutschland, ob das Land mit höherem Endwert auch stärker zugelegt hat. Entwirf alternativ offline den Prüfplan.",
+        "hints": [
+          "Nutze zwei gemeinsame Jahre.",
+          "Prüfe die Berichtsausgabe."
+        ],
+        "model": "Ich entnehme beide Reihen derselben Ausgabe, berechne jeweils Endwert minus Anfangswert und vergleiche die Rangfolgen. Ein größerer Zuwachs im Land mit niedrigerem Endwert widerlegt die Vermutung.",
+        "criteria": [
+          "Quelle datiert",
+          "Änderungen vergleichbar",
+          "Urteil begründet"
+        ]
+      }
+    },
+    "diagram": [
+      "Stand",
+      "Trend",
+      "Binnengefälle"
+    ]
+  },
+  {
+    "id": "lieferketten",
+    "lb": 2,
+    "title": "Wenn ein Hafen ausfällt",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Container, digitale Koordination und der Abbau von Handelshemmnissen erleichtern internationale Arbeitsteilung. Ein Unternehmen kann Vorprodukte dort einkaufen, wo Kosten oder Spezialwissen günstig sind. Die Fertigung hängt dann von Transportwegen, Standards und Lieferterminen ab.",
+      "Bei Just-in-time-Lieferung kommt Material kurz vor dem Einbau. Kleine Lager binden weniger Kapital, lassen aber wenig Zeit zum Ausweichen. Zwei Anbieter können dieselbe Raffinerie oder denselben Hafen nutzen. Zeichne deshalb auch die Stufen vor den direkten Lieferanten ein."
+    ],
+    "workedExample": "Ein Werk braucht täglich zehn Sensoren. Bei sechs Tagen Sperre fehlen trotz 45 Stück im Lager 15 Stück. Ein Bahnweg kann helfen, wenn Kapazität und Lieferzeit passen.",
+    "takeaway": "Suche in einer Lieferkette nach gemeinsam genutzten Engpässen.",
+    "sourceIds": [
+      "roh",
+      "global"
+    ],
+    "quiz": {
+      "question": "Was spart eine Just-in-time-Lieferung unmittelbar?",
+      "answer": "Kapitalbindung im Lager.",
+      "wrong": [
+        "Transportkilometer je Bauteil.",
+        "Produktionsschritte beim Zulieferer."
+      ],
+      "explanation": "Kleinere Vorräte verkürzen die Lagerdauer."
+    },
+    "transferCheck": {
+      "question": "Zwei Lieferanten nutzen denselben Exporthafen. Welches Risiko bleibt?",
+      "answer": "Eine Sperre kann beide Lieferungen treffen.",
+      "wrong": [
+        "Die Sperre betrifft nur den Anbieter mit dem kürzeren Lieferweg.",
+        "Ein Ausfall ist nur bei identischen Lieferpreisen möglich."
+      ],
+      "explanation": "Die Wege sind an einem Knoten gekoppelt."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Störfall im Werk",
+      "instruction": "Ordne jeder Aussage die passende Kategorie zu. Prüfe danach deine Entscheidung.",
+      "categories": [
+        "Ursache",
+        "Folge",
+        "Vorsorge"
+      ],
+      "entries": [
+        {
+          "text": "Ein Streik stoppt die Verladung.",
+          "target": 0,
+          "feedback": "Der Transport wird unterbrochen."
+        },
+        {
+          "text": "Die Montage steht nach vier Tagen still.",
+          "target": 1,
+          "feedback": "Der Puffer ist aufgebraucht."
+        },
+        {
+          "text": "Ein zweiter Hafen wird vertraglich gesichert.",
+          "target": 2,
+          "feedback": "Das senkt die Abhängigkeit."
+        }
+      ],
+      "conclusion": "Suche in einer Lieferkette nach gemeinsam genutzten Engpässen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wie viele zusätzliche Sensoren braucht das Werk für acht volle Tage Sperre?",
+        "hints": [
+          "Rechne mit zehn pro Tag.",
+          "Ziehe den Bestand ab."
+        ],
+        "model": "Acht Tage erfordern 80 Stück. Nach Abzug von 45 bleiben 35 zusätzliche Sensoren.",
+        "criteria": [
+          "Bedarf ermittelt",
+          "Bestand abgezogen",
+          "Einheit genannt"
+        ]
+      },
+      "2": {
+        "prompt": "Vergleiche ein großes Lager mit einer zweiten Route für seltene lange Sperren.",
+        "hints": [
+          "Wer trägt laufende Kosten?",
+          "Kann die Route denselben Engpass nutzen?"
+        ],
+        "model": "Ein Lager überbrückt sofort, kostet aber laufend und endet bei längerer Sperre. Ich bevorzuge eine unabhängige Route mit nachgewiesener Kapazität plus kleinem Startpuffer.",
+        "criteria": [
+          "Zielkonflikt erklärt",
+          "Unabhängigkeit geprüft",
+          "Urteil bedingt"
+        ]
+      }
+    },
+    "diagram": [
+      "Engpass",
+      "Fehlmenge",
+      "Ausweichweg"
+    ],
+    "lab": "puffer"
+  },
+  {
+    "id": "entwicklung",
+    "lb": 2,
+    "title": "Wachstumsinseln und Entwicklungspolitik",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Die Theorie der fragmentierenden Entwicklung nach Scholz unterscheidet global steuernde Orte, abhängige eingebundene Orte und ausgegrenzte Räume. In einer Stadt können Konzernleitung, austauschbare Auftragsfertigung und kaum angebundene Viertel nebeneinander liegen. Zugang zu Kapital, Bildung und Infrastruktur beeinflusst die Rolle.",
+      "Exportförderung soll Devisen und Arbeitsplätze schaffen. Eine Strategie von unten stärkt lokale Entscheidungen und Grundversorgung. Die UN-Nachhaltigkeitsziele verbinden etwa menschenwürdige Arbeit (Ziel 8) mit weniger Ungleichheit (Ziel 10). Prüfe, ob Einkommen in der Region ankommt und wer mitentscheiden kann."
+    ],
+    "workedExample": "Eine Textilzone erhält einen Hafenanschluss. Ohne Buslinie bleiben viele Menschen vom Arbeitsmarkt ausgeschlossen. Die Gemeinde koppelt die Förderung an Ausbildung und eine Verbindung aus dem Hinterland. Als Maß prüft sie den Anteil dauerhaft Beschäftigter aus den Dörfern.",
+    "takeaway": "Untersuche, wer über Aufträge entscheidet, wer sie ausführt und wer außen vor bleibt.",
+    "sourceIds": [
+      "sdg",
+      "hdi"
+    ],
+    "quiz": {
+      "question": "Welche Rolle hat eine austauschbare Exportfabrik im Fragmentierungsmodell?",
+      "answer": "Abhängig eingebundener Ort.",
+      "wrong": [
+        "Global steuerndes Zentrum.",
+        "Vollständig ausgegrenzter Raum."
+      ],
+      "explanation": "Die Fabrik ist vernetzt, aber Aufträge werden anderswo vergeben."
+    },
+    "transferCheck": {
+      "question": "Warum kann ein Exportboom lokale Ungleichheit vergrößern?",
+      "answer": "Gut angebundene Gruppen profitieren stärker.",
+      "wrong": [
+        "Mehr Ausfuhren verteilen Gewinne gleichmäßig.",
+        "Exporte schließen lokale Arbeitsplätze aus."
+      ],
+      "explanation": "Qualifikation und Verkehrsanbindung entscheiden über den Zugang."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Eine Textilregion kartieren",
+      "instruction": "Ordne jeder Aussage die passende Kategorie zu. Prüfe danach deine Entscheidung.",
+      "categories": [
+        "Steuernd",
+        "Eingebunden",
+        "Ausgegrenzt"
+      ],
+      "entries": [
+        {
+          "text": "Die Zentrale vergibt Aufträge weltweit.",
+          "target": 0,
+          "feedback": "Sie kontrolliert das Netzwerk."
+        },
+        {
+          "text": "Eine Näherei fertigt nach fremden Vorgaben.",
+          "target": 1,
+          "feedback": "Sie ist Teil der Kette."
+        },
+        {
+          "text": "Ein Dorf ohne Verkehrsverbindung erhält keine Aufträge.",
+          "target": 2,
+          "feedback": "Der Zugang fehlt im Modell."
+        }
+      ],
+      "conclusion": "Untersuche, wer über Aufträge entscheidet, wer sie ausführt und wer außen vor bleibt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ordne Hafen, Näherei und Dorf in einer Skizze an und zeige eine Barriere.",
+        "hints": [
+          "Zeichne Warenpfeile.",
+          "Wo fehlt ein Weg?"
+        ],
+        "model": "Die Fabrik liefert zum Hafen. Zwischen Dorf und Näherei markiere ich die fehlende Buslinie als Barriere für Arbeitskräfte.",
+        "criteria": [
+          "Fluss gezeigt",
+          "Barriere markiert",
+          "Wirkung erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Fonds kann entweder den Hafen oder die Berufsschule ausbauen. Begründe eine Wahl mit zwei Nachhaltigkeitszielen.",
+        "hints": [
+          "Was begrenzt Beschäftigung?",
+          "Woran misst du Erfolg?"
+        ],
+        "model": "Bei freien Stellen und Fachkräftemangel fördere ich die Schule. Dauerhafte Arbeit stützt Ziel 8, Stipendien für entfernte Dörfer Ziel 10. Ich prüfe spätere Beschäftigung nach Herkunftsort.",
+        "criteria": [
+          "Engpass belegt",
+          "Ziele verknüpft",
+          "Indikator gewählt"
+        ]
+      }
+    },
+    "diagram": [
+      "Entscheidung",
+      "Auftrag",
+      "Teilhabe"
+    ]
+  },
+  {
+    "id": "fernreisen",
+    "lb": 2,
+    "title": "Bali hinter dem Urlaubsbild",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Im Quellgebiet entstehen Aufträge für Veranstalter und Verkehrsbetriebe. Die Anreise verursacht Emissionen. Auf Bali können Unterkünfte Arbeitsplätze und Absatz für Landwirtschaft schaffen. Steigender Wasserbedarf und Bodenpreise können andere Nutzungen verdrängen. Prüfe, wer das Land besitzt und wie saisonal die Arbeit ist.",
+      "Ein Strandfoto zeigt einen Ausschnitt. Vergleiche es mit einer Nutzungskarte, Wasserentnahme und Stimmen aus dem Ort. Bei Pauschalreisen können Gewinne über externe Betreiber und Importe abfließen. Auch eine individuell gebuchte Reise hat eine Klimawirkung."
+    ],
+    "workedExample": "Von 1 000 € Reisepreis gehen im Modell 400 € an externe Anbieter. Von den übrigen 600 € entfallen 50 % auf Importe. Damit verbleiben zunächst 300 € im Zielgebiet.",
+    "takeaway": "Bewerte Anreise, lokale Wertschöpfung und Ressourcennutzung getrennt.",
+    "sourceIds": [
+      "tour",
+      "sdg"
+    ],
+    "quiz": {
+      "question": "Was bezeichnet der Abfluss von Tourismuseinnahmen aus einer Zielregion?",
+      "answer": "Anteile, die etwa für Importe nach außen gehen.",
+      "wrong": [
+        "Steuereinnahmen der Gemeinde.",
+        "Ausgaben für Löhne ortsansässiger Beschäftigter."
+      ],
+      "explanation": "Einkäufe außerhalb vermindern den regional verbleibenden Betrag."
+    },
+    "transferCheck": {
+      "question": "Eine Unterkunft kauft lokal ein. Was bleibt bei einer Fernreise zu prüfen?",
+      "answer": "Die Klimawirkung der Anreise.",
+      "wrong": [
+        "Ob lokale Einkäufe den Flug bereits kompensieren.",
+        "Ob sämtliche Einnahmen nun vor Ort bleiben müssen."
+      ],
+      "explanation": "Lokale Beschaffung verändert die Emissionen des Fluges kaum."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Ein Reisekatalog im Faktencheck",
+      "instruction": "Ordne jeder Aussage die passende Kategorie zu. Prüfe danach deine Entscheidung.",
+      "categories": [
+        "Quellgebiet",
+        "Zielgebiet",
+        "Globale Wirkung"
+      ],
+      "entries": [
+        {
+          "text": "Ein Münchner Reisebüro erhält Provision.",
+          "target": 0,
+          "feedback": "Die Vermittlung erfolgt am Wohnort."
+        },
+        {
+          "text": "Ein Dorf verliert Zugang zu einem Strand.",
+          "target": 1,
+          "feedback": "Die Nutzung vor Ort ändert sich."
+        },
+        {
+          "text": "Flugemissionen verstärken die Erwärmung.",
+          "target": 2,
+          "feedback": "Diese Folge reicht über beide Orte hinaus."
+        }
+      ],
+      "conclusion": "Bewerte Anreise, lokale Wertschöpfung und Ressourcennutzung getrennt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Berechne den regionalen Betrag, wenn der Importanteil im Beispiel auf 25 % sinkt.",
+        "hints": [
+          "Beginne bei 600 €.",
+          "Welcher Anteil bleibt?"
+        ],
+        "model": "75 % von 600 € bleiben vor Ort, also 450 €. Das sind 150 € mehr als vorher.",
+        "criteria": [
+          "Basis gewählt",
+          "Anteil berechnet",
+          "Differenz genannt"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Prospekt verspricht unberührte Natur und zeigt einen leeren Strand. Entwirf eine Reiseregel und prüfe dein eigenes Bild.",
+        "hints": [
+          "Was liegt außerhalb des Bildes?",
+          "Vergleiche eine nähere Alternative."
+        ],
+        "model": "Ich habe aus der Leere auf geringe Nutzung geschlossen. Ich prüfe Saison, Wasserbedarf und Zugang für Einheimische. Für einen Kurzurlaub wähle ich ein per Bahn erreichbares Ziel und einen lokal geführten Betrieb.",
+        "criteria": [
+          "Vorannahme benannt",
+          "Gegenquelle gewählt",
+          "Regel begründet"
+        ]
+      }
+    },
+    "diagram": [
+      "Buchung",
+      "Verteilung",
+      "Folgen"
+    ],
+    "lab": "reise"
+  },
+  {
+    "id": "reisewandel",
+    "lb": 2,
+    "title": "Tourismus zwischen Küste und Alpen",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Kurze Reisen, flexible Buchung und der Wunsch nach Aktivitäten jenseits der Hauptsaison verändern die Nachfrage. Im Werdenfelser Land gefährdet unsichere Schneelage einseitige Skiangebote. Auf Sylt können Spitzentage Wege, Dünen und den Wohnungsmarkt belasten. Prüfe diese Hypothesen mit saisonalen Daten.",
+      "Wanderangebote und Kulturprogramme können Beschäftigung verstetigen. Zusätzliche Gäste außerhalb der Saison verkürzen aber Ruhezeiten für Tiere. Beurteile Verkehr, Natur und Einkommen je Gast und für die ganze Region."
+    ],
+    "workedExample": "Ein Modellort senkt die Autofahrten je Gast von vier auf drei. Bei einem Anstieg von 100 auf 150 Gäste wachsen die Fahrten dennoch von 400 auf 450.",
+    "takeaway": "Vergleiche Belastung je Gast und Gesamtbelastung.",
+    "sourceIds": [
+      "tour",
+      "alp"
+    ],
+    "quiz": {
+      "question": "Was ist ein Ziel der Saisonverlängerung im Tourismus?",
+      "answer": "Gleichmäßigere Auslastung über das Jahr.",
+      "wrong": [
+        "Mehr Gäste nur am Spitzentag.",
+        "Kürzere Öffnungszeiten im Herbst."
+      ],
+      "explanation": "Zusätzliche Angebote können die Nebensaison stärken."
+    },
+    "transferCheck": {
+      "question": "Wann steigen trotz weniger Fahrten je Gast die gesamten Autofahrten?",
+      "answer": "Wenn die Gästezahl stark genug wächst.",
+      "wrong": [
+        "Wenn die Gästezahl gleich bleibt.",
+        "Wenn auch die Gästezahl sinkt."
+      ],
+      "explanation": "Multipliziere Intensität und Gästezahl."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Eine Destination bewerten",
+      "instruction": "Ordne jeder Aussage die passende Kategorie zu. Prüfe danach deine Entscheidung.",
+      "categories": [
+        "Nachfrage",
+        "Angebot",
+        "Indikator"
+      ],
+      "entries": [
+        {
+          "text": "Mehr Gäste buchen kurzfristig.",
+          "target": 0,
+          "feedback": "Das beschreibt das Verhalten."
+        },
+        {
+          "text": "Ein Ort richtet einen Wanderbus ein.",
+          "target": 1,
+          "feedback": "Der Ort reagiert mit Verkehr."
+        },
+        {
+          "text": "Autos am Ortsrand pro Tag.",
+          "target": 2,
+          "feedback": "Die Zählung prüft die Entlastung."
+        }
+      ],
+      "conclusion": "Vergleiche Belastung je Gast und Gesamtbelastung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wie viele Autofahrten je Gast sind bei 200 Gästen und höchstens 400 Fahrten möglich?",
+        "hints": [
+          "Teile das Budget auf.",
+          "Vergleiche mit drei Fahrten."
+        ],
+        "model": "Es bleiben im Mittel zwei Fahrten je Gast. Gegenüber drei muss eine weitere Fahrt entfallen.",
+        "criteria": [
+          "Budget genutzt",
+          "Mittelwert berechnet",
+          "Änderung genannt"
+        ]
+      },
+      "2": {
+        "prompt": "Vergleiche eine neue Skipiste und einen ganzjährigen Bahn-Bus-Pass. Übertrage eine Idee auf Sylt.",
+        "hints": [
+          "Prüfe Schneerisiko und Flächenbedarf.",
+          "Wer zahlt im Winter?"
+        ],
+        "model": "Die Piste bindet Kapital an Schnee und Fläche. Den Pass bevorzuge ich bei gesicherter Taktung und Finanzierung. Auf Sylt könnte er Strandbusse einbeziehen und Besucher auf belastbare Wege lenken.",
+        "criteria": [
+          "Risiko abgewogen",
+          "Bedingung benannt",
+          "Küstentransfer erklärt"
+        ]
+      }
+    },
+    "diagram": [
+      "Nachfrage",
+      "Anpassung",
+      "Kontrolle"
+    ]
+  },
+  {
+    "id": "standorte",
+    "lb": 2,
+    "title": "Warum Investitionen sich bündeln",
+    "tracks": [
+      "eA"
+    ],
+    "paragraphs": [
+      "In Wachstumsräumen wie dem Großraum München können Hochschulen, spezialisierte Zulieferer und ein großer Arbeitsmarkt weitere Firmen anziehen. Hohe Mieten und Verkehrsbelastung wirken entgegen. Eine internationale Standortentscheidung kann Aufträge in entfernten Regionen schaffen oder abziehen.",
+      "Die Theorie der fragmentierenden Entwicklung fragt nach Kontrolle und Ausschluss. Der Ansatz der globalen Produktionsnetzwerke untersucht zusätzlich, wie lokale Institutionen Kompetenzen mit Unternehmensbedarf verbinden. Eine Region kann durch Qualifizierung und eigene Entwicklung mehr Wertschöpfung binden."
+    ],
+    "workedExample": "Im Modell verlagert ein Konzern die Montage aus einer Zulieferregion, hält aber das Münchner Entwicklungsbüro. Bildet die Region gemeinsam mit einer Hochschule Fachkräfte für Prüftechnik aus, kann sie mehrere Kunden gewinnen. Erfolg wäre ein sinkender Umsatzanteil des Hauptkunden.",
+    "takeaway": "Vergleiche die Rolle im Netzwerk mit den Möglichkeiten, diese Rolle zu verändern.",
+    "sourceIds": [
+      "atlas",
+      "hdi"
+    ],
+    "quiz": {
+      "question": "Was ist ein Agglomerationsvorteil für Technologiefirmen?",
+      "answer": "Ein gemeinsamer Pool spezialisierter Fachkräfte.",
+      "wrong": [
+        "Ein hoher Bodenpreis.",
+        "Eine hohe Pendelzeit."
+      ],
+      "explanation": "Räumliche Nähe erleichtert die Suche nach passender Qualifikation."
+    },
+    "transferCheck": {
+      "question": "Ein Zulieferer gewinnt eigene Patente und weitere Kunden. Welche Abhängigkeit kann sinken?",
+      "answer": "Die Bindung an einen einzelnen Auftraggeber.",
+      "wrong": [
+        "Die Abhängigkeit von jeder Verkehrsinfrastruktur.",
+        "Der Bedarf an Fachpersonal."
+      ],
+      "explanation": "Eigene Kompetenzen können die Verhandlungsposition verbessern."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Standortgutachten",
+      "instruction": "Ordne jeder Aussage die passende Kategorie zu. Prüfe danach deine Entscheidung.",
+      "categories": [
+        "Anziehung",
+        "Belastung",
+        "Aufwertung"
+      ],
+      "entries": [
+        {
+          "text": "Ein Labor vermittelt Absolventinnen.",
+          "target": 0,
+          "feedback": "Dies erleichtert die Rekrutierung."
+        },
+        {
+          "text": "Beschäftigte finden kaum bezahlbare Wohnungen.",
+          "target": 1,
+          "feedback": "Wohnkosten begrenzen Wachstum."
+        },
+        {
+          "text": "Der Betrieb entwickelt eigene Prüfverfahren.",
+          "target": 2,
+          "feedback": "Er übernimmt anspruchsvollere Aufgaben."
+        }
+      ],
+      "conclusion": "Vergleiche die Rolle im Netzwerk mit den Möglichkeiten, diese Rolle zu verändern."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche im Regionalatlas zwei deutsche Regionen nach einer verfügbaren Arbeitsmarktkennzahl. Plane die Auswertung.",
+        "hints": [
+          "Halte Jahr und Einheit fest.",
+          "Was sagt die Quote nicht?"
+        ],
+        "model": "Ich vergleiche München und einen ländlichen Kreis im selben Jahr. Ich notiere Definition und Nenner und prüfe Pendeln, bevor ich Unterschiede als Standortvorteil deute.",
+        "criteria": [
+          "Räume festgelegt",
+          "Kennzahl vergleichbar",
+          "Grenze benannt"
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile Steuervergünstigungen oder ein gemeinsames Prüflabor mit beiden Ansätzen.",
+        "hints": [
+          "Wer kontrolliert Aufträge?",
+          "Was bleibt bei Abzug?"
+        ],
+        "model": "Vergünstigungen können abhängig eingebundene Montage sichern. Das Labor stärkt regionales Wissen, wenn mehrere Firmen es nutzen. Ich bevorzuge es unter dieser Bedingung und prüfe die Kundenstruktur.",
+        "criteria": [
+          "Machtposition erklärt",
+          "Zweiten Ansatz genutzt",
+          "Bedingung formuliert"
+        ]
+      }
+    },
+    "diagram": [
+      "Nähe",
+      "Spezialisierung",
+      "Verhandlungsmacht"
+    ]
+  },
+  {
+    "id": "digital",
+    "lb": 2,
+    "title": "Wenn eine App Orte sichtbar macht",
+    "tracks": [
+      "eA"
+    ],
+    "paragraphs": [
+      "Plattformen ordnen Orte nach Suchanfrage, Bewertungen und teils bezahlter Platzierung. Karten bilden damit auch Auswahlentscheidungen ab. Prüfe, wie dein eigenes Suchverhalten und die Perspektive anderer die wahrgenommene Attraktivität beeinflussen.",
+      "Mehr Sichtbarkeit kann Besuche und weitere Bewertungen erzeugen. Diese Rückkopplung konzentriert Nachfrage. Digitale Arbeit überbrückt zugleich Entfernungen für manche Berufe, setzt aber Netzanschluss und geeignete Räume voraus."
+    ],
+    "workedExample": "Ein Aussichtspunkt rückt im Modell in die ersten Suchtreffer. Die Zählung steigt am Wochenende von 80 auf 140. Gleichzeitig beginnt die Ferienzeit. Ein ähnlich gelegener Ort ohne neue Platzierung hilft, die Effekte zu trennen.",
+    "takeaway": "Digitale Sichtbarkeit verändert Erreichbarkeit in der Suche und kann reale Besucherströme verschieben.",
+    "sourceIds": [
+      "bayern",
+      "tour"
+    ],
+    "quiz": {
+      "question": "Wie kann eine positive Rückkopplung bei Ortsbewertungen entstehen?",
+      "answer": "Sichtbarkeit fördert Besuche, die neue Bewertungen erzeugen.",
+      "wrong": [
+        "Eine einmalige Werbeanzeige führt zu mehr Besuchen ohne weitere Bewertungen.",
+        "Viele Besuche führen zu Sperrungen und sinkender Nachfrage."
+      ],
+      "explanation": "Neue Beiträge können die Sichtbarkeit erneut erhöhen."
+    },
+    "transferCheck": {
+      "question": "Nach einem Rankingwechsel steigen Besuche in den Ferien. Was stärkt den Kausaltest?",
+      "answer": "Ein vergleichbarer Ort ohne Rankingwechsel.",
+      "wrong": [
+        "Ein weiteres Foto des beworbenen Ortes.",
+        "Nur die absolute Zahl der Bewertungen."
+      ],
+      "explanation": "Ein Vergleichsort macht gemeinsame Saisoneffekte sichtbar."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Eine Plattform untersuchen",
+      "instruction": "Ordne jeder Aussage die passende Kategorie zu. Prüfe danach deine Entscheidung.",
+      "categories": [
+        "Darstellung",
+        "Raumwirkung",
+        "Störfaktor"
+      ],
+      "entries": [
+        {
+          "text": "Gesponserter Treffer ganz oben.",
+          "target": 0,
+          "feedback": "Die Reihenfolge lenkt Aufmerksamkeit."
+        },
+        {
+          "text": "Am Pfad entstehen Trittschäden.",
+          "target": 1,
+          "feedback": "Besuche verändern den Ort."
+        },
+        {
+          "text": "Am selben Tag starten die Ferien.",
+          "target": 2,
+          "feedback": "Mehr Freizeit kann Besuche erklären."
+        }
+      ],
+      "conclusion": "Digitale Sichtbarkeit verändert Erreichbarkeit in der Suche und kann reale Besucherströme verschieben."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Berechne die Zunahme im Beispiel und zeichne die Rückkopplung.",
+        "hints": [
+          "Nutze 80 als Basis.",
+          "Schließe den Kreis."
+        ],
+        "model": "60 zusätzliche Besuche entsprechen 75 %. Mehr Sichtbarkeit kann über Besuche und Bewertungen die Sichtbarkeit weiter erhöhen.",
+        "criteria": [
+          "Differenz berechnet",
+          "Basis genutzt",
+          "Kreis geschlossen"
+        ]
+      },
+      "2": {
+        "prompt": "Entwirf eine faire digitale Besucherlenkung für zwei Orte mit unterschiedlich empfindlichen Wegen.",
+        "hints": [
+          "Wer hat kein Smartphone?",
+          "Beachte Belastungsgrenzen."
+        ],
+        "model": "Ich zeige Auslastung und Bahnzugang online und am Bahnhof. Auf sensible Wege leite ich auch bei freien Plätzen nicht um. Zählungen an beiden Orten zeigen Verlagerungen.",
+        "criteria": [
+          "Zugang bedacht",
+          "Schutz begründet",
+          "Wirkung geprüft"
+        ]
+      }
+    },
+    "diagram": [
+      "Rang",
+      "Besuch",
+      "Bewertung"
+    ]
+  }
+]

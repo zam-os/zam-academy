@@ -1,0 +1,298 @@
+[
+  {
+    "id": "karten",
+    "lb": 1,
+    "title": "Karten und Satellitenbilder auswerten",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Eine physische Karte zeigt zum Beispiel Relief und Gewässer. Eine thematische Karte stellt eine ausgewählte Größe dar. Prüfe bei beiden Ausschnitt, Maßstab, Aufnahmezeit und Legende. Eine Farbfläche kann eine Klasse pro Bezugsfläche darstellen. Absolute Werte lassen sich zwischen unterschiedlich großen Gebieten nur eingeschränkt vergleichen.",
+      "Ein Satellitenbild zeichnet Strahlung in bestimmten Spektralbereichen auf. In einem Falschfarbenbild können Pflanzen rot erscheinen. Vergleiche nach Möglichkeit dieselbe Jahreszeit und Bildauflösung. Schatten, Wolken und feuchte Oberflächen können ähnlich aussehen wie die gesuchte Veränderung."
+    ],
+    "workedExample": "Im BayernAtlas markierst du eine Flussaue auf der Reliefkarte und prüfst im Luftbild, ob dort Siedlungen liegen. Die Reliefkarte erklärt die tiefe Lage. Aus der Bildfarbe allein lässt sich kein zurückliegendes Hochwasser ableiten.",
+    "takeaway": "Trenne in der Materialanalyse Lagebeschreibung, Beobachtung und Erklärung.",
+    "sourceIds": [
+      "bayern",
+      "nasa"
+    ],
+    "quiz": {
+      "question": "Was prüfst du zuerst, wenn eine Fläche im Satellitenbild rot erscheint?",
+      "answer": "Die Legende und die verwendeten Spektralkanäle.",
+      "wrong": [
+        "Die Einwohnerzahl der Fläche.",
+        "Ob die Fläche im Norden liegt."
+      ],
+      "explanation": "Falschfarben übersetzen Messbereiche in sichtbare Farben."
+    },
+    "transferCheck": {
+      "question": "Zwei Bilder zeigen am Fluss verschieden große dunkle Flächen. Warum sind Aufnahmedaten wichtig?",
+      "answer": "Jahreszeit, Wasserstand und Beleuchtung könnten abweichen.",
+      "wrong": [
+        "Ein älteres Bild hat stets weniger Pixel.",
+        "Das spätere Bild zeigt sicher eine Überschwemmung."
+      ],
+      "explanation": "Die gleiche Farbe kann durch verschiedene Oberflächen und Aufnahmebedingungen entstehen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Material ordnen",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu und prüfe deine Zuordnung.",
+      "categories": [
+        "Beobachtung",
+        "Deutung",
+        "Überprüfung"
+      ],
+      "entries": [
+        {
+          "text": "Der dunkle Streifen folgt dem Fluss.",
+          "target": 0,
+          "feedback": "Das beschreibt das sichtbare Muster."
+        },
+        {
+          "text": "Die Fläche könnte überflutet sein.",
+          "target": 1,
+          "feedback": "Das ist eine mögliche Ursache."
+        },
+        {
+          "text": "Vergleiche das Bild mit einem Pegel und einer früheren Aufnahme.",
+          "target": 2,
+          "feedback": "Zusätzliche Daten machen die Deutung prüfbar."
+        }
+      ],
+      "conclusion": "Trenne in der Materialanalyse Lagebeschreibung, Beobachtung und Erklärung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Beschreibe eine dunkle Fläche neben einem Fluss und formuliere eine prüfbare Deutung.",
+        "hints": [
+          "Wo liegt sie?",
+          "Welche zweite Quelle hilft?"
+        ],
+        "model": "Die dunkle Fläche liegt im flachen Tal neben dem Fluss. Sie könnte Wasser sein. Ich vergleiche Aufnahmezeit und Pegelstand und suche nach Wolkenschatten.",
+        "criteria": [
+          "Lage beschrieben",
+          "Deutung als Vermutung formuliert",
+          "Zweite Quelle genannt"
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile die Aussage: „Die rote Fläche ist in zwei Jahren gewachsen, also wurde dort aufgeforstet.“ Das erste Bild stammt aus dem Winter, das zweite aus dem Sommer.",
+        "hints": [
+          "Vergleiche die Aufnahmezeiten.",
+          "Prüfe eine andere Ursache."
+        ],
+        "model": "Der Vergleich kann einen jahreszeitlichen Unterschied in der Vegetation abbilden. Für eine belastbare Aussage wären Bilder derselben Jahreszeit mit ähnlicher Auflösung und ein Nachweis der Nutzungsänderung nötig.",
+        "criteria": [
+          "Saisoneffekt erkannt",
+          "Bedingung für Bildvergleich formuliert",
+          "Unabhängigen Beleg vorgeschlagen"
+        ]
+      }
+    },
+    "diagram": [
+      "Karte lesen",
+      "Merkmal vergleichen",
+      "Deutung prüfen"
+    ],
+    "review": "Wiederholung aus Geographie 11: Materialien auswerten und Quellen vergleichen.",
+    "lab": "kartenebenen"
+  },
+  {
+    "id": "klimadiagramm",
+    "lb": 1,
+    "title": "Klimadiagramme und Daten vergleichen",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Ein Klimadiagramm zeigt den typischen Jahresgang von Temperatur und Niederschlag für eine Station und Bezugsperiode. Die Jahresamplitude ist der Abstand zwischen dem wärmsten und kältesten Monatsmittel. Die Niederschlagssumme addiert alle Monatswerte. Lage, Höhenlage und Entfernung zum Meer helfen bei der Deutung.",
+      "Bei einem Walter-Lieth-Diagramm stehen sich 1 °C und 2 mm auf den verknüpften Skalen gegenüber. Für den grafischen Vergleich gilt dann P < 2 · T als Trockenheitskriterium. Bei getrennter Skalierung prüfst du die Zahlen direkt. Ein Index verdichtet Daten und hängt von Auswahl und Bezugsgröße ab."
+    ],
+    "workedExample": "Eine Übungsstation hat Monatsmittel zwischen 4 °C und 24 °C. Die Jahresamplitude beträgt 20 K. Im Juli fallen bei 24 °C nur 20 mm. Nach dem Walter-Lieth-Kriterium ist dieser Monat arid, denn 20 mm liegen unter 48 mm.",
+    "takeaway": "Gleiche Jahressummen können eine sehr unterschiedliche Verteilung von Trocken- und Regenzeiten verbergen.",
+    "sourceIds": [
+      "dwd"
+    ],
+    "quiz": {
+      "question": "Welche beiden Werte brauchst du für die Jahresamplitude der Temperatur?",
+      "answer": "Das höchste und das niedrigste Monatsmittel der Temperatur.",
+      "wrong": [
+        "Die zwei niederschlagsreichsten Monatswerte.",
+        "Das Jahresmittel und den höchsten Tageswert."
+      ],
+      "explanation": "Die Amplitude beschreibt die Spanne der Monatsmittel."
+    },
+    "transferCheck": {
+      "question": "Zwei Stationen haben 600 mm Jahresniederschlag. Welche Zusatzinformation ist für die Bewässerung besonders wichtig?",
+      "answer": "Wie sich Niederschlag und Wärme über das Jahr verteilen.",
+      "wrong": [
+        "Ob beide Stationen dasselbe Jahresmittel der Temperatur haben.",
+        "Welche Station den feuchtesten Einzelmonat hat."
+      ],
+      "explanation": "Der Wasserbedarf hängt davon ab, wann Niederschlag und Wärme auftreten."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Material ordnen",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu und prüfe deine Zuordnung.",
+      "categories": [
+        "Temperatur",
+        "Niederschlag",
+        "Vergleichsgrundlage"
+      ],
+      "entries": [
+        {
+          "text": "Spanne zwischen den wärmsten und kältesten Monatsmitteln",
+          "target": 0,
+          "feedback": "Die Spanne gibt die Jahresamplitude."
+        },
+        {
+          "text": "Summe der zwölf Monatssummen",
+          "target": 1,
+          "feedback": "Sie beschreibt den Jahresniederschlag."
+        },
+        {
+          "text": "Bezugsperiode und Höhenlage",
+          "target": 2,
+          "feedback": "Beide erklären Unterschiede zwischen Stationen mit."
+        }
+      ],
+      "conclusion": "Gleiche Jahressummen können eine sehr unterschiedliche Verteilung von Trocken- und Regenzeiten verbergen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Prüfe einen Juli mit 22 °C und 18 mm und begründe, ob er nach Walter-Lieth arid ist.",
+        "hints": [
+          "Verdopple die Temperaturzahl.",
+          "Vergleiche mit dem Niederschlagswert."
+        ],
+        "model": "Die Schwelle liegt bei 44 mm. 18 mm unterschreiten sie. Der Monat ist im Diagramm arid.",
+        "criteria": [
+          "Schwelle 44 mm",
+          "18 mm verglichen",
+          "arid richtig benannt"
+        ]
+      },
+      "2": {
+        "prompt": "Skizziere für zwei Stationen mit gleicher Jahressumme je einen Niederschlagsjahresgang. Station A hat trockene Sommer, B ein Sommermaximum. Leite eine Folge für die Nutzung ab.",
+        "hints": [
+          "Nutze dieselbe Achsenskalierung.",
+          "Beziehe dich auf die Wachstumszeit."
+        ],
+        "model": "Bei A liegen die hohen Balken im Winter und die niedrigen im Sommer. Bei B liegen sie im Sommer. A braucht bei sommerlicher Anbauzeit eher Speicher oder Bewässerung. Wie viel Wasser nötig ist, hängt auch von Pflanze und Boden ab.",
+        "criteria": [
+          "Jahresgänge sinnvoll unterschieden",
+          "gleiche Skala verwendet",
+          "Nutzungsfolge begründet"
+        ]
+      }
+    },
+    "diagram": [
+      "Monatswerte",
+      "Jahresgang",
+      "Regionale Erklärung"
+    ],
+    "lab": "klimavergleich"
+  },
+  {
+    "id": "methoden",
+    "lb": 1,
+    "title": "Wirkungsgefüge, Recherche und Exkursion",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Ein Wirkungsgefüge verbindet Faktoren mit beschrifteten Pfeilen. Ein Plus zeigt eine gleichgerichtete Beziehung, ein Minus eine gegenläufige. Kennzeichne den Geltungsbereich einer Beziehung und prüfe, ob eine dritte Größe das Muster beeinflusst. Zwei sich gemeinsam ändernde Größen belegen für sich noch keine Ursache.",
+      "Entwickle aus der Fragestellung eine überprüfbare Erwartung. Vergleiche Karte, Messreihe und Fachquelle nach Fragestellung, Aktualität und Maßstab. Plane für eine Exkursion vorab eine Route, vergleichbare Messorte und ein Protokoll. Im Gelände dokumentierst du Zeitpunkt, Standort und Bedingungen."
+    ],
+    "workedExample": "Für die Frage nach Hitze in der Stadt vergleichst du einen schattigen Park mit einem versiegelten Platz. Miss möglichst gleichzeitig mit derselben Methode. Zeige die Unterschiede zusammen mit einer Karte und beschrifte mögliche Einflussfaktoren wie Wind und Verschattung.",
+    "takeaway": "Ein gutes Modell zeigt seine Annahmen und lässt sich an unabhängigen Beobachtungen prüfen.",
+    "sourceIds": [
+      "bayern",
+      "dwd"
+    ],
+    "quiz": {
+      "question": "Welchen Vorteil haben zeitgleiche Temperaturmessungen auf zwei Standorten?",
+      "answer": "Die Erwärmung im Tagesverlauf verzerrt den Ortsvergleich weniger.",
+      "wrong": [
+        "Der Einfluss der Bebauung ist damit vollständig isoliert.",
+        "Alle Standorte haben danach dieselbe Temperatur."
+      ],
+      "explanation": "Die Uhrzeit ist ein möglicher Störfaktor."
+    },
+    "transferCheck": {
+      "question": "Ein Park ist kühler als ein Platz. Welcher nächste Schritt verbessert deine Erklärung?",
+      "answer": "Wiederholung an weiteren Standorten und Prüfung von Schatten und Wind.",
+      "wrong": [
+        "Messung an einem zweiten Tag mit neuem Gerät und ohne Angaben zu Schatten und Wind.",
+        "Nur noch den kältesten Messwert verwenden."
+      ],
+      "explanation": "Weitere Daten helfen, konkurrierende Erklärungen zu prüfen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Material ordnen",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu und prüfe deine Zuordnung.",
+      "categories": [
+        "Hypothese",
+        "Messplan",
+        "Darstellung"
+      ],
+      "entries": [
+        {
+          "text": "An beschatteten Standorten ist es mittags im Mittel kühler.",
+          "target": 0,
+          "feedback": "Das ist eine überprüfbare Erwartung."
+        },
+        {
+          "text": "An drei Standortpaaren um dieselbe Uhrzeit messen.",
+          "target": 1,
+          "feedback": "Der Plan sorgt für vergleichbare Beobachtungen."
+        },
+        {
+          "text": "Karte und Temperaturdiagramm mit Datum präsentieren.",
+          "target": 2,
+          "feedback": "Beide zeigen verschiedene Seiten des Befunds."
+        }
+      ],
+      "conclusion": "Ein gutes Modell zeigt seine Annahmen und lässt sich an unabhängigen Beobachtungen prüfen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Plane einen Ortsvergleich zur Frage, ob Verschattung die gemessene Temperatur beeinflusst.",
+        "hints": [
+          "Wähle Standortpaare.",
+          "Welche Bedingungen sollen gleich sein?"
+        ],
+        "model": "Ich vergleiche beschattete und sonnige Plätze mit ähnlichem Belag und messe gleichzeitig in gleicher Höhe. Ich schreibe Datum, Wind und Standort auf.",
+        "criteria": [
+          "Vergleich geplant",
+          "Messbedingungen kontrolliert",
+          "Protokoll vorgesehen"
+        ]
+      },
+      "2": {
+        "prompt": "Erstelle eine Skizze zum Zusammenhang zwischen Versiegelung und sommerlicher Hitze. Nenne eine alternative Erklärung und eine Möglichkeit, sie zu prüfen.",
+        "hints": [
+          "Beschrifte Wirkungsrichtungen.",
+          "Überlege, wie Schatten variiert."
+        ],
+        "model": "Mehr Versiegelung kann die Versickerung und das pflanzenverfügbare Wasser senken. Geringere Verdunstung kann die Erwärmung erhöhen. Geringere Verschattung könnte den Unterschied ebenfalls erklären. Ich vergleiche deshalb ähnlich exponierte Flächen.",
+        "criteria": [
+          "Kette beschriftet",
+          "Alternative benannt",
+          "Prüfung beschrieben"
+        ]
+      }
+    },
+    "diagram": [
+      "Frage",
+      "Belege",
+      "Urteil"
+    ]
+  }
+]

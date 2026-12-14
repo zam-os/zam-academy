@@ -1,0 +1,241 @@
+{
+  "stages": [
+    {
+      "lb": 1,
+      "code": {
+        "gA": "—",
+        "eA": "LB 1"
+      },
+      "hours": {
+        "gA": "nur eA",
+        "eA": "ca. 12 Std."
+      },
+      "title": "Soziologische Theorien als Erklärungsansätze für die moderne Gesellschaft nachvollziehen und für die eigene Lebenswelt reflektieren",
+      "shortTitle": "Soziologie",
+      "icon": "<svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"10\" cy=\"10\" r=\"7\"/><path d=\"m15 15 6 6M6 10h8M10 6v8\"/></svg>"
+    },
+    {
+      "lb": 2,
+      "code": {
+        "gA": "LB 1",
+        "eA": "LB 2"
+      },
+      "hours": {
+        "gA": "ca. 12 Std.",
+        "eA": "ca. 20 Std."
+      },
+      "title": "Modernisierungsprozesse und ihre Auswirkungen auf das Zusammenleben in Deutschland reflektieren",
+      "shortTitle": "Zusammenleben",
+      "icon": "<svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M2 12 12 3l10 9M5 10v11h14V10M10 21v-7h4v7\"/></svg>"
+    },
+    {
+      "lb": 3,
+      "code": {
+        "gA": "LB 2",
+        "eA": "LB 3"
+      },
+      "hours": {
+        "gA": "ca. 6 Std.",
+        "eA": "ca. 6 Std."
+      },
+      "title": "Formen sowie Auswirkungen sozialer Ungleichheit und sozialer Mobilität reflektieren",
+      "shortTitle": "Ungleichheit",
+      "icon": "<svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 21V3m0 18h18M7 17v-3m5 3V9m5 8V5\"/></svg>"
+    },
+    {
+      "lb": 4,
+      "code": {
+        "gA": "LB 3",
+        "eA": "LB 4"
+      },
+      "hours": {
+        "gA": "ca. 6 Std.",
+        "eA": "ca. 10 Std."
+      },
+      "title": "Die Bedeutung des Sozialstaats vor dem Hintergrund aktueller Herausforderungen erkennen",
+      "shortTitle": "Sozialstaat",
+      "icon": "<svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 21C-8 9 6-1 12 7c6-8 20 2 0 14Z\"/></svg>"
+    },
+    {
+      "lb": 5,
+      "code": {
+        "gA": "LB 4",
+        "eA": "LB 5"
+      },
+      "hours": {
+        "gA": "ca. 18 Std.",
+        "eA": "ca. 36 Std."
+      },
+      "title": "Internationale Konfliktbearbeitung vor dem Hintergrund des Völkerrechts reflektieren",
+      "shortTitle": "Völkerrecht",
+      "icon": "<svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><ellipse cx=\"12\" cy=\"12\" rx=\"4\" ry=\"10\"/><path d=\"M2 12h20\"/></svg>"
+    }
+  ],
+  "sources": [
+    {
+      "id": "lehrplan-ga",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/pug/grundlegend",
+      "label": "LehrplanPLUS · PuG 13 gA"
+    },
+    {
+      "id": "lehrplan-ea",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/pug/erhoeht",
+      "label": "LehrplanPLUS · PuG 13 eA"
+    },
+    {
+      "id": "profil",
+      "url": "https://www.lehrplanplus.bayern.de/fachprofil/gymnasium/pug",
+      "label": "LehrplanPLUS - Gymnasium - Politik und Gesellschaft - Fachprofile"
+    },
+    {
+      "id": "natur",
+      "url": "https://de.wikipedia.org/wiki/Dialektik_der_Aufkl%C3%A4rung",
+      "label": "Dialektik der Aufklärung – Wikipedia"
+    },
+    {
+      "id": "weber",
+      "url": "https://de.wikipedia.org/wiki/Max_Weber",
+      "label": "Max Weber – Wikipedia"
+    },
+    {
+      "id": "fam",
+      "url": "https://de.wikipedia.org/wiki/Familie",
+      "label": "Familie – Wikipedia"
+    },
+    {
+      "id": "beck",
+      "url": "https://de.wikipedia.org/wiki/Individualisierung",
+      "label": "Individualisierung – Wikipedia"
+    },
+    {
+      "id": "gleich",
+      "url": "https://www.gesetze-im-internet.de/gg/art_3.html",
+      "label": "Art 3 GG - Einzelnorm"
+    },
+    {
+      "id": "gg",
+      "url": "https://www.gesetze-im-internet.de/gg/art_20.html",
+      "label": "Art 20 GG - Einzelnorm"
+    },
+    {
+      "id": "pay",
+      "url": "https://www.destatis.de/DE/Themen/Arbeit/Verdienste/Verdienste-GenderPayGap/_inhalt.html",
+      "label": "Gender Pay Gap - Statistisches Bundesamt"
+    },
+    {
+      "id": "diff",
+      "url": "https://de.wikipedia.org/wiki/Soziale_Differenzierung",
+      "label": "Soziale Differenzierung – Wikipedia"
+    },
+    {
+      "id": "tarif",
+      "url": "https://www.gesetze-im-internet.de/gg/art_9.html",
+      "label": "Art 9 GG - Einzelnorm"
+    },
+    {
+      "id": "mod",
+      "url": "https://de.wikipedia.org/wiki/Modernisierung_(Soziologie)",
+      "label": "Modernisierung (Soziologie) – Wikipedia"
+    },
+    {
+      "id": "ki",
+      "url": "https://www.gesetze-im-internet.de/betrvg/__80.html",
+      "label": "§ 80 BetrVG - Einzelnorm"
+    },
+    {
+      "id": "sozial",
+      "url": "https://de.wikipedia.org/wiki/Sozialstaat",
+      "label": "Sozialstaat – Wikipedia"
+    },
+    {
+      "id": "mobil",
+      "url": "https://de.wikipedia.org/wiki/Soziale_Mobilit%C3%A4t",
+      "label": "Soziale Mobilität – Wikipedia"
+    },
+    {
+      "id": "nato",
+      "url": "https://www.nato.int/en/what-we-do/operations-and-missions/natos-role-in-kosovo",
+      "label": "NATO's role in Kosovo | NATO Topic"
+    },
+    {
+      "id": "milieu",
+      "url": "https://www.sinus-institut.de/sinus-milieus/sinus-milieus-deutschland",
+      "label": "Sinus-Milieus Deutschland | SINUS-Institut"
+    },
+    {
+      "id": "kinder",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2023/kw38-de-kinderzukunftsprogramm-966482",
+      "label": "Vorschlag für ein Kinderzukunftsprogramm beraten - Deutscher Bundestag"
+    },
+    {
+      "id": "werte",
+      "url": "https://www.worldvaluessurvey.org/WVSContents.jsp",
+      "label": "WVS Database"
+    },
+    {
+      "id": "ungleich",
+      "url": "https://de.wikipedia.org/wiki/Soziale_Ungleichheit",
+      "label": "Soziale Ungleichheit – Wikipedia"
+    },
+    {
+      "id": "un",
+      "url": "https://www.un.org/en/about-us/un-charter/full-text",
+      "label": "United Nations Charter (full text) | United Nations"
+    },
+    {
+      "id": "rechte",
+      "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights",
+      "label": "Universal Declaration of Human Rights | United Nations"
+    },
+    {
+      "id": "icc",
+      "url": "https://www.icc-cpi.int/about/how-the-court-works",
+      "label": "How the Court works"
+    },
+    {
+      "id": "privat",
+      "url": "https://www.montreuxdocument.org/",
+      "label": "Montreux Document Forum"
+    },
+    {
+      "id": "debatte",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2021/kw04-de-elterngeld-818724",
+      "label": "Elterngeld bei Frühgeburten wird gestaffelt verlängert - Deutscher Bundestag"
+    },
+    {
+      "id": "straf",
+      "url": "https://de.wikipedia.org/wiki/Internationaler_Strafgerichtshof",
+      "label": "Internationaler Strafgerichtshof – Wikipedia"
+    },
+    {
+      "id": "kosovo",
+      "url": "https://de.wikipedia.org/wiki/KFOR",
+      "label": "KFOR – Wikipedia"
+    },
+    {
+      "id": "arbeit",
+      "url": "https://de.wikipedia.org/wiki/Arbeit_4.0",
+      "label": "Arbeit 4.0 – Wikipedia"
+    },
+    {
+      "id": "yambio",
+      "url": "https://www.unicef.org/press-releases/hundreds-children-released-armed-groups-south-sudan-unicef",
+      "label": "Hundreds of children released from armed groups in South Sudan - UNICEF"
+    },
+    {
+      "id": "damm",
+      "url": "https://de.wikipedia.org/wiki/Grand-Ethiopian-Renaissance-Talsperre",
+      "label": "Grand-Ethiopian-Renaissance-Talsperre – Wikipedia"
+    },
+    {
+      "id": "paris",
+      "url": "https://de.wikipedia.org/wiki/%C3%9Cbereinkommen_von_Paris",
+      "label": "Übereinkommen von Paris – Wikipedia"
+    },
+    {
+      "id": "genf",
+      "url": "https://www.icrc.org/en/law-and-policy/geneva-conventions-and-their-commentaries",
+      "label": "The Geneva Conventions and their Commentaries | ICRC"
+    }
+  ]
+}

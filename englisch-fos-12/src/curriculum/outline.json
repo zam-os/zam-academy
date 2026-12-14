@@ -1,0 +1,119 @@
+{
+	"checked": "2026-12-10",
+	"stages": [
+		{
+			"id": "skills",
+			"title": "Listen, read, speak, write, mediate",
+			"subtitle": "Kommunikative Fertigkeiten: Hören, Lesen, Sprechen, Schreiben und Sprachmittlung",
+			"icon": "⋯",
+			"hue": 208
+		},
+		{
+			"id": "language",
+			"title": "Words, grammar and voice",
+			"subtitle": "Sprachliche Mittel: Wortschatz, Grammatik, Aussprache und Intonation",
+			"icon": "⋯",
+			"hue": 268
+		},
+		{
+			"id": "intercultural",
+			"title": "Meet other cultures",
+			"subtitle": "Interkulturelle Kompetenzen: Offenheit, Vergleich und Begegnung",
+			"icon": "⋯",
+			"hue": 18
+		},
+		{
+			"id": "texts-media",
+			"title": "Read, watch and argue",
+			"subtitle": "Text- und Medienkompetenzen: Erschließen, Arbeitsgrundlage, Argumentation und Recherche",
+			"icon": "⋯",
+			"hue": 335
+		},
+		{
+			"id": "methods",
+			"title": "Learn and research on your own",
+			"subtitle": "Methodische Kompetenzen: Strategien, Wortschatzerwerb, Selbstorganisation, Quellen und Präsentation",
+			"icon": "⋯",
+			"hue": 186
+		},
+		{
+			"id": "topics",
+			"title": "Society, media and the world of work",
+			"subtitle": "Themengebiete: Gesellschaft und Medien, Pluralismus, abweichendes Verhalten, Wirtschaft und Arbeitswelt, aktuelle Ereignisse",
+			"icon": "⋯",
+			"hue": 46
+		}
+	],
+	"sources": [
+		{
+			"id": "lehrplan",
+			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/12/englisch",
+			"label": "LehrplanPLUS - Fachoberschule - 12 - Englisch - Fachlehrpläne"
+		},
+		{
+			"id": "cambridge",
+			"url": "https://dictionary.cambridge.org/",
+			"label": "Cambridge Dictionary | English Dictionary, Translations & Thesaurus"
+		},
+		{
+			"id": "bbc-news",
+			"url": "https://www.bbc.com/news",
+			"label": "BBC News - Breaking news, video and the latest top stories from the U.S. and around the world"
+		},
+		{
+			"id": "who-activity",
+			"url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+			"label": "Physical activity"
+		},
+		{
+			"id": "eures",
+			"url": "https://eures.europa.eu/en",
+			"label": "EURES"
+		},
+		{
+			"id": "un-tourism",
+			"url": "https://www.unwto.org/",
+			"label": "UN Tourism | Bringing the world closer"
+		},
+		{
+			"id": "un-climate",
+			"url": "https://www.un.org/en/climatechange",
+			"label": "ClimateChange | United Nations"
+		},
+		{
+			"id": "un-sdgs",
+			"url": "https://www.un.org/sustainabledevelopment/sustainable-development-goals/",
+			"label": "Take Action for the Sustainable Development Goals - United Nations Sustainable Development"
+		},
+		{
+			"id": "eea",
+			"url": "https://www.eea.europa.eu/en",
+			"label": "European Environment Agency (EEA)"
+		},
+		{
+			"id": "fullfact",
+			"url": "https://fullfact.org/",
+			"label": "Full Fact"
+		},
+		{
+			"id": "gov-uk",
+			"url": "https://www.gov.uk/",
+			"label": "Welcome to GOV.UK"
+		},
+		{
+			"id": "usa-gov",
+			"url": "https://www.usa.gov/",
+			"label": "Making government services easier to find | USAGov"
+		},
+		{
+			"id": "australia-gov",
+			"url": "https://www.australia.gov.au/",
+			"label": "Find government payments and services | myGov"
+		},
+		{
+			"id": "umweltbundesamt",
+			"url": "https://www.umweltbundesamt.de/",
+			"label": "Startseite | Umweltbundesamt"
+		}
+	]
+}

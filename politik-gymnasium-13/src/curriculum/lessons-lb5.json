@@ -1,0 +1,1414 @@
+[
+  {
+    "id": "pg13-konflikt",
+    "lb": 5,
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "lehrplan": "PuG13 LB 4 (gA) · LB 5 (eA)",
+    "title": "Wann wird ein Interessengegensatz zum Konflikt?",
+    "period": "Völkerrecht · Konfliktanalyse",
+    "intro": "Ein Fluss durchquert drei Staaten. Wer darf über seine Nutzung entscheiden?",
+    "paragraphs": [
+      "Ein internationaler Konflikt entsteht, wenn Beteiligte unvereinbare Ansprüche wahrnehmen und entsprechend handeln. Analysiere Gegenstand, Akteure, Interessen, Mittel und Verlauf. Eine Position ist die erklärte Forderung. Dahinter können mehrere Interessen stehen, die neue Kompromisse ermöglichen.",
+      "Ein Oberlieger möchte Strom gewinnen, ein Unterlieger braucht planbare Bewässerung. Hinter dem Streit über eine feste Wassermenge stehen Energiesicherheit und Ernährung. Ein Abkommen könnte Informationspflichten schaffen. Ohne verlässliche Daten und Bereitschaft zur Umsetzung bleibt seine Wirkung begrenzt.",
+      "Eine neutrale Moderation kann helfen, zunächst gemeinsame Daten zu sammeln. Dadurch kann sich ein vermeintlicher Verteilungsstreit teilweise als Streit über Zahlen erweisen."
+    ],
+    "takeaway": "Wer Forderungen auf dahinterliegende Interessen zurückführt, findet eher gemeinsame Ziele und kann konkrete Verfahrensregeln vorschlagen.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea",
+      "un",
+      "damm"
+    ],
+    "grundwissen": [
+      "Konfliktanalyse",
+      "Position",
+      "Interesse",
+      "Verfahren"
+    ],
+    "figures": [
+      "pg13-konflikt"
+    ],
+    "diagram": [
+      {
+        "head": "Position",
+        "body": "Was wird gefordert?",
+        "detail": "Was verlangt die beteiligte Seite ausdrücklich?"
+      },
+      {
+        "head": "Interesse",
+        "body": "Wozu dient es?",
+        "detail": "Welches Bedürfnis steckt hinter der Forderung?"
+      },
+      {
+        "head": "Verfahren",
+        "body": "Wie wird verhandelt?",
+        "detail": "Auf welchem Weg sollen die Beteiligten zu einer Einigung kommen?"
+      }
+    ],
+    "quiz": {
+      "question": "Warum trennt Konfliktanalyse Position und Interesse?",
+      "answer": "Verschiedene Lösungen können dasselbe Bedürfnis erfüllen.",
+      "wrong": [
+        "Nur die öffentliche Forderung ist ein Interesse.",
+        "Interessen sind immer rechtlich bindend."
+      ],
+      "explanation": "Hinter gegensätzlichen Forderungen können vereinbare Ziele liegen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Konfliktanalyse im Fall",
+      "instruction": "Wähle zu jedem Beispiel den treffendsten Begriff.",
+      "categories": [
+        "Position",
+        "Interesse",
+        "Verfahren"
+      ],
+      "entries": [
+        {
+          "text": "Der Unterlieger verlangt eine feste Mindestmenge.",
+          "target": 0,
+          "feedback": "Das ist eine konkrete Forderung."
+        },
+        {
+          "text": "Ernten sollen auch in Trockenjahren gesichert sein.",
+          "target": 1,
+          "feedback": "Das Motiv erklärt die Forderung."
+        },
+        {
+          "text": "Eine Kommission prüft regelmäßig Pegeldaten.",
+          "target": 2,
+          "feedback": "Ein geregelter Austausch kann Vertrauen schaffen."
+        }
+      ],
+      "conclusion": "Wer Forderungen auf dahinterliegende Interessen zurückführt, findet eher gemeinsame Ziele und kann konkrete Verfahrensregeln vorschlagen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wie kann ein Vertrag bei einem Nutzungskonflikt helfen und wo liegt die Grenze?",
+        "hints": [
+          "Was lässt sich vorab vereinbaren?",
+          "Was passiert bei einem Verstoß?"
+        ],
+        "model": "Ein Vertrag kann Verfahren und gegenseitige Pflichten festlegen. Fehlen Kooperation und wirksame Streitbeilegung, bleibt die Durchsetzung schwierig.",
+        "criteria": [
+          "Pflicht oder Verfahren genannt",
+          "Nutzen für beide Seiten erläutert",
+          "Durchsetzungsgrenze benannt"
+        ]
+      },
+      "2": {
+        "prompt": "Entwickle einen Kompromiss für zwei Staaten, die sich über Fischfang streiten.",
+        "hints": [
+          "Welche Rolle spielt „Konfliktanalyse“ in diesem Fall?",
+          "Welcher Einwand oder welche Grenze könnte dein Ergebnis verändern?"
+        ],
+        "model": "Gemeinsame Bestandsdaten könnten Fangmengen begründen. Kleine Küstenorte brauchen Einkommen, beide Seiten langfristig gesunde Bestände. Ich würde regelmäßige Überprüfung und eine Schlichtungsstelle vereinbaren.",
+        "criteria": [
+          "Auf die konkrete Aufgabenstellung eingegangen",
+          "Wissen zu „Konfliktanalyse“ auf den Fall übertragen",
+          "Ergebnis mit einem Beleg, einer Grenze oder einem Einwand begründet"
+        ]
+      }
+    },
+    "review": "Aus PuG 12 kennst du den Unterschied zwischen einem Ende der Gewalt und dem Abbau ihrer Ursachen. Welche Interessen müsste eine dauerhafte Lösung berücksichtigen?"
+  },
+  {
+    "id": "pg13-nil",
+    "lb": 5,
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "lehrplan": "PuG13 LB 4 (gA) · LB 5 (eA)",
+    "title": "Konfliktkarte zum Blauen Nil",
+    "period": "Völkerrecht · Machtressource",
+    "intro": "Wie verändert ein Staudamm das Verhältnis zwischen Nachbarn?",
+    "paragraphs": [
+      "Der Grand Ethiopian Renaissance Dam am Blauen Nil verbindet wirtschaftliche, ökologische und geopolitische Fragen. Äthiopien strebt Stromerzeugung an. Ägypten misst der Wasserversorgung besonderes Gewicht bei. Sudan kann von gleichmäßigeren Abflüssen profitieren und braucht verlässliche Absprachen zum Betrieb.",
+      "Zeichne den Fluss von Äthiopien über Sudan nach Ägypten. Ergänze Pfeile für Wasser, Informationsbedarf und Vermittlung durch die Afrikanische Union. Die Lage am Oberlauf verleiht Einfluss auf den Abflusszeitpunkt. Diplomatische Bündnisse schaffen andere Machtressourcen. Aktualisiere die Karte mit datierten Quellen zweier Seiten.",
+      "Markiere Unsicherheit mit gestrichelten Linien. Eine angekündigte Allianz, ein unterzeichnetes Abkommen und ein bereits praktizierter Datenaustausch haben unterschiedliche Aussagekraft."
+    ],
+    "takeaway": "Eine Konfliktkarte braucht eine Legende, einen Stichtag und unterschiedliche Zeichen für räumliche Beziehungen, Interessen und Einflussmöglichkeiten.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea",
+      "damm"
+    ],
+    "grundwissen": [
+      "Machtressource",
+      "Wirtschaft",
+      "Ökologie",
+      "Geopolitik"
+    ],
+    "figures": [
+      "pg13-nil"
+    ],
+    "diagram": [
+      {
+        "head": "Wirtschaft",
+        "body": "Erträge und Kosten",
+        "detail": "Wie beeinflusst die Nutzung Einkommen und Versorgung?"
+      },
+      {
+        "head": "Ökologie",
+        "body": "Folgen für Natur",
+        "detail": "Welche Folgen ergeben sich für Gewässer und Ufer?"
+      },
+      {
+        "head": "Geopolitik",
+        "body": "Einfluss im Raum",
+        "detail": "Wie verändert die Lage am Fluss die Verhandlungsmacht?"
+      }
+    ],
+    "quiz": {
+      "question": "Was zeigt die Lage eines Staudamms am Oberlauf über Macht?",
+      "answer": "Der Betreiber kann den Zeitpunkt des Abflusses beeinflussen.",
+      "wrong": [
+        "Der Betreiber erhält alleinige Rechtshoheit über den gesamten Fluss.",
+        "Unterlieger verlieren jeden diplomatischen Einfluss."
+      ],
+      "explanation": "Geografischer Einfluss begründet keine umfassende rechtliche oder politische Kontrolle."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Machtressource im Fall",
+      "instruction": "Wähle zu jedem Beispiel den treffendsten Begriff.",
+      "categories": [
+        "Wirtschaft",
+        "Ökologie",
+        "Geopolitik"
+      ],
+      "entries": [
+        {
+          "text": "Veränderte Sedimentfrachten beeinflussen Flusslandschaften.",
+          "target": 1,
+          "feedback": "Es geht um Veränderungen im Ökosystem."
+        },
+        {
+          "text": "Anrainer suchen Unterstützung in regionalen Bündnissen.",
+          "target": 2,
+          "feedback": "Partnerschaften beeinflussen die Verhandlungsposition."
+        },
+        {
+          "text": "Stromexporte sollen Einnahmen schaffen.",
+          "target": 0,
+          "feedback": "Das Ziel betrifft wirtschaftliche Nutzung."
+        }
+      ],
+      "conclusion": "Eine Konfliktkarte braucht eine Legende, einen Stichtag und unterschiedliche Zeichen für räumliche Beziehungen, Interessen und Einflussmöglichkeiten."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Warum kann Sudan im Nilkonflikt zugleich Chancen und Risiken sehen?",
+        "hints": [
+          "Was bringen gleichmäßigere Abflüsse?",
+          "Welche Informationen braucht das Land?"
+        ],
+        "model": "Gleichmäßigere Abflüsse können Planung erleichtern. Ohne abgestimmte Informationen über den Betrieb entstehen jedoch Unsicherheiten für eigene Anlagen und Landwirtschaft.",
+        "criteria": [
+          "Lage am Fluss berücksichtigt",
+          "Nutzen für die Planung erklärt",
+          "Risiko ohne Abstimmung benannt"
+        ]
+      },
+      "2": {
+        "prompt": "Ergänze deine Konfliktkarte um eine aktuelle Forderung und bewerte die Aussagekraft deiner Quelle.",
+        "hints": [
+          "Welche Rolle spielt „Machtressource“ in diesem Fall?",
+          "Welcher Einwand oder welche Grenze könnte dein Ergebnis verändern?"
+        ],
+        "model": "Eine Regierungserklärung belegt die eigene Position gut. Für tatsächliche Umweltfolgen brauche ich zusätzlich unabhängige Messdaten. Ich würde die Forderung als Sprechblase und den belegten Wasserverlauf als eigene Linie einzeichnen.",
+        "criteria": [
+          "Auf die konkrete Aufgabenstellung eingegangen",
+          "Wissen zu „Machtressource“ auf den Fall übertragen",
+          "Ergebnis mit einem Beleg, einer Grenze oder einem Einwand begründet"
+        ]
+      }
+    },
+    "kriterien": {
+      "title": "Konfliktkarte",
+      "steps": [
+        "Zeichne die Beteiligten ein.",
+        "Ordne Ziele und Machtmittel zu.",
+        "Beschrifte gerichtete Beziehungen.",
+        "Ergänze Legende, Datum und Belege."
+      ]
+    },
+    "lab": "nil"
+  },
+  {
+    "id": "pg13-akteure",
+    "lb": 5,
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "lehrplan": "PuG13 LB 4 (gA) · LB 5 (eA)",
+    "title": "Wer handelt jenseits der Grenzen?",
+    "period": "Völkerrecht · Transnationalität",
+    "intro": "Ein Staat, eine Hilfsorganisation und eine Firma beraten über Wasser. Wer darf entscheiden?",
+    "paragraphs": [
+      "Staaten verfügen in ihrem Gebiet über Hoheitsgewalt. Zwischenstaatliche Organisationen wie die Vereinten Nationen entstehen durch Staaten und erfüllen übertragene Aufgaben. Supranationale Institutionen können in bestimmten übertragenen Bereichen verbindlich über Mitgliedstaaten hinweg entscheiden, etwa in der EU.",
+      "Transnationale Akteure arbeiten über Grenzen hinweg. Eine NGO wie Amnesty International mobilisiert Öffentlichkeit für Menschenrechte. Ein Unternehmen beeinflusst durch Investitionen, Arbeitsplätze oder Lieferverträge. Expertise kann beiden Zugang zu Verhandlungen verschaffen, verleiht ihnen aber kein staatliches Stimmrecht.",
+      "Achte bei der Bewertung auf Rechenschaft. Eine Regierung muss sich etwa einem Parlament stellen, eine Organisation ihren Mitgliedern und eine Firma ihren Eigentümern."
+    ],
+    "takeaway": "Vergleiche die rechtliche Entscheidungsbefugnis mit dem tatsächlichen Einfluss. Beides kann in internationalen Verhandlungen weit auseinanderliegen.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea",
+      "un"
+    ],
+    "grundwissen": [
+      "Transnationalität",
+      "IGO",
+      "NGO",
+      "Unternehmen"
+    ],
+    "figures": [
+      "pg13-akteure"
+    ],
+    "diagram": [
+      {
+        "head": "IGO",
+        "body": "Mandat der Staaten",
+        "detail": "Welche Aufgaben haben Staaten gemeinsam übertragen?"
+      },
+      {
+        "head": "NGO",
+        "body": "Zivilgesellschaft",
+        "detail": "Wer mobilisiert Unterstützung für ein gesellschaftliches Anliegen?"
+      },
+      {
+        "head": "Unternehmen",
+        "body": "Markt und Kapital",
+        "detail": "Welche Rolle spielen Investitionen und wirtschaftliche Anreize?"
+      }
+    ],
+    "quiz": {
+      "question": "Was unterscheidet eine IGO von einer NGO?",
+      "answer": "Eine IGO wird von Staaten auf zwischenstaatlicher Grundlage geschaffen.",
+      "wrong": [
+        "Nur NGOs können grenzüberschreitend arbeiten.",
+        "Jede IGO darf unmittelbar nationale Gesetze ändern."
+      ],
+      "explanation": "Die Gründungsbasis zählt. Supranationale Befugnisse bedürfen einer besonderen Übertragung."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Transnationalität im Fall",
+      "instruction": "Wähle zu jedem Beispiel den treffendsten Begriff.",
+      "categories": [
+        "IGO",
+        "NGO",
+        "Unternehmen"
+      ],
+      "entries": [
+        {
+          "text": "Ein unabhängiger gemeinnütziger Verband dokumentiert Menschenrechtsverletzungen.",
+          "target": 1,
+          "feedback": "Sein Einfluss beruht auf Recherche und öffentlicher Glaubwürdigkeit."
+        },
+        {
+          "text": "Die Weltgesundheitsorganisation koordiniert internationale Gesundheitsarbeit.",
+          "target": 0,
+          "feedback": "Ihre Grundlage ist eine zwischenstaatliche Vereinbarung."
+        },
+        {
+          "text": "Ein Konzern macht eine Investition von Vertragsbedingungen abhängig.",
+          "target": 2,
+          "feedback": "Investitionsentscheidungen schaffen Verhandlungsmacht."
+        }
+      ],
+      "conclusion": "Vergleiche die rechtliche Entscheidungsbefugnis mit dem tatsächlichen Einfluss. Beides kann in internationalen Verhandlungen weit auseinanderliegen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wie unterscheiden sich die Einflussmittel einer NGO und eines Unternehmens?",
+        "hints": [
+          "Welche Rolle spielt Glaubwürdigkeit?",
+          "Wie wirkt die Entscheidung über einen Standort?"
+        ],
+        "model": "Eine NGO kann durch dokumentierte Missstände öffentliche Aufmerksamkeit erzeugen. Eine Firma kann über Investitionsentscheidungen Druck ausüben. Beide können Fachwissen anbieten.",
+        "criteria": [
+          "Öffentlichen Druck erläutert",
+          "Wirtschaftliche Macht erklärt",
+          "Gemeinsames oder unterschiedliches Mittel verglichen"
+        ]
+      },
+      "2": {
+        "prompt": "Soll ein Wasserkonzern bei internationalen Verhandlungen mitentscheiden dürfen?",
+        "hints": [
+          "Welche Rolle spielt „Transnationalität“ in diesem Fall?",
+          "Welcher Einwand oder welche Grenze könnte dein Ergebnis verändern?"
+        ],
+        "model": "Sein Wissen über Kosten ist wertvoll. Da er von Aufträgen profitieren könnte, würde ich ihn transparent anhören und die Entscheidung bei den legitimierten Organen belassen.",
+        "criteria": [
+          "Auf die konkrete Aufgabenstellung eingegangen",
+          "Wissen zu „Transnationalität“ auf den Fall übertragen",
+          "Ergebnis mit einem Beleg, einer Grenze oder einem Einwand begründet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg13-governance",
+    "lb": 5,
+    "tracks": [
+      "eA"
+    ],
+    "lehrplan": "PuG13 LB 5 (eA)",
+    "title": "Global Governance am Beispiel Klima",
+    "period": "Völkerrecht · Global Governance",
+    "intro": "Wer koordiniert Klimapolitik ohne Weltregierung?",
+    "paragraphs": [
+      "Global Governance meint das Zusammenspiel von Staaten, internationalen Organisationen, Unternehmen und Zivilgesellschaft bei grenzüberschreitenden Problemen. Es verbindet Verträge, Berichterstattung und freiwillige Initiativen. Interessenunterschiede bleiben bestehen, etwa bei der Verteilung der Kosten.",
+      "Im Pariser Übereinkommen vereinbaren Staaten gemeinsame Temperaturziele und legen national bestimmte Beiträge vor. Regelmäßige Bestandsaufnahmen machen kollektive Lücken sichtbar. Städte können Verkehr umstellen und NGOs Zusagen prüfen. Das Verfahren allein garantiert keine ausreichende Emissionsminderung.",
+      "Eine gemeinsame Regel wirkt anders, wenn ein Land für die Umsetzung erst finanzielle Unterstützung benötigt. Kostenverteilung gehört deshalb zum Kern der Verhandlung."
+    ],
+    "takeaway": "Globale Zusammenarbeit verbindet gemeinsame Ziele mit verteilter Umsetzung. Prüfe, wer die Kosten trägt und wer Fortschritte öffentlich überprüft.",
+    "sourceIds": [
+      "lehrplan-ea",
+      "paris",
+      "profil"
+    ],
+    "grundwissen": [
+      "Global Governance",
+      "Globaler Rahmen",
+      "Nationaler Beitrag",
+      "Öffentliche Prüfung"
+    ],
+    "figures": [
+      "pg13-governance"
+    ],
+    "diagram": [
+      {
+        "head": "Globaler Rahmen",
+        "body": "Gemeinsame Ziele",
+        "detail": "Woran sollen sich alle Beteiligten orientieren?"
+      },
+      {
+        "head": "Nationaler Beitrag",
+        "body": "Eigener Plan",
+        "detail": "Wer legt die eigenen Umsetzungsschritte fest?"
+      },
+      {
+        "head": "Öffentliche Prüfung",
+        "body": "Rechenschaft",
+        "detail": "Wie erfahren Außenstehende von einer Lücke zwischen Ziel und Ergebnis?"
+      }
+    ],
+    "quiz": {
+      "question": "Was kennzeichnet Global Governance?",
+      "answer": "Verschiedene Ebenen koordinieren grenzüberschreitende Aufgaben.",
+      "wrong": [
+        "Eine Weltregierung erlässt alle nationalen Gesetze.",
+        "Staaten verlieren jede Bedeutung für die Umsetzung."
+      ],
+      "explanation": "Gemeinsame Regeln wirken mit nationalen Entscheidungen und gesellschaftlichem Handeln zusammen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Global Governance im Fall",
+      "instruction": "Wähle zu jedem Beispiel den treffendsten Begriff.",
+      "categories": [
+        "Globaler Rahmen",
+        "Nationaler Beitrag",
+        "Öffentliche Prüfung"
+      ],
+      "entries": [
+        {
+          "text": "Staaten vereinbaren ein übergreifendes Temperaturziel.",
+          "target": 0,
+          "feedback": "Der Maßstab gilt für gemeinsame Anstrengungen."
+        },
+        {
+          "text": "Eine Regierung legt ihren Klimabeitrag vor.",
+          "target": 1,
+          "feedback": "Der Staat bestimmt seinen Beitrag."
+        },
+        {
+          "text": "Ein Verband vergleicht Ankündigungen mit veröffentlichten Daten.",
+          "target": 2,
+          "feedback": "Transparenz ermöglicht Kritik."
+        }
+      ],
+      "conclusion": "Globale Zusammenarbeit verbindet gemeinsame Ziele mit verteilter Umsetzung. Prüfe, wer die Kosten trägt und wer Fortschritte öffentlich überprüft."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wie kann Transparenz in der Klimapolitik Kooperation erleichtern?",
+        "hints": [
+          "Was lässt sich anhand von Berichten vergleichen?",
+          "Wodurch ändern sich die Ziele tatsächlich?"
+        ],
+        "model": "Vergleichbare Berichte machen Beiträge sichtbar. Das erleichtert gegenseitige Erwartungen und Kritik, kann aber unzureichende Ziele nicht selbst erhöhen.",
+        "criteria": [
+          "Vergleichbarkeit erläutert",
+          "Anreiz zur Kooperation benannt",
+          "Grenze von Transparenz erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Übertrage das Modell auf Plastikmüll im Meer und beurteile eine Grenze.",
+        "hints": [
+          "Welche Rolle spielt „Global Governance“ in diesem Fall?",
+          "Welcher Einwand oder welche Grenze könnte dein Ergebnis verändern?"
+        ],
+        "model": "Staaten vereinbaren Messregeln, Hafenstädte sammeln Abfälle und Firmen berichten über Verpackungen. Unabhängige Stichproben helfen gegen geschönte Angaben. Ärmeren Kommunen fehlen womöglich Mittel für die Umsetzung.",
+        "criteria": [
+          "Auf die konkrete Aufgabenstellung eingegangen",
+          "Wissen zu „Global Governance“ auf den Fall übertragen",
+          "Ergebnis mit einem Beleg, einer Grenze oder einem Einwand begründet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg13-medien",
+    "lb": 5,
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "lehrplan": "PuG13 LB 4 (gA) · LB 5 (eA)",
+    "title": "Vom Nachrichtenbild zur politischen Agenda",
+    "period": "Völkerrecht · Medienwirkung",
+    "intro": "Bewegt ein virales Flutbild internationale Verhandlungen?",
+    "paragraphs": [
+      "Agenda-Setting beschreibt, wie mediale Aufmerksamkeit die wahrgenommene Wichtigkeit von Themen beeinflussen kann. Framing bezeichnet den Deutungsrahmen. Öffentlichkeit kann Forderungen verstärken, Gegenstimmen mobilisieren und Regierungen zu Stellungnahmen bewegen. Politische Entscheidungen haben meist mehrere Ursachen.",
+      "Vergleiche zwei erfundene Schlagzeilen zur gleichen Klimakonferenz. „Inselstaaten fordern Schutz vor dem Meer“ betont Betroffenheit. „Geber streiten um Milliarden“ stellt Kosten ins Zentrum. Prüfe bei Bildern Herkunft, Zeitpunkt und Kontext, bevor du sie als Beleg verwendest.",
+      "Eine oft geteilte Aufnahme kann aus einem älteren Ereignis stammen. Suche die früheste auffindbare Veröffentlichung und vergleiche die Ortsangabe mit unabhängigen Berichten."
+    ],
+    "takeaway": "Unterscheide Sichtbarkeit, Deutung und nachweisbare Wirkung. Auch eine intensive öffentliche Debatte kann politischen Entscheidungen folgen.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea",
+      "paris"
+    ],
+    "grundwissen": [
+      "Medienwirkung",
+      "Agenda-Setting",
+      "Framing",
+      "Mobilisierung"
+    ],
+    "figures": [
+      "pg13-medien"
+    ],
+    "diagram": [
+      {
+        "head": "Agenda-Setting",
+        "body": "Aufmerksamkeit",
+        "detail": "Welches Thema erhält besonders viel Platz?"
+      },
+      {
+        "head": "Framing",
+        "body": "Deutungsrahmen",
+        "detail": "Welche Sichtweise wird durch die Wortwahl nahegelegt?"
+      },
+      {
+        "head": "Mobilisierung",
+        "body": "Handeln anstoßen",
+        "detail": "Wie wird aus Aufmerksamkeit eine öffentliche Handlung?"
+      }
+    ],
+    "quiz": {
+      "question": "Was meint Framing in der Berichterstattung?",
+      "answer": "Auswahl und Gewichtung legen eine Deutung nahe.",
+      "wrong": [
+        "Häufigkeit allein bestimmt die Lesart.",
+        "Jede Rahmung ist eine erfundene Meldung."
+      ],
+      "explanation": "Auch zutreffende Informationen können unterschiedliche Aspekte betonen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Medienwirkung im Fall",
+      "instruction": "Wähle zu jedem Beispiel den treffendsten Begriff.",
+      "categories": [
+        "Agenda-Setting",
+        "Framing",
+        "Mobilisierung"
+      ],
+      "entries": [
+        {
+          "text": "Eine Initiative sammelt nach dem Bericht Unterschriften.",
+          "target": 2,
+          "feedback": "Aufmerksamkeit wird in Beteiligung übersetzt."
+        },
+        {
+          "text": "Ein Beitrag schildert Klimahilfe als historische Verantwortung.",
+          "target": 1,
+          "feedback": "Das Thema erhält eine bestimmte Lesart."
+        },
+        {
+          "text": "Nachrichten eröffnen eine Woche lang mit Klimafinanzierung.",
+          "target": 0,
+          "feedback": "Die Platzierung erhöht Sichtbarkeit."
+        }
+      ],
+      "conclusion": "Unterscheide Sichtbarkeit, Deutung und nachweisbare Wirkung. Auch eine intensive öffentliche Debatte kann politischen Entscheidungen folgen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wie kann Berichterstattung internationale Kooperation beeinflussen?",
+        "hints": [
+          "Welches Thema erhält Aufmerksamkeit?",
+          "Wie könnte sich eine andere Rahmung auswirken?"
+        ],
+        "model": "Sichtbare Folgen können öffentlichen Druck für Hilfszusagen erzeugen. Ein Kostenfokus kann dagegen Widerstand mobilisieren. Den Beschluss treffen politische Organe.",
+        "criteria": [
+          "Aufmerksamkeit und Deutung berücksichtigt",
+          "Wirkung auf öffentlichen Druck erklärt",
+          "Politische Entscheidung von Medienwirkung getrennt"
+        ]
+      },
+      "2": {
+        "prompt": "Entwirf einen Diskussionsbeitrag zur Behauptung, ein Video habe eine Klimazusage verursacht.",
+        "hints": [
+          "Welche Rolle spielt „Medienwirkung“ in diesem Fall?",
+          "Welcher Einwand oder welche Grenze könnte dein Ergebnis verändern?"
+        ],
+        "model": "Das Video kann Aufmerksamkeit verstärkt haben. Eine zeitliche Abfolge belegt die Ursache noch nicht. Ich würde frühere Verhandlungsentwürfe und Aussagen der Delegierten vergleichen, bevor ich dem Video entscheidenden Einfluss zuschreibe.",
+        "criteria": [
+          "Auf die konkrete Aufgabenstellung eingegangen",
+          "Wissen zu „Medienwirkung“ auf den Fall übertragen",
+          "Ergebnis mit einem Beleg, einer Grenze oder einem Einwand begründet"
+        ]
+      }
+    },
+    "kriterien": {
+      "title": "Medienvergleich",
+      "steps": [
+        "Finde die ursprüngliche Quelle.",
+        "Vergleiche Bild und Überschrift.",
+        "Suche fehlende Perspektiven.",
+        "Prüfe Belege für eine politische Wirkung."
+      ]
+    }
+  },
+  {
+    "id": "pg13-nato",
+    "lb": 5,
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "lehrplan": "PuG13 LB 4 (gA) · LB 5 (eA)",
+    "title": "KFOR und das Selbstverständnis der NATO",
+    "period": "Völkerrecht · Nordatlantikrat",
+    "intro": "Warum ist ein Bündnis zur kollektiven Verteidigung im Kosovo engagiert?",
+    "paragraphs": [
+      "Die NATO ist ein Bündnis souveräner Staaten. Im Nordatlantikrat beraten die Mitglieder und entscheiden im Konsens. Der Generalsekretär moderiert, militärische Strukturen setzen politische Beschlüsse um. Kollektive Verteidigung, Krisenprävention und kooperative Sicherheit beschreiben unterschiedliche Aufgaben.",
+      "Seit 1999 beruht KFOR auf Resolution 1244 des UN-Sicherheitsrats. Die NATO-geführte Präsenz soll zu einem sicheren Umfeld und Bewegungsfreiheit beitragen. Das ist Krisenmanagement außerhalb eines Bündnisfalls. Vergleiche den Auftrag auf der NATO-Seite mit einem aktuellen unabhängigen Bericht und prüfe, welche politische Einigung noch aussteht.",
+      "Die NATO beschreibt ihre eigenen Ziele. Aussagen über die Akzeptanz in der Bevölkerung erfordern zusätzlich Quellen aus verschiedenen betroffenen gesellschaftlichen Gruppen."
+    ],
+    "takeaway": "Prüfe bei jedem Einsatz Auftrag, rechtliche Grundlage, Entscheidungsverfahren und tatsächlich erreichte politische Wirkung getrennt voneinander.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea",
+      "nato",
+      "kosovo"
+    ],
+    "grundwissen": [
+      "Nordatlantikrat",
+      "Bündnisverteidigung",
+      "Krisenmanagement",
+      "Kooperative Sicherheit"
+    ],
+    "figures": [
+      "pg13-nato"
+    ],
+    "diagram": [
+      {
+        "head": "Bündnisverteidigung",
+        "body": "Beistand",
+        "detail": "Wer ist vom Bündnisversprechen erfasst?"
+      },
+      {
+        "head": "Krisenmanagement",
+        "body": "Stabilität",
+        "detail": "Welche Aufgabe soll zur Stabilisierung einer Region beitragen?"
+      },
+      {
+        "head": "Kooperative Sicherheit",
+        "body": "Partnerschaften",
+        "detail": "Welche Formen der Zusammenarbeit gibt es über das Bündnis hinaus?"
+      }
+    ],
+    "quiz": {
+      "question": "Wie fasst der Nordatlantikrat Beschlüsse?",
+      "answer": "Durch Konsens aller beteiligten Mitgliedstaaten.",
+      "wrong": [
+        "Durch gewichtete Mehrheitswahl nach Bevölkerung.",
+        "Durch alleinige Entscheidung des Generalsekretärs."
+      ],
+      "explanation": "Der Vorsitz vermittelt zwischen souveränen Mitgliedern, die eine gemeinsame Position finden müssen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Nordatlantikrat im Fall",
+      "instruction": "Wähle zu jedem Beispiel den treffendsten Begriff.",
+      "categories": [
+        "Bündnisverteidigung",
+        "Krisenmanagement",
+        "Kooperative Sicherheit"
+      ],
+      "entries": [
+        {
+          "text": "KFOR soll Bewegungsfreiheit im Kosovo unterstützen.",
+          "target": 1,
+          "feedback": "Das Mandat betrifft eine regionale Krise."
+        },
+        {
+          "text": "Das Bündnis führt einen Sicherheitsdialog mit Partnerstaaten.",
+          "target": 2,
+          "feedback": "Kooperation reicht über die Mitgliedschaft hinaus."
+        },
+        {
+          "text": "Mitglieder beraten über Hilfe nach einem bewaffneten Angriff auf einen Verbündeten.",
+          "target": 0,
+          "feedback": "Der kollektive Schutz der Mitglieder steht im Zentrum."
+        }
+      ],
+      "conclusion": "Prüfe bei jedem Einsatz Auftrag, rechtliche Grundlage, Entscheidungsverfahren und tatsächlich erreichte politische Wirkung getrennt voneinander."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Warum ist KFOR kein Beispiel für einen NATO-Bündnisfall?",
+        "hints": [
+          "Wer erteilte das Mandat?",
+          "Welchem Zweck dient KFOR?"
+        ],
+        "model": "Der Auftrag stützt sich auf Resolution 1244 des Sicherheitsrats und dient der Stabilisierung im Kosovo. Sein Anlass war keine Beistandspflicht nach einem Angriff auf ein Mitglied.",
+        "criteria": [
+          "Resolution 1244 genannt",
+          "Stabilisierungsauftrag erklärt",
+          "Vom Bündnisfall abgegrenzt"
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile die Rolle der NATO im Kosovo anhand von Sicherheit und politischer Akzeptanz.",
+        "hints": [
+          "Welche Rolle spielt „Nordatlantikrat“ in diesem Fall?",
+          "Welcher Einwand oder welche Grenze könnte dein Ergebnis verändern?"
+        ],
+        "model": "Bewegungsfreiheit kann Begegnungen ermöglichen und Zeit für Gespräche schaffen. Eine von außen getragene Präsenz ersetzt keine akzeptierte politische Regelung. Für ein aktuelles Urteil würde ich auch Stimmen vor Ort prüfen.",
+        "criteria": [
+          "Auf die konkrete Aufgabenstellung eingegangen",
+          "Wissen zu „Nordatlantikrat“ auf den Fall übertragen",
+          "Ergebnis mit einem Beleg, einer Grenze oder einem Einwand begründet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg13-voelkerrecht",
+    "lb": 5,
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "lehrplan": "PuG13 LB 4 (gA) · LB 5 (eA)",
+    "title": "Wie bindet Recht souveräne Staaten?",
+    "period": "Völkerrecht · Völkerrecht",
+    "intro": "Zwei Regierungen unterschreiben eine Erklärung. Ist sie schon verbindlich?",
+    "paragraphs": [
+      "Staaten sind zentrale Völkerrechtssubjekte. Sie können durch Verträge Rechte und Pflichten begründen. Bei einer Erklärung kommt es auf Bindungswillen und Inhalt an. Kodifizierung hält Regeln schriftlich fest, etwa indem ein Vertrag bestehendes Gewohnheitsrecht aufgreift.",
+      "Völkergewohnheitsrecht setzt allgemeine Praxis und Rechtsüberzeugung voraus. Soft Law wie eine unverbindliche Leitlinie kann Erwartungen prägen. Die UN-Charta verbietet grundsätzlich zwischenstaatliche Gewalt. Selbstverteidigung bei einem bewaffneten Angriff und vom Sicherheitsrat autorisierte Maßnahmen sind gesondert geregelt. Durchsetzung hängt oft von Kooperation ab.",
+      "Frage bei einer Verletzung zuerst nach der betroffenen Norm. Kläre dann, wer eine Entscheidung treffen darf und ob die beteiligten Staaten das Verfahren anerkennen."
+    ],
+    "takeaway": "Rechtsquelle und Durchsetzbarkeit sind unterschiedliche Fragen. Ein Verstoß hebt eine gültige Regel nicht automatisch auf.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea",
+      "un"
+    ],
+    "grundwissen": [
+      "Völkerrecht",
+      "Vertrag",
+      "Gewohnheitsrecht",
+      "Soft Law"
+    ],
+    "figures": [
+      "pg13-voelkerrecht"
+    ],
+    "diagram": [
+      {
+        "head": "Vertrag",
+        "body": "Zustimmung zur Bindung",
+        "detail": "Womit bekunden die Staaten ihren Willen zur rechtlichen Bindung?"
+      },
+      {
+        "head": "Gewohnheitsrecht",
+        "body": "Praxis und Überzeugung",
+        "detail": "Wird die Praxis als rechtlich geboten angesehen?"
+      },
+      {
+        "head": "Soft Law",
+        "body": "Orientierung",
+        "detail": "Wie kann eine Empfehlung Erwartungen prägen?"
+      }
+    ],
+    "quiz": {
+      "question": "Was gehört zur Entstehung von Völkergewohnheitsrecht?",
+      "answer": "Allgemeine Staatenpraxis und Rechtsüberzeugung.",
+      "wrong": [
+        "Bloße Wiederholung aus Höflichkeit.",
+        "Ein einstimmiges Urteil aller nationalen Gerichte."
+      ],
+      "explanation": "Eine verbreitete Gepflogenheit braucht zusätzlich die Überzeugung rechtlicher Verbindlichkeit."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Völkerrecht im Fall",
+      "instruction": "Wähle zu jedem Beispiel den treffendsten Begriff.",
+      "categories": [
+        "Vertrag",
+        "Gewohnheitsrecht",
+        "Soft Law"
+      ],
+      "entries": [
+        {
+          "text": "Staaten folgen allgemein einer Praxis, weil sie sich rechtlich verpflichtet sehen.",
+          "target": 1,
+          "feedback": "Beide Voraussetzungen kommen zusammen."
+        },
+        {
+          "text": "Zwei Staaten setzen ein Abkommen über Grenzgewässer in Kraft.",
+          "target": 0,
+          "feedback": "Verbindlichkeit folgt aus der vereinbarten Regel."
+        },
+        {
+          "text": "Eine Konferenz empfiehlt freiwillige Standards.",
+          "target": 2,
+          "feedback": "Die Empfehlung schafft für sich keine Vertragspflicht."
+        }
+      ],
+      "conclusion": "Rechtsquelle und Durchsetzbarkeit sind unterschiedliche Fragen. Ein Verstoß hebt eine gültige Regel nicht automatisch auf."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Warum kann Soft Law trotz fehlender Bindung wirken?",
+        "hints": [
+          "Was erleichtert eine gemeinsame Leitlinie?",
+          "Welche Rolle spielt die Öffentlichkeit?"
+        ],
+        "model": "Gemeinsame Standards erleichtern Abstimmung und öffentliche Kritik. Sie können spätere Verträge vorbereiten, ohne deren Verbindlichkeit bereits zu besitzen.",
+        "criteria": [
+          "Fehlende Bindung benannt",
+          "Orientierungswirkung erläutert",
+          "Beispiel für mittelbaren Einfluss gegeben"
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile, ob eine schwer durchsetzbare Flussvereinbarung wertlos ist.",
+        "hints": [
+          "Welche Rolle spielt „Völkerrecht“ in diesem Fall?",
+          "Welcher Einwand oder welche Grenze könnte dein Ergebnis verändern?"
+        ],
+        "model": "Sie klärt Erwartungen und liefert einen Maßstab für Kritik. Bei fehlender Kooperation bleiben Ansprüche schwer durchsetzbar. Gemeinsame Datenerhebung und vereinbarte Schlichtung würden ihren Nutzen erhöhen.",
+        "criteria": [
+          "Auf die konkrete Aufgabenstellung eingegangen",
+          "Wissen zu „Völkerrecht“ auf den Fall übertragen",
+          "Ergebnis mit einem Beleg, einer Grenze oder einem Einwand begründet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg13-schutzrecht",
+    "lb": 5,
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "lehrplan": "PuG13 LB 4 (gA) · LB 5 (eA)",
+    "title": "Drei Entwicklungslinien des internationalen Schutzes",
+    "period": "Völkerrecht · Schutzpflichten",
+    "intro": "Welche Regeln gelten auch dann, wenn das Gewaltverbot verletzt wurde?",
+    "paragraphs": [
+      "Die UN-Charta von 1945 begrenzt zwischenstaatliche Gewalt. Die Allgemeine Erklärung der Menschenrechte von 1948 formuliert einen weltweiten Maßstab. Sie ist selbst kein Vertrag. Die beiden UN-Menschenrechtspakte von 1966 überführten zahlreiche Rechte in Vertragspflichten der jeweiligen Vertragsstaaten.",
+      "Die Genfer Abkommen von 1949 schützen unter anderem Verwundete, Gefangene und Zivilpersonen in bewaffneten Konflikten. Humanitäres Völkerrecht bindet Konfliktparteien unabhängig davon, wer für den Kriegsausbruch verantwortlich ist. Bei Debatten über autonome Systeme geht es auch darum, wem Entscheidungen rechtlich zugerechnet werden.",
+      "Ein Zeitstrahl zeigt die Reihenfolge. Kennzeichne zusätzlich, ob eine Jahreszahl für die Annahme eines Dokuments oder für sein späteres Inkrafttreten steht."
+    ],
+    "takeaway": "Unterscheide Friedensordnung, Menschenrechtsschutz und Schutz im bewaffneten Konflikt. Frage bei jedem Dokument nach Rechtsform und Geltung.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea",
+      "genf",
+      "rechte",
+      "un"
+    ],
+    "grundwissen": [
+      "Schutzpflichten",
+      "1945",
+      "1948",
+      "1949",
+      "1966"
+    ],
+    "figures": [
+      "pg13-schutzrecht"
+    ],
+    "diagram": [
+      {
+        "head": "1945",
+        "body": "UN-Charta",
+        "detail": "Welche Regeln sollen einen Krieg verhindern?"
+      },
+      {
+        "head": "1948",
+        "body": "Menschenrechte",
+        "detail": "Welcher Maßstab gilt für die Würde aller Menschen?"
+      },
+      {
+        "head": "1949",
+        "body": "Genfer Abkommen",
+        "detail": "Welche Pflichten bestehen während bewaffneter Konflikte?"
+      },
+      {
+        "head": "1966",
+        "body": "UN-Pakte",
+        "detail": "Wie werden erklärte Rechte zu vertraglichen Verpflichtungen?"
+      }
+    ],
+    "quiz": {
+      "question": "Warum gilt humanitäres Völkerrecht auch für die angegriffene Seite?",
+      "answer": "Schutzpflichten gelten unabhängig von der Kriegsschuld.",
+      "wrong": [
+        "Nur die angreifende Seite ist an Schutzpflichten gebunden.",
+        "Das Gewaltverbot hebt alle anderen Pflichten auf."
+      ],
+      "explanation": "Recht zum Gewalteinsatz und Recht im bewaffneten Konflikt beantworten verschiedene Fragen."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Stationen ordnen",
+      "instruction": "Bringe die Entwicklungen in zeitliche Reihenfolge.",
+      "categories": [
+        "1945",
+        "1948",
+        "1949",
+        "1966"
+      ],
+      "entries": [
+        {
+          "text": "Staaten verpflichten sich grundsätzlich zum Gewaltverzicht.",
+          "target": 0,
+          "feedback": "Die Charta regelt die Friedensordnung."
+        },
+        {
+          "text": "Die Generalversammlung verkündet einen universellen Maßstab für Würde.",
+          "target": 1,
+          "feedback": "Es handelt sich um eine Erklärung."
+        },
+        {
+          "text": "Vier Abkommen ordnen den Schutz von Menschen im Krieg neu.",
+          "target": 2,
+          "feedback": "Die Vorschriften greifen im bewaffneten Konflikt."
+        },
+        {
+          "text": "Zwei Verträge konkretisieren bürgerliche und soziale Rechte.",
+          "target": 3,
+          "feedback": "Für Vertragsstaaten entstehen rechtliche Pflichten."
+        }
+      ],
+      "conclusion": "Unterscheide Friedensordnung, Menschenrechtsschutz und Schutz im bewaffneten Konflikt. Frage bei jedem Dokument nach Rechtsform und Geltung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wie unterscheiden sich Menschenrechtserklärung und Menschenrechtspakte rechtlich?",
+        "hints": [
+          "Welche Rechtsform hat das Dokument von 1948?",
+          "Für wen gelten die späteren Pakte?"
+        ],
+        "model": "Die Erklärung von 1948 setzt einen gemeinsamen Maßstab. Die Pakte von 1966 sind Verträge und begründen nach ihrem Inkrafttreten Pflichten für ihre Vertragsstaaten.",
+        "criteria": [
+          "Erklärung eingeordnet",
+          "Vertragscharakter der Pakte erklärt",
+          "Betroffene Staaten benannt"
+        ]
+      },
+      "2": {
+        "prompt": "Gestalte einen Zeitstrahl mit zwei Spuren und erläutere eine Grenze rechtlicher Konfliktlösung.",
+        "hints": [
+          "Welche Rolle spielt „Schutzpflichten“ in diesem Fall?",
+          "Welcher Einwand oder welche Grenze könnte dein Ergebnis verändern?"
+        ],
+        "model": "Ich ordne 1948 und 1966 der Menschenrechtsspur zu, 1945 und 1949 der Friedensordnung und dem Schutz im Krieg. Regeln ermöglichen gemeinsame Kritik, doch ohne Aufklärung und Kooperation bleiben Verstöße womöglich folgenlos.",
+        "criteria": [
+          "Auf die konkrete Aufgabenstellung eingegangen",
+          "Wissen zu „Schutzpflichten“ auf den Fall übertragen",
+          "Ergebnis mit einem Beleg, einer Grenze oder einem Einwand begründet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg13-privat",
+    "lb": 5,
+    "tracks": [
+      "eA"
+    ],
+    "lehrplan": "PuG13 LB 5 (eA)",
+    "title": "Wenn Staaten Aufgaben auslagern",
+    "period": "Völkerrecht · Gewaltmonopol",
+    "intro": "Was ändert sich, wenn ein privater Dienstleister in einer Krisenregion tätig wird?",
+    "paragraphs": [
+      "Privatisierung verlagert Aufgaben auf Unternehmen, Kommerzialisierung betont finanzielle Anreize. Private Sicherheitsfirmen arbeiten auf Vertragsbasis. Der politische Ausdruck modernes Söldnertum ist als juristische Einordnung zu pauschal. Für den völkerrechtlichen Begriff gelten enge Voraussetzungen.",
+      "Ein Staat beauftragt eine Firma mit Gebäudeschutz. Vertragliche Berichtswege können parlamentarische Aufklärung erschweren. Das staatliche Gewaltmonopol verlangt öffentliche Verantwortung. Das Montreux-Dokument erinnert an bestehende völkerrechtliche Pflichten und empfiehlt gute Praxis. Es schafft selbst keine neuen bindenden Regeln.",
+      "Vergleiche zwei Ebenen der Verantwortung. Ein Vertragsverstoß kann andere Folgen haben als die Verletzung einer staatlichen Pflicht aus dem Völkerrecht."
+    ],
+    "takeaway": "Eine Vergabe verlagert Aufgaben. Für die Beurteilung bleiben die rechtlichen Pflichten des Staates und die tatsächliche öffentliche Rechenschaft entscheidend.",
+    "sourceIds": [
+      "lehrplan-ea",
+      "privat",
+      "profil"
+    ],
+    "grundwissen": [
+      "Gewaltmonopol",
+      "Privatisierung",
+      "Kommerzialisierung",
+      "Rechenschaft"
+    ],
+    "figures": [
+      "pg13-privat"
+    ],
+    "diagram": [
+      {
+        "head": "Privatisierung",
+        "body": "Aufgabe verlagern",
+        "detail": "Welche Aufgabe wechselt von einer Behörde zu einem Unternehmen?"
+      },
+      {
+        "head": "Kommerzialisierung",
+        "body": "Gewinnanreiz",
+        "detail": "Welche Entscheidungen werden durch den Gewinnanreiz begünstigt?"
+      },
+      {
+        "head": "Rechenschaft",
+        "body": "Verantwortung klären",
+        "detail": "Wer muss sich gegenüber wem für Folgen rechtfertigen?"
+      }
+    ],
+    "quiz": {
+      "question": "Welchen Rechtscharakter hat das Montreux-Dokument?",
+      "answer": "Es fasst bestehende Pflichten und Empfehlungen zusammen.",
+      "wrong": [
+        "Es errichtet einen neuen internationalen Strafgerichtshof.",
+        "Es überträgt sämtliche Staatspflichten auf Firmen."
+      ],
+      "explanation": "Das Dokument unterscheidet bestehendes Recht von guter Praxis für Staaten."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Gewaltmonopol im Fall",
+      "instruction": "Wähle zu jedem Beispiel den treffendsten Begriff.",
+      "categories": [
+        "Privatisierung",
+        "Kommerzialisierung",
+        "Rechenschaft"
+      ],
+      "entries": [
+        {
+          "text": "Ein Unternehmen übernimmt bislang staatliche Leistungen.",
+          "target": 0,
+          "feedback": "Der Träger der Aufgabe wechselt."
+        },
+        {
+          "text": "Die Vergütung steigt mit der Vertragsdauer.",
+          "target": 1,
+          "feedback": "Die Zahlungsregel setzt einen wirtschaftlichen Anreiz."
+        },
+        {
+          "text": "Ein Ausschuss fordert Berichte zu Beschwerden an.",
+          "target": 2,
+          "feedback": "Öffentliche Stellen müssen ihr Handeln erklären."
+        }
+      ],
+      "conclusion": "Eine Vergabe verlagert Aufgaben. Für die Beurteilung bleiben die rechtlichen Pflichten des Staates und die tatsächliche öffentliche Rechenschaft entscheidend."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Warum beendet ein privater Vertrag staatliche Verantwortung nicht?",
+        "hints": [
+          "Welche Pflichten bestehen unabhängig vom Vertrag?",
+          "Wer klärt mögliche Verstöße auf?"
+        ],
+        "model": "Ein Staat behält seine eigenen völkerrechtlichen Pflichten. Er muss etwa die Einhaltung einschlägiger Regeln gewährleisten und Hinweisen auf Rechtsverletzungen nachgehen.",
+        "criteria": [
+          "Aufgabenübertragung benannt",
+          "Staatliche Pflichten erklärt",
+          "Pflicht an einem Beispiel gezeigt"
+        ]
+      },
+      "2": {
+        "prompt": "Bewerte eine öffentliche Berichtspflicht für private Dienstleister in Krisenregionen.",
+        "hints": [
+          "Welche Rolle spielt „Gewaltmonopol“ in diesem Fall?",
+          "Welcher Einwand oder welche Grenze könnte dein Ergebnis verändern?"
+        ],
+        "model": "Sie kann Verantwortung sichtbar machen, darf aber Betroffene nicht gefährden. Ich würde anonymisierte Berichte mit unabhängiger Beschwerdestelle und parlamentarischer Prüfung verbinden.",
+        "criteria": [
+          "Auf die konkrete Aufgabenstellung eingegangen",
+          "Wissen zu „Gewaltmonopol“ auf den Fall übertragen",
+          "Ergebnis mit einem Beleg, einer Grenze oder einem Einwand begründet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg13-istgh",
+    "lb": 5,
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "lehrplan": "PuG13 LB 4 (gA) · LB 5 (eA)",
+    "title": "Wann darf der Internationale Strafgerichtshof handeln?",
+    "period": "Völkerrecht · Komplementarität",
+    "intro": "Kann ein internationales Gericht nationale Strafverfahren einfach ersetzen?",
+    "paragraphs": [
+      "Das Römische Statut von 1998 trat 2002 in Kraft. Der IStGH in Den Haag verfolgt natürliche Personen wegen Völkermordes, Verbrechen gegen die Menschlichkeit, Kriegsverbrechen und unter besonderen Voraussetzungen Aggression. Präsidium, richterliche Kammern, Anklagebehörde und Kanzlei erfüllen getrennte Aufgaben.",
+      "Für viele Fälle gilt als Grundregel, dass der Tatortstaat oder der Heimatstaat des Beschuldigten Vertragsstaat ist oder die Zuständigkeit anerkennt. Auch eine Überweisung durch den UN-Sicherheitsrat kommt in Betracht. Echte nationale Verfahren haben grundsätzlich Vorrang. Urteile konkretisieren das Statut, für Festnahmen braucht das Gericht staatliche Kooperation.",
+      "Ein Haftbefehl bedeutet noch keinen Schuldspruch. Der Schutz der Menschenrechte verlangt auch ein faires Verfahren für Beschuldigte und die Beachtung der Unschuldsvermutung."
+    ],
+    "takeaway": "Prüfe Zuständigkeit, Zulässigkeit und tatsächlichen Vollzug getrennt. Eine rechtlich mögliche Verfolgung ist noch keine durchsetzbare Verurteilung.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea",
+      "icc",
+      "straf"
+    ],
+    "grundwissen": [
+      "Komplementarität",
+      "Zuständigkeit",
+      "Zulässigkeit",
+      "Vollzug"
+    ],
+    "figures": [
+      "pg13-istgh"
+    ],
+    "diagram": [
+      {
+        "head": "Zuständigkeit",
+        "body": "Darf es tätig werden?",
+        "detail": "Um welche Tat, welche Person und welchen Zeitraum geht es?"
+      },
+      {
+        "head": "Zulässigkeit",
+        "body": "Nationaler Vorrang",
+        "detail": "Befasst sich eine nationale Justiz ernsthaft mit demselben Fall?"
+      },
+      {
+        "head": "Vollzug",
+        "body": "Kooperation",
+        "detail": "Wie gelangt die beschuldigte Person tatsächlich vor Gericht?"
+      }
+    ],
+    "quiz": {
+      "question": "Was bedeutet Komplementarität beim IStGH?",
+      "answer": "Er greift bei fehlender echter nationaler Strafverfolgung ein.",
+      "wrong": [
+        "Er ist eine allgemeine Berufungsinstanz über nationalen Gerichten.",
+        "Er entscheidet ausschließlich über Streit zwischen Staaten."
+      ],
+      "explanation": "Ernsthafte nationale Verfahren haben grundsätzlich Vorrang. Der Internationale Gerichtshof hat andere Aufgaben."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Komplementarität im Fall",
+      "instruction": "Wähle zu jedem Beispiel den treffendsten Begriff.",
+      "categories": [
+        "Zuständigkeit",
+        "Zulässigkeit",
+        "Vollzug"
+      ],
+      "entries": [
+        {
+          "text": "Ein Staat überstellt eine gesuchte Person.",
+          "target": 2,
+          "feedback": "Das Gericht ist auf Unterstützung angewiesen."
+        },
+        {
+          "text": "Die Kammer prüft Tatzeit, Tatort und Deliktsart.",
+          "target": 0,
+          "feedback": "Das betrifft den rechtlichen Rahmen des Gerichts."
+        },
+        {
+          "text": "Ein Staat verfolgt denselben Fall ernsthaft selbst.",
+          "target": 1,
+          "feedback": "Komplementarität schützt echte nationale Strafverfolgung."
+        }
+      ],
+      "conclusion": "Prüfe Zuständigkeit, Zulässigkeit und tatsächlichen Vollzug getrennt. Eine rechtlich mögliche Verfolgung ist noch keine durchsetzbare Verurteilung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wie unterscheiden sich IStGH und Internationaler Gerichtshof?",
+        "hints": [
+          "Wer ist Gegenstand des Strafverfahrens?",
+          "Welche Parteien streiten vor dem IGH?"
+        ],
+        "model": "Der IStGH beurteilt individuelle strafrechtliche Verantwortung. Der Internationale Gerichtshof entscheidet unter anderem Rechtsstreitigkeiten zwischen Staaten im Rahmen seiner Zuständigkeit.",
+        "criteria": [
+          "IStGH richtig benannt",
+          "Individuelle Strafverantwortung erklärt",
+          "Staatenstreit dem IGH zugeordnet"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Staat eröffnet nur zum Schein ein Verfahren. Beurteile den Einwand nationaler Souveränität.",
+        "hints": [
+          "Welche Rolle spielt „Komplementarität“ in diesem Fall?",
+          "Welcher Einwand oder welche Grenze könnte dein Ergebnis verändern?"
+        ],
+        "model": "Komplementarität respektiert echte Verfahren. Ein Scheinverfahren kann auf fehlenden Willen hindeuten. Wenn auch die übrigen Voraussetzungen erfüllt sind, kann internationale Verfolgung Straflosigkeit entgegenwirken.",
+        "criteria": [
+          "Auf die konkrete Aufgabenstellung eingegangen",
+          "Wissen zu „Komplementarität“ auf den Fall übertragen",
+          "Ergebnis mit einem Beleg, einer Grenze oder einem Einwand begründet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg13-kinder",
+    "lb": 5,
+    "tracks": [
+      "eA"
+    ],
+    "lehrplan": "PuG13 LB 5 (eA)",
+    "title": "Nach der Freilassung zurück in die Schule",
+    "period": "Völkerrecht · Kinderrechte",
+    "intro": "Was brauchen Kinder, die aus bewaffneten Gruppen zurückkehren?",
+    "paragraphs": [
+      "Die UN-Kinderrechtskonvention und ihr Fakultativprotokoll zu bewaffneten Konflikten begründen Schutzpflichten. Kinder können auch durch erzwungene Dienste und Propaganda missbraucht werden. Schutz umfasst Sicherheit, Wiederherstellung familiärer Beziehungen, Bildung und psychosoziale Begleitung. Veröffentlichungen dürfen Betroffene nicht erneut gefährden.",
+      "UNICEF berichtete im April 2018 über die Freilassung von Kindern in Yambio im Südsudan. Die Rückkehr ist ein längerer Prozess. Ein Schulplatz hilft wenig, wenn Mitschüler die Rückkehrenden ausgrenzen. Familien und Gemeinden brauchen Unterstützung, ohne dass einzelne Kinder öffentlich ihre Geschichte erzählen müssen.",
+      "Hilfen für eine ganze Schulklasse können verhindern, dass einzelne Rückkehrende durch ein Sonderangebot erkennbar werden. Spezifische Hilfe muss trotzdem vertraulich erreichbar sein."
+    ],
+    "takeaway": "Kinderschutz reicht von der unmittelbaren Sicherheit bis zur langfristigen Teilhabe. Die Würde der Kinder hat auch bei öffentlicher Berichterstattung Vorrang.",
+    "sourceIds": [
+      "lehrplan-ea",
+      "yambio",
+      "icc",
+      "profil"
+    ],
+    "grundwissen": [
+      "Kinderrechte",
+      "Akuthilfe",
+      "Reintegration",
+      "Persönlichkeitsschutz"
+    ],
+    "figures": [
+      "pg13-kinder"
+    ],
+    "diagram": [
+      {
+        "head": "Akuthilfe",
+        "body": "Sofort versorgen",
+        "detail": "Was brauchen Betroffene in den ersten Stunden?"
+      },
+      {
+        "head": "Reintegration",
+        "body": "Teilhabe erneuern",
+        "detail": "Wie kann soziale Zugehörigkeit langfristig wachsen?"
+      },
+      {
+        "head": "Persönlichkeitsschutz",
+        "body": "Identität schützen",
+        "detail": "Welche Information darf Außenstehenden verborgen bleiben?"
+      }
+    ],
+    "quiz": {
+      "question": "Warum braucht Kinderschutz nach einer Freilassung weitere Maßnahmen?",
+      "answer": "Gesundheit, Beziehungen und Bildungswege müssen oft wieder aufgebaut werden.",
+      "wrong": [
+        "Eine Freilassung garantiert automatisch gesellschaftliche Aufnahme.",
+        "Öffentliche Namenslisten sichern die Rückkehr in den Alltag."
+      ],
+      "explanation": "Stigmatisierung und unterbrochene Schulbildung können die Rückkehr lange erschweren."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Kinderrechte im Fall",
+      "instruction": "Wähle zu jedem Beispiel den treffendsten Begriff.",
+      "categories": [
+        "Akuthilfe",
+        "Reintegration",
+        "Persönlichkeitsschutz"
+      ],
+      "entries": [
+        {
+          "text": "Eine Schule bietet Übergangskurse und begleitet die Klasse.",
+          "target": 1,
+          "feedback": "Langfristige Zugehörigkeit wird unterstützt."
+        },
+        {
+          "text": "Ein Team klärt medizinischen Unterstützungsbedarf.",
+          "target": 0,
+          "feedback": "Die unmittelbare Versorgung steht an erster Stelle."
+        },
+        {
+          "text": "Ein Bericht verzichtet auf erkennbare Bilder und Namen.",
+          "target": 2,
+          "feedback": "Die Darstellung vermeidet neue Gefährdungen."
+        }
+      ],
+      "conclusion": "Kinderschutz reicht von der unmittelbaren Sicherheit bis zur langfristigen Teilhabe. Die Würde der Kinder hat auch bei öffentlicher Berichterstattung Vorrang."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wie kann eine Schule zur Reintegration nach einem bewaffneten Konflikt beitragen?",
+        "hints": [
+          "Welche Lernlücken können entstehen?",
+          "Wie lässt sich Ausgrenzung vermeiden?"
+        ],
+        "model": "Sie kann Lernlücken mit Übergangskursen schließen, vertrauliche Begleitung anbieten und Ausgrenzung begegnen, ohne Einzelne öffentlich zu kennzeichnen.",
+        "criteria": [
+          "Schulische Hilfe vorgeschlagen",
+          "Zugehörigkeit berücksichtigt",
+          "Vertraulichkeit gewahrt"
+        ]
+      },
+      "2": {
+        "prompt": "Bewerte die Idee, mit erkennbaren Porträts zurückgekehrter Kinder um Spenden zu werben.",
+        "hints": [
+          "Welche Rolle spielt „Kinderrechte“ in diesem Fall?",
+          "Welcher Einwand oder welche Grenze könnte dein Ergebnis verändern?"
+        ],
+        "model": "Persönliche Geschichten können Anteilnahme wecken. Das Risiko von Stigmatisierung wiegt für mich schwerer. Ich würde anonym über Hilfsangebote berichten und die Perspektive der Kinder geschützt einbeziehen.",
+        "criteria": [
+          "Auf die konkrete Aufgabenstellung eingegangen",
+          "Wissen zu „Kinderrechte“ auf den Fall übertragen",
+          "Ergebnis mit einem Beleg, einer Grenze oder einem Einwand begründet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg13-projekt",
+    "lb": 5,
+    "tracks": [
+      "eA"
+    ],
+    "lehrplan": "PuG13 LB 5 (eA)",
+    "title": "Projektwerkstatt für eine Konfliktkonferenz",
+    "period": "Völkerrecht · Konfliktprojekt",
+    "intro": "Welche konkrete Form der Zusammenarbeit wäre trotz gegensätzlicher Interessen möglich?",
+    "paragraphs": [
+      "Wählt einen aktuellen internationalen Konflikt und grenzt die Frage ein. Beim Nil könnte sie lauten, unter welchen Bedingungen gemeinsame Dürredaten das Vertrauen erhöhen. Legt einen Stichtag fest. Verteilt Recherche, Quellenkritik, Visualisierung und Moderation und dokumentiert strittige Aussagen getrennt von belegten Vorgängen.",
+      "Erstellt eine Karte mit Interessen und Machtmitteln. Vergleicht aktuelle Primärquellen zweier Seiten mit unabhängiger Berichterstattung. Prüft einen Vorschlag auf Nutzen, Kosten, Zustimmung und Durchsetzbarkeit. Präsentiert der Klasse eine begründete Empfehlung und einen Einwand. Überarbeitet sie nach der Rückmeldung.",
+      "Plant die Rückfragen mit ein. Wenn ein Einwand eure Empfehlung verändert, zeigt im Schlussbild die ursprüngliche und die überarbeitete Fassung mit einer kurzen Begründung."
+    ],
+    "takeaway": "Eine belastbare Empfehlung nennt das gemeinsame Interesse, das schwierigste Hindernis und einen beobachtbaren Maßstab für Fortschritt.",
+    "sourceIds": [
+      "lehrplan-ea",
+      "damm",
+      "un",
+      "profil"
+    ],
+    "grundwissen": [
+      "Konfliktprojekt",
+      "Befund",
+      "Hemmnis",
+      "Vorschlag"
+    ],
+    "figures": [
+      "pg13-projekt"
+    ],
+    "diagram": [
+      {
+        "head": "Befund",
+        "body": "Quellen abgleichen",
+        "detail": "Welche Aussage wird von unabhängigen Quellen bestätigt?"
+      },
+      {
+        "head": "Hemmnis",
+        "body": "Interessen prüfen",
+        "detail": "Welches Interesse könnte eine Einigung verhindern?"
+      },
+      {
+        "head": "Vorschlag",
+        "body": "Kooperation entwerfen",
+        "detail": "Welches Verfahren berücksichtigt die Bedenken beider Seiten?"
+      }
+    ],
+    "quiz": {
+      "question": "Wozu dient die Gegenprüfung einer Konfliktquelle?",
+      "answer": "Sie trennt bestätigte Vorgänge von strittigen Deutungen.",
+      "wrong": [
+        "Sie macht die aktuellste Meldung automatisch wahr.",
+        "Sie gibt jeder Behauptung dasselbe Gewicht."
+      ],
+      "explanation": "Unabhängige Belege zählen mehr als viele Wiederholungen derselben Meldung."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Konfliktprojekt im Fall",
+      "instruction": "Wähle zu jedem Beispiel den treffendsten Begriff.",
+      "categories": [
+        "Befund",
+        "Hemmnis",
+        "Vorschlag"
+      ],
+      "entries": [
+        {
+          "text": "Beide Delegationen bestätigen ein Treffen.",
+          "target": 0,
+          "feedback": "Die Übereinstimmung stützt die Tatsachenangabe."
+        },
+        {
+          "text": "Eine Seite fürchtet den Verlust politischer Kontrolle.",
+          "target": 1,
+          "feedback": "Ein möglicher Nachteil erschwert die Zustimmung."
+        },
+        {
+          "text": "Eine neutrale Stelle soll Messberichte zusammenführen.",
+          "target": 2,
+          "feedback": "Ein Verfahren wird zur Diskussion gestellt."
+        }
+      ],
+      "conclusion": "Eine belastbare Empfehlung nennt das gemeinsame Interesse, das schwierigste Hindernis und einen beobachtbaren Maßstab für Fortschritt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Warum sollte ein Kooperationsvorschlag auch die Kosten für jede Seite nennen?",
+        "hints": [
+          "Für wen entstehen Nachteile?",
+          "Wie beeinflussen diese die Zustimmung?"
+        ],
+        "model": "Vorteile insgesamt sichern noch keine Zustimmung. Einzelne Beteiligte können Einfluss verlieren oder unverhältnismäßige Kosten tragen und deshalb blockieren.",
+        "criteria": [
+          "Gesamtvorteil und Verteilung getrennt",
+          "Belastung einer Seite benannt",
+          "Folgen für die Zustimmung erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Formuliere für eure Präsentation eine Empfehlung mit Einwand und überprüfbarem Erfolgskriterium.",
+        "hints": [
+          "Welche Rolle spielt „Konfliktprojekt“ in diesem Fall?",
+          "Welcher Einwand oder welche Grenze könnte dein Ergebnis verändern?"
+        ],
+        "model": "Eine gemeinsame Meldestelle am Nil könnte die Planung verbessern. Staaten könnten einseitige Offenlegung fürchten. Ich empfehle wechselseitige Berichte und würde nach einem Jahr prüfen, ob alle vereinbarten Meldetermine eingehalten wurden.",
+        "criteria": [
+          "Auf die konkrete Aufgabenstellung eingegangen",
+          "Wissen zu „Konfliktprojekt“ auf den Fall übertragen",
+          "Ergebnis mit einem Beleg, einer Grenze oder einem Einwand begründet"
+        ]
+      }
+    },
+    "kriterien": {
+      "title": "Projektkonferenz",
+      "steps": [
+        "Grenzt Frage und Zeitraum ein.",
+        "Prüft gegensätzliche Quellen.",
+        "Visualisiert Chancen und Hindernisse.",
+        "Diskutiert die Empfehlung und überarbeitet sie."
+      ]
+    }
+  }
+]

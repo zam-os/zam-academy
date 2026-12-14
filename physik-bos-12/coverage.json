@@ -1,0 +1,634 @@
+{
+  "curriculum": {
+    "T": "https://www.lehrplanplus.bayern.de/fachlehrplan/bos/12/physik/t",
+    "ABU": "https://www.lehrplanplus.bayern.de/fachlehrplan/bos/12/physik/abu"
+  },
+  "checked": "2026-12-13",
+  "curriculum_sha256": {
+    "T": "f923d3e0a443bba32b60a04075ec0de38627af1fc96d141c4c8cd70418827e27",
+    "ABU": "53f73f9aa27a8185043bf3810353a0d08752c101c0d9209738722f1c3c71b721"
+  },
+  "areas": [
+    {
+      "track": "T",
+      "lb": 1,
+      "title": "Beschreibung von Bewegungen",
+      "hours": 18,
+      "anchor": "119482"
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "title": "Dynamik, Newton'sche Gesetze",
+      "hours": 17,
+      "anchor": "119485"
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "title": "Energie und Arbeit",
+      "hours": 14,
+      "anchor": "119488"
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "title": "Kreisbewegung",
+      "hours": 17,
+      "anchor": "119500"
+    },
+    {
+      "track": "T",
+      "lb": 5,
+      "title": "Mechanische Schwingungen und Wellen",
+      "hours": 46,
+      "anchor": "119489"
+    },
+    {
+      "track": "T",
+      "lb": 6,
+      "title": "Klassische Felder",
+      "hours": 34,
+      "anchor": "119502"
+    },
+    {
+      "track": "T",
+      "lb": 7,
+      "title": "Elektromagnetische Induktion",
+      "hours": 22,
+      "anchor": "119487"
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "title": "Geradlinige Bewegung",
+      "hours": 20,
+      "anchor": "119615"
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "title": "Dynamik, Newton'sche Gesetze",
+      "hours": 10,
+      "anchor": "119597"
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "title": "Kreisbewegung",
+      "hours": 14,
+      "anchor": "119618"
+    },
+    {
+      "track": "ABU",
+      "lb": 4,
+      "title": "Energie, Arbeit und Leistung",
+      "hours": 12,
+      "anchor": "119610"
+    }
+  ],
+  "rows": [
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "ermitteln aus Stroboskopbildern krummlinig bewegter Körper, die in ihrer Alltagserfahrung vorkommen, nach Festlegung eines geeigneten Bezugssystems Orte und Ortsänderungen durch Messen und ziehen anhand unterschiedlicher Zeitauflösungen der Bilder Rückschlüsse auf Betrag und Richtung mittlerer und momentaner Geschwindigkeiten.",
+      "lessons": [
+        "bw-stroboskop",
+        "bw-schraeg"
+      ],
+      "status": "implemented",
+      "evidence": "Compare chord and tangent directions at different flash intervals and read coordinates from simulated video frames."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "planen einfache Experimente zu gleichförmigen und beschleunigten linearen Bewegungen und führen diese mit dem Ziel durch, funktionale Abhängigkeiten zwischen zwei kinematischen Größen zu formulieren oder zu bestätigen. Dazu werten sie ihre Messdaten vorteilhaft in Tabellen oder geeigneten Diagrammen aus und führen Abhängigkeiten, ggf. auch mit transformierten Werten, auf direkte Proportionalitäten zurück.",
+      "lessons": [
+        "bw-gleichfoermig",
+        "bw-beschleunigt",
+        "bw-versuch"
+      ],
+      "status": "supported",
+      "evidence": "The notebook and transformed data plots prepare an experiment. Students plan and carry out a real measurement in class."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "erstellen und interpretieren Zeit-Ort‑, Zeit-Geschwindigkeit‑ und Zeit-Beschleunigung‑Diagramme von linearen Bewegungen, auch mit nicht konstanter Beschleunigung in alltagsrelevanten Kontexten. Sie stellen Zusammenhänge zwischen diesen Diagrammen her, um Aussagen über Orts‑, Geschwindigkeits‑ und Beschleunigungsänderungen sowie über mittlere und momentane Geschwindigkeits‑ und Beschleunigungswerte zu treffen. Dabei setzen sie elementare geometrische und analytische Verfahren zur Berechnung von Maßzahlen von Flächeninhalten und Steigungen ein.",
+      "lessons": [
+        "bw-diagramme",
+        "bw-nicht-konstant",
+        "bw-freier-fall"
+      ],
+      "status": "implemented",
+      "evidence": "Connect slopes and signed areas across position, velocity and acceleration graphs. Compare constant acceleration with changing acceleration."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "verwenden lineare und quadratische Funktionen zur quantitativen Beschreibung geradliniger Bewegungen aus ihrer Lebensumwelt, deuten die dabei auftretenden Parameter im jeweiligen Sachzusammenhang physikalisch und legen einen sinnvollen Gültigkeitsbereich ihrer Modellierung fest. Auf der Grundlage abgeschätzter und berechneter Werte beurteilen und bewerten sie auch kritische Situationen im Straßenverkehr.",
+      "lessons": [
+        "bw-gleichfoermig",
+        "bw-beschleunigt",
+        "bw-verkehr"
+      ],
+      "status": "implemented",
+      "evidence": "Interpret initial values and determine when a braking or overtaking model stops applying."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "führen krummlinige Bewegungen, exemplarisch aus dem Bereich des Sports, auf einen schiefen Wurf zurück. Um das Bewegungsverhalten unter Verwendung von Vektoren und Koordinatengleichungen zu prognostizieren, legen sie geeignete Bezugssysteme fest und überprüfen ihre Prognosen beispielsweise unter Einsatz der digitalen Videoanalyse.",
+      "lessons": [
+        "bw-wurf",
+        "bw-schraeg"
+      ],
+      "status": "supported",
+      "evidence": "Resolve launch velocity, predict coordinates and plan a video comparison. Students record and analyse the actual flight in class."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "treffen Vorhersagen über die Änderung der Geschwindigkeit eines Körpers durch eine Kraftwirkung und überprüfen diese durch selbst geplante und durchgeführte Experimente. Sie verwenden dabei geeignete Messwerterfassungssysteme, wie z. B. die Videoanalyse und stellen ihre Ergebnisse sprachlich, grafisch und mathematisch dar.",
+      "lessons": [
+        "dy-newton2",
+        "dy-atwood"
+      ],
+      "status": "supported",
+      "evidence": "Predict changes in velocity and plan a controlled force experiment. Recording motion and testing the prediction require classroom equipment."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "setzen bei der Betrachtung von alltagsnahen Situationen (z. B. Fahrt mit einem Personenaufzug) gezielt die Newton'schen Gesetze ein, um die Auswirkungen von Kräften auf den Bewegungszustand eines Körpers vorherzusagen. Im Rahmen ihrer Aussagen ermitteln sie die Kraft, die bei dem jeweiligen Körper den Bewegungszustand verändert, indem sie rechnerische und zeichnerische Strategien mithilfe von Kräfteplänen verfolgen.",
+      "lessons": [
+        "dy-traegheit",
+        "dy-newton2",
+        "dy-kraefteplan"
+      ],
+      "status": "implemented",
+      "evidence": "Resolve forces on an isolated body and explain the elevator scale reading."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "treffen physikalisch fundierte Vorhersagen über reibungsbehaftete bzw. reibungsfreie Bewegungsabläufe bei ausgewählten Beispielen, insbesondere die Bergauf‑ und Bergabbewegung von Fahrzeugen mit oder ohne eigenen Antrieb entlang einer geneigten Ebene sowie die Atwood'sche Fallmaschine.",
+      "lessons": [
+        "dy-reibung",
+        "dy-ebene",
+        "dy-atwood"
+      ],
+      "status": "implemented",
+      "evidence": "Compare drive, drag and slope forces. Draw both force diagrams and change the hanging masses."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "analysieren die Kraftwirkungen und die damit verbundenen Impulsänderungen bei ein‑ und zweidimensionalen Stoßvorgängen unter Anwendung des Wechselwirkungsprinzips. Dabei ermitteln sie die Impulsänderungen der beteiligten Stoßpartner bei zweidimensionalen Vorgängen zeichnerisch und bei eindimensionalen Vorgängen zeichnerisch und rechnerisch, um damit z. B. Geschwindigkeitsänderungen und dabei auftretende Beschleunigungen beim Zusammenstoß von Fahrzeugen zu diskutieren.",
+      "lessons": [
+        "dy-impuls",
+        "dy-stoss2d"
+      ],
+      "status": "implemented",
+      "evidence": "Calculate one-dimensional momentum changes and draw the changes in the momentum triangle for an oblique impact."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "beschreiben bei mechanischen Vorgängen in Alltagssituationen die auftretenden Energieumwandlungen zwischen unterschiedlichen Formen mechanischer Energie verbal und anhand geeigneter grafischer Darstellungen. Sie bilanzieren diese quantitativ unter Anwendung des Prinzips der Energieerhaltung, um beispielsweise das Bewegungsverhalten von Körpern vorherzusagen, z. B. Höhe eines Stabhochsprungs, maximal erreichbare Geschwindigkeit eines Speedski-Fahrers. Dabei beziehen sie die Größe Arbeit in ihre Überlegungen und Berechnungen mit ein.",
+      "lessons": [
+        "en-energieformen",
+        "en-arbeit",
+        "en-erhaltung"
+      ],
+      "status": "implemented",
+      "evidence": "Use the energy diagram and work terms to predict speeds and heights."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "bestimmen mithilfe elementarer geometrischer Überlegungen die verrichtete Arbeit als Maßzahl des Flächeninhalts der Fläche unter dem Graphen im gegebenen Weg-Kraft-Diagramm auch für Situationen, in denen nicht konstante Kräfte entlang eines Weges wirken, um damit die zu verrichtende Arbeit abzuschätzen, z. B. beim Spannen einer Feder oder beim Beschleunigen eines Fahrzeugs unter Einbeziehung des Luftwiderstands.",
+      "lessons": [
+        "en-flaeche"
+      ],
+      "status": "implemented",
+      "evidence": "Compare rectangles, triangles and trapezoids under force curves."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "setzen den Energieerhaltungssatz zusätzlich zum Impulserhaltungssatz und dem Kraftkonzept vorteilhaft ein, um realitätsnahe Situationen (z. B. Loopingfahrt, zentraler Zusammenstoß zweier Fahrzeuge) quantitativ zu analysieren und präsentieren ihre Ergebnisse unter sicherer Verwendung der physikalischen Fachsprache.",
+      "lessons": [
+        "en-kombi"
+      ],
+      "status": "supported",
+      "evidence": "Analyse a collision and a vertical loop. The written explanation prepares a presentation to the class."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "führen Drehbewegungen von Körpern aus ihrer Alltagserfahrung (z. B. Windrad, Karussell, Datenträger) auf Kreisbewegungen punktförmiger Körper mit konstanter Winkelgeschwindigkeit zurück. Sie verwenden die Größen Umlaufdauer, Frequenz, Bahnradius, Drehwinkel, Bahn‑ und Winkelgeschwindigkeit sowie Zusammenhänge zwischen diesen Größen zur quantitativen Beschreibung dieser Bewegungen und erklären ihre Dynamik mithilfe der Zentripetalbeschleunigung bzw. der Zentripetalkraft.",
+      "lessons": [
+        "kb-groessen",
+        "kb-zentripetal"
+      ],
+      "status": "implemented",
+      "evidence": "Link angular motion to tangential speed and inward acceleration."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "zeigen durch die Auswertung von Messreihen die Zusammenhänge zwischen den Größen Radialbeschleunigung, Radialkraft, Winkelgeschwindigkeit und Radius auf. Dabei formulieren sie mathematische Zusammenhänge unter Verwendung der Newton'schen Gesetze.",
+      "lessons": [
+        "kb-messreihe"
+      ],
+      "status": "implemented",
+      "evidence": "Vary radius and angular speed and linearise the force data."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "beschreiben Bewegungen von Körpern aus dem Bereich des Straßenverkehrs als Kreisbewegungen mit konstanten Winkelgeschwindigkeiten und ermitteln die Kräfte, die an einem Körper angreifen und in ihrer Summe als Zentripetalkraft wirken. Auf Grundlage dieser Analysen und geeigneter berechneter Werte hinterfragen und beurteilen sie die Notwendigkeit von Geschwindigkeitsbegrenzungen im Straßenverkehr und Kurvenüberhöhungen.",
+      "lessons": [
+        "kb-ueberhoehung"
+      ],
+      "status": "implemented",
+      "evidence": "Compare lateral grip demand with available friction and resolve the tilted normal force."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "modellieren mithilfe des Gravitationsgesetzes von Newton die Bewegung von natürlichen und künstlichen Himmelskörpern (Satelliten) als Kreisbewegung mit konstanter Winkelgeschwindigkeit. Sie beurteilen die Einsatzmöglichkeiten von Satelliten, z. B. Nachrichtenübertragung, Navigation, Wetterbeobachtung, Kartografie.",
+      "lessons": [
+        "kb-orbit"
+      ],
+      "status": "implemented",
+      "evidence": "Balance gravity and centripetal demand and assess orbit choices."
+    },
+    {
+      "track": "T",
+      "lb": 5,
+      "competence": "beschreiben Schwingungen mit den physikalischen Größen Amplitude, Periodendauer sowie Frequenz und bestimmen diese Größen in selbst geplanten und durchgeführten Experimenten unter Verwendung eines geeigneten Messverfahrens, z. B. digitale Videoanalyse, Bewegungssensor.",
+      "lessons": [
+        "sw-messen"
+      ],
+      "status": "supported",
+      "evidence": "The measurement model and recording sheet prepare a learner-designed experiment. Sensor operation, data acquisition and repetition happen in class."
+    },
+    {
+      "track": "T",
+      "lb": 5,
+      "competence": "modellieren unter Berücksichtigung der Anfangsbedingungen die zeitliche Entwicklung von Orts‑, Geschwindigkeits‑ und Beschleunigungskoordinaten harmonisch schwingender Körper mit trigonometrischen Funktionen. Sie verwenden für die Beschreibung harmonischer Schwingungen auch Zeigerdiagramme.",
+      "lessons": [
+        "sw-phase"
+      ],
+      "status": "implemented",
+      "evidence": "Link a rotating phase vector to timed displacement, velocity and acceleration."
+    },
+    {
+      "track": "T",
+      "lb": 5,
+      "competence": "identifizieren bei schwingenden Systemen diejenigen Größen, von denen die Periodendauer abhängt und ermitteln mithilfe gezielter grafischer Auswertungen die auftretenden funktionalen Zusammenhänge.",
+      "lessons": [
+        "sw-pendel"
+      ],
+      "status": "implemented",
+      "evidence": "Compare linearised diagrams and identify the dependence of period on pendulum parameters."
+    },
+    {
+      "track": "T",
+      "lb": 5,
+      "competence": "ermitteln bei periodischen Bewegungen die rücktreibende Kraft (Rückstellkraft) und begründen beim Vorliegen eines linearen Kraftgesetzes, dass es sich bei der betrachteten Bewegung um eine harmonische Schwingung handelt, z. B. Federschwerependel, Fadenpendel, Flüssigkeitspendel. Sie identifizieren die Richtgröße harmonischer Schwingungen und stellen Zusammenhänge zwischen dieser und anderen charakteristischen Schwingungsgrößen (Eigenfrequenz, Periodendauer, Schwingungsenergie, Amplitude, Masse) her.",
+      "lessons": [
+        "sw-pendel"
+      ],
+      "status": "implemented",
+      "evidence": "Establish the restoring law for springs, short-angle pendulums and U-tubes."
+    },
+    {
+      "track": "T",
+      "lb": 5,
+      "competence": "erklären die bei Schwingungen ablaufenden Energieumwandlungen und stellen die schwingungsrelevanten Energieformen sowie die gesamte Schwingungsenergie in Abhängigkeit von der Zeit und der Elongation grafisch dar. Auf Grundlage des Energieerhaltungsprinzips führen sie quantitative Energiebetrachtungen durch und erklären qualitativ Dämpfungseffekte, z. B. bei Schwingungsdämpfern.",
+      "lessons": [
+        "sw-energie"
+      ],
+      "status": "implemented",
+      "evidence": "Follow energy exchange and infer the effect of damping."
+    },
+    {
+      "track": "T",
+      "lb": 5,
+      "competence": "beschreiben die Entstehung und das Ausbreitungsverhalten von Longitudinal‑ und Transversalwellen. Sie veranschaulichen grafisch die Phasenlagen zu bestimmten Zeitpunkten und treffen quantitative Vorhersagen über das räumliche Fortschreiten der Welle sowie über das Schwingungsverhalten an einem festen Ort. Dabei nutzen sie Zeigerdiagramme und die Gleichung einer fortschreitenden linearen Welle.",
+      "lessons": [
+        "sw-welle"
+      ],
+      "status": "implemented",
+      "evidence": "Compare snapshots with the propagation of one phase."
+    },
+    {
+      "track": "T",
+      "lb": 5,
+      "competence": "prognostizieren den Einfluss von Hindernissen auf das Phänomen der Beugung einer ebenen Wellenfront. Bei einem Einfachspalt verschiedener Breite nutzen sie dafür das Huygens'sche Prinzip sowie das Superpositionsprinzip und stellen anhand von Simulationen oder auch Experimenten einen qualitativen Zusammenhang zwischen der Veränderung der ebenen Wellenfront und der Spaltbreite her.",
+      "lessons": [
+        "sw-beugung"
+      ],
+      "status": "implemented",
+      "evidence": "Vary slit width and explain the fronts qualitatively."
+    },
+    {
+      "track": "T",
+      "lb": 5,
+      "competence": "führen quantitative Betrachtungen zu Interferenzexperimenten durch. Bei Doppelspaltversuchen bzw. zwei kohärent schwingenden Erregern entscheiden sie durch Rechnung, auch mithilfe von Zeigerdiagrammen, an welchen Orten Interferenzmaxima und Interferenzminima bestimmter Ordnung auftreten. Bei zwei entgegenlaufenden Wellenzügen stellen sie einen Zusammenhang zwischen der Lage von Knoten und Bäuchen bei der resultierenden stehenden Welle und der Wellenlänge der Wellenzüge her.",
+      "lessons": [
+        "sw-interferenz",
+        "sw-resonator"
+      ],
+      "status": "implemented",
+      "evidence": "Use path difference and phase vectors, then relate node distance to wavelength."
+    },
+    {
+      "track": "T",
+      "lb": 5,
+      "competence": "erklären qualitativ das Phänomen der Resonanz schwingungsfähiger Körper bei diskreten Frequenzwerten anhand von Experimenten oder Animationen und beurteilen Maßnahmen, um Resonanzeffekte bei Alltagsphänomenen zu beeinflussen, z. B. Funktionsweise von Musikinstrumenten, Vibrationen bei Fahrzeugen oder Maschinen.",
+      "lessons": [
+        "sw-resonator"
+      ],
+      "status": "implemented",
+      "evidence": "Explain resonance and identify ways of changing the response."
+    },
+    {
+      "track": "T",
+      "lb": 5,
+      "competence": "erläutern für den Fall eindimensionaler Eigenschwingungen das Zustandekommen von Resonanzschwingungen durch die mathematische Betrachtung der Phasenausbreitung. Dabei unterscheiden sie Reflexionen am festen und losen Ende und stellen einen quantitativen Zusammenhang zwischen den Abmessungen eindimensionaler Resonatoren und möglichen Eigenfrequenzen her, um beispielsweise die Tonerzeugung in Orgelpfeifen nachzuvollziehen.",
+      "lessons": [
+        "sw-resonator"
+      ],
+      "status": "implemented",
+      "evidence": "Use reflection phases and boundary conditions to calculate pipe modes."
+    },
+    {
+      "track": "T",
+      "lb": 6,
+      "competence": "fertigen für klassische Felder auf Grundlage experimenteller Befunde oder auch unter Einsatz geeigneter Computersoftware aussagekräftige Feldlinienbilder an. Im Falle von Quellenfeldern verwenden sie dazu insbesondere das ihnen vertraute Superpositionsprinzip. Auf Basis der gewonnenen Feldlinienbilder treffen sie fundierte qualitative Aussagen über spezifische Eigenschaften der analysierten Felder, insbesondere Homogenität und Symmetrie.",
+      "lessons": [
+        "fe-feldlinien",
+        "fe-coulomb",
+        "fe-magnet"
+      ],
+      "status": "implemented",
+      "evidence": "Construct and interpret field pictures using local directions and superposition."
+    },
+    {
+      "track": "T",
+      "lb": 6,
+      "competence": "berechnen ausgehend von einer allgemeinen Feldstärkedefinition die elektrische Feldstärke bzw. die magnetische Flussdichte in einem Raumpunkt im Feld mithilfe der Kraftwirkung auf eine Probeladung bzw. einen stromdurchflossenen Leiter.",
+      "lessons": [
+        "fe-coulomb",
+        "fe-magnet"
+      ],
+      "status": "implemented",
+      "evidence": "Calculate field strength or flux density from electric or magnetic force."
+    },
+    {
+      "track": "T",
+      "lb": 6,
+      "competence": "gewinnen im Falle von homogenen klassischen Quellfeldern aus den Größen Lageenergie und Kraft die funktionalen Abhängigkeiten der feldbeschreibenden Größen Potenzial und Feldstärke. Dazu gehen sie mit den entsprechenden mathematischen Zusammenhängen sicher um.",
+      "lessons": [
+        "fe-potenzial"
+      ],
+      "status": "implemented",
+      "evidence": "Use work and potential difference in a uniform field."
+    },
+    {
+      "track": "T",
+      "lb": 6,
+      "competence": "modellieren den Bewegungsablauf makroskopischer, elektrisch geladener Körper im homogenen elektrostatischen Feld. Dazu setzen sie gezielt ihnen vertraute Prinzipien wie etwa den Energieerhaltungssatz, die Newton'schen Gesetze oder auch die ungestörte Überlagerung von Bewegungen und Arbeitsweisen wie das Erstellen von Kräfteplänen ein.",
+      "lessons": [
+        "fe-bewegung"
+      ],
+      "status": "implemented",
+      "evidence": "Apply Newton’s law and independent component motions to a charged macroscopic body."
+    },
+    {
+      "track": "T",
+      "lb": 6,
+      "competence": "berechnen relevante Größen (Kapazität, Ladung und Energieinhalt von Kondensatoren mit und ohne Dielektrika), um die Dimensionierung von Kondensatoren für vorgegebene Einsatzbereiche als Ladungs‑ oder Energiespeicher abzuschätzen. Dabei berücksichtigen sie verschiedene Bauformen von Kondensatoren, z. B. Drehkondensatoren, Elektrolytkondensatoren, Superkondensatoren.",
+      "lessons": [
+        "fe-kondensator"
+      ],
+      "status": "implemented",
+      "evidence": "Compare capacitor constructions and calculate energy, charge and capacitance."
+    },
+    {
+      "track": "T",
+      "lb": 6,
+      "competence": "planen Experimente zum Kondensator (z. B. Bestimmung der Entladekurve), und führen diese mit dem Ziel durch, signifikante Größen wie Kapazität, Ladung und Energieinhalt unter sicherer Verwendung elektronischer Messgeräte zu ermitteln (auch indirekt).",
+      "lessons": [
+        "fe-entladung"
+      ],
+      "status": "supported",
+      "evidence": "The lesson prepares a circuit and evaluates a simulated discharge. Learners assemble and operate instruments with their teacher."
+    },
+    {
+      "track": "T",
+      "lb": 7,
+      "competence": "ermitteln aus vorgegebenen und experimentell gewonnenen t‑Φ‑Diagrammen den zeitlichen Verlauf der Induktionsspannung. Sie nutzen dabei das Induktionsgesetz und ihre mathematischen Kenntnisse hinsichtlich der Differenzialrechnung.",
+      "lessons": [
+        "in-fluss",
+        "in-generator"
+      ],
+      "status": "implemented",
+      "evidence": "Derive signed voltage from the slope of flux and compare phase curves."
+    },
+    {
+      "track": "T",
+      "lb": 7,
+      "competence": "berechnen Induktionsspannungen mit dem Induktionsgesetz für die Sonderfälle einer zeitlich konstanten magnetischen Flussdichte bzw. einer zeitlich konstanten, vom Magnetfeld durchsetzten Fläche, um die Erzeugung von Spannungen in technisch anwendbaren Größenordnungen zu realisieren.",
+      "lessons": [
+        "in-fluss",
+        "in-generator"
+      ],
+      "status": "implemented",
+      "evidence": "Compare changes in field, area and orientation and calculate the resulting voltage."
+    },
+    {
+      "track": "T",
+      "lb": 7,
+      "competence": "beschreiben für Stromkreise, die eine Spule enthalten, den zeitlichen Verlauf von Spannungen und Stromstärken beim Ein‑ und Ausschalten qualitativ und beurteilen bei technischen Anwendungen Nutzen und Risiken hoher Induktionsspannungen bei Ausschaltvorgängen unter Einbeziehung des Energieinhaltes des Magnetfeldes einer Spule. Bei Einschaltvorgängen ermitteln sie unter Verwendung des Induktionsgesetzes Induktivitäten und Leitungswiderstände realer Spulen.",
+      "lessons": [
+        "in-spule"
+      ],
+      "status": "implemented",
+      "evidence": "Use initial slope and steady current to infer inductance and resistance and explain switching effects."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "ermitteln aus Stroboskopbildern von geradlinig bewegten Körpern, die in ihrer Alltagserfahrung vorkommen, nach Festlegung eines geeigneten Bezugssystems Orte und Ortsänderungen durch Messen und ziehen anhand unterschiedlicher Zeitauflösungen der Bilder Rückschlüsse über den Betrag mittlerer und momentaner Geschwindigkeiten.",
+      "lessons": [
+        "bw-stroboskop",
+        "bw-gleichfoermig"
+      ],
+      "status": "implemented",
+      "evidence": "Read positions on the straight path, count time intervals and compare average and instantaneous speed."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "planen unter Anleitung einfache Experimente zu gleichförmigen und gleichmäßig beschleunigten linearen Bewegungen und führen diese mit dem Ziel durch, funktionale Abhängigkeiten zwischen zwei kinematischen Größen zu formulieren oder zu bestätigen. Dazu werten sie ihre Messdaten vorteilhaft in Tabellen oder geeigneten Diagrammen aus und führen Abhängigkeiten, ggf. auch mit transformierten Werten, auf direkte Proportionalitäten zurück.",
+      "lessons": [
+        "bw-versuch",
+        "bw-beschleunigt",
+        "bw-freier-fall"
+      ],
+      "status": "supported",
+      "evidence": "Guided setup and a squared-time graph prepare a real linear motion experiment with the teacher."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "verbalisieren und interpretieren in Diagrammen dargestellte Bewegungsabläufe, die auf Alltagssituationen basieren. Sie verwenden Koordinatengleichungen und führen einfache Berechnungen durch, um ihre Ergebnisse in Bezug auf situationsgerechtes, vorausschauendes, ressourcenschonendes und umweltbewusstes Verhalten im Straßenverkehr anzuwenden.",
+      "lessons": [
+        "bw-gleichfoermig",
+        "bw-beschleunigt",
+        "bw-verkehr"
+      ],
+      "status": "implemented",
+      "evidence": "Describe travel graphs and use relative speed and stopping distance to discuss anticipatory driving."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "bewerten z. B. kritische Situationen im Straßenverkehr, indem sie die Maßzahl des Flächeninhaltes der Fläche unter dem Graphen im Zeit-Geschwindigkeit‑ bzw. im Zeit-Beschleunigung-Diagramm von alltäglichen Bewegungsvorgängen abschätzen und diese als Wert für den zurückgelegten Weg bzw. die Geschwindigkeitsänderung interpretieren.",
+      "lessons": [
+        "bw-diagramme",
+        "bw-verkehr"
+      ],
+      "status": "implemented",
+      "evidence": "Interpret velocity and acceleration areas for a braking manoeuvre."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "competence": "setzen bei der Betrachtung von alltagsnahen Situationen (z. B. der Fahrt mit einem Personenaufzug) gezielt die Newton'schen Gesetze ein, um die qualitativen Auswirkungen von Kräften auf den Bewegungszustand eines Körpers vorherzusagen. Im Rahmen ihrer Aussagen ermitteln sie die Kraft, die bei dem jeweiligen Körper den Bewegungszustand verändert, indem sie zeichnerische Strategien mithilfe von Kräfteplänen verfolgen.",
+      "lessons": [
+        "dy-traegheit",
+        "dy-newton2",
+        "dy-kraefteplan"
+      ],
+      "status": "implemented",
+      "evidence": "Use force diagrams to predict the direction of acceleration in everyday settings."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "competence": "berechnen die Werte der dynamischen Größen Kraft, Masse und Beschleunigung, um zum Beispiel die Bedeutung von Knautschzonen, Aufpralldämpfern oder die Polsterung von Sturzhelmen für den Personenschutz zu beurteilen.",
+      "lessons": [
+        "dy-newton2",
+        "dy-knautschzone"
+      ],
+      "status": "implemented",
+      "evidence": "Relate mass and stopping distance to the deceleration and average force in the model."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "competence": "treffen physikalisch fundierte Vorhersagen über reibungsbehaftete bzw. reibungsfreie Bewegungsabläufe an ausgewählten Beispielen, insbesondere die Bewegung von Fahrzeugen entlang einer geneigten Ebene.",
+      "lessons": [
+        "dy-reibung",
+        "dy-ebene"
+      ],
+      "status": "implemented",
+      "evidence": "Compare powered and unpowered motion on a slope with and without resistance."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "competence": "führen einfache Drehbewegungen von Körpern aus ihrer Alltagserfahrung (z. B. Windrad) auf Kreisbewegungen punktförmiger Körper mit konstanter Winkelgeschwindigkeit zurück. Sie verwenden die Größen Umlaufdauer, Frequenz, Bahnradius, Drehwinkel, Bahn‑ und Winkelgeschwindigkeit sowie Zusammenhänge zwischen diesen Größen zur quantitativen Beschreibung dieser Bewegungen und erklären ihre Dynamik mithilfe der Zentripetalbeschleunigung bzw. der Zentripetalkraft.",
+      "lessons": [
+        "kb-groessen",
+        "kb-zentripetal"
+      ],
+      "status": "implemented",
+      "evidence": "Link angular motion to tangential speed and inward acceleration."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "competence": "zeigen durch die Auswertung von Messreihen die Zusammenhänge zwischen den Größen Radialbeschleunigung, Radialkraft, Winkelgeschwindigkeit und Radius auf. Dabei formulieren sie mathematische Zusammenhänge unter Verwendung der Newton'schen Gesetze.",
+      "lessons": [
+        "kb-messreihe"
+      ],
+      "status": "implemented",
+      "evidence": "Vary radius and angular speed and linearise the force data."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "competence": "beschreiben Bewegungen von Körpern aus dem Bereich des Straßenverkehrs als Kreisbewegungen mit konstanten Winkelgeschwindigkeiten und ermitteln die Kräfte, die an einem Körper angreifen und in ihrer Summe als Zentripetalkraft wirken. Auf Grundlage dieser Analysen und geeigneter, berechneter Werte hinterfragen und beurteilen sie die Notwendigkeit von Geschwindigkeitsbegrenzungen.",
+      "lessons": [
+        "kb-kurve"
+      ],
+      "status": "implemented",
+      "evidence": "Compare available grip and centripetal demand in a flat bend. Discuss the limits of a speed estimate."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "competence": "erläutern die Bedeutung von Schutzeinrichtungen und die Notwendigkeit der Angabe von Höchstdrehzahlen, z. B. bei Maschinen mit rotierenden Teilen.",
+      "lessons": [
+        "kb-schutz"
+      ],
+      "status": "implemented",
+      "evidence": "Explain the squared speed dependence of radial load and the distinct roles of a guard and a speed limit."
+    },
+    {
+      "track": "ABU",
+      "lb": 4,
+      "competence": "beschreiben insbesondere bei mechanischen Vorgängen in Alltagssituationen die dabei auftretenden Energieumwandlungen zwischen unterschiedlichen Formen mechanischer Energie. Hierbei verwenden sie die physikalische Fachsprache und trennen bewusst die Begriffe von denen der Alltagssprache.",
+      "lessons": [
+        "en-energieformen",
+        "en-arbeit"
+      ],
+      "status": "implemented",
+      "evidence": "Explain energy transfers in technical language and distinguish energy from work."
+    },
+    {
+      "track": "ABU",
+      "lb": 4,
+      "competence": "bestimmen mithilfe elementarer geometrischer Überlegungen die verrichtete Arbeit als Maßzahl des Flächeninhalts unter dem Graphen im gegebenen Weg-Kraft-Diagramm auch für Situationen, in denen nicht konstante Kräfte entlang eines Weges wirken, um damit die zu verrichtende Arbeit (z. B. beim Spannen einer Feder oder beim Beschleunigen unter Einbeziehung des Luftwiderstandes eines Fahrzeugs) zu berechnen.",
+      "lessons": [
+        "en-flaeche"
+      ],
+      "status": "implemented",
+      "evidence": "Compare rectangles, triangles and trapezoids under force curves."
+    },
+    {
+      "track": "ABU",
+      "lb": 4,
+      "competence": "berechnen Lösungen für alltagsrelevante Problemstellungen mithilfe der Größen Kraft, Energie, Arbeit und Leistung auch unter Einbeziehung des Wirkungsgrades. Dabei setzen sie den Energieerhaltungssatz vorteilhaft ein. Sie führen dabei sicher Einheitenumrechnungen durch.",
+      "lessons": [
+        "en-erhaltung",
+        "en-leistung",
+        "en-wirkungsgrad"
+      ],
+      "status": "implemented",
+      "evidence": "Combine conservation with power and efficiency, converting between kWh and MJ."
+    },
+    {
+      "track": "ABU",
+      "lb": 4,
+      "competence": "erläutern die Auswirkungen des Energietransports und der Energieumwandlung, indem sie mithilfe der Größen Arbeit, Energie und Leistung unter Berücksichtigung des Wirkungsgrades Berechnungen durchführen, um die Bedeutung der effizienten Energienutzung für Mensch und Umwelt einzuschätzen.",
+      "lessons": [
+        "en-effizienz",
+        "en-wirkungsgrad"
+      ],
+      "status": "implemented",
+      "evidence": "Compare the electricity demand of pumps providing the same output and assess environmental implications."
+    }
+  ],
+  "optional_lessons": [],
+  "school_type": "bos",
+  "subject": "physik",
+  "grade": 12
+}

@@ -1,0 +1,690 @@
+[
+  {
+    "id": "reichweite",
+    "lb": 3,
+    "title": "Wie lange reichen Rohstoffe?",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Rohstoffvorkommen liegen oft weit von Verbrauchszentren entfernt. Reserven sind der unter heutigen Bedingungen wirtschaftlich gewinnbare Teil der bekannten Vorkommen. Der Ressourcenbegriff umfasst auch weitere Potenziale. Teile die Reserve durch die Jahresförderung, um die statische Reichweite zu bestimmen.",
+      "Schiefergas steckt in wenig durchlässigem Gestein. Hydraulisches Aufbrechen schafft Fließwege und kann Importe mindern. Wasserbedarf und mögliche Methanverluste belasten die Bilanz. Dämmung senkt den Bedarf, eine Wärmepumpe kann Gas durch Strom und Umweltwärme ersetzen."
+    ],
+    "workedExample": "120 Mio. t Reserve und 6 Mio. t Jahresförderung ergeben 20 Jahre. Halbiert sich die Förderung bei gleicher Reserve, steigt der Quotient auf 40 Jahre. Preisänderungen können die Reserve selbst verändern.",
+    "takeaway": "Statische Reichweite ist eine Momentaufnahme bei konstanten Annahmen.",
+    "sourceIds": [
+      "bgr",
+      "gas",
+      "roh"
+    ],
+    "quiz": {
+      "question": "Wie erhältst du die statische Reichweite eines Rohstoffs?",
+      "answer": "Reserve geteilt durch Jahresförderung.",
+      "wrong": [
+        "Weltverbrauch geteilt durch Reserve.",
+        "Gesamte Erdkruste geteilt durch Importe."
+      ],
+      "explanation": "Vorrat in Tonnen geteilt durch Tonnen pro Jahr ergibt Jahre."
+    },
+    "transferCheck": {
+      "question": "Warum kann die ausgewiesene Reserve trotz Abbau steigen?",
+      "answer": "Neue Technik macht weitere Vorkommen wirtschaftlich nutzbar.",
+      "wrong": [
+        "Die verbrauchten Mengen bilden sich jährlich nach.",
+        "Ein höherer Marktpreis macht die geologische Gesamtmenge größer."
+      ],
+      "explanation": "Die Grenze wirtschaftlicher Gewinnbarkeit ist veränderlich."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Drei Wege zum geringeren Verbrauch",
+      "instruction": "Ordne jeder Aussage die passende Kategorie zu. Prüfe danach deine Entscheidung.",
+      "categories": [
+        "Effizienz",
+        "Substitution",
+        "Suffizienz"
+      ],
+      "entries": [
+        {
+          "text": "Dämmung für dieselbe Raumtemperatur.",
+          "target": 0,
+          "feedback": "Der Bedarf je Leistung sinkt."
+        },
+        {
+          "text": "Geothermie ersetzt Gasheizung.",
+          "target": 1,
+          "feedback": "Die Wärmequelle wechselt."
+        },
+        {
+          "text": "Weniger Fläche beheizen.",
+          "target": 2,
+          "feedback": "Der Umfang der Nutzung sinkt."
+        }
+      ],
+      "conclusion": "Statische Reichweite ist eine Momentaufnahme bei konstanten Annahmen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Berechne die Reichweite bei 90 Mio. t und jährlich 5 Mio. t sowie 3 Mio. t.",
+        "hints": [
+          "Teile jeweils den Vorrat.",
+          "Vergleiche in Jahren."
+        ],
+        "model": "Es ergeben sich 18 und 30 Jahre. Die um 2 Mio. t geringere jährliche Entnahme verlängert die rechnerische Reichweite um zwölf Jahre.",
+        "criteria": [
+          "Quotienten gebildet",
+          "Einheiten genannt",
+          "Unterschied erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Importland plant Schiefergas für drei Jahrzehnte. Beurteile die Begründung „30 Jahre Reserve sichern uns ab“.",
+        "hints": [
+          "Prüfe Förderrate und Methan.",
+          "Welche Alternative senkt Nachfrage?"
+        ],
+        "model": "Die Förderrate kann schwanken. Selbst wirtschaftliche Förderung belastet durch Wasserbedarf und Leckagen. Ich würde erst Einsparpotenziale und alternative Wärmequellen mit dem Restbedarf vergleichen.",
+        "criteria": [
+          "Annahme geprüft",
+          "Umweltfolge genannt",
+          "Alternative gewichtet"
+        ]
+      }
+    },
+    "diagram": [
+      "Vorkommen",
+      "Gewinnung",
+      "Nutzung"
+    ],
+    "lab": "vorrat"
+  },
+  {
+    "id": "lithium",
+    "lb": 3,
+    "title": "Lithium, Wasser und Wertschöpfung",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Im Salar de Atacama im trockenen Norden Chiles wird lithiumhaltige Sole gefördert und in Becken konzentriert. Salzhaltige Tiefenwässer und Süßwasser sind zu unterscheiden. Ob und wie Entnahmen Feuchtgebiete beeinflussen, hängt von den lokalen Wasserwegen und langen Reaktionszeiten ab.",
+      "Die Kette führt vom Rohstoff über aufbereitete Lithiumverbindungen und Batteriezellen zum Fahrzeug. Weltweite Nachfrage kann Einnahmen schaffen, während Risiken für Weiden und Lagunen vor Ort bleiben. Prüfe Mitsprache indigener Gemeinden, Wasserbilanz und Verteilung der Erlöse."
+    ],
+    "workedExample": "Im Modell steigt der Exporterlös, während Brunnenstände sinken. Ohne Daten zu Niederschlag, Entnahmen anderer Nutzer und Grundwasserströmung lässt sich der Anteil eines Betriebs nicht bestimmen.",
+    "takeaway": "Verfolge Geld und Wasser auf unterschiedlichen räumlichen Ebenen.",
+    "sourceIds": [
+      "bgr",
+      "roh"
+    ],
+    "quiz": {
+      "question": "Warum sind Soleförderung und Süßwasserverbrauch getrennt zu bilanzieren?",
+      "answer": "Die Wässer unterscheiden sich in Salzgehalt und Nutzbarkeit.",
+      "wrong": [
+        "Jeder Liter entnommener Sole ersetzt genau einen Liter Trinkwasser.",
+        "Zwischen beiden kann nie ein Austausch stattfinden."
+      ],
+      "explanation": "Mögliche Verbindungen müssen hydrogeologisch untersucht werden."
+    },
+    "transferCheck": {
+      "question": "Eine Region exportiert mehr Lithium. Was belegt einen lokalen Entwicklungseffekt besser als der Exportwert?",
+      "answer": "Dauerhafte lokale Einkommen und kommunale Einnahmen.",
+      "wrong": [
+        "Die Zahl verkaufter Autos weltweit.",
+        "Der Börsenwert eines ausländischen Käufers."
+      ],
+      "explanation": "Entscheidend ist der lokal verfügbare Teil der Erlöse."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Den Batteriepfad lesen",
+      "instruction": "Ordne jeder Aussage die passende Kategorie zu. Prüfe danach deine Entscheidung.",
+      "categories": [
+        "Umwelt",
+        "Wirtschaft",
+        "Teilhabe"
+      ],
+      "entries": [
+        {
+          "text": "Ein Pegel an der Lagune fällt.",
+          "target": 0,
+          "feedback": "Gemessen wird eine Veränderung des Wasserhaushalts."
+        },
+        {
+          "text": "Ein Werk verarbeitet den Rohstoff im Land.",
+          "target": 1,
+          "feedback": "Eine Verarbeitungsstufe kommt hinzu."
+        },
+        {
+          "text": "Gemeinden bestimmen Messorte mit.",
+          "target": 2,
+          "feedback": "Sie wirken an der Kontrolle mit."
+        }
+      ],
+      "conclusion": "Verfolge Geld und Wasser auf unterschiedlichen räumlichen Ebenen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Skizziere einen Rohstoffstrom und einen gegenläufigen Geldstrom für Lithium.",
+        "hints": [
+          "Beginne beim Salar.",
+          "Wer zahlt wem?"
+        ],
+        "model": "Vom Salar gelangt Lithium über die Aufbereitung zum Zellwerk. Der Käufer bezahlt den Lieferanten. Nur ein Teil fließt über Löhne und Abgaben in die Region.",
+        "criteria": [
+          "Richtung richtig",
+          "Verarbeitung gezeigt",
+          "Verteilung eingeschränkt"
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile die Ausweitung bei fallenden Brunnenständen. Formuliere eine prüfbare Bedingung.",
+        "hints": [
+          "Suche eine Vergleichsreihe.",
+          "Wer kontrolliert die Daten?"
+        ],
+        "model": "Vor einer Ausweitung fordere ich unabhängige Messreihen auch außerhalb des Fördergebiets. Gemeinden sollten Schwellen und eine Drosselung vereinbaren. Exporterlöse allein rechtfertigen kein ungeklärtes Wasserrisiko.",
+        "criteria": [
+          "Datenbedarf begründet",
+          "Beteiligung geklärt",
+          "Urteil gefällt"
+        ]
+      }
+    },
+    "diagram": [
+      "Salzsee",
+      "Aufbereitung",
+      "Zellfertigung"
+    ]
+  },
+  {
+    "id": "pipeline",
+    "lb": 3,
+    "title": "Erdgas zwischen Kaspischem Meer und Adria",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Der Südliche Gaskorridor verbindet Aserbaidschan über Georgien und die Türkei mit Südosteuropa. Die Transadriatische Pipeline führt über Griechenland und Albanien durch die Adria nach Italien. Regionale Verteiler bringen Gas zu Betrieben und Haushalten.",
+      "Eine zusätzliche Quelle kann Abhängigkeit mindern. Transitstaaten und langfristige Lieferverträge erzeugen neue Bindungen. Hohe Baukosten verteilen sich auf die transportierte Menge. Bei sinkender Nachfrage können Leitungen unterausgelastet sein. Bau, Methanverluste und Verbrennung haben unterschiedliche Umweltfolgen."
+    ],
+    "workedExample": "Ein Netz hat zwei Eingänge, aber nur eine Verbindung zur Stadt. Der zweite Lieferstaat reduziert die Abhängigkeit beim Einkauf. Fällt das gemeinsame letzte Teilstück aus, helfen beide Eingänge der Stadt zunächst wenig.",
+    "takeaway": "Trenne Vielfalt der Lieferländer von Vielfalt der Transportwege.",
+    "sourceIds": [
+      "gas",
+      "strom"
+    ],
+    "quiz": {
+      "question": "Was ist ein Transitstaat im Gasnetz?",
+      "answer": "Ein Staat, durch den Gas in ein anderes Land weitergeleitet wird.",
+      "wrong": [
+        "Ausschließlich das Land des Verbrauchs.",
+        "Nur der Eigentümer des Gasfelds."
+      ],
+      "explanation": "Die Rolle ergibt sich aus dem Transportweg."
+    },
+    "transferCheck": {
+      "question": "Was geschieht mit festen Leitungskosten je Einheit, wenn die transportierte Menge halbiert wird?",
+      "answer": "Sie verdoppeln sich bei unveränderten Fixkosten.",
+      "wrong": [
+        "Sie halbieren sich.",
+        "Sie bleiben pro Einheit konstant."
+      ],
+      "explanation": "Dieselben Kosten verteilen sich auf weniger Einheiten."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Eine Trasse beurteilen",
+      "instruction": "Ordne jeder Aussage die passende Kategorie zu. Prüfe danach deine Entscheidung.",
+      "categories": [
+        "Geopolitik",
+        "Ökonomie",
+        "Ökologie"
+      ],
+      "entries": [
+        {
+          "text": "Verhandlungen über Durchleitungsrechte.",
+          "target": 0,
+          "feedback": "Sie betreffen staatlichen Einfluss."
+        },
+        {
+          "text": "Wenige Kunden tragen die Baukosten.",
+          "target": 1,
+          "feedback": "Es geht um die Auslastung."
+        },
+        {
+          "text": "Bei Leckagen entweicht Methan.",
+          "target": 2,
+          "feedback": "Das Gas wirkt in der Atmosphäre."
+        }
+      ],
+      "conclusion": "Trenne Vielfalt der Lieferländer von Vielfalt der Transportwege."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Verfolge den Korridor von Baku nach Italien und nenne zwei Transitländer.",
+        "hints": [
+          "Lies von rechts nach links.",
+          "Beachte die Adria."
+        ],
+        "model": "Von Aserbaidschan führt der Weg über Georgien und die Türkei nach Griechenland und Albanien, dann unter der Adria nach Italien.",
+        "criteria": [
+          "Start und Ziel genannt",
+          "Transit eingeordnet",
+          "Meer lokalisiert"
+        ]
+      },
+      "2": {
+        "prompt": "Vergleiche eine zweite Gasleitung mit Gebäudedämmung in einer importabhängigen Stadt.",
+        "hints": [
+          "Unterscheide Zugang und Bedarf.",
+          "Denke an langfristige Kosten."
+        ],
+        "model": "Eine unabhängige Leitung bietet eine Ausweichroute, bindet aber Kapital. Dämmung senkt Nachfrage und Emissionen im Betrieb. Bei sinkendem Bedarf priorisiere ich Dämmung und prüfe Spitzenlasten separat.",
+        "criteria": [
+          "Versorgung gewürdigt",
+          "Folgekosten geprüft",
+          "Priorität begründet"
+        ]
+      }
+    },
+    "diagram": [
+      "Förderland",
+      "Transit",
+      "Verbrauch"
+    ]
+  },
+  {
+    "id": "strom",
+    "lb": 3,
+    "title": "Wind und Sonne im deutschen Stromnetz",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Windräder an der Küste und Solardächer im Binnenland speisen wetterabhängig ein. Der Ersatz fossiler Erzeugung kann Emissionen senken. Für die Klimabilanz zählen auch Herstellung und die tatsächlich verdrängte Erzeugung. Leitungen verbinden Erzeugungsräume mit Verbrauchszentren.",
+      "Die Residuallast ist die Last abzüglich der hier betrachteten schwankenden Einspeisung. Bei einem Überschuss helfen flexible Verbraucher, Speicher oder Export. Bei Flaute und Dunkelheit braucht es verfügbare Reserven. Prüfe in SMARD Datum, Zeitschritt und Einheit einer deutschen Beispielwoche."
+    ],
+    "workedExample": "In einer Modellstunde verbraucht eine Gemeinde 80 MWh. Wind liefert 30 MWh, Sonne 20 MWh. Für diese Stunde fehlen 30 MWh. Verschiebt die Gemeinde 10 MWh Pumpenarbeit in eine Überschussstunde, bleiben 20 MWh zu decken.",
+    "takeaway": "Vergleiche Erzeugung und Bedarf am selben Ort und zur selben Zeit.",
+    "sourceIds": [
+      "energie",
+      "strom",
+      "net"
+    ],
+    "quiz": {
+      "question": "Was bedeutet negative Residuallast aus Wind und Sonne?",
+      "answer": "Die betrachtete Erzeugung übersteigt den Bedarf.",
+      "wrong": [
+        "Es fehlt Strom aus Speichern.",
+        "Der Stromverbrauch ist negativ."
+      ],
+      "explanation": "Die Differenz aus Last und Einspeisung fällt unter null."
+    },
+    "transferCheck": {
+      "question": "Ein Landkreis produziert jährlich so viel Strom, wie er nutzt. Warum kann er Importe brauchen?",
+      "answer": "Erzeugung und Bedarf können zeitlich auseinanderfallen.",
+      "wrong": [
+        "Jahressummen enthalten nur Sonnenstunden.",
+        "Strom aus Wind lässt sich nicht im Landkreis nutzen."
+      ],
+      "explanation": "Eine ausgeglichene Jahresbilanz garantiert keine Deckung jeder Stunde."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Ein kommunaler Energieplan",
+      "instruction": "Ordne jeder Aussage die passende Kategorie zu. Prüfe danach deine Entscheidung.",
+      "categories": [
+        "Erzeugen",
+        "Verschieben",
+        "Sparen"
+      ],
+      "entries": [
+        {
+          "text": "Solaranlage auf dem Schuldach.",
+          "target": 0,
+          "feedback": "Sie speist ein."
+        },
+        {
+          "text": "Das Kühlhaus kühlt bei viel Wind vor.",
+          "target": 1,
+          "feedback": "Der Zeitpunkt der Last ändert sich."
+        },
+        {
+          "text": "LED ersetzt alte Beleuchtung bei gleicher Helligkeit.",
+          "target": 2,
+          "feedback": "Die benötigte Energiemenge sinkt."
+        }
+      ],
+      "conclusion": "Vergleiche Erzeugung und Bedarf am selben Ort und zur selben Zeit."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Berechne die Stundenbilanz für 80 MWh Bedarf und 70 MWh Wind plus 30 MWh Sonne. Schlage eine Nutzung vor.",
+        "hints": [
+          "Subtrahiere beide Beiträge.",
+          "Achte auf das Vorzeichen."
+        ],
+        "model": "Der Restbedarf beträgt −20 MWh. Eine geeignete Batterie könnte den Überschuss aufnehmen, gibt aber wegen Verlusten weniger zurück.",
+        "criteria": [
+          "Saldo berechnet",
+          "Überschuss gedeutet",
+          "Verluste erwähnt"
+        ]
+      },
+      "2": {
+        "prompt": "Entwirf für deine Region und deinen Haushalt je eine Maßnahme. Prüfe anhand einer aktuellen Netzplanung, wo ihre Grenzen liegen.",
+        "hints": [
+          "Unterscheide Leitung und Speicher.",
+          "Was kannst du selbst verschieben?"
+        ],
+        "model": "Die Kommune kombiniert Schuldächer mit flexiblen Wärmepumpen. Ich verschiebe Waschzeiten bei passendem Angebot. Im örtlichen Netzplan prüfe ich Engpässe. Eine mehrtägige Flaute erfordert weitere Optionen.",
+        "criteria": [
+          "Zwei Ebenen verbunden",
+          "Netzbezug hergestellt",
+          "Grenze erklärt"
+        ]
+      }
+    },
+    "diagram": [
+      "Erzeugung",
+      "Restbedarf",
+      "Ausgleich"
+    ],
+    "lab": "last"
+  },
+  {
+    "id": "extrem",
+    "lb": 3,
+    "title": "Ölsande und Förderung im hohen Norden",
+    "tracks": [
+      "eA"
+    ],
+    "paragraphs": [
+      "In Alberta lagert zähes Bitumen in Ölsanden. Oberflächennahe Lager lassen sich im Tagebau gewinnen, tiefere etwa durch Erwärmung mit Dampf. Gegenüber Schiefergas ist das ein zweites unkonventionelles Beispiel. Flächenbedarf, Prozesswärme und Rückstände belasten die Umwelt.",
+      "In arktischen Räumen erschweren Eis, Dunkelheit und große Distanzen den Betrieb und die Beseitigung von Schäden. Tauender Permafrost kann Fundamente destabilisieren. Langsame Regeneration und die Nutzung durch indigene Gruppen erhöhen das Gewicht möglicher Folgen."
+    ],
+    "workedExample": "Eine Modellrechnung bewertet ein Nordprojekt nur nach Förderkosten. Sie unterschätzt dauerhaft nötige Instandhaltung und mögliche Schäden an Weidewegen. Ein Nachfragerückgang kann zudem die Rückzahlung gefährden.",
+    "takeaway": "Bewerte ein Extremraumprojekt über Betrieb, Schadensrisiko und Nachsorge hinweg.",
+    "sourceIds": [
+      "oil",
+      "klima"
+    ],
+    "quiz": {
+      "question": "Warum wird bei tiefer liegendem Ölsand Dampf eingesetzt?",
+      "answer": "Wärme macht Bitumen beweglicher.",
+      "wrong": [
+        "Dampf soll den Sand in der Lagerstätte vollständig auflösen.",
+        "Dampf soll die Viskosität des Öls erhöhen."
+      ],
+      "explanation": "Mit höherer Temperatur sinkt die Zähigkeit."
+    },
+    "transferCheck": {
+      "question": "Welche Folge kann tauender Permafrost für eine Leitung haben?",
+      "answer": "Ungleichmäßige Setzungen können sie belasten.",
+      "wrong": [
+        "Der Untergrund wird durchweg fester.",
+        "Der Wärmebedarf fällt auf null."
+      ],
+      "explanation": "Schmelzendes Bodeneis verändert das Volumen und die Tragfähigkeit."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Förderbedingungen vergleichen",
+      "instruction": "Ordne jeder Aussage die passende Kategorie zu. Prüfe danach deine Entscheidung.",
+      "categories": [
+        "Ölsand",
+        "Schiefergas",
+        "Permafrost"
+      ],
+      "entries": [
+        {
+          "text": "Zähes Bitumen im Sand.",
+          "target": 0,
+          "feedback": "Das ist die gebundene Ölform."
+        },
+        {
+          "text": "Gas in wenig durchlässigem Gestein.",
+          "target": 1,
+          "feedback": "Hier begrenzen Fließwege die Förderung."
+        },
+        {
+          "text": "Bodeneis unter einer Trasse taut.",
+          "target": 2,
+          "feedback": "Die Stabilität hängt vom Untergrund ab."
+        }
+      ],
+      "conclusion": "Bewerte ein Extremraumprojekt über Betrieb, Schadensrisiko und Nachsorge hinweg."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche Ölsand und Schiefergas nach Hindernis und Verfahren.",
+        "hints": [
+          "Was muss beweglicher werden?",
+          "Was schafft Fließwege?"
+        ],
+        "model": "Tiefes Bitumen wird durch Dampf fließfähiger. Beim Schiefergas erleichtern künstliche Risse den Gasfluss. Beide Verfahren beanspruchen Ressourcen.",
+        "criteria": [
+          "Hindernisse benannt",
+          "Verfahren erklärt",
+          "Gemeinsamkeit gezeigt"
+        ]
+      },
+      "2": {
+        "prompt": "Bewerte eine arktische Neuerschließung bei fallender Nachfrage aus regionaler und nationaler Sicht.",
+        "hints": [
+          "Wer erhält Erlöse?",
+          "Wer trägt Rückbaukosten?"
+        ],
+        "model": "Eigene Förderung könnte Importe ersetzen, lokal drohen langwierige Schäden. Bei sinkendem Bedarf und ungesichertem Rückbau lehne ich die Erschließung ab und prüfe Substitution.",
+        "criteria": [
+          "Ebenen getrennt",
+          "Nachfrage berücksichtigt",
+          "Urteil begründet"
+        ]
+      }
+    },
+    "diagram": [
+      "Lagerstätte",
+      "Technik",
+      "Langzeitfolge"
+    ]
+  },
+  {
+    "id": "konzern",
+    "lb": 3,
+    "title": "Kobalt und die Macht über Lieferketten",
+    "tracks": [
+      "eA"
+    ],
+    "paragraphs": [
+      "Im Süden der Demokratischen Republik Kongo wird Kobalt unter anderem zusammen mit Kupfer gewonnen. Industrielle Minen und Kleinbergbau haben unterschiedliche Zugänge zu Kapital und Arbeitsschutz. Transnationale Unternehmen können Beteiligungen, Verarbeitung und langfristige Abnahme über Grenzen verbinden.",
+      "Kontrolle über Raffination oder Abnahme beeinflusst Verhandlungsmacht. Ein Förderstaat kann Einnahmen und Verarbeitung im Land anstreben. Importstaaten suchen Versorgungssicherheit. Für Gemeinden zählen sichere Arbeit, Landrechte und überprüfbare Zahlungen."
+    ],
+    "workedExample": "Im Modell finanziert ein Käufer eine Straße gegen ein exklusives Bezugsrecht. Die Mine gewinnt Zugang zum Markt, kann aber bei steigenden Preisen kaum den Kunden wechseln. Prüfe Vertragslaufzeit, öffentliche Nutzbarkeit der Straße und Erlösverteilung.",
+    "takeaway": "Besitz an Vorkommen und Kontrolle der Lieferkette können räumlich auseinanderfallen.",
+    "sourceIds": [
+      "bergbau",
+      "roh"
+    ],
+    "quiz": {
+      "question": "Was bindet einen Förderbetrieb besonders eng an einen Käufer?",
+      "answer": "Ein langes exklusives Abnahmeabkommen.",
+      "wrong": [
+        "Mehrere frei wählbare Absatzmärkte.",
+        "Offene Preisvergleiche."
+      ],
+      "explanation": "Exklusivität beschränkt den Wechsel."
+    },
+    "transferCheck": {
+      "question": "Ein Staat steigert seine Kobaltförderung. Warum bleibt sein Einfluss auf Zellpreise begrenzt?",
+      "answer": "Verarbeitung und Absatz können andere Akteure kontrollieren.",
+      "wrong": [
+        "Die Lagerstätte legt den Endpreis vollständig fest.",
+        "Der Preis hängt nur von der Minentiefe ab."
+      ],
+      "explanation": "Preise entstehen über mehrere Stufen und Märkte."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Drei Verhandlungspartner",
+      "instruction": "Ordne jeder Aussage die passende Kategorie zu. Prüfe danach deine Entscheidung.",
+      "categories": [
+        "Gemeinde",
+        "Förderstaat",
+        "Importstaat"
+      ],
+      "entries": [
+        {
+          "text": "Zugang zu sauberem Wasser am Bergbauort.",
+          "target": 0,
+          "feedback": "Lokale Lebensbedingungen stehen im Fokus."
+        },
+        {
+          "text": "Höhere nationale Steuereinnahmen.",
+          "target": 1,
+          "feedback": "Die Regierung verhandelt über Abgaben."
+        },
+        {
+          "text": "Verlässliche Einfuhren für seine Industrie.",
+          "target": 2,
+          "feedback": "Es geht um Versorgung von außen."
+        }
+      ],
+      "conclusion": "Besitz an Vorkommen und Kontrolle der Lieferkette können räumlich auseinanderfallen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Skizziere am Straßenbeispiel zwei gegenläufige Leistungen und eine Abhängigkeit.",
+        "hints": [
+          "Wer gibt Kapital?",
+          "Wer erhält Rohstoffe?"
+        ],
+        "model": "Der Käufer finanziert den Bau. Die Mine liefert exklusiv Kobalt und kann bei besseren Angeboten nicht einfach wechseln.",
+        "criteria": [
+          "Kapitalrichtung gezeigt",
+          "Rohstofffluss gezeigt",
+          "Bindung erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Verhandle zwei Vertragsänderungen, die der Region nutzen, und benenne einen möglichen Einwand.",
+        "hints": [
+          "Denke an Transparenz.",
+          "Was sichert die Finanzierung?"
+        ],
+        "model": "Ich fordere öffentliche Zahlungsberichte und eine zeitlich begrenzte Bindung mit Preisprüfung. Der Käufer könnte wegen geringerer Planungssicherheit weniger investieren. Eine Mindestmenge könnte vermitteln.",
+        "criteria": [
+          "Zwei Änderungen erläutert",
+          "Einwand benannt",
+          "Ausgleich vorgeschlagen"
+        ]
+      }
+    },
+    "diagram": [
+      "Mine",
+      "Raffinerie",
+      "Abnehmer"
+    ]
+  },
+  {
+    "id": "mobilitaet",
+    "lb": 3,
+    "title": "Busflotte, Strombedarf und kurze Wege",
+    "tracks": [
+      "eA"
+    ],
+    "paragraphs": [
+      "Verkehr lässt sich vermeiden, auf andere Verkehrsmittel verlagern oder technisch verbessern. Kurze Wege verringern Fahrbedarf. Ein verlässlicher Takt erleichtert den Umstieg. Elektrische Busse reduzieren lokale Abgase, benötigen aber Strom, Fahrzeuge und Ladeflächen.",
+      "Für das Depot zählt neben der Energie in Kilowattstunden die Leistung in Kilowatt. Gleichzeitiges Laden erzeugt Spitzen. Versetztes Laden kann Netzausbau vermeiden, sofern Fahrplan und Standzeiten es zulassen. Klimawirkung und Platzbedarf hängen auch von der Auslastung ab."
+    ],
+    "workedExample": "20 Busse mit je 60 kWh Ladebedarf benötigen 1 200 kWh. Über vier Stunden sind das im Mittel 300 kW, über acht Stunden 150 kW. Das längere Fenster spart im Modell keine Energie.",
+    "takeaway": "Plane Mobilität nach erreichbaren Zielen, Fahrgastzahlen und zeitlichem Strombedarf.",
+    "sourceIds": [
+      "mob",
+      "strom"
+    ],
+    "quiz": {
+      "question": "Welche Einheit beschreibt die Ladeleistung?",
+      "answer": "Kilowatt.",
+      "wrong": [
+        "Kilowattstunden.",
+        "Personenkilometer."
+      ],
+      "explanation": "Leistung beschreibt Energie je Zeit."
+    },
+    "transferCheck": {
+      "question": "Warum kann ein längeres Ladefenster das Netz entlasten?",
+      "answer": "Dieselbe Energie lässt sich mit geringerer mittlerer Leistung übertragen.",
+      "wrong": [
+        "Der Energiebedarf sinkt im selben Verhältnis wie die Ladeleistung.",
+        "Die Batterie speichert bei gleichem Ladeziel weniger Kilowattstunden."
+      ],
+      "explanation": "Bei gleichmäßiger Verteilung halbiert doppelte Zeit die Leistung."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Einen Schulweg verbessern",
+      "instruction": "Ordne jeder Aussage die passende Kategorie zu. Prüfe danach deine Entscheidung.",
+      "categories": [
+        "Vermeiden",
+        "Verlagern",
+        "Verbessern"
+      ],
+      "entries": [
+        {
+          "text": "Nahversorgung im Quartier verkürzt Wege.",
+          "target": 0,
+          "feedback": "Die Entfernung sinkt."
+        },
+        {
+          "text": "Ein sicherer Radweg ersetzt Autofahrten.",
+          "target": 1,
+          "feedback": "Der Verkehrsträger wechselt."
+        },
+        {
+          "text": "Ein bestehender Bus fährt elektrisch.",
+          "target": 2,
+          "feedback": "Der Antrieb wechselt."
+        }
+      ],
+      "conclusion": "Plane Mobilität nach erreichbaren Zielen, Fahrgastzahlen und zeitlichem Strombedarf."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Plane für zehn Busse je 60 kWh an einem Anschluss mit 200 kW die minimale Ladezeit ohne Verluste.",
+        "hints": [
+          "Addiere die Energie.",
+          "Teile durch Leistung."
+        ],
+        "model": "600 kWh geteilt durch 200 kW ergeben drei Stunden. Das setzt volle nutzbare Leistung voraus.",
+        "criteria": [
+          "Energie berechnet",
+          "Zeit ermittelt",
+          "Annahme genannt"
+        ]
+      },
+      "2": {
+        "prompt": "Bewerte für einen ländlichen Kreis einen leeren Linienbus am Abend gegenüber einem Rufbus.",
+        "hints": [
+          "Denke an spontane Fahrten.",
+          "Wer kann buchen?"
+        ],
+        "model": "Ein Rufbus kann Leerfahrten reduzieren. Ich würde garantierte Bahnanschlüsse und telefonische Buchung sichern und bei regelmäßig hoher Nachfrage zum festen Takt wechseln.",
+        "criteria": [
+          "Auslastung bedacht",
+          "Teilhabe gesichert",
+          "Wechselkriterium formuliert"
+        ]
+      }
+    },
+    "diagram": [
+      "Wegebedarf",
+      "Verkehrsmittel",
+      "Antrieb"
+    ],
+    "lab": "ladezeit"
+  }
+]

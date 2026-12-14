@@ -1,0 +1,1812 @@
+{
+  "curriculum": {
+    "ABU": "https://www.lehrplanplus.bayern.de/fachlehrplan/bos/12/biologie/abu",
+    "GH": "https://www.lehrplanplus.bayern.de/fachlehrplan/bos/12/biologie/g",
+    "S": "https://www.lehrplanplus.bayern.de/fachlehrplan/bos/12/biologie/s"
+  },
+  "checked": "2026-12-13",
+  "curriculum_sha256": {
+    "ABU": "0696b9403981a9207378b93e8bc6dba6b74186d00293291556c76e0427b329b4",
+    "GH": "6babdd00c11441bf339b2ca84d9abec5443aaf04201f97d428b13d9126151794",
+    "S": "aad01d547f2f48e87ddd1685cd10a91faef79842025055543584910920739750"
+  },
+  "extract_sha256": {
+    "ABU": "610d86567d7de5d8d7cf6cc7db9a47d82bcdd545bb691f5fa9b617b484824aec",
+    "GH": "147a6020e73fa4e828a63fc6fc17c3d38c3bcee22e25728d305511d12e501907",
+    "S": "b74c4404e2904a6069490cef02b5e971073d7271daf850e36fe5662356a07de6"
+  },
+  "school_type": "bos",
+  "grade": 12,
+  "subject": "biologie",
+  "scope": "Bavarian Grade 12 regular Biology courses. The modular elective Aspekte der Biologie has its own Grade 12/13 curriculum.",
+  "areas": [
+    {
+      "track": "ABU",
+      "lb": 1,
+      "section": "1",
+      "title": "Naturwissenschaftliche Denk- und Arbeitsweisen",
+      "hours": null
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "section": "2",
+      "title": "Grundlagen der Evolution",
+      "hours": 5
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "section": "3",
+      "title": "Ökologie",
+      "hours": 32
+    },
+    {
+      "track": "ABU",
+      "lb": 4,
+      "section": "4",
+      "title": "Cytologie",
+      "hours": 10
+    },
+    {
+      "track": "ABU",
+      "lb": 5,
+      "section": "5",
+      "title": "Genetik",
+      "hours": 50
+    },
+    {
+      "track": "ABU",
+      "lb": 6,
+      "section": "6",
+      "title": "Mikrobiologie",
+      "hours": 9
+    },
+    {
+      "track": "ABU",
+      "lb": 7,
+      "section": "7",
+      "title": "Immunologie",
+      "hours": 10
+    },
+    {
+      "track": "ABU",
+      "lb": 8,
+      "section": "8",
+      "title": "Physiologie",
+      "hours": 52
+    },
+    {
+      "track": "ABU",
+      "lb": 8,
+      "section": "8.1",
+      "title": "Biomoleküle als Energieträger und Strukturelemente",
+      "hours": null
+    },
+    {
+      "track": "ABU",
+      "lb": 8,
+      "section": "8.2",
+      "title": "Enzyme",
+      "hours": null
+    },
+    {
+      "track": "ABU",
+      "lb": 8,
+      "section": "8.3",
+      "title": "Fotosynthese",
+      "hours": null
+    },
+    {
+      "track": "ABU",
+      "lb": 8,
+      "section": "8.4",
+      "title": "Dissimilation und Ernährung",
+      "hours": null
+    },
+    {
+      "track": "GH",
+      "lb": 1,
+      "section": "1",
+      "title": "Naturwissenschaftliche Denk- und Arbeitsweisen",
+      "hours": null
+    },
+    {
+      "track": "GH",
+      "lb": 2,
+      "section": "2",
+      "title": "Zellbiologische Grundlagen",
+      "hours": 9
+    },
+    {
+      "track": "GH",
+      "lb": 3,
+      "section": "3",
+      "title": "Genetik",
+      "hours": 27
+    },
+    {
+      "track": "GH",
+      "lb": 4,
+      "section": "4",
+      "title": "Stoffwechsel",
+      "hours": 23
+    },
+    {
+      "track": "GH",
+      "lb": 5,
+      "section": "5",
+      "title": "Evolution",
+      "hours": 25
+    },
+    {
+      "track": "S",
+      "lb": 1,
+      "section": "1",
+      "title": "Naturwissenschaftliche Denk- und Arbeitsweisen",
+      "hours": null
+    },
+    {
+      "track": "S",
+      "lb": 2,
+      "section": "2",
+      "title": "Zellbiologische Grundlagen",
+      "hours": 14
+    },
+    {
+      "track": "S",
+      "lb": 3,
+      "section": "3",
+      "title": "Genetik des Menschen",
+      "hours": 28
+    },
+    {
+      "track": "S",
+      "lb": 4,
+      "section": "4",
+      "title": "Der Mensch als Evolutionsfaktor",
+      "hours": 14
+    }
+  ],
+  "rows": [
+    {
+      "track": "ABU",
+      "lb": 1,
+      "section": "1",
+      "position": 1,
+      "competence": "verwenden Modelle und Symbolsprache zur Veranschaulichung und Erklärung komplexer biologischer Prozesse und Phänomene. Sie bewerten die Aussagekraft von Modellen und begründen deren Auswahl zur Erklärung des vorliegenden Sachverhalts.",
+      "lessons": [
+        "bb12-modelle-quellen",
+        "bb12-fotosynthese",
+        "bb12-enzyme"
+      ],
+      "status": "implemented",
+      "evidence": "Compare model purposes using the Z scheme, catalytic energy barrier and selected teaching representations."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "section": "1",
+      "position": 2,
+      "competence": "bewerten und nutzen bereitgestellte und eigenrecherchierte populär- und fachwissenschaftliche Quellen zur Klärung naturwissenschaftlicher Fragestellungen.",
+      "lessons": [
+        "bb12-modelle-quellen"
+      ],
+      "status": "supported",
+      "evidence": "Identify authorship, evidence, methods and sponsorship in a source critique.",
+      "in_class": "Independently find, compare and cite sources."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "section": "1",
+      "position": 3,
+      "competence": "führen unter Anwendung fachgemäßer Arbeitsmethoden z. T. selbstgeplante Untersuchungen und Experimente durch. Sie stellen die Ergebnisse in geeigneter Form dar, beschreiben Fehlerquellen und bewerten die Validität der so gewonnenen Daten.",
+      "lessons": [
+        "bb12-erkenntnisweg",
+        "bb12-fotosynthese-versuch"
+      ],
+      "status": "supported",
+      "evidence": "The learner compares control groups, calculates a net rate and discusses uncertainty.",
+      "in_class": "Carry out an independently planned investigation and document its actual results."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "section": "1",
+      "position": 4,
+      "competence": "stellen theoriebasiert zu biologischen Fragestellungen Hypothesen auf und untersuchen historische Experimente auf deren Aussagekraft.",
+      "lessons": [
+        "bb12-erkenntnisweg",
+        "bb12-dna"
+      ],
+      "status": "implemented",
+      "evidence": "Turn a causal question into a testable hypothesis and compare historical predictions with observed density bands."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "section": "1",
+      "position": 5,
+      "competence": "erklären allgemein die Grenzen des im Rahmen eines naturwissenschaftlichen Erkenntniswegs gewonnenen Wissens und leiten daraus Aussagen zur Gültigkeit dieses Wissens ab.",
+      "lessons": [
+        "bb12-erkenntnisweg",
+        "bb12-modelle-quellen"
+      ],
+      "status": "implemented",
+      "evidence": "Explain validity limits through confounding and bounded generalisation."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "section": "1",
+      "position": 6,
+      "competence": "bereiten ausgewählte biologische Sachverhalte mithilfe selbst gewählter Quellen auf und präsentieren diese situations- und adressatengerecht mithilfe vielfältiger Medien.",
+      "lessons": [
+        "bb12-modelle-quellen"
+      ],
+      "status": "supported",
+      "evidence": "Select a visual format and prepare an audience-appropriate statement.",
+      "in_class": "Choose sources and present using contrasting media."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "section": "1",
+      "position": 7,
+      "competence": "stellen die im Berufsleben gemachten Erfahrungen in den naturwissenschaftlichen Kontext und setzen bereits erworbene Fachkenntnisse zur Erklärung ein.",
+      "lessons": [
+        "bb12-erkenntnisweg"
+      ],
+      "status": "supported",
+      "evidence": "A nursery example turns a workplace observation into a testable comparison.",
+      "in_class": "Bring an observation from your own workplace and discuss its biological explanation."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "section": "1",
+      "position": 8,
+      "competence": "beurteilen die gesellschaftliche Relevanz von Grundlagen- und angewandter Forschung und begründen die Notwendigkeit naturwissenschaftlicher Arbeit zur Klärung ökologischer und humanbiologischer Fragestellungen.",
+      "lessons": [
+        "bb12-modelle-quellen",
+        "bb12-eutrophierung"
+      ],
+      "status": "implemented",
+      "evidence": "Distinguish basic and applied research and justify conservation decisions using explicit criteria."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "section": "2",
+      "position": 1,
+      "competence": "identifizieren unterschiedliche Lebewesen anhand der Kennzeichen des Lebens, welche sie im Detail erläutern.",
+      "lessons": [
+        "bb12-stammbaum-des-lebens",
+        "bb12-zelltypen"
+      ],
+      "status": "implemented",
+      "evidence": "The seed example and cell lesson connect evidence of life with its biological criteria."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "section": "2",
+      "position": 2,
+      "competence": "ordnen Lebewesen aus dem Tier- und Pflanzenreich mithilfe grundlegender Systematikkenntnisse taxonomisch ein, um daraus Rückschlüsse bezüglich der Stellung einer Spezies im Stammbaum des Lebens zu ziehen. Sie stellen außerdem wissenschaftlich anerkannte evolutionäre Zusammenhänge her.",
+      "lessons": [
+        "bb12-stammbaum-des-lebens"
+      ],
+      "status": "implemented",
+      "evidence": "The learner reads a labelled branching tree and transfers the reasoning to vertebrates."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "section": "2",
+      "position": 3,
+      "competence": "nutzen ihr Verständnis evolutionärer Vorgänge, um das Phänomen der Artenentstehung zu erklären.",
+      "lessons": [
+        "bb12-selektion",
+        "bb12-stammbaum-des-lebens"
+      ],
+      "status": "implemented",
+      "evidence": "The selection lesson connects variation, isolation and speciation."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "section": "3",
+      "position": 1,
+      "competence": "erläutern die Wechselbeziehungen zwischen unbelebten Umweltfaktoren und Organismen in ihren Biotopen. Im Rahmen eines Unterrichtsgangs sammeln sie Messdaten, werten diese aus und zeigen, wie sich Eingriffe des Menschen auswirken können.",
+      "lessons": [
+        "bb12-toleranz",
+        "bb12-eutrophierung"
+      ],
+      "status": "supported",
+      "evidence": "Interpret worked examples of factors and evaluate human inputs.",
+      "in_class": "Collect and interpret actual habitat measurements on a field trip."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "section": "3",
+      "position": 2,
+      "competence": "beschreiben die Umwelttoleranz ausgewählter Lebewesen anhand von Toleranzkurven, zeigen die Empfindlichkeit von Ökosystemen auf, die z. B. von Nahrungsspezialisten bewohnt werden, und qualifizieren stenöke Arten als Zeigerorganismen.",
+      "lessons": [
+        "bb12-toleranz",
+        "bb12-wechselbeziehungen"
+      ],
+      "status": "implemented",
+      "evidence": "Compare narrow and broad tolerance and decide when sensitive species can be indicators."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "section": "3",
+      "position": 3,
+      "competence": "begründen, ausgehend von den Gesetzmäßigkeiten der limitierenden Faktoren, die Bedeutung von Bodenanalysen und harmonischer Düngung in Landwirtschaft und Gartenbau.",
+      "lessons": [
+        "bb12-toleranz"
+      ],
+      "status": "implemented",
+      "evidence": "Identify limiting nutrients relative to requirements and justify soil testing."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "section": "3",
+      "position": 4,
+      "competence": "erläutern die Wechselbeziehungen zwischen Organismen in ihren Lebensräumen, indem sie symbiotische Beziehungen exemplarisch darstellen und den wechselseitigen Nutzen identifizieren. Sie stellen die wechselseitigen Effekte einer Konkurrenzsituation dar und deuten Beispiele für Parasitismus und Räuber-Beute-Beziehungen als populationsbeeinflussende Konstellationen.",
+      "lessons": [
+        "bb12-wechselbeziehungen",
+        "bb12-population"
+      ],
+      "status": "implemented",
+      "evidence": "Classify symbiosis, competition, parasitism and predation and explain population effects."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "section": "3",
+      "position": 5,
+      "competence": "erklären die Artenzusammensetzung einer ausgewählten Pflanzengesellschaft als Produkt abiotischer Umweltfaktoren und zwischenartlicher Konkurrenz.",
+      "lessons": [
+        "bb12-wechselbeziehungen",
+        "bb12-toleranz"
+      ],
+      "status": "implemented",
+      "evidence": "Compare mixed and single stands along a moisture gradient."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "section": "3",
+      "position": 6,
+      "competence": "identifizieren anhand der Ufervegetation Sukzessionsstadien eines Süßwassersees und leiten daraus den Verlandungsgrad des Gewässers ab (Unterrichtsgang).",
+      "lessons": [
+        "bb12-wechselbeziehungen"
+      ],
+      "status": "supported",
+      "evidence": "Interpret contrasting shoreline profiles with sediment and water level as alternative evidence.",
+      "in_class": "Identify vegetation at an actual freshwater shoreline."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "section": "3",
+      "position": 7,
+      "competence": "deuten Wachstumskurven, berechnen die Größe exponentiell wachsender Populationen, stellen die Dichteregulation in grafischer Form dar und leiten daraus Anwendungen für die biologische Schädlingsbekämpfung ab.",
+      "lessons": [
+        "bb12-population"
+      ],
+      "status": "implemented",
+      "evidence": "Calculate exponential population size and compare logistic and exponential examples."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "section": "3",
+      "position": 8,
+      "competence": "erklären Dichteschwankungen von Populationen, wenden die Lotka-Volterra-Regeln an und zeigen vor dem Hintergrund der Komplexität realer Ökosysteme deren Gültigkeitsgrenzen auf.",
+      "lessons": [
+        "bb12-population"
+      ],
+      "status": "implemented",
+      "evidence": "Apply the three Lotka–Volterra rules and evaluate a shared external disturbance."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "section": "3",
+      "position": 9,
+      "competence": "erläutern das Zusammenspiel aus Produzenten, Destruenten und Konsumenten sowie die Wechselbeziehungen innerhalb von Nahrungsketten, Nahrungsnetzen und Nahrungspyramiden am Beispiel eines Süßwassersees.",
+      "lessons": [
+        "bb12-see-stoffkreise"
+      ],
+      "status": "implemented",
+      "evidence": "Trace producers, consumers and decomposers through a freshwater lake."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "section": "3",
+      "position": 10,
+      "competence": "beschreiben Energiefluss und Stoffkreisläufe in Ökosystemen und stellen die Störanfälligkeit derartiger Systeme durch menschliche Eingriffe heraus. Sie bewerten technische Möglichkeiten zum Schutz der Ökosysteme.",
+      "lessons": [
+        "bb12-see-stoffkreise",
+        "bb12-eutrophierung"
+      ],
+      "status": "implemented",
+      "evidence": "Connect carbon, nitrogen and water cycling with interventions and energy transfer."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "section": "3",
+      "position": 11,
+      "competence": "erklären die Reinigungsprozesse einer dreistufigen Abwasserkläranlage auf der Grundlage mikrobiologischer und chemischer Vorgänge.",
+      "lessons": [
+        "bb12-eutrophierung"
+      ],
+      "status": "implemented",
+      "evidence": "Assign mechanisms to mechanical, biological and chemical wastewater treatment."
+    },
+    {
+      "track": "ABU",
+      "lb": 4,
+      "section": "4",
+      "position": 1,
+      "competence": "beschreiben ausgehend von mikroskopischen Aufnahmen den Aufbau der Procyte und der Eucyte. Sie wenden die Kriterien des Lebens auf die Zelle als der kleinsten Einheit des Lebens an.",
+      "lessons": [
+        "bb12-zelltypen",
+        "bb12-mikroskopische-bilder"
+      ],
+      "status": "supported",
+      "evidence": "The lessons distinguish prokaryotic and eukaryotic cells and explain their features.",
+      "in_class": "Compare authentic micrographs in class."
+    },
+    {
+      "track": "ABU",
+      "lb": 4,
+      "section": "4",
+      "position": 2,
+      "competence": "unterscheiden zwischen licht- und elektronenmikroskopischen Aufnahmen und weisen den Strukturen, z. B. den Organellen, ihre biologischen Funktionen zu. Dabei vergleichen sie die Größenverhältnisse mikroskopischer Strukturen und wenden die Unterscheidungskriterien zwischen tierischen und pflanzlichen Zellen an.",
+      "lessons": [
+        "bb12-mikroskopische-bilder",
+        "bb12-zelltypen"
+      ],
+      "status": "supported",
+      "evidence": "Schematic views compare resolution and the learner calculates sizes from scale bars.",
+      "in_class": "Identify structures on authentic light and electron micrographs."
+    },
+    {
+      "track": "ABU",
+      "lb": 4,
+      "section": "4",
+      "position": 3,
+      "competence": "bedienen fachgerecht das Lichtmikroskop und fertigen mikroskopische Präparate an. Sie erschließen sich so wichtige Grundlagen des zellulären Aufbaus der untersuchten Objekte.",
+      "lessons": [
+        "bb12-mikroskopische-bilder"
+      ],
+      "status": "supported",
+      "evidence": "Schematic views prepare the learner to observe and record specimens.",
+      "in_class": "Prepare a slide and use a light microscope under instruction."
+    },
+    {
+      "track": "ABU",
+      "lb": 4,
+      "section": "4",
+      "position": 4,
+      "competence": "erklären ausgehend von Moleküleigenschaften die Struktur von Biomembranen, erläutern mithilfe von einfachen Modellvorstellungen die unterschiedlichen Transportmöglichkeiten durch Membranen und beschreiben das Prinzip der Kompartimentierung als Voraussetzung für biochemische Prozesse.",
+      "lessons": [
+        "bb12-biomembran",
+        "bb12-zelltypen"
+      ],
+      "status": "implemented",
+      "evidence": "The membrane diagram compares diffusion, channels and active transport and connects them to compartments."
+    },
+    {
+      "track": "ABU",
+      "lb": 5,
+      "section": "5",
+      "position": 1,
+      "competence": "erklären den Aufbau, das Vorkommen, die Organisation und die Aufgabe der DNA, stellen diese in Symbolschreibweise dar und vergleichen sie mit der RNA.",
+      "lessons": [
+        "bb12-dna"
+      ],
+      "status": "implemented",
+      "evidence": "The DNA lesson compares DNA with RNA and represents their building blocks and arrangement."
+    },
+    {
+      "track": "ABU",
+      "lb": 5,
+      "section": "5",
+      "position": 2,
+      "competence": "beschreiben die Phasen des Zellzyklus auch auf Basis von mikroskopischen Aufnahmen und erklären die biologische Bedeutung des Zellzyklus für Wachstum, Zellregeneration und ungeschlechtliche Reproduktion.",
+      "lessons": [
+        "bb12-zellzyklus",
+        "bb12-zellteilung"
+      ],
+      "status": "supported",
+      "evidence": "The learner identifies model stages, counts chromatids and explains regeneration.",
+      "in_class": "Recognise the stages on authentic micrographs."
+    },
+    {
+      "track": "ABU",
+      "lb": 5,
+      "section": "5",
+      "position": 3,
+      "competence": "erklären den Ablauf und die Bedeutung der Replikation bei der Zellteilung nach dem semikonservativen Replikationsmechanismus in Symbolschreibweise.",
+      "lessons": [
+        "bb12-dna"
+      ],
+      "status": "implemented",
+      "evidence": "The labelled model and cases trace semiconservative replication and its evidence."
+    },
+    {
+      "track": "ABU",
+      "lb": 5,
+      "section": "5",
+      "position": 4,
+      "competence": "beschreiben die Bildung körpereigener Proteine durch die Proteinbiosynthese unter Verwendung geeigneter Verlaufsschemata und übersetzen die Basensequenz der DNA in die Aminosäuresequenz der Proteine.",
+      "lessons": [
+        "bb12-proteinbiosynthese"
+      ],
+      "status": "implemented",
+      "evidence": "Translate a synthetic sequence and relate coding, processing and protein synthesis."
+    },
+    {
+      "track": "ABU",
+      "lb": 5,
+      "section": "5",
+      "position": 5,
+      "competence": "erklären das Prinzip von Genwirkketten und erläutern die Folgen von Defekten innerhalb einer Genwirkkette bei der Entstehung von Erkrankungen. In vergleichender Weise interpretieren sie phänotypische Varianten als Folge von Modifikationen.",
+      "lessons": [
+        "bb12-proteinbiosynthese",
+        "bb12-genregulation"
+      ],
+      "status": "implemented",
+      "evidence": "Trace a blocked enzyme pathway and distinguish phenotypic plasticity from sequence change."
+    },
+    {
+      "track": "ABU",
+      "lb": 5,
+      "section": "5",
+      "position": 6,
+      "competence": "beschreiben die Genregulation in prokaryotischen Zellen, um beispielsweise die Anpassung von Bakterien an verschiedene Nährmedien zu erklären.",
+      "lessons": [
+        "bb12-genregulation"
+      ],
+      "status": "implemented",
+      "evidence": "Contrast the conceptual lac and trp operon models under different signals."
+    },
+    {
+      "track": "ABU",
+      "lb": 5,
+      "section": "5",
+      "position": 7,
+      "competence": "beschreiben das Prinzip der Keimzellenbildung (Meiose) bei Frau und Mann und erklären deren Bedeutung für geschlechtliche Fortpflanzung und genetische Vielfalt.",
+      "lessons": [
+        "bb12-zellteilung"
+      ],
+      "status": "implemented",
+      "evidence": "Compare gamete formation and explain recombination and assortment."
+    },
+    {
+      "track": "ABU",
+      "lb": 5,
+      "section": "5",
+      "position": 8,
+      "competence": "erklären die Veränderung des genetischen Materials durch den Einfluss mutagener Substanzen und Faktoren und differenzieren dabei zwischen Genom-, Chromosomen- und Genmutation.",
+      "lessons": [
+        "bb12-mutation"
+      ],
+      "status": "implemented",
+      "evidence": "Sort sequence, chromosome-structure and chromosome-number changes and explain potential consequences."
+    },
+    {
+      "track": "ABU",
+      "lb": 5,
+      "section": "5",
+      "position": 9,
+      "competence": "treffen mithilfe eines Kreuzungsquadrats Vorhersagen über Genotypen und Phänotypen bei monohybriden- und dihybriden Erbgängen, indem sie die Gesetzmäßigkeiten der Vererbung anwenden.",
+      "lessons": [
+        "bb12-mendel"
+      ],
+      "status": "implemented",
+      "evidence": "Interpret single-locus squares and compute two-locus probabilities under independence."
+    },
+    {
+      "track": "ABU",
+      "lb": 5,
+      "section": "5",
+      "position": 10,
+      "competence": "analysieren Stammbäume, um eine begründete Aussage über die Wahrscheinlichkeit des Auftretens unterschiedlicher genetisch bedingter Krankheiten zu treffen.",
+      "lessons": [
+        "bb12-stammbaum"
+      ],
+      "status": "implemented",
+      "evidence": "Test inheritance hypotheses and calculate conditional probabilities in fictional families."
+    },
+    {
+      "track": "ABU",
+      "lb": 5,
+      "section": "5",
+      "position": 11,
+      "competence": "formulieren eine begründete Position zu aktuellen Diskussionen über medizinische, soziale und ethische Aspekte der reproduktionsmedizinischen Diagnostik.",
+      "lessons": [
+        "bb12-diagnostik",
+        "bb12-stammbaum"
+      ],
+      "status": "implemented",
+      "evidence": "Weigh diagnostic limits, consequences, privacy, counselling and autonomy."
+    },
+    {
+      "track": "ABU",
+      "lb": 6,
+      "section": "6",
+      "position": 1,
+      "competence": "beschreiben die Lebensweise und Vermehrung von Mikroorganismen und leiten daraus ihre genetische Variabilität und Anpassungsfähigkeit ab.",
+      "lessons": [
+        "bb12-mikroorganismen"
+      ],
+      "status": "implemented",
+      "evidence": "The lesson connects cell division and mutation with heritable variation and selection."
+    },
+    {
+      "track": "ABU",
+      "lb": 6,
+      "section": "6",
+      "position": 2,
+      "competence": "unterscheiden autotrophe und heterotrophe Ernährungsformen und begründen die gegenseitige stoffliche und energetische Abhängigkeit der Organismen.",
+      "lessons": [
+        "bb12-mikroorganismen"
+      ],
+      "status": "implemented",
+      "evidence": "The pond diagram distinguishes carbon sources and follows energy and carbon through the system."
+    },
+    {
+      "track": "ABU",
+      "lb": 6,
+      "section": "6",
+      "position": 3,
+      "competence": "charakterisieren die wachstumsbestimmenden Faktoren von Mikroorganismen und wenden diese Zusammenhänge auf die Steuerung biotechnologischer Prozesse des Alltags an.",
+      "lessons": [
+        "bb12-pilze-messdaten",
+        "bb12-mikroorganismen"
+      ],
+      "status": "implemented",
+      "evidence": "The learner interprets fictional yeast data and connects environmental factors to biological activity."
+    },
+    {
+      "track": "ABU",
+      "lb": 6,
+      "section": "6",
+      "position": 4,
+      "competence": "untersuchen unter Anwendung steriler Arbeitsmethoden Eigenschaften und Wachstum von Mikroorganismen. Dabei setzen sie fachspezifische Experimentiervorschriften und Arbeitsweisen bei der Kultivierung von Mikroorganismen um und dokumentieren ihre Tätigkeit in Form eines naturwissenschaftlichen Protokolls.",
+      "lessons": [
+        "bb12-pilze-messdaten"
+      ],
+      "status": "supported",
+      "evidence": "The learner uses fictional yeast observations to distinguish observations, controls and conclusions.",
+      "in_class": "Practise the prescribed sterile techniques, observe organisms and record original findings with the teacher."
+    },
+    {
+      "track": "ABU",
+      "lb": 6,
+      "section": "6",
+      "position": 5,
+      "competence": "unterscheiden exemplarisch sexuelle und asexuelle Fortpflanzung bei Pilzen und begründen die Bedeutung der Pilze bei der Lebensmittelproduktion und als Schadorganismen in der Landwirtschaft.",
+      "lessons": [
+        "bb12-pilze-messdaten"
+      ],
+      "status": "implemented",
+      "evidence": "The lesson compares budding and sexual reproduction and explains applications and crop losses."
+    },
+    {
+      "track": "ABU",
+      "lb": 7,
+      "section": "7",
+      "position": 1,
+      "competence": "erklären mithilfe fachtypischer Skizzen den Aufbau und die Vermehrungsstrategien von Viren und stellen einen Bezug zur Wirksamkeit unterschiedlicher medizinischer Maßnahmen gegen virale Erkrankungen her.",
+      "lessons": [
+        "bb12-viren-infektionen"
+      ],
+      "status": "implemented",
+      "evidence": "Labelled virus forms and short comparisons connect host dependence, broad replication strategies and treatment principles."
+    },
+    {
+      "track": "ABU",
+      "lb": 7,
+      "section": "7",
+      "position": 2,
+      "competence": "beschreiben typische Krankheitssymptome ausgewählter bakterieller und viraler Infektionskrankheiten bei Pflanze, Tier und Mensch und stellen einen Bezug zu den wirtschaftlichen Auswirkungen dieser Krankheiten her.",
+      "lessons": [
+        "bb12-viren-infektionen"
+      ],
+      "status": "implemented",
+      "evidence": "A workshop distinguishes clinical or field observations from a proposed cause and economic consequences."
+    },
+    {
+      "track": "ABU",
+      "lb": 7,
+      "section": "7",
+      "position": 3,
+      "competence": "erläutern körpereigene spezifische Abwehrmechanismen zum Schutz des Organismus vor körperfremden Stoffen.",
+      "lessons": [
+        "bb12-abwehr-impfen"
+      ],
+      "status": "implemented",
+      "evidence": "The learner classifies antibody responses, cellular responses and immune memory."
+    },
+    {
+      "track": "ABU",
+      "lb": 7,
+      "section": "7",
+      "position": 4,
+      "competence": "erläutern auf Basis ihrer Kenntnisse über die spezifische Immunabwehr das Prinzip der aktiven und passiven Immunisierung, leiten daraus typische Anwendungsfälle für den jeweiligen Immunisierungstyp ab und beurteilen die Notwendigkeit von vorbeugenden Schutzimpfungen.",
+      "lessons": [
+        "bb12-abwehr-impfen"
+      ],
+      "status": "implemented",
+      "evidence": "Schematic plots compare active and passive immunisation and prompt discussion of vaccination goals."
+    },
+    {
+      "track": "ABU",
+      "lb": 7,
+      "section": "7",
+      "position": 5,
+      "competence": "stellen die Übertragungswege und das Wirkprinzip des HI-Virus dar und leiten daraus Vorbeugemaßnahmen sowie denkbare Ansatzstellen für Pharmazeutika ab. Auf Basis dieser Erkenntnisse pflegen sie einen verantwortungsvollen Umgang mit Sexualpartnern.",
+      "lessons": [
+        "bb12-hiv-praevention"
+      ],
+      "status": "supported",
+      "evidence": "The learner distinguishes transmission and everyday contact and explains preventive measures and treatment at a public-health level.",
+      "in_class": "Discuss respect and shared decisions in teacher-led sexuality education."
+    },
+    {
+      "track": "ABU",
+      "lb": 7,
+      "section": "7",
+      "position": 6,
+      "competence": "beschreiben die immunologischen Ursachen für medizinisch relevante Aspekte wie Organabstoßung, Allergien, Autoimmunerkrankungen und Blutgruppenunverträglichkeiten und leiten daraus Therapieansätze bzw. Regeln ab zur Vermeidung der negativen Auswirkungen für den Körper.",
+      "lessons": [
+        "bb12-immunreaktionen"
+      ],
+      "status": "implemented",
+      "evidence": "Cases differentiate allergies, autoimmunity, graft rejection and the simplified AB0 model."
+    },
+    {
+      "track": "ABU",
+      "lb": 8,
+      "section": "8.1",
+      "position": 1,
+      "competence": "unterscheiden die Nährstoffgruppen anhand ihres Vorkommens in biologischen Systemen und ordnen den Nährstoffgruppen physiologische Funktionen in Organismen zu, wobei sie Bezug auf beteiligte Zellorganellen nehmen.",
+      "lessons": [
+        "bb12-biomolekuele"
+      ],
+      "status": "implemented",
+      "evidence": "The examples associate carbohydrates, proteins and lipids with storage, structure and cellular functions."
+    },
+    {
+      "track": "ABU",
+      "lb": 8,
+      "section": "8.1",
+      "position": 2,
+      "competence": "stellen den Aufbau ausgewählter Biomoleküle in Symbolschreibweise dar, wobei sie geeignete Darstellungsformen selbständig situationsgerecht auswählen.",
+      "lessons": [
+        "bb12-biomolekuele"
+      ],
+      "status": "implemented",
+      "evidence": "The learner compares and interprets symbolic building-block representations."
+    },
+    {
+      "track": "ABU",
+      "lb": 8,
+      "section": "8.2",
+      "position": 1,
+      "competence": "erklären die Wirkungsweise von Enzymen anhand des Energieschemas und grafischer Modelle.",
+      "lessons": [
+        "bb12-enzyme"
+      ],
+      "status": "implemented",
+      "evidence": "Interpret activation-energy change and active-site structure."
+    },
+    {
+      "track": "ABU",
+      "lb": 8,
+      "section": "8.2",
+      "position": 2,
+      "competence": "erläutern die Beeinflussbarkeit der Enzymaktivität durch Außenfaktoren und leiten daraus den Zusammenhang mit einer situationsbedingten Regulation des Stoffwechsels ab.",
+      "lessons": [
+        "bb12-enzyme",
+        "bb12-hemmung"
+      ],
+      "status": "implemented",
+      "evidence": "Compare concentration, pH and temperature effects and apply feedback regulation."
+    },
+    {
+      "track": "ABU",
+      "lb": 8,
+      "section": "8.2",
+      "position": 3,
+      "competence": "erläutern unter Verwendung geeigneter Modellvorstellungen verschiedene Arten der Enzymhemmung und entwickeln Diagramme, um die Änderung von Konzentration und Reaktionsgeschwindigkeit im Verlauf der Enzymreaktion zu beschreiben.",
+      "lessons": [
+        "bb12-hemmung",
+        "bb12-enzyme"
+      ],
+      "status": "implemented",
+      "evidence": "Compare sample rate curves and explain competitive and allosteric effects."
+    },
+    {
+      "track": "ABU",
+      "lb": 8,
+      "section": "8.2",
+      "position": 4,
+      "competence": "führen auf der Grundlage schriftlicher Anleitungen Versuche zur Enzymwirkung und ‑hemmung durch und stellen die Beobachtung als Folge von zugrunde liegenden biochemischen Vorgängen dar.",
+      "lessons": [
+        "bb12-enzyme",
+        "bb12-hemmung"
+      ],
+      "status": "supported",
+      "evidence": "The learner reasons about model observations and biochemical changes.",
+      "in_class": "Carry out and document the assigned enzyme experiments with the teacher."
+    },
+    {
+      "track": "ABU",
+      "lb": 8,
+      "section": "8.2",
+      "position": 5,
+      "competence": "nutzen biochemische Grundlagen, um die Wirkung von Schwermetallionen auf Enzyme zu erklären und erläutern die weitreichenden Folgen der Einträge von Schwermetallionen in biologische Systeme.",
+      "lessons": [
+        "bb12-hemmung"
+      ],
+      "status": "implemented",
+      "evidence": "Relate metal ion binding and persistent activity loss to ecosystem effects."
+    },
+    {
+      "track": "ABU",
+      "lb": 8,
+      "section": "8.3",
+      "position": 1,
+      "competence": "erklären auf anatomischer und zellulärer Ebene die Bedeutung pflanzlicher Strukturen und Gewebe für die Fotosynthese.",
+      "lessons": [
+        "bb12-pflanzentransport",
+        "bb12-fotosynthese"
+      ],
+      "status": "implemented",
+      "evidence": "Connect leaf tissues and chloroplast compartments to their roles in photosynthesis."
+    },
+    {
+      "track": "ABU",
+      "lb": 8,
+      "section": "8.3",
+      "position": 2,
+      "competence": "nutzen physikalische und chemische Grundkenntnisse, um unterschiedliche Transportvorgänge in Pflanzen zu begründen.",
+      "lessons": [
+        "bb12-pflanzentransport"
+      ],
+      "status": "implemented",
+      "evidence": "Explain water and assimilate transport from forces, tissues and sources and sinks."
+    },
+    {
+      "track": "ABU",
+      "lb": 8,
+      "section": "8.3",
+      "position": 3,
+      "competence": "erläutern das Grundprinzip der Assimilation und legen deren Bedeutung für das Leben auf der Erde dar.",
+      "lessons": [
+        "bb12-fotosynthese",
+        "bb12-see-stoffkreise"
+      ],
+      "status": "implemented",
+      "evidence": "Explain autotrophic assimilation, light energy and the basis of primary production."
+    },
+    {
+      "track": "ABU",
+      "lb": 8,
+      "section": "8.3",
+      "position": 4,
+      "competence": "untersuchen anhand eigenständig durchgeführter Versuche systematisch und quantitativ, wie die Fotosyntheseaktivität von verschiedenen Außenfaktoren beeinflusst wird.",
+      "lessons": [
+        "bb12-fotosynthese-versuch"
+      ],
+      "status": "supported",
+      "evidence": "The learner calculates net oxygen changes and evaluates a controlled fictional comparison.",
+      "in_class": "Collect and evaluate your own measurements in a controlled photosynthesis experiment."
+    },
+    {
+      "track": "ABU",
+      "lb": 8,
+      "section": "8.3",
+      "position": 5,
+      "competence": "erklären, wie sich die Veränderung der Außenfaktoren auf die Fotosyntheseaktivität auswirkt, und beurteilen die Folgen für Wild- und Nutzpflanzen.",
+      "lessons": [
+        "bb12-pflanzentransport",
+        "bb12-c3-c4-cam"
+      ],
+      "status": "implemented",
+      "evidence": "Compare limiting factors and explain implications for plants under drought and low light."
+    },
+    {
+      "track": "ABU",
+      "lb": 8,
+      "section": "8.3",
+      "position": 6,
+      "competence": "erklären die Bildung von Reduktions- und Energieäquivalenten, die für den Glucose-Aufbau benötigt werden, mithilfe eines energetischen und chemiosmotischen Modells zum Ablauf der lichtabhängigen Reaktion.",
+      "lessons": [
+        "bb12-fotosynthese"
+      ],
+      "status": "implemented",
+      "evidence": "Read an energy and chemiosmosis model that couples electron transport to ATP and NADPH formation."
+    },
+    {
+      "track": "ABU",
+      "lb": 8,
+      "section": "8.3",
+      "position": 7,
+      "competence": "charakterisieren den Calvin-Zyklus als Schlüsselstelle für den Aufbau von energiereichen organischen Verbindungen unter Verwendung der Reduktions- und Energieäquivalente aus der lichtabhängigen Reaktion.",
+      "lessons": [
+        "bb12-fotosynthese"
+      ],
+      "status": "implemented",
+      "evidence": "The chloroplast model traces energy and reducing equivalents between compartments."
+    },
+    {
+      "track": "ABU",
+      "lb": 8,
+      "section": "8.3",
+      "position": 8,
+      "competence": "leiten aus den biochemischen Zusammenhängen Einflussbereiche von Herbiziden ab und bewerten deren Einsatz in Landwirtschaft und Gartenbau.",
+      "lessons": [
+        "bb12-fotosynthese-versuch",
+        "bb12-fotosynthese"
+      ],
+      "status": "implemented",
+      "evidence": "A garden-centre case connects effects on the light reaction to judging efficacy and effects on non-target plants."
+    },
+    {
+      "track": "ABU",
+      "lb": 8,
+      "section": "8.3",
+      "position": 9,
+      "competence": "erläutern im Kontext der Evolution die Angepasstheit der Pflanzen an bestimmte Lebensräume, indem sie anatomische und zelluläre Strukturen und Stoffwechselwege von C3-, C4- und CAM-Pflanzen vergleichen.",
+      "lessons": [
+        "bb12-c3-c4-cam",
+        "bb12-pflanzentransport"
+      ],
+      "status": "implemented",
+      "evidence": "Compare direct fixation, spatial separation and temporal separation in contrasting habitats."
+    },
+    {
+      "track": "ABU",
+      "lb": 8,
+      "section": "8.4",
+      "position": 1,
+      "competence": "erklären die Bildung von ATP unter Sauerstoffmangelbedingungen mithilfe verschiedener anaerober Abbauwege von Glucose.",
+      "lessons": [
+        "bb12-zellatmung"
+      ],
+      "status": "implemented",
+      "evidence": "Compare lactate and alcoholic fermentation via carbon counts and NAD⁺ regeneration."
+    },
+    {
+      "track": "ABU",
+      "lb": 8,
+      "section": "8.4",
+      "position": 2,
+      "competence": "erläutern im Überblick den aeroben Abbauweg von Glucose zu Kohlenstoffdioxid, die Bildung von Energieäquivalenten und die Regeneration der Redoxäquivalente zur Aufrechterhaltung der Abbaureaktion. Weiterhin vergleichen sie damit die Einzelschritte der Fotosynthese, um grundlegende Prinzipien des Stoffwechsels abzuleiten.",
+      "lessons": [
+        "bb12-zellatmung",
+        "bb12-fotosynthese"
+      ],
+      "status": "implemented",
+      "evidence": "Compare aerobic glucose oxidation, redox carriers and chemiosmosis with photosynthesis."
+    },
+    {
+      "track": "ABU",
+      "lb": 8,
+      "section": "8.4",
+      "position": 3,
+      "competence": "führen Berechnungen zu Energiebilanzen durch und vergleichen so den Stoff- und Energieumsatz des aeroben und anaeroben Abbaus. Dadurch ermitteln sie, unter welchen Bedingungen die jeweiligen Abbauwege begünstigt sind.",
+      "lessons": [
+        "bb12-zellatmung"
+      ],
+      "status": "implemented",
+      "evidence": "Compute and interpret aerobic and anaerobic model ATP yields."
+    },
+    {
+      "track": "ABU",
+      "lb": 8,
+      "section": "8.4",
+      "position": 4,
+      "competence": "beschreiben im Überblick unter Zuhilfenahme geeigneter Medien den Weg der Nahrung durch den Körper und zeigen grundlegende enzymatische Vorgänge des Nährstoffabbaus und der Resorption auf.",
+      "lessons": [
+        "bb12-nahrung"
+      ],
+      "status": "implemented",
+      "evidence": "Trace digestion and absorption through a labelled interactive route."
+    },
+    {
+      "track": "ABU",
+      "lb": 8,
+      "section": "8.4",
+      "position": 5,
+      "competence": "beurteilen verschiedene Ernährungsformen im Hinblick auf ihre Ausgewogenheit und leiten für sich ein den Lebensumständen angepasstes, ausgewogenes Ernährungskonzept ab.",
+      "lessons": [
+        "bb12-nahrung"
+      ],
+      "status": "implemented",
+      "evidence": "Use nutrient density, variety and activity context to compare menus and design a weekly example."
+    },
+    {
+      "track": "GH",
+      "lb": 1,
+      "section": "1",
+      "position": 1,
+      "competence": "verknüpfen biologische Sachverhalte mit den Basiskonzepten der Biologie und wenden die entsprechenden Erklärungsmuster auf neue Zusammenhänge an.",
+      "lessons": [
+        "bb12-modelle-quellen",
+        "bb12-bildgebung"
+      ],
+      "status": "implemented",
+      "evidence": "Apply structure and function, system and development to cellular and organismal examples."
+    },
+    {
+      "track": "GH",
+      "lb": 1,
+      "section": "1",
+      "position": 2,
+      "competence": "verwenden Modelle und Symbolsprache zur Veranschaulichung und Erklärung komplexer biologischer Prozesse und Phänomene. Sie bewerten die Aussagekraft von Modellen und begründen deren Auswahl zur Erklärung vorliegender Sachverhalte.",
+      "lessons": [
+        "bb12-modelle-quellen",
+        "bb12-bildgebung"
+      ],
+      "status": "implemented",
+      "evidence": "Choose and evaluate visual representations at different scales."
+    },
+    {
+      "track": "GH",
+      "lb": 1,
+      "section": "1",
+      "position": 3,
+      "competence": "bewerten und nutzen bereitgestellte und eigenrecherchierte populär- und fachwissenschaftliche Quellen zur Klärung medizinischer und naturwissenschaftlicher Fragestellungen.",
+      "lessons": [
+        "bb12-modelle-quellen",
+        "bb12-diagnostik"
+      ],
+      "status": "supported",
+      "evidence": "Compare the use of original evidence and accessible health information.",
+      "in_class": "Independently retrieve and evaluate relevant current sources."
+    },
+    {
+      "track": "GH",
+      "lb": 1,
+      "section": "1",
+      "position": 4,
+      "competence": "führen unter Anwendung fachgemäßer Arbeitsmethoden z. T. selbstgeplante Untersuchungen und Experimente durch. Sie stellen die Ergebnisse in geeigneter Form dar, beschreiben Fehlerquellen und bewerten die Validität der so gewonnenen Daten.",
+      "lessons": [
+        "bb12-erkenntnisweg",
+        "bb12-enzyme"
+      ],
+      "status": "supported",
+      "evidence": "Plan controls and interpret worked sample data.",
+      "in_class": "Perform practical investigations and record actual results."
+    },
+    {
+      "track": "GH",
+      "lb": 1,
+      "section": "1",
+      "position": 5,
+      "competence": "analysieren medizintechnische Auswertungsdiagramme und verschiedene Typen der Bildgebung, um die Organisationsebenen von Lebewesen zu erklären.",
+      "lessons": [
+        "bb12-bildgebung"
+      ],
+      "status": "supported",
+      "evidence": "Compare purpose, scale and contrast of light microscopy, TEM, REM and organ imaging through schematics.",
+      "in_class": "Interpret actual clinical and microscopic images and signal diagrams with their acquisition context."
+    },
+    {
+      "track": "GH",
+      "lb": 1,
+      "section": "1",
+      "position": 6,
+      "competence": "bereiten ausgewählte biologische Sachverhalte unter Verwendung selbstgewählter Quellen auf und präsentieren diese situations- und adressatengerecht.",
+      "lessons": [
+        "bb12-modelle-quellen"
+      ],
+      "status": "supported",
+      "evidence": "Choose and justify format and audience framing for a short talk.",
+      "in_class": "Research and present a selected topic to an audience."
+    },
+    {
+      "track": "GH",
+      "lb": 1,
+      "section": "1",
+      "position": 7,
+      "competence": "beurteilen die gesellschaftliche Relevanz naturwissenschaftlicher und medizinischer Forschung und begründen die Notwendigkeit naturwissenschaftlicher Arbeit zur Klärung humanbiologischer Fragestellungen.",
+      "lessons": [
+        "bb12-modelle-quellen",
+        "bb12-diagnostik"
+      ],
+      "status": "implemented",
+      "evidence": "Evaluate social relevance with explicit evidence and values in research and diagnosis examples."
+    },
+    {
+      "track": "GH",
+      "lb": 2,
+      "section": "2",
+      "position": 1,
+      "competence": "beschreiben ausgehend von mikroskopischen Aufnahmen den Aufbau der Procyte und der Eucyte. Sie wenden die grundlegenden Anforderungen an Lebewesen auf die Zelle als der kleinsten Einheit des Lebens an.",
+      "lessons": [
+        "bb12-zelltypen",
+        "bb12-mikroskopische-bilder"
+      ],
+      "status": "supported",
+      "evidence": "The app compares cell structures using explained schematic images.",
+      "in_class": "Identify structures on authentic micrographs."
+    },
+    {
+      "track": "GH",
+      "lb": 2,
+      "section": "2",
+      "position": 2,
+      "competence": "erklären ausgehend von Moleküleigenschaften die Struktur von Biomembranen, erläutern mithilfe einfacher Modellvorstellungen die unterschiedlichen Transportmöglichkeiten durch Membranen und beschreiben das Prinzip der Kompartimentierung als Voraussetzung für biochemische Prozesse.",
+      "lessons": [
+        "bb12-biomembran",
+        "bb12-zelltypen"
+      ],
+      "status": "implemented",
+      "evidence": "The membrane model compares transport mechanisms and relates them to compartments."
+    },
+    {
+      "track": "GH",
+      "lb": 2,
+      "section": "2",
+      "position": 3,
+      "competence": "beschreiben die Phasen des Zellzyklus auch auf Basis von mikroskopischen Aufnahmen und erklären die biologische Bedeutung des Zellzyklus für Wachstum, Zellregeneration und ungeschlechtliche Reproduktion.",
+      "lessons": [
+        "bb12-zellzyklus"
+      ],
+      "status": "supported",
+      "evidence": "The learner counts chromosomes and explains how mitosis supports growth and regeneration.",
+      "in_class": "Identify phases on authentic micrographs."
+    },
+    {
+      "track": "GH",
+      "lb": 2,
+      "section": "2",
+      "position": 4,
+      "competence": "beschreiben das Prinzip der Keimzellenbildung (Meiose) bei Frau und Mann und erklären deren Bedeutung für geschlechtliche Fortpflanzung und genetische Vielfalt.",
+      "lessons": [
+        "bb12-zellteilung",
+        "bb12-zellzyklus"
+      ],
+      "status": "implemented",
+      "evidence": "The diagrams compare meiosis and mitosis; the text relates egg and sperm formation to recombination."
+    },
+    {
+      "track": "GH",
+      "lb": 3,
+      "section": "3",
+      "position": 1,
+      "competence": "beschreiben das menschliche Karyogramm unter Verwendung von Fachbegriffen und vergleichen es mit Karyogrammen anderer Organismen, um die Grundlagen der Organisation des Erbguts zu erklären, und erläutern den Bau und die Funktion von Chromosomen.",
+      "lessons": [
+        "bb12-mutation",
+        "bb12-zellteilung",
+        "bb12-dna"
+      ],
+      "status": "implemented",
+      "evidence": "The learner interprets schematic karyograms and reads the material basis of chromosomes."
+    },
+    {
+      "track": "GH",
+      "lb": 3,
+      "section": "3",
+      "position": 2,
+      "competence": "beschreiben den molekularen Aufbau der DNA in Symbolschreibweise und leiten daraus deren Bedeutung für die Verdopplung, Verschlüsselung und Veränderung der Erbinformation ab.",
+      "lessons": [
+        "bb12-dna"
+      ],
+      "status": "implemented",
+      "evidence": "Connect base pairing, molecular structure, copying and the historical band evidence."
+    },
+    {
+      "track": "GH",
+      "lb": 3,
+      "section": "3",
+      "position": 3,
+      "competence": "beschreiben die Bildung von Proteinen durch die Proteinbiosynthese und begründen anhand des molekularen Aufbaus von Proteinen deren Vielfältigkeit und Bedeutung für den menschlichen Körper.",
+      "lessons": [
+        "bb12-proteinbiosynthese",
+        "bb12-enzyme"
+      ],
+      "status": "implemented",
+      "evidence": "Apply the central steps of gene expression and connect protein folding with function."
+    },
+    {
+      "track": "GH",
+      "lb": 3,
+      "section": "3",
+      "position": 4,
+      "competence": "beschreiben verschiedene Möglichkeiten der Neukombination und der Veränderung des Erbguts, unterscheiden verschiedene Arten von Mutationen und leiten die damit verbundenen Folgen für den Organismus ab.",
+      "lessons": [
+        "bb12-mutation",
+        "bb12-zellteilung"
+      ],
+      "status": "implemented",
+      "evidence": "The learner compares gene, chromosome and genome mutations, including a model of failed chromosome separation."
+    },
+    {
+      "track": "GH",
+      "lb": 3,
+      "section": "3",
+      "position": 5,
+      "competence": "analysieren das Auftreten von vererbbaren Merkmalen und Krankheiten mithilfe von Stammbäumen und unterscheiden gonosomale und autosomale Erbgänge, um Regelmäßigkeiten der Vererbung zu begründen.",
+      "lessons": [
+        "bb12-stammbaum",
+        "bb12-mendel"
+      ],
+      "status": "implemented",
+      "evidence": "Distinguish autosomal and X-linked patterns, including the AB0 codominance model."
+    },
+    {
+      "track": "GH",
+      "lb": 3,
+      "section": "3",
+      "position": 6,
+      "competence": "erklären gentechnische Verfahren sowie Verfahren der pränatalen Diagnostik und diskutieren Chancen und Risiken unter medizinischen, ethischen und weiteren Aspekten.",
+      "lessons": [
+        "bb12-diagnostik"
+      ],
+      "status": "implemented",
+      "evidence": "Compare conceptual DNA analysis with prenatal methods and discuss evidentiary and ethical limits."
+    },
+    {
+      "track": "GH",
+      "lb": 4,
+      "section": "4",
+      "position": 1,
+      "competence": "erklären die Wirkungsweise von Enzymen anhand Energieschemata und grafischer Modelle.",
+      "lessons": [
+        "bb12-enzyme"
+      ],
+      "status": "implemented",
+      "evidence": "Use an activation-energy and binding model to explain catalysis."
+    },
+    {
+      "track": "GH",
+      "lb": 4,
+      "section": "4",
+      "position": 2,
+      "competence": "erläutern die Beeinflussbarkeit der Enzymaktivität durch Außenfaktoren und leiten daraus den Zusammenhang mit einer situationsbedingten Regulation des Stoffwechsels ab.",
+      "lessons": [
+        "bb12-enzyme",
+        "bb12-hemmung"
+      ],
+      "status": "implemented",
+      "evidence": "Interpret pH, temperature and substrate-response model series."
+    },
+    {
+      "track": "GH",
+      "lb": 4,
+      "section": "4",
+      "position": 3,
+      "competence": "erläutern unter Verwendung geeigneter Modellvorstellungen verschiedene Arten der Enzymhemmung und entwickeln Diagramme, um die Änderung von Konzentration und Reaktionsgeschwindigkeit im Verlauf der Enzymreaktion zu beschreiben. Sie beurteilen den Einsatz eines Medikaments, das gezielt in die Enzymaktivität bei Stoffwechselprozessen eingreift.",
+      "lessons": [
+        "bb12-hemmung"
+      ],
+      "status": "supported",
+      "evidence": "Compare inhibition curves and identify evidence requirements for judging an enzyme-targeting drug.",
+      "in_class": "Evaluate a particular medicine using suitable clinical and pharmacological evidence."
+    },
+    {
+      "track": "GH",
+      "lb": 4,
+      "section": "4",
+      "position": 4,
+      "competence": "führen auf der Grundlage schriftlicher Anleitungen Versuche zur Enzymwirkung und ‑hemmung durch und stellen die Beobachtung als Folge von zugrunde liegenden biochemischen Vorgängen dar.",
+      "lessons": [
+        "bb12-enzyme",
+        "bb12-hemmung"
+      ],
+      "status": "supported",
+      "evidence": "Model comparisons relate classroom observations to catalysis and inhibition.",
+      "in_class": "Perform and document an assigned enzyme experiment."
+    },
+    {
+      "track": "GH",
+      "lb": 4,
+      "section": "4",
+      "position": 5,
+      "competence": "nutzen biochemische Grundlagen, um die Wirkung von Schwermetallionen auf Enzyme zu erklären und erläutern die weitreichenden Folgen der Einträge von Schwermetallionen in biologische Systeme.",
+      "lessons": [
+        "bb12-hemmung"
+      ],
+      "status": "implemented",
+      "evidence": "Relate persistent enzyme impairment from heavy metals to wider ecological consequences."
+    },
+    {
+      "track": "GH",
+      "lb": 4,
+      "section": "4",
+      "position": 6,
+      "competence": "erklären den aeroben und anaeroben Abbauweg von Glucose im Überblick und vergleichen dabei Stoffumsätze und Energiebilanzen.",
+      "lessons": [
+        "bb12-zellatmung"
+      ],
+      "status": "implemented",
+      "evidence": "Compare carbon flows, ATP yields and NAD⁺ regeneration."
+    },
+    {
+      "track": "GH",
+      "lb": 4,
+      "section": "4",
+      "position": 7,
+      "competence": "erläutern die Relevanz anderer Nährstoffgruppen (Fette, Proteine) zur Energieversorgung des Gehirns und anderer Organe im Fall einer Hungerperiode, indem sie die Stoffwechselprozesse Gluconeogenese und β‑Oxidation beschreiben.",
+      "lessons": [
+        "bb12-fastenstoffwechsel"
+      ],
+      "status": "implemented",
+      "evidence": "Distinguish beta oxidation, gluconeogenesis and the partial use of ketone bodies by the brain."
+    },
+    {
+      "track": "GH",
+      "lb": 5,
+      "section": "5",
+      "position": 1,
+      "competence": "begründen genetische Variabilität und die Selektion als Folge zufälliger Veränderungen des Erbgutes, um phänotypische Unterschiede innerhalb einer Population sowie das Phänomen der Angepasstheit zu erklären.",
+      "lessons": [
+        "bb12-selektion",
+        "bb12-mensch-umwelt"
+      ],
+      "status": "implemented",
+      "evidence": "Track the consequences of heritable variation and unequal reproductive success."
+    },
+    {
+      "track": "GH",
+      "lb": 5,
+      "section": "5",
+      "position": 2,
+      "competence": "beschreiben verschiedene Erklärungsansätze zu den Mechanismen der Evolution und erklären die Entstehung und Veränderung von Arten anhand unterschiedlicher Evolutionsfaktoren und -mechanismen, um die natürliche Artenvielfalt zu begründen.",
+      "lessons": [
+        "bb12-selektion"
+      ],
+      "status": "implemented",
+      "evidence": "Compare Darwin and Lamarck and use isolation, mutation, drift and radiation to explain diversity."
+    },
+    {
+      "track": "GH",
+      "lb": 5,
+      "section": "5",
+      "position": 3,
+      "competence": "vergleichen anhand ausgewählter Beispiele die Ursachen und Folgen gezielter, durch Züchtung und Gentechnik hervorgerufener, Veränderungen des Erbguts mit natürlichen Evolutionsvorgängen, um die Rolle des Menschen als Evolutionsfaktor zu belegen.",
+      "lessons": [
+        "bb12-mensch-umwelt",
+        "bb12-selektion"
+      ],
+      "status": "implemented",
+      "evidence": "Cases compare breeding, intentional genome changes and different reproductive success in populations."
+    },
+    {
+      "track": "GH",
+      "lb": 5,
+      "section": "5",
+      "position": 4,
+      "competence": "bewerten Modellversuche zur Entstehung von organischen Makromolekülen in der Frühzeit der Erde im Hinblick auf ihre Aussagekraft und leiten aus hypothetischen Umweltbedingungen der frühen Erde die Evolution des Energiestoffwechsels bei den ersten Organismen ab. Sie erklären die Entstehung der eukaryotischen Zelle und rekonstruieren ausgewählte Schlüsselereignisse in der Stammesgeschichte der Wirbeltiere.",
+      "lessons": [
+        "bb12-stammesgeschichte"
+      ],
+      "status": "implemented",
+      "evidence": "Evaluate early-earth models and reconstruct selected transitions using organelle and fossil evidence."
+    },
+    {
+      "track": "GH",
+      "lb": 5,
+      "section": "5",
+      "position": 5,
+      "competence": "erklären das Aussterben von Arten als wichtiges Charakteristikum von Evolution.",
+      "lessons": [
+        "bb12-stammesgeschichte"
+      ],
+      "status": "implemented",
+      "evidence": "Explain extinction as the loss of lineages and discuss subsequent vacant niches."
+    },
+    {
+      "track": "GH",
+      "lb": 5,
+      "section": "5",
+      "position": 6,
+      "competence": "wenden Methoden der vergleichenden Anatomie und Morphologie sowie der Entwicklungsbiologie an und klassifizieren auftretende Ähnlichkeiten bei verschiedenen Lebewesen aus dem Pflanzen- und Tierreich als Homologien oder Analogien, um Verwandtschaftsverhältnisse abzuklären.",
+      "lessons": [
+        "bb12-evolutionsbelege"
+      ],
+      "status": "implemented",
+      "evidence": "Apply homology criteria and use convergent function and embryological evidence."
+    },
+    {
+      "track": "GH",
+      "lb": 5,
+      "section": "5",
+      "position": 7,
+      "competence": "beschreiben molekularbiologische Ähnlichkeiten, erläutern die Einzigartigkeit des genetischen Codes und leiten daraus Hinweise auf eine gemeinsame Abstammung ab.",
+      "lessons": [
+        "bb12-evolutionsbelege",
+        "bb12-dna"
+      ],
+      "status": "implemented",
+      "evidence": "Explain the limits of sequence evidence and the significance of similar genes and code."
+    },
+    {
+      "track": "GH",
+      "lb": 5,
+      "section": "5",
+      "position": 8,
+      "competence": "gehen im Bewusstsein der eigenen Stellung in der Natur respekt- und verantwortungsvoll mit anderen Lebewesen und der Umwelt um.",
+      "lessons": [
+        "bb12-mensch-umwelt"
+      ],
+      "status": "supported",
+      "evidence": "Develop a reasoned action and specify how to observe the effect.",
+      "in_class": "Practice and reflect on actions in the learner’s actual surroundings."
+    },
+    {
+      "track": "S",
+      "lb": 1,
+      "section": "1",
+      "position": 1,
+      "competence": "verknüpfen neue, biologische Sachverhalte und Themenschwerpunkte mit ihren bereits erworbenen Kompetenzen und erläutern mithilfe differenzierten Fachwissens komplexere biologische Phänomene sowie aktuelle Fragestellungen.",
+      "lessons": [
+        "bb12-modelle-quellen",
+        "bb12-zelltypen"
+      ],
+      "status": "implemented",
+      "evidence": "Use compulsory biological concepts to explain an unfamiliar relationship."
+    },
+    {
+      "track": "S",
+      "lb": 1,
+      "section": "1",
+      "position": 2,
+      "competence": "erläutern biologische Zusammenhänge unter Verwendung der Fachsprache, geben diese in fachspezifischer Darstellungsform wieder und begründen die Eignung der gewählten Darstellungsform.",
+      "lessons": [
+        "bb12-modelle-quellen",
+        "bb12-bildgebung"
+      ],
+      "status": "implemented",
+      "evidence": "Choose and justify a visual form using scale, axes and explicit biological language."
+    },
+    {
+      "track": "S",
+      "lb": 1,
+      "section": "1",
+      "position": 3,
+      "competence": "nutzen geeignete Quellen zur Recherche von biologischen Sachverhalten und präsentieren ihre Ergebnisse unter Verwendung der biologischen Fachsprache und moderner Medien sach-, adressaten- und situationsgerecht.",
+      "lessons": [
+        "bb12-modelle-quellen",
+        "bb12-diagnostik"
+      ],
+      "status": "supported",
+      "evidence": "Compare source quality and match message and audience.",
+      "in_class": "Find sources independently and present results to other people."
+    },
+    {
+      "track": "S",
+      "lb": 1,
+      "section": "1",
+      "position": 4,
+      "competence": "diskutieren und bewerten die Aussagekraft von Modellen und begründen den Einsatz verschiedener Modelle im Hinblick auf biologische Sachverhalte. Dabei erkennen sie Stärken und Schwächen einzelner Modelle und leiten daraus die Notwendigkeit ab, Modelle kritisch zu betrachten und zu beurteilen.",
+      "lessons": [
+        "bb12-modelle-quellen",
+        "bb12-bildgebung"
+      ],
+      "status": "implemented",
+      "evidence": "Compare model strengths and limits with a real observation question."
+    },
+    {
+      "track": "S",
+      "lb": 1,
+      "section": "1",
+      "position": 5,
+      "competence": "leiten aus Alltags- und Naturphänomenen biologische Fragestellungen und schlüssige Hypothesen ab. Überwiegend selbständig planen sie zu deren Beantwortung biologische Untersuchungen und Experimente. Sie setzen dabei fachgemäße Arbeitsmethoden und -techniken ein und führen diese sicherheitsgerecht durch.",
+      "lessons": [
+        "bb12-erkenntnisweg"
+      ],
+      "status": "supported",
+      "evidence": "Form a testable prediction and decide which controls are appropriate.",
+      "in_class": "Plan and safely conduct practical investigations with proper equipment."
+    },
+    {
+      "track": "S",
+      "lb": 1,
+      "section": "1",
+      "position": 6,
+      "competence": "beurteilen die Gültigkeit von erhobenen oder recherchierten Daten und benennen mögliche Fehlerquellen. Dabei bearbeiten sie biologische Fragestellungen zunehmend analytisch und beziehen auch soziale, kulturelle und gesundheitliche Aspekte mit ein.",
+      "lessons": [
+        "bb12-erkenntnisweg",
+        "bb12-modelle-quellen"
+      ],
+      "status": "implemented",
+      "evidence": "Find confounds and apply different social and health criteria to interpretation."
+    },
+    {
+      "track": "S",
+      "lb": 1,
+      "section": "1",
+      "position": 7,
+      "competence": "setzen sich mit verschiedenen Standpunkten zu biologischen Fragestellungen kritisch auseinander, um die eigene Meinung basierend auf dem individuellen Wertesystem zu überdenken, abzuwägen und zu vertreten.",
+      "lessons": [
+        "bb12-modelle-quellen",
+        "bb12-diagnostik"
+      ],
+      "status": "implemented",
+      "evidence": "Separate a value conflict from factual claims and explain different perspectives."
+    },
+    {
+      "track": "S",
+      "lb": 2,
+      "section": "2",
+      "position": 1,
+      "competence": "erklären anhand der grundlegenden Anforderungen an Lebewesen zelluläre Strukturen unter Verwendung von Fachbegriffen und begründen Angepasstheiten mit der Lebensweise von Organismen.",
+      "lessons": [
+        "bb12-zelltypen",
+        "bb12-bildgebung"
+      ],
+      "status": "implemented",
+      "evidence": "Explain compartments and specialised cells using structure-function reasoning."
+    },
+    {
+      "track": "S",
+      "lb": 2,
+      "section": "2",
+      "position": 2,
+      "competence": "vergleichen mithilfe von licht- und elektronenmikroskopischen Abbildungen verschiedene Zelltypen hinsichtlich ihres Aufbaus, um sie dem prokaryotischen oder eukaryotischen Grundtyp zuzuordnen.",
+      "lessons": [
+        "bb12-zelltypen",
+        "bb12-mikroskopische-bilder",
+        "bb12-bildgebung"
+      ],
+      "status": "supported",
+      "evidence": "The learner compares resolution and cell features and estimates actual sizes.",
+      "in_class": "Work with authentic light and electron micrographs."
+    },
+    {
+      "track": "S",
+      "lb": 2,
+      "section": "2",
+      "position": 3,
+      "competence": "erläutern biologische Prinzipien, u. a. die Kompartimentierung der eukaryotischen Zelle, anhand der Strukturen und der Funktionen der Zellorganellen.",
+      "lessons": [
+        "bb12-zelltypen",
+        "bb12-biomembran"
+      ],
+      "status": "implemented",
+      "evidence": "The app explains cellular compartments and relates membranes to chemical conditions."
+    },
+    {
+      "track": "S",
+      "lb": 2,
+      "section": "2",
+      "position": 4,
+      "competence": "beschreiben den Stoffaufbau und die Energiebindung in Chloroplasten und begründen deren Bedeutung als Primärproduzenten.",
+      "lessons": [
+        "bb12-fotosynthese",
+        "bb12-zelltypen"
+      ],
+      "status": "implemented",
+      "evidence": "Relate chloroplast architecture to primary production and stored chemical energy."
+    },
+    {
+      "track": "S",
+      "lb": 2,
+      "section": "2",
+      "position": 5,
+      "competence": "stellen unter Berücksichtigung des universellen Energieträgers ATP die Gleichungen zur lichtabhängigen und lichtunabhängigen Reaktion der Fotosynthese auf, um die Stoff- und Energiebilanzen der Teilreaktionen sowie das Zustandekommen der Gesamtgleichung zu erläutern.",
+      "lessons": [
+        "bb12-fotosynthese"
+      ],
+      "status": "implemented",
+      "evidence": "Connect light reaction and Calvin cycle with a simplified overall equation and ATP accounting."
+    },
+    {
+      "track": "S",
+      "lb": 2,
+      "section": "2",
+      "position": 6,
+      "competence": "beschreiben Bau und Funktion des Mitochondriums und beurteilen die Bedeutung der Zellatmung als zentralen energieliefernden Prozess für eukaryotische Organismen.",
+      "lessons": [
+        "bb12-zellatmung",
+        "bb12-zelltypen"
+      ],
+      "status": "implemented",
+      "evidence": "Map aerobic processes to the mitochondrion and explain its significance for ATP supply."
+    },
+    {
+      "track": "S",
+      "lb": 2,
+      "section": "2",
+      "position": 7,
+      "competence": "stellen unter Berücksichtigung des universellen Energieträgers ATP die Gesamtgleichung der Zellatmung auf, um die Stoff- und Energiebilanz mit der Fotosynthese zu vergleichen und darin die Rückreaktion der Fotosynthese zu erkennen.",
+      "lessons": [
+        "bb12-zellatmung",
+        "bb12-fotosynthese"
+      ],
+      "status": "implemented",
+      "evidence": "Compare the overall matter and energy balance of respiration and photosynthesis."
+    },
+    {
+      "track": "S",
+      "lb": 2,
+      "section": "2",
+      "position": 8,
+      "competence": "ordnen verschiedene Beispiele aus der Tier- und Pflanzenwelt den Organisationsstufen von der Zelle bis hin zum Organismus zu und wenden immer wiederkehrende biologische Grundprinzipien an, u. a. Differenzierung, Arbeitsteilung und Oberflächenvergrößerung.",
+      "lessons": [
+        "bb12-zelltypen",
+        "bb12-bildgebung"
+      ],
+      "status": "implemented",
+      "evidence": "Distinguish cell, tissue, organ and organism and transfer surface enlargement to a new case."
+    },
+    {
+      "track": "S",
+      "lb": 3,
+      "section": "3",
+      "position": 1,
+      "competence": "beschreiben das menschliche Karyogramm unter Verwendung von Fachbegriffen und vergleichen es mit Karyogrammen anderer Organismen, um die Grundlagen der Organisation des Erbguts zu erklären.",
+      "lessons": [
+        "bb12-zellteilung",
+        "bb12-mutation"
+      ],
+      "status": "implemented",
+      "evidence": "Read the structure of a human karyogram and distinguish chromosome number from complexity."
+    },
+    {
+      "track": "S",
+      "lb": 3,
+      "section": "3",
+      "position": 2,
+      "competence": "erläutern den Bau und die Funktion von Chromosomen und ordnen deren verschiedenen Zustandsformen die entsprechenden Phasen des Zellzyklus zu.",
+      "lessons": [
+        "bb12-zellteilung"
+      ],
+      "status": "implemented",
+      "evidence": "Count chromatids and chromosomes at stages of the cell cycle."
+    },
+    {
+      "track": "S",
+      "lb": 3,
+      "section": "3",
+      "position": 3,
+      "competence": "beschreiben den molekularen Aufbau der DNA in Symbolschreibweise und leiten daraus deren Bedeutung für die Verdopplung, Verschlüsselung und Veränderung der Erbinformation ab.",
+      "lessons": [
+        "bb12-dna"
+      ],
+      "status": "implemented",
+      "evidence": "Use directional base symbols to infer coding, copying and change."
+    },
+    {
+      "track": "S",
+      "lb": 3,
+      "section": "3",
+      "position": 4,
+      "competence": "erklären ausgehend von einem Gen die Bildung eines Proteins und begründen anhand des molekularen Aufbaus von Proteinen deren Vielfältigkeit und Bedeutung für den menschlichen Körper.",
+      "lessons": [
+        "bb12-proteinbiosynthese"
+      ],
+      "status": "implemented",
+      "evidence": "Relate gene expression and protein architecture to molecular function."
+    },
+    {
+      "track": "S",
+      "lb": 3,
+      "section": "3",
+      "position": 5,
+      "competence": "beschreiben verschiedene Möglichkeiten der Veränderung des Erbgutes, unterscheiden verschiedene Arten von Mutationen und leiten die damit verbundenen Folgen für den Organismus ab.",
+      "lessons": [
+        "bb12-mutation"
+      ],
+      "status": "implemented",
+      "evidence": "Explain genetic changes at three scales and distinguish inherited from somatic change."
+    },
+    {
+      "track": "S",
+      "lb": 3,
+      "section": "3",
+      "position": 6,
+      "competence": "beschreiben den Ablauf der Meiose bei Mann und Frau und unterscheiden die Vorgänge der Mitose und Meiose hinsichtlich der Bildung genetisch identischer und unterschiedlicher Zellen.",
+      "lessons": [
+        "bb12-zellteilung"
+      ],
+      "status": "implemented",
+      "evidence": "Compare mitosis with meiosis and gamete development."
+    },
+    {
+      "track": "S",
+      "lb": 3,
+      "section": "3",
+      "position": 7,
+      "competence": "analysieren das Auftreten von vererbbaren Merkmalen und Krankheiten mithilfe von Stammbäumen, unterscheiden gonosomale und autosomale Erbgänge, um Regelmäßigkeiten der Vererbung zu begründen.",
+      "lessons": [
+        "bb12-stammbaum"
+      ],
+      "status": "implemented",
+      "evidence": "Test autosomal and X-linked predictions and explain why some pedigrees remain ambiguous."
+    },
+    {
+      "track": "S",
+      "lb": 3,
+      "section": "3",
+      "position": 8,
+      "competence": "erklären Verfahren der pränatalen Diagnostik in den unterschiedlichen Zell- und Schwangerschaftsstadien und diskutieren Chancen und Risiken unter genetischen, ethischen und weiteren Aspekten.",
+      "lessons": [
+        "bb12-diagnostik"
+      ],
+      "status": "implemented",
+      "evidence": "Compare developmental stages and diagnostic questions and weigh evidence and autonomy."
+    },
+    {
+      "track": "S",
+      "lb": 4,
+      "section": "4",
+      "position": 1,
+      "competence": "begründen genetische Variabilität und Selektion als Folge zufälliger Veränderungen des Erbguts, um phänotypische Unterschiede innerhalb einer Population sowie das Phänomen der Angepasstheit zu erklären.",
+      "lessons": [
+        "bb12-selektion",
+        "bb12-mensch-umwelt"
+      ],
+      "status": "implemented",
+      "evidence": "Apply differential reproduction to heritable phenotypes in a changing environment."
+    },
+    {
+      "track": "S",
+      "lb": 4,
+      "section": "4",
+      "position": 2,
+      "competence": "begründen anhand der Ergebnisse aus dem Vergleich verschiedener Erklärungsansätze zu den Mechanismen der Evolution (u. a. Lamarck und Darwin) die Bedeutung der Darwinistischen Abstammungslehre.",
+      "lessons": [
+        "bb12-selektion"
+      ],
+      "status": "implemented",
+      "evidence": "Compare Darwin and Lamarck and transfer the explanations to unfamiliar populations."
+    },
+    {
+      "track": "S",
+      "lb": 4,
+      "section": "4",
+      "position": 3,
+      "competence": "vergleichen anhand ausgewählter Beispiele Ursachen und Folgen gezielter Veränderung des Erbguts durch Züchtung und Gentechnik mit natürlichen Evolutionsvorgängen, um die Rolle des Menschen als Evolutionsfaktor zu belegen.",
+      "lessons": [
+        "bb12-mensch-umwelt"
+      ],
+      "status": "implemented",
+      "evidence": "Distinguish selection of breeding stock, targeted change and natural selection."
+    },
+    {
+      "track": "S",
+      "lb": 4,
+      "section": "4",
+      "position": 4,
+      "competence": "analysieren beispielhaft Auswirkungen menschlicher Eingriffe in die natürlichen Vorgänge in Ökosystemen. Sie begründen Folgen für den Evolutionsprozess im Hinblick auf die Artenvielfalt sowie die Entstehung und Ausbreitung von Krankheiten.",
+      "lessons": [
+        "bb12-mensch-umwelt",
+        "bb12-selektion"
+      ],
+      "status": "implemented",
+      "evidence": "Explain consequences of land-use and habitat change and distinguish resistance from spread."
+    },
+    {
+      "track": "S",
+      "lb": 4,
+      "section": "4",
+      "position": 5,
+      "competence": "entwickeln anhand aktueller, anthropogener Umweltschäden Umweltschutzmaßnahmen und reflektieren dabei ihr eigenes Verhalten in Bezug auf nachhaltigen Umgang mit der Natur.",
+      "lessons": [
+        "bb12-mensch-umwelt"
+      ],
+      "status": "supported",
+      "evidence": "Propose a habitat measure, plan an evaluation and reflect on personal behaviour in a case.",
+      "in_class": "Investigate a current local issue and review outcomes after action."
+    }
+  ]
+}

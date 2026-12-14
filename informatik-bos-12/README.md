@@ -34,7 +34,7 @@ Jede der **32 Lektionen** bietet ein dreiteiliges interaktives Inline-SVG-Schaub
 
 ```bash
 npm ci
-npm run dev           # lokaler Entwicklungsserver auf Port 5372
+npm run dev           # lokaler Entwicklungsserver auf Port 5404
 npx tsc --noEmit
 npm test
 npm run build

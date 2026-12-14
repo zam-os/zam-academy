@@ -1,0 +1,1738 @@
+{
+  "schema": 1,
+  "checked": "2026-12-12",
+  "curriculum": {
+    "gA": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/biologie/grundlegend",
+    "eA": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/biologie/erhoeht"
+  },
+  "curriculum_sha256": {
+    "gA": "1816a730fc7fe44973cf6a95708225337932c3fe895c6f79e1e1322f958f9292",
+    "eA": "d9ac82246e0f4d304cd45ef943306a921ab87b5b45638367b468ee16137b79dd"
+  },
+  "note": "Both plans retrieved on 2026-12-12. The gA page repeats the second expectation in LB 1.1 at position three. Both occurrences are preserved. LB 1 applies throughout the year.",
+  "learning_areas": {
+    "gA": [
+      {
+        "lb": 1,
+        "title": "Biologische Sachverhalte und Zusammenhänge betrachten – Erkenntnisse gewinnen – kommunizieren – bewerten",
+        "hours": null
+      },
+      {
+        "lb": 2,
+        "title": "Neuronale Informationsverarbeitung",
+        "hours": 15
+      },
+      {
+        "lb": 3,
+        "title": "Stoffwechselphysiologie der Zelle",
+        "hours": 27
+      },
+      {
+        "lb": 4,
+        "title": "Ökologie und Biodiversität",
+        "hours": 21
+      }
+    ],
+    "eA": [
+      {
+        "lb": 1,
+        "title": "Biologische Sachverhalte und Zusammenhänge betrachten – Erkenntnisse gewinnen – kommunizieren – bewerten",
+        "hours": null
+      },
+      {
+        "lb": 2,
+        "title": "Neuronale Informationsverarbeitung",
+        "hours": 28
+      },
+      {
+        "lb": 3,
+        "title": "Stoffwechselphysiologie der Zelle",
+        "hours": 43
+      },
+      {
+        "lb": 4,
+        "title": "Ökologie und Biodiversität",
+        "hours": 34
+      }
+    ]
+  },
+  "optional_lessons": [],
+  "rows": [
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1.1",
+      "position": 1,
+      "competence": "beschreiben und erläutern biologische Sachverhalte, Phänomene und Anwendungen der Biologie sachgerecht. Zur Strukturierung und Erschließung nutzen sie Basiskonzepte und binden fachübergreifende Aspekte ein.",
+      "lessons": [
+        "b13-blick"
+      ],
+      "status": "implemented",
+      "evidence": "Relate guard cell structure and the physics of water loss to plant function."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1.1",
+      "position": 2,
+      "competence": "formulieren zu biologischen Phänomenen sowie Anwendungen der Biologie theoriegeleitet Hypothesen und Aussagen.",
+      "lessons": [
+        "b13-versuch"
+      ],
+      "status": "implemented",
+      "evidence": "Use the energy input of light to predict oxygen release under light limitation."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1.1",
+      "position": 3,
+      "competence": "formulieren zu biologischen Phänomenen sowie Anwendungen der Biologie theoriegeleitet Hypothesen und Aussagen.",
+      "lessons": [
+        "b13-versuch"
+      ],
+      "status": "implemented",
+      "evidence": "Test the repeated prediction against a plateau at high light intensity."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1.1",
+      "position": 4,
+      "competence": "erläutern Prozesse in und zwischen lebenden Systemen sowie zwischen lebenden Systemen und ihrer Umwelt.",
+      "lessons": [
+        "b13-blick",
+        "b13-blatt"
+      ],
+      "status": "implemented",
+      "evidence": "Connect cell pressure and leaf gas exchange to water transport in the atmosphere."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1.1",
+      "position": 5,
+      "competence": "erläutern die Entstehung und Bedeutung von Biodiversität sowie Gründe für deren Schutz und nachhaltige Nutzung.",
+      "lessons": [
+        "b13-urteil",
+        "b13-vielfalt"
+      ],
+      "status": "implemented",
+      "evidence": "Explain variation, species loss and the trade-offs involved in preserving habitats."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1.2",
+      "position": 6,
+      "competence": "identifizieren und entwickeln ausgehend von Phänomenen und Beobachtungen Fragestellungen zu biologischen Sachverhalten und stellen theoriegeleitet Hypothesen zu ihrer Bearbeitung auf.",
+      "lessons": [
+        "b13-versuch"
+      ],
+      "status": "implemented",
+      "evidence": "Turn the observation of a light response into a testable directional prediction."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1.2",
+      "position": 7,
+      "competence": "planen und führen hypothesengeleitete Beobachtungen, Vergleiche, Experimente und Modellierungen unter Berücksichtigung des jeweiligen Variablengefüges bzw. der Variablenkontrolle durch und protokollieren sie.",
+      "lessons": [
+        "b13-versuch"
+      ],
+      "status": "supported",
+      "evidence": "Choose controls and independent replicates for a light response experiment.",
+      "in_class": "Carry out the investigation and keep the original records in class."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1.2",
+      "position": 8,
+      "competence": "nehmen qualitative und quantitative Daten auch mithilfe digitaler Werkzeuge auf und werten sie aus.",
+      "lessons": [
+        "b13-versuch",
+        "b13-biotop"
+      ],
+      "status": "supported",
+      "evidence": "Compare recorded oxygen rates and field observations with habitat measurements.",
+      "in_class": "Collect original sensor data and qualitative field observations in class."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1.2",
+      "position": 9,
+      "competence": "wenden Labor- und freilandbiologische Geräte und Techniken sachgerecht und unter Berücksichtigung der Sicherheitsbestimmungen an.",
+      "lessons": [
+        "b13-versuch",
+        "b13-biotop",
+        "b13-pigmente"
+      ],
+      "status": "supported",
+      "evidence": "Distinguish sensor height, timing, light meters and soil moisture measurements.",
+      "in_class": "Demonstrate safe equipment handling under teacher supervision."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1.2",
+      "position": 10,
+      "competence": "finden in erhobenen oder recherchierten Daten Strukturen, Beziehungen und Trends, erklären diese theoriebezogen und ziehen Schlussfolgerungen.",
+      "lessons": [
+        "b13-versuch",
+        "b13-licht"
+      ],
+      "status": "implemented",
+      "evidence": "Use the means of two series to assess a predicted trend in oxygen release."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1.2",
+      "position": 11,
+      "competence": "reflektieren die eigenen Ergebnisse und den eigenen Prozess der Erkenntnisgewinnung, indem sie die Gültigkeit von Daten beurteilen, mögliche Fehlerquellen ermitteln sowie Möglichkeiten und Grenzen von Modellen diskutieren.",
+      "lessons": [
+        "b13-versuch",
+        "b13-evidenz"
+      ],
+      "status": "implemented",
+      "evidence": "Distinguish sensor saturation from a biological plateau and propose checks."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1.2",
+      "position": 12,
+      "competence": "widerlegen oder stützen die Hypothese (Hypothesenrückbezug).",
+      "lessons": [
+        "b13-versuch"
+      ],
+      "status": "implemented",
+      "evidence": "Explain how a single constant reading affects the initial prediction."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1.2",
+      "position": 13,
+      "competence": "stellen bei der Interpretation von Untersuchungsbefunden fachübergreifende Bezüge her.",
+      "lessons": [
+        "b13-evidenz",
+        "b13-leitung"
+      ],
+      "status": "implemented",
+      "evidence": "Use a physical measurement limit to reconsider an apparent biological optimum."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1.2",
+      "position": 14,
+      "competence": "reflektieren Möglichkeiten und Grenzen des konkreten Erkenntnisgewinnungsprozesses sowie der gewonnenen Erkenntnisse (z. B. Reproduzierbarkeit, Falsifizierbarkeit, Intersubjektivität, logische Konsistenz, Vorläufigkeit).",
+      "lessons": [
+        "b13-evidenz"
+      ],
+      "status": "implemented",
+      "evidence": "Test whether independent groups can reproduce an apparent optimum."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1.2",
+      "position": 15,
+      "competence": "reflektieren die Kriterien wissenschaftlicher Wissensproduktion (Evidenzbasierung, Theorieorientierung), sowie die Bedingungen und Eigenschaften biologischer Erkenntnisgewinnung.",
+      "lessons": [
+        "b13-evidenz"
+      ],
+      "status": "implemented",
+      "evidence": "Explain why a general claim must admit contradictory observations."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1.3",
+      "position": 16,
+      "competence": "recherchieren zu biologischen Sachverhalten und anwendungsbezogenen Fragestellungen zielgerichtet in analogen und digitalen Medien. Sie wählen aus für ihre Zwecke passenden Quellen relevante und aussagekräftige Informationen und Daten aus. Dabei erschließen sie Informationen aus Darstellungsformen unterschiedlicher Komplexität.",
+      "lessons": [
+        "b13-quellen"
+      ],
+      "status": "supported",
+      "evidence": "Compare original measurements and a promotional claim using their sources.",
+      "in_class": "Conduct the independent literature search and compare the original sources in class."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1.3",
+      "position": 17,
+      "competence": "analysieren Herkunft, Qualität und Vertrauenswürdigkeit von verwendeten Quellen und Medien sowie darin enthaltene Darstellungsformen im Zusammenhang mit der Intention der Autorin/des Autors. Sie prüfen die Übereinstimmung verschiedener Quellen im Hinblick auf deren Aussagen.",
+      "lessons": [
+        "b13-quellen"
+      ],
+      "status": "implemented",
+      "evidence": "Identify the financial interest behind a claim and check the denominator."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1.3",
+      "position": 18,
+      "competence": "strukturieren und interpretieren ausgewählte Informationen und leiten Schlussfolgerungen ab. Dazu nutzen sie geeignete Darstellungsformen und überführen diese ineinander.",
+      "lessons": [
+        "b13-quellen",
+        "b13-licht"
+      ],
+      "status": "implemented",
+      "evidence": "Convert a species count into a labelled chart and qualify its interpretation."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1.3",
+      "position": 19,
+      "competence": "unterscheiden zwischen Alltags- und Fachsprache sowie zwischen funktionalen und kausalen Erklärungen. Sie erklären Sachverhalte aus proximater und ultimater Sicht, ohne dabei finale Begründungen zu nutzen.",
+      "lessons": [
+        "b13-blick"
+      ],
+      "status": "implemented",
+      "evidence": "Contrast proximate mechanisms and ultimate explanations using leaf adaptations."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1.3",
+      "position": 20,
+      "competence": "verarbeiten sach-, adressaten- und situationsgerecht Informationen zu biologischen Sachverhalten.",
+      "lessons": [
+        "b13-quellen"
+      ],
+      "status": "implemented",
+      "evidence": "Explain survey effort to a younger audience without technical shorthand."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1.3",
+      "position": 21,
+      "competence": "präsentieren biologische Sachverhalte sowie Lern- und Arbeitsergebnisse unter Einsatz sach-, adressaten- und situationsgerechter Darstellungsformen mithilfe analoger und digitaler Medien.",
+      "lessons": [
+        "b13-quellen"
+      ],
+      "status": "supported",
+      "evidence": "Design a slide with a chart, sample effort and attribution for younger pupils.",
+      "in_class": "Give the presentation to a real audience and answer questions in class."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1.3",
+      "position": 22,
+      "competence": "prüfen die Urheberschaft, belegen verwendete Quellen und kennzeichnen Zitate.",
+      "lessons": [
+        "b13-quellen"
+      ],
+      "status": "implemented",
+      "evidence": "Specify how to identify a quotation and document the figure and author."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1.3",
+      "position": 23,
+      "competence": "tauschen sich mit anderen konstruktiv über biologische Sachverhalte aus. Sie argumentieren dabei wissenschaftlich kriterien- und evidenzbasiert sowie situationsgerecht. Sie vertreten, reflektieren und korrigieren gegebenenfalls den eigenen Standpunkt.",
+      "lessons": [
+        "b13-quellen",
+        "b13-urteil"
+      ],
+      "status": "supported",
+      "evidence": "Respond to a claim about conservation success by examining survey effort.",
+      "in_class": "Debate the alternatives with classmates and revise the position in response to peers."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1.4",
+      "position": 24,
+      "competence": "analysieren Sachverhalte im Hinblick auf ihre Bewertungsrelevanz und betrachten relevante Sachverhalte aus unterschiedlichen Perspektiven.",
+      "lessons": [
+        "b13-urteil"
+      ],
+      "status": "implemented",
+      "evidence": "Compare the concerns of residents, planners and farms in a floodplain."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1.4",
+      "position": 25,
+      "competence": "unterscheiden deskriptive und normative Aussagen und identifizieren Werte, die den normativen Aussagen zugrunde liegen.",
+      "lessons": [
+        "b13-urteil"
+      ],
+      "status": "implemented",
+      "evidence": "Separate a measurable water level from a judgement about fair compensation."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1.4",
+      "position": 26,
+      "competence": "beurteilen Quellen hinsichtlich ihrer Herkunft und in Bezug auf spezifische Interessenlagen.",
+      "lessons": [
+        "b13-quellen"
+      ],
+      "status": "implemented",
+      "evidence": "Evaluate the interests of the sponsor of a harvest comparison."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1.4",
+      "position": 27,
+      "competence": "beurteilen Möglichkeiten und Grenzen biologischer Sichtweisen.",
+      "lessons": [
+        "b13-urteil"
+      ],
+      "status": "implemented",
+      "evidence": "Separate the prediction of flood risk from the choice of a fair policy."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1.4",
+      "position": 28,
+      "competence": "stellen Bewertungskriterien auf, auch unter Berücksichtigung außerfachlicher Aspekte.",
+      "lessons": [
+        "b13-urteil",
+        "b13-management"
+      ],
+      "status": "implemented",
+      "evidence": "Choose habitat, financial and social criteria for comparing land use."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1.4",
+      "position": 29,
+      "competence": "bilden sich kriteriengeleitet Meinungen, indem sie die Handlungsoptionen auf der Basis reflektierter Wertvorstellungen abwägen, und treffen so Entscheidungen auf der Grundlage von Sachinformationen und Werten.",
+      "lessons": [
+        "b13-urteil",
+        "b13-dilemma"
+      ],
+      "status": "implemented",
+      "evidence": "Develop a conditional judgement about housing and flood protection."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1.4",
+      "position": 30,
+      "competence": "reflektieren kurz- und langfristige, lokale und globale Folgen eigener und gesellschaftlicher Entscheidungen.",
+      "lessons": [
+        "b13-urteil",
+        "b13-dilemma"
+      ],
+      "status": "implemented",
+      "evidence": "Consider local losses and distant consequences of shifting production."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1.4",
+      "position": 31,
+      "competence": "reflektieren den Prozess der Bewertung aus persönlicher, gesellschaftlicher und ethischer Perspektive.",
+      "lessons": [
+        "b13-urteil"
+      ],
+      "status": "implemented",
+      "evidence": "Revisit a school trip decision after considering cost and accessibility."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "section": "1.4",
+      "position": 32,
+      "competence": "beurteilen und bewerten Auswirkungen von Anwendungen der Biologie im Sinne einer nachhaltigen Entwicklung aus ökologischer, ökonomischer, politischer und sozialer Perspektive.",
+      "lessons": [
+        "b13-urteil",
+        "b13-dilemma"
+      ],
+      "status": "implemented",
+      "evidence": "Compare the effects of river management on livelihoods, nature and local planning."
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "section": "2",
+      "position": 33,
+      "competence": "skizzieren den Aufbau einer Nervenzelle und stellen die Besonderheiten dieses spezialisierten Zelltyps in einen Struktur-Funktions-Zusammenhang.",
+      "lessons": [
+        "b13-neuron"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Skizziere ein Motoneuron und begründe, warum eine intakte Eingangsseite allein keine Muskelantwort garantiert."
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "section": "2",
+      "position": 34,
+      "competence": "beschreiben den Aufbau von Biomembranen nach dem Flüssig-Mosaik-Modell, um Transportvorgänge zwischen Kompartimenten zu erläutern.",
+      "lessons": [
+        "b13-membran"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Ein Transportprotein bindet Zucker und ändert seine Form. Belegt das aktiven Transport? Nenne einen aussagekräftigeren Befund."
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "section": "2",
+      "position": 35,
+      "competence": "erklären anhand von Messdaten zur Ionenverteilung die Ladungsverhältnisse an der Biomembran einer Nervenzelle im Ruhezustand und leiten daraus ab, dass zur Aufrechterhaltung des Ruhepotentials Energie aufgewendet werden muss.",
+      "lessons": [
+        "b13-ruhe"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Bei Energiemangel fällt die Pumpe aus. Warum geht die Spannung nicht sofort auf null und was passiert langfristig?"
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "section": "2",
+      "position": 36,
+      "competence": "erklären die auftretenden Potentialänderungen bei einem Aktionspotential, indem sie die Vorgänge auf der Teilchenebene bei überschwelliger Depolarisation an der Axonmembran beschreiben, und erklären, wie Informationen codiert werden.",
+      "lessons": [
+        "b13-impuls",
+        "b13-code"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Weshalb sagt die Gesamtzahl der Impulse allein wenig über die Reizstärke aus? In einer Kurve fehlt die Unterschwingung, der Anstieg ist normal. Entwickle eine Hypothese und eine prüfbare Vorhersage."
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "section": "2",
+      "position": 37,
+      "competence": "beschreiben und vergleichen die Weiterleitung der Potentialänderung an verschiedenen Nervenfasern, um die unterschiedliche Leistungsfähigkeit von Nervensystemen bei Wirbellosen und Wirbeltieren zu erklären.",
+      "lessons": [
+        "b13-leitung"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Warum kann ein zu großer Abstand der Schnürringe trotz guter Isolation die Leitung stoppen?"
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "section": "2",
+      "position": 38,
+      "competence": "leiten aus den Vorgängen bei der Informationsübertragung an erregenden chemischen Synapsen Möglichkeiten ab, diese Informationsübertragung durch Zufuhr von Stoffen zu beeinflussen.",
+      "lessons": [
+        "b13-synapse"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Ein Modell zeigt normale Transmittermenge im Spalt, aber keine postsynaptische Antwort. Grenze zwei mögliche Fehlerorte gegeneinander ab."
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "section": "2",
+      "position": 39,
+      "competence": "beschreiben die Symptome der Krankheit Depression und erklären deren Ausbildung im Zusammenhang mit Veränderungen im Gehirnstoffwechsel vor dem Hintergrund eines multifaktoriellen Entstehungsmodells, um mit Betroffenen besser umzugehen sowie eine Therapiemöglichkeit abzuleiten.",
+      "lessons": [
+        "b13-depression"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Zwei Jugendliche erleben dieselbe Belastung. Einer zieht sich zurück. Entkräfte die Aussage „Er ist einfach willensschwach“ und formuliere ein Angebot."
+    },
+    {
+      "track": "gA",
+      "lb": 3,
+      "section": "3.1",
+      "position": 40,
+      "competence": "beschreiben das Grundprinzip der Assimilation und legen deren Bedeutung für das Leben auf der Erde dar.",
+      "lessons": [
+        "b13-assimilation"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Ein Baum gewinnt viel Trockenmasse, der Boden verliert wenig Masse. Erkläre das und nenne die Rolle des Lichts."
+    },
+    {
+      "track": "gA",
+      "lb": 3,
+      "section": "3.1",
+      "position": 41,
+      "competence": "erklären, welche Außenfaktoren die Photosynthese beeinflussen, legen dar, wie sich Veränderungen der Außenfaktoren auf die Photosyntheserate auswirken, und beurteilen deren Folgen für Wild- und Nutzpflanzen.",
+      "lessons": [
+        "b13-licht"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Bei Hitze sinkt die CO₂-Aufnahme einer Wildpflanze trotz Sonne. Bewerte Zusatzlicht und Bewässerung für eine vergleichbare Nutzpflanze."
+    },
+    {
+      "track": "gA",
+      "lb": 3,
+      "section": "3.1",
+      "position": 42,
+      "competence": "trennen die verschiedenen Photosynthesefarbstoffe in einem Blattextrakt durch Chromatographie, um zu zeigen, dass ein Farbstoffgemisch für die Absorption von Licht verantwortlich ist.",
+      "lessons": [
+        "b13-pigmente"
+      ],
+      "status": "supported",
+      "evidence": "Practice in the linked lesson draws on the following German task. Zwei Blattextrakte liefern je eine gelbe Zone bei 4 cm. Die Fronten liegen bei 5 und 8 cm. Beurteile die Identität.",
+      "in_class": "Separate pigments from an actual leaf extract in class."
+    },
+    {
+      "track": "gA",
+      "lb": 3,
+      "section": "3.1",
+      "position": 43,
+      "competence": "stellen einen Zusammenhang zwischen molekularen, anatomischen und morphologischen Strukturen her, indem sie auf verschiedenen Organisationsebenen die Angepasstheiten einer Pflanze an die Photosynthese erläutern.",
+      "lessons": [
+        "b13-blatt"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Ein Blatt hat dicke Cuticula, mehrere Palisadenschichten und mittags geschlossene Poren. Erkläre Standort und Zielkonflikt."
+    },
+    {
+      "track": "gA",
+      "lb": 3,
+      "section": "3.1",
+      "position": 44,
+      "competence": "erklären die Bildung von NADPH und ATP, die für den Glucose-Aufbau benötigt werden, mithilfe eines energetischen Modells und der chemiosmotischen Theorie zum Ablauf der lichtabhängigen Reaktionen.",
+      "lessons": [
+        "b13-lichtreaktion"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Ein Modell unterbricht den Elektronenweg zwischen beiden Photosystemen. Sage die Folgen für NADPH und ATP aus linearem Transport voraus."
+    },
+    {
+      "track": "gA",
+      "lb": 3,
+      "section": "3.1",
+      "position": 45,
+      "competence": "charakterisieren den Calvin-Zyklus als Schlüsselstelle für den Aufbau von energiereichen organischen Verbindungen unter Verwendung von NADPH und ATP aus den lichtabhängigen Reaktionen.",
+      "lessons": [
+        "b13-calvin"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Ein Modell exportiert nach drei Fixierungen zwei der sechs C₃-Einheiten. Prüfe, ob der Zyklus dauerhaft läuft."
+    },
+    {
+      "track": "gA",
+      "lb": 3,
+      "section": "3.2",
+      "position": 46,
+      "competence": "beschreiben, wie Pflanzen Stoffe ineinander umwandeln können und so Biomasse aufbauen, die sie und heterotrophe Lebewesen als Grundlage für ihren Energie- und Baustoffwechsel nutzen.",
+      "lessons": [
+        "b13-biomasse"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Ein Sämling wird im Dunkeln länger, verliert aber Trockenmasse. Erkläre den scheinbaren Widerspruch."
+    },
+    {
+      "track": "gA",
+      "lb": 3,
+      "section": "3.2",
+      "position": 47,
+      "competence": "erklären die Bedeutung von Enzymen für eine bedarfsgerechte Regulation des Stoffwechsels.",
+      "lessons": [
+        "b13-enzyme"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Nach Entfernen eines Hemmstoffs kehrt die Aktivität zurück. Beweist das Konkurrenz am aktiven Zentrum? Entwirf einen Vergleich."
+    },
+    {
+      "track": "gA",
+      "lb": 3,
+      "section": "3.3",
+      "position": 48,
+      "competence": "erklären die Bildung von ATP unter Sauerstoffmangelbedingungen mithilfe verschiedener anaerober Abbauwege von Glucose.",
+      "lessons": [
+        "b13-gaerung"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Bei fehlender Atmung kann eine Modellzelle NADH nicht mehr oxidieren. Erkläre, warum zusätzliches Glucoseangebot wenig hilft."
+    },
+    {
+      "track": "gA",
+      "lb": 3,
+      "section": "3.3",
+      "position": 49,
+      "competence": "beschreiben im Überblick den aeroben Abbauweg von Glucose zu Kohlenstoffdioxid, die Bildung von Energieäquivalenten und die Regeneration von NAD + und FAD zur Aufrechterhaltung der Abbaureaktionen und vergleichen sie mit den aufbauenden Stoffwechselwegen der Photosynthese, um grundlegende Prinzipien des Stoffwechsels abzuleiten.",
+      "lessons": [
+        "b13-abbau",
+        "b13-atmung",
+        "b13-bilanz"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Wie hängt die ATP-Bildung in der Matrix mit dem Sauerstoffangebot zusammen? Warum kann ein schneller Abbauweg trotz geringer Ausbeute vorteilhaft sein? Der Pyruvattransport in die Matrix stoppt. Erkläre die Bilanz für eine Zelle, die nur Glucose und Lactatgärung als Ausweichweg nutzt."
+    },
+    {
+      "track": "gA",
+      "lb": 3,
+      "section": "3.3",
+      "position": 50,
+      "competence": "erklären anhand eines Vergleichs der Stoff- und Energiebilanzen des aeroben und anaeroben Abbaus von Glucose, unter welchen Bedingungen die jeweiligen Abbauwege begünstigt werden.",
+      "lessons": [
+        "b13-bilanz"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Ein Blatt im Dunkeln gibt CO₂ ab. Beurteile die These, Photosynthese laufe nachts rückwärts."
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "section": "4.1",
+      "position": 51,
+      "competence": "charakterisieren ein Biotop, indem sie abiotische Faktoren messen und analysieren.",
+      "lessons": [
+        "b13-biotop"
+      ],
+      "status": "supported",
+      "evidence": "Practice in the linked lesson draws on the following German task. Eine Klasse misst den Waldrand mittags und den Innenbereich abends. Prüfe den Vergleich und entwirf eine Verbesserung.",
+      "in_class": "Measure abiotic factors outdoors using real instruments."
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "section": "4.1",
+      "position": 52,
+      "competence": "nutzen Daten aus wissenschaftlicher Feldforschung, um die Zusammensetzung einer Biozönose qualitativ zu erfassen.",
+      "lessons": [
+        "b13-biotop"
+      ],
+      "status": "supported",
+      "evidence": "Practice in the linked lesson draws on the following German task. Eine Klasse misst den Waldrand mittags und den Innenbereich abends. Prüfe den Vergleich und entwirf eine Verbesserung.",
+      "in_class": "Use a real field study to identify the species present alongside these practice data."
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "section": "4.1",
+      "position": 53,
+      "competence": "beschreiben Nahrungsbeziehungen zwischen Arten, ordnen sie einer Trophieebene zu und erläutern einen Stoffkreislauf sowie den Energiefluss in einem Ökosystem.",
+      "lessons": [
+        "b13-netz"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Ein Vogel frisst Samen und Raupen. Ordne ihn zwei Ebenen zu und verfolge ein C-Atom aus seinem Kot."
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "section": "4.1",
+      "position": 54,
+      "competence": "erklären unter Einbeziehung von Laborversuchen die ökologische Potenz von Lebewesen bezüglich abiotischer Faktoren, um die Eignung von Lebensräumen für Lebewesen zu beurteilen.",
+      "lessons": [
+        "b13-toleranz"
+      ],
+      "status": "supported",
+      "evidence": "Practice in the linked lesson draws on the following German task. Bei 24 °C überlebt eine Art im Labor. Mit Konkurrenz gibt es bei 16, 20 und 24 °C jeweils 2, 8 und 0 Nachkommen pro Paar. Bewerte 24 °C.",
+      "in_class": "Observe actual laboratory trials and compare the findings with the example curves."
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "section": "4.1",
+      "position": 55,
+      "competence": "beschreiben die unterschiedliche Einflussnahme biotischer Faktoren auf ein Lebewesen und erklären das Konzept der ökologischen Nische als Zusammenspiel biotischer und abiotischer Faktoren, aus dem sich die Zusammensetzung der Biozönose eines Ökosystems ergibt.",
+      "lessons": [
+        "b13-nische"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Nach Entfernung einer Vogelart nutzt die zweite zusätzlich die Baumkrone. Deute den Befund und nenne eine Kontrollbeobachtung."
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "section": "4.1",
+      "position": 56,
+      "competence": "erläutern die verschiedenen Phasen der Populationsentwicklung und begründen die Dynamik mit dem Einfluss von Umweltfaktoren auf die Population und selbstregulierenden Faktoren in der Population.",
+      "lessons": [
+        "b13-population"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Ein See trägt zunächst 500 Fische. Nach einer Dürre sinkt seine Kapazität auf 300. Erkläre kurzfristige und langfristige Entwicklung ohne Zuwanderung."
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "section": "4.2",
+      "position": 57,
+      "competence": "unterscheiden Bereiche, in denen der Mensch die Ressourcen von Ökosystemen nutzt und erklären die Bedeutung dieser Ökosystemleistungen für den Menschen.",
+      "lessons": [
+        "b13-vielfalt",
+        "b13-leistungen"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Was fehlt in einer Bilanz, die nur verkaufte Ernte zählt? Eine Gemeinde ersetzt fünf regionale Obstsorten durch eine Sorte, die Artenzahl bleibt gleich. Bewerte das und schlage eine Maßnahme vor."
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "section": "4.2",
+      "position": 58,
+      "competence": "vergleichen verschieden stark beeinflusste Ökosysteme nach dem Konzept der Ökosystemleistungen, um den Wert von Erhalt bzw. Renaturierung durch einen Ökosystemmanagementprozess einzuschätzen.",
+      "lessons": [
+        "b13-management"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Ein Projekt kostet einmal 60 000 € und spart jährlich 8 000 € Schäden, kostet aber 3 000 € Ertrag pro Jahr. Bewerte zehn Jahre ohne Abzinsung."
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "section": "4.2",
+      "position": 59,
+      "competence": "reflektieren die anthropozentrische Bewertung der Natur und sind sich dadurch der Notwendigkeit einer Werteabwägung bewusst.",
+      "lessons": [
+        "b13-management",
+        "b13-dilemma"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Wie lässt sich eine klimafreundliche Klassenfahrt für alle zugänglich machen? Ein Projekt kostet einmal 60 000 € und spart jährlich 8 000 € Schäden, kostet aber 3 000 € Ertrag pro Jahr. Bewerte zehn Jahre ohne Abzinsung."
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "section": "4.3",
+      "position": 60,
+      "competence": "analysieren aus verschiedenen Perspektiven Dilemmata, die sich durch Interessenkonflikte aus der persönlichen Lebenswelt zwischen ökonomischen und ökologischen Erfordernissen ergeben und leiten durch eine individuelle Wertehierarchisierung Handlungsoptionen für eine nachhaltige Lebensweise auf persönlicher und gesellschaftlicher Ebene ab.",
+      "lessons": [
+        "b13-dilemma"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Ein günstiges Reiseziel ist nur per Flug erreichbar. Entwickle eine persönliche und eine schulische Alternative und nenne eine Grenze deines Urteils."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1.1",
+      "position": 1,
+      "competence": "beschreiben und erläutern biologische Sachverhalte, Phänomene und Anwendungen der Biologie sachgerecht. Zur Strukturierung und Erschließung nutzen sie Basiskonzepte und binden fachübergreifende Aspekte ein.",
+      "lessons": [
+        "b13-blick"
+      ],
+      "status": "implemented",
+      "evidence": "Relate guard cell structure and the physics of water loss to plant function."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1.1",
+      "position": 2,
+      "competence": "formulieren zu biologischen Phänomenen sowie Anwendungen der Biologie theoriegeleitet Hypothesen und Aussagen.",
+      "lessons": [
+        "b13-versuch"
+      ],
+      "status": "implemented",
+      "evidence": "Use the energy input of light to predict oxygen release under light limitation."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1.1",
+      "position": 3,
+      "competence": "erschließen und erläutern mithilfe von Basiskonzepten strukturiert die Eigenschaften lebender Systeme unter qualitativen und quantitativen Aspekten. Dabei stellen sie Vernetzungen zwischen Systemebenen (Molekular- bis Biosphärenebene) her.",
+      "lessons": [
+        "b13-blick",
+        "b13-blatt",
+        "b13-biome"
+      ],
+      "status": "implemented",
+      "evidence": "Relate the pressure in guard cells to whole-leaf water loss and atmospheric water transport across a forest."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1.1",
+      "position": 4,
+      "competence": "erläutern Prozesse in und zwischen lebenden Systemen sowie zwischen lebenden Systemen und ihrer Umwelt.",
+      "lessons": [
+        "b13-blick",
+        "b13-blatt"
+      ],
+      "status": "implemented",
+      "evidence": "Connect cell pressure and leaf gas exchange to water transport in the atmosphere."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1.1",
+      "position": 5,
+      "competence": "erläutern die Entstehung und Bedeutung von Biodiversität sowie Gründe für deren Schutz und nachhaltige Nutzung.",
+      "lessons": [
+        "b13-urteil",
+        "b13-vielfalt"
+      ],
+      "status": "implemented",
+      "evidence": "Explain variation, species loss and the trade-offs involved in preserving habitats."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1.2",
+      "position": 6,
+      "competence": "identifizieren und entwickeln ausgehend von Phänomenen und Beobachtungen Fragestellungen zu biologischen Sachverhalten und stellen theoriegeleitet Hypothesen zu ihrer Bearbeitung auf.",
+      "lessons": [
+        "b13-versuch"
+      ],
+      "status": "implemented",
+      "evidence": "Turn the observation of a light response into a testable directional prediction."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1.2",
+      "position": 7,
+      "competence": "planen und führen hypothesengeleitete Beobachtungen, Vergleiche, Experimente und Modellierungen unter Berücksichtigung des jeweiligen Variablengefüges bzw. der Variablenkontrolle durch und protokollieren sie.",
+      "lessons": [
+        "b13-versuch"
+      ],
+      "status": "supported",
+      "evidence": "Choose controls and independent replicates for a light response experiment.",
+      "in_class": "Carry out the investigation and keep the original records in class."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1.2",
+      "position": 8,
+      "competence": "nehmen qualitative und quantitative Daten auch mithilfe digitaler Werkzeuge auf und werten sie aus.",
+      "lessons": [
+        "b13-versuch",
+        "b13-biotop"
+      ],
+      "status": "supported",
+      "evidence": "Compare recorded oxygen rates and field observations with habitat measurements.",
+      "in_class": "Collect original sensor data and qualitative field observations in class."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1.2",
+      "position": 9,
+      "competence": "wenden Labor- und freilandbiologische Geräte und Techniken sachgerecht und unter Berücksichtigung der Sicherheitsbestimmungen an.",
+      "lessons": [
+        "b13-versuch",
+        "b13-biotop",
+        "b13-pigmente"
+      ],
+      "status": "supported",
+      "evidence": "Distinguish sensor height, timing, light meters and soil moisture measurements.",
+      "in_class": "Demonstrate safe equipment handling under teacher supervision."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1.2",
+      "position": 10,
+      "competence": "finden in erhobenen oder recherchierten Daten Strukturen, Beziehungen und Trends, erklären diese theoriebezogen und ziehen Schlussfolgerungen.",
+      "lessons": [
+        "b13-versuch",
+        "b13-licht"
+      ],
+      "status": "implemented",
+      "evidence": "Use the means of two series to assess a predicted trend in oxygen release."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1.2",
+      "position": 11,
+      "competence": "reflektieren die eigenen Ergebnisse und den eigenen Prozess der Erkenntnisgewinnung, indem sie die Gültigkeit von Daten beurteilen, mögliche Fehlerquellen ermitteln sowie Möglichkeiten und Grenzen von Modellen diskutieren.",
+      "lessons": [
+        "b13-versuch",
+        "b13-evidenz"
+      ],
+      "status": "implemented",
+      "evidence": "Distinguish sensor saturation from a biological plateau and propose checks."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1.2",
+      "position": 12,
+      "competence": "widerlegen oder stützen die Hypothese (Hypothesenrückbezug).",
+      "lessons": [
+        "b13-versuch"
+      ],
+      "status": "implemented",
+      "evidence": "Explain how a single constant reading affects the initial prediction."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1.2",
+      "position": 13,
+      "competence": "stellen bei der Interpretation von Untersuchungsbefunden fachübergreifende Bezüge her.",
+      "lessons": [
+        "b13-evidenz",
+        "b13-leitung"
+      ],
+      "status": "implemented",
+      "evidence": "Use a physical measurement limit to reconsider an apparent biological optimum."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1.2",
+      "position": 14,
+      "competence": "reflektieren Möglichkeiten und Grenzen des konkreten Erkenntnisgewinnungsprozesses sowie der gewonnenen Erkenntnisse (z. B. Reproduzierbarkeit, Falsifizierbarkeit, Intersubjektivität, logische Konsistenz, Vorläufigkeit).",
+      "lessons": [
+        "b13-evidenz"
+      ],
+      "status": "implemented",
+      "evidence": "Test whether independent groups can reproduce an apparent optimum."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1.2",
+      "position": 15,
+      "competence": "reflektieren die Kriterien wissenschaftlicher Wissensproduktion (Evidenzbasierung, Theorieorientierung), sowie die Bedingungen und Eigenschaften biologischer Erkenntnisgewinnung.",
+      "lessons": [
+        "b13-evidenz"
+      ],
+      "status": "implemented",
+      "evidence": "Explain why a general claim must admit contradictory observations."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1.3",
+      "position": 16,
+      "competence": "recherchieren zu biologischen Sachverhalten und anwendungsbezogenen Fragestellungen zielgerichtet in analogen und digitalen Medien. Sie wählen aus für ihre Zwecke passenden Quellen relevante und aussagekräftige Informationen und Daten aus. Dabei erschließen sie Informationen aus Darstellungsformen unterschiedlicher Komplexität.",
+      "lessons": [
+        "b13-quellen"
+      ],
+      "status": "supported",
+      "evidence": "Compare original measurements and a promotional claim using their sources.",
+      "in_class": "Conduct the independent literature search and compare the original sources in class."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1.3",
+      "position": 17,
+      "competence": "analysieren Herkunft, Qualität und Vertrauenswürdigkeit von verwendeten Quellen und Medien sowie darin enthaltene Darstellungsformen im Zusammenhang mit der Intention der Autorin/des Autors. Sie prüfen die Übereinstimmung verschiedener Quellen im Hinblick auf deren Aussagen.",
+      "lessons": [
+        "b13-quellen"
+      ],
+      "status": "implemented",
+      "evidence": "Identify the financial interest behind a claim and check the denominator."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1.3",
+      "position": 18,
+      "competence": "strukturieren und interpretieren ausgewählte Informationen und leiten Schlussfolgerungen ab. Dazu nutzen sie geeignete Darstellungsformen und überführen diese ineinander.",
+      "lessons": [
+        "b13-quellen",
+        "b13-licht"
+      ],
+      "status": "implemented",
+      "evidence": "Convert a species count into a labelled chart and qualify its interpretation."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1.3",
+      "position": 19,
+      "competence": "unterscheiden zwischen Alltags- und Fachsprache sowie zwischen funktionalen und kausalen Erklärungen. Sie erklären Sachverhalte aus proximater und ultimater Sicht, ohne dabei finale Begründungen zu nutzen.",
+      "lessons": [
+        "b13-blick"
+      ],
+      "status": "implemented",
+      "evidence": "Contrast proximate mechanisms and ultimate explanations using leaf adaptations."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1.3",
+      "position": 20,
+      "competence": "verarbeiten sach-, adressaten- und situationsgerecht Informationen zu biologischen Sachverhalten.",
+      "lessons": [
+        "b13-quellen"
+      ],
+      "status": "implemented",
+      "evidence": "Explain survey effort to a younger audience without technical shorthand."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1.3",
+      "position": 21,
+      "competence": "präsentieren biologische Sachverhalte sowie Lern- und Arbeitsergebnisse unter Einsatz sach-, adressaten- und situationsgerechter Darstellungsformen mithilfe analoger und digitaler Medien.",
+      "lessons": [
+        "b13-quellen"
+      ],
+      "status": "supported",
+      "evidence": "Design a slide with a chart, sample effort and attribution for younger pupils.",
+      "in_class": "Give the presentation to a real audience and answer questions in class."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1.3",
+      "position": 22,
+      "competence": "prüfen die Urheberschaft, belegen verwendete Quellen und kennzeichnen Zitate.",
+      "lessons": [
+        "b13-quellen"
+      ],
+      "status": "implemented",
+      "evidence": "Specify how to identify a quotation and document the figure and author."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1.3",
+      "position": 23,
+      "competence": "tauschen sich mit anderen konstruktiv über biologische Sachverhalte aus. Sie argumentieren dabei wissenschaftlich kriterien- und evidenzbasiert sowie situationsgerecht. Sie vertreten, reflektieren und korrigieren gegebenenfalls den eigenen Standpunkt.",
+      "lessons": [
+        "b13-quellen",
+        "b13-urteil"
+      ],
+      "status": "supported",
+      "evidence": "Respond to a claim about conservation success by examining survey effort.",
+      "in_class": "Debate the alternatives with classmates and revise the position in response to peers."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1.4",
+      "position": 24,
+      "competence": "analysieren Sachverhalte im Hinblick auf ihre Bewertungsrelevanz und betrachten relevante Sachverhalte aus unterschiedlichen Perspektiven.",
+      "lessons": [
+        "b13-urteil"
+      ],
+      "status": "implemented",
+      "evidence": "Compare the concerns of residents, planners and farms in a floodplain."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1.4",
+      "position": 25,
+      "competence": "unterscheiden deskriptive und normative Aussagen und identifizieren Werte, die den normativen Aussagen zugrunde liegen.",
+      "lessons": [
+        "b13-urteil"
+      ],
+      "status": "implemented",
+      "evidence": "Separate a measurable water level from a judgement about fair compensation."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1.4",
+      "position": 26,
+      "competence": "beurteilen Quellen hinsichtlich ihrer Herkunft und in Bezug auf spezifische Interessenlagen.",
+      "lessons": [
+        "b13-quellen"
+      ],
+      "status": "implemented",
+      "evidence": "Evaluate the interests of the sponsor of a harvest comparison."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1.4",
+      "position": 27,
+      "competence": "beurteilen Möglichkeiten und Grenzen biologischer Sichtweisen.",
+      "lessons": [
+        "b13-urteil"
+      ],
+      "status": "implemented",
+      "evidence": "Separate the prediction of flood risk from the choice of a fair policy."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1.4",
+      "position": 28,
+      "competence": "stellen Bewertungskriterien auf, auch unter Berücksichtigung außerfachlicher Aspekte.",
+      "lessons": [
+        "b13-urteil",
+        "b13-management"
+      ],
+      "status": "implemented",
+      "evidence": "Choose habitat, financial and social criteria for comparing land use."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1.4",
+      "position": 29,
+      "competence": "bilden sich kriteriengeleitet Meinungen, indem sie die Handlungsoptionen auf der Basis reflektierter Wertvorstellungen abwägen, und treffen so Entscheidungen auf der Grundlage von Sachinformationen und Werten.",
+      "lessons": [
+        "b13-urteil",
+        "b13-dilemma"
+      ],
+      "status": "implemented",
+      "evidence": "Develop a conditional judgement about housing and flood protection."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1.4",
+      "position": 30,
+      "competence": "reflektieren kurz- und langfristige, lokale und globale Folgen eigener und gesellschaftlicher Entscheidungen.",
+      "lessons": [
+        "b13-urteil",
+        "b13-dilemma"
+      ],
+      "status": "implemented",
+      "evidence": "Consider local losses and distant consequences of shifting production."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1.4",
+      "position": 31,
+      "competence": "reflektieren den Prozess der Bewertung aus persönlicher, gesellschaftlicher und ethischer Perspektive.",
+      "lessons": [
+        "b13-urteil"
+      ],
+      "status": "implemented",
+      "evidence": "Revisit a school trip decision after considering cost and accessibility."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "section": "1.4",
+      "position": 32,
+      "competence": "beurteilen und bewerten Auswirkungen von Anwendungen der Biologie im Sinne einer nachhaltigen Entwicklung aus ökologischer, ökonomischer, politischer und sozialer Perspektive.",
+      "lessons": [
+        "b13-urteil",
+        "b13-dilemma"
+      ],
+      "status": "implemented",
+      "evidence": "Compare the effects of river management on livelihoods, nature and local planning."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "section": "2",
+      "position": 33,
+      "competence": "skizzieren den Aufbau einer Nervenzelle und stellen die Besonderheiten dieses spezialisierten Zelltyps in einen Struktur-Funktions-Zusammenhang.",
+      "lessons": [
+        "b13-neuron"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Skizziere ein Motoneuron und begründe, warum eine intakte Eingangsseite allein keine Muskelantwort garantiert."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "section": "2",
+      "position": 34,
+      "competence": "beschreiben den Aufbau von Biomembranen nach dem Flüssig-Mosaik-Modell, um Transportvorgänge zwischen Kompartimenten zu erläutern.",
+      "lessons": [
+        "b13-membran"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Ein Transportprotein bindet Zucker und ändert seine Form. Belegt das aktiven Transport? Nenne einen aussagekräftigeren Befund."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "section": "2",
+      "position": 35,
+      "competence": "erklären anhand von Messdaten zur Ionenverteilung die Ladungsverhältnisse an der Biomembran einer Nervenzelle im Ruhezustand und leiten daraus ab, dass zur Aufrechterhaltung des Ruhepotentials Energie aufgewendet werden muss.",
+      "lessons": [
+        "b13-ruhe"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Bei Energiemangel fällt die Pumpe aus. Warum geht die Spannung nicht sofort auf null und was passiert langfristig?"
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "section": "2",
+      "position": 36,
+      "competence": "erklären die auftretenden Potentialänderungen bei einem Aktionspotential, indem sie die Vorgänge auf der Teilchenebene bei überschwelliger Depolarisation an der Axonmembran beschreiben, und erklären, wie Informationen codiert werden.",
+      "lessons": [
+        "b13-impuls",
+        "b13-code"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Weshalb sagt die Gesamtzahl der Impulse allein wenig über die Reizstärke aus? In einer Kurve fehlt die Unterschwingung, der Anstieg ist normal. Entwickle eine Hypothese und eine prüfbare Vorhersage."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "section": "2",
+      "position": 37,
+      "competence": "beschreiben und vergleichen die Weiterleitung der Potentialänderung an verschiedenen Nervenfasern, um die unterschiedliche Leistungsfähigkeit von Nervensystemen bei Wirbellosen und Wirbeltieren zu erklären.",
+      "lessons": [
+        "b13-leitung"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Warum kann ein zu großer Abstand der Schnürringe trotz guter Isolation die Leitung stoppen?"
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "section": "2",
+      "position": 38,
+      "competence": "leiten aus den Vorgängen bei der Informationsübertragung an erregenden chemischen Synapsen Möglichkeiten ab, diese Informationsübertragung durch Zufuhr von Stoffen zu beeinflussen.",
+      "lessons": [
+        "b13-synapse"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Ein Modell zeigt normale Transmittermenge im Spalt, aber keine postsynaptische Antwort. Grenze zwei mögliche Fehlerorte gegeneinander ab."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "section": "2",
+      "position": 39,
+      "competence": "beschreiben die Symptome der Krankheit Depression und erklären deren Ausbildung im Zusammenhang mit Veränderungen im Gehirnstoffwechsel vor dem Hintergrund eines multifaktoriellen Entstehungsmodells, um mit Betroffenen besser umzugehen sowie eine Therapiemöglichkeit abzuleiten.",
+      "lessons": [
+        "b13-depression"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Zwei Jugendliche erleben dieselbe Belastung. Einer zieht sich zurück. Entkräfte die Aussage „Er ist einfach willensschwach“ und formuliere ein Angebot."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "section": "2",
+      "position": 40,
+      "competence": "vergleichen die postsynaptischen Potentialänderungen, die sich aus der Verschaltung mehrerer Nervenzellen ergeben, und leiten die Notwendigkeit von erregenden und hemmenden Synapsen für eine geregelte Signalübertragung ab.",
+      "lessons": [
+        "b13-summation"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Drei Eingänge liefern je +6 mV bei −70 mV Ruhe und −55 mV Schwelle. Vergleiche gleichzeitiges und weit versetztes Eintreffen."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "section": "2",
+      "position": 41,
+      "competence": "erklären in Grundzügen die Möglichkeit sowie den medizinischen Nutzen, die elektrische Aktivität der Nervenzellen mithilfe neurophysiologischer Verfahren sichtbar zu machen.",
+      "lessons": [
+        "b13-messung"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Vergleiche bei gleichem Abstand von 30 cm die Latenzpaare 3 und 9 ms sowie 4 und 14 ms. Welche Grenze hat die Deutung?"
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "section": "2",
+      "position": 42,
+      "competence": "erläutern die Notwendigkeit der neuronalen Plastizität als Voraussetzung für Lernprozesse.",
+      "lessons": [
+        "b13-lernen"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Eine Bildserie zeigt gleich viele Kontakte vor und nach dem Lernen. Widerlegt das Plastizität? Plane eine ergänzende Beobachtung."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "section": "2",
+      "position": 43,
+      "competence": "erklären die Symptome von Multipler Sklerose und Parkinson als Störungen des neuronalen Systems.",
+      "lessons": [
+        "b13-stoerungen"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Ein Modell setzt alle Bewegungsprobleme mit langsamen Axonen gleich. Prüfe es an beiden Erkrankungen."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "section": "2",
+      "position": 44,
+      "competence": "leiten aus dem Vergleich der Informationsübertragung von Nerven- und Hormonsystem am Beispiel der Stressreaktion die Bedeutung der Verschränkung dieser Organsysteme ab.",
+      "lessons": [
+        "b13-stress"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Ein Modell unterbricht ausschließlich die ACTH-Übertragung. Sage die Folgen für beide Stresswege voraus."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "section": "2",
+      "position": 45,
+      "competence": "beschreiben die Regulation einer Hormonkonzentration und erklären die Auswirkungen von chronischem Stress auch als Eingriff in einen weiteren hormonellen Regelkreis.",
+      "lessons": [
+        "b13-cortisol"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Ein Modell entfernt die Cortisolrezeptoren der Hypophyse. Erkläre die Folgen und eine verbleibende Bremse."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "section": "2",
+      "position": 46,
+      "competence": "erklären das Zustandekommen eines Rezeptorpotentials an einer Sinneszelle durch Beschreibung der bei Reizeinwirkung ablaufenden Vorgänge auf Teilchenebene und wenden ihr Wissen zur Erklärung sinnesphysiologischer Phänomene an.",
+      "lessons": [
+        "b13-sehen",
+        "b13-nachbild"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Warum können zwei physikalisch gleiche Lichtreize unterschiedlich aussehen? Ein Modell hält die cGMP-Konzentration trotz Licht konstant hoch. Leite den Unterschied zur normalen Reaktion ab."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "section": "3.1",
+      "position": 47,
+      "competence": "beschreiben das Grundprinzip der Assimilation und legen deren Bedeutung für das Leben auf der Erde dar.",
+      "lessons": [
+        "b13-assimilation"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Ein Baum gewinnt viel Trockenmasse, der Boden verliert wenig Masse. Erkläre das und nenne die Rolle des Lichts."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "section": "3.1",
+      "position": 48,
+      "competence": "erklären, welche Außenfaktoren die Photosynthese beeinflussen, legen dar, wie sich Veränderungen der Außenfaktoren auf die Photosyntheserate auswirken, und beurteilen deren Folgen für Wild- und Nutzpflanzen.",
+      "lessons": [
+        "b13-licht"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Bei Hitze sinkt die CO₂-Aufnahme einer Wildpflanze trotz Sonne. Bewerte Zusatzlicht und Bewässerung für eine vergleichbare Nutzpflanze."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "section": "3.1",
+      "position": 49,
+      "competence": "trennen die verschiedenen Photosynthesefarbstoffe in einem Blattextrakt durch Chromatographie, um zu zeigen, dass ein Farbstoffgemisch für die Absorption von Licht verantwortlich ist.",
+      "lessons": [
+        "b13-pigmente"
+      ],
+      "status": "supported",
+      "evidence": "Practice in the linked lesson draws on the following German task. Zwei Blattextrakte liefern je eine gelbe Zone bei 4 cm. Die Fronten liegen bei 5 und 8 cm. Beurteile die Identität.",
+      "in_class": "Separate pigments from an actual leaf extract in class."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "section": "3.1",
+      "position": 50,
+      "competence": "stellen einen Zusammenhang zwischen molekularen, anatomischen und morphologischen Strukturen her, indem sie auf verschiedenen Organisationsebenen die Angepasstheiten einer Pflanze an die Photosynthese erläutern.",
+      "lessons": [
+        "b13-blatt"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Ein Blatt hat dicke Cuticula, mehrere Palisadenschichten und mittags geschlossene Poren. Erkläre Standort und Zielkonflikt."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "section": "3.1",
+      "position": 51,
+      "competence": "beschreiben die Tracer-Methode als Werkzeug, um Stoffwechselwege, z. B. bei der Photosynthese, aufzuklären.",
+      "lessons": [
+        "b13-tracer"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Nur eine späte Probe zeigt Markierung in Stärke und RuBP. Belegt das eine direkte Umwandlung von Stärke in RuBP?"
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "section": "3.1",
+      "position": 52,
+      "competence": "erklären die Bildung von NADPH und ATP, die für den Glucose-Aufbau benötigt werden, mithilfe eines energetischen Modells und der chemiosmotischen Theorie zum Ablauf der lichtabhängigen Reaktionen.",
+      "lessons": [
+        "b13-lichtreaktion",
+        "b13-zyklisch"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Wie kann ein Chloroplast zusätzlich ATP gewinnen, wenn schon genug NADPH vorliegt? Ein Modell unterbricht den Elektronenweg zwischen beiden Photosystemen. Sage die Folgen für NADPH und ATP aus linearem Transport voraus."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "section": "3.1",
+      "position": 53,
+      "competence": "charakterisieren den Calvin-Zyklus als Schlüsselstelle für den Aufbau von energiereichen organischen Verbindungen unter Verwendung von NADPH und ATP aus den lichtabhängigen Reaktionen.",
+      "lessons": [
+        "b13-calvin"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Ein Modell exportiert nach drei Fixierungen zwei der sechs C₃-Einheiten. Prüfe, ob der Zyklus dauerhaft läuft."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "section": "3.1",
+      "position": 54,
+      "competence": "vergleichen C3- und C4-Pflanzen im Hinblick auf anatomische Besonderheiten und biochemische Prozesse, um daraus abzuleiten, dass Stoffwechselwege von Pflanzen eine Angepasstheit an unterschiedliche Standorte sind.",
+      "lessons": [
+        "b13-c4"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Bei kühl-feuchtem Wetter liegt die Modellrate von Weizen über der von Mais, bei trockener Hitze darunter. Deute den Wechsel."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "section": "3.2",
+      "position": 55,
+      "competence": "beschreiben, wie Pflanzen Stoffe ineinander umwandeln können und so Biomasse aufbauen, die sie und heterotrophe Lebewesen als Grundlage für ihren Energie- und Baustoffwechsel nutzen.",
+      "lessons": [
+        "b13-biomasse",
+        "b13-sekundaer"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Warum kann eine Pflanze von Stoffen profitieren, die Energie für Wachstum kosten? Ein Sämling wird im Dunkeln länger, verliert aber Trockenmasse. Erkläre den scheinbaren Widerspruch."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "section": "3.2",
+      "position": 56,
+      "competence": "planen selbstständig Experimente, um Hypothesen zur Beeinflussung der Enzymaktivität durch verschiedene Außenfaktoren zu überprüfen.",
+      "lessons": [
+        "b13-enzymversuch"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Eine Gruppe ändert gleichzeitig Temperatur und pH-Wert. Plane eine Untersuchung, die eine Wechselwirkung erkennen lässt."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "section": "3.2",
+      "position": 57,
+      "competence": "erklären die Bedeutung von Enzymen für eine bedarfsgerechte Regulation des Stoffwechsels.",
+      "lessons": [
+        "b13-enzyme"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Nach Entfernen eines Hemmstoffs kehrt die Aktivität zurück. Beweist das Konkurrenz am aktiven Zentrum? Entwirf einen Vergleich."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "section": "3.3",
+      "position": 58,
+      "competence": "erklären die Bildung von ATP unter Sauerstoffmangelbedingungen mithilfe verschiedener anaerober Abbauwege von Glucose.",
+      "lessons": [
+        "b13-gaerung"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Bei fehlender Atmung kann eine Modellzelle NADH nicht mehr oxidieren. Erkläre, warum zusätzliches Glucoseangebot wenig hilft."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "section": "3.3",
+      "position": 59,
+      "competence": "beschreiben im Überblick den aeroben Abbauweg von Glucose zu Kohlenstoffdioxid, die Bildung von Energieäquivalenten und die Regeneration von NAD + und FAD zur Aufrechterhaltung der Abbaureaktionen und vergleichen sie mit den aufbauenden Stoffwechselwegen der Photosynthese, um grundlegende Prinzipien des Stoffwechsels abzuleiten.",
+      "lessons": [
+        "b13-abbau",
+        "b13-atmung",
+        "b13-bilanz",
+        "b13-energie"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Wie hängt die ATP-Bildung in der Matrix mit dem Sauerstoffangebot zusammen? Warum kann ein schneller Abbauweg trotz geringer Ausbeute vorteilhaft sein? Warum können Atmung und Gärung in derselben Zelle gleichzeitig stattfinden? Der Pyruvattransport in die Matrix stoppt. Erkläre die Bilanz für eine Zelle, die nur Glucose und Lactatgärung als Ausweichweg nutzt."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "section": "3.3",
+      "position": 60,
+      "competence": "erklären anhand eines Vergleichs der Stoff- und Energiebilanzen des aeroben und anaeroben Abbaus von Glucose, unter welchen Bedingungen die jeweiligen Abbauwege begünstigt werden.",
+      "lessons": [
+        "b13-bilanz",
+        "b13-energie"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Warum können Atmung und Gärung in derselben Zelle gleichzeitig stattfinden? Ein Blatt im Dunkeln gibt CO₂ ab. Beurteile die These, Photosynthese laufe nachts rückwärts."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "section": "3.3",
+      "position": 61,
+      "competence": "erklären anhand eines Vergleichs der Stoff- und Energiebilanzen des aeroben Abbaus von Glucose und Fetten die besondere Eignung von Fetten als Energiespeicher.",
+      "lessons": [
+        "b13-fett"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Berechne für eine gesättigte C₁₈-Fettsäure den ATP-Ertrag mit 10 ATP je Acetyl-CoA, 4 je Runde und 2 Aktivierungskosten. Beurteile den Einsatz ohne Sauerstoff."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "section": "4.1",
+      "position": 62,
+      "competence": "charakterisieren ein Biotop, indem sie abiotische Faktoren messen und analysieren.",
+      "lessons": [
+        "b13-biotop"
+      ],
+      "status": "supported",
+      "evidence": "Practice in the linked lesson draws on the following German task. Eine Klasse misst den Waldrand mittags und den Innenbereich abends. Prüfe den Vergleich und entwirf eine Verbesserung.",
+      "in_class": "Measure abiotic factors outdoors using real instruments."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "section": "4.1",
+      "position": 63,
+      "competence": "nutzen Daten aus wissenschaftlicher Feldforschung, um die Zusammensetzung einer Biozönose qualitativ zu erfassen.",
+      "lessons": [
+        "b13-biotop"
+      ],
+      "status": "supported",
+      "evidence": "Practice in the linked lesson draws on the following German task. Eine Klasse misst den Waldrand mittags und den Innenbereich abends. Prüfe den Vergleich und entwirf eine Verbesserung.",
+      "in_class": "Use a real field study to identify the species present alongside these practice data."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "section": "4.1",
+      "position": 64,
+      "competence": "erheben Daten aus wissenschaftlicher Feldforschung, um die Zusammensetzung einer Biozönose quantitativ zu erfassen.",
+      "lessons": [
+        "b13-wiederfang"
+      ],
+      "status": "supported",
+      "evidence": "Practice in the linked lesson draws on the following German task. Bei 30 markierten und 60 erneut gefangenen Tieren sind 6 markiert. Vergleiche mit 3 Treffern und beurteile die Methode für ortsfeste Pflanzen.",
+      "in_class": "Conduct a quantitative field survey in class and assess sampling bias."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "section": "4.1",
+      "position": 65,
+      "competence": "beschreiben Nahrungsbeziehungen zwischen Arten, ordnen sie einer Trophieebene zu und erläutern einen Stoffkreislauf sowie den Energiefluss in einem Ökosystem.",
+      "lessons": [
+        "b13-netz",
+        "b13-stickstoff"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Wie gelangt der Stickstoff eines Blattes wieder in die Atmosphäre? Ein Vogel frisst Samen und Raupen. Ordne ihn zwei Ebenen zu und verfolge ein C-Atom aus seinem Kot."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "section": "4.1",
+      "position": 66,
+      "competence": "erklären unter Einbeziehung von Laborversuchen die ökologische Potenz von Lebewesen bezüglich abiotischer Faktoren, um die Eignung von Lebensräumen für Lebewesen zu beurteilen.",
+      "lessons": [
+        "b13-toleranz"
+      ],
+      "status": "supported",
+      "evidence": "Practice in the linked lesson draws on the following German task. Bei 24 °C überlebt eine Art im Labor. Mit Konkurrenz gibt es bei 16, 20 und 24 °C jeweils 2, 8 und 0 Nachkommen pro Paar. Bewerte 24 °C.",
+      "in_class": "Observe actual laboratory trials and compare the findings with the example curves."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "section": "4.1",
+      "position": 67,
+      "competence": "beschreiben die unterschiedliche Einflussnahme biotischer Faktoren auf ein Lebewesen und erklären das Konzept der ökologischen Nische als Zusammenspiel biotischer und abiotischer Faktoren, aus dem sich die Zusammensetzung der Biozönose eines Ökosystems ergibt.",
+      "lessons": [
+        "b13-nische"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Nach Entfernung einer Vogelart nutzt die zweite zusätzlich die Baumkrone. Deute den Befund und nenne eine Kontrollbeobachtung."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "section": "4.1",
+      "position": 68,
+      "competence": "unterscheiden verschiedene Fortpflanzungsstrategien, erläutern die verschiedenen Phasen der Populationsentwicklung und begründen die Dynamik mit dem Einfluss von Umweltfaktoren auf die Population und selbstregulierenden Faktoren in der Population.",
+      "lessons": [
+        "b13-population",
+        "b13-raeuber"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Warum erreicht die Räuberzahl ihren Gipfel oft später als die Beutezahl? Ein See trägt zunächst 500 Fische. Nach einer Dürre sinkt seine Kapazität auf 300. Erkläre kurzfristige und langfristige Entwicklung ohne Zuwanderung."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "section": "4.2",
+      "position": 69,
+      "competence": "unterscheiden Bereiche, in denen der Mensch die Ressourcen von Ökosystemen nutzt und erklären die Bedeutung dieser Ökosystemleistungen für den Menschen.",
+      "lessons": [
+        "b13-vielfalt",
+        "b13-leistungen"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Was fehlt in einer Bilanz, die nur verkaufte Ernte zählt? Eine Gemeinde ersetzt fünf regionale Obstsorten durch eine Sorte, die Artenzahl bleibt gleich. Bewerte das und schlage eine Maßnahme vor."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "section": "4.2",
+      "position": 70,
+      "competence": "vergleichen verschieden stark beeinflusste Ökosysteme nach dem Konzept der Ökosystemleistungen, um den Wert von Erhalt bzw. Renaturierung durch einen Ökosystemmanagementprozess einzuschätzen.",
+      "lessons": [
+        "b13-management"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Ein Projekt kostet einmal 60 000 € und spart jährlich 8 000 € Schäden, kostet aber 3 000 € Ertrag pro Jahr. Bewerte zehn Jahre ohne Abzinsung."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "section": "4.2",
+      "position": 71,
+      "competence": "reflektieren die anthropozentrische Bewertung der Natur und sind sich dadurch der Notwendigkeit einer Werteabwägung bewusst.",
+      "lessons": [
+        "b13-management",
+        "b13-fussabdruck"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Warum kann dieselbe Flächenbilanz mit ganz unterschiedlichen Naturschäden einhergehen? Ein Projekt kostet einmal 60 000 € und spart jährlich 8 000 € Schäden, kostet aber 3 000 € Ertrag pro Jahr. Bewerte zehn Jahre ohne Abzinsung."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "section": "4.3",
+      "position": 72,
+      "competence": "beschreiben abiotische Wechselwirkungen, mit denen sich Biome gegenseitig beeinflussen, um ihre weltweite Vernetzung zu erläutern und die Auswirkungen von Störungen auf die Biodiversität zu modellieren.",
+      "lessons": [
+        "b13-biome"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Nach fünf Artenverlusten bleibt die Bestäubung stabil, beim sechsten bricht sie ein. Unterscheide zwei Erklärungen durch ein Gedankenexperiment."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "section": "4.3",
+      "position": 73,
+      "competence": "erklären an konkreten Beispielen die globalen Auswirkungen lokaler menschlicher Eingriffe auf die Biosphäre.",
+      "lessons": [
+        "b13-fernwirkung"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. In einem Hafen treten eine neue Muschelart und weniger heimische Muscheln auf. Entwickle eine Hypothese und eine Prüfung gegen eine Alternative."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "section": "4.3",
+      "position": 74,
+      "competence": "analysieren aus verschiedenen Perspektiven Dilemmata, die sich durch Interessenkonflikte aus der persönlichen Lebenswelt zwischen ökonomischen und ökologischen Erfordernissen ergeben und leiten durch eine individuelle Wertehierarchisierung Handlungsoptionen für eine nachhaltige Lebensweise auf persönlicher und gesellschaftlicher Ebene ab.",
+      "lessons": [
+        "b13-dilemma"
+      ],
+      "status": "implemented",
+      "evidence": "Practice in the linked lesson draws on the following German task. Ein günstiges Reiseziel ist nur per Flug erreichbar. Entwickle eine persönliche und eine schulische Alternative und nenne eine Grenze deines Urteils."
+    }
+  ]
+}

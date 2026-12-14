@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Approved mapping: the published cell moves the three A histories, keeps the seventeen
+// Approved mapping: the published cell moves the four A histories, keeps the twenty
 // C cards active and changes no other evidence. Uses disposable libraries only;
 // no learner library or configuration is opened.
 //
