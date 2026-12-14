@@ -202,7 +202,15 @@ describe("historical accuracy anchors", () => {
     expect(text("napoleon-und-montgelas-bayern")).toContain("1806");
     expect(text("napoleon-und-montgelas-bayern")).toContain("1808");
     expect(text("napoleon-und-montgelas-bayern")).toContain("1818");
+    expect(text("napoleon-und-montgelas-bayern")).toContain("Westphalen (1807)");
     expect(text("neunzehntes-jahrhundert-herrschaft")).toContain("1848/49");
+    expect(text("neunzehntes-jahrhundert-herrschaft")).toContain("Karlsbader Beschlüsse (1819)");
+    expect(text("nahost-narrative-lebensbedingungen")).not.toContain("rund ein Fünftel");
+    const glossaryMap = new Map(GLOSSARY.map(([term, def]) => [term, def]));
+    expect(glossaryMap.get("Investiturstreit")).toContain("Heinrich V.");
+    expect(glossaryMap.get("Investiturstreit")).toContain("Calixtus II.");
+    expect(glossaryMap.get("Säkularisation und Mediatisierung (1803)")).toContain("der meisten freien Reichsstädte");
+    expect(glossaryMap.get("Sechstagekrieg (Juni 1967)")).toContain("1979 an Ägypten zurückgegeben");
   });
 
   it("preserves key Middle East milestones and balanced multiperspectivity", () => {
@@ -285,11 +293,17 @@ describe("interactive SVG visuals, live models, workshops and text quality", () 
     expect(renderVisual("visuelle-quellen-analysieren", 0, { scaleBaseline: 45, polisMode: "athen", osloIssue: -1, osloEscalation: false }))
       .toContain("2,33 : 1");
 
-    // 2. Polis vs. Basic Law participation model
+    // 2. Polis vs. Basic Law participation model (no unattributed current percentages on GG)
     expect(POLIS_DATA.athen.segments.reduce((s, x) => s + x.share, 0)).toBe(100);
-    expect(POLIS_DATA.gg.segments.reduce((s, x) => s + x.share, 0)).toBe(100);
-    expect(renderVisual("isonomie-und-erbe-griechenlands", 0, { scaleBaseline: 0, polisMode: "gg", osloIssue: -1, osloEscalation: false }))
-      .toContain("Art. 38 GG");
+    expect(POLIS_DATA.gg.rules).toHaveLength(2);
+    const ggHtml = renderVisual("isonomie-und-erbe-griechenlands", 0, {
+      scaleBaseline: 0,
+      polisMode: "gg",
+      osloIssue: -1,
+      osloEscalation: false,
+    });
+    expect(ggHtml).toContain("Art. 38 GG");
+    expect(ggHtml).not.toMatch(/72 %|28 %/);
 
     // 3. Oslo core issues & escalation model
     expect(OSLO_ISSUES).toHaveLength(4);
@@ -332,28 +346,70 @@ describe("interactive SVG visuals, live models, workshops and text quality", () 
 });
 
 describe("progress, deep links and ZAM cell publication contract", () => {
-  it("keeps local progress in the FOS 13 namespace and tracks core vs optional progress", () => {
+  it("keeps local progress in the FOS 13 namespace and requires LB 2 + LB 3.2 choices for 100 %", () => {
     const first = expectedIds[0];
-    const opt = "attische-polis-demokratie";
     const draft = "Meine Antwort verbindet Quelle und historischen Kontext schlüssig.";
-    const key1 = writingKey(first, 1);
-    const keyOpt = writingKey(opt, 1);
+    const done = (ids: string[]) =>
+      parseProgress(
+        JSON.stringify({
+          quizDone: ids,
+          workshopDone: ids,
+          writingDone: ids.map((id) => writingKey(id, 1)),
+          drafts: Object.fromEntries(ids.map((id) => [writingKey(id, 1), draft])),
+        }),
+      );
     expect(STORAGE_KEY).toBe("gpug_fos13_academy_progress_v1");
     expect(parseProgress("{bad")).toEqual(freshProgress());
-    const loaded = parseProgress(
-      JSON.stringify({
-        quizDone: [first, opt, "unknown"],
-        workshopDone: [first, opt],
-        writingDone: [key1, keyOpt],
-        drafts: { [key1]: draft, [keyOpt]: draft, "other:1": "text" },
-      }),
-    );
-    expect(completion(loaded)).toEqual({
-      completed: 1,
+
+    // 12 core lessons alone must stay below 100 % until one LB 2 module and one LB 3.2 region are done.
+    const coreIds = CORE_LESSONS.map((lesson) => lesson.id);
+    const onlyCore = completion(done(coreIds));
+    expect(onlyCore).toEqual({
+      completed: 12,
       total: 12,
-      percent: 8,
-      optionalCompleted: 1,
+      requiredCompleted: 12,
+      requiredTotal: 14,
+      lb2ModuleDone: false,
+      lb32RegionDone: false,
+      optionalCompleted: 0,
+      percent: 86,
     });
+
+    // Only one of the two lessons in Module 2.1 does not complete the LB 2 module yet.
+    const halfLb2 = completion(done([...coreIds, "attische-polis-demokratie"]));
+    expect(halfLb2.lb2ModuleDone).toBe(false);
+    expect(halfLb2.percent).toBe(86);
+
+    // Completing both lessons of Module 2.1 plus one LB 3.2 world region reaches 100 %.
+    const fullWith21 = completion(
+      done([
+        ...coreIds,
+        "attische-polis-demokratie",
+        "isonomie-und-erbe-griechenlands",
+        "weltregion-afrika",
+      ]),
+    );
+    expect(fullWith21).toEqual({
+      completed: 12,
+      total: 12,
+      requiredCompleted: 14,
+      requiredTotal: 14,
+      lb2ModuleDone: true,
+      lb32RegionDone: true,
+      optionalCompleted: 3,
+      percent: 100,
+    });
+
+    // One longitudinal lesson in Module 2.7 satisfies LB 2 per curriculum wording.
+    const fullWith27 = completion(
+      done([...coreIds, "laengsschnitt-herrschaft", "weltregion-osteuropa"]),
+    );
+    expect(fullWith27.lb2ModuleDone).toBe(true);
+    expect(fullWith27.lb32RegionDone).toBe(true);
+    expect(fullWith27.percent).toBe(100);
+
+    // Single lesson check
+    expect(completion(done([first])).completed).toBe(1);
   });
 
   it("resolves lesson links and deep links", () => {

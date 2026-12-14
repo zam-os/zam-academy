@@ -5,18 +5,24 @@ import { sourceUrl } from "./curriculum/sources";
 import type { Lesson, Level } from "./model/types";
 import {
   completion,
-  freshProgress,
   isComplete,
   loadProgress,
+  readResetToken,
+  RESET_KEY,
+  resetStoredProgress,
   saveProgress,
+  STORAGE_KEY,
   writingKey,
 } from "./storage/progress";
 import { showToast } from "./ui/toast";
 import {
   DEFAULT_MODEL_STATE,
+  fmtDe,
   type ModelState,
   renderHeroAtlas,
+  renderScaleSvg,
   renderVisual,
+  scaleDistortionMetrics,
   stageIconSvg,
 } from "./visuals";
 import {
@@ -31,6 +37,7 @@ import {
 import { parseTrainingDeepLink, ZAM_CELL_TITLE, zamEnrolRequest } from "./zam/zam-link";
 
 let progress = loadProgress();
+let resetToken = readResetToken();
 let view: "path" | "lesson" | "reference" = "path";
 const main = document.querySelector<HTMLElement>("#main")!;
 const orders = new Map<string, number[]>();
@@ -43,6 +50,32 @@ const comparisons = new Set<string>();
 const rubricChecks = new Map<string, boolean[]>();
 let storageWarningShown = false;
 
+function clearTransientUi(): void {
+  orders.clear();
+  assignments.clear();
+  workshopFeedback.clear();
+  quizSelections.clear();
+  comparisons.clear();
+  rubricChecks.clear();
+}
+
+/**
+ * Checks whether another open tab cleared local storage since this tab last synced.
+ * If so, discards stale in-memory progress and drafts before any mutation can save them back.
+ */
+function syncExternalReset(): boolean {
+  const current = readResetToken();
+  if (current === resetToken) return false;
+  resetToken = current;
+  const activeLessonId = progress.activeLessonId;
+  const level = progress.level;
+  progress = loadProgress();
+  if (findLesson(activeLessonId)) progress.activeLessonId = activeLessonId;
+  progress.level = level;
+  clearTransientUi();
+  return true;
+}
+
 function pageUrl(fragment = ""): string {
   const params = new URLSearchParams(location.search);
   params.delete("lesson");
@@ -52,6 +85,7 @@ function pageUrl(fragment = ""): string {
 }
 
 function switchView(next: typeof view): void {
+  syncExternalReset();
   view = next;
   const fragment =
     next === "lesson"
@@ -65,7 +99,15 @@ function switchView(next: typeof view): void {
   main.focus({ preventScroll: true });
 }
 
+function updateProgressStrip(): void {
+  const stats = completion(progress);
+  document.getElementById("progress-label")!.textContent =
+    `${stats.completed} / ${stats.total} Pflicht · Wahlmodul LB 2 ${stats.lb2ModuleDone ? "✓" : "0/1"} · Weltregion LB 3.2 ${stats.lb32RegionDone ? "✓" : "0/1"}`;
+  (document.getElementById("progress") as HTMLProgressElement).value = stats.percent;
+}
+
 function persist(): void {
+  syncExternalReset();
   if (!saveProgress(progress)) {
     document.getElementById("storage-note")!.textContent =
       "Speichern ist in diesem Browser gerade nicht möglich. Dein Fortschritt bleibt nur bis zum Schließen der Seite erhalten.";
@@ -73,17 +115,13 @@ function persist(): void {
       showToast("Fortschritt kann gerade nur für diese Sitzung behalten werden.", "warning");
     storageWarningShown = true;
   }
-  const stats = completion(progress);
-  const optText =
-    stats.optionalCompleted > 0 ? ` · +${stats.optionalCompleted} Wahl` : "";
-  document.getElementById("progress-label")!.textContent =
-    `${stats.completed} / ${stats.total} Pflichtlektionen${optText}`;
-  (document.getElementById("progress") as HTMLProgressElement).value = stats.percent;
+  updateProgressStrip();
 }
 
 function openLesson(id: string): void {
   const lesson = findLesson(id);
   if (!lesson) return;
+  syncExternalReset();
   progress.activeLessonId = id;
   view = "lesson";
   history.pushState(null, "", `#lesson=${encodeURIComponent(id)}`);
@@ -116,7 +154,7 @@ function renderPath(): string {
       total: lessons.length,
     };
   });
-  return `<section class="hero"><div class="hero-copy"><span class="eyebrow">Fachoberschule · 13. Jahrgangsstufe</span><h1>Epochen begreifen, Weltpolitik beurteilen</h1><p>Analysiere komplexe Quellen, vergleiche historische Lebenswirklichkeiten von der Antike bis ins 19. Jahrhundert und beurteile Konflikte im Nahen Osten sowie die Dynamik ganzer Weltregionen.</p><div class="hero-actions"><button type="button" class="button accent" data-open="${esc(progress.activeLessonId)}">${stats.completed ? "Weiterlernen" : "Loslegen"}</button><button type="button" class="button secondary" data-view="reference">Begriffe nachschlagen</button></div></div><div class="hero-visual">${renderHeroAtlas(hero)}</div></section>
+  return `<section class="hero"><div class="hero-copy"><span class="eyebrow">Fachoberschule · 13. Jahrgangsstufe</span><h1>Epochen begreifen, Weltpolitik beurteilen</h1><p>Analysiere komplexe Quellen, vergleiche historische Lebenswirklichkeiten von der Antike bis ins 19. Jahrhundert und beurteile Konflikte im Nahen Osten sowie die Dynamik ganzer Weltregionen.</p><div class="hero-actions"><button type="button" class="button accent" data-open="${esc(progress.activeLessonId)}">${stats.completed || stats.optionalCompleted ? "Weiterlernen" : "Loslegen"}</button><button type="button" class="button secondary" data-view="reference">Begriffe nachschlagen</button></div></div><div class="hero-visual">${renderHeroAtlas(hero)}</div></section>
   <div class="path-heading"><h2>Dein Lernpfad</h2><p>${LESSONS.length} Lektionen · alle 7 Epochen-Wahlmodule und alle 6 Weltregionen</p></div>
   <div class="stages">${STAGES
     .map((stage) => {
@@ -176,7 +214,7 @@ function renderLesson(): string {
   <header class="lesson-heading"><span class="eyebrow">Lernbereich ${lesson.lb} · ${esc(stage.shortTitle)}${lesson.badge ? ` · ${esc(lesson.badge)}` : ""}</span><h1>${esc(lesson.title)}</h1><p class="period">${esc(lesson.period)}</p><p class="intro">${esc(lesson.intro)}</p></header>
   <div class="lesson-columns"><div class="lesson-content"><section class="panel reading"><span class="eyebrow">Verstehen</span>${lesson.paragraphs.map((paragraph) => `<p>${esc(paragraph)}</p>`).join("")}<p class="takeaway"><strong>Merke</strong>${esc(lesson.takeaway)}</p></section>
   <section class="panel quiz"><div class="panel-heading"><h2>Schnellcheck</h2><span class="done-mark">${progress.quizDone.includes(lesson.id) ? "✓ Einmal richtig" : ""}</span></div><p>${esc(lesson.quiz.question)}</p><div class="quiz-options">${options.map((i) => `<button type="button" data-choice="${i}" class="quiz-choice ${selected === i ? "selected" : ""}" aria-pressed="${selected === i}">${esc(labels[i])}</button>`).join("")}</div>${selected !== undefined ? `<p class="feedback ${selected === 0 ? "success" : "hint"}" role="status"><strong>${selected === 0 ? "Richtig. " : "Prüfe noch einmal. "}</strong>${esc(lesson.quiz.explanation)}</p>` : ""}</section>
-  ${renderWorkshop(lesson)}${renderWriting(lesson)}</div><aside class="lesson-aside"><section class="aside-card"><h2>Dein Lernschritt</h2><ul class="checklist"><li>${progress.quizDone.includes(lesson.id) ? "✓" : "○"} Schnellcheck</li><li>${progress.workshopDone.includes(lesson.id) ? "✓" : "○"} Werkstatt gelöst</li><li id="aside-writing">${progress.writingDone.includes(writingKey(lesson.id, 1)) ? "✓" : "○"} Level 1 selbst eingeschätzt</li></ul><p class="small">Level 2 ist eine zusätzliche Vertiefung. Im Fortschrittsbalken zählen die Pflichtlektionen auf Level 1; abgeschlossene Wahlmodule und Wahlregionen werden zusätzlich ausgewiesen.</p></section><section class="aside-card"><h2>Belege & weiterlernen</h2><ul class="source-list">${lesson.sourceIds
+  ${renderWorkshop(lesson)}${renderWriting(lesson)}</div><aside class="lesson-aside"><section class="aside-card"><h2>Dein Lernschritt</h2><ul class="checklist"><li>${progress.quizDone.includes(lesson.id) ? "✓" : "○"} Schnellcheck</li><li>${progress.workshopDone.includes(lesson.id) ? "✓" : "○"} Werkstatt gelöst</li><li id="aside-writing">${progress.writingDone.includes(writingKey(lesson.id, 1)) ? "✓" : "○"} Level 1 selbst eingeschätzt</li></ul><p class="small">Level 2 ist eine zusätzliche Vertiefung. Für den vollständigen Kursabschluss zählen alle 12 Pflichtlektionen, mindestens ein gewähltes Epochenmodul (LB 2) und mindestens eine Weltregion (LB 3.2) auf Level 1.</p></section><section class="aside-card"><h2>Belege & weiterlernen</h2><ul class="source-list">${lesson.sourceIds
     .map((id) => SOURCES.find((source) => source.id === id)!)
     .map(
       (source) =>
@@ -253,9 +291,21 @@ function bindVisual(lessonId: string, container: HTMLElement): void {
       });
     }
   });
+  // Update the scale chart and readouts in place so native pointer drag stays uninterrupted.
   container.querySelector<HTMLInputElement>("[data-scale-slider]")?.addEventListener("input", (event) => {
-    modelState.scaleBaseline = Number((event.currentTarget as HTMLInputElement).value);
-    rerenderVisual(lessonId, "[data-scale-slider]");
+    const value = Number((event.currentTarget as HTMLInputElement).value);
+    modelState.scaleBaseline = value;
+    const metrics = scaleDistortionMetrics(value);
+    const chart = container.querySelector<HTMLElement>("[data-scale-chart]");
+    if (chart) chart.innerHTML = renderScaleSvg(metrics.baseline);
+    const valEl = container.querySelector<HTMLElement>("[data-scale-value]");
+    if (valEl) valEl.textContent = `${metrics.baseline} %`;
+    const metEl = container.querySelector<HTMLElement>("[data-scale-metrics]");
+    if (metEl) {
+      metEl.innerHTML = `Reales Verhältnis: <strong>${fmtDe(metrics.trueRatio)} : 1</strong> · Optisches Balkenverhältnis: <strong>${fmtDe(metrics.visualRatio)} : 1</strong>`;
+    }
+    const statEl = container.querySelector<HTMLElement>("[data-scale-status]");
+    if (statEl) statEl.textContent = metrics.assessment;
   });
   container.querySelectorAll<HTMLButtonElement>("[data-polis-mode]").forEach((btn) => {
     btn.addEventListener("click", () => {
@@ -283,6 +333,7 @@ function bindLesson(lesson: Lesson): void {
   if (visualContainer) bindVisual(lesson.id, visualContainer);
 
   main.querySelector("#level")?.addEventListener("change", (event) => {
+    syncExternalReset();
     progress.level = Number((event.target as HTMLSelectElement).value) as Level;
     history.replaceState(null, "", pageUrl(`#lesson=${lesson.id}&level=${progress.level}`));
     persist();
@@ -291,6 +342,7 @@ function bindLesson(lesson: Lesson): void {
   });
   main.querySelectorAll<HTMLButtonElement>("[data-choice]").forEach((button) => {
     button.addEventListener("click", () => {
+      syncExternalReset();
       const choice = Number(button.dataset.choice);
       quizSelections.set(lesson.id, choice);
       if (choice === 0 && !progress.quizDone.includes(lesson.id)) progress.quizDone.push(lesson.id);
@@ -303,6 +355,7 @@ function bindLesson(lesson: Lesson): void {
   });
   main.querySelectorAll<HTMLButtonElement>("[data-move]").forEach((button) => {
     button.addEventListener("click", () => {
+      syncExternalReset();
       const index = Number(button.dataset.move),
         delta = Number(button.dataset.delta) as -1 | 1;
       orders.set(lesson.id, moveEntry(orders.get(lesson.id)!, index, delta));
@@ -315,6 +368,7 @@ function bindLesson(lesson: Lesson): void {
   });
   main.querySelectorAll<HTMLSelectElement>("[data-assign]").forEach((select) => {
     select.addEventListener("change", () => {
+      syncExternalReset();
       const answer = assignments.get(lesson.id) ?? work.entries.map(() => -1);
       answer[Number(select.dataset.assign)] = Number(select.value);
       assignments.set(lesson.id, answer);
@@ -323,6 +377,7 @@ function bindLesson(lesson: Lesson): void {
     });
   });
   main.querySelector("#check-workshop")?.addEventListener("click", () => {
+    syncExternalReset();
     const answer =
       work.kind === "timeline" ? orders.get(lesson.id)! : (assignments.get(lesson.id) ?? []);
     if (checkWorkshop(work, answer).every(Boolean) && !progress.workshopDone.includes(lesson.id))
@@ -332,6 +387,7 @@ function bindLesson(lesson: Lesson): void {
     render();
   });
   main.querySelector("#draft")?.addEventListener("input", (event) => {
+    syncExternalReset();
     const text = (event.target as HTMLTextAreaElement).value;
     progress.drafts[key] = text;
     progress.writingDone = progress.writingDone.filter((entry) => entry !== key);
@@ -348,6 +404,7 @@ function bindLesson(lesson: Lesson): void {
     persist();
   });
   main.querySelector("#compare")?.addEventListener("click", () => {
+    syncExternalReset();
     if (!canReviewDraft(progress.drafts[key] ?? "")) return;
     comparisons.add(key);
     render();
@@ -358,6 +415,7 @@ function bindLesson(lesson: Lesson): void {
   });
   main.querySelectorAll<HTMLInputElement>("[data-rubric]").forEach((checkbox) => {
     checkbox.addEventListener("change", () => {
+      syncExternalReset();
       const checks = rubricChecks.get(key) ?? [false, false, false];
       checks[Number(checkbox.dataset.rubric)] = checkbox.checked;
       rubricChecks.set(key, checks);
@@ -366,6 +424,7 @@ function bindLesson(lesson: Lesson): void {
     });
   });
   main.querySelector("#accept-writing")?.addEventListener("click", () => {
+    syncExternalReset();
     if (
       !comparisons.has(key) ||
       !canAcceptSelfAssessment(progress.drafts[key] ?? "", rubricChecks.get(key) ?? [])
@@ -382,6 +441,7 @@ function bindLesson(lesson: Lesson): void {
     );
   });
   main.querySelector("#revise-writing")?.addEventListener("click", () => {
+    syncExternalReset();
     comparisons.delete(key);
     rubricChecks.delete(key);
     progress.writingDone = progress.writingDone.filter((entry) => entry !== key);
@@ -442,23 +502,21 @@ function showReset(): void {
     `<p>Die Schnellchecks, Werkstattabschlüsse, Selbsteinschätzungen und eigenen Texte dieser App werden gelöscht. Das lässt sich nicht rückgängig machen.</p><div class="self-actions"><button type="button" class="button secondary" data-close>Abbrechen</button><button type="button" class="button danger" id="confirm-reset">Zurücksetzen</button></div>`,
   );
   element.querySelector("#confirm-reset")!.addEventListener("click", () => {
-    progress = freshProgress();
-    orders.clear();
+    const reset = resetStoredProgress();
+    progress = reset.progress;
+    resetToken = reset.resetToken;
+    clearTransientUi();
     visualParts.clear();
     Object.assign(modelState, DEFAULT_MODEL_STATE);
-    assignments.clear();
-    workshopFeedback.clear();
-    quizSelections.clear();
-    comparisons.clear();
-    rubricChecks.clear();
     history.replaceState(null, "", pageUrl());
-    persist();
+    updateProgressStrip();
     render();
     element.close();
   });
 }
 
 function applyDeepLink(): void {
+  syncExternalReset();
   const link = parseTrainingDeepLink(location.hash, location.search);
   if (link.level) progress.level = link.level;
   if (link.lessonId) {
@@ -481,6 +539,19 @@ function applyDeepLink(): void {
   persist();
   render();
 }
+
+window.addEventListener("storage", (event) => {
+  if (event.key !== null && event.key !== RESET_KEY && event.key !== STORAGE_KEY) return;
+  resetToken = readResetToken();
+  const activeLessonId = progress.activeLessonId;
+  const level = progress.level;
+  progress = loadProgress();
+  if (view === "lesson" && findLesson(activeLessonId)) progress.activeLessonId = activeLessonId;
+  progress.level = level;
+  clearTransientUi();
+  updateProgressStrip();
+  render();
+});
 
 document.querySelectorAll<HTMLButtonElement>(".header [data-view]").forEach((button) => {
   button.addEventListener("click", () => {

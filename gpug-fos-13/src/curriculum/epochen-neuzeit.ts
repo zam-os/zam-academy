@@ -372,7 +372,7 @@ export const EPOCHEN_NEUZEIT: Lesson[] = [
           text: "Konstitution des Königreichs Bayern: Abschaffung der Leibeigenschaft, Rechtsgleichheit und einheitliche Verwaltung (1808).",
           target: 2,
           feedback:
-            "Die Konstitution von 1808 war die erste moderne Verfassung eines deutschen Staates, auch wenn eine Volksvertretung noch nicht tagte.",
+            "Die Konstitution von 1808 orientierte sich an der Verfassung des Königreichs Westphalen (1807) und war die erste moderne Verfassung Bayerns, auch wenn eine Volksvertretung noch nicht tagte.",
         },
         {
           text: "Verfassung des Königreichs Bayern errichtet eine Ständeversammlung mit zwei Kammern und Grundrechtskatalog (1818).",
@@ -461,7 +461,7 @@ export const EPOCHEN_NEUZEIT: Lesson[] = [
       ],
       entries: [
         {
-          text: "Der Wiener Kongress (1815) begründet fürstliche Herrschaft mit historischer Dynastie und unterdrückt liberale Presse durch die Karlsbader Beschlüsse.",
+          text: "Der Wiener Kongress (1815) begründet fürstliche Herrschaft mit historischer Dynastie; die Karlsbader Beschlüsse (1819) unterdrücken anschließend liberale Presse und Versammlungen.",
           target: 0,
           feedback:
             "Die Restauration stützte sich auf monarchische Legitimität und lehnte Volkssouveränität ab.",

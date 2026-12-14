@@ -24,7 +24,7 @@ the live HTML fetched on 14 December 2026.
   self-assessment criteria.
 - Three lessons include live-updated interactive inline SVG models:
   - **LB 1 (`visuelle-quellen-analysieren`)**: Truncated y-axis distortion lab (`0 %`–`45 %` baseline slider comparing fixed `48 %` vs. `52 %` bars).
-  - **LB 2.1 (`isonomie-und-erbe-griechenlands`)**: Political participation comparison bar (`Athen ca. 450 v. Chr.` vs. `Art. 38 GG`).
+  - **LB 2.1 (`isonomie-und-erbe-griechenlands`)**: Political participation comparison (`Athen ca. 450 v. Chr.` historical estimate bar vs. `Art. 38 GG` constitutional rule diagram).
   - **LB 3.1 (`nahost-friedensprozess-radikalisierung`)**: Oslo permanent-status compass (4 unresolved issues + radicalization/escalation corridor toggle).
 - Competences that require live classroom debates, fieldwork, or direct inspection
   of external original media and current statistics are marked `"status": "supported"`
