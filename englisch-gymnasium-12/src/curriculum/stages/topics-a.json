@@ -1,0 +1,828 @@
+[
+	{
+		"id": "e12-topic-ireland",
+		"stage": "topics",
+		"title": "Ireland: history, society and the Troubles",
+		"skill": "Einblicke in Geographie, Geschichte, Gesellschaft und Politik Irlands gewinnen, auch mit Blick auf die Troubles und den Brexit.",
+		"bindings": [
+			"5"
+		],
+		"tracks": [
+			"gA",
+			"eA"
+		],
+		"sourceIds": [
+			"lp-ga",
+			"lp-ea",
+			"ireland-ie",
+			"ni-assembly"
+		],
+		"paragraphs": [
+			"Irland ist ein Thema mit Schichten, und diese Schichten prägen die Deutung: Die Insel, ihre Lage im Atlantik, die Geschichte der Kolonisation, die Teilung, die Phase der Gewalt und der Brexit des Vereinigten Königreichs, der die Grenze in Nordirland wieder zur Frage macht, bestimmen bis heute, wie Menschen über Identität, Grenzen und Zukunft sprechen. Für deine Arbeit heißt das: Trenne zuerst, was ein Text sagt, von dem, was du über das Land weißt, und prüfe beides am Material.",
+			"Geografie ist dabei keine Dekoration. Küstenlage, Häfen, ländliche Räume und die Konzentration auf wenige Städte beschreiben, wie die Wirtschaft des Landes verteilt ist; die Grenze im Norden erklärt, warum zwei politische Traditionen auf einer Insel liegen. Ein guter Text über Irland benennt Ursachen und beschreibt sie, statt sie zu bewerten.",
+			"Arbeitsweise: Führe eine Liste mit drei Spalten — Herkunft, Bedeutung heute, offene Frage. Jede Zeile bekommt einen Beleg aus dem Text, und jede Beschreibung wird von deiner Bewertung getrennt. So bleibt sichtbar, dass zwei Menschen dieselbe Geschichte sehr unterschiedlich erzählen können, ohne dass einer von ihnen unrecht hätte."
+		],
+		"material": "Two voices in the school magazine, written during the exchange week.\n\nNiamh, from Cork: People think of us as one green island, but the map tells a different story. The north-east belongs to the same island and to a different political tradition. When I explain Ireland to students from Germany, I start with the sea, because the sea is what the economy is built on: ports, fishing and a few cities that pull people towards them. The rest of the country is rural, and the rural parts have been emptying for a generation. That is why leaving is not only a historic story for us, but a present choice for many students who finish school here.\n\nCillian, from Derry: Our history is taught in layers, and every layer is still political. The famine of the 1840s emptied the countryside and changed who owns what. The partition in 1920 drew a border through the island and through families. The Troubles ended with the Good Friday Agreement of 1998, and for us that agreement is not an old chapter but the reason we can talk to each other. Since Brexit, the border question has come back, and nobody in my family has an easy answer for it.\n\nWe both keep a list of the questions we could not answer in class. That list is the most honest part of the exchange.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "How do the two speakers treat the border in Northern Ireland?",
+			"answer": "As a result of historical layers that are still being debated, and as an open question after Brexit.",
+			"wrong": [
+				"As a fixed line that both of them refuse to discuss.",
+				"As a decision that the European Union took in the year 1998."
+			],
+			"explanation": "Der Text macht aus der Grenze eine Folge geschichtlicher Schichten und eine wieder offene Frage; die Antwort datiert die Grenze nicht auf die Europäische Union."
+		},
+		"takeaway": "Irland wird über Schichten gelesen: Du trennst Beschreibung von Deutung, arbeitest mit Belegen aus dem Text und lässt offen, was die beiden Stimmen offen lassen.",
+		"practice": [
+			{
+				"prompt": "Niamh says that the rural parts of Ireland have been ___ for a generation.",
+				"answers": [
+					"emptying"
+				],
+				"feedback": "Das Land wächst nicht, es verliert Bevölkerung; emptying beschreibt genau diesen langsamen Prozess und bleibt offen für die Gegenwart."
+			},
+			{
+				"prompt": "For Cillian, the Good Friday Agreement is not an old chapter but the reason we can ___ to each other.",
+				"answers": [
+					"talk"
+				],
+				"feedback": "Die Vereinbarung wird als Grundlage für Verhandlung beschrieben; talk to each other nennt genau diese Wirkung."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Read the magazine page and fill in a table with two columns, Niamh and Cillian, and three rows: what the speaker says about the present, what the speaker says about the past, and which question the speaker leaves open. Use at least two details from the text for each speaker and add one sentence of your own at the end.",
+				"model": "Niamh: present — the sea and the ports shape the economy, the rural areas are emptying, and leaving the country is a present choice for many students. Past — none that she names. Open question — none that she names. Cillian: present — the border question has returned since Brexit, and the agreement of 1998 is still the reason people can talk to each other; past — the famine of the 1840s, the partition of 1920 and the Troubles. Open question — he says nobody in his family has an easy answer. My own sentence: both speakers describe a country that is still being decided.",
+				"criteria": [
+					"Für beide Sprecher werden Gegenwart und Vergangenheit getrennt wiedergegeben.",
+					"Jede gefüllte Zelle stützt sich auf mindestens zwei Angaben aus dem Text; wo der Text nichts nennt, wird die Lücke benannt.",
+					"Die offene Frage wird bei beiden Stimmen benannt und nicht mit einer eigenen Lösung verwechselt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Your school magazine asks you to introduce Ireland to exchange partners from Germany. Write about one hundred and twenty words: describe the island as a space that carries several histories, name two turning points, and finish with one open question for your readers.",
+				"model": "Ireland is easier to understand when you read it as layers rather than as a single story. The sea is not only a coastline: ports, fishing and a few cities are what the economy is built on, while the rural areas have been emptying for a generation. Two turning points shaped the country we argue about today. The famine of the 1840s changed who owns the land, and the partition of 1920 drew a border through the island and through families. The agreement of 1998 made talking possible again, and after Brexit the border question is open once more. Two people can tell this history very differently and both be right. Which layer do you think a visitor should understand first?",
+				"criteria": [
+					"Der Text beschreibt Irland als geschichtliche Schichtfolge und nutzt dafür mindestens zwei konkrete Angaben.",
+					"Die beiden Wendepunkte werden benannt und mit ihrer Folge für die Gegenwart verbunden.",
+					"Die Schlussfrage bleibt offen und fordert die Lesenden zu einer eigenen Antwort auf."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "timeline",
+				"caption": "Welche Schicht prägt Irland heute?",
+				"language": "en",
+				"pieces": [
+					{
+						"id": "partition",
+						"label": "Partition and border",
+						"note": "Die Teilung von 1920 zog eine Grenze durch die Insel und durch viele Familien; ihre Folgen wirken bis heute."
+					},
+					{
+						"id": "agreement",
+						"label": "The agreement",
+						"note": "Die Vereinbarung von 1998 beendete die Phase der Gewalt und machte Verhandlung möglich; sie ist für Cillian eine Grundlage."
+					},
+					{
+						"id": "rural",
+						"label": "Land and leaving",
+						"note": "Ländliche Räume verlieren Bevölkerung; das macht Fortgehen zu einer gegenwärtigen Entscheidung und nicht nur zu einer Geschichte."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "agreement",
+					"label": "Why does Cillian call the agreement of 1998 the reason he and his friends can talk?",
+					"explanation": "Er nennt sie die Grundlage des Redens; Verhandlung wird für ihn erst durch diese Vereinbarung möglich."
+				},
+				{
+					"answer": "rural",
+					"label": "What does Niamh say makes leaving a present choice rather than a historic story?",
+					"explanation": "Die leerlaufenden ländlichen Räume und die wenigen Zentren, die Menschen anziehen, machen den Fortgang zur Gegenwartsentscheidung."
+				},
+				{
+					"answer": "partition",
+					"label": "Which historical layer does Cillian name before the period of violence?",
+					"explanation": "Er nennt die Teilung von 1920, weil sie Grenzen durch die Insel und durch Familien zog."
+				}
+			]
+		}
+	},
+	{
+		"id": "e12-topic-nigeria",
+		"stage": "topics",
+		"title": "Nigeria: an anglophone African country",
+		"skill": "Ein anglophones afrikanisches Land in Geographie, Gesellschaft und Politik untersuchen und zukünftige Perspektiven abwägen.",
+		"bindings": [
+			"5"
+		],
+		"tracks": [
+			"gA",
+			"eA"
+		],
+		"sourceIds": [
+			"lp-ga",
+			"lp-ea",
+			"nbs-nigeria",
+			"ted-adichie"
+		],
+		"paragraphs": [
+			"Nigeria ist ein großer, junger und vielsprachiger Staat in Westafrika, in dem Englisch die Sprache von Schule, Verwaltung und höherer Bildung ist. Geografie, Gesellschaft und Politik greifen ineinander: Küsten, Flüsse und der Übergang zwischen Nord und Süd prägen Lebenswege, die Gliederung in Bundesstaaten prägt die politische Praxis, und die Frage nach Energie, Bildung und digitalen Netzen bestimmt die Zukunftsdebatten.",
+			"Wer über ein Land schreibt, entscheidet mit, wen es sichtbar macht. Deshalb ist die Stimme im Text entscheidend: Drei kurze Beiträge aus einer Magazinsendung zeigen Geografie, Sprache und Politik, aber sie sind keine ganze Darstellung. Genau das ist der Punkt — ein Land lässt sich nicht aus einer einzigen Erzählung ableiten.",
+			"Deine Aufgabe ist, abzuwägen: Welche Perspektive stützt das Material, welche bleibt außen vor, und welche Frage lässt die Redaktion offen? Für die Vertiefung eignet sich ein Vortrag über die Gefahr der einfachen Geschichte: Du schaust ihn selbst, statt ihn hier nachzuerzählen, und prüfst anschließend deine eigene Darstellung am Text."
+		],
+		"material": "The international week magazine of Bellhaven International School, written by exchange students from Nigeria.\n\nTolu, student in Ibadan: English is the language of the classroom and of government, and that is why we all write our school work in it. At home my family speaks another language, and the two meet in my head every morning. When visitors ask what Nigeria is, they usually want one answer, and I give them one: a country of many languages and many cities that grow faster than the roads around them. A single sentence cannot carry that, so I give them two.\n\nAmina, teacher in Bauchi: When I plan a lesson, I think about the north first, because the north is drier and the farming year follows the rain, and then about the coast, where the ports and the oil leave the country. Students often believe that a country is one story. It is not: it is many regions with different resources, and the politics has to hold them together.\n\nKelechi, student reporter: The federal structure gives every state its own rules, and the debates in the capital are about money, roads and how much room young people get. Our teacher showed us a talk by Chimamanda Ngozi Adichie about the danger of a single story. We did not copy her words. We watched the talk, because three voices in a magazine are still only three voices, and we wanted to know how many more there are.\n\nEditorial note: The figures for our country are on the website of the national statistics office. We did not print them here, because a number says how much and never says for whom.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"speaking": true,
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Why does the editorial note say that a number says how much and never says for whom?",
+			"answer": "Because a statistic alone cannot show who it counts, who it leaves out and who benefits.",
+			"wrong": [
+				"Because the figures on the statistics website are out of date.",
+				"Because the magazine wants a longer article about the economy."
+			],
+			"explanation": "Die Redaktion trennt Zahl und Bedeutung: Eine Größe zeigt eine Menge, aber nicht, wen sie einschließt oder ausschließt; das müssen Lernende selbst recherchieren."
+		},
+		"takeaway": "Ein Land beschreibst du über mehrere Stimmen: Du prüfst, wer im Text vorkommt, trennst Beschreibung von Bewertung und wägest Zukunftsperspektiven offen ab.",
+		"practice": [
+			{
+				"prompt": "At home Tolu speaks a different ___ than he uses at school.",
+				"answers": [
+					"language"
+				],
+				"feedback": "Im Beitrag geht es um die Sprache des Unterrichts und die Sprache zu Hause; das Wort, das beide unterscheidet, ist language."
+			},
+			{
+				"prompt": "The magazine asks its readers to be careful with a single ___.",
+				"answers": [
+					"story"
+				],
+				"feedback": "Die Redaktion nimmt den Titel des Vortrags auf und übersetzt ihn in eine Leseanweisung: eine Geschichte allein genügt nicht."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Read the magazine page and complete a grid with the three contributors Tolu, Amina and Kelechi. For each contributor write one line about geography, one about society and one about politics, and add the question the contributor leaves open. Use the text.",
+				"model": "Tolu: geography — a country of many cities that grow faster than the roads around them; society — English at school, another language at home; politics — none that he names; open question — how many voices does a country have. Amina: geography — the north is drier, the coast has the ports; society — many regions with different resources; politics — the federation has to hold the regions together; open question — none, she leaves it to the reader. Kelechi: geography — money, roads and room for young people; society — the states have their own rules; politics — the debates in the capital; open question — how much room young people get. My own line: every contributor answers a different part of the question, and no single one covers the country.",
+				"criteria": [
+					"Für jede der drei Stimmen wird eine Angabe aus dem Text einer Kategorie zugeordnet.",
+					"Fehlende Angaben werden als Lücke benannt und nicht durch eigene Vermutungen gefüllt.",
+					"Die offene Frage der Redaktion wird mit einem Textbeleg verknüpft."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Prepare a spoken contribution of about one hundred and twenty words for the magazine podcast. Introduce your own country to Nigerian listeners, name two features of its society or geography, and close with one question you would ask them. Speak from short notes and do not read your notes out.",
+				"model": "Hello, and thank you for the microphone. I want to begin with two features of my own country, and both of them are about the weather. First, the coast: my nearest town is small, but the harbour decides when the fishing boats come back, and the whole school timetable follows the tide. Second, the region inland, where my grandmother keeps a small farm and where the year is measured by rain. Those are the two things I would show a visitor first. I also noticed something in your magazine: you asked how many voices a country has, and I want to ask you the same question in the other direction. How many voices does a country need before it stops being described from outside? Our editor will bring your answers into the next issue.",
+				"criteria": [
+					"Die mündliche Beitragsleistung nennt zwei konkrete Merkmale des eigenen Landes und ordnet sie ein.",
+					"Die Schlussfrage knüpft an die offene Frage der Magazintexte an und ist für das Publikum beantwortbar.",
+					"Die Sprechweise stützt sich auf Stichpunkte und bleibt frei formuliert."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Stimme, Beleg oder offene Perspektive?",
+				"language": "en",
+				"pieces": [
+					{
+						"id": "voices",
+						"label": "Three voices",
+						"note": "Drei Beiträge zeigen drei Blickwinkel; eine einzelne Stimme wäre eine unvollständige Darstellung."
+					},
+					{
+						"id": "beleg",
+						"label": "What the text shows",
+						"note": "Geografie, Sprache und Politik lassen sich am Text belegen, nicht am Etikett des Landes."
+					},
+					{
+						"id": "zukunft",
+						"label": "Open perspectives",
+						"note": "Zukunftsfragen werden als offene Abwägung behandelt, nicht als fertige Prognose."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "zukunft",
+					"label": "What does the editorial note do with the figures of the statistics office?",
+					"explanation": "Die Redaktion schickt die Lernenden zur Recherche und hält fest, dass eine Zahl allein keine Bedeutung über den Kreis hinaus trägt."
+				},
+				{
+					"answer": "voices",
+					"label": "Why do the three contributors each answer a different part of the question?",
+					"explanation": "Sie decken Geografie, Gesellschaft und Politik ab, und gerade deshalb bleibt das Land unvollständig beschrieben."
+				},
+				{
+					"answer": "beleg",
+					"label": "Which sentence in Tolu’s text shows that English is not simply his mother tongue?",
+					"explanation": "Er trennt die Sprache des Unterrichts von der Sprache zu Hause; beide begegnen sich in seinem Kopf."
+				}
+			]
+		}
+	},
+	{
+		"id": "e12-topic-cultural-life",
+		"stage": "topics",
+		"title": "Cultural life in the UK and the USA",
+		"skill": "Einblicke in das kulturelle Leben im UK und in den USA gewinnen: Theater, Film, Musik, Kunst, Architektur und popular culture.",
+		"bindings": [
+			"5"
+		],
+		"tracks": [
+			"gA",
+			"eA"
+		],
+		"sourceIds": [
+			"lp-ga",
+			"lp-ea",
+			"bfi",
+			"tate"
+		],
+		"paragraphs": [
+			"Kulturelles Leben lässt sich nicht über eine Liste von Namen erfassen. Analysiere es über drei Ebenen: Institutionen wie Theater, Kinos, Galerien, Museen und Festivals, Vertreter wie Unternehmen, Mäzene und künstlerische Strömungen sowie die wirtschaftliche Rahmung durch Sponsoring, Förderung und Preise. Erst diese drei Ebenen zusammen zeigen, wer Kultur sieht und wer sie bezahlt.",
+			"Der UK und die USA gelten als Kenntnis-Länder, doch die Auswahl dessen, was als kulturell gilt, ist eine Entscheidung: eine Auszeichnung, ein Festival, ein Werbevertrag. Für die vertiefende Betrachtung kommt eine vierte Frage hinzu, nämlich wie Gesellschaft, Kultur und Wirtschaft einander prägen. Sponsoring verbindet Publikum, Marke und Inhalt, und diese Verbindung lässt sich an einem konkreten Beispiel zeigen.",
+			"Arbeitsweise: Lege für jede Institution eine Zeile an mit Angebot, Träger, Finanzierung und Publikum. Trenne dabei die Beobachtung — wer trägt das Festival, wer kauft Eintrittskarten — von der Bewertung, was das für das Angebot bedeutet. Genau an dieser Trennung entscheidest du, ob ein Text Kultur beschreibt oder Kultur vermarktet."
+		],
+		"material": "A guide to cultural life for exchange partners, written by two students of Bellhaven International School.\n\nAda, London: If you want to see how culture is paid for, look at the box office. In London a big musical in the West End runs for years, and many of those productions move from a subsidised regional theatre to a commercial stage. The National Theatre shows tickets at a lower price on the day of the performance, and the reason for that is written into the rules of the theatre, not into the marketing. The same city has free galleries, and the reason for that is also written down somewhere.\n\nBen, Chicago: In the United States the film industry is organised differently. A film premieres in a festival, wins or loses a prize, and then finds its audience on a streaming platform months later. Museums here mix public money and private donors, and the name of a donor is often on the wall of the entrance hall. The first time I saw that name, I asked a guide, and she said: people give money because they want to be near the art, and the art is glad of the money. That is the whole relationship in one sentence. Both countries have a strong tradition of giving money to culture, and both have a lively argument about what that money buys: access, or prestige.\n\nBoth of us agree on one thing: the list of what is famous tells you very little about who is allowed to see it. Look for the ticket price, the funding and the audience, and the famous names start to look different.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What do Ada and Ben both use to judge a cultural institution?",
+			"answer": "The ticket price, the funding and the audience it reaches.",
+			"wrong": [
+				"The list of famous names that appear in the press.",
+				"The number of awards the institution has won."
+			],
+			"explanation": "Beide nennen am Ende dieselben drei Größen; der Hinweis auf die bekannten Namen zeigt, dass Bekanntheit nichts über Zugang und Träger aussagt."
+		},
+		"takeaway": "Kulturelles Leben prüfst du über Institutionen, Vertreter und Geld: Du nennst Träger, Finanzierung und Publikum und trennst Beschreibung von Bewertung.",
+		"practice": [
+			{
+				"prompt": "A museum is not only a place where old objects are kept; it is also an ___ that decides what is shown and what is explained.",
+				"answers": [
+					"institution"
+				],
+				"feedback": "Der Begriff Institution macht die Entscheidungsrolle sichtbar: Sie bestimmt Auswahl, Erklärung und Zugang."
+			},
+			{
+				"prompt": "Ben writes that donors want to be ___ the art.",
+				"answers": [
+					"near"
+				],
+				"feedback": "Er formuliert es als Nähe: Geld gibt Zugang zur Kunst, und die Kunst nimmt das Geld an."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Work through the guide and complete a table with six rows. For every institution or representative from the text write what it offers, who carries it, who pays for it and who reaches it. Use only the text and mark the two entries where the text leaves a question open.",
+				"model": "The West End musical: offers a long-running show; carried by a commercial producer; paid for by ticket sales; reached by people who can pay the price. The regional theatre: offers the same production before it moves; carried by a public institution; paid for with public money; reached by a wider audience, because the production is subsidised. The National Theatre: offers tickets at a lower price on the day of the performance; carried by the theatre itself, because the reason for the price is written into its rules and not into the marketing; paid for by the people who buy a ticket; reached by the people who get a ticket on the day of the performance. The museum: offers a collection and a wall with donor names; carried by the museums, which mix public money and private donors; paid for with public money and private donations; reached by visitors. The streaming platform: offers films months after the premiere; carried by the platform that finds the audience; paid for by subscriptions; reached by people with a connection and a device. The festival and the prize: offers a first showing and a prize; carried by the festival itself; paid for — open question: the text does not say who pays for the festival; reached by the filmmaker who wins the prize — open question: the text does not say who chooses the films.",
+				"criteria": [
+					"Für jede Einrichtung sind Angebot, Träger, Finanzierung und Publikum getrennt erfasst.",
+					"Die Angaben stammen aus dem Text und tragen keine eigene Bewertung.",
+					"Die beiden offenen Fragen sind markiert und auf eine konkrete Stelle im Text bezogen."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Your exchange partner asks you why a city should spend public money on culture. Write about one hundred and twenty words: name one institution from the guide, describe its offer, and argue for or against public support, using one example from the text and one example of your own choice.",
+				"model": "I would support public money for one institution in the guide: the regional theatre. It offers the same production that later moves to a commercial stage, and it reaches people who would never buy a ticket at the higher price. Ben describes the name of a donor on a museum wall, and the guide asks who is allowed to see what is famous. That is the argument: money decides the audience. I would add the example of the free gallery in my own city, which admits school groups on weekdays and asks visitors to give money at the exit. If public money were withdrawn, the offer would not become better; it would simply be reserved for those who can pay.",
+				"criteria": [
+					"Eine konkrete Institution aus dem Text wird benannt und mit ihrem Angebot beschrieben.",
+					"Das Beispiel aus dem Text und das eigene Beispiel werden getrennt und im selben Argument genutzt.",
+					"Die Haltung ist klar formuliert und mit einem überprüfbaren Kriterium begründet."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Wer prägt das kulturelle Leben?",
+				"language": "en",
+				"pieces": [
+					{
+						"id": "institutionen",
+						"label": "Institutions",
+						"note": "Bühnen, Kinos, Galerien und Festivals entscheiden, welcher Teil der Kultur sichtbar wird."
+					},
+					{
+						"id": "vertreter",
+						"label": "Representatives",
+						"note": "Unternehmen, Mäzene und Strömungen prägen, was als kulturell gilt und was nicht."
+					},
+					{
+						"id": "geld",
+						"label": "Culture and money",
+						"note": "Sponsoring, Förderung und Preise verbinden kulturelle Entscheidungen mit wirtschaftlichen Interessen."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "geld",
+					"label": "What does Ben notice about the name of a donor on a wall?",
+					"explanation": "Ben beschreibt den Mäzen an der Wand, Ada nennt dasselbe Muster mit dem Preis: Geld entscheidet über Zugang."
+				},
+				{
+					"answer": "vertreter",
+					"label": "Which group does the guide show as powerful enough to change what counts as culture?",
+					"explanation": "Mäzene, Sponsoren und Unternehmen entscheiden über Anerkennung, Auswahl und Sichtbarkeit."
+				},
+				{
+					"answer": "institutionen",
+					"label": "Why does Ada say the reasons for the lower ticket price are written down?",
+					"explanation": "Sie trennt die öffentliche Regel vom Marketing; die Mittelherkunft ist fest geregelt und nicht verhandelbar."
+				}
+			]
+		}
+	},
+	{
+		"id": "e12-topic-science-environment",
+		"stage": "topics",
+		"title": "Science, technology and the environment",
+		"skill": "Wissenschaft, Technologie und Umwelt an Beispielen untersuchen und dabei ethische Aspekte berücksichtigen.",
+		"bindings": [
+			"5"
+		],
+		"tracks": [
+			"gA",
+			"eA"
+		],
+		"sourceIds": [
+			"lp-ga",
+			"lp-ea",
+			"un-sdgs",
+			"energy-science"
+		],
+		"paragraphs": [
+			"Wissenschaft und Technologie lassen sich in der Schule an Beispielen prüfen: an der Energiepolitik, an der Mobilität, an der Forschung und am Umgang mit Wasser und Abfall. Entscheidend ist, dass du die Wirkung einer technischen Option nicht aus dem Namen der Technologie ableitest, sondern an ihren Folgen misst: an den Kosten, den Nebenwirkungen, den Alternativen und an der Frage, wer entscheidet.",
+			"Ethik kommt in dieser Lektion nicht als Zusatz vor. Sie fragt, wer die Kosten einer Entscheidung trägt, wer von ihr profitiert und wer mitreden darf. Diese drei Fragen kannst du an jedem Beispiel anwenden und mit einem Text belegen, ohne moralische Etiketten zu vergeben.",
+			"Arbeitsweise für deine Analyse: Trenne Behauptung, Beleg und Bewertung. Eine Behauptung wie Technik ist neutral braucht einen Beleg, ein Beleg braucht eine Quelle; erst auf dieser Grundlage darfst du eine Bewertung formulieren, und diese trennst du von der Urteilskraft der handelnden Person."
+		],
+		"material": "The science corner of the school magazine, edited by two students.\n\nKemi: Our school wanted to put solar panels on the field behind the gym, because the roof is not strong enough and the field stands empty in the evening. That sounds like an easy answer, and for two years it was. Then the neighbours asked three questions: who owns the field, what happens to the sheep, and what do we do when the panels are old and the company has gone? Nobody had an answer for the third question, and that is the interesting part.\n\nBayo: I like the panels, but I want the numbers. The claim that the school will save money is easy to make and hard to check, because the price of electricity changes and the price of the panels changes faster. The same is true for the claim that the panels are good for the climate. Both claims can be true and still be useless for a decision, unless somebody writes down where the numbers come from.\n\nMs Okafor, physics teacher: Then look at the three questions again, and notice that none of them is a physics question. Who owns the field is a question of law, what happens to the sheep is a question of land use, and what happens when the company is gone is a question of responsibility. A technical solution can answer the energy question behind the first one and none of the others. That is why I teach the physics with the question attached: the answer without the question is only half of the subject.\n\nEditorial note: We did not print the figures for our town. The energy office and the development goals of the United Nations are the places to look them up, and we would rather discuss a number that has a source than a number that has a round figure.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Why does Ms Okafor say that a technical answer is only half of the subject?",
+			"answer": "Because the other questions belong to law, land use and responsibility, and not to physics.",
+			"wrong": [
+				"Because the numbers for the project are not yet available.",
+				"Because the neighbours and the company should decide alone."
+			],
+			"explanation": "Die Lehrerin trennt Fachwissen von den übrigen Fragen: Recht, Landnutzung und Verantwortung lassen sich nicht durch eine technische Lösung klären."
+		},
+		"takeaway": "Technik bewertest du in zwei Schritten: erst Daten und Alternativen prüfen, dann ethisch abwägen, wer die Kosten trägt und wer mitentscheidet.",
+		"practice": [
+			{
+				"prompt": "The school wants to install solar panels, but the village still ___ the costs of the project.",
+				"answers": [
+					"carries"
+				],
+				"feedback": "Die Belastung bleibt bei denen, die auf dem Feld leben; das Verb zeigt, dass sie nicht verschwindet."
+			},
+			{
+				"prompt": "A fair judgement needs data, a comparison and the ___ to the proposal.",
+				"answers": [
+					"alternatives"
+				],
+				"feedback": "Erst der Vergleich mit anderen Möglichkeiten macht eine Zahl aussagekräftig; die Alternative gehört in die Prüfung."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Read the science corner and fill in a table with the columns Claim, Evidence, Ethical question. Take four statements from the text, and write in each row what is claimed, what would be needed to check it, and which ethical question it raises.",
+				"model": "Claim: solar panels on the field save the school money. Evidence: the price of the panels and the price of the electricity over the same period, with a source. Ethical question: who carries the costs when the panels are old and the company has gone. Claim: the panels are good for the climate. Evidence: the emissions of the energy they replace, not the amount of energy they produce. Ethical question: what happens to the sheep and to the land use. Claim: the neighbours have three questions. Evidence: the answers to the three questions in the text. Ethical question: who may ask them and who must answer. Claim: the figures should not be printed without a source. Evidence: the editorial note sends the reader to the energy office and to the development goals of the United Nations, and it would rather discuss a number that has a source than a number that has a round figure. Ethical question: what a figure without a source does to a discussion.",
+				"criteria": [
+					"Jede übernommene Aussage wird von ihrer Beleglage und der ethischen Frage getrennt erfasst.",
+					"Die Belege benennen die Art der Quelle, statt Zahlen zu erfinden.",
+					"Die ethische Frage bezieht sich auf Kosten, Profite oder Beteiligung und bleibt am Beispiel."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "A reader has written to the magazine against the solar project. Write about one hundred and twenty words: state the reader’s concern in your own words, give the strongest argument for and the strongest argument against the project, and finish with a recommendation and one condition you would set.",
+				"model": "The reader objects to the solar panels on the field, and behind the objection there is a question about who pays and who decides. The strongest case for the project is the one Kemi gives: the roof cannot carry the panels and the field stands empty in the evening. The strongest case against comes from Bayo: the claim that the school saves money cannot be checked without knowing where the numbers come from, and the same applies to the climate claim. My recommendation is to build the project, but with one condition: the school publishes where the figures come from and what happens when the panels are old. Then the neighbours can check the answer instead of trusting it.",
+				"criteria": [
+					"Die Sorge der Person wird sinngemäß wiedergegeben und nicht abgeschwächt.",
+					"Für und gegen wird jeweils das stärkste Argument aus dem Text unterschieden.",
+					"Die Empfehlung nennt eine überprüfbare Bedingung statt eines allgemeinen Urteils."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Beleg, Wirkung oder ethische Frage?",
+				"language": "en",
+				"pieces": [
+					{
+						"id": "daten",
+						"label": "Claims and data",
+						"note": "Behauptungen brauchen Belege; Quellenangaben machen eine Zahl erst prüfbar."
+					},
+					{
+						"id": "wirkung",
+						"label": "Effects and alternatives",
+						"note": "Nutzen, Nebenwirkungen und Alternativen gehören in dieselbe Prüfung, nicht nur die eine Option."
+					},
+					{
+						"id": "ethik",
+						"label": "The ethical question",
+						"note": "Ethik fragt, wer die Kosten trägt, wer profitiert und wer mitentscheiden darf."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "daten",
+					"label": "What does Bayo say a number needs before it can be used in a decision?",
+					"explanation": "Er verlangt eine Herkunft und einen Vergleich: Erst dann lässt sich die Zahl für eine Entscheidung nutzen."
+				},
+				{
+					"answer": "wirkung",
+					"label": "Which effects and open questions does the school have to consider before it builds on the field?",
+					"explanation": "Neben den Panels bleiben die Folgen für Landnutzung und Verantwortung offen; die Prüfung umfasst Wirkung und offene Fragen."
+				},
+				{
+					"answer": "ethik",
+					"label": "Why are none of the three questions a physics question?",
+					"explanation": "Recht, Landnutzung und Verantwortung liegen außerhalb der Physik; die technische Lösung bleibt damit unvollständig."
+				}
+			]
+		}
+	},
+	{
+		"id": "e12-topic-ethnic-groups",
+		"stage": "topics",
+		"title": "Immigration and ethnic groups",
+		"skill": "Das Zusammenleben ethnischer Gruppen im UK und in Nordamerika untersuchen: Einwanderung, historische Hintergründe und multikulturelle Gesellschaft.",
+		"bindings": [
+			"5"
+		],
+		"tracks": [
+			"gA",
+			"eA"
+		],
+		"sourceIds": [
+			"lp-ga",
+			"lp-ea",
+			"bbc-empire",
+			"commonwealth",
+			"census",
+			"rcaanc"
+		],
+		"paragraphs": [
+			"Einwanderung ist in den USA, im UK und in Kanada eine Geschichte mit Ursachen: Das British Empire und der Commonwealth schufen Wege und Bindungen; der American Dream beschreibt ein Versprechen, das viele Menschen angezogen hat. Wer heute über Einwanderung spricht, muss deshalb zwischen historischem Anlass, gegenwärtiger Debatte und der Erfahrung einzelner Familien unterscheiden.",
+			"Für das multikulturelle Leben im UK und in Nordamerika hilft ein zweiter Blick: Die schwarze Bevölkerung in Großbritannien, die hispanische Bevölkerung in den USA und das kanadische Mosaik sind keine Beispiele für dieselbe Erfahrung. In Kanada meint das Mosaik ausdrücklich, dass die Teile sichtbar bleiben; für Großbritannien nennt Sam im Material den Begriff community und erklärt ihn als eine Gemeinschaft, die von dir verlangt, dich einzufügen. Solche Begriffe verdienen eine Erklärung, nicht eine Vermutung.",
+			"Arbeitsweise: Sammle die Stimmen und trenne sie nach ihrem Anlass. Eine Stimme, die aus eigener Erfahrung berichtet, trägt mehr als eine Zahl aus einem Bericht. Für Zahlen, Anteile und die aktuelle Lage verweist die Lektion auf offizielle Quellen, die Lernende selbst recherchieren; deine Aufgabe ist es, die Quellen zu benennen, die Stimmen zu vergleichen und die Erklärung für Begriffe wie Mosaik zu liefern."
+		],
+		"material": "The street interview in the school magazine. Three neighbours, one street.\n\nChisom, nurse: I came here from Nigeria to study nursing, and I stayed. My husband’s family is from Manchester, and his grandmother came from Jamaica to work in the mill when there was work in the mill. We talk about the Empire at my mother’s table, because that is where the routes come from. But nobody at that table romanticises it. The routes existed, and they were built by people who were not asked.\n\nTom, student: My grandfather came to work in the nineteen-fifties, and my family says the same thing as Chisom’s: the country needed hands, so it opened the door, and then the door became a wall of faces you cannot read. My friends ask me where I am from, and I say from here, and then they ask again, because that answer does not satisfy them.\n\nLeila, student: My parents came from Mexico because somebody promised them work and a better life, and the promise was really a slogan. When they arrived, the slogan was still on the wall of the office, and the rent was already due. My Spanish is the language of my home and English is the language of my school, and I translate between the two every day without thinking about it.\n\nSam, who moved from Leeds to Toronto: In Canada they call it a mosaic, and in Britain they call it a community. Both words sound friendly, but they ask different things. A mosaic asks you to notice the pieces. A community asks you to fit in. My grandmother says you can move to a place without leaving a piece behind.\n\nEditorial note: How many of our neighbours came from somewhere else is a question for the census, and the Commonwealth keeps the record of the countries that were connected. We did not print the numbers here, because a number describes a group from outside, and the people on this street have to describe themselves.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "How does Sam describe the difference between the British and the Canadian words?",
+			"answer": "A mosaic asks you to notice the pieces, while a community asks you to fit in.",
+			"wrong": [
+				"The British word describes the same idea in a more formal way.",
+				"The Canadian word means that newcomers are expected to leave their old language behind."
+			],
+			"explanation": "Sam legt den Unterschied über die Erwartung offen: Sichtbarkeit der Teile im einen Fall, Anpassung im anderen."
+		},
+		"takeaway": "Migrationsgeschichte erklärst du über Ursachen und Stimmen: Du trennst historischen Anlass, gegenwärtige Debatte und die Erfahrung der Betroffenen.",
+		"practice": [
+			{
+				"prompt": "Leila says that her parents came because somebody promised them work, and the promise was really a ___.",
+				"answers": [
+					"slogan"
+				],
+				"feedback": "Sie beschreibt die Zusage als Formel ohne Gehalt; das Wort markiert den Unterschied zwischen Anspruch und Wirklichkeit."
+			},
+			{
+				"prompt": "Sam says that in Canada people call it a mosaic and in Britain they call it a ___.",
+				"answers": [
+					"community"
+				],
+				"feedback": "Er stellt beide Begriffe gegenüber und erklärt, welche Erwartung jeweils gefordert ist: Sichtbarkeit der Teile oder Anpassung."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Read the interviews and fill in a table with the columns Person, Historical reason, Life today, Open question. Use all four speakers, and add one row for the editorial note with its task for you.",
+				"model": "Chisom: historical reason — the routes of the Empire and the Commonwealth; life today — a nurse in the hospital, a family with two histories; open question — who built those routes. Tom: historical reason — his grandfather came to work in the nineteen-fifties; life today — he is asked where he is from and answers from here; open question — why the second question. Leila: historical reason — a promise of work and a better life; life today — two languages in one day, and rent that is already due; open question — whether the promise was ever more than a slogan. Sam: historical reason — he moved from Leeds to Toronto; life today — he compares two words for the same society; open question — whether you can move without leaving a piece behind. Editorial note: our task is to describe this street from inside and to name the sources for the numbers.",
+				"criteria": [
+					"Alle vier Stimmen sind erfasst und nach den drei Spalten getrennt wiedergegeben.",
+					"Historischer Anlass und heutige Erfahrung werden nicht vermischt.",
+					"Die Aufgabe der Redaktion wird mit den genannten Quellen für die Zahlen verbunden."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "A reader writes to the magazine and asks why newcomers should join and fit in. Write about one hundred and twenty words: answer the reader in your own words, give one historical reason, one example of daily life and one condition that makes living together possible.",
+				"model": "The question behind the reader’s letter is whether newcomers have to give up what they brought with them. Chisom’s table shows one answer: the routes of the Empire and the Commonwealth were built by people who were not asked, so belonging cannot mean forgetting the beginning. Leila gives the daily life: two languages in one house, one of them the language of the school. That is not a problem to be solved but a capacity, and it works in both directions. Sam’s two words show the condition: a community that asks newcomers to fit in has to accept that not everyone wants to disappear. I would put one condition first: people who live here must be able to describe themselves in their own language. Everything else can be discussed.",
+				"criteria": [
+					"Die Haltung wird in einem eigenen Argument mit Blick auf den Leser formuliert.",
+					"Historischer Anlass, Beispiel aus dem Alltag und Bedingung sind getrennt und mit Textbelegen verbunden.",
+					"Die Bedingung ist überprüfbar formuliert und nicht allgemein gehalten."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Ursache, Stimme oder offene Debatte?",
+				"language": "en",
+				"pieces": [
+					{
+						"id": "ursache",
+						"label": "Reasons for moving",
+						"note": "Empire, Commonwealth und American Dream werden als Anlässe benannt, nicht als Schicksal."
+					},
+					{
+						"id": "stimmen",
+						"label": "Voices of the people",
+						"note": "Betroffene schildern Alltag und Erwartung; ihre Stimmen tragen die Darstellung."
+					},
+					{
+						"id": "debatte",
+						"label": "The open debate",
+						"note": "Heute wird Einwanderung diskutiert: Zahlen brauchen eine Quelle, Deutungen eine Erklärung."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "ursache",
+					"label": "Which historical reason does Chisom name at her mother’s table?",
+					"explanation": "Sie nennt die Wege des Empire und des Commonwealth; die Anlässe liegen in der Geschichte der Verbindung."
+				},
+				{
+					"answer": "debatte",
+					"label": "Why does the editorial note send the numbers to the census?",
+					"explanation": "Weil eine Zahl eine Gruppe von außen beschreibt; die Menschen selbst müssen sich anders beschreiben können."
+				},
+				{
+					"answer": "stimmen",
+					"label": "What do Tom’s friends want when they ask again where he is from?",
+					"explanation": "Sie erwarten eine Herkunftsangabe; seine Antwort aus dieser Straße genügt ihnen nicht, weil Herkunft als Identität gelesen wird."
+				}
+			]
+		}
+	},
+	{
+		"id": "e12-topic-politics",
+		"stage": "topics",
+		"title": "Political systems in the UK and the USA",
+		"skill": "Politische Systeme im UK und in den USA vergleichen und ihre historischen Grundlagen einordnen.",
+		"bindings": [
+			"5"
+		],
+		"tracks": [
+			"gA",
+			"eA"
+		],
+		"sourceIds": [
+			"lp-ga",
+			"lp-ea",
+			"gov-uk",
+			"usa-gov",
+			"archives-declaration"
+		],
+		"paragraphs": [
+			"Politische Systeme vergleichst du nicht über Etiketten, sondern über Funktionen: Wer macht die Gesetze, wer prüft sie, wer wählt, und wie wird eine Regierung gebildet. Der UK ist eine konstitutionelle Monarchie mit Parlamentarismus, die USA sind eine präsidiale Republik mit Gewaltenteilung. Beide Systeme beruhen auf historischen Grundlagen, und diese Grundlagen erklären, warum heutige Verfahren so und nicht anders aussehen.",
+			"Zu diesen Grundlagen gehören im UK die Magna Carta und die Bill of Rights, in den USA die Unabhängigkeitserklärung und die Verfassung. Die Dokumente sind nicht der Text, den du im Unterricht liest, sondern ein Hinweis auf Prinzipien: Grenzen der Herrschermacht, Beteiligung der Bürger, Rechte, die eine Regierung nicht antasten darf. Die genaue Fassung liegt bei den offiziellen Quellen.",
+			"Arbeitsweise für den Vergleich: Lege eine Tabelle mit den Zeilen Legitimationsquelle, Rechtsgrundlage, Kontrollmechanismus und Wahlbezug zur Regierung an und fülle sie für beide Länder. Trenne dabei die Tatsache — die Wählerinnen und Wähler wählen das Unterhaus, und die Regierung bleibt im Amt, solange sie dort eine Mehrheit halten kann — von der Bewertung, welches System demokratischer sei: Die erste Frage lässt sich belegen, die zweite nur mit Kriterien beantworten."
+		],
+		"material": "Assembly debate at Bellhaven International School. Moderator: Today we compare two political systems. Let us start with the United Kingdom. Priya: The United Kingdom has no single written constitution. The rules are spread across laws, court decisions and conventions, not collected in one document. Parliament makes the laws, and a government has to be able to win a vote in Parliament to stay in office. Daniel: And the United States has a written constitution that anyone can read. The president, Congress and the courts check one another, so no branch can decide everything alone. Priya: Both systems give people a vote, but the link between a vote and a government is different. In Britain that link is strong, because the government survives only if Parliament supports it. In America the president is elected separately from Congress. Moderator: And where do the old documents fit into all of this?",
+		"materialLabel": "Originaler Übungstext als Hörskript, für das Paket verfasst",
+		"materialLanguage": "en",
+		"listening": true,
+		"accent": "en-GB",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "According to the debate, what is the main difference in the link between a vote and the government?",
+			"answer": "In Britain the government survives only if Parliament supports it, while in America the president is elected separately from Congress.",
+			"wrong": [
+				"In the United Kingdom the president is elected directly by the people, in the United States the government is chosen by Parliament.",
+				"Both systems separate the vote from the government in exactly the same way."
+			],
+			"explanation": "Der Wortwechsel zwischen Briten und Amerikanern betont den unterschiedlichen Zusammenhang zwischen Wahl und Regierung; der erste Satz dreht die Zuständigkeiten gerade um."
+		},
+		"takeaway": "Politische Systeme vergleichst du über Funktionen: Du prüfst, wer wählt, wer kontrolliert und wie eine Regierung entsteht, und trennst den Befund von deinem Urteil.",
+		"practice": [
+			{
+				"prompt": "In the United Kingdom, a government has to be able to win a ___ in Parliament to stay in office.",
+				"answers": [
+					"vote"
+				],
+				"feedback": "Die erste Sprecherin nennt die Mehrheitsregel; die Formulierung vote macht die Abhängigkeit von der Parlamentsmehrheit deutlich."
+			},
+			{
+				"prompt": "In America the president is elected ___ from Congress.",
+				"answers": [
+					"separately"
+				],
+				"feedback": "Die getrennte Wahl ist der im Text benannte Unterschied zum britischen Modell; das Adverb macht ihn deutlich."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Listen to the debate twice. Complete a table with two columns, United Kingdom and United States, and three rows: where the rules come from, who checks whom, and how the government is chosen. Add one line for the moderator’s question that the speakers have not answered yet.",
+				"model": "United Kingdom: the rules come from laws, court decisions and conventions, with no single written constitution; Parliament makes the laws, and the government has to be able to win a vote in Parliament to stay in office; the voters choose the House of Commons, and the government survives only as long as Parliament supports it. United States: the rules come from a written constitution that anyone can read; the president, Congress and the courts check one another, so no branch decides alone; the president is elected separately from Congress. The moderator asks where the old documents fit in, and the speakers have not answered that yet.",
+				"criteria": [
+					"Alle drei Zeilen sind für beide Länder aus dem Skript belegt.",
+					"Der Unterschied zwischen Wahl und Regierung ist in eigenen Worten wiedergegeben.",
+					"Die offene Frage der Moderation ist benannt und nicht mit einer erfundenen Antwort gefüllt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write about one hundred and twenty words for an exchange partner who knows only one of the two systems: describe how the political system of your own country works, compare one institution with the British or the American model, and name one thing that is easy to misunderstand.",
+				"model": "In my country the parliament makes the laws and the government has to be supported by a majority, which is closer to the British model than to the American one, but the head of state has a different role, because the president is not elected directly and has no political mandate of his own. The institution I would compare is the relationship between parliament and government: in Britain the government is formed from Parliament and can fall if it loses its majority, whereas the American president has his own mandate and can work with a hostile Congress. The misunderstanding I would warn about is that a system without a written constitution is therefore less precise. The British rules exist; they are simply distributed across laws, court decisions and conventions.",
+				"criteria": [
+					"Das eigene System wird über Institutionen beschrieben und nicht über ein Etikett.",
+					"Eine Institution wird mit dem britischen oder dem amerikanischen Modell verglichen.",
+					"Die Verwechslungsgefahr ist benannt und mit einem Beispiel aus dem Material begründet."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Regeln, Kontrolle oder historische Grundlage?",
+				"language": "en",
+				"pieces": [
+					{
+						"id": "regeln",
+						"label": "Basis of the rules",
+						"note": "Ein Land sammelt die Regeln in Verfassung, Gesetz, Gerichtsentscheidung und ungeschriebenem Brauch."
+					},
+					{
+						"id": "kontrolle",
+						"label": "Checks on power",
+						"note": "Parlament, Gerichte und Gewaltenteilung prüfen, wer entscheiden darf und wie lange."
+					},
+					{
+						"id": "grundlage",
+						"label": "Historical foundations",
+						"note": "Charta, Bill of Rights, Unabhängigkeitserklärung und Verfassung zeigen die Grundsätze der heutigen Ordnung."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "kontrolle",
+					"label": "Who checks whom in the American system according to Daniel?",
+					"explanation": "Präsident, Kongress und Gerichte prüfen einander, damit kein Zweig allein entscheidet."
+				},
+				{
+					"answer": "regeln",
+					"label": "Where do the British rules come from, according to Priya?",
+					"explanation": "Aus Gesetzen, Gerichtsentscheidungen und ungeschriebenem Brauch; eine einzige geschriebene Verfassung fehlt."
+				},
+				{
+					"answer": "grundlage",
+					"label": "Which historical foundations belong to the two countries?",
+					"explanation": "Im UK Charta und Bill of Rights, in den USA Unabhängigkeitserklärung und Verfassung; die genauen Texte stehen in den offiziellen Quellen."
+				}
+			]
+		}
+	},
+	{
+		"id": "e12-topic-international",
+		"stage": "topics",
+		"title": "International relations and Brexit",
+		"skill": "Internationale politische Beziehungen untersuchen: USA, UK, EU und Deutschland, die globale Rolle der USA und supranationale Organisationen.",
+		"bindings": [
+			"5"
+		],
+		"tracks": [
+			"eA"
+		],
+		"sourceIds": [
+			"lp-ea",
+			"gov-uk-brexit",
+			"bpb",
+			"un-udhr"
+		],
+		"paragraphs": [
+			"Internationale Beziehungen lassen sich als Kette von Akteuren und Regeln beschreiben: Staaten, internationale Organisationen wie die Vereinten Nationen, die supranationale EU und Unternehmen, die über Grenzen hinweg handeln. Das Dreieck aus USA, UK und EU beziehungsweise Deutschland ist ein geeignetes Beispiel, weil dort Prinzipien und Verhandlungspositionen auseinanderfallen, und der Brexit macht das sichtbar.",
+			"Konflikte in einer globalisierten Welt entstehen selten nur aus einem Grund. Meist geht es um Interessen, die einander im Weg stehen, während beide Seiten ihre Position mit einem Prinzip begründen. Die Vereinten Nationen und die Menschenrechtserklärung liefern einen Rahmen, in dem sich prüfen lässt, welche Rechte in einer Konfliktlage berührt werden.",
+			"Arbeitsweise: Trenne Interessen von Prinzipien, bevor du urteilst. Frage bei jeder Position: Wer vertritt sie, wen schützt sie, wer nimmt an der Entscheidung nicht teil, und welche Regel wäre heute gemeinsam gültig? Ein Urteil, das nur die Nähe zur eigenen Sichtweise berücksichtigt, ist keine Argumentation."
+		],
+		"material": "Closing panel of the school conference on international relations. Chair: One question is left: what does a shared rule mean when a country leaves it? Elena: Leaving a union is a legal act with a long tail. The rules do not vanish on the day of leaving; they have to be rewritten, and then people have to live with them. Tom: And the USA is watching that process, because questions about borders, trade and supply chains are on its own agenda. Aisha: What worries me is the other side of the same question. When states argue about rules, the people who depend on the quiet work of those rules have no seat at the table. Germany keeps reminding us that a conflict is easier to settle than a border is to redraw. Chair: So the next step is not a verdict. It is a list of the rules we still share, and of the ones we must write ourselves.",
+		"materialLabel": "Originaler Übungstext als Hörskript, für das Paket verfasst",
+		"materialLanguage": "en",
+		"listening": true,
+		"accent": "en-GB",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What does Elena say about the rules after a country leaves a union?",
+			"answer": "They do not vanish on the day of leaving; they have to be rewritten and then lived with.",
+			"wrong": [
+				"They disappear completely and are replaced by national law.",
+				"They stay exactly as they were, because leaving changes nothing."
+			],
+			"explanation": "Sie nennt einen langen Nachlauf: Die Regeln werden nicht beim Austritt verschwinden, sondern neu geschrieben und danach lange getragen."
+		},
+		"takeaway": "Internationale Beziehungen prüfst du über Regeln und Beteiligung: Du trennst Interessen von Prinzipien und fragst, wer am Tisch fehlt.",
+		"practice": [
+			{
+				"prompt": "Elena says the rules do not vanish on the day of leaving; they have to be ___.",
+				"answers": [
+					"rewritten"
+				],
+				"feedback": "Der Nachlauf besteht aus neuer Formulierung: Erst das Umschreiben macht die Regeln wieder anwendbar."
+			},
+			{
+				"prompt": "Aisha warns that the people who depend on shared rules have no ___ at the table.",
+				"answers": [
+					"seat"
+				],
+				"feedback": "Das Bild vom Platz macht Beteiligung überprüfbar: Wer keinen Platz hat, trägt die Folgen ohne Mitsprache."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Listen to the panel and complete the summary: three speakers, one position each, and the question each of them leaves open. Write the positions in your own words, and add one question of your own for the chair.",
+				"model": "Elena: leaving is a legal act with a long tail, because the rules have to be rewritten and then lived with; open question — none that she names. Tom: the USA watches the process, because borders, trade and supply chains are on its own agenda; open question — none that he names. Aisha: the people who depend on the quiet work of shared rules have no seat at the table; open question — none that she names. My own question for the chair: what would you count as proof that a shared rule has been rewritten well?",
+				"criteria": [
+					"Für jede der drei Stimmen werden Position und offene Frage getrennt erfasst.",
+					"Die Positionen sind umformuliert und stützen sich auf den Inhalt des Skripts.",
+					"Die eigene Frage an die Moderation ist offen und in der Rolle der Lernenden formuliert."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Your school has to decide whether to join a joint exchange programme with schools in the United States, the United Kingdom and Germany. Write about one hundred and twenty words: compare the interests of the three countries, name one conflict you expect, and set one condition for the programme.",
+				"model": "The three partners do not come with the same interests. The United States wants reliable supply chains and stable rules for its own companies. The panel never names the United Kingdom, so I assume it wants to keep control of its own decisions. Germany wants the common rules of the union to keep working for its exporters. One conflict I expect: the more the rules differ, the more each side pays, and the quieter the people who depend on the rules lose their say. So I would set one condition: the programme may only run if the rules for the exchange are written down and shared, and if the pupils who take part can change them. Without that, the exchange would reproduce the asymmetry Aisha describes.",
+				"criteria": [
+					"Die Interessen der drei Länder werden getrennt benannt und nicht zu einer gemeinsamen Position verschmolzen.",
+					"Der erwartete Konflikt ist benannt und mit einer Folge für die Beteiligten verbunden.",
+					"Die Bedingung für das Programm ist überprüfbar formuliert und aus dem Panel abgeleitet."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Interessen, Regeln oder Beteiligung?",
+				"language": "en",
+				"pieces": [
+					{
+						"id": "interessen",
+						"label": "Interests",
+						"note": "Staaten, Konzerne und Organisationen verfolgen eigene Interessen; sie werden benannt, nicht geleugnet."
+					},
+					{
+						"id": "regeln",
+						"label": "Shared rules",
+						"note": "Gemeinsame Regeln tragen den Alltag; ihr Ausfall wird erst dann sichtbar, wenn jemand fehlt."
+					},
+					{
+						"id": "beteiligung",
+						"label": "Who has a seat",
+						"note": "Wer am Tisch fehlt, trägt die Folgen oft allein; Beteiligung gehört in die Analyse."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "regeln",
+					"label": "Why does Elena say that the rules have to be rewritten rather than simply dropped?",
+					"explanation": "Weil Regeln weiter gelten, bis sie ersetzt sind; erst das Umschreiben macht sie für die Beteiligten brauchbar."
+				},
+				{
+					"answer": "beteiligung",
+					"label": "Which group does Aisha say has no seat at the table?",
+					"explanation": "Die Menschen, auf die die stille Arbeit der gemeinsamen Regeln beruht; sie tragen die Folgen ohne Mitsprache."
+				},
+				{
+					"answer": "interessen",
+					"label": "Why does Tom mention borders, trade and supply chains?",
+					"explanation": "Weil diese Bereiche zeigen, dass der Prozess in den USA eigene wirtschaftliche Interessen berührt."
+				}
+			]
+		}
+	}
+]

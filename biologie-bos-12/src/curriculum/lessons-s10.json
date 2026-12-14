@@ -1,0 +1,549 @@
+[
+  {
+    "id": "bb12-viren-infektionen",
+    "lb": 10,
+    "title": "Viren und Infektionskrankheiten",
+    "tracks": {
+      "ABU": "7"
+    },
+    "intro": "Lies schematische Virusformen und unterscheide Erregertyp, beobachtbares Symptom und wirtschaftliche Folge.",
+    "paragraphs": [
+      "Ein Viruspartikel enthält Erbmaterial und eine Proteinhülle, das Kapsid. Manche Viren besitzen zusätzlich eine Membranhülle. Das Schema eines Bakteriophagen zeigt ein Kapsid mit Erbmaterial und einen Schwanz. Ein Bakteriophage ist ein Virus, das Bakterien als Wirte nutzt.",
+      "Viren sind für ihre Vervielfältigung auf lebende Wirtszellen angewiesen. Bei Phagen können neue Viruspartikel entstehen und durch Aufbrechen der Bakterienzelle freigesetzt werden. Bei manchen Phagen kann virales Erbmaterial zunächst in der Zelle verbleiben und bei deren Teilung mitkopiert werden.",
+      "Grippe kann mit Fieber, Husten und Gliederschmerzen einhergehen. Eine Pflanzenvirose kann mosaikartige Blattverfärbungen und Ernteverluste verursachen. Bakterielle Euterentzündungen können Schwellung und geringere Milchleistung verursachen. Solche Befunde erlauben einen Verdacht. Die Bestätigung der Ursache braucht zusätzliche Diagnostik."
+    ],
+    "example": "Bei einer Virusinfektion treffen Antibiotika die typischen viralen Strukturen nicht. Sie können bei bestimmten bakteriellen Infektionen eingesetzt werden. Gegen einzelne Viren gibt es spezifische antivirale Wirkstoffe; Schutzimpfungen trainieren die Immunantwort für einen späteren Kontakt.",
+    "takeaway": "Viren nutzen Wirtszellen. Der Erregertyp erklärt, weshalb sich die Wirkprinzipien medizinischer Maßnahmen unterscheiden.",
+    "sourceIds": [
+      "ABU",
+      "influenza"
+    ],
+    "quiz": {
+      "question": "Welche Struktur umgibt direkt das Erbmaterial eines Viruspartikels im vereinfachten Phagenmodell?",
+      "answer": "Das Kapsid.",
+      "wrong": [
+        "Ein bakterieller Zellkern.",
+        "Ein Mitochondrium."
+      ],
+      "explanation": "Das Kapsid besteht aus Virusproteinen und umschließt das Erbmaterial."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Befund und Folge auseinanderhalten",
+      "instruction": "Ordne jede Aussage ihrer Rolle zu.",
+      "categories": [
+        "Erregerbezug",
+        "Beobachtbarer Befund",
+        "Wirtschaftliche Folge"
+      ],
+      "entries": [
+        {
+          "text": "Phagen sind Viren mit Bakterien als Wirten.",
+          "target": 0,
+          "feedback": "Die Aussage ordnet einen Virustyp und seinen Wirt ein."
+        },
+        {
+          "text": "Auf dem Blatt liegen mosaikartige helle und dunkle Flächen.",
+          "target": 1,
+          "feedback": "Das beschreibt das sichtbare Muster."
+        },
+        {
+          "text": "Ausfall beschädigter Pflanzen senkt die vermarktbare Ernte.",
+          "target": 2,
+          "feedback": "Die Aussage benennt eine Folge für den Betrieb."
+        }
+      ],
+      "conclusion": "Bei gleichen Symptomen kommen verschiedene Ursachen infrage."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche Virus und Bakterium nach Aufbau und eigenem Stoffwechsel. Begründe, warum ein Antibiotikum gegen eine Virusinfektion allein ungeeignet ist.",
+        "hints": [
+          "Unterscheide Partikel und Zelle.",
+          "Antibiotika greifen typische Bakterienstrukturen oder -prozesse an."
+        ],
+        "model": "Bakterien sind Zellen mit eigenem Stoffwechsel. Ein Viruspartikel besteht aus Erbmaterial und schützenden Strukturen und nutzt für die Vermehrung eine Wirtszelle. Ein gegen Bakterien gerichtetes Antibiotikum findet am Virus keinen passenden Angriffspunkt.",
+        "criteria": [
+          "Bakterium als Zelle beschrieben",
+          "Wirtsabhängigkeit erklärt",
+          "Wirkprinzip eingeordnet"
+        ]
+      },
+      "2": {
+        "prompt": "In einem Betrieb zeigen einige Pflanzen verfärbte Blätter und liefern weniger Ertrag. Formuliere einen Befund, eine mögliche biologische Ursache und eine Grenze des Schlusses.",
+        "hints": [
+          "Formuliere den sichtbaren Befund zuerst.",
+          "Andere Ursachen können dieselben Symptome erzeugen."
+        ],
+        "model": "Die Blätter zeigen Verfärbungen und der Ertrag sinkt. Eine Pflanzenvirose ist eine mögliche Ursache. Auch andere Infektionen oder Nährstoffmangel können Verfärbungen hervorrufen. Eine sichere Zuordnung braucht weitere Befunde.",
+        "criteria": [
+          "Beobachtung von Erklärung getrennt",
+          "Virusinfektion als Möglichkeit eingeordnet",
+          "Alternative und Untersuchungsbedarf genannt"
+        ]
+      }
+    },
+    "model": {
+      "title": "Viruspartikel im Vergleich",
+      "prompt": "Vergleiche schematische Formen und unterscheide Kapsid, Erbmaterial und Membranhülle.",
+      "states": [
+        {
+          "label": "Grundform",
+          "readout": "Ein Virusteilchen trägt sein Erbmaterial in einem Kapsid.",
+          "nodes": [
+            "Erbmaterial",
+            "Proteinhülle",
+            "Virusteilchen"
+          ]
+        },
+        {
+          "label": "Bakteriophage",
+          "readout": "Der gezeigte Phage nutzt Bakterien als Wirte.",
+          "nodes": [
+            "Kopf und Kapsid",
+            "Erbmaterial",
+            "Schwanz"
+          ]
+        },
+        {
+          "label": "Behülltes Virus",
+          "readout": "Manche Viruspartikel tragen zusätzlich eine Membranhülle.",
+          "nodes": [
+            "Erbmaterial",
+            "Kapsid",
+            "Äußere Membranhülle"
+          ]
+        },
+        {
+          "label": "Wirtsbezug",
+          "readout": "Ein Virus nutzt Strukturen und Leistungen einer Wirtszelle zur Vermehrung.",
+          "nodes": [
+            "Viruspartikel",
+            "Wirtszelle",
+            "Abhängigkeit"
+          ]
+        }
+      ],
+      "illustration": "virusForms"
+    }
+  },
+  {
+    "id": "bb12-abwehr-impfen",
+    "lb": 10,
+    "title": "Spezifische Abwehr und Immunisierung",
+    "tracks": {
+      "ABU": "7"
+    },
+    "intro": "Vergleiche die Rolle von B-Zellen, T-Zellen und Gedächtniszellen und deute zwei Arten der Immunisierung.",
+    "paragraphs": [
+      "Antigene tragen Merkmale, die bestimmte Rezeptoren oder Antikörper erkennen. Aktivierte B-Zellen können sich zu Plasmazellen entwickeln, die Antikörper bilden. Die Bindungsstellen unterscheiden sich zwischen Antikörpern. Passende Antikörper können zum Beispiel die Bindung eines Erregers blockieren oder ihn für Abwehrzellen markieren.",
+      "T-Helferzellen koordinieren passende Teile der Immunantwort. Zytotoxische T-Zellen können infizierte Körperzellen erkennen und beseitigen. Nach einer Immunantwort bleiben Gedächtniszellen zurück. Bei erneutem Kontakt kann die passende Antwort schneller und stärker ausfallen.",
+      "Eine aktive Impfung regt eine eigene Immunantwort einschließlich Gedächtnisbildung an. Bei passiver Immunisierung werden fertige Antikörper gegeben. Der Schutz setzt schneller ein, lässt mit dem Abbau der Antikörper nach und baut durch diese Gabe kein eigenes Gedächtnis auf.",
+      "Vorbeugende Impfungen können schwere Erkrankungen verhindern. Wie stark sie auch die Weitergabe eines Erregers verringern, hängt von der jeweiligen Impfung und Erkrankung ab. Beurteile eine konkrete Aussage anhand des beschriebenen Schutzziels und verlässlicher Quellen."
+    ],
+    "example": "Eine Auffrischimpfung kann bestehende Gedächtniszellen erneut anregen. In bestimmten Situationen nach möglicher Exposition können fertig gebildete Antikörper Teil einer ärztlich festgelegten Versorgung sein.",
+    "takeaway": "Aktive Immunisierung baut eigenes Gedächtnis auf; passive Immunisierung stellt vorübergehend fertige Antikörper bereit.",
+    "sourceIds": [
+      "ABU",
+      "impfen"
+    ],
+    "quiz": {
+      "question": "Welcher Vorgang bildet durch eigenes Lernen immunologisches Gedächtnis?",
+      "answer": "Die aktive Immunisierung.",
+      "wrong": [
+        "Die Gabe fertiger Antikörper allein.",
+        "Der Abbau passiv zugeführter Antikörper."
+      ],
+      "explanation": "Bei aktiver Immunisierung werden passende Zellen aktiviert; ein Teil bleibt als Gedächtniszellen erhalten."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Wer übernimmt welche Aufgabe?",
+      "instruction": "Ordne jedem Befund die passende Zellfunktion zu.",
+      "categories": [
+        "Plasmazelle",
+        "Zytotoxische T-Zelle",
+        "Gedächtniszelle"
+      ],
+      "entries": [
+        {
+          "text": "Passende Antikörper gelangen in Körperflüssigkeiten.",
+          "target": 0,
+          "feedback": "Plasmazellen geben Antikörper ab."
+        },
+        {
+          "text": "Eine infizierte Körperzelle wird gezielt beseitigt.",
+          "target": 1,
+          "feedback": "Zytotoxische T-Zellen übernehmen diese Aufgabe."
+        },
+        {
+          "text": "Ein erneuter Kontakt ruft eine schnellere Antwort hervor.",
+          "target": 2,
+          "feedback": "Gedächtniszellen ermöglichen eine raschere erneute Antwort."
+        }
+      ],
+      "conclusion": "Humorale und zellvermittelte Abwehr ergänzen sich."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche aktive und passive Immunisierung hinsichtlich Wirkungseintritt, Dauer und Gedächtnisbildung.",
+        "hints": [
+          "Bei einer Form muss der Körper erst reagieren.",
+          "Fertige Antikörper werden mit der Zeit abgebaut."
+        ],
+        "model": "Die aktive Form braucht Zeit, regt aber die eigene Immunantwort und den Aufbau von Gedächtniszellen an. Fertige Antikörper wirken bei passiver Immunisierung rasch und werden allmählich abgebaut. Die passive Gabe bildet kein eigenes Gedächtnis.",
+        "criteria": [
+          "Wirkungseintritt verglichen",
+          "Unterschiedliche Dauer erklärt",
+          "Gedächtnisbildung zugeordnet"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Schülerin behauptet: „Wenn die Antikörpermenge seit der Impfung sinkt, ist jede Immunerinnerung weg.“ Prüfe die Aussage und erkläre, was das Modell misst.",
+        "hints": [
+          "Unterscheide messbare Antikörper und Gedächtniszellen.",
+          "Beziehe einen erneuten Kontakt ein."
+        ],
+        "model": "Eine geringere Antikörpermenge bedeutet nicht, dass die Gedächtniszellen verschwunden sind. Bei erneutem Kontakt können sie eine schnellere Antwort ermöglichen. Der Balken im Modell bildet nur die Menge der gezeigten Antikörper ab.",
+        "criteria": [
+          "Antikörper und Gedächtniszellen unterschieden",
+          "Zweitantwort erklärt",
+          "Grenze des Modells genannt"
+        ]
+      }
+    },
+    "model": {
+      "title": "Eigene Antwort und fertige Antikörper",
+      "prompt": "Vergleiche die schematischen relativen Antikörpermengen zu drei Zeitpunkten.",
+      "states": [
+        {
+          "label": "Vor Immunisierung",
+          "readout": "Im Modell wurden noch keine passenden Antikörper gebildet oder gegeben.",
+          "bars": [
+            {
+              "label": "Früh",
+              "value": 0
+            },
+            {
+              "label": "Später",
+              "value": 0
+            },
+            {
+              "label": "Deutlich später",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "label": "Aktiv",
+          "readout": "Die eigene Immunantwort steigt verzögert an. Gedächtniszellen bleiben in diesem Balkendiagramm unsichtbar.",
+          "bars": [
+            {
+              "label": "Früh",
+              "value": 1
+            },
+            {
+              "label": "Später",
+              "value": 7
+            },
+            {
+              "label": "Deutlich später",
+              "value": 4
+            }
+          ]
+        },
+        {
+          "label": "Passiv",
+          "readout": "Die fertigen Antikörper stehen früh zur Verfügung und werden nach und nach abgebaut.",
+          "bars": [
+            {
+              "label": "Früh",
+              "value": 8
+            },
+            {
+              "label": "Später",
+              "value": 4
+            },
+            {
+              "label": "Deutlich später",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "label": "Erneute Antwort",
+          "readout": "Die Modellantwort eines vorbereiteten Immunsystems steigt schneller.",
+          "bars": [
+            {
+              "label": "Früh",
+              "value": 5
+            },
+            {
+              "label": "Später",
+              "value": 9
+            },
+            {
+              "label": "Deutlich später",
+              "value": 6
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "bb12-hiv-praevention",
+    "lb": 10,
+    "title": "HIV, Immunabwehr und Prävention",
+    "tracks": {
+      "ABU": "7"
+    },
+    "intro": "Erkläre die Folgen für die Immunabwehr und beurteile Aussagen zu Schutz und Alltagskontakt.",
+    "paragraphs": [
+      "HIV ist ein Retrovirus. Seine Erbinformation liegt im Viruspartikel als RNA vor. HIV befällt unter anderem CD4-T-Helferzellen. Ohne Behandlung kann deren Zahl sinken; damit wird die Koordination der Immunabwehr geschwächt. AIDS bezeichnet das fortgeschrittene Krankheitsstadium bei schwer geschädigter Abwehr.",
+      "HIV kann etwa bei ungeschütztem Vaginal- oder Analverkehr, über gemeinsam benutztes Spritzbesteck und ohne geeignete medizinische Maßnahmen von einer Mutter auf ihr Kind übertragen werden. Umarmen, gemeinsam essen und Händeschütteln übertragen HIV nicht. Aus dem Aussehen einer Person lässt sich kein HIV-Status ableiten.",
+      "Kondome und ärztlich begleitete PrEP können vor einer sexuellen HIV-Übertragung schützen. Antiretrovirale Therapie hemmt die Vermehrung des Virus. Bei dauerhaft wirksamer Behandlung, die HIV unter die Nachweisgrenze drückt, erfolgt beim Sex keine Übertragung. Informationen, Beratung und eine respektvolle Absprache helfen, gemeinsam passende Schutzentscheidungen zu treffen."
+    ],
+    "example": "Die Behauptung, man könne sich an gemeinsamem Besteck anstecken, beschreibt keinen HIV-Übertragungsweg. Die sachliche Korrektur schützt vor unnötiger Ausgrenzung.",
+    "takeaway": "HIV schwächt ohne Behandlung die Immunabwehr. Kenntnisse über tatsächliche Übertragungswege ermöglichen gezielte Prävention.",
+    "sourceIds": [
+      "ABU",
+      "hiv"
+    ],
+    "quiz": {
+      "question": "Welcher Kontakt überträgt HIV im Alltag nicht?",
+      "answer": "Gemeinsames Essen am selben Tisch.",
+      "wrong": [
+        "Gemeinsam benutztes Spritzbesteck.",
+        "Ungeschützter Analverkehr mit einer unbehandelten HIV-Infektion."
+      ],
+      "explanation": "Normale soziale Kontakte übertragen HIV nicht. Die anderen Fälle können mit einer Exposition gegenüber infektiösen Körperflüssigkeiten verbunden sein."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Aussagen zu HIV einordnen",
+      "instruction": "Ordne jede Aussage ihrer Rolle zu.",
+      "categories": [
+        "Veränderung im Körper",
+        "Schutz vor Übertragung",
+        "Alltagskontakt"
+      ],
+      "entries": [
+        {
+          "text": "Ohne Behandlung kann die Zahl der T-Helferzellen sinken.",
+          "target": 0,
+          "feedback": "Das beeinträchtigt die abgestimmte Immunantwort."
+        },
+        {
+          "text": "Kondome können eine sexuelle Übertragung verhindern.",
+          "target": 1,
+          "feedback": "Kondome verringern den Kontakt mit infektiösen Körperflüssigkeiten beim Sex."
+        },
+        {
+          "text": "Menschen trinken im selben Raum aus jeweils eigenen Gläsern.",
+          "target": 2,
+          "feedback": "Normale soziale Kontakte stellen kein HIV-Übertragungsrisiko dar."
+        }
+      ],
+      "conclusion": "Eine Beurteilung braucht den konkreten Kontakt und die belegte biologische Wirkung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre den Unterschied zwischen HIV und AIDS und beschreibe die Rolle der T-Helferzellen.",
+        "hints": [
+          "Ein Begriff bezeichnet das Virus.",
+          "Verknüpfe den Rückgang der T-Helferzellen mit der Immunabwehr."
+        ],
+        "model": "HIV ist das Virus. Es kann unter anderem T-Helferzellen befallen, die Teile der Abwehr koordinieren. AIDS beschreibt das fortgeschrittene Krankheitsstadium bei schwer geschädigter Abwehr.",
+        "criteria": [
+          "HIV als Virus benannt",
+          "AIDS als Krankheitsstadium erklärt",
+          "T-Helferzellen mit Immunabwehr verbunden"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Aushang fordert getrennte Tassen und schweigt über Safer Sex. Begründe zwei Änderungen für einen fachlich richtigen und respektvollen Aushang.",
+        "hints": [
+          "Bewerte den genannten Alltagskontakt.",
+          "Ergänze tatsächlich wirksame Prävention und eine seriöse Anlaufstelle."
+        ],
+        "model": "Die Trennung von Tassen kann entfallen, weil normaler Alltagskontakt HIV nicht überträgt. Der Aushang sollte auf Safer Sex, etwa durch Kondome, und auf vertrauliche Beratung zu weiteren Schutzmaßnahmen hinweisen. Damit benennt er wirksame Möglichkeiten und vermeidet Stigmatisierung.",
+        "criteria": [
+          "Tassenbeispiel fachlich korrigiert",
+          "Wirksame Prävention genannt",
+          "Respektvolle Beratung vorgeschlagen"
+        ]
+      }
+    },
+    "model": {
+      "title": "Zwei Ebenen der HIV-Prävention",
+      "prompt": "Ordne jede Situation der dargestellten biologischen oder präventiven Ebene zu.",
+      "states": [
+        {
+          "label": "Überblick",
+          "readout": "Die Eigenschaften des Virus und die Bedingungen für eine Übertragung sind getrennte Fragen.",
+          "nodes": [
+            "Virus",
+            "Immunabwehr",
+            "Prävention"
+          ]
+        },
+        {
+          "label": "Immunabwehr",
+          "readout": "Weniger funktionsfähige T-Helferzellen schwächen die abgestimmte Immunantwort.",
+          "nodes": [
+            "HIV",
+            "T-Helferzellen",
+            "Koordination der Abwehr"
+          ]
+        },
+        {
+          "label": "Alltagskontakt",
+          "readout": "Normale soziale Kontakte übertragen HIV nicht.",
+          "nodes": [
+            "Zusammen essen",
+            "Händeschütteln",
+            "Kein Übertragungsweg"
+          ]
+        },
+        {
+          "label": "Therapie",
+          "readout": "Wirksame Behandlung schützt die Gesundheit und kann sexuelle Übertragungen verhindern.",
+          "nodes": [
+            "Antiretrovirale Therapie",
+            "Virusvermehrung gehemmt",
+            "Schutz der Abwehr"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "bb12-immunreaktionen",
+    "lb": 10,
+    "title": "Wenn Immunreaktionen schaden",
+    "tracks": {
+      "ABU": "7"
+    },
+    "intro": "Vergleiche, worauf eine fehlgeleitete oder unerwünschte Immunreaktion zielt.",
+    "paragraphs": [
+      "Bei einer Allergie reagiert die Abwehr auf einen meist harmlosen fremden Stoff wie Pollen. Bei einer Autoimmunerkrankung richtet sie sich gegen körpereigene Strukturen. Die Entzündung kann Gewebe schädigen. Ansätze in der Medizin reichen je nach Erkrankung von Allergenmeidung über gezielte Behandlung bis zur Dämpfung bestimmter Immunreaktionen.",
+      "Bei einer Organtransplantation können Immunzellen Merkmale des Spendergewebes als fremd erkennen. Gewebeverträglichkeit und immunsuppressive Behandlung können das Abstoßungsrisiko senken. Eine verminderte Immunabwehr kann zugleich die Anfälligkeit für Infektionen erhöhen.",
+      "Beim AB0-System tragen rote Blutkörperchen die Antigene A, B, beide oder keines von beiden. Im Plasma können passende Antikörper gegen fehlende AB0-Antigene vorkommen. Treffen solche Antikörper auf ihr Antigen, können rote Blutkörperchen verklumpen und geschädigt werden. Für eine Transfusion prüft medizinisches Fachpersonal die Verträglichkeit der konkreten Blutbestandteile; auch andere Merkmale spielen eine Rolle."
+    ],
+    "example": "Im vereinfachten AB0-Modell treffen A-Erythrozyten auf Anti-A-Antikörper im Empfängerplasma. Anti-A bindet an die A-Antigene. Für dieses Beispiel sagt das Modell eine gefährliche Unverträglichkeitsreaktion voraus.",
+    "takeaway": "Die Zielstruktur unterscheidet Allergie, Autoimmunerkrankung, Organabstoßung und Blutgruppenunverträglichkeit.",
+    "sourceIds": [
+      "ABU",
+      "blutgruppen"
+    ],
+    "quiz": {
+      "question": "Wogegen richtet sich die Abwehr bei einer Autoimmunerkrankung?",
+      "answer": "Gegen körpereigene Strukturen.",
+      "wrong": [
+        "Nur gegen harmlose fremde Pollen.",
+        "Nur gegen Antigene auf Spendererythrozyten."
+      ],
+      "explanation": "Die Abwehr verliert bei Autoimmunerkrankungen einen Teil der Toleranz gegenüber körpereigenen Strukturen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Was erkennt die Abwehr?",
+      "instruction": "Ordne jedem Beispiel den Auslöser zu.",
+      "categories": [
+        "Harmloser fremder Stoff",
+        "Körpereigenes Gewebe",
+        "Unverträgliches Spendermerkmal"
+      ],
+      "entries": [
+        {
+          "text": "Pollen lösen eine allergische Entzündung aus.",
+          "target": 0,
+          "feedback": "Die Abwehr reagiert auf einen meist harmlosen Stoff aus der Umwelt."
+        },
+        {
+          "text": "Eine Immunreaktion richtet sich gegen Zellen der eigenen Bauchspeicheldrüse.",
+          "target": 1,
+          "feedback": "Die Zielstruktur gehört zum eigenen Körper."
+        },
+        {
+          "text": "Antikörper binden an A-Antigene fremder Erythrozyten.",
+          "target": 2,
+          "feedback": "Die Zielstruktur liegt auf Spenderzellen."
+        }
+      ],
+      "conclusion": "Der klinische Zusammenhang gibt an, welche Abwehrreaktion beobachtet wird."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche eine Pollenallergie und die Abstoßung eines transplantierten Organs. Nenne Zielstruktur und mögliche Folgen in beiden Fällen.",
+        "hints": [
+          "Pollen stammen aus der Umwelt.",
+          "Spendergewebe trägt eigene Zellmerkmale."
+        ],
+        "model": "Bei der Pollenallergie löst ein meist harmloses Allergen eine Entzündung aus, etwa in der Nasenschleimhaut. Bei der Abstoßung erkennt die Abwehr Merkmale des Spendergewebes und kann dessen Zellen schädigen.",
+        "criteria": [
+          "Allergisches Ziel benannt",
+          "Ziel der Abstoßung benannt",
+          "Folgen beider Reaktionen erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Im AB0-Modell treffen B-Erythrozyten auf Plasma mit Anti-B. Erkläre das Ergebnis und begründe, warum das Modell allein für echte Transfusionen nicht genügt.",
+        "hints": [
+          "Verbinde das Antigen mit dem passenden Antikörper.",
+          "Beachte, dass das Modell nur AB0 betrachtet."
+        ],
+        "model": "Anti-B-Antikörper binden an B-Antigene auf den Erythrozyten. Die Zellen können verklumpen und geschädigt werden. Echte Verträglichkeitsprüfungen berücksichtigen weitere Blutgruppenmerkmale, die konkrete Blutkomponente sowie Laborbefunde.",
+        "criteria": [
+          "Antigen und Antikörper zugeordnet",
+          "Zellschädigung oder Verklumpung erklärt",
+          "Grenze des AB0-Modells beschrieben"
+        ]
+      }
+    },
+    "model": {
+      "title": "Zielstrukturen im Vergleich",
+      "prompt": "Vergleiche die Rolle der Zielstruktur in den drei Fällen und lies den passenden Befund.",
+      "states": [
+        {
+          "label": "Überblick",
+          "readout": "Eine Immunreaktion beginnt mit der Erkennung einer Struktur.",
+          "nodes": [
+            "Zielstruktur",
+            "Erkennung",
+            "Reaktion"
+          ]
+        },
+        {
+          "label": "Allergie",
+          "readout": "Meist harmlose Umweltstoffe können allergische Beschwerden auslösen.",
+          "nodes": [
+            "Pollenprotein",
+            "Überempfindlichkeit",
+            "Entzündung"
+          ]
+        },
+        {
+          "label": "Autoimmunität",
+          "readout": "Die Immunreaktion richtet sich gegen eigenes Gewebe.",
+          "nodes": [
+            "Körpereigene Struktur",
+            "Verlust von Toleranz",
+            "Gewebeschaden"
+          ]
+        },
+        {
+          "label": "AB0-Konflikt",
+          "readout": "Im Modell passt der Antikörper zum Antigen der Spenderzelle.",
+          "nodes": [
+            "A-Antigen",
+            "Anti-A",
+            "Bindung und Verklumpung"
+          ]
+        }
+      ],
+      "illustration": "recognition"
+    }
+  }
+]

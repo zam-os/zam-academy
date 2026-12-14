@@ -1,0 +1,239 @@
+[
+  {
+    "id": "pg12-fragile-staatlichkeit",
+    "lb": 5,
+    "tracks": ["eA"],
+    "lehrplan": "PuG12 LB 5 (eA): Möglichkeiten der Demokratieförderung beurteilen",
+    "title": "Fragile Staatlichkeit: Merkmale und Grenzen der Kategorisierung",
+    "period": "LB 5 · Demokratieförderung (eA)",
+    "intro": "Bevor Demokratie entstehen kann, muss ein Staat funktionieren. Wie misst man, ob er das tut – und was übersehen solche Messungen?",
+    "grundwissen": ["Fragile Staatlichkeit", "Gewaltmonopol", "Staatsfunktionen", "Fragile States Index"],
+    "paragraphs": [
+      "Ein Staat erfüllt Kernfunktionen. Er sichert durch sein Gewaltmonopol die Sicherheit seiner Bürgerinnen und Bürger, stellt eine funktionierende Infrastruktur und Verwaltung bereit – von Straßen über Schulen bis zu Gerichten – und erbringt Wohlfahrtsleistungen wie Gesundheitsversorgung oder Unterstützung in Notlagen. Fragile Staatlichkeit liegt vor, wenn diese Funktionen dauerhaft und erheblich eingeschränkt sind: Bewaffnete Gruppen machen dem Staat das Gewaltmonopol streitig, die Verwaltung erreicht große Teile des Landes nicht, und die Menschen sind auf sich selbst, Familien oder Hilfsorganisationen angewiesen.",
+      "Der Politikwissenschaftler Ulrich Schneckener unterscheidet nach den Funktionen Sicherheit, Wohlfahrt sowie Legitimität und Rechtsstaatlichkeit verschiedene Typen: konsolidierte Staaten, die alle Funktionen weitgehend erfüllen, schwache Staaten mit intaktem Gewaltmonopol, aber Defiziten bei anderen Leistungen, verfallende Staaten, deren Gewaltmonopol stark eingeschränkt ist, und gescheiterte Staaten, in denen kaum noch eine Funktion erfüllt wird. Indizes wie der Fragile States Index der Organisation Fund for Peace bewerten Staaten jährlich anhand von Indikatoren aus Sicherheit, Politik, Wirtschaft und Gesellschaft.",
+      "Ein Länderbeispiel zeigt, wie die Merkmale zusammenhängen. In Haiti kontrollieren seit einigen Jahren bewaffnete Banden große Teile der Hauptstadt; Polizei und Justiz sind überfordert, Schulen und Krankenhäuser schließen, und viele Menschen fliehen. Das fehlende Gewaltmonopol zieht den Zusammenbruch von Infrastruktur und Wohlfahrt nach sich. Aktuelle Einschätzungen findest du in den Berichten der Indexherausgeber.",
+      "Wissenschaftliche Kategorien haben Grenzen. Ein Staat kann in der Hauptstadt funktionieren und in entlegenen Regionen kaum präsent sein; eine Gesamtnote verdeckt das. Indizes beruhen auf Daten, die gerade in fragilen Staaten schwer zu erheben sind, und auf Maßstäben, die sich am europäischen Staatsmodell orientieren. Zudem kann ein Etikett wie „gescheiterter Staat“ Investoren abschrecken oder Eingriffe von außen rechtfertigen. Kategorien sind daher nützliche Werkzeuge, ersetzen aber nicht den genauen Blick auf ein Land."
+    ],
+    "takeaway": "Fragile Staatlichkeit zeigt sich am fehlenden Gewaltmonopol, mangelnder Infrastruktur und eingeschränkter Wohlfahrt. Kategorien wie schwacher, verfallender oder gescheiterter Staat helfen beim Vergleich, vereinfachen aber regionale Unterschiede und beruhen auf unsicheren Daten und Maßstäben.",
+    "sourceIds": ["lehrplan-ea", "fsi", "wiki-schwacher-staat", "wiki-staatszerfall", "wiki-gewaltmonopol", "bpb-kriege"],
+    "figures": ["staatsfunktionen"],
+    "lab": "fragilitaetLab",
+    "quiz": {
+      "question": "Welches Merkmal gilt als besonders zentral für fragile Staatlichkeit?",
+      "answer": "Der Staat kann sein Gewaltmonopol nicht mehr durchsetzen, bewaffnete Gruppen kontrollieren Gebiete.",
+      "wrong": [
+        "Der Staat hat eine hohe Staatsverschuldung und ein geringes Wirtschaftswachstum.",
+        "Die Regierung wechselt nach Wahlen häufiger als in anderen Staaten."
+      ],
+      "explanation": "Schulden und Regierungswechsel kommen auch in stabilen Demokratien vor. Ohne Gewaltmonopol fehlt dagegen die Grundlage aller anderen Staatsfunktionen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Merkmale fragiler Staatlichkeit zuordnen",
+      "instruction": "Ordne die Befunde aus einem fiktiven Länderbericht der betroffenen Staatsfunktion zu.",
+      "categories": ["Gewaltmonopol", "Infrastruktur & Verwaltung", "Wohlfahrt"],
+      "entries": [
+        { "text": "Milizen errichten Kontrollpunkte und erheben eigene Zölle.", "target": 0, "feedback": "Wer Gewalt ausübt und Abgaben eintreibt, macht dem Staat das Gewaltmonopol streitig." },
+        { "text": "In den Provinzen gibt es seit Jahren keine funktionierenden Gerichte und Standesämter.", "target": 1, "feedback": "Fehlende Verwaltung zeigt mangelnde staatliche Infrastruktur." },
+        { "text": "Krankenhäuser arbeiten nur noch dank internationaler Hilfsorganisationen.", "target": 2, "feedback": "Der Staat kann seine Wohlfahrtsfunktion nicht mehr erfüllen." },
+        { "text": "Die Polizei verlässt nach Angriffen ganze Stadtviertel.", "target": 0, "feedback": "Rückzug der Polizei bedeutet Verlust des Gewaltmonopols." }
+      ],
+      "conclusion": "Die Funktionen hängen zusammen: Fehlt die Sicherheit, brechen Verwaltung und Wohlfahrt meist mit ein."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Gleiche die Bedingungen in einem aktuellen Länderbeispiel mit den Merkmalen fragiler Staatlichkeit ab.",
+        "hints": ["Prüfe Gewaltmonopol, Infrastruktur und Wohlfahrt einzeln.", "Nutze aktuelle Berichte statt Zahlen aus dem Gedächtnis."],
+        "model": "In Haiti ist das Gewaltmonopol stark eingeschränkt: Bewaffnete Banden kontrollieren große Teile der Hauptstadt, und die Polizei kann viele Viertel nicht mehr betreten. Die Infrastruktur ist beeinträchtigt, weil Straßen blockiert und Behörden in umkämpften Gebieten geschlossen sind. Die Wohlfahrtsfunktion ist eingeschränkt, denn Schulen und Krankenhäuser schließen, und viele Menschen sind auf Hilfsorganisationen angewiesen. Alle drei Merkmale fragiler Staatlichkeit treffen damit zu; nach der Typologie von Schneckener entspricht das mindestens einem verfallenden Staat.",
+        "criteria": ["Länderbeispiel konkret beschrieben", "Alle drei Merkmale geprüft", "Einordnung in eine Kategorie begründet"]
+      },
+      "2": {
+        "prompt": "Reflektiere Möglichkeiten und Grenzen wissenschaftlicher Kategorisierungen wie des Fragile States Index.",
+        "hints": ["Wozu nutzen Politik und Hilfsorganisationen solche Indizes?", "Was können sie nicht abbilden?"],
+        "model": "Kategorien und Indizes ermöglichen Vergleiche zwischen Staaten und über Jahre, zeigen Frühwarnzeichen und helfen Regierungen und Hilfsorganisationen, Mittel gezielt einzusetzen. Zugleich vereinfachen sie: Eine Gesamtnote verdeckt, dass ein Staat in einer Region funktioniert und in einer anderen nicht. Die Daten sind in Krisenländern oft lückenhaft, und die Maßstäbe orientieren sich am europäischen Staat. Außerdem können Etiketten wie „gescheiterter Staat“ stigmatisieren oder Interventionen rechtfertigen. Kategorien sind daher ein hilfreicher Ausgangspunkt, müssen aber durch genaue Länderanalysen ergänzt werden.",
+        "criteria": ["Nutzen der Kategorisierung erläutert", "Mindestens zwei Grenzen begründet", "Reflektiertes Fazit"]
+      }
+    }
+  },
+  {
+    "id": "pg12-state-building",
+    "lb": 5,
+    "tracks": ["gA", "eA"],
+    "lehrplan": "PuG12 LB 4 (gA) · LB 5 (eA): Möglichkeiten der Demokratieförderung beurteilen",
+    "title": "State Building: Voraussetzungen und Ziele",
+    "period": "LB 4 (gA) · LB 5 (eA) · Demokratieförderung",
+    "intro": "Nach Krieg oder Zusammenbruch muss zuerst ein funktionierender Staat entstehen, bevor Demokratie gelingen kann. Der Fall Afghanistan zeigt, wie schwer das ist.",
+    "grundwissen": ["State Building", "Staatliche Institutionen", "Nationale Souveränität", "Akzeptanz der Bevölkerung"],
+    "paragraphs": [
+      "State Building bezeichnet den Aufbau oder Wiederaufbau funktionsfähiger staatlicher Strukturen, oft mit Unterstützung von außen. Es ist von Nation Building zu unterscheiden, das auf ein gemeinsames Zusammengehörigkeitsgefühl der Bevölkerung zielt. State Building gilt als Grundlage für Demokratisierung: Ohne Polizei, Verwaltung und Gerichte lassen sich weder Wahlen organisieren noch Grundrechte schützen.",
+      "Die Ziele sind funktionsfähige staatliche Institutionen – Regierung, Verwaltung, Sicherheitskräfte, Steuer- und Bildungswesen –, Rechtsstaatlichkeit, also die Bindung staatlichen Handelns an Recht und Gesetz und unabhängige Gerichte, sowie nationale Souveränität: Der Staat soll aus eigener Kraft über sein Gebiet bestimmen und nicht dauerhaft von ausländischer Hilfe abhängen.",
+      "Damit State Building gelingt, müssen Voraussetzungen erfüllt sein. Erstens braucht es ein Mindestmaß an Stabilität und Kontrolle; solange Kämpfe toben, kann keine Verwaltung arbeiten. Zweitens müssen die relevanten Akteure – Regierung, Geberländer, internationale Organisationen und lokale Machthaber – kohärente Ziele verfolgen und sich abstimmen. Drittens ist eine grundlegende Akzeptanz der Bevölkerung nötig: Wer die neuen Institutionen als fremd oder korrupt erlebt, unterstützt sie nicht.",
+      "Afghanistan zeigt, was geschieht, wenn Voraussetzungen fehlen. Nach dem Sturz der Taliban 2001 begann ein internationaler Aufbauprozess, an dem auch Deutschland mit Soldaten, Polizeiausbildung und Entwicklungszusammenarbeit beteiligt war. Doch die Sicherheitslage blieb in vielen Regionen instabil, die Ziele der Beteiligten reichten von Terrorbekämpfung bis Demokratieaufbau, und Korruption untergrub das Vertrauen der Bevölkerung. Nach dem Abzug der internationalen Truppen übernahmen die Taliban im August 2021 erneut die Macht. Der Bundestag setzte eine Enquete-Kommission ein, um Lehren aus dem Einsatz zu ziehen."
+    ],
+    "takeaway": "State Building zielt auf funktionsfähige Institutionen, Rechtsstaatlichkeit und nationale Souveränität. Es setzt ein Mindestmaß an Stabilität, kohärente Ziele der Akteure und Akzeptanz der Bevölkerung voraus – fehlt eine Voraussetzung, droht das Scheitern.",
+    "sourceIds": ["lehrplan-ga", "lehrplan-ea", "wiki-nationenbildung", "wiki-staatszerfall", "wiki-enquete", "auswaertiges-amt", "bpb-kriege"],
+    "figures": ["stateBuildingHaus"],
+    "lab": "stateBuildingLab",
+    "quiz": {
+      "question": "Welche Voraussetzung nennt der Lehrplan für erfolgreiches State Building?",
+      "answer": "Eine grundlegende Akzeptanz der neuen staatlichen Ordnung durch die Bevölkerung.",
+      "wrong": [
+        "Die vollständige Übernahme der Verfassung eines westlichen Geberlandes.",
+        "Ein dauerhafter Verzicht des Staates auf eigene Steuereinnahmen."
+      ],
+      "explanation": "Neben Akzeptanz nennt der Lehrplan ein Mindestmaß an Stabilität und Kontrolle sowie eine kohärente Zieldefinition der Akteure. Kopierte Verfassungen ohne Rückhalt scheitern oft."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Voraussetzungen und Ziele unterscheiden",
+      "instruction": "Ordne die Aussagen danach, ob sie eine Voraussetzung oder ein Ziel von State Building beschreiben.",
+      "categories": ["Voraussetzung", "Ziel"],
+      "entries": [
+        { "text": "Ein Waffenstillstand hält seit Monaten, Verwaltungsangestellte können sicher arbeiten.", "target": 0, "feedback": "Ein Mindestmaß an Stabilität und Kontrolle ist Voraussetzung." },
+        { "text": "Unabhängige Gerichte entscheiden Streitigkeiten nach geltendem Recht.", "target": 1, "feedback": "Rechtsstaatlichkeit ist ein Ziel von State Building." },
+        { "text": "Geberländer und Regierung einigen sich auf gemeinsame Prioritäten.", "target": 0, "feedback": "Kohärente Ziele der Akteure sind Voraussetzung." },
+        { "text": "Der Staat finanziert seine Schulen und Polizei aus eigenen Steuern.", "target": 1, "feedback": "Eigenständigkeit gehört zum Ziel nationaler Souveränität." },
+        { "text": "Die Mehrheit der Bevölkerung vertraut den neuen Behörden.", "target": 0, "feedback": "Akzeptanz der Bevölkerung ist Voraussetzung für Erfolg." }
+      ],
+      "conclusion": "Voraussetzungen und Ziele bedingen sich: Erfolgreiche Institutionen stärken die Akzeptanz, die wiederum ihren Aufbau erleichtert."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erläutere Voraussetzungen und Ziele von State Building und begründe, warum es als Grundlage für Demokratisierung gilt.",
+        "hints": ["Nenne drei Voraussetzungen und drei Ziele.", "Was braucht eine Demokratie, um zu funktionieren?"],
+        "model": "State Building setzt ein Mindestmaß an Stabilität und Kontrolle, eine kohärente Zieldefinition der beteiligten Akteure und die grundlegende Akzeptanz der Bevölkerung voraus. Seine Ziele sind funktionsfähige staatliche Institutionen, Rechtsstaatlichkeit und nationale Souveränität. Es gilt als Grundlage der Demokratisierung, weil eine Demokratie einen funktionierenden Staat braucht: Wahlen müssen organisiert und gesichert, Grundrechte durch Gerichte geschützt und Entscheidungen durch eine Verwaltung umgesetzt werden. Ohne Staat bleibt Demokratie ein leeres Versprechen.",
+        "criteria": ["Drei Voraussetzungen genannt", "Drei Ziele genannt", "Zusammenhang zur Demokratisierung begründet"]
+      },
+      "2": {
+        "prompt": "Analysiere den State-Building-Prozess in Afghanistan anhand der Voraussetzungen und beurteile die Gründe für sein Scheitern.",
+        "hints": ["Prüfe jede Voraussetzung einzeln.", "Gewichte, welche am stärksten fehlte."],
+        "model": "Die Voraussetzung der Stabilität war in Afghanistan nie vollständig erfüllt: In vielen Provinzen kämpften die Taliban weiter, sodass Verwaltung und Polizei dort kaum arbeiten konnten. Die Ziele der Akteure waren nicht kohärent, denn manche Staaten setzten auf Terrorbekämpfung und Zusammenarbeit mit lokalen Machthabern, andere auf Demokratieaufbau und Frauenrechte. Die Akzeptanz der Bevölkerung litt unter Korruption, zivilen Opfern und einer Regierung, die als abhängig vom Ausland galt. Ich halte die fehlende Akzeptanz für den wichtigsten Grund, weil die Sicherheitskräfte beim Abzug der internationalen Truppen kaum Widerstand leisteten. Das Scheitern zeigt, dass State Building von außen nur mit Rückhalt im Land gelingen kann.",
+        "criteria": ["Alle drei Voraussetzungen am Fall geprüft", "Gründe für das Scheitern gewichtet", "Begründetes Urteil mit Lehre"]
+      }
+    }
+  },
+  {
+    "id": "pg12-demokratisierung-innen-aussen",
+    "lb": 5,
+    "tracks": ["gA", "eA"],
+    "lehrplan": "PuG12 LB 4 (gA) · LB 5 (eA): Möglichkeiten der Demokratieförderung beurteilen",
+    "title": "Demokratisierung von innen und Demokratieförderung von außen",
+    "period": "LB 4 (gA) · LB 5 (eA) · Demokratieförderung",
+    "intro": "Gewerkschaften, Anwältinnen und Bloggerinnen im Land, Stiftungen, Wahlbeobachter und Regierungen von außen: Viele wirken an Demokratisierung mit – mit unterschiedlichen Absichten.",
+    "grundwissen": ["Zivilgesellschaft", "Demokratieförderung", "Konditionalität", "Akteure"],
+    "paragraphs": [
+      "Demokratisierung von innen geht von der Gesellschaft eines Landes selbst aus. Menschen schließen sich in Interessenverbänden zusammen, etwa Gewerkschaften, Berufsverbänden oder Frauen- und Menschenrechtsorganisationen. Es entstehen Foren für politische Willensbildung wie runde Tische, Parteien oder Bürgerversammlungen, und eine plurale Öffentlichkeit mit unabhängigen Medien ermöglicht freie Debatten.",
+      "Demokratieförderung von außen unterstützt diese Prozesse auf mehreren Ebenen. Zivilgesellschaftlich fördern Stiftungen und Nichtregierungsorganisationen lokale Initiativen und bilden Journalistinnen oder Wahlhelfer aus. Wirtschaftlich koppeln Staaten und die EU Handelsvorteile oder Hilfen an Reformen, was man Konditionalität nennt. Diplomatisch unterstützen Wahlbeobachtung, Vermittlung, Druck oder Sanktionen. Militärisch können Friedensmissionen ein sicheres Umfeld für Wahlen schaffen.",
+      "Die Akteure sind vielfältig: zivilgesellschaftliche Gruppen im Land, internationale NGOs, internationale Organisationen (IGOs) wie Vereinte Nationen, EU, OSZE oder Afrikanische Union sowie einzelne Nationalstaaten. Ihre Intentionen unterscheiden sich: Neben dem Wunsch, Menschenrechte und Demokratie zu stärken, spielen Sicherheitsinteressen, wirtschaftliche Interessen, die Begrenzung von Migration oder geopolitischer Einfluss eine Rolle.",
+      "Ein Länderbeispiel ist Tunesien. Nach dem Sturz des Diktators Ben Ali 2011 vermittelte ein Quartett aus Gewerkschaftsbund, Arbeitgeberverband, Menschenrechtsliga und Anwaltskammer zwischen den politischen Lagern und half, eine demokratische Verfassung zu verabschieden; es erhielt dafür 2015 den Friedensnobelpreis. Die EU und Deutschland unterstützten den Wandel mit Hilfen und Beratung. Seit 2021 hat Präsident Saied jedoch das Parlament entmachtet und die Macht auf sich konzentriert. Das Beispiel zeigt, wie innere und äußere Maßnahmen zusammenwirken – und wie zerbrechlich Erfolge bleiben."
+    ],
+    "kriterien": {
+      "title": "Kriterienkatalog: Demokratisierung in einem Länderbeispiel visualisieren",
+      "steps": [
+        "Ausgangslage beschreiben: Regime, Auslöser des Wandels, Zeitraum",
+        "Innere Maßnahmen und Akteure sammeln (Verbände, Foren, Öffentlichkeit)",
+        "Äußere Maßnahmen nach Ebenen ordnen: zivilgesellschaftlich, wirtschaftlich, diplomatisch, militärisch",
+        "Akteure und ihre Intentionen kennzeichnen (Werte, Sicherheit, Wirtschaft, Migration, Einfluss)",
+        "Schaubild oder digitale Pinnwand mit Pfeilen für Wechselwirkungen gestalten",
+        "Ergebnis kommentieren: Welche Maßnahmen haben gewirkt, welche nicht?"
+      ]
+    },
+    "takeaway": "Demokratisierung von innen entsteht durch Verbände, Foren der Willensbildung und eine plurale Öffentlichkeit; Demokratieförderung von außen wirkt zivilgesellschaftlich, wirtschaftlich, diplomatisch oder militärisch. Die Akteure verfolgen neben Werten auch eigene Interessen.",
+    "sourceIds": ["lehrplan-ga", "lehrplan-ea", "wiki-demokratisierung", "wiki-demokratiefoerderung", "wiki-zivilgesellschaft", "wiki-ngo", "wiki-io", "wiki-arabischer-fruehling", "odihr"],
+    "figures": ["innenAussen"],
+    "quiz": {
+      "question": "Was versteht man unter Konditionalität in der Demokratieförderung?",
+      "answer": "Hilfen oder Handelsvorteile werden an politische Reformen wie freie Wahlen oder Rechtsstaatlichkeit geknüpft.",
+      "wrong": [
+        "Ein Staat erhält Hilfe nur, wenn er ausländische Truppen dauerhaft stationiert.",
+        "Demokratie wird durch eine Verfassung eingeführt, die ein anderes Land schreibt."
+      ],
+      "explanation": "Konditionalität setzt Anreize. Sie wirkt am stärksten, wenn der Empfänger an der Belohnung großes Interesse hat, etwa an einem EU-Beitritt."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Innere und äußere Maßnahmen abgrenzen",
+      "instruction": "Ordne die Maßnahmen der passenden Kategorie zu.",
+      "categories": ["Demokratisierung von innen", "Förderung von außen: zivil & wirtschaftlich", "Förderung von außen: diplomatisch & militärisch"],
+      "entries": [
+        { "text": "Lehrkräfte gründen eine unabhängige Gewerkschaft.", "target": 0, "feedback": "Ein Interessenverband aus der eigenen Gesellschaft ist Demokratisierung von innen." },
+        { "text": "Eine ausländische Stiftung finanziert Fortbildungen für Lokaljournalistinnen.", "target": 1, "feedback": "Zivilgesellschaftliche Förderung von außen stärkt die Öffentlichkeit." },
+        { "text": "Die EU stellt Handelserleichterungen in Aussicht, wenn die Justiz unabhängig wird.", "target": 1, "feedback": "Wirtschaftliche Konditionalität setzt Reformanreize." },
+        { "text": "Die OSZE entsendet Beobachterinnen und Beobachter zur Parlamentswahl.", "target": 2, "feedback": "Wahlbeobachtung ist ein diplomatisches Instrument." },
+        { "text": "Bürgerinnen organisieren in ihrer Stadt öffentliche Diskussionsabende zur neuen Verfassung.", "target": 0, "feedback": "Foren der Willensbildung entstehen von innen." }
+      ],
+      "conclusion": "Äußere Förderung wirkt nur, wenn es innere Partner gibt. Ohne Rückhalt in der Gesellschaft bleibt Demokratie eine Hülle."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Grenze am Länderbeispiel Tunesien innere und äußere Maßnahmen zur Demokratisierung voneinander ab und visualisiere sie in einem Schaubild.",
+        "hints": ["Nutze den Kriterienkatalog.", "Ordne äußere Maßnahmen nach Ebenen."],
+        "model": "Innere Maßnahmen: Nach 2011 bildeten Gewerkschaftsbund, Arbeitgeberverband, Menschenrechtsliga und Anwaltskammer ein Quartett, das einen nationalen Dialog organisierte; Parteien gründeten sich, und eine freie Presse entstand. Äußere Maßnahmen: Zivilgesellschaftlich förderten Stiftungen Medien und Verbände, wirtschaftlich gewährten EU und Deutschland Hilfen und Kredite, diplomatisch beobachteten internationale Missionen die Wahlen. Im Schaubild steht das Quartett im Zentrum, verbunden mit Pfeilen zu Verfassung und Wahlen; außen sind die Unterstützer mit ihren Ebenen angeordnet. Ein Hinweis zeigt die Machtkonzentration seit 2021.",
+        "criteria": ["Innere Maßnahmen mit Akteuren benannt", "Äußere Maßnahmen nach Ebenen geordnet", "Schaubild nachvollziehbar beschrieben"]
+      },
+      "2": {
+        "prompt": "Reflektiere die Intentionen der äußeren Akteure am Beispiel Tunesien oder eines anderen Landes.",
+        "hints": ["Welche Werte und welche Eigeninteressen spielen eine Rolle?", "Können sich die Intentionen widersprechen?"],
+        "model": "Die EU unterstützte Tunesien, um Demokratie und Menschenrechte in ihrer Nachbarschaft zu stärken. Zugleich verfolgt sie Eigeninteressen: Ein stabiles Tunesien soll Migration über das Mittelmeer begrenzen und ein verlässlicher Handelspartner sein. Diese Interessen können der Demokratieförderung widersprechen, etwa wenn die EU mit einer zunehmend autoritären Regierung Migrationsabkommen schließt, ohne Rechtsstaatsdefizite deutlich zu kritisieren. Die Intentionen sind also gemischt; Demokratieförderung ist glaubwürdiger, wenn Wertebindung auch dann gilt, wenn sie Eigeninteressen kostet.",
+        "criteria": ["Wertorientierte Intentionen benannt", "Eigeninteressen erläutert", "Spannung zwischen beiden reflektiert"]
+      }
+    }
+  },
+  {
+    "id": "pg12-demokratiefoerderung-bilanz",
+    "lb": 5,
+    "tracks": ["gA", "eA"],
+    "lehrplan": "PuG12 LB 4 (gA) · LB 5 (eA): Möglichkeiten der Demokratieförderung beurteilen",
+    "title": "Chancen und Grenzen der Demokratieförderung",
+    "period": "LB 4 (gA) · LB 5 (eA) · Demokratieförderung",
+    "intro": "Kann man Demokratie von außen fördern – oder gar exportieren? Wer die Erfahrungen der letzten Jahrzehnte betrachtet, kommt zu einer realistischen, aber nicht hoffnungslosen Einschätzung.",
+    "grundwissen": ["Eigenverantwortung", "Zielkonflikte", "Nachhaltigkeit", "Realistische Einschätzung"],
+    "paragraphs": [
+      "Die Erfolge von Demokratisierung hängen davon ab, wie innere und äußere Maßnahmen zusammenwirken. Am größten sind die Chancen, wenn eine starke Bewegung im Land Reformen will und äußere Akteure sie langfristig unterstützen. Ein Beispiel ist die Osterweiterung der EU: Die Aussicht auf Mitgliedschaft war für viele mittel- und osteuropäische Staaten ein starker Anreiz, Demokratie, Rechtsstaat und Marktwirtschaft aufzubauen, und die Gesellschaften wollten diesen Weg selbst gehen.",
+      "Zu den Hemmnissen gehört erstens fehlende Eigenverantwortung: Institutionen, die von außen aufgesetzt werden, haben wenig Rückhalt. Zweitens geraten Geberländer in Zielkonflikte, wenn sie aus Sicherheits-, Wirtschafts- oder Migrationsinteressen autoritäre Regierungen unterstützen und damit ihre Glaubwürdigkeit verlieren. Drittens sind Programme oft zu kurzfristig, schlecht abgestimmt oder setzen auf Wahlen, bevor Staat und Rechtsstaat funktionieren. Viertens bieten autoritäre Mächte wie China oder Russland Kredite und Sicherheitszusammenarbeit ohne demokratische Bedingungen an.",
+      "Militärische Interventionen gelten als besonders problematischer Weg zur Demokratie. Sie können ein sicheres Umfeld schaffen, erzeugen aber oft Widerstand gegen „von außen aufgezwungene“ Ordnungen, wie die Erfahrungen in Afghanistan zeigen. Zivile Maßnahmen wirken langsamer, sind aber eher mit Eigenverantwortung vereinbar.",
+      "Eine realistische Einschätzung lautet daher: Demokratie lässt sich nicht exportieren, wohl aber fördern. Äußere Akteure können Räume öffnen, Verantwortliche schützen, Anreize setzen und Wissen teilen; ob Demokratie entsteht und bleibt, entscheiden die Menschen im Land. Im Labor kannst du verschiedene Kombinationen von Maßnahmen testen und ihre Wirkung vergleichen."
+    ],
+    "takeaway": "Demokratieförderung hat die besten Chancen, wenn innere Reformkräfte und langfristige äußere Unterstützung zusammenwirken. Hemmnisse sind fehlende Eigenverantwortung, Zielkonflikte der Geber, kurzfristige Programme und autoritäre Gegenangebote. Demokratie lässt sich fördern, aber nicht exportieren.",
+    "sourceIds": ["lehrplan-ga", "lehrplan-ea", "wiki-demokratiefoerderung", "idea", "bmz", "wiki-erweiterung"],
+    "figures": ["chancenHemmnisse"],
+    "lab": "demokratisierungsMixLab",
+    "quiz": {
+      "question": "Warum gilt Eigenverantwortung der Menschen im Land als entscheidend für Demokratisierung?",
+      "answer": "Weil Institutionen nur Bestand haben, wenn die Gesellschaft sie will und trägt; von außen aufgesetzte Ordnungen haben wenig Rückhalt.",
+      "wrong": [
+        "Weil äußere Akteure nach dem Völkerrecht keinerlei Unterstützung leisten dürfen.",
+        "Weil Demokratie nur in Ländern mit hohem Wohlstand möglich ist."
+      ],
+      "explanation": "Äußere Unterstützung ist erlaubt und kann helfen. Ohne inneren Rückhalt scheitern aber selbst gut ausgestattete Programme."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Chancen und Hemmnisse erkennen",
+      "instruction": "Ordne die Befunde als Chance oder Hemmnis für einen Demokratisierungsprozess ein.",
+      "categories": ["Chance", "Hemmnis"],
+      "entries": [
+        { "text": "Eine breite Protestbewegung fordert freie Wahlen und wird von Gewerkschaften getragen.", "target": 0, "feedback": "Innere Reformkräfte sind die wichtigste Chance." },
+        { "text": "Ein Geberland liefert Waffen an die Regierung, um Migration zu begrenzen, und schweigt zu Repression.", "target": 1, "feedback": "Zielkonflikte der Geber untergraben die Glaubwürdigkeit." },
+        { "text": "Die Aussicht auf einen EU-Beitritt motiviert Regierung und Bevölkerung zu Reformen.", "target": 0, "feedback": "Attraktive Anreize mit Rückhalt im Land wirken stark." },
+        { "text": "Ein autoritärer Staat bietet Kredite ohne jede Bedingung an.", "target": 1, "feedback": "Autoritäre Gegenangebote schwächen die Wirkung von Konditionalität." },
+        { "text": "Ein Förderprogramm endet nach zwei Jahren, obwohl die Reformen erst begonnen haben.", "target": 1, "feedback": "Kurzfristigkeit verhindert nachhaltige Wirkung." }
+      ],
+      "conclusion": "Die Bilanz hängt vom Zusammenspiel ab: Innere Kräfte, glaubwürdige Partner und langer Atem sind entscheidend."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Untersuche das Zusammenwirken innerer und äußerer Maßnahmen und erkläre zwei Chancen und zwei Hemmnisse für Demokratisierungsprozesse.",
+        "hints": ["Nutze ein Beispiel wie die EU-Osterweiterung oder Afghanistan.", "Achte auf Eigenverantwortung und Zielkonflikte."],
+        "model": "Bei der EU-Osterweiterung wirkten innere und äußere Maßnahmen zusammen: Die Gesellschaften wollten nach 1989 Demokratie und Marktwirtschaft, und die Aussicht auf Mitgliedschaft gab ihnen einen starken Anreiz und Hilfe beim Aufbau von Institutionen. Diese Verbindung aus innerem Reformwillen und attraktiver Konditionalität ist die erste Chance, langfristige Begleitung die zweite. Hemmnisse zeigen sich dort, wo Demokratie von außen aufgesetzt wird und Eigenverantwortung fehlt, wie in Afghanistan, und wo Geberländer aus Eigeninteresse autoritäre Regierungen stützen und damit unglaubwürdig werden.",
+        "criteria": ["Zusammenwirken am Beispiel erklärt", "Zwei Chancen begründet", "Zwei Hemmnisse begründet"]
+      },
+      "2": {
+        "prompt": "Gewinne eine realistische Einschätzung: Diskutiere die These „Demokratie lässt sich nicht exportieren, aber fördern.“",
+        "hints": ["Prüfe Erfolge und Misserfolge von Demokratieförderung.", "Was können äußere Akteure leisten, was nicht?"],
+        "model": "Die These trifft zu. Misserfolge wie in Afghanistan zeigen, dass auch enorme militärische und finanzielle Mittel keine Demokratie schaffen, wenn die Bevölkerung die neue Ordnung nicht trägt und Ziele der Akteure widersprüchlich sind. Erfolge wie die EU-Osterweiterung zeigen aber, dass äußere Akteure viel bewirken können, wenn sie bestehende Reformkräfte unterstützen, glaubwürdige Anreize bieten und lange dabeibleiben. Äußere Förderung kann also Räume öffnen, schützen und begleiten, aber die Entscheidung für Demokratie nicht ersetzen. Deshalb sollte deutsche und europäische Politik auf Partnerschaft und Eigenverantwortung setzen statt auf schnelle Erfolge.",
+        "criteria": ["Erfolgs- und Misserfolgsbeispiel genutzt", "Möglichkeiten und Grenzen äußerer Akteure abgewogen", "Realistisches, begründetes Fazit"]
+      }
+    }
+  }
+]

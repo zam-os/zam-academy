@@ -1,0 +1,416 @@
+{
+  "curriculum": {
+    "gA": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/wirtschaft-und-recht/grundlegend",
+    "eA": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/wirtschaft-und-recht/erhoeht"
+  },
+  "checked": "2026-12-12",
+  "curriculum_sha256": {
+    "gA": "e43bfd1c3a26c8771c2ed90ec1240781fa81178bef752bb54d53ff71761c0b98",
+    "eA": "a9e2ee4251cd18d08f5a60b139e6840c7eb213365097c06f7feaa24620f71bbf"
+  },
+  "hours": {
+    "gA": {
+      "1": 24,
+      "1.1": 18,
+      "1.2": 6,
+      "2": 18,
+      "2.1": 10,
+      "2.2": 8
+    },
+    "eA": {
+      "1": 48,
+      "1.1": 6,
+      "1.2": 26,
+      "1.3": 16,
+      "2": 36,
+      "2.1": 14,
+      "2.2": 16,
+      "2.3": 6
+    }
+  },
+  "rows": [
+    {
+      "track": "gA",
+      "lb": "1.1",
+      "competence": "vollziehen anhand konkreter Fälle die grundlegende Systematik des Rechts der Leistungsstörungen nach. Dabei ist ihnen die Intention des Gesetzgebers, einen gerechten Interessenausgleich herbeizuführen, bewusst.",
+      "lessons": [
+        "leistungsstoerungen"
+      ],
+      "status": "implemented",
+      "evidence": "Four statutory elements and remedies; legislative purpose of a second chance; interactive remedies lab."
+    },
+    {
+      "track": "gA",
+      "lb": "1.1",
+      "competence": "begründen in konkreten Fällen den Anspruch auf Schadensersatz neben der Leistung bei einer Nebenpflichtverletzung beim Kauf. Dabei greifen sie auf ihre rechtstechnischen Kompetenzen zurück und formulieren Texte juristisch fundiert zur Durchsetzung der Ansprüche.",
+      "lessons": [
+        "nebenpflicht"
+      ],
+      "status": "implemented",
+      "evidence": "Section 241(2) duty of care, liability for agents, and a written claim letter."
+    },
+    {
+      "track": "gA",
+      "lb": "1.1",
+      "competence": "begründen in konkreten Fällen Ansprüche bzw. Rechte zur verspäteten Leistung beim Kauf. Dabei greifen sie auf ihre rechtstechnischen Kompetenzen zurück und formulieren Texte juristisch fundiert zur Durchsetzung der Ansprüche bzw. Rechte.",
+      "lessons": [
+        "verzug"
+      ],
+      "status": "implemented",
+      "evidence": "Default by reminder or calendar date, delay damages, default interest and a written reminder with deadline."
+    },
+    {
+      "track": "gA",
+      "lb": "1.1",
+      "competence": "identifizieren in konkreten Fällen mangelhafte Leistungen beim Kauf. Dabei greifen sie auf die Systematik der Definition von Mangelfreiheit zurück.",
+      "lessons": [
+        "mangelbegriff"
+      ],
+      "status": "implemented",
+      "evidence": "Subjective, objective and assembly requirements, aliud, update duty and installation requirements."
+    },
+    {
+      "track": "gA",
+      "lb": "1.1",
+      "competence": "wählen bei Vorliegen eines Mangels beim Verbrauchsgüterkauf situationsgerecht Ansprüche bzw. Rechte aus. Dabei berücksichtigen sie die besondere Systematik des Gewährleistungsrechts beim Kauf.",
+      "lessons": [
+        "gewaehrleistung",
+        "verbrauchsgueterkauf"
+      ],
+      "status": "implemented",
+      "evidence": "Priority of cure, withdrawal, price reduction and damages, consumer deadline rule, with a rights lab."
+    },
+    {
+      "track": "gA",
+      "lb": "1.1",
+      "competence": "wenden ausgewählte Regelungen des Verbraucherschutzes auf konkrete Fallbeispiele an. Dabei sind sie sich der Intentionen des Gesetzgebers bewusst.",
+      "lessons": [
+        "verbrauchsgueterkauf",
+        "widerruf"
+      ],
+      "status": "implemented",
+      "evidence": "Burden-of-proof reversal, transport risk, deadline rule and the distance-selling withdrawal right."
+    },
+    {
+      "track": "gA",
+      "lb": "1.2",
+      "competence": "begründen anhand des Aufbaus einer Straftat die Strafbarkeit einer Handlung. Dabei prüfen sie das Vorliegen der objektiven und subjektiven Tatbestandsmerkmale.",
+      "lessons": [
+        "straftataufbau",
+        "diebstahl"
+      ],
+      "status": "implemented",
+      "evidence": "Three-stage structure with objective and subjective elements, applied to bodily harm and theft."
+    },
+    {
+      "track": "gA",
+      "lb": "1.2",
+      "competence": "beurteilen Rechtsfolgen von Straftaten im Hinblick auf verschiedene Strafzwecktheorien und Grundsätze der Strafzumessung.",
+      "lessons": [
+        "strafzwecke",
+        "strafzumessung"
+      ],
+      "status": "implemented",
+      "evidence": "Absolute and relative theories, section 46 sentencing factors, day fines, imprisonment and probation."
+    },
+    {
+      "track": "gA",
+      "lb": "2.1",
+      "competence": "stellen Auswirkungen von Entwicklungen des Preis- und Zinsniveaus auf private Haushalte, Unternehmen und den Staat dar. Dabei setzen sie auch ihre Kompetenzen zu volkswirtschaftlichen Modellen ein.",
+      "lessons": [
+        "preisniveau",
+        "inflation-folgen"
+      ],
+      "status": "implemented",
+      "evidence": "Basket and index, 2 % target, real interest and effects on households, firms and the state."
+    },
+    {
+      "track": "gA",
+      "lb": "2.1",
+      "competence": "beschreiben die intendierte Wirkungsweise konkreter expansiver oder kontraktiver geldpolitischer Maßnahmen. Dabei sind sie sich der Grenzen der Geldpolitik bewusst.",
+      "lessons": [
+        "geldpolitik-instrumente",
+        "geldpolitik-grenzen"
+      ],
+      "status": "implemented",
+      "evidence": "Key rates and asset purchases, expansive and contractive impulses, transmission lab and limits."
+    },
+    {
+      "track": "gA",
+      "lb": "2.1",
+      "competence": "vollziehen auf Grundlage monetärer und realwirtschaftlicher Größen geldpolitische Entscheidungen der Europäischen Zentralbank (EZB) nach, insbesondere mit Blick auf ihr Mandat.",
+      "lessons": [
+        "ezb-mandat",
+        "ezb-entscheidung"
+      ],
+      "status": "implemented",
+      "evidence": "Article 127 mandate and independence, economic and monetary indicators, situation lab."
+    },
+    {
+      "track": "gA",
+      "lb": "2.2",
+      "competence": "interpretieren die Leistungsbilanz vor dem Hintergrund des Ziels eines außenwirtschaftlichen Gleichgewichts. Dabei leiten sie ggf. mögliche volkswirtschaftliche Probleme ab .",
+      "lessons": [
+        "leistungsbilanz",
+        "aussenwirtschaftliches-gleichgewicht"
+      ],
+      "status": "implemented",
+      "evidence": "Four sub-balances, balance relative to GDP, problems of deficits and surpluses incl. imported inflation."
+    },
+    {
+      "track": "gA",
+      "lb": "2.2",
+      "competence": "stellen anhand konkreter Beispiele die gegenseitigen Wechselwirkungen zwischen Außenhandel und Wechselkursen dar. Dabei setzen sie auch ihre Kompetenzen zum Marktmodell ein.",
+      "lessons": [
+        "devisenmarkt",
+        "wechselkurs-wirkungen"
+      ],
+      "status": "implemented",
+      "evidence": "Foreign-exchange market model, causes of swings, export and import prices and feedback on the rate."
+    },
+    {
+      "track": "gA",
+      "lb": "2.2",
+      "competence": "diskutieren aus unterschiedlichen Perspektiven außenhandels- und währungspolitische Maßnahmen.",
+      "lessons": [
+        "handelspolitik"
+      ],
+      "status": "implemented",
+      "evidence": "Tariffs, quotas, subsidies, non-tariff barriers and currency interventions from several perspectives; tariff lab."
+    },
+    {
+      "track": "eA",
+      "lb": "1.1",
+      "competence": "identifizieren in Fallbeispielen Vertragstypen, zeigen die jeweiligen Pflichten der Vertragsparteien auf und grenzen sie dadurch vom Kauf ab.",
+      "lessons": [
+        "vertragstypen"
+      ],
+      "status": "implemented",
+      "evidence": "Contract for work, service contract and work-delivery contract distinguished from sale."
+    },
+    {
+      "track": "eA",
+      "lb": "1.1",
+      "competence": "vollziehen anhand konkreter Fälle die grundlegende Systematik des Rechts der Leistungsstörungen nach. Dabei ist ihnen die Intention des Gesetzgebers, einen gerechten Interessenausgleich herbeizuführen, bewusst.",
+      "lessons": [
+        "leistungsstoerungen"
+      ],
+      "status": "implemented",
+      "evidence": "Four statutory elements and remedies; legislative purpose of a second chance; interactive remedies lab."
+    },
+    {
+      "track": "eA",
+      "lb": "1.2",
+      "competence": "begründen in konkreten Fällen den Anspruch auf Schadensersatz neben der Leistung bei einer Nebenpflichtverletzung beim Kauf. Dabei greifen sie auf ihre rechtstechnischen Kompetenzen zurück und formulieren Texte juristisch fundiert zur Durchsetzung der Ansprüche.",
+      "lessons": [
+        "nebenpflicht"
+      ],
+      "status": "implemented",
+      "evidence": "Section 241(2) duty of care, liability for agents, and a written claim letter."
+    },
+    {
+      "track": "eA",
+      "lb": "1.2",
+      "competence": "begründen in konkreten Fällen Ansprüche bzw. Rechte zur verspäteten Leistung und Unmöglichkeit beim Kauf. Dabei sind sie sich der Intention des Gesetzgebers, einen Interessenausgleich herbeizuführen, bewusst, greifen auf ihre rechtstechnischen Kompetenzen zurück und formulieren Texte juristisch fundiert zur Durchsetzung der Ansprüche bzw. Rechte.",
+      "lessons": [
+        "verzug",
+        "unmoeglichkeit"
+      ],
+      "status": "implemented",
+      "evidence": "Default, delay damages, default interest, impossibility with loss of counter-performance and damages."
+    },
+    {
+      "track": "eA",
+      "lb": "1.2",
+      "competence": "erörtern im Zuge der Subsumtion die Erfüllung von Tatbestandsmerkmalen, die aufgrund des Sachverhalts einer Interpretation bzw. eines Abwägens bedarf. Dabei entwickeln sie ein vertieftes Verständnis für die juristische Arbeits- und Denkweise.",
+      "lessons": [
+        "auslegung"
+      ],
+      "status": "implemented",
+      "evidence": "Indeterminate legal terms, methods of interpretation and weighing arguments on materiality and reasonable deadlines."
+    },
+    {
+      "track": "eA",
+      "lb": "1.2",
+      "competence": "identifizieren in konkreten Fällen mangelhafte Leistungen beim Kauf. Dabei greifen sie auf die Systematik der Definition von Mangelfreiheit zurück.",
+      "lessons": [
+        "mangelbegriff"
+      ],
+      "status": "implemented",
+      "evidence": "Subjective, objective and assembly requirements, aliud, update duty and installation requirements."
+    },
+    {
+      "track": "eA",
+      "lb": "1.2",
+      "competence": "wählen bei Vorliegen eines Mangels beim Verbrauchsgüterkauf situationsgerecht Rechte bzw. Ansprüche aus. Dabei berücksichtigen sie die besondere Systematik des Gewährleistungsrechts beim Kauf.",
+      "lessons": [
+        "gewaehrleistung",
+        "verbrauchsgueterkauf"
+      ],
+      "status": "implemented",
+      "evidence": "Priority of cure, withdrawal, price reduction and damages, consumer deadline rule, with a rights lab."
+    },
+    {
+      "track": "eA",
+      "lb": "1.2",
+      "competence": "wenden ausgewählte Regelungen des Verbraucherschutzes auf konkrete Fallbeispiele an. Dabei sind sie sich der Intentionen des Gesetzgebers bewusst.",
+      "lessons": [
+        "verbrauchsgueterkauf",
+        "widerruf",
+        "agb"
+      ],
+      "status": "implemented",
+      "evidence": "Burden-of-proof reversal, transport risk, withdrawal right and the three-stage control of standard terms."
+    },
+    {
+      "track": "eA",
+      "lb": "1.2",
+      "competence": "zeigen an konkreten Beispielen das Spannungsverhältnis zwischen der Schutzfunktion rechtlicher Regelungen und der Vertragsfreiheit in der Sozialen Marktwirtschaft auf.",
+      "lessons": [
+        "vertragsfreiheit"
+      ],
+      "status": "implemented",
+      "evidence": "Freedom of contract against protective rules in the social market economy, with costs of protection."
+    },
+    {
+      "track": "eA",
+      "lb": "1.3",
+      "competence": "ordnen konkrete Fallbeispiele den Kategorien Ordnungswidrigkeiten und strafbare Handlungen zu. Dabei schätzen sie mögliche Rechtsfolgen ab und sind sich der Intention des Gesetzgebers bewusst.",
+      "lessons": [
+        "owi-straftat"
+      ],
+      "status": "implemented",
+      "evidence": "Administrative offences and fines versus crimes, misdemeanours and penalties."
+    },
+    {
+      "track": "eA",
+      "lb": "1.3",
+      "competence": "begründen anhand des Aufbaus einer Straftat die Strafbarkeit einer Handlung. Dabei prüfen sie das Vorliegen der objektiven und subjektiven Tatbestandsmerkmale.",
+      "lessons": [
+        "straftataufbau",
+        "diebstahl"
+      ],
+      "status": "implemented",
+      "evidence": "Three-stage structure with objective and subjective elements, applied to bodily harm and theft."
+    },
+    {
+      "track": "eA",
+      "lb": "1.3",
+      "competence": "beurteilen an konkreten Fallbeispielen Rechtfertigungs- und Entschuldigungsgründe vor dem Hintergrund von Gerechtigkeit und allgemeinen Wertvorstellungen.",
+      "lessons": [
+        "rechtfertigung",
+        "entschuldigung",
+        "radbruch"
+      ],
+      "status": "implemented",
+      "evidence": "Self-defence, necessity, excusing necessity, excessive self-defence and the Radbruch formula."
+    },
+    {
+      "track": "eA",
+      "lb": "1.3",
+      "competence": "beurteilen Rechtsfolgen von Straftaten vor dem Hintergrund rechtsstaatlicher Prinzipien im Hinblick auf verschiedene Strafzwecktheorien und Grundsätze der Strafzumessung, ggf. im Rahmen des Besuchs einer Gerichtsverhandlung .",
+      "lessons": [
+        "strafzwecke",
+        "strafzumessung",
+        "radbruch"
+      ],
+      "status": "supported",
+      "evidence": "Theories, sentencing, measures independent of guilt and rule-of-law principles; attending a court hearing stays outside the app (practice note)."
+    },
+    {
+      "track": "eA",
+      "lb": "2.1",
+      "competence": "stellen Auswirkungen von Entwicklungen des Preis- und Zinsniveaus auf private Haushalte, Unternehmen und den Staat dar. Dabei setzen sie auch ihre Kompetenzen zu volkswirtschaftlichen Modellen ein.",
+      "lessons": [
+        "preisniveau",
+        "inflation-folgen"
+      ],
+      "status": "implemented",
+      "evidence": "Basket and index, 2 % target, real interest and effects on households, firms and the state."
+    },
+    {
+      "track": "eA",
+      "lb": "2.1",
+      "competence": "beschreiben die intendierte Wirkungsweise konkreter expansiver oder kontraktiver geldpolitischer Maßnahmen. Dabei sind sie sich der Grenzen der Geldpolitik bewusst.",
+      "lessons": [
+        "geldpolitik-instrumente",
+        "geldpolitik-grenzen"
+      ],
+      "status": "implemented",
+      "evidence": "Key rates and asset purchases, expansive and contractive impulses, transmission lab and limits."
+    },
+    {
+      "track": "eA",
+      "lb": "2.1",
+      "competence": "bewerten auf Grundlage monetärer und realwirtschaftlicher Größen geldpolitische Entscheidungen der Europäischen Zentralbank (EZB) aus unterschiedlichen Perspektiven, insbesondere mit Blick auf ihr Mandat.",
+      "lessons": [
+        "ezb-mandat",
+        "ezb-entscheidung"
+      ],
+      "status": "implemented",
+      "evidence": "Mandate and independence; the eA extension evaluates decisions from the views of savers, borrowers, exporters and states."
+    },
+    {
+      "track": "eA",
+      "lb": "2.1",
+      "competence": "erörtern aktuelle Fragen zu Geld und Geldpolitik.",
+      "lessons": [
+        "geldfragen-aktuell"
+      ],
+      "status": "supported",
+      "evidence": "Crypto assets, cash, the digital euro and the monetary union examined against the functions of money; current research and debate stay in class."
+    },
+    {
+      "track": "eA",
+      "lb": "2.2",
+      "competence": "interpretieren die Leistungsbilanz vor dem Hintergrund des Ziels eines außenwirtschaftlichen Gleichgewichts. Dabei leiten sie ggf. mögliche volkswirtschaftliche Probleme, auch mit Blick auf die Kapitalbilanz, ab.",
+      "lessons": [
+        "leistungsbilanz",
+        "aussenwirtschaftliches-gleichgewicht"
+      ],
+      "status": "implemented",
+      "evidence": "Sub-balances, the eA extension on the financial account and problems of persistent imbalances."
+    },
+    {
+      "track": "eA",
+      "lb": "2.2",
+      "competence": "stellen anhand konkreter Beispiele die gegenseitigen Wechselwirkungen zwischen Außenhandel und Wechselkursen dar. Dabei setzen sie auch ihre Kompetenzen zum Marktmodell ein.",
+      "lessons": [
+        "devisenmarkt",
+        "wechselkurs-wirkungen"
+      ],
+      "status": "implemented",
+      "evidence": "Foreign-exchange market model, causes and effects, the eA extension on theoretical adjustment and the J-curve."
+    },
+    {
+      "track": "eA",
+      "lb": "2.2",
+      "competence": "diskutieren aus unterschiedlichen Perspektiven außenhandels- und währungspolitische Maßnahmen.",
+      "lessons": [
+        "handelspolitik"
+      ],
+      "status": "implemented",
+      "evidence": "Tariffs, quotas, subsidies, non-tariff barriers and currency interventions from several perspectives; tariff lab."
+    },
+    {
+      "track": "eA",
+      "lb": "2.2",
+      "competence": "beurteilen außenwirtschaftliche Entscheidungen aus spieltheoretischer Sicht. Dabei wenden sie grundlegende spieltheoretische Modelle und Strategien an.",
+      "lessons": [
+        "spieltheorie"
+      ],
+      "status": "implemented",
+      "evidence": "Prisoner’s dilemma, dominant strategy, Nash equilibrium and Pareto optimum in a payoff-matrix lab."
+    },
+    {
+      "track": "eA",
+      "lb": "2.3",
+      "competence": "entwickeln und erörtern Lösungsansätze für aktuelle komplexe gesamtwirtschaftliche Problemstellungen. Dabei greifen sie auf die bisher erworbenen Kompetenzen und volkwirtschaftlichen Kenntnisse in einer vertieften und vernetzenden Betrachtung zurück.",
+      "lessons": [
+        "vernetzte-probleme"
+      ],
+      "status": "supported",
+      "evidence": "A five-step method linking monetary and fiscal policy, groups and efficiency versus equity; current data research and discussion stay in class."
+    }
+  ]
+}

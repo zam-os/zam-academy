@@ -1,0 +1,347 @@
+{
+  "curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/12/pug",
+  "curriculum_sha256": "887748de389fb6646c631c2544a4ba09a627fa399d948486fb9fdaf83144fdf5",
+  "checked": "2026-12-13",
+  "school_type": "fos",
+  "grade": 12,
+  "subject": "pug",
+  "note": "Ein Fachlehrplan gilt für alle Ausbildungsrichtungen der Fachoberschule (gültig ab Schuljahr 2018/19). LB 1 hat keine eigenen Stunden; die Methodenkompetenzen werden in alle Lernbereiche integriert. In LB 3 ist neben dem Pflichtthema Gesellschaftsstruktur ein Wahlthema zu wählen, in LB 4 eines von drei Wahlmodulen, in LB 5 mindestens eine aktuelle Herausforderung. Das Paket bietet alle Wahlthemen und Wahlmodule an.",
+  "areas": [
+    {
+      "lb": "1",
+      "hours": null
+    },
+    {
+      "lb": "2",
+      "hours": 16
+    },
+    {
+      "lb": "3",
+      "hours": 16
+    },
+    {
+      "lb": "4",
+      "hours": 8
+    },
+    {
+      "lb": "5",
+      "hours": 16
+    }
+  ],
+  "optional_lessons": [],
+  "rows": [
+    {
+      "lb": "1",
+      "section": "PuG12 Lernbereich 1: Methodenkompetenzen",
+      "competence": "erfassen komplexe, z. T. wissenschaftliche Textquellen eigenständig, analysieren und interpretieren diese sicher und beurteilen sie unter gesellschaftspolitischen Gesichtspunkten.",
+      "lessons": [
+        "pf12-textquellen"
+      ],
+      "status": "implemented",
+      "evidence": "Kriterienkatalog Textquelle, Werkstatt Tatsache/Werturteil/Prognose, Schreibaufgaben zu Studien mit Interessenbezug; Quellenanalysen auch in den Lektionen zu Grundgesetz, Weimar und Verbänden."
+    },
+    {
+      "lb": "1",
+      "section": "PuG12 Lernbereich 1: Methodenkompetenzen",
+      "competence": "nutzen ihre Kenntnisse der Analyse visueller Quellen (z. B. Bilder, Fotografien, Schaubilder, Statistiken und Wahlplakate), um Manipulationsversuche zu durchschauen und diesen argumentativ zu begegnen.",
+      "lessons": [
+        "pf12-visuell"
+      ],
+      "status": "implemented",
+      "evidence": "Labor zur gekürzten y-Achse, Kriterienkatalog Schaubild/Statistik, Werkstatt zu Manipulationstechniken bei Statistiken, Fotos und Wahlplakaten, Gegenrede auf ein manipulatives Plakat."
+    },
+    {
+      "lb": "1",
+      "section": "PuG12 Lernbereich 1: Methodenkompetenzen",
+      "competence": "beurteilen die Aussage von politischen Karikaturen und vertreten dazu begründet eine eigene Position.",
+      "lessons": [
+        "pf12-karikatur"
+      ],
+      "status": "implemented",
+      "evidence": "Vierschritt beschreiben, deuten, Aussage, beurteilen; Symbolwerkstatt; Level-2-Aufgabe mit begründeter eigener Position. Echte Karikaturen bringt die Lehrkraft ein, die App zeigt keine urheberrechtlich geschützten Zeichnungen."
+    },
+    {
+      "lb": "1",
+      "section": "PuG12 Lernbereich 1: Methodenkompetenzen",
+      "competence": "analysieren zielgerichtet Karten zu aktuellen Themen, um zentrale aktuelle Probleme in schlüssigen Argumentationen zu erörtern und selbst Stellung zu beziehen.",
+      "lessons": [
+        "pf12-karten"
+      ],
+      "status": "implemented",
+      "evidence": "Labor zur Klassengrenze einer Choroplethenkarte, Kriterienkatalog Karte, Aufgabe zur Prüfung einer Kriminalitätskarte im Wahlkampf."
+    },
+    {
+      "lb": "1",
+      "section": "PuG12 Lernbereich 1: Methodenkompetenzen",
+      "competence": "beurteilen Film-, Ton- oder Nachrichtenquellen bezüglich deren Intentionen, Glaubwürdigkeit und Informationsgehalt und beziehen diese Erkenntnisse in ihren Prozess der Meinungsbildung mit ein.",
+      "lessons": [
+        "pf12-nachrichten"
+      ],
+      "status": "supported",
+      "evidence": "Kriterien Intention, Glaubwürdigkeit, Informationsgehalt; Werkstatt zur Absicht von Beiträgen; Aufgaben zu Deepfakes vor Wahlen. Die App spielt keine Film- oder Tonquellen ab; die Analyse konkreter Beiträge findet im Unterricht statt."
+    },
+    {
+      "lb": "1",
+      "section": "PuG12 Lernbereich 1: Methodenkompetenzen",
+      "competence": "beurteilen die Bedeutung politscher Reden und Aussagen bezüglich deren Auswirkung auf die eigene Lebenswelt und sind in der Lage, selbst an politischen Diskussionen aktiv teilzunehmen.",
+      "lessons": [
+        "pf12-reden"
+      ],
+      "status": "supported",
+      "evidence": "Kriterienkatalog Rede, Werkstatt Sachargument/Scheinargument, vorbereiteter Redebeitrag für die Schülervertretung. Die aktive Teilnahme an Diskussionen selbst findet im Unterricht statt."
+    },
+    {
+      "lb": "1",
+      "section": "PuG12 Lernbereich 1: Methodenkompetenzen",
+      "competence": "erfassen Informationen aus den Medien (z. B. Fachliteratur, Lexika, Internet) zu gesellschaftspolitischen Fragen und bewerten diese sicher hinsichtlich deren Intention und Gehalt.",
+      "lessons": [
+        "pf12-recherche"
+      ],
+      "status": "implemented",
+      "evidence": "Primär- und Sekundärquellen, seitliches Lesen, Umgang mit KI-Antworten, Kriterienkatalog Internetquelle; die Recherche selbst führen die Lernenden in den Level-2-Aufgaben durch."
+    },
+    {
+      "lb": "2",
+      "section": "PuG12 Lernbereich 2: Aktuelle Lebenswirklichkeiten im politischen System der Bundesrepublik Deutschland im Vergleich mit anderen Staaten",
+      "competence": "nutzen ihre Kenntnisse über Menschenbild und Wertgebundenheit des Grundgesetzes, um die gesellschaftlich-politische Praxis vor dem Hintergrund dieses gemeinsamen Wertekonsens zu beurteilen.",
+      "lessons": [
+        "pf12-menschenbild"
+      ],
+      "status": "implemented",
+      "evidence": "Art. 1 und Art. 79 Abs. 3 GG, Menschenbild der gemeinschaftsgebundenen Person, Luftsicherheitsgesetz 2006 und Existenzminimum 2010 als Praxisfälle, Werkstatt zur Vereinbarkeit von Fällen."
+    },
+    {
+      "lb": "2",
+      "section": "PuG12 Lernbereich 2: Aktuelle Lebenswirklichkeiten im politischen System der Bundesrepublik Deutschland im Vergleich mit anderen Staaten",
+      "competence": "wenden ihr Wissen über Wirksamkeit und Grenzen der Wehrhaftigkeit des Grundgesetzes an, um aktuellen politischen Gefahren reflektiert zu begegnen.",
+      "lessons": [
+        "pf12-wehrhaft"
+      ],
+      "status": "implemented",
+      "evidence": "Instrumente der wehrhaften Demokratie, Labor zum Prüfschema Parteiverbot (Potentialität, Art. 21 Abs. 3), Urteile 2017 und 2024, Grenzen und ergänzende Maßnahmen gegen aktuelle Gefahren."
+    },
+    {
+      "lb": "2",
+      "section": "PuG12 Lernbereich 2: Aktuelle Lebenswirklichkeiten im politischen System der Bundesrepublik Deutschland im Vergleich mit anderen Staaten",
+      "competence": "beurteilen anhand eines Vergleichs des Grundgesetzes mit einer historischen und einer weiteren aktuellen Verfassung den Einfluss verschiedener Verfassungsprinzipien auf die Lebensrealität des Einzelnen im Alltag.",
+      "lessons": [
+        "pf12-weimar",
+        "pf12-usa",
+        "pf12-prinzipien"
+      ],
+      "status": "implemented",
+      "evidence": "Vergleich mit der Weimarer Reichsverfassung (historisch) und der Verfassung der USA (aktuell); Verfassungsprinzipien des Art. 20 GG und Grundrechte an Alltagssituationen."
+    },
+    {
+      "lb": "2",
+      "section": "PuG12 Lernbereich 2: Aktuelle Lebenswirklichkeiten im politischen System der Bundesrepublik Deutschland im Vergleich mit anderen Staaten",
+      "competence": "bewerten das Zusammenspiel und die gegenseitige Kontrolle der Verfassungsorgane der Bundesrepublik, um zu beurteilen, inwieweit das politische System in der Lage ist, auf aktuelle politische und gesellschaftliche Herausforderungen zu reagieren.",
+      "lessons": [
+        "pf12-organe",
+        "pf12-gesetzgebung",
+        "pf12-kontrolle"
+      ],
+      "status": "implemented",
+      "evidence": "Fünf Verfassungsorgane, Labore zum Bundesrat (Art. 77 GG) und zu Minderheitenrechten (Art. 39, 44, 94 GG), Beurteilung der Reaktionsfähigkeit an Pandemie 2020 und GEG-Eilantrag 2023."
+    },
+    {
+      "lb": "2",
+      "section": "PuG12 Lernbereich 2: Aktuelle Lebenswirklichkeiten im politischen System der Bundesrepublik Deutschland im Vergleich mit anderen Staaten",
+      "competence": "nutzen einen Vergleich der grundsätzlichen Ziele und aktuellen Positionen von Parteien zur Entwicklung eigener politischer Standpunkte, um bei Wahlen und Abstimmungen entsprechend ihrer persönlichen politischen Überzeugung eine gesicherte und begründete Entscheidung zu treffen.",
+      "lessons": [
+        "pf12-parteien",
+        "pf12-wahlen",
+        "pf12-volksentscheid"
+      ],
+      "status": "implemented",
+      "evidence": "Funktionen und Programme der Parteien, Labor nach der Rechenregel des Wahl-O-Mat mit erfundenen Modellparteien, Wahlrecht 2023 mit Labor zur Zweitstimmendeckung, Volksgesetzgebung in Bayern. Aktuelle Parteipositionen recherchieren die Lernenden in Programmen und im Wahl-O-Mat."
+    },
+    {
+      "lb": "2",
+      "section": "PuG12 Lernbereich 2: Aktuelle Lebenswirklichkeiten im politischen System der Bundesrepublik Deutschland im Vergleich mit anderen Staaten",
+      "competence": "analysieren den Einfluss von Interessensverbänden auf politische Entscheidungsprozesse, um Vorzüge und Gefahren im Hinblick auf das freie Mandat, die Interessen gesellschaftlicher Gruppen und die repräsentative Demokratie zu bewerten.",
+      "lessons": [
+        "pf12-verbaende"
+      ],
+      "status": "implemented",
+      "evidence": "Verbandsarten, Lobbyregister, § 108e StGB, freies Mandat nach Art. 38 GG; Werkstatt legitim/problematisch/strafbar."
+    },
+    {
+      "lb": "3",
+      "section": "PuG12 Lernbereich 3: Gesellschaftliche Lebenswirklichkeiten des Einzelnen",
+      "competence": "bewerten anhand des Vergleiches der Gestaltungsmöglichkeiten des Einzelnen in Deutschland und anderen Ländern das pluralistische Wesen der deutschen Gesellschaft.",
+      "lessons": [
+        "pf12-pluralismus",
+        "pf12-gesellschaftsmodelle"
+      ],
+      "status": "implemented",
+      "evidence": "Pluralismus und Individualisierung, Gestaltungsmöglichkeiten des Einzelnen in Deutschland und Russland im Vergleich, Klassen-, Schicht- und Milieumodelle."
+    },
+    {
+      "lb": "3",
+      "section": "PuG12 Lernbereich 3: Gesellschaftliche Lebenswirklichkeiten des Einzelnen",
+      "competence": "beurteilen, ausgehend von ihrer Kenntnis unterschiedlicher Lebenswirklichkeiten, die Chancen und Grenzen der individuellen Lebensplanung in einem freiheitlichen, demokratisch und sozial verfassten Staat.",
+      "lessons": [
+        "pf12-lebensplanung",
+        "pf12-ungleichheit"
+      ],
+      "status": "implemented",
+      "evidence": "Berufsfreiheit, Bildungswege der FOS, BAföG; soziale Herkunft und Armutsgefährdung (Labor zur Schwelle von 60 % des Medians) als Grenzen."
+    },
+    {
+      "lb": "3",
+      "section": "PuG12 Lernbereich 3: Gesellschaftliche Lebenswirklichkeiten des Einzelnen",
+      "competence": "analysieren anhand gegenwärtiger Beispiele den gesellschaftlichen Wandel als ein typisches Kennzeichen moderner Gesellschaften, um Konsequenzen für persönliche Werthaltungen und die eigene Lebensgestaltung zu diskutieren und zu bewerten.",
+      "lessons": [
+        "pf12-wandel",
+        "pf12-geschlechterrollen",
+        "pf12-migration",
+        "pf12-lebensalter",
+        "pf12-sozialisation"
+      ],
+      "status": "implemented",
+      "evidence": "Wertewandel, Demografie, Digitalisierung und Lebensformen als Pflichtlektion; die vier Wahlthemen des Lehrplans (Geschlechterrollen, Migration, Lebensalter, Sozialisation und Bildung) je als eigene Lektion. Der Lehrplan verlangt neben der Gesellschaftsstruktur ein Wahlthema."
+    },
+    {
+      "lb": "4.1",
+      "section": "PuG12 4.1 Medien in der Bundesrepublik Deutschland im Vergleich zu Medien in anderen zeitgenössischen Gesellschaften (optional)",
+      "competence": "bewerten anhand eines Vergleichs die Funktion von Medien in verschiedenen zeitgenössischen Gesellschaften.",
+      "lessons": [
+        "pf12-medienfunktionen"
+      ],
+      "status": "implemented",
+      "evidence": "Funktionen der Medien in Deutschland, China und Russland im Vergleich.",
+      "choice": "Wahlmodul 4.1"
+    },
+    {
+      "lb": "4.1",
+      "section": "PuG12 4.1 Medien in der Bundesrepublik Deutschland im Vergleich zu Medien in anderen zeitgenössischen Gesellschaften (optional)",
+      "competence": "nutzen ihre Kenntnisse über die Unterschiede zwischen Gesellschaften im Bereich Medien, um zu beurteilen, welche Probleme und Chancen sich aus den divergierenden Realitäten für den Einzelnen und die politische und gesellschaftliche Ordnung ergeben.",
+      "lessons": [
+        "pf12-medienfunktionen",
+        "pf12-medienordnung"
+      ],
+      "status": "implemented",
+      "evidence": "Chancen und Probleme für den Einzelnen: Algorithmen, Politikvermittlung, Medienkonzentration in Ungarn, kommerzieller Markt der USA.",
+      "choice": "Wahlmodul 4.1"
+    },
+    {
+      "lb": "4.1",
+      "section": "PuG12 4.1 Medien in der Bundesrepublik Deutschland im Vergleich zu Medien in anderen zeitgenössischen Gesellschaften (optional)",
+      "competence": "analysieren die Auswirkungen ordnungspolitischer Entscheidungen auf Medien in verschiedenen Gesellschaften, um deren Folgen auf die Lebenswelt des Einzelnen zu beurteilen.",
+      "lessons": [
+        "pf12-medienordnung"
+      ],
+      "status": "implemented",
+      "evidence": "Duales Rundfunksystem, Staatsferne, Art. 111a BV und BLM (Medienstandort Bayern), Gesetz über digitale Dienste der EU.",
+      "choice": "Wahlmodul 4.1"
+    },
+    {
+      "lb": "4.2",
+      "section": "PuG12 4.2 Kunst und Kultur in der Bundesrepublik Deutschland im Vergleich zu Kunst und Kultur in anderen zeitgenössischen Gesellschaften (optional)",
+      "competence": "bewerten anhand eines Vergleichs die Funktionen von Kunst und Kultur in verschiedenen zeitgenössischen Gesellschaften.",
+      "lessons": [
+        "pf12-kultur",
+        "pf12-kunstfreiheit"
+      ],
+      "status": "implemented",
+      "evidence": "Enger und weiter Kulturbegriff, Funktionen von Kunst und Kultur in freien und autoritären Gesellschaften.",
+      "choice": "Wahlmodul 4.2"
+    },
+    {
+      "lb": "4.2",
+      "section": "PuG12 4.2 Kunst und Kultur in der Bundesrepublik Deutschland im Vergleich zu Kunst und Kultur in anderen zeitgenössischen Gesellschaften (optional)",
+      "competence": "nutzen ihre Kenntnisse über die Unterschiede zwischen Gesellschaften im Bereich Kunst und Kultur, um zu beurteilen, welche Probleme und Chancen sich aus den divergierenden Realitäten für den Einzelnen sowie die politische und gesellschaftliche Ordnung ergeben.",
+      "lessons": [
+        "pf12-kultur",
+        "pf12-kunstfreiheit"
+      ],
+      "status": "implemented",
+      "evidence": "Alltags- und Jugendkultur, Regionalkulturen in Bayern, Lage von Künstlern in Russland und China.",
+      "choice": "Wahlmodul 4.2"
+    },
+    {
+      "lb": "4.2",
+      "section": "PuG12 4.2 Kunst und Kultur in der Bundesrepublik Deutschland im Vergleich zu Kunst und Kultur in anderen zeitgenössischen Gesellschaften (optional)",
+      "competence": "analysieren die Auswirkungen ordnungspolitischer Entscheidungen auf Kunst und Kultur in verschiedenen Gesellschaften, um deren Folgen auf die Lebenswelt des Einzelnen zu beurteilen.",
+      "lessons": [
+        "pf12-kunstfreiheit"
+      ],
+      "status": "implemented",
+      "evidence": "Art. 5 Abs. 3 GG, Mephisto-Beschluss, Kulturförderung nach Art. 140 BV, Zensur und Verfolgung in autoritären Staaten.",
+      "choice": "Wahlmodul 4.2"
+    },
+    {
+      "lb": "4.3",
+      "section": "PuG12 4.3 Wirtschaft in der Bundesrepublik Deutschland im Vergleich zur Wirtschaft in anderen zeitgenössischen Gesellschaften (optional)",
+      "competence": "bewerten anhand eines Vergleichs die Funktionen der Wirtschaft in verschiedenen zeitgenössischen Gesellschaften.",
+      "lessons": [
+        "pf12-wirtschaftssysteme"
+      ],
+      "status": "implemented",
+      "evidence": "Idealtypen und Realtypen: Soziale Marktwirtschaft, USA, China.",
+      "choice": "Wahlmodul 4.3"
+    },
+    {
+      "lb": "4.3",
+      "section": "PuG12 4.3 Wirtschaft in der Bundesrepublik Deutschland im Vergleich zur Wirtschaft in anderen zeitgenössischen Gesellschaften (optional)",
+      "competence": "nutzen ihre Kenntnisse über die Unterschiede zwischen Gesellschaften im wirtschaftlichen Bereich, um zu beurteilen, welche Probleme und Chancen sich aus den divergierenden Realitäten für den Einzelnen und die politische und gesellschaftliche Ordnung ergeben.",
+      "lessons": [
+        "pf12-wirtschaftssysteme",
+        "pf12-arbeitswelt"
+      ],
+      "status": "implemented",
+      "evidence": "Freiheiten und Risiken des Einzelnen in den Systemen; unterschiedliche Realitäten der Arbeitswelt.",
+      "choice": "Wahlmodul 4.3"
+    },
+    {
+      "lb": "4.3",
+      "section": "PuG12 4.3 Wirtschaft in der Bundesrepublik Deutschland im Vergleich zur Wirtschaft in anderen zeitgenössischen Gesellschaften (optional)",
+      "competence": "analysieren die Auswirkungen ordnungspolitischer Entscheidungen auf die Wirtschaft in verschiedenen Gesellschaften, um deren Folgen auf die Lebenswelt des Einzelnen zu beurteilen.",
+      "lessons": [
+        "pf12-arbeitswelt",
+        "pf12-wirtschaftssysteme"
+      ],
+      "status": "implemented",
+      "evidence": "Tarifautonomie, Mitbestimmung, Mindestlohn (13,90 € seit 2026), Globalisierung, Strukturwandel und Wirtschaftsstandort Bayern.",
+      "choice": "Wahlmodul 4.3"
+    },
+    {
+      "lb": "5",
+      "section": "PuG12 Lernbereich 5: Aktuelle internationale Herausforderungen und deren Einfluss auf die Lebenswirklichkeiten in Staat und Gesellschaft",
+      "competence": "analysieren ausgewählte aktuelle Konfliktfelder internationaler Politik und ihre wichtigsten Akteure, um die Wirksamkeit und Grenzen internationaler Organisationen zu beurteilen.",
+      "lessons": [
+        "pf12-konfliktfelder",
+        "pf12-uno",
+        "pf12-eu-akteur",
+        "pf12-ngos"
+      ],
+      "status": "implemented",
+      "evidence": "Konfliktanalyse am russischen Angriffskrieg, Labor zur Abstimmung im Sicherheitsrat, EU (GASP) und UNO als Organisationen, NGOs. Die Recherche zur aktuellen Lage eines Konflikts geschieht in der Level-1-Aufgabe."
+    },
+    {
+      "lb": "5",
+      "section": "PuG12 Lernbereich 5: Aktuelle internationale Herausforderungen und deren Einfluss auf die Lebenswirklichkeiten in Staat und Gesellschaft",
+      "competence": "beurteilen die Rolle Deutschlands in der internationalen Politik und seine Einflussmöglichkeiten auf und innerhalb internationaler Organisationen im Spannungsverhältnis zwischen Anspruch und Umsetzbarkeit.",
+      "lessons": [
+        "pf12-deutschland-rolle",
+        "pf12-eu-akteur",
+        "pf12-uno"
+      ],
+      "status": "implemented",
+      "evidence": "Deutschland in UNO, EU und NATO, Zeitenwende, 0,7-Prozent-Ziel, Den-Haag-Ziel 2025."
+    },
+    {
+      "lb": "5",
+      "section": "PuG12 Lernbereich 5: Aktuelle internationale Herausforderungen und deren Einfluss auf die Lebenswirklichkeiten in Staat und Gesellschaft",
+      "competence": "bewerten anhand eines aktuellen Beispiels die Auswirkungen globaler Herausforderungen auf den Einzelnen und die Gesellschaft und leiten daraus Handlungsmöglichkeiten ab.",
+      "lessons": [
+        "pf12-globalisierung",
+        "pf12-oekologie",
+        "pf12-bevoelkerung"
+      ],
+      "status": "implemented",
+      "evidence": "Drei aktuelle Herausforderungen des Lehrplans (mindestens eine ist zu behandeln) mit Auswirkungen auf Einzelne und Handlungsmöglichkeiten; Labor zum natürlichen Bevölkerungswachstum."
+    }
+  ]
+}

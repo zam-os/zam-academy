@@ -1,0 +1,622 @@
+[
+  {
+    "id": "fe-feldlinien",
+    "stages": {
+      "T": "fe"
+    },
+    "title": "Feldlinien lesen und zeichnen",
+    "period": "Ph12 LB 3 (T) · Klassische Felder",
+    "intro": "Vergleiche das Feld einer Einzelquelle mit dem Feld eines Dipols.",
+    "paragraphs": [
+      "Eine Feldlinie ist tangential zur Feldrichtung. Zeichne zunächst an einigen Punkten die Richtung der Kraft auf eine positive Probeladung ein. Addiere dort die Feldvektoren der einzelnen Quellen und verbinde die Tangenten zu Linien.",
+      "Elektrische Feldlinien beginnen an positiven und enden an negativen Ladungen oder im Unendlichen. Magnetische Feldlinien sind geschlossen. Außerhalb eines Stabmagneten verlaufen sie von Nord nach Süd. Parallele Linien mit gleicher Dichte kennzeichnen ein homogenes Feld.",
+      "Beispiel. Zwischen zwei gleich großen entgegengesetzten Punktladungen zeigen die Feldvektoren auf der Verbindungsachse beide zur negativen Ladung."
+    ],
+    "takeaway": "Bei der Überlagerung addierst du Feldvektoren am selben Punkt.",
+    "formulas": [],
+    "sourceIds": [
+      "lp-fe"
+    ],
+    "quiz": {
+      "question": "Warum schneiden sich Feldlinien an regulären Punkten nicht?",
+      "answer": "Die Feldrichtung ist dort eindeutig.",
+      "wrong": [
+        "Die Linien stoßen einander ab.",
+        "Es gibt dort keine Probeladung."
+      ],
+      "explanation": "Zwei sich schneidende Linien würden verschiedene Tangenten am selben Punkt angeben."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Elektrisch oder Magnetisch?",
+      "instruction": "Ordne die Beobachtungen zu und prüfe deine Begründung.",
+      "categories": [
+        "Elektrisch",
+        "Magnetisch"
+      ],
+      "entries": [
+        {
+          "text": "Linie geht von einer positiven zur negativen Quelle",
+          "target": 0,
+          "feedback": "Ladungen können Quellen und Senken sein."
+        },
+        {
+          "text": "Geschlossene Linien um einen Leiter",
+          "target": 1,
+          "feedback": "Ein Strom erzeugt ein umlaufendes Magnetfeld."
+        },
+        {
+          "text": "Pfeil zeigt die Kraft auf eine positive Probeladung",
+          "target": 0,
+          "feedback": "So ist die elektrische Feldrichtung definiert."
+        }
+      ],
+      "conclusion": "Bei der Überlagerung addierst du Feldvektoren am selben Punkt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wähle im Modell den Dipol. Zeichne auf Papier je einen Feldpfeil in der Mitte der Verbindungsstrecke und rechts von der negativen Ladung. Begründe ihre Richtung.",
+        "hints": [
+          "Ein positiver Quellkörper zeigt von sich weg, ein negativer zu sich hin.",
+          "Vergleiche auf der rechten Seite die Abstände zu den Ladungen."
+        ],
+        "model": "In der Mitte zeigen beide Einzelbeiträge von der positiven zur negativen Ladung. Rechts von der negativen Ladung zeigt das Gesamtfeld zu ihr, weil ihr näherer Beitrag dort stärker ist.",
+        "criteria": [
+          "Beide Beiträge zeigen in der Mitte zu Minus",
+          "Rechts überwiegt der nähere Beitrag",
+          "Richtungen der resultierenden Feldpfeile stimmen"
+        ]
+      },
+      "2": {
+        "prompt": "Zwei gleich große positive Ladungen liegen symmetrisch. Begründe die Feldstärke in der Mitte und skizziere die Symmetrie des Bildes.",
+        "hints": [
+          "Zeichne die Einzelbeiträge jeder Quelle vor der Summe.",
+          "Überprüfe, welche Größen sich gegenüber dem Beispiel verändert haben."
+        ],
+        "model": "Die beiden Felder sind gleich groß und entgegengesetzt, also ist E = 0. Die Anordnung besitzt Spiegelung an der Mittelsenkrechten und der Verbindungsgeraden.",
+        "criteria": [
+          "Gleiche Beträge",
+          "Gegenrichtungen",
+          "Spiegelsymmetrie"
+        ]
+      }
+    },
+    "model": "fe-feldlinien"
+  },
+  {
+    "id": "fe-coulomb",
+    "stages": {
+      "T": "fe"
+    },
+    "title": "Coulombkraft und elektrische Feldstärke",
+    "period": "Ph12 LB 3 (T) · Klassische Felder",
+    "intro": "Lies aus dem Abstand zur Ladung den Verlauf der Feldstärke ab.",
+    "paragraphs": [
+      "Zwei punktförmige Ladungen ziehen sich bei ungleichen Vorzeichen an und stoßen sich bei gleichen ab. Die Kraft wirkt entlang ihrer Verbindung.",
+      "Eine kleine positive Probeladung q erfährt F = qE. Das Feld einer Punktladung Q ist radial. Der Feldstärkebetrag sinkt quadratisch mit wachsendem Abstand.",
+      "Beispiel. Bei E = 400 N/C wirken auf eine Probeladung von 5 µC genau 2 mN."
+    ],
+    "takeaway": "Die elektrische Feldstärke gibt die Kraft pro positiver Probeladung an.",
+    "formulas": [
+      "F = k |Qq|/r² (Kraftbetrag)",
+      "E = F/q (vektoriell)",
+      "k ≈ 8,99 · 10⁹ N·m²/C²"
+    ],
+    "sourceIds": [
+      "lp-fe"
+    ],
+    "quiz": {
+      "question": "Was ändert sich bei doppeltem Abstand zu einer isolierten Punktladung?",
+      "answer": "Der Feldstärkebetrag sinkt auf ein Viertel.",
+      "wrong": [
+        "Er sinkt auf die Hälfte.",
+        "Er vervierfacht sich."
+      ],
+      "explanation": "Das Coulombfeld folgt einem Abstandsgesetz mit 1/r²."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Anziehung oder Abstoßung?",
+      "instruction": "Ordne die Beobachtungen zu und prüfe deine Begründung.",
+      "categories": [
+        "Anziehung",
+        "Abstoßung"
+      ],
+      "entries": [
+        {
+          "text": "Positive und negative Ladung",
+          "target": 0,
+          "feedback": "Die Vorzeichen sind verschieden."
+        },
+        {
+          "text": "Zwei negative Ladungen",
+          "target": 1,
+          "feedback": "Die Vorzeichen sind gleich."
+        },
+        {
+          "text": "Negative Probeladung vor positiver Quelle",
+          "target": 0,
+          "feedback": "Die Kraft zeigt entgegen der elektrischen Feldrichtung."
+        }
+      ],
+      "conclusion": "Die elektrische Feldstärke gibt die Kraft pro positiver Probeladung an."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche im Modell die elektrische Feldstärke bei 0,10 m und 0,30 m Abstand. Erkläre das Verhältnis der Beträge.",
+        "hints": [
+          "Lies die Werte der Punktladung ab.",
+          "Quadriere den Faktor, um den sich der Abstand ändert."
+        ],
+        "model": "Bei 0,10 m beträgt E 899 N/C, bei 0,30 m rund 99,9 N/C. Der Feldstärkebetrag sinkt bei dreifachem Abstand auf ein Neuntel, weil E proportional zu 1/r² ist.",
+        "criteria": [
+          "899 N/C bei 0,10 m",
+          "Rund 99,9 N/C bei 0,30 m",
+          "Ein Neuntel wegen 1/r²"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Probeladung von −2 µC befindet sich in einem waagerecht nach rechts gerichteten Feld von 500 N/C. Gib Betrag und Richtung der Kraft an.",
+        "hints": [
+          "Rechne erst mit dem Betrag, bestimme dann die Richtung.",
+          "Überprüfe, welche Größen sich gegenüber dem Beispiel verändert haben."
+        ],
+        "model": "Der Betrag ist 1 mN. Die Kraft zeigt nach links, denn bei negativem q zeigt qE entgegen E.",
+        "criteria": [
+          "µC umrechnen",
+          "1 mN",
+          "Richtung nach links"
+        ]
+      }
+    },
+    "model": "fe-coulomb",
+    "calculation": "fe-coulomb"
+  },
+  {
+    "id": "fe-potenzial",
+    "stages": {
+      "T": "fe"
+    },
+    "title": "Homogenes Feld, Arbeit und Potenzial",
+    "period": "Ph12 LB 3 (T) · Klassische Felder",
+    "intro": "Verfolge, wie sich das elektrische Potenzial zwischen zwei Platten ändert.",
+    "paragraphs": [
+      "Im homogenen Feld ist E konstant. Wird eine Ladung längs der Feldrichtung um Δs verschoben, verrichtet das Feld die Arbeit qEΔs. Die Änderung der potenziellen Energie ist ΔEₚ = −qEΔs.",
+      "Das elektrische Potenzial φ = Eₚ/q beschreibt Energie pro Ladung. Entlang der Feldrichtung ist Δφ = −EΔs. Die Feldstärke ist der negative örtliche Potenzialgradient. Zwischen idealen Platten mit Abstand d gilt |E| = |U|/d.",
+      "Im homogenen Schwerefeld gilt ein ähnlicher Zusammenhang. Das Gravitationspotenzial nahe der Erdoberfläche wächst mit der Höhe um gΔh. Die Feldstärke g zeigt in Richtung abnehmenden Potenzials, also nach unten.",
+      "Beispiel. Bei 60 V und 3 cm Plattenabstand beträgt das Feld 2.000 V/m. Nach halber Strecke in Feldrichtung ist das Potenzial um 30 V gesunken."
+    ],
+    "takeaway": "Entlang der elektrischen Feldrichtung nimmt das Potenzial ab. Auf einer Äquipotenzialfläche bleibt es gleich.",
+    "formulas": [
+      "φ = Eₚ/q",
+      "Uₐᵦ = φₐ − φᵦ",
+      "Δφ = −EΔs (entlang des Feldes)",
+      "|E| = |U|/d (homogenes Plattenfeld)"
+    ],
+    "sourceIds": [
+      "lp-fe"
+    ],
+    "quiz": {
+      "question": "Auf welchem Weg verrichtet das homogene Feld keine Arbeit?",
+      "answer": "Bei einer Verschiebung senkrecht zur Feldrichtung.",
+      "wrong": [
+        "Bei einer Verschiebung entlang der Feldrichtung.",
+        "Bei jeder Bewegung einer geladenen Probe."
+      ],
+      "explanation": "Der Weg hat dann keine Komponente in Richtung der Kraft."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Potenzialdifferenz null oder Potenzial fällt?",
+      "instruction": "Ordne die Beobachtungen zu und prüfe deine Begründung.",
+      "categories": [
+        "Potenzialdifferenz null",
+        "Potenzial fällt"
+      ],
+      "entries": [
+        {
+          "text": "Weg parallel zu den Kondensatorplatten",
+          "target": 0,
+          "feedback": "Der Weg verläuft auf einer Äquipotenzialfläche."
+        },
+        {
+          "text": "Weg von der Plus- zur Minusplatte",
+          "target": 1,
+          "feedback": "Der Weg zeigt entlang des Feldes."
+        },
+        {
+          "text": "Weg innerhalb derselben Äquipotenzialfläche",
+          "target": 0,
+          "feedback": "Jeder Punkt hat dasselbe Potenzial."
+        }
+      ],
+      "conclusion": "Entlang der elektrischen Feldrichtung nimmt das Potenzial ab. Auf einer Äquipotenzialfläche bleibt es gleich."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle den Weg im Plattenfeldmodell auf 2 cm. Lies das Potenzial bei 60 V Plattenspannung ab und bestimme seine Änderung vom Startpunkt an.",
+        "hints": [
+          "Vergleiche die 60-V-Linie bei 0 cm und 2 cm.",
+          "Die Differenz ist Endpotenzial minus Startpotenzial."
+        ],
+        "model": "Das Potenzial beträgt dort 36 V. An der Plusplatte waren es 60 V, es ist also um 24 V gesunken. Bei konstantem Plattenfeld sinkt das Potenzial linear mit dem Weg in Feldrichtung.",
+        "criteria": [
+          "36 V am gewählten Punkt",
+          "Änderung −24 V",
+          "Linearer Abfall bei konstantem Feld"
+        ]
+      },
+      "2": {
+        "prompt": "Im homogenen Feld von 200 V/m bewegt sich eine positive Ladung um 3 cm in Feldrichtung und danach um 4 cm senkrecht dazu. Wie ändert sich φ?",
+        "hints": [
+          "Projiziere den Weg auf die Richtung des Felds.",
+          "Überprüfe, welche Größen sich gegenüber dem Beispiel verändert haben."
+        ],
+        "model": "φ sinkt um 6 V. Nur die 0,03 m entlang des Feldes tragen zur Differenz bei.",
+        "criteria": [
+          "Schritt entlang E",
+          "Senkrechter Schritt ohne Beitrag",
+          "Abnahme um 6 V"
+        ]
+      }
+    },
+    "model": "fe-potenzial",
+    "calculation": "fe-potenzial"
+  },
+  {
+    "id": "fe-magnet",
+    "stages": {
+      "T": "fe"
+    },
+    "title": "Magnetfeld und Kraft auf einen Leiter",
+    "period": "Ph12 LB 3 (T) · Klassische Felder",
+    "intro": "Ändere den Winkel zwischen Leiter und Magnetfeld.",
+    "paragraphs": [
+      "Magnetische Feldlinien laufen geschlossen. Der Vektor B beschreibt Betrag und Richtung der magnetischen Flussdichte. Eine gerade Leiterstrecke der Länge ℓ mit Strom I im homogenen Feld erfährt die Kraft Iℓ × B, wobei der Längenvektor in technische Stromrichtung zeigt.",
+      "Setze bei der Drei-Finger-Regel der rechten Hand den Daumen in technische Stromrichtung und den Zeigefinger in Richtung B. Der Mittelfinger zeigt die Kraft. Senkrecht zum Feld ist F maximal, parallel ist sie null.",
+      "Beispiel. Bei I = 2 A, ℓ = 0,05 m und B = 0,4 T stehen Leiter und Feld senkrecht. Dann ist F = 0,04 N."
+    ],
+    "takeaway": "Die Kraft steht senkrecht auf Stromrichtung und Magnetfeld.",
+    "formulas": [
+      "F = B I ℓ sin α",
+      "B = F/(Iℓ) (bei 90°)"
+    ],
+    "sourceIds": [
+      "lp-fe"
+    ],
+    "quiz": {
+      "question": "Wann verschwindet die Kraft auf den Leiter trotz Strom und Magnetfeld?",
+      "answer": "Wenn der Leiter parallel zum Feld steht.",
+      "wrong": [
+        "Wenn Leiter und Feld senkrecht stehen.",
+        "Wenn die technische Stromrichtung umgekehrt wird."
+      ],
+      "explanation": "Für parallele Vektoren verschwindet das Kreuzprodukt."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Kraft null oder Kraft maximal?",
+      "instruction": "Ordne die Beobachtungen zu und prüfe deine Begründung.",
+      "categories": [
+        "Kraft null",
+        "Kraft maximal"
+      ],
+      "entries": [
+        {
+          "text": "Leiter entlang der Feldlinien",
+          "target": 0,
+          "feedback": "Der eingeschlossene Winkel ist 0°."
+        },
+        {
+          "text": "Leiter senkrecht zu B",
+          "target": 1,
+          "feedback": "sin 90° = 1."
+        },
+        {
+          "text": "Leiter entgegen der Feldrichtung",
+          "target": 0,
+          "feedback": "Der eingeschlossene Winkel ist 180°."
+        }
+      ],
+      "conclusion": "Die Kraft steht senkrecht auf Stromrichtung und Magnetfeld."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche im Modell einen Leiter bei 30° mit demselben Leiter bei 90° zum Feld. Lies die Kräfte ab und erkläre den Unterschied.",
+        "hints": [
+          "Ändere nur den Winkel.",
+          "Setze die beiden Winkel in F = BIℓ sin α ein."
+        ],
+        "model": "Bei 30° beträgt die Kraft 20 mN, bei 90° 40 mN. sin 30° ist 0,5 und sin 90° ist 1. Deshalb ist die Kraft bei 30° halb so groß.",
+        "criteria": [
+          "20 mN bei 30°",
+          "40 mN bei 90°",
+          "Halbierung durch den Sinus"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Leiter führt Strom nach rechts, B zeigt nach oben. Bestimme die Kraftrichtung aus Sicht der Zeichnung und sage voraus, was beim Umpolen des Stroms passiert.",
+        "hints": [
+          "Wende die Regel auf zwei senkrechte Richtungen in der Zeichenebene an.",
+          "Überprüfe, welche Größen sich gegenüber dem Beispiel verändert haben."
+        ],
+        "model": "Die Kraft zeigt aus der Zeichenebene heraus. Kehrt nur die Stromrichtung um, zeigt die Kraft in die Ebene hinein.",
+        "criteria": [
+          "Rechte Hand",
+          "Aus der Ebene heraus",
+          "Umkehr beim Umpolen"
+        ]
+      }
+    },
+    "model": "fe-magnet",
+    "calculation": "fe-magnet"
+  },
+  {
+    "id": "fe-bewegung",
+    "stages": {
+      "T": "fe"
+    },
+    "title": "Geladene Körper im Querfeld",
+    "period": "Ph12 LB 3 (T) · Klassische Felder",
+    "intro": "Setze die waagerechte und senkrechte Bewegung zu einer Bahn zusammen.",
+    "paragraphs": [
+      "Ein makroskopisch geladener Körper erfährt im homogenen Feld die konstante Kraft qE. In einer nahezu waagerechten Anordnung kann die Gewichtskraft durch die Auflage ausgeglichen werden. Ohne Auflage addierst du die Gewichtskraft in den Kräfteplan.",
+      "Senkrecht zur ursprünglichen Bewegung ergibt sich im Querfeld konstante Beschleunigung. Die Projektion quer zum Feld bleibt gleichförmig. Entlang des Feldes kannst du alternativ die Feldarbeit in die Energiebilanz einsetzen. Für einen Körper, der entlang des Feldes aus der Ruhe startet und dessen Energieverluste klein sind, gilt ΔEₖ = q(φₛₜₐᵣₜ − φₑₙ𝒹ₑ).",
+      "Beispiel. Ein geladenes leichtes Plättchen hat horizontal vx = 2 m/s und quer dazu a = 1 m/s². Nach 0,5 s liegt es bei x = 1 m und y = 0,125 m (Start bei y = 0, vy = 0)."
+    ],
+    "takeaway": "Eine konstante Querbeschleunigung erzeugt bei konstanter Längsgeschwindigkeit eine Parabelbahn.",
+    "formulas": [
+      "Fₑ = qE",
+      "a = Fᵣₑₛ/m",
+      "x = vₓt, y = aᵧt²/2 (Start aus y = 0, vᵧ = 0)"
+    ],
+    "sourceIds": [
+      "lp-fe"
+    ],
+    "quiz": {
+      "question": "Was geschieht mit der Geschwindigkeitskomponente quer zum Feld ohne weitere Kraft?",
+      "answer": "Sie bleibt konstant.",
+      "wrong": [
+        "Sie wächst linear.",
+        "Sie ändert bei Eintritt ihr Vorzeichen."
+      ],
+      "explanation": "Die elektrische Kraft hat in dieser Richtung keine Komponente."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Parallel zur Feldrichtung oder Quer zur Feldrichtung?",
+      "instruction": "Ordne die Beobachtungen zu und prüfe deine Begründung.",
+      "categories": [
+        "Parallel zur Feldrichtung",
+        "Quer zur Feldrichtung"
+      ],
+      "entries": [
+        {
+          "text": "Konstante Beschleunigung durch qE",
+          "target": 0,
+          "feedback": "Das Feld liefert eine Kraft entlang seiner Achse."
+        },
+        {
+          "text": "Unveränderte Komponente der Geschwindigkeit",
+          "target": 1,
+          "feedback": "Hier wirkt keine Feldkraft."
+        },
+        {
+          "text": "Bei q < 0 Einwirkung entgegen dem Feld",
+          "target": 0,
+          "feedback": "Das Vorzeichen kehrt die Richtung entlang der Feldachse um."
+        }
+      ],
+      "conclusion": "Eine konstante Querbeschleunigung erzeugt bei konstanter Längsgeschwindigkeit eine Parabelbahn."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell aᵧ = 1 m/s² ein. Lies die Ablenkung nach 2 m ab und erkläre anhand der waagerechten Geschwindigkeit, wie lange die Probe im Feld war.",
+        "hints": [
+          "Teile die waagerechte Strecke durch das waagerechte Tempo.",
+          "Vergleiche die Kurve mit y = aᵧt²/2."
+        ],
+        "model": "Bei 2 m/s horizontal braucht die Probe 1 s für 2 m. In dieser Zeit wird sie um 0,50 m quer abgelenkt. Die horizontale Bewegung bleibt gleichförmig.",
+        "criteria": [
+          "Flugzeit 1 s",
+          "Querablenkung 0,50 m",
+          "Horizontale Geschwindigkeit konstant"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Probe fliegt bei gleichem E und gleicher Ladung doppelt so schnell durch denselben Querfeldabschnitt. Wie verändert sich der seitliche Ausschlag?",
+        "hints": [
+          "Bestimme zuerst die Verweildauer.",
+          "Überprüfe, welche Größen sich gegenüber dem Beispiel verändert haben."
+        ],
+        "model": "Die Zeit im Feld halbiert sich. Bei gleicher Querbeschleunigung sinkt der Ausschlag auf ein Viertel, da y proportional zu t² ist.",
+        "criteria": [
+          "Halbe Flugzeit",
+          "Konstante Beschleunigung",
+          "Viertel Ausschlag"
+        ]
+      }
+    },
+    "model": "fe-bewegung",
+    "calculation": "fe-bewegung"
+  },
+  {
+    "id": "fe-kondensator",
+    "stages": {
+      "T": "fe"
+    },
+    "title": "Kondensatoren, Dielektrikum und Energie",
+    "period": "Ph12 LB 3 (T) · Klassische Felder",
+    "intro": "Bestimme, welche Bauform zu einem Speicherzweck passt.",
+    "paragraphs": [
+      "Ein Kondensator hält auf seinen beiden Leitern entgegengesetzte Ladungen. Die Kapazität C gibt an, wie viel Ladung pro Volt getrennt wird. Beim idealen Plattenkondensator erhöht eine größere Fläche oder ein Dielektrikum C. Ein größerer Abstand verringert C.",
+      "Beim Aufladen steigt die Spannung von null bis U. Darum ist die im Feld gespeicherte Energie QU/2. Mit angeschlossener Quelle erhöht ein Dielektrikum bei gleichem U die Energie, bei getrenntem Kondensator und festem Q senkt es die Feldenergie.",
+      "Drehkondensatoren variieren die wirksame Fläche. Elektrolytkondensatoren bieten hohe Kapazität pro Baugröße bei vorgegebener Polarität. Superkondensatoren speichern mehr Ladung, haben aber begrenzte Zellspannung.",
+      "Beispiel. Bei C = 200 µF und U = 10 V sind Q = 2 mC und E = 0,010 J."
+    ],
+    "takeaway": "Berechne neben Kapazität und Energie auch, ob die zulässige Spannung ausreicht.",
+    "formulas": [
+      "C = Q/U",
+      "C = ε₀εᵣA/d",
+      "E = CU²/2 = Q²/(2C)"
+    ],
+    "sourceIds": [
+      "lp-fe"
+    ],
+    "quiz": {
+      "question": "Was geschieht bei festgehaltener Spannung, wenn ein Dielektrikum die Kapazität erhöht?",
+      "answer": "Ladungsbetrag und Feldenergie steigen.",
+      "wrong": [
+        "Ladungsbetrag und Feldenergie sinken.",
+        "Der Ladungsbetrag bleibt gleich."
+      ],
+      "explanation": "Die Spannungsquelle verlagert zusätzliche Ladung."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Festes U oder Festes Q?",
+      "instruction": "Ordne die Beobachtungen zu und prüfe deine Begründung.",
+      "categories": [
+        "Festes U",
+        "Festes Q"
+      ],
+      "entries": [
+        {
+          "text": "Die Spannungsquelle bleibt verbunden",
+          "target": 0,
+          "feedback": "Sie gleicht die Spannung aus."
+        },
+        {
+          "text": "Der geladene Kondensator bleibt isoliert",
+          "target": 1,
+          "feedback": "Die Ladung kann nicht abfließen."
+        },
+        {
+          "text": "Beim Einschieben eines Dielektrikums sinkt die Feldenergie",
+          "target": 1,
+          "feedback": "E = Q²/(2C) sinkt bei größerem C."
+        }
+      ],
+      "conclusion": "Berechne neben Kapazität und Energie auch, ob die zulässige Spannung ausreicht."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell 6 V ein. Vergleiche die gespeicherte Energie bei 200 µF und 400 µF. Erkläre, warum du die Spannung für den Vergleich gleich hältst.",
+        "hints": [
+          "Lies auf beiden Kurven denselben Spannungswert ab.",
+          "Setze E = CU²/2 ein."
+        ],
+        "model": "Bei 200 µF erhältst du 3,6 mJ, bei 400 µF 7,2 mJ. Bei gleichem U verdoppelt sich E, wenn sich C verdoppelt. Eine Änderung von U würde die Energie zusätzlich quadratisch beeinflussen.",
+        "criteria": [
+          "3,6 mJ bei 200 µF",
+          "7,2 mJ bei 400 µF",
+          "E proportional zu C nur bei festem U"
+        ]
+      },
+      "2": {
+        "prompt": "Wähle für eine verstellbare Abstimmung mit kleiner Kapazität und für einen gepolten Ladungspuffer je eine Bauform. Nenne beim Puffer eine Grenze.",
+        "hints": [
+          "Vergleiche Verstellbarkeit und Speicherfähigkeit.",
+          "Überprüfe, welche Größen sich gegenüber dem Beispiel verändert haben."
+        ],
+        "model": "Ein Drehkondensator eignet sich zur Abstimmung. Ein Elektrolytkondensator eignet sich als kompakter Puffer. Polarität und zulässige Spannung müssen passen.",
+        "criteria": [
+          "Drehkondensator",
+          "Elektrolytkondensator",
+          "Spannungs- oder Polaritätsgrenze"
+        ]
+      }
+    },
+    "model": "fe-kondensator",
+    "calculation": "fe-kondensator"
+  },
+  {
+    "id": "fe-entladung",
+    "stages": {
+      "T": "fe"
+    },
+    "title": "Entladekurve messen und auswerten",
+    "period": "Ph12 LB 3 (T) · Klassische Felder",
+    "intro": "Lies die Zeitkonstante aus einer simulierten Messkurve ab.",
+    "paragraphs": [
+      "Ein Kondensator entlädt sich über einen bekannten Widerstand R. Die Spannung fällt exponentiell. Nach der Zeitkonstante τ = RC bleiben etwa 36,8 % des Anfangswerts.",
+      "Plane im Unterricht ein Spannungsmessgerät parallel zum Kondensator ein und zeichne die Spannung in kurzen Zeitabständen auf. Verwende nur einen betreuten Aufbau mit geeigneten Bauteilgrenzen. Ermittle τ, berechne C und daraus Q₀ und E₀.",
+      "Beispiel. Aus τ = 2 s und R = 10 kΩ folgt C = 200 µF. Bei U₀ = 5 V sind Q₀ = 1 mC und E₀ = 2,5 mJ."
+    ],
+    "takeaway": "Die Kurve wird flacher, weil mit sinkender Spannung auch der Strom sinkt.",
+    "formulas": [
+      "U = U₀ exp(−t/τ)",
+      "τ = RC",
+      "C = τ/R"
+    ],
+    "sourceIds": [
+      "lp-fe"
+    ],
+    "quiz": {
+      "question": "Welche Spannung erwartest du nach einer Zeitkonstante?",
+      "answer": "Etwa 37 % von U₀.",
+      "wrong": [
+        "Genau 50 % von U₀.",
+        "0 V."
+      ],
+      "explanation": "exp(−1) beträgt rund 0,368."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Aufbau planen oder Messung auswerten?",
+      "instruction": "Ordne die Beobachtungen zu und prüfe deine Begründung.",
+      "categories": [
+        "Aufbau planen",
+        "Messung auswerten"
+      ],
+      "entries": [
+        {
+          "text": "Spannungsmessgerät parallel einbauen",
+          "target": 0,
+          "feedback": "So erfasst es die Potentialdifferenz am Kondensator."
+        },
+        {
+          "text": "Zeitpunkt bei ungefähr 0,37 U₀ suchen",
+          "target": 1,
+          "feedback": "Dieser Zeitpunkt bestimmt τ."
+        },
+        {
+          "text": "Aus τ und R die Kapazität bestimmen",
+          "target": 1,
+          "feedback": "C ist der Quotient τ/R."
+        }
+      ],
+      "conclusion": "Die Kurve wird flacher, weil mit sinkender Spannung auch der Strom sinkt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell 300 µF ein. Lies ab, wann U auf etwa 1,84 V gefallen ist, und überprüfe den Wert mit dem bekannten Widerstand.",
+        "hints": [
+          "Vergleiche mit der waagerechten 37-%-Linie.",
+          "Setze bei τ = RC die Kapazität in Farad ein."
+        ],
+        "model": "1,84 V entspricht rund 37 % von 5 V. Der Zeitpunkt ist etwa 3 s. Das passt zu τ = 10.000 Ω · 0,0003 F = 3 s.",
+        "criteria": [
+          "1,84 V sind rund 37 % von 5 V",
+          "Etwa 3 s aus dem Diagramm",
+          "3 s auch aus τ = RC"
+        ]
+      },
+      "2": {
+        "prompt": "Das Spannungsmessgerät hat einen endlichen Innenwiderstand. Begründe den Fehler beim aus der Entladung berechneten C, falls du nur den vorgesehenen Widerstand R einsetzt.",
+        "hints": [
+          "Zeichne den Messgerätezweig parallel zu R.",
+          "Überprüfe, welche Größen sich gegenüber dem Beispiel verändert haben."
+        ],
+        "model": "Der Eingangswiderstand liegt parallel, der effektive Entladewiderstand ist kleiner als R. Die gemessene Zeitkonstante fällt kleiner aus und τ/R unterschätzt C.",
+        "criteria": [
+          "Parallelwiderstand",
+          "Kürzere Zeitkonstante",
+          "C unterschätzt"
+        ]
+      }
+    },
+    "model": "fe-entladung",
+    "calculation": "fe-entladung"
+  }
+]

@@ -1,0 +1,669 @@
+[
+  {
+    "id": "bb12-selektion",
+    "lb": 8,
+    "title": "Variation, Selektion und Artbildung",
+    "tracks": {
+      "ABU": "2",
+      "GH": "5",
+      "S": "4"
+    },
+    "paragraphs": [
+      "Mutationen liefern neue erbliche Varianten, Rekombination mischt vorhandene. Selektion wirkt auf Unterschiede im Überlebens- und Fortpflanzungserfolg und verändert so Merkmals- und Allelhäufigkeiten. Die Änderung betrifft Populationen über Generationen; das Individuum kann sich im Leben lediglich innerhalb seiner Reaktionsmöglichkeiten verändern.",
+      "Lamarck erklärte Anpassung unter anderem durch Gebrauch und Vererbung erworbener Merkmale. Darwin erklärte sie durch Auslese unter erblichen Varianten, bevor die molekulare Genetik bekannt war. Drift verändert Häufigkeiten zufällig, besonders in kleinen Populationen. Genfluss kann Unterschiede zwischen Populationen ausgleichen.",
+      "Geografische Trennung kann Genfluss unterbrechen. Entwickelt sich reproduktive Isolation, kann Artbildung folgen. Bei adaptiver Radiation entstehen aus einer Stammform mehrere Linien, die verschiedene ökologische Nischen nutzen. Der biologische Artbegriff stößt bei Fossilien und ungeschlechtlich lebenden Organismen an Grenzen."
+    ],
+    "sourceIds": [
+      "ABU",
+      "GH",
+      "S"
+    ],
+    "workshop": {
+      "kind": "classify",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu.",
+      "entries": [
+        {
+          "text": "Eine zufällig entstandene Variante trägt zu größerem Fortpflanzungserfolg bei.",
+          "target": 0,
+          "feedback": "Die Umwelt führt zu einem systematischen Unterschied im Erfolg."
+        },
+        {
+          "text": "Ein Sturm löscht zufällig fast alle Tiere eines kleinen Bestands aus.",
+          "target": 1,
+          "feedback": "Der Bestand verändert sich zufällig, unabhängig von der Variante."
+        },
+        {
+          "text": "Pollen werden zwischen Populationen transportiert.",
+          "target": 2,
+          "feedback": "Allele können zwischen Populationen ausgetauscht werden."
+        },
+        {
+          "text": "Getrennte Gruppen können sich später auch bei Kontakt nicht mehr erfolgreich fortpflanzen.",
+          "target": 3,
+          "feedback": "Das spricht im Modell für reproduktive Isolation."
+        }
+      ],
+      "title": "Evolutionsfaktoren unterscheiden",
+      "categories": [
+        "Selektion",
+        "Drift",
+        "Genfluss",
+        "Isolation"
+      ],
+      "conclusion": "Variation entsteht ohne Zielvorgabe; Selektion, Drift und Genfluss verändern ihre Verteilung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre das Entstehen häufigerer dicker Schnäbel mit Darwin, wenn harte Samen häufig sind.",
+        "hints": [
+          "Welche Schnäbel gibt es vorher?",
+          "Wer hinterlässt im Mittel mehr Nachkommen?"
+        ],
+        "model": "Schon am Anfang gibt es erbliche Unterschiede. Vögel mit dickeren Schnäbeln können unter diesen Bedingungen mehr Nahrung nutzen und hinterlassen im Mittel mehr Nachkommen. Ihre Varianten nehmen über Generationen zu.",
+        "criteria": [
+          "Vorhandene erbliche Variation",
+          "Fortpflanzungserfolg",
+          "Änderung der Population"
+        ]
+      },
+      "2": {
+        "prompt": "Auf einer kleinen Insel steigt eine seltene Farbvariante nach einem Sturm stark an. Entwickle einen Test, der Selektion und Drift als Erklärungen unterscheidet.",
+        "hints": [
+          "Überleben Varianten unterschiedlich häufig?",
+          "Was leisten unabhängige Wiederholungen?"
+        ],
+        "model": "Vergleiche, ob sich Überleben und Nachkommenzahl wiederholt mit der Farbe ändern, und erfasse die Ausgangsgrößen. Eine nur in einer kleinen Restgruppe auftretende Verschiebung ohne Zusammenhang mit dem Merkmal passt zu Drift.",
+        "criteria": [
+          "Prüfbare Vorhersage",
+          "Wiederholungen",
+          "Drift als Alternativerklärung"
+        ]
+      }
+    },
+    "model": {
+      "states": [
+        {
+          "label": "Start",
+          "readout": "Beide Varianten sind gleich häufig.",
+          "bars": [
+            {
+              "label": "Variante A",
+              "value": 50
+            },
+            {
+              "label": "Variante B",
+              "value": 50
+            }
+          ]
+        },
+        {
+          "label": "Umwelt begünstigt A",
+          "readout": "Mehr Nachkommen von A verschieben die Anteile im Modell.",
+          "bars": [
+            {
+              "label": "Variante A",
+              "value": 75
+            },
+            {
+              "label": "Variante B",
+              "value": 25
+            }
+          ]
+        },
+        {
+          "label": "Umwelt begünstigt B",
+          "readout": "Bei anderer Umwelt kann B mehr Nachkommen haben.",
+          "bars": [
+            {
+              "label": "Variante A",
+              "value": 25
+            },
+            {
+              "label": "Variante B",
+              "value": 75
+            }
+          ]
+        },
+        {
+          "label": "Zufall in kleiner Gruppe",
+          "readout": "Diese Verschiebung kann zufällig entstehen; die Balken allein zeigen keine Ursache.",
+          "bars": [
+            {
+              "label": "Variante A",
+              "value": 90
+            },
+            {
+              "label": "Variante B",
+              "value": 10
+            }
+          ]
+        }
+      ],
+      "title": "Varianten im Generationsvergleich",
+      "prompt": "Die Balken zeigen Anteile zweier Modellvarianten in Prozent."
+    },
+    "intro": "Begründe, wie sich Variantenzusammensetzung über Generationen ändert.",
+    "example": "Auf zwei Inseln beeinflussen unterschiedlich harte Samen den Fortpflanzungserfolg verschiedener Schnabelformen. Drift oder Austausch können die Entwicklung trotzdem zusätzlich verändern.",
+    "takeaway": "Variation entsteht ohne Zielvorgabe; Selektion, Drift und Genfluss verändern ihre Verteilung.",
+    "quiz": {
+      "question": "Wann spricht der Befund unmittelbar für Selektion?",
+      "answer": "Eine erbliche Variante führt in einer Umwelt im Mittel zu mehr Nachkommen.",
+      "wrong": [
+        "Ein Individuum ändert im Training seine Muskelmasse.",
+        "Eine zufällige Sturmflut entfernt einige Tiere unabhängig vom Merkmal."
+      ],
+      "explanation": "Unterschiede im Fortpflanzungserfolg in Zusammenhang mit einer erblichen Variante sind entscheidend."
+    }
+  },
+  {
+    "id": "bb12-evolutionsbelege",
+    "lb": 8,
+    "title": "Homologie und Abstammungsbäume",
+    "tracks": {
+      "GH": "5"
+    },
+    "paragraphs": [
+      "Homologien gehen auf gemeinsame Abstammung zurück. Lage, spezifische Struktur und Verbindung durch Zwischenstufen sind klassische Prüfkriterien. Ein Walflipper und ein Menschenarm entsprechen sich im Grundbauplan trotz verschiedener Aufgaben. Analogien entstehen unabhängig bei ähnlichen Anforderungen, etwa die aerodynamische Flügelform von Vogel und Insekt.",
+      "Konvergenz erzeugt ähnliche Lösungen in getrennten Linien; Divergenz verändert Merkmale desselben Bauplans; Koevolution beschreibt wechselseitige evolutionäre Einflüsse zweier Linien. Rudimente sind zurückgebildete Merkmale, Atavismen seltenes Wiederauftreten bei Vorfahren vorhandener Merkmale. Embryonale Ähnlichkeiten geben Hinweise, Embryonen wiederholen die Stammesgeschichte nicht vollständig.",
+      "Stammbäume stellen Verwandtschaftshypothesen dar. Achte auf gemeinsame abgeleitete Merkmale und auf passende DNA-, RNA- oder Proteinabschnitte. Der fast universelle genetische Code ist ein Hinweis auf gemeinsame Abstammung; unterschiedliche Evolutionsraten und kurze Sequenzen begrenzen einzelne Vergleiche."
+    ],
+    "sourceIds": [
+      "GH"
+    ],
+    "workshop": {
+      "kind": "classify",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu.",
+      "entries": [
+        {
+          "text": "Der Grundbauplan der Vorderextremität liegt in entsprechender Position vor.",
+          "target": 0,
+          "feedback": "Die Lage und Abfolge der Bauteile stützen eine Homologie."
+        },
+        {
+          "text": "Insekten- und Vogelflügel erlauben unabhängig voneinander Flug.",
+          "target": 1,
+          "feedback": "Die Flugfunktion hat in beiden Linien unterschiedliche Ursprünge."
+        },
+        {
+          "text": "Viele vergleichbare Genpositionen stimmen überein.",
+          "target": 2,
+          "feedback": "Übereinstimmungen sind ein Indiz, wenn homologe Abschnitte verglichen werden."
+        }
+      ],
+      "title": "Ähnlichkeit einordnen",
+      "categories": [
+        "Homologie",
+        "Analogie",
+        "Molekularer Hinweis"
+      ],
+      "conclusion": "Vergleiche mehrere unabhängige Merkmale und lies Verwandtschaft am gemeinsamen Vorfahren ab."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Entscheide, ob die Flügel von Vogel und Insekt hinsichtlich ihrer Flugfunktion homolog oder analog sind. Begründe und nenne einen homologen Vergleich.",
+        "hints": [
+          "Welche Vorfahrenstrukturen liegen zugrunde?",
+          "Was zeigt der Vergleich Arm und Flipper?"
+        ],
+        "model": "Vogel- und Insektenflügel sind hinsichtlich des Flugs analog, da sie unabhängig entstanden. Menschenarm und Walflipper sind homolog, weil ihre Knochen demselben Vorderextremitäten-Bauplan entsprechen.",
+        "criteria": [
+          "Analogie richtig",
+          "Unabhängige Entstehung",
+          "Homologie mit Begründung"
+        ]
+      },
+      "2": {
+        "prompt": "Eine einzelne kurze Sequenz ergibt mehr Übereinstimmung zwischen A und C, mehrere unabhängige Bau- und Genmerkmale sprechen für A und B. Begründe, wie du die Stammbaumhypothese prüfst.",
+        "hints": [
+          "Sind richtige Genabschnitte gegenübergestellt?",
+          "Wie gehst du mit widersprüchlichen Daten um?"
+        ],
+        "model": "Ich prüfe, ob homologe Positionen und vergleichbare Marker vorliegen, und untersuche zusätzliche unabhängige Merkmale. Ein kurzer Ausschnitt kann zufällig ähnlich sein. Ich stelle Alternativbäume und ihre Unterstützung gegenüber.",
+        "criteria": [
+          "Sequenzprüfung",
+          "Unabhängige Evidenz",
+          "Vergleich von Alternativen"
+        ]
+      }
+    },
+    "model": {
+      "states": [
+        {
+          "label": "Ausgangspunkt",
+          "readout": "Ähnlichkeit muss hinsichtlich ihres Ursprungs geprüft werden.",
+          "nodes": [
+            "Ähnlichkeit",
+            "Herkunft",
+            "Verwandtschaft"
+          ]
+        },
+        {
+          "label": "Bauplan",
+          "readout": "Entsprechende Knochen in derselben Lage sind aussagekräftig.",
+          "nodes": [
+            "Arm",
+            "Vorderextremität",
+            "Flipper"
+          ]
+        },
+        {
+          "label": "Funktion",
+          "readout": "Die funktionelle Ähnlichkeit ist hier konvergent.",
+          "nodes": [
+            "Vogelflug",
+            "Flugfunktion",
+            "Insektenflug"
+          ]
+        },
+        {
+          "label": "Moleküle",
+          "readout": "Mehrere passende Abschnitte liefern stärkere Hinweise als ein isolierter kurzer Treffer.",
+          "nodes": [
+            "Homologes Gen",
+            "Positionsvergleich",
+            "Baumhypothese"
+          ]
+        }
+      ],
+      "title": "Merkmale als Evidenz",
+      "prompt": "Vergleiche Ebenen derselben Fragestellung."
+    },
+    "intro": "Entscheide, welche Ähnlichkeit gemeinsame Abstammung stützt.",
+    "example": "In einem Kladogramm teilen A und B einen jüngeren gemeinsamen Vorfahren miteinander als mit C. Eine Drehung um einen Knoten ändert diese Verwandtschaft nicht.",
+    "takeaway": "Vergleiche mehrere unabhängige Merkmale und lies Verwandtschaft am gemeinsamen Vorfahren ab.",
+    "quiz": {
+      "question": "Warum sind Menschenarm und Walflipper homolog?",
+      "answer": "Ihr entsprechender knöcherner Grundbauplan geht auf gemeinsame Abstammung zurück.",
+      "wrong": [
+        "Ihre äußere Form ist in jeder Hinsicht gleich.",
+        "Beide erfüllen dieselbe hauptsächliche Bewegungsaufgabe."
+      ],
+      "explanation": "Homologie folgt dem Ursprung, auch bei divergenter Funktion."
+    }
+  },
+  {
+    "id": "bb12-stammesgeschichte",
+    "lb": 8,
+    "title": "Frühes Leben, Endosymbiose und Aussterben",
+    "tracks": {
+      "GH": "5"
+    },
+    "paragraphs": [
+      "Historische Modellversuche zur frühen Erde zeigen, dass unter bestimmten Bedingungen organische Bausteine entstehen können. Sie belegen weder eine einzige reale Uratmosphäre noch die Entstehung vollständiger Zellen. Zwischen Bausteinen, Makromolekülen, abgetrennten Reaktionsräumen und vererbbarer Information liegen verschiedene Erklärungsfragen.",
+      "Modelle zur frühen Stoffwechselentwicklung berücksichtigen wenig freien Sauerstoff. Sauerstoffbildende Fotosynthese änderte Lebensräume und ermöglichte später verbreitet aerobe Stoffwechselwege. Genauer Zeitpunkt und Abfolge früher Schritte bleiben Forschungsfragen.",
+      "Mitochondrien und Chloroplasten gehen nach der Endosymbiontentheorie auf ursprünglich eigenständige Bakterien zurück. Doppelmembranen, eigene DNA und bakterienähnliche Ribosomen stützen die Erklärung zusammen mit Sequenzvergleichen.",
+      "Vielzelligkeit entstand in mehreren Linien. Fossilien zeigen im Kambrium eine starke Zunahme sichtbar erhaltener Tierbaupläne; Übergangsformen mit Mosaikmerkmalen helfen, den Landgang der Wirbeltiere zu rekonstruieren. Aussterben beendet Linien und kann Nischen freigeben, führt aber unmittelbar zu Verlust biologischer Vielfalt."
+    ],
+    "sourceIds": [
+      "GH",
+      "endosymbiose"
+    ],
+    "workshop": {
+      "kind": "classify",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu.",
+      "entries": [
+        {
+          "text": "In einem historischen Modellversuch entstehen einfache organische Verbindungen.",
+          "target": 0,
+          "feedback": "Das zeigt chemische Möglichkeit unter Modellbedingungen."
+        },
+        {
+          "text": "Ein Organell hat eine Doppelmembran und bakterienähnliche Ribosomen.",
+          "target": 1,
+          "feedback": "Die Merkmalskombination stützt den endosymbiontischen Ursprung."
+        },
+        {
+          "text": "Ein frühes Wirbeltier verbindet Merkmale von Flosse und Gliedmaße.",
+          "target": 2,
+          "feedback": "Mosaikmerkmale helfen bei der Rekonstruktion des Landgangs."
+        }
+      ],
+      "title": "Belege und ihre Grenzen",
+      "categories": [
+        "Chemische Evolution",
+        "Endosymbiose",
+        "Fossilüberlieferung"
+      ],
+      "conclusion": "Ein Modellbefund zeigt, was möglich ist; mehrere unabhängige Spuren stützen eine Rekonstruktion historischer Ereignisse."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Nenne zwei Befunde zur Endosymbiontentheorie und begründe, warum sie gemeinsam aussagekräftig sind.",
+        "hints": [
+          "Vergleiche DNA und Zellbau.",
+          "Welche Verwandtschaft stützen die Befunde?"
+        ],
+        "model": "Eigene DNA mit bakteriell verwandten Sequenzen und bakterienähnliche Ribosomen passen zu einem ehemaligen Bakterium. Die unterschiedlichen Datentypen stützen denselben Ursprung unabhängig voneinander.",
+        "criteria": [
+          "Erster Befund",
+          "Zweiter Befund",
+          "Gemeinsame Erklärung"
+        ]
+      },
+      "2": {
+        "prompt": "In einem Erdfrühzeitmodell entstehen Aminosäuren. Bewerte die Behauptung, damit sei die Entstehung der ersten Zelle bewiesen.",
+        "hints": [
+          "Vergleiche Baustein und Zelle.",
+          "Kennst du die tatsächlichen Umweltbedingungen sicher?"
+        ],
+        "model": "Der Befund zeigt die Bildung von Bausteinen unter den angenommenen Bedingungen. Eine Zelle erfordert zusätzlich unter anderem abgegrenzte Stoffwechselprozesse und vererbbare Information. Die frühere Umwelt und der tatsächliche Weg bleiben nur teilweise rekonstruierbar.",
+        "criteria": [
+          "Möglichkeit eingegrenzt",
+          "Fehlende Teilprozesse",
+          "Unsichere Umweltannahme"
+        ]
+      }
+    },
+    "model": {
+      "states": [
+        {
+          "label": "Übersicht",
+          "readout": "Verschiedene Quellen beantworten verschiedene historische Fragen.",
+          "nodes": [
+            "Chemie",
+            "Zellgeschichte",
+            "Stammesgeschichte"
+          ]
+        },
+        {
+          "label": "Bausteine",
+          "readout": "Ein Versuchsbefund prüft eine mögliche Teilstufe.",
+          "nodes": [
+            "Modellbedingungen",
+            "Organische Stoffe",
+            "Chemische Möglichkeit"
+          ]
+        },
+        {
+          "label": "Zellgeschichte",
+          "readout": "Doppelmembranen, DNA und Ribosomen liefern zusammen Hinweise.",
+          "nodes": [
+            "Symbiose",
+            "Organellmerkmale",
+            "Gemeinsame Erklärung"
+          ]
+        },
+        {
+          "label": "Fossilien",
+          "readout": "Ein Übergang lässt sich aus mehreren Funden rekonstruieren.",
+          "nodes": [
+            "Wasser",
+            "Mosaikmerkmale",
+            "Landgang"
+          ]
+        }
+      ],
+      "title": "Spuren der Erdgeschichte",
+      "prompt": "Ordne den Beobachtungen eine Erklärungsebene zu."
+    },
+    "intro": "Trenne gut belegte Entwicklungen von Modellen zur Entstehung des Lebens.",
+    "example": "Ein Fossil mit Flossen und einigen Gliedmaßenmerkmalen stützt einen schrittweisen Übergang, ohne selbst zwingend ein direkter Vorfahr gegenwärtiger Arten zu sein.",
+    "takeaway": "Ein Modellbefund zeigt, was möglich ist; mehrere unabhängige Spuren stützen eine Rekonstruktion historischer Ereignisse.",
+    "quiz": {
+      "question": "Welcher Befund stützt die Endosymbiontentheorie?",
+      "answer": "Mitochondrien besitzen eigene DNA mit Hinweisen auf bakterielle Verwandtschaft.",
+      "wrong": [
+        "Alle Organellen sind größer als Bakterien.",
+        "Die Zellhülle ist ausschließlich aus Cellulose aufgebaut."
+      ],
+      "explanation": "Mehrere unabhängige Eigenschaften passen zum Ursprung aus ehemals eigenständigen Zellen."
+    }
+  },
+  {
+    "id": "bb12-mensch-umwelt",
+    "lb": 8,
+    "title": "Der Mensch als Evolutionsfaktor",
+    "tracks": {
+      "GH": "5",
+      "S": "4"
+    },
+    "paragraphs": [
+      "Züchtung verändert Merkmalsverteilungen durch gezielte Auswahl von Eltern. Gentechnische Verfahren können Erbinformation gezielt verändern; die Folgen für einen Bestand hängen unter anderem von Merkmal, Vererbung und Ausbreitung ab. Natürliche Selektion beruht auf Fortpflanzungsunterschieden unter den jeweiligen Umweltbedingungen.",
+      "Monokulturen können Vielfalt und Ausweichmöglichkeiten für andere Organismen verringern. Wiederholte gleichartige Selektionsbedingungen können bereits vorhandene erbliche Varianten begünstigen. Das lässt sich an Pflanzen mit unterschiedlicher Empfindlichkeit gegenüber einem Umweltfaktor nachvollziehen.",
+      "Veränderungen von Lebensräumen, Landnutzung und Mobilität können Kontakte zwischen Organismen und damit Muster der Krankheitsausbreitung verändern. Resistenzentwicklung und Krankheitsausbreitung sind verschiedene Prozesse. Allergien betreffen Immunreaktionen und sind keine von Mensch zu Mensch übertragene Erkrankung.",
+      "Maßnahmen wie Habitatvernetzung, vielfältige Fruchtfolgen und Gewässerrandstreifen haben überprüfbare Ziele. Lege fest, welche Arten und Lebensräume beobachtet werden und welche Zeiträume für die Wirkung plausibel sind."
+    ],
+    "sourceIds": [
+      "GH",
+      "S",
+      "naehrstoffe"
+    ],
+    "workshop": {
+      "kind": "classify",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu.",
+      "entries": [
+        {
+          "text": "Für die nächste Generation werden Pflanzen nach Fruchtgröße ausgewählt.",
+          "target": 0,
+          "feedback": "Die Auswahl der Eltern verändert Allelhäufigkeiten."
+        },
+        {
+          "text": "Eine gewünschte Variante entsteht durch einen gezielten Eingriff in die Erbinformation.",
+          "target": 1,
+          "feedback": "Hier wird die Erbinformation unmittelbar verändert."
+        },
+        {
+          "text": "Ein Straßenbau trennt Lebensräume vorher verbundener Populationen.",
+          "target": 2,
+          "feedback": "Die Fragmentierung kann Genfluss und Artenvielfalt beeinflussen."
+        }
+      ],
+      "title": "Eingriffe und Wirkpfade",
+      "categories": [
+        "Züchtung",
+        "Gezielte genetische Veränderung",
+        "Lebensraumänderung"
+      ],
+      "conclusion": "Unterscheide direkte Eingriffe in die Erbinformation von Veränderungen der Umwelt und des damit verbundenen Selektionsdrucks."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche Auswahlzüchtung und natürliche Selektion an einem Pflanzenbeispiel.",
+        "hints": [
+          "Wer oder was beeinflusst die Fortpflanzung?",
+          "Was ist beiden gemeinsam?"
+        ],
+        "model": "Bei der Züchtung wählt der Mensch etwa Pflanzen mit großen Früchten zur Vermehrung. Bei natürlicher Selektion hinterlassen beispielsweise trockenheitstolerante Pflanzen bei Dürre mehr Nachkommen. Erbliche Varianten ändern in beiden Fällen ihre Häufigkeit.",
+        "criteria": [
+          "Züchtung erklärt",
+          "Naturselektion erklärt",
+          "Erbliche Häufigkeitsänderung"
+        ]
+      },
+      "2": {
+        "prompt": "Plane eine Erfolgskontrolle für eine neue Hecke zwischen zwei Wiesen und beschreibe eine begründete eigene Handlung.",
+        "hints": [
+          "Welche Daten sammelst du vor und nach der Maßnahme?",
+          "Wähle Vergleichsflächen und ein Schutzkriterium."
+        ],
+        "model": "Ich erfasse vor und nach dem Pflanzen dieselben Zielarten und ihre Bewegungen an beiden Wiesen und an einem ähnlichen unverbundenen Vergleichsort. Persönlich kann ich eine heimische, strukturreiche Begrünung unterstützen, weil sie Rückzugsräume und Wege für geeignete Arten schafft.",
+        "criteria": [
+          "Vorher-Nachher-Vergleich",
+          "Vergleichsfläche und Zielarten",
+          "Konkrete Handlung begründet"
+        ]
+      }
+    },
+    "model": {
+      "states": [
+        {
+          "label": "Überblick",
+          "readout": "Für jede Annahme braucht es passende Daten.",
+          "nodes": [
+            "Eingriff",
+            "Mechanismus",
+            "Beobachtbare Folge"
+          ]
+        },
+        {
+          "label": "Züchtung",
+          "readout": "Die Häufigkeit von Varianten wird über Generationen verändert.",
+          "nodes": [
+            "Elternwahl",
+            "Fortpflanzung",
+            "Merkmalsverschiebung"
+          ]
+        },
+        {
+          "label": "Fragmentierung",
+          "readout": "Isolation kann Genfluss verringern und Drift verstärken.",
+          "nodes": [
+            "Straße",
+            "Weniger Austausch",
+            "Kleinere Teilbestände"
+          ]
+        },
+        {
+          "label": "Vernetzung",
+          "readout": "Erfolg hängt von der Nutzung durch die betrachteten Arten ab.",
+          "nodes": [
+            "Hecke",
+            "Mehr Ausweichwege",
+            "Austausch möglich"
+          ]
+        }
+      ],
+      "title": "Auswirkungen vergleichen",
+      "prompt": "Folge vom menschlichen Eingriff zur möglichen Wirkung."
+    },
+    "intro": "Vergleiche Züchtung, direkte Veränderung und unbeabsichtigte Selektion.",
+    "example": "Hecken können getrennte Lebensräume verbinden. Prüfe mit Vergleichsflächen, ob sich Zielarten zwischen ihnen ansiedeln und ob sich die Artenzusammensetzung auf Dauer ändert.",
+    "takeaway": "Unterscheide direkte Eingriffe in die Erbinformation von Veränderungen der Umwelt und des damit verbundenen Selektionsdrucks.",
+    "quiz": {
+      "question": "Welches Beispiel zeigt unbeabsichtigte Selektion?",
+      "answer": "Eine bereits vorhandene Pflanzenvariante hinterlässt nach einer Umweltänderung häufiger Nachkommen.",
+      "wrong": [
+        "In einer Zelle wird gezielt eine DNA-Variante erzeugt.",
+        "Ein Züchter wählt ausschließlich Eltern mit einem gewünschten Merkmal."
+      ],
+      "explanation": "Die Umweltänderung beeinflusst den Erfolg von Varianten ohne gezielte Paarung oder Änderung einzelner DNA-Moleküle."
+    }
+  },
+  {
+    "id": "bb12-stammbaum-des-lebens",
+    "lb": 8,
+    "title": "Kennzeichen des Lebens und Stammbaum",
+    "tracks": {
+      "ABU": "2"
+    },
+    "intro": "Vergleiche, woran du Lebewesen erkennst und was ein Verzweigungspunkt über Verwandtschaft aussagt.",
+    "paragraphs": [
+      "Kennzeichen des Lebens sind unter anderem zellulärer Aufbau, Stoffwechsel, Wachstum und Entwicklung, Reizbarkeit, Fortpflanzung und Vererbung. Ein ruhender Samen kann lange unscheinbar bleiben. Ob eine Probe lebendig ist, lässt sich an mehreren Merkmalen und unter geeigneten Beobachtungsbedingungen beurteilen.",
+      "Die Systematik ordnet Arten in Gruppen ein, zum Beispiel Gattung, Familie und Ordnung. Eine Art hat einen zweiteiligen wissenschaftlichen Namen aus Gattungsname und Art-Epitheton. Zur Einordnung prüft man gemeinsame abgeleitete Merkmale und kann Ergebnisse aus verschiedenen Datensätzen vergleichen.",
+      "Jede Gabel im Stammbaum steht für einen gemeinsamen Vorfahren der beiden daraus hervorgehenden Linien. Zwei heute lebende Arten können Schwestergruppen repräsentieren. Maßgeblich ist ihr jüngster gemeinsamer Knoten; der Abstand der Enden auf dem Papier hängt von der Zeichnung ab."
+    ],
+    "example": "Erbse und Bohne sind Blütenpflanzen aus der Familie der Hülsenfrüchtler. Sie teilen mit einem Farn Merkmale der Gefäßpflanzen. Blüten und Samen grenzen innerhalb dieser Auswahl die beiden Blütenpflanzen gemeinsam ab; der Farn gehört zu einer früher abzweigenden Linie.",
+    "takeaway": "Kennzeichen des Lebens beurteilst du gemeinsam. Verwandtschaft liest du am jüngsten gemeinsamen Knoten ab.",
+    "sourceIds": [
+      "ABU"
+    ],
+    "quiz": {
+      "question": "Welcher Befund spricht für eine engere Verwandtschaft?",
+      "answer": "Ein jüngerer gemeinsamer Knoten im Stammbaum.",
+      "wrong": [
+        "Zwei nebeneinander geschriebene Namen.",
+        "Die gleiche Körpergröße in der Abbildung."
+      ],
+      "explanation": "Beim Drehen eines Astes können sich die sichtbaren Nachbarn ändern. Die Verzweigungspunkte bleiben gleich."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Beleg oder Beobachtung?",
+      "instruction": "Ordne jede Beobachtung dem biologischen Zusammenhang zu.",
+      "categories": [
+        "Kennzeichen des Lebens",
+        "Systematik",
+        "Stammbaum"
+      ],
+      "entries": [
+        {
+          "text": "Ein Samen keimt und bildet eine Wurzel.",
+          "target": 0,
+          "feedback": "Keimung zeigt Wachstum und Entwicklung."
+        },
+        {
+          "text": "Zwei Arten gehören zur selben Gattung.",
+          "target": 1,
+          "feedback": "Die Gattung ist eine Rangstufe der Systematik."
+        },
+        {
+          "text": "Zwei Linien zweigen am selben jungen Knoten ab.",
+          "target": 2,
+          "feedback": "Der Knoten steht für den jüngsten gemeinsamen Vorfahren der Linien."
+        }
+      ],
+      "conclusion": "Merkmale eines Organismus und die aus vielen Merkmalen erschlossene Verwandtschaft beantworten verschiedene Fragen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre anhand von zwei Beobachtungen, warum ein keimender Samen lebendig ist. Benenne jeweils das Kennzeichen.",
+        "hints": [
+          "Beobachte zuerst, wie sich die Wurzel verändert.",
+          "Überlege, wie der Keimling Energie für den Aufbau gewinnt."
+        ],
+        "model": "Der Keimling bildet und verlängert eine Wurzel. Das zeigt Wachstum und Entwicklung. Er baut Reservestoffe aus dem Samen ab, um Energie und Baustoffe zu gewinnen. Das zeigt Stoffwechsel.",
+        "criteria": [
+          "Wachstum und Entwicklung benannt",
+          "Stoffwechsel begründet",
+          "Zwei passende Beobachtungen zugeordnet"
+        ]
+      },
+      "2": {
+        "prompt": "Vergleiche Amsel, Sperling und Zauneidechse. Welche zwei bilden in der Auswahl die engere Gruppe? Begründe die Gruppierung mit einem Merkmal und erkläre, was ihr gemeinsamer Knoten bedeutet.",
+        "hints": [
+          "Suche nach einem Merkmal der beiden Vögel.",
+          "Lies „gemeinsamer Knoten“ als Aussage über Abstammung."
+        ],
+        "model": "Amsel und Sperling bilden die engere Gruppe. Beide besitzen Federn, die auf gemeinsame Abstammung in der Vogellinie hinweisen. Ihr jüngster gemeinsamer Vorfahr lebte zeitlich nach dem gemeinsamen Vorfahren aller drei im Beispiel.",
+        "criteria": [
+          "Amsel und Sperling gruppiert",
+          "Federn als Beleg verwendet",
+          "Jüngeren gemeinsamen Vorfahren erklärt"
+        ]
+      }
+    },
+    "model": {
+      "title": "Drei Pflanzen im Stammbaum",
+      "prompt": "Wechsle die Ansicht. Vergleiche die Merkmale und verfolge die Gabeln.",
+      "states": [
+        {
+          "label": "Überblick",
+          "readout": "Alle drei gehören zu den Gefäßpflanzen.",
+          "nodes": [
+            "Farn",
+            "Erbse",
+            "Bohne"
+          ]
+        },
+        {
+          "label": "Farn",
+          "readout": "Der Farn besitzt Leitgewebe und pflanzt sich über Sporen fort.",
+          "nodes": [
+            "Leitgewebe",
+            "Sporen",
+            "Farnlinie"
+          ]
+        },
+        {
+          "label": "Blütenpflanzen",
+          "readout": "Samen und Blüten kennzeichnen hier die jüngere gemeinsame Linie.",
+          "nodes": [
+            "Leitgewebe",
+            "Samen und Blüten",
+            "Erbse und Bohne"
+          ]
+        },
+        {
+          "label": "Jüngster Knoten",
+          "readout": "Erbse und Bohne haben einen jüngeren gemeinsamen Vorfahren miteinander als mit dem Farn.",
+          "nodes": [
+            "Gemeinsame Linie",
+            "Aufspaltung",
+            "Zwei heutige Arten"
+          ]
+        }
+      ],
+      "illustration": "tree"
+    }
+  }
+]

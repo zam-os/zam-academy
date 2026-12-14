@@ -1,0 +1,1514 @@
+[
+  {
+    "id": "kp-bindungsenergie",
+    "lb": 4,
+    "title": "Massendefekt und mittlere Bindungsenergie je Nukleon",
+    "period": "Ph13 · Lernbereich 4 · Ein einfaches Kernmodell · gA & eA",
+    "intro": "Warum wiegt ein Atomkern weniger als seine einzelnen Bausteine, und was verrät die Bindungsenergie über Fusion und Spaltung?",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Wiegt man einen Heliumkern und vergleicht mit der Summe der Massen von zwei Protonen und zwei Neutronen, fehlt etwas: der Massendefekt Δm. Beim Zusammenfügen der Nukleonen wird Energie frei, und nach Einsteins Äquivalenz von Masse und Energie (Wiederholung aus Ph10 und Ph11) entspricht sie der fehlenden Masse: E_B = Δm · c². Um den Kern wieder in seine Bausteine zu zerlegen, muss man diese Bindungsenergie zuführen. Rechnet man mit Atommassen, nimmt man statt der Protonen Wasserstoffatome; dann heben sich die Elektronenmassen auf: Δm = Z · m(¹H) + N · m_n − m_Atom. Es gilt 1 u · c² = 931,494 MeV.",
+      "Vergleichbar wird die Stabilität verschiedener Kerne durch die mittlere Bindungsenergie je Nukleon E_B / A. Trägt man sie gegen die Nukleonenzahl A auf, steigt die Kurve bei leichten Kernen steil an, mit einer Spitze bei Helium-4, erreicht bei Eisen und Nickel ein Maximum von knapp 8,8 MeV und fällt zu den schweren Kernen langsam auf etwa 7,6 MeV ab. Daraus folgt: Verschmelzen leichte Kerne zu schwereren (Fusion) oder zerfällt ein schwerer Kern in zwei mittelschwere (Spaltung), so wächst die mittlere Bindungsenergie, und die Differenz wird frei. Kerne um Eisen sind am festesten gebunden.",
+      "Beispiel: Für ⁴He gilt Δm = 2 · 1,007825 u + 2 · 1,008665 u − 4,002603 u = 0,030377 u. Daraus E_B = 0,030377 · 931,494 MeV = 28,3 MeV und E_B / A = 7,07 MeV. Für ⁵⁶Fe erhält man ebenso E_B = 492 MeV und E_B / A = 8,79 MeV, für ²³⁵U nur 7,59 MeV je Nukleon."
+    ],
+    "takeaway": "Die Masse eines Kerns ist um den Massendefekt kleiner als die seiner Nukleonen; E_B = Δm · c² ist die Bindungsenergie. E_B / A ist bei Eisen am größten, deshalb setzen Fusion leichter und Spaltung schwerer Kerne Energie frei.",
+    "formulas": [
+      "Δm = Z · m(¹H) + N · m_n − m_Atom",
+      "E_B = Δm · c², 1 u · c² = 931,494 MeV",
+      "Mittlere Bindungsenergie: E_B / A"
+    ],
+    "sourceIds": [
+      "lp",
+      "lp-ea",
+      "os-binding",
+      "nudat"
+    ],
+    "quiz": {
+      "question": "Warum wird bei der Spaltung eines Urankerns Energie frei?",
+      "answer": "Weil die Spaltprodukte eine größere mittlere Bindungsenergie je Nukleon haben als Uran.",
+      "wrong": [
+        "Weil bei der Spaltung Nukleonen in Energie umgewandelt werden.",
+        "Weil die Spaltprodukte schwerer sind als der Urankern."
+      ],
+      "explanation": "Die Nukleonenzahl bleibt erhalten. Die Spaltprodukte liegen näher am Maximum der Kurve; die Differenz der Bindungsenergien wird frei."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Wo liegt das Nuklid auf der Kurve?",
+      "instruction": "Ordne zu, welcher Vorgang bei diesem Nuklid Energie freisetzen kann.",
+      "categories": [
+        "Fusion setzt Energie frei",
+        "Weder Fusion noch Spaltung",
+        "Spaltung setzt Energie frei"
+      ],
+      "entries": [
+        {
+          "text": "Deuterium (A = 2)",
+          "target": 0,
+          "feedback": "Weit links, steiler Anstieg."
+        },
+        {
+          "text": "Eisen-56",
+          "target": 1,
+          "feedback": "Am Maximum der Kurve."
+        },
+        {
+          "text": "Uran-235",
+          "target": 2,
+          "feedback": "Rechts, flacher Abfall."
+        },
+        {
+          "text": "Lithium-6",
+          "target": 0,
+          "feedback": "Leichter Kern."
+        },
+        {
+          "text": "Nickel-62",
+          "target": 1,
+          "feedback": "Ebenfalls am Maximum."
+        },
+        {
+          "text": "Plutonium-239",
+          "target": 2,
+          "feedback": "Schwerer Kern."
+        }
+      ],
+      "conclusion": "Energie wird frei, wenn sich Nukleonen auf das Maximum bei Eisen zubewegen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Berechne Massendefekt, Bindungsenergie und mittlere Bindungsenergie je Nukleon für ¹²C (Atommasse 12,000000 u).",
+        "hints": [
+          "Z = 6, N = 6",
+          "Δm = 6 · 1,007825 u + 6 · 1,008665 u − 12 u"
+        ],
+        "model": "Δm = 6,046950 u + 6,051990 u − 12,000000 u = 0,098940 u. E_B = 0,098940 · 931,494 MeV = 92,2 MeV. E_B / A = 92,2 MeV / 12 = 7,68 MeV.",
+        "criteria": [
+          "Massendefekt korrekt",
+          "Bindungsenergie korrekt",
+          "Mittlere Bindungsenergie korrekt"
+        ]
+      },
+      "2": {
+        "prompt": "Schätze mit der Bindungsenergiekurve ab, wie viel Energie bei der Spaltung eines Urankerns (A = 235, E_B / A = 7,6 MeV) in zwei Kerne mit A ≈ 117 (E_B / A ≈ 8,5 MeV) frei wird, und vergleiche mit der Verbrennung eines Kohlenstoffatoms (etwa 4 eV).",
+        "hints": [
+          "Gesamte Bindungsenergie vorher und nachher",
+          "Differenz bilden"
+        ],
+        "model": "Vorher: 235 · 7,6 MeV = 1786 MeV. Nachher: 234 · 8,5 MeV = 1989 MeV (zwei Neutronen gehen frei). Freigesetzt etwa 200 MeV. Das ist rund 50 Millionen Mal mehr als die etwa 4 eV bei der Verbrennung eines Kohlenstoffatoms; Kernenergien liegen im MeV-, chemische Energien im eV-Bereich.",
+        "criteria": [
+          "Bindungsenergien vorher und nachher abgeschätzt",
+          "Freiwerdende Energie von etwa 200 MeV bestimmt",
+          "Vergleich mit chemischer Energie gezogen"
+        ]
+      }
+    },
+    "model": "binding",
+    "calculation": "binding"
+  },
+  {
+    "id": "kp-energiebilanz",
+    "lb": 4,
+    "title": "Energiebilanzen bei Zerfällen und Kernreaktionen",
+    "period": "Ph13 · Lernbereich 4 · Ein einfaches Kernmodell · gA & eA",
+    "intro": "Wie viel Energie wird bei einem Zerfall oder einer Kernreaktion frei, und woran erkennst du, ob sie überhaupt möglich ist?",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Bei jedem Kernumwandlungsprozess vergleichst du die Massen vorher und nachher. Ist die Gesamtmasse nachher kleiner, wird die Energie Q = Δm · c² frei, meist als kinetische Energie der Produkte und als γ-Strahlung. Ein spontaner Zerfall ist nur möglich, wenn Q > 0 ist. Für die Rechnung genügen Atommassen, wenn man die Elektronen richtig zählt: Beim α-Zerfall und beim β⁻-Zerfall heben sich die Elektronenmassen auf, beim β⁺-Zerfall müssen zusätzlich zwei Elektronenmassen abgezogen werden, weil das Tochteratom ein Elektron weniger braucht und ein Positron entsteht.",
+      "Typische Q-Werte liegen beim α-Zerfall bei 4 bis 9 MeV, beim β-Zerfall bei einigen keV bis wenigen MeV. Bei der Fusion von Deuterium und Tritium zu Helium und einem Neutron werden 17,6 MeV frei, bei der Spaltung eines Urankerns etwa 200 MeV. Wiederholung aus Ph10: Die Zerfallsgleichungen erhalten Nukleonenzahl und Ladung; beim α-Zerfall sinkt A um 4 und Z um 2, beim β⁻-Zerfall steigt Z um 1, beim β⁺-Zerfall sinkt Z um 1. Nur die Massen und damit Q bestimmen, ob der Vorgang abläuft und wie viel Energie die Produkte erhalten. Qualitativ gilt zusätzlich die Impulserhaltung: Ein ruhender Kern, der zerfällt, gibt den Produkten entgegengesetzt gleich große Impulse.",
+      "Beispiel: Beim α-Zerfall ²²⁶Ra → ²²²Rn + α ist Δm = 226,025410 u − 222,017578 u − 4,002603 u = 0,005229 u. Also Q = 0,005229 · 931,494 MeV = 4,87 MeV. Für den β⁺-Zerfall ¹⁸F → ¹⁸O + e⁺ + ν ist Δm = 18,000938 u − 17,999160 u − 2 · 0,000549 u = 0,000680 u und Q = 0,63 MeV."
+    ],
+    "takeaway": "Ein Zerfall oder eine Kernreaktion setzt die Energie Q = Δm · c² frei und läuft spontan nur mit Q > 0 ab; mit Atommassen gerechnet werden beim β⁺-Zerfall zwei Elektronenmassen zusätzlich abgezogen.",
+    "formulas": [
+      "Q = (m_vorher − m_nachher) · c²",
+      "β⁺ mit Atommassen: Q = (m_Mutter − m_Tochter − 2 · m_e) · c²",
+      "Erhalten: Nukleonenzahl, Ladung, Energie, Impuls"
+    ],
+    "sourceIds": [
+      "lp",
+      "lp-ea",
+      "os-decay",
+      "up-react"
+    ],
+    "quiz": {
+      "question": "Wann kann ein Kern spontan zerfallen?",
+      "answer": "Wenn die Masse der Zerfallsprodukte kleiner ist als die Masse des Ausgangskerns.",
+      "wrong": [
+        "Wenn der Kern mehr Neutronen als Protonen besitzt.",
+        "Wenn genügend Energie von außen zugeführt wird."
+      ],
+      "explanation": "Nur mit Q = Δm · c² > 0 steht Energie für den Zerfall zur Verfügung; sonst läuft er nicht von selbst ab."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Q-Wert-Rechnung mit Atommassen",
+      "instruction": "Wie sind die Elektronenmassen zu behandeln, wenn du mit Atommassen rechnest?",
+      "categories": [
+        "Elektronen heben sich auf",
+        "Zwei Elektronenmassen zusätzlich abziehen"
+      ],
+      "entries": [
+        {
+          "text": "α-Zerfall von Polonium-210",
+          "target": 0,
+          "feedback": "Die Elektronenzahlen stimmen überein."
+        },
+        {
+          "text": "β⁺-Zerfall von Fluor-18",
+          "target": 1,
+          "feedback": "Positron und überzähliges Hüllenelektron."
+        },
+        {
+          "text": "β⁻-Zerfall von Kohlenstoff-14",
+          "target": 0,
+          "feedback": "Das neue Elektron ergänzt die Hülle des Tochteratoms."
+        },
+        {
+          "text": "Fusion von Deuterium und Tritium",
+          "target": 0,
+          "feedback": "Zwei Elektronen vorher, zwei nachher."
+        },
+        {
+          "text": "β⁺-Zerfall von Natrium-22",
+          "target": 1,
+          "feedback": "Wie bei jedem β⁺-Zerfall."
+        }
+      ],
+      "conclusion": "Nur beim β⁺-Zerfall bleibt mit Atommassen eine Differenz von zwei Elektronenmassen übrig."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle die Zerfallsgleichung für den α-Zerfall von ²¹⁰Po auf und berechne Q (m(²¹⁰Po) = 209,982874 u, m(²⁰⁶Pb) = 205,974465 u, m(⁴He) = 4,002603 u).",
+        "hints": [
+          "A sinkt um 4, Z um 2.",
+          "Q = Δm · 931,494 MeV/u"
+        ],
+        "model": "²¹⁰₈₄Po → ²⁰⁶₈₂Pb + ⁴₂He. Δm = 209,982874 u − 205,974465 u − 4,002603 u = 0,005806 u, Q = 5,41 MeV.",
+        "criteria": [
+          "Zerfallsgleichung korrekt",
+          "Massendefekt korrekt",
+          "Q-Wert korrekt"
+        ]
+      },
+      "2": {
+        "prompt": "Prüfe mit Massen, ob ¹⁴C durch β⁺-Zerfall in ¹⁴B übergehen kann (m(¹⁴C) = 14,003242 u, m(¹⁴B) = 14,025404 u), und begründe, welcher Zerfall bei ¹⁴C tatsächlich stattfindet (m(¹⁴N) = 14,003074 u).",
+        "hints": [
+          "Berechne Q für beide Möglichkeiten.",
+          "Denk an die Elektronenmassen beim β⁺-Zerfall."
+        ],
+        "model": "Hinweis: ¹⁴B hat Z = 5, also wäre das ein β⁺-Zerfall. Q = (14,003242 − 14,025404 − 2 · 0,000549) u · 931,494 MeV/u < 0: unmöglich. β⁻-Zerfall zu ¹⁴N: Q = (14,003242 − 14,003074) u · 931,494 MeV/u = 0,156 MeV > 0. ¹⁴C zerfällt deshalb durch β⁻-Zerfall in Stickstoff.",
+        "criteria": [
+          "Q für β⁺ berechnet und als negativ erkannt",
+          "Q für β⁻ berechnet",
+          "Begründete Entscheidung"
+        ]
+      }
+    },
+    "model": "qvalue",
+    "calculation": "qvalue"
+  },
+  {
+    "id": "kp-impulsbilanz",
+    "lb": 4,
+    "title": "Impulsbilanzen und Anregungsenergien von Kernen",
+    "period": "Ph13 · Lernbereich 4 · Ein einfaches Kernmodell · nur eA",
+    "intro": "Wie teilt sich die Zerfallsenergie auf die Produkte auf, und wie misst man Energieniveaus von Kernen mit Streuexperimenten?",
+    "tracks": [
+      "eA"
+    ],
+    "paragraphs": [
+      "Zerfällt ein ruhender Kern in zwei Teile, ist der Gesamtimpuls vorher null, also auch nachher: Das α-Teilchen und der Tochterkern fliegen mit entgegengesetzt gleich großen Impulsen auseinander. Mit E_kin = p² / (2m) folgt, dass sich die Energie umgekehrt wie die Massen aufteilt: E_α = Q · m_Y / (m_Y + m_α). Bei schweren Kernen erhält das leichte α-Teilchen fast die ganze Energie. Weil Q fest ist, haben alle α-Teilchen eines Zerfallskanals dieselbe Energie: Das α-Spektrum besteht aus Linien. Beim β-Zerfall entstehen dagegen drei Teilchen, die Energie kann beliebig verteilt werden.",
+      "Energie- und Impulssatz zusammen erschließen auch die Struktur von Kernen. Schießt man Protonen oder Neutronen mit bekannter Energie E auf ruhende Kerne und misst die Energie E′ der gestreuten Teilchen, so zeigt sich: Außer der elastischen Streuung, bei der nur Rückstoßenergie übertragen wird, treten gestreute Teilchen mit deutlich weniger Energie auf. Die fehlende Energie hat den Kern angeregt. Für eine Rückstreuung um 180° gilt mit dem Impulssatz p_Kern = p + p′ und daher E_Rück = (m / M) · (√E + √E′)². Die Anregungsenergie ist E* = E − E′ − E_Rück. Die gemessenen E*-Werte sind diskret und entsprechen den Energieniveaus des Kerns; sie bestätigen das Kernmodell.",
+      "Beispiel: Beim α-Zerfall von ²²⁶Ra mit Q = 4,87 MeV erhält das α-Teilchen E_α = 4,87 MeV · 222 / 226 = 4,78 MeV und der Rn-Kern 0,09 MeV. Ein Neutron mit E = 10,0 MeV, das an ¹²C um 180° zurückgestreut wird und E′ = 3,5 MeV hat, liefert E_Rück = (1/12) · (√10 + √3,5)² MeV = 2,11 MeV und E* = 10,0 − 3,5 − 2,11 = 4,39 MeV; der erste angeregte Zustand von ¹²C liegt bei 4,44 MeV."
+    ],
+    "takeaway": "Beim Zerfall eines ruhenden Kerns sind die Impulse der Produkte entgegengesetzt gleich: E_α = Q · m_Y / (m_Y + m_α). Bei inelastischer Streuung liefern Energie- und Impulssatz die diskreten Anregungsenergien des Kerns.",
+    "formulas": [
+      "Impulserhaltung: p_α = p_Y",
+      "E_α = Q · m_Y / (m_Y + m_α)",
+      "Rückstreuung: E* = E − E′ − (m/M) · (√E + √E′)²"
+    ],
+    "sourceIds": [
+      "lp-ea",
+      "up-react",
+      "os-decay",
+      "nudat"
+    ],
+    "quiz": {
+      "question": "Warum erhält das α-Teilchen beim Zerfall eines schweren Kerns fast die gesamte Zerfallsenergie?",
+      "answer": "Weil beide Produkte gleich große Impulse haben und E_kin = p² / (2m) für die kleinere Masse größer ist.",
+      "wrong": [
+        "Weil der Tochterkern beim Zerfall keinen Impuls erhält.",
+        "Weil das α-Teilchen doppelt geladen ist."
+      ],
+      "explanation": "Gleiche Impulsbeträge, aber verschiedene Massen: Die kinetische Energie ist umgekehrt proportional zur Masse."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Welcher Erhaltungssatz wird benötigt?",
+      "instruction": "Ordne zu, welche Erhaltungssätze man für die Aussage braucht.",
+      "categories": [
+        "Nur Energieerhaltung",
+        "Energie- und Impulserhaltung"
+      ],
+      "entries": [
+        {
+          "text": "Der Q-Wert des Zerfalls ist 4,87 MeV.",
+          "target": 0,
+          "feedback": "Q folgt allein aus den Massen."
+        },
+        {
+          "text": "Das α-Teilchen erhält 4,78 MeV.",
+          "target": 1,
+          "feedback": "Die Aufteilung folgt aus dem Impulssatz."
+        },
+        {
+          "text": "Die Anregungsenergie bei der Rückstreuung ist 4,39 MeV.",
+          "target": 1,
+          "feedback": "Der Rückstoß folgt aus dem Impulssatz."
+        },
+        {
+          "text": "Ein Zerfall mit Q < 0 läuft nicht spontan ab.",
+          "target": 0,
+          "feedback": "Es fehlt Energie."
+        },
+        {
+          "text": "Alle α-Teilchen eines Zerfallskanals haben dieselbe Energie.",
+          "target": 1,
+          "feedback": "Zwei Produkte, feste Aufteilung."
+        }
+      ],
+      "conclusion": "Wer Energien auf mehrere Teilchen verteilt, braucht neben dem Energiesatz den Impulssatz."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Leite E_α = Q · m_Y / (m_Y + m_α) aus Energie- und Impulserhaltung her und berechne E_α für den Zerfall von ²³⁸U mit Q = 4,27 MeV.",
+        "hints": [
+          "Setze p_α = p_Y und Q = p² / (2m_α) + p² / (2m_Y).",
+          "Löse nach p² / (2m_α) auf."
+        ],
+        "model": "Aus p_α = p_Y = p folgt Q = p² / (2m_α) + p² / (2m_Y) = p² / (2m_α) · (1 + m_α / m_Y). Also E_α = p² / (2m_α) = Q · m_Y / (m_Y + m_α). Mit m_Y ≈ 234 u und m_α ≈ 4 u: E_α = 4,27 MeV · 234 / 238 = 4,20 MeV.",
+        "criteria": [
+          "Impulssatz angesetzt",
+          "Herleitung vollständig",
+          "Zahlenwert korrekt"
+        ]
+      },
+      "2": {
+        "prompt": "Protonen mit E = 8,0 MeV werden an ¹⁶O um 180° zurückgestreut. Neben elastisch gestreuten Protonen findet man solche mit E′ = 0,96 MeV. Berechne die Anregungsenergie und erläutere, warum das Ergebnis das Kernmodell stützt.",
+        "hints": [
+          "E_Rück = (1/16) · (√E + √E′)²",
+          "Was bedeuten diskrete Werte von E*?"
+        ],
+        "model": "E_Rück = (1/16) · (√8,0 + √0,96)² MeV = (1/16) · (2,83 + 0,98)² MeV = 0,91 MeV. E* = 8,0 − 0,96 − 0,91 = 6,13 MeV, ein bekanntes angeregtes Niveau von ¹⁶O. Wenn nur bestimmte E*-Werte vorkommen, besitzt der Kern diskrete Energieniveaus, wie das Potentialtopfmodell des Kerns vorhersagt.",
+        "criteria": [
+          "Rückstoßenergie berechnet",
+          "Anregungsenergie bestimmt",
+          "Diskrete Niveaus als Bestätigung des Modells gedeutet"
+        ]
+      }
+    },
+    "model": "recoil",
+    "calculation": "recoil"
+  },
+  {
+    "id": "kp-kernmodell",
+    "lb": 4,
+    "title": "Ein Potentialtopfmodell des Atomkerns",
+    "period": "Ph13 · Lernbereich 4 · Ein einfaches Kernmodell · gA & eA",
+    "intro": "Wie lässt sich das Modell vom Elektron im Topf auf Protonen und Neutronen im Kern übertragen, und wo stößt es an Grenzen?",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Nukleonen sind wie Elektronen Quantenobjekte. Im Kern hält sie die starke Wechselwirkung zusammen: Sie ist sehr stark, wirkt aber nur über etwa 2 bis 3 fm und unterscheidet nicht zwischen Protonen und Neutronen. Als erstes Modell bietet sich daher ein Potentialtopf an, dessen Breite dem Kerndurchmesser von einigen Femtometern entspricht. Der eindimensionale unendlich hohe Topf liefert bereits die richtige Größenordnung: Für ein Nukleon in L = 10 fm ist E₁ = h² / (8 · m · L²) ≈ 2 MeV. Kernenergien liegen deshalb im MeV-Bereich, Hüllenenergien im eV-Bereich.",
+      "Das einfache Modell muss erweitert werden. Der Topf ist nicht unendlich hoch: Ein Nukleon kann den Kern mit genügend Energie verlassen, ein α-Teilchen kann durch die Wand tunneln. Protonen und Neutronen bilden zwei getrennte Töpfe, die jeweils nach dem Pauli-Prinzip mit höchstens zwei gleichartigen Nukleonen pro Niveau besetzt werden. Für Protonen kommt die elektrische Abstoßung hinzu: Ihr Topf ist flacher und nach oben verschoben. In stabilen Kernen sind beide Töpfe etwa bis zur gleichen Energie gefüllt; bei schweren Kernen braucht man deshalb mehr Neutronen als Protonen. Ist ein Topf zu hoch gefüllt, kann ein Nukleon in den anderen Topf wechseln: Ein Neutron wird zum Proton (β⁻) oder umgekehrt (β⁺). Fällt ein Nukleon auf ein freies tieferes Niveau, wird γ-Strahlung frei. Analogien vom Atom auf den Kern sind fruchtbar, haben aber Grenzen: Im Kern fehlt ein Kraftzentrum, wie es der Atomkern für die Hülle bildet, die Kräfte sind andere, und das eindimensionale Modell liefert nur Größenordnungen.",
+      "Beispiel: Für ein Nukleon (m = 1,675 · 10⁻²⁷ kg) im eindimensionalen Topf mit L = 10 fm ist E₁ = (6,626 · 10⁻³⁴ J·s)² / (8 · 1,675 · 10⁻²⁷ kg · (1,0 · 10⁻¹⁴ m)²) = 3,28 · 10⁻¹³ J = 2,05 MeV. Ein Übergang von n = 2 nach n = 1 setzt 3 · E₁ = 6,1 MeV frei, also ein γ-Photon mit λ = 0,20 pm."
+    ],
+    "takeaway": "Das Kernmodell nutzt zwei Potentialtöpfe für Protonen und Neutronen, die nach dem Pauli-Prinzip gefüllt werden; die elektrische Abstoßung hebt den Protonentopf an. Es liefert MeV-Energien und erklärt β- und γ-Strahlung, bleibt aber ein Analogiemodell mit Grenzen.",
+    "formulas": [
+      "E₁ = h² / (8 · m_Nukleon · L²) ≈ 2 MeV für L = 10 fm",
+      "Zwei Töpfe: Protonen und Neutronen getrennt",
+      "Je Niveau höchstens zwei gleichartige Nukleonen"
+    ],
+    "sourceIds": [
+      "lp",
+      "lp-ea",
+      "os-binding",
+      "os-decay"
+    ],
+    "quiz": {
+      "question": "Warum enthalten schwere stabile Kerne mehr Neutronen als Protonen?",
+      "answer": "Weil die elektrische Abstoßung den Protonentopf anhebt und Neutronen deshalb tiefere freie Niveaus finden.",
+      "wrong": [
+        "Weil Neutronen leichter sind als Protonen.",
+        "Weil Protonen nur in der Atomhülle stabil sind."
+      ],
+      "explanation": "Die Coulomb-Abstoßung wächst mit der Protonenzahl. Damit beide Töpfe gleich hoch gefüllt sind, braucht ein schwerer Kern mehr Neutronen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Was erklärt das Kernmodell?",
+      "instruction": "Ordne jede Beobachtung dem Baustein des Modells zu, der sie erklärt.",
+      "categories": [
+        "Diskrete Niveaus im Topf",
+        "Getrennte Töpfe mit Pauli-Prinzip",
+        "Endlich hohe Wand"
+      ],
+      "entries": [
+        {
+          "text": "γ-Strahlung hat scharfe Linien.",
+          "target": 0,
+          "feedback": "Übergänge zwischen festen Niveaus."
+        },
+        {
+          "text": "Neutronenreiche Kerne zerfallen durch β⁻-Zerfall.",
+          "target": 1,
+          "feedback": "Der Neutronentopf ist zu hoch gefüllt."
+        },
+        {
+          "text": "α-Teilchen verlassen den Kern, obwohl ihre Energie unter der Barriere liegt.",
+          "target": 2,
+          "feedback": "Tunneleffekt durch die Wand."
+        },
+        {
+          "text": "Kernenergien liegen im MeV-Bereich.",
+          "target": 0,
+          "feedback": "Der kleine Topf erzwingt große Energien."
+        },
+        {
+          "text": "Stabile schwere Kerne haben mehr Neutronen als Protonen.",
+          "target": 1,
+          "feedback": "Der Protonentopf liegt höher."
+        }
+      ],
+      "conclusion": "Jede Erweiterung des Modells erklärt eine weitere Beobachtung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Beurteile die Eignung des eindimensionalen unendlich hohen Potentialtopfs zur Beschreibung des Atomkerns: Was leistet er, was nicht?",
+        "hints": [
+          "Welche Größenordnung liefert er für die Energien?",
+          "Welche Eigenschaften des Kerns fehlen?"
+        ],
+        "model": "Leistung: Mit L ≈ 10 fm ergeben sich Energien im MeV-Bereich und diskrete Niveaus, passend zu γ-Linien. Grenzen: Der Kern ist dreidimensional; die Wände sind endlich hoch, sonst gäbe es weder α-Zerfall noch Kernreaktionen; Protonen und Neutronen müssen getrennt betrachtet werden; die Coulomb-Abstoßung und das Pauli-Prinzip für Nukleonen fehlen. Das Modell ist ein brauchbarer Einstieg, aber nicht mehr.",
+        "criteria": [
+          "Leistungen des Modells genannt",
+          "Mindestens drei Grenzen genannt",
+          "Begründetes Gesamturteil"
+        ]
+      },
+      "2": {
+        "prompt": "Erkläre mit dem Zwei-Töpfe-Modell, warum ²⁴Na (Z = 11, N = 13) durch β⁻-Zerfall und ²²Na (Z = 11, N = 11) durch β⁺-Zerfall zerfällt. Reflektiere, was Analogieschlüsse vom Atom auf den Kern leisten.",
+        "hints": [
+          "Vergleiche die Füllhöhen beider Töpfe.",
+          "Welcher Übergang senkt die Energie?"
+        ],
+        "model": "Bei ²⁴Na ist der Neutronentopf höher gefüllt als der Protonentopf; wird ein Neutron zum Proton und besetzt ein tieferes freies Protonenniveau, sinkt die Energie: β⁻-Zerfall. Bei ²²Na sind gleich viele Protonen und Neutronen vorhanden, aber der Protonentopf liegt wegen der Abstoßung höher; ein Proton, das zum Neutron wird, erreicht ein tieferes Niveau: β⁺-Zerfall. Der Analogieschluss vom Atom liefert das Pauli-Prinzip und die Idee diskreter Niveaus, ersetzt aber keine Messung; Vorhersagen müssen an Daten wie der Nuklidkarte geprüft werden.",
+        "criteria": [
+          "Füllhöhen beider Kerne verglichen",
+          "Zerfallsarten energetisch begründet",
+          "Möglichkeiten und Grenzen von Analogieschlüssen reflektiert"
+        ]
+      }
+    },
+    "model": "nucleuswell",
+    "calculation": "nucleuswell"
+  },
+  {
+    "id": "kp-strahlungsentstehung",
+    "lb": 4,
+    "title": "Entstehung von α-, β- und γ-Strahlung",
+    "period": "Ph13 · Lernbereich 4 · Ein einfaches Kernmodell · gA & eA",
+    "intro": "Wie entstehen die drei Strahlungsarten im Kern, und warum können α-Teilchen eine viel zu hohe Barriere überwinden?",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "α-Strahlung: In schweren Kernen bilden zwei Protonen und zwei Neutronen ein besonders fest gebundenes Paket, das α-Teilchen. Außerhalb des Kerns stößt der Tochterkern es elektrisch ab. Die Coulomb-Barriere ist aber 20 bis 30 MeV hoch, während α-Teilchen nur 4 bis 9 MeV besitzen. Klassisch käme kein α-Teilchen heraus. Quantenphysikalisch reicht seine Wellenfunktion durch die Barriere hindurch: Es tunnelt mit einer kleinen Wahrscheinlichkeit pro Anlauf. Je höher die α-Energie, desto dünner die Barriere und desto kürzer die Halbwertszeit; das erklärt, warum Halbwertszeiten von Mikrosekunden bis Milliarden Jahren reichen.",
+      "β-Strahlung: Im Standardmodell wandelt die schwache Wechselwirkung beim β⁻-Zerfall ein down-Quark eines Neutrons über ein W⁻-Boson in ein up-Quark um; dabei entstehen ein Elektron und ein Elektron-Antineutrino: n → p + e⁻ + ν̄ₑ. Beim β⁺-Zerfall wird im Kern ein Proton zu einem Neutron, es entstehen ein Positron und ein Elektron-Neutrino. Ob ein Kern stabil ist, entscheidet das Verhältnis von Neutronen zu Protonen: Neutronenreiche Kerne sind β⁻-Strahler, protonenreiche β⁺-Strahler, sehr schwere Kerne α-Strahler. γ-Strahlung entsteht, wenn ein Tochterkern nach einem α- oder β-Zerfall in einem angeregten Zustand zurückbleibt und in den Grundzustand übergeht. Dabei ändern sich weder A noch Z.",
+      "Beispiel: Für den α-Zerfall von ²³⁸U zum Tochterkern Thorium (Z = 90) liegt die Barriere am Kernrand R ≈ 9,2 fm bei E_C = 1,44 MeV·fm · 2 · 90 / 9,2 fm = 28 MeV. Das α-Teilchen hat nur 4,2 MeV und wäre klassisch erst ab r_t = 1,44 MeV·fm · 180 / 4,2 MeV = 62 fm frei. Es muss also durch eine etwa 50 fm breite Barriere tunneln; die Halbwertszeit ist entsprechend lang: 4,5 Milliarden Jahre."
+    ],
+    "takeaway": "α-Teilchen tunneln durch die Coulomb-Barriere, β-Zerfälle wandeln über die schwache Wechselwirkung ein Quark um, γ-Strahlung entsteht beim Übergang eines angeregten Kerns in einen tieferen Zustand.",
+    "formulas": [
+      "Coulomb-Barriere: E_C = 1,44 MeV·fm · 2 · Z / R",
+      "β⁻: n → p + e⁻ + ν̄ₑ (d → u + W⁻)",
+      "β⁺ (im Kern): p → n + e⁺ + νₑ",
+      "γ: angeregter Kern → Grundzustand, A und Z unverändert"
+    ],
+    "sourceIds": [
+      "lp",
+      "lp-ea",
+      "os-tunnel",
+      "os-decay",
+      "os-radio"
+    ],
+    "quiz": {
+      "question": "Warum können α-Teilchen den Kern verlassen, obwohl ihre Energie weit unter der Coulomb-Barriere liegt?",
+      "answer": "Weil sie als Quantenobjekte durch die Barriere tunneln können.",
+      "wrong": [
+        "Weil die Barriere bei jedem Zerfall kurzzeitig verschwindet.",
+        "Weil sie im Kern durch γ-Strahlung zusätzliche Energie erhalten."
+      ],
+      "explanation": "Die Wellenfunktion fällt in der Barriere ab, ist aber außerhalb nicht null. Die Tunnelwahrscheinlichkeit pro Anlauf ist klein, aber endlich."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Welche Strahlung entsteht?",
+      "instruction": "Ordne jeden Vorgang im Kern der entstehenden Strahlung zu.",
+      "categories": [
+        "α-Strahlung",
+        "β⁻-Strahlung",
+        "β⁺-Strahlung",
+        "γ-Strahlung"
+      ],
+      "entries": [
+        {
+          "text": "Ein down-Quark wird über ein W⁻-Boson zum up-Quark.",
+          "target": 1,
+          "feedback": "Neutron wird zu Proton."
+        },
+        {
+          "text": "Ein Heliumkern tunnelt durch die Coulomb-Barriere.",
+          "target": 0,
+          "feedback": "Typisch für schwere Kerne."
+        },
+        {
+          "text": "Ein angeregter Tochterkern geht in den Grundzustand über.",
+          "target": 3,
+          "feedback": "A und Z bleiben gleich."
+        },
+        {
+          "text": "In einem protonenreichen Kern wird ein Proton zum Neutron.",
+          "target": 2,
+          "feedback": "Es entsteht ein Positron."
+        },
+        {
+          "text": "Ein Kern mit A > 200 wandelt sich unter Abnahme von A um 4 um.",
+          "target": 0,
+          "feedback": "Nur α ändert A."
+        },
+        {
+          "text": "Ein neutronenreicher Kern erhöht seine Ordnungszahl um 1.",
+          "target": 1,
+          "feedback": "β⁻ erhöht Z."
+        }
+      ],
+      "conclusion": "α ändert A und Z, β ändert nur Z, γ ändert nur die Energie."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erläutere die Entstehung der β⁻-Strahlung im Standardmodell und stelle die Zerfallsgleichung für ¹³⁷Cs (Z = 55) auf.",
+        "hints": [
+          "Welches Quark wandelt sich in welches um?",
+          "Was ändert sich an A und Z?"
+        ],
+        "model": "Im Kern wird ein Neutron (udd) zum Proton (uud): Ein down-Quark wandelt sich unter Aussendung eines W⁻-Bosons in ein up-Quark um; das W⁻ zerfällt in ein Elektron und ein Elektron-Antineutrino. ¹³⁷₅₅Cs → ¹³⁷₅₆Ba + e⁻ + ν̄ₑ. A bleibt 137, Z steigt um 1; Ladung, Baryonenzahl und Leptonenzahl bleiben erhalten.",
+        "criteria": [
+          "Quarkumwandlung mit W⁻-Boson beschrieben",
+          "Zerfallsgleichung korrekt",
+          "Erhaltungsgrößen geprüft"
+        ]
+      },
+      "2": {
+        "prompt": "Po-212 (E_α = 8,8 MeV) hat die Halbwertszeit 0,3 µs, U-238 (E_α = 4,2 MeV) 4,5 · 10⁹ a. Erkläre den Unterschied mit dem Tunneleffekt und der Barrierenbreite.",
+        "hints": [
+          "Berechne r_t = 1,44 MeV·fm · 2 · Z / E_α für beide Tochterkerne (Z = 82 und Z = 90).",
+          "Wie hängt die Tunnelwahrscheinlichkeit von der Barrierenbreite ab?"
+        ],
+        "model": "Po-212 → Pb-208: r_t = 1,44 · 164 / 8,8 fm = 27 fm, bei R ≈ 9 fm also etwa 18 fm Barrierenbreite. U-238 → Th-234: r_t = 62 fm, Breite etwa 53 fm. Die Tunnelwahrscheinlichkeit sinkt exponentiell mit der Breite (und der Höhe über E_α); die dreimal breitere Barriere macht den Zerfall um viele Zehnerpotenzen unwahrscheinlicher, daher die riesig längere Halbwertszeit.",
+        "criteria": [
+          "Umkehrpunkte berechnet",
+          "Barrierenbreiten verglichen",
+          "Exponentielle Abhängigkeit als Ursache der Halbwertszeiten erklärt"
+        ]
+      }
+    },
+    "model": "barrier",
+    "calculation": "barrier"
+  },
+  {
+    "id": "kp-spektren",
+    "lb": 4,
+    "title": "Energiespektren der Strahlungsarten",
+    "period": "Ph13 · Lernbereich 4 · Ein einfaches Kernmodell · gA & eA",
+    "intro": "Warum haben α- und γ-Strahlung scharfe Energien, β-Strahlung aber ein breites Spektrum?",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Misst man die Energien der α-Teilchen eines Präparats, findet man einzelne scharfe Linien. Bei ²²⁶Ra treten 94 % der α-Teilchen mit 4,784 MeV auf und 6 % mit 4,601 MeV. Im zweiten Fall bleibt der Tochterkern Rn-222 in einem angeregten Zustand zurück und sendet danach ein γ-Photon von 0,186 MeV aus: Die Energiedifferenz der α-Linien von 0,183 MeV passt bis auf den kleinen Rückstoßanteil zur γ-Linie. Auch γ-Spektren bestehen aus Linien, etwa 1,17 MeV und 1,33 MeV bei Kobalt-60. Diskrete Linien bedeuten diskrete Energieniveaus im Kern: Die Spektren sind eine wichtige experimentelle Bestätigung des Kernmodells.",
+      "Das β-Spektrum ist dagegen kontinuierlich: Die Elektronen haben jede Energie zwischen null und einem Höchstwert, der dem Q-Wert entspricht. Wären nur zwei Teilchen beteiligt, müsste das Elektron wegen der Impulserhaltung immer dieselbe Energie haben wie beim α-Zerfall. Wolfgang Pauli schloss 1930 deshalb auf ein drittes, kaum nachweisbares Teilchen, das den Rest der Energie und einen Teil des Impulses mitnimmt: das Neutrino. Die Summe der Energien von Elektron und Antineutrino ist immer Q. Für die Bestätigung des Modells zählt also nicht nur die Energie, sondern auch die qualitative Impulsbetrachtung: Zwei Teilchen teilen Energie fest auf, drei Teilchen beliebig.",
+      "Beispiel: ¹³⁷Cs zerfällt mit Q = 0,514 MeV durch β⁻-Zerfall in angeregtes Barium. Ein Elektron, das mit 0,200 MeV registriert wird, lässt für das Antineutrino 0,514 MeV − 0,200 MeV = 0,314 MeV übrig. Das angeregte Barium sendet danach γ-Photonen mit 0,662 MeV aus, also mit λ = 1239,8 eV·nm / 662 000 eV = 1,87 pm."
+    ],
+    "takeaway": "α- und γ-Spektren bestehen aus Linien, weil der Kern diskrete Energieniveaus hat; das β-Spektrum ist kontinuierlich, weil sich Elektron und Antineutrino die Energie Q teilen.",
+    "formulas": [
+      "α und γ: diskrete Linien",
+      "β: kontinuierlich bis E_max = Q",
+      "Q = E_e + E_ν̄ (Rückstoß vernachlässigt)"
+    ],
+    "sourceIds": [
+      "lp",
+      "lp-ea",
+      "os-decay",
+      "nudat"
+    ],
+    "quiz": {
+      "question": "Warum ist das Energiespektrum der β-Strahlung kontinuierlich?",
+      "answer": "Weil beim β-Zerfall ein Antineutrino entsteht, das einen veränderlichen Teil der Energie mitnimmt.",
+      "wrong": [
+        "Weil die Elektronen im Präparat unterschiedlich stark abgebremst werden.",
+        "Weil der Kern bei jedem Zerfall eine andere Energie Q besitzt."
+      ],
+      "explanation": "Q ist fest. Bei drei Teilchen kann die Energie beliebig aufgeteilt werden; nur ihre Summe ist immer Q."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Was zeigt das Spektrum?",
+      "instruction": "Ordne jede Aussage der Strahlungsart zu.",
+      "categories": [
+        "α-Spektrum",
+        "β-Spektrum",
+        "γ-Spektrum"
+      ],
+      "entries": [
+        {
+          "text": "Kontinuierlich bis zu einem Höchstwert",
+          "target": 1,
+          "feedback": "Energie wird mit dem Antineutrino geteilt."
+        },
+        {
+          "text": "Linien im Bereich 4 bis 9 MeV",
+          "target": 0,
+          "feedback": "Typische α-Energien."
+        },
+        {
+          "text": "Linien, die ohne Änderung von A und Z entstehen",
+          "target": 2,
+          "feedback": "Übergänge im Kern."
+        },
+        {
+          "text": "Führte zur Vorhersage des Neutrinos",
+          "target": 1,
+          "feedback": "Die fehlende Energie brauchte ein drittes Teilchen."
+        },
+        {
+          "text": "Zwei Linien von Co-60 bei 1,17 und 1,33 MeV",
+          "target": 2,
+          "feedback": "Kaskade im Ni-60-Kern."
+        },
+        {
+          "text": "Linienabstand passt zu einer γ-Linie des Tochterkerns",
+          "target": 0,
+          "feedback": "Zerfall in angeregte Zustände."
+        }
+      ],
+      "conclusion": "Linien zeigen Niveaus, Kontinua zeigen weitere beteiligte Teilchen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erläutere, wie die Energiespektren von α- und γ-Strahlung das Kernmodell mit diskreten Energieniveaus bestätigen. Nutze das Beispiel ²²⁶Ra.",
+        "hints": [
+          "Vergleiche die Differenz der α-Linien mit der γ-Linie.",
+          "Was folgt aus scharfen Linien?"
+        ],
+        "model": "²²⁶Ra sendet α-Teilchen mit 4,784 MeV und 4,601 MeV aus. Die Differenz von 0,183 MeV entspricht bis auf den kleinen Rückstoßanteil der γ-Linie von 0,186 MeV des Tochterkerns Rn-222. Deutung: Bei der niedrigeren α-Energie bleibt der Tochterkern in einem angeregten Zustand, der anschließend ein γ-Photon aussendet. Weil nur bestimmte Energien auftreten, hat der Kern diskrete Niveaus, wie das Potentialtopfmodell vorhersagt.",
+        "criteria": [
+          "Linien und ihre Differenz genannt",
+          "Zusammenhang mit der γ-Linie hergestellt",
+          "Schluss auf diskrete Kernniveaus gezogen"
+        ]
+      },
+      "2": {
+        "prompt": "Begründe mit einer qualitativen Impulsbetrachtung, warum ein Zwei-Teilchen-Zerfall immer ein Linienspektrum, ein Drei-Teilchen-Zerfall dagegen ein kontinuierliches Spektrum liefert.",
+        "hints": [
+          "Was folgt aus p₁ = p₂ für zwei Teilchen?",
+          "Welche Freiheit haben drei Teilchen?"
+        ],
+        "model": "Bei zwei Produkten aus einem ruhenden Kern sind die Impulse entgegengesetzt gleich; zusammen mit dem festen Q ist die Energieaufteilung eindeutig festgelegt, jedes Produkt hat immer dieselbe Energie: Linie. Bei drei Produkten müssen nur die drei Impulse zusammen null ergeben; sie können in verschiedenen Winkeln auseinanderfliegen, und die Energie kann auf viele Arten verteilt werden: kontinuierliches Spektrum.",
+        "criteria": [
+          "Zwei-Teilchen-Fall mit Impulssatz begründet",
+          "Drei-Teilchen-Fall mit Aufteilungsfreiheit begründet",
+          "Zuordnung zu α bzw. β gezogen"
+        ]
+      }
+    },
+    "model": "spectra",
+    "calculation": "spectra"
+  },
+  {
+    "id": "kp-nuklidkarte",
+    "lb": 4,
+    "title": "Nuklidkarte und Zerfallsreihen",
+    "period": "Ph13 · Lernbereich 4 · Ein einfaches Kernmodell · nur eA",
+    "intro": "Wie liest du aus einer digitalen Nuklidkarte Eigenschaften von Nukliden und den Weg einer Zerfallsreihe ab?",
+    "tracks": [
+      "eA"
+    ],
+    "paragraphs": [
+      "In der Nuklidkarte ist jedes bekannte Nuklid ein Kästchen: nach rechts die Neutronenzahl N, nach oben die Protonenzahl Z. Die stabilen Nuklide bilden ein schmales Band, das bei leichten Kernen nahe N = Z verläuft und zu schweren Kernen hin unter die Diagonale biegt, weil mehr Neutronen nötig sind. Unter dem Band liegen neutronenreiche Kerne, die meist β⁻-Strahler sind; über dem Band protonenreiche β⁺-Strahler oder Elektroneneinfänger; ganz oben rechts die schweren α-Strahler. Digitale Nuklidkarten wie NuDat zeigen zu jedem Kästchen Halbwertszeit, Zerfallsarten mit ihren Anteilen, Energien und Atommasse.",
+      "Ein α-Zerfall versetzt ein Nuklid um zwei Kästchen nach links und zwei nach unten (N − 2, Z − 2), ein β⁻-Zerfall um eines nach links oben (N − 1, Z + 1), ein β⁺-Zerfall um eines nach rechts unten (N + 1, Z − 1). Folgt man diesen Pfeilen von einem langlebigen schweren Nuklid aus, erhält man eine Zerfallsreihe, die bei einem stabilen Bleiisotop endet. Die Uran-Radium-Reihe beginnt bei ²³⁸U und endet bei ²⁰⁶Pb; in ihr liegen das Radon-222, das in Häusern eine wichtige Quelle der Strahlenbelastung ist, und das Radium-226. Weil nur α-Zerfälle die Nukleonenzahl ändern, gehören in eine Reihe nur Nuklide, deren A sich um Vielfache von 4 unterscheidet.",
+      "Beispiel: Von ²³⁸U (Z = 92) zu ²⁰⁶Pb (Z = 82) sinkt A um 32. Das erfordert 32 / 4 = 8 α-Zerfälle. Diese allein würden Z um 16 senken; tatsächlich sinkt Z nur um 10, also müssen 6 β⁻-Zerfälle Z wieder um 6 erhöhen."
+    ],
+    "takeaway": "In der Nuklidkarte verschiebt α ein Nuklid um (N − 2, Z − 2), β⁻ um (N − 1, Z + 1), β⁺ um (N + 1, Z − 1). Zerfallsreihen führen von schweren Nukliden zu stabilem Blei; die Zahl der α- und β-Zerfälle folgt aus ΔA und ΔZ.",
+    "formulas": [
+      "α: (N − 2, Z − 2)",
+      "β⁻: (N − 1, Z + 1); β⁺: (N + 1, Z − 1)",
+      "n_α = ΔA / 4, n_β⁻ = 2 · n_α − ΔZ"
+    ],
+    "sourceIds": [
+      "lp-ea",
+      "nudat",
+      "os-decay",
+      "os-radio"
+    ],
+    "quiz": {
+      "question": "Wohin verschiebt sich ein Nuklid in der Nuklidkarte bei einem β⁻-Zerfall?",
+      "answer": "Um ein Kästchen nach links oben: N − 1, Z + 1.",
+      "wrong": [
+        "Um zwei Kästchen nach links unten: N − 2, Z − 2.",
+        "Um ein Kästchen nach rechts unten: N + 1, Z − 1."
+      ],
+      "explanation": "Beim β⁻-Zerfall wird ein Neutron zum Proton. N sinkt um 1, Z steigt um 1, A bleibt gleich."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Lage in der Nuklidkarte",
+      "instruction": "Ordne jedem Nuklid seinen wahrscheinlichsten Zerfall zu.",
+      "categories": [
+        "β⁻-Zerfall",
+        "β⁺-Zerfall oder Elektroneneinfang",
+        "α-Zerfall",
+        "stabil"
+      ],
+      "entries": [
+        {
+          "text": "Kohlenstoff-14 (Z = 6, N = 8)",
+          "target": 0,
+          "feedback": "Neutronenüberschuss."
+        },
+        {
+          "text": "Fluor-18 (Z = 9, N = 9)",
+          "target": 1,
+          "feedback": "Protonenreich gegenüber dem Stabilitätsband."
+        },
+        {
+          "text": "Polonium-210 (Z = 84, N = 126)",
+          "target": 2,
+          "feedback": "Schwerer Kern."
+        },
+        {
+          "text": "Sauerstoff-16 (Z = 8, N = 8)",
+          "target": 3,
+          "feedback": "Auf dem Stabilitätsband."
+        },
+        {
+          "text": "Cäsium-137 (Z = 55, N = 82)",
+          "target": 0,
+          "feedback": "Neutronenreiches Spaltprodukt."
+        },
+        {
+          "text": "Blei-206 (Z = 82, N = 124)",
+          "target": 3,
+          "feedback": "Endpunkt der Uran-Radium-Reihe."
+        }
+      ],
+      "conclusion": "Die Lage relativ zum Stabilitätsband verrät die Zerfallsart."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Verfolge in einer digitalen Nuklidkarte die ersten vier Schritte der Uran-Radium-Reihe ab ²³⁸U und gib zu jedem Nuklid Zerfallsart und Halbwertszeit an.",
+        "hints": [
+          "Beginne bei ²³⁸U, Z = 92.",
+          "Welche Zerfallsart folgt jeweils?"
+        ],
+        "model": "²³⁸U (α, 4,47 · 10⁹ a) → ²³⁴Th (β⁻, 24,1 d) → ²³⁴Pa (β⁻, 1,17 min) → ²³⁴U (α, 2,46 · 10⁵ a) → ²³⁰Th. Die Halbwertszeiten unterscheiden sich um viele Zehnerpotenzen; deshalb bestimmt das langlebige ²³⁸U, wie viel von den Folgeprodukten vorhanden ist.",
+        "criteria": [
+          "Vier Schritte korrekt",
+          "Zerfallsarten richtig",
+          "Halbwertszeiten aus der Nuklidkarte entnommen"
+        ]
+      },
+      "2": {
+        "prompt": "Die Thorium-Reihe beginnt bei ²³²Th (Z = 90) und endet bei ²⁰⁸Pb. Berechne die Zahl der α- und β⁻-Zerfälle und begründe, warum ²³⁸U und ²³²Th nicht in derselben Reihe liegen können.",
+        "hints": [
+          "n_α = ΔA / 4",
+          "Was gilt für A in einer Reihe?"
+        ],
+        "model": "ΔA = 24, also 6 α-Zerfälle, die Z um 12 senken würden. Z sinkt nur um 8, also 4 β⁻-Zerfälle. In einer Reihe ändert sich A nur in Schritten von 4. 238 und 232 unterscheiden sich um 6, das ist kein Vielfaches von 4; die Nuklide gehören zu verschiedenen Reihen (A = 4n + 2 und A = 4n).",
+        "criteria": [
+          "Zahl der α-Zerfälle korrekt",
+          "Zahl der β⁻-Zerfälle korrekt",
+          "Argument mit A modulo 4 gegeben"
+        ]
+      }
+    },
+    "model": "chart",
+    "calculation": "chart"
+  },
+  {
+    "id": "kp-erhaltungssaetze",
+    "lb": 4,
+    "title": "Erhaltungssätze und Standardmodell als Werkzeuge der Erkenntnis",
+    "period": "Ph13 · Lernbereich 4 · Ein einfaches Kernmodell · nur eA",
+    "intro": "Warum konnte man ein Teilchen vorhersagen, das noch niemand gesehen hatte?",
+    "tracks": [
+      "eA"
+    ],
+    "paragraphs": [
+      "Erhaltungssätze sind in der Kern- und Teilchenphysik mächtige Werkzeuge: Sie gelten für jede beobachtete Reaktion, auch wenn man ihre Einzelheiten nicht kennt. Erhalten bleiben Energie (einschließlich der Ruheenergie m · c²), Impuls, elektrische Ladung, Baryonenzahl und Leptonenzahl. Eine Reaktion, die einen dieser Sätze verletzt, wird nie beobachtet. Umgekehrt zeigt eine scheinbare Verletzung, dass etwas übersehen wurde. Das kontinuierliche β-Spektrum schien Energie- und Impulserhaltung zu verletzen; Pauli rettete beide 1930 durch die Annahme eines unsichtbaren dritten Teilchens. 1956 wiesen Cowan und Reines das Neutrino an einem Kernreaktor tatsächlich nach.",
+      "Das Standardmodell ordnet die Teilchen und legt fest, welche Reaktionen möglich sind. Seine Vorhersagen führten zu gezielter Suche: Die W- und Z-Bosonen wurden 1983 gefunden, das top-Quark 1995, das Higgs-Teilchen 2012. Dabei bleibt der Erkenntnisweg typisch: Ein Modell sagt etwas Unbekanntes voraus, Experimente bestätigen oder widerlegen es. Bestätigung heißt nicht Beweis; das Standardmodell erklärt zum Beispiel weder die Gravitation noch die Dunkle Materie. Ebenso wichtig sind verbotene Prozesse: Der Zerfall des Protons in ein Positron und ein Photon würde die Baryonenzahl verletzen und wurde trotz riesiger Experimente nie gesehen. Ein freies Proton kann auch nicht in ein Neutron zerfallen, weil das Neutron schwerer ist; im Kern ist der β⁺-Zerfall nur möglich, wenn die Bindungsenergie die Differenz liefert.",
+      "Prüfschema für eine Reaktion: Ladung vorher und nachher vergleichen, Baryonenzahl (Quarks je 1/3, Nukleonen 1), Leptonenzahl (Elektron, Neutrino +1, Positron, Antineutrino −1), Energie (Summe der Ruhemassen vorher muss bei einem Zerfall mindestens so groß sein wie nachher). n → p + e⁻ ist verboten, weil die Leptonenzahl von 0 auf 1 steigt; erst mit dem Antineutrino wird daraus der erlaubte β⁻-Zerfall."
+    ],
+    "takeaway": "Erhaltungssätze für Energie, Impuls, Ladung, Baryonen- und Leptonenzahl entscheiden, welche Reaktionen möglich sind; scheinbare Verletzungen führten zu Vorhersagen wie dem Neutrino, und das Standardmodell lenkt die Suche nach neuen Teilchen.",
+    "formulas": [
+      "Erhalten: E, p, Q, Baryonenzahl B, Leptonenzahl L",
+      "B: Quark 1/3, Antiquark −1/3",
+      "L: e⁻, νₑ: +1; e⁺, ν̄ₑ: −1"
+    ],
+    "sourceIds": [
+      "lp-ea",
+      "os-particles",
+      "cern-sm",
+      "os-decay"
+    ],
+    "quiz": {
+      "question": "Welcher Erhaltungssatz verbietet den Zerfall n → p + e⁻?",
+      "answer": "Die Erhaltung der Leptonenzahl.",
+      "wrong": [
+        "Die Erhaltung der elektrischen Ladung.",
+        "Die Erhaltung der Baryonenzahl."
+      ],
+      "explanation": "Ladung (0 = +1 − 1) und Baryonenzahl (1 = 1) stimmen. Die Leptonenzahl wäre vorher 0 und nachher +1; das Antineutrino fehlt."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Erlaubt oder verboten?",
+      "instruction": "Ordne jede Reaktion zu.",
+      "categories": [
+        "Erlaubt",
+        "Verboten"
+      ],
+      "entries": [
+        {
+          "text": "n → p + e⁻ + ν̄ₑ",
+          "target": 0,
+          "feedback": "Alle Erhaltungssätze erfüllt."
+        },
+        {
+          "text": "p → e⁺ + γ",
+          "target": 1,
+          "feedback": "Baryonenzahl und Leptonenzahl verletzt."
+        },
+        {
+          "text": "e⁻ + e⁺ → γ + γ",
+          "target": 0,
+          "feedback": "Paarvernichtung."
+        },
+        {
+          "text": "Freies p → n + e⁺ + νₑ",
+          "target": 1,
+          "feedback": "Energie reicht nicht: Das Neutron ist schwerer."
+        },
+        {
+          "text": "π⁺ → μ⁺ + ν_μ",
+          "target": 0,
+          "feedback": "Typischer Pionzerfall."
+        },
+        {
+          "text": "n → p + e⁻",
+          "target": 1,
+          "feedback": "Leptonenzahl verletzt."
+        }
+      ],
+      "conclusion": "Eine einzige verletzte Erhaltungsgröße genügt, um eine Reaktion auszuschließen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Reflektiere am Beispiel des β-Spektrums, wie Erhaltungssätze zur Vorhersage eines neuen Teilchens führten.",
+        "hints": [
+          "Welche Beobachtung schien den Energiesatz zu verletzen?",
+          "Warum gab man den Energiesatz nicht auf?"
+        ],
+        "model": "Beim β-Zerfall hatten die Elektronen jede Energie bis Q, statt immer Q. Entweder galt der Energiesatz nicht, oder ein unbeobachtetes Teilchen nahm den Rest mit. Weil Energie- und Impulserhaltung sonst ausnahmslos bestätigt waren, schlug Pauli ein neutrales, sehr leichtes Teilchen vor. Der Nachweis gelang 1956. Erhaltungssätze dienten also als Wegweiser für die Erkenntnis.",
+        "criteria": [
+          "Scheinbare Verletzung beschrieben",
+          "Abwägung zwischen Aufgabe des Satzes und neuem Teilchen erläutert",
+          "Bestätigung durch den späteren Nachweis genannt"
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile die Aussage: „Weil das Standardmodell alle Experimente erklärt, ist es bewiesen.“",
+        "hints": [
+          "Was bedeutet Bestätigung in der Physik?",
+          "Welche Beobachtungen erklärt das Standardmodell nicht?"
+        ],
+        "model": "Ein Modell kann durch Experimente bestätigt, aber nie endgültig bewiesen werden; ein einziges widersprechendes Ergebnis würde es in Frage stellen. Das Standardmodell hat viele Vorhersagen bestanden (W, Z, top-Quark, Higgs), erklärt aber die Gravitation, die Dunkle Materie und die Massen der Neutrinos nicht vollständig. Die Aussage ist daher zu stark: Das Standardmodell ist sehr gut bestätigt, aber vorläufig und unvollständig.",
+        "criteria": [
+          "Unterschied zwischen Bestätigung und Beweis erklärt",
+          "Erfolge des Standardmodells genannt",
+          "Offene Fragen genannt und begründetes Urteil gezogen"
+        ]
+      }
+    },
+    "model": "conservation"
+  },
+  {
+    "id": "kp-geiger-mueller",
+    "lb": 4,
+    "title": "Ionisierende Strahlung und das Geiger-Müller-Zählrohr",
+    "period": "Ph13 · Lernbereich 4 · Radioaktivität und Kernenergietechnik · gA & eA",
+    "intro": "Wie macht ein Zählrohr aus einem einzelnen unsichtbaren Teilchen ein hörbares Knacken?",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "α-, β- und γ-Strahlung sind ionisierend: Treffen sie auf Atome, können sie Elektronen herausschlagen und Ionenpaare erzeugen. α-Teilchen ionisieren sehr stark auf kurzer Strecke, β-Teilchen weniger dicht, γ-Photonen nur gelegentlich, dafür mit großer Reichweite. Diese Ionisation nutzen Detektoren. Das Geiger-Müller-Zählrohr ist ein mit Gas gefülltes Metallrohr, in dessen Mitte ein dünner Draht als Anode verläuft. Zwischen Rohr und Draht liegt eine Spannung von einigen hundert Volt; ein dünnes Glimmerfenster lässt auch α- und β-Teilchen eintreten.",
+      "Erzeugt ein eindringendes Teilchen Ionenpaare, werden die Elektronen zum Draht beschleunigt. In der Nähe des dünnen Drahts ist das Feld so stark, dass sie zwischen zwei Stößen genug Energie gewinnen, um weitere Atome zu ionisieren: Es entsteht eine Elektronenlawine, die sich längs des Drahts ausbreitet. Im Auslösebereich, dem Plateau der Zählrohrkennlinie, löst jedes ionisierende Teilchen unabhängig von seiner Energie einen gleich großen Spannungsimpuls aus, der gezählt wird. Danach braucht das Rohr eine Totzeit von etwa 100 µs, bis es wieder zählen kann; bei hohen Zählraten gehen deshalb Ereignisse verloren. Unterhalb des Plateaus reichen die Impulse nicht, oberhalb geht das Rohr in eine Dauerentladung über. Ohne Präparat zählt das Rohr den Nulleffekt aus Umgebungsstrahlung und kosmischer Strahlung, den man von jeder Messung abzieht.",
+      "Beispiel: Mit Präparat zählt das Rohr in 5,0 min 1500 Impulse, also 300 pro Minute. Der Nulleffekt beträgt 25 pro Minute. Die Netto-Zählrate des Präparats ist 300 − 25 = 275 pro Minute. Zeigt ein Rohr mit der Totzeit 100 µs m = 2000 Impulse pro Sekunde an, ist die wahre Rate n = m / (1 − m · τ) = 2000 / 0,8 = 2500 pro Sekunde."
+    ],
+    "takeaway": "Ionisierende Strahlung erzeugt im Zählrohr Ionenpaare; nahe dem Draht lösen sie eine Elektronenlawine aus, die im Plateau für jedes Teilchen einen gleich großen Impuls liefert. Vom Messwert zieht man den Nulleffekt ab.",
+    "formulas": [
+      "Netto-Zählrate: n = N / t − n₀",
+      "Totzeitkorrektur: n = m / (1 − m · τ)",
+      "Arbeitspunkt im Plateau der Kennlinie"
+    ],
+    "sourceIds": [
+      "lp",
+      "lp-ea",
+      "os-detect",
+      "os-radio"
+    ],
+    "quiz": {
+      "question": "Warum liefert ein Geiger-Müller-Zählrohr im Plateau für jedes ionisierende Teilchen einen gleich großen Impuls?",
+      "answer": "Weil die Elektronenlawine sich jedes Mal längs des ganzen Drahts ausbreitet, unabhängig von der Zahl der Anfangsionen.",
+      "wrong": [
+        "Weil alle radioaktiven Teilchen dieselbe Energie haben.",
+        "Weil die Spannung nach jedem Teilchen automatisch nachgeregelt wird."
+      ],
+      "explanation": "Im Auslösebereich wird die Entladung so groß, dass die Anfangsionisation keine Rolle mehr spielt. Deshalb zählt das Rohr Teilchen, misst aber keine Energie."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Vom Teilchen zum Zählimpuls",
+      "instruction": "Bringe die Vorgänge im Zählrohr in die richtige Reihenfolge.",
+      "categories": [
+        "Schritt 1",
+        "Schritt 2",
+        "Schritt 3",
+        "Schritt 4",
+        "Schritt 5",
+        "Schritt 6"
+      ],
+      "entries": [
+        {
+          "text": "Ein β-Teilchen tritt durch das Glimmerfenster ins Rohr.",
+          "target": 0,
+          "feedback": "Der Anfang."
+        },
+        {
+          "text": "Es ionisiert Gasatome und erzeugt Ionenpaare.",
+          "target": 1,
+          "feedback": "Ionisierende Wirkung."
+        },
+        {
+          "text": "Die freien Elektronen werden zum Draht beschleunigt.",
+          "target": 2,
+          "feedback": "Das elektrische Feld trennt die Ladungen."
+        },
+        {
+          "text": "Nahe am Draht lösen sie eine Elektronenlawine aus.",
+          "target": 3,
+          "feedback": "Stoßionisation im starken Feld."
+        },
+        {
+          "text": "Am Widerstand entsteht ein Spannungsimpuls, der gezählt wird.",
+          "target": 4,
+          "feedback": "Das Signal."
+        },
+        {
+          "text": "Während der Totzeit kann kein weiteres Teilchen gezählt werden.",
+          "target": 5,
+          "feedback": "Danach ist das Rohr wieder bereit."
+        }
+      ],
+      "conclusion": "Ein Zählimpuls ist das Ende einer Kette von Ionisationen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erläutere ausgehend von der ionisierenden Wirkung der Strahlung die Funktionsweise eines Geiger-Müller-Zählrohrs.",
+        "hints": [
+          "Was bewirkt ein Teilchen im Gas?",
+          "Welche Rolle spielen der dünne Draht und die Spannung?"
+        ],
+        "model": "Ein ionisierendes Teilchen schlägt Elektronen aus Gasatomen. Die Spannung zwischen Rohrwand und Draht trennt die Ladungen; die Elektronen fliegen zum Draht. Weil der Draht sehr dünn ist, ist das Feld in seiner Nähe sehr stark, und die Elektronen ionisieren durch Stöße weitere Atome: Eine Lawine entsteht. Der Strom erzeugt an einem Widerstand einen Spannungsimpuls, den ein Zähler registriert. Danach ist das Rohr für die Totzeit unempfindlich.",
+        "criteria": [
+          "Ionisation durch das Teilchen beschrieben",
+          "Lawinenbildung am Draht erklärt",
+          "Entstehung und Zählung des Impulses genannt"
+        ]
+      },
+      "2": {
+        "prompt": "Bei einer Messung an einem Präparat ergeben sich in 2,0 min 340, 362 und 351 Impulse; der Nulleffekt wurde mit 48 Impulsen in 2,0 min bestimmt. Berechne die mittlere Netto-Zählrate pro Minute und erläutere, warum die Werte streuen.",
+        "hints": [
+          "Bilde zuerst den Mittelwert der Bruttozählungen.",
+          "Ist die Streuung ein Messfehler?"
+        ],
+        "model": "Mittelwert: (340 + 362 + 351) / 3 = 351 Impulse in 2,0 min, also 175,5 pro Minute. Nulleffekt: 24 pro Minute. Netto: 151,5 pro Minute. Die Streuung entsteht, weil der radioaktive Zerfall zufällig ist; sie liegt in der Größenordnung von √351 ≈ 19 Impulsen und ist eine statistische Messunsicherheit, kein Fehler des Geräts.",
+        "criteria": [
+          "Mittelwert und Umrechnung korrekt",
+          "Nulleffekt richtig abgezogen",
+          "Streuung als statistische Unsicherheit gedeutet"
+        ]
+      }
+    },
+    "model": "gm",
+    "calculation": "gm"
+  },
+  {
+    "id": "kp-zerfallsgesetz",
+    "lb": 4,
+    "title": "Aktivität, Zerfallsgesetz und Halbwertszeit",
+    "period": "Ph13 · Lernbereich 4 · Radioaktivität und Kernenergietechnik · gA & eA",
+    "intro": "Wie beschreibt man den Zerfall vieler Kerne, wenn jeder einzelne zufällig zerfällt?",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Wann ein einzelner instabiler Kern zerfällt, ist nicht vorhersagbar. Für jeden Kern ist aber die Wahrscheinlichkeit, in einem kurzen Zeitabschnitt zu zerfallen, gleich groß, unabhängig von seinem Alter. Bei vielen Kernen zerfällt deshalb in gleichen Zeitabschnitten immer derselbe Bruchteil der noch vorhandenen: Nach einer Halbwertszeit T½ ist die Hälfte übrig, nach zwei ein Viertel, allgemein N(t) = N₀ · (1/2)^(t / T½) = N₀ · e^(−λ · t) mit der Zerfallskonstante λ = ln 2 / T½. Die Aktivität A ist die Zahl der Zerfälle pro Sekunde, gemessen in Becquerel (1 Bq = 1 Zerfall pro Sekunde). Sie ist proportional zur Zahl der vorhandenen Kerne: A = λ · N, und nimmt deshalb mit derselben Halbwertszeit ab.",
+      "Mit geeigneter Software kannst du vorgegebene Messdaten auswerten: Trägt man die Zählrate halblogarithmisch auf, liegen die Punkte auf einer Geraden mit der Steigung −λ. Die Messwerte streuen aber um die Kurve. Die Ursache ist die stochastische Natur des Zerfalls: Zählt man im Mittel N Ereignisse, schwankt die Zahl typischerweise um √N. Die relative Streuung 1/√N ist bei kleinen Zählraten groß und bei großen klein; daher misst man lange oder mit starken Präparaten, wenn man genaue Werte braucht. Das Zerfallsgesetz ist also eine Aussage über Erwartungswerte vieler Kerne (Wiederholung aus Ph10: grafische Bestimmung der Halbwertszeit).",
+      "Beispiel: Iod-131 hat T½ = 8,0 d. Nach 24 d, also drei Halbwertszeiten, sind von einer Probe noch 1/8 = 12,5 % vorhanden. Eine Probe mit N = 1,0 · 10¹⁵ Kernen hat die Aktivität A = λ · N = ln 2 / (8,0 · 86 400 s) · 1,0 · 10¹⁵ = 1,0 · 10⁹ Bq = 1,0 GBq."
+    ],
+    "takeaway": "Jeder Kern zerfällt zufällig, aber mit fester Wahrscheinlichkeit: N(t) = N₀ · (1/2)^(t / T½), A = λ · N mit λ = ln 2 / T½. Messwerte streuen um √N, weil der Zerfall stochastisch ist.",
+    "formulas": [
+      "N(t) = N₀ · (1/2)^(t / T½) = N₀ · e^(−λt)",
+      "λ = ln 2 / T½",
+      "A = λ · N, 1 Bq = 1 s⁻¹",
+      "Typische Streuung: ±√N"
+    ],
+    "sourceIds": [
+      "lp",
+      "lp-ea",
+      "os-half",
+      "up-decay"
+    ],
+    "quiz": {
+      "question": "Ein Präparat hat nach 30 min noch ein Achtel seiner Anfangsaktivität. Wie groß ist die Halbwertszeit?",
+      "answer": "10 min",
+      "wrong": [
+        "15 min",
+        "3,75 min"
+      ],
+      "explanation": "Ein Achtel bedeutet drei Halbierungen: 30 min / 3 = 10 min."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Zufall und Gesetz",
+      "instruction": "Ordne zu, ob die Aussage einen einzelnen Kern oder viele Kerne beschreibt.",
+      "categories": [
+        "Einzelner Kern",
+        "Viele Kerne"
+      ],
+      "entries": [
+        {
+          "text": "Nach einer Halbwertszeit ist die Hälfte zerfallen.",
+          "target": 1,
+          "feedback": "Ein Erwartungswert für viele Kerne."
+        },
+        {
+          "text": "Der Zeitpunkt des Zerfalls ist nicht vorhersagbar.",
+          "target": 0,
+          "feedback": "Zufall auf der Ebene des Einzelkerns."
+        },
+        {
+          "text": "Die Aktivität nimmt exponentiell ab.",
+          "target": 1,
+          "feedback": "Folge vieler unabhängiger Zerfälle."
+        },
+        {
+          "text": "Die Zerfallswahrscheinlichkeit hängt nicht vom Alter ab.",
+          "target": 0,
+          "feedback": "Ein Kern altert nicht."
+        },
+        {
+          "text": "Die Messwerte streuen um etwa √N.",
+          "target": 1,
+          "feedback": "Statistik vieler Ereignisse."
+        }
+      ],
+      "conclusion": "Das Zerfallsgesetz gilt für viele Kerne, der Zufall für jeden einzelnen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Werte die Messreihe aus: t in min: 0, 2, 4, 6, 8; Netto-Zählrate in 1/min: 800, 570, 410, 290, 200. Bestimme die Halbwertszeit und erläutere die Streuung der Werte.",
+        "hints": [
+          "Wann ist die Rate auf die Hälfte gesunken?",
+          "Prüfe mit ln(A₀ / A) = λ · t."
+        ],
+        "model": "Halbwertszeit grob aus der Tabelle: zwischen 2 min (570) und 4 min (410) fällt die Rate auf 400, also T½ ≈ 4 min. Rechnung: ln(800 / 200) = 1,39 = λ · 8 min, λ = 0,173 min⁻¹, T½ = ln 2 / λ = 4,0 min. Die Werte liegen nicht exakt auf der Kurve, weil der Zerfall stochastisch ist; Zählungen streuen typischerweise um √N.",
+        "criteria": [
+          "Halbwertszeit aus den Daten bestimmt",
+          "Rechnerische Kontrolle mit λ",
+          "Streuung stochastisch gedeutet"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Labor lagert ein Präparat mit Co-60 (T½ = 5,27 a) und der Aktivität 400 kBq. Nach welcher Zeit liegt die Aktivität unter 10 kBq? Interpretiere das Ergebnis für die Lagerung.",
+        "hints": [
+          "A / A₀ = (1/2)^(t / T½)",
+          "Löse mit dem Logarithmus nach t auf."
+        ],
+        "model": "(1/2)^(t / 5,27 a) = 10 / 400 = 0,025, also t = 5,27 a · log₂(40) = 5,27 a · 5,32 = 28 a. Das Präparat muss also fast drei Jahrzehnte sicher gelagert und dokumentiert werden, bevor seine Aktivität auf ein Vierzigstel gesunken ist.",
+        "criteria": [
+          "Gleichung korrekt angesetzt",
+          "Zeit korrekt berechnet",
+          "Ergebnis im Sachkontext gedeutet"
+        ]
+      }
+    },
+    "model": "decay",
+    "calculation": "decay"
+  },
+  {
+    "id": "kp-zerfall-dgl",
+    "lb": 4,
+    "title": "Zerfallsgesetz aus der Differentialgleichung",
+    "period": "Ph13 · Lernbereich 4 · Radioaktivität und Kernenergietechnik · nur eA",
+    "intro": "Wie folgt das exponentielle Zerfallsgesetz aus einer einfachen Annahme, und was ist die mittlere Lebensdauer?",
+    "tracks": [
+      "eA"
+    ],
+    "paragraphs": [
+      "Die einzige Annahme lautet: In einem kurzen Zeitabschnitt dt zerfällt ein fester Bruchteil λ · dt der vorhandenen Kerne. Dann gilt dN = −λ · N · dt, also die Differentialgleichung dN/dt = −λ · N. Gesucht ist eine Funktion, deren Ableitung proportional zu ihr selbst ist. Die Lösung lautet N(t) = N₀ · e^(−λ · t); Einsetzen bestätigt dN/dt = −λ · N₀ · e^(−λ · t) = −λ · N. Mit dem Euler-Verfahren kannst du dieselbe Kurve schrittweise erzeugen: N(t + Δt) = N(t) − λ · N(t) · Δt. Für kleine Schritte stimmt die Näherung gut, für große weicht sie deutlich ab.",
+      "Bei der Interpretation unterscheidest du zwei Zeiten. Die Halbwertszeit T½ ist die Zeit, nach der die Hälfte der Kerne zerfallen ist: e^(−λ · T½) = 1/2, also T½ = ln 2 / λ. Die mittlere Lebensdauer τ = 1/λ ist die Zeit, die ein Kern im Mittel bis zum Zerfall existiert; nach τ ist noch der Anteil 1/e ≈ 37 % übrig. Es gilt τ = T½ / ln 2 ≈ 1,44 · T½. Vergleicht man das Gesetz mit vorgegebenen Messdaten, streuen diese um die Kurve; die Streuung ist eine Folge der stochastischen Natur des Zerfalls und bei kleinen Zählraten relativ groß.",
+      "Beispiel: Ein Nuklid hat T½ = 10 min. Dann ist λ = ln 2 / 10 min = 0,0693 min⁻¹ und τ = 1/λ = 14,4 min. Nach t = 30 min sind noch N / N₀ = e^(−0,0693 · 30) = 0,125 übrig. Das Euler-Verfahren mit Δt = 5 min liefert dagegen (1 − 0,0693 · 5)⁶ = 0,078, also deutlich zu wenig."
+    ],
+    "takeaway": "Aus dN/dt = −λ · N folgt N(t) = N₀ · e^(−λt). Die mittlere Lebensdauer τ = 1/λ ist um den Faktor 1/ln 2 ≈ 1,44 größer als die Halbwertszeit T½ = ln 2 / λ.",
+    "formulas": [
+      "dN/dt = −λ · N",
+      "N(t) = N₀ · e^(−λt)",
+      "τ = 1/λ = T½ / ln 2",
+      "Euler: N(t + Δt) = N(t) · (1 − λ · Δt)"
+    ],
+    "sourceIds": [
+      "lp-ea",
+      "up-decay",
+      "os-half",
+      "nudat"
+    ],
+    "quiz": {
+      "question": "Welcher Anteil der Kerne ist nach einer mittleren Lebensdauer τ noch nicht zerfallen?",
+      "answer": "1/e, also etwa 37 %.",
+      "wrong": [
+        "Genau die Hälfte.",
+        "Keiner, alle sind zerfallen."
+      ],
+      "explanation": "N(τ) = N₀ · e^(−λ · 1/λ) = N₀ / e. Die Hälfte ist nach der kürzeren Halbwertszeit übrig."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Vom Ansatz zur Lösung",
+      "instruction": "Bringe die Schritte der Herleitung in die richtige Reihenfolge.",
+      "categories": [
+        "Schritt 1",
+        "Schritt 2",
+        "Schritt 3",
+        "Schritt 4",
+        "Schritt 5"
+      ],
+      "entries": [
+        {
+          "text": "Annahme: In dt zerfällt der Anteil λ · dt der vorhandenen Kerne.",
+          "target": 0,
+          "feedback": "Grundannahme der Zufälligkeit."
+        },
+        {
+          "text": "Aufstellen der Differentialgleichung dN/dt = −λ · N.",
+          "target": 1,
+          "feedback": "Die Annahme als Gleichung."
+        },
+        {
+          "text": "Lösungsansatz N(t) = N₀ · e^(−λt) einsetzen und prüfen.",
+          "target": 2,
+          "feedback": "Die e-Funktion erfüllt die Gleichung."
+        },
+        {
+          "text": "Aus N(T½) = N₀/2 folgt T½ = ln 2 / λ.",
+          "target": 3,
+          "feedback": "Die Halbwertszeit."
+        },
+        {
+          "text": "Vergleich mit Messdaten und Deutung der Streuung.",
+          "target": 4,
+          "feedback": "Die Theorie wird geprüft."
+        }
+      ],
+      "conclusion": "Eine einfache Annahme über einzelne Kerne führt zum exponentiellen Gesetz für viele."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Leite das Zerfallsgesetz aus der Differentialgleichung her und zeige, dass T½ = τ · ln 2 gilt.",
+        "hints": [
+          "Prüfe die e-Funktion durch Ableiten.",
+          "Setze N(T½) = N₀ / 2."
+        ],
+        "model": "Ansatz N(t) = N₀ · e^(−λt): dN/dt = −λ · N₀ · e^(−λt) = −λ · N; die Gleichung ist erfüllt, und N(0) = N₀ stimmt. Aus N₀ · e^(−λ · T½) = N₀ / 2 folgt −λ · T½ = ln(1/2) = −ln 2, also T½ = ln 2 / λ = τ · ln 2.",
+        "criteria": [
+          "Ableitung korrekt",
+          "Anfangsbedingung geprüft",
+          "Beziehung T½ = τ · ln 2 hergeleitet"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Schüler rechnet das Zerfallsgesetz mit dem Euler-Verfahren (λ = 0,10 s⁻¹, Δt = 5 s) und erhält nach 30 s den Anteil 0,016. Vergleiche mit der exakten Lösung und erkläre die Abweichung.",
+        "hints": [
+          "Exakt: e^(−0,10 · 30)",
+          "Was setzt das Euler-Verfahren während eines Schritts voraus?"
+        ],
+        "model": "Exakt: e^(−3) = 0,050. Euler: (1 − 0,5)⁶ = 0,016, also nur ein Drittel des richtigen Werts. Das Euler-Verfahren nimmt an, dass die Zerfallsrate während jedes Schritts so groß bleibt wie am Anfang des Schritts; tatsächlich nimmt N und damit die Rate laufend ab. Bei großen Schritten zerfallen dadurch zu viele Kerne. Mit Δt = 0,5 s wäre die Abweichung klein.",
+        "criteria": [
+          "Exakten Wert berechnet",
+          "Euler-Wert nachvollzogen",
+          "Ursache der Abweichung erklärt"
+        ]
+      }
+    },
+    "model": "decayeuler",
+    "calculation": "decayeuler"
+  },
+  {
+    "id": "kp-anwendungen",
+    "lb": 4,
+    "title": "Altersbestimmung und Anwendungen des Zerfallsgesetzes",
+    "period": "Ph13 · Lernbereich 4 · Radioaktivität und Kernenergietechnik · gA & eA",
+    "intro": "Wie bestimmt man mit dem radioaktiven Zerfall das Alter einer Mumie oder die Aktivität eines Medikaments?",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "In der Atmosphäre entsteht durch kosmische Strahlung ständig das Isotop ¹⁴C, das als Kohlenstoffdioxid in Pflanzen und über die Nahrung in alle Lebewesen gelangt. Solange ein Lebewesen lebt, steht der ¹⁴C-Anteil im Gleichgewicht mit der Atmosphäre. Nach dem Tod wird kein ¹⁴C mehr aufgenommen, es zerfällt mit der Halbwertszeit 5730 a. Misst man die heutige Aktivität A je Gramm Kohlenstoff und vergleicht mit der Aktivität A₀ von lebendem Material, folgt das Alter aus A = A₀ · (1/2)^(t / T½), also t = T½ · log₂(A₀ / A). Die Methode reicht etwa bis 50 000 Jahre zurück; danach ist zu wenig ¹⁴C übrig. Sie setzt voraus, dass der ¹⁴C-Anteil der Atmosphäre früher bekannt war; Schwankungen gleicht man mit Kalibrierkurven aus Baumringen aus.",
+      "Für Anwendungen wählst du die passende Größengleichung. Gefragt ist ein Alter oder eine Zeit: t = T½ · log₂(N₀ / N). Gefragt ist eine Aktivität aus einer Masse: N = m / M · N_A, dann A = ln 2 / T½ · N. Gefragt ist eine Restmenge: N = N₀ · (1/2)^(t / T½). Wichtig ist, die Ergebnisse im Sachkontext zu prüfen: Ist das Alter plausibel? Reicht die Aktivität für eine Messung? In der Medizin wählt man für Diagnosen Nuklide mit kurzer Halbwertszeit, damit die Belastung schnell abklingt, in der Geologie für alte Gesteine Nuklide mit Milliarden Jahren Halbwertszeit.",
+      "Beispiel: Ein Knochenfund zeigt nur noch 25 % der ¹⁴C-Aktivität von frischem Knochen. Das sind zwei Halbwertszeiten, also t = 2 · 5730 a = 11 460 a. Frischer Kohlenstoff enthält je ¹²C-Atom etwa 1,2 · 10⁻¹² ¹⁴C-Atome; 1 g enthält damit N = 1,2 · 10⁻¹² · 6,022 · 10²³ / 12 = 6,0 · 10¹⁰ Kerne ¹⁴C und hat die Aktivität A₀ = ln 2 / (5730 · 3,156 · 10⁷ s) · 6,0 · 10¹⁰ = 0,23 Bq, also etwa 14 Zerfälle pro Minute."
+    ],
+    "takeaway": "Bei der C14-Methode folgt das Alter aus t = T½ · log₂(A₀ / A) mit T½ = 5730 a. Für Anwendungen wählst du die passende Größengleichung und prüfst das Ergebnis im Sachkontext.",
+    "formulas": [
+      "t = T½ · log₂(A₀ / A)",
+      "T½(¹⁴C) = 5730 a",
+      "N = m / M · N_A, A = λ · N"
+    ],
+    "sourceIds": [
+      "lp",
+      "lp-ea",
+      "os-half",
+      "up-decay"
+    ],
+    "quiz": {
+      "question": "Warum lässt sich mit der C14-Methode das Alter von Dinosaurierknochen (etwa 70 Millionen Jahre) nicht bestimmen?",
+      "answer": "Weil nach so vielen Halbwertszeiten praktisch kein ¹⁴C mehr vorhanden ist.",
+      "wrong": [
+        "Weil Dinosaurier keinen Kohlenstoff enthielten.",
+        "Weil ¹⁴C in Knochen gar nicht zerfällt."
+      ],
+      "explanation": "70 Millionen Jahre sind über 12 000 Halbwertszeiten. Die Restaktivität ist nicht mehr messbar; man braucht Nuklide mit viel längerer Halbwertszeit."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Welche Gleichung passt?",
+      "instruction": "Ordne jede Fragestellung der Größengleichung zu, die du zuerst brauchst.",
+      "categories": [
+        "t = T½ · log₂(N₀ / N)",
+        "A = ln 2 / T½ · N",
+        "N = N₀ · (1/2)^(t / T½)"
+      ],
+      "entries": [
+        {
+          "text": "Wie alt ist ein Holzstück mit 60 % der Anfangsaktivität?",
+          "target": 0,
+          "feedback": "Gesucht ist eine Zeit."
+        },
+        {
+          "text": "Welche Aktivität haben 2 µg Iod-131?",
+          "target": 1,
+          "feedback": "Gesucht ist die Aktivität aus der Kernzahl."
+        },
+        {
+          "text": "Wie viel Tc-99m ist nach 24 h noch vorhanden?",
+          "target": 2,
+          "feedback": "Gesucht ist eine Restmenge."
+        },
+        {
+          "text": "Wann ist die Aktivität eines Präparats auf 1 % gesunken?",
+          "target": 0,
+          "feedback": "Gesucht ist eine Zeit."
+        },
+        {
+          "text": "Wie viele Kerne eines Präparats sind nach drei Halbwertszeiten noch übrig?",
+          "target": 2,
+          "feedback": "Gesucht ist eine Restmenge."
+        }
+      ],
+      "conclusion": "Erst die Fragestellung klären, dann die Gleichung wählen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Eine Holzkohleprobe aus einer Höhle zeigt 14 % der Aktivität frischer Holzkohle. Bestimme ihr Alter und nenne eine Voraussetzung der Methode.",
+        "hints": [
+          "t = T½ · log₂(A₀ / A)",
+          "Was muss über die Atmosphäre gelten?"
+        ],
+        "model": "t = 5730 a · log₂(100 / 14) = 5730 a · 2,84 = 16 300 a. Voraussetzung: Der ¹⁴C-Anteil in der Atmosphäre war damals so groß wie heute oder ist aus Kalibrierkurven bekannt, und die Probe hat seit dem Tod keinen Kohlenstoff ausgetauscht.",
+        "criteria": [
+          "Alter korrekt berechnet",
+          "Logarithmus richtig angewendet",
+          "Voraussetzung genannt"
+        ]
+      },
+      "2": {
+        "prompt": "Für eine Schilddrüsenuntersuchung wird Iod-123 (T½ = 13,2 h) statt Iod-131 (T½ = 8,0 d) verwendet. Berechne für beide, welcher Anteil nach 2 Tagen noch vorhanden ist, und begründe die Wahl.",
+        "hints": [
+          "N / N₀ = (1/2)^(t / T½)",
+          "Wandle die Zeiten in gleiche Einheiten um."
+        ],
+        "model": "Iod-123: (1/2)^(48 h / 13,2 h) = (1/2)^3,64 = 0,080, also 8 %. Iod-131: (1/2)^(2 d / 8,0 d) = 0,84, also 84 %. Iod-123 klingt viel schneller ab; die Strahlenbelastung nach der Untersuchung ist daher erheblich kleiner, während die kurze Untersuchung genügend Zerfälle liefert.",
+        "criteria": [
+          "Beide Anteile korrekt",
+          "Einheiten richtig umgerechnet",
+          "Wahl mit der Strahlenbelastung begründet"
+        ]
+      }
+    },
+    "model": "c14",
+    "calculation": "c14"
+  },
+  {
+    "id": "kp-strahlenschutz",
+    "lb": 4,
+    "title": "Strahlenbelastung, Dosis und Strahlenschutz",
+    "period": "Ph13 · Lernbereich 4 · Radioaktivität und Kernenergietechnik · gA & eA",
+    "intro": "Wie misst man, wie stark Strahlung auf den Menschen wirkt, und wie schützt man sich?",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Menschen sind ständig natürlicher Strahlung ausgesetzt: kosmischer Strahlung, Strahlung aus Gesteinen, Radon in der Atemluft und radioaktiven Stoffen in der Nahrung wie Kalium-40. Dazu kommt künstliche Strahlung, vor allem aus der Medizin. Die Energiedosis D = E / m gibt an, wie viel Strahlungsenergie pro Kilogramm Gewebe absorbiert wird; ihre Einheit ist das Gray (1 Gy = 1 J/kg). Weil verschiedene Strahlungsarten bei gleicher Energie unterschiedlich schaden, multipliziert man mit einem Strahlungswichtungsfaktor w_R: Die Äquivalentdosis H = w_R · D wird in Sievert (Sv) angegeben. Für Photonen und Elektronen ist w_R = 1, für α-Teilchen 20. Aktuelle Werte der mittleren Belastung in Deutschland und Grenzwerte entnimmst du den Fachbehörden und dem Strahlenschutzgesetz, nicht dem Gedächtnis.",
+      "Der Strahlenschutz folgt einfachen Regeln: Abstand halten, denn bei einer punktförmigen Quelle sinkt die Dosisleistung mit 1/r²; Aufenthaltsdauer begrenzen, denn die Dosis wächst mit der Zeit; abschirmen, denn jede Halbwertsdicke eines Materials halbiert die Strahlung; Aktivität so klein wie möglich halten; und radioaktive Stoffe nicht aufnehmen, weil α-Strahler im Körper besonders schaden. Risikoabschätzungen stützt du auf eigene Modellrechnungen, etwa mit dem Abstandsquadratgesetz, und diskutierst ihre Generalisierbarkeit: Gilt das Modell einer Punktquelle auch für ausgedehnte Quellen? Darf man ein Risiko, das bei hohen Dosen gemessen wurde, linear zu kleinen Dosen verlängern? Solche Annahmen solltest du offenlegen.",
+      "Beispiel: Ein Mensch mit 60 kg absorbiert aus γ-Strahlung die Energie 3,0 mJ. Die Energiedosis ist D = 3,0 · 10⁻³ J / 60 kg = 5,0 · 10⁻⁵ Gy = 50 µGy, die Äquivalentdosis H = 1 · D = 50 µSv. Wäre dieselbe Energie von α-Teilchen im Körper deponiert worden, wäre H = 20 · 50 µSv = 1,0 mSv. Verdoppelt man den Abstand zu einer punktförmigen γ-Quelle, sinkt die Dosisleistung auf ein Viertel."
+    ],
+    "takeaway": "Die Energiedosis D = E / m (Gy) und die Äquivalentdosis H = w_R · D (Sv) beschreiben die Wirkung von Strahlung. Schutz bieten Abstand (1/r²), kurze Zeit, Abschirmung und kleine Aktivität; Risikoabschätzungen legen ihre Modellannahmen offen.",
+    "formulas": [
+      "D = E / m, 1 Gy = 1 J/kg",
+      "H = w_R · D (w_R = 1 für γ und β, 20 für α)",
+      "Abstandsgesetz: Ḣ ∼ 1/r²",
+      "Abschirmung: je Halbwertsdicke Faktor 1/2"
+    ],
+    "sourceIds": [
+      "lp",
+      "lp-ea",
+      "os-bio",
+      "strlschg",
+      "strlschv"
+    ],
+    "quiz": {
+      "question": "Warum ist ein α-Strahler im Körper gefährlicher als außerhalb?",
+      "answer": "Weil seine Strahlung außen schon von der Haut gestoppt wird, innen aber direkt lebende Zellen trifft und w_R = 20 gilt.",
+      "wrong": [
+        "Weil α-Strahlung im Körper eine größere Reichweite hat.",
+        "Weil α-Strahler im Körper schneller zerfallen."
+      ],
+      "explanation": "α-Teilchen haben eine sehr kurze Reichweite; aufgenommen geben sie ihre ganze Energie dicht im Gewebe ab und wirken besonders stark."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Welche Schutzregel wird angewendet?",
+      "instruction": "Ordne jede Maßnahme der passenden Regel des Strahlenschutzes zu.",
+      "categories": [
+        "Abstand",
+        "Aufenthaltsdauer",
+        "Abschirmung",
+        "Keine Aufnahme in den Körper"
+      ],
+      "entries": [
+        {
+          "text": "Präparate mit einer Zange statt mit der Hand anfassen",
+          "target": 0,
+          "feedback": "Schon wenige Zentimeter mehr senken die Dosis stark."
+        },
+        {
+          "text": "Messungen vorbereiten und das Präparat erst zuletzt aus dem Tresor holen",
+          "target": 1,
+          "feedback": "Kürzere Zeit, kleinere Dosis."
+        },
+        {
+          "text": "Bleiziegel zwischen Quelle und Arbeitsplatz",
+          "target": 2,
+          "feedback": "Jede Halbwertsdicke halbiert."
+        },
+        {
+          "text": "Im Labor nicht essen und trinken",
+          "target": 3,
+          "feedback": "Verhindert Inkorporation."
+        },
+        {
+          "text": "Bei Röntgenaufnahmen den Raum verlassen",
+          "target": 0,
+          "feedback": "Abstand zur Quelle."
+        },
+        {
+          "text": "Bleischürze beim Zahnarzt",
+          "target": 2,
+          "feedback": "Schützt die nicht untersuchten Organe."
+        }
+      ],
+      "conclusion": "Abstand, Zeit, Abschirmung und Inkorporationsschutz ergänzen sich."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Eine Lehrkraft arbeitet 10 min lang in 0,50 m Abstand von einer Quelle, an der dort 40 µSv/h gemessen werden. Berechne die Dosis und wie sie sich ändert, wenn sie 1,5 m Abstand hält und eine Halbwertsdicke Blei dazwischenstellt.",
+        "hints": [
+          "H = Ḣ · t",
+          "Abstandsgesetz und Abschirmfaktor kombinieren"
+        ],
+        "model": "Ohne Maßnahmen: H = 40 µSv/h · (10/60) h = 6,7 µSv. Bei 1,5 m: Ḣ = 40 µSv/h · (0,50/1,5)² = 4,4 µSv/h; mit einer Halbwertsdicke 2,2 µSv/h; in 10 min H = 0,37 µSv, also etwa ein Achtzehntel.",
+        "criteria": [
+          "Ausgangsdosis berechnet",
+          "Abstandsgesetz angewendet",
+          "Abschirmung berücksichtigt und Ergebnis verglichen"
+        ]
+      },
+      "2": {
+        "prompt": "Reflektiere die Regel „Abstand verdoppeln, Dosis vierteln“: Unter welchen Annahmen gilt sie, und wann führt sie zu falschen Risikoabschätzungen?",
+        "hints": [
+          "Welche Form hat die Quelle im Modell?",
+          "Was passiert bei Abschirmung durch Luft oder bei einer großen Fläche?"
+        ],
+        "model": "Die Regel gilt für eine punktförmige Quelle, die nach allen Seiten gleichmäßig strahlt, ohne Absorption auf dem Weg. Für eine großflächige Quelle (z. B. kontaminierter Boden) nimmt die Dosisleistung in kleinem Abstand kaum ab; für α- und β-Strahlung begrenzt die Absorption in Luft die Reichweite zusätzlich. Wer die Regel ungeprüft überträgt, kann das Risiko bei ausgedehnten Quellen unterschätzen. Die Modellannahmen müssen deshalb bei jeder Abschätzung genannt werden.",
+        "criteria": [
+          "Voraussetzung Punktquelle genannt",
+          "Gegenbeispiel mit ausgedehnter Quelle erläutert",
+          "Bedeutung offengelegter Annahmen für die Bewertung reflektiert"
+        ]
+      }
+    },
+    "model": "dose",
+    "calculation": "dose"
+  },
+  {
+    "id": "kp-kernreaktor",
+    "lb": 4,
+    "title": "Kernspaltung, Kettenreaktion und Kernreaktor",
+    "period": "Ph13 · Lernbereich 4 · Radioaktivität und Kernenergietechnik · gA & eA",
+    "intro": "Wie wird im Reaktor aus der Spaltung einzelner Kerne eine gleichmäßige Leistung, und wie bewertest du die Kernenergienutzung?",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Trifft ein langsames Neutron einen ²³⁵U-Kern, wird der Kern angeregt und spaltet sich meist in zwei mittelschwere Kerne, zum Beispiel Barium und Krypton. Dabei werden etwa 200 MeV und im Mittel zwei bis drei schnelle Neutronen frei. Lösen diese Neutronen weitere Spaltungen aus, entsteht eine Kettenreaktion. Entscheidend ist der Vermehrungsfaktor k, die mittlere Zahl von Neutronen einer Generation, die die nächste Spaltung auslösen: Für k < 1 erlischt die Kette (unterkritisch), für k = 1 bleibt die Leistung konstant (kritisch), für k > 1 wächst sie (überkritisch).",
+      "Ein Druckwasserreaktor besteht aus Brennelementen mit angereichertem Uran, einem Moderator, Steuerstäben, Kühlmittel und einem Reaktordruckbehälter. Der Moderator, hier Wasser, bremst die schnellen Neutronen durch Stöße mit Wasserstoffkernen ab, weil langsame Neutronen ²³⁵U viel wahrscheinlicher spalten. Steuerstäbe aus Bor oder Cadmium fangen Neutronen ein und regeln so k. Dass sich die Leistung mechanisch regeln lässt, verdankt man verzögerten Neutronen, die erst Sekunden nach der Spaltung aus Zerfallsprodukten frei werden. Das Kühlmittel führt die Wärme ab, über einen Wärmetauscher und eine Turbine wird elektrische Energie erzeugt. Chancen sind die geringe CO₂-Emission im Betrieb und die große Energiedichte; Risiken sind schwere Unfälle, radioaktive Abfälle mit sehr langen Halbwertszeiten und Fragen der Weiterverbreitung. Aktuelle Zahlen zur Energieversorgung Deutschlands recherchierst du bei offiziellen Quellen.",
+      "Beispiel: Ein Reaktor mit der thermischen Leistung 3000 MW braucht 3,0 · 10⁹ J/s / (200 · 1,602 · 10⁻¹³ J) = 9,4 · 10¹⁹ Spaltungen pro Sekunde. An einem Tag sind das 8,1 · 10²⁴ Kerne, also eine Masse von 8,1 · 10²⁴ · 235 · 1,661 · 10⁻²⁷ kg = 3,2 kg ²³⁵U. Ein Kohlekraftwerk gleicher Leistung verbrennt am Tag rund zehntausend Tonnen Kohle."
+    ],
+    "takeaway": "Bei der Spaltung von ²³⁵U werden etwa 200 MeV und mehrere Neutronen frei; im Reaktor halten Moderator und Steuerstäbe den Vermehrungsfaktor bei k = 1. Die Bewertung der Kernenergie wägt Chancen und Risiken mit belegten Informationen ab.",
+    "formulas": [
+      "Vermehrungsfaktor k: < 1 unterkritisch, = 1 kritisch, > 1 überkritisch",
+      "Energie je Spaltung ≈ 200 MeV",
+      "Spaltungen pro Sekunde: P / E_Spaltung"
+    ],
+    "sourceIds": [
+      "lp",
+      "lp-ea",
+      "os-fission",
+      "up-fission",
+      "ag-energie"
+    ],
+    "quiz": {
+      "question": "Welche Aufgabe hat der Moderator in einem Druckwasserreaktor?",
+      "answer": "Er bremst die schnellen Spaltneutronen ab, damit sie ²³⁵U wahrscheinlicher spalten.",
+      "wrong": [
+        "Er fängt überschüssige Neutronen ein und schaltet den Reaktor ab.",
+        "Er kühlt die Turbine und erzeugt den Dampf."
+      ],
+      "explanation": "Langsame Neutronen spalten ²³⁵U viel wahrscheinlicher. Das Einfangen ist die Aufgabe der Steuerstäbe."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Bauteil und Funktion",
+      "instruction": "Ordne jede Funktion dem Bauteil eines Druckwasserreaktors zu.",
+      "categories": [
+        "Brennelemente",
+        "Moderator",
+        "Steuerstäbe",
+        "Kühlkreislauf"
+      ],
+      "entries": [
+        {
+          "text": "Enthält das angereicherte Uran",
+          "target": 0,
+          "feedback": "Hier finden die Spaltungen statt."
+        },
+        {
+          "text": "Bremst schnelle Neutronen ab",
+          "target": 1,
+          "feedback": "Wasser als Moderator."
+        },
+        {
+          "text": "Fängt Neutronen ein und regelt k",
+          "target": 2,
+          "feedback": "Bor oder Cadmium."
+        },
+        {
+          "text": "Führt die Wärme zum Dampferzeuger",
+          "target": 3,
+          "feedback": "Primärkreislauf."
+        },
+        {
+          "text": "Wird bei einer Schnellabschaltung vollständig eingefahren",
+          "target": 2,
+          "feedback": "Dann ist k deutlich kleiner als 1."
+        }
+      ],
+      "conclusion": "Jedes Bauteil hat eine eigene Aufgabe für eine kontrollierte Kettenreaktion."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erläutere ausgehend vom Aufbau eines Druckwasserreaktors, wie die Kettenreaktion kontrolliert wird, und erkläre die Rolle der verzögerten Neutronen.",
+        "hints": [
+          "Welche Bauteile beeinflussen den Vermehrungsfaktor?",
+          "Wie schnell müsste man ohne verzögerte Neutronen regeln?"
+        ],
+        "model": "Spaltungen in den Brennelementen setzen schnelle Neutronen frei, der Moderator bremst sie ab, damit sie weitere Kerne spalten. Steuerstäbe fangen je nach Eintauchtiefe mehr oder weniger Neutronen ein und halten k = 1. Prompte Neutronen folgen in Bruchteilen einer Millisekunde aufeinander; mechanische Stäbe wären zu langsam. Ein kleiner Teil der Neutronen wird aber erst Sekunden später aus Spaltprodukten frei. Hält man den Reaktor nur mit ihrer Hilfe kritisch, ändert sich die Leistung so langsam, dass die Regelung folgen kann.",
+        "criteria": [
+          "Rolle von Moderator und Steuerstäben beschrieben",
+          "Bedingung k = 1 erklärt",
+          "Bedeutung verzögerter Neutronen begründet"
+        ]
+      },
+      "2": {
+        "prompt": "Nimm begründet Stellung zur Frage, ob Kernenergie künftig zur Energieversorgung Deutschlands beitragen sollte. Nutze mindestens zwei Chancen, zwei Risiken und eine selbst recherchierte, vertrauenswürdige Quelle.",
+        "hints": [
+          "Trenne Sachaussagen und Wertungen.",
+          "Wie prüfst du die Vertrauenswürdigkeit einer Quelle?"
+        ],
+        "model": "Musterantwort (eine von mehreren möglichen Positionen): Chancen sind die geringen CO₂-Emissionen im Betrieb und die hohe Energiedichte, die eine wetterunabhängige Versorgung ermöglicht. Risiken sind schwere Unfälle mit großräumiger Kontamination und radioaktive Abfälle, die über sehr lange Zeiträume sicher gelagert werden müssen. Nach den Daten der AG Energiebilanzen (Herausgeber, Stand und Methode geprüft) prüfe ich den heutigen Beitrag der Energieträger. Ich gewichte die ungelöste Endlagerung und die Kosten neuer Anlagen hoch und halte einen Ausbau erneuerbarer Energien mit Speichern für vorzugswürdig; ich respektiere aber, dass andere die Klimawirkung stärker gewichten. Mein Standpunkt bleibt offen für neue Belege.",
+        "criteria": [
+          "Mindestens zwei Chancen und zwei Risiken sachlich korrekt",
+          "Quelle mit Prüfung der Vertrauenswürdigkeit genutzt",
+          "Begründeter, gewichteter Standpunkt mit Gegenposition"
+        ]
+      }
+    },
+    "model": "chain",
+    "calculation": "chain"
+  }
+]

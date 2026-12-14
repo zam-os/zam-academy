@@ -1,0 +1,335 @@
+[
+	{
+		"id": "efos12-culture-openness",
+		"stage": "intercultural",
+		"title": "Question a cultural first impression",
+		"skill": "Eigene Erwartungen und Vorurteile in interkulturellen Begegnungen prüfen und kulturelle Vielfalt ohne vorschnelle Bewertung reflektieren.",
+		"bindings": [
+			"2"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"un-tourism"
+		],
+		"paragraphs": [
+			"Offenheit ist eine Arbeitsweise und kein Gefühl: Du prüfst deine Erwartung, bevor du ein fremdes Verhalten deutest, und du beurteilstest dabei nicht die Menschen, sondern die Handlung. Im interkulturellen Kontext heißt das, eine Begegnung als Lernchance zu sehen und nicht als Prüfung, ob deine Vorannahme richtig war.",
+			"Praktisch hilft ein Dreischritt: Erwartung benennen, offen nachfragen, eigenes Verhalten anpassen. Wenn etwas ungewohnt wirkt, fragst du nach dem Grund und nach dem gewünschten Umgang, statt Absichten zu unterstellen. So lernst du die tatsächliche Regel der Gruppe kennen.",
+			"Typische Falle: Du deutest eine einzelne Beobachtung als Beweis für eine ganze Kultur. Ein einzelner Moment zeigt nur, wie ein Mensch an diesem Tag gerade handelt. Wer die Vielfalt schätzt, hält beides auseinander."
+		],
+		"material": "During a four-week internship abroad I kept a small list of what I had expected, and it turned out to be more useful than my English dictionary. I expected strict working hours, formal greetings and a clear line between work and free time. On my first day the team asked me to stay for lunch, and nobody mentioned a dress code, so I did not know how to behave. Instead of guessing, I asked one simple question: “What would you like me to do differently?” The answer was short and practical: arrive on time, ask before touching equipment, and join the Friday walk if I wanted to. Those three sentences told me more than a long list of rules would have done. Later I noticed that feedback came almost as a question, for example “Would this work for you?”, and that took me a week to understand. By the end I no longer saw the differences as something strange; they were simply other habits. I still prefer my own routine, but now I know that mine is one option among many. The best thing I took home was the habit of asking before I judge, and the confidence that a curious question is always welcome.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What helped the writer most during the internship?",
+			"answer": "Asking a practical question and adjusting to new habits.",
+			"wrong": [
+				"Keeping strictly to the rules of the first day.",
+				"Avoiding contact with the team."
+			],
+			"explanation": "Die starre Erwartung hätte die Zusammenarbeit behindert, die Nachfrage nach dem gewünschten Verhalten hat sie gelöst."
+		},
+		"takeaway": "Erwartung benennen, offen nachfragen, eigenes Verhalten anpassen: Offenheit ist eine Frage, kein Urteil über eine Kultur.",
+		"practice": [
+			{
+				"prompt": "To avoid stereotypes, I first ask my host ___ about local habits.",
+				"answers": [
+					"questions"
+				],
+				"feedback": "Neugier schützt vor vorschnellen Deutungen."
+			},
+			{
+				"prompt": "A ___ attitude means staying open when a habit feels unfamiliar.",
+				"answers": [
+					"curious"
+				],
+				"feedback": "Neugier ist der Gegenentwurf zum Vorurteil."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Write three sentences for a debrief: one expectation, one reaction, one open question.",
+				"model": "I expected formal greetings, but the team was relaxed. When nobody mentioned a dress code, I asked what they wanted me to do differently. Now I wonder how I would react if the first week had gone badly.",
+				"criteria": [
+					"Die Erwartung wird klar benannt und nicht mit einer Aussage über das ganze Land verbunden.",
+					"Die Reaktion beschreibt eine beobachtbare Situation und die eigene Antwort darauf.",
+					"Die offene Frage zeigt Neugier und lässt eine Antwort zu, statt etwas zu bewerten."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Prepare and deliver a two-minute talk for a partner school: how you would handle your first week in an unfamiliar workplace abroad.",
+				"model": "If I work abroad again, I will write down three expectations before I arrive and mark them as assumptions. In the first days I will ask one clear question about what people expect from me, and I will adapt my behaviour, not my respect. I will also notice what my own culture takes for granted, because that is usually where misunderstandings start. I am not trying to become someone else; I want to be a good guest in a routine that is not mine.",
+				"criteria": [
+					"Die Erwartungen werden vorab als Annahmen markiert und nicht als feststehende Regeln dargestellt.",
+					"Das eigene Verhalten wird beschrieben, ohne die Menschen vor Ort zu bewerten.",
+					"Die eigene kulturelle Prägung wird sichtbar, ohne als besser oder schlechter eingerahmt zu werden."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Erwartung, Anpassung oder offene Frage?",
+				"pieces": [
+					{
+						"id": "expectation",
+						"label": "My expectation",
+						"note": "Die Vorannahme wird sichtbar und damit prüfbar."
+					},
+					{
+						"id": "adjustment",
+						"label": "My adjustment",
+						"note": "Angepasst wird das Verhalten, nicht die Person."
+					},
+					{
+						"id": "question",
+						"label": "My open question",
+						"note": "Neugier ersetzt die Bewertung der Handlung."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "adjustment",
+					"label": "What I changed",
+					"explanation": "Angepasst wird das eigene Verhalten, nicht die fremde Person."
+				},
+				{
+					"answer": "expectation",
+					"label": "What I expected",
+					"explanation": "Die Vorannahme wird benannt, damit sie überprüfbar wird."
+				},
+				{
+					"answer": "question",
+					"label": "What I still ask",
+					"explanation": "Eine offene Frage hält die Begegnung in Bewegung."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos12-culture-compare",
+		"stage": "intercultural",
+		"title": "Compare perspectives on society",
+		"skill": "Eigene und andere Sichtweisen auf soziale Absicherung, Umwelt und Lebensentwürfe vergleichen und die kulturelle Prägung des Denkens beurteilen.",
+		"bindings": [
+			"2"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"gov-uk",
+			"usa-gov",
+			"australia-gov"
+		],
+		"paragraphs": [
+			"Kulturelle Unterschiede zeigt man an konkreten Handlungen und nicht an Etiketten für Länder. Vergleiche Alltagshandlungen wie Arbeitsbeginn, Pausen, Feierabend und Wochenende, und trenne dabei die einzelne Person von der Gruppe, die sie vertritt.",
+			"Für einen fairen Vergleich brauchst du eine gemeinsame Grundlage: dieselben Fragen, dieselben Situationen, gleiche Kategorien. Erst dann werden Gemeinsamkeiten und Unterschiede sichtbar, und du kannst sie beschreiben, ohne sie zu bewerten.",
+			"Typische Falle: Du leitest aus einem Porträt eine ganze Kultur ab, oder du deutest Unterschiede als Fortschritt. Beides ersetzt das Beobachten durch das Bewerten und schwächt dein Argument, weil es die Lesenden nicht überzeugen."
+		],
+		"material": "Three fictional students compare how their families and public institutions discuss security and work. In one account, a community clinic is described as a normal public service, and the speaker expects a waiting list rather than a private appointment. In another, a visitor emphasises choosing an insurance provider and compares the plan each year. A third speaker grew up between both systems and says that neither description covers every situation. The same pattern appears in an environmental meeting: one group treats public transport as a shared duty, another places more weight on individual product choices, and a third asks who can afford to change. Their task is not to rank countries. They separate fact, experience and cultural interpretation, then ask which of their own assumptions changed.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What do the three portraits show?",
+			"answer": "Three individual routines, each in its own situation.",
+			"wrong": [
+				"Three typical national ways of life.",
+				"The same daily rhythm in three countries."
+			],
+			"explanation": "Jedes Porträt beschreibt eine Person in einer Situation; die Verallgemeinerung wäre ein Stereotyp."
+		},
+		"takeaway": "Kulturell vergleichen heißt: an konkreten Alltagshandlungen ansetzen, mit gleichen Fragen arbeiten und die eigene Prägung mitdenken.",
+		"practice": [
+			{
+				"prompt": "A portrait describes one ___ in one situation.",
+				"answers": [
+					"person"
+				],
+				"feedback": "Die einzelne Person trägt keine ganze Kultur."
+			},
+			{
+				"prompt": "A fair comparison needs the same ___ for every case.",
+				"answers": [
+					"questions"
+				],
+				"feedback": "Gleiche Fragen und gleiche Kategorien machen Unterschiede sichtbar."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Compare the three portraits in four lines: common points, differences, and one line about what a portrait cannot show.",
+				"model": "Common: all three apprentices say the first week was the hardest. Differences: Mara works eight to five, Dario works eleven to midnight, Chloe finishes in the afternoon and starts earlier in summer. Travel time and shift systems shape the day. A portrait cannot show a whole country, because other apprentices on the same street live differently.",
+				"criteria": [
+					"Gemeinsamkeiten und Unterschiede werden an beobachtbaren Handlungen festgemacht.",
+					"Der Vergleich nutzt für alle drei Fälle dieselben Kategorien.",
+					"Die Grenze der Porträts wird benannt, statt eine Kultur als Ganzes beschrieben zu werden."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Compare two perspectives on social security or environmental action, name one fact and one cultural interpretation, and explain how your own viewpoint affects the comparison.",
+				"model": "One perspective treats access to a public service as a shared duty and looks to collective rules. Another gives more weight to individual choice and compares providers. The fact I use is that the fictional systems offer different routes into a service; the interpretation begins when I call one route more responsible or more free. My own experience has made me notice universal access first, so I have to ask the other speaker what security and choice mean in practice. I do not decide which country is better, because the examples do not compare all groups or costs.",
+				"criteria": [
+					"Sachangabe und kulturelle Deutung werden getrennt statt gleichgesetzt.",
+					"Die eigene kulturelle Prägung wird als Einfluss auf die Beobachtung benannt.",
+					"Der Vergleich bleibt begrenzt und wertet kein Land pauschal ab."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Gemeinsamkeit, Unterschied oder eigene Prägung?",
+				"pieces": [
+					{
+						"id": "common",
+						"label": "Shared habit",
+						"note": "Gemeinsamkeiten zeigen, was selbstverständlich ist."
+					},
+					{
+						"id": "difference",
+						"label": "Different habit",
+						"note": "Unterschiede werden an der Handlung festgemacht."
+					},
+					{
+						"id": "own",
+						"label": "My own habit",
+						"note": "Die eigene Prägung wird beim Vergleich sichtbar."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "own",
+					"label": "My own routine",
+					"explanation": "Beim Vergleich fällt die eigene Prägung zuerst auf."
+				},
+				{
+					"answer": "difference",
+					"label": "Their other hour",
+					"explanation": "Der Unterschied hängt an einer konkreten Handlung."
+				},
+				{
+					"answer": "common",
+					"label": "The shared habit",
+					"explanation": "Gemeinsamkeiten zeigen, was selbstverständlich ist."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos12-culture-misunderstanding",
+		"stage": "intercultural",
+		"title": "Anticipate and repair misunderstanding",
+		"skill": "In komplexen Begegnungen Perspektive wechseln, Missverständnisse antizipieren oder klären und flexibel adressatengerecht handeln.",
+		"bindings": [
+			"2"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"un-tourism"
+		],
+		"paragraphs": [
+			"Ein Missverständnis in einer interkulturellen Begegnung ist kein Fehler, sondern ein Signal: Einer von beiden hat eine andere Bedeutung erwartet. Deine Aufgabe ist es, die stille Erwartung im Kopf des anderen zu prüfen, ohne ihm zu unterstellen, dass er sich geirrt hat.",
+			"Adäquat und adressatengerecht heißt: Du nimmst die Sache ernst, du fragst nach, und du zeigst, dass du den Standpunkt des anderen mitgedacht hast. Eine höfliche Korrektur folgt dem Muster aus Bestätigung, Rücksicht und Präzisierung, zum Beispiel mit dem Satzanfang I see your point, but in my experience the shift starts earlier.",
+			"Typische Falle: Du bestätigst sofort, obwohl du etwas anderes verstanden hast. Schweigen wirkt höflich, hält das Problem aber am Leben und kostet später Zeit."
+		],
+		"material": "Trainee: The first shift starts at six, right? Host: Six in the morning. The kitchen opens at six, and the early bus leaves the town at half past five. Trainee: I thought the schedule started in the afternoon, because the first version of the timetable said twelve. Host: That was the old timetable from last year. Here is the current one, and I will mark the early shift in red. Trainee: Thank you, that clears it up. Do we eat during the shift? Host: There is a short meal at seven, but bring something with you as well, because the break is short. Trainee: I will bring a sandwich. And if the bus is late one morning, who should I call? Host: Call the duty manager. The number is on your card, and you should not call the private number of the owner. Trainee: Understood. Is it rude to say that I did not understand the old timetable? Host: No. Ask again. It is much better to ask than to guess.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "How does the trainee clear up the misunderstanding about the start time?",
+			"answer": "She asks for the current timetable and checks the details.",
+			"wrong": [
+				"She guesses the time and goes home early.",
+				"She waits for the next meeting to ask."
+			],
+			"explanation": "Die Klärung geschieht durch Nachfragen und durch die aktuelle Quelle, nicht durch Raten."
+		},
+		"takeaway": "Missverständnisse klären: nachfragen, die Perspektive des anderen mitdenken, höflich korrigieren und die eigene Unsicherheit benennen.",
+		"practice": [
+			{
+				"prompt": "To check a time, the trainee asks for the current ___.",
+				"answers": [
+					"timetable"
+				],
+				"feedback": "Die aktuelle Quelle ersetzt die alte Information."
+			},
+			{
+				"prompt": "A polite way to check meaning is: Do you ___ that the shift starts at six?",
+				"answers": [
+					"mean"
+				],
+				"feedback": "Do you mean fragt nach der gemeinten Bedeutung, ohne zu bewerten."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Speak for one minute: clarify one misunderstanding from the dialogue with your host.",
+				"model": "Host, I want to be sure about the start time. When you said six, did you mean six in the morning? I have read an older timetable, so I do not want to come to the wrong hour. Can you show me the current one?",
+				"criteria": [
+					"Die Rückfrage ist kurz, konkret und zeigt, was genau unklar geblieben ist.",
+					"Die Formulierung bleibt höflich und lässt der Gegenseite Raum für ihre Sicht.",
+					"Die eigene Unsicherheit wird benannt, ohne der Gegenseite einen Fehler vorzuwerfen."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Role play with a partner: your plan was misunderstood. Ask two clarifying questions, react politely to the correction and agree on the next step.",
+				"model": "So, what I heard is that the meeting starts at nine, not at ten. Did I understand you correctly? And does the new time work for everyone? When you say that, you mean the room on the first floor? Then I will send the plan again with the new time.",
+				"criteria": [
+					"Zwei gezielte Rückfragen prüfen die meaning statt einzurasten.",
+					"Die Reaktion auf die Korrektur ist respektvoll und lässt die Sicht der Gegenseite gelten.",
+					"Das Gespräch endet mit einem vereinbarten nächsten Schritt."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Missverständnis: was hilft zuerst?",
+				"pieces": [
+					{
+						"id": "ask",
+						"label": "Ask again",
+						"note": "Nachfragen klärt, ohne zu bewerten."
+					},
+					{
+						"id": "perspective",
+						"label": "Check their view",
+						"note": "Die Sicht des anderen wird mitgedacht."
+					},
+					{
+						"id": "correct",
+						"label": "Correct politely",
+						"note": "Erst bestätigen, dann präzisieren."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "ask",
+					"label": "Ask one question",
+					"explanation": "Eine konkrete Frage beendet das Raten."
+				},
+				{
+					"answer": "correct",
+					"label": "Correct with care",
+					"explanation": "Höflich meint bestätigen und dann präzisieren."
+				},
+				{
+					"answer": "perspective",
+					"label": "See their side",
+					"explanation": "Der Perspektivwechsel gehört zur Klärung dazu."
+				}
+			]
+		},
+		"speaking": true
+	}
+]

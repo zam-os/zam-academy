@@ -1,0 +1,853 @@
+{
+  "curriculum": {
+    "gA": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/geschichte/grundlegend",
+    "eA": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/geschichte/erhoeht"
+  },
+  "checked": "2026-12-13",
+  "curriculum_sha256": {
+    "gA": "43d8aec1acb0d1e25caf7d7669403ffcad0d55ce5733a314567deb0708b05fb0",
+    "eA": "978c537f2bf10ef19c06fa253ad963fab30eaba00a05d46ca1bca7cb8eaff709"
+  },
+  "areas": [
+    {
+      "track": "gA",
+      "lb": "1.1",
+      "title": "Die historische Entwicklung des israelisch-palästinensischen Konflikts",
+      "hours": 8
+    },
+    {
+      "track": "gA",
+      "lb": "1.2",
+      "title": "USA, Russland und China im 20. und 21. Jh.",
+      "hours": 16
+    },
+    {
+      "track": "gA",
+      "lb": "2.1",
+      "title": "Historische Grundlagen moderner demokratischer Staatsordnungen",
+      "hours": 8
+    },
+    {
+      "track": "gA",
+      "lb": "2.2",
+      "title": "Von nationalistischer Konfrontation zu europäischer Integration vom 19. bis zum beginnenden 21. Jh.",
+      "hours": 10
+    },
+    {
+      "track": "eA",
+      "lb": "1.1",
+      "title": "Die historische Entwicklung des israelisch-palästinensischen Konflikts",
+      "hours": 10
+    },
+    {
+      "track": "eA",
+      "lb": "1.2",
+      "title": "USA, Russland und China im 20. und 21. Jh.",
+      "hours": 24
+    },
+    {
+      "track": "eA",
+      "lb": "1.3",
+      "title": "Vertiefungsmodul: Internationale Konfliktfelder im Nahen und Mittleren Osten",
+      "hours": 14
+    },
+    {
+      "track": "eA",
+      "lb": "2.1",
+      "title": "Historische Grundlagen moderner demokratischer Staatsordnungen",
+      "hours": 14
+    },
+    {
+      "track": "eA",
+      "lb": "2.2",
+      "title": "Von nationalistischer Konfrontation zu europäischer Integration vom 19. bis zum beginnenden 21. Jh.",
+      "hours": 22
+    }
+  ],
+  "rows": [
+    {
+      "track": "gA",
+      "lb": "1.1",
+      "position": 1,
+      "competence": "erkennen, dass der israelisch-palästinensische Konflikt nur unter Berücksichtigung seiner historischen Wurzeln eingeordnet werden kann. Sie nutzen diese Erkenntnis zur Orientierung in Geschichte und Gegenwart, um in Diskussionen über komplexe politische oder gesellschaftliche Konflikte verschiedene Perspektiven zu berücksichtigen.",
+      "lessons": [
+        "diaspora",
+        "mandat",
+        "teilung",
+        "oslo"
+      ],
+      "evidence": "Compare majority rights, competing national projects and experiences of 1948. Live discussion remains a classroom activity.",
+      "status": "supported"
+    },
+    {
+      "track": "gA",
+      "lb": "1.1",
+      "position": 2,
+      "competence": "erklären ausgewählte Aspekte des israelisch-palästinensischen Konflikts multikausal, indem sie kurz- und langfristige Ursachen und Folgen berücksichtigen. Dabei entwickeln sie differenzierte und problembewusste Argumentationen, die eine zunehmend selbständige Auseinandersetzung mit historischen Themen zeigen. Sie nutzen verschiedenartige komplexe Quellen und anspruchsvolle Darstellungen, auch in digitaler Form.",
+      "lessons": [
+        "mandat",
+        "teilung",
+        "oslo"
+      ],
+      "evidence": "Compare British policy, the UN proposal, war and the Oslo text. Independent evaluation of longer sources remains classwork.",
+      "status": "supported"
+    },
+    {
+      "track": "gA",
+      "lb": "1.1",
+      "position": 3,
+      "competence": "erfassen die Diaspora und den Zionismus als bedeutende Grundlagen jüdischer Geschichte besonders im 20. Jh.",
+      "lessons": [
+        "diaspora"
+      ],
+      "evidence": "Distinguish ancient communities, religious ties and modern political movements using the Basel example.",
+      "status": "implemented"
+    },
+    {
+      "track": "gA",
+      "lb": "1.1",
+      "position": 4,
+      "competence": "beschreiben zentrale Entwicklungen im Nahen Osten seit dem Beginn des 20. Jh. bis 1967, die u. a. zur Gründung Israels als demokratischer Staat führten. Sie begreifen, dass Urteile über den israelisch-palästinensischen Konflikt die Komplexität des historischen Sachverhalts sowie die Überlagerung verschiedener Interessen berücksichtigen müssen.",
+      "lessons": [
+        "mandat",
+        "teilung"
+      ],
+      "evidence": "Contrast the mandate and partition proposal with statehood, elections, displacement and changes in control of Jerusalem through 1967.",
+      "status": "implemented"
+    },
+    {
+      "track": "gA",
+      "lb": "1.1",
+      "position": 5,
+      "competence": "erörtern anhand eines Beispiels Chancen einer friedlichen Annäherung zwischen Israelis und Palästinensern. Sie erkennen dabei die Wechselwirkungen zwischen Radikalisierung, Instabilität und fehlender Verständigung der Konfliktparteien.",
+      "lessons": [
+        "oslo"
+      ],
+      "evidence": "Weigh the benefits of interim self-government against the feedback between violence, mistrust and delay using Articles I and V.",
+      "status": "implemented"
+    },
+    {
+      "track": "gA",
+      "lb": "1.1",
+      "position": 6,
+      "competence": "wenden zentrale Daten und Begriffe wie israelisch-palästinensischer Konflikt sicher und reflektiert an und verknüpfen sie mit neuen Kontexten. Einen besonderen Stellenwert haben dabei folgende bereits bekannte Grundlegende Daten und Begriffe: 1914 – 1918 Erster Weltkrieg, 1939 – 1945 Zweiter Weltkrieg, Antike, Antisemitismus, Demokratie, Holocaust bzw. Shoa, Imperialismus, Judentum, Kalter Krieg, Migration, Nation, Nationalismus, Nationalsozialismus, Terrorismus, UNO.",
+      "lessons": [
+        "diaspora",
+        "mandat",
+        "teilung",
+        "oslo"
+      ],
+      "evidence": "Apply chronology and vocabulary to migration, war, the UN proposal and peace negotiations. The full prior vocabulary requires revision outside this unit.",
+      "status": "supported"
+    },
+    {
+      "track": "gA",
+      "lb": "1.2",
+      "position": 1,
+      "competence": "erkennen, dass sich die USA, Russland und China im 20. und 21. Jh. auf unterschiedliche Weise zu weltpolitisch einflussreichen Mächten entwickelt haben. Sie nutzen diese Erkenntnis zur Orientierung in Geschichte und Gegenwart, um Grundzüge des weltpolitischen Handelns der drei Akteure vor dem historischen Hintergrund zu verstehen und zu diskutieren.",
+      "lessons": [
+        "truman",
+        "russland",
+        "china",
+        "sicherheitsrat"
+      ],
+      "evidence": "Compare economic and political routes to influence and two Security Council decisions. Whole-class debate remains external.",
+      "status": "supported"
+    },
+    {
+      "track": "gA",
+      "lb": "1.2",
+      "position": 2,
+      "competence": "erklären politische und gesellschaftliche Prozesse in den USA, Russland und China von 1945 bis in die ersten beiden Jahrzehnte des 21. Jh. multikausal, indem sie kurz- und langfristige Ursachen und Folgen berücksichtigen. Dabei entwickeln sie differenzierte und problembewusste Argumentationen, die eine zunehmend selbständige Auseinandersetzung mit historischen Themen zeigen. Sie nutzen verschiedenartige komplexe Quellen und anspruchsvolle Darstellungen, auch in digitaler Form.",
+      "lessons": [
+        "truman",
+        "russland",
+        "china",
+        "sicherheitsrat"
+      ],
+      "evidence": "Connect structural and short-term factors using speeches and UN reports. Learners need further extended sources for independent study.",
+      "status": "supported"
+    },
+    {
+      "track": "gA",
+      "lb": "1.2",
+      "position": 3,
+      "competence": "bearbeiten komplexe Fragestellungen zu Hintergründen und Auswirkungen des weltpolitischen Engagements der USA seit 1945.",
+      "lessons": [
+        "truman"
+      ],
+      "evidence": "Examine containment, trade and the alliance system through Truman’s appeal and reconstruction.",
+      "status": "implemented"
+    },
+    {
+      "track": "gA",
+      "lb": "1.2",
+      "position": 4,
+      "competence": "beschreiben zentrale Stationen der Transformation der Sowjetunion bzw. Russlands seit den 1980er-Jahren und diskutieren deren Folgen für Frieden und Sicherheit in Europa.",
+      "lessons": [
+        "russland"
+      ],
+      "evidence": "Relate reform, independence movements, the failed coup and post-Soviet claims to security in Europe.",
+      "status": "implemented"
+    },
+    {
+      "track": "gA",
+      "lb": "1.2",
+      "position": 5,
+      "competence": "charakterisieren Grundzüge der Entwicklung Chinas zu einer Weltmacht.",
+      "lessons": [
+        "china"
+      ],
+      "evidence": "Examine China’s diplomatic opening, special zones, WTO accession and party monopoly.",
+      "status": "implemented"
+    },
+    {
+      "track": "gA",
+      "lb": "1.2",
+      "position": 6,
+      "competence": "diskutieren das weltpolitische Agieren der Großmächte USA, Russland und China im Rahmen der UNO.",
+      "lessons": [
+        "sicherheitsrat"
+      ],
+      "evidence": "Compare all three governments in two votes and test the difference between a veto and an abstention. Group discussion remains external.",
+      "status": "supported"
+    },
+    {
+      "track": "gA",
+      "lb": "1.2",
+      "position": 7,
+      "competence": "wenden zentrale Daten und Begriffe sicher und reflektiert an und verknüpfen sie mit neuen Kontexten. Einen besonderen Stellenwert haben dabei folgende bereits bekannte Grundlegende Daten und Begriffe: 1939 – 1945 Zweiter Weltkrieg, 1961/62 Kuba-Krise, ab 1989/90 Umbruch im Ostblock, 11. September 2001 Anschlag auf das World Trade Center in New York, Demokratie, Globalisierung, Hegemonie, Kalter Krieg, Kommunismus, Menschenrechte, NATO, Osterweiterung der EU, Planwirtschaft, Sozialismus, Terrorismus, UNO.",
+      "lessons": [
+        "truman",
+        "russland",
+        "china",
+        "sicherheitsrat"
+      ],
+      "evidence": "Reconstruct turning points in the Cold War, global trade and alliances. A comprehensive review of prior dates remains external.",
+      "status": "supported"
+    },
+    {
+      "track": "gA",
+      "lb": "2.1",
+      "position": 1,
+      "competence": "erkennen, inwieweit verschiedene politische Ordnungsvorstellungen von der Antike bis in die Zeit der Aufklärung moderne demokratische Staatsordnungen geprägt haben. Sie nutzen ihre Erkenntnisse für die Orientierung in Geschichte und Gegenwart, um unter Berücksichtigung historischer Argumente an politischen Diskussionen zu partizipieren.",
+      "lessons": [
+        "athen",
+        "reich",
+        "aufklaerung"
+      ],
+      "evidence": "Relate participation, rights and checks on power to a modern citizens’ council and courts. Actual political participation remains external.",
+      "status": "supported"
+    },
+    {
+      "track": "gA",
+      "lb": "2.1",
+      "position": 2,
+      "competence": "erklären Kontinuität und Wandel politischer und gesellschaftlicher Strukturen von der Antike bis in die Zeit der Aufklärung multikausal. Dabei entwickeln sie differenzierte und problembewusste Argumentationen, die eine zunehmend selbständige Auseinandersetzung mit historischen Themen zeigen. Sie nutzen verschiedenartige komplexe Quellen und anspruchsvolle Darstellungen, auch in digitaler Form.",
+      "lessons": [
+        "athen",
+        "reich",
+        "aufklaerung"
+      ],
+      "evidence": "Test change over time by comparing decision procedures and constitutional sources. Extended independent reading remains external.",
+      "status": "supported"
+    },
+    {
+      "track": "gA",
+      "lb": "2.1",
+      "position": 3,
+      "competence": "erfassen zentrale Merkmale der attischen Demokratie, indem sie den antiken Demokratiebegriff vor dem Hintergrund damaliger und gegenwärtiger Wertmaßstäbe diskutieren.",
+      "lessons": [
+        "athen"
+      ],
+      "evidence": "Apply ancient and modern criteria to assembly membership, selection by lot and the limits of political equality.",
+      "status": "implemented"
+    },
+    {
+      "track": "gA",
+      "lb": "2.1",
+      "position": 4,
+      "competence": "charakterisieren wesentliche Prinzipien der Legitimation und der Gestaltung politischer Macht im Heiligen Römischen Reich, um z. B. vormoderne Wurzeln des heutigen Föderalismus zu erkennen.",
+      "lessons": [
+        "reich"
+      ],
+      "evidence": "Compare spiritual and secular power, estates, city government and federal structures.",
+      "status": "implemented"
+    },
+    {
+      "track": "gA",
+      "lb": "2.1",
+      "position": 5,
+      "competence": "beurteilen die Bedeutung des staatspolitischen Denkens der Aufklärung für Politik und Gesellschaft bis in die Gegenwart.",
+      "lessons": [
+        "aufklaerung"
+      ],
+      "evidence": "Compare rights, consent, separation of powers and resistance in Enlightenment arguments and Article 20 of the Basic Law.",
+      "status": "implemented"
+    },
+    {
+      "track": "gA",
+      "lb": "2.1",
+      "position": 6,
+      "competence": "wenden zentrale Daten und Begriffe sicher und reflektiert an und verknüpfen sie mit neuen Kontexten. Einen besonderen Stellenwert haben dabei folgende bereits bekannte Grundlegende Daten und Begriffe: 5. Jh. v. Chr. Blütezeit Athens, 800 Kaiserkrönung Karls des Großen, 962 Kaiserkrönung Ottos des Großen, 1618 – 1648 Dreißigjähriger Krieg, 17./18. Jh. Absolutismus in Europa, 1776 Amerikanische Unabhängigkeitserklärung, 1789 Beginn der Französischen Revolution, 1806 Ende des Heiligen Römischen Reiches Deutscher Nation, Absolutismus, Adel, Antike, Aufklärung, Bürger, Bürgertum, Demokratie, Gewaltenteilung, Investiturstreit, Kaiser, König, konstitutionelle Monarchie, Kurfürsten, Menschenrechte, Mittelalter, Monarchie, Neuzeit, Parlament, Polis, Republik, Säkularisation, Stadtrecht, Verfassung, Volkssouveränität, Westfälischer Friede.",
+      "lessons": [
+        "athen",
+        "reich",
+        "aufklaerung"
+      ],
+      "evidence": "Apply institutional terms and dates across ancient, medieval and early modern examples. Full prior vocabulary revision remains external.",
+      "status": "supported"
+    },
+    {
+      "track": "gA",
+      "lb": "2.2",
+      "position": 1,
+      "competence": "erkennen am Beispiel des deutsch-französischen Verhältnisses die Bedeutung und Problematik des Nationalismus für die Geschichte Europas im 19. und 20. Jh. und setzen sich mit der Überwindung nationalistischer Konfrontation im Zuge der europäischen Einigung nach 1945 auseinander. Sie nutzen ihre Erkenntnisse für die Orientierung in Geschichte und Gegenwart, um die Nationsidee im Spannungsfeld zwischen Identifikationsmuster und Konfliktpotenzial zu diskutieren.",
+      "lessons": [
+        "nation",
+        "einigung",
+        "feindbilder",
+        "europa"
+      ],
+      "evidence": "Examine belonging and hostility through national models, war, reconciliation and integration. Further discussion remains external.",
+      "status": "supported"
+    },
+    {
+      "track": "gA",
+      "lb": "2.2",
+      "position": 2,
+      "competence": "erklären und überprüfen Thesen zu historischen Fragestellungen von der Französischen Revolution 1789 bis zum Beginn des 21. Jh. Dabei formulieren sie differenzierte und problembewusste Argumentationen, die eine zunehmend selbständige Auseinandersetzung mit historischen Themen zeigen. Sie nutzen verschiedenartige komplexe Quellen und Darstellungen, auch in digitaler Form.",
+      "lessons": [
+        "nation",
+        "einigung",
+        "feindbilder",
+        "europa"
+      ],
+      "evidence": "Test claims about nationhood and hostility with treaties and political texts. Add independent research and longer source sets in class.",
+      "status": "supported"
+    },
+    {
+      "track": "gA",
+      "lb": "2.2",
+      "position": 3,
+      "competence": "charakterisieren die Nationsvorstellungen, die sich um 1800 in Frankreich und Deutschland herausbildeten.",
+      "lessons": [
+        "nation"
+      ],
+      "evidence": "Apply political and cultural definitions of nationhood to a bilingual border region.",
+      "status": "implemented"
+    },
+    {
+      "track": "gA",
+      "lb": "2.2",
+      "position": 4,
+      "competence": "beschreiben zentrale Probleme der deutschen Nationalstaatsbildung zwischen 1848/49 und 1871, um die Instrumentalisierung der Nationsidee für machtpolitische Interessen zu beurteilen.",
+      "lessons": [
+        "einigung"
+      ],
+      "evidence": "Compare the 1849 and 1871 constitutional projects, Austrian exclusion and Prussian interests.",
+      "status": "implemented"
+    },
+    {
+      "track": "gA",
+      "lb": "2.2",
+      "position": 5,
+      "competence": "erfassen Auswirkungen nationaler Selbst- und Fremdbilder auf das deutsch-französische Verhältnis seit dem 19. Jh. und entwickeln ausgehend von ihren historischen Kenntnissen Strategien für ein friedliches Miteinander im heutigen Europa.",
+      "lessons": [
+        "feindbilder",
+        "europa"
+      ],
+      "evidence": "Compare two memories of Versailles, Locarno and responsibility for 1940. Design a joint museum station.",
+      "status": "implemented"
+    },
+    {
+      "track": "gA",
+      "lb": "2.2",
+      "position": 6,
+      "competence": "diskutieren den Stellenwert der Überwindung nationalistischer Konfrontation und die Bedeutung der deutsch-französischen Verständigung für den europäischen Integrationsprozess.",
+      "lessons": [
+        "europa"
+      ],
+      "evidence": "Weigh the Schuman proposal, bilateral youth exchanges and common institutions through Lisbon.",
+      "status": "implemented"
+    },
+    {
+      "track": "gA",
+      "lb": "2.2",
+      "position": 7,
+      "competence": "wenden zentrale Daten und Begriffe sicher und reflektiert an und verknüpfen sie mit neuen Kontexten. Einen besonderen Stellenwert haben dabei folgende bereits bekannte Grundlegende Daten und Begriffe: 1789 Beginn der Französischen Revolution, 1806 Ende des Heiligen Römischen Reiches Deutscher Nation, 1848/49 Revolution in Deutschland, 1871 Deutsche Reichsgründung, 1914 – 1918 Erster Weltkrieg, 1939 – 1945 Zweiter Weltkrieg, 1963 deutsch-französischer Freundschaftsvertrag, 1992 Gründung der Europäischen Union, Adenauer, Bismarck, Bürgertum, Demokratie, Deutscher Bund, Deutsches Kaiserreich, europäische Integration, Liberalismus, Napoleon, Nation, Nationalismus, Nationalsozialismus, Osterweiterung der EU, Vertrag von Versailles, Weimarer Republik, Westintegration.",
+      "lessons": [
+        "nation",
+        "einigung",
+        "feindbilder",
+        "europa"
+      ],
+      "evidence": "Use chronology to distinguish war, nation-building and European agreements. Full recall of prior concepts remains external.",
+      "status": "supported"
+    },
+    {
+      "track": "eA",
+      "lb": "1.1",
+      "position": 1,
+      "competence": "erkennen, dass der israelisch-palästinensische Konflikt nur unter Berücksichtigung seiner historischen Wurzeln eingeordnet werden kann. Sie nutzen diese Erkenntnis zur Orientierung in Geschichte und Gegenwart, um in Diskussionen über komplexe politische oder gesellschaftliche Konflikte verschiedene Perspektiven zu berücksichtigen.",
+      "lessons": [
+        "diaspora",
+        "mandat",
+        "teilung",
+        "oslo"
+      ],
+      "evidence": "Compare majority rights, competing national projects and experiences of 1948. Live discussion remains a classroom activity.",
+      "status": "supported"
+    },
+    {
+      "track": "eA",
+      "lb": "1.1",
+      "position": 2,
+      "competence": "erklären ausgewählte Aspekte des israelisch-palästinensischen Konflikts multikausal, indem sie kurz- und langfristige Ursachen und Folgen berücksichtigen. Dabei formulieren sie differenzierte und problembewusste Argumentationen, die eine weitgehend selbständige Auseinandersetzung mit historischen Themen zeigen. Sie nutzen eine breite Vielfalt auch umfangreicherer komplexer Quellen und Darstellungen, u. a. in digitaler Form.",
+      "lessons": [
+        "mandat",
+        "teilung",
+        "oslo"
+      ],
+      "evidence": "Compare British policy, the UN proposal, war and the Oslo text. Independent evaluation of longer sources remains classwork.",
+      "status": "supported"
+    },
+    {
+      "track": "eA",
+      "lb": "1.1",
+      "position": 3,
+      "competence": "erfassen die Diaspora und den Zionismus als bedeutende Grundlagen jüdischer Geschichte besonders im 20. Jh.",
+      "lessons": [
+        "diaspora"
+      ],
+      "evidence": "Distinguish ancient communities, religious ties and modern political movements using the Basel example.",
+      "status": "implemented"
+    },
+    {
+      "track": "eA",
+      "lb": "1.1",
+      "position": 4,
+      "competence": "beschreiben zentrale Entwicklungen im Nahen Osten seit dem Beginn des 20. Jh. bis 1967, die u. a. zur Gründung Israels als demokratischer Staat führten. Sie begreifen, dass Urteile über den israelisch-palästinensischen Konflikt die Komplexität des historischen Sachverhalts sowie die Überlagerung verschiedener Interessen berücksichtigen müssen.",
+      "lessons": [
+        "mandat",
+        "teilung"
+      ],
+      "evidence": "Contrast the mandate and partition proposal with statehood, elections, displacement and changes in control of Jerusalem through 1967.",
+      "status": "implemented"
+    },
+    {
+      "track": "eA",
+      "lb": "1.1",
+      "position": 5,
+      "competence": "erörtern anhand eines Beispiels Chancen einer friedlichen Annäherung zwischen Israelis und Palästinensern. Sie erkennen dabei die Wechselwirkungen zwischen Radikalisierung, Instabilität und fehlender Verständigung der Konfliktparteien.",
+      "lessons": [
+        "oslo"
+      ],
+      "evidence": "Weigh the benefits of interim self-government against the feedback between violence, mistrust and delay using Articles I and V.",
+      "status": "implemented"
+    },
+    {
+      "track": "eA",
+      "lb": "1.1",
+      "position": 6,
+      "competence": "wenden zentrale Daten und Begriffe wie israelisch-palästinensischer Konflikt sicher und reflektiert an und verknüpfen sie mit neuen Kontexten. Einen besonderen Stellenwert haben dabei folgende bereits bekannte Grundlegende Daten und Begriffe: 1914 – 1918 Erster Weltkrieg, 1939 – 1945 Zweiter Weltkrieg, Antike, Antisemitismus, Demokratie, Holocaust bzw. Shoa, Imperialismus, Judentum, Kalter Krieg, Migration, Nation, Nationalismus, Nationalsozialismus, Terrorismus, UNO.",
+      "lessons": [
+        "diaspora",
+        "mandat",
+        "teilung",
+        "oslo"
+      ],
+      "evidence": "Apply chronology and vocabulary to migration, war, the UN proposal and peace negotiations. The full prior vocabulary requires revision outside this unit.",
+      "status": "supported"
+    },
+    {
+      "track": "eA",
+      "lb": "1.2",
+      "position": 1,
+      "competence": "erkennen, dass sich die USA, Russland und China im 20. und 21. Jh. auf unterschiedliche Weise zu weltpolitisch einflussreichen Mächten entwickelt haben. Sie nutzen diese Erkenntnis zur Orientierung in Geschichte und Gegenwart, um Grundzüge des weltpolitischen Handelns der drei Akteure vor dem historischen Hintergrund zu verstehen und zu diskutieren.",
+      "lessons": [
+        "truman",
+        "pazifik",
+        "stalin",
+        "russland",
+        "mao",
+        "china",
+        "sicherheitsrat"
+      ],
+      "evidence": "Compare economic and political routes to influence and two Security Council decisions. Whole-class debate remains external.",
+      "status": "supported"
+    },
+    {
+      "track": "eA",
+      "lb": "1.2",
+      "position": 2,
+      "competence": "erklären politische und gesellschaftliche Prozesse in den USA, Russland und China von 1945 bis in die ersten beiden Jahrzehnte des 21. Jh. multikausal, indem sie kurz- und langfristige Ursachen und Folgen berücksichtigen. Dabei formulieren sie differenzierte und problembewusste Argumentationen, die eine weitgehend selbständige Auseinandersetzung mit historischen Themen zeigen. Sie nutzen eine breite Vielfalt auch umfangreicherer komplexer Quellen und Darstellungen, u. a. in digitaler Form.",
+      "lessons": [
+        "truman",
+        "pazifik",
+        "stalin",
+        "russland",
+        "mao",
+        "china",
+        "sicherheitsrat"
+      ],
+      "evidence": "Connect structural and short-term factors using speeches and UN reports. Learners need further extended sources for independent study.",
+      "status": "supported"
+    },
+    {
+      "track": "eA",
+      "lb": "1.2",
+      "position": 3,
+      "competence": "bearbeiten komplexe Fragestellungen zu Hintergründen und Auswirkungen des weltpolitischen Engagements der USA seit 1945 und bewerten den Wandel der US-Außenpolitik nach 2000.",
+      "lessons": [
+        "truman",
+        "pazifik"
+      ],
+      "evidence": "Examine containment, trade and the alliance system through Truman’s appeal and reconstruction. Evaluate changing US priorities after 2000 against Obama’s speech and NATO enlargement.",
+      "status": "implemented"
+    },
+    {
+      "track": "eA",
+      "lb": "1.2",
+      "position": 4,
+      "competence": "charakterisieren die stalinistische Diktatur, beschreiben zentrale Aspekte der Entwicklung der Sowjetunion nach 1945, u. a. die Transformation der Sowjetunion bzw. Russlands seit den 1980er-Jahren, und diskutieren deren Folgen für Frieden und Sicherheit in der Welt.",
+      "lessons": [
+        "stalin",
+        "russland"
+      ],
+      "evidence": "Relate reform, independence movements, the failed coup and post-Soviet claims to security in Europe. Contrast Stalinist rule with later bloc leadership and the limits of de-Stalinisation.",
+      "status": "implemented"
+    },
+    {
+      "track": "eA",
+      "lb": "1.2",
+      "position": 5,
+      "competence": "charakterisieren die maoistische Diktatur und beschreiben die Entwicklung Chinas zu einer Weltmacht.",
+      "lessons": [
+        "mao",
+        "china"
+      ],
+      "evidence": "Examine China’s diplomatic opening, special zones, WTO accession and party monopoly. Compare Maoist political campaigns with later economic transformation.",
+      "status": "implemented"
+    },
+    {
+      "track": "eA",
+      "lb": "1.2",
+      "position": 6,
+      "competence": "vergleichen das weltpolitische Agieren der Großmächte USA, Russland und China sowie ihre Außenpolitik.",
+      "lessons": [
+        "pazifik",
+        "russland",
+        "china",
+        "sicherheitsrat"
+      ],
+      "evidence": "Compare three foreign policies using Libya and Syria in 2011, contrasting votes, stated motives and wider priorities.",
+      "status": "implemented"
+    },
+    {
+      "track": "eA",
+      "lb": "1.2",
+      "position": 7,
+      "competence": "wenden zentrale Daten und Begriffe sicher und reflektiert an und verknüpfen sie mit neuen Kontexten. Einen besonderen Stellenwert haben dabei folgende bereits bekannte Grundlegende Daten und Begriffe: 1939 – 1945 Zweiter Weltkrieg, 1961/62 Kuba-Krise, ab 1989/90 Umbruch im Ostblock, 11. September 2001 Anschlag auf das World Trade Center in New York, Demokratie, Globalisierung, Hegemonie, Kalter Krieg, Kommunismus, Menschenrechte, NATO, Osterweiterung der EU, Planwirtschaft, Sozialismus, Terrorismus, UNO.",
+      "lessons": [
+        "truman",
+        "pazifik",
+        "stalin",
+        "russland",
+        "mao",
+        "china",
+        "sicherheitsrat"
+      ],
+      "evidence": "Reconstruct turning points in the Cold War, global trade and alliances. A comprehensive review of prior dates remains external.",
+      "status": "supported"
+    },
+    {
+      "track": "eA",
+      "lb": "1.3",
+      "position": 1,
+      "competence": "erfassen die historisch gewachsene Komplexität der Machtverhältnisse im Nahen und Mittleren Osten. Sie nutzen diese Erkenntnis zur Orientierung in Geschichte und Gegenwart, um Motivationen und Probleme internationaler Einwirkung auf die Region zu diskutieren.",
+      "lessons": [
+        "mandatsraum",
+        "kalter-krieg",
+        "einfluss"
+      ],
+      "evidence": "Weigh external influence against regional agency in mandate politics, Suez, Syria and infrastructure. Continue the debate in class.",
+      "status": "supported"
+    },
+    {
+      "track": "eA",
+      "lb": "1.3",
+      "position": 2,
+      "competence": "erklären politische Prozesse im Nahen und Mittleren Osten vom 19. Jh. bis in das frühe 21. Jh. multikausal, indem sie kurz- und langfristige Ursachen und Folgen berücksichtigen. Dabei formulieren sie differenzierte und problembewusste Argumentationen, die eine weitgehend selbständige Auseinandersetzung mit historischen Themen zeigen. Sie nutzen eine breite Vielfalt auch umfangreicherer komplexer Quellen und Darstellungen, u. a. in digitaler Form.",
+      "lessons": [
+        "mandatsraum",
+        "kalter-krieg",
+        "einfluss"
+      ],
+      "evidence": "Trace imperial, economic and political factors from Ottoman decline to the 2010s. Full independent source research remains external.",
+      "status": "supported"
+    },
+    {
+      "track": "eA",
+      "lb": "1.3",
+      "position": 3,
+      "competence": "beschreiben zentrale Aspekte der Entwicklung im Nahen Osten nach 1914.",
+      "lessons": [
+        "mandatsraum"
+      ],
+      "evidence": "Compare the 1916 agreement with mandates, statehood and minority representation.",
+      "status": "implemented"
+    },
+    {
+      "track": "eA",
+      "lb": "1.3",
+      "position": 4,
+      "competence": "erläutern die widerstreitende Einflussnahme der UdSSR und der USA in der Region während des Kalten Kriegs und diskutieren deren Auswirkungen auf das Konfliktfeld.",
+      "lessons": [
+        "kalter-krieg"
+      ],
+      "evidence": "Contrast Suez and Afghanistan and assess Iran’s independent trajectory and changing regional partnerships.",
+      "status": "implemented"
+    },
+    {
+      "track": "eA",
+      "lb": "1.3",
+      "position": 5,
+      "competence": "beurteilen das Agieren regionaler Akteure und der Weltmächte USA, Russland und China, auch im Rahmen der UNO, im Nahen und Mittleren Osten seit den 1990er-Jahren.",
+      "lessons": [
+        "sicherheitsrat",
+        "einfluss"
+      ],
+      "evidence": "Contrast regional actors in Syria, the UN votes and infrastructure finance. A separate dossier would be needed to evaluate a specific contract.",
+      "status": "supported"
+    },
+    {
+      "track": "eA",
+      "lb": "1.3",
+      "position": 6,
+      "competence": "wenden zentrale Daten und Begriffe sicher und reflektiert an und verknüpfen sie mit neuen Kontexten. Einen besonderen Stellenwert haben dabei folgende bereits bekannte Grundlegende Daten und Begriffe: 1914 – 1918 Erster Weltkrieg, 1939 – 1945 Zweiter Weltkrieg, 1961/62 Kuba-Krise, 11. September 2001 Anschlag auf das World Trade Center in New York, Entkolonialisierung, Globalisierung, Hegemonie, Imperialismus, israelisch-palästinensischer Konflikt, Kalter Krieg, Kommunismus, Menschenrechte, Nation, Nationalismus, NATO, Sozialismus, Terrorismus, UNO.",
+      "lessons": [
+        "mandatsraum",
+        "kalter-krieg",
+        "einfluss"
+      ],
+      "evidence": "Use imperialism, decolonisation and competing spheres of influence in cases. Prior knowledge such as the Cuban crisis needs separate revision.",
+      "status": "supported"
+    },
+    {
+      "track": "eA",
+      "lb": "2.1",
+      "position": 1,
+      "competence": "erkennen, inwieweit verschiedene politische Ordnungsvorstellungen und damit verbundene Prozesse der Entscheidungsfindung von der Antike bis in die Zeit der Aufklärung moderne demokratische Staatsordnungen geprägt haben. Sie nutzen ihre Erkenntnisse für die Orientierung in Geschichte und Gegenwart, um unter Berücksichtigung historischer Argumente an politischen Diskussionen zu partizipieren.",
+      "lessons": [
+        "athen",
+        "rom",
+        "reich",
+        "koenigswahl",
+        "aufklaerung"
+      ],
+      "evidence": "Relate participation, rights and checks on power to a modern citizens’ council and courts. Actual political participation remains external.",
+      "status": "supported"
+    },
+    {
+      "track": "eA",
+      "lb": "2.1",
+      "position": 2,
+      "competence": "entwickeln und überprüfen Thesen zu historischen Fragestellungen von der Antike bis in die Zeit der Aufklärung. Dabei formulieren sie differenzierte und problembewusste Argumentationen, die eine weitgehend selbständige Auseinandersetzung mit historischen Themen zeigen. Sie nutzen eine breite Vielfalt auch umfangreicherer komplexer Quellen und Darstellungen, u. a. in digitaler Form.",
+      "lessons": [
+        "athen",
+        "rom",
+        "reich",
+        "koenigswahl",
+        "aufklaerung"
+      ],
+      "evidence": "Test change over time by comparing decision procedures and constitutional sources. Extended independent reading remains external.",
+      "status": "supported"
+    },
+    {
+      "track": "eA",
+      "lb": "2.1",
+      "position": 3,
+      "competence": "erfassen zentrale Merkmale der attischen Demokratie, indem sie den antiken Demokratiebegriff vor dem Hintergrund damaliger und gegenwärtiger Wertmaßstäbe diskutieren.",
+      "lessons": [
+        "athen"
+      ],
+      "evidence": "Apply ancient and modern criteria to assembly membership, selection by lot and the limits of political equality.",
+      "status": "implemented"
+    },
+    {
+      "track": "eA",
+      "lb": "2.1",
+      "position": 4,
+      "competence": "setzen sich mit wesentlichen Aspekten der Verwaltung des Imperium Romanum und der Systematik des römischen Rechts auseinander und untersuchen die Bedeutung dieser Errungenschaften bis in die Gegenwart.",
+      "lessons": [
+        "rom"
+      ],
+      "evidence": "Use a provincial purchase dispute to distinguish administration, persons, obligations, actions and later legal reception.",
+      "status": "implemented"
+    },
+    {
+      "track": "eA",
+      "lb": "2.1",
+      "position": 5,
+      "competence": "untersuchen wesentliche Prinzipien der Legitimation und der Gestaltung politischer Macht im Heiligen Römischen Reich, um z. B. vormoderne Wurzeln des heutigen Föderalismus zu erkennen.",
+      "lessons": [
+        "reich",
+        "koenigswahl"
+      ],
+      "evidence": "Compare spiritual and secular power, estates, city government and federal structures.",
+      "status": "implemented"
+    },
+    {
+      "track": "eA",
+      "lb": "2.1",
+      "position": 6,
+      "competence": "beurteilen die Bedeutung des staatspolitischen Denkens der Aufklärung für Politik und Gesellschaft bis in die Gegenwart.",
+      "lessons": [
+        "aufklaerung"
+      ],
+      "evidence": "Compare rights, consent, separation of powers and resistance in Enlightenment arguments and Article 20 of the Basic Law.",
+      "status": "implemented"
+    },
+    {
+      "track": "eA",
+      "lb": "2.1",
+      "position": 7,
+      "competence": "vergleichen Verfahren der Entscheidungsfindung hinsichtlich der Mitwirkungsmöglichkeiten des Einzelnen sowie dessen rechtliche Stellung in unterschiedlichen politischen Systemen von der Antike bis in die Frühe Neuzeit.",
+      "lessons": [
+        "athen",
+        "rom",
+        "reich",
+        "koenigswahl"
+      ],
+      "evidence": "Test a linear progress thesis against Athenian voting, Roman citizenship and the electoral college of 1356.",
+      "status": "implemented"
+    },
+    {
+      "track": "eA",
+      "lb": "2.1",
+      "position": 8,
+      "competence": "wenden zentrale Daten und Begriffe sicher und reflektiert an und verknüpfen sie mit neuen Kontexten. Einen besonderen Stellenwert haben dabei folgende bereits bekannte Grundlegende Daten und Begriffe: 5. Jh. v. Chr. Blütezeit Athens, 1. Jh. v. Chr. Übergang Roms zum Prinzipat (Kaiserzeit), um Christi Geburt Zeitalter des Augustus, 800 Kaiserkrönung Karls des Großen, 962 Kaiserkrönung Ottos des Großen, 1618 – 1648 Dreißigjähriger Krieg, 17./18. Jh. Absolutismus in Europa, 1776 Amerikanische Unabhängigkeitserklärung, 1789 Beginn der Französischen Revolution, 1806 Ende des Heiligen Römischen Reiches Deutscher Nation, Absolutismus, Adel, Antike, Aufklärung, Bürger, Bürgertum, Demokratie, Gewaltenteilung, Investiturstreit, Kaiser, König, konstitutionelle Monarchie, Kurfürsten, Lehnswesen, Menschenrechte, Mittelalter, Monarchie, Neuzeit, Parlament, Polis, Provinz, Republik, Säkularisation, Stadtrecht, Stände, Verfassung, Volkssouveränität, Westfälischer Friede.",
+      "lessons": [
+        "athen",
+        "rom",
+        "reich",
+        "koenigswahl",
+        "aufklaerung"
+      ],
+      "evidence": "Apply institutional terms and dates across ancient, medieval and early modern examples. Full prior vocabulary revision remains external.",
+      "status": "supported"
+    },
+    {
+      "track": "eA",
+      "lb": "2.2",
+      "position": 1,
+      "competence": "erkennen am Beispiel der Beziehungen zwischen Deutschland und seinen Nachbarländern Frankreich und Polen die Bedeutung und Problematik des Nationalismus für die Geschichte Europas im 19. und 20. Jh. und setzen sich mit der Überwindung nationalistischer Konfrontation im Zuge der europäischen Einigung nach 1945 auseinander. Sie nutzen ihre Erkenntnisse für die Orientierung in Geschichte und Gegenwart, um die Nationsidee im Spannungsfeld zwischen Identifikationsmuster und Konfliktpotenzial zu diskutieren.",
+      "lessons": [
+        "nation",
+        "einigung",
+        "polen",
+        "feindbilder",
+        "besatzung",
+        "warschau",
+        "europa"
+      ],
+      "evidence": "Examine belonging and hostility through national models, war, reconciliation and integration. Further discussion remains external.",
+      "status": "supported"
+    },
+    {
+      "track": "eA",
+      "lb": "2.2",
+      "position": 2,
+      "competence": "entwickeln und überprüfen Thesen zur Entwicklung des Nationsbegriffs von der Französischen Revolution 1789 bis zum Beginn des 21. Jh. Dabei formulieren sie differenzierte und problembewusste Argumentationen, die eine weitgehend selbständige Auseinandersetzung mit historischen Themen zeigen. Sie nutzen eine breite Vielfalt auch umfangreicherer komplexer Quellen und Darstellungen, u. a. in digitaler Form.",
+      "lessons": [
+        "nation",
+        "einigung",
+        "polen",
+        "feindbilder",
+        "besatzung",
+        "warschau",
+        "europa"
+      ],
+      "evidence": "Test claims about nationhood and hostility with treaties and political texts. Add independent research and longer source sets in class.",
+      "status": "supported"
+    },
+    {
+      "track": "eA",
+      "lb": "2.2",
+      "position": 3,
+      "competence": "vergleichen die unterschiedlichen Nationsvorstellungen in Deutschland, Frankreich und Polen und setzen sie in Bezug zur jeweiligen Nationalstaatsbildung.",
+      "lessons": [
+        "nation",
+        "einigung",
+        "polen"
+      ],
+      "evidence": "Contrast political and cultural models in three different paths to statehood and discuss minorities.",
+      "status": "implemented"
+    },
+    {
+      "track": "eA",
+      "lb": "2.2",
+      "position": 4,
+      "competence": "erfassen Auswirkungen nationaler Selbst- und Fremdbilder auf das deutsch-französische Verhältnis seit dem 19. Jh.",
+      "lessons": [
+        "feindbilder"
+      ],
+      "evidence": "Evaluate changing symbols in Versailles, wartime stereotypes and the counterexample of Locarno.",
+      "status": "implemented"
+    },
+    {
+      "track": "eA",
+      "lb": "2.2",
+      "position": 5,
+      "competence": "beurteilen anhand der deutschen Besatzung Polens im Zweiten Weltkrieg die Folgen der menschenverachtenden nationalsozialistischen Ideologie.",
+      "lessons": [
+        "besatzung"
+      ],
+      "evidence": "Analyse German occupation policies and the persecution of Jewish and non-Jewish Poles through the Warsaw ghetto case.",
+      "status": "implemented"
+    },
+    {
+      "track": "eA",
+      "lb": "2.2",
+      "position": 6,
+      "competence": "untersuchen an ausgewählten Beispielen der deutsch-polnischen Beziehungen zwischen 1949 und 1991 Möglichkeiten der Annäherung zwischen Nachbarn in Europa.",
+      "lessons": [
+        "warschau"
+      ],
+      "evidence": "Contrast the symbolic gesture in Warsaw and the agreements of 1970, 1990 and 1991.",
+      "status": "implemented"
+    },
+    {
+      "track": "eA",
+      "lb": "2.2",
+      "position": 7,
+      "competence": "diskutieren den Stellenwert der Überwindung der nationalistischen Konfrontationen für den Europäischen Integrationsprozess und entwickeln ausgehend von ihren historischen Kenntnissen Strategien für ein friedliches Miteinander im heutigen Europa.",
+      "lessons": [
+        "feindbilder",
+        "warschau",
+        "europa"
+      ],
+      "evidence": "Propose a trilateral exchange, distinguish Poland’s NATO and EU accessions and assess the limits of reconciliation through contact.",
+      "status": "implemented"
+    },
+    {
+      "track": "eA",
+      "lb": "2.2",
+      "position": 8,
+      "competence": "wenden zentrale Daten und Begriffe sicher und reflektiert an und verknüpfen sie mit neuen Kontexten. Einen besonderen Stellenwert haben dabei folgende bereits bekannte Grundlegende Daten und Begriffe: 1789 Beginn der Französischen Revolution, 1806 Ende des Heiligen Römischen Reiches Deutscher Nation, 1848/49 Revolution in Deutschland, 1871 Deutsche Reichsgründung, 1914 – 1918 Erster Weltkrieg, 1939 – 1945 Zweiter Weltkrieg, 1963 deutsch-französischer Freundschaftsvertrag, 3. Oktober 1990 „Tag der Deutschen Einheit“, 1992 Gründung der Europäischen Union, Adenauer, Antisemitismus, Bismarck, Bürgertum, Demokratie, Deutscher Bund, Deutsches Kaiserreich, europäische Integration, Ghetto, Holocaust bzw. Shoa, Kalter Krieg, Konzentrations- und Vernichtungslager, Liberalismus, Napoleon, Nation, Nationalismus, Nationalsozialismus, Osterweiterung der EU, Vertrag von Versailles, Weimarer Republik, Westintegration.",
+      "lessons": [
+        "nation",
+        "einigung",
+        "polen",
+        "feindbilder",
+        "besatzung",
+        "warschau",
+        "europa"
+      ],
+      "evidence": "Use chronology to distinguish war, nation-building and European agreements. Full recall of prior concepts remains external.",
+      "status": "supported"
+    }
+  ],
+  "optional_lessons": []
+}

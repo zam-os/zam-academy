@@ -1,0 +1,1724 @@
+{
+  "schema": 1,
+  "checked": "2026-12-12",
+  "curriculum": {
+    "gA": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/chemie/grundlegend",
+    "eA": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/chemie/erhoeht"
+  },
+  "curriculum_sha256": {
+    "gA": "cb55b51375001b19f5b605800a1c62a89a0d2669d6559e1e2be5d7bdce757c4a",
+    "eA": "10cbe247c5cb05ed5a11db607b6ebe0a77f6e242692372443e15e5945a94397a"
+  },
+  "learning_areas": {
+    "gA": [
+      {
+        "lb": 1,
+        "title": "Wie Chemikerinnen und Chemiker denken und arbeiten",
+        "hours": null
+      },
+      {
+        "lb": 2,
+        "title": "Farbigkeit",
+        "hours": 7
+      },
+      {
+        "lb": 3,
+        "title": "Säure-Base-Gleichgewichte – Quantitative Analytik und deren Anwendung",
+        "hours": 14
+      },
+      {
+        "lb": 4,
+        "title": "Natürliche und synthetische Makromoleküle",
+        "hours": 32
+      },
+      {
+        "lb": 5,
+        "title": "Chemie und Nachhaltigkeit",
+        "hours": 10
+      }
+    ],
+    "eA": [
+      {
+        "lb": 1,
+        "title": "Wie Chemikerinnen und Chemiker denken und arbeiten",
+        "hours": null
+      },
+      {
+        "lb": 2,
+        "title": "Farbigkeit und Farbstoffe",
+        "hours": 20
+      },
+      {
+        "lb": 3,
+        "title": "Säure-Base-Gleichgewichte – Quantitative Analytik und deren Anwendung",
+        "hours": 20
+      },
+      {
+        "lb": 4,
+        "title": "Natürliche und synthetische Makromoleküle",
+        "hours": 41
+      },
+      {
+        "lb": 5,
+        "title": "Energie und Nachhaltigkeit",
+        "hours": 24
+      }
+    ]
+  },
+  "rows": [
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "beschreiben und begründen Ordnungsprinzipien für Stoffe und wenden diese an, um die Vielfalt der Stoffe und ihrer Eigenschaften zu erklären oder auf der Basis chemischer Strukturen und Gesetzmäßigkeiten vorauszusagen. Dabei unterscheiden sie konsequent zwischen Stoff- und Teilchenebene.",
+      "lessons": [
+        "netze",
+        "aminosaeuren"
+      ],
+      "status": "supported",
+      "evidence": "Die Dichte dauerhafter Querverbindungen begrenzt die Beweglichkeit. Betrachte den Rest getrennt vom gemeinsamen Grundgerüst. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "nutzen ausgewählte Reaktionsmechanismen, die Umkehrbarkeit chemischer Reaktionen sowie das Donator-Akzeptor-Prinzip, um verschiedene Reaktionstypen zu bestimmen und zu erklären.",
+      "lessons": [
+        "protolyse",
+        "radikale"
+      ],
+      "status": "supported",
+      "evidence": "Konjugierte Partner unterscheiden sich um ein Proton. Bei 25 °C gilt für das Paar pKₛ + pKᵦ ≈ 14. Verfolge das ungepaarte Elektron. Beim Wachstum bleibt ein aktives Kettenende erhalten. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "nutzen verschiedene Typen chemischer Reaktionen und physikalischer Vorgänge, um Stoffkreisläufe in Natur oder Technik zu beschreiben.",
+      "lessons": [
+        "kreislauf",
+        "photosynthese"
+      ],
+      "status": "supported",
+      "evidence": "Verfolge die Materie über den gesamten Lebensweg und prüfe Herstellerangaben anhand unabhängiger Bilanzen. Bilanziere Elektronen getrennt. Wasserspaltung speichert Energie und benötigt eine Energiezufuhr. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "nutzen Modelle und Simulationen, um das dynamische Gleichgewicht zu beschreiben. Dabei grenzen sie den statischen Zustand auf Stoffebene vom dynamischen Zustand auf Teilchenebene ab und erklären Einflussfaktoren auf chemische Reaktionen auf Stoff- und Teilchenebene (Reaktionsbedingungen, Einsatz von Katalysatoren).",
+      "lessons": [
+        "protolyse",
+        "puffer"
+      ],
+      "status": "supported",
+      "evidence": "Konjugierte Partner unterscheiden sich um ein Proton. Bei 25 °C gilt für das Paar pKₛ + pKᵦ ≈ 14. pH ≈ pKₛ + lg(c(A⁻)/c(HA)). Das Verhältnis bestimmt den pH, die verfügbaren Mengen begrenzen die Kapazität. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "interpretieren Phänomene der Stoff- und Energieumwandlungen bei chemischen Reaktionen. Dabei erklären Sie unterschiedliche Reaktivitäten und Reaktionsverläufe durch die Veränderung von Teilchen sowie den Umbau chemischer Bindungen und entwickeln die zugehörigen Reaktionsgleichungen.",
+      "lessons": [
+        "photosynthese",
+        "korrosion"
+      ],
+      "status": "supported",
+      "evidence": "Bilanziere Elektronen getrennt. Wasserspaltung speichert Energie und benötigt eine Energiezufuhr. Trenne Metallauflösung und Elektronenaufnahme räumlich und gleiche die Elektronenzahlen aus. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "wenden Modelle zur chemischen Bindung und zu intra- und intermolekularen Wechselwirkungen an und nutzen chemische Konzepte und Theorien zur Vernetzung von Sachverhalten innerhalb der Chemie sowie mit anderen Unterrichtsfächern.",
+      "lessons": [
+        "peptid",
+        "netze"
+      ],
+      "status": "supported",
+      "evidence": "Unterscheide lokale Rückgratmuster, die Gesamtfaltung einer Kette und den Verband mehrerer Ketten. Die Dichte dauerhafter Querverbindungen begrenzt die Beweglichkeit. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "nutzen mathematische Verfahren, um erhobene oder recherchierte Daten quantitativ auszuwerten.",
+      "lessons": [
+        "titration"
+      ],
+      "status": "supported",
+      "evidence": "Bei 1 ∶ 1 gilt c₁ · V₁ = c₂ · V₂ am Äquivalenzpunkt. Für den pH bei Überschuss zählt das Gesamtvolumen. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "identifizieren ausgehend von Alltagssituationen mit naturwissenschaftlichen Methoden Fragestellungen, um theoriegeleitet Hypothesen aufzustellen.",
+      "lessons": [
+        "erkenntnisweg-hypothesen"
+      ],
+      "status": "supported",
+      "evidence": "Planung mit Kontrollansatz. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "planen hypothesengeleitete qualitative und quantitative Untersuchungen, führen diese gemäß den Sicherheitsbestimmungen durch und protokollieren diese bzw. gehen modellbasiert vor, um Hypothesen, Aussagen oder Theorien zu prüfen.",
+      "lessons": [
+        "erkenntnisweg-hypothesen"
+      ],
+      "status": "supported",
+      "evidence": "Planung mit Kontrollansatz. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "nutzen digitale Werkzeuge und Medien, um Messwerte aufzunehmen, darzustellen und auszuwerten sowie Berechnungen, Modellierungen und Simulationen durchzuführen.",
+      "lessons": [
+        "daten-modelle-simulation"
+      ],
+      "status": "supported",
+      "evidence": "Messreihen und Fehlerquellen. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "wählen geeignete Real- oder Denkmodelle (z. B. Atommodelle, Periodensystem der Elemente) aus und nutzen sie, um chemische Fragestellungen zu bearbeiten.",
+      "lessons": [
+        "daten-modelle-simulation"
+      ],
+      "status": "supported",
+      "evidence": "Messreihen und Fehlerquellen. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "bereiten erhobene oder recherchierte Daten auf, finden in diesen Trends, Strukturen sowie Beziehungen und interpretieren diese, um damit Hypothesen zu stützen bzw. zu falsifizieren und stellen dabei auch fachübergreifende Bezüge her.",
+      "lessons": [
+        "daten-modelle-simulation"
+      ],
+      "status": "supported",
+      "evidence": "Messreihen und Fehlerquellen. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "diskutieren Möglichkeiten und Grenzen von Modellen.",
+      "lessons": [
+        "daten-modelle-simulation"
+      ],
+      "status": "supported",
+      "evidence": "Messreihen und Fehlerquellen. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "reflektieren die eigenen Ergebnisse und den eigenen Prozess der Erkenntnisgewinnung.",
+      "lessons": [
+        "erkenntnisweg-hypothesen"
+      ],
+      "status": "supported",
+      "evidence": "Planung mit Kontrollansatz. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "reflektieren Möglichkeiten und Grenzen des Erkenntnisgewinnungsprozesses sowie die Gültigkeit der gewonnenen Erkenntnisse (Reproduzierbarkeit, Falsifizierbarkeit, Intersubjektivität, logische Konsistenz, Vorläufigkeit).",
+      "lessons": [
+        "erkenntnisweg-hypothesen"
+      ],
+      "status": "supported",
+      "evidence": "Planung mit Kontrollansatz. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "recherchieren zu chemischen Sachverhalten in analogen und digitalen Medien und wählen Quellen zielgerichtet aus.",
+      "lessons": [
+        "fachsprache-quellen"
+      ],
+      "status": "supported",
+      "evidence": "Quellenkritik und adressatengerechte Fachsprache. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "wählen relevante und aussagekräftige Informationen und Daten zu chemischen Sachverhalten und anwendungsbezogenen Fragestellungen aus und erschließen Informationen aus Quellen mit verschiedenen, auch komplexen Darstellungsformen.",
+      "lessons": [
+        "fachsprache-quellen"
+      ],
+      "status": "supported",
+      "evidence": "Quellenkritik und adressatengerechte Fachsprache. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "vergleichen verschiedene Quellen oder Darstellungsformen im Hinblick auf deren Aussagen sowie ihre Vertrauenswürdigkeit, um deren Validität zu beurteilen.",
+      "lessons": [
+        "fachsprache-quellen"
+      ],
+      "status": "supported",
+      "evidence": "Quellenkritik und adressatengerechte Fachsprache. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "bereiten chemische Sachverhalte und Informationen sach-, adressaten- und situationsgerecht auf, indem sie eine geeignete Auswahl treffen, diese in geeignete Darstellungsformen überführen und die Verwendung der jeweiligen Darstellungsform reflektieren. Dabei unterscheiden sie zwischen Alltags- und Fachsprache und verwenden Fachbegriffe und Fachsprache korrekt.",
+      "lessons": [
+        "fachsprache-quellen"
+      ],
+      "status": "supported",
+      "evidence": "Quellenkritik und adressatengerechte Fachsprache. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "strukturieren und interpretieren ausgewählte Informationen und leiten Schlussfolgerungen ab.",
+      "lessons": [
+        "daten-modelle-simulation"
+      ],
+      "status": "supported",
+      "evidence": "Messreihen und Fehlerquellen. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "erklären chemische Sachverhalte und argumentieren fachlich schlüssig.",
+      "lessons": [
+        "fachsprache-quellen"
+      ],
+      "status": "supported",
+      "evidence": "Quellenkritik und adressatengerechte Fachsprache. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "nutzen geeignete analoge und digitale Medien, um chemische Sachverhalte sowie Lern- und Arbeitsergebnisse sach-, adressaten- und situationsgerecht zu präsentieren.",
+      "lessons": [
+        "fachsprache-quellen"
+      ],
+      "status": "supported",
+      "evidence": "Quellenkritik und adressatengerechte Fachsprache. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "prüfen die Urheberschaft, belegen verwendete Quellen und kennzeichnen Zitate.",
+      "lessons": [
+        "fachsprache-quellen"
+      ],
+      "status": "supported",
+      "evidence": "Quellenkritik und adressatengerechte Fachsprache. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "tauschen sich mit anderen konstruktiv über chemische Sachverhalte aus, vertreten, reflektieren und korrigieren gegebenenfalls den eigenen Standpunkt.",
+      "lessons": [
+        "fachsprache-quellen"
+      ],
+      "status": "supported",
+      "evidence": "Quellenkritik und adressatengerechte Fachsprache. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "betrachten Aussagen, Modelle und Verfahren aus unterschiedlichen Perspektiven und beurteilen diese sachgerecht auf der Grundlage chemischer Kenntnisse.",
+      "lessons": [
+        "bewerten-nachhaltigkeit"
+      ],
+      "status": "supported",
+      "evidence": "Gewichtung von Entscheidungskriterien. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "analysieren die Inhalte von selbständig beschafften Quellen und Medien hinsichtlich fachlicher Relevanz, Vertrauenswürdigkeit sowie Intention des Autors/der Autorin, um ihre Eignung für den ausgewählten Sachverhalt zu beurteilen.",
+      "lessons": [
+        "fachsprache-quellen"
+      ],
+      "status": "supported",
+      "evidence": "Quellenkritik und adressatengerechte Fachsprache. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "beurteilen Informationen und Daten hinsichtlich ihrer Angemessenheit, Grenzen und Tragweite.",
+      "lessons": [
+        "daten-modelle-simulation"
+      ],
+      "status": "supported",
+      "evidence": "Messreihen und Fehlerquellen. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "entwickeln anhand relevanter Bewertungskriterien Handlungsoptionen in gesellschaftlich oder alltagsrelevanten Entscheidungssituationen mit fachlichem Bezug und wägen sie gegeneinander ab.",
+      "lessons": [
+        "bewerten-nachhaltigkeit"
+      ],
+      "status": "supported",
+      "evidence": "Gewichtung von Entscheidungskriterien. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "beurteilen Chancen und Risiken sowie die Bedeutung ausgewählter Technologien, Produkte und Verhaltensweisen, um mit Hilfe fachlicher Kriterien begründete Handlungsoptionen in Alltagssituationen und Berufsfeldern abzuleiten.",
+      "lessons": [
+        "bewerten-nachhaltigkeit"
+      ],
+      "status": "supported",
+      "evidence": "Gewichtung von Entscheidungskriterien. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "beurteilen Möglichkeiten und Grenzen chemischer Sichtweisen.",
+      "lessons": [
+        "bewerten-nachhaltigkeit"
+      ],
+      "status": "supported",
+      "evidence": "Gewichtung von Entscheidungskriterien. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "bewerten die gesellschaftliche Relevanz und ökologische Bedeutung der angewandten Chemie.",
+      "lessons": [
+        "bewerten-nachhaltigkeit"
+      ],
+      "status": "supported",
+      "evidence": "Gewichtung von Entscheidungskriterien. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "beurteilen grundlegende Aspekte zu Gefahren und Sicherheit in Labor und Alltag und leiten daraus begründet Handlungsoptionen ab.",
+      "lessons": [
+        "bewerten-nachhaltigkeit"
+      ],
+      "status": "supported",
+      "evidence": "Gewichtung von Entscheidungskriterien. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "beurteilen Auswirkungen chemischer Produkte, Methoden, Verfahren und Erkenntnisse in historischen und aktuellen gesellschaftlichen Zusammenhängen, um diese im Sinne einer nachhaltigen Entwicklung aus ökologischer, ökonomischer und sozialer Perspektive zu bewerten. Dabei reflektieren sie auch Auswirkungen des eigenen Handelns.",
+      "lessons": [
+        "bewerten-nachhaltigkeit"
+      ],
+      "status": "supported",
+      "evidence": "Gewichtung von Entscheidungskriterien. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "reflektieren Kriterien und Strategien für Entscheidungen aus chemischer Perspektive.",
+      "lessons": [
+        "bewerten-nachhaltigkeit"
+      ],
+      "status": "supported",
+      "evidence": "Gewichtung von Entscheidungskriterien. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "competence": "unterscheiden zwischen der Emission und der Absorption verschiedener Wellenlängen des Lichts, um die Ursachen von Farbigkeit zu beschreiben.",
+      "lessons": [
+        "licht",
+        "spektrum"
+      ],
+      "status": "implemented",
+      "evidence": "Lichtquellen addieren Spektren. Filter entfernen Anteile. ΔE = h · c / λ. Je länger die Welle, desto kleiner die Energielücke."
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "competence": "erklären die Absorption von Licht bestimmter Wellenlängen als Anregung von delokalisierten Elektronen und begründen die Farbigkeit von Stoffen mithilfe des Energiestufenschemas.",
+      "lessons": [
+        "spektrum"
+      ],
+      "status": "implemented",
+      "evidence": "ΔE = h · c / λ. Je länger die Welle, desto kleiner die Energielücke."
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "competence": "erklären die Farbigkeit von Stoffen anhand des Zusammenhangs zwischen den Wellenlängen des absorbierten und des reflektierten Lichts.",
+      "lessons": [
+        "licht",
+        "spektrum"
+      ],
+      "status": "implemented",
+      "evidence": "Lichtquellen addieren Spektren. Filter entfernen Anteile. ΔE = h · c / λ. Je länger die Welle, desto kleiner die Energielücke."
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "competence": "recherchieren und bewerten den Einsatz von ausgewählten Farbstoffen im Alltag.",
+      "lessons": [
+        "farbwahl"
+      ],
+      "status": "supported",
+      "evidence": "Beurteile ein Risiko immer für die konkrete Verwendung. Im Unterricht ergänzen: eigenständige Recherche und begründetes Urteil."
+    },
+    {
+      "track": "gA",
+      "lb": 3,
+      "competence": "wenden das Donator-Akzeptor-Konzept sowie das Gleichgewichtskonzept auf Protolysereaktionen an, um mithilfe des Massenwirkungsgesetzes die Stärke von Säuren und Basen zu vergleichen.",
+      "lessons": [
+        "protolyse"
+      ],
+      "status": "implemented",
+      "evidence": "Konjugierte Partner unterscheiden sich um ein Proton. Bei 25 °C gilt für das Paar pKₛ + pKᵦ ≈ 14."
+    },
+    {
+      "track": "gA",
+      "lb": 3,
+      "competence": "beschreiben den amphoteren Charakter des Wasser-Moleküls mithilfe der Autoprotolysereaktion, um das Ionenprodukt des Wassers zu erklären.",
+      "lessons": [
+        "protolyse"
+      ],
+      "status": "implemented",
+      "evidence": "Konjugierte Partner unterscheiden sich um ein Proton. Bei 25 °C gilt für das Paar pKₛ + pKᵦ ≈ 14."
+    },
+    {
+      "track": "gA",
+      "lb": 3,
+      "competence": "vergleichen die Zusammenhänge zwischen Säurestärke/Basenstärke und Oxonium-Ionen-/Hydroxid-Ionenkonzentration einer wässrigen Lösung bei starken und schwachen einprotonigen Säuren/Basen und führen pH-Wert-Berechnungen mithilfe von selbst abgeleiteten Näherungsformeln durch.",
+      "lessons": [
+        "ph"
+      ],
+      "status": "supported",
+      "evidence": "Schwach und wenig umgesetzt ergibt pH ≈ (pKₛ − lg c₀) / 2. Bei merklichem Umsatz löst du die quadratische Gleichung. Im Unterricht ergänzen: praktische Durchführung, Protokoll und eigene Auswertung."
+    },
+    {
+      "track": "gA",
+      "lb": 3,
+      "competence": "recherchieren und erklären die unterschiedliche Säure- und Basenstärke ausgewählter einfacher organischer Verbindungen mithilfe induktiver und mesomerer Effekte und wenden dabei das Struktur-Eigenschafts-Konzept an.",
+      "lessons": [
+        "struktur"
+      ],
+      "status": "supported",
+      "evidence": "Ein kleinerer pKₛ bedeutet eine stärkere Säure. Prüfe, wo nach Protonenabgabe die Ladung sitzt. Im Unterricht ergänzen: eigenständige Recherche und begründetes Urteil."
+    },
+    {
+      "track": "gA",
+      "lb": 3,
+      "competence": "planen Säure-Base-Titrationen, führen diese durch und dokumentieren sie, um die Konzentration von unbekannten Lösungen starker Säuren und Basen zu ermitteln.",
+      "lessons": [
+        "titration"
+      ],
+      "status": "supported",
+      "evidence": "Bei 1 ∶ 1 gilt c₁ · V₁ = c₂ · V₂ am Äquivalenzpunkt. Für den pH bei Überschuss zählt das Gesamtvolumen. Im Unterricht ergänzen: praktische Durchführung, Protokoll und eigene Auswertung."
+    },
+    {
+      "track": "gA",
+      "lb": 3,
+      "competence": "interpretieren Titrationskurven und führen Berechnungen zu charakteristischen Punkten einer Titrationskurve durch, um Informationen zum untersuchten Stoff und zu geeigneten Indikatoren abzuleiten.",
+      "lessons": [
+        "titration",
+        "halbtitration"
+      ],
+      "status": "supported",
+      "evidence": "Bei 1 ∶ 1 gilt c₁ · V₁ = c₂ · V₂ am Äquivalenzpunkt. Für den pH bei Überschuss zählt das Gesamtvolumen. Halbiere das Äquivalenzvolumen, nicht den pH-Wert. Im Unterricht ergänzen: praktische Durchführung, Protokoll und eigene Auswertung."
+    },
+    {
+      "track": "gA",
+      "lb": 3,
+      "competence": "erläutern das Prinzip der Halbtitration und bestimmen den pK S /pK B -Wert einer unbekannten Säure/Base durch Halbtitration.",
+      "lessons": [
+        "halbtitration"
+      ],
+      "status": "implemented",
+      "evidence": "Halbiere das Äquivalenzvolumen, nicht den pH-Wert."
+    },
+    {
+      "track": "gA",
+      "lb": 3,
+      "competence": "erklären die Wirkung von Säure-Base-Puffern. Dazu recherchieren Sie zielgerichtet in analogen und digitalen Medien und beurteilen die fachliche Richtigkeit und Vertrauenswürdigkeit verwendeter Quellen und Medien.",
+      "lessons": [
+        "puffer"
+      ],
+      "status": "supported",
+      "evidence": "pH ≈ pKₛ + lg(c(A⁻)/c(HA)). Das Verhältnis bestimmt den pH, die verfügbaren Mengen begrenzen die Kapazität. Im Unterricht ergänzen: eigenständige Recherche und begründetes Urteil."
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "competence": "erklären das amphotere Verhalten von Aminocarbonsäure-Molekülen bei Zugabe von sauren und basischen Lösungen zu einer wässrigen Aminocarbonsäure-Lösung, indem sie das Donator-Akzeptor-Konzept anwenden.",
+      "lessons": [
+        "aminosaeuren",
+        "elektrophorese"
+      ],
+      "status": "implemented",
+      "evidence": "Betrachte den Rest getrennt vom gemeinsamen Grundgerüst. Unter dem pI ist die mittlere Ladung positiv, darüber negativ."
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "competence": "wenden systematische Nomenklatur-Regeln an, um einfache 2-Aminocarbonsäuren zu benennen.",
+      "lessons": [
+        "aminosaeuren"
+      ],
+      "status": "supported",
+      "evidence": "Betrachte den Rest getrennt vom gemeinsamen Grundgerüst. Im Unterricht ergänzen: vollständige Herleitung und Übertragung auf weitere Stoffbeispiele."
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "competence": "teilen die Aminocarbonsäuren anhand der Funktionalität der Reste ihrer Moleküle in verschiedene Gruppen ein und erklären die experimentell beobachtbaren Eigenschaften von Aminocarbonsäuren als Folge der unterschiedlichen Reste.",
+      "lessons": [
+        "aminosaeuren"
+      ],
+      "status": "supported",
+      "evidence": "Betrachte den Rest getrennt vom gemeinsamen Grundgerüst. Im Unterricht ergänzen: vollständige Herleitung und Übertragung auf weitere Stoffbeispiele."
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "competence": "werten die Versuchsergebnisse von Elektrophoresen aus.",
+      "lessons": [
+        "elektrophorese"
+      ],
+      "status": "implemented",
+      "evidence": "Unter dem pI ist die mittlere Ladung positiv, darüber negativ."
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "competence": "führen Nachweisreaktionen für Aminocarbonsäuren und Peptide durch, um sie z. B. in Lebensmitteln nachzuweisen.",
+      "lessons": [
+        "nachweise"
+      ],
+      "status": "supported",
+      "evidence": "Erst Reagenz und Kontrollprobe machen eine Farbe aussagekräftig. Im Unterricht ergänzen: praktische Durchführung, Protokoll und eigene Auswertung."
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "competence": "beschreiben die Peptidbindung als Verknüpfungsprinzip innerhalb der Primärstruktur eines Polypeptids und erklären den räumlichen Bau sowie die Stabilität dieser Bindung, indem sie das Konzept der Mesomerie anwenden.",
+      "lessons": [
+        "peptid"
+      ],
+      "status": "supported",
+      "evidence": "Unterscheide lokale Rückgratmuster, die Gesamtfaltung einer Kette und den Verband mehrerer Ketten. Im Unterricht ergänzen: vollständige Herleitung und Übertragung auf weitere Stoffbeispiele."
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "competence": "charakterisieren die verschiedenen Formen der Sekundärstruktur als Folge der zwischenmolekularen Wechselwirkung zwischen den Peptidgruppen und unterscheiden davon die Tertiärstruktur als Folge der Wechselwirkungen zwischen den Seitenketten sowie die Quartärstruktur als Zusammenschluss mehrerer Protein-Moleküle zu einer funktionalen Einheit.",
+      "lessons": [
+        "peptid"
+      ],
+      "status": "supported",
+      "evidence": "Unterscheide lokale Rückgratmuster, die Gesamtfaltung einer Kette und den Verband mehrerer Ketten. Im Unterricht ergänzen: vollständige Herleitung und Übertragung auf weitere Stoffbeispiele."
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "competence": "erklären die Löslichkeit sowie die Denaturierung von Proteinen unter verschiedenen Reaktionsbedingungen und leiten daraus Folgen u. a. für die Wirksamkeit von Enzymen (im Stoffwechsel, ggf. weitere Beispiele) ab.",
+      "lessons": [
+        "enzyme",
+        "proteinwahl"
+      ],
+      "status": "supported",
+      "evidence": "Prüfe, wie viele Zentren intakt und wie viele besetzt sind. Lege die Bezugsgröße fest und begründe, wie du Umwelt, Preis und Tierwohl gewichtest. Im Unterricht ergänzen: vollständige Herleitung und Übertragung auf weitere Stoffbeispiele."
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "competence": "stellen die Enzymwirkung modellhaft dar, um ihre Funktionsweise als Biokatalysatoren zu beschreiben.",
+      "lessons": [
+        "enzyme"
+      ],
+      "status": "implemented",
+      "evidence": "Prüfe, wie viele Zentren intakt und wie viele besetzt sind."
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "competence": "beschreiben den Einfluss von Außenfaktoren auf die Geschwindigkeit von Enzymreaktionen.",
+      "lessons": [
+        "enzyme"
+      ],
+      "status": "supported",
+      "evidence": "Prüfe, wie viele Zentren intakt und wie viele besetzt sind. Im Unterricht ergänzen: vollständige Herleitung und Übertragung auf weitere Stoffbeispiele."
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "competence": "recherchieren und bewerten die Verwendung von tierischen und pflanzlichen Proteinquellen unter ökologischen, ökonomischen und ethischen Gesichtspunkten im Kontext der Nachhaltigkeit. Dabei beurteilen Sie die Informationen u. a. bezüglich ihrer fachlichen Richtigkeit, Vertrauenswürdigkeit und der Intention der Autorin / des Autors.",
+      "lessons": [
+        "proteinwahl"
+      ],
+      "status": "supported",
+      "evidence": "Lege die Bezugsgröße fest und begründe, wie du Umwelt, Preis und Tierwohl gewichtest. Im Unterricht ergänzen: eigenständige Recherche und begründetes Urteil."
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "competence": "beschreiben die Bedeutung von Proteinen für die Biotechnologie.",
+      "lessons": [
+        "proteinwahl"
+      ],
+      "status": "supported",
+      "evidence": "Lege die Bezugsgröße fest und begründe, wie du Umwelt, Preis und Tierwohl gewichtest. Im Unterricht ergänzen: vollständige Herleitung und Übertragung auf weitere Stoffbeispiele."
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "competence": "vergleichen die Möglichkeiten der Verwertung von Kunststoffabfall, um diese hinsichtlich ihrer ökologischen und wirtschaftlichen Bedeutung zu bewerten. Dabei prüfen und belegen Sie die Urheberschaft der verwendeten Quellen und beurteilen diese bezüglich ihrer fachlichen Richtigkeit und Vertrauenswürdigkeit.",
+      "lessons": [
+        "kreislauf"
+      ],
+      "status": "supported",
+      "evidence": "Verfolge die Materie über den gesamten Lebensweg und prüfe Herstellerangaben anhand unabhängiger Bilanzen. Im Unterricht ergänzen: eigenständige Recherche und begründetes Urteil."
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "competence": "vergleichen ausgewählte Rohstoffe der Kunststoffproduktion, um sie hinsichtlich der Nachhaltigkeit, des Umweltschutzes sowie ihrer Entsorgung zu bewerten.",
+      "lessons": [
+        "kreislauf"
+      ],
+      "status": "supported",
+      "evidence": "Verfolge die Materie über den gesamten Lebensweg und prüfe Herstellerangaben anhand unabhängiger Bilanzen. Im Unterricht ergänzen: eigenständige Recherche und begründetes Urteil."
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "competence": "unterscheiden Kunststoffe hinsichtlich ihres thermischen Verhaltens und erklären dieses aufgrund des räumlichen Baus der Makromoleküle sowie deren zwischenmolekularer Wechselwirkungen.",
+      "lessons": [
+        "netze"
+      ],
+      "status": "implemented",
+      "evidence": "Die Dichte dauerhafter Querverbindungen begrenzt die Beweglichkeit."
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "competence": "teilen Kunststoffe anhand ihrer Eigenschaften in Thermoplaste, Elastomere und Duroplaste ein.",
+      "lessons": [
+        "netze"
+      ],
+      "status": "implemented",
+      "evidence": "Die Dichte dauerhafter Querverbindungen begrenzt die Beweglichkeit."
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "competence": "formulieren den Reaktionsmechanismus für die radikalische Polymerisation und wenden diesen auf die Synthese verschiedener Polymere an.",
+      "lessons": [
+        "radikale"
+      ],
+      "status": "supported",
+      "evidence": "Verfolge das ungepaarte Elektron. Beim Wachstum bleibt ein aktives Kettenende erhalten. Im Unterricht ergänzen: vollständige Herleitung und Übertragung auf weitere Stoffbeispiele."
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "competence": "wenden das Konzept der Nukleophil-Elektrophil-Reaktion auf die Polykondensation an, um den Aufbau entsprechender Polymere abzuleiten und die Reaktionsgleichungen aufzustellen.",
+      "lessons": [
+        "kondensation"
+      ],
+      "status": "supported",
+      "evidence": "Trenne die Bindung am Carbonyl-C gedanklich und ergänze OH und H für die Monomere. Im Unterricht ergänzen: vollständige Herleitung und Übertragung auf weitere Stoffbeispiele."
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "competence": "erläutern, dass durch die Verknüpfung unterschiedlicher Monomer-Moleküle zu Makro-Molekülen eine große Vielfalt an im Alltag und in der Technik verwendeten Produkten mit unterschiedlichsten speziellen Verwendungseigenschaften möglich ist.",
+      "lessons": [
+        "radikale",
+        "netze"
+      ],
+      "status": "supported",
+      "evidence": "Verfolge das ungepaarte Elektron. Beim Wachstum bleibt ein aktives Kettenende erhalten. Die Dichte dauerhafter Querverbindungen begrenzt die Beweglichkeit. Im Unterricht ergänzen: vollständige Herleitung und Übertragung auf weitere Stoffbeispiele."
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "competence": "beurteilen die Bedeutung von Makro-Molekülen sowie der Kunststoffproduktion für die Gesellschaft.",
+      "lessons": [
+        "kreislauf"
+      ],
+      "status": "supported",
+      "evidence": "Verfolge die Materie über den gesamten Lebensweg und prüfe Herstellerangaben anhand unabhängiger Bilanzen. Im Unterricht ergänzen: eigenständige Recherche und begründetes Urteil."
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "competence": "beschreiben die Herstellung von Silikonen und den Bau von Silikon-Molekülen, um die Eigenschaften der Silikone mit denen der Kunststoffe zu vergleichen und ihre Bedeutung für die Nanotechnologie zu beschreiben.",
+      "lessons": [
+        "spezial"
+      ],
+      "status": "supported",
+      "evidence": "Oberflächengruppen steuern Benetzung, bewegliche Ladungen den Stromtransport. Im Unterricht ergänzen: vollständige Herleitung und Übertragung auf weitere Stoffbeispiele."
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "competence": "begründen die elektrische Leitfähigkeit von Kunststoffen über das ausgedehnte konjugierte Elektronensystem der Polymer-Moleküle.",
+      "lessons": [
+        "spezial"
+      ],
+      "status": "implemented",
+      "evidence": "Oberflächengruppen steuern Benetzung, bewegliche Ladungen den Stromtransport."
+    },
+    {
+      "track": "gA",
+      "lb": 5,
+      "competence": "beschreiben das Grundprinzip der Photosynthese als lichtabhängige Spaltung der Wasser-Moleküle und anschließende Reduktion von Kohlenstoffdioxid-Molekülen.",
+      "lessons": [
+        "photosynthese"
+      ],
+      "status": "implemented",
+      "evidence": "Bilanziere Elektronen getrennt. Wasserspaltung speichert Energie und benötigt eine Energiezufuhr."
+    },
+    {
+      "track": "gA",
+      "lb": 5,
+      "competence": "vergleichen die elektrochemische und photokatalytische Spaltung der Wasser-Moleküle, sowie die Möglichkeiten zur physikalischen und chemischen Wasserstoffspeicherung in technischen Verfahren und beurteilen diese im Hinblick auf die Realisierung einer „künstlichen Photosynthese“. Dabei bewerten sie den Bedarf an Grundstoffen und Katalysatoren und das Potenzial zur Energiespeicherung aus ökonomischer und ökologischer Sicht.",
+      "lessons": [
+        "photosynthese",
+        "speicher"
+      ],
+      "status": "supported",
+      "evidence": "Bilanziere Elektronen getrennt. Wasserspaltung speichert Energie und benötigt eine Energiezufuhr. Vergleiche pro abgegebener Energiemenge über alle Stufen. Ein Speicher ist keine Energiequelle. Im Unterricht ergänzen: eigenständige Recherche und begründetes Urteil."
+    },
+    {
+      "track": "gA",
+      "lb": 5,
+      "competence": "erläutern die Vorgänge bei der Sauerstoff- und Säurekorrosion auf Teilchenebene mit Hilfe des Donator-Akzeptor-Konzepts.",
+      "lessons": [
+        "korrosion"
+      ],
+      "status": "implemented",
+      "evidence": "Trenne Metallauflösung und Elektronenaufnahme räumlich und gleiche die Elektronenzahlen aus."
+    },
+    {
+      "track": "gA",
+      "lb": 5,
+      "competence": "erläutern die Vorgänge bei der Kontaktkorrosion.",
+      "lessons": [
+        "schutz"
+      ],
+      "status": "implemented",
+      "evidence": "Passiver Schutz trennt vom Medium. Aktiver Schutz hält das Bauteil kathodisch."
+    },
+    {
+      "track": "gA",
+      "lb": 5,
+      "competence": "erklären Abweichungen vom zu erwartenden Korrosionsverhalten und beurteilen damit unterschiedliche Verwendungsmöglichkeiten der Metalle.",
+      "lessons": [
+        "schutz"
+      ],
+      "status": "implemented",
+      "evidence": "Passiver Schutz trennt vom Medium. Aktiver Schutz hält das Bauteil kathodisch."
+    },
+    {
+      "track": "gA",
+      "lb": 5,
+      "competence": "erläutern Maßnahmen zum passiven und aktiven Korrosionsschutz und bewerten die Bedeutung des Korrosionsschutzes aus ökologischer und ökonomischer Sicht.",
+      "lessons": [
+        "schutz"
+      ],
+      "status": "supported",
+      "evidence": "Passiver Schutz trennt vom Medium. Aktiver Schutz hält das Bauteil kathodisch. Im Unterricht ergänzen: eigenständige Recherche und begründetes Urteil."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "beschreiben und begründen Ordnungsprinzipien für Stoffe und wenden diese an, um die Vielfalt der Stoffe und ihrer Eigenschaften zu erklären oder auf der Basis chemischer Strukturen und Gesetzmäßigkeiten vorauszusagen. Dabei unterscheiden sie konsequent zwischen Stoff- und Teilchenebene.",
+      "lessons": [
+        "netze",
+        "aminosaeuren"
+      ],
+      "status": "supported",
+      "evidence": "Die Dichte dauerhafter Querverbindungen begrenzt die Beweglichkeit. Betrachte den Rest getrennt vom gemeinsamen Grundgerüst. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "nutzen ausgewählte Reaktionsmechanismen, die Umkehrbarkeit chemischer Reaktionen sowie das Donator-Akzeptor-Prinzip, um verschiedene Reaktionstypen zu bestimmen und zu erklären.",
+      "lessons": [
+        "protolyse",
+        "radikale"
+      ],
+      "status": "supported",
+      "evidence": "Konjugierte Partner unterscheiden sich um ein Proton. Bei 25 °C gilt für das Paar pKₛ + pKᵦ ≈ 14. Verfolge das ungepaarte Elektron. Beim Wachstum bleibt ein aktives Kettenende erhalten. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "nutzen verschiedene Typen chemischer Reaktionen und physikalischer Vorgänge, um Stoffkreisläufe in Natur oder Technik zu beschreiben.",
+      "lessons": [
+        "kreislauf",
+        "photosynthese"
+      ],
+      "status": "supported",
+      "evidence": "Verfolge die Materie über den gesamten Lebensweg und prüfe Herstellerangaben anhand unabhängiger Bilanzen. Bilanziere Elektronen getrennt. Wasserspaltung speichert Energie und benötigt eine Energiezufuhr. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "nutzen Modelle und Simulationen, um das dynamische Gleichgewicht zu beschreiben. Dabei grenzen sie den statischen Zustand auf Stoffebene vom dynamischen Zustand auf Teilchenebene ab und erklären Einflussfaktoren auf chemische Reaktionen auf Stoff- und Teilchenebene (Reaktionsbedingungen, Einsatz von Katalysatoren).",
+      "lessons": [
+        "protolyse",
+        "puffer"
+      ],
+      "status": "supported",
+      "evidence": "Konjugierte Partner unterscheiden sich um ein Proton. Bei 25 °C gilt für das Paar pKₛ + pKᵦ ≈ 14. pH ≈ pKₛ + lg(c(A⁻)/c(HA)). Das Verhältnis bestimmt den pH, die verfügbaren Mengen begrenzen die Kapazität. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "interpretieren Phänomene der Stoff- und Energieumwandlungen bei chemischen Reaktionen. Dabei erklären sie unterschiedliche Reaktivitäten und Reaktionsverläufe durch die Veränderung von Teilchen sowie den Umbau chemischer Bindungen und entwickeln die zugehörigen Reaktionsgleichungen.",
+      "lessons": [
+        "photosynthese",
+        "korrosion"
+      ],
+      "status": "supported",
+      "evidence": "Bilanziere Elektronen getrennt. Wasserspaltung speichert Energie und benötigt eine Energiezufuhr. Trenne Metallauflösung und Elektronenaufnahme räumlich und gleiche die Elektronenzahlen aus. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "wenden Modelle zur chemischen Bindung und zu intra- und intermolekularen Wechselwirkungen an und nutzen chemische Konzepte und Theorien zur Vernetzung von Sachverhalten innerhalb der Chemie sowie mit anderen Unterrichtsfächern.",
+      "lessons": [
+        "peptid",
+        "netze"
+      ],
+      "status": "supported",
+      "evidence": "Unterscheide lokale Rückgratmuster, die Gesamtfaltung einer Kette und den Verband mehrerer Ketten. Die Dichte dauerhafter Querverbindungen begrenzt die Beweglichkeit. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "nutzen mathematische Verfahren, um erhobene oder recherchierte Daten quantitativ auszuwerten.",
+      "lessons": [
+        "titration"
+      ],
+      "status": "supported",
+      "evidence": "Bei 1 ∶ 1 gilt c₁ · V₁ = c₂ · V₂ am Äquivalenzpunkt. Für den pH bei Überschuss zählt das Gesamtvolumen. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "identifizieren ausgehend von Alltagssituationen mit naturwissenschaftlichen Methoden Fragestellungen, um theoriegeleitet Hypothesen aufzustellen.",
+      "lessons": [
+        "erkenntnisweg-hypothesen"
+      ],
+      "status": "supported",
+      "evidence": "Planung mit Kontrollansatz. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "planen hypothesengeleitete qualitative und quantitative Untersuchungen, führen diese gemäß den Sicherheitsbestimmungen durch und protokollieren diese bzw. gehen modellbasiert vor, um Hypothesen, Aussagen oder Theorien zu prüfen.",
+      "lessons": [
+        "erkenntnisweg-hypothesen"
+      ],
+      "status": "supported",
+      "evidence": "Planung mit Kontrollansatz. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "nutzen digitale Werkzeuge und Medien um Messwerte aufzunehmen, darzustellen und auszuwerten sowie Berechnungen, Modellierungen und Simulationen durchzuführen.",
+      "lessons": [
+        "daten-modelle-simulation"
+      ],
+      "status": "supported",
+      "evidence": "Messreihen und Fehlerquellen. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "wählen geeignete Real- oder Denkmodelle (z. B. Atommodelle, Periodensystem der Elemente) aus und nutzen sie, um chemische Fragestellungen zu bearbeiten.",
+      "lessons": [
+        "daten-modelle-simulation"
+      ],
+      "status": "supported",
+      "evidence": "Messreihen und Fehlerquellen. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "bereiten erhobene oder recherchierte Daten auf, finden in diesen Trends, Strukturen sowie Beziehungen und interpretieren diese, um damit Hypothesen zu stützen bzw. zu falsifizieren und stellen dabei auch fachübergreifende Bezüge her.",
+      "lessons": [
+        "daten-modelle-simulation"
+      ],
+      "status": "supported",
+      "evidence": "Messreihen und Fehlerquellen. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "diskutieren Möglichkeiten und Grenzen von Modellen.",
+      "lessons": [
+        "daten-modelle-simulation"
+      ],
+      "status": "supported",
+      "evidence": "Messreihen und Fehlerquellen. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "reflektieren die eigenen Ergebnisse und den eigenen Prozess der Erkenntnisgewinnung.",
+      "lessons": [
+        "erkenntnisweg-hypothesen"
+      ],
+      "status": "supported",
+      "evidence": "Planung mit Kontrollansatz. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "reflektieren Möglichkeiten und Grenzen des Erkenntnisgewinnungsprozesses sowie die Gültigkeit der gewonnenen Erkenntnisse (Reproduzierbarkeit, Falsifizierbarkeit, Intersubjektivität, logische Konsistenz, Vorläufigkeit).",
+      "lessons": [
+        "erkenntnisweg-hypothesen"
+      ],
+      "status": "supported",
+      "evidence": "Planung mit Kontrollansatz. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "recherchieren zu chemischen Sachverhalten in analogen und digitalen Medien und wählen Quellen zielgerichtet aus.",
+      "lessons": [
+        "fachsprache-quellen"
+      ],
+      "status": "supported",
+      "evidence": "Quellenkritik und adressatengerechte Fachsprache. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "wählen relevante und aussagekräftige Informationen und Daten zu chemischen Sachverhalten und anwendungsbezogenen Fragestellungen aus und erschließen Informationen aus Quellen mit verschiedenen, auch komplexen Darstellungsformen.",
+      "lessons": [
+        "fachsprache-quellen"
+      ],
+      "status": "supported",
+      "evidence": "Quellenkritik und adressatengerechte Fachsprache. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "vergleichen verschiedene Quellen oder Darstellungsformen im Hinblick auf deren Aussagen sowie ihre Vertrauenswürdigkeit, um deren Validität zu beurteilen.",
+      "lessons": [
+        "fachsprache-quellen"
+      ],
+      "status": "supported",
+      "evidence": "Quellenkritik und adressatengerechte Fachsprache. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "bereiten chemische Sachverhalte und Informationen sach-, adressaten- und situationsgerecht auf, indem sie eine geeignete Auswahl treffen, diese in geeignete Darstellungsformen überführen und die Verwendung der jeweiligen Darstellungsform reflektieren. Dabei unterscheiden sie zwischen Alltags- und Fachsprache und verwenden Fachbegriffe und Fachsprache korrekt.",
+      "lessons": [
+        "fachsprache-quellen"
+      ],
+      "status": "supported",
+      "evidence": "Quellenkritik und adressatengerechte Fachsprache. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "strukturieren und interpretieren ausgewählte Informationen und leiten Schlussfolgerungen ab.",
+      "lessons": [
+        "daten-modelle-simulation"
+      ],
+      "status": "supported",
+      "evidence": "Messreihen und Fehlerquellen. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "erklären chemische Sachverhalte und argumentieren fachlich schlüssig.",
+      "lessons": [
+        "fachsprache-quellen"
+      ],
+      "status": "supported",
+      "evidence": "Quellenkritik und adressatengerechte Fachsprache. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "nutzen geeignete analoge und digitale Medien, um chemische Sachverhalte sowie Lern- und Arbeitsergebnisse sach-, adressaten- und situationsgerecht zu präsentieren.",
+      "lessons": [
+        "fachsprache-quellen"
+      ],
+      "status": "supported",
+      "evidence": "Quellenkritik und adressatengerechte Fachsprache. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "prüfen die Urheberschaft, belegen verwendete Quellen und kennzeichnen Zitate.",
+      "lessons": [
+        "fachsprache-quellen"
+      ],
+      "status": "supported",
+      "evidence": "Quellenkritik und adressatengerechte Fachsprache. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "tauschen sich mit anderen konstruktiv über chemische Sachverhalte aus, vertreten, reflektieren und korrigieren gegebenenfalls den eigenen Standpunkt.",
+      "lessons": [
+        "fachsprache-quellen"
+      ],
+      "status": "supported",
+      "evidence": "Quellenkritik und adressatengerechte Fachsprache. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "betrachten Aussagen, Modelle und Verfahren aus unterschiedlichen Perspektiven und beurteilen diese sachgerecht auf der Grundlage chemischer Kenntnisse.",
+      "lessons": [
+        "bewerten-nachhaltigkeit"
+      ],
+      "status": "supported",
+      "evidence": "Gewichtung von Entscheidungskriterien. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "analysieren die Inhalte von selbständig beschafften Quellen und Medien hinsichtlich fachlicher Relevanz, Vertrauenswürdigkeit sowie Intention des Autors/der Autorin, um ihre Eignung für den ausgewählten Sachverhalt zu beurteilen.",
+      "lessons": [
+        "fachsprache-quellen"
+      ],
+      "status": "supported",
+      "evidence": "Quellenkritik und adressatengerechte Fachsprache. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "beurteilen Informationen und Daten hinsichtlich ihrer Angemessenheit, Grenzen und Tragweite.",
+      "lessons": [
+        "daten-modelle-simulation"
+      ],
+      "status": "supported",
+      "evidence": "Messreihen und Fehlerquellen. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "entwickeln anhand relevanter Bewertungskriterien Handlungsoptionen in gesellschaftlich- oder alltagsrelevanten Entscheidungssituationen mit fachlichem Bezug und wägen sie gegeneinander ab.",
+      "lessons": [
+        "bewerten-nachhaltigkeit"
+      ],
+      "status": "supported",
+      "evidence": "Gewichtung von Entscheidungskriterien. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "beurteilen Chancen und Risiken sowie die Bedeutung ausgewählter Technologien, Produkte und Verhaltensweisen, um mit Hilfe fachlicher Kriterien begründete Handlungsoptionen in Alltagssituationen und Berufsfeldern abzuleiten.",
+      "lessons": [
+        "bewerten-nachhaltigkeit"
+      ],
+      "status": "supported",
+      "evidence": "Gewichtung von Entscheidungskriterien. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "beurteilen Möglichkeiten und Grenzen chemischer Sichtweisen.",
+      "lessons": [
+        "bewerten-nachhaltigkeit"
+      ],
+      "status": "supported",
+      "evidence": "Gewichtung von Entscheidungskriterien. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "bewerten die gesellschaftliche Relevanz und ökologische Bedeutung der angewandten Chemie.",
+      "lessons": [
+        "bewerten-nachhaltigkeit"
+      ],
+      "status": "supported",
+      "evidence": "Gewichtung von Entscheidungskriterien. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "beurteilen grundlegende Aspekte zu Gefahren und Sicherheit in Labor und Alltag und leiten daraus begründet Handlungsoptionen ab.",
+      "lessons": [
+        "bewerten-nachhaltigkeit"
+      ],
+      "status": "supported",
+      "evidence": "Gewichtung von Entscheidungskriterien. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "beurteilen Auswirkungen chemischer Produkte, Methoden, Verfahren und Erkenntnisse in historischen und aktuellen gesellschaftlichen Zusammenhängen, um diese im Sinne einer nachhaltigen Entwicklung aus ökologischer, ökonomischer und sozialer Perspektive zu bewerten. Dabei reflektieren sie auch Auswirkungen des eigenen Handelns.",
+      "lessons": [
+        "bewerten-nachhaltigkeit"
+      ],
+      "status": "supported",
+      "evidence": "Gewichtung von Entscheidungskriterien. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "reflektieren Kriterien und Strategien für Entscheidungen aus chemischer Perspektive.",
+      "lessons": [
+        "bewerten-nachhaltigkeit"
+      ],
+      "status": "supported",
+      "evidence": "Gewichtung von Entscheidungskriterien. Im Unterricht ergänzen: eigene Untersuchung, Quellenbelege, Diskussion und Präsentation."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "competence": "unterscheiden zwischen der Emission und der Absorption verschiedener Wellenlängen des Lichts, um die Ursachen von Farbigkeit zu beschreiben.",
+      "lessons": [
+        "licht",
+        "spektrum"
+      ],
+      "status": "implemented",
+      "evidence": "Lichtquellen addieren Spektren. Filter entfernen Anteile. ΔE = h · c / λ. Je länger die Welle, desto kleiner die Energielücke."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "competence": "erklären die Absorption von Licht bestimmter Wellenlängen als Anregung von delokalisierten Elektronen und begründen die Farbigkeit von Stoffen mithilfe des Energiestufenschemas.",
+      "lessons": [
+        "spektrum"
+      ],
+      "status": "implemented",
+      "evidence": "ΔE = h · c / λ. Je länger die Welle, desto kleiner die Energielücke."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "competence": "erklären die Farbigkeit von Stoffen anhand des Zusammenhangs zwischen den Wellenlängen des absorbierten und des reflektierten Lichts.",
+      "lessons": [
+        "licht",
+        "spektrum"
+      ],
+      "status": "implemented",
+      "evidence": "Lichtquellen addieren Spektren. Filter entfernen Anteile. ΔE = h · c / λ. Je länger die Welle, desto kleiner die Energielücke."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "competence": "wenden das Donator-Akzeptor-Konzept auf Farbstoff-Moleküle an, um den Einfluss funktioneller Gruppen auf die Farbigkeit der zugehörigen Stoffe zu erklären.",
+      "lessons": [
+        "chromophor"
+      ],
+      "status": "implemented",
+      "evidence": "Entscheidend ist der durchgehende Überlappungsbereich."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "competence": "werten Absorptionsspektren von Farbstoffen aus, um die Absorptionseigenschaften von Farbstoff-Molekülen zu beschreiben.",
+      "lessons": [
+        "spektrum",
+        "chromophor"
+      ],
+      "status": "implemented",
+      "evidence": "ΔE = h · c / λ. Je länger die Welle, desto kleiner die Energielücke. Entscheidend ist der durchgehende Überlappungsbereich."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "competence": "stellen die Synthese von Azofarbstoffen und Triphenylmethanfarbstoffen auf der Teilchenebene mechanistisch dar.",
+      "lessons": [
+        "farbstoffsynthese"
+      ],
+      "status": "supported",
+      "evidence": "Die Azobrücke enthält zwei N-Atome. Im Triphenylmethangerüst verbindet ein C drei Ringe. Im Unterricht ergänzen: vollständige Herleitung und Übertragung auf weitere Stoffbeispiele."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "competence": "recherchieren und bewerten den Einsatz von ausgewählten Farbstoffen im Alltag und vergleichen und bewerten Auswirkungen der Verwendung von ausgewählten Farbstoffen im Hinblick auf die menschliche Gesundheit.",
+      "lessons": [
+        "farbwahl"
+      ],
+      "status": "supported",
+      "evidence": "Beurteile ein Risiko immer für die konkrete Verwendung. Im Unterricht ergänzen: eigenständige Recherche und begründetes Urteil."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "competence": "beschreiben ausgewählte Bindungs- und Wechselwirkungstypen zwischen Farbstoff-Molekülen und Faser-Molekülen und beurteilen die Eignung von Farbstoffen als Textilfarbstoff.",
+      "lessons": [
+        "faerben"
+      ],
+      "status": "implemented",
+      "evidence": "Prüfe Ladungen, reaktive Gruppen und die Löslichkeit in der Faser."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "competence": "erklären das Prinzip der Küpenfärbung und führen eine Küpenfärbung durch und vergleichen diese ggfs. mit einer weiteren Färbemethode.",
+      "lessons": [
+        "faerben"
+      ],
+      "status": "supported",
+      "evidence": "Prüfe Ladungen, reaktive Gruppen und die Löslichkeit in der Faser. Im Unterricht ergänzen: praktische Durchführung, Protokoll und eigene Auswertung."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "competence": "beurteilen die wirtschaftliche Bedeutung der Farbstoffe für die Entwicklung der chemischen Industrie.",
+      "lessons": [
+        "farbwahl"
+      ],
+      "status": "supported",
+      "evidence": "Beurteile ein Risiko immer für die konkrete Verwendung. Im Unterricht ergänzen: eigenständige Recherche und begründetes Urteil."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "competence": "beschreiben die Auswirkung von Veränderungen eines delokalisierten Elektronensystems durch eine Säure-Base- oder Redoxreaktion, um die Funktionsweise von Indikatoren zu erklären.",
+      "lessons": [
+        "indikatoren"
+      ],
+      "status": "implemented",
+      "evidence": "Identifiziere zuerst das übertragene Teilchen."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "competence": "wenden das Donator-Akzeptor-Konzept sowie das Gleichgewichtskonzept auf Protolysereaktionen an, um mithilfe des Massenwirkungsgesetzes die Stärke von Säuren und Basen zu vergleichen.",
+      "lessons": [
+        "protolyse"
+      ],
+      "status": "implemented",
+      "evidence": "Konjugierte Partner unterscheiden sich um ein Proton. Bei 25 °C gilt für das Paar pKₛ + pKᵦ ≈ 14."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "competence": "beschreiben den amphoteren Charakter des Wasser-Moleküls mithilfe der Autoprotolysereaktion, um das Ionenprodukt des Wassers zu erklären.",
+      "lessons": [
+        "protolyse"
+      ],
+      "status": "implemented",
+      "evidence": "Konjugierte Partner unterscheiden sich um ein Proton. Bei 25 °C gilt für das Paar pKₛ + pKᵦ ≈ 14."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "competence": "vergleichen die Zusammenhänge zwischen Säurestärke/Basenstärke und Oxonium-Ionen-/Hydroxid-Ionenkonzentration einer wässrigen Lösung bei starken und schwachen einprotonigen Säuren/Basen und führen pH-Wert-Berechnungen mithilfe von selbst abgeleiteten Näherungsformeln durch.",
+      "lessons": [
+        "ph"
+      ],
+      "status": "supported",
+      "evidence": "Schwach und wenig umgesetzt ergibt pH ≈ (pKₛ − lg c₀) / 2. Bei merklichem Umsatz löst du die quadratische Gleichung. Im Unterricht ergänzen: praktische Durchführung, Protokoll und eigene Auswertung."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "competence": "recherchieren und erklären die unterschiedliche Säure- und Basenstärke ausgewählter einfacher organischer Verbindungen mithilfe induktiver und mesomerer Effekte und wenden dabei das Struktur-Eigenschafts-Konzept an.",
+      "lessons": [
+        "struktur",
+        "stufen"
+      ],
+      "status": "supported",
+      "evidence": "Ein kleinerer pKₛ bedeutet eine stärkere Säure. Prüfe, wo nach Protonenabgabe die Ladung sitzt. Wähle unter verträglichen Paaren den pKₛ nahe am Ziel-pH und prüfe die Kapazität. Im Unterricht ergänzen: eigenständige Recherche und begründetes Urteil."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "competence": "planen Säure-Base-Titrationen, führen diese durch und dokumentieren sie, um die Konzentration von unbekannten Lösungen starker Säuren und Basen zu ermitteln.",
+      "lessons": [
+        "titration"
+      ],
+      "status": "supported",
+      "evidence": "Bei 1 ∶ 1 gilt c₁ · V₁ = c₂ · V₂ am Äquivalenzpunkt. Für den pH bei Überschuss zählt das Gesamtvolumen. Im Unterricht ergänzen: praktische Durchführung, Protokoll und eigene Auswertung."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "competence": "interpretieren Titrationskurven und führen Berechnungen zu charakteristischen Punkten einer Titrationskurve durch, um Informationen zum untersuchten Stoff und zu geeigneten Indikatoren abzuleiten.",
+      "lessons": [
+        "titration",
+        "halbtitration",
+        "stufen"
+      ],
+      "status": "supported",
+      "evidence": "Bei 1 ∶ 1 gilt c₁ · V₁ = c₂ · V₂ am Äquivalenzpunkt. Für den pH bei Überschuss zählt das Gesamtvolumen. Halbiere das Äquivalenzvolumen, nicht den pH-Wert. Wähle unter verträglichen Paaren den pKₛ nahe am Ziel-pH und prüfe die Kapazität. Im Unterricht ergänzen: praktische Durchführung, Protokoll und eigene Auswertung."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "competence": "erläutern das Prinzip der Halbtitration und bestimmen den pK S /pK B -Wert einer unbekannten Säure/Base durch Halbtitration.",
+      "lessons": [
+        "halbtitration"
+      ],
+      "status": "implemented",
+      "evidence": "Halbiere das Äquivalenzvolumen, nicht den pH-Wert."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "competence": "erklären die Wirkung von Säure-Base-Puffern und wählen geeignete Puffersysteme zur Einstellung von pH-Werten wässriger Lösungen aus, um deren Einsatzmöglichkeit in Medizin, Umwelt und Technik zu bewerten. Dazu recherchieren sie zielgerichtet in analogen und digitalen Medien und beurteilen die fachliche Richtigkeit und Vertrauenswürdigkeit verwendeter Quellen und Medien.",
+      "lessons": [
+        "puffer",
+        "stufen"
+      ],
+      "status": "supported",
+      "evidence": "pH ≈ pKₛ + lg(c(A⁻)/c(HA)). Das Verhältnis bestimmt den pH, die verfügbaren Mengen begrenzen die Kapazität. Wähle unter verträglichen Paaren den pKₛ nahe am Ziel-pH und prüfe die Kapazität. Im Unterricht ergänzen: eigenständige Recherche und begründetes Urteil."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "competence": "erklären das amphotere Verhalten von Aminocarbonsäure-Molekülen bei Zugabe von sauren und basischen Lösungen zu einer wässrigen Aminocarbonsäure-Lösung, indem sie das Donator-Akzeptor-Konzept anwenden.",
+      "lessons": [
+        "aminosaeuren",
+        "elektrophorese"
+      ],
+      "status": "implemented",
+      "evidence": "Betrachte den Rest getrennt vom gemeinsamen Grundgerüst. Unter dem pI ist die mittlere Ladung positiv, darüber negativ."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "competence": "wenden systematische Nomenklatur-Regeln an, um einfache 2-Aminocarbonsäuren zu benennen.",
+      "lessons": [
+        "aminosaeuren"
+      ],
+      "status": "supported",
+      "evidence": "Betrachte den Rest getrennt vom gemeinsamen Grundgerüst. Im Unterricht ergänzen: vollständige Herleitung und Übertragung auf weitere Stoffbeispiele."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "competence": "teilen die Aminocarbonsäuren anhand der Funktionalität der Reste ihrer Moleküle in verschiedene Gruppen ein und erklären die experimentell beobachtbaren Eigenschaften von Aminocarbonsäuren als Folge der unterschiedlichen Reste.",
+      "lessons": [
+        "aminosaeuren"
+      ],
+      "status": "supported",
+      "evidence": "Betrachte den Rest getrennt vom gemeinsamen Grundgerüst. Im Unterricht ergänzen: vollständige Herleitung und Übertragung auf weitere Stoffbeispiele."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "competence": "erkennen in Molekülen asymmetrisch substituierte Kohlenstoff-Atome, um chirale von achiralen Molekülen zu unterscheiden und Enantiomere zu bestimmen.",
+      "lessons": [
+        "fischer"
+      ],
+      "status": "implemented",
+      "evidence": "L und D bezeichnen hier die Konfiguration, nicht den Drehsinn von Licht."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "competence": "stellen aus den systematischen Benennungen Fischer-Projektionsformeln der Aminocarbonsäure-Moleküle auf.",
+      "lessons": [
+        "fischer"
+      ],
+      "status": "supported",
+      "evidence": "L und D bezeichnen hier die Konfiguration, nicht den Drehsinn von Licht. Im Unterricht ergänzen: vollständige Herleitung und Übertragung auf weitere Stoffbeispiele."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "competence": "planen die Durchführung einer elektrophoretischen Trennung von Aminocarbonsäuren und werten die Versuchsergebnisse von Elektrophoresen aus.",
+      "lessons": [
+        "elektrophorese"
+      ],
+      "status": "supported",
+      "evidence": "Unter dem pI ist die mittlere Ladung positiv, darüber negativ. Im Unterricht ergänzen: vollständige Herleitung und Übertragung auf weitere Stoffbeispiele."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "competence": "führen Nachweisreaktionen für Aminocarbonsäuren und Peptide durch, um sie z. B. in Lebensmitteln nachzuweisen.",
+      "lessons": [
+        "nachweise"
+      ],
+      "status": "supported",
+      "evidence": "Erst Reagenz und Kontrollprobe machen eine Farbe aussagekräftig. Im Unterricht ergänzen: praktische Durchführung, Protokoll und eigene Auswertung."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "competence": "beschreiben die Peptidbindung als Verknüpfungsprinzip innerhalb der Primärstruktur eines Polypeptids und erklären den räumlichen Bau sowie die Stabilität dieser Bindung, indem sie das Konzept der Mesomerie anwenden.",
+      "lessons": [
+        "peptid"
+      ],
+      "status": "supported",
+      "evidence": "Unterscheide lokale Rückgratmuster, die Gesamtfaltung einer Kette und den Verband mehrerer Ketten. Im Unterricht ergänzen: vollständige Herleitung und Übertragung auf weitere Stoffbeispiele."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "competence": "charakterisieren die verschiedenen Formen der Sekundärstruktur als Folge der zwischenmolekularen Wechselwirkung zwischen den Peptidgruppen und unterscheiden davon die Tertiärstruktur als Folge der Wechselwirkungen zwischen den Seitenketten sowie die Quartärstruktur als Zusammenschluss mehrerer Protein-Moleküle zu einer funktionalen Einheit, um daraus resultierende Eigenschaften auf der Stoffebene zu erklären.",
+      "lessons": [
+        "peptid"
+      ],
+      "status": "supported",
+      "evidence": "Unterscheide lokale Rückgratmuster, die Gesamtfaltung einer Kette und den Verband mehrerer Ketten. Im Unterricht ergänzen: vollständige Herleitung und Übertragung auf weitere Stoffbeispiele."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "competence": "erklären die Löslichkeit sowie die Denaturierung von Proteinen unter verschiedenen Reaktionsbedingungen und leiten daraus Folgen für die Wirksamkeit von Enzymen (im Stoffwechsel, bei Waschmitteln, ggf. weitere Beispiele) ab.",
+      "lessons": [
+        "enzyme",
+        "proteinwahl"
+      ],
+      "status": "supported",
+      "evidence": "Prüfe, wie viele Zentren intakt und wie viele besetzt sind. Lege die Bezugsgröße fest und begründe, wie du Umwelt, Preis und Tierwohl gewichtest. Im Unterricht ergänzen: vollständige Herleitung und Übertragung auf weitere Stoffbeispiele."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "competence": "stellen die Enzymwirkung modellhaft dar, um ihre Funktionsweise als Biokatalysator zu beschreiben.",
+      "lessons": [
+        "enzyme"
+      ],
+      "status": "implemented",
+      "evidence": "Prüfe, wie viele Zentren intakt und wie viele besetzt sind."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "competence": "beschreiben den Einfluss von Außenfaktoren auf die Geschwindigkeit von Enzymreaktionen.",
+      "lessons": [
+        "enzyme"
+      ],
+      "status": "supported",
+      "evidence": "Prüfe, wie viele Zentren intakt und wie viele besetzt sind. Im Unterricht ergänzen: vollständige Herleitung und Übertragung auf weitere Stoffbeispiele."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "competence": "recherchieren und bewerten die Verwendung von tierischen und pflanzlichen Proteinquellen unter ökologischen, ökonomischen und ethischen Gesichtspunkten im Kontext der Nachhaltigkeit. Dabei beurteilen sie die Informationen u. a. bezüglich ihrer fachlichen Richtigkeit, Vertrauenswürdigkeit und der Intention der Autorin bzw. des Autors.",
+      "lessons": [
+        "proteinwahl"
+      ],
+      "status": "supported",
+      "evidence": "Lege die Bezugsgröße fest und begründe, wie du Umwelt, Preis und Tierwohl gewichtest. Im Unterricht ergänzen: eigenständige Recherche und begründetes Urteil."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "competence": "beschreiben die Bedeutung von Proteinen für die Biotechnologie.",
+      "lessons": [
+        "proteinwahl"
+      ],
+      "status": "supported",
+      "evidence": "Lege die Bezugsgröße fest und begründe, wie du Umwelt, Preis und Tierwohl gewichtest. Im Unterricht ergänzen: vollständige Herleitung und Übertragung auf weitere Stoffbeispiele."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "competence": "vergleichen die Möglichkeiten der Verwertung von Kunststoffabfall, um diese hinsichtlich ihrer ökologischen und wirtschaftlichen Bedeutung zu bewerten. Dabei prüfen und belegen Sie die Urheberschaft der verwendeten Quellen und beurteilen diese bezüglich ihrer fachlichen Richtigkeit und Vertrauenswürdigkeit.",
+      "lessons": [
+        "kreislauf"
+      ],
+      "status": "supported",
+      "evidence": "Verfolge die Materie über den gesamten Lebensweg und prüfe Herstellerangaben anhand unabhängiger Bilanzen. Im Unterricht ergänzen: eigenständige Recherche und begründetes Urteil."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "competence": "vergleichen ausgewählte Rohstoffe der Kunststoffproduktion, um sie hinsichtlich der Nachhaltigkeit, des Umweltschutzes sowie ihrer Entsorgung zu bewerten.",
+      "lessons": [
+        "kreislauf"
+      ],
+      "status": "supported",
+      "evidence": "Verfolge die Materie über den gesamten Lebensweg und prüfe Herstellerangaben anhand unabhängiger Bilanzen. Im Unterricht ergänzen: eigenständige Recherche und begründetes Urteil."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "competence": "unterscheiden Kunststoffe hinsichtlich ihres thermischen Verhaltens und erklären dieses aufgrund des räumlichen Baus der Makromoleküle sowie deren zwischenmolekularer Wechselwirkungen.",
+      "lessons": [
+        "netze"
+      ],
+      "status": "implemented",
+      "evidence": "Die Dichte dauerhafter Querverbindungen begrenzt die Beweglichkeit."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "competence": "teilen Kunststoffe anhand ihrer Eigenschaften in Thermoplaste, Elastomere und Duroplaste ein und beurteilen aufgrund dieser Einteilung die Eignung ausgewählter Kunststoffe für verschiedene Einsatzgebiete.",
+      "lessons": [
+        "netze"
+      ],
+      "status": "implemented",
+      "evidence": "Die Dichte dauerhafter Querverbindungen begrenzt die Beweglichkeit."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "competence": "formulieren den Reaktionsmechanismus für die radikalische Polymerisation und wenden diesen auf die Synthese verschiedener Polymere an.",
+      "lessons": [
+        "radikale"
+      ],
+      "status": "supported",
+      "evidence": "Verfolge das ungepaarte Elektron. Beim Wachstum bleibt ein aktives Kettenende erhalten. Im Unterricht ergänzen: vollständige Herleitung und Übertragung auf weitere Stoffbeispiele."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "competence": "wenden das Konzept der Nukleophil-Elektrophil-Reaktion auf die Polykondensation und die Polyaddition an, um den Aufbau entsprechender Polymere abzuleiten und die Reaktionsgleichungen aufzustellen.",
+      "lessons": [
+        "kondensation",
+        "polyaddition"
+      ],
+      "status": "supported",
+      "evidence": "Trenne die Bindung am Carbonyl-C gedanklich und ergänze OH und H für die Monomere. Unterscheide den stufenweisen Anbau ohne Abspaltung von der Polykondensation und dem radikalischen Kettenwachstum. Im Unterricht ergänzen: vollständige Herleitung und Übertragung auf weitere Stoffbeispiele."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "competence": "erläutern, dass durch die Verknüpfung unterschiedlicher Monomer-Moleküle zu Makro-Molekülen eine große Vielfalt an im Alltag und in der Technik verwendeten Produkten mit unterschiedlichsten speziellen Verwendungseigenschaften möglich ist.",
+      "lessons": [
+        "radikale",
+        "netze"
+      ],
+      "status": "supported",
+      "evidence": "Verfolge das ungepaarte Elektron. Beim Wachstum bleibt ein aktives Kettenende erhalten. Die Dichte dauerhafter Querverbindungen begrenzt die Beweglichkeit. Im Unterricht ergänzen: vollständige Herleitung und Übertragung auf weitere Stoffbeispiele."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "competence": "beurteilen die Bedeutung von Makro-Molekülen sowie der Kunststoffproduktion für die Gesellschaft.",
+      "lessons": [
+        "kreislauf"
+      ],
+      "status": "supported",
+      "evidence": "Verfolge die Materie über den gesamten Lebensweg und prüfe Herstellerangaben anhand unabhängiger Bilanzen. Im Unterricht ergänzen: eigenständige Recherche und begründetes Urteil."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "competence": "beschreiben die Herstellung von Silikonen und den Bau von Silikon-Molekülen, um die Eigenschaften der Silikone mit denen der Kunststoffe zu vergleichen und ihre Bedeutung für die Nanotechnologie zu beschreiben.",
+      "lessons": [
+        "spezial"
+      ],
+      "status": "supported",
+      "evidence": "Oberflächengruppen steuern Benetzung, bewegliche Ladungen den Stromtransport. Im Unterricht ergänzen: vollständige Herleitung und Übertragung auf weitere Stoffbeispiele."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "competence": "begründen die elektrische Leitfähigkeit von Kunststoffen über das ausgedehnte konjugierte Elektronensystem der Polymer-Moleküle.",
+      "lessons": [
+        "spezial"
+      ],
+      "status": "implemented",
+      "evidence": "Oberflächengruppen steuern Benetzung, bewegliche Ladungen den Stromtransport."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "competence": "beschreiben die Einsatzmöglichkeiten elektrisch leitfähiger Kunststoffe und beurteilen Vorteile und Nachteile gegenüber metallischen Leitern.",
+      "lessons": [
+        "oled",
+        "spezial"
+      ],
+      "status": "supported",
+      "evidence": "Transport bringt Ladungen zusammen. Die Energie des strahlenden Übergangs bestimmt die Lichtfarbe. Oberflächengruppen steuern Benetzung, bewegliche Ladungen den Stromtransport. Im Unterricht ergänzen: eigenständige Recherche und begründetes Urteil."
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "competence": "beschreiben das Grundprinzip der Photosynthese als lichtabhängige Spaltung der Wasser-Moleküle und anschließende Reduktion von Kohlenstoffdioxid-Molekülen.",
+      "lessons": [
+        "photosynthese"
+      ],
+      "status": "implemented",
+      "evidence": "Bilanziere Elektronen getrennt. Wasserspaltung speichert Energie und benötigt eine Energiezufuhr."
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "competence": "vergleichen die elektrochemische und photokatalytische Spaltung der Wasser-Moleküle, sowie die Möglichkeiten zur physikalischen und chemischen Wasserstoffspeicherung in technischen Verfahren und beurteilen diese im Hinblick auf die Realisierung einer „künstlichen Photosynthese“. Dabei bewerten sie den Bedarf an Grundstoffen und Katalysatoren und das Potenzial zur Energiespeicherung aus ökonomischer und ökologischer Sicht.",
+      "lessons": [
+        "photosynthese",
+        "speicher"
+      ],
+      "status": "supported",
+      "evidence": "Bilanziere Elektronen getrennt. Wasserspaltung speichert Energie und benötigt eine Energiezufuhr. Vergleiche pro abgegebener Energiemenge über alle Stufen. Ein Speicher ist keine Energiequelle. Im Unterricht ergänzen: eigenständige Recherche und begründetes Urteil."
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "competence": "wenden das Donator-Akzeptor-Prinzip und das Energie-Konzept an, um aktuelle Technologien zur Energiebereitstellung und -speicherung zu erklären.",
+      "lessons": [
+        "energie"
+      ],
+      "status": "implemented",
+      "evidence": "Unterscheide direkte Lichtumwandlung, kontinuierliche Brennstoffzufuhr und wiederaufladbare Elektrolyte."
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "competence": "beschreiben die Reihenfolge der Ionenentladung bei Elektrolysen und begründen Abweichungen davon mithilfe der Überspannung.",
+      "lessons": [
+        "elektrolyse"
+      ],
+      "status": "supported",
+      "evidence": "Die bevorzugte Entladung hängt von Thermodynamik und Reaktionsgeschwindigkeit ab. Im Unterricht ergänzen: vollständige Herleitung und Übertragung auf weitere Stoffbeispiele."
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "competence": "wenden die Faraday-Gesetze an, um Elektrolysen quantitativ zu beschreiben.",
+      "lessons": [
+        "faraday"
+      ],
+      "status": "implemented",
+      "evidence": "m = M · I · t / (z · F) bei voller Stromausbeute, mit t in Sekunden."
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "competence": "reflektieren die Verwendung von Kunststoffen und Metallen unter Einbezug diverser analoger und digitaler Quellen und bewerten die Verwendung von Kunststoffen und Metallen im Hinblick auf eine nachhaltige Entwicklung.",
+      "lessons": [
+        "energie",
+        "kreislauf"
+      ],
+      "status": "supported",
+      "evidence": "Unterscheide direkte Lichtumwandlung, kontinuierliche Brennstoffzufuhr und wiederaufladbare Elektrolyte. Verfolge die Materie über den gesamten Lebensweg und prüfe Herstellerangaben anhand unabhängiger Bilanzen. Im Unterricht ergänzen: eigenständige Recherche und begründetes Urteil."
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "competence": "erläutern die Vorgänge bei der Sauerstoff- und Säurekorrosion auf der Teilchenebene mithilfe des Donator-Akzeptor-Konzepts.",
+      "lessons": [
+        "korrosion"
+      ],
+      "status": "implemented",
+      "evidence": "Trenne Metallauflösung und Elektronenaufnahme räumlich und gleiche die Elektronenzahlen aus."
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "competence": "erläutern die Vorgänge bei der Kontaktkorrosion.",
+      "lessons": [
+        "schutz"
+      ],
+      "status": "implemented",
+      "evidence": "Passiver Schutz trennt vom Medium. Aktiver Schutz hält das Bauteil kathodisch."
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "competence": "erklären Abweichungen vom zu erwartenden Korrosionsverhalten und beurteilen damit unterschiedliche Verwendungsmöglichkeiten der Metalle.",
+      "lessons": [
+        "schutz"
+      ],
+      "status": "implemented",
+      "evidence": "Passiver Schutz trennt vom Medium. Aktiver Schutz hält das Bauteil kathodisch."
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "competence": "erläutern Maßnahmen zum passiven und aktiven Korrosionsschutz und bewerten die Bedeutung des Korrosionsschutzes aus ökologischer und ökonomischer Sicht.",
+      "lessons": [
+        "schutz"
+      ],
+      "status": "supported",
+      "evidence": "Passiver Schutz trennt vom Medium. Aktiver Schutz hält das Bauteil kathodisch. Im Unterricht ergänzen: eigenständige Recherche und begründetes Urteil."
+    }
+  ],
+  "optional_lessons": []
+}

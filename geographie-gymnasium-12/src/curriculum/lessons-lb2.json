@@ -1,0 +1,592 @@
+[
+  {
+    "id": "strahlung",
+    "lb": 2,
+    "title": "Atmosphäre, Strahlung und Treibhauseffekt",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Die Troposphäre ist die unterste Atmosphärenschicht. Dort findet der größte Teil des Wetters statt. Darüber liegt die Stratosphäre mit der Ozonschicht. Trockene Luft besteht vor allem aus Stickstoff und Sauerstoff. Wasserdampf und Treibhausgase beeinflussen die Strahlungsbilanz trotz ihrer geringeren Anteile.",
+      "Ein Teil der kurzwelligen Sonnenstrahlung wird von Wolken, Atmosphäre und Oberfläche reflektiert. Absorbierte Energie erwärmt die Erde. Die Oberfläche gibt langwellige Wärmestrahlung ab. Treibhausgase absorbieren in bestimmten Wellenlängenbereichen und strahlen in alle Richtungen ab. Mehr Treibhausgase verändern zunächst die Abstrahlung ins All, bis sich bei höherer Temperatur ein neues Gleichgewicht einstellen kann."
+    ],
+    "workedExample": "Beim Übergang von Schnee zu dunklem Boden sinkt die Albedo. Unter gleicher Einstrahlung wird mehr Sonnenenergie aufgenommen. Das ist eine Veränderung der kurzwelligen Bilanz. Die Wirkung von zusätzlichem CO₂ greift hingegen vor allem an der langwelligen Strahlung an.",
+    "takeaway": "Albedo bestimmt mit, wie viel Sonnenstrahlung reflektiert wird. Treibhausgase beeinflussen die Abgabe langwelliger Strahlung.",
+    "sourceIds": [
+      "ipcc",
+      "dwd"
+    ],
+    "quiz": {
+      "question": "Welche Strahlung absorbieren Treibhausgase für den Treibhauseffekt vor allem?",
+      "answer": "Langwellige Wärmestrahlung.",
+      "wrong": [
+        "Sichtbares Sonnenlicht in allen Farben.",
+        "Ausschließlich harte UV-Strahlung."
+      ],
+      "explanation": "Treibhausgase sind in bestimmten Infrarotbereichen absorbierend."
+    },
+    "transferCheck": {
+      "question": "Zwei Flächen erhalten gleich viel Sonnenstrahlung. Welche nimmt bei sonst gleichen Bedingungen mehr auf?",
+      "answer": "Die dunkle Fläche mit geringer Albedo.",
+      "wrong": [
+        "Die Schneefläche mit höherer Albedo.",
+        "Beide nehmen die gesamte Strahlung auf."
+      ],
+      "explanation": "Eine geringere Albedo bedeutet geringere Reflexion."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Material ordnen",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu und prüfe deine Zuordnung.",
+      "categories": [
+        "Reflexion",
+        "Absorption",
+        "Emission"
+      ],
+      "entries": [
+        {
+          "text": "Eis wirft einen großen Teil der Sonnenstrahlung zurück.",
+          "target": 0,
+          "feedback": "Diese Energie erwärmt das Eis nicht."
+        },
+        {
+          "text": "Dunkler Boden nimmt einen Teil des Sonnenlichts auf.",
+          "target": 1,
+          "feedback": "Aufgenommene Strahlung führt Energie zu."
+        },
+        {
+          "text": "Warmer Boden gibt Infrarotstrahlung ab.",
+          "target": 2,
+          "feedback": "Der Körper strahlt mit eigener Temperatur."
+        }
+      ],
+      "conclusion": "Albedo bestimmt mit, wie viel Sonnenstrahlung reflektiert wird. Treibhausgase beeinflussen die Abgabe langwelliger Strahlung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre mit zwei Strahlungsarten, warum der natürliche Treibhauseffekt die Oberfläche wärmer hält.",
+        "hints": [
+          "Was kommt von der Sonne?",
+          "Was fangen Treibhausgase teilweise ab?"
+        ],
+        "model": "Kurzwellige Sonnenstrahlung erwärmt den Boden. Er sendet langwellige Wärmestrahlung aus. Treibhausgase absorbieren einen Teil und strahlen auch erdwärts ab.",
+        "criteria": [
+          "kurzwellig benannt",
+          "langwellig benannt",
+          "Absorption und Gegenstrahlung erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Vergleiche Schneerückgang und mehr CO₂ anhand der Strahlungsbilanz.",
+        "hints": [
+          "Wo ändert sich die Reflexion?",
+          "Wo ändert sich der Ausfluss ins All?"
+        ],
+        "model": "Weniger Schnee lässt mehr kurzwellige Energie absorbieren. Erhöhtes CO₂ vermindert bei zunächst gleicher Temperatur in bestimmten Bereichen die langwellige Abstrahlung ins All. Beide können die Temperatur erhöhen, greifen jedoch an unterschiedlichen Strahlungsflüssen an.",
+        "criteria": [
+          "Schnee mit Albedo verknüpft",
+          "CO₂ mit langwelliger Abstrahlung verknüpft",
+          "gemeinsame Folge begründet"
+        ]
+      }
+    },
+    "diagram": [
+      "Sonnenstrahlung",
+      "Oberfläche",
+      "Wärmestrahlung"
+    ],
+    "lab": "albedo"
+  },
+  {
+    "id": "zirkulation",
+    "lb": 2,
+    "title": "Globale Winde und indischer Monsun",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Ungleiche Einstrahlung erwärmt niedrige Breiten stärker. In der innertropischen Konvergenzzone (ITCZ) treffen bodennahe Passate aufeinander. Feuchte Luft steigt auf, kühlt ab und bildet Wolken. In den Subtropen sinkt Luft der Hadley-Zelle ab. Die Erdrotation lenkt bewegte Luft auf der Nordhalbkugel nach rechts und auf der Südhalbkugel nach links ab.",
+      "Das Drei-Zellen-Modell unterscheidet Hadley-, Ferrel- und Polarzelle je Hemisphäre. Passate, Westwinde und polare Ostwinde gehören zu den bodennahen Windgürteln. Luft und Ozean transportieren Energie polwärts. Auf Satellitenaufnahmen kann ein Wolkenband die Lage der ITCZ anzeigen, die saisonal wandert."
+    ],
+    "workedExample": "Im Sommer erwärmt sich Südasien stark. Die Konvergenzzone verlagert sich nach Norden. Feuchte Luft vom Indischen Ozean strömt heran und regnet beim Aufsteigen ab, besonders an Luvhängen. Im Winter wehen in vielen Teilen Indiens trockenere Winde vom Kontinent zum Meer.",
+    "takeaway": "Verknüpfe Einstrahlung, Druckverteilung, Windrichtung und Hebung, um den Monsunregen zu erklären.",
+    "sourceIds": [
+      "nasa",
+      "dwd"
+    ],
+    "quiz": {
+      "question": "Warum häufen sich Wolken im Bereich der ITCZ?",
+      "answer": "Feuchte bodennahe Luft strömt zusammen und steigt auf.",
+      "wrong": [
+        "Die Luft sinkt dort aus der Stratosphäre ab.",
+        "Passate verlaufen dort ohne Vertikalbewegung."
+      ],
+      "explanation": "Aufsteigende Luft kühlt ab und Wasserdampf kann kondensieren."
+    },
+    "transferCheck": {
+      "question": "Weshalb fällt bei feuchter Südwestströmung an Indiens Westghats auf der Luvseite viel Niederschlag?",
+      "answer": "Die Gebirgsflanke zwingt feuchte Luft zum Aufsteigen.",
+      "wrong": [
+        "Das Gebirge verstärkt das Absinken auf der Windseite.",
+        "Die Windseite liegt grundsätzlich weiter nördlich als die Leeseite."
+      ],
+      "explanation": "Hebung fördert Abkühlung und Kondensation."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Material ordnen",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu und prüfe deine Zuordnung.",
+      "categories": [
+        "Äquatornähe",
+        "Subtropen",
+        "Monsun"
+      ],
+      "entries": [
+        {
+          "text": "Bodennah konvergierende Passate",
+          "target": 0,
+          "feedback": "Konvergenz und Hebung prägen die ITCZ."
+        },
+        {
+          "text": "Absinken im Bereich subtropischer Hochdruckgebiete",
+          "target": 1,
+          "feedback": "Beim Absinken erwärmt sich die Luft."
+        },
+        {
+          "text": "Saisonale Umkehr des vorherrschenden Winds in Südasien",
+          "target": 2,
+          "feedback": "Die Erwärmungs- und Druckverhältnisse ändern sich mit den Jahreszeiten."
+        }
+      ],
+      "conclusion": "Verknüpfe Einstrahlung, Druckverteilung, Windrichtung und Hebung, um den Monsunregen zu erklären."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre die Wolkenbildung in der ITCZ in drei Schritten.",
+        "hints": [
+          "Beginne bodennah.",
+          "Was passiert beim Aufstieg?"
+        ],
+        "model": "Passate strömen zusammen. Luft steigt auf und kühlt ab. Wasserdampf kondensiert und bildet Wolken.",
+        "criteria": [
+          "Konvergenz",
+          "Hebung und Abkühlung",
+          "Kondensation"
+        ]
+      },
+      "2": {
+        "prompt": "Ein schwacher Sommermonsun bringt einer Reisanbauregion spät Regen. Erkläre eine landwirtschaftliche und eine soziale Folge.",
+        "hints": [
+          "Denke an die Aussaat.",
+          "Wer kann fehlenden Regen abfedern?"
+        ],
+        "model": "Wassermangel kann Aussaat und Ertrag beeinträchtigen. Haushalte ohne Speicher oder sichere Einnahmen sind stärker von Ernteverlust und steigenden Preisen betroffen. Speicher und Sortenwahl können das Risiko begrenzen.",
+        "criteria": [
+          "Agrarfolge erklärt",
+          "soziale Betroffenheit differenziert",
+          "Anpassung eingeordnet"
+        ]
+      }
+    },
+    "diagram": [
+      "Temperaturgefälle",
+      "Druckgefälle",
+      "Wind und Regen"
+    ],
+    "review": "Wiederholung aus Geographie 10: Passate und innertropische Konvergenzzone.",
+    "lab": "monsun"
+  },
+  {
+    "id": "ozean-enso",
+    "lb": 2,
+    "title": "Meeresströmungen und El Niño",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Winde treiben viele Oberflächenströmungen an. Erdrotation und Kontinente lenken sie. Dichteunterschiede hängen von Temperatur und Salzgehalt ab und wirken auf die Tiefenzirkulation. Die Nordatlantikdrift transportiert Wärme Richtung Nordostatlantik und trägt zusammen mit atmosphärischen Westwinden zum milden Klima Westeuropas bei. Kalte Strömungen können Nebel begünstigen und die bodennahe Luft stabilisieren.",
+      "Im normalen tropischen Pazifik treiben Passate warmes Oberflächenwasser westwärts. Vor Südamerika steigt vergleichsweise kaltes, nährstoffreiches Wasser auf. Während El Niño lassen die Passate nach, das warme Wasser reicht weiter ostwärts und die Thermokline vertieft sich im Osten. Kaltes Tiefenwasser erreicht die Oberfläche dort schlechter. Die Regenzonen verschieben sich."
+    ],
+    "workedExample": "Vor Peru kann El Niño Fischbestände und Fangmöglichkeiten beeinträchtigen, weil weniger Nährstoffe in oberflächennahen Gewässern verfügbar sind. Der Effekt ist räumlich unterschiedlich. La Niña verstärkt typischerweise die normalen Temperaturgegensätze im tropischen Pazifik.",
+    "takeaway": "ENSO verändert Wind, Wassertemperatur und Niederschlag gekoppelt.",
+    "sourceIds": [
+      "enso",
+      "ipcc"
+    ],
+    "quiz": {
+      "question": "Was hält den östlichen tropischen Pazifik im Normalzustand vergleichsweise kühl?",
+      "answer": "Der Auftrieb von kaltem Wasser.",
+      "wrong": [
+        "Ein gleichmäßiger warmer Oberflächenstrom nach Osten.",
+        "Die stärkere Einstrahlung im Westpazifik allein."
+      ],
+      "explanation": "Die flache Thermokline im Osten erleichtert Auftrieb von kälterem Wasser."
+    },
+    "transferCheck": {
+      "question": "Was ist vor Peru bei einem ausgeprägten El Niño plausibel?",
+      "answer": "Weniger Nährstoffnachschub in den oberen Wasserschichten.",
+      "wrong": [
+        "Mehr kalter Auftrieb bei flacherer Thermokline.",
+        "Ein immer gleich hoher Fischfang."
+      ],
+      "explanation": "Die im Osten tiefere Thermokline erschwert kalten, nährstoffreichen Auftrieb."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Material ordnen",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu und prüfe deine Zuordnung.",
+      "categories": [
+        "Antrieb",
+        "Kopplung",
+        "Folge"
+      ],
+      "entries": [
+        {
+          "text": "Wind überträgt Impuls auf die Wasseroberfläche.",
+          "target": 0,
+          "feedback": "Das treibt Oberflächenströmungen mit an."
+        },
+        {
+          "text": "Schwächere Passate verschieben warmes Wasser ostwärts.",
+          "target": 1,
+          "feedback": "Wind und Ozean verändern sich zusammen."
+        },
+        {
+          "text": "Regenreiche Gebiete können sich im tropischen Pazifik verlagern.",
+          "target": 2,
+          "feedback": "Veränderte Oberflächentemperatur beeinflusst die Konvektion."
+        }
+      ],
+      "conclusion": "ENSO verändert Wind, Wassertemperatur und Niederschlag gekoppelt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre, warum bei El Niño der Ostpazifik wärmer wird.",
+        "hints": [
+          "Was geschieht mit den Passaten?",
+          "Was passiert mit der Thermokline im Osten?"
+        ],
+        "model": "Schwächere Passate stauen weniger Warmwasser im Westen. Die Thermokline liegt im Osten tiefer. Dort erreicht weniger kaltes Tiefenwasser die Oberfläche.",
+        "criteria": [
+          "Passatänderung",
+          "tiefere Thermokline im Osten",
+          "schwächerer kalter Auftrieb"
+        ]
+      },
+      "2": {
+        "prompt": "Werte die NASA-Karte für November 2015 aus. Beschreibe die Anomalie vor Südamerika und prüfe, welche zusätzlichen Belege zu einem El Niño gehören.",
+        "hints": [
+          "Suche einen großräumigen Vergleich.",
+          "Beziehe Atmosphäre und Zeit ein."
+        ],
+        "model": "Östlich im tropischen Pazifik zeigt die Karte verbreitet wärmeres Wasser als im langfristigen 30-jährigen Mittel. Ich prüfe zusätzlich Dauer, Ausdehnung und Passatanomalien. Das Kartenbild allein belegt noch nicht die zeitliche Entwicklung.",
+        "criteria": [
+          "Referenzperiode",
+          "große räumliche Skala",
+          "atmosphärische und zeitliche Belege"
+        ]
+      }
+    },
+    "diagram": [
+      "Passatstärke",
+      "Thermokline",
+      "Auftrieb"
+    ],
+    "lab": "enso"
+  },
+  {
+    "id": "klimawandel",
+    "lb": 2,
+    "title": "Klimawandel: Ursachen, Folgen und Handlung",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Natürliche Klimaschwankungen entstehen durch äußere Einflüsse wie Änderungen der Sonnenstrahlung und vulkanische Aerosole sowie durch interne Variabilität wie ENSO. Für die beobachtete langfristige globale Erwärmung seit der Industrialisierung ist der menschliche Anstieg der Treibhausgase entscheidend. Ein einzelnes Wetterereignis liefert keinen Klima-Trend.",
+      "Der Meeresspiegel steigt, wenn wärmeres Meerwasser sich ausdehnt und Landeis schmilzt. Die Erwärmung verändert außerdem die Wahrscheinlichkeit und Intensität mancher Extremereignisse. Vermeidung mindert Emissionen oder stärkt Senken. Anpassung begrenzt Schäden bei bereits eintretenden oder erwarteten Folgen."
+    ],
+    "workedExample": "Eine Küstenstadt stellt Busse auf emissionsärmeren Betrieb um und weist gefährdete Flächen als Rückhalteräume aus. Der Busbetrieb greift an der Ursache an. Die Raumplanung senkt die Exposition gegenüber zukünftigen Überschwemmungen.",
+    "takeaway": "Vermeidung senkt die Erwärmung langfristig. Anpassung verringert verbleibende Risiken am Ort.",
+    "sourceIds": [
+      "ipcc",
+      "dwd"
+    ],
+    "quiz": {
+      "question": "Welcher Vorgang trägt zum globalen mittleren Meeresspiegelanstieg bei?",
+      "answer": "Die thermische Ausdehnung des Meerwassers.",
+      "wrong": [
+        "Das Schmelzen von frei schwimmendem Meereis als Hauptursache.",
+        "Die Verlagerung der ITCZ allein."
+      ],
+      "explanation": "Wärmeres Meerwasser nimmt mehr Raum ein, und schmelzendes Landeis führt dem Ozean Wasser zu."
+    },
+    "transferCheck": {
+      "question": "Welche Maßnahme ist in erster Linie Anpassung?",
+      "answer": "Gefährdete Siedlungsflächen von Neubauten freihalten.",
+      "wrong": [
+        "Kohlekraft durch emissionsarme Stromerzeugung ersetzen.",
+        "In einem Kraftwerk Brennstoff sparen."
+      ],
+      "explanation": "Freihaltung verändert die Exposition gegenüber einer Folge."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Material ordnen",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu und prüfe deine Zuordnung.",
+      "categories": [
+        "Natürlicher Einfluss",
+        "Vermeidung",
+        "Anpassung"
+      ],
+      "entries": [
+        {
+          "text": "Ein Vulkanausbruch verteilt reflektierende Aerosole in der Stratosphäre.",
+          "target": 0,
+          "feedback": "Große Ausbrüche können die Erde zeitweilig abkühlen."
+        },
+        {
+          "text": "Fossil erzeugten Strom durch erneuerbar erzeugten ersetzen.",
+          "target": 1,
+          "feedback": "Das verringert Treibhausgasemissionen aus der Verbrennung."
+        },
+        {
+          "text": "Einen öffentlichen Hitzeschutzplan umsetzen.",
+          "target": 2,
+          "feedback": "Er mindert die Belastung durch heiße Tage."
+        }
+      ],
+      "conclusion": "Vermeidung senkt die Erwärmung langfristig. Anpassung verringert verbleibende Risiken am Ort."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ordne eine Gebäudedämmung und einen zusätzlichen Schattenplatz ein und erkläre die jeweilige Wirkung.",
+        "hints": [
+          "Überlege, wo Energie gespart wird.",
+          "Überlege, wer bei Hitze geschützt wird."
+        ],
+        "model": "Dämmung kann Heizenergie und damit Emissionen senken. Ein Schattenplatz vermindert die Hitzeexposition. Dämmung kann je nach Bauweise auch im Sommer zur Anpassung beitragen.",
+        "criteria": [
+          "Dämmung mit Energie verbunden",
+          "Schatten mit Hitzeschutz verbunden",
+          "Wirkung nachvollziehbar"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Stadt wertet einen ungewöhnlich kühlen Sommer als Ende der Erwärmung. Antworte mit einem geeigneten Untersuchungsdesign und einer Handlungsempfehlung.",
+        "hints": [
+          "Wähle eine lange Zeitreihe.",
+          "Trenne globale und lokale Daten."
+        ],
+        "model": "Ich vergleiche langjährige Mittel und Trends für die Stadt und den Globus. Ein kühler Einzelwert ist mit einem längerfristigen Erwärmungstrend vereinbar. Für Entscheidungen nutze ich längerfristige Belastungsdaten und setze Emissionsminderung und Hitzeschutz fort.",
+        "criteria": [
+          "Einzelwert eingeordnet",
+          "passende Skalen verglichen",
+          "Handlung begründet"
+        ]
+      }
+    },
+    "diagram": [
+      "Antrieb",
+      "Folge",
+      "Handlung"
+    ]
+  },
+  {
+    "id": "jetstream-zonen",
+    "lb": 2,
+    "title": "Polarfrontjet und Abweichungen von Klimazonen",
+    "tracks": [
+      "eA"
+    ],
+    "paragraphs": [
+      "Der Polarfrontjet ist ein Band starker Westwinde in der oberen Troposphäre. Ein starker horizontaler Temperaturgradient geht mit einem stärkeren Wandel des geostrophischen Winds mit der Höhe einher. Der Jet mäandriert und beeinflusst die Zugbahnen der Tiefdruckgebiete. In einer Höhenkarte liest du seine Lage an eng stehenden Höhenlinien und hohen Windgeschwindigkeiten.",
+      "Klima- und Vegetationszonen verlaufen im globalen Grundmuster breitenparallel. Höhenlage, Gebirgsbarrieren und warme oder kalte Meeresströmungen verschieben regionale Grenzen. Die Vegetation folgt unter anderem Wärme und Wasserverfügbarkeit, außerdem Böden und Nutzung. Gleich breite Orte können verschiedene Vegetation tragen."
+    ],
+    "workedExample": "An den Westghats fällt im Südwestmonsun auf der Windseite mehr Regen als östlich im Lee. Der geographische Breitengrad bleibt ähnlich. Feuchte Luft steigt am Gebirge auf und wird auf der Leeseite trockener.",
+    "takeaway": "Ordne zuerst das globale Zonenmuster ein und erkläre die Abweichung dann mit einem konkreten Regionalfaktor.",
+    "sourceIds": [
+      "dwd",
+      "nasa"
+    ],
+    "quiz": {
+      "question": "Wo verläuft der Polarfrontjet typischerweise?",
+      "answer": "In der oberen Troposphäre der mittleren Breiten.",
+      "wrong": [
+        "Bodennah unmittelbar am Äquator.",
+        "Im Zentrum eines subtropischen Hochs am Boden."
+      ],
+      "explanation": "Der Jet ist eine Höhenströmung entlang eines starken Temperaturgefälles."
+    },
+    "transferCheck": {
+      "question": "Zwei Orte liegen ähnlich weit nördlich. Weshalb kann der östliche Ort hinter einem Gebirge deutlich trockener sein?",
+      "answer": "Er kann im Regenschatten liegen.",
+      "wrong": [
+        "Das Gebirge verstärkt Niederschläge auf beiden Seiten gleich stark.",
+        "Die Temperatur sinkt an beiden Orten im selben Maß und erklärt allein die Trockenheit."
+      ],
+      "explanation": "Am Luv fällt bei Hebung Niederschlag, im Lee sinkt Luft häufig ab."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Material ordnen",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu und prüfe deine Zuordnung.",
+      "categories": [
+        "Zonales Muster",
+        "Orographische Abweichung",
+        "Ozeanische Abweichung"
+      ],
+      "entries": [
+        {
+          "text": "Die polaren Breiten erhalten flach einfallende Sonnenstrahlung.",
+          "target": 0,
+          "feedback": "Breitenlage prägt die globale Energiebilanz."
+        },
+        {
+          "text": "Eine Gebirgsflanke liegt im Lee und ist trocken.",
+          "target": 1,
+          "feedback": "Relief verändert regional den Niederschlag."
+        },
+        {
+          "text": "Küste neben kaltem Auftriebswasser hat oft Küstennebel.",
+          "target": 2,
+          "feedback": "Kaltes Wasser beeinflusst die bodennahe Luft."
+        }
+      ],
+      "conclusion": "Ordne zuerst das globale Zonenmuster ein und erkläre die Abweichung dann mit einem konkreten Regionalfaktor."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre die Lage des Polarfrontjets mit dem Temperaturgefälle und ordne ihn im Drei-Zellen-Modell ein.",
+        "hints": [
+          "Zwischen welchen Luftmassen ist der Kontrast groß?",
+          "In welcher Höhe suchst du ihn?"
+        ],
+        "model": "In den mittleren Breiten grenzt wärmere an kältere Luft. Der Temperaturkontrast begünstigt starke Westwinde in der oberen Troposphäre nahe der Polarfront. Die Polarfront trennt im idealisierten Modell polare und gemäßigte Luft.",
+        "criteria": [
+          "Temperaturkontrast",
+          "Höhenlage",
+          "Bezug zu mittleren Breiten"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Klimaatlas zeigt auf beiden Seiten eines Gebirges an ähnlicher Breite verschiedene Vegetationszonen. Zeichne einen Querschnitt und erkläre die Differenz.",
+        "hints": [
+          "Trage die vorherrschende Windrichtung ein.",
+          "Verknüpfe Hebung mit Feuchtigkeit."
+        ],
+        "model": "Bei feuchtem Wind steigt Luft am Luv auf und regnet eher ab. Im Lee sinkt sie häufig ab und erwärmt sich. Das kann bei ähnlicher Breite einen Wechsel von Wald zu trockenerer Vegetation mitverursachen.",
+        "criteria": [
+          "Wind im Profil",
+          "Hebung und Niederschlag",
+          "Vegetationsfolge"
+        ]
+      }
+    },
+    "diagram": [
+      "Temperaturkontrast",
+      "Höhenströmung",
+      "Regionale Abweichung"
+    ]
+  },
+  {
+    "id": "klimamodelle-argo",
+    "lb": 2,
+    "title": "Klimaszenarien, AMOC und Euro-Argo",
+    "tracks": [
+      "eA"
+    ],
+    "paragraphs": [
+      "Mit Klimamodellen untersuchen Forschende, wie Atmosphäre, Ozean, Landoberfläche und Eis auf veränderte Antriebe reagieren. Emissionsszenarien setzen unterschiedliche Entwicklungen voraus. Die resultierenden Projektionen sind bedingte Aussagen. Mehrere Modelle sowie vergangene Messungen helfen, Bandbreiten und Unsicherheiten einzuschätzen.",
+      "Die atlantische meridionale Umwälzzirkulation (AMOC) transportiert unter anderem Wärme nach Norden. Erwärmung und Süßwasserzufuhr können die Dichte des Oberflächenwassers senken und die Umwälzung beeinflussen. Der IPCC erwartet eine Abschwächung im 21. Jahrhundert. Über Stärke und Zeitpunkt herrscht Unsicherheit. AMOC, Golfstrom und Nordatlantikdrift bezeichnen verschiedene Teile bzw. Aspekte der Zirkulation."
+    ],
+    "workedExample": "Im Beobachtungsprogramm Euro-Argo erfassen autonome Sonden unter anderem Temperatur, Salzgehalt und Druck in verschiedenen Tiefen. Eine wiederholte Temperaturmessung im oberen Ozean erlaubt eine Aussage zur Wärmeentwicklung. Für die Stärke der AMOC werden zusätzliche Messsysteme, Strömungsdaten und Auswertungen gebraucht.",
+    "takeaway": "Beobachtung und Projektion beantworten verschiedene Fragen. Nenne zur Projektion das Szenario und zur Beobachtung die räumliche und zeitliche Abdeckung.",
+    "sourceIds": [
+      "ipcc",
+      "argo"
+    ],
+    "quiz": {
+      "question": "Was beschreibt ein Emissionsszenario?",
+      "answer": "Eine angenommene Entwicklung künftiger Emissionen.",
+      "wrong": [
+        "Eine sichere Vorhersage des Wetters eines Jahres.",
+        "Ein vom Satelliten direkt gemessenes Temperaturprofil."
+      ],
+      "explanation": "Szenarien legen Annahmen fest, auf die Modelle reagieren."
+    },
+    "transferCheck": {
+      "question": "Welcher Schluss aus warmen Argo-Profilen im Nordatlantik ist gerechtfertigt?",
+      "answer": "Die erfassten Wasserschichten waren warm. Für einen AMOC-Trend braucht es weitere Daten.",
+      "wrong": [
+        "Die gesamte Umwälzung ist zum Messzeitpunkt abgebrochen.",
+        "Der Golfstrom wird in jedem Szenario verschwinden."
+      ],
+      "explanation": "Ein Temperaturprofil allein misst keine umgewälzte Wassermenge."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Material ordnen",
+      "instruction": "Ordne die Beobachtungen den passenden Kategorien zu und prüfe deine Zuordnung.",
+      "categories": [
+        "Messung",
+        "Szenario",
+        "Wirkungshypothese"
+      ],
+      "entries": [
+        {
+          "text": "Eine Sonde erfasst Salzgehalt beim Aufsteigen.",
+          "target": 0,
+          "feedback": "Ein Argo-Profil ist ein Beobachtungsdatensatz."
+        },
+        {
+          "text": "Emissionen sinken ab einem angenommenen Zeitpunkt.",
+          "target": 1,
+          "feedback": "Das ist eine Eingangsannahme für Modellrechnungen."
+        },
+        {
+          "text": "Süßwasser kann die oberflächennahe Dichte im Nordatlantik verringern.",
+          "target": 2,
+          "feedback": "Die Dichte beeinflusst Prozesse der Umwälzung."
+        }
+      ],
+      "conclusion": "Beobachtung und Projektion beantworten verschiedene Fragen. Nenne zur Projektion das Szenario und zur Beobachtung die räumliche und zeitliche Abdeckung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche eine Argo-Messung mit einer Klimaprojektion für 2100.",
+        "hints": [
+          "Was wird erfasst?",
+          "Wovon hängt die Projektion ab?"
+        ],
+        "model": "Argo misst Temperatur und Salzgehalt an Orten und in Tiefen zu bestimmten Zeiten. Ein Modell berechnet plausible Entwicklungen unter einem Emissionsszenario mit einer Bandbreite.",
+        "criteria": [
+          "Messgröße",
+          "Szenarioabhängigkeit",
+          "Unsicherheit genannt"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Bericht meldet eine schwächere AMOC unter mehreren Szenarien. Erläutere eine mögliche Folge und welche Zusatzinformation du für die Bewertung brauchst.",
+        "hints": [
+          "Denke an Wärmetransport.",
+          "Vergleiche Modellbandbreiten und Messreihen."
+        ],
+        "model": "Verringerter Wärmetransport kann regionale Meerestemperatur und Klima beeinflussen. Ich prüfe Streuung und Zeitraum der Projektionen sowie die verfügbare Beobachtungsreihe. Regionale Aussagen brauchen eine regional aufgelöste Modellanalyse.",
+        "criteria": [
+          "Wirkungsweg",
+          "Unsicherheit",
+          "Beobachtung als Vergleich"
+        ]
+      }
+    },
+    "diagram": [
+      "Messung",
+      "Modell",
+      "Projektion"
+    ]
+  }
+]

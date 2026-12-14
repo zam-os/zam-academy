@@ -1,0 +1,1138 @@
+{
+  "curriculum": {
+    "ga": {
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/latein/grundlegend",
+      "fixture": "tests/fixtures/lehrplanplus-l13-ga.html",
+      "sha256": "1204e98a975a96437169341edb2d812a44517f0b35dcd47d02e9bdb0eba2112f"
+    },
+    "ea": {
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/latein/erhoeht",
+      "fixture": "tests/fixtures/lehrplanplus-l13-ea.html",
+      "sha256": "f2d310f01de22e2b4a924b36be591b840ac4d7fa32ebe957cd81a294e2ae5d1a"
+    }
+  },
+  "checked": "2026-12-12",
+  "rows": [
+    {
+      "id": "ga-1.1-01",
+      "track": "gA",
+      "lb": "1.1",
+      "competence": "übersetzen Originaltexte zum Thema des Lernbereichs aus Vergil, Aeneis in angemessenes Deutsch.",
+      "lessons": [
+        "l13-prooemium",
+        "l13-pietas",
+        "l13-dido",
+        "l13-jupiter",
+        "l13-schau"
+      ],
+      "status": "implemented",
+      "evidence": "Im Proömium Homers Spuren lesen; Pietas an einer direkten Rede erklären; Übersetzungen und eine Opernszene vergleichen; Jupiters Zusage auf Raum und Zeit beziehen; Die Heldenschau mit dem Schild vergleichen."
+    },
+    {
+      "id": "ga-1.1-02",
+      "track": "gA",
+      "lb": "1.1",
+      "competence": "arbeiten Gliederung, Gedankenführung und zentrale Aussagen von Originaltexten aus Vergils Aeneis unter Berücksichtigung von Gattung und historischem Kontext heraus und entwickeln ihre Ergebnisse auf der Grundlage der Originaltexte.",
+      "lessons": [
+        "l13-prooemium",
+        "l13-jupiter",
+        "l13-schau"
+      ],
+      "status": "implemented",
+      "evidence": "Im Proömium Homers Spuren lesen; Jupiters Zusage auf Raum und Zeit beziehen; Die Heldenschau mit dem Schild vergleichen."
+    },
+    {
+      "id": "ga-1.1-03",
+      "track": "gA",
+      "lb": "1.1",
+      "competence": "analysieren sprachliche, stilistische und dichterische Gestaltungsmerkmale in Originaltexten aus Vergils Aeneis, benennen literarische Darstellungselemente mit Fachbegriffen, weisen die Verwendung rhetorischer Stilmittel nach und erklären die Funktion der Stilisierungen für die Aussage des jeweiligen Textes.",
+      "lessons": [
+        "l13-prooemium",
+        "l13-vers",
+        "l13-dido",
+        "l13-jupiter",
+        "l13-schau"
+      ],
+      "status": "implemented",
+      "evidence": "Im Proömium Homers Spuren lesen; Den ersten Hexameter gliedern und vortragen; Übersetzungen und eine Opernszene vergleichen; Jupiters Zusage auf Raum und Zeit beziehen; Die Heldenschau mit dem Schild vergleichen."
+    },
+    {
+      "id": "ga-1.1-04",
+      "track": "gA",
+      "lb": "1.1",
+      "competence": "analysieren auf der Grundlage gesicherter Kenntnisse in Metrik und Prosodie selbständig daktylische Hexameter und arbeiten die Bedeutung des Versbaus und ggf. besonderer metrischer Erscheinungen für die Textaussage heraus.",
+      "lessons": [
+        "l13-vers"
+      ],
+      "status": "implemented",
+      "evidence": "Den ersten Hexameter gliedern und vortragen."
+    },
+    {
+      "id": "ga-1.1-05",
+      "track": "gA",
+      "lb": "1.1",
+      "competence": "tragen Verse aus Vergils Aeneis in korrekter Prosodie und unter Berücksichtigung der Metrik verständnisgeleitet vor.",
+      "lessons": [
+        "l13-vers"
+      ],
+      "status": "supported",
+      "evidence": "Den ersten Hexameter gliedern und vortragen. Vortragsgliederung und Leseauftrag; Aussprache und Wirkung prüft der Kurs."
+    },
+    {
+      "id": "ga-1.1-06",
+      "track": "gA",
+      "lb": "1.1",
+      "competence": "interpretieren Originaltexte aus Vergils Aeneis nach vorgegebenen Kriterien.",
+      "lessons": [
+        "l13-pietas",
+        "l13-dido",
+        "l13-jupiter",
+        "l13-schau"
+      ],
+      "status": "implemented",
+      "evidence": "Pietas an einer direkten Rede erklären; Übersetzungen und eine Opernszene vergleichen; Jupiters Zusage auf Raum und Zeit beziehen; Die Heldenschau mit dem Schild vergleichen."
+    },
+    {
+      "id": "ga-1.1-07",
+      "track": "gA",
+      "lb": "1.1",
+      "competence": "vergleichen verschiedene Übersetzungen von Originaltexten aus Vergils Aeneis nach vorgegebenen Kriterien untereinander und mit dem Original und erörtern Möglichkeiten und Grenzen der Übersetzung poetischer Texte.",
+      "lessons": [
+        "l13-dido",
+        "l13-stimmen"
+      ],
+      "status": "implemented",
+      "evidence": "Übersetzungen und eine Opernszene vergleichen; Zwei Fassungen am Original prüfen und eine dritte schreiben."
+    },
+    {
+      "id": "ga-1.1-08",
+      "track": "gA",
+      "lb": "1.1",
+      "competence": "ordnen den römischen Dichter Vergil in einen historischen, sozial- und literaturgeschichtlichen Überblick ein.",
+      "lessons": [
+        "l13-prooemium"
+      ],
+      "status": "implemented",
+      "evidence": "Im Proömium Homers Spuren lesen."
+    },
+    {
+      "id": "ga-1.1-09",
+      "track": "gA",
+      "lb": "1.1",
+      "competence": "arbeiten aus Texten von Vergil und aus Horaz’ Ode 4, 15 Bezüge zur Herrschaft des Augustus heraus und beschreiben hieran exemplarisch das Verhältnis von Künstlern bzw. Intellektuellen zum Herrschaftssystem.",
+      "lessons": [
+        "l13-schau",
+        "l13-frieden"
+      ],
+      "status": "implemented",
+      "evidence": "Die Heldenschau mit dem Schild vergleichen; Horaz und den Friedensaltar als politische Zeugnisse lesen."
+    },
+    {
+      "id": "ga-1.1-10",
+      "track": "gA",
+      "lb": "1.1",
+      "competence": "erfassen die Abhängigkeit der Deutung historischer Prozesse von den Erfahrungen und dem Blickwinkel des Betrachters und nehmen zum Verhältnis von Literatur und Politik Stellung.",
+      "lessons": [
+        "l13-jupiter",
+        "l13-frieden"
+      ],
+      "status": "implemented",
+      "evidence": "Jupiters Zusage auf Raum und Zeit beziehen; Horaz und den Friedensaltar als politische Zeugnisse lesen."
+    },
+    {
+      "id": "ga-1.1-11",
+      "track": "gA",
+      "lb": "1.1",
+      "competence": "erläutern römische Wertbegriffe, insbesondere im Zusammenhang mit ihrer Darstellung in Vergils Aeneis.",
+      "lessons": [
+        "l13-pietas",
+        "l13-dido",
+        "l13-werte"
+      ],
+      "status": "implemented",
+      "evidence": "Pietas an einer direkten Rede erklären; Übersetzungen und eine Opernszene vergleichen; Das Wortfeld politischer Verantwortung differenzieren."
+    },
+    {
+      "id": "ga-1.1-12",
+      "track": "gA",
+      "lb": "1.1",
+      "competence": "erklären in einem Überblick über Vergils Aeneis Themen und Aufbau des Werks, arbeiten an geeigneten Ausschnitten typische Gattungs- und Kompositionselemente des antiken Epos heraus und erläutern die Bedeutung griechischer Vorbilder (v. a. der homerischen Epen) für Vergil.",
+      "lessons": [
+        "l13-prooemium",
+        "l13-schau"
+      ],
+      "status": "implemented",
+      "evidence": "Im Proömium Homers Spuren lesen; Die Heldenschau mit dem Schild vergleichen."
+    },
+    {
+      "id": "ga-1.1-13",
+      "track": "gA",
+      "lb": "1.1",
+      "competence": "erklären die Bedeutung der typologischen Beziehungen zwischen Aeneas und Augustus sowie der historischen Durchblicke von der erzählten mythischen Zeit in die historische Gegenwart des Autors für die politische Aussage von Vergils Aeneis.",
+      "lessons": [
+        "l13-jupiter",
+        "l13-schau"
+      ],
+      "status": "implemented",
+      "evidence": "Jupiters Zusage auf Raum und Zeit beziehen; Die Heldenschau mit dem Schild vergleichen."
+    },
+    {
+      "id": "ga-1.1-14",
+      "track": "gA",
+      "lb": "1.1",
+      "competence": "erkennen in ausgewählten Zeugnissen, u. a. aus der Literatur, Kunst und Musik, Stoffe und Motive aus Vergils Aeneis wieder, vergleichen Rezeptionsdokumente mit den antiken Vorlagen nach vorgegebenen Kriterien und nehmen zu den Befunden aufgrund ihres ästhetischen Empfindens Stellung.",
+      "lessons": [
+        "l13-pietas",
+        "l13-dido",
+        "l13-stimmen"
+      ],
+      "status": "supported",
+      "evidence": "Pietas an einer direkten Rede erklären; Übersetzungen und eine Opernszene vergleichen; Zwei Fassungen am Original prüfen und eine dritte schreiben. Vergleichsimpulse zu Dido und Aeneas; weitere Kunstwerke und Musik im Kurs betrachten bzw. hören."
+    },
+    {
+      "id": "ga-1.1-15",
+      "track": "gA",
+      "lb": "1.1",
+      "competence": "untersuchen ggf. ausgewählte Stellen aus Augustus’Res gestae auf die Selbstdarstellung des Herrschers und seine propagandistischen Zielsetzungen hin.",
+      "lessons": [
+        "l13-frieden"
+      ],
+      "status": "implemented",
+      "evidence": "Horaz und den Friedensaltar als politische Zeugnisse lesen."
+    },
+    {
+      "id": "ga-1.1-16",
+      "track": "gA",
+      "lb": "1.1",
+      "competence": "untersuchen Zeugnisse aus Architektur und Kunst der spätrepublikanischen und augusteischen Zeit auf mögliche ideologische oder propagandistische Intentionen.",
+      "lessons": [
+        "l13-frieden"
+      ],
+      "status": "supported",
+      "evidence": "Horaz und den Friedensaltar als politische Zeugnisse lesen. Beschreibung der Ara Pacis und Deutungsauftrag; Abbildungen und Baukontext im Kurs untersuchen."
+    },
+    {
+      "id": "ga-1.2-01",
+      "track": "gA",
+      "lb": "1.2",
+      "competence": "übersetzen Originaltexte über Ursprung und Wesen des Staates aus Ciceros Werk De re publica sowie über die Problematik des \"gerechten Krieges\" aus Ciceros Werken De re publica und De officiis in angemessenes Deutsch.",
+      "lessons": [
+        "l13-volk",
+        "l13-ursprung",
+        "l13-recht"
+      ],
+      "status": "implemented",
+      "evidence": "Scipios Definition in Bedingungen zerlegen; Naturanlage und Vertrag als Erklärungen vergleichen; Grund, Verfahren und Ziel bei Cicero prüfen."
+    },
+    {
+      "id": "ga-1.2-02",
+      "track": "gA",
+      "lb": "1.2",
+      "competence": "arbeiten Gliederung, Gedankenführung und zentrale Aussagen von Originaltexten aus Ciceros Werken De re publica und De officiis unter Berücksichtigung von Gattung und (geistes-)geschichtlichem Kontext heraus und entwickeln ihre Ergebnisse auf der Grundlage der Originaltexte.",
+      "lessons": [
+        "l13-volk",
+        "l13-formen",
+        "l13-mischung",
+        "l13-recht"
+      ],
+      "status": "implemented",
+      "evidence": "Scipios Definition in Bedingungen zerlegen; Grundformen und Entartungen unterscheiden; Institutionen und ihre Grenzen beurteilen; Grund, Verfahren und Ziel bei Cicero prüfen."
+    },
+    {
+      "id": "ga-1.2-03",
+      "track": "gA",
+      "lb": "1.2",
+      "competence": "analysieren sprachliche, stilistische und literarische Gestaltungsmerkmale in Originaltexten aus Ciceros Werken De re publica und De officiis, weisen die Verwendung rhetorischer Stilmittel nach und erklären die Funktion der Stilisierungen für die Aussage des jeweiligen Textes.",
+      "lessons": [
+        "l13-volk",
+        "l13-ursprung",
+        "l13-recht",
+        "l13-periode"
+      ],
+      "status": "implemented",
+      "evidence": "Scipios Definition in Bedingungen zerlegen; Naturanlage und Vertrag als Erklärungen vergleichen; Grund, Verfahren und Ziel bei Cicero prüfen; Eine Periode zeichnen und auf Deutsch neu gliedern."
+    },
+    {
+      "id": "ga-1.2-04",
+      "track": "gA",
+      "lb": "1.2",
+      "competence": "interpretieren Originaltexte aus Ciceros Werken De re publica und De officiis nach vorgegebenen Kriterien.",
+      "lessons": [
+        "l13-volk",
+        "l13-mischung",
+        "l13-recht"
+      ],
+      "status": "implemented",
+      "evidence": "Scipios Definition in Bedingungen zerlegen; Institutionen und ihre Grenzen beurteilen; Grund, Verfahren und Ziel bei Cicero prüfen."
+    },
+    {
+      "id": "ga-1.2-05",
+      "track": "gA",
+      "lb": "1.2",
+      "competence": "beschreiben wesentliche Strukturen und Institutionen des römischen Staates in Republik und Kaiserzeit.",
+      "lessons": [
+        "l13-mischung"
+      ],
+      "status": "implemented",
+      "evidence": "Institutionen und ihre Grenzen beurteilen."
+    },
+    {
+      "id": "ga-1.2-06",
+      "track": "gA",
+      "lb": "1.2",
+      "competence": "erklären in einem Überblick über die erhaltenen Teile von Ciceros De re publica Personen, Themen und Argumentationslinien des Werkes.",
+      "lessons": [
+        "l13-volk",
+        "l13-einsatz"
+      ],
+      "status": "implemented",
+      "evidence": "Scipios Definition in Bedingungen zerlegen; Ciceros Engagement an seinem eigenen Anspruch messen."
+    },
+    {
+      "id": "ga-1.2-07",
+      "track": "gA",
+      "lb": "1.2",
+      "competence": "arbeiten aus Ciceros De re publica grundlegende staatsphilosophische Begriffe und Vorstellungen (u. a. Staatsdefinition, Staatsentstehungstheorie, Grundformen von Verfassungen, Verfassungskreislauf) heraus und erläutern sie.",
+      "lessons": [
+        "l13-volk",
+        "l13-ursprung",
+        "l13-formen",
+        "l13-mischung"
+      ],
+      "status": "implemented",
+      "evidence": "Scipios Definition in Bedingungen zerlegen; Naturanlage und Vertrag als Erklärungen vergleichen; Grundformen und Entartungen unterscheiden; Institutionen und ihre Grenzen beurteilen."
+    },
+    {
+      "id": "ga-1.2-08",
+      "track": "gA",
+      "lb": "1.2",
+      "competence": "begründen anhand der Auseinandersetzung mit Ausführungen in Ciceros De re publica über die ideale Staatsform eigene Überlegungen zu bestmöglichen Formen menschlichen Zusammenlebens.",
+      "lessons": [
+        "l13-mischung"
+      ],
+      "status": "implemented",
+      "evidence": "Institutionen und ihre Grenzen beurteilen."
+    },
+    {
+      "id": "ga-1.2-09",
+      "track": "gA",
+      "lb": "1.2",
+      "competence": "vergleichen verschiedene Staatsdefinitionen und Staatsentstehungslehren sowie Staats- und Verfassungsformen von der Antike (z. B. Platon, Aristoteles, Polybios, Augustinus) bis zur Neuzeit miteinander und erörtern Grundfragen staatlicher Organisation.",
+      "lessons": [
+        "l13-ursprung",
+        "l13-mischung"
+      ],
+      "status": "implemented",
+      "evidence": "Naturanlage und Vertrag als Erklärungen vergleichen; Institutionen und ihre Grenzen beurteilen."
+    },
+    {
+      "id": "ga-1.2-10",
+      "track": "gA",
+      "lb": "1.2",
+      "competence": "erläutern ausgehend von geeigneten Originaltexten aus Ciceros Werken De re publica und De officiis die Problematik des bellum iustum, erörtern Grundfragen zwischenstaatlicher Beziehungen und nehmen zu gegenwärtigen (welt-)politischen Diskussionen (z. B. über hegemoniale Ansprüche einzelner Nationen) reflektiert Stellung.",
+      "lessons": [
+        "l13-recht"
+      ],
+      "status": "implemented",
+      "evidence": "Grund, Verfahren und Ziel bei Cicero prüfen."
+    },
+    {
+      "id": "ga-1.2-11",
+      "track": "gA",
+      "lb": "1.2",
+      "competence": "diskutieren die Verpflichtung des Individuums zum aktiven Einsatz für die Gemeinschaft und zur Übernahme von Verantwortung in der Gesellschaft, u. a. aufgrund der Lektüre von Texten aus Ciceros De re publica und unter kritischer Würdigung des politischen Engagements Ciceros vor dem Hintergrund der Verhältnisse der späten Republik.",
+      "lessons": [
+        "l13-einsatz"
+      ],
+      "status": "supported",
+      "evidence": "Ciceros Engagement an seinem eigenen Anspruch messen. Argumente und Schreibauftrag; die Diskussion findet im Kurs statt."
+    },
+    {
+      "id": "ga-1.2-12",
+      "track": "gA",
+      "lb": "1.2",
+      "competence": "untersuchen ggf. bei der Lektüre weiterer staatsphilosophischer oder politischer Ergänzungstexte die Rezeption antiker Theorien über Staat und Gesellschaft und beschreiben in Ansätzen die grundlegende Bedeutung antiken Staatsdenkens für die Entwicklung des modernen Staatsverständnisses.",
+      "lessons": [
+        "l13-ursprung",
+        "l13-mischung"
+      ],
+      "status": "implemented",
+      "evidence": "Naturanlage und Vertrag als Erklärungen vergleichen; Institutionen und ihre Grenzen beurteilen."
+    },
+    {
+      "id": "ga-2.1-01",
+      "track": "gA",
+      "lb": "2.1",
+      "competence": "geben in systematischer Ergänzung ihres mithilfe der Techniken der Wortschatzarbeit gesicherten und nach wortkundlichen Prinzipien strukturierten Grund- und Aufbauwortschatzes zu neu erworbenen Wörtern und Wendungen eines themenspezifischen Lektürevokabulars sowie zu weiteren Wörtern des Kulturwortschatzes die deutschen Bedeutungen an.",
+      "lessons": [
+        "l13-begriffe",
+        "l13-werte"
+      ],
+      "status": "implemented",
+      "evidence": "Politische Fachwörter aus Wortfamilien erschließen; Das Wortfeld politischer Verantwortung differenzieren."
+    },
+    {
+      "id": "ga-2.1-02",
+      "track": "gA",
+      "lb": "2.1",
+      "competence": "analysieren Wörter nach ihren Bildungselementen, erläutern semantische Unterschiede bedeutungsähnlicher Wörter und übersetzen sie in angemessenes Deutsch.",
+      "lessons": [
+        "l13-begriffe",
+        "l13-werte"
+      ],
+      "status": "implemented",
+      "evidence": "Politische Fachwörter aus Wortfamilien erschließen; Das Wortfeld politischer Verantwortung differenzieren."
+    },
+    {
+      "id": "ga-2.1-03",
+      "track": "gA",
+      "lb": "2.1",
+      "competence": "erschließen aufbauend auf ihren Kenntnissen im lateinischen Wortschatz und im lektüretypischen Wortgebrauch selbständig die Bedeutung von Fachbegriffen aus Politik und Staatstheorie und erklären etymologische Zusammenhänge.",
+      "lessons": [
+        "l13-begriffe"
+      ],
+      "status": "implemented",
+      "evidence": "Politische Fachwörter aus Wortfamilien erschließen."
+    },
+    {
+      "id": "ga-2.2-01",
+      "track": "gA",
+      "lb": "2.2",
+      "competence": "arbeiten aufbauend auf ihren bisherigen Grammatikkenntnissen, die sie durch systematische Wiederholung eigenständig sichern und vertiefen, aus den Originaltexten lektüretypische Besonderheiten des Sprachgebrauchs in Laut-, Formen- und Satzlehre heraus und interpretieren den Befund.",
+      "lessons": [
+        "l13-formenlehre",
+        "l13-periode"
+      ],
+      "status": "implemented",
+      "evidence": "Formvarianten in Epos und Prosa bestimmen; Eine Periode zeichnen und auf Deutsch neu gliedern."
+    },
+    {
+      "id": "ga-2.2-02",
+      "track": "gA",
+      "lb": "2.2",
+      "competence": "ordnen lektürerelevante Sprachphänomene auch in selbständiger Verwendung einer Grammatik in das grammatikalische Gesamtsystem ein.",
+      "lessons": [
+        "l13-formenlehre"
+      ],
+      "status": "supported",
+      "evidence": "Formvarianten in Epos und Prosa bestimmen. Formvergleich mit Suchauftrag; selbständige Grammatikarbeit außerhalb der App."
+    },
+    {
+      "id": "ga-2.2-03",
+      "track": "gA",
+      "lb": "2.2",
+      "competence": "analysieren die Struktur komplexer Sätze und längerer Satzperioden auch in anspruchsvollen Originaltexten nach angemessenen, selbst gewählten Methoden (z. B. mithilfe grafischer Darstellungen).",
+      "lessons": [
+        "l13-periode"
+      ],
+      "status": "implemented",
+      "evidence": "Eine Periode zeichnen und auf Deutsch neu gliedern."
+    },
+    {
+      "id": "ga-2.2-04",
+      "track": "gA",
+      "lb": "2.2",
+      "competence": "untersuchen den autoren- und gattungsspezifischen lateinischen Sprachgebrauch, vergleichen ihn mit den Ausdrucksmöglichkeiten der deutschen Sprache, übersetzen im Bewusstsein der Möglichkeiten und Grenzen einer adäquaten Wiedergabe komplexe und sprachlich stilisierte Strukturen in angemessenes Deutsch und begründen ihre Entscheidungen.",
+      "lessons": [
+        "l13-formenlehre",
+        "l13-periode",
+        "l13-stimmen"
+      ],
+      "status": "implemented",
+      "evidence": "Formvarianten in Epos und Prosa bestimmen; Eine Periode zeichnen und auf Deutsch neu gliedern; Zwei Fassungen am Original prüfen und eine dritte schreiben."
+    },
+    {
+      "id": "ga-3-01",
+      "track": "gA",
+      "lb": "3",
+      "competence": "wenden ihre bisher erworbenen Kompetenzen im Umgang mit Texten, deren sprachlicher Basis sowie deren kulturellem Kontext in neuen Zusammenhängen zielgerichtet an, sodass sie Originaltexte sicher und selbständig lesen, verstehen, in angemessenes Deutsch übersetzen und nach vorgegebenen Kriterien interpretieren.",
+      "lessons": [
+        "l13-werte",
+        "l13-periode",
+        "l13-stimmen"
+      ],
+      "status": "implemented",
+      "evidence": "Das Wortfeld politischer Verantwortung differenzieren; Eine Periode zeichnen und auf Deutsch neu gliedern; Zwei Fassungen am Original prüfen und eine dritte schreiben."
+    },
+    {
+      "id": "ga-3-02",
+      "track": "gA",
+      "lb": "3",
+      "competence": "vergleichen verschiedene Übersetzungen von Originaltexten untereinander und mit dem Original im Bewusstsein der Möglichkeiten und Grenzen der Übertragung fremdsprachiger Texte und nehmen zu den Befunden kritisch Stellung.",
+      "lessons": [
+        "l13-dido",
+        "l13-stimmen"
+      ],
+      "status": "implemented",
+      "evidence": "Übersetzungen und eine Opernszene vergleichen; Zwei Fassungen am Original prüfen und eine dritte schreiben."
+    },
+    {
+      "id": "ga-3-03",
+      "track": "gA",
+      "lb": "3",
+      "competence": "nutzen zweisprachige Ausgaben und Übersetzungen u. a. zur Herstellung größerer inhaltlicher Zusammenhänge.",
+      "lessons": [
+        "l13-stimmen"
+      ],
+      "status": "supported",
+      "evidence": "Zwei Fassungen am Original prüfen und eine dritte schreiben. Stellen und Arbeitsübersetzungen; die zweisprachige Gesamtausgabe im Kurs heranziehen."
+    },
+    {
+      "id": "ga-3-04",
+      "track": "gA",
+      "lb": "3",
+      "competence": "interpretieren Originaltexte aus verschiedenen Perspektiven, u. a. durch altersgemäße Methoden der produktiven oder kreativen Rezeption, ggf. unter Nutzung geeigneter digitaler Medien.",
+      "lessons": [
+        "l13-pietas",
+        "l13-dido",
+        "l13-stimmen"
+      ],
+      "status": "implemented",
+      "evidence": "Pietas an einer direkten Rede erklären; Übersetzungen und eine Opernszene vergleichen; Zwei Fassungen am Original prüfen und eine dritte schreiben."
+    },
+    {
+      "id": "ga-3-05",
+      "track": "gA",
+      "lb": "3",
+      "competence": "wählen zur Erschließung und Aufbereitung von Lerninhalten themenbezogene Informationen selbständig und strukturiert aus, überprüfen auch bei digitalen Medien kritisch deren Glaubwürdigkeit und wenden bei der Auswertung und Dokumentation der Quellen fundamentale Techniken und Kriterien (fach)wissen­schaftlichen Arbeitens an.",
+      "lessons": [
+        "l13-quellen"
+      ],
+      "status": "supported",
+      "evidence": "Eine belegte Präsentation planen. Quellenkritik und Prüfauftrag; selbständige Recherche und Editionsvergleich bleiben extern."
+    },
+    {
+      "id": "ga-3-06",
+      "track": "gA",
+      "lb": "3",
+      "competence": "nutzen die vorhandenen Medien und erlernten Präsentationstechniken (z. B. Visualisierung unter Nutzung geeigneter digitaler Medien) unter Beachtung von Standards wissenschaftlichen Arbeitens (z. B. bei Zitaten, Quellenangaben) effizient, sachgerecht, verantwortungsbewusst und adressatenbezogen.",
+      "lessons": [
+        "l13-quellen"
+      ],
+      "status": "supported",
+      "evidence": "Eine belegte Präsentation planen. Folienentwurf und Kriterien; die Präsentation findet im Kurs statt."
+    },
+    {
+      "id": "ga-3-07",
+      "track": "gA",
+      "lb": "3",
+      "competence": "wenden ggf. bei der Durchführung eines Projekts, allein oder im Team, Methoden des Projektmanagements an, ggf. unter Nutzung geeigneter digitaler Medien.",
+      "lessons": [
+        "l13-quellen"
+      ],
+      "status": "supported",
+      "evidence": "Eine belegte Präsentation planen. Rollen, Prüfschritte und Terminplanung als Beispiel; Projektdurchführung im Team."
+    },
+    {
+      "id": "ea-1.1-01",
+      "track": "eA",
+      "lb": "1.1",
+      "competence": "übersetzen Originaltexte zum Thema des Lernbereichs aus Livius, Ab urbe condita und Vergil, Aeneis in angemessenes Deutsch.",
+      "lessons": [
+        "l13-prooemium",
+        "l13-pietas",
+        "l13-dido",
+        "l13-jupiter",
+        "l13-schau",
+        "l13-vorrede",
+        "l13-cocles"
+      ],
+      "status": "implemented",
+      "evidence": "Im Proömium Homers Spuren lesen; Pietas an einer direkten Rede erklären; Übersetzungen und eine Opernszene vergleichen; Jupiters Zusage auf Raum und Zeit beziehen; Die Heldenschau mit dem Schild vergleichen; Historisches Urteil und exemplarisches Erzählen trennen; Ein Exemplum mit dem augusteischen Rückblick verbinden."
+    },
+    {
+      "id": "ea-1.1-02",
+      "track": "eA",
+      "lb": "1.1",
+      "competence": "arbeiten Gliederung, Gedankenführung und zentrale Aussagen von Originaltexten aus Liviusʼ Ab urbe condita und Vergils Aeneis unter Berücksichtigung von Gattung und historischem Kontext heraus und entwickeln ihre Ergebnisse auf der Grundlage der Originaltexte.",
+      "lessons": [
+        "l13-prooemium",
+        "l13-jupiter",
+        "l13-schau",
+        "l13-vorrede",
+        "l13-cocles"
+      ],
+      "status": "implemented",
+      "evidence": "Im Proömium Homers Spuren lesen; Jupiters Zusage auf Raum und Zeit beziehen; Die Heldenschau mit dem Schild vergleichen; Historisches Urteil und exemplarisches Erzählen trennen; Ein Exemplum mit dem augusteischen Rückblick verbinden."
+    },
+    {
+      "id": "ea-1.1-03",
+      "track": "eA",
+      "lb": "1.1",
+      "competence": "analysieren sprachliche, stilistische und ggf. dichterische Gestaltungsmerkmale in Originaltexten aus Liviusʼ Ab urbe condita und Vergils Aeneis, benennen literarische Darstellungselemente mit Fachbegriffen, weisen die Verwendung rhetorischer Stilmittel nach und erklären die Funktion der Stilisierungen für die Aussage des jeweiligen Textes.",
+      "lessons": [
+        "l13-prooemium",
+        "l13-vers",
+        "l13-dido",
+        "l13-jupiter",
+        "l13-schau",
+        "l13-vorrede",
+        "l13-cocles"
+      ],
+      "status": "implemented",
+      "evidence": "Im Proömium Homers Spuren lesen; Den ersten Hexameter gliedern und vortragen; Übersetzungen und eine Opernszene vergleichen; Jupiters Zusage auf Raum und Zeit beziehen; Die Heldenschau mit dem Schild vergleichen; Historisches Urteil und exemplarisches Erzählen trennen; Ein Exemplum mit dem augusteischen Rückblick verbinden."
+    },
+    {
+      "id": "ea-1.1-04",
+      "track": "eA",
+      "lb": "1.1",
+      "competence": "analysieren auf der Grundlage gesicherter Kenntnisse in Metrik und Prosodie selbständig daktylische Hexameter und arbeiten die Bedeutung des Versbaus und ggf. besonderer metrischer Erscheinungen für die Textaussage heraus.",
+      "lessons": [
+        "l13-vers"
+      ],
+      "status": "implemented",
+      "evidence": "Den ersten Hexameter gliedern und vortragen."
+    },
+    {
+      "id": "ea-1.1-05",
+      "track": "eA",
+      "lb": "1.1",
+      "competence": "tragen Originaltexte aus Liviusʼ Ab urbe condita und Vergils Aeneis in korrekter Prosodie und ggf. unter Berücksichtigung der Metrik verständnisgeleitet vor.",
+      "lessons": [
+        "l13-vers",
+        "l13-vorrede"
+      ],
+      "status": "supported",
+      "evidence": "Den ersten Hexameter gliedern und vortragen; Historisches Urteil und exemplarisches Erzählen trennen. Vortragsgliederung und Leseauftrag; Aussprache und Wirkung prüft der Kurs."
+    },
+    {
+      "id": "ea-1.1-06",
+      "track": "eA",
+      "lb": "1.1",
+      "competence": "interpretieren Originaltexte aus Liviusʼ Ab urbe condita und Vergils Aeneis nach vorgegebenen sowie selbst gewählten Kriterien.",
+      "lessons": [
+        "l13-pietas",
+        "l13-dido",
+        "l13-jupiter",
+        "l13-schau",
+        "l13-vorrede",
+        "l13-cocles"
+      ],
+      "status": "implemented",
+      "evidence": "Pietas an einer direkten Rede erklären; Übersetzungen und eine Opernszene vergleichen; Jupiters Zusage auf Raum und Zeit beziehen; Die Heldenschau mit dem Schild vergleichen; Historisches Urteil und exemplarisches Erzählen trennen; Ein Exemplum mit dem augusteischen Rückblick verbinden."
+    },
+    {
+      "id": "ea-1.1-07",
+      "track": "eA",
+      "lb": "1.1",
+      "competence": "vergleichen verschiedene Übersetzungen von Originaltexten aus Liviusʼ Ab urbe condita und Vergils Aeneis nach vorgegebenen sowie selbst gewählten Kriterien untereinander und mit dem Original und erörtern Möglichkeiten und Grenzen der Übersetzung literarischer Texte.",
+      "lessons": [
+        "l13-dido",
+        "l13-stimmen",
+        "l13-vorrede"
+      ],
+      "status": "implemented",
+      "evidence": "Übersetzungen und eine Opernszene vergleichen; Zwei Fassungen am Original prüfen und eine dritte schreiben; Historisches Urteil und exemplarisches Erzählen trennen."
+    },
+    {
+      "id": "ea-1.1-08",
+      "track": "eA",
+      "lb": "1.1",
+      "competence": "vergleichen Texte aus Liviusʼ Ab urbe condita und Vergils Aeneis miteinander und arbeiten verschiedene literarische Ausdrucksformen zur Darstellung von Geschichte und politischen Positionen heraus.",
+      "lessons": [
+        "l13-cocles"
+      ],
+      "status": "implemented",
+      "evidence": "Level 2 vergleicht Livius I, 19 (pace … parta) mit Vergils Schildbeschreibung, Aeneis VIII, 678–680 (agens, stans): Rückblick auf den Frieden und episches Zukunftsbild der Schlacht als unterschiedliche Deutungen des Augustus."
+    },
+    {
+      "id": "ea-1.1-09",
+      "track": "eA",
+      "lb": "1.1",
+      "competence": "ordnen die römischen Autoren Livius und Vergil in einen erweiterten historischen, sozial- und literaturgeschichtlichen Überblick ein.",
+      "lessons": [
+        "l13-prooemium",
+        "l13-vorrede"
+      ],
+      "status": "implemented",
+      "evidence": "Im Proömium Homers Spuren lesen; Historisches Urteil und exemplarisches Erzählen trennen."
+    },
+    {
+      "id": "ea-1.1-10",
+      "track": "eA",
+      "lb": "1.1",
+      "competence": "arbeiten aus Texten von Livius, Vergil und aus Horaz’ Ode 4, 15 Bezüge zur Herrschaft des Augustus heraus und beschreiben hieran exemplarisch das Verhältnis von Künstlern bzw. Intellektuellen zum Herrschaftssystem.",
+      "lessons": [
+        "l13-schau",
+        "l13-frieden",
+        "l13-cocles"
+      ],
+      "status": "implemented",
+      "evidence": "Die Heldenschau mit dem Schild vergleichen; Horaz und den Friedensaltar als politische Zeugnisse lesen; Ein Exemplum mit dem augusteischen Rückblick verbinden."
+    },
+    {
+      "id": "ea-1.1-11",
+      "track": "eA",
+      "lb": "1.1",
+      "competence": "erfassen die Abhängigkeit der Deutung historischer Prozesse von den Erfahrungen und dem Blickwinkel des Betrachters und nehmen zum Verhältnis von Literatur und Politik Stellung.",
+      "lessons": [
+        "l13-jupiter",
+        "l13-frieden",
+        "l13-vorrede",
+        "l13-cocles"
+      ],
+      "status": "implemented",
+      "evidence": "Jupiters Zusage auf Raum und Zeit beziehen; Horaz und den Friedensaltar als politische Zeugnisse lesen; Historisches Urteil und exemplarisches Erzählen trennen; Ein Exemplum mit dem augusteischen Rückblick verbinden."
+    },
+    {
+      "id": "ea-1.1-12",
+      "track": "eA",
+      "lb": "1.1",
+      "competence": "erläutern römische Wertbegriffe, insbesondere im Zusammenhang mit ihrer Darstellung in Liviusʼ Ab urbe condita und in Vergils Aeneis.",
+      "lessons": [
+        "l13-pietas",
+        "l13-cocles",
+        "l13-werte"
+      ],
+      "status": "implemented",
+      "evidence": "Pietas an einer direkten Rede erklären; Ein Exemplum mit dem augusteischen Rückblick verbinden; Das Wortfeld politischer Verantwortung differenzieren."
+    },
+    {
+      "id": "ea-1.1-13",
+      "track": "eA",
+      "lb": "1.1",
+      "competence": "erkennen in ausgewählten Zeugnissen, u. a. aus der Literatur, Kunst und Musik, Stoffe und Motive aus Liviusʼ Ab urbe condita und aus Vergils Aeneis wieder, vergleichen Rezeptionsdokumente mit den antiken Vorlagen nach vorgegebenen sowie selbst gewählten Kriterien und nehmen zu den Befunden aufgrund ihres ästhetischen Empfindens Stellung.",
+      "lessons": [
+        "l13-pietas",
+        "l13-dido",
+        "l13-cocles",
+        "l13-stimmen"
+      ],
+      "status": "supported",
+      "evidence": "Pietas an einer direkten Rede erklären; Übersetzungen und eine Opernszene vergleichen; Ein Exemplum mit dem augusteischen Rückblick verbinden; Zwei Fassungen am Original prüfen und eine dritte schreiben. Vergleichsimpulse zu Dido und Aeneas; weitere Kunstwerke und Musik im Kurs betrachten bzw. hören."
+    },
+    {
+      "id": "ea-1.1-14",
+      "track": "eA",
+      "lb": "1.1",
+      "competence": "arbeiten aus der praefatio von Liviusʼ Ab urbe condita Grundgedanken von Livius’ Geschichtsbetrachtung heraus, untersuchen verschiedene Auffassungen von den Aufgaben, den Methoden und den Intentionen eines Geschichtsschreibers und stellen Bezüge zum modernen Verständnis von Geschichtsdarstellung her.",
+      "lessons": [
+        "l13-vorrede"
+      ],
+      "status": "implemented",
+      "evidence": "Historisches Urteil und exemplarisches Erzählen trennen."
+    },
+    {
+      "id": "ea-1.1-15",
+      "track": "eA",
+      "lb": "1.1",
+      "competence": "diskutieren die Problematik historischer Deutung und die Verantwortung eines Verfassers geschichtlicher Darstellungen.",
+      "lessons": [
+        "l13-vorrede",
+        "l13-cocles"
+      ],
+      "status": "supported",
+      "evidence": "Historisches Urteil und exemplarisches Erzählen trennen; Ein Exemplum mit dem augusteischen Rückblick verbinden. Quellenkritik als Einzelaufgabe; Diskussion zur Verantwortung im Kurs."
+    },
+    {
+      "id": "ea-1.1-16",
+      "track": "eA",
+      "lb": "1.1",
+      "competence": "analysieren anhand exemplarischer Episoden in Livius’ Ab urbe condita seine Darstellung traditioneller Tugenden, arbeiten die Funktionalisierung der Geschichtsschreibung und des frührepublikanischen Wertekanons zur Unterstützung politischer Bestrebungen des Augustus heraus und nehmen kritisch dazu Stellung.",
+      "lessons": [
+        "l13-cocles"
+      ],
+      "status": "implemented",
+      "evidence": "Ein Exemplum mit dem augusteischen Rückblick verbinden."
+    },
+    {
+      "id": "ea-1.1-17",
+      "track": "eA",
+      "lb": "1.1",
+      "competence": "erklären in einem Überblick über Vergils Aeneis Themen und Aufbau des Werks, arbeiten an geeigneten Ausschnitten typische Gattungs- und Kompositionselemente des antiken Epos heraus und erläutern die Bedeutung griechischer Vorbilder (v. a. der homerischen Epen) für Vergil.",
+      "lessons": [
+        "l13-prooemium",
+        "l13-schau"
+      ],
+      "status": "implemented",
+      "evidence": "Im Proömium Homers Spuren lesen; Die Heldenschau mit dem Schild vergleichen."
+    },
+    {
+      "id": "ea-1.1-18",
+      "track": "eA",
+      "lb": "1.1",
+      "competence": "erklären die Bedeutung der typologischen Beziehungen zwischen Aeneas und Augustus sowie der historischen Durchblicke von der erzählten mythischen Zeit in die historische Gegenwart des Autors für die politische Aussage von Vergils Aeneis.",
+      "lessons": [
+        "l13-jupiter",
+        "l13-schau"
+      ],
+      "status": "implemented",
+      "evidence": "Jupiters Zusage auf Raum und Zeit beziehen; Die Heldenschau mit dem Schild vergleichen."
+    },
+    {
+      "id": "ea-1.1-19",
+      "track": "eA",
+      "lb": "1.1",
+      "competence": "untersuchen ausgewählte Stellen aus Augustus’ Res gestae auf die Selbstdarstellung des Herrschers und seine propagandistischen Zielsetzungen hin.",
+      "lessons": [
+        "l13-frieden",
+        "l13-macht"
+      ],
+      "status": "implemented",
+      "evidence": "Horaz und den Friedensaltar als politische Zeugnisse lesen; Den Tatenbericht gegen die Verfassungspraxis lesen."
+    },
+    {
+      "id": "ea-1.1-20",
+      "track": "eA",
+      "lb": "1.1",
+      "competence": "untersuchen Zeugnisse aus Architektur und Kunst der spätrepublikanischen und augusteischen Zeit auf mögliche ideologische oder propagandistische Intentionen.",
+      "lessons": [
+        "l13-frieden"
+      ],
+      "status": "supported",
+      "evidence": "Horaz und den Friedensaltar als politische Zeugnisse lesen. Beschreibung der Ara Pacis und Deutungsauftrag; Abbildungen und Baukontext im Kurs untersuchen."
+    },
+    {
+      "id": "ea-1.2-01",
+      "track": "eA",
+      "lb": "1.2",
+      "competence": "übersetzen Originaltexte über Ursprung und Wesen des Staates, Recht und Gerechtigkeit im Staat sowie über Eigenschaften des Staatsmanns aus Ciceros Werk De re publica und über die Problematik des \"gerechten Krieges\" aus Ciceros Werken De re publica und De officiis sowie Originaltexte aus Augustinus, De civitate Dei zum Thema des Lernbereichs in angemessenes Deutsch.",
+      "lessons": [
+        "l13-volk",
+        "l13-ursprung",
+        "l13-recht",
+        "l13-amt",
+        "l13-liebe"
+      ],
+      "status": "implemented",
+      "evidence": "Scipios Definition in Bedingungen zerlegen; Naturanlage und Vertrag als Erklärungen vergleichen; Grund, Verfahren und Ziel bei Cicero prüfen; Gerechtigkeit und Eigeninteresse im Dialog prüfen; Augustinus mit Ciceros Volksbegriff vergleichen."
+    },
+    {
+      "id": "ea-1.2-02",
+      "track": "eA",
+      "lb": "1.2",
+      "competence": "arbeiten Gliederung, Gedankenführung und zentrale Aussagen von Originaltexten aus Ciceros Werken De re publica und De officiis sowie aus Augustinus, De civitate Dei unter Berücksichtigung von Gattung und größerem (geistes-)geschichtlichem Kontext heraus und entwickeln ihre Ergebnisse auf der Grundlage der Originaltexte.",
+      "lessons": [
+        "l13-volk",
+        "l13-formen",
+        "l13-mischung",
+        "l13-recht",
+        "l13-amt",
+        "l13-liebe"
+      ],
+      "status": "implemented",
+      "evidence": "Scipios Definition in Bedingungen zerlegen; Grundformen und Entartungen unterscheiden; Institutionen und ihre Grenzen beurteilen; Grund, Verfahren und Ziel bei Cicero prüfen; Gerechtigkeit und Eigeninteresse im Dialog prüfen; Augustinus mit Ciceros Volksbegriff vergleichen."
+    },
+    {
+      "id": "ea-1.2-03",
+      "track": "eA",
+      "lb": "1.2",
+      "competence": "analysieren sprachliche, stilistische und literarische Gestaltungsmerkmale in Originaltexten aus Ciceros Werken De re publica und De officiis sowie aus Augustinus, De civitate Dei, weisen die Verwendung rhetorischer Stilmittel nach und erklären die Funktion der Stilisierungen für die Aussage des jeweiligen Textes.",
+      "lessons": [
+        "l13-volk",
+        "l13-ursprung",
+        "l13-recht",
+        "l13-periode",
+        "l13-amt",
+        "l13-liebe"
+      ],
+      "status": "implemented",
+      "evidence": "Scipios Definition in Bedingungen zerlegen; Naturanlage und Vertrag als Erklärungen vergleichen; Grund, Verfahren und Ziel bei Cicero prüfen; Eine Periode zeichnen und auf Deutsch neu gliedern; Gerechtigkeit und Eigeninteresse im Dialog prüfen; Augustinus mit Ciceros Volksbegriff vergleichen."
+    },
+    {
+      "id": "ea-1.2-04",
+      "track": "eA",
+      "lb": "1.2",
+      "competence": "interpretieren Originaltexte aus Ciceros Werken De re publica und De officiis sowie aus Augustinus, De civitate Dei nach vorgegebenen sowie selbst gewählten Kriterien.",
+      "lessons": [
+        "l13-volk",
+        "l13-mischung",
+        "l13-recht",
+        "l13-amt",
+        "l13-liebe"
+      ],
+      "status": "implemented",
+      "evidence": "Scipios Definition in Bedingungen zerlegen; Institutionen und ihre Grenzen beurteilen; Grund, Verfahren und Ziel bei Cicero prüfen; Gerechtigkeit und Eigeninteresse im Dialog prüfen; Augustinus mit Ciceros Volksbegriff vergleichen."
+    },
+    {
+      "id": "ea-1.2-05",
+      "track": "eA",
+      "lb": "1.2",
+      "competence": "beschreiben wesentliche Strukturen und Institutionen des römischen Staates in Republik und Kaiserzeit.",
+      "lessons": [
+        "l13-mischung"
+      ],
+      "status": "implemented",
+      "evidence": "Institutionen und ihre Grenzen beurteilen."
+    },
+    {
+      "id": "ea-1.2-06",
+      "track": "eA",
+      "lb": "1.2",
+      "competence": "erklären in einem Überblick über die erhaltenen Teile von Ciceros De re publica Personen, Themen und Argumentationslinien des Werkes.",
+      "lessons": [
+        "l13-volk",
+        "l13-einsatz"
+      ],
+      "status": "implemented",
+      "evidence": "Scipios Definition in Bedingungen zerlegen; Ciceros Engagement an seinem eigenen Anspruch messen."
+    },
+    {
+      "id": "ea-1.2-07",
+      "track": "eA",
+      "lb": "1.2",
+      "competence": "arbeiten aus Ciceros De re publica grundlegende staatsphilosophische Begriffe und Vorstellungen (u. a. Staatsdefinition, Staatsentstehungstheorie, Grundformen von Verfassungen, Verfassungskreislauf) heraus und erläutern sie.",
+      "lessons": [
+        "l13-volk",
+        "l13-ursprung",
+        "l13-formen",
+        "l13-mischung"
+      ],
+      "status": "implemented",
+      "evidence": "Scipios Definition in Bedingungen zerlegen; Naturanlage und Vertrag als Erklärungen vergleichen; Grundformen und Entartungen unterscheiden; Institutionen und ihre Grenzen beurteilen."
+    },
+    {
+      "id": "ea-1.2-08",
+      "track": "eA",
+      "lb": "1.2",
+      "competence": "begründen anhand der Auseinandersetzung mit Ausführungen in Ciceros De re publica über die ideale Staatsform und über den Begriff der Gerechtigkeit eigene Überlegungen zu bestmöglichen Formen menschlichen Zusammenlebens und zu Recht und Gerechtigkeit im Staat.",
+      "lessons": [
+        "l13-mischung",
+        "l13-amt",
+        "l13-liebe"
+      ],
+      "status": "implemented",
+      "evidence": "Institutionen und ihre Grenzen beurteilen; Gerechtigkeit und Eigeninteresse im Dialog prüfen; Augustinus mit Ciceros Volksbegriff vergleichen."
+    },
+    {
+      "id": "ea-1.2-09",
+      "track": "eA",
+      "lb": "1.2",
+      "competence": "vergleichen verschiedene Staatsdefinitionen und Staatsentstehungslehren sowie Staats- und Verfassungsformen von der Antike (z. B. Platon, Aristoteles, Polybios, Augustinus) bis zur Neuzeit miteinander und erörtern Grundfragen staatlicher Organisation.",
+      "lessons": [
+        "l13-ursprung",
+        "l13-mischung",
+        "l13-liebe"
+      ],
+      "status": "implemented",
+      "evidence": "Naturanlage und Vertrag als Erklärungen vergleichen; Institutionen und ihre Grenzen beurteilen; Augustinus mit Ciceros Volksbegriff vergleichen."
+    },
+    {
+      "id": "ea-1.2-10",
+      "track": "eA",
+      "lb": "1.2",
+      "competence": "erläutern ausgehend von geeigneten Originaltexten aus Ciceros Werken De re publica und De officiis die Problematik des bellum iustum, erörtern Grundfragen zwischenstaatlicher Beziehungen und nehmen zu gegenwärtigen (welt-)politischen Diskussionen (z. B. über hegemoniale Ansprüche einzelner Nationen) reflektiert Stellung.",
+      "lessons": [
+        "l13-recht"
+      ],
+      "status": "implemented",
+      "evidence": "Grund, Verfahren und Ziel bei Cicero prüfen."
+    },
+    {
+      "id": "ea-1.2-11",
+      "track": "eA",
+      "lb": "1.2",
+      "competence": "diskutieren die Verpflichtung des Individuums zum aktiven Einsatz für die Gemeinschaft und zur Übernahme von Verantwortung in der Gesellschaft, u. a. aufgrund der Lektüre von Texten aus Ciceros De re publica und unter kritischer Würdigung des politischen Engagements Ciceros vor dem Hintergrund der Verhältnisse der späten Republik.",
+      "lessons": [
+        "l13-einsatz",
+        "l13-amt"
+      ],
+      "status": "supported",
+      "evidence": "Ciceros Engagement an seinem eigenen Anspruch messen; Gerechtigkeit und Eigeninteresse im Dialog prüfen. Argumente und Schreibauftrag; die Diskussion findet im Kurs statt."
+    },
+    {
+      "id": "ea-1.2-12",
+      "track": "eA",
+      "lb": "1.2",
+      "competence": "arbeiten aus Originaltexten aus Ciceros Werken De re publica und De officiis die Charakterisierung des gerechten Staatsmanns sowie die Anforderungen an politisch tätige Personen heraus und überprüfen sie kritisch.",
+      "lessons": [
+        "l13-einsatz",
+        "l13-amt"
+      ],
+      "status": "implemented",
+      "evidence": "Ciceros Engagement an seinem eigenen Anspruch messen; Gerechtigkeit und Eigeninteresse im Dialog prüfen."
+    },
+    {
+      "id": "ea-1.2-13",
+      "track": "eA",
+      "lb": "1.2",
+      "competence": "arbeiten aus ausgewählten Texten von Augustinus, De civitate Dei seine Theorie von Staat und Gesellschaft heraus und vergleichen seine Gegenüberstellung von säkularem Staat und Gottesstaat mit Ciceros Ausführungen in De re publica.",
+      "lessons": [
+        "l13-volk",
+        "l13-liebe"
+      ],
+      "status": "implemented",
+      "evidence": "Scipios Definition in Bedingungen zerlegen; Augustinus mit Ciceros Volksbegriff vergleichen."
+    },
+    {
+      "id": "ea-1.2-14",
+      "track": "eA",
+      "lb": "1.2",
+      "competence": "untersuchen ggf. bei der Lektüre weiterer staatsphilosophischer oder politischer Ergänzungstexte die Rezeption antiker Theorien über Staat und Gesellschaft und beschreiben in Ansätzen die grundlegende Bedeutung antiken Staatsdenkens für die Entwicklung des modernen Staatsverständnisses.",
+      "lessons": [
+        "l13-ursprung",
+        "l13-mischung",
+        "l13-liebe"
+      ],
+      "status": "implemented",
+      "evidence": "Naturanlage und Vertrag als Erklärungen vergleichen; Institutionen und ihre Grenzen beurteilen; Augustinus mit Ciceros Volksbegriff vergleichen."
+    },
+    {
+      "id": "ea-2.1-01",
+      "track": "eA",
+      "lb": "2.1",
+      "competence": "geben in systematischer Ergänzung ihres mithilfe der Techniken der Wortschatzarbeit gesicherten und nach wortkundlichen Prinzipien strukturierten Grund- und Aufbauwortschatzes zu neu erworbenen Wörtern und Wendungen eines erweiterten themenspezifischen Lektürevokabulars sowie zu weiteren Wörtern des Kulturwortschatzes die deutschen Bedeutungen an.",
+      "lessons": [
+        "l13-begriffe",
+        "l13-werte"
+      ],
+      "status": "implemented",
+      "evidence": "Politische Fachwörter aus Wortfamilien erschließen; Das Wortfeld politischer Verantwortung differenzieren."
+    },
+    {
+      "id": "ea-2.1-02",
+      "track": "eA",
+      "lb": "2.1",
+      "competence": "analysieren Wörter nach ihren Bildungselementen, erläutern semantische Unterschiede bedeutungsähnlicher Wörter und übersetzen sie in angemessenes Deutsch.",
+      "lessons": [
+        "l13-begriffe",
+        "l13-werte"
+      ],
+      "status": "implemented",
+      "evidence": "Politische Fachwörter aus Wortfamilien erschließen; Das Wortfeld politischer Verantwortung differenzieren."
+    },
+    {
+      "id": "ea-2.1-03",
+      "track": "eA",
+      "lb": "2.1",
+      "competence": "erschließen aufbauend auf ihren Kenntnissen im lateinischen Wortschatz und im lektüretypischen Wortgebrauch selbständig die Bedeutung von Fachbegriffen aus Geschichte, Politik und Staatstheorie und erklären etymologische Zusammenhänge.",
+      "lessons": [
+        "l13-begriffe"
+      ],
+      "status": "implemented",
+      "evidence": "Politische Fachwörter aus Wortfamilien erschließen."
+    },
+    {
+      "id": "ea-2.2-01",
+      "track": "eA",
+      "lb": "2.2",
+      "competence": "arbeiten aufbauend auf ihren bisherigen Grammatikkenntnissen, die sie durch systematische Wiederholung eigenständig sichern und vertiefen, aus den Originaltexten lektüretypische Besonderheiten des Sprachgebrauchs in Laut-, Formen- und Satzlehre heraus und interpretieren den Befund.",
+      "lessons": [
+        "l13-formenlehre",
+        "l13-periode"
+      ],
+      "status": "implemented",
+      "evidence": "Formvarianten in Epos und Prosa bestimmen; Eine Periode zeichnen und auf Deutsch neu gliedern."
+    },
+    {
+      "id": "ea-2.2-02",
+      "track": "eA",
+      "lb": "2.2",
+      "competence": "ordnen lektürerelevante Sprachphänomene auch in selbständiger Verwendung einer Grammatik in das grammatikalische Gesamtsystem ein.",
+      "lessons": [
+        "l13-formenlehre"
+      ],
+      "status": "supported",
+      "evidence": "Formvarianten in Epos und Prosa bestimmen. Formvergleich mit Suchauftrag; selbständige Grammatikarbeit außerhalb der App."
+    },
+    {
+      "id": "ea-2.2-03",
+      "track": "eA",
+      "lb": "2.2",
+      "competence": "analysieren die Struktur komplexer Sätze und längerer Satzperioden auch in anspruchsvollen Originaltexten nach angemessenen, selbst gewählten Methoden (z. B. mithilfe grafischer Darstellungen).",
+      "lessons": [
+        "l13-periode"
+      ],
+      "status": "implemented",
+      "evidence": "Eine Periode zeichnen und auf Deutsch neu gliedern."
+    },
+    {
+      "id": "ea-2.2-04",
+      "track": "eA",
+      "lb": "2.2",
+      "competence": "untersuchen den autoren- und gattungsspezifischen lateinischen Sprachgebrauch, vergleichen ihn mit den Ausdrucksmöglichkeiten der deutschen Sprache, übersetzen im Bewusstsein der Möglichkeiten und Grenzen einer adäquaten Wiedergabe komplexe und sprachlich stilisierte Strukturen in angemessenes Deutsch und begründen ihre Entscheidungen.",
+      "lessons": [
+        "l13-formenlehre",
+        "l13-periode",
+        "l13-stimmen"
+      ],
+      "status": "implemented",
+      "evidence": "Formvarianten in Epos und Prosa bestimmen; Eine Periode zeichnen und auf Deutsch neu gliedern; Zwei Fassungen am Original prüfen und eine dritte schreiben."
+    },
+    {
+      "id": "ea-3-01",
+      "track": "eA",
+      "lb": "3",
+      "competence": "wenden ihre bisher erworbenen Kompetenzen im Umgang mit Texten, deren sprachlicher Basis sowie deren kulturellem Kontext in neuen Zusammenhängen zielgerichtet an, sodass sie Originaltexte sicher und selbständig lesen, verstehen, in angemessenes Deutsch übersetzen und nach vorgegebenen sowie selbst gewählten Kriterien interpretieren.",
+      "lessons": [
+        "l13-vorrede",
+        "l13-amt",
+        "l13-liebe",
+        "l13-stimmen"
+      ],
+      "status": "implemented",
+      "evidence": "Historisches Urteil und exemplarisches Erzählen trennen; Gerechtigkeit und Eigeninteresse im Dialog prüfen; Augustinus mit Ciceros Volksbegriff vergleichen; Zwei Fassungen am Original prüfen und eine dritte schreiben."
+    },
+    {
+      "id": "ea-3-02",
+      "track": "eA",
+      "lb": "3",
+      "competence": "vergleichen verschiedene Übersetzungen von Originaltexten untereinander und mit dem Original im Bewusstsein der Möglichkeiten und Grenzen der Übertragung fremdsprachiger Texte und nehmen zu den Befunden kritisch Stellung.",
+      "lessons": [
+        "l13-dido",
+        "l13-vorrede",
+        "l13-stimmen"
+      ],
+      "status": "implemented",
+      "evidence": "Übersetzungen und eine Opernszene vergleichen; Historisches Urteil und exemplarisches Erzählen trennen; Zwei Fassungen am Original prüfen und eine dritte schreiben."
+    },
+    {
+      "id": "ea-3-03",
+      "track": "eA",
+      "lb": "3",
+      "competence": "nutzen zweisprachige Ausgaben und Übersetzungen u. a. zur Herstellung größerer inhaltlicher Zusammenhänge.",
+      "lessons": [
+        "l13-stimmen"
+      ],
+      "status": "supported",
+      "evidence": "Zwei Fassungen am Original prüfen und eine dritte schreiben. Stellen und Arbeitsübersetzungen; die zweisprachige Gesamtausgabe im Kurs heranziehen."
+    },
+    {
+      "id": "ea-3-04",
+      "track": "eA",
+      "lb": "3",
+      "competence": "interpretieren Originaltexte vertieft aus verschiedenen Perspektiven, u. a. durch altersgemäße Methoden der produktiven oder kreativen Rezeption, ggf. unter Nutzung geeigneter digitaler Medien.",
+      "lessons": [
+        "l13-pietas",
+        "l13-dido",
+        "l13-cocles",
+        "l13-stimmen"
+      ],
+      "status": "implemented",
+      "evidence": "Pietas an einer direkten Rede erklären; Übersetzungen und eine Opernszene vergleichen; Ein Exemplum mit dem augusteischen Rückblick verbinden; Zwei Fassungen am Original prüfen und eine dritte schreiben."
+    },
+    {
+      "id": "ea-3-05",
+      "track": "eA",
+      "lb": "3",
+      "competence": "wählen zur Erschließung und Aufbereitung von Lerninhalten themenbezogene Informationen selbständig und strukturiert aus, überprüfen auch bei digitalen Medien kritisch deren Glaubwürdigkeit und wenden bei der Auswertung und Dokumentation der Quellen fundamentale Techniken und Kriterien (fach)wissen­schaftlichen Arbeitens an.",
+      "lessons": [
+        "l13-quellen"
+      ],
+      "status": "supported",
+      "evidence": "Eine belegte Präsentation planen. Quellenkritik und Prüfauftrag; selbständige Recherche und Editionsvergleich bleiben extern."
+    },
+    {
+      "id": "ea-3-06",
+      "track": "eA",
+      "lb": "3",
+      "competence": "nutzen die vorhandenen Medien und erlernten Präsentationstechniken (z. B. Visualisierung unter Nutzung geeigneter digitaler Medien) unter Beachtung von Standards wissenschaftlichen Arbeitens (z. B. bei Zitaten, Quellenangaben) effizient, sachgerecht, verantwortungsbewusst und adressatenbezogen.",
+      "lessons": [
+        "l13-quellen"
+      ],
+      "status": "supported",
+      "evidence": "Eine belegte Präsentation planen. Folienentwurf und Kriterien; die Präsentation findet im Kurs statt."
+    },
+    {
+      "id": "ea-3-07",
+      "track": "eA",
+      "lb": "3",
+      "competence": "wenden ggf. bei der Durchführung eines Projekts, allein oder im Team, Methoden des Projektmanagements an, ggf. unter Nutzung geeigneter digitaler Medien.",
+      "lessons": [
+        "l13-quellen"
+      ],
+      "status": "supported",
+      "evidence": "Eine belegte Präsentation planen. Rollen, Prüfschritte und Terminplanung als Beispiel; Projektdurchführung im Team."
+    }
+  ]
+}

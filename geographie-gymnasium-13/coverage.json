@@ -1,0 +1,1208 @@
+{
+  "curriculum": {
+    "gA": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/geographie/grundlegend",
+    "eA": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/geographie/erhoeht"
+  },
+  "checked": "2026-12-13",
+  "curriculum_sha256": {
+    "gA": "242dfc9c8108b953d447ebd44e4a858b3a90020bfea30e3bf2c7231abaa14c9e",
+    "eA": "ccde1069d163344356d0d744da7686af5ef44b2e446b62b236643018f0174fcf"
+  },
+  "areas": [
+    {
+      "track": "gA",
+      "lb": 1,
+      "title": "Geographische Arbeitstechniken für Jahrgangsstufe 12 und 13",
+      "hours": null
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "title": "Wirtschaftliche Entwicklungen in einer globalisierten Welt",
+      "hours": 14
+    },
+    {
+      "track": "gA",
+      "lb": 3,
+      "title": "Ressourcen und nachhaltige Entwicklung",
+      "hours": 10
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "title": "Bevölkerung und Migration",
+      "hours": 10
+    },
+    {
+      "track": "gA",
+      "lb": 5,
+      "title": "Stadtentwicklung und urbane Räume",
+      "hours": 8
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "title": "Geographische Arbeitstechniken für Jahrgangsstufe 12 und 13",
+      "hours": null
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "title": "Wirtschaftliche Entwicklungen in einer globalisierten Welt",
+      "hours": 20
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "title": "Ressourcen und nachhaltige Entwicklung",
+      "hours": 22
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "title": "Bevölkerung und Migration",
+      "hours": 22
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "title": "Stadtentwicklung und urbane Räume",
+      "hours": 20
+    }
+  ],
+  "rows": [
+    {
+      "track": "gA",
+      "lb": 1,
+      "lessons": [
+        "karten"
+      ],
+      "competence": "interpretieren differenziert physisch-geographische und thematische Karten, Diagramme sowie Bilder und Satellitenbilder.",
+      "status": "implemented",
+      "evidence": "Compare river relief, use and inundation layers and test the seasonal vegetation signal in paired false-colour sketches."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "lessons": [
+        "klimadiagramm"
+      ],
+      "competence": "erläutern regionale Ausprägungen des Klimas anhand von Klimadiagrammen.",
+      "status": "implemented",
+      "evidence": "Explain the dry Mediterranean summer using the temperature curve, rainfall bars and the monthly aridity threshold."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "lessons": [
+        "methoden"
+      ],
+      "competence": "analysieren Strukturskizzen zu vernetzten Inhalten.",
+      "status": "implemented",
+      "evidence": "Interpret signed arrows and draw the path from sealing to evaporative cooling with a competing explanation."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "lessons": [
+        "daten",
+        "disparitaeten"
+      ],
+      "competence": "interpretieren und bewerten Strukturdaten, Daten aus Statistiken sowie Indices und erstellen daraus eigene graphische Darstellungen.",
+      "status": "implemented",
+      "evidence": "Calculate weighted access rates and plot a country index series. Explain the effect of spatial aggregation."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "lessons": [
+        "methoden",
+        "karten"
+      ],
+      "competence": "wenden gezielt fachspezifische Strategien an, um komplexe Fragestellungen lösen zu können.",
+      "status": "implemented",
+      "evidence": "Plan paired urban temperature readings using comparable surfaces, locations and times."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "lessons": [
+        "methoden",
+        "stadtmodell",
+        "uebergang"
+      ],
+      "competence": "interpretieren vielschichtige Modelle und bewerten deren Aussagekraft.",
+      "status": "implemented",
+      "evidence": "Test city models against a transport axis and a secondary centre. Explain the limits of a demographic model."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "lessons": [
+        "methoden"
+      ],
+      "competence": "recherchieren zu ausgewählten aktuellen geographischen Fragestellungen.",
+      "status": "supported",
+      "evidence": "The heat-map research brief asks for a current source. Students find and assess the actual map independently."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "lessons": [
+        "methoden"
+      ],
+      "competence": "präsentieren aus verschiedenen Materialien gewonnene geographische Erkenntnisse unter Einbeziehung unterschiedlicher, ggf. digitaler, Medien.",
+      "status": "supported",
+      "evidence": "The presentation brief links a location map, a chart and a limitation. Live delivery remains classroom work."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "lessons": [
+        "methoden"
+      ],
+      "competence": "beteiligen sich an Planung, Gestaltung und Durchführung mindestens eines Exkursionstages in Jahrgangsstufe 12 oder 13.",
+      "status": "supported",
+      "evidence": "The route, controls and protocol prepare the class for at least one field day in Grade 12 or 13. The school organises the trip."
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "lessons": [
+        "disparitaeten"
+      ],
+      "competence": "bewerten die Aussagekraft verschiedener Indikatoren zur Beurteilung der wirtschaftlichen und sozialen Entwicklung von Staaten und erläutern Disparitäten auf unterschiedlichen Maßstabsebenen.",
+      "status": "implemented",
+      "evidence": "Compare HDI components, income, national averages and access within a country."
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "lessons": [
+        "lieferketten"
+      ],
+      "competence": "erfassen Abhängigkeiten und Risiken der globalen wirtschaftlichen Vernetzung.",
+      "status": "implemented",
+      "evidence": "Calculate a shortfall during port closure and compare inventory with an independent route."
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "lessons": [
+        "entwicklung"
+      ],
+      "competence": "begründen Entwicklungsunterschiede vor dem Hintergrund der Theorie der fragmentierenden Entwicklung.",
+      "status": "implemented",
+      "evidence": "Classify decision-making, dependent production and excluded places within one export region."
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "lessons": [
+        "entwicklung"
+      ],
+      "competence": "stellen Zielsetzungen unterschiedlicher Entwicklungsstrategien dar und erörtern die Umsetzung an einem Beispiel.",
+      "status": "implemented",
+      "evidence": "Weigh export access against local training using SDGs 8 and 10 and a proposed outcome indicator."
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "lessons": [
+        "fernreisen"
+      ],
+      "competence": "analysieren durch den Ferntourismus ausgelöste Veränderungen in Quell- und Zielgebieten, um so die Auswirkungen touristischer Erschließung kritisch zu hinterfragen.",
+      "status": "implemented",
+      "evidence": "Follow payments between the source market and Bali and weigh jobs against water and land pressures."
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "lessons": [
+        "reisewandel"
+      ],
+      "competence": "erfassen den Strukturwandel ausgewählter deutscher Tourismusregionen und erörtern unter dem Leitbild der Nachhaltigkeit zukunftsfähige Tourismuskonzepte.",
+      "status": "implemented",
+      "evidence": "Compare German coastal and Alpine seasonality and test visitor growth against traffic intensity."
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "lessons": [
+        "fernreisen",
+        "reisewandel"
+      ],
+      "competence": "diskutieren und reflektieren Auswirkungen verschiedener Tourismusformen und leiten Richtlinien für eigenes Handeln bei Reisen ab.",
+      "status": "implemented",
+      "evidence": "Derive a personal travel rule from emissions, local income and access to sensitive sites."
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "lessons": [
+        "fernreisen"
+      ],
+      "competence": "hinterfragen mediale Raumdarstellungen und eigene Raumwahrnehmung.",
+      "status": "implemented",
+      "evidence": "Interrogate a beach photograph and specify a second source that could challenge the first impression."
+    },
+    {
+      "track": "gA",
+      "lb": 3,
+      "lessons": [
+        "reichweite",
+        "lithium"
+      ],
+      "competence": "zeigen die Diskrepanz von globalem Potenzial und weltweitem Verbrauch von Rohstoffen auf und begründen aus dem Wissen um deren Begrenztheit die Notwendigkeit eines nachhaltigen Ressourcenmanagements.",
+      "status": "implemented",
+      "evidence": "Connect the location of reserves to demand. Compare shale gas, substitution, efficiency and static lifetime."
+    },
+    {
+      "track": "gA",
+      "lb": 3,
+      "lessons": [
+        "lithium",
+        "pipeline"
+      ],
+      "competence": "informieren sich über globale und regionale Rohstoffströme und Energienetze und Transportwege, um wirtschaftliche, geopolitische und ökologische Zusammenhänge darzustellen und zu problematisieren.",
+      "status": "supported",
+      "evidence": "Map a gas corridor, local distribution and lithium payments. Learners independently verify current flows and market data."
+    },
+    {
+      "track": "gA",
+      "lb": 3,
+      "lessons": [
+        "strom"
+      ],
+      "competence": "beurteilen die Bedeutung ausgewählter regenerativer Energieträger vor dem Hintergrund der zukünftigen Energieversorgung und von Klimazielen.",
+      "status": "implemented",
+      "evidence": "Calculate hourly residual demand and weigh wind and solar against storage, grid access and emissions."
+    },
+    {
+      "track": "gA",
+      "lb": 3,
+      "lessons": [
+        "strom"
+      ],
+      "competence": "erörtern Möglichkeiten eines nachhaltigen Energiemanagements in Deutschland und leiten daraus regionale und persönliche Handlungsoptionen ab.",
+      "status": "implemented",
+      "evidence": "Design municipal and household load shifts and state the limits during prolonged supply gaps."
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "lessons": [
+        "uebergang"
+      ],
+      "competence": "vergleichen demographische Strukturen und Prozesse in Ländern unterschiedlichen Entwicklungsstands und legen exemplarisch globale und regionale Auswirkungen der unterschiedlichen Entwicklungsdynamik der Weltbevölkerung dar.",
+      "status": "implemented",
+      "evidence": "Read the transition curves and compare the implications of young and ageing cohorts in Niger and Japan."
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "lessons": [
+        "wanderung"
+      ],
+      "competence": "analysieren ökologische und anthropogene Ursachen von Migration, um so globale und regionale Dimensionen und Folgen zu erörtern und Handlungsmöglichkeiten zu erschließen.",
+      "status": "implemented",
+      "evidence": "Trace drought, tenure, networks and remittances in the Sahel and propose measures at origin and destination."
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "lessons": [
+        "flucht"
+      ],
+      "competence": "erläutern Auswirkungen von Flucht und Vertreibung an einem aktuellen Beispiel.",
+      "status": "implemented",
+      "evidence": "Relate displacement in Darfur to livelihoods and demand for schools and water in Chad."
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "lessons": [
+        "binnen"
+      ],
+      "competence": "analysieren und beurteilen Ursachen und Folgen demographischer Entwicklungen in Deutschland.",
+      "status": "implemented",
+      "evidence": "Contrast 2025 German interstate balances in Berlin and Brandenburg and test a claim about direct moves."
+    },
+    {
+      "track": "gA",
+      "lb": 5,
+      "lessons": [
+        "stadtmodell"
+      ],
+      "competence": "analysieren städtische Räume vor dem Hintergrund des raum-zeitlichen Wandels und überprüfen dabei die Aussagekraft stadtgeographischer Modelle.",
+      "status": "implemented",
+      "evidence": "Contrast rings, sectors and multiple nuclei. Test recentralisation against migration and natural change."
+    },
+    {
+      "track": "gA",
+      "lb": 5,
+      "lessons": [
+        "mega"
+      ],
+      "competence": "erörtern Probleme und Herausforderungen von Megastädten.",
+      "status": "implemented",
+      "evidence": "Assess insecure housing, drainage and informal employment in Lagos and compare Tokyo’s retention infrastructure."
+    },
+    {
+      "track": "gA",
+      "lb": 5,
+      "lessons": [
+        "global"
+      ],
+      "competence": "erläutern die Bedeutung von Global Cities im Kontext der Globalisierung.",
+      "status": "implemented",
+      "evidence": "Trace a cross-border mandate and financing and explain what office networks can measure."
+    },
+    {
+      "track": "gA",
+      "lb": 5,
+      "lessons": [
+        "quartier"
+      ],
+      "competence": "erörtern Chancen und Probleme nachhaltiger Stadtentwicklung und legen eigene Mitgestaltungsmöglichkeiten dar.",
+      "status": "implemented",
+      "evidence": "Evaluate Vauban and propose a local participation process with an outcome check."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "lessons": [
+        "karten",
+        "feldarbeit"
+      ],
+      "competence": "interpretieren differenziert physisch-geographische und thematische Karten, Wetterkarten, Diagramme, Bodenprofile sowie Bilder und Satellitenbilder.",
+      "status": "implemented",
+      "evidence": "Compare relief and land use, seasonal imagery, frontal symbols, isobars and horizons of a soil profile."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "lessons": [
+        "klimadiagramm"
+      ],
+      "competence": "erläutern regionale Ausprägungen des Klimas anhand von Klimadiagrammen.",
+      "status": "implemented",
+      "evidence": "Explain the dry Mediterranean summer using the temperature curve, rainfall bars and the monthly aridity threshold."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "lessons": [
+        "methoden",
+        "feldarbeit"
+      ],
+      "competence": "analysieren und erstellen selbstständig Strukturskizzen zu vernetzten Inhalten und visualisieren Wirkungszusammenhänge.",
+      "status": "implemented",
+      "evidence": "Sketch signed links and develop a testable rain and soil profile interpretation."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "lessons": [
+        "daten",
+        "disparitaeten"
+      ],
+      "competence": "interpretieren und bewerten Strukturdaten, Daten aus Statistiken sowie Indices und erstellen daraus eigene graphische Darstellungen, ggf. mit GIS.",
+      "status": "implemented",
+      "evidence": "Plot two index series and compare weighted rates. A GIS is optional and is not included."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "lessons": [
+        "feldarbeit",
+        "methoden"
+      ],
+      "competence": "transferieren Informationen aus verschiedenen Quellen in eigene graphische Darstellungen, z. B. in Kausalprofile, Blockbilder, Wirkungsgefüge, Modelle.",
+      "status": "implemented",
+      "evidence": "Create a causal profile from a frontal map and a soil section and mark uncertainties in the links."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "lessons": [
+        "methoden",
+        "karten"
+      ],
+      "competence": "wenden gezielt fachspezifische Strategien an, um komplexe Fragestellungen lösen zu können.",
+      "status": "implemented",
+      "evidence": "Plan paired urban temperature readings using comparable surfaces, locations and times."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "lessons": [
+        "methoden",
+        "stadtmodell",
+        "uebergang"
+      ],
+      "competence": "interpretieren vielschichtige Modelle und bewerten deren Aussagekraft.",
+      "status": "implemented",
+      "evidence": "Test city models against a transport axis and a secondary centre. Explain the limits of a demographic model."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "lessons": [
+        "methoden",
+        "feldarbeit"
+      ],
+      "competence": "recherchieren zu ausgewählten aktuellen geographischen Fragestellungen mithilfe von Fachliteratur.",
+      "status": "supported",
+      "evidence": "The exercise specifies a literature search with study area, year and method. Students locate and assess the paper themselves."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "lessons": [
+        "feldarbeit"
+      ],
+      "competence": "entwickeln anhand von Experimenten bzw. Materialien Hypothesen aus geographischer Perspektive und überprüfen diese.",
+      "status": "supported",
+      "evidence": "The comparison of two plots prompts a counterexample to the clay hypothesis. Actual field trials and data collection require supervision."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "lessons": [
+        "methoden"
+      ],
+      "competence": "präsentieren aus verschiedenen Materialien gewonnene geographische Erkenntnisse unter Einbeziehung unterschiedlicher, ggf. digitaler, Medien.",
+      "status": "supported",
+      "evidence": "The presentation brief links a location map, a chart and a limitation. Live delivery remains classroom work."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "lessons": [
+        "methoden",
+        "feldarbeit"
+      ],
+      "competence": "beteiligen sich an Planung, Gestaltung und Durchführung von mindestens zwei Exkursionstagen in Jahrgangsstufe 12 oder 13 und wenden dabei geographische Arbeitstechniken vor Ort an.",
+      "status": "supported",
+      "evidence": "Plan two linked days of mapping and infiltration tests in Grade 12 or 13. The school leads both field days."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "lessons": [
+        "disparitaeten"
+      ],
+      "competence": "bewerten die Aussagekraft verschiedener Indikatoren zur Beurteilung der wirtschaftlichen und sozialen Entwicklung von Staaten und erläutern Disparitäten auf unterschiedlichen Maßstabsebenen.",
+      "status": "implemented",
+      "evidence": "Compare HDI components, income, national averages and access within a country."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "lessons": [
+        "lieferketten"
+      ],
+      "competence": "analysieren und problematisieren Abhängigkeiten und Risiken der globalen wirtschaftlichen Vernetzung.",
+      "status": "implemented",
+      "evidence": "Calculate a shortfall during port closure and compare inventory with an independent route."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "lessons": [
+        "disparitaeten"
+      ],
+      "competence": "recherchieren und vergleichen Daten zum Entwicklungsstand und Entwicklungsprozess verschiedener Länder.",
+      "status": "supported",
+      "evidence": "A worked time series supports a comparison of India and Germany. Fetching a common UNDP release remains independent research."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "lessons": [
+        "entwicklung",
+        "standorte"
+      ],
+      "competence": "begründen Entwicklungsunterschiede vor dem Hintergrund aktueller Entwicklungstheorien.",
+      "status": "implemented",
+      "evidence": "Compare fragmentation with a production network explanation of local upgrading through a shared lab."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "lessons": [
+        "entwicklung",
+        "standorte"
+      ],
+      "competence": "stellen Zielsetzungen unterschiedlicher Entwicklungsstrategien dar und erörtern deren Umsetzung an Beispielen.",
+      "status": "implemented",
+      "evidence": "Contrast infrastructure and training in a textile region with tax incentives and regional research capacity in Germany."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "lessons": [
+        "standorte"
+      ],
+      "competence": "untersuchen den Einfluss der Globalisierung auf ausgewählte Wirtschaftsräume in Deutschland.",
+      "status": "implemented",
+      "evidence": "Assess the Munich cluster and supplier dependence using a relocation scenario and a regional comparison plan."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "lessons": [
+        "fernreisen"
+      ],
+      "competence": "analysieren durch den Ferntourismus ausgelöste Veränderungen in Quell- und Zielgebieten, um so die Auswirkungen touristischer Erschließung kritisch zu hinterfragen.",
+      "status": "implemented",
+      "evidence": "Follow payments between the source market and Bali and weigh jobs against water and land pressures."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "lessons": [
+        "reisewandel"
+      ],
+      "competence": "erfassen den Strukturwandel ausgewählter deutscher Tourismusregionen und erörtern unter dem Leitbild der Nachhaltigkeit zukunftsfähige Tourismuskonzepte.",
+      "status": "implemented",
+      "evidence": "Compare German coastal and Alpine seasonality and test visitor growth against traffic intensity."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "lessons": [
+        "fernreisen",
+        "reisewandel"
+      ],
+      "competence": "diskutieren und reflektieren Auswirkungen verschiedener Tourismusformen, insbesondere hinsichtlich Nachhaltigkeit, und leiten Richtlinien für eigenes Handeln bei Reisen ab.",
+      "status": "implemented",
+      "evidence": "Derive a personal travel rule from emissions, local income and access to sensitive sites."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "lessons": [
+        "digital",
+        "fernreisen"
+      ],
+      "competence": "hinterfragen mediale Raumdarstellungen sowie eigene Raumwahrnehmungen und diskutieren die räumliche Bedeutung der Digitalisierung.",
+      "status": "implemented",
+      "evidence": "Distinguish image selection from platform ranking and isolate a holiday effect with a comparison site."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "lessons": [
+        "reichweite",
+        "extrem"
+      ],
+      "competence": "zeigen die Diskrepanz von globalem Potenzial und weltweitem Verbrauch von Rohstoffen auf und begründen aus dem Wissen um deren Begrenztheit die Notwendigkeit eines nachhaltigen Ressourcenmanagements.",
+      "status": "implemented",
+      "evidence": "Contrast shale gas and bitumen recovery, reserve assumptions and demand reduction."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "lessons": [
+        "lithium",
+        "pipeline"
+      ],
+      "competence": "informieren sich über globale und regionale Rohstoffströme, Energienetze und Transportwege, um wirtschaftliche, geopolitische und ökologische Zusammenhänge darzustellen und zu problematisieren.",
+      "status": "supported",
+      "evidence": "Map a gas corridor, local distribution and lithium payments. Learners independently verify current flows and market data."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "lessons": [
+        "extrem"
+      ],
+      "competence": "analysieren Herausforderungen des Rohstoffabbaus in Extremräumen und diskutieren dessen Notwendigkeit.",
+      "status": "implemented",
+      "evidence": "Weigh permafrost instability, livelihood risks, decommissioning and demand in a northern development proposal."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "lessons": [
+        "strom"
+      ],
+      "competence": "beurteilen die Bedeutung ausgewählter regenerativer Energieträger vor dem Hintergrund der zukünftigen Energieversorgung und von Klimazielen.",
+      "status": "implemented",
+      "evidence": "Calculate hourly residual demand and weigh wind and solar against storage, grid access and emissions."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "lessons": [
+        "konzern"
+      ],
+      "competence": "diskutieren die geopolitische Bedeutung von Rohstoffabbau durch transnationale Unternehmen.",
+      "status": "implemented",
+      "evidence": "Negotiate terms of a cobalt supply contract with competing producer, community and importer interests."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "lessons": [
+        "strom",
+        "mobilitaet"
+      ],
+      "competence": "erörtern Möglichkeiten eines nachhaltigen Energiemanagements in Deutschland sowie in der eigenen Region und leiten daraus regionale und persönliche Handlungsoptionen ab.",
+      "status": "supported",
+      "evidence": "The worked example prepares a regional grid check and a household plan. Verification against the local network stays with learners."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "lessons": [
+        "mobilitaet"
+      ],
+      "competence": "erörtern nachhaltige Mobilitätskonzepte und diskutieren damit verbundene Problemstellungen.",
+      "status": "implemented",
+      "evidence": "Compare bus service options and calculate how the charging window affects average depot power."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "lessons": [
+        "uebergang"
+      ],
+      "competence": "vergleichen demographische Strukturen und Prozesse in Ländern unterschiedlichen Entwicklungsstands und legen exemplarisch globale und regionale Auswirkungen der unterschiedlichen Entwicklungsdynamik der Weltbevölkerung dar.",
+      "status": "implemented",
+      "evidence": "Read the transition curves and compare the implications of young and ageing cohorts in Niger and Japan."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "lessons": [
+        "prognose",
+        "uebergang"
+      ],
+      "competence": "stellen ausgewählte demographische Strukturen auf globaler, nationaler und regionaler Ebene dar und beurteilen die Aussagekraft von Prognosen und Modellen.",
+      "status": "implemented",
+      "evidence": "Compare cohort effects across scales and test local migration assumptions against a global population constraint."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "lessons": [
+        "familie"
+      ],
+      "competence": "legen sozialgeographische Auswirkungen der Demographie im Wandel dar.",
+      "status": "implemented",
+      "evidence": "Explain how care work, female employment and childcare provision affect pension contributions."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "lessons": [
+        "wanderung"
+      ],
+      "competence": "analysieren ökologische und anthropogene Ursachen von Migration, um so globale und regionale Dimensionen und Folgen zu erörtern und Handlungsmöglichkeiten zu erschließen.",
+      "status": "implemented",
+      "evidence": "Trace drought, tenure, networks and remittances in the Sahel and propose measures at origin and destination."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "lessons": [
+        "flucht",
+        "politik"
+      ],
+      "competence": "erläutern Auswirkungen von Flucht und Vertreibung an zwei aktuellen Beispielen und diskutieren deren mediale Darstellung.",
+      "status": "implemented",
+      "evidence": "Compare displacement from Sudan and Ukraine and examine framing in images and registered counts."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "lessons": [
+        "politik"
+      ],
+      "competence": "nehmen Stellung zu politischen Implikationen von Migration.",
+      "status": "implemented",
+      "evidence": "Take a position on conditional aid using local capacity, international coordination and protection criteria."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "lessons": [
+        "binnen",
+        "prognose"
+      ],
+      "competence": "analysieren und beurteilen Ursachen und Folgen demographischer Entwicklungen in Deutschland und bewerten unterschiedliche Prognoseszenarien.",
+      "status": "implemented",
+      "evidence": "Combine observed interstate balances with two model district projections and discuss school planning."
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "lessons": [
+        "stadtmodell"
+      ],
+      "competence": "analysieren städtische Räume vor dem Hintergrund des raum-zeitlichen Wandels und überprüfen dabei die Aussagekraft stadtgeographischer Modelle.",
+      "status": "implemented",
+      "evidence": "Contrast rings, sectors and multiple nuclei. Test recentralisation against migration and natural change."
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "lessons": [
+        "mega"
+      ],
+      "competence": "erörtern Probleme und Herausforderungen von Megastädten und diskutieren zukunftsweisende Lösungsansätze.",
+      "status": "implemented",
+      "evidence": "Compare in-place upgrading with relocation and test the transferability of Tokyo infrastructure to Lagos."
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "lessons": [
+        "global"
+      ],
+      "competence": "erläutern die Bedeutung von Global Cities im Kontext der Globalisierung.",
+      "status": "implemented",
+      "evidence": "Trace a cross-border mandate and financing and explain what office networks can measure."
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "lessons": [
+        "stadtlabor"
+      ],
+      "competence": "recherchieren und präsentieren aktuelle Entwicklungen in urbanen Räumen.",
+      "status": "supported",
+      "evidence": "Prepare two municipal case studies with before-and-after charts. Finding current material and presenting to peers are classroom tasks."
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "lessons": [
+        "quartier"
+      ],
+      "competence": "erörtern Chancen und Probleme nachhaltiger Stadtentwicklung und legen an einem Beispiel die Bedeutung gelungenen Bürgerengagements dar.",
+      "status": "implemented",
+      "evidence": "Explain the role of Forum Vauban and propose accessible consultation with documented influence."
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "lessons": [
+        "hitze"
+      ],
+      "competence": "analysieren das Ökosystem Stadt vor dem Hintergrund sich ändernder Klimabedingungen.",
+      "status": "implemented",
+      "evidence": "Calculate runoff after unsealing and compare tree cover and community gardening under heat stress."
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "lessons": [
+        "image"
+      ],
+      "competence": "diskutieren die Imageorientierung von Städten unter Aspekten der Nachhaltigkeit am Beispiel ausgewählter Projekte.",
+      "status": "implemented",
+      "evidence": "Compare post-event land use in London and Dubai against access, resource use and an alternative investment."
+    }
+  ],
+  "contents": [
+    {
+      "track": "gA",
+      "lb": 2,
+      "lessons": [
+        "disparitaeten"
+      ],
+      "content": "Voraussetzungen und Merkmale einer globalisierten Wirtschaft, Indikatoren für Entwicklung zur Differenzierung der Staaten"
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "lessons": [
+        "lieferketten"
+      ],
+      "content": "wirtschaftliche Abhängigkeiten und Risiken in einer globalisierten Welt, z. B. globale Lieferketten"
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "lessons": [
+        "entwicklung"
+      ],
+      "content": "Gründe für Unterentwicklung, Theorie der fragmentierenden Entwicklung"
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "lessons": [
+        "entwicklung"
+      ],
+      "content": "ausgewählte Entwicklungsstrategien, u. a. Ziele für nachhaltige Entwicklung, Umsetzung an einem Beispiel"
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "lessons": [
+        "fernreisen"
+      ],
+      "content": "Ferntourismus in Entwicklungs- und Schwellenländern: Chancen und Risiken der touristischen Erschließung, Auswirkungen auf Quell- und Zielgebiete, Aspekte der Nachhaltigkeit im Ferntourismus am Raumbeispiel Südostasiens oder an einem anderen, geeigneten Raumbeispiel"
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "lessons": [
+        "reisewandel"
+      ],
+      "content": "Tourismus in Deutschland vor dem Hintergrund veränderter Reisegewohnheiten, nachhaltiger Tourismus"
+    },
+    {
+      "track": "gA",
+      "lb": 3,
+      "lessons": [
+        "reichweite",
+        "lithium"
+      ],
+      "content": "Rohstofflagerstätten mit weltwirtschaftlicher Bedeutung: Verbreitung, Verfügbarkeit, Reichweite, Chancen und Probleme der Erschließung unkonventioneller Lagerstätten an einem Beispiel; Möglichkeit der Substitution von Rohstoffen"
+    },
+    {
+      "track": "gA",
+      "lb": 3,
+      "lessons": [
+        "lithium"
+      ],
+      "content": "Rohstoffabbau in Entwicklungsländern an einem Beispiel, z. B. Seltene Erden, Lithium; Vermarktung, Konfliktpotenzial"
+    },
+    {
+      "track": "gA",
+      "lb": 3,
+      "lessons": [
+        "pipeline"
+      ],
+      "content": "wirtschaftliche, geopolitische und ökologische Aspekte eines Pipelinenetzes"
+    },
+    {
+      "track": "gA",
+      "lb": 3,
+      "lessons": [
+        "strom"
+      ],
+      "content": "Beitrag regenerativer Energien zur Erfüllung von Klimazielen in Deutschland, aktuelle Maßnahmen zur nachhaltigen Energieversorgung in Deutschland"
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "lessons": [
+        "uebergang"
+      ],
+      "content": "Bevölkerungsentwicklung in Ländern unterschiedlichen Entwicklungsstands: Modell des demographischen Übergangs, natürliche Bevölkerungsbewegungen, Ursachen und Folgen regional unterschiedlicher Verteilung, Entwicklung und Auswirkungen der Altersstruktur der Bevölkerung"
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "lessons": [
+        "wanderung"
+      ],
+      "content": "Formen und Ursachen von Migration auf unterschiedlichen Maßstabsebenen und deren Rückwirkungen auf Quell- und Zielgebiete"
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "lessons": [
+        "flucht"
+      ],
+      "content": "Ursachen und Auswirkungen von Flucht und Vertreibung an einem aktuellen Beispiel"
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "lessons": [
+        "binnen"
+      ],
+      "content": "Bevölkerungsentwicklung und überregionale Wanderungsbewegungen innerhalb Deutschlands: Ursachen und Auswirkungen jeweils am Beispiel eines ausgewählten Zu- und Abwanderungsgebiets"
+    },
+    {
+      "track": "gA",
+      "lb": 5,
+      "lessons": [
+        "stadtmodell",
+        "quartier"
+      ],
+      "content": "Verstädterung und Urbanisierung als Entwicklungsprozesse: Phasen der Verstädterung, Suburbanisierung, Reurbanisierung, Segregation, aktuelle Entwicklungen in urbanen Räumen und deren Auswirkungen an einem Beispiel, z. B. Smart Cities"
+    },
+    {
+      "track": "gA",
+      "lb": 5,
+      "lessons": [
+        "mega"
+      ],
+      "content": "Probleme und Herausforderungen von Megastädten in Ländern mit Entwicklungspotenzial, z. B. Slumbildung, Marginalisierung, informeller Sektor"
+    },
+    {
+      "track": "gA",
+      "lb": 5,
+      "lessons": [
+        "global"
+      ],
+      "content": "Global Cities als Entscheidungs-, Steuerungs- und Kontrollzentren"
+    },
+    {
+      "track": "gA",
+      "lb": 5,
+      "lessons": [
+        "quartier"
+      ],
+      "content": "nachhaltige Stadtentwicklung in Deutschland"
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "lessons": [
+        "disparitaeten"
+      ],
+      "content": "Voraussetzungen und Merkmale einer globalisierten Wirtschaft, Indikatoren für Entwicklung zur Differenzierung der Staaten"
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "lessons": [
+        "lieferketten"
+      ],
+      "content": "wirtschaftliche Abhängigkeiten und Risiken in einer globalisierten Welt, z. B. globale Lieferketten"
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "lessons": [
+        "disparitaeten"
+      ],
+      "content": "Entwicklungsstand und Entwicklungsprozess verschiedener Länder im Vergleich"
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "lessons": [
+        "entwicklung",
+        "standorte"
+      ],
+      "content": "Gründe für Unterentwicklung, verschiedene aktuelle Entwicklungstheorien, u. a. Theorie der fragmentierenden Entwicklung"
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "lessons": [
+        "entwicklung",
+        "standorte"
+      ],
+      "content": "ausgewählte Entwicklungsstrategien auf globaler und regionaler Ebene, Ziele für nachhaltige Entwicklung und Umsetzung an Beispielen"
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "lessons": [
+        "standorte"
+      ],
+      "content": "Einfluss der Globalisierung auf Deutschland: Standortfaktoren und Wirtschaftsdynamik in Wachstumsräumen, wirtschaftsräumliche Disparitäten in Deutschland"
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "lessons": [
+        "fernreisen"
+      ],
+      "content": "Ferntourismus in Entwicklungs- und Schwellenländern: Chancen und Risiken der touristischen Erschließung, Auswirkungen auf Quell- und Zielgebiete, Aspekte der Nachhaltigkeit im Ferntourismus am Raumbeispiel Südostasiens oder an einem anderen, geeigneten Raumbeispiel."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "lessons": [
+        "reisewandel"
+      ],
+      "content": "Tourismus in Deutschland vor dem Hintergrund veränderter Reisegewohnheiten, nachhaltiger Tourismus"
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "lessons": [
+        "digital",
+        "fernreisen"
+      ],
+      "content": "veränderte Raumwahrnehmung und Raumbedeutung durch die Digitalisierung"
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "lessons": [
+        "reichweite",
+        "extrem"
+      ],
+      "content": "Rohstofflagerstätten mit weltwirtschaftlicher Bedeutung: Verbreitung, Verfügbarkeit, Reichweite, Chancen und Probleme der Erschließung unkonventioneller Lagerstätten an zwei Beispielen; Möglichkeit der Substitution von Rohstoffen"
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "lessons": [
+        "lithium"
+      ],
+      "content": "Rohstoffabbau in Entwicklungsländern, z. B. Seltene Erden, Lithium; Vermarktung, Konfliktpotenzial"
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "lessons": [
+        "extrem"
+      ],
+      "content": "Herausforderungen des Rohstoffabbaus in Extremräumen"
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "lessons": [
+        "pipeline"
+      ],
+      "content": "wirtschaftliche, geopolitische und ökologische Aspekte eines Pipelinenetzes"
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "lessons": [
+        "strom"
+      ],
+      "content": "Beitrag regenerativer Energien zur Erfüllung von Klimazielen in Deutschland, aktuelle Maßnahmen zur nachhaltigen Energieversorgung"
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "lessons": [
+        "strom",
+        "mobilitaet"
+      ],
+      "content": "Maßnahmen eines nachhaltigen Ressourcenmanagements auf lokaler Ebene"
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "lessons": [
+        "mobilitaet"
+      ],
+      "content": "nachhaltige Mobilitätskonzepte und damit verbundene Herausforderungen bei der Energieerzeugung"
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "lessons": [
+        "uebergang"
+      ],
+      "content": "Bevölkerungsentwicklung in Ländern unterschiedlichen Entwicklungsstands: Modell des demographischen Übergangs, natürliche Bevölkerungsbewegungen, Ursachen und Folgen regional unterschiedlicher Verteilung, Entwicklung und Auswirkungen der Altersstruktur der Bevölkerung"
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "lessons": [
+        "familie"
+      ],
+      "content": "sozialgeographische Aspekte der Demographie im Wandel: Änderung der Familienstruktur, Stellung der Frau, Einflüsse auf die Arbeitswelt, Generationenvertrag, politische Steuerungsansätze und -instrumente"
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "lessons": [
+        "wanderung"
+      ],
+      "content": "Formen und Ursachen von Migration auf unterschiedlichen Maßstabsebenen und deren Rückwirkungen auf Quell- und Zielgebiete unterschiedlichen Entwicklungsstands"
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "lessons": [
+        "flucht",
+        "politik"
+      ],
+      "content": "Ursachen und Auswirkungen von Flucht und Vertreibung an zwei aktuellen Beispielen"
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "lessons": [
+        "politik"
+      ],
+      "content": "Steuerungsmöglichkeiten und geopolitische Dimension von Migrationsbewegungen, Bedeutung und Einfluss internationaler Organisationen"
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "lessons": [
+        "binnen"
+      ],
+      "content": "Bevölkerungsentwicklung und überregionale Wanderungsbewegungen innerhalb Deutschlands: Ursachen und Auswirkungen jeweils am Beispiel eines ausgewählten Zu- und Abwanderungsgebiets"
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "lessons": [
+        "prognose",
+        "uebergang"
+      ],
+      "content": "Bevölkerungswachstum und Tragfähigkeit der Erde, Bevölkerungsprognosen"
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "lessons": [
+        "stadtmodell",
+        "quartier",
+        "stadtlabor"
+      ],
+      "content": "Verstädterung und Urbanisierung als Entwicklungsprozesse: Phasen der Verstädterung, Suburbanisierung, Reurbanisierung, Segregation und Integration"
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "lessons": [
+        "mega"
+      ],
+      "content": "Probleme und Herausforderungen von Megastädten an Beispielen von Ländern unterschiedlichen Entwicklungsstands, z. B. Infrastruktur, Slumbildung, Marginalisierung, informeller Sektor; Lösungsansätze"
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "lessons": [
+        "global"
+      ],
+      "content": "Global Cities als Entscheidungs-, Steuerungs- und Kontrollzentren"
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "lessons": [
+        "stadtlabor"
+      ],
+      "content": "aktuelle Entwicklungen in urbanen Räumen und deren Auswirkungen an zwei Beispielen, z. B. Smart Cities, Boden-und Wohnraumpreisentwicklung, Urban Mining"
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "lessons": [
+        "quartier"
+      ],
+      "content": "Projekte nachhaltiger Stadtentwicklung, Bürgerbeteiligung"
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "lessons": [
+        "hitze"
+      ],
+      "content": "Ökosystem Stadt, Stadtklima im Wandel, städtische Begrünungskonzepte, Urban Gardening"
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "lessons": [
+        "image"
+      ],
+      "content": "Imageorientierung von Städten in verschiedenen Kulturräumen, z. B. Prestigebauten, Stadtmarketing, Megaevents"
+    }
+  ]
+}

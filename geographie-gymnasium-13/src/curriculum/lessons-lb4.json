@@ -1,0 +1,688 @@
+[
+  {
+    "id": "uebergang",
+    "lb": 4,
+    "title": "Warum Bevölkerungen unterschiedlich wachsen",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Die natürliche Bilanz ist die Differenz aus Geburten und Sterbefällen. Im Modell des demographischen Übergangs sind beide Raten zunächst hoch. Sinkt die Sterblichkeit durch bessere Versorgung vor der Geburtenrate, wächst die Bevölkerung rasch. Später sinkt häufig auch die Geburtenrate, etwa mit mehr Bildung und veränderter Alterssicherung.",
+      "Im Niger rücken viele junge Menschen ins Familienalter nach. In Japan erhöht eine ältere Bevölkerung den Pflegebedarf. Diese Altersstrukturen wirken auch bei veränderten Kinderzahlen nach. Arbeitsplätze und Wasserverfügbarkeit bündeln Siedlungen etwa entlang von Flüssen. Globale Mittelwerte verdecken den regionalen Schul- und Wohnbedarf."
+    ],
+    "workedExample": "Bei 30 Geburten und zwölf Sterbefällen je 1 000 beträgt der natürliche Zuwachs 18 je 1 000 oder 1,8 % im Jahr. Abwanderung kann diesen Zuwachs abschwächen.",
+    "takeaway": "Lies Raten, Altersaufbau und Wanderung gemeinsam. Der Modellverlauf ist kein fester Fahrplan.",
+    "sourceIds": [
+      "pop",
+      "de"
+    ],
+    "quiz": {
+      "question": "Wann ist im Übergangsmodell der natürliche Zuwachs besonders hoch?",
+      "answer": "Bei hoher Geburtenrate und bereits niedriger Sterberate.",
+      "wrong": [
+        "Wenn beide Raten gleich hoch sind.",
+        "Wenn die Sterberate die Geburtenrate übertrifft."
+      ],
+      "explanation": "Entscheidend ist der Abstand beider Raten."
+    },
+    "transferCheck": {
+      "question": "Warum kann die Bevölkerung bei sinkender Kinderzahl je Frau zunächst weiter wachsen?",
+      "answer": "Viele Menschen erreichen gleichzeitig das Familienalter.",
+      "wrong": [
+        "Weniger Kinder erhöhen sofort die Zahl der Geburten.",
+        "Eine junge Bevölkerung hat keine Sterbefälle."
+      ],
+      "explanation": "Große Elternjahrgänge können den Rückgang je Person überwiegen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Bewegung oder Bestand?",
+      "instruction": "Ordne jeder Aussage die passende Kategorie zu. Prüfe danach deine Entscheidung.",
+      "categories": [
+        "Natürliche Bilanz",
+        "Wanderung",
+        "Altersstruktur"
+      ],
+      "entries": [
+        {
+          "text": "Mehr Geburten als Sterbefälle.",
+          "target": 0,
+          "feedback": "Hier zählen Lebensereignisse."
+        },
+        {
+          "text": "Auszubildende ziehen zu.",
+          "target": 1,
+          "feedback": "Der Wohnort wechselt."
+        },
+        {
+          "text": "Ein Drittel ist unter 15 Jahre alt.",
+          "target": 2,
+          "feedback": "Das ist ein Bestandsanteil."
+        }
+      ],
+      "conclusion": "Lies Raten, Altersaufbau und Wanderung gemeinsam. Der Modellverlauf ist kein fester Fahrplan."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ermittle die natürliche Änderung bei 50 000 Menschen und den Raten im Beispiel.",
+        "hints": [
+          "Wie viele Tausendergruppen gibt es?",
+          "Nutze den Abstand."
+        ],
+        "model": "50 mal 18 ergibt 900 zusätzliche Personen im Jahr. Für die gesamte Änderung fehlt die Wanderungsbilanz.",
+        "criteria": [
+          "Bezugsgröße genutzt",
+          "Differenz berechnet",
+          "Grenze genannt"
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile die Forderung nach demselben Ausbauprogramm für Niger und Japan, wenn weltweit die Bevölkerung wächst.",
+        "hints": [
+          "Denke an Altersanteile.",
+          "Prüfe regionale Unterschiede."
+        ],
+        "model": "Junge Regionen brauchen oft zusätzliche Schulen, ältere mehr Pflegeangebote. Ich würde lokale Jahrgänge und Erreichbarkeit prüfen. Die weltweite Zunahme sagt darüber wenig aus.",
+        "criteria": [
+          "Zwei Bedarfe erklärt",
+          "Maßstab gewechselt",
+          "Modell begrenzt"
+        ]
+      }
+    },
+    "diagram": [
+      "Sterblichkeit sinkt",
+      "Große Jahrgänge",
+      "Folgebedarf"
+    ],
+    "lab": "saldo"
+  },
+  {
+    "id": "wanderung",
+    "lb": 4,
+    "title": "Bleiben, pendeln oder umziehen?",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Migration bezeichnet eine Verlagerung des gewöhnlichen Wohnorts. Binnenmigration bleibt innerhalb eines Staats, internationale Migration überschreitet eine Staatsgrenze. Tägliches Pendeln verändert den Wohnort gewöhnlich nicht. Auch zeitlich begrenzte Migration kann Haushalte über große Distanzen verbinden.",
+      "Im Sahel können Trockenphasen Erträge mindern. Bodenrechte, Preise und fehlende Kredite beeinflussen, ob ein Haushalt ausweicht. Kontakte am Ziel erleichtern den Umzug. Gerade wer wenig Geld besitzt, kann trotz hoher Belastung kaum reisen. Push- und Pull-Faktoren erklären daher nur einen Teil."
+    ],
+    "workedExample": "Im Modell zieht ein Familienmitglied in eine Regionalstadt und schickt Geld zurück. Das stabilisiert den Einkauf im Dorf, doch bei der Ernte fehlt Arbeitskraft. Am Ziel wachsen Nachfrage und Bedarf an bezahlbaren Zimmern.",
+    "takeaway": "Verbinde Motive mit Handlungsspielräumen und Rückwirkungen auf beide Orte.",
+    "sourceIds": [
+      "pop",
+      "sdg"
+    ],
+    "quiz": {
+      "question": "Was unterscheidet Binnenmigration von täglichem Pendeln?",
+      "answer": "Der gewöhnliche Wohnort wird innerhalb des Landes verlegt.",
+      "wrong": [
+        "Der Arbeitsweg ist besonders lang.",
+        "Eine Staatsgrenze wird überschritten."
+      ],
+      "explanation": "Maßgeblich ist der Wohnortwechsel."
+    },
+    "transferCheck": {
+      "question": "Warum kann eine schwere Erntekrise Fernmigration erschweren?",
+      "answer": "Ersparnisse für Fahrt und Unterkunft fehlen.",
+      "wrong": [
+        "Steigende Lebensmittelpreise finanzieren automatisch die Abreise aller Haushalte.",
+        "Niedrigere Erträge senken den Anreiz, Einkommen außerhalb zu suchen."
+      ],
+      "explanation": "Ein starker Anlass schafft noch keine Möglichkeit zum Umzug."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Ein Haushalt im Sahel",
+      "instruction": "Ordne jeder Aussage die passende Kategorie zu. Prüfe danach deine Entscheidung.",
+      "categories": [
+        "Ökologischer Druck",
+        "Institutionelle Hürde",
+        "Netzwerk"
+      ],
+      "entries": [
+        {
+          "text": "Die Regenzeit fällt sehr kurz aus.",
+          "target": 0,
+          "feedback": "Das Wetter betrifft den Anbau."
+        },
+        {
+          "text": "Eine Familie darf keinen anderen Acker pachten.",
+          "target": 1,
+          "feedback": "Zugangsregeln begrenzen Anpassung."
+        },
+        {
+          "text": "Eine Tante vermittelt ein Zimmer.",
+          "target": 2,
+          "feedback": "Kontakte senken Startkosten."
+        }
+      ],
+      "conclusion": "Verbinde Motive mit Handlungsspielräumen und Rückwirkungen auf beide Orte."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Zeige im Pfeildiagramm zwei gegenläufige Ströme und eine Folge im Dorf.",
+        "hints": [
+          "Wer zieht wohin?",
+          "Was fließt zurück?"
+        ],
+        "model": "Eine Person zieht vom Dorf in die Stadt, Geld fließt zurück. Einkommen wird breiter gestreut, doch Arbeitskraft fehlt saisonal.",
+        "criteria": [
+          "Personenstrom gezeigt",
+          "Geldstrom gezeigt",
+          "Folge erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Prüfe die Behauptung, Bewässerung allein verhindere internationale Migration. Ergänze eine Maßnahme am Ziel.",
+        "hints": [
+          "Welche Motive bleiben?",
+          "Denke an Wohnraum."
+        ],
+        "model": "Bewässerung kann Ernten sichern, aber Ausbildungswünsche und Netzwerke bestehen weiter. Mehr Einkommen kann eine Reise erst finanzieren. Am Ziel erleichtern Wohnberatung und erschwingliche Zimmer den Start.",
+        "criteria": [
+          "Mehrere Ursachen verknüpft",
+          "Gegenwirkung benannt",
+          "Maßnahme abgeleitet"
+        ]
+      }
+    },
+    "diagram": [
+      "Ertragsausfall",
+      "Entscheidung",
+      "Rücküberweisung"
+    ]
+  },
+  {
+    "id": "flucht",
+    "lb": 4,
+    "title": "Sudan und Ukraine – Fluchtwege lesen",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Gewalt und Verfolgung können Menschen zum Verlassen ihres Wohnorts zwingen. Binnenvertriebene bleiben im eigenen Staat. Ein Grenzübertritt ändert die räumliche Kategorie. Den rechtlichen Status einer einzelnen Person kannst du aus einer Karte allein nicht ableiten.",
+      "Seit 2023 hat der Krieg im Sudan Menschen unter anderem aus Darfur innerhalb des Landes und in den Tschad vertrieben. Familien verlieren Zugang zu Feldern und Schulen. In Aufnahmeorten wächst der Bedarf an Wasser und Unterricht. Vergleiche dazu die Ukraine seit der russischen Vollinvasion 2022. Zerstörte Infrastruktur und Trennungen belasten Familien, auch bei Flucht nach Polen."
+    ],
+    "workedExample": "Ein Bericht zählt Grenzübertritte im Monat, eine Karte die registrierten Menschen am Monatsende. Mehrfachübertritte, Rückkehr und verschiedene Stichtage erklären, warum die Werte abweichen. Prüfe bei UNHCR jeweils Gebiet, Datum und Definition.",
+    "takeaway": "Unterscheide Personenbestand, Bewegungen und das im Bild sichtbare Einzelereignis.",
+    "sourceIds": [
+      "sudan",
+      "ukraine"
+    ],
+    "quiz": {
+      "question": "Was kennzeichnet Binnenvertreibung?",
+      "answer": "Erzwungener Ortswechsel innerhalb des eigenen Staats.",
+      "wrong": [
+        "Jede freiwillige berufliche Versetzung.",
+        "Nur die Flucht in einen Nachbarstaat."
+      ],
+      "explanation": "Zwang und Verbleib innerhalb der Grenze gehören zusammen."
+    },
+    "transferCheck": {
+      "question": "Warum sind Grenzübertritte keine verlässliche Zahl dauerhaft aufgenommener Menschen?",
+      "answer": "Mehrfachbewegungen und Rückkehr können enthalten sein.",
+      "wrong": [
+        "Jede Person überschreitet nur einmal die Grenze.",
+        "Ein Monatswert misst immer den Bestand am Jahresende."
+      ],
+      "explanation": "Eine Bewegung ist ein Ereignis, der Bestand bezieht sich auf einen Stichtag."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Material aus einem Lagebericht",
+      "instruction": "Ordne jeder Aussage die passende Kategorie zu. Prüfe danach deine Entscheidung.",
+      "categories": [
+        "Binnenvertreibung",
+        "Grenzübertritt",
+        "Aufnahmefolge"
+      ],
+      "entries": [
+        {
+          "text": "Eine Familie flieht von Darfur in einen anderen Landesteil des Sudan.",
+          "target": 0,
+          "feedback": "Sie bleibt im Staat."
+        },
+        {
+          "text": "Eine Familie erreicht aus der Ukraine Polen.",
+          "target": 1,
+          "feedback": "Hier wechselt das Land."
+        },
+        {
+          "text": "Eine Schule richtet zusätzliche Lerngruppen ein.",
+          "target": 2,
+          "feedback": "Der lokale Bedarf steigt."
+        }
+      ],
+      "conclusion": "Unterscheide Personenbestand, Bewegungen und das im Bild sichtbare Einzelereignis."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre für Darfur und den Tschad je eine Folge der Flucht. Nutze die Karte.",
+        "hints": [
+          "Welche Grenze liegt dazwischen?",
+          "Unterscheide Ausgangs- und Aufnahmegebiet."
+        ],
+        "model": "In Darfur können Felder unbestellt bleiben. Jenseits der westlichen Grenze im Tschad benötigen ankommende Familien Wasser und Schulplätze.",
+        "criteria": [
+          "Räume lokalisiert",
+          "Ursache verbunden",
+          "Zwei Folgen erläutert"
+        ]
+      },
+      "2": {
+        "prompt": "Vergleiche ein Foto aus einem Transitort im Tschad mit einer UNHCR-Karte zur Ukraine. Entwickle eine faire Bildunterschrift und einen Quellencheck.",
+        "hints": [
+          "Welche Personen fehlen im Bild?",
+          "Prüfe Datum und Bezugsraum."
+        ],
+        "model": "Das Foto zeigt Ankommende an einem bestimmten Ort und Tag. Es lässt Binnenvertriebene unsichtbar. Die Karte kann registrierte Bestände nach Staat zeigen, verdeckt aber Einzelschicksale. Ich prüfe Stichtage und vermeide einen Größenvergleich aus dem Foto.",
+        "criteria": [
+          "Beide Fälle genutzt",
+          "Auswahl erklärt",
+          "Grenze formuliert"
+        ]
+      }
+    },
+    "diagram": [
+      "Vertreibung",
+      "Aufnahme",
+      "Versorgung"
+    ]
+  },
+  {
+    "id": "binnen",
+    "lb": 4,
+    "title": "Berlin verliert, Brandenburg gewinnt?",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "paragraphs": [
+      "Die deutsche Binnenwanderung verteilt Menschen zwischen Regionen um. Ausbildungsorte ziehen oft junge Erwachsene an. Bezahlbarer Wohnraum, Platzbedarf und Bahnanschluss können Familien ins Umland ziehen. Alterung, niedrige Geburtenzahlen und internationale Zuwanderung wirken zusätzlich.",
+      "Laut Destatis verlor Berlin 2025 im Saldo mit anderen Bundesländern 12 486 Personen. Brandenburg gewann 9 044. Das sind getrennte Länderbilanzen. Über direkte Umzüge zwischen beiden Ländern gibt erst eine Herkunft-Ziel-Matrix Auskunft."
+    ],
+    "workedExample": "Brandenburg verzeichnete 51 868 Zuzüge aus anderen Bundesländern und 42 824 Fortzüge dorthin. Die Differenz ist positiv. Für einen wachsenden Pendlerort könnten zusätzliche Klassenräume und dichtere Zugtakte nötig werden.",
+    "takeaway": "Ein Binnenwanderungssaldo erklärt weder die gesamte Bevölkerungsänderung noch die genaue Herkunft.",
+    "sourceIds": [
+      "wander",
+      "de",
+      "atlas"
+    ],
+    "quiz": {
+      "question": "Wie berechnest du den Wanderungssaldo eines Gebiets?",
+      "answer": "Zuzüge minus Fortzüge.",
+      "wrong": [
+        "Zuzüge plus Fortzüge.",
+        "Geburten minus Sterbefälle."
+      ],
+      "explanation": "Die Differenz zeigt den Nettogewinn oder Nettoverlust durch Wanderung."
+    },
+    "transferCheck": {
+      "question": "Belegt ein negativer Binnenwanderungssaldo Berlins einen Rückgang der Gesamtbevölkerung?",
+      "answer": "Nein, der Außenwanderungssaldo und die natürliche Bilanz fehlen.",
+      "wrong": [
+        "Ja, die Binnenwanderung umfasst alle Geburten.",
+        "Ja, die Nachbarländer wachsen entsprechend."
+      ],
+      "explanation": "Weitere Komponenten können den Verlust ausgleichen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Drei Aussagen über das Umland",
+      "instruction": "Ordne jeder Aussage die passende Kategorie zu. Prüfe danach deine Entscheidung.",
+      "categories": [
+        "Befund",
+        "Hypothese",
+        "Planung"
+      ],
+      "entries": [
+        {
+          "text": "Brandenburgs Binnenwanderungssaldo war 2025 positiv.",
+          "target": 0,
+          "feedback": "Das belegt die Tabelle."
+        },
+        {
+          "text": "Günstigere Mieten gaben den Ausschlag.",
+          "target": 1,
+          "feedback": "Dafür bräuchtest du Motivdaten."
+        },
+        {
+          "text": "Eine Gemeinde bestellt zusätzliche Busse.",
+          "target": 2,
+          "feedback": "Das ist eine Reaktion."
+        }
+      ],
+      "conclusion": "Ein Binnenwanderungssaldo erklärt weder die gesamte Bevölkerungsänderung noch die genaue Herkunft."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Berechne aus den Brandenburger Zahlen Saldo und Summe der Wanderungsfälle. Erkläre den Unterschied.",
+        "hints": [
+          "Bilde Differenz und Summe.",
+          "Zähle Bewegungen."
+        ],
+        "model": "Der Saldo beträgt 9 044, das Volumen 94 692 Fälle. Gegenläufige Bewegungen heben sich nur im Saldo auf.",
+        "criteria": [
+          "Differenz gebildet",
+          "Summe gebildet",
+          "Bedeutung erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Bewerte die These, alle Nettoverluste Berlins seien Gewinne Brandenburgs. Leite je eine Planungsfrage ab.",
+        "hints": [
+          "Prüfe die übrigen Länder.",
+          "Welche Altersgruppen ziehen um?"
+        ],
+        "model": "Die Salden umfassen auch Umzüge zwischen jedem dieser Länder und anderen Bundesländern. Eine Matrix nach Alter müsste direkte Umzüge zeigen. Berlin sollte den Bedarf an Familienwohnungen prüfen, Brandenburg die Schulwege in Zuzugsorten.",
+        "criteria": [
+          "Fehlschluss benannt",
+          "Zusatzdaten verlangt",
+          "Beide Räume berücksichtigt"
+        ]
+      }
+    },
+    "diagram": [
+      "Wohnkosten",
+      "Umzug",
+      "Pendelverkehr"
+    ]
+  },
+  {
+    "id": "prognose",
+    "lb": 4,
+    "title": "Wie belastbar sind Bevölkerungsszenarien?",
+    "tracks": [
+      "eA"
+    ],
+    "paragraphs": [
+      "Eine Bevölkerungsvorausberechnung lässt Altersgruppen vorrücken und setzt Annahmen zu Sterblichkeit, Geburten und Migration. Große Jahrgänge prägen nahe Entwicklungen. Langfristig summieren sich Unterschiede in den Annahmen. Weltweit gleichen sich grenzüberschreitende Wanderungen rechnerisch aus, im einzelnen Kreis nicht.",
+      "Tragfähigkeit beschreibt, wie viele Menschen ein Raum bei einem bestimmten Verbrauch und einer bestimmten Technik dauerhaft versorgen kann. Handel verlagert Flächen- und Wasserbedarf. Verteilung, Ernährungsweisen und Bodenschutz verändern die Antwort. Eine feste globale Obergrenze folgt aus keiner Bevölkerungskurve."
+    ],
+    "workedExample": "Ein Kreis mit 10 000 Menschen verliert jährlich natürlich 80. Bei jährlich 40 Wanderungsgewinn bleiben nach zehn Jahren 9 600, bei 130 dagegen 10 500. Das lineare Modell lässt Rückwirkungen der Altersstruktur aus.",
+    "takeaway": "Eine Projektion gilt unter benannten Annahmen. Variiere sie vor einer Entscheidung.",
+    "sourceIds": [
+      "pop",
+      "de"
+    ],
+    "quiz": {
+      "question": "Welche drei Prozesse braucht eine regionale Bevölkerungsvorausberechnung?",
+      "answer": "Geburten, Sterbefälle und Wanderungen.",
+      "wrong": [
+        "Niederschlag, Fläche und Dichte.",
+        "Alter, Wohnfläche und Einkommen allein."
+      ],
+      "explanation": "Diese drei Prozesse verändern den Bevölkerungsbestand unmittelbar."
+    },
+    "transferCheck": {
+      "question": "Warum erhöht Zuwanderung in ein Land nicht direkt die Weltbevölkerung?",
+      "answer": "Der Zuzug ist zugleich ein Fortzug anderswo.",
+      "wrong": [
+        "Die Zugezogenen bleiben außerhalb der Statistik.",
+        "Wanderung verändert keine regionale Bevölkerung."
+      ],
+      "explanation": "Die globale Bilanz der Grenzübertritte ist ausgeglichen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Eine Prognose prüfen",
+      "instruction": "Ordne jeder Aussage die passende Kategorie zu. Prüfe danach deine Entscheidung.",
+      "categories": [
+        "Beobachtung",
+        "Annahme",
+        "Ergebnis"
+      ],
+      "entries": [
+        {
+          "text": "Die Volkszählung weist 10 000 Personen aus.",
+          "target": 0,
+          "feedback": "Das ist der Startwert."
+        },
+        {
+          "text": "Der jährliche Sterbeüberschuss bleibt bei 80.",
+          "target": 1,
+          "feedback": "Die Zukunft wird festgelegt."
+        },
+        {
+          "text": "Die Varianten liegen nach zehn Jahren 900 auseinander.",
+          "target": 2,
+          "feedback": "Das folgt aus beiden Rechnungen."
+        }
+      ],
+      "conclusion": "Eine Projektion gilt unter benannten Annahmen. Variiere sie vor einer Entscheidung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Bestimme den nötigen Zuzugssaldo für einen konstanten Modellkreis. Begrenze die Aussage.",
+        "hints": [
+          "Gleiche die natürliche Bilanz aus.",
+          "Was passiert mit dem Alter?"
+        ],
+        "model": "Jährlich 80 mehr Zu- als Fortzüge halten die Zahl konstant. Trotzdem kann der Anteil Älterer steigen.",
+        "criteria": [
+          "Saldo ermittelt",
+          "Zeitraum benannt",
+          "Altersstruktur abgegrenzt"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Landkreis plant auf Basis der hohen Variante eine Schule. Beurteile die Entscheidung und vergleiche mit einer globalen Tragfähigkeitsprognose.",
+        "hints": [
+          "Welche Altersdaten fehlen?",
+          "Welche Annahmen betreffen Verbrauch?"
+        ],
+        "model": "Ich brauche Kinderjahrgänge und würde modular bauen. Weltweit hängt der Versorgungsbedarf zusätzlich vom Verbrauch je Kopf und der Verteilung ab. Beide Entscheidungen brauchen Varianten statt eines Einzelwerts.",
+        "criteria": [
+          "Regionalmodell geprüft",
+          "Globale Annahme erklärt",
+          "Handlung abgeleitet"
+        ]
+      }
+    },
+    "diagram": [
+      "Ausgangsbestand",
+      "Annahmen",
+      "Spannweite"
+    ],
+    "lab": "szenario"
+  },
+  {
+    "id": "familie",
+    "lb": 4,
+    "title": "Familienarbeit und Generationenvertrag",
+    "tracks": [
+      "eA"
+    ],
+    "paragraphs": [
+      "Spätere Familiengründung, mehr Einpersonenhaushalte und räumlich getrennte Generationen verändern die Nachfrage nach Wohnungen und Pflege. Unbezahlte Sorgearbeit ist ungleich verteilt. Wenn Frauen einen großen Anteil tragen, können Erwerbszeiten, Einkommen und eigene Rentenansprüche sinken.",
+      "Im umlagefinanzierten Teil der Rente tragen heutige Beiträge und öffentliche Mittel heutige Leistungen. Die Relation zwischen Erwerbstätigen und Ruhestandsbevölkerung ist wichtig. Beschäftigung, Löhne und Produktivität beeinflussen die Finanzierung zusätzlich. Betreuung und flexible Arbeitszeiten können Erwerbschancen verbessern."
+    ],
+    "workedExample": "In zwei Modellkreisen leben je 100 Menschen im Erwerbsalter und 40 Ältere. In A arbeiten 60 Personen, in B 80. Die Altersrelation ist gleich, die mögliche Beitragsbasis verschieden.",
+    "takeaway": "Das Verhältnis der Altersgruppen allein zeigt weder Pflegearbeit noch Beitragsaufkommen.",
+    "sourceIds": [
+      "de",
+      "pop"
+    ],
+    "quiz": {
+      "question": "Was bedeutet Umlagefinanzierung der Rente?",
+      "answer": "Laufende Einnahmen finanzieren laufende Renten.",
+      "wrong": [
+        "Jede Person spart ausschließlich für sich.",
+        "Die Kinderzahl bestimmt allein den Beitrag."
+      ],
+      "explanation": "Zwischen den Generationen findet ein laufender Transfer statt."
+    },
+    "transferCheck": {
+      "question": "Wie kann verlässliche Kinderbetreuung die Beitragsbasis stärken?",
+      "answer": "Sie kann mehr bezahlte Erwerbsstunden ermöglichen.",
+      "wrong": [
+        "Sie senkt unmittelbar die Zahl der Rentenbeziehenden.",
+        "Sie verändert sofort den Altersaufbau."
+      ],
+      "explanation": "Entlastung bei Sorgearbeit kann Erwerbstätigkeit erleichtern."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Wirkungen der Alterung",
+      "instruction": "Ordne jeder Aussage die passende Kategorie zu. Prüfe danach deine Entscheidung.",
+      "categories": [
+        "Haushalt",
+        "Betrieb",
+        "Kommune"
+      ],
+      "entries": [
+        {
+          "text": "Eine Tochter pflegt zu Hause.",
+          "target": 0,
+          "feedback": "Das ist direkte Sorgearbeit."
+        },
+        {
+          "text": "Eine Firma bietet planbare Schichten.",
+          "target": 1,
+          "feedback": "Die Arbeitsorganisation ändert sich."
+        },
+        {
+          "text": "Die Stadt baut eine Kita.",
+          "target": 2,
+          "feedback": "Öffentliche Infrastruktur wird erweitert."
+        }
+      ],
+      "conclusion": "Das Verhältnis der Altersgruppen allein zeigt weder Pflegearbeit noch Beitragsaufkommen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche im Beispiel die Erwerbstätigen je älterer Person.",
+        "hints": [
+          "Teile durch 40.",
+          "Was fehlt zu den Beiträgen?"
+        ],
+        "model": "A erreicht 1,5, B erreicht 2. Ohne Löhne und Arbeitsstunden lässt sich das Aufkommen nicht berechnen.",
+        "criteria": [
+          "Beide Werte berechnet",
+          "Nenner erklärt",
+          "Grenze genannt"
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile einen kommunalen Pflegedienst als Instrument der Gleichstellung und Arbeitsmarktpolitik.",
+        "hints": [
+          "Wer wird entlastet?",
+          "Woher kommt Personal?"
+        ],
+        "model": "Verlässliche Pflege kann besonders bisher stark belasteten Frauen Erwerbszeit eröffnen. Die Kommune braucht dafür qualifiziertes Personal und faire Löhne. Ich prüfe Entlastung nach Geschlecht und Besetzungsquoten.",
+        "criteria": [
+          "Verteilung erklärt",
+          "Engpass benannt",
+          "Prüfkriterien formuliert"
+        ]
+      }
+    },
+    "diagram": [
+      "Haushalt",
+      "Erwerbszeit",
+      "Beitragsbasis"
+    ]
+  },
+  {
+    "id": "politik",
+    "lb": 4,
+    "title": "Aufnahme organisieren und Bilder einordnen",
+    "tracks": [
+      "eA"
+    ],
+    "paragraphs": [
+      "Staaten gestalten Einreise und Aufnahme, Kommunen organisieren unter anderem Wohnraum und Schulplätze. UNHCR unterstützt Schutz und Koordination, kann aber keine kommunalen Wohnungen zuweisen. Internationale Finanzierung und Vereinbarungen mit Nachbarstaaten beeinflussen, wo Hilfe ankommt.",
+      "Vergleiche die Aufnahme von Geflüchteten aus der Ukraine in Polen mit jener aus dem Sudan im Tschad. Ein Bahnhofsbild kann private Hilfe betonen, ein Bild eines Transitlagers vor allem Abhängigkeit zeigen. Suche ergänzend Stimmen der Betroffenen und prüfe, ob Binnenvertreibung im Bericht vorkommt."
+    ],
+    "workedExample": "Ein Modellfonds verteilt nur nach Einwohnerzahl. Ein kleiner Grenzort mit vielen Neuankünften erhält wenig. Ein Grundbetrag für Infrastruktur plus ein Anteil nach dokumentiertem Bedarf könnte die Belastung besser abbilden.",
+    "takeaway": "Bewerte Steuerung nach Schutz, kommunalen Möglichkeiten und Mitsprache der Betroffenen.",
+    "sourceIds": [
+      "ukraine",
+      "sudan"
+    ],
+    "quiz": {
+      "question": "Welche Aufgabe kann UNHCR bei Fluchtbewegungen übernehmen?",
+      "answer": "Schutzmaßnahmen mit Aufnahmestaaten koordinieren.",
+      "wrong": [
+        "Verbindliche Aufnahmequoten für alle Staaten festlegen.",
+        "Eigenständig nationale Aufenthaltstitel ausstellen."
+      ],
+      "explanation": "Internationale Unterstützung ergänzt staatliche und lokale Zuständigkeiten."
+    },
+    "transferCheck": {
+      "question": "Warum kann ein Fonds nach Einwohnerzahl Grenzorte benachteiligen?",
+      "answer": "Viele Neuankünfte können auf eine kleine Wohnbevölkerung treffen.",
+      "wrong": [
+        "Die Einwohnerzahl erfasst jeden Durchreisenden.",
+        "Grenzorte brauchen grundsätzlich weniger Infrastruktur."
+      ],
+      "explanation": "Bevölkerungsgröße und akuter Bedarf können auseinanderliegen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Wer übernimmt welche Aufgabe?",
+      "instruction": "Ordne jeder Aussage die passende Kategorie zu. Prüfe danach deine Entscheidung.",
+      "categories": [
+        "Kommune",
+        "Staat",
+        "Internationale Ebene"
+      ],
+      "entries": [
+        {
+          "text": "Die Stadt organisiert Schulräume.",
+          "target": 0,
+          "feedback": "Das geschieht vor Ort."
+        },
+        {
+          "text": "Das Parlament bewilligt nationale Aufnahmemittel.",
+          "target": 1,
+          "feedback": "Die Finanzierung wird landesweit geregelt."
+        },
+        {
+          "text": "UNHCR koordiniert Hilfe über Grenzen hinweg.",
+          "target": 2,
+          "feedback": "Mehrere Länder sind beteiligt."
+        }
+      ],
+      "conclusion": "Bewerte Steuerung nach Schutz, kommunalen Möglichkeiten und Mitsprache der Betroffenen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche zwei denkbare Bildausschnitte aus Polen und dem Tschad. Nenne fehlende Perspektiven.",
+        "hints": [
+          "Wer handelt im Bild?",
+          "Welche Vorgeschichte fehlt?"
+        ],
+        "model": "Der Bahnhof kann Helfende hervorheben, das Lager wartende Menschen. Beide Ausschnitte können Eigeninitiative und das Leben der Binnenvertriebenen ausblenden.",
+        "criteria": [
+          "Beide Orte einbezogen",
+          "Wirkung beschrieben",
+          "Lücke benannt"
+        ]
+      },
+      "2": {
+        "prompt": "Nimm Stellung zu einem Fonds, der Hilfe an die Verhinderung jeder Weiterreise knüpft. Entwickle eine Alternative.",
+        "hints": [
+          "Trenne Schutz und politische Interessen.",
+          "Wer sollte gehört werden?"
+        ],
+        "model": "Eine solche Bedingung kann Hilfe vom tatsächlichen Bedarf lösen und Druck auf Transitstaaten erhöhen. Ich bevorzuge transparente Bedarfsdaten, Mitsprache und unabhängige Prüfung der Versorgung.",
+        "criteria": [
+          "Interessen benannt",
+          "Folgen abgewogen",
+          "Alternative begründet"
+        ]
+      }
+    },
+    "diagram": [
+      "Schutzbedarf",
+      "Koordination",
+      "Lokale Umsetzung"
+    ]
+  }
+]

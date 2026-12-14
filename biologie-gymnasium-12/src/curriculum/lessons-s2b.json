@@ -1,0 +1,1743 @@
+[
+  {
+    "id": "b12-meiose",
+    "lb": 2,
+    "section": "2.4",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "title": "Meiose bei Frau und Mann",
+    "period": "B12 LB 2.4 · Neukombination und Veränderung genetischer Information",
+    "intro": "Würden Keimzellen wie Körperzellen 46 Chromosomen tragen, verdoppelte sich die Zahl in jeder Generation. Die Meiose halbiert den Chromosomensatz und mischt dabei die Erbanlagen neu.",
+    "paragraphs": [
+      "Die Meiose besteht aus zwei Teilungen. In der Reduktionsteilung (Meiose I) lagern sich die homologen Chromosomen paarweise aneinander; dabei kann Crossing-over Abschnitte zwischen ihnen austauschen. In der Anaphase I werden die Homologen getrennt, sodass jede Tochterzelle nur noch einen einfachen Chromosomensatz (n) aus Zwei-Chromatid-Chromosomen enthält.",
+      "In der Äquationsteilung (Meiose II) werden wie bei der Mitose die Schwesterchromatiden getrennt. Aus einer diploiden Ausgangszelle entstehen so vier haploide Zellen mit Ein-Chromatid-Chromosomen. Bei der Befruchtung verschmelzen zwei haploide Keimzellen zur diploiden Zygote.",
+      "Bei Männern beginnt die Spermienbildung in der Pubertät und läuft lebenslang; aus jeder Ausgangszelle entstehen vier gleich große Spermien. Bei Frauen beginnen die Meiosen schon vor der Geburt und ruhen in der Prophase I bis zur Pubertät. Bei jeder Teilung erhält eine Zelle fast das ganze Cytoplasma, die andere wird zum Polkörperchen; aus einer Ausgangszelle entsteht nur eine Eizelle. Die Meiose II wird erst nach dem Eindringen eines Spermiums abgeschlossen."
+    ],
+    "example": "Eine Spermatocyte des Menschen hat 46 Chromosomen (2n). Nach Meiose I enthalten beide Tochterzellen je 23 Zwei-Chromatid-Chromosomen, nach Meiose II vier Spermien je 23 Ein-Chromatid-Chromosomen. Verschmilzt ein Spermium mit einer Eizelle (23), hat die Zygote wieder 46 Chromosomen.",
+    "takeaway": "Die Meiose halbiert den Chromosomensatz: Meiose I trennt die homologen Chromosomen (Reduktion), Meiose II die Schwesterchromatiden (Äquation); beim Mann entstehen vier Spermien, bei der Frau eine Eizelle und Polkörperchen.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea",
+      "bio9"
+    ],
+    "figures": [
+      "b12-meiose"
+    ],
+    "quiz": {
+      "question": "Was wird in der Anaphase der ersten meiotischen Teilung getrennt?",
+      "answer": "Die homologen Chromosomen eines Paares",
+      "wrong": [
+        "Die Schwesterchromatiden jedes Chromosoms",
+        "Die beiden Stränge jeder DNA-Doppelhelix"
+      ],
+      "explanation": "Meiose I trennt die Homologen und reduziert so den Chromosomensatz von 2n auf n. Die Schwesterchromatiden werden erst in Meiose II getrennt."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Von der Urkeimzelle zur Keimzelle",
+      "instruction": "Ordne die Schritte der Meiose.",
+      "categories": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "entries": [
+        {
+          "text": "Replikation in der Interphase: 46 Zwei-Chromatid-Chromosomen",
+          "target": 0,
+          "feedback": "Auch vor der Meiose wird die DNA verdoppelt."
+        },
+        {
+          "text": "Prophase I: Homologe paaren sich, Crossing-over möglich",
+          "target": 1,
+          "feedback": "Die Paarung ist das Kennzeichen von Meiose I."
+        },
+        {
+          "text": "Anaphase I: Homologe Chromosomen wandern zu verschiedenen Polen",
+          "target": 2,
+          "feedback": "Jetzt wird der Chromosomensatz halbiert."
+        },
+        {
+          "text": "Meiose II: Schwesterchromatiden werden getrennt",
+          "target": 3,
+          "feedback": "Die Äquationsteilung gleicht einer Mitose."
+        },
+        {
+          "text": "Haploide Keimzellen mit 23 Ein-Chromatid-Chromosomen",
+          "target": 4,
+          "feedback": "Bei der Befruchtung entsteht wieder ein diploider Satz."
+        }
+      ],
+      "conclusion": "Eine Replikation, zwei Teilungen: Deshalb halbiert die Meiose den Chromosomensatz, während die Mitose ihn erhält."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche Mitose und Meiose in einer Tabelle nach Zahl der Teilungen, Zahl und Chromosomensatz der Tochterzellen und genetischer Identität.",
+        "hints": [
+          "Wie viele Zellen entstehen jeweils und mit welchem Satz?",
+          "Sind die Tochterzellen untereinander und mit der Mutterzelle identisch?"
+        ],
+        "model": "Mitose: eine Teilung, zwei diploide Tochterzellen (2n), genetisch identisch mit der Mutterzelle; Funktion Wachstum und Reparatur. Meiose: zwei Teilungen, vier haploide Zellen (n), genetisch verschieden voneinander und von der Mutterzelle wegen zufälliger Verteilung der Homologen und Crossing-over; Funktion Keimzellbildung. Gemeinsam: In beiden Fällen geht eine Replikation voraus.",
+        "criteria": [
+          "Ich vergleiche alle geforderten Kriterien.",
+          "Ich gebe die Chromosomensätze richtig an.",
+          "Ich begründe die genetische Verschiedenheit nach der Meiose."
+        ]
+      },
+      "2": {
+        "prompt": "Erkläre, warum Eizellen von Frauen über 40 Jahren häufiger Fehler in der Chromosomenverteilung aufweisen als Spermien gleichaltriger Männer.",
+        "hints": [
+          "Wann beginnt die Meiose der Eizellen und wie lange ruht sie?",
+          "Wie häufig werden Spermien neu gebildet?"
+        ],
+        "model": "Die Meiose der Eizellen beginnt vor der Geburt und ruht dann in der Prophase I, bei einer 40-jährigen Frau also über 40 Jahre. In dieser Zeit können die Proteine, die die homologen Chromosomen zusammenhalten, nachlassen; bei der Wiederaufnahme der Teilung werden Homologe dann häufiger falsch verteilt (Non-Disjunction). Spermien entstehen dagegen laufend neu aus Stammzellen, ihre Meiose dauert nur Wochen. Deshalb steigt das Risiko für Trisomien vor allem mit dem Alter der Mutter.",
+        "criteria": [
+          "Ich nenne die lange Ruhephase in der Prophase I.",
+          "Ich verknüpfe sie mit fehlerhafter Trennung.",
+          "Ich grenze die laufende Spermienbildung ab."
+        ]
+      }
+    },
+    "lab": "meiose",
+    "review": "Wiederholung aus B9 · Keimzellen und Befruchtung"
+  },
+  {
+    "id": "b12-neukombination-vielfalt",
+    "lb": 2,
+    "section": "2.4",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "title": "Neukombination als Motor der Vielfalt",
+    "period": "B12 LB 2.4 · Neukombination und Veränderung genetischer Information",
+    "intro": "Abgesehen von eineiigen Zwillingen ist jeder Mensch genetisch einzigartig. Drei Prozesse der geschlechtlichen Fortpflanzung mischen die Allele in jeder Generation neu.",
+    "paragraphs": [
+      "Interchromosomale Rekombination: In der Metaphase I ordnen sich die homologen Paare zufällig an; jedes Paar wird unabhängig von den anderen verteilt. Beim Menschen mit 23 Paaren ergeben sich 2²³, also etwa 8,4 Millionen mögliche Chromosomenkombinationen je Keimzelle, ohne Crossing-over.",
+      "Intrachromosomale Rekombination: Beim Crossing-over in der Prophase I tauschen Nicht-Schwesterchromatiden homologer Chromosomen Abschnitte aus. So entstehen Chromosomen mit neuen Allelkombinationen, die es bei keinem Elternteil gab. Hinzu kommt die zufällige Befruchtung: Welche Eizelle mit welchem Spermium verschmilzt, ist dem Zufall überlassen.",
+      "Neukombination erzeugt keine neuen Allele (das tun Mutationen), aber ständig neue Genotypen. Diese genetische Variabilität ist die Grundlage, an der natürliche Selektion ansetzt; Populationen mit hoher Vielfalt können sich besser an veränderte Umweltbedingungen oder neue Krankheitserreger anpassen. Genetische Vielfalt innerhalb von Arten ist deshalb ein Teil der Biodiversität, den der Naturschutz erhalten will."
+    ],
+    "example": "Allein durch die zufällige Verteilung der Homologen kann ein Elternpaar 2²³ · 2²³ = 2⁴⁶, also rund 70 Billionen verschiedene Chromosomenkombinationen in einem Kind erzeugen. Durch Crossing-over wird die tatsächliche Zahl noch um ein Vielfaches größer.",
+    "takeaway": "Zufällige Verteilung homologer Chromosomen, Crossing-over und zufällige Befruchtung kombinieren vorhandene Allele neu; die entstehende Variabilität ist Grundlage für Selektion, Anpassungsfähigkeit und Biodiversität.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea",
+      "bfn-vielfalt"
+    ],
+    "figures": [
+      "b12-neukombination-vielfalt"
+    ],
+    "quiz": {
+      "question": "Welcher Vorgang erzeugt neue Allele und nicht nur neue Allelkombinationen?",
+      "answer": "Mutation",
+      "wrong": [
+        "Crossing-over",
+        "Zufällige Verteilung der Homologen"
+      ],
+      "explanation": "Rekombination ordnet vorhandene Allele neu; neue Allele entstehen nur durch Veränderungen der DNA-Sequenz."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Quelle der Variabilität",
+      "instruction": "Ordne jede Beschreibung dem passenden Vorgang zu.",
+      "categories": [
+        "interchromosomale Rekombination",
+        "intrachromosomale Rekombination (Crossing-over)",
+        "Mutation"
+      ],
+      "entries": [
+        {
+          "text": "Das väterliche Chromosom 7 und das mütterliche Chromosom 12 gelangen in dieselbe Keimzelle.",
+          "target": 0,
+          "feedback": "Ganze Chromosomen werden zufällig verteilt."
+        },
+        {
+          "text": "Ein Chromatid trägt danach Allele beider Eltern im selben Chromosom.",
+          "target": 1,
+          "feedback": "Beim Crossing-over werden Abschnitte homologer Chromosomen getauscht."
+        },
+        {
+          "text": "Durch einen Basenaustausch entsteht eine neue Variante eines Gens.",
+          "target": 2,
+          "feedback": "Nur Mutationen schaffen neue Allele."
+        },
+        {
+          "text": "Bei 23 Paaren sind 2²³ Kombinationen möglich.",
+          "target": 0,
+          "feedback": "Jedes Paar wird unabhängig verteilt."
+        },
+        {
+          "text": "Der Austausch geschieht in der Prophase I zwischen Nicht-Schwesterchromatiden.",
+          "target": 1,
+          "feedback": "Ort und Zeitpunkt des Crossing-over."
+        }
+      ],
+      "conclusion": "Mutationen liefern das Rohmaterial, Rekombination mischt es in jeder Generation neu."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Berechne die Zahl der möglichen Chromosomenkombinationen in den Keimzellen einer Fruchtfliege (2n = 8) ohne Crossing-over und erkläre dein Vorgehen.",
+        "hints": [
+          "Wie viele homologe Paare hat die Fliege?",
+          "Jedes Paar bietet zwei Möglichkeiten."
+        ],
+        "model": "Bei 2n = 8 besitzt die Fruchtfliege 4 homologe Paare. Jedes Paar wird unabhängig verteilt; die Keimzelle erhält entweder das väterliche oder das mütterliche Chromosom. Es gibt also 2 · 2 · 2 · 2 = 2⁴ = 16 verschiedene Kombinationen je Keimzelle. Mit Crossing-over werden es noch mehr.",
+        "criteria": [
+          "Ich bestimme die Zahl der Paare richtig.",
+          "Ich nutze zwei Möglichkeiten je Paar.",
+          "Ich gebe 16 Kombinationen mit Begründung an."
+        ]
+      },
+      "2": {
+        "prompt": "Viele Blattläuse vermehren sich im Sommer ungeschlechtlich und im Herbst geschlechtlich. Erkläre den Vorteil dieses Wechsels mit dem Konzept der Neukombination.",
+        "hints": [
+          "Wie schnell wächst eine Population ohne Männchen?",
+          "Welche Bedingungen ändern sich im Winter, und wozu dient Vielfalt dann?"
+        ],
+        "model": "Bei ungeschlechtlicher Vermehrung bekommt jedes Tier Nachkommen, und die Population wächst im nahrungsreichen Sommer sehr schnell; die Nachkommen sind aber genetisch nahezu gleich. Vor dem Winter mit unsicheren Bedingungen entstehen durch Meiose und Befruchtung neu kombinierte Wintereier. Diese Vielfalt erhöht die Chance, dass einige Genotypen die Kälte, neue Parasiten oder veränderte Wirtspflanzen im nächsten Jahr überstehen. So verbindet der Wechsel schnelles Wachstum mit Anpassungsfähigkeit.",
+        "criteria": [
+          "Ich nenne den Vorteil der ungeschlechtlichen Phase.",
+          "Ich erkläre die Neukombination in der geschlechtlichen Phase.",
+          "Ich verknüpfe Variabilität mit wechselnden Umweltbedingungen."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b12-genommutationen",
+    "lb": 2,
+    "section": "2.4",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "title": "Genommutationen im Karyogramm erkennen",
+    "period": "B12 LB 2.4 · Neukombination und Veränderung genetischer Information",
+    "intro": "Ein Chromosom zu viel ist kein Tippfehler, sondern eine Änderung des ganzen Genoms. Im Karyogramm wird sie sichtbar, und ihre Ursache liegt meist in der Meiose.",
+    "paragraphs": [
+      "Ein Karyogramm ordnet die Chromosomen einer Zelle in der Metaphase nach Größe, Lage des Centromers und Bandenmuster in Paaren. Beim Menschen gibt es 22 Autosomenpaare und die Gonosomen XX oder XY. Genommutationen verändern die Zahl der Chromosomen: Fehlt eines, spricht man von Monosomie, ist eines dreifach vorhanden, von Trisomie.",
+      "Ursache ist meist eine Non-Disjunction: In der Meiose I werden homologe Chromosomen nicht getrennt, oder in der Meiose II bleiben Schwesterchromatiden zusammen. Es entstehen Keimzellen mit einem Chromosom zu viel oder zu wenig. Bei der Trisomie 21 besitzt der Mensch 47 Chromosomen, mit drei Exemplaren des Chromosoms 21.",
+      "Du unterscheidest dabei drei Ebenen: Die Trisomie ist eine Änderung des Genotyps. Sie verändert den Phänotyp, etwa Gesichtszüge, Muskelspannung und die kognitive Entwicklung, die individuell sehr unterschiedlich ausgeprägt sind. Eine Krankheit im engeren Sinn sind einzelne Folgen wie ein angeborener Herzfehler, die behandelt werden können; das Down-Syndrom selbst ist eine genetische Besonderheit."
+    ],
+    "example": "Ein Karyogramm zeigt 47 Chromosomen, XX und drei Chromosomen 21: Befund 47,XX,+21. Untersuchungen zeigen, dass das zusätzliche Chromosom meist aus der Eizelle stammt und am häufigsten durch Non-Disjunction in der Meiose I der Mutter entstanden ist.",
+    "takeaway": "Genommutationen ändern die Chromosomenzahl, meist durch Non-Disjunction in der Meiose; im Karyogramm erkennst du sie (Trisomie 21: 47 Chromosomen) und trennst Genotyp, Phänotyp und behandelbare Krankheit.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea",
+      "familienplanung"
+    ],
+    "figures": [
+      "b12-genommutationen"
+    ],
+    "quiz": {
+      "question": "Welcher Befund passt zu einer Non-Disjunction des Chromosoms 21 in der Meiose I der Mutter?",
+      "answer": "Eine Eizelle mit zwei Chromosomen 21; nach Befruchtung entsteht eine Trisomie 21.",
+      "wrong": [
+        "Eine Eizelle ohne Chromosom 21; nach Befruchtung entsteht eine Trisomie 21.",
+        "Ein Basenaustausch im Chromosom 21, der im Karyogramm als zusätzliches Chromosom erscheint."
+      ],
+      "explanation": "Bleiben die Homologen zusammen, erhält eine Keimzelle beide Chromosomen 21; mit dem Chromosom 21 des Spermiums sind es drei."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Genotyp, Phänotyp oder Krankheit?",
+      "instruction": "Ordne jede Aussage zum Down-Syndrom der passenden Ebene zu.",
+      "categories": [
+        "Genotyp",
+        "Phänotyp",
+        "behandelbare Krankheit"
+      ],
+      "entries": [
+        {
+          "text": "Das Chromosom 21 liegt dreifach vor.",
+          "target": 0,
+          "feedback": "Die Chromosomenzahl beschreibt den Genotyp."
+        },
+        {
+          "text": "Die Lidfalte und eine geringere Muskelspannung sind typische Merkmale.",
+          "target": 1,
+          "feedback": "Sichtbare Merkmale gehören zum Phänotyp."
+        },
+        {
+          "text": "Ein angeborener Herzfehler wird im ersten Lebensjahr operiert.",
+          "target": 2,
+          "feedback": "Ein Herzfehler ist eine Krankheit, die behandelt werden kann."
+        },
+        {
+          "text": "Der Befund lautet 47,XY,+21.",
+          "target": 0,
+          "feedback": "Die Karyotyp-Formel ist eine Angabe zum Genotyp."
+        },
+        {
+          "text": "Die Sprachentwicklung verläuft individuell sehr unterschiedlich.",
+          "target": 1,
+          "feedback": "Auch kognitive Merkmale sind Teil des Phänotyps."
+        }
+      ],
+      "conclusion": "Eine Genotypänderung ist nicht gleichbedeutend mit Krankheit; diese Unterscheidung ist auch für die Bewertung von Pränataldiagnostik wichtig."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Zeichne in Worten nach, wie eine Non-Disjunction in der Meiose II zu einer Keimzelle mit zwei Chromosomen 21 führt, und vergleiche mit der Meiose I.",
+        "hints": [
+          "Was wird in Meiose II normalerweise getrennt?",
+          "Wie viele der vier Keimzellen sind betroffen?"
+        ],
+        "model": "In der Meiose II werden normalerweise die Schwesterchromatiden getrennt. Bleiben sie beim Chromosom 21 zusammen, erhält eine Keimzelle beide Chromatiden, also zwei Chromosomen 21, die andere keines; die beiden Keimzellen aus der anderen Meiose-II-Teilung sind normal. Bei Non-Disjunction in Meiose I bleiben dagegen die Homologen zusammen, sodass alle vier Keimzellen betroffen sind: zwei mit zwei, zwei ohne Chromosom 21.",
+        "criteria": [
+          "Ich beschreibe den Fehler in Meiose II korrekt.",
+          "Ich gebe die Folgen für die vier Keimzellen an.",
+          "Ich vergleiche richtig mit Meiose I."
+        ]
+      },
+      "2": {
+        "prompt": "Ein Karyogramm zeigt 46 Chromosomen, aber ein Chromosom 14 trägt einen großen zusätzlichen Abschnitt des Chromosoms 21. Die Person zeigt Merkmale des Down-Syndroms. Erkläre den Befund.",
+        "hints": [
+          "Wie viele Kopien der Gene von Chromosom 21 liegen tatsächlich vor?",
+          "Ist die Chromosomenzahl entscheidend oder die Gendosis?"
+        ],
+        "model": "Neben den zwei normalen Chromosomen 21 liegt ein großer Teil des Chromosoms 21 an Chromosom 14 angeheftet vor (Translokation). Die Gene dieses Abschnitts sind deshalb dreifach vorhanden, obwohl nur 46 Chromosomen gezählt werden. Für den Phänotyp ist die erhöhte Gendosis entscheidend, nicht die Zahl der Chromosomen. Man spricht von einer Translokationstrisomie; da ein Elternteil die Translokation tragen kann, ist eine genetische Beratung der Familie sinnvoll.",
+        "criteria": [
+          "Ich erkenne die Translokation als Ursache.",
+          "Ich erkläre den Phänotyp mit der Gendosis.",
+          "Ich ziehe eine Folgerung für die Familie."
+        ]
+      }
+    },
+    "lab": "meiose"
+  },
+  {
+    "id": "b12-genmutationen",
+    "lb": 2,
+    "section": "2.4",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "title": "Genmutationen und ihre Folgen für Proteine",
+    "period": "B12 LB 2.4 · Neukombination und Veränderung genetischer Information",
+    "intro": "Eine einzige veränderte Base kann folgenlos bleiben oder ein Protein zerstören. Entscheidend ist, wie die Mutation den Code verändert.",
+    "paragraphs": [
+      "Genmutationen verändern die Basensequenz eines Gens. Beim Austausch einer Base (Punktmutation) entsteht ein anderes Codon: Bleibt die Aminosäure gleich, ist die Mutation stumm; wird eine andere Aminosäure eingebaut, spricht man von einer Fehlsinnmutation; entsteht ein Stoppcodon, bricht die Translation vorzeitig ab (Nonsense-Mutation). Beim Verlust (Deletion) oder Einschub (Insertion) einzelner Basen verschiebt sich das Leseraster, und alle folgenden Codons ändern sich.",
+      "Mutagene erhöhen die Mutationsrate: UV-Strahlung verknüpft benachbarte Thymine, energiereiche Strahlung bricht DNA-Stränge, und chemische Mutagene wie Stoffe im Tabakrauch verändern Basen. Reparaturenzyme beheben die meisten Schäden; Schutz vor Mutagenen senkt das Risiko für Krebs und Erbschäden.",
+      "Mutationen in Körperzellen (somatische Mutationen) betreffen nur den Menschen selbst und werden nicht vererbt. Keimbahnmutationen in Zellen, aus denen Keimzellen entstehen, können an Nachkommen weitergegeben werden. Für die Evolution sind Keimbahnmutationen die Quelle neuer Allele; die meisten sind neutral oder nachteilig, wenige vorteilhaft."
+    ],
+    "example": "Sichelzellanämie: Im Gen für die β-Kette des Hämoglobins ist an einer Stelle Adenin gegen Thymin ausgetauscht. Aus dem mRNA-Codon GAG (Glutaminsäure) wird GUG (Valin). Die unpolare Aminosäure lässt Hämoglobinmoleküle bei Sauerstoffmangel verklumpen; die Erythrocyten verformen sich sichelförmig.",
+    "takeaway": "Punktmutationen können stumm, fehlsinnig oder nonsense sein; Insertionen und Deletionen einzelner Basen verschieben das Leseraster. Mutagene erhöhen die Mutationsrate, nur Keimbahnmutationen werden vererbt.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea",
+      "krebsinfo",
+      "nhgri-glossar"
+    ],
+    "figures": [
+      "b12-genmutationen"
+    ],
+    "quiz": {
+      "question": "Warum hat die Deletion einer einzelnen Base am Anfang eines Gens meist schwerere Folgen als ein Basenaustausch?",
+      "answer": "Sie verschiebt das Leseraster, sodass sich alle folgenden Codons verändern.",
+      "wrong": [
+        "Sie entfernt immer genau eine Aminosäure, die übrigen bleiben erhalten.",
+        "Sie verändert die Base in allen Körperzellen, ein Austausch nur in einer."
+      ],
+      "explanation": "Weil der Code ohne Kommas in Tripletts gelesen wird, verändert der Verlust einer Base alle nachfolgenden Codons; oft entsteht bald ein Stoppcodon."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Mutationstypen bestimmen",
+      "instruction": "Ausgangs-mRNA: AUG UUU GGC UGG. Ordne jede veränderte mRNA dem Mutationstyp zu (UUC codiert wie UUU Phenylalanin, UGA ist ein Stoppcodon).",
+      "categories": [
+        "stumme Mutation",
+        "Fehlsinnmutation",
+        "Nonsense-Mutation",
+        "Rasterverschiebung"
+      ],
+      "entries": [
+        {
+          "text": "AUG UUC GGC UGG",
+          "target": 0,
+          "feedback": "UUC codiert wie UUU Phenylalanin."
+        },
+        {
+          "text": "AUG UUU AGC UGG",
+          "target": 1,
+          "feedback": "Aus Glycin (GGC) wird Serin (AGC)."
+        },
+        {
+          "text": "AUG UUU GGC UGA",
+          "target": 2,
+          "feedback": "Aus Tryptophan wird ein Stoppcodon."
+        },
+        {
+          "text": "AUG UUG GCU GG…",
+          "target": 3,
+          "feedback": "Ein U fehlt; alle folgenden Codons verschieben sich."
+        },
+        {
+          "text": "AUG UUU AGG CUG G…",
+          "target": 3,
+          "feedback": "Ein eingeschobenes A verändert das Raster."
+        }
+      ],
+      "conclusion": "Die Wirkung einer Mutation hängt davon ab, ob und wie sie das Codon und das Leseraster verändert."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ein Gen hat die codierende mRNA 5′-AUG GCA CCU AAA UGA-3′. Gib die Folgen für zwei Mutationen an: einen Austausch C → U an der zweiten Base des dritten Codons und die Deletion der ersten Base des zweiten Codons.",
+        "hints": [
+          "Zähle die Basen innerhalb des Codons sorgfältig und lies die Codesonne.",
+          "Teile die mRNA nach der Deletion vom Startcodon aus neu in Tripletts."
+        ],
+        "model": "Austausch: Das dritte Codon CCU (Prolin) wird zu CUU (Leucin); das Peptid lautet Met–Ala–Leu–Lys statt Met–Ala–Pro–Lys, eine Fehlsinnmutation. Deletion des G im zweiten Codon: Die mRNA wird neu in Tripletts gelesen, 5′-AUG CAC CUA AAU GA…-3′, also Met–His–Leu–Asn. Das ursprüngliche Stoppcodon liegt nicht mehr im Leseraster; die Translation läuft weiter, bis zufällig ein Stoppcodon folgt. Diese Rasterverschiebung verändert das Protein stark.",
+        "criteria": [
+          "Ich lese das Raster vor und nach der Mutation korrekt.",
+          "Ich bestimme die neuen Aminosäuren mit der Codesonne.",
+          "Ich benenne die Mutationstypen fachlich richtig."
+        ]
+      },
+      "2": {
+        "prompt": "Ein Raucher erkrankt an Lungenkrebs; seine Kinder haben kein erhöhtes Risiko durch diese Mutationen. Ein anderes Kind erbt von seiner Mutter ein defektes Reparaturgen. Erkläre den Unterschied mit den Begriffen somatische Mutation und Keimbahnmutation.",
+        "hints": [
+          "In welchen Zellen entstehen die Mutationen durch Tabakrauch?",
+          "Wie gelangt eine Mutation in jede Zelle eines Kindes?"
+        ],
+        "model": "Tabakrauch verursacht Mutationen in Zellen der Lunge, also somatische Mutationen; sie betreffen nur diese Zelllinien und werden nicht an Kinder weitergegeben. Das defekte Reparaturgen der Mutter lag dagegen in der Eizelle vor, war also eine Keimbahnmutation. Das Kind trägt sie in allen Körperzellen, und weitere Mutationen sammeln sich bei ihm schneller an. Sein Krebsrisiko ist deshalb von Geburt an erhöht, und es kann das Allel selbst weitervererben.",
+        "criteria": [
+          "Ich ordne die Rauchschäden den somatischen Mutationen zu.",
+          "Ich erkläre die Keimbahnmutation und ihre Verbreitung im Körper.",
+          "Ich leite die Folgen für Risiko und Vererbung ab."
+        ]
+      }
+    },
+    "lab": "code"
+  },
+  {
+    "id": "b12-crispr",
+    "lb": 2,
+    "section": "2.4",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "title": "Erbanlagen gezielt verändern: CRISPR/Cas",
+    "period": "B12 LB 2.4 · Neukombination und Veränderung genetischer Information",
+    "intro": "Eine Genschere, die eine Stelle unter drei Milliarden Basenpaaren findet: CRISPR/Cas hat die Gentechnik schneller, billiger und genauer gemacht.",
+    "paragraphs": [
+      "Das Prinzip jeder gentechnischen Veränderung: Ein DNA-Abschnitt wird gezielt geschnitten, ein Gen verändert, entfernt oder eingefügt, die veränderte DNA in Zellen gebracht, und die erfolgreich veränderten Zellen werden ausgewählt. Früher dienten dazu Restriktionsenzyme, die kurze Erkennungssequenzen schneiden, und Vektoren wie Plasmide oder Viren, die Gene in Zellen transportieren.",
+      "Das CRISPR/Cas-System stammt aus der Immunabwehr von Bakterien gegen Viren. Im Labor besteht es aus dem Enzym Cas9 und einer Leit-RNA (guide RNA), deren rund 20 Basen komplementär zur Zielsequenz sind. Die Leit-RNA führt Cas9 an die passende Stelle; liegt dort zusätzlich eine kurze Erkennungssequenz (PAM), schneidet Cas9 beide DNA-Stränge.",
+      "Die Zelle repariert den Doppelstrangbruch. Bei der nichthomologen Endverknüpfung werden die Enden direkt verbunden, oft mit kleinen Insertionen oder Deletionen; das Gen wird dadurch meist ausgeschaltet (Knock-out). Wird eine DNA-Vorlage mitgeliefert, kann die Zelle den Bruch homologiegerichtet reparieren und die gewünschte Sequenz einbauen, etwa um ein krankmachendes Allel zu korrigieren."
+    ],
+    "example": "Zielsequenz im Gen: 5′-…GACCTGAAGTCCGATCTGCA AGG…-3′. Eine Leit-RNA mit der passenden 20-Basen-Sequenz bringt Cas9 dorthin; das folgende AGG ist die PAM. Cas9 schneidet drei Basen vor der PAM. Fehlt die PAM oder passt die Leit-RNA nicht, wird nicht geschnitten.",
+    "takeaway": "Gentechnik schneidet, verändert und überträgt DNA und wählt veränderte Zellen aus; bei CRISPR/Cas führt eine Leit-RNA Cas9 zur komplementären Zielsequenz neben einer PAM, der Doppelstrangbruch wird per Endverknüpfung (Knock-out) oder mit Vorlage (gezielte Änderung) repariert.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea",
+      "nhgri-glossar",
+      "gentg"
+    ],
+    "figures": [
+      "b12-crispr"
+    ],
+    "quiz": {
+      "question": "Was bestimmt beim CRISPR/Cas-System, an welcher Stelle des Genoms geschnitten wird?",
+      "answer": "Die Basensequenz der Leit-RNA, die komplementär zur Zielsequenz ist",
+      "wrong": [
+        "Die Größe des Cas9-Proteins",
+        "Die Temperatur, bei der die Reaktion abläuft"
+      ],
+      "explanation": "Cas9 schneidet dort, wo die Leit-RNA komplementär bindet und eine PAM folgt; eine andere Leit-RNA lenkt die Schere an ein anderes Gen."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Ein Gen mit CRISPR/Cas ausschalten",
+      "instruction": "Ordne die Schritte eines Knock-out-Experiments.",
+      "categories": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "entries": [
+        {
+          "text": "Zielsequenz im Gen mit benachbarter PAM auswählen",
+          "target": 0,
+          "feedback": "Ohne PAM kann Cas9 nicht schneiden."
+        },
+        {
+          "text": "Leit-RNA mit komplementären 20 Basen herstellen",
+          "target": 1,
+          "feedback": "Die Leit-RNA bestimmt den Ort."
+        },
+        {
+          "text": "Cas9 und Leit-RNA in die Zellen einbringen",
+          "target": 2,
+          "feedback": "Etwa als Protein-RNA-Komplex oder über einen Vektor."
+        },
+        {
+          "text": "Cas9 schneidet beide Stränge; die Zelle verknüpft die Enden fehlerhaft",
+          "target": 3,
+          "feedback": "Kleine Insertionen oder Deletionen verschieben oft das Raster."
+        },
+        {
+          "text": "Zellen auswählen und die Mutation durch Sequenzierung prüfen",
+          "target": 4,
+          "feedback": "Nicht jede Zelle wurde verändert."
+        }
+      ],
+      "conclusion": "CRISPR/Cas ist programmierbar: Nur die Leit-RNA muss für ein neues Ziel ausgetauscht werden."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre, warum CRISPR/Cas genauer ist als ein Restriktionsenzym, das die Sequenz GAATTC schneidet.",
+        "hints": [
+          "Wie oft kommt eine bestimmte Sechs-Basen-Folge in einem großen Genom vor?",
+          "Wie lang ist die Erkennungssequenz der Leit-RNA?"
+        ],
+        "model": "Eine Folge aus sechs Basen kommt rein statistisch etwa alle 4⁶ = 4096 Basenpaare einmal vor, in einem Genom aus Milliarden Basenpaaren also hunderttausendfach. Ein Restriktionsenzym schneidet deshalb an vielen Stellen. Die Leit-RNA erkennt rund 20 Basen plus PAM; eine solche Folge ist so selten, dass sie im Genom oft nur einmal vorkommt. Zudem lässt sich die Leit-RNA für jedes beliebige Ziel neu entwerfen. Ganz ausgeschlossen sind Schnitte an ähnlichen Stellen (Off-Target-Effekte) aber nicht.",
+        "criteria": [
+          "Ich vergleiche die Länge der Erkennungssequenzen.",
+          "Ich schätze die Häufigkeit einer Sechs-Basen-Folge ab.",
+          "Ich nenne Off-Target-Effekte als Grenze."
+        ]
+      },
+      "2": {
+        "prompt": "Forschende wollen bei Mäusen ein krankmachendes Allel nicht nur ausschalten, sondern in das gesunde Allel umwandeln. Plane das Vorgehen und erkläre, welcher Reparaturweg genutzt werden muss.",
+        "hints": [
+          "Was braucht die Zelle zusätzlich zu Cas9 und Leit-RNA?",
+          "Warum genügt die direkte Endverknüpfung nicht?"
+        ],
+        "model": "Die Leit-RNA wird so gewählt, dass Cas9 nahe der Mutation schneidet. Zusätzlich wird eine DNA-Vorlage eingebracht, die die gesunde Sequenz trägt und an beiden Seiten mit dem Gen übereinstimmt. Die Zelle repariert den Doppelstrangbruch homologiegerichtet und kopiert dabei die gesunde Sequenz aus der Vorlage. Die direkte Endverknüpfung würde die Enden nur zusammenfügen, oft mit kleinen Fehlern, und das Gen eher zerstören als korrigieren. Anschließend wird durch Sequenzierung geprüft, welche Tiere das korrigierte Allel tragen.",
+        "criteria": [
+          "Ich nenne die Vorlage mit gesunder Sequenz.",
+          "Ich ordne die homologiegerichtete Reparatur zu und grenze ab.",
+          "Ich plane eine Kontrolle des Ergebnisses."
+        ]
+      }
+    },
+    "lab": "crispr"
+  },
+  {
+    "id": "b12-gentechnik-bewerten",
+    "lb": 2,
+    "section": "2.4",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "title": "Anwendungen der Gentechnik bewerten",
+    "period": "B12 LB 2.4 · Neukombination und Veränderung genetischer Information",
+    "intro": "Insulin aus Bakterien, schädlingsresistenter Mais, Gentherapie gegen Blutkrankheiten: Gentechnik ist längst Alltag. Wie urteilst du sachlich über ihre Folgen?",
+    "paragraphs": [
+      "In der Medikamentenherstellung produzieren gentechnisch veränderte Bakterien oder Hefen menschliche Proteine wie Insulin, Wachstumshormon oder Impfstoffbestandteile. In der Lebensmittelproduktion stammen Enzyme wie das Labferment Chymosin für die Käseherstellung oft aus veränderten Mikroorganismen. In der Pflanzenzucht werden Sorten mit Schädlings- oder Herbizidresistenz oder verändertem Nährstoffgehalt entwickelt; in der Tierzucht wird etwa an Krankheitsresistenzen geforscht.",
+      "Gentherapie bringt funktionsfähige Gene in Körperzellen oder korrigiert defekte Gene. Somatische Gentherapie betrifft nur die behandelte Person; seit einigen Jahren gibt es zugelassene Therapien, bei denen eigene Blutstammzellen mit CRISPR/Cas verändert werden, etwa gegen die Sichelzellkrankheit. Eingriffe in die Keimbahn würden an Nachkommen vererbt und sind in Deutschland verboten.",
+      "Bei der Bewertung trennst du Sachaussagen von Werturteilen. Ein typischer Denkfehler ist der naturalistische Fehlschluss: Aus der Tatsache, dass etwas natürlich ist, folgt nicht, dass es gut ist, und aus „künstlich“ folgt nicht „schlecht“. Du prüfst stattdessen Nutzen, Risiken, Alternativen, Gerechtigkeit und rechtliche Rahmen, etwa das Gentechnikgesetz."
+    ],
+    "example": "Bt-Mais bildet ein Protein aus dem Bodenbakterium Bacillus thuringiensis, das bestimmte Schmetterlingsraupen wie den Maiszünsler tötet. Für ihn spricht, dass weniger Insektizide gespritzt werden; dagegen sprechen mögliche Wirkungen auf andere Insekten, die Entstehung resistenter Schädlinge und Abhängigkeiten von Saatgutfirmen. In der EU ist der Anbau zulassungspflichtig und in Deutschland verboten.",
+    "takeaway": "Gentechnik wird in Medizin, Lebensmittelproduktion sowie Pflanzen- und Tierzucht genutzt; Gentherapie verändert Körperzellen (somatisch) oder die Keimbahn. Bewerte Nutzen, Risiken und Werte kriteriengeleitet und vermeide den naturalistischen Fehlschluss.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea",
+      "gentg",
+      "ethikrat-keimbahn",
+      "eschg"
+    ],
+    "figures": [
+      "b12-gentechnik-bewerten"
+    ],
+    "quiz": {
+      "question": "Welches Argument ist ein naturalistischer Fehlschluss?",
+      "answer": "Gentechnisch veränderte Pflanzen sind unnatürlich und deshalb moralisch abzulehnen.",
+      "wrong": [
+        "Gentechnisch veränderte Pflanzen sollten vor dem Anbau auf Wirkungen für Nützlinge geprüft werden.",
+        "Weil Insulin aus Bakterien gleich gebaut ist wie menschliches, wirkt es zuverlässig."
+      ],
+      "explanation": "Der Schluss von „unnatürlich“ auf „schlecht“ leitet eine Bewertung unbegründet aus einer Beschreibung ab. Die anderen Aussagen sind eine begründete Forderung und eine Sachaussage."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Anwendungsfelder ordnen",
+      "instruction": "Ordne jede Anwendung dem passenden Bereich zu.",
+      "categories": [
+        "Medikamente",
+        "Lebensmittel",
+        "Pflanzen- und Tierzucht",
+        "Gentherapie"
+      ],
+      "entries": [
+        {
+          "text": "Bakterien produzieren menschliches Insulin.",
+          "target": 0,
+          "feedback": "Rekombinantes Insulin ist ein klassisches Gentechnik-Medikament."
+        },
+        {
+          "text": "Chymosin aus Mikroorganismen dickt Milch für Käse ein.",
+          "target": 1,
+          "feedback": "Ein Enzym für die Lebensmittelherstellung."
+        },
+        {
+          "text": "Mais bildet ein Protein gegen Fraßraupen.",
+          "target": 2,
+          "feedback": "Eine veränderte Nutzpflanze."
+        },
+        {
+          "text": "Blutstammzellen einer Patientin werden mit CRISPR/Cas verändert und zurückgegeben.",
+          "target": 3,
+          "feedback": "Eine somatische Gentherapie."
+        },
+        {
+          "text": "Reis mit Provitamin A soll Vitaminmangel vorbeugen.",
+          "target": 2,
+          "feedback": "Eine Pflanze mit verändertem Nährstoffgehalt."
+        }
+      ],
+      "conclusion": "Jedes Feld verlangt eigene Kriterien: bei Medikamenten Wirksamkeit und Sicherheit, bei Pflanzen zusätzlich ökologische und soziale Folgen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche somatische Gentherapie und Keimbahntherapie nach Zielzellen, Vererbbarkeit und je einem ethischen Argument.",
+        "hints": [
+          "Welche Zellen werden verändert?",
+          "Wer ist von den Folgen betroffen, ohne zustimmen zu können?"
+        ],
+        "model": "Somatische Gentherapie verändert Körperzellen der behandelten Person, etwa Blutstammzellen; die Änderung wird nicht vererbt. Argument dafür: Eine einwilligungsfähige Person entscheidet über die Behandlung ihrer eigenen schweren Krankheit. Keimbahntherapie verändert Keimzellen oder frühe Embryonen; die Änderung gelangt in alle Zellen und an alle Nachkommen. Argument dagegen: Künftige Generationen tragen unbekannte Risiken, ohne zustimmen zu können, und es besteht die Gefahr, dass Eingriffe zur Verbesserung statt zur Heilung genutzt werden.",
+        "criteria": [
+          "Ich nenne die Zielzellen beider Verfahren richtig.",
+          "Ich erkläre die unterschiedliche Vererbbarkeit.",
+          "Ich nenne zu jedem Verfahren ein ethisches Argument."
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile kriteriengeleitet, ob trockenheitstolerante, mit CRISPR/Cas veränderte Weizensorten in Deutschland angebaut werden sollten. Nutze ökologische, ökonomische, soziale und politische Perspektiven und triff eine Entscheidung.",
+        "hints": [
+          "Welche Folgen hat der Klimawandel für Ernten, welche Risiken haben neue Sorten?",
+          "Wer profitiert, wer trägt Risiken, welche Regeln gelten?"
+        ],
+        "model": "Ökologisch: Trockenheitstoleranz kann Erträge sichern und Bewässerung sparen; Risiken sind Auskreuzung und unbekannte Langzeitfolgen, die ein Monitoring erfordern. Ökonomisch: stabilere Erträge für Betriebe, aber mögliche Abhängigkeit von patentiertem Saatgut. Sozial: Ernährungssicherheit gegenüber Verbraucherwunsch nach Wahlfreiheit und Kennzeichnung. Politisch: Die Zulassung richtet sich nach EU- und Gentechnikrecht; die Regeln für neue Züchtungstechniken werden derzeit diskutiert. Ich würde einen Anbau nach Einzelfallprüfung mit Kennzeichnung und Monitoring befürworten, weil ich Ernährungssicherheit hoch, aber Vorsorge ebenfalls wichtig gewichte; eine Ablehnung nur wegen „Unnatürlichkeit“ wäre ein naturalistischer Fehlschluss.",
+        "criteria": [
+          "Ich berücksichtige alle vier Perspektiven.",
+          "Ich treffe eine klare, begründete Entscheidung mit Gewichtung.",
+          "Ich vermeide den naturalistischen Fehlschluss erkennbar."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b12-gonosomen-polyploidie",
+    "lb": 2,
+    "section": "2.4",
+    "tracks": [
+      "eA"
+    ],
+    "title": "Gonosomale Abweichungen und Polyploidie",
+    "period": "B12 LB 2.4 · Neukombination und Veränderung genetischer Information",
+    "intro": "Ein fehlendes X-Chromosom hat beim Menschen andere Folgen als ein zusätzliches Chromosom 21, und bei Pflanzen sind ganze zusätzliche Chromosomensätze sogar häufig erwünscht.",
+    "paragraphs": [
+      "Gonosomale Abweichungen entstehen wie autosomale durch Non-Disjunction. Beim Turner-Syndrom (45,X) fehlt ein Gonosom; Betroffene sind weiblich, oft kleinwüchsig und meist unfruchtbar, weil sich die Eierstöcke nicht ausbilden. Beim Klinefelter-Syndrom (47,XXY) sind Betroffene männlich, oft hochgewachsen und meist unfruchtbar; viele bemerken es erst bei Kinderwunsch. Triple-X (47,XXX) und 47,XYY bleiben häufig unbemerkt.",
+      "Gonosomale Abweichungen haben meist mildere Folgen als autosomale Trisomien, weil überzählige X-Chromosomen wie bei der normalen X-Inaktivierung stillgelegt werden und das Y-Chromosom nur wenige Gene trägt. Ihre Wirkung zeigt sich auf verschiedenen Organisationsebenen: in der Zelle als veränderte Gendosis, im Organ etwa als fehlende Eierstockentwicklung, im Organismus als veränderte Körpergröße oder Fruchtbarkeit.",
+      "Polyploidie bedeutet, dass ganze Chromosomensätze vervielfacht sind (3n, 4n, 6n). Bei Tieren ist sie fast immer tödlich, bei Pflanzen häufig: Saatweizen ist hexaploid, die Gartenerdbeere oktoploid. Polyploide Pflanzen haben oft größere Zellen, Früchte und Blätter. Züchter erzeugen sie mit Colchicin, das die Spindel hemmt; triploide Pflanzen wie kernlose Wassermelonen sind unfruchtbar, weil sich drei Sätze in der Meiose nicht gleichmäßig verteilen lassen."
+    ],
+    "example": "Kreuzt man eine tetraploide (4n) mit einer diploiden (2n) Wassermelone, entstehen triploide (3n) Samen. Die daraus wachsenden Pflanzen bilden nach Bestäubung durch diploide Pollen Früchte, aber kaum keimfähige Samen, weil die Meiose bei drei Sätzen fehlerhafte Keimzellen erzeugt.",
+    "takeaway": "Gonosomale Abweichungen (45,X; 47,XXY; 47,XXX; 47,XYY) wirken meist milder als autosomale, weil zusätzliche X-Chromosomen inaktiviert werden; Polyploidie vervielfacht ganze Chromosomensätze und ist bei Pflanzen verbreitet und züchterisch nutzbar.",
+    "sourceIds": [
+      "lehrplan-ea",
+      "familienplanung"
+    ],
+    "figures": [
+      "b12-gonosomen-polyploidie"
+    ],
+    "quiz": {
+      "question": "Warum haben Menschen mit 47,XXX meist nur geringe Auffälligkeiten?",
+      "answer": "Zwei der drei X-Chromosomen werden inaktiviert, sodass die Gendosis weitgehend ausgeglichen ist.",
+      "wrong": [
+        "Das zusätzliche X-Chromosom trägt keine Gene und hat deshalb keine Wirkung.",
+        "Das zusätzliche X-Chromosom wird bei jeder Zellteilung aus der Zelle entfernt."
+      ],
+      "explanation": "Die X-Inaktivierung lässt nur ein X aktiv; die überzähligen bilden Barr-Körperchen. Einige Gene entgehen der Inaktivierung, deshalb gibt es leichte Effekte."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Karyotypen zuordnen",
+      "instruction": "Ordne jeden Befund der passenden Abweichung zu.",
+      "categories": [
+        "Turner-Syndrom",
+        "Klinefelter-Syndrom",
+        "Polyploidie",
+        "Trisomie 21"
+      ],
+      "entries": [
+        {
+          "text": "45,X",
+          "target": 0,
+          "feedback": "Ein Gonosom fehlt: Turner-Syndrom."
+        },
+        {
+          "text": "47,XXY",
+          "target": 1,
+          "feedback": "Ein zusätzliches X bei Y: Klinefelter-Syndrom."
+        },
+        {
+          "text": "Saatweizen mit sechs Chromosomensätzen",
+          "target": 2,
+          "feedback": "Hexaploidie: ganze Sätze sind vervielfacht."
+        },
+        {
+          "text": "47,XY,+21",
+          "target": 3,
+          "feedback": "Ein Autosom ist dreifach vorhanden."
+        },
+        {
+          "text": "Kernlose triploide Wassermelone",
+          "target": 2,
+          "feedback": "Drei Sätze verhindern eine normale Meiose."
+        }
+      ],
+      "conclusion": "Ob ein Chromosom oder ein ganzer Satz betroffen ist und ob Gene ausgeglichen werden, bestimmt die Folgen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre, wie durch Non-Disjunction in der Meiose des Vaters ein Kind mit Klinefelter-Syndrom entstehen kann.",
+        "hints": [
+          "Welche Gonosomen hat der Vater und wann werden X und Y getrennt?",
+          "Welche Eizelle ist nötig?"
+        ],
+        "model": "Der Vater hat XY. Werden X und Y in der Meiose I nicht getrennt, entsteht ein Spermium mit X und Y. Befruchtet es eine normale Eizelle mit einem X, hat die Zygote den Karyotyp 47,XXY. Ebenso kann das Syndrom durch eine Eizelle mit zwei X entstehen, die von einem Y-Spermium befruchtet wird.",
+        "criteria": [
+          "Ich nenne den Fehler in der Meiose I des Vaters.",
+          "Ich leite den Karyotyp der Zygote ab.",
+          "Ich nenne einen zweiten möglichen Weg."
+        ]
+      },
+      "2": {
+        "prompt": "Begründe, warum Polyploidie bei Pflanzen oft vorteilhaft ist, bei Säugetieren aber fast immer zum Tod des Embryos führt. Berücksichtige verschiedene Organisationsebenen.",
+        "hints": [
+          "Was ändert sich auf Zellebene, wenn alle Sätze vervielfacht sind?",
+          "Wie wird bei Säugetieren das Geschlecht und die Gendosis reguliert?"
+        ],
+        "model": "Auf Zellebene bleibt bei Polyploidie das Verhältnis aller Gene zueinander gleich, nur die Zellen werden größer; Pflanzen wachsen modular und vertragen das gut, größere Organe wie Früchte oder Blätter können sogar vorteilhaft sein. Viele Pflanzen vermehren sich zudem ungeschlechtlich oder durch Selbstbestäubung. Bei Säugetieren stören zusätzliche Sätze die fein abgestimmte Entwicklung: Gonosomenverhältnis und X-Inaktivierung, genomische Prägung und die Zahl der Zellen in Organen geraten aus dem Gleichgewicht, sodass Embryonen absterben.",
+        "criteria": [
+          "Ich argumentiere auf Zell-, Organ- und Organismusebene.",
+          "Ich nenne einen Grund für die Verträglichkeit bei Pflanzen.",
+          "Ich nenne Gründe für die Unverträglichkeit bei Säugetieren."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b12-monohybrid",
+    "lb": 2,
+    "section": "2.5",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "title": "Monohybride Erbgänge vorhersagen",
+    "period": "B12 LB 2.5 · Weitergabe genetischer Information",
+    "intro": "Rhesusfaktor, Blutgruppen, Blütenfarben: Mit Allelen, Keimzellen und einem Kombinationsquadrat sagst du voraus, mit welcher Wahrscheinlichkeit ein Merkmal bei Nachkommen auftritt.",
+    "paragraphs": [
+      "Allele sind Varianten eines Gens an demselben Genort. Ein diploider Organismus trägt zwei Allele: gleiche (homozygot) oder verschiedene (heterozygot). Bei dominant-rezessiver Genwirkung prägt das dominante Allel den Phänotyp auch heterozygot aus. Beim Rhesus-System ist das Allel D (rhesus-positiv) dominant über d; nur dd-Menschen sind rhesus-negativ.",
+      "Mendels Regeln: Kreuzt man zwei reinerbige Eltern, die sich in einem Merkmal unterscheiden, sind alle F1-Nachkommen gleich (Uniformitätsregel). Kreuzt man die F1 untereinander, spalten die Merkmale in der F2 auf, bei dominant-rezessiver Genwirkung im Verhältnis 3 : 1, nach Genotypen 1 : 2 : 1 (Spaltungsregel). Zellbiologisch beruht das auf der Trennung der homologen Chromosomen in der Meiose.",
+      "Nicht immer dominiert ein Allel. Bei unvollständiger Dominanz bilden Heterozygote einen Zwischenphänotyp, etwa rosa Blüten bei der Wunderblume (F2 rot : rosa : weiß = 1 : 2 : 1). Bei Kodominanz prägen sich beide Allele vollständig aus: Beim AB0-System sind A und B kodominant, beide dominant über 0; Menschen mit A und B haben Blutgruppe AB. Vererbung ist statistisch: Die Verhältnisse gelten für große Nachkommenzahlen."
+    ],
+    "example": "Zwei rhesus-positive Eltern sind beide heterozygot (Dd). Ihre Keimzellen tragen D oder d mit je 50 % Wahrscheinlichkeit. Das Kombinationsquadrat ergibt DD : Dd : dd = 1 : 2 : 1, also ist jedes Kind mit 25 % Wahrscheinlichkeit rhesus-negativ.",
+    "takeaway": "Uniformitäts- und Spaltungsregel sagen Verhältnisse voraus (dominant-rezessiv F2 3 : 1, unvollständig dominant 1 : 2 : 1); beim AB0-System sind A und B kodominant und beide dominant über 0.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea",
+      "bio9"
+    ],
+    "figures": [
+      "b12-monohybrid"
+    ],
+    "quiz": {
+      "question": "Eine Mutter mit Blutgruppe A (Genotyp A0) und ein Vater mit Blutgruppe B (Genotyp B0) bekommen ein Kind. Welche Blutgruppen sind möglich?",
+      "answer": "A, B, AB und 0, jeweils mit 25 % Wahrscheinlichkeit",
+      "wrong": [
+        "Nur A oder B, jeweils mit 50 % Wahrscheinlichkeit",
+        "Nur AB, weil A und B kodominant sind"
+      ],
+      "explanation": "Keimzellen A oder 0 der Mutter und B oder 0 des Vaters ergeben AB, A0, B0 und 00 zu gleichen Teilen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Welche Genwirkung liegt vor?",
+      "instruction": "Ordne jedem Befund die passende Genwirkung zu.",
+      "categories": [
+        "dominant-rezessiv",
+        "unvollständig dominant",
+        "kodominant"
+      ],
+      "entries": [
+        {
+          "text": "Rot blühende × weiß blühende Wunderblume: alle F1 rosa",
+          "target": 1,
+          "feedback": "Der Heterozygote zeigt einen Zwischenphänotyp."
+        },
+        {
+          "text": "Eltern A0 und BB: Kind mit Blutgruppe AB",
+          "target": 2,
+          "feedback": "Beide Allele prägen sich vollständig aus."
+        },
+        {
+          "text": "Zwei rhesus-positive Eltern bekommen ein rhesus-negatives Kind.",
+          "target": 0,
+          "feedback": "Das rezessive d war bei beiden verdeckt."
+        },
+        {
+          "text": "F2 im Verhältnis 3 : 1",
+          "target": 0,
+          "feedback": "Typisch für Dominanz bei heterozygoten Eltern."
+        },
+        {
+          "text": "F2 im Verhältnis 1 : 2 : 1 nach Phänotypen",
+          "target": 1,
+          "feedback": "Jeder Genotyp ist am Phänotyp erkennbar."
+        }
+      ],
+      "conclusion": "Die Genwirkung entscheidet, ob du Genotypen am Phänotyp ablesen kannst."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Eine reinerbig rot blühende und eine weiß blühende Wunderblume werden gekreuzt. Gib Genotypen und Phänotypen der F1 und der F2 mit Verhältnissen an.",
+        "hints": [
+          "Benenne die Allele zum Beispiel R und W.",
+          "Welche Keimzellen bildet die F1?"
+        ],
+        "model": "Eltern: RR (rot) × WW (weiß); alle Keimzellen R bzw. W. F1: alle RW, Phänotyp rosa (Uniformitätsregel, unvollständige Dominanz). F1 × F1: Keimzellen R oder W je 50 %. F2: RR : RW : WW = 1 : 2 : 1, Phänotypen rot : rosa : weiß = 1 : 2 : 1.",
+        "criteria": [
+          "Ich gebe Elterngenotypen und Keimzellen an.",
+          "Ich leite die F1 mit der Uniformitätsregel ab.",
+          "Ich gebe die F2-Verhältnisse für Geno- und Phänotyp an."
+        ]
+      },
+      "2": {
+        "prompt": "Ein Mann mit Blutgruppe AB bestreitet, der Vater eines Kindes mit Blutgruppe 0 zu sein; die Mutter hat Blutgruppe A. Beurteile seine Aussage mit dem Erbgang.",
+        "hints": [
+          "Welche Allele kann ein Mann mit Blutgruppe AB weitergeben?",
+          "Welchen Genotyp hat ein Kind mit Blutgruppe 0?"
+        ],
+        "model": "Ein Kind mit Blutgruppe 0 hat den Genotyp 00 und muss von jedem Elternteil ein 0-Allel erhalten haben. Ein Mann mit Blutgruppe AB besitzt die Allele A und B, aber kein 0-Allel; er kann nur A oder B weitergeben. Nach dem Erbgang kann er deshalb nicht der biologische Vater sein; seine Aussage ist gestützt. Seltene Ausnahmen wie besondere Allelvarianten würde man mit einem genetischen Fingerabdruck sicher klären.",
+        "criteria": [
+          "Ich bestimme den Genotyp des Kindes.",
+          "Ich leite die möglichen Keimzellen des Mannes ab.",
+          "Ich ziehe eine begründete Schlussfolgerung mit Einschränkung."
+        ]
+      }
+    },
+    "lab": "kreuzung",
+    "review": "Wiederholung aus B9 · Mendelsche Regeln"
+  },
+  {
+    "id": "b12-dihybrid",
+    "lb": 2,
+    "section": "2.5",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "title": "Dihybride Erbgänge und die Unabhängigkeitsregel",
+    "period": "B12 LB 2.5 · Weitergabe genetischer Information",
+    "intro": "Gelbe und runde Erbsen, grüne und kantige: Wenn zwei Merkmale gleichzeitig vererbt werden, entsteht in der F2 ein Verhältnis, das Mendel zu seiner dritten Regel führte.",
+    "paragraphs": [
+      "Bei einem dihybriden Erbgang betrachtest du zwei Gene gleichzeitig. Liegen sie auf verschiedenen Chromosomen, werden ihre Allele in der Meiose unabhängig voneinander auf die Keimzellen verteilt (Unabhängigkeitsregel). Ein doppelt heterozygoter Organismus AaBb bildet dann vier Keimzelltypen AB, Ab, aB und ab zu je 25 %.",
+      "Kreuzt man zwei doppelt Heterozygote, ergibt das 4 · 4-Kombinationsquadrat 16 gleich wahrscheinliche Kombinationen. Bei dominant-rezessiver Genwirkung beider Gene erscheinen die Phänotypen im Verhältnis 9 : 3 : 3 : 1. Dabei treten auch neue Merkmalskombinationen auf, die keiner der reinerbigen Großeltern zeigte.",
+      "Mit einer Rückkreuzung (Testkreuzung) mit dem doppelt rezessiven Partner aabb bestimmst du den Genotyp eines Tiers mit dominantem Phänotyp: Ist es AaBb, entstehen vier Phänotypen im Verhältnis 1 : 1 : 1 : 1. Zellbiologische Grundlage ist die zufällige Anordnung der homologen Paare in der Metaphase I."
+    ],
+    "example": "Erbsen: gelb (G) dominant über grün (g), rund (R) dominant über kantig (r). F1 GgRr × GgRr ergibt 9 gelb-rund, 3 gelb-kantig, 3 grün-rund und 1 grün-kantig. Von 160 F2-Erbsen erwartest du also etwa 90, 30, 30 und 10.",
+    "takeaway": "Gene auf verschiedenen Chromosomen werden unabhängig vererbt: AaBb bildet vier Keimzelltypen, die F2 zweier Doppelheterozygoter spaltet 9 : 3 : 3 : 1 und die Testkreuzung mit aabb 1 : 1 : 1 : 1.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea",
+      "bio9"
+    ],
+    "figures": [
+      "b12-dihybrid"
+    ],
+    "quiz": {
+      "question": "Welche Keimzellen bildet ein Organismus mit dem Genotyp AaBb, wenn die Gene auf verschiedenen Chromosomen liegen?",
+      "answer": "AB, Ab, aB und ab zu je 25 %",
+      "wrong": [
+        "Nur AB und ab zu je 50 %",
+        "Aa und Bb zu je 50 %"
+      ],
+      "explanation": "Jede Keimzelle erhält von jedem Gen ein Allel; die Allele verschiedener Gene kombinieren sich unabhängig."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Phänotypen der F2",
+      "instruction": "Kreuzung GgRr × GgRr (gelb und rund dominant). Ordne jeden F2-Genotyp seinem Phänotyp zu.",
+      "categories": [
+        "gelb-rund",
+        "gelb-kantig",
+        "grün-rund",
+        "grün-kantig"
+      ],
+      "entries": [
+        {
+          "text": "GGRr",
+          "target": 0,
+          "feedback": "Je mindestens ein dominantes Allel: gelb-rund."
+        },
+        {
+          "text": "Ggrr",
+          "target": 1,
+          "feedback": "rr ergibt kantig, G gelb."
+        },
+        {
+          "text": "ggRR",
+          "target": 2,
+          "feedback": "gg ergibt grün, R rund."
+        },
+        {
+          "text": "ggrr",
+          "target": 3,
+          "feedback": "Doppelt rezessiv: grün-kantig."
+        },
+        {
+          "text": "GgRr",
+          "target": 0,
+          "feedback": "Der F1-Genotyp ist auch in der F2 häufig."
+        },
+        {
+          "text": "GGrr",
+          "target": 1,
+          "feedback": "Reinerbig gelb und kantig."
+        }
+      ],
+      "conclusion": "Neun der sechzehn Kombinationen tragen beide dominanten Merkmale, nur eine beide rezessiven."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Bei Meerschweinchen ist schwarzes Fell (S) dominant über weißes (s) und kurzes Haar (K) dominant über langes (k). Ein schwarzes Kurzhaar-Tier unbekannten Genotyps wird mit einem weißen Langhaar-Tier gekreuzt; es entstehen schwarz-kurz, schwarz-lang, weiß-kurz und weiß-lang etwa gleich häufig. Bestimme den Genotyp.",
+        "hints": [
+          "Welche Keimzellen bildet das weiße Langhaar-Tier?",
+          "Welche Keimzellen muss das andere Tier bilden, damit alle vier Phänotypen auftreten?"
+        ],
+        "model": "Das weiße Langhaar-Tier ist sskk und bildet nur sk-Keimzellen. Der Phänotyp der Nachkommen zeigt deshalb direkt die Keimzellen des anderen Elternteils. Weil SK, Sk, sK und sk gleich häufig auftreten, muss es doppelt heterozygot sein: SsKk. Es handelt sich um eine Testkreuzung mit dem Ergebnis 1 : 1 : 1 : 1.",
+        "criteria": [
+          "Ich erkenne die Testkreuzung mit dem doppelt rezessiven Partner.",
+          "Ich leite die Keimzellen aus den Phänotypen ab.",
+          "Ich gebe den Genotyp SsKk begründet an."
+        ]
+      },
+      "2": {
+        "prompt": "In einer Kreuzung AaBb × AaBb erhält man 300 Nachkommen: 228 mit beiden dominanten Merkmalen, 0 mit A-bb, 0 mit aaB- und 72 doppelt rezessive. Beurteile, ob die Unabhängigkeitsregel gilt, und stelle eine Hypothese auf.",
+        "hints": [
+          "Welche Zahlen würdest du bei 9 : 3 : 3 : 1 erwarten?",
+          "Was bedeutet es, wenn neue Kombinationen völlig fehlen?"
+        ],
+        "model": "Erwartet wären etwa 169 : 56 : 56 : 19. Beobachtet wurden nur die beiden Elternkombinationen, ungefähr im Verhältnis 3 : 1, die neuen Kombinationen fehlen ganz. Die Unabhängigkeitsregel gilt hier nicht. Hypothese: Die Gene liegen eng benachbart auf demselben Chromosom (gekoppelt, AB und ab jeweils zusammen), und zwischen ihnen findet praktisch kein Crossing-over statt. Die Allele werden dann wie ein einziges Gen weitergegeben.",
+        "criteria": [
+          "Ich berechne die erwarteten Zahlen.",
+          "Ich vergleiche Beobachtung und Erwartung sachgerecht.",
+          "Ich stelle die Hypothese der Genkopplung auf."
+        ]
+      }
+    },
+    "lab": "kreuzung"
+  },
+  {
+    "id": "b12-mendel-erkenntnis",
+    "lb": 2,
+    "section": "2.5",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "title": "Wie die Vererbungsregeln entdeckt wurden",
+    "period": "B12 LB 2.5 · Weitergabe genetischer Information",
+    "intro": "Mendels Arbeit wurde 35 Jahre lang kaum beachtet. Die Geschichte der Vererbungsforschung zeigt, wie neue Methoden und Befunde Wissen verändern.",
+    "paragraphs": [
+      "Vor Mendel nahm man meist eine Mischvererbung an: Die Merkmale der Eltern sollten sich wie Farben vermischen. Gregor Mendel kreuzte in den 1850er- und 1860er-Jahren tausende Erbsenpflanzen mit klar unterscheidbaren Merkmalen, zählte die Nachkommen und wertete sie statistisch aus. Er schloss auf getrennt bleibende Erbfaktoren, die paarweise vorliegen und einzeln weitergegeben werden. 1866 veröffentlichte er seine Ergebnisse.",
+      "Erst um 1900 wurden Mendels Regeln von mehreren Forschern unabhängig wiederentdeckt. Kurz darauf erkannten Walter Sutton und Theodor Boveri, dass sich Chromosomen in der Meiose genau so verhalten wie Mendels Faktoren (Chromosomentheorie der Vererbung). Thomas Hunt Morgan zeigte an Fruchtfliegen, dass Gene auf Chromosomen liegen, und fand Ausnahmen von Mendels Regeln wie gekoppelte und X-chromosomale Gene.",
+      "Später wurde die DNA als Träger der Erbinformation nachgewiesen, 1953 wurde ihr Doppelhelix-Modell veröffentlicht, an dessen Datenbasis Rosalind Franklin wesentlichen Anteil hatte. Jede Stufe hat Mendels Regeln nicht verworfen, sondern erklärt und ihren Geltungsbereich präzisiert. Das zeigt den vorläufigen, aber kumulativen Charakter naturwissenschaftlicher Erkenntnis."
+    ],
+    "example": "Mendel zählte in einem Versuch 5474 runde und 1850 kantige Erbsen in der F2. Das entspricht etwa 2,96 : 1 und liegt nahe am erwarteten 3 : 1. Erst große Zahlen machten das Muster sichtbar, das bei wenigen Nachkommen im Zufall untergeht.",
+    "takeaway": "Mendel ersetzte die Mischvererbung durch getrennt bleibende Erbfaktoren; Chromosomentheorie, Morgans Genkopplung und die DNA-Struktur erklärten seine Regeln später zellbiologisch und molekular und grenzten ihre Gültigkeit ein.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea",
+      "nhgri-glossar"
+    ],
+    "figures": [
+      "b12-mendel-erkenntnis"
+    ],
+    "quiz": {
+      "question": "Welcher Befund passte nicht zur Vorstellung der Mischvererbung?",
+      "answer": "In der F2 treten die Merkmale der Großeltern unverändert wieder auf.",
+      "wrong": [
+        "Die F1 einer Kreuzung von Rot und Weiß blüht rosa.",
+        "Kinder ähneln oft beiden Eltern in einigen Merkmalen."
+      ],
+      "explanation": "Bei Mischvererbung könnten sich vermischte Merkmale nicht wieder entmischen; das Wiederauftreten in der F2 zeigt getrennt bleibende Erbfaktoren."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Stationen der Vererbungsforschung",
+      "instruction": "Ordne die Erkenntnisse zeitlich.",
+      "categories": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "entries": [
+        {
+          "text": "Vorstellung der Mischvererbung ist verbreitet.",
+          "target": 0,
+          "feedback": "Sie war die vorherrschende Erklärung vor Mendel."
+        },
+        {
+          "text": "Mendel veröffentlicht seine Kreuzungsversuche mit Erbsen.",
+          "target": 1,
+          "feedback": "1866: Erbfaktoren werden getrennt weitergegeben."
+        },
+        {
+          "text": "Wiederentdeckung der Regeln; Chromosomentheorie nach Sutton und Boveri",
+          "target": 2,
+          "feedback": "Um 1900 verbinden sich Mendels Faktoren mit Chromosomen."
+        },
+        {
+          "text": "Morgan findet an Fruchtfliegen gekoppelte und X-chromosomale Gene.",
+          "target": 3,
+          "feedback": "Ab 1910: Gene liegen linear auf Chromosomen."
+        },
+        {
+          "text": "Das Doppelhelix-Modell der DNA wird veröffentlicht.",
+          "target": 4,
+          "feedback": "1953: die molekulare Grundlage der Erbfaktoren."
+        }
+      ],
+      "conclusion": "Neue Methoden vom Zählen über das Mikroskop bis zur Röntgenstrukturanalyse haben die Vererbungslehre schrittweise vertieft."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erläutere, welche methodischen Entscheidungen Mendel den Erfolg ermöglichten.",
+        "hints": [
+          "Wie wählte er Organismus und Merkmale aus?",
+          "Wie ging er mit den Ergebnissen um?"
+        ],
+        "model": "Mendel wählte mit der Erbse einen Organismus, der sich selbst bestäubt, schnell wächst und viele Nachkommen hat, und verwendete reinerbige Linien. Er betrachtete Merkmale mit klar unterscheidbaren Ausprägungen und zunächst nur ein Merkmal je Versuch. Er zählte große Nachkommenzahlen, wertete sie statistisch aus und plante Kontrollkreuzungen wie die Rückkreuzung, um seine Hypothesen zu prüfen.",
+        "criteria": [
+          "Ich nenne Gründe für die Wahl der Erbse.",
+          "Ich nenne die Beschränkung auf klare Merkmale.",
+          "Ich nenne statistische Auswertung und Kontrollkreuzungen."
+        ]
+      },
+      "2": {
+        "prompt": "Morgan fand bei Fruchtfliegen, dass weiße Augen fast nur bei Männchen auftraten. Erkläre, wie dieser Befund Mendels Regeln nicht widerlegte, sondern die Chromosomentheorie stützte.",
+        "hints": [
+          "Auf welchem Chromosom liegt das Gen und wie viele davon haben Männchen?",
+          "Gelten die Regeln für das Chromosom weiter?"
+        ],
+        "model": "Das Gen für die Augenfarbe liegt auf dem X-Chromosom. Männchen haben nur ein X, deshalb zeigt sich ein rezessives Allel bei ihnen sofort, bei Weibchen nur, wenn beide X es tragen. Die Verteilung der Allele folgt weiterhin der Trennung der Chromosomen in der Meiose, also Mendels Spaltung, nur gekoppelt an die Geschlechtschromosomen. Dass ein Merkmal genau dem Weg eines bestimmten Chromosoms folgt, war ein starker Beleg dafür, dass Gene auf Chromosomen liegen.",
+        "criteria": [
+          "Ich erkläre die X-chromosomale Lage des Gens.",
+          "Ich zeige, dass die Spaltungsregel auf Chromosomenebene gilt.",
+          "Ich erkläre, warum der Befund die Chromosomentheorie stützt."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b12-kreuzung-statistik",
+    "lb": 2,
+    "section": "2.5",
+    "tracks": [
+      "eA"
+    ],
+    "title": "Kreuzungsexperimente statistisch auswerten",
+    "period": "B12 LB 2.5 · Weitergabe genetischer Information",
+    "intro": "Vier Nachkommen sind kein Beweis für 3 : 1. Wie viele Tiere oder Pflanzen braucht man, damit sich der statistische Charakter der Vererbung zeigt?",
+    "paragraphs": [
+      "Jede Keimzelle erhält ein Allel zufällig, und jede Befruchtung ist ein Zufallsereignis. Vererbungsregeln geben deshalb Wahrscheinlichkeiten an, keine sicheren Zahlen. Bei kleinen Stichproben weichen die beobachteten Verhältnisse oft deutlich vom erwarteten Verhältnis ab; erst bei vielen Nachkommen nähern sie sich ihm an (Gesetz der großen Zahlen).",
+      "Bei der Auswertung eigener oder vorgegebener Kreuzungsexperimente formulierst du zuerst eine Hypothese über den Erbgang, berechnest daraus die erwarteten Zahlen und vergleichst sie mit den beobachteten. Du prüfst, ob die Abweichung im Rahmen des Zufalls liegt oder ob sie systematisch ist, etwa weil eine Klasse immer fehlt.",
+      "Für Experimente eignen sich Organismen mit kurzer Generationsdauer und vielen Nachkommen, etwa Fruchtfliegen oder Maispflanzen, deren Körner an einem Kolben gezählt werden können. Fehlerquellen sind kleine Zahlen, unklare Merkmalsgrenzen, unterschiedliche Überlebensraten der Genotypen und Zählfehler."
+    ],
+    "example": "Ein Maiskolben aus einer Kreuzung Aa × Aa hat 400 Körner: 307 violett und 93 gelb. Erwartet sind bei 3 : 1 genau 300 und 100. Die Abweichung beträgt 7 Körner je Klasse, also unter 2 % der Gesamtzahl; das Ergebnis passt gut zur Hypothese. Bei nur 8 Körnern wären dagegen auch 4 : 4 nicht ungewöhnlich.",
+    "takeaway": "Vererbung ist ein Zufallsprozess: Erwartete Verhältnisse zeigen sich erst bei großen Zahlen. Vergleiche beobachtete und erwartete Zahlen und unterscheide zufällige von systematischen Abweichungen.",
+    "sourceIds": [
+      "lehrplan-ea",
+      "bio9"
+    ],
+    "figures": [
+      "b12-kreuzung-statistik"
+    ],
+    "quiz": {
+      "question": "Eine Kreuzung Aa × Aa ergibt nur 4 Nachkommen, alle mit dem rezessiven Phänotyp. Was folgt daraus?",
+      "answer": "Das ist bei so wenigen Nachkommen zwar unwahrscheinlich, aber durch Zufall möglich; man braucht mehr Daten.",
+      "wrong": [
+        "Die Hypothese des dominant-rezessiven Erbgangs ist damit widerlegt.",
+        "Das rezessive Allel ist offenbar in diesem Fall dominant geworden."
+      ],
+      "explanation": "Die Wahrscheinlichkeit beträgt (1/4)⁴ = 1/256. Unwahrscheinliche Ergebnisse kommen vor; erst größere Stichproben erlauben eine Entscheidung."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Zufall oder systematische Abweichung?",
+      "instruction": "Hypothese jeweils: Aa × Aa mit erwartetem Verhältnis 3 : 1. Beurteile die Befunde.",
+      "categories": [
+        "passt zur Hypothese",
+        "spricht gegen die Hypothese",
+        "zu wenige Daten"
+      ],
+      "entries": [
+        {
+          "text": "6 dominant, 2 rezessiv",
+          "target": 2,
+          "feedback": "Bei 8 Nachkommen ist keine sichere Aussage möglich."
+        },
+        {
+          "text": "742 dominant, 258 rezessiv",
+          "target": 0,
+          "feedback": "Erwartet 750 : 250; die Abweichung ist klein."
+        },
+        {
+          "text": "500 dominant, 500 rezessiv",
+          "target": 1,
+          "feedback": "1 : 1 deutet eher auf eine Rückkreuzung Aa × aa."
+        },
+        {
+          "text": "3 dominant, 0 rezessiv",
+          "target": 2,
+          "feedback": "Drei Nachkommen sagen fast nichts aus."
+        },
+        {
+          "text": "1000 dominant, 0 rezessiv",
+          "target": 1,
+          "feedback": "Fehlt die rezessive Klasse bei 1000 Tieren, war mindestens ein Elternteil AA."
+        }
+      ],
+      "conclusion": "Eine Hypothese wird an großen Stichproben geprüft; erst dann sind deutliche Abweichungen ein Hinweis auf einen anderen Erbgang."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Bei einer Kreuzung zweier heterozygoter Fruchtfliegen schlüpfen 120 Fliegen, davon 84 mit roten und 36 mit braunen Augen. Prüfe, ob das Ergebnis zu einem dominant-rezessiven Erbgang passt.",
+        "hints": [
+          "Berechne die erwarteten Zahlen für 3 : 1.",
+          "Wie groß ist die Abweichung im Verhältnis zur Gesamtzahl?"
+        ],
+        "model": "Erwartet sind bei 3 : 1 von 120 Fliegen 90 rote und 30 braune. Beobachtet wurden 84 und 36, die Abweichung beträgt 6 Fliegen je Klasse, also 5 % der Gesamtzahl. Das beobachtete Verhältnis liegt bei 2,33 : 1. Bei 120 Tieren kann eine solche Abweichung durch Zufall entstehen; das Ergebnis passt noch zur Hypothese, eine Wiederholung mit mehr Tieren würde sie absichern.",
+        "criteria": [
+          "Ich berechne die erwarteten Zahlen richtig.",
+          "Ich beschreibe die Abweichung quantitativ.",
+          "Ich ziehe eine vorsichtige, begründete Schlussfolgerung."
+        ]
+      },
+      "2": {
+        "prompt": "Eine Kreuzung Aa × Aa bei Mäusen ergibt über viele Würfe 2 : 1 statt 3 : 1 (dominanter zu rezessivem Phänotyp). Entwickle eine Hypothese, die zu diesem systematischen Befund passt, und plane eine Überprüfung.",
+        "hints": [
+          "Welcher Genotyp könnte unter den Nachkommen fehlen?",
+          "Wie könnte man prüfen, ob Embryonen absterben?"
+        ],
+        "model": "Bei 3 : 1 gehören zu den dominanten Tieren AA und Aa im Verhältnis 1 : 2. Fehlen alle AA-Tiere, bleiben Aa : aa = 2 : 1. Hypothese: Das Allel A ist in doppelter Dosis tödlich (Letalfaktor), AA-Embryonen sterben vor der Geburt. Überprüfung: Wurfgrößen mit Kreuzungen Aa × aa vergleichen, die keine AA erzeugen können; bei Aa × Aa sollten Würfe im Mittel etwa ein Viertel kleiner sein. Zusätzlich könnte man frühe Embryonen genotypisieren.",
+        "criteria": [
+          "Ich erkenne das Fehlen einer Genotypklasse.",
+          "Ich formuliere die Hypothese eines Letalfaktors.",
+          "Ich plane eine aussagekräftige Überprüfung mit Vergleich."
+        ]
+      }
+    },
+    "lab": "statistik"
+  },
+  {
+    "id": "b12-genkopplung",
+    "lb": 2,
+    "section": "2.5",
+    "tracks": [
+      "eA"
+    ],
+    "title": "Genkopplung und Genaustausch",
+    "period": "B12 LB 2.5 · Weitergabe genetischer Information",
+    "intro": "Nicht alle Gene werden unabhängig vererbt. Gene auf demselben Chromosom bleiben oft zusammen, außer ein Crossing-over trennt sie.",
+    "paragraphs": [
+      "Gene, die auf demselben Chromosom liegen, bilden eine Kopplungsgruppe. Ohne Crossing-over gelangen ihre Allele gemeinsam in die Keimzellen; ein doppelt heterozygoter Organismus mit den Allelen AB auf einem und ab auf dem anderen Chromosom bildet dann nur AB- und ab-Keimzellen. Die Unabhängigkeitsregel gilt für solche Gene nicht.",
+      "Beim Crossing-over in der Prophase I tauschen homologe Chromosomen Abschnitte aus (Genaustausch). Liegt ein Austauschpunkt zwischen zwei Genen, entstehen Keimzellen mit neuen Kombinationen (Ab, aB), sogenannte Rekombinanten. Je weiter zwei Gene voneinander entfernt sind, desto häufiger liegt ein Crossing-over zwischen ihnen.",
+      "Die Rekombinationshäufigkeit, der Anteil rekombinanter Nachkommen in einer Testkreuzung, dient deshalb als Maß für den Abstand der Gene. Morgans Mitarbeiter erstellten daraus die ersten Genkarten. Gekoppelte Gene erkennst du an einer Testkreuzung, in der die Elternkombinationen deutlich häufiger sind als die neuen Kombinationen."
+    ],
+    "example": "Testkreuzung AaBb (A und B gekoppelt) × aabb ergibt 1000 Nachkommen: 420 AaBb, 410 aabb, 85 Aabb und 85 aaBb. Rekombinant sind 170 von 1000 Tieren, also 17 %. Die Gene liegen relativ nah beieinander auf demselben Chromosom; bei freier Kombination wären alle vier Klassen etwa gleich häufig.",
+    "takeaway": "Gekoppelte Gene liegen auf einem Chromosom und werden gemeinsam weitergegeben; Crossing-over erzeugt Rekombinanten, deren Anteil mit dem Abstand der Gene wächst und Genkarten ermöglicht.",
+    "sourceIds": [
+      "lehrplan-ea",
+      "nhgri-glossar"
+    ],
+    "figures": [
+      "b12-genkopplung"
+    ],
+    "quiz": {
+      "question": "Eine Testkreuzung AaBb × aabb liefert 48 % AaBb, 48 % aabb, 2 % Aabb und 2 % aaBb. Was folgt daraus?",
+      "answer": "A und B sind eng gekoppelt; zwischen ihnen findet selten ein Crossing-over statt.",
+      "wrong": [
+        "A und B liegen auf verschiedenen Chromosomen und werden frei kombiniert.",
+        "Die Gene liegen weit voneinander entfernt auf demselben Chromosom."
+      ],
+      "explanation": "Nur 4 % Rekombinanten zeigen eine enge Kopplung; frei kombinierte Gene ergäben je 25 %, weit entfernte Gene nahezu 50 % Rekombinanten."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Eltern- oder Rekombinantenklasse?",
+      "instruction": "Elternteil mit AB auf einem und ab auf dem homologen Chromosom wird mit aabb gekreuzt. Ordne die Nachkommen zu.",
+      "categories": [
+        "Elternkombination",
+        "Rekombinante"
+      ],
+      "entries": [
+        {
+          "text": "AaBb",
+          "target": 0,
+          "feedback": "Keimzelle AB stammt aus einem unveränderten Chromosom."
+        },
+        {
+          "text": "aabb",
+          "target": 0,
+          "feedback": "Keimzelle ab ist ebenfalls eine Elternkombination."
+        },
+        {
+          "text": "Aabb",
+          "target": 1,
+          "feedback": "Keimzelle Ab entstand durch Crossing-over."
+        },
+        {
+          "text": "aaBb",
+          "target": 1,
+          "feedback": "Keimzelle aB ist die zweite Rekombinante."
+        }
+      ],
+      "conclusion": "Welche Klassen Rekombinanten sind, hängt davon ab, wie die Allele beim Elternteil auf den Chromosomen verteilt waren."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Berechne aus der Testkreuzung 380 AaBb, 370 aabb, 128 Aabb, 122 aaBb die Rekombinationshäufigkeit und deute sie.",
+        "hints": [
+          "Welche Klassen sind rekombinant?",
+          "Rekombinationshäufigkeit = Rekombinanten durch alle Nachkommen."
+        ],
+        "model": "Gesamt: 1000 Nachkommen. Rekombinanten sind Aabb und aaBb: 128 + 122 = 250. Rekombinationshäufigkeit 250 / 1000 = 25 %. Die Gene sind gekoppelt, weil die Elternklassen (75 %) deutlich überwiegen, liegen aber so weit auseinander, dass in einem Viertel der Fälle ein Crossing-over zwischen ihnen stattfand.",
+        "criteria": [
+          "Ich erkenne die Rekombinantenklassen.",
+          "Ich berechne 25 % richtig.",
+          "Ich deute das Ergebnis als Kopplung mit mittlerem Abstand."
+        ]
+      },
+      "2": {
+        "prompt": "Für drei gekoppelte Gene ergeben sich die Rekombinationshäufigkeiten A–B 8 %, B–C 12 % und A–C 20 %. Erstelle eine Genkarte und begründe die Reihenfolge.",
+        "hints": [
+          "Welches Gen liegt in der Mitte, wenn sich zwei Abstände addieren?",
+          "Rekombinationshäufigkeiten entsprechen ungefähr Abständen."
+        ],
+        "model": "Da sich 8 % + 12 % = 20 % ergibt, liegt B zwischen A und C. Genkarte: A – (8 Einheiten) – B – (12 Einheiten) – C. Würde C in der Mitte liegen, müsste A–B die Summe der anderen Abstände sein, was nicht zutrifft. Bei großen Abständen werden Rekombinationshäufigkeiten etwas unterschätzt, weil doppelte Crossing-over die Kombination wiederherstellen können.",
+        "criteria": [
+          "Ich bestimme B als mittleres Gen.",
+          "Ich gebe die Abstände korrekt an.",
+          "Ich begründe die Reihenfolge mit der Additivität."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b12-epigenetische-vererbung",
+    "lb": 2,
+    "section": "2.5",
+    "tracks": [
+      "eA"
+    ],
+    "title": "Epigenetische Vererbung und genomische Prägung",
+    "period": "B12 LB 2.5 · Weitergabe genetischer Information",
+    "intro": "Kann die Ernährung einer Schwangeren die Genaktivität ihrer Kinder noch Jahrzehnte später beeinflussen? Epigenetische Markierungen machen es möglich.",
+    "paragraphs": [
+      "Umweltbedingungen während der Entwicklung können Methylierungsmuster und Histonmarkierungen verändern. Wirken sie auf einen Embryo, betreffen sie auch seine Körperzellen und manchmal seine Keimbahn. Ein Teil dieser Muster wird über Zellteilungen und in seltenen Fällen über Keimzellen an die nächste Generation weitergegeben, obwohl die DNA-Sequenz unverändert bleibt.",
+      "Bei Agouti-Mäusen bestimmt die Methylierung vor einem Fellfarbgen, ob die Tiere gelb und zu Übergewicht neigend oder braun und schlank sind. Erhalten trächtige Mütter Futter mit Methylgruppenspendern wie Folsäure und Vitamin B12, ist das Gen bei den Jungen stärker methyliert, und mehr Junge sind braun. Bei Menschen, deren Mütter im Hungerwinter 1944/45 in den Niederlanden schwanger waren, fand man noch Jahrzehnte später veränderte Methylierungsmuster.",
+      "Genomische Prägung ist ein regulärer epigenetischer Mechanismus: Bei einigen Genen wird nur das Allel eines bestimmten Elternteils abgelesen, weil das andere in der Keimbahn methyliert wurde. Fällt das aktive Allel aus, fehlt das Genprodukt. So führt der Verlust eines Abschnitts von Chromosom 15 je nach Herkunft zu unterschiedlichen Krankheiten: väterlich zum Prader-Willi-Syndrom, mütterlich zum Angelman-Syndrom."
+    ],
+    "example": "Das Gen für den Wachstumsfaktor IGF2 wird bei Säugetieren nur vom väterlichen Allel abgelesen; das mütterliche ist geprägt und stumm. Erbt eine Maus ein defektes IGF2-Allel vom Vater, ist sie kleinwüchsig. Erbt sie das defekte Allel von der Mutter, wächst sie normal, weil das väterliche aktiv bleibt.",
+    "takeaway": "Umweltbedingungen können über epigenetische Markierungen die Genaktivität der nächsten Generation beeinflussen; bei der genomischen Prägung ist nur das Allel eines Elternteils aktiv, sodass die Herkunft eines Allels über den Phänotyp entscheidet.",
+    "sourceIds": [
+      "lehrplan-ea",
+      "nhgri-glossar",
+      "bio13"
+    ],
+    "figures": [
+      "b12-epigenetische-vererbung"
+    ],
+    "quiz": {
+      "question": "Ein Gen ist mütterlich geprägt, also wird nur das väterliche Allel abgelesen. Ein Kind erbt ein defektes Allel von der Mutter und ein intaktes vom Vater. Was erwartest du?",
+      "answer": "Das Genprodukt wird normal gebildet, weil das intakte väterliche Allel aktiv ist.",
+      "wrong": [
+        "Das Genprodukt fehlt, weil das defekte Allel dominant ist.",
+        "Das Genprodukt wird in halber Menge gebildet, weil beide Allele gleich aktiv sind."
+      ],
+      "explanation": "Bei genomischer Prägung bestimmt die Herkunft, welches Allel aktiv ist; hier ist das mütterliche ohnehin stumm."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Was wird hier weitergegeben?",
+      "instruction": "Ordne jeden Befund einer Weitergabe von DNA-Sequenz oder von epigenetischen Mustern zu.",
+      "categories": [
+        "veränderte DNA-Sequenz",
+        "epigenetisches Muster"
+      ],
+      "entries": [
+        {
+          "text": "Folsäurereiches Futter der Mutter verschiebt die Fellfarbe der Jungen.",
+          "target": 1,
+          "feedback": "Die Methylierung ändert sich, die Sequenz nicht."
+        },
+        {
+          "text": "Ein Kind erbt ein Allel mit Deletion von der Mutter.",
+          "target": 0,
+          "feedback": "Eine Deletion ist eine Sequenzänderung."
+        },
+        {
+          "text": "Nur das väterliche Allel eines Wachstumsgens wird abgelesen.",
+          "target": 1,
+          "feedback": "Genomische Prägung beruht auf Methylierung in der Keimbahn."
+        },
+        {
+          "text": "Eine Punktmutation im Hämoglobin-Gen wird weitergegeben.",
+          "target": 0,
+          "feedback": "Ein Basenaustausch ist genetisch."
+        },
+        {
+          "text": "Hunger in der Schwangerschaft verändert Methylierungsmuster der Kinder.",
+          "target": 1,
+          "feedback": "Ein Umwelteinfluss wirkt über epigenetische Markierungen."
+        }
+      ],
+      "conclusion": "Epigenetische Weitergabe ist weniger stabil als DNA-Sequenzen und wird oft in der Keimbahn neu gesetzt; die Befunde bei Menschen werden noch erforscht."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre, warum der Verlust desselben Abschnitts von Chromosom 15 zu zwei verschiedenen Syndromen führen kann.",
+        "hints": [
+          "Welche Gene in diesem Abschnitt sind nur väterlich, welche nur mütterlich aktiv?",
+          "Was fehlt dem Kind, wenn der Abschnitt auf dem väterlichen Chromosom fehlt?"
+        ],
+        "model": "Im Abschnitt liegen geprägte Gene: Einige sind nur auf dem väterlichen, andere nur auf dem mütterlichen Chromosom aktiv. Fehlt der Abschnitt auf dem väterlichen Chromosom, fehlen die Produkte der nur väterlich aktiven Gene; die mütterlichen Kopien sind stumm, es entsteht das Prader-Willi-Syndrom. Fehlt er auf dem mütterlichen Chromosom, fehlt das Produkt eines nur mütterlich aktiven Gens, es entsteht das Angelman-Syndrom. Die gleiche Deletion hat also je nach Herkunft andere Folgen.",
+        "criteria": [
+          "Ich erkläre den Begriff genomische Prägung.",
+          "Ich ordne beide Syndrome der Herkunft der Deletion zu.",
+          "Ich begründe, warum die andere Kopie den Ausfall nicht ausgleicht."
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile die Schlagzeile „Großeltern vererben ihre Erlebnisse an Enkel“ anhand dessen, was über epigenetische Vererbung bekannt ist.",
+        "hints": [
+          "Was ist bei Mäusen gut belegt, was beim Menschen?",
+          "Werden epigenetische Muster in der Keimbahn gelöscht?"
+        ],
+        "model": "Bei Tieren wie Agouti-Mäusen ist gut belegt, dass Umweltbedingungen während der Trächtigkeit Methylierungsmuster der Nachkommen verändern. Beim Menschen gibt es Hinweise aus Studien wie zum niederländischen Hungerwinter; sie zeigen Zusammenhänge, aber keine vollständig geklärten Mechanismen über mehrere Generationen. Zudem werden epigenetische Markierungen in Keimzellen und im frühen Embryo größtenteils gelöscht und neu gesetzt. Die Schlagzeile übertreibt: Einzelne Umwelteinflüsse können sich auf die nächste Generation auswirken, aber „Erlebnisse“ werden nicht als solche vererbt, und die Befunde sind noch vorläufig.",
+        "criteria": [
+          "Ich unterscheide gut belegte Tierbefunde von Hinweisen beim Menschen.",
+          "Ich nenne das Löschen und Neusetzen der Muster in der Keimbahn.",
+          "Ich beurteile die Schlagzeile begründet als Übertreibung."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b12-stammbaumanalyse",
+    "lb": 2,
+    "section": "2.6",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "title": "Erbgänge im Familienstammbaum analysieren",
+    "period": "B12 LB 2.6 · Genetik menschlicher Erkrankungen und DNA-Analytik",
+    "intro": "Beim Menschen kann man keine Kreuzungsexperimente machen. Stammbäume über mehrere Generationen verraten trotzdem, wie eine Krankheit vererbt wird.",
+    "paragraphs": [
+      "Im Stammbaum stehen Quadrate für Männer, Kreise für Frauen; ausgefüllte Symbole kennzeichnen Betroffene. Autosomal-dominant: Jeder Betroffene hat in der Regel einen betroffenen Elternteil, das Merkmal tritt in jeder Generation auf, und zwei Betroffene können ein gesundes Kind haben. Ein Beispiel ist die Huntington-Krankheit.",
+      "Autosomal-rezessiv: Zwei gesunde Eltern können ein betroffenes Kind haben, weil beide heterozygote Überträger sind; das Merkmal überspringt oft Generationen und betrifft beide Geschlechter gleich häufig. Beispiele sind Mukoviszidose und Phenylketonurie. Bei Verwandtenehen steigt das Risiko, weil beide Partner dasselbe seltene Allel erben können.",
+      "X-chromosomal-rezessiv: Vor allem Männer sind betroffen, weil sie nur ein X tragen. Gesunde Überträgerinnen (Konduktorinnen) geben das Allel an die Hälfte ihrer Söhne weiter; ein betroffener Vater gibt es an alle Töchter, aber an keinen Sohn weiter. Beispiele sind die Rot-Grün-Sehschwäche und die Bluterkrankheit. Aus dem Erbgang berechnest du Wahrscheinlichkeiten für künftige Kinder."
+    ],
+    "example": "Zwei gesunde Eltern haben ein Kind mit Mukoviszidose. Beide müssen heterozygot (Aa) sein. Für jedes weitere Kind beträgt das Risiko 25 %. Ein gesundes Geschwisterkind ist mit der Wahrscheinlichkeit 2/3 Überträger, denn unter den gesunden Kindern sind AA und Aa im Verhältnis 1 : 2.",
+    "takeaway": "Autosomal-dominant: in jeder Generation, Betroffene haben betroffene Eltern. Autosomal-rezessiv: gesunde Eltern, betroffenes Kind. X-chromosomal-rezessiv: vor allem Männer, Weitergabe über Konduktorinnen, nie vom Vater auf den Sohn.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea",
+      "familienplanung"
+    ],
+    "figures": [
+      "b12-stammbaumanalyse"
+    ],
+    "quiz": {
+      "question": "Welcher Befund schließt einen X-chromosomal-rezessiven Erbgang aus?",
+      "answer": "Eine betroffene Frau hat einen gesunden Sohn.",
+      "wrong": [
+        "Zwei gesunde Eltern haben einen betroffenen Sohn.",
+        "Mehr Männer als Frauen sind betroffen."
+      ],
+      "explanation": "Eine betroffene Frau ist homozygot und gibt das Allel an jeden Sohn weiter; alle ihre Söhne müssten betroffen sein."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Welcher Erbgang ist möglich?",
+      "instruction": "Ordne jedem Befund den Erbgang zu, auf den er am deutlichsten hinweist.",
+      "categories": [
+        "autosomal-dominant",
+        "autosomal-rezessiv",
+        "X-chromosomal-rezessiv"
+      ],
+      "entries": [
+        {
+          "text": "Zwei betroffene Eltern haben eine gesunde Tochter.",
+          "target": 0,
+          "feedback": "Beide Eltern sind heterozygot für ein dominantes Allel."
+        },
+        {
+          "text": "Zwei gesunde Eltern haben eine betroffene Tochter.",
+          "target": 1,
+          "feedback": "Bei einer Tochter scheidet X-rezessiv aus: Der gesunde Vater gäbe ein gesundes X."
+        },
+        {
+          "text": "Das Merkmal tritt fast nur bei Männern auf, die Mütter sind gesund.",
+          "target": 2,
+          "feedback": "Typisch für Weitergabe über Konduktorinnen."
+        },
+        {
+          "text": "Jede betroffene Person hat einen betroffenen Elternteil, über vier Generationen.",
+          "target": 0,
+          "feedback": "Ein dominantes Merkmal überspringt keine Generation."
+        },
+        {
+          "text": "Das Merkmal tritt nach einer Ehe zwischen Cousin und Cousine auf.",
+          "target": 1,
+          "feedback": "Verwandte tragen häufiger dasselbe rezessive Allel."
+        }
+      ],
+      "conclusion": "Entscheidend sind Schlüsselbefunde, die einzelne Erbgänge sicher ausschließen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Eine Konduktorin für Rot-Grün-Sehschwäche bekommt mit einem normalsichtigen Mann Kinder. Gib Wahrscheinlichkeiten für Söhne und Töchter an.",
+        "hints": [
+          "Schreibe die Genotypen als XᴬXᵃ und XᴬY.",
+          "Wer gibt das Y, wer ein X weiter?"
+        ],
+        "model": "Mutter XᴬXᵃ, Vater XᴬY. Söhne erhalten das Y vom Vater und ein X der Mutter: Mit 50 % Wahrscheinlichkeit Xᵃ, also rot-grün-sehschwach. Töchter erhalten Xᴬ vom Vater und ein X der Mutter: Sie sind alle normalsichtig, aber mit 50 % Konduktorinnen. Bezogen auf alle Kinder ist jedes vierte ein betroffener Sohn.",
+        "criteria": [
+          "Ich gebe die Genotypen der Eltern korrekt an.",
+          "Ich unterscheide Söhne und Töchter.",
+          "Ich gebe die Wahrscheinlichkeiten richtig an."
+        ]
+      },
+      "2": {
+        "prompt": "In einem Stammbaum haben ein betroffener Mann und eine betroffene Frau zwei Kinder: eine gesunde Tochter und einen betroffenen Sohn. Der Vater des Mannes ist ebenfalls betroffen, seine Mutter gesund. Bestimme den Erbgang und schließe die anderen begründet aus.",
+        "hints": [
+          "Können zwei Eltern, die beide homozygot rezessiv sind, ein gesundes Kind haben?",
+          "Kann ein X-chromosomales Allel vom Vater auf den Sohn gelangen?"
+        ],
+        "model": "Zwei Betroffene haben eine gesunde Tochter. Bei einem rezessiven Erbgang wären beide Eltern homozygot (aa bzw. XᵃXᵃ und XᵃY) und könnten nur betroffene Kinder haben; autosomal-rezessiv und X-chromosomal-rezessiv sind deshalb ausgeschlossen. Zusätzlich hat der Mann das Merkmal von seinem Vater; ein Vater gibt an Söhne aber nur das Y weiter, was ebenfalls gegen einen X-chromosomalen Erbgang spricht. Es bleibt autosomal-dominant: Beide Eltern sind heterozygot (Aa), die gesunde Tochter ist aa, der betroffene Sohn AA oder Aa.",
+        "criteria": [
+          "Ich schließe beide rezessiven Erbgänge mit der gesunden Tochter aus.",
+          "Ich nutze die Weitergabe vom Vater auf den Sohn gegen X-Chromosomalität.",
+          "Ich gebe die Genotypen von Eltern und Kindern an."
+        ]
+      }
+    },
+    "lab": "stammbaum"
+  },
+  {
+    "id": "b12-familienberatung",
+    "lb": 2,
+    "section": "2.6",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "title": "Methoden der genetischen Familienberatung",
+    "period": "B12 LB 2.6 · Genetik menschlicher Erkrankungen und DNA-Analytik",
+    "intro": "Ein Paar möchte wissen, ob ein Kind eine Erbkrankheit bekommen könnte. Welche Verfahren gibt es, was können sie und welche Entscheidungen folgen daraus?",
+    "paragraphs": [
+      "Die genetische Beratung beginnt mit der Familienstammbaumanalyse: Aus dem Auftreten einer Krankheit in der Familie werden Erbgang und Risiken geschätzt. Ein Heterozygotentest prüft, ob eine gesunde Person ein rezessives Krankheitsallel trägt, etwa für Mukoviszidose; dazu wird die DNA aus einer Blutprobe untersucht.",
+      "Pränataldiagnostik untersucht das ungeborene Kind. Nicht-invasive Verfahren sind Ultraschall und Bluttests der Schwangeren, die freie DNA des Kindes im mütterlichen Blut auf Trisomien prüfen; sie liefern Wahrscheinlichkeiten, keine sichere Diagnose. Invasive Verfahren wie die Fruchtwasseruntersuchung oder die Chorionzottenbiopsie gewinnen kindliche Zellen und liefern sichere Befunde, haben aber ein geringes Fehlgeburtsrisiko.",
+      "Das Gendiagnostikgesetz verlangt Aufklärung, Beratung und Einwilligung; jeder Mensch hat auch ein Recht auf Nichtwissen. Ein auffälliger Befund kann Eltern vor schwere Entscheidungen stellen. Bei der Bewertung wägen sie Werte wie Gesundheit, Lebensschutz, Selbstbestimmung und die Sicht von Menschen mit Behinderung ab; die Beratung ist ergebnisoffen."
+    ],
+    "example": "Ein Paar hat einen Bruder mit Mukoviszidose auf der Seite des Mannes. Sein Risiko, Überträger zu sein, liegt bei 2/3. Ein Heterozygotentest zeigt: Er ist Überträger, die Frau nicht. Damit kann kein Kind homozygot erkranken (abgesehen von seltenen Neumutationen oder vom Test nicht erfassten Allelen); jedes Kind ist mit 50 % Überträger.",
+    "takeaway": "Stammbaumanalyse schätzt Risiken, der Heterozygotentest erkennt Überträger, Pränataldiagnostik untersucht das Ungeborene nicht-invasiv (Wahrscheinlichkeit) oder invasiv (sicherer Befund, geringes Risiko). Beratung, Einwilligung und das Recht auf Nichtwissen sind gesetzlich geschützt.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea",
+      "familienplanung",
+      "gendg"
+    ],
+    "figures": [
+      "b12-familienberatung"
+    ],
+    "quiz": {
+      "question": "Was unterscheidet einen auffälligen nicht-invasiven Bluttest auf Trisomie 21 von einer Fruchtwasseruntersuchung?",
+      "answer": "Der Bluttest liefert eine Wahrscheinlichkeit; ein sicherer Befund erfordert eine invasive Untersuchung.",
+      "wrong": [
+        "Der Bluttest ist sicherer, weil er die DNA der Mutter untersucht.",
+        "Beide liefern gleich sichere Befunde, der Bluttest nur früher."
+      ],
+      "explanation": "Nicht-invasive Tests sind Suchtests mit falsch-positiven Ergebnissen; Fruchtwasseruntersuchung oder Chorionzottenbiopsie bestätigen oder widerlegen den Befund."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Verfahren einordnen",
+      "instruction": "Ordne jedes Verfahren der passenden Methode der Familienberatung zu.",
+      "categories": [
+        "Stammbaumanalyse",
+        "Heterozygotentest",
+        "nicht-invasive Pränataldiagnostik",
+        "invasive Pränataldiagnostik"
+      ],
+      "entries": [
+        {
+          "text": "Erbgang aus dem Auftreten einer Krankheit über drei Generationen erschließen",
+          "target": 0,
+          "feedback": "Familienangaben werden systematisch ausgewertet."
+        },
+        {
+          "text": "Gesunde Person auf ein Mukoviszidose-Allel untersuchen",
+          "target": 1,
+          "feedback": "Der Test erkennt Überträger."
+        },
+        {
+          "text": "Freie kindliche DNA im Blut der Schwangeren auf Trisomien prüfen",
+          "target": 2,
+          "feedback": "Ein Bluttest der Mutter birgt kein Risiko für das Kind."
+        },
+        {
+          "text": "Kindliche Zellen aus dem Fruchtwasser im Karyogramm untersuchen",
+          "target": 3,
+          "feedback": "Die Amniozentese liefert sichere Befunde."
+        },
+        {
+          "text": "Ultraschall auf Organfehlbildungen",
+          "target": 2,
+          "feedback": "Bildgebung ohne Eingriff."
+        }
+      ],
+      "conclusion": "Die Verfahren unterscheiden sich in Zeitpunkt, Aussagekraft und Risiko; daraus ergibt sich, welche Fragen sie beantworten können."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Berechne das Risiko für ein Kind mit Mukoviszidose, wenn eine Frau, deren Schwester erkrankt ist, einen Mann ohne Familiengeschichte heiratet; in der Bevölkerung ist etwa jeder 25. Mensch Überträger.",
+        "hints": [
+          "Wie wahrscheinlich ist die gesunde Schwester einer Betroffenen Überträgerin?",
+          "Multipliziere die Wahrscheinlichkeiten beider Eltern und für ein Kind aa."
+        ],
+        "model": "Die Eltern der Frau sind beide Aa. Als gesunde Schwester ist die Frau mit 2/3 Überträgerin. Der Mann ist mit 1/25 Überträger. Sind beide Aa, wird ein Kind mit 1/4 krank. Risiko: 2/3 · 1/25 · 1/4 = 2/300 = 1/150, also etwa 0,7 %. Ein Heterozygotentest bei beiden würde das Risiko genauer bestimmen.",
+        "criteria": [
+          "Ich verwende 2/3 für die gesunde Schwester.",
+          "Ich multipliziere alle drei Wahrscheinlichkeiten korrekt.",
+          "Ich nenne einen Test, der das Risiko präzisiert."
+        ]
+      },
+      "2": {
+        "prompt": "Eine Schwangere überlegt, einen nicht-invasiven Bluttest auf Trisomie 21 durchführen zu lassen. Stelle Argumente aus mindestens drei Perspektiven dar und begründe, warum das Gesetz Beratung und ein Recht auf Nichtwissen vorsieht.",
+        "hints": [
+          "Was bringt das Wissen, was kann es belasten?",
+          "Wie sehen Menschen mit Down-Syndrom und ihre Verbände solche Tests?"
+        ],
+        "model": "Persönlich: Der Test ist risikolos und kann Klarheit geben oder auf eine Geburt mit besonderer Versorgung vorbereiten; ein auffälliges Ergebnis kann aber stark belasten und zu einer weiteren, invasiven Untersuchung führen. Gesellschaftlich: Verbände von Menschen mit Behinderung befürchten, dass Routine-Tests Druck auf Eltern erzeugen und Behinderung abwerten. Medizinisch: Der Test liefert nur Wahrscheinlichkeiten und erfasst nur bestimmte Chromosomenabweichungen. Beratung und das Recht auf Nichtwissen sollen sicherstellen, dass die Entscheidung informiert und selbstbestimmt fällt und niemand zum Wissen gedrängt wird.",
+        "criteria": [
+          "Ich stelle mindestens drei Perspektiven dar.",
+          "Ich nenne die begrenzte Aussagekraft des Tests.",
+          "Ich begründe Beratungspflicht und Recht auf Nichtwissen."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b12-dna-analytik",
+    "lb": 2,
+    "section": "2.6",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "title": "DNA-Analytik: Gelelektrophorese, Fingerabdruck, Sequenzierung",
+    "period": "B12 LB 2.6 · Genetik menschlicher Erkrankungen und DNA-Analytik",
+    "intro": "Eine winzige Speichelprobe kann einen Täter überführen oder eine Vaterschaft klären. Wie liest man aus DNA eine Identität ab, und wo liegen die Grenzen?",
+    "paragraphs": [
+      "Bei der Gelelektrophorese werden DNA-Fragmente in einem Gel in einem elektrischen Feld getrennt. Weil DNA durch ihre Phosphatgruppen negativ geladen ist, wandert sie zum Pluspol (Anode); kleine Fragmente kommen im Gel schneller voran als große. Ein Größenstandard mit bekannten Fragmentlängen erlaubt es, die Länge der Banden abzulesen.",
+      "Für den genetischen Fingerabdruck werden kurze, sich wiederholende Abschnitte (Short Tandem Repeats, STR) an mehreren Genorten per PCR vervielfältigt. Die Zahl der Wiederholungen unterscheidet sich stark zwischen Menschen. Die Kombination der Längen an vielen Orten ist für jeden Menschen außer eineiigen Zwillingen nahezu einzigartig; ein Kind teilt an jedem Ort eine Bande mit der Mutter und eine mit dem Vater.",
+      "Die DNA-Sequenzierung bestimmt die Basenfolge direkt, etwa um eine krankheitsauslösende Mutation zu finden. Ethisch stellen sich Fragen: Wer darf DNA-Daten speichern, sind Massengentests in einer Region verhältnismäßig, und dürfen Versicherungen oder Arbeitgeber Gentests verlangen? In Deutschland regelt das Gendiagnostikgesetz, dass Versicherer grundsätzlich keine Gentests verlangen dürfen."
+    ],
+    "example": "Am Tatort wird eine Spur gefunden. An drei STR-Orten hat sie Fragmentlängen von 150/170, 210/230 und 300/320 Basenpaaren. Verdächtiger A: 150/170, 210/240, 300/320; Verdächtiger B: 150/170, 210/230, 300/320. Nur B stimmt an allen Orten überein; A ist ausgeschlossen. In der Praxis werden mindestens 16 Orte untersucht.",
+    "takeaway": "Gelelektrophorese trennt negativ geladene DNA-Fragmente nach Größe (kleine wandern weiter zur Anode); STR-Längen an vielen Orten bilden den genetischen Fingerabdruck, Sequenzierung liest die Basenfolge. Ihr Einsatz verlangt ethische und rechtliche Grenzen.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea",
+      "nhgri-sequenzierung",
+      "gendg"
+    ],
+    "figures": [
+      "b12-dna-analytik"
+    ],
+    "quiz": {
+      "question": "Warum wandern kleine DNA-Fragmente im Gel weiter als große?",
+      "answer": "Sie kommen durch die Poren des Gels leichter voran, während alle Fragmente zur Anode gezogen werden.",
+      "wrong": [
+        "Sie sind stärker negativ geladen als große Fragmente.",
+        "Sie werden vom Minuspol angezogen, große Fragmente vom Pluspol."
+      ],
+      "explanation": "Pro Länge tragen alle DNA-Fragmente etwa gleich viel Ladung; das Gel wirkt wie ein Sieb, das große Fragmente stärker bremst."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vaterschaft prüfen",
+      "instruction": "Kind an einem STR-Ort: 12 und 15 Wiederholungen; Mutter: 12 und 18. Welche Männer kommen als Vater in Frage?",
+      "categories": [
+        "möglich",
+        "ausgeschlossen"
+      ],
+      "entries": [
+        {
+          "text": "Mann 1: 15 und 20 Wiederholungen",
+          "target": 0,
+          "feedback": "Er kann das Allel 15 weitergegeben haben."
+        },
+        {
+          "text": "Mann 2: 13 und 14 Wiederholungen",
+          "target": 1,
+          "feedback": "Er besitzt kein Allel 15."
+        },
+        {
+          "text": "Mann 3: 15 und 15 Wiederholungen",
+          "target": 0,
+          "feedback": "Homozygot für 15: Er gibt sicher eine 15 weiter."
+        },
+        {
+          "text": "Mann 4: 12 und 18 Wiederholungen",
+          "target": 1,
+          "feedback": "Die 12 stammt von der Mutter; die 15 fehlt ihm."
+        }
+      ],
+      "conclusion": "Ein einzelner Ort kann nur ausschließen; erst Übereinstimmungen an vielen Orten machen eine Vaterschaft sehr wahrscheinlich."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Beschreibe, wie man aus einer Speichelprobe einen genetischen Fingerabdruck erstellt, von der DNA-Gewinnung bis zum Vergleich der Banden.",
+        "hints": [
+          "Welche Schritte sind nötig, wenn nur sehr wenig DNA vorliegt?",
+          "Wie werden die Fragmente sichtbar gemacht und verglichen?"
+        ],
+        "model": "Zuerst wird DNA aus den Zellen der Speichelprobe isoliert. Mit PCR werden mehrere STR-Orte gezielt vervielfältigt; dabei markierte Primer machen die Produkte später sichtbar. Die PCR-Produkte werden durch Elektrophorese nach Länge getrennt, zusammen mit einem Größenstandard. Die Längen an allen Orten werden abgelesen und mit Vergleichsproben verglichen: Stimmen alle überein, stammt die Probe sehr wahrscheinlich von derselben Person; eine Abweichung an einem Ort schließt sie aus.",
+        "criteria": [
+          "Ich nenne Isolierung, PCR und Elektrophorese in richtiger Reihenfolge.",
+          "Ich erkläre die Rolle des Größenstandards.",
+          "Ich beschreibe die Logik von Ausschluss und Übereinstimmung."
+        ]
+      },
+      "2": {
+        "prompt": "Nach einem Verbrechen ruft die Polizei alle 2000 Männer eines Ortes zu einem freiwilligen Massengentest auf. Beurteile dieses Vorgehen.",
+        "hints": [
+          "Welche Vorteile hat der Test für die Aufklärung?",
+          "Wie freiwillig ist eine Teilnahme, wenn Verweigerer verdächtig wirken? Was geschieht mit den Daten?"
+        ],
+        "model": "Für den Massengentest spricht, dass er einen Täter schnell finden oder Unschuldige entlasten kann und dass nur nicht codierende STR-Längen verglichen werden. Dagegen spricht, dass die Freiwilligkeit unter sozialem Druck zweifelhaft ist, viele Unbeteiligte ihre DNA abgeben müssen und Missbrauch der Daten befürchtet wird, wenn sie nicht gelöscht werden. Ich halte den Test bei schweren Verbrechen für vertretbar, wenn er gerichtlich angeordnet, auf den Fall begrenzt und mit sofortiger Löschung der Proben Unbeteiligter verbunden ist.",
+        "criteria": [
+          "Ich nenne Argumente für und gegen den Massengentest.",
+          "Ich gehe auf Freiwilligkeit und Datenschutz ein.",
+          "Ich treffe eine begründete Entscheidung mit Bedingungen."
+        ]
+      }
+    },
+    "lab": "gel"
+  },
+  {
+    "id": "b12-pid-personalisierte-medizin",
+    "lb": 2,
+    "section": "2.6",
+    "tracks": [
+      "eA"
+    ],
+    "title": "Präimplantationsdiagnostik und personalisierte Medizin",
+    "period": "B12 LB 2.6 · Genetik menschlicher Erkrankungen und DNA-Analytik",
+    "intro": "Gentests greifen immer früher und immer gezielter ein: vor der Einnistung eines Embryos und bei der Wahl eines Krebsmedikaments.",
+    "paragraphs": [
+      "Bei der Präimplantationsdiagnostik (PID) werden nach einer künstlichen Befruchtung einem wenige Tage alten Embryo einige Zellen entnommen und genetisch untersucht, bevor er in die Gebärmutter übertragen wird. So können Paare mit hohem Risiko für eine schwere Erbkrankheit einen Embryo ohne das Krankheitsallel auswählen.",
+      "In Deutschland ist die PID nach dem Embryonenschutzgesetz grundsätzlich verboten. Ausnahmsweise ist sie erlaubt, wenn wegen der genetischen Anlage der Eltern ein hohes Risiko einer schwerwiegenden Erbkrankheit besteht oder eine schwere Schädigung des Embryos zu einer Tot- oder Fehlgeburt führen würde; vorher muss eine Ethikkommission zustimmen. Kritiker befürchten eine Auswahl nach erwünschten Eigenschaften und eine Abwertung von Menschen mit Behinderung.",
+      "Personalisierte Medizin nutzt genetische Informationen, um Therapien gezielt auszuwählen. Bei manchen Tumoren bestimmt man, welches Onkogen aktiv ist, und wählt ein Medikament, das genau dieses Protein hemmt. Varianten in Genen für Leberenzyme entscheiden mit, wie schnell ein Mensch ein Medikament abbaut; daraus lässt sich die passende Dosis ableiten."
+    ],
+    "example": "Bei einer Brustkrebspatientin zeigt die Tumoranalyse eine Überzahl an HER2-Rezeptoren, ausgelöst durch viele Kopien des Gens. Ein Antikörper, der HER2 blockiert, wirkt bei ihr; bei Patientinnen ohne diese Veränderung bringt er keinen Nutzen. Der Test vermeidet unwirksame Behandlung und Nebenwirkungen.",
+    "takeaway": "Die PID untersucht Embryonen vor der Übertragung und ist in Deutschland nur ausnahmsweise nach Zustimmung einer Ethikkommission erlaubt; personalisierte Medizin wählt Wirkstoff und Dosis nach genetischen Merkmalen von Tumor oder Patient.",
+    "sourceIds": [
+      "lehrplan-ea",
+      "eschg",
+      "krebsinfo",
+      "drze"
+    ],
+    "figures": [
+      "b12-pid-personalisierte-medizin"
+    ],
+    "quiz": {
+      "question": "Worin unterscheidet sich die Präimplantationsdiagnostik von der Pränataldiagnostik?",
+      "answer": "Die PID untersucht Embryonen nach künstlicher Befruchtung vor der Übertragung in die Gebärmutter.",
+      "wrong": [
+        "Die PID untersucht das Kind während der Schwangerschaft im Fruchtwasser.",
+        "Die PID untersucht nur die Eltern, nicht den Embryo."
+      ],
+      "explanation": "PID setzt eine künstliche Befruchtung voraus und findet vor der Schwangerschaft statt; Pränataldiagnostik untersucht das Kind in einer bestehenden Schwangerschaft."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "PID oder personalisierte Medizin?",
+      "instruction": "Ordne jede Situation zu.",
+      "categories": [
+        "Präimplantationsdiagnostik",
+        "personalisierte Medizin"
+      ],
+      "entries": [
+        {
+          "text": "Ein Paar mit Huntington-Krankheit in der Familie lässt Embryonen vor der Übertragung testen.",
+          "target": 0,
+          "feedback": "Untersuchung des Embryos vor der Einnistung."
+        },
+        {
+          "text": "Die Dosis eines Medikaments richtet sich nach Varianten eines Leberenzym-Gens.",
+          "target": 1,
+          "feedback": "Die Behandlung wird an den Genotyp angepasst."
+        },
+        {
+          "text": "Ein Tumor wird auf eine bestimmte Mutation untersucht, bevor ein Hemmstoff gewählt wird.",
+          "target": 1,
+          "feedback": "Die Therapie folgt den Merkmalen des Tumors."
+        },
+        {
+          "text": "Eine Ethikkommission muss vor der Untersuchung zustimmen.",
+          "target": 0,
+          "feedback": "So verlangt es das Embryonenschutzgesetz für die PID."
+        }
+      ],
+      "conclusion": "Beide nutzen DNA-Analytik, berühren aber verschiedene Werte: die PID den Schutz früher Embryonen, die personalisierte Medizin Datenschutz und Zugang zu teuren Therapien."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre, warum ein Medikament gegen ein bestimmtes Onkogenprodukt nur bei einem Teil der Patienten mit derselben Krebsart wirkt.",
+        "hints": [
+          "Haben alle Tumoren eines Organs dieselben Mutationen?",
+          "Was geschieht, wenn das Zielprotein im Tumor gar nicht überaktiv ist?"
+        ],
+        "model": "Tumoren desselben Organs entstehen durch verschiedene Kombinationen von Mutationen. Das Medikament hemmt gezielt ein bestimmtes überaktives Protein. Nur wenn dieses Onkogen im Tumor der Patientin aktiviert ist und das Wachstum antreibt, unterbricht der Hemmstoff das Teilungssignal. Fehlt die Veränderung, wird der Tumor von anderen Signalen angetrieben, und das Medikament wirkt nicht; deshalb wird vorher getestet.",
+        "criteria": [
+          "Ich nenne die genetische Verschiedenheit der Tumoren.",
+          "Ich erkläre den Wirkmechanismus des gezielten Hemmstoffs.",
+          "Ich begründe die Notwendigkeit eines Tests."
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile die deutsche Regelung zur PID aus der Sicht eines betroffenen Paares, aus der Sicht des Embryonenschutzes und aus der Sicht von Menschen mit Behinderung. Formuliere eine eigene, begründete Position.",
+        "hints": [
+          "Welche Belastung trägt ein Paar mit hohem Risiko?",
+          "Was geschieht mit Embryonen, die nicht übertragen werden?"
+        ],
+        "model": "Ein Paar mit hohem Risiko für eine schwere Erbkrankheit kann durch PID eine Schwangerschaft beginnen, ohne später über einen Abbruch entscheiden zu müssen; für es ist die Ausnahme eine Entlastung. Aus Sicht des Embryonenschutzes werden Embryonen ausgewählt und nicht übertragene verworfen, was den Schutz frühen Lebens berührt. Menschen mit Behinderung können die Auswahl als Signal verstehen, ihr Leben sei weniger erwünscht. Ich halte die enge Ausnahmeregelung mit Ethikkommission für einen tragfähigen Kompromiss, weil sie schweres Leid verhindern kann, ohne eine Auswahl nach Wunschmerkmalen zu erlauben.",
+        "criteria": [
+          "Ich stelle alle drei Perspektiven sachlich dar.",
+          "Ich nenne die Werte hinter den Perspektiven.",
+          "Ich formuliere eine begründete eigene Position."
+        ]
+      }
+    }
+  }
+]

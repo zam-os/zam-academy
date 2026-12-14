@@ -1,0 +1,468 @@
+[
+  {
+    "id": "pg13-ungleichheit",
+    "lb": 3,
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "lehrplan": "PuG13 LB 2 (gA) · LB 3 (eA)",
+    "title": "Wann werden Unterschiede zu Ungleichheit?",
+    "period": "Ungleichheit · Statusinkonsistenz",
+    "intro": "Eine Ärztin verdient weniger als ein Unternehmer. Wer steht gesellschaftlich höher?",
+    "paragraphs": [
+      "Soziale Differenzierung beschreibt Unterschiede in Rollen und Lebensweisen. Soziale Ungleichheit liegt vor, wenn gesellschaftliche Bedingungen den Zugang zu begehrten Ressourcen und Lebenschancen systematisch ungleich verteilen. Bildung, Einkommen, Vermögen, Macht und Berufsprestige können auseinanderfallen.",
+      "Eine Doktorandin genießt hohes Ansehen, hat aber einen befristeten Vertrag und geringe Rücklagen. Diese Statusinkonsistenz zeigt die Grenze einer einzigen Rangliste. Untersuche, wie Herkunft, Geschlecht oder die Lage eines Geburtsjahrgangs Chancen beeinflussen können, ohne damit einzelne Lebensläufe festzulegen.",
+      "Eine zusätzliche Frage ist die Dauer. Ein knappes Einkommen während der Ausbildung wirkt anders als eine über viele Jahre verfestigte Einkommensarmut."
+    ],
+    "takeaway": "Eine Rangordnung hängt vom gewählten Merkmal ab. Überlege, welche Lebenschancen durch das Merkmal sichtbar werden und welche verborgen bleiben.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea",
+      "ungleich"
+    ],
+    "grundwissen": [
+      "Statusinkonsistenz",
+      "Einkommen",
+      "Vermögen",
+      "Prestige"
+    ],
+    "figures": [
+      "pg13-ungleichheit"
+    ],
+    "diagram": [
+      {
+        "head": "Einkommen",
+        "body": "Zufluss pro Zeitraum",
+        "detail": "Welche Einnahmen kommen jeden Monat neu hinzu?"
+      },
+      {
+        "head": "Vermögen",
+        "body": "Bestand am Stichtag",
+        "detail": "Was bliebe heute nach einem Verkauf und Abzug der Schulden übrig?"
+      },
+      {
+        "head": "Prestige",
+        "body": "Soziale Anerkennung",
+        "detail": "Wie bewerten andere eine gesellschaftliche Position?"
+      }
+    ],
+    "quiz": {
+      "question": "Wann spricht man von Statusinkonsistenz?",
+      "answer": "Bei uneinheitlichen Statusrängen.",
+      "wrong": [
+        "Bei jedem Wechsel des Wohnorts.",
+        "Wenn alle Rangmerkmale übereinstimmen."
+      ],
+      "explanation": "Bildung und Einkommen können derselben Person verschiedene Rangplätze zuweisen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Statusinkonsistenz im Fall",
+      "instruction": "Wähle zu jedem Beispiel den treffendsten Begriff.",
+      "categories": [
+        "Einkommen",
+        "Vermögen",
+        "Prestige"
+      ],
+      "entries": [
+        {
+          "text": "Eine Beschäftigte erhält monatlich Gehalt.",
+          "target": 0,
+          "feedback": "Es geht um laufende Einnahmen."
+        },
+        {
+          "text": "Eine Wohnung ist nach Abzug der Schulden viel wert.",
+          "target": 1,
+          "feedback": "Der Nettobestand bietet Sicherheit."
+        },
+        {
+          "text": "Eine Befragung erfasst das Ansehen von Pflegeberufen.",
+          "target": 2,
+          "feedback": "Anerkennung ist eine eigene Statusdimension."
+        }
+      ],
+      "conclusion": "Eine Rangordnung hängt vom gewählten Merkmal ab. Überlege, welche Lebenschancen durch das Merkmal sichtbar werden und welche verborgen bleiben."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Warum reicht Einkommen allein zur Beurteilung von Lebenschancen nicht aus?",
+        "hints": [
+          "Was besitzt ein Haushalt bereits?",
+          "Wie lässt sich eine Durststrecke überbrücken?"
+        ],
+        "model": "Zwei Personen mit gleichem Lohn können sehr unterschiedliche Rücklagen und Bildungszugänge haben. Dadurch können sie Krisen oder unbezahlte Lernzeiten unterschiedlich gut überbrücken.",
+        "criteria": [
+          "Gleiches Einkommen als Ausgangspunkt gewählt",
+          "Weiteres Merkmal genannt",
+          "Auswirkung auf Lebenschancen erläutert"
+        ]
+      },
+      "2": {
+        "prompt": "Bewerte die These, sichtbare Aufstiege sicherten bereits den gesellschaftlichen Zusammenhalt.",
+        "hints": [
+          "Welche Rolle spielt „Statusinkonsistenz“ in diesem Fall?",
+          "Welcher Einwand oder welche Grenze könnte dein Ergebnis verändern?"
+        ],
+        "model": "Aufstiege können Vertrauen in faire Chancen stärken. Bleiben sie auf wenige Herkunftsgruppen beschränkt, kann der Eindruck von Ungerechtigkeit wachsen. Ich würde Übergangschancen nach Herkunft vergleichen.",
+        "criteria": [
+          "Auf die konkrete Aufgabenstellung eingegangen",
+          "Wissen zu „Statusinkonsistenz“ auf den Fall übertragen",
+          "Ergebnis mit einem Beleg, einer Grenze oder einem Einwand begründet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg13-chancen",
+    "lb": 3,
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "lehrplan": "PuG13 LB 2 (gA) · LB 3 (eA)",
+    "title": "Wie entstehen Bildungsbarrieren?",
+    "period": "Ungleichheit · Bildungschancen",
+    "intro": "Zwei Jugendliche erhalten denselben Studienplatz. Nur eine Person nimmt ihn an.",
+    "paragraphs": [
+      "Ungleichheit entsteht oft in einer Kette. Eltern können Informationen über Bewerbungen vermitteln, Ersparnisse überbrücken die erste Miete und ein ruhiger Arbeitsplatz erleichtert die Vorbereitung. Der Zugang zu solchen Ressourcen ist ungleich verteilt. Individuelle Entscheidungen bleiben dennoch bedeutsam.",
+      "Ein Schüler vom Land lehnt wegen hoher Fahrtkosten ein Praktikum ab. Eine Fahrgemeinschaft könnte helfen, setzt aber passende Zeiten voraus. Ein öffentlicher Fahrtkostenzuschuss verändert die Bedingungen für viele. Ob er wirkt, hängt auch von Bekanntheit und Antragshürden ab.",
+      "Vergleiche bei der Auswertung die Zahl der Bewerbungen und der Zusagen getrennt. Sonst bleibt verborgen, an welcher Stelle Jugendliche aus dem Verfahren ausscheiden."
+    ],
+    "takeaway": "Benachteiligung kann sich über mehrere Stationen verstärken. Eine wirksame Maßnahme setzt dort an, wo eine konkret benennbare Hürde entsteht.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea",
+      "ungleich"
+    ],
+    "grundwissen": [
+      "Bildungschancen",
+      "Ausgangslage",
+      "Eigeninitiative",
+      "Strukturpolitik"
+    ],
+    "figures": [
+      "pg13-chancen"
+    ],
+    "diagram": [
+      {
+        "head": "Ausgangslage",
+        "body": "Ressourcen prüfen",
+        "detail": "Welche Mittel sind schon vor einer Entscheidung vorhanden?"
+      },
+      {
+        "head": "Eigeninitiative",
+        "body": "Selbst handeln",
+        "detail": "Was kann die betroffene Person mit vorhandenen Mitteln selbst verändern?"
+      },
+      {
+        "head": "Strukturpolitik",
+        "body": "Zugang ändern",
+        "detail": "Wie ließe sich der Zugang für viele Menschen verbessern?"
+      }
+    ],
+    "quiz": {
+      "question": "Wie können Bildungsbarrieren kumulieren?",
+      "answer": "Mehrere Nachteile können sich gegenseitig verstärken.",
+      "wrong": [
+        "Jede Barriere wirkt unabhängig von anderen.",
+        "Ein gleicher Abschluss beseitigt alle Startunterschiede."
+      ],
+      "explanation": "Hohe Kosten können den Zugang zu Erfahrungen und später zu Kontakten erschweren."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Bildungschancen im Fall",
+      "instruction": "Wähle zu jedem Beispiel den treffendsten Begriff.",
+      "categories": [
+        "Ausgangslage",
+        "Eigeninitiative",
+        "Strukturpolitik"
+      ],
+      "entries": [
+        {
+          "text": "Der Schüler organisiert eine Mitfahrgruppe.",
+          "target": 1,
+          "feedback": "Er nutzt vorhandene Handlungsspielräume."
+        },
+        {
+          "text": "Der Landkreis führt ein Azubiticket ein.",
+          "target": 2,
+          "feedback": "Eine öffentliche Regel verändert Kosten."
+        },
+        {
+          "text": "Die Familie hat kein Auto.",
+          "target": 0,
+          "feedback": "Das begrenzt erreichbare Orte."
+        }
+      ],
+      "conclusion": "Benachteiligung kann sich über mehrere Stationen verstärken. Eine wirksame Maßnahme setzt dort an, wo eine konkret benennbare Hürde entsteht."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wie kann fehlendes Geld über Kontakte die Berufschancen beeinflussen?",
+        "hints": [
+          "Wer kann ein unbezahltes Praktikum annehmen?",
+          "Welche Begegnungen ermöglicht der Betrieb?"
+        ],
+        "model": "Wer ein unbezahltes Praktikum nicht finanzieren kann, verpasst neben Erfahrung möglicherweise auch Kontakte zu späteren Arbeitgebern.",
+        "criteria": [
+          "Finanzielle Hürde gezeigt",
+          "Kontaktverlust erklärt",
+          "Folge für Bewerbungen abgeleitet"
+        ]
+      },
+      "2": {
+        "prompt": "Formuliere einen Radiokommentar zu Mentoring oder Fahrtkostenzuschüssen für ein ländliches Praktikum.",
+        "hints": [
+          "Welche Rolle spielt „Bildungschancen“ in diesem Fall?",
+          "Welcher Einwand oder welche Grenze könnte dein Ergebnis verändern?"
+        ],
+        "model": "Mentoring öffnet Türen, doch eine Zusage nützt wenig ohne bezahlbaren Weg. Ich würde zuerst Mobilität finanzieren und dann prüfen, ob Jugendliche ohne Kontakte noch seltener teilnehmen.",
+        "criteria": [
+          "Auf die konkrete Aufgabenstellung eingegangen",
+          "Wissen zu „Bildungschancen“ auf den Fall übertragen",
+          "Ergebnis mit einem Beleg, einer Grenze oder einem Einwand begründet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg13-milieus",
+    "lb": 3,
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "lehrplan": "PuG13 LB 2 (gA) · LB 3 (eA)",
+    "title": "Schicht oder Milieu?",
+    "period": "Ungleichheit · Milieu",
+    "intro": "Zwei Haushalte haben ähnliche Einkommen. Warum setzen sie unterschiedliche Prioritäten?",
+    "paragraphs": [
+      "Ein Schichtmodell ordnet Menschen nach vertikalen Merkmalen wie Bildung, Beruf und Einkommen. Ein Milieu-Modell verbindet die soziale Lage mit Wertorientierungen und Lebensstilen. Die Sinus-Milieus stellen diese Gesichtspunkte als zwei Achsen dar. Die Grenzen zwischen Gruppen sind fließend.",
+      "Zwei Fachkräfte mit ähnlichen Abschlüssen und Gehältern können in derselben Schicht liegen. Eine setzt auf Bewahren, die andere auf Experimentieren. Ein Milieumodell kann diese Differenz abbilden. Weder ein Kauf noch der Wohnort reichen aus, um jemanden sicher zuzuordnen.",
+      "Wähle für eine eigene Verortung eine erfundene Person. Prüfe, ob sich die Zuordnung ändert, wenn du nur die Wertorientierung und keine Ressource veränderst."
+    ],
+    "takeaway": "Modelle vereinfachen gezielt. Wähle die Dimensionen passend zu deiner Frage und lass bei einzelnen Biografien Raum für Abweichungen.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea",
+      "milieu"
+    ],
+    "grundwissen": [
+      "Milieu",
+      "Soziale Lage",
+      "Grundorientierung",
+      "Fehlschluss"
+    ],
+    "figures": [
+      "pg13-milieus"
+    ],
+    "diagram": [
+      {
+        "head": "Soziale Lage",
+        "body": "Ressourcen und Rang",
+        "detail": "Welche Ressourcen sind messbar und vergleichbar?"
+      },
+      {
+        "head": "Grundorientierung",
+        "body": "Werte und Ziele",
+        "detail": "Was zählt für die Person im Leben besonders?"
+      },
+      {
+        "head": "Fehlschluss",
+        "body": "Gruppe verabsolutieren",
+        "detail": "Was kannst du trotz bekannter Gruppenzugehörigkeit nicht sicher wissen?"
+      }
+    ],
+    "quiz": {
+      "question": "Was ergänzt das Milieumodell gegenüber einer reinen Schichtung?",
+      "answer": "Wertorientierungen und Lebensstile.",
+      "wrong": [
+        "Nur eine feinere Einkommensskala.",
+        "Eine feste Rangfolge politischer Meinungen."
+      ],
+      "explanation": "Menschen in ähnlicher sozialer Lage können ganz unterschiedliche Vorstellungen vom guten Leben haben."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Milieu im Fall",
+      "instruction": "Wähle zu jedem Beispiel den treffendsten Begriff.",
+      "categories": [
+        "Soziale Lage",
+        "Grundorientierung",
+        "Fehlschluss"
+      ],
+      "entries": [
+        {
+          "text": "Eine Befragte betont den Wert von Tradition.",
+          "target": 1,
+          "feedback": "Die Aussage betrifft die Lebensauffassung."
+        },
+        {
+          "text": "Ein Forscher erfasst Abschluss und Verdienst.",
+          "target": 0,
+          "feedback": "Das sind vertikale Merkmale."
+        },
+        {
+          "text": "Alle im Viertel denken politisch gleich.",
+          "target": 2,
+          "feedback": "Ein Umfeld legt individuelle Ansichten nicht fest."
+        }
+      ],
+      "conclusion": "Modelle vereinfachen gezielt. Wähle die Dimensionen passend zu deiner Frage und lass bei einzelnen Biografien Raum für Abweichungen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Warum eignet sich ein Milieu nicht zur sicheren Vorhersage einer Wahlentscheidung?",
+        "hints": [
+          "Welche Merkmale fasst ein Modell zusammen?",
+          "Wie unterscheiden sich Personen derselben Gruppe?"
+        ],
+        "model": "Milieus bündeln typische Merkmale. Innerhalb einer Gruppe gibt es Unterschiede und einzelne Entscheidungen hängen auch von konkreten Themen ab.",
+        "criteria": [
+          "Typisierung erklärt",
+          "Unterschiede innerhalb der Gruppe betont",
+          "Grenze für Wahlprognosen benannt"
+        ]
+      },
+      "2": {
+        "prompt": "Verorte ein fiktives Beispiel aus deinem Umfeld auf beiden Achsen. Welches Modell hilft bei der Planung eines Jugendtreffs?",
+        "hints": [
+          "Welche Rolle spielt „Milieu“ in diesem Fall?",
+          "Welcher Einwand oder welche Grenze könnte dein Ergebnis verändern?"
+        ],
+        "model": "Eine Auszubildende mit wenig Einkommen und experimenteller Orientierung braucht günstige Angebote und kreativen Freiraum. Für die Kostenplanung reicht die soziale Lage eher aus, für das Programm würde ich zusätzlich Interessen erfragen.",
+        "criteria": [
+          "Auf die konkrete Aufgabenstellung eingegangen",
+          "Wissen zu „Milieu“ auf den Fall übertragen",
+          "Ergebnis mit einem Beleg, einer Grenze oder einem Einwand begründet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg13-mobilitaet",
+    "lb": 3,
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "lehrplan": "PuG13 LB 2 (gA) · LB 3 (eA)",
+    "title": "Aufstieg in zwei Generationen",
+    "period": "Ungleichheit · Mobilität",
+    "intro": "Die Tochter eines Verkäufers wird Ärztin und wechselt später die Klinik. Was bewegt sich?",
+    "paragraphs": [
+      "Soziale Mobilität meint den Wechsel sozialer Positionen. Horizontal heißt Wechsel bei gleichem Rang, vertikal bezeichnet Auf- oder Abstieg. Intragenerationenmobilität vergleicht Stationen eines Lebens, Intergenerationenmobilität verschiedene Generationen. Lege vor dem Vergleich die Statusdimension fest.",
+      "Nach dem Merkmal formaler Bildungsabschluss ist ein Hochschulabschluss gegenüber einer elterlichen Berufsausbildung ein intergenerationaler Aufstieg. Ein Klinikwechsel bei gleicher Stellung ist horizontal und intragenerational. Mehr Hochschulplätze können die Zahl der Aufstiege erhöhen, obwohl Herkunft weiter Chancen prägt.",
+      "Ein Gegenbeispiel macht die Unterscheidung klar. Bleibt ein Kind im selben Beruf wie seine Eltern, wechselt aber die Stadt, liegt allein deshalb noch kein sozialer Aufstieg vor."
+    ],
+    "takeaway": "Bestimme die Statusdimension, die Richtung und die verglichenen Generationen getrennt. Unterscheide dann Einzelfälle von Chancen ganzer Gruppen.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea",
+      "mobil"
+    ],
+    "grundwissen": [
+      "Mobilität",
+      "Horizontal",
+      "Vertikal aufwärts",
+      "Vertikal abwärts"
+    ],
+    "figures": [
+      "pg13-mobilitaet"
+    ],
+    "diagram": [
+      {
+        "head": "Horizontal",
+        "body": "Rang bleibt",
+        "detail": "Welche neue Stelle erfordert ähnlich viel Verantwortung?"
+      },
+      {
+        "head": "Vertikal aufwärts",
+        "body": "Rang steigt",
+        "detail": "Welche Position schafft mehr Entscheidungsspielraum?"
+      },
+      {
+        "head": "Vertikal abwärts",
+        "body": "Rang sinkt",
+        "detail": "Bei welchem Wechsel sinken Rang oder Einfluss?"
+      }
+    ],
+    "quiz": {
+      "question": "Was misst intergenerationale Mobilität?",
+      "answer": "Statusunterschiede zwischen Eltern- und Kindergeneration.",
+      "wrong": [
+        "Berufswechsel während eines Erwerbslebens.",
+        "Die Entfernung zwischen zwei Wohnorten."
+      ],
+      "explanation": "Die Vergleichspersonen gehören verschiedenen Generationen an, unabhängig von der Richtung des Wechsels."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Mobilität im Fall",
+      "instruction": "Wähle zu jedem Beispiel den treffendsten Begriff.",
+      "categories": [
+        "Horizontal",
+        "Vertikal aufwärts",
+        "Vertikal abwärts"
+      ],
+      "entries": [
+        {
+          "text": "Eine Sachbearbeiterin übernimmt die Abteilungsleitung.",
+          "target": 1,
+          "feedback": "Die Weisungsbefugnis wächst."
+        },
+        {
+          "text": "Ein Meister wechselt bei identischer Stellung den Betrieb.",
+          "target": 0,
+          "feedback": "Die Position ändert sich ohne Rangwechsel."
+        },
+        {
+          "text": "Ein Filialleiter verliert die Leitungsfunktion.",
+          "target": 2,
+          "feedback": "Sein betrieblicher Rang sinkt."
+        }
+      ],
+      "conclusion": "Bestimme die Statusdimension, die Richtung und die verglichenen Generationen getrennt. Unterscheide dann Einzelfälle von Chancen ganzer Gruppen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wie kann ein Wechsel zugleich vertikal und intragenerational sein?",
+        "hints": [
+          "Welche zwei Stationen gehören zum selben Lebenslauf?",
+          "Wie verändert sich die Verantwortung?"
+        ],
+        "model": "Eine Auszubildende wird im Laufe ihres Berufslebens Betriebsleiterin. Der Rang steigt und beide Positionen gehören zu derselben Biografie.",
+        "criteria": [
+          "Eine Biografie verwendet",
+          "Rangänderung belegt",
+          "Beide Mobilitätsbegriffe korrekt zugeordnet"
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile die Durchlässigkeit einer Gesellschaft, in der mehr Kinder als ihre Eltern studieren.",
+        "hints": [
+          "Welche Rolle spielt „Mobilität“ in diesem Fall?",
+          "Welcher Einwand oder welche Grenze könnte dein Ergebnis verändern?"
+        ],
+        "model": "Die Bildungsexpansion ermöglicht absolute Aufstiege. Für relative Chancen muss ich prüfen, wie stark die Studienwahrscheinlichkeit nach Elternbildung auseinanderliegt. Ein Stipendium könnte finanzielle Hürden senken.",
+        "criteria": [
+          "Auf die konkrete Aufgabenstellung eingegangen",
+          "Wissen zu „Mobilität“ auf den Fall übertragen",
+          "Ergebnis mit einem Beleg, einer Grenze oder einem Einwand begründet"
+        ]
+      }
+    },
+    "kriterien": {
+      "title": "Biografien vergleichen",
+      "steps": [
+        "Wähle ein Statusmerkmal.",
+        "Lege die Vergleichspersonen fest.",
+        "Bestimme Richtung und Generationenbezug.",
+        "Prüfe den Einfluss neuer Bildungsangebote."
+      ]
+    },
+    "lab": "mobilitaet"
+  }
+]

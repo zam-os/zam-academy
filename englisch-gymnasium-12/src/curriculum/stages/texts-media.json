@@ -1,0 +1,812 @@
+[
+	{
+		"id": "e12-texts-summary",
+		"stage": "texts-media",
+		"title": "Summarise complex texts",
+		"skill": "Sprachlich und inhaltlich komplexe Texte verstehen, auch in ihren nicht expliziten Aussagen erfassen und strukturiert zusammenfassen.",
+		"bindings": [
+			"3"
+		],
+		"tracks": [
+			"gA",
+			"eA"
+		],
+		"sourceIds": [
+			"lp-ga",
+			"lp-ea"
+		],
+		"paragraphs": [
+			"Zusammenfassen ist mehr als Kürzen: Du gibst wieder, was ein Text behauptet, in welcher Reihenfolge er seine Gründe anbietet, und welche Aussage er nur zwischen den Zeilen mitteilet. Der erste Schritt ist deshalb das Lesen mit drei Ankerpunkten: Thema, Hauptbehauptung, stützende Punkte.",
+			"Gerade bei nicht expliziten Aussagen entscheidet die Reihenfolge der Information. Steht die Kostenangabe im dritten Absatz, gehört sie in die Zusammenfassung, auch wenn sie im ersten nicht vorkommt. Frage bei jedem Abschnitt: Was behauptet dieser Abschnitt? Welche Frage beantwortet er, die vorher gestellt wurde? Was lässt er offen?",
+			"Eine brauchbare Zusammenfassung ordnet die Punkte nach der Logik des Textes, nicht nach deiner Reihenfolge beim Lesen. Du behältst die Terminologie des Textes, vermeidest Wertungen und markierst die Grenze: Was der Text behauptet, ist noch keine geprüfte Tatsache. In der Prüfung entscheidet oft die letzte Zeile, ob deine Zusammenfassung als zielgerichtet gilt."
+		],
+		"material": "Work on the river, not in it\n\nThe town of Ellersby has begun work on the riverbank below the mill. The plan sounds straightforward. Concrete will be removed from the section where the water broke through the wall in the flood, and the channel will be widened so that it can take more water in winter.\n\nThe first paragraph of the council notice does not mention money. The estimate for the first year arrives in the third paragraph, where a reader who wants the figure has to keep going. A reader who stops at the top of the page leaves with the impression that this is a straightforward repair.\n\nNothing in the notice is untrue. It is arranged so that the reader has to read on before the cost, the noise and the closures become visible. That may be an accident of drafting. It may also be a method.\n\nNobody in Ellersby objects to a cleaner river. The objections are narrower: the diversion of traffic during the works, the loss of the Saturday market car park for eight months, and the plan for the trees, which has not been published although the notice mentions trees twice.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Why does the writer mention the order of the paragraphs in the council notice?",
+			"answer": "To show that the cost becomes visible only to readers who read on to the end.",
+			"wrong": [
+				"To show that the council made a mistake when drafting the notice.",
+				"To show that the project will cost more than the town announced."
+			],
+			"explanation": "Der Text sagt, der Hinweis sei angeordnet, damit der Leser weiterlesen muss, bevor Kosten, Lärm und Sperrungen sichtbar werden; er stellt beides nebeneinander, ohne die Absicht des Rates festzulegen."
+		},
+		"takeaway": "Fasse zusammen, was der Text behauptet, in der Reihenfolge seiner Begründung und mit den Aussagen, die er nur nebenbei mitteilt.",
+		"practice": [
+			{
+				"prompt": "The town says the work is a straightforward repair, but the cost is only mentioned in the ___ paragraph.",
+				"answers": [
+					"third"
+				],
+				"feedback": "Die Kostenangabe steht im dritten Absatz; wer nach dem ersten Absatz aufhört, trägt sie nicht in die Zusammenfassung und verliert damit eine zentrale Aussage des Textes."
+			},
+			{
+				"prompt": "The objections are not about a cleaner river, but about the traffic, the market car park and the plan for the ___.",
+				"answers": [
+					"trees"
+				],
+				"feedback": "Der Text nennt drei Einwände: die Verkehrsumleitung, den entfallenden Parkplatz und den unveröffentlichten Baumplan; der Baumplan ist zugleich die Stelle, an der der Text am ausführlichsten bleibt."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Make a structured summary of the council notice under four headings: What the plan is, Where the cost appears, Which three objections are named, and What the reader has to work out. Use four bullet points and keep the wording of the notice where you can.",
+				"model": "What the plan is: the riverbank below the mill is rebuilt and the channel widened. Where the cost appears: in the third paragraph, not in the first. Which three objections are named: the diverted traffic, the loss of the Saturday market car park for eight months, and the unpublished tree plan. What the reader has to work out: the notice is arranged so that the reader must read on before the cost and the inconvenience become visible.",
+				"criteria": [
+					"Die Zusammenfassung nennt Thema, Hauptbehauptung und die Reihenfolge der stützenden Punkte.",
+					"Die Kostenangabe und die drei Einwände erscheinen als eigene Punkte und nicht als Nebensatz.",
+					"Zwischen dem, was der Text sagt, und dem, was der Leser erschließen muss, wird getrennt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "In your preparation for the Abitur, write a structured summary of about one hundred and twenty words for a reader who has not seen the notice. Name the topic, keep the order in which the notice offers its points, and include the statement that the notice only lets the reader infer. Do not add your own opinion, and quote at most five words from the notice.",
+				"model": "The council of Ellersby is rebuilding the riverbank below the mill, where the wall broke during the flood, and widening the channel so that it can take more water in winter. The notice gives the plan in its first paragraph and the estimate for the first year in the third, so a summary that stops early loses the cost. Three objections are named: the diverted traffic during the works, the loss of the Saturday market car park for eight months, and the tree plan, which has not been published although the notice mentions trees twice. The statement the reader has to infer is that the notice is arranged so that the cost and the inconvenience stay out of sight until a reader has read on. The claims are the council’s own, not verified facts.",
+				"criteria": [
+					"Die Reihenfolge der Abschnitte bleibt erkennbar, ohne dass Absätze abgeschrieben werden.",
+					"Die nicht explizite Aussage des Textes wird als eigene Formulierung wiedergegeben.",
+					"Der Text bleibt die Quelle: Behauptungen werden übernommen, nicht bewertet."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Thema, Hauptpunkte, unausgesprochene Aussage",
+				"language": "en",
+				"pieces": [
+					{
+						"id": "topic",
+						"label": "Topic and purpose",
+						"note": "Worum geht der Text, und was will er beim Leser auslösen?"
+					},
+					{
+						"id": "main-points",
+						"label": "Main points",
+						"note": "Die stützenden Punkte in der Reihenfolge, in der der Text sie anbietet."
+					},
+					{
+						"id": "implicit-message",
+						"label": "Implicit message",
+						"note": "Was der Text nur nebenbei mitteilt und was der Leser selbst erschließen muss."
+					}
+				]
+			},
+			"goals": [
+				{
+					"label": "The cost arrives in the third paragraph. What does that show about the notice?",
+					"explanation": "Die Anordnung verschiebt die Kosten nach hinten; wer nicht weiterliest, hält die Arbeit für eine einfache Reparatur.",
+					"answer": "implicit-message"
+				},
+				{
+					"label": "Which three things do the residents of Ellersby actually object to?",
+					"explanation": "Es sind die Verkehrsumleitung, der Parkplatz und der unveröffentlichte Baumplan, nicht der sauberere Fluss.",
+					"answer": "main-points"
+				},
+				{
+					"label": "What is the topic of the notice, and what does it want from the reader?",
+					"explanation": "Thema ist die Wiederherstellung des Flussufers; die Bitte um Zustimmung steht zwischen den Zeilen, nicht in einem Satz.",
+					"answer": "topic"
+				}
+			]
+		}
+	},
+	{
+		"id": "e12-texts-analysis",
+		"stage": "texts-media",
+		"title": "Analyse and prove with the text",
+		"skill": "Literarische und nicht-literarische Texte aufgabenbezogen analysieren und die gewonnenen Aussagen am Text belegen.",
+		"bindings": [
+			"3"
+		],
+		"tracks": [
+			"gA",
+			"eA"
+		],
+		"sourceIds": [
+			"lp-ga",
+			"lp-ea"
+		],
+		"paragraphs": [
+			"Analyse heißt: Du bestimmst eine Eigenschaft des Textes, beschreibst ihre Wirkung und belegst sie mit einem Wort oder einem Zitat aus dem Text. Die Reihenfolge ist entscheidend: erst der Hinweis, dann die Deutung, dann der Beleg. Wer mit der Deutung beginnt, hat nichts bewiesen.",
+			"Für literarische Texte arbeitest du mit sprachlichen Mitteln (Wortwahl, Syntax, Wiederholung, Metapher), mit inhaltlichen Mustern (Kontrast, Aufbau, Figuren) und mit textsortenspezifischen Mitteln (Erzählperspektive, Erzählzeit, Register). Nicht-literarische Texte brauchen andere Termini: Gliederung, Leserhaltung, Argumentationsmuster, Adressat.",
+			"Ein Beleg muss genau sein: Das Zitat zeigt das Mittel, das du behauptest, und die Deutung sagt, was es beim Leser auslöst. Verweise auf die Stelle im Text, damit deine Aussage prüfbar bleibt. Eine Liste von Zitaten ohne Deutung ist noch kein Textverständnis."
+		],
+		"material": "The Ferryman’s Ledger\n\nEvery morning the ferryman opened his ledger and wrote the same two lines: Weather: fine. Cargo: none. The islanders read the book over his shoulder, checking for mistakes, and each year they found none.\n\nThen, in the winter of the flood, a family of four arrived with a bicycle, a dog and a chest of books, and the ferryman wrote for a long time. The islanders read over his shoulder again. Weather: wet. Cargo: none. The woman with the chest looked at the page and said nothing, but the old man who keeps the tide book looked up.\n\nYou wrote none, he said at last. But I saw it on the quay.\n\nThree boxes, said the ferryman. A bicycle. A dog. And a chest of books, of which one was wet through.\n\nThe old man nodded. He had not asked for a number. He had only noticed that the page had taken longer than usual, and he knew the ferryman well enough to know what a longer page meant.\n\nRain does not wash a ledger clean. It runs.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What does the old man notice that makes him question the entry Cargo: none?",
+			"answer": "He notices that the page took longer than usual, which the ferryman never does without a reason.",
+			"wrong": [
+				"He notices that the weather was written down as wet.",
+				"He notices that the woman with the chest said nothing."
+			],
+			"explanation": "Der alte Mann verlangt keine Zahl; er bemerkt die längere Seite und kennt den Fährmann gut genug, um die Bedeutung dieser Abweichung zu verstehen."
+		},
+		"takeaway": "Belege deine Deutung mit einem Zitat, das genau das Mittel zeigt, das du behauptest.",
+		"practice": [
+			{
+				"prompt": "The islanders read the book over his shoulder, checking for ___, and each year they found none.",
+				"answers": [
+					"mistakes"
+				],
+				"feedback": "Sie kontrollieren das Buch und suchen Fehler; weil sie keine finden, wirkt die Eintragung des Fährmanns unfehlbar, und genau diese Erwartung macht den späteren Widerspruch möglich."
+			},
+			{
+				"prompt": "He had not asked for a number. He had only noticed that the page had taken ___ than usual.",
+				"answers": [
+					"longer"
+				],
+				"feedback": "Die längere Seite ist das entscheidende Zeichen; der alte Mann deutet sie, ohne eine Erklärung zu verlangen, weil er den Fährmann und seine Gewohnheiten kennt."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Choose three devices from the text: the repeated two lines of the ledger, the dialogue between the ferryman and the old man, and the final sentence. For each device, write one sentence on its effect on the reader and quote the words that prove it. Keep the three sentences apart.",
+				"model": "Repeated formula: the ferryman writes Weather and Cargo in the same two lines every morning, so the reader treats the ledger as a fixed and reliable form. Dialogue: the old man reads the page more slowly than the islanders, which turns an observation into proof because he knows the ferryman. Final sentence: the line “Rain does not wash a ledger clean. It runs.” breaks the pattern of the text and leaves the reader to draw the conclusion about the unrecorded cargo.",
+				"criteria": [
+					"Zu jedem der drei gewählten Mittel wird genau eine Textstelle oder ein Zitat angegeben.",
+					"Die Wirkung des Mittels wird erklärt, bevor sie am Beleg festgemacht wird.",
+					"Der Verweis auf die Textstelle macht die Aussage für andere nachprüfbar."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "In your preparation for the Abitur, analyse how the writer uses the lengthening of the ledger page. Write about one hundred and fifty words: name the device, explain its effect on the reader and prove your statement with two quotes from the text. End with one sentence that gives the meaning of the text as a whole.",
+				"model": "The writer uses the lengthening of the ledger page as the central device. When the family arrives, the entry takes longer than usual, and the islanders read over the ferryman’s shoulder. The effect on the reader is a quiet tightening: nobody explains what happened, but the space on the page makes every reader read on longer than before. The dialogue with the old man turns an observation into proof, because the ferryman names what he saw on the quay: three boxes, a bicycle, a dog and one wet book. The change of register in the last two sentences ends the text with a rule that reaches further than the weather. Two details support this: the untouched two lines of the ordinary mornings, and the remark that he had not asked for a number.",
+				"criteria": [
+					"Das zentrale Mittel wird benannt und an zwei Stellen mit Zitaten belegt.",
+					"Die Wirkung auf die Leserin oder den Leser wird aus dem Text erschlossen und nicht behauptet.",
+					"Die Schlussaussage ordnet die einzelnen Belege in einer Deutung des ganzen Textes."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Mittel, Wirkung, Beleg",
+				"language": "en",
+				"pieces": [
+					{
+						"id": "device",
+						"label": "The device",
+						"note": "Das sprachliche oder inhaltliche Mittel, das du im Text benennst."
+					},
+					{
+						"id": "effect",
+						"label": "The effect",
+						"note": "Was das Mittel beim Lesenden auslöst, in einem Satz erklärt."
+					},
+					{
+						"id": "proof",
+						"label": "The proof",
+						"note": "Das Zitat oder die Stelle, an der die Deutung am Text hängt."
+					}
+				]
+			},
+			"goals": [
+				{
+					"label": "What do you call the thing in the text that you analyse?",
+					"explanation": "Erst benennst du das Mittel, etwa die wiederholten zwei Zeilen oder den Registerwechsel am Ende.",
+					"answer": "device"
+				},
+				{
+					"label": "What does that thing do to the reader, in one sentence?",
+					"explanation": "Die Wirkung wird erklärt, bevor der Beleg kommt; erst dadurch wird der Beleg prüfbar.",
+					"answer": "effect"
+				},
+				{
+					"label": "Which words in the text prove your statement?",
+					"explanation": "Der Beleg zeigt genau das Mittel, das du behauptet hast, und verweist auf eine Stelle im Text.",
+					"answer": "proof"
+				}
+			]
+		}
+	},
+	{
+		"id": "e12-texts-media-effects",
+		"stage": "texts-media",
+		"title": "Read media design",
+		"skill": "Die Wirkung spezifischer Gestaltungsmittel medial vermittelter Texte erkennen und deuten.",
+		"bindings": [
+			"3"
+		],
+		"tracks": [
+			"gA",
+			"eA"
+		],
+		"sourceIds": [
+			"lp-ga",
+			"lp-ea"
+		],
+		"paragraphs": [
+			"Medial vermittelte Texte wirken nicht nur über ihre Worte, sondern über ihre Form: Anordnung, Schriftgröße, Farbe, Bild, Emojis, Hashtags, Slogans, Wiederholung und das Verhältnis von Text und Bild. Diese Gestaltungsmittel lenken den Blick und setzen eine Erwartung an den Text, bevor ein Wort gelesen ist.",
+			"Du analysierst sie in zwei Schritten: zuerst beschreibst du das Mittel so genau wie möglich, ohne zu bewerten, dann deutest du seine Wirkung auf den Leser. Erst diese Trennung hält deine Analyse überprüfbar; eine Bewertung ohne Beschreibung bleibt eine Behauptung, die niemand prüfen kann.",
+			"Der Rahmen ist dabei nie neutral. Ein Plakat für ein Fitnessangebot und ein Plakat für eine Behörde arbeiten mit denselben Mitteln, aber sie sprechen unterschiedliche Leser an. Frage deshalb immer, an wen die Gestaltung gerichtet ist und was sie beim Lesenden auslöst: Neugier, Vertrauen, Dringlichkeit, Abwehr."
+		],
+		"material": "The poster for the swimming pool at Bellhaven Leisure Centre, printed in blue and white, size A2, pinned next to the entrance.\n\nThe poster carries three headlines. The largest reads ONE TAP CAN CHANGE A HABIT. A smaller one above it asks HOW LONG IS YOUR SHOWER? A third, at the bottom, promises a free tap timer for everyone who signs up before the end of term.\n\nBetween them sit two pull quotes. The first is printed in speech marks: We measured it, so you do not have to. The second says: Nine litres a minute. Most of that goes down the drain.\n\nOne photograph holds the middle of the poster: a hand holding a shower head, half of the metal still wet.\n\nAt the foot of the poster, a single line asks for a response: Post your own tap timer and tag the pool. Four hashtags sit in the corner, small enough to read only on a phone.",
+		"materialLabel": "Originaler Übungstext: fiktives Plakatmuster, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Why does the poster put a single photograph in the middle of the text?",
+			"answer": "So that the reader meets a picture of real water between the claims and the message becomes concrete.",
+			"wrong": [
+				"So that the smaller headline at the top stays out of sight.",
+				"So that the hashtags have enough room to be read properly."
+			],
+			"explanation": "Das Foto trägt die Mitte des Plakats und zeigt den Gegenstand der Empfehlung; es ersetzt keine Erklärung, macht die Behauptung aber anschaulich."
+		},
+		"takeaway": "Beschreibe zuerst das Gestaltungsmittel genau, deute es dann und beantworte dabei die Frage, wen es anspricht.",
+		"practice": [
+			{
+				"prompt": "The largest headline reads ONE TAP CAN CHANGE A ___.",
+				"answers": [
+					"habit"
+				],
+				"feedback": "Der Titel nennt die Gewohnheit als Gegenstand; gerade die Alltagsformulierung macht die Forderung für den Leser klein und machbar."
+			},
+			{
+				"prompt": "The pull quote in speech marks says: We measured it, so you do not ___.",
+				"answers": [
+					"have to"
+				],
+				"feedback": "Das Zitat nimmt dem Leser die Arbeit ab; es klingt wie eine Institution, die die Messung bereits für ihn erledigt hat."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Choose two devices from the poster and make a table with three columns: the device, the words of the poster that show it, and what the device makes the reader do or feel. Use two devices only, and keep description and effect in different columns.",
+				"model": "Device: the pull quote in speech marks. Words: We measured it, so you do not have to. Effect: it removes the objection that the reader has no time, because it presents the measuring as already done. Device: the photograph. Words: a hand holding a shower head, half of the metal still wet. Effect: it shows the object of the advice instead of describing it, so the reader pictures his own bathroom.",
+				"criteria": [
+					"Für jedes gewählte Mittel stehen ein wörtlicher Hinweis und die angesprochene Leserschaft.",
+					"Die Beschreibung des Mittels bleibt getrennt von der Deutung seiner Wirkung.",
+					"Die Auswahl folgt der Gestaltungslogik des Plakats und nicht allgemeinen Werberegeln."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "In your preparation for the Abitur, analyse the design of this poster for a reader who has never seen it. Write about one hundred and fifty words: name at least three devices, explain the effect of each one on the reader and prove your statements with words from the poster. Say what the poster is selling and who it is aimed at.",
+				"model": "The poster addresses a reader who already has a shower and already has a tap that runs longer than necessary. Its largest element is the headline ONE TAP CAN CHANGE A HABIT, and its effect is to turn a small act into a rule that can be repeated. Two pull quotes sit between the headlines: the first, We measured it, so you do not have to, removes the objection that the reader has no time, while the second turns the amount of water into a figure that can be checked. The single photograph in the middle shows a wet shower head, so the reader sees the object of the advice. The line about the tap timer asks for an action, and the hashtags turn that action into something a reader would post. The small size of the hashtags shows that the poster expects to be seen on a phone.",
+				"criteria": [
+					"Mindestens drei Gestaltungsmittel werden mit Stellen des Plakats belegt.",
+					"Die Wirkung jedes Mittels wird für den Leser erklärt und nicht nur das Mittel beschrieben.",
+					"Die Analyse benennt, wofür das Plakat wirbt und an wen es sich richtet."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "bars",
+				"caption": "Wie oft kommt jedes Gestaltungsmittel auf dem Plakat vor?",
+				"pieces": [
+					{
+						"id": "headlines",
+						"label": "Headlines",
+						"value": 3,
+						"note": "Drei Titel: einer groß, einer als Frage, einer als Zusage am Fuß."
+					},
+					{
+						"id": "pull-quotes",
+						"label": "Pull quotes",
+						"value": 2,
+						"note": "Zwei Zitate in Anführungszeichen, eines davon nennt eine konkrete Menge."
+					},
+					{
+						"id": "photograph",
+						"label": "Photograph",
+						"value": 1,
+						"note": "Ein Foto in der Mitte, das den Text auf eine sichtbare Handlung bringt."
+					}
+				]
+			},
+			"goals": [
+				{
+					"label": "Which device dominates the poster, and how does that shape the reading?",
+					"explanation": "Drei Titel führen den Blick von oben nach unten und setzen die Dringlichkeit; das Plakat wird zuerst als Botschaft gelesen.",
+					"answer": "headlines"
+				},
+				{
+					"label": "What does the photograph in the middle change for the reader?",
+					"explanation": "Das einzelne Foto ersetzt die Erklärung durch ein Anschauungsbild und macht die Aussage überprüfbar.",
+					"answer": "photograph"
+				},
+				{
+					"label": "Why do the two pull quotes carry numbers and a promise?",
+					"explanation": "Die Zitate wirken wie gemessene Daten und nehmen dem Leser die eigene Prüfung ab; sie stützen die Glaubwürdigkeit.",
+					"answer": "pull-quotes"
+				}
+			]
+		}
+	},
+	{
+		"id": "e12-texts-perspectives",
+		"stage": "texts-media",
+		"title": "Enter another perspective",
+		"skill": "Perspektiven und Handlungsmuster von Akteuren und Figuren auseinandersetzen, einen Perspektivenwechsel vollziehen und eine eigene Deutung plausibel darstellen.",
+		"bindings": [
+			"3"
+		],
+		"tracks": [
+			"gA",
+			"eA"
+		],
+		"sourceIds": [
+			"lp-ga",
+			"lp-ea"
+		],
+		"paragraphs": [
+			"Figuren und Akteure lesen heißt, ihre Handlungsmuster zu verstehen: Was wollen sie, wovor fürchten sie sich, welche Information fehlt ihnen, welche Regeln bestimmen ihr Handeln? Erst dieser Blick von innen macht die Deutung einer Figur nachvollziehbar.",
+			"Ein Perspektivenwechsel entsteht daraus, dass du die Szene unter anderen Bedingungen beschreibst. Du wechselst die Person, den Informationsstand oder den Interessenstand und fragst, was unter diesen Bedingungen anders wichtig wäre. Nicht die Figur wird verwechselt: Der Perspektivenwechsel verändert, was du siehst, nicht wer sie ist.",
+			"Deine eigene Deutung formulierst du als begründete Annahme: Du sagst, worauf du sie stützt, und benennst, was sie nicht erklärt. Dann prüfst du sie an der Stelle, an der eine andere Lesart möglich wäre. So wird aus dem Rätselerraten eine nachvollziehbare Auslegung, die du verteidigen kannst."
+		],
+		"material": "Three accounts of one evening\n\nRavi, second-year student: The hall was full by seven. My group had rehearsed for weeks and we heard the applause before we could see the stage, which is a strange thing to happen to you. When our turn came, someone in the third row held up a phone. That is the part I keep remembering. My father would call it rude. I called it evidence.\n\nMs Prew, drama teacher: From where I stood, the evening was fine until the interval. The first half ran late, so the second group came on without the interval they had planned, and their entrance depended on a set change that had not happened. They walked into a half-lit stage. I say that without blaming them: you cannot ask a group of sixteen to invent a plan for the lights. They did what any group would do, and I have decided to say so in the review.\n\nJonah, technical assistant: My version is shorter. I was in the wings with a torch and a roll of tape. When the set change did not come, I taped the floor mark because the group were going to use it, and the light was low, so nobody noticed. If the review says the lighting was poor, I would like to say that the lighting was exactly as it was planned and the plan changed.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Why does Ravi call the phone in the third row evidence instead of rudeness?",
+			"answer": "Because he is measuring the evening by what it tells him about the audience, while his father would judge it by manners.",
+			"wrong": [
+				"Because he intends to report the incident to the school.",
+				"Because phones were not allowed at school events that evening."
+			],
+			"explanation": "Ravi stellt die Lesart seines Vaters ausdrücklich neben seine eigene: Er liest das Handy als Information über das Publikum, nicht als Verstoß gegen die Etikette."
+		},
+		"takeaway": "Setze dich in die Figur hinein, beschreibe ihren Informationsstand und formuliere deine Deutung als begründete Annahme.",
+		"practice": [
+			{
+				"prompt": "My group had rehearsed for weeks and we heard the applause before we could see the ___, which is a strange thing to happen to you.",
+				"answers": [
+					"stage"
+				],
+				"feedback": "Ravi beschreibt Reihenfolge und Wahrnehmung: Der Applaus kommt vor dem Anblick der Bühne, und genau diese Umkehr prägt seine Erinnerung an den Abend."
+			},
+			{
+				"prompt": "They walked into a half-lit stage. I say that without blaming them: you cannot ask a group of sixteen to invent a plan for the ___.",
+				"answers": [
+					"lights"
+				],
+				"feedback": "Ms Prew verschiebt die Verantwortung: Nicht die Gruppe hat versagt, sondern der Plan für die Beleuchtung stand nicht bereit."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Make a table with the three headings What Ravi saw, What Ms Prew planned and What Jonah had to fix. Put each detail of the three accounts in the column that fits it, and add one line for each person naming what that person cannot see or does not know.",
+				"model": "What Ravi saw: a full hall by seven, applause before he could see the stage, a phone in the third row. He cannot see the set plan. What Ms Prew planned: the first half in time, the interval before the second group, a lit stage for the entrance. She cannot see that Jonah had to tape the floor mark and that the light was low enough to hide it. What Jonah had to fix: the floor mark with tape and the low light that hid it. He cannot see the faces of the audience, and he is the only one who knows what the plan was. The accounts differ in what they count as the event: for Ravi the applause, for Ms Prew the running time, for Jonah the stage.",
+				"criteria": [
+					"Jede der drei Rechnungen wird der Person zugeordnet, die sie geschrieben hat.",
+					"Für jede Person ist eine Grenze des Wissens oder der Wahrnehmung benannt.",
+					"Die Gegenüberstellung bleibt bei den drei Personen und überträgt sie nicht auf Gruppen."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "In your preparation for the Abitur, prepare a two-minute talk for the school council in which you explain how the staging went wrong. Choose one of the three perspectives, show how you would see the evening differently from the person whose account you did not choose, and end with your own conclusion. Speak it, do not write it, and keep it to about one hundred and eighty words.",
+				"model": "Colleagues, I want to describe the theatre evening from the side of the wings, because that is where I stood and because that is where the problem was visible. Ms Prew will tell you that the first half ran late and that the second group walked into a half-lit stage. That is true, but it describes the result. From the wings I watched the set change not happen, and I knew that a group of sixteen could not have been expected to invent a plan for the lights. I taped the floor mark so that they would find it, and the light was low, so nobody noticed. I am not saying the group should have planned better. I am saying that a review which names only the lighting will not find the cause. If you want to know what happened, ask what was supposed to happen first, and who knew that it had not.",
+				"criteria": [
+					"Die gewählte Perspektive wird über Ziele und Informationsstand begründet.",
+					"Die Gegenperspektive erscheint als nachvollziehbare andere Sicht und nicht als Korrektur.",
+					"Die eigene Schlussfolgerung nennt, worauf sie sich stützt und was offen bleibt."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Drei Sichten auf denselben Abend",
+				"language": "en",
+				"pieces": [
+					{
+						"id": "ravi",
+						"label": "Ravi, student",
+						"note": "Zählt den Applaus und das Handy; er liest den Abend als Information über das Publikum."
+					},
+					{
+						"id": "prew",
+						"label": "Ms Prew, teacher",
+						"note": "Bühnenbild, Zeit und Licht; sie trennt den Plan von der Schuld der Gruppe."
+					},
+					{
+						"id": "jonah",
+						"label": "Jonah, technician",
+						"note": "Arbeitet im Dunkeln; er kennt den Plan und weiß, was er retten musste."
+					}
+				]
+			},
+			"goals": [
+				{
+					"label": "Which account measures the evening by the time it took?",
+					"explanation": "Ms Prew richtet ihre Perspektive auf den Ablauf: Die erste Hälfte dauerte zu lange und verschob alles Weitere.",
+					"answer": "prew"
+				},
+				{
+					"label": "Which account reads the evening through the applause and the phone?",
+					"explanation": "Ravi zählt die Wirkung auf das Publikum und nennt das Handy deshalb Beweis statt Unhöflichkeit.",
+					"answer": "ravi"
+				},
+				{
+					"label": "Which account explains the evening through the set change that never came?",
+					"explanation": "Jonah kennt Plan und Notlösung; aus seiner Sicht ist das Licht genau so geblieben, wie es geplant war.",
+					"answer": "jonah"
+				}
+			]
+		},
+		"speaking": true
+	},
+	{
+		"id": "e12-texts-creative",
+		"stage": "texts-media",
+		"title": "Write into the text",
+		"skill": "Textvorlagen durch eigene, auch kreative Texte erschließen, interpretieren und weiterführen.",
+		"bindings": [
+			"3"
+		],
+		"tracks": [
+			"gA",
+			"eA"
+		],
+		"sourceIds": [
+			"lp-ga",
+			"lp-ea"
+		],
+		"paragraphs": [
+			"Textvorlagen erschließen heißt, das Muster des Textes zu verstehen: Aufbau, Stimmen, Tempus, Register, Satzlänge, Erzählhaltung. Wer die Vorlage nur inhaltlich erfasst, schreibt im Stil des Textes, aber nicht nach seiner Form, und der eigene Text fällt sofort auf.",
+			"Für eine Fortsetzung brauchst du eine offene Stelle und eine Entscheidung: Was tut die Figur als Nächstes? Der Text gibt dir Ton, Tempus und Haltung, aber nicht den Ausgang. Halte dich an diese Regeln, auch wenn dein Ende überraschend ist; überraschend ist nicht dasselbe wie unpassend.",
+			"Danach deutest du deinen eigenen Text: Welche Stelle trägt die Deutung, welche Formulierung zeigt die Absicht, was bleibt offen? Diese Auswertung ist der eigentliche Erkenntnisgewinn, weil sie zeigt, wie viel von der Vorlage du wirklich verstanden hast."
+		],
+		"material": "The Last Bus to Ardmore\n\nBy six o’clock the fog had taken the road, the cafe had closed its shutters and the last bus had not come. Niamh sat on the low wall with her bag between her feet and the timetable in her hand, and she did not turn it over. She had read the timetable so often that she knew it by heart, and what she needed tonight was not information.\n\nBehind her the window of the closed cafe came on, warm and yellow, and then went off again. Across the road the light in the surgery stayed on.\n\nThe bus came at twenty past seven, empty, with the driver looking at her as if she had been waiting longer than she had. And Niamh, who had come to the stop with a decision and had now lost it somewhere between the timetable and the fog, did the only thing that was left to do. She waved, and the bus went on without her.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Why does the text say that Niamh did not turn the timetable over?",
+			"answer": "Because she knew it by heart and needed something other than information that evening.",
+			"wrong": [
+				"Because the timetable was too wet to read in the fog.",
+				"Because she had already decided not to take the bus."
+			],
+			"explanation": "Der Text hält fest, dass sie den Fahrplan auswendig kann und dass ihr in dieser Nacht etwas anderes fehlte als Auskunft; genau darum greift sie nicht zum Plan."
+		},
+		"takeaway": "Erschaffe eine Vorlage in Form und Haltung, triff eine eigene Entscheidung und deute deinen Text an einer konkreten Stelle.",
+		"practice": [
+			{
+				"prompt": "She had read the timetable so often that she knew it by ___, and what she needed tonight was not information.",
+				"answers": [
+					"heart"
+				],
+				"feedback": "Das Bild Auswendigwissen zeigt, dass der Fahrplan für sie nichts Neues mehr liefert; die Formulierung bereitet den Widerspruch zur späteren Entscheidung vor."
+			},
+			{
+				"prompt": "She waved, and the bus went on ___ her.",
+				"answers": [
+					"without"
+				],
+				"feedback": "Der letzte Satz lässt Niamh handeln, obwohl es nichts zu holen gab; genau diese leere Entscheidung öffnet die Stelle, an der du ansetzen kannst."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Write the paragraph that follows the last sentence of the text, about sixty words. Start from the sentence She waved, and the bus went on without her, keep the same narrator and the same tense, and use two of the three hints: the light in the surgery, the decision she lost, the driver who looked at her.",
+				"model": "Niamh pushed her bag aside and crossed the road without hurrying, because hurrying would have been an answer. The light in the surgery was the only one she trusted that evening. In its window she saw her own reflection and the folded timetable in her hand, and she thought of the driver looking at her as if she had been waiting longer than she had, and of the decision she had lost somewhere in the fog.",
+				"criteria": [
+					"Der Anschluss folgt dem Tempus und der Erzählhaltung der Vorlage.",
+					"Die getroffene Entscheidung ist im Text erkennbar und nicht bloß angedeutet.",
+					"Mindestens zwei der drei Hinweise werden aufgegriffen."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "In your preparation for the Abitur, write your own continuation of about one hundred and fifty words that answers the question the text leaves open: what does Niamh do next? Choose an ending and add a short note of two or three sentences in which you name the words of the original that led you to it and the part you leave open.",
+				"model": "My ending: The bus went on without her, and Niamh stood on the wall until its red lights had been taken back by the fog. She did not wave a second time. She put the timetable into her bag and crossed the road to the surgery, where the light stayed on behind the glass. The waiting room was empty, and the light made the room look larger than it was. She stood at the window and saw herself holding a folded timetable, and she thought of the driver looking at her as if she had been waiting longer than she had. Then she went in and asked whether the light could be switched off for the night, and when the nurse asked why, she said that a person who is waiting for something cannot be told to stop waiting by a timetable. Outside, the light in the cafe came on, warm and yellow, and then went off again. Note: I chose this ending because the text says she needed something other than information, and because the light in the surgery stays on while the light in the cafe came on and then went off again. The sentence about the decision she lost led me to it. What stays open is what the driver thought when he looked at her.",
+				"criteria": [
+					"Das Ende beantwortet die offene Frage und wird aus dem bisherigen Text entwickelt.",
+					"Ton, Tempus und Register der Vorlage bleiben im eigenen Text erhalten.",
+					"Die Notiz benennt die Textstelle, die zur Entscheidung geführt hat, und das Offene."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "timeline",
+				"caption": "Vom Muster zur eigenen Entscheidung",
+				"language": "en",
+				"pieces": [
+					{
+						"id": "template",
+						"label": "Read the template",
+						"note": "Erfasse Aufbau, Tempus, Haltung und Register der Vorlage, bevor du schreibst."
+					},
+					{
+						"id": "decision",
+						"label": "Take a decision",
+						"note": "Triff an der offenen Stelle eine eigene Wahl, die zur Figur und zur Stimmung passt."
+					},
+					{
+						"id": "interpretation",
+						"label": "Read your own text",
+						"note": "Prüfe, welche Stelle deine Deutung trägt und was du offengelassen hast."
+					}
+				]
+			},
+			"goals": [
+				{
+					"label": "What does the original text leave open for the writer?",
+					"explanation": "Offen bleibt, was Niamh nach der Abfahrt des Busses tut; genau dort setzt die eigene Fortsetzung an.",
+					"answer": "decision"
+				},
+				{
+					"label": "Where in your own text does your reading become visible?",
+					"explanation": "Du benennst die Stelle, die die Deutung trägt, und sagst, was du bewusst offengelassen hast.",
+					"answer": "interpretation"
+				},
+				{
+					"label": "How do you show that your ending belongs to the template?",
+					"explanation": "Tempus, Register und Erzählhaltung der Vorlage bleiben erhalten; die Einbettung zeigt, dass du das Muster verstanden hast.",
+					"answer": "template"
+				}
+			]
+		}
+	},
+	{
+		"id": "e12-texts-tools",
+		"stage": "texts-media",
+		"title": "Use tools, revise first impressions",
+		"skill": "Das Erstverstehen kritisch reflektieren und aus einer großen Bandbreite digitaler Hilfsmittel das adäquate auswählen und effizient nutzen.",
+		"bindings": [
+			"3"
+		],
+		"tracks": [
+			"gA",
+			"eA"
+		],
+		"sourceIds": [
+			"lp-ga",
+			"lp-ea",
+			"cambridge",
+			"fullfact"
+		],
+		"paragraphs": [
+			"Dein Erstverstehen ist eine Arbeitshypothese, kein Ergebnis. Es entsteht schnell, hält sich hartnäckig und färbt, was du danach liest. Der entscheidende Schritt ist, die erste Deutung zu notieren, sie an einer Stelle des Textes zu prüfen und sie gegebenenfalls zu revidieren.",
+			"Werkzeuge wählst du nach der Aufgabe, nicht nach dem Namen: Ein Wörterbuch klärt die Bedeutung, ein Faktencheck prüft eine Behauptung, eine Datenbank sucht die Originalquelle, Lesestatistiken sagen, wer wen liest. Nutze das kleinste Werkzeug, das deine Frage beantwortet, und halte fest, was du womit geprüft hast.",
+			"Souverän heißt: Du kennst die Grenzen des Werkzeugs. Ein Übersetzer liefert keine Urteilskraft, eine Suchmaschine liefert keine Gewichtung, ein Forum liefert Meinungen statt Belege. Was du prüfst, entscheidest du am Ende selbst; das Werkzeug liefert Material, keine Urteile."
+		],
+		"material": "Reading the Claim\n\nA leaflet in the school library claims that reading for twenty minutes a day changes the brain of every child, as many studies have shown. Under the sentence, the leaflet prints a list of three study titles with no journal names, no dates and no author details.\n\nThe sentence is not obviously wrong. That is what makes it useful. Nothing in it can be checked without a tool, and three titles are not evidence until you know what they measured, on whom, and with what method.\n\nA careful reader does three things. First, they separate the claim from the support: what exactly is said to change, and for whom. Second, they look for what is missing, here the sample, the measurement and the comparison group. Third, they revise the first reading, which may be this sounds convincing, and record what they now think, and why.\n\nTwo tools are enough for this leaflet. A dictionary settles what change the brain is supposed to mean. A fact-check service or a search in a database shows whether the three titles exist at all, and whether their findings match the claim.\n\nTools do not decide for you. They give you material for a second, better supported reading, and the second reading is yours to argue for.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "According to the text, what makes the three listed titles useless as evidence?",
+			"answer": "Nothing can be known from the leaflet about what they measured, on whom or with what method.",
+			"wrong": [
+				"They are too old to be used in a discussion today.",
+				"They are written in a language the reader cannot read."
+			],
+			"explanation": "Der Text sagt, drei Titel seien erst dann ein Beleg, wenn man wisse, was gemessen wurde, bei wem und mit welcher Methode; ohne Werkzeug bleibt das offen."
+		},
+		"takeaway": "Notiere dein Erstverstehen, prüfe es mit dem passendsten Werkzeug und revidiere es, wenn der Beleg es verlangt.",
+		"practice": [
+			{
+				"prompt": "A leaflet in the school library claims that reading for twenty minutes a day ___ the brain of every child.",
+				"answers": [
+					"changes"
+				],
+				"feedback": "Das Verb nennt die Behauptung präzise; wer es einsetzt, hat den Kern der Behauptung und kann sie anschließend mit einem Werkzeug prüfen."
+			},
+			{
+				"prompt": "Tools do not decide for you. They give you material for a second, better ___ reading.",
+				"answers": [
+					"supported"
+				],
+				"feedback": "Der Satz grenzt die Rolle der Werkzeuge ab: Sie liefern Material für eine besser belegte Lesart, das Urteil bleibt bei dir."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Revise your first reading of the leaflet in three steps. First, write the claim in one sentence of your own. Second, name two things the leaflet does not tell you. Third, write the sentence you would use instead of this sounds convincing. Name the tool you would use for each gap.",
+				"model": "Claim: the leaflet says that twenty minutes of reading a day changes the brain of every child, and that many studies show it. What is missing: who was studied, what was measured and how the result was compared, and where the three titles were published. Revised sentence: the leaflet claims that many studies show that twenty minutes of reading a day changes the brain of every child, but it names no source, so I cannot yet say what was measured or on whom. Tools: the dictionary for the meaning of change the brain, the fact-check service and a database search for the three titles.",
+				"criteria": [
+					"Die Behauptung wird in einem Satz wiedergegeben und noch nicht bewertet.",
+					"Zwei konkrete Lücken zwischen Behauptung und Belegen werden benannt.",
+					"Der revidierte Satz ersetzt die Erstreaktion und nennt das Ergebnis der Prüfung."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "In your preparation for the Abitur, choose one claim from a leaflet, an advertisement or a website that you meet this week. Write about one hundred and fifty words: describe your first reading, explain what one tool added to it, and revise your first reading. Quote the claim, name the tool you used and say what you would still need to judge the claim.",
+				"model": "First reading: the leaflet in the school library claims that reading for twenty minutes a day changes the brain of every child, as many studies have shown, and my first thought was that this sounds convincing. What the tool added: I used the Cambridge Dictionary to check what change the brain is supposed to mean, because the claim does not say which part of the brain and which change are meant. I then used a fact-check service to look for the three titles printed below the sentence. The revision: my first reading rested on the sentence alone. The leaflet names no author, no date and no journal, and it does not say on whom the reading was tested, so I keep the sentence as a claim and mark it as unverified in my notes. What is still missing: the measurement and the comparison group.",
+				"criteria": [
+					"Das geprüfte Zitat ist wörtlich wiedergegeben und die Quelle der Behauptung benannt.",
+					"Das eingesetzte Werkzeug wird benannt und seine Leistung für die Prüfung beschrieben.",
+					"Die Revision wird als nachvollziehbarer Schritt vom Erstverstehen zur geprüften Fassung dargestellt."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Erstverstehen, Werkzeug, Revision",
+				"language": "en",
+				"pieces": [
+					{
+						"id": "first-reading",
+						"label": "First reading",
+						"note": "Deine erste Deutung, schriftlich festgehalten, bevor du weiterliest."
+					},
+					{
+						"id": "tool",
+						"label": "The right tool",
+						"note": "Das Werkzeug, das genau deine Frage beantwortet, nicht das bekannteste."
+					},
+					{
+						"id": "revision",
+						"label": "Revision",
+						"note": "Die begründete Änderung deiner Deutung, mit dem Vermerk, was fehlt."
+					}
+				]
+			},
+			"goals": [
+				{
+					"label": "What did the check change in your reading, and what is still open?",
+					"explanation": "Die Revision benennt die geänderte Deutung und den Rest, der sich mit den vorliegenden Mitteln nicht klären lässt.",
+					"answer": "revision"
+				},
+				{
+					"label": "What did you believe when you read the sentence for the first time?",
+					"explanation": "Das Erstverstehen wird festgehalten, damit die spätere Änderung sichtbar und nicht zufällig wird.",
+					"answer": "first-reading"
+				},
+				{
+					"label": "Which tool answers your question, and which one would only distract you?",
+					"explanation": "Auswahl nach Aufgabe: ein Wörterbuch für Bedeutung, ein Faktencheck für Behauptungen, eine Datenbank für die Originalquelle.",
+					"answer": "tool"
+				}
+			]
+		}
+	},
+	{
+		"id": "e12-texts-ea-context",
+		"stage": "texts-media",
+		"title": "Interpret with background knowledge",
+		"skill": "Gestaltungsmittel umfassend interpretieren, Deutungsprozesse reflektieren und Texte mit fundiertem Hintergrundwissen in ihrem historischen und politischen Kontext analysieren.",
+		"bindings": [
+			"3"
+		],
+		"tracks": [
+			"eA"
+		],
+		"sourceIds": [
+			"lp-ea",
+			"bbc-history",
+			"bpb"
+		],
+		"paragraphs": [
+			"Vertieftes Textverstehen braucht Hintergrundwissen: Wer die Geschichte, die Institution oder den politischen Kontext kennt, liest eine Inschrift, eine Rede oder eine Werbung nicht als Text, sondern als Dokument. Was ohne Wissen ein Rätsel ist, wird mit Wissen zu einer Aussage.",
+			"Du gehst dabei in drei Schritten vor: Du beschreibst, was der Text sagt und wie er es gestaltet; du benennst, was er über die Zeit, den Ort oder die Machtverhältnisse verschweigt; und du holst das fehlende Wissen aus verlässlichen Quellen. Erst danach deutest du die Gestaltungsmittel im Zusammenhang.",
+			"Weil das Wissen deine Deutung verändert, gehört der Deutungsprozess selbst zum Ergebnis. Du legst offen, welche Annahme du zuerst hattest, welches Wissen sie korrigiert hat und welche Frage offen bleibt. Das ist anspruchsvoll, weil du Urteil und Verfahren trennst."
+		],
+		"material": "The Inscription\n\nThe stone stands at the edge of the market square, low enough for children to climb onto, and the lettering has been filled with white paint so often that it looks like snow in a photograph.\n\nThe inscription names two years far apart, and between them it names a river, a railway line and a school. It does not name a war. There is no word on the stone for war, and there is no word for border.\n\nAt the unveiling in recent years, the mayor spoke about reconciliation and the crowd approved. Nobody asked who had written the inscription, because the committee that wrote it had been dissolved before the stone was set.\n\nTwo young people who grew up on the same street are in the photograph. One of them stands on the left, with his coat buttoned. The other is turned slightly away, and the photographer has caught him looking at the crowd rather than at the stone. Both were born after the border was drawn, and both are looking at the same inscription from the two sides of it.\n\nIf you want to understand the stone, you need more than the stone. You need to know what happened between the two years, who was asked to cross and who was not, and what the railway line was carrying before it was closed. The inscription was written to be read without that knowledge, and it works. Which is exactly the difficulty.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Why does the text say that the inscription works even though it leaves out so much?",
+			"answer": "Because it names only dates and places, so every reader can decode it without any background knowledge.",
+			"wrong": [
+				"Because the committee that wrote it had no access to the town’s history.",
+				"Because the crowd at the unveiling had asked for a short text."
+			],
+			"explanation": "Der Text hält fest, dass die Inschrift ohne Vorwissen lesbar sein sollte und genau darin liegt die Schwierigkeit: Sie verdeckt gerade das, was zum Verstehen nötig wäre."
+		},
+		"takeaway": "Lies den Text als Dokument, hole das fehlende Wissen aus verlässlichen Quellen und lege deinen Deutungsweg offen.",
+		"practice": [
+			{
+				"prompt": "The stone stands at the edge of the market square, low enough for children to ___ onto.",
+				"answers": [
+					"climb"
+				],
+				"feedback": "Die niedrige Form lädt zum Umgang mit dem Stein ein; die Inschrift soll nicht distanziert wirken, sondern im Alltag stehen."
+			},
+			{
+				"prompt": "Nobody asked who had written the inscription, because the committee that wrote it had been ___ before the stone was set.",
+				"answers": [
+					"dissolved"
+				],
+				"feedback": "Das aufgelöste Gremium erklärt, warum die Urheberschaft ungeklärt bleibt; damit fehlt genau die Stelle, an der eine Nachfrage möglich gewesen wäre."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Separate the stone into three columns: what the inscription names, what it leaves out, and what you need from outside sources to understand it. Fill each column with details from the text, and name the source you would consult for the third column.",
+				"model": "What the inscription names: two years, a river, a railway line and a school. What it leaves out: the word war, the word border, the names of the people who wrote it and of the two young people in the photograph. What I need from outside: what happened between the two years, who was allowed to cross the river and who was not, what the railway line carried before it was closed, and who commissioned the committee. For the third column I would start with the history pages of the BBC and the political education portal of the bpb, because both describe borders, lines and the years in which they were drawn.",
+				"criteria": [
+					"Die drei Spalten trennen Textinhalt, Auslassung und Kontextwissen deutlich.",
+					"Für die Auslassung wird ein konkretes Beispiel aus der Inschrift genannt.",
+					"Die benötigten Quellen sind den verlinkten Quellen zugeordnet und passend begründet."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "In your preparation for the Abitur, interpret the inscription in about one hundred and sixty words. Name the design choices that make the stone easy to read, explain what they leave out, and show how background knowledge changes your interpretation. Finish with the question that remains open, and say which sources you used.",
+				"model": "The inscription is a design choice. Two years, a river, a railway line and a school: no name is difficult and no event is described, so everyone can decode it. The white paint, filled again and again until it looks like snow, presents the stone as maintained, as if its past were a matter of care. That care is exactly what the text withholds: no word for war, no word for border, and a committee dissolved before the stone was set. My first reading: the stone is a memorial to reconciliation. The context changes that: a border was drawn, the railway line was closed, and a crowd approved without being asked. The inscription works because it can be read without that knowledge, and that is the difficulty. The question I cannot yet answer: would the crowd have approved the same text if it were written in full? For the context I used the BBC history pages on the border and the railway line and the bpb.",
+				"criteria": [
+					"Mindestens zwei Gestaltungsmittel der Inschrift werden benannt und gedeutet.",
+					"Der Einfluss des Hintergrundwissens auf die Deutung wird an einer Stelle sichtbar gemacht.",
+					"Der Deutungsweg wird offengelegt: frühere Annahme, neue Information, verbleibende Frage."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "timeline",
+				"caption": "Vom Text zum Kontext",
+				"language": "en",
+				"pieces": [
+					{
+						"id": "inscription",
+						"label": "What it says",
+						"note": "Was der Text wörtlich nennt und wie er es anordnet und gestaltet."
+					},
+					{
+						"id": "silence",
+						"label": "What it hides",
+						"note": "Was über Zeit, Ort und Machtverhältnisse nicht gesagt wird."
+					},
+					{
+						"id": "context",
+						"label": "What the context adds",
+						"note": "Das Hintergrundwissen aus verlässlichen Quellen und seine Folgen."
+					}
+				]
+			},
+			"goals": [
+				{
+					"label": "Which knowledge changes the way you read the stone?",
+					"explanation": "Hintergrundwissen zu Grenze, Eisenbahnlinie und Gremium macht aus einer Gedenktafel ein Dokument mit Verantwortungsgeschichte.",
+					"answer": "context"
+				},
+				{
+					"label": "Which words does the inscription avoid on purpose?",
+					"explanation": "Weder Krieg noch Grenze werden genannt; genau diese Auslassung macht den Text lesbar und undurchdringlich zugleich.",
+					"answer": "silence"
+				},
+				{
+					"label": "Which words and design choices make the inscription readable for anyone?",
+					"explanation": "Namenlose Daten und Orte, niedrige Form und gepflegte Schrift lassen jeden Leser ankommen, ohne Vorwissen zu verlangen.",
+					"answer": "inscription"
+				}
+			]
+		}
+	}
+]
