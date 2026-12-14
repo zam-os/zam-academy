@@ -7,7 +7,7 @@ export default defineConfig({
   base: "/informatik-bos-12/",
   plugins: [viteSingleFile()],
   server: {
-    port: 5405,
+    port: 5407,
     open: false,
   },
   build: {
