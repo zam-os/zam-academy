@@ -1,0 +1,1592 @@
+[
+	{
+		"id": "dbos12-gegenwartssprache-konflikte",
+		"stage": "sprache",
+		"title": "Konfliktfelder der Gegenwartssprache",
+		"skill": "Untersuche Konfliktfelder der Gegenwartssprache, etwa zwischen Erwartungen an geschlechtergerechtes, förmliches und mehrsprachig geprägtes Schreiben, und begründe deine Haltung zum Gebrauch der Standardsprache.",
+		"bindings": [
+			"4.1"
+		],
+		"paragraphs": [
+			"Aktuelle sprachliche Konflikte entstehen dort, wo Gruppen unterschiedliche Erwartungen an das Sprechen und Schreiben verbinden. In der Schule zeigen sie sich etwa in der Debatte um geschlechtergerechte Formen, um das Verhältnis von Dialekt und Standardsprache, um mehrsprachig geprägte Wendungen im Unterricht und um die Erwartung, politische Positionen sprachlich deutlich zu markieren. Wer solche Konflikte untersuchen will, trennt drei Ebenen: erstens die Erwartung, die an eine sprachliche Form gestellt wird, zweitens die Position, die ein Text vertritt, und drittens die Wirkung, die diese Position bei den Adressierten auslöst. Erst diese Trennung macht deutlich, dass eine Form nicht für sich genommen richtig oder falsch ist, sondern dass ihre Bewertung an einer Erwartung hängt. Erst das Sprachbewusstsein, das zwischen Anspruch und tatsächlicher Verständlichkeit unterscheidet, erlaubt es, das Konfliktpotenzial von Sprachstilen zu erkennen: Eine Form kann Nähe herstellen und zugleich ausgrenzen, sie kann Autorität signalisieren und zugleich verständlich bleiben. Für die eigene Produktion heißt das: Du wählst eine Form bewusst, benennst ihre Wirkung und vermeidest Formen, die Menschen ohne Grund ausschließen.",
+			"Am Beispiel des Schulforums im Material wird das Verfahren sichtbar. Der Aushang legt fest, dass offizielle Schreiben der Schule Paarformen oder neutrale Formen verwenden und keine Sonderzeichen im Wortinneren, und begründet das mit dem amtlichen Regelwerk und der Lesbarkeit. Darauf reagieren drei Beiträge: eine Frage nach der Reichweite der Regel, ein Hinweis aus der Schülerzeitung, die bisher den Doppelpunkt nutzt, und die Klarstellung der Schulleiterin. Erwartung: Die Schule erwartet von amtlichen Texten Regelkonformität und Lesbarkeit. Position: Der Aushang hält Paarformen und neutrale Formen für den angemessenen Weg, alle anzusprechen. Wirkung: Die Beiträge reagieren nicht auf denselben Punkt, sondern auf unterschiedliche Erfahrungen und Erwartungen. Analyse: Der Konflikt liegt weniger in der Frage, welche Form korrekt ist, als in der Frage, wer für welchen Bereich eine Form verbindlich festlegen darf. Konsequenz für das eigene Schreiben: Du wählst eine Form, die zum Anlass passt, begründest sie und wertest andere Formen nicht pauschal ab."
+		],
+		"material": "Erfundenes Schulforum der Berufsoberschule Nordstadt (Beispieltext)\nAushang »Regeln für amtliche Schreiben der Schule«: In Ausschreibungen, Protokollen und offiziellen Mitteilungen verwenden wir Paarformen (Schülerinnen und Schüler) oder neutrale Formen (Lehrkräfte, Studierende). Sonderzeichen im Wortinneren wie Sternchen oder Doppelpunkt (Schüler*innen, Schüler:innen) verwenden wir in diesen Schreiben nicht. Die Regel orientiert sich am amtlichen Regelwerk der deutschen Rechtschreibung, das solche Zeichen nicht vorsieht, und soll die Dokumente eindeutig und gut lesbar halten.\nDiskussionsbeiträge im Forum:\nMira: »Gilt die Regel auch für die Rundschreiben an alle Klassen? Für mich ist entscheidend, dass sich alle angesprochen fühlen, die gemeint sind.«\nJonatan: »In der Schülerzeitung haben wir bisher den Doppelpunkt benutzt. Viele von uns fühlen sich damit eher angesprochen. Gilt die Regel jetzt auch für uns?«\nFrau Dr. İnal, Schulleiterin: »Die Regel betrifft nur amtliche Schreiben der Schule. Sie richtet sich gegen niemanden, sie soll sicherstellen, dass unsere Dokumente den amtlichen Regeln entsprechen und gut lesbar sind. Was ihr in der Schülerzeitung oder untereinander schreibt, bleibt davon unberührt.«\nArbeitsauftrag: Welche Erwartung, welche Position und welche Wirkung lässt sich an den vier Texten jeweils belegen? Wo entsteht Konfliktpotenzial, und welche Formulierung wäre in deinem eigenen Bericht angemessen?",
+		"materialLabel": "Schulforum mit Aushang und drei Beiträgen (Beispieltexte, erfunden)",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Trenne bei jedem Sprachkonflikt Erwartung, Position und Wirkung: Erst dieser Blick zeigt, ob eine Form nur ungewohnt ist oder ob sie Menschen ohne Grund ausschließt.",
+		"lehrplan": "D12 · 4.1",
+		"check": {
+			"wrong": "Ob die Form der Standardsprache entspricht; sonst gilt sie als Fehler.",
+			"explanation": "Bei einem Sprachkonflikt prüfst du zuerst, welche Erwartung an eine Form gestellt wird und wie sie tatsächlich wirkt. Ob eine Form angemessen ist, hängt von Anlass und Adressatenkreis ab, nicht nur von der Standardsprache."
+		},
+		"cases": [
+			{
+				"prompt": "Was zeigt die Regel im Aushang über die Erwartung der Schule an amtliche Texte?",
+				"options": [
+					"Dass amtliche Dokumente regelkonform und gut lesbar sein sollen.",
+					"Dass im Unterricht nur noch Paarformen gesprochen werden dürfen.",
+					"Dass Personen in Schreiben gar nicht mehr genannt werden sollen."
+				],
+				"answer": "Dass amtliche Dokumente regelkonform und gut lesbar sein sollen.",
+				"feedback": "Der Aushang begründet die Regel mit dem amtlichen Regelwerk und der Lesbarkeit. Die beiden anderen Antworten unterstellen Folgen, die im Text nicht stehen: eine Vorschrift für das Sprechen im Unterricht und einen Verzicht auf Personenbezeichnungen."
+			},
+			{
+				"prompt": "Warum reagieren die drei Diskussionsbeiträge nicht auf denselben Punkt?",
+				"options": [
+					"Weil sie von unterschiedlichen Erfahrungen und Erwartungen an Sprache ausgehen.",
+					"Weil nur Frau Dr. İnal die Regel richtig verstanden hat.",
+					"Weil die Beiträge absichtlich kurz gehalten sind, um im Forum nicht zu lang zu erscheinen."
+				],
+				"answer": "Weil sie von unterschiedlichen Erfahrungen und Erwartungen an Sprache ausgehen.",
+				"feedback": "Mira fragt nach der Reichweite der Regel, Jonatan spricht aus der Erfahrung der Schülerzeitung, die Schulleiterin aus dem Zweck amtlicher Schreiben. Erst diese unterschiedlichen Bezugsrahmen zeigen, wo das Konfliktpotenzial liegt."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Analysiere die vier Texte im Material mit dem Dreischritt Erwartung, Position, Wirkung. Lege für jeden Text eine Zeile an: Welche Erwartung wird sichtbar oder vorausgesetzt, welche Position vertritt der Text, und welche Reaktion erwartet die Verfasserin oder der Verfasser? Markiere im Aushang zusätzlich die Formulierung, an der sich die Debatte entzündet, und begründe deine Auswahl mit einem Satz.",
+				"model": "Der Aushang erwartet, dass amtliche Texte regelkonform und gut lesbar sind; seine Position ist, dass Paarformen und neutrale Formen dafür genügen; er soll Verbindlichkeit für alle offiziellen Schreiben schaffen. Miras Beitrag zeigt die Erwartung, dass sich alle angesprochen fühlen, und die Position, dass die Reichweite der Regel geklärt werden muss; sie erwartet eine Antwort der Schulleitung. Jonatan erwartet, dass die Schülerzeitung ihre eigene Form behalten darf, und vertritt die Position, dass der Doppelpunkt für viele ansprechender ist; er will eine Ausnahme erreichen. Frau Dr. İnal erwartet Verständnis für den Zweck der Regel und vertritt die Position, dass sie nur amtliche Schreiben betrifft; ihre Antwort soll den Konflikt begrenzen. Die Debatte entzündet sich an dem Satz, dass Sonderzeichen im Wortinneren nicht verwendet werden, weil er zunächst offenlässt, ob er auch für Texte der Schülerinnen und Schüler gilt. Genau hier treffen unterschiedliche Erwartungen aufeinander.",
+				"criteria": [
+					"Jeder der vier Texte ist mit Erwartung, Position und Wirkung erfasst",
+					"Die kritische Formulierung im Aushang ist markiert und begründet",
+					"Die Analyse unterscheidet Form und Wirkung statt nur zu bewerten"
+				]
+			},
+			"2": {
+				"prompt": "Die Schulleitung ergänzt den Aushang: Die Regel gilt für amtliche Schreiben, die Schülerzeitung entscheidet selbst über ihre Form. Du schreibst für den Jahresbericht der Schule einen kurzen Text, der die ergänzte Regel erklärt. Lege selbst fest, welche Erwartung du für wichtig hältst, wie viel Platz du der Frage der Verständlichkeit gibst und mit welchem sprachlichen Mittel du überzeugst. Begründe deine Haltung an mindestens zwei Stellen, ohne eine Sprachform grundsätzlich abzuwerten.",
+				"model": "Ich halte die Erwartung, dass sich alle angesprochen fühlen, für ebenso wichtig wie die Regelkonformität amtlicher Texte. Deshalb beginne ich mit dem, was die ergänzte Regel leistet: Amtliche Schreiben bleiben einheitlich und gut lesbar, und mit Paarformen wie »Schülerinnen und Schüler« oder neutralen Formen wie »Lehrkräfte« sind dennoch alle genannt. An zweiter Stelle nehme ich Jonatans Einwand ausdrücklich auf: Die Schülerzeitung behält ihre eigene Form, weil sie kein amtliches Schreiben ist und ihre Leserschaft anders anspricht. Als sprachliches Mittel nutze ich die Gegenüberstellung von »amtlich« und »eigenständig«, die beide Bereiche klar trennt, statt einen davon abzuwerten. So bleiben beide Seiten sichtbar, und der Text beendet die Debatte nicht mit einem Urteil über eine Sprachform.",
+				"criteria": [
+					"Die eigene Gewichtung der Erwartungen ist benannt und begründet",
+					"Mindestens zwei Stellen des Berichts sind sprachlich begründet",
+					"Keine Sprachform wird grundsätzlich abgewertet"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Drei Reaktionen auf eine Sprachregel",
+			"steps": [
+				{
+					"label": "Förmlich",
+					"text": "Regel und Rückmeldung",
+					"detail": "Wer der Erwartung der Öffentlichkeit folgt, hält die Form verbindlich und schafft Eindeutigkeit, verliert dabei aber Nähe.",
+					"blocks": [
+						{
+							"text": "Eine Form für amtliche Texte",
+							"label": "Erwartung",
+							"tone": "subject"
+						},
+						{
+							"text": "Verbindliche Form",
+							"label": "Position",
+							"tone": "predicate"
+						},
+						{
+							"text": "Eindeutigkeit statt Nähe",
+							"label": "Wirkung",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Locker",
+					"text": "Nähe durch eigene Form",
+					"detail": "Wer die Alltagssprache der Gruppe zulässt, schafft Akzeptanz und riskiert, dass die Verbindlichkeit des Textes sinkt.",
+					"blocks": [
+						{
+							"text": "Eigene Formen zulassen",
+							"label": "Erwartung",
+							"tone": "subject"
+						},
+						{
+							"text": "Sichtbare Vielfalt",
+							"label": "Position",
+							"tone": "predicate"
+						},
+						{
+							"text": "Nähe und Akzeptanz",
+							"label": "Wirkung",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Spaltend",
+					"text": "Regel ohne Grenze",
+					"detail": "Wer eine Form für alle Fälle verlangt, erzeugt eine klare Linie und genau dort beginnt das Konfliktpotenzial.",
+					"blocks": [
+						{
+							"text": "Form für alle Fälle",
+							"label": "Erwartung",
+							"tone": "subject"
+						},
+						{
+							"text": "Einheit ohne Spielraum",
+							"label": "Position",
+							"tone": "predicate"
+						},
+						{
+							"text": "Ausgrenzung droht",
+							"label": "Wirkung",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Wer verlangt was von wem?",
+						"label": "Leitfrage",
+						"tone": "subject"
+					},
+					{
+						"text": "Erwartung, Position, Wirkung",
+						"label": "Drei Ebenen",
+						"tone": "predicate"
+					},
+					{
+						"text": "Welche Form stößt wen ab?",
+						"label": "Konflikt",
+						"tone": "detail"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "dbos12-meinungsbildung-strategien",
+		"stage": "sprache",
+		"title": "Sprachliche Strategien der Meinungsbildung",
+		"skill": "Analysiere Framing, Polarisierung, Emotionalisierung und Bildlichkeit in digitalen Medienformaten und erkläre, wie sprachliche Mittel Meinung lenken.",
+		"bindings": [
+			"4.1"
+		],
+		"paragraphs": [
+			"Sprachliche Strategien der Meinungsbildung wirken nicht als einzelne Schlagworte, sondern als Muster, das ein Text aufbaut. Framing legt fest, welcher Aspekt eines Themas überhaupt sichtbar wird und unter welcher Überschrift er erscheint; Polarisierung ordnet Positionen in ein Gegenschema von uns gegen sie; Emotionalisierung ersetzt Argumente durch Stimmungswörter; Bildlichkeit überträgt eine Aussage in anschauliche Metaphern und macht sie damit einprägsam. In digitalen Formaten wie Beiträgen, Kurzvideos und Karussells arbeiten diese Strategien eng zusammen, weil das Format Kürze, Wiederholung und eine klar zugespitzte Aussage belohnt. Wer sie analysiert, sucht nicht nach einzelnen suggestiven Wörtern, sondern beantwortet vier Fragen: Wie ist der Rahmen gesetzt, welche Zuspitzung baut der Text auf, wodurch wird Gefühl erzeugt, und welches Bild ersetzt die Prüfung durch die Quelle? Diese Analyse schafft die Voraussetzung für verantwortliches Handeln: Erst wenn die Mechanik der Lenkung sichtbar ist, kannst du einen Beitrag teilen, kommentieren oder selbst verfassen, ohne seine Wirkung ungeprüft weiterzutragen.",
+			"Am Beispielbeitrag im Material lässt sich die Analyse an vier Textstellen durchführen. Der Titel setzt den Rahmen, weil er Bildung nicht als Frage des Lernens, sondern als Frage des Wohlstands darstellt. Der erste Satz polarisiert mit »Wir zahlen, sie experimentieren« und stellt zahlende Familien gegen Schulen, die angeblich nur experimentieren. Der Mittelteil emotionalisiert mit den Wörtern allein, zerstört und bedroht, und die Angabe, jeder dritte Schulabgänger finde keinen Ausbildungsplatz, wirkt wie eine Tatsache, obwohl keine Quelle genannt wird. Die Metapher vom leeren Tisch am Ende macht ein Bild zum Argument. Ergebnis: Der Beitrag liefert keine überprüfbaren Belege, sondern eine Stimmung, die man übernehmen kann. Daraus folgt die Konsequenz für die eigene Meinungsbildung: Teile nur, wenn du die Aussage in eigenen Worten wiedergeben kannst und die zentrale Behauptung unabhängig geprüft hast; schreibe selbst Meinungstexte, die eine überprüfbare Angabe und eine Gegenposition zulassen."
+		],
+		"material": "Erfundener Kurzbeitrag eines erfundenen Kanals »Stadtgedanken« (Beispieltext)\nTitel: »Unser Wohlstand oder ihr Bildungschaos«\nText: »Wir zahlen, sie experimentieren: Während unsere Familien jeden Monat für Nachhilfe aufkommen, schaffen manche Schulen die Hausaufgaben einfach ab. Wer kein Geld für Nachhilfe hat, bleibt allein. Dieses Chaos zerstört, was Generationen aufgebaut haben, und bedroht die Zukunft unserer Kinder. Schon heute findet angeblich jeder dritte Schulabgänger keinen Ausbildungsplatz. Am Ende bleibt ein leerer Tisch. Wer diesen Beitrag teilt, schützt unsere Kinder.«\nBildzeile: Ein leerer Schultisch, darauf ein Stapel teurer Nachhilfebücher.\nAnzahl der Kommentare: 84. Anzahl der geteilten Beiträge: über zehntausend.\nHinweis des Kanals: »Kommentare bitte kurz halten. Andere Meinungen sind gewünscht, solange sie den Ton wahren.«\nArbeitsauftrag: Analysiere den Beitrag nach Framing, Polarisierung, Emotionalisierung und Bildlichkeit. Notiere für jede Strategie die Textstelle, das eingesetzte Mittel und die Wirkung auf die Lesenden.",
+		"materialLabel": "Kurzbeitrag eines fiktiven Kanals mit Bildzeile (Beispieltext, erfunden)",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Prüfe jeden meinungsbildenden Beitrag in vier Schritten: Was setzt den Rahmen, was spitzt zu, was erzeugt Gefühl, welches Bild trägt die Aussage?",
+		"lehrplan": "D12 · 4.1",
+		"check": {
+			"wrong": "Es setzt Gefühle an die Stelle von Argumenten.",
+			"explanation": "Framing setzt den Rahmen: Es bestimmt, welcher Aspekt eines Themas sichtbar wird und unter welcher Überschrift. Gefühle an die Stelle von Argumenten zu setzen ist Emotionalisierung, eine andere Strategie."
+		},
+		"cases": [
+			{
+				"prompt": "Wie setzt der Titel den Rahmen des Beitrags?",
+				"options": [
+					"Er legt Bildung als Verteilung von Wohlstand fest und nicht als Frage nach Lernen.",
+					"Er stellt das Thema Bildung neutral in den Mittelpunkt, weil er keine Person nennt.",
+					"Er verschiebt das Thema auf die Qualität der Schulbücher, die im Bild zu sehen sind."
+				],
+				"answer": "Er legt Bildung als Verteilung von Wohlstand fest und nicht als Frage nach Lernen.",
+				"feedback": "Der Gegensatz zwischen Wohlstand und Bildungschaos legt fest, in welchem Rahmen das Thema gelesen wird. Neutral wäre nur, wenn der Titel ohne Wertung auskäme, und um die Qualität von Büchern geht es im Beitrag an keiner Stelle."
+			},
+			{
+				"prompt": "Welche Wirkung hat die Bildzeile im Zusammenspiel mit dem Text?",
+				"options": [
+					"Sie macht die Aussage anschaulich, ohne sie zu belegen, und damit einprägsam.",
+					"Sie liefert den fehlenden Nachweis, weil Bilder schwerer zu fälschen sind.",
+					"Sie schwächt die Wirkung, weil sie die Textaussage nur wiederholt."
+				],
+				"answer": "Sie macht die Aussage anschaulich, ohne sie zu belegen, und damit einprägsam.",
+				"feedback": "Das Bild ersetzt die Prüfung durch die Quelle durch ein Gefühl: Der leere Tisch wirkt wie ein Beweis, obwohl er nur eine Stimmung transportiert. Es belegt nichts und es wiederholt die Aussage nicht, es verankert sie emotional."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Führe die Vier-Schritt-Analyse am Beitrag aus dem Material durch. Markiere für jeden der Schritte Framing, Polarisierung, Emotionalisierung und Bildlichkeit genau eine Textstelle im Beitrag und notiere daneben das eingesetzte Mittel und die erwartete Wirkung. Formuliere zum Schluss in einem Satz die Kernaussage, die der Beitrag ohne die Wirkung der Mittel behauptet.",
+				"model": "Framing: Der Titel legt den Rahmen fest, indem er Wohlstand und Bildungschaos als Gegensätze setzt; Bildung erscheint als Frage des Geldes, nicht des Lernens. Polarisierung: »Wir zahlen, sie experimentieren« stellt zahlende Familien gegen Schulen, die angeblich nur experimentieren; ein Wir steht gegen ein Sie. Emotionalisierung: Die Wörter allein, zerstört und bedroht verleihen der Aussage Dringlichkeit, ohne dass ein Beleg folgt; die Zahl zum Ausbildungsplatz wird mit »angeblich« eingeführt und nennt keine Quelle. Bildlichkeit: Der leere Tisch am Ende und das Bild mit den teuren Büchern machen den Verlust anschaulich und verankern die Stimmung. Kernaussage ohne die Mittel: Wenn Schulen auf Hausaufgaben verzichten, haben Familien, die Nachhilfe bezahlen können, einen Vorteil. Diese Aussage ist prüfbar, die Darstellung legt sie aber als selbstverständlich nahe.",
+				"criteria": [
+					"Für jede der vier Strategien ist eine Textstelle markiert",
+					"Mittel und erwartete Wirkung sind je Strategie notiert",
+					"Die Kernaussage ist ohne die Mittel formuliert"
+				]
+			},
+			"2": {
+				"prompt": "Du willst zum selben Thema einen eigenen Beitrag verfassen, der Meinung bildet, ohne zu lenken. Entwirf Titel, Text von etwa achtzig Wörtern und Bildzeile. Lege selbst fest, welche Haltung du vertrittst, mit welchen Mitteln du sie sichtbar machst und wo du eine überprüfbare Angabe einbaust. Begründe in drei Sätzen, warum dein Beitrag die genannten Strategien nicht gegenläufig nutzt.",
+				"model": "Titel: »Bildung braucht Zeit, nicht nur Geld«. Text: »Nach einer Umfrage unserer Klasse vom März arbeiten 14 von 26 Mitschülerinnen und Mitschülern mehr als acht Stunden pro Woche neben der Schule. Diese Zeit fehlt für Hausaufgaben. Ich halte es deshalb für sinnvoll, mehr Übungszeit in den Unterricht zu legen, damit der Lernerfolg nicht davon abhängt, ob eine Familie Nachhilfe bezahlen kann. Wer anderer Meinung ist: Wie sollen Jugendliche mit Nebenjob sonst üben?« Bildzeile: Ein Klassenraum am Nachmittag, zwei Schülerinnen arbeiten an einem Tisch. Meine Haltung ist, dass Übungszeit nicht vom Geldbeutel der Familie abhängen sollte. Ich stelle keine Gruppe gegen eine andere und nutze ein Bild, das nur die Situation zeigt, statt eine Stimmung zu erzeugen. Die überprüfbare Angabe ist die Umfrage mit Datum und Zahlen; jeder kann nachfragen, wie sie erhoben wurde.",
+				"criteria": [
+					"Titel, Text und Bildzeile sind vollständig entworfen",
+					"Die Haltung ist mit einer überprüfbaren Angabe verbunden",
+					"Die Begründung benennt, welche Strategien der Beitrag nicht nutzt"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Vier Mittel, vier Wirkungen",
+			"steps": [
+				{
+					"label": "Framing",
+					"text": "Rahmen legt fest, was sichtbar wird",
+					"detail": "Ein Rahmen hebt einen Aspekt des Themas hervor und lässt andere im Hintergrund. Damit entscheidet die Überschrift mit, welche Lesart die Lesenden übernehmen.",
+					"blocks": [
+						{
+							"text": "Ein Aspekt wird sichtbar",
+							"label": "Mittel",
+							"tone": "subject"
+						},
+						{
+							"text": "Andere Aspekte fallen weg",
+							"label": "Wirkung",
+							"tone": "predicate"
+						},
+						{
+							"text": "Leser folgen dem Rahmen",
+							"label": "Risiko",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Polarisierung",
+					"text": "Zwei Gruppen, ein Gegensatz",
+					"detail": "Das Gegenschema trennt die Lesenden in ein Wir und ein Sie und lässt nur eine Position als vertretbar erscheinen.",
+					"blocks": [
+						{
+							"text": "Wir gegen sie",
+							"label": "Mittel",
+							"tone": "subject"
+						},
+						{
+							"text": "Zuspitzung statt Prüfung",
+							"label": "Wirkung",
+							"tone": "predicate"
+						},
+						{
+							"text": "Abweichung wirkt falsch",
+							"label": "Risiko",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Emotionalisierung",
+					"text": "Gefühl trägt die Aussage",
+					"detail": "Stimmungswörter und Bilder ersetzen die Argumentation durch eine Stimmung, die sich leichter teilen lässt als eine geprüfte Aussage.",
+					"blocks": [
+						{
+							"text": "Stimmungswörter und Bild",
+							"label": "Mittel",
+							"tone": "subject"
+						},
+						{
+							"text": "Stimmung statt Beleg",
+							"label": "Wirkung",
+							"tone": "predicate"
+						},
+						{
+							"text": "Teilen ohne Prüfung",
+							"label": "Risiko",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Wie lenkt der Beitrag?",
+						"label": "Leitfrage",
+						"tone": "subject"
+					},
+					{
+						"text": "Mittel und Wirkung suchen",
+						"label": "Vorgehen",
+						"tone": "predicate"
+					},
+					{
+						"text": "Welche Prüfung fehlt?",
+						"label": "Frage",
+						"tone": "detail"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "dbos12-kommunikationstheorie",
+		"stage": "sprache",
+		"title": "Kommunikationstheoretische Grundlagen anwenden",
+		"skill": "Wende Sprechakttheorie, die vier Seiten einer Nachricht und die Grundsätze von Watzlawick auf Gesprächsverhalten an und bewerte, woran eine Aussage scheitert.",
+		"bindings": [
+			"4.1"
+		],
+		"paragraphs": [
+			"Die kommunikationstheoretischen Modelle beschreiben, was in einer Äußerung geschieht, und nicht nur, was gesagt wird. Die Sprechakttheorie unterscheidet den lokutionären Akt, also das Äußern selbst, das heißt das, was gesagt wird, vom illokutionären Akt, also der Absicht, mit der etwas gesagt wird, und vom perlokutionären Akt, also der Wirkung auf die Hörenden. Das Kommunikationsquadrat von Schulz von Thun unterscheidet die vier Seiten einer Nachricht: den Sachinhalt, die Selbstoffenbarung, die Beziehung und den Appell; jede Äußerung sendet auf allen vier Seiten zugleich. Die Axiome von Watzlawick ergänzen diese Sicht, etwa um die Einsicht, dass man nicht nicht kommunizieren kann, und um die Unterscheidung von Inhalts- und Beziehungsaspekt, wobei der Beziehungsaspekt bestimmt, wie der Inhalt verstanden wird. Für die Analyse heißt das: Du prüfst nicht nur, ob der Inhalt richtig ist, sondern ob die Illokution zur Situation passt, ob die Beziehungsebene stimmt und ob die beabsichtigte Wirkung eintritt. Erst diese mehrfache Prüfung macht sichtbar, warum ein Gespräch gelingt oder misslingt, und sie wird zur Grundlage für die Planung des eigenen Sprachhandelns.",
+			"Am erfundenen Dialog im Material lässt sich zeigen, wie die Modelle denselben Vorgang erklären. Mira sagt zu Jonas: »Du hast das wieder nicht gemacht.« Die Worte klingen nach einer Feststellung, illokutionär ist die Äußerung aber ein Vorwurf. Nach Schulz von Thun sagt der Satz auf der Beziehungsseite »Ich halte dich für unzuverlässig« und auf der Appellseite »Ändere das«; das Wort wieder macht aus einem Einzelfall ein Muster. Genau diese Beziehungsbotschaft löst Jonas' Gegenreaktion aus, weil er sie nicht annehmen will. Nach Watzlawick bestimmt hier der Beziehungsaspekt den Inhaltsaspekt: Beide streiten bald nicht mehr über die Aufgabe, sondern darüber, wer wen wie sieht. Schlussfolgerung: Das Gespräch misslingt nicht an den Fakten, sondern daran, dass Sach- und Beziehungsebene vermischt werden. Änderbar ist deshalb die Illokution: Aus dem Vorwurf wird eine Sachfrage, und der Dialog kann wieder auf der Sachebene ansetzen."
+		],
+		"material": "Fiktives Kursgespräch nach einer Gruppenarbeit (Beispieldialog, erfunden)\nMira: »Du hast das wieder nicht gemacht.«\nJonas: »Ich habe gestern bis halb zehn im Betrieb gearbeitet, das weißt du doch.«\nMira: »Wenn du keine Zeit hast, ist das dein Problem. Wir hängen jetzt alle hinterher.«\nJonas: »Dann redest du halt mit der Lehrkraft. Ich mache meinen Teil dann eben gar nicht mehr.«\nLehrerin Frau Sandner: »Stopp. Mira, was genau fehlt euch noch? Jonas, was brauchst du, um deinen Teil zu schaffen? Wir sprechen gleich über die Aufgabenverteilung, nicht über Personen.«\nBeobachtungsbogen (Arbeitsauftrag): Trage für jede Äußerung ein, welche Funktion sie hat (Auskunft, Aufforderung, Vorwurf, Verteidigung, Meta-Ebene), welche Illokution dahintersteht und welche der vier Seiten der Nachricht sie vor allem bedient. Formuliere anschließend einen Satz darüber, an welcher Stelle die Sachfrage hätte stehen müssen.",
+		"materialLabel": "Fiktives Kursgespräch mit Beobachtungsbogen (Beispieldialog, erfunden)",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Prüfe jede Äußerung auf drei Ebenen: Was wird gesagt, was ist beabsichtigt, und welche Beziehung signalisiert sie; dort, wo die Ebenen kippen, misslingt das Gespräch.",
+		"lehrplan": "D12 · 4.1",
+		"check": {
+			"wrong": "Die Wirkung, die die Äußerung beim Gegenüber auslöst.",
+			"explanation": "Der illokutionäre Akt ist die Handlung, die mit einer Äußerung vollzogen wird, etwa eine Bitte, ein Vorwurf oder ein Versprechen. Die wörtliche Bedeutung gehört zum lokutionären, die Wirkung beim Gegenüber zum perlokutionären Akt."
+		},
+		"cases": [
+			{
+				"prompt": "Was ist die Illokution von Jonas' Satz »Dann redest du halt mit der Lehrkraft«?",
+				"options": [
+					"Er weist Mira die Verantwortung für die weitere Klärung zu.",
+					"Er berichtet sachlich, welche Aufgabe noch offen ist.",
+					"Er bittet um Hilfe bei der Aufgabenverteilung."
+				],
+				"answer": "Er weist Mira die Verantwortung für die weitere Klärung zu.",
+				"feedback": "Der Satz klingt wie eine Anweisung, meint aber die Zurückweisung der Verantwortung. In der Sprechakttheorie ist die Illokution die Handlung, die mit der Äußerung vollzogen wird, und hier ist es die Verlagerung der Zuständigkeit auf Mira."
+			},
+			{
+				"prompt": "Warum greift die Lehrerin mit »nicht über Personen« die Meta-Ebene auf?",
+				"options": [
+					"Weil sie das Gespräch auf die zu lösende Aufgabe zurückführt, statt es weiterzuführen.",
+					"Weil sie den Dialog für beendet erklärt und die Gruppe entlässt.",
+					"Weil sie Mira auffordert, ihre Aussage über Jonas zu wiederholen."
+				],
+				"answer": "Weil sie das Gespräch auf die zu lösende Aufgabe zurückführt, statt es weiterzuführen.",
+				"feedback": "Die Lehrerin benennt die Art des Gesprächs und holt es damit auf eine andere Ebene. Das ist die klassische Funktion einer Meta-Botschaft: Sie unterbricht das Muster, ohne die Sachfrage zu beantworten, und schafft so den Raum für die eigentliche Klärung."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Arbeite das Beobachtungsbogen-Format Zeile für Zeile am Dialog durch. Schreibe für jede der fünf Äußerungen in einer Tabelle: Funktion der Äußerung, illokutionärer Akt, vor allem bediente Seite der Nachricht und erwartete Wirkung. Markiere anschließend die eine Stelle, an der eine Sachfrage die weitere Klärung ermöglicht hätte, und begründe deine Wahl in zwei Sätzen.",
+				"model": "Zeile eins, Mira: Funktion Vorwurf, illokutionärer Akt ist der Vorwurf, vor allem bediente Seite ist die Beziehung (»du bist unzuverlässig«), erwartete Wirkung ist Rechtfertigung. Zeile zwei, Jonas: Funktion Verteidigung, illokutionär ist die Zurückweisung des Vorwurfs mit Verweis auf seine Arbeitszeit, bediente Seite ist die Selbstoffenbarung (»ich habe viel zu tun«), Wirkung ist Abwehr. Zeile drei, Mira: Funktion Zurechtweisung, illokutionär ist die Zuschreibung der Verantwortung an Jonas, bediente Seite ist wieder die Beziehung, Wirkung ist eine Verschärfung. Zeile vier, Jonas: Funktion Drohung, illokutionär ist die Ankündigung, nicht mehr mitzuarbeiten, bediente Seite ist der Appell (»kümmere dich selbst«), Wirkung ist der Bruch. Zeile fünf, die Lehrerin: Funktion Meta-Ebene, illokutionär ist die Aufforderung zum Themenwechsel, bediente Seiten sind Sachinhalt und Appell, Wirkung ist die Rückführung des Gesprächs zur Aufgabe. Die Stelle, an der eine Sachfrage geholfen hätte, ist Zeile eins: Statt »Du hast das wieder nicht gemacht« hätte Mira fragen können, welcher Teil der Aufgabe noch offen ist und wer ihn bis wann übernimmt. Eine solche Frage spricht die Sachseite an und lässt Jonas keinen Anlass, sich zu verteidigen.",
+				"criteria": [
+					"Für jede der fünf Äußerungen sind Funktion, Illokution, Seite und Wirkung notiert",
+					"Die zentrale Stelle ist markiert und in zwei Sätzen begründet",
+					"Die Unterscheidung von lokutionärer und illokutionärer Bedeutung ist angewandt"
+				]
+			},
+			"2": {
+				"prompt": "In der Debatte im Kurs wird über ein neues Regelwerk gesprochen, das eure Arbeitsweise verändert. Plane deinen eigenen Beitrag in drei Schritten: Bestimme die gewünschte Wirkung, wähle die dazu passende Illokution, und formuliere die Äußerung so, dass die Sachebene im Vordergrund bleibt und die Beziehungsebene stabil bleibt. Trage deine Planung in drei Sätzen vor und begründe, warum du eine Sachfrage der Zuspitzung vorziehst.",
+				"model": "Meine gewünschte Wirkung ist, dass die Gruppe die neue Regel als klare Orientierung versteht und Einwände offen anspricht, ohne dass daraus ein persönlicher Konflikt entsteht. Dazu wähle ich die Illokution einer begründeten Bitte, nicht einer Anweisung, weil eine Bitte die anderen einbezieht und ihnen einen Grund gibt, zuzustimmen. Meine Formulierung lautet: »Können wir die Aufgabenverteilung heute festlegen, damit jede Person einen festen Teil übernimmt und wir am Freitag alles fertig haben? Ich schlage vor, dass wir die Liste gemeinsam zu Beginn eintragen.« Ich ziehe die Sachfrage der Zuspitzung vor, weil ein Konflikt über Personen die Arbeit an der Aufgabe blockiert, während die Sachfrage eine gemeinsame Entscheidung in der verfügbaren Zeit ermöglicht.",
+				"criteria": [
+					"Die gewünschte Wirkung ist als erster Planungsschritt benannt",
+					"Die gewählte Illokution ist mit einer Begründung versehen",
+					"Die Formulierung hält die Sachebene im Vordergrund"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Drei Modelle, ein Dialog",
+			"steps": [
+				{
+					"label": "Sprechakt",
+					"text": "Sagen, meinen, bewirken",
+					"detail": "Jede Äußerung erfüllt drei Aufgaben zugleich. Der Sprechakt trennt sie, damit du prüfen kannst, ob Absicht und tatsächliche Wirkung zusammenpassen.",
+					"blocks": [
+						{
+							"text": "Was gesagt wird",
+							"label": "Lokution",
+							"tone": "subject"
+						},
+						{
+							"text": "Was beabsichtigt ist",
+							"label": "Illokution",
+							"tone": "predicate"
+						},
+						{
+							"text": "Was beim Hörer ankommt",
+							"label": "Perlokution",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Nachricht",
+					"text": "Vier Seiten jeder Botschaft",
+					"detail": "Jede Äußerung sendet zugleich einen Sachinhalt, eine Selbstoffenbarung, einen Hinweis auf die Beziehung und einen Appell. Welche Seite beim Gegenüber ankommt, entscheidet, wie die Äußerung verstanden wird.",
+					"blocks": [
+						{
+							"text": "Worüber informiert wird",
+							"label": "Sachinhalt",
+							"tone": "subject"
+						},
+						{
+							"text": "Was ich von mir zeige",
+							"label": "Selbstoffenbarung",
+							"tone": "predicate"
+						},
+						{
+							"text": "Wie ich zu dir stehe, was du tun sollst",
+							"label": "Beziehung und Appell",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Grundsätze",
+					"text": "Kommunikation findet immer statt",
+					"detail": "Auch Schweigen und Verhalten wirken auf die Bedeutung einer Äußerung. Wer das übersieht, erklärt ein misslungenes Gespräch allein mit dem Wortlaut.",
+					"blocks": [
+						{
+							"text": "Auch Schweigen wirkt",
+							"label": "Grundsatz",
+							"tone": "subject"
+						},
+						{
+							"text": "Verhalten und Kontext zählen",
+							"label": "Bedeutung",
+							"tone": "predicate"
+						},
+						{
+							"text": "Die Sache trägt nicht allein",
+							"label": "Folge",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Wer sagt was zu wem?",
+						"label": "Leitfrage",
+						"tone": "subject"
+					},
+					{
+						"text": "Drei Ebenen im Gespräch",
+						"label": "Ansätze",
+						"tone": "predicate"
+					},
+					{
+						"text": "Wo kippt die Verständigung?",
+						"label": "Frage",
+						"tone": "detail"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "dbos12-textkohaerenz-prozeduren",
+		"stage": "sprache",
+		"title": "Textprozeduren und Textkohärenz",
+		"skill": "Analysiere Texte nach Textprozeduren, Kohäsionsmitteln und Kohärenz und übertrage das Verfahren auf eigene Texte, damit die Argumentation bis zum Schluss trägt.",
+		"bindings": [
+			"4.2"
+		],
+		"paragraphs": [
+			"Textkohärenz bezeichnet den inhaltlichen und logischen Zusammenhang eines Textes: Die Leserin kann jeden Satz an das Vorherige anschließen und erkennt, wie die Gedanken zusammenhängen. An der Textoberfläche zeigen ihn Kohäsionsmittel wie Verweiswörter, Pronomen, Wiederholungen und Konjunktionen; die Kohärenz selbst ist der Sinnzusammenhang dahinter, der trotz solcher Mittel fehlen kann. Textprozeduren sind wiederkehrende Formulierungsmuster, mit denen ein Text eine bestimmte Teilaufgabe erledigt: einen Gedanken einleiten (»Zunächst geht es um …«), begründen (»…, weil …«), einräumen (»Zwar …, aber …«), folgern (»Daraus folgt …«) oder zusammenfassen. Ein Text kann inhaltlich tragfähig sein und trotzdem auseinanderfallen, wenn diese Verbindungen fehlen: Die Leserin findet keine Anknüpfung, kann den Bezug eines Pronomens nicht auflösen und erkennt nicht, warum ein neuer Gedanke eingeführt wird. Auf der Ebene der Abschnitte wirken außerdem die Themenentfaltung, also etwa erzählend, erklärend oder argumentierend, Signale für Themenwechsel und Rückbezüge auf den Textanfang. Für die Textproduktion heißt das: Du wählst eine Entfaltung, die zu deinem Textzweck passt, hältst sie durch und nutzt an den Übergängen passende Textprozeduren. Daran lässt sich überprüfen, ob der Text die Leserin bis zum Schluss mitführt.",
+			"Am Forumsbeitrag im Material lässt sich die Kohärenzprüfung zeigen. Der Text kündigt einen Vorschlag an, springt dann ohne Signal zur Fällung der Bäume, fordert die Schulleitung auf, »etwas dagegen« zu tun, wechselt wieder ohne Signal zur Fläche hinter dem Fahrradständer und endet mit »Wie gesagt, wir hätten da einen Vorschlag«. Dieser Rückbezug verweist auf einen Vorschlag, der nur nebenbei als Möglichkeit auftaucht (»Dort könnten mehrere Sitzmöglichkeiten entstehen«) und nie als Vorschlag benannt wird; an dieser Stelle bricht die Kohärenz. Unklar bleibt auch, worauf sich »dagegen« bezieht: auf das Anheben des Asphalts oder auf das Fällen der Bäume? Zweiter Befund: Der Beitrag verfolgt eine argumentierende Entfaltung, denn er will die Schulleitung zu einer Handlung bewegen; er verlässt sie aber, wenn er die Fläche nur beschreibt, und mit dem Satz über den Weltuntergang, der weder begründet noch folgert. Konsequenz: Der Text wird nicht durch zusätzliche Inhalte gerettet, sondern durch drei gezielte Eingriffe: den Vorschlag am Anfang ausdrücklich nennen, die Übergänge mit Textprozeduren wie »Ein zweiter Grund ist …« markieren und am Schluss die geforderte Handlung benennen."
+		],
+		"material": "Fiktiver Forumsbeitrag (Beispieltext, erfunden)\nTitel: »Unser Vorschlag für die Schulhofgestaltung«\nText: »Wir haben lange darüber gesprochen und möchten einen Vorschlag machen. Die Bäume am Rand des Hofes werden gerade entfernt, weil die Wurzeln den Asphalt anheben. Das ist ein Problem, das uns alle betrifft, und die Schulleitung sollte etwas dagegen tun. Die Fläche hinter dem Fahrradständer ist ohnehin kaum sinnvoll genutzt. Dort könnten mehrere Sitzmöglichkeiten entstehen, am besten aus Holz. Ein Baum, der stehen bleibt, ist auch kein Weltuntergang. Wie gesagt, wir hätten da einen Vorschlag.«\nArbeitsauftrag: Markiere im Beitrag alle Verweiswörter, Pronomen und Rückbezüge und löse jeden Bezug auf. Bestimme anschließend, welche Themenentfaltung der Text verfolgt, an welchen Stellen er sie verlässt, und formuliere drei Änderungen, die den Text kohärent machen.",
+		"materialLabel": "Fiktiver Forumsbeitrag mit Kohärenz-Auftrag (Beispieltext, erfunden)",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Prüfe jeden Text zweimal: einmal die Verweise und Themenwechsel, einmal die durchgehende Themenentfaltung und die Textprozeduren an den Übergängen; erst danach entscheidest du über zusätzliche Inhalte.",
+		"lehrplan": "D12 · 4.2",
+		"check": {
+			"wrong": "Die Verständlichkeit jedes einzelnen Satzes für sich.",
+			"explanation": "Kohärenz ist der Sinnzusammenhang zwischen den Sätzen. Ein Text kann aus lauter verständlichen Sätzen bestehen und trotzdem auseinanderfallen, wenn Bezüge und Übergänge fehlen."
+		},
+		"cases": [
+			{
+				"prompt": "Was macht die Stelle »wie gesagt, wir hätten da einen Vorschlag« im Beispieltext problematisch?",
+				"options": [
+					"Der Rückbezug verweist auf einen Vorschlag, der nur als Möglichkeit angedeutet und nie als Vorschlag benannt wurde.",
+					"Der Rückbezug wiederholt die Meinung der Verfasser und ist deshalb überflüssig.",
+					"Der Rückbezug zeigt, dass die Verfasserin ihre Meinung am Ende geändert hat."
+				],
+				"answer": "Der Rückbezug verweist auf einen Vorschlag, der nur als Möglichkeit angedeutet und nie als Vorschlag benannt wurde.",
+				"feedback": "Ein Rückbezug setzt voraus, dass die Leserin den Bezugsgegenstand noch im Kopf hat. Im Beispiel wird der Vorschlag am Anfang nur angekündigt; später taucht er als »Dort könnten mehrere Sitzmöglichkeiten entstehen« auf, ohne als Vorschlag erkennbar zu sein. Die Leserin muss selbst herausfinden, was gemeint ist."
+			},
+			{
+				"prompt": "Welche Themenentfaltung verfolgt der Forumsbeitrag vor allem?",
+				"options": [
+					"Eine argumentierende Entfaltung mit Vorschlag, Begründung und Forderung an die Schulleitung.",
+					"Eine erzählende Entfaltung, die einen Ereignisablauf in zeitlicher Folge berichtet.",
+					"Eine beschreibende Entfaltung, die Gegenstände nach Merkmalen ordnet."
+				],
+				"answer": "Eine argumentierende Entfaltung mit Vorschlag, Begründung und Forderung an die Schulleitung.",
+				"feedback": "Der Text zielt auf eine Handlung der Schulleitung und stützt sie mit Beispielen. Er wird erst dann deskriptiv, wenn er den Fahrradständerbereich als Fläche beschreibt, und dieser Wechsel ist im Text nicht angekündigt."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Markiere im Forumsbeitrag aus dem Material jede Stelle, an der zwei Sätze verbunden werden: Nenne das Mittel (etwa Verweiswort, Pronomen, Konjunktion, Wiederholung), löse den Bezug auf und notiere, ob die Verbindung gelingt. Markiere anschließend alle Themenwechsel und alle Rückbezüge. Formuliere zum Schluss drei Änderungssätze, jeweils mit Muster und Begründung.",
+				"model": "Verbindungsmittel: »Wir« im ersten Satz bezieht sich auf die Verfasser des Beitrags, das ist eindeutig. »darüber« im ersten Satz verweist auf nichts, was vorher genannt wurde; die Leserin weiß nicht, worüber gesprochen wurde. »Das« in »Das ist ein Problem« kann sich auf das Entfernen der Bäume oder auf den angehobenen Asphalt beziehen; die Verbindung ist mehrdeutig, ebenso »dagegen«. »Die Fläche hinter dem Fahrradständer« führt einen neuen Ort ein, ohne Verbindung zum Vorigen. »Dort« verweist eindeutig auf diese Fläche. Themenwechsel: von der Ankündigung zur Baumfällung und von der Baumfällung zur Fläche, beide ohne Signal. Rückbezug: »wie gesagt« verweist auf einen Vorschlag, der nur als Möglichkeit (»könnten«) angedeutet wurde. Meine drei Änderungen: Erstens nenne ich den Vorschlag gleich im ersten Satz: »Wir schlagen vor, die Fläche hinter dem Fahrradständer zu einem Sitzbereich mit neuen Bäumen umzugestalten.« Begründung: Der spätere Rückbezug findet so einen klar benannten Bezug. Zweitens ersetze ich »Das ist ein Problem« durch »Der Verlust der Bäume ist ein Problem«, damit der Bezug eindeutig ist. Drittens leite ich den Absatz zur Fläche mit der Textprozedur »Eine Lösung bietet …« ein und schließe mit »Wir bitten die Schulleitung deshalb, …«, damit die Forderung am Ende steht.",
+				"criteria": [
+					"Alle Verbindungsmittel sind benannt und aufgelöst",
+					"Themenwechsel und Rückbezüge sind markiert",
+					"Drei Änderungen sind mit Muster und Begründung formuliert"
+				]
+			},
+			"2": {
+				"prompt": "Schreibe selbst einen kurzen Forumsbeitrag von etwa zweihundert Wörtern zu einem Anliegen aus deiner Schule oder deiner Ausbildung. Wähle die Prozedur selbst, lege die Argumentationsstruktur fest und markiere im fertigen Text alle Kohäsionsmittel. Erkläre in drei Sätzen, warum deine Prozedur zu deinem Ziel und zu deinem Adressatenkreis passt.",
+				"model": "Mein Beitrag trägt die Struktur eines Appells mit Begründung, weil ich von der Schulleitung eine Handlung erwarte und sie überzeugen will, nicht nur informieren. Ich beginne mit dem Anliegen, nenne die Stelle, die betroffen ist, und den Zeitpunkt, seit dem das Problem besteht; dann folgen zwei Begründungen, die ich mit je einem überprüfbaren Beispiel aus meinem Kurs stütze; am Ende steht der Antrag in einem Satz. An den Übergängen setze ich Signale wie »ein zweiter Grund« und »daraus folgt« und am Schluss einen Rückbezug auf den Antrag im ersten Satz. Diese Prozedur passt zu meinem Ziel, weil die Leserin eine Entscheidung herbeiführen soll, und zu meinem Adressatenkreis, weil die Schulleitung von einem solchen Forumsbeitrag einen klaren Antrag mit Begründung erwartet.",
+				"criteria": [
+					"Die gewählte Prozedur und ihre Abschnitte sind benannt",
+					"Die Kohäsionsmittel sind im eigenen Text markiert",
+					"Die Begründung bezieht Ziel und Adressatenkreis ein"
+				]
+			}
+		},
+		"visual": {
+			"kind": "sentence",
+			"title": "Die Linie eines Textes",
+			"steps": [
+				{
+					"label": "Erzählen",
+					"text": "Linie der Ereignisse",
+					"detail": "Die erzählende Themenentfaltung führt Lesende in einer zeitlichen Folge von Anfang zu Ende. Jeder Schritt knüpft an den vorherigen an, damit das Ende als Ergebnis lesbar wird.",
+					"blocks": [
+						{
+							"text": "Es geschah etwas",
+							"label": "Anfang",
+							"tone": "subject"
+						},
+						{
+							"text": "Danach kam die Wende",
+							"label": "Folge",
+							"tone": "predicate"
+						},
+						{
+							"text": "Ergebnis schließt den Text",
+							"label": "Schluss",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Erklären",
+					"text": "Linie des Grundes",
+					"detail": "Die erklärende Themenentfaltung führt vom beobachteten Sachverhalt zum Grund und dann zur praktischen Folge. Erst dieser Dreischritt macht einen komplexen Sachverhalt nachvollziehbar.",
+					"blocks": [
+						{
+							"text": "Phänomen benennen",
+							"label": "Sachverhalt",
+							"tone": "subject"
+						},
+						{
+							"text": "Ursache erschließen",
+							"label": "Begründung",
+							"tone": "predicate"
+						},
+						{
+							"text": "Folge für die Praxis",
+							"label": "Nutzen",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Begründen",
+					"text": "Linie der Argumente",
+					"detail": "Die argumentierende Themenentfaltung stellt eine Position auf, stützt sie mit Gründen und endet mit dem, was von der Leserin verlangt wird.",
+					"blocks": [
+						{
+							"text": "Position steht fest",
+							"label": "These",
+							"tone": "subject"
+						},
+						{
+							"text": "Zwei Gründe stützen sie",
+							"label": "Argumente",
+							"tone": "predicate"
+						},
+						{
+							"text": "Antrag am Textende",
+							"label": "Fazit",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Anliegen im ersten Satz",
+						"label": "Start",
+						"tone": "subject"
+					},
+					{
+						"text": "Dann Begründung, dann Antrag",
+						"label": "Linie",
+						"tone": "predicate"
+					},
+					{
+						"text": "Verweis hält den Faden",
+						"label": "Mittel",
+						"tone": "detail"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "dbos12-grammatik-semantik",
+		"stage": "sprache",
+		"title": "Grammatik und Semantik in Kontexten",
+		"skill": "Analysiere Sätze in unterschiedlichen Kontexten nach Form, Bedeutung und Modalität und steuere deine eigene Textproduktion bewusst.",
+		"bindings": [
+			"4.2"
+		],
+		"paragraphs": [
+			"Grammatik und Semantik lassen sich nur zusammen beurteilen, weil Form und Bedeutung im Text zusammenwirken. Die Grammatik beschreibt, wie Sätze gebaut sind: welche Satzart sie haben, welches Tempus sie tragen, ob Modalität, Passiv oder Nominalisierung eine Rolle spielen. Die Semantik beschreibt, welche Bedeutung ein Satz in einer bestimmten Situation annimmt: Was wird behauptet, wer ist beteiligt, wie verbindlich ist die Aussage, und welche Lesart legt der Kontext nahe. In der Anwendung heißt das, beide Ebenen zu trennen und erst dann zu verbinden: Ein Passiv kann die handelnde Person zurücktreten lassen, während ein Modalverb wie »müssen« die Pflicht sichtbar hält; eine Modalpartikel wie »doch« zeigt die Einstellung der sprechenden Person, etwa Widerspruch oder Bekräftigung, ohne den Sachinhalt zu ändern. Für die eigene Textproduktion ist das der Hebel: Wer weiß, welche Form welche Wirkung erzeugt, wählt sie, um einen bestimmten Eindruck zu erzeugen, statt sie unbewusst zu übernehmen.",
+			"Am Beispiel im Material lässt sich das an zwei Fassungen eines Aushangs zeigen. Fassung A, »Die Pausenregelung wird von der Schulleitung geändert«, steht im Vorgangspassiv und nennt weder den Geltungsbeginn noch den Inhalt der Änderung; ob die Leserin etwas tun muss, bleibt offen. Der zweite Satz, »Die Einzelheiten werden den weiteren Informationen zu entnehmen sein«, enthält mit »zu entnehmen sein« eine modale Konstruktion, die eine Möglichkeit ankündigt, aber nichts festlegt. Fassung B beginnt mit »Ab Montag … gilt für alle Klassen …: In den Pausen bleiben die Klassenräume geschlossen« und nennt Geltungsbeginn, Geltungsbereich und Regel. Das Verb »gelten« macht die Verbindlichkeit deutlich, der Doppelpunkt trennt Ankündigung und Regel, und mit »Ich bitte …« tritt die verantwortliche Person im Aktiv hervor. Für die Analyse folgt daraus: Bestimme zuerst die Textsorte und ihre Erwartung, dann prüfe Modalität, Tempus, Aktiv oder Passiv, Satzbau und Nominalisierung, und entscheide erst danach, welche Form die beabsichtigte Wirkung trägt. Eine Form, die Zuständigkeit und Inhalt versteckt, ist nicht falsch, in einer Regel aber die schlechtere Wahl."
+		],
+		"material": "Erfundener Aushang einer Berufsoberschule (Beispieltext)\nFassung A:\n»Die Pausenregelung wird von der Schulleitung geändert. Die Einzelheiten werden den weiteren Informationen zu entnehmen sein.«\nFassung B:\n»Ab Montag, dem 11. Januar, gilt für alle Klassen der Jahrgangsstufen 12 und 13: In den Pausen bleiben die Klassenräume geschlossen. Die Turnhalle steht weiterhin zur Verfügung. Ich bitte alle Schülerinnen und Schüler, ihre Jacken und Rucksäcke im eigenen Fach zu lassen, damit die Gänge frei bleiben. Wer Fragen hat, spricht mich in der Sprechstunde an. Dr. Berger, Schulleiter«\nUntersuchungsauftrag: Bestimme für beide Fassungen Satzart, Tempus, Modalität, Passiv- oder Aktivform und Nominalisierungen. Halte dann für jede Fassung fest, welche Informationen die Leserin erhält und welche Fragen offenbleiben.",
+		"materialLabel": "Zwei Fassungen eines fiktiven Aushangs mit Untersuchungsauftrag",
+		"sourceIds": [
+			"lehrplan",
+			"dwds"
+		],
+		"takeaway": "Prüfe Form und Bedeutung getrennt und verbinde sie dann: Erst die Modalität und der Kontext zeigen, welche Lesart die Leserin vorfinden darf.",
+		"lehrplan": "D12 · 4.2",
+		"check": {
+			"wrong": "Weil schon die Satzart allein festlegt, wie ein Satz gemeint ist.",
+			"explanation": "Die Satzart beschreibt nur die Form, etwa Aussage oder Aufforderung. Welche Verbindlichkeit und welche Lesart entstehen, hängt zusätzlich von Modalität, Tempus, Satzbau und Kontext ab."
+		},
+		"cases": [
+			{
+				"prompt": "Was bewirkt der Verzicht auf Modalverben in Fassung A?",
+				"options": [
+					"Die Verbindlichkeit der Änderung bleibt offen, weil keine Pflicht, Erlaubnis oder Aufforderung benannt ist.",
+					"Die Regel wirkt freundlicher, weil jede Verbindlichkeit vermieden wird.",
+					"Die Leserin kann die Regel deshalb leichter verstehen, weil Modalität immer kompliziert ist."
+				],
+				"answer": "Die Verbindlichkeit der Änderung bleibt offen, weil keine Pflicht, Erlaubnis oder Aufforderung benannt ist.",
+				"feedback": "Modalverben zeigen, wie verbindlich eine Aussage ist. Fehlen sie und steht nur eine Passivform da, bleibt offen, ob die Änderung verbindlich gilt oder lediglich berichtet wird."
+			},
+			{
+				"prompt": "Wie verändert die Modalpartikel in »Das ist doch nur eine Formalität« die Aussage?",
+				"options": [
+					"Sie zeigt, dass die sprechende Person die Sache für selbstverständlich hält und Einwände abwehrt.",
+					"Sie macht aus der Aussage eine Frage an den Empfänger.",
+					"Sie ändert den Sachinhalt, weil die Formalität dadurch wichtiger wird."
+				],
+				"answer": "Sie zeigt, dass die sprechende Person die Sache für selbstverständlich hält und Einwände abwehrt.",
+				"feedback": "Modalpartikeln wie doch, ja oder eben ändern nicht den Sachinhalt, sondern zeigen die Einstellung der sprechenden Person. »Doch« setzt hier voraus, dass die Sache eigentlich klar ist, und spielt einen möglichen Einwand herunter."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Analysiere beide Fassungen des Aushangs im Material nach demselben Raster: Satzart, Tempus, Modalität, Aktiv oder Passiv, Nominalisierung, Textsorte und Erwartung der Leserin. Lege dafür eine Tabelle mit zwei Spalten an. Halte anschließend für jede Fassung fest, was die Leserin erfährt und was offenbleibt, und erkläre in zwei Sätzen, welche Fassung du für eine verbindliche Regel wählen würdest und warum.",
+				"model": "Fassung A, Satz eins: Aussagesatz im Präsens, Vorgangspassiv mit der Schulleitung als Urheber (»von der Schulleitung«), kein Modalverb, Nominalisierung »Pausenregelung«; die Leserin erfährt, dass sich etwas ändert, aber nicht, was gilt und ab wann. Satz zwei: Aussagesatz im Futur mit der modalen Konstruktion »zu entnehmen sein«, die nur eine Möglichkeit ankündigt; die Nominalisierungen »Einzelheiten« und »Informationen« bleiben leer. Fassung B, Satz eins: Aussagesatz im Präsens mit Zeitangabe am Anfang; das Verb »gelten« macht die Verbindlichkeit deutlich, nach dem Doppelpunkt folgt die Regel mit »bleiben … geschlossen«. Satz zwei: Aussagesatz im Aktiv, der eine Ausnahme nennt. Satz drei: Aussagesatz in der Ich-Form mit dem Verb »bitten« und einem Finalsatz mit »damit«, der den Zweck angibt; die verantwortliche Person tritt im Aktiv hervor. Satz vier: Satzgefüge; der Relativsatz »Wer Fragen hat« nennt die Bedingung, der Hauptsatz macht das Angebot. Aus Fassung A erfahre ich nur, dass sich etwas ändert, und frage mich, was gilt und ab wann; aus Fassung B erfahre ich Geltungsbeginn, Geltungsbereich, Ausnahme und Ansprechperson. Ich würde Fassung B wählen, weil eine Regel nur umsetzbar ist, wenn Geltungsbereich und Verbindlichkeit benannt sind, und weil sie zeigt, wer verantwortlich ist.",
+				"criteria": [
+					"Für beide Fassungen sind die Analysemerkmale belegt",
+					"Für jede Fassung ist benannt, was die Leserin erfährt und was offenbleibt",
+					"Die Wahl einer Fassung ist begründet"
+				]
+			},
+			"2": {
+				"prompt": "Der Schulleiter der fiktiven Schule bittet dich, die Pausenregel für die Jahrgangsstufe zwölf in einer kurzen Ansage zu erklären. Entwirf die Ansage in vier bis sechs Sätzen. Bestimme selbst Zielgruppe, Modalitätsgrad und Satzbau, setze mindestens eine Modalpartikel bewusst ein und erkläre in drei Sätzen, welche Formen du wählst und welche Wirkung du damit erzeugst.",
+				"model": "Liebe Schülerinnen und Schüler der Jahrgangsstufe zwölf, ab Montag bleiben die Klassenräume in den Pausen geschlossen, damit die Gänge frei bleiben. Die Turnhalle steht euch ja weiterhin zur Verfügung, und Jacken und Rucksäcke gehören in euer Fach. Ich bitte euch, die Flure nicht als Aufenthaltsort zu nutzen. Wer Fragen hat, spricht mich in der Sprechstunde an. Ich habe mich für das Verb »bitten« und den Finalsatz mit »damit« entschieden, weil die Bitte verbindlich klingen soll, ohne wie ein Befehl zu wirken. Die Modalpartikel »ja« in der Zeile zur Turnhalle zeigt, dass diese Ausnahme schon bekannt ist und nicht neu verhandelt wird. Die Formulierung »bleiben geschlossen« beschreibt den Zustand, auf den es ankommt, statt den Vorgang des Abschließens, und weil die Jahrgangsstufe die Zielgruppe ist, spreche ich sie direkt an und vermeide den Amtsstil.",
+				"criteria": [
+					"Die Ansage nennt Regel, Geltungsbereich und Ausnahme",
+					"Modalität und Modalpartikel sind bewusst gesetzt und benannt",
+					"Die gewählten Formen sind mit ihrer Wirkung begründet"
+				]
+			}
+		},
+		"visual": {
+			"kind": "sentence",
+			"title": "Ein Satz in drei Schichten",
+			"steps": [
+				{
+					"label": "Sachebene",
+					"text": "Was mitgeteilt wird",
+					"detail": "Zuerst klärst du den Sachverhalt: Was ist der Fall und wer ist beteiligt? Erst dieser Schritt legt fest, worüber die Leserin überhaupt informiert wird.",
+					"blocks": [
+						{
+							"text": "Die Regel wird genannt",
+							"label": "Inhalt",
+							"tone": "subject"
+						},
+						{
+							"text": "Geltung und Ausnahme",
+							"label": "Bedingung",
+							"tone": "predicate"
+						},
+						{
+							"text": "Der Leser weiß, was gilt",
+							"label": "Wirkung",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Modalität",
+					"text": "Wie verbindlich es ist",
+					"detail": "Modalverben zeigen, ob eine Aussage als Pflicht, Erlaubnis oder Möglichkeit gemeint ist. Modalpartikeln wie doch, ja oder eben ändern die Verbindlichkeit nicht, sie zeigen die Einstellung der sprechenden Person.",
+					"blocks": [
+						{
+							"text": "müssen, sollen: Pflicht",
+							"label": "Modalverb",
+							"tone": "subject"
+						},
+						{
+							"text": "dürfen: Erlaubnis, können: Möglichkeit",
+							"label": "Modalverb",
+							"tone": "predicate"
+						},
+						{
+							"text": "doch, ja, eben: Einstellung",
+							"label": "Modalpartikel",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Kontext",
+					"text": "Welche Lesart gilt",
+					"detail": "Erst Textsorte und Erwartung entscheiden, welche Bedeutung die Leserin einer Form gibt. Ohne diesen Kontext bleibt derselbe Satz in der Sache und in der Wirkung mehrdeutig.",
+					"blocks": [
+						{
+							"text": "Textsorte und Erwartung",
+							"label": "Erwartung",
+							"tone": "subject"
+						},
+						{
+							"text": "Bedeutung im Zusammenhang",
+							"label": "Semantik",
+							"tone": "predicate"
+						},
+						{
+							"text": "Die Lesart liegt fest",
+							"label": "Wirkung",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Was gilt?",
+						"label": "Frage",
+						"tone": "subject"
+					},
+					{
+						"text": "Für wen und ab wann?",
+						"label": "Bedingung",
+						"tone": "predicate"
+					},
+					{
+						"text": "Was soll ich tun?",
+						"label": "Folge",
+						"tone": "detail"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "dbos12-wortschatz-fachwortschatz",
+		"stage": "sprache",
+		"title": "Wortschatz und Fachwortschatz erweitern",
+		"skill": "Erweitere deinen aktiven und passiven Wortschatz mit Wortfeldern und Morphemanalyse und sichere Fachwortschatz durch eigene Gebrauchssituationen.",
+		"bindings": [
+			"4.2"
+		],
+		"paragraphs": [
+			"Der Wortschatz ist keine Liste, die man abschreibt, sondern ein Netz, das man aufbaut. Zwischen passivem und aktivem Wortschatz liegt eine Lücke: Ein Wort kann verstanden werden, ohne selbst verwendet zu werden, und umgekehrt kann ein Wort im eigenen Schreiben auftauchen, ohne dass seine Bedeutung sicher belegt ist. Für den Fachwortschatz kommt eine zweite Anforderung hinzu, weil Fachbegriffe nicht nur bezeichnet werden, sondern in festen Wendungen vorkommen und in einem bestimmten Fachbereich eine eingeschränkte Bedeutung haben. Drei Strategien helfen: Wortfelder legen Wörter mit verwandter Bedeutung nebeneinander und zeigen den Unterschied; die Morphemanalyse zerlegt ein unbekanntes Wort in Präfix, Stamm und Suffix und erschließt die Bedeutung ohne Wörterbuch; die Kollokationsprobe prüft, welche Wörter in der Fachsprache regelmäßig zusammen stehen. Erst wenn ein Begriff in eigenen Sätzen und in einer passenden Fachsituation gelingt, gehört er zum aktiven Wortschatz.",
+			"Am Glossar im Material lässt sich das Verfahren an vier Begriffen durchführen. Der Begriff Wareneingangsbuchung bezeichnet den Vorgang, nicht die Sache; wer ihn mit dem Ort, der Warenannahme, verwechselt, schreibt in einem Bericht die falsche Zuordnung. Das Wortfeld rundet ihn ab: Warenannahme, Eingangsprüfung, Fehlmenge, Bestellabgleich. Die Morphemanalyse erklärt den Begriff Kommissionierung über die Wortbildung: Der Stamm ist das Handelswort Kommission, ein Auftrag, Ware für jemanden zusammenzustellen; das Suffix -ier- macht daraus das Verb kommissionieren, und die Endung -ung bezeichnet den Vorgang. So ergibt sich das Zusammenstellen einer Sendung nach Auftrag. Die Herkunft eines Wortteils musst du dabei manchmal nachschlagen. Die Kollokationsprobe zeigt, welche Wortverbindungen im Betriebsalltag üblich sind: einen Auftrag kommissionieren, eine Fehlmenge reklamieren, Ware einbuchen. Ergebnis: Aus dem Glossar wird eine Arbeitsweise, mit der du auch neue Begriffe erschließen kannst. Konsequenz für die eigene Praxis: Ich lege zu jedem Begriff ein Wortfeld, eine Umschreibung und eine eigene Fachsituation an, und ich verwende das Wort zuerst in der Fachsituation und erst dann in der Argumentation."
+		],
+		"material": "Fiktives Glossar für den Fachbereich Logistik (Beispieltext, erfunden)\nWareneingangsbuchung, Erfassung und Prüfung der eingehenden Ware an der Warenannahme, Abgleich mit der Bestellung und Einlagerung.\nKommissionierung, Zusammenstellen der einzelnen Auftragseinheiten zu einer Sendung nach dem Kundenauftrag.\nFlächennutzungsgrad, Anteil der Lagerfläche, der tatsächlich mit Ware belegt ist.\nFehlmenge, Abweichung zwischen der bestellten und der tatsächlich gelieferten Menge.\nArbeitsauftrag: Lege zu jedem Begriff ein Wortfeld mit mindestens drei Wörtern an, bestimme, ob der Begriff einen Vorgang, eine Sache oder eine Größe bezeichnet, und prüfe an einer selbst gewählten Fachsituation, welche Wendung in deinem Fachbereich üblich ist. Schreibe zu jedem Begriff einen eigenen Satz, in dem du ihn sicher verwendest.",
+		"materialLabel": "Fiktives Fachglossar Logistik mit Wortfeldauftrag",
+		"sourceIds": [
+			"lehrplan",
+			"dwds"
+		],
+		"takeaway": "Erweitere deinen Wortschatz in drei Schritten: Wortfeld legen, Bedeutung über Morpheme oder Kontext klären, dann in einer passenden Fachsituation selbst verwenden.",
+		"lehrplan": "D12 · 4.2",
+		"check": {
+			"wrong": "Aktiv ist der Fachwortschatz, passiv die Alltagssprache.",
+			"explanation": "Zum passiven Wortschatz gehören Wörter, die du verstehst, zum aktiven die, die du selbst sicher verwendest. Der Unterschied liegt im Gebrauch, nicht im Medium oder im Fachgebiet."
+		},
+		"cases": [
+			{
+				"prompt": "Was bezeichnet der Begriff Fehlmenge im Glossar?",
+				"options": [
+					"Eine Abweichung zwischen bestellter und gelieferter Menge.",
+					"Die Ware, die beim Wareneingang fehlt.",
+					"Das Personal, das die Eingangsprüfung durchführt."
+				],
+				"answer": "Eine Abweichung zwischen bestellter und gelieferter Menge.",
+				"feedback": "Das Glossar beschreibt Fehlmenge als Abweichung, also als Größe des Unterschieds. Die beiden anderen Antworten verwechseln das Ergebnis mit der Sache oder mit den Menschen, die es feststellen."
+			},
+			{
+				"prompt": "Welchen Nutzen hat die Morphemanalyse beim Erschließen eines unbekannten Fachbegriffs?",
+				"options": [
+					"Sie liefert eine Bedeutungshypothese, die du am Fachkontext prüfen kannst.",
+					"Sie ersetzt das Nachschlagen, weil die Wortteile die Bedeutung immer eindeutig bestimmen.",
+					"Sie sortiert die Fachbegriffe nach ihrer Länge im Satz."
+				],
+				"answer": "Sie liefert eine Bedeutungshypothese, die du am Fachkontext prüfen kannst.",
+				"feedback": "Die Zerlegung in Präfix, Stamm und Suffix liefert eine begründete Vermutung, keine Gewissheit. Die Fachsituation und das Wörterbuch entscheiden dann, ob die Vermutung trägt."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Arbeite die vier Begriffe des Glossars im Material mit demselben Verfahren durch. Lege eine Tabelle mit fünf Spalten an: Begriff, Wortfeld mit mindestens drei Wörtern, Einordnung als Vorgang, Sache oder Größe, Umschreibung, Prüfsatz aus deinem Fachbereich. Markiere in der letzten Spalte die Wendung, die im Fachbereich üblich ist.",
+				"model": "Wareneingangsbuchung: Wortfeld Warenannahme, Eingangsprüfung, Fehlmenge, Bestellabgleich. Einordnung als Vorgang. Umschreibung: Die eingehende Ware wird an der Warenannahme gezählt, geprüft und mit der Bestellung verglichen. Prüfsatz aus der Logistik: Bei der Wareneingangsbuchung wird die Liefermenge mit der Bestellung abgeglichen und eine Abweichung dokumentiert. Kommissionierung: Wortfeld Auftragseinheit, Sendung, Lager, Packliste. Einordnung als Vorgang. Umschreibung: Die einzelnen Auftragseinheiten einer Kundenbestellung werden zu einer Sendung zusammengestellt. Prüfsatz: Die Auftragseinheiten werden heute noch vor Feierabend kommissioniert und für den Versand bereitgestellt. Flächennutzungsgrad: Wortfeld Lagerfläche, Stellplatz, Regalplatz, Auslastung. Einordnung als Größe. Umschreibung: Anteil der Lagerfläche, der tatsächlich mit Ware belegt ist. Prüfsatz: Bei einem Flächennutzungsgrad von 95 Prozent bleibt kaum Platz für eine unerwartete Lieferung. Fehlmenge: Wortfeld Abweichung, Überlieferung, Nachlieferung, Reklamation. Einordnung als Größe. Umschreibung: Differenz zwischen bestellter und gelieferter Menge. Prüfsatz: Eine Fehlmenge von drei Kartons wird im Reklamationsschreiben mit Datum und Auftragsnummer genannt.",
+				"criteria": [
+					"Jeder der vier Begriffe hat ein Wortfeld mit mindestens drei Wörtern",
+					"Die Einordnung als Vorgang, Sache oder Größe ist für jeden Begriff getroffen",
+					"Jeder Prüfsatz verwendet die übliche Fachwendung"
+				]
+			},
+			"2": {
+				"prompt": "Du schreibst für die Homepage deiner Berufsoberschule einen kurzen Bericht von etwa zweihundert Wörtern über einen Ablauf aus deiner Ausbildung oder deiner Berufstätigkeit. Wähle drei Fachbegriffe aus diesem Bereich, die nicht jede Leserin kennt, und baue sie so ein, dass ihre Bedeutung im Text erschließbar wird. Lege selbst fest, ob du sie durch Umschreibung, Wortfeld oder Fachsituation einführst, und begründe deine Entscheidung im Anschluss an den Bericht in drei Sätzen.",
+				"model": "Bericht: Was passiert, wenn eine Lieferung nicht stimmt?\nIn meiner Ausbildung zur Fachkraft für Lagerlogistik habe ich gelernt, wie ein Lager mit einer unvollständigen Lieferung umgeht. Am Morgen bringt ein Lkw Druckerpapier für einen Kunden, der zwanzig Kartons bestellt hat. Bevor die Ware ins Regal darf, zählen wir die Kartons und erfassen sie im Lagersystem. Diesen Schritt nennen wir Wareneingangsbuchung: Erst wenn die gelieferte Menge im System steht und mit der Bestellung abgeglichen ist, gilt die Ware als angekommen. An diesem Morgen zählen wir nur siebzehn Kartons. Drei bestellt, aber nicht geliefert: Diese Differenz heißt Fehlmenge. Wir vermerken sie auf dem Lieferschein, lassen den Fahrer unterschreiben und melden sie dem Lieferanten, der die drei Kartons nachliefern muss. Das klingt kleinlich, spart aber Ärger: Ohne diese Zählung würde der Betrieb Ware bezahlen, die nie angekommen ist. Danach stellt eine Kollegin die Ware für den Kunden zusammen. Sie fährt mit einem Rollwagen und einer Liste durch das Lager, nimmt aus jedem Regalfach die verlangte Menge und prüft sie am Ende gegen die Liste. Dieses Zusammenstellen nach einem Auftrag heißt Kommissionierung. Der Kunde erhält zunächst siebzehn Kartons und eine Nachricht, dass die übrigen drei nachkommen. So weiß er, dass seine Bestellung nicht vergessen wurde.\nBegründung: Die Wareneingangsbuchung umschreibe ich direkt nach dem Wort, weil der Begriff allein nur sagt, dass etwas gebucht wird, nicht dass gezählt und abgeglichen wird. Die Fehlmenge führe ich über die Zahlen ein, denn wer zwanzig bestellte und siebzehn gelieferte Kartons vor sich hat, versteht das Wort sofort. Die Kommissionierung zeige ich zuerst als Fachsituation mit Rollwagen und Liste und nenne erst danach den Begriff, weil die Handlung vertrauter ist als das Fremdwort.",
+				"criteria": [
+					"Die drei Fachbegriffe sind im Bericht aus dem Zusammenhang verständlich",
+					"Für jeden Begriff ist die Einführungsart erkennbar und in der Begründung genannt",
+					"Der Bericht umfasst etwa zweihundert Wörter und richtet sich an Lesende ohne Fachwissen"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Drei Wege zum aktiven Wortschatz",
+			"steps": [
+				{
+					"label": "Wortfeld",
+					"text": "Nachbarschaft sammeln",
+					"detail": "Du sammelst Wörter, die zum gesuchten Begriff gehören. Beim Durchsehen werden aus scheinbaren Synonymen verschiedene Seiten derselben Sache.",
+					"blocks": [
+						{
+							"text": "Fehlmenge, Nachlieferung",
+							"label": "Wortfeld",
+							"tone": "subject"
+						},
+						{
+							"text": "Unterschiede werden sichtbar",
+							"label": "Ergebnis",
+							"tone": "predicate"
+						},
+						{
+							"text": "Ähnlich ist nicht gleich",
+							"label": "Grenze",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Morpheme",
+					"text": "Bedeutung erschließen",
+					"detail": "Du zerlegst das Wort in Präfix, Stamm und Suffix. Das Ergebnis ist eine Deutung, die du am Fachkontext bestätigen musst.",
+					"blocks": [
+						{
+							"text": "Präfix, Stamm, Suffix",
+							"label": "Zerlegung",
+							"tone": "subject"
+						},
+						{
+							"text": "Deutung als Vermutung",
+							"label": "Ergebnis",
+							"tone": "predicate"
+						},
+						{
+							"text": "Kontext muss bestätigen",
+							"label": "Grenze",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Gebrauch",
+					"text": "In der Fachsituation anwenden",
+					"detail": "Du bildest einen eigenen Satz in einer Fachsituation. Erst dieser Gebrauch zeigt, ob das Wort wirklich zu deinem aktiven Wortschatz gehört.",
+					"blocks": [
+						{
+							"text": "Eigener Satz im Fach",
+							"label": "Probe",
+							"tone": "subject"
+						},
+						{
+							"text": "Wort sitzt statt nur passt",
+							"label": "Sicherung",
+							"tone": "predicate"
+						},
+						{
+							"text": "Erst dann ist es aktiv",
+							"label": "Ergebnis",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Ein Begriff aus dem Fach",
+						"label": "Ausgang",
+						"tone": "subject"
+					},
+					{
+						"text": "Bedeutung und Gebrauch",
+						"label": "Ziel",
+						"tone": "predicate"
+					},
+					{
+						"text": "Wie komme ich dahin?",
+						"label": "Frage",
+						"tone": "detail"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "dbos12-rechtschreibung-wert",
+		"stage": "sprache",
+		"title": "Der Wert korrekten Schreibens",
+		"skill": "Erkenne den Wert korrekten und angemessenen Schreibens für die Vermittlung von Inhalten und begründe deine Haltung am eigenen Beispiel.",
+		"bindings": [
+			"4.3"
+		],
+		"paragraphs": [
+			"Orthografisch und grammatikalisch korrektes Schreiben ist kein Selbstzweck, sondern die Bedingung dafür, dass Inhalt zuverlässig ankommt. Geschriebener Text arbeitet ohne Stimme, Miene und Nachfragemöglichkeit; alles, was nicht im Text steht, fehlt dem Empfänger. Deshalb trägt jeder Fehler eine Nebenbedeutung: Er verlangt dem Empfänger zusätzliche Entschlüsselungsarbeit und kann dabei die Aussage verschieben, etwa durch ein fehlendes Komma oder ein unklares Pronomen. Hinzu kommt die Ebene des Stils: Angemessenheit bedeutet, dass Form und Ton zu Anlass, Medium und Adressatenkreis passen; zu förmlich wirkt abweisend, zu befehlend wirkt respektlos, und beides kann fachlich richtig und trotzdem unbrauchbar sein. Der Wert des korrekten Schreibens liegt damit in drei Wirkungen: Es schont die Aufmerksamkeit des Empfängers, es sichert die Verlässlichkeit der Aussage und es respektiert die Zeit und die Aufmerksamkeit der Lesenden. Wer das erkennt, schreibt nicht aus Angst vor dem Rotstift, sondern aus Rücksicht auf die Menschen, die den Text tatsächlich verwenden müssen.",
+			"Am Mailentwurf im Material zeigt sich der Wert an mehreren Stellen. Die Anrede »Hallo« passt nicht zu einer Mail an eine Ausbildungsabteilung, und die eigentliche Bitte steht nicht da, sondern wird umschrieben: »Ich wollte mal kurz nachfragen, ob es da schon was Neues gibt.« An dieser Stelle muss die Empfängerin raten, worum es geht und bis wann eine Antwort nötig ist. Dazu kommen Fehler wie »Ich wollt« und »mich eilen« statt »ich wollte« und »mich beeilen«, die nachlässig wirken und die Leserin aufhalten. Die überarbeitete Fassung nennt den Anlass, den Gegenstand und eine Frist mit Datum, bleibt bei einer förmlichen Anrede und formuliert die Bitte als klare Frage. Der Inhalt bleibt gleich, die Verständlichkeit steigt. Der Wert korrekten und angemessenen Schreibens liegt also darin, dass die Verständigung beim ersten Lesen gelingt; sonst muss die Empfängerin raten oder nachfragen. Diese Erkenntnis gilt für jede Textsorte, vom Aushang bis zur Nachricht."
+		],
+		"material": "Fiktive Mail an die Ausbildungsabteilung (Beispieltext, erfunden)\nEntwurf:\n»Hallo Frau Bergmann, ich wollte mal kurz nachfragen, ob es da schon was Neues gibt. Sie hatten mir ja gesagt, dass ich noch auf den Zettel warten muss, und den habe ich bis heute nicht bekommen. Ich wollt nur mal fragen, ob man das noch braucht, weil ich mich langsam eilen muss. Wäre nett, wenn sich da mal jemand kümmert. Viele Grüße, Emir Yilmaz«\nÜberarbeitete Fassung:\n»Sehr geehrte Frau Bergmann, im Juli hatten Sie mir angekündigt, dass ich eine Zugangsnummer für das Bewerbungsportal erhalte. Bisher ist sie bei mir nicht angekommen. Könnten Sie sie mir bis Freitag, den 18. Dezember, zusenden? Ich brauche sie, um meine Bewerbung fristgerecht abzuschließen. Mit freundlichen Grüßen Emir Yilmaz«\nBeobachtungsauftrag: Vergleiche beide Fassungen Satz für Satz. Notiere zu jeder Abweichung, welche Information gewonnen oder verloren wurde und welche Rückfrage beim Empfänger entfällt.",
+		"materialLabel": "Fiktiver Mailentwurf und überarbeitete Fassung (Beispieltexte, erfunden)",
+		"sourceIds": [
+			"lehrplan",
+			"sprache-regelwerk"
+		],
+		"takeaway": "Schreibe so, dass der Empfänger beim ersten Lesen weiß, was du willst: präzise Angaben, einheitliche Anrede und eine Bitte mit Zeitpunkt statt einer Umschreibung.",
+		"lehrplan": "D12 · 4.3",
+		"check": {
+			"wrong": "Weil förmliche Texte immer länger sein müssen.",
+			"explanation": "Geschriebener Text kommt ohne Stimme, Miene und Rückfrage an. Jede Ungenauigkeit muss die Empfängerin selbst auflösen; deshalb tragen Genauigkeit und korrekte Form die Verständigung."
+		},
+		"cases": [
+			{
+				"prompt": "Welchen Informationsverlust verursacht die Umschreibung »ob es da schon was Neues gibt« im Entwurf?",
+				"options": [
+					"Die Empfängerin erfährt nicht, worum es genau geht und bis wann sie antworten soll.",
+					"Die Empfängerin kann den Vorgang nicht finden, weil das Wort Vorgang fehlt.",
+					"Die Empfängerin erkennt nicht, dass sie eine Zugangsnummer schicken soll."
+				],
+				"answer": "Die Empfängerin erfährt nicht, worum es genau geht und bis wann sie antworten soll.",
+				"feedback": "Die Umschreibung nennt weder Gegenstand noch Frist, also bleibt die eigentliche Bitte unausgesprochen. Die Empfängerin müsste selbst erschließen, was verlangt wird, und müsste nachfragen, wann etwas gebraucht wird."
+			},
+			{
+				"prompt": "Warum nennt die überarbeitete Fassung ausdrücklich, dass die Zugangsnummer fehlt und wozu sie gebraucht wird?",
+				"options": [
+					"Weil die Leserin damit ohne Zusatzwissen entscheiden kann, was zu tun ist.",
+					"Weil eine längere Mail in der Ausbildungsabteilung vollständiger wirkt.",
+					"Weil die Anrede danach nicht mehr geändert werden muss."
+				],
+				"answer": "Weil die Leserin damit ohne Zusatzwissen entscheiden kann, was zu tun ist.",
+				"feedback": "Nummer und Anlass ersetzen das Hintergrundwissen: Die Empfängerin kann die Unterlagen zuordnen, ohne nachzufragen. Umfang und Anrede wirken auf das Verständnis nicht in dem Maße, in dem die fehlenden Angaben es verhindern."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Vergleiche den Mailentwurf und die überarbeitete Fassung aus dem Material Satz für Satz. Markiere in der überarbeiteten Fassung jede Stelle, die eine Information präzisiert, und notiere daneben, welche Rückfrage beim Empfänger entfällt. Formuliere anschließend eine eigene Prüfregel für das Absenden, die du in einem Satz erklären kannst.",
+				"model": "Stelle eins: Der Entwurf beginnt mit »Hallo Frau Bergmann«, die überarbeitete Fassung mit »Sehr geehrte Frau Bergmann«; die Anrede passt jetzt zu einer Mail an eine Ausbildungsabteilung. Stelle zwei: Der Entwurf nennt nicht, worum es geht. Die Fassung nennt den Gegenstand, die Zugangsnummer für das Bewerbungsportal, und den Monat der Ankündigung; damit kann die Empfängerin den Vorgang ohne Rückfrage zuordnen. Stelle drei: Der Entwurf umschreibt die Bitte mit »Ich wollte mal kurz nachfragen«, die Fassung stellt eine klare Frage: »Könnten Sie sie mir bis Freitag, den 18. Dezember, zusenden?« Aus einer vagen Anfrage wird eine eindeutige Bitte. Stelle vier: Der Entwurf nennt keinen Zeitpunkt, die Fassung nennt Datum und Grund, damit die Frist nachvollziehbar ist. Stelle fünf: Die Fehler »Ich wollt« und »mich eilen« entfallen; die Fassung wirkt dadurch sorgfältig und verlässlich. Meine Prüfregel lautet: Bevor ich absende, lese ich meinen Text wie eine Person, die den Vorgang nicht kennt, und prüfe, ob Anlass, Gegenstand, Frist und Bitte klar sind und ob Anrede und Rechtschreibung stimmen.",
+				"criteria": [
+					"Mindestens vier Stellen sind verglichen",
+					"Zu jeder Stelle ist der Informationsgewinn benannt",
+					"Eine eigene Prüfregel für das Absenden ist formuliert"
+				]
+			},
+			"2": {
+				"prompt": "Ein Betrieb, bei dem du dich bewirbst, meldet sich nicht auf deine Nachricht. Du bist unsicher, ob an deiner Formulierung etwas zu korrigieren ist. Prüfe deine eigene Nachricht anhand der Werte des Beispiels und formuliere sie so neu, dass Anlass, Vorgang, Frist und Bitte eindeutig sind. Erkläre in drei Sätzen, welchen Fehler du annimmst und wie du ihn belegst.",
+				"model": "Ich vermute, dass meine Nachricht die Frist nicht nennt und den Vorgang zu ungenau beschreibt. Belegt ist das dadurch, dass mein Text nur sagt, dass ich noch auf Rückmeldung warte, ohne zu sagen, worauf sich die Rückmeldung bezieht. In meiner Neufassung schreibe ich, dass ich die Unterlagen für meine Anmeldung benötige, dass sie mir für den von mir genannten Termin zugesagt wurden und dass ich eine Bestätigung bis zu einem konkreten Tag brauche. Den Grund für die Frist nenne ich mit, weil eine Frist ohne Grund wie eine Forderung wirkt. Sollte meine Vermutung falsch sein und der Betrieb sich wegen einer anderen Sache nicht gemeldet haben, bleibt die Neufassung trotzdem richtig, weil sie die Nachricht unabhängig vom Anlass eindeutig macht.",
+				"criteria": [
+					"Die eigene Vermutung zum Fehler ist formuliert",
+					"Die Neufassung nennt Anlass, Vorgang, Frist und Bitte",
+					"Die Erklärung stützt sich auf ein Merkmal des Textes"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Zwei Fassungen, zwei Empfänger",
+			"steps": [
+				{
+					"label": "Entwurf",
+					"text": "Form vor Inhalt",
+					"detail": "Im Entwurf passen Anrede und Ton nicht zum Anlass, und die eigentliche Bitte bleibt angedeutet. Die Empfängerin muss nachfragen.",
+					"blocks": [
+						{
+							"text": "Unpassende Anrede",
+							"label": "Form",
+							"tone": "subject"
+						},
+						{
+							"text": "Anlass nur angedeutet",
+							"label": "Inhalt",
+							"tone": "predicate"
+						},
+						{
+							"text": "Eine Rückfrage bleibt",
+							"label": "Wirkung",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Korrigiert",
+					"text": "Angabe vor Umschreibung",
+					"detail": "In der korrigierten Fassung stehen Anlass, Vorgang und Frist im Text. Die Aussage bleibt dieselbe, aber sie ist ohne Rückfrage verständlich.",
+					"blocks": [
+						{
+							"text": "Eine Anrede, ein Ton",
+							"label": "Form",
+							"tone": "subject"
+						},
+						{
+							"text": "Vorgang und Frist genannt",
+							"label": "Inhalt",
+							"tone": "predicate"
+						},
+						{
+							"text": "Keine Rückfrage nötig",
+							"label": "Wirkung",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Angemessen",
+					"text": "Passt zur Situation",
+					"detail": "Angemessenheit ist eine dritte Größe neben der Richtigkeit: Der Ton richtet sich nach Empfänger und Anlass, ohne steif zu werden oder zu vertraut zu klingen.",
+					"blocks": [
+						{
+							"text": "Ton nach Empfänger",
+							"label": "Ton",
+							"tone": "subject"
+						},
+						{
+							"text": "Richtig, nicht steif",
+							"label": "Form",
+							"tone": "predicate"
+						},
+						{
+							"text": "Der Text wirkt verlässlich",
+							"label": "Wirkung",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Was kommt beim Empfänger an?",
+						"label": "Leitfrage",
+						"tone": "subject"
+					},
+					{
+						"text": "Form, Inhalt, Rückfrage",
+						"label": "Prüfung",
+						"tone": "predicate"
+					},
+					{
+						"text": "Was fehlt ihm?",
+						"label": "Frage",
+						"tone": "detail"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "dbos12-fehleranalyse-strategien",
+		"stage": "sprache",
+		"title": "Regelwissen, Rechtschreibstrategien, Fehleranalyse",
+		"skill": "Analysiere eigene Schreibfehler systematisch nach Arten und Ursachen, wähle passende Rechtschreibstrategien und überprüfe jede Korrekturrunde an einer neuen Zählung.",
+		"bindings": [
+			"4.3"
+		],
+		"paragraphs": [
+			"Fehleranalyse ist ein Verfahren, nicht ein Ritual des Anstreichens. Es beginnt mit der Frage, warum ein Fehler entsteht, und nicht mit der Frage, wie viele Fehler gezählt werden. Eine bloße Zählung zeigt den Umfang, aber sie zeigt kein Muster und keine Ursache; erst wenn Fehler nach Arten gebündelt werden, lässt sich erkennen, ob eine Verwechslung, eine Unsicherheit bei einer Regel, eine Übertragung aus der gesprochenen Sprache oder ein Planungsproblem vorliegt. Daraus folgt die Auswahl einer Strategie, die genau zu diesem Muster passt: Wer das und dass verwechselt, nutzt die Ersatzprobe, wer bei Wortendungen unsicher ist, verlängert das Wort oder bildet die Grundform, wer die Wortstellung verliert, nutzt eine Vorlage aus Subjekt, finitem Verb und Ergänzung, wer Fachbegriffe falsch schreibt, legt eine Wortkarte an. Der Wert der Fehleranalyse liegt in der Rückmeldung: Erst der Vergleich zweier Zählungen zeigt, ob eine Strategie wirkt, und damit, ob das eigene Schreiben sicherer wird.",
+			"Am Fehlerprotokoll im Material lässt sich der Ablauf an drei Runden nachvollziehen. In der ersten Zählung entfallen die meisten Fehler auf die Kleinschreibung am Satzanfang. In der zweiten Runde übt der Kurs deshalb nur diese Fehlerart, mit der Strategie, jeden Satz laut zu lesen und am Satzende bewusst den Punkt und danach den Großbuchstaben zu setzen; danach wird wieder getrennt gezählt, und die Zahl sinkt deutlich. In der dritten Runde stehen die Satzzeichen im Mittelpunkt, weil sie jetzt die häufigste Fehlerart sind. Diese Reihenfolge ist der eigentliche Kern des Verfahrens: Die Auswahl der nächsten Runde richtet sich nach dem jeweils aktuellen Fehlerbild, nicht nach einem festen Plan, und die Strategie wird immer an genau einer Art geübt, damit der Erfolg messbar bleibt. Konsequenz für die eigene Arbeit: Führe für deine Texte ein Fehlerheft mit drei Spalten, bestehend aus Stelle, Art und eigener Regel, wähle vor jeder Runde eine Art, notiere die Zahl vorher und nachher, und lege erst dann die nächste Art fest."
+		],
+		"material": "Fiktives Fehlerprotokoll eines Deutschkurses (Beispiel, erfunden)\nGezählt in drei Texten in den Wochen vier und fünf:\nKleinschreibung am Satzanfang: 11\nSatzzeichen am Satzende: 6\nVerwechslung von das und dass: 4\nFalsche Verbformen (etwa »er ratet« statt »er rät«): 3\nWortstellung im Nebensatz: 2\nRückmeldung der Lehrerin nach der Runde eins: »Die Kleinschreibung liegt vorn. Übt in Runde zwei das laute Vorlesen am Satzanfang und zählt danach getrennt, damit ihr seht, was die Strategie gebracht hat.«\nArbeitsauftrag: Führe die Zählung für Runde eins fort: Notiere in einer Tabelle Art, Zahl in Runde eins, geplante Strategie und erwartete Zahl in Runde zwei. Begründe, welche Art du als nächste Runde wählst und warum du gerade ihr folgst.",
+		"materialLabel": "Fiktives Fehlerprotokoll mit Zählauskunft (Beispiel, erfunden)",
+		"sourceIds": [
+			"lehrplan",
+			"sprache-regelwerk"
+		],
+		"takeaway": "Bündle deine Fehler nach Arten, wähle pro Runde genau eine Art, übe mit einer passenden Strategie und vergleiche die Zählungen: Erst der Vergleich zeigt den Fortschritt.",
+		"lehrplan": "D12 · 4.3",
+		"check": {
+			"wrong": "Weil Lehrkräfte die Fehler sonst nicht bewerten können.",
+			"explanation": "Erst das Sortieren nach Arten zeigt ein Muster und damit eine Ursache, an der eine Strategie ansetzen kann. Die Gesamtzahl sagt darüber nichts aus."
+		},
+		"cases": [
+			{
+				"prompt": "Warum misst die Lehrerin nach Runde eins getrennt nach Fehlerarten?",
+				"options": [
+					"Weil nur so erkennbar wird, ob die eingesetzte Strategie gerade diese Art reduziert hat.",
+					"Weil eine Gesamtzahl für die Lehrerin leichter zu berechnen ist.",
+					"Weil sich Fehlerarten nur zählen lassen, wenn alle Texte gleich lang sind."
+				],
+				"answer": "Weil nur so erkennbar wird, ob die eingesetzte Strategie gerade diese Art reduziert hat.",
+				"feedback": "Getrenntes Zählen macht die Wirkung der Strategie sichtbar; die Gesamtzahl kann sinken, obwohl eine Art steigt. Erst die getrennte Zahl zeigt, welche Runde als nächste ansteht."
+			},
+			{
+				"prompt": "Welche Strategie passt zur Verwechslung von das und dass?",
+				"options": [
+					"Die Ersatzprobe: Lässt sich das Wort durch »dieses«, »jenes« oder »welches« ersetzen, schreibt man »das«.",
+					"Das laute Vorlesen jedes Satzes von links nach rechts.",
+					"Die Korrektur nur durch eine zweite Person, damit die Fehler schneller auffallen."
+				],
+				"answer": "Die Ersatzprobe: Lässt sich das Wort durch »dieses«, »jenes« oder »welches« ersetzen, schreibt man »das«.",
+				"feedback": "Die Ersatzprobe trennt Artikel und Pronomen (das) zuverlässig von der Konjunktion (dass). Lautes Lesen hilft hier nicht, weil beide Wörter gleich klingen, und eine fremde Korrektur hilft beim Erkennen, nicht beim Vermeiden."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Führe die Zählung aus dem Material als Runde eins weiter. Lege eine Tabelle mit den Spalten Art, Zahl in Runde eins, vermutete Ursache, gewählte Strategie und erwartete Zahl in Runde zwei an. Nenne für jede der fünf Arten eine eigene Ursachenvermutung und begründe deine Wahl der nächsten Runde in drei Sätzen.",
+				"model": "Kleinschreibung am Satzanfang, Zahl 11, Ursache: Ich schreibe schnell und achte am Satzanfang nicht auf den Großbuchstaben. Strategie: Ich lese jeden Satz laut bis zum Punkt und setze danach bewusst den Großbuchstaben. Erwartete Zahl in Runde zwei: 3. Satzzeichen am Satzende, Zahl 6, Ursache: Ich schreibe lange Sätze und verliere am Ende den Faden. Strategie: Ich lese den Text in einem eigenen Durchgang nur auf Satzenden und setze fehlende Punkte. Erwartete Zahl: 2. Verwechslung von das und dass, Zahl 4, Ursache: Ich entscheide nach Gefühl. Strategie: Ersatzprobe mit »dieses« oder »welches«. Erwartete Zahl: 1. Falsche Verbformen, Zahl 3, Ursache: Bei starken Verben bin ich unsicher. Strategie: Ich schlage unsichere Formen nach und lege eine Liste der starken Verben an. Erwartete Zahl: 1. Wortstellung im Nebensatz, Zahl 2, Ursache: Ich plane lange Sätze nicht vor. Strategie: Ich prüfe, ob das finite Verb am Ende des Nebensatzes steht. Erwartete Zahl: 1. Als nächste Runde wähle ich die Kleinschreibung, weil sie mit elf Fehlern den größten Anteil ausmacht und sich mit einer klaren Strategie üben lässt. Danach folgt die Satzzeichenrunde, weil diese Art dann voraussichtlich die häufigste ist. So bleibt in jeder Runde messbar, ob die Strategie wirkt.",
+				"criteria": [
+					"Für alle fünf Arten sind Zahl, vermutete Ursache und Strategie notiert",
+					"Eine erwartete Zahl für Runde zwei ist je Art eingetragen",
+					"Die Wahl der nächsten Runde ist begründet"
+				]
+			},
+			"2": {
+				"prompt": "Du hast im Halbjahr mehrere Texte geschrieben und möchtest deine Entwicklung dokumentieren. Wähle zwei eigene Texte, zähle die Fehler nach drei Arten und lege fest, welche Runde du in der nächsten Zeit übst. Rechne nicht nur, sondern begründe: Erkläre in drei Sätzen, welches Muster in deinen Texten auffällt, warum du gerade diese Runde wählst und woran du den Erfolg in der nächsten Zählung erkennen wirst.",
+				"model": "In meinen zwei Texten habe ich 14 Fehler gezählt, davon 8 bei der Kleinschreibung am Satzanfang, 4 bei Satzzeichen und 2 bei der Wortstellung im Nebensatz. Das Muster zeigt, dass ich vor allem beim Übergang von der Planung zum Schreiben aussetze: Ich beginne den Satz, ohne den Anfangsbuchstaben bewusst zu setzen, und ich verliere bei langen Nebensätzen den Satzende-Punkt. Als nächste Runde wähle ich die Kleinschreibung, weil sie den größten Anteil meiner Fehler ausmacht und sich mit einer konkreten Strategie bearbeiten lässt: Ich lese jeden Satz vor dem Absenden laut und setze den Anfangsbuchstaben danach. Am Erfolg erkenne ich, dass die Zahl der Kleinschreibungsfehler in der nächsten Zählung unter vier liegt und die Satzzeichen nicht deutlich steigen. Diese Grenze setze ich bewusst, weil eine bloße Gesamtzahl nicht zeigt, ob die Strategie wirkt.",
+				"criteria": [
+					"Die Zählung ist nach drei Arten mit Zahlen dokumentiert",
+					"Die Wahl der Runde ist mit einem Muster begründet",
+					"Ein messbares Erfolgskriterium für die nächste Zählung ist formuliert"
+				]
+			}
+		},
+		"visual": {
+			"kind": "timeline",
+			"title": "Fünf Stationen bis zur eigenen Fehlerregel",
+			"timeline": {
+				"points": [
+					"Fehlerart bestimmen",
+					"Ursache vermuten",
+					"Strategie wählen",
+					"Korrigieren und neu zählen",
+					"Regel ins Fehlerheft"
+				],
+				"active": [
+					0,
+					2,
+					4
+				]
+			},
+			"steps": [
+				{
+					"label": "Bestimmen",
+					"text": "Fehlerart statt Fehlerzahl",
+					"detail": "Du zählst die Fehler nach Arten, nicht nur insgesamt. Erst die Bündelung macht sichtbar, welches Muster hinter den Fehlern steckt und welche Runde sich als nächste anbietet.",
+					"blocks": [
+						{
+							"text": "Fehler nach Arten zählen",
+							"label": "Schritt",
+							"tone": "subject"
+						},
+						{
+							"text": "Muster statt Gesamtzahl",
+							"label": "Ergebnis",
+							"tone": "predicate"
+						},
+						{
+							"text": "Größte Art zuerst?",
+							"label": "Frage",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Strategie wählen",
+					"text": "Passende Übung wählen",
+					"detail": "Du bestimmst Art und vermutete Ursache und suchst dazu eine Übung, die genau diesen Vorgang trainiert. Damit bleibt der Erfolg dieser Runde messbar.",
+					"blocks": [
+						{
+							"text": "Art und Ursache bestimmen",
+							"label": "Auswahl",
+							"tone": "subject"
+						},
+						{
+							"text": "Laute oder schriftliche Probe",
+							"label": "Übung",
+							"tone": "predicate"
+						},
+						{
+							"text": "Genau eine Art pro Runde",
+							"label": "Regel",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Nachzählen",
+					"text": "Wirksamkeit sichtbar machen",
+					"detail": "Du zählst erneut, vergleichst mit der vorherigen Zählung und legst die nächste Art fest. Den Abschluss bildet deine eigene Regel im Fehlerheft.",
+					"blocks": [
+						{
+							"text": "Zahl vorher und nachher",
+							"label": "Vergleich",
+							"tone": "subject"
+						},
+						{
+							"text": "Nächste Art festlegen",
+							"label": "Folge",
+							"tone": "predicate"
+						},
+						{
+							"text": "Eigene Regel notieren",
+							"label": "Ergebnis",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Eigene Fehler zählen und sortieren",
+						"label": "Start",
+						"tone": "subject"
+					},
+					{
+						"text": "Frage mit Fehlerart und Stelle",
+						"label": "Frage",
+						"tone": "predicate"
+					},
+					{
+						"text": "Eigene Regel im Fehlerheft",
+						"label": "Ergebnis",
+						"tone": "detail"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "dbos12-stil-wortwahl",
+		"stage": "sprache",
+		"title": "Stilistisch treffend formulieren",
+		"skill": "Formuliere Texte stilistisch treffend, indem du Wortwahl, Satzbau und Register an Anlass, Medium und Adressatenkreis ausrichtest.",
+		"bindings": [
+			"4.3"
+		],
+		"paragraphs": [
+			"Stil ist die Auswahl der sprachlichen Mittel für eine konkrete Situation, und stilistisch treffend heißt: Die Wahl passt zu dem Ziel, das du mit dem Text verfolgst. Der Maßstab ist die Angemessenheit, nicht eine feste Vorschrift, wie förmlich oder locker zu schreiben ist. Drei Ebenen der Stilanpassung lassen sich unterscheiden: die Wortwahl, also die Begriffe, die den Sachverhalt genau und in der erwarteten Fachsprache treffen, der Satzbau, also die Satzlänge, die Satzstellung und die Aktiv- oder Passivform, und die Textstruktur, also die Reihenfolge, in der du Sachverhalt, Begründung und Bitte anordnest. Dazu kommen Registerfragen: Welches Wort würde in einem Chat anders wirken als in einer Bewerbung, und welche Wirkung entsteht durch die Wahl? Ein Text ist dann stilistisch treffend, wenn die Leserin den gewollten Eindruck erhält und keine Nebensache beachtet, weil der Ton oder die Wortwahl ablenkt.",
+			"Am Beispiel im Material lassen sich drei Fassungen derselben Bitte danach ordnen, was jeweils im Vordergrund steht. Fassung A stellt die eigene Verärgerung in den Mittelpunkt, spricht die Verwaltung pauschal mit »ihr« an, erhebt einen Vorwurf und nennt keine Bitte; sie wirkt abweisend, und die Empfängerin weiß nicht, was sie tun soll. Fassung B nennt den fehlenden Zugang, aber der Nominalstil verdichtet die Information in Nominalgruppen wie »die Durchführung der Anmeldung« und »eine kurzfristige Übermittlung der Zugangsdaten«; wer handeln soll, bleibt verborgen, und die Bitte versteckt sich hinter »wäre daher angezeigt«. Fassung C beschreibt den Vorgang mit aktiven Verben, nennt die Frist mit Begründung und endet mit einer klaren Bitte und einer Alternative; sie wirkt sachlich und respektvoll. Aus dem Vergleich lässt sich die Regel ableiten: Nicht die Zahl der Höflichkeitsfloskeln, sondern die Angemessenheit der Mittel entscheidet über die Wirkung. Ein Nominalstil kann in einem Verwaltungsbescheid passen und in einer Nachricht an eine Person unpassend sein."
+		],
+		"material": "Fiktive Nachricht an die Verwaltung eines Ausbildungsbetriebs (Beispieltexte, erfunden)\nFassung A: »Ich habe schon mehrfach nachgefragt und bis jetzt nichts gehört. Ihr habt das offenbar nicht im Griff, und ehrlich gesagt habe ich keine Lust, mich noch einmal zu blamieren.«\nFassung B: »Wegen der fehlenden Zugangsdaten ist die Durchführung der Anmeldung derzeit nicht möglich. Eine kurzfristige Übermittlung der Zugangsdaten wäre daher angezeigt.«\nFassung C: »Am Montag habe ich die Zugangsdaten für die Anmeldung angefordert. Bisher habe ich sie nicht erhalten; ich brauche sie bis Donnerstag, weil ich dann das Anmeldeformular online abschicken muss. Können Sie mir die Daten bis Mittwoch schicken? Wenn das nicht möglich ist, bitte ich um eine kurze Rückmeldung, bis wann ich mit den Angaben rechnen kann.«\nArbeitsauftrag: Ordne die drei Fassungen nach ihrer Wirkung und benenne für jede Fassung die Mittel, die diese Wirkung erzeugen. Formuliere dann eine eigene Bitte, die sachlich bleibt und die Aushandlung nicht verschweigt.",
+		"materialLabel": "Drei Fassungen einer fiktiven Bitte (Beispieltexte, erfunden)",
+		"sourceIds": [
+			"lehrplan",
+			"dwds"
+		],
+		"takeaway": "Richte Wortwahl, Satzbau und Textstruktur an Ziel und Empfängerkreis aus: Angemessenheit entscheidet die Wirkung, nicht die Zahl der Höflichkeitsfloskeln.",
+		"lehrplan": "D12 · 4.3",
+		"check": {
+			"wrong": "An der Förmlichkeit: Je förmlicher, desto treffender.",
+			"explanation": "Förmlichkeit allein schützt die Sache nicht. Wenn der Ton abweisend wirkt oder die Handlung beim Empfänger bleibt, sinkt die Bereitschaft zur Antwort; entscheidend ist, ob die Mittel zur Situation passen."
+		},
+		"cases": [
+			{
+				"prompt": "Was bewirkt der Nominalstil am Anfang von Fassung B?",
+				"options": [
+					"Die Information wird in Nominalgruppen verdichtet, und die handelnde Person tritt zurück.",
+					"Der Text wirkt dadurch kürzer und deshalb leichter erfassbar.",
+					"Der Nominalstil macht die Angabe der Frist genauer als ein Verbalsatz."
+				],
+				"answer": "Die Information wird in Nominalgruppen verdichtet, und die handelnde Person tritt zurück.",
+				"feedback": "In Nominalgruppen wie »wegen der fehlenden Zugangsdaten« und »die Durchführung der Anmeldung« wird die Information verdichtet: Verben werden zu Nomen, und wer handelt, verschwindet. Die Bitte ist deshalb nur schwer als Bitte zu erkennen; leichter verständlich wird der Text dadurch nicht."
+			},
+			{
+				"prompt": "Warum wirkt Fassung C angemessener als Fassung A?",
+				"options": [
+					"Weil sie den Sachverhalt nennt und die Bitte mit einer Frist verbindet, ohne den Empfänger abzuwerten.",
+					"Weil sie die Höflichkeit mit Hilfe von Modalverben besonders betont.",
+					"Weil sie die Aushandlung ganz offen in den Vordergrund stellt."
+				],
+				"answer": "Weil sie den Sachverhalt nennt und die Bitte mit einer Frist verbindet, ohne den Empfänger abzuwerten.",
+				"feedback": "Fassung C nennt den Vorgang, die Frist und die Bitte und hält dabei den Ton respektvoll. Fassung A stellt die eigene Verärgerung in den Mittelpunkt und überlässt der Empfängerin die Lösung, ohne eine Bitte zu formulieren."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Ordne die drei Fassungen aus dem Material nach ihrer Wirkung: abweisend, sachlich verborgen, sachlich klar. Trage für jede Fassung die verantwortlichen Mittel ein, etwa Wortwahl, Pronomen, Nominalstil, Satzlänge, Modalität und Anrede. Formuliere anschließend eine Überarbeitung von Fassung B in höchstens drei Sätzen, die die Information in Verbalsätze bringt, und erkläre deine Änderung in einem Satz.",
+				"model": "Fassung A ist abweisend. Verantwortlich sind der Vorwurf »Ihr habt das offenbar nicht im Griff«, die pauschale Anrede mit »ihr«, das umgangssprachliche »ehrlich gesagt« und die fehlende Bitte; die Empfängerin soll die Lösung finden, ohne dass eine Handlung benannt wird. Fassung B ist sachlich, aber die Information bleibt verborgen. Verantwortlich sind der durchgehende Nominalstil, die unpersönlichen Konstruktionen ohne handelnde Person und die Formulierung »wäre daher angezeigt«, die eine Bitte sprachlich verschleiert. Fassung C ist sachlich und klar. Verantwortlich sind das aktive Verb »anfordern«, die Frist mit Begründung, die direkte Bitte mit »Können Sie« und die Alternative am Ende. Meine Überarbeitung von Fassung B lautet: »Ich habe die Zugangsdaten noch nicht erhalten. Ohne diese Daten kann ich das Anmeldeformular nicht abschicken. Bitte senden Sie mir die Daten bis Mittwoch, oder teilen Sie mir mit, bis wann ich damit rechnen kann.« Ich habe die Nominalgruppen in Verbalsätze mit einer handelnden Person aufgelöst, damit die Bitte als Bitte erkennbar wird, und die Frist mit einer Alternative verbunden, damit die Empfängerin reagieren kann.",
+				"criteria": [
+					"Jede Fassung ist einer Wirkung zugeordnet",
+					"Zu jeder Fassung sind die verantwortlichen Mittel benannt",
+					"Die Überarbeitung löst den Nominalstil auf und ist begründet"
+				]
+			},
+			"2": {
+				"prompt": "Du schickst einer Behörde ein Formular, etwa einen Antrag, und möchtest eine Eingangsbestätigung. Formuliere deinen Text selbst: Du entscheidest, wie förmlich du bist, ob du den Vorgang mit Namen und Datum bezifferst, wie du die Bitte begründest und ob du eine Alternative anbietest. Erkläre in drei Sätzen, welche Mittel du gesetzt hast und welches Risiko deine Wortwahl birgt.",
+				"model": "Mein Text richtet sich an die Verwaltung, deshalb halte ich den Ton verbindlich und förmlich, ohne steif zu werden. Ich nenne das Formular und den Vorgang mit dem Datum meiner Anmeldung, damit die zuständige Stelle den Vorgang ohne Rückfrage zuordnen kann. Meine Bitte steht im Aktiv, weil ich als handelnde Person sichtbar bleiben will: Bitte bestätigen Sie mir den Eingang, damit ich bei einer Nachfrage darauf hinweisen kann. Das Risiko meiner Wortwahl liegt in der Datumsangabe, denn falls das Datum falsch notiert wurde, suchen die Zuständigen einen Vorgang, den es so nicht gibt. Deshalb nenne ich zusätzlich die Vorgangsnummer, falls ich eine habe, und bitte um eine kurze Bestätigung mit Nummer, damit beide Angaben abgeglichen werden können.",
+				"criteria": [
+					"Die eigene Formulierung nennt Vorgang und Bitte",
+					"Der begründende Umgang mit der Erwartung ist erklärt",
+					"Ein Risiko der eigenen Wortwahl ist benannt"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Drei Stile, eine Bitte",
+			"steps": [
+				{
+					"label": "Abweisend",
+					"text": "Die Person im Mittelpunkt",
+					"detail": "Die Ich-Form und der Vorwurf rücken die sprechende Person in den Vordergrund. Die gewünschte Handlung bleibt unausgesprochen, sodass die Empfängerin sie erraten muss.",
+					"blocks": [
+						{
+							"text": "Ich-Form und Vorwurf",
+							"label": "Wortwahl",
+							"tone": "subject"
+						},
+						{
+							"text": "Keine Bitte, nur Erwartung",
+							"label": "Satzbau",
+							"tone": "predicate"
+						},
+						{
+							"text": "Der Empfänger weicht aus",
+							"label": "Wirkung",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Verborgen",
+					"text": "Sachlich, aber nicht lesbar",
+					"detail": "Nominalstil und Passiv geben der Sache ein sachliches Ansehen. Weil die handelnde Person fehlt, bleibt unklar, was der Empfänger tun soll.",
+					"blocks": [
+						{
+							"text": "Nominalstil und Passiv",
+							"label": "Wortwahl",
+							"tone": "subject"
+						},
+						{
+							"text": "Handlung steckt in Nomen",
+							"label": "Satzbau",
+							"tone": "predicate"
+						},
+						{
+							"text": "Die Bitte wird nicht erkannt",
+							"label": "Wirkung",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Treffend",
+					"text": "Sachlich und handlungsfähig",
+					"detail": "Ein aktives Verb, klare Wörter und eine Frist mit Begründung machen die Handlung sichtbar. Der Empfänger kann sofort entscheiden und antworten.",
+					"blocks": [
+						{
+							"text": "Aktives Verb, klare Wörter",
+							"label": "Wortwahl",
+							"tone": "subject"
+						},
+						{
+							"text": "Frist mit Begründung",
+							"label": "Satzbau",
+							"tone": "predicate"
+						},
+						{
+							"text": "Der Empfänger kann handeln",
+							"label": "Wirkung",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Was soll beim Leser ankommen?",
+						"label": "Leitfrage",
+						"tone": "subject"
+					},
+					{
+						"text": "Wortwahl, Satzbau, Struktur",
+						"label": "Ebenen",
+						"tone": "predicate"
+					},
+					{
+						"text": "Was stört?",
+						"label": "Frage",
+						"tone": "detail"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "dbos12-ki-fehlerschwerpunkte",
+		"stage": "sprache",
+		"title": "KI-gestützt an Fehlerschwerpunkten arbeiten",
+		"skill": "Formuliere gezielte Anfragen an eine KI-Anwendung für deinen Fehlerschwerpunkt und prüfe jeden Vorschlag am Text und am amtlichen Regelwerk.",
+		"bindings": [
+			"4.3"
+		],
+		"paragraphs": [
+			"KI-gestützte Anwendungen können beim Üben helfen, aber nur, wenn du die Verantwortung für die Prüfung behältst. Sie sind Werkzeuge, die zu einem Text und einer Anweisung einen Vorschlag erzeugen; sie kennen nicht dein Fehlerbild, dein geplantes Schreiben und deine Klasse, und ihre Auskünfte über Regeln der deutschen Rechtschreibung sind nicht automatisch richtig. Deshalb ist die Reihenfolge entscheidend: Erst bestimmst du den Fehlerschwerpunkt selbst, etwa aus einer eigenen Fehlerzählung, dann markierst du die betroffene Textstelle, dann formulierst du die Anfrage mit Fehlerart, Stelle und dem Anspruch, zu jedem Fund die Regel und die Begründung zu nennen, und erst danach prüfst du jeden einzelnen Vorschlag am Text und am amtlichen Regelwerk. Bestätigtes kommt in dein Fehlerheft, alles andere wird verworfen. Diese Trennung von Erzeugen und Prüfen ist der Kern der Kompetenz: Die Anwendung liefert Rohmaterial, die fachliche Entscheidung bleibt bei dir.",
+			"Am Arbeitsblatt im Material ist dieser Ablauf an einer erfundenen Antwort durchgespielt. Die Frage der Schülerin nennt die Fehlerart Substantivschreibung nach Präposition, den Textabschnitt und den Anspruch nach Begründung; die Antwort der Anwendung nennt vier Fundstellen, begründet aber nur zwei davon und ordnet eine Stelle falsch zu. Beim Prüfen fällt außerdem auf, dass die Begründung der Anwendung eine Regel nennt, die es so nicht gibt. Die Schülerin übernimmt deshalb keine der genannten Fundstellen, findet aber den tatsächlichen Fehler im Text und schreibt sich die Regel in ihr Fehlerheft. Konsequenz: Die Anwendung wird nicht zum Korrektor, sondern zum Gegenstand der Prüfung. Was du abschließend notierst, ist nicht die Antwort der Anwendung, sondern deine eigene Regel mit Ort, Auslöser und richtiger Schreibweise. Nur so bleibt die Fehlerarbeit deine, und nur so entsteht ein Fortschritt, den du selbst erklären kannst."
+		],
+		"material": "Fiktives Arbeitsblatt mit erfundener Beispielantwort (Beispieltexte, erfunden)\nEigener Textabschnitt aus einem Bericht: »Die Anmeldung erfolgt über das Portal, danach erhält man eine Bestätigung per mail. Nach der Bestätigung werden die Daten der Bewerber geprüft.«\nFrage an die KI-Anwendung: »Finde alle Stellen, an denen ein Substantiv nach einer Präposition klein geschrieben wurde. Nenne zu jeder Stelle die Textstelle, die Regel und eine kurze Begründung.«\nAntwort einer KI-Anwendung (Beispielantwort, erfunden, nicht von einem echten Modell erzeugt): »Stelle eins, Portal: richtig geschrieben. Stelle zwei, Bestätigung: richtig geschrieben. Stelle drei, Daten: richtig geschrieben. Stelle vier, nach der Bestätigung: falsch, Bestätigung muss groß geschrieben werden. Begründung: Nach Präpositionen werden Substantive immer großgeschrieben, außer wenn sie einen Stoffnamen oder ein abstraktes Substantiv bezeichnen.«\nPrüfauftrag: Gehe jede der vier genannten Stellen am eigenen Text und am amtlichen Regelwerk durch. Entscheide für jede Stelle, ob du sie bestätigst oder verwirfst, und notiere deine eigene Regel für dein Fehlerheft.",
+		"materialLabel": "Fiktives Arbeitsblatt mit erfundener KI-Antwort (Beispieltexte, erfunden)",
+		"sourceIds": [
+			"lehrplan",
+			"sprache-regelwerk"
+		],
+		"takeaway": "Bestimme den Fehlerschwerpunkt selbst, frage mit Fehlerart, Stelle und Begründungsanspruch und prüfe jeden Vorschlag am Text und am amtlichen Regelwerk, bevor du ihn übernimmst.",
+		"lehrplan": "D12 · 4.3",
+		"check": {
+			"wrong": "Mit der Frage, ob dein Text insgesamt gut geschrieben ist.",
+			"explanation": "Eine Anfrage mit Fehlerart, Textstelle und dem Anspruch auf Begründung liefert einzeln prüfbare Funde. Eine allgemeine Frage nach Qualität oder eine Bitte um Komplettüberarbeitung liefert nichts, was du gezielt prüfen kannst."
+		},
+		"cases": [
+			{
+				"prompt": "Warum kann eine fehlerhafte Begründung der Anwendung trotz richtiger Stelle unbrauchbar sein?",
+				"options": [
+					"Weil eine tragfähige Begründung fehlt und die Stelle deshalb neu geprüft werden muss.",
+					"Weil das amtliche Regelwerk erst nach der Antwort der Anwendung gelesen werden darf.",
+					"Weil eine Begründung in einem Fehlerheft grundsätzlich nicht erlaubt ist."
+				],
+				"answer": "Weil eine tragfähige Begründung fehlt und die Stelle deshalb neu geprüft werden muss.",
+				"feedback": "Eine richtige Stelle ohne tragfähige Begründung ist kein Befund, den du übernehmen kannst. Du müsstest die Stelle neu prüfen, und genau dafür ist das Fehlerheft gedacht: Es hält deine eigene Regel fest."
+			},
+			{
+				"prompt": "Wie nutzt du eine KI-Anwendung am sinnvollsten für deinen Fehlerschwerpunkt?",
+				"options": [
+					"Du nennst Fehlerart, Textstelle und den Anspruch nach Begründung und prüfst die Antwort danach selbst.",
+					"Du bittest um eine vollständige Überarbeitung, damit der Text danach fehlerfrei ist.",
+					"Du fragst, ob dein Text gut geschrieben sei, und übernimmst die Korrekturen."
+				],
+				"answer": "Du nennst Fehlerart, Textstelle und den Anspruch nach Begründung und prüfst die Antwort danach selbst.",
+				"feedback": "Eine unbestimmte Frage liefert eine unbestimmte Antwort. Erst Fehlerart, Stelle und Begründungsanspruch machen die Antwort einzeln prüfbar, und die Prüfung selbst bleibt bei dir."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Arbeite das Arbeitsblatt aus dem Material durch. Stelle für jede der vier von der Anwendung genannten Stellen fest: Ist die Stelle tatsächlich ein Fehler? Trage deine Entscheidung mit kurzer Begründung in eine Tabelle ein und nenne zusätzlich die Stelle, an der der echte Fehler im Textabschnitt steckt. Formuliere zum Schluss deine eigene Regel für das Fehlerheft mit Ort, Auslöser und richtiger Schreibweise.",
+				"model": "Stelle eins, Portal: Die Stelle ist kein Fehler, denn nach der Präposition über steht das Portal als Substantiv und ist großgeschrieben. Ich bestätige sie nicht als Fundstelle. Stelle zwei, Bestätigung: ebenfalls kein Fehler, denn die Bestätigung steht als Objekt von erhält und ist großgeschrieben. Stelle drei, Daten: kein Fehler, denn das Substantiv ist großgeschrieben und bildet das Subjekt des Satzes. Stelle vier, nach der Bestätigung: Die Stelle ist kein Fehler, die Anwendung beanstandet hier eine Bestätigung, obwohl das Wort großgeschrieben ist; ich verwerfe den Fund, weil die Begründung nicht zur Stelle passt. Der echte Fehler liegt an anderer Stelle, nämlich bei per mail, denn das fremdsprachige Wort wird im Deutschen als Substantiv geschrieben und muss großgeschrieben werden: per Mail. Meine Regel für das Fehlerheft lautet: Wenn ein fremdsprachiges Wort wie Mail oder Video als Substantiv steht, schreibe ich es groß, auch nach einer Präposition wie per oder ohne.",
+				"criteria": [
+					"Für jede der vier genannten Stellen ist eine begründete Entscheidung notiert",
+					"Der tatsächliche Fehler im Textabschnitt ist gefunden",
+					"Die eigene Regel nennt Ort, Auslöser und richtige Schreibweise"
+				]
+			},
+			"2": {
+				"prompt": "Du hast eine eigene Fehlerzählung, die dir zeigt, dass du bei der Kommasetzung nach Nebensätzen unsicher bist. Formuliere eine präzise Anfrage an eine KI-Anwendung für genau diese Fehlerart, mit Textstelle und dem Anspruch nach Begründung. Beschreibe anschließend, wie du die Antwort prüfst, was du bei einem Fund bestätigst und was du bei einem nicht belegten Rat verwirfst.",
+				"model": "Meine Anfrage lautet: Finde in meinem Absatz über die Anmeldung die Stellen, an denen das Komma nach einem Nebensatz fehlt oder falsch gesetzt ist. Nenne zu jeder Stelle den genauen Satz, die Regel in einem Satz und eine Begründung, warum das Komma dort steht oder fehlt. Meine Prüfung besteht aus drei Schritten: Ich lese jeden Fund an der Stelle im Absatz nach, ich bestimme, wo der Nebensatz beginnt und endet, also vom einleitenden Wort bis zum finiten Verb, und ich vergleiche mit der Regel, dass ein Nebensatz durch Komma vom Hauptsatz abgetrennt wird. Bestätigen werde ich nur Stellen, an denen die Regel trägt und die Satzanalyse das stützt. Verwerfen werde ich jeden Rat, der eine Faustregel ohne Beleg nennt oder der auf eine Stelle zielt, die im Text gar nicht vorkommt. Meine eigene Regel notiere ich danach so, dass sie Ort und Auslöser benennt, damit ich sie in der nächsten Runde wieder anwenden kann.",
+				"criteria": [
+					"Die Anfrage nennt Fehlerart, Stelle und Begründungsanspruch",
+					"Das Prüfverfahren mit mindestens zwei Schritten ist beschrieben",
+					"Regel für Bestätigen und Verwerfen ist formuliert"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Drei Schritte mit der Anwendung",
+			"steps": [
+				{
+					"label": "Fragen",
+					"text": "Genau eine Fehlerart",
+					"detail": "Du nennst Fehlerart, Textstelle und den Anspruch nach Begründung. Eine pauschale Überarbeitungsbitte liefert keine prüfbaren Einzelergebnisse.",
+					"blocks": [
+						{
+							"text": "Fehlerart und Stelle nennen",
+							"label": "Ansatz",
+							"tone": "subject"
+						},
+						{
+							"text": "Begründung je Fund verlangen",
+							"label": "Anspruch",
+							"tone": "predicate"
+						},
+						{
+							"text": "Keine Pauschalkorrektur",
+							"label": "Grenze",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Prüfen",
+					"text": "Jeden Fund selbst nachsehen",
+					"detail": "Du liest jede Stelle am Text nach und ziehst das amtliche Regelwerk heran. Erst dieser Abgleich macht aus einem Vorschlag einen Befund.",
+					"blocks": [
+						{
+							"text": "Stelle am Text nachlesen",
+							"label": "Am Text",
+							"tone": "subject"
+						},
+						{
+							"text": "Regelwerk heranziehen",
+							"label": "Am Regelwerk",
+							"tone": "predicate"
+						},
+						{
+							"text": "Bestätigt oder verworfen",
+							"label": "Ergebnis",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Sichern",
+					"text": "Eigene Regel festhalten",
+					"detail": "Du notierst deine eigene Regel mit Ort, Auslöser und richtiger Schreibweise. Was du bestätigt hast, gehört ins Fehlerheft, alles andere wird verworfen.",
+					"blocks": [
+						{
+							"text": "Ort und Auslöser notieren",
+							"label": "Regel",
+							"tone": "subject"
+						},
+						{
+							"text": "Fund oder Irrtum markieren",
+							"label": "Protokoll",
+							"tone": "predicate"
+						},
+						{
+							"text": "Fortschritt bleibt sichtbar",
+							"label": "Ergebnis",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Welcher Fehler stört dich?",
+						"label": "Start",
+						"tone": "subject"
+					},
+					{
+						"text": "Frage, Prüfung, Fehlerheft",
+						"label": "Ablauf",
+						"tone": "predicate"
+					},
+					{
+						"text": "Was prüfe ich selbst?",
+						"label": "Frage",
+						"tone": "detail"
+					}
+				]
+			}
+		}
+	}
+]

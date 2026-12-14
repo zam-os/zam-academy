@@ -2186,6 +2186,21 @@
       "desc": "Französisch für die 12. Klasse der bayerischen Fachoberschule. Vier Lernpfade für AHR, Grundkurs, Aufbaukurs und Französisch fortgeführt. Mit Hörtexten zum Offline-Abspielen, interaktiven Werkstätten, zwei Übungsniveaus und 174 ZAM-Karten."
     },
     {
+      "id": "franzoesisch-bos-12",
+      "app": "franzoesisch-bos-12",
+      "version": "0.0",
+      "title": "Französisch 12",
+      "fach": "franzoesisch",
+      "grade": 12,
+      "school": "bos",
+      "zweige": "Grundkurs IW (G), Aufbaukurs IW (A), Wahlpflichtfach AHR und Fortgeführt 12/13 (F)",
+      "lessons": 75,
+      "cards": 150,
+      "lang": ["de", "fr"],
+      "gebiete": ["Verstehen, sprechen und vermitteln", "Grammatik für Alltag und Beruf", "Wortschatz und Wendungen", "Interkulturelle Kompetenz", "Texte und Medien", "Lern- und Prüfstrategien", "Lebenswelt und Arbeitswelt"],
+      "desc": "Französisch in der 12. Klasse der Berufsoberschule nach allen vier offiziellen LehrplanPLUS-BOS-12-Plänen (Grundkurs IW, Aufbaukurs IW, AHR und Fortgeführt 12/13): 75 Lektionen mit Kommunikation, Basis- und Aufbaugrammatik, Wortschatz, Wirtschaftssektoren, Gesundheit, Zeit- und Selbstmanagement, Francophonie und Textarbeit. Jede Lektion verbindet interaktives Schaubild, Werkstatt, Textfall, Schnellcheck und zwei Schreibniveaus mit 150 ZAM-Karten."
+    },
+    {
       "id": "mathematik-fos-12",
       "app": "mathematik-fos-12",
       "version": "0.1",
@@ -5161,7 +5176,7 @@
     {
       "id": "deutsch-fos-12",
       "app": "deutsch-fos-12",
-      "version": "0.0",
+      "version": "0.1",
       "title": "Deutsch 12",
       "fach": "deutsch",
       "grade": 12,
@@ -5179,6 +5194,28 @@
         "Sprache und Rechtschreibung"
       ],
       "desc": "Deutsch in der 12. Klasse der Fachoberschule (alle Ausbildungsrichtungen) in 63 Lektionen: Zuhören und Mitschrift, Vortrag und Referat, Debatte und Gesprächsführung, szenisches Spiel, Lesetechniken, Literatur des 20. und 21. Jahrhunderts, Epik, Drama und Lyrik, Ganzschrift, Sachtexte und Medien, Schreibfunktionen, Planung, Feedback und Überarbeitung, argumentative und informative Texte, Interpretation und produktives Schreiben, Gegenwartssprache, Kommunikationstheorie, Textkohärenz, Grammatik, Wortschatz und Rechtschreibstrategien. Jede Lektion hat ein interaktives Modell, zwei Fälle und Aufgaben auf zwei Stufen; dazu 126 ZAM-Karten. LehrplanPLUS Bayern, gültig ab Schuljahr 2027/28."
+    },
+    {
+      "id": "deutsch-bos-12",
+      "app": "deutsch-bos-12",
+      "version": "0.0",
+      "title": "Deutsch 12",
+      "fach": "deutsch",
+      "grade": 12,
+      "school": "bos",
+      "zweige": "alle Ausbildungsrichtungen",
+      "lessons": 63,
+      "cards": 126,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Sprechen und Zuhören",
+        "Lesen und Medien",
+        "Schreiben",
+        "Sprache und Rechtschreibung"
+      ],
+      "desc": "Deutsch in der 12. Klasse der Berufsoberschule (alle Ausbildungsrichtungen) in 63 Lektionen: Zuhören und Mitschrift, Vortrag und Referat, Debatte und Gesprächsführung, szenisches Spiel, Lesetechniken, Literatur des 20. und 21. Jahrhunderts, Epik, Drama und Lyrik, Ganzschrift, Sachtexte und Medien, Schreibfunktionen, Planung, Feedback und Überarbeitung, argumentative und informative Texte, Interpretation und produktives Schreiben, Gegenwartssprache, Kommunikationstheorie, Textkohärenz, Grammatik, Wortschatz und Rechtschreibstrategien. Jede Lektion hat ein interaktives Modell, zwei Fälle und Aufgaben auf zwei Stufen; dazu 126 ZAM-Karten. LehrplanPLUS Bayern, gültig ab Schuljahr 2027/28."
     },
     {
       "id": "englisch-fos-11",
