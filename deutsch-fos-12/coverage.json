@@ -1,0 +1,784 @@
+{
+ "curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/12/deutsch/gueltig_ab_27_28",
+ "plan": "Deutsch 12, Fachoberschule, ein Fachlehrplan für alle Ausbildungsrichtungen, gültig ab Schuljahr 2027/28",
+ "school_type": "fos",
+ "grade": 12,
+ "subject": "deutsch",
+ "checked": "2026-12-13",
+ "curriculum_sha256": "08b98f43ef9484c40a62bbaf47dc433713c97bbe43b131b41ce9e9e2413407fc",
+ "areas": [
+  {
+   "lb": 1,
+   "title": "Sprechen und Zuhören",
+   "hours": null
+  },
+  {
+   "lb": 2,
+   "title": "Lesen – mit Texten und weiteren Medien umgehen",
+   "hours": null
+  },
+  {
+   "lb": 3,
+   "title": "Schreiben",
+   "hours": null
+  },
+  {
+   "lb": 4,
+   "title": "Sprachgebrauch und Sprache untersuchen und reflektieren",
+   "hours": null
+  }
+ ],
+ "rows": [
+  {
+   "id": "1.1.1",
+   "lb": 1,
+   "section": "1.1",
+   "position": 1,
+   "competence": "hören mündlichen Beiträgen (z. B. Gespräche, Debatten, Vorträge) aufmerksam zu, um auch unter Berücksichtigung nonverbaler und paraverbaler Signale Aussage, Intention sowie ggf. Argumentation zu erfassen und Wertschätzung auszudrücken. Sie geben mithilfe von strukturierten Mitschriften konstruktiv und differenziert Feedback.",
+   "lessons": [
+    "dfos12-zuhoeren-mitschrift"
+   ],
+   "status": "supported",
+   "evidence": "Die Lektion trennt Aussage, Intention und Argumentation, modelliert eine strukturierte Mitschrift und ein wertschätzendes Feedback; das Zuhören in echten Gesprächen und das Zurückmelden im Raum bleiben im Unterricht."
+  },
+  {
+   "id": "1.1.2",
+   "lb": 1,
+   "section": "1.1",
+   "position": 2,
+   "competence": "erfassen differenziert Aussagen aus komplexen gesprochenen literarischen und pragmatischen Texten, indem sie Inhalte in eigenen Worten zusammenfassen, Intentionen darlegen und eine eigene Position zum Gehörten entwickeln.",
+   "lessons": [
+    "dfos12-hoertext-position"
+   ],
+   "status": "supported",
+   "evidence": "Das Paket liefert keine Aufnahmen: Eine andere Person liest den Text vor. Die Aufgaben fassen zusammen, legen die Intention dar und entwickeln eine eigene Position; längere authentische Hörtexte bleiben im Unterricht."
+  },
+  {
+   "id": "1.2.1",
+   "lb": 1,
+   "section": "1.2",
+   "position": 1,
+   "competence": "lesen bzw. tragen literarische und pragmatische Texte formgerecht und sinngestaltend vor und verdeutlichen damit Inhalt sowie Aussageabsicht, auch um Texte interpretatorisch zu erschließen.",
+   "lessons": [
+    "dfos12-vortragen-sinngestaltend"
+   ],
+   "status": "supported",
+   "evidence": "Die Lektion bereitet formgerechtes, sinngestaltendes Vortragen mit Pausen- und Betonungszeichen vor; der Vortrag vor anderen bleibt im Unterricht."
+  },
+  {
+   "id": "1.2.2",
+   "lb": 1,
+   "section": "1.2",
+   "position": 2,
+   "competence": "sprechen frei, strukturiert, adressaten- sowie themengerecht und setzen Fachwortschatz zielgerichtet ein.",
+   "lessons": [
+    "dfos12-frei-sprechen-fachwortschatz"
+   ],
+   "status": "supported",
+   "evidence": "Die Lektion baut einen gegliederten, adressaten- und themengerechten Vortrag mit Fachwortschatz auf; das freie Sprechen vor der Klasse und die Rückmeldung der Zuhörenden bleiben im Unterricht."
+  },
+  {
+   "id": "1.2.3",
+   "lb": 1,
+   "section": "1.2",
+   "position": 3,
+   "competence": "referieren sicher über komplexe Themen und Texte und unterstützen ihre Beiträge effektiv mit passenden Materialien und Medien.",
+   "lessons": [
+    "dfos12-referieren-materialien"
+   ],
+   "status": "supported",
+   "evidence": "Die Lektion plant ein Referat über ein komplexes Thema mit passenden Materialien und Medien und prüft deren Eignung; das Halten des Referats und der Umgang mit den Medien im Raum bleiben im Unterricht."
+  },
+  {
+   "id": "1.2.4",
+   "lb": 1,
+   "section": "1.2",
+   "position": 4,
+   "competence": "setzen im Vortrag sprachliche, nonverbale und paraverbale Mittel gezielt ein, um Interesse zu wecken, das Gesagte verständlich darzustellen und den eigenen Standpunkt überzeugend darzulegen.",
+   "lessons": [
+    "dfos12-vortrag-mittel-wirkung"
+   ],
+   "status": "supported",
+   "evidence": "Die Lektion arbeitet sprachliche, nonverbale und paraverbale Mittel und ihre Wirkung heraus; die Wirkung auf ein echtes Publikum bleibt im Unterricht."
+  },
+  {
+   "id": "1.3.1",
+   "lb": 1,
+   "section": "1.3",
+   "position": 1,
+   "competence": "handeln in der jeweiligen Gesprächssituation (z. B. Debatte, Diskussion, literarisches Gespräch) wertschätzend sowie verbal, paraverbal und nonverbal gewandt und sicher, z. B. indem sie die Argumente anderer gezielt aufgreifen und die eigene Meinung und den persönlichen Standpunkt differenziert, überzeugend und ggf. unter Berücksichtigung von Einräumungen darstellen.",
+   "lessons": [
+    "dfos12-gespraech-wertschaetzend"
+   ],
+   "status": "supported",
+   "evidence": "Die Lektion übt wertschätzendes Gesprächsverhalten, das Aufgreifen fremder Argumente und gezieltes Nachfragen an Fällen; die Gespräche selbst bleiben im Unterricht."
+  },
+  {
+   "id": "1.3.2",
+   "lb": 1,
+   "section": "1.3",
+   "position": 2,
+   "competence": "bereiten Diskussionen bzw. Debatten vor, agieren bei der Durchführung situations-, partner- und sachgerecht und fassen Gesprächsergebnisse zusammen.",
+   "lessons": [
+    "dfos12-debatte-vorbereiten"
+   ],
+   "status": "supported",
+   "evidence": "Die Lektion bereitet Debatten vor, übt die Durchführung und das Zusammenfassen der Ergebnisse; die Debatte im Raum bleibt im Unterricht."
+  },
+  {
+   "id": "1.4.1",
+   "lb": 1,
+   "section": "1.4",
+   "position": 1,
+   "competence": "nutzen szenische Verfahren zur Interpretation literarischer Texte. Dabei reflektieren sie die Umsetzung der eingenommenen Rolle und ihre Wirkung auf das Publikum.",
+   "lessons": [
+    "dfos12-szenisch-interpretieren"
+   ],
+   "status": "supported",
+   "evidence": "Die Lektion plant szenische Verfahren zur Interpretation und reflektiert Rolle und Wirkung; das Spielen vor Publikum bleibt im Unterricht."
+  },
+  {
+   "id": "1.4.2",
+   "lb": 1,
+   "section": "1.4",
+   "position": 2,
+   "competence": "setzen unterschiedliche szenische Verfahren zur kreativen Aufbereitung von Themen ein.",
+   "lessons": [
+    "dfos12-szenisch-themen"
+   ],
+   "status": "supported",
+   "evidence": "Die Lektion entwirft szenische Verfahren zur Aufbereitung von Themen mit einem Storyboard; die Aufführung bleibt im Unterricht."
+  },
+  {
+   "id": "2.1.1",
+   "lb": 2,
+   "section": "2.1",
+   "position": 1,
+   "competence": "wählen bei der Erschließung pragmatischer und literarischer Texte dem jeweiligen Leseziel und der Textdarbietung (analog oder digital) entsprechend selbständig passende Lesestrategien (z. B. orientierendes, selektives, intensives Lesen, analytisches Lesen) und nutzen diese effektiv und reflektiert.",
+   "lessons": [
+    "dfos12-lesetechniken-ziel"
+   ],
+   "status": "implemented",
+   "evidence": "Die Lektion vergleicht Lesetechniken und ordnet sie Lesezielen und Textdarbietungen zu; Fälle und Transferaufgaben üben die Wahl."
+  },
+  {
+   "id": "2.1.2",
+   "lb": 2,
+   "section": "2.1",
+   "position": 2,
+   "competence": "dokumentieren ihr Textverständnis zielgerichtet und reflektiert in unterschiedlichen, auch komplex angelegten Formen, z. B. Portfolios, Gliederungen, kreative Leseprodukte wie Filmbeitrag, Podcast, Autor- oder Figureninterview.",
+   "lessons": [
+    "dfos12-textverstaendnis-dokumentieren"
+   ],
+   "status": "implemented",
+   "evidence": "Die Lektion dokumentiert Textverständnis in Portfolios, Gliederungen und kreativen Leseprodukten und reflektiert die gewählte Form."
+  },
+  {
+   "id": "2.1.3",
+   "lb": 2,
+   "section": "2.1",
+   "position": 3,
+   "competence": "erschließen komplexe literarische und pragmatische Texte auch mit größerem Umfang selbständig, erweitern ihr Repertoire an Texten, Motiven sowie Themen und stellen auf dieser Basis zielgerichtet und differenziert Zusammenhänge zwischen Texten unterschiedlicher Art her.",
+   "lessons": [
+    "dfos12-texte-selbststaendig-erschliessen"
+   ],
+   "status": "implemented",
+   "evidence": "Die Lektion erschließt einen längeren Text selbständig, erweitert das Repertoire an Motiven und Themen und setzt die Teile in Beziehung."
+  },
+  {
+   "id": "2.1.4",
+   "lb": 2,
+   "section": "2.1",
+   "position": 4,
+   "competence": "entwickeln und überprüfen im Leseprozess eigene Verstehensentwürfe und Deutungshypothesen zu pragmatischen und literarischen Texten, reflektieren Mehrdeutigkeit und nutzen Kontextualisierungen für ein vertieftes Textverständnis.",
+   "lessons": [
+    "dfos12-deutungshypothesen-mehrdeutigkeit"
+   ],
+   "status": "implemented",
+   "evidence": "Die Lektion entwickelt und überprüft Deutungshypothesen, reflektiert Mehrdeutigkeit und bezieht Kontextinformationen ein."
+  },
+  {
+   "id": "2.2.1",
+   "lb": 2,
+   "section": "2.2",
+   "position": 1,
+   "competence": "erfahren Literatur als Möglichkeit der Begegnung mit anderen Zeiten, Gesellschaften, Kulturen oder Milieus und begreifen die Mehrdeutigkeit von literarischen Texten. Sie erkennen deren Wert für die Persönlichkeitsentwicklung, indem sie eigene Einstellungen, Verhaltensweisen und Wertvorstellungen diskutieren und sich mit Grundfragen menschlicher Existenz auseinandersetzen.",
+   "lessons": [
+    "dfos12-literatur-begegnung"
+   ],
+   "status": "implemented",
+   "evidence": "Die Lektion öffnet Literatur als Begegnung mit anderen Zeiten, Gesellschaften und Milieus und arbeitet Mehrdeutigkeit an einem Beispieltext heraus."
+  },
+  {
+   "id": "2.2.2",
+   "lb": 2,
+   "section": "2.2",
+   "position": 2,
+   "competence": "erschließen epische, szenisch-dialogische (z. B. Drama, Drehbuch bzw. Filmtranskript, Hörspielskript) und ggf. lyrische Texte und nutzen dazu unterschiedliche Kategorien und Gestaltungsmittel, z. B. Figurengestaltung, Figurenbeziehungen, Konflikt, Motiv/Thema, Gesprächsverhalten, Sprache, Aspekte der Raum- und Zeitgestaltung. Ihre Ergebnisse verwenden sie für eine schlüssige Deutung, wobei sie ggf. auch zentrale Themen und Motive vergleichen und Verbindungen zu ihren eigenen Erfahrungen herstellen.",
+   "lessons": [
+    "dfos12-epik-analyse",
+    "dfos12-drama-szenisch-dialogisch",
+    "dfos12-lyrik-analyse"
+   ],
+   "status": "implemented",
+   "evidence": "Die Lektion erschließt einen epischen Text mit Inhalt, Aufbau, Sprache, Konflikt, Raum, Zeit und Figurenkonstellation. Die Lektion erschließt einen szenisch-dialogischen Text mit Gesprächsführung, Figurenbeziehungen und Regieanweisungen. Die Lektion erschließt ein Gedicht mit Versbau, Reim, Bildsprache und Sprechsituation."
+  },
+  {
+   "id": "2.2.3",
+   "lb": 2,
+   "section": "2.2",
+   "position": 3,
+   "competence": "bewerten auch im Austausch mit anderen kriteriengeleitet und reflektiert die Qualität von literarischen Texten (z. B. subjektive Relevanz, zeitgenössische bzw. überzeitliche Bedeutsamkeit, Sprache), um eine tiefere Auseinandersetzung mit diesen zu ermöglichen.",
+   "lessons": [
+    "dfos12-literatur-bewerten"
+   ],
+   "status": "implemented",
+   "evidence": "Die Lektion bewertet literarische Texte kriteriengeleitet, etwa nach subjektiver Relevanz und zeitgenössischer Bedeutsamkeit."
+  },
+  {
+   "id": "2.2.4",
+   "lb": 2,
+   "section": "2.2",
+   "position": 4,
+   "competence": "erschließen und verstehen literarische Texte, indem sie kreative handlungs- und produktionsorientierte Verfahren nutzen (z. B. szenisches Interpretieren / Lesen, Rollenspiel, kreative Schreibformen, Leseportfolio, bildnerische und mediale Bearbeitung) und ihr Ergebnis reflektieren.",
+   "lessons": [
+    "dfos12-handlungsorientiert-verfahren"
+   ],
+   "status": "supported",
+   "evidence": "Die Lektion bereitet handlungs- und produktionsorientierte Verfahren wie szenisches Lesen und Rollenspiel vor: Aufgabe mit Textbezug, Trennung von erfundener Rede und Textstelle und eine schriftliche Reflexion des Ergebnisses; das Spiel mit verteilten Rollen selbst bleibt im Unterricht."
+  },
+  {
+   "id": "2.2.5",
+   "lb": 2,
+   "section": "2.2",
+   "position": 5,
+   "competence": "begreifen Literatur anhand von exemplarischen Texten aus dem 20. und 21. Jahrhundert als künstlerische Auseinandersetzung mit gesellschaftlichen, politischen oder wirtschaftlichen Bedingungen bzw. Entwicklungen und ggf. deren Zeitgebundenheit, z. B. Krieg, Diktatur, Krisen, technischer Fortschritt, soziale Ungleichheit, Geschlechterrollen, Familienmodelle. Sie berücksichtigen auch Leitideen und Motivik, um ihr Textverständnis zu vertiefen.",
+   "lessons": [
+    "dfos12-literatur-20-21-jahrhundert"
+   ],
+   "status": "implemented",
+   "evidence": "Die Lektion liest exemplarische Texte des 20. und 21. Jahrhunderts als künstlerische Auseinandersetzung mit gesellschaftlichen und politischen Fragen."
+  },
+  {
+   "id": "2.2.6",
+   "lb": 2,
+   "section": "2.2",
+   "position": 6,
+   "competence": "erweitern ihr Verständnis von Literatur durch die Auseinandersetzung mit mindestens einer epischen oder dramatischen Ganzschrift aus dem 20. oder 21. Jahrhundert, die Themen von gesellschaftlicher Relevanz aufgreift und über den eigenen Erfahrungshorizont hinausgeht. Die Behandlung ausgewählter Filme bzw. Filmszenen wird zudem empfohlen (vorzugsweise in Verbindung mit der Analyse szenisch-dialogischer Texte).",
+   "lessons": [
+    "dfos12-ganzschrift-lektuere"
+   ],
+   "status": "supported",
+   "evidence": "Die Lektion bereitet die Lektüre einer Ganzschrift mit Leseplan, Schwerpunkten und Reflexionsaufgabe vor; das Lesen des Werks selbst bleibt außerhalb der App."
+  },
+  {
+   "id": "2.3.1",
+   "lb": 2,
+   "section": "2.3",
+   "position": 1,
+   "competence": "werten komplexe und gedanklich anspruchsvollere lineare, nichtlineare und ggf. multiple pragmatische Texte unter Berücksichtigung des Aussagewerts der Quellen zielgerichtet und differenziert aus und machen die Ergebnisse der Lektüre für den eigenen Erkenntnisprozess sowie für die Produktion eigener Texte nutzbar.",
+   "lessons": [
+    "dfos12-sachtexte-auswerten"
+   ],
+   "status": "implemented",
+   "evidence": "Die Lektion wertet lineare, nichtlineare und multiple pragmatische Texte quellenkritisch aus, mit einem Diagramm aus klar gekennzeichneten Beispieldaten."
+  },
+  {
+   "id": "2.3.2",
+   "lb": 2,
+   "section": "2.3",
+   "position": 2,
+   "competence": "analysieren pragmatische Texte im Hinblick auf Intention, Kernaussagen, Adressatenbezug und Gedankenstruktur und setzen sich kritisch mit argumentativen sowie sprachlichen Strategien der Lesersteuerung im Text auseinander, z. B. Framing, Storytelling, Emotionalisierung, Polarisierung, Bildlichkeit.",
+   "lessons": [
+    "dfos12-sachtext-analyse"
+   ],
+   "status": "implemented",
+   "evidence": "Die Lektion analysiert Intention, Kernaussagen, Adressatenbezug und Gedankenstruktur und setzt sich mit argumentativen und sprachlichen Strategien auseinander."
+  },
+  {
+   "id": "2.3.3",
+   "lb": 2,
+   "section": "2.3",
+   "position": 3,
+   "competence": "beurteilen die sprachliche, inhaltliche und argumentative Gestaltung von pragmatischen Texten, auch indem sie kriteriengeleitet themengleiche Texte kritisch vergleichen. Sie entwickeln sicher einen eigenen Standpunkt und überprüfen Werthaltungen.",
+   "lessons": [
+    "dfos12-sachtexte-vergleichen"
+   ],
+   "status": "implemented",
+   "evidence": "Die Lektion vergleicht themengleiche Texte kriteriengeleitet, beurteilt ihre Gestaltung und entwickelt einen eigenen Standpunkt."
+  },
+  {
+   "id": "2.4.1",
+   "lb": 2,
+   "section": "2.4",
+   "position": 1,
+   "competence": "nutzen moderne Medien sowie digitale Hilfsmittel (z. B. KI-Anwendungen) reflektiert und verantwortungsbewusst, um zielführend geeignete Informationen zu komplexen Themen oder Problemstellungen zu recherchieren. Dabei analysieren sie unter Berücksichtigung der Grenzen des gewählten Mediums bzw. Hilfsmittels die Informationen im Hinblick auf Seriosität sowie Zitierwürdigkeit und überprüfen die Aussagekraft der Quellen, die sie korrekt belegen bzw. zitieren.",
+   "lessons": [
+    "dfos12-medien-informationsgewinn"
+   ],
+   "status": "implemented",
+   "evidence": "Die Lektion nutzt Medien und digitale Hilfsmittel reflektiert, prüft Seriosität und Zitierwürdigkeit der Quellen und benennt die Grenzen des gewählten Mediums."
+  },
+  {
+   "id": "2.4.2",
+   "lb": 2,
+   "section": "2.4",
+   "position": 2,
+   "competence": "analysieren Einfluss und Auswirkungen moderner Medien auf Individuum und Gesellschaft, z. B. Desinformation, Manipulation, Social Bots, Deep Fakes, Demokratisierung vs. Digital Divide durch KI-Nutzung, Netzkommunikation.",
+   "lessons": [
+    "dfos12-medien-einfluss"
+   ],
+   "status": "implemented",
+   "evidence": "Die Lektion analysiert Einflüsse moderner Medien wie Desinformation, Manipulation, Social Bots, Deep Fakes und digitale Teilhabe an Beispielmaterial."
+  },
+  {
+   "id": "2.4.3",
+   "lb": 2,
+   "section": "2.4",
+   "position": 3,
+   "competence": "gestalten adressatengerechte und zweckbestimmte Medienprodukte (z. B. Plakat, Multimedia-Präsentation, Filmdokumentation, Audio- oder Video-Podcast) zur überzeugenden und kreativen Vermittlung bzw. Umsetzung eigener Positionen, Interpretationen oder Ideen. Dabei setzen sie medienspezifische Gestaltungsmittel zielführend ein und reflektieren deren Wirkung.",
+   "lessons": [
+    "dfos12-medienprodukt-gestalten"
+   ],
+   "status": "supported",
+   "evidence": "Die Lektion plant ein adressatengerechtes Medienprodukt mit Produktionsschritten und Kriterien; die Produktion von Plakat, Präsentation, Film oder Podcast bleibt im Unterricht."
+  },
+  {
+   "id": "2.4.4",
+   "lb": 2,
+   "section": "2.4",
+   "position": 4,
+   "competence": "untersuchen Medienbeiträge (z. B. Filmszenen, Serien, Hörspiele) im Hinblick auf medienspezifische Gestaltungsmittel und dahinterstehende Wirkungsabsichten. Dabei vergleichen sie ggf. die Umsetzung mit der Textvorlage.",
+   "lessons": [
+    "dfos12-medienbeitraege-wirkung"
+   ],
+   "status": "implemented",
+   "evidence": "Die Lektion untersucht Medienbeiträge wie Filmszenen, Serien und Hörspiele auf medienspezifische Gestaltungsmittel und Wirkungsabsichten."
+  },
+  {
+   "id": "3.1.1",
+   "lb": 3,
+   "section": "3.1",
+   "position": 1,
+   "competence": "nutzen das eigenständige Mit- und Herausschreiben effektiv als Mittel der Erschließung und Strukturierung anspruchsvoller Texte oder Themen sowie als Grundlage zur eigenen Hypothesenbildung.",
+   "lessons": [
+    "dfos12-mitschreiben-exzerpt"
+   ],
+   "status": "implemented",
+   "evidence": "Die Lektion nutzt Mit- und Herausschreiben zur Erschließung und Strukturierung anspruchsvoller Texte."
+  },
+  {
+   "id": "3.1.2",
+   "lb": 3,
+   "section": "3.1",
+   "position": 2,
+   "competence": "nutzen das eigenständige Schreiben als kreatives Ausdrucksmittel und integrieren literarische Techniken und Stilmittel, um komplexe Gedanken und Ideen zu entwickeln, darzustellen und ihre individuelle Perspektive zu artikulieren.",
+   "lessons": [
+    "dfos12-kreatives-schreiben"
+   ],
+   "status": "implemented",
+   "evidence": "Die Lektion integriert literarische Techniken und Stilmittel in eigene Texte und reflektiert die Wirkung."
+  },
+  {
+   "id": "3.1.3",
+   "lb": 3,
+   "section": "3.1",
+   "position": 3,
+   "competence": "nutzen das Schreiben zur Reflexion persönlicher Erfahrungen, Gefühle und Einstellungen, auch in der Auseinandersetzung mit fremden Gedanken, um tiefere Einsichten in ihre Haltungen und Entscheidungen zu gewinnen.",
+   "lessons": [
+    "dfos12-schreiben-reflexion"
+   ],
+   "status": "implemented",
+   "evidence": "Die Lektion nutzt Schreiben zur Reflexion persönlicher Erfahrungen und Einstellungen und nimmt fremde Perspektiven ein."
+  },
+  {
+   "id": "3.1.4",
+   "lb": 3,
+   "section": "3.1",
+   "position": 4,
+   "competence": "nutzen kooperative und kollaborative Formen des Schreibens selbständig als Mittel zur Entwicklung von komplexeren Gedanken bzw. Konzepten. Dabei erkennen sie Chancen und Grenzen unterschiedlicher Vorgehensweisen, um zielführend und konstruktiv zu arbeiten.",
+   "lessons": [
+    "dfos12-kollaboratives-schreiben"
+   ],
+   "status": "supported",
+   "evidence": "Die Lektion erklärt kooperative und kollaborative Schreibformen und ihre Regeln; das gemeinsame Schreiben in einer echten Gruppe bleibt im Unterricht."
+  },
+  {
+   "id": "3.1.5",
+   "lb": 3,
+   "section": "3.1",
+   "position": 5,
+   "competence": "nutzen geeignete KI-Anwendungen selbstbestimmt als Hilfsmittel zur Erfassung von Gedankengängen sowie Weiterentwicklung eigener Ideen und Schreibfähigkeiten. Dabei richten sie die jeweilige Anwendung unter Berücksichtigung ihrer Chancen und Grenzen auf eigene Bedürfnisse bzw. Anliegen aus und treten konstruktiv sowie kritisch mit dieser in Interaktion.",
+   "lessons": [
+    "dfos12-ki-schreibhilfe"
+   ],
+   "status": "implemented",
+   "evidence": "Die Lektion nutzt KI-Anwendungen selbstbestimmt als Schreibhilfe und prüft die erzeugten Antworten kritisch an einem Beispiel."
+  },
+  {
+   "id": "3.2.1",
+   "lb": 3,
+   "section": "3.2",
+   "position": 1,
+   "competence": "entwickeln eine aufgabenadäquate und adressatengerechte eigene Zielsetzung ihrer Texte mit einer aus dem Schreibauftrag abgeleiteten Schwerpunktsetzung, u. a. eigene Position, Deutungshypothese, Untersuchungsfrage.",
+   "lessons": [
+    "dfos12-schreibauftrag-zielsetzung"
+   ],
+   "status": "implemented",
+   "evidence": "Die Lektion leitet aus dem Schreibauftrag eine eigene Zielsetzung mit Schwerpunkten ab und richtet den Text daran aus."
+  },
+  {
+   "id": "3.2.2",
+   "lb": 3,
+   "section": "3.2",
+   "position": 2,
+   "competence": "nutzen selbstbestimmt und reflektiert unterschiedliche Methoden (z. B. Mindmap, Cluster) und Hilfsmittel (z. B. digitale Pinnwände, KI-Anwendungen) zur Stoffsammlung und Stoffordnung. Dabei werten sie eine große Bandbreite an unterschiedlichen Materialien (auch in nichtlinearer und ggf. multipler Form) im Hinblick auf die Verwendbarkeit in der eigenen Textproduktion kritisch aus.",
+   "lessons": [
+    "dfos12-stoffsammlung-material"
+   ],
+   "status": "implemented",
+   "evidence": "Die Lektion sammelt und ordnet Stoff mit Methoden wie Mindmap und Cluster und wertet Material kritisch auf Verwendbarkeit aus."
+  },
+  {
+   "id": "3.2.3",
+   "lb": 3,
+   "section": "3.2",
+   "position": 3,
+   "competence": "erproben unterschiedliche Schreibstrategien und wählen reflektiert das zum Schreibauftrag und zur eigenen Arbeitsweise passende Vorgehen (z. B. assoziatives Schreiben, geplantes Schreiben, kollaboratives Schreiben, KI-gestütztes Schreiben) aus.",
+   "lessons": [
+    "dfos12-schreibstrategien"
+   ],
+   "status": "implemented",
+   "evidence": "Die Lektion erprobt Schreibstrategien und wählt das zum Auftrag und zur eigenen Arbeitsweise passende Vorgehen."
+  },
+  {
+   "id": "3.2.4",
+   "lb": 3,
+   "section": "3.2",
+   "position": 4,
+   "competence": "strukturieren ihre Texte schlüssig sowie dem jeweiligen Schreibauftrag und der eigenen Zielsetzung angemessen und dokumentieren dies durch ein geeignetes Gliederungssystem. Dabei berücksichtigen sie unterschiedliche Möglichkeiten der thematischen Entfaltung und reflektieren ihr Vorgehen.",
+   "lessons": [
+    "dfos12-gliederung-struktur"
+   ],
+   "status": "implemented",
+   "evidence": "Die Lektion strukturiert einen Text schlüssig und dokumentiert die Gliederung mit einem geeigneten System."
+  },
+  {
+   "id": "3.2.5",
+   "lb": 3,
+   "section": "3.2",
+   "position": 5,
+   "competence": "setzen bewusst unterschiedliche sprachliche Strategien – auch in kreativer Art und Weise – ein, um die Zielsetzung des eigenen Textes adressatengerecht zu unterstützen. Dazu setzen sie sich ggf. auch mit Vorbildern auseinander und bilden ihren eigenen Stil aus.",
+   "lessons": [
+    "dfos12-sprachliche-strategien"
+   ],
+   "status": "implemented",
+   "evidence": "Die Lektion setzt sprachliche Strategien bewusst und kreativ ein, um die Zielsetzung adressatengerecht zu unterstützen."
+  },
+  {
+   "id": "3.2.6",
+   "lb": 3,
+   "section": "3.2",
+   "position": 6,
+   "competence": "arbeiten methodisch korrekt, indem sie fremde Aussagen belegen und unterschiedliche Formen des Zitierens abwechslungsreich im eigenen Text integrieren sowie Quellen und ggf. andere Hilfsmittel (z. B. KI-Anwendungen) angeben.",
+   "lessons": [
+    "dfos12-zitieren-belege"
+   ],
+   "status": "implemented",
+   "evidence": "Die Lektion belegt fremde Aussagen, integriert Zitierformen und gibt Quellen und Hilfsmittel an."
+  },
+  {
+   "id": "3.2.7",
+   "lb": 3,
+   "section": "3.2",
+   "position": 7,
+   "competence": "geben auf der Basis einer kriteriengeleiteten Beurteilung von Texten konstruktives Feedback.",
+   "lessons": [
+    "dfos12-feedback-geben"
+   ],
+   "status": "implemented",
+   "evidence": "Die Lektion gibt kriteriengeleitetes, konstruktives Feedback zu Texten."
+  },
+  {
+   "id": "3.2.8",
+   "lb": 3,
+   "section": "3.2",
+   "position": 8,
+   "competence": "holen zu ihren Texten gezieltes Feedback (Lehrkraft, Peergroup, KI-Anwendungen) ein, erfassen dieses korrekt und leiten daraus Überarbeitungsziele ab.",
+   "lessons": [
+    "dfos12-feedback-einholen"
+   ],
+   "status": "implemented",
+   "evidence": "Die Lektion holt gezieltes Feedback von Lehrkraft, Peergroup und KI-Anwendungen ein und leitet Überarbeitungsziele ab."
+  },
+  {
+   "id": "3.2.9",
+   "lb": 3,
+   "section": "3.2",
+   "position": 9,
+   "competence": "überarbeiten nach bekannten Kriterien eigene und fremde, auch KI-generierte Texte, ggf. unter Berücksichtigung von Feedback.",
+   "lessons": [
+    "dfos12-ueberarbeiten-kriterien"
+   ],
+   "status": "implemented",
+   "evidence": "Die Lektion überarbeitet eigene und fremde, auch KI-generierte Texte nach bekannten Kriterien."
+  },
+  {
+   "id": "3.2.10",
+   "lb": 3,
+   "section": "3.2",
+   "position": 10,
+   "competence": "sind sich individueller Stärken und Schwächen bewusst und nutzen dazu passende Strategien zur Verbesserung ihrer Schreibkompetenz.",
+   "lessons": [
+    "dfos12-schreibkompetenz-staerken"
+   ],
+   "status": "implemented",
+   "evidence": "Die Lektion macht Stärken und Schwächen der Schreibkompetenz bewusst und nutzt passende Strategien."
+  },
+  {
+   "id": "3.3.1",
+   "lb": 3,
+   "section": "3.3",
+   "position": 1,
+   "competence": "verfassen auf der Grundlage einer kritischen Auseinandersetzung mit (auch nichtlinearen oder ggf. multiplen) Materialien argumentative meinungsbildende Texte zu anspruchsvollen gesellschaftlichen Fragestellungen in unterschiedlichen Formen, u. a. Kommentar. Sie vertreten unter Berücksichtigung relevanter Gegenargumente den eigenen Standpunkt mit passenden sprachlichen sowie argumentativen Strategien und berücksichtigen dabei den Adressatenbezug.",
+   "lessons": [
+    "dfos12-argumentative-texte"
+   ],
+   "status": "implemented",
+   "evidence": "Die Lektion verfasst argumentative meinungsbildende Texte, vertritt einen Standpunkt mit Belegen, berücksichtigt ein Gegenargument und den Adressatenbezug."
+  },
+  {
+   "id": "3.3.2",
+   "lb": 3,
+   "section": "3.3",
+   "position": 2,
+   "competence": "informieren zum Schreibauftrag passend auf der Basis einer kritischen Auswertung unterschiedlicher (auch nichtlinearer oder ggf. multipler) Materialien über fachspezifische und lebensweltlich relevante Sachverhalte und stellen Problemstellungen präzise, adressatengerecht und nachvollziehbar dar.",
+   "lessons": [
+    "dfos12-informieren-materialien"
+   ],
+   "status": "implemented",
+   "evidence": "Die Lektion informiert auf Basis kritisch ausgewerteter Materialien über fachspezifische und lebensweltliche Sachverhalte."
+  },
+  {
+   "id": "3.3.3",
+   "lb": 3,
+   "section": "3.3",
+   "position": 3,
+   "competence": "informieren prägnant und mit zum Schreibauftrag passender Schwerpunktsetzung über Thema, Kernaussagen und Intention anspruchsvoller pragmatischer Texte v. a. zu gesellschaftlichen, kulturellen und politischen Themen.",
+   "lessons": [
+    "dfos12-informieren-pragmatisch"
+   ],
+   "status": "implemented",
+   "evidence": "Die Lektion informiert prägnant über Thema, Kernaussagen und Intention anspruchsvoller pragmatischer Texte."
+  },
+  {
+   "id": "3.3.4",
+   "lb": 3,
+   "section": "3.3",
+   "position": 4,
+   "competence": "analysieren meinungsbildende pragmatische Texte im Hinblick auf den Zusammenhang zwischen Intention und ausgewählten Aspekten der Argumentationsweise bzw. sprachlichen Strategien der Lesersteuerung (z. B. Framing, Storytelling, Emotionalisierung, Polarisierung, Bildlichkeit), um sich zu positionieren.",
+   "lessons": [
+    "dfos12-meinungsbildende-texte"
+   ],
+   "status": "implemented",
+   "evidence": "Die Lektion analysiert den Zusammenhang zwischen Intention und Argumentationsweise sowie sprachlicher Gestaltung meinungsbildender Texte."
+  },
+  {
+   "id": "3.3.5",
+   "lb": 3,
+   "section": "3.3",
+   "position": 5,
+   "competence": "interpretieren – unter Einbezug von literarischem Vorwissen und falls gegeben Zusatzmaterialien (z. B. zu Entstehungskontext oder thematischen Hintergründen) – anspruchsvolle epische und szenisch-dialogische Texte, indem sie eigenständige Deutungshypothesen mit zum Schreibauftrag passender Schwerpunktsetzung entwickeln und diese argumentativ schlüssig darlegen.",
+   "lessons": [
+    "dfos12-interpretieren-charakterhypothese"
+   ],
+   "status": "implemented",
+   "evidence": "Die Lektion interpretiert anspruchsvollere literarische Texte mit eigenen Deutungshypothesen und begründet sie nachvollziehbar."
+  },
+  {
+   "id": "3.3.6",
+   "lb": 3,
+   "section": "3.3",
+   "position": 6,
+   "competence": "informieren als Grundlage für die Nachvollziehbarkeit der eigenen Interpretation angemessen abstrahiert und mit passender Schwerpunktsetzung über Inhalt, Struktur, thematische Aspekte und relevante Gestaltungsmerkmale anspruchsvoller epischer sowie szenisch-dialogischer Texte.",
+   "lessons": [
+    "dfos12-informieren-epik"
+   ],
+   "status": "implemented",
+   "evidence": "Die Lektion informiert angemessen abstrahiert über Inhalt, Struktur und Gestaltungsmerkmale epischer Texte als Grundlage der eigenen Interpretation."
+  },
+  {
+   "id": "3.3.7",
+   "lb": 3,
+   "section": "3.3",
+   "position": 7,
+   "competence": "analysieren in epischen sowie szenisch-dialogischen Texten mit zur eigenen Interpretation passender Schwerpunktsetzung die Gestaltung von Figuren und ihre Beziehungen sowie ausgewählte räumliche, zeitliche oder thematische Aspekte und berücksichtigen dabei sprachlich-stilistische Mittel sowie Aspekte der Kommunikation, um zu einer differenzierten Gesamtdeutung zu gelangen.",
+   "lessons": [
+    "dfos12-figurenanalyse-gesamtdeutung"
+   ],
+   "status": "implemented",
+   "evidence": "Die Lektion analysiert Figuren und ihre Beziehungen mit ausgewählten sprachlich-stilistischen Mitteln und gelangt zu einer Gesamtdeutung."
+  },
+  {
+   "id": "3.3.8",
+   "lb": 3,
+   "section": "3.3",
+   "position": 8,
+   "competence": "gestalten im Rahmen einer handlungs- und produktionsorientierten Auseinandersetzung mit Literatur reflektiert eigene literarische Texte (u. a. innerer Monolog, literarischer Brief) und setzen die Schreibsituation dabei ggf. unter Einbezug von Kontextwissen authentisch um, z. B. Figurenperspektive, Handlungszusammenhang, gesellschaftliche Bedingungen.",
+   "lessons": [
+    "dfos12-produktiv-schreiben"
+   ],
+   "status": "implemented",
+   "evidence": "Die Lektion gestaltet eigene literarische Texte wie innere Monologe und füllt Leerstellen stimmig aus."
+  },
+  {
+   "id": "3.3.9",
+   "lb": 3,
+   "section": "3.3",
+   "position": 9,
+   "competence": "erläutern die Gestaltung eigener literarischer Texte sowie ihre dahinterstehenden Deutungen und nehmen dabei auf die Textvorlage sowie gattungsspezifische Merkmale des Schreibformats Bezug.",
+   "lessons": [
+    "dfos12-eigene-texte-erlaeutern"
+   ],
+   "status": "implemented",
+   "evidence": "Die Lektion erläutert die Gestaltung eigener literarischer Texte und die dahinterstehende Deutung mit Bezug auf die Textvorlage."
+  },
+  {
+   "id": "4.1.1",
+   "lb": 4,
+   "section": "4.1",
+   "position": 1,
+   "competence": "untersuchen und reflektieren Konfliktfelder der Gegenwartssprache (z. B. gesellschaftliche, politische bzw. ideologische Einflüsse auf Sprache), um ihr Sprachbewusstsein zu vertiefen und sich der Wirkung wie auch des Konfliktpotenzials von Sprachstilen bewusst zu werden.",
+   "lessons": [
+    "dfos12-gegenwartssprache-konflikte"
+   ],
+   "status": "implemented",
+   "evidence": "Die Lektion untersucht Konfliktfelder der Gegenwartssprache, etwa gesellschaftliche und ideologische Einflüsse, und reflektiert das eigene Sprachbewusstsein."
+  },
+  {
+   "id": "4.1.2",
+   "lb": 4,
+   "section": "4.1",
+   "position": 2,
+   "competence": "analysieren sprachliche Strategien der Meinungsbildung (z. B. Framing, Polarisierung, Emotionalisierung, Bildlichkeit) insbesondere im Kontext moderner digitaler Medienformate, auch um Mechanismen der Meinungslenkung zu erkennen und verantwortlich handeln zu können.",
+   "lessons": [
+    "dfos12-meinungsbildung-strategien"
+   ],
+   "status": "implemented",
+   "evidence": "Die Lektion analysiert sprachliche Strategien der Meinungsbildung wie Framing, Polarisierung, Emotionalisierung und Bildlichkeit."
+  },
+  {
+   "id": "4.1.3",
+   "lb": 4,
+   "section": "4.1",
+   "position": 3,
+   "competence": "analysieren auf der Basis kommunikationstheoretischer Grundlagen (z. B. Sprechakttheorie, Schulz von Thun, Watzlawick) eigenes und fremdes Gesprächsverhalten (z. B. in Debatten oder Film- bzw. Dramendialogen) im Hinblick auf das Gelingen bzw. Misslingen von Kommunikation, auch um das eigene Sprachhandeln zu reflektieren und erfolgreich zu gestalten.",
+   "lessons": [
+    "dfos12-kommunikationstheorie"
+   ],
+   "status": "supported",
+   "evidence": "Die Lektion wendet Sprechakttheorie, Schulz von Thun und Watzlawick auf Gesprächsbeispiele an; das Beobachten echter Gespräche bleibt im Unterricht."
+  },
+  {
+   "id": "4.2.1",
+   "lb": 4,
+   "section": "4.2",
+   "position": 1,
+   "competence": "analysieren Texte im Hinblick auf Textprozeduren bzw. Textkohärenz, um das Verständnis für die Funktion von Texten zu vertiefen und ihre Erkenntnisse bei der Textproduktion variabel anzuwenden.",
+   "lessons": [
+    "dfos12-textkohaerenz-prozeduren"
+   ],
+   "status": "implemented",
+   "evidence": "Die Lektion analysiert Textprozeduren und Textkohärenz und wendet die Erkenntnisse auf eigene Texte an."
+  },
+  {
+   "id": "4.2.2",
+   "lb": 4,
+   "section": "4.2",
+   "position": 2,
+   "competence": "analysieren Sprache in unterschiedlichen Kontexten auf der Basis eines gesicherten Grammatikwissens sowie semantischer Kategorien, um ihr Bewusstsein für sprachliche Gestaltungsmöglichkeiten sowie deren Wirkung weiterzuentwickeln und die eigene Textproduktion bewusst zu gestalten.",
+   "lessons": [
+    "dfos12-grammatik-semantik"
+   ],
+   "status": "implemented",
+   "evidence": "Die Lektion analysiert Sprache in unterschiedlichen Kontexten mit Grammatikwissen und semantischen Kategorien."
+  },
+  {
+   "id": "4.2.3",
+   "lb": 4,
+   "section": "4.2",
+   "position": 3,
+   "competence": "erweitern selbständig ihren aktiven und passiven Wortschatz und gelangen zu einem differenzierten Ausdrucksvermögen auch in Bezug auf Fachwortschatz.",
+   "lessons": [
+    "dfos12-wortschatz-fachwortschatz"
+   ],
+   "status": "implemented",
+   "evidence": "Die Lektion erweitert den aktiven und passiven Wortschatz, auch den Fachwortschatz, mit Strategien wie Wortfeldern, Morphemanalyse und Kollokationsprobe."
+  },
+  {
+   "id": "4.3.1",
+   "lb": 4,
+   "section": "4.3",
+   "position": 1,
+   "competence": "kennen den Wert orthografisch und grammatikalisch korrekten und stilistisch angemessenen Schreibens für die Vermittlung von Inhalten.",
+   "lessons": [
+    "dfos12-rechtschreibung-wert"
+   ],
+   "status": "implemented",
+   "evidence": "Die Lektion zeigt den Wert orthografisch und grammatikalisch korrekten, stilistisch angemessenen Schreibens für die Vermittlung von Inhalten."
+  },
+  {
+   "id": "4.3.2",
+   "lb": 4,
+   "section": "4.3",
+   "position": 2,
+   "competence": "wenden ihr grammatikalisches und orthografisches Regelwissen sowie Rechtschreibstrategien bzw. Methoden der Fehleranalyse sicher und systematisch für die korrekte Gestaltung von Texten an.",
+   "lessons": [
+    "dfos12-fehleranalyse-strategien"
+   ],
+   "status": "implemented",
+   "evidence": "Die Lektion wendet Regelwissen, Rechtschreibstrategien und Methoden der Fehleranalyse systematisch an."
+  },
+  {
+   "id": "4.3.3",
+   "lb": 4,
+   "section": "4.3",
+   "position": 3,
+   "competence": "verfassen ihre Texte stilistisch treffend und achten auf eine angemessene Wortwahl.",
+   "lessons": [
+    "dfos12-stil-wortwahl"
+   ],
+   "status": "implemented",
+   "evidence": "Die Lektion formuliert stilistisch treffend und achtet auf eine angemessene Wortwahl."
+  },
+  {
+   "id": "4.3.4",
+   "lb": 4,
+   "section": "4.3",
+   "position": 4,
+   "competence": "nutzen gezielt auch KI-gestützte Anwendungen, um an individuellen Fehlerschwerpunkten zu arbeiten.",
+   "lessons": [
+    "dfos12-ki-fehlerschwerpunkte"
+   ],
+   "status": "implemented",
+   "evidence": "Die Lektion nutzt KI-gestützte Anwendungen gezielt für individuelle Fehlerschwerpunkte und prüft deren Ausgabe."
+  }
+ ],
+ "neighbours": [
+  {
+   "grade": 11,
+   "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/11/deutsch/gueltig_ab_26_27",
+   "sha256": "dd3ecce4e15d6244406a6138c2716692045540ab8050633c4b99f45f01794061",
+   "note": "Die Lektionen bauen auf dem Deutsch-11-Paket (Vorklasse) auf: Mitschrift, Vortrag, Debatte, Lesestrategien, Stellungnahme und Rechtschreibstrategien werden vertieft, nicht neu eingeführt."
+  },
+  {
+   "grade": 13,
+   "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/13/deutsch/gueltig_ab_28_29",
+   "sha256": "8038c7a87e4bdbcc27f496e4e384f3908e0bd54294b014e7a8bed7147c2ee527",
+   "note": "Der Plan für Jahrgangsstufe 13 (gültig ab 2028/29) vertieft dieselben vier Lernbereiche; Themen, die erst dort stehen, bleiben in diesem Paket ausgelassen."
+  }
+ ],
+ "neighbours_note": "Die Nachbarpläne wurden am 2026-12-13 abgerufen und als Snapshots abgelegt; ihre Hashes prüft scripts/check-curriculum.mjs.",
+ "hours_note": "Der amtliche Plan nennt keine Unterrichtsstunden je Lernbereich.",
+ "optional_lessons": []
+}

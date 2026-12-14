@@ -105,9 +105,12 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Wirtschaft 12 Berufsoberschule (LehrplanPLUS Bayern, BWL gültig ab 2027/28 und VWL, Ausbildungsrichtung W; [coverage](docs/wirtschaft-bos-12-coverage.md)) | [`wirtschaft-bos-12/`](wirtschaft-bos-12/) | Built by Pages on merge | `zam-academy:wirtschaft-bos-12` |
 | Geschichte 11 Fachoberschule (LehrplanPLUS Bayern, alle Ausbildungsrichtungen) | [`geschichte-fos-11/`](geschichte-fos-11/) | Built by Pages on merge | `zam-academy:geschichte-fos-11` |
 | Deutsch 11 Fachoberschule (LehrplanPLUS Bayern, gültig ab Schuljahr 2026/27; [coverage](docs/deutsch-fos-11-coverage.md)) | [`deutsch-fos-11/`](deutsch-fos-11/) | Built by Pages on merge | `zam-academy:deutsch-fos-11` |
+| Deutsch 12 Fachoberschule (LehrplanPLUS Bayern, gültig ab Schuljahr 2027/28; [coverage](docs/deutsch-fos-12-coverage.md)) | [`deutsch-fos-12/`](deutsch-fos-12/) | Built by Pages on merge | `zam-academy:deutsch-fos-12` |
 | Französisch 11 Fachoberschule (LehrplanPLUS Bayern, Grundkurs und Aufbaukurs F12/11; [coverage](docs/franzoesisch-fos-11-coverage.md)) | [`franzoesisch-fos-11/`](franzoesisch-fos-11/) | Built by Pages on merge | `zam-academy:franzoesisch-fos-11` |
+| Grade 12 French, Bavarian Fachoberschule (four course paths; [coverage](docs/franzoesisch-fos-12-coverage.md)) | [`franzoesisch-fos-12/`](franzoesisch-fos-12/) | Built by Pages on merge | `zam-academy:franzoesisch-fos-12` |
 | Englisch 11 Fachoberschule (LehrplanPLUS Bayern, gültig ab Schuljahr 2017/18; [coverage](docs/englisch-fos-11-coverage.md)) | [`englisch-fos-11/`](englisch-fos-11/) | Built by Pages on merge | `zam-academy:englisch-fos-11` |
 | Englisch 12 Fachoberschule (LehrplanPLUS Bayern, gültig ab Schuljahr 2018/19; [coverage](docs/englisch-fos-12-coverage.md)) | [`englisch-fos-12/`](englisch-fos-12/) | Built by Pages on merge | `zam-academy:englisch-fos-12` |
+| Grade 12 English, Berufsoberschule (Bavaria, all programmes, [coverage](docs/englisch-bos-12-coverage.md)) | [`englisch-bos-12/`](englisch-bos-12/) | Built by Pages on merge | `zam-academy:englisch-bos-12` |
 | Politik und Gesellschaft 12 Fachoberschule (LehrplanPLUS Bayern, all Ausbildungsrichtungen, Wahlthemen and Wahlmodule; [coverage](docs/politik-fos-12-coverage.md)) | [`politik-fos-12/`](politik-fos-12/) | Built by Pages on merge | `zam-academy:politik-fos-12` |
 | Informatik 12 Fachoberschule (LehrplanPLUS Bayern, both versions of the modular plan: W, IW, S, ABU, G, GH and T, with all Wahlmodule; [coverage](docs/informatik-fos-12-coverage.md)) | [`informatik-fos-12/`](informatik-fos-12/) | Built by Pages on merge | `zam-academy:informatik-fos-12` |
 | Physik 9 Realschule (LehrplanPLUS Bayern) | [`physik-realschule-9/`](physik-realschule-9/) | https://academy.zam-os.org/physik-realschule-9/ | `zam-academy:physik-realschule-9` |
@@ -211,6 +214,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Grade 11 Computer Science (Bavarian Gymnasium, NTG and late-starting tracks) | [`informatik-gymnasium-11/`](informatik-gymnasium-11/) | Built by Pages on merge | `zam-academy:informatik-gymnasium-11` |
 | Grade 12 Computer Science (Bavarian Gymnasium, all three courses) | [`informatik-gymnasium-12/`](informatik-gymnasium-12/) | Built by Pages on merge | `zam-academy:informatik-gymnasium-12` |
 | Grade 13 Computer Science (Bavarian Gymnasium, standard including late-starting, and advanced) | [`informatik-gymnasium-13/`](informatik-gymnasium-13/) | Built by Pages on merge | `zam-academy:informatik-gymnasium-13` |
+| Informatik 12 Berufsoberschule (LehrplanPLUS Bayern, W/IW/S/ABU/GH und T; [coverage](docs/informatik-bos-12-coverage.md)) | [`informatik-bos-12/`](informatik-bos-12/) | Built by Pages on merge | `zam-academy:informatik-bos-12` |
 | Informatik 6 Mittelschule (LehrplanPLUS Bayern) | [`informatik-mittelschule-6/`](informatik-mittelschule-6/) | Built by Pages on merge | `zam-academy:informatik-mittelschule-6` |
 | Informatik 7 Mittelschule (LehrplanPLUS Bayern, R7 and M7) | [`informatik-mittelschule-7/`](informatik-mittelschule-7/) | Built by Pages on merge | `zam-academy:informatik-mittelschule-7` |
 | Informatik 8 Mittelschule (LehrplanPLUS Bayern, R8 and M8) | [`informatik-mittelschule-8/`](informatik-mittelschule-8/) | Built by Pages on merge | `zam-academy:informatik-mittelschule-8` |
@@ -349,11 +353,15 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Wirtschaft 11 Fachoberschule: cd wirtschaft-fos-11 (dev server on :5366)
 # Wirtschaft 12 Fachoberschule: cd wirtschaft-fos-12 (dev server on :5400)
 # Wirtschaft 12 Berufsoberschule: cd wirtschaft-bos-12 (dev server on :5403)
+# Informatik 12 Berufsoberschule: cd informatik-bos-12 (dev server on :5407)
 # Geschichte 11 Fachoberschule: cd geschichte-fos-11 (dev server on :5367)
 # Deutsch 11 Fachoberschule: cd deutsch-fos-11 (dev server on :5368)
+# Deutsch 12 Fachoberschule: cd deutsch-fos-12 (dev server on :5406)
 # Französisch 11 Fachoberschule: cd franzoesisch-fos-11 (dev server on :5369)
+# Grade 12 French, Fachoberschule: cd franzoesisch-fos-12 (dev server on :5408)
 # Englisch 11 Fachoberschule: cd englisch-fos-11 (dev server on :5370)
 # Englisch 12 Fachoberschule: cd englisch-fos-12 (dev server on :5375)
+# Grade 12 English, Berufsoberschule: cd englisch-bos-12 (dev server on :5404)
 # Deutsch 11 Gymnasium: cd deutsch-gymnasium-11 (dev server on :5361)
 # Deutsch 12/13 Gymnasium: cd deutsch-gymnasium-12 (dev server on :5376)
 # Geography 5 Realschule: cd geographie-realschule-5 (dev server on :5240)

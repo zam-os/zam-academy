@@ -1,7 +1,7 @@
 {
 	"$schema": "https://zam.app/schemas/v1/kvt-tile.json",
 	"tile_id": "zam-academy:deutsch-fos-11",
-	"version": "2026.12.1",
+	"version": "2026.12.2",
 	"title": "Deutsch 11 Fachoberschule (ZAM Academy)",
 	"description": "59 Lektionen und 118 Wiederholungsfragen für Deutsch in Jahrgangsstufe 11 an der Fachoberschule in Bayern (Vorklasse, alle Ausbildungsrichtungen).",
 	"publisher": "ZAM Academy",
@@ -1882,15 +1882,15 @@
 					"slug": "dfos11-mitschreiben-exzerpt-check",
 					"tier": "tier1_fast",
 					"bloom_level": 2,
-					"question": "Woran erkennst du beim Mit- und Herausschreiben, was Original und was eigene Deutung ist?",
-					"concept": "Originalwortlaut und eigener Satz werden getrennt gekennzeichnet",
+					"question": "Was unterscheidet das Mitschreiben vom Herausschreiben?",
+					"concept": "Mitschreiben hält Gehörtes in Stichworten fest, Herausschreiben übernimmt Stellen aus einem Text.",
 					"language": "de",
 					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-mitschreiben-exzerpt",
 					"fast_check": {
 						"type": "binary_choice",
 						"options": [
-							"Originalwortlaut und eigener Satz werden getrennt gekennzeichnet",
-							"Beides steht ohne Unterschied im selben Notizblock"
+							"Mitschreiben hält Gehörtes in Stichworten fest, Herausschreiben übernimmt Stellen aus einem Text.",
+							"Mitschreiben hält eine Textstelle wörtlich fest, Herausschreiben die eigene Deutung."
 						],
 						"correct_index": 0
 					}
@@ -1900,11 +1900,11 @@
 					"slug": "dfos11-mitschreiben-exzerpt-recall",
 					"tier": "tier2_synthesis",
 					"bloom_level": 3,
-					"question": "Wie nutzt du das Herausschreiben, um einen komplexen Text zu erschließen?",
-					"concept": "Fragen und Deutung sofort notieren",
+					"question": "Wie gehst du beim Herausschreiben vor, um einen komplexen Text zu erschließen?",
+					"concept": "Stellen zur Arbeitsfrage mit Fundstelle herausschreiben, Deutung getrennt notieren.",
 					"language": "de",
 					"source_link": "https://academy.zam-os.org/deutsch-fos-11/#lesson=dfos11-mitschreiben-exzerpt",
-					"sample_solution": "Ich notiere beim Lesen sofort, was der Text bei mir auslöst: eine Frage, eine Deutung, ein Beispiel aus meinem Leben. So trenne ich Original und eigene Gedanken und kann aus meinen Notizen später eine geordnete Grundlage für den eigenen Text bauen."
+					"sample_solution": "Ich lese den Text mit einer Arbeitsfrage und schreibe nur die Stellen heraus, die sie beantworten: wörtlich in Anführungszeichen oder in eigenen Worten, immer mit Fundstelle. Meine Deutung und offene Fragen notiere ich getrennt, etwa in einer Kommentarspalte. Am Ende ordne ich die Stellen nach ihrer Funktion für meinen Text: Kernaussage, Belege, offene Fragen."
 				}
 			]
 		},
