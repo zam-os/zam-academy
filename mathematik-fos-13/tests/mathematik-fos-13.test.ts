@@ -228,6 +228,55 @@ describe("FOS 13 curriculum contract", () => {
     expect(formulaCards).toBe(44);
   });
 
+
+  it("keeps card text complete and tied to the lesson", () => {
+    const strip = (raw: string) =>
+      raw
+        .replace(/<sup>([\s\S]*?)<\/sup>/g, "^($1)")
+        .replace(/<sub>([\s\S]*?)<\/sub>/g, "_$1")
+        .replace(/<\/?(?:strong|em|span|br|p|li|ul|ol|div|small|code|table|thead|tbody|tr|th|td|dl|dt|dd|a|img|hr|h[1-6])\b[^>]*>/gi, " ")
+        .replace(/&amp;/g, "&")
+        .replace(/&lt;/g, "<")
+        .replace(/&gt;/g, ">")
+        .replace(/&quot;/g, '"')
+        .replace(/&#39;/g, "'")
+        .replace(/&nbsp;/g, " ")
+        .replace(/\s+/g, " ")
+        .trim();
+    const cap = (text: string) => (text ? text[0].toUpperCase() + text.slice(1) : text);
+    for (const atom of cell.atoms) {
+      const lesson = findLessonById(atom.slug.slice("mfos13-".length))!.lesson;
+      const html = lesson.explanationHtml;
+      const exampleRaw = (html.match(/<div class="example">([\s\S]*?)<\/div>/) ?? [])[1] ?? "";
+      const ruleRaw = (html.match(/<div class="merke">([\s\S]*?)<\/div>/) ?? [])[1] ?? "";
+      const rule = strip(ruleRaw.replace(/^<strong>Merke:<\/strong>\s*/, ""));
+      const example = strip(exampleRaw.replace(/^<strong>Durchgerechnetes Beispiel:<\/strong>\s*/, ""));
+      const transfer = atom.practice_items[2];
+      expect(transfer.concept, `${atom.slug} concept`).toBe(rule);
+      expect(transfer.sample_solution, `${atom.slug} sample`).toBe(
+        "Merksatz: " + cap(rule) + "\n\nBeispiel: " + example,
+      );
+      expect(transfer.sample_solution, `${atom.slug} complete`).not.toMatch(/<\/?[a-zA-Z]/);
+      const formulaItem = atom.practice_items[1];
+      const formula = lesson.formulas[0];
+      const questionText = formulaItem.question_segments!
+        .map((segment) => ("text" in segment ? segment.text : ""))
+        .join("");
+      expect(questionText, `${atom.slug} formula question`).toContain(`„${formula.name}“`);
+      expect(formulaItem.sample_solution, `${atom.slug} formula answer`).toContain(
+        `Die Formel „${formula.name}“ lautet:`,
+      );
+      expect(formulaItem.sample_solution, `${atom.slug} quantities`).toContain(
+        cap(formula.quantities.replace(/\.$/, "")),
+      );
+      expect(formulaItem.sample_solution).not.toContain("m_k");
+      for (const item of atom.practice_items) {
+        expect(item.sample_solution.length, item.slug).toBeGreaterThan(25);
+        expect(item.sample_solution, item.slug).not.toMatch(/<\/?[a-zA-Z]/);
+      }
+    }
+  });
+
   it("uses public app and cell identities", () => {
     expect(ZAM_ACADEMY_APP_URL).toBe(
       "https://academy.zam-os.org/mathematik-fos-13/",

@@ -283,9 +283,13 @@ export function checkWriting(lesson: Lesson): void {
   ];
   for (const text of texts) {
     expect(plain(text), lesson.id).not.toMatch(PLAIN_SET);
-    // Decimal comma: a decimal point between digits is a slip (labels such as
-    // "3.1" are the lesson's step number and never appear in these texts).
-    expect(plain(text), `${lesson.id}: decimal point`).not.toMatch(/\d\.\d/);
+    // Decimal comma: a decimal point between digits is a slip, unless it is
+    // German thousands grouping (10.000, 13.983.816).
+    for (const match of plain(text).matchAll(/\d+(?:\.\d+)+/g)) {
+      if (!/^\d{1,3}(?:\.\d{3})+$/.test(match[0])) {
+        expect(match[0], `${lesson.id}: decimal point in "${text}"`).toBeUndefined();
+      }
+    }
   }
 
   // The fields main.ts escapes or writes with textContent.

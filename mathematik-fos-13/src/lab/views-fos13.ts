@@ -29,6 +29,7 @@ import {
   rect,
   text,
 } from "./svg";
+import { FOS13_GEOMETRY_VIEWS } from "./views-geometry";
 
 const clamp01 = (value: number, min: number, max: number) => Math.min(max, Math.max(min, value));
 
@@ -582,6 +583,7 @@ const LINEAR_SYSTEM: LabView = {
 };
 
 export const FOS13_VIEWS = {
+  ...FOS13_GEOMETRY_VIEWS,
   "rational-graph": RATIONAL,
   "ln-graph": LN,
   "inverse-graph": INVERSE,

@@ -79,12 +79,14 @@ Testverfahren sowie gebrochenrationale Funktionen, Logarithmusfunktionen und
 Raumgeometrie. Inhalte aus Gymnasium M13 wie Kugeln, Normalverteilung oder
 Taylorpolynome liegen außerhalb der FOS-13-Pflichtlehrpläne.
 
-**Laborfamilien.** 15 neue Laboransichten (rational-graph, ln-graph,
+**Laborfamilien.** 18 neue Laboransichten (rational-graph, ln-graph,
 inverse-graph, riemann-sum, integral-function, mixed-graph, area-lab,
 improper-lab, rotation-lab, ode-graph, frequency-lab, tree-lab,
-contingency-table, count-lab, linear-system) und die vorhandenen
-Vektor-, Bernoulli-, Zufallsgrößen- und Hypothesenansichten zeigen die
-jeweiligen Konzepte interaktiv. Jedes Labor beginnt mit keinem erfüllten Ziel;
+contingency-table, count-lab, linear-system, plane-lab, line-plane-lab und
+point-plane-lab) und die vorhandenen Vektor-, Bernoulli-, Zufallsgrößen- und
+Hypothesenansichten zeigen die jeweiligen Konzepte interaktiv. Für Geraden,
+Ebenen, Schnittwinkel, Lotfußpunkt und Spiegelung zeichnen die drei
+Raumgeometrie-Labore die Objekte im Schrägbild. Jedes Labor beginnt mit keinem erfüllten Ziel;
 die Tests durchsuchen das erlaubte Regler-Raster und belegen für jedes der drei
 Ziele pro Lektion einen erreichbaren Zustand.
 
@@ -127,16 +129,17 @@ node --test scripts/*.test.mjs
 node scripts/package-version.mjs check origin/main
 ```
 
-Ergebnis am 14.12.2026: Typprüfung ohne Befund; 146 Tests grün (10
-Vertragstests, 44 Labor-, 44 Aufgaben- und 44 Schreibweisentests sowie 4
-Tests zur exakten Eingabe); 97 wortgleiche Kompetenzerwartungen, 0 fehlend,
-beide Snapshot-Hashes stimmen; `validate-cells.mjs` und `validate-cell.mjs`
-melden 44 Atome und 132 Karten, die zweite Installation verändert die
-Bibliothek nicht; beide Paketprüfungen (`app` und `cells`) laufen grün; die
-Root-Suite hat 89/89 Tests bestanden; `package-version.mjs check origin/main`
-meldet „Every changed package raised its version.“; der Katalog enthält 235
-Zellen. `dist/index.html` hat 374,53 kB, das Offline-ZIP enthält dieselbe
-Einzeldatei und `verify-release.mjs` bestätigt den Abschluss.
+Ergebnis am 14.12.2026 nach der Review-Runde: Typprüfung ohne Befund; 153 Tests grün (11
+Vertragstests, 6 Regressionstests zu den Review-Befunden, 44 Labor-, 44
+Aufgaben- und 44 Schreibweisentests sowie 4 Tests zur exakten Eingabe); 97
+wortgleiche Kompetenzerwartungen, 0 fehlend, beide Snapshot-Hashes stimmen;
+`validate-cells.mjs` und `validate-cell.mjs` melden 44 Atome und 132 Karten,
+die zweite Installation verändert die Bibliothek nicht; beide Paketprüfungen
+(`app` und `cells`) laufen grün; die Root-Suite hat 89/89 Tests bestanden;
+`package-version.mjs check origin/main` meldet „Every changed package raised its
+version.“; der Katalog enthält 235 Zellen. `dist/index.html` hat 382,77 kB, das
+Offline-ZIP enthält dieselbe Einzeldatei und `verify-release.mjs` bestätigt den
+Abschluss.
 
 **Gebaute App.** Headless Chrome hat alle 44 Lektionen auf Level 1 und 2 in
 hellem und dunklem Schema geprüft: 176 Seiten, 0 Befunde. Jede Prüfung fand den
@@ -144,5 +147,6 @@ erwarteten Lektionstitel, das Labor-SVG, die Aufgabenstellung und das Level;
 `NaN`, `undefined`, `Infinity` und doppelt codierte Entities fehlten im
 gerenderten `<main>`. Lernpfad, Formelsammlung sowie je eine T- und
 NT-Lektion (t1 und n15) wurden als Bildschirmfotos in Hell und Dunkel
-betrachtet; Achsen, Diagramme, Aufgaben und Navigation waren in beiden
-Schemata sichtbar.
+betrachtet; die neuen Raumgeometrie-Labore für n18, n19 und n20 wurden
+zusätzlich als Bildschirmfotos geprüft. Achsen, Diagramme, Ebenen, Geraden,
+Aufgaben und Navigation waren in beiden Schemata sichtbar.

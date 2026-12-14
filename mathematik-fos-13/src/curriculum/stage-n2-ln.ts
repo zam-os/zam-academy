@@ -54,7 +54,7 @@ const specs = [
     example:
       "Für f(x) = 2·ln(3x − 6) + 1 ist b = 3, c = 6, a = 2 und d = 1. Die Definitionsmenge ist 3x − 6 > 0, also x > 2; die senkrechte Asymptote ist x = 2. Für x → 2⁺ geht f gegen −∞, für x → ∞ gegen +∞. Die Nullstelle folgt aus ln(3x − 6) = −0,5, also 3x − 6 = e<sup>−0,5</sup> ≈ 0,6065 und x ≈ (6 + 0,6065)/3 ≈ 2,202. Der Punkt (x = 3) liefert f(3) = 2·ln(3) + 1 ≈ 3,197. Die Ableitung ist f′(x) = 2·3/(3x − 6) = 2/(x − 2), also für x > 2 stets positiv: Der Graph steigt und seine Steigung nimmt mit wachsendem x ab, während sie sich der Asymptote x = 2 von rechts nähert.",
     rule:
-      "f(x) = a·ln(b·x − c) + d hat 𝔻 = (c/b; ∞), senkrechte Asymptote x = c/b und Wertemenge ℝ. a bestimmt Richtung und Streckung, b und c die Lage der Asymptote, d die vertikale Verschiebung.",
+      "f(x) = a·ln(b·x − c) + d hat 𝔻 = (c/b; ∞), senkrechte Asymptote x = c/b und Wertemenge ℝ. Der Parameter a bestimmt Richtung und Streckung, b und c die Lage der Asymptote, d die vertikale Verschiebung.",
     formulas: [
       { name: "Definitionsmenge", html: "b·x − c > 0 ⇒ x > c/b", quantities: "für b > 0" },
       { name: "Senkrechte Asymptote", html: "x = c/b", quantities: "Argument des Logarithmus wird null" },

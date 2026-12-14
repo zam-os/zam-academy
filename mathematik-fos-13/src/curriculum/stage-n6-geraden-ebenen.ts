@@ -37,9 +37,9 @@ const specs = [
         "Das Kreuzprodukt u→ × v→ steht senkrecht auf beiden Spannvektoren und damit senkrecht auf der von ihnen aufgespannten Ebene. Es ist daher ein Normalenvektor.",
     },
     lab: {
-      kind: "space-vectors" as const,
+      kind: "plane-lab" as const,
       intro:
-        "Stelle zwei Vektoren ein, die als Richtung und Normalenvektor oder als Spannvektoren dienen. Orthogonalität, Spannfläche und Betrag helfen, die Lage im Raum zu beurteilen.",
+        "Stelle Normalenvektor und Abstand der Ebene ein. Die Zeichnung zeigt die Ebene im Schrägbild; beobachte, wie sich Lage und Abstand vom Ursprung verändern.",
     },
     exerciseFocus: 0,
   },
@@ -73,9 +73,9 @@ const specs = [
         "Windschief heißt weder parallel noch schneidend. Also dürfen die Richtungsvektoren nicht kollinear sein, und das Gleichsetzen der Geraden liefert keine Lösung.",
     },
     lab: {
-      kind: "space-vectors" as const,
+      kind: "line-plane-lab" as const,
       intro:
-        "Verändere die beiden Vektoren. Prüfe Kollinearität, Orthogonalität und Spannfläche und stelle so parallele, senkrechte und schräge Richtungen im Raum ein.",
+        "Verändere Richtungsvektor der Geraden und Normalenvektor der Ebene. Die Zeichnung zeigt beide im Raum; beobachte Lage und Schnittwinkel.",
     },
     exerciseFocus: 1,
   },
@@ -109,9 +109,9 @@ const specs = [
         "Setzt man P in die Normalenform ein, erhält man den vorzeichenbehafteten Abstand mal |n→|. Der Betrag geteilt durch |n→| ergibt den Abstand.",
     },
     lab: {
-      kind: "space-vectors" as const,
+      kind: "point-plane-lab" as const,
       intro:
-        "Verändere a→ und b→ als Orts- beziehungsweise Normalenvektor. Orthogonalität und Beträge zeigen, wie Lotvektoren und Abstände im Raum entstehen; prüfe Spiegelungen durch Vorzeichenwechsel.",
+        "Verändere Normalenvektor der Ebene und Punkt P. Die Zeichnung zeigt Lotfußpunkt und Spiegelpunkt; beobachte den Abstand des Punktes von der Ebene.",
     },
     exerciseFocus: 1,
   },

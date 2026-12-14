@@ -113,7 +113,10 @@ export type LabKind =
   | "tree-lab"
   | "contingency-table"
   | "count-lab"
-  | "linear-system";
+  | "linear-system"
+  | "plane-lab"
+  | "line-plane-lab"
+  | "point-plane-lab";
 
 export interface LabDefinition {
   kind: LabKind;

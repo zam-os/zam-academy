@@ -494,14 +494,15 @@ const t7 = (rng: Rng, level: DifficultyLevel, variant: number): ExerciseTask => 
       {
         prompt:
           "Zerlege den gebrochenrationalen Integranden in Partialbrüche. Bestimme die Koeffizienten A und B.",
-        given: [`(${fmt(m)}x + ${fmt(n)})/((x − ${fmt(r1)})(x − ${fmt(r2)}))`, `= A/(x − ${fmt(r1)}) + B/(x − ${fmt(r2)})`],
+        given: [`(${fmt(m)}x − ${fmt(n)})/((x − ${fmt(r1)})(x − ${fmt(r2)}))`, `= A/(x − ${fmt(r1)}) + B/(x − ${fmt(r2)})`],
         formulaHint: "Multipliziere mit dem Nenner und setze x = r₁ bzw. x = r₂ ein.",
         fields: [number("A =", A, "", 0), number("B =", B, "", 0)],
         steps: [
-          `Ansatz: ${fmt(m)}x + ${fmt(n)} = A(x − ${fmt(r2)}) + B(x − ${fmt(r1)}).`,
-          `x = ${fmt(r1)} liefert A = (${fmt(m * r1 + n)})/(${fmt(r1 - r2)}) = ${fmt(A)}; x = ${fmt(r2)} liefert B = ${fmt(B)}.`,
+          `Ansatz: ${fmt(m)}x − ${fmt(n)} = A(x − ${fmt(r2)}) + B(x − ${fmt(r1)}).`,
+          `x = ${fmt(r1)} liefert A = (${fmt(m * r1 - n)})/(${fmt(r1 - r2)}) = ${fmt(A)}; x = ${fmt(r2)} liefert B = (${fmt(m * r2 - n)})/(${fmt(r2 - r1)}) = ${fmt(B)}.`,
           `Also ist A = <strong>${fmt(A)}</strong> und B = <strong>${fmt(B)}</strong>.`,
         ],
+        meta: { A, B, r1, r2 },
       },
       level,
     );
@@ -866,7 +867,7 @@ const t12 = (rng: Rng, level: DifficultyLevel, variant: number): ExerciseTask =>
     );
   }
   const half = integer(rng, 2, 5);
-  const time = 2 * half;
+  const time = integer(rng, 1, 3) * half;
   const start = 64;
   const value = start * 0.5 ** (time / half);
   return finish(
@@ -894,11 +895,11 @@ const t13 = (rng: Rng, level: DifficultyLevel, variant: number): ExerciseTask =>
     if (level === 1) {
       return finish(
         {
-          prompt: "Bestimme die Anzahl der Ergebnisse im Schnitt der beiden Ereignisse.",
-          given: [`|A| = ${fmt(a)}`, `|B| = ${fmt(b)}`, `|A ∩ B| = ${fmt(inter)}`],
-          formulaHint: "Der Schnitt enthält die Ergebnisse, die in beiden Ereignissen liegen.",
+          prompt: "Bestimme die Anzahl der Ergebnisse im Schnitt der beiden Ereignisse mit der Siebformel.",
+          given: [`|A| = ${fmt(a)}`, `|B| = ${fmt(b)}`, `|A ∪ B| = ${fmt(a + b - inter)}`],
+          formulaHint: "Siebformel: |A ∩ B| = |A| + |B| − |A ∪ B|.",
           fields: [number("|A ∩ B| =", inter, "", 0)],
-          steps: [`Der Schnitt A ∩ B besteht aus den gemeinsamen Ergebnissen.`, `Aus der Angabe ist |A ∩ B| = ${fmt(inter)}.`, `Also ist |A ∩ B| = <strong>${fmt(inter)}</strong>.`],
+          steps: [`|A ∩ B| = |A| + |B| − |A ∪ B|.`, `= ${fmt(a)} + ${fmt(b)} − ${fmt(a + b - inter)} = ${fmt(inter)}.`, `Also ist |A ∩ B| = <strong>${fmt(inter)}</strong>.`],
         },
         level,
       );
@@ -1844,7 +1845,7 @@ const n2 = (rng: Rng, level: DifficultyLevel, variant: number): ExerciseTask => 
       formulaHint: "Dividiere den Zähler durch den Nenner: f(x) = mx + b + Rest/(x + c).",
       fields: [number("Steigung m =", a, "", 0), number("Achsenabschnitt b =", -a * c, "", 0)],
       steps: [
-        `${fmt(a)}x² + 1 = (${fmt(a)}x − ${fmt(a * c)})(x + ${fmt(c)}) + ${fmt(a * baseC * baseC + 1)}.`,
+        `${fmt(a)}x² + 1 = (${fmt(a)}x − ${fmt(a * c)})(x + ${fmt(c)}) + ${fmt(a * c * c + 1)}.`,
         `Also f(x) = ${fmt(a)}x − ${fmt(a * c)} + Rest/(x + ${fmt(c)}).`,
         `Schräge Asymptote: y = ${fmt(a)}x − ${fmt(a * c)}, also <strong>m = ${fmt(a)}</strong> und <strong>b = ${fmt(-a * c)}</strong>.`,
       ],
@@ -2092,17 +2093,21 @@ const n6 = (rng: Rng, level: DifficultyLevel, variant: number): ExerciseTask => 
         level,
       );
     }
+    const a = integer(rng, 1, 3);
+    const bSafe = integer(rng, 1, 2);
+    const d = rng.pick([-2, -1, 1, 2]);
+    const value = Math.exp(-d / a) / bSafe;
     return finish(
       {
         prompt:
-          "Die Funktion f(x) = a·ln(b·x − c) + d hat eine Nullstelle. Bestimme sie aus den Parametern.",
-        given: [`f(x) = 2·ln(x) + 1`],
-        formulaHint: "Nullstelle: 2·ln(x) + 1 = 0 ⇒ ln(x) = −0,5.",
-        fields: [number("x =", Math.exp(-0.5), "", 4)],
+          "Eine Logarithmusfunktion der Form a·ln(b·x) + d hat eine Nullstelle. Bestimme sie aus den Parametern.",
+        given: [`f(x) = ${fmt(a)}·ln(${fmt(bSafe)}x) ${d < 0 ? "−" : "+"} ${fmt(Math.abs(d))}`],
+        formulaHint: "Setze a·ln(b·x) + d = 0, löse nach ln(b·x) auf und exponentiere.",
+        fields: [number("x =", value, "", 3)],
         steps: [
-          "2·ln(x) + 1 = 0 ⇒ ln(x) = −0,5.",
-          `x = e^(−0,5) ≈ ${fmt(Math.exp(-0.5), 4)}.`,
-          `Die Nullstelle ist <strong>${fmt(Math.exp(-0.5), 4)}</strong>.`,
+          `${fmt(a)}·ln(${fmt(bSafe)}x) = ${fmt(-d)} ⇒ ln(${fmt(bSafe)}x) = ${fmt(-d / a, 3)}.`,
+          `${fmt(bSafe)}x = e^(${fmt(-d / a, 3)}) ≈ ${fmt(Math.exp(-d / a), 4)}.`,
+          `Also x ≈ <strong>${fmt(value, 3)}</strong>.`,
         ],
       },
       level,
@@ -2552,14 +2557,15 @@ const n13 = (rng: Rng, level: DifficultyLevel, variant: number): ExerciseTask =>
     const x = integer(rng, 1, 4);
     const y = integer(rng, 1, 4);
     if (level === 1) {
-      const value = r * x - s * y;
+      const value = r * x - s;
       return finish(
         {
           prompt: "Berechne eine Komponente der Linearkombination.",
-          given: [`a→ = (${fmt(x)}; ${fmt(y)}; 0)`, `b→ = (1; 2; 0)`, `c→ = ${fmt(r)}·a→ ${s === 1 ? "+" : "−"} ${fmt(s)}·b→`],
-          formulaHint: "Multipliziere koordinatenweise und addiere dann die Vektoren.",
+          given: [`a→ = (${fmt(x)}; ${fmt(y)}; 0)`, `b→ = (1; 2; 0)`, `c→ = ${fmt(r)}·a→ − ${fmt(s)}·b→`],
+          formulaHint: "Multipliziere koordinatenweise und subtrahiere dann die Vektoren.",
           fields: [number("x-Koordinate von c→ =", value, "", 0)],
           steps: [`${fmt(r)}·a→ = (${fmt(r * x)}; ${fmt(r * y)}; 0).`, `${fmt(s)}·b→ = (${fmt(s)}; ${fmt(2 * s)}; 0).`, `x-Koordinate: ${fmt(r * x)} − ${fmt(s)} = <strong>${fmt(value)}</strong>.`],
+          meta: { r, s, x, y, value },
         },
         level,
       );
@@ -2612,7 +2618,7 @@ const n14 = (rng: Rng, level: DifficultyLevel, variant: number): ExerciseTask =>
   if (variant === 0) {
     const a1 = integer(rng, 1, 3);
     const a2 = integer(rng, 2, 4);
-    const b1 = integer(rng, 1, 3) * (rng.sign() > 0 ? 1 : 1);
+    const b1 = integer(rng, 1, 3);
     const b2 = integer(rng, 1, 3);
     const rhs1 = a1 * x + b1 * y;
     const rhs2 = a2 * x - b2 * y;
@@ -2832,15 +2838,20 @@ const n17 = (rng: Rng, level: DifficultyLevel, variant: number): ExerciseTask =>
         level,
       );
     }
-    const factor = integer(rng, 2, 4);
+    const k = integer(rng, 1, 4);
     return finish(
       {
         prompt:
           "Die drei Vektoren sollen komplanar sein. Bestimme den Wert des Parameters t, für den das Spatprodukt null wird.",
-        given: [`a→(t) = (t; 0; 0)`, `b→ = (0; 1; 0)`, `c→ = (${fmt(factor)}; 0; 2)`],
-        formulaHint: "Spatprodukt = 2t; setze es null.",
-        fields: [number("t =", 0, "", 0)],
-        steps: ["b→ × c→ = (0; 1; 0) × (factor; 0; 2) = (2; 0; −factor).", "a→(t)·(b→ × c→) = 2t.", "Spatprodukt null liefert <strong>t = 0</strong>."],
+        given: [`a→(t) = (t; ${fmt(k)}; 0)`, `b→ = (1; 1; 0)`, `c→ = (0; ${fmt(k)}; 1)`],
+        formulaHint: "Bilde b→ × c→ und setze a→(t)·(b→ × c→) = 0.",
+        fields: [number("t =", k, "", 0)],
+        steps: [
+          `b→ × c→ = (1; 1; 0) × (0; ${fmt(k)}; 1) = (1; −1; ${fmt(k)}).`,
+          `a→(t)·(b→ × c→) = t − ${fmt(k)}.`,
+          `Spatprodukt null liefert <strong>t = ${fmt(k)}</strong>.`,
+        ],
+        meta: { k },
       },
       level,
     );
@@ -2981,26 +2992,37 @@ const n19 = (rng: Rng, level: DifficultyLevel, variant: number): ExerciseTask =>
     );
   }
   if (level === 1) {
+    const m = integer(rng, 1, 3);
+    const deg = (Math.acos(1 / Math.sqrt(1 + m * m)) * 180) / Math.PI;
     return finish(
       {
         prompt: "Bestimme den Schnittwinkel zwischen den beiden Richtungsvektoren als spitzen Winkel.",
-        given: [`u→ = (1; 0; 0)`, `v→ = (1; 1; 0)`],
+        given: [`u→ = (1; 0; 0)`, `v→ = (1; ${fmt(m)}; 0)`],
         formulaHint: "cos φ = |u→·v→|/(|u→||v→|).",
-        fields: [number("φ in Grad =", 45, "", 0)],
-        steps: ["u→·v→ = 1, |u→| = 1, |v→| = √2.", "cos φ = 1/√2 ≈ 0,7071.", `Also φ = <strong>45°</strong>.`],
+        fields: [number("φ in Grad =", deg, "", 1)],
+        steps: [
+          `u→·v→ = 1, |u→| = 1, |v→| = √(${fmt(1 + m * m)}) ≈ ${fmt(Math.sqrt(1 + m * m), 4)}.`,
+          `cos φ = 1/√(${fmt(1 + m * m)}) ≈ ${fmt(1 / Math.sqrt(1 + m * m), 4)}.`,
+          `Also φ ≈ <strong>${fmt(deg, 1)}°</strong>.`,
+        ],
       },
       level,
     );
   }
-  const deg = 45;
+  const m = integer(rng, 1, 3);
+  const deg = (Math.asin(1 / Math.sqrt(1 + m * m)) * 180) / Math.PI;
   return finish(
     {
       prompt:
         "Bestimme den Schnittwinkel zwischen der Geraden mit Richtung u→ und der Ebene mit Normalenvektor n→.",
-      given: [`u→ = (1; 0; 0)`, `n→ = (1; 1; 0)`],
+      given: [`u→ = (1; 0; 0)`, `n→ = (1; ${fmt(m)}; 0)`],
       formulaHint: "sin φ = |u→·n→|/(|u→||n→|).",
       fields: [number("φ in Grad =", deg, "", 1)],
-      steps: ["u→·n→ = 1, |u→| = 1, |n→| = √2.", `sin φ = 1/√2 ≈ 0,7071, also φ = <strong>${fmt(deg, 1)}°</strong>.`],
+      steps: [
+        `u→·n→ = 1, |u→| = 1, |n→| = √(${fmt(1 + m * m)}) ≈ ${fmt(Math.sqrt(1 + m * m), 4)}.`,
+        `sin φ = 1/√(${fmt(1 + m * m)}) ≈ ${fmt(1 / Math.sqrt(1 + m * m), 4)}.`,
+        `Also φ ≈ <strong>${fmt(deg, 1)}°</strong>.`,
+      ],
     },
     level,
   );

@@ -25,8 +25,8 @@
   ],
   "atoms": [
     {
-      "id": "01M9TX2R1CEFKKYV8AWME24MST",
-      "atom_uri": "urn:zam:atom:01M9TX2R1CEFKKYV8AWME24MST",
+      "id": "01M9TZM42TNET9M6XFKJS9NKBD",
+      "atom_uri": "urn:zam:atom:01M9TZM42TNET9M6XFKJS9NKBD",
       "namespace": "zam-academy-mathematik-fos-13",
       "slug": "mfos13-t1-umkehrbarkeit",
       "title": "Umkehrbarkeit und Umkehrfunktion",
@@ -55,7 +55,7 @@
       ],
       "practice_items": [
         {
-          "id": "01M9TX2R1C4HXE6WWSWM30HCX8",
+          "id": "01M9TZM42TE78Z4N0S8XCFXMWV",
           "slug": "mfos13-t1-umkehrbarkeit-1",
           "language": "de",
           "tier": "tier1_fast",
@@ -75,7 +75,7 @@
           "sample_solution": "Auf [0; ∞) ist x² streng steigend und nimmt jeden Wert genau einmal an. Auf ganz ℝ gilt f(1) = f(−1), und auch jedes andere symmetrische Intervall um 0 ist nicht umkehrbar."
         },
         {
-          "id": "01M9TX2R1C2MJ7C6VPYDRYYK7E",
+          "id": "01M9TZM42T1DTBRAWPYY508HGX",
           "slug": "mfos13-t1-umkehrbarkeit-2",
           "language": "de",
           "tier": "tier1_fast",
@@ -103,10 +103,10 @@
             ],
             "correct_index": 0
           },
-          "sample_solution": "Umkehrbarkeit: f(x₁) = f(x₂) ⇒ x₁ = x₂. jeder Wert der Wertemenge hat genau ein Urbild."
+          "sample_solution": "Die Formel „Umkehrbarkeit“ lautet: f(x₁) = f(x₂) ⇒ x₁ = x₂. Jeder Wert der Wertemenge hat genau ein Urbild."
         },
         {
-          "id": "01M9TX2R1C23J021TRS3D11TC0",
+          "id": "01M9TZM42T32NG1TA31GB2K56F",
           "slug": "mfos13-t1-umkehrbarkeit-3",
           "language": "de",
           "tier": "tier2_transfer",
@@ -115,13 +115,13 @@
           "question": "Welcher Merksatz und welches Vorgehen passen zu „Umkehrbarkeit und Umkehrfunktion“?",
           "concept": "Umkehrbar heißt: Jeder Funktionswert kommt nur einmal vor. Prüfe Monotonie oder schränke die Definitionsmenge ein; die Probe mit beiden Verkettungen bestätigt die Umkehrfunktion.",
           "materiality": "material",
-          "sample_solution": "Umkehrbar heißt: Jeder Funktionswert kommt nur einmal vor. Prüfe Monotonie oder schränke die Definitionsmenge ein; die Probe mit beiden Verkettungen bestätigt die Umkehrfunktion.\n\nBeispiel: Die Funktion f(x) = (x − 2)² ist auf ganz ℝ nicht umkehrbar, denn f(1) = f(3) = 1. Schränkt man sie auf 𝔻 = [2; ∞) ein, ist sie streng steigend und damit umkehrbar. Auflösen von y = (x − 2)² mit x ≥ 2 liefert x = √y + 2. Also ist g(y) = √y + 2 mit 𝔻(g) = [0; ∞) die Umkehrfunktion. Probe: f(g(y)) = (√y + 2 − 2)² = y für y ≥ 0 und g(f(x)) = √((x − 2)²) + 2 = x für x ≥ 2."
+          "sample_solution": "Merksatz: Umkehrbar heißt: Jeder Funktionswert kommt nur einmal vor. Prüfe Monotonie oder schränke die Definitionsmenge ein; die Probe mit beiden Verkettungen bestätigt die Umkehrfunktion.\n\nBeispiel: Die Funktion f(x) = (x − 2)² ist auf ganz ℝ nicht umkehrbar, denn f(1) = f(3) = 1. Schränkt man sie auf 𝔻 = [2; ∞) ein, ist sie streng steigend und damit umkehrbar. Auflösen von y = (x − 2)² mit x ≥ 2 liefert x = √y + 2. Also ist g(y) = √y + 2 mit 𝔻(g) = [0; ∞) die Umkehrfunktion. Probe: f(g(y)) = (√y + 2 − 2)² = y für y ≥ 0 und g(f(x)) = √((x − 2)²) + 2 = x für x ≥ 2."
         }
       ]
     },
     {
-      "id": "01M9TX2R1CJV0MXVY3JZ0HWB78",
-      "atom_uri": "urn:zam:atom:01M9TX2R1CJV0MXVY3JZ0HWB78",
+      "id": "01M9TZM42THZ0PKW04191J80M4",
+      "atom_uri": "urn:zam:atom:01M9TZM42THZ0PKW04191J80M4",
       "namespace": "zam-academy-mathematik-fos-13",
       "slug": "mfos13-t2-umkehrfunktion-graph-term",
       "title": "Graph und Term der Umkehrfunktion",
@@ -131,7 +131,7 @@
       "source_link": "https://academy.zam-os.org/mathematik-fos-13/#lesson=t2-umkehrfunktion-graph-term",
       "prerequisites": [
         {
-          "atom_id": "01M9TX2R1CEFKKYV8AWME24MST"
+          "atom_id": "01M9TZM42TNET9M6XFKJS9NKBD"
         }
       ],
       "curricula": [
@@ -154,7 +154,7 @@
       ],
       "practice_items": [
         {
-          "id": "01M9TX2R1CNES2PZDGQTB3MQ2W",
+          "id": "01M9TZM42TMFPWSR4YEXM5M9FX",
           "slug": "mfos13-t2-umkehrfunktion-graph-term-1",
           "language": "de",
           "tier": "tier1_fast",
@@ -174,7 +174,7 @@
           "sample_solution": "Die Spiegelung an y = x vertauscht x- und y-Koordinate. Aus (3 | −2) wird deshalb (−2 | 3)."
         },
         {
-          "id": "01M9TX2R1CP08E4DZ4R3ZNTG3Z",
+          "id": "01M9TZM42TRB6CZK6V8GHZPGAJ",
           "slug": "mfos13-t2-umkehrfunktion-graph-term-2",
           "language": "de",
           "tier": "tier1_fast",
@@ -202,10 +202,10 @@
             ],
             "correct_index": 0
           },
-          "sample_solution": "Spiegelung: (a | b) auf G_f ⇒ (b | a) auf G_(f⁻¹). Spiegelung an der Geraden y = x."
+          "sample_solution": "Die Formel „Spiegelung“ lautet: (a | b) auf G_f ⇒ (b | a) auf G_(f⁻¹). Spiegelung an der Geraden y = x."
         },
         {
-          "id": "01M9TX2R1CE05MWSJA31S1A7QX",
+          "id": "01M9TZM42THK7TVXGWZ0JQVY0G",
           "slug": "mfos13-t2-umkehrfunktion-graph-term-3",
           "language": "de",
           "tier": "tier2_transfer",
@@ -214,13 +214,13 @@
           "question": "Welcher Merksatz und welches Vorgehen passen zu „Graph und Term der Umkehrfunktion“?",
           "concept": "Graph: an y = x spiegeln. Term: y = f(x) nach x auflösen, dann x und y tauschen; Definitionsmenge und Wertemenge vertauschen sich dabei.",
           "materiality": "material",
-          "sample_solution": "Graph: an y = x spiegeln. Term: y = f(x) nach x auflösen, dann x und y tauschen; Definitionsmenge und Wertemenge vertauschen sich dabei.\n\nBeispiel: Für f(x) = (2x + 1)/(x − 3) mit 𝔻 = ℝ \\ {3} gilt: y(x − 3) = 2x + 1, also yx − 3y = 2x + 1 und x(y − 2) = 3y + 1. Für y ≠ 2 folgt x = (3y + 1)/(y − 2). Nach Tauschen der Variablen ist f⁻¹(x) = (3x + 1)/(x − 2) mit 𝔻(f⁻¹) = ℝ \\ {2}. Der Punkt (4 | 9) auf dem Graphen von f wird zu (9 | 4) auf dem Graphen von f⁻¹."
+          "sample_solution": "Merksatz: Graph: an y = x spiegeln. Term: y = f(x) nach x auflösen, dann x und y tauschen; Definitionsmenge und Wertemenge vertauschen sich dabei.\n\nBeispiel: Für f(x) = (2x + 1)/(x − 3) mit 𝔻 = ℝ \\ {3} gilt: y(x − 3) = 2x + 1, also yx − 3y = 2x + 1 und x(y − 2) = 3y + 1. Für y ≠ 2 folgt x = (3y + 1)/(y − 2). Nach Tauschen der Variablen ist f⁻¹(x) = (3x + 1)/(x − 2) mit 𝔻(f⁻¹) = ℝ \\ {2}. Der Punkt (4 | 9) auf dem Graphen von f wird zu (9 | 4) auf dem Graphen von f⁻¹."
         }
       ]
     },
     {
-      "id": "01M9TX2R1CE5006NSFTB0XRBW6",
-      "atom_uri": "urn:zam:atom:01M9TX2R1CE5006NSFTB0XRBW6",
+      "id": "01M9TZM42TME2VEBVCC823RHHE",
+      "atom_uri": "urn:zam:atom:01M9TZM42TME2VEBVCC823RHHE",
       "namespace": "zam-academy-mathematik-fos-13",
       "slug": "mfos13-t3-umkehrregel-wurzel-ln-arctan",
       "title": "Umkehrregel, Wurzel-, ln- und arctan-Funktion",
@@ -230,7 +230,7 @@
       "source_link": "https://academy.zam-os.org/mathematik-fos-13/#lesson=t3-umkehrregel-wurzel-ln-arctan",
       "prerequisites": [
         {
-          "atom_id": "01M9TX2R1CJV0MXVY3JZ0HWB78"
+          "atom_id": "01M9TZM42THZ0PKW04191J80M4"
         }
       ],
       "curricula": [
@@ -253,7 +253,7 @@
       ],
       "practice_items": [
         {
-          "id": "01M9TX2R1C4HYK0K8NN594BPXE",
+          "id": "01M9TZM42TW5EN0CWG485MXHME",
           "slug": "mfos13-t3-umkehrregel-wurzel-ln-arctan-1",
           "language": "de",
           "tier": "tier1_fast",
@@ -273,7 +273,7 @@
           "sample_solution": "Die Umkehrregel lautet (f⁻¹)′(y) = 1/f′(x) mit y = f(x). Aus f′(2) = 8 wird daher (f⁻¹)′(4) = 1/8."
         },
         {
-          "id": "01M9TX2R1CJGBF97EVR75F4W1S",
+          "id": "01M9TZM42TXBG0AY26Q8NBX33K",
           "slug": "mfos13-t3-umkehrregel-wurzel-ln-arctan-2",
           "language": "de",
           "tier": "tier1_fast",
@@ -301,10 +301,10 @@
             ],
             "correct_index": 0
           },
-          "sample_solution": "Umkehrregel: (f⁻¹)′(y) = 1/f′(x) mit y = f(x). f′(x) ≠ 0."
+          "sample_solution": "Die Formel „Umkehrregel“ lautet: (f⁻¹)′(y) = 1/f′(x) mit y = f(x). F′(x) ≠ 0."
         },
         {
-          "id": "01M9TX2R1CGBJ9SH4H8G0RR70K",
+          "id": "01M9TZM42T42ZNHPFKBSMRJRS8",
           "slug": "mfos13-t3-umkehrregel-wurzel-ln-arctan-3",
           "language": "de",
           "tier": "tier2_transfer",
@@ -313,13 +313,13 @@
           "question": "Welcher Merksatz und welches Vorgehen passen zu „Umkehrregel, Wurzel-, ln- und arctan-Funktion“?",
           "concept": "Umkehrregel: (f⁻¹)′(f(x)) = 1/f′(x), sofern f′(x) ≠ 0. Daraus folgen (√x)′ = 1/(2√x), (ln x)′ = 1/x und (arctan x)′ = 1/(1 + x²).",
           "materiality": "material",
-          "sample_solution": "Umkehrregel: (f⁻¹)′(f(x)) = 1/f′(x), sofern f′(x) ≠ 0. Daraus folgen (√x)′ = 1/(2√x), (ln x)′ = 1/x und (arctan x)′ = 1/(1 + x²).\n\nBeispiel: Für f(x) = x² + 1 auf [0; ∞) ist f⁻¹(x) = √(x − 1) mit x ≥ 1. Die Steigung des Graphen von f⁻¹ bei x = 5 ist (f⁻¹)′(5) = 1/(2√(5 − 1)) = 1/4. Mit der Umkehrregel: Der Punkt auf dem Graphen von f hat x = 2, denn f(2) = 5. Dort ist f′(2) = 4, also (f⁻¹)′(5) = 1/f′(2) = 1/4. Ebenso ist die Ableitung von arctan x an der Stelle 1 gleich 1/(1 + 1²) = 1/2."
+          "sample_solution": "Merksatz: Umkehrregel: (f⁻¹)′(f(x)) = 1/f′(x), sofern f′(x) ≠ 0. Daraus folgen (√x)′ = 1/(2√x), (ln x)′ = 1/x und (arctan x)′ = 1/(1 + x²).\n\nBeispiel: Für f(x) = x² + 1 auf [0; ∞) ist f⁻¹(x) = √(x − 1) mit x ≥ 1. Die Steigung des Graphen von f⁻¹ bei x = 5 ist (f⁻¹)′(5) = 1/(2√(5 − 1)) = 1/4. Mit der Umkehrregel: Der Punkt auf dem Graphen von f hat x = 2, denn f(2) = 5. Dort ist f′(2) = 4, also (f⁻¹)′(5) = 1/f′(2) = 1/4. Ebenso ist die Ableitung von arctan x an der Stelle 1 gleich 1/(1 + 1²) = 1/2."
         }
       ]
     },
     {
-      "id": "01M9TX2R1CZBGTC65E34525KYS",
-      "atom_uri": "urn:zam:atom:01M9TX2R1CZBGTC65E34525KYS",
+      "id": "01M9TZM42TT7TN0J2WVHD22DY4",
+      "atom_uri": "urn:zam:atom:01M9TZM42TT7TN0J2WVHD22DY4",
       "namespace": "zam-academy-mathematik-fos-13",
       "slug": "mfos13-t4-ober-untersumme",
       "title": "Ober- und Untersumme",
@@ -329,7 +329,7 @@
       "source_link": "https://academy.zam-os.org/mathematik-fos-13/#lesson=t4-ober-untersumme",
       "prerequisites": [
         {
-          "atom_id": "01M9TX2R1CE5006NSFTB0XRBW6"
+          "atom_id": "01M9TZM42TME2VEBVCC823RHHE"
         }
       ],
       "curricula": [
@@ -352,7 +352,7 @@
       ],
       "practice_items": [
         {
-          "id": "01M9TX2R1C4933R3CBV2P9Y8T4",
+          "id": "01M9TZM42TGPDFZDFGZ36M8189",
           "slug": "mfos13-t4-ober-untersumme-1",
           "language": "de",
           "tier": "tier1_fast",
@@ -372,7 +372,7 @@
           "sample_solution": "Die Summen schließen den Flächeninhalt von unten und oben ein. Je feiner die Zerlegung, desto kleiner werden die Höhenunterschiede auf den Teilintervallen und damit die Differenz Oₙ − Uₙ."
         },
         {
-          "id": "01M9TX2R1CY5QH415X1M09G46Q",
+          "id": "01M9TZM42TSQJCX4MXVBJJG9AF",
           "slug": "mfos13-t4-ober-untersumme-2",
           "language": "de",
           "tier": "tier1_fast",
@@ -400,10 +400,10 @@
             ],
             "correct_index": 0
           },
-          "sample_solution": "Teilintervallbreite: Δx = (b − a)/n. n gleich lange Teilintervalle auf [a; b]."
+          "sample_solution": "Die Formel „Teilintervallbreite“ lautet: Δx = (b − a)/n. N gleich lange Teilintervalle auf [a; b]."
         },
         {
-          "id": "01M9TX2R1C6QE0K6RJN79X9EEM",
+          "id": "01M9TZM42TAK427B8MZXVNFCZJ",
           "slug": "mfos13-t4-ober-untersumme-3",
           "language": "de",
           "tier": "tier2_transfer",
@@ -412,13 +412,13 @@
           "question": "Welcher Merksatz und welches Vorgehen passen zu „Ober- und Untersumme“?",
           "concept": "Untersumme und Obersumme schätzen denselben Flächeninhalt von unten und oben ein. Mit wachsendem n schrumpft ihre Differenz; der gemeinsame Grenzwert ist das Integral.",
           "materiality": "material",
-          "sample_solution": "Untersumme und Obersumme schätzen denselben Flächeninhalt von unten und oben ein. Mit wachsendem n schrumpft ihre Differenz; der gemeinsame Grenzwert ist das Integral.\n\nBeispiel: Für f(x) = x² auf [0; 2] mit n = 4 Teilintervallen ist Δx = 0,5. Die linken Randwerte sind 0, 0,5, 1 und 1,5, also U₄ = 0,5 · (0 + 0,25 + 1 + 2,25) = 1,75. Die rechten Randwerte sind 0,5, 1, 1,5 und 2, also O₄ = 0,5 · (0,25 + 1 + 2,25 + 4) = 3,75. Der exakte Flächeninhalt beträgt ∫₀² x² dx = 8/3 ≈ 2,67 und liegt zwischen beiden Summen. Mit n = 100 wird die Lücke bereits sehr klein."
+          "sample_solution": "Merksatz: Untersumme und Obersumme schätzen denselben Flächeninhalt von unten und oben ein. Mit wachsendem n schrumpft ihre Differenz; der gemeinsame Grenzwert ist das Integral.\n\nBeispiel: Für f(x) = x² auf [0; 2] mit n = 4 Teilintervallen ist Δx = 0,5. Die linken Randwerte sind 0, 0,5, 1 und 1,5, also U₄ = 0,5 · (0 + 0,25 + 1 + 2,25) = 1,75. Die rechten Randwerte sind 0,5, 1, 1,5 und 2, also O₄ = 0,5 · (0,25 + 1 + 2,25 + 4) = 3,75. Der exakte Flächeninhalt beträgt ∫₀² x² dx = 8/3 ≈ 2,67 und liegt zwischen beiden Summen. Mit n = 100 wird die Lücke bereits sehr klein."
         }
       ]
     },
     {
-      "id": "01M9TX2R1C70PPABEYW0BX6F1J",
-      "atom_uri": "urn:zam:atom:01M9TX2R1C70PPABEYW0BX6F1J",
+      "id": "01M9TZM42TT521EEXN6DS1KYN5",
+      "atom_uri": "urn:zam:atom:01M9TZM42TT521EEXN6DS1KYN5",
       "namespace": "zam-academy-mathematik-fos-13",
       "slug": "mfos13-t5-integralfunktion-hauptsatz",
       "title": "Integralfunktion und Hauptsatz",
@@ -428,7 +428,7 @@
       "source_link": "https://academy.zam-os.org/mathematik-fos-13/#lesson=t5-integralfunktion-hauptsatz",
       "prerequisites": [
         {
-          "atom_id": "01M9TX2R1CZBGTC65E34525KYS"
+          "atom_id": "01M9TZM42TT7TN0J2WVHD22DY4"
         }
       ],
       "curricula": [
@@ -451,7 +451,7 @@
       ],
       "practice_items": [
         {
-          "id": "01M9TX2R1C9ET7F1WFF020HF41",
+          "id": "01M9TZM42TFEN4K55MSN4Q2EX9",
           "slug": "mfos13-t5-integralfunktion-hauptsatz-1",
           "language": "de",
           "tier": "tier1_fast",
@@ -471,7 +471,7 @@
           "sample_solution": "Der Hauptsatz liefert F′(x) = f(x). Weil f überall positiv ist, ist die Ableitung von F positiv und F damit streng steigend."
         },
         {
-          "id": "01M9TX2R1CNP6GM0S1RPWJMMFA",
+          "id": "01M9TZM42TQKNS9Y1M5WMMWPR3",
           "slug": "mfos13-t5-integralfunktion-hauptsatz-2",
           "language": "de",
           "tier": "tier1_fast",
@@ -499,25 +499,25 @@
             ],
             "correct_index": 0
           },
-          "sample_solution": "Integralfunktion: F(x) = Integral von a bis x über f(t) dt. orientierte Fläche von a bis x."
+          "sample_solution": "Die Formel „Integralfunktion“ lautet: F(x) = Integral von a bis x über f(t) dt. Orientierte Fläche von a bis x."
         },
         {
-          "id": "01M9TX2R1CW6E7NETB1ZD1QJGB",
+          "id": "01M9TZM42TE7RMFY24F87P7BJB",
           "slug": "mfos13-t5-integralfunktion-hauptsatz-3",
           "language": "de",
           "tier": "tier2_transfer",
           "bloom_level": 3,
           "source_link": "https://academy.zam-os.org/mathematik-fos-13/#lesson=t5-integralfunktion-hauptsatz",
           "question": "Welcher Merksatz und welches Vorgehen passen zu „Integralfunktion und Hauptsatz“?",
-          "concept": "Hauptsatz: F(x) = ∫_(a)^(x) f(t) dt ⇒ F′(x) = f(x). Eigenschaften von F liest du aus dem Vorzeichen und Verlauf von f ab; integralfrei gilt F(x) = A(x) − A(a).",
+          "concept": "Hauptsatz: F(x) = ∫_a^(x) f(t) dt ⇒ F′(x) = f(x). Eigenschaften von F liest du aus dem Vorzeichen und Verlauf von f ab; integralfrei gilt F(x) = A(x) − A(a).",
           "materiality": "material",
-          "sample_solution": "Hauptsatz: F(x) = ∫_(a)^(x) f(t) dt ⇒ F′(x) = f(x). Eigenschaften von F liest du aus dem Vorzeichen und Verlauf von f ab; integralfrei gilt F(x) = A(x) − A(a).\n\nBeispiel: Für f(t) = t² und a = 0 ist F(x) = ∫₀^(x) t² dt = [t³/3]₀^(x) = x³/3. Dann gilt F′(x) = x² = f(x). Da f(t) = t² ≥ 0 ist und nur bei t = 0 null wird, ist F auf ganz ℝ monoton steigend und hat bei x = 0 eine Terrassenstelle (waagrechte Tangente ohne Vorzeichenwechsel von F′). Für f(t) = 1/t und a = 1 erhält man F(x) = ln x für x > 0. Die Integralfunktion G(x) = ∫₀^(x) e^(−t²) dt hat keinen elementaren Funktionsterm, aber G′(x) = e^(−x²) > 0, also ist G streng steigend."
+          "sample_solution": "Merksatz: Hauptsatz: F(x) = ∫_a^(x) f(t) dt ⇒ F′(x) = f(x). Eigenschaften von F liest du aus dem Vorzeichen und Verlauf von f ab; integralfrei gilt F(x) = A(x) − A(a).\n\nBeispiel: Für f(t) = t² und a = 0 ist F(x) = ∫₀^(x) t² dt = [t³/3]₀^(x) = x³/3. Dann gilt F′(x) = x² = f(x). Da f(t) = t² ≥ 0 ist und nur bei t = 0 null wird, ist F auf ganz ℝ monoton steigend und hat bei x = 0 eine Terrassenstelle (waagrechte Tangente ohne Vorzeichenwechsel von F′). Für f(t) = 1/t und a = 1 erhält man F(x) = ln x für x > 0. Die Integralfunktion G(x) = ∫₀^(x) e^(−t²) dt hat keinen elementaren Funktionsterm, aber G′(x) = e^(−x²) > 0, also ist G streng steigend."
         }
       ]
     },
     {
-      "id": "01M9TX2R1C3F8VWCAB4AYGQ508",
-      "atom_uri": "urn:zam:atom:01M9TX2R1C3F8VWCAB4AYGQ508",
+      "id": "01M9TZM42TSG8NDJFEK6AH9A9J",
+      "atom_uri": "urn:zam:atom:01M9TZM42TSG8NDJFEK6AH9A9J",
       "namespace": "zam-academy-mathematik-fos-13",
       "slug": "mfos13-t6-partielle-integration",
       "title": "Partielle Integration",
@@ -527,7 +527,7 @@
       "source_link": "https://academy.zam-os.org/mathematik-fos-13/#lesson=t6-partielle-integration",
       "prerequisites": [
         {
-          "atom_id": "01M9TX2R1C70PPABEYW0BX6F1J"
+          "atom_id": "01M9TZM42TT521EEXN6DS1KYN5"
         }
       ],
       "curricula": [
@@ -550,7 +550,7 @@
       ],
       "practice_items": [
         {
-          "id": "01M9TX2R1CFGR88494Z9P4H170",
+          "id": "01M9TZM42TG46KCF0SXF642TJJ",
           "slug": "mfos13-t6-partielle-integration-1",
           "language": "de",
           "tier": "tier1_fast",
@@ -570,7 +570,7 @@
           "sample_solution": "Mit u = x wird u′ = 1, und v = e^x ist leicht zu bilden. Das Restintegral ∫ 1·e^x dx lässt sich direkt berechnen. Die umgekehrte Wahl würde das Integral verkomplizieren."
         },
         {
-          "id": "01M9TX2R1C4PAY45TDYT928SH3",
+          "id": "01M9TZM42TVV7566CKAFXERBED",
           "slug": "mfos13-t6-partielle-integration-2",
           "language": "de",
           "tier": "tier1_fast",
@@ -598,10 +598,10 @@
             ],
             "correct_index": 0
           },
-          "sample_solution": "Partielle Integration: ∫ u(x)·v′(x) dx = u(x)·v(x) − ∫ u′(x)·v(x) dx. u und v sind differenzierbare Funktionen."
+          "sample_solution": "Die Formel „Partielle Integration“ lautet: ∫ u(x)·v′(x) dx = u(x)·v(x) − ∫ u′(x)·v(x) dx. U und v sind differenzierbare Funktionen."
         },
         {
-          "id": "01M9TX2R1C857MYYZSJPE0FDV3",
+          "id": "01M9TZM42TMKAKZX8V7NCXS7XJ",
           "slug": "mfos13-t6-partielle-integration-3",
           "language": "de",
           "tier": "tier2_transfer",
@@ -610,13 +610,13 @@
           "question": "Welcher Merksatz und welches Vorgehen passen zu „Partielle Integration“?",
           "concept": "Partielle Integration ist die Produktregel rückwärts: ∫ u·v′ dx = u·v − ∫ u′·v dx. Wähle u so, dass u′ einfacher wird, und v′ so, dass v′ einfach zu integrieren ist.",
           "materiality": "material",
-          "sample_solution": "Partielle Integration ist die Produktregel rückwärts: ∫ u·v′ dx = u·v − ∫ u′·v dx. Wähle u so, dass u′ einfacher wird, und v′ so, dass v′ einfach zu integrieren ist.\n\nBeispiel: Gesucht ist ∫₀¹ x·e^(x) dx. Mit u(x) = x und v′(x) = e^(x) sind u′(x) = 1 und v(x) = e^(x). Dann gilt ∫₀¹ x e^(x) dx = [x·e^(x)]₀¹ − ∫₀¹ 1·e^(x) dx = (1·e − 0) − [e^(x)]₀¹ = e − (e − 1) = 1. Für ∫ ln x dx wählt man u = ln x und v′ = 1; mit u′ = 1/x und v = x folgt ∫ ln x dx = x·ln x − ∫ 1 dx = x·ln x − x + C."
+          "sample_solution": "Merksatz: Partielle Integration ist die Produktregel rückwärts: ∫ u·v′ dx = u·v − ∫ u′·v dx. Wähle u so, dass u′ einfacher wird, und v′ so, dass v′ einfach zu integrieren ist.\n\nBeispiel: Gesucht ist ∫₀¹ x·e^(x) dx. Mit u(x) = x und v′(x) = e^(x) sind u′(x) = 1 und v(x) = e^(x). Dann gilt ∫₀¹ x e^(x) dx = [x·e^(x)]₀¹ − ∫₀¹ 1·e^(x) dx = (1·e − 0) − [e^(x)]₀¹ = e − (e − 1) = 1. Für ∫ ln x dx wählt man u = ln x und v′ = 1; mit u′ = 1/x und v = x folgt ∫ ln x dx = x·ln x − ∫ 1 dx = x·ln x − x + C."
         }
       ]
     },
     {
-      "id": "01M9TX2R1C47N9N7YGC2R3ZJ2K",
-      "atom_uri": "urn:zam:atom:01M9TX2R1C47N9N7YGC2R3ZJ2K",
+      "id": "01M9TZM42TN1M5RDCZV8K530Z8",
+      "atom_uri": "urn:zam:atom:01M9TZM42TN1M5RDCZV8K530Z8",
       "namespace": "zam-academy-mathematik-fos-13",
       "slug": "mfos13-t7-substitution-partialbruch",
       "title": "Substitution und Partialbruchzerlegung",
@@ -626,7 +626,7 @@
       "source_link": "https://academy.zam-os.org/mathematik-fos-13/#lesson=t7-substitution-partialbruch",
       "prerequisites": [
         {
-          "atom_id": "01M9TX2R1C3F8VWCAB4AYGQ508"
+          "atom_id": "01M9TZM42TSG8NDJFEK6AH9A9J"
         }
       ],
       "curricula": [
@@ -649,7 +649,7 @@
       ],
       "practice_items": [
         {
-          "id": "01M9TX2R1CHX9XAJP490G964S9",
+          "id": "01M9TZM42T6NKBFF5QEZ7RPR2A",
           "slug": "mfos13-t7-substitution-partialbruch-1",
           "language": "de",
           "tier": "tier1_fast",
@@ -669,7 +669,7 @@
           "sample_solution": "Der innere Term ist x² + 1. Sein Ableitungsfaktor 2x unterscheidet sich nur um den Faktor 2 von x, sodass man x dx durch du/2 ersetzen kann."
         },
         {
-          "id": "01M9TX2R1C8EW8DHBQS7D8EXR1",
+          "id": "01M9TZM42TF29VAJDSEBPEHP6Q",
           "slug": "mfos13-t7-substitution-partialbruch-2",
           "language": "de",
           "tier": "tier1_fast",
@@ -697,10 +697,10 @@
             ],
             "correct_index": 0
           },
-          "sample_solution": "Substitution: ∫ f(g(x))·g′(x) dx = ∫ f(u) du mit u = g(x). du = g′(x) dx."
+          "sample_solution": "Die Formel „Substitution“ lautet: ∫ f(g(x))·g′(x) dx = ∫ f(u) du mit u = g(x). Du = g′(x) dx."
         },
         {
-          "id": "01M9TX2R1C8NAEYHBS6HXJ3MA8",
+          "id": "01M9TZM42TY0XS01ZWCX8AGFCR",
           "slug": "mfos13-t7-substitution-partialbruch-3",
           "language": "de",
           "tier": "tier2_transfer",
@@ -709,13 +709,13 @@
           "question": "Welcher Merksatz und welches Vorgehen passen zu „Substitution und Partialbruchzerlegung“?",
           "concept": "Substitution: inneren Term u = g(x) setzen, du = g′(x) dx ersetzen und bei bestimmten Integralen die Grenzen mit umrechnen. Partialbruch: bei einfachen Nennernullstellen in A/(x − x₁) + B/(x − x₂) zerlegen und gliedweise logarithmisch integrieren.",
           "materiality": "material",
-          "sample_solution": "Substitution: inneren Term u = g(x) setzen, du = g′(x) dx ersetzen und bei bestimmten Integralen die Grenzen mit umrechnen. Partialbruch: bei einfachen Nennernullstellen in A/(x − x₁) + B/(x − x₂) zerlegen und gliedweise logarithmisch integrieren.\n\nBeispiel: Substitution: ∫₀² 2x·e^(x²) dx. Mit u = x² ist du = 2x dx; die Grenzen werden zu u = 0 und u = 4. Also gilt ∫₀² 2x e^(x²) dx = ∫₀⁴ e^(u) du = [e^(u)]₀⁴ = e⁴ − 1. Partialbruchzerlegung: Für (3x + 1)/((x − 1)(x + 2)) setzt man A/(x − 1) + B/(x + 2). Aus 3x + 1 = A(x + 2) + B(x − 1) folgt durch Einsetzen von x = 1: 4 = 3A, also A = 4/3, und für x = −2: −5 = −3B, also B = 5/3. Damit ist ∫ (3x + 1)/((x − 1)(x + 2)) dx = (4/3)·ln|x − 1| + (5/3)·ln|x + 2| + C."
+          "sample_solution": "Merksatz: Substitution: inneren Term u = g(x) setzen, du = g′(x) dx ersetzen und bei bestimmten Integralen die Grenzen mit umrechnen. Partialbruch: bei einfachen Nennernullstellen in A/(x − x₁) + B/(x − x₂) zerlegen und gliedweise logarithmisch integrieren.\n\nBeispiel: Substitution: ∫₀² 2x·e^(x²) dx. Mit u = x² ist du = 2x dx; die Grenzen werden zu u = 0 und u = 4. Also gilt ∫₀² 2x e^(x²) dx = ∫₀⁴ e^(u) du = [e^(u)]₀⁴ = e⁴ − 1. Partialbruchzerlegung: Für (3x + 1)/((x − 1)(x + 2)) setzt man A/(x − 1) + B/(x + 2). Aus 3x + 1 = A(x + 2) + B(x − 1) folgt durch Einsetzen von x = 1: 4 = 3A, also A = 4/3, und für x = −2: −5 = −3B, also B = 5/3. Damit ist ∫ (3x + 1)/((x − 1)(x + 2)) dx = (4/3)·ln|x − 1| + (5/3)·ln|x + 2| + C."
         }
       ]
     },
     {
-      "id": "01M9TX2R1C9TAPBPZBA5HA405R",
-      "atom_uri": "urn:zam:atom:01M9TX2R1C9TAPBPZBA5HA405R",
+      "id": "01M9TZM42TK5PARQAA3DBHVSZE",
+      "atom_uri": "urn:zam:atom:01M9TZM42TK5PARQAA3DBHVSZE",
       "namespace": "zam-academy-mathematik-fos-13",
       "slug": "mfos13-t8-uneigentliche-integrale",
       "title": "Uneigentliche Integrale",
@@ -725,7 +725,7 @@
       "source_link": "https://academy.zam-os.org/mathematik-fos-13/#lesson=t8-uneigentliche-integrale",
       "prerequisites": [
         {
-          "atom_id": "01M9TX2R1C47N9N7YGC2R3ZJ2K"
+          "atom_id": "01M9TZM42TN1M5RDCZV8K530Z8"
         }
       ],
       "curricula": [
@@ -748,7 +748,7 @@
       ],
       "practice_items": [
         {
-          "id": "01M9TX2R1C2YCEC3DMRSFASA4A",
+          "id": "01M9TZM42TXDQ16QYQZKG3B011",
           "slug": "mfos13-t8-uneigentliche-integrale-1",
           "language": "de",
           "tier": "tier1_fast",
@@ -768,7 +768,7 @@
           "sample_solution": "Bei uneigentlichen Integralen berechnet man zuerst das endliche Integral bis B und bildet danach den Grenzwert. Hier bleibt der Grenzwert 1 endlich, also liegt Konvergenz vor."
         },
         {
-          "id": "01M9TX2R1C5XZFV2SNZAJ7FSHE",
+          "id": "01M9TZM42T7PBPY8Y9YC6XSZ7J",
           "slug": "mfos13-t8-uneigentliche-integrale-2",
           "language": "de",
           "tier": "tier1_fast",
@@ -796,10 +796,10 @@
             ],
             "correct_index": 0
           },
-          "sample_solution": "Uneigentliches Integral erster Art: Integral von a bis unendlich über f(x) dx = Grenzwert B gegen unendlich von Integral von a bis B über f(x) dx. unbegrenztes Intervall."
+          "sample_solution": "Die Formel „Uneigentliches Integral erster Art“ lautet: Integral von a bis unendlich über f(x) dx = Grenzwert B gegen unendlich von Integral von a bis B über f(x) dx. Unbegrenztes Intervall."
         },
         {
-          "id": "01M9TX2R1CVPQ60550ZZA8TCVE",
+          "id": "01M9TZM42T16EN7S4C29CGX6XR",
           "slug": "mfos13-t8-uneigentliche-integrale-3",
           "language": "de",
           "tier": "tier2_transfer",
@@ -808,13 +808,13 @@
           "question": "Welcher Merksatz und welches Vorgehen passen zu „Uneigentliche Integrale“?",
           "concept": "Zuerst die endliche Grenze B oder ε einsetzen, dann den Grenzwert bilden. Konvergent heißt: Der Grenzwert ist eine endliche Zahl. Divergent heißt: Der Grenzwert existiert nicht als endliche Zahl.",
           "materiality": "material",
-          "sample_solution": "Zuerst die endliche Grenze B oder ε einsetzen, dann den Grenzwert bilden. Konvergent heißt: Der Grenzwert ist eine endliche Zahl. Divergent heißt: Der Grenzwert existiert nicht als endliche Zahl.\n\nBeispiel: Das uneigentliche Integral ∫₁^(∞) a/x² dx hat für a > 0 den Wert lim_(B→∞) a·(1 − 1/B) = a. Für a = 2 ist der Flächeninhalt also 2, obwohl sich die Fläche unendlich weit nach rechts erstreckt. Dagegen ist ∫₁^(∞) 1/x dx divergent, weil die Stammfunktion ln B für B gegen unendlich über jede Schranke wächst. Das Integral ∫₀¹ 1/√x dx = 2 ist ein konvergentes uneigentliches Integral zweiter Art."
+          "sample_solution": "Merksatz: Zuerst die endliche Grenze B oder ε einsetzen, dann den Grenzwert bilden. Konvergent heißt: Der Grenzwert ist eine endliche Zahl. Divergent heißt: Der Grenzwert existiert nicht als endliche Zahl.\n\nBeispiel: Das uneigentliche Integral ∫₁^(∞) a/x² dx hat für a > 0 den Wert lim_B→∞ a·(1 − 1/B) = a. Für a = 2 ist der Flächeninhalt also 2, obwohl sich die Fläche unendlich weit nach rechts erstreckt. Dagegen ist ∫₁^(∞) 1/x dx divergent, weil die Stammfunktion ln B für B gegen unendlich über jede Schranke wächst. Das Integral ∫₀¹ 1/√x dx = 2 ist ein konvergentes uneigentliches Integral zweiter Art."
         }
       ]
     },
     {
-      "id": "01M9TX2R1C3DZ3AAK5FDTVB3VM",
-      "atom_uri": "urn:zam:atom:01M9TX2R1C3DZ3AAK5FDTVB3VM",
+      "id": "01M9TZM42TWYBVD1Z46T6CQR5Z",
+      "atom_uri": "urn:zam:atom:01M9TZM42TWYBVD1Z46T6CQR5Z",
       "namespace": "zam-academy-mathematik-fos-13",
       "slug": "mfos13-t9-rotationskoerper",
       "title": "Rotationskörper und Volumen",
@@ -824,7 +824,7 @@
       "source_link": "https://academy.zam-os.org/mathematik-fos-13/#lesson=t9-rotationskoerper",
       "prerequisites": [
         {
-          "atom_id": "01M9TX2R1C9TAPBPZBA5HA405R"
+          "atom_id": "01M9TZM42TK5PARQAA3DBHVSZE"
         }
       ],
       "curricula": [
@@ -847,7 +847,7 @@
       ],
       "practice_items": [
         {
-          "id": "01M9TX2R1CHHTNBM6A1KY82E6G",
+          "id": "01M9TZM42TRTHXTZ9SSZW0BC4K",
           "slug": "mfos13-t9-rotationskoerper-1",
           "language": "de",
           "tier": "tier1_fast",
@@ -867,7 +867,7 @@
           "sample_solution": "Jede dünne Scheibe senkrecht zur x-Achse hat die Fläche π·(f(x))². Integration über x summiert die Scheibenvolumen und ergibt V = π∫ₐᵇ (f(x))² dx."
         },
         {
-          "id": "01M9TX2R1CJE92NA1CQ0TFTC0Q",
+          "id": "01M9TZM42T6AQY17S5TEFE5FGE",
           "slug": "mfos13-t9-rotationskoerper-2",
           "language": "de",
           "tier": "tier1_fast",
@@ -895,25 +895,25 @@
             ],
             "correct_index": 0
           },
-          "sample_solution": "Volumen um die x-Achse: V = π · Integral von a bis b über (f(x))² dx. f(x) ≥ 0 auf [a; b]."
+          "sample_solution": "Die Formel „Volumen um die x-Achse“ lautet: V = π · Integral von a bis b über (f(x))² dx. F(x) ≥ 0 auf [a; b]."
         },
         {
-          "id": "01M9TX2R1CRJE53NCZD1787K23",
+          "id": "01M9TZM42T4YXMTNJCSJ7AH3JT",
           "slug": "mfos13-t9-rotationskoerper-3",
           "language": "de",
           "tier": "tier2_transfer",
           "bloom_level": 3,
           "source_link": "https://academy.zam-os.org/mathematik-fos-13/#lesson=t9-rotationskoerper",
           "question": "Welcher Merksatz und welches Vorgehen passen zu „Rotationskörper und Volumen“?",
-          "concept": "Rotation um die x-Achse: V = π·∫_(a)^(b) (f(x))² dx. Rotation um die y-Achse: V = π·∫_(c)^(d) (g(y))² dy mit x = g(y).",
+          "concept": "Rotation um die x-Achse: V = π·∫_a^(b) (f(x))² dx. Rotation um die y-Achse: V = π·∫_c^(d) (g(y))² dy mit x = g(y).",
           "materiality": "material",
-          "sample_solution": "Rotation um die x-Achse: V = π·∫_(a)^(b) (f(x))² dx. Rotation um die y-Achse: V = π·∫_(c)^(d) (g(y))² dy mit x = g(y).\n\nBeispiel: Der Graph von f(x) = √x auf [0; 4] rotiert um die x-Achse. Dann ist V = π·∫₀⁴ (√x)² dx = π·∫₀⁴ x dx = π·[x²/2]₀⁴ = π·8 = 8π. Der Körper ist ein Paraboloid mit Radius 2 an der Stelle x = 4. Rotiert derselbe Graph y = √x um die y-Achse, schreibt man x = y² für 0 ≤ y ≤ 2 und erhält V = π·∫₀² (y²)² dy = π·[y⁵/5]₀² = 32π/5."
+          "sample_solution": "Merksatz: Rotation um die x-Achse: V = π·∫_a^(b) (f(x))² dx. Rotation um die y-Achse: V = π·∫_c^(d) (g(y))² dy mit x = g(y).\n\nBeispiel: Der Graph von f(x) = √x auf [0; 4] rotiert um die x-Achse. Dann ist V = π·∫₀⁴ (√x)² dx = π·∫₀⁴ x dx = π·[x²/2]₀⁴ = π·8 = 8π. Der Körper ist ein Paraboloid mit Radius 2 an der Stelle x = 4. Rotiert derselbe Graph y = √x um die y-Achse, schreibt man x = y² für 0 ≤ y ≤ 2 und erhält V = π·∫₀² (y²)² dy = π·[y⁵/5]₀² = 32π/5."
         }
       ]
     },
     {
-      "id": "01M9TX2R1CTFS1VXG3K0NDX55Z",
-      "atom_uri": "urn:zam:atom:01M9TX2R1CTFS1VXG3K0NDX55Z",
+      "id": "01M9TZM42T3D9YY1P2AN722W08",
+      "atom_uri": "urn:zam:atom:01M9TZM42T3D9YY1P2AN722W08",
       "namespace": "zam-academy-mathematik-fos-13",
       "slug": "mfos13-t10-verknuepfte-funktionen-grenzwerte",
       "title": "Verknüpfte Funktionen, Grenzwerte und Modelle",
@@ -923,7 +923,7 @@
       "source_link": "https://academy.zam-os.org/mathematik-fos-13/#lesson=t10-verknuepfte-funktionen-grenzwerte",
       "prerequisites": [
         {
-          "atom_id": "01M9TX2R1C3DZ3AAK5FDTVB3VM"
+          "atom_id": "01M9TZM42TWYBVD1Z46T6CQR5Z"
         }
       ],
       "curricula": [
@@ -946,7 +946,7 @@
       ],
       "practice_items": [
         {
-          "id": "01M9TX2R1CRP7RRZWP074PDVW9",
+          "id": "01M9TZM42T0CNCNMTT3S4PK5ZF",
           "slug": "mfos13-t10-verknuepfte-funktionen-grenzwerte-1",
           "language": "de",
           "tier": "tier1_fast",
@@ -966,7 +966,7 @@
           "sample_solution": "Für x gegen unendlich wächst x + 1 linear, während e^(−x) gegen 0 fällt. Die Exponentialfunktion dominiert, deshalb geht das Produkt gegen 0."
         },
         {
-          "id": "01M9TX2R1C1MC10T6T7JK93FM9",
+          "id": "01M9TZM42TY9J87K9YZ7R329RR",
           "slug": "mfos13-t10-verknuepfte-funktionen-grenzwerte-2",
           "language": "de",
           "tier": "tier1_fast",
@@ -994,10 +994,10 @@
             ],
             "correct_index": 0
           },
-          "sample_solution": "Dominanz für Grenzwerte: Grenzwert x gegen unendlich von x·e^(−x) = 0 und von ln(x)/x = 0. e-Funktion dominiert Potenzen, Potenzen dominieren ln."
+          "sample_solution": "Die Formel „Dominanz für Grenzwerte“ lautet: Grenzwert x gegen unendlich von x·e^(−x) = 0 und von ln(x)/x = 0. E-Funktion dominiert Potenzen, Potenzen dominieren ln."
         },
         {
-          "id": "01M9TX2R1CMRZQH0J1CP0QATS9",
+          "id": "01M9TZM42TQDWGD1WGNXM7SKDK",
           "slug": "mfos13-t10-verknuepfte-funktionen-grenzwerte-3",
           "language": "de",
           "tier": "tier2_transfer",
@@ -1006,13 +1006,13 @@
           "question": "Welcher Merksatz und welches Vorgehen passen zu „Verknüpfte Funktionen, Grenzwerte und Modelle“?",
           "concept": "Bestimme Definitionsmenge, Ableitungen, Null- und Randverhalten, dann Skizze und Fläche. Nutze Dominanzregeln für Grenzwerte und prüfe jedes Ergebnis im Sachkontext.",
           "materiality": "material",
-          "sample_solution": "Bestimme Definitionsmenge, Ableitungen, Null- und Randverhalten, dann Skizze und Fläche. Nutze Dominanzregeln für Grenzwerte und prüfe jedes Ergebnis im Sachkontext.\n\nBeispiel: Für f(x) = (x + 1)·e^(−x) ist 𝔻 = ℝ. Nullstelle: x = −1; f(0) = 1. Mit der Produkt- und Kettenregel folgt f′(x) = e^(−x) − (x + 1)e^(−x) = −x·e^(−x). Also ist f′(0) = 0, für x 0 und für x > 0 ist f′ < 0: Der Graph hat bei x = 0 einen Hochpunkt H(0 | 1). Wegen e^(−x) → 0 für x → ∞ gilt lim_(x→∞) f(x) = 0, die x-Achse ist waagrechte Asymptote. Für x → −∞ wächst (x + 1)e^(−x) betragsmäßig über jede Schranke gegen −∞. Die Flächenbilanz von 0 bis b ist ∫₀^(b) (x + 1)e^(−x) dx = [−(x + 2)e^(−x)]₀^(b) = 2 − (b + 2)e^(−b)."
+          "sample_solution": "Merksatz: Bestimme Definitionsmenge, Ableitungen, Null- und Randverhalten, dann Skizze und Fläche. Nutze Dominanzregeln für Grenzwerte und prüfe jedes Ergebnis im Sachkontext.\n\nBeispiel: Für f(x) = (x + 1)·e^(−x) ist 𝔻 = ℝ. Nullstelle: x = −1; f(0) = 1. Mit der Produkt- und Kettenregel folgt f′(x) = e^(−x) − (x + 1)e^(−x) = −x·e^(−x). Also ist f′(0) = 0, für x < 0 ist f′ > 0 und für x > 0 ist f′ < 0: Der Graph hat bei x = 0 einen Hochpunkt H(0 | 1). Wegen e^(−x) → 0 für x → ∞ gilt lim_x→∞ f(x) = 0, die x-Achse ist waagrechte Asymptote. Für x → −∞ wächst (x + 1)e^(−x) betragsmäßig über jede Schranke gegen −∞. Die Flächenbilanz von 0 bis b ist ∫₀^(b) (x + 1)e^(−x) dx = [−(x + 2)e^(−x)]₀^(b) = 2 − (b + 2)e^(−b)."
         }
       ]
     },
     {
-      "id": "01M9TX2R1CDQM1Z7GS3JRDEGD6",
-      "atom_uri": "urn:zam:atom:01M9TX2R1CDQM1Z7GS3JRDEGD6",
+      "id": "01M9TZM42T8F06K34YEN86VX6T",
+      "atom_uri": "urn:zam:atom:01M9TZM42T8F06K34YEN86VX6T",
       "namespace": "zam-academy-mathematik-fos-13",
       "slug": "mfos13-t11-dgl-begriff-loesungen",
       "title": "Gewöhnliche Differenzialgleichungen",
@@ -1022,7 +1022,7 @@
       "source_link": "https://academy.zam-os.org/mathematik-fos-13/#lesson=t11-dgl-begriff-loesungen",
       "prerequisites": [
         {
-          "atom_id": "01M9TX2R1CTFS1VXG3K0NDX55Z"
+          "atom_id": "01M9TZM42T3D9YY1P2AN722W08"
         }
       ],
       "curricula": [
@@ -1045,7 +1045,7 @@
       ],
       "practice_items": [
         {
-          "id": "01M9TX2R1C1TYZ6JF11SJYASTA",
+          "id": "01M9TZM42T5SWNFXWVYC615GY8",
           "slug": "mfos13-t11-dgl-begriff-loesungen-1",
           "language": "de",
           "tier": "tier1_fast",
@@ -1065,7 +1065,7 @@
           "sample_solution": "Die Ordnung einer Differenzialgleichung ist die höchste vorkommende Ableitung. Hier ist das y″, also zweite Ordnung."
         },
         {
-          "id": "01M9TX2R1CW5WEAWNFJF2G31TS",
+          "id": "01M9TZM42T7M0X34RESSNBDJA4",
           "slug": "mfos13-t11-dgl-begriff-loesungen-2",
           "language": "de",
           "tier": "tier1_fast",
@@ -1093,10 +1093,10 @@
             ],
             "correct_index": 0
           },
-          "sample_solution": "Gewöhnliche DGL n-ter Ordnung: F(x, y, y′, …, y^(n)) = 0. n ist die höchste vorkommende Ableitung."
+          "sample_solution": "Die Formel „Gewöhnliche DGL n-ter Ordnung“ lautet: F(x, y, y′, …, y^(n)) = 0. N ist die höchste vorkommende Ableitung."
         },
         {
-          "id": "01M9TX2R1C6YZKVGXMKAP05JQE",
+          "id": "01M9TZM42TD03QX0VAXK66AQG8",
           "slug": "mfos13-t11-dgl-begriff-loesungen-3",
           "language": "de",
           "tier": "tier2_transfer",
@@ -1105,13 +1105,13 @@
           "question": "Welcher Merksatz und welches Vorgehen passen zu „Gewöhnliche Differenzialgleichungen“?",
           "concept": "Einsetzen und beide Seiten vergleichen prüft eine Lösung. Ordnung ist die höchste Ableitung; aus dem Vorzeichen von y′ = f(x, y) liest du Monotonie und Gleichgewichtslagen ab.",
           "materiality": "material",
-          "sample_solution": "Einsetzen und beide Seiten vergleichen prüft eine Lösung. Ordnung ist die höchste Ableitung; aus dem Vorzeichen von y′ = f(x, y) liest du Monotonie und Gleichgewichtslagen ab.\n\nBeispiel: Zeige, dass y(x) = C·e^(2x) mit beliebigem C eine Lösung von y′ = 2y ist. Ableiten liefert y′(x) = 2C·e^(2x). Andererseits ist 2·y(x) = 2C·e^(2x). Beide Seiten stimmen für alle x überein, also ist y eine Lösung; wegen der frei wählbaren Konstante C ist es die allgemeine Lösung. Dagegen ist y(x) = x² keine Lösung, denn y′ = 2x und 2y = 2x² stimmen nicht für alle x überein. Für die DGL y′ = 4 − y gilt: Wo y 0, Lösungen steigen; wo y > 4 ist, fallen sie; die konstante Lösung y = 4 erfüllt y′ = 0 = 4 − 4."
+          "sample_solution": "Merksatz: Einsetzen und beide Seiten vergleichen prüft eine Lösung. Ordnung ist die höchste Ableitung; aus dem Vorzeichen von y′ = f(x, y) liest du Monotonie und Gleichgewichtslagen ab.\n\nBeispiel: Zeige, dass y(x) = C·e^(2x) mit beliebigem C eine Lösung von y′ = 2y ist. Ableiten liefert y′(x) = 2C·e^(2x). Andererseits ist 2·y(x) = 2C·e^(2x). Beide Seiten stimmen für alle x überein, also ist y eine Lösung; wegen der frei wählbaren Konstante C ist es die allgemeine Lösung. Dagegen ist y(x) = x² keine Lösung, denn y′ = 2x und 2y = 2x² stimmen nicht für alle x überein. Für die DGL y′ = 4 − y gilt: Wo y < 4 ist, ist y′ > 0, Lösungen steigen; wo y > 4 ist, fallen sie; die konstante Lösung y = 4 erfüllt y′ = 0 = 4 − 4."
         }
       ]
     },
     {
-      "id": "01M9TX2R1CPH8NKT9AWYC7ZARC",
-      "atom_uri": "urn:zam:atom:01M9TX2R1CPH8NKT9AWYC7ZARC",
+      "id": "01M9TZM42TNJZ5CV9QP3A1BM7N",
+      "atom_uri": "urn:zam:atom:01M9TZM42TNJZ5CV9QP3A1BM7N",
       "namespace": "zam-academy-mathematik-fos-13",
       "slug": "mfos13-t12-separation-anfangswert",
       "title": "Trennung der Variablen und Anfangswertproblem",
@@ -1121,7 +1121,7 @@
       "source_link": "https://academy.zam-os.org/mathematik-fos-13/#lesson=t12-separation-anfangswert",
       "prerequisites": [
         {
-          "atom_id": "01M9TX2R1CDQM1Z7GS3JRDEGD6"
+          "atom_id": "01M9TZM42T8F06K34YEN86VX6T"
         }
       ],
       "curricula": [
@@ -1144,7 +1144,7 @@
       ],
       "practice_items": [
         {
-          "id": "01M9TX2R1CBYSPT1YX9PRACJWT",
+          "id": "01M9TZM42TTA1B3JT0T03Q5C1D",
           "slug": "mfos13-t12-separation-anfangswert-1",
           "language": "de",
           "tier": "tier1_fast",
@@ -1164,7 +1164,7 @@
           "sample_solution": "Die allgemeine Lösung von y′ = ky ist y(x) = C·e^(kx). Mit k = 2 und y(0) = C·e^0 = C = 5 folgt y(x) = 5·e^(2x)."
         },
         {
-          "id": "01M9TX2R1DYXJN716AH3P85S6Z",
+          "id": "01M9TZM42TGGTP1X24ZC9T8BQT",
           "slug": "mfos13-t12-separation-anfangswert-2",
           "language": "de",
           "tier": "tier1_fast",
@@ -1192,10 +1192,10 @@
             ],
             "correct_index": 0
           },
-          "sample_solution": "Separierbare DGL: y′ = g(x)·h(y) ⇒ Integral 1/h(y) dy = Integral g(x) dx + C. h(y) ≠ 0."
+          "sample_solution": "Die Formel „Separierbare DGL“ lautet: y′ = g(x)·h(y) ⇒ Integral 1/h(y) dy = Integral g(x) dx + C. H(y) ≠ 0."
         },
         {
-          "id": "01M9TX2R1DCYQ06X32ZP15CPN7",
+          "id": "01M9TZM42TCBCRXHRY78BFX7G7",
           "slug": "mfos13-t12-separation-anfangswert-3",
           "language": "de",
           "tier": "tier2_transfer",
@@ -1204,13 +1204,13 @@
           "question": "Welcher Merksatz und welches Vorgehen passen zu „Trennung der Variablen und Anfangswertproblem“?",
           "concept": "Separieren: y′ = g(x)·h(y) ⇒ ∫ dy/h(y) = ∫ g(x) dx + C. Anfangswert einsetzen bestimmt C; bei y′ = k·y gilt y(x) = y₀·e^(k(x−x₀)).",
           "materiality": "material",
-          "sample_solution": "Separieren: y′ = g(x)·h(y) ⇒ ∫ dy/h(y) = ∫ g(x) dx + C. Anfangswert einsetzen bestimmt C; bei y′ = k·y gilt y(x) = y₀·e^(k(x−x₀)).\n\nBeispiel: Gegeben ist y′ = k·y mit y(0) = 3 und k = −0,5. Die allgemeine Lösung ist y(x) = C·e^(−0,5x). Aus y(0) = 3 folgt C = 3, also y(x) = 3·e^(−0,5x). Nach x = 2 ist y(2) = 3·e^(−1) ≈ 1,10. Ein radioaktives Präparat mit y₀ = 80 mg und Halbwertszeit T = 10 Tage hat λ = ln 2 / 10 ≈ 0,0693 pro Tag und zerfällt nach dem Gesetz y(t) = 80·e^(−0,0693·t). Nach 20 Tagen sind noch etwa 80·e^(−1,386) ≈ 20 mg vorhanden."
+          "sample_solution": "Merksatz: Separieren: y′ = g(x)·h(y) ⇒ ∫ dy/h(y) = ∫ g(x) dx + C. Anfangswert einsetzen bestimmt C; bei y′ = k·y gilt y(x) = y₀·e^(k(x−x₀)).\n\nBeispiel: Gegeben ist y′ = k·y mit y(0) = 3 und k = −0,5. Die allgemeine Lösung ist y(x) = C·e^(−0,5x). Aus y(0) = 3 folgt C = 3, also y(x) = 3·e^(−0,5x). Nach x = 2 ist y(2) = 3·e^(−1) ≈ 1,10. Ein radioaktives Präparat mit y₀ = 80 mg und Halbwertszeit T = 10 Tage hat λ = ln 2 / 10 ≈ 0,0693 pro Tag und zerfällt nach dem Gesetz y(t) = 80·e^(−0,0693·t). Nach 20 Tagen sind noch etwa 80·e^(−1,386) ≈ 20 mg vorhanden."
         }
       ]
     },
     {
-      "id": "01M9TX2R1DEDKP49RSEYZBTT5X",
-      "atom_uri": "urn:zam:atom:01M9TX2R1DEDKP49RSEYZBTT5X",
+      "id": "01M9TZM42TKJH7XB8SN24K5JD6",
+      "atom_uri": "urn:zam:atom:01M9TZM42TKJH7XB8SN24K5JD6",
       "namespace": "zam-academy-mathematik-fos-13",
       "slug": "mfos13-t13-zufallsexperiment-ereignisse",
       "title": "Zufallsexperimente, Ergebnisräume und Ereignisse",
@@ -1220,7 +1220,7 @@
       "source_link": "https://academy.zam-os.org/mathematik-fos-13/#lesson=t13-zufallsexperiment-ereignisse",
       "prerequisites": [
         {
-          "atom_id": "01M9TX2R1CPH8NKT9AWYC7ZARC"
+          "atom_id": "01M9TZM42TNJZ5CV9QP3A1BM7N"
         }
       ],
       "curricula": [
@@ -1243,7 +1243,7 @@
       ],
       "practice_items": [
         {
-          "id": "01M9TX2R1DNGEX3FK38XNBJ141",
+          "id": "01M9TZM42TZQXS99YNJK330R9D",
           "slug": "mfos13-t13-zufallsexperiment-ereignisse-1",
           "language": "de",
           "tier": "tier1_fast",
@@ -1263,7 +1263,7 @@
           "sample_solution": "Das Gegenereignis enthält genau die Ergebnisse aus Ω, die nicht in A liegen. Von 1 bis 6 bleiben also 1, 3 und 5 übrig."
         },
         {
-          "id": "01M9TX2R1D0FH5AJGDM7CXYM79",
+          "id": "01M9TZM42T3Z12W5JS8PYYKP3W",
           "slug": "mfos13-t13-zufallsexperiment-ereignisse-2",
           "language": "de",
           "tier": "tier1_fast",
@@ -1291,10 +1291,10 @@
             ],
             "correct_index": 0
           },
-          "sample_solution": "Gegenereignis: Ā = Ω ohne A. alle Ergebnisse, die nicht zu A gehören."
+          "sample_solution": "Die Formel „Gegenereignis“ lautet: Ā = Ω ohne A. Alle Ergebnisse, die nicht zu A gehören."
         },
         {
-          "id": "01M9TX2R1DT557CC22AJ4XT8RW",
+          "id": "01M9TZM42TSERMFWXCFA0YY24G",
           "slug": "mfos13-t13-zufallsexperiment-ereignisse-3",
           "language": "de",
           "tier": "tier2_transfer",
@@ -1303,13 +1303,13 @@
           "question": "Welcher Merksatz und welches Vorgehen passen zu „Zufallsexperimente, Ergebnisräume und Ereignisse“?",
           "concept": "Erst Ω und die Ereignisse als Mengen notieren, dann verknüpfen. Gegenereignis, Schnitt, Vereinigung und Differenz gehorchen den Mengengesetzen, insbesondere De Morgan.",
           "materiality": "material",
-          "sample_solution": "Erst Ω und die Ereignisse als Mengen notieren, dann verknüpfen. Gegenereignis, Schnitt, Vereinigung und Differenz gehorchen den Mengengesetzen, insbesondere De Morgan.\n\nBeispiel: Beim einmaligen Würfeln ist Ω = {1, 2, 3, 4, 5, 6}. Das Ereignis A = „gerade Zahl“ ist A = {2, 4, 6}, das Gegenereignis Ā = {1, 3, 5}. Mit B = „Zahl größer als 3“ = {4, 5, 6} gilt A ∩ B = {4, 6} („gerade und größer als 3“) und A ∪ B = {2, 3, 4, 5, 6}. Die Ereignisse A und B sind vereinbar, denn A ∩ B ist nicht leer. Nach De Morgan ist (A ∩ B)̄ = {1, 2, 3, 5} = Ā ∪ B̄ mit Ā = {1, 3, 5} und B̄ = {1, 2, 3}. Beim zweistufigen Ziehen aus einer Urne ohne Zurücklegen hat jeder Pfad im Baumdiagramm die Wahrscheinlichkeit Produkt der Zweigwahrscheinlichkeiten entlang des Pfades."
+          "sample_solution": "Merksatz: Erst Ω und die Ereignisse als Mengen notieren, dann verknüpfen. Gegenereignis, Schnitt, Vereinigung und Differenz gehorchen den Mengengesetzen, insbesondere De Morgan.\n\nBeispiel: Beim einmaligen Würfeln ist Ω = {1, 2, 3, 4, 5, 6}. Das Ereignis A = „gerade Zahl“ ist A = {2, 4, 6}, das Gegenereignis Ā = {1, 3, 5}. Mit B = „Zahl größer als 3“ = {4, 5, 6} gilt A ∩ B = {4, 6} („gerade und größer als 3“) und A ∪ B = {2, 3, 4, 5, 6}. Die Ereignisse A und B sind vereinbar, denn A ∩ B ist nicht leer. Nach De Morgan ist (A ∩ B)̄ = {1, 2, 3, 5} = Ā ∪ B̄ mit Ā = {1, 3, 5} und B̄ = {1, 2, 3}. Beim zweistufigen Ziehen aus einer Urne ohne Zurücklegen hat jeder Pfad im Baumdiagramm die Wahrscheinlichkeit Produkt der Zweigwahrscheinlichkeiten entlang des Pfades."
         }
       ]
     },
     {
-      "id": "01M9TX2R1D026QBAFRHVHEJMGM",
-      "atom_uri": "urn:zam:atom:01M9TX2R1D026QBAFRHVHEJMGM",
+      "id": "01M9TZM42TGVF3739XBTSN6Y40",
+      "atom_uri": "urn:zam:atom:01M9TZM42TGVF3739XBTSN6Y40",
       "namespace": "zam-academy-mathematik-fos-13",
       "slug": "mfos13-t14-haeufigkeiten-grosse-zahlen",
       "title": "Häufigkeiten und das Gesetz der großen Zahlen",
@@ -1319,7 +1319,7 @@
       "source_link": "https://academy.zam-os.org/mathematik-fos-13/#lesson=t14-haeufigkeiten-grosse-zahlen",
       "prerequisites": [
         {
-          "atom_id": "01M9TX2R1DEDKP49RSEYZBTT5X"
+          "atom_id": "01M9TZM42TKJH7XB8SN24K5JD6"
         }
       ],
       "curricula": [
@@ -1342,7 +1342,7 @@
       ],
       "practice_items": [
         {
-          "id": "01M9TX2R1D8AVJ2BTMRYEMG18M",
+          "id": "01M9TZM42TTKBYY43QMJ186X9R",
           "slug": "mfos13-t14-haeufigkeiten-grosse-zahlen-1",
           "language": "de",
           "tier": "tier1_fast",
@@ -1362,7 +1362,7 @@
           "sample_solution": "Die relative Häufigkeit ist absolute Häufigkeit geteilt durch Versuchszahl: 84/400 = 0,21, also 21 Prozent."
         },
         {
-          "id": "01M9TX2R1DVN6ZN4QJR1NHKBRS",
+          "id": "01M9TZM42TXAERB33NJ0YQGWJG",
           "slug": "mfos13-t14-haeufigkeiten-grosse-zahlen-2",
           "language": "de",
           "tier": "tier1_fast",
@@ -1390,10 +1390,10 @@
             ],
             "correct_index": 0
           },
-          "sample_solution": "Relative Häufigkeit: h(A) = H(A)/n. H(A) absolute Häufigkeit bei n Versuchen."
+          "sample_solution": "Die Formel „Relative Häufigkeit“ lautet: h(A) = H(A)/n. H(A) absolute Häufigkeit bei n Versuchen."
         },
         {
-          "id": "01M9TX2R1DS3W6NPDS1DVVRYZF",
+          "id": "01M9TZM42T2MPAJ6RDJR7B79VN",
           "slug": "mfos13-t14-haeufigkeiten-grosse-zahlen-3",
           "language": "de",
           "tier": "tier2_transfer",
@@ -1402,13 +1402,13 @@
           "question": "Welcher Merksatz und welches Vorgehen passen zu „Häufigkeiten und das Gesetz der großen Zahlen“?",
           "concept": "Relative Häufigkeit h(A) = H(A)/n mit 0 ≤ h(A) ≤ 1, h(Ā) = 1 − h(A) und h(A ∪ B) = h(A) + h(B) − h(A ∩ B). Bei großer Versuchszahl nutzt man h(A) als Schätzwert für P(A).",
           "materiality": "material",
-          "sample_solution": "Relative Häufigkeit h(A) = H(A)/n mit 0 ≤ h(A) ≤ 1, h(Ā) = 1 − h(A) und h(A ∪ B) = h(A) + h(B) − h(A ∩ B). Bei großer Versuchszahl nutzt man h(A) als Schätzwert für P(A).\n\nBeispiel: Ein Würfel wird 200-mal geworfen; die Sechs fällt 34-mal. Dann ist H(Sechs) = 34 und h(Sechs) = 34/200 = 0,17 = 17 %. Für das Gegenereignis „keine Sechs“ gilt h = 1 − 0,17 = 0,83. Bei einer Umfrage von 250 Personen tragen 90 eine Brille (A) und 60 haben blaue Augen (B); 25 haben beides. Dann ist h(A ∪ B) = 90/250 + 60/250 − 25/250 = 125/250 = 0,5. Als Schätzung für die Wahrscheinlichkeit, dass eine zufällig gewählte Person A oder B erfüllt, verwendet man 0,5. Bei nur 10 Würfen wäre die relative Häufigkeit viel stärker vom Zufall geprägt."
+          "sample_solution": "Merksatz: Relative Häufigkeit h(A) = H(A)/n mit 0 ≤ h(A) ≤ 1, h(Ā) = 1 − h(A) und h(A ∪ B) = h(A) + h(B) − h(A ∩ B). Bei großer Versuchszahl nutzt man h(A) als Schätzwert für P(A).\n\nBeispiel: Ein Würfel wird 200-mal geworfen; die Sechs fällt 34-mal. Dann ist H(Sechs) = 34 und h(Sechs) = 34/200 = 0,17 = 17 %. Für das Gegenereignis „keine Sechs“ gilt h = 1 − 0,17 = 0,83. Bei einer Umfrage von 250 Personen tragen 90 eine Brille (A) und 60 haben blaue Augen (B); 25 haben beides. Dann ist h(A ∪ B) = 90/250 + 60/250 − 25/250 = 125/250 = 0,5. Als Schätzung für die Wahrscheinlichkeit, dass eine zufällig gewählte Person A oder B erfüllt, verwendet man 0,5. Bei nur 10 Würfen wäre die relative Häufigkeit viel stärker vom Zufall geprägt."
         }
       ]
     },
     {
-      "id": "01M9TX2R1DV586FF2C4X96Y6VF",
-      "atom_uri": "urn:zam:atom:01M9TX2R1DV586FF2C4X96Y6VF",
+      "id": "01M9TZM42TN2XKAY6ERNVTNSYW",
+      "atom_uri": "urn:zam:atom:01M9TZM42TN2XKAY6ERNVTNSYW",
       "namespace": "zam-academy-mathematik-fos-13",
       "slug": "mfos13-t15-laplace-baumdiagramm",
       "title": "Laplace-Experimente und Baumdiagramme",
@@ -1418,7 +1418,7 @@
       "source_link": "https://academy.zam-os.org/mathematik-fos-13/#lesson=t15-laplace-baumdiagramm",
       "prerequisites": [
         {
-          "atom_id": "01M9TX2R1D026QBAFRHVHEJMGM"
+          "atom_id": "01M9TZM42TGVF3739XBTSN6Y40"
         }
       ],
       "curricula": [
@@ -1441,7 +1441,7 @@
       ],
       "practice_items": [
         {
-          "id": "01M9TX2R1DQKN3HN2RTHS0HFPP",
+          "id": "01M9TZM42T4AB1W0PK8B87FW6T",
           "slug": "mfos13-t15-laplace-baumdiagramm-1",
           "language": "de",
           "tier": "tier1_fast",
@@ -1461,7 +1461,7 @@
           "sample_solution": "Ohne Zurücklegen hat man nach der roten Kugel noch 9 Kugeln, davon 6 blaue. Entlang des Pfades multipliziert man (4/10)·(6/9) = 24/90 = 4/15."
         },
         {
-          "id": "01M9TX2R1DENNP0D1D4PJY7J2A",
+          "id": "01M9TZM42TS2N13D0DMYHQ2NFH",
           "slug": "mfos13-t15-laplace-baumdiagramm-2",
           "language": "de",
           "tier": "tier1_fast",
@@ -1489,10 +1489,10 @@
             ],
             "correct_index": 0
           },
-          "sample_solution": "Laplace-Wahrscheinlichkeit: P(A) = |A| geteilt durch |Ω|. wenn alle Ergebnisse gleich wahrscheinlich sind."
+          "sample_solution": "Die Formel „Laplace-Wahrscheinlichkeit“ lautet: P(A) = |A| geteilt durch |Ω|. Wenn alle Ergebnisse gleich wahrscheinlich sind."
         },
         {
-          "id": "01M9TX2R1DD9E4F8BDS7GHYAVM",
+          "id": "01M9TZM42TRDC8P0NZRDT52P0R",
           "slug": "mfos13-t15-laplace-baumdiagramm-3",
           "language": "de",
           "tier": "tier2_transfer",
@@ -1501,13 +1501,13 @@
           "question": "Welcher Merksatz und welches Vorgehen passen zu „Laplace-Experimente und Baumdiagramme“?",
           "concept": "Laplace: P(A) = Anzahl günstiger Ergebnisse geteilt durch Anzahl aller Ergebnisse. Im Baumdiagramm: entlang eines Pfades multiplizieren, über mehrere Pfade addieren, an jedem Knoten ergibt die Summe der Zweige 1.",
           "materiality": "material",
-          "sample_solution": "Laplace: P(A) = Anzahl günstiger Ergebnisse geteilt durch Anzahl aller Ergebnisse. Im Baumdiagramm: entlang eines Pfades multiplizieren, über mehrere Pfade addieren, an jedem Knoten ergibt die Summe der Zweige 1.\n\nBeispiel: Aus einer Urne mit 3 roten und 2 blauen Kugeln werden zwei Kugeln ohne Zurücklegen gezogen. Für „zuerst rot, dann blau“ gilt P(RB) = (3/5)·(2/4) = 6/20 = 3/10. Für „genau eine rote Kugel“ sind die Pfade RB und BR günstig: P = (3/5)·(2/4) + (2/5)·(3/4) = 6/20 + 6/20 = 12/20 = 0,6. Beim Ziehen mit Zurücklegen wäre P(RB) = (3/5)·(2/5) = 6/25 = 0,24, weil sich die Wahrscheinlichkeiten in der zweiten Stufe nicht ändern. Bei einem fairen Würfel ist P(gerade Zahl) = 3/6 = 0,5, denn drei der sechs gleich wahrscheinlichen Ergebnisse sind günstig."
+          "sample_solution": "Merksatz: Laplace: P(A) = Anzahl günstiger Ergebnisse geteilt durch Anzahl aller Ergebnisse. Im Baumdiagramm: entlang eines Pfades multiplizieren, über mehrere Pfade addieren, an jedem Knoten ergibt die Summe der Zweige 1.\n\nBeispiel: Aus einer Urne mit 3 roten und 2 blauen Kugeln werden zwei Kugeln ohne Zurücklegen gezogen. Für „zuerst rot, dann blau“ gilt P(RB) = (3/5)·(2/4) = 6/20 = 3/10. Für „genau eine rote Kugel“ sind die Pfade RB und BR günstig: P = (3/5)·(2/4) + (2/5)·(3/4) = 6/20 + 6/20 = 12/20 = 0,6. Beim Ziehen mit Zurücklegen wäre P(RB) = (3/5)·(2/5) = 6/25 = 0,24, weil sich die Wahrscheinlichkeiten in der zweiten Stufe nicht ändern. Bei einem fairen Würfel ist P(gerade Zahl) = 3/6 = 0,5, denn drei der sechs gleich wahrscheinlichen Ergebnisse sind günstig."
         }
       ]
     },
     {
-      "id": "01M9TX2R1DDXJJ0GY0K8W2ACAS",
-      "atom_uri": "urn:zam:atom:01M9TX2R1DDXJJ0GY0K8W2ACAS",
+      "id": "01M9TZM42TMPEPRX055Y711K6D",
+      "atom_uri": "urn:zam:atom:01M9TZM42TMPEPRX055Y711K6D",
       "namespace": "zam-academy-mathematik-fos-13",
       "slug": "mfos13-t16-vierfeldertafel",
       "title": "Vierfeldertafel",
@@ -1517,7 +1517,7 @@
       "source_link": "https://academy.zam-os.org/mathematik-fos-13/#lesson=t16-vierfeldertafel",
       "prerequisites": [
         {
-          "atom_id": "01M9TX2R1DV586FF2C4X96Y6VF"
+          "atom_id": "01M9TZM42TN2XKAY6ERNVTNSYW"
         }
       ],
       "curricula": [
@@ -1540,7 +1540,7 @@
       ],
       "practice_items": [
         {
-          "id": "01M9TX2R1DHFZ5K80N4BM7H5XZ",
+          "id": "01M9TZM42TWTDDP0TZDA2NHRSH",
           "slug": "mfos13-t16-vierfeldertafel-1",
           "language": "de",
           "tier": "tier1_fast",
@@ -1560,7 +1560,7 @@
           "sample_solution": "Die Formel P(A ∪ B) = P(A) + P(B) − P(A ∩ B) vermeidet die Doppelzählung des Schnitts: 0,6 + 0,5 − 0,3 = 0,8."
         },
         {
-          "id": "01M9TX2R1DGJ3409Q3PFYY75NX",
+          "id": "01M9TZM42T5HSGXXAMDAWYHTA9",
           "slug": "mfos13-t16-vierfeldertafel-2",
           "language": "de",
           "tier": "tier1_fast",
@@ -1575,23 +1575,23 @@
           "concept_segments": [
             {
               "type": "math",
-              "tex": "P(A\\cup B)=P(A)+P(B)-P(A\\cap B)",
-              "speech": "P(A ∪ B) = P(A) + P(B) − P(A ∩ B)"
+              "tex": "A\\cap B,\\ A\\cap\\bar B,\\ \\bar A\\cap B,\\ \\bar A\\cap\\bar B",
+              "speech": "A ∩ B, A ∩ B̄, Ā ∩ B, Ā ∩ B̄"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "P(A ∪ B) = P(A) + P(B) − P(A ∩ B)",
+              "A ∩ B, A ∩ B̄, Ā ∩ B, Ā ∩ B̄",
               "P(A ∪ B) = P(A) + P(B)"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Verteilung in der Tafel: P(A ∪ B) = P(A) + P(B) − P(A ∩ B). die vier inneren Felder."
+          "sample_solution": "Die Formel „Verteilung in der Tafel“ lautet: A ∩ B, A ∩ B̄, Ā ∩ B, Ā ∩ B̄. Die vier inneren Felder."
         },
         {
-          "id": "01M9TX2R1D13357S2FX1EXWP11",
+          "id": "01M9TZM42T8P0DKNF9T9HQXDZ1",
           "slug": "mfos13-t16-vierfeldertafel-3",
           "language": "de",
           "tier": "tier2_transfer",
@@ -1600,13 +1600,13 @@
           "question": "Welcher Merksatz und welches Vorgehen passen zu „Vierfeldertafel“?",
           "concept": "In der Vierfeldertafel stehen innen die Schnittmengen, am Rand die Summen. Aus ihnen liest du P(A), P(B), P(A ∩ B) und mit P(A ∪ B) = P(A) + P(B) − P(A ∩ B) alle Verknüpfungen ab.",
           "materiality": "material",
-          "sample_solution": "In der Vierfeldertafel stehen innen die Schnittmengen, am Rand die Summen. Aus ihnen liest du P(A), P(B), P(A ∩ B) und mit P(A ∪ B) = P(A) + P(B) − P(A ∩ B) alle Verknüpfungen ab.\n\nBeispiel: In einer Klasse mit 100 Schülerinnen und Schülern spielen 60 Fußball (A), 30 spielen Schach (B), und 15 machen beides. Dann ist H(A ∩ B) = 15, H(A ∩ B̄) = 60 − 15 = 45, H(Ā ∩ B) = 30 − 15 = 15 und H(Ā ∩ B̄) = 100 − 15 − 45 − 15 = 25. Die Wahrscheinlichkeit, dass eine zufällig gewählte Person Fußball oder Schach spielt, ist P(A ∪ B) = 60/100 + 30/100 − 15/100 = 75/100 = 0,75. Die bedingte Wahrscheinlichkeit P(B | A) = 15/60 = 0,25, also jeder vierte Fußballspieler spielt auch Schach. P(A | B) = 15/30 = 0,5."
+          "sample_solution": "Merksatz: In der Vierfeldertafel stehen innen die Schnittmengen, am Rand die Summen. Aus ihnen liest du P(A), P(B), P(A ∩ B) und mit P(A ∪ B) = P(A) + P(B) − P(A ∩ B) alle Verknüpfungen ab.\n\nBeispiel: In einer Klasse mit 100 Schülerinnen und Schülern spielen 60 Fußball (A), 30 spielen Schach (B), und 15 machen beides. Dann ist H(A ∩ B) = 15, H(A ∩ B̄) = 60 − 15 = 45, H(Ā ∩ B) = 30 − 15 = 15 und H(Ā ∩ B̄) = 100 − 15 − 45 − 15 = 25. Die Wahrscheinlichkeit, dass eine zufällig gewählte Person Fußball oder Schach spielt, ist P(A ∪ B) = 60/100 + 30/100 − 15/100 = 75/100 = 0,75. Die bedingte Wahrscheinlichkeit P(B | A) = 15/60 = 0,25, also jeder vierte Fußballspieler spielt auch Schach. P(A | B) = 15/30 = 0,5."
         }
       ]
     },
     {
-      "id": "01M9TX2R1DCE4GGQSW84GH2MAJ",
-      "atom_uri": "urn:zam:atom:01M9TX2R1DCE4GGQSW84GH2MAJ",
+      "id": "01M9TZM42T28SF4KY1J5FYQB5E",
+      "atom_uri": "urn:zam:atom:01M9TZM42T28SF4KY1J5FYQB5E",
       "namespace": "zam-academy-mathematik-fos-13",
       "slug": "mfos13-t17-bedingte-wahrscheinlichkeit",
       "title": "Bedingte Wahrscheinlichkeit",
@@ -1616,7 +1616,7 @@
       "source_link": "https://academy.zam-os.org/mathematik-fos-13/#lesson=t17-bedingte-wahrscheinlichkeit",
       "prerequisites": [
         {
-          "atom_id": "01M9TX2R1DDXJJ0GY0K8W2ACAS"
+          "atom_id": "01M9TZM42TMPEPRX055Y711K6D"
         }
       ],
       "curricula": [
@@ -1639,7 +1639,7 @@
       ],
       "practice_items": [
         {
-          "id": "01M9TX2R1DTQD2K930T370JA2P",
+          "id": "01M9TZM42TJZD7GY9H0V3R5QHE",
           "slug": "mfos13-t17-bedingte-wahrscheinlichkeit-1",
           "language": "de",
           "tier": "tier1_fast",
@@ -1659,7 +1659,7 @@
           "sample_solution": "Nach Definition ist P(A | B) = P(A ∩ B)/P(B) = 0,2/0,4 = 0,5. Der Schnitt 0,2 ist nicht die bedingte Wahrscheinlichkeit."
         },
         {
-          "id": "01M9TX2R1D77GCQEYDR9JMR0R7",
+          "id": "01M9TZM42T39KC5XF3CAHEBCHC",
           "slug": "mfos13-t17-bedingte-wahrscheinlichkeit-2",
           "language": "de",
           "tier": "tier1_fast",
@@ -1687,10 +1687,10 @@
             ],
             "correct_index": 0
           },
-          "sample_solution": "Bedingte Wahrscheinlichkeit: P(A | B) = P(A ∩ B)/P(B). P(B) > 0."
+          "sample_solution": "Die Formel „Bedingte Wahrscheinlichkeit“ lautet: P(A | B) = P(A ∩ B)/P(B). P(B) > 0."
         },
         {
-          "id": "01M9TX2R1DQ58EMWGHKAD5B0X0",
+          "id": "01M9TZM42TXRJ3X15ATV7K6V7T",
           "slug": "mfos13-t17-bedingte-wahrscheinlichkeit-3",
           "language": "de",
           "tier": "tier2_transfer",
@@ -1699,13 +1699,13 @@
           "question": "Welcher Merksatz und welches Vorgehen passen zu „Bedingte Wahrscheinlichkeit“?",
           "concept": "P(A | B) = P(A ∩ B)/P(B). Die Bedingung steht rechts vom Strich; P(A ∩ B), P(A | B) und P(B | A) beschreiben drei verschiedene Situationen.",
           "materiality": "material",
-          "sample_solution": "P(A | B) = P(A ∩ B)/P(B). Die Bedingung steht rechts vom Strich; P(A ∩ B), P(A | B) und P(B | A) beschreiben drei verschiedene Situationen.\n\nBeispiel: In einer Gruppe von 200 Personen haben 40 eine bestimmte Allergie A, 60 zeigen ein Symptom B, und 24 haben sowohl Allergie als auch Symptom. Dann ist P(A) = 40/200 = 0,2, P(B) = 60/200 = 0,3 und P(A ∩ B) = 24/200 = 0,12. Die bedingte Wahrscheinlichkeit P(A | B) = P(A ∩ B)/P(B) = 0,12/0,3 = 0,4, also 40 Prozent der Personen mit Symptom haben die Allergie. Umgekehrt ist P(B | A) = 0,12/0,2 = 0,6. Dass P(A | B) = 0,4 und P(B | A) = 0,6 verschieden sind, zeigt, warum man die Bedingung nicht vertauschen darf. Mit der Multiplikationsregel gilt passend P(A ∩ B) = P(A)·P(B | A) = 0,2·0,6 = 0,12."
+          "sample_solution": "Merksatz: P(A | B) = P(A ∩ B)/P(B). Die Bedingung steht rechts vom Strich; P(A ∩ B), P(A | B) und P(B | A) beschreiben drei verschiedene Situationen.\n\nBeispiel: In einer Gruppe von 200 Personen haben 40 eine bestimmte Allergie A, 60 zeigen ein Symptom B, und 24 haben sowohl Allergie als auch Symptom. Dann ist P(A) = 40/200 = 0,2, P(B) = 60/200 = 0,3 und P(A ∩ B) = 24/200 = 0,12. Die bedingte Wahrscheinlichkeit P(A | B) = P(A ∩ B)/P(B) = 0,12/0,3 = 0,4, also 40 Prozent der Personen mit Symptom haben die Allergie. Umgekehrt ist P(B | A) = 0,12/0,2 = 0,6. Dass P(A | B) = 0,4 und P(B | A) = 0,6 verschieden sind, zeigt, warum man die Bedingung nicht vertauschen darf. Mit der Multiplikationsregel gilt passend P(A ∩ B) = P(A)·P(B | A) = 0,2·0,6 = 0,12."
         }
       ]
     },
     {
-      "id": "01M9TX2R1DC9FZQEEW32XN1Q3Q",
-      "atom_uri": "urn:zam:atom:01M9TX2R1DC9FZQEEW32XN1Q3Q",
+      "id": "01M9TZM42TTYV34TAMRWHQCFFH",
+      "atom_uri": "urn:zam:atom:01M9TZM42TTYV34TAMRWHQCFFH",
       "namespace": "zam-academy-mathematik-fos-13",
       "slug": "mfos13-t18-unabhaengigkeit-fehlinterpretation",
       "title": "Stochastische Unabhängigkeit und Fehlinterpretationen",
@@ -1715,7 +1715,7 @@
       "source_link": "https://academy.zam-os.org/mathematik-fos-13/#lesson=t18-unabhaengigkeit-fehlinterpretation",
       "prerequisites": [
         {
-          "atom_id": "01M9TX2R1DCE4GGQSW84GH2MAJ"
+          "atom_id": "01M9TZM42T28SF4KY1J5FYQB5E"
         }
       ],
       "curricula": [
@@ -1738,7 +1738,7 @@
       ],
       "practice_items": [
         {
-          "id": "01M9TX2R1D4PESBTMBAMT0JYBW",
+          "id": "01M9TZM42T7FH19ABP8K62SW51",
           "slug": "mfos13-t18-unabhaengigkeit-fehlinterpretation-1",
           "language": "de",
           "tier": "tier1_fast",
@@ -1758,7 +1758,7 @@
           "sample_solution": "Unabhängigkeit bedeutet, dass das eine Ereignis die Wahrscheinlichkeit des anderen nicht beeinflusst. Das ist gleichbedeutend mit P(A ∩ B) = P(A)·P(B)."
         },
         {
-          "id": "01M9TX2R1DAFNPAGSFG5ND7WEG",
+          "id": "01M9TZM42T0TVP726HVTJM1HV9",
           "slug": "mfos13-t18-unabhaengigkeit-fehlinterpretation-2",
           "language": "de",
           "tier": "tier1_fast",
@@ -1786,10 +1786,10 @@
             ],
             "correct_index": 0
           },
-          "sample_solution": "Unabhängigkeit: P(A ∩ B) = P(A)·P(B). Multiplikationskriterium."
+          "sample_solution": "Die Formel „Unabhängigkeit“ lautet: P(A ∩ B) = P(A)·P(B). Multiplikationskriterium."
         },
         {
-          "id": "01M9TX2R1DMBFS74NFVW1M5MNV",
+          "id": "01M9TZM42TKA8PNQ5SD65HQPSW",
           "slug": "mfos13-t18-unabhaengigkeit-fehlinterpretation-3",
           "language": "de",
           "tier": "tier2_transfer",
@@ -1798,13 +1798,13 @@
           "question": "Welcher Merksatz und welches Vorgehen passen zu „Stochastische Unabhängigkeit und Fehlinterpretationen“?",
           "concept": "Unabhängig heißt P(A ∩ B) = P(A)·P(B), äquivalent P(A | B) = P(A) beziehungsweise P(B | A) = P(B). Prüfe bei Statistiken immer, welche Bedingung gemeint ist und auf welche Grundgesamtheit sich die Zahl bezieht.",
           "materiality": "material",
-          "sample_solution": "Unabhängig heißt P(A ∩ B) = P(A)·P(B), äquivalent P(A | B) = P(A) beziehungsweise P(B | A) = P(B). Prüfe bei Statistiken immer, welche Bedingung gemeint ist und auf welche Grundgesamtheit sich die Zahl bezieht.\n\nBeispiel: Bei 100 Personen gilt: 20 haben Merkmal A, 30 Merkmal B, 6 haben beide. Dann ist P(A) = 0,2, P(B) = 0,3 und P(A ∩ B) = 0,06. Wegen 0,2 · 0,3 = 0,06 ist P(A ∩ B) = P(A)·P(B), also sind A und B stochastisch unabhängig. Die Felder der Vierfeldertafel sind n₁₁ = 6, n₁₀ = 14, n₀₁ = 24 und n₀₀ = 56. Wegen 6·56 = 336 und 14·24 = 336 gilt auch das Diagonalenkriterium n₁₁·n₀₀ = n₁₀·n₀₁. Gäbe es dagegen 12 Personen mit beiden Merkmalen, wäre P(A ∩ B) = 0,12 ungleich 0,06, also läge Abhängigkeit vor. Ein Zeitungsartikel, der aus „80 Prozent der Befragten mit Symptom hatten Kontakt“ folgert, fast alle Kontaktpersonen würden krank, verwechselt P(Symptom | Kontakt) mit P(Kontakt | Symptom)."
+          "sample_solution": "Merksatz: Unabhängig heißt P(A ∩ B) = P(A)·P(B), äquivalent P(A | B) = P(A) beziehungsweise P(B | A) = P(B). Prüfe bei Statistiken immer, welche Bedingung gemeint ist und auf welche Grundgesamtheit sich die Zahl bezieht.\n\nBeispiel: Bei 100 Personen gilt: 20 haben Merkmal A, 30 Merkmal B, 6 haben beide. Dann ist P(A) = 0,2, P(B) = 0,3 und P(A ∩ B) = 0,06. Wegen 0,2 · 0,3 = 0,06 ist P(A ∩ B) = P(A)·P(B), also sind A und B stochastisch unabhängig. Die Felder der Vierfeldertafel sind n₁₁ = 6, n₁₀ = 14, n₀₁ = 24 und n₀₀ = 56. Wegen 6·56 = 336 und 14·24 = 336 gilt auch das Diagonalenkriterium n₁₁·n₀₀ = n₁₀·n₀₁. Gäbe es dagegen 12 Personen mit beiden Merkmalen, wäre P(A ∩ B) = 0,12 ungleich 0,06, also läge Abhängigkeit vor. Ein Zeitungsartikel, der aus „80 Prozent der Befragten mit Symptom hatten Kontakt“ folgert, fast alle Kontaktpersonen würden krank, verwechselt P(Symptom | Kontakt) mit P(Kontakt | Symptom)."
         }
       ]
     },
     {
-      "id": "01M9TX2R1D1FM08VQ72K2ZZGBF",
-      "atom_uri": "urn:zam:atom:01M9TX2R1D1FM08VQ72K2ZZGBF",
+      "id": "01M9TZM42TMCHFCFWT2H2JZ386",
+      "atom_uri": "urn:zam:atom:01M9TZM42TMCHFCFWT2H2JZ386",
       "namespace": "zam-academy-mathematik-fos-13",
       "slug": "mfos13-t19-kombinatorik",
       "title": "Kombinatorik",
@@ -1814,7 +1814,7 @@
       "source_link": "https://academy.zam-os.org/mathematik-fos-13/#lesson=t19-kombinatorik",
       "prerequisites": [
         {
-          "atom_id": "01M9TX2R1DC9FZQEEW32XN1Q3Q"
+          "atom_id": "01M9TZM42TTYV34TAMRWHQCFFH"
         }
       ],
       "curricula": [
@@ -1837,7 +1837,7 @@
       ],
       "practice_items": [
         {
-          "id": "01M9TX2R1DV7186RCHKWWVYYYP",
+          "id": "01M9TZM42TNFJZX1NE0EXB2AKK",
           "slug": "mfos13-t19-kombinatorik-1",
           "language": "de",
           "tier": "tier1_fast",
@@ -1857,7 +1857,7 @@
           "sample_solution": "Die Reihenfolge ist wichtig und alle 4 Personen werden verwendet: Es gibt 4! = 4·3·2·1 = 24 Permutationen."
         },
         {
-          "id": "01M9TX2R1D0D4P6FD1DPFXPVZG",
+          "id": "01M9TZM42T94XJN7BCJW5E27GF",
           "slug": "mfos13-t19-kombinatorik-2",
           "language": "de",
           "tier": "tier1_fast",
@@ -1873,22 +1873,22 @@
             {
               "type": "math",
               "tex": "\\text{Anzahl}=m_1\\cdot m_2\\cdot\\ldots\\cdot m_k",
-              "speech": "Anzahl = m₁·m₂·…·m_k"
+              "speech": "Anzahl = m₁·m₂·…·mₖ"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Anzahl = m₁·m₂·…·m_k",
-              "Anzahl = m₁ + m₂ + … + m_k"
+              "Anzahl = m₁·m₂·…·mₖ",
+              "Anzahl = m₁ + m₂ + … + mₖ"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Allgemeines Zählprinzip: Anzahl = m₁·m₂·…·m_k. Produkt der Möglichkeiten je Schritt."
+          "sample_solution": "Die Formel „Allgemeines Zählprinzip“ lautet: Anzahl = m₁·m₂·…·mₖ. Produkt der Möglichkeiten je Schritt."
         },
         {
-          "id": "01M9TX2R1D5Q58MQSE1403MP4G",
+          "id": "01M9TZM42TTFG9T523SC7H736V",
           "slug": "mfos13-t19-kombinatorik-3",
           "language": "de",
           "tier": "tier2_transfer",
@@ -1897,13 +1897,13 @@
           "question": "Welcher Merksatz und welches Vorgehen passen zu „Kombinatorik“?",
           "concept": "Zuerst prüfen: Reihenfolge wichtig? Wiederholung erlaubt? Alle Elemente? Dann Permutation n!, Variation ohne Wiederholung n!/(n − k)!, Variation mit Wiederholung n^k oder Kombination (n über k) wählen.",
           "materiality": "material",
-          "sample_solution": "Zuerst prüfen: Reihenfolge wichtig? Wiederholung erlaubt? Alle Elemente? Dann Permutation n!, Variation ohne Wiederholung n!/(n − k)!, Variation mit Wiederholung n^k oder Kombination (n über k) wählen.\n\nBeispiel: Aus 10 Personen sollen 3 für ein Team ausgewählt werden. Die Reihenfolge spielt keine Rolle, und jede Person wird höchstens einmal gewählt: Anzahl = (10 über 3) = 10!/(3!·7!) = 120. Würden die drei Personen dagegen die Plätze 1, 2 und 3 einer Warteliste besetzen, wäre die Reihenfolge wichtig: 10·9·8 = 720 = 10!/7!. Für einen vierstelligen Zahlencode mit Ziffern 0 bis 9 und Wiederholung gibt es 10⁴ = 10000 Codes; die Wahrscheinlichkeit, einen zufällig gewählten Code zu treffen, ist 1/10000. Soll ein Passwort aus 8 Zeichen mit 26 Kleinbuchstaben und 10 Ziffern bestehen und Wiederholung erlaubt sein, gibt es 36⁸ Möglichkeiten; ohne Wiederholung wären es 36·35·…·29 = 36!/28!."
+          "sample_solution": "Merksatz: Zuerst prüfen: Reihenfolge wichtig? Wiederholung erlaubt? Alle Elemente? Dann Permutation n!, Variation ohne Wiederholung n!/(n − k)!, Variation mit Wiederholung n^k oder Kombination (n über k) wählen.\n\nBeispiel: Aus 10 Personen sollen 3 für ein Team ausgewählt werden. Die Reihenfolge spielt keine Rolle, und jede Person wird höchstens einmal gewählt: Anzahl = (10 über 3) = 10!/(3!·7!) = 120. Würden die drei Personen dagegen die Plätze 1, 2 und 3 einer Warteliste besetzen, wäre die Reihenfolge wichtig: 10·9·8 = 720 = 10!/7!. Für einen vierstelligen Zahlencode mit Ziffern 0 bis 9 und Wiederholung gibt es 10⁴ = 10.000 Codes; die Wahrscheinlichkeit, einen zufällig gewählten Code zu treffen, ist 1/10.000. Soll ein Passwort aus 8 Zeichen mit 26 Kleinbuchstaben und 10 Ziffern bestehen und Wiederholung erlaubt sein, gibt es 36⁸ Möglichkeiten; ohne Wiederholung wären es 36·35·…·29 = 36!/28!."
         }
       ]
     },
     {
-      "id": "01M9TX2R1DDY807FY1GPWBSH90",
-      "atom_uri": "urn:zam:atom:01M9TX2R1DDY807FY1GPWBSH90",
+      "id": "01M9TZM42TBP7JCFDFKZDWV4JP",
+      "atom_uri": "urn:zam:atom:01M9TZM42TBP7JCFDFKZDWV4JP",
       "namespace": "zam-academy-mathematik-fos-13",
       "slug": "mfos13-t20-bernoulli-ketten",
       "title": "Bernoulli-Ketten",
@@ -1913,7 +1913,7 @@
       "source_link": "https://academy.zam-os.org/mathematik-fos-13/#lesson=t20-bernoulli-ketten",
       "prerequisites": [
         {
-          "atom_id": "01M9TX2R1D1FM08VQ72K2ZZGBF"
+          "atom_id": "01M9TZM42TMCHFCFWT2H2JZ386"
         }
       ],
       "curricula": [
@@ -1936,7 +1936,7 @@
       ],
       "practice_items": [
         {
-          "id": "01M9TX2R1D0A6T8RBHA0VCQMB9",
+          "id": "01M9TZM42TR1CGNQHDP4XJ5GC5",
           "slug": "mfos13-t20-bernoulli-ketten-1",
           "language": "de",
           "tier": "tier1_fast",
@@ -1956,7 +1956,7 @@
           "sample_solution": "Eine Bernoulli-Kette verlangt unabhängige Wiederholungen desselben Experiments mit konstantem p und genau zwei relevanten Ausgängen pro Stufe."
         },
         {
-          "id": "01M9TX2R1DY8SPEYPVHJ8JV3WF",
+          "id": "01M9TZM42TMRNXEHA2X9HSKH6G",
           "slug": "mfos13-t20-bernoulli-ketten-2",
           "language": "de",
           "tier": "tier1_fast",
@@ -1984,10 +1984,10 @@
             ],
             "correct_index": 0
           },
-          "sample_solution": "Bernoulli-Formel: P(X = k) = (n über k)·p^k·(1 − p)^(n − k). genau k Treffer in n unabhängigen Stufen."
+          "sample_solution": "Die Formel „Bernoulli-Formel“ lautet: P(X = k) = (n über k)·p^k·(1 − p)^(n − k). Genau k Treffer in n unabhängigen Stufen."
         },
         {
-          "id": "01M9TX2R1DV1YMR0VFBME2A52K",
+          "id": "01M9TZM42TRB7RFY7066J8NRAX",
           "slug": "mfos13-t20-bernoulli-ketten-3",
           "language": "de",
           "tier": "tier2_transfer",
@@ -1996,13 +1996,13 @@
           "question": "Welcher Merksatz und welches Vorgehen passen zu „Bernoulli-Ketten“?",
           "concept": "Bernoulli-Kette: n unabhängige Wiederholungen mit gleichem p. P(X = k) = (n über k)·p^k·(1 − p)^(n − k); bei eingeschränkter Anordnung zulässige Anordnungen zählen und mit der Einzelwahrscheinlichkeit multiplizieren.",
           "materiality": "material",
-          "sample_solution": "Bernoulli-Kette: n unabhängige Wiederholungen mit gleichem p. P(X = k) = (n über k)·p^k·(1 − p)^(n − k); bei eingeschränkter Anordnung zulässige Anordnungen zählen und mit der Einzelwahrscheinlichkeit multiplizieren.\n\nBeispiel: Ein fairer Würfel wird dreimal geworfen; „Sechs“ sei ein Treffer mit p = 1/6. Dann ist n = 3 und die Wahrscheinlichkeit für genau zwei Treffer P(X = 2) = (3 über 2)·(1/6)²·(5/6)¹ = 3·(1/36)·(5/6) = 15/216 = 5/72 ≈ 0,0694. Für genau einen Treffer gilt P(X = 1) = 3·(1/6)·(5/6)² = 75/216 = 25/72 ≈ 0,3472. Die Wahrscheinlichkeit für mindestens einen Treffer ist P(X ≥ 1) = 1 − P(X = 0) = 1 − (5/6)³ = 1 − 125/216 = 91/216 ≈ 0,4213. Bei fünf Würfen mit p = 1/2 sind die Anordnungen mit abwechselnd Treffer und Niete TNTNT und NTNTN; jede hat die Wahrscheinlichkeit (1/2)⁵ = 1/32, also ist P(abwechselnd) = 2/32 = 1/16 = 0,0625."
+          "sample_solution": "Merksatz: Bernoulli-Kette: n unabhängige Wiederholungen mit gleichem p. P(X = k) = (n über k)·p^k·(1 − p)^(n − k); bei eingeschränkter Anordnung zulässige Anordnungen zählen und mit der Einzelwahrscheinlichkeit multiplizieren.\n\nBeispiel: Ein fairer Würfel wird dreimal geworfen; „Sechs“ sei ein Treffer mit p = 1/6. Dann ist n = 3 und die Wahrscheinlichkeit für genau zwei Treffer P(X = 2) = (3 über 2)·(1/6)²·(5/6)¹ = 3·(1/36)·(5/6) = 15/216 = 5/72 ≈ 0,0694. Für genau einen Treffer gilt P(X = 1) = 3·(1/6)·(5/6)² = 75/216 = 25/72 ≈ 0,3472. Die Wahrscheinlichkeit für mindestens einen Treffer ist P(X ≥ 1) = 1 − P(X = 0) = 1 − (5/6)³ = 1 − 125/216 = 91/216 ≈ 0,4213. Bei fünf Würfen mit p = 1/2 sind die Anordnungen mit abwechselnd Treffer und Niete TNTNT und NTNTN; jede hat die Wahrscheinlichkeit (1/2)⁵ = 1/32, also ist P(abwechselnd) = 2/32 = 1/16 = 0,0625."
         }
       ]
     },
     {
-      "id": "01M9TX2R1D5527PVCMKZRARA57",
-      "atom_uri": "urn:zam:atom:01M9TX2R1D5527PVCMKZRARA57",
+      "id": "01M9TZM42T5T10C2GBSP0SSY2Z",
+      "atom_uri": "urn:zam:atom:01M9TZM42T5T10C2GBSP0SSY2Z",
       "namespace": "zam-academy-mathematik-fos-13",
       "slug": "mfos13-t21-zufallsgroesse-masszahlen",
       "title": "Zufallsgröße, Verteilung und Maßzahlen",
@@ -2012,7 +2012,7 @@
       "source_link": "https://academy.zam-os.org/mathematik-fos-13/#lesson=t21-zufallsgroesse-masszahlen",
       "prerequisites": [
         {
-          "atom_id": "01M9TX2R1DDY807FY1GPWBSH90"
+          "atom_id": "01M9TZM42TBP7JCFDFKZDWV4JP"
         }
       ],
       "curricula": [
@@ -2035,7 +2035,7 @@
       ],
       "practice_items": [
         {
-          "id": "01M9TX2R1DEM5Z6T39JC91GPGJ",
+          "id": "01M9TZM42VMK6MBSNCBF1F13Z5",
           "slug": "mfos13-t21-zufallsgroesse-masszahlen-1",
           "language": "de",
           "tier": "tier1_fast",
@@ -2055,7 +2055,7 @@
           "sample_solution": "Der Gewinn ist G = X − 2 mit E(G) = E(X) − 2 = 1,6 − 2 = −0,4 Euro. Ein negativer erwarteter Gewinn bedeutet einen Nachteil für den Spieler."
         },
         {
-          "id": "01M9TX2R1D2HRB2PGD28NQ9V5C",
+          "id": "01M9TZM42V882M05SNSZYRHZ11",
           "slug": "mfos13-t21-zufallsgroesse-masszahlen-2",
           "language": "de",
           "tier": "tier1_fast",
@@ -2083,10 +2083,10 @@
             ],
             "correct_index": 0
           },
-          "sample_solution": "Erwartungswert: μ = E(X) = Summe über xᵢ·P(X = xᵢ). gewichteter Mittelwert der Zufallswerte."
+          "sample_solution": "Die Formel „Erwartungswert“ lautet: μ = E(X) = Summe über xᵢ·P(X = xᵢ). Gewichteter Mittelwert der Zufallswerte."
         },
         {
-          "id": "01M9TX2R1D4EN32WHRX3AQD0Y2",
+          "id": "01M9TZM42VCADWMCYFDTPHARCD",
           "slug": "mfos13-t21-zufallsgroesse-masszahlen-3",
           "language": "de",
           "tier": "tier2_transfer",
@@ -2095,13 +2095,13 @@
           "question": "Welcher Merksatz und welches Vorgehen passen zu „Zufallsgröße, Verteilung und Maßzahlen“?",
           "concept": "Erwartungswert μ = Σ xᵢ·P(X = xᵢ), Varianz Var(X) = E(X²) − μ², Standardabweichung σ = √Var(X). Fair heißt E(Gewinn) = 0.",
           "materiality": "material",
-          "sample_solution": "Erwartungswert μ = Σ xᵢ·P(X = xᵢ), Varianz Var(X) = E(X²) − μ², Standardabweichung σ = √Var(X). Fair heißt E(Gewinn) = 0.\n\nBeispiel: Ein Glücksrad zeigt mit Wahrscheinlichkeit 0,5 den Wert 0, mit 0,3 den Wert 2 und mit 0,2 den Wert 5. Dann ist E(X) = 0·0,5 + 2·0,3 + 5·0,2 = 0 + 0,6 + 1 = 1,6. Weiter ist E(X²) = 0²·0,5 + 2²·0,3 + 5²·0,2 = 1,2 + 5 = 6,2. Mit der Verschiebungsformel folgt Var(X) = 6,2 − 1,6² = 6,2 − 2,56 = 3,64 und σ = √3,64 ≈ 1,91. Kostet ein Spiel 2 Euro Einsatz und zahlt X Euro aus, so ist der erwartete Gewinn E(X − 2) = 1,6 − 2 = −0,4 Euro; das Spiel ist für den Spieler ungünstig."
+          "sample_solution": "Merksatz: Erwartungswert μ = Σ xᵢ·P(X = xᵢ), Varianz Var(X) = E(X²) − μ², Standardabweichung σ = √Var(X). Fair heißt E(Gewinn) = 0.\n\nBeispiel: Ein Glücksrad zeigt mit Wahrscheinlichkeit 0,5 den Wert 0, mit 0,3 den Wert 2 und mit 0,2 den Wert 5. Dann ist E(X) = 0·0,5 + 2·0,3 + 5·0,2 = 0 + 0,6 + 1 = 1,6. Weiter ist E(X²) = 0²·0,5 + 2²·0,3 + 5²·0,2 = 1,2 + 5 = 6,2. Mit der Verschiebungsformel folgt Var(X) = 6,2 − 1,6² = 6,2 − 2,56 = 3,64 und σ = √3,64 ≈ 1,91. Kostet ein Spiel 2 Euro Einsatz und zahlt X Euro aus, so ist der erwartete Gewinn E(X − 2) = 1,6 − 2 = −0,4 Euro; das Spiel ist für den Spieler ungünstig."
         }
       ]
     },
     {
-      "id": "01M9TX2R1DM4BSRFXBNY7JW6ST",
-      "atom_uri": "urn:zam:atom:01M9TX2R1DM4BSRFXBNY7JW6ST",
+      "id": "01M9TZM42VHBR80NRR97BGHE22",
+      "atom_uri": "urn:zam:atom:01M9TZM42VHBR80NRR97BGHE22",
       "namespace": "zam-academy-mathematik-fos-13",
       "slug": "mfos13-t22-binomial-kumuliert",
       "title": "Binomialverteilung und kumulierte Wahrscheinlichkeiten",
@@ -2111,7 +2111,7 @@
       "source_link": "https://academy.zam-os.org/mathematik-fos-13/#lesson=t22-binomial-kumuliert",
       "prerequisites": [
         {
-          "atom_id": "01M9TX2R1D5527PVCMKZRARA57"
+          "atom_id": "01M9TZM42T5T10C2GBSP0SSY2Z"
         }
       ],
       "curricula": [
@@ -2134,7 +2134,7 @@
       ],
       "practice_items": [
         {
-          "id": "01M9TX2R1D8VP14D6ZPCES85PT",
+          "id": "01M9TZM42VWKGWYEQDGPXE8NEJ",
           "slug": "mfos13-t22-binomial-kumuliert-1",
           "language": "de",
           "tier": "tier1_fast",
@@ -2154,7 +2154,7 @@
           "sample_solution": "Das Gegenereignis zu „mindestens 4 Treffer“ ist „höchstens 3 Treffer“. Daher gilt P(X ≥ 4) = 1 − P(X ≤ 3) = 1 − F(3)."
         },
         {
-          "id": "01M9TX2R1DKPGP8Q377NQTE24V",
+          "id": "01M9TZM42V5CWMSP2JB94RMJF7",
           "slug": "mfos13-t22-binomial-kumuliert-2",
           "language": "de",
           "tier": "tier1_fast",
@@ -2182,10 +2182,10 @@
             ],
             "correct_index": 0
           },
-          "sample_solution": "Binomialverteilung: P(X = k) = (n über k)·p^k·(1 − p)^(n − k). Anzahl der Treffer in einer Bernoulli-Kette."
+          "sample_solution": "Die Formel „Binomialverteilung“ lautet: P(X = k) = (n über k)·p^k·(1 − p)^(n − k). Anzahl der Treffer in einer Bernoulli-Kette."
         },
         {
-          "id": "01M9TX2R1DQKCT6W76RVFZW9M0",
+          "id": "01M9TZM42VSWPGG1FNFEP47YPX",
           "slug": "mfos13-t22-binomial-kumuliert-3",
           "language": "de",
           "tier": "tier2_transfer",
@@ -2194,13 +2194,13 @@
           "question": "Welcher Merksatz und welches Vorgehen passen zu „Binomialverteilung und kumulierte Wahrscheinlichkeiten“?",
           "concept": "Binomialverteilung nur bei Bernoulli-Kette mit konstantem p. Bereiche über die kumulierte Verteilung F(k) = P(X ≤ k) berechnen und die Gegenereignisregel passend einsetzen.",
           "materiality": "material",
-          "sample_solution": "Binomialverteilung nur bei Bernoulli-Kette mit konstantem p. Bereiche über die kumulierte Verteilung F(k) = P(X ≤ k) berechnen und die Gegenereignisregel passend einsetzen.\n\nBeispiel: Ein Multiple-Choice-Test hat 10 Fragen mit je 5 Antworten; geraten werden Treffer mit p = 0,2. Dann ist μ = 10·0,2 = 2 und σ = √(10·0,2·0,8) = √1,6 ≈ 1,26. Die Wahrscheinlichkeit für genau 3 Treffer ist P(X = 3) = (10 über 3)·0,2³·0,8⁷ = 120·0,008·0,2097152 ≈ 0,2013. Weniger als 3 Treffer bedeutet X ≤ 2: P(X ≤ 2) = P(X = 0) + P(X = 1) + P(X = 2) ≈ 0,1074 + 0,2684 + 0,3020 = 0,6778. Mindestens 3 Treffer ist das Gegenereignis: P(X ≥ 3) = 1 − P(X ≤ 2) ≈ 1 − 0,6778 = 0,3222. Höchstens 5 Treffer entspricht P(X ≤ 5) und wird direkt kumuliert aus der Tabelle abgelesen."
+          "sample_solution": "Merksatz: Binomialverteilung nur bei Bernoulli-Kette mit konstantem p. Bereiche über die kumulierte Verteilung F(k) = P(X ≤ k) berechnen und die Gegenereignisregel passend einsetzen.\n\nBeispiel: Ein Multiple-Choice-Test hat 10 Fragen mit je 5 Antworten; geraten werden Treffer mit p = 0,2. Dann ist μ = 10·0,2 = 2 und σ = √(10·0,2·0,8) = √1,6 ≈ 1,26. Die Wahrscheinlichkeit für genau 3 Treffer ist P(X = 3) = (10 über 3)·0,2³·0,8⁷ = 120·0,008·0,2097152 ≈ 0,2013. Weniger als 3 Treffer bedeutet X ≤ 2: P(X ≤ 2) = P(X = 0) + P(X = 1) + P(X = 2) ≈ 0,1074 + 0,2684 + 0,3020 = 0,6778. Mindestens 3 Treffer ist das Gegenereignis: P(X ≥ 3) = 1 − P(X ≤ 2) ≈ 1 − 0,6778 = 0,3222. Höchstens 5 Treffer entspricht P(X ≤ 5) und wird direkt kumuliert aus der Tabelle abgelesen."
         }
       ]
     },
     {
-      "id": "01M9TX2R1DJTFRQAA16PXR1EY6",
-      "atom_uri": "urn:zam:atom:01M9TX2R1DJTFRQAA16PXR1EY6",
+      "id": "01M9TZM42V5MM8T2DABZYCH4XK",
+      "atom_uri": "urn:zam:atom:01M9TZM42V5MM8T2DABZYCH4XK",
       "namespace": "zam-academy-mathematik-fos-13",
       "slug": "mfos13-t23-hypothesentest-fehler",
       "title": "Hypothesentest und Fehlerarten",
@@ -2210,7 +2210,7 @@
       "source_link": "https://academy.zam-os.org/mathematik-fos-13/#lesson=t23-hypothesentest-fehler",
       "prerequisites": [
         {
-          "atom_id": "01M9TX2R1DM4BSRFXBNY7JW6ST"
+          "atom_id": "01M9TZM42VHBR80NRR97BGHE22"
         }
       ],
       "curricula": [
@@ -2233,7 +2233,7 @@
       ],
       "practice_items": [
         {
-          "id": "01M9TX2R1D11318K095Z188MS6",
+          "id": "01M9TZM42VPXR72MDDBVCGRNBS",
           "slug": "mfos13-t23-hypothesentest-fehler-1",
           "language": "de",
           "tier": "tier1_fast",
@@ -2253,7 +2253,7 @@
           "sample_solution": "Ein Fehler erster Art tritt auf, wenn die Nullhypothese fälschlich abgelehnt wird, obwohl sie wahr ist. Seine Wahrscheinlichkeit wird mit α bezeichnet."
         },
         {
-          "id": "01M9TX2R1DG0VQY9M54B4YRTMT",
+          "id": "01M9TZM42VZPPPV5Q3YZRJ2PSR",
           "slug": "mfos13-t23-hypothesentest-fehler-2",
           "language": "de",
           "tier": "tier1_fast",
@@ -2268,38 +2268,38 @@
           "concept_segments": [
             {
               "type": "math",
-              "tex": "\\alpha=P_{p_0}(X\\in\\text{Ablehnungsbereich})",
-              "speech": "α = P unter p₀ von X im Ablehnungsbereich"
+              "tex": "X\\sim B(n;p_0)",
+              "speech": "X ~ B(n; p₀)"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "α = P unter p₀ von X im Ablehnungsbereich",
-              "α = P unter p₁ von X im Annahmebereich"
+              "X ~ B(n; p₀)",
+              "X ~ B(n; p₁)"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Testgröße: α = P unter p₀ von X im Ablehnungsbereich. Anzahl der Treffer in der Stichprobe unter H₀."
+          "sample_solution": "Die Formel „Testgröße“ lautet: X ~ B(n; p₀). Anzahl der Treffer in der Stichprobe unter H₀."
         },
         {
-          "id": "01M9TX2R1D6XS679QCHDFZSJSG",
+          "id": "01M9TZM42VWAG016M1GHEG4ENJ",
           "slug": "mfos13-t23-hypothesentest-fehler-3",
           "language": "de",
           "tier": "tier2_transfer",
           "bloom_level": 3,
           "source_link": "https://academy.zam-os.org/mathematik-fos-13/#lesson=t23-hypothesentest-fehler",
           "question": "Welcher Merksatz und welches Vorgehen passen zu „Hypothesentest und Fehlerarten“?",
-          "concept": "Testgröße X ist binomialverteilt unter p₀. Fehler erster Art: H₀ verworfen, obwohl wahr, Risiko α = P_(p₀)(Ablehnungsbereich). Fehler zweiter Art: H₀ beibehalten, obwohl p₁ gilt, Risiko β = P_(p₁)(Annahmebereich).",
+          "concept": "Testgröße X ist binomialverteilt unter p₀. Fehler erster Art: H₀ verworfen, obwohl wahr, Risiko α = P_p₀(Ablehnungsbereich). Fehler zweiter Art: H₀ beibehalten, obwohl p₁ gilt, Risiko β = P_p₁(Annahmebereich).",
           "materiality": "material",
-          "sample_solution": "Testgröße X ist binomialverteilt unter p₀. Fehler erster Art: H₀ verworfen, obwohl wahr, Risiko α = P_(p₀)(Ablehnungsbereich). Fehler zweiter Art: H₀ beibehalten, obwohl p₁ gilt, Risiko β = P_(p₁)(Annahmebereich).\n\nBeispiel: Bei einer Stichprobe mit n = 20 und p₀ = 0,5 soll ein rechtsseitiger Test H₀: p ≤ 0,5 gegen H₁: p > 0,5 durchgeführt werden. Man verwirft H₀, wenn X ≥ 14 ist. Dann ist das Risiko erster Art α = P(X ≥ 14) = 1 − P(X ≤ 13) ≈ 0,0577. Wird H₀ tatsächlich beibehalten, obwohl in Wahrheit p₁ = 0,7 gilt, so ist das Risiko zweiter Art β = P(X ≤ 13 | p₁ = 0,7) ≈ 0,3920, die Trennschärfe also etwa 0,608. Verschiebt man die Entscheidungsgrenze auf X ≥ 13, so steigt α auf P(X ≥ 13) ≈ 0,1316, während β auf P(X ≤ 12 | p₁ = 0,7) ≈ 0,2277 sinkt. Die Grenze verändert also beide Fehlerwahrscheinlichkeiten gegenläufig."
+          "sample_solution": "Merksatz: Testgröße X ist binomialverteilt unter p₀. Fehler erster Art: H₀ verworfen, obwohl wahr, Risiko α = P_p₀(Ablehnungsbereich). Fehler zweiter Art: H₀ beibehalten, obwohl p₁ gilt, Risiko β = P_p₁(Annahmebereich).\n\nBeispiel: Bei einer Stichprobe mit n = 20 und p₀ = 0,5 soll ein rechtsseitiger Test H₀: p ≤ 0,5 gegen H₁: p > 0,5 durchgeführt werden. Man verwirft H₀, wenn X ≥ 14 ist. Dann ist das Risiko erster Art α = P(X ≥ 14) = 1 − P(X ≤ 13) ≈ 0,0577. Wird H₀ tatsächlich beibehalten, obwohl in Wahrheit p₁ = 0,7 gilt, so ist das Risiko zweiter Art β = P(X ≤ 13 | p₁ = 0,7) ≈ 0,3920, die Trennschärfe also etwa 0,608. Verschiebt man die Entscheidungsgrenze auf X ≥ 13, so steigt α auf P(X ≥ 13) ≈ 0,1316, während β auf P(X ≤ 12 | p₁ = 0,7) ≈ 0,2277 sinkt. Die Grenze verändert also beide Fehlerwahrscheinlichkeiten gegenläufig."
         }
       ]
     },
     {
-      "id": "01M9TX2R1DCZHYC14JBAMDXYCH",
-      "atom_uri": "urn:zam:atom:01M9TX2R1DCZHYC14JBAMDXYCH",
+      "id": "01M9TZM42VBT5A64E2HXCX0R9Y",
+      "atom_uri": "urn:zam:atom:01M9TZM42VBT5A64E2HXCX0R9Y",
       "namespace": "zam-academy-mathematik-fos-13",
       "slug": "mfos13-t24-signifikanzniveau-interpretation",
       "title": "Signifikanzniveau, Ablehnungsbereich und Interpretation",
@@ -2309,7 +2309,7 @@
       "source_link": "https://academy.zam-os.org/mathematik-fos-13/#lesson=t24-signifikanzniveau-interpretation",
       "prerequisites": [
         {
-          "atom_id": "01M9TX2R1DJTFRQAA16PXR1EY6"
+          "atom_id": "01M9TZM42V5MM8T2DABZYCH4XK"
         }
       ],
       "curricula": [
@@ -2332,7 +2332,7 @@
       ],
       "practice_items": [
         {
-          "id": "01M9TX2R1DHA7SZDF2TSYJD86H",
+          "id": "01M9TZM42VDK3DVT9QSW25NE07",
           "slug": "mfos13-t24-signifikanzniveau-interpretation-1",
           "language": "de",
           "tier": "tier1_fast",
@@ -2352,7 +2352,7 @@
           "sample_solution": "Nicht abzulehnen bedeutet nur, dass das beobachtete Ergebnis unter H₀ nicht unwahrscheinlich genug war. Es beweist weder H₀ noch macht es H₀ wahrscheinlich."
         },
         {
-          "id": "01M9TX2R1DCRSWZDNMJ1226J52",
+          "id": "01M9TZM42V2JTG0PQVRWG33W50",
           "slug": "mfos13-t24-signifikanzniveau-interpretation-2",
           "language": "de",
           "tier": "tier1_fast",
@@ -2367,23 +2367,23 @@
           "concept_segments": [
             {
               "type": "math",
-              "tex": "\\alpha=P_{p_0}(X\\ge k)\\le \\alpha_{\\text{vorgegeben}}",
-              "speech": "α = P unter p₀ von X ≥ k höchstens α vorgegeben"
+              "tex": "H_0:p\\le p_0\\text{ gegen }H_1:p>p_0",
+              "speech": "H₀: p ≤ p₀ gegen H₁: p > p₀"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "α = P unter p₀ von X ≥ k höchstens α vorgegeben",
-              "α = P unter p₁ von X ≥ k"
+              "H₀: p ≤ p₀ gegen H₁: p > p₀",
+              "H₀: p = p₀ gegen H₁: p ≠ p₀"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Rechtsseitiger Test: α = P unter p₀ von X ≥ k höchstens α vorgegeben. Ablehnungsbereich X ≥ k mit P unter p₀ von X ≥ k höchstens α."
+          "sample_solution": "Die Formel „Rechtsseitiger Test“ lautet: H₀: p ≤ p₀ gegen H₁: p > p₀. Ablehnungsbereich X ≥ k mit P unter p₀ von X ≥ k höchstens α."
         },
         {
-          "id": "01M9TX2R1DND94E7R2JDD71VXV",
+          "id": "01M9TZM42V475PWC2518QF0QXJ",
           "slug": "mfos13-t24-signifikanzniveau-interpretation-3",
           "language": "de",
           "tier": "tier2_transfer",
@@ -2392,13 +2392,13 @@
           "question": "Welcher Merksatz und welches Vorgehen passen zu „Signifikanzniveau, Ablehnungsbereich und Interpretation“?",
           "concept": "Maximaler Ablehnungsbereich: größte Grenze, deren Wahrscheinlichkeit unter p₀ noch höchstens α ist. Signifikant heißt: unwahrscheinlich unter H₀, nicht: H₁ ist bewiesen. Nicht abgelehnt heißt nicht: H₀ ist wahr.",
           "materiality": "material",
-          "sample_solution": "Maximaler Ablehnungsbereich: größte Grenze, deren Wahrscheinlichkeit unter p₀ noch höchstens α ist. Signifikant heißt: unwahrscheinlich unter H₀, nicht: H₁ ist bewiesen. Nicht abgelehnt heißt nicht: H₀ ist wahr.\n\nBeispiel: Eine Partei behauptet, mindestens 30 Prozent der Wählerinnen und Wähler zu erreichen. Man testet H₀: p ≥ 0,3 gegen H₁: p 0,05, ist der maximale Ablehnungsbereich {0; 1; …; 22}; der Annahmebereich ist {23; …; 100}. Werden in der Stichprobe höchstens 22 Treffer beobachtet, wird H₀ auf dem 5-Prozent-Niveau abgelehnt. Bei 22 Treffern lautet die vorsichtige Deutung: Das Ergebnis spricht gegen die Behauptung; es beweist aber nicht, dass der wahre Anteil unter 30 Prozent liegt."
+          "sample_solution": "Merksatz: Maximaler Ablehnungsbereich: größte Grenze, deren Wahrscheinlichkeit unter p₀ noch höchstens α ist. Signifikant heißt: unwahrscheinlich unter H₀, nicht: H₁ ist bewiesen. Nicht abgelehnt heißt nicht: H₀ ist wahr.\n\nBeispiel: Eine Partei behauptet, mindestens 30 Prozent der Wählerinnen und Wähler zu erreichen. Man testet H₀: p ≥ 0,3 gegen H₁: p < 0,3 linksseitig mit n = 100 und α = 0,05. Gesucht ist der größte Wert k mit P_0,3(X ≤ k) ≤ 0,05. Aus der Binomialverteilung erhält man P(X ≤ 19) ≈ 0,0089, P(X ≤ 20) ≈ 0,0165, P(X ≤ 21) ≈ 0,0288, P(X ≤ 22) ≈ 0,0479 und P(X ≤ 23) ≈ 0,0755. Da P(X ≤ 22) ≤ 0,05, aber P(X ≤ 23) > 0,05, ist der maximale Ablehnungsbereich {0; 1; …; 22}; der Annahmebereich ist {23; …; 100}. Werden in der Stichprobe höchstens 22 Treffer beobachtet, wird H₀ auf dem 5-Prozent-Niveau abgelehnt. Bei 22 Treffern lautet die vorsichtige Deutung: Das Ergebnis spricht gegen die Behauptung; es beweist aber nicht, dass der wahre Anteil unter 30 Prozent liegt."
         }
       ]
     },
     {
-      "id": "01M9TX2R1DNBGCRTDXCRZ8DCXX",
-      "atom_uri": "urn:zam:atom:01M9TX2R1DNBGCRTDXCRZ8DCXX",
+      "id": "01M9TZM42VD9JPK2ZYS6R8XZ5R",
+      "atom_uri": "urn:zam:atom:01M9TZM42VD9JPK2ZYS6R8XZ5R",
       "namespace": "zam-academy-mathematik-fos-13",
       "slug": "mfos13-n1-gebrochenrational-grundlagen",
       "title": "Gebrochenrationale Funktionen",
@@ -2427,7 +2427,7 @@
       ],
       "practice_items": [
         {
-          "id": "01M9TX2R1DSG5GPF72FKPSGWEP",
+          "id": "01M9TZM42VJ5BZ0D8KPXK4CDAD",
           "slug": "mfos13-n1-gebrochenrational-grundlagen-1",
           "language": "de",
           "tier": "tier1_fast",
@@ -2447,7 +2447,7 @@
           "sample_solution": "Der Nenner x² − 4 = (x − 2)(x + 2) wird bei x = 2 und x = −2 null. An diesen Stellen ist die Funktion nicht definiert; der Zähler ist dort nicht null, also gibt es keine hebbare Lücke."
         },
         {
-          "id": "01M9TX2R1DMT22RCPXMANX4NRW",
+          "id": "01M9TZM42VSKK4Q1KHECPM941C",
           "slug": "mfos13-n1-gebrochenrational-grundlagen-2",
           "language": "de",
           "tier": "tier1_fast",
@@ -2475,10 +2475,10 @@
             ],
             "correct_index": 0
           },
-          "sample_solution": "Gebrochenrationale Funktion: f(x) = z(x)/n(x). z und n sind ganzrationale Terme, n nicht das Nullpolynom."
+          "sample_solution": "Die Formel „Gebrochenrationale Funktion“ lautet: f(x) = z(x)/n(x). Z und n sind ganzrationale Terme, n nicht das Nullpolynom."
         },
         {
-          "id": "01M9TX2R1DP5VXSFK1WTKZJ752",
+          "id": "01M9TZM42VHCG2Y6M42BTNY0N8",
           "slug": "mfos13-n1-gebrochenrational-grundlagen-3",
           "language": "de",
           "tier": "tier2_transfer",
@@ -2487,13 +2487,13 @@
           "question": "Welcher Merksatz und welches Vorgehen passen zu „Gebrochenrationale Funktionen“?",
           "concept": "Gebrochenrational: f(x) = z(x)/n(x). 𝔻 = ℝ ohne die Nullstellen des Nenners. Kürzen deckt behebbare Lücken auf; Polynomdivision liefert die gemischte Form und zeigt das Verhalten für große x.",
           "materiality": "material",
-          "sample_solution": "Gebrochenrational: f(x) = z(x)/n(x). 𝔻 = ℝ ohne die Nullstellen des Nenners. Kürzen deckt behebbare Lücken auf; Polynomdivision liefert die gemischte Form und zeigt das Verhalten für große x.\n\nBeispiel: Für f(x) = (x² − 1)/(x − 2) ist der Nenner bei x = 2 null, also 𝔻 = ℝ \\ {2}. Da der Zählergrad 2 gleich dem Nennergrad 1? Nein, 2 ist größer als 1, also liegt eine unecht gebrochenrationale Funktion vor. Polynomdivision liefert (x² − 1) : (x − 2) = x + 2 + 3/(x − 2), denn (x + 2)(x − 2) + 3 = x² − 4 + 3 = x² − 1. Die gemischte Form zeigt den ganzrationalen Anteil x + 2 und den echt gebrochenrationalen Rest 3/(x − 2). Nullstellen: x² − 1 = 0 mit x = ±1, also N₁(−1 | 0) und N₂(1 | 0), beide sind von der Definitionslücke 2 verschieden. Schnitt mit der y-Achse: f(0) = (−1)/(−2) = 0,5."
+          "sample_solution": "Merksatz: Gebrochenrational: f(x) = z(x)/n(x). 𝔻 = ℝ ohne die Nullstellen des Nenners. Kürzen deckt behebbare Lücken auf; Polynomdivision liefert die gemischte Form und zeigt das Verhalten für große x.\n\nBeispiel: Für f(x) = (x² − 1)/(x − 2) ist der Nenner bei x = 2 null, also 𝔻 = ℝ \\ {2}. Da der Zählergrad 2 gleich dem Nennergrad 1? Nein, 2 ist größer als 1, also liegt eine unecht gebrochenrationale Funktion vor. Polynomdivision liefert (x² − 1) : (x − 2) = x + 2 + 3/(x − 2), denn (x + 2)(x − 2) + 3 = x² − 4 + 3 = x² − 1. Die gemischte Form zeigt den ganzrationalen Anteil x + 2 und den echt gebrochenrationalen Rest 3/(x − 2). Nullstellen: x² − 1 = 0 mit x = ±1, also N₁(−1 | 0) und N₂(1 | 0), beide sind von der Definitionslücke 2 verschieden. Schnitt mit der y-Achse: f(0) = (−1)/(−2) = 0,5."
         }
       ]
     },
     {
-      "id": "01M9TX2R1DMQ2E5DDFSKK1RV55",
-      "atom_uri": "urn:zam:atom:01M9TX2R1DMQ2E5DDFSKK1RV55",
+      "id": "01M9TZM42VQEAZ5910W5S6WGGM",
+      "atom_uri": "urn:zam:atom:01M9TZM42VQEAZ5910W5S6WGGM",
       "namespace": "zam-academy-mathematik-fos-13",
       "slug": "mfos13-n2-definitionsluecken-asymptoten",
       "title": "Definitionslücken, Grenzwerte und Asymptoten",
@@ -2503,7 +2503,7 @@
       "source_link": "https://academy.zam-os.org/mathematik-fos-13/#lesson=n2-definitionsluecken-asymptoten",
       "prerequisites": [
         {
-          "atom_id": "01M9TX2R1DNBGCRTDXCRZ8DCXX"
+          "atom_id": "01M9TZM42VD9JPK2ZYS6R8XZ5R"
         }
       ],
       "curricula": [
@@ -2526,7 +2526,7 @@
       ],
       "practice_items": [
         {
-          "id": "01M9TX2R1DZCDJTQFJZ0ZN0NJ5",
+          "id": "01M9TZM42VXKDK256HEF0PX71Y",
           "slug": "mfos13-n2-definitionsluecken-asymptoten-1",
           "language": "de",
           "tier": "tier1_fast",
@@ -2546,7 +2546,7 @@
           "sample_solution": "Der Zähler x² − 4 = (x − 2)(x + 2) enthält denselben Faktor wie der Nenner. Nach dem Kürzen bleibt für x ≠ 2 der Term x + 2; der Grenzwert bei x = 2 ist 4, also ist die Lücke stetig behebbar."
         },
         {
-          "id": "01M9TX2R1DC0JS5YHPDDYKXP6J",
+          "id": "01M9TZM42V4J6Q8VTC1W6DP91D",
           "slug": "mfos13-n2-definitionsluecken-asymptoten-2",
           "language": "de",
           "tier": "tier1_fast",
@@ -2561,23 +2561,23 @@
           "concept_segments": [
             {
               "type": "math",
-              "tex": "F(x)=\\lim_{x\\to x_0}f(x)\\text{ bei hebbarer Lücke}",
-              "speech": "Fortsetzungswert = Grenzwert von f(x) für x gegen x₀"
+              "tex": "f(x)=\\frac{(x-x_0)z_1(x)}{(x-x_0)n_1(x)}=\\frac{z_1(x)}{n_1(x)}\\text{ für }x\\ne x_0",
+              "speech": "f(x) = ((x − x₀)·z₁(x))/((x − x₀)·n₁(x)) = z₁(x)/n₁(x) für x ≠ x₀"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Fortsetzungswert = Grenzwert von f(x) für x gegen x₀",
-              "F(x₀) = 0 an jeder Definitionslücke"
+              "f(x) = ((x − x₀)·z₁(x))/((x − x₀)·n₁(x)) = z₁(x)/n₁(x) für x ≠ x₀",
+              "f(x) = z₁(x)/n₁(x) auch an x = x₀ ohne Kürzen"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Stetige Fortsetzung: Fortsetzungswert = Grenzwert von f(x) für x gegen x₀. für x ≠ x₀; Wert an x₀ als Grenzwert."
+          "sample_solution": "Die Formel „Stetige Fortsetzung“ lautet: f(x) = ((x − x₀)·z₁(x))/((x − x₀)·n₁(x)) = z₁(x)/n₁(x) für x ≠ x₀. Für x ≠ x₀; Wert an x₀ als Grenzwert."
         },
         {
-          "id": "01M9TX2R1D1QEYD7NRGFQ1A35D",
+          "id": "01M9TZM42VX39KZ42D4WTB5GJ2",
           "slug": "mfos13-n2-definitionsluecken-asymptoten-3",
           "language": "de",
           "tier": "tier2_transfer",
@@ -2586,13 +2586,13 @@
           "question": "Welcher Merksatz und welches Vorgehen passen zu „Definitionslücken, Grenzwerte und Asymptoten“?",
           "concept": "Kürzen entscheidet über behebbare Lücke oder Polstelle. Grenzwerte an der Lücke und für x gegen ±∞ mit Limesschreibweise notieren; Polynomdivision liefert schräge Asymptoten.",
           "materiality": "material",
-          "sample_solution": "Kürzen entscheidet über behebbare Lücke oder Polstelle. Grenzwerte an der Lücke und für x gegen ±∞ mit Limesschreibweise notieren; Polynomdivision liefert schräge Asymptoten.\n\nBeispiel: Betrachte f(x) = (x² − 1)/(x − 1). Der Nenner wird bei x = 1 null. Mit (x² − 1)/(x − 1) = ((x − 1)(x + 1))/(x − 1) = x + 1 für x ≠ 1 ist die Definitionslücke stetig behebbar; die stetige Fortsetzung ist g(x) = x + 1 mit g(1) = 2, die größtmögliche Definitionsmenge der Ausgangsfunktion ist ℝ \\ {1}. Dagegen hat h(x) = (x² + 1)/(x − 1) bei x = 1 eine Polstelle: Polynomialdivision ergibt h(x) = x + 1 + 2/(x − 1). Für x → 1⁺ geht h gegen +∞, für x → 1⁻ gegen −∞, also ist x = 1 senkrechte Asymptote. Für x → ±∞ geht 2/(x − 1) gegen 0, daher ist y = x + 1 schräge Asymptote. Schnittpunkt mit der Asymptote: h(x) = x + 1 wäre 2/(x − 1) = 0, was nie eintritt; der Graph schneidet die Asymptote nicht."
+          "sample_solution": "Merksatz: Kürzen entscheidet über behebbare Lücke oder Polstelle. Grenzwerte an der Lücke und für x gegen ±∞ mit Limesschreibweise notieren; Polynomdivision liefert schräge Asymptoten.\n\nBeispiel: Betrachte f(x) = (x² − 1)/(x − 1). Der Nenner wird bei x = 1 null. Mit (x² − 1)/(x − 1) = ((x − 1)(x + 1))/(x − 1) = x + 1 für x ≠ 1 ist die Definitionslücke stetig behebbar; die stetige Fortsetzung ist g(x) = x + 1 mit g(1) = 2, die größtmögliche Definitionsmenge der Ausgangsfunktion ist ℝ \\ {1}. Dagegen hat h(x) = (x² + 1)/(x − 1) bei x = 1 eine Polstelle: Polynomialdivision ergibt h(x) = x + 1 + 2/(x − 1). Für x → 1⁺ geht h gegen +∞, für x → 1⁻ gegen −∞, also ist x = 1 senkrechte Asymptote. Für x → ±∞ geht 2/(x − 1) gegen 0, daher ist y = x + 1 schräge Asymptote. Schnittpunkt mit der Asymptote: h(x) = x + 1 wäre 2/(x − 1) = 0, was nie eintritt; der Graph schneidet die Asymptote nicht."
         }
       ]
     },
     {
-      "id": "01M9TX2R1D984E1EVYQTKH6BQP",
-      "atom_uri": "urn:zam:atom:01M9TX2R1D984E1EVYQTKH6BQP",
+      "id": "01M9TZM42VK79PGS40WH6498BS",
+      "atom_uri": "urn:zam:atom:01M9TZM42VK79PGS40WH6498BS",
       "namespace": "zam-academy-mathematik-fos-13",
       "slug": "mfos13-n3-ableitung-terme-graph",
       "title": "Ableitungen, Funktionsterme und Graphen",
@@ -2602,7 +2602,7 @@
       "source_link": "https://academy.zam-os.org/mathematik-fos-13/#lesson=n3-ableitung-terme-graph",
       "prerequisites": [
         {
-          "atom_id": "01M9TX2R1DMQ2E5DDFSKK1RV55"
+          "atom_id": "01M9TZM42VQEAZ5910W5S6WGGM"
         }
       ],
       "curricula": [
@@ -2625,7 +2625,7 @@
       ],
       "practice_items": [
         {
-          "id": "01M9TX2R1DTTK498C0QZVT4PWM",
+          "id": "01M9TZM42VC33BCNZY45F2SFB5",
           "slug": "mfos13-n3-ableitung-terme-graph-1",
           "language": "de",
           "tier": "tier1_fast",
@@ -2645,7 +2645,7 @@
           "sample_solution": "Die Quotientenregel lautet f′ = (z′n − zn′)/n². Die Reihenfolge im Zähler und das Quadrat des Nenners sind entscheidend."
         },
         {
-          "id": "01M9TX2R1D98Z93QQXRWQJXHKW",
+          "id": "01M9TZM42V6TTAAB3ZTAM3TS26",
           "slug": "mfos13-n3-ableitung-terme-graph-2",
           "language": "de",
           "tier": "tier1_fast",
@@ -2673,10 +2673,10 @@
             ],
             "correct_index": 0
           },
-          "sample_solution": "Quotientenregel: f′(x) = (z′(x)·n(x) − z(x)·n′(x)) / (n(x))². für f(x) = z(x)/n(x)."
+          "sample_solution": "Die Formel „Quotientenregel“ lautet: f′(x) = (z′(x)·n(x) − z(x)·n′(x)) / (n(x))². Für f(x) = z(x)/n(x)."
         },
         {
-          "id": "01M9TX2R1D9P9J9HXRF61EJEVY",
+          "id": "01M9TZM42VEHGX5S3FC8TVTXFD",
           "slug": "mfos13-n3-ableitung-terme-graph-3",
           "language": "de",
           "tier": "tier2_transfer",
@@ -2685,13 +2685,13 @@
           "question": "Welcher Merksatz und welches Vorgehen passen zu „Ableitungen, Funktionsterme und Graphen“?",
           "concept": "Quotientenregel: f′ = (z′n − zn′)/n². Für den Graphen alle Bausteine sammeln: Definitionsmenge, Achsenschnittpunkte, Asymptoten, f′ und f″. Für die Rekonstruktion Faktoren aus Null- und Polstellen plus Punktbedingung nutzen.",
           "materiality": "material",
-          "sample_solution": "Quotientenregel: f′ = (z′n − zn′)/n². Für den Graphen alle Bausteine sammeln: Definitionsmenge, Achsenschnittpunkte, Asymptoten, f′ und f″. Für die Rekonstruktion Faktoren aus Null- und Polstellen plus Punktbedingung nutzen.\n\nBeispiel: Für f(x) = x²/(x − 1) mit 𝔻 = ℝ \\ {1} liefert die Quotientenregel f′(x) = (2x·(x − 1) − x²·1)/(x − 1)² = (x² − 2x)/(x − 1)² = x(x − 2)/(x − 1)². Die Nullstellen von f′ sind x = 0 und x = 2. Da der Nenner (x − 1)² im Definitionsbereich positiv ist, entscheidet der Zähler x(x − 2): Für x 0, zwischen 0 und 2 (außer bei 1) ist f′ 2 ist f′ > 0. Also hat der Graph bei x = 0 einen Hochpunkt H(0 | 0) und bei x = 2 einen Tiefpunkt T(2 | 4). Polynomdivision ergibt f(x) = x + 1 + 1/(x − 1); für x gegen ±∞ geht 1/(x − 1) gegen 0, daher ist y = x + 1 schräge Asymptote und x = 1 Polstelle."
+          "sample_solution": "Merksatz: Quotientenregel: f′ = (z′n − zn′)/n². Für den Graphen alle Bausteine sammeln: Definitionsmenge, Achsenschnittpunkte, Asymptoten, f′ und f″. Für die Rekonstruktion Faktoren aus Null- und Polstellen plus Punktbedingung nutzen.\n\nBeispiel: Für f(x) = x²/(x − 1) mit 𝔻 = ℝ \\ {1} liefert die Quotientenregel f′(x) = (2x·(x − 1) − x²·1)/(x − 1)² = (x² − 2x)/(x − 1)² = x(x − 2)/(x − 1)². Die Nullstellen von f′ sind x = 0 und x = 2. Da der Nenner (x − 1)² im Definitionsbereich positiv ist, entscheidet der Zähler x(x − 2): Für x < 0 ist f′ > 0, zwischen 0 und 2 (außer bei 1) ist f′ < 0, für x > 2 ist f′ > 0. Also hat der Graph bei x = 0 einen Hochpunkt H(0 | 0) und bei x = 2 einen Tiefpunkt T(2 | 4). Polynomdivision ergibt f(x) = x + 1 + 1/(x − 1); für x gegen ±∞ geht 1/(x − 1) gegen 0, daher ist y = x + 1 schräge Asymptote und x = 1 Polstelle."
         }
       ]
     },
     {
-      "id": "01M9TX2R1DQBV288Q0KF8QAGWE",
-      "atom_uri": "urn:zam:atom:01M9TX2R1DQBV288Q0KF8QAGWE",
+      "id": "01M9TZM42V1VQJHXS03FES44SZ",
+      "atom_uri": "urn:zam:atom:01M9TZM42V1VQJHXS03FES44SZ",
       "namespace": "zam-academy-mathematik-fos-13",
       "slug": "mfos13-n4-stammfunktion-flaeche-anwendung",
       "title": "Stammfunktionen, Flächen und Anwendungen",
@@ -2701,7 +2701,7 @@
       "source_link": "https://academy.zam-os.org/mathematik-fos-13/#lesson=n4-stammfunktion-flaeche-anwendung",
       "prerequisites": [
         {
-          "atom_id": "01M9TX2R1D984E1EVYQTKH6BQP"
+          "atom_id": "01M9TZM42VK79PGS40WH6498BS"
         }
       ],
       "curricula": [
@@ -2724,7 +2724,7 @@
       ],
       "practice_items": [
         {
-          "id": "01M9TX2R1DG0A9ZRN2DD8PEKF7",
+          "id": "01M9TZM42V8MQPR0AZC6FR8F4H",
           "slug": "mfos13-n4-stammfunktion-flaeche-anwendung-1",
           "language": "de",
           "tier": "tier1_fast",
@@ -2744,7 +2744,7 @@
           "sample_solution": "Die Ableitung von ln|x − 2| ist 1/(x − 2). Daher ist F(x) = ln|x − 2| + C eine Stammfunktion auf jedem Intervall, das x = 2 nicht enthält."
         },
         {
-          "id": "01M9TX2R1DS0JYA4A1FP0A2QX4",
+          "id": "01M9TZM42VXW09846X33HXXR4Q",
           "slug": "mfos13-n4-stammfunktion-flaeche-anwendung-2",
           "language": "de",
           "tier": "tier1_fast",
@@ -2772,10 +2772,10 @@
             ],
             "correct_index": 0
           },
-          "sample_solution": "Logarithmisches Grundintegral: ∫ 1/(x − c) dx = ln|x − c| + C. x ≠ c."
+          "sample_solution": "Die Formel „Logarithmisches Grundintegral“ lautet: ∫ 1/(x − c) dx = ln|x − c| + C. X ≠ c."
         },
         {
-          "id": "01M9TX2R1DQBXF8E41EGEHJP3X",
+          "id": "01M9TZM42VS337SPR7QX4Q8SRT",
           "slug": "mfos13-n4-stammfunktion-flaeche-anwendung-3",
           "language": "de",
           "tier": "tier2_transfer",
@@ -2784,13 +2784,13 @@
           "question": "Welcher Merksatz und welches Vorgehen passen zu „Stammfunktionen, Flächen und Anwendungen“?",
           "concept": "Polynomdivision und Partialbruchzerlegung machen gebrochenrationale Integranden integrierbar. Stammfunktionen von 1/(x − c) sind ln-Terme; bestimmte Integrale liefern Flächenbilanzen, die im Sachkontext zu deuten sind.",
           "materiality": "material",
-          "sample_solution": "Polynomdivision und Partialbruchzerlegung machen gebrochenrationale Integranden integrierbar. Stammfunktionen von 1/(x − c) sind ln-Terme; bestimmte Integrale liefern Flächenbilanzen, die im Sachkontext zu deuten sind.\n\nBeispiel: Für f(x) = (x² + 1)/(x + 1) liefert Polynomdivision f(x) = x − 1 + 2/(x + 1) für x ≠ −1. Eine Stammfunktion ist F(x) = x²/2 − x + 2·ln|x + 1|. Das Integral von 0 bis 2 ergibt F(2) − F(0) = (2 − 2 + 2·ln 3) − (0 − 0 + 2·ln 1) = 2·ln 3 ≈ 2,20. Die Fläche zwischen dem Graphen von f(x) = 1/x und der x-Achse von x = 1 bis x = 3 ist ∫₁³ 1/x dx = [ln x]₁³ = ln 3 − ln 1 = ln 3 ≈ 1,10. Verteilt sich eine Rate q(x) = 4/(x + 1) Liter pro Stunde von x = 0 bis x = 3, so fließen insgesamt ∫₀³ 4/(x + 1) dx = [4·ln(x + 1)]₀³ = 4·ln 4 ≈ 5,55 Liter."
+          "sample_solution": "Merksatz: Polynomdivision und Partialbruchzerlegung machen gebrochenrationale Integranden integrierbar. Stammfunktionen von 1/(x − c) sind ln-Terme; bestimmte Integrale liefern Flächenbilanzen, die im Sachkontext zu deuten sind.\n\nBeispiel: Für f(x) = (x² + 1)/(x + 1) liefert Polynomdivision f(x) = x − 1 + 2/(x + 1) für x ≠ −1. Eine Stammfunktion ist F(x) = x²/2 − x + 2·ln|x + 1|. Das Integral von 0 bis 2 ergibt F(2) − F(0) = (2 − 2 + 2·ln 3) − (0 − 0 + 2·ln 1) = 2·ln 3 ≈ 2,20. Die Fläche zwischen dem Graphen von f(x) = 1/x und der x-Achse von x = 1 bis x = 3 ist ∫₁³ 1/x dx = [ln x]₁³ = ln 3 − ln 1 = ln 3 ≈ 1,10. Verteilt sich eine Rate q(x) = 4/(x + 1) Liter pro Stunde von x = 0 bis x = 3, so fließen insgesamt ∫₀³ 4/(x + 1) dx = [4·ln(x + 1)]₀³ = 4·ln 4 ≈ 5,55 Liter."
         }
       ]
     },
     {
-      "id": "01M9TX2R1DJV1HWH9VCY40KYF7",
-      "atom_uri": "urn:zam:atom:01M9TX2R1DJV1HWH9VCY40KYF7",
+      "id": "01M9TZM42VE8V6W686Z1E12XPY",
+      "atom_uri": "urn:zam:atom:01M9TZM42VE8V6W686Z1E12XPY",
       "namespace": "zam-academy-mathematik-fos-13",
       "slug": "mfos13-n5-ln-umkehr-rechengesetze",
       "title": "Der natürliche Logarithmus",
@@ -2800,7 +2800,7 @@
       "source_link": "https://academy.zam-os.org/mathematik-fos-13/#lesson=n5-ln-umkehr-rechengesetze",
       "prerequisites": [
         {
-          "atom_id": "01M9TX2R1DQBV288Q0KF8QAGWE"
+          "atom_id": "01M9TZM42V1VQJHXS03FES44SZ"
         }
       ],
       "curricula": [
@@ -2823,7 +2823,7 @@
       ],
       "practice_items": [
         {
-          "id": "01M9TX2R1D2TMZ3NR5VVN1C88M",
+          "id": "01M9TZM42VN013Q9Y65EPM66XK",
           "slug": "mfos13-n5-ln-umkehr-rechengesetze-1",
           "language": "de",
           "tier": "tier1_fast",
@@ -2843,7 +2843,7 @@
           "sample_solution": "Mit der Quotientenregel und ln 1 = 0, ln e = 1 folgt ln(1/e) = ln 1 − ln e = −1. Außerdem ist e^(−1) = 1/e."
         },
         {
-          "id": "01M9TX2R1D4Z6VM9YS1KAR2TZB",
+          "id": "01M9TZM42VG2E0DWT5B88TZ94V",
           "slug": "mfos13-n5-ln-umkehr-rechengesetze-2",
           "language": "de",
           "tier": "tier1_fast",
@@ -2871,10 +2871,10 @@
             ],
             "correct_index": 0
           },
-          "sample_solution": "Umkehrung: ln(e^x) = x und e^(ln x) = x. für alle x ∈ ℝ bzw. x > 0."
+          "sample_solution": "Die Formel „Umkehrung“ lautet: ln(e^x) = x und e^(ln x) = x. Für alle x ∈ ℝ bzw. x > 0."
         },
         {
-          "id": "01M9TX2R1DT523EJ6A26JYKAQF",
+          "id": "01M9TZM42V7ZQ10TQJFJCJY640",
           "slug": "mfos13-n5-ln-umkehr-rechengesetze-3",
           "language": "de",
           "tier": "tier2_transfer",
@@ -2883,13 +2883,13 @@
           "question": "Welcher Merksatz und welches Vorgehen passen zu „Der natürliche Logarithmus“?",
           "concept": "ln ist die Umkehrfunktion von e^x: ln(e^x) = x und e^(ln x) = x für x > 0. Rechengesetze: Produkt wird Summe, Quotient wird Differenz, Potenz wird Faktor. Gleichungen löst man durch Logarithmieren.",
           "materiality": "material",
-          "sample_solution": "ln ist die Umkehrfunktion von e^x: ln(e^x) = x und e^(ln x) = x für x > 0. Rechengesetze: Produkt wird Summe, Quotient wird Differenz, Potenz wird Faktor. Gleichungen löst man durch Logarithmieren.\n\nBeispiel: Eine Bakterienkultur wächst nach N(t) = 500·e^(0,08t) mit t in Stunden. Wann sind es 2000 Bakterien? Aus 500·e^(0,08t) = 2000 folgt e^(0,08t) = 4 und nach Logarithmieren 0,08t = ln 4, also t = ln 4 / 0,08 ≈ 17,33 Stunden. Ein Kapital wächst mit dem Faktor 1,05 pro Jahr. Aus 1,05^(t) = 2 folgt t = ln 2 / ln 1,05 ≈ 14,2 Jahre bis zur Verdopplung. Mit den Rechengesetzen gilt etwa ln(8) = ln(2³) = 3·ln 2 und ln(0,5) = ln(1/2) = −ln 2 ≈ −0,693."
+          "sample_solution": "Merksatz: Ln ist die Umkehrfunktion von e^x: ln(e^x) = x und e^(ln x) = x für x > 0. Rechengesetze: Produkt wird Summe, Quotient wird Differenz, Potenz wird Faktor. Gleichungen löst man durch Logarithmieren.\n\nBeispiel: Eine Bakterienkultur wächst nach N(t) = 500·e^(0,08t) mit t in Stunden. Wann sind es 2000 Bakterien? Aus 500·e^(0,08t) = 2000 folgt e^(0,08t) = 4 und nach Logarithmieren 0,08t = ln 4, also t = ln 4 / 0,08 ≈ 17,33 Stunden. Ein Kapital wächst mit dem Faktor 1,05 pro Jahr. Aus 1,05^(t) = 2 folgt t = ln 2 / ln 1,05 ≈ 14,2 Jahre bis zur Verdopplung. Mit den Rechengesetzen gilt etwa ln(8) = ln(2³) = 3·ln 2 und ln(0,5) = ln(1/2) = −ln 2 ≈ −0,693."
         }
       ]
     },
     {
-      "id": "01M9TX2R1DYZARMJ1RP2KH0M1S",
-      "atom_uri": "urn:zam:atom:01M9TX2R1DYZARMJ1RP2KH0M1S",
+      "id": "01M9TZM42VJYDKV6JRK682D2MH",
+      "atom_uri": "urn:zam:atom:01M9TZM42VJYDKV6JRK682D2MH",
       "namespace": "zam-academy-mathematik-fos-13",
       "slug": "mfos13-n6-ln-eigenschaften-parameter",
       "title": "Eigenschaften und Parameter der ln-Funktion",
@@ -2899,7 +2899,7 @@
       "source_link": "https://academy.zam-os.org/mathematik-fos-13/#lesson=n6-ln-eigenschaften-parameter",
       "prerequisites": [
         {
-          "atom_id": "01M9TX2R1DJV1HWH9VCY40KYF7"
+          "atom_id": "01M9TZM42VE8V6W686Z1E12XPY"
         }
       ],
       "curricula": [
@@ -2922,7 +2922,7 @@
       ],
       "practice_items": [
         {
-          "id": "01M9TX2R1DAKE5BA3XJ42PJ8XV",
+          "id": "01M9TZM42V7XWKNH6Z7F0EW55P",
           "slug": "mfos13-n6-ln-eigenschaften-parameter-1",
           "language": "de",
           "tier": "tier1_fast",
@@ -2942,7 +2942,7 @@
           "sample_solution": "Der Logarithmus ist nur für positive Argumente definiert: 2x − 8 > 0 liefert x > 4. Bei x = 4 wird das Argument null, dort liegt die senkrechte Asymptote."
         },
         {
-          "id": "01M9TX2R1DR0YFJRCJCCNJ00Z6",
+          "id": "01M9TZM42V12K480JYGJ51KV6A",
           "slug": "mfos13-n6-ln-eigenschaften-parameter-2",
           "language": "de",
           "tier": "tier1_fast",
@@ -2970,25 +2970,25 @@
             ],
             "correct_index": 0
           },
-          "sample_solution": "Definitionsmenge: b·x − c > 0 ⇒ x > c/b. für b > 0."
+          "sample_solution": "Die Formel „Definitionsmenge“ lautet: b·x − c > 0 ⇒ x > c/b. Für b > 0."
         },
         {
-          "id": "01M9TX2R1DC1EY96SNJ7FPF37A",
+          "id": "01M9TZM42V3EB46TRSZP2KPQ1M",
           "slug": "mfos13-n6-ln-eigenschaften-parameter-3",
           "language": "de",
           "tier": "tier2_transfer",
           "bloom_level": 3,
           "source_link": "https://academy.zam-os.org/mathematik-fos-13/#lesson=n6-ln-eigenschaften-parameter",
           "question": "Welcher Merksatz und welches Vorgehen passen zu „Eigenschaften und Parameter der ln-Funktion“?",
-          "concept": "f(x) = a·ln(b·x − c) + d hat 𝔻 = (c/b; ∞), senkrechte Asymptote x = c/b und Wertemenge ℝ. a bestimmt Richtung und Streckung, b und c die Lage der Asymptote, d die vertikale Verschiebung.",
+          "concept": "f(x) = a·ln(b·x − c) + d hat 𝔻 = (c/b; ∞), senkrechte Asymptote x = c/b und Wertemenge ℝ. Der Parameter a bestimmt Richtung und Streckung, b und c die Lage der Asymptote, d die vertikale Verschiebung.",
           "materiality": "material",
-          "sample_solution": "f(x) = a·ln(b·x − c) + d hat 𝔻 = (c/b; ∞), senkrechte Asymptote x = c/b und Wertemenge ℝ. a bestimmt Richtung und Streckung, b und c die Lage der Asymptote, d die vertikale Verschiebung.\n\nBeispiel: Für f(x) = 2·ln(3x − 6) + 1 ist b = 3, c = 6, a = 2 und d = 1. Die Definitionsmenge ist 3x − 6 > 0, also x > 2; die senkrechte Asymptote ist x = 2. Für x → 2⁺ geht f gegen −∞, für x → ∞ gegen +∞. Die Nullstelle folgt aus ln(3x − 6) = −0,5, also 3x − 6 = e^(−0,5) ≈ 0,6065 und x ≈ (6 + 0,6065)/3 ≈ 2,202. Der Punkt (x = 3) liefert f(3) = 2·ln(3) + 1 ≈ 3,197. Die Ableitung ist f′(x) = 2·3/(3x − 6) = 2/(x − 2), also für x > 2 stets positiv: Der Graph steigt und seine Steigung nimmt mit wachsendem x ab, während sie sich der Asymptote x = 2 von rechts nähert."
+          "sample_solution": "Merksatz: F(x) = a·ln(b·x − c) + d hat 𝔻 = (c/b; ∞), senkrechte Asymptote x = c/b und Wertemenge ℝ. Der Parameter a bestimmt Richtung und Streckung, b und c die Lage der Asymptote, d die vertikale Verschiebung.\n\nBeispiel: Für f(x) = 2·ln(3x − 6) + 1 ist b = 3, c = 6, a = 2 und d = 1. Die Definitionsmenge ist 3x − 6 > 0, also x > 2; die senkrechte Asymptote ist x = 2. Für x → 2⁺ geht f gegen −∞, für x → ∞ gegen +∞. Die Nullstelle folgt aus ln(3x − 6) = −0,5, also 3x − 6 = e^(−0,5) ≈ 0,6065 und x ≈ (6 + 0,6065)/3 ≈ 2,202. Der Punkt (x = 3) liefert f(3) = 2·ln(3) + 1 ≈ 3,197. Die Ableitung ist f′(x) = 2·3/(3x − 6) = 2/(x − 2), also für x > 2 stets positiv: Der Graph steigt und seine Steigung nimmt mit wachsendem x ab, während sie sich der Asymptote x = 2 von rechts nähert."
         }
       ]
     },
     {
-      "id": "01M9TX2R1DRBBFCXD8H0W4JQPJ",
-      "atom_uri": "urn:zam:atom:01M9TX2R1DRBBFCXD8H0W4JQPJ",
+      "id": "01M9TZM42VRRRNV5B86ZHWMFMJ",
+      "atom_uri": "urn:zam:atom:01M9TZM42VRRRNV5B86ZHWMFMJ",
       "namespace": "zam-academy-mathematik-fos-13",
       "slug": "mfos13-n7-ln-ableitung-sachkontext",
       "title": "Ableitung der ln-Funktion und Sachkontexte",
@@ -2998,7 +2998,7 @@
       "source_link": "https://academy.zam-os.org/mathematik-fos-13/#lesson=n7-ln-ableitung-sachkontext",
       "prerequisites": [
         {
-          "atom_id": "01M9TX2R1DYZARMJ1RP2KH0M1S"
+          "atom_id": "01M9TZM42VJYDKV6JRK682D2MH"
         }
       ],
       "curricula": [
@@ -3021,7 +3021,7 @@
       ],
       "practice_items": [
         {
-          "id": "01M9TX2R1DZ9NX21C2Z8424TQB",
+          "id": "01M9TZM42V0VS4891WQ6YSVNDM",
           "slug": "mfos13-n7-ln-ableitung-sachkontext-1",
           "language": "de",
           "tier": "tier1_fast",
@@ -3041,7 +3041,7 @@
           "sample_solution": "Mit der Kettenregel ist f′(x) = 4·3/(3x) = 4/x. Der Faktor 3 aus der inneren Ableitung kürzt sich mit dem Argument 3x."
         },
         {
-          "id": "01M9TX2R1D7T4742KKGGW30222",
+          "id": "01M9TZM42VARWPGAVQY679FXG8",
           "slug": "mfos13-n7-ln-ableitung-sachkontext-2",
           "language": "de",
           "tier": "tier1_fast",
@@ -3069,10 +3069,10 @@
             ],
             "correct_index": 0
           },
-          "sample_solution": "Ableitung des natürlichen Logarithmus: (ln x)′ = 1/x. x > 0."
+          "sample_solution": "Die Formel „Ableitung des natürlichen Logarithmus“ lautet: (ln x)′ = 1/x. X > 0."
         },
         {
-          "id": "01M9TX2R1DTXJS8H8670G3Q6MJ",
+          "id": "01M9TZM42VB5ED0ZTZK0VHWXDM",
           "slug": "mfos13-n7-ln-ableitung-sachkontext-3",
           "language": "de",
           "tier": "tier2_transfer",
@@ -3081,13 +3081,13 @@
           "question": "Welcher Merksatz und welches Vorgehen passen zu „Ableitung der ln-Funktion und Sachkontexte“?",
           "concept": "(ln x)′ = 1/x und (a·ln(bx − c) + d)′ = a·b/(bx − c). Produkt- und Kettenregel anwenden; bei Modellen Definitionsbereich, Werte, Steigung und Einheiten im Sachkontext prüfen.",
           "materiality": "material",
-          "sample_solution": "(ln x)′ = 1/x und (a·ln(bx − c) + d)′ = a·b/(bx − c). Produkt- und Kettenregel anwenden; bei Modellen Definitionsbereich, Werte, Steigung und Einheiten im Sachkontext prüfen.\n\nBeispiel: Für f(x) = 3·ln(2x + 1) − 2 mit x > −0,5 ist f′(x) = 3·2/(2x + 1) = 6/(2x + 1). An der Stelle x = 1 gilt f′(1) = 6/3 = 2, die Steigung der Tangente in P(1 | f(1)) ist also 2. Der Funktionswert ist f(1) = 3·ln 3 − 2 ≈ 1,296. Die Tangente hat die Gleichung t(x) = 2(x − 1) + f(1) ≈ 2x − 0,704. Für die Funktion h(x) = x·ln x mit x > 0 gilt h′(x) = ln x + 1; h′(1) = 1 und h′ hat seine Nullstelle bei x = e^(−1) ≈ 0,368, wo h ein Minimum hat. Ein Modell M(x) = 5·ln(x/10) + 20 für eine Konzentration ist nur für x > 0 definiert und hat bei x = 10 den Wert 20."
+          "sample_solution": "Merksatz: (ln x)′ = 1/x und (a·ln(bx − c) + d)′ = a·b/(bx − c). Produkt- und Kettenregel anwenden; bei Modellen Definitionsbereich, Werte, Steigung und Einheiten im Sachkontext prüfen.\n\nBeispiel: Für f(x) = 3·ln(2x + 1) − 2 mit x > −0,5 ist f′(x) = 3·2/(2x + 1) = 6/(2x + 1). An der Stelle x = 1 gilt f′(1) = 6/3 = 2, die Steigung der Tangente in P(1 | f(1)) ist also 2. Der Funktionswert ist f(1) = 3·ln 3 − 2 ≈ 1,296. Die Tangente hat die Gleichung t(x) = 2(x − 1) + f(1) ≈ 2x − 0,704. Für die Funktion h(x) = x·ln x mit x > 0 gilt h′(x) = ln x + 1; h′(1) = 1 und h′ hat seine Nullstelle bei x = e^(−1) ≈ 0,368, wo h ein Minimum hat. Ein Modell M(x) = 5·ln(x/10) + 20 für eine Konzentration ist nur für x > 0 definiert und hat bei x = 10 den Wert 20."
         }
       ]
     },
     {
-      "id": "01M9TX2R1D42YG65BS5YCCJCZE",
-      "atom_uri": "urn:zam:atom:01M9TX2R1D42YG65BS5YCCJCZE",
+      "id": "01M9TZM42V57PFC9VZK8NR0AGT",
+      "atom_uri": "urn:zam:atom:01M9TZM42V57PFC9VZK8NR0AGT",
       "namespace": "zam-academy-mathematik-fos-13",
       "slug": "mfos13-n8-verknuepfte-kurvendiskussion",
       "title": "Kurvendiskussion verknüpfter Exponential- und Logarithmusfunktionen",
@@ -3097,7 +3097,7 @@
       "source_link": "https://academy.zam-os.org/mathematik-fos-13/#lesson=n8-verknuepfte-kurvendiskussion",
       "prerequisites": [
         {
-          "atom_id": "01M9TX2R1DRBBFCXD8H0W4JQPJ"
+          "atom_id": "01M9TZM42VRRRNV5B86ZHWMFMJ"
         }
       ],
       "curricula": [
@@ -3120,7 +3120,7 @@
       ],
       "practice_items": [
         {
-          "id": "01M9TX2R1DX6SV3B2A59XGJP1F",
+          "id": "01M9TZM42VFHBVW1MKWMN88RZC",
           "slug": "mfos13-n8-verknuepfte-kurvendiskussion-1",
           "language": "de",
           "tier": "tier1_fast",
@@ -3140,7 +3140,7 @@
           "sample_solution": "Mit der Produktregel ist f′ = (x²)′·e^(−x) + x²·(e^(−x))′ = 2x·e^(−x) − x²·e^(−x) = (2x − x²)·e^(−x)."
         },
         {
-          "id": "01M9TX2R1DYR09MNZZH3PDZ8QE",
+          "id": "01M9TZM42V9MGS90YR7Z039HQS",
           "slug": "mfos13-n8-verknuepfte-kurvendiskussion-2",
           "language": "de",
           "tier": "tier1_fast",
@@ -3168,10 +3168,10 @@
             ],
             "correct_index": 0
           },
-          "sample_solution": "Ableitung eines Produkts: (u·v)′ = u′·v + u·v′. z. B. f(x) = x²·e^(−x)."
+          "sample_solution": "Die Formel „Ableitung eines Produkts“ lautet: (u·v)′ = u′·v + u·v′. Z. B. f(x) = x²·e^(−x)."
         },
         {
-          "id": "01M9TX2R1DQ130KM7CNA8BR80N",
+          "id": "01M9TZM42VN37GGZ0N38251CJ7",
           "slug": "mfos13-n8-verknuepfte-kurvendiskussion-3",
           "language": "de",
           "tier": "tier2_transfer",
@@ -3180,13 +3180,13 @@
           "question": "Welcher Merksatz und welches Vorgehen passen zu „Kurvendiskussion verknüpfter Exponential- und Logarithmusfunktionen“?",
           "concept": "Erst Definitionsmenge, dann Ableitungen mit Produkt-, Quotienten- und Kettenregel, Vorzeichen von f′ und f″ auswerten, Ränder mit Dominanzregeln untersuchen und zum Schluss Asymptoten und markante Punkte in die Skizze eintragen.",
           "materiality": "material",
-          "sample_solution": "Erst Definitionsmenge, dann Ableitungen mit Produkt-, Quotienten- und Kettenregel, Vorzeichen von f′ und f″ auswerten, Ränder mit Dominanzregeln untersuchen und zum Schluss Asymptoten und markante Punkte in die Skizze eintragen.\n\nBeispiel: Für f(x) = x²·e^(−x) ist 𝔻 = ℝ. Nullstelle ist x = 0 (doppelt, also Berührung der x-Achse); für alle x ≠ 0 ist f(x) > 0. Für x → ∞ gilt f(x) → 0 (e^(−x) dominiert), für x → −∞ gilt f(x) → +∞. Mit Produktregel und Kettenregel folgt f′(x) = (2x − x²)e^(−x) = x(2 − x)e^(−x). Nullstellen von f′ sind x = 0 und x = 2. Das Vorzeichen von f′ wird vom Faktor x(2 − x) bestimmt: Für x 0, für x > 2 ist f′ < 0. Also hat f bei x = 0 ein lokales Minimum T(0 | 0) und bei x = 2 ein lokales Maximum H(2 | 4/e²) ≈ H(2 | 0,541). Differenziert man f′ noch einmal, erhält man f″(x) = (x² − 4x + 2)e^(−x) mit Nullstellen x = 2 ± √2; dort liegen die Wendepunkte. Die x-Achse ist waagrechte Asymptote für x → ∞."
+          "sample_solution": "Merksatz: Erst Definitionsmenge, dann Ableitungen mit Produkt-, Quotienten- und Kettenregel, Vorzeichen von f′ und f″ auswerten, Ränder mit Dominanzregeln untersuchen und zum Schluss Asymptoten und markante Punkte in die Skizze eintragen.\n\nBeispiel: Für f(x) = x²·e^(−x) ist 𝔻 = ℝ. Nullstelle ist x = 0 (doppelt, also Berührung der x-Achse); für alle x ≠ 0 ist f(x) > 0. Für x → ∞ gilt f(x) → 0 (e^(−x) dominiert), für x → −∞ gilt f(x) → +∞. Mit Produktregel und Kettenregel folgt f′(x) = (2x − x²)e^(−x) = x(2 − x)e^(−x). Nullstellen von f′ sind x = 0 und x = 2. Das Vorzeichen von f′ wird vom Faktor x(2 − x) bestimmt: Für x < 0 ist f′ < 0, zwischen 0 und 2 ist f′ > 0, für x > 2 ist f′ < 0. Also hat f bei x = 0 ein lokales Minimum T(0 | 0) und bei x = 2 ein lokales Maximum H(2 | 4/e²) ≈ H(2 | 0,541). Differenziert man f′ noch einmal, erhält man f″(x) = (x² − 4x + 2)e^(−x) mit Nullstellen x = 2 ± √2; dort liegen die Wendepunkte. Die x-Achse ist waagrechte Asymptote für x → ∞."
         }
       ]
     },
     {
-      "id": "01M9TX2R1D5S0JMVSRVYR2353G",
-      "atom_uri": "urn:zam:atom:01M9TX2R1D5S0JMVSRVYR2353G",
+      "id": "01M9TZM42VSD7SCQ3STQKV7M82",
+      "atom_uri": "urn:zam:atom:01M9TZM42VSD7SCQ3STQKV7M82",
       "namespace": "zam-academy-mathematik-fos-13",
       "slug": "mfos13-n9-verknuepfte-stammfunktion-flaeche",
       "title": "Stammfunktionen und Flächen bei verknüpften Funktionen",
@@ -3196,7 +3196,7 @@
       "source_link": "https://academy.zam-os.org/mathematik-fos-13/#lesson=n9-verknuepfte-stammfunktion-flaeche",
       "prerequisites": [
         {
-          "atom_id": "01M9TX2R1D42YG65BS5YCCJCZE"
+          "atom_id": "01M9TZM42V57PFC9VZK8NR0AGT"
         }
       ],
       "curricula": [
@@ -3219,7 +3219,7 @@
       ],
       "practice_items": [
         {
-          "id": "01M9TX2R1DJ3FNQYJ4CRQR4MTJ",
+          "id": "01M9TZM42VEAQSPH6P9YBARA5J",
           "slug": "mfos13-n9-verknuepfte-stammfunktion-flaeche-1",
           "language": "de",
           "tier": "tier1_fast",
@@ -3239,7 +3239,7 @@
           "sample_solution": "Ableiten von −(x + 1)e^(−x) mit der Produktregel liefert −1·e^(−x) + (x + 1)e^(−x) = x·e^(−x). Also ist F eine Stammfunktion."
         },
         {
-          "id": "01M9TX2R1DD4HC3N1XGE73QQ8W",
+          "id": "01M9TZM42VZGSH3PG3JF991ZEP",
           "slug": "mfos13-n9-verknuepfte-stammfunktion-flaeche-2",
           "language": "de",
           "tier": "tier1_fast",
@@ -3267,10 +3267,10 @@
             ],
             "correct_index": 0
           },
-          "sample_solution": "Partielle Integration: ∫ u·v′ dx = u·v − ∫ u′·v dx. z. B. für x·e^x oder x²·e^(−x)."
+          "sample_solution": "Die Formel „Partielle Integration“ lautet: ∫ u·v′ dx = u·v − ∫ u′·v dx. Z. B. für x·e^x oder x²·e^(−x)."
         },
         {
-          "id": "01M9TX2R1DBD1YA3RZYDRBWDP8",
+          "id": "01M9TZM42V3Z6FQJ9TWQ7ZCSV3",
           "slug": "mfos13-n9-verknuepfte-stammfunktion-flaeche-3",
           "language": "de",
           "tier": "tier2_transfer",
@@ -3279,13 +3279,13 @@
           "question": "Welcher Merksatz und welches Vorgehen passen zu „Stammfunktionen und Flächen bei verknüpften Funktionen“?",
           "concept": "Stammfunktion durch Ableiten nachweisen; zum Finden partielle Integration, Substitution oder bekannte Grundintegrale nutzen. Flächeninhalte sind Beträge der Flächenbilanz; Grenzen und Vorzeichen sorgfältig prüfen.",
           "materiality": "material",
-          "sample_solution": "Stammfunktion durch Ableiten nachweisen; zum Finden partielle Integration, Substitution oder bekannte Grundintegrale nutzen. Flächeninhalte sind Beträge der Flächenbilanz; Grenzen und Vorzeichen sorgfältig prüfen.\n\nBeispiel: Gesucht ist der Inhalt der Fläche zwischen dem Graphen von f(x) = x·e^(−x) und der x-Achse über [0; 2]. Eine Stammfunktion ist F(x) = −(x + 1)e^(−x), denn F′(x) = −1·e^(−x) + (x + 1)e^(−x) = x·e^(−x). Da f(x) ≥ 0 auf [0; 2] ist, gilt A = ∫₀² x e^(−x) dx = F(2) − F(0) = −3e^(−2) − (−1) = 1 − 3e^(−2) ≈ 0,594. Für f(x) = ln(x)/x auf [1; e] liefert die Substitution u = ln x mit du = dx/x die Stammfunktion F(x) = (ln x)²/2. Die Fläche ist ∫₁^(e) ln(x)/x dx = [ (ln x)²/2 ]₁^(e) = 1/2 − 0 = 0,5. Für das unbestimmte Integral ∫ x²·e^(−x) dx bestätigt man durch Ableiten von −(x² + 2x + 2)e^(−x): Die Ableitung ergibt (−(2x + 2) + x² + 2x + 2)e^(−x) = x²·e^(−x)."
+          "sample_solution": "Merksatz: Stammfunktion durch Ableiten nachweisen; zum Finden partielle Integration, Substitution oder bekannte Grundintegrale nutzen. Flächeninhalte sind Beträge der Flächenbilanz; Grenzen und Vorzeichen sorgfältig prüfen.\n\nBeispiel: Gesucht ist der Inhalt der Fläche zwischen dem Graphen von f(x) = x·e^(−x) und der x-Achse über [0; 2]. Eine Stammfunktion ist F(x) = −(x + 1)e^(−x), denn F′(x) = −1·e^(−x) + (x + 1)e^(−x) = x·e^(−x). Da f(x) ≥ 0 auf [0; 2] ist, gilt A = ∫₀² x e^(−x) dx = F(2) − F(0) = −3e^(−2) − (−1) = 1 − 3e^(−2) ≈ 0,594. Für f(x) = ln(x)/x auf [1; e] liefert die Substitution u = ln x mit du = dx/x die Stammfunktion F(x) = (ln x)²/2. Die Fläche ist ∫₁^(e) ln(x)/x dx = [ (ln x)²/2 ]₁^(e) = 1/2 − 0 = 0,5. Für das unbestimmte Integral ∫ x²·e^(−x) dx bestätigt man durch Ableiten von −(x² + 2x + 2)e^(−x): Die Ableitung ergibt (−(2x + 2) + x² + 2x + 2)e^(−x) = x²·e^(−x)."
         }
       ]
     },
     {
-      "id": "01M9TX2R1D4QGC3G25BPKSMCJZ",
-      "atom_uri": "urn:zam:atom:01M9TX2R1D4QGC3G25BPKSMCJZ",
+      "id": "01M9TZM42V5DHB08K4PE00M7D4",
+      "atom_uri": "urn:zam:atom:01M9TZM42V5DHB08K4PE00M7D4",
       "namespace": "zam-academy-mathematik-fos-13",
       "slug": "mfos13-n10-verknuepfte-grenzwerte-modell",
       "title": "Grenzwerte, Asymptoten und Modellanpassung",
@@ -3295,7 +3295,7 @@
       "source_link": "https://academy.zam-os.org/mathematik-fos-13/#lesson=n10-verknuepfte-grenzwerte-modell",
       "prerequisites": [
         {
-          "atom_id": "01M9TX2R1D5S0JMVSRVYR2353G"
+          "atom_id": "01M9TZM42VSD7SCQ3STQKV7M82"
         }
       ],
       "curricula": [
@@ -3318,7 +3318,7 @@
       ],
       "practice_items": [
         {
-          "id": "01M9TX2R1DA6N9DHJF1PCA48E0",
+          "id": "01M9TZM42V056FXZ1N2MKVQJ9Y",
           "slug": "mfos13-n10-verknuepfte-grenzwerte-modell-1",
           "language": "de",
           "tier": "tier1_fast",
@@ -3338,7 +3338,7 @@
           "sample_solution": "Für große t dominiert die fallende Exponentialfunktion e^(−bt) gegenüber dem linearen Faktor t. Daher strebt das Produkt t·e^(−bt) gegen 0."
         },
         {
-          "id": "01M9TX2R1DAT8H6KCEVJDENC5F",
+          "id": "01M9TZM42VC4J7760DDV3AWV00",
           "slug": "mfos13-n10-verknuepfte-grenzwerte-modell-2",
           "language": "de",
           "tier": "tier1_fast",
@@ -3366,10 +3366,10 @@
             ],
             "correct_index": 0
           },
-          "sample_solution": "Grenzwert mit Dominanz: Grenzwert t gegen unendlich von t·e^(−bt) = 0 für b > 0. e-Funktion dominiert den polynomialen Faktor."
+          "sample_solution": "Die Formel „Grenzwert mit Dominanz“ lautet: Grenzwert t gegen unendlich von t·e^(−bt) = 0 für b > 0. E-Funktion dominiert den polynomialen Faktor."
         },
         {
-          "id": "01M9TX2R1DJW30XZTBC564M126",
+          "id": "01M9TZM42V85XBHNX175975A1Y",
           "slug": "mfos13-n10-verknuepfte-grenzwerte-modell-3",
           "language": "de",
           "tier": "tier2_transfer",
@@ -3378,13 +3378,13 @@
           "question": "Welcher Merksatz und welches Vorgehen passen zu „Grenzwerte, Asymptoten und Modellanpassung“?",
           "concept": "Ränder der Definitionsmenge mit Limesschreibweise und Dominanzregeln untersuchen, Asymptoten angeben und ein Modell durch Anpassen von höchstens zwei Parametern und Prüfen der Sachbedingungen beurteilen.",
           "materiality": "material",
-          "sample_solution": "Ränder der Definitionsmenge mit Limesschreibweise und Dominanzregeln untersuchen, Asymptoten angeben und ein Modell durch Anpassen von höchstens zwei Parametern und Prüfen der Sachbedingungen beurteilen.\n\nBeispiel: Der Wirkstoffspiegel nach einer Tablette wird durch f(t) = a·t·e^(−bt) mit t ≥ 0 modelliert (t in Stunden, f in mg/l). Nach 1 Stunde werden 2 mg/l gemessen, nach 4 Stunden noch 0,5 mg/l. Aus f(1) = a·e^(−b) = 2 und f(4) = 4a·e^(−4b) = 0,5 folgt durch Division 4·e^(−3b) = 0,25, also e^(−3b) = 0,0625 und b = ln 16 / 3 ≈ 0,924. Dann ist a = 2·e^(b) ≈ 5,04. Das Modell f(t) = 5,04·t·e^(−0,924t) hat den Grenzwert lim_(t→∞) f(t) = 0, denn die e-Funktion dominiert t. Die maximale Konzentration liegt dort, wo f′(t) = a(1 − bt)e^(−bt) = 0 ist, also bei t = 1/b ≈ 1,08 Stunden, mit f(1/b) = a/(b·e) ≈ 2,01 mg/l. Das Langzeitverhalten f(t) → 0 ist sachlich sinnvoll, weil der Wirkstoff abgebaut wird."
+          "sample_solution": "Merksatz: Ränder der Definitionsmenge mit Limesschreibweise und Dominanzregeln untersuchen, Asymptoten angeben und ein Modell durch Anpassen von höchstens zwei Parametern und Prüfen der Sachbedingungen beurteilen.\n\nBeispiel: Der Wirkstoffspiegel nach einer Tablette wird durch f(t) = a·t·e^(−bt) mit t ≥ 0 modelliert (t in Stunden, f in mg/l). Nach 1 Stunde werden 2 mg/l gemessen, nach 4 Stunden noch 0,5 mg/l. Aus f(1) = a·e^(−b) = 2 und f(4) = 4a·e^(−4b) = 0,5 folgt durch Division 4·e^(−3b) = 0,25, also e^(−3b) = 0,0625 und b = ln 16 / 3 ≈ 0,924. Dann ist a = 2·e^(b) ≈ 5,04. Das Modell f(t) = 5,04·t·e^(−0,924t) hat den Grenzwert lim_t→∞ f(t) = 0, denn die e-Funktion dominiert t. Die maximale Konzentration liegt dort, wo f′(t) = a(1 − bt)e^(−bt) = 0 ist, also bei t = 1/b ≈ 1,08 Stunden, mit f(1/b) = a/(b·e) ≈ 2,01 mg/l. Das Langzeitverhalten f(t) → 0 ist sachlich sinnvoll, weil der Wirkstoff abgebaut wird."
         }
       ]
     },
     {
-      "id": "01M9TX2R1DGEWDTR3R3B4Y0EW4",
-      "atom_uri": "urn:zam:atom:01M9TX2R1DGEWDTR3R3B4Y0EW4",
+      "id": "01M9TZM42VAAC9CFDW37VM82E4",
+      "atom_uri": "urn:zam:atom:01M9TZM42VAAC9CFDW37VM82E4",
       "namespace": "zam-academy-mathematik-fos-13",
       "slug": "mfos13-n11-punkte-schraegbild-symmetrie",
       "title": "Punkte im Raum, Schrägbild und Symmetrie",
@@ -3394,7 +3394,7 @@
       "source_link": "https://academy.zam-os.org/mathematik-fos-13/#lesson=n11-punkte-schraegbild-symmetrie",
       "prerequisites": [
         {
-          "atom_id": "01M9TX2R1D4QGC3G25BPKSMCJZ"
+          "atom_id": "01M9TZM42V5DHB08K4PE00M7D4"
         }
       ],
       "curricula": [
@@ -3417,7 +3417,7 @@
       ],
       "practice_items": [
         {
-          "id": "01M9TX2R1DKP3X8CSJ30KENE4P",
+          "id": "01M9TZM42VK01SVK06N1GG8FTS",
           "slug": "mfos13-n11-punkte-schraegbild-symmetrie-1",
           "language": "de",
           "tier": "tier1_fast",
@@ -3437,7 +3437,7 @@
           "sample_solution": "Bei P sind x = 0 und z = 0, während y = 4 ist. Alle Punkte mit dieser Eigenschaft liegen auf der y-Achse."
         },
         {
-          "id": "01M9TX2R1DVK0SC978ZX99053E",
+          "id": "01M9TZM42V74RVNAHP0KVZ5K9T",
           "slug": "mfos13-n11-punkte-schraegbild-symmetrie-2",
           "language": "de",
           "tier": "tier1_fast",
@@ -3465,10 +3465,10 @@
             ],
             "correct_index": 0
           },
-          "sample_solution": "Punkt im Raum: P(x | y | z). x-, y- und z-Koordinate."
+          "sample_solution": "Die Formel „Punkt im Raum“ lautet: P(x | y | z). X-, y- und z-Koordinate."
         },
         {
-          "id": "01M9TX2R1DNGEEJYF0X5DBPF8C",
+          "id": "01M9TZM42VVZ3P9G8730KQ8FSG",
           "slug": "mfos13-n11-punkte-schraegbild-symmetrie-3",
           "language": "de",
           "tier": "tier2_transfer",
@@ -3477,13 +3477,13 @@
           "question": "Welcher Merksatz und welches Vorgehen passen zu „Punkte im Raum, Schrägbild und Symmetrie“?",
           "concept": "Koordinaten sagen die Lage: zwei Nullen bedeutet auf einer Achse, eine Null bedeutet in einer Koordinatenebene. Symmetrie: Vorzeichen gezielt umkehren – Ursprung alle drei, Achse zwei, Ebene eine Koordinate.",
           "materiality": "material",
-          "sample_solution": "Koordinaten sagen die Lage: zwei Nullen bedeutet auf einer Achse, eine Null bedeutet in einer Koordinatenebene. Symmetrie: Vorzeichen gezielt umkehren – Ursprung alle drei, Achse zwei, Ebene eine Koordinate.\n\nBeispiel: Der Punkt P(2 | −1 | 3) hat alle drei Koordinaten ungleich null und liegt damit in keiner Koordinatenebene. Der Punkt A(0 | 0 | 4) liegt auf der z-Achse, B(0 | 2 | 0) auf der y-Achse und C(3 | −1 | 0) in der xy-Ebene. Spiegelt man P am Ursprung, entsteht P*(−2 | 1 | −3). Die Spiegelung an der x-Achse ergibt P₁(2 | 1 | −3), die Spiegelung an der xz-Ebene (y = 0) ergibt P₂(2 | 1 | 3). Das Dreieck mit den Punkten O(0 | 0 | 0), A(2 | 0 | 0) und B(0 | 1 | 0) liegt in der xy-Ebene; im Schrägbild wird O mit A auf der waagrechten x-Achse und B auf der schrägen y-Achse verbunden."
+          "sample_solution": "Merksatz: Koordinaten sagen die Lage: zwei Nullen bedeutet auf einer Achse, eine Null bedeutet in einer Koordinatenebene. Symmetrie: Vorzeichen gezielt umkehren – Ursprung alle drei, Achse zwei, Ebene eine Koordinate.\n\nBeispiel: Der Punkt P(2 | −1 | 3) hat alle drei Koordinaten ungleich null und liegt damit in keiner Koordinatenebene. Der Punkt A(0 | 0 | 4) liegt auf der z-Achse, B(0 | 2 | 0) auf der y-Achse und C(3 | −1 | 0) in der xy-Ebene. Spiegelt man P am Ursprung, entsteht P*(−2 | 1 | −3). Die Spiegelung an der x-Achse ergibt P₁(2 | 1 | −3), die Spiegelung an der xz-Ebene (y = 0) ergibt P₂(2 | 1 | 3). Das Dreieck mit den Punkten O(0 | 0 | 0), A(2 | 0 | 0) und B(0 | 1 | 0) liegt in der xy-Ebene; im Schrägbild wird O mit A auf der waagrechten x-Achse und B auf der schrägen y-Achse verbunden."
         }
       ]
     },
     {
-      "id": "01M9TX2R1DMGB3YWQW0QCPMR1H",
-      "atom_uri": "urn:zam:atom:01M9TX2R1DMGB3YWQW0QCPMR1H",
+      "id": "01M9TZM42VAZDHX1C7DEBG6NCH",
+      "atom_uri": "urn:zam:atom:01M9TZM42VAZDHX1C7DEBG6NCH",
       "namespace": "zam-academy-mathematik-fos-13",
       "slug": "mfos13-n12-vektoren-betrag-ortsvektoren",
       "title": "Vektoren, Betrag und Ortsvektoren",
@@ -3493,7 +3493,7 @@
       "source_link": "https://academy.zam-os.org/mathematik-fos-13/#lesson=n12-vektoren-betrag-ortsvektoren",
       "prerequisites": [
         {
-          "atom_id": "01M9TX2R1DGEWDTR3R3B4Y0EW4"
+          "atom_id": "01M9TZM42VAAC9CFDW37VM82E4"
         }
       ],
       "curricula": [
@@ -3516,7 +3516,7 @@
       ],
       "practice_items": [
         {
-          "id": "01M9TX2R1D92B5919E20MCRWY6",
+          "id": "01M9TZM42VHQ13CHXC8DQJHAHJ",
           "slug": "mfos13-n12-vektoren-betrag-ortsvektoren-1",
           "language": "de",
           "tier": "tier1_fast",
@@ -3536,7 +3536,7 @@
           "sample_solution": "Der Betrag ist die Wurzel aus der Summe der Quadrate der Komponenten: √(3² + 0² + 4²) = √25 = 5."
         },
         {
-          "id": "01M9TX2R1DARAMR0BB851QJV8E",
+          "id": "01M9TZM42V7TVDQNR9WPFRJ0R1",
           "slug": "mfos13-n12-vektoren-betrag-ortsvektoren-2",
           "language": "de",
           "tier": "tier1_fast",
@@ -3564,10 +3564,10 @@
             ],
             "correct_index": 0
           },
-          "sample_solution": "Betrag eines Raumvektors: |a⃗| = Wurzel aus x² + y² + z². Länge des Vektors a→ = (x; y; z)."
+          "sample_solution": "Die Formel „Betrag eines Raumvektors“ lautet: |a⃗| = Wurzel aus x² + y² + z². Länge des Vektors a→ = (x; y; z)."
         },
         {
-          "id": "01M9TX2R1DJ888CXAAKNJP8V00",
+          "id": "01M9TZM42VVQH536T12YVDVAB9",
           "slug": "mfos13-n12-vektoren-betrag-ortsvektoren-3",
           "language": "de",
           "tier": "tier2_transfer",
@@ -3576,13 +3576,13 @@
           "question": "Welcher Merksatz und welches Vorgehen passen zu „Vektoren, Betrag und Ortsvektoren“?",
           "concept": "Betrag im Raum: |a→| = √(x² + y² + z²). Ortsvektor OP→ = (x; y; z); Verbindungsvektor PQ→ = q→ − p→; Einheitsvektor e→ = a→/|a→|.",
           "materiality": "material",
-          "sample_solution": "Betrag im Raum: |a→| = √(x² + y² + z²). Ortsvektor OP→ = (x; y; z); Verbindungsvektor PQ→ = q→ − p→; Einheitsvektor e→ = a→/|a→|.\n\nBeispiel: Für a→ = (2; −1; 2) ist |a→| = √(2² + (−1)² + 2²) = √(4 + 1 + 4) = √9 = 3. Der Vektor ist also 3 Einheiten lang. Der Einheitsvektor in Richtung a→ ist e→ = (1/3)·a→ = (2/3; −1/3; 2/3) mit Betrag 1. Für die Punkte P(1 | 2 | 0) und Q(3 | −1 | 4) ist der Verbindungsvektor PQ→ = Q − P = (2; −3; 4) und der Abstand |PQ→| = √(4 + 9 + 16) = √29 ≈ 5,39. Der Ortsvektor von P ist p→ = (1; 2; 0) mit |p→| = √5 ≈ 2,24."
+          "sample_solution": "Merksatz: Betrag im Raum: |a→| = √(x² + y² + z²). Ortsvektor OP→ = (x; y; z); Verbindungsvektor PQ→ = q→ − p→; Einheitsvektor e→ = a→/|a→|.\n\nBeispiel: Für a→ = (2; −1; 2) ist |a→| = √(2² + (−1)² + 2²) = √(4 + 1 + 4) = √9 = 3. Der Vektor ist also 3 Einheiten lang. Der Einheitsvektor in Richtung a→ ist e→ = (1/3)·a→ = (2/3; −1/3; 2/3) mit Betrag 1. Für die Punkte P(1 | 2 | 0) und Q(3 | −1 | 4) ist der Verbindungsvektor PQ→ = Q − P = (2; −3; 4) und der Abstand |PQ→| = √(4 + 9 + 16) = √29 ≈ 5,39. Der Ortsvektor von P ist p→ = (1; 2; 0) mit |p→| = √5 ≈ 2,24."
         }
       ]
     },
     {
-      "id": "01M9TX2R1DMYQ7QP0C7TR765SX",
-      "atom_uri": "urn:zam:atom:01M9TX2R1DMYQ7QP0C7TR765SX",
+      "id": "01M9TZM42VVH62NFSBCBDQQ3ES",
+      "atom_uri": "urn:zam:atom:01M9TZM42VVH62NFSBCBDQQ3ES",
       "namespace": "zam-academy-mathematik-fos-13",
       "slug": "mfos13-n13-linearkombination-lage",
       "title": "Linearkombinationen und Lage von Vektoren",
@@ -3592,7 +3592,7 @@
       "source_link": "https://academy.zam-os.org/mathematik-fos-13/#lesson=n13-linearkombination-lage",
       "prerequisites": [
         {
-          "atom_id": "01M9TX2R1DMGB3YWQW0QCPMR1H"
+          "atom_id": "01M9TZM42VAZDHX1C7DEBG6NCH"
         }
       ],
       "curricula": [
@@ -3615,7 +3615,7 @@
       ],
       "practice_items": [
         {
-          "id": "01M9TX2R1D3ZRH8QAYWB30Z3SY",
+          "id": "01M9TZM42VHEE5R2BXGMR7DTYX",
           "slug": "mfos13-n13-linearkombination-lage-1",
           "language": "de",
           "tier": "tier1_fast",
@@ -3635,7 +3635,7 @@
           "sample_solution": "Eine Linearkombination von a→ und b→ ist jede Summe r·a→ + s·b→ mit beliebigen reellen Skalaren r und s."
         },
         {
-          "id": "01M9TX2R1D12M2HV8V5S8P5A38",
+          "id": "01M9TZM42V2X0QEBQ7GRRMB2MP",
           "slug": "mfos13-n13-linearkombination-lage-2",
           "language": "de",
           "tier": "tier1_fast",
@@ -3663,10 +3663,10 @@
             ],
             "correct_index": 0
           },
-          "sample_solution": "Skalare Multiplikation: r·(x; y; z) = (rx; ry; rz). r ∈ ℝ."
+          "sample_solution": "Die Formel „Skalare Multiplikation“ lautet: r·(x; y; z) = (rx; ry; rz). R ∈ ℝ."
         },
         {
-          "id": "01M9TX2R1DHBYB73GFWRNBZAXJ",
+          "id": "01M9TZM42VFHC5Y5R6V5GNQBBA",
           "slug": "mfos13-n13-linearkombination-lage-3",
           "language": "de",
           "tier": "tier2_transfer",
@@ -3675,13 +3675,13 @@
           "question": "Welcher Merksatz und welches Vorgehen passen zu „Linearkombinationen und Lage von Vektoren“?",
           "concept": "Linearkombination koordinatenweise bilden. Kollinear: Vektor ist Vielfaches des anderen. Linearkombination prüfen heißt: Ansatz mit Skalaren aufstellen und das Gleichungssystem lösen.",
           "materiality": "material",
-          "sample_solution": "Linearkombination koordinatenweise bilden. Kollinear: Vektor ist Vielfaches des anderen. Linearkombination prüfen heißt: Ansatz mit Skalaren aufstellen und das Gleichungssystem lösen.\n\nBeispiel: Gegeben sind a→ = (1; 2; 0), b→ = (0; 1; 3) und c→ = (2; 5; 3). Es gilt 2·a→ + 1·b→ = (2; 4; 0) + (0; 1; 3) = (2; 5; 3) = c→. Also ist c→ eine Linearkombination von a→ und b→ (mit den Skalaren 2 und 1). Dagegen ist d→ = (1; 0; 1) nicht als r·a→ + s·b→ darstellbar: Aus x = 1 folgt r = 1, aus z = 1 folgt 3s = 1, also s = 1/3; dann wäre die y-Komponente r + s = 1 + 1/3 = 4/3, nicht 0. Die Vektoren (2; 4; 6) und (−1; −2; −3) sind kollinear, denn (2; 4; 6) = −2·(−1; −2; −3). Die Vektoren a→, b→ und c→ sind komplanar, weil c→ in der von a→ und b→ aufgespannten Ebene liegt."
+          "sample_solution": "Merksatz: Linearkombination koordinatenweise bilden. Kollinear: Vektor ist Vielfaches des anderen. Linearkombination prüfen heißt: Ansatz mit Skalaren aufstellen und das Gleichungssystem lösen.\n\nBeispiel: Gegeben sind a→ = (1; 2; 0), b→ = (0; 1; 3) und c→ = (2; 5; 3). Es gilt 2·a→ + 1·b→ = (2; 4; 0) + (0; 1; 3) = (2; 5; 3) = c→. Also ist c→ eine Linearkombination von a→ und b→ (mit den Skalaren 2 und 1). Dagegen ist d→ = (1; 0; 1) nicht als r·a→ + s·b→ darstellbar: Aus x = 1 folgt r = 1, aus z = 1 folgt 3s = 1, also s = 1/3; dann wäre die y-Komponente r + s = 1 + 1/3 = 4/3, nicht 0. Die Vektoren (2; 4; 6) und (−1; −2; −3) sind kollinear, denn (2; 4; 6) = −2·(−1; −2; −3). Die Vektoren a→, b→ und c→ sind komplanar, weil c→ in der von a→ und b→ aufgespannten Ebene liegt."
         }
       ]
     },
     {
-      "id": "01M9TX2R1DY1ZRWKTN9T9JFSFK",
-      "atom_uri": "urn:zam:atom:01M9TX2R1DY1ZRWKTN9T9JFSFK",
+      "id": "01M9TZM42VGM4KJMAJPMPMW703",
+      "atom_uri": "urn:zam:atom:01M9TZM42VGM4KJMAJPMPMW703",
       "namespace": "zam-academy-mathematik-fos-13",
       "slug": "mfos13-n14-lgs-loesen-sachkontext",
       "title": "Lineare Gleichungssysteme und Sachsituationen",
@@ -3691,7 +3691,7 @@
       "source_link": "https://academy.zam-os.org/mathematik-fos-13/#lesson=n14-lgs-loesen-sachkontext",
       "prerequisites": [
         {
-          "atom_id": "01M9TX2R1DMYQ7QP0C7TR765SX"
+          "atom_id": "01M9TZM42VVH62NFSBCBDQQ3ES"
         }
       ],
       "curricula": [
@@ -3714,7 +3714,7 @@
       ],
       "practice_items": [
         {
-          "id": "01M9TX2R1DE3B42VFRDPSJB7AT",
+          "id": "01M9TZM42VYYJB2ZEJKX97GAJW",
           "slug": "mfos13-n14-lgs-loesen-sachkontext-1",
           "language": "de",
           "tier": "tier1_fast",
@@ -3734,7 +3734,7 @@
           "sample_solution": "Die Zeile (0 0 0 | 5) bedeutet 0·x + 0·y + 0·z = 5, also 0 = 5. Das ist ein Widerspruch; das Gleichungssystem hat keine Lösung."
         },
         {
-          "id": "01M9TX2R1D693DBCT9P87ZGHWA",
+          "id": "01M9TZM42VA3M6T9R1KNAQB6FH",
           "slug": "mfos13-n14-lgs-loesen-sachkontext-2",
           "language": "de",
           "tier": "tier1_fast",
@@ -3762,10 +3762,10 @@
             ],
             "correct_index": 0
           },
-          "sample_solution": "Erweiterte Koeffizientenmatrix: [A | b] erweiterte Koeffizientenmatrix. Koeffizienten der Unbekannten links, rechte Seite rechts."
+          "sample_solution": "Die Formel „Erweiterte Koeffizientenmatrix“ lautet: [A | b] erweiterte Koeffizientenmatrix. Koeffizienten der Unbekannten links, rechte Seite rechts."
         },
         {
-          "id": "01M9TX2R1D3KEW4JMQG7PX9Z8G",
+          "id": "01M9TZM42V3HFZ1MX6SJHTBV4B",
           "slug": "mfos13-n14-lgs-loesen-sachkontext-3",
           "language": "de",
           "tier": "tier2_transfer",
@@ -3774,13 +3774,13 @@
           "question": "Welcher Merksatz und welches Vorgehen passen zu „Lineare Gleichungssysteme und Sachsituationen“?",
           "concept": "LGS aufstellen, als erweiterte Koeffizientenmatrix schreiben und mit dem Gauß-Verfahren auf Stufenform bringen. Lösungsfall benennen (eindeutig, keine, unendlich viele) und im Sachkontext mit Einheiten prüfen.",
           "materiality": "material",
-          "sample_solution": "LGS aufstellen, als erweiterte Koeffizientenmatrix schreiben und mit dem Gauß-Verfahren auf Stufenform bringen. Lösungsfall benennen (eindeutig, keine, unendlich viele) und im Sachkontext mit Einheiten prüfen.\n\nBeispiel: Gesucht sind zwei Zahlen x und y mit x + 2y = 7 und 3x − y = 7. Aus der ersten Gleichung folgt x = 7 − 2y. Einsetzen in die zweite liefert 3(7 − 2y) − y = 7, also 21 − 6y − y = 7 und −7y = −14, also y = 2. Dann ist x = 7 − 4 = 3. Die Lösung ist (x | y) = (3 | 2). Mit dem Gauß-Verfahren lautet die erweiterte Matrix [[1, 2 | 7], [3, −1 | 7]]. Zweite Zeile minus 3-mal erste ergibt [[1, 2 | 7], [0, −7 | −14]], also y = 2 und x = 3. Ein Mischungsbeispiel: Aus zwei Sorten zu 4 Euro/kg und 7 Euro/kg sollen 20 kg einer Mischung zu 5,50 Euro/kg entstehen. Mit x kg der ersten und y kg der zweiten Sorte gilt x + y = 20 und 4x + 7y = 5,50·20 = 110. Daraus folgt 4(20 − y) + 7y = 110, also 80 + 3y = 110 und y = 10, x = 10. Es werden je 10 kg gemischt."
+          "sample_solution": "Merksatz: LGS aufstellen, als erweiterte Koeffizientenmatrix schreiben und mit dem Gauß-Verfahren auf Stufenform bringen. Lösungsfall benennen (eindeutig, keine, unendlich viele) und im Sachkontext mit Einheiten prüfen.\n\nBeispiel: Gesucht sind zwei Zahlen x und y mit x + 2y = 7 und 3x − y = 7. Aus der ersten Gleichung folgt x = 7 − 2y. Einsetzen in die zweite liefert 3(7 − 2y) − y = 7, also 21 − 6y − y = 7 und −7y = −14, also y = 2. Dann ist x = 7 − 4 = 3. Die Lösung ist (x | y) = (3 | 2). Mit dem Gauß-Verfahren lautet die erweiterte Matrix [[1, 2 | 7], [3, −1 | 7]]. Zweite Zeile minus 3-mal erste ergibt [[1, 2 | 7], [0, −7 | −14]], also y = 2 und x = 3. Ein Mischungsbeispiel: Aus zwei Sorten zu 4 Euro/kg und 7 Euro/kg sollen 20 kg einer Mischung zu 5,50 Euro/kg entstehen. Mit x kg der ersten und y kg der zweiten Sorte gilt x + y = 20 und 4x + 7y = 5,50·20 = 110. Daraus folgt 4(20 − y) + 7y = 110, also 80 + 3y = 110 und y = 10, x = 10. Es werden je 10 kg gemischt."
         }
       ]
     },
     {
-      "id": "01M9TX2R1DZ46QVFH0WH8RDKBT",
-      "atom_uri": "urn:zam:atom:01M9TX2R1DZ46QVFH0WH8RDKBT",
+      "id": "01M9TZM42VGE9TVQ31RF47848T",
+      "atom_uri": "urn:zam:atom:01M9TZM42VGE9TVQ31RF47848T",
       "namespace": "zam-academy-mathematik-fos-13",
       "slug": "mfos13-n15-skalarprodukt-winkel-parameter",
       "title": "Skalarprodukt, Winkel und Parameter",
@@ -3790,7 +3790,7 @@
       "source_link": "https://academy.zam-os.org/mathematik-fos-13/#lesson=n15-skalarprodukt-winkel-parameter",
       "prerequisites": [
         {
-          "atom_id": "01M9TX2R1DY1ZRWKTN9T9JFSFK"
+          "atom_id": "01M9TZM42VGM4KJMAJPMPMW703"
         }
       ],
       "curricula": [
@@ -3813,7 +3813,7 @@
       ],
       "practice_items": [
         {
-          "id": "01M9TX2R1DG7YXEKQMSMX694WG",
+          "id": "01M9TZM42V4A106S43BXWC6VC5",
           "slug": "mfos13-n15-skalarprodukt-winkel-parameter-1",
           "language": "de",
           "tier": "tier1_fast",
@@ -3833,7 +3833,7 @@
           "sample_solution": "Das Skalarprodukt ist t·2 + 1·t + 0·0 = 3t. Orthogonalität verlangt 3t = 0, also t = 0. Für t = 0 ist a→ = (0; 1; 0) und b→ = (2; 0; 0)."
         },
         {
-          "id": "01M9TX2R1DXF9M40P4E6QPWPER",
+          "id": "01M9TZM42VM8E18RPXW9QPZZQC",
           "slug": "mfos13-n15-skalarprodukt-winkel-parameter-2",
           "language": "de",
           "tier": "tier1_fast",
@@ -3861,10 +3861,10 @@
             ],
             "correct_index": 0
           },
-          "sample_solution": "Skalarprodukt: a⃗ · b⃗ = xu + yv + zw. für a→ = (x; y; z), b→ = (u; v; w)."
+          "sample_solution": "Die Formel „Skalarprodukt“ lautet: a⃗ · b⃗ = xu + yv + zw. Für a→ = (x; y; z), b→ = (u; v; w)."
         },
         {
-          "id": "01M9TX2R1DYNKPQ63QE4FYBQ3Q",
+          "id": "01M9TZM42V7TSC0S3GBBCBYZPF",
           "slug": "mfos13-n15-skalarprodukt-winkel-parameter-3",
           "language": "de",
           "tier": "tier2_transfer",
@@ -3873,13 +3873,13 @@
           "question": "Welcher Merksatz und welches Vorgehen passen zu „Skalarprodukt, Winkel und Parameter“?",
           "concept": "Skalarprodukt koordinatenweise multiplizieren und addieren. Orthogonal: a→·b→ = 0. Winkel: cos φ = (a→·b→)/(|a→||b→|). Mit linearem Parameter entsteht eine Gleichung in t, die alle gesuchten Werte liefert.",
           "materiality": "material",
-          "sample_solution": "Skalarprodukt koordinatenweise multiplizieren und addieren. Orthogonal: a→·b→ = 0. Winkel: cos φ = (a→·b→)/(|a→||b→|). Mit linearem Parameter entsteht eine Gleichung in t, die alle gesuchten Werte liefert.\n\nBeispiel: Für a→ = (1; 2; −2) und b→ = (2; −1; 0) ist a→·b→ = 1·2 + 2·(−1) + (−2)·0 = 2 − 2 + 0 = 0. Die Vektoren stehen also orthogonal zueinander. Ihre Beträge sind |a→| = √(1 + 4 + 4) = 3 und |b→| = √5, der Winkel beträgt 90°. Für a→ = (2; 0; 0) und b→ = (1; 1; 0) ist a→·b→ = 2 und |a→|·|b→| = 2·√2, also cos φ = 2/(2√2) = 1/√2 ≈ 0,707 und φ = 45°. Mit Parameter: Gesucht sind alle t, für die a→(t) = (t; 1; 2) orthogonal zu b→ = (3; t; −1) ist. a→(t)·b→ = 3t + t − 2 = 4t − 2 = 0 liefert t = 0,5. Für |a→(t)| = 3 gilt t² + 1² + 2² = 9, also t² = 4 und t = ±2."
+          "sample_solution": "Merksatz: Skalarprodukt koordinatenweise multiplizieren und addieren. Orthogonal: a→·b→ = 0. Winkel: cos φ = (a→·b→)/(|a→||b→|). Mit linearem Parameter entsteht eine Gleichung in t, die alle gesuchten Werte liefert.\n\nBeispiel: Für a→ = (1; 2; −2) und b→ = (2; −1; 0) ist a→·b→ = 1·2 + 2·(−1) + (−2)·0 = 2 − 2 + 0 = 0. Die Vektoren stehen also orthogonal zueinander. Ihre Beträge sind |a→| = √(1 + 4 + 4) = 3 und |b→| = √5, der Winkel beträgt 90°. Für a→ = (2; 0; 0) und b→ = (1; 1; 0) ist a→·b→ = 2 und |a→|·|b→| = 2·√2, also cos φ = 2/(2√2) = 1/√2 ≈ 0,707 und φ = 45°. Mit Parameter: Gesucht sind alle t, für die a→(t) = (t; 1; 2) orthogonal zu b→ = (3; t; −1) ist. Aus a→(t)·b→ = 3t + t − 2 = 4t − 2 = 0 folgt t = 0,5. Für |a→(t)| = 3 gilt t² + 1² + 2² = 9, also t² = 4 und t = ±2."
         }
       ]
     },
     {
-      "id": "01M9TX2R1DGCR218GA0NVZD6SZ",
-      "atom_uri": "urn:zam:atom:01M9TX2R1DGCR218GA0NVZD6SZ",
+      "id": "01M9TZM42VV28T8XX1T0XMVV6X",
+      "atom_uri": "urn:zam:atom:01M9TZM42VV28T8XX1T0XMVV6X",
       "namespace": "zam-academy-mathematik-fos-13",
       "slug": "mfos13-n16-kreuzprodukt-parameter",
       "title": "Kreuzprodukt, Flächen und Parameter",
@@ -3889,7 +3889,7 @@
       "source_link": "https://academy.zam-os.org/mathematik-fos-13/#lesson=n16-kreuzprodukt-parameter",
       "prerequisites": [
         {
-          "atom_id": "01M9TX2R1DZ46QVFH0WH8RDKBT"
+          "atom_id": "01M9TZM42VGE9TVQ31RF47848T"
         }
       ],
       "curricula": [
@@ -3912,7 +3912,7 @@
       ],
       "practice_items": [
         {
-          "id": "01M9TX2R1EXQ9V0ZWJQRECAVJY",
+          "id": "01M9TZM42VRPE5KXQ78X3BCW5C",
           "slug": "mfos13-n16-kreuzprodukt-parameter-1",
           "language": "de",
           "tier": "tier1_fast",
@@ -3932,7 +3932,7 @@
           "sample_solution": "Der Betrag des Kreuzprodukts entspricht dem Flächeninhalt des von a→ und b→ aufgespannten Parallelogramms; die Dreiecksfläche ist die Hälfte davon."
         },
         {
-          "id": "01M9TX2R1ESB1DCJKBH8Y0TEZZ",
+          "id": "01M9TZM42VRQY1D1HFD93ER57R",
           "slug": "mfos13-n16-kreuzprodukt-parameter-2",
           "language": "de",
           "tier": "tier1_fast",
@@ -3960,10 +3960,10 @@
             ],
             "correct_index": 0
           },
-          "sample_solution": "Kreuzprodukt: a⃗ × b⃗ = (yw − zv; zu − xw; xv − yu). für a→ = (x; y; z), b→ = (u; v; w)."
+          "sample_solution": "Die Formel „Kreuzprodukt“ lautet: a⃗ × b⃗ = (yw − zv; zu − xw; xv − yu). Für a→ = (x; y; z), b→ = (u; v; w)."
         },
         {
-          "id": "01M9TX2R1EJX5WWB9KGE0J77P8",
+          "id": "01M9TZM42VDR524WZ5CK35F3DM",
           "slug": "mfos13-n16-kreuzprodukt-parameter-3",
           "language": "de",
           "tier": "tier2_transfer",
@@ -3972,13 +3972,13 @@
           "question": "Welcher Merksatz und welches Vorgehen passen zu „Kreuzprodukt, Flächen und Parameter“?",
           "concept": "Kreuzprodukt komponentenweise berechnen; es ist orthogonal zu beiden Vektoren. |a→ × b→| ist die Parallelogrammfläche, die Hälfte davon die Dreiecksfläche. Kollinear heißt a→ × b→ = 0→.",
           "materiality": "material",
-          "sample_solution": "Kreuzprodukt komponentenweise berechnen; es ist orthogonal zu beiden Vektoren. |a→ × b→| ist die Parallelogrammfläche, die Hälfte davon die Dreiecksfläche. Kollinear heißt a→ × b→ = 0→.\n\nBeispiel: Für a→ = (1; 2; 0) und b→ = (0; 1; 3) ist a→ × b→ = (2·3 − 0·1; 0·0 − 1·3; 1·1 − 2·0) = (6; −3; 1). Probe: (6; −3; 1)·(1; 2; 0) = 6 − 6 + 0 = 0 und (6; −3; 1)·(0; 1; 3) = 0 − 3 + 3 = 0, also steht der Vektor senkrecht auf beiden. Das Parallelogramm aus a→ und b→ hat die Fläche |a→ × b→| = √(36 + 9 + 1) = √46 ≈ 6,78; ein Dreieck mit diesen Seitenvektoren hat die Fläche √46/2 ≈ 3,39. Mit Parameter: Für a→(t) = (t; 2; 0) und b→ = (1; t; 0) ist a→ × b→ = (0; 0; t² − 2). Kollinear sind sie, wenn t² − 2 = 0, also t = ±√2. Soll das Parallelogramm die Fläche 2 haben, muss |t² − 2| = 2 gelten, also t² = 4 oder t² = 0, das heißt t = ±2 oder t = 0. Bei t = 0 sind beide Vektoren vom Nullvektor verschieden, denn a→(0) = (0; 2; 0) und b→ = (1; 0; 0); die Fläche ist 2, also ist t = 0 zulässig."
+          "sample_solution": "Merksatz: Kreuzprodukt komponentenweise berechnen; es ist orthogonal zu beiden Vektoren. |a→ × b→| ist die Parallelogrammfläche, die Hälfte davon die Dreiecksfläche. Kollinear heißt a→ × b→ = 0→.\n\nBeispiel: Für a→ = (1; 2; 0) und b→ = (0; 1; 3) ist a→ × b→ = (2·3 − 0·1; 0·0 − 1·3; 1·1 − 2·0) = (6; −3; 1). Probe: (6; −3; 1)·(1; 2; 0) = 6 − 6 + 0 = 0 und (6; −3; 1)·(0; 1; 3) = 0 − 3 + 3 = 0, also steht der Vektor senkrecht auf beiden. Das Parallelogramm aus a→ und b→ hat die Fläche |a→ × b→| = √(36 + 9 + 1) = √46 ≈ 6,78; ein Dreieck mit diesen Seitenvektoren hat die Fläche √46/2 ≈ 3,39. Mit Parameter: Für a→(t) = (t; 2; 0) und b→ = (1; t; 0) ist a→ × b→ = (0; 0; t² − 2). Kollinear sind sie, wenn t² − 2 = 0, also t = ±√2. Soll das Parallelogramm die Fläche 2 haben, muss |t² − 2| = 2 gelten, also t² = 4 oder t² = 0, das heißt t = ±2 oder t = 0. Bei t = 0 sind beide Vektoren vom Nullvektor verschieden, denn a→(0) = (0; 2; 0) und b→ = (1; 0; 0); die Fläche ist 2, also ist t = 0 zulässig."
         }
       ]
     },
     {
-      "id": "01M9TX2R1EWRMZB19CF2BGC1F0",
-      "atom_uri": "urn:zam:atom:01M9TX2R1EWRMZB19CF2BGC1F0",
+      "id": "01M9TZM42VVFGX7Q9RMK1V7CAR",
+      "atom_uri": "urn:zam:atom:01M9TZM42VVFGX7Q9RMK1V7CAR",
       "namespace": "zam-academy-mathematik-fos-13",
       "slug": "mfos13-n17-spatprodukt-parameter",
       "title": "Spatprodukt, Volumen und Komplanarität",
@@ -3988,7 +3988,7 @@
       "source_link": "https://academy.zam-os.org/mathematik-fos-13/#lesson=n17-spatprodukt-parameter",
       "prerequisites": [
         {
-          "atom_id": "01M9TX2R1DGCR218GA0NVZD6SZ"
+          "atom_id": "01M9TZM42VV28T8XX1T0XMVV6X"
         }
       ],
       "curricula": [
@@ -4011,7 +4011,7 @@
       ],
       "practice_items": [
         {
-          "id": "01M9TX2R1EPFJGHTEVCG1TJWGT",
+          "id": "01M9TZM42VS2W2YW9EJK3BPSV4",
           "slug": "mfos13-n17-spatprodukt-parameter-1",
           "language": "de",
           "tier": "tier1_fast",
@@ -4031,7 +4031,7 @@
           "sample_solution": "Das Spatprodukt ist das orientierte Volumen des Spats. Ist es null, entartet der Spat zu einer Ebene; die drei Vektoren sind linear abhängig und komplanar."
         },
         {
-          "id": "01M9TX2R1EP35F8FDHJ3WP4YP9",
+          "id": "01M9TZM42V8HGT3M1NBPKCPVBE",
           "slug": "mfos13-n17-spatprodukt-parameter-2",
           "language": "de",
           "tier": "tier1_fast",
@@ -4059,10 +4059,10 @@
             ],
             "correct_index": 0
           },
-          "sample_solution": "Spatprodukt: (a⃗ × b⃗) · c⃗. Determinante der drei Vektoren."
+          "sample_solution": "Die Formel „Spatprodukt“ lautet: (a⃗ × b⃗) · c⃗. Determinante der drei Vektoren."
         },
         {
-          "id": "01M9TX2R1E6BV2YMP33TMD3FEA",
+          "id": "01M9TZM42VV03F19VNR1M4HPP9",
           "slug": "mfos13-n17-spatprodukt-parameter-3",
           "language": "de",
           "tier": "tier2_transfer",
@@ -4071,13 +4071,13 @@
           "question": "Welcher Merksatz und welches Vorgehen passen zu „Spatprodukt, Volumen und Komplanarität“?",
           "concept": "Spatprodukt (a→ × b→)·c→: Betrag ist das Spatvolumen; Pyramide mit Parallelogrammgrundfläche 1/3 davon, Tetraeder 1/6. Komplanar heißt Spatprodukt null.",
           "materiality": "material",
-          "sample_solution": "Spatprodukt (a→ × b→)·c→: Betrag ist das Spatvolumen; Pyramide mit Parallelogrammgrundfläche 1/3 davon, Tetraeder 1/6. Komplanar heißt Spatprodukt null.\n\nBeispiel: Für a→ = (1; 0; 0), b→ = (0; 2; 0) und c→ = (0; 0; 3) ist a→ × b→ = (0; 0; 2) und (a→ × b→)·c→ = 6. Der Spat ist ein Quader mit Volumen 1·2·3 = 6. Eine Pyramide mit derselben Grundfläche und Höhe 3 hat das Volumen 6/3 = 2; ein Tetraeder mit den drei Kanten a→, b→, c→ hat das Volumen 6/6 = 1. Für a→ = (1; 2; 3), b→ = (2; 0; 1) und c→ = (1; 1; 1) ist a→ × b→ = (2·1 − 3·0; 3·2 − 1·1; 1·0 − 2·2) = (2; 5; −4). Dann ist (a→ × b→)·c→ = 2·1 + 5·1 + (−4)·1 = 3. Das Spatvolumen ist 3. Mit Parameter: a→(t) = (t; 1; 1), b→ = (1; 0; 1), c→ = (0; 1; 1). Dann ist b→ × c→ = (−1; −1; 1) und a→(t)·(b→ × c→) = −t − 1 + 1 = −t. Komplanar sind die Vektoren für t = 0. Soll das Spatvolumen 2 betragen, gilt |−t| = 2, also t = 2 oder t = −2."
+          "sample_solution": "Merksatz: Spatprodukt (a→ × b→)·c→: Betrag ist das Spatvolumen; Pyramide mit Parallelogrammgrundfläche 1/3 davon, Tetraeder 1/6. Komplanar heißt Spatprodukt null.\n\nBeispiel: Für a→ = (1; 0; 0), b→ = (0; 2; 0) und c→ = (0; 0; 3) ist a→ × b→ = (0; 0; 2) und (a→ × b→)·c→ = 6. Der Spat ist ein Quader mit Volumen 1·2·3 = 6. Eine Pyramide mit derselben Grundfläche und Höhe 3 hat das Volumen 6/3 = 2; ein Tetraeder mit den drei Kanten a→, b→, c→ hat das Volumen 6/6 = 1. Für a→ = (1; 2; 3), b→ = (2; 0; 1) und c→ = (1; 1; 1) ist a→ × b→ = (2·1 − 3·0; 3·2 − 1·1; 1·0 − 2·2) = (2; 5; −4). Dann ist (a→ × b→)·c→ = 2·1 + 5·1 + (−4)·1 = 3. Das Spatvolumen ist 3. Mit Parameter: a→(t) = (t; 1; 1), b→ = (1; 0; 1), c→ = (0; 1; 1). Dann ist b→ × c→ = (−1; −1; 1) und a→(t)·(b→ × c→) = −t − 1 + 1 = −t. Komplanar sind die Vektoren für t = 0. Soll das Spatvolumen 2 betragen, gilt |−t| = 2, also t = 2 oder t = −2."
         }
       ]
     },
     {
-      "id": "01M9TX2R1EGHKC30PVY0VF7T6B",
-      "atom_uri": "urn:zam:atom:01M9TX2R1EGHKC30PVY0VF7T6B",
+      "id": "01M9TZM42V0KKMH82R6NC5DR4H",
+      "atom_uri": "urn:zam:atom:01M9TZM42V0KKMH82R6NC5DR4H",
       "namespace": "zam-academy-mathematik-fos-13",
       "slug": "mfos13-n18-geraden-ebenen-gleichungen",
       "title": "Geraden und Ebenen im Raum",
@@ -4087,7 +4087,7 @@
       "source_link": "https://academy.zam-os.org/mathematik-fos-13/#lesson=n18-geraden-ebenen-gleichungen",
       "prerequisites": [
         {
-          "atom_id": "01M9TX2R1EWRMZB19CF2BGC1F0"
+          "atom_id": "01M9TZM42VVFGX7Q9RMK1V7CAR"
         }
       ],
       "curricula": [
@@ -4110,7 +4110,7 @@
       ],
       "practice_items": [
         {
-          "id": "01M9TX2R1EY14AF6VVRZ610WN6",
+          "id": "01M9TZM42VBZEHAVEG6HRQS559",
           "slug": "mfos13-n18-geraden-ebenen-gleichungen-1",
           "language": "de",
           "tier": "tier1_fast",
@@ -4130,7 +4130,7 @@
           "sample_solution": "Das Kreuzprodukt u→ × v→ steht senkrecht auf beiden Spannvektoren und damit senkrecht auf der von ihnen aufgespannten Ebene. Es ist daher ein Normalenvektor."
         },
         {
-          "id": "01M9TX2R1E3JYSXW74VDJBPPVQ",
+          "id": "01M9TZM42VRK5PNED7SBRZP4G6",
           "slug": "mfos13-n18-geraden-ebenen-gleichungen-2",
           "language": "de",
           "tier": "tier1_fast",
@@ -4158,10 +4158,10 @@
             ],
             "correct_index": 0
           },
-          "sample_solution": "Gerade in Parameterform: g: x⃗ = p⃗ + t·u⃗. Aufpunkt p→, Richtungsvektor u→ ≠ 0→."
+          "sample_solution": "Die Formel „Gerade in Parameterform“ lautet: g: x⃗ = p⃗ + t·u⃗. Aufpunkt p→, Richtungsvektor u→ ≠ 0→."
         },
         {
-          "id": "01M9TX2R1E7Q4DECC7A2GMS2WP",
+          "id": "01M9TZM42V5FR8XS7KFDCBEZ2A",
           "slug": "mfos13-n18-geraden-ebenen-gleichungen-3",
           "language": "de",
           "tier": "tier2_transfer",
@@ -4170,13 +4170,13 @@
           "question": "Welcher Merksatz und welches Vorgehen passen zu „Geraden und Ebenen im Raum“?",
           "concept": "Gerade: x→ = p→ + t·u→. Ebene: Parameterform mit zwei unabhängigen Spannvektoren, Normalenform (x→ − p→)·n→ = 0 mit n→ = u→ × v→, Koordinatenform n₁x + n₂y + n₃z = d.",
           "materiality": "material",
-          "sample_solution": "Gerade: x→ = p→ + t·u→. Ebene: Parameterform mit zwei unabhängigen Spannvektoren, Normalenform (x→ − p→)·n→ = 0 mit n→ = u→ × v→, Koordinatenform n₁x + n₂y + n₃z = d.\n\nBeispiel: Gegeben ist die Gerade g: x→ = (1; 2; 0) + t·(2; −1; 3). Für t = 1 erhält man den Punkt (3; 1; 3), für t = −1 den Punkt (−1; 3; −3). Die Ebene durch p→ = (0; 1; 2) mit den Spannvektoren u→ = (1; 0; 1) und v→ = (0; 2; 1) hat den Normalenvektor u→ × v→ = (0·1 − 1·2; 1·0 − 1·1; 1·2 − 0·0) = (−2; −1; 2). Also ist die Normalenform (x→ − (0; 1; 2))·(−2; −1; 2) = 0. Ausmultipliziert ergibt sich −2x − y + 2z = −1·1 + 2·2 = 3 beziehungsweise 2x + y − 2z = −3. Probe mit p→: y = 1, z = 2 liefert 0 + 1 − 4 = −3, passt. Der Punkt (3; 1; 3) der Geraden liegt nicht in der Ebene, denn 2·3 + 1 − 2·3 = 1 ≠ −3."
+          "sample_solution": "Merksatz: Gerade: x→ = p→ + t·u→. Ebene: Parameterform mit zwei unabhängigen Spannvektoren, Normalenform (x→ − p→)·n→ = 0 mit n→ = u→ × v→, Koordinatenform n₁x + n₂y + n₃z = d.\n\nBeispiel: Gegeben ist die Gerade g: x→ = (1; 2; 0) + t·(2; −1; 3). Für t = 1 erhält man den Punkt (3; 1; 3), für t = −1 den Punkt (−1; 3; −3). Die Ebene durch p→ = (0; 1; 2) mit den Spannvektoren u→ = (1; 0; 1) und v→ = (0; 2; 1) hat den Normalenvektor u→ × v→ = (0·1 − 1·2; 1·0 − 1·1; 1·2 − 0·0) = (−2; −1; 2). Also ist die Normalenform (x→ − (0; 1; 2))·(−2; −1; 2) = 0. Ausmultipliziert ergibt sich −2x − y + 2z = −1·1 + 2·2 = 3 beziehungsweise 2x + y − 2z = −3. Probe mit p→: y = 1, z = 2 liefert 0 + 1 − 4 = −3, passt. Der Punkt (3; 1; 3) der Geraden liegt nicht in der Ebene, denn 2·3 + 1 − 2·3 = 1 ≠ −3."
         }
       ]
     },
     {
-      "id": "01M9TX2R1E6DQP757W7RHM3TZA",
-      "atom_uri": "urn:zam:atom:01M9TX2R1E6DQP757W7RHM3TZA",
+      "id": "01M9TZM42VM18SA070VYVS0G4Y",
+      "atom_uri": "urn:zam:atom:01M9TZM42VM18SA070VYVS0G4Y",
       "namespace": "zam-academy-mathematik-fos-13",
       "slug": "mfos13-n19-lagebesonderheiten-schnitt",
       "title": "Lagebeziehungen, Schnittmengen und Schnittwinkel",
@@ -4186,7 +4186,7 @@
       "source_link": "https://academy.zam-os.org/mathematik-fos-13/#lesson=n19-lagebesonderheiten-schnitt",
       "prerequisites": [
         {
-          "atom_id": "01M9TX2R1EGHKC30PVY0VF7T6B"
+          "atom_id": "01M9TZM42V0KKMH82R6NC5DR4H"
         }
       ],
       "curricula": [
@@ -4209,7 +4209,7 @@
       ],
       "practice_items": [
         {
-          "id": "01M9TX2R1EEEN4S912GWP0Z5X6",
+          "id": "01M9TZM42VDMPAGQG39M2BRS7B",
           "slug": "mfos13-n19-lagebesonderheiten-schnitt-1",
           "language": "de",
           "tier": "tier1_fast",
@@ -4229,7 +4229,7 @@
           "sample_solution": "Windschief heißt weder parallel noch schneidend. Also dürfen die Richtungsvektoren nicht kollinear sein, und das Gleichsetzen der Geraden liefert keine Lösung."
         },
         {
-          "id": "01M9TX2R1E4BH4DPS70GRXR5DW",
+          "id": "01M9TZM42V33PE78M4TESJW6SH",
           "slug": "mfos13-n19-lagebesonderheiten-schnitt-2",
           "language": "de",
           "tier": "tier1_fast",
@@ -4257,10 +4257,10 @@
             ],
             "correct_index": 0
           },
-          "sample_solution": "Lage zweier Geraden: Kollineare Richtungen bedeuten parallel oder identisch. Lösung: Schnittpunkt; keine Lösung: windschief."
+          "sample_solution": "Die Formel „Lage zweier Geraden“ lautet: Kollineare Richtungen bedeuten parallel oder identisch. Lösung: Schnittpunkt; keine Lösung: windschief."
         },
         {
-          "id": "01M9TX2R1E0Z9VBSPHB5GY6VQ0",
+          "id": "01M9TZM42VERBZ58M8WWV1CY65",
           "slug": "mfos13-n19-lagebesonderheiten-schnitt-3",
           "language": "de",
           "tier": "tier2_transfer",
@@ -4269,13 +4269,13 @@
           "question": "Welcher Merksatz und welches Vorgehen passen zu „Lagebeziehungen, Schnittmengen und Schnittwinkel“?",
           "concept": "Lage untersuchen: Richtungen auf Kollinearität prüfen, dann gleichsetzen beziehungsweise in die Ebenengleichung einsetzen. Schnittwinkel über Beträge von Skalarprodukt und Beträgen berechnen, damit der spitze Winkel entsteht.",
           "materiality": "material",
-          "sample_solution": "Lage untersuchen: Richtungen auf Kollinearität prüfen, dann gleichsetzen beziehungsweise in die Ebenengleichung einsetzen. Schnittwinkel über Beträge von Skalarprodukt und Beträgen berechnen, damit der spitze Winkel entsteht.\n\nBeispiel: Untersuche g: x→ = (1; 0; 2) + t·(1; 1; 0) und h: x→ = (3; 2; 0) + s·(0; 1; 1). Gleichsetzen liefert 1 + t = 3, t = 2 + s und 2 = s. Aus der dritten Gleichung s = 2, dann t = 4, und die erste Gleichung ergibt 1 + 4 = 5 ≠ 3. Es gibt keine Lösung, die Richtungen (1; 1; 0) und (0; 1; 1) sind nicht kollinear, also sind g und h windschief. Dagegen schneiden sich g: x→ = (1; 0; 2) + t·(1; 1; 0) und k: x→ = (3; 4; 2) + s·(0; −1; 0): Aus z = 2 folgt immer 2 = 2; y: t = 4 − s; x: 1 + t = 3, also t = 2 und s = 2. Der Schnittpunkt ist (3; 2; 2). Schnittwinkel von g und k: u→ = (1; 1; 0), v→ = (0; −1; 0), u→·v→ = −1, |u→||v→| = √2, also cos φ = |−1|/√2 ≈ 0,707 und φ = 45°. Für die Ebene E: 2x + y − z = 4 und die Gerade g: x→ = (0; 0; 0) + t·(1; 1; 1) erhält man 2t + t − t = 2t = 4, also t = 2 und den Durchstoßpunkt (2; 2; 2)."
+          "sample_solution": "Merksatz: Lage untersuchen: Richtungen auf Kollinearität prüfen, dann gleichsetzen beziehungsweise in die Ebenengleichung einsetzen. Schnittwinkel über Beträge von Skalarprodukt und Beträgen berechnen, damit der spitze Winkel entsteht.\n\nBeispiel: Untersuche g: x→ = (1; 0; 2) + t·(1; 1; 0) und h: x→ = (3; 2; 0) + s·(0; 1; 1). Gleichsetzen liefert 1 + t = 3, t = 2 + s und 2 = s. Aus der dritten Gleichung s = 2, dann t = 4, und die erste Gleichung ergibt 1 + 4 = 5 ≠ 3. Es gibt keine Lösung, die Richtungen (1; 1; 0) und (0; 1; 1) sind nicht kollinear, also sind g und h windschief. Dagegen schneiden sich g: x→ = (1; 0; 2) + t·(1; 1; 0) und k: x→ = (3; 4; 2) + s·(0; −1; 0): Aus z = 2 folgt immer 2 = 2; y: t = 4 − s; x: 1 + t = 3, also t = 2 und s = 2. Der Schnittpunkt ist (3; 2; 2). Schnittwinkel von g und k: u→ = (1; 1; 0), v→ = (0; −1; 0), u→·v→ = −1, |u→||v→| = √2, also cos φ = |−1|/√2 ≈ 0,707 und φ = 45°. Für die Ebene E: 2x + y − z = 4 und die Gerade g: x→ = (0; 0; 0) + t·(1; 1; 1) erhält man 2t + t − t = 2t = 4, also t = 2 und den Durchstoßpunkt (2; 2; 2)."
         }
       ]
     },
     {
-      "id": "01M9TX2R1EMRHTCPCHXQS6WJQ2",
-      "atom_uri": "urn:zam:atom:01M9TX2R1EMRHTCPCHXQS6WJQ2",
+      "id": "01M9TZM42VZNGF0Z4HTW9RYMP5",
+      "atom_uri": "urn:zam:atom:01M9TZM42VZNGF0Z4HTW9RYMP5",
       "namespace": "zam-academy-mathematik-fos-13",
       "slug": "mfos13-n20-lot-abstand-spiegelung-modell",
       "title": "Lotfußpunkt, Abstand, Spiegelung und Modellierung",
@@ -4285,7 +4285,7 @@
       "source_link": "https://academy.zam-os.org/mathematik-fos-13/#lesson=n20-lot-abstand-spiegelung-modell",
       "prerequisites": [
         {
-          "atom_id": "01M9TX2R1E6DQP757W7RHM3TZA"
+          "atom_id": "01M9TZM42VM18SA070VYVS0G4Y"
         }
       ],
       "curricula": [
@@ -4308,7 +4308,7 @@
       ],
       "practice_items": [
         {
-          "id": "01M9TX2R1EHMAWTFBNZ6FTTKNZ",
+          "id": "01M9TZM42VR75C3JYS6XYC5DVM",
           "slug": "mfos13-n20-lot-abstand-spiegelung-modell-1",
           "language": "de",
           "tier": "tier1_fast",
@@ -4328,7 +4328,7 @@
           "sample_solution": "Setzt man P in die Normalenform ein, erhält man den vorzeichenbehafteten Abstand mal |n→|. Der Betrag geteilt durch |n→| ergibt den Abstand."
         },
         {
-          "id": "01M9TX2R1EK4RM63SQC6RPZSSB",
+          "id": "01M9TZM42V7NSRG3F83CZJ812Z",
           "slug": "mfos13-n20-lot-abstand-spiegelung-modell-2",
           "language": "de",
           "tier": "tier1_fast",
@@ -4356,10 +4356,10 @@
             ],
             "correct_index": 0
           },
-          "sample_solution": "Abstand Punkt–Ebene: d(P,E) = |n₁p₁ + n₂p₂ + n₃p₃ − d| / |n⃗|. E in Koordinatenform n₁x + n₂y + n₃z = d."
+          "sample_solution": "Die Formel „Abstand Punkt–Ebene“ lautet: d(P,E) = |n₁p₁ + n₂p₂ + n₃p₃ − d| / |n⃗|. E in Koordinatenform n₁x + n₂y + n₃z = d."
         },
         {
-          "id": "01M9TX2R1EZQVB76HE1EM141WJ",
+          "id": "01M9TZM42VWN9R0P0VTZ1MQ4RX",
           "slug": "mfos13-n20-lot-abstand-spiegelung-modell-3",
           "language": "de",
           "tier": "tier2_transfer",
@@ -4368,7 +4368,7 @@
           "question": "Welcher Merksatz und welches Vorgehen passen zu „Lotfußpunkt, Abstand, Spiegelung und Modellierung“?",
           "concept": "Abstand Punkt–Ebene: |n→·p→ − d|/|n→|. Lotfußpunkt durch Projektion entlang n→, Spiegelpunkt durch doppelte Projektion. Punkt–Gerade: Lotbedingung (F − P)·u→ = 0 lösen. In Sachsituationen Einheiten und Deutung prüfen.",
           "materiality": "material",
-          "sample_solution": "Abstand Punkt–Ebene: |n→·p→ − d|/|n→|. Lotfußpunkt durch Projektion entlang n→, Spiegelpunkt durch doppelte Projektion. Punkt–Gerade: Lotbedingung (F − P)·u→ = 0 lösen. In Sachsituationen Einheiten und Deutung prüfen.\n\nBeispiel: Gegeben ist die Ebene E: x + y + z = 6 und der Punkt P(1 | 1 | 1). Dann ist n→ = (1; 1; 1), |n→| = √3 und n→·p→ − d = 1 + 1 + 1 − 6 = −3. Der Abstand ist |−3|/√3 = √3 ≈ 1,73. Der Lotfußpunkt ist F = P − (−3/3)·(1; 1; 1) = (1; 1; 1) + (1; 1; 1) = (2; 2; 2). Probe: F liegt in E, denn 2 + 2 + 2 = 6, und PF→ = (1; 1; 1) ist parallel zu n→. Das Spiegelbild von P an E ist S = P − 2·(−3/3)·(1; 1; 1) = (3; 3; 3); der Mittelpunkt von P und S ist F. Für den Abstand des Punktes P(1 | 1 | 1) von der Geraden g: x→ = (0; 0; 0) + t·(1; 0; 0) ist der Lotfußpunkt F(1 | 0 | 0), denn (1; 1; 1) − (1; 0; 0) = (0; 1; 1) steht senkrecht auf (1; 0; 0). Der Abstand ist |PF→| = √2 ≈ 1,41. Ein Dach als Ebene E: z = 4 − 0,5x beschreibt eine Höhe; der Abstand eines Antennenfußpunkts von dieser Ebene wird mit der Abstandsformel berechnet und in Metern gedeutet."
+          "sample_solution": "Merksatz: Abstand Punkt–Ebene: |n→·p→ − d|/|n→|. Lotfußpunkt durch Projektion entlang n→, Spiegelpunkt durch doppelte Projektion. Punkt–Gerade: Lotbedingung (F − P)·u→ = 0 lösen. In Sachsituationen Einheiten und Deutung prüfen.\n\nBeispiel: Gegeben ist die Ebene E: x + y + z = 6 und der Punkt P(1 | 1 | 1). Dann ist n→ = (1; 1; 1), |n→| = √3 und n→·p→ − d = 1 + 1 + 1 − 6 = −3. Der Abstand ist |−3|/√3 = √3 ≈ 1,73. Der Lotfußpunkt ist F = P − (−3/3)·(1; 1; 1) = (1; 1; 1) + (1; 1; 1) = (2; 2; 2). Probe: F liegt in E, denn 2 + 2 + 2 = 6, und PF→ = (1; 1; 1) ist parallel zu n→. Das Spiegelbild von P an E ist S = P − 2·(−3/3)·(1; 1; 1) = (3; 3; 3); der Mittelpunkt von P und S ist F. Für den Abstand des Punktes P(1 | 1 | 1) von der Geraden g: x→ = (0; 0; 0) + t·(1; 0; 0) ist der Lotfußpunkt F(1 | 0 | 0), denn (1; 1; 1) − (1; 0; 0) = (0; 1; 1) steht senkrecht auf (1; 0; 0). Der Abstand ist |PF→| = √2 ≈ 1,41. Ein Dach als Ebene E: z = 4 − 0,5x beschreibt eine Höhe; der Abstand eines Antennenfußpunkts von dieser Ebene wird mit der Abstandsformel berechnet und in Metern gedeutet."
         }
       ]
     }

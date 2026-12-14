@@ -549,6 +549,112 @@ function hypothesisLab(spec: LessonSpec): LabDefinition {
   };
 }
 
+function planeLab(spec: LessonSpec): LabDefinition {
+  const norm = (v: Record<string, number>) => Math.hypot(v.n1, v.n2, v.n3);
+  return {
+    kind: spec.lab.kind,
+    title: `Labor: ${spec.title}`,
+    intro: spec.lab.intro,
+    params: [
+      range("n1", "x-Komponente des Normalenvektors n→", -1, 1, 1, 1, "", 0),
+      range("n2", "y-Komponente des Normalenvektors n→", -1, 1, 1, 0, "", 0),
+      range("n3", "z-Komponente des Normalenvektors n→", -1, 1, 1, 0, "", 0),
+      range("d", "rechte Seite d in n→ · x→ = d", 0, 6, 1, 1, "", 0),
+    ],
+    readouts: [
+      { key: "norm", label: "|n→|", compute: norm },
+      { key: "distanceOrigin", label: "Abstand der Ebene vom Ursprung", emphasis: true, compute: (v) => (norm(v) > 0 ? Math.abs(v.d) / norm(v) : 0) },
+    ],
+    goals: customLabGoals(spec.id) ?? [],
+  };
+}
+
+function linePlaneLab(spec: LessonSpec): LabDefinition {
+  const normU = (v: Record<string, number>) => Math.hypot(v.a, v.b, v.c);
+  const normN = (v: Record<string, number>) => Math.hypot(v.n1, v.n2, v.n3);
+  const dot = (v: Record<string, number>) => v.a * v.n1 + v.b * v.n2 + v.c * v.n3;
+  const crossLen = (v: Record<string, number>) =>
+    Math.hypot(
+      v.b * v.n3 - v.c * v.n2,
+      v.c * v.n1 - v.a * v.n3,
+      v.a * v.n2 - v.b * v.n1,
+    );
+  const angle = (v: Record<string, number>) => {
+    const denom = normU(v) * normN(v);
+    if (denom < 1e-12) return 0;
+    const ratio = Math.min(1, Math.max(0, Math.abs(dot(v)) / denom));
+    return (Math.asin(ratio) * 180) / Math.PI;
+  };
+  return {
+    kind: spec.lab.kind,
+    title: `Labor: ${spec.title}`,
+    intro: spec.lab.intro,
+    params: [
+      range("a", "x-Komponente des Richtungsvektors u→", -2, 2, 1, 1, "", 0),
+      range("b", "y-Komponente des Richtungsvektors u→", -2, 2, 1, 0, "", 0),
+      range("c", "z-Komponente des Richtungsvektors u→", -2, 2, 1, 0, "", 0),
+      range("n1", "x-Komponente des Normalenvektors n→", -2, 2, 1, 1, "", 0),
+      range("n2", "y-Komponente des Normalenvektors n→", -2, 2, 1, 1, "", 0),
+      range("n3", "z-Komponente des Normalenvektors n→", -2, 2, 1, 0, "", 0),
+    ],
+    readouts: [
+      { key: "angle", label: "Schnittwinkel zwischen Gerade und Ebene", emphasis: true, compute: angle, unit: "°" },
+      { key: "dot", label: "u→ · n→", compute: dot },
+      {
+        key: "relation",
+        label: "Lage der Geraden zur Ebene",
+        compute: (v) => {
+          if (normU(v) < 1e-9 || normN(v) < 1e-9) return "nicht definiert";
+          if (Math.abs(dot(v)) < 1e-9) return "parallel zur Ebene";
+          if (crossLen(v) < 1e-9) return "senkrecht zur Ebene";
+          return "schräg schneidend";
+        },
+      },
+    ],
+    goals: customLabGoals(spec.id) ?? [],
+  };
+}
+
+function pointPlaneLab(spec: LessonSpec): LabDefinition {
+  const normN = (v: Record<string, number>) => Math.hypot(v.n1, v.n2, v.n3);
+  const dot = (v: Record<string, number>) => v.n1 * v.p1 + v.n2 * v.p2 + v.n3 * v.p3;
+  const foot = (v: Record<string, number>): [number, number, number] => {
+    const n2 = v.n1 ** 2 + v.n2 ** 2 + v.n3 ** 2;
+    if (n2 < 1e-12) return [v.p1, v.p2, v.p3];
+    const k = dot(v) / n2;
+    return [v.p1 - k * v.n1, v.p2 - k * v.n2, v.p3 - k * v.n3];
+  };
+  const mirror = (v: Record<string, number>): [number, number, number] => {
+    const n2 = v.n1 ** 2 + v.n2 ** 2 + v.n3 ** 2;
+    if (n2 < 1e-12) return [v.p1, v.p2, v.p3];
+    const k = (2 * dot(v)) / n2;
+    return [v.p1 - k * v.n1, v.p2 - k * v.n2, v.p3 - k * v.n3];
+  };
+  return {
+    kind: spec.lab.kind,
+    title: `Labor: ${spec.title}`,
+    intro: spec.lab.intro,
+    params: [
+      range("n1", "x-Komponente des Normalenvektors n→", 1, 2, 1, 1, "", 0),
+      range("n2", "y-Komponente des Normalenvektors n→", -1, 1, 1, 0, "", 0),
+      range("n3", "z-Komponente des Normalenvektors n→", -1, 1, 1, 0, "", 0),
+      range("p1", "x-Koordinate des Punktes P", -2, 2, 1, 1, "", 0),
+      range("p2", "y-Koordinate des Punktes P", -2, 2, 1, 0, "", 0),
+      range("p3", "z-Koordinate des Punktes P", -2, 2, 1, 0, "", 0),
+    ],
+    readouts: [
+      { key: "distance", label: "Abstand des Punktes von der Ebene", emphasis: true, compute: (v) => (normN(v) > 0 ? Math.abs(dot(v)) / normN(v) : 0) },
+      { key: "footX", label: "x-Koordinate des Lotfußpunkts", compute: (v) => foot(v)[0] },
+      { key: "footY", label: "y-Koordinate des Lotfußpunkts", compute: (v) => foot(v)[1] },
+      { key: "footZ", label: "z-Koordinate des Lotfußpunkts", compute: (v) => foot(v)[2] },
+      { key: "mirrorX", label: "x-Koordinate des Spiegelpunktes", compute: (v) => mirror(v)[0] },
+      { key: "mirrorY", label: "y-Koordinate des Spiegelpunktes", compute: (v) => mirror(v)[1] },
+      { key: "mirrorZ", label: "z-Koordinate des Spiegelpunktes", compute: (v) => mirror(v)[2] },
+    ],
+    goals: customLabGoals(spec.id) ?? [],
+  };
+}
+
 function labOf(spec: LessonSpec): LabDefinition {
   switch (spec.lab.kind) {
     case "rational-graph":
@@ -581,6 +687,12 @@ function labOf(spec: LessonSpec): LabDefinition {
       return countLab(spec);
     case "linear-system":
       return linearSystemLab(spec);
+    case "plane-lab":
+      return planeLab(spec);
+    case "line-plane-lab":
+      return linePlaneLab(spec);
+    case "point-plane-lab":
+      return pointPlaneLab(spec);
     case "bernoulli-distribution":
       return bernoulliLab(spec);
     case "random-variable-distribution":
@@ -833,21 +945,47 @@ function customLabGoals(id: string): LabGoal[] | undefined {
   ]);
 
   if (id === "n18-geraden-ebenen-gleichungen") return goals([
-    ["richtung", "Erzeuge einen Richtungsvektor a→ mit drei von null verschiedenen Komponenten.", (v) => v.x !== 0 && v.y !== 0 && v.z !== 0],
-    ["normal", "Erzeuge einen Normalenvektor b→ mit Länge 4.", (v) => Math.abs(vecB(v) - 4) < 1e-9],
-    ["orthogonal", "Stelle Richtung und Normalenvektor orthogonal mit Beträgen mindestens 4 ein.", (v) => Math.abs(dot(v)) < 1e-9 && vecA(v) >= 4 && vecB(v) >= 4],
+    ["xy-parallel", "Wähle einen Normalenvektor mit n1 = 0 und n2 = 0, der nicht der Nullvektor ist.", (v) => v.n1 === 0 && v.n2 === 0 && v.n3 !== 0],
+    ["durch-ursprung", "Wähle d = 0, damit die Ebene durch den Ursprung geht.", (v) => v.d === 0],
+    ["abstand", "Erzeuge einen Abstand der Ebene vom Ursprung über 2,5.", (v) => Math.hypot(v.n1, v.n2, v.n3) > 0 && Math.abs(v.d) / Math.hypot(v.n1, v.n2, v.n3) > 2.5],
   ]);
   if (id === "n19-lagebesonderheiten-schnitt") return goals([
-    ["parallel", "Erzeuge parallele Vektoren ungleich null.", (v) => cross(v) < 1e-9 && vecA(v) > 0 && vecB(v) > 0],
-    ["schnittwinkel", "Erzeuge einen rechten Winkel zwischen Richtungen mit Beträgen mindestens 4.", (v) => Math.abs(dot(v)) < 1e-9 && vecA(v) >= 4 && vecB(v) >= 4],
-    ["schraeg", "Erzeuge einen spitzen Winkel mit Fläche über 8.", (v) => dot(v) > 0 && cross(v) > 8],
+    ["parallel", "Erzeuge eine Gerade parallel zur Ebene: u→ · n→ = 0 bei beiden Vektoren ungleich null.", (v) => {
+      const un = Math.hypot(v.a, v.b, v.c);
+      const nn = Math.hypot(v.n1, v.n2, v.n3);
+      return un > 0 && nn > 0 && Math.abs(v.a * v.n1 + v.b * v.n2 + v.c * v.n3) < 1e-9;
+    }],
+    ["senkrecht", "Erzeuge eine Gerade senkrecht zur Ebene: u→ und n→ sind parallel und ungleich null.", (v) => {
+      const un = Math.hypot(v.a, v.b, v.c);
+      const nn = Math.hypot(v.n1, v.n2, v.n3);
+      const cr = Math.hypot(v.b * v.n3 - v.c * v.n2, v.c * v.n1 - v.a * v.n3, v.a * v.n2 - v.b * v.n1);
+      return un > 0 && nn > 0 && cr < 1e-9;
+    }],
+    ["winkel", "Erzeuge einen Schnittwinkel zwischen 20° und 40°.", (v) => {
+      const un = Math.hypot(v.a, v.b, v.c);
+      const nn = Math.hypot(v.n1, v.n2, v.n3);
+      if (un < 1e-12 || nn < 1e-12) return false;
+      const deg = (Math.asin(Math.min(1, Math.abs(v.a * v.n1 + v.b * v.n2 + v.c * v.n3) / (un * nn))) * 180) / Math.PI;
+      return deg > 20 && deg < 40;
+    }],
   ]);
   if (id === "n20-lot-abstand-spiegelung-modell") return goals([
-    ["lot", "Erzeuge einen Lotvektor b→ orthogonal zu a→ mit Länge 4.", (v) => Math.abs(dot(v)) < 1e-9 && Math.abs(vecB(v) - 4) < 1e-9],
-    ["abstand", "Erzeuge einen Punktvektor a→ mit Länge über 5.", (v) => vecA(v) > 5],
-    ["spiegel", "Erzeuge einen Vorzeichenwechsel in der z-Komponente: z · w < 0.", (v) => v.z * v.w < 0],
+    ["abstand-gross", "Erzeuge einen Abstand des Punktes von der Ebene über 2.", (v) => {
+      const n2 = v.n1 ** 2 + v.n2 ** 2 + v.n3 ** 2;
+      const d = Math.abs(v.n1 * v.p1 + v.n2 * v.p2 + v.n3 * v.p3);
+      return n2 > 0 && d / Math.sqrt(n2) > 2;
+    }],
+    ["lotfuss", "Erzeuge einen Lotfußpunkt mit positiver x-Koordinate.", (v) => {
+      const n2 = v.n1 ** 2 + v.n2 ** 2 + v.n3 ** 2;
+      const fx = v.p1 - ((v.n1 * v.p1 + v.n2 * v.p2 + v.n3 * v.p3) / n2) * v.n1;
+      return fx > 0.1;
+    }],
+    ["spiegel", "Erzeuge einen Spiegelpunkt mit negativer y-Koordinate.", (v) => {
+      const n2 = v.n1 ** 2 + v.n2 ** 2 + v.n3 ** 2;
+      const my = v.p2 - ((2 * (v.n1 * v.p1 + v.n2 * v.p2 + v.n3 * v.p3)) / n2) * v.n2;
+      return my < -0.1;
+    }],
   ]);
-
   return undefined;
 }
 

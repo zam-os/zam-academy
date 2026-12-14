@@ -65,6 +65,6 @@ npm run build
 npm run package:zip
 ```
 
-Der Entwicklungsserver läuft auf Port 5404. `node scripts/check-curriculum.mjs`
+Der Entwicklungsserver läuft auf Port 5409. `node scripts/check-curriculum.mjs`
 prüft alle 97 Kompetenzerwartungen gegen die Snapshots. Die ausführliche Prüfung
 steht in [docs/mathematik-fos-13-coverage.md](../docs/mathematik-fos-13-coverage.md).
