@@ -79,7 +79,7 @@ describe("Grade 12 Fachoberschule package", () => {
 		expect(publication).toMatchObject({
 			schema: 1,
 			status: "ready",
-			version: "0.0",
+			version: "0.1",
 		});
 		expect(STORAGE_KEY).toBe("deutsch_fos12_progress_v1");
 		expect(cell.tile_id).toBe(ZAM_CELL_ID);
