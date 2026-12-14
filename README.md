@@ -108,6 +108,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Französisch 11 Fachoberschule (LehrplanPLUS Bayern, Grundkurs und Aufbaukurs F12/11; [coverage](docs/franzoesisch-fos-11-coverage.md)) | [`franzoesisch-fos-11/`](franzoesisch-fos-11/) | Built by Pages on merge | `zam-academy:franzoesisch-fos-11` |
 | Englisch 11 Fachoberschule (LehrplanPLUS Bayern, gültig ab Schuljahr 2017/18; [coverage](docs/englisch-fos-11-coverage.md)) | [`englisch-fos-11/`](englisch-fos-11/) | Built by Pages on merge | `zam-academy:englisch-fos-11` |
 | Englisch 12 Fachoberschule (LehrplanPLUS Bayern, gültig ab Schuljahr 2018/19; [coverage](docs/englisch-fos-12-coverage.md)) | [`englisch-fos-12/`](englisch-fos-12/) | Built by Pages on merge | `zam-academy:englisch-fos-12` |
+| Grade 12 English, Berufsoberschule (Bavaria, all programmes, [coverage](docs/englisch-bos-12-coverage.md)) | [`englisch-bos-12/`](englisch-bos-12/) | Built by Pages on merge | `zam-academy:englisch-bos-12` |
 | Politik und Gesellschaft 12 Fachoberschule (LehrplanPLUS Bayern, all Ausbildungsrichtungen, Wahlthemen and Wahlmodule; [coverage](docs/politik-fos-12-coverage.md)) | [`politik-fos-12/`](politik-fos-12/) | Built by Pages on merge | `zam-academy:politik-fos-12` |
 | Informatik 12 Fachoberschule (LehrplanPLUS Bayern, both versions of the modular plan: W, IW, S, ABU, G, GH and T, with all Wahlmodule; [coverage](docs/informatik-fos-12-coverage.md)) | [`informatik-fos-12/`](informatik-fos-12/) | Built by Pages on merge | `zam-academy:informatik-fos-12` |
 | Physik 9 Realschule (LehrplanPLUS Bayern) | [`physik-realschule-9/`](physik-realschule-9/) | https://academy.zam-os.org/physik-realschule-9/ | `zam-academy:physik-realschule-9` |
@@ -350,10 +351,11 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Wirtschaft 12 Berufsoberschule: cd wirtschaft-bos-12 (dev server on :5403)
 # Geschichte 11 Fachoberschule: cd geschichte-fos-11 (dev server on :5367)
 # Deutsch 11 Fachoberschule: cd deutsch-fos-11 (dev server on :5368)
-# Deutsch 12 Fachoberschule: cd deutsch-fos-12 (dev server on :5404)
+# Deutsch 12 Fachoberschule: cd deutsch-fos-12 (dev server on :5406)
 # Französisch 11 Fachoberschule: cd franzoesisch-fos-11 (dev server on :5369)
 # Englisch 11 Fachoberschule: cd englisch-fos-11 (dev server on :5370)
 # Englisch 12 Fachoberschule: cd englisch-fos-12 (dev server on :5375)
+# Grade 12 English, Berufsoberschule: cd englisch-bos-12 (dev server on :5404)
 # Deutsch 11 Gymnasium: cd deutsch-gymnasium-11 (dev server on :5361)
 # Deutsch 12/13 Gymnasium: cd deutsch-gymnasium-12 (dev server on :5376)
 # Geography 5 Realschule: cd geographie-realschule-5 (dev server on :5240)
