@@ -240,7 +240,7 @@ const visuals: Record<string, VisualSpec> = {
     caption: "Die Neuordnung Europas unter Napoleon beendete das Alte Reich und machte Bayern zum modernen Flächenstaat.",
     parts: [
       { short: "Säkularisation", tag: "1802/03", detail: "Reichsdeputationshauptschluss hebt geistliche Fürstentümer und Reichsstädte auf; Bayern gewinnt Franken und Schwaben." },
-      { short: "Königreich & Ende HRR", tag: "1806", detail: "Bayern wird Königreich im Rheinbund; Kaiser Franz II. legt die Krone des Heiligen Römischen Reiches nieder." },
+      { short: "Königreich & Ende HRR", tag: "1806", detail: "Bayern wird am 1. Januar 1806 Königreich, tritt im Juli dem Rheinbund bei; Kaiser Franz II. legt die Krone des Heiligen Römischen Reiches nieder." },
       { short: "Reformen Montgelas’", tag: "1799–1817", detail: "Zentrale Verwaltung, Gleichheit vor dem Gesetz, Religionsfreiheit, allgemeines Schulwesen, Abschaffung der Leibeigenschaft." },
       { short: "Verfassungen", tag: "1808 / 1818", detail: "Die Konstitution von 1808 und die Verfassung von 1818 verankern Grundrechte und Ständeversammlung im modernen Bayern." },
     ],
@@ -325,7 +325,7 @@ const visuals: Record<string, VisualSpec> = {
     caption: "Seit 1948 veränderten Kriege, Fluchtbewegungen und Besatzung Grenzen und Lebenswirklichkeiten dauerhaft.",
     parts: [
       { short: "Teilungsplan & 1948", tag: "1947 / 1948", detail: "UN-Resolution 181 schlägt zwei Staaten vor; Staatsgründung Israels am 14. Mai 1948, Krieg mit Nachbarstaaten, Flucht und Vertreibung (Nakba)." },
-      { short: "Sechstagekrieg", tag: "Juni 1967", detail: "Israel erobert Westjordanland, Ost-Jerusalem, Gazastreifen, Sinai und Golanhöhen; Beginn der anhaltenden Besatzung." },
+      { short: "Sechstagekrieg", tag: "Juni 1967", detail: "Israel erobert Westjordanland, Ost-Jerusalem, Gazastreifen, Sinai und Golanhöhen; Beginn der Besatzung palästinensischer Gebiete (Sinai 1979 zurückgegeben)." },
       { short: "Jom-Kippur-Krieg", tag: "Oktober 1973", detail: "Ägypten und Syrien greifen an; schwerer Schock führt später zu Verhandlungen zwischen Israel und Ägypten." },
       { short: "Camp David", tag: "1978 / 1979", detail: "Erster Friedensvertrag zwischen Israel und einem arabischen Staat (Ägypten) gegen Rückgabe der Sinai-Halbinsel." },
     ],
@@ -673,19 +673,14 @@ export function scaleDistortionMetrics(baseline: number): {
   return { baseline: safe, valA, valB, trueRatio, visualRatio, heightA, heightB, assessment };
 }
 
-function renderScaleModel(baseline: number): string {
+export function renderScaleSvg(baseline: number): string {
   const m = scaleDistortionMetrics(baseline);
   const yBase = 176;
   const yTop = 36;
   const barAY = yBase - m.heightA;
   const barBY = yBase - m.heightB;
   const midVal = Math.round((m.baseline + 60) / 2);
-  return `<div class="interactive-model" data-model="scale">
-    <div class="model-head">
-      <strong>Interaktives Labor: Achsen-Verzerrung prüfen</strong>
-      <p>Beide Werte bleiben unverändert (48 % und 52 %). Verschiebe den Beginn der y-Achse und beobachte die Balkenhöhe.</p>
-    </div>
-    <svg class="model-svg" viewBox="0 0 560 220" role="img" aria-label="Balkendiagramm mit y-Achsenstart bei ${m.baseline} Prozent">
+  return `<svg class="model-svg" viewBox="0 0 560 220" role="img" aria-label="Balkendiagramm mit y-Achsenstart bei ${m.baseline} Prozent">
       <line class="svg-axis" x1="76" y1="${yTop}" x2="500" y2="${yTop}" stroke-dasharray="3 4"/>
       <line class="svg-axis" x1="76" y1="${(yTop + yBase) / 2}" x2="500" y2="${(yTop + yBase) / 2}" stroke-dasharray="3 4"/>
       <line class="svg-axis-strong" x1="76" y1="${yTop - 8}" x2="76" y2="${yBase}"/>
@@ -699,72 +694,119 @@ function renderScaleModel(baseline: number): string {
       <text class="svg-bar-val" x="364" y="${(barBY - 8).toFixed(1)}" text-anchor="middle">52 %</text>
       <text class="svg-node-label" x="196" y="200" text-anchor="middle">Vorschlag A</text>
       <text class="svg-node-label" x="364" y="200" text-anchor="middle">Vorschlag B</text>
-    </svg>
-    <label class="model-control">y-Achse startet bei <strong>${m.baseline} %</strong>
+    </svg>`;
+}
+
+function renderScaleModel(baseline: number): string {
+  const m = scaleDistortionMetrics(baseline);
+  return `<div class="interactive-model" data-model="scale">
+    <div class="model-head">
+      <strong>Interaktives Labor: Achsen-Verzerrung prüfen</strong>
+      <p>Beide Werte bleiben unverändert (48 % und 52 %). Verschiebe den Beginn der y-Achse und beobachte die Balkenhöhe.</p>
+    </div>
+    <div data-scale-chart>${renderScaleSvg(m.baseline)}</div>
+    <label class="model-control">y-Achse startet bei <strong data-scale-value>${m.baseline} %</strong>
       <input type="range" min="0" max="45" step="5" value="${m.baseline}" data-scale-slider aria-label="Startwert der y-Achse in Prozent"/>
     </label>
-    <p class="model-metrics">Reales Verhältnis: <strong>${fmtDe(m.trueRatio)} : 1</strong> · Optisches Balkenverhältnis: <strong>${fmtDe(m.visualRatio)} : 1</strong></p>
-    <p class="feedback" role="status">${esc(m.assessment)}</p>
+    <p class="model-metrics" data-scale-metrics>Reales Verhältnis: <strong>${fmtDe(m.trueRatio)} : 1</strong> · Optisches Balkenverhältnis: <strong>${fmtDe(m.visualRatio)} : 1</strong></p>
+    <p class="feedback" role="status" data-scale-status>${esc(m.assessment)}</p>
   </div>`;
 }
 
-/** Pure model 2 (LB 2.1): Political participation in classical Athens vs. Basic Law. */
+/** Pure model 2 (LB 2.1): Political participation in classical Athens vs. Basic Law rules. */
 export const POLIS_DATA = {
   athen: {
-    title: "Klassisches Athen (ca. 450 v. Chr., Schätzwerte)",
+    title: "Klassisches Athen (ca. 450 v. Chr., historische Schätzwerte)",
     segments: [
       { label: "Vollbürger", share: 15, vote: true, cls: "svg-seg-1" },
       { label: "Frauen & Kinder", share: 35, vote: false, cls: "svg-seg-2" },
       { label: "Metöken", share: 15, vote: false, cls: "svg-seg-3" },
       { label: "Versklavte", share: 35, vote: false, cls: "svg-seg-4" },
     ],
-    note: "Nur rund 15 % der Gesamtbevölkerung (männliche Vollbürger) besaßen politisches Stimmrecht in der Ekklesia. Rund 85 % blieben ausgeschlossen.",
+    note: "Nach historischen Schätzungen besaßen nur rund 15 % der Gesamtbevölkerung (männliche Vollbürger) Stimmrecht in der Ekklesia. Rund 85 % blieben rechtlich ausgeschlossen.",
   },
   gg: {
-    title: "Demokratischer Verfassungsstaat heute (Art. 38 GG)",
-    segments: [
-      { label: "Wahlberechtigte Staatsbürger ab 18", share: 72, vote: true, cls: "svg-seg-1" },
-      { label: "Minderjährige & ausländische Einwohner", share: 28, vote: false, cls: "svg-seg-3" },
+    title: "Grundgesetz für die Bundesrepublik Deutschland (Art. 38 GG)",
+    rules: [
+      {
+        heading: "Wahlberechtigt (Art. 38 Abs. 1–2 GG)",
+        detail: "Alle deutschen Staatsbürgerinnen und Staatsbürger ab 18 Jahren – allgemein, unmittelbar, frei, gleich und geheim, unabhängig von Geschlecht, Herkunft oder Vermögen.",
+        vote: true,
+        cls: "svg-seg-1",
+      },
+      {
+        heading: "Gesetzliche Grenzen des Wahlrechts",
+        detail: "Minderjährige unter 18 Jahren sowie Einwohnerinnen und Einwohner ohne deutsche Staatsangehörigkeit (bei Bundestagswahlen; aktuelle Bevölkerungszahlen liefert das Statistische Bundesamt).",
+        vote: false,
+        cls: "svg-seg-3",
+      },
     ],
-    note: "Das allgemeine, gleiche und geheime Wahlrecht gilt unabhängig von Geschlecht und Vermögen. Zugleich bleibt Wahlrecht an Staatsbürgerschaft und Alter gebunden.",
+    note: "Art. 38 GG regelt Wahlgrundsätze und das Wahlalter ab 18 Jahren ohne Ausgrenzung nach Geschlecht oder Vermögen; das Wahlrecht bleibt jedoch an Staatsangehörigkeit und Volljährigkeit gebunden.",
   },
 } as const;
 
 function renderPolisModel(mode: "athen" | "gg"): string {
-  const data = POLIS_DATA[mode];
-  let x = 30;
-  const totalW = 500;
-  const bars = data.segments
-    .map((seg) => {
-      const w = (seg.share / 100) * totalW;
-      const mid = x + w / 2;
-      const rect = `<rect class="${seg.cls}" x="${x.toFixed(1)}" y="56" width="${w.toFixed(1)}" height="54" rx="4"/>
-        <text class="svg-seg-text ${seg.cls === "svg-seg-3" || seg.cls === "svg-seg-4" ? "svg-seg-text-ink" : ""}" x="${mid.toFixed(1)}" y="88" text-anchor="middle">${seg.share} %</text>`;
-      x += w;
-      return rect;
-    })
-    .join("");
-  const legend = data.segments
-    .map(
-      (seg) =>
-        `<li><span class="legend-swatch ${seg.cls}"></span><strong>${esc(seg.label)}</strong> (${seg.share} %) – ${seg.vote ? "Stimmrecht" : "kein Stimmrecht"}</li>`,
-    )
-    .join("");
+  let svgMarkup: string;
+  let legend: string;
+  let note: string;
+  if (mode === "athen") {
+    const data = POLIS_DATA.athen;
+    let x = 30;
+    const totalW = 500;
+    const bars = data.segments
+      .map((seg) => {
+        const w = (seg.share / 100) * totalW;
+        const mid = x + w / 2;
+        const rect = `<rect class="${seg.cls}" x="${x.toFixed(1)}" y="56" width="${w.toFixed(1)}" height="54" rx="4"/>
+          <text class="svg-seg-text ${seg.cls === "svg-seg-3" || seg.cls === "svg-seg-4" ? "svg-seg-text-ink" : ""}" x="${mid.toFixed(1)}" y="88" text-anchor="middle">${seg.share} %</text>`;
+        x += w;
+        return rect;
+      })
+      .join("");
+    svgMarkup = `<svg class="model-svg" viewBox="0 0 560 140" role="img" aria-label="${esc(data.title)}">
+      <text class="svg-lane-title" x="280" y="34" text-anchor="middle">${esc(data.title)}</text>
+      ${bars}
+    </svg>`;
+    legend = data.segments
+      .map(
+        (seg) =>
+          `<li><span class="legend-swatch ${seg.cls}"></span><strong>${esc(seg.label)}</strong> (ca. ${seg.share} %) – ${seg.vote ? "Stimmrecht" : "kein Stimmrecht"}</li>`,
+      )
+      .join("");
+    note = data.note;
+  } else {
+    const data = POLIS_DATA.gg;
+    svgMarkup = `<svg class="model-svg" viewBox="0 0 560 148" role="img" aria-label="${esc(data.title)}">
+      <text class="svg-lane-title" x="280" y="30" text-anchor="middle">${esc(data.title)}</text>
+      <rect class="svg-seg-1" x="24" y="48" width="246" height="82" rx="10"/>
+      <text class="svg-seg-text" x="147" y="76" text-anchor="middle">Allgemeines Wahlrecht</text>
+      <text class="svg-pill-text" x="147" y="96" text-anchor="middle">Deutsche Staatsbürger ab 18</text>
+      <text class="svg-pill-text" x="147" y="114" text-anchor="middle">gleich · frei · geheim</text>
+      <rect class="svg-seg-3" x="290" y="48" width="246" height="82" rx="10"/>
+      <text class="svg-seg-text svg-seg-text-ink" x="413" y="76" text-anchor="middle">Gesetzliche Grenzen</text>
+      <text class="svg-small" x="413" y="96" text-anchor="middle">Unter 18 Jahren (Bundestag)</text>
+      <text class="svg-small" x="413" y="114" text-anchor="middle">Ohne deutsche Staatsangehörigkeit</text>
+    </svg>`;
+    legend = data.rules
+      .map(
+        (rule) =>
+          `<li><span class="legend-swatch ${rule.cls}"></span><strong>${esc(rule.heading)}:</strong> ${esc(rule.detail)}</li>`,
+      )
+      .join("");
+    note = data.note;
+  }
   return `<div class="interactive-model" data-model="polis">
     <div class="model-head">
       <strong>Interaktives Modell: Wer darf mitentscheiden?</strong>
-      <p>Vergleiche die politische Teilhabe in der attischen Polis mit dem allgemeinen Wahlrecht im Grundgesetz.</p>
+      <p>Vergleiche die politische Teilhabe in der attischen Polis mit den Wahlrechtsgrundsätzen im Grundgesetz.</p>
     </div>
     <div class="model-toggle" role="group" aria-label="Vergleichsmodell wählen">
       <button type="button" class="button ${mode === "athen" ? "accent" : "secondary"}" data-polis-mode="athen" aria-pressed="${mode === "athen"}">Athen (ca. 450 v. Chr.)</button>
       <button type="button" class="button ${mode === "gg" ? "accent" : "secondary"}" data-polis-mode="gg" aria-pressed="${mode === "gg"}">Grundgesetz (Art. 38 GG)</button>
     </div>
-    <svg class="model-svg" viewBox="0 0 560 140" role="img" aria-label="${esc(data.title)}">
-      <text class="svg-lane-title" x="280" y="34" text-anchor="middle">${esc(data.title)}</text>
-      ${bars}
-    </svg>
+    ${svgMarkup}
     <ul class="model-legend">${legend}</ul>
-    <p class="feedback" role="status">${esc(data.note)}</p>
+    <p class="feedback" role="status">${esc(note)}</p>
   </div>`;
 }
 

@@ -1,7 +1,8 @@
 import { CORE_LESSONS, LESSONS } from "../curriculum";
-import type { Level } from "../model/types";
+import type { CurriculumLb, Level } from "../model/types";
 
 export const STORAGE_KEY = "gpug_bos13_academy_progress_v1";
+export const RESET_KEY = "gpug_bos13_academy_reset_v1";
 
 export interface Progress {
   activeLessonId: string;
@@ -12,11 +13,24 @@ export interface Progress {
   drafts: Record<string, string>;
 }
 
+export interface CompletionStats {
+  completed: number;
+  total: number;
+  requiredCompleted: number;
+  requiredTotal: number;
+  lb2ModuleDone: boolean;
+  lb32RegionDone: boolean;
+  optionalCompleted: number;
+  percent: number;
+}
+
 export const writingKey = (id: string, level: Level): string => `${id}:${level}`;
 const lessonIds = new Set(LESSONS.map((lesson) => lesson.id));
 const writingKeys = new Set(
   LESSONS.flatMap((lesson) => [writingKey(lesson.id, 1), writingKey(lesson.id, 2)]),
 );
+const LB2_FULL_MODULES: CurriculumLb[] = ["2.1", "2.2", "2.3", "2.4", "2.5", "2.6"];
+
 const strings = (value: unknown, allowed: Set<string>): string[] =>
   Array.isArray(value)
     ? [
@@ -68,6 +82,14 @@ export function parseProgress(raw: string | null): Progress {
   }
 }
 
+export function readResetToken(): string {
+  try {
+    return localStorage.getItem(RESET_KEY) ?? "";
+  } catch {
+    return "";
+  }
+}
+
 export function loadProgress(): Progress {
   try {
     return parseProgress(localStorage.getItem(STORAGE_KEY));
@@ -86,6 +108,19 @@ export function saveProgress(progress: Progress): boolean {
   }
 }
 
+/** Clears progress and stamps a new reset token so other open tabs discard stale drafts. */
+export function resetStoredProgress(): { progress: Progress; resetToken: string; saved: boolean } {
+  const next = freshProgress();
+  const resetToken = `${Date.now()}-${Math.random().toString(36).slice(2, 10)}`;
+  try {
+    localStorage.setItem(RESET_KEY, resetToken);
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(next));
+    return { progress: next, resetToken, saved: true };
+  } catch {
+    return { progress: next, resetToken, saved: false };
+  }
+}
+
 export function isComplete(progress: Progress, id: string): boolean {
   return (
     progress.quizDone.includes(id) &&
@@ -94,17 +129,38 @@ export function isComplete(progress: Progress, id: string): boolean {
   );
 }
 
-export function completion(
-  progress: Progress,
-): { completed: number; total: number; percent: number; optionalCompleted: number } {
+/**
+ * Counts the 12 fixed lessons plus the two compulsory curriculum choices
+ * (one chosen LB 2 module — either all lessons of 2.1–2.6 or at least one
+ * longitudinal track in 2.7 — and at least one LB 3.2 world region).
+ */
+export function completion(progress: Progress): CompletionStats {
   const completed = CORE_LESSONS.filter((lesson) => isComplete(progress, lesson.id)).length;
   const optionalCompleted = LESSONS.filter(
     (lesson) => lesson.optional && isComplete(progress, lesson.id),
   ).length;
+  const fullEpochModuleDone = LB2_FULL_MODULES.some((lb) => {
+    const group = LESSONS.filter((lesson) => lesson.lb === lb);
+    return group.length > 0 && group.every((lesson) => isComplete(progress, lesson.id));
+  });
+  const longitudinalDone = LESSONS.some(
+    (lesson) => lesson.lb === "2.7" && isComplete(progress, lesson.id),
+  );
+  const lb2ModuleDone = fullEpochModuleDone || longitudinalDone;
+  const lb32RegionDone = LESSONS.some(
+    (lesson) => lesson.stage === "3.2" && lesson.optional && isComplete(progress, lesson.id),
+  );
+  const total = CORE_LESSONS.length;
+  const requiredTotal = total + 2;
+  const requiredCompleted = completed + (lb2ModuleDone ? 1 : 0) + (lb32RegionDone ? 1 : 0);
   return {
     completed,
-    total: CORE_LESSONS.length,
-    percent: Math.round((100 * completed) / CORE_LESSONS.length),
+    total,
+    requiredCompleted,
+    requiredTotal,
+    lb2ModuleDone,
+    lb32RegionDone,
     optionalCompleted,
+    percent: Math.round((100 * requiredCompleted) / requiredTotal),
   };
 }

@@ -21,7 +21,7 @@ node scripts/check-curriculum.mjs
 
 FOS und BOS haben für Jahrgangsstufe 13 einen gemeinsamen Fachlehrplan
 „(FOS/BOS)“ mit denselben Lernbereichen, Wahlmodulen und Stunden. Das Paket
-ist deshalb eine Kopie von [`gpug-fos-13`](../gpug-fos-13/) (PR 367) mit
+ist deshalb eine Kopie von [`gpug-fos-13`](../gpug-fos-13/) in der gemergten Fassung von PR 367 (Commit `721a7d17`, mit allen Review-Korrekturen) mit
 eigener App-Adresse, eigenem Speicherschlüssel (`gpug_bos13_…`), eigenem
 Dev-Port (5414) und einer eigenen ZAM-Zelle mit neuen ULIDs.
 

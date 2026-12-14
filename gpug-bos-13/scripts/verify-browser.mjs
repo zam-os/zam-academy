@@ -222,22 +222,67 @@ try {
     }
   }
 
-  // Interactive check 1: SVG Explorer tab + Scale distortion slider
+  // Interactive check 1: SVG Explorer tab + continuous pointer drag on scale distortion slider
   await openTab(1280, 900, false);
   await route("#lesson=visuelle-quellen-analysieren&level=1");
   await click('.svg-tab[data-part="2"]');
   assert.equal(await evaluate('document.querySelector(".svg-detail strong").textContent'), "Gestaltung");
   await evaluate(`(() => {
-    const slider = document.querySelector("[data-scale-slider]");
-    slider.value = "45";
-    slider.dispatchEvent(new Event("input"));
+    const el = document.querySelector("[data-scale-slider]");
+    window.__sliderRef = el;
+    el.scrollIntoView({ block: "center", behavior: "instant" });
   })()`);
+  await frame();
+  const sliderBox = await evaluate(`(() => {
+    const r = document.querySelector("[data-scale-slider]").getBoundingClientRect();
+    return { left: r.left, right: r.right, y: r.top + r.height / 2 };
+  })()`);
+  await page("Input.dispatchMouseEvent", {
+    type: "mousePressed",
+    x: sliderBox.left + 8,
+    y: sliderBox.y,
+    button: "left",
+    buttons: 1,
+    clickCount: 1,
+  });
+  for (let step = 1; step <= 8; step++) {
+    const x = sliderBox.left + 8 + ((sliderBox.right - sliderBox.left - 12) * step) / 8;
+    await page("Input.dispatchMouseEvent", {
+      type: "mouseMoved",
+      x,
+      y: sliderBox.y,
+      button: "left",
+      buttons: 1,
+    });
+    await frame();
+  }
+  await page("Input.dispatchMouseEvent", {
+    type: "mouseReleased",
+    x: sliderBox.right - 4,
+    y: sliderBox.y,
+    button: "left",
+    buttons: 0,
+    clickCount: 1,
+  });
+  await frame();
+  assert.equal(
+    await evaluate('window.__sliderRef === document.querySelector("[data-scale-slider]")'),
+    true,
+    "Range input must stay mounted during pointer drag",
+  );
+  assert.equal(await evaluate('document.querySelector("[data-scale-slider]").value'), "45");
   assert.match(await evaluate('document.querySelector(".model-metrics").textContent'), /2,33 : 1/);
 
-  // Interactive check 2: Polis vs. Basic Law toggle
+  // Interactive check 2: Polis vs. Basic Law toggle (no unattributed current percentages on GG)
   await route("#lesson=isonomie-und-erbe-griechenlands&level=1");
   await click('[data-polis-mode="gg"]');
-  assert.match(await evaluate('document.querySelector("[data-model=polis] [role=status]").textContent'), /Wahlrecht/);
+  const ggText = await evaluate('document.querySelector("[data-model=polis]").innerText');
+  assert.match(ggText, /Art\. 38 GG/);
+  assert.doesNotMatch(ggText, /72 %|28 %/);
+  if (process.env.BROWSER_QA_DIR) {
+    const height = await evaluate("document.documentElement.scrollHeight");
+    await screenshot("light-isonomie-gg-model", { x: 0, y: 0, width: 1280, height, scale: 0.7 });
+  }
 
   // Interactive check 3: Oslo compass + escalation toggle
   await route("#lesson=nahost-friedensprozess-radikalisierung&level=1");
@@ -250,7 +295,69 @@ try {
   await click("[data-oslo-escalation]");
   assert.ok(await evaluate('!!document.querySelector(".svg-corridor-narrow")'));
 
-  // Interactive check 4: Full lesson completion & reset
+  // Interactive check 4: Completion bar requires LB 2 module and LB 3.2 world region before reaching 100 %
+  const coreIds = [
+    "wissenschaftstexte-quellen",
+    "visuelle-quellen-analysieren",
+    "karikaturen-argumentation",
+    "thematische-karten-thesen",
+    "medienkritik-nachrichten",
+    "politische-reden-diskussion",
+    "nahost-wurzeln-weichenstellungen",
+    "nahost-staatsgruendung-kriege",
+    "nahost-narrative-lebensbedingungen",
+    "nahost-internationale-dimension",
+    "nahost-friedensprozess-radikalisierung",
+    "weltregionen-analysekompass",
+  ];
+  await evaluate(`(() => {
+    const ids = ${JSON.stringify(coreIds)};
+    const drafts = Object.fromEntries(ids.map(id => [id + ":1", "Eine begründete Antwort mit mindestens zwanzig Zeichen."]));
+    localStorage.setItem("gpug_bos13_academy_progress_v1", JSON.stringify({
+      activeLessonId: ids[0],
+      level: 1,
+      quizDone: ids,
+      workshopDone: ids,
+      writingDone: ids.map(id => id + ":1"),
+      drafts,
+    }));
+  })()`);
+  await openTab(1280, 900, false);
+  assert.equal(await evaluate('document.querySelector("#progress").value'), 86);
+  assert.match(
+    await evaluate('document.querySelector("#progress-label").textContent'),
+    /12 \/ 12 Pflicht · Wahlmodul LB 2 0\/1 · Weltregion LB 3\.2 0\/1/,
+  );
+
+  // Interactive check 5: Two-tab reset must prevent Tab A from restoring deleted drafts
+  await route("");
+  await click("#reset");
+  await click("#confirm-reset");
+  await route("#lesson=wissenschaftstexte-quellen&level=1");
+  await evaluate(`document.querySelector("#draft").value = "Vertraulicher Entwurf auf einem geteilten Gerät.";
+    document.querySelector("#draft").dispatchEvent(new Event("input"))`);
+  const tabASession = session;
+  const tabATargetId = targets[targets.length - 1];
+  await openTab(1280, 900, false); // Tab B on same origin
+  await route("");
+  await click("#reset");
+  await click("#confirm-reset");
+  // Switch back to Tab A (activate target so rAF runs) and answer a quick check: must NOT resurrect Tab A's deleted draft
+  session = tabASession;
+  await send("Target.activateTarget", { targetId: tabATargetId });
+  await frame();
+  await click('[data-choice="0"]');
+  await frame();
+  const storedAfterTabAClick = await evaluate(
+    'JSON.parse(localStorage.getItem("gpug_bos13_academy_progress_v1") || "{}")',
+  );
+  assert.deepEqual(storedAfterTabAClick.drafts ?? {}, {}, "Deleted draft must not be restored by another tab");
+  assert.equal(await evaluate('document.querySelector("#draft").value'), "");
+
+  // Interactive check 6: Full single-lesson completion & reset
+  await route("");
+  await click("#reset");
+  await click("#confirm-reset");
   await route("#lesson=wissenschaftstexte-quellen&level=1");
   await click('[data-choice="0"]');
   await evaluate(`document.querySelectorAll("[data-assign]").forEach((el, i) => {
@@ -263,7 +370,7 @@ try {
   await click("#compare");
   await evaluate('document.querySelectorAll("[data-rubric]").forEach(el => el.click())');
   await click("#accept-writing");
-  assert.match(await evaluate('document.querySelector("#progress-label").textContent'), /^1 \/ 12/);
+  assert.match(await evaluate('document.querySelector("#progress-label").textContent'), /^1 \/ 12 Pflicht/);
   await route("");
   await click("#reset");
   await click("#confirm-reset");
@@ -273,7 +380,7 @@ try {
   assert.deepEqual(errors, [], "Browser JavaScript exceptions");
   assert.deepEqual(requests.filter((url) => /^https?:/i.test(url)), []);
   console.log(
-    `${lessons.length * 12} lesson/level/theme/width cases, learning path, reference, all 3 SVG models, SVG explorer tabs, progress and reset passed offline.`,
+    `${lessons.length * 12} lesson/level/theme/width cases, learning path, reference, continuous slider drag, all 3 SVG models, completion rules, cross-tab reset and single-tab reset passed offline.`,
   );
 } finally {
   for (const targetId of targets) await send("Target.closeTarget", { targetId }).catch(() => {});
