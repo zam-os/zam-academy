@@ -190,19 +190,19 @@
             {
               "type": "math",
               "tex": "(a\\mid b)\\in G_f\\Leftrightarrow(b\\mid a)\\in G_{f^{-1}}",
-              "speech": "(a | b) auf G_f ⇒ (b | a) auf G_(f⁻¹)"
+              "speech": "(a | b) ∈ G_f ⇔ (b | a) ∈ G_f⁻¹"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "(a | b) auf G_f ⇒ (b | a) auf G_(f⁻¹)",
+              "(a | b) ∈ G_f ⇔ (b | a) ∈ G_f⁻¹",
               "(a | b) wird zu (−a | −b)"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Spiegelung“ lautet: (a | b) auf G_f ⇒ (b | a) auf G_(f⁻¹). Spiegelung an der Geraden y = x."
+          "sample_solution": "Die Formel „Spiegelung“ lautet: (a | b) ∈ G_f ⇔ (b | a) ∈ G_f⁻¹. Spiegelung an der Geraden y = x."
         },
         {
           "id": "01M9TZM42THK7TVXGWZ0JQVY0G",
@@ -289,19 +289,19 @@
             {
               "type": "math",
               "tex": "(f^{-1})'(y)=\\frac{1}{f'(x)}\\text{ mit }y=f(x)",
-              "speech": "(f⁻¹)′(y) = 1/f′(x) mit y = f(x)"
+              "speech": "(f⁻¹)′(y) = 1 / f′(x) mit y = f(x)"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "(f⁻¹)′(y) = 1/f′(x) mit y = f(x)",
+              "(f⁻¹)′(y) = 1 / f′(x) mit y = f(x)",
               "(f⁻¹)′(y) = f′(x)"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Umkehrregel“ lautet: (f⁻¹)′(y) = 1/f′(x) mit y = f(x). F′(x) ≠ 0."
+          "sample_solution": "Die Formel „Umkehrregel“ lautet: (f⁻¹)′(y) = 1 / f′(x) mit y = f(x). F′(x) ≠ 0."
         },
         {
           "id": "01M9TZM42T42ZNHPFKBSMRJRS8",
@@ -487,19 +487,19 @@
             {
               "type": "math",
               "tex": "F(x)=\\int_a^x f(t)\\,dt",
-              "speech": "F(x) = Integral von a bis x über f(t) dt"
+              "speech": "F(x) = ∫_a^(x) f(t) dt"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "F(x) = Integral von a bis x über f(t) dt",
+              "F(x) = ∫_a^(x) f(t) dt",
               "F(x) = f(x) − f(a)"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Integralfunktion“ lautet: F(x) = Integral von a bis x über f(t) dt. Orientierte Fläche von a bis x."
+          "sample_solution": "Die Formel „Integralfunktion“ lautet: F(x) = ∫_a^(x) f(t) dt. Orientierte Fläche von a bis x."
         },
         {
           "id": "01M9TZM42TE7RMFY24F87P7BJB",
@@ -784,19 +784,19 @@
             {
               "type": "math",
               "tex": "\\int_a^\\infty f(x)\\,dx=\\lim_{B\\to\\infty}\\int_a^B f(x)\\,dx",
-              "speech": "Integral von a bis unendlich über f(x) dx = Grenzwert B gegen unendlich von Integral von a bis B über f(x) dx"
+              "speech": "∫_a^(∞) f(x) dx = lim_B→∞ ∫_a^(B) f(x) dx"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Integral von a bis unendlich über f(x) dx = Grenzwert B gegen unendlich von Integral von a bis B über f(x) dx",
+              "∫_a^(∞) f(x) dx = lim_B→∞ ∫_a^(B) f(x) dx",
               "∫ von a bis unendlich über f(x) dx = ∫ von a bis B über f(x) dx"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Uneigentliches Integral erster Art“ lautet: Integral von a bis unendlich über f(x) dx = Grenzwert B gegen unendlich von Integral von a bis B über f(x) dx. Unbegrenztes Intervall."
+          "sample_solution": "Die Formel „Uneigentliches Integral erster Art“ lautet: ∫_a^(∞) f(x) dx = lim_B→∞ ∫_a^(B) f(x) dx. Unbegrenztes Intervall."
         },
         {
           "id": "01M9TZM42T16EN7S4C29CGX6XR",
@@ -883,19 +883,19 @@
             {
               "type": "math",
               "tex": "V=\\pi\\int_a^b (f(x))^2\\,dx",
-              "speech": "V = π · Integral von a bis b über (f(x))² dx"
+              "speech": "V = π · ∫_a^(b) (f(x))² dx"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "V = π · Integral von a bis b über (f(x))² dx",
+              "V = π · ∫_a^(b) (f(x))² dx",
               "V = π ∫ von a bis b über f(x) dx"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Volumen um die x-Achse“ lautet: V = π · Integral von a bis b über (f(x))² dx. F(x) ≥ 0 auf [a; b]."
+          "sample_solution": "Die Formel „Volumen um die x-Achse“ lautet: V = π · ∫_a^(b) (f(x))² dx. F(x) ≥ 0 auf [a; b]."
         },
         {
           "id": "01M9TZM42T4YXMTNJCSJ7AH3JT",
@@ -982,19 +982,19 @@
             {
               "type": "math",
               "tex": "\\lim_{x\\to\\infty}x\\cdot e^{-x}=0,\\quad\\lim_{x\\to\\infty}\\frac{\\ln x}{x}=0",
-              "speech": "Grenzwert x gegen unendlich von x·e^(−x) = 0 und von ln(x)/x = 0"
+              "speech": "lim_x→∞ x·e^(−x) = 0, lim_x→∞ ln(x)/x = 0"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Grenzwert x gegen unendlich von x·e^(−x) = 0 und von ln(x)/x = 0",
+              "lim_x→∞ x·e^(−x) = 0, lim_x→∞ ln(x)/x = 0",
               "lim x gegen unendlich von x·e^(−x) = unendlich"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Dominanz für Grenzwerte“ lautet: Grenzwert x gegen unendlich von x·e^(−x) = 0 und von ln(x)/x = 0. E-Funktion dominiert Potenzen, Potenzen dominieren ln."
+          "sample_solution": "Die Formel „Dominanz für Grenzwerte“ lautet: lim_x→∞ x·e^(−x) = 0, lim_x→∞ ln(x)/x = 0. E-Funktion dominiert Potenzen, Potenzen dominieren ln."
         },
         {
           "id": "01M9TZM42TQDWGD1WGNXM7SKDK",
@@ -1180,19 +1180,19 @@
             {
               "type": "math",
               "tex": "y'=g(x)h(y)\\Rightarrow\\int\\frac{dy}{h(y)}=\\int g(x)\\,dx+C",
-              "speech": "y′ = g(x)·h(y) ⇒ Integral 1/h(y) dy = Integral g(x) dx + C"
+              "speech": "y′ = g(x)·h(y) ⇒ ∫ 1/h(y) dy = ∫ g(x) dx + C"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "y′ = g(x)·h(y) ⇒ Integral 1/h(y) dy = Integral g(x) dx + C",
+              "y′ = g(x)·h(y) ⇒ ∫ 1/h(y) dy = ∫ g(x) dx + C",
               "y′ = g(x) + h(y) ⇒ ∫ dy = ∫ g(x) dx + ∫ h(y) dx"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Separierbare DGL“ lautet: y′ = g(x)·h(y) ⇒ Integral 1/h(y) dy = Integral g(x) dx + C. H(y) ≠ 0."
+          "sample_solution": "Die Formel „Separierbare DGL“ lautet: y′ = g(x)·h(y) ⇒ ∫ 1/h(y) dy = ∫ g(x) dx + C. H(y) ≠ 0."
         },
         {
           "id": "01M9TZM42TCBCRXHRY78BFX7G7",
@@ -1378,19 +1378,19 @@
             {
               "type": "math",
               "tex": "h(A)=\\frac{H(A)}{n}",
-              "speech": "h(A) = H(A)/n"
+              "speech": "h(A) = H(A) / n"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "h(A) = H(A)/n",
+              "h(A) = H(A) / n",
               "h(A) = n/H(A)"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Relative Häufigkeit“ lautet: h(A) = H(A)/n. H(A) absolute Häufigkeit bei n Versuchen."
+          "sample_solution": "Die Formel „Relative Häufigkeit“ lautet: h(A) = H(A) / n. H(A) absolute Häufigkeit bei n Versuchen."
         },
         {
           "id": "01M9TZM42T2MPAJ6RDJR7B79VN",
@@ -1477,19 +1477,19 @@
             {
               "type": "math",
               "tex": "P(A)=\\frac{|A|}{|\\Omega|}",
-              "speech": "P(A) = |A| geteilt durch |Ω|"
+              "speech": "P(A) = |A| / |Ω|"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "P(A) = |A| geteilt durch |Ω|",
+              "P(A) = |A| / |Ω|",
               "P(A) = |Ω|/|A|"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Laplace-Wahrscheinlichkeit“ lautet: P(A) = |A| geteilt durch |Ω|. Wenn alle Ergebnisse gleich wahrscheinlich sind."
+          "sample_solution": "Die Formel „Laplace-Wahrscheinlichkeit“ lautet: P(A) = |A| / |Ω|. Wenn alle Ergebnisse gleich wahrscheinlich sind."
         },
         {
           "id": "01M9TZM42TRDC8P0NZRDT52P0R",
@@ -1576,19 +1576,19 @@
             {
               "type": "math",
               "tex": "A\\cap B,\\ A\\cap\\bar B,\\ \\bar A\\cap B,\\ \\bar A\\cap\\bar B",
-              "speech": "A ∩ B, A ∩ B̄, Ā ∩ B, Ā ∩ B̄"
+              "speech": "A ∩ B, A ∩ B̄, Ā ∩ B, Ā ∩ B̄"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "A ∩ B, A ∩ B̄, Ā ∩ B, Ā ∩ B̄",
+              "A ∩ B, A ∩ B̄, Ā ∩ B, Ā ∩ B̄",
               "P(A ∪ B) = P(A) + P(B)"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Verteilung in der Tafel“ lautet: A ∩ B, A ∩ B̄, Ā ∩ B, Ā ∩ B̄. Die vier inneren Felder."
+          "sample_solution": "Die Formel „Verteilung in der Tafel“ lautet: A ∩ B, A ∩ B̄, Ā ∩ B, Ā ∩ B̄. Die vier inneren Felder."
         },
         {
           "id": "01M9TZM42T8P0DKNF9T9HQXDZ1",
@@ -1675,19 +1675,19 @@
             {
               "type": "math",
               "tex": "P(A\\mid B)=\\frac{P(A\\cap B)}{P(B)}",
-              "speech": "P(A | B) = P(A ∩ B)/P(B)"
+              "speech": "P(A | B) = P(A ∩ B) / P(B)"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "P(A | B) = P(A ∩ B)/P(B)",
+              "P(A | B) = P(A ∩ B) / P(B)",
               "P(A | B) = P(A∩B)/P(A)"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Bedingte Wahrscheinlichkeit“ lautet: P(A | B) = P(A ∩ B)/P(B). P(B) > 0."
+          "sample_solution": "Die Formel „Bedingte Wahrscheinlichkeit“ lautet: P(A | B) = P(A ∩ B) / P(B). P(B) > 0."
         },
         {
           "id": "01M9TZM42TXRJ3X15ATV7K6V7T",
@@ -1774,19 +1774,19 @@
             {
               "type": "math",
               "tex": "P(A\\cap B)=P(A)\\cdot P(B)",
-              "speech": "P(A ∩ B) = P(A)·P(B)"
+              "speech": "P(A ∩ B) = P(A) · P(B)"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "P(A ∩ B) = P(A)·P(B)",
+              "P(A ∩ B) = P(A) · P(B)",
               "P(A ∩ B) = P(A) + P(B)"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Unabhängigkeit“ lautet: P(A ∩ B) = P(A)·P(B). Multiplikationskriterium."
+          "sample_solution": "Die Formel „Unabhängigkeit“ lautet: P(A ∩ B) = P(A) · P(B). Multiplikationskriterium."
         },
         {
           "id": "01M9TZM42TKA8PNQ5SD65HQPSW",
@@ -1873,19 +1873,19 @@
             {
               "type": "math",
               "tex": "\\text{Anzahl}=m_1\\cdot m_2\\cdot\\ldots\\cdot m_k",
-              "speech": "Anzahl = m₁·m₂·…·mₖ"
+              "speech": "Anzahl = m₁ · m₂ · … · mₖ"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Anzahl = m₁·m₂·…·mₖ",
+              "Anzahl = m₁ · m₂ · … · mₖ",
               "Anzahl = m₁ + m₂ + … + mₖ"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Allgemeines Zählprinzip“ lautet: Anzahl = m₁·m₂·…·mₖ. Produkt der Möglichkeiten je Schritt."
+          "sample_solution": "Die Formel „Allgemeines Zählprinzip“ lautet: Anzahl = m₁ · m₂ · … · mₖ. Produkt der Möglichkeiten je Schritt."
         },
         {
           "id": "01M9TZM42TTFG9T523SC7H736V",
@@ -1972,19 +1972,19 @@
             {
               "type": "math",
               "tex": "P(X=k)=\\binom{n}{k}p^k(1-p)^{n-k}",
-              "speech": "P(X = k) = (n über k)·p^k·(1 − p)^(n − k)"
+              "speech": "P(X = k) = (n über k) · p^(k) · (1 − p)^(n−k)"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "P(X = k) = (n über k)·p^k·(1 − p)^(n − k)",
+              "P(X = k) = (n über k) · p^(k) · (1 − p)^(n−k)",
               "P(X = k) = n·p^k(1 − p)^(n − k)"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Bernoulli-Formel“ lautet: P(X = k) = (n über k)·p^k·(1 − p)^(n − k). Genau k Treffer in n unabhängigen Stufen."
+          "sample_solution": "Die Formel „Bernoulli-Formel“ lautet: P(X = k) = (n über k) · p^(k) · (1 − p)^(n−k). Genau k Treffer in n unabhängigen Stufen."
         },
         {
           "id": "01M9TZM42TRB7RFY7066J8NRAX",
@@ -2071,19 +2071,19 @@
             {
               "type": "math",
               "tex": "\\mu=E(X)=\\sum_i x_i\\cdot P(X=x_i)",
-              "speech": "μ = E(X) = Summe über xᵢ·P(X = xᵢ)"
+              "speech": "μ = E(X) = Σ x_i · P(X = x_i)"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "μ = E(X) = Summe über xᵢ·P(X = xᵢ)",
+              "μ = E(X) = Σ x_i · P(X = x_i)",
               "μ = Σ P(X = xᵢ) ohne xᵢ"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Erwartungswert“ lautet: μ = E(X) = Summe über xᵢ·P(X = xᵢ). Gewichteter Mittelwert der Zufallswerte."
+          "sample_solution": "Die Formel „Erwartungswert“ lautet: μ = E(X) = Σ x_i · P(X = x_i). Gewichteter Mittelwert der Zufallswerte."
         },
         {
           "id": "01M9TZM42VCADWMCYFDTPHARCD",
@@ -2170,19 +2170,19 @@
             {
               "type": "math",
               "tex": "P(X=k)=\\binom{n}{k}p^k(1-p)^{n-k}",
-              "speech": "P(X = k) = (n über k)·p^k·(1 − p)^(n − k)"
+              "speech": "X ~ B(n; p): P(X = k) = (n über k)·p^(k)·(1 − p)^(n−k)"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "P(X = k) = (n über k)·p^k·(1 − p)^(n − k)",
+              "X ~ B(n; p): P(X = k) = (n über k)·p^(k)·(1 − p)^(n−k)",
               "P(X = k) = p^k(1 − p)^n"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Binomialverteilung“ lautet: P(X = k) = (n über k)·p^k·(1 − p)^(n − k). Anzahl der Treffer in einer Bernoulli-Kette."
+          "sample_solution": "Die Formel „Binomialverteilung“ lautet: X ~ B(n; p): P(X = k) = (n über k)·p^(k)·(1 − p)^(n−k). Anzahl der Treffer in einer Bernoulli-Kette."
         },
         {
           "id": "01M9TZM42VSWPGG1FNFEP47YPX",
@@ -2562,19 +2562,19 @@
             {
               "type": "math",
               "tex": "f(x)=\\frac{(x-x_0)z_1(x)}{(x-x_0)n_1(x)}=\\frac{z_1(x)}{n_1(x)}\\text{ für }x\\ne x_0",
-              "speech": "f(x) = ((x − x₀)·z₁(x))/((x − x₀)·n₁(x)) = z₁(x)/n₁(x) für x ≠ x₀"
+              "speech": "f(x) = (x − x₀)·z₁(x) / ((x − x₀)·n₁(x)) = z₁(x)/n₁(x)"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "f(x) = ((x − x₀)·z₁(x))/((x − x₀)·n₁(x)) = z₁(x)/n₁(x) für x ≠ x₀",
+              "f(x) = (x − x₀)·z₁(x) / ((x − x₀)·n₁(x)) = z₁(x)/n₁(x)",
               "f(x) = z₁(x)/n₁(x) auch an x = x₀ ohne Kürzen"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Stetige Fortsetzung“ lautet: f(x) = ((x − x₀)·z₁(x))/((x − x₀)·n₁(x)) = z₁(x)/n₁(x) für x ≠ x₀. Für x ≠ x₀; Wert an x₀ als Grenzwert."
+          "sample_solution": "Die Formel „Stetige Fortsetzung“ lautet: f(x) = (x − x₀)·z₁(x) / ((x − x₀)·n₁(x)) = z₁(x)/n₁(x). Für x ≠ x₀; Wert an x₀ als Grenzwert."
         },
         {
           "id": "01M9TZM42VX39KZ42D4WTB5GJ2",
@@ -2859,19 +2859,19 @@
             {
               "type": "math",
               "tex": "\\ln(e^x)=x,\\quad e^{\\ln x}=x",
-              "speech": "ln(e^x) = x und e^(ln x) = x"
+              "speech": "ln(e^(x)) = x, e^(ln x) = x"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "ln(e^x) = x und e^(ln x) = x",
+              "ln(e^(x)) = x, e^(ln x) = x",
               "ln(e^x) = e·ln(x)"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Umkehrung“ lautet: ln(e^x) = x und e^(ln x) = x. Für alle x ∈ ℝ bzw. x > 0."
+          "sample_solution": "Die Formel „Umkehrung“ lautet: ln(e^(x)) = x, e^(ln x) = x. Für alle x ∈ ℝ bzw. x > 0."
         },
         {
           "id": "01M9TZM42V7ZQ10TQJFJCJY640",
@@ -3354,19 +3354,19 @@
             {
               "type": "math",
               "tex": "\\lim_{t\\to\\infty}t\\cdot e^{-bt}=0\\ (b>0)",
-              "speech": "Grenzwert t gegen unendlich von t·e^(−bt) = 0 für b > 0"
+              "speech": "lim_t→∞ t·e^(−bt) = 0 für b > 0"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Grenzwert t gegen unendlich von t·e^(−bt) = 0 für b > 0",
+              "lim_t→∞ t·e^(−bt) = 0 für b > 0",
               "lim t gegen unendlich von t·e^(−bt) = unendlich für b > 0"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Grenzwert mit Dominanz“ lautet: Grenzwert t gegen unendlich von t·e^(−bt) = 0 für b > 0. E-Funktion dominiert den polynomialen Faktor."
+          "sample_solution": "Die Formel „Grenzwert mit Dominanz“ lautet: lim_t→∞ t·e^(−bt) = 0 für b > 0. E-Funktion dominiert den polynomialen Faktor."
         },
         {
           "id": "01M9TZM42V85XBHNX175975A1Y",
@@ -3552,19 +3552,19 @@
             {
               "type": "math",
               "tex": "|\\vec a|=\\sqrt{x^2+y^2+z^2}",
-              "speech": "|a⃗| = Wurzel aus x² + y² + z²"
+              "speech": "|a→| = √(x² + y² + z²)"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "|a⃗| = Wurzel aus x² + y² + z²",
-              "|a⃗| = x + y + z"
+              "|a→| = √(x² + y² + z²)",
+              "|a→| = x + y + z"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Betrag eines Raumvektors“ lautet: |a⃗| = Wurzel aus x² + y² + z². Länge des Vektors a→ = (x; y; z)."
+          "sample_solution": "Die Formel „Betrag eines Raumvektors“ lautet: |a→| = √(x² + y² + z²). Länge des Vektors a→ = (x; y; z)."
         },
         {
           "id": "01M9TZM42VVQH536T12YVDVAB9",
@@ -3651,19 +3651,19 @@
             {
               "type": "math",
               "tex": "r\\cdot(x;y;z)=(rx;ry;rz)",
-              "speech": "r·(x; y; z) = (rx; ry; rz)"
+              "speech": "r·(x; y; z) = (r·x; r·y; r·z)"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "r·(x; y; z) = (rx; ry; rz)",
+              "r·(x; y; z) = (r·x; r·y; r·z)",
               "r·(x;y;z) = (x+r; y+r; z+r)"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Skalare Multiplikation“ lautet: r·(x; y; z) = (rx; ry; rz). R ∈ ℝ."
+          "sample_solution": "Die Formel „Skalare Multiplikation“ lautet: r·(x; y; z) = (r·x; r·y; r·z). R ∈ ℝ."
         },
         {
           "id": "01M9TZM42VFHC5Y5R6V5GNQBBA",
@@ -3750,19 +3750,19 @@
             {
               "type": "math",
               "tex": "[A\\mid b]",
-              "speech": "[A | b] erweiterte Koeffizientenmatrix"
+              "speech": "[A | b]"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "[A | b] erweiterte Koeffizientenmatrix",
+              "[A | b]",
               "[A] ohne rechte Seite b"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Erweiterte Koeffizientenmatrix“ lautet: [A | b] erweiterte Koeffizientenmatrix. Koeffizienten der Unbekannten links, rechte Seite rechts."
+          "sample_solution": "Die Formel „Erweiterte Koeffizientenmatrix“ lautet: [A | b]. Koeffizienten der Unbekannten links, rechte Seite rechts."
         },
         {
           "id": "01M9TZM42V3HFZ1MX6SJHTBV4B",
@@ -3849,19 +3849,19 @@
             {
               "type": "math",
               "tex": "\\vec a\\cdot\\vec b=xu+yv+zw",
-              "speech": "a⃗ · b⃗ = xu + yv + zw"
+              "speech": "a→ · b→ = x·u + y·v + z·w"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "a⃗ · b⃗ = xu + yv + zw",
-              "a⃗ · b⃗ = (x+u)(y+v)(z+w)"
+              "a→ · b→ = x·u + y·v + z·w",
+              "a→ · b→ = (x+u)(y+v)(z+w)"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Skalarprodukt“ lautet: a⃗ · b⃗ = xu + yv + zw. Für a→ = (x; y; z), b→ = (u; v; w)."
+          "sample_solution": "Die Formel „Skalarprodukt“ lautet: a→ · b→ = x·u + y·v + z·w. Für a→ = (x; y; z), b→ = (u; v; w)."
         },
         {
           "id": "01M9TZM42V7TSC0S3GBBCBYZPF",
@@ -3948,19 +3948,19 @@
             {
               "type": "math",
               "tex": "\\vec a\\times\\vec b=(yw-zv;\\ zu-xw;\\ xv-yu)",
-              "speech": "a⃗ × b⃗ = (yw − zv; zu − xw; xv − yu)"
+              "speech": "a→ × b→ = (y·w − z·v; z·u − x·w; x·v − y·u)"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "a⃗ × b⃗ = (yw − zv; zu − xw; xv − yu)",
-              "a⃗ × b⃗ = (xu; yv; zw)"
+              "a→ × b→ = (y·w − z·v; z·u − x·w; x·v − y·u)",
+              "a→ × b→ = (xu; yv; zw)"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Kreuzprodukt“ lautet: a⃗ × b⃗ = (yw − zv; zu − xw; xv − yu). Für a→ = (x; y; z), b→ = (u; v; w)."
+          "sample_solution": "Die Formel „Kreuzprodukt“ lautet: a→ × b→ = (y·w − z·v; z·u − x·w; x·v − y·u). Für a→ = (x; y; z), b→ = (u; v; w)."
         },
         {
           "id": "01M9TZM42VDR524WZ5CK35F3DM",
@@ -4047,19 +4047,19 @@
             {
               "type": "math",
               "tex": "(\\vec a\\times\\vec b)\\cdot\\vec c",
-              "speech": "(a⃗ × b⃗) · c⃗"
+              "speech": "(a→ × b→) · c→"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "(a⃗ × b⃗) · c⃗",
-              "a⃗ · b⃗ · c⃗"
+              "(a→ × b→) · c→",
+              "a→ · b→ · c→"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Spatprodukt“ lautet: (a⃗ × b⃗) · c⃗. Determinante der drei Vektoren."
+          "sample_solution": "Die Formel „Spatprodukt“ lautet: (a→ × b→) · c→. Determinante der drei Vektoren."
         },
         {
           "id": "01M9TZM42VV03F19VNR1M4HPP9",
@@ -4146,19 +4146,19 @@
             {
               "type": "math",
               "tex": "g:\\vec x=\\vec p+t\\cdot\\vec u",
-              "speech": "g: x⃗ = p⃗ + t·u⃗"
+              "speech": "g: x→ = p→ + t·u→, t ∈ ℝ"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "g: x⃗ = p⃗ + t·u⃗",
-              "g: x⃗ = p⃗ · t + u⃗"
+              "g: x→ = p→ + t·u→, t ∈ ℝ",
+              "g: x→ = p→ · t + u→"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Gerade in Parameterform“ lautet: g: x⃗ = p⃗ + t·u⃗. Aufpunkt p→, Richtungsvektor u→ ≠ 0→."
+          "sample_solution": "Die Formel „Gerade in Parameterform“ lautet: g: x→ = p→ + t·u→, t ∈ ℝ. Aufpunkt p→, Richtungsvektor u→ ≠ 0→."
         },
         {
           "id": "01M9TZM42V5FR8XS7KFDCBEZ2A",
@@ -4245,19 +4245,19 @@
             {
               "type": "math",
               "tex": "kollinear\\Rightarrow\\text{parallel oder identisch}",
-              "speech": "Kollineare Richtungen bedeuten parallel oder identisch"
+              "speech": "kollinear ⇒ parallel oder identisch; sonst Gleichungssystem lösen"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Kollineare Richtungen bedeuten parallel oder identisch",
+              "kollinear ⇒ parallel oder identisch; sonst Gleichungssystem lösen",
               "kollinear bedeutet immer windschief"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Lage zweier Geraden“ lautet: Kollineare Richtungen bedeuten parallel oder identisch. Lösung: Schnittpunkt; keine Lösung: windschief."
+          "sample_solution": "Die Formel „Lage zweier Geraden“ lautet: kollinear ⇒ parallel oder identisch; sonst Gleichungssystem lösen. Lösung: Schnittpunkt; keine Lösung: windschief."
         },
         {
           "id": "01M9TZM42VERBZ58M8WWV1CY65",
@@ -4344,19 +4344,19 @@
             {
               "type": "math",
               "tex": "d(P,E)=\\frac{|n_1p_1+n_2p_2+n_3p_3-d|}{|\\vec n|}",
-              "speech": "d(P,E) = |n₁p₁ + n₂p₂ + n₃p₃ − d| / |n⃗|"
+              "speech": "d(P, E) = |n₁p₁ + n₂p₂ + n₃p₃ − d| / |n→|"
             }
           ],
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "d(P,E) = |n₁p₁ + n₂p₂ + n₃p₃ − d| / |n⃗|",
-              "d(P,E) = |n₁p₁ + n₂p₂ + n₃p₃ − d|·|n⃗|"
+              "d(P, E) = |n₁p₁ + n₂p₂ + n₃p₃ − d| / |n→|",
+              "d(P,E) = |n₁p₁ + n₂p₂ + n₃p₃ − d|·|n→|"
             ],
             "correct_index": 0
           },
-          "sample_solution": "Die Formel „Abstand Punkt–Ebene“ lautet: d(P,E) = |n₁p₁ + n₂p₂ + n₃p₃ − d| / |n⃗|. E in Koordinatenform n₁x + n₂y + n₃z = d."
+          "sample_solution": "Die Formel „Abstand Punkt–Ebene“ lautet: d(P, E) = |n₁p₁ + n₂p₂ + n₃p₃ − d| / |n→|. E in Koordinatenform n₁x + n₂y + n₃z = d."
         },
         {
           "id": "01M9TZM42VWN9R0P0VTZ1MQ4RX",

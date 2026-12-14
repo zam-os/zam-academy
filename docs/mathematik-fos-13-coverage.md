@@ -137,7 +137,7 @@ wortgleiche Kompetenzerwartungen, 0 fehlend, beide Snapshot-Hashes stimmen;
 die zweite Installation verändert die Bibliothek nicht; beide Paketprüfungen
 (`app` und `cells`) laufen grün; die Root-Suite hat 89/89 Tests bestanden;
 `package-version.mjs check origin/main` meldet „Every changed package raised its
-version.“; der Katalog enthält 235 Zellen. `dist/index.html` hat 382,77 kB, das
+version.“; der Katalog enthält 237 Zellen. `dist/index.html` hat 382,79 kB, das
 Offline-ZIP enthält dieselbe Einzeldatei und `verify-release.mjs` bestätigt den
 Abschluss.
 

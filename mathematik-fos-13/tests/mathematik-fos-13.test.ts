@@ -230,9 +230,11 @@ describe("FOS 13 curriculum contract", () => {
 
 
   it("keeps card text complete and tied to the lesson", () => {
+    const powerText = (content: string) =>
+      content.startsWith("(") && content.endsWith(")") ? `^${content}` : `^(${content})`;
     const strip = (raw: string) =>
       raw
-        .replace(/<sup>([\s\S]*?)<\/sup>/g, "^($1)")
+        .replace(/<sup>([\s\S]*?)<\/sup>/g, (_m, content: string) => powerText(content))
         .replace(/<sub>([\s\S]*?)<\/sub>/g, "_$1")
         .replace(/<\/?(?:strong|em|span|br|p|li|ul|ol|div|small|code|table|thead|tbody|tr|th|td|dl|dt|dd|a|img|hr|h[1-6])\b[^>]*>/gi, " ")
         .replace(/&amp;/g, "&")
@@ -243,6 +245,7 @@ describe("FOS 13 curriculum contract", () => {
         .replace(/&nbsp;/g, " ")
         .replace(/\s+/g, " ")
         .trim();
+    const speechOf = (html: string) => strip(html).replace(/\\/g, " ohne ").replace(/\s+/g, " ").trim();
     const cap = (text: string) => (text ? text[0].toUpperCase() + text.slice(1) : text);
     for (const atom of cell.atoms) {
       const lesson = findLessonById(atom.slug.slice("mfos13-".length))!.lesson;
@@ -263,6 +266,11 @@ describe("FOS 13 curriculum contract", () => {
         .map((segment) => ("text" in segment ? segment.text : ""))
         .join("");
       expect(questionText, `${atom.slug} formula question`).toContain(`„${formula.name}“`);
+      expect(formulaItem.concept_segments?.[0], `${atom.slug} math segment`).toMatchObject({
+        type: "math",
+        speech: speechOf(formula.html),
+      });
+      expect(formulaItem.fast_check?.options[0], `${atom.slug} fast check`).toBe(speechOf(formula.html));
       expect(formulaItem.sample_solution, `${atom.slug} formula answer`).toContain(
         `Die Formel „${formula.name}“ lautet:`,
       );

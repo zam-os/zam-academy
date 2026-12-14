@@ -605,7 +605,7 @@ function linePlaneLab(spec: LessonSpec): LabDefinition {
         label: "Lage der Geraden zur Ebene",
         compute: (v) => {
           if (normU(v) < 1e-9 || normN(v) < 1e-9) return "nicht definiert";
-          if (Math.abs(dot(v)) < 1e-9) return "parallel zur Ebene";
+          if (Math.abs(dot(v)) < 1e-9) return "liegt in der Ebene";
           if (crossLen(v) < 1e-9) return "senkrecht zur Ebene";
           return "schräg schneidend";
         },
@@ -950,7 +950,7 @@ function customLabGoals(id: string): LabGoal[] | undefined {
     ["abstand", "Erzeuge einen Abstand der Ebene vom Ursprung über 2,5.", (v) => Math.hypot(v.n1, v.n2, v.n3) > 0 && Math.abs(v.d) / Math.hypot(v.n1, v.n2, v.n3) > 2.5],
   ]);
   if (id === "n19-lagebesonderheiten-schnitt") return goals([
-    ["parallel", "Erzeuge eine Gerade parallel zur Ebene: u→ · n→ = 0 bei beiden Vektoren ungleich null.", (v) => {
+    ["in-der-ebene", "Erzeuge eine Gerade, die in der Ebene liegt: u→ · n→ = 0 bei beiden Vektoren ungleich null.", (v) => {
       const un = Math.hypot(v.a, v.b, v.c);
       const nn = Math.hypot(v.n1, v.n2, v.n3);
       return un > 0 && nn > 0 && Math.abs(v.a * v.n1 + v.b * v.n2 + v.c * v.n3) < 1e-9;
