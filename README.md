@@ -104,6 +104,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Wirtschaft 12 Berufsoberschule (LehrplanPLUS Bayern, BWL gültig ab 2027/28 und VWL, Ausbildungsrichtung W; [coverage](docs/wirtschaft-bos-12-coverage.md)) | [`wirtschaft-bos-12/`](wirtschaft-bos-12/) | Built by Pages on merge | `zam-academy:wirtschaft-bos-12` |
 | Geschichte 11 Fachoberschule (LehrplanPLUS Bayern, alle Ausbildungsrichtungen) | [`geschichte-fos-11/`](geschichte-fos-11/) | Built by Pages on merge | `zam-academy:geschichte-fos-11` |
 | Deutsch 11 Fachoberschule (LehrplanPLUS Bayern, gültig ab Schuljahr 2026/27; [coverage](docs/deutsch-fos-11-coverage.md)) | [`deutsch-fos-11/`](deutsch-fos-11/) | Built by Pages on merge | `zam-academy:deutsch-fos-11` |
+| Deutsch 12 Fachoberschule (LehrplanPLUS Bayern, gültig ab Schuljahr 2027/28; [coverage](docs/deutsch-fos-12-coverage.md)) | [`deutsch-fos-12/`](deutsch-fos-12/) | Built by Pages on merge | `zam-academy:deutsch-fos-12` |
 | Französisch 11 Fachoberschule (LehrplanPLUS Bayern, Grundkurs und Aufbaukurs F12/11; [coverage](docs/franzoesisch-fos-11-coverage.md)) | [`franzoesisch-fos-11/`](franzoesisch-fos-11/) | Built by Pages on merge | `zam-academy:franzoesisch-fos-11` |
 | Englisch 11 Fachoberschule (LehrplanPLUS Bayern, gültig ab Schuljahr 2017/18; [coverage](docs/englisch-fos-11-coverage.md)) | [`englisch-fos-11/`](englisch-fos-11/) | Built by Pages on merge | `zam-academy:englisch-fos-11` |
 | Englisch 12 Fachoberschule (LehrplanPLUS Bayern, gültig ab Schuljahr 2018/19; [coverage](docs/englisch-fos-12-coverage.md)) | [`englisch-fos-12/`](englisch-fos-12/) | Built by Pages on merge | `zam-academy:englisch-fos-12` |
@@ -350,6 +351,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Wirtschaft 12 Berufsoberschule: cd wirtschaft-bos-12 (dev server on :5403)
 # Geschichte 11 Fachoberschule: cd geschichte-fos-11 (dev server on :5367)
 # Deutsch 11 Fachoberschule: cd deutsch-fos-11 (dev server on :5368)
+# Deutsch 12 Fachoberschule: cd deutsch-fos-12 (dev server on :5406)
 # Französisch 11 Fachoberschule: cd franzoesisch-fos-11 (dev server on :5369)
 # Englisch 11 Fachoberschule: cd englisch-fos-11 (dev server on :5370)
 # Englisch 12 Fachoberschule: cd englisch-fos-12 (dev server on :5375)
