@@ -730,16 +730,16 @@
     },
     "tasks": {
       "1": {
-        "prompt": "Stelle im Modell das Niveau n = 1 und n = 2 ein. Beschreibe den Unterschied der Wellenfunktionen und der Wahrscheinlichkeitsdichte in der Topfmitte. Berechne E₁ für ein Elektron bei L = 1,0 nm.",
+        "prompt": "Stelle im Modell das Niveau n = 1 und n = 2 ein. Beschreibe den Unterschied der Wellenfunktionen und der Wahrscheinlichkeitsdichte in der Topfmitte. Prüfe, dass ψ₁(0) = ψ₁(L) = 0 gilt, erkläre die Normierung und berechne E₁ für ein Elektron bei L = 1,0 nm.",
         "hints": [
           "Bei n = 2 hat die Wellenfunktion in der Mitte einen Knoten.",
-          "Setze h, m und L in E₁ = h²/(8mL²) ein."
+          "Setze in ψ₁(x) = √(2/L) sin(πx/L) die Randwerte 0 und L ein; die Normierung sorgt dafür, dass die Gesamtwahrscheinlichkeit 1 ist."
         ],
-        "model": "Bei n = 1 ist ψ in der Mitte maximal und |ψ|² zeigt dort den höchsten Wert; an den Wänden ist beides null. Bei n = 2 wechselt ψ in der Mitte das Vorzeichen, die Wahrscheinlichkeitsdichte |ψ|² ist dort null. Für L = 1,0 nm ergibt die Rechnung E₁ ≈ 0,376 eV.",
+        "model": "Bei n = 1 ist ψ in der Mitte maximal und |ψ|² zeigt dort den höchsten Wert; an den Wänden ist beides null. Bei n = 2 wechselt ψ in der Mitte das Vorzeichen, die Wahrscheinlichkeitsdichte |ψ|² ist dort null. Für ψ₁(x) = √(2/L) sin(πx/L) gilt ψ₁(0) = 0 und ψ₁(L) = sin(π) · √(2/L) = 0. Der Faktor √(2/L) normiert die Wellenfunktion so, dass ∫₀ᴸ |ψ₁|² dx = 1 ist. Für L = 1,0 nm ergibt die Rechnung E₁ ≈ 0,376 eV.",
         "criteria": [
           "Wellenfunktionen für n = 1 und n = 2 verglichen",
-          "Wahrscheinlichkeitsdichte in der Mitte korrekt beschrieben",
-          "E₁ ≈ 0,376 eV berechnet"
+          "Randbedingungen ψ(0)=ψ(L)=0 an ψ₁ geprüft",
+          "Normierung und E₁ ≈ 0,376 eV erklärt"
         ]
       },
       "2": {
@@ -1057,18 +1057,17 @@
     "period": "Ph13 LB 3 (T) · Quanten- und Atomphysik",
     "intro": "Erkläre, wie zusätzliche Raumrichtungen die Energieniveaus und ihre Entartung verändern.",
     "paragraphs": [
-      "Schließt man ein Quantenobjekt in einen quaderförmigen Kasten mit den Kantenlängen Lx, Ly und Lz ein, lassen sich die drei Raumrichtungen trennen. Die Wellenfunktion ist das Produkt aus drei Sinusfunktionen, und die Energie ist die Summe der drei eindimensionalen Beiträge: E_{nx,ny,nz} = (h²/(8m)) · (nx²/Lx² + ny²/Ly² + nz²/Lz²). Die Quantenzahlen nx, ny und nz laufen jeweils unabhängig voneinander durch 1, 2, 3, ….",
-      "Für einen Würfel mit gleicher Kantenlänge L gilt E = (h²/(8mL²)) · (nx² + ny² + nz²). Die Energie hängt dann nur von der Summe der Quadrate der Quantenzahlen ab. Deshalb können verschiedene Zustände dieselbe Energie besitzen: (1,1,2), (1,2,1) und (2,1,1) liefern alle die Summe 6 und sind dreifach entartet. Im zweidimensionalen Quadrat sind (1,2) und (2,1) zweifach entartet. Die Entartung ist eine Folge der Symmetrie; wird der Kasten zum Quader verzerrt oder wirkt ein äußeres Feld, spalten die Niveaus auf.",
-      "Die Wahrscheinlichkeitsdichte |ψ_{nx,ny,nz}|² ist ein Produkt der drei Richtungsanteile. Zusätzliche Nullflächen (Knotenebenen) entstehen, sobald eine der Quantenzahlen größer als 1 ist. Räumliche Potentialtöpfe beschreiben zum Beispiel Elektronen in Nanostrukturen (Quantenpunkte) oder einfache Modelle für Atome; der eindimensionale Topf ist nur eine Vereinfachung. Für ein Elektron im Würfel der Kante L = 1,0 nm beträgt die Grundenergie E₁ = h²/(8mL²) ≈ 0,376 eV; der Würfelgrundzustand (1,1,1) liegt damit bei 3E₁ ≈ 1,13 eV.",
-      "Beispiel. Ein Elektron befindet sich in einem Würfel der Kante L = 1,0 nm. Für (1,1,1) ist E = 3E₁ ≈ 1,13 eV. Der Zustand (1,1,2) hat die Energie 6E₁ ≈ 2,26 eV und ist mit (1,2,1) und (2,1,1) dreifach entartet. Würde man den Kasten zu einem Quader mit verschieden langen Kanten verformen, hätten diese drei Zustände unterschiedliche Energien."
+      "Schließt man ein Quantenobjekt in einen quaderförmigen Kasten mit den Kantenlängen Lx, Ly und Lz ein, lassen sich die drei Raumrichtungen trennen. Die Wellenfunktion ist das Produkt aus drei Sinusfunktionen, und die Energie setzt sich aus den Beiträgen der drei Richtungen zusammen. Die Quantenzahlen nx, ny und nz laufen jeweils unabhängig voneinander durch 1, 2, 3, ….",
+      "Für einen Würfel mit gleicher Kantenlänge in allen drei Richtungen sind die drei Raumrichtungen gleichberechtigt: Die Energie hängt von der Summe der Quadrate der drei Quantenzahlen ab. Deshalb können verschiedene Zustände dieselbe Energie besitzen: (1,1,2), (1,2,1) und (2,1,1) liefern alle die Summe 6 und sind dreifach entartet. Im zweidimensionalen Quadrat sind (1,2) und (2,1) zweifach entartet. Die Entartung ist eine Folge der Symmetrie; wird der Kasten zum Quader verzerrt oder wirkt ein äußeres Feld, spalten die Niveaus auf.",
+      "Die Wahrscheinlichkeitsdichte ist ein Produkt der drei Richtungsanteile. Zusätzliche Nullflächen (Knotenebenen) entstehen, sobald eine der Quantenzahlen größer als 1 ist. Räumliche Potenzialtöpfe beschreiben zum Beispiel Elektronen in Nanostrukturen (Quantenpunkte) oder einfache Modelle für Atome; der eindimensionale Topf ist nur eine Vereinfachung.",
+      "Beispiel. Im Würfel haben die Zustände (1,1,2), (1,2,1) und (2,1,1) dieselbe Energie, weil die Summe der Quantenzahlenquadrate jeweils 1² + 1² + 2² = 6 beträgt. Der Zustand (1,1,1) hat mit 1² + 1² + 1² = 3 eine niedrigere Energie. Verformt man den Würfel zu einem Quader mit verschieden langen Kanten, haben die drei Zustände nicht mehr dieselbe Energie; die Entartung ist teilweise aufgehoben."
     ],
     "takeaway": "In zwei oder drei Dimensionen addieren sich die Energiebeiträge der einzelnen Richtungen; verschiedene Quantenzahl-Kombinationen können dieselbe Energie besitzen (Entartung), die bei Symmetriebrechung aufspaltet.",
     "formulas": [
-      "2D: E_{nx,ny} = (h²/(8m))(nx²/Lx² + ny²/Ly²)",
-      "3D: E_{nx,ny,nz} = (h²/(8m))(nx²/Lx² + ny²/Ly² + nz²/Lz²)",
-      "Würfel der Kante L: E = (h²/(8mL²))(nx² + ny² + nz²)",
-      "Entartung: mehrere Zustände mit gleicher Energie",
-      "ψ_{nx,ny,nz} = Produkt der drei Sinusfunktionen"
+      "2D/3D: drei unabhängige Quantenzahlen nx, ny, nz",
+      "Würfel: Energie hängt von der Summe nx² + ny² + nz² ab",
+      "Entartung: mehrere verschiedene Zustände mit gleicher Energie",
+      "Symmetriebruch durch Quader oder äußeres Feld hebt Entartung auf"
     ],
     "sourceIds": [
       "lp-qa-alt",
@@ -1118,33 +1117,32 @@
     },
     "tasks": {
       "1": {
-        "prompt": "Stelle im Modell die Kantenlänge auf 1,0 nm ein. Lies die Energien von (1,1,1) und (1,1,2) ab und prüfe sie mit E₁ = 0,376 eV. Erkläre, warum (1,1,2) dreifach entartet ist.",
+        "prompt": "Erkläre im Modell anhand des Würfels, warum die Zustände (1,1,2), (1,2,1) und (2,1,1) dieselbe Energie besitzen. Vergleiche mit dem Zustand (1,1,1) und begründe, warum man von Entartung spricht.",
         "hints": [
-          "Im Würfel ist E(1,1,1) = 3E₁ und E(1,1,2) = 6E₁.",
-          "Vertausche die Quantenzahlen 2 und 1."
+          "Die Energie hängt im Würfel nur von der Summe der Quadrate der Quantenzahlen ab.",
+          "Vertausche die Quantenzahlen und prüfe, ob sich die Summe ändert."
         ],
-        "model": "Bei L = 1,0 nm zeigt das Modell E(1,1,1) ≈ 1,13 eV und E(1,1,2) ≈ 2,26 eV. Mit E₁ ≈ 0,376 eV ergeben 3E₁ und 6E₁ dieselben Werte. Die drei Zustände (1,1,2), (1,2,1) und (2,1,1) besitzen dieselbe Summe 6 und damit dieselbe Energie; sie unterscheiden sich in der Richtung, in der die zweite halbe Welle liegt.",
+        "model": "Im Würfel gilt E proportional zu nx² + ny² + nz². Für (1,1,2), (1,2,1) und (2,1,1) ist die Summe jeweils 1 + 1 + 4 = 6; die drei verschiedenen Zustände haben deshalb dieselbe Energie und heißen entartet. Der Zustand (1,1,1) hat die kleinere Summe 3 und damit eine niedrigere Energie. Die Entartung folgt aus der gleichen Kantenlänge in allen drei Raumrichtungen.",
         "criteria": [
-          "Energien bei L = 1,0 nm abgelesen",
-          "Werte mit 3E₁ und 6E₁ geprüft",
-          "Dreifache Entartung durch Vertauschung der Quantenzahlen erklärt"
+          "Summe der Quantenzahlenquadrate für die drei Zustände gleich erklärt",
+          "(1,1,1) mit kleinerer Summe und niedrigerer Energie verglichen",
+          "Entartung als Folge der Würfelsymmetrie begründet"
         ]
       },
       "2": {
-        "prompt": "Ein Elektron befindet sich in einem quadratischen Kasten mit L = 1,0 nm in beiden Richtungen. Vergleiche die Energien der Zustände (1,1), (1,2) und (2,2) mit dem eindimensionalen Topf derselben Breite. Erkläre, was bei einer Verlängerung einer Kante geschieht.",
+        "prompt": "Ein Quader hat in x-Richtung eine andere Kantenlänge als in y- und z-Richtung. Erkläre, was mit der Entartung der Zustände (1,1,2), (1,2,1) und (2,1,1) geschieht, und begründe, warum die quantenmechanische Beschreibung in zwei oder drei Dimensionen die reale Welt besser modelliert als ein eindimensionaler Topf.",
         "hints": [
-          "Im Quadrat ist E = (h²/(8mL²))(nx² + ny²) = (nx² + ny²)E₁.",
-          "Bei Lx ≠ Ly werden die Beiträge x und y verschieden gewichtet."
+          "Untersuche, welche Quantenzahl bei den drei Zuständen jeweils den Wert 2 trägt.",
+          "Vergleiche die Symmetrie des Quaders mit der des Würfels und nenne Beispiele wie Quantenpunkte oder Atome."
         ],
-        "model": "Im Quadrat ist E(1,1) = 2E₁ ≈ 0,75 eV, E(1,2) = E(2,1) = 5E₁ ≈ 1,88 eV und E(2,2) = 8E₁ ≈ 3,01 eV. Im eindimensionalen Topf derselben Breite wären E₁ ≈ 0,376 eV und E₂ = 4E₁ ≈ 1,50 eV; die zweite Raumrichtung erhöht die Grundenergie und erzeugt zusätzliche Zustände. Verlängert man eine Kante, wird der Beitrag dieser Richtung kleiner; die Entartung von (1,2) und (2,1) wird aufgehoben.",
+        "model": "Beim Quader mit Lx ≠ Ly = Lz tragen (1,1,2) und (1,2,1) die 2 in y- beziehungsweise z-Richtung und bleiben gleich energiegleich; (2,1,1) trägt die 2 in x-Richtung und hat wegen der anderen Kantenlänge eine andere Energie. Die Entartung ist also teilweise aufgehoben: Die Symmetrie des Kastens bestimmt, welche Zustände dieselbe Energie besitzen. Reale Quantenobjekte sind in mindestens drei Raumrichtungen eingeschlossen, zum Beispiel Elektronen in Quantenpunkten oder Atomen; der eindimensionale Topf ist nur eine didaktische Vereinfachung.",
         "criteria": [
-          "Energien (1,1), (1,2) und (2,2) mit E₁ berechnet",
-          "Vergleich mit dem eindimensionalen Topf gezogen",
-          "Aufhebung der Entartung bei ungleichen Kanten erklärt"
+          "Aufhebung der Entartung für (2,1,1) im Quader begründet",
+          "Verbleibende Gleichheit von (1,1,2) und (1,2,1) erkannt",
+          "Grenzen des eindimensionalen Modells mit Beispielen erklärt"
         ]
       }
     },
-    "model": "qa-mehrdimensional",
-    "calculation": "qa-mehrdimensional"
+    "model": "qa-mehrdimensional"
   }
 ]

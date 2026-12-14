@@ -426,14 +426,14 @@ const tasks: Record<string, Exercises> = {
       ];
     },
     (n) => {
-      const dE = E1_BOX_NM * (n * n - (n - 1) ** 2);
+      const probability = n % 2 === 1 ? 0.5 + 1 / (n * Math.PI) : 0.5;
       return [
-        `Ein Elektron im Potenzialtopf der Breite 1,0 nm fällt vom Niveau n = ${n} auf das Niveau n = ${n - 1}. Berechne die Wellenlänge des emittierten Photons in nm. Verwende E₁ = 0,376 eV und hc = 1240 eV·nm.`,
-        HC_EV_NM / dE,
-        "Die Energien sind E_n = n²E₁. Berechne ΔE = (n² − (n − 1)²)E₁ und daraus λ = hc/ΔE.",
+        `Ein Elektron befindet sich im unendlich hohen Potenzialtopf der Breite L im Zustand n = ${n}. Berechne die Wahrscheinlichkeit in Prozent, es im mittleren Bereich von L/4 bis 3L/4 zu finden.`,
+        probability * 100,
+        "Die Wahrscheinlichkeitsdichte ist |ψ_n|² = (2/L) sin²(nπx/L). Integriere von L/4 bis 3L/4: P = 1/2 − [sin(3nπ/2) − sin(nπ/2)]/(2nπ). Für gerade n ist P = 1/2, für ungerade n ist P = 1/2 + 1/(nπ); multipliziere mit 100 für Prozent.",
       ];
     },
-    "nm",
+    "%",
   ],
   "qa-mehrelektronen": [
     "eV",
@@ -594,26 +594,6 @@ const tasks: Record<string, Exercises> = {
       ];
     },
     "cm",
-  ],
-  "qa-mehrdimensional": [
-    "eV",
-    (n) => {
-      const L = n * 0.5;
-      return [
-        `Ein Elektron befindet sich in einem Würfel der Kantenlänge L = ${n} · 0,50 nm. Berechne die Energie des Grundzustands (1,1,1) in eV. Verwende E₁ = 0,376 eV/(L in nm)².`,
-        (3 * E1_BOX_NM) / (L * L),
-        "Für den Würfel ist E(1,1,1) = (1² + 1² + 1²)E₁ = 3E₁. Berechne E₁ mit L in nm und multipliziere mit 3.",
-      ];
-    },
-    (n) => {
-      const L = n * 0.5;
-      return [
-        `Ein Elektron befindet sich in einem Würfel der Kantenlänge L = ${n} · 0,50 nm. Berechne die Energie des Zustands (1,1,2) in eV. Verwende E₁ = 0,376 eV/(L in nm)².`,
-        (6 * E1_BOX_NM) / (L * L),
-        "Für den Würfel ist E(1,1,2) = (1² + 1² + 2²)E₁ = 6E₁. Berechne E₁ mit L in nm und multipliziere mit 6.",
-      ];
-    },
-    "eV",
   ],
   "kp-streuung": [
     "fm",

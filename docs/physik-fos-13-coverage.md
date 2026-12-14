@@ -178,13 +178,16 @@ sowie Gamma-/Alpha-Äquivalentdosis. Jedes Labor beginnt mit keinem erfüllten
 Ziel; die Tests öffnen beide Vergleichssituationen und prüfen jeden Regler-
 oder Auswahlwert auf endliche Zeichnung und Anzeigen.
 
-**Rechenaufgaben.** 31 Lektions-IDs besitzen je zwei Generatoren mit eigener
-Level-1- und Level-2-Logik (26 im neuen, 31 im alten Lehrplan); zehn Lektionen
+**Rechenaufgaben.** 30 Lektions-IDs besitzen je zwei Generatoren mit eigener
+Level-1- und Level-2-Logik (26 im neuen, 30 im alten Lehrplan); elf Lektionen
 bleiben ohne Rechengenerator, weil sie qualitativ oder experimentell angelegt
 sind (`ew-daempfung`, `ew-dipol`, `ew-lichtwelle`, `qa-welcher-weg`,
-`qa-potenziale`, `kp-radioaktivitaet`, `ef-forschung`, `ew-rueckkopplung`,
-`ew-gekoppelt`, `ew-strahlung`). Jeder Generator wird mit 80 Startwerten pro
-Level geprüft, jede Level-2-Einheit wird über eine Einheitenprüfung mit der
+`qa-potenziale`, `qa-mehrdimensional`, `kp-radioaktivitaet`, `ef-forschung`,
+`ew-rueckkopplung`, `ew-gekoppelt`, `ew-strahlung`). Der quantitative Umgang mit
+dem eindimensionalen Potenzialtopf einschließlich Normierung und
+Wahrscheinlichkeitsintegration über ein Intervall liegt in `qa-potenzialtopf`;
+`qa-mehrdimensional` bleibt qualitativ. Jeder Generator wird mit 80 Startwerten
+pro Level geprüft, jede Level-2-Einheit wird über eine Einheitenprüfung mit der
 Aufgabenstellung abgeglichen; Dezimalkomma und Dezimalpunkt werden akzeptiert.
 
 ## Quellen
@@ -206,7 +209,7 @@ Laufzeit gibt es keine externen Anfragen.
 ## ZAM und Bestandsabgleich
 
 Die 41 Atome enthalten je drei Karten (123 Karten): zwei schnelle Abrufe
-(`tier1_fast`, davon 22 Formelkarten mit `concept_segments` in TeX und
+(`tier1_fast`, davon 21 Formelkarten mit `concept_segments` in TeX und
 deutscher Sprechform) und eine Transferkarte (`tier2_synthesis`) mit
 `sample_solution`. Jede Karte verweist auf ihre Lektion
 `https://academy.zam-os.org/physik-fos-13/#lesson=<id>`. Atom- und Karten-IDs
@@ -266,8 +269,8 @@ node scripts/build-catalog.mjs /tmp/zam-academy-pfos13-catalog.json
 
 Ergebnisse:
 
-- Typprüfung ohne Befund; **121 Tests grün** (41 Modelllabore mit Raster- und
-  Zielprüfungen, 31 Aufgabengeneratoren mit je 80 Startwerten pro Level und
+- Typprüfung ohne Befund; **120 Tests grün** (41 Modelllabore mit Raster- und
+  Zielprüfungen, 30 Aufgabengeneratoren mit je 80 Startwerten pro Level und
   einer Einheitenprüfung für Level 2, Planstandard und Planwechsel in der
   Speicherung, Vertragstests für Lektionen, Coverage, Quellen und Zelle).
 - **55 wortgleiche Kompetenzerwartungen, 0 fehlend** (29 alt, 26 neu); beide
@@ -278,7 +281,7 @@ Ergebnisse:
 - Beide Paketprüfungen (`app` und `cells`) laufen grün; die Root-Suite hat
   **89/89 Tests** bestanden; `package-version.mjs` meldet „Every changed
   package raised its version.“; der Katalog enthält 240 Zellen.
-- `dist/index.html` hat 357,12 kB (gzip 106,78 kB); das Offline-ZIP
+- `dist/index.html` hat 359,59 kB (gzip 107,74 kB); das Offline-ZIP
   `ZAM-Academy-Physik-13-FOS-offline.zip` enthält dieselbe Einzeldatei und
   `verify-release.mjs` bestätigt den Abschluss.
 - **Quellen:** Alle 47 Wikipedia-Adressen lieferten Status 200, keine ist eine
@@ -293,8 +296,10 @@ Werkstatt und die passende Rechen- oder Schreibaufgabe; `NaN`, `undefined`,
 Seiten, 0 Befunde. Zusätzlich wurden die Lernpfade für beide Pläne geprüft:
 Der Standard zeigt 41 Lektionen im alten Lehrplan, `?plan=neu` zeigt 32
 Lektionen im neuen Lehrplan, der Umschalter steht auf dem passenden Wert und
-der Fußzeilen-Lehrplanlink wechselt mit. Bildschirmfotos des Lernpfads (alt und
-neu) sowie der alten Lektion `ef-ladung` wurden angesehen.
+der Fußzeilen-Lehrplanlink wechselt mit. Der Wechsel per Auswahl aktualisiert den
+`plan`-Parameter der URL und bleibt nach einem Reload erhalten (per
+Chrome-DevTools-Protokoll geprüft). Bildschirmfotos des Lernpfads (alt und neu)
+sowie der alten Lektion `ef-ladung` wurden angesehen.
 
 ## Offen
 

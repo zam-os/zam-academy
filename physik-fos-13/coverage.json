@@ -188,7 +188,7 @@
         "ew-schwingkreis"
       ],
       "status": "implemented",
-      "evidence": "Induktiv gekoppelte Schwingkreise, Resonanz, Phasenverschiebung und optimale drahtlose Energieübertragung werden mit Modellkurven und Auswertungsaufgaben behandelt."
+      "evidence": "Induktiv gekoppelte Schwingkreise, Resonanz, Phasenverschiebung und optimale drahtlose Energieübertragung werden mit Modellkurven behandelt; eine Messreihe mit neun Frequenzpunkten wird in einer Aufgabe grafisch ausgewertet."
     },
     {
       "plan": "alt",
@@ -210,7 +210,7 @@
         "ew-abstrahlung"
       ],
       "status": "implemented",
-      "evidence": "Abstrahlcharakteristik, Empfang mit Stabantennen und Spulenantennen, Resonanz und optimale Empfangslänge werden erklärt, berechnet und in Aufgaben angewendet."
+      "evidence": "Abstrahlcharakteristik, Empfang mit Stabantennen und Spulenantennen, Ausrichtung einer Rahmen-/Spulenantenne zum magnetischen Wechselfeld, Resonanz und optimale Empfangslänge werden erklärt, berechnet und in Aufgaben angewendet."
     },
     {
       "plan": "alt",
@@ -338,7 +338,7 @@
         "qa-mehrdimensional"
       ],
       "status": "implemented",
-      "evidence": "Reellwertige Zustandsfunktionen, Randbedingungen, Ψ und |Ψ|², diskrete Energien im eindimensionalen Topf, weitere Potenzialformen sowie zwei- und dreidimensionale Potenzialtöpfe werden im Modell und in Aufgaben behandelt."
+      "evidence": "Reellwertige Zustandsfunktionen, Randbedingungen und Normierung, Wahrscheinlichkeitsdichte und Integration über ein Intervall im eindimensionalen Topf werden quantitativ geübt; weitere Potenzialformen sowie zwei- und dreidimensionale Potenzialtöpfe werden qualitativ über Quantenzahlen, Entartung und Symmetriebruch behandelt."
     },
     {
       "plan": "alt",
@@ -442,7 +442,7 @@
         "kp-radioaktivitaet"
       ],
       "status": "implemented",
-      "evidence": "Wirkung ionisierender Strahlung auf Gewebe, Aktivität, Energie- und Äquivalentdosis, Messgeräte, medizinische Anwendungen, Risiko-Nutzen-Abwägung und Strahlenschutzmaßnahmen werden erklärt und in Aufgaben bewertet."
+      "evidence": "Wirkung ionisierender Strahlung auf Gewebe, Aktivität, Energie- und Äquivalentdosis, Messgeräte mit Unterscheidung von Zählrate und Aktivität, medizinische Anwendungen, Risiko-Nutzen-Abwägung und Strahlenschutzmaßnahmen werden erklärt und in Aufgaben bewertet."
     },
     {
       "plan": "neu",
@@ -645,7 +645,7 @@
         "qa-potenzialtopf"
       ],
       "status": "implemented",
-      "evidence": "qa-potenzialtopf: Erklärung, Modelllabor und Aufgaben auf zwei Niveaus decken die Kompetenzerwartung ab."
+      "evidence": "ψ_n(x)=√(2/L) sin(nπx/L), Randbedingungen, Normierung, |ψ_n|² als Wahrscheinlichkeitsdichte, Wahrscheinlichkeitsintegration über ein Intervall sowie E_n = n²h²/(8mL²) werden in Erklärung, Modell und quantitativen Aufgaben behandelt."
     },
     {
       "plan": "neu",

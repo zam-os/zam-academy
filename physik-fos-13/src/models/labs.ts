@@ -1012,50 +1012,96 @@ export const LABS: Record<string, Lab> = {
     "Intensität in W/m²",
     series("I = P/(4πr²) mit P = 1 W", (r) => 1 / (4 * Math.PI * r * r)),
   ),
-  "ew-anwendung": relation(
-    input("Abstand x des Maximums auf dem Schirm", "cm", 2, 8, 0.5),
-    ["x = 2 cm", "x = 8 cm"],
-    "Vergleiche die berechnete Spurbreite bei x = 2 cm und x = 8 cm. Wie hängt d mit dem Beugungswinkel zusammen?",
-    "Spurbreite d in µm",
-    series("λ = 650 nm, L = 10 cm, k = 1", (x) => 0.65 * Math.sqrt(x * x + 100) / x),
-  ),
-  "qa-mehrdimensional": {
-    input: input("Kantenlänge L", "nm", 0.5, 2, 0.25),
-    cases: ["0,5 nm", "2,0 nm"],
+  "ew-anwendung": {
+    input: input("Abstand x des Maximums auf dem Schirm", "cm", 2, 8, 0.1),
+    cases: ["x = 2 cm", "x = 8 cm"],
     question:
-      "Vergleiche die Energien von (1,1,1) und (1,1,2). Warum sind (1,1,2), (1,2,1) und (2,1,1) im Würfel entartet?",
-    plot: (L) =>
+      "Vergleiche die berechnete Spurbreite bei x = 2 cm und x = 8 cm. Wie hängt d mit dem Beugungswinkel zusammen?",
+    plot: (x) =>
       plot(
-        "Kantenlänge L in nm",
-        "Energie in eV",
-        0.5,
+        "Abstand x auf dem Schirm in cm",
+        "Spurbreite d in µm",
         2,
+        8,
         [
-          series("E(1,1,1) = 3E₁", (x) => (3 * E1_BOX_NM) / (x * x)),
-          series("E(1,1,2) = 6E₁", (x) => (6 * E1_BOX_NM) / (x * x)),
+          series(
+            "λ = 650 nm, L = 10 cm, k = 1",
+            (value) => 0.65 * Math.sqrt(value * value + 100) / value,
+          ),
         ],
-        L,
+        x,
       ),
-    readouts: (L) => {
-      const E1 = E1_BOX_NM / (L * L);
+    readouts: (x) => {
+      const sin = x / Math.sqrt(x * x + 100);
       return [
-        ["E(1,1,1) in eV", 3 * E1],
-        ["E(1,1,2) in eV", 6 * E1],
-        ["E₁ in eV", E1],
-        ["Entartung von (1,1,2)", 3],
+        ["sin θ", sin],
+        ["Spurbreite d in µm", 0.65 / sin],
+        ["Abstand x in cm", x],
       ];
     },
   },
-  "kp-streuung": relation(
-    input("Kinetische Energie des Elektrons", "MeV", 10, 200, 10),
-    ["10 MeV", "200 MeV"],
-    "Vergleiche die Wellenlänge bei 10 MeV und 200 MeV. Warum braucht man für kleinere Strukturen höhere Energien?",
-    "de-Broglie-Wellenlänge in fm",
-    series("λ = h c/(p c) für ein Elektron", (E) => {
+  "qa-mehrdimensional": {
+    input: input("Kantenverhältnis Ly/Lx", "", 1, 2, 0.25),
+    cases: ["Würfel (1:1)", "Quader (2:1)"],
+    question:
+      "Vergleiche die Zustände (1,1,2), (1,2,1) und (2,1,1) bei Ly/Lx = 1 und bei Ly/Lx = 2. Wann sind sie entartet, wann spaltet sich ein Niveau ab?",
+    plot: (ratio) =>
+      plot(
+        "Kantenverhältnis Ly/Lx",
+        "relative Energie in E₁",
+        1,
+        2,
+        [
+          series("(1,1,2) und (2,1,1)", (r) => 5 + 1 / (r * r)),
+          series("(1,2,1)", (r) => 2 + 4 / (r * r)),
+        ],
+        ratio,
+      ),
+    readouts: (ratio) => [
+      ["Verhältnis Ly/Lx", ratio],
+      [
+        "Zustand (1,2,1)",
+        ratio === 1
+          ? "gleich energiegleich mit (1,1,2) und (2,1,1)"
+          : "energetisch tiefer als (1,1,2) und (2,1,1)",
+      ],
+      [
+        "Entartung von (1,1,2), (1,2,1), (2,1,1)",
+        ratio === 1
+          ? "dreifach entartet"
+          : "nur (1,1,2) und (2,1,1) bleiben gleich",
+      ],
+    ],
+  },
+  "kp-streuung": {
+    input: input("Kinetische Energie des Elektrons", "MeV", 10, 300, 10),
+    cases: ["10 MeV", "300 MeV"],
+    question:
+      "Vergleiche die Wellenlänge bei 10 MeV und 300 MeV. Warum braucht man für kleinere Strukturen höhere Energien?",
+    plot: (E) =>
+      plot(
+        "Kinetische Energie in MeV",
+        "de-Broglie-Wellenlänge in fm",
+        10,
+        300,
+        [
+          series("λ = h c/(p c) für ein Elektron", (value) => {
+            const pc = Math.sqrt((value + 0.511) ** 2 - 0.511 ** 2);
+            return 1239.841984 / pc;
+          }),
+        ],
+        E,
+      ),
+    readouts: (E) => {
       const pc = Math.sqrt((E + 0.511) ** 2 - 0.511 ** 2);
-      return 1239.841984 / pc;
-    }),
-  ),
+      const lambda = 1239.841984 / pc;
+      return [
+        ["Impuls p c in MeV", pc],
+        ["de-Broglie-Wellenlänge in fm", lambda],
+        ["Auflösung von 5 fm?", lambda <= 5 ? "möglich" : "nicht möglich"],
+      ];
+    },
+  },
   "kp-strahlenschutz": {
     input: input("Energiedosis", "mGy", 1, 20, 1),
     cases: ["1 mGy", "20 mGy"],

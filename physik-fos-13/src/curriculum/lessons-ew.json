@@ -448,16 +448,16 @@
         ]
       },
       "2": {
-        "prompt": "Ein Schiff empfängt auf Mittelwelle bei 1,0 MHz und auf UKW bei 100 MHz. Vergleiche die optimalen Dipollängen und beurteile, warum man für Mittelwelle oft Spulenantennen verwendet.",
+        "prompt": "Ein Schiff empfängt auf Mittelwelle bei 1,0 MHz und auf UKW bei 100 MHz. Vergleiche die optimalen Dipollängen und beurteile, warum man für Mittelwelle oft Spulenantennen verwendet. Erkläre außerdem, wie eine Rahmen- oder Spulenantenne zur einfallenden Welle ausgerichtet sein muss, damit sie das magnetische Wechselfeld maximal aufnimmt, und wann der Empfang schlecht ist.",
         "hints": [
           "Berechne für beide Frequenzen λ und λ/2.",
           "Bei 1,0 MHz ist die Wellenlänge sehr viel größer als bei 100 MHz."
         ],
-        "model": "Bei 1,0 MHz ist λ = 300 m, der λ/2-Dipol wäre 150 m lang. Bei 100 MHz genügt mit 1,5 m eine handliche Länge. Für Mittelwelle sind so lange Stäbe unpraktisch; eine Spulenantenne nutzt das magnetische Feld und kann deutlich kleiner gebaut werden, nimmt aber dafür weniger elektrische Feldstärke auf.",
+        "model": "Bei 1,0 MHz ist λ = 300 m, der λ/2-Dipol wäre 150 m lang. Bei 100 MHz genügt mit 1,5 m eine handliche Länge. Für Mittelwelle sind so lange Stäbe unpraktisch; eine Spulenantenne nutzt das magnetische Wechselfeld und kann deutlich kleiner gebaut werden. Eine Rahmen- oder Spulenantenne nimmt maximal auf, wenn ihre Spulenfläche senkrecht zum magnetischen Feldvektor steht, der Spulenachse also parallel zum B-Feld liegt; bei einer einfallenden Welle steht B senkrecht zur Ausbreitungsrichtung und senkrecht zum E-Feld. Steht die Spulenfläche parallel zum B-Feld, durchsetzt die Wechselflussdichte sie kaum, und der Empfang ist schlecht. Eine Ferritstabantenne wird entsprechend mit ihrer Stabachse parallel zum B-Feld ausgerichtet.",
         "criteria": [
           "150 m bei 1,0 MHz und 1,5 m bei 100 MHz berechnet",
-          "Längenverhältnis 100 zu 1 erkannt",
-          "Spulenantenne für kleine Bauform sinnvoll begründet"
+          "Spulenantenne für kleine Bauform begründet",
+          "Rahmenantenne mit Fläche senkrecht zu B beziehungsweise Achse parallel zu B ausgerichtet und schlechte Lage genannt"
         ]
       }
     },
@@ -956,6 +956,7 @@
       "Zwei Schwingkreise heißen induktiv gekoppelt, wenn das magnetische Wechselfeld der einen Spule einen Teil der anderen Spule durchsetzt (Gegeninduktion). Schließt man einen Erregerkreis an eine Wechselspannungsquelle mit veränderlicher Frequenz, entsteht im Resonatorkreis eine Wechselspannung. Die Stärke der Übertragung hängt von der Erregerfrequenz, der Eigenfrequenz des Resonators und der Kopplung ab.",
       "Die Resonatorspannung erreicht ihr Maximum, wenn die Erregerfrequenz mit der Eigenfrequenz des Resonatorkreises übereinstimmt: f_Erreger = f_Resonator = 1/(2π√(L₂C₂)). Dann ist der Resonator in Resonanz, und die Energieübertragung zwischen den Spulen ist besonders effizient. Neben der Amplitude lässt sich die Phasenverschiebung zwischen Erreger- und Resonatorspannung messen. Im Resonanzfall beträgt sie im Modell 90°; oberhalb und unterhalb der Resonanzfrequenz weicht sie davon ab.",
       "Für eine optimale drahtlose Energieübertragung stimmt man beide Kreise auf dieselbe Frequenz ab und hält die Kopplung so, dass die Verluste klein bleiben. Eine Verstimmung lässt die Resonatorspannung stark sinken und die übertragene Leistung einbrechen. Man nutzt dieses Prinzip bei Resonanztransformatoren, induktiven Ladesystemen und RFID-Systemen. Die Energie wird dabei über das magnetische Nahfeld übertragen und nicht als elektromagnetische Welle abgestrahlt.",
+      "Eine Messreihe an zwei induktiv gekoppelten Schwingkreisen liefert Wertepaare aus Erregerfrequenz, Resonatorspannung und Phasenverschiebung: 60 kHz – 1,8 V – 20°; 70 kHz – 2,5 V – 35°; 80 kHz – 4,1 V – 55°; 90 kHz – 7,8 V – 75°; 100 kHz – 12,0 V – 90°; 110 kHz – 7,5 V – 105°; 120 kHz – 4,0 V – 125°; 130 kHz – 2,4 V – 145°; 140 kHz – 1,7 V – 160°.",
       "Beispiel. Zwei gleiche Schwingkreise mit L = 100 µH und C = 100 pF haben die Eigenfrequenz f₀ = 1/(2π√(1,0 · 10⁻¹⁴)) Hz ≈ 1,59 MHz. Bei einer Erregerfrequenz von 1,59 MHz zeigt der Resonator die maximale Spannung und 90° Phasenverschiebung; bei deutlicher Verstimmung, etwa 2,0 MHz, sinkt die Resonatorspannung stark ab."
     ],
     "takeaway": "Zwei induktiv gekoppelte Schwingkreise übertragen Energie besonders effizient, wenn Erregerfrequenz und Resonanzfrequenz übereinstimmen; dann ist die Resonatorspannung maximal.",
@@ -1027,16 +1028,16 @@
         ]
       },
       "2": {
-        "prompt": "Ein Resonator hat L = 100 µH und C = 100 pF. Berechne seine Eigenfrequenz. Erkläre, wie du mit einer Messreihe aus Resonatorspannung und Phasenverschiebung die optimale Frequenz für die drahtlose Energieübertragung bestimmst.",
+        "prompt": "Zeichne für die Messreihe im Text die Resonatorspannung und die Phasenverschiebung in Abhängigkeit von der Erregerfrequenz in ein gemeinsames Diagramm. Bestimme daraus die Resonanzfrequenz und die Phasenverschiebung bei Resonanz und begründe, bei welcher Frequenz die drahtlose Energieübertragung optimal ist.",
         "hints": [
-          "Setze L und C in die Thomson-Gleichung ein.",
-          "Suche in der Messreihe das Maximum der Spannung und prüfe die Phase."
+          "Trage die Frequenz auf der Rechtsachse und die Spannung beziehungsweise Phase getrennt auf.",
+          "Suche das Maximum der Spannung und prüfe dort die Phase."
         ],
-        "model": "Mit L = 1,0 · 10⁻⁴ H und C = 1,0 · 10⁻¹⁰ F ist f₀ = 1/(2π√(1,0 · 10⁻¹⁴)) Hz ≈ 1,59 MHz. In der Messreihe trägt man die Resonatorspannung gegen die Erregerfrequenz auf; das Maximum markiert die Resonanz. Dort prüft man zusätzlich die Phasenverschiebung (im Modell 90°) und wählt diese Frequenz für die Energieübertragung.",
+        "model": "Im Diagramm steigt die Resonatorspannung von 1,8 V bei 60 kHz auf ein Maximum von 12,0 V bei 100 kHz und fällt danach wieder auf 1,7 V bei 140 kHz ab. Die Phasenverschiebung wächst von 20° über 90° bei 100 kHz auf 160° bei 140 kHz. Maximum und Phasendurchgang bei 90° fallen bei 100 kHz zusammen; dort ist die Resonanzfrequenz, und bei dieser Frequenz ist die drahtlose Energieübertragung optimal.",
         "criteria": [
-          "f₀ ≈ 1,59 MHz berechnet",
-          "Auswertung der Resonanzkurve beschrieben",
-          "Phasenverschiebung zur Kontrolle einbezogen"
+          "Spannung und Phase getrennt gegen die Frequenz aufgetragen",
+          "Resonanzfrequenz 100 kHz und Phase 90° aus der Kurve abgelesen",
+          "Optimale Energieübertragung mit dem Maximum der Resonatorspannung begründet"
         ]
       }
     },
@@ -1114,12 +1115,12 @@
     },
     "tasks": {
       "1": {
-        "prompt": "Stelle im Modell den Abstand auf 0,20 m, 0,50 m und 2,0 m. Lies jeweils die Intensität ab und prüfe das Abstandsgesetz. Erkläre, warum die Photonenenergie bei 2,4 GHz keine Ionisation bewirkt.",
+        "prompt": "Stelle im Modell den Abstand auf 0,20 m, 0,40 m und 2,0 m. Lies jeweils die Intensität ab und prüfe das Abstandsgesetz. Erkläre, warum die Photonenenergie bei 2,4 GHz keine Ionisation bewirkt.",
         "hints": [
           "Die Intensität sinkt mit 1/r².",
           "Rechne die Photonenenergie in eV um und vergleiche sie mit einigen eV."
         ],
-        "model": "Bei 0,20 m zeigt das Modell rund 2,0 W/m², bei 0,50 m etwa 0,32 W/m² und bei 2,0 m etwa 0,020 W/m²; bei vierfachem Abstand sinkt die Intensität auf ein Sechzehntel. Die Photonenenergie bei 2,4 GHz beträgt nur etwa 10 µeV und liegt damit weit unter der Ionisierungsenergie von einigen eV. Deshalb steht bei Mikrowellen die Erwärmung im Vordergrund.",
+        "model": "Bei 0,20 m zeigt das Modell rund 2,0 W/m², bei 0,40 m etwa 0,50 W/m² und bei 2,0 m etwa 0,020 W/m². Verdoppelt sich der Abstand von 0,20 m auf 0,40 m, sinkt die Intensität auf ein Viertel; bei zehnfachem Abstand auf ein Hundertstel. Die Photonenenergie bei 2,4 GHz beträgt nur etwa 10 µeV und liegt damit weit unter der Ionisierungsenergie von einigen eV. Deshalb steht bei Mikrowellen die Erwärmung im Vordergrund.",
         "criteria": [
           "Intensitäten abgelesen und als 1/r² geprüft",
           "Photonenenergie von etwa 10 µeV genannt",
@@ -1219,7 +1220,7 @@
           "Bei festem L wird sinθ größer, wenn x wächst.",
           "d ist umgekehrt proportional zu sinθ bei festem k und λ."
         ],
-        "model": "Bei x = 4,4 cm, L = 10 cm und λ = 650 nm zeigt das Modell sinθ ≈ 0,403 und d ≈ 1,61 µm; d · sinθ = 1,61 µm · 0,403 ≈ 0,65 µm = 650 nm. Größeres x bedeutet größeren Beugungswinkel und damit größeres sinθ; nach d = kλ/sinθ wird die berechnete Spurweite d dann kleiner.",
+        "model": "Bei x = 4,4 cm, L = 10 cm und λ = 650 nm zeigt das Modell sinθ ≈ 0,403 und d ≈ 1,61 µm; d · sinθ = 1,61 µm · 0,403 ≈ 0,65 µm = 650 nm. Größeres x bedeutet größeren Beugungswinkel und damit größeres sinθ; nach d = kλ/sinθ wird die berechnete Spurbreite d dann kleiner.",
         "criteria": [
           "sinθ und d am Modell abgelesen",
           "Gitterbedingung mit λ geprüft",

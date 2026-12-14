@@ -73,9 +73,12 @@ describe("Interactive models", () => {
     expect(LABS["ef-ladung"].readouts(5)[0][1]).toBeCloseTo(8.011, 2);
     expect(LABS["ew-gekoppelt"].readouts(100)[0][1]).toBeCloseTo(1, 5);
     expect(LABS["ew-gekoppelt"].readouts(100)[1][1]).toBeCloseTo(90, 5);
-    expect(LABS["qa-mehrdimensional"].readouts(1)[1][1]).toBeCloseTo(2.256, 2);
+    expect(LABS["qa-mehrdimensional"].readouts(1)[2][1]).toBe("dreifach entartet");
+    expect(LABS["qa-mehrdimensional"].readouts(2)[2][1]).toContain("nur (1,1,2)");
     expect(LABS["kp-strahlenschutz"].readouts(10)[1][1]).toBeCloseTo(200, 5);
-    expect(LABS["kp-streuung"].readouts(100)[0][1]).toBeCloseTo(12.31, 1);
+    expect(LABS["kp-streuung"].readouts(100)[1][1]).toBeCloseTo(12.33, 1);
+    expect(LABS["kp-streuung"].readouts(100)[0][1]).toBeCloseTo(100.51, 1);
+    expect(LABS["ew-anwendung"].readouts(4.4)[0][1]).toBeCloseTo(0.4027, 3);
     expect(LABS["ew-energie"].readouts(90)[0][1]).toBeCloseTo(0, 5);
     expect(LABS["ew-energie"].readouts(90)[1][1]).toBeCloseTo(10, 5);
     expect(LABS["ef-bucherer"].readouts(0.6)[0][1]).toBeCloseTo(1.25, 3);
@@ -145,7 +148,7 @@ describe("Exercises", () => {
       "qa-compton": "pm",
       "qa-atomanregung": "eV",
       "qa-wasserstoff": "eV",
-      "qa-potenzialtopf": "nm",
+      "qa-potenzialtopf": "%",
       "qa-mehrelektronen": "eV",
       "qa-roentgen": "°",
       "kp-kernaufbau": "MeV",
@@ -155,7 +158,6 @@ describe("Exercises", () => {
       "kp-abschirmung": "mm",
       "ef-ladung": "10¹¹ C/kg",
       "ew-anwendung": "cm",
-      "qa-mehrdimensional": "eV",
       "kp-streuung": "fm",
       "kp-strahlenschutz": "mGy",
     };

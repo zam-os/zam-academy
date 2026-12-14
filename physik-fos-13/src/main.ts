@@ -490,6 +490,9 @@ function render(): void {
     progress.plan = (event.target as HTMLSelectElement).value as typeof progress.plan;
     if (!visibleLessons().some((l) => l.id === progress.activeLessonId))
       progress.activeLessonId = visibleLessons()[0].id;
+    const url = new URL(location.href);
+    url.searchParams.set("plan", progress.plan);
+    history.replaceState(null, "", `${url.pathname}${url.search}${url.hash}`);
     persist();
     render();
   });

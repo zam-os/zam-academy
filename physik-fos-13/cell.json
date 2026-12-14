@@ -1253,10 +1253,10 @@
           "tier": "tier2_synthesis",
           "bloom_level": 3,
           "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-abstrahlung",
-          "question": "Ein Schiff empfängt auf Mittelwelle bei 1,0 MHz und auf UKW bei 100 MHz. Vergleiche die optimalen Dipollängen und beurteile, warum man für Mittelwelle oft Spulenantennen verwendet.",
-          "concept": "Bei 1,0 MHz ist λ = 300 m, der λ/2-Dipol wäre 150 m lang. Bei 100 MHz genügt mit 1,5 m eine handliche Länge. Für Mittelwelle sind so lange Stäbe unpraktisch; eine Spulenantenne nutzt das magnetische Feld und kann deutlich kleiner gebaut werden, nimmt aber dafür weniger elektrische Feldstärke auf.",
+          "question": "Ein Schiff empfängt auf Mittelwelle bei 1,0 MHz und auf UKW bei 100 MHz. Vergleiche die optimalen Dipollängen und beurteile, warum man für Mittelwelle oft Spulenantennen verwendet. Erkläre außerdem, wie eine Rahmen- oder Spulenantenne zur einfallenden Welle ausgerichtet sein muss, damit sie das magnetische Wechselfeld maximal aufnimmt, und wann der Empfang schlecht ist.",
+          "concept": "Bei 1,0 MHz ist λ = 300 m, der λ/2-Dipol wäre 150 m lang. Bei 100 MHz genügt mit 1,5 m eine handliche Länge. Für Mittelwelle sind so lange Stäbe unpraktisch; eine Spulenantenne nutzt das magnetische Wechselfeld und kann deutlich kleiner gebaut werden. Eine Rahmen- oder Spulenantenne nimmt maximal auf, wenn ihre Spulenfläche senkrecht zum magnetischen Feldvektor steht, der Spulenachse also parallel zum B-Feld liegt; bei einer einfallenden Welle steht B senkrecht zur Ausbreitungsrichtung und senkrecht zum E-Feld. Steht die Spulenfläche parallel zum B-Feld, durchsetzt die Wechselflussdichte sie kaum, und der Empfang ist schlecht. Eine Ferritstabantenne wird entsprechend mit ihrer Stabachse parallel zum B-Feld ausgerichtet.",
           "materiality": "material",
-          "sample_solution": "Bei 1,0 MHz ist λ = 300 m, der λ/2-Dipol wäre 150 m lang. Bei 100 MHz genügt mit 1,5 m eine handliche Länge. Für Mittelwelle sind so lange Stäbe unpraktisch; eine Spulenantenne nutzt das magnetische Feld und kann deutlich kleiner gebaut werden, nimmt aber dafür weniger elektrische Feldstärke auf."
+          "sample_solution": "Bei 1,0 MHz ist λ = 300 m, der λ/2-Dipol wäre 150 m lang. Bei 100 MHz genügt mit 1,5 m eine handliche Länge. Für Mittelwelle sind so lange Stäbe unpraktisch; eine Spulenantenne nutzt das magnetische Wechselfeld und kann deutlich kleiner gebaut werden. Eine Rahmen- oder Spulenantenne nimmt maximal auf, wenn ihre Spulenfläche senkrecht zum magnetischen Feldvektor steht, der Spulenachse also parallel zum B-Feld liegt; bei einer einfallenden Welle steht B senkrecht zur Ausbreitungsrichtung und senkrecht zum E-Feld. Steht die Spulenfläche parallel zum B-Feld, durchsetzt die Wechselflussdichte sie kaum, und der Empfang ist schlecht. Eine Ferritstabantenne wird entsprechend mit ihrer Stabachse parallel zum B-Feld ausgerichtet."
         }
       ]
     },
@@ -1808,10 +1808,10 @@
           "tier": "tier2_synthesis",
           "bloom_level": 3,
           "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-gekoppelt",
-          "question": "Ein Resonator hat L = 100 µH und C = 100 pF. Berechne seine Eigenfrequenz. Erkläre, wie du mit einer Messreihe aus Resonatorspannung und Phasenverschiebung die optimale Frequenz für die drahtlose Energieübertragung bestimmst.",
-          "concept": "Mit L = 1,0 · 10⁻⁴ H und C = 1,0 · 10⁻¹⁰ F ist f₀ = 1/(2π√(1,0 · 10⁻¹⁴)) Hz ≈ 1,59 MHz. In der Messreihe trägt man die Resonatorspannung gegen die Erregerfrequenz auf; das Maximum markiert die Resonanz. Dort prüft man zusätzlich die Phasenverschiebung (im Modell 90°) und wählt diese Frequenz für die Energieübertragung.",
+          "question": "Zeichne für die Messreihe im Text die Resonatorspannung und die Phasenverschiebung in Abhängigkeit von der Erregerfrequenz in ein gemeinsames Diagramm. Bestimme daraus die Resonanzfrequenz und die Phasenverschiebung bei Resonanz und begründe, bei welcher Frequenz die drahtlose Energieübertragung optimal ist.",
+          "concept": "Im Diagramm steigt die Resonatorspannung von 1,8 V bei 60 kHz auf ein Maximum von 12,0 V bei 100 kHz und fällt danach wieder auf 1,7 V bei 140 kHz ab. Die Phasenverschiebung wächst von 20° über 90° bei 100 kHz auf 160° bei 140 kHz. Maximum und Phasendurchgang bei 90° fallen bei 100 kHz zusammen; dort ist die Resonanzfrequenz, und bei dieser Frequenz ist die drahtlose Energieübertragung optimal.",
           "materiality": "material",
-          "sample_solution": "Mit L = 1,0 · 10⁻⁴ H und C = 1,0 · 10⁻¹⁰ F ist f₀ = 1/(2π√(1,0 · 10⁻¹⁴)) Hz ≈ 1,59 MHz. In der Messreihe trägt man die Resonatorspannung gegen die Erregerfrequenz auf; das Maximum markiert die Resonanz. Dort prüft man zusätzlich die Phasenverschiebung (im Modell 90°) und wählt diese Frequenz für die Energieübertragung."
+          "sample_solution": "Im Diagramm steigt die Resonatorspannung von 1,8 V bei 60 kHz auf ein Maximum von 12,0 V bei 100 kHz und fällt danach wieder auf 1,7 V bei 140 kHz ab. Die Phasenverschiebung wächst von 20° über 90° bei 100 kHz auf 160° bei 140 kHz. Maximum und Phasendurchgang bei 90° fallen bei 100 kHz zusammen; dort ist die Resonanzfrequenz, und bei dieser Frequenz ist die drahtlose Energieübertragung optimal."
         }
       ]
     },
@@ -3119,35 +3119,17 @@
           "tier": "tier1_fast",
           "bloom_level": 2,
           "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=qa-mehrdimensional",
-          "question": "Wie lautet die Energie eines Elektrons im dreidimensionalen Würfel der Kantenlänge L?",
+          "question": "Was bedeutet Entartung im dreidimensionalen Würfel?",
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              [
-                {
-                  "type": "math",
-                  "tex": "E=\\frac{h^2}{8mL^2}(n_x^2+n_y^2+n_z^2)",
-                  "speech": "E gleich h Quadrat durch acht m L Quadrat mal n x Quadrat plus n y Quadrat plus n z Quadrat"
-                }
-              ],
-              [
-                {
-                  "type": "math",
-                  "tex": "E=\\frac{h^2}{8mL^2}(n_x+n_y+n_z)",
-                  "speech": "E gleich h Quadrat durch acht m L Quadrat mal n x plus n y plus n z"
-                }
-              ]
+              "Mehrere verschiedene Quantenzahl-Tripel wie (1,1,2), (1,2,1) und (2,1,1) haben dieselbe Energie, weil die drei Raumrichtungen gleichberechtigt sind.",
+              "Nur der Zustand (1,1,1) darf im Würfel besetzt werden, alle anderen sind verboten."
             ],
             "correct_index": 0
           },
-          "concept_segments": [
-            {
-              "type": "math",
-              "tex": "E=\\frac{h^2}{8mL^2}(n_x^2+n_y^2+n_z^2)",
-              "speech": "E gleich h Quadrat durch acht m L Quadrat mal n x Quadrat plus n y Quadrat plus n z Quadrat"
-            }
-          ]
+          "concept": "Mehrere verschiedene Quantenzahl-Tripel wie (1,1,2), (1,2,1) und (2,1,1) haben dieselbe Energie, weil die drei Raumrichtungen gleichberechtigt sind."
         },
         {
           "id": "01M9V9PW32C78KSSSKKMK9R5SP",
@@ -3156,10 +3138,10 @@
           "tier": "tier2_synthesis",
           "bloom_level": 3,
           "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=qa-mehrdimensional",
-          "question": "Ein Elektron befindet sich in einem quadratischen Kasten mit L = 1,0 nm in beiden Richtungen. Vergleiche die Energien der Zustände (1,1), (1,2) und (2,2) mit dem eindimensionalen Topf derselben Breite. Erkläre, was bei einer Verlängerung einer Kante geschieht.",
-          "concept": "Im Quadrat ist E(1,1) = 2E₁ ≈ 0,75 eV, E(1,2) = E(2,1) = 5E₁ ≈ 1,88 eV und E(2,2) = 8E₁ ≈ 3,01 eV. Im eindimensionalen Topf derselben Breite wären E₁ ≈ 0,376 eV und E₂ = 4E₁ ≈ 1,50 eV; die zweite Raumrichtung erhöht die Grundenergie und erzeugt zusätzliche Zustände. Verlängert man eine Kante, wird der Beitrag dieser Richtung kleiner; die Entartung von (1,2) und (2,1) wird aufgehoben.",
+          "question": "Ein Quader hat in x-Richtung eine andere Kantenlänge als in y- und z-Richtung. Erkläre, was mit der Entartung der Zustände (1,1,2), (1,2,1) und (2,1,1) geschieht, und begründe, warum die quantenmechanische Beschreibung in zwei oder drei Dimensionen die reale Welt besser modelliert als ein eindimensionaler Topf.",
+          "concept": "Beim Quader mit Lx ≠ Ly = Lz tragen (1,1,2) und (1,2,1) die 2 in y- beziehungsweise z-Richtung und bleiben gleich energiegleich; (2,1,1) trägt die 2 in x-Richtung und hat wegen der anderen Kantenlänge eine andere Energie. Die Entartung ist also teilweise aufgehoben: Die Symmetrie des Kastens bestimmt, welche Zustände dieselbe Energie besitzen. Reale Quantenobjekte sind in mindestens drei Raumrichtungen eingeschlossen, zum Beispiel Elektronen in Quantenpunkten oder Atomen; der eindimensionale Topf ist nur eine didaktische Vereinfachung.",
           "materiality": "material",
-          "sample_solution": "Im Quadrat ist E(1,1) = 2E₁ ≈ 0,75 eV, E(1,2) = E(2,1) = 5E₁ ≈ 1,88 eV und E(2,2) = 8E₁ ≈ 3,01 eV. Im eindimensionalen Topf derselben Breite wären E₁ ≈ 0,376 eV und E₂ = 4E₁ ≈ 1,50 eV; die zweite Raumrichtung erhöht die Grundenergie und erzeugt zusätzliche Zustände. Verlängert man eine Kante, wird der Beitrag dieser Richtung kleiner; die Entartung von (1,2) und (2,1) wird aufgehoben."
+          "sample_solution": "Beim Quader mit Lx ≠ Ly = Lz tragen (1,1,2) und (1,2,1) die 2 in y- beziehungsweise z-Richtung und bleiben gleich energiegleich; (2,1,1) trägt die 2 in x-Richtung und hat wegen der anderen Kantenlänge eine andere Energie. Die Entartung ist also teilweise aufgehoben: Die Symmetrie des Kastens bestimmt, welche Zustände dieselbe Energie besitzen. Reale Quantenobjekte sind in mindestens drei Raumrichtungen eingeschlossen, zum Beispiel Elektronen in Quantenpunkten oder Atomen; der eindimensionale Topf ist nur eine didaktische Vereinfachung."
         }
       ]
     },

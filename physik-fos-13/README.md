@@ -17,7 +17,7 @@ Strahlenschutz). Die ausführliche Gegenüberstellung steht in
 [docs/physik-fos-13-coverage.md](../docs/physik-fos-13-coverage.md); die
 Lehrplan-Snapshots liegen in `tests/fixtures/`.
 
-Die App enthält 41 Atome / 123 ZAM-Karten, 41 Modelllabore, 31
+Die App enthält 41 Atome / 123 ZAM-Karten, 41 Modelllabore, 30
 Rechen-Generatoren mit Level 1/2, Schreibaufgaben, Werkstätten, Schnellchecks
 und eine planabhängige Formelsammlung. Der Lernpfad zeigt jeweils die
 Lektionen des gewählten Lehrplans; Fortschritt bleibt beim Umschalten
