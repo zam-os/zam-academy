@@ -1,0 +1,412 @@
+[
+  {
+    "id": "bf13-modelle-erkenntnisweg",
+    "title": "Ideelles Modell, Erkenntnisweg und Wissenschaftsgrenzen",
+    "parts": [
+      { "label": "Ideelles Modell", "detail": "Modelle wie Regelkreis oder Ionentheorie vereinfachen komplexe Systeme gezielt, um Vorhersagen prüfbar zu machen." },
+      { "label": "Falsifizierbare Hypothese", "detail": "Eine Wenn-dann-Hypothese muss an Beobachtungen oder Messdaten scheitern können — nur dann ist sie wissenschaftlich prüfbar." },
+      { "label": "Vorläufigkeit", "detail": "Neue Messverfahren und Daten können bestehende Modelle verfeinern oder ablösen (z. B. Lamarck → Darwin → erweiterte Theorie)." },
+      { "label": "Fakten vs. Werte", "detail": "Naturwissenschaft misst Risiken und Wirkmechanismen; moralische und gesellschaftliche Entscheidungen brauchen zusätzliche Wertmaßstäbe." }
+    ]
+  },
+  {
+    "id": "bf13-experiment-quellen-daten",
+    "title": "Untersuchungsdesign, Fehlerarten und Quellenkritik",
+    "parts": [
+      { "label": "Variablenkontrolle", "detail": "Nur eine unabhängige Variable ändert sich; alle Störgrößen bleiben konstant, ergänzt um Kontrolle und Wiederholungen." },
+      { "label": "Systematischer Fehler", "detail": "Unkalibrierte Messgeräte oder undichte Aufbauten verschieben alle Messwerte gleichgerichtet und verfälschen das Ergebnis." },
+      { "label": "Zufälliger Fehler", "detail": "Ablese- und Streufehler schwanken um den wahren Wert und werden durch mehrere Parallelen und Mittelwerte verkleinert." },
+      { "label": "Quellenqualität", "detail": "Verlässliche Fachquellen (RKI, UBA, IQWiG, Fachliteratur) nennen Autorschaft, Methodik, Datum und Originalbelege transparent." }
+    ]
+  },
+  {
+    "id": "bf13-ethik-bewertung-praxis",
+    "title": "Systematische bioethische Entscheidungsfindung",
+    "parts": [
+      { "label": "Sachanalyse", "detail": "Gesicherte biologische und medizinische Fakten werden sauber von Vermutungen und Bewertungen getrennt." },
+      { "label": "Dilemma & Werte", "detail": "Konkurrierende Werte wie Gesundheitsschutz, Menschenwürde, Selbstbestimmung oder Nachhaltigkeit werden klar benannt." },
+      { "label": "Perspektivenwechsel", "detail": "Der Blick aus Sicht von Betroffenen, Gesellschaft, Umwelt und Betrieb (fpA) verhindert einseitige Urteile." },
+      { "label": "Begründetes Urteil", "detail": "Gesetzliche Leitplanken und transparente Gewichtung führen zu einer eigenen, fachlich haltbaren Position." }
+    ]
+  },
+  {
+    "id": "bf13-sinne-reiz-reaktion",
+    "title": "Neuronales Reiz-Reaktions-Schema und Reflexbogen",
+    "parts": [
+      { "label": "Adäquater Reiz", "detail": "Jedes Sinnesorgan hat seine niedrigste Reizschwelle für eine spezialisierte Energieform (Licht, Schall, Druck, Chemie)." },
+      { "label": "Afferenz", "detail": "Sensorische Nervenfasern leiten die im Rezeptor entstandene elektrische Erregung zum zentralen Nervensystem." },
+      { "label": "Verarbeitung (ZNS)", "detail": "Rückenmark und Hirnstamm schalten blitzschnelle Reflexe; die Großhirnrinde ermöglicht bewusste, flexible Willkürhandlungen." },
+      { "label": "Efferenz & Effektor", "detail": "Motorische Nervenfasern übermitteln den Befehl an Skelettmuskeln oder Drüsen als Erfolgsorgane." }
+    ]
+  },
+  {
+    "id": "bf13-neuron-ruhepotenzial",
+    "title": "Bau eines Neurons und Kräfte am Ruhepotenzial (−70 mV)",
+    "parts": [
+      { "label": "Dendriten & Soma", "detail": "Stark verzweigte Dendriten empfangen Signale; das Soma enthält Zellkern und Organellen für den Stoffwechsel." },
+      { "label": "Axon & Myelin", "detail": "Am Axonhügel starten Aktionspotenziale und laufen entlang des oft myelinisierten Axons bis zu den Endknöpfchen." },
+      { "label": "K⁺-Leckstrom", "detail": "Hohe intrazelluläre K⁺-Konzentration und offene K⁺-Kanäle lassen positive Ladung ausströmen; negative Anionen (A⁻) bleiben innen." },
+      { "label": "Na⁺/K⁺-Pumpe", "detail": "Unter ATP-Verbrauch pumpt sie ständig 3 Na⁺ raus und 2 K⁺ rein und gleicht den passiven Na⁺-Leckstrom dauerhaft aus." }
+    ]
+  },
+  {
+    "id": "bf13-aktionspotenzial-codierung",
+    "title": "Spannungsverlauf des Aktionspotenzials und Frequenzcodierung",
+    "parts": [
+      { "label": "Schwellenwert", "detail": "Ab ca. −50 mV öffnen spannungsgesteuerte Na⁺-Kanäle lawinenartig — darunter bleibt der Impuls aus (Alles-oder-nichts)." },
+      { "label": "Depolarisation", "detail": "Massenhafter Na⁺-Einstrom kehrt das Potenzial binnen 1 ms bis etwa +30 mV (Overshoot) um." },
+      { "label": "Re- & Hyperpolarisation", "detail": "Na⁺-Kanäle inaktivieren; verzögert öffnende K⁺-Kanäle senken die Spannung bis ca. −80 mV ab (Refraktärphase)." },
+      { "label": "Frequenzcodierung", "detail": "Stärkere Reize verändern nicht die Impulshöhe, sondern steigern die Zahl der Aktionspotenziale pro Sekunde." }
+    ]
+  },
+  {
+    "id": "bf13-erregungsleitung",
+    "title": "Kontinuierliche vs. saltatorische Erregungsleitung",
+    "parts": [
+      { "label": "Markloses Axon", "detail": "Ohne Isolierschicht muss jeder Nachbarabschnitt neu depolarisieren — langsam (ca. 1 m/s) und hoher ATP-Bedarf." },
+      { "label": "Myelinscheide", "detail": "Gliazellen isolieren das Axon elektrisch und verhindern vorzeitigen Ladungsverlust über die Membran." },
+      { "label": "Ranvier-Schnürring", "detail": "Spannungsgesteuerte Na⁺-Kanäle sitzen konzentriert an den Lücken; die Erregung springt saltatorisch von Ring zu Ring." },
+      { "label": "Kosten-Nutzen", "detail": "Bis 120 m/s bei nur ~15 µm Durchmesser und massiv geringerem ATP-Aufwand als ein dickes Riesenaxon." }
+    ]
+  },
+  {
+    "id": "bf13-synapse-verrechnung",
+    "title": "Chemische Synapse und Summation von EPSP und IPSP",
+    "parts": [
+      { "label": "Ca²⁺ & Exocytose", "detail": "Ankommende Aktionspotenziale öffnen Ca²⁺-Kanäle; Vesikel setzen Acetylcholin in den synaptischen Spalt frei." },
+      { "label": "Rezeptor & Abbau", "detail": "ACh öffnet postsynaptische Na⁺-Kanäle nach dem Schlüssel-Schloss-Prinzip; Acetylcholinesterase beendet das Signal." },
+      { "label": "EPSP vs. IPSP", "detail": "Erregende Synapsen depolarisieren (Na⁺ ein), hemmende Synapsen hyperpolarisieren (Cl⁻ ein oder K⁺ aus)." },
+      { "label": "Summation", "detail": "Am Axonhügel entscheidet die zeitliche und räumliche Summe aller EPSP und IPSP über ein neues Aktionspotenzial." }
+    ]
+  },
+  {
+    "id": "bf13-neurotoxine-sucht",
+    "title": "Angriffsorte von Synapsengiften, Medikamenten und Suchtmitteln",
+    "parts": [
+      { "label": "Präsynapse", "detail": "Botulinumtoxin stoppt die Vesikelentleerung (schlaffe Lähmung); Kokain blockiert die Dopamin-Wiederaufnahme." },
+      { "label": "Synaptischer Spalt", "detail": "Hemmstoffe der Acetylcholinesterase lassen ACh im Spalt stehen und lösen Dauerkrämpfe aus." },
+      { "label": "Postsynapse", "detail": "Curare (Skelettmuskel) und Atropin (Parasympathikus) blockieren ACh-Rezeptoren; Morphin bindet an Opioidrezeptoren." },
+      { "label": "Belohnung & Toleranz", "detail": "Dauerhafte Dopamin-Überreizung führt zum Abbau von Rezeptoren — Toleranz, Dosissteigerung und Entzug entstehen." }
+    ]
+  },
+  {
+    "id": "bf13-skelettmuskel-sarkomer",
+    "title": "Hierarchie des Skelettmuskels und Querbrückenzyklus im Sarkomer",
+    "parts": [
+      { "label": "Muskelaufbau", "detail": "Skelettmuskel → Muskelfaserbündel → Muskelfaser → Myofibrille → periodisch wiederholte Sarkomere." },
+      { "label": "Z-Scheiben & Filamente", "detail": "Dünne Aktinfilamente sitzen an den Z-Scheiben, dicke Myosinfilamente mit Köpfchen liegen mittig dazwischen." },
+      { "label": "Ca²⁺ & Kraftschlag", "detail": "Ca²⁺ aus dem SR legt Aktin-Bindungsstellen frei; Myosinköpfchen ziehen Aktin unter ADP+Pᵢ-Abgabe zur Mitte." },
+      { "label": "ATP-Weichmacher", "detail": "Erst ein neues ATP löst die Querbrücke und spannt den Myosinkopf neu; ohne ATP entsteht Totenstarre." }
+    ]
+  },
+  {
+    "id": "bf13-nervensystem-gliederung",
+    "title": "Gliederung des menschlichen Nervensystems und Evolution",
+    "parts": [
+      { "label": "Fünf Gehirnabschnitte", "detail": "Großhirn (Bewusstsein), Zwischenhirn (Filter/Hormone), Mittelhirn, Kleinhirn (Koordination) und Nachhirn (Atmung/Herz)." },
+      { "label": "Rückenmark & PNS", "detail": "Rückenmark schaltet Reflexe und bündelt Leitungsbahnen; das PNS verbindet ZNS über Afferenzen und Efferenzen mit Organen." },
+      { "label": "Vegetativer Antagonismus", "detail": "Sympathikus aktiviert Leistung (Puls hoch, Verdauung ruht); Parasympathikus fördert Erholung und Verdauung." },
+      { "label": "Evolutionäre Reihe", "detail": "Vom diffusen Nervennetz über das Strickleiternervensystem bis zum stark gefalteten Wirbeltiergehirn (Cephalisation)." }
+    ]
+  },
+  {
+    "id": "bf13-auge-phototransduktion",
+    "title": "Aufbau des Auges, inverse Netzhaut und Phototransduktion",
+    "parts": [
+      { "label": "Optischer Apparat", "detail": "Hornhaut und elastische Linse brechen das Licht auf die Netzhaut; die Iris regelt den Lichteinfall, der Glaskörper hält die Form." },
+      { "label": "Stäbchen & Zapfen", "detail": "Stäbchen (Peripherie, hohe Konvergenz) dienen dem Dämmerungssehen; Zapfen (Sehgrube, 1:1) dem scharfen Farbsehen." },
+      { "label": "Phototransduktion", "detail": "Licht aktiviert Rhodopsin → Transducin → PDE → cGMP sinkt → Na⁺-Kanäle schließen → Hyperpolarisation." },
+      { "label": "Laterale Hemmung", "detail": "Horizontalzellen hemmen Nachbarzellen an Hell-Dunkel-Grenzen und verstärken den Kantenkontrast schon in der Netzhaut." }
+    ]
+  },
+  {
+    "id": "bf13-sehstoerungen-augenmedizin",
+    "title": "Fehlsichtigkeiten und strukturelle Augenerkrankungen",
+    "parts": [
+      { "label": "Myopie (Kurzsichtigkeit)", "detail": "Augapfel zu lang: Brennpunkt liegt vor der Netzhaut; eine konkave Zerstreuungslinse korrigiert das Fernbild." },
+      { "label": "Hyperopie (Weitsichtigkeit)", "detail": "Augapfel zu kurz: Brennpunkt liegt hinter der Netzhaut; eine konvexe Sammellinse holt ihn vor." },
+      { "label": "Katarakt & Glaukom", "detail": "Katarakt trübt die Linse (operierbar); Glaukom schädigt durch erhöhten Innendruck irreversibel den Sehnerv." },
+      { "label": "AMD & Prävention", "detail": "Makuladegeneration zerstört das zentrale Sehen; Tageslicht im Freien senkt bei Jugendlichen das Myopierisiko." }
+    ]
+  },
+  {
+    "id": "bf13-hormone-hierarchie",
+    "title": "Peptid- und Steroidhormone sowie Hierarchie des Hormonsystems",
+    "parts": [
+      { "label": "Blutweg & Schlüssel-Schloss", "detail": "Hormone gelangen über das Blut überall hin, lösen aber nur an Zellen mit passendem Rezeptor eine Reaktion aus." },
+      { "label": "Peptidhormon", "detail": "Wasserlösliche Hormone (z. B. Insulin, Adrenalin) binden außen an Membranrezeptoren und aktivieren Second Messenger." },
+      { "label": "Steroidhormon", "detail": "Fettlösliche Hormone (z. B. Cortisol, Östrogen) durchdringen die Membran und steuern im Zellkern die Transkription." },
+      { "label": "Hypothalamus-Achse", "detail": "Hypothalamus (Releasing-Hormone) → Hypophyse (glandotrope Hormone) → Zieldrüse; bei Pflanzen reift Ethen Früchte." }
+    ]
+  },
+  {
+    "id": "bf13-blutzucker-schilddruese",
+    "title": "Regelkreise mit negativer Rückkopplung: Blutzucker & Schilddrüse",
+    "parts": [
+      { "label": "Insulin (Senker)", "detail": "Bei hohem Blutzucker fördern β-Zellen über Insulin die Glukoseaufnahme in Zellen und Glykogenspeicherung." },
+      { "label": "Glukagon (Heber)", "detail": "Bei niedrigem Blutzucker veranlasst Glukagon aus α-Zellen die Leber zum Glykogenabbau." },
+      { "label": "Diabetes Typ 1 & 2", "detail": "Typ 1: Autoimmunzerstörung der β-Zellen (absoluter Mangel); Typ 2: Insulinresistenz durch Anlage und Lebensstil." },
+      { "label": "Schilddrüsenachse", "detail": "TRH → TSH → Thyroxin hemmt rückkoppelnd Hypophyse; Störungen zeigen sich als Über- oder Unterfunktion (Kropf bei Iodmangel)." }
+    ]
+  },
+  {
+    "id": "bf13-weiblicher-zyklus",
+    "title": "Hormonelle Steuerung des Menstruationszyklus",
+    "parts": [
+      { "label": "Follikelphase (FSH)", "detail": "FSH lässt einen Follikel reifen; steigendes Östrogen baut die Gebärmutterschleimhaut wieder auf." },
+      { "label": "LH-Peak & Eisprung", "detail": "Hohes Östrogen schaltet kurz auf positive Rückkopplung um: Der LH-Peak löst um Tag 14 die Ovulation aus." },
+      { "label": "Lutealphase (Progesteron)", "detail": "Der Gelbkörper bildet Progesteron, stabilisiert die Schleimhaut und hemmt FSH/LH per negativer Rückkopplung." },
+      { "label": "Fruchtbarkeit & Verhütung", "detail": "Spermien überleben 3–5 Tage (fruchtbares Fenster ~5–6 Tage); die Pille unterdrückt per Rückkopplung den LH-Peak." }
+    ]
+  },
+  {
+    "id": "bf13-disstress-regulation",
+    "title": "Zwei Stressachsen und Folgen von chronischem Disstress",
+    "parts": [
+      { "label": "Stressor & Bewertung", "detail": "Gehirn und Hypothalamus bewerten eine Belastung als bewältigbar (Eustress) oder überfordernd (Disstress)." },
+      { "label": "Adrenalin-Achse", "detail": "Sympathikus reizt das Nebennierenmark: Adrenalin steigert binnen Sekunden Puls, Blutdruck und Glukose." },
+      { "label": "Cortisol-Achse", "detail": "CRH → ACTH → Cortisol aus der Nebennierenrinde stellt langfristig Energie bereit, dämpft aber Immunzellen." },
+      { "label": "Erholung & Prävention", "detail": "Bewegung baut Stresshormone ab; Schlaf, Pausen und Entspannung stärken den Parasympathikus gegen Burnout." }
+    ]
+  },
+  {
+    "id": "bf13-systematik-theorien",
+    "title": "Historische Evolutionstheorien und phylogenetische Arbeitsweise",
+    "parts": [
+      { "label": "Natürliches System", "detail": "Merkmale wie Zellkern, Chorda dorsalis und Wirbelsäule gliedern Arten in abgestufte Verwandtschaftsgruppen." },
+      { "label": "Lamarck vs. Darwin", "detail": "Lamarck nahm Vererbung aktiv erworbener Merkmale an; Darwin erkannte ungerichtete Variation plus natürliche Selektion." },
+      { "label": "Haeckel & Stammbaum", "detail": "Stammbäume veranschaulichen gemeinsame Abstammung und werden mit neuen Fossil- und DNA-Daten laufend präzisiert." },
+      { "label": "Endosymbiontentheorie", "detail": "Doppelmembran, Ring-DNA und 70S-Ribosomen belegen hypothesengeleitet den bakteriellen Ursprung von Mitochondrien." }
+    ]
+  },
+  {
+    "id": "bf13-evolutionsbelege-anatomie",
+    "title": "Anatomische, paläontologische und embryologische Evolutionsbelege",
+    "parts": [
+      { "label": "Homologie (Divergenz)", "detail": "Gleicher Grundbauplan bei verschiedener Funktion (Hand, Flügel, Walflosse) — geprüft nach Lage, Qualität und Stetigkeit." },
+      { "label": "Analogie (Konvergenz)", "detail": "Gleiche Funktion bei verschiedenem Bauplan durch ähnlichen Selektionsdruck (Maulwurf- vs. Grillen-Grabbein)." },
+      { "label": "Rudiment & Atavismus", "detail": "Wal-Beckenknochen (Rudiment) und seltene Rückschläge (Atavismen) verweisen direkt auf Vorfahrenmerkmale." },
+      { "label": "Brückentier & Embryo", "detail": "Archaeopteryx vereint Reptilien- und Vogelmerkmale; frühe Wirbeltierembryonen teilen konservierte Grundanlagen." }
+    ]
+  },
+  {
+    "id": "bf13-molekulare-stammbaeume",
+    "title": "Molekularbiologische Verwandtschaftsanalyse und Kladogramm",
+    "parts": [
+      { "label": "Universeller Code", "detail": "Dieselben Codons und Aminosäuren bei fast allen Organismen sprechen überwältigend für einen gemeinsamen Ursprung." },
+      { "label": "Sequenzvergleich", "detail": "Je weniger DNA- oder Cytochrom-c-Unterschiede zwischen zwei Arten bestehen, desto jünger ihr gemeinsamer Vorfahre." },
+      { "label": "Hybridisierung & Serum", "detail": "Höhere Schmelztemperatur der Hybrid-DNA und stärkere Serum-Präzipitation zeigen engere Verwandtschaft." },
+      { "label": "Kladogramm", "detail": "Geteilte abgeleitete Merkmale und molekulare Distanzen entlarven Konvergenzen und ordnen Schwestergruppen exakt zu." }
+    ]
+  },
+  {
+    "id": "bf13-synthetische-artbildung",
+    "title": "Evolutionsfaktoren, Isolation, adaptive Radiation und Aussterben",
+    "parts": [
+      { "label": "Mutation & Rekombination", "detail": "Erzeugen ungerichtet neue Allele und neue Kombinationen — die zwingende Basis jeder Evolution." },
+      { "label": "Selektion & Gendrift", "detail": "Natürliche/sexuelle Selektion lenkt gerichtet; Gendrift verschiebt Allele in kleinen Populationen rein zufällig." },
+      { "label": "Isolation & Radiation", "detail": "Fehlender Genfluss trennt Genpools reproduktiv in neue Arten; freie Nischen fördern adaptive Radiation." },
+      { "label": "Koevolution & Aussterben", "detail": "Wechselseitige Anpassung verfeinert Arten; rascher Umweltwandel lässt überforderte Spezialisten aussterben." }
+    ]
+  },
+  {
+    "id": "bf13-hardy-weinberg",
+    "title": "Hardy-Weinberg-Gleichgewicht im Genpool-Quadrat",
+    "parts": [
+      { "label": "Allelanteile p + q = 1", "detail": "p ist der Anteil des dominanten Allels A, q der des rezessiven Allels a im gesamten Genpool." },
+      { "label": "Genotypen p² + 2pq + q²", "detail": "Bei Panmixie entstehen AA (p²), heterozygote Träger Aa (2 · p · q) und homozygot rezessive aa (q²)." },
+      { "label": "Fünf Idealbedingungen", "detail": "Große Population, Zufallspaarung, keine Mutation, keine Migration und keine Selektion halten p und q konstant." },
+      { "label": "Reale Abweichung", "detail": "Weichen reale Daten ab, ist Evolution nachgewiesen; seltene rezessive Allele bleiben in Heterozygoten verborgen." }
+    ]
+  },
+  {
+    "id": "bf13-verhalten-soziobiologie",
+    "title": "Proximate/ultimate Erklärung, Soziobiologie, Mimikry und Tierhaltung",
+    "parts": [
+      { "label": "Proximat vs. Ultimat", "detail": "Proximat erklärt Auslöser und Hormone (Wie?), ultimat den evolutionären Fitnessvorteil (Wozu?)." },
+      { "label": "Altruismus im Bienenstaat", "detail": "Durch Haplodiploidie teilen Vollschwestern 75 % ihrer Gene — Brutpflege steigert die indirekte Gesamtfitness." },
+      { "label": "Mimikry, Mimese & Fallen", "detail": "Tarnung (Mimese) und Warntracht-Täuschung (Mimikry) schützen vor Feinden; Pheromonfallen steuern Schädlinge." },
+      { "label": "Aggression & Haltung", "detail": "Ritualisierte Demutsgesten vermeiden Verletzungen; artgemäße Tierhaltung braucht Platz, Struktur und Sozialkontakte." }
+    ]
+  },
+  {
+    "id": "bf13-evolution-mensch",
+    "title": "Skelettumbau beim aufrechten Gang und Homininen-Stammbaum",
+    "parts": [
+      { "label": "Schädel & Wirbelsäule", "detail": "Zentrales Hinterhauptsloch balanciert den Kopf; doppelt S-förmige Wirbelsäule federt Schritte stoßdämpfend ab." },
+      { "label": "Becken & Standfuß", "detail": "Kurzes Schüsselbecken trägt Eingeweide; gewölbter Standfuß mit anliegender Großzehe ersetzt den Greiffuß." },
+      { "label": "Australopithecus → Homo", "detail": "Aufrechter Gang entstand bei kleinem Gehirn (~450 cm³); erst später wuchsen Hirnvolumen (~1.400 cm³) und Werkzeugkultur." },
+      { "label": "Kulturelle Evolution", "detail": "Sprache, Werkzeug und Schrift geben Wissen in einer Generation weiter — doch biologische Evolution läuft weiter." }
+    ]
+  },
+  {
+    "id": "bf13-gentechnik-verfahren",
+    "title": "Vom Zielgen zum transgenen Organismus (GVO)",
+    "parts": [
+      { "label": "cDNA & Scheren", "detail": "Reverse Transkription liefert intronfreie cDNA; Restriktionsenzyme schneiden Zielgen und Vektor mit „sticky ends“." },
+      { "label": "Hybridplasmid & Ligase", "detail": "DNA-Ligase fügt Gen und Plasmid zusammen; Markergene ermöglichen später das Erkennen erfolgreicher Zellen." },
+      { "label": "Gentransfer", "detail": "Transformation/Elektroporation bei Bakterien, Agrobacterium oder Genkanone bei Pflanzen, Viren/Mikroinjektion bei Tieren." },
+      { "label": "Anwendung & GenTG", "detail": "Humaninsulin in Fermentern vs. Herbizidresistenz auf dem Acker: Nutzen, Ökorisiken, Abhängigkeit und GenTG abwägen." }
+    ]
+  },
+  {
+    "id": "bf13-pcr-gelelektrophorese",
+    "title": "PCR-Temperaturzyklus und DNA-Auftrennung im Agarosegel",
+    "parts": [
+      { "label": "Denaturierung (95 °C)", "detail": "Hitze spaltet die Wasserstoffbrücken der Doppelhelix und ersetzt im Thermocycler die Helicase." },
+      { "label": "Hybridisierung (55–65 °C)", "detail": "Zwei spezifische DNA-Primer lagern sich komplementär an die Grenzen der Zielsequenz an." },
+      { "label": "Elongation (72 °C)", "detail": "Hitzebeständige Taq-Polymerase verlängert die Stränge in 5'→3'-Richtung — exponentielle Vermehrung (2ⁿ)." },
+      { "label": "Gel & Fingerabdruck", "detail": "Negativ geladene DNA wandert zur Anode (+); kurze STR-Fragmente laufen schneller und bilden ein individuelles Muster." }
+    ]
+  },
+  {
+    "id": "bf13-dna-analytik-diagnostik",
+    "title": "DNA-Analytik, Pränataldiagnostik (PND), PID und GenDG",
+    "parts": [
+      { "label": "Blotting & DNA-Chip", "detail": "Gensonden auf Membranen (Southern Blot) und Microarrays (DNA-Chips) weisen gezielt Mutationen und Genaktivität nach." },
+      { "label": "Nicht-invasive PND", "detail": "Ultraschall und NIPT aus mütterlichem Blut bergen kein Eingriffsrisiko, dienen aber oft als Suchtest." },
+      { "label": "Invasive PND & PID", "detail": "Chorionzottenbiopsie und Amniozentese liefern volle Chromosomenbilder mit kleinem Risiko; PID prüft IVF-Embryonen streng begrenzt." },
+      { "label": "Gendiagnostikgesetz", "detail": "Pflicht zu Beratung und Einwilligung, Verbot für Arbeitgeber/Versicherer und Schutz des Rechts auf Nichtwissen." }
+    ]
+  },
+  {
+    "id": "bf13-stammzellen-gentherapie",
+    "title": "Potenzial von Stammzellen, Gentherapie und Bioethik",
+    "parts": [
+      { "label": "Totipotent & ES-Zellen", "detail": "Totipotente Zellen bilden ganze Organismen; Gewinnung pluripotenter ES-Zellen zerstört Embryonen (hoher ethischer Konflikt)." },
+      { "label": "Adulte Stammzellen", "detail": "Multipotente Stammzellen aus Knochenmark oder Nabelschnurblut retten bei Leukämie ethisch unbedenklich Leben." },
+      { "label": "iPS-Zellen", "detail": "Reprogrammierte patienteneigene Körperzellen sind pluripotent — ohne Embryonenverbrauch und Abstoßung." },
+      { "label": "Somatisch vs. Keimbahn", "detail": "Somatische Gentherapie heilt nur Körperzellen eines Patienten; vererbbare Keimbahneingriffe sind streng verboten." }
+    ]
+  },
+  {
+    "id": "bf13-epigenetik",
+    "title": "Chromatin-Schalter: DNA-Methylierung und Histon-Acetylierung",
+    "parts": [
+      { "label": "Euchromatin (aktiv)", "detail": "Acetylierte Histone neutralisieren Ladungen: DNA liegt locker, RNA-Polymerase liest das Gen aktiv ab." },
+      { "label": "Heterochromatin (still)", "detail": "Methylierte Cytosine am Promotor und deacetylierte Histone verpacken die DNA dicht und blockieren die Transkription." },
+      { "label": "Zwillingsforschung", "detail": "Eineiige Zwillinge entwickeln durch Umwelt, Ernährung und Stress im Alter unterschiedliche Methylierungsmuster." },
+      { "label": "Keimbahn & Evolution", "detail": "Reprogrammierung löscht die meisten Marken; Epigenetik wirkt reversibel statt als lamarckistische Genänderung." }
+    ]
+  },
+  {
+    "id": "bf13-infektion-antibiotika",
+    "title": "Erregertypen, Antibiotika-Angriffspunkte und Resistenzselektion",
+    "parts": [
+      { "label": "Bakterien vs. Viren", "detail": "Bakterien sind Prokaryoten mit Zellwand und 70S-Ribosomen; Viren haben keinen eigenen Stoffwechsel." },
+      { "label": "Pilze & Parasiten", "detail": "Eukaryotische Pilze (Chitinwand) und tierische Parasiten (z. B. Plasmodium) erfordern eigene Therapien und Hygiene." },
+      { "label": "Antibiotika-Wirkung", "detail": "Wirkstoffe hemmen bakterielle Murein-Zellwände oder 70S-Ribosomen — gegen Viren sind sie völlig wirkungslos." },
+      { "label": "Resistenzbildung", "detail": "Falscher oder zu kurzer Einsatz selektiert zufällig resistente Bakterien und Plasmidträger (z. B. MRSA)." }
+    ]
+  },
+  {
+    "id": "bf13-immunabwehr-spezifisch",
+    "title": "Zusammenspiel von unspezifischer, humoraler und zellulärer Abwehr",
+    "parts": [
+      { "label": "Selbst vs. Fremd", "detail": "Haut, Schleimhäute und Fresszellen wehren unspezifisch ab; MHC-Moleküle markieren eigene Körperzellen." },
+      { "label": "T-Helferzelle", "detail": "Erkennt präsentierte Fremdantigene der Makrophagen und startet gezielt B- und T-Killerzellen." },
+      { "label": "Humoral & Agglutination", "detail": "Plasmazellen bilden Y-förmige Antikörper, die freie Erreger nach dem Schlüssel-Schloss-Prinzip verklumpen." },
+      { "label": "Zellulär & Gedächtnis", "detail": "T-Killerzellen schalten virusinfizierte Körperzellen aus; Gedächtniszellen sichern eine rasche Sekundärantwort." }
+    ]
+  },
+  {
+    "id": "bf13-impfschutz-fehlreaktionen",
+    "title": "Aktive/passive Impfung, Herdenimmunität und Immunfehlreaktionen",
+    "parts": [
+      { "label": "Aktiv vs. Passiv", "detail": "Aktive Impfung bildet eigene Gedächtniszellen (langfristig); passive liefert fertige Antikörper für Sofortschutz." },
+      { "label": "Herdenimmunität", "detail": "Hohe Impfquoten unterbrechen Infektionsketten und schützen Menschen, die nicht selbst geimpft werden können." },
+      { "label": "Allergie & Autoimmun", "detail": "IgE/Histamin-Überreaktionen (Allergie), Angriff auf Eigengewebe (MS) und Fremd-MHC-Abstoßung bei Transplantationen." },
+      { "label": "AIDS & Psychoneuroimmunologie", "detail": "HIV befällt T-Helferzellen (heute therapierbar); Stress, Psyche und sozialer Rückhalt beeinflussen die Immunabwehr." }
+    ]
+  },
+  {
+    "id": "bf13-assimilation-abiotik",
+    "title": "Fotosynthese-Außenfaktoren und ökologische Toleranzkurve",
+    "parts": [
+      { "label": "Assimilation", "detail": "6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂: Autotrophe liefern Biomasse und Sauerstoff für alle Heterotrophen." },
+      { "label": "Toleranz & Präferenz", "detail": "Zwischen Minimum und Maximum liegt der Toleranzbereich; stenöke Arten mit engem Bereich sind ideale Bioindikatoren." },
+      { "label": "Licht & CO₂", "detail": "Über dem Lichtkompensationspunkt steigt die Rate bis zur Lichtsättigung — ab dort begrenzt oft CO₂." },
+      { "label": "Temperatur-Optimum", "detail": "Enzymreaktionen steigen bis 20–30 °C an und brechen bei Überhitzung durch Denaturierung steil ein." }
+    ]
+  },
+  {
+    "id": "bf13-biotik-parasiten",
+    "title": "Lotka-Volterra, Populationswachstum und Malaria-Wirtswechsel",
+    "parts": [
+      { "label": "Räuber & Beute", "detail": "Beide Bestände schwanken phasenverschoben; nach gleicher Giftwirkung erholt sich die Beute schneller (3. Regel)." },
+      { "label": "Logistisches Wachstum", "detail": "Dichteabhängige Faktoren (Konkurrenz, Parasiten) bremsen das Wachstum an der Umweltkapazität K; r- vs. K-Strategen." },
+      { "label": "Symbiose", "detail": "Darm- und Milchsäurebakterien nutzen dem Menschen durch Vitamine und Schutz vor Krankheitserregern." },
+      { "label": "Parasitenschutz", "detail": "Plasmodium wechselt zwischen Anopheles-Mücke und Mensch — Moskitonetze, Repellents und Prophylaxe schützen." }
+    ]
+  },
+  {
+    "id": "bf13-suesswassersee-kreislaeufe",
+    "title": "Ökosystem Süßwassersee: Energiefluss, Stoffkreislauf und Nische",
+    "parts": [
+      { "label": "Trophieebenen", "detail": "Produzenten (Algen/Pflanzen), Konsumenten (Plankton, Fische) und Destruenten (Bakterien) bilden ein Nahrungsnetz." },
+      { "label": "Energiefluss (10-%-Regel)", "detail": "Pro Ebene gehen ~90 % als Atmungswärme verloren — Energie fließt offen, Nahrungsketten bleiben kurz." },
+      { "label": "Stoffkreisläufe", "detail": "Kohlenstoff-, Stickstoff- und Wasserkreislauf führen Elemente durch Destruenten immer wieder den Produzenten zu." },
+      { "label": "Nische & Störanfälligkeit", "detail": "Einnischung vermeidet Konkurrenzausschluss; Überdüngung und Klimawandel gefährden das Gleichgewicht im See." }
+    ]
+  },
+  {
+    "id": "bf13-waldnutzung-ellenberg",
+    "title": "Waldnutzungsformen, Ellenberg-Zeigerwerte und Waldschäden",
+    "parts": [
+      { "label": "Monokultur vs. Plenterwald", "detail": "Gleichaltrige Fichtenforste versauern Böden und sind sturmanfällig; Plenter- und Dauerwälder stabilisieren Boden und Vielfalt." },
+      { "label": "Ellenberg-Standort", "detail": "Licht-, Feuchte- und Temperaturzeigerwerte zeigen Konkurrenzstärke von Rotbuche, Stieleiche, Weißtanne und Rotfichte." },
+      { "label": "Immission & Klima", "detail": "Kronenverlichtung, Storchennest (Tanne) und Lamettasyndrom (Fichte) zeigen Schadstoff- und Trockenstress an." },
+      { "label": "Wildverbiss & Borkenkäfer", "detail": "Hohe Wilddichte entmischt die Verjüngung; gestresste Fichten-Reinbestände fördern Borkenkäferkalamitäten." }
+    ]
+  },
+  {
+    "id": "bf13-ozonschicht-luftschadstoffe",
+    "title": "Stratosphärischer Ozonkreislauf, FCKW-Abbau und Luftschadstoffe",
+    "parts": [
+      { "label": "Atmosphäre & O₃-Schicht", "detail": "In 20–30 km Höhe (Stratosphäre) hält der Chapman-Zyklus den lebenswichtigen UV-B-Schutzschild im Gleichgewicht." },
+      { "label": "FCKW-Radikalkette", "detail": "UV spaltet Cl· ab: Ein Chlorradikal baut katalytisch tausende O₃-Moleküle ab — UV-B-Schäden an DNA und Plankton steigen." },
+      { "label": "Bodennahe Schadstoffe", "detail": "In der Troposphäre schädigen Sommersmog-Ozon (aus NOₓ + Sonne), CO (Hämoglobinblockade) und Feinstaub Gesundheit und Pflanzen." },
+      { "label": "Schwermetalle & Schutz", "detail": "Quecksilber und Cadmium reichern sich an; Montreal-Protokoll, Filter und Verkehrswende senken Immissionen wirksam." }
+    ]
+  },
+  {
+    "id": "bf13-gewaesserguete-saprobien",
+    "title": "Gewässergüte, BSB₅/EGW, Saprobienindex und Kläranlage",
+    "parts": [
+      { "label": "Chemische Parameter", "detail": "Temperatur, O₂, pH, Leitfähigkeit und BSB₅ (1 EGW = 60 g BSB₅/Tag) messen die aktuelle Belastung genau." },
+      { "label": "Saprobienindex", "detail": "Steinfliegenlarve (Klasse I) bis Schlammröhrenwurm (Klasse IV) spiegeln die Belastung langfristig als Bioindikatoren wider." },
+      { "label": "Selbstreinigung & Eutrophierung", "detail": "Flussabwärts bauen Destruenten organische Last unter O₂-Zehrung ab; zu viel Phosphat lässt Gewässer umkippen (H₂S)." },
+      { "label": "3-stufige Kläranlage", "detail": "Mechanische (Rechen/Sandfang), biologische (Belebtschlamm) und chemische Stufe (Phosphatfällung) schützen die Flüsse." }
+    ]
+  },
+  {
+    "id": "bf13-landbau-gewaesserschutz",
+    "title": "Ökologischer Landbau, Stickstoffverluste und Gewässerschutz",
+    "parts": [
+      { "label": "Öko vs. Konventionell", "detail": "Weite Fruchtfolge, Leguminosen, Gründüngung und geschlossene Betriebskreisläufe ersetzen synthetische Mittel." },
+      { "label": "Nitrat & Luftemissionen", "detail": "Überdüngung und hohe Tierdichten belasten Grundwasser (> 50 mg/L Nitrat) und Luft (NH₃, CH₄, N₂O)." },
+      { "label": "Vorbeugung auf dem Acker", "detail": "Nₘᵢₙ-Bedarfsdüngung, Zwischenfrüchte, Schleppschlauch, Mulchsaat und begrünte Randstreifen bremsen Auswaschung." },
+      { "label": "WHG & Düngeverordnung", "detail": "Wasserschutzgebiete, Sperrfristen und Obergrenzen sichern Trinkwasser und Naturschutz verbindlich." }
+    ]
+  },
+  {
+    "id": "bf13-neobiota-lebensraeume",
+    "title": "Anthropogene Kulturlandschaft und invasive Neobiota",
+    "parts": [
+      { "label": "Extensive Feuchtwiese", "detail": "Lichtreichtum, Feuchte und Nährstoffarmut ohne Düngung bieten seltenen Orchideen und Insekten Rückzugsräume." },
+      { "label": "Pflege gegen Sukzession", "detail": "Späte Mahd mit Abtransport des Schnittguts verhindert Verbuschung und erhält den hohen Artenreichtum." },
+      { "label": "Drüsiges Springkraut", "detail": "Schleudert tausende Samen aus, beschattet heimische Uferpflanzen und hinterlässt im Winter erosionsanfällige Böschungen." },
+      { "label": "Kamberkrebs", "detail": "Verdrängt den heimischen Edelkrebs durch Konkurrenz und die Übertragung der tödlichen Krebspest." }
+    ]
+  },
+  {
+    "id": "bf13-heilpflanzen-systematik",
+    "title": "Heilpflanzenfamilien, Wirkstoffe und Standortansprüche",
+    "parts": [
+      { "label": "Asteraceae & Lamiaceae", "detail": "Korbblütler (Kamille, Löwenzahn) vs. Lippenblütler mit vierkantigem Stängel (Thymian, Salbei, Melisse, Taubnessel)." },
+      { "label": "Weitere Familien", "detail": "Kreuzblütler (Hirtentäschel), Rosengewächse (Frauenmantel), Doldenblütler (Achtung Schierling!) und Süßgräser." },
+      { "label": "Sekundäre Wirkstoffe", "detail": "Ätherische Öle, Bitter-, Gerb- und Schleimstoffe wirken gezielt; beim Fingerhut trennt die Dosis Heilmittel und tödliches Gift." },
+      { "label": "Standort & Fundorte", "detail": "Thymian auf trockenem Magerrasen, Brennnessel an Stickstoffstandorten, Lungenkraut im schattigen feuchten Laubwald." }
+    ]
+  }
+]
