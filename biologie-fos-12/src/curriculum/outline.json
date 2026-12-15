@@ -1,0 +1,193 @@
+{
+  "stages": [
+    {
+      "lb": 1,
+      "title": "Denk- und Arbeitsweisen",
+      "icon": "◈"
+    },
+    {
+      "lb": 2,
+      "title": "Ökologie",
+      "icon": "≋"
+    },
+    {
+      "lb": 3,
+      "title": "Zellbiologie",
+      "icon": "◎"
+    },
+    {
+      "lb": 4,
+      "title": "Genetik",
+      "icon": "⤨"
+    },
+    {
+      "lb": 5,
+      "title": "Enzyme",
+      "icon": "◇"
+    },
+    {
+      "lb": 6,
+      "title": "Fotosynthese",
+      "icon": "☼"
+    },
+    {
+      "lb": 7,
+      "title": "Stoffwechsel und Ernährung",
+      "icon": "⟳"
+    },
+    {
+      "lb": 8,
+      "title": "Evolution",
+      "icon": "⑂"
+    }
+  ],
+  "tracks": {
+    "ABU": {
+      "name": "Agrarwirtschaft, Bio- und Umwelttechnologie",
+      "areas": [
+        {
+          "code": "1",
+          "title": "Naturwissenschaftliche Denk- und Arbeitsweisen",
+          "hours": null
+        },
+        {
+          "code": "2",
+          "title": "Ökologie",
+          "hours": 35
+        },
+        {
+          "code": "3",
+          "title": "Genetik",
+          "hours": 50
+        },
+        {
+          "code": "4",
+          "title": "Physiologie",
+          "hours": 55
+        },
+        {
+          "code": "4.1",
+          "title": "Enzyme",
+          "hours": null
+        },
+        {
+          "code": "4.2",
+          "title": "Fotosynthese",
+          "hours": null
+        },
+        {
+          "code": "4.3",
+          "title": "Dissimilation und Ernährung",
+          "hours": null
+        }
+      ]
+    },
+    "GH": {
+      "name": "Gesundheit",
+      "areas": [
+        {
+          "code": "1",
+          "title": "Naturwissenschaftliche Denk- und Arbeitsweisen",
+          "hours": null
+        },
+        {
+          "code": "2",
+          "title": "Genetik",
+          "hours": 30
+        },
+        {
+          "code": "3",
+          "title": "Stoffwechsel",
+          "hours": 26
+        },
+        {
+          "code": "4",
+          "title": "Evolution",
+          "hours": 28
+        }
+      ]
+    },
+    "S": {
+      "name": "Sozialwesen",
+      "areas": [
+        {
+          "code": "1",
+          "title": "Naturwissenschaftliche Denk- und Arbeitsweisen",
+          "hours": null
+        },
+        {
+          "code": "2",
+          "title": "Zellbiologische Grundlagen",
+          "hours": 14
+        },
+        {
+          "code": "3",
+          "title": "Genetik des Menschen",
+          "hours": 28
+        },
+        {
+          "code": "4",
+          "title": "Der Mensch als Evolutionsfaktor",
+          "hours": 14
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "ABU",
+      "label": "ISB · LehrplanPLUS Biologie 12 FOS (ABU)",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/12/biologie/abu"
+    },
+    {
+      "id": "GH",
+      "label": "ISB · LehrplanPLUS Biologie 12 FOS (GH)",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/12/biologie/g"
+    },
+    {
+      "id": "S",
+      "label": "ISB · LehrplanPLUS Biologie 12 FOS (S)",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/12/biologie/s"
+    },
+    {
+      "id": "naehrstoffe",
+      "label": "Umweltbundesamt · Nährstoffe in Flüssen",
+      "url": "https://www.umweltbundesamt.de/themen/wasser/fluesse/zustand/naehrstoffe"
+    },
+    {
+      "id": "praenatal",
+      "label": "BIÖG · Was ist Pränataldiagnostik?",
+      "url": "https://www.familienplanung.de/schwangerschaft/die-schwangerschaft/praenataldiagnostik/was-ist-praenataldiagnostik/"
+    },
+    {
+      "id": "lichtreaktion",
+      "label": "OpenStax · Lichtabhängige Reaktionen (Englisch)",
+      "url": "https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis"
+    },
+    {
+      "id": "energie",
+      "label": "OpenStax · Energie in lebenden Systemen (Englisch)",
+      "url": "https://openstax.org/books/biology-2e/pages/7-1-energy-in-living-systems"
+    },
+    {
+      "id": "gluconeogenese",
+      "label": "OpenStax · Fastenstoffwechsel (Englisch)",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/24-5-metabolic-states-of-the-body"
+    },
+    {
+      "id": "ketogenese",
+      "label": "OpenStax · Fettstoffwechsel (Englisch)",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/24-3-lipid-metabolism"
+    },
+    {
+      "id": "replikation",
+      "label": "OpenStax · Grundlagen der DNA-Replikation (Englisch)",
+      "url": "https://openstax.org/books/biology-2e/pages/14-3-basics-of-dna-replication"
+    },
+    {
+      "id": "endosymbiose",
+      "label": "OpenStax · Eukaryotische Zellen (Englisch)",
+      "url": "https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells"
+    }
+  ]
+}

@@ -1,0 +1,274 @@
+[
+  {
+    "id": "l12-satzperiode",
+    "stage": "satz",
+    "title": "Eine lateinische Periode sichtbar machen",
+    "skill": "Aussage, Einbettung und Folge grafisch unterscheiden",
+    "bindings": [
+      "ga-2.2-01",
+      "ga-2.2-02",
+      "ga-2.2-03",
+      "ga-2.2-04",
+      "ga-3-01",
+      "ea-2.2-01",
+      "ea-2.2-02",
+      "ea-2.2-03",
+      "ea-2.2-04",
+      "ea-3-01"
+    ],
+    "paragraphs": [
+      "In dem Auszug hängt der AcI falsa … adiuncta esse von dicamus ab. Omnibus veris ist im Kontext „jedem Wahren“ bzw. „allen wahren Eindrücken“ zugeordnet. Tanta similitudine signalisiert, dass der ut-Satz eine Folge ausdrückt.",
+      "Dort ist nota Subjekt zu insit. Im Deutschen darfst du in zwei Sätzen übersetzen, sofern die Folgebeziehung erhalten bleibt."
+    ],
+    "material": "omnibus veris falsa quaedam adiuncta esse dicamus tanta similitudine, ut in is nulla insit certa iudicandi et adsentiendi nota",
+    "materialLabel": "Cicero, De natura deorum 1,12 · Teilaussage",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "nd1",
+      "ga",
+      "ea"
+    ],
+    "diagram": {
+      "kind": "syntax",
+      "title": "Eine lateinische Periode sichtbar machen",
+      "caption": "Wähle einen Textbefund und sieh dir seine Funktion an.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Sprechhandlung",
+          "badge": "dicamus",
+          "detail": "Das finite Verb trägt die eingebettete Aussage."
+        },
+        {
+          "id": "part-2",
+          "label": "Aussageinhalt",
+          "badge": "falsa … adiuncta esse",
+          "detail": "Der AcI sagt, Irrtümer seien den wahren Eindrücken beigemischt."
+        },
+        {
+          "id": "part-3",
+          "label": "Folge",
+          "badge": "tanta … ut",
+          "detail": "Der Grad der Ähnlichkeit hat Folgen für die Urteilsfähigkeit."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Welcher Teil gibt die Folge der Ähnlichkeit an?",
+      "answer": "ut in is nulla insit … nota",
+      "wrong": [
+        "omnibus veris",
+        "iudicandi et adsentiendi allein"
+      ],
+      "hint": "Prüfe den Text und die drei Befunde in der Entdeckerwerkstatt.",
+      "explanation": "Tanta kündigt ut mit Konjunktiv an. Im Folgesatz steht insit als finites Verb."
+    },
+    "takeaway": "Markiere die finiten Verben, bestimme die Abhängigkeiten und achte darauf, dass Begründung, Bedingung oder Folge in deiner Übersetzung erkennbar bleiben.",
+    "practice": [
+      {
+        "prompt": "Nenne das finite Verb des ut-Satzes.",
+        "answers": [
+          "insit"
+        ],
+        "hint": "Das Subjekt dazu ist nota.",
+        "feedback": "Richtig: insit."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Skizziere mit Einrückungen dicamus, den AcI und den ut-Satz. Übersetze den Zusammenhang in zwei Sätzen.",
+        "model": "„Wir behaupten, allen wahren Eindrücken seien gewisse falsche beigemischt. Die Ähnlichkeit ist so groß, dass ein sicheres Kennzeichen zum Urteilen und Zustimmen fehlt.“ Unter dicamus steht der AcI. Die Folge gehört zur Ähnlichkeit in der Aussage.",
+        "criteria": [
+          "drei Ebenen",
+          "AcI korrekt",
+          "Folge bleibt hörbar"
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Gib tanta similitudine einmal mit einer Nominalgruppe und einmal mit einem eigenen Hauptsatz wieder. Bewerte die Lesbarkeit in einer längeren Übersetzung.",
+        "model": "„bei so großer Ähnlichkeit, dass …“ bleibt nah an der lateinischen Anordnung. „Die Ähnlichkeit ist so groß, dass …“ setzt ein klares Subjekt und erleichtert das Lesen nach einem langen AcI. Beide bewahren die Konsequenz.",
+        "criteria": [
+          "zwei grammatisch verschiedene Lösungen",
+          "erhaltene Kausalfolge",
+          "begründete Wahl"
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Ordne den Befund zu. Sprechhandlung",
+          "before": "dicamus",
+          "after": "",
+          "options": [
+            "wir bestehen aus",
+            "wir behaupten"
+          ],
+          "answer": "wir behaupten",
+          "explanation": "Das finite Verb trägt die eingebettete Aussage."
+        },
+        {
+          "label": "Ordne den Befund zu. Aussageinhalt",
+          "before": "falsa … adiuncta esse",
+          "after": "",
+          "options": [
+            "Akkusativ mit Infinitiv",
+            "nominativisches Subjekt des ut-Satzes"
+          ],
+          "answer": "Akkusativ mit Infinitiv",
+          "explanation": "Der AcI sagt, Irrtümer seien den wahren Eindrücken beigemischt."
+        },
+        {
+          "label": "Ordne den Befund zu. Folge",
+          "before": "tanta … ut",
+          "after": "",
+          "options": [
+            "damit",
+            "so sehr, dass"
+          ],
+          "answer": "so sehr, dass",
+          "explanation": "Der Grad der Ähnlichkeit hat Folgen für die Urteilsfähigkeit."
+        }
+      ]
+    },
+    "workedExample": "In tanta similitudine, ut … nulla insit … nota kündigt tanta den ut-Satz an. Deshalb lässt sich formulieren: „Die Ähnlichkeit ist so groß, dass ein sicheres Kennzeichen fehlt.“ Ein „damit“-Satz würde dieser Folge fälschlich ein Ziel geben."
+  },
+  {
+    "id": "l12-petron-sprachwandel",
+    "stage": "satz",
+    "title": "Von Petrons Figurenrede zum Sprachwandel",
+    "skill": "Genuswechsel aus antiken und romanischen Formen erschließen",
+    "bindings": [
+      "ga-1.2-15",
+      "ga-2.2-01",
+      "ga-2.2-02",
+      "ga-2.2-05",
+      "ea-1.2-20",
+      "ea-2.2-01",
+      "ea-2.2-02",
+      "ea-2.2-05"
+    ],
+    "paragraphs": [
+      "Literarisches Latein hat meist lac, lactis (Neutrum) und fatum (Neutrum). Petrons Trimalchio verwendet lactem und malus fatus maskulin. Der Befund zeigt konkurrierende Formen.",
+      "Beim Übergang zu den romanischen Sprachen wurde das alte Neutrum weitgehend dem Maskulinum oder Femininum zugeordnet: italienisch il latte ist maskulin, spanisch la leche feminin. Diese Formen illustrieren unterschiedliche Entwicklungen im gesprochenen Latein und in seinen Nachfolgesprachen."
+    ],
+    "material": "et aeque unum lactem biberunt, etiam si illos malus fatus oppresserit",
+    "materialLabel": "Petron, Satyrica 71 · Teilaussage",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "petron1",
+      "ga",
+      "ea"
+    ],
+    "diagram": {
+      "kind": "flow",
+      "title": "Von Petrons Figurenrede zum Sprachwandel",
+      "caption": "Wähle einen Textbefund und sieh dir seine Funktion an.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Ausgang",
+          "badge": "lac / fatum",
+          "detail": "Die beiden Wörter sind in der literarischen Normalform Neutra."
+        },
+        {
+          "id": "part-2",
+          "label": "Variante",
+          "badge": "malus fatus",
+          "detail": "Das Adjektiv und die Endung des Nomens zeigen Maskulinum."
+        },
+        {
+          "id": "part-3",
+          "label": "Weiterentwicklung",
+          "badge": "il latte / la leche",
+          "detail": "Verwandte Wörter können in verschiedenen Sprachen unterschiedliche Genera haben."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Was lässt sich aus il latte und la leche folgern?",
+      "answer": "Verwandte Wörter können nach Genuswandel unterschiedlichen Genera angehören.",
+      "wrong": [
+        "Spanisch la leche hat dasselbe Genus wie italienisch il latte.",
+        "Trimalchio hat ein aus dem Spanischen entlehntes Wort benutzt."
+      ],
+      "hint": "Prüfe den Text und die drei Befunde in der Entdeckerwerkstatt.",
+      "explanation": "Der italienische Artikel ist maskulin, der spanische feminin. Beide Wörter sind mit lac verwandt."
+    },
+    "takeaway": "Beobachte abweichende Formen im Satz und prüfe sie am Vergleichsmaterial. Eine literarische Einzelstelle kann eine Variante belegen. Für den Weg zu einer späteren Form brauchst du weitere Zeugnisse.",
+    "practice": [
+      {
+        "prompt": "Welches Wort macht in malus fatus als Attribut das Maskulinum sichtbar?",
+        "answers": [
+          "malus"
+        ],
+        "hint": "Gesucht ist das Adjektiv.",
+        "feedback": "Richtig: malus."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Vergleiche malus fatus mit der literarischen Normalform. Nenne zwei Merkmale der Änderung.",
+        "model": "Die Normalform wäre malum fatum. Das Adjektiv wechselt von malum zu malus und das Nomen von fatum zu fatus. Beide zeigen hier maskuline Kongruenz.",
+        "criteria": [
+          "Normalform",
+          "Adjektivendung",
+          "Nomenendung"
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Eine Mitschülerin meint, Petron beweise den direkten Ursprung des italienischen Artikels il. Erkläre den Unterschied zwischen Textbeleg und historischer Rekonstruktion.",
+        "model": "Der Roman belegt eine stilisierte maskuline Form im antiken Latein. Il latte zeigt ein mögliches Ergebnis des Genuswandels. Für die Entstehung des Artikels selbst müsste man andere Belege und Zwischenstufen, etwa die Entwicklung aus einem Demonstrativ, prüfen.",
+        "criteria": [
+          "Beleggrenze",
+          "Genus und Artikel trennen",
+          "weitere Evidenz benennen"
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Ordne den Befund zu. Ausgang",
+          "before": "lac / fatum",
+          "after": "",
+          "options": [
+            "Neutrum",
+            "Femininum"
+          ],
+          "answer": "Neutrum",
+          "explanation": "Die beiden Wörter sind in der literarischen Normalform Neutra."
+        },
+        {
+          "label": "Ordne den Befund zu. Variante",
+          "before": "malus fatus",
+          "after": "",
+          "options": [
+            "Pluralform",
+            "maskuline Angleichung"
+          ],
+          "answer": "maskuline Angleichung",
+          "explanation": "Das Adjektiv und die Endung des Nomens zeigen Maskulinum."
+        },
+        {
+          "label": "Ordne den Befund zu. Weiterentwicklung",
+          "before": "il latte / la leche",
+          "after": "",
+          "options": [
+            "Genus kann sich verändern",
+            "Genus muss gleich bleiben"
+          ],
+          "answer": "Genus kann sich verändern",
+          "explanation": "Verwandte Wörter können in verschiedenen Sprachen unterschiedliche Genera haben."
+        }
+      ]
+    },
+    "workedExample": "Bei malus fatus stimmen die Endungen von Nomen und Adjektiv im Maskulinum überein. Das literarisch geläufige Neutrum hieße malum fatum. Der Vergleich der beiden Formen zeigt, an welcher Stelle der Text die Variante sichtbar macht."
+  }
+]

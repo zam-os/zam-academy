@@ -1,0 +1,276 @@
+[
+  {
+    "id": "l13-stimmen",
+    "stage": "methode",
+    "title": "Was weiß der Schildträger?",
+    "skill": "Zwei Fassungen am Original prüfen und eine dritte schreiben",
+    "bindings": [
+      "ga-1.1-07",
+      "ga-1.1-14",
+      "ga-2.2-04",
+      "ga-3-01",
+      "ga-3-02",
+      "ga-3-03",
+      "ga-3-04",
+      "ea-1.1-07",
+      "ea-1.1-13",
+      "ea-2.2-04",
+      "ea-3-01",
+      "ea-3-02",
+      "ea-3-03",
+      "ea-3-04"
+    ],
+    "paragraphs": [
+      "A: „Er staunt und freut sich, der Ereignisse unkundig, am Bild, während er auf der Schulter Ruhm und Geschick der Nachkommen hebt.“ B: „Er bewundert das Bild, ohne es zu verstehen. Er schultert die Zukunft seiner Enkel.“ Beide Arbeitsübersetzungen setzen andere Schwerpunkte.",
+      "Lies in einer zweisprachigen Ausgabe auch die Darstellung von Actium vor diesen Versen. Halte fest, was das Publikum erkennt und was die Figur sieht. Prüfe dann Sinn, Satzbau und Klang; im Leistungsfach wählst du zusätzlich ein eigenes Kriterium."
+    ],
+    "material": "miratur rerumque ignarus imagine gaudet attollens umero famamque et fata nepotum.",
+    "materialLabel": "Vergil, Aeneis VIII, 730–731",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "v8",
+      "v6",
+      "ga",
+      "ea"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Zwei Fassungen am Original prüfen und eine dritte schreiben",
+      "caption": "Wähle einen Ausdruck und prüfe seine Funktion im Zusammenhang.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Perspektive",
+          "badge": "rerum ignarus",
+          "detail": "Unbekannt sind die Ereignisse, nicht die Schönheit des Bildes."
+        },
+        {
+          "id": "part-2",
+          "label": "Anlass",
+          "badge": "imagine",
+          "detail": "Der Ablativ nennt den Anlass der Freude."
+        },
+        {
+          "id": "part-3",
+          "label": "Zeitverhältnis",
+          "badge": "attollens",
+          "detail": "Das Präsenspartizip verbindet das Heben mit dem Staunen."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Was verliert „die Zukunft“ für famamque et fata in der Schildszene?",
+      "answer": "Ruhm und Schicksal sind nicht mehr getrennt erkennbar.",
+      "wrong": [
+        "Das Partizip wird vorzeitig.",
+        "Der Bildträger wird ausdrücklich genannt."
+      ],
+      "hint": "Zähle die verbundenen Substantive.",
+      "explanation": "Das eine deutsche Wort fasst zwei Begriffe zusammen und verdeckt dabei das Motiv des Ruhms."
+    },
+    "takeaway": "Begründe einen Übersetzungsgewinn immer zusammen mit dem Preis, den du dafür zahlst.",
+    "workedExample": "Famam und fata beginnen gleich. „Ruhm und Schicksal“ trennt die Begriffe genau, verliert aber die Alliteration. „Ruf und Reise“ rettet den Anlaut auf Kosten des Sinns.",
+    "practice": [
+      {
+        "prompt": "Welcher lateinische Genitiv Plural bedeutet hier „der Nachkommen“?",
+        "answers": [
+          "nepotum"
+        ],
+        "hint": "Suche die genaue Form im lateinischen Material.",
+        "feedback": "Richtig: nepotum."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "prompt": "Übersetze rerum ignarus imagine gaudet und bestimme den Gegensatz.",
+        "model": "„Ohne die Ereignisse zu kennen, freut er sich am Bild.“ Historisches Nichtwissen steht ästhetischer Freude gegenüber.",
+        "criteria": [
+          "Genitiv bei ignarus",
+          "Ablativ bei gaudet",
+          "Kontrast"
+        ]
+      },
+      "2": {
+        "prompt": "Schreibe nach dem Vergleich mit der Heldenschau eine dritte Fassung für eine Lesung. Begründe zwei Entscheidungen und dokumentiere den verwendeten Kontext.",
+        "model": "„Staunend freut er sich am Bild. Noch weiß er nichts davon und trägt doch Ruhm und Schicksal seiner Nachfahren.“ Die Pause hebt die Wissenslücke hervor, die Paarung bewahrt beide Begriffe. Anders als in VI, 792–794 erklärt hier kein Vater das Bild. Kontext: VIII, 675–731, eigene Arbeitsübersetzung.",
+        "criteria": [
+          "Vortragsfassung",
+          "zwei Gründe",
+          "Stellenangabe"
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Perspektive",
+          "before": "rerum ignarus",
+          "after": "",
+          "options": [
+            "begrenztes Wissen",
+            "fehlende Freude"
+          ],
+          "answer": "begrenztes Wissen",
+          "explanation": "Unbekannt sind die Ereignisse, nicht die Schönheit des Bildes."
+        },
+        {
+          "label": "Anlass",
+          "before": "imagine",
+          "after": "",
+          "options": [
+            "am Bild",
+            "durch die Enkel"
+          ],
+          "answer": "am Bild",
+          "explanation": "Der Ablativ nennt den Anlass der Freude."
+        },
+        {
+          "label": "Zeitverhältnis",
+          "before": "attollens",
+          "after": "",
+          "options": [
+            "gleichzeitig",
+            "vorzeitig"
+          ],
+          "answer": "gleichzeitig",
+          "explanation": "Das Präsenspartizip verbindet das Heben mit dem Staunen."
+        }
+      ]
+    },
+    "translation": "Er staunt. Ohne die Ereignisse zu kennen, freut er sich am Bild und hebt Ruhm und Schicksal seiner Nachfahren auf die Schulter."
+  },
+  {
+    "id": "l13-quellen",
+    "stage": "methode",
+    "title": "Ein Altar, zwei Erzählungen",
+    "skill": "Eine belegte Präsentation planen",
+    "bindings": [
+      "ga-3-05",
+      "ga-3-06",
+      "ga-3-07",
+      "ea-3-05",
+      "ea-3-06",
+      "ea-3-07"
+    ],
+    "paragraphs": [
+      "Beginne mit einer prüfbaren Frage: Wer schreibt wem den Frieden zu? Notiere Autor, Werk, Abschnitt, Textträger, Fundort der digitalen Ausgabe und Abrufdatum. Ein digitaler Abdruck ist keine zweite unabhängige antike Stimme. Prüfe strittige Lesarten in einer kommentierten Ausgabe.",
+      "Für eine Kurzpräsentation trennt ihr Recherche, Übersetzungsvergleich und Gestaltung. Vereinbart einen Zwischenstand mit gegenseitiger Belegprüfung und eine Probe vor dem Vortrag. Kennzeichnet eigene Deutungen und Übersetzungen. Zeigt bei Bildern nur Material mit geklärten Nutzungsrechten."
+    ],
+    "material": "aram Pacis Augustae senatus pro reditu meo consacrandam censuit […] Tua, Caesar, aetas fruges et agris rettulit uberes",
+    "materialLabel": "Augustus, Res gestae 12 und Horaz, Carmen IV, 15, 4–5",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "rg",
+      "h",
+      "ga",
+      "ea"
+    ],
+    "diagram": {
+      "kind": "flow",
+      "title": "Eine belegte Präsentation planen",
+      "caption": "Wähle einen Ausdruck und prüfe seine Funktion im Zusammenhang.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Erzählperspektive",
+          "badge": "meo",
+          "detail": "Das Possessivpronomen markiert die Perspektive des Geehrten."
+        },
+        {
+          "id": "part-2",
+          "label": "Adressat",
+          "badge": "Caesar",
+          "detail": "Horaz richtet die Worte an Caesar; dieser spricht hier nicht selbst."
+        },
+        {
+          "id": "part-3",
+          "label": "Deutungsmuster",
+          "badge": "rettulit",
+          "detail": "Die Wortwahl inszeniert wiedergewonnenen Wohlstand, liefert aber keine Erntedaten."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Warum sind zwei Webseiten mit Res gestae 12 keine zwei unabhängigen antiken Stimmen?",
+      "answer": "Beide geben denselben Tatenbericht wieder.",
+      "wrong": [
+        "Jede Webseite ist ein neues Augenzeugnis.",
+        "Die Sprache bestimmt allein die Unabhängigkeit."
+      ],
+      "hint": "Unterscheide Überlieferung und Urheber.",
+      "explanation": "Eine weitere Ausgabe kann den Wortlaut absichern, liefert aber keinen unabhängigen Bericht über das Ereignis."
+    },
+    "takeaway": "Trenne den antiken Sprecher, die moderne Ausgabe und dein eigenes Urteil sichtbar voneinander.",
+    "workedExample": "„Der Senat beschloss die Weihung“ (Augustus, Res gestae 12, eigene Übersetzung) gibt den Bericht wieder. „Alle begrüßten die Herrschaft“ ist eine neue Behauptung, für die dieser Beschluss kein ausreichender Beleg ist.",
+    "practice": [
+      {
+        "prompt": "Welches Possessivpronomen zeigt im ersten Auszug den Ich-Bezug?",
+        "answers": [
+          "meo"
+        ],
+        "hint": "Suche die genaue Form im lateinischen Material.",
+        "feedback": "Richtig: meo."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "prompt": "Übersetze aram Pacis Augustae senatus … consacrandam censuit und identifiziere die Rollen.",
+        "model": "„Der Senat beschloss, dass ein Altar des augusteischen Friedens geweiht werden solle.“ Der Senat entscheidet, Augustus berichtet.",
+        "criteria": [
+          "Gegenstand der Weihung",
+          "Beschlussorgan",
+          "Sprecher"
+        ]
+      },
+      "2": {
+        "prompt": "Plane und halte einen einminütigen Vortrag für eine jüngere Klasse. Vergleiche die beiden Stimmen auf einer Folie und prüfe eine digitale Fundstelle mit einer zweiten Ausgabe.",
+        "model": "Meine Folie zeigt links „Senat beschließt“ (Augustus, Res gestae 12), rechts „Deine Zeit bringt Ertrag“ (Horaz, Carmen IV, 15, 4–5, beides eigene Kurzfassungen). Ich zeichne Pfeile zu den Sprechern. Vor der Probe prüft ein Partner Stellen und Lesarten; Abweichungen und Abrufdatum kommen ins Quellenblatt.",
+        "criteria": [
+          "Adressaten",
+          "Quellennachweis",
+          "Prüfschritt"
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Erzählperspektive",
+          "before": "meo",
+          "after": "",
+          "options": [
+            "Selbstzeugnis",
+            "Bericht des Senats"
+          ],
+          "answer": "Selbstzeugnis",
+          "explanation": "Das Possessivpronomen markiert die Perspektive des Geehrten."
+        },
+        {
+          "label": "Adressat",
+          "before": "Caesar",
+          "after": "",
+          "options": [
+            "Anrede",
+            "Quellenautor"
+          ],
+          "answer": "Anrede",
+          "explanation": "Horaz richtet die Worte an Caesar; dieser spricht hier nicht selbst."
+        },
+        {
+          "label": "Deutungsmuster",
+          "before": "rettulit",
+          "after": "",
+          "options": [
+            "Rückkehrmotiv",
+            "Datumsangabe"
+          ],
+          "answer": "Rückkehrmotiv",
+          "explanation": "Die Wortwahl inszeniert wiedergewonnenen Wohlstand, liefert aber keine Erntedaten."
+        }
+      ]
+    },
+    "translation": "Der Senat beschloss, anlässlich meiner Rückkehr einen Altar des augusteischen Friedens weihen zu lassen. […] Deine Zeit, Caesar, brachte auch den Feldern reiche Erträge zurück."
+  }
+]

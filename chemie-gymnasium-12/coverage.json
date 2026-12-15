@@ -1,0 +1,1884 @@
+{
+  "schema": 1,
+  "checked": "2026-12-09",
+  "curriculum": {
+    "gA": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/chemie/grundlegend",
+    "eA": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/chemie/erhoeht"
+  },
+  "curriculum_sha256": {
+    "gA": "d06767fa0129a9ecda7a35eca3ebbf1767043ec8df7735ff42eef51ce371c408",
+    "eA": "d3a89cff6494ba1249bdbeb2f005042c66575e9d8f4c06a1d80ae65da10c566d"
+  },
+  "note": "Beide Fachlehrpläne (Chemie 12 gA und Chemie 12 eA) wurden am 2026-12-09 direkt von lehrplanplus.bayern.de abgerufen. Alle 75 gA- und 92 eA-Kompetenzerwartungen sind wortgleich übernommen.",
+  "learning_areas": {
+    "gA": [
+      {
+        "lb": 1,
+        "title": "Wie Chemikerinnen und Chemiker denken und arbeiten",
+        "hours": null
+      },
+      {
+        "lb": 2,
+        "title": "Atombau",
+        "hours": 7
+      },
+      {
+        "lb": 3,
+        "title": "Analytik",
+        "hours": 8
+      },
+      {
+        "lb": 4,
+        "title": "Chemische Bindung",
+        "hours": 13
+      },
+      {
+        "lb": 5,
+        "title": "Kohlenwasserstoffe – Energieträger und Reaktionspartner",
+        "hours": 17
+      },
+      {
+        "lb": 6,
+        "title": "Reaktionsgeschwindigkeit – Ermittlung und Deutung auf Teilchenebene",
+        "hours": 7
+      },
+      {
+        "lb": 7,
+        "title": "Chemisches Gleichgewicht – Reversible Reaktion und dynamisches Gleichgewicht",
+        "hours": 14
+      },
+      {
+        "lb": 8,
+        "title": "Redoxgleichgewichte – Energetik und technische Anwendung",
+        "hours": 18
+      }
+    ],
+    "eA": [
+      {
+        "lb": 1,
+        "title": "Wie Chemikerinnen und Chemiker denken und arbeiten",
+        "hours": null
+      },
+      {
+        "lb": 2,
+        "title": "Atombau und koordinative Bindung",
+        "hours": 17
+      },
+      {
+        "lb": 3,
+        "title": "Analytik",
+        "hours": 30
+      },
+      {
+        "lb": 4,
+        "title": "Chemische Bindung",
+        "hours": 13
+      },
+      {
+        "lb": 5,
+        "title": "Kohlenwasserstoffe – Energieträger und Reaktionspartner",
+        "hours": 29
+      },
+      {
+        "lb": 6,
+        "title": "Reaktionsgeschwindigkeit – Ermittlung und Deutung auf Teilchenebene",
+        "hours": 8
+      },
+      {
+        "lb": 7,
+        "title": "Chemisches Gleichgewicht – Reversible Reaktion und dynamisches Gleichgewicht",
+        "hours": 18
+      },
+      {
+        "lb": 8,
+        "title": "Redoxgleichgewichte – Energetik und technische Anwendung",
+        "hours": 25
+      }
+    ]
+  },
+  "optional_lessons": [],
+  "rows": [
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "beschreiben und begründen Ordnungsprinzipien für Stoffe und wenden diese an, um die Vielfalt der Stoffe und ihrer Eigenschaften zu erklären oder auf der Basis chemischer Strukturen und Gesetzmäßigkeiten vorauszusagen. Dabei unterscheiden sie konsequent zwischen Stoff- und Teilchenebene.",
+      "lessons": [
+        "elektronenkonfiguration-pse",
+        "stoffklassen-wechselwirkungen"
+      ],
+      "status": "implemented",
+      "evidence": "PSE-Blöcke, Stoffklassen und Bindungstypen verknüpfen konsequent Stoff- und Teilchenebene."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "nutzen ausgewählte Reaktionsmechanismen, die Umkehrbarkeit chemischer Reaktionen sowie das Donator-Akzeptor-Prinzip, um verschiedene Reaktionstypen zu bestimmen und zu erklären.",
+      "lessons": [
+        "alkane-alkene-mechanismen",
+        "galvanische-zelle-arbeit"
+      ],
+      "status": "implemented",
+      "evidence": "Radikalische Substitution, elektrophile Addition, Umkehrbarkeit und Donator-Akzeptor-Konzepte durchgängig geübt."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "nutzen verschiedene Typen chemischer Reaktionen und physikalischer Vorgänge, um Stoffkreisläufe in Natur oder Technik zu beschreiben.",
+      "lessons": [
+        "rohstoffe-energietraeger",
+        "haber-bosch-ozeane"
+      ],
+      "status": "implemented",
+      "evidence": "Kohlenstoffkreislauf, Power-to-Gas und Ozean-CO₂-Gleichgewicht verbinden chemische Reaktionen und Stoffkreisläufe."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "nutzen Modelle und Simulationen, um das dynamische Gleichgewicht zu beschreiben. Dabei grenzen sie den statischen Zustand auf Stoffebene vom dynamischen Zustand auf Teilchenebene ab und erklären Einflussfaktoren auf chemische Reaktionen auf Stoff- und Teilchenebene (Reaktionsbedingungen, Einsatz von Katalysatoren).",
+      "lessons": [
+        "dynamisches-gleichgewicht",
+        "prinzip-le-chatelier",
+        "katalyse-abgaskatalysator"
+      ],
+      "status": "implemented",
+      "evidence": "Interaktive Modelle trennen makroskopischen Stillstand von gleicher Hin-/Rückreaktionsrate und zeigen Katalysator- und Bedingungseinfluss."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "interpretieren Phänomene der Stoff- und Energieumwandlungen bei chemischen Reaktionen. Dabei erklären sie unterschiedliche Reaktivitäten und Reaktionsverläufe durch die Veränderung von Teilchen sowie den Umbau chemischer Bindungen und entwickeln die zugehörigen Reaktionsgleichungen.",
+      "lessons": [
+        "systeme-energie-enthalpie",
+        "satz-von-hess",
+        "alkane-alkene-mechanismen"
+      ],
+      "status": "implemented",
+      "evidence": "Bindungsumbau, Reaktionsenthalpien und zugehörige Reaktionsgleichungen werden schrittweise hergeleitet."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "wenden Modelle zur chemischen Bindung und zu intra- und intermolekularen Wechselwirkungen an und nutzen chemische Konzepte und Theorien zur Vernetzung von Sachverhalten innerhalb der Chemie sowie mit anderen Unterrichtsfächern.",
+      "lessons": [
+        "molekuelorbitale-lcao",
+        "hybridisierung-molekuelbau",
+        "stoffklassen-wechselwirkungen"
+      ],
+      "status": "implemented",
+      "evidence": "Orbital-, Hybridisierungs- und Wechselwirkungsmodelle vernetzen Chemie mit Physik (Quantenmechanik, Thermodynamik)."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "nutzen mathematische Verfahren, um erhobene oder recherchierte Daten quantitativ auszuwerten.",
+      "lessons": [
+        "daten-modelle-simulation",
+        "satz-von-hess",
+        "massenwirkungsgesetz-kc"
+      ],
+      "status": "implemented",
+      "evidence": "Zweistufige Rechengeneratoren werten Reaktionsenthalpien, Geschwindigkeiten, Gleichgewichtskonstanten und Zellspannungen aus."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "identifizieren ausgehend von Alltagssituationen mit naturwissenschaftlichen Methoden Fragestellungen, um theoriegeleitet Hypothesen aufzustellen.",
+      "lessons": [
+        "erkenntnisweg-hypothesen",
+        "ionennachweise-salze"
+      ],
+      "status": "implemented",
+      "evidence": "Alltagsfragen (Mineralwasser, Verbrennung, Batterien) führen im Einstieg und Labor zu prüfbaren Hypothesen."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "planen hypothesengeleitete qualitative und quantitative Untersuchungen, führen diese gemäß den Sicherheitsbestimmungen durch und protokollieren diese bzw. gehen modellbasiert vor, um Hypothesen, Aussagen oder Theorien zu prüfen.",
+      "lessons": [
+        "erkenntnisweg-hypothesen",
+        "ionennachweise-salze",
+        "nachweise-funktionelle-gruppen"
+      ],
+      "status": "supported",
+      "evidence": "Hypothesen- und Versuchsplanung werden modellbasiert geübt; reale Laboruntersuchungen und Protokolle finden im Unterricht statt."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "nutzen digitale Werkzeuge und Medien um Messwerte aufzunehmen, darzustellen und auszuwerten sowie Berechnungen, Modellierungen und Simulationen durchzuführen.",
+      "lessons": [
+        "daten-modelle-simulation",
+        "reaktionsgeschwindigkeit-diagramme",
+        "dynamisches-gleichgewicht"
+      ],
+      "status": "supported",
+      "evidence": "Simulationen und Auswertungen erfolgen in den interaktiven Laboren; reale Messwerterfassung am Laborinterface bleibt Unterrichtsarbeit."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "wählen geeignete Real- oder Denkmodelle (z. B. Atommodelle, Periodensystem der Elemente) aus und nutzen sie, um chemische Fragestellungen zu bearbeiten.",
+      "lessons": [
+        "spektren-quantenzahlen",
+        "welle-teilchen-orbitale",
+        "hybridisierung-molekuelbau"
+      ],
+      "status": "implemented",
+      "evidence": "Auswahl zwischen Schalen-, Quantenzahlen-, Orbital-, LCAO- und EPA-Modellen passend zur Fragestellung."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "bereiten erhobene oder recherchierte Daten, finden in diesen Trends, Strukturen sowie Beziehungen und interpretieren diese, um damit Hypothesen zu stützen bzw. zu falsifizieren und stellen dabei auch fachübergreifende Bezüge her.",
+      "lessons": [
+        "daten-modelle-simulation",
+        "validitaet-blindproben"
+      ],
+      "status": "supported",
+      "evidence": "Trend- und Ausreißeranalyse an Messreihen zur Hypothesenprüfung in der App; eigene Datenerhebung erfolgt im Unterricht."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "diskutieren Möglichkeiten und Grenzen von Modellen.",
+      "lessons": [
+        "welle-teilchen-orbitale",
+        "hybridisierung-molekuelbau",
+        "dynamisches-gleichgewicht"
+      ],
+      "status": "supported",
+      "evidence": "Im Paket werden Modellgrenzen (Bohr vs. Orbital, Hybridisierung vs. MO, ideales Gleichgewicht) exemplarisch beleuchtet; weiterführende Modellkritik und Diskurs bleiben Unterrichtsgespräch."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "reflektieren die eigenen Ergebnisse und den eigenen Prozess der Erkenntnisgewinnung.",
+      "lessons": [
+        "erkenntnisweg-hypothesen",
+        "validitaet-blindproben"
+      ],
+      "status": "implemented",
+      "evidence": "Fehleranalyse und Selbstkontrolle mit Blindproben und gezielten Fehlerrückmeldungen in Labor und Aufgaben."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "reflektieren Möglichkeiten und Grenzen des Erkenntnisgewinnungsprozesses sowie die Gültigkeit der gewonnenen Erkenntnisse (Reproduzierbarkeit, Falsifizierbarkeit, Intersubjektivität, logische Konsistenz, Vorläufigkeit).",
+      "lessons": [
+        "erkenntnisweg-hypothesen",
+        "validitaet-blindproben"
+      ],
+      "status": "implemented",
+      "evidence": "Reproduzierbarkeit, Falsifizierbarkeit und Erkenntnisgrenzen durch Blindproben und Kontrollansätze reflektiert."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "recherchieren zu chemischen Sachverhalten in analogen und digitalen Medien und wählen Quellen zielgerichtet aus.",
+      "lessons": [
+        "fachsprache-quellen",
+        "rohstoffe-energietraeger"
+      ],
+      "status": "supported",
+      "evidence": "Kriterien für zielgerichtete Medienauswahl sind Gegenstand der App; eigenständige Recherche findet außerhalb der App statt."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "wählen relevante und aussagekräftige Informationen und Daten zu chemischen Sachverhalten und anwendungsbezogenen Fragestellungen aus und erschließen Informationen aus Quellen mit verschiedenen, auch komplexen Darstellungsformen.",
+      "lessons": [
+        "fachsprache-quellen",
+        "daten-modelle-simulation"
+      ],
+      "status": "implemented",
+      "evidence": "Erschließen von Spektren, Energiediagrammen, Tabellenwerten und Kurvenverläufen in Laboren und Aufgaben."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "vergleichen verschiedene Quellen oder Darstellungsformen im Hinblick auf deren Aussagen sowie ihre Vertrauenswürdigkeit, um deren Validität zu beurteilen.",
+      "lessons": [
+        "fachsprache-quellen",
+        "validitaet-blindproben"
+      ],
+      "status": "implemented",
+      "evidence": "Vergleich von Alltagsbehauptungen und Messdaten anhand von Validitäts- und Vertrauenswürdigkeitskriterien."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "bereiten chemische Sachverhalte und Informationen sach-, adressaten- und situationsgerecht auf, indem sie eine geeignete Auswahl treffen, diese in geeignete Darstellungsformen überführen und die Verwendung der jeweiligen Darstellungsform reflektieren. Dabei unterscheiden sie zwischen Alltags- und Fachsprache und verwenden Fachbegriffe und Fachsprache korrekt.",
+      "lessons": [
+        "fachsprache-quellen",
+        "alkane-alkene-mechanismen"
+      ],
+      "status": "implemented",
+      "evidence": "Abgrenzung von Alltags- und Fachsprache sowie Überführung zwischen Formel-, Kurven- und Teilchenebene."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "strukturieren und interpretieren ausgewählte Informationen und leiten Schlussfolgerungen ab.",
+      "lessons": [
+        "daten-modelle-simulation",
+        "massenwirkungsgesetz-kc"
+      ],
+      "status": "implemented",
+      "evidence": "Daten strukturieren und begründete Schlussfolgerungen zur Gleichgewichtslage und Ausbeute ableiten."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "erklären chemische Sachverhalte und argumentieren fachlich schlüssig.",
+      "lessons": [
+        "fachsprache-quellen",
+        "spannungsreihe-standardpotential"
+      ],
+      "status": "implemented",
+      "evidence": "Fachlich schlüssige Argumentation mit Donator-Akzeptor-, Energie- und Teilchenkonzept in Schnellchecks und Aufgaben."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "nutzen geeignete analoge und digitale Medien, um chemische Sachverhalte sowie Lern- und Arbeitsergebnisse sach-, adressaten- und situationsgerecht zu präsentieren.",
+      "lessons": [
+        "fachsprache-quellen",
+        "bewerten-nachhaltigkeit"
+      ],
+      "status": "supported",
+      "evidence": "Strukturierung von Arbeitsergebnissen wird vorbereitet; das eigene Präsentieren mit digitalen Medien bleibt im Unterricht."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "prüfen die Urheberschaft, belegen verwendete Quellen und kennzeichnen Zitate.",
+      "lessons": [
+        "fachsprache-quellen",
+        "halogenkohlenwasserstoffe"
+      ],
+      "status": "supported",
+      "evidence": "Prüfkriterien für Urheberschaft und Quellenbelege sind eingeübt; eigene Zitation recherchierter Quellen erfolgt im Unterricht."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "tauschen sich mit anderen konstruktiv über chemische Sachverhalte aus, vertreten, reflektieren und korrigieren gegebenenfalls den eigenen Standpunkt.",
+      "lessons": [
+        "bewerten-nachhaltigkeit",
+        "primaerzellen-brennstoffzelle"
+      ],
+      "status": "supported",
+      "evidence": "Argumente für Perspektivwechsel werden bereitgestellt; der konstruktive mündliche Austausch erfolgt im Kursgespräch."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "betrachten Aussagen, Modelle und Verfahren aus unterschiedlichen Perspektiven und beurteilen diese sachgerecht auf der Grundlage chemischer Kenntnisse.",
+      "lessons": [
+        "bewerten-nachhaltigkeit",
+        "katalyse-abgaskatalysator",
+        "primaerzellen-brennstoffzelle"
+      ],
+      "status": "implemented",
+      "evidence": "Multiperspektivische Beurteilung von Katalysatoren, Rohstoffen und Energiewandlern auf chemischer Grundlage."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "analysieren die Inhalte von selbständig beschafften Quellen und Medien hinsichtlich fachlicher Relevanz, Vertrauenswürdigkeit sowie Intention des Autors/der Autorin, um ihre Eignung für den ausgewählten Sachverhalt zu beurteilen.",
+      "lessons": [
+        "fachsprache-quellen",
+        "kopplung-elektrolyse-akkus"
+      ],
+      "status": "supported",
+      "evidence": "Analyse von Autorenintention und Relevanz an Fallbeispielen; selbstständige Quellenbeschaffung findet außerhalb der App statt."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "beurteilen Informationen und Daten hinsichtlich ihrer Angemessenheit, Grenzen und Tragweite.",
+      "lessons": [
+        "validitaet-blindproben",
+        "daten-modelle-simulation"
+      ],
+      "status": "implemented",
+      "evidence": "Grenzen und Tragweite von Nachweisen, Modellen und Messreihen werden kriteriengeleitet beurteilt."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "entwickeln anhand relevanter Bewertungskriterien Handlungsoptionen in gesellschaftlich oder alltagsrelevanten Entscheidungssituationen mit fachlichem Bezug und wägen sie gegeneinander ab.",
+      "lessons": [
+        "bewerten-nachhaltigkeit",
+        "rohstoffe-energietraeger",
+        "kopplung-elektrolyse-akkus"
+      ],
+      "status": "implemented",
+      "evidence": "Abwägen von Handlungsoptionen bei Energieträgern, FCKW-Ersatzstoffen und Antriebskonzepten."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "beurteilen Chancen und Risiken sowie die Bedeutung ausgewählter Technologien, Produkte und Verhaltensweisen, um mit Hilfe fachlicher Kriterien begründete Handlungsoptionen in Alltagssituationen und Berufsfeldern abzuleiten.",
+      "lessons": [
+        "bewerten-nachhaltigkeit",
+        "halogenkohlenwasserstoffe",
+        "primaerzellen-brennstoffzelle"
+      ],
+      "status": "implemented",
+      "evidence": "Chancen-Risiken-Analyse zu Batterien, Brennstoffzellen, Katalysatoren und Halogenkohlenwasserstoffen."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "beurteilen Möglichkeiten und Grenzen chemischer Sichtweisen.",
+      "lessons": [
+        "bewerten-nachhaltigkeit",
+        "haber-bosch-ozeane"
+      ],
+      "status": "implemented",
+      "evidence": "Aufzeigen, wo chemische Optimierung (z. B. Haber-Bosch, Akkus) ökonomische und ethische Entscheidungen nicht ersetzt."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "bewerten die gesellschaftliche Relevanz und ökologische Bedeutung der angewandten Chemie.",
+      "lessons": [
+        "katalyse-abgaskatalysator",
+        "haber-bosch-ozeane",
+        "primaerzellen-brennstoffzelle"
+      ],
+      "status": "implemented",
+      "evidence": "Gesellschaftliche Relevanz und ökologische Folgen technischer Chemie an Abgaskatalyse, Ammoniaksynthese und Energiewandlern."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "beurteilen grundlegende Aspekte zu Gefahren und Sicherheit in Labor und Alltag und leiten daraus begründet Handlungsoptionen ab.",
+      "lessons": [
+        "ionennachweise-salze",
+        "nachweise-funktionelle-gruppen",
+        "halogenkohlenwasserstoffe"
+      ],
+      "status": "implemented",
+      "evidence": "Sicherheitsaspekte zu Gefahrstoffen, Nachweisreagenzien (Bromwasser, Säuren) und FCKW/FKW im Labor und Alltag."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "beurteilen Auswirkungen chemischer Produkte, Methoden, Verfahren und Erkenntnisse in historischen und aktuellen gesellschaftlichen Zusammenhängen, um diese im Sinne einer nachhaltigen Entwicklung aus ökologischer, ökonomischer und sozialer Perspektive zu bewerten. Dabei reflektieren sie auch Auswirkungen des eigenen Handelns.",
+      "lessons": [
+        "bewerten-nachhaltigkeit",
+        "rohstoffe-energietraeger",
+        "kopplung-elektrolyse-akkus"
+      ],
+      "status": "implemented",
+      "evidence": "Nachhaltigkeitsdreieck (ökologisch, ökonomisch, sozial) auf Rohstoffe, Energie und Elektromobilität angewendet."
+    },
+    {
+      "track": "gA",
+      "lb": 1,
+      "competence": "reflektieren Kriterien und Strategien für Entscheidungen aus chemischer Perspektive.",
+      "lessons": [
+        "bewerten-nachhaltigkeit"
+      ],
+      "status": "implemented",
+      "evidence": "Reflexion der eigenen Bewertungsmaßstäbe und Gewichtungen an einer interaktiven Kriterien-Waage."
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "competence": "leiten anhand von ausgewählten experimentellen Ergebnissen (z. B. Emissionsspektren und Flammenfarbe, erste Ionisierungsenergien von Hauptgruppen-Atomen) die Existenz von Unterenergiestufen (Haupt- und Nebenquantenzahl) ab.",
+      "lessons": [
+        "spektren-quantenzahlen"
+      ],
+      "status": "implemented",
+      "evidence": "Balmer-Linienspektrum und Sprünge der ersten Ionisierungsenergie leiten Haupt- und Nebenquantenzahl ab."
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "competence": "leiten aus der Existenz der Natrium-Doppellinie die Notwendigkeit zur Erweiterung der Quantenzahlen ab, um die Anordnung der Atome im vollständigen Periodensystem durch das Aufbauprinzip, das Pauli-Prinzip und die Hundsche Regel zu beschreiben.",
+      "lessons": [
+        "spektren-quantenzahlen",
+        "elektronenkonfiguration-pse"
+      ],
+      "status": "implemented",
+      "evidence": "Natrium-Doppellinie begründet die Spinquantenzahl; Aufbau-, Pauli-Prinzip und Hundsche Regel erklären s-, p-, d-, f-Blöcke."
+    },
+    {
+      "track": "gA",
+      "lb": 2,
+      "competence": "begründen häufig beobachtbare und abweichende Ionenladungszahlen bei den Atom-Ionen der Nebengruppenelemente durch die energetisch begünstigten Elektronenkonfigurationen in halb- oder vollbesetzten d-Orbitalen.",
+      "lessons": [
+        "nebengruppen-ionen"
+      ],
+      "status": "implemented",
+      "evidence": "Interaktives 4s/3d-Kästchenmodell erklärt Cu⁺/Cu²⁺ und Fe²⁺/Fe³⁺ über halb- und vollbesetzte d-Orbitale."
+    },
+    {
+      "track": "gA",
+      "lb": 3,
+      "competence": "weisen Ionen experimentell nach, um die Zusammensetzung von Salzen und Salzgemischen sowie von sauren und basischen Lösungen qualitativ zu ermitteln und Informationen zur Zusammensetzung von Alltagsprodukten zu überprüfen.",
+      "lessons": [
+        "ionennachweise-salze"
+      ],
+      "status": "supported",
+      "evidence": "Virtuelles Nachweislabor prüft Gasentwicklung, Fällungs- und Farbreaktionen; reales Experimentieren findet im Fachraum statt."
+    },
+    {
+      "track": "gA",
+      "lb": 3,
+      "competence": "identifizieren mithilfe geeigneter qualitativer Nachweisreaktionen charakteristische funktionelle Gruppen bzw. Strukturelemente ausgewählter organischer Verbindungklassen (Alkene, Alkohole, Aldehyde, Ketone, Carbonsäuren, Ester).",
+      "lessons": [
+        "nachweise-funktionelle-gruppen"
+      ],
+      "status": "supported",
+      "evidence": "Alle sieben organischen Nachweisreaktionen (Bromwasser, CAN, DNPH, Fehling, Tollens, Schiff, BTB, Rojahn) im Labor und Übungen; reale Durchführung im Unterricht."
+    },
+    {
+      "track": "gA",
+      "lb": 3,
+      "competence": "beurteilen die Validität von naturwissenschaftlichen Untersuchungen unter Einbezug geeigneter Quellen, um Testergebnisse bezüglich ihres Erkenntniswertes einzuordnen.",
+      "lessons": [
+        "validitaet-blindproben"
+      ],
+      "status": "implemented",
+      "evidence": "Positive und negative Blindproben sowie Abgrenzung von Hinweis und Nachweis prüfen die Validität von Testergebnissen."
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "competence": "begründen die Antreffwahrscheinlichkeit für Elektronen mit der Heisenbergschen Unbestimmtheitsrelation und erläutern das Ergebnis des Doppelspaltexperimentes mit Hilfe des Welle-Teilchen-Dualismus der Elektronen vor dem Hintergrund des historischen Erkenntniswegs.",
+      "lessons": [
+        "welle-teilchen-orbitale"
+      ],
+      "status": "implemented",
+      "evidence": "Doppelspaltexperiment mit Elektronen, Welle-Teilchen-Dualismus und Heisenbergsche Unbestimmtheitsrelation im interaktiven Interferenzmodell."
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "competence": "beschreiben Orbitale als mögliche Lösungen der Wellenfunktion von Elektronen und als Betragsquadrate der Wellenfunktion und somit als Bereiche, in denen sich Elektronen mit einer gewissen Wahrscheinlichkeit aufhalten.",
+      "lessons": [
+        "welle-teilchen-orbitale"
+      ],
+      "status": "implemented",
+      "evidence": "Wellenfunktion ψ, Betragsquadrat |ψ|² und Knotenflächen werden grafisch und rechnerisch als Aufenthaltswahrscheinlichkeit gedeutet."
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "competence": "beschreiben den Zusammenhang zwischen den zweidimensionalen Darstellungen der Wellenfunktionen ψ bei Wasserstoff-Atomen und beim Wasserstoff-Molekül sowie den Darstellungen der Wahrscheinlichkeitsdichte |ψ|² in räumlichen Orbitaldarstellungen, um aus den zugehörigen Energieniveauschemata die Existenz von zweiatomigen Molekülen oder Molekül-Ionen aus Atomen der zweiten Periode abzuleiten.",
+      "lessons": [
+        "molekuelorbitale-lcao",
+        "mo-schemata-zweite-periode"
+      ],
+      "status": "implemented",
+      "evidence": "Verbindung von 2D-Wellenfunktionen ψ(x), räumlichen |ψ|²-Darstellungen und MO-Energieschemata für Moleküle der 2. Periode."
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "competence": "erläutern das Zustandekommen der Energieniveauschemata für einfache zweiatomige Element-Moleküle durch Linearkombination von Atomorbitalen vergleichbarer Energie und Symmetrie.",
+      "lessons": [
+        "molekuelorbitale-lcao",
+        "mo-schemata-zweite-periode"
+      ],
+      "status": "implemented",
+      "evidence": "LCAO-Prinzip, Orbitalerhalt, σ-/π-Symmetrie, HOMO/LUMO und Bindungsordnung für H₂ bis Ne₂."
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "competence": "beschreiben die Hybridisierung als Näherungsverfahren zur Linearkombination von Atomorbitalen am selben Atom und nutzen Hybridorbitale zur modellhaften Vorhersage der Bindungsverhältnisse in einfachen organischen Molekülen.",
+      "lessons": [
+        "hybridisierung-molekuelbau"
+      ],
+      "status": "implemented",
+      "evidence": "sp³-, sp²- und sp-Hybridisierung als Linearkombination am selben Atom sowie isolierte, kumulierte und konjugierte π-Bindungen."
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "competence": "stellen einfache organische Moleküle mit dem Hybridisierungsmodell sowie durch Molecular Modelling am Computer dar und vergleichen die Ergebnisse, um die Vor- und Nachteile der verschiedenen Modelle herauszuarbeiten.",
+      "lessons": [
+        "hybridisierung-molekuelbau"
+      ],
+      "status": "supported",
+      "evidence": "Gegenüberstellung von Hybridisierungsmodell und computergestützten Orbitalbildern in der App; eigene Arbeit an externer Modelling-Software bleibt im Unterricht."
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "competence": "begründen abweichende Bindungslängen und Molekülgeometrien in einfachen organischen Molekülen auf Basis des EPA-Modells und des Hybridisierungsmodells.",
+      "lessons": [
+        "hybridisierung-molekuelbau"
+      ],
+      "status": "implemented",
+      "evidence": "Abweichende C–C-Bindungslängen (154/134/120/139 pm) und Bindungswinkel mit EPA- und Hybridisierungsmodell begründet."
+    },
+    {
+      "track": "gA",
+      "lb": 4,
+      "competence": "vergleichen die Eigenschaften von Stoffen aus den Stoffklassen Metalle, Nichtmetalle, molekulare Verbindungen und Salze und begründen die unterschiedlichen Eigenschaften über die Art und Anordnung der Teilchen, indem sie die Bindungs- und Wechselwirkungstypen näher betrachten.",
+      "lessons": [
+        "stoffklassen-wechselwirkungen"
+      ],
+      "status": "implemented",
+      "evidence": "Metall-, Ionen- und Atombindung sowie London-, Dipol-Dipol-, Wasserstoffbrücken- und Ion-Dipol-Wechselwirkungen erklären Leitfähigkeit und Siede-/Schmelztemperaturen."
+    },
+    {
+      "track": "gA",
+      "lb": 5,
+      "competence": "recherchieren und bewerten die Bedeutung fossiler und nachwachsender Rohstoffe als Energieträger und Grundstoffe im Sinn einer nachhaltigen Entwicklung.",
+      "lessons": [
+        "rohstoffe-energietraeger"
+      ],
+      "status": "supported",
+      "evidence": "Fossile Energieträger, nachwachsende Rohstoffe und Power-to-Gas im Energie-/CO₂-Vergleich; eigenständige Recherche findet im Unterricht statt."
+    },
+    {
+      "track": "gA",
+      "lb": 5,
+      "competence": "leiten angesichts der Abhängigkeit unserer Zivilisation von einigen wenigen, nur begrenzt zur Verfügung stehenden organischen Rohstoffen Maßnahmen zur Einsparung sowie zur Erschließung alternativer Rohstoff- und Energiequellen ab. Dabei überprüfen sie die Vertrauenswürdigkeit der verwendeten Quellen, indem sie die Urheberschaft prüfen und kennzeichnen.",
+      "lessons": [
+        "rohstoffe-energietraeger",
+        "fachsprache-quellen"
+      ],
+      "status": "supported",
+      "evidence": "Einspar- und Substitutionsstrategien sowie Quellenkriterien in der App; eigene Urheberschaftsprüfung externer Quellen bleibt Unterrichtsaufgabe."
+    },
+    {
+      "track": "gA",
+      "lb": 5,
+      "competence": "unterscheiden verschiedene Systeme, in denen chemische Reaktionen ablaufen, und beschreiben, dass die bei einer chemischen Reaktion im geschlossenen System (bei variablem Volumen) auftretende Energieänderung in Form von Wärme und Arbeit auftreten kann, um die Änderung der inneren Energie (Reaktionsenergie) von der Änderung der Enthalpie (Reaktionsenthalpie) abzugrenzen.",
+      "lessons": [
+        "systeme-energie-enthalpie"
+      ],
+      "status": "implemented",
+      "evidence": "Offene, geschlossene und isolierte Systeme sowie Abgrenzung von ΔrU (konstantes V) und ΔrH (konstantes p, Volumenarbeit)."
+    },
+    {
+      "track": "gA",
+      "lb": 5,
+      "competence": "begründen die Unterschiede von experimentell bestimmten oder vorgegebenen Reaktionsenthalpien auf der Grundlage der Bindungsverhältnisse und stufen Systeme als energiereich oder energiearm ein.",
+      "lessons": [
+        "systeme-energie-enthalpie"
+      ],
+      "status": "implemented",
+      "evidence": "Bindungsstärken, Polarität und Je-desto-Vergleich von Verbrennungsenthalpien ohne Berechnung von Bindungsenergiebilanzen."
+    },
+    {
+      "track": "gA",
+      "lb": 5,
+      "competence": "charakterisieren Reaktionen als exo- oder endotherm, indem sie die Formel zur Berechnung von Standard-Reaktionsenthalpien aus tabellierten molaren Standard-Bildungsenthalpien anwenden.",
+      "lessons": [
+        "satz-von-hess"
+      ],
+      "status": "implemented",
+      "evidence": "Satz von Hess und Berechnung von ΔrH° aus tabellierten molaren Standard-Bildungsenthalpien auf zwei Niveaustufen."
+    },
+    {
+      "track": "gA",
+      "lb": 5,
+      "competence": "vergleichen typische Reaktionen von gesättigten und ungesättigten Kohlenwasserstoff-Molekülen mit Halogen-Molekülen, indem sie die Änderung der Bindungsverhältnisse während des Reaktionsverlaufs als Reaktionsmechanismus darstellen.",
+      "lessons": [
+        "alkane-alkene-mechanismen"
+      ],
+      "status": "implemented",
+      "evidence": "Vergleich von radikalischer Substitution (Homolyse) und elektrophiler Addition (Heterolyse, Bromwasser-Probe) als Schritt-für-Schritt-Mechanismus."
+    },
+    {
+      "track": "gA",
+      "lb": 5,
+      "competence": "recherchieren und bewerten den Einsatz von Halogenkohlenwasserstoffen in Alltag und Technik, indem sie Auswirkungen auf Mensch und Umwelt bei deren Freisetzung abwägen. Dabei prüfen sie die Vertrauenswürdigkeit der verwendeten Informationen, belegen diese durch Quellen und kennzeichnen Zitate.",
+      "lessons": [
+        "halogenkohlenwasserstoffe"
+      ],
+      "status": "supported",
+      "evidence": "Persistenz, Ozonabbau durch Cl-Radikale und Abwägung früher/heute im Modell; eigenständige Quellenrecherche und Zitation im Unterricht."
+    },
+    {
+      "track": "gA",
+      "lb": 6,
+      "competence": "beschreiben die Reaktionsgeschwindigkeit als Änderung der Stoffmenge pro Zeiteinheit und bestimmen mittlere und momentane Reaktionsgeschwindigkeiten aus Diagrammen (z. B. Zeit-Volumen-Diagramm).",
+      "lessons": [
+        "reaktionsgeschwindigkeit-diagramme"
+      ],
+      "status": "implemented",
+      "evidence": "Mittlere und momentane Reaktionsgeschwindigkeit aus c(t)- und V(t)-Diagrammen mit beweglicher Sekante und Tangente."
+    },
+    {
+      "track": "gA",
+      "lb": 6,
+      "competence": "beeinflussen die Geschwindigkeit chemischer Reaktionen durch Wahl der Reaktionsbedingungen und planen hierzu hypothesengeleitet Experimente.",
+      "lessons": [
+        "stosstheorie-reaktionsbedingungen"
+      ],
+      "status": "supported",
+      "evidence": "Auswirkungen von c, p, T, Zerteilungsgrad und Katalysator im Modell; hypothesengeleitete Experimentplanung/-durchführung im Unterricht."
+    },
+    {
+      "track": "gA",
+      "lb": 6,
+      "competence": "begründen auf Teilchenebene mithilfe der Stoßtheorie die Abhängigkeit der Reaktionsgeschwindigkeit von den Reaktionsbedingungen.",
+      "lessons": [
+        "stosstheorie-reaktionsbedingungen"
+      ],
+      "status": "implemented",
+      "evidence": "Stoßtheorie (Stoßzahl, Orientierung, Maxwell-Boltzmann-Verteilung, Aktivierungsenergie, RGT-Regel) auf Teilchenebene."
+    },
+    {
+      "track": "gA",
+      "lb": 6,
+      "competence": "erläutern den Einfluss eines Katalysators auf eine chemische Reaktion auf Stoff- und Teilchenebene, um den Katalysatoreinsatz in technischen Prozessen aus ökologischer Sicht zu bewerten.",
+      "lessons": [
+        "katalyse-abgaskatalysator"
+      ],
+      "status": "implemented",
+      "evidence": "Senkung der Aktivierungsenergie bei homo-/heterogener Katalyse und ökologische Bewertung des Dreiwege-Abgaskatalysators."
+    },
+    {
+      "track": "gA",
+      "lb": 7,
+      "competence": "charakterisieren auch mithilfe von Modellen chemische Gleichgewichte auf Stoff- und Teilchenebene, um den statischen Zustand auf Stoffebene vom dynamischen Zustand auf Teilchenebene abzugrenzen.",
+      "lessons": [
+        "dynamisches-gleichgewicht"
+      ],
+      "status": "implemented",
+      "evidence": "Gegenüberstellung von makroskopischem Gleichgewicht und mikroskopisch gleicher Hin-/Rückreaktionsrate im geschlossenen System."
+    },
+    {
+      "track": "gA",
+      "lb": 7,
+      "competence": "leiten Möglichkeiten zur Erhöhung bzw. Erniedrigung der Produktkonzentrationen durch Außenfaktoren ab, indem sie das Prinzip von Le Chatelier auf ausgewählte technische Prozesse und chemische Gleichgewichte im Alltag anwenden.",
+      "lessons": [
+        "prinzip-le-chatelier",
+        "haber-bosch-ozeane"
+      ],
+      "status": "implemented",
+      "evidence": "Prinzip von Le Chatelier für Temperatur-, Druck-, Konzentrationsänderungen und Katalysatoren an Alltags- und Technikbeispielen."
+    },
+    {
+      "track": "gA",
+      "lb": 7,
+      "competence": "wenden das Massenwirkungsgesetz auf homogene Gleichgewichte an und nutzen die Gleichgewichtskonstante, um Aussagen bezüglich der Lage des Gleichgewichtes zu treffen.",
+      "lessons": [
+        "massenwirkungsgesetz-kc"
+      ],
+      "status": "implemented",
+      "evidence": "Massenwirkungsgesetz, Massenwirkungsquotient Q und Gleichgewichtskonstante Kc für homogene Gleichgewichte."
+    },
+    {
+      "track": "gA",
+      "lb": 7,
+      "competence": "begründen durch einfache mathematische Berechnungen die Lage eines Gleichgewichts und den Einfluss von Außenfaktoren auf die Lage eines Gleichgewichts, um Optimierungsmöglichkeiten für technische Prozesse abzuleiten.",
+      "lessons": [
+        "massenwirkungsgesetz-kc"
+      ],
+      "status": "implemented",
+      "evidence": "Einfache Berechnungen zu Kc und Q sowie Ableitung von Optimierungsmaßnahmen für technische Prozesse."
+    },
+    {
+      "track": "gA",
+      "lb": 7,
+      "competence": "erläutern die technische, ökonomische und ökologische Bedeutung chemischer Gleichgewichte an gesellschaftlich relevanten Beispielen. Dazu wählen sie Informationen aus analogen und digitalen Quellen gezielt aus, prüfen deren Vertrauenswürdigkeit unter Berücksichtigung der Urheberschaft und bezüglich der fachlichen Richtigkeit.",
+      "lessons": [
+        "haber-bosch-ozeane"
+      ],
+      "status": "supported",
+      "evidence": "Haber-Bosch-Verfahren und CO₂-Aufnahme der Ozeane ökonomisch und ökologisch analysiert; eigenständige Quellenauswahl und -prüfung im Unterricht."
+    },
+    {
+      "track": "gA",
+      "lb": 8,
+      "competence": "wenden das Energiekonzept auf Donator-Akzeptor-Reaktionen an und führen dazu thermometrische Messungen durch.",
+      "lessons": [
+        "galvanische-zelle-arbeit"
+      ],
+      "status": "supported",
+      "evidence": "Energetik bei Metall/Salzlösung-Reaktionen und Elektronenübergang im Modell; reale thermometrische Messungen erfolgen im Labor."
+    },
+    {
+      "track": "gA",
+      "lb": 8,
+      "competence": "erklären die räumliche Trennung von Oxidation und Reduktion in galvanischen Zellen als Voraussetzung für die Nutzung der Reaktionsenthalpie als elektrische Energie und ermitteln die von galvanischen Zellen leistbare elektrische Arbeit anhand von Spannungs- und Stromstärkemessungen.",
+      "lessons": [
+        "galvanische-zelle-arbeit"
+      ],
+      "status": "supported",
+      "evidence": "Räumliche Trennung von Oxidation/Reduktion in der Daniell-Zelle und Berechnung von Wel = U·I·t; reale Messungen im Unterricht."
+    },
+    {
+      "track": "gA",
+      "lb": 8,
+      "competence": "treffen Vorhersagen über den Verlauf von Redoxreaktionen und ermitteln die Leerlaufspannung bzw. Zellspannung galvanischer Zellen mithilfe der elektrochemischen Spannungsreihe.",
+      "lessons": [
+        "spannungsreihe-standardpotential"
+      ],
+      "status": "implemented",
+      "evidence": "Vorhersage spontaner Redoxreaktionen und Berechnung von U° mit der elektrochemischen Spannungsreihe."
+    },
+    {
+      "track": "gA",
+      "lb": 8,
+      "competence": "übertragen das Bau- und Funktionsprinzip galvanischer Zellen auf im Alltag und in der Technik verwendete Primärzellen und beurteilen Vor- und Nachteile unterschiedlicher Batterietypen aus fachlicher und gesellschaftlicher Sicht.",
+      "lessons": [
+        "primaerzellen-brennstoffzelle"
+      ],
+      "status": "implemented",
+      "evidence": "Bau und Bewertung von Zink-Luft-, Zink-Braunstein- und Lithium-Primärzellen nach Fach- und Umweltkriterien."
+    },
+    {
+      "track": "gA",
+      "lb": 8,
+      "competence": "beschreiben die Unmöglichkeit, Wärme vollständig in Arbeit umzuwandeln, um Alltagsbegriffe wie “Energieverbrauch” und “Energieverlust” zu erklären.",
+      "lessons": [
+        "primaerzellen-brennstoffzelle",
+        "entropie-gibbs-qualitativ"
+      ],
+      "status": "implemented",
+      "evidence": "Erster und zweiter Hauptsatz der Thermodynamik erklären gebundene Energie T·ΔS und Alltagsbegriffe wie „Energieverlust“."
+    },
+    {
+      "track": "gA",
+      "lb": 8,
+      "competence": "vergleichen und bewerten die Energieumwandlung in Brennstoffzellen und Verbrennungskraftwerken unter Einbezug ökologischer, ökonomischer und sozialer Perspektiven.",
+      "lessons": [
+        "primaerzellen-brennstoffzelle"
+      ],
+      "status": "implemented",
+      "evidence": "Vergleich von Brennstoffzelle und Verbrennungskraftwerk anhand maßstäblicher Wirkungsgradbalken unter BNE-Perspektiven."
+    },
+    {
+      "track": "gA",
+      "lb": 8,
+      "competence": "schätzen die Entropieänderung bei ausgewählten chemischen Reaktionen ab, indem sie die Verteilung von Energie und Teilchen als Maß für die Entropie verwenden.",
+      "lessons": [
+        "entropie-gibbs-qualitativ"
+      ],
+      "status": "implemented",
+      "evidence": "Qualitatives Abschätzen von ΔS über Teilchenzahl-, Aggregatzustands- und Energieverteilung."
+    },
+    {
+      "track": "gA",
+      "lb": 8,
+      "competence": "schätzen mit Hilfe der Gibbs-Helmholtz-Gleichung qualitativ den Einfluss von Enthalpie- und Entropie-Änderungen auf den freiwilligen Ablauf chemischer Reaktionen ab.",
+      "lessons": [
+        "entropie-gibbs-qualitativ"
+      ],
+      "status": "implemented",
+      "evidence": "Qualitative Analyse der vier Vorzeichenfälle der Gibbs-Helmholtz-Gleichung im gA ohne Rechenaufgaben."
+    },
+    {
+      "track": "gA",
+      "lb": 8,
+      "competence": "erklären die Bedeutung der energetischen Kopplung einer endergonen mit einer exergonen Reaktion und interpretieren die dabei auftretenden Energieunterschiede als Entropieerzeugung.",
+      "lessons": [
+        "kopplung-elektrolyse-akkus"
+      ],
+      "status": "implemented",
+      "evidence": "Energetische Kopplung von endergoner Elektrolyse und exergonem Stromerzeuger sowie Entropieerzeugung als Energieentwertung."
+    },
+    {
+      "track": "gA",
+      "lb": 8,
+      "competence": "recherchieren und beschreiben das Bauprinzip und erläutern die Funktionsweise sowie die Energetik von im Alltag verwendeten Sekundärzellen und bewerten deren Einsatzmöglichkeiten. Dabei prüfen sie die Vertrauenswürdigkeit und Urheberschaft der verwendeten Quellen und kennzeichnen Zitate.",
+      "lessons": [
+        "kopplung-elektrolyse-akkus"
+      ],
+      "status": "supported",
+      "evidence": "Laden/Entladen bei Lithium-Ionen- und Blei-Akkumulatoren in der App; eigene Recherche mit Quellenbelegen bleibt im Unterricht."
+    },
+    {
+      "track": "gA",
+      "lb": 8,
+      "competence": "bewerten Elektromobilität hinsichtlich ihrer Effizienz aus energetischer, ökonomischer und ökologischer Sicht. Dabei berücksichtigen sie die Herkunft und Validität von Informationen.",
+      "lessons": [
+        "kopplung-elektrolyse-akkus"
+      ],
+      "status": "supported",
+      "evidence": "Energetische, ökonomische und ökologische Bewertung von Elektromobilität und Rohstoffketten; eigene Quellenprüfung im Unterricht."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "beschreiben und begründen Ordnungsprinzipien für Stoffe und wenden diese an, um die Vielfalt der Stoffe und ihrer Eigenschaften zu erklären oder auf der Basis chemischer Strukturen und Gesetzmäßigkeiten vorauszusagen. Dabei unterscheiden sie konsequent zwischen Stoff- und Teilchenebene.",
+      "lessons": [
+        "elektronenkonfiguration-pse",
+        "stoffklassen-wechselwirkungen"
+      ],
+      "status": "implemented",
+      "evidence": "PSE-Blöcke, Stoffklassen und Bindungstypen verknüpfen konsequent Stoff- und Teilchenebene."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "nutzen ausgewählte Reaktionsmechanismen, die Umkehrbarkeit chemischer Reaktionen sowie das Donator-Akzeptor-Prinzip, um verschiedene Reaktionstypen zu bestimmen und zu erklären.",
+      "lessons": [
+        "alkane-alkene-mechanismen",
+        "galvanische-zelle-arbeit"
+      ],
+      "status": "implemented",
+      "evidence": "Radikalische Substitution, elektrophile Addition, Umkehrbarkeit und Donator-Akzeptor-Konzepte durchgängig geübt."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "nutzen verschiedene Typen chemischer Reaktionen und physikalischer Vorgänge, um Stoffkreisläufe in Natur oder Technik zu beschreiben.",
+      "lessons": [
+        "rohstoffe-energietraeger",
+        "haber-bosch-ozeane"
+      ],
+      "status": "implemented",
+      "evidence": "Kohlenstoffkreislauf, Power-to-Gas und Ozean-CO₂-Gleichgewicht verbinden chemische Reaktionen und Stoffkreisläufe."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "nutzen Modelle und Simulationen, um das dynamische Gleichgewicht zu beschreiben. Dabei grenzen sie den statischen Zustand auf Stoffebene vom dynamischen Zustand auf Teilchenebene ab und erklären Einflussfaktoren auf chemische Reaktionen auf Stoff- und Teilchenebene (Reaktionsbedingungen, Einsatz von Katalysatoren).",
+      "lessons": [
+        "dynamisches-gleichgewicht",
+        "prinzip-le-chatelier",
+        "katalyse-abgaskatalysator"
+      ],
+      "status": "implemented",
+      "evidence": "Interaktive Modelle trennen makroskopischen Stillstand von gleicher Hin-/Rückreaktionsrate und zeigen Katalysator- und Bedingungseinfluss."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "interpretieren Phänomene der Stoff- und Energieumwandlungen bei chemischen Reaktionen. Dabei erklären sie unterschiedliche Reaktivitäten und Reaktionsverläufe durch die Veränderung von Teilchen sowie den Umbau chemischer Bindungen und entwickeln die zugehörigen Reaktionsgleichungen.",
+      "lessons": [
+        "systeme-energie-enthalpie",
+        "satz-von-hess",
+        "alkane-alkene-mechanismen"
+      ],
+      "status": "implemented",
+      "evidence": "Bindungsumbau, Reaktionsenthalpien und zugehörige Reaktionsgleichungen werden schrittweise hergeleitet."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "wenden Modelle zur chemischen Bindung und zu intra- und intermolekularen Wechselwirkungen an und nutzen chemische Konzepte und Theorien zur Vernetzung von Sachverhalten innerhalb der Chemie sowie mit anderen Unterrichtsfächern.",
+      "lessons": [
+        "molekuelorbitale-lcao",
+        "hybridisierung-molekuelbau",
+        "stoffklassen-wechselwirkungen"
+      ],
+      "status": "implemented",
+      "evidence": "Orbital-, Hybridisierungs- und Wechselwirkungsmodelle vernetzen Chemie mit Physik (Quantenmechanik, Thermodynamik)."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "nutzen mathematische Verfahren, um erhobene oder recherchierte Daten quantitativ auszuwerten.",
+      "lessons": [
+        "daten-modelle-simulation",
+        "satz-von-hess",
+        "massenwirkungsgesetz-kc"
+      ],
+      "status": "implemented",
+      "evidence": "Zweistufige Rechengeneratoren werten Reaktionsenthalpien, Geschwindigkeiten, Gleichgewichtskonstanten und Zellspannungen aus."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "identifizieren ausgehend von Alltagssituationen mit naturwissenschaftlichen Methoden Fragestellungen, um theoriegeleitet Hypothesen aufzustellen.",
+      "lessons": [
+        "erkenntnisweg-hypothesen",
+        "ionennachweise-salze"
+      ],
+      "status": "implemented",
+      "evidence": "Alltagsfragen (Mineralwasser, Verbrennung, Batterien) führen im Einstieg und Labor zu prüfbaren Hypothesen."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "planen hypothesengeleitete qualitative und quantitative Untersuchungen, führen diese gemäß den Sicherheitsbestimmungen durch und protokollieren diese bzw. gehen modellbasiert vor, um Hypothesen, Aussagen oder Theorien zu prüfen.",
+      "lessons": [
+        "erkenntnisweg-hypothesen",
+        "ionennachweise-salze",
+        "nachweise-funktionelle-gruppen"
+      ],
+      "status": "supported",
+      "evidence": "Hypothesen- und Versuchsplanung werden modellbasiert geübt; reale Laboruntersuchungen und Protokolle finden im Unterricht statt."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "nutzen digitale Werkzeuge und Medien, um Messwerte aufzunehmen, darzustellen und auszuwerten sowie Berechnungen, Modellierungen und Simulationen durchzuführen.",
+      "lessons": [
+        "daten-modelle-simulation",
+        "reaktionsgeschwindigkeit-diagramme",
+        "dynamisches-gleichgewicht"
+      ],
+      "status": "supported",
+      "evidence": "Simulationen und Auswertungen erfolgen in den interaktiven Laboren; reale Messwerterfassung am Laborinterface bleibt Unterrichtsarbeit."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "wählen geeignete Real- oder Denkmodelle (z. B. Atommodelle, Periodensystem der Elemente) aus und nutzen sie, um chemische Fragestellungen zu bearbeiten.",
+      "lessons": [
+        "spektren-quantenzahlen",
+        "welle-teilchen-orbitale",
+        "hybridisierung-molekuelbau"
+      ],
+      "status": "implemented",
+      "evidence": "Auswahl zwischen Schalen-, Quantenzahlen-, Orbital-, LCAO- und EPA-Modellen passend zur Fragestellung."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "bereiten erhobene oder recherchierte Daten auf, finden in diesen Trends, Strukturen sowie Beziehungen und interpretieren diese, um damit Hypothesen zu stützen bzw. zu falsifizieren und stellen dabei auch fachübergreifende Bezüge her.",
+      "lessons": [
+        "daten-modelle-simulation",
+        "validitaet-blindproben"
+      ],
+      "status": "supported",
+      "evidence": "Trend- und Ausreißeranalyse an Messreihen zur Hypothesenprüfung in der App; eigene Datenerhebung erfolgt im Unterricht."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "diskutieren Möglichkeiten und Grenzen von Modellen.",
+      "lessons": [
+        "welle-teilchen-orbitale",
+        "hybridisierung-molekuelbau",
+        "dynamisches-gleichgewicht"
+      ],
+      "status": "supported",
+      "evidence": "Im Paket werden Modellgrenzen (Bohr vs. Orbital, Hybridisierung vs. MO, ideales Gleichgewicht) exemplarisch beleuchtet; weiterführende Modellkritik und Diskurs bleiben Unterrichtsgespräch."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "reflektieren die eigenen Ergebnisse und den eigenen Prozess der Erkenntnisgewinnung.",
+      "lessons": [
+        "erkenntnisweg-hypothesen",
+        "validitaet-blindproben"
+      ],
+      "status": "implemented",
+      "evidence": "Fehleranalyse und Selbstkontrolle mit Blindproben und gezielten Fehlerrückmeldungen in Labor und Aufgaben."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "reflektieren Möglichkeiten und Grenzen des Erkenntnisgewinnungsprozesses sowie die Gültigkeit der gewonnenen Erkenntnisse (Reproduzierbarkeit, Falsifizierbarkeit, Intersubjektivität, logische Konsistenz, Vorläufigkeit).",
+      "lessons": [
+        "erkenntnisweg-hypothesen",
+        "validitaet-blindproben"
+      ],
+      "status": "implemented",
+      "evidence": "Reproduzierbarkeit, Falsifizierbarkeit und Erkenntnisgrenzen durch Blindproben und Kontrollansätze reflektiert."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "recherchieren zu chemischen Sachverhalten in analogen und digitalen Medien und wählen Quellen zielgerichtet aus.",
+      "lessons": [
+        "fachsprache-quellen",
+        "rohstoffe-energietraeger"
+      ],
+      "status": "supported",
+      "evidence": "Kriterien für zielgerichtete Medienauswahl sind Gegenstand der App; eigenständige Recherche findet außerhalb der App statt."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "wählen relevante und aussagekräftige Informationen und Daten zu chemischen Sachverhalten und anwendungsbezogenen Fragestellungen aus und erschließen Informationen aus Quellen mit verschiedenen, auch komplexen Darstellungsformen.",
+      "lessons": [
+        "fachsprache-quellen",
+        "daten-modelle-simulation"
+      ],
+      "status": "implemented",
+      "evidence": "Erschließen von Spektren, Energiediagrammen, Tabellenwerten und Kurvenverläufen in Laboren und Aufgaben."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "vergleichen verschiedene Quellen oder Darstellungsformen im Hinblick auf deren Aussagen sowie ihre Vertrauenswürdigkeit, um deren Validität zu beurteilen.",
+      "lessons": [
+        "fachsprache-quellen",
+        "validitaet-blindproben"
+      ],
+      "status": "implemented",
+      "evidence": "Vergleich von Alltagsbehauptungen und Messdaten anhand von Validitäts- und Vertrauenswürdigkeitskriterien."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "bereiten chemische Sachverhalte und Informationen sach-, adressaten- und situationsgerecht auf, indem sie eine geeignete Auswahl treffen, diese in geeignete Darstellungsformen überführen und die Verwendung der jeweiligen Darstellungsform reflektieren. Dabei unterscheiden sie zwischen Alltags- und Fachsprache und verwenden Fachbegriffe und Fachsprache korrekt.",
+      "lessons": [
+        "fachsprache-quellen",
+        "alkane-alkene-mechanismen"
+      ],
+      "status": "implemented",
+      "evidence": "Abgrenzung von Alltags- und Fachsprache sowie Überführung zwischen Formel-, Kurven- und Teilchenebene."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "strukturieren und interpretieren ausgewählte Informationen und leiten Schlussfolgerungen ab.",
+      "lessons": [
+        "daten-modelle-simulation",
+        "massenwirkungsgesetz-kc"
+      ],
+      "status": "implemented",
+      "evidence": "Daten strukturieren und begründete Schlussfolgerungen zur Gleichgewichtslage und Ausbeute ableiten."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "erklären chemische Sachverhalte und argumentieren fachlich schlüssig.",
+      "lessons": [
+        "fachsprache-quellen",
+        "spannungsreihe-standardpotential"
+      ],
+      "status": "implemented",
+      "evidence": "Fachlich schlüssige Argumentation mit Donator-Akzeptor-, Energie- und Teilchenkonzept in Schnellchecks und Aufgaben."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "nutzen geeignete analoge und digitale Medien, um chemische Sachverhalte sowie Lern- und Arbeitsergebnisse sach-, adressaten- und situationsgerecht zu präsentieren.",
+      "lessons": [
+        "fachsprache-quellen",
+        "bewerten-nachhaltigkeit"
+      ],
+      "status": "supported",
+      "evidence": "Strukturierung von Arbeitsergebnissen wird vorbereitet; das eigene Präsentieren mit digitalen Medien bleibt im Unterricht."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "prüfen die Urheberschaft, belegen verwendete Quellen und kennzeichnen Zitate.",
+      "lessons": [
+        "fachsprache-quellen",
+        "halogenkohlenwasserstoffe"
+      ],
+      "status": "supported",
+      "evidence": "Prüfkriterien für Urheberschaft und Quellenbelege sind eingeübt; eigene Zitation recherchierter Quellen erfolgt im Unterricht."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "tauschen sich mit anderen konstruktiv über chemische Sachverhalte aus, vertreten, reflektieren und korrigieren gegebenenfalls den eigenen Standpunkt.",
+      "lessons": [
+        "bewerten-nachhaltigkeit",
+        "primaerzellen-brennstoffzelle"
+      ],
+      "status": "supported",
+      "evidence": "Argumente für Perspektivwechsel werden bereitgestellt; der konstruktive mündliche Austausch erfolgt im Kursgespräch."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "betrachten Aussagen, Modelle und Verfahren aus unterschiedlichen Perspektiven und beurteilen diese sachgerecht auf der Grundlage chemischer Kenntnisse.",
+      "lessons": [
+        "bewerten-nachhaltigkeit",
+        "katalyse-abgaskatalysator",
+        "primaerzellen-brennstoffzelle"
+      ],
+      "status": "implemented",
+      "evidence": "Multiperspektivische Beurteilung von Katalysatoren, Rohstoffen und Energiewandlern auf chemischer Grundlage."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "analysieren die Inhalte von selbständig beschafften Quellen und Medien hinsichtlich fachlicher Relevanz, Vertrauenswürdigkeit sowie Intention des Autors/der Autorin, um ihre Eignung für den ausgewählten Sachverhalt zu beurteilen.",
+      "lessons": [
+        "fachsprache-quellen",
+        "kopplung-elektrolyse-akkus"
+      ],
+      "status": "supported",
+      "evidence": "Analyse von Autorenintention und Relevanz an Fallbeispielen; selbstständige Quellenbeschaffung findet außerhalb der App statt."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "beurteilen Informationen und Daten hinsichtlich ihrer Angemessenheit, Grenzen und Tragweite.",
+      "lessons": [
+        "validitaet-blindproben",
+        "daten-modelle-simulation"
+      ],
+      "status": "implemented",
+      "evidence": "Grenzen und Tragweite von Nachweisen, Modellen und Messreihen werden kriteriengeleitet beurteilt."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "entwickeln anhand relevanter Bewertungskriterien Handlungsoptionen in gesellschaftlich oder alltagsrelevanten Entscheidungssituationen mit fachlichem Bezug und wägen sie gegeneinander ab.",
+      "lessons": [
+        "bewerten-nachhaltigkeit",
+        "rohstoffe-energietraeger",
+        "kopplung-elektrolyse-akkus"
+      ],
+      "status": "implemented",
+      "evidence": "Abwägen von Handlungsoptionen bei Energieträgern, FCKW-Ersatzstoffen und Antriebskonzepten."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "beurteilen Chancen und Risiken sowie die Bedeutung ausgewählter Technologien, Produkte und Verhaltensweisen, um mit Hilfe fachlicher Kriterien begründete Handlungsoptionen in Alltagssituationen und Berufsfeldern abzuleiten.",
+      "lessons": [
+        "bewerten-nachhaltigkeit",
+        "halogenkohlenwasserstoffe",
+        "primaerzellen-brennstoffzelle"
+      ],
+      "status": "implemented",
+      "evidence": "Chancen-Risiken-Analyse zu Batterien, Brennstoffzellen, Katalysatoren und Halogenkohlenwasserstoffen."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "beurteilen Möglichkeiten und Grenzen chemischer Sichtweisen.",
+      "lessons": [
+        "bewerten-nachhaltigkeit",
+        "haber-bosch-ozeane"
+      ],
+      "status": "implemented",
+      "evidence": "Aufzeigen, wo chemische Optimierung (z. B. Haber-Bosch, Akkus) ökonomische und ethische Entscheidungen nicht ersetzt."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "bewerten die gesellschaftliche Relevanz und ökologische Bedeutung der angewandten Chemie.",
+      "lessons": [
+        "katalyse-abgaskatalysator",
+        "haber-bosch-ozeane",
+        "primaerzellen-brennstoffzelle"
+      ],
+      "status": "implemented",
+      "evidence": "Gesellschaftliche Relevanz und ökologische Folgen technischer Chemie an Abgaskatalyse, Ammoniaksynthese und Energiewandlern."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "beurteilen grundlegende Aspekte zu Gefahren und Sicherheit in Labor und Alltag und leiten daraus begründet Handlungsoptionen ab.",
+      "lessons": [
+        "ionennachweise-salze",
+        "nachweise-funktionelle-gruppen",
+        "halogenkohlenwasserstoffe"
+      ],
+      "status": "implemented",
+      "evidence": "Sicherheitsaspekte zu Gefahrstoffen, Nachweisreagenzien (Bromwasser, Säuren) und FCKW/FKW im Labor und Alltag."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "beurteilen Auswirkungen chemischer Produkte, Methoden, Verfahren und Erkenntnisse in historischen und aktuellen gesellschaftlichen Zusammenhängen, um diese im Sinne einer nachhaltigen Entwicklung aus ökologischer, ökonomischer und sozialer Perspektive zu bewerten. Dabei reflektieren sie auch Auswirkungen des eigenen Handelns.",
+      "lessons": [
+        "bewerten-nachhaltigkeit",
+        "rohstoffe-energietraeger",
+        "kopplung-elektrolyse-akkus"
+      ],
+      "status": "implemented",
+      "evidence": "Nachhaltigkeitsdreieck (ökologisch, ökonomisch, sozial) auf Rohstoffe, Energie und Elektromobilität angewendet."
+    },
+    {
+      "track": "eA",
+      "lb": 1,
+      "competence": "reflektieren Kriterien und Strategien für Entscheidungen aus chemischer Perspektive.",
+      "lessons": [
+        "bewerten-nachhaltigkeit"
+      ],
+      "status": "implemented",
+      "evidence": "Reflexion der eigenen Bewertungsmaßstäbe und Gewichtungen an einer interaktiven Kriterien-Waage."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "competence": "leiten anhand von ausgewählten experimentellen Ergebnissen (z. B. Emissionsspektren und Flammenfarbe, erste Ionisierungsenergien von Hauptgruppen-Atomen) die Existenz von Unterenergiestufen (Haupt- und Nebenquantenzahl) ab.",
+      "lessons": [
+        "spektren-quantenzahlen"
+      ],
+      "status": "implemented",
+      "evidence": "Balmer-Linienspektrum und Sprünge der ersten Ionisierungsenergie leiten Haupt- und Nebenquantenzahl ab."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "competence": "leiten aus der Existenz der Natrium-Doppellinie die Notwendigkeit zur Erweiterung der Quantenzahlen ab, um die Anordnung der Atome im vollständigen Periodensystem durch das Aufbauprinzip, das Pauli-Prinzip und die Hundsche Regel zu beschreiben.",
+      "lessons": [
+        "spektren-quantenzahlen",
+        "elektronenkonfiguration-pse"
+      ],
+      "status": "implemented",
+      "evidence": "Natrium-Doppellinie begründet die Spinquantenzahl; Aufbau-, Pauli-Prinzip und Hundsche Regel erklären s-, p-, d-, f-Blöcke."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "competence": "nutzen das Aufbauprinzip, das Pauli-Prinzip und die Hundsche Regel, um die Elektronenverteilung in Atomen und Atom-Ionen zu erklären.",
+      "lessons": [
+        "elektronenkonfiguration-pse",
+        "nebengruppen-ionen"
+      ],
+      "status": "implemented",
+      "evidence": "Anwenden von Aufbau-, Pauli-Prinzip und Hundscher Regel auf Atome und Atom-Ionen in Schreibweise und Kästchenmodell."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "competence": "begründen häufig beobachtbare und abweichende Ionenladungszahlen bei den Atom-Ionen der Nebengruppenelemente durch die energetisch begünstigten Elektronenkonfigurationen in halb- oder vollbesetzten d-Orbitalen.",
+      "lessons": [
+        "nebengruppen-ionen"
+      ],
+      "status": "implemented",
+      "evidence": "Interaktives 4s/3d-Kästchenmodell erklärt Cu⁺/Cu²⁺ und Fe²⁺/Fe³⁺ über halb- und vollbesetzte d-Orbitale."
+    },
+    {
+      "track": "eA",
+      "lb": 2,
+      "competence": "erläutern die Ausbildung von koordinativen Bindungen zwischen Zentralatom/-ion und Liganden mit der Existenz von unbesetzten Orbitalen im Zentralatom/-ion und freien Elektronenpaaren am Liganden.",
+      "lessons": [
+        "komplexe-koordinative-bindung"
+      ],
+      "status": "implemented",
+      "evidence": "Koordinative Bindung, Koordinationspolyeder, 18-Elektronen-Regel, Chelateffekt (EDTA) und biologische/analytische Komplexe."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "competence": "weisen Ionen experimentell nach, um die Zusammensetzung von Salzen und Salzgemischen sowie von sauren und basischen Lösungen qualitativ zu ermitteln und Informationen zur Zusammensetzung von Alltagsprodukten zu überprüfen.",
+      "lessons": [
+        "ionennachweise-salze"
+      ],
+      "status": "supported",
+      "evidence": "Virtuelles Nachweislabor prüft Gasentwicklung, Fällungs- und Farbreaktionen; reales Experimentieren findet im Fachraum statt."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "competence": "identifizieren mithilfe geeigneter qualitativer Nachweisreaktionen charakteristische funktionelle Gruppen bzw. Strukturelemente ausgewählter organischer Verbindungklassen (Alkene, Alkohole, Aldehyde, Ketone, Carbonsäuren, Ester).",
+      "lessons": [
+        "nachweise-funktionelle-gruppen"
+      ],
+      "status": "supported",
+      "evidence": "Alle sieben organischen Nachweisreaktionen (Bromwasser, CAN, DNPH, Fehling, Tollens, Schiff, BTB, Rojahn) im Labor und Übungen; reale Durchführung im Unterricht."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "competence": "beurteilen die Validität von naturwissenschaftlichen Untersuchungen unter Einbezug geeigneter Quellen, um Testergebnisse bezüglich ihres Erkenntniswertes einzuordnen.",
+      "lessons": [
+        "validitaet-blindproben"
+      ],
+      "status": "implemented",
+      "evidence": "Positive und negative Blindproben sowie Abgrenzung von Hinweis und Nachweis prüfen die Validität von Testergebnissen."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "competence": "wenden chromatographische Analysemethoden an und werten Chromatogramme aus, um enthaltene Reinstoffe in einem Stoffgemisch zu identifizieren.",
+      "lessons": [
+        "chromatographie-auswertung"
+      ],
+      "status": "supported",
+      "evidence": "Auswertung von DC (Rf, Co-Chromatographie) und GC (Retentionszeit, Peakfläche); reale Chromatographie-Durchführung im Labor."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "competence": "führen Redox-Titrationen durch, um Konzentrationen von Elektronenakzeptoren oder -donatoren in wässrigen Lösungen zu bestimmen.",
+      "lessons": [
+        "redox-titration-manganometrie"
+      ],
+      "status": "supported",
+      "evidence": "Manganometrie-Titration im Modell und stöchiometrische Konzentrationsberechnung; reale Büretten-Titration im Unterricht."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "competence": "führen komplexometrische Titrationen mit EDTA-Lösung durch, um Konzentrationen von Metall-Kationen in wässrigen Lösungen zu bestimmen.",
+      "lessons": [
+        "komplexometrische-titration-edta"
+      ],
+      "status": "supported",
+      "evidence": "Komplexometrische EDTA-Titration zur Wasserhärtebestimmung (°dH) im Modell und Aufgaben; reale Durchführung im Unterricht."
+    },
+    {
+      "track": "eA",
+      "lb": 3,
+      "competence": "bestimmen Absorptionsmaxima geeigneter Lösungen und erstellen fotometrisch eine Kalibriergerade, um die Konzentration eines Reinstoffes in einer Lösung zu bestimmen, und beurteilen die Exaktheit einer quantitativen Gehaltsbestimmung.",
+      "lessons": [
+        "fotometrie-lambert-beer"
+      ],
+      "status": "supported",
+      "evidence": "Lambert-Beer-Gesetz, Absorptionsmaximum und Kalibriergerade im Modell und Aufgaben; reale Fotometrie-Messung im Unterricht."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "competence": "begründen die Antreffwahrscheinlichkeit für Elektronen mit der Heisenbergschen Unbestimmtheitsrelation und erläutern das Ergebnis des Doppelspaltexperiments mit Hilfe des Welle-Teilchen-Dualismus der Elektronen vor dem Hintergrund des historischen Erkenntniswegs.",
+      "lessons": [
+        "welle-teilchen-orbitale"
+      ],
+      "status": "implemented",
+      "evidence": "Doppelspaltexperiment mit Elektronen, Welle-Teilchen-Dualismus und Heisenbergsche Unbestimmtheitsrelation im interaktiven Interferenzmodell."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "competence": "beschreiben Orbitale als mögliche Lösungen der Wellenfunktion von Elektronen und als Betragsquadrate der Wellenfunktion und somit als Bereiche, in denen sich Elektronen mit einer gewissen Wahrscheinlichkeit aufhalten.",
+      "lessons": [
+        "welle-teilchen-orbitale"
+      ],
+      "status": "implemented",
+      "evidence": "Wellenfunktion ψ, Betragsquadrat |ψ|² und Knotenflächen werden grafisch und rechnerisch als Aufenthaltswahrscheinlichkeit gedeutet."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "competence": "beschreiben den Zusammenhang zwischen den zweidimensionalen Darstellungen der Wellenfunktionen ψ bei Wasserstoff-Atomen und beim Wasserstoff-Molekül sowie den Darstellungen der Wahrscheinlichkeitsdichte |ψ|² in räumlichen Orbitaldarstellungen, um aus den zugehörigen Energieniveauschemata die Existenz von zweiatomigen Molekülen oder Molekül-Ionen aus Atomen der zweiten Periode abzuleiten.",
+      "lessons": [
+        "molekuelorbitale-lcao",
+        "mo-schemata-zweite-periode"
+      ],
+      "status": "implemented",
+      "evidence": "Verbindung von 2D-Wellenfunktionen ψ(x), räumlichen |ψ|²-Darstellungen und MO-Energieschemata für Moleküle der 2. Periode."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "competence": "erläutern das Zustandekommen der Energieniveauschemata für einfache zweiatomige Element-Moleküle durch Linearkombination von Atomorbitalen vergleichbarer Energie und Symmetrie.",
+      "lessons": [
+        "molekuelorbitale-lcao",
+        "mo-schemata-zweite-periode"
+      ],
+      "status": "implemented",
+      "evidence": "LCAO-Prinzip, Orbitalerhalt, σ-/π-Symmetrie, HOMO/LUMO und Bindungsordnung für H₂ bis Ne₂."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "competence": "beschreiben die Hybridisierung als Näherungsverfahren zur Linearkombination von Atomorbitalen am selben Atom und nutzen Hybridorbitale zur modellhaften Vorhersage der Bindungsverhältnisse in einfachen organischen Molekülen.",
+      "lessons": [
+        "hybridisierung-molekuelbau"
+      ],
+      "status": "implemented",
+      "evidence": "sp³-, sp²- und sp-Hybridisierung als Linearkombination am selben Atom sowie isolierte, kumulierte und konjugierte π-Bindungen."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "competence": "stellen einfache organische Moleküle mit dem Hybridisierungsmodell sowie durch Molecular Modelling am Computer dar und vergleichen die Ergebnisse, um die Vor- und Nachteile der verschiedenen Modelle herauszuarbeiten.",
+      "lessons": [
+        "hybridisierung-molekuelbau"
+      ],
+      "status": "supported",
+      "evidence": "Gegenüberstellung von Hybridisierungsmodell und computergestützten Orbitalbildern in der App; eigene Arbeit an externer Modelling-Software bleibt im Unterricht."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "competence": "begründen abweichende Bindungslängen und Molekülgeometrien in einfachen organischen Molekülen auf Basis des EPA-Modells und des Hybridisierungsmodells.",
+      "lessons": [
+        "hybridisierung-molekuelbau"
+      ],
+      "status": "implemented",
+      "evidence": "Abweichende C–C-Bindungslängen (154/134/120/139 pm) und Bindungswinkel mit EPA- und Hybridisierungsmodell begründet."
+    },
+    {
+      "track": "eA",
+      "lb": 4,
+      "competence": "vergleichen die Eigenschaften von Stoffen aus den Stoffklassen Metalle, Nichtmetalle, molekulare Verbindungen und Salze und begründen die unterschiedlichen Eigenschaften über die Art und Anordnung der Teilchen, indem sie die Bindungs- und Wechselwirkungstypen näher betrachten.",
+      "lessons": [
+        "stoffklassen-wechselwirkungen"
+      ],
+      "status": "implemented",
+      "evidence": "Metall-, Ionen- und Atombindung sowie London-, Dipol-Dipol-, Wasserstoffbrücken- und Ion-Dipol-Wechselwirkungen erklären Leitfähigkeit und Siede-/Schmelztemperaturen."
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "competence": "recherchieren und bewerten die Bedeutung fossiler und nachwachsender Rohstoffe als Energieträger und Grundstoffe im Sinn einer nachhaltigen Entwicklung.",
+      "lessons": [
+        "rohstoffe-energietraeger"
+      ],
+      "status": "supported",
+      "evidence": "Fossile Energieträger, nachwachsende Rohstoffe und Power-to-Gas im Energie-/CO₂-Vergleich; eigenständige Recherche findet im Unterricht statt."
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "competence": "leiten angesichts der Abhängigkeit unserer Zivilisation von einigen wenigen, nur begrenzt zur Verfügung stehenden organischen Rohstoffen Maßnahmen zur Einsparung sowie zur Erschließung alternativer Rohstoff- und Energiequellen ab. Dabei überprüfen sie die Vertrauenswürdigkeit der verwendeten Quellen, indem sie die Urheberschaft prüfen und kennzeichnen.",
+      "lessons": [
+        "rohstoffe-energietraeger",
+        "fachsprache-quellen"
+      ],
+      "status": "supported",
+      "evidence": "Einspar- und Substitutionsstrategien sowie Quellenkriterien in der App; eigene Urheberschaftsprüfung externer Quellen bleibt Unterrichtsaufgabe."
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "competence": "unterscheiden verschiedene Systeme, in denen chemische Reaktionen ablaufen, und beschreiben, dass die bei einer chemischen Reaktion im geschlossenen System (bei variablem Volumen) auftretende Energieänderung in Form von Wärme und Arbeit auftreten kann, um die Änderung der inneren Energie (Reaktionsenergie) von der Änderung der Enthalpie (Reaktionsenthalpie) abzugrenzen.",
+      "lessons": [
+        "systeme-energie-enthalpie"
+      ],
+      "status": "implemented",
+      "evidence": "Offene, geschlossene und isolierte Systeme sowie Abgrenzung von ΔrU (konstantes V) und ΔrH (konstantes p, Volumenarbeit)."
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "competence": "begründen die Unterschiede von experimentell bestimmten oder vorgegebenen Reaktionsenthalpien auf der Grundlage der Bindungsverhältnisse und stufen Systeme als energiereich oder energiearm ein.",
+      "lessons": [
+        "systeme-energie-enthalpie"
+      ],
+      "status": "implemented",
+      "evidence": "Bindungsstärken, Polarität und Je-desto-Vergleich von Verbrennungsenthalpien ohne Berechnung von Bindungsenergiebilanzen."
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "competence": "charakterisieren Reaktionen als exo- oder endotherm, indem sie die Formel zur Berechnung von Standard-Reaktionsenthalpien aus tabellierten molaren Standard-Bildungsenthalpien anwenden.",
+      "lessons": [
+        "satz-von-hess"
+      ],
+      "status": "implemented",
+      "evidence": "Satz von Hess und Berechnung von ΔrH° aus tabellierten molaren Standard-Bildungsenthalpien auf zwei Niveaustufen."
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "competence": "begründen die Reaktivität aromatischer Systeme, indem sie, auch anhand energetischer Aspekte, deren Bindungsverhältnisse mit Hilfe des Mesomeriemodells und des erweiterten Orbitalmodells beschreiben.",
+      "lessons": [
+        "aromaten-benzol-mesomerie"
+      ],
+      "status": "implemented",
+      "evidence": "Hydrierungsenthalpie des Benzols (Mesomerieenergie 152 kJ/mol) und delokalisiertes π-Orbitalmodell begründen geringe Additionsneigung."
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "competence": "verwenden mesomere Grenzstrukturen, um die Elektronenverteilung in aromatischen Kohlenwasserstoff-Molekülen darzustellen, und bewerten die Modellhaftigkeit dieser Darstellungsform.",
+      "lessons": [
+        "aromaten-benzol-mesomerie"
+      ],
+      "status": "implemented",
+      "evidence": "Kekulé- und Ionengrenzstrukturen zur Elektronenverteilung mit Diskussion der Modellgrenzen."
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "competence": "identifizieren die wahrscheinlichsten Grenzstrukturformeln, indem sie den energetischen Zustand von hypothetischen Grenzstrukturen bewerten.",
+      "lessons": [
+        "aromaten-benzol-mesomerie",
+        "induktive-mesomere-effekte"
+      ],
+      "status": "implemented",
+      "evidence": "Energetische Bewertung hypothetischer Grenzstrukturen (Oktettregel, Ladungstrennung) zur Auswahl der Hauptgrenzstruktur."
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "competence": "wenden induktive und mesomere Effekte an, um Acidität und Basizität ausgewählter Teilchen vergleichend zu begründen.",
+      "lessons": [
+        "induktive-mesomere-effekte"
+      ],
+      "status": "implemented",
+      "evidence": "Vergleich von Acidität (Alkohole, Phenol, Carbonsäuren) und Basizität (aliphatische Amine, Anilin) mittels +I/−I und +M/−M."
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "competence": "vergleichen typische Reaktionen von gesättigten, ungesättigten und aromatischen Kohlenwasserstoff-Molekülen mit Halogen-Molekülen, indem sie die Änderung der Bindungsverhältnisse während des Reaktionsverlaufs als Reaktionsmechanismus darstellen.",
+      "lessons": [
+        "alkane-alkene-mechanismen",
+        "elektrophile-aromatische-substitution"
+      ],
+      "status": "implemented",
+      "evidence": "Halogenierungsmechanismen im Vergleich: SR (Alkane), AE (Alkene) und SEAr (Aromaten inkl. π-/σ-Komplex und SSS/KKK-Regel)."
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "competence": "beschreiben die nukleophile Substitution als Reaktion eines Elektronenpaardonators (Nukleophil) mit einem Elektronenpaarakzeptor (Elektrophil).",
+      "lessons": [
+        "nukleophile-substitution-aromaten"
+      ],
+      "status": "implemented",
+      "evidence": "Nukleophile Substitution (SN2 und SN1) als Reaktion von Nukleophil und Elektrophil am Halogenalkan-Modell."
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "competence": "bewerten die Bedeutung aromatischer Verbindungen in Alltag und Industrie sowie die ggf. mit ihnen verbundene besondere Gesundheitsproblematik.",
+      "lessons": [
+        "nukleophile-substitution-aromaten"
+      ],
+      "status": "implemented",
+      "evidence": "Bedeutung, Nutzung und Gesundheits-/Umweltbewertung von Benzol, Benzoesäure und Styrol."
+    },
+    {
+      "track": "eA",
+      "lb": 5,
+      "competence": "recherchieren und bewerten den Einsatz von Halogenkohlenwasserstoffen in Alltag und Technik, indem sie Auswirkungen auf Mensch und Umwelt bei deren Freisetzung abwägen. Dabei prüfen sie die Vertrauenswürdigkeit der verwendeten Informationen, belegen diese durch Quellen und kennzeichnen Zitate.",
+      "lessons": [
+        "halogenkohlenwasserstoffe"
+      ],
+      "status": "supported",
+      "evidence": "Persistenz, Ozonabbau durch Cl-Radikale und Abwägung früher/heute im Modell; eigenständige Quellenrecherche und Zitation im Unterricht."
+    },
+    {
+      "track": "eA",
+      "lb": 6,
+      "competence": "beschreiben die Reaktionsgeschwindigkeit als Änderung der Stoffmenge pro Zeiteinheit und bestimmen mittlere und momentane Reaktionsgeschwindigkeiten aus Diagrammen (z. B. Zeit-Volumen-Diagramm).",
+      "lessons": [
+        "reaktionsgeschwindigkeit-diagramme"
+      ],
+      "status": "implemented",
+      "evidence": "Mittlere und momentane Reaktionsgeschwindigkeit aus c(t)- und V(t)-Diagrammen mit beweglicher Sekante und Tangente."
+    },
+    {
+      "track": "eA",
+      "lb": 6,
+      "competence": "beeinflussen die Geschwindigkeit chemischer Reaktionen durch Wahl der Reaktionsbedingungen, planen hierzu hypothesengeleitet Experimente und führen diese durch.",
+      "lessons": [
+        "stosstheorie-reaktionsbedingungen"
+      ],
+      "status": "supported",
+      "evidence": "Auswirkungen von c, p, T, Zerteilungsgrad und Katalysator im Modell; hypothesengeleitete Experimentplanung/-durchführung im Unterricht."
+    },
+    {
+      "track": "eA",
+      "lb": 6,
+      "competence": "begründen auf Teilchenebene mithilfe der Stoßtheorie die Abhängigkeit der Reaktionsgeschwindigkeit von den Reaktionsbedingungen.",
+      "lessons": [
+        "stosstheorie-reaktionsbedingungen"
+      ],
+      "status": "implemented",
+      "evidence": "Stoßtheorie (Stoßzahl, Orientierung, Maxwell-Boltzmann-Verteilung, Aktivierungsenergie, RGT-Regel) auf Teilchenebene."
+    },
+    {
+      "track": "eA",
+      "lb": 6,
+      "competence": "erläutern den Einfluss eines Katalysators auf eine chemische Reaktion auf Stoff- und Teilchenebene, um den Katalysatoreinsatz in technischen Prozessen aus ökologischer Sicht zu bewerten.",
+      "lessons": [
+        "katalyse-abgaskatalysator"
+      ],
+      "status": "implemented",
+      "evidence": "Senkung der Aktivierungsenergie bei homo-/heterogener Katalyse und ökologische Bewertung des Dreiwege-Abgaskatalysators."
+    },
+    {
+      "track": "eA",
+      "lb": 7,
+      "competence": "charakterisieren auch mithilfe von Modellen chemische Gleichgewichte auf Stoff- und Teilchenebene, um den statischen Zustand auf Stoffebene vom dynamischen Zustand auf Teilchenebene abzugrenzen.",
+      "lessons": [
+        "dynamisches-gleichgewicht"
+      ],
+      "status": "implemented",
+      "evidence": "Gegenüberstellung von makroskopischem Gleichgewicht und mikroskopisch gleicher Hin-/Rückreaktionsrate im geschlossenen System."
+    },
+    {
+      "track": "eA",
+      "lb": 7,
+      "competence": "leiten Möglichkeiten zur Erhöhung bzw. Erniedrigung der Produktkonzentrationen durch Außenfaktoren ab, indem sie das Prinzip von Le Chatelier auf ausgewählte technische Prozesse und chemische Gleichgewichte im Alltag anwenden.",
+      "lessons": [
+        "prinzip-le-chatelier",
+        "haber-bosch-ozeane"
+      ],
+      "status": "implemented",
+      "evidence": "Prinzip von Le Chatelier für Temperatur-, Druck-, Konzentrationsänderungen und Katalysatoren an Alltags- und Technikbeispielen."
+    },
+    {
+      "track": "eA",
+      "lb": 7,
+      "competence": "wenden das Massenwirkungsgesetz auf homogene Gleichgewichte an und nutzen die Gleichgewichtskonstante, um Aussagen bezüglich der Lage des Gleichgewichtes zu treffen.",
+      "lessons": [
+        "massenwirkungsgesetz-kc"
+      ],
+      "status": "implemented",
+      "evidence": "Massenwirkungsgesetz, Massenwirkungsquotient Q und Gleichgewichtskonstante Kc für homogene Gleichgewichte."
+    },
+    {
+      "track": "eA",
+      "lb": 7,
+      "competence": "beschreiben Löslichkeitsgleichgewichte als dynamisches Gleichgewicht der Ionen zwischen ungelöstem Niederschlag und Lösung.",
+      "lessons": [
+        "loeslichkeitsprodukt-kl"
+      ],
+      "status": "implemented",
+      "evidence": "Löslichkeitsgleichgewicht zwischen Bodenkörper und gelösten Ionen sowie gleichioniger Zusatz im Teilchenmodell."
+    },
+    {
+      "track": "eA",
+      "lb": 7,
+      "competence": "wenden das Löslichkeitsprodukt als besondere Form der Gleichgewichtskonstante an, um die unterschiedlichen Löslichkeiten von Ionenverbindungen zur erklären.",
+      "lessons": [
+        "loeslichkeitsprodukt-kl"
+      ],
+      "status": "implemented",
+      "evidence": "Berechnung und Vergleich von KL (Silberhalogenide, Phosphatfällung in Kläranlagen)."
+    },
+    {
+      "track": "eA",
+      "lb": 7,
+      "competence": "begründen durch mathematische Berechnungen die Lage eines Gleichgewichts und den Einfluss von Außenfaktoren auf die Lage eines Gleichgewichts, um Optimierungsmöglichkeiten für technische Prozesse abzuleiten.",
+      "lessons": [
+        "massenwirkungsgesetz-kc",
+        "loeslichkeitsprodukt-kl"
+      ],
+      "status": "implemented",
+      "evidence": "Mathematische Gleichgewichtsberechnungen (ICE-Ansatz, Q vs. Kc, Fällungsgrenzen) zur Prozessoptimierung."
+    },
+    {
+      "track": "eA",
+      "lb": 7,
+      "competence": "erläutern die technische, ökonomische und ökologische Bedeutung chemischer Gleichgewichte an gesellschaftlich relevanten Beispielen. Dazu wählen sie Informationen aus analogen und digitalen Quellen gezielt aus, prüfen deren Vertrauenswürdigkeit unter Berücksichtigung der Urheberschaft und bezüglich der fachlichen Richtigkeit.",
+      "lessons": [
+        "haber-bosch-ozeane",
+        "loeslichkeitsprodukt-kl"
+      ],
+      "status": "supported",
+      "evidence": "Haber-Bosch-Verfahren, Ozean-CO₂ und Kläranlagen-Phosphatfällung bewertet; eigenständige Quellenprüfung im Unterricht."
+    },
+    {
+      "track": "eA",
+      "lb": 8,
+      "competence": "wenden das Energiekonzept auf Donator-Akzeptor-Reaktionen an und führen dazu thermometrische Messungen durch.",
+      "lessons": [
+        "galvanische-zelle-arbeit"
+      ],
+      "status": "supported",
+      "evidence": "Energetik bei Metall/Salzlösung-Reaktionen und Elektronenübergang im Modell; reale thermometrische Messungen erfolgen im Labor."
+    },
+    {
+      "track": "eA",
+      "lb": 8,
+      "competence": "erklären die räumliche Trennung von Oxidation und Reduktion in galvanischen Zellen als Voraussetzung für die Nutzung der Reaktionsenthalpie als elektrische Energie und ermitteln die von galvanischen Zellen leistbare elektrische Arbeit anhand von Spannungs- und Stromstärkemessungen.",
+      "lessons": [
+        "galvanische-zelle-arbeit"
+      ],
+      "status": "supported",
+      "evidence": "Räumliche Trennung von Oxidation/Reduktion in der Daniell-Zelle und Berechnung von Wel = U·I·t; reale Messungen im Unterricht."
+    },
+    {
+      "track": "eA",
+      "lb": 8,
+      "competence": "wenden das Prinzip von Le Chatelier zur Optimierung galvanischer Zellen an und begründen die Auswirkungen der gewählten Veränderungen auf Teilchenebene.",
+      "lessons": [
+        "nernst-konzentrationszelle"
+      ],
+      "status": "implemented",
+      "evidence": "Anwendung von Le Chatelier auf Halbzellenkonzentrationen zur gezielten Erhöhung der Zellspannung."
+    },
+    {
+      "track": "eA",
+      "lb": 8,
+      "competence": "treffen Vorhersagen über den Verlauf von Redoxreaktionen und ermitteln die Leerlaufspannung/Zellspannung galvanischer Zellen mithilfe der elektrochemischen Spannungsreihe und der Nernst-Gleichung.",
+      "lessons": [
+        "spannungsreihe-standardpotential",
+        "nernst-konzentrationszelle"
+      ],
+      "status": "implemented",
+      "evidence": "Standardspannungsreihe, Konzentrationszellen und Nernst-Gleichung bei Nichtstandardbedingungen."
+    },
+    {
+      "track": "eA",
+      "lb": 8,
+      "competence": "übertragen das Bau- und Funktionsprinzip galvanischer Zellen auf im Alltag und in der Technik verwendete Primärzellen und beurteilen Vor- und Nachteile unterschiedlicher Batterietypen aus fachlicher und gesellschaftlicher Sicht.",
+      "lessons": [
+        "primaerzellen-brennstoffzelle"
+      ],
+      "status": "implemented",
+      "evidence": "Bau und Bewertung von Zink-Luft-, Zink-Braunstein- und Lithium-Primärzellen nach Fach- und Umweltkriterien."
+    },
+    {
+      "track": "eA",
+      "lb": 8,
+      "competence": "beschreiben die Unmöglichkeit, Wärme vollständig in Arbeit umzuwandeln, um Alltagsbegriffe wie “Energieverbrauch” und “Energieverlust” zu erklären.",
+      "lessons": [
+        "primaerzellen-brennstoffzelle",
+        "entropie-gibbs-qualitativ"
+      ],
+      "status": "implemented",
+      "evidence": "Erster und zweiter Hauptsatz der Thermodynamik erklären gebundene Energie T·ΔS und Alltagsbegriffe wie „Energieverlust“."
+    },
+    {
+      "track": "eA",
+      "lb": 8,
+      "competence": "vergleichen und bewerten die Energieumwandlung in Brennstoffzellen und Verbrennungskraftwerken unter Einbezug ökologischer, ökonomischer und sozialer Perspektiven.",
+      "lessons": [
+        "primaerzellen-brennstoffzelle"
+      ],
+      "status": "implemented",
+      "evidence": "Vergleich von Brennstoffzelle und Verbrennungskraftwerk anhand maßstäblicher Wirkungsgradbalken unter BNE-Perspektiven."
+    },
+    {
+      "track": "eA",
+      "lb": 8,
+      "competence": "schätzen die Entropieänderung bei ausgewählten chemischen Reaktionen ab, indem sie die Verteilung von Energie und Teilchen als Maß für die Entropie verwenden.",
+      "lessons": [
+        "entropie-gibbs-qualitativ"
+      ],
+      "status": "implemented",
+      "evidence": "Qualitatives Abschätzen von ΔS über Teilchenzahl-, Aggregatzustands- und Energieverteilung."
+    },
+    {
+      "track": "eA",
+      "lb": 8,
+      "competence": "schätzen mit Hilfe der Gibbs-Helmholtz-Gleichung qualitativ den Einfluss von Enthalpie- und Entropie-Änderungen auf den freiwilligen Ablauf chemischer Reaktionen ab.",
+      "lessons": [
+        "entropie-gibbs-qualitativ"
+      ],
+      "status": "implemented",
+      "evidence": "Qualitative Analyse der vier Vorzeichenfälle der Gibbs-Helmholtz-Gleichung."
+    },
+    {
+      "track": "eA",
+      "lb": 8,
+      "competence": "berechnen mit Hilfe der Gibbs-Helmholtz-Gleichung den Einfluss von Enthalpie- und Entropieänderungen auf die Richtung chemischer Reaktionen.",
+      "lessons": [
+        "gibbs-helmholtz-quantitativ"
+      ],
+      "status": "implemented",
+      "evidence": "Quantitative Berechnung von ΔrG = ΔrH − T·ΔrS und Bestimmung der Reaktionsrichtung auf zwei Stufen."
+    },
+    {
+      "track": "eA",
+      "lb": 8,
+      "competence": "treffen Vorhersagen zur Freiwilligkeit des Ablaufs chemischer Reaktionen sowie zur Möglichkeit der Gleichgewichtseinstellung, indem sie die Gibbs-Helmholtz-Gleichung anwenden.",
+      "lessons": [
+        "gibbs-helmholtz-quantitativ"
+      ],
+      "status": "implemented",
+      "evidence": "Berechnung der Kipptemperatur (ΔG = 0) und Vorhersage von Freiwilligkeit und Gleichgewichtslage."
+    },
+    {
+      "track": "eA",
+      "lb": 8,
+      "competence": "erklären die Bedeutung der energetischen Kopplung einer endergonen mit einer exergonen Reaktion und interpretieren die dabei auftretenden Energieunterschiede als Entropieerzeugung.",
+      "lessons": [
+        "kopplung-elektrolyse-akkus"
+      ],
+      "status": "implemented",
+      "evidence": "Energetische Kopplung von endergoner Elektrolyse und exergonem Stromerzeuger sowie Entropieerzeugung als Energieentwertung."
+    },
+    {
+      "track": "eA",
+      "lb": 8,
+      "competence": "recherchieren und beschreiben das Bauprinzip und erläutern die Funktionsweise sowie die Energetik von im Alltag verwendeten Sekundärzellen und bewerten deren Einsatzmöglichkeiten. Dabei prüfen sie die Vertrauenswürdigkeit und Urheberschaft der verwendeten Quellen und kennzeichnen Zitate.",
+      "lessons": [
+        "kopplung-elektrolyse-akkus"
+      ],
+      "status": "supported",
+      "evidence": "Laden/Entladen bei Lithium-Ionen- und Blei-Akkumulatoren in der App; eigene Recherche mit Quellenbelegen bleibt im Unterricht."
+    },
+    {
+      "track": "eA",
+      "lb": 8,
+      "competence": "bewerten Elektromobilität hinsichtlich ihrer Effizienz aus energetischer, ökonomischer und ökologischer Sicht. Dabei berücksichtigen sie die Herkunft und Validität von Informationen.",
+      "lessons": [
+        "kopplung-elektrolyse-akkus"
+      ],
+      "status": "supported",
+      "evidence": "Energetische, ökonomische und ökologische Bewertung von Elektromobilität und Rohstoffketten; eigene Quellenprüfung im Unterricht."
+    }
+  ]
+}

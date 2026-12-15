@@ -1,0 +1,729 @@
+{
+	"curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/deutsch/regulaer",
+	"checked": "2026-12-10",
+	"curriculum_sha256": "40f6a1b3b18bf3d030481c58efec7920a86b6425cb5944dad0ca2e2fce7a77f0",
+	"areas": [
+		{
+			"lb": 1,
+			"title": "Sprechen und Zuhören",
+			"hours": null
+		},
+		{
+			"lb": 2,
+			"title": "Lesen – mit Texten und weiteren Medien umgehen",
+			"hours": null
+		},
+		{
+			"lb": 3,
+			"title": "Schreiben",
+			"hours": null
+		},
+		{
+			"lb": 4,
+			"title": "Sprachgebrauch und Sprache untersuchen und reflektieren",
+			"hours": null
+		}
+	],
+	"neighbours": [
+		{
+			"grade": 11,
+			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/11/deutsch",
+			"file": "tests/fixtures/zam-deutsch11-lehrplan.html.gz",
+			"sha256": "a57b1ce1415d1980e583d1c4ef11e836ca323daed740b12b74b53a9c9d8a66fe"
+		}
+	],
+	"rows": [
+		{
+			"id": "1.1.1",
+			"lb": 1,
+			"section": "1.1",
+			"position": 1,
+			"competence": "verfolgen monologische und dialogische Gesprächsformen zu komplexen fachspezifischen Themen aufmerksam und aufgeschlossen und erfassen deren Aussage, Intention und ggf. Argumentation. Sie fertigen eigenständig geeignete Aufzeichnungen an, geben differenziert Rückmeldung und bewerten eigenes und fremdes Gesprächsverhalten unter Berücksichtigung der Anforderungen eines demokratischen Diskurses.",
+			"lessons": [
+				"d12-zuhoeren-diskurs"
+			],
+			"status": "supported",
+			"evidence": "The lesson separates statement, intention and argumentation in complex monological and dialogical contributions, models independent notes, differentiated feedback and a democratic self-check. Live listening and feedback in real discussions stay in class."
+		},
+		{
+			"id": "1.1.2",
+			"lb": 1,
+			"section": "1.1",
+			"position": 2,
+			"competence": "erfassen thematische Zusammenhänge, sprachliche Gestaltung und Aussageabsicht gesprochener literarischer und pragmatischer Texte sicher. Sie erläutern wesentliche, das Textverständnis vertiefende Aspekte bzw. erörtern Strittiges.",
+			"lessons": [
+				"d12-hoertext-vertiefen"
+			],
+			"status": "supported",
+			"evidence": "The package ships no recordings: a partner reads the spoken literary and pragmatic text aloud before it is shown. Tasks trace thematic links, linguistic shaping and authorial intention and discuss contested aspects; listening to longer authentic recordings stays in class."
+		},
+		{
+			"id": "1.2.1",
+			"lb": 1,
+			"section": "1.2",
+			"position": 1,
+			"competence": "tragen bzw. lesen literarische und pragmatische Texte sinn- und formgerecht vor, verdeutlichen Inhalt und Aussageabsicht und reflektieren so im mündlichen Gestalten die ästhetische Dimension von Sprache. Sie nutzen Möglichkeiten des interpretierenden Vortrags für das Erschließen von literarischen Texten.",
+			"lessons": [
+				"d12-vortrag-interpretierend"
+			],
+			"status": "supported",
+			"evidence": "The lesson models sense- and form-fitting delivery of a literary text with a marked reading script, tempo, pauses and emphasis, and uses interpretative reading to unlock the poem. The actual aloud delivery and its aesthetic reflection stay in class."
+		},
+		{
+			"id": "1.2.2",
+			"lb": 1,
+			"section": "1.2",
+			"position": 2,
+			"competence": "sprechen, referieren und präsentieren situations-, adressaten- und themengerecht, ggf. auch in Form einer Rede, indem sie z. B. ihre Beiträge eigenständig und schlüssig strukturieren, wichtige Informationen prägnant darstellen, einen differenzierten (Fach-)Wortschatz sowie Visualisierungen zielgerichtet und effektiv nutzen.",
+			"lessons": [
+				"d12-referieren-rede"
+			],
+			"status": "supported",
+			"evidence": "The lesson builds a situation-, addressee- and topic-fitting presentation and speech with a clear structure, concise key information, differentiated subject vocabulary and targeted visualisations. Delivering the talk live stays in class."
+		},
+		{
+			"id": "1.2.3",
+			"lb": 1,
+			"section": "1.2",
+			"position": 3,
+			"competence": "setzen zur Unterstützung ihrer Beiträge kontextangemessen, funktional, kreativ und reflektiert analoge und digitale Medien und Präsentationstechniken ein.",
+			"lessons": [
+				"d12-medien-praesentation"
+			],
+			"status": "supported",
+			"evidence": "The lesson weighs analog and digital media and presentation techniques for a concrete contribution and checks context fit, function and creativity in a decision workshop. Operating the media live stays in class."
+		},
+		{
+			"id": "1.2.4",
+			"lb": 1,
+			"section": "1.2",
+			"position": 4,
+			"competence": "verwenden rhetorische, non- und paraverbale Mittel reflektiert, um Zuhörende von ihrer Position zu überzeugen bzw. dem Inhalt des Gesagten Gewicht zu verleihen.",
+			"lessons": [
+				"d12-rhetorik-wirkung"
+			],
+			"status": "supported",
+			"evidence": "The lesson analyses rhetorical, paraverbal and nonverbal devices in a speech excerpt and plans their reflective use to convince an audience. Using voice, gesture and posture live stays in class."
+		},
+		{
+			"id": "1.3.1",
+			"lb": 1,
+			"section": "1.3",
+			"position": 1,
+			"competence": "analysieren, auch auf der Basis von kommunikationstheoretischen Erkenntnissen, eigenes und fremdes Gesprächsverhalten, auch im digitalen Raum, im Hinblick auf gelingende bzw. misslingende Kommunikation. Hierzu werten sie z. B. authentische und fiktive Gesprächssituationen mit Blick auf kommunikative Fairness und Strategien unfairer Kommunikation aus.",
+			"lessons": [
+				"d12-gespraeche-analysieren"
+			],
+			"status": "implemented",
+			"evidence": "The lesson applies communication-theoretical findings to authentic and fictional talk, including digital space, and evaluates communicative fairness and unfair strategies with criteria; the analysis is fully worked in the app."
+		},
+		{
+			"id": "1.3.2",
+			"lb": 1,
+			"section": "1.3",
+			"position": 2,
+			"competence": "handeln in unterschiedlichen Gesprächssituationen (para-)verbal und nonverbal überlegt und gewandt. Sie führen Gespräche konzentriert und zuhörerbezogen. Sie erfassen Gesprächsbeiträge kriterienorientiert, identifizieren relevante Problemstellungen und stellen dazu eigene Überlegungen, Meinungen und Standpunkte aspektreich, differenziert und schlüssig dar. Die Schülerinnen und Schüler berücksichtigen dabei auch Gegenargumente und kommunizieren situativ angemessen und flexibel. Sie bereiten sich auf Prüfungsgespräche vor, planen und moderieren Diskussionen und ggf. Debatten selbstständig und agieren dabei situations-, partner- und sachgerecht auf der Basis demokratischer Diskursregeln.",
+			"lessons": [
+				"d12-pruefung-moderation"
+			],
+			"status": "supported",
+			"evidence": "The lesson prepares examination talks, plans and moderates discussions and debates on democratic discourse rules with a phase model, counter-argument handling and a self-check. Acting flexibly in live conversations stays in class."
+		},
+		{
+			"id": "1.3.3",
+			"lb": 1,
+			"section": "1.3",
+			"position": 3,
+			"competence": "reflektieren Mechanismen der Meinungsbildung unter den Bedingungen einer sich dynamisch verändernden Öffentlichkeit im digitalen Zeitalter.",
+			"lessons": [
+				"d12-meinungsbildung-digital"
+			],
+			"status": "implemented",
+			"evidence": "The lesson traces opinion formation in a dynamically changing digital public: filter bubbles, amplification and source chains are analysed in an interactive model and evaluated against criteria."
+		},
+		{
+			"id": "1.4.1",
+			"lb": 1,
+			"section": "1.4",
+			"position": 1,
+			"competence": "nutzen Möglichkeiten der Handlungs- oder Produktionsorientierung zur szenischen Interpretation für das vertiefte Verständnis eines literarischen Werkes. Sie setzen dabei ggf. Medien ein.",
+			"lessons": [
+				"d12-szenisch-interpretieren"
+			],
+			"status": "supported",
+			"evidence": "The lesson turns a dramatic scene into a staging concept with action- and production-oriented choices (constellation, blocking, props) that deepen the understanding of the work. Performing the scene stays in class."
+		},
+		{
+			"id": "2.1.1",
+			"lb": 2,
+			"section": "2.1",
+			"position": 1,
+			"competence": "erweitern stetig ihr Repertoire an Texten und Themen und erkennen dabei diachrone und synchrone Zusammenhänge.",
+			"lessons": [
+				"d12-lektuere-repertoire"
+			],
+			"status": "supported",
+			"evidence": "The lesson maps diachronic and synchronous connections across texts and topics and builds a personal reading plan. Continuously expanding the real repertoire of read texts happens outside the app."
+		},
+		{
+			"id": "2.1.2",
+			"lb": 2,
+			"section": "2.1",
+			"position": 2,
+			"competence": "entwickeln und überprüfen im Leseprozess Verstehensentwürfe bzw. Deutungshypothesen zu anspruchsvollen pragmatischen bzw. literarischen Texten unterschiedlicher medialer Erscheinungsformen, reflektieren Mehrdeutigkeit und überwinden Verständnisprobleme u. a. durch das Heranziehen von Kontextwissen (z. B. zu Form, Gattung, Motiven, Themen oder Textsorten, zu geschichtlichen, gesellschaftlichen, biografischen, poetologischen, philosophischen, geistes- und kulturgeschichtlichen Hintergründen bzw. epochentypischen Zusammenhängen).",
+			"lessons": [
+				"d12-deutungshypothese-kontext"
+			],
+			"status": "implemented",
+			"evidence": "The lesson develops and tests reading hypotheses on a demanding literary text, reflects ambiguity and resolves comprehension problems with genre, motif, historical, biographical and poetological context knowledge."
+		},
+		{
+			"id": "2.1.3",
+			"lb": 2,
+			"section": "2.1",
+			"position": 3,
+			"competence": "setzen die dem jeweiligen Text, der Leseabsicht und der, auch digitalen, Präsentationsform angemessenen Lesetechniken und -strategien gezielt ein. Sie prüfen den Informationsgehalt und die Relevanz eines Textes kritisch, erfassen ggf. dessen ästhetische Dimension und dokumentieren ihr Textverständnis mit geeigneten Methoden, auch digital.",
+			"lessons": [
+				"d12-lesetechniken-strategien"
+			],
+			"status": "implemented",
+			"evidence": "The lesson selects reading techniques fitting text, reading intention and presentation form, checks information value and relevance critically and documents text understanding with suitable methods including digital ones."
+		},
+		{
+			"id": "2.2.1",
+			"lb": 2,
+			"section": "2.2",
+			"position": 1,
+			"competence": "rezipieren exemplarische literarische Texte gegenwärtiger und vergangener Epochen und Strömungen der deutschsprachigen Literatur (insbesondere des 19., 20. und 21. Jahrhunderts), ggf. auch aus dem Bereich der Weltliteratur.",
+			"lessons": [
+				"d12-epochen-ueberblick"
+			],
+			"status": "implemented",
+			"evidence": "The lesson presents exemplary literary texts from the 19th, 20th and 21st centuries in an epoch timeline with representative excerpts and guides their reception across epochs and currents of German-language literature."
+		},
+		{
+			"id": "2.2.2",
+			"lb": 2,
+			"section": "2.2",
+			"position": 2,
+			"competence": "erfahren Literatur als ästhetisch gestalteten Simulationsraum bzw. modellhaften Entwurf von Welt und damit als Möglichkeit der individuellen sowie kulturellen Identitätsfindung und beschäftigen sich mit den unterschiedlichen Antworten auf die Grundfragen menschlicher Existenz. Im Zuge dessen reflektieren sie eigene Einstellungen, Verhaltensweisen und Wertvorstellungen.",
+			"lessons": [
+				"d12-literatur-simulationsraum"
+			],
+			"status": "implemented",
+			"evidence": "The lesson treats literature as an aesthetically shaped simulation space and model of world, works on answers to basic questions of human existence and reflects the learner's own attitudes, behaviour and values."
+		},
+		{
+			"id": "2.2.3",
+			"lb": 2,
+			"section": "2.2",
+			"position": 3,
+			"competence": "erschließen und interpretieren auf der Basis der aus den Vorjahren bekannten Kategorien und Gestaltungsmittel anspruchsvolle epische, dramatische sowie lyrische Texte. Sie beziehen in ihre Untersuchungen das für die jeweilige Gattung charakteristische Zusammenwirken von Inhalt, Aufbau und Gestaltung sowie relevante geschichtliche, gesellschaftliche, biografische, poetologische, philosophische, geistes- und kulturgeschichtliche Kontexte mit ein. Dabei erfassen sie epochentypische Zusammenhänge von der Klassik bis zur Gegenwart. Sie nutzen ihre Erkenntnisse für eine schlüssige Interpretation vor dem Hintergrund der Mehrdeutigkeit literarischer Texte.",
+			"lessons": [
+				"d12-gattungen-zusammenwirken"
+			],
+			"status": "implemented",
+			"evidence": "Building on the genre categories known from previous years, the lesson interprets demanding epic, dramatic and lyric texts through the interaction of content, structure and shaping, with historical and poetological context from Classicism to the present."
+		},
+		{
+			"id": "2.2.4",
+			"lb": 2,
+			"section": "2.2",
+			"position": 4,
+			"competence": "erschließen und reflektieren in der Auseinandersetzung mit Literatur die Grundideen von Klassik und Romantik (v. a. Humanitäts- und Harmonieideal, Bildungsidee, Formstrenge, Absolutsetzung des Subjekts und daraus resultierende Gefährdung, Universalpoesie),",
+			"lessons": [
+				"d12-weimarer-klassik",
+				"d12-romantik-sehnsucht",
+				"d12-schauerromantik-sandmann"
+			],
+			"status": "implemented",
+			"evidence": "Three lessons work out the basic ideas of Weimar Classicism (humanity and harmony ideal, formation idea, formal strictness) and Romanticism (absolutisation of the subject and its endangerment, progressive universal poetry) with primary texts by Goethe, Schiller, Novalis, Schlegel, Eichendorff and Hoffmann."
+		},
+		{
+			"id": "2.2.5",
+			"lb": 2,
+			"section": "2.2",
+			"position": 5,
+			"competence": "die zentralen Strömungen realistischer Literatur im 19. Jh. (v. a. Idealismus-Kritik, Auseinandersetzung mit naturwissenschaftlichen Erkenntnissen und politischen Ideen, Poetisierung der Wirklichkeit, Abbildung der sozialen Wirklichkeit im Naturalismus),",
+			"lessons": [
+				"d12-realismus-fontane"
+			],
+			"status": "implemented",
+			"evidence": "The lesson covers the central currents of realist literature in the 19th century: critique of idealism, engagement with scientific findings and political ideas, poetisation of reality and the depiction of social reality in Naturalism, with Fontane's Effi Briest as the worked example."
+		},
+		{
+			"id": "2.2.6",
+			"lb": 2,
+			"section": "2.2",
+			"position": 6,
+			"competence": "die zunehmende Vielfalt literarischer Zugangsweisen und Strömungen der Moderne von der Jahrhundertwende bis zur Mitte des 20. Jahrhunderts vor dem Hintergrund gesellschaftlicher und kulturgeschichtlicher Entwicklungen wie Nihilismus, Sprachskepsis, Ich-Dissoziation, Krisen- und Kriegserfahrungen (u. a. ästhetizistische Tendenzen, Expressionismus, didaktische und parabolische Formen, Exilliteratur),",
+			"lessons": [
+				"d12-moderne-um-1900",
+				"d12-kafka-verwandlung",
+				"d12-mann-hesse-grossepik",
+				"d12-exilliteratur"
+			],
+			"status": "implemented",
+			"evidence": "Four lessons trace the growing diversity of modern literary approaches from the turn of the century to the mid-20th century against nihilism, language scepticism, dissociation of the self and crises and war: aestheticism and Expressionism, Kafka's parabolic forms, the large-scale epic of Mann and Hesse, and exile literature."
+		},
+		{
+			"id": "2.2.7",
+			"lb": 2,
+			"section": "2.2",
+			"position": 7,
+			"competence": "Themen und Formen der Literatur der Nachkriegszeit bis zum Mauerfall, v. a. in unterschiedlichen politischen und sozialen Kontexten (z. B. Aufarbeitung der Vergangenheit, System- und Gesellschaftskritik in beiden deutschen Staaten, Hinwendung zur Subjektivität) sowie",
+			"lessons": [
+				"d12-nachkriegsliteratur",
+				"d12-ddr-mauerfall",
+				"d12-erinnerungskultur-vorleser"
+			],
+			"status": "implemented",
+			"evidence": "Three lessons cover themes and forms from the post-war period to the fall of the Wall in their different political and social contexts: coming to terms with the past, system and society critique in both German states and the turn to subjectivity, with Borchert and Schlink as worked examples."
+		},
+		{
+			"id": "2.2.8",
+			"lb": 2,
+			"section": "2.2",
+			"position": 8,
+			"competence": "die Entwicklungen der Literatur seit 1989 (z. B. Rückschau und Standortbestimmung, Auseinandersetzung mit Identität, Pluralität, Globalisierung, Migration sowie aktuellen Diskursen).",
+			"lessons": [
+				"d12-gegenwartsliteratur-kehlmann"
+			],
+			"status": "implemented",
+			"evidence": "The lesson covers developments since 1989: retrospect and positioning, identity, plurality, globalisation, migration and current discourses, with Kehlmann's Die Vermessung der Welt and postmodern narrative forms as the worked example."
+		},
+		{
+			"id": "2.2.9",
+			"lb": 2,
+			"section": "2.2",
+			"position": 9,
+			"competence": "untersuchen und vergleichen die Gestaltung ausgewählter Themen, Motive und Strukturen in Texten der aktuellen Literatur und anderer literarischer Epochen und Strömungen.",
+			"lessons": [
+				"d12-motive-vergleichen"
+			],
+			"status": "implemented",
+			"evidence": "The lesson investigates and compares the shaping of selected themes, motifs and structures in texts of current literature and other epochs and currents with a comparison workshop."
+		},
+		{
+			"id": "2.2.10",
+			"lb": 2,
+			"section": "2.2",
+			"position": 10,
+			"competence": "erweitern ihr literatur- und kulturhistorisches Orientierungswissen, indem sie die rezipierten Texte mit Werken anderer Künste, Kulturräume oder Fachgebiete in Beziehung setzen.",
+			"lessons": [
+				"d12-orientierungswissen-kuenste"
+			],
+			"status": "implemented",
+			"evidence": "The lesson extends literary and cultural-historical orientation knowledge by relating the read texts to works of other arts, cultural areas and subjects (music, painting, film, philosophy)."
+		},
+		{
+			"id": "2.2.11",
+			"lb": 2,
+			"section": "2.2",
+			"position": 11,
+			"competence": "setzen sich kritisch mit der literaturgeschichtlichen Epocheneinteilung sowie der Kanonisierung von Literatur auseinander.",
+			"lessons": [
+				"d12-epochen-kanon"
+			],
+			"status": "implemented",
+			"evidence": "The lesson critically examines epoch division as a scholarly construct and the canonisation of literature, including how canons form, change and exclude."
+		},
+		{
+			"id": "2.2.12",
+			"lb": 2,
+			"section": "2.2",
+			"position": 12,
+			"competence": "bewerten die ästhetische Qualität von Texten auf der Grundlage inhaltlicher, formaler, sprachlicher oder poetologischer Kriterien und überprüfen damit eigene Präferenzen und Qualitätsurteile. Sie berücksichtigen dabei die sich wandelnden Produktions- und Rezeptionsbedingungen.",
+			"lessons": [
+				"d12-aesthetische-qualitaet"
+			],
+			"status": "implemented",
+			"evidence": "The lesson evaluates the aesthetic quality of texts on content, formal, linguistic and poetological criteria, checks the learner's own preferences and quality judgements and considers changing production and reception conditions."
+		},
+		{
+			"id": "2.2.13",
+			"lb": 2,
+			"section": "2.2",
+			"position": 13,
+			"competence": "arbeiten gestaltend und gehen produktiv mit Sprache und Literatur um und vertiefen so ihr Textverständnis. Sie setzen dabei ggf. Medien ein.",
+			"lessons": [
+				"d12-gestaltend-produktiv"
+			],
+			"status": "supported",
+			"evidence": "The lesson models shaping and productive work with language and literature (rewriting, perspective change, scenic sketch) that deepens text understanding. The learner's own creative production stays outside the app."
+		},
+		{
+			"id": "2.2.14",
+			"lb": 2,
+			"section": "2.2",
+			"position": 14,
+			"competence": "lesen mindestens fünf Ganzschriften unterschiedlicher Gattungen, die repräsentativ über die Epochen verteilt sind und die aktuelle Literaturproduktion berücksichtigen. Die Lektüre einer der Ganzschriften kann durch die Rezeption einer Graphic Novel erfolgen oder durch die Analyse eines Films ersetzt werden.",
+			"lessons": [
+				"d12-ganzschriften-lektuere"
+			],
+			"status": "supported",
+			"evidence": "The lesson plans at least five complete works of different genres spread representatively across the epochs and including current literature; one may be replaced by a graphic novel or a film. Reading the complete works happens outside the app."
+		},
+		{
+			"id": "2.3.1",
+			"lb": 2,
+			"section": "2.3",
+			"position": 1,
+			"competence": "werten pragmatische Texte (z. B. literatur-, kunst-, medien-, sprachtheoretische oder philosophische Texte) zielgerichtet und differenziert aus, auch zum tieferen Verständnis literarischer Texte, und machen ihre Ergebnisse für den eigenen Erkenntnisprozess und das Verfassen eigener Texte nutzbar; sie erweitern so ihre Diskursfähigkeit.",
+			"lessons": [
+				"d12-theorietexte-diskurs"
+			],
+			"status": "implemented",
+			"evidence": "The lesson evaluates literary-, art-, media-, language-theoretical and philosophical texts purposefully and differentially, also for a deeper understanding of literary texts, and makes the results usable for the learner's own knowledge process and writing."
+		},
+		{
+			"id": "2.3.2",
+			"lb": 2,
+			"section": "2.3",
+			"position": 2,
+			"competence": "analysieren anspruchsvolle pragmatische Texte unterschiedlicher medialer Form, indem sie ihre Kenntnisse über Textsorten nutzen und den Zusammenhang von Inhalt, Intention, Adressat, Argumentationsweise und sprachlich-stilistischer Gestaltung verdeutlichen.",
+			"lessons": [
+				"d12-sachtext-analyse"
+			],
+			"status": "implemented",
+			"evidence": "The lesson analyses demanding pragmatic texts of different medial form using text-type knowledge and clarifies the connection of content, intention, addressee, argumentation and linguistic-stylistic shaping."
+		},
+		{
+			"id": "2.3.3",
+			"lb": 2,
+			"section": "2.3",
+			"position": 3,
+			"competence": "beurteilen die Qualität von Texten mit Blick auf Intention und Wirkung, ggf. auch hinsichtlich der gewählten Präsentationsform, und reflektieren deren Geltungsansprüche, kontextuelle Einbettungen und Deutungsmuster (z. B. Narrative, Framing, Agenda-Setting). Sie vergleichen kriteriengeleitet themengleiche Texte, diskutieren im Anschluss daran zentrale Aspekte kritisch, entwickeln so einen eigenen Standpunkt auf der Grundlage reflektierter Werthaltungen und setzen sich mit unterschiedlichen Welt- und Wertvorstellungen, auch in einer interkulturellen Perspektive, auseinander.",
+			"lessons": [
+				"d12-qualitaet-framing"
+			],
+			"status": "implemented",
+			"evidence": "The lesson judges text quality with a view to intention and effect, reflects claims to validity, contextual embeddings and interpretation patterns (narratives, framing, agenda-setting), compares same-topic texts by criteria and develops an own standpoint on reflected values."
+		},
+		{
+			"id": "2.4.1",
+			"lb": 2,
+			"section": "2.4",
+			"position": 1,
+			"competence": "nutzen unterschiedliche Medien für Informationsgewinnung und Meinungsbildung effizient, kritisch und verantwortungsbewusst und greifen zielgerichtet auf Angebote von Hochschulen und anderen Institutionen (z. B. Bibliotheken) zurück. Sie bewerten kriteriengeleitet und problembewusst die Qualität von auch digital vermittelten Informationen und deren Quellen.",
+			"lessons": [
+				"d12-medien-recherche-quellen"
+			],
+			"status": "implemented",
+			"evidence": "The lesson uses different media for information and opinion formation efficiently, critically and responsibly, targets offers of universities and libraries and evaluates the quality of digitally mediated information and sources by criteria."
+		},
+		{
+			"id": "2.4.2",
+			"lb": 2,
+			"section": "2.4",
+			"position": 2,
+			"competence": "diskutieren Vorzüge und Probleme der Mediengesellschaft sowie Konsequenzen der eigenen Mediennutzung, um als Produzierende und Konsumierende von Informationen mündig und reflektiert in der aktuellen Medienwelt handeln zu können.",
+			"lessons": [
+				"d12-mediengesellschaft-reflexion"
+			],
+			"status": "implemented",
+			"evidence": "The lesson discusses advantages and problems of the media society and consequences of the learner's own media use so that learners can act maturely and reflectively as producers and consumers of information."
+		},
+		{
+			"id": "2.4.3",
+			"lb": 2,
+			"section": "2.4",
+			"position": 3,
+			"competence": "analysieren und interpretieren Texte in auditiver, (audio-)visueller, szenischer, grafischer und multimedialer Erscheinungsform, auch hinsichtlich ihrer Intention und Wirkung und ggf. in ihrer kontextuellen Einbettung; sie entwickeln und überprüfen dazu Verstehensentwürfe bzw. Deutungshypothesen und beurteilen die inhaltliche, gestalterische und ggf. ästhetische Qualität.",
+			"lessons": [
+				"d12-film-multimediale-texte"
+			],
+			"status": "supported",
+			"evidence": "The lesson models the analysis and interpretation of auditory, audiovisual, scenic, graphic and multimedia texts with a storyboard workshop, develops and checks understanding hypotheses and judges content, shaping and aesthetic quality. Watching and hearing real films and recordings stays outside the app."
+		},
+		{
+			"id": "3.1.1",
+			"lb": 3,
+			"section": "3.1",
+			"position": 1,
+			"competence": "wenden die Grundformen schriftlicher Darstellung entsprechend der Schreibsituation bzw. dem Schreibziel sicher, selbstständig und kombiniert an und bewältigen damit auch komplexe Aufgabenstellungen.",
+			"lessons": [
+				"d12-grundformen-kombinieren"
+			],
+			"status": "implemented",
+			"evidence": "The lesson applies the basic forms of written representation (narrating, informing, arguing, describing) securely, independently and combined according to the writing situation and goal, and masters complex task settings."
+		},
+		{
+			"id": "3.1.2",
+			"lb": 3,
+			"section": "3.1",
+			"position": 2,
+			"competence": "verfassen kohärente Texte, indem sie klare inhaltlich-semantische sowie gedanklich-logische Zusammenhänge herstellen und dabei auch verschiedene sprachliche Mittel der Textkohäsion einsetzen; die Schülerinnen und Schüler stellen komplexe Sachverhalte und Positionen adäquat dar. Sie verwenden reichhaltigen Wortschatz, differenzierte Fachsprache, variable Syntax, geeignete sprachliche Ausdrucksformen und vielfältige unterschiedliche sprachlich-stilistische Mittel adressatengerecht bzw. dem Schreibziel entsprechend.",
+			"lessons": [
+				"d12-kohaerenz-kohaesion"
+			],
+			"status": "implemented",
+			"evidence": "The lesson writes coherent texts with clear content-semantic and thought-logical connections, uses means of text cohesion, rich vocabulary, differentiated subject language, variable syntax and varied stylistic devices addressee-appropriately."
+		},
+		{
+			"id": "3.1.3",
+			"lb": 3,
+			"section": "3.1",
+			"position": 3,
+			"competence": "verfassen eigenständig strukturierte Mitschriften auch in formalisierter Form, z. B. von längeren gesprochenen bzw. (audio-)visuellen Beiträgen oder Diskussionen.",
+			"lessons": [
+				"d12-mitschrift-struktur"
+			],
+			"status": "supported",
+			"evidence": "The lesson models independent structured notes, also in formalised form, of longer spoken or audiovisual contributions and discussions. Taking notes live while listening stays in class."
+		},
+		{
+			"id": "3.1.4",
+			"lb": 3,
+			"section": "3.1",
+			"position": 4,
+			"competence": "arbeiten mit Belegen und Zitaten aus ausgewerteten Texten und Materialien inhaltlich zielführend und reflektiert, sprachlich sicher und abwechslungsreich sowie methodisch korrekt. Sie geben Quellen dem Zieltext und den wissenschaftlichen Standards gemäß an.",
+			"lessons": [
+				"d12-exzerpt-zitate-quellen"
+			],
+			"status": "implemented",
+			"evidence": "The lesson works with evidence and quotations from evaluated texts and materials purposefully and reflectively, linguistically secure and varied and methodically correct, and gives sources according to the target text and scholarly standards."
+		},
+		{
+			"id": "3.1.5",
+			"lb": 3,
+			"section": "3.1",
+			"position": 5,
+			"competence": "setzen Textverarbeitungs- und Präsentationsprogramme gewandt ein (z. B. beim Verfassen und Überarbeiten von Texten sowie beim Darstellen von Arbeitsergebnissen).",
+			"lessons": [
+				"d12-textverarbeitung-digital"
+			],
+			"status": "supported",
+			"evidence": "The lesson weighs word-processing and presentation programs for writing, revising and presenting results and plans their skilled use. Operating the software stays outside the app."
+		},
+		{
+			"id": "3.2.1",
+			"lb": 3,
+			"section": "3.2",
+			"position": 1,
+			"competence": "konzipieren adressatengerechte und durchdacht strukturierte Texte mit einer geeigneten thematischen Entfaltung, indem sie adäquate Schreibstrategien eigenständig oder im Team nutzen. Sie bilden die Struktur ihrer Texte ab, indem sie unterschiedliche formale Gliederungssysteme verwenden (z. B. numerische oder alphanumerische Gliederung), die sie sprachlich-stilistisch sicher gestalten.",
+			"lessons": [
+				"d12-planen-gliederung"
+			],
+			"status": "implemented",
+			"evidence": "The lesson conceives addressee-appropriate, thoughtfully structured texts with suitable thematic development using writing strategies, and maps the structure with different formal outlining systems (numeric, alphanumeric) shaped linguistically and stylistically."
+		},
+		{
+			"id": "3.2.2",
+			"lb": 3,
+			"section": "3.2",
+			"position": 2,
+			"competence": "wählen für das Schreibziel geeignete thematische Entfaltungen und setzen sie entsprechend der jeweiligen Schreibsituation reflektiert und textsortengerecht ein (z. B. das Verknüpfen von Informieren, Argumentieren und Erzählen beim kommentierenden und essayistischen Schreiben oder das Verknüpfen von Informieren und Argumentieren beim Interpretieren).",
+			"lessons": [
+				"d12-thematische-entfaltung"
+			],
+			"status": "implemented",
+			"evidence": "The lesson chooses thematic developments fitting the writing goal and uses them reflectively and text-type-appropriately, e.g. linking informing, arguing and narrating in commenting and essayistic writing or informing and arguing in interpretation."
+		},
+		{
+			"id": "3.2.3",
+			"lb": 3,
+			"section": "3.2",
+			"position": 3,
+			"competence": "verfassen auf der Basis eigener Kenntnisse und unterschiedlicher, auch selbst recherchierter Materialien informierende Texte über domänenspezifische Themen. Sie definieren dabei Begriffe, erklären Sachverhalte, formulieren ihren Text dem Schreibziel, dem Adressatenbezug, der Textsorte und ggf. dem Schreibanlass entsprechend und gelangen so zu einer eigenständigen und kohärenten Darstellung.",
+			"lessons": [
+				"d12-informieren-definieren"
+			],
+			"status": "implemented",
+			"evidence": "The lesson writes informing texts on domain-specific topics from own knowledge and different, also self-researched materials, defines terms, explains facts and reaches an independent coherent presentation fitting goal, addressee, text type and occasion."
+		},
+		{
+			"id": "3.2.4",
+			"lb": 3,
+			"section": "3.2",
+			"position": 4,
+			"competence": "analysieren anspruchsvolle pragmatische Texte, indem sie über Inhalt, Struktur, argumentative Gestaltung und Besonderheiten von Sprache und Stil informieren, wobei sie Überlegungen zu einzelnen Aspekten sowie zu deren Zusammenwirken, zum Adressatenbezug, ggf. zur kontextuellen Einbettung, sowie zur Intention argumentativ erläutern, auch im Vergleich zu anderen Texten, und so ihr Verständnis des Textes darlegen.",
+			"lessons": [
+				"d12-sachtextanalyse-schreiben"
+			],
+			"status": "implemented",
+			"evidence": "The lesson writes analyses of demanding pragmatic texts informing on content, structure, argumentative shaping and peculiarities of language and style, explaining considerations on single aspects and their interaction, addressee reference, contextual embedding and intention argumentatively, also in comparison."
+		},
+		{
+			"id": "3.2.5",
+			"lb": 3,
+			"section": "3.2",
+			"position": 5,
+			"competence": "interpretieren anspruchsvolle literarische Texte, indem sie über Inhalt, Aufbau und Besonderheiten von Sprache und Stil sowie gattungsspezifische Gestaltungsmittel differenziert informieren, eine Deutungshypothese formulieren und diese begründen, wobei sie Überlegungen zu einzelnen Aspekten sowie zu deren Zusammenwirken argumentativ erläutern. Sie beziehen geeignetes Kontextwissen ein und vergleichen mithilfe von passenden Untersuchungskriterien gegebene oder selbst gewählte literarische Texte (z. B. auch Film, Graphic Novel) differenziert miteinander, auch unter Heranziehung zusätzlicher Materialien.",
+			"lessons": [
+				"d12-literatur-interpretieren"
+			],
+			"status": "implemented",
+			"evidence": "The lesson writes interpretations of demanding literary texts informing differentially on content, structure, language, style and genre-specific devices, formulating and grounding a interpretation hypothesis, explaining aspects argumentatively, including context knowledge and comparing texts by suitable criteria."
+		},
+		{
+			"id": "3.2.6",
+			"lb": 3,
+			"section": "3.2",
+			"position": 6,
+			"competence": "verfassen argumentierende Texte, indem sie sich textbezogen oder materialgestützt mit komplexen, domänenspezifischen Themen in erörternden, kommentierenden oder essayistischen Formen differenziert auseinandersetzen, ggf. adressatenbezogen. Sie strukturieren ihre Texte dem Schreibauftrag gemäß linear, antithetisch, aspektorientiert oder assoziativ, achten bei der Argumentation auf einen logischen Zusammenhang und Textkohärenz, variieren sinnvoll die Verwendung verschiedener Argumentationstypen und berücksichtigen dabei Stichhaltigkeit und Plausibilität der Argumente. Sie vermeiden Verallgemeinerungen, Fehlschlüsse und Pauschalurteile, gehen auf Gegenargumente ein, nehmen Einräumungen vor und formulieren, je nach Schreibauftrag abwägend, Schlussfolgerungen, in denen der eigene Standpunkt ersichtlich wird.",
+			"lessons": [
+				"d12-eroertern-kommentar-essay"
+			],
+			"status": "implemented",
+			"evidence": "The lesson writes arguing texts on complex domain-specific topics in discursive, commenting or essayistic forms, structured linear, antithetic, aspect-oriented or associative, with logical connection and text coherence, varied argumentation types, checked validity, counter-arguments, concessions and a weighing conclusion with an own standpoint."
+		},
+		{
+			"id": "3.3.1",
+			"lb": 3,
+			"section": "3.3",
+			"position": 1,
+			"competence": "beurteilen, überarbeiten und gestalten eigene und fremde Texte kriteriengeleitet selbstständig, auch mit Blick auf das Schreibziel – ggf. auch kollaborativ, z. B. in digitalen Kontexten –, achten besonders auf den inhaltlich-semantischen und gedanklich-logischen Zusammenhang sowie die sprachliche Korrektheit, stilistische Gewandtheit und Präzision der Darstellung.",
+			"lessons": [
+				"d12-ueberarbeiten-kriterien"
+			],
+			"status": "implemented",
+			"evidence": "The lesson judges, revises and shapes own and foreign texts criterion-guided and independently with a view to the writing goal, attending to content-semantic and thought-logical connection, linguistic correctness, stylistic skill and precision."
+		},
+		{
+			"id": "3.3.2",
+			"lb": 3,
+			"section": "3.3",
+			"position": 2,
+			"competence": "nutzen beim Überarbeiten von Texten geeignete (auch digitale) Methoden; sie überarbeiten Texte, auch im Team, und reflektieren Überarbeitungsprozesse mit Blick auf die Verbesserung der Schreibprodukte.",
+			"lessons": [
+				"d12-ueberarbeiten-team-digital"
+			],
+			"status": "supported",
+			"evidence": "The lesson models suitable (also digital) revision methods and reflects revision processes with a view to improving the writing product. Revising in the team and in digital contexts stays in class."
+		},
+		{
+			"id": "4.1.1",
+			"lb": 4,
+			"section": "4.1",
+			"position": 1,
+			"competence": "untersuchen und reflektieren Aspekte des gegenwärtigen Sprachgebrauchs, indem sie sich z. B. mit Sprachvarietäten, Mehrsprachigkeit und Sprachenvielfalt sowie Spracherwerb auseinandersetzen, und vertiefen so ihr Sprachbewusstsein.",
+			"lessons": [
+				"d12-varietaeten-mehrsprachigkeit"
+			],
+			"status": "implemented",
+			"evidence": "The lesson investigates and reflects aspects of current language use through language varieties, multilingualism and language diversity and language acquisition, deepening language awareness."
+		},
+		{
+			"id": "4.1.2",
+			"lb": 4,
+			"section": "4.1",
+			"position": 2,
+			"competence": "ziehen sprachphilosophische Erkenntnisse und Positionen zur Analyse von Sprache und Kommunikation heran und reflektieren Zusammenhänge von Sprache, Wirklichkeit und Denken sowie die Bedeutung der Sprache für die individuelle und gemeinschaftliche Identitätsbildung.",
+			"lessons": [
+				"d12-sprachphilosophie"
+			],
+			"status": "implemented",
+			"evidence": "The lesson draws on language-philosophical findings and positions (Humboldt, Nietzsche, Wittgenstein) to analyse language and communication and reflects the connections of language, reality and thought and the meaning of language for individual and collective identity formation."
+		},
+		{
+			"id": "4.1.3",
+			"lb": 4,
+			"section": "4.1",
+			"position": 3,
+			"competence": "untersuchen und reflektieren auf der Basis kommunikationstheoretischer Grundlagen das Gelingen bzw. Misslingen von Kommunikation. Die Schülerinnen und Schüler analysieren und bewerten verbale, paraverbale und nonverbale Gestaltungsmittel in ihrem Zusammenspiel, identifizieren Signale für Macht- und Dominanzverhältnisse und bewerten sprachliche Handlungen kriterienorientiert in authentischen und fiktiven Kommunikationssituationen.",
+			"lessons": [
+				"d12-kommunikation-macht"
+			],
+			"status": "implemented",
+			"evidence": "The lesson investigates the success and failure of communication on communication-theoretical grounds, analyses and evaluates verbal, paraverbal and nonverbal devices in their interaction, identifies signals of power and dominance and evaluates linguistic actions criterion-oriented in authentic and fictional situations."
+		},
+		{
+			"id": "4.1.4",
+			"lb": 4,
+			"section": "4.1",
+			"position": 4,
+			"competence": "analysieren persuasive und manipulative Strategien und Mechanismen in öffentlichen, auch digitalen Bereichen und bewerten diese kritisch.",
+			"lessons": [
+				"d12-manipulation-persuasion"
+			],
+			"status": "implemented",
+			"evidence": "The lesson analyses persuasive and manipulative strategies and mechanisms in public, also digital areas and evaluates them critically."
+		},
+		{
+			"id": "4.1.5",
+			"lb": 4,
+			"section": "4.1",
+			"position": 5,
+			"competence": "untersuchen und reflektieren die Beschaffenheit und Strukturierung von Texten, insbesondere deren sprachlich-stilistische Gestaltung in unterschiedlichen Medien, und wenden ihre Erkenntnisse für die eigene Textproduktion an.",
+			"lessons": [
+				"d12-textgestaltung-medien"
+			],
+			"status": "implemented",
+			"evidence": "The lesson investigates and reflects the constitution and structuring of texts, especially their linguistic-stylistic shaping in different media, and applies the findings to the learner's own text production."
+		},
+		{
+			"id": "4.2.1",
+			"lb": 4,
+			"section": "4.2",
+			"position": 1,
+			"competence": "beschreiben und reflektieren Sprache als dynamisches System, als Mittel der Darstellung und Verständigung und vertiefen so ihr Sprachwissen und Sprachbewusstsein.",
+			"lessons": [
+				"d12-sprache-system-wandel"
+			],
+			"status": "implemented",
+			"evidence": "The lesson describes and reflects language as a dynamic system and as a means of representation and communication, deepening language knowledge and language awareness through language change."
+		},
+		{
+			"id": "4.2.2",
+			"lb": 4,
+			"section": "4.2",
+			"position": 2,
+			"competence": "erläutern komplexe sprachliche Strukturen und Bedeutungen auf der Basis ihrer Kenntnisse im Bereich der Grammatik und der Semantik (u. a. Konnotation und Denotation, Bedeutungsnuancen), um ihr Sprachwissen zu vertiefen und um Texte zu analysieren bzw. zu erschließen und eigene Texte zu produzieren.",
+			"lessons": [
+				"d12-grammatik-semantik"
+			],
+			"status": "implemented",
+			"evidence": "The lesson explains complex linguistic structures and meanings on the basis of grammar and semantics knowledge (including connotation and denotation, meaning nuances) to deepen language knowledge and to analyse and unlock texts and produce own texts."
+		},
+		{
+			"id": "4.2.3",
+			"lb": 4,
+			"section": "4.2",
+			"position": 3,
+			"competence": "verwenden und reflektieren unterschiedliche Formen der Verdichtung und Abstrahierung sowie deren Funktion.",
+			"lessons": [
+				"d12-verdichtung-abstrahierung"
+			],
+			"status": "implemented",
+			"evidence": "The lesson uses and reflects different forms of condensation and abstraction (nominalisation, compounding, summarising) and their function."
+		},
+		{
+			"id": "4.2.4",
+			"lb": 4,
+			"section": "4.2",
+			"position": 4,
+			"competence": "erweitern ihren aktiven und passiven Wortschatz und ihr Ausdrucksvermögen, indem sie sich mit anspruchsvollen literarischen und pragmatischen, auch wissenschaftlichen Texten auseinandersetzen und auf Nachschlagewerke zurückgreifen.",
+			"lessons": [
+				"d12-wortschatz-nachschlagewerke"
+			],
+			"status": "implemented",
+			"evidence": "The lesson extends active and passive vocabulary and expressive power through demanding literary, pragmatic and scholarly texts and by using reference works (DWDS)."
+		},
+		{
+			"id": "4.3.1",
+			"lb": 4,
+			"section": "4.3",
+			"position": 1,
+			"competence": "wenden ihr grammatikalisches und orthografisches Regelwissen, Rechtschreibstrategien bzw. Methoden der Fehleranalyse sicher und systematisch für die korrekte Gestaltung von Texten an und beheben individuelle orthografische Schwierigkeiten, auch unter Zuhilfenahme digitaler Werkzeuge.",
+			"lessons": [
+				"d12-rechtschreibung-normen"
+			],
+			"status": "implemented",
+			"evidence": "The lesson applies grammatical and orthographic rule knowledge, spelling strategies and error-analysis methods securely and systematically for correct text shaping and resolves individual orthographic difficulties, also with digital tools."
+		},
+		{
+			"id": "4.3.2",
+			"lb": 4,
+			"section": "4.3",
+			"position": 2,
+			"competence": "reflektieren die Bedeutung sprachlicher Normen in unterschiedlichen Kontexten, z. B. die der orthografischen und formalsprachlichen Kompetenz für die Studierfähigkeit.",
+			"lessons": [
+				"d12-rechtschreibung-normen"
+			],
+			"status": "implemented",
+			"evidence": "The lesson reflects the meaning of linguistic norms in different contexts, e.g. the meaning of orthographic and formal-language competence for the ability to study."
+		}
+	],
+	"optional_lessons": []
+}

@@ -79,6 +79,37 @@
       ],
       "note": "Gemeinsames Fach der Mittelschule: Über Biologie, Chemie und Physik erreichst du dasselbe Lernangebot.",
       "source": "https://www.gesetze-bayern.de/Content/Document/BayMSO-ANL_1"
+    },
+    {
+      "id": "gpug-fos",
+      "name": "Geschichte/Politik und Gesellschaft",
+      "glyph": "GPuG",
+      "school": "fos",
+      "grades": [
+        13
+      ],
+      "paths": [
+        "geschichte",
+        "pug"
+      ],
+      "note": "Gemeinsames Fach in Jahrgangsstufe 13 der Fachoberschule. Beide Fachpfade führen zum selben Lernangebot.",
+      "source": "https://www.gesetze-bayern.de/Content/Document/BayFOBOSO-ANL_1"
+    },
+    {
+      "id": "gpug-bos",
+      "name": "Geschichte/Politik und Gesellschaft",
+      "glyph": "GPuG",
+      "school": "bos",
+      "grades": [
+        12,
+        13
+      ],
+      "paths": [
+        "geschichte",
+        "pug"
+      ],
+      "note": "Gemeinsames Fach in den Jahrgangsstufen 12 und 13 der Berufsoberschule. Beide Fachpfade führen zum selben Lernangebot.",
+      "source": "https://www.gesetze-bayern.de/Content/Document/BayFOBOSO-ANL_1"
     }
   ],
   "kein_unterricht": [
@@ -234,6 +265,13 @@
       "grade": 11,
       "school": "fos",
       "note": "In der Stundentafel der bayerischen Fachoberschule (FOBOSO, Anlage 1) wird in Jahrgangsstufe 11 Geschichte unterrichtet; Politik und Gesellschaft folgt erst in Jahrgangsstufe 12 und in Jahrgangsstufe 13 als Kombinationsfach Geschichte/Politik und Gesellschaft.",
+      "source": "https://www.gesetze-bayern.de/Content/Document/BayFOBOSO-ANL_1"
+    },
+    {
+      "fach": "geschichte",
+      "grade": 12,
+      "school": "fos",
+      "note": "In Jahrgangsstufe 12 der Fachoberschule steht Politik und Gesellschaft auf dem Stundenplan. Geschichte ist das Fach der Jahrgangsstufe 11. In Jahrgangsstufe 13 gehören beide zum Kombifach.",
       "source": "https://www.gesetze-bayern.de/Content/Document/BayFOBOSO-ANL_1"
     }
   ],
@@ -751,6 +789,50 @@
       "desc": "Kartogramme, Dreiecksdiagramme, Bevölkerungspyramiden, Globalisierung und Lieferketten sowie die Großräume USA, Russland, China und Australien/Ozeanien mit fünf Natural-Earth-Karten, 18 dreiteiligen Entdeckerbildern und zehn Live-Modellen erkunden. Mit Aufgaben auf zwei Niveaus und 56 ZAM-Karten nach LehrplanPLUS Bayern."
     },
     {
+      "id": "geographie-gymnasium-12",
+      "app": "geographie-gymnasium-12",
+      "version": "0.0",
+      "title": "Geographie 12",
+      "fach": "geographie",
+      "grade": 12,
+      "school": "gymnasium",
+      "zweige": "Grundlegendes (gA) und erhöhtes Anforderungsniveau (eA)",
+      "lessons": 28,
+      "cards": 56,
+      "lang": ["de"],
+      "gebiete": [
+        "Geographische Arbeitstechniken",
+        "Klima und Klimawandel",
+        "Mensch und Umwelt in den Tropen",
+        "Subpolare und polare Räume",
+        "Ressourcen in Europa",
+        "Hochgebirgsräume",
+        "Naturgefahren und Risikomanagement"
+      ],
+      "desc": "Geographie in der 12. Klasse Gymnasium Bayern. Klima, Tropen, Polargebiete, Ressourcen und Naturgefahren mit Karten, zwölf Modellen, Aufgaben auf zwei Übungsstufen und 56 ZAM-Karten. 21 Lektionen im grundlegenden und 28 im erhöhten Anforderungsniveau."
+    },
+    {
+      "id": "geographie-gymnasium-13",
+      "app": "geographie-gymnasium-13",
+      "version": "0.0",
+      "title": "Geographie 13",
+      "fach": "geographie",
+      "grade": 13,
+      "school": "gymnasium",
+      "zweige": "Grundlegendes (gA) und erhöhtes Anforderungsniveau (eA)",
+      "lessons": 33,
+      "cards": 66,
+      "lang": ["de"],
+      "gebiete": [
+        "Geographische Arbeitstechniken",
+        "Weltwirtschaft und Tourismus",
+        "Ressourcen und nachhaltige Entwicklung",
+        "Bevölkerung und Migration",
+        "Stadtentwicklung und urbane Räume"
+      ],
+      "desc": "Wie hängen Welthandel, Energie, Migration und Stadtentwicklung zusammen? Erkunde Karten und zwölf Modelle, prüfe Fallbeispiele und übe mit 66 ZAM-Karten. 21 Lektionen im grundlegenden und 33 im erhöhten Anforderungsniveau."
+    },
+    {
       "id": "geographie-gymnasium-7",
       "app": "geographie-gymnasium-7",
       "version": "0.0",
@@ -1015,6 +1097,35 @@
         "Make learning work"
       ],
       "desc": "46 Lektionen für Englisch 11 (ein Lehrplan für beide Fremdsprachenfolgen): anspruchsvolle Kommunikation, Sprachmittlung, Gerund/Partizip, Aspekt, Relativsätze und Emphase; koloniales Erbe, Commonwealth, Kanada, Indien, Südafrika und Black Lives Matter; Weltstädte, Industrialisierung, Globalisierung und Digitalisierung; Text-, Film- und Medienanalyse, World Englishes und Visionen der Zukunft. Mit 138 Werkstattzielen, lokalen Aufgaben und 93 ZAM-Karten. LehrplanPLUS Bayern."
+    },
+    {
+      "id": "englisch-gymnasium-12",
+      "app": "englisch-gymnasium-12",
+      "version": "0.0",
+      "title": "Englisch 12/13",
+      "fach": "englisch",
+      "grade": 12,
+      "grades": [
+        12,
+        13
+      ],
+      "school": "gymnasium",
+      "zweige": "Grundlegendes (gA) und erhöhtes Anforderungsniveau (eA)",
+      "lessons": 58,
+      "cards": 116,
+      "lang": [
+        "de",
+        "en"
+      ],
+      "gebiete": [
+        "Communicate with precision",
+        "Shape language and register",
+        "Meet other perspectives",
+        "Analyse texts and media",
+        "Work on your language",
+        "Topics of the two years"
+      ],
+      "desc": "58 Lektionen für Englisch 12 und 13 (ein gemeinsamer Fachlehrplan, grundlegendes und erhöhtes Anforderungsniveau): Hören, Lesen, Sprechen, Schreiben und Sprachmittlung; Wortschatz, Grammatik, Intonation und Orthographie; interkulturelle Kompetenzen; Text- und Medienanalyse; methodische Kompetenzen; Themengebiete wie Irland, Nigeria, Kultur, Umwelt, Politik, Medien und Literatur. Mit 174 Werkstattzielen, lokalen Aufgaben und 116 ZAM-Karten. LehrplanPLUS Bayern."
     },
     {
       "id": "englisch-2fs-gymnasium-6",
@@ -1331,6 +1442,58 @@
         "Themen und kulturelle Identität"
       ],
       "desc": "Französisch 11 am Gymnasium für die 1. und 2. Fremdsprache: 56 Lektionen zu anspruchsvoller Kommunikation, Bewerbung, gérondif, Pronomen, Relativsätzen, Text- und Medienanalyse, Belgien, Brüssel, Europa, Umwelt, Digitalisierung, Jugendroman, Comics und kultureller Identität in Film, Musik und Bildender Kunst. Mit 112 ZAM-Karten und genehmigter Kartierungsdokumentation. LehrplanPLUS Bayern."
+    },
+    {
+      "id": "franzoesisch-gymnasium-12",
+      "app": "franzoesisch-gymnasium-12",
+      "version": "0.1",
+      "title": "Français 12 (gA, eA, spät beginnend)",
+      "fach": "franzoesisch",
+      "grade": 12,
+      "school": "gymnasium",
+      "zweige": "gA 1.–3. Fremdsprache, eA und gA spät beginnende Fremdsprache",
+      "lessons": 59,
+      "cards": 118,
+      "lang": [
+        "de",
+        "fr"
+      ],
+      "gebiete": [
+        "Verstehen, sprechen, schreiben und Sprachmittlung",
+        "Grammatik und sprachliche Mittel",
+        "Interkulturelle Kompetenzen",
+        "Texte und Medien",
+        "Methodische Kompetenzen",
+        "Gesellschaft, Geschichte und Frankophonie",
+        "Literatur, Film, Musik und Medien"
+      ],
+      "desc": "Französisch 12 am Gymnasium in drei Tracks: gA für die 1. bis 3. Fremdsprache, eA und gA spät beginnend. 59 Lektionen zu authentischer Kommunikation, Sprachmittlung, Grammatikwissen, Interkulturalität, komplexen Texten und Medien, Grand Paris, laïcité, deutsch-französischer Geschichte, Francophonie, Québec, Wirtschaft, Nachhaltigkeit, KI, Literatur, Film und Musik. 240 wörtlich geprüfte LehrplanPLUS-Zeilen, 118 ZAM-Karten und freigegebene A2/C2-Kartierungsdokumentation."
+    },
+    {
+      "id": "franzoesisch-gymnasium-13",
+      "app": "franzoesisch-gymnasium-13",
+      "version": "0.0",
+      "title": "Français 13 (gA, eA, spät beginnend)",
+      "fach": "franzoesisch",
+      "grade": 13,
+      "school": "gymnasium",
+      "zweige": "gA 1.–3. Fremdsprache, eA und gA spät beginnende Fremdsprache",
+      "lessons": 51,
+      "cards": 102,
+      "lang": [
+        "de",
+        "fr"
+      ],
+      "gebiete": [
+        "Abiturkompetenzen: verstehen, debattieren, kommentieren, mitteln",
+        "Grammatik für Stil",
+        "Wortschatz, Rechtschreibung und Aussprache",
+        "Interkulturelle Kompetenzen",
+        "Literatur- und Filmanalyse",
+        "Sprachreflexion und Methoden",
+        "Ve République, Geschichte, Francophonie, Québec und Normandie"
+      ],
+      "desc": "Französisch im Abiturjahr am Gymnasium in drei Tracks: gA und eA nach dem gemeinsamen Plan 12/13, dazu gA spät beginnend nach dem Plan 13. 51 Lektionen zu Implizitem in Hör- und Lesetexten, Debatte, Kommentar und Mediation, Subjonctif, Concordance des temps, Gérondif und Passiv mit Übungsrunden, Register und Varietäten, Menschenrechten und laïcité, Erzähl- und Filmanalyse, Franglais und Sprachlenkung, Ve République, Revolution, Kriegen und Résistance, deutsch-französischer Versöhnung, Francophonie und Négritude, Québec, Normandie, Arbeit, Medien, Molière, Voltaire und Verlaine. 236 wörtlich geprüfte LehrplanPLUS-Zeilen und 102 ZAM-Karten."
     },
     {
       "id": "franzoesisch-gymnasium-6",
@@ -1808,6 +1971,55 @@
       "desc": "Chemie 11 im NTG: Nachweise und Titrationen in Lebensmitteln, Dünnschichtchromatographie, Polarimetrie, Chiralität und Fischer-Projektion, Kohlenhydrate, Fette, Proteine, Verdauung und Enzyme, Ernährung bewerten; dazu Magensäure, Protonenpumpen-Hemmer, Antazida, Verdauungshilfen sowie Schmerzmittel von der Kondensation über Retrosynthese und ASS-Analyse bis zur COX-Hemmung und Darreichungsform. 31 Lektionen mit interaktiven Modellen, Aufgaben auf zwei Stufen und 94 ZAM-Karten. LehrplanPLUS Bayern."
     },
     {
+      "id": "chemie-gymnasium-12",
+      "app": "chemie-gymnasium-12",
+      "version": "0.0",
+      "title": "Chemie 12",
+      "fach": "chemie",
+      "grade": 12,
+      "school": "gymnasium",
+      "zweige": "Grundlegendes und erhöhtes Anforderungsniveau (gA: 32 Lektionen · eA: 44 Lektionen; LB 1–8)",
+      "lessons": 44,
+      "cards": 132,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Wie Chemikerinnen und Chemiker denken und arbeiten",
+        "Atombau und koordinative Bindung",
+        "Analytik",
+        "Chemische Bindung",
+        "Kohlenwasserstoffe – Energieträger und Reaktionspartner",
+        "Reaktionsgeschwindigkeit – Ermittlung und Deutung auf Teilchenebene",
+        "Chemisches Gleichgewicht – Reversible Reaktion und dynamisches Gleichgewicht",
+        "Redoxgleichgewichte – Energetik und technische Anwendung"
+      ],
+      "desc": "Chemie 12 am bayerischen Gymnasium (gA und eA): Erkenntnisweg und Nachhaltigkeit, Quantenzahlen, Übergangsmetalle und eA-Komplexe, Ionen- und Gruppennachweise, DC/GC, Manganometrie, EDTA-Titration und Fotometrie (eA), Orbitalmodell (LCAO, MO-Schemata, Hybridisierung) und Stoffklassen, Kohlenwasserstoffe, Kalorimetrie, Satz von Hess, SR/AE, Aromaten/SEAr/SN (eA), Kinetik, chemisches Gleichgewicht und Löslichkeitsprodukt (eA) sowie Elektrochemie, Nernst (eA), Entropie und Gibbs-Helmholtz. 44 Lektionen (32 gA + 12 eA) mit interaktiven SVG-Laboren, Aufgaben auf zwei Stufen und 132 ZAM-Karten. LehrplanPLUS Bayern."
+    },
+    {
+      "id": "chemie-gymnasium-13",
+      "app": "chemie-gymnasium-13",
+      "version": "0.0",
+      "title": "Chemie 13",
+      "fach": "chemie",
+      "grade": 13,
+      "school": "gymnasium",
+      "zweige": "Grundlegendes und erhöhtes Anforderungsniveau (gA: 28 Lektionen · eA: 39 Lektionen, LB 1–5)",
+      "lessons": 39,
+      "cards": 82,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Wie Chemikerinnen und Chemiker denken und arbeiten",
+        "Farbigkeit und Farbstoffe",
+        "Säure-Base-Gleichgewichte – Quantitative Analytik und deren Anwendung",
+        "Natürliche und synthetische Makromoleküle",
+        "Energie und Nachhaltigkeit"
+      ],
+      "desc": "Warum sehen wir Farben? Wie funktioniert ein Puffer? Vergleiche Spektren, untersuche Titrationskurven und entdecke, wie Proteine, Kunststoffe und Energiespeicher funktionieren. Mit 39 Lektionen und 82 ZAM-Karten für das bayerische Gymnasium."
+    },
+    {
       "id": "chemie-fos-11",
       "app": "chemie-fos-11",
       "version": "0.0",
@@ -1821,6 +2033,21 @@
       "lang": ["de"],
       "gebiete": ["Wie Chemiker denken und arbeiten", "Aufbau des Periodensystems", "Salze und Ionenbindung", "Molekulare Stoffe und Elektronenpaarbindung", "Stöchiometrie", "Säure-Base-Reaktionen", "Biomoleküle", "Chemisches Praktikum"],
       "desc": "Chemie der 11. Klasse an der Fachoberschule nach den drei Fachlehrplänen für Technik, ABU und Sozialwesen: Isotope, Energiestufen und Orbitale, Salzbildung als Redoxreaktion, Verhältnisformeln und Ionengitter, Elektrolyse und Akku, Valenzstrichformeln, EPA-Modell, Polarität und Wasserstoffbrücken; dazu Stöchiometrie und Chemisches Praktikum (Ölfleckversuch, Ionennachweise, Titration) für T und ABU, Fette, Seifen, Proteine und Kohlenhydrate für S. 49 Lektionen (T 43, ABU 41, S 36) mit 49 Modellen, Aufgaben auf zwei Stufen und 147 ZAM-Karten. LehrplanPLUS Bayern."
+    },
+    {
+      "id": "chemie-fos-12",
+      "app": "chemie-fos-12",
+      "version": "0.0",
+      "title": "Chemie 12",
+      "fach": "chemie",
+      "grade": 12,
+      "school": "fos",
+      "zweige": "Technik (T) und Agrarwirtschaft, Bio- und Umwelttechnologie (ABU)",
+      "lessons": 38,
+      "cards": 114,
+      "lang": ["de"],
+      "gebiete": ["Wie Chemiker denken und arbeiten", "Funktionelle Gruppen und Reaktionsmechanismen der organischen Chemie", "Reaktionsgeschwindigkeit und chemisches Gleichgewicht", "Redoxreaktionen und Elektrochemie"],
+      "desc": "Chemie der 12. Klasse an der Fachoberschule nach den beiden Fachlehrplänen für Technik und ABU: Gefahrstoffe und Erkenntnisweg, Stoff- und Teilchenebene, Formelsprache und Quellenbewertung; funktionelle Gruppen, Nomenklatur, Halogenierung, Acidität und Ester; Reaktionsgeschwindigkeit, Katalyse, chemisches Gleichgewicht, Massenwirkungsgesetz, Säure-Base-Gleichgewichte und pH-Wert; Oxidationszahlen, Redoxteilgleichungen, Nachweise, Korrosion, Spannungsreihe, galvanische Zellen und Batterien. 38 Lektionen (T 31, ABU 38) mit 38 Modellen, Aufgaben auf zwei Stufen und 114 ZAM-Karten. LehrplanPLUS Bayern."
     },
     {
       "id": "physik-gymnasium-10",
@@ -1840,7 +2067,7 @@
     {
       "id": "physik-gymnasium-11",
       "app": "physik-gymnasium-11",
-      "version": "0.0",
+      "version": "0.1",
       "title": "Physik 11",
       "fach": "physik",
       "grade": 11,
@@ -1880,6 +2107,29 @@
       "desc": "Statische Felder, geladene Teilchen, Induktion, Schwingkreise, Wechselstrom, elektromagnetische Wellen und Beugung in 21 Lektionen für gA sowie 42 Lektionen (inklusive experimentelle Methoden) für eA. Mit 42 Live-SVG-Modellen, Rechenaufgaben auf zwei Stufen, Formelsammlung, Versuchsnotizbuch und 126 ZAM-Karten. LehrplanPLUS Bayern."
     },
     {
+      "id": "physik-gymnasium-13",
+      "app": "physik-gymnasium-13",
+      "version": "0.0",
+      "title": "Physik 13",
+      "fach": "physik",
+      "grade": 13,
+      "school": "gymnasium",
+      "zweige": "Grundlegendes (gA) und erhöhtes Anforderungsniveau (eA)",
+      "lessons": 50,
+      "cards": 150,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Grundideen der Quantenphysik",
+        "Ein Atommodell der Quantenphysik",
+        "Strukturuntersuchungen zum Aufbau der Materie",
+        "Kernphysik",
+        "Experimentelles Arbeiten (eA)"
+      ],
+      "desc": "Quantenobjekte Elektron und Photon, Wellenfunktion und Messprozess, Potentialtopf und Orbitale, Spektren und Franck-Hertz-Versuch, Standardmodell, Kernmodell, Radioaktivität, Strahlenschutz und Kernreaktor in 29 Lektionen für gA sowie 49 Lektionen (inklusive experimentellem Arbeiten) für eA. Mit 50 Live-SVG-Modellen, Rechenaufgaben auf zwei Stufen, Formelsammlung, Versuchsnotizbuch und 150 ZAM-Karten. LehrplanPLUS Bayern."
+    },
+    {
       "id": "mathematik-fos-11",
       "app": "mathematik-fos-11",
       "version": "0.0",
@@ -1910,6 +2160,47 @@
       "desc": "Französisch in der 11. Klasse der Fachoberschule nach den offiziellen gemeinsamen LehrplanPLUS-Plänen F12/11: 73 Lektionen für Grundkurs und Aufbaukurs mit Kommunikation, beruflichem Alltag, vollständig ausgeschriebener Grammatik, Wortschatz, Francophonie, Texten, Medien und Lernstrategien. Jede Lektion verbindet eine Werkstatt, Textfall, Schnellcheck und Aufgaben auf zwei Stufen mit 146 ZAM-Karten."
     },
     {
+      "id": "franzoesisch-fos-12",
+      "app": "franzoesisch-fos-12",
+      "version": "0.0",
+      "title": "Französisch 12",
+      "fach": "franzoesisch",
+      "grade": 12,
+      "school": "fos",
+      "zweige": "Französisch (AHR), Grundkurs (IW), Aufbaukurs (IW), Französisch fortgeführt",
+      "lessons": 87,
+      "cards": 174,
+      "lang": [
+        "de",
+        "fr"
+      ],
+      "gebiete": [
+        "Kommunikation",
+        "Grammatik",
+        "Wortschatz",
+        "Interkulturelle Kompetenz",
+        "Texte und Medien",
+        "Lernstrategien",
+        "Lebenswelt und Arbeitswelt"
+      ],
+      "desc": "Französisch für die 12. Klasse der bayerischen Fachoberschule. Vier Lernpfade für AHR, Grundkurs, Aufbaukurs und Französisch fortgeführt. Mit Hörtexten zum Offline-Abspielen, interaktiven Werkstätten, zwei Übungsniveaus und 174 ZAM-Karten."
+    },
+    {
+      "id": "franzoesisch-bos-12",
+      "app": "franzoesisch-bos-12",
+      "version": "0.0",
+      "title": "Französisch 12",
+      "fach": "franzoesisch",
+      "grade": 12,
+      "school": "bos",
+      "zweige": "Grundkurs IW (G), Aufbaukurs IW (A), Wahlpflichtfach AHR und Fortgeführt 12/13 (F)",
+      "lessons": 75,
+      "cards": 150,
+      "lang": ["de", "fr"],
+      "gebiete": ["Verstehen, sprechen und vermitteln", "Grammatik für Alltag und Beruf", "Wortschatz und Wendungen", "Interkulturelle Kompetenz", "Texte und Medien", "Lern- und Prüfstrategien", "Lebenswelt und Arbeitswelt"],
+      "desc": "Französisch in der 12. Klasse der Berufsoberschule nach allen vier offiziellen LehrplanPLUS-BOS-12-Plänen (Grundkurs IW, Aufbaukurs IW, AHR und Fortgeführt 12/13): 75 Lektionen mit Kommunikation, Basis- und Aufbaugrammatik, Wortschatz, Wirtschaftssektoren, Gesundheit, Zeit- und Selbstmanagement, Francophonie und Textarbeit. Jede Lektion verbindet interaktives Schaubild, Werkstatt, Textfall, Schnellcheck und zwei Schreibniveaus mit 150 ZAM-Karten."
+    },
+    {
       "id": "mathematik-fos-12",
       "app": "mathematik-fos-12",
       "version": "0.1",
@@ -1925,6 +2216,53 @@
       "desc": "Mathematik der 12. Klasse an der Fachoberschule: vertiefte Differenzialrechnung, Integrale und Exponentialfunktionen gemeinsam; Technik ergänzt Kurvendiskussion verknüpfter Exponentialfunktionen und Raumgeometrie, die nichttechnischen Richtungen Bernoulli-Ketten, Zufallsgrößen und Hypothesentests. 35 Lektionen für Technik, 34 für NT. Mit interaktiven Laboren, Aufgaben auf zwei Stufen und 144 ZAM-Karten. LehrplanPLUS Bayern, gültig ab Schuljahr 2027/28."
     },
     {
+      "id": "mathematik-fos-13",
+      "app": "mathematik-fos-13",
+      "version": "0.0",
+      "title": "Mathematik 13",
+      "fach": "mathematik",
+      "grade": 13,
+      "school": "fos",
+      "zweige": "Technik (T) und Agrarwirtschaft, Bio- und Umwelttechnologie (ABU), Gestaltung (G), Sozialwesen (S), Wirtschaft (W), Gesundheit und Pflege (GH), Informatik und Wirtschaft (IW)",
+      "lessons": 44,
+      "cards": 132,
+      "lang": ["de"],
+      "gebiete": ["Umkehrfunktionen", "Integralrechnung und Integrationsverfahren", "Rotationskörper", "Gewöhnliche Differenzialgleichungen", "Wahrscheinlichkeitsrechnung", "Bedingte Wahrscheinlichkeit und Unabhängigkeit", "Kombinatorik", "Bernoulli-Ketten", "Zufallsgrößen und Verteilungen", "Hypothesentests", "Gebrochenrationale Funktionen", "ln-Funktion", "Kurvendiskussion verknüpfter Funktionen", "Vektoren und lineare Gleichungssysteme", "Produkte von Vektoren", "Geraden und Ebenen im Raum"],
+      "desc": "Mathematik der 13. Klasse an der Fachoberschule nach LehrplanPLUS Bayern (gültig ab 2028/29): Umkehrfunktionen, Integralrechnung, Rotationskörper, Differenzialgleichungen, Wahrscheinlichkeitsrechnung, Kombinatorik, Zufallsgrößen und Hypothesentests für Technik (24 Lektionen); gebrochenrationale Funktionen, ln-Funktion, Kurvendiskussion verknüpfter Funktionen, Vektoren, Vektorprodukte sowie Geraden und Ebenen im Raum für ABU, G, S, W, GH und IW (20 Lektionen). Mit interaktiven Laboren, Aufgaben auf zwei Stufen und 132 ZAM-Karten."
+    },
+    {
+      "id": "mathematik-bos-12",
+      "app": "mathematik-bos-12",
+      "version": "0.0",
+      "title": "Mathematik 12",
+      "fach": "mathematik",
+      "grade": 12,
+      "school": "bos",
+      "zweige": "Technik (T), Agrarwirtschaft, Bio- und Umwelttechnologie (ABU), Sozialwesen (S), Wirtschaft (W), Gesundheit und Pflege (GH), Informatik und Wirtschaft (IW)",
+      "lessons": 78,
+      "cards": 234,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Ganzrationale Funktionen",
+        "Differenzialrechnung",
+        "Exponentialfunktion und Logarithmus",
+        "Kurvendiskussion mit Exponentialfunktionen",
+        "Integralrechnung",
+        "Vektoren und Gleichungssysteme",
+        "Vektorprodukte",
+        "Geraden und Ebenen im Raum",
+        "Zufallsexperimente",
+        "Wahrscheinlichkeit",
+        "Kombinatorik",
+        "Bernoulli-Ketten",
+        "Zufallsgrößen und Verteilungen",
+        "Hypothesentests"
+      ],
+      "desc": "Mathematik für die bayerische Berufsoberschule im Schuljahr 2026/27. Analysis für alle, Vektoren und Raumgeometrie für Technik, Stochastik und Hypothesentests für die nichttechnischen Richtungen. Mit interaktiven Diagrammen, Aufgaben auf zwei Stufen und verknüpften ZAM-Karten."
+    },
+    {
       "id": "physik-fos-11",
       "app": "physik-fos-11",
       "version": "0.0",
@@ -1938,6 +2276,51 @@
       "lang": ["de"],
       "gebiete": ["Bewegung", "Dynamik", "Energie und Arbeit", "Kreisbewegung", "Experimentelles Arbeiten"],
       "desc": "Physik der 11. Klasse an der Fachoberschule: Bewegung, Dynamik, Energie und Arbeit, dazu Kreisbewegung für ABU und experimentelles Arbeiten für Technik. 27 Lektionen für T, 25 für ABU, 15 gemeinsame. Mit 33 veränderbaren Modellen, Rechenaufgaben auf zwei Stufen, Versuchsnotizbuch und 111 ZAM-Karten. LehrplanPLUS Bayern."
+    },
+    {
+      "id": "physik-bos-12",
+      "app": "physik-bos-12",
+      "version": "0.0",
+      "title": "Physik 12",
+      "fach": "physik",
+      "grade": 12,
+      "school": "bos",
+      "zweige": "Technik (T) und Agrarwirtschaft, Bio- und Umwelttechnologie (ABU)",
+      "lessons": 52,
+      "cards": 156,
+      "lang": ["de"],
+      "gebiete": ["Bewegungen", "Dynamik", "Energie und Arbeit", "Kreisbewegung", "Mechanische Schwingungen und Wellen", "Klassische Felder", "Elektromagnetische Induktion"],
+      "desc": "Wie entsteht eine Wurfbahn? Welche Kräfte wirken in der Kurve? In Technik und ABU untersuchst du Bewegungen, Kräfte und Energie. Technik vertieft Schwingungen, Wellen, Felder und Induktion. Mit 52 interaktiven Modellen, zwei Aufgabenstufen und Versuchsnotizbuch."
+    },
+    {
+      "id": "physik-fos-12",
+      "app": "physik-fos-12",
+      "version": "0.0",
+      "title": "Physik 12",
+      "fach": "physik",
+      "grade": 12,
+      "school": "fos",
+      "zweige": "Technik (T) und Agrarwirtschaft, Bio- und Umwelttechnologie (ABU)",
+      "lessons": 32,
+      "cards": 96,
+      "lang": ["de"],
+      "gebiete": ["Kreisbewegung", "Mechanische Schwingungen und Wellen", "Klassische Felder", "Elektromagnetische Induktion", "Wärme als Energieform", "Dynamik von Flüssigkeiten und Gasen"],
+      "desc": "Physik der bayerischen Fachoberschule im Schuljahr 2026/27. Technik lernt Kreisbewegung, Schwingungen, Wellen, Felder und Induktion in 22 Lektionen. ABU lernt in 10 Lektionen über Wärme und Strömung. Mit Modelllaboren, Aufgaben auf zwei Stufen, Versuchsnotizbuch und 96 ZAM-Karten."
+    },
+    {
+      "id": "physik-fos-13",
+      "app": "physik-fos-13",
+      "version": "0.0",
+      "title": "Physik 13",
+      "fach": "physik",
+      "grade": 13,
+      "school": "fos",
+      "zweige": "Technik (T)",
+      "lessons": 41,
+      "cards": 123,
+      "lang": ["de"],
+      "gebiete": ["Geladene Teilchen in Feldern", "Elektromagnetische Schwingungen und Wellen", "Quanten- und Atomphysik", "Kernphysik"],
+      "desc": "Physik der 13. Klasse an der Fachoberschule für Technik (T) nach LehrplanPLUS Bayern, umschaltbar zwischen dem alten Lehrplan gültig ab 2019/20 (bis 2027/28, 41 Lektionen) und dem neuen Lehrplan gültig ab 2028/29 (32 Lektionen): geladene Teilchen in Feldern, Schwingkreise, Dipole und Interferenz, Quanten- und Atomphysik sowie Kernphysik. Mit veränderbaren Modelllaboren, Aufgaben auf zwei Stufen, Versuchsnotizbuch und 123 ZAM-Karten."
     },
     {
       "id": "physik-realschule-8",
@@ -2042,6 +2425,36 @@
       "lang": ["de"],
       "gebiete": ["Erkenntnisgewinnung und Bewertung", "Zellbiologie", "Mensch als Ökosystem", "Stoff- und Energieumwandlung", "Genetik", "Verhalten"],
       "desc": "Für die Einführungsklasse am bayerischen Gymnasium, wenn Biologie angeboten wird. Du untersuchst Zellen, Immunabwehr, Stoffwechsel, Genetik und Verhalten mit Werkstätten, zwölf Modellen und Aufgaben auf zwei Stufen."
+    },
+    {
+      "id": "biologie-gymnasium-12",
+      "app": "biologie-gymnasium-12",
+      "version": "0.0",
+      "title": "Biologie 12",
+      "fach": "biologie",
+      "grade": 12,
+      "school": "gymnasium",
+      "zweige": "Grundlegendes und erhöhtes Anforderungsniveau (gA: 41 Lektionen · eA: 58 Lektionen; LB 1–4)",
+      "lessons": 58,
+      "cards": 174,
+      "lang": ["de"],
+      "gebiete": ["Biologische Sachverhalte und Zusammenhänge betrachten – Erkenntnisse gewinnen – kommunizieren – bewerten", "Genetik und Gentechnik", "Evolution", "Verhaltensökologie – Evolution und Angepasstheit von Verhalten"],
+      "desc": "Biologie 12 am bayerischen Gymnasium (gA und eA) nach LehrplanPLUS: Basiskonzepte, Erkenntnisweg und Bewertung, DNA und genetischer Code, Proteinbiosynthese, Genregulation und Epigenetik, Stammzellen, Replikation und PCR, Zellzyklus, Meiose, Genom- und Genmutationen, CRISPR/Cas, Vererbung und Stammbaumanalyse, DNA-Analytik, molekulare Stammbäume, Evolutionsfaktoren, Selektion, Artbildung, Koevolution sowie Verhaltensökologie; eA-Vertiefungen zu Spleißen, HIV, Antibiotika, Reparatur, Krebs, Kopplung, PID, Humanevolution und Kommunikation. 58 Lektionen (41 gA + 17 eA) mit 19 interaktiven Modellen, Aufgaben auf zwei Stufen und 174 ZAM-Karten."
+    },
+    {
+      "id": "biologie-gymnasium-13",
+      "app": "biologie-gymnasium-13",
+      "version": "0.0",
+      "title": "Biologie 13",
+      "fach": "biologie",
+      "grade": 13,
+      "school": "gymnasium",
+      "zweige": "Grundlegendes und erhöhtes Anforderungsniveau (gA: 34 Lektionen · eA: 55 Lektionen; LB 1–4)",
+      "lessons": 55,
+      "cards": 165,
+      "lang": ["de"],
+      "gebiete": ["Biologische Sachverhalte und Zusammenhänge betrachten – Erkenntnisse gewinnen – kommunizieren – bewerten", "Neuronale Informationsverarbeitung", "Stoffwechselphysiologie der Zelle", "Ökologie und Biodiversität"],
+      "desc": "Biologie 13 am bayerischen Gymnasium nach LehrplanPLUS. Verfolge Nervenimpulse, erkläre Photosynthese und Zellatmung und beurteile Veränderungen in Ökosystemen. 34 gemeinsame Lektionen und 21 eA-Vertiefungen mit 16 interaktiven Modellen, Aufgaben auf zwei Stufen und 165 ZAM-Karten."
     },
     {
       "id": "biologie-realschule-6",
@@ -3263,7 +3676,7 @@
     {
       "id": "informatik-gymnasium-10",
       "app": "informatik-gymnasium-10",
-      "version": "0.0",
+      "version": "0.1",
       "title": "Informatik 10",
       "fach": "informatik",
       "grade": 10,
@@ -3304,6 +3717,56 @@
         "Vertiefung"
       ],
       "desc": "Bayerischer LehrplanPLUS für Informatik (NTG) und spät beginnende Informatik (HG, SG, MuG, SWG). Graphen, Algorithmik, Codierung, Internet, KI und ein NTG-Vertiefungsprojekt mit Werkstätten, zwei Aufgabenstufen und ZAM-Karten."
+    },
+    {
+      "id": "informatik-gymnasium-12",
+      "app": "informatik-gymnasium-12",
+      "version": "0.0",
+      "title": "Informatik 12",
+      "fach": "informatik",
+      "grade": 12,
+      "school": "gymnasium",
+      "zweige": "Grundlegend · erhöht · spät beginnend",
+      "lessons": 28,
+      "cards": 58,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Objektorientierte Programmierung",
+        "Rekursion",
+        "Listen",
+        "Bäume",
+        "Graphen",
+        "Funktionsweise eines Rechners",
+        "Betriebssysteme und Nebenläufigkeit",
+        "Informationssicherheit",
+        "Softwareentwicklung"
+      ],
+      "desc": "Bayerischer LehrplanPLUS für alle drei Informatikkurse. Interaktive Werkstätten, zwei Aufgabenstufen, Fachbegriffe und ZAM-Karten."
+    },
+    {
+      "id": "informatik-gymnasium-13",
+      "app": "informatik-gymnasium-13",
+      "version": "0.0",
+      "title": "Informatik 13",
+      "fach": "informatik",
+      "grade": 13,
+      "school": "gymnasium",
+      "zweige": "Grundlegend (auch spät beginnend) · erhöht",
+      "lessons": 25,
+      "cards": 50,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Formale Sprachen und Automaten",
+        "Funktionsweise eines Rechners",
+        "Algorithmen und Berechenbarkeit",
+        "Künstliche Intelligenz",
+        "Internet der Dinge"
+      ],
+      "desc": "Entwirf Automaten, trainiere ein kleines Netz und vergleiche Algorithmen. Zwei Lernwege für das grundlegende und das erhöhte Anforderungsniveau."
     },
     {
       "id": "geschichte-gymnasium-6",
@@ -3441,6 +3904,124 @@
         "Migration in Bayern von der Frühen Neuzeit bis zum 20. Jahrhundert"
       ],
       "desc": "15 Lektionen zu Erinnerungskultur, digitalen Geschichtsnarrationen, Holocaustgedenken und Migration in Bayern mit Quellenwerkstätten, Biografievergleichen und 45 ZAM-Lernkarten."
+    },
+    {
+      "id": "geschichte-gymnasium-12",
+      "app": "geschichte-gymnasium-12",
+      "version": "0.0",
+      "title": "Geschichte 12",
+      "fach": "geschichte",
+      "grade": 12,
+      "school": "gymnasium",
+      "zweige": "Grundlegendes (gA) und erhöhtes Anforderungsniveau (eA)",
+      "lessons": 30,
+      "cards": 60,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Revolution und Grundrechte",
+        "Gesellschaft im Wandel",
+        "Jüdisches Leben und Teilhabe",
+        "NS-Diktatur und Völkermord",
+        "Zwei deutsche Staaten",
+        "Das vereinte Deutschland",
+        "Demokratie erinnern"
+      ],
+      "desc": "Geschichte in der 12. Klasse Gymnasium Bayern. Quellenwerkstätten, Zeitleisten und Schreibaufgaben auf zwei Übungsstufen, mit 60 ZAM-Lernkarten. 18 Lektionen für gA und 30 für eA."
+    },
+    {
+      "id": "geschichte-gymnasium-13",
+      "app": "geschichte-gymnasium-13",
+      "version": "0.0",
+      "title": "Geschichte 13",
+      "fach": "geschichte",
+      "grade": 13,
+      "school": "gymnasium",
+      "zweige": "Grundlegendes (gA) und erhöhtes Anforderungsniveau (eA)",
+      "lessons": 26,
+      "cards": 52,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Israel und Palästina",
+        "USA, Russland und China",
+        "Naher und Mittlerer Osten",
+        "Politische Ordnungen",
+        "Nation und europäische Einigung"
+      ],
+      "desc": "Untersuche Quellen zu Weltpolitik, Demokratie und europäischer Einigung. 15 Lektionen für gA und 26 für eA mit interaktiven Grafiken, Schreibaufgaben und 52 ZAM-Lernkarten."
+    },
+    {
+      "id": "gpug-bos-12",
+      "app": "gpug-bos-12",
+      "version": "0.0",
+      "title": "Geschichte/Politik und Gesellschaft 12",
+      "fach": "gpug-bos",
+      "grade": 12,
+      "school": "bos",
+      "zweige": "alle Ausbildungsrichtungen",
+      "lessons": 43,
+      "cards": 129,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Quellenarbeit",
+        "Epochen und Lebenswirklichkeiten",
+        "Ideologien und Kalter Krieg",
+        "Deutschland seit 1945",
+        "Erinnerung an Diktaturen",
+        "Gesellschaftlicher Wandel",
+        "Medien, Kultur und Wirtschaft",
+        "Internationale Politik"
+      ],
+      "desc": "43 Lektionen mit Quellenwerkstätten, Schaubildern und Aufgaben auf zwei Niveaus. Mit allen drei Wahlmodulen, einem Abstimmungsmodell zum UN-Sicherheitsrat und 129 ZAM-Lernkarten. LehrplanPLUS Bayern für alle Ausbildungsrichtungen der Berufsoberschule."
+    },
+    {
+      "id": "gpug-bos-13",
+      "app": "gpug-bos-13",
+      "version": "0.0",
+      "title": "Geschichte/Politik und Gesellschaft 13",
+      "fach": "gpug-bos",
+      "grade": 13,
+      "school": "bos",
+      "zweige": "alle Ausbildungsrichtungen",
+      "lessons": 33,
+      "cards": 99,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Methodenkompetenzen",
+        "Historische Epochen (Wahlmodule 2.1–2.7)",
+        "Naher Osten",
+        "Weltpolitische Dynamik (alle sechs Weltregionen)"
+      ],
+      "desc": "33 Lektionen mit interaktiven Inline-SVG-Schaubildern, drei Live-Modellen, Quellenwerkstätten und Aufgaben auf zwei Niveaus. Deckt Methoden, alle sieben Epochen-Wahlmodule, den Nahen Osten und alle sechs Weltregionen mit 99 ZAM-Lernkarten ab. LehrplanPLUS Bayern für alle Ausbildungsrichtungen der Berufsoberschule."
+    },
+    {
+      "id": "gpug-fos-13",
+      "app": "gpug-fos-13",
+      "version": "0.0",
+      "title": "Geschichte/Politik und Gesellschaft 13",
+      "fach": "gpug-fos",
+      "grade": 13,
+      "school": "fos",
+      "zweige": "alle Ausbildungsrichtungen",
+      "lessons": 33,
+      "cards": 99,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Methodenkompetenzen",
+        "Historische Epochen (Wahlmodule 2.1–2.7)",
+        "Naher Osten",
+        "Weltpolitische Dynamik (alle sechs Weltregionen)"
+      ],
+      "desc": "33 Lektionen mit interaktiven Inline-SVG-Schaubildern, drei Live-Modellen, Quellenwerkstätten und Aufgaben auf zwei Niveaus. Deckt Methoden, alle sieben Epochen-Wahlmodule, den Nahen Osten und alle sechs Weltregionen mit 99 ZAM-Lernkarten ab. LehrplanPLUS Bayern für alle Ausbildungsrichtungen der Fachoberschule."
     },
     {
       "id": "geschichte-fos-11",
@@ -3678,6 +4259,32 @@
         "Sprache und Rechtschreibung"
       ],
       "desc": "Alle vier Lernbereiche der Einführungsphase in 50 interaktiven Lektionen mit live aktualisierten SVG-Grafiken und zwei Aufgabenstufen: verstehendes Zuhören, Vortrag und Wissenschaftswoche, Barock, Aufklärung und Sturm und Drang (Gryphius, Lessing, Goethe, Schiller), Epochenkonstrukt, Framing, Sachtextanalyse, Interpretation, Erörterung, Gegenwartssprache, Organonmodell, Syntax, Verdichtung und Rechtschreibnormen."
+    },
+    {
+      "id": "deutsch-gymnasium-12",
+      "app": "deutsch-gymnasium-12",
+      "version": "0.1",
+      "title": "Deutsch 12/13",
+      "fach": "deutsch",
+      "grade": 12,
+      "grades": [
+        12,
+        13
+      ],
+      "school": "gymnasium",
+      "zweige": "alle Ausbildungsrichtungen (ein Fachlehrplan, erhöhtes Anforderungsniveau)",
+      "lessons": 63,
+      "cards": 126,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Sprechen und Zuhören",
+        "Lesen und Medien",
+        "Schreiben",
+        "Sprache und Rechtschreibung"
+      ],
+      "desc": "Alle vier Lernbereiche der Qualifikationsphase 12/13 in 63 interaktiven Lektionen mit live aktualisierten SVG-Grafiken und zwei Aufgabenstufen: verstehendes Zuhören, Vortrag, Rede und Prüfungsgespräch, digitale Meinungsbildung; Klassik, Romantik, Realismus, Moderne (Kafka, Mann, Hesse), Exil, Nachkriegszeit, DDR und Gegenwart (Schlink, Kehlmann); Gattungen, Framing, Sachtextanalyse, Interpretation, Erörterung und Essay; Sprachvarietäten, Sprachphilosophie, Kommunikation und Macht, Semantik, Verdichtung und Rechtschreibnormen. Ein gemeinsamer Fachlehrplan für alle Ausbildungsrichtungen; die Kartenübernahme der drei Oberstufen-Zellen bleibt bis zur Freigabe ein Vorschlag."
     },
     {
       "id": "wirtschaft-mittelschule-7",
@@ -4037,6 +4644,51 @@
       "desc": "41 Lektionen für den gemeinsamen Lehrplan der 1. und 2. Fremdsprache: Sallusts Bellum Catilinae, Ciceros Philippicae und Briefe, Ovids Metamorphosen samt daktylischem Hexameter, antike Philosophie bei Cicero und Erasmus von Rotterdam, Lektürevokabular, Formen- und Satzlehre sowie Methodik für Übersetzung und Wissenschaftswoche. Mit interaktiven SVG-Schaubildern, Entdeckerwerkstätten, zwei Aufgabenstufen und 123 ZAM-Karten nach LehrplanPLUS Bayern."
     },
     {
+      "id": "latein-gymnasium-12",
+      "app": "latein-gymnasium-12",
+      "version": "0.0",
+      "title": "Latein 12",
+      "fach": "latein",
+      "grade": 12,
+      "school": "gymnasium",
+      "zweige": "Grundlegendes (gA) und erhöhtes Anforderungsniveau (eA)",
+      "lessons": 24,
+      "cards": 48,
+      "lang": [
+        "de",
+        "la"
+      ],
+      "gebiete": [
+        "Philosophische Haltungen",
+        "Politik und Gesellschaft in der Satire",
+        "Wortschatz",
+        "Formen- und Satzlehre",
+        "Methodik"
+      ],
+      "desc": "24 Lektionen nach LehrplanPLUS Bayern. Cicero, Seneca, Catull und Petron im Grundfach; im Leistungsfach zusätzlich Lukrez und Horaz. Mit Arbeit an Originaltexten, interaktiven Schaubildern, zwei Aufgabenstufen und 48 ZAM-Karten."
+    },
+    {
+      "id": "latein-gymnasium-13",
+      "app": "latein-gymnasium-13",
+      "version": "0.0",
+      "title": "Latein 13",
+      "fach": "latein",
+      "grade": 13,
+      "school": "gymnasium",
+      "zweige": "Grundlegendes (gA) und erhöhtes Anforderungsniveau (eA)",
+      "lessons": 24,
+      "cards": 48,
+      "lang": ["de", "la"],
+      "gebiete": [
+        "Literatur und Herrschaft",
+        "Staatsphilosophie",
+        "Wortschatz",
+        "Formen- und Satzlehre",
+        "Methodik"
+      ],
+      "desc": "Lies Vergils Aeneis und prüfe Ciceros Vorstellungen vom Staat. 19 gemeinsame Lektionen und fünf Vertiefungen im Leistungsfach zu Livius, Augustus, Cicero und Augustinus. Mit Übersetzungsvergleichen, interaktiven Schaubildern und 48 ZAM-Karten."
+    },
+    {
       "id": "politik-gymnasium-8",
       "app": "politik-gymnasium-8",
       "version": "0.0",
@@ -4121,6 +4773,48 @@
         "Global & UN"
       ],
       "desc": "Alle fünf Lernbereiche der 11. Klasse Gymnasium Bayern nach LehrplanPLUS – im zweistündigen Lernpfad (HG, SG, NTG, MuG, WWG: 26 Kernlektionen) und dreistündigen SWG-Pfad (42 Lektionen inkl. 16 Vertiefungen): demografischer Wandel und Wertewandel, politische Willensbildung im Medienzeitalter, demokratischer Rechtsstaat und wehrhafte Demokratie, föderale und direkte Demokratie in Bayern und Deutschland sowie Globalisierung und Vereinte Nationen, mit 42 interaktiven Schaubildern, 15 SVG-Laboren, 7 Kriterienkatalogen, Fallwerkstätten, zwei Schreibstufen und 84 ZAM-Karten."
+    },
+    {
+      "id": "politik-gymnasium-12",
+      "app": "politik-gymnasium-12",
+      "version": "0.0",
+      "title": "Politik und Gesellschaft 12",
+      "fach": "pug",
+      "grade": 12,
+      "school": "gymnasium",
+      "zweige": "Grundlegendes (gA) und erhöhtes Anforderungsniveau (eA)",
+      "lessons": 48,
+      "cards": 96,
+      "lang": ["de"],
+      "gebiete": [
+        "Frieden & Sicherheit",
+        "Europa & EU",
+        "Theorien & Utopien (eA)",
+        "Systeme im Vergleich",
+        "Demokratieförderung"
+      ],
+      "desc": "Beide Fachlehrpläne der 12. Klasse Gymnasium Bayern nach LehrplanPLUS – grundlegendes Anforderungsniveau (28 Lektionen) und erhöhtes Anforderungsniveau (48 Lektionen inkl. 20 Vertiefungen): Friedens- und Kriegsbegriffe, hybride Bedrohungen, Parlamentsarmee und zivile Konfliktbearbeitung, EU-Werte, Institutionen, Rechtsetzung mit doppelter Mehrheit, GASP, Erweiterung und Zukunftsszenarien, politische Theorien und Utopien, Demokratie-Indizes, Herrschaftsdimensionen, Regierungssysteme, Systemwandel sowie State Building und Demokratieförderung – mit 48 interaktiven Schaubildern, 15 SVG-Laboren, 8 Kriterienkatalogen, Werkstätten, zwei Schreibstufen und 96 ZAM-Karten."
+    },
+    {
+      "id": "politik-gymnasium-13",
+      "app": "politik-gymnasium-13",
+      "version": "0.0",
+      "title": "Politik und Gesellschaft 13",
+      "fach": "pug",
+      "grade": 13,
+      "school": "gymnasium",
+      "zweige": "Grundlegendes (gA) und erhöhtes Anforderungsniveau (eA)",
+      "lessons": 39,
+      "cards": 78,
+      "lang": ["de"],
+      "gebiete": [
+        "Soziologische Theorien (eA)",
+        "Familie, Werte und Arbeitswelt",
+        "Soziale Ungleichheit und Mobilität",
+        "Sozialstaat",
+        "Internationale Konflikte und Völkerrecht"
+      ],
+      "desc": "Wie wirken sich gesellschaftliche Veränderungen auf deinen Alltag aus? Untersuche Familienformen und Arbeitswelt, vergleiche Aufstiegschancen und erprobe die Finanzierung einer Modellrente. Am Blauen Nil erkundest du, wie internationale Konflikte entstehen. 23 gemeinsame Lektionen und 16 Vertiefungen für das erhöhte Niveau mit Schaubildern, Werkstätten und 78 ZAM-Karten."
     },
     {
       "id": "wirtschaft-recht-gymnasium-8",
@@ -4221,6 +4915,49 @@
       "desc": "Zwei Lernpfade nach den beiden Fachlehrplänen: Alle lernen Preisfunktionen, Marktversagen, Soziale Marktwirtschaft, Steuern, Kreislauf und BIP, Rechtsstaat und Eigentum, Freihandel, Wechselkurse, Binnenmarkt und Euro sowie Zukunftsszenarien. Das WWG lernt zusätzlich Kapitalmarkt und Geldanlage, Institutionenökonomik mit Spieltheorie und den Profilbereich. 43 Lektionen, 15 interaktive Modelle, Aufgaben in zwei Stufen und 129 ZAM-Karten. LehrplanPLUS Bayern."
     },
     {
+      "id": "wirtschaft-recht-gymnasium-12",
+      "app": "wirtschaft-recht-gymnasium-12",
+      "version": "0.0",
+      "title": "Wirtschaft und Recht 12",
+      "fach": "wirtschaft",
+      "grade": 12,
+      "school": "gymnasium",
+      "zweige": "Grundlegendes (gA) und erhöhtes Anforderungsniveau (eA)",
+      "lessons": 32,
+      "cards": 65,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Betriebswirtschaft",
+        "Volkswirtschaft",
+        "Zivilrecht"
+      ],
+      "desc": "Wirtschaft und Recht in der 12. Klasse Gymnasium Bayern nach LehrplanPLUS. 19 Lektionen im grundlegenden und 32 im erhöhten Anforderungsniveau mit Fallwerkstätten, zwei Übungsniveaus, zehn interaktiven Modellen und 65 ZAM-Karten."
+    },
+    {
+      "id": "wirtschaft-recht-gymnasium-13",
+      "app": "wirtschaft-recht-gymnasium-13",
+      "version": "0.0",
+      "title": "Wirtschaft und Recht 13",
+      "fach": "wirtschaft",
+      "grade": 13,
+      "school": "gymnasium",
+      "zweige": "Grundlegendes (gA) und erhöhtes Anforderungsniveau (eA)",
+      "lessons": 34,
+      "cards": 68,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Zivilrecht",
+        "Strafrecht",
+        "Geld und Preisniveau",
+        "Außenhandel und Währung"
+      ],
+      "desc": "Wirtschaft und Recht in der 13. Klasse Gymnasium Bayern nach LehrplanPLUS: Leistungsstörungen und Mängelrechte, Verbraucherschutz, Aufbau der Straftat und Strafzumessung, Inflation und Geldpolitik der EZB, Leistungsbilanz, Wechselkurse und Handelspolitik. 22 Lektionen im grundlegenden und 34 im erhöhten Anforderungsniveau mit Fallwerkstätten, zwei Übungsniveaus, 15 interaktiven Modellen und 68 ZAM-Karten."
+    },
+    {
       "id": "nt-mittelschule-8",
       "app": "nt-mittelschule-8",
       "version": "0.0",
@@ -4311,6 +5048,32 @@
       "desc": "Alle acht Lernbereiche der 11. Klasse Fachoberschule (ABU) in 34 Lektionen: Erkenntnisweg und Versuchsplan, Selektion und Artbildung, Biomembran und Osmose, Bakterien, Viren und Hygiene, Kohlenhydrate, Lipide, Proteine und Vollwertkost, Zellzyklus, Mitose und semikonservative Replikation, angeborene und erworbene Immunabwehr, Impfung, Blutgruppen und Allergien sowie Biostatistik, Boden, Fotosynthese und Gewässergüte im Praktikum. 16 Live-Modelle, 34 Entdeckerbilder, Aufgaben in zwei Stufen und 102 ZAM-Karten. LehrplanPLUS Bayern."
     },
     {
+      "id": "biologie-fos-12",
+      "app": "biologie-fos-12",
+      "version": "0.0",
+      "title": "Biologie 12",
+      "fach": "biologie",
+      "grade": 12,
+      "school": "fos",
+      "zweige": "Agrarwirtschaft, Bio- und Umwelttechnologie (ABU), Gesundheit (GH), Sozialwesen (S)",
+      "lessons": 29,
+      "cards": 87,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Naturwissenschaftliche Denk- und Arbeitsweisen",
+        "Ökologie",
+        "Zellbiologische Grundlagen",
+        "Genetik",
+        "Enzyme",
+        "Fotosynthese",
+        "Stoffwechsel und Ernährung",
+        "Evolution"
+      ],
+      "desc": "Biologie 12 der bayerischen Fachoberschule für ABU, Gesundheit und Sozialwesen. Wähle deinen Lernpfad und erkunde Ökologie, Genetik, Zellbiologie, Stoffwechsel und Evolution in 29 interaktiven Lektionen. Dazu gibt es Werkstätten, zwei Aufgabenstufen und 87 ZAM-Karten."
+    },
+    {
       "id": "biologie-fos-13",
       "app": "biologie-fos-13",
       "version": "0.0",
@@ -4318,7 +5081,7 @@
       "fach": "biologie",
       "grade": 13,
       "school": "fos",
-      "zweige": "Agrarwirtschaft, Bio- und Umwelttechnologie (ABU), Gesundheit (GH) und Sozialwesen (S)",
+      "zweige": "Agrarwirtschaft, Bio- und Umwelttechnologie (ABU), Gesundheit (GH), Sozialwesen (S)",
       "lessons": 41,
       "cards": 123,
       "lang": [
@@ -4334,6 +5097,35 @@
         "Ökologie und angewandte Ökologie"
       ],
       "desc": "Biologie der 13. Klasse an der Fachoberschule nach den drei Fachlehrplänen für ABU (31 Lektionen), Gesundheit (23 Lektionen) und Sozialwesen (18 Lektionen) in 41 Lektionen: Denk- und Arbeitsweisen, Reiz-Reaktions-Schema, Ruhe- und Aktionspotenzial, Erregungsleitung, Synapse, Neurotoxine und Sucht, Sarkomer (S), Auge und Sehstörungen (ABU, GH), Hormonsystem, Blutzucker, Schilddrüse, Zyklus (GH) und Disstress, Evolution, Hardy-Weinberg, Soziobiologie und Hominisation (ABU, S), Angewandte Genetik mit PCR, PND/PID, Stammzellen und Epigenetik (ABU), Immunologie mit Antibiotikaresistenz, Agglutination und Impfschutz (S) sowie Ökologie mit Fotosynthese, Süßwassersee, Heilpflanzen, Wald/Ellenberg, Ozonschicht, BSB5/Saprobien, Landbau und Neobiota (ABU, GH). 22 Live-Modelle, 41 Entdeckerbilder, 82 Aufgaben auf zwei Stufen und 123 ZAM-Karten. LehrplanPLUS Bayern."
+    },
+    {
+      "id": "biologie-bos-12",
+      "app": "biologie-bos-12",
+      "version": "0.0",
+      "title": "Biologie 12",
+      "fach": "biologie",
+      "grade": 12,
+      "school": "bos",
+      "zweige": "Agrarwirtschaft, Bio- und Umwelttechnologie (ABU), Gesundheit (GH), Sozialwesen (S)",
+      "lessons": 41,
+      "cards": 123,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Naturwissenschaftliche Denk- und Arbeitsweisen",
+        "Evolution",
+        "Ökologie",
+        "Zellbiologische Grundlagen",
+        "Genetik",
+        "Mikrobiologie",
+        "Immunologie",
+        "Biomoleküle",
+        "Enzyme",
+        "Fotosynthese",
+        "Stoffwechsel und Ernährung"
+      ],
+      "desc": "Biologie 12 an der bayerischen Berufsoberschule für ABU, Gesundheit und Sozialwesen. Erkunde Zellen, Genetik, Ökologie, Mikrobiologie, Immunologie, Stoffwechsel und Evolution in 41 Lektionen mit interaktiven Modellen, Aufgaben auf zwei Stufen und 123 ZAM-Karten."
     },
     {
       "id": "kit-fos-11",
@@ -4386,9 +5178,67 @@
       "desc": "Beide profilbildenden Wirtschaftsfächer der Ausbildungsrichtung Wirtschaft (W) an der Fachoberschule: Betriebswirtschaftslehre (gültig ab 2026/27) und Volkswirtschaftslehre. 35 Lektionen in sieben Lernbereichen mit 13 veränderbaren Laboren, einer Fallwerkstatt je Lektion und Rechenaufgaben auf zwei Stufen: Unternehmensziele und ESG, ABC-Analyse und Bezugskalkulation, optimale Bestellmenge, Bilanz und GuV im Umsatzkostenverfahren, Vollkostenrechnung mit BAB und Angebotskalkulation, Knappheit und Märkte, Monopol und Oligopol, Staatseingriffe und Wettbewerbspolitik. LehrplanPLUS Bayern."
     },
     {
+      "id": "wirtschaft-fos-12",
+      "app": "wirtschaft-fos-12",
+      "version": "0.0",
+      "title": "Wirtschaft 12",
+      "fach": "wirtschaft",
+      "grade": 12,
+      "school": "fos",
+      "zweige": "Wirtschaft (W)",
+      "lessons": 32,
+      "cards": 96,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Jahresabschluss und Bewertung",
+        "Teilkostenrechnung",
+        "Investition und Finanzierung",
+        "Personal führen und entwickeln",
+        "Wirtschaftswachstum",
+        "Einkommen und Vermögen",
+        "Geldpolitik und Preisniveau",
+        "Internationale Verflechtungen"
+      ],
+      "desc": "Beide profilbildenden Wirtschaftsfächer der Ausbildungsrichtung Wirtschaft (W) an der Fachoberschule 12: Betriebswirtschaftslehre (gültig ab 2027/28, Fachabiturfach) und Volkswirtschaftslehre. 32 Lektionen in acht Lernbereichen mit 32 interaktiven dreiteiligen SVG-Schaubildern, 19 Live-SVG-Laboren (57 erreichbare Ziele), 19 zweistufigen Rechenaufgabengeneratoren, Formelsammlung und 96 ZAM-Karten: HGB-Bewertung und AG-Ergebnisverwendung, Break-even, Make-or-Buy und mehrstufiger DB, statische Investition und Finanzierung, Personalportfolio und Verhaltensgitter, BIP und Wohlstand, Lorenz-Kurve und Gini, Geldschöpfung und EZB sowie Ricardo und Devisenmarkt. LehrplanPLUS Bayern."
+    },
+    {
+      "id": "wirtschaft-bos-12",
+      "app": "wirtschaft-bos-12",
+      "version": "0.0",
+      "title": "Wirtschaft 12",
+      "fach": "wirtschaft",
+      "grade": 12,
+      "school": "bos",
+      "zweige": "Wirtschaft (W)",
+      "lessons": 62,
+      "cards": 186,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Unternehmen und Ziele",
+        "Material beschaffen",
+        "Jahresabschluss und Bewertung",
+        "Vollkostenrechnung",
+        "Teilkostenrechnung",
+        "Investition und Finanzierung",
+        "Personal führen und entwickeln",
+        "Ökonomisches Denken",
+        "Vollkommener Markt",
+        "Unvollkommener Markt",
+        "Wirtschaftswachstum",
+        "Einkommen und Vermögen",
+        "Geldpolitik und Preisniveau",
+        "Internationale Verflechtungen"
+      ],
+      "desc": "Beide profilbildenden Wirtschaftsfächer der Ausbildungsrichtung Wirtschaft (W) an der Berufsoberschule 12: Betriebswirtschaftslehre (gültig ab 2027/28, Fachabiturfach) und Volkswirtschaftslehre. 62 Lektionen in 14 Lernbereichen mit 62 interaktiven dreiteiligen SVG-Schaubildern, 31 Live-SVG-Laboren (93 erreichbare Ziele), 38 zweistufigen Rechenaufgabengeneratoren, Formelsammlung und 186 ZAM-Karten: Unternehmensziele und ESG, Beschaffung und Lager, Bilanz, GuV, HGB-Bewertung und AG-Ergebnisverwendung, Voll- und Teilkostenrechnung, Investition und Finanzierung, Personal, Märkte, BIP und Wohlstand, Lorenz-Kurve und Gini, Geldschöpfung und EZB sowie Ricardo und Devisenmarkt. LehrplanPLUS Bayern."
+    },
+    {
       "id": "deutsch-fos-11",
       "app": "deutsch-fos-11",
-      "version": "0.0",
+      "version": "0.1",
       "title": "Deutsch 11",
       "fach": "deutsch",
       "grade": 11,
@@ -4406,6 +5256,50 @@
         "Sprache und Rechtschreibung"
       ],
       "desc": "Deutsch in der 11. Klasse der Fachoberschule (Vorklasse, alle Ausbildungsrichtungen) in 59 Lektionen: Zuhören und Mitschrift, Vortrag und Referat, Debatte, Lesestrategien, digitale Texte, Epik, Drama und Lyrik, Sachtexte und Medienkritik, Schreibfunktionen, Planung und Überarbeitung, Stellungnahme, Information und Interpretation, Stilebenen, digitale Kommunikation, Textkohärenz, Grammatik, Wortschatz und Rechtschreibnormen. Jede Lektion hat ein interaktives Modell, zwei Fälle und Aufgaben auf zwei Stufen; dazu 118 ZAM-Karten. LehrplanPLUS Bayern, gültig ab Schuljahr 2026/27."
+    },
+    {
+      "id": "deutsch-fos-12",
+      "app": "deutsch-fos-12",
+      "version": "0.1",
+      "title": "Deutsch 12",
+      "fach": "deutsch",
+      "grade": 12,
+      "school": "fos",
+      "zweige": "alle Ausbildungsrichtungen",
+      "lessons": 63,
+      "cards": 126,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Sprechen und Zuhören",
+        "Lesen und Medien",
+        "Schreiben",
+        "Sprache und Rechtschreibung"
+      ],
+      "desc": "Deutsch in der 12. Klasse der Fachoberschule (alle Ausbildungsrichtungen) in 63 Lektionen: Zuhören und Mitschrift, Vortrag und Referat, Debatte und Gesprächsführung, szenisches Spiel, Lesetechniken, Literatur des 20. und 21. Jahrhunderts, Epik, Drama und Lyrik, Ganzschrift, Sachtexte und Medien, Schreibfunktionen, Planung, Feedback und Überarbeitung, argumentative und informative Texte, Interpretation und produktives Schreiben, Gegenwartssprache, Kommunikationstheorie, Textkohärenz, Grammatik, Wortschatz und Rechtschreibstrategien. Jede Lektion hat ein interaktives Modell, zwei Fälle und Aufgaben auf zwei Stufen; dazu 126 ZAM-Karten. LehrplanPLUS Bayern, gültig ab Schuljahr 2027/28."
+    },
+    {
+      "id": "deutsch-bos-12",
+      "app": "deutsch-bos-12",
+      "version": "0.0",
+      "title": "Deutsch 12",
+      "fach": "deutsch",
+      "grade": 12,
+      "school": "bos",
+      "zweige": "alle Ausbildungsrichtungen",
+      "lessons": 63,
+      "cards": 126,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Sprechen und Zuhören",
+        "Lesen und Medien",
+        "Schreiben",
+        "Sprache und Rechtschreibung"
+      ],
+      "desc": "Deutsch in der 12. Klasse der Berufsoberschule (alle Ausbildungsrichtungen) in 63 Lektionen: Zuhören und Mitschrift, Vortrag und Referat, Debatte und Gesprächsführung, szenisches Spiel, Lesetechniken, Literatur des 20. und 21. Jahrhunderts, Epik, Drama und Lyrik, Ganzschrift, Sachtexte und Medien, Schreibfunktionen, Planung, Feedback und Überarbeitung, argumentative und informative Texte, Interpretation und produktives Schreiben, Gegenwartssprache, Kommunikationstheorie, Textkohärenz, Grammatik, Wortschatz und Rechtschreibstrategien. Jede Lektion hat ein interaktives Modell, zwei Fälle und Aufgaben auf zwei Stufen; dazu 126 ZAM-Karten. LehrplanPLUS Bayern, gültig ab Schuljahr 2027/28."
     },
     {
       "id": "englisch-fos-11",
@@ -4431,6 +5325,164 @@
         "Life, work and the world"
       ],
       "desc": "Englisch in der 11. Klasse der Fachoberschule (alle Ausbildungsrichtungen) in 39 Lektionen: Hören und Lesen, Sprechen und Diskussion, Schreiben und Sprachmittlung, Wortschatz und Grammatik, Aussprache und Intonation, interkulturelle Begegnungen, Text- und Medienarbeit, Lernmethoden, Recherche und Präsentation sowie die Themengebiete Sport und Gesundheit, Schule und Arbeitswelt, Freizeit, Tourismus und Umwelt und aktuelle Ereignisse. Jede Lektion hat eine Entdeckerwerkstatt, zwei Lückensätze und Aufgaben auf zwei Stufen; dazu 78 ZAM-Karten. LehrplanPLUS Bayern, gültig ab Schuljahr 2017/18."
+    },
+    {
+      "id": "englisch-fos-12",
+      "app": "englisch-fos-12",
+      "version": "0.0",
+      "title": "Englisch 12",
+      "fach": "englisch",
+      "grade": 12,
+      "school": "fos",
+      "zweige": "alle Ausbildungsrichtungen",
+      "lessons": 39,
+      "cards": 78,
+      "lang": [
+        "de",
+        "en"
+      ],
+      "gebiete": [
+        "Listen, read, speak, write, mediate",
+        "Words, grammar and voice",
+        "Meet other cultures",
+        "Read, watch and argue",
+        "Learn and research on your own",
+        "Society, media and the world of work"
+      ],
+      "desc": "Englisch in der 12. Klasse der Fachoberschule (alle Ausbildungsrichtungen) in 39 Lektionen: komplexe authentische Hör- und Lesetexte, spontanes Sprechen und Diskussion, längere Argumentation, berufliches Schreiben und Sprachmittlung, differenzierter Wortschatz, Grammatik, Aussprache und Intonation, interkulturelle Perspektiven, Text- und Medienarbeit, Lernmethoden, wissenschaftspropädeutische Recherche und Präsentation sowie Gesellschaft und Medien, Pluralismus, abweichendes Verhalten, Technologie und Strukturwandel der Arbeitswelt und aktuelle Ereignisse. Jede Lektion hat eine Entdeckerwerkstatt, zwei Lückensätze und Aufgaben auf zwei Stufen; dazu 78 ZAM-Karten. LehrplanPLUS Bayern, gültig ab Schuljahr 2018/19."
+    },
+    {
+      "id": "englisch-bos-12",
+      "app": "englisch-bos-12",
+      "version": "0.0",
+      "title": "Englisch 12",
+      "fach": "englisch",
+      "grade": 12,
+      "school": "bos",
+      "zweige": "alle Ausbildungsrichtungen",
+      "lessons": 44,
+      "cards": 88,
+      "lang": [
+        "de",
+        "en"
+      ],
+      "gebiete": [
+        "Listen, read, speak, write, mediate",
+        "Words, grammar and voice",
+        "Meet other cultures",
+        "Read, watch and argue",
+        "Learn and research on your own",
+        "Health, tourism, society and work"
+      ],
+      "desc": "Englisch 12 an der bayerischen Berufsoberschule für alle Ausbildungsrichtungen. 44 Lektionen und 88 ZAM-Karten zu Hören, Lesen, Sprechen, Schreiben und Sprachmittlung, Wortschatz, Grammatik und Aussprache, interkulturellen Begegnungen, Text- und Medienarbeit, Sport und Gesundheit, Gesellschaft, Tourismus und Umwelt sowie Arbeitswelt. Mit Fachabiturtraining für Reading Comprehension, Material-Based Writing und mündliche Gruppendiskussion."
+    },
+    {
+      "id": "politik-fos-12",
+      "app": "politik-fos-12",
+      "version": "0.0",
+      "title": "Politik und Gesellschaft 12",
+      "fach": "pug",
+      "grade": 12,
+      "school": "fos",
+      "zweige": "alle Ausbildungsrichtungen",
+      "lessons": 42,
+      "cards": 84,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Methodenkompetenzen",
+        "Aktuelle Lebenswirklichkeiten im politischen System der Bundesrepublik Deutschland im Vergleich mit anderen Staaten",
+        "Gesellschaftliche Lebenswirklichkeiten des Einzelnen",
+        "Einflussfaktoren auf die Lebenswirklichkeit",
+        "Aktuelle internationale Herausforderungen und deren Einfluss auf die Lebenswirklichkeiten in Staat und Gesellschaft"
+      ],
+      "desc": "Politik und Gesellschaft in der 12. Klasse der Fachoberschule (alle Ausbildungsrichtungen) in 42 Lektionen: Text-, Bild-, Karten- und Medienanalyse, Menschenbild und wehrhafte Demokratie, Verfassungsvergleich mit Weimar und den USA, Verfassungsorgane, Wahlrecht 2023 und Volksentscheide in Bayern, Gesellschaftsstruktur und Ungleichheit mit allen vier Wahlthemen, die drei Wahlmodule Medien, Kunst und Kultur sowie Wirtschaft, UNO, EU, NGOs und globale Herausforderungen. 10 interaktive Labore, Schreibaufgaben auf zwei Stufen und 84 ZAM-Karten. LehrplanPLUS Bayern."
+    },
+    {
+      "id": "chemie-bos-12",
+      "app": "chemie-bos-12",
+      "version": "0.0",
+      "title": "Chemie 12",
+      "fach": "chemie",
+      "grade": 12,
+      "school": "bos",
+      "zweige": "Technik (T), Agrarwirtschaft, Bio- und Umwelttechnologie (ABU) und Gesundheit (GH)",
+      "lessons": 49,
+      "cards": 147,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Wie Chemiker denken und arbeiten",
+        "Aufbau des Periodensystems",
+        "Salze und Ionenbindung",
+        "Molekulare Stoffe und Elektronenpaarbindung",
+        "Säure-Base-Reaktionen",
+        "Funktionelle Gruppen, Ester und Biomoleküle",
+        "Reaktionsgeschwindigkeit und chemisches Gleichgewicht"
+      ],
+      "desc": "Chemie der 12. Klasse an der Berufsoberschule nach den drei Fachlehrplänen für Technik, ABU und Gesundheit: Isotope, Energiestufen und Orbitale, Salzbildung als Redoxreaktion, Verhältnisformeln, Ionengitter und Elektrolyse, Valenzstrichformeln, EPA-Modell, Polarität und zwischenmolekulare Wechselwirkungen, Säure-Base-Reaktionen, funktionelle Gruppen und IUPAC-Nomenklatur; dazu Lösungsmittel, Erdölprodukte und Ester (T, ABU), Esterhydrolyse/Verseifung sowie Reaktionsgeschwindigkeit, chemisches Gleichgewicht, MWG, K_S/K_B und pH-Berechnung (ABU) sowie Kondensation und Biomoleküle (GH). 49 Lektionen (T 36, ABU 45, GH 36) mit 49 Modellen, Aufgaben auf zwei Stufen und 147 ZAM-Karten. LehrplanPLUS Bayern."
+    },
+    {
+      "id": "informatik-fos-12",
+      "app": "informatik-fos-12",
+      "version": "0.0",
+      "title": "Informatik 12",
+      "fach": "informatik",
+      "grade": 12,
+      "school": "fos",
+      "zweige": "Wirtschaft und Verwaltung (W), Internationale Wirtschaft (IW), Sozialwesen (S), Agrarwirtschaft, Bio- und Umwelttechnologie (ABU), Gestaltung (G), Gesundheit (GH) und Technik (T)",
+      "lessons": 43,
+      "cards": 129,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Entwicklung relationaler Datenbanken",
+        "Implementierung und Nutzung relationaler Datenbanken",
+        "Datenmanagement in relationalen Datenbanken",
+        "Gesellschaft und Informatik",
+        "Technische Grundlagen",
+        "Netzwerke realisieren",
+        "Visualisierung von Daten",
+        "Grundlagen der Softwareentwicklung",
+        "Prozedurale Programmierung",
+        "Objektorientierte Programmierung",
+        "Gestaltung von IT-Anwendungen",
+        "Modellbildung und Simulation",
+        "Objektorientierte Analyse",
+        "ERP-Systeme – Finanzbuchhaltung",
+        "ERP-Systeme – Material- und Produktionswirtschaft",
+        "IT-Projekt"
+      ],
+      "desc": "Informatik der 12. Klasse an der Fachoberschule nach beiden Fassungen des modularen Fachlehrplans: Profilfach W und Wahlpflichtfach IW, S, ABU, G, GH (Pflicht: relationale Datenbanken) sowie Wahlpflichtfach T (Pflicht: Grundlagen der Softwareentwicklung), dazu alle Wahlmodule. Anomalien, ER-Modell, Normalformen, SQL mit JOIN und GROUP BY, Formulare und Berichte, Urheberrecht und Verschlüsselung, Rechnerarchitektur und Netze, Histogramme, Struktogramm, Verzweigungen und Schleifen, Funktionen, Klassen und Vererbung, Barrierefreiheit, Wachstumsmodelle und Räuber-Beute-Simulation, UML, ERP-Buchungen und Stücklisten, Gantt-Diagramm und Scrum. 43 Lektionen (W 43, T 38) mit 43 Werkstätten, Aufgaben auf zwei Stufen und 129 ZAM-Karten. LehrplanPLUS Bayern."
+    },
+    {
+      "id": "informatik-bos-12",
+      "app": "informatik-bos-12",
+      "version": "0.0",
+      "title": "Informatik 12",
+      "fach": "informatik",
+      "grade": 12,
+      "school": "bos",
+      "zweige": "W, IW, S, ABU, GH · T",
+      "lessons": 32,
+      "cards": 96,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Relationale Datenbanken und SQL",
+        "Datenmanagement",
+        "Grundlagen der Softwareentwicklung",
+        "Gesellschaft und Technische Grundlagen",
+        "Netzwerke und Datenvisualisierung",
+        "Prozedurale und Objektorientierte Programmierung",
+        "IT-Ergonomie, Modellbildung und OOA",
+        "ERP-Systeme und IT-Projekt"
+      ],
+      "desc": "Informatik 12 an der bayerischen Berufsoberschule in beiden Ausprägungen (Profilfach W / IW, S, ABU, GH mit Pflichtbereich Datenbanken sowie vertiefendes Wahlpflichtfach T mit Pflichtbereich Softwareentwicklung) in 32 Lektionen über alle 16 Lernbereiche. Jede Lektion bietet ein dreiteiliges interaktives SVG-Schaubild, eine live aktualisierte SVG-Werkstatt, Schnellcheck und Aufgaben auf zwei Stufen; dazu 96 ZAM-Karten. LehrplanPLUS Bayern."
     }
   ]
 }

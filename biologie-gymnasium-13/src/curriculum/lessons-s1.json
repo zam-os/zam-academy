@@ -1,0 +1,488 @@
+[
+  {
+    "id": "b13-blick",
+    "lb": 1,
+    "section": "1",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "title": "Vom Blatt zur Biosphäre",
+    "period": "B13 LB 1 · Erkenntnisgewinnung, Kommunikation und Bewertung",
+    "intro": "Warum kann eine kleinere Blattöffnung sowohl dem Baum als auch seiner Umgebung etwas ausmachen?",
+    "paragraphs": [
+      "Spaltöffnungen verbinden die feuchten Zellwände im Blatt mit der Luft. Struktur und Funktion gehören zusammen. Sinkt der Innendruck der Schließzellen, verkleinert sich der Spalt. Das ist eine proximate, kausale Erklärung.",
+      "Wassersparende Varianten konnten unter Trockenheit mehr Nachkommen hinterlassen. Diese ultimate Erklärung knüpft an B12 an und unterstellt Pflanzen keine Absicht.",
+      "Von der Zelle über das Blatt bis zur Biosphäre ändern sich die Messgrößen. Weniger Verdunstung vieler Bäume verändert den Wasserfluss in die Atmosphäre."
+    ],
+    "example": "Ein Blatt verliert im Modell 4 statt 6 g Wasser pro Stunde. Ein Drittel weniger verdunstetes Wasser bedeutet auch weniger Verdunstungskühlung.",
+    "takeaway": "Eine Funktion beschreibt die Leistung, ein Mechanismus das Zustandekommen.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea"
+    ],
+    "quiz": {
+      "question": "Welche Aussage beschreibt eine Funktion der Spaltöffnung?",
+      "answer": "Sie ermöglicht Gasaustausch.",
+      "wrong": [
+        "Ihr Spalt wird durch Druckänderungen enger.",
+        "Ihre Form kann vererbt werden."
+      ],
+      "explanation": "Die Frage nach der Funktion zielt auf die Leistung der Öffnung. Durch sie gelangt CO₂ ins Blatt und Wasserdampf hinaus. Druckänderungen erklären dagegen, wie sich die Öffnung bewegt."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "Struktur",
+        "Mechanismus",
+        "Selektion",
+        "Systemebene"
+      ],
+      "entries": [
+        {
+          "text": "Erbliche Variante hinterlässt mehr Samen",
+          "target": 2,
+          "feedback": "Selektion – Wassersparende Varianten konnten unter Trockenheit mehr Nachkommen hinterlassen. Diese ultimate Erklärung knüpft an B12 an und unterstellt Pflanzen keine Absicht."
+        },
+        {
+          "text": "Ein Bestand kühlt die Umgebung weniger",
+          "target": 3,
+          "feedback": "Systemebene – Von der Zelle über das Blatt bis zur Biosphäre ändern sich die Messgrößen. Weniger Verdunstung vieler Bäume verändert den Wasserfluss in die Atmosphäre."
+        },
+        {
+          "text": "Druck fällt und der Spalt wird enger",
+          "target": 1,
+          "feedback": "Mechanismus – Sinkt der Innendruck der Schließzellen, verkleinert sich der Spalt. Das ist eine proximate, kausale Erklärung."
+        },
+        {
+          "text": "Verbindung zwischen Blattinnerem und Luft",
+          "target": 0,
+          "feedback": "Struktur – Spaltöffnungen verbinden die feuchten Zellwände im Blatt mit der Luft. Struktur und Funktion gehören zusammen."
+        }
+      ],
+      "conclusion": "Eine Funktion beschreibt die Leistung, ein Mechanismus das Zustandekommen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Warum kann eine kleinere Blattöffnung sowohl dem Baum als auch seiner Umgebung etwas ausmachen? Nutze „Struktur“ und „Mechanismus“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "hints": [
+          "Beginne mit „Struktur“. Verbindung zwischen Blattinnerem und Luft",
+          "Welche Rolle spielt „Selektion“ für deine Erklärung?"
+        ],
+        "model": "Spaltöffnungen verbinden die feuchten Zellwände im Blatt mit der Luft. Struktur und Funktion gehören zusammen. Sinkt der Innendruck der Schließzellen, verkleinert sich der Spalt. Das ist eine proximate, kausale Erklärung. Ein Blatt verliert im Modell 4 statt 6 g Wasser pro Stunde. Ein Drittel weniger verdunstetes Wasser bedeutet auch weniger Verdunstungskühlung. Eine Funktion beschreibt die Leistung, ein Mechanismus das Zustandekommen.",
+        "criteria": [
+          "Struktur fachlich eingeordnet",
+          "Mechanismus im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "„Der Kaktus wollte Wasser sparen und bekam Dornen.“ Ersetze die Aussage durch zwei fachliche Erklärungen.",
+        "hints": [
+          "Achte auf den Aspekt „Bau“.",
+          "Prüfe auch den Punkt „Wasserverlust“."
+        ],
+        "model": "Dornen sind umgebildete Blätter mit kleiner Oberfläche. Dadurch kann der Wasserverlust geringer sein. Erbliche Varianten mit diesem Merkmal konnten in Trockenperioden mehr Nachkommen haben.",
+        "criteria": [
+          "Bau",
+          "Wasserverlust",
+          "Selektion ohne Absicht"
+        ]
+      }
+    },
+    "figures": [
+      "b13-blick"
+    ],
+    "review": "Anknüpfung an B12 · Evolution durch Selektion"
+  },
+  {
+    "id": "b13-versuch",
+    "lb": 1,
+    "section": "1",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "title": "Wie prüfst du eine Hypothese?",
+    "period": "B13 LB 1 · Erkenntnisgewinnung, Kommunikation und Bewertung",
+    "intro": "Wie trennst du den Einfluss der Lampe von dem der Wassertemperatur?",
+    "paragraphs": [
+      "Licht liefert Energie für die Photosynthese. Bei Lichtmangel sollte die Sauerstoffabgabe eines Wasserpflanzensprosses mit der Beleuchtung steigen. Verändere die unabhängige Variable gezielt. Vergleiche mit einer schwach beleuchteten Referenz bei gleicher Temperatur, Blattfläche und CO₂-Versorgung.",
+      "Erfasse mit einem Sensor die Änderung der Sauerstoffkonzentration pro Minute. Protokolliere zusätzlich sichtbare Veränderungen, Bedingungen, Einheiten und unabhängige Wiederholungen.",
+      "Vergleiche Mittelwerte und Streuung mit der Vorhersage. Eine reproduzierbare Gegenbeobachtung kann eine allgemeine Behauptung widerlegen."
+    ],
+    "example": "Bei wenig Licht betragen die Modellwerte 1, 2 und 3 Einheiten, bei mehr Licht 4, 5 und 6. Die Mittelwerte 2 und 5 stützen die Vorhersage für diesen Bereich.",
+    "takeaway": "Nur wenn du Störgrößen kontrollierst, kannst du den beobachteten Unterschied dem geprüften Faktor zuordnen.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea"
+    ],
+    "quiz": {
+      "question": "Was gefährdet die Deutung eines Beleuchtungsversuchs am stärksten?",
+      "answer": "Die stärkere Lampe erwärmt zugleich das Wasser.",
+      "wrong": [
+        "Die Sprosse geben bei stärkerem Licht unterschiedlich viel Sauerstoff ab.",
+        "Mehrere gleichartige Sprosse werden verglichen."
+      ],
+      "explanation": "Wärme verändert ebenfalls die Photosyntheserate. Steigen Temperatur und Beleuchtung gemeinsam, kannst du ihre Wirkungen nicht trennen. Eine unterschiedliche Sauerstoffabgabe ist dagegen gerade die Messgröße, die du untersuchst."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "Hypothese",
+        "Einfluss",
+        "Messgröße",
+        "Auswertung"
+      ],
+      "entries": [
+        {
+          "text": "Ein Sensor liefert Werte in mg pro Liter und Minute",
+          "target": 2,
+          "feedback": "Messgröße – Erfasse mit einem Sensor die Änderung der Sauerstoffkonzentration pro Minute. Protokolliere zusätzlich sichtbare Veränderungen, Bedingungen, Einheiten und unabhängige Wiederholungen."
+        },
+        {
+          "text": "Die Beleuchtung wird gezielt verändert",
+          "target": 1,
+          "feedback": "Einfluss – Verändere die unabhängige Variable gezielt. Vergleiche mit einer schwach beleuchteten Referenz bei gleicher Temperatur, Blattfläche und CO₂-Versorgung."
+        },
+        {
+          "text": "Mittelwerte werden mit der Prognose verglichen",
+          "target": 3,
+          "feedback": "Auswertung – Vergleiche Mittelwerte und Streuung mit der Vorhersage. Eine reproduzierbare Gegenbeobachtung kann eine allgemeine Behauptung widerlegen."
+        },
+        {
+          "text": "Mehr Licht sollte bei Lichtmangel die Rate erhöhen",
+          "target": 0,
+          "feedback": "Hypothese – Licht liefert Energie für die Photosynthese. Bei Lichtmangel sollte die Sauerstoffabgabe eines Wasserpflanzensprosses mit der Beleuchtung steigen."
+        }
+      ],
+      "conclusion": "Nur wenn du Störgrößen kontrollierst, kannst du den beobachteten Unterschied dem geprüften Faktor zuordnen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wie trennst du den Einfluss der Lampe von dem der Wassertemperatur? Nutze „Hypothese“ und „Einfluss“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "hints": [
+          "Beginne mit „Hypothese“. Mehr Licht sollte bei Lichtmangel die Rate erhöhen",
+          "Welche Rolle spielt „Messgröße“ für deine Erklärung?"
+        ],
+        "model": "Licht liefert Energie für die Photosynthese. Bei Lichtmangel sollte die Sauerstoffabgabe eines Wasserpflanzensprosses mit der Beleuchtung steigen. Verändere die unabhängige Variable gezielt. Vergleiche mit einer schwach beleuchteten Referenz bei gleicher Temperatur, Blattfläche und CO₂-Versorgung. Bei wenig Licht betragen die Modellwerte 1, 2 und 3 Einheiten, bei mehr Licht 4, 5 und 6. Die Mittelwerte 2 und 5 stützen die Vorhersage für diesen Bereich. Nur wenn du Störgrößen kontrollierst, kannst du den beobachteten Unterschied dem geprüften Faktor zuordnen.",
+        "criteria": [
+          "Hypothese fachlich eingeordnet",
+          "Einfluss im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Bei doppelter Beleuchtung bleibt die Rate einmal gleich. Widerlegt das den Nutzen von Licht? Entwirf eine Nachprüfung.",
+        "hints": [
+          "Achte auf den Aspekt „Geltungsbereich“.",
+          "Prüfe auch den Punkt „Variablenkontrolle“."
+        ],
+        "model": "Die Ausgangsbeleuchtung könnte bereits zur Sättigung führen. Ich vergleiche auch niedrigere Lichtstärken bei konstantem CO₂-Angebot und gleicher Temperatur. Unabhängige Messreihen zeigen, ob das Plateau wiederkehrt.",
+        "criteria": [
+          "Geltungsbereich",
+          "Variablenkontrolle",
+          "Wiederholung"
+        ]
+      }
+    },
+    "figures": [
+      "b13-versuch"
+    ]
+  },
+  {
+    "id": "b13-evidenz",
+    "lb": 1,
+    "section": "1",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "title": "Wann trägt ein Modell?",
+    "period": "B13 LB 1 · Erkenntnisgewinnung, Kommunikation und Bewertung",
+    "intro": "Wie erkennst du, ob eine flache Kurve biologisch oder technisch bedingt ist?",
+    "paragraphs": [
+      "Eine Theorie bündelt geprüfte Erklärungen. Aus der begrenzten Zahl von Enzymen folgt etwa die Erwartung einer Sättigung bei steigendem Substratangebot. Eine Kurve stellt ausgewählte Beziehungen dar. Die Annahme konstanter Temperatur macht Vorhersagen möglich, begrenzt aber deren Übertragbarkeit.",
+      "Intersubjektivität verlangt nachvollziehbare Messregeln. Unabhängige Gruppen prüfen die Reproduzierbarkeit und suchen gezielt nach Befunden, die der Vorhersage widersprechen.",
+      "Wissenschaftliche Aussagen müssen logisch zusammenpassen und an Evidenz scheitern können. Bei Abweichungen prüfst du Messfehler und Modellannahmen und passt die Erklärung begründet an."
+    ],
+    "example": "Ein Sensor zeigt ab 10 Einheiten immer 10 an. Ein Kalibrierwert von 15 erscheint ebenfalls als 10. Das Plateau belegt hier nur die Messgrenze.",
+    "takeaway": "Ein Modell bleibt vorläufig und muss an unabhängigen Messungen prüfbar sein.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea"
+    ],
+    "quiz": {
+      "question": "Was macht die Behauptung „Die Rate steigt bei jeder Verdopplung“ falsifizierbar?",
+      "answer": "Ein zuverlässig gemessenes Plateau widerspräche ihr.",
+      "wrong": [
+        "Sie enthält einen Fachbegriff.",
+        "Eine Mehrheit hält sie für plausibel."
+      ],
+      "explanation": "Die Behauptung gilt angeblich für jede Verdopplung. Schon eine zuverlässig belegte Verdopplung ohne Anstieg widerspricht ihr. Ob viele Menschen zustimmen, ändert daran nichts."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "Theorie",
+        "Modell",
+        "Prüfbarkeit",
+        "Revision"
+      ],
+      "entries": [
+        {
+          "text": "Neue Evidenz erfordert eine veränderte Erklärung",
+          "target": 3,
+          "feedback": "Revision – Wissenschaftliche Aussagen müssen logisch zusammenpassen und an Evidenz scheitern können. Bei Abweichungen prüfst du Messfehler und Modellannahmen und passt die Erklärung begründet an."
+        },
+        {
+          "text": "Andere Gruppen erhalten alle Messregeln",
+          "target": 2,
+          "feedback": "Prüfbarkeit – Intersubjektivität verlangt nachvollziehbare Messregeln. Unabhängige Gruppen prüfen die Reproduzierbarkeit und suchen gezielt nach Befunden, die der Vorhersage widersprechen."
+        },
+        {
+          "text": "Begrenzte Enzymzahl begründet eine Vorhersage",
+          "target": 0,
+          "feedback": "Theorie – Eine Theorie bündelt geprüfte Erklärungen. Aus der begrenzten Zahl von Enzymen folgt etwa die Erwartung einer Sättigung bei steigendem Substratangebot."
+        },
+        {
+          "text": "Die Temperatur gilt rechnerisch als unveränderlich",
+          "target": 1,
+          "feedback": "Modell – Eine Kurve stellt ausgewählte Beziehungen dar. Die Annahme konstanter Temperatur macht Vorhersagen möglich, begrenzt aber deren Übertragbarkeit."
+        }
+      ],
+      "conclusion": "Ein Modell bleibt vorläufig und muss an unabhängigen Messungen prüfbar sein."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wie erkennst du, ob eine flache Kurve biologisch oder technisch bedingt ist? Nutze „Theorie“ und „Modell“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "hints": [
+          "Beginne mit „Theorie“. Begrenzte Enzymzahl begründet eine Vorhersage",
+          "Welche Rolle spielt „Prüfbarkeit“ für deine Erklärung?"
+        ],
+        "model": "Eine Theorie bündelt geprüfte Erklärungen. Aus der begrenzten Zahl von Enzymen folgt etwa die Erwartung einer Sättigung bei steigendem Substratangebot. Eine Kurve stellt ausgewählte Beziehungen dar. Die Annahme konstanter Temperatur macht Vorhersagen möglich, begrenzt aber deren Übertragbarkeit. Ein Sensor zeigt ab 10 Einheiten immer 10 an. Ein Kalibrierwert von 15 erscheint ebenfalls als 10. Das Plateau belegt hier nur die Messgrenze. Ein Modell bleibt vorläufig und muss an unabhängigen Messungen prüfbar sein.",
+        "criteria": [
+          "Theorie fachlich eingeordnet",
+          "Modell im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Gruppe A findet ein Optimum bei 25 °C, Gruppe B bei 35 °C. Beide behaupten, es gelte für alle Pflanzen. Prüfe das.",
+        "hints": [
+          "Achte auf den Aspekt „Alternative Erklärung“.",
+          "Prüfe auch den Punkt „Vergleichbarkeit“."
+        ],
+        "model": "Arten und Messbereiche können abweichen. Beide Gruppen sollten dieselben Arten mit kalibrierten Geräten über denselben Bereich prüfen. Bleiben artspezifische Unterschiede bestehen, ist ein universelles Optimum unhaltbar.",
+        "criteria": [
+          "Alternative Erklärung",
+          "Vergleichbarkeit",
+          "Geltungsgrenze"
+        ]
+      }
+    },
+    "figures": [
+      "b13-evidenz"
+    ]
+  },
+  {
+    "id": "b13-quellen",
+    "lb": 1,
+    "section": "1",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "title": "Vom Messprotokoll zum Kurzvortrag",
+    "period": "B13 LB 1 · Erkenntnisgewinnung, Kommunikation und Bewertung",
+    "intro": "Wie prüfst du eine überraschende Erfolgsmeldung vor einem Referat?",
+    "paragraphs": [
+      "Suche gezielt nach Originaldaten und unabhängigen Übersichten. Prüfe Autorenschaft, Datum, Auftraggeber und Zweck, bevor du eine Aussage übernimmst. Gleiche Einheiten, Zeitraum und Stichprobe verschiedener Quellen ab. Ein Werbetext kann korrekte Einzelwerte auswählen und ungünstige Messungen weglassen.",
+      "Übertrage eine Messreihe in ein Diagramm mit Einheiten und erläutere den Trend in Alltagssprache. Erkläre der Klasse anschließend den Fachbegriff.",
+      "Kennzeichne wörtliche Zitate und nenne Urheber, Titel, Jahr und Fundstelle auch für fremde Grafiken. Prüfe Einwände am Original und korrigiere deine These bei besserer Evidenz."
+    ],
+    "example": "„Doppelte Ernte“ meint im Prospekt 2 statt 1 kg je Topf. Der Bericht nennt doppelt so große Töpfe. Pro Liter Erde bleibt die Ernte gleich.",
+    "takeaway": "Eine Aussage lässt sich erst prüfen, wenn Herkunft und Bezugsgröße der Daten erkennbar sind.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea"
+    ],
+    "quiz": {
+      "question": "Woran erkennst du eine nachprüfbare Grafik?",
+      "answer": "Messgröße, Einheit, Stichprobe und Quelle sind angegeben.",
+      "wrong": [
+        "Die Kurve verläuft glatt.",
+        "Das Logo des Anbieters ist zu sehen."
+      ],
+      "explanation": "Messgröße und Einheit sagen dir, was die Zahlen bedeuten. Stichprobe und Quelle zeigen, worauf sie beruhen und wo du die Angaben nachprüfen kannst."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "Herkunft",
+        "Vergleich",
+        "Darstellung",
+        "Diskussion"
+      ],
+      "entries": [
+        {
+          "text": "Eine Mitschülerin widerlegt die These mit Originaldaten",
+          "target": 3,
+          "feedback": "Diskussion – Kennzeichne wörtliche Zitate und nenne Urheber, Titel, Jahr und Fundstelle auch für fremde Grafiken. Prüfe Einwände am Original und korrigiere deine These bei besserer Evidenz."
+        },
+        {
+          "text": "Sind beide Angaben auf dieselbe Fläche bezogen?",
+          "target": 1,
+          "feedback": "Vergleich – Gleiche Einheiten, Zeitraum und Stichprobe verschiedener Quellen ab. Ein Werbetext kann korrekte Einzelwerte auswählen und ungünstige Messungen weglassen."
+        },
+        {
+          "text": "Wer finanziert die Untersuchung?",
+          "target": 0,
+          "feedback": "Herkunft – Suche gezielt nach Originaldaten und unabhängigen Übersichten. Prüfe Autorenschaft, Datum, Auftraggeber und Zweck, bevor du eine Aussage übernimmst."
+        },
+        {
+          "text": "Eine Tabelle wird zum beschrifteten Balkendiagramm",
+          "target": 2,
+          "feedback": "Darstellung – Übertrage eine Messreihe in ein Diagramm mit Einheiten und erläutere den Trend in Alltagssprache. Erkläre der Klasse anschließend den Fachbegriff."
+        }
+      ],
+      "conclusion": "Eine Aussage lässt sich erst prüfen, wenn Herkunft und Bezugsgröße der Daten erkennbar sind."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wie prüfst du eine überraschende Erfolgsmeldung vor einem Referat? Nutze „Herkunft“ und „Vergleich“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "hints": [
+          "Beginne mit „Herkunft“. Wer finanziert die Untersuchung?",
+          "Welche Rolle spielt „Darstellung“ für deine Erklärung?"
+        ],
+        "model": "Suche gezielt nach Originaldaten und unabhängigen Übersichten. Prüfe Autorenschaft, Datum, Auftraggeber und Zweck, bevor du eine Aussage übernimmst. Gleiche Einheiten, Zeitraum und Stichprobe verschiedener Quellen ab. Ein Werbetext kann korrekte Einzelwerte auswählen und ungünstige Messungen weglassen. „Doppelte Ernte“ meint im Prospekt 2 statt 1 kg je Topf. Der Bericht nennt doppelt so große Töpfe. Pro Liter Erde bleibt die Ernte gleich. Eine Aussage lässt sich erst prüfen, wenn Herkunft und Bezugsgröße der Daten erkennbar sind.",
+        "criteria": [
+          "Herkunft fachlich eingeordnet",
+          "Vergleich im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Verein meldet 30 statt 20 Vogelarten nach fünf statt zwei Begehungen. Plane eine Folie für jüngere Schüler und reagiere auf die These „Der Schutz wirkt“.",
+        "hints": [
+          "Achte auf den Aspekt „Grafik und Beleg“.",
+          "Prüfe auch den Punkt „Verständliche Erklärung“."
+        ],
+        "model": "Ich zeige zwei Balken mit Artenzahlen, Begehungszahl und Quellenangabe. Wer öfter sucht, entdeckt oft mehr Arten. Für eine Wirkung brauche ich vergleichbaren Aufwand und eine Vergleichsfläche.",
+        "criteria": [
+          "Grafik und Beleg",
+          "Verständliche Erklärung",
+          "Einwand prüfen"
+        ]
+      }
+    },
+    "figures": [
+      "b13-quellen"
+    ]
+  },
+  {
+    "id": "b13-urteil",
+    "lb": 1,
+    "section": "1",
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "title": "Wessen Werte zählen am Fluss?",
+    "period": "B13 LB 1 · Erkenntnisgewinnung, Kommunikation und Bewertung",
+    "intro": "Warum kann dieselbe Hochwasserprognose zu verschiedenen Entscheidungen führen?",
+    "paragraphs": [
+      "Eine Aue kann Hochwasserspitzen dämpfen. Messwerte und Modelle klären die mögliche Wirkung und ihre Unsicherheit. Die Forderung nach Schutz aller Anwohner ist normativ. Ihr liegen etwa Sicherheit und Gerechtigkeit zugrunde. Aus einer Messung allein folgt keine Pflicht.",
+      "Vergleiche Deichbau und Rückverlegung nach Artenvielfalt, Kosten, landwirtschaftlichem Einkommen und politischer Umsetzbarkeit. Lege offen, welches Kriterium für dich Vorrang hat.",
+      "Prüfe kurzfristige lokale Lasten und langfristigen Nutzen auch flussabwärts. Verlagerte Produktion kann andernorts Flächen beanspruchen. Überdenke dein Urteil aus Sicht der Betroffenen."
+    ],
+    "example": "Bei gleicher Schutzwirkung bevorzuge ich mehr Auenfläche wegen der Lebensräume. Ohne Entschädigung tragen einzelne Betriebe aber die Kosten für einen gemeinsamen Nutzen.",
+    "takeaway": "Ein begründetes Urteil verbindet überprüfbare Folgen mit offengelegten Wertmaßstäben.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea"
+    ],
+    "quiz": {
+      "question": "Welche Aussage enthält ein Werturteil?",
+      "answer": "Faire Entschädigung soll Vorrang haben.",
+      "wrong": [
+        "Die Fläche umfasst zehn Hektar.",
+        "Das Wasser stieg um einen Meter."
+      ],
+      "explanation": "„Soll Vorrang haben“ gewichtet Gerechtigkeit gegenüber anderen Zielen. Die Höhe des Wasserstands und die Größe einer Fläche kannst du dagegen messen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Hinweise, vier Begriffe",
+      "instruction": "Ordne jedem Hinweis den passenden Begriff aus dem Schaubild zu. Verwende jeden Begriff einmal.",
+      "categories": [
+        "Befund",
+        "Wert",
+        "Kriterien",
+        "Folgen"
+      ],
+      "entries": [
+        {
+          "text": "Künftiger Flächenbedarf wird ins Ausland verlagert",
+          "target": 3,
+          "feedback": "Folgen – Prüfe kurzfristige lokale Lasten und langfristigen Nutzen auch flussabwärts. Verlagerte Produktion kann andernorts Flächen beanspruchen. Überdenke dein Urteil aus Sicht der Betroffenen."
+        },
+        {
+          "text": "Der Spitzenpegel sinkt im Modell um 20 cm",
+          "target": 0,
+          "feedback": "Befund – Eine Aue kann Hochwasserspitzen dämpfen. Messwerte und Modelle klären die mögliche Wirkung und ihre Unsicherheit."
+        },
+        {
+          "text": "Niemand soll seine Existenzgrundlage verlieren",
+          "target": 1,
+          "feedback": "Wert – Die Forderung nach Schutz aller Anwohner ist normativ. Ihr liegen etwa Sicherheit und Gerechtigkeit zugrunde. Aus einer Messung allein folgt keine Pflicht."
+        },
+        {
+          "text": "Kosten zählen doppelt so stark wie Bauzeit",
+          "target": 2,
+          "feedback": "Kriterien – Vergleiche Deichbau und Rückverlegung nach Artenvielfalt, Kosten, landwirtschaftlichem Einkommen und politischer Umsetzbarkeit. Lege offen, welches Kriterium für dich Vorrang hat."
+        }
+      ],
+      "conclusion": "Ein begründetes Urteil verbindet überprüfbare Folgen mit offengelegten Wertmaßstäben."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Warum kann dieselbe Hochwasserprognose zu verschiedenen Entscheidungen führen? Nutze „Befund“ und „Wert“ als Ausgangspunkt. Beziehe das Beispiel ein.",
+        "hints": [
+          "Beginne mit „Befund“. Der Spitzenpegel sinkt im Modell um 20 cm",
+          "Welche Rolle spielt „Kriterien“ für deine Erklärung?"
+        ],
+        "model": "Eine Aue kann Hochwasserspitzen dämpfen. Messwerte und Modelle klären die mögliche Wirkung und ihre Unsicherheit. Die Forderung nach Schutz aller Anwohner ist normativ. Ihr liegen etwa Sicherheit und Gerechtigkeit zugrunde. Aus einer Messung allein folgt keine Pflicht. Bei gleicher Schutzwirkung bevorzuge ich mehr Auenfläche wegen der Lebensräume. Ohne Entschädigung tragen einzelne Betriebe aber die Kosten für einen gemeinsamen Nutzen. Ein begründetes Urteil verbindet überprüfbare Folgen mit offengelegten Wertmaßstäben.",
+        "criteria": [
+          "Befund fachlich eingeordnet",
+          "Wert im Zusammenhang erklärt",
+          "Beispiel mit der Leitfrage verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Ort will einen Auwald für günstige Wohnungen roden. Entwickle ein bedingtes Urteil mit einer Alternative.",
+        "hints": [
+          "Achte auf den Aspekt „Interessenkonflikt“.",
+          "Prüfe auch den Punkt „Priorität“."
+        ],
+        "model": "Bezahlbares Wohnen fördert Teilhabe, der Auwald mindert Hochwasserrisiken. Wegen schwer umkehrbarer Schäden gewichte ich den Schutz höher und prüfe Baulücken. Fehlen diese, muss die Gemeinde Kosten und Schutzwirkung anderer Standorte offen vergleichen.",
+        "criteria": [
+          "Interessenkonflikt",
+          "Priorität",
+          "Alternative mit Bedingung"
+        ]
+      }
+    },
+    "figures": [
+      "b13-urteil"
+    ]
+  }
+]

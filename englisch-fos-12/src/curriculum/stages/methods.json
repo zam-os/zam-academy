@@ -1,0 +1,444 @@
+[
+	{
+		"id": "efos12-learning-vocabulary",
+		"stage": "methods",
+		"title": "Match vocabulary methods to your task",
+		"skill": "Den eigenen Lerntyp reflektieren und Hilfsmittel sowie Arbeitstechniken beim Wortschatzerwerb begründet auswählen und optimieren.",
+		"bindings": [
+			"4"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"cambridge"
+		],
+		"paragraphs": [
+			"Nicht jede Methode passt zu jedem Lernweg. Auditiv lernst du über Hören und Sprechen, visuell über Bilder und geordnete Strukturen, kommunikativ über Gebrauch im Gespräch, haptisch über Bewegung und Anfassen. Du bestimmst selbst, welcher Weg bei dir am schnellsten trägt, statt die Empfehlung einer Methode blind zu übernehmen.",
+			"In der Praxis testest du die Wege an einem kleinen Wortfeld. Du sortierst ein Wort auf einer Karteikarte, sprichst ein Wort nach einer Aufnahme nach, verwendest ein Wort in einem Selbstgespräch und ordnest ein Wort in eine Mindmap ein. Danach behältst du die zwei Techniken, die dir die meisten Abrufe gelingen, und legst Wörterbuch und Lern-App nur für die Lücken bereit.",
+			"Typische Falle: Du probierst alle Techniken aus und bleibst bei keiner. Ein Hilfsmittel hilft nur, wenn es zu deinem Lerntyp passt und du es regelmäßig nutzt; ein Wörterbuch, das gelesen, aber nie angewendet wird, bringt dir keinen festen Wortschatz."
+		],
+		"material": "Four students compared how they learn new words. Nora, who learns best by ear, kept a short recording of herself repeating a word with a sentence and checked her pronunciation by recording the same word again a week later. Lea, who learns best by seeing, drew a mind map with the new word in the middle and connected it to related words, a picture and one example sentence. Sami, who learns best by talking, set himself the rule that every new word had to appear in a self-talk on the same evening, and he used the words in a short dialogue with a classmate. Tarek, who learns best by doing, sorted index cards of his vocabulary into piles of synonyms, opposites and words that did not belong, and he moved the cards with his hands until the groups were right. All four kept a dictionary beside them, but not for reading from A to Z: each one looked up only the words that were still missing after the first try, and all four underlined the collocations that they wanted to use themselves. The comparison showed that the useful method is not the one that sounds best, but the one that fits the way a person concentrates.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which method suits a learner who concentrates best while doing something with the hands?",
+			"answer": "Sorting index cards into synonym and opposite groups.",
+			"wrong": [
+				"Using the method that sounds the most scientific.",
+				"Applying all four methods at the same time."
+			],
+			"explanation": "Die Lernwege passen zu unterschiedlichen Konzentrationsformen; eine Methode für alle oder eine reine Werkzeugmenge führt nicht weiter."
+		},
+		"takeaway": "Bestimme zuerst deinen Lerntyp, dann wähle das passende Werkzeug: Karteikarten für den haptischen Weg, Mindmaps für den visuellen, Selbstgespräche für den kommunikativen, Aufnehmen und Nachsprechen für den auditiven Weg.",
+		"practice": [
+			{
+				"prompt": "Sorting cards by hand suits a ___ learner.",
+				"answers": [
+					"haptic"
+				],
+				"feedback": "Der haptische Lernweg nutzt Bewegung und Anfassen."
+			},
+			{
+				"prompt": "Recording yourself and listening back suits an ___ learner.",
+				"answers": [
+					"auditory"
+				],
+				"feedback": "Der auditive Lernweg nutzt Hören, Sprechen und Nachsprechen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Choose one learner from the text and write three sentences: learning type, matching technique, first step for next week.",
+				"model": "Lea learns best by seeing, so she builds a mind map with the new word in the centre and links it to related words and a picture. Her first step next week is to add one example sentence to every branch she creates. A dictionary stays beside her only for the words she still cannot place.",
+				"criteria": [
+					"Der Lerntyp wird aus dem Material benannt und dem passenden Lernweg zugeordnet.",
+					"Mindmap, Karteikarte, Selbstgespräch oder Aufnahme wird als konkrete Technik gewählt.",
+					"Der erste Schritt für die kommende Woche ist so formuliert, dass er ohne weitere Erklärung ausführbar ist."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Plan a six-week vocabulary routine for a classmate who must give a short talk: learning type, matching tools and one short test per stage.",
+				"model": "First I ask the classmate which way of learning works best for him and which tools he already owns. In the first two weeks he works with index cards, sorting new words into synonyms, opposites and useful phrases. In weeks three and four he uses the same words in self-talk and in a short dialogue with a classmate. In weeks five and six he records himself, listens back and marks the words he still confuses. After each stage he tests ten words and writes down which tool brought the most correct recalls.",
+				"criteria": [
+					"Die Wochenetappen bauen aufeinander auf und enden in einer überprüfbaren Testphase.",
+					"Jedes genannte Werkzeug passt zu dem eingestellten Lerntyp des Lernenden.",
+					"Der Test misst den Abruf und benennt, welche Technik die meisten richtigen Treffer brachte."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Lerntyp, Werkzeug oder Routine?",
+				"pieces": [
+					{
+						"id": "type",
+						"label": "Learning type",
+						"note": "Der Lerntyp entscheidet, welches Werkzeug du wählst."
+					},
+					{
+						"id": "tool",
+						"label": "Matching tool",
+						"note": "Wörterbuch, Mindmap und Karteikarte lösen verschiedene Aufgaben."
+					},
+					{
+						"id": "routine",
+						"label": "Weekly routine",
+						"note": "Nur wenige Techniken werden regelmäßig gepflegt."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "tool",
+					"label": "Which tool fits?",
+					"explanation": "Das Werkzeug folgt dem Lerntyp und wird nicht nach Gewohnheit gewählt."
+				},
+				{
+					"answer": "type",
+					"label": "Your type?",
+					"explanation": "Der Lerntyp wird bewusst benannt und nicht von anderen vorgegeben."
+				},
+				{
+					"answer": "routine",
+					"label": "Your routine?",
+					"explanation": "Eine kurze Routine mit wenigen Techniken bringt den Abruf voran."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos12-study-plan",
+		"stage": "methods",
+		"title": "Organise learning and collective progress",
+		"skill": "Lernprozess und Teamarbeit mit Zeitmanagement, SQ3R, Mindmapping und reflektierter Verantwortung für individuelle und gemeinsame Ziele organisieren.",
+		"bindings": [
+			"4"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"bbc-news"
+		],
+		"paragraphs": [
+			"Ein Lernprozess braucht eine Struktur, die du allein tragen kannst. Zeitmanagement heißt hier nicht, mehr Lernzeit einzuplanen, sondern eine Reihenfolge festzulegen und sichtbar zu machen, welche Etappen abgeschlossen sind. Verantwortung für den eigenen Fortschritt beginnt mit dieser Übersicht.",
+			"Bei der Texterschließung arbeitest du in zwei Tempi. Beim Skimming liest du schnell von oben bis unten und erfasst Titel, Gliederung, Kernaussage und Namen. Beim Scanning suchst du gezielt nach einzelnen Angaben wie Zahlen, Daten oder Begriffen und markierst die Stelle, an der du sie gefunden hast.",
+			"Typische Falle: Du verwechselst Skimmen und Scanning und liest beim ersten Durchgang zu genau. Oder du sammelst Argumente, ohne ihre Quelle zu notieren, dann kannst du sie später nicht belegen. Lege deshalb jede Argumentnummer mit Zeilenangabe ab."
+		],
+		"material": "Our class agreed on a plan for the term. Mara took over the timetable and split the preparation for the presentation into three stages: two weeks for collecting material, one week for sorting arguments and one week for rehearsals. Each stage has a fixed day when we meet, and the group chat stays open for questions in between, so nobody carries the whole load alone. To test whether the plan works, we started the first stage with a fast reading routine. The article in front of us describes how a small town changed its market square. First we skimmed it in one minute to see the general structure and to find the title, the subheadings and the names. Then we scanned it for three specific things: how many stalls the market has, which year the plan was approved and who pays for the repairs. We wrote the answers in three columns and marked the lines where the numbers appeared, so that later we could quote the exact sentence. Only then did we read the last two paragraphs closely. The result was faster than usual: in the first meeting we had already agreed which three arguments we wanted to use.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What is the first step when the group opens the article?",
+			"answer": "They skim it in one minute to see the structure and the names.",
+			"wrong": [
+				"They search for the year the plan was approved.",
+				"They read the last two paragraphs closely."
+			],
+			"explanation": "Skimming gibt zuerst den Überblick über Struktur und Thema; die gezielte Suche nach einzelnen Angaben ist Scanning und kommt danach."
+		},
+		"takeaway": "Erst skimmen, dann scannen, dann genau lesen: Planung in Etappen mit festen Terminen und geteilter Verantwortung hält deinen Lernfortschritt in Bewegung.",
+		"practice": [
+			{
+				"prompt": "Skimming gives you the ___ of a text, not every detail.",
+				"answers": [
+					"structure"
+				],
+				"feedback": "Der Überblick entsteht über Gliederung und Absätze."
+			},
+			{
+				"prompt": "In scanning you look for one specific ___ such as a date.",
+				"answers": [
+					"detail"
+				],
+				"feedback": "Beim Scanning zielt die Suche auf einzelne Angaben."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Turn the class plan into your own three-stage plan for the next unit.",
+				"model": "Stage one, two weeks: I collect and mark arguments and note the exact line for each one. Stage two, one week: I sort them, remove overlaps and choose three that support my position. Stage three, one week: I rehearse the three parts aloud and check the questions I expect. Every stage ends on a fixed day, and I report my status in the group chat.",
+				"criteria": [
+					"Die drei Etappen sind mit Dauer, Inhalt und fixem Abschlusstag geplant.",
+					"Zu jedem Argument ist die Stelle im Material vermerkt, an der es steht.",
+					"Die Verantwortung für Status und Einhaltung des Plans ist klar geregelt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "You have one hour before a short talk. Describe how you would prepare and which reading strategy you use at each step.",
+				"model": "In the first ten minutes I skim the briefing for the structure, the names and the main claim. In the next twenty minutes I scan for the three data points I need for my argument and mark the lines. Then I collect the arguments that fit my position and write them in three short sentences. In the last twenty minutes I read the contested part closely, because that is where my talk will be questioned. Finally I record myself twice and check whether my first minute is clear.",
+				"criteria": [
+					"Die Zeitanteile sind sinnvoll begrenzt und ergeben eine nachvollziehbare Reihenfolge.",
+					"Skimming, Scanning und genaues Lesen werden unterschieden und ihrem Zweck zugeordnet.",
+					"Die Vorbereitung endet mit einer überprüfbaren Probe der eigenen Darstellung."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "timeline",
+				"caption": "Welcher Schritt gehört zu welcher Phase?",
+				"pieces": [
+					{
+						"id": "plan",
+						"label": "Plan",
+						"note": "Zeitplan, Etappen und geteilte Verantwortung stehen am Anfang."
+					},
+					{
+						"id": "skim",
+						"label": "Skim",
+						"note": "Der schnelle Durchgang liefert Struktur und Thema."
+					},
+					{
+						"id": "scan",
+						"label": "Scan",
+						"note": "Die gezielte Suche findet einzelne Angaben mit Fundstelle."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "scan",
+					"label": "Find the details",
+					"explanation": "Beim Scanning suchst du einzelne Angaben und markierst ihre Stelle."
+				},
+				{
+					"answer": "plan",
+					"label": "Set the stages",
+					"explanation": "Der Plan legt Etappen, Termine und Verantwortung fest."
+				},
+				{
+					"answer": "skim",
+					"label": "Get the overview",
+					"explanation": "Das Skimmen bringt Struktur und Thema in einem Durchgang."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos12-sources-credibility",
+		"stage": "methods",
+		"title": "Cite and judge research sources",
+		"skill": "Wissenschaftspropädeutisch Herkunft, Methode und Glaubwürdigkeit von Quellen prüfen, triangulieren und formgerecht zitieren.",
+		"bindings": [
+			"4"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"fullfact",
+			"gov-uk"
+		],
+		"paragraphs": [
+			"Eine wissenschaftspropädeutische Arbeit macht ihren Weg nachvollziehbar. Neben Urheber, Institution, Datum und Interessenlage prüfst du Methode und Reichweite: Welche Gruppe wurde befragt, welche Primärquelle steht hinter einer Zahl, und was ist nur eine Zusammenfassung?",
+			"Zur glaubwürdigen Aussage gehört der Vergleich mit einer zweiten unabhängigen Quelle. Der Abgleich fragt, ob beide dieselbe Gruppe, denselben Zeitraum und dieselbe Definition verwenden; Übereinstimmung bei einem Schlagwort reicht nicht.",
+			"Zitieren heißt, die Quelle formgerecht zu identifizieren und die verwendete Stelle präzise zuzuordnen. Im Text genügt je nach Form Autor oder Institution, Titel, Erscheinungsdatum und Seiten- oder Absatzangabe; im Verzeichnis kommen URL und Abrufdatum für Onlinequellen hinzu."
+		],
+		"material": "A fictional research note compares three online entries. Entry one is a university report with named authors, a publication date and a link to an appendix; its survey includes sixty people from one region. Entry two is a public-office FAQ with no method, but it names the primary law and a dated page. Entry three is a discussion post that repeats a number from the FAQ without the date or the regional limit. The class traces the number to the report and finds that it applies only to one age group. The students cite the report as: Mira Kent, Regional Travel Survey (2026), appendix A, https://example.invalid/kent-survey, accessed 10 December 2026. They do not present example.invalid as a real source; it is used only to practise the structure of a citation.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which check exposes the discussion post?",
+			"answer": "Who wrote it, when it appeared and where the proof is.",
+			"wrong": [
+				"Whether its number is bigger than the numbers of the other entries.",
+				"Whether the style of the text sounds like a scientist."
+			],
+			"explanation": "Fehlender Urheber, fehlendes Datum und fehlender Beleg machen die Aussage unprüfbar; Größe und Stil einer Zahl sagen nichts über ihre Herkunft."
+		},
+		"takeaway": "Quelle prüfen heißt Herkunft, Methode, Reichweite und Interessenlage untersuchen, mit einer unabhängigen Angabe abgleichen und den Beleg formgerecht zitieren.",
+		"practice": [
+			{
+				"prompt": "A source without an author or a date is hard to ___.",
+				"answers": [
+					"verify"
+				],
+				"feedback": "Ohne Herkunft lässt sich die Aussage nicht überprüfen."
+			},
+			{
+				"prompt": "A claim becomes stronger when a second source ___ it.",
+				"answers": [
+					"confirms"
+				],
+				"feedback": "Der Abgleich mit einer zweiten Quelle stützt die Aussage."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Judge the three entries by origin, method, corroboration and whether the citation contains a date and access date.",
+				"model": "The university report is traceable because it names authors, date, method and appendix, but it is limited to sixty people from one region. The public FAQ is useful for the named law and date, yet it gives no method for broader claims. The discussion post fails because it omits author, date and limit and merely repeats a number. I would cite the report as author, title, year, appendix, URL and access date, and I would not use the invented classroom URL as a real source.",
+				"criteria": [
+					"Herkunft und Methode werden mit der konkreten Aussagegrenze geprüft.",
+					"Der unabhängige Abgleich wird von bloßer Wiederholung eines Zitats unterschieden.",
+					"Die Zitierform enthält die formalen Elemente und kennzeichnet die Übungsadresse."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Prepare a source note for a short research talk: check origin and method, compare with one independent source, write the citation and explain what you omit if a check fails.",
+				"model": "Origin: I record author, institution, publication date and the interest behind the page. Method: I look for group, period, definitions and a link to the primary data. Comparison: I search an independent report for the same group and period and note only matching definitions. Citation: I write author, title, year, precise appendix or paragraph, URL and access date. If the primary data or the date is missing, I omit the number from the talk and use the source only as a lead to verify elsewhere. If the comparison disagrees, I describe the disagreement instead of choosing the value I prefer.",
+				"criteria": [
+					"Herkunft, Methode, Abgleich und formgerechte Quellenangabe bilden einen nachvollziehbaren Arbeitsweg.",
+					"Der Umgang mit fehlendem Beleg oder widersprüchlicher Quelle ist konkret und offen.",
+					"Die Notiz unterscheidet Primärdaten, zusammenfassende Quelle und bloße Wiederholung."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Herkunft, Interesse oder Beleg?",
+				"pieces": [
+					{
+						"id": "origin",
+						"label": "Origin",
+						"note": "Urheber, Institution und Datum machen eine Quelle prüfbar."
+					},
+					{
+						"id": "interest",
+						"label": "Interest",
+						"note": "Wer davon profitiert, muss erkennbar sein."
+					},
+					{
+						"id": "evidence",
+						"label": "Evidence",
+						"note": "Beleg und zweite Quelle bestätigen oder widerlegen eine Aussage."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "interest",
+					"label": "Who benefits?",
+					"explanation": "Eine offengelegte Interessenlage schwächt die Quelle, verbietet sie aber nicht."
+				},
+				{
+					"answer": "evidence",
+					"label": "Proof or promise?",
+					"explanation": "Nur ein Beleg macht die Aussage überprüfbar, eine Zusage genügt nicht."
+				},
+				{
+					"answer": "origin",
+					"label": "Who wrote it?",
+					"explanation": "Urheber, Institution und Datum erlauben den ersten Zugriff auf die Quelle."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos12-present-media",
+		"stage": "methods",
+		"title": "Present complex material without hiding behind slides",
+		"skill": "Analoge und digitale Medien für eine freie, flüssige und adressatengerechte Präsentation strukturieren und Nachfragen souverän beantworten.",
+		"bindings": [
+			"4"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"un-sdgs"
+		],
+		"paragraphs": [
+			"Eine gute Präsentation trägt eine Botschaft pro Folie und eine sichtbare Dramaturgie: Einstieg, Hintergrund, Belege, Vorschlag. Diese Struktur kannst du frei sprechen, ohne abzulesen. Wenn du den Aufbau im Kopf hast, reagierst du auf Nachfragen, statt den Faden zu verlieren.",
+			"Medien bekommst du nach Aufgabe. Ein Flipchart mit einer Skizze eignet sich für etwas, das du erklärst, weil die Zuhörenden dem Entstehen zusehen. Folien, Bilder oder ein kurzer Clip helfen, wenn ein Zusammenhang sichtbar oder hörbar sein soll. Nicht jedes Medium passt zu jedem Thema, und jedes Medium muss eine Frage beantworten.",
+			"Typische Falle: Du liest die Folie vor, oder du willst jede Nachfrage sofort beantworten und rätst. Sag lieber, was du weißt, was die Quelle hergibt und wo deine Aussage endet. Eine ehrliche Grenze wirkt souverän, ein Erfinden nicht."
+		],
+		"material": "Our group prepared a presentation about the water used in our town. We wrote the draft as one page, because a slide should not hold a paragraph. The plan has six slides: the question at the start, one slide for the background, two slides for the two main findings, one slide with a simple diagram of the water cycle and a last slide with the three actions we suggest. We chose the media on purpose. The flip chart with a hand-drawn diagram stayed on the wall, because people trust a drawing that a presenter explains in person. A short video clip showed the same cycle in motion. The slides themselves stayed calm: large numbers, one colour for facts and another for proposals, and no animation at all. Each of us rehearsed the part we had written, and we decided who would answer which question. When the class asked why the number had changed, we answered with the year of the measurement instead of guessing. When someone asked for a solution, we pointed to the last slide and admitted that the second action needs more money. A short preparation gave us a clear structure and the confidence to speak freely afterwards.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What did the group do when a question had no ready answer?",
+			"answer": "They named the year of the measurement instead of guessing.",
+			"wrong": [
+				"They repeated the last slide word for word.",
+				"They asked the class to answer the question themselves."
+			],
+			"explanation": "Rückfragen beantwortest du mit der gesicherten Angabe oder einer klaren Grenze, nicht mit einer Vermutung."
+		},
+		"takeaway": "Gliederung zuerst: eine Botschaft pro Folie, Medien mit Aufgabe statt Dekoration. In der Rückfrage nennst du den Beleg oder die Grenze deiner Aussage.",
+		"practice": [
+			{
+				"prompt": "Each slide carries a single ___.",
+				"answers": [
+					"message"
+				],
+				"feedback": "Eine Botschaft pro Folie hält den Vortrag ruhig und frei."
+			},
+			{
+				"prompt": "A hand-drawn diagram on a flip chart helps the audience ___ the process.",
+				"answers": [
+					"follow"
+				],
+				"feedback": "Das Medium unterstützt die Erklärung im Vortrag."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Present your slide plan in sixty seconds and explain the job of every medium you use.",
+				"model": "We open with the question, then give the background on one slide, present our two findings on two slides and use a diagram of the water cycle to explain the process. The last slide lists three actions. Each slide carries one message, and we use the flip chart only for the diagram. Questions about the evidence are answered by the person who prepared that part.",
+				"criteria": [
+					"Die Dramaturgie von Einstieg bis Vorschlag ist vollständig und in der richtigen Reihenfolge genannt.",
+					"Jedem Medium ist eine Aufgabe zugeordnet und keines dient nur der Dekoration.",
+					"Die Aufteilung der Nachfragen im Team ist sichtbar gemacht."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Answer two follow-up questions about your topic, and one of them asks for evidence you do not have.",
+				"model": "For the first question I answer with the year and the source we used, because that is what the measurement gives us. For the second question I say that we do not have figures for that region yet and I offer to look them up and report back. Then I point to the slide that shows what we do know. I do not invent a number and I do not repeat the slide word for word.",
+				"criteria": [
+					"Die erste Frage wird mit einer gesicherten Angabe aus dem Material beantwortet.",
+					"Die zweite Frage wird als Grenze benannt, ohne zu spekulieren oder zu erfinden.",
+					"Die Antworten bleiben flüssig und knapp und leiten nicht einfach die Folie vor."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Struktur, Medium oder Rückfrage?",
+				"pieces": [
+					{
+						"id": "structure",
+						"label": "Structure",
+						"note": "Einstieg, Belege und Vorschlag stehen in einer klaren Reihenfolge."
+					},
+					{
+						"id": "media",
+						"label": "Media",
+						"note": "Jedes Medium bekommt eine Aufgabe und wird begründet."
+					},
+					{
+						"id": "question",
+						"label": "Question",
+						"note": "Rückfragen werden mit Beleg oder klarer Grenze beantwortet."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "media",
+					"label": "Why this media?",
+					"explanation": "Jedes Medium wird wegen seiner Aufgabe gewählt und nicht wegen seines Effekts."
+				},
+				{
+					"answer": "question",
+					"label": "How to answer?",
+					"explanation": "Beleg oder Grenze sind die beiden sicheren Antworten auf eine Rückfrage."
+				},
+				{
+					"answer": "structure",
+					"label": "The clear order?",
+					"explanation": "Die Reihenfolge von Einstieg bis Vorschlag trägt den freien Vortrag."
+				}
+			]
+		},
+		"speaking": true
+	}
+]

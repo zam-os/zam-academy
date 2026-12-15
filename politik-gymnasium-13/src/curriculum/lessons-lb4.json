@@ -1,0 +1,711 @@
+[
+  {
+    "id": "pg13-sozialstaat",
+    "lb": 4,
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "lehrplan": "PuG13 LB 3 (gA) · LB 4 (eA)",
+    "title": "Warum braucht Demokratie soziale Sicherheit?",
+    "period": "Sozialstaat · Sozialstaatsgebot",
+    "intro": "Eine längere Krankheit kostet eine Familie ihre Rücklagen. Wer soll das Risiko tragen?",
+    "paragraphs": [
+      "Art. 20 Abs. 1 GG verankert die Bundesrepublik als demokratischen und sozialen Bundesstaat. Das verpflichtet den Staat zu sozialer Sicherung und Ausgleich. Welche Instrumente er wählt, ist Gegenstand demokratischer Auseinandersetzung. Eigenverantwortung verlangt zumutbare eigene Beiträge, Solidarität verteilt Risiken auf viele Schultern.",
+      "Eine Familie kann etwas zurücklegen. Eine langwierige Krankheit kann ihre Möglichkeiten dennoch übersteigen. Gemeinsam finanzierte Versorgung schützt vor Ausgrenzung. Wer seine Existenz gesichert weiß, kann sich eher politisch beteiligen. Vertrauen hängt auch von zugänglichen und fairen Verfahren ab.",
+      "Achte bei politischen Vorschlägen auch auf den Zugang. Ein formal gleicher Anspruch kann bei großen Unterschieden in der Erreichbarkeit von Beratungsstellen ungleich wirken."
+    ],
+    "takeaway": "Der Sozialstaat soll materielle Voraussetzungen für Teilhabe sichern. Über die Verteilung von Verantwortung muss demokratisch entschieden werden.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea",
+      "gg"
+    ],
+    "grundwissen": [
+      "Sozialstaatsgebot",
+      "Eigenverantwortung",
+      "Solidarität",
+      "Teilhabe"
+    ],
+    "figures": [
+      "pg13-sozialstaat"
+    ],
+    "diagram": [
+      {
+        "head": "Eigenverantwortung",
+        "body": "Selbst vorsorgen",
+        "detail": "Welches Risiko kann eine einzelne Person selbst abfedern?"
+      },
+      {
+        "head": "Solidarität",
+        "body": "Risiken teilen",
+        "detail": "Wie verteilt sich ein schwer tragbares Risiko auf mehrere Menschen?"
+      },
+      {
+        "head": "Teilhabe",
+        "body": "Mitwirken können",
+        "detail": "Welche öffentliche Aktivität würde ohne Unterstützung entfallen?"
+      }
+    ],
+    "quiz": {
+      "question": "Was legt das Sozialstaatsgebot im Grundgesetz fest?",
+      "answer": "Einen verbindlichen Gestaltungsauftrag für soziale Sicherung.",
+      "wrong": [
+        "Eine unveränderliche Höhe jeder Sozialleistung.",
+        "Die ausschließliche Finanzierung durch Beiträge."
+      ],
+      "explanation": "Der Verfassungsauftrag lässt politischen Spielraum für die Wahl der Instrumente."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Sozialstaatsgebot im Fall",
+      "instruction": "Wähle zu jedem Beispiel den treffendsten Begriff.",
+      "categories": [
+        "Eigenverantwortung",
+        "Solidarität",
+        "Teilhabe"
+      ],
+      "entries": [
+        {
+          "text": "Ein Zuschuss ermöglicht die Fahrt zum Jugendrat.",
+          "target": 2,
+          "feedback": "Materielle Mittel erleichtern Beteiligung."
+        },
+        {
+          "text": "Gesunde finanzieren die Versorgung Erkrankter mit.",
+          "target": 1,
+          "feedback": "Die Gemeinschaft trägt ungleich verteilte Lasten."
+        },
+        {
+          "text": "Ein Haushalt legt freiwillig Rücklagen an.",
+          "target": 0,
+          "feedback": "Er nutzt eigene Ressourcen."
+        }
+      ],
+      "conclusion": "Der Sozialstaat soll materielle Voraussetzungen für Teilhabe sichern. Über die Verteilung von Verantwortung muss demokratisch entschieden werden."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wie kann soziale Sicherung demokratische Stabilität fördern?",
+        "hints": [
+          "Welche Notlage schränkt Beteiligung ein?",
+          "Wodurch wächst Vertrauen?"
+        ],
+        "model": "Sie begrenzt existenzielle Not und erleichtert Teilhabe. Nachvollziehbare Verfahren können das Vertrauen in gemeinsame Institutionen stärken.",
+        "criteria": [
+          "Materielle Absicherung erläutert",
+          "Teilhabe erklärt",
+          "Bezug zu demokratischer Stabilität hergestellt"
+        ]
+      },
+      "2": {
+        "prompt": "Soll ein kommunaler Härtefonds jede Hilfe an einen hohen Eigenanteil knüpfen?",
+        "hints": [
+          "Welche Rolle spielt „Sozialstaatsgebot“ in diesem Fall?",
+          "Welcher Einwand oder welche Grenze könnte dein Ergebnis verändern?"
+        ],
+        "model": "Ein Eigenanteil kann zur Mitverantwortung anregen. Für mittellose Haushalte würde er Hilfe gerade im Härtefall verhindern. Ich würde ihn nach Leistungsfähigkeit staffeln.",
+        "criteria": [
+          "Auf die konkrete Aufgabenstellung eingegangen",
+          "Wissen zu „Sozialstaatsgebot“ auf den Fall übertragen",
+          "Ergebnis mit einem Beleg, einer Grenze oder einem Einwand begründet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg13-prinzipien",
+    "lb": 4,
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "lehrplan": "PuG13 LB 3 (gA) · LB 4 (eA)",
+    "title": "Fünf Prinzipien der sozialen Sicherung",
+    "period": "Sozialstaat · Subsidiarität",
+    "intro": "Warum hängt die Rente stärker von Beiträgen ab als eine ärztliche Behandlung?",
+    "paragraphs": [
+      "Das Versicherungsprinzip bündelt Beiträge gegen bestimmte Risiken. Das Äquivalenzprinzip verknüpft die Höhe einer Leistung mit der Vorleistung, etwa über Entgeltpunkte bei der Rente. Das Solidaritätsprinzip ermöglicht Ausgleich, etwa wenn medizinischer Bedarf den Umfang einer Behandlung bestimmt.",
+      "Fürsorge greift bei Bedürftigkeit und wird typischerweise aus Steuern bezahlt. Subsidiarität gibt eigener Hilfe und kleineren Einheiten Vorrang, wo sie die Aufgabe bewältigen können. Sind sie überfordert, soll die größere Gemeinschaft unterstützen. Mehrere Prinzipien können zusammenwirken.",
+      "Ein Anspruch aus Versicherung kann auch einer wohlhabenden Person zustehen. Für eine fürsorgeorientierte Leistung wäre dagegen gerade die fehlende eigene Absicherung wichtig."
+    ],
+    "takeaway": "Frage getrennt nach Finanzierung, Anspruch, Leistungshöhe und zuständiger Ebene. So erkennst du, wie mehrere Sozialstaatsprinzipien ineinandergreifen.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea",
+      "sozial",
+      "gg"
+    ],
+    "grundwissen": [
+      "Subsidiarität",
+      "Äquivalenz",
+      "Fürsorge",
+      "Solidarität"
+    ],
+    "figures": [
+      "pg13-prinzipien"
+    ],
+    "diagram": [
+      {
+        "head": "Äquivalenz",
+        "body": "Vorleistung zählt",
+        "detail": "Wie eng folgt die spätere Leistung den früheren Beiträgen?"
+      },
+      {
+        "head": "Fürsorge",
+        "body": "Bedarf prüfen",
+        "detail": "Welche Unterstützung greift, wenn eigene Mittel fehlen?"
+      },
+      {
+        "head": "Solidarität",
+        "body": "Lasten teilen",
+        "detail": "Wo trägt die Gemeinschaft ungleiche Risiken gemeinsam?"
+      },
+      {
+        "head": "Subsidiarität",
+        "body": "Passende Ebene",
+        "detail": "Wann braucht die kleinere Einheit Unterstützung?"
+      }
+    ],
+    "quiz": {
+      "question": "Was unterscheidet Fürsorge von einer beitragsbezogenen Versicherung?",
+      "answer": "Bedürftigkeit kann ohne frühere Beiträge Hilfe begründen.",
+      "wrong": [
+        "Die Höhe der Hilfe hängt immer vom früheren Lohn ab.",
+        "Nur freiwillige Spenden finanzieren Fürsorge."
+      ],
+      "explanation": "Fürsorge knüpft an eine Notlage an, Versicherung an ein abgesichertes Risiko und Versicherungsverhältnis."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Subsidiarität im Fall",
+      "instruction": "Wähle zu jedem Beispiel den treffendsten Begriff.",
+      "categories": [
+        "Äquivalenz",
+        "Fürsorge",
+        "Solidarität",
+        "Subsidiarität"
+      ],
+      "entries": [
+        {
+          "text": "Das Land hilft einer überforderten Gemeinde.",
+          "target": 3,
+          "feedback": "Die größere Einheit ergänzt die kleinere."
+        },
+        {
+          "text": "Bei gleichem Behandlungsbedarf erhalten unterschiedlich Verdienende vergleichbare Versorgung.",
+          "target": 2,
+          "feedback": "Leistungen folgen hier dem Bedarf."
+        },
+        {
+          "text": "Mehr Entgeltpunkte erhöhen unter sonst gleichen Bedingungen die Rente.",
+          "target": 0,
+          "feedback": "Die Leistung knüpft an erworbene Ansprüche an."
+        },
+        {
+          "text": "Eine bedürftige Person erhält steuerfinanzierte Hilfe ohne frühere Beiträge.",
+          "target": 1,
+          "feedback": "Entscheidend ist die aktuelle Notlage."
+        }
+      ],
+      "conclusion": "Frage getrennt nach Finanzierung, Anspruch, Leistungshöhe und zuständiger Ebene. So erkennst du, wie mehrere Sozialstaatsprinzipien ineinandergreifen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wie verbindet die gesetzliche Krankenversicherung Versicherung und Solidarität?",
+        "hints": [
+          "Welches Risiko decken Beiträge ab?",
+          "Was entscheidet über die Behandlung?"
+        ],
+        "model": "Beiträge sichern das Krankheitsrisiko ab. Unterschiedlich hohe einkommensabhängige Beiträge führen bei gleichem medizinischem Bedarf grundsätzlich zu vergleichbarer Versorgung.",
+        "criteria": [
+          "Versichertes Risiko benannt",
+          "Unterschiedliche Beiträge berücksichtigt",
+          "Versorgung nach Bedarf erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Prüfe, ob eine gleiche Rente für alle fünf Prinzipien gleichermaßen erfüllt.",
+        "hints": [
+          "Welche Rolle spielt „Subsidiarität“ in diesem Fall?",
+          "Welcher Einwand oder welche Grenze könnte dein Ergebnis verändern?"
+        ],
+        "model": "Ein gleicher Betrag könnte solidarisch ausgleichen, schwächt aber den Bezug zur Vorleistung. Ohne Bedarfsprüfung ist er keine gezielte Fürsorge. Finanzierung und Verhältnis zur Eigenvorsorge müsste der Vorschlag gesondert klären.",
+        "criteria": [
+          "Auf die konkrete Aufgabenstellung eingegangen",
+          "Wissen zu „Subsidiarität“ auf den Fall übertragen",
+          "Ergebnis mit einem Beleg, einer Grenze oder einem Einwand begründet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg13-rente",
+    "lb": 4,
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "lehrplan": "PuG13 LB 3 (gA) · LB 4 (eA)",
+    "title": "Der Generationenvertrag unter Druck",
+    "period": "Sozialstaat · Generationenvertrag",
+    "intro": "Was geschieht, wenn weniger Beitragszahlende mehr Renten finanzieren?",
+    "paragraphs": [
+      "Im Umlageverfahren finanzieren laufende Einnahmen die laufenden Renten. Hinzu kommen Bundesmittel. Der Generationenvertrag ist ein Bild für die Erwartung, dass auch künftige Erwerbstätige die jeweils ältere Generation mittragen. Entscheidend sind neben der Altersstruktur Beschäftigung, Löhne und Produktivität.",
+      "In einem Modell ohne Steuern tragen vier Personen je 300 € für eine Rente von 1 200 € bei. Bei drei Personen wären je 400 € nötig. Höhere Beiträge belasten Beschäftigte, niedrigere Leistungen treffen Rentenbeziehende. Steuerzuschüsse verschieben die Last in den Haushalt.",
+      "Bei einem höheren Rentenalter hängt die Entlastung davon ab, ob Menschen tatsächlich länger arbeiten können. Sonst können sich Ausgaben in andere Sicherungssysteme verschieben."
+    ],
+    "takeaway": "Im Umlageverfahren muss jede Reform erklären, wie Einnahmen und Ausgaben zusammenpassen und welche Generation welche Last trägt.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea",
+      "sozial"
+    ],
+    "grundwissen": [
+      "Generationenvertrag",
+      "Problemdefinition",
+      "Aushandlung",
+      "Evaluation"
+    ],
+    "figures": [
+      "pg13-rente"
+    ],
+    "diagram": [
+      {
+        "head": "Problemdefinition",
+        "body": "Druck erkennen",
+        "detail": "Welcher Befund verlangt eine politische Antwort?"
+      },
+      {
+        "head": "Aushandlung",
+        "body": "Alternativen prüfen",
+        "detail": "Welche Interessen treffen in der Debatte aufeinander?"
+      },
+      {
+        "head": "Beschluss",
+        "body": "Regel umsetzen",
+        "detail": "Welche Stelle setzt die beschlossene Änderung praktisch um?"
+      },
+      {
+        "head": "Evaluation",
+        "body": "Folgen messen",
+        "detail": "Welcher Messwert zeigt, ob die Reform ihr Ziel erreicht hat?"
+      }
+    ],
+    "quiz": {
+      "question": "Was kennzeichnet das Umlageverfahren?",
+      "answer": "Laufende Einnahmen finanzieren gegenwärtige Leistungen.",
+      "wrong": [
+        "Jeder spart nur einen persönlichen Kapitalstock an.",
+        "Die Geburtenzahl legt die Rentenhöhe allein fest."
+      ],
+      "explanation": "Ein Umlagesystem hängt von der laufenden Finanzierungsbasis und den Leistungsregeln ab."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Generationenvertrag im Fall",
+      "instruction": "Wähle zu jedem Beispiel den treffendsten Begriff.",
+      "categories": [
+        "Problemdefinition",
+        "Aushandlung",
+        "Evaluation"
+      ],
+      "entries": [
+        {
+          "text": "Nach der Reform wird die Altersarmut untersucht.",
+          "target": 2,
+          "feedback": "Die Wirkung kann eine neue Debatte auslösen."
+        },
+        {
+          "text": "Eine Prognose warnt vor Finanzierungslücken.",
+          "target": 0,
+          "feedback": "Ein Zustand wird zum politischen Problem."
+        },
+        {
+          "text": "Verbände streiten über Beiträge und Rentenalter.",
+          "target": 1,
+          "feedback": "Interessen und Lösungsvorschläge treffen aufeinander."
+        }
+      ],
+      "conclusion": "Im Umlageverfahren muss jede Reform erklären, wie Einnahmen und Ausgaben zusammenpassen und welche Generation welche Last trägt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Warum entlastet ein Steuerzuschuss die Beitragszahlenden nur zum Teil?",
+        "hints": [
+          "Woher kommen Haushaltsmittel?",
+          "Was könnte mit dem Geld sonst finanziert werden?"
+        ],
+        "model": "Er senkt den unmittelbaren Beitragsbedarf. Viele Versicherte zahlen aber auch Steuern und das Geld fehlt für andere Aufgaben.",
+        "criteria": [
+          "Beitragsentlastung erklärt",
+          "Steuerbelastung berücksichtigt",
+          "Verwendungskonflikt benannt"
+        ]
+      },
+      "2": {
+        "prompt": "Skizziere einen Politikzyklus für einen späteren Rentenbeginn und beurteile die Reform.",
+        "hints": [
+          "Welche Rolle spielt „Generationenvertrag“ in diesem Fall?",
+          "Welcher Einwand oder welche Grenze könnte dein Ergebnis verändern?"
+        ],
+        "model": "Auf eine Finanzierungslücke folgen Verhandlungen, Parlamentsbeschluss und Umsetzung durch die Rentenversicherung. Längere Beschäftigung kann Einnahmen erhöhen. Ich würde gesundheitlich belastete Berufe absichern und anschließend Erwerbsdauer und Altersarmut prüfen.",
+        "criteria": [
+          "Auf die konkrete Aufgabenstellung eingegangen",
+          "Wissen zu „Generationenvertrag“ auf den Fall übertragen",
+          "Ergebnis mit einem Beleg, einer Grenze oder einem Einwand begründet"
+        ]
+      }
+    },
+    "kriterien": {
+      "title": "Politikzyklus",
+      "steps": [
+        "Bestimme das Problem.",
+        "Vergleiche Interessen und Lösungsvorschläge.",
+        "Verfolge Beschluss und Umsetzung.",
+        "Prüfe Folgen und neuen Handlungsbedarf."
+      ]
+    },
+    "lab": "rente"
+  },
+  {
+    "id": "pg13-modelle",
+    "lb": 4,
+    "tracks": [
+      "eA"
+    ],
+    "lehrplan": "PuG13 LB 4 (eA)",
+    "title": "Drei Wohlfahrtsstaaten im Vergleich",
+    "period": "Sozialstaat · Wohlfahrtsstaat",
+    "intro": "Wie würden unterschiedliche Systeme eine längere Erwerbslosigkeit abfedern?",
+    "paragraphs": [
+      "Wohlfahrtsstaatsmodelle nach Esping-Andersen sind Idealtypen. Das liberale Modell betont Markt und gezielte Mindestsicherung. Das konservativ-korporatistische stützt sich stark auf berufsbezogene Versicherungen und Statussicherung. Das sozialdemokratische setzt stärker auf universelle Rechte und öffentliche Dienste.",
+      "Bei Erwerbslosigkeit kann die Hilfe im ersten Fall von Bedürftigkeit abhängen, im zweiten vom früheren Verdienst, im dritten mit breiten Weiterbildungsangeboten verbunden sein. Deutschland steht mit der Sozialversicherung dem zweiten Typ nahe, verbindet ihn aber mit steuerfinanzierter Fürsorge.",
+      "Vergleiche denselben Lebenslauf in allen drei Modellen. So erkennst du, welche Unterschiede aus der Konstruktion des Systems und welche aus der Biografie folgen."
+    ],
+    "takeaway": "Vergleiche, wie Familie, Markt und Staat ein konkretes Risiko auffangen. Orientiere dich an der Wirkung der Regelungen statt am Ländernamen.",
+    "sourceIds": [
+      "lehrplan-ea",
+      "sozial",
+      "profil"
+    ],
+    "grundwissen": [
+      "Wohlfahrtsstaat",
+      "Liberal",
+      "Konservativ-korporatistisch",
+      "Sozialdemokratisch"
+    ],
+    "figures": [
+      "pg13-modelle"
+    ],
+    "diagram": [
+      {
+        "head": "Liberal",
+        "body": "Markt und Mindesthilfe",
+        "detail": "Was muss eine Person auf dem Markt selbst absichern?"
+      },
+      {
+        "head": "Konservativ-korporatistisch",
+        "body": "Beruf und Status",
+        "detail": "Wie prägt der bisherige Beruf den Leistungsanspruch?"
+      },
+      {
+        "head": "Sozialdemokratisch",
+        "body": "Universelle Dienste",
+        "detail": "Welche Dienste stehen unabhängig vom Berufsstatus zur Verfügung?"
+      }
+    ],
+    "quiz": {
+      "question": "Warum gelten Wohlfahrtsstaaten als Mischformen?",
+      "answer": "Sie kombinieren Elemente verschiedener Idealtypen.",
+      "wrong": [
+        "Die Typen bezeichnen aufeinanderfolgende Regierungsperioden.",
+        "Jedes Land hat ausschließlich ein Sicherungsprinzip."
+      ],
+      "explanation": "Eine beitragsbezogene Versicherung kann neben universellen oder bedürftigkeitsabhängigen Leistungen bestehen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Wohlfahrtsstaat im Fall",
+      "instruction": "Wähle zu jedem Beispiel den treffendsten Begriff.",
+      "categories": [
+        "Liberal",
+        "Konservativ-korporatistisch",
+        "Sozialdemokratisch"
+      ],
+      "entries": [
+        {
+          "text": "Private Vorsorge wird durch eine schmale bedarfsgeprüfte Leistung ergänzt.",
+          "target": 0,
+          "feedback": "Eigenvorsorge trägt großes Gewicht."
+        },
+        {
+          "text": "Versicherungsansprüche orientieren sich an der bisherigen Beschäftigung.",
+          "target": 1,
+          "feedback": "Die Stellung im Erwerbsleben prägt die Sicherung."
+        },
+        {
+          "text": "Breite steuerfinanzierte Dienste stehen allen Wohnberechtigten offen.",
+          "target": 2,
+          "feedback": "Gemeinsame Angebote mindern die Abhängigkeit vom Markt."
+        }
+      ],
+      "conclusion": "Vergleiche, wie Familie, Markt und Staat ein konkretes Risiko auffangen. Orientiere dich an der Wirkung der Regelungen statt am Ländernamen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Warum wird Deutschland oft dem konservativ-korporatistischen Modell zugeordnet?",
+        "hints": [
+          "Woran knüpfen Sozialversicherungen an?",
+          "Wo zeigt sich eine Ergänzung durch Fürsorge?"
+        ],
+        "model": "Berufsbezogene Sozialversicherung und die Anknüpfung mancher Leistungen an den Verdienst prägen die Absicherung. Fürsorge ergänzt sie bei Bedarf.",
+        "criteria": [
+          "Berufsbezug erklärt",
+          "Statussicherung am Verdienst gezeigt",
+          "Grenze des Idealtyps benannt"
+        ]
+      },
+      "2": {
+        "prompt": "Vergleiche die Modelle für jemanden mit vielen unbezahlten Pflegejahren.",
+        "hints": [
+          "Welche Rolle spielt „Wohlfahrtsstaat“ in diesem Fall?",
+          "Welcher Einwand oder welche Grenze könnte dein Ergebnis verändern?"
+        ],
+        "model": "Eine rein erwerbsbezogene Sicherung kann Lücken lassen. Liberale Mindesthilfe fängt Not auf, verlangt aber oft eine Bedarfsprüfung. Universelle Dienste bieten breiteren Zugang, benötigen dafür eine tragfähige Finanzierung.",
+        "criteria": [
+          "Auf die konkrete Aufgabenstellung eingegangen",
+          "Wissen zu „Wohlfahrtsstaat“ auf den Fall übertragen",
+          "Ergebnis mit einem Beleg, einer Grenze oder einem Einwand begründet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg13-reform",
+    "lb": 4,
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "lehrplan": "PuG13 LB 3 (gA) · LB 4 (eA)",
+    "title": "Einen Sozialreformvorschlag prüfen",
+    "period": "Sozialstaat · Sozialreform",
+    "intro": "Warum kommt eine bewilligungsfähige Leistung manchmal gar nicht an?",
+    "paragraphs": [
+      "Soziale Rechte wirken nur, wenn Berechtigte sie kennen und nutzen können. Komplizierte Nachweise, Scham und Sprachbarrieren können Anträge verhindern. Eine Leistung für alle kann Lücken schließen, kostet bei gleicher Höhe aber mehr als eine gezielte Hilfe für wenige.",
+      "Der Vorschlag zur Kindergrundsicherung von 2023 sollte Leistungen bündeln. Recherchiere in der Bundestagsdokumentation Ziele, Finanzierung und weiteren Verfahrensstand. Unterscheide Antrag, Beschluss und tatsächliche Umsetzung. Eine digitale Anlaufstelle könnte Wege verkürzen und zugleich Familien ohne Internet ausschließen.",
+      "Suche in den Unterlagen gezielt nach Gegenargumenten. Wer einen Gesetzentwurf begründet, hat ein anderes Interesse als eine Beratungsstelle, die Erfahrungen mit Anträgen schildert."
+    ],
+    "takeaway": "Prüfe bei Reformen den Stand des Verfahrens. Erst Daten zur tatsächlichen Nutzung zeigen, ob ein Zugangshindernis kleiner geworden ist.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea",
+      "kinder"
+    ],
+    "grundwissen": [
+      "Sozialreform",
+      "Zugang",
+      "Treffsicherheit",
+      "Finanzierung"
+    ],
+    "figures": [
+      "pg13-reform"
+    ],
+    "diagram": [
+      {
+        "head": "Zugang",
+        "body": "Hürden prüfen",
+        "detail": "An welcher Stelle könnte ein Antrag scheitern?"
+      },
+      {
+        "head": "Treffsicherheit",
+        "body": "Zielgruppe erreichen",
+        "detail": "Erreicht die Leistung die vorgesehenen Haushalte?"
+      },
+      {
+        "head": "Finanzierung",
+        "body": "Lasten klären",
+        "detail": "Welche Einnahmen decken die Ausgaben?"
+      }
+    ],
+    "quiz": {
+      "question": "Was heißt Nichtinanspruchnahme einer Sozialleistung?",
+      "answer": "Berechtigte nutzen eine ihnen zustehende Leistung nicht.",
+      "wrong": [
+        "Ein Parlament lehnt einen Gesetzentwurf ab.",
+        "Ein Haushalt erfüllt die Anspruchsvoraussetzungen nicht."
+      ],
+      "explanation": "Der Unterschied zwischen Anspruch und tatsächlichem Bezug ist entscheidend."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Sozialreform im Fall",
+      "instruction": "Wähle zu jedem Beispiel den treffendsten Begriff.",
+      "categories": [
+        "Zugang",
+        "Treffsicherheit",
+        "Finanzierung"
+      ],
+      "entries": [
+        {
+          "text": "Der Haushaltsausschuss vergleicht Mehrkosten mit Steuereinnahmen.",
+          "target": 2,
+          "feedback": "Die Deckung der Ausgaben steht im Mittelpunkt."
+        },
+        {
+          "text": "Ein Formular ist nur online verfügbar.",
+          "target": 0,
+          "feedback": "Der Weg zur Leistung beeinflusst ihre Nutzung."
+        },
+        {
+          "text": "Eine Erhebung prüft, wie viele arme Kinder tatsächlich profitieren.",
+          "target": 1,
+          "feedback": "Die Verteilung wird am Ziel gemessen."
+        }
+      ],
+      "conclusion": "Prüfe bei Reformen den Stand des Verfahrens. Erst Daten zur tatsächlichen Nutzung zeigen, ob ein Zugangshindernis kleiner geworden ist."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Warum kann die Bündelung von Familienleistungen Teilhabe fördern?",
+        "hints": [
+          "Welche Hürden erzeugen mehrere Anträge?",
+          "Was wird durch die Leistung möglich?"
+        ],
+        "model": "Weniger Anlaufstellen und verständliche Anträge können mehr Berechtigte erreichen. Erst die tatsächliche Nutzung ermöglicht etwa die Finanzierung von Schulangeboten.",
+        "criteria": [
+          "Zugangshürde benannt",
+          "Vereinfachung erläutert",
+          "Teilhabe konkretisiert"
+        ]
+      },
+      "2": {
+        "prompt": "Vergleiche deinen recherchierten Vorschlag mit einer pauschalen Zahlung. Was stärkt Vertrauen?",
+        "hints": [
+          "Welche Rolle spielt „Sozialreform“ in diesem Fall?",
+          "Welcher Einwand oder welche Grenze könnte dein Ergebnis verändern?"
+        ],
+        "model": "Eine Pauschale wäre verständlich und wenig stigmatisierend. Gezielte Zuschläge erreichen bei gleichem Budget höhere Beträge für arme Familien. Ich würde eine einfach zugängliche Grundzahlung mit transparenten Zuschlägen verbinden.",
+        "criteria": [
+          "Auf die konkrete Aufgabenstellung eingegangen",
+          "Wissen zu „Sozialreform“ auf den Fall übertragen",
+          "Ergebnis mit einem Beleg, einer Grenze oder einem Einwand begründet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg13-gerechtigkeit",
+    "lb": 4,
+    "tracks": [
+      "eA"
+    ],
+    "lehrplan": "PuG13 LB 4 (eA)",
+    "title": "Was heißt gerecht bei Kinderarmut?",
+    "period": "Sozialstaat · Gerechtigkeit",
+    "intro": "Braucht jedes Kind denselben Geldbetrag oder dieselben Möglichkeiten?",
+    "paragraphs": [
+      "Chancengerechtigkeit zielt auf faire Start- und Zugangsmöglichkeiten, Bedarfsgerechtigkeit auf die konkrete Versorgung und Leistungsgerechtigkeit auf Anerkennung eigener Beiträge. Politische Vorschläge verbinden häufig mehrere Maßstäbe. Unterscheide die erklärte Absicht von deiner Interpretation.",
+      "Im Bundestag stellte die Union 2023 ihr Kinderzukunftsprogramm mit Bildung und Teilhabe dem Vorhaben der Ampel zur Kindergrundsicherung gegenüber. SPD, Grüne und FDP hielten das Unionskonzept für unzureichend. Auch sie begründeten Unterstützung mit besseren Chancen. Streit besteht also auch über die passenden Mittel.",
+      "Stelle dir eine Schule vor, in der nur die besten Leistungen gefördert werden. Ein Leistungsanreiz kann entstehen, während anfängliche Nachteile zugleich größer werden."
+    ],
+    "takeaway": "Lege deinen Maßstab für Gerechtigkeit offen. Erkläre dann, wie dein Vorschlag mit einem konkurrierenden Anspruch umgeht und wem er hilft.",
+    "sourceIds": [
+      "lehrplan-ea",
+      "kinder",
+      "profil"
+    ],
+    "grundwissen": [
+      "Gerechtigkeit",
+      "Chancen",
+      "Bedarf",
+      "Leistung"
+    ],
+    "figures": [
+      "pg13-gerechtigkeit"
+    ],
+    "diagram": [
+      {
+        "head": "Chancen",
+        "body": "Zugänge öffnen",
+        "detail": "Wie vergleichbar sind die Ausgangsbedingungen?"
+      },
+      {
+        "head": "Bedarf",
+        "body": "Not ausgleichen",
+        "detail": "Welche Mittel fehlen für ein menschenwürdiges Leben?"
+      },
+      {
+        "head": "Leistung",
+        "body": "Beiträge anerkennen",
+        "detail": "Wie soll eine besondere Anstrengung anerkannt werden?"
+      }
+    ],
+    "quiz": {
+      "question": "Warum können zwei Parteien trotz desselben Gerechtigkeitsziels streiten?",
+      "answer": "Sie können die Wirkung verschiedener Mittel unterschiedlich beurteilen.",
+      "wrong": [
+        "Jedes Ziel schreibt genau eine Maßnahme vor.",
+        "Gerechtigkeit lässt sich allein am Gesamtbudget ablesen."
+      ],
+      "explanation": "Gleiche Chancen können etwa über Infrastruktur oder finanzielle Hilfen angestrebt werden."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Gerechtigkeit im Fall",
+      "instruction": "Wähle zu jedem Beispiel den treffendsten Begriff.",
+      "categories": [
+        "Chancen",
+        "Bedarf",
+        "Leistung"
+      ],
+      "entries": [
+        {
+          "text": "Ein Zuschuss richtet sich nach den fehlenden Mitteln für Essen.",
+          "target": 1,
+          "feedback": "Die Versorgungslücke bestimmt den Betrag."
+        },
+        {
+          "text": "Kostenlose Nachhilfe soll Startnachteile ausgleichen.",
+          "target": 0,
+          "feedback": "Der Zugang zu Bildung steht im Zentrum."
+        },
+        {
+          "text": "Ein Preis belohnt besondere Anstrengung.",
+          "target": 2,
+          "feedback": "Der eigene Beitrag dient als Maßstab."
+        }
+      ],
+      "conclusion": "Lege deinen Maßstab für Gerechtigkeit offen. Erkläre dann, wie dein Vorschlag mit einem konkurrierenden Anspruch umgeht und wem er hilft."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wie unterscheiden sich Chancen- und Bedarfsgerechtigkeit beim Schulessen?",
+        "hints": [
+          "Was fehlt bei einer ausgefallenen Mahlzeit?",
+          "Was bedeutet das für den Unterricht?"
+        ],
+        "model": "Eine Mahlzeit deckt konkreten Ernährungsbedarf. Zugleich verbessert sie die Chance, konzentriert am Unterricht teilzunehmen.",
+        "criteria": [
+          "Bedarf benannt",
+          "Bildungschance erklärt",
+          "Maßstäbe unterschieden"
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile mit Bezug auf die Debatte, ob kostenlose Lernorte eine Geldleistung ersetzen können.",
+        "hints": [
+          "Welche Rolle spielt „Gerechtigkeit“ in diesem Fall?",
+          "Welcher Einwand oder welche Grenze könnte dein Ergebnis verändern?"
+        ],
+        "model": "Lernorte verbessern Bildungschancen und schaffen Begegnungen. Wenn Familien die Fahrt nicht bezahlen können, bleibt Zugang ungleich. Für sozialen Frieden halte ich die Kombination aus Grundversorgung und gemeinsamen Einrichtungen für überzeugender.",
+        "criteria": [
+          "Auf die konkrete Aufgabenstellung eingegangen",
+          "Wissen zu „Gerechtigkeit“ auf den Fall übertragen",
+          "Ergebnis mit einem Beleg, einer Grenze oder einem Einwand begründet"
+        ]
+      }
+    }
+  }
+]

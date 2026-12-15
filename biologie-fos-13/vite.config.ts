@@ -7,7 +7,7 @@ export default defineConfig({
   base: "/biologie-fos-13/",
   plugins: [viteSingleFile()],
   server: {
-    port: 5372,
+    port: 5415,
     open: false,
   },
   build: {

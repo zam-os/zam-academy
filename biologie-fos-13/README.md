@@ -18,7 +18,7 @@ Interaktives Trainingspaket für die Jahrgangsstufe 13 der bayerischen Fachobers
 
 ```bash
 npm ci
-npm run dev          # lokaler Server auf Port 5372
+npm run dev          # lokaler Server auf Port 5415
 npx tsc --noEmit
 npm test             # Lehrplan-Verbatim-Check (101 Kompetenzen) + Vitest-Suite
 npm run build        # Einzeldatei-Build in dist/index.html
