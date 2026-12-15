@@ -10,7 +10,7 @@ import { durchlaeufe, diskriminante } from "../src/lab/labs-programming";
 import { groupRows, joinRows, selectArtikel } from "../src/lab/shop";
 import { kontrast, dauerSekunden } from "../src/lab/labs-society";
 import { extrema, raeuberBeute, bestand, median } from "../src/lab/labs-data";
-import { moore, leitungen } from "../src/lab/labs-systems";
+import { druckerStatus, moore, leitungen } from "../src/lab/labs-systems";
 import { bedarf, plan } from "../src/lab/labs-business";
 import type { ExerciseTask } from "../src/model/types";
 import { PATHS, PATH_TRACKS, isPath } from "../src/model/types";
@@ -185,6 +185,23 @@ describe("computed workshop models", () => {
       { key: "Video", value: 59 },
     ]);
     expect(groupRows(1, 2, 3)).toEqual([{ key: "104", value: 5 }]);
+    expect(groupRows(2, 1, 100).map((r) => r.key)).toEqual(["Eingabe", "Audio", "Anzeige"]);
+    const mindest = findLessonById("fi13-sql-gruppen")!.lesson.lab.params.find((p) => p.key === "mindest");
+    expect(mindest?.type === "range" && mindest.max).toBeGreaterThanOrEqual(189);
+  });
+
+  it("computes subnet addresses from the mask and shows net requirements in the bill of materials", () => {
+    expect(druckerStatus({ oktett: 10, host: 255, maske: 16 }).ok).toBe(true);
+    expect(druckerStatus({ oktett: 10, host: 255, maske: 24 }).text).toContain("Broadcast-Adresse");
+    expect(druckerStatus({ oktett: 20, host: 255, maske: 24 }).text).toContain("anderen Netz");
+    expect(druckerStatus({ oktett: 10, host: 0, maske: 24 }).text).toContain("Netzadresse");
+    expect(druckerStatus({ oktett: 20, host: 50, maske: 16 }).ok).toBe(true);
+    const lab = findLessonById("fi13-stueckliste")!.lesson.lab;
+    const values = withChanges(lab, defaultLabValues(lab), { auftrag: 20, lagerLR: 20, lagerSp: 800 });
+    const svg = lab.view.render(values, computeReadouts(lab, values));
+    expect(svg).toContain("Speiche × 0");
+    expect(svg).toContain("brutto 640");
+    expect(svg).not.toContain("Speiche × 640");
   });
 
   it("computes contrast, brute force, growth, simulation and planning models", () => {

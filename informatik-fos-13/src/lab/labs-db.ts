@@ -182,7 +182,7 @@ export function groupLab(): LabDefinition {
     params: [
       { type: "choice", key: "funktion", label: "Funktion", value: 0, options: FUNKTIONEN.map((label, value) => ({ value, label })) },
       { type: "choice", key: "gruppe", label: "Gruppierung", value: 0, options: GRUPPEN.map((label, value) => ({ value, label })) },
-      { type: "range", key: "mindest", label: "HAVING Wert ≥", unit: "", min: 0, max: 6, step: 1, value: 0 },
+      { type: "range", key: "mindest", label: "HAVING Wert ≥", unit: "", min: 0, max: 200, step: 1, value: 0 },
     ],
     readouts: [
       {

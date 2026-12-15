@@ -58,7 +58,7 @@ export function stuecklisteLab(): LabDefinition {
         svg += line(400, 112, 290, 136, "lab-ink") + line(400, 112, 400, 136, "lab-ink") + line(400, 112, 460, 186, "lab-ink");
         svg += node(230, 136, 110, 40, `Felge × ${b.felgen}`, "lab-fill-a", "1 je Laufrad");
         svg += node(350, 136, 100, 40, `Reifen × ${b.reifen}`, "lab-fill-a", "1 je Laufrad");
-        svg += node(410, 186, 100, 40, `Speiche × ${b.speichenBrutto}`, "lab-fill-b", "32 je Laufrad");
+        svg += node(410, 186, 100, 40, `Speiche × ${b.speichenNetto}`, "lab-fill-b", `32 je Laufrad, brutto ${b.speichenBrutto}`);
         svg += table(16, 190, "Bedarfsrechnung", ["Teil", "brutto", "Lager", "netto"], [
           ["Laufrad", String(b.laufraederBrutto), String(v.lagerLR), String(b.laufraederNetto)],
           ["Speiche", String(b.speichenBrutto), String(v.lagerSp), String(b.speichenNetto)],

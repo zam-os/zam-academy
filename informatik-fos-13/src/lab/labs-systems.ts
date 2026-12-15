@@ -186,8 +186,13 @@ export function imNetz(v: LabValues): boolean {
 
 export function druckerStatus(v: LabValues): { text: string; ok: boolean } {
   const adresse = `192.168.${v.oktett}.${v.host}`;
-  if (v.host === 255) return { text: `${adresse} ist die Broadcast-Adresse des Netzes und keinem Gerät erlaubt.`, ok: false };
-  if (!imNetz(v)) return { text: `${adresse} liegt mit /24 in einem anderen Netz: Der Drucker ist ohne Router nicht erreichbar.`, ok: false };
+  if (!imNetz(v)) return { text: `${adresse} liegt mit /${v.maske} in einem anderen Netz: Der Drucker ist ohne Router nicht erreichbar.`, ok: false };
+  const ip = ((192 * 256 + 168) * 256 + v.oktett) * 256 + v.host;
+  const size = 2 ** (32 - v.maske);
+  const netz = Math.floor(ip / size) * size;
+  const broadcast = netz + size - 1;
+  if (ip === netz) return { text: `${adresse} ist die Netzadresse des Netzes und keinem Gerät erlaubt.`, ok: false };
+  if (ip === broadcast) return { text: `${adresse} ist die Broadcast-Adresse des Netzes und keinem Gerät erlaubt.`, ok: false };
   if (v.oktett === 10 && v.host === 1) return { text: `${adresse} gehört schon dem Router: Adresskonflikt.`, ok: false };
   if (v.oktett === 10 && v.host === 23) return { text: `${adresse} gehört schon PC A: Adresskonflikt, beide Geräte stören sich.`, ok: false };
   if (v.oktett === 10 && v.host >= 100 && v.host <= 199) return { text: `${adresse} liegt im DHCP-Bereich: Der Router könnte sie zusätzlich an ein anderes Gerät vergeben.`, ok: false };

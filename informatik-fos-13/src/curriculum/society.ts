@@ -150,7 +150,7 @@ export const urheberrecht = topic({
   ],
   stations: [
     {
-      goal: "Finde ein Titelbild für die Schülerzeitung, das ihr rechtssicher nutzen dürft.",
+      goal: "Finde ein Titelbild für die Schülerzeitung, das du rechtssicher nutzen darfst.",
       options: ["Bild aus der Bildersuche ohne Angabe", "CC-BY-Bild mit Angabe nach TULLU", "Bild mit „© alle Rechte vorbehalten“, Quelle genannt"],
       outcomes: [
         "Urheberrechtsverletzung: frei zugänglich heißt nicht frei nutzbar.",
@@ -389,7 +389,7 @@ export const barrierefreiheit = topic({
     "Den <strong>Kontrast</strong> misst man als Verhältnis der relativen Leuchtdichten: (L<sub>hell</sub> + 0,05) : (L<sub>dunkel</sub> + 0,05). Es reicht von 1 : 1 (gleiche Farbe) bis 21 : 1 (Schwarz auf Weiß). Normaler Text braucht mindestens 4,5 : 1, große Schrift 3 : 1. Information darf nie nur über die Farbe laufen: Ein Pflichtfeld bekommt zusätzlich ein Sternchen oder einen Text, weil Rot-Grün-Sehschwäche häufig ist.",
   ],
   example:
-    "<p>Hellgraue Schrift (Grauwert 150) auf Weiß erreicht nur etwa 3 : 1: zu wenig für Fließtext. Mit Grauwert 110 sind es etwa 5,1 : 1 und damit genug. Im dunklen Modus erreicht Weiß auf Schwarz 21 : 1.</p>",
+    "<p>Hellgraue Schrift (Grauwert 150) auf Weiß erreicht nur 2,96 : 1: zu wenig für Fließtext. Mit Grauwert 110 sind es 5,10 : 1 und damit genug. Im dunklen Modus erreicht Weiß auf Schwarz 21 : 1.</p>",
   rule:
     "Barrierefreie Oberflächen sind wahrnehmbar, bedienbar, verständlich und robust. Normaler Text braucht ein Kontrastverhältnis von mindestens 4,5 : 1; Bilder brauchen Alternativtexte; Farbe allein trägt keine Information.",
   terms: [
