@@ -293,7 +293,7 @@ function renderReference(): string {
     )
     .join(
       "",
-    )}<section class="panel"><h2>Quellenbasis</h2><p>Lehrplanabgleich (ABU, GH und S) und Quellenprüfung: 14. Dezember 2026. Verlinkte Angebote öffnen erst, wenn du darauf klickst. Die App selbst benötigt keine externe Verbindung; alle Grafiken und Modelle sind in der App gespeichert.</p><ul class="source-list">${SOURCES.map((source) => `<li><a href="${esc(source.url)}" target="_blank" rel="noopener">${esc(source.label)}</a></li>`).join("")}</ul></section></section>`;
+    )}<section class="panel"><h2>Hinweis für Eltern und Lehrkräfte</h2><p>Lernstand und eigene Begründungstexte bleiben ausschließlich lokal im Browser dieses Geräts (<code>localStorage</code>), getrennt nach Benutzerkonto, Browser, Profil und Herkunft. Sie werden weder synchronisiert noch gelesen, bewertet oder verschickt. Teilen sich mehrere Lernende dasselbe Benutzerkonto, löscht „Lokalen Fortschritt zurücksetzen“ im Lernpfad am Ende der Sitzung sowohl den Lernstand als auch alle eigenen Texte. Die App ersetzt weder Fachraum- und Freilandarbeit noch die Rückmeldung einer Lehrkraft.</p></section><section class="panel"><h2>Quellenbasis</h2><p>Lehrplanabgleich (ABU, GH und S) und Quellenprüfung: 14. Dezember 2026. Verlinkte Angebote öffnen erst, wenn du darauf klickst. Die App selbst benötigt keine externe Verbindung; alle Grafiken und Modelle sind in der App gespeichert.</p><ul class="source-list">${SOURCES.map((source) => `<li><a href="${esc(source.url)}" target="_blank" rel="noopener">${esc(source.label)}</a></li>`).join("")}</ul></section></section>`;
 }
 
 function render(): void {

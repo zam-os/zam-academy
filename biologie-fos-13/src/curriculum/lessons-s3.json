@@ -9,11 +9,11 @@
     "intro": "Während Nerven punktgenau in Millisekunden funken, sendet das Hormonsystem chemische Botschaften über das Blut — gezielt nur an Zellen mit dem passenden Rezeptor.",
     "paragraphs": [
       "Hormone sind körpereigene Signalstoffe, die in endokrinen Drüsen (z. B. Hypophyse, Schilddrüse, Bauchspeicheldrüse, Nebennieren, Eierstöcke, Hoden) gebildet und direkt ins Blut abgegeben werden. Im Vergleich zum Nervensystem arbeitet das Hormonsystem langsamer, erreicht aber über den Blutkreislauf großflächig zahlreiche Organe und wirkt länger anhaltend. Spezifisch bleibt die Botschaft trotzdem: Nur Zielzellen, die den exakt passenden Rezeptor nach dem Schlüssel-Schloss-Prinzip besitzen, reagieren auf das Hormon. Auch Pflanzen nutzen Hormone — das gasförmige Phytohormon Ethen beschleunigt zum Beispiel die Fruchtreifung und den Laubfall.",
-      "Auf zellulärer Ebene unterscheiden sich zwei Hauptklassen deutlich: Wasserlösliche Peptid- und Aminosäureabkömmlingshormone (z. B. Insulin, Adrenalin) können die hydrophobe Lipiddoppelschicht nicht durchqueren. Sie binden außen an Membranrezeptoren und aktivieren im Zellinneren einen sekundären Botenstoff (Second Messenger wie cAMP), der Enzymkaskaden rasch umschaltet. Fettlösliche (lipophile) Steroidhormone (z. B. Cortisol, Östrogen, Testosteron) diffundieren dagegen direkt durch die Zellmembran, binden an intrazelluläre Rezeptoren und beeinflussen im Zellkern als Hormon-Rezeptor-Komplex die Genexpression (Transkription bestimmter Proteine) — langsamer im Beginn, aber anhaltend in der Wirkung.",
+      "Auf zellulärer Ebene unterscheiden sich zwei Hauptklassen deutlich: Wasserlösliche (hydrophile) Peptid- und Aminosäureabkömmlingshormone können die hydrophobe Lipiddoppelschicht nicht durchqueren und binden außen an Membranrezeptoren. Sie lösen im Zellinneren rasche Signalkaskaden aus — etwa über einen sekundären Botenstoff (Second Messenger wie cAMP bei Adrenalin und Glukagon) oder über eine Rezeptor-Tyrosinkinase-Kaskade (wie bei Insulin zum Einbau von Glukosetransportern). Fettlösliche (lipophile) Steroidhormone (z. B. Cortisol, Östrogen, Testosteron) diffundieren dagegen direkt durch die Zellmembran, binden an intrazelluläre Rezeptoren und beeinflussen im Zellkern als Hormon-Rezeptor-Komplex die Genexpression (Transkription bestimmter Proteine) — langsamer im Beginn, aber anhaltend in der Wirkung.",
       "Viele endokrine Drüsen sind hierarchisch gegliedert und über das Zwischenhirn direkt an das Nervensystem gekoppelt: Der Hypothalamus verarbeitet neuronale und hormonelle Informationen und steuert über Freisetzungshormone (Releasing-Hormone, z. B. TRH, CRH) den Hypophysenvorderlappen. Dieser schüttet Drüsensteuerungshormone (glandotrope Hormone, z. B. TSH, ACTH) aus, die erst die nachgeschaltete Hormondrüse (Schilddrüse, Nebennierenrinde) zur Bildung des eigentlichen Effektorhormons anregen."
     ],
     "example": "Legt man einen reifen Apfel neben grüne Bananen in eine Schale, gibt der Apfel gasförmiges Ethen ab. Das Phytohormon bindet an Rezeptoren der Bananenzellen, aktiviert Gene für den Stärkeabbau zu Zucker und beschleunigt das Nachreifen spürbar — ein anschauliches Beispiel pflanzlicher Hormonsteuerung.",
-    "takeaway": "Hormone wirken spezifisch über Rezeptoren nach dem Schlüssel-Schloss-Prinzip (Peptidhormone über Membranrezeptoren/Second Messenger, Steroidhormone intrazellulär auf die Genexpression); der Hypothalamus verbindet Nerven- und hierarchisches Hormonsystem.",
+    "takeaway": "Hormone wirken spezifisch über Rezeptoren nach dem Schlüssel-Schloss-Prinzip (hydrophile Hormone über Membranrezeptoren und intrazelluläre Signalkaskaden bzw. Second Messenger, Steroidhormone intrazellulär auf die Genexpression); der Hypothalamus verbindet Nerven- und hierarchisches Hormonsystem.",
     "sourceIds": ["lehrplan-abu", "lehrplan-gh", "schilddruese"],
     "quiz": {
       "question": "Worin unterscheidet sich der zelluläre Wirkmechanismus von Steroidhormonen grundlegend von dem der Peptidhormone?",
@@ -78,16 +78,16 @@
         ]
       },
       "2": {
-        "prompt": "Begründe aus den molekularen Eigenschaften von Biomembranen, warum Peptidhormone wie Insulin gespritzt statt als normale Tablette geschluckt werden und warum sie einen Second Messenger benötigen.",
+        "prompt": "Begründe aus den molekularen Eigenschaften von Proteinen und Biomembranen, warum Peptidhormone wie Insulin gespritzt statt als normale Tablette geschluckt werden und warum hydrophile Hormone einen Membranrezeptor mit intrazellulärer Signalweiterleitung benötigen.",
         "hints": [
           "Was geschieht mit Proteinen und Peptiden im Magen-Darm-Trakt?",
           "Warum können polare Peptidhormone die hydrophobe Innenschicht der Zellmembran nicht passieren?"
         ],
-        "model": "Peptidhormone wie Insulin bestehen aus Aminosäureketten und würden bei oraler Einnahme im Magen und Dünndarm durch Proteasen in unwirksame Aminosäuren gespalten werden — deshalb müssen sie ins Unterhautfettgewebe injiziert werden. An der Zielzelle verhindert der unpolare, hydrophobe Kern der Lipiddoppelschicht das Eindringen des großen, wasserlöslichen Peptids. Daher bindet es an einen transmembranen Rezeptor, der die Information über einen intrazellulären Second Messenger ins Zellinnere weiterleitet.",
+        "model": "Peptidhormone wie Insulin bestehen aus Aminosäureketten und würden bei oraler Einnahme im Magen und Dünndarm durch Proteasen in unwirksame Aminosäuren gespalten werden — deshalb müssen sie ins Unterhautfettgewebe injiziert werden. An der Zielzelle verhindert der unpolare, hydrophobe Kern der Lipiddoppelschicht das Eindringen großer, wasserlöslicher Hormone. Daher binden sie außen an einen transmembranen Rezeptor, der die Information über intrazelluläre Signalkaskaden ins Zellinnere weiterleitet (bei Insulin über eine Rezeptor-Tyrosinkinase zum Einbau von Glukosetransportern, bei Adrenalin oder Glukagon über einen Second Messenger wie cAMP).",
         "criteria": [
           "Die enzymatische Verdauung von Peptidhormonen im Magen-Darm-Trakt wird korrekt erklärt.",
           "Die Undurchlässigkeit der hydrophoben Lipiddoppelschicht für hydrophile Peptide ist begründet.",
-          "Die Brückenfunktion von Membranrezeptor und Second Messenger wird klar dargestellt."
+          "Die Brückenfunktion von Membranrezeptor und intrazellulärer Signalkaskade (z. B. Rezeptor-Tyrosinkinase bei Insulin oder Second Messenger bei Adrenalin/Glukagon) wird klar dargestellt."
         ]
       }
     },

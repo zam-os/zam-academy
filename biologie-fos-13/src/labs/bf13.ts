@@ -310,12 +310,12 @@ export const zyklus: LabDef = {
   ],
   goals: (s) => [
     { text: "Finde das fruchtbare Fenster rund um den LH-Peak (Tag 13).", met: num(s, "tag", 4) === 13 && s.pille === "aus" },
-    { text: "Beobachte die Progesteron-Dominanz in der Lutealphase (≥ Tag 19).", met: num(s, "tag", 4) >= 19 && s.pille === "aus" },
+    { text: "Beobachte die Progesteron-Dominanz in der Lutealphase (Tag 19–25).", met: num(s, "tag", 4) >= 19 && num(s, "tag", 4) <= 25 && s.pille === "aus" },
     { text: "Prüfe, wie die Kombinationspille den Eisprung an Tag 13 unterdrückt.", met: num(s, "tag", 4) === 13 && s.pille === "an" },
   ],
   draw: (s) => {
     const d = num(s, "tag", 4);
-    const fertile = s.pille === "an" ? 4 : d >= 10 && d <= 16 ? 92 : 12;
+    const fertile = s.pille === "an" ? 4 : d >= 10 && d <= 15 ? 92 : 12;
     const prog = s.pille === "an" ? 45 : d >= 16 && d <= 25 ? 86 : 14;
     return svg("zyklus", "Zyklustag, LH-Peak und Progesteron", `Tag ${d} · ${s.pille === "an" ? "Pille hemmt LH-Peak" : "natürliche Hormonkurve"}.`, [
       ["Zyklusfortschritt", Math.round((d / 28) * 100), "var(--f-blue)"],
@@ -326,9 +326,11 @@ export const zyklus: LabDef = {
   readout: (s) => {
     const d = num(s, "tag", 4);
     if (s.pille === "an") return `An Tag ${d} unterdrückt die negative Rückkopplung der Pille FSH und LH-Peak — es reift kein Follikel aus und der Eisprung bleibt aus.`;
-    if (d <= 5) return `Tag ${d} (Menstruation): Niedrige Östrogen- und Progesteronwerte; FSH startet die nächste Follikelreifung.`;
-    if (d >= 10 && d <= 16) return `Tag ${d} (fruchtbares Fenster um den Eisprung): Hohes Östrogen löst den LH-Peak aus; Spermienüberlebenszeit macht diese Tage besonders fruchtbar.`;
-    return `Tag ${d} (Lutealphase): Der Gelbkörper bildet Progesteron, bereitet die Schleimhaut vor und hemmt FSH/LH.`;
+    if (d <= 5) return `Tag ${d} (Menstruation, frühe Follikelphase): Niedrige Östrogen- und Progesteronwerte; FSH startet die nächste Follikelreifung.`;
+    if (d < 10) return `Tag ${d} (Follikelphase): Unter FSH-Einfluss reift ein Follikel heran; steigendes Östrogen baut die Gebärmutterschleimhaut neu auf, Progesteron bleibt niedrig.`;
+    if (d <= 15) return `Tag ${d} (fruchtbares Fenster um den Eisprung): Hohes Östrogen löst den LH-Peak aus; Spermienüberlebenszeit macht diese Tage besonders fruchtbar.`;
+    if (d <= 25) return `Tag ${d} (Lutealphase): Der Gelbkörper bildet Progesteron, bereitet die Schleimhaut vor und hemmt FSH/LH.`;
+    return `Tag ${d} (späte Lutealphase): Ohne Befruchtung bildet sich der Gelbkörper zurück; Progesteron und Östrogen fallen ab und leiten die nächste Menstruation ein.`;
   },
 };
 
@@ -698,8 +700,11 @@ export const gewaesser_bsb5: LabDef = {
   readout: (s) => {
     const t = num(s, "temp", 22);
     if (s.klaerung === "dreistufig") {
-      return `Nach 3-stufiger Reinigung (mechanisch, Belebtschlamm, Phosphatfällung) bei ${t} °C bleibt der BSB₅ niedrig und der O₂-Gehalt hoch (Güteklasse I–II, Steinfliegen-/Eintagsfliegenlarven).`;
+      if (t <= 14) {
+        return `Nach 3-stufiger Reinigung (mechanisch, Belebtschlamm, Phosphatfällung) im kühlen Wasser (${t} °C) bleiben BSB₅ niedrig und O₂-Gehalt hoch — Gewässergüteklasse I–II (Steinfliegen-/Eintagsfliegenlarven).`;
+      }
+      return `Nach 3-stufiger Reinigung bleibt der BSB₅ zwar niedrig, doch bei ${t} °C sinkt die physikalische O₂-Löslichkeit spürbar (eher Güteklasse II) — für Gewässergüteklasse I–II muss das Wasser zusätzlich kühl bleiben (≤ 14 °C).`;
     }
-    return `Ungeklärte ${s.last === "hoch" ? "starke" : "mäßige"} Einleitung bei ${t} °C lässt Destruenten viel O₂ verbrauchen (hoher BSB₅, geringere O₂-Löslichkeit) — Saprobienindex steigt Richtung Güteklasse III–IV (Tubifex).`;
+    return `Ungeklärte ${s.last === "hoch" ? "starke" : "mäßige"} Einleitung bei ${t} °C lässt Destruenten viel O₂ verbrauchen (hoher BSB₅${t >= 18 ? ", zusätzlich geringere O₂-Löslichkeit durch Wärme" : ""}) — Saprobienindex steigt Richtung Güteklasse III–IV (Tubifex).`;
   },
 };

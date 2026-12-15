@@ -311,7 +311,7 @@ const SCENES: Record<string, () => string> = {
      ${labelBand(506, 244, 178, "Vorsorge & Studien", P.red)}`,
 
   "bf13-hormone-hierarchie": () =>
-    `${box(48, 56, 198, 164, P.blue, "Peptidhormon", ["hydrophil (z. B. Insulin)", "Membranrezeptor", "Second Messenger (cAMP)", "→ rasche Enzymwirkung"])}
+    `${box(48, 56, 198, 164, P.blue, "Hydrophile Hormone", ["z. B. Adrenalin, Insulin", "Membranrezeptor außen", "cAMP / Kinase-Kaskade", "→ rasche Zellreaktion"])}
      ${box(268, 56, 198, 164, P.purple, "Steroidhormon", ["lipophil (z. B. Cortisol)", "durchdringt Membran", "intrazellulärer Rezeptor", "→ steuert Transkription"])}
      ${box(488, 56, 204, 164, P.teal, "Hierarchie & Pflanzen", ["Hypothalamus (RH)", "→ Hypophyse (SH)", "→ Zieldrüse (Hormon)", "Pflanze: Ethen (Reife)"])}
      ${labelBand(66, 244, 168, "Schlüssel-Schloss", P.blue)}

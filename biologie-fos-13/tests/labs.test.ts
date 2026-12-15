@@ -106,9 +106,24 @@ it("models key FOS 13 biology mechanisms accurately across ABU, GH and S", () =>
   expect(LABS.agglutination.goals(agg)[0].met).toBe(true);
   expect(LABS.agglutination.draw(agg)).toContain("Agglutination");
 
+  const zyk = LABS.zyklus.init();
+  applyControl(zyk, "tag", 7);
+  expect(LABS.zyklus.readout(zyk)).toContain("Follikelphase");
+  expect(LABS.zyklus.readout(zyk)).not.toContain("Lutealphase");
+  applyControl(zyk, "tag", 19);
+  expect(LABS.zyklus.goals(zyk)[1].met).toBe(true);
+  expect(LABS.zyklus.readout(zyk)).toContain("Lutealphase");
+  applyControl(zyk, "tag", 28);
+  expect(LABS.zyklus.readout(zyk)).toContain("bildet sich der Gelbkörper zurück");
+
   const gew = LABS.gewaesser_bsb5.init();
-  applyControl(gew, "temp", 14);
   applyControl(gew, "klaerung", "dreistufig");
+  expect(LABS.gewaesser_bsb5.goals(gew)[2].met).toBe(false);
+  expect(LABS.gewaesser_bsb5.readout(gew)).toContain("Güteklasse II)");
+  applyControl(gew, "temp", 26);
+  expect(LABS.gewaesser_bsb5.goals(gew)[2].met).toBe(false);
+  expect(LABS.gewaesser_bsb5.readout(gew)).toContain("Güteklasse II)");
+  applyControl(gew, "temp", 14);
   expect(LABS.gewaesser_bsb5.goals(gew)[2].met).toBe(true);
-  expect(LABS.gewaesser_bsb5.readout(gew)).toContain("Güteklasse I–II");
+  expect(LABS.gewaesser_bsb5.readout(gew)).toContain("— Gewässergüteklasse I–II");
 });
