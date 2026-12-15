@@ -5434,6 +5434,40 @@
       "desc": "Informatik der 12. Klasse an der Fachoberschule nach beiden Fassungen des modularen Fachlehrplans: Profilfach W und Wahlpflichtfach IW, S, ABU, G, GH (Pflicht: relationale Datenbanken) sowie Wahlpflichtfach T (Pflicht: Grundlagen der Softwareentwicklung), dazu alle Wahlmodule. Anomalien, ER-Modell, Normalformen, SQL mit JOIN und GROUP BY, Formulare und Berichte, Urheberrecht und Verschlüsselung, Rechnerarchitektur und Netze, Histogramme, Struktogramm, Verzweigungen und Schleifen, Funktionen, Klassen und Vererbung, Barrierefreiheit, Wachstumsmodelle und Räuber-Beute-Simulation, UML, ERP-Buchungen und Stücklisten, Gantt-Diagramm und Scrum. 43 Lektionen (W 43, T 38) mit 43 Werkstätten, Aufgaben auf zwei Stufen und 129 ZAM-Karten. LehrplanPLUS Bayern."
     },
     {
+      "id": "informatik-fos-13",
+      "app": "informatik-fos-13",
+      "version": "0.0",
+      "title": "Informatik 13",
+      "fach": "informatik",
+      "grade": 13,
+      "school": "fos",
+      "zweige": "Wirtschaft und Verwaltung (W), Internationale Wirtschaft (IW), Sozialwesen (S), Agrarwirtschaft, Bio- und Umwelttechnologie (ABU), Gestaltung (G), Gesundheit (GH) und Technik (T)",
+      "lessons": 43,
+      "cards": 131,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Entwicklung relationaler Datenbanken",
+        "Implementierung und Nutzung relationaler Datenbanken",
+        "Datenmanagement in relationalen Datenbanken",
+        "Gesellschaft und Informatik",
+        "Technische Grundlagen",
+        "Netzwerke realisieren",
+        "Visualisierung von Daten",
+        "Grundlagen der Softwareentwicklung",
+        "Prozedurale Programmierung",
+        "Objektorientierte Programmierung",
+        "Gestaltung von IT-Anwendungen",
+        "Modellbildung und Simulation",
+        "Objektorientierte Analyse",
+        "ERP-Systeme – Finanzbuchhaltung",
+        "ERP-Systeme – Material- und Produktionswirtschaft",
+        "IT-Projekt"
+      ],
+      "desc": "Informatik der 13. Klasse an der Fachoberschule nach beiden Fassungen des modularen Fachlehrplans: vertiefendes Wahlpflichtfach IW und erweiterndes Wahlpflichtfach S, ABU, G, W, GH (Wahlmodule frei wählbar, empfohlen Objektorientierte Analyse) sowie vertiefendes Wahlpflichtfach T (Pflicht: Modellbildung und Simulation, Objektorientierte Analyse), dazu alle Wahlmodule. Datenmanagement, Formulare und Berichte, Gesellschaft und Informatik, Urheberrecht und Datenschutz, Rechnerarchitektur und Netze mit Hardware, Protokollen und Schutzmaßnahmen, Histogramme und Diagramme, Struktogramm, Datentypen, Verzweigungen, Schleifen, Tests, Funktionen, Klassen und Vererbung, Barrierefreiheit, Wachstumsmodelle und Räuber-Beute-Simulation, UML, ERP-Buchungen und Stücklisten, Gantt-Diagramm und Scrum. 43 Lektionen (W 35, T 38) mit 43 Werkstätten, Aufgaben auf zwei Stufen und 131 ZAM-Karten. LehrplanPLUS Bayern."
+    },
+    {
       "id": "informatik-bos-12",
       "app": "informatik-bos-12",
       "version": "0.0",

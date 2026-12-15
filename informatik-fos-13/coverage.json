@@ -1,0 +1,2345 @@
+{
+  "schema": 1,
+  "checked": "2026-12-15",
+  "curriculum": {
+    "W": {
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/13/informatik/w-s-abu-g-gh",
+      "title": "Informatik 13 (vertiefendes Wahlpflichtfach IW, erweiterndes Wahlpflichtfach S, ABU, G, W, GH)",
+      "snapshot": "tests/fixtures/curriculum-w-s-abu-g-gh.html.gz",
+      "curriculum_sha256": "9a1ff97f6652b908a6bcdf39e5144a20541db7e093a72eb7961aa3a13d053d32"
+    },
+    "T": {
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/13/informatik/wahl-t-iw",
+      "title": "Informatik 13 (vertiefendes Wahlpflichtfach T)",
+      "snapshot": "tests/fixtures/curriculum-t.html.gz",
+      "curriculum_sha256": "d3551c735f5175db4147ca7f155db2f1307177d2f03c1b13a8779eecd7262823"
+    }
+  },
+  "school_type": "fos",
+  "grade": 13,
+  "subject": "informatik",
+  "tracks": {
+    "W": [
+      "W",
+      "IW",
+      "S",
+      "ABU",
+      "G",
+      "GH"
+    ],
+    "T": [
+      "T"
+    ]
+  },
+  "focus": "Fachlehrplan Informatik 13 der Fachoberschule, gültig ab Schuljahr 2019/20, in zwei Fassungen: vertiefendes Wahlpflichtfach IW und erweiterndes Wahlpflichtfach S, ABU, G, W, GH (14 Lernbereiche) sowie vertiefendes Wahlpflichtfach T (15 Lernbereiche).",
+  "modules": {
+    "W": {
+      "compulsory": [],
+      "rule": "In Jahrgangsstufe 13 ist die Wahl der Lernbereiche in den Ausbildungsrichtungen W, IW, S, ABU, G und GH frei; die Schule wählt Module im Umfang von 56 Unterrichtsstunden (empfohlen wird Objektorientierte Analyse)."
+    },
+    "T": {
+      "compulsory": [
+        "1",
+        "2"
+      ],
+      "rule": "LB 1 Modellbildung und Simulation (ca. 16 Std.) und LB 2 Objektorientierte Analyse (ca. 8 Std.) sind im vertiefenden Wahlpflichtfach T Pflicht; die Differenz zu 56 Unterrichtsstunden füllt die Schule mit optionalen Lernbereichen."
+    }
+  },
+  "module_rule_source": "https://www.lehrplanplus.bayern.de/fachprofil/fos/informatik (Abschnitt 3: Aufbau des Fachlehrplans)",
+  "scope_note": "Das Paket enthält alle Lernbereiche beider Fassungen, weil die Schule die Module in Jahrgangsstufe 13 selbst festlegt. Modellbildung und Simulation sowie Objektorientierte Analyse sind in der Fassung T Pflicht und in der Fassung W, IW, S, ABU, G, GH optional. Grundlagen der Softwareentwicklung steht nur in der Fassung W, IW, S, ABU, G, GH; Entwicklung relationaler Datenbanken und Implementierung und Nutzung relationaler Datenbanken nur in der Fassung T.",
+  "outside_app": "Arbeit in einer echten Datenbanksoftware, Programmierumgebung, Modellbildungssoftware und Integrierten Unternehmenssoftware, der Zusammenbau eines PCs, Gruppenarbeit, Projektarbeit, Präsentation und Reflexion bleiben im Unterricht; die betroffenen Zeilen tragen status supported.",
+  "areas": [
+    {
+      "track": "W",
+      "lb": "1",
+      "title": "Datenmanagement in relationalen Datenbanken (optional)",
+      "hours": 16
+    },
+    {
+      "track": "W",
+      "lb": "2",
+      "title": "Gesellschaft und Informatik (optional)",
+      "hours": 8
+    },
+    {
+      "track": "W",
+      "lb": "3",
+      "title": "Technische Grundlagen (optional)",
+      "hours": 8
+    },
+    {
+      "track": "W",
+      "lb": "4",
+      "title": "Netzwerke realisieren (optional)",
+      "hours": 16
+    },
+    {
+      "track": "W",
+      "lb": "5",
+      "title": "Visualisierung von Daten (optional)",
+      "hours": 8
+    },
+    {
+      "track": "W",
+      "lb": "6",
+      "title": "Grundlagen der Softwareentwicklung (optional)",
+      "hours": 24
+    },
+    {
+      "track": "W",
+      "lb": "7",
+      "title": "Prozedurale Programmierung (optional)",
+      "hours": 8
+    },
+    {
+      "track": "W",
+      "lb": "8",
+      "title": "Objektorientierte Programmierung (optional)",
+      "hours": 16
+    },
+    {
+      "track": "W",
+      "lb": "9",
+      "title": "Gestaltung von IT-Anwendungen (optional)",
+      "hours": 8
+    },
+    {
+      "track": "W",
+      "lb": "10",
+      "title": "Modellbildung und Simulation (optional)",
+      "hours": 16
+    },
+    {
+      "track": "W",
+      "lb": "11",
+      "title": "Objektorientierte Analyse (optional)",
+      "hours": 8
+    },
+    {
+      "track": "W",
+      "lb": "12",
+      "title": "ERP-Systeme – Finanzbuchhaltung (optional)",
+      "hours": 8
+    },
+    {
+      "track": "W",
+      "lb": "13",
+      "title": "ERP-Systeme – Material-und Produktionswirtschaft (optional)",
+      "hours": 16
+    },
+    {
+      "track": "W",
+      "lb": "14",
+      "title": "IT-Projekt (optional)",
+      "hours": 24
+    },
+    {
+      "track": "T",
+      "lb": "1",
+      "title": "Modellbildung und Simulation",
+      "hours": 16
+    },
+    {
+      "track": "T",
+      "lb": "2",
+      "title": "Objektorientierte Analyse",
+      "hours": 8
+    },
+    {
+      "track": "T",
+      "lb": "3",
+      "title": "Entwicklung relationaler Datenbanken (optional)",
+      "hours": 16
+    },
+    {
+      "track": "T",
+      "lb": "4",
+      "title": "Implementierung und Nutzung relationaler Datenbanken (optional)",
+      "hours": 16
+    },
+    {
+      "track": "T",
+      "lb": "5",
+      "title": "Datenmanagement in relationalen Datenbanken (optional)",
+      "hours": 16
+    },
+    {
+      "track": "T",
+      "lb": "6",
+      "title": "Gesellschaft und Informatik (optional)",
+      "hours": 8
+    },
+    {
+      "track": "T",
+      "lb": "7",
+      "title": "Technische Grundlagen (optional)",
+      "hours": 8
+    },
+    {
+      "track": "T",
+      "lb": "8",
+      "title": "Netzwerke realisieren (optional)",
+      "hours": 16
+    },
+    {
+      "track": "T",
+      "lb": "9",
+      "title": "Visualisierung von Daten (optional)",
+      "hours": 8
+    },
+    {
+      "track": "T",
+      "lb": "10",
+      "title": "Prozedurale Programmierung (optional)",
+      "hours": 8
+    },
+    {
+      "track": "T",
+      "lb": "11",
+      "title": "Objektorientierte Programmierung (optional)",
+      "hours": 16
+    },
+    {
+      "track": "T",
+      "lb": "12",
+      "title": "Gestaltung von IT-Anwendungen (optional)",
+      "hours": 8
+    },
+    {
+      "track": "T",
+      "lb": "13",
+      "title": "ERP-Systeme – Finanzbuchhaltung (optional)",
+      "hours": 8
+    },
+    {
+      "track": "T",
+      "lb": "14",
+      "title": "ERP-Systeme – Material-und Produktionswirtschaft (optional)",
+      "hours": 16
+    },
+    {
+      "track": "T",
+      "lb": "15",
+      "title": "IT-Projekt (optional)",
+      "hours": 24
+    }
+  ],
+  "rows": [
+    {
+      "track": "W",
+      "lb": "1",
+      "position": 1,
+      "competence": "planen und implementieren ergonomische Benutzeroberflächen zur Datenverwaltung auf Grundlage erstellter Abfragen. Hierbei berücksichtigen sie auch die Navigation innerhalb der Datenbank.",
+      "lessons": [
+        "fi13-formulare"
+      ],
+      "status": "supported",
+      "evidence": "Lektion „Formulare zur Datenverwaltung“: Haupt- und Unterformular mit Verknüpfungsfeld, Kombinationsfeld, Startformular, Ergonomie der Eingabe. Das Implementieren der Formulare in einer echten Datenbanksoftware bleibt im Unterricht."
+    },
+    {
+      "track": "W",
+      "lb": "1",
+      "position": 2,
+      "competence": "planen und implementieren anwendungsorientierte Druckausgaben (z. B. Rechnungen) in klar gegliederter, übersichtlicher Form auf Grundlage der erstellten Abfragen.",
+      "lessons": [
+        "fi13-berichte"
+      ],
+      "status": "supported",
+      "evidence": "Lektion „Berichte und Druckausgaben“: Berichtsbereiche, Gruppierung, berechnete Steuerelemente, Rechnung mit Umsatzsteuer, Kriterien für den Praxiseinsatz und wertschätzende Rückmeldung. Das Implementieren der Berichte in einer echten Datenbanksoftware bleibt im Unterricht."
+    },
+    {
+      "track": "W",
+      "lb": "1",
+      "position": 3,
+      "competence": "optimieren das Datenmanagement, indem sie die erstellten Lösungen und Lösungsstrategien anhand der Kriterien eines Praxiseinsatzes der Datenbank vergleichen. Die Lösungen bewerten sie kritisch und geben in wertschätzender Weise Rückmeldung.",
+      "lessons": [
+        "fi13-formulare",
+        "fi13-berichte"
+      ],
+      "status": "supported",
+      "evidence": "Lektion „Formulare zur Datenverwaltung“: Haupt- und Unterformular mit Verknüpfungsfeld, Kombinationsfeld, Startformular, Ergonomie der Eingabe. Lektion „Berichte und Druckausgaben“: Berichtsbereiche, Gruppierung, berechnete Steuerelemente, Rechnung mit Umsatzsteuer, Kriterien für den Praxiseinsatz und wertschätzende Rückmeldung. Vergleich, Bewertung und Rückmeldung zwischen Gruppen finden im Unterricht statt; die App übt Kriterien und wertschätzende Rückmeldungen."
+    },
+    {
+      "track": "W",
+      "lb": "2",
+      "position": 1,
+      "competence": "analysieren die Bedeutung der Informatik für die moderne Gesellschaft. Dazu stellen sie dar, wie verschiedenste Lebensbereiche – vom privaten Umfeld über den künftigen Arbeitsplatz bis zur Politik – von Informationstechnologien profitieren bzw. beeinflusst werden.",
+      "lessons": [
+        "fi13-soziale-netzwerke"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Informatik in der Gesellschaft“: Lebensbereiche, Empfehlungsalgorithmen, Filterblase, Desinformation, Social Bots, Microtargeting, Netiquette und BCC-Rundmail."
+    },
+    {
+      "track": "W",
+      "lb": "2",
+      "position": 2,
+      "competence": "beachten beim Erstellen von Dokumenten die Rechte Dritter, um Verletzungen des Urheber- bzw. Persönlichkeitsrechts zu vermeiden.",
+      "lessons": [
+        "fi13-urheberrecht"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Rechte Dritter beachten“: Urheberrecht, Zitat, Creative-Commons-Bedingungen mit TULLU, Recht am eigenen Bild mit Einwilligung."
+    },
+    {
+      "track": "W",
+      "lb": "2",
+      "position": 3,
+      "competence": "nutzen eine „Netiquette“ für den Austausch im digitalen Raum, um respektvoll und adressatengerecht zu kommunizieren.",
+      "lessons": [
+        "fi13-soziale-netzwerke"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Informatik in der Gesellschaft“: Lebensbereiche, Empfehlungsalgorithmen, Filterblase, Desinformation, Social Bots, Microtargeting, Netiquette und BCC-Rundmail."
+    },
+    {
+      "track": "W",
+      "lb": "2",
+      "position": 4,
+      "competence": "schützen ihre privaten Daten bei der Nutzung von Informationssystemen, um dem Zugriff Unbefugter vorzubeugen.",
+      "lessons": [
+        "fi13-datenschutz"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Private Daten schützen“: Passwortwerkstatt Zeichenvorrat hoch Länge, Zwei-Faktor-Authentisierung, symmetrische, asymmetrische und hybride Verschlüsselung (HTTPS), Ende-zu-Ende."
+    },
+    {
+      "track": "W",
+      "lb": "3",
+      "position": 1,
+      "competence": "nutzen ihre Kenntnisse über die wesentlichen Entwicklungsschritte in der Computertechnik, um aktuelle technologische Entwicklungen zu bewerten und Perspektiven für die künftige Entwicklung abzuleiten.",
+      "lessons": [
+        "fi13-computergeschichte"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Entwicklung der Computertechnik“: Z3, Rechnergenerationen, PC, WWW, Smartphone; Zeitleiste mit Moore-Modell und Bewertung aktueller Perspektiven."
+    },
+    {
+      "track": "W",
+      "lb": "3",
+      "position": 2,
+      "competence": "analysieren die grundlegende Architektur von Computeranlagen, konkretisieren die Funktionsweise der einzelnen Bestandteile und deren Kommunikation untereinander, um die Arbeitsabläufe in einer Computeranlage zu identifizieren.",
+      "lessons": [
+        "fi13-rechnerarchitektur"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Rechnerarchitektur und Systemsoftware“: EVA, Von-Neumann-Architektur mit Bussen, Hardwarekomponenten, UEFI, Betriebssystem, Treiber, Startkette und Zusammenbau."
+    },
+    {
+      "track": "W",
+      "lb": "3",
+      "position": 3,
+      "competence": "bauen einen Computer aus einzelnen Komponenten auf und installieren ein Betriebssystem, um das Zusammenspiel in Rechnersystemen zu veranschaulichen und Berührungsängste mit dem „Innenleben“ eines Computers zu reduzieren.",
+      "lessons": [
+        "fi13-rechnerarchitektur"
+      ],
+      "status": "supported",
+      "evidence": "Lektion „Rechnerarchitektur und Systemsoftware“: EVA, Von-Neumann-Architektur mit Bussen, Hardwarekomponenten, UEFI, Betriebssystem, Treiber, Startkette und Zusammenbau. Aufbau eines Computers und Installation eines Betriebssystems geschehen am echten Gerät im Unterricht."
+    },
+    {
+      "track": "W",
+      "lb": "4",
+      "position": 1,
+      "competence": "analysieren aktuelle Netzwerkhardware nach technischen, wirtschaftlichen und ökologischen Kriterien und stellen ihre Funktionsweise in den grundlegenden Netzwerktopologien dar.",
+      "lessons": [
+        "fi13-topologien"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Topologien, Netzwerkhardware und Planung“: Werkstatt Bus, Stern, Baum, Masche mit Ausfällen; Switch, Router, Access Point, Hub, Server, strukturierte Verkabelung, Stromkosten im Dauerbetrieb."
+    },
+    {
+      "track": "W",
+      "lb": "4",
+      "position": 2,
+      "competence": "begründen die Notwendigkeit von Schutzmaßnahmen in Netzwerken und bewerten unterschiedliche Maßnahmen nach Umsetzbarkeit und Wirksamkeit",
+      "lessons": [
+        "fi13-netzsicherheit"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Schutzmaßnahmen in Netzwerken“: Firewall-Regeln, Proxy, statische IP, Rollen mit minimalen Rechten, Gastnetz; Bewertung nach Wirksamkeit und Umsetzbarkeit."
+    },
+    {
+      "track": "W",
+      "lb": "4",
+      "position": 3,
+      "competence": "analysieren Systemanforderungen an Netzwerke und entwickeln auf kooperative und arbeitsteilige Weise fallbezogene Lösungsansätze.",
+      "lessons": [
+        "fi13-topologien",
+        "fi13-protokolle"
+      ],
+      "status": "supported",
+      "evidence": "Lektion „Topologien, Netzwerkhardware und Planung“: Werkstatt Bus, Stern, Baum, Masche mit Ausfällen; Switch, Router, Access Point, Hub, Server, strukturierte Verkabelung, Stromkosten im Dauerbetrieb. Lektion „Protokolle und IP-Adressen“: TCP/IP-Schichten, DNS, DHCP, TCP/UDP; Werkstatt feste IP-Adresse mit Subnetzmaske und DHCP-Bereich; Subnetzaufgaben. Die kooperative, arbeitsteilige Entwicklung von Lösungsansätzen findet im Unterricht statt."
+    },
+    {
+      "track": "W",
+      "lb": "4",
+      "position": 4,
+      "competence": "planen den Aufbau eines einfachen Netzwerks und begründen und bewerten die jeweiligen Lösungsansätze im Hinblick auf Umsetzbarkeit und Nachhaltigkeit.",
+      "lessons": [
+        "fi13-topologien",
+        "fi13-protokolle"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Topologien, Netzwerkhardware und Planung“: Werkstatt Bus, Stern, Baum, Masche mit Ausfällen; Switch, Router, Access Point, Hub, Server, strukturierte Verkabelung, Stromkosten im Dauerbetrieb. Lektion „Protokolle und IP-Adressen“: TCP/IP-Schichten, DNS, DHCP, TCP/UDP; Werkstatt feste IP-Adresse mit Subnetzmaske und DHCP-Bereich; Subnetzaufgaben."
+    },
+    {
+      "track": "W",
+      "lb": "5",
+      "position": 1,
+      "competence": "bereiten Daten unter Nutzung geeigneter Methoden für weitere Analysen auf.",
+      "lessons": [
+        "fi13-datenaufbereitung"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Daten für Analysen aufbereiten“: Werkstatt Umfrage mit Duplikat, Lücke und Ausreißer; Filtern, Sortieren, Aggregieren, Mittelwert und Median."
+    },
+    {
+      "track": "W",
+      "lb": "5",
+      "position": 2,
+      "competence": "visualisieren aufbereitete Daten, um Zusammenhänge darzustellen und zielgruppenorientierte Informationen zu generieren.",
+      "lessons": [
+        "fi13-diagramme"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Daten zielgruppengerecht visualisieren“: Diagrammarten, Histogramm-Werkstatt mit Klassenbreite, abgeschnittener Achse und Kreisdiagramm."
+    },
+    {
+      "track": "W",
+      "lb": "6",
+      "position": 1,
+      "competence": "analysieren einfache Problemstellungen aus der Wirtschaft, Mathematik oder Technik und modellieren geeignete Lösungen mithilfe programmorientierter Darstellungen.",
+      "lessons": [
+        "fi13-struktogramm"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Probleme analysieren und Abläufe darstellen“: Algorithmus, EVA-Analyse, Struktogramm und Programmablaufplan mit Bremsweg-Beispiel."
+    },
+    {
+      "track": "W",
+      "lb": "6",
+      "position": 2,
+      "competence": "verwenden Grundfunktionen und Kontrollstrukturen einer modernen Programmiersprache, um gegebene programmorientierte Darstellungen mittels eigener Programme zu implementieren.",
+      "lessons": [
+        "fi13-datentypen",
+        "fi13-verzweigung",
+        "fi13-schleifen"
+      ],
+      "status": "supported",
+      "evidence": "Lektion „Variablen, Datentypen und Operatoren“: int, float, bool, str, Zuweisung, //, %, Typumwandlung, input und print; Python-Beispiele, Java-Hinweise. Lektion „Verzweigungen“: Ein-, Zwei- und Mehrfachverzweigung; Werkstatt quadratische Gleichung mit Diskriminante und Struktogramm. Lektion „Schleifen“: Zählschleife, kopf- und fußgesteuerte Schleife, Ablaufprotokoll; Werkstatt Zinseszins bis zum Zielkapital. Das eigene Programmieren in einer Entwicklungsumgebung bleibt im Unterricht; die App übt Lesen, Verfolgen und Vorhersagen von Programmen."
+    },
+    {
+      "track": "W",
+      "lb": "6",
+      "position": 3,
+      "competence": "erstellen übersichtliche Programmtexte und dokumentieren zentrale Elemente ihrer Programme unter Verwendung von Kommentaren, um die Lesbarkeit und Wiederverwendbarkeit zu gewährleisten.",
+      "lessons": [
+        "fi13-testen"
+      ],
+      "status": "supported",
+      "evidence": "Lektion „Lesbarer Code und Testfälle“: sprechende Namen, Kommentare zum Warum, Äquivalenzklassen, Grenzwerte, Testprotokoll und Fehlerkorrektur. Eigene Programmtexte schreiben die Lernenden im Unterricht; die App übt Kriterien für Lesbarkeit und Kommentare."
+    },
+    {
+      "track": "W",
+      "lb": "6",
+      "position": 4,
+      "competence": "testen die erstellten Programme unter Beachtung der zugrunde liegenden Problemstellung anhand von Testfällen.",
+      "lessons": [
+        "fi13-testen"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Lesbarer Code und Testfälle“: sprechende Namen, Kommentare zum Warum, Äquivalenzklassen, Grenzwerte, Testprotokoll und Fehlerkorrektur."
+    },
+    {
+      "track": "W",
+      "lb": "7",
+      "position": 1,
+      "competence": "zerlegen komplexe Problemstellungen aus der Wirtschaft, Mathematik oder Technik in geeignete Teilprobleme, um die Überschaubarkeit zu erhöhen.",
+      "lessons": [
+        "fi13-funktionen"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Teilprobleme als Funktionen“: Top-down-Zerlegung, Parameter, Rückgabewert, Aufruf; Rechnung als zerlegtes Beispiel."
+    },
+    {
+      "track": "W",
+      "lb": "7",
+      "position": 2,
+      "competence": "implementieren diese Teilprobleme mittels selbst erstellter Funktionen in einer modernen Programmiersprache.",
+      "lessons": [
+        "fi13-funktionen",
+        "fi13-gueltigkeit"
+      ],
+      "status": "supported",
+      "evidence": "Lektion „Teilprobleme als Funktionen“: Top-down-Zerlegung, Parameter, Rückgabewert, Aufruf; Rechnung als zerlegtes Beispiel. Lektion „Lokale und globale Variablen“: Gültigkeitsbereiche, Seiteneffekte, Datenfluss über Parameter und return, Verifikation gegen Handrechnung. Das Implementieren eigener Funktionen in einer Programmiersprache bleibt im Unterricht."
+    },
+    {
+      "track": "W",
+      "lb": "7",
+      "position": 3,
+      "competence": "fassen die Implementierungen der Teilprobleme in einem Programm zusammen und verifizieren die korrekte Lösung der ursprünglichen Problemstellung.",
+      "lessons": [
+        "fi13-gueltigkeit"
+      ],
+      "status": "supported",
+      "evidence": "Lektion „Lokale und globale Variablen“: Gültigkeitsbereiche, Seiteneffekte, Datenfluss über Parameter und return, Verifikation gegen Handrechnung. Das Zusammensetzen eigener Implementierungen bleibt im Unterricht; die App übt das Verifizieren."
+    },
+    {
+      "track": "W",
+      "lb": "8",
+      "position": 1,
+      "competence": "verwenden Objekte vorgegebener Klassen zum Lösen einführender Aufgaben, um die einfache Abbildbarkeit der Realität in der objektorientierten Programmierung zu erkennen.",
+      "lessons": [
+        "fi13-objekte"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Klasse und Objekt“: Sparschwein-Objekte mit getrenntem Zustand, Methodenaufruf am Objekt, Objektkarte."
+    },
+    {
+      "track": "W",
+      "lb": "8",
+      "position": 2,
+      "competence": "analysieren reale und abstrakte Objekte aus der Wirtschaft, Mathematik oder Technik und erstellen die zugehörigen Klassendiagramme.",
+      "lessons": [
+        "fi13-objekte",
+        "fi13-klassen"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Klasse und Objekt“: Sparschwein-Objekte mit getrenntem Zustand, Methodenaufruf am Objekt, Objektkarte. Lektion „Klassen entwerfen und implementieren“: UML-Klassendiagramm, Sichtbarkeit, Kapselung, Konstruktor, Klasse Tank in Java, Test mit Objekten."
+    },
+    {
+      "track": "W",
+      "lb": "8",
+      "position": 3,
+      "competence": "implementieren ausgehend von Klassen­diagrammen eigene Klassen in einer objektorientierten Programmiersprache. Sie testen ihre Implementierung unter Verwendung instanziierter Objekte.",
+      "lessons": [
+        "fi13-klassen"
+      ],
+      "status": "supported",
+      "evidence": "Lektion „Klassen entwerfen und implementieren“: UML-Klassendiagramm, Sichtbarkeit, Kapselung, Konstruktor, Klasse Tank in Java, Test mit Objekten. Das Implementieren eigener Klassen in einer objektorientierten Sprache bleibt im Unterricht."
+    },
+    {
+      "track": "W",
+      "lb": "8",
+      "position": 4,
+      "competence": "leiten von vorgegebenen Basisklassen eigene Klassen ab, um die einfache Erweiterbarkeit unter dem Aspekt der Spezialisierung zu erfahren.",
+      "lessons": [
+        "fi13-vererbung"
+      ],
+      "status": "supported",
+      "evidence": "Lektion „Vererbung“: Konto, Sparkonto, Girokonto, „ist ein“-Beziehung, Überschreiben, extends und super. Das Ableiten eigener Klassen im Code bleibt im Unterricht; die App übt Modellierung und Lesen von Unterklassen."
+    },
+    {
+      "track": "W",
+      "lb": "9",
+      "position": 1,
+      "competence": "analysieren und beurteilen grafische Benutzeroberflächen (z. B. Internetseiten, Apps) im Hinblick auf die Nutzerfreundlichkeit und Barrierefreiheit für unterschiedliche Benutzergruppen.",
+      "lessons": [
+        "fi13-ergonomie",
+        "fi13-barrierefreiheit"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Softwareergonomie“: Grundsätze nach DIN EN ISO 9241-110, Gestaltungsregeln, Dialoge verbessern, individuelle Einstellungen. Lektion „Barrierefreiheit“: WCAG-Prinzipien, BITV, Kontrastwerkstatt nach WCAG, Alternativtexte, Farbe nicht als einzige Information."
+    },
+    {
+      "track": "W",
+      "lb": "9",
+      "position": 2,
+      "competence": "nehmen in der Theorie Verbesserungen bei grafischen Benutzeroberflächen nach den Aspekten der Softwareergonomie und Barrierefreiheit vor, um zu einer nutzerfreundlichen Bedienung für alle Benutzergruppen zu gelangen.",
+      "lessons": [
+        "fi13-ergonomie",
+        "fi13-barrierefreiheit"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Softwareergonomie“: Grundsätze nach DIN EN ISO 9241-110, Gestaltungsregeln, Dialoge verbessern, individuelle Einstellungen. Lektion „Barrierefreiheit“: WCAG-Prinzipien, BITV, Kontrastwerkstatt nach WCAG, Alternativtexte, Farbe nicht als einzige Information."
+    },
+    {
+      "track": "W",
+      "lb": "9",
+      "position": 3,
+      "competence": "optimieren das Erscheinungsbild von IT-Anwendungen gemäß den persönlichen Präferenzen, um ein komfortableres Arbeiten zu erreichen.",
+      "lessons": [
+        "fi13-ergonomie",
+        "fi13-barrierefreiheit"
+      ],
+      "status": "supported",
+      "evidence": "Lektion „Softwareergonomie“: Grundsätze nach DIN EN ISO 9241-110, Gestaltungsregeln, Dialoge verbessern, individuelle Einstellungen. Lektion „Barrierefreiheit“: WCAG-Prinzipien, BITV, Kontrastwerkstatt nach WCAG, Alternativtexte, Farbe nicht als einzige Information. Das Einstellen der eigenen Anwendungen geschieht in echter Software; die App nennt die Möglichkeiten."
+    },
+    {
+      "track": "W",
+      "lb": "10",
+      "position": 1,
+      "competence": "bilden einfache Vorgänge aus der Ökonomie, der Ökologie oder der Technik durch geeignete Modelle ab. Dazu beginnen sie mit der Analyse realer Systeme, erstellen geeignete Wortmodelle unter Beachtung der kausalen Zusammenhänge und konkretisieren diese schrittweise.",
+      "lessons": [
+        "fi13-wirkungsdiagramm",
+        "fi13-wachstum"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Vom Wortmodell zum Flussdiagramm“: Wortmodell, Wirkungsdiagramm mit Vorzeichen, Rückkopplungen, Bestand, Fluss und Konstante. Lektion „Modelltypen und Modellgleichungen“: lineares, exponentielles, beschränktes und logistisches Wachstum, Verzinsung, freier Fall; Werkstatt mit Modellgraphen."
+    },
+    {
+      "track": "W",
+      "lb": "10",
+      "position": 2,
+      "competence": "übertragen Modelle und Diagramme in eine Anwendungssoftware zur Modellbildung und führen die Simulation unter Variation der Parameter durch.",
+      "lessons": [
+        "fi13-wachstum",
+        "fi13-simulation"
+      ],
+      "status": "supported",
+      "evidence": "Lektion „Modelltypen und Modellgleichungen“: lineares, exponentielles, beschränktes und logistisches Wachstum, Verzinsung, freier Fall; Werkstatt mit Modellgraphen. Lektion „Simulieren und Modelle bewerten“: Euler-Verfahren, Räuber-Beute-Simulation mit Parametern und Zeitschritt, Modellkritik und Vergleich mit Daten. Das Übertragen in eine Modellbildungssoftware bleibt im Unterricht; die App simuliert mit Parametervariation."
+    },
+    {
+      "track": "W",
+      "lb": "10",
+      "position": 3,
+      "competence": "überprüfen, beurteilen und bewerten die erstellten Modelle und ihre Simulationsergebnisse im Vergleich zum realen Prozess bzw. System, um ihr Abstraktions- und Urteilsvermögen zu schärfen.",
+      "lessons": [
+        "fi13-simulation"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Simulieren und Modelle bewerten“: Euler-Verfahren, Räuber-Beute-Simulation mit Parametern und Zeitschritt, Modellkritik und Vergleich mit Daten."
+    },
+    {
+      "track": "W",
+      "lb": "11",
+      "position": 1,
+      "competence": "analysieren einfache fachliche Aufgabenstellungen aus ihrem Lebensumfeld unter objektorientierten Gesichtspunkten, um Anforderungen an das zugehörige Softwaresystem zu ermitteln.",
+      "lessons": [
+        "fi13-ooa-klassen"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Anforderungen objektorientiert analysieren“: Textanalyse, Klassen, Attribute, Methoden, Assoziationen mit Multiplizitäten am Fahrradverleih."
+    },
+    {
+      "track": "W",
+      "lb": "11",
+      "position": 2,
+      "competence": "leiten aus den ermittelten Anforderungen Objekte sowie deren Attribute, Methoden und Assoziationen ab. Sie stellen das Ergebnis in Form von Klassendiagrammen dar.",
+      "lessons": [
+        "fi13-ooa-klassen"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Anforderungen objektorientiert analysieren“: Textanalyse, Klassen, Attribute, Methoden, Assoziationen mit Multiplizitäten am Fahrradverleih."
+    },
+    {
+      "track": "W",
+      "lb": "11",
+      "position": 3,
+      "competence": "erstellen dynamische Modelle in grafischer Form, um Strukturen und Abläufe in Bezug auf die Objekte sowie die beteiligten Akteure zu erfassen",
+      "lessons": [
+        "fi13-uml-dynamisch"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Abläufe modellieren mit UML“: Use-Case-Diagramm mit include und extend, Aktivitätsdiagramm mit Entscheidungen und Partitionen."
+    },
+    {
+      "track": "W",
+      "lb": "12",
+      "position": 1,
+      "competence": "analysieren den Zusammenhang zwischen Geschäftsprozessen und Integrierter Unternehmenssoftware (IUS) und bewerten den betriebswirtschaftlichen Nutzen einer integrierten Datenhaltung.",
+      "lessons": [
+        "fi13-erp-grundlagen"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Integrierte Unternehmenssoftware“: Geschäftsprozess, Module, gemeinsame Datenbank, Nutzen und Kosten, Mandant, Debitoren, Kreditoren, Stamm- und Bewegungsdaten."
+    },
+    {
+      "track": "W",
+      "lb": "12",
+      "position": 2,
+      "competence": "implementieren Stammdaten in einen bestehenden Mandanten einer IUS, um diese in bestehende Geschäftsprozesse einzubinden.",
+      "lessons": [
+        "fi13-erp-grundlagen"
+      ],
+      "status": "supported",
+      "evidence": "Lektion „Integrierte Unternehmenssoftware“: Geschäftsprozess, Module, gemeinsame Datenbank, Nutzen und Kosten, Mandant, Debitoren, Kreditoren, Stamm- und Bewegungsdaten. Das Anlegen von Stammdaten in einem Mandanten einer echten IUS bleibt im Unterricht."
+    },
+    {
+      "track": "W",
+      "lb": "12",
+      "position": 3,
+      "competence": "bearbeiten Geschäftsfälle unter Nutzung einer Integrierten Unternehmenssoftware. Hierbei implementieren sie Daten, wenden Module einer IUS an und werten abgeschlossene Geschäftsfälle aus.",
+      "lessons": [
+        "fi13-erp-fibu"
+      ],
+      "status": "supported",
+      "evidence": "Lektion „Geschäftsfälle mit der IUS bearbeiten“: automatische Buchungen für Eingangs- und Ausgangsrechnungen und Zahlungen, Offene-Posten-Liste und Auswertung. Das Bearbeiten von Geschäftsfällen in einer echten IUS bleibt im Unterricht; die App erklärt die automatischen Buchungen und Auswertungen."
+    },
+    {
+      "track": "W",
+      "lb": "13",
+      "position": 1,
+      "competence": "analysieren Geschäftsprozesse im Bereich der Beschaffungs-, Produktions- und Absatzwirtschaft. Hierbei vernetzen sie die Daten der Finanzbuchhaltung mit den Daten der Material- und Produktionswirtschaft.",
+      "lessons": [
+        "fi13-erp-prozesse"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Beschaffung, Produktion und Absatz in der IUS“: Prozessketten, Rechnungsprüfung, Verknüpfung mit der FiBu, Meldebestand."
+    },
+    {
+      "track": "W",
+      "lb": "13",
+      "position": 2,
+      "competence": "implementieren unter Anleitung alle notwendigen Daten und Ressourcen in einen bestehenden Mandanten einer Integrierten Unternehmenssoftware (IUS), um bestehende Geschäftsprozesse auf individuelle Anforderungen anzupassen.",
+      "lessons": [
+        "fi13-erp-prozesse",
+        "fi13-stueckliste"
+      ],
+      "status": "supported",
+      "evidence": "Lektion „Beschaffung, Produktion und Absatz in der IUS“: Prozessketten, Rechnungsprüfung, Verknüpfung mit der FiBu, Meldebestand. Lektion „Stücklisten und Produktionsaufträge“: Struktur- und Mengenübersichtsstückliste, Brutto- und Nettobedarf in einer zweistufigen Werkstatt, Ressourcen und Fertigungszeit. Das Implementieren von Daten und Ressourcen in einer echten IUS bleibt im Unterricht."
+    },
+    {
+      "track": "W",
+      "lb": "13",
+      "position": 3,
+      "competence": "bearbeiten selbständig produktionswirtschaftliche Geschäftsfälle mit einer IUS. Hierbei implementieren sie Daten, wenden Module einer IUS an und werten abgeschlossene Geschäftsfälle aus.",
+      "lessons": [
+        "fi13-stueckliste"
+      ],
+      "status": "supported",
+      "evidence": "Lektion „Stücklisten und Produktionsaufträge“: Struktur- und Mengenübersichtsstückliste, Brutto- und Nettobedarf in einer zweistufigen Werkstatt, Ressourcen und Fertigungszeit. Das Bearbeiten produktionswirtschaftlicher Geschäftsfälle in einer echten IUS bleibt im Unterricht; die App übt Bedarfsermittlung und Prozessketten."
+    },
+    {
+      "track": "W",
+      "lb": "14",
+      "position": 1,
+      "competence": "erfassen Problemstellungen mit konkretem Bezug zur Ausbildungsrichtung und organisieren sich in Arbeitsgruppen, um selbständig in Form eines Projekts informationstechnische Lösungen zu erarbeiten.",
+      "lessons": [
+        "fi13-projektmanagement"
+      ],
+      "status": "supported",
+      "evidence": "Lektion „Ein IT-Projekt organisieren“: Projektphasen, SMART-Ziele, Teambildung, Lastenheft, Pflichtenheft, Gantt-Werkstatt mit kritischem Pfad. Die Organisation in Arbeitsgruppen und die Projektarbeit selbst finden im Unterricht statt."
+    },
+    {
+      "track": "W",
+      "lb": "14",
+      "position": 2,
+      "competence": "wenden die Methoden des Projektmanagements zielorientiert an und arbeiten strukturiert.",
+      "lessons": [
+        "fi13-projektmanagement"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Ein IT-Projekt organisieren“: Projektphasen, SMART-Ziele, Teambildung, Lastenheft, Pflichtenheft, Gantt-Werkstatt mit kritischem Pfad."
+    },
+    {
+      "track": "W",
+      "lb": "14",
+      "position": 3,
+      "competence": "setzen die iterative Vorgehensweise lösungsorientiert ein und dokumentieren und evaluieren ihre Bearbeitungsschritte.",
+      "lessons": [
+        "fi13-vorgehensmodelle"
+      ],
+      "status": "supported",
+      "evidence": "Lektion „Vorgehensmodelle und Projektabschluss“: Wasserfall, V-Modell, Spirale, Scrum mit Review und Retrospektive, Dokumentieren, Präsentieren, Reflektieren. Die iterative Arbeit am eigenen Projekt findet im Unterricht statt; die App erklärt Vorgehensmodelle und Evaluation."
+    },
+    {
+      "track": "W",
+      "lb": "14",
+      "position": 4,
+      "competence": "präsentieren die Projektergebnisse und reflektieren die Bearbeitung kritisch, aber wertschätzend.",
+      "lessons": [
+        "fi13-vorgehensmodelle"
+      ],
+      "status": "supported",
+      "evidence": "Lektion „Vorgehensmodelle und Projektabschluss“: Wasserfall, V-Modell, Spirale, Scrum mit Review und Retrospektive, Dokumentieren, Präsentieren, Reflektieren. Präsentation und Reflexion des eigenen Projekts finden im Unterricht statt; die App übt Kriterien und wertschätzende Reflexion."
+    },
+    {
+      "track": "T",
+      "lb": "1",
+      "position": 1,
+      "competence": "bilden einfache Vorgänge aus der Ökonomie, der Ökologie oder der Technik durch geeignete Modelle ab. Dazu beginnen sie mit der Analyse realer Systeme, erstellen geeignete Wortmodelle unter Beachtung der kausalen Zusammenhänge und konkretisieren diese schrittweise.",
+      "lessons": [
+        "fi13-wirkungsdiagramm",
+        "fi13-wachstum"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Vom Wortmodell zum Flussdiagramm“: Wortmodell, Wirkungsdiagramm mit Vorzeichen, Rückkopplungen, Bestand, Fluss und Konstante. Lektion „Modelltypen und Modellgleichungen“: lineares, exponentielles, beschränktes und logistisches Wachstum, Verzinsung, freier Fall; Werkstatt mit Modellgraphen."
+    },
+    {
+      "track": "T",
+      "lb": "1",
+      "position": 2,
+      "competence": "übertragen Modelle und Diagramme in eine Anwendungssoftware zur Modellbildung und führen die Simulation unter Variation der Parameter durch.",
+      "lessons": [
+        "fi13-wachstum",
+        "fi13-simulation"
+      ],
+      "status": "supported",
+      "evidence": "Lektion „Modelltypen und Modellgleichungen“: lineares, exponentielles, beschränktes und logistisches Wachstum, Verzinsung, freier Fall; Werkstatt mit Modellgraphen. Lektion „Simulieren und Modelle bewerten“: Euler-Verfahren, Räuber-Beute-Simulation mit Parametern und Zeitschritt, Modellkritik und Vergleich mit Daten. Das Übertragen in eine Modellbildungssoftware bleibt im Unterricht; die App simuliert mit Parametervariation."
+    },
+    {
+      "track": "T",
+      "lb": "1",
+      "position": 3,
+      "competence": "überprüfen, beurteilen und bewerten die erstellten Modelle und ihre Simulationsergebnisse im Vergleich zum realen Prozess bzw. System, um ihr Abstraktions- und Urteilsvermögen zu schärfen.",
+      "lessons": [
+        "fi13-simulation"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Simulieren und Modelle bewerten“: Euler-Verfahren, Räuber-Beute-Simulation mit Parametern und Zeitschritt, Modellkritik und Vergleich mit Daten."
+    },
+    {
+      "track": "T",
+      "lb": "2",
+      "position": 1,
+      "competence": "analysieren einfache fachliche Aufgabenstellungen aus ihrem Lebensumfeld unter objektorientierten Gesichtspunkten, um Anforderungen an das zugehörige Softwaresystem zu ermitteln.",
+      "lessons": [
+        "fi13-ooa-klassen"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Anforderungen objektorientiert analysieren“: Textanalyse, Klassen, Attribute, Methoden, Assoziationen mit Multiplizitäten am Fahrradverleih."
+    },
+    {
+      "track": "T",
+      "lb": "2",
+      "position": 2,
+      "competence": "leiten aus den ermittelten Anforderungen Objekte sowie deren Attribute, Methoden und Assoziationen ab. Sie stellen das Ergebnis in Form von Klassendiagrammen dar.",
+      "lessons": [
+        "fi13-ooa-klassen"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Anforderungen objektorientiert analysieren“: Textanalyse, Klassen, Attribute, Methoden, Assoziationen mit Multiplizitäten am Fahrradverleih."
+    },
+    {
+      "track": "T",
+      "lb": "2",
+      "position": 3,
+      "competence": "erstellen dynamische Modelle in grafischer Form, um Strukturen und Abläufe in Bezug auf die Objekte sowie die beteiligten Akteure zu erfassen.",
+      "lessons": [
+        "fi13-uml-dynamisch"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Abläufe modellieren mit UML“: Use-Case-Diagramm mit include und extend, Aktivitätsdiagramm mit Entscheidungen und Partitionen."
+    },
+    {
+      "track": "T",
+      "lb": "3",
+      "position": 1,
+      "competence": "identifizieren die grundlegenden Probleme der Datenverarbeitung in tabellarischen Listen, um die Notwendigkeit einer relationalen Datenbank abzuleiten.",
+      "lessons": [
+        "fi13-anomalien"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Von der Liste zur Datenbank“: Werkstatt Bestellliste gegen getrennte Tabellen mit Einfüge-, Änderungs- und Löschanomalie; Drei-Ebenen-Architektur mit Benutzersichten; Aufgaben zu Redundanz, Inkonsistenz und Ebenen."
+    },
+    {
+      "track": "T",
+      "lb": "3",
+      "position": 2,
+      "competence": "ermitteln anhand der Anforderungen unterschiedlicher Benutzergruppen die Ebenen der klassischen Datenbankarchitektur.",
+      "lessons": [
+        "fi13-anomalien"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Von der Liste zur Datenbank“: Werkstatt Bestellliste gegen getrennte Tabellen mit Einfüge-, Änderungs- und Löschanomalie; Drei-Ebenen-Architektur mit Benutzersichten; Aufgaben zu Redundanz, Inkonsistenz und Ebenen."
+    },
+    {
+      "track": "T",
+      "lb": "3",
+      "position": 3,
+      "competence": "analysieren konkrete Sachverhalte anhand von Anforderungsbeschreibungen und verschaffen sich einen Grobüberblick über den vorhandenen Datenbestand mithilfe von Skizzen.",
+      "lessons": [
+        "fi13-er-modell"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Daten modellieren mit dem ER-Diagramm“: Entwicklungsschritte, Skizze des Datenbestands, Entitätstypen, Attribute, Kardinalitäten 1:1, 1:n, n:m und Beziehungsattribute in einer ER-Werkstatt."
+    },
+    {
+      "track": "T",
+      "lb": "3",
+      "position": 4,
+      "competence": "strukturieren Daten nach ihrer Zusammengehörigkeit, setzen Datengruppen zueinander in Beziehung und erstellen grafische Datenmodelle gemäß den Anforderungen relationaler Datenbanken.",
+      "lessons": [
+        "fi13-er-modell",
+        "fi13-relationenmodell",
+        "fi13-normalformen"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Daten modellieren mit dem ER-Diagramm“: Entwicklungsschritte, Skizze des Datenbestands, Entitätstypen, Attribute, Kardinalitäten 1:1, 1:n, n:m und Beziehungsattribute in einer ER-Werkstatt. Lektion „Relationenmodell, Schlüssel und Integrität“: Abbildungsregeln für 1:n und n:m, Primär- und Fremdschlüssel, Entitäts-, referentielle und Wertebereichsintegrität mit Löschverhalten. Lektion „Normalformen 1 bis 3“: funktionale, Teil- und transitive Abhängigkeit; Werkstatt mit drei Zerlegungsschritten."
+    },
+    {
+      "track": "T",
+      "lb": "3",
+      "position": 5,
+      "competence": "nutzen gezielt Möglichkeiten zur Erhöhung der Datenintegrität, um die Fehleranfälligkeit zu reduzieren.",
+      "lessons": [
+        "fi13-relationenmodell"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Relationenmodell, Schlüssel und Integrität“: Abbildungsregeln für 1:n und n:m, Primär- und Fremdschlüssel, Entitäts-, referentielle und Wertebereichsintegrität mit Löschverhalten."
+    },
+    {
+      "track": "T",
+      "lb": "4",
+      "position": 1,
+      "competence": "übertragen die entworfenen Datenbankmodelle in eine Datenbanksoftware, indem sie Tabellen und deren Beziehungen zueinander anlegen und Daten eingeben.",
+      "lessons": [
+        "fi13-sql-tabellen"
+      ],
+      "status": "supported",
+      "evidence": "Lektion „Tabellen anlegen und Daten eingeben“: Entwurfsansicht, Beziehungsfenster, Datenblattansicht, CREATE TABLE, Datentypen, PRIMARY KEY, FOREIGN KEY, NOT NULL, CHECK, INSERT und Eingabereihenfolge. Das Anlegen der Tabellen und Beziehungen in einer echten Datenbanksoftware bleibt im Unterricht."
+    },
+    {
+      "track": "T",
+      "lb": "4",
+      "position": 2,
+      "competence": "kombinieren Daten anforderungsorientiert anhand realistischer Fälle in Form von einfachen Abfragen, um zielgerichtet Informationen aus einer relationalen Datenbank zu gewinnen.",
+      "lessons": [
+        "fi13-sql-abfragen",
+        "fi13-sql-join"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Abfragen mit SELECT, WHERE und ORDER BY“: Abfragewerkstatt auf einem Shop-Datenbestand mit Projektion, Selektion, LIKE, Sortierung, Parameterabfrage und berechnetem Feld; generierte Zählaufgaben. Lektion „Daten aus mehreren Tabellen verbinden“: Werkstatt mit kartesischem Produkt, INNER JOIN und LEFT JOIN … IS NULL; generierte Aufgaben zur Zeilenzahl."
+    },
+    {
+      "track": "T",
+      "lb": "4",
+      "position": 3,
+      "competence": "optimieren die Informationsgewinnung, indem sie komplexere Abfragen erstellen.",
+      "lessons": [
+        "fi13-sql-join",
+        "fi13-sql-gruppen"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Daten aus mehreren Tabellen verbinden“: Werkstatt mit kartesischem Produkt, INNER JOIN und LEFT JOIN … IS NULL; generierte Aufgaben zur Zeilenzahl. Lektion „Funktionen, Gruppen und Aktionsabfragen“: COUNT, SUM, AVG, GROUP BY, HAVING, Unterabfrage, UPDATE und DELETE; Werkstatt mit Umsatz je Kategorie."
+    },
+    {
+      "track": "T",
+      "lb": "5",
+      "position": 1,
+      "competence": "planen und implementieren ergonomische Benutzeroberflächen zur Datenverwaltung auf Grundlage erstellter Abfragen. Hierbei berücksichtigen sie auch die Navigation innerhalb der Datenbank.",
+      "lessons": [
+        "fi13-formulare"
+      ],
+      "status": "supported",
+      "evidence": "Lektion „Formulare zur Datenverwaltung“: Haupt- und Unterformular mit Verknüpfungsfeld, Kombinationsfeld, Startformular, Ergonomie der Eingabe. Das Implementieren der Formulare in einer echten Datenbanksoftware bleibt im Unterricht."
+    },
+    {
+      "track": "T",
+      "lb": "5",
+      "position": 2,
+      "competence": "planen und implementieren anwendungsorientierte Druckausgaben (z. B. Rechnungen) in klar gegliederter, übersichtlicher Form auf Grundlage der erstellten Abfragen.",
+      "lessons": [
+        "fi13-berichte"
+      ],
+      "status": "supported",
+      "evidence": "Lektion „Berichte und Druckausgaben“: Berichtsbereiche, Gruppierung, berechnete Steuerelemente, Rechnung mit Umsatzsteuer, Kriterien für den Praxiseinsatz und wertschätzende Rückmeldung. Das Implementieren der Berichte in einer echten Datenbanksoftware bleibt im Unterricht."
+    },
+    {
+      "track": "T",
+      "lb": "5",
+      "position": 3,
+      "competence": "optimieren das Datenmanagement, indem sie die erstellten Lösungen und Lösungsstrategien anhand der Kriterien eines Praxiseinsatzes der Datenbank vergleichen. Die Lösungen bewerten sie kritisch und geben in wertschätzender Weise Rückmeldung.",
+      "lessons": [
+        "fi13-formulare",
+        "fi13-berichte"
+      ],
+      "status": "supported",
+      "evidence": "Lektion „Formulare zur Datenverwaltung“: Haupt- und Unterformular mit Verknüpfungsfeld, Kombinationsfeld, Startformular, Ergonomie der Eingabe. Lektion „Berichte und Druckausgaben“: Berichtsbereiche, Gruppierung, berechnete Steuerelemente, Rechnung mit Umsatzsteuer, Kriterien für den Praxiseinsatz und wertschätzende Rückmeldung. Vergleich, Bewertung und Rückmeldung zwischen Gruppen finden im Unterricht statt; die App übt Kriterien und wertschätzende Rückmeldungen."
+    },
+    {
+      "track": "T",
+      "lb": "6",
+      "position": 1,
+      "competence": "analysieren die Bedeutung der Informatik für die moderne Gesellschaft. Dazu stellen sie dar, wie verschiedenste Lebensbereiche – vom privaten Umfeld über den künftigen Arbeitsplatz bis zur Politik – von Informationstechnologien profitieren bzw. beeinflusst werden.",
+      "lessons": [
+        "fi13-soziale-netzwerke"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Informatik in der Gesellschaft“: Lebensbereiche, Empfehlungsalgorithmen, Filterblase, Desinformation, Social Bots, Microtargeting, Netiquette und BCC-Rundmail."
+    },
+    {
+      "track": "T",
+      "lb": "6",
+      "position": 2,
+      "competence": "beachten beim Erstellen von Dokumenten die Rechte Dritter, um Verletzungen des Urheber- bzw. Persönlichkeitsrechts zu vermeiden.",
+      "lessons": [
+        "fi13-urheberrecht"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Rechte Dritter beachten“: Urheberrecht, Zitat, Creative-Commons-Bedingungen mit TULLU, Recht am eigenen Bild mit Einwilligung."
+    },
+    {
+      "track": "T",
+      "lb": "6",
+      "position": 3,
+      "competence": "nutzen eine „Netiquette“ für den Austausch im digitalen Raum, um respektvoll und adressatengerecht zu kommunizieren.",
+      "lessons": [
+        "fi13-soziale-netzwerke"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Informatik in der Gesellschaft“: Lebensbereiche, Empfehlungsalgorithmen, Filterblase, Desinformation, Social Bots, Microtargeting, Netiquette und BCC-Rundmail."
+    },
+    {
+      "track": "T",
+      "lb": "6",
+      "position": 4,
+      "competence": "schützen ihre privaten Daten bei der Nutzung von Informationssystemen, um dem Zugriff Unbefugter vorzubeugen.",
+      "lessons": [
+        "fi13-datenschutz"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Private Daten schützen“: Passwortwerkstatt Zeichenvorrat hoch Länge, Zwei-Faktor-Authentisierung, symmetrische, asymmetrische und hybride Verschlüsselung (HTTPS), Ende-zu-Ende."
+    },
+    {
+      "track": "T",
+      "lb": "7",
+      "position": 1,
+      "competence": "nutzen ihre Kenntnisse über die wesentlichen Entwicklungsschritte in der Computertechnik, um aktuelle technologische Entwicklungen zu bewerten und Perspektiven für die künftige Entwicklung abzuleiten.",
+      "lessons": [
+        "fi13-computergeschichte"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Entwicklung der Computertechnik“: Z3, Rechnergenerationen, PC, WWW, Smartphone; Zeitleiste mit Moore-Modell und Bewertung aktueller Perspektiven."
+    },
+    {
+      "track": "T",
+      "lb": "7",
+      "position": 2,
+      "competence": "analysieren die grundlegende Architektur von Computeranlagen, konkretisieren die Funktionsweise der einzelnen Bestandteile und deren Kommunikation untereinander, um die Arbeitsabläufe in einer Computeranlage zu identifizieren.",
+      "lessons": [
+        "fi13-rechnerarchitektur"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Rechnerarchitektur und Systemsoftware“: EVA, Von-Neumann-Architektur mit Bussen, Hardwarekomponenten, UEFI, Betriebssystem, Treiber, Startkette und Zusammenbau."
+    },
+    {
+      "track": "T",
+      "lb": "7",
+      "position": 3,
+      "competence": "bauen einen Computer aus einzelnen Komponenten auf und installieren ein Betriebssystem, um das Zusammenspiel in Rechnersystemen zu veranschaulichen und Berührungsängste mit dem „Innenleben“ eines Computers zu reduzieren.",
+      "lessons": [
+        "fi13-rechnerarchitektur"
+      ],
+      "status": "supported",
+      "evidence": "Lektion „Rechnerarchitektur und Systemsoftware“: EVA, Von-Neumann-Architektur mit Bussen, Hardwarekomponenten, UEFI, Betriebssystem, Treiber, Startkette und Zusammenbau. Aufbau eines Computers und Installation eines Betriebssystems geschehen am echten Gerät im Unterricht."
+    },
+    {
+      "track": "T",
+      "lb": "8",
+      "position": 1,
+      "competence": "analysieren aktuelle Netzwerkhardware nach technischen, wirtschaftlichen und ökologischen Kriterien und stellen ihre Funktionsweise in den grundlegenden Netzwerktopologien dar.",
+      "lessons": [
+        "fi13-topologien"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Topologien, Netzwerkhardware und Planung“: Werkstatt Bus, Stern, Baum, Masche mit Ausfällen; Switch, Router, Access Point, Hub, Server, strukturierte Verkabelung, Stromkosten im Dauerbetrieb."
+    },
+    {
+      "track": "T",
+      "lb": "8",
+      "position": 2,
+      "competence": "begründen die Notwendigkeit von Schutzmaßnahmen in Netzwerken und bewerten unterschiedliche Maßnahmen nach Umsetzbarkeit und Wirksamkeit.",
+      "lessons": [
+        "fi13-netzsicherheit"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Schutzmaßnahmen in Netzwerken“: Firewall-Regeln, Proxy, statische IP, Rollen mit minimalen Rechten, Gastnetz; Bewertung nach Wirksamkeit und Umsetzbarkeit."
+    },
+    {
+      "track": "T",
+      "lb": "8",
+      "position": 3,
+      "competence": "analysieren Systemanforderungen an Netzwerke und entwickeln auf kooperative und arbeitsteilige Weise fallbezogene Lösungsansätze.",
+      "lessons": [
+        "fi13-topologien",
+        "fi13-protokolle"
+      ],
+      "status": "supported",
+      "evidence": "Lektion „Topologien, Netzwerkhardware und Planung“: Werkstatt Bus, Stern, Baum, Masche mit Ausfällen; Switch, Router, Access Point, Hub, Server, strukturierte Verkabelung, Stromkosten im Dauerbetrieb. Lektion „Protokolle und IP-Adressen“: TCP/IP-Schichten, DNS, DHCP, TCP/UDP; Werkstatt feste IP-Adresse mit Subnetzmaske und DHCP-Bereich; Subnetzaufgaben. Die kooperative, arbeitsteilige Entwicklung von Lösungsansätzen findet im Unterricht statt."
+    },
+    {
+      "track": "T",
+      "lb": "8",
+      "position": 4,
+      "competence": "planen den Aufbau eines einfachen Netzwerks und begründen und bewerten die jeweiligen Lösungsansätze im Hinblick auf Umsetzbarkeit und Nachhaltigkeit.",
+      "lessons": [
+        "fi13-topologien",
+        "fi13-protokolle"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Topologien, Netzwerkhardware und Planung“: Werkstatt Bus, Stern, Baum, Masche mit Ausfällen; Switch, Router, Access Point, Hub, Server, strukturierte Verkabelung, Stromkosten im Dauerbetrieb. Lektion „Protokolle und IP-Adressen“: TCP/IP-Schichten, DNS, DHCP, TCP/UDP; Werkstatt feste IP-Adresse mit Subnetzmaske und DHCP-Bereich; Subnetzaufgaben."
+    },
+    {
+      "track": "T",
+      "lb": "9",
+      "position": 1,
+      "competence": "bereiten Daten unter Nutzung geeigneter Methoden für weitere Analysen auf.",
+      "lessons": [
+        "fi13-datenaufbereitung"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Daten für Analysen aufbereiten“: Werkstatt Umfrage mit Duplikat, Lücke und Ausreißer; Filtern, Sortieren, Aggregieren, Mittelwert und Median."
+    },
+    {
+      "track": "T",
+      "lb": "9",
+      "position": 2,
+      "competence": "visualisieren aufbereitete Daten, um Zusammenhänge darzustellen und zielgruppenorientierte Informationen zu generieren.",
+      "lessons": [
+        "fi13-diagramme"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Daten zielgruppengerecht visualisieren“: Diagrammarten, Histogramm-Werkstatt mit Klassenbreite, abgeschnittener Achse und Kreisdiagramm."
+    },
+    {
+      "track": "T",
+      "lb": "10",
+      "position": 1,
+      "competence": "zerlegen komplexe Problemstellungen aus der Wirtschaft, Mathematik oder Technik in geeignete Teilprobleme, um die Überschaubarkeit zu erhöhen.",
+      "lessons": [
+        "fi13-funktionen"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Teilprobleme als Funktionen“: Top-down-Zerlegung, Parameter, Rückgabewert, Aufruf; Rechnung als zerlegtes Beispiel."
+    },
+    {
+      "track": "T",
+      "lb": "10",
+      "position": 2,
+      "competence": "implementieren diese Teilprobleme mittels selbst erstellter Funktionen in einer modernen Programmiersprache.",
+      "lessons": [
+        "fi13-funktionen",
+        "fi13-gueltigkeit"
+      ],
+      "status": "supported",
+      "evidence": "Lektion „Teilprobleme als Funktionen“: Top-down-Zerlegung, Parameter, Rückgabewert, Aufruf; Rechnung als zerlegtes Beispiel. Lektion „Lokale und globale Variablen“: Gültigkeitsbereiche, Seiteneffekte, Datenfluss über Parameter und return, Verifikation gegen Handrechnung. Das Implementieren eigener Funktionen in einer Programmiersprache bleibt im Unterricht."
+    },
+    {
+      "track": "T",
+      "lb": "10",
+      "position": 3,
+      "competence": "fassen die Implementierungen der Teilprobleme in einem Programm zusammen und verifizieren die korrekte Lösung der ursprünglichen Problemstellung.",
+      "lessons": [
+        "fi13-gueltigkeit"
+      ],
+      "status": "supported",
+      "evidence": "Lektion „Lokale und globale Variablen“: Gültigkeitsbereiche, Seiteneffekte, Datenfluss über Parameter und return, Verifikation gegen Handrechnung. Das Zusammensetzen eigener Implementierungen bleibt im Unterricht; die App übt das Verifizieren."
+    },
+    {
+      "track": "T",
+      "lb": "11",
+      "position": 1,
+      "competence": "verwenden Objekte vorgegebener Klassen zum Lösen einführender Aufgaben, um die einfache Abbildbarkeit der Realität in der objektorientierten Programmierung zu erkennen.",
+      "lessons": [
+        "fi13-objekte"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Klasse und Objekt“: Sparschwein-Objekte mit getrenntem Zustand, Methodenaufruf am Objekt, Objektkarte."
+    },
+    {
+      "track": "T",
+      "lb": "11",
+      "position": 2,
+      "competence": "analysieren reale und abstrakte Objekte aus der Wirtschaft, Mathematik oder Technik und erstellen die zugehörigen Klassendiagramme.",
+      "lessons": [
+        "fi13-objekte",
+        "fi13-klassen"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Klasse und Objekt“: Sparschwein-Objekte mit getrenntem Zustand, Methodenaufruf am Objekt, Objektkarte. Lektion „Klassen entwerfen und implementieren“: UML-Klassendiagramm, Sichtbarkeit, Kapselung, Konstruktor, Klasse Tank in Java, Test mit Objekten."
+    },
+    {
+      "track": "T",
+      "lb": "11",
+      "position": 3,
+      "competence": "implementieren ausgehend von Klassendiagrammen eigene Klassen in einer objektorientierten Programmiersprache. Sie testen ihre Implementierung unter Verwendung instanziierter Objekte.",
+      "lessons": [
+        "fi13-klassen"
+      ],
+      "status": "supported",
+      "evidence": "Lektion „Klassen entwerfen und implementieren“: UML-Klassendiagramm, Sichtbarkeit, Kapselung, Konstruktor, Klasse Tank in Java, Test mit Objekten. Das Implementieren eigener Klassen in einer objektorientierten Sprache bleibt im Unterricht."
+    },
+    {
+      "track": "T",
+      "lb": "11",
+      "position": 4,
+      "competence": "leiten von vorgegebenen Basisklassen eigene Klassen ab, um die einfache Erweiterbarkeit unter dem Aspekt der Spezialisierung zu erfahren.",
+      "lessons": [
+        "fi13-vererbung"
+      ],
+      "status": "supported",
+      "evidence": "Lektion „Vererbung“: Konto, Sparkonto, Girokonto, „ist ein“-Beziehung, Überschreiben, extends und super. Das Ableiten eigener Klassen im Code bleibt im Unterricht; die App übt Modellierung und Lesen von Unterklassen."
+    },
+    {
+      "track": "T",
+      "lb": "12",
+      "position": 1,
+      "competence": "analysieren und beurteilen grafische Benutzeroberflächen (z. B. Internetseiten, Apps) im Hinblick auf die Nutzerfreundlichkeit und Barrierefreiheit für unterschiedliche Benutzergruppen.",
+      "lessons": [
+        "fi13-ergonomie",
+        "fi13-barrierefreiheit"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Softwareergonomie“: Grundsätze nach DIN EN ISO 9241-110, Gestaltungsregeln, Dialoge verbessern, individuelle Einstellungen. Lektion „Barrierefreiheit“: WCAG-Prinzipien, BITV, Kontrastwerkstatt nach WCAG, Alternativtexte, Farbe nicht als einzige Information."
+    },
+    {
+      "track": "T",
+      "lb": "12",
+      "position": 2,
+      "competence": "nehmen in der Theorie Verbesserungen bei grafischen Benutzeroberflächen nach den Aspekten der Softwareergonomie und Barrierefreiheit vor, um zu einer nutzerfreundlichen Bedienung für alle Benutzergruppen zu gelangen.",
+      "lessons": [
+        "fi13-ergonomie",
+        "fi13-barrierefreiheit"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Softwareergonomie“: Grundsätze nach DIN EN ISO 9241-110, Gestaltungsregeln, Dialoge verbessern, individuelle Einstellungen. Lektion „Barrierefreiheit“: WCAG-Prinzipien, BITV, Kontrastwerkstatt nach WCAG, Alternativtexte, Farbe nicht als einzige Information."
+    },
+    {
+      "track": "T",
+      "lb": "12",
+      "position": 3,
+      "competence": "optimieren das Erscheinungsbild von IT-Anwendungen gemäß den persönlichen Präferenzen, um ein komfortableres Arbeiten zu erreichen.",
+      "lessons": [
+        "fi13-ergonomie",
+        "fi13-barrierefreiheit"
+      ],
+      "status": "supported",
+      "evidence": "Lektion „Softwareergonomie“: Grundsätze nach DIN EN ISO 9241-110, Gestaltungsregeln, Dialoge verbessern, individuelle Einstellungen. Lektion „Barrierefreiheit“: WCAG-Prinzipien, BITV, Kontrastwerkstatt nach WCAG, Alternativtexte, Farbe nicht als einzige Information. Das Einstellen der eigenen Anwendungen geschieht in echter Software; die App nennt die Möglichkeiten."
+    },
+    {
+      "track": "T",
+      "lb": "13",
+      "position": 1,
+      "competence": "analysieren den Zusammenhang zwischen Geschäftsprozessen und Integrierter Unternehmenssoftware (IUS) und bewerten den betriebswirtschaftlichen Nutzen einer integrierten Datenhaltung.",
+      "lessons": [
+        "fi13-erp-grundlagen"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Integrierte Unternehmenssoftware“: Geschäftsprozess, Module, gemeinsame Datenbank, Nutzen und Kosten, Mandant, Debitoren, Kreditoren, Stamm- und Bewegungsdaten."
+    },
+    {
+      "track": "T",
+      "lb": "13",
+      "position": 2,
+      "competence": "implementieren Stammdaten in einen bestehenden Mandanten einer IUS, um diese in bestehende Geschäftsprozesse einzubinden.",
+      "lessons": [
+        "fi13-erp-grundlagen"
+      ],
+      "status": "supported",
+      "evidence": "Lektion „Integrierte Unternehmenssoftware“: Geschäftsprozess, Module, gemeinsame Datenbank, Nutzen und Kosten, Mandant, Debitoren, Kreditoren, Stamm- und Bewegungsdaten. Das Anlegen von Stammdaten in einem Mandanten einer echten IUS bleibt im Unterricht."
+    },
+    {
+      "track": "T",
+      "lb": "13",
+      "position": 3,
+      "competence": "bearbeiten Geschäftsfälle unter Nutzung einer Integrierten Unternehmenssoftware. Hierbei implementieren sie Daten, wenden Module einer IUS an und werten abgeschlossene Geschäftsfälle aus.",
+      "lessons": [
+        "fi13-erp-fibu"
+      ],
+      "status": "supported",
+      "evidence": "Lektion „Geschäftsfälle mit der IUS bearbeiten“: automatische Buchungen für Eingangs- und Ausgangsrechnungen und Zahlungen, Offene-Posten-Liste und Auswertung. Das Bearbeiten von Geschäftsfällen in einer echten IUS bleibt im Unterricht; die App erklärt die automatischen Buchungen und Auswertungen."
+    },
+    {
+      "track": "T",
+      "lb": "14",
+      "position": 1,
+      "competence": "analysieren Geschäftsprozesse im Bereich der Beschaffungs-, Produktions- und Absatzwirtschaft. Hierbei vernetzen sie die Daten der Finanzbuchhaltung mit den Daten der Material- und Produktionswirtschaft.",
+      "lessons": [
+        "fi13-erp-prozesse"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Beschaffung, Produktion und Absatz in der IUS“: Prozessketten, Rechnungsprüfung, Verknüpfung mit der FiBu, Meldebestand."
+    },
+    {
+      "track": "T",
+      "lb": "14",
+      "position": 2,
+      "competence": "implementieren unter Anleitung alle notwendigen Daten und Ressourcen in einen bestehenden Mandanten einer Integrierten Unternehmenssoftware (IUS), um bestehende Geschäftsprozesse auf individuelle Anforderungen anzupassen.",
+      "lessons": [
+        "fi13-erp-prozesse",
+        "fi13-stueckliste"
+      ],
+      "status": "supported",
+      "evidence": "Lektion „Beschaffung, Produktion und Absatz in der IUS“: Prozessketten, Rechnungsprüfung, Verknüpfung mit der FiBu, Meldebestand. Lektion „Stücklisten und Produktionsaufträge“: Struktur- und Mengenübersichtsstückliste, Brutto- und Nettobedarf in einer zweistufigen Werkstatt, Ressourcen und Fertigungszeit. Das Implementieren von Daten und Ressourcen in einer echten IUS bleibt im Unterricht."
+    },
+    {
+      "track": "T",
+      "lb": "14",
+      "position": 3,
+      "competence": "bearbeiten selbständig produktionswirtschaftliche Geschäftsfälle mit einer IUS. Hierbei implementieren sie Daten, wenden Module einer IUS an und werten abgeschlossene Geschäftsfälle aus.",
+      "lessons": [
+        "fi13-stueckliste"
+      ],
+      "status": "supported",
+      "evidence": "Lektion „Stücklisten und Produktionsaufträge“: Struktur- und Mengenübersichtsstückliste, Brutto- und Nettobedarf in einer zweistufigen Werkstatt, Ressourcen und Fertigungszeit. Das Bearbeiten produktionswirtschaftlicher Geschäftsfälle in einer echten IUS bleibt im Unterricht; die App übt Bedarfsermittlung und Prozessketten."
+    },
+    {
+      "track": "T",
+      "lb": "15",
+      "position": 1,
+      "competence": "erfassen Problemstellungen mit konkretem Bezug zur Ausbildungsrichtung und organisieren sich in Arbeitsgruppen, um selbständig in Form eines Projekts informationstechnische Lösungen zu erarbeiten.",
+      "lessons": [
+        "fi13-projektmanagement"
+      ],
+      "status": "supported",
+      "evidence": "Lektion „Ein IT-Projekt organisieren“: Projektphasen, SMART-Ziele, Teambildung, Lastenheft, Pflichtenheft, Gantt-Werkstatt mit kritischem Pfad. Die Organisation in Arbeitsgruppen und die Projektarbeit selbst finden im Unterricht statt."
+    },
+    {
+      "track": "T",
+      "lb": "15",
+      "position": 2,
+      "competence": "wenden die Methoden des Projektmanagements zielorientiert an und arbeiten strukturiert.",
+      "lessons": [
+        "fi13-projektmanagement"
+      ],
+      "status": "implemented",
+      "evidence": "Lektion „Ein IT-Projekt organisieren“: Projektphasen, SMART-Ziele, Teambildung, Lastenheft, Pflichtenheft, Gantt-Werkstatt mit kritischem Pfad."
+    },
+    {
+      "track": "T",
+      "lb": "15",
+      "position": 3,
+      "competence": "setzen die iterative Vorgehensweise lösungsorientiert ein und dokumentieren und evaluieren ihre Bearbeitungsschritte.",
+      "lessons": [
+        "fi13-vorgehensmodelle"
+      ],
+      "status": "supported",
+      "evidence": "Lektion „Vorgehensmodelle und Projektabschluss“: Wasserfall, V-Modell, Spirale, Scrum mit Review und Retrospektive, Dokumentieren, Präsentieren, Reflektieren. Die iterative Arbeit am eigenen Projekt findet im Unterricht statt; die App erklärt Vorgehensmodelle und Evaluation."
+    },
+    {
+      "track": "T",
+      "lb": "15",
+      "position": 4,
+      "competence": "präsentieren die Projektergebnisse und reflektieren die Bearbeitung kritisch, aber wertschätzend.",
+      "lessons": [
+        "fi13-vorgehensmodelle"
+      ],
+      "status": "supported",
+      "evidence": "Lektion „Vorgehensmodelle und Projektabschluss“: Wasserfall, V-Modell, Spirale, Scrum mit Review und Retrospektive, Dokumentieren, Präsentieren, Reflektieren. Präsentation und Reflexion des eigenen Projekts finden im Unterricht statt; die App übt Kriterien und wertschätzende Reflexion."
+    }
+  ],
+  "contents": [
+    {
+      "track": "W",
+      "lb": "1",
+      "position": 1,
+      "content": "graphische Benutzeroberflächen, z. B. Formulare mit Haupt- und Unterformularen",
+      "lessons": [
+        "fi13-formulare"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "1",
+      "position": 2,
+      "content": "Druckausgaben, z. B. Berichte",
+      "lessons": [
+        "fi13-berichte"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "2",
+      "position": 1,
+      "content": "Einfluss sozialer Netzwerke auf Gesellschaft und Politik",
+      "lessons": [
+        "fi13-soziale-netzwerke"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "2",
+      "position": 2,
+      "content": "deutsches Urheberrecht, Creative-Common -Lizenzen",
+      "lessons": [
+        "fi13-urheberrecht"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "2",
+      "position": 3,
+      "content": "Persönlichkeitsrecht, Recht am eigenen Bild",
+      "lessons": [
+        "fi13-urheberrecht"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "2",
+      "position": 4,
+      "content": "adressatengerechte Kommunikation im digitalen Raum; Netiquette",
+      "lessons": [
+        "fi13-soziale-netzwerke"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "2",
+      "position": 5,
+      "content": "Verschlüsselung im Internet",
+      "lessons": [
+        "fi13-datenschutz"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "3",
+      "position": 1,
+      "content": "Entwicklungsgeschichte der Computertechnik",
+      "lessons": [
+        "fi13-computergeschichte"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "3",
+      "position": 2,
+      "content": "grundlegende Rechnerarchitekturen",
+      "lessons": [
+        "fi13-rechnerarchitektur"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "3",
+      "position": 3,
+      "content": "Hardwarekomponenten",
+      "lessons": [
+        "fi13-rechnerarchitektur"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "3",
+      "position": 4,
+      "content": "Systemsoftware (BIOS, Betriebssystem, Treibersoftware)",
+      "lessons": [
+        "fi13-rechnerarchitektur"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "3",
+      "position": 5,
+      "content": "EVA-Prinzip",
+      "lessons": [
+        "fi13-rechnerarchitektur"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "4",
+      "position": 1,
+      "content": "Topologien (Bus, Stern, Baum, Masche)",
+      "lessons": [
+        "fi13-topologien"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "4",
+      "position": 2,
+      "content": "strukturierte Verkabelung",
+      "lessons": [
+        "fi13-topologien"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "4",
+      "position": 3,
+      "content": "Hardware (LAN, WLAN), Router, Switch, Hub, Server",
+      "lessons": [
+        "fi13-topologien",
+        "fi13-protokolle"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "4",
+      "position": 4,
+      "content": "grundlegende Protokolle und deren Einsatz",
+      "lessons": [
+        "fi13-protokolle"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "4",
+      "position": 5,
+      "content": "Firewall, Proxy, statische IP, Rollenvergabe",
+      "lessons": [
+        "fi13-netzsicherheit",
+        "fi13-protokolle"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "4",
+      "position": 6,
+      "content": "Emissionen, Stromverbrauch",
+      "lessons": [
+        "fi13-topologien"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "5",
+      "position": 1,
+      "content": "Methoden der Datenanalyse, z. B. Filterung, Sortierung, Aggregation",
+      "lessons": [
+        "fi13-datenaufbereitung"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "5",
+      "position": 2,
+      "content": "Datenvisualisierung, z. B. Histogramm",
+      "lessons": [
+        "fi13-diagramme"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "6",
+      "position": 1,
+      "content": "anwendungsbezogene Problemstellungen, z. B. Zinseszins, quadratische Gleichungen, Bewegungsvorgänge",
+      "lessons": [
+        "fi13-struktogramm",
+        "fi13-verzweigung",
+        "fi13-schleifen"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "6",
+      "position": 2,
+      "content": "programmorientierte Darstellung, z. B. Struktogramm, Programmablaufplan",
+      "lessons": [
+        "fi13-struktogramm"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "6",
+      "position": 3,
+      "content": "Datentypen (einfache Datentypen, Arten, Zuweisung)",
+      "lessons": [
+        "fi13-datentypen"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "6",
+      "position": 4,
+      "content": "Grundfunktionen (Operationen auf Datentypen, Ein- und Ausgabe)",
+      "lessons": [
+        "fi13-datentypen"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "6",
+      "position": 5,
+      "content": "Kontrollstrukturen (Ein-, Zwei- und Mehrfach-Verzweigung, Zähler- und bedingungsgesteuerte Schleifen)",
+      "lessons": [
+        "fi13-verzweigung",
+        "fi13-schleifen"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "6",
+      "position": 6,
+      "content": "Softwaretests (einfache Testfälle)",
+      "lessons": [
+        "fi13-testen"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "6",
+      "position": 7,
+      "content": "Programmiersprachen, wie z. B. C, C++, Java, Python, JavaScript",
+      "lessons": [
+        "fi13-struktogramm",
+        "fi13-datentypen"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "7",
+      "position": 1,
+      "content": "Paradigmen der prozeduralen Programmierung",
+      "lessons": [
+        "fi13-funktionen"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "7",
+      "position": 2,
+      "content": "Funktionen (bzw. auch Unterprogramme, Routinen oder Prozeduren)",
+      "lessons": [
+        "fi13-funktionen"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "7",
+      "position": 3,
+      "content": "lokale und globale Variablen",
+      "lessons": [
+        "fi13-gueltigkeit"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "7",
+      "position": 4,
+      "content": "Programmiersprache, die den prozeduralen Ansatz unterstützt",
+      "lessons": [
+        "fi13-funktionen",
+        "fi13-gueltigkeit"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "8",
+      "position": 1,
+      "content": "Definition und Abgrenzung der Begriffe „Klasse“ und „Objekt“",
+      "lessons": [
+        "fi13-objekte"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "8",
+      "position": 2,
+      "content": "Aufbau von Objekten (Attribute, Methoden)",
+      "lessons": [
+        "fi13-objekte",
+        "fi13-klassen"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "8",
+      "position": 3,
+      "content": "Paradigmen der objektorientierten Programmierung (insbesondere Kapselung und einfachere Abbildung der Realität)",
+      "lessons": [
+        "fi13-klassen"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "8",
+      "position": 4,
+      "content": "UML Klassendiagramme",
+      "lessons": [
+        "fi13-klassen"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "8",
+      "position": 5,
+      "content": "Vererbung (Einschränkung auf Basisklasse und abgeleitete Klassen)",
+      "lessons": [
+        "fi13-vererbung"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "8",
+      "position": 6,
+      "content": "objektorientierte Programmiersprache, z. B. C++, C#, Java, JavaScript",
+      "lessons": [
+        "fi13-klassen",
+        "fi13-vererbung"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "8",
+      "position": 7,
+      "content": "praxisbezogene Klassen bzw. Objekte, z. B. Sparschwein, Tank, Kunde, Grafikobjekte",
+      "lessons": [
+        "fi13-objekte",
+        "fi13-klassen",
+        "fi13-vererbung"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "9",
+      "position": 1,
+      "content": "Aufgaben und Regeln der Softwareergonomie",
+      "lessons": [
+        "fi13-ergonomie"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "9",
+      "position": 2,
+      "content": "Barrierefreiheit",
+      "lessons": [
+        "fi13-barrierefreiheit"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "9",
+      "position": 3,
+      "content": "individuelle Gestaltung von IT-Anwendungen, z. B. Programm-Grundeinstellungen, Vorlagen, Startseiten von Internetpräsenzen",
+      "lessons": [
+        "fi13-ergonomie"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "10",
+      "position": 1,
+      "content": "Diagramme (Kausaldiagramm, Wortmodell, Wirkungsplan, Flussdiagramm)",
+      "lessons": [
+        "fi13-wirkungsdiagramm"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "10",
+      "position": 2,
+      "content": "Modellgleichungen und analytische Lösungen (entsprechend dem Stand der Schüler im Bereich Mathematik)",
+      "lessons": [
+        "fi13-wachstum"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "10",
+      "position": 3,
+      "content": "grundlegende Modelltypen, insbesondere der typische Verlauf ihrer Graphen",
+      "lessons": [
+        "fi13-wachstum"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "10",
+      "position": 4,
+      "content": "Software zur Modellbildung",
+      "lessons": [
+        "fi13-wirkungsdiagramm",
+        "fi13-simulation"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "10",
+      "position": 5,
+      "content": "Modelle, z. B. Verzinsung, Räuber-Beute-Modelle, freier Fall",
+      "lessons": [
+        "fi13-wachstum",
+        "fi13-simulation"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "11",
+      "position": 1,
+      "content": "Objekte, Klassen, Attribute, Methoden, Assoziationen",
+      "lessons": [
+        "fi13-ooa-klassen"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "11",
+      "position": 2,
+      "content": "Darstellung in Form von UML-Diagrammen, insbesondere Klassen-, Use-Case - und Aktivitätsdiagramme",
+      "lessons": [
+        "fi13-ooa-klassen",
+        "fi13-uml-dynamisch"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "12",
+      "position": 1,
+      "content": "ausgewählte Module einer IUS",
+      "lessons": [
+        "fi13-erp-grundlagen",
+        "fi13-erp-fibu"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "12",
+      "position": 2,
+      "content": "Anlegen von Debitoren, Kreditoren, Artikeln u. Ä.",
+      "lessons": [
+        "fi13-erp-grundlagen"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "13",
+      "position": 1,
+      "content": "ausgewählte Module einer IUS",
+      "lessons": [
+        "fi13-erp-prozesse"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "13",
+      "position": 2,
+      "content": "Anlegen von Stücklisten, Maschinen, Ressourcen, Artikeln o. Ä.",
+      "lessons": [
+        "fi13-stueckliste",
+        "fi13-erp-prozesse"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "14",
+      "position": 1,
+      "content": "Projektorganisation, z. B. Teambildung, Projektphasen, Zielformulierung",
+      "lessons": [
+        "fi13-projektmanagement"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "14",
+      "position": 2,
+      "content": "Dokumentation, z. B. Lastenheft, Pflichtenheft, Gantt-Diagramm",
+      "lessons": [
+        "fi13-projektmanagement"
+      ]
+    },
+    {
+      "track": "W",
+      "lb": "14",
+      "position": 3,
+      "content": "Vorgehensmodelle, z. B. Wasserfallmodell, V-Modell, Spiralmodell, Scrum",
+      "lessons": [
+        "fi13-vorgehensmodelle"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "1",
+      "position": 1,
+      "content": "Diagramme (Kausaldiagramm, Wortmodell, Wirkungsplan, Flussdiagramm)",
+      "lessons": [
+        "fi13-wirkungsdiagramm"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "1",
+      "position": 2,
+      "content": "Modellgleichungen und analytische Lösungen (entsprechend dem Stand der Schüler im Bereich Mathematik)",
+      "lessons": [
+        "fi13-wachstum"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "1",
+      "position": 3,
+      "content": "grundlegende Modelltypen, insbesondere der typische Verlauf ihrer Graphen",
+      "lessons": [
+        "fi13-wachstum"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "1",
+      "position": 4,
+      "content": "Software zur Modellbildung",
+      "lessons": [
+        "fi13-wirkungsdiagramm",
+        "fi13-simulation"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "1",
+      "position": 5,
+      "content": "Modelle, z. B. Verzinsung, Räuber-Beute-Modelle, freier Fall",
+      "lessons": [
+        "fi13-wachstum",
+        "fi13-simulation"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "2",
+      "position": 1,
+      "content": "Objekte, Klassen, Attribute, Methoden, Assoziationen",
+      "lessons": [
+        "fi13-ooa-klassen"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "2",
+      "position": 2,
+      "content": "Darstellung in Form von UML-Diagrammen, insbesondere Klassen-, Use-Case - und Aktivitätsdiagramme",
+      "lessons": [
+        "fi13-ooa-klassen",
+        "fi13-uml-dynamisch"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "3",
+      "position": 1,
+      "content": "Redundanz, Inkonsistenz, Anomalien",
+      "lessons": [
+        "fi13-anomalien"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "3",
+      "position": 2,
+      "content": "Aufbau einer relationalen Datenbank, Abbildungsregeln",
+      "lessons": [
+        "fi13-relationenmodell"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "3",
+      "position": 3,
+      "content": "Entwicklungsschritte zur Erstellung einer relationalen Datenbank",
+      "lessons": [
+        "fi13-er-modell"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "3",
+      "position": 4,
+      "content": "Datenanalyse: semantisches Modell, relationales Modell",
+      "lessons": [
+        "fi13-er-modell",
+        "fi13-relationenmodell"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "3",
+      "position": 5,
+      "content": "Normalformen 1–3",
+      "lessons": [
+        "fi13-normalformen"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "3",
+      "position": 6,
+      "content": "Integritätsbedingungen",
+      "lessons": [
+        "fi13-relationenmodell"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "4",
+      "position": 1,
+      "content": "Bedienungsmodalitäten einer Datenbanksoftware",
+      "lessons": [
+        "fi13-sql-tabellen"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "4",
+      "position": 2,
+      "content": "Abfragen mit Kriterien, Parametern, Formeln, Funktionen und Aktionen in einer standardisierten Abfragesprache",
+      "lessons": [
+        "fi13-sql-abfragen",
+        "fi13-sql-join",
+        "fi13-sql-gruppen"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "5",
+      "position": 1,
+      "content": "graphische Benutzeroberflächen, z. B. Formulare mit Haupt- und Unterformularen",
+      "lessons": [
+        "fi13-formulare"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "5",
+      "position": 2,
+      "content": "Druckausgaben, z. B. Berichte",
+      "lessons": [
+        "fi13-berichte"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "6",
+      "position": 1,
+      "content": "Einfluss sozialer Netzwerke auf Gesellschaft und Politik",
+      "lessons": [
+        "fi13-soziale-netzwerke"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "6",
+      "position": 2,
+      "content": "deutsches Urheberrecht, Creative-Common -Lizenzen",
+      "lessons": [
+        "fi13-urheberrecht"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "6",
+      "position": 3,
+      "content": "Persönlichkeitsrecht, Recht am eigenen Bild",
+      "lessons": [
+        "fi13-urheberrecht"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "6",
+      "position": 4,
+      "content": "adressatengerechte Kommunikation im digitalen Raum; Netiquette",
+      "lessons": [
+        "fi13-soziale-netzwerke"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "6",
+      "position": 5,
+      "content": "Verschlüsselung im Internet",
+      "lessons": [
+        "fi13-datenschutz"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "7",
+      "position": 1,
+      "content": "Entwicklungsgeschichte der Computertechnik",
+      "lessons": [
+        "fi13-computergeschichte"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "7",
+      "position": 2,
+      "content": "grundlegende Rechnerarchitekturen",
+      "lessons": [
+        "fi13-rechnerarchitektur"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "7",
+      "position": 3,
+      "content": "Hardwarekomponenten",
+      "lessons": [
+        "fi13-rechnerarchitektur"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "7",
+      "position": 4,
+      "content": "Systemsoftware (BIOS, Betriebssystem, Treibersoftware)",
+      "lessons": [
+        "fi13-rechnerarchitektur"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "7",
+      "position": 5,
+      "content": "EVA-Prinzip",
+      "lessons": [
+        "fi13-rechnerarchitektur"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "8",
+      "position": 1,
+      "content": "Topologien (Bus, Stern, Baum, Masche)",
+      "lessons": [
+        "fi13-topologien"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "8",
+      "position": 2,
+      "content": "strukturierte Verkabelung",
+      "lessons": [
+        "fi13-topologien"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "8",
+      "position": 3,
+      "content": "Hardware (LAN, WLAN), Router, Switch, Hub, Server",
+      "lessons": [
+        "fi13-topologien",
+        "fi13-protokolle"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "8",
+      "position": 4,
+      "content": "grundlegende Protokolle und deren Einsatz",
+      "lessons": [
+        "fi13-protokolle"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "8",
+      "position": 5,
+      "content": "Firewall, Proxy, statische IP, Rollenvergabe",
+      "lessons": [
+        "fi13-netzsicherheit",
+        "fi13-protokolle"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "8",
+      "position": 6,
+      "content": "Emissionen, Stromverbrauch",
+      "lessons": [
+        "fi13-topologien"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "9",
+      "position": 1,
+      "content": "Methoden der Datenanalyse, z. B. Filterung, Sortierung, Aggregation",
+      "lessons": [
+        "fi13-datenaufbereitung"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "9",
+      "position": 2,
+      "content": "Datenvisualisierung, z. B. Histogramm",
+      "lessons": [
+        "fi13-diagramme"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "10",
+      "position": 1,
+      "content": "Paradigmen der prozeduralen Programmierung",
+      "lessons": [
+        "fi13-funktionen"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "10",
+      "position": 2,
+      "content": "Funktionen (bzw. auch Unterprogramme, Routinen oder Prozeduren)",
+      "lessons": [
+        "fi13-funktionen"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "10",
+      "position": 3,
+      "content": "lokale und globale Variablen",
+      "lessons": [
+        "fi13-gueltigkeit"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "10",
+      "position": 4,
+      "content": "Programmiersprache, die den prozeduralen Ansatz unterstützt",
+      "lessons": [
+        "fi13-funktionen",
+        "fi13-gueltigkeit"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "11",
+      "position": 1,
+      "content": "Definition und Abgrenzung der Begriffe „Klasse“ und „Objekt“",
+      "lessons": [
+        "fi13-objekte"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "11",
+      "position": 2,
+      "content": "Aufbau von Objekten (Attribute, Methoden)",
+      "lessons": [
+        "fi13-objekte",
+        "fi13-klassen"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "11",
+      "position": 3,
+      "content": "Paradigmen der objektorientierten Programmierung (insbesondere Kapselung und einfachere Abbildung der Realität)",
+      "lessons": [
+        "fi13-klassen"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "11",
+      "position": 4,
+      "content": "UML Klassendiagramme",
+      "lessons": [
+        "fi13-klassen"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "11",
+      "position": 5,
+      "content": "Vererbung (Einschränkung auf Basisklasse und abgeleitete Klassen)",
+      "lessons": [
+        "fi13-vererbung"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "11",
+      "position": 6,
+      "content": "objektorientierte Programmiersprache, z. B. C++, C#, Java, JavaScript",
+      "lessons": [
+        "fi13-klassen",
+        "fi13-vererbung"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "11",
+      "position": 7,
+      "content": "praxisbezogene Klassen bzw. Objekte, z. B. Sparschwein, Tank, Kunde, Grafikobjekte",
+      "lessons": [
+        "fi13-objekte",
+        "fi13-klassen",
+        "fi13-vererbung"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "12",
+      "position": 1,
+      "content": "Aufgaben und Regeln der Softwareergonomie",
+      "lessons": [
+        "fi13-ergonomie"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "12",
+      "position": 2,
+      "content": "Barrierefreiheit",
+      "lessons": [
+        "fi13-barrierefreiheit"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "12",
+      "position": 3,
+      "content": "individuelle Gestaltung von IT-Anwendungen, z. B. Programm-Grundeinstellungen, Vorlagen, Startseiten von Internetpräsenzen",
+      "lessons": [
+        "fi13-ergonomie"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "13",
+      "position": 1,
+      "content": "ausgewählte Module einer IUS",
+      "lessons": [
+        "fi13-erp-grundlagen",
+        "fi13-erp-fibu"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "13",
+      "position": 2,
+      "content": "Anlegen von Debitoren, Kreditoren, Artikeln u. Ä.",
+      "lessons": [
+        "fi13-erp-grundlagen"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "14",
+      "position": 1,
+      "content": "ausgewählte Module einer IUS",
+      "lessons": [
+        "fi13-erp-prozesse"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "14",
+      "position": 2,
+      "content": "Anlegen von Stücklisten, Maschinen, Ressourcen, Artikeln o. Ä.",
+      "lessons": [
+        "fi13-stueckliste",
+        "fi13-erp-prozesse"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "15",
+      "position": 1,
+      "content": "Projektorganisation, z. B. Teambildung, Projektphasen, Zielformulierung",
+      "lessons": [
+        "fi13-projektmanagement"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "15",
+      "position": 2,
+      "content": "Dokumentation, z. B. Lastenheft, Pflichtenheft, Gantt-Diagramm",
+      "lessons": [
+        "fi13-projektmanagement"
+      ]
+    },
+    {
+      "track": "T",
+      "lb": "15",
+      "position": 3,
+      "content": "Vorgehensmodelle, z. B. Wasserfallmodell, V-Modell, Spiralmodell, Scrum",
+      "lessons": [
+        "fi13-vorgehensmodelle"
+      ]
+    }
+  ]
+}
