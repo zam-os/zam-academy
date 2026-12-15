@@ -1,0 +1,685 @@
+[
+  {
+    "id": "bf13-systematik-theorien",
+    "lb": 4,
+    "tracks": ["ABU", "S"],
+    "bindings": { "ABU": 3, "S": 2 },
+    "title": "Systematik, historische Evolutionstheorien und Forschungsweise",
+    "period": "B13 LB 3 (ABU) · B13 LB 2 (S) · Evolution",
+    "intro": "Vom statischen Weltbild über Linné, Cuvier, Lamarck, Darwin und Haeckel bis zum modernen Stammbaum: Evolutionstheorien zeigen eindrucksvoll, wie Wissenschaft im historischen Kontext reift.",
+    "review": "Knüpft an Grundlagen der Evolution und Systematik aus B11/B12 an.",
+    "paragraphs": [
+      "Die biologische Systematik ordnet Lebewesen anhand gemeinsamer, abgeleiteter Merkmale (z. B. Zellkern bei Eukaryoten, Vielzelligkeit, Chorda dorsalis bei Chordatieren, Wirbelsäule, Amnion, Haare und Milchdrüsen) in die hierarchischen Gruppen des natürlichen Systems ein (Domäne, Reich, Stamm, Klasse, Ordnung, Familie, Gattung, Art). Anders als bloße Ähnlichkeitskataloge spiegeln moderne phylogenetische Stammbäume echte Abstammungsverhältnisse wider — und bleiben als wissenschaftliche Hypothesen stets offen für neue fossile oder genetische Befunde.",
+      "Der Evolutionsgedanke setzte sich historisch schrittweise durch: Carl von Linné (18. Jh.) schuf die binäre Nomenklatur, ging aber noch von der Konstanz der Arten aus. Georges Cuvier deutete Fossilien verschiedener Gesteinsschichten mit seiner Katastrophentheorie. Jean-Baptiste de Lamarck (1809) erklärte Artwandel erstmals evolutionär — irrte aber mit der Annahme eines inneren Vervollkommnungstriebs und der Vererbung aktiv erworbener Eigenschaften (z. B. gestreckter Giraffenhals). Erst Charles Darwin (1859) legte mit der Selektionstheorie (ungerichtete Variabilität, Überproduktion, natürliche Auslese besser angepasster Varianten) den tragfähigen Grundstein; Ernst Haeckel popularisierte Stammbäume und prägte die biogenetische Grundregel.",
+      "Die Arbeitsweise eines Evolutionsbiologen unterscheidet sich deutlich von der eines Chemikers im Labor: Da stammesgeschichtliche Großereignisse Millionen Jahre zurückliegen, sind sie weder beliebig wiederholbar noch im Einzelnen vorhersehbar. Evolutionsforschung arbeitet daher hypothesengeleitet mit überprüfbaren Modellen und Theorien — wie der Endosymbiontentheorie (Mitochondrien und Chloroplasten als ehemals freilebende Prokaryoten mit eigener ringförmiger DNA und Doppelmembran) — und verknüpft unabhängige Belege aus Paläontologie, Anatomie, Entwicklungsbiologie und Genetik."
+    ],
+    "example": "Warum haben Giraffen lange Hälse? Nach Lamarck streckten Vorfahren ihren Hals aktiv nach hohen Blättern und vererbten diesen Zugewinn direkt. Nach Darwin traten ungerichtete erbliche Unterschiede in der Halslänge auf; Individuen mit zufällig längerem Hals erreichten bei Nahrungsmangel mehr Laub, überlebten häufiger und gaben ihre Allele über Generationen vermehrt weiter.",
+    "takeaway": "Das natürliche System spiegelt Abstammung wider; Darwin ersetzte Artenkonstanz und Lamarcks Vererbung erworbener Merkmale durch ungerichtete Variation und natürliche Selektion — überprüft durch hypothesengeleitete Evolutionsforschung.",
+    "sourceIds": ["lehrplan-abu", "lehrplan-s", "fachprofil"],
+    "quiz": {
+      "question": "Worin liegt der entscheidende Unterschied zwischen Lamarcks und Darwins Erklärung der Artveränderung?",
+      "answer": "Bei Darwin entstehen Variationen ungerichtet und werden von der Umwelt selektiert; Lamarck nahm eine gerichtete aktive Anpassung und Vererbung erworbener Merkmale an.",
+      "wrong": [
+        "Lamarck kannte bereits die DNA-Mutation, während Darwin von der Konstanz der Arten ausging.",
+        "Darwin erklärte den Artwandel durch wiederkehrende Naturkatastrophen ohne gemeinsame Abstammung."
+      ],
+      "explanation": "Lamarck vermutete, dass Gebrauch oder Nichtgebrauch Organe gezielt verändert und diese Veränderungen an Nachkommen weitergegeben werden; Darwin erkannte ungerichtete Variabilität plus Selektion."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Historische Konzepte und Erklärungsansätze unterscheiden",
+      "instruction": "Ordne jede Aussage dem passenden historischen Forscher bzw. der modernen Evolutionsforschung zu.",
+      "categories": [
+        "Linné / Cuvier",
+        "Lamarck",
+        "Darwin / Selektion",
+        "Hypothesengeleitete Forschung"
+      ],
+      "entries": [
+        {
+          "text": "Arten sind unveränderlich geschaffen; ausgestorbene Fossilien stammen aus früheren Katastrophen.",
+          "target": 0,
+          "feedback": "Linnés Artenkonstanz und Cuviers Katastrophentheorie gingen noch nicht von Artwandel aus."
+        },
+        {
+          "text": "Durch ständiges Schwimmen bilden Wasservögel Schwimmhäute und vererben diese direkt weiter.",
+          "target": 1,
+          "feedback": "Die Vererbung aktiv erworbener Eigenschaften ist der Kern von Lamarcks Theorie."
+        },
+        {
+          "text": "Aus der zufälligen Vielfalt einer Population hinterlassen besser angepasste Individuen mehr Nachkommen.",
+          "target": 2,
+          "feedback": "Ungerichtete Variabilität und differentieller Fortpflanzungserfolg bilden Darwins Selektionsprinzip."
+        },
+        {
+          "text": "Doppelmembran, 70S-Ribosomen und eigene Ring-DNA stützen die Endosymbiontentheorie für Mitochondrien.",
+          "target": 3,
+          "feedback": "Da die Entstehung vor über 1,5 Milliarden Jahren nicht wiederholbar ist, prüfen Forschende unabhängige Indizien."
+        },
+        {
+          "text": "Neue Genomvergleiche korrigieren die genaue Stellung der Wale innerhalb der Paarhufer im Stammbaum.",
+          "target": 3,
+          "feedback": "Stammbäume sind überprüfbare Forschungshypothesen, die mit besseren Daten präzisiert werden."
+        }
+      ],
+      "conclusion": "Der Vergleich historischer Theorien zeigt, warum überprüfbare Indizien statt teleologischer Annahmen die moderne Evolutionsbiologie tragen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre am Beispiel der Entstehung antibiotikaresistenter Bakterien, wie Lamarck und wie Darwin den Vorgang jeweils gedeutet hätten, und begründe, welches Modell durch die moderne Genetik bestätigt wird.",
+        "hints": [
+          "Wann entsteht die Resistenzmutation: vor oder erst als gezielte Antwort auf das Antibiotikum?",
+          "Welche Rolle spielt das Antibiotikum im Darwinschen Modell?"
+        ],
+        "model": "Lamarck hätte angenommen, dass Bakterien sich nach Kontakt mit dem Antibiotikum gezielt anpassen, eine Resistenz erwerben und diese vererben. Nach Darwin (und der erweiterten Evolutionstheorie) entstehen zufällige, ungerichtete Mutationen bereits unabhängig vom Antibiotikum. Trifft dann das Antibiotikum auf die Population, wirkt es als Selektionsfaktor: Empfindliche Bakterien sterben, die zufällig resistenten überleben und vermehren sich stark. Versuche wie der Stempeltest bestätigen eindeutig Darwins Selektionsmodell.",
+        "criteria": [
+          "Lamarcks gerichtete Anpassungsvorstellung ist korrekt auf das Beispiel übertragen.",
+          "Darwins ungerichtete Variation und Selektion durch das Antibiotikum sind präzise erklärt.",
+          "Die Bestätigung durch die moderne Genetik (zufällige Mutation vor Selektion) ist klar begründet."
+        ]
+      },
+      "2": {
+        "prompt": "Begründe, warum Evolutionsbiologinnen und -biologen auf Modelle, Hypothesen und indirekte Belege (wie bei der Endosymbiontentheorie) angewiesen sind und dennoch wissenschaftlich verlässliche Aussagen treffen können.",
+        "hints": [
+          "Gehe auf die fehlende direkte Wiederholbarkeit und Vorhersehbarkeit von Makroevolution ein.",
+          "Zeige, wie unabhängige Daten aus verschiedenen Teildisziplinen eine Theorie stark stützen."
+        ],
+        "model": "Da große stammesgeschichtliche Entwicklungen über Millionen Jahre ablaufen und von historischen Zufällen abhängen, lassen sie sich im Labor weder vollständig wiederholen noch exakt vorhersagen. Evolutionsforschende formulieren deshalb prüfbare Hypothesen, aus denen konkrete Vorhersagen folgen — bei der Endosymbiontentheorie etwa Doppelmembranen, bakterienähnliche 70S-Ribosomen und eigene ringförmige DNA in Mitochondrien und Plastiden. Stimmen viele unabhängige Befunde aus Zellbiologie, Genetik und Paläontologie mit diesen Vorhersagen überein, besitzt die Theorie eine sehr hohe wissenschaftliche Verlässlichkeit.",
+        "criteria": [
+          "Die Besonderheit historischer Naturwissenschaft (nicht beliebig wiederholbar/vorhersehbar) ist erklärt.",
+          "Die hypothesengeleitete Prüfung über konkrete Vorhersagen (z. B. Endosymbiontentheorie) wird gezeigt.",
+          "Die hohe Belastbarkeit durch konvergierende Belege verschiedener Disziplinen ist begründet."
+        ]
+      }
+    },
+    "figures": ["bf13-systematik-theorien"]
+  },
+  {
+    "id": "bf13-evolutionsbelege-anatomie",
+    "lb": 4,
+    "tracks": ["ABU", "S"],
+    "bindings": { "ABU": 3, "S": 2 },
+    "title": "Evolutionsbelege: Anatomie, Morphologie, Fossilien und Embryologie",
+    "period": "B13 LB 3 (ABU) · B13 LB 2 (S) · Evolution",
+    "intro": "Vogelflügel, Walflosse und Menschenhand teilen denselben Grundbauplan — und ein 150 Millionen Jahre altes Fossil trägt Federn und Zähne zugleich.",
+    "paragraphs": [
+      "Die vergleichende Anatomie und Morphologie trennt echte Verwandtschaft von reiner Anpassungsähnlichkeit: Homologe Organe gehen auf einen gemeinsamen Grundbauplan eines gemeinsamen Vorfahren zurück, auch wenn sie heute unterschiedliche Aufgaben erfüllen (Divergenz, z. B. Vordergliedmaßen von Mensch, Fledermaus, Wal und Maulwurf oder Sprossachsen-Metamorphosen bei Pflanzen). Um Homologie sauber zu begründen, prüft man die drei Homologiekriterien nach Remane: Kriterium der Lage (gleiche Position im Gefügesystem), Kriterium der spezifischen Qualität (Übereinstimmung in vielen komplexen Einzelmerkmalen) und Kriterium der Stetigkeit (Verbindung durch Zwischenformen). Analoge Organe erfüllen dagegen dieselbe Funktion bei unterschiedlichem Grundbauplan infolge ähnlichen Selektionsdrucks (Konvergenz, z. B. Grabbeine von Maulwurf und Maulwurfsgrille oder Stromlinienform von Hai und Delfin).",
+      "Rudimente sind zurückgebildete, weitgehend funktionslose Organreste, die bei Vorfahren noch voll ausgeprägt waren — etwa Beckenknochenreste bei Walen, verkümmerte Augen beim Grottenolm oder das menschliche Steißbein. Treten solche längst unterdrückten Vorfahrenmerkmale durch Störungen der Genregulation ausnahmsweise wieder auf (z. B. überzählige Brustwarzen oder mehrzehige Pferdehufe), spricht man von Atavismen. Auch Progressionsreihen (zunehmende Komplexität, z. B. Wirbeltierherzen von 2 auf 4 Kammern) und Regressionsreihen (schrittweiser Abbau, z. B. Zehenreduktion beim Pferd) machen Entwicklungstrends sichtbar.",
+      "Die Paläontologie liefert mit fossilen Brückentieren (Mosaikformen) direkte Übergangsbelege zwischen Großgruppen: Archaeopteryx vereint Reptilienmerkmale (Zähne im Kiefer, knöcherner langer Schwanz, Krallen an den Flügeln) mit Vogelmerkmalen (asymmetrische Schwungfedern, Gabelbein). Die Entwicklungsbiologie ergänzt dies durch Haeckels biogenetische Grundregel: In frühen Embryonalstadien ähneln sich Wirbeltiere stark (z. B. Kiemenbogenanlagen und Schwanzanlage beim menschlichen Embryo) — allerdings wiederholt die Individualentwicklung (Ontogenese) nicht fertige erwachsene Vorfahren, sondern nur abgewandelte frühe Embryonalstadien."
+    ],
+    "example": "Der Hai (Knorpelfisch) und der Delfin (Säugetier) zeigen beide eine torpedoförmige Gestalt und Brustflossen — äußerlich eine Analogie durch konvergente Anpassung ans schnelle Schwimmen. Betrachtet man jedoch das Innenskelett der Delfinflosse (Oberarm, Elle, Speiche, Handwurzel, fünf Fingerstrahlen), zeigt das Lage- und Qualitätskriterium eine eindeutige Homologie zur Menschenhand.",
+    "takeaway": "Homologien (belegt durch Lage-, Qualitäts- und Stetigkeitskriterium), Rudimente, Atavismen, Brückentiere wie Archaeopteryx und embryonale Ähnlichkeiten sind zentrale Belege gemeinsamer Abstammung — Analogien zeigen dagegen konvergente Umweltanpassung.",
+    "sourceIds": ["lehrplan-abu", "lehrplan-s", "fachprofil"],
+    "quiz": {
+      "question": "Woran erkennst du, dass das Grabbein des Maulwurfs und das Grabbein der Maulwurfsgrille analog statt homolog sind?",
+      "answer": "Sie erfüllen zwar dieselbe Funktion (Graben), besitzen aber einen völlig verschiedenen Bauplan (Innenskelett vs. Chitin-Außenskelett).",
+      "wrong": [
+        "Sie gehen auf einen gemeinsamen Vorfahren zurück, der bereits beide Beinbaupläne gleichzeitig trug.",
+        "Sie erfüllen bei beiden Tieren unterschiedliche Funktionen bei identischem Knochenaufbau."
+      ],
+      "explanation": "Analogie entsteht durch Konvergenz: Ähnlicher Selektionsdruck im Boden formte bei nicht näher verwandten Tiergruppen funktionsähnliche Werkzeuge aus ganz unterschiedlichen Grundstrukturen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Evolutionsbelege sicher bestimmen",
+      "instruction": "Ordne jedes Beispiel der passenden evolutionsbiologischen Kategorie zu.",
+      "categories": [
+        "Homologie",
+        "Analogie (Konvergenz)",
+        "Rudiment / Atavismus",
+        "Brückentier / Embryologie"
+      ],
+      "entries": [
+        {
+          "text": "Vordergliedmaßen von Pferd, Fledermaus und Mensch weisen denselben Knochengrundbauplan auf.",
+          "target": 0,
+          "feedback": "Gleiche Lage und Struktur bei unterschiedlicher Funktion belegen Divergenz aus gemeinsamer Abstammung."
+        },
+        {
+          "text": "Linsenauge von Wirbeltieren (invers) und Tintenfischen (evers) entstanden unabhängig voneinander.",
+          "target": 1,
+          "feedback": "Ähnliche Funktion trotz entgegengesetzter Netzhautentwicklung ist ein Paradebeispiel für Konvergenz."
+        },
+        {
+          "text": "Winzige, nicht mehr mit der Wirbelsäule verbundene Beckenknochen im Körper eines Blauwals.",
+          "target": 2,
+          "feedback": "Dieses Rudiment verweist eindeutig auf vierbeinige landlebende Vorfahren der Wale."
+        },
+        {
+          "text": "Archaeopteryx besitzt sowohl bezahnte Kiefer und Schwanzwirbelsäule als auch Schwungfedern.",
+          "target": 3,
+          "feedback": "Als Mosaikform verbindet Archaeopteryx Merkmale von Reptilien (Theropoden) und Vögeln."
+        },
+        {
+          "text": "Sukkulenten aus Amerika (Kakteen) und Afrika (Wolfsmilchgewächse) entwickeln beide wasserspeichernde Stämme und Dornen.",
+          "target": 1,
+          "feedback": "Konvergente Anpassung nicht näher verwandter Pflanzenfamilien an Trockenstandorte."
+        }
+      ],
+      "conclusion": "Erst die Kombination aus Anatomie, Fossilien und Entwicklungsbiologie verhindert Fehlschlüsse durch oberflächliche Ähnlichkeit."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Prüfe mithilfe der drei Homologiekriterien, warum das Wirbeltier-Fischherz, das Amphibienherz und das Säugerherz bzw. die Vordergliedmaßen von Wirbeltieren als homolog gelten, und grenze den Begriff gegen Analogie ab.",
+        "hints": [
+          "Benenne Lagekriterium, Kriterium der spezifischen Qualität und Stetigkeitskriterium.",
+          "Gib ein eigenes Gegenbeispiel für eine Analogie an."
+        ],
+        "model": "Homologe Strukturen gehen auf einen gemeinsamen Vorfahren zurück. Bei den Vordergliedmaßen der Landwirbeltiere liegen Oberarm, Unterarm (Elle/Speiche) und Handknochen an identischer Position im Skelett (Lagekriterium), stimmen im Aufbau von Gelenken, Muskeln und Nervenbahnen überein (Kriterium der spezifischen Qualität) und lassen sich über fossile sowie rezente Übergangsformen miteinander verbinden (Stetigkeitskriterium). Analoge Organe wie Vogelflügel und Insektenflügel erfüllen hingegen nur dieselbe Funktion durch konvergente Anpassung bei völlig unterschiedlichem Bauplan.",
+        "criteria": [
+          "Alle drei Homologiekriterien (Lage, spezifische Qualität, Stetigkeit) sind korrekt angewandt.",
+          "Gemeinsame Abstammung wird als biologischer Grund der Homologie genannt.",
+          "Analogie ist mit einem stimmigen Beispiel sauber abgegrenzt."
+        ]
+      },
+      "2": {
+        "prompt": "Bewerte die Aussagekraft von Haeckels biogenetischer Grundregel („Die Ontogenese ist eine kurze Rekapitulation der Phylogenese“) aus moderner Sicht.",
+        "hints": [
+          "Was trifft tatsächlich zu (frühe Embryonalstadien, z. B. Kiemenbogenanlagen)?",
+          "Worin überzog Haeckel die Regel (Erwachsenenstadien der Vorfahren vs. Embryonalstadien)?"
+        ],
+        "model": "Haeckels Beobachtung bleibt ein wertvoller Hinweis auf gemeinsame Abstammung: Frühe Wirbeltierembryonen durchlaufen auffallend ähnliche Stadien mit Chorda, Schwanzanlage und Kiemenbogenanlagen, weil frühe Entwicklungsgene stark konserviert sind. Die wörtliche Aussage, ein Embryo durchlaufe die fertigen Erwachsenenstadien seiner Vorfahren, ist jedoch widerlegt: Menschliche Embryonen haben niemals funktionsfähige Fischkiemen, sondern teilen lediglich abgewandelte frühe Embryonalanlagen mit anderen Wirbeltieren.",
+        "criteria": [
+          "Der zutreffende Kern (Ähnlichkeit früher Embryonalstadien durch gemeinsame Abstammung) wird gewürdigt.",
+          "Die notwendige moderne Einschränkung (keine Wiederholung adulter Vorfahren) wird klar benannt.",
+          "Das Bewertungsurteil bleibt differenziert und fachlich fundiert."
+        ]
+      }
+    },
+    "figures": ["bf13-evolutionsbelege-anatomie"]
+  },
+  {
+    "id": "bf13-molekulare-stammbaeume",
+    "lb": 4,
+    "tracks": ["ABU", "S"],
+    "bindings": { "ABU": 3, "S": 2 },
+    "title": "Molekularbiologische Verwandtschaftsanalyse und Stammbäume",
+    "period": "B13 LB 3 (ABU) · B13 LB 2 (S) · Evolution",
+    "intro": "Selbst wo Knochen fehlen oder Körperpläne völlig umgebaut sind, trägt jedes Lebewesen sein Verwandtschaftsprotokoll in DNA und Proteinen mit sich.",
+    "paragraphs": [
+      "Der stärkste universelle Beleg für einen gemeinsamen Ursprung allen irdischen Lebens liegt auf molekularer Ebene: Nahezu alle Organismen — von Bakterien über Pflanzen bis zum Menschen — verwenden denselben nahezu universellen genetischen Code (dieselben mRNA-Codons codieren dieselben Aminosäuren), dieselben Nukleotide, ATP als Energiewährung und grundlegende Stoffwechselenzyme. Wäre das Leben mehrfach unabhängig entstanden, ließe sich eine derart identische biochemische Grundsprache kaum erklären.",
+      "Um den konkreten Verwandtschaftsgrad zweier Arten quantitativ zu messen, nutzt die Evolutionsforschung mehrere molekulare Verfahren: Bei der DNA- oder Aminosäure-Sequenzanalyse (z. B. beim lebenswichtigen Atmungsprotein Cytochrom c oder bei ribosomaler RNA) zählt man die Unterschiede zwischen zwei Arten — je weniger Abweichungen vorliegen, desto jünger ist der letzte gemeinsame Vorfahre (Konzept der molekularen Uhr, sofern neutrale Mutationen ungefähr konstant anfallen). Ergänzend messen die DNA-DNA-Hybridisierung (höhere Schmelztemperatur der Hybrid-DNA zeigt mehr komplementäre Basenpaare und engere Verwandtschaft) sowie der klassische Serum-Präzipitintest (stärkere Antigen-Antikörper-Ausfällung bei höherer Proteinähnlichkeit) die genetische Distanz.",
+      "Aus morphologischen und molekularen Datenmatrizen konstruiert man Kladogramme und phylogenetische Stammbäume: Jede Verzweigung markiert einen letzten gemeinsamen Vorfahren; geteilte abgeleitete Merkmale (Synapomorphien) fassen eng verwandte Gruppen (Kladen) zusammen. Gegenüber rein anatomischen Vergleichen bieten molekulare Methoden den großen Vorteil, dass sie Konvergenzen leicht entlarven — etwa dass Wale enger mit Flusspferden verwandt sind als mit Fischen. Allerdings bleiben fossile Belege unverzichtbar, um das absolute Alter von Verzweigungen zu eichen."
+    ],
+    "example": "Im 104 Aminosäuren langen Protein Cytochrom c unterscheidet sich der Mensch vom Schimpansen in 0 Positionen, vom Rhesusaffen in 1, vom Hund in 11, von der Schildkröte in 15 und von der Bäckerhefe in 44 Positionen. Daraus lässt sich direkt ein abgestufter Stammbaum ableiten.",
+    "takeaway": "Der universelle genetische Code belegt gemeinsamen Ursprung; Sequenzvergleiche, DNA-DNA-Hybridisierung und Präzipitintest erlauben quantitative Verwandtschaftsanalysen und Kladogramme, die morphologische Konvergenzen korrigieren.",
+    "sourceIds": ["lehrplan-abu", "lehrplan-s", "fachprofil"],
+    "quiz": {
+      "question": "Was bedeutet es bei der DNA-DNA-Hybridisierung, wenn die Hybrid-DNA zwischen Art A und Art B erst bei 83 °C schmilzt, die zwischen Art A und Art C aber schon bei 76 °C?",
+      "answer": "Art A und Art B sind enger verwandt, weil mehr komplementäre Basenpaarungen mehr Wasserstoffbrücken bilden.",
+      "wrong": [
+        "Art A und Art C sind enger verwandt, weil sich ähnliche Stränge leichter voneinander lösen.",
+        "Art B hat sich früher vom gemeinsamen Stammbaum abgespalten als Art C."
+      ],
+      "explanation": "Je enger zwei Arten verwandt sind, desto weniger Basenunterschiede gibt es, desto mehr Wasserstoffbrücken stabilisieren die Hybrid-DNA und desto höher liegt die Schmelztemperatur."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Molekularbiologische Methoden und Kladogramm-Regeln anwenden",
+      "instruction": "Ordne jede Aussage der passenden Methode bzw. Schlussfolgerung zu.",
+      "dataTable": {
+        "title": "Aminosäure-Unterschiede in Cytochrom c im Vergleich zum Menschen",
+        "unit": "Abweichungen",
+        "rows": [
+          { "label": "Schimpanse", "value": 0 },
+          { "label": "Rhesusaffe", "value": 1 },
+          { "label": "Hund", "value": 11 },
+          { "label": "Thunfisch", "value": 21 },
+          { "label": "Bäckerhefe", "value": 44 }
+        ],
+        "note": "Je kleiner die Abweichung, desto jünger der letzte gemeinsame Vorfahre."
+      },
+      "categories": [
+        "Sequenzanalyse",
+        "DNA-DNA-Hybridisierung",
+        "Serum-Präzipitintest",
+        "Aussagekraft / Grenze"
+      ],
+      "entries": [
+        {
+          "text": "Direkter Basen-für-Basen-Vergleich eines Gens liefert die exakteste Datenbasis für Stammbäume.",
+          "target": 0,
+          "feedback": "DNA-Sequenzierung erfasst auch stumme Mutationen und ist heute der Goldstandard."
+        },
+        {
+          "text": "Einzelstränge zweier Arten werden vermischt und anschließend bis zur Trennung erhitzt.",
+          "target": 1,
+          "feedback": "Die Schmelztemperatur misst indirekt den Anteil übereinstimmender Basen."
+        },
+        {
+          "text": "Antikörper gegen menschliches Blutserum verklumpen stark mit Schimpansenserum, kaum mit Pferdeserum.",
+          "target": 2,
+          "feedback": "Der Präzipitintest vergleicht die Oberflächenähnlichkeit von Serumproteinen immunologisch."
+        },
+        {
+          "text": "Rückmutationen und unterschiedlich schnelle Evolutionsraten machen Fossilien zur Eichung nötig.",
+          "target": 3,
+          "feedback": "Auch die molekulare Uhr tickt nicht immer perfekt gleichmäßig und braucht paläontologische Anker."
+        },
+        {
+          "text": "Der Vergleich von Cytochrom c ordnet den Menschen deutlich näher am Hund als am Thunfisch ein.",
+          "target": 0,
+          "feedback": "Die Zahl der Aminosäure-Unterschiede (11 vs. 21) spiegelt die Säugetier-Verwandtschaft direkt wider."
+        }
+      ],
+      "conclusion": "Moderne Evolutionsforschung kombiniert molekulare Stammbäume mit morphologischen und fossilen Befunden."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre das Funktionsprinzip des Serum-Präzipitintests und vergleiche seine Aussagekraft mit einer modernen DNA-Sequenzanalyse.",
+        "hints": [
+          "Welche Rolle spielen Kaninchen-Antikörper gegen menschliches Blutserum?",
+          "Warum liefert die DNA-Sequenzierung feinere und verlässlichere Informationen als ein Protein-Ausfällungstest?"
+        ],
+        "model": "Beim Serum-Präzipitintest wird menschliches Blutserum einem Kaninchen injiziert, das daraufhin Antikörper gegen menschliche Serumproteine bildet. Mischt man dieses Antiserum mit dem Serum anderer Arten, fällt umso mehr Niederschlag (Präzipitat) aus, je ähnlicher die Proteine und damit je enger die Verwandtschaft ist. Im Vergleich dazu ist die DNA-Sequenzanalyse deutlich genauer: Sie erfasst direkt alle Basen einschließlich stummer Mutationen und nicht-codierender Abschnitte, benötigt keine Tierversuche und erlaubt präzise rechnergestützte Stammbaumrekonstruktionen.",
+        "criteria": [
+          "Der Ablauf des Serum-Präzipitintests (Antikörperbildung und Niederschlagsvergleich) ist korrekt erklärt.",
+          "Die Vorteile der DNA-Sequenzanalyse (Direktvergleich, stumme Mutationen, Präzision) sind benannt.",
+          "Beide Methoden werden sachlich hinsichtlich ihrer Aussagekraft bewertet."
+        ]
+      },
+      "2": {
+        "prompt": "Aus einer Tabelle von vier Wirbeltieren (A: 0, B: 2, C: 14, D: 26 Basenunterschiede zu Art A; zwischen C und D nur 4 Unterschiede) sollst du die Verwandtschaftsstruktur ableiten und erklären, warum ein morphologischer Vergleich allein bei Konvergenz irreführen kann.",
+        "hints": [
+          "Welche beiden Paare bilden jeweils enge Schwestergruppen?",
+          "Denke an ein Beispiel wie Wal/Fisch oder Beutelwolf/Wolf."
+        ],
+        "model": "Art A und Art B zeigen nur 2 Basenunterschiede und bilden daher eine enge Schwestergruppe; ebenso sind Art C und Art D mit nur 4 Unterschieden untereinander eng verwandt, während zwischen beiden Paaren (z. B. A zu C: 14, A zu D: 26) eine deutlich tiefere Trennung liegt. Ein rein äußerlicher Vergleich kann täuschen, wenn nicht näher verwandte Arten — etwa Beutelwolf und Wolf oder Delfin und Hai — durch gleichen Lebensraum konvergent ähnliche Körpermerkmale entwickeln; die Sequenzanalyse deckt die echte Abstammung zuverlässig auf.",
+        "criteria": [
+          "Die beiden Schwesterpaare (A/B und C/D) sind aus den Distanzwerten korrekt abgeleitet.",
+          "Die größere Distanz zwischen den beiden Kladen wird richtig interpretiert.",
+          "Der Nutzen molekularer Daten zur Entlarvung von Konvergenz ist an einem Beispiel belegt."
+        ]
+      }
+    },
+    "figures": ["bf13-molekulare-stammbaeume"]
+  },
+  {
+    "id": "bf13-synthetische-artbildung",
+    "lb": 4,
+    "tracks": ["ABU", "S"],
+    "bindings": { "ABU": 3, "S": 2 },
+    "title": "Erweiterte Evolutionstheorie, Isolation, Artbildung und Aussterben",
+    "period": "B13 LB 3 (ABU) · B13 LB 2 (S) · Evolution",
+    "intro": "Wie entstehen aus einer einzigen Gründerpopulation ein Dutzend neuer Arten — und warum gehört auch das Aussterben untrennbar zur Geschichte des Lebens?",
+    "paragraphs": [
+      "Die erweiterte (synthetische) Evolutionstheorie verbindet Darwins Selektionsgedanken mit moderner Genetik und Ökologie. Sie betrachtet nicht mehr nur das Individuum, sondern die Veränderung von Allelhäufigkeiten im Genpool einer Population durch fünf Evolutionsfaktoren: Mutationen erzeugen als einziger Faktor wirklich neue Allele; geschlechtliche Rekombination mischt bestehende Allele neu (genetische Variabilität als Grundvoraussetzung); natürliche und sexuelle Selektion verschieben Häufigkeiten gerichtet nach Überlebens- und Paarungserfolg; Gendrift verändert Allelanteile rein zufällig (besonders stark bei kleinen Populationen, etwa beim Flaschenhals- oder Gründereffekt); Isolation unterbindet den Genfluss zwischen Teilpopulationen.",
+      "Zur Definition einer Art unterscheidet man den morphologischen Artbegriff (äußere Übereinstimmung — wichtig bei Fossilien und asexuellen Organismen) vom biologischen Artbegriff nach Mayr: Alle Individuen, die sich unter natürlichen Bedingungen miteinander fortpflanzen und fruchtbare Nachkommen zeugen können. Neue Arten entstehen häufig allopatrisch durch geografische Isolation (Gebirge, Meer, Eiszeit): Ohne Genfluss entwickeln sich getrennte Teilpopulationen durch eigene Mutationen, Gendrift und unterschiedliche Selektionsdrücke so weit auseinander, dass sie sich auch bei späterem Wiederzusammentreffen reproduktiv nicht mehr paaren (ökologische, zeitliche, ethologische oder genetische Isolation). Erschließt eine Gründerart rasch viele freie ökologische Nischen (z. B. Darwinfinken auf Galápagos), entsteht durch adaptive Radiation eine ganze Artengruppe.",
+      "Neben Divergenz (Auseinanderentwicklung) und Konvergenz prägt auch Koevolution — die wechselseitige Anpassung zweier Arten, wie langspornige Orchideen und langrüsselige Nachtfalter — die biologische Vielfalt. Gleichzeitig ist das Aussterben von Arten ein normales Charakteristikum der Evolution: Ändern sich Umweltbedingungen rascher, als sich ein Genpool anpassen kann (z. B. nach Meteoriteneinschlägen, Klimawandel oder heute durch Lebensraumverlust), sterben spezialisierte Arten aus und machen ökologische Nischen für neue Radiationen frei."
+    ],
+    "example": "Gelangt eine kleine Gruppe von Finken durch Stürme auf eine unbesiedelte Inselgruppe (Gründereffekt + geografische Isolation), entstehen über viele Generationen je nach Nahrungsangebot dünnschnäbelige Insektenfresser und kräftigschnäbelige Samenfresser — eine klassische adaptive Radiation aus einer Stammart.",
+    "takeaway": "Mutation, Rekombination, Selektion, Gendrift und Isolation verändern den Genpool und führen über reproduktive Trennung zu neuen Arten (z. B. adaptive Radiation); Koevolution und Aussterben gehören untrennbar zur Evolution.",
+    "sourceIds": ["lehrplan-abu", "lehrplan-s", "fachprofil"],
+    "quiz": {
+      "question": "Welcher Evolutionsfaktor verändert Allelhäufigkeiten rein zufällig und wirkt in besonders kleinen Populationen (z. B. Gründereffekt) am stärksten?",
+      "answer": "Gendrift.",
+      "wrong": [
+        "Gerichtete natürliche Selektion.",
+        "Sexuelle Selektion durch Partnerwahl."
+      ],
+      "explanation": "Gendrift bezeichnet rein zufällige Schwankungen im Genpool, etwa wenn eine Naturkatastrophe (Flaschenhals) oder Auswanderung (Gründereffekt) nur eine kleine Zufallsauswahl überleben lässt."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Evolutionsfaktoren und Artbildungsprozesse zuordnen",
+      "instruction": "Ordne jedes biologische Szenario dem zentral wirkenden Mechanismus zu.",
+      "categories": [
+        "Selektion (natürlich / sexuell)",
+        "Gendrift",
+        "Isolation & Artbildung",
+        "Koevolution"
+      ],
+      "entries": [
+        {
+          "text": "Pfauenhennen bevorzugen Männchen mit besonders symmetrischem, prachtvollem Schwanzgefieder.",
+          "target": 0,
+          "feedback": "Partnerwahl (sexuelle Selektion) steigert den Fortpflanzungserfolg auffälliger Männchen."
+        },
+        {
+          "text": "Ein Vulkanausbruch löscht zufällig 90 % einer Käferpopulation aus; ein seltenes Allel verschwindet völlig.",
+          "target": 1,
+          "feedback": "Der Flaschenhalseffekt ist ein klassischer Fall zufälliger Gendrift."
+        },
+        {
+          "text": "Zwei Teilpopulationen eines Laubfroschs balzen nach langer Trennung mit verschiedenen Rufmelodien.",
+          "target": 2,
+          "feedback": "Ethologische (Verhaltens-)Isolation unterbindet den Genfluss und vollendet die Artbildung."
+        },
+        {
+          "text": "Blütenröhren einer Tropenblume und Schnabellängen ihres Kolibri-Bestäubers passen sich gegenseitig an.",
+          "target": 3,
+          "feedback": "Wechselseitige Anpassung zweier interagierender Arten kennzeichnet Koevolution."
+        },
+        {
+          "text": "Aus einer einzigen Buntbarschart entstehen in einem neu gebildeten See über 100 spezialisierte Nischenarten.",
+          "target": 2,
+          "feedback": "Die rasche Aufspaltung in viele neue Nischen heißt adaptive Radiation."
+        }
+      ],
+      "conclusion": "Erst das Zusammenspiel aller fünf Evolutionsfaktoren erklärt die enorme Artenvielfalt der Erde."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre den Ablauf einer allopatrischen Artbildung Schritt für Schritt und begründe, warum genetische Variabilität die zwingende Voraussetzung dafür ist.",
+        "hints": [
+          "Starte mit einer geografischen Barriere und fehlendem Genfluss.",
+          "Erkläre, was geschieht, wenn in einer Population überhaupt keine erbliche Variation bestünde."
+        ],
+        "model": "Zunächst trennt eine geografische Barriere (z. B. Meer, Gebirge) eine Ursprungspopulation in zwei Teilpopulationen, sodass der Genfluss unterbrochen ist. In beiden getrennten Genpools treten unabhängig voneinander neue Mutationen auf, Gendrift wirkt zufällig, und unterschiedliche Umweltbedingungen üben verschiedene Selektionsdrücke aus. Über viele Generationen verändern sich die Genpools so stark, dass reproduktive Isolationsmechanismen entstehen — es liegen zwei getrennte Arten vor. Ohne genetische Variabilität gäbe es keine unterschiedlichen Phänotypen, an denen Selektion ansetzen könnte, und Evolution käme zum Stillstand.",
+        "criteria": [
+          "Geografische Trennung und Unterbrechung des Genflusses bilden den Ausgangspunkt.",
+          "Mutation, Selektion und Gendrift als Treiber der getrennten Entwicklung sind benannt.",
+          "Reproduktive Isolation und die Notwendigkeit genetischer Variabilität sind schlüssig erklärt."
+        ]
+      },
+      "2": {
+        "prompt": "Grenze den morphologischen vom biologischen Artbegriff ab und erkläre, warum das Aussterben von Arten nicht gegen die Evolutionstheorie spricht, sondern ein wesentliches Merkmal von Evolution ist.",
+        "hints": [
+          "Wann versagt der biologische Artbegriff (z. B. bei Fossilien oder Bakterien)?",
+          "Vergleiche natürliches Hintergrundaussterben mit der Geschwindigkeit von Umweltveränderungen."
+        ],
+        "model": "Der biologische Artbegriff fasst Individuen zusammen, die natürlich fruchtbare Nachkommen zeugen können; er ist jedoch bei Fossilien oder sich asexuell vermehrenden Bakterien nicht anwendbar — dort hilft der morphologische (bzw. genetische) Artbegriff. Das Aussterben von Arten ist kein Widerspruch zur Evolution, sondern deren direkte Folge: Selektion passt Populationen immer nur an gegenwärtige Bedingungen an, nicht vorausschauend an künftige Katastrophen oder rasche Klimasprünge. Übersteigt das Tempo der Umweltänderung die Anpassungsfähigkeit eines Genpools, stirbt die Art aus und gibt Nischen für neue Entwicklungen frei.",
+        "criteria": [
+          "Beide Artbegriffe und ihre jeweiligen Einsatzgrenzen sind korrekt abgegrenzt.",
+          "Aussterben wird schlüssig aus fehlender Voraussicht der Selektion und zu schnellem Umweltwandel begründet.",
+          "Die ökologische Folge (frei werdende Nischen für neue Radiationen) wird benannt."
+        ]
+      }
+    },
+    "figures": ["bf13-synthetische-artbildung"],
+    "lab": "artbildung"
+  },
+  {
+    "id": "bf13-hardy-weinberg",
+    "lb": 4,
+    "tracks": ["ABU"],
+    "bindings": { "ABU": 3 },
+    "title": "Hardy-Weinberg-Gesetz: Ideale und reale Populationen",
+    "period": "B13 LB 3 (ABU) · Evolution",
+    "intro": "Wann findet in einer Population eigentlich KEINE Evolution statt? Genau diese Nullhypothese liefert die Hardy-Weinberg-Gleichung — und macht Evolution rechnerisch messbar.",
+    "paragraphs": [
+      "Betrachtet man ein Gen mit zwei Allelen — einem dominanten Allel A mit der Häufigkeit p und einem rezessiven Allel a mit der Häufigkeit q —, so gilt stets p + q = 1. In einer idealen Population im genetischen Gleichgewicht bleiben sowohl die Allelhäufigkeiten als auch die Genotyphäufigkeiten von Generation zu Generation unverändert. Durch zufällige Paarung (Panmixie) ergeben sich die Anteile der drei Genotypen direkt aus dem binomischen Satz: p² + 2 · p · q + q² = 1, wobei p² den Anteil homozygot Dominanter (AA), 2 · p · q den Anteil Heterozygoter (Aa) und q² den Anteil homozygot Rezessiver (aa) angibt.",
+      "Ein solches Hardy-Weinberg-Gleichgewicht gilt streng nur unter fünf idealisierten Bedingungen: 1. sehr große Population (keine Gendrift), 2. völlig zufällige Paarung (Panmixie, keine sexuelle Selektion), 3. keine Mutationen, 4. kein Genfluss durch Zu- oder Abwanderung (Migration) und 5. keine Selektion (alle Genotypen haben denselben Fortpflanzungserfolg). In der Natur sind nie alle fünf Bedingungen dauerhaft erfüllt — gerade deshalb ist das Gesetz als Vergleichsmaßstab (Nullmodell) so mächtig: Weicht eine reale Population signifikant von den berechneten Werten ab, wirkt mindestens ein Evolutionsfaktor.",
+      "Besonders wertvoll ist die Gleichung für die Humangenetik und Populationsbiologie bei rezessiven Merkmalen oder Erbkrankheiten: Da man am Phänotyp nur den Anteil homozygot Rezessiver (q²) direkt abzählen kann, berechnet man zuerst q = √(q²), anschließend p = 1 − q und schließlich die Häufigkeit der gesunden, unerkannten Merkmalsträger (Konduktoren) als 2 · p · q. So zeigt sich schnell, wie viele rezessive Allele im Genpool „verborgen“ in Heterozygoten weitergegeben werden — weshalb Selektion gegen rezessive Allele bei kleiner Häufigkeit extrem langsam wird."
+    ],
+    "example": "Tritt eine autosomal-rezessive Erbkrankheit bei 1 von 2.500 Neugeborenen auf, gilt q² = 0,0004. Daraus folgt q = √0,0004 = 0,02 (2 %) und p = 1 − 0,02 = 0,98 (98 %). Der Anteil gesunder heterozygoter Überträger beträgt 2 · p · q = 2 · 0,98 · 0,02 = 0,0392 — also rund 3,9 % bzw. fast jede 25. Person!",
+    "takeaway": "Mit p + q = 1 und p² + 2 · p · q + q² = 1 berechnet das Hardy-Weinberg-Gesetz Allel- und Genotypanteile einer idealen Population; Abweichungen in realen Populationen belegen direkt das Wirken von Evolutionsfaktoren.",
+    "sourceIds": ["lehrplan-abu", "hardy"],
+    "quiz": {
+      "question": "In einer idealen Population zeigen 16 % der Individuen das rezessive Merkmal (aa). Wie hoch ist der Anteil der heterozygoten Merkmalsträger (Aa)?",
+      "answer": "48 % (2 · 0,6 · 0,4 = 0,48).",
+      "wrong": [
+        "16 %, da Heterozygote genauso häufig sind wie homozygot Rezessive.",
+        "84 %, weil alle nicht-rezessiven Individuen heterozygot sein müssen."
+      ],
+      "explanation": "Aus q² = 0,16 folgt q = 0,4 und p = 1 − 0,4 = 0,6. Damit beträgt 2 · p · q = 2 · 0,6 · 0,4 = 0,48 (48 %); AA macht p² = 0,36 (36 %) aus."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Bedingungen idealer vs. realer Populationen prüfen",
+      "instruction": "Ordne jede Beobachtung den Bedingungen des Hardy-Weinberg-Gleichgewichts oder der passenden Berechnung zu.",
+      "dataTable": {
+        "title": "Beispielrechnung für q² = 0,04 (4 % rezessiver Phänotyp)",
+        "unit": "Anteil",
+        "rows": [
+          { "label": "Rezessive Allelhäufigkeit q", "value": 0.2 },
+          { "label": "Dominante Allelhäufigkeit p", "value": 0.8 },
+          { "label": "Homozygot Dominant p² (AA)", "value": 0.64 },
+          { "label": "Heterozygot 2 · p · q (Aa)", "value": 0.32 }
+        ],
+        "note": "Kontrolle: 0,64 + 0,32 + 0,04 = 1,00."
+      },
+      "categories": [
+        "Idealbedingung erfüllt",
+        "Verletzung → Evolution aktiv",
+        "Korrekte HW-Folgerung"
+      ],
+      "entries": [
+        {
+          "text": "Unendlich große Population ohne Migration, Mutation, Selektion und mit Panmixie.",
+          "target": 0,
+          "feedback": "Nur wenn alle fünf Bedingungen gelten, bleiben p und q über Generationen konstant."
+        },
+        {
+          "text": "Auf einer kleinen Insel überleben nur 15 Vögel einen Sturm und gründen die nächste Generation.",
+          "target": 1,
+          "feedback": "Die geringe Populationsgröße verletzt das Ideal durch starke zufällige Gendrift."
+        },
+        {
+          "text": "Vögel fressen bevorzugt auffällige homozygot rezessive Falter (aa) vor der Paarung.",
+          "target": 1,
+          "feedback": "Gerichtete Selektion senkt q von Generation zu Generation und bricht das Gleichgewicht."
+        },
+        {
+          "text": "Bei seltenen rezessiven Allelen (q = 0,01) liegen fast alle a-Allele verborgen in Heterozygoten (Aa).",
+          "target": 2,
+          "feedback": "2 · 0,99 · 0,01 = 0,0198 gegenüber q² = 0,0001 — fast 200-mal mehr Träger als Erkrankte."
+        },
+        {
+          "text": "Einwanderung einer Nachbarpopulation mit anderem p-Wert verändert die Allelhäufigkeit.",
+          "target": 1,
+          "feedback": "Migration (Genfluss) verletzt die Bedingung einer geschlossenen Population."
+        }
+      ],
+      "conclusion": "Das Hardy-Weinberg-Gesetz dient als mathematisches Lineal, um Evolution in realen Populationen nachzuweisen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "In einer Population von 1.000 Schnecken im Hardy-Weinberg-Gleichgewicht haben 90 Tiere ein rezessives, ungebändertes Gehäuse (aa). Berechne q, p sowie die erwartete Anzahl homozygot dominanter (AA) und heterozygoter (Aa) Tiere.",
+        "hints": [
+          "Bestimme zuerst q² = 90 / 1.000 = 0,09 und ziehe die Quadratwurzel.",
+          "Rechne anschließend p = 1 − q, p² und 2 · p · q aus und multipliziere mit 1.000."
+        ],
+        "model": "Der Anteil homozygot rezessiver Tiere beträgt q² = 90 / 1.000 = 0,09. Daraus ergibt sich q = √0,09 = 0,3 und p = 1 − 0,3 = 0,7. Der Anteil homozygot dominanter Tiere (AA) liegt bei p² = 0,7² = 0,49 (490 Tiere), der Anteil heterozygoter Tiere (Aa) bei 2 · p · q = 2 · 0,7 · 0,3 = 0,42 (420 Tiere). Gegenprobe: 490 + 420 + 90 = 1.000 Tiere.",
+        "criteria": [
+          "q² = 0,09, q = 0,3 und p = 0,7 sind korrekt berechnet.",
+          "AA = 490 Tiere (49 %) und Aa = 420 Tiere (42 %) sind richtig ermittelt.",
+          "Der Rechenweg ist nachvollziehbar mit Gegenprobe dargestellt."
+        ]
+      },
+      "2": {
+        "prompt": "Erkläre rechnerisch und biologisch, warum ein schädliches rezessives Allel durch natürliche Selektion selbst bei starkem Selektionsdruck kaum jemals vollständig aus einer großen Population verschwindet.",
+        "hints": [
+          "Vergleiche q² und 2 · p · q für einen sehr kleinen Wert wie q = 0,01.",
+          "An welchem Genotyp kann Selektion gegen ein rezessives Merkmal überhaupt ansetzen?"
+        ],
+        "model": "Selektion wirkt nur auf den Phänotyp — also ausschließlich auf homozygot rezessive Individuen (aa, Anteil q²), während heterozygote Träger (Aa, Anteil 2 · p · q) phänotypisch unauffällig bleiben. Ist q bereits klein (z. B. q = 0,01), sind nur q² = 0,0001 (0,01 %) betroffen, während 2 · 0,99 · 0,01 = 0,0198 (fast 2 %) das Allel geschützt weitergeben. Weil nahezu alle rezessiven Allele in Heterozygoten verborgen liegen, verliert die Selektion zunehmend ihre Angriffsfläche.",
+        "criteria": [
+          "Die Schutzfunktion heterozygoter Merkmalsträger (Aa) gegenüber Selektion wird erklärt.",
+          "Ein konkretes Zahlenverhältnis zwischen q² und 2 · p · q bei kleinem q belegt das Argument.",
+          "Die Schlussfolgerung (extrem langsame Abnahme, kein vollständiges Verschwinden) ist klar formuliert."
+        ]
+      }
+    },
+    "figures": ["bf13-hardy-weinberg"],
+    "lab": "hardy_weinberg"
+  },
+  {
+    "id": "bf13-verhalten-soziobiologie",
+    "lb": 4,
+    "tracks": ["ABU"],
+    "bindings": { "ABU": 3 },
+    "title": "Verhaltensbiologie, Soziobiologie, Mimikry und Tierhaltung",
+    "period": "B13 LB 3 (ABU) · Evolution",
+    "intro": "Warum opfert sich eine Honigbiene für ihren Stock, wie täuscht eine harmlose Schwebfliege ihre Fressfeinde, und was verrät die Verhaltensbiologie über artgerechte Tierhaltung?",
+    "paragraphs": [
+      "Tierische Verhaltensweisen lassen sich stets auf zwei komplementären Ebenen erklären: Proximate (unmittelbare) Erklärungen fragen nach dem „Wie?“ — also nach auslösenden Reizen, Hormonen, Nervenverschaltungen oder individuellen Lernerfahrungen (z. B. löst zunehmende Tageslänge im Frühjahr Hormonsignale aus, die den Vogelgesang starten). Ultimate (evolutionäre) Erklärungen fragen nach dem „Wozu?“ — also nach dem Anpassungswert für Überleben und Fortpflanzungserfolg (z. B. sichert der Gesang Revier und Paarungspartner und erhöht so die Fitness). Beide Ebenen widersprechen sich nicht, sondern ergänzen einander.",
+      "Die Soziobiologie untersucht den Anpassungswert sozialer Gruppen und scheinbar selbstlosen Verhaltens (Altruismus): Im Bienenstaat verzichten sterile Arbeiterinnen auf eigene Nachkommen, um die Brut ihrer Königin zu pflegen und den Stock notfalls mit dem Leben zu verteidigen. Über die Verwandtenselektion (Hamilton-Regel: Gesamtfitness = direkte + indirekte Fitness) rechnet sich das: Durch das haplodiploide System (Drohnen haploid aus unbefruchteten Eiern, Weibchen diploid) teilen Vollschwestern im Schnitt 75 % ihrer Gene — mehr als mit eigenen Nachkommen (50 %). Klare Arbeitsteilung, Sexualdimorphismus und bei Wirbeltieren ritualisierte Aggressionskontrolle (Droh- und Demutsgebärden statt tödlicher Kämpfe) vermeiden kostspielige Verletzungen und stabilisieren die Gruppe.",
+      "Auch die Kommunikation zwischen Arten folgt strenger Kosten-Nutzen-Logik — einschließlich raffinierter Signalfälschungen: Bei der Mimese tarnt sich ein Tier als unbelebter Teil der Umwelt (z. B. Stabheuschrecke als Zweig); bei der Mimikry ahmt eine harmlose Art die Warntracht einer wehrhaften Art nach (z. B. Schwebfliege im Wespenkleid). In der Landwirtschaft nutzt man Pheromonfallen (künstliche Sexuallockstoffe), um Schädlinge wie den Apfelwickler gezielt zu überwachen oder die Paarung zu verwirren. Zugleich liefern verhaltensbiologische Befunde (Raumbedarf, Sozialstruktur, Rangordnung, arteigene Reize) sachliche Maßstäbe zur Bewertung von Nutz- und Wildtierhaltung: Beengte Reizarmut führt zu Verhaltensstörungen wie Federpicken oder Stereotypien, während strukturierte, gruppengerechte Haltungsformen arteigenes Verhalten ermöglichen."
+    ],
+    "example": "Ein Wolf unterwirft sich im Rangordnungskampf, indem er sich auf den Rücken legt und seine Kehle zeigt (Demutsgeste). Proximat hemmt dieses Signal die Beißreaktion des Gegners; ultimat spart diese Aggressionskontrolle beiden Tieren Verletzungen und sichert die Jagdfähigkeit des gesamten Rudels.",
+    "takeaway": "Proximate (Wie?) und ultimate (Wozu?) Erklärungen ergänzen sich; Verwandtenselektion erklärt Altruismus im Bienenstaat, Aggressionskontrolle schützt soziale Gruppen, und artgemäße Sozial- und Raumansprüche sind Maßstab für die Bewertung von Tierhaltung.",
+    "sourceIds": ["lehrplan-abu", "lfl"],
+    "quiz": {
+      "question": "Welche Aussage liefert eine ULTIMATE Erklärung für das Warnrufen eines Erdmännchens beim Anblick eines Greifvogels?",
+      "answer": "Durch die Warnung überleben nah verwandte Gruppenmitglieder häufiger und geben gemeinsame Allele weiter (indirekte Fitness).",
+      "wrong": [
+        "Der Anblick der dunklen Silhouette am Himmel löst im Gehirn eine sofortige Adrenalinausschüttung aus.",
+        "Die Kehlkopfmuskulatur spannt sich an und presst Luft durch die Stimmbänder."
+      ],
+      "explanation": "Ultimate Erklärungen benennen den evolutionären Anpassungswert (Fitnessvorteil), während Nerven-, Hormon- und Muskelvorgänge proximate Mechanismen beschreiben."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Verhaltensbiologische Erklärungen und Signalformen unterscheiden",
+      "instruction": "Ordne jedes Beispiel dem passenden Fachkonzept zu.",
+      "categories": [
+        "Proximate Erklärung",
+        "Ultimate Erklärung",
+        "Mimese / Mimikry / Pheromon",
+        "Soziobiologie & Tierhaltung"
+      ],
+      "entries": [
+        {
+          "text": "Steigende Testosteronspiegel im Frühjahr erhöhen die Gesangshäufigkeit eines Buchfinken.",
+          "target": 0,
+          "feedback": "Hormonelle Auslöser erklären unmittelbar, wie das Verhalten im Organismus entsteht (proximat)."
+        },
+        {
+          "text": "Kräftiger Reviergesang schreckt Rivalen ab und steigert den Bruterfolg des Männchens.",
+          "target": 1,
+          "feedback": "Der Fitnessgewinn durch Revier- und Partnererwerb ist der evolutionäre Nutzen (ultimat)."
+        },
+        {
+          "text": "Eine harmlose Schwebfliege trägt das gelb-schwarze Streifenmuster einer wehrhaften Wespe.",
+          "target": 2,
+          "feedback": "Die Nachahmung einer Warntracht durch ein wehrloses Tier nennt man (Bates’sche) Mimikry."
+        },
+        {
+          "text": "Sterile Arbeitsbienen pflegen ihre Schwestern, mit denen sie im Schnitt 75 % der Gene teilen.",
+          "target": 3,
+          "feedback": "Verwandtenselektion (Gesamtfitness) erklärt den evolutionären Vorteil dieses Altruismus."
+        },
+        {
+          "text": "Im Obstbau lenken künstliche Weibchen-Lockstoffe männliche Falter in Kontrollfallen.",
+          "target": 2,
+          "feedback": "Pheromonfallen nutzen Signalfälschung gezielt im integrierten Pflanzenschutz."
+        }
+      ],
+      "conclusion": "Verhaltensbiologie verbindet Evolutionslogik mit praktischen Anwendungen vom Pflanzenschutz bis zum Tierschutz."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre den Unterschied zwischen proximater und ultimater Ursache am Beispiel des Vogelzugs im Herbst und erläutere die Begriffe Mimese und Mimikry an je einem Beispiel.",
+        "hints": [
+          "Welche Rolle spielen Tageslänge und Hormone (proximat) bzw. Nahrungsverfügbarkeit und Überlebenschance (ultimat)?",
+          "Unterscheide Tarnung als Umweltbestandteil von Nachahmung einer Warntracht."
+        ],
+        "model": "Proximat lösen abnehmende Tageslängen im Herbst hormonelle Umstellungen und innere Zugunruhe aus, die den Aufbruch des Vogels steuern. Ultimat sichert der Zug ins wärmere Winterquartier Nahrung und Überleben bis zur nächsten Brutsaison und erhöht damit den Fortpflanzungserfolg. Bei der Mimese tarnt sich ein Tier als unbelebtes Objekt der Umgebung (z. B. Stabheuschrecke als Zweig), während bei der Mimikry eine ungefährliche Art das Warnsignal einer gefährlichen Art nachahmt (z. B. Schwebfliege ahmt Wespe nach).",
+        "criteria": [
+          "Proximate und ultimate Erklärung des Vogelzugs sind sauber getrennt.",
+          "Mimese ist korrekt definiert und mit einem passenden Beispiel belegt.",
+          "Mimikry ist korrekt abgegrenzt und mit einem passenden Beispiel belegt."
+        ]
+      },
+      "2": {
+        "prompt": "Bewerte auf Grundlage soziobiologischer Erkenntnisse (Rangordnung, Aggressionskontrolle, Sozialstruktur), warum eine reizarme, sehr enge Einzel- oder Massenhaltung bei sozialen Nutz- oder Wildtieren (z. B. Schweinen oder Wölfen im Gehege) problematisch ist, und nenne zwei Verbesserungsmaßnahmen.",
+        "hints": [
+          "Welche Funktion haben Ausweichdistanz, Beschäftigung und stabile Gruppen für die Aggressionskontrolle?",
+          "Welche Verhaltensstörungen zeigen an, dass Haltungsbedingungen den arteigenen Ansprüchen widersprechen?"
+        ],
+        "model": "Soziale Wirbeltiere wie Schweine oder Wölfe besitzen angeborene Verhaltensprogramme für Erkundung, soziale Bindung und ritualisierte Aggressionskontrolle, die ausreichende Ausweichdistanzen und Rückzugsmöglichkeiten verlangen. Fehlen Platz, Struktur und Beschäftigung, greifen Demuts- und Ausweichsignale ins Leere: Dauerstress, Rangordnungskämpfe, Schwanzbeißen oder stereotype Bewegungsabläufe treten auf. Verbesserungen sind erstens strukturierte, ausreichend große Gehege bzw. Ställe mit Rückzugs- und Funktionsbereichen sowie zweitens stabiles Gruppenmanagement und arteigenes Beschäftigungsmaterial (z. B. Stroh, Wühlmöglichkeiten).",
+        "criteria": [
+          "Der Zusammenhang zwischen Platz-/Strukturmangel und versagender Aggressionskontrolle ist erklärt.",
+          "Typische Verhaltensstörungen als Indikator nicht artgerechter Haltung sind benannt.",
+          "Zwei konkrete, biologisch begründete Verbesserungsmaßnahmen sind formuliert."
+        ]
+      }
+    },
+    "figures": ["bf13-verhalten-soziobiologie"]
+  },
+  {
+    "id": "bf13-evolution-mensch",
+    "lb": 4,
+    "tracks": ["ABU"],
+    "bindings": { "ABU": 3 },
+    "title": "Evolution des Menschen: Aufrechter Gang und kulturelle Evolution",
+    "period": "B13 LB 3 (ABU) · Evolution",
+    "intro": "Der Mensch stammt nicht vom heutigen Schimpansen ab, sondern teilt mit ihm vor etwa sechs bis sieben Millionen Jahren gemeinsame Vorfahren — und der aufrechte Gang veränderte den gesamten Körperbau.",
+    "paragraphs": [
+      "Im natürlichen System gehört der Mensch (Homo sapiens) zu den Primaten und bildet gemeinsam mit Schimpansen, Bonobos, Gorillas und Orang-Utans die Familie der Menschenaffen (Hominidae). Molekulare Daten (über 98 % DNA-Übereinstimmung mit Schimpansen) und afrikanische Fossilfunde belegen keinen geradlinigen Marsch, sondern einen stark verzweigten Stammbaum mit mehreren gleichzeitig lebenden Homininen-Arten: frühe aufrecht gehende Formen wie Australopithecus afarensis („Lucy“, vor ca. 3,2 Mio. Jahren, kleines Gehirn um 450 cm³), erste Werkzeugnutzer wie Homo habilis, der weit verbreitete Homo erectus (Feuernutzung, Auswanderung aus Afrika), der eiszeitangepasste Neandertaler (Homo neanderthalensis) und schließlich der anatomisch moderne Homo sapiens (entstanden in Afrika vor rund 300.000 Jahren, Ausbreitung über alle Kontinente, „Out-of-Africa“-Modell).",
+      "Die Entwicklung des dauerhaft aufrechten Gangs (Bipedie) stand zeitlich deutlich vor der starken Gehirnvergrößerung und brachte tiefgreifende Skelettumbauten mit sich: Beim Menschen liegt das Hinterhauptsloch zentral unter dem Schädel (statt hinten), die Wirbelsäule ist doppelt S-förmig gekrümmt (Stoßdämpfung statt C-Bogen), das Becken ist kurz und schüsselförmig (Tragen der Eingeweide statt lang und schmal), die Oberschenkel stehen X-förmig leicht nach innen (Körperschwerpunkt über der Standfläche), der Fuß besitzt ein elastisches Längs- und Quergewölbe mit nicht opponierbarer Großzehe (Standfuß statt Greiffuß), und der Kiefer ist parabolisch mit kleinen Eckzähnen (statt U-förmig mit Eckzahnlücke/Diastema). Hypothesen zur Entstehung der Bipedie diskutieren unter anderem bessere Übersicht und geringere Sonnenbestrahlung in der Savanne, energieeffiziente Fortbewegung über weite Strecken sowie das Freiwerden der Hände zum Tragen von Nahrung, Jungtieren und Werkzeugen.",
+      "Die befreiten Hände mit präzisem opponierbarem Daumen, das stark gewachsene Großhirn (ca. 1.350–1.450 cm³) und die Entwicklung differenzierter Sprache machten eine neue Form der Anpassung möglich: die kulturelle Evolution. Wissen, Werkzeuge, Landwirtschaft, Medizin und Schrift werden nicht über Gene, sondern durch Lernen und Tradition innerhalb einer Generation weitergegeben — tausendfach schneller als biologische Mutation und Selektion. Dennoch bleibt der Mensch Teil der Natur und unterliegt weiterhin laufender biologischer Evolution (z. B. Laktosetoleranz im Erwachsenenalter, Anpassung an große Höhen oder Krankheitserreger)."
+    ],
+    "example": "Vergleicht man Schimpanse, Australopithecus und Homo sapiens, zeigt Australopithecus ein charakteristisches Mosaik: schüsselförmiges Becken und zentrales Hinterhauptsloch für den aufrechten Gang, aber noch eine geringe Gehirnkapazität von rund 450 cm³ — ein direkter Beleg dafür, dass die Bipedie dem großen Gehirn vorausging.",
+    "takeaway": "Aufrechter Gang (doppelte S-Wirbelsäule, Schüsselbecken, Standfuß, zentrales Hinterhauptsloch) ging der Gehirnvergrößerung voraus; Sprache, Werkzeuggebrauch und kulturelle Evolution beschleunigten die menschliche Ausbreitung, ohne die biologische Evolution zu beenden.",
+    "sourceIds": ["lehrplan-abu", "fachprofil"],
+    "quiz": {
+      "question": "Welche Kombination anatomischer Merkmale kennzeichnet den dauerhaft aufrechten Gang des Menschen im Vergleich zum Schimpansen?",
+      "answer": "Doppelt S-förmige Wirbelsäule, schüsselförmiges Becken, zentrales Hinterhauptsloch und gewölbter Standfuß.",
+      "wrong": [
+        "C-förmige Wirbelsäule, langes schmales Becken, weit hinten liegendes Hinterhauptsloch und Greiffuß.",
+        "U-förmiger Kiefer mit ausgeprägtem Diastema und dauerhaft vergrößerte Eckzähne."
+      ],
+      "explanation": "Diese vier Skelettanpassungen bringen den Schwerpunkt über die Füße, federn Stöße ab, stützen die inneren Organe und balancieren den Schädel auf der Wirbelsäule."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Merkmale von Menschenaffe, Australopithecus und Homo sapiens vergleichen",
+      "instruction": "Ordne jedes Merkmal bzw. jede Entwicklung der passenden Gruppe zu.",
+      "categories": [
+        "Menschenaffe (z. B. Schimpanse)",
+        "Australopithecus (Mosaikform)",
+        "Homo sapiens",
+        "Kulturelle Evolution"
+      ],
+      "entries": [
+        {
+          "text": "Greiffuß mit abspreizbarer Großzehe, C-förmige Wirbelsäule und U-förmiger Kiefer mit Diastema.",
+          "target": 0,
+          "feedback": "Typische Skelettanpassung an Klettern und Knöchelgang beim Schimpansen."
+        },
+        {
+          "text": "Aufrechter Gang (Schüsselbecken, zentrales Hinterhauptsloch), aber noch kleines Gehirn um 450 cm³.",
+          "target": 1,
+          "feedback": "Australopithecus belegt, dass sich die Bipedie Millionen Jahre vor dem großen Gehirn entwickelte."
+        },
+        {
+          "text": "Hohe gewölbte Stirn, parabolischer Kiefer ohne Diastema und Hirnvolumen um 1.400 cm³.",
+          "target": 2,
+          "feedback": "Kombination aus vollständigem Standfuß-Skelett und stark vergrößertem Großhirn."
+        },
+        {
+          "text": "Weitergabe von Werkzeugtechnik, Sprache, Schrift und Medizin durch Lernen statt über Keimzellen.",
+          "target": 3,
+          "feedback": "Kulturelle Evolution verläuft nicht-genetisch und ungleich schneller als biologische Evolution."
+        },
+        {
+          "text": "Entwicklung moderner Agrartechnik und Schutzimpfungen verändert die Überlebensbedingungen drastisch.",
+          "target": 3,
+          "feedback": "Kulturelle Neuerungen verändern auch die Selektionsbedingungen für den Menschen selbst."
+        }
+      ],
+      "conclusion": "Biologische und kulturelle Evolution greifen beim Menschen eng ineinander — er bleibt dennoch fest im Stammbaum der Natur verankert."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Nenne vier anatomische Veränderungen am Skelett, die mit dem Übergang zum aufrechten Gang verbunden sind, und begründe jeweils ihren mechanischen Nutzen.",
+        "hints": [
+          "Wähle aus Schädel, Wirbelsäule, Becken, Oberschenkelstellung und Fußbau.",
+          "Verknüpfe jede Form direkt mit Gleichgewicht, Stoßdämpfung oder Gewichtsverteilung."
+        ],
+        "model": "Erstens rückte das Hinterhauptsloch zentral unter den Schädel, sodass der Kopf im Gleichgewicht auf der Wirbelsäule ruht. Zweitens dämpft die doppelt S-förmige Wirbelsäule Stöße beim Gehen und Laufen federnd ab. Drittens trägt das breite, schüsselförmige Becken das Gewicht der Bauchorgane und bietet Halt für die Gesäßmuskulatur. Viertens bildet das Fußgewölbe mit anliegender Großzehe einen stabilen, federnden Stand- und Abrollfuß.",
+        "criteria": [
+          "Vier konkrete Skelettmerkmale des aufrechten Gangs sind korrekt benannt.",
+          "Für jedes Merkmal ist der biomechanische Vorteil verständlich erklärt.",
+          "Der Vergleich zur Ausgangsform (z. B. C-Wirbelsäule oder Greiffuß) wird deutlich."
+        ]
+      },
+      "2": {
+        "prompt": "Diskutiere zwei Hypothesen zur Entstehung des aufrechten Gangs und begründe, warum der Mensch trotz hoch entwickelter kultureller Evolution weiterhin biologischen Evolutionsprozessen unterliegt.",
+        "hints": [
+          "Nenne Vorteile wie freie Hände (Tragen/Werkzeug), Energiesparen oder Thermoregulation/Übersicht.",
+          "Denke an aktuelle genetische Anpassungen wie Laktosetoleranz, Höhenanpassung oder Immunvarianten."
+        ],
+        "model": "Zur Entstehung der Bipedie diskutiert die Forschung unter anderem das Freiwerden der Hände zum Transport von Nahrung, Jungtieren und Werkzeugen sowie die geringere direkte Sonneneinstrahlung und den niedrigen Energieverbrauch beim dauerhaften Laufen in offeneren Savannenlandschaften. Obwohl kulturelle Evolution (Kleidung, Technik, Medizin) viele klassische Umweltgefahren abmildert, bleibt die biologische Evolution aktiv: Mutationen entstehen fortlaufend, und Beispiele aus den letzten Jahrtausenden wie die Ausbreitung der Laktosetoleranz bei milchwirtschaftenden Kulturen oder genetische Anpassungen an große Höhen und Infektionserreger zeigen, dass sich der menschliche Genpool weiterhin wandelt.",
+        "criteria": [
+          "Zwei wissenschaftlich anerkannte Hypothesen zur Bipedie sind nachvollziehbar erläutert.",
+          "Der Unterschied zwischen kultureller und biologischer Evolution wird klar herausgearbeitet.",
+          "Das Fortbestehen biologischer Evolution beim Menschen wird an mindestens einem konkreten Beispiel belegt."
+        ]
+      }
+    },
+    "figures": ["bf13-evolution-mensch"]
+  }
+]
