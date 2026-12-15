@@ -105,6 +105,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Künstliche Intelligenz, Informatik und Technologie 11 Fachoberschule (LehrplanPLUS Bayern, gültig ab Schuljahr 2026/27) | [`kit-fos-11/`](kit-fos-11/) | Built by Pages on merge | `zam-academy:kit-fos-11` |
 | Wirtschaft 11 Fachoberschule (LehrplanPLUS Bayern, BWL gültig ab 2026/27 und VWL, Ausbildungsrichtung W) | [`wirtschaft-fos-11/`](wirtschaft-fos-11/) | Built by Pages on merge | `zam-academy:wirtschaft-fos-11` |
 | Wirtschaft 12 Fachoberschule (LehrplanPLUS Bayern, BWL gültig ab 2027/28 und VWL, Ausbildungsrichtung W; [coverage](docs/wirtschaft-fos-12-coverage.md)) | [`wirtschaft-fos-12/`](wirtschaft-fos-12/) | Built by Pages on merge | `zam-academy:wirtschaft-fos-12` |
+| Wirtschaft 13 Fachoberschule (LehrplanPLUS Bayern, BwR bis 2027/28 und BWL ab 2028/29 umschaltbar, dazu VWL, Ausbildungsrichtung W; [coverage](docs/wirtschaft-fos-13-coverage.md)) | [`wirtschaft-fos-13/`](wirtschaft-fos-13/) | Built by Pages on merge | `zam-academy:wirtschaft-fos-13` |
 | Wirtschaft 12 Berufsoberschule (LehrplanPLUS Bayern, BWL gültig ab 2027/28 und VWL, Ausbildungsrichtung W; [coverage](docs/wirtschaft-bos-12-coverage.md)) | [`wirtschaft-bos-12/`](wirtschaft-bos-12/) | Built by Pages on merge | `zam-academy:wirtschaft-bos-12` |
 | Geschichte 11 Fachoberschule (LehrplanPLUS Bayern, alle Ausbildungsrichtungen) | [`geschichte-fos-11/`](geschichte-fos-11/) | Built by Pages on merge | `zam-academy:geschichte-fos-11` |
 | Deutsch 11 Fachoberschule (LehrplanPLUS Bayern, gültig ab Schuljahr 2026/27; [coverage](docs/deutsch-fos-11-coverage.md)) | [`deutsch-fos-11/`](deutsch-fos-11/) | Built by Pages on merge | `zam-academy:deutsch-fos-11` |
@@ -360,6 +361,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # KIT 11 Fachoberschule: cd kit-fos-11 (dev server on :5364)
 # Wirtschaft 11 Fachoberschule: cd wirtschaft-fos-11 (dev server on :5366)
 # Wirtschaft 12 Fachoberschule: cd wirtschaft-fos-12 (dev server on :5400)
+# Wirtschaft 13 Fachoberschule: cd wirtschaft-fos-13 (dev server on :5417)
 # Wirtschaft 12 Berufsoberschule: cd wirtschaft-bos-12 (dev server on :5403)
 # Informatik 12 Berufsoberschule: cd informatik-bos-12 (dev server on :5407)
 # Geschichte 11 Fachoberschule: cd geschichte-fos-11 (dev server on :5367)
@@ -878,6 +880,17 @@ Zelle hat 35 Atome und 70 Karten; es gibt keine alten `de-by`-FOS-Zellen in ZAM,
 also deklariert sie keine `replaces` und kein `retired_items`. Lehrkraftprüfung
 und Lehrervideos bleiben offen (`version: "0.0"`). Siehe
 [Lehrplan-Abgleich und Bestand](docs/wirtschaft-fos-11-coverage.md).
+
+The [Wirtschaft 13 Fachoberschule package](wirtschaft-fos-13/) covers both
+profile subjects of the Ausbildungsrichtung Wirtschaft (W) in grade 13 and lets
+learners switch between the two BWL curricula: BwR 13 (valid until 2027/28, the
+default) and BWL 13 (from 2028/29), each with VWL 13. It has 58 lessons (46 and
+52 per plan), 34 labs, 32 two-level exercise generators, a formula sheet that
+follows the ISB Merkhilfe and 174 linked ZAM cards. `check-curriculum.mjs`
+verifies 59 verbatim competence rows in both directions (20 BwR, 24 BWL, 15 VWL).
+ZAM has no legacy `de-by` cell for this subject and school type. Teacher review
+and teacher videos remain open (`version: "0.0"`). See
+[curriculum coverage](docs/wirtschaft-fos-13-coverage.md).
 
 The [Physik 12 Gymnasium package](physik-gymnasium-12/) covers both Anforderungsniveaus of the Bavarian LehrplanPLUS Gymnasium curriculum (excluding Biophysik) across 42 lessons in four Lernbereiche: `21` shared core lessons for `gA` (`LB 1`–`LB 3`) plus `21` `eA`-only extensions and experimental methods (`LB 4`), covering static electric/magnetic fields, Coulomb regression, RC/RL/LC differential equations, particle trajectories and relativity, Hall effect, induction, damped/forced oscillations, AC phasors and filters, dipole/Maxwell radiation, polarization, double-slit/grating/single-slit/Bragg diffraction, X-ray bremsstrahlung, the EM spectrum, everyday EMF evaluation, and measurement uncertainty. It provides `42` live SVG models, `38` two-level calculation generators, `42` workshops, an experiment notebook (`4` `gA` / `10` `eA` tasks, `physik_gym12_academy_progress_v1`), and `126` linked ZAM cards (`21` trackless atoms = `63` cards + `21` atoms with `track: "eA"` = `63` cards). Its [coverage matrix](physik-gymnasium-12/coverage.json) verifies all `64` verbatim LehrplanPLUS rows (`20` `gA` + `44` `eA`, `0` not found); [`replaces-de-by.json`](physik-gymnasium-12/replaces-de-by.json) (`status: "approved"`, `approved: "2026-12-09"`) maps all `20` items across the `5` adjacent legacy `de-by` cells (`3` A replaced in `cell.json`, `0` B, `17` C kept active without `retired_items`, verified via `validate-migration.mjs`). Teacher review and teacher videos remain open (`version: "0.0"`). See [curriculum coverage and legacy inventory](docs/physik-gymnasium-12-coverage.md).
 
