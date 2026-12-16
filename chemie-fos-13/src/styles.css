@@ -2239,47 +2239,23 @@ code {
 .lab-exergon { fill: var(--lab-fill-ok); stroke: var(--lab-ok); stroke-width: 1.6; }
 .lab-endergon { fill: var(--lab-fill-b); stroke: var(--lab-b); stroke-width: 1.6; }
 
-/* ─── Chemie 13 Fachoberschule: Etappen-Akzente (LB 1–5), Hero-Banner & Schaubild ─ */
+/* ─── Chemie 13 Fachoberschule: Etappen-Akzente (LB 1–4), Hero-Banner & Schaubild ─ */
 
 [data-lb="1"] {
-  --stage-hue: 175;
   --accent: #0f766e;
   --accent-soft: #ccfbf1;
 }
 [data-lb="2"] {
-  --stage-hue: 221;
   --accent: #1d4ed8;
   --accent-soft: #dbeafe;
 }
 [data-lb="3"] {
-  --stage-hue: 152;
   --accent: #047857;
   --accent-soft: #d1fae5;
 }
 [data-lb="4"] {
-  --stage-hue: 265;
   --accent: #6d28d9;
   --accent-soft: #ede9fe;
-}
-[data-lb="5"] {
-  --stage-hue: 22;
-  --accent: #c2410c;
-  --accent-soft: #ffedd5;
-}
-[data-lb="6"] {
-  --stage-hue: 196;
-  --accent: #0369a1;
-  --accent-soft: #e0f2fe;
-}
-[data-lb="7"] {
-  --stage-hue: 332;
-  --accent: #be185d;
-  --accent-soft: #fce7f3;
-}
-[data-lb="8"] {
-  --stage-hue: 42;
-  --accent: #a16207;
-  --accent-soft: #fef3c7;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -2299,22 +2275,6 @@ code {
     --accent: #c084fc;
     --accent-soft: #2e1065;
   }
-  :root:not([data-theme="light"]) [data-lb="5"] {
-    --accent: #fb923c;
-    --accent-soft: #7c2d12;
-  }
-  :root:not([data-theme="light"]) [data-lb="6"] {
-    --accent: #38bdf8;
-    --accent-soft: #0c4a6e;
-  }
-  :root:not([data-theme="light"]) [data-lb="7"] {
-    --accent: #f472b6;
-    --accent-soft: #831843;
-  }
-  :root:not([data-theme="light"]) [data-lb="8"] {
-    --accent: #facc15;
-    --accent-soft: #713f12;
-  }
 }
 
 :root[data-theme="dark"] [data-lb="1"] {
@@ -2332,22 +2292,6 @@ code {
 :root[data-theme="dark"] [data-lb="4"] {
   --accent: #c084fc;
   --accent-soft: #2e1065;
-}
-:root[data-theme="dark"] [data-lb="5"] {
-  --accent: #fb923c;
-  --accent-soft: #7c2d12;
-}
-:root[data-theme="dark"] [data-lb="6"] {
-  --accent: #38bdf8;
-  --accent-soft: #0c4a6e;
-}
-:root[data-theme="dark"] [data-lb="7"] {
-  --accent: #f472b6;
-  --accent-soft: #831843;
-}
-:root[data-theme="dark"] [data-lb="8"] {
-  --accent: #facc15;
-  --accent-soft: #713f12;
 }
 
 .lab-guide { stroke: var(--lab-ink); stroke-width: 1.5; }

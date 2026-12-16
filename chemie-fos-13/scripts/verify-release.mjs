@@ -8,6 +8,17 @@ const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const name = "ZAM-Academy-Chemie-13-FOS";
 const zip = join(root, "release", `${name}-offline.zip`);
 const html = readFileSync(join(root, "dist/index.html"));
+// Verify the actual stage colours in the light, system dark and explicit dark rules.
+const css = readFileSync(join(root, "src/styles.css"), "utf8");
+const palettes = [1, 2, 3, 4].map((lb) => {
+  const pattern = new RegExp(String.raw`\[data-lb="${lb}"\]\s*\{[^}]*?--accent:\s*([^;]+)`, "g");
+  const colors = Array.from(css.matchAll(pattern), (match) => match[1]);
+  assert.equal(colors.length, 3);
+  return colors;
+});
+for (const theme of [0, 1, 2]) {
+  assert.equal(new Set(palettes.map((colors) => colors[theme])).size, 4);
+}
 assert.deepEqual(
   execFileSync("unzip", ["-p", zip, `${name}/${name}.html`]),
   html,

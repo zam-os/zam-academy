@@ -7,7 +7,6 @@ export const BIO = stage(
   "Biomoleküle",
   "Vom Fett zum Protein, in ABU auch zu Tensiden",
   STAGE_ICONS.bindung,
-  "#b53e65",
   [
     {
       id: "ester",

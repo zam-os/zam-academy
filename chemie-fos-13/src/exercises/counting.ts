@@ -26,7 +26,9 @@ export function counting(id: string): ExerciseGenerator {
       const field = withSlips(numberField("Anzahl", answer), [
         fat ? (transfer ? 3 * n : n) : chains * n,
         fat
-          ? "Zähle die drei veresterten Positionen je Glyceringerüst."
+          ? transfer
+            ? "Jedes Fettmolekül liefert drei Fettsäureanionen. Teile die Anzahl der Anionen durch 3."
+            : "Zähle die drei veresterten Positionen je Glyceringerüst."
           : "Zähle die Zwischenräume. In jeder Kette bleibt ein Ende frei.",
       ]);
       return {

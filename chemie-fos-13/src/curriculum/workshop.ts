@@ -121,7 +121,6 @@ export function stage(
   title: string,
   subtitle: string,
   iconSvg: string,
-  accent: string,
   topics: Topic[],
 ): Stage {
   return {
@@ -132,9 +131,8 @@ export function stage(
     subtitle,
     iconSvg,
     icon: "⚗",
-    accent,
     badgeTitle: title,
-    lehrplanLabel: `C13 LB ${lb} · T und ABU`,
+    lehrplanLabel: (track) => `C13 LB ${lb} · ${track === "alle" ? "T und ABU" : track}`,
     lessons: topics.map((t, index) => {
       const parts = t.cases.map(([label, symbol, result, why], i) => ({
         label,

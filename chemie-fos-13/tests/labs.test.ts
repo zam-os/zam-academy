@@ -87,3 +87,17 @@ it("reproduces the examples and distinguishes elastic and plastic responses", ()
   expect(read("netze", { links: 0, phase: 2 }).form).toBe("bleibend verformt");
   expect(read("netze", { links: 1, phase: 2 }).form).toBe("Ausgangsform");
 });
+
+it("shows partial recovery of the thermoplastic only after unloading", () => {
+  const lab = ALL_LESSONS.find((l) => l.id === "netze")!.lab;
+  const widths = [0, 1, 2].map((phase) => {
+    const v = { links: 0, phase };
+    const r = computeReadouts(lab, v);
+    expect(r.form).toBe(["Ausgangsform", "gedehnt", "bleibend verformt"][phase]);
+    expect(reachedGoals(lab, v).some((g) => g.id === "flow")).toBe(phase === 2);
+    const svg = lab.view!.render(v, r);
+    return Number(svg.match(/scale\(([\d.]+) 1\)/)![1]);
+  });
+  expect(widths[1]).toBeGreaterThan(widths[2]);
+  expect(widths[2]).toBeGreaterThan(widths[0]);
+});

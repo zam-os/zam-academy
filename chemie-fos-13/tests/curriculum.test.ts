@@ -47,11 +47,11 @@ describe("The two LehrplanPLUS paths (T & ABU)", () => {
     }
   });
 
-  it("keeps all 36 lessons, stage accents, deep links and typography distinct", () => {
+  it("keeps all 36 lessons, stage numbers, deep links and typography distinct", () => {
     expect(ALL_LESSONS).toHaveLength(36);
     expect(STAGES).toHaveLength(4);
     expect(new Set(ALL_LESSONS.map((l) => l.id)).size).toBe(36);
-    expect(new Set(STAGES.map((s) => s.accent)).size).toBe(STAGES.length);
+    expect(STAGES.map((stage) => stage.stageNumber)).toEqual([1, 2, 3, 4]);
     expect(continuationLesson("emulsion", "T").id).toBe(lessonsForTrack("T")[0].id);
     expect(continuationLesson("pla", "ABU").id).toBe("pla");
     expect(stageNumberForTrack("aromaten", "T")).toBe(4);
@@ -87,4 +87,12 @@ it("requires all three goals, the quick check and three correct tasks on each le
   expect(isLessonComplete(p, lesson)).toBe(true);
   p.labGoals[lesson.id].pop();
   expect(isLessonComplete(p, lesson)).toBe(false);
+});
+
+it("labels the selected path and the combined overview", () => {
+  for (const stage of STAGES) {
+    expect(stage.lehrplanLabel("T")).toBe(`C13 LB ${stage.lb} · T`);
+    expect(stage.lehrplanLabel("ABU")).toBe(`C13 LB ${stage.lb} · ABU`);
+    expect(stage.lehrplanLabel("alle")).toBe(`C13 LB ${stage.lb} · T und ABU`);
+  }
 });

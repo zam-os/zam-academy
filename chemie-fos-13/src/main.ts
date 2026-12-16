@@ -370,7 +370,7 @@ class ChemieApp {
           <span class="stage-icon" aria-hidden="true">${stage.iconSvg}</span>
           <div>
             <h3>${ordinal ? `Etappe ${ordinal}` : "Etappe"}: ${esc(stage.title)}</h3>
-            <p>${esc(stage.subtitle)} · <span class="muted">${esc(stage.lehrplanLabel)}</span></p>
+            <p>${esc(stage.subtitle)} · <span class="muted">${esc(stage.lehrplanLabel(optional ? "ABU" : filter))}</span></p>
           </div>
           <div class="stage-progress">
             <strong>${progressLabel}</strong>
@@ -997,7 +997,7 @@ class ChemieApp {
           .map(
             (stage) => `
           <section class="stage-card" data-lb="${stage.stageNumber}">
-            <header class="stage-head"><span class="stage-icon" aria-hidden="true">${stage.iconSvg}</span><div><h3>Etappe ${stageNumberForTrack(stage.id, filter) ?? stage.stageNumber}: ${esc(stage.title)}</h3><p class="muted">${esc(stage.lehrplanLabel)}</p></div></header>
+            <header class="stage-head"><span class="stage-icon" aria-hidden="true">${stage.iconSvg}</span><div><h3>Etappe ${stageNumberForTrack(stage.id, filter) ?? stage.stageNumber}: ${esc(stage.title)}</h3><p class="muted">${esc(stage.lehrplanLabel(filter))}</p></div></header>
             <table class="formula-table">
               <thead><tr><th>Begriff / Formel</th><th>Größen &amp; Bedeutung</th><th>Lektion</th></tr></thead>
               <tbody>

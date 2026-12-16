@@ -7,7 +7,6 @@ export const ARBEITEN = stage(
   "Wie Chemiker denken und arbeiten",
   "Vom Etikett zur begründeten Entscheidung",
   STAGE_ICONS.arbeiten,
-  "#087e90",
   [
     {
       id: "sicherheit",

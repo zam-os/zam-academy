@@ -7,7 +7,6 @@ export const POLYMERE = stage(
   "Polymere",
   "Ketten entwerfen und Werkstoffe auswählen",
   STAGE_ICONS.kohlenwasserstoffe,
-  "#8652c0",
   [
     {
       id: "netze",

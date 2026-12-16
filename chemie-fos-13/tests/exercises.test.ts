@@ -92,3 +92,20 @@ describe("All exercise generators across varied seeds and both levels", () => {
     });
   }
 });
+
+it.each(["ester", "seife"])("%s explains the inverse count at level 2", (id) => {
+  const generator = ALL_LESSONS.find((l) => l.id === id)!.exercises.find(
+    (g) => g.id === id + "-bilanz",
+  )!;
+  for (const level of [1, 2] as const) {
+    const task = generator.make(createRng(42), level);
+    const given = task.prompt.match(/\d+/)![0];
+    const result = checkTask(task, [given]);
+    expect(result.status).toBe("wrong");
+    expect(wrongAnswerHint(task, result)).toContain(
+      level === 2 ? "Teile die Anzahl der Anionen durch 3" : "drei veresterten Positionen",
+    );
+    const count = level === 2 ? Number(given) / 3 : Number(given) * 3;
+    expect(checkTask(task, [String(count)]).status).toBe("correct");
+  }
+});

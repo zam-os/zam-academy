@@ -52,6 +52,20 @@ export function balance(): LabDefinition {
   };
 }
 
+// Illustrative widths relative to the unloaded specimen. The softened
+// thermoplastic recovers part of the strain when the load is removed.
+function specimen(links: number, phase: number) {
+  if (phase === 1) {
+    return [
+      { form: "gedehnt", scale: 1.65 },
+      { form: "stark gedehnt", scale: 1.55 },
+      { form: "kaum gedehnt", scale: 1.04 },
+    ][links];
+  }
+  if (phase === 2 && links === 0) return { form: "bleibend verformt", scale: 1.45 };
+  return { form: "Ausgangsform", scale: 1 };
+}
+
 export function network(): LabDefinition {
   return {
     kind: "netze",
@@ -87,16 +101,7 @@ export function network(): LabDefinition {
         key: "form",
         label: "Form",
         emphasis: true,
-        compute: (v) =>
-          v.phase === 0
-            ? "Ausgangsform"
-            : v.links === 0
-              ? "bleibend verformt"
-              : v.phase === 2
-                ? "Ausgangsform"
-                : v.links === 1
-                  ? "stark gedehnt"
-                  : "kaum gedehnt",
+        compute: (v) => specimen(v.links, v.phase).form,
       },
     ],
     goals: [
@@ -118,8 +123,7 @@ export function network(): LabDefinition {
     ],
     view: {
       render: ({ links, phase }, r) => {
-        const scale =
-          phase === 0 ? 1 : links === 0 ? 1.45 : phase === 2 ? 1 : links === 1 ? 1.55 : 1.04;
+        const { scale } = specimen(links, phase);
         return `<svg role="img" aria-label="${r.type}, ${r.form}" class="lab-svg" viewBox="0 0 240 86">
       <rect x="55" y="4" width="130" height="56" fill="none" stroke="currentColor" stroke-dasharray="3 3"/>
       <g transform="translate(120 0) scale(${scale} 1) translate(-75 0)">${scene("netze", links, "")}</g>

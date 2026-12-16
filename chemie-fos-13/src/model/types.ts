@@ -203,10 +203,9 @@ export interface Stage {
   icon: string;
   /** Clean inline SVG badge (32×32) rendered in both light and dark themes. */
   iconSvg: string;
-  accent: string;
   badgeTitle: string;
   /** The Lernbereich this stage covers, e.g. "C13 LB 2 (T · ABU): Biomoleküle". */
-  lehrplanLabel: string;
+  lehrplanLabel: (track: Track | "alle") => string;
   lb: number;
   lessons: Lesson[];
 }

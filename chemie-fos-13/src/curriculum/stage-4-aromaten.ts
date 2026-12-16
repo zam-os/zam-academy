@@ -7,7 +7,6 @@ export const AROMATEN = stage(
   "Stoffe mit delokalisierten Elektronensystemen",
   "Vom Orbital zur Reaktion am Ring",
   STAGE_ICONS.atombau,
-  "#b35813",
   [
     {
       id: "benzol",
