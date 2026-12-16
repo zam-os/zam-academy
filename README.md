@@ -111,6 +111,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Geschichte 11 Fachoberschule (LehrplanPLUS Bayern, alle Ausbildungsrichtungen) | [`geschichte-fos-11/`](geschichte-fos-11/) | Built by Pages on merge | `zam-academy:geschichte-fos-11` |
 | Deutsch 11 Fachoberschule (LehrplanPLUS Bayern, gültig ab Schuljahr 2026/27; [coverage](docs/deutsch-fos-11-coverage.md)) | [`deutsch-fos-11/`](deutsch-fos-11/) | Built by Pages on merge | `zam-academy:deutsch-fos-11` |
 | Deutsch 12 Fachoberschule (LehrplanPLUS Bayern, gültig ab Schuljahr 2027/28; [coverage](docs/deutsch-fos-12-coverage.md)) | [`deutsch-fos-12/`](deutsch-fos-12/) | Built by Pages on merge | `zam-academy:deutsch-fos-12` |
+| German, grade 13 Fachoberschule (Bavarian LehrplanPLUS, both editions, [coverage](docs/deutsch-fos-13-coverage.md)) | [`deutsch-fos-13/`](deutsch-fos-13/) | Built by Pages on merge | `zam-academy:deutsch-fos-13` |
 | Deutsch 12 Berufsoberschule (LehrplanPLUS Bayern, gültig ab Schuljahr 2027/28; [coverage](docs/deutsch-bos-12-coverage.md)) | [`deutsch-bos-12/`](deutsch-bos-12/) | Built by Pages on merge | `zam-academy:deutsch-bos-12` |
 | Französisch 11 Fachoberschule (LehrplanPLUS Bayern, Grundkurs und Aufbaukurs F12/11; [coverage](docs/franzoesisch-fos-11-coverage.md)) | [`franzoesisch-fos-11/`](franzoesisch-fos-11/) | Built by Pages on merge | `zam-academy:franzoesisch-fos-11` |
 | Grade 12 French, Bavarian Fachoberschule (four course paths; [coverage](docs/franzoesisch-fos-12-coverage.md)) | [`franzoesisch-fos-12/`](franzoesisch-fos-12/) | Built by Pages on merge | `zam-academy:franzoesisch-fos-12` |
@@ -371,6 +372,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Geschichte 11 Fachoberschule: cd geschichte-fos-11 (dev server on :5367)
 # Deutsch 11 Fachoberschule: cd deutsch-fos-11 (dev server on :5368)
 # Deutsch 12 Fachoberschule: cd deutsch-fos-12 (dev server on :5406)
+# German, grade 13 Fachoberschule: cd deutsch-fos-13 (dev server on :5418)
 # Deutsch 12 Berufsoberschule: cd deutsch-bos-12 (dev server on :5410)
 # Französisch 11 Fachoberschule: cd franzoesisch-fos-11 (dev server on :5369)
 # Grade 12 French, Fachoberschule: cd franzoesisch-fos-12 (dev server on :5408)
@@ -501,7 +503,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Politik und Gesellschaft 12 Fachoberschule: cd politik-fos-12 (dev server on :5396)
 # Informatik 12 Fachoberschule: cd informatik-fos-12 (dev server on :5401)
 # Informatik 13 Fachoberschule: cd informatik-fos-13 (dev server on :5416)
-# Französisch 13 Fachoberschule: cd franzoesisch-fos-13 (dev server on :5418)
+# Französisch 13 Fachoberschule: cd franzoesisch-fos-13 (dev server on :5419)
 # Grade 9 Biology Gymnasium: cd biologie-gymnasium-9 (dev server on :5326)
 # Biologie 10 Gymnasium: cd biologie-gymnasium-10 (dev server on :5348)
 # Biologie 12 Gymnasium: cd biologie-gymnasium-12 (dev server on :5384)
