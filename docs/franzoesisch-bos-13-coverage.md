@@ -27,8 +27,8 @@ Die Matrix `franzoesisch-bos-13/coverage.json` umfasst alle vier Pläne im Origi
 
 Die byte-exakten HTML-Snapshots liegen unter `franzoesisch-bos-13/tests/fixtures/curriculum-*.html`.
 
-- **152 Zeilen** sind `implemented` (Leseverstehen, Schreiben, schriftliche Sprachmittlung, Grammatik, Wortschatz, Text-/Bildanalyse, Selbstkorrektur und Methoden).
-- **79 Zeilen** sind `supported` (echtes Hör- und Hörsehverstehen, mündliche Interaktion/Aussprache, mündliche Sprachmittlung, reale Begegnungen/Gestik, Gruppenprozesse und eigenständige Quellenrecherche). Die App bereitet diese Kompetenzen mit Transkript, Entdeckerbild, Textfall, Kriterien und Musterlösung vor, ersetzt aber weder Tonaufnahmen noch echte Gespräche im Unterricht.
+- **147 Zeilen** sind `implemented` (Leseverstehen, Schreiben, Grammatik inkl. Pronomen `y`/`en`, Partizipangleichung und doppelte Objektpronomen, Wortschatz, Text-/Bildanalyse, Selbstkorrektur und Methoden).
+- **84 Zeilen** sind `supported` (echtes Hör- und Hörsehverstehen, mündliche Interaktion/Aussprache, Sprachmittlung mit mündlichem Anteil, Textplanung/-gestaltung mit mündlichem Anteil, reale Begegnungen/Gestik, Gruppenprozesse und eigenständige Quellenrecherche). Die App deckt bei gemischten Zeilen den schriftlichen bzw. strategischen Teil ab und bereitet rein mündliche Kompetenzen mit Transkript, Entdeckerbild, Textfall, Kriterien und Musterlösung vor; Tonaufnahmen, mündliche Übertragung und freie Gespräche bleiben im Unterricht.
 
 ## Lernpfad und ZAM-Zelle
 

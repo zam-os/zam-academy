@@ -8,7 +8,7 @@ export const S2A_FORMEN_ZEITEN: LessonDraft[] = [
       "Um Personen, Arbeitsbedingungen und Abläufe präzise zu vergleichen und zu bewerten, unterscheidest du sicher zwischen veränderlichem Adjektiv und unveränderlichem Adverb.",
     paragraphs: [
       "**Adjektive** beziehen sich auf Nomen und passen sich in Genus und Numerus an. Im Komparativ stehen « plus / aussi / moins + Adjektiv + que » (« Cette solution est plus rapide que l’autre »), im Superlativ « le / la / les plus (moins) + Adjektiv » (« la méthode la plus efficace »). Achtung bei Sonderformen: « bon → meilleur(e)(s) → le/la/les meilleur(e)(s) ».",
-      "**Adverbien** auf « -ment » beziehen sich auf Verben, Adjektive oder ganze Sätze und bleiben unveränderlich. Bildung: meist weibliche Adjektivform + « -ment » (« clair → claire → clairement »); bei Adjektiven auf Vokal direkt an die maskuline Form (« poli → poliment », « vrai → vraiment »); bei « -ant / -ent » zu « -amment / -emment » (« courant → couramment », « récent → récemment »). Unregelmäßig: « bon → bien », « mauvais → mal », « meilleur → mieux ».",
+      "**Adverbien** auf « -ment » beziehen sich auf Verben, Adjektive oder ganze Sätze und bleiben unveränderlich. Bildung: meist weibliche Adjektivform + « -ment » (« clair → claire → clairement »); bei Adjektiven auf Vokal direkt an die maskuline Form (« poli → poliment », « vrai → vraiment »); bei « -ant / -ent » zu « -amment / -emment » (« courant → couramment », « récent → récemment ») — wichtige Ausnahmen auf « -ent » folgen jedoch der weiblichen Form: **« lent → lentement »** und **« présent → présentement »**. Unregelmäßig: « bon → bien », « mauvais → mal », « meilleur → mieux ».",
       "Zur **Stellung des Adverbs**: Kurze, häufige Adverbien (« bien », « mal », « beaucoup », « déjà », « souvent ») stehen im einfachen Tempus nach dem Verb und im zusammengesetzten Tempus zwischen Hilfsverb und Partizip (« Elle a bien préparé le dossier »). Längere Adverbien auf « -ment » sowie Orts- und Zeitadverbien stehen meist hinter dem Partizip oder am Satzanfang.",
     ],
     diagram: {
@@ -43,7 +43,7 @@ export const S2A_FORMEN_ZEITEN: LessonDraft[] = [
       },
       {
         term: "Adverbe en -ment",
-        text: "Unveränderliches Adverb: weibliche Form + « -ment » (« lentement »), nach Vokal maskulin + « -ment » (« vraiment »), « -ant/-ent » → « -amment/-emment ».",
+        text: "Unveränderliches Adverb: weibliche Form + « -ment » (« clair → clairement »), nach Vokal maskulin + « -ment » (« vraiment »), « -ant/-ent » → « -amment/-emment » (Ausnahmen: « lent → lentement », « présent → présentement »).",
       },
       {
         term: "Place de l’adverbe",
@@ -368,7 +368,7 @@ export const S2A_FORMEN_ZEITEN: LessonDraft[] = [
     casework: {
       title: "Kurzbericht über eine Mitarbeiterbefragung",
       story:
-        "Eine Statistik zeigt: 25 % der Befragten fahren mit dem Zug zur Arbeit, 50 % mit dem Fahrrad oder Bus und 0 % sind völlig unzufrieden. Ein Mitschüler formuliert: « Un quart vont en train, un demi utilisent le vélo ou le bus, et personne est totalement mécontent. Il n’a manqué rien dans l’enquête. »",
+        "Eine Statistik zeigt: 25 % der Befragten fahren mit dem Zug zur Arbeit, 50 % mit dem Fahrrad oder Bus und 0 % sind völlig unzufrieden. Ein Mitschüler formuliert: « Un quart des personnes interrogées vont en train, un demi utilisent le vélo ou le bus, et personne est totalement mécontent. Il n’a manqué rien dans l’enquête. »",
       steps: [
         {
           question: "Wie muss « un demi utilisent … » für 50 % der Befragten verbessert werden?",
@@ -391,14 +391,14 @@ export const S2A_FORMEN_ZEITEN: LessonDraft[] = [
           explanation: "Auch als Subjekt braucht « personne » das « ne / n’ » und ein Verb im Singular.",
         },
         {
-          question: "Wie lautet der letzte Satz « Il n’a manqué rien » im passé composé richtig?",
+          question: "Wie lautet der letzte Satz « Il n’a manqué rien » (gemeint: ‚Es hat nichts gefehlt‘) im passé composé richtig?",
           options: [
-            "« Rien n’a manqué dans l’enquête. » (oder « Il n’a rien manqué … »)",
+            "« Rien n’a manqué dans l’enquête. »",
             "« Il n’a manqué personne dans l’enquête. »",
             "« Il a rien manqué dans l’enquête. »",
           ],
           answer: 0,
-          explanation: "« rien » steht entweder als Subjekt mit « n’ » am Anfang oder vor dem Partizip.",
+          explanation: "Für ‚Es hat nichts gefehlt‘ steht « Rien » als Subjekt mit « n’ » am Satzanfang: « Rien n’a manqué dans l’enquête. » (« Il n’a rien manqué » hieße ‚Er hat nichts verpasst‘.)",
         },
       ],
       verdict:
@@ -494,7 +494,7 @@ export const S2A_FORMEN_ZEITEN: LessonDraft[] = [
           "Baue « Personne n’… » und « Rien n’… » (oder « On n’a rien … ») korrekt ein.",
         ],
         model:
-          "Dans notre classe de BOS 13, nous avons réalisé une petite enquête sur les trajets quotidiens. La moitié des élèves, soit 50 pour cent, viennent en bus ou en train. Un quart utilisent la voiture et un autre quart choisissent le vélo. En revanche, personne ne vient à pied parce que les distances sont trop longues. Jusqu’ici, l’école n’a rien modifié aux horaires du matin.",
+          "Dans notre classe de BOS 13, nous avons réalisé une petite enquête sur les trajets quotidiens. La moitié des élèves, soit 50 pour cent, viennent en bus ou en train. Un quart des élèves utilisent la voiture et un autre quart choisit le vélo. En revanche, personne ne vient à pied parce que les distances sont trop longues. Jusqu’ici, l’école n’a rien changé aux horaires du matin.",
         criteria: [
           "Alle Zahlenwerte (50 %, 25 %, 25 %) sind mit « la moitié » / « un quart » korrekt dargestellt.",
           "« personne ne » und « ne … rien » sind grammatisch fehlerfrei verwendet.",

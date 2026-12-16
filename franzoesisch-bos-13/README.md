@@ -35,5 +35,5 @@ npm run build
 npm run package:zip
 ```
 
-Lokaler Dev-Server: `npm run dev` (Port `5420`).
+Lokaler Dev-Server: `npm run dev` (Port `5421`).
 Lehrplanabgleich und Altbestandsprüfung: siehe [`../docs/franzoesisch-bos-13-coverage.md`](../docs/franzoesisch-bos-13-coverage.md).

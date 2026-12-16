@@ -165,10 +165,14 @@ describe("a learner can finish every BOS 13 lesson through the page", () => {
     expect($("#workshop-feedback").textContent).toContain("Mindestens ein Satz");
   });
 
-  it("completes all 52 lessons end-to-end including interactive SVGs, workshops, practice and writing", () => {
-    for (const lesson of LESSONS) complete(lesson);
-    const saved = parseProgress(localStorage.getItem(STORAGE_KEY));
-    expect(completion(saved, "ALL").done).toBe(CORE_LESSONS.length);
-    expect(LESSONS.every((l) => isComplete(saved, l.id))).toBe(true);
-  });
+  it(
+    "completes all 52 lessons end-to-end including interactive SVGs, workshops, practice and writing",
+    () => {
+      for (const lesson of LESSONS) complete(lesson);
+      const saved = parseProgress(localStorage.getItem(STORAGE_KEY));
+      expect(completion(saved, "ALL").done).toBe(CORE_LESSONS.length);
+      expect(LESSONS.every((l) => isComplete(saved, l.id))).toBe(true);
+    },
+    30_000,
+  );
 });

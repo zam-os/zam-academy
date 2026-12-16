@@ -7,7 +7,7 @@ export default defineConfig({
   base: "/franzoesisch-bos-13/",
   plugins: [viteSingleFile()],
   server: {
-    port: 5420,
+    port: 5421,
     strictPort: true,
     open: false,
   },
