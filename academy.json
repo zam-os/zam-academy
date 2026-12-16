@@ -2216,6 +2216,29 @@
       "desc": "Französisch in der 12. Klasse der Berufsoberschule nach allen vier offiziellen LehrplanPLUS-BOS-12-Plänen (Grundkurs IW, Aufbaukurs IW, AHR und Fortgeführt 12/13): 75 Lektionen mit Kommunikation, Basis- und Aufbaugrammatik, Wortschatz, Wirtschaftssektoren, Gesundheit, Zeit- und Selbstmanagement, Francophonie und Textarbeit. Jede Lektion verbindet interaktives Schaubild, Werkstatt, Textfall, Schnellcheck und zwei Schreibniveaus mit 150 ZAM-Karten."
     },
     {
+      "id": "franzoesisch-bos-13",
+      "app": "franzoesisch-bos-13",
+      "version": "0.0",
+      "title": "Französisch 13",
+      "fach": "franzoesisch",
+      "grade": 13,
+      "school": "bos",
+      "zweige": "Grundkurs IW (G), Aufbaukurs IW (A), Wahlpflichtfach AHR und Fortgeführt 12/13 (F)",
+      "lessons": 52,
+      "cards": 104,
+      "lang": ["de", "fr"],
+      "gebiete": [
+        "Kommunikative Fertigkeiten",
+        "Grammatik",
+        "Wortschatz",
+        "Interkulturelle Kompetenzen",
+        "Text- und Medienkompetenzen",
+        "Methodische Kompetenzen",
+        "Themengebiete"
+      ],
+      "desc": "Französisch in der 13. Klasse der Berufsoberschule nach allen vier offiziellen LehrplanPLUS-BOS-13-Plänen (Grundkurs IW, Aufbaukurs IW, AHR und Fortgeführt 12/13): 52 Lektionen zu Kommunikation, Oberstufengrammatik (subjonctif, conditionnel, si-Sätze, voix passive, gérondif, participe présent, mise en relief, indirekte Rede), Wortschatz, Frankophonie, Medienanalyse und Themengebieten — mit interaktiven SVG-Entdeckerbildern, Live-Werkstätten, zwei Übungsstufen und 104 ZAM-Karten."
+    },
+    {
       "id": "mathematik-fos-12",
       "app": "mathematik-fos-12",
       "version": "0.1",

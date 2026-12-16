@@ -1,0 +1,3072 @@
+{
+  "schema": 1,
+  "checked": "2026-12-16",
+  "curriculum": {
+    "G": "https://www.lehrplanplus.bayern.de/fachlehrplan/bos/13/franzoesisch/franzoesisch_grundkurs",
+    "A": "https://www.lehrplanplus.bayern.de/fachlehrplan/bos/13/franzoesisch/franzoesisch_aufbaukurs",
+    "AHR": "https://www.lehrplanplus.bayern.de/fachlehrplan/bos/13/franzoesisch/franzoesisch_ahr",
+    "F": "https://www.lehrplanplus.bayern.de/fachlehrplan/bos/13/franzoesisch/franzoesisch_fortgefuehrt"
+  },
+  "curriculum_file": {
+    "G": "tests/fixtures/curriculum-grundkurs.html",
+    "A": "tests/fixtures/curriculum-aufbaukurs.html",
+    "AHR": "tests/fixtures/curriculum-ahr.html",
+    "F": "tests/fixtures/curriculum-fortgefuehrt.html"
+  },
+  "curriculum_sha256": {
+    "G": "668c83e1431aa3592681f84535bb7d2406a15edeacb6822fbcccf1aeb6455719",
+    "A": "0761cecaa3e12c1a743e875ed0a4f824cca08cc93183fa70a1680fdfb42b4583",
+    "AHR": "28dceba230ae8f5d90cc9e6579361b83022ebdaac4075c427a3ae7a41fb31561",
+    "F": "12581b6cee39110cc3ab5be7958dec406ba8c36b0b4ba4868a24e9c9760d0426"
+  },
+  "school_type": "bos",
+  "grade": 13,
+  "subject": "franzoesisch",
+  "tracks": {
+    "G": "Französisch Grundkurs 13 (Pflichtfach IW)",
+    "A": "Französisch Aufbaukurs 13 (Pflichtfach IW)",
+    "AHR": "Französisch 13 (AHR)",
+    "F": "Französisch fortgeführt 12 und 13 (erweiterndes Wahlpflichtfach)"
+  },
+  "core_lessons": 52,
+  "optional_lessons": [],
+  "scope_note": "Deckt alle vier offiziellen LehrplanPLUS-Pläne für Französisch in Jahrgangsstufe 13 der Berufsoberschule (Bayern) ab: Grundkurs (Pflichtfach IW), Aufbaukurs (Pflichtfach IW), AHR und fortgeführt 12/13 (erweiterndes Wahlpflichtfach). 52 Lektionen bilden alle 231 wörtlichen Zeilen (213 Kompetenzerwartungen und 18 Themeninhalte) ab; auf reale Ton-, Sprech-, Begegnungs- oder Gruppenpraxis angewiesene Zeilen sind ehrlich als supported markiert.",
+  "rows": [
+    {
+      "track": "G",
+      "code": "G-1.1.1.1",
+      "unit": "1.1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "verstehen, je nach Situation und (Hör‑)Absicht global oder im Detail, längere und etwas komplexere Äußerungen und Gespräche zu vertrauten allgemeinen sowie beruflichen Themenbereichen (siehe Themengebiete) mit teils unbekanntem, aber erschließbarem Wortschatz, wenn deutlich artikulierte Standardsprache gesprochen wird und die Möglichkeit zu wiederholtem Hören bzw. Nachfragen besteht.",
+      "lessons": [
+        "frbos13-hoeren-global-detail"
+      ],
+      "status": "supported",
+      "evidence": "„Hör- und Hörsehverstehen: global und im Detail“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "G",
+      "code": "G-1.1.1.2",
+      "unit": "1.1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "entnehmen gezielt wesentliche Informationen aus längeren, klar strukturierten Gesprächen, Äußerungen und audiovisuellem Material (z. B. Podcast, Videoclip, Filmausschnitt, Nachrichten, Werbespot, Reisebericht, Reportage), um Standardsituationen des privaten sowie beruflichen Alltags (z. B. Interview, Smalltalk, Telefongespräch, einfache Diskussion, Grußwort, Kurzvortrag, Präsentation von Arbeitsergebnissen) zu bewältigen.",
+      "lessons": [
+        "frbos13-hoeren-beruf-medien"
+      ],
+      "status": "supported",
+      "evidence": "„Hör- und Hörsehtexte im Beruf handlungsorientiert nutzen“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "G",
+      "code": "G-1.1.1.3",
+      "unit": "1.1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "nutzen die gehörten Informationen als Basis für situationsangemessenes Handeln, z. B. Erstellen einer Notiz, Weitergabe von Informationen.",
+      "lessons": [
+        "frbos13-hoeren-beruf-medien"
+      ],
+      "status": "supported",
+      "evidence": "„Hör- und Hörsehtexte im Beruf handlungsorientiert nutzen“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "G",
+      "code": "G-1.1.2.1",
+      "unit": "1.1.2",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "verstehen global sowie im Detail längere und etwas komplexere Texte, die auch unbekanntes, aber größtenteils erschließbares Sprachmaterial enthalten, zu vertrauten allgemeinen sowie beruflichen Themenbereichen (siehe Themengebiete).",
+      "lessons": [
+        "frbos13-lesen-global-detail"
+      ],
+      "status": "implemented",
+      "evidence": "„Längere Texte global, selektiv und im Detail lesen“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "G",
+      "code": "G-1.1.2.2",
+      "unit": "1.1.2",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "entnehmen Texten aus der alltäglichen privaten sowie beruflichen Lebenswelt (z. B. Korrespondenz, Werbematerial, Bericht, Zeitungsartikel, Statistik, Internetauftritt), je nach Situation und Leseabsicht, gezielt Informationen.",
+      "lessons": [
+        "frbos13-lesen-global-detail"
+      ],
+      "status": "implemented",
+      "evidence": "„Längere Texte global, selektiv und im Detail lesen“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "G",
+      "code": "G-1.1.2.3",
+      "unit": "1.1.2",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "erkennen Argumente, Meinungen und Schlussfolgerungen in klar strukturierten Texten (z. B. persönlicher Erfahrungsbericht, Zeitungsartikel, Leserbrief, Kommentar) und nutzen diese zur eigenen Meinungsbildung.",
+      "lessons": [
+        "frbos13-lesen-argumente-exzerpt"
+      ],
+      "status": "implemented",
+      "evidence": "„Argumente, Meinungen und Schlussfolgerungen auswerten“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "G",
+      "code": "G-1.1.2.4",
+      "unit": "1.1.2",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "nutzen gelesene Informationen als Basis für Entscheidungen und Handlungen, z. B. Ausfüllen von Formularen, Anfertigen von Notizen, Weitergabe von Informationen.",
+      "lessons": [
+        "frbos13-lesen-argumente-exzerpt"
+      ],
+      "status": "implemented",
+      "evidence": "„Argumente, Meinungen und Schlussfolgerungen auswerten“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "G",
+      "code": "G-1.1.3.1",
+      "unit": "1.1.3",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "beteiligen sich aktiv an Gesprächen in Situationen des privaten sowie beruflichen Alltags (z. B. Smalltalk, unkomplizierte Telefongespräche, Empfang von Kunden und Besuchern) und wenden dabei je nach Situation und Gesprächspartner passende sprachliche Mittel (z. B. geeignete Höflichkeitsformen, Anrede, Verwendung von Du- und Sie-Formen) an.",
+      "lessons": [
+        "frbos13-sprechen-alltag-beruf"
+      ],
+      "status": "supported",
+      "evidence": "„Gespräche im Alltag und Beruf souverän führen“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "G",
+      "code": "G-1.1.3.2",
+      "unit": "1.1.3",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "berichten in zusammenhängenden Sätzen über Interessen, Erfahrungen und Sachverhalte, z. B. über Gewohnheiten, Reisen, Schule, Beruf, Praktikum, Mediennutzung, aktuelle Ereignisse (siehe Themengebiete).",
+      "lessons": [
+        "frbos13-sprechen-alltag-beruf"
+      ],
+      "status": "supported",
+      "evidence": "„Gespräche im Alltag und Beruf souverän führen“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "G",
+      "code": "G-1.1.3.3",
+      "unit": "1.1.3",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "tauschen im Gespräch Meinungen und Informationen zu bekannten Themen (siehe Themengebiete) aus und begründen dabei ihren eigenen Standpunkt.",
+      "lessons": [
+        "frbos13-sprechen-diskussion-interview"
+      ],
+      "status": "supported",
+      "evidence": "„Standpunkte begründen und im Vorstellungsgespräch überzeugen“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "G",
+      "code": "G-1.1.3.4",
+      "unit": "1.1.3",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "drücken in Gesprächen Gefühle und Wünsche aus und formulieren Ratschläge. Dabei gehen sie auch auf die Aussagen anderer Sprecher ein.",
+      "lessons": [
+        "frbos13-sprechen-diskussion-interview"
+      ],
+      "status": "supported",
+      "evidence": "„Standpunkte begründen und im Vorstellungsgespräch überzeugen“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "G",
+      "code": "G-1.1.3.5",
+      "unit": "1.1.3",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "geben in einem Interview, beispielsweise im Rahmen eines Vorstellungsgesprächs, konkrete Auskünfte zu ihrer Person, ihren Fähigkeiten und beruflichen Erfahrungen.",
+      "lessons": [
+        "frbos13-sprechen-diskussion-interview"
+      ],
+      "status": "supported",
+      "evidence": "„Standpunkte begründen und im Vorstellungsgespräch überzeugen“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "G",
+      "code": "G-1.1.3.6",
+      "unit": "1.1.3",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "setzen geeignete Redemittel zum Beginnen, Aufrechterhalten und Beenden von Gesprächen ein.",
+      "lessons": [
+        "frbos13-sprechen-alltag-beruf"
+      ],
+      "status": "supported",
+      "evidence": "„Gespräche im Alltag und Beruf souverän führen“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "G",
+      "code": "G-1.1.3.7",
+      "unit": "1.1.3",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "halten zu einem breiteren Spektrum von Themen (z. B. aktuelle Ereignisse; Länder, Sehenswürdigkeiten, Regionen und Städte; Unternehmen, Personen und Organisationen) weitgehend frei und mithilfe ausgewählter Medien eine vorbereitete, kurze, adressatengerechte Präsentation.",
+      "lessons": [
+        "frbos13-sprechen-praesentation-phonetik"
+      ],
+      "status": "supported",
+      "evidence": "„Präsentieren sowie Aussprache und Intonation sichern“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "G",
+      "code": "G-1.1.3.8",
+      "unit": "1.1.3",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "wenden die Aussprache- und Intonationsregeln der Standardsprache auch bei unbekannten Wörtern, die bekannten Aussprachemustern folgen, weitgehend sicher an.",
+      "lessons": [
+        "frbos13-sprechen-praesentation-phonetik"
+      ],
+      "status": "supported",
+      "evidence": "„Präsentieren sowie Aussprache und Intonation sichern“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "G",
+      "code": "G-1.1.3.9",
+      "unit": "1.1.3",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "artikulieren und betonen Wörter und Sätze im Allgemeinen klar, verständlich und an zielsprachlichen Standards orientiert.",
+      "lessons": [
+        "frbos13-sprechen-praesentation-phonetik"
+      ],
+      "status": "supported",
+      "evidence": "„Präsentieren sowie Aussprache und Intonation sichern“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "G",
+      "code": "G-1.1.4.1",
+      "unit": "1.1.4",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "verfassen logisch strukturierte, zusammenhängende Texte für den privaten sowie beruflichen Alltag (z. B. private und formelle Briefe und E-Mails, Blog-Einträge, formelles Bewerbungsschreiben, Lebenslauf, Erfahrungsberichte, detaillierte Beschreibungen, Flyer) zu vertrauten Themen (siehe Themengebiete).",
+      "lessons": [
+        "frbos13-schreiben-korrespondenz-text"
+      ],
+      "status": "implemented",
+      "evidence": "„Strukturierte Texte für Beruf und Alltag verfassen“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "G",
+      "code": "G-1.1.4.2",
+      "unit": "1.1.4",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "geben in ihren Texten Sachinformationen detailliert oder zusammenfassend wieder, drücken ihre Gefühle differenziert aus und äußern und begründen ihre eigene Meinung auch zu kulturellen Angeboten, z. B. Musik, Film, Theater, Literatur. Sie stellen vertraute Themen (siehe Themengebiete) auch abwägend dar.",
+      "lessons": [
+        "frbos13-schreiben-stellungnahme-norm"
+      ],
+      "status": "implemented",
+      "evidence": "„Abwägend Stellung nehmen, Orthographie und Zeichensetzung“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall, zweistufigen Übungsrunden und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "G",
+      "code": "G-1.1.4.3",
+      "unit": "1.1.4",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "halten sich an Textkonventionen, z. B. Betreffzeile und Grußfloskeln in privaten und formellen Briefen und E-Mails, Formulierungen für Einleitungen und Schlussgedanken in erzählenden, beschreibenden und kommentierenden Texten. Sie verwenden dafür ein erweitertes Repertoire an sprachlichen Mitteln.",
+      "lessons": [
+        "frbos13-schreiben-korrespondenz-text"
+      ],
+      "status": "implemented",
+      "evidence": "„Strukturierte Texte für Beruf und Alltag verfassen“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "G",
+      "code": "G-1.1.4.4",
+      "unit": "1.1.4",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "schreiben orthographisch korrekt und wenden die wichtigsten Regeln der Zeichensetzung an.",
+      "lessons": [
+        "frbos13-schreiben-stellungnahme-norm"
+      ],
+      "status": "implemented",
+      "evidence": "„Abwägend Stellung nehmen, Orthographie und Zeichensetzung“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall, zweistufigen Übungsrunden und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "G",
+      "code": "G-1.1.5.1",
+      "unit": "1.1.5",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "vermitteln in Standardsituationen des privaten sowie beruflichen Alltags (z. B. Smalltalk, Empfang von Besuchern und Kunden, Terminvereinbarung, Interview, Dienstleistungsgespräch, Klärung von Missverständnissen und Problemen auf Reisen), indem sie die relevanten Gesprächsinhalte sinngemäß, ggf. zusammenfassend oder vereinfachend, in der jeweils anderen Sprache mündlich wiedergeben.",
+      "lessons": [
+        "frbos13-sprachmittlung-alltag-medien"
+      ],
+      "status": "supported",
+      "evidence": "„Mündlich und schriftlich sinngemäß sprachmitteln“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "G",
+      "code": "G-1.1.5.2",
+      "unit": "1.1.5",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "kompensieren bei der Sprachmittlung sprachliche Defizite durch Umschreibungen und die Verwendung von Synonymen und Antonymen.",
+      "lessons": [
+        "frbos13-sprachmittlung-alltag-medien"
+      ],
+      "status": "supported",
+      "evidence": "„Mündlich und schriftlich sinngemäß sprachmitteln“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "G",
+      "code": "G-1.1.5.3",
+      "unit": "1.1.5",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "übertragen je nach Anforderung der Situation mündlich oder schriftlich die relevanten Inhalte von längeren und etwas komplexeren Texten (z. B. journalistische Texte, Ton- und Filmbeträge, Korrespondenz, Informations- bzw. Werbematerial und Internetauftritte von Institutionen, Organisationen sowie Unternehmen) sinngemäß, ggf. zusammenfassend, in die jeweils andere Sprache.",
+      "lessons": [
+        "frbos13-sprachmittlung-alltag-medien"
+      ],
+      "status": "supported",
+      "evidence": "„Mündlich und schriftlich sinngemäß sprachmitteln“: Die App übt die schriftliche Sprachmittlung, Inhaltsauswahl und Adressatenorientierung mit Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe; die reale mündliche Übertragung in Gesprächssituationen bleibt im Unterricht."
+    },
+    {
+      "track": "G",
+      "code": "G-1.2.1.1",
+      "unit": "1.2.1",
+      "lb": 3,
+      "kind": "expectation",
+      "competence": "verfügen über einen ausreichend großen Wortschatz und idiomatische Wendungen, um die genannten kommunikativen Aktivitäten des privaten sowie beruflichen Alltags und die ausgewiesenen Themen (siehe Themengebiete) sprachlich zu bewältigen.",
+      "lessons": [
+        "frbos13-wortschatz-beruf-gesellschaft",
+        "frbos13-wortbildung-faux-amis"
+      ],
+      "status": "implemented",
+      "evidence": "„Themenwortschatz und idiomatische Wendungen für Alltag und Beruf“, „Wortbildung, Wortfamilien und falsche Freunde (faux amis)“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall, zweistufigen Übungsrunden und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "G",
+      "code": "G-1.2.1.2",
+      "unit": "1.2.1",
+      "lb": 3,
+      "kind": "expectation",
+      "competence": "verwenden in der Kommunikation (z. B. mit Freunden, Kollegen, Vorgesetzten) Formulierungen und feste Wendungen situations- und adressatengerecht.",
+      "lessons": [
+        "frbos13-register-wendungen"
+      ],
+      "status": "implemented",
+      "evidence": "„Sprachebenen und Wendungen situations- und adressatengerecht wählen“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall, zweistufigen Übungsrunden und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "G",
+      "code": "G-1.2.1.3",
+      "unit": "1.2.1",
+      "lb": 3,
+      "kind": "expectation",
+      "competence": "lösen wortschatzbedingte Kommunikationsprobleme mit geeigneten Umschreibungs-und Kompensationsstrategien, z. B. Paraphrasieren, Verwendung von Synonymen, Antonymen und Hyperonymen.",
+      "lessons": [
+        "frbos13-umschreiben-kompensation"
+      ],
+      "status": "implemented",
+      "evidence": "„Wortschatzlücken schließen: Paraphrase, Synonyme, Antonyme und Hyperonyme“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall, zweistufigen Übungsrunden und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "G",
+      "code": "G-1.2.2.1",
+      "unit": "1.2.2",
+      "lb": 2,
+      "kind": "expectation",
+      "competence": "setzen Personen, Gegenstände, Orte, Sachverhalte und Tätigkeiten zueinander in Beziehung, vergleichen sowie werten sie und geben Mengen an: Adjektiv (Vergleich und Steigerung) Adverb (Bildung, Stellung, Steigerung) Verneinung mit ne … rien , ne … personne Relativpronomen dont, ce qui, ce que Bruchzahlen und Prozente",
+      "lessons": [
+        "frbos13-adjektiv-adverb",
+        "frbos13-verneinung-mengen",
+        "frbos13-relativpronomen-dont-ce"
+      ],
+      "status": "implemented",
+      "evidence": "„Adjektiv (Steigerung) und Adverb (Bildung, Stellung, Steigerung)“, „Verneinung mit ne … rien / ne … personne sowie Bruchzahlen und Prozente“, „Relativpronomen: dont, ce qui, ce que und Präposition + lequel“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall, zweistufigen Übungsrunden und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "G",
+      "code": "G-1.2.2.2",
+      "unit": "1.2.2",
+      "lb": 2,
+      "kind": "expectation",
+      "competence": "stellen zeitliche und logische Bezüge zwischen Handlungen und Zuständen bzw. Gewohnheiten her: weitere regelmäßige und unregelmäßige Verben Zeiten: imparfait, plus-que-parfait, futur simple",
+      "lessons": [
+        "frbos13-verben-zeiten-imparfait-futur",
+        "frbos13-plus-que-parfait"
+      ],
+      "status": "implemented",
+      "evidence": "„Verben im Zusammenhang: imparfait und futur simple“, „Vorzeitigkeit ausdrücken: das plus-que-parfait“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall, zweistufigen Übungsrunden und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "G",
+      "code": "G-1.2.2.3",
+      "unit": "1.2.2",
+      "lb": 2,
+      "kind": "expectation",
+      "competence": "sprechen über bereits Genanntes und vermeiden Wiederholungen: Pronomen y und en",
+      "lessons": [
+        "frbos13-pronomen-y-en"
+      ],
+      "status": "implemented",
+      "evidence": "„Wiederholungen vermeiden: die Pronomen y und en“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall, zwei Übungsstufen und Schreibaufgaben."
+    },
+    {
+      "track": "G",
+      "code": "G-1.2.2.4",
+      "unit": "1.2.2",
+      "lb": 2,
+      "kind": "expectation",
+      "competence": "äußern Wünsche und Zweifel, geben Ratschläge, drücken Gefühle aus, formulieren Hypothesen und Bedingungen: conditionnel présent conditionnel du passé subjonctif présent (nach gebräuchlichen Ausdrücken) Bedingungssatz Typ 1, 2 und 3",
+      "lessons": [
+        "frbos13-conditionnel-present-passe",
+        "frbos13-bedingungssaetze-1-2-3",
+        "frbos13-subjonctif-present"
+      ],
+      "status": "implemented",
+      "evidence": "„Conditionnel présent und conditionnel du passé“, „Bedingungssätze mit si: Typ 1, Typ 2 und Typ 3“, „Gefühle, Wünsche, Zweifel und Notwendigkeit: der subjonctif présent“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall, zweistufigen Übungsrunden und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "G",
+      "code": "G-2.1",
+      "unit": "2",
+      "lb": 4,
+      "kind": "expectation",
+      "competence": "nutzen ihr Wissen über französischsprachige Länder (z. B. zu Politik, Geschichte, Kultur, Wirtschaft, länderspezifischen und regionalen Besonderheiten, Bildungssystem und Arbeitswelt) in relevanten Situationen, z. B. zur Kommunikation, zur Einordnung neuer Informationen und aktueller Ereignisse, zu vertiefendem Wissenserwerb.",
+      "lessons": [
+        "frbos13-frankophonie-orientierung"
+      ],
+      "status": "implemented",
+      "evidence": "„Orientierungswissen über französischsprachige Länder gezielt nutzen“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "G",
+      "code": "G-2.2",
+      "unit": "2",
+      "lb": 4,
+      "kind": "expectation",
+      "competence": "nehmen Gemeinsamkeiten und Unterschiede in der privaten und beruflichen Lebenswelt in Deutschland und in französischsprachigen Ländern bewusst wahr (z. B. hinsichtlich Arbeitsalltag, Berufsleben, Freizeitverhalten, Lebensentwürfen) und akzeptieren diese.",
+      "lessons": [
+        "frbos13-lebenswelt-vergleich"
+      ],
+      "status": "implemented",
+      "evidence": "„Lebens- und Arbeitswelten in Deutschland und der Frankophonie vergleichen“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "G",
+      "code": "G-2.3",
+      "unit": "2",
+      "lb": 4,
+      "kind": "expectation",
+      "competence": "verhalten sich aufgrund ihrer Vertrautheit mit grundlegenden Aspekten der anderen kulturellen Denkweise (z. B. Stellenwert von Familie, Partnerschaft und Beziehungen, Rollenverständnis, Zeitverständnis) ihren Kommunikationspartnern gegenüber aufgeschlossen und kooperativ.",
+      "lessons": [
+        "frbos13-denkweisen-werte"
+      ],
+      "status": "implemented",
+      "evidence": "„Kulturelle Denkweisen verstehen: Familie, Werte, Zeit und Laizität“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "G",
+      "code": "G-2.4",
+      "unit": "2",
+      "lb": 4,
+      "kind": "expectation",
+      "competence": "bewältigen private und berufliche Begegnungssituationen mit französischen Muttersprachlern, indem sie wichtige kulturspezifische Konventionen des gesellschaftlichen Umgangs (z. B. Inhalt und Umfang von Smalltalk im privaten und beruflichen Kontext, Verhalten bei Einladungen) beachten.",
+      "lessons": [
+        "frbos13-begegnung-nonverbal"
+      ],
+      "status": "supported",
+      "evidence": "„Begegnungssituationen meistern: Smalltalk, Einladungen, Gestik und Mimik“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "G",
+      "code": "G-2.5",
+      "unit": "2",
+      "lb": 4,
+      "kind": "expectation",
+      "competence": "achten für das Gelingen der Kommunikation auch auf kulturspezifische nichtsprachliche Mittel (Gestik und Mimik).",
+      "lessons": [
+        "frbos13-begegnung-nonverbal"
+      ],
+      "status": "supported",
+      "evidence": "„Begegnungssituationen meistern: Smalltalk, Einladungen, Gestik und Mimik“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "G",
+      "code": "G-2.6",
+      "unit": "2",
+      "lb": 4,
+      "kind": "expectation",
+      "competence": "gehen mit stereotypen Vorstellungen und Vorurteilen problembewusst um, indem sie diese hinterfragen und ggf. angemessen reagieren.",
+      "lessons": [
+        "frbos13-stereotype-vorurteile"
+      ],
+      "status": "implemented",
+      "evidence": "„Stereotype und Vorurteile kritisch hinterfragen“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "G",
+      "code": "G-3.1",
+      "unit": "3",
+      "lb": 5,
+      "kind": "expectation",
+      "competence": "nutzen zur Erschließung unbekannter Wörter ihre Mutter- und Fremdsprachenkenntnisse, ihr erweitertes Wissen über Wortbildung und Wortfamilien sowie den Kontext.",
+      "lessons": [
+        "frbos13-wortentschluesselung-lesetechnik"
+      ],
+      "status": "implemented",
+      "evidence": "„Unbekannte Wörter erschließen und Lesetechniken anwenden“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "G",
+      "code": "G-3.2",
+      "unit": "3",
+      "lb": 5,
+      "kind": "expectation",
+      "competence": "setzen Techniken des Leseverstehens zum globalen, selektiven und detaillierten Lesen (z. B. Struktur- und Schlüsselwörter erkennen bzw. markieren, Stichpunkte notieren) ein, um komplexeren Texten aus der alltäglichen privaten sowie beruflichen Lebenswelt (z. B. Flyer, Werbematerial, (Reise‑)Bericht, Korrespondenz, Zeitungsartikel, Internetauftritt) gezielt Informationen zu entnehmen.",
+      "lessons": [
+        "frbos13-wortentschluesselung-lesetechnik"
+      ],
+      "status": "implemented",
+      "evidence": "„Unbekannte Wörter erschließen und Lesetechniken anwenden“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "G",
+      "code": "G-3.3",
+      "unit": "3",
+      "lb": 5,
+      "kind": "expectation",
+      "competence": "entnehmen Hör- und Hörsehtexten (z. B. Nachrichten, Reportage, Podcast, Interview, Kurzvortrag, Grußwort, Präsentation, Kurzfilm, Filmausschnitt, Videoclip, Werbespot) gezielt Informationen, indem sie Techniken des Hör- und Hörsehverstehens anwenden, z. B. Schlüsselbegriffe wahrnehmen, Text-Bild-Beziehungen sowie nonverbale und extraverbale Elemente erfassen.",
+      "lessons": [
+        "frbos13-hoersehen-bildanalyse"
+      ],
+      "status": "supported",
+      "evidence": "„Hörsehverstehen sowie Karikaturen, Statistiken und Werbung auswerten“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "G",
+      "code": "G-3.4",
+      "unit": "3",
+      "lb": 5,
+      "kind": "expectation",
+      "competence": "entnehmen bildlichen und grafischen Darstellungen (z. B. Karikaturen, Statistiken, Infografiken, Plakate, Werbeanzeigen, Fotos) Informationen und versprachlichen diese.",
+      "lessons": [
+        "frbos13-hoersehen-bildanalyse"
+      ],
+      "status": "implemented",
+      "evidence": "„Hörsehverstehen sowie Karikaturen, Statistiken und Werbung auswerten“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "G",
+      "code": "G-3.5",
+      "unit": "3",
+      "lb": 5,
+      "kind": "expectation",
+      "competence": "erfassen Funktion und Wirkung von Texten, indem sie wichtige formale und sprachliche Gestaltungsmerkmale (z. B. Aufbau, Sprachebene, medien- und textsortenspezifischer Sprachgebrauch, beispielsweise im elektronischen Informationsaustausch) erkennen. Bei der eigenen Textproduktion setzen sie Gestaltungsmittel gezielt ein.",
+      "lessons": [
+        "frbos13-funktion-wirkung-register"
+      ],
+      "status": "implemented",
+      "evidence": "„Funktion, Wirkung und sprachliche Gestaltung von Texten analysieren“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "G",
+      "code": "G-3.6",
+      "unit": "3",
+      "lb": 5,
+      "kind": "expectation",
+      "competence": "planen (z. B. mittels Stoffsammlung, Gliederung) mündliche und schriftliche Texte und gestalten diese textsorten- und adressatengerecht.",
+      "lessons": [
+        "frbos13-planen-quellen-konventionen"
+      ],
+      "status": "supported",
+      "evidence": "„Texte planen, Quellen verarbeiten und zielkulturelle Konventionen beachten“: Die App trainiert Stoffsammlung, Gliederung, Quellenverarbeitung, Textgestaltung und Überarbeitung schriftlicher Texte; die mündliche Textgestaltung und freie Präsentation bleiben im Unterricht."
+    },
+    {
+      "track": "G",
+      "code": "G-3.7",
+      "unit": "3",
+      "lb": 5,
+      "kind": "expectation",
+      "competence": "wählen gezielt Informationen aus verschiedenen geeigneten zielsprachigen Quellen (z. B. Nachschlagewerke, Internet, Sprachzeitschriften) aus und verarbeiten diese (z. B. durch Vereinfachung, Zusammenfassung, Umstrukturierung) für die Erstellung eigener Texte.",
+      "lessons": [
+        "frbos13-planen-quellen-konventionen"
+      ],
+      "status": "supported",
+      "evidence": "„Texte planen, Quellen verarbeiten und zielkulturelle Konventionen beachten“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "G",
+      "code": "G-3.8",
+      "unit": "3",
+      "lb": 5,
+      "kind": "expectation",
+      "competence": "wenden beim Erschließen und Erstellen von Texten ihr Wissen über zielkulturelle Textkonventionen (z. B. Aufbau und Gestaltung von Briefen/Korrespondenz) an.",
+      "lessons": [
+        "frbos13-planen-quellen-konventionen"
+      ],
+      "status": "implemented",
+      "evidence": "„Texte planen, Quellen verarbeiten und zielkulturelle Konventionen beachten“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "G",
+      "code": "G-3.9",
+      "unit": "3",
+      "lb": 5,
+      "kind": "expectation",
+      "competence": "gestalten je nach Situation und Absicht mithilfe verschiedener Medien Texte und Dokumente kreativ (z. B. Flyer, Werbe- und Informationsmaterial, Beiträge für Webseiten) oder setzen diese szenisch um, z. B. durch sinngestaltendes Vorlesen/Vortragen, in einer Präsentation, in einem kurzen Hördokument.",
+      "lessons": [
+        "frbos13-medien-kreativ-praesentation"
+      ],
+      "status": "supported",
+      "evidence": "„Dokumente mediengestützt kreativ gestalten und präsentieren“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "G",
+      "code": "G-4.1",
+      "unit": "4",
+      "lb": 6,
+      "kind": "expectation",
+      "competence": "wenden Methoden der Selbstkorrektur sowie individuell geeignete und effektive Techniken zum Erlernen, Vertiefen und Wiederholen von sprachlichen Mitteln an, z. B. Wortgruppen bilden, Kontexte erfinden, Synonyme/Antonyme finden.",
+      "lessons": [
+        "frbos13-selbstkorrektur-lerntechniken"
+      ],
+      "status": "supported",
+      "evidence": "„Selbstkorrektur, Fehlerprotokoll und effektive Lerntechniken“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "G",
+      "code": "G-4.2",
+      "unit": "4",
+      "lb": 6,
+      "kind": "expectation",
+      "competence": "wenden selbständig Grammatiken und zweisprachige Wörterbücher (beides auch in digitaler Form) zum Verständnis von Wörtern und Strukturen, zur Erweiterung ihres Repertoires an sprachlichen Mitteln und zur Überprüfung selbstverfasster Texte an.",
+      "lessons": [
+        "frbos13-nachschlagewerke-kontrastiv"
+      ],
+      "status": "implemented",
+      "evidence": "„Nachschlagewerke, digitale Wörterbücher und Sprachvergleich gezielt nutzen“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "G",
+      "code": "G-4.3",
+      "unit": "4",
+      "lb": 6,
+      "kind": "expectation",
+      "competence": "nutzen vorhandene Sprachkenntnisse und Erkenntnisse aus dem kontrastiven Vergleich mit der Muttersprache und anderen bereits erworbenen Fremdsprachen für das eigene Sprachenlernen.",
+      "lessons": [
+        "frbos13-nachschlagewerke-kontrastiv"
+      ],
+      "status": "implemented",
+      "evidence": "„Nachschlagewerke, digitale Wörterbücher und Sprachvergleich gezielt nutzen“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "G",
+      "code": "G-4.4",
+      "unit": "4",
+      "lb": 6,
+      "kind": "expectation",
+      "competence": "erschließen selbständig unbekannte Wörter aus dem situativen Zusammenhang, dem sprachlichen Kontext und mithilfe von Wortbildungsmustern (z. B. Präfixe und Suffixe, Wortfamilien), um ihren Wortschatz zu erweitern.",
+      "lessons": [
+        "frbos13-erschliessen-authentisch"
+      ],
+      "status": "implemented",
+      "evidence": "„Methodenrepertoire an authentischen Quellen sicher anwenden“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "G",
+      "code": "G-4.5",
+      "unit": "4",
+      "lb": 6,
+      "kind": "expectation",
+      "competence": "wenden ihr fremdsprachenspezifisches Methodenrepertoire, ggf. mit gelegentlicher Hilfestellung, auch bei authentischen Quellen und komplexeren Aufgaben an.",
+      "lessons": [
+        "frbos13-erschliessen-authentisch"
+      ],
+      "status": "implemented",
+      "evidence": "„Methodenrepertoire an authentischen Quellen sicher anwenden“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "G",
+      "code": "G-4.6",
+      "unit": "4",
+      "lb": 6,
+      "kind": "expectation",
+      "competence": "verbessern ihre Sprachkompetenz, indem sie ihren Lernprozess reflektieren, die Arbeitsergebnisse auswerten sowie selbständig geeignete Hilfsmittel (z. B. Lernsoftware, Übungsmaterial) verwenden.",
+      "lessons": [
+        "frbos13-lernreflexion-zeitmanagement"
+      ],
+      "status": "implemented",
+      "evidence": "„Lernprozess reflektieren, Portfolio führen und Zeitmanagement steuern“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "G",
+      "code": "G-4.7",
+      "unit": "4",
+      "lb": 6,
+      "kind": "expectation",
+      "competence": "nutzen eigenständig Möglichkeiten, um ihren Lernfortschritt zu dokumentieren und zu evaluieren, z. B. Lerntagebuch, Portfolio.",
+      "lessons": [
+        "frbos13-lernreflexion-zeitmanagement"
+      ],
+      "status": "implemented",
+      "evidence": "„Lernprozess reflektieren, Portfolio führen und Zeitmanagement steuern“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "G",
+      "code": "G-5.1",
+      "unit": "5",
+      "lb": 7,
+      "kind": "expectation",
+      "competence": "setzen sich auf der Grundlage ihrer Kenntnisse bewusst mit der französischen Sprache und den mit ihr verbundenen Kulturräumen auseinander.",
+      "lessons": [
+        "frbos13-individuum-lebensplaene"
+      ],
+      "status": "implemented",
+      "evidence": "„Individuum und Alltag: Lebensbedingungen, Zukunftspläne und Gesundheit“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "G",
+      "code": "G-5.2",
+      "unit": "5",
+      "lb": 7,
+      "kind": "expectation",
+      "competence": "bewältigen Kommunikationssituationen zu den folgenden Themengebieten mithilfe der in den Lernbereichen 1 - 4 ausgewiesenen Kompetenzen:",
+      "lessons": [
+        "frbos13-individuum-lebensplaene"
+      ],
+      "status": "implemented",
+      "evidence": "„Individuum und Alltag: Lebensbedingungen, Zukunftspläne und Gesundheit“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "G",
+      "code": "G-5.3",
+      "unit": "5",
+      "lb": 7,
+      "kind": "content",
+      "competence": "Individuum und tägliches Leben: Lebensbedingungen Zukunftspläne und Erfahrungen Gesundheit und Ernährung",
+      "lessons": [
+        "frbos13-individuum-lebensplaene"
+      ],
+      "status": "implemented",
+      "evidence": "„Individuum und Alltag: Lebensbedingungen, Zukunftspläne und Gesundheit“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "G",
+      "code": "G-5.4",
+      "unit": "5",
+      "lb": 7,
+      "kind": "content",
+      "competence": "Gesellschaft und aktuelles Geschehen: soziale und globale Belange (z. B. ehrenamtliches Engagement, (Jugend‑)Arbeitslosigkeit, Migration, Umweltschutz) aktuelle politische und gesellschaftliche Ereignisse",
+      "lessons": [
+        "frbos13-gesellschaft-soziales-klima"
+      ],
+      "status": "implemented",
+      "evidence": "„Gesellschaft und aktuelles Geschehen: Soziales, Migration, Klima und Technik“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "G",
+      "code": "G-5.5",
+      "unit": "5",
+      "lb": 7,
+      "kind": "content",
+      "competence": "Wirtschaft und Arbeitsleben: Ausbildung, Studium und Berufswahl Arbeitsbedingungen Unternehmen, Produkte und Branchen (z. B. Modeindustrie, Automobilindustrie, Landwirtschaft, Tourismus)",
+      "lessons": [
+        "frbos13-wirtschaft-beruf-branchen"
+      ],
+      "status": "implemented",
+      "evidence": "„Wirtschaft und Arbeitsleben: Berufswahl, Arbeitsbedingungen und Schlüsselbranchen“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "G",
+      "code": "G-5.6",
+      "unit": "5",
+      "lb": 7,
+      "kind": "content",
+      "competence": "französischsprachige Welt: weitere Regionen, Städte, Sehenswürdigkeiten weitere Feste, Feiertage und Traditionen bedeutende Persönlichkeiten wichtige geschichtliche Ereignisse",
+      "lessons": [
+        "frbos13-regionen-feste-persoenlichkeiten",
+        "frbos13-geschichte-politik-kultur"
+      ],
+      "status": "implemented",
+      "evidence": "„Regionen, Städte, Traditionen und bedeutende Persönlichkeiten“, „Geschichte, Politik, Kunst und Kultur: Revolution, Zentralismus, Film und Comic“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "A",
+      "code": "A-1.1.1.1",
+      "unit": "1.1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "verstehen, je nach Situation und (Hör‑)Absicht global und im Detail, längere und komplexere Äußerungen und Gespräche zu einer Vielfalt an gesellschaftlichen sowie wirtschaftlichen Themen (siehe Themengebiete) mit stellenweise unbekanntem, aber größtenteils erschließbarem Wortschatz, wenn Standardsprache oder mit leicht regionaler Akzentfärbung gesprochen wird.",
+      "lessons": [
+        "frbos13-hoeren-global-detail"
+      ],
+      "status": "supported",
+      "evidence": "„Hör- und Hörsehverstehen: global und im Detail“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "A",
+      "code": "A-1.1.1.2",
+      "unit": "1.1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "entnehmen gezielt Informationen aus längeren Gesprächen, Äußerungen und audiovisuellem Material (z. B. Podcast, Videoclip, (Kurz-)Film, Nachrichten, Werbespot, Reisebericht, Reportage), um verschiedene Situationen des privaten sowie beruflichen Alltags (z. B. Interview, Smalltalk, Dienstleistungsgespräch, Unterhaltung, Diskussion, Vortrag, Präsentation von Arbeitsergebnissen, Meeting, Videotelefonat) zu bewältigen.",
+      "lessons": [
+        "frbos13-hoeren-beruf-medien"
+      ],
+      "status": "supported",
+      "evidence": "„Hör- und Hörsehtexte im Beruf handlungsorientiert nutzen“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "A",
+      "code": "A-1.1.1.3",
+      "unit": "1.1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "nutzen die gehörten Informationen als Basis für situationsangemessenes Handeln, z. B. Erstellen einer Mitschrift, Weitergabe von Informationen.",
+      "lessons": [
+        "frbos13-hoeren-beruf-medien"
+      ],
+      "status": "supported",
+      "evidence": "„Hör- und Hörsehtexte im Beruf handlungsorientiert nutzen“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "A",
+      "code": "A-1.1.2.1",
+      "unit": "1.1.2",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "verstehen global bzw. im Detail längere und komplexere Texte, die auch unbekanntes, aber größtenteils erschließbares Sprachmaterial enthalten, zu einer Vielfalt an gesellschaftlichen sowie wirtschaftlichen Themen (siehe Themengebiete).",
+      "lessons": [
+        "frbos13-lesen-global-detail"
+      ],
+      "status": "implemented",
+      "evidence": "„Längere Texte global, selektiv und im Detail lesen“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "A",
+      "code": "A-1.1.2.2",
+      "unit": "1.1.2",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "entnehmen Texten aus der privaten sowie beruflichen Lebenswelt (z. B. Korrespondenz, Werbematerial, Bericht, Zeitungsartikel, Statistik, Internetauftritt), je nach Situation und Leseabsicht, gezielt auch anspruchsvollere Informationen.",
+      "lessons": [
+        "frbos13-lesen-global-detail"
+      ],
+      "status": "implemented",
+      "evidence": "„Längere Texte global, selektiv und im Detail lesen“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "A",
+      "code": "A-1.1.2.3",
+      "unit": "1.1.2",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "erkennen Argumente, Meinungen und Schlussfolgerungen auch in komplexeren Texten (z. B. Bericht, Zeitungsartikel, Leserbrief, Kommentar) und nutzen diese zur eigenen Meinungsbildung.",
+      "lessons": [
+        "frbos13-lesen-argumente-exzerpt"
+      ],
+      "status": "implemented",
+      "evidence": "„Argumente, Meinungen und Schlussfolgerungen auswerten“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "A",
+      "code": "A-1.1.2.4",
+      "unit": "1.1.2",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "nutzen gelesene Informationen als Basis für Entscheidungen und Handlungen, z. B. Anfertigen von Exzerpten, Weitergabe von Informationen.",
+      "lessons": [
+        "frbos13-lesen-argumente-exzerpt"
+      ],
+      "status": "implemented",
+      "evidence": "„Argumente, Meinungen und Schlussfolgerungen auswerten“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "A",
+      "code": "A-1.1.3.1",
+      "unit": "1.1.3",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "beteiligen sich spontan und sicher an Gesprächen des privaten sowie beruflichen Alltags, z. B. Diskussionen, Smalltalk mit Kunden und Besuchern, Telefongespräche.",
+      "lessons": [
+        "frbos13-sprechen-alltag-beruf"
+      ],
+      "status": "supported",
+      "evidence": "„Gespräche im Alltag und Beruf souverän führen“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "A",
+      "code": "A-1.1.3.2",
+      "unit": "1.1.3",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "stellen Erfahrungen und anspruchsvollere Sachverhalte (siehe Themengebiete) strukturiert dar.",
+      "lessons": [
+        "frbos13-sprechen-alltag-beruf"
+      ],
+      "status": "supported",
+      "evidence": "„Gespräche im Alltag und Beruf souverän führen“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "A",
+      "code": "A-1.1.3.3",
+      "unit": "1.1.3",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "vertreten und begründen ihre Ansichten auch in längeren Gesprächen und Diskussionen, reagieren auf die Meinungsäußerungen der Gesprächspartner und wägen Vor- und Nachteile ab.",
+      "lessons": [
+        "frbos13-sprechen-diskussion-interview"
+      ],
+      "status": "supported",
+      "evidence": "„Standpunkte begründen und im Vorstellungsgespräch überzeugen“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "A",
+      "code": "A-1.1.3.4",
+      "unit": "1.1.3",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "geben in einem Interview, auch im Rahmen eines Vorstellungsgesprächs, detailliert Auskünfte zu ihrer Person, ihren Fähigkeiten und beruflichen Erfahrungen, Absichten und Beweggründen.",
+      "lessons": [
+        "frbos13-sprechen-diskussion-interview"
+      ],
+      "status": "supported",
+      "evidence": "„Standpunkte begründen und im Vorstellungsgespräch überzeugen“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "A",
+      "code": "A-1.1.3.5",
+      "unit": "1.1.3",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "setzen spontan geeignete Redemittel zum Beginnen, Aufrechterhalten und Beenden von Gesprächen ein.",
+      "lessons": [
+        "frbos13-sprechen-alltag-beruf"
+      ],
+      "status": "supported",
+      "evidence": "„Gespräche im Alltag und Beruf souverän führen“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "A",
+      "code": "A-1.1.3.6",
+      "unit": "1.1.3",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "halten auch zu anspruchsvolleren Sachverhalten (siehe Themengebiete) mithilfe ausgewählter Medien weitgehend frei und sicher eine adressatengerechte Präsentation.",
+      "lessons": [
+        "frbos13-sprechen-praesentation-phonetik"
+      ],
+      "status": "supported",
+      "evidence": "„Präsentieren sowie Aussprache und Intonation sichern“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "A",
+      "code": "A-1.1.3.7",
+      "unit": "1.1.3",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "wenden die Aussprache- und Intonationsregeln der Standardsprache sicher an.",
+      "lessons": [
+        "frbos13-sprechen-praesentation-phonetik"
+      ],
+      "status": "supported",
+      "evidence": "„Präsentieren sowie Aussprache und Intonation sichern“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "A",
+      "code": "A-1.1.3.8",
+      "unit": "1.1.3",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "artikulieren und betonen Wörter und Sätze klar, verständlich und an zielsprachlichen Standards orientiert.",
+      "lessons": [
+        "frbos13-sprechen-praesentation-phonetik"
+      ],
+      "status": "supported",
+      "evidence": "„Präsentieren sowie Aussprache und Intonation sichern“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "A",
+      "code": "A-1.1.4.1",
+      "unit": "1.1.4",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "verfassen auch längere und komplexere Texte für den privaten sowie beruflichen Bereich (z. B. Korrespondenz, Reklamationen, Blog-Einträge, Leserbriefe, Berichte, Zeitungsartikel) zu einer Vielfalt an Themen (siehe Themengebiete).",
+      "lessons": [
+        "frbos13-schreiben-korrespondenz-text"
+      ],
+      "status": "implemented",
+      "evidence": "„Strukturierte Texte für Beruf und Alltag verfassen“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "A",
+      "code": "A-1.1.4.2",
+      "unit": "1.1.4",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "geben komplexere Sachinformationen detailliert oder zusammenfassend wieder, legen ihren Standpunkt ausführlich dar und nehmen strukturiert Stellung.",
+      "lessons": [
+        "frbos13-schreiben-stellungnahme-norm"
+      ],
+      "status": "implemented",
+      "evidence": "„Abwägend Stellung nehmen, Orthographie und Zeichensetzung“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall, zweistufigen Übungsrunden und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "A",
+      "code": "A-1.1.4.3",
+      "unit": "1.1.4",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "halten sich an Textkonventionen (z. B. Betreffzeile und Grußfloskeln in privaten und formellen Briefen und E-Mails, Formulierungen für Einleitungen und Schlussgedanken in erzählenden, beschreibenden und kommentierenden Texten). Sie verwenden dabei ein breites Repertoire an sprachlichen Mitteln.",
+      "lessons": [
+        "frbos13-schreiben-korrespondenz-text"
+      ],
+      "status": "implemented",
+      "evidence": "„Strukturierte Texte für Beruf und Alltag verfassen“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "A",
+      "code": "A-1.1.4.4",
+      "unit": "1.1.4",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "schreiben orthographisch korrekt und wenden die Regeln der Zeichensetzung sicher an.",
+      "lessons": [
+        "frbos13-schreiben-stellungnahme-norm"
+      ],
+      "status": "implemented",
+      "evidence": "„Abwägend Stellung nehmen, Orthographie und Zeichensetzung“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall, zweistufigen Übungsrunden und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "A",
+      "code": "A-1.1.5.1",
+      "unit": "1.1.5",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "vermitteln sicher in Situationen des beruflichen sowie privaten Alltags (z. B. Gespräche mit fremdsprachigen Kunden, Kollegen, Bekannten und Freunden, Klärung von Missverständnissen und Problemen), indem sie auch anspruchsvollere Gesprächsinhalte sinngemäß, ggf. zusammenfassend, in der jeweils anderen Sprache mündlich wiedergeben.",
+      "lessons": [
+        "frbos13-sprachmittlung-alltag-medien"
+      ],
+      "status": "supported",
+      "evidence": "„Mündlich und schriftlich sinngemäß sprachmitteln“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "A",
+      "code": "A-1.1.5.2",
+      "unit": "1.1.5",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "kompensieren bei der Sprachmittlung souverän vereinzelte Wortschatzlücken durch geeignete Umschreibungsstrategien, z. B. Paraphrasieren, Verwendung von Synonymen, Antonymen, Hyperonymen und Hyponymen sowie Internationalismen.",
+      "lessons": [
+        "frbos13-sprachmittlung-alltag-medien"
+      ],
+      "status": "supported",
+      "evidence": "„Mündlich und schriftlich sinngemäß sprachmitteln“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "A",
+      "code": "A-1.1.5.3",
+      "unit": "1.1.5",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "übertragen je nach Anforderung der Situation mündlich oder schriftlich die relevanten, auch anspruchsvolleren Inhalte von längeren und komplexeren Texten (z. B. Medienbeiträge, Berichte, Korrespondenz, Informations- bzw. Werbematerial und Internetauftritte von Institutionen, Organisationen sowie Unternehmen) sinngemäß, ggf. zusammenfassend, in die jeweils andere Sprache.",
+      "lessons": [
+        "frbos13-sprachmittlung-alltag-medien"
+      ],
+      "status": "supported",
+      "evidence": "„Mündlich und schriftlich sinngemäß sprachmitteln“: Die App übt die schriftliche Sprachmittlung, Inhaltsauswahl und Adressatenorientierung mit Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe; die reale mündliche Übertragung in Gesprächssituationen bleibt im Unterricht."
+    },
+    {
+      "track": "A",
+      "code": "A-1.2.1.1",
+      "unit": "1.2.1",
+      "lb": 3,
+      "kind": "expectation",
+      "competence": "verfügen über einen breiten Wortschatz und idiomatische Wendungen, um die genannten kommunikativen Aktivitäten des privaten sowie beruflichen Alltags und die ausgewiesenen Themen (siehe Themengebiete) sprachlich sicher zu bewältigen.",
+      "lessons": [
+        "frbos13-wortschatz-beruf-gesellschaft",
+        "frbos13-wortbildung-faux-amis"
+      ],
+      "status": "implemented",
+      "evidence": "„Themenwortschatz und idiomatische Wendungen für Alltag und Beruf“, „Wortbildung, Wortfamilien und falsche Freunde (faux amis)“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall, zweistufigen Übungsrunden und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "A",
+      "code": "A-1.2.1.2",
+      "unit": "1.2.1",
+      "lb": 3,
+      "kind": "expectation",
+      "competence": "variieren in der Kommunikation (z. B. mit Freunden, Kunden, Kollegen, Vorgesetzten) Formulierungen und feste Wendungen situations- und adressatengerecht.",
+      "lessons": [
+        "frbos13-register-wendungen"
+      ],
+      "status": "implemented",
+      "evidence": "„Sprachebenen und Wendungen situations- und adressatengerecht wählen“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall, zweistufigen Übungsrunden und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "A",
+      "code": "A-1.2.1.3",
+      "unit": "1.2.1",
+      "lb": 3,
+      "kind": "expectation",
+      "competence": "verwenden bei Bedarf geeignete Umschreibungsstrategien, z. B. Paraphrasieren, Verwendung von Synonymen, Antonymen, Hyperonymen und Hyponymen sowie Internationalismen.",
+      "lessons": [
+        "frbos13-umschreiben-kompensation"
+      ],
+      "status": "implemented",
+      "evidence": "„Wortschatzlücken schließen: Paraphrase, Synonyme, Antonyme und Hyperonyme“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall, zweistufigen Übungsrunden und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "A",
+      "code": "A-1.2.2.1",
+      "unit": "1.2.2",
+      "lb": 2,
+      "kind": "expectation",
+      "competence": "wiederholen und vertiefen bedarfsgemäß die bereits erworbenen Grammatikkenntnisse, insbesondere die Zeiten und Modi.",
+      "lessons": [
+        "frbos13-verben-zeiten-imparfait-futur",
+        "frbos13-plus-que-parfait",
+        "frbos13-zwei-pronomen-accord",
+        "frbos13-conditionnel-present-passe",
+        "frbos13-bedingungssaetze-1-2-3",
+        "frbos13-subjonctif-present"
+      ],
+      "status": "implemented",
+      "evidence": "„Verben im Zusammenhang: imparfait und futur simple“, „Vorzeitigkeit ausdrücken: das plus-que-parfait“, „Zwei Objektpronomen und Partizipangleichung bei vorausgehendem COD“, „Conditionnel présent und conditionnel du passé“, „Bedingungssätze mit si: Typ 1, Typ 2 und Typ 3“, „Gefühle, Wünsche, Zweifel und Notwendigkeit: der subjonctif présent“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall, zweistufigen Übungsrunden und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "A",
+      "code": "A-1.2.2.2",
+      "unit": "1.2.2",
+      "lb": 2,
+      "kind": "expectation",
+      "competence": "verstehen stilistisch anspruchsvollere Texte und verbessern den Stil ihrer eigenen Texte: la voix passive und andere Strukturen mit passivischer Bedeutung gérondif participe présent la mise en relief",
+      "lessons": [
+        "frbos13-voix-passive",
+        "frbos13-gerondif",
+        "frbos13-participe-present",
+        "frbos13-mise-en-relief"
+      ],
+      "status": "implemented",
+      "evidence": "„La voix passive und passivische Ersatzformen (A / F)“, „Gleichzeitigkeit, Mittel und Bedingung: das gérondif (A / F)“, „Texte straffen: das participe présent (A / F)“, „Satzglieder hervorheben: la mise en relief (Aufbaukurs A)“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall, zweistufigen Übungsrunden und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "A",
+      "code": "A-1.2.2.3",
+      "unit": "1.2.2",
+      "lb": 2,
+      "kind": "expectation",
+      "competence": "geben Äußerungen anderer in der Vergangenheit wieder: indirekte Rede mit Zeitverschiebung",
+      "lessons": [
+        "frbos13-indirekte-rede-zeitverschiebung"
+      ],
+      "status": "implemented",
+      "evidence": "„Indirekte Rede mit Zeitverschiebung (Aufbaukurs A)“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall, zweistufigen Übungsrunden und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "A",
+      "code": "A-2.1",
+      "unit": "2",
+      "lb": 4,
+      "kind": "expectation",
+      "competence": "setzen ihr erweitertes Wissen über französischsprachige Länder (z. B. zu Politik, Geschichte, Kultur, Religion, Wirtschaft, länderspezifischen und regionalen Besonderheiten, zum Bildungs- und Ausbildungssystem, zur Arbeitswelt) in relevanten Situationen gezielt ein, z. B. zum Meinungsaustausch und zur Argumentation, zur Einordnung neuer Informationen und aktueller Ereignisse, zu vertiefendem Wissenserwerb.",
+      "lessons": [
+        "frbos13-frankophonie-orientierung"
+      ],
+      "status": "implemented",
+      "evidence": "„Orientierungswissen über französischsprachige Länder gezielt nutzen“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "A",
+      "code": "A-2.2",
+      "unit": "2",
+      "lb": 4,
+      "kind": "expectation",
+      "competence": "nehmen Gemeinsamkeiten und Unterschiede in der privaten und beruflichen Lebenswelt in Deutschland und in französischsprachigen Ländern bewusst wahr (z. B. hinsichtlich Lebens- und Arbeitsbedingungen), akzeptieren und reflektieren diese kritisch.",
+      "lessons": [
+        "frbos13-lebenswelt-vergleich"
+      ],
+      "status": "implemented",
+      "evidence": "„Lebens- und Arbeitswelten in Deutschland und der Frankophonie vergleichen“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "A",
+      "code": "A-2.3",
+      "unit": "2",
+      "lb": 4,
+      "kind": "expectation",
+      "competence": "verhalten sich aufgrund ihrer Vertrautheit mit unterschiedlichen Aspekten der anderen kulturellen Denkweise (z. B. Formen von Lebensgemeinschaften, Stellenwert der Religion im gesellschaftlichen Leben) ihren Kommunikationspartnern gegenüber aufgeschlossen und kooperativ.",
+      "lessons": [
+        "frbos13-denkweisen-werte"
+      ],
+      "status": "implemented",
+      "evidence": "„Kulturelle Denkweisen verstehen: Familie, Werte, Zeit und Laizität“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "A",
+      "code": "A-2.4",
+      "unit": "2",
+      "lb": 4,
+      "kind": "expectation",
+      "competence": "bewältigen sicher private und berufliche Begegnungssituationen mit französischen Muttersprachlern, indem sie kulturspezifische Konventionen des gesellschaftlichen Umgangs (z. B. angemessene Höflichkeit, Inhalt und Umfang von Smalltalk im privaten und beruflichen Kontext, Verhalten bei Einladungen) berücksichtigen.",
+      "lessons": [
+        "frbos13-begegnung-nonverbal"
+      ],
+      "status": "supported",
+      "evidence": "„Begegnungssituationen meistern: Smalltalk, Einladungen, Gestik und Mimik“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "A",
+      "code": "A-2.5",
+      "unit": "2",
+      "lb": 4,
+      "kind": "expectation",
+      "competence": "achten für das Gelingen der Kommunikation auch auf kulturspezifische nichtsprachliche Mittel (Gestik und Mimik).",
+      "lessons": [
+        "frbos13-begegnung-nonverbal"
+      ],
+      "status": "supported",
+      "evidence": "„Begegnungssituationen meistern: Smalltalk, Einladungen, Gestik und Mimik“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "A",
+      "code": "A-2.6",
+      "unit": "2",
+      "lb": 4,
+      "kind": "expectation",
+      "competence": "gehen mit stereotypen Vorstellungen und Vorurteilen problembewusst um, indem sie diese kritisch hinterfragen und ggf. angemessen reagieren.",
+      "lessons": [
+        "frbos13-stereotype-vorurteile"
+      ],
+      "status": "implemented",
+      "evidence": "„Stereotype und Vorurteile kritisch hinterfragen“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "A",
+      "code": "A-3.1",
+      "unit": "3",
+      "lb": 5,
+      "kind": "expectation",
+      "competence": "nutzen zur Erschließung unbekannter Wörter ihre Mutter- und Fremdsprachenkenntnisse, ihr breites Wissen über Wortbildung und Wortfamilien sowie den Kontext.",
+      "lessons": [
+        "frbos13-wortentschluesselung-lesetechnik"
+      ],
+      "status": "implemented",
+      "evidence": "„Unbekannte Wörter erschließen und Lesetechniken anwenden“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "A",
+      "code": "A-3.2",
+      "unit": "3",
+      "lb": 5,
+      "kind": "expectation",
+      "competence": "setzen selbständig Techniken des Leseverstehens zum globalen, selektiven und detaillierten Lesen (z. B. markieren, strukturieren, visualisieren, exzerpieren und Notizen anfertigen) ein, um komplexeren Texten aus der privaten sowie beruflichen Lebenswelt (z. B. Werbematerial, Bericht, Korrespondenz, Zeitungsartikel, Internetauftritt) gezielt Informationen zu entnehmen und deren Inhalt sowie Aussage zu erfassen.",
+      "lessons": [
+        "frbos13-wortentschluesselung-lesetechnik"
+      ],
+      "status": "implemented",
+      "evidence": "„Unbekannte Wörter erschließen und Lesetechniken anwenden“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "A",
+      "code": "A-3.3",
+      "unit": "3",
+      "lb": 5,
+      "kind": "expectation",
+      "competence": "entnehmen längeren und komplexeren Hör- und Hörsehtexten (z. B. Podcast, Videoclip, (Kurz-)Film, Nachrichten, Werbespot, Reisebericht, Reportage, Vortrag, Diskussion, Präsentation) gezielt Informationen, indem sie selbständig Techniken des Hör- und Hörsehverstehens (z. B. Stichpunkte notieren, Text-Bild-Beziehungen sowie nonverbale und extraverbale Elemente berücksichtigen) einsetzen.",
+      "lessons": [
+        "frbos13-hoersehen-bildanalyse"
+      ],
+      "status": "supported",
+      "evidence": "„Hörsehverstehen sowie Karikaturen, Statistiken und Werbung auswerten“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "A",
+      "code": "A-3.4",
+      "unit": "3",
+      "lb": 5,
+      "kind": "expectation",
+      "competence": "entnehmen komplexeren bildlichen und grafischen Darstellungen (z. B. Karikaturen, Statistiken, Infografiken, Werbeanzeigen) Informationen, versprachlichen und interpretieren diese.",
+      "lessons": [
+        "frbos13-hoersehen-bildanalyse"
+      ],
+      "status": "implemented",
+      "evidence": "„Hörsehverstehen sowie Karikaturen, Statistiken und Werbung auswerten“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "A",
+      "code": "A-3.5",
+      "unit": "3",
+      "lb": 5,
+      "kind": "expectation",
+      "competence": "erfassen Funktion, Wirkung und Aussage von Texten, indem sie formale und sprachliche Gestaltungsmerkmale (z. B. Layout, Aufbau, Sprachebene, medien- und textsortenspezifischer Sprachgebrauch) erkennen. Bei der eigenen Textproduktion setzen sie Gestaltungsmittel flexibel ein.",
+      "lessons": [
+        "frbos13-funktion-wirkung-register"
+      ],
+      "status": "implemented",
+      "evidence": "„Funktion, Wirkung und sprachliche Gestaltung von Texten analysieren“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "A",
+      "code": "A-3.6",
+      "unit": "3",
+      "lb": 5,
+      "kind": "expectation",
+      "competence": "planen (z. B. mittels Stoffsammlung, Gliederung) und gestalten zielgerichtet mündliche sowie schriftliche Texte textsorten- und adressatengerecht und überarbeiten diese bei Bedarf selbständig.",
+      "lessons": [
+        "frbos13-planen-quellen-konventionen"
+      ],
+      "status": "supported",
+      "evidence": "„Texte planen, Quellen verarbeiten und zielkulturelle Konventionen beachten“: Die App trainiert Stoffsammlung, Gliederung, Quellenverarbeitung, Textgestaltung und Überarbeitung schriftlicher Texte; die mündliche Textgestaltung und freie Präsentation bleiben im Unterricht."
+    },
+    {
+      "track": "A",
+      "code": "A-3.7",
+      "unit": "3",
+      "lb": 5,
+      "kind": "expectation",
+      "competence": "wählen eigenständig Informationen aus verschiedenen geeigneten zielsprachigen Quellen (z. B. Nachschlagewerke, Internet, Zeitungen) aus und verarbeiten diese (z. B. durch Vereinfachung, Zusammenfassung, Umstrukturierung) für die Erstellung eigener Texte.",
+      "lessons": [
+        "frbos13-planen-quellen-konventionen"
+      ],
+      "status": "supported",
+      "evidence": "„Texte planen, Quellen verarbeiten und zielkulturelle Konventionen beachten“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "A",
+      "code": "A-3.8",
+      "unit": "3",
+      "lb": 5,
+      "kind": "expectation",
+      "competence": "wenden beim Erschließen und Erstellen von Texten ihr Wissen über zielkulturelle Textkonventionen (z. B. Aufbau und Gestaltung von Briefen/Korrespondenz) an.",
+      "lessons": [
+        "frbos13-planen-quellen-konventionen"
+      ],
+      "status": "implemented",
+      "evidence": "„Texte planen, Quellen verarbeiten und zielkulturelle Konventionen beachten“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "A",
+      "code": "A-3.9",
+      "unit": "3",
+      "lb": 5,
+      "kind": "expectation",
+      "competence": "gestalten je nach Situation und Absicht mithilfe verschiedener Medien auch komplexere Texte und Dokumente (z. B. Flyer, Werbe- und Informationsmaterial, Beiträge für Webseiten) und präsentieren diese ggf. auf geeignete Weise, z. B. als Präsentation, als Hör- oder Videodokument.",
+      "lessons": [
+        "frbos13-medien-kreativ-praesentation"
+      ],
+      "status": "supported",
+      "evidence": "„Dokumente mediengestützt kreativ gestalten und präsentieren“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "A",
+      "code": "A-4.1",
+      "unit": "4",
+      "lb": 6,
+      "kind": "expectation",
+      "competence": "wenden eigenständig Methoden der Selbstkorrektur und individuell geeignete und effektive Techniken zum Erlernen, Vertiefen und Wiederholen von sprachlichen Mitteln an, z. B. Wortschatz themenorientiert strukturieren, Grammatikphänomene visualisieren, Fehlerprotokoll anfertigen.",
+      "lessons": [
+        "frbos13-selbstkorrektur-lerntechniken"
+      ],
+      "status": "implemented",
+      "evidence": "„Selbstkorrektur, Fehlerprotokoll und effektive Lerntechniken“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "A",
+      "code": "A-4.2",
+      "unit": "4",
+      "lb": 6,
+      "kind": "expectation",
+      "competence": "wenden selbständig geeignete Nachschlagewerke (auch in digitaler Form) zum Verständnis von Wörtern und Strukturen, zur Wiederholung und Erweiterung ihres Repertoires an sprachlichen Mitteln sowie zur Überprüfung und stilistischen Verbesserung selbstverfasster Texte an.",
+      "lessons": [
+        "frbos13-nachschlagewerke-kontrastiv"
+      ],
+      "status": "implemented",
+      "evidence": "„Nachschlagewerke, digitale Wörterbücher und Sprachvergleich gezielt nutzen“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "A",
+      "code": "A-4.3",
+      "unit": "4",
+      "lb": 6,
+      "kind": "expectation",
+      "competence": "nutzen vorhandene Sprachkenntnisse und Erkenntnisse aus dem kontrastiven Vergleich mit der Muttersprache und anderen bereits erworbenen Fremdsprachen für das eigene Sprachenlernen.",
+      "lessons": [
+        "frbos13-nachschlagewerke-kontrastiv"
+      ],
+      "status": "implemented",
+      "evidence": "„Nachschlagewerke, digitale Wörterbücher und Sprachvergleich gezielt nutzen“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "A",
+      "code": "A-4.4",
+      "unit": "4",
+      "lb": 6,
+      "kind": "expectation",
+      "competence": "erschließen selbständig unbekannte Wörter, Wendungen und Strukturen aus dem situativen Zusammenhang, dem sprachlichen Kontext und mithilfe ihres breiten Wissens zu Wortbildungsmustern (z. B. Präfixe und Suffixe, Wortfamilien), um ihr sprachliches Repertoire zu erweitern.",
+      "lessons": [
+        "frbos13-erschliessen-authentisch"
+      ],
+      "status": "implemented",
+      "evidence": "„Methodenrepertoire an authentischen Quellen sicher anwenden“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "A",
+      "code": "A-4.5",
+      "unit": "4",
+      "lb": 6,
+      "kind": "expectation",
+      "competence": "verbessern ihre Sprachkompetenz, indem sie ihren Lernprozess reflektieren, die Arbeitsergebnisse auswerten und selbständig geeignete Hilfsmittel (z. B. Lernsoftware, Übungsmaterial) verwenden, um eventuelle Lücken gezielt zu schließen.",
+      "lessons": [
+        "frbos13-lernreflexion-zeitmanagement"
+      ],
+      "status": "implemented",
+      "evidence": "„Lernprozess reflektieren, Portfolio führen und Zeitmanagement steuern“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "A",
+      "code": "A-4.6",
+      "unit": "4",
+      "lb": 6,
+      "kind": "expectation",
+      "competence": "nutzen eigenständig Möglichkeiten, um ihren Lernfortschritt zu dokumentieren, zu evaluieren und zu optimieren, z. B. Lerntagebuch, Portfolio.",
+      "lessons": [
+        "frbos13-lernreflexion-zeitmanagement"
+      ],
+      "status": "implemented",
+      "evidence": "„Lernprozess reflektieren, Portfolio führen und Zeitmanagement steuern“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "A",
+      "code": "A-5.1",
+      "unit": "5",
+      "lb": 7,
+      "kind": "expectation",
+      "competence": "setzen sich auf der Grundlage ihrer Kenntnisse bewusst mit der französischen Sprache und den mit ihr verbundenen Kulturräumen auseinander.",
+      "lessons": [
+        "frbos13-individuum-lebensplaene"
+      ],
+      "status": "implemented",
+      "evidence": "„Individuum und Alltag: Lebensbedingungen, Zukunftspläne und Gesundheit“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "A",
+      "code": "A-5.2",
+      "unit": "5",
+      "lb": 7,
+      "kind": "expectation",
+      "competence": "bewältigen Kommunikationssituationen zu den folgenden Themengebieten mithilfe der in den Lernbereichen 1 - 4 ausgewiesenen Kompetenzen:",
+      "lessons": [
+        "frbos13-individuum-lebensplaene"
+      ],
+      "status": "implemented",
+      "evidence": "„Individuum und Alltag: Lebensbedingungen, Zukunftspläne und Gesundheit“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "A",
+      "code": "A-5.3",
+      "unit": "5",
+      "lb": 7,
+      "kind": "content",
+      "competence": "Individuum und tägliches Leben: Lebensbedingungen persönliche Ziele und berufliche Pläne",
+      "lessons": [
+        "frbos13-individuum-lebensplaene"
+      ],
+      "status": "implemented",
+      "evidence": "„Individuum und Alltag: Lebensbedingungen, Zukunftspläne und Gesundheit“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "A",
+      "code": "A-5.4",
+      "unit": "5",
+      "lb": 7,
+      "kind": "content",
+      "competence": "Gesellschaft und aktuelles Geschehen: soziale und globale Belange (z. B. Bildung, Technologie, Umweltschutz, Migration, Armut) aktuelle politische und gesellschaftliche Ereignisse",
+      "lessons": [
+        "frbos13-gesellschaft-soziales-klima"
+      ],
+      "status": "implemented",
+      "evidence": "„Gesellschaft und aktuelles Geschehen: Soziales, Migration, Klima und Technik“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "A",
+      "code": "A-5.5",
+      "unit": "5",
+      "lb": 7,
+      "kind": "content",
+      "competence": "Wirtschaft und Arbeitsleben: Werbung Wirtschaftsgeographie Handelsbeziehungen globale Wirtschaft und Nachhaltigkeit",
+      "lessons": [
+        "frbos13-globale-wirtschaft-werbung"
+      ],
+      "status": "implemented",
+      "evidence": "„Werbung, Wirtschaftsgeographie, Handelsbeziehungen und Globalisierung (A)“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "A",
+      "code": "A-5.6",
+      "unit": "5",
+      "lb": 7,
+      "kind": "content",
+      "competence": "französischsprachige Welt und internationale Beziehungen: Kolonialisierung und ihre Auswirkungen (z. B. Maghreb, Unabhängigkeitskriege)",
+      "lessons": [
+        "frbos13-kolonialisierung-maghreb"
+      ],
+      "status": "implemented",
+      "evidence": "„Kolonialisierung, Maghreb, Frankophonie und deutsch-französische Beziehungen (A / F)“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "A",
+      "code": "A-5.7",
+      "unit": "5",
+      "lb": 7,
+      "kind": "content",
+      "competence": "wichtige Aspekte aus Geschichte, Politik, Kunst und Kultur (z. B. Französische Revolution, Zweiter Weltkrieg, Zentralismus, Film, Comic)",
+      "lessons": [
+        "frbos13-geschichte-politik-kultur"
+      ],
+      "status": "implemented",
+      "evidence": "„Geschichte, Politik, Kunst und Kultur: Revolution, Zentralismus, Film und Comic“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "A",
+      "code": "A-5.8",
+      "unit": "5",
+      "lb": 7,
+      "kind": "content",
+      "competence": "Sprachreflexion (z. B. soziokulturelle und regionale Varietäten)",
+      "lessons": [
+        "frbos13-sprachreflexion-varietaeten"
+      ],
+      "status": "implemented",
+      "evidence": "„Sprachreflexion: soziokulturelle und regionale Varietäten des Französischen (A / F)“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-1.1.1.1",
+      "unit": "1.1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "verstehen, je nach Situation und (Hör‑)Absicht global oder im Detail, längere und etwas komplexere Äußerungen und Gespräche zu vertrauten Themenbereichen (siehe Themengebiete) mit teils unbekanntem, aber erschließbarem Wortschatz, wenn deutlich artikulierte Standardsprache gesprochen wird und die Möglichkeit zu wiederholtem Hören bzw. Nachfragen besteht.",
+      "lessons": [
+        "frbos13-hoeren-global-detail"
+      ],
+      "status": "supported",
+      "evidence": "„Hör- und Hörsehverstehen: global und im Detail“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-1.1.1.2",
+      "unit": "1.1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "entnehmen gezielt wesentliche Informationen aus längeren, klar strukturierten Gesprächen, Äußerungen und audiovisuellem Material (z. B. Podcast, Videoclip, Filmausschnitt, Nachrichten, Werbespot, Reisebericht, Reportage), um Alltagssituationen sowie berufliche Standardsituationen (z. B. Interview, Smalltalk, einfache Diskussion, Grußwort, Kurzvortrag) zu bewältigen.",
+      "lessons": [
+        "frbos13-hoeren-beruf-medien"
+      ],
+      "status": "supported",
+      "evidence": "„Hör- und Hörsehtexte im Beruf handlungsorientiert nutzen“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-1.1.1.3",
+      "unit": "1.1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "nutzen die gehörten Informationen als Basis für situationsangemessenes Handeln, z. B. Erstellen einer Notiz, Weitergabe von Informationen.",
+      "lessons": [
+        "frbos13-hoeren-beruf-medien"
+      ],
+      "status": "supported",
+      "evidence": "„Hör- und Hörsehtexte im Beruf handlungsorientiert nutzen“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-1.1.2.1",
+      "unit": "1.1.2",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "verstehen global sowie im Detail längere und etwas komplexere Texte, die auch unbekanntes, aber größtenteils erschließbares Sprachmaterial enthalten und die zu vertrauten Themenbereichen (siehe Themengebiete) gehören.",
+      "lessons": [
+        "frbos13-lesen-global-detail"
+      ],
+      "status": "implemented",
+      "evidence": "„Längere Texte global, selektiv und im Detail lesen“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-1.1.2.2",
+      "unit": "1.1.2",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "entnehmen Texten aus der alltäglichen und beruflichen Lebenswelt (z. B. Korrespondenz, Werbematerial, Bericht, Zeitungsartikel, Statistik, Internetauftritt) je nach Situation und Leseabsicht gezielt Informationen.",
+      "lessons": [
+        "frbos13-lesen-global-detail"
+      ],
+      "status": "implemented",
+      "evidence": "„Längere Texte global, selektiv und im Detail lesen“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-1.1.2.3",
+      "unit": "1.1.2",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "erkennen Argumente, Meinungen und Schlussfolgerungen in klar strukturierten Texten (z. B. persönlicher Erfahrungsbericht, Zeitungsartikel, Leserbrief, Kommentar) und nutzen diese zur eigenen Meinungsbildung.",
+      "lessons": [
+        "frbos13-lesen-argumente-exzerpt"
+      ],
+      "status": "implemented",
+      "evidence": "„Argumente, Meinungen und Schlussfolgerungen auswerten“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-1.1.2.4",
+      "unit": "1.1.2",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "nutzen gelesene Informationen als Basis für Entscheidungen und Handlungen, z. B. Ausfüllen von Formularen, Anfertigen von Notizen, Weitergabe von Informationen.",
+      "lessons": [
+        "frbos13-lesen-argumente-exzerpt"
+      ],
+      "status": "implemented",
+      "evidence": "„Argumente, Meinungen und Schlussfolgerungen auswerten“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-1.1.3.1",
+      "unit": "1.1.3",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "beteiligen sich aktiv an Gesprächen in Situationen des Alltags sowie der beruflichen Lebenswelt (z. B. Smalltalk, unkomplizierte Telefongespräche, Empfang von Kunden und Besuchern) und wenden dabei je nach Situation und Gesprächspartner passende sprachliche Mittel an, z. B. geeignete Höflichkeitsformen, Anrede, Verwenden von Du- und Sie-Formen.",
+      "lessons": [
+        "frbos13-sprechen-alltag-beruf"
+      ],
+      "status": "supported",
+      "evidence": "„Gespräche im Alltag und Beruf souverän führen“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-1.1.3.2",
+      "unit": "1.1.3",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "berichten in zusammenhängenden Sätzen über Interessen, Erfahrungen und Sachverhalte, z. B. über Gewohnheiten, Reisen, Schule, Beruf, Praktikum, Mediennutzung, aktuelle Ereignisse (siehe Themengebiete).",
+      "lessons": [
+        "frbos13-sprechen-alltag-beruf"
+      ],
+      "status": "supported",
+      "evidence": "„Gespräche im Alltag und Beruf souverän führen“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-1.1.3.3",
+      "unit": "1.1.3",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "tauschen im Gespräch Meinungen und Informationen zu bekannten Themen (siehe Themengebiete) aus und begründen dabei ihren eigenen Standpunkt.",
+      "lessons": [
+        "frbos13-sprechen-diskussion-interview"
+      ],
+      "status": "supported",
+      "evidence": "„Standpunkte begründen und im Vorstellungsgespräch überzeugen“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-1.1.3.4",
+      "unit": "1.1.3",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "drücken in Gesprächen Gefühle und Wünsche aus und formulieren Ratschläge. Dabei gehen sie auch auf die Aussagen anderer Sprecher ein.",
+      "lessons": [
+        "frbos13-sprechen-diskussion-interview"
+      ],
+      "status": "supported",
+      "evidence": "„Standpunkte begründen und im Vorstellungsgespräch überzeugen“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-1.1.3.5",
+      "unit": "1.1.3",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "geben in einem Interview, beispielsweise im Rahmen eines Vorstellungsgesprächs, konkrete Auskünfte zu ihrer Person, ihren Fähigkeiten und Erfahrungen.",
+      "lessons": [
+        "frbos13-sprechen-diskussion-interview"
+      ],
+      "status": "supported",
+      "evidence": "„Standpunkte begründen und im Vorstellungsgespräch überzeugen“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-1.1.3.6",
+      "unit": "1.1.3",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "setzen geeignete Redemittel zum Beginnen, Aufrechterhalten und Beenden von Gesprächen ein.",
+      "lessons": [
+        "frbos13-sprechen-alltag-beruf"
+      ],
+      "status": "supported",
+      "evidence": "„Gespräche im Alltag und Beruf souverän führen“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-1.1.3.7",
+      "unit": "1.1.3",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "halten zu einem breiteren Spektrum von Themen (z. B. aktuelle Ereignisse und Probleme; Länder, Sehenswürdigkeiten, Regionen und Städte; Unternehmen, Personen und Organisationen) weitgehend frei und mithilfe ausgewählter Medien eine vorbereitete, kurze, adressatengerechte Präsentation.",
+      "lessons": [
+        "frbos13-sprechen-praesentation-phonetik"
+      ],
+      "status": "supported",
+      "evidence": "„Präsentieren sowie Aussprache und Intonation sichern“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-1.1.3.8",
+      "unit": "1.1.3",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "wenden die Aussprache‑ und Intonationsregeln der Standardsprache auch bei unbekannten Wörtern, die bekannten Aussprachemustern folgen, weitgehend sicher an.",
+      "lessons": [
+        "frbos13-sprechen-praesentation-phonetik"
+      ],
+      "status": "supported",
+      "evidence": "„Präsentieren sowie Aussprache und Intonation sichern“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-1.1.3.9",
+      "unit": "1.1.3",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "artikulieren und betonen Wörter und Sätze im Allgemeinen klar, verständlich und an zielsprachlichen Standards orientiert.",
+      "lessons": [
+        "frbos13-sprechen-praesentation-phonetik"
+      ],
+      "status": "supported",
+      "evidence": "„Präsentieren sowie Aussprache und Intonation sichern“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-1.1.4.1",
+      "unit": "1.1.4",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "verfassen logisch strukturierte, zusammenhängende Texte (z. B. private und formelle Briefe und E-Mails, Blog-Einträge, kurze Bewerbungsschreiben, Lebenslauf, Erfahrungsberichte, detaillierte Beschreibungen, Flyer) zu vertrauten Themen (siehe Themengebiete).",
+      "lessons": [
+        "frbos13-schreiben-korrespondenz-text"
+      ],
+      "status": "implemented",
+      "evidence": "„Strukturierte Texte für Beruf und Alltag verfassen“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-1.1.4.2",
+      "unit": "1.1.4",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "geben in ihren Texten Sachinformationen detailliert oder zusammenfassend wieder, drücken ihre Gefühle differenziert aus und äußern und begründen ihre eigene Meinung auch zu kulturellen Angeboten, z. B. Musik, Film, Theater, Literatur. Sie stellen vertraute Themen (siehe Themengebiete) auch abwägend dar.",
+      "lessons": [
+        "frbos13-schreiben-stellungnahme-norm"
+      ],
+      "status": "implemented",
+      "evidence": "„Abwägend Stellung nehmen, Orthographie und Zeichensetzung“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall, zweistufigen Übungsrunden und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-1.1.4.3",
+      "unit": "1.1.4",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "halten sich an Textkonventionen, z. B. Betreffzeile und Grußfloskeln in privaten und formellen Briefen und E-Mails, Formulierungen für Einleitungen und Schlussgedanken in erzählenden, beschreibenden und kommentierenden Texten. Sie verwenden dafür ein erweitertes Repertoire sprachlicher Mittel.",
+      "lessons": [
+        "frbos13-schreiben-korrespondenz-text"
+      ],
+      "status": "implemented",
+      "evidence": "„Strukturierte Texte für Beruf und Alltag verfassen“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-1.1.4.4",
+      "unit": "1.1.4",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "schreiben orthographisch korrekt und wenden die wichtigsten Regeln der Zeichensetzung an.",
+      "lessons": [
+        "frbos13-schreiben-stellungnahme-norm"
+      ],
+      "status": "implemented",
+      "evidence": "„Abwägend Stellung nehmen, Orthographie und Zeichensetzung“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall, zweistufigen Übungsrunden und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-1.1.5.1",
+      "unit": "1.1.5",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "vermitteln in Standardsituationen des privaten und beruflichen Alltags (z. B. Smalltalk, Empfang von Besuchern und Kunden, Terminvereinbarungen, Interviews, Dienstleistungsgespräche, Klärung von Missverständnissen und Problemen auf Reisen) , indem sie die Gesprächsinhalte sinngemäß, ggf. zusammenfassend oder vereinfachend, in der jeweils anderen Sprache mündlich wiedergeben.",
+      "lessons": [
+        "frbos13-sprachmittlung-alltag-medien"
+      ],
+      "status": "supported",
+      "evidence": "„Mündlich und schriftlich sinngemäß sprachmitteln“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-1.1.5.2",
+      "unit": "1.1.5",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "kompensieren bei der Sprachmittlung sprachliche Defizite durch Umschreibungen und die Verwendung von Synonymen und Antonymen.",
+      "lessons": [
+        "frbos13-sprachmittlung-alltag-medien"
+      ],
+      "status": "supported",
+      "evidence": "„Mündlich und schriftlich sinngemäß sprachmitteln“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-1.1.5.3",
+      "unit": "1.1.5",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "übertragen je nach Anforderung der Situation mündlich oder schriftlich Inhalte von längeren und etwas komplexeren Texten (z. B. journalistische Texte, Korrespondenz, Informationsmaterial und Internetauftritte von Institutionen, Organisationen und Unternehmen) sinngemäß, ggf. zusammenfassend, in die jeweils andere Sprache.",
+      "lessons": [
+        "frbos13-sprachmittlung-alltag-medien"
+      ],
+      "status": "supported",
+      "evidence": "„Mündlich und schriftlich sinngemäß sprachmitteln“: Die App übt die schriftliche Sprachmittlung, Inhaltsauswahl und Adressatenorientierung mit Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe; die reale mündliche Übertragung in Gesprächssituationen bleibt im Unterricht."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-1.2.1.1",
+      "unit": "1.2.1",
+      "lb": 3,
+      "kind": "expectation",
+      "competence": "verfügen über einen ausreichend großen Wortschatz und idiomatische Wendungen, um die genannten kommunikativen Aktivitäten und Themen (siehe Themengebiete) sprachlich zu bewältigen.",
+      "lessons": [
+        "frbos13-wortschatz-beruf-gesellschaft",
+        "frbos13-wortbildung-faux-amis"
+      ],
+      "status": "implemented",
+      "evidence": "„Themenwortschatz und idiomatische Wendungen für Alltag und Beruf“, „Wortbildung, Wortfamilien und falsche Freunde (faux amis)“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall, zweistufigen Übungsrunden und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-1.2.1.2",
+      "unit": "1.2.1",
+      "lb": 3,
+      "kind": "expectation",
+      "competence": "verwenden in der Kommunikation (z. B. mit Freunden, Kollegen, Vorgesetzten) Formulierungen und feste Wendungen situations- und adressatengerecht.",
+      "lessons": [
+        "frbos13-register-wendungen"
+      ],
+      "status": "implemented",
+      "evidence": "„Sprachebenen und Wendungen situations- und adressatengerecht wählen“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall, zweistufigen Übungsrunden und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-1.2.1.3",
+      "unit": "1.2.1",
+      "lb": 3,
+      "kind": "expectation",
+      "competence": "lösen wortschatzbedingte Kommunikationsprobleme mit geeigneten Umschreibungs- und Kompensationsstrategien, z. B. Paraphrasieren, Verwendung von Synonymen und Antonymen.",
+      "lessons": [
+        "frbos13-umschreiben-kompensation"
+      ],
+      "status": "implemented",
+      "evidence": "„Wortschatzlücken schließen: Paraphrase, Synonyme, Antonyme und Hyperonyme“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall, zweistufigen Übungsrunden und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-1.2.2.1",
+      "unit": "1.2.2",
+      "lb": 2,
+      "kind": "expectation",
+      "competence": "setzen Personen, Gegenstände, Orte, Sachverhalte und Tätigkeiten zueinander in Beziehung, vergleichen sowie werten sie und geben Mengen an: Adjektiv (Vergleich und Steigerung) Adverb (Bildung, Stellung, Steigerung) Verneinung mit ne…rien , ne…personne Relativpronomen dont ce qui , ce que Bruchzahlen und Prozente",
+      "lessons": [
+        "frbos13-adjektiv-adverb",
+        "frbos13-verneinung-mengen",
+        "frbos13-relativpronomen-dont-ce"
+      ],
+      "status": "implemented",
+      "evidence": "„Adjektiv (Steigerung) und Adverb (Bildung, Stellung, Steigerung)“, „Verneinung mit ne … rien / ne … personne sowie Bruchzahlen und Prozente“, „Relativpronomen: dont, ce qui, ce que und Präposition + lequel“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall, zweistufigen Übungsrunden und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-1.2.2.2",
+      "unit": "1.2.2",
+      "lb": 2,
+      "kind": "expectation",
+      "competence": "stellen zeitliche und logische Bezüge zwischen Handlungen und Zuständen bzw. Gewohnheiten her: weitere regelmäßige und unregelmäßige Verben Zeiten: imparfait , plus-que-parfait , futur simple",
+      "lessons": [
+        "frbos13-verben-zeiten-imparfait-futur",
+        "frbos13-plus-que-parfait"
+      ],
+      "status": "implemented",
+      "evidence": "„Verben im Zusammenhang: imparfait und futur simple“, „Vorzeitigkeit ausdrücken: das plus-que-parfait“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall, zweistufigen Übungsrunden und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-1.2.2.3",
+      "unit": "1.2.2",
+      "lb": 2,
+      "kind": "expectation",
+      "competence": "sprechen über bereits Genanntes und vermeiden Wiederholungen: Pronomen y und en",
+      "lessons": [
+        "frbos13-pronomen-y-en"
+      ],
+      "status": "implemented",
+      "evidence": "„Wiederholungen vermeiden: die Pronomen y und en“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall, zwei Übungsstufen und Schreibaufgaben."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-1.2.2.4",
+      "unit": "1.2.2",
+      "lb": 2,
+      "kind": "expectation",
+      "competence": "äußern Wünsche und Zweifel, geben Ratschläge, drücken Gefühle aus, formulieren Hypothesen und Bedingungen: conditionnel présent conditionnel du passé subjonctif présent (nach gebräuchlichen Ausdrücken) Bedingungssatz Typ 1, 2 und 3",
+      "lessons": [
+        "frbos13-conditionnel-present-passe",
+        "frbos13-bedingungssaetze-1-2-3",
+        "frbos13-subjonctif-present"
+      ],
+      "status": "implemented",
+      "evidence": "„Conditionnel présent und conditionnel du passé“, „Bedingungssätze mit si: Typ 1, Typ 2 und Typ 3“, „Gefühle, Wünsche, Zweifel und Notwendigkeit: der subjonctif présent“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall, zweistufigen Übungsrunden und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-2.1",
+      "unit": "2",
+      "lb": 4,
+      "kind": "expectation",
+      "competence": "nutzen ihr Wissen über französischsprachige Länder (z. B. zu Politik, Geschichte, Kultur, Wirtschaft, länderspezifischen und regionalen Besonderheiten, Bildungssystem und Arbeitswelt) in relevanten Situationen, z. B. für die Kommunikation, zur Einordnung neuer Informationen und aktueller Ereignisse, zu vertiefendem Wissenserwerb.",
+      "lessons": [
+        "frbos13-frankophonie-orientierung"
+      ],
+      "status": "implemented",
+      "evidence": "„Orientierungswissen über französischsprachige Länder gezielt nutzen“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-2.2",
+      "unit": "2",
+      "lb": 4,
+      "kind": "expectation",
+      "competence": "nehmen Gemeinsamkeiten und Unterschiede im Alltag und in der Lebenswelt junger Menschen in Deutschland und in französischsprachigen Ländern bewusst wahr (z. B. hinsichtlich Arbeitswelt / Berufsleben, Freizeitverhalten, Lebensentwürfen) und akzeptieren diese.",
+      "lessons": [
+        "frbos13-lebenswelt-vergleich"
+      ],
+      "status": "implemented",
+      "evidence": "„Lebens- und Arbeitswelten in Deutschland und der Frankophonie vergleichen“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-2.3",
+      "unit": "2",
+      "lb": 4,
+      "kind": "expectation",
+      "competence": "verhalten sich aufgrund ihrer Vertrautheit mit grundlegenden Aspekten der anderen kulturellen Denkweise (z. B. Stellenwert der Familie, Beziehungen, Rollenverständnis, Zeitverständnis) ihren Kommunikationspartnern gegenüber aufgeschlossen und kooperativ.",
+      "lessons": [
+        "frbos13-denkweisen-werte"
+      ],
+      "status": "implemented",
+      "evidence": "„Kulturelle Denkweisen verstehen: Familie, Werte, Zeit und Laizität“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-2.4",
+      "unit": "2",
+      "lb": 4,
+      "kind": "expectation",
+      "competence": "bewältigen Begegnungssituationen mit französischen Muttersprachlern, indem sie wichtige kulturspezifische Konventionen des gesellschaftlichen Umgangs (z. B. Art und Umfang von Smalltalk im privaten und beruflichen Kontext, Verhalten bei Einladungen) beachten.",
+      "lessons": [
+        "frbos13-begegnung-nonverbal"
+      ],
+      "status": "supported",
+      "evidence": "„Begegnungssituationen meistern: Smalltalk, Einladungen, Gestik und Mimik“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-2.5",
+      "unit": "2",
+      "lb": 4,
+      "kind": "expectation",
+      "competence": "achten für das Gelingen der Kommunikation auch auf kulturspezifische nicht-sprachliche Mittel (Gestik und Mimik).",
+      "lessons": [
+        "frbos13-begegnung-nonverbal"
+      ],
+      "status": "supported",
+      "evidence": "„Begegnungssituationen meistern: Smalltalk, Einladungen, Gestik und Mimik“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-2.6",
+      "unit": "2",
+      "lb": 4,
+      "kind": "expectation",
+      "competence": "gehen mit stereotypen Vorstellungen und Vorurteilen problembewusst um, indem sie diese hinterfragen und ggf. angemessen reagieren.",
+      "lessons": [
+        "frbos13-stereotype-vorurteile"
+      ],
+      "status": "implemented",
+      "evidence": "„Stereotype und Vorurteile kritisch hinterfragen“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-3.1",
+      "unit": "3",
+      "lb": 5,
+      "kind": "expectation",
+      "competence": "nutzen zur Erschließung unbekannter Wörter ihre Mutter- und Fremdsprachenkenntnisse, ihr erweitertes Wissen über Wortbildung und Wortfamilien sowie den Kontext.",
+      "lessons": [
+        "frbos13-wortentschluesselung-lesetechnik"
+      ],
+      "status": "implemented",
+      "evidence": "„Unbekannte Wörter erschließen und Lesetechniken anwenden“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-3.2",
+      "unit": "3",
+      "lb": 5,
+      "kind": "expectation",
+      "competence": "setzen Techniken des Leseverstehens zum globalen, selektiven und detaillierten Lesen (z. B. Struktur- und Schlüsselwörter erkennen bzw. markieren, Stichpunkte notieren) ein, um komplexeren Texten aus der alltäglichen und beruflichen Lebenswelt (z. B. Flyer, Werbematerial, (Reise‑)Bericht, Korrespondenz, Zeitungsartikel, Internetauftritt) gezielt Informationen zu entnehmen.",
+      "lessons": [
+        "frbos13-wortentschluesselung-lesetechnik"
+      ],
+      "status": "implemented",
+      "evidence": "„Unbekannte Wörter erschließen und Lesetechniken anwenden“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-3.3",
+      "unit": "3",
+      "lb": 5,
+      "kind": "expectation",
+      "competence": "entnehmen Hör‑ und Hörsehtexten (z. B. Nachrichten, Reportage, Podcast, Interview, Kurzvortrag, Grußwort, Präsentation, Kurzfilm, Filmausschnitt, Videoclip, Werbespot) gezielt Informationen, indem sie Techniken des Hör‑ und Hörsehverstehens anwenden, z. B. Schlüsselbegriffe wahrnehmen, Text-Bild-Beziehungen sowie nonverbale und extraverbale Elemente erfassen.",
+      "lessons": [
+        "frbos13-hoersehen-bildanalyse"
+      ],
+      "status": "supported",
+      "evidence": "„Hörsehverstehen sowie Karikaturen, Statistiken und Werbung auswerten“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-3.4",
+      "unit": "3",
+      "lb": 5,
+      "kind": "expectation",
+      "competence": "entnehmen bildlichen und grafischen Darstellungen (z. B. Karikaturen, Statistiken, Plakaten, Werbeanzeigen, Fotos) Informationen und versprachlichen diese.",
+      "lessons": [
+        "frbos13-hoersehen-bildanalyse"
+      ],
+      "status": "implemented",
+      "evidence": "„Hörsehverstehen sowie Karikaturen, Statistiken und Werbung auswerten“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-3.5",
+      "unit": "3",
+      "lb": 5,
+      "kind": "expectation",
+      "competence": "erfassen Funktion und Wirkung von Texten, indem sie wichtige formale und sprachliche Gestaltungsmerkmale (z. B. Aufbau, Sprachebene, medien‑ und textsortenspezifischen Sprachgebrauch beispielsweise im elektronischen Informationsaustausch) erkennen. Bei der eigenen Textproduktion setzen sie Gestaltungsmittel gezielt ein.",
+      "lessons": [
+        "frbos13-funktion-wirkung-register"
+      ],
+      "status": "implemented",
+      "evidence": "„Funktion, Wirkung und sprachliche Gestaltung von Texten analysieren“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-3.6",
+      "unit": "3",
+      "lb": 5,
+      "kind": "expectation",
+      "competence": "planen (z. B. mittels Stoffsammlung, Gliederung) mündliche und schriftliche Texte und gestalten diese textsorten- und adressatengerecht.",
+      "lessons": [
+        "frbos13-planen-quellen-konventionen"
+      ],
+      "status": "supported",
+      "evidence": "„Texte planen, Quellen verarbeiten und zielkulturelle Konventionen beachten“: Die App trainiert Stoffsammlung, Gliederung, Quellenverarbeitung, Textgestaltung und Überarbeitung schriftlicher Texte; die mündliche Textgestaltung und freie Präsentation bleiben im Unterricht."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-3.7",
+      "unit": "3",
+      "lb": 5,
+      "kind": "expectation",
+      "competence": "wählen gezielt Informationen aus verschiedenen geeigneten zielsprachigen Quellen (z. B. Nachschlagewerke, Internet, Sprachzeitschriften) aus und verarbeiten diese (z. B. durch Vereinfachung, Zusammenfassung, Umstrukturierung) für die Erstellung eigener Texte.",
+      "lessons": [
+        "frbos13-planen-quellen-konventionen"
+      ],
+      "status": "supported",
+      "evidence": "„Texte planen, Quellen verarbeiten und zielkulturelle Konventionen beachten“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-3.8",
+      "unit": "3",
+      "lb": 5,
+      "kind": "expectation",
+      "competence": "wenden beim Erschließen und Erstellen von Texten ihr Wissen über zielkulturelle Textkonventionen (z. B. Aufbau und Gestaltung von Briefen / Korrespondenz) an.",
+      "lessons": [
+        "frbos13-planen-quellen-konventionen"
+      ],
+      "status": "implemented",
+      "evidence": "„Texte planen, Quellen verarbeiten und zielkulturelle Konventionen beachten“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-3.9",
+      "unit": "3",
+      "lb": 5,
+      "kind": "expectation",
+      "competence": "gestalten je nach Situation und Absicht mithilfe verschiedener Medien Texte und Dokumente kreativ (z. B. Flyer, Werbe- und Informationsmaterial, Beiträge für Webseiten) oder setzen diese szenisch um, z. B. sinngestaltendes Vorlesen / Vortragen, Präsentation, kurzes Hördokument.",
+      "lessons": [
+        "frbos13-medien-kreativ-praesentation"
+      ],
+      "status": "supported",
+      "evidence": "„Dokumente mediengestützt kreativ gestalten und präsentieren“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-4.1",
+      "unit": "4",
+      "lb": 6,
+      "kind": "expectation",
+      "competence": "wenden Methoden der Selbstkorrektur sowie individuell geeignete und effektive Techniken zum Erlernen, Vertiefen und Wiederholen von sprachlichen Mitteln an, z. B. Wortfelder bilden, Kontexte erfinden, Synonyme/Antonyme finden.",
+      "lessons": [
+        "frbos13-selbstkorrektur-lerntechniken"
+      ],
+      "status": "implemented",
+      "evidence": "„Selbstkorrektur, Fehlerprotokoll und effektive Lerntechniken“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-4.2",
+      "unit": "4",
+      "lb": 6,
+      "kind": "expectation",
+      "competence": "wenden selbständig Grammatiken und zweisprachige Wörterbücher (beides auch in digitaler Form) zum Verständnis von Wörtern und Strukturen, zur Erweiterung ihres Repertoires an sprachlichen Mitteln und zur Überprüfung selbst verfasster Texte an.",
+      "lessons": [
+        "frbos13-nachschlagewerke-kontrastiv"
+      ],
+      "status": "implemented",
+      "evidence": "„Nachschlagewerke, digitale Wörterbücher und Sprachvergleich gezielt nutzen“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-4.3",
+      "unit": "4",
+      "lb": 6,
+      "kind": "expectation",
+      "competence": "nutzen vorhandene Sprachkenntnisse und Erkenntnisse aus dem kontrastiven Vergleich mit der Muttersprache und anderen bereits erworbenen Fremdsprachen für das eigene Sprachenlernen.",
+      "lessons": [
+        "frbos13-nachschlagewerke-kontrastiv"
+      ],
+      "status": "implemented",
+      "evidence": "„Nachschlagewerke, digitale Wörterbücher und Sprachvergleich gezielt nutzen“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-4.4",
+      "unit": "4",
+      "lb": 6,
+      "kind": "expectation",
+      "competence": "wenden ihr fremdsprachenspezifisches Methodenrepertoire, ggf. mit gelegentlicher Hilfestellung, auch bei authentischen Quellen und anderen komplexeren Aufgabenstellungen an.",
+      "lessons": [
+        "frbos13-erschliessen-authentisch"
+      ],
+      "status": "implemented",
+      "evidence": "„Methodenrepertoire an authentischen Quellen sicher anwenden“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-4.5",
+      "unit": "4",
+      "lb": 6,
+      "kind": "expectation",
+      "competence": "erschließen selbständig unbekannte Wörter aus dem situativen Zusammenhang, dem sprachlichen Kontext und mithilfe von Wortbildungsmustern (z. B. Präfixe und Suffixe, Wortfamilien), um ihren Wortschatz zu erweitern.",
+      "lessons": [
+        "frbos13-erschliessen-authentisch"
+      ],
+      "status": "implemented",
+      "evidence": "„Methodenrepertoire an authentischen Quellen sicher anwenden“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-4.6",
+      "unit": "4",
+      "lb": 6,
+      "kind": "expectation",
+      "competence": "verbessern ihre Sprachkompetenz, indem sie ihren Lernprozess reflektieren, die Arbeitsergebnisse auswerten sowie selbständig geeignete Hilfsmittel (z. B. Lernsoftware, Übungsmaterial) verwenden.",
+      "lessons": [
+        "frbos13-lernreflexion-zeitmanagement"
+      ],
+      "status": "implemented",
+      "evidence": "„Lernprozess reflektieren, Portfolio führen und Zeitmanagement steuern“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-4.7",
+      "unit": "4",
+      "lb": 6,
+      "kind": "expectation",
+      "competence": "nutzen eigenständig Möglichkeiten, um ihren Lernfortschritt zu dokumentieren und zu evaluieren, z. B. Lerntagebuch, Portfolio.",
+      "lessons": [
+        "frbos13-lernreflexion-zeitmanagement"
+      ],
+      "status": "implemented",
+      "evidence": "„Lernprozess reflektieren, Portfolio führen und Zeitmanagement steuern“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-5.1",
+      "unit": "5",
+      "lb": 7,
+      "kind": "expectation",
+      "competence": "setzen sich auf der Grundlage ihrer Kenntnisse bewusst mit der französischen Sprache und den mit ihr verbundenen Kulturräumen auseinander.",
+      "lessons": [
+        "frbos13-individuum-lebensplaene"
+      ],
+      "status": "implemented",
+      "evidence": "„Individuum und Alltag: Lebensbedingungen, Zukunftspläne und Gesundheit“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-5.2",
+      "unit": "5",
+      "lb": 7,
+      "kind": "expectation",
+      "competence": "bewältigen Kommunikationssituationen zu den folgenden Themengebieten mithilfe der in den Lernbereichen 1–4 ausgewiesenen Kompetenzen:",
+      "lessons": [
+        "frbos13-individuum-lebensplaene"
+      ],
+      "status": "implemented",
+      "evidence": "„Individuum und Alltag: Lebensbedingungen, Zukunftspläne und Gesundheit“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-5.3",
+      "unit": "5",
+      "lb": 7,
+      "kind": "content",
+      "competence": "Individuum und tägliches Leben: Lebensbedingungen Zukunftspläne und Erfahrungen Freizeit, Sport und Reisen Gesundheit und Ernährung",
+      "lessons": [
+        "frbos13-individuum-lebensplaene"
+      ],
+      "status": "implemented",
+      "evidence": "„Individuum und Alltag: Lebensbedingungen, Zukunftspläne und Gesundheit“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-5.4",
+      "unit": "5",
+      "lb": 7,
+      "kind": "content",
+      "competence": "Gesellschaft und aktuelles Geschehen: soziale und globale Belange (z. B. ehrenamtliches Engagement, (Jugend‑)Arbeitslosigkeit, Migration, Umweltschutz) aktuelle politische und gesellschaftliche Ereignisse",
+      "lessons": [
+        "frbos13-gesellschaft-soziales-klima"
+      ],
+      "status": "implemented",
+      "evidence": "„Gesellschaft und aktuelles Geschehen: Soziales, Migration, Klima und Technik“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-5.5",
+      "unit": "5",
+      "lb": 7,
+      "kind": "content",
+      "competence": "Wirtschaft und Arbeitsleben: Studium / Ausbildung Berufe und Arbeitswelt Unternehmen, Produkte und Branchen",
+      "lessons": [
+        "frbos13-wirtschaft-beruf-branchen"
+      ],
+      "status": "implemented",
+      "evidence": "„Wirtschaft und Arbeitsleben: Berufswahl, Arbeitsbedingungen und Schlüsselbranchen“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "AHR",
+      "code": "AHR-5.6",
+      "unit": "5",
+      "lb": 7,
+      "kind": "content",
+      "competence": "Landeskunde: weitere Regionen, Städte, Sehenswürdigkeiten weitere Feste, Feiertage und Traditionen bedeutende Persönlichkeiten wichtige geschichtliche Ereignisse",
+      "lessons": [
+        "frbos13-regionen-feste-persoenlichkeiten",
+        "frbos13-geschichte-politik-kultur"
+      ],
+      "status": "implemented",
+      "evidence": "„Regionen, Städte, Traditionen und bedeutende Persönlichkeiten“, „Geschichte, Politik, Kunst und Kultur: Revolution, Zentralismus, Film und Comic“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "F",
+      "code": "F-1.1.1.1",
+      "unit": "1.1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "verstehen, je nach Situation und (Hör‑)Absicht global oder im Detail, längere und etwas komplexere Äußerungen und Gespräche zu vertrauten Themenbereichen (siehe Themengebiete) mit teils unbekanntem, aber erschließbarem Wortschatz, wenn klar artikulierte Standardsprache gesprochen wird und die Möglichkeit zu wiederholtem Hören bzw. Nachfragen besteht.",
+      "lessons": [
+        "frbos13-hoeren-global-detail"
+      ],
+      "status": "supported",
+      "evidence": "„Hör- und Hörsehverstehen: global und im Detail“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "F",
+      "code": "F-1.1.1.2",
+      "unit": "1.1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "entnehmen gezielt Informationen aus längeren, klar strukturierten Gesprächen, Äußerungen und audiovisuellem Material (z. B. Podcast, Videoclip, Filmausschnitt, Nachrichten, Werbespot, Reisebericht, Reportage), um Alltagssituationen und berufliche Standardsituationen (z. B. Interview, Smalltalk, einfache Diskussion, Grußwort, Kurzvortrag) zu bewältigen.",
+      "lessons": [
+        "frbos13-hoeren-beruf-medien"
+      ],
+      "status": "supported",
+      "evidence": "„Hör- und Hörsehtexte im Beruf handlungsorientiert nutzen“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "F",
+      "code": "F-1.1.1.3",
+      "unit": "1.1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "nutzen die gehörten Informationen als Basis für situationsangemessenes Handeln, z. B. Erstellen einer Notiz, Weitergabe von Informationen.",
+      "lessons": [
+        "frbos13-hoeren-beruf-medien"
+      ],
+      "status": "supported",
+      "evidence": "„Hör- und Hörsehtexte im Beruf handlungsorientiert nutzen“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "F",
+      "code": "F-1.1.2.1",
+      "unit": "1.1.2",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "verstehen global sowie im Detail längere und etwas komplexere Texte, die auch unbekanntes, aber größtenteils erschließbares Sprachmaterial enthalten, auch zu weniger vertrauten Themen (siehe Themengebiete).",
+      "lessons": [
+        "frbos13-lesen-global-detail"
+      ],
+      "status": "implemented",
+      "evidence": "„Längere Texte global, selektiv und im Detail lesen“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "F",
+      "code": "F-1.1.2.2",
+      "unit": "1.1.2",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "entnehmen Texten aus der alltäglichen und beruflichen Lebenswelt (z. B. Korrespondenz, Werbematerial, Bericht, Zeitungsartikel, Statistik, Internetauftritt) je nach Situation und Leseabsicht gezielt auch umfangreichere Informationen.",
+      "lessons": [
+        "frbos13-lesen-global-detail"
+      ],
+      "status": "implemented",
+      "evidence": "„Längere Texte global, selektiv und im Detail lesen“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "F",
+      "code": "F-1.1.2.3",
+      "unit": "1.1.2",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "erkennen Argumente, Meinungen und Schlussfolgerungen in klar strukturierten Texten (z. B. persönlicher Erfahrungsbericht, Zeitungsartikel, Leserbrief, Kommentar) und nutzen diese zur eigenen Meinungsbildung.",
+      "lessons": [
+        "frbos13-lesen-argumente-exzerpt"
+      ],
+      "status": "implemented",
+      "evidence": "„Argumente, Meinungen und Schlussfolgerungen auswerten“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "F",
+      "code": "F-1.1.2.4",
+      "unit": "1.1.2",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "nutzen gelesene Informationen als Basis für Entscheidungen und Handlungen, z. B. Ausfüllen von Formularen, Anfertigen von Notizen, Weitergabe von Informationen.",
+      "lessons": [
+        "frbos13-lesen-argumente-exzerpt"
+      ],
+      "status": "implemented",
+      "evidence": "„Argumente, Meinungen und Schlussfolgerungen auswerten“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "F",
+      "code": "F-1.1.3.1",
+      "unit": "1.1.3",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "beteiligen sich mit einiger Sicherheit aktiv an Gesprächen in Situationen des Alltags und der beruflichen Lebenswelt (z. B. Alltagsdiskussionen, Smalltalk mit Kunden und Besuchern, unkomplizierte Telefongespräche) und wenden dabei je nach Situation und Gesprächspartner passende sprachliche Mittel (z. B. geeignete Höflichkeitsformen, Anrede, Verwendung von Du‑ und Sie-Formen) an.",
+      "lessons": [
+        "frbos13-sprechen-alltag-beruf"
+      ],
+      "status": "supported",
+      "evidence": "„Gespräche im Alltag und Beruf souverän führen“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "F",
+      "code": "F-1.1.3.2",
+      "unit": "1.1.3",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "berichten zusammenhängend über Interessen, Erfahrungen und Sachverhalte, z. B. über Gewohnheiten, Reisen, Schule, Beruf, Praktikum, Mediennutzung, aktuelle Ereignisse (siehe Themengebiete).",
+      "lessons": [
+        "frbos13-sprechen-alltag-beruf"
+      ],
+      "status": "supported",
+      "evidence": "„Gespräche im Alltag und Beruf souverän führen“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "F",
+      "code": "F-1.1.3.3",
+      "unit": "1.1.3",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "tauschen im Gespräch Meinungen und Informationen zu bekannten Themen (siehe Themengebiete) aus und begründen dabei ihren eigenen Standpunkt.",
+      "lessons": [
+        "frbos13-sprechen-diskussion-interview"
+      ],
+      "status": "supported",
+      "evidence": "„Standpunkte begründen und im Vorstellungsgespräch überzeugen“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "F",
+      "code": "F-1.1.3.4",
+      "unit": "1.1.3",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "drücken in Gesprächen Gefühle und Wünsche aus und formulieren Ratschläge. Dabei gehen sie auch auf die Aussagen anderer Sprecher ein.",
+      "lessons": [
+        "frbos13-sprechen-diskussion-interview"
+      ],
+      "status": "supported",
+      "evidence": "„Standpunkte begründen und im Vorstellungsgespräch überzeugen“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "F",
+      "code": "F-1.1.3.5",
+      "unit": "1.1.3",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "geben in einem Interview, beispielsweise im Rahmen eines Vorstellungsgesprächs, konkrete Auskünfte zu ihrer Person, ihren Fähigkeiten und Erfahrungen, Absichten und Beweggründen.",
+      "lessons": [
+        "frbos13-sprechen-diskussion-interview"
+      ],
+      "status": "supported",
+      "evidence": "„Standpunkte begründen und im Vorstellungsgespräch überzeugen“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "F",
+      "code": "F-1.1.3.6",
+      "unit": "1.1.3",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "setzen gezielt geeignete Redemittel zum Beginnen, Aufrechterhalten und Beenden von Gesprächen ein.",
+      "lessons": [
+        "frbos13-sprechen-alltag-beruf"
+      ],
+      "status": "supported",
+      "evidence": "„Gespräche im Alltag und Beruf souverän führen“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "F",
+      "code": "F-1.1.3.7",
+      "unit": "1.1.3",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "halten zu einem breiteren Spektrum von Themen (z. B. aktuelle Ereignisse und Probleme; Länder, Sehenswürdigkeiten, Regionen und Städte; Unternehmen, Personen und Organisationen) weitgehend frei und mithilfe ausgewählter Medien eine vorbereitete, kurze, adressatengerechte Präsentation.",
+      "lessons": [
+        "frbos13-sprechen-praesentation-phonetik"
+      ],
+      "status": "supported",
+      "evidence": "„Präsentieren sowie Aussprache und Intonation sichern“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "F",
+      "code": "F-1.1.3.8",
+      "unit": "1.1.3",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "wenden die Aussprache‑ und Intonationsregeln der Standard‑Zielsprache auch bei unbekannten Wörtern, die bekannten Aussprachemustern folgen, weitgehend sicher an.",
+      "lessons": [
+        "frbos13-sprechen-praesentation-phonetik"
+      ],
+      "status": "supported",
+      "evidence": "„Präsentieren sowie Aussprache und Intonation sichern“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "F",
+      "code": "F-1.1.3.9",
+      "unit": "1.1.3",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "artikulieren und betonen Wörter und Sätze im Allgemeinen klar, verständlich und an zielsprachlichen Standards orientiert.",
+      "lessons": [
+        "frbos13-sprechen-praesentation-phonetik"
+      ],
+      "status": "supported",
+      "evidence": "„Präsentieren sowie Aussprache und Intonation sichern“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "F",
+      "code": "F-1.1.4.1",
+      "unit": "1.1.4",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "verfassen strukturierte, zusammenhängende Texte (z. B. private und formelle Briefe und E‑Mails, Blog-Einträge, Bewerbungsschreiben, Lebenslauf, Erfahrungsberichte, detaillierte Beschreibungen, Flyer) zu vertrauten Themen (siehe Themengebiete).",
+      "lessons": [
+        "frbos13-schreiben-korrespondenz-text"
+      ],
+      "status": "implemented",
+      "evidence": "„Strukturierte Texte für Beruf und Alltag verfassen“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "F",
+      "code": "F-1.1.4.2",
+      "unit": "1.1.4",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "geben in ihren Texten Sachinformationen detailliert oder zusammenfassend wieder, drücken ihre Gefühle differenziert aus und äußern und begründen ihre eigene Meinung. Sie stellen vertraute Themen (siehe Themengebiete) auch abwägend dar.",
+      "lessons": [
+        "frbos13-schreiben-stellungnahme-norm"
+      ],
+      "status": "implemented",
+      "evidence": "„Abwägend Stellung nehmen, Orthographie und Zeichensetzung“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall, zweistufigen Übungsrunden und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "F",
+      "code": "F-1.1.4.3",
+      "unit": "1.1.4",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "halten sich an Textkonventionen, z. B. Betreffzeile und Grußfloskeln in privaten und formellen Briefen und E‑Mails, Formulierungen für Einleitungen und Schlussgedanken in erzählenden, beschreibenden und kommentierenden Texten. Sie verwenden dabei ein angemessen breites Repertoire an sprachlichen Mitteln.",
+      "lessons": [
+        "frbos13-schreiben-korrespondenz-text"
+      ],
+      "status": "implemented",
+      "evidence": "„Strukturierte Texte für Beruf und Alltag verfassen“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "F",
+      "code": "F-1.1.4.4",
+      "unit": "1.1.4",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "schreiben orthographisch korrekt und wenden die wichtigsten Regeln der Zeichensetzung an.",
+      "lessons": [
+        "frbos13-schreiben-stellungnahme-norm"
+      ],
+      "status": "implemented",
+      "evidence": "„Abwägend Stellung nehmen, Orthographie und Zeichensetzung“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall, zweistufigen Übungsrunden und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "F",
+      "code": "F-1.1.5.1",
+      "unit": "1.1.5",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "vermitteln in Standardsituationen des privaten und beruflichen Alltags (z. B. Alltagsdiskussionen, Smalltalk mit Kunden und Besuchern, Terminvereinbarungen, Interviews, Dienstleistungsgespräche, Klärung von Missverständnissen und Problemen auf Reisen), indem sie die relevanten Gesprächsinhalte sinngemäß, ggf. zusammenfassend, in der jeweils anderen Sprache mündlich wiedergeben.",
+      "lessons": [
+        "frbos13-sprachmittlung-alltag-medien"
+      ],
+      "status": "supported",
+      "evidence": "„Mündlich und schriftlich sinngemäß sprachmitteln“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "F",
+      "code": "F-1.1.5.2",
+      "unit": "1.1.5",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "kompensieren bei der Sprachmittlung sprachliche Defizite durch Umschreibungen und die Verwendung von Synonymen und Antonymen.",
+      "lessons": [
+        "frbos13-sprachmittlung-alltag-medien"
+      ],
+      "status": "supported",
+      "evidence": "„Mündlich und schriftlich sinngemäß sprachmitteln“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "F",
+      "code": "F-1.1.5.3",
+      "unit": "1.1.5",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "übertragen je nach Anforderung der Situation mündlich oder schriftlich die relevanten Inhalte von längeren und etwas komplexeren Texten (z. B. journalistische Texte, Ton- und Filmbeiträge, Korrespondenz, Informationsmaterial und Internetauftritte von Institutionen, Organisationen und Unternehmen) sinngemäß, ggf. zusammenfassend, in die jeweils andere Sprache.",
+      "lessons": [
+        "frbos13-sprachmittlung-alltag-medien"
+      ],
+      "status": "supported",
+      "evidence": "„Mündlich und schriftlich sinngemäß sprachmitteln“: Die App übt die schriftliche Sprachmittlung, Inhaltsauswahl und Adressatenorientierung mit Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe; die reale mündliche Übertragung in Gesprächssituationen bleibt im Unterricht."
+    },
+    {
+      "track": "F",
+      "code": "F-1.2.1.1",
+      "unit": "1.2.1",
+      "lb": 3,
+      "kind": "expectation",
+      "competence": "verfügen über einen ausreichend großen Wortschatz und idiomatische Wendungen, um die genannten kommunikativen Aktivitäten und Themen (siehe Themengebiete) sprachlich angemessen zu bewältigen.",
+      "lessons": [
+        "frbos13-wortschatz-beruf-gesellschaft",
+        "frbos13-wortbildung-faux-amis"
+      ],
+      "status": "implemented",
+      "evidence": "„Themenwortschatz und idiomatische Wendungen für Alltag und Beruf“, „Wortbildung, Wortfamilien und falsche Freunde (faux amis)“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall, zweistufigen Übungsrunden und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "F",
+      "code": "F-1.2.1.2",
+      "unit": "1.2.1",
+      "lb": 3,
+      "kind": "expectation",
+      "competence": "verwenden in der Kommunikation (z. B. mit Freunden, Kollegen, Vorgesetzten) Formulierungen und feste Wendungen situations- und adressatengerecht.",
+      "lessons": [
+        "frbos13-register-wendungen"
+      ],
+      "status": "implemented",
+      "evidence": "„Sprachebenen und Wendungen situations- und adressatengerecht wählen“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall, zweistufigen Übungsrunden und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "F",
+      "code": "F-1.2.1.3",
+      "unit": "1.2.1",
+      "lb": 3,
+      "kind": "expectation",
+      "competence": "lösen wortschatzbedingte Kommunikationsprobleme mit geeigneten Umschreibungs- und Kompensationsstrategien, z. B. Paraphrasieren, Verwendung von Synonymen, Antonymen und Oberbegriffen.",
+      "lessons": [
+        "frbos13-umschreiben-kompensation"
+      ],
+      "status": "implemented",
+      "evidence": "„Wortschatzlücken schließen: Paraphrase, Synonyme, Antonyme und Hyperonyme“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall, zweistufigen Übungsrunden und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "F",
+      "code": "F-1.2.2.1",
+      "unit": "1.2.2",
+      "lb": 2,
+      "kind": "expectation",
+      "competence": "setzen Personen, Gegenstände, Orte, Sachverhalte und Tätigkeiten zueinander in Beziehung, werten sie und drücken Besitzverhältnisse aus: Relativsatz mit dont Präposition + lequel Demonstrativ- und Possessivpronomen",
+      "lessons": [
+        "frbos13-relativpronomen-dont-ce",
+        "frbos13-demonstrativ-possessiv"
+      ],
+      "status": "implemented",
+      "evidence": "„Relativpronomen: dont, ce qui, ce que und Präposition + lequel“, „Demonstrativ- und Possessivpronomen (Wahlpflichtfach F)“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall, zweistufigen Übungsrunden und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "F",
+      "code": "F-1.2.2.2",
+      "unit": "1.2.2",
+      "lb": 2,
+      "kind": "expectation",
+      "competence": "stellen zeitliche Bezüge zwischen Handlungen her: plus-que-parfait",
+      "lessons": [
+        "frbos13-plus-que-parfait"
+      ],
+      "status": "implemented",
+      "evidence": "„Vorzeitigkeit ausdrücken: das plus-que-parfait“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall, zweistufigen Übungsrunden und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "F",
+      "code": "F-1.2.2.3",
+      "unit": "1.2.2",
+      "lb": 2,
+      "kind": "expectation",
+      "competence": "sprechen über bereits Genanntes und vermeiden Wiederholungen: Angleichung des Partizips bei vorausgehendem Objekt Stellung von zwei Objektpronomen (auch in Kombination mit y und en )",
+      "lessons": [
+        "frbos13-pronomen-y-en",
+        "frbos13-zwei-pronomen-accord"
+      ],
+      "status": "implemented",
+      "evidence": "„Wiederholungen vermeiden: die Pronomen y und en“ und „Zwei Objektpronomen und Partizipangleichung bei vorausgehendem COD“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall, zwei Übungsstufen und Schreibaufgaben."
+    },
+    {
+      "track": "F",
+      "code": "F-1.2.2.4",
+      "unit": "1.2.2",
+      "lb": 2,
+      "kind": "expectation",
+      "competence": "äußern Wünsche und Zweifel, geben Ratschläge, drücken Gefühle aus, formulieren Hypothesen und nicht mehr erfüllbare Bedingungen: subjonctif présent (nach gebräuchlichen Ausdrücken) conditionnel du passé Bedingungssatz Typ 3",
+      "lessons": [
+        "frbos13-conditionnel-present-passe",
+        "frbos13-bedingungssaetze-1-2-3",
+        "frbos13-subjonctif-present"
+      ],
+      "status": "implemented",
+      "evidence": "„Conditionnel présent und conditionnel du passé“, „Bedingungssätze mit si: Typ 1, Typ 2 und Typ 3“, „Gefühle, Wünsche, Zweifel und Notwendigkeit: der subjonctif présent“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall, zweistufigen Übungsrunden und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "F",
+      "code": "F-1.2.2.5",
+      "unit": "1.2.2",
+      "lb": 2,
+      "kind": "expectation",
+      "competence": "verstehen stilistisch anspruchsvollere Texte: la voix passive (rezeptiv) gérondif (rezeptiv) participe présent (rezeptiv)",
+      "lessons": [
+        "frbos13-voix-passive",
+        "frbos13-gerondif",
+        "frbos13-participe-present"
+      ],
+      "status": "implemented",
+      "evidence": "„La voix passive und passivische Ersatzformen (A / F)“, „Gleichzeitigkeit, Mittel und Bedingung: das gérondif (A / F)“, „Texte straffen: das participe présent (A / F)“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall, zweistufigen Übungsrunden und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "F",
+      "code": "F-2.1",
+      "unit": "2",
+      "lb": 4,
+      "kind": "expectation",
+      "competence": "setzen ihr Wissen über französischsprachige Länder (z. B. zu Politik, Geschichte, Kultur, Wirtschaft, länderspezifischen und regionalen Besonderheiten, Bildungssystem und Arbeitswelt) in relevanten Situationen gezielt ein, z. B. zur Kommunikation, zur Einordnung neuer Informationen und aktueller Ereignisse, zu vertiefendem Wissenserwerb.",
+      "lessons": [
+        "frbos13-frankophonie-orientierung"
+      ],
+      "status": "implemented",
+      "evidence": "„Orientierungswissen über französischsprachige Länder gezielt nutzen“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "F",
+      "code": "F-2.2",
+      "unit": "2",
+      "lb": 4,
+      "kind": "expectation",
+      "competence": "nehmen Gemeinsamkeiten und Unterschiede im Alltag und der Lebenswelt junger Menschen in Deutschland und in französischsprachigen Ländern bewusst wahr (z. B. hinsichtlich Arbeitswelt / Berufsleben, Freizeitverhalten, Lebensentwürfen), akzeptieren und reflektieren diese.",
+      "lessons": [
+        "frbos13-lebenswelt-vergleich"
+      ],
+      "status": "implemented",
+      "evidence": "„Lebens- und Arbeitswelten in Deutschland und der Frankophonie vergleichen“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "F",
+      "code": "F-2.3",
+      "unit": "2",
+      "lb": 4,
+      "kind": "expectation",
+      "competence": "verhalten sich aufgrund ihrer Vertrautheit mit grundlegenden Aspekten der anderen kulturellen Denkweise (z. B. Stellenwert der Familie, Beziehungen, Rollenverständnis, Zeitverständnis) ihren Kommunikationspartnern gegenüber aufgeschlossen und kooperativ.",
+      "lessons": [
+        "frbos13-denkweisen-werte"
+      ],
+      "status": "implemented",
+      "evidence": "„Kulturelle Denkweisen verstehen: Familie, Werte, Zeit und Laizität“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "F",
+      "code": "F-2.4",
+      "unit": "2",
+      "lb": 4,
+      "kind": "expectation",
+      "competence": "bewältigen Begegnungssituationen mit französischen Muttersprachlern, indem sie wichtige kulturspezifische Konventionen des gesellschaftlichen Umgangs (z. B. angemessene Höflichkeit, Art und Umfang von Smalltalk im privaten und beruflichen Kontext, Verhalten bei Einladungen) beachten.",
+      "lessons": [
+        "frbos13-begegnung-nonverbal"
+      ],
+      "status": "supported",
+      "evidence": "„Begegnungssituationen meistern: Smalltalk, Einladungen, Gestik und Mimik“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "F",
+      "code": "F-2.5",
+      "unit": "2",
+      "lb": 4,
+      "kind": "expectation",
+      "competence": "achten für das Gelingen der Kommunikation auch auf kulturspezifische nichtsprachliche Mittel (Gestik und Mimik).",
+      "lessons": [
+        "frbos13-begegnung-nonverbal"
+      ],
+      "status": "supported",
+      "evidence": "„Begegnungssituationen meistern: Smalltalk, Einladungen, Gestik und Mimik“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "F",
+      "code": "F-2.6",
+      "unit": "2",
+      "lb": 4,
+      "kind": "expectation",
+      "competence": "gehen mit stereotypen Vorstellungen und Vorurteilen problembewusst um, indem sie diese hinterfragen und ggf. angemessen reagieren.",
+      "lessons": [
+        "frbos13-stereotype-vorurteile"
+      ],
+      "status": "implemented",
+      "evidence": "„Stereotype und Vorurteile kritisch hinterfragen“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "F",
+      "code": "F-3.1",
+      "unit": "3",
+      "lb": 5,
+      "kind": "expectation",
+      "competence": "nutzen zur Erschließung unbekannter Wörter ihre Mutter‑ und Fremdsprachenkenntnisse, ihr erweitertes Wissen über Wortbildung und Wortfamilien sowie den Kontext.",
+      "lessons": [
+        "frbos13-wortentschluesselung-lesetechnik"
+      ],
+      "status": "implemented",
+      "evidence": "„Unbekannte Wörter erschließen und Lesetechniken anwenden“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "F",
+      "code": "F-3.2",
+      "unit": "3",
+      "lb": 5,
+      "kind": "expectation",
+      "competence": "setzen Techniken des Leseverstehens zum globalen, selektiven und detaillierten Lesen (z. B. Struktur‑ und Schlüsselwörter erkennen bzw. markieren, Stichpunkte notieren) ein, um komplexeren Texten aus der alltäglichen und beruflichen Lebenswelt (z.B. Flyer, Werbematerial, (Reise‑)Bericht, Korrespondenz, Zeitungsartikel, Internetauftritt) gezielt Informationen zu entnehmen.",
+      "lessons": [
+        "frbos13-wortentschluesselung-lesetechnik"
+      ],
+      "status": "implemented",
+      "evidence": "„Unbekannte Wörter erschließen und Lesetechniken anwenden“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "F",
+      "code": "F-3.3",
+      "unit": "3",
+      "lb": 5,
+      "kind": "expectation",
+      "competence": "entnehmen Hör‑ und Hörsehtexten (z. B. Nachrichten, Reportage, Podcast, Interview, Kurzvortrag, Grußwort, Präsentation, Kurzfilm, Filmausschnitt, Videoclip, Werbespot) gezielt Informationen, indem sie Techniken des Hör- und Hörsehverstehens (z. B. Schlüsselbegriffe wahrnehmen, Text-Bild-Beziehungen sowie nonverbale und extraverbale Elemente erfassen) einsetzen.",
+      "lessons": [
+        "frbos13-hoersehen-bildanalyse"
+      ],
+      "status": "supported",
+      "evidence": "„Hörsehverstehen sowie Karikaturen, Statistiken und Werbung auswerten“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "F",
+      "code": "F-3.4",
+      "unit": "3",
+      "lb": 5,
+      "kind": "expectation",
+      "competence": "entnehmen bildlichen und grafischen Darstellungen (z. B. Karikaturen, Statistiken, Plakaten, Werbeanzeigen, Fotos) Informationen, versprachlichen und interpretieren diese.",
+      "lessons": [
+        "frbos13-hoersehen-bildanalyse"
+      ],
+      "status": "implemented",
+      "evidence": "„Hörsehverstehen sowie Karikaturen, Statistiken und Werbung auswerten“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "F",
+      "code": "F-3.5",
+      "unit": "3",
+      "lb": 5,
+      "kind": "expectation",
+      "competence": "erfassen Funktion und Wirkung von Texten, indem sie wichtige formale und sprachliche Gestaltungsmerkmale (z. B. Aufbau, Sprachebene, medien‑ und textsortenspezifischer Sprachgebrauch, etwa im elektronischen Informationsaustausch) erkennen. Bei der eigenen Textproduktion setzen sie Gestaltungsmittel gezielt ein.",
+      "lessons": [
+        "frbos13-funktion-wirkung-register"
+      ],
+      "status": "implemented",
+      "evidence": "„Funktion, Wirkung und sprachliche Gestaltung von Texten analysieren“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "F",
+      "code": "F-3.6",
+      "unit": "3",
+      "lb": 5,
+      "kind": "expectation",
+      "competence": "planen (z. B. mittels Stoffsammlung, Gliederung) und gestalten mündliche und schriftliche Texte textsorten‑ und adressatengerecht und überarbeiten diese bei Bedarf.",
+      "lessons": [
+        "frbos13-planen-quellen-konventionen"
+      ],
+      "status": "supported",
+      "evidence": "„Texte planen, Quellen verarbeiten und zielkulturelle Konventionen beachten“: Die App trainiert Stoffsammlung, Gliederung, Quellenverarbeitung, Textgestaltung und Überarbeitung schriftlicher Texte; die mündliche Textgestaltung und freie Präsentation bleiben im Unterricht."
+    },
+    {
+      "track": "F",
+      "code": "F-3.7",
+      "unit": "3",
+      "lb": 5,
+      "kind": "expectation",
+      "competence": "wählen gezielt Informationen aus verschiedenen geeigneten zielsprachigen Quellen (z. B. Nachschlagewerke, Internet, Sprachzeitschriften) aus und verarbeiten diese erfassen für die Erstellung eigener Texte.",
+      "lessons": [
+        "frbos13-planen-quellen-konventionen"
+      ],
+      "status": "supported",
+      "evidence": "„Texte planen, Quellen verarbeiten und zielkulturelle Konventionen beachten“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "F",
+      "code": "F-3.8",
+      "unit": "3",
+      "lb": 5,
+      "kind": "expectation",
+      "competence": "wenden beim Erschließen und Erstellen von Texten ihr Wissen über zielkulturelle Textkonventionen (z. B. Aufbau und Gestaltung von Briefen / Korrespondenz) an.",
+      "lessons": [
+        "frbos13-planen-quellen-konventionen"
+      ],
+      "status": "implemented",
+      "evidence": "„Texte planen, Quellen verarbeiten und zielkulturelle Konventionen beachten“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "F",
+      "code": "F-4.1",
+      "unit": "4",
+      "lb": 6,
+      "kind": "expectation",
+      "competence": "wenden eigenständig Methoden der Selbstkorrektur und individuell geeignete und effektive Techniken zum Erlernen, Vertiefen und Wiederholen von sprachlichen Mitteln an, z. B. Wortschatz themenorientiert strukturieren.",
+      "lessons": [
+        "frbos13-selbstkorrektur-lerntechniken"
+      ],
+      "status": "implemented",
+      "evidence": "„Selbstkorrektur, Fehlerprotokoll und effektive Lerntechniken“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "F",
+      "code": "F-4.2",
+      "unit": "4",
+      "lb": 6,
+      "kind": "expectation",
+      "competence": "wenden selbständig Grammatiken und zweisprachige Wörterbücher (beides auch in digitaler Form) zum Verständnis von Wörtern und Strukturen, zur Wiederholung und Erweiterung ihres Repertoires an sprachlichen Mitteln und zur Überprüfung selbst verfasster Texte an.",
+      "lessons": [
+        "frbos13-nachschlagewerke-kontrastiv"
+      ],
+      "status": "implemented",
+      "evidence": "„Nachschlagewerke, digitale Wörterbücher und Sprachvergleich gezielt nutzen“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "F",
+      "code": "F-4.3",
+      "unit": "4",
+      "lb": 6,
+      "kind": "expectation",
+      "competence": "nutzen vorhandene Sprachkenntnisse und Erkenntnisse aus dem kontrastiven Vergleich mit der Muttersprache und anderen bereits erworbenen Fremdsprachen für das eigene Sprachenlernen.",
+      "lessons": [
+        "frbos13-nachschlagewerke-kontrastiv"
+      ],
+      "status": "implemented",
+      "evidence": "„Nachschlagewerke, digitale Wörterbücher und Sprachvergleich gezielt nutzen“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "F",
+      "code": "F-4.4",
+      "unit": "4",
+      "lb": 6,
+      "kind": "expectation",
+      "competence": "erschließen selbständig unbekannte Wörter aus dem situativen Zusammenhang, dem sprachlichen Kontext und mithilfe von Wortbildungsmustern (z. B. Präfixe und Suffixe, Wortfamilien), um ihren Wortschatz zu erweitern.",
+      "lessons": [
+        "frbos13-erschliessen-authentisch"
+      ],
+      "status": "implemented",
+      "evidence": "„Methodenrepertoire an authentischen Quellen sicher anwenden“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "F",
+      "code": "F-4.5",
+      "unit": "4",
+      "lb": 6,
+      "kind": "expectation",
+      "competence": "verbessern ihre Sprachkompetenz, indem sie ihren Lernprozess reflektieren, die Arbeitsergebnisse auswerten und selbständig geeignete Hilfsmittel (z. B. Lernsoftware, Übungsmaterial) verwenden.",
+      "lessons": [
+        "frbos13-lernreflexion-zeitmanagement"
+      ],
+      "status": "implemented",
+      "evidence": "„Lernprozess reflektieren, Portfolio führen und Zeitmanagement steuern“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "F",
+      "code": "F-4.6",
+      "unit": "4",
+      "lb": 6,
+      "kind": "expectation",
+      "competence": "nutzen eigenständig Möglichkeiten, um ihren Lernfortschritt zu dokumentieren und zu evaluieren, z. B. Lerntagebuch, Portfolio.",
+      "lessons": [
+        "frbos13-lernreflexion-zeitmanagement"
+      ],
+      "status": "implemented",
+      "evidence": "„Lernprozess reflektieren, Portfolio führen und Zeitmanagement steuern“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "F",
+      "code": "F-4.7",
+      "unit": "4",
+      "lb": 6,
+      "kind": "expectation",
+      "competence": "organisieren individuell oder in der Gruppe selbständig Lern‑ und Arbeitsprozesse, wobei sie Techniken des Zeit‑ und Selbstmanagements nutzen.",
+      "lessons": [
+        "frbos13-lernreflexion-zeitmanagement"
+      ],
+      "status": "supported",
+      "evidence": "„Lernprozess reflektieren, Portfolio führen und Zeitmanagement steuern“: Die App bereitet die Kompetenz mit Entdeckerbild, Transkript-/Planungsgerüst, Textfall, Kriterien und Musterlösung vor; reale Audio-, Sprech-, Begegnungs- oder Unterrichtspraxis bleibt außerhalb der App."
+    },
+    {
+      "track": "F",
+      "code": "F-5.1",
+      "unit": "5",
+      "lb": 7,
+      "kind": "expectation",
+      "competence": "setzen sich auf der Grundlage ihrer Kenntnisse bewusst mit dem Französischen und den mit dieser Sprache verbundenen Kulturräumen auseinander.",
+      "lessons": [
+        "frbos13-individuum-lebensplaene",
+        "frbos13-sprachreflexion-varietaeten"
+      ],
+      "status": "implemented",
+      "evidence": "„Individuum und Alltag: Lebensbedingungen, Zukunftspläne und Gesundheit“, „Sprachreflexion: soziokulturelle und regionale Varietäten des Französischen (A / F)“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "F",
+      "code": "F-5.2",
+      "unit": "5",
+      "lb": 7,
+      "kind": "expectation",
+      "competence": "bewältigen Kommunikationssituationen zu den folgenden Themengebieten mithilfe der in den Lernbereichen 1–4 ausgewiesenen Kompetenzen:",
+      "lessons": [
+        "frbos13-individuum-lebensplaene"
+      ],
+      "status": "implemented",
+      "evidence": "„Individuum und Alltag: Lebensbedingungen, Zukunftspläne und Gesundheit“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "F",
+      "code": "F-5.3",
+      "unit": "5",
+      "lb": 7,
+      "kind": "content",
+      "competence": "Individuum und tägliches Leben: Lebensbedingungen Interessen, Erfahrungen und Zukunftspläne",
+      "lessons": [
+        "frbos13-individuum-lebensplaene"
+      ],
+      "status": "implemented",
+      "evidence": "„Individuum und Alltag: Lebensbedingungen, Zukunftspläne und Gesundheit“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "F",
+      "code": "F-5.4",
+      "unit": "5",
+      "lb": 7,
+      "kind": "content",
+      "competence": "Gesellschaft und aktuelles Geschehen: soziale und globale Belange (z. B. ehrenamtliches Engagement, Migration, Umweltschutz, Mediennutzung) aktuelle politische und gesellschaftliche Ereignisse",
+      "lessons": [
+        "frbos13-gesellschaft-soziales-klima"
+      ],
+      "status": "implemented",
+      "evidence": "„Gesellschaft und aktuelles Geschehen: Soziales, Migration, Klima und Technik“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "F",
+      "code": "F-5.5",
+      "unit": "5",
+      "lb": 7,
+      "kind": "content",
+      "competence": "Wirtschaft und Arbeitsleben: Ausbildung und Studium Berufe und Arbeitswelt Unternehmen, Produkte und Branchen",
+      "lessons": [
+        "frbos13-wirtschaft-beruf-branchen"
+      ],
+      "status": "implemented",
+      "evidence": "„Wirtschaft und Arbeitsleben: Berufswahl, Arbeitsbedingungen und Schlüsselbranchen“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    },
+    {
+      "track": "F",
+      "code": "F-5.6",
+      "unit": "5",
+      "lb": 7,
+      "kind": "content",
+      "competence": "Landeskunde und internationale Beziehungen: ausgewählte Regionen, Städte und Traditionen wichtige Persönlichkeiten (z. B. aus Geschichte, Politik, Kunst, Kultur, Wissenschaft) deutsch-französische Beziehungen Frankophonie",
+      "lessons": [
+        "frbos13-regionen-feste-persoenlichkeiten",
+        "frbos13-geschichte-politik-kultur",
+        "frbos13-kolonialisierung-maghreb"
+      ],
+      "status": "implemented",
+      "evidence": "„Regionen, Städte, Traditionen und bedeutende Persönlichkeiten“, „Geschichte, Politik, Kunst und Kultur: Revolution, Zentralismus, Film und Comic“, „Kolonialisierung, Maghreb, Frankophonie und deutsch-französische Beziehungen (A / F)“: In der App vollständig umgesetzt mit Erklärung, interaktivem Entdeckerbild, Schnellcheck, Werkstatt, Textfall und zweistufiger Schreibaufgabe."
+    }
+  ]
+}
