@@ -122,6 +122,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Politik und Gesellschaft 12 Fachoberschule (LehrplanPLUS Bayern, all Ausbildungsrichtungen, Wahlthemen and Wahlmodule; [coverage](docs/politik-fos-12-coverage.md)) | [`politik-fos-12/`](politik-fos-12/) | Built by Pages on merge | `zam-academy:politik-fos-12` |
 | Informatik 12 Fachoberschule (LehrplanPLUS Bayern, both versions of the modular plan: W, IW, S, ABU, G, GH and T, with all Wahlmodule; [coverage](docs/informatik-fos-12-coverage.md)) | [`informatik-fos-12/`](informatik-fos-12/) | Built by Pages on merge | `zam-academy:informatik-fos-12` |
 | Informatik 13 Fachoberschule (LehrplanPLUS Bayern, both versions of the modular plan: W, IW, S, ABU, G, GH and T, with all Wahlmodule; [coverage](docs/informatik-fos-13-coverage.md)) | [`informatik-fos-13/`](informatik-fos-13/) | Built by Pages on merge | `zam-academy:informatik-fos-13` |
+| Französisch 13 Fachoberschule (LehrplanPLUS Bayern, Grundkurs IW, Aufbaukurs IW, AHR und Fortgeführt 12/13; [coverage](docs/franzoesisch-fos-13-coverage.md)) | [`franzoesisch-fos-13/`](franzoesisch-fos-13/) | Built by Pages on merge | `zam-academy:franzoesisch-fos-13` |
 | Physik 9 Realschule (LehrplanPLUS Bayern) | [`physik-realschule-9/`](physik-realschule-9/) | https://academy.zam-os.org/physik-realschule-9/ | `zam-academy:physik-realschule-9` |
 | Relationale Datenbanken und SQL (DE/EN, LehrplanPLUS IT 2.3.1/2.3.2) | [`sql/`](sql/) | https://academy.zam-os.org/sql/ | `zam-academy:sql` |
 | Englisch 5 Realschule (LehrplanPLUS Bayern, für alle Schülerinnen und Schüler) | [`englisch-realschule-5/`](englisch-realschule-5/) | https://academy.zam-os.org/englisch-realschule-5/ | `zam-academy:englisch-realschule-5` |
@@ -502,6 +503,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Politik und Gesellschaft 12 Fachoberschule: cd politik-fos-12 (dev server on :5396)
 # Informatik 12 Fachoberschule: cd informatik-fos-12 (dev server on :5401)
 # Informatik 13 Fachoberschule: cd informatik-fos-13 (dev server on :5416)
+# Französisch 13 Fachoberschule: cd franzoesisch-fos-13 (dev server on :5419)
 # Grade 9 Biology Gymnasium: cd biologie-gymnasium-9 (dev server on :5326)
 # Biologie 10 Gymnasium: cd biologie-gymnasium-10 (dev server on :5348)
 # Biologie 12 Gymnasium: cd biologie-gymnasium-12 (dev server on :5384)
