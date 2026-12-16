@@ -102,7 +102,7 @@ describe("text helpers, placement and links", () => {
     const hashes = ["lesson:case:0", "lesson:case:1", "lesson:case:2"].map(hashKey);
     expect(new Set(hashes).size).toBe(3);
   });
-  it("builds the BOS12 ZAM deep link and safely reads it", () => {
+  it("builds the FOS13 ZAM deep link and safely reads it", () => {
     expect(lessonLink("frfos13-gerondif")).toBe(
       "https://academy.zam-os.org/franzoesisch-fos-13/#lesson=frfos13-gerondif",
     );

@@ -2,7 +2,7 @@
 
 ## Geltungsbereich
 
-LehrplanPLUS veröffentlicht für Französisch in Jahrgangsstufe 13 der bayerischen Fachoberschule (FOS) vier offizielle Fachlehrpläne (abgerufen und geprüft am 16. Dezember 2026):
+LehrplanPLUS veröffentlicht für Französisch in Jahrgangsstufe 13 der bayerischen Fachoberschule (FOS) vier offizielle Fachlehrpläne (live abgerufen am 16. Dezember 2026 mit `curl -sL --compressed -A "Mozilla/5.0" <url>`):
 
 - [Französisch Grundkurs 13 (Pflichtfach IW)](https://www.lehrplanplus.bayern.de/fachlehrplan/fos/13/franzoesisch/franzoesisch_grundkurs) (gültig ab 2019/20),
   SHA-256 `12db97f8321d51568b033f8dc82854e562fc0ab6763ff1d16863937c08235675`
@@ -23,7 +23,7 @@ Die Matrix `franzoesisch-fos-13/coverage.json` enthält sämtliche Kompetenzerwa
 - **F** (Fortgeführt 12/13): 58 Zeilen (54 Kompetenzerwartungen, 4 Themeninhalte)
 - **Gesamt:** 231 Zeilen und 0 Fehltreffer bei `cd franzoesisch-fos-13 && npm test`
 
-Die byte-exakten HTML-Snapshots liegen unter `franzoesisch-fos-13/tests/fixtures/`. Beim Vergleich werden HTML-Tags, `<mark>`-Hervorhebungen, fehlende Semikola numerischer HTML-Entitäten (z. B. `&#x2011`) sowie vereinzelte CMS-Markierungen (`[/decision]`) normalisiert, ohne den Wortlaut zu verändern.
+Die byte-exakten HTML-Snapshots liegen unter `franzoesisch-fos-13/tests/fixtures/`. Beim Vergleich in `scripts/check-curriculum.mjs` werden HTML-Tags, `<mark>`-Hervorhebungen, fehlende Semikola numerischer HTML-Entitäten (z. B. `&#x2011`), Whitespace sowie der CMS-Marker `[/decision]` in `F-3.7` normalisiert; auch `AHR-1.2.2.1` steht mit `ne ... rien , ne ... personne` zeichengenau im Originalwortlaut des Snapshots. In `coverage.json` bezeichnet `unit` die offizielle Lernbereichs- bzw. Einheitsnummer des Fachlehrplans (z. B. `1.2.2`, `5`), während `lb` (1–7) die interne Lernstufe des App-Lernpfads angibt.
 
 **Umsetzungstiefe (`implemented` vs. `supported`):**
 - **152 Zeilen** sind `implemented`: Leseverstehen, Schreiben, Orthographie, schriftsprachliche Kompensationsstrategien, die gesamte FOS-13-Grammatik aller vier Kurse (inkl. Vergleich/Steigerung, `ne … rien`/`ne … personne`, Bruchzahlen/Prozente, `imparfait`/`plus-que-parfait`/`futur simple`, `y`/`en`, Partizipangleichung bei vorausgehendem COD, zwei Objektpronomen, `conditionnel présent`/`passé`, `si`-Sätze 1–3, `subjonctif présent`, `voix passive`, `gérondif`, `participe présent`, `la mise en relief` und indirekte Rede mit Zeitverschiebung), Wortschatz, Text- und Medienanalyse (inkl. Karikaturen/Statistiken), interkulturelles Wissen/Stereotypenreflexion, individuelle Lern-/Nachschlage-/Korrekturstrategien und sämtliche Themengebiete.

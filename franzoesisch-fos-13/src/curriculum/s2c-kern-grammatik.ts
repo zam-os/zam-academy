@@ -12,37 +12,37 @@ export const S2C: Lesson[] = [
     "title": "Adverb: Bildung auf -ment, Stellung und Steigerung",
     "intro": "Ein Adverb sagt, wie jemand etwas tut. Meist bildest du es aus dem Adjektiv mit -ment, einige Formen sind unregelmäßig.",
     "paragraphs": [
-      "Ein **Adjektiv** beschreibt ein Nomen (une voiture rapide), ein **Adverb** beschreibt ein Verb, ein Adjektiv oder einen ganzen Satz (Elle conduit prudemment. C’est vraiment bien.). Im Deutschen sehen beide oft gleich aus („Sie ist schnell“, „Sie fährt schnell“), im Französischen nicht. Deshalb musst du entscheiden, wozu das Wort gehört.",
-      "Die meisten Adverbien bildest du aus der **weiblichen Form + -ment**: lent → lente → lentement, heureux → heureuse → heureusement, sérieux → sérieusement, doux → douce → doucement. Endet die männliche Form auf einen **Vokal**, hängst du -ment direkt an: vrai → vraiment, poli → poliment, absolu → absolument. Bei einigen steht -ément: précis → précisément, énorme → énormément.",
-      "Adjektive auf **-ant** bilden **-amment**, Adjektive auf **-ent** bilden **-emment**, beide gesprochen wie [amɑ̃]: constant → constamment, élégant → élégamment, évident → évidemment, prudent → prudemment, récent → récemment. Merke dir die **Ausnahme** gentil → gentiment und die **unregelmäßigen** Formen: bon → **bien**, mauvais → **mal**, meilleur → **mieux**, rapide → vite (oder rapidement).",
-      "**Stellung**: Das Adverb steht meist hinter dem konjugierten Verb: « Il parle bien. » In zusammengesetzten Zeiten stehen kurze Adverbien zwischen Hilfsverb und Partizip (« J’ai bien dormi. », « Elle a vite compris. »), lange auf -ment meist dahinter (« Il a répondu poliment. »). Typische Fehler: « Il parle bon français » ist richtig (bon gehört zu français), aber « Il parle bon » ist falsch, richtig ist bien. Auch « constantement » und « gentilement » gibt es nicht."
+      "Ein **Adjektiv** beschreibt ein Nomen (une voiture rapide), ein **Adverb** beschreibt ein Verb, ein Adjektiv oder einen ganzen Satz (Elle conduit prudemment. C’est vraiment bien.). Im Deutschen sehen beide oft gleich aus („Sie ist schnell“, „Sie fährt schnell“), im Französischen nicht. Deshalb prüfst du zuerst, worauf sich das Wort bezieht.",
+      "Die meisten Adverbien bildest du aus der **weiblichen Form + -ment**: heureux → heureuse → heureusement, sérieux → sérieuse → sérieusement, doux → douce → doucement. Endet die männliche Form auf einen **Vokal**, hängst du -ment direkt an: vrai → vraiment, poli → poliment, absolu → absolument. Bei einigen steht -ément: précis → précisément, énorme → énormément.",
+      "Adjektive auf **-ant** bilden **-amment**, Adjektive auf **-ent** bilden **-emment**, beide gesprochen wie [amɑ̃]: constant → constamment, élégant → élégamment, évident → évidemment, prudent → prudemment, récent → récemment. Wichtige **Ausnahmen** zur -emment-Regel sind **lent → lentement** und **présent → présentement** (nach der weiblichen Form), dazu **gentil → gentiment** sowie die **unregelmäßigen** Adverbien bon → **bien**, mauvais → **mal**, rapide → **vite**.",
+      "**Stellung und Steigerung**: Das Adverb steht meist hinter dem konjugierten Verb (« Il parle bien »); im passé composé stehen kurze Adverbien zwischen Hilfsverb und Partizip (« J’ai bien dormi »), lange auf -ment meist dahinter (« Il a répondu poliment »). Die **Steigerung** bildest du mit **plus / aussi / moins + Adverb (+ que)** und im Superlativ immer mit unveränderlichem **le plus / le moins + Adverb** (« Elle travaille plus vite que moi », « C’est elle qui parle le plus clairement »). Unregelmäßig steigert **bien → mieux → le mieux** (und mal → plus mal / pis → le plus mal)."
     ],
     "terms": [
       {
-        "term": "Adverb",
-        "text": "Ein Wort, das ein Verb, Adjektiv oder einen Satz näher bestimmt: Il chante bien. C’est vraiment drôle."
+        "term": "Adverb (-ment)",
+        "text": "Unveränderliches Wort zum Verb, Adjektiv oder Satz: meist weibliche Form + -ment (heureusement), nach Vokal direkt (vraiment)."
       },
       {
-        "term": "-ment",
-        "text": "Die Endung der meisten Adverbien: weibliche Form + -ment (lentement); nach Vokal direkt (vraiment)."
+        "term": "-amment / -emment (Ausnahmen)",
+        "text": "Aus -ant → -amment (constamment) und -ent → -emment (évidemment); Ausnahmen: lent → lentement, présent → présentement, gentil → gentiment."
       },
       {
-        "term": "-amment / -emment",
-        "text": "Aus Adjektiven auf -ant und -ent: constamment, évidemment. Beide klingen wie [amɑ̃]."
+        "term": "Steigerung des Adverbs",
+        "text": "Komparativ plus/aussi/moins + Adverb + que; Superlativ immer mit le plus / le moins + Adverb (unveränderlich)."
       },
       {
-        "term": "bien, mal, mieux",
-        "text": "Unregelmäßige Adverbien zu bon, mauvais und meilleur."
+        "term": "bien → mieux → le mieux",
+        "text": "Unregelmäßige Steigerung des Adverbs bien (im Unterschied zum Adjektiv bon → meilleur → le meilleur)."
       }
     ],
     "examples": [
       {
-        "title": "Adjektiv oder Adverb?",
-        "text": "« Ce restaurant est bon. On y mange bien. » · « Ma sœur est gentille. Elle m’aide gentiment. »",
-        "analysis": "Bon und gentille beschreiben Nomen (restaurant, ma sœur) und richten sich nach ihnen. Bien und gentiment beschreiben, wie man isst und hilft; sie sind unveränderlich."
+        "title": "Bildung, Stellung und Steigerung im Satz",
+        "text": "« Elle a répondu poliment, mais son collègue parle plus clairement qu’elle. C’est Nora qui présente le mieux ses arguments. »",
+        "analysis": "Poliment (nach Vokal) steht im passé composé hinter dem Partizip; plus clairement que bildet den regelmäßigen Komparativ, le mieux den unregelmäßigen Superlativ von bien (immer mit le)."
       }
     ],
-    "takeaway": "Adverb = weibliche Form + -ment (lentement); nach Vokal direkt (vraiment); -ant → -amment, -ent → -emment (constamment, évidemment). Ausnahmen: gentiment, bien, mal, mieux, vite. Adverbien sind unveränderlich.",
+    "takeaway": "Adverb = weibliche Form + -ment (heureusement), nach Vokal direkt (vraiment), -ant/-ent → -amment/-emment (Ausnahmen: lentement, présentement, gentiment). Steigerung: plus/aussi/moins + Adverb + que, Superlativ le plus/le moins + Adverb; bien → mieux → le mieux.",
     "sourceIds": [
       "lpG",
       "lpAHR"
@@ -95,17 +95,6 @@ export const S2C: Lesson[] = [
           "feedback": "Nach être beschreibt das Wort den Kuchen: Adjektiv bon."
         },
         {
-          "before": "Le professeur nous a expliqué l’exercice ",
-          "options": [
-            "gentiment",
-            "gentillement",
-            "gentil"
-          ],
-          "answer": 0,
-          "after": ".",
-          "feedback": "Gentil bildet unregelmäßig gentiment."
-        },
-        {
           "before": "Il pleut ",
           "options": [
             "constamment",
@@ -117,15 +106,26 @@ export const S2C: Lesson[] = [
           "feedback": "Constant endet auf -ant: constamment."
         },
         {
-          "before": "Parle plus ",
+          "before": "Parmi tous les candidats, c’est Sarah qui explique ",
           "options": [
-            "lentement",
-            "lent",
-            "lentment"
+            "le mieux",
+            "la meilleure",
+            "le plus bien"
           ],
           "answer": 0,
-          "after": ", s’il te plaît!",
-          "feedback": "Weibliche Form lente + -ment: lentement."
+          "after": " son parcours professionnel.",
+          "feedback": "Zum Verb explique braucht man den Superlativ des Adverbs bien: immer unveränderlich le mieux."
+        },
+        {
+          "before": "Le train régional avance ",
+          "options": [
+            "plus lentement que",
+            "plus lentemment que",
+            "plus lente que"
+          ],
+          "answer": 0,
+          "after": " le TGV sur cet axe.",
+          "feedback": "Lent ist eine Ausnahme zur -emment-Regel (lentement); der Komparativ des Adverbs lautet plus lentement que."
         }
       ],
       "conclusion": "Zuerst Adjektiv oder Adverb bestimmen, dann bilden: weibliche Form + -ment, -amment oder -emment, oder die unregelmäßigen Formen."
@@ -169,16 +169,16 @@ export const S2C: Lesson[] = [
     },
     "tasks": {
       "1": {
-        "prompt": "Bilde die Adverbien und schreibe je einen kurzen Satz: 1. sérieux 2. vrai 3. récent 4. bon",
+        "prompt": "Schreibe fünf Sätze über deinen Lern- oder Arbeitsalltag auf Französisch. Nutze mindestens ein Adverb auf -amment/-emment, eine Ausnahme (z. B. lentement oder gentiment) und eine Adverb-Steigerung (plus … que oder le mieux).",
         "hints": [
           "Prüfe die männliche Form: Vokal oder Konsonant am Ende?",
           "Denke an -ent → -emment und an die unregelmäßigen Formen."
         ],
-        "model": "1. sérieusement: Il travaille sérieusement pour son examen. 2. vraiment: C’est vraiment génial! 3. récemment: J’ai récemment commencé un stage. 4. bien: Tu parles bien français.",
+        "model": "Je prépare sérieusement mes examens de FOS 13 et je relis mes textes prudemment. Quand un texte est difficile, je le lis plus lentement que d’habitude. Notre professeure nous aide gentiment à corriger nos erreurs. C’est le matin que je travaille le mieux.",
         "criteria": [
-          "Alle vier Adverbien sind richtig gebildet.",
-          "Jedes Adverb bestimmt in seinem Satz ein Verb oder Adjektiv.",
-          "Die Sätze sind richtig."
+          "Ein Adverb auf -amment/-emment und eine Ausnahme (z. B. lentement, gentiment) sind korrekt gebildet.",
+          "Mindestens ein Komparativ oder Superlativ eines Adverbs (plus … que / le mieux) ist richtig verwendet.",
+          "Die Stellung der Adverbien im Satz stimmt."
         ]
       },
       "2": {
@@ -280,6 +280,28 @@ export const S2C: Lesson[] = [
             "answer": 0,
             "after": ".",
             "feedback": "Wie sie arbeiten: Adverb aus sérieuse + -ment."
+          },
+          {
+            "before": "Dans notre classe, Paul travaille ",
+            "options": [
+              "plus vite que",
+              "plus rapide que",
+              "plus vitement que"
+            ],
+            "answer": 0,
+            "after": " ses camarades.",
+            "feedback": "Der Komparativ des Adverbs vite lautet plus vite que (ohne -ment)."
+          },
+          {
+            "before": "Parmi les trois équipes, c’est la nôtre qui a réagi ",
+            "options": [
+              "le plus rapidement",
+              "la plus rapidement",
+              "le plus rapide"
+            ],
+            "answer": 0,
+            "after": ".",
+            "feedback": "Im Superlativ des Adverbs bleibt le immer unveränderlich: le plus rapidement."
           }
         ],
         "2": [
@@ -370,6 +392,28 @@ export const S2C: Lesson[] = [
             "answer": 0,
             "after": ", personne n’avait pensé à prendre un parapluie pour l’excursion.",
             "feedback": "Évident endet auf -ent: évidemment; es bewertet den ganzen Satz."
+          },
+          {
+            "before": "Depuis son séjour à Lyon, elle s’exprime ",
+            "options": [
+              "mieux qu’avant",
+              "meilleure qu’avant",
+              "plus bien qu’avant"
+            ],
+            "answer": 0,
+            "after": " lors des débats en classe.",
+            "feedback": "S’exprimer ist ein Verb: Der Komparativ des Adverbs bien lautet mieux."
+          },
+          {
+            "before": "C’est dans cette entreprise que les apprentis sont ",
+            "options": [
+              "le mieux formés",
+              "les meilleurs formés",
+              "le plus bien formés"
+            ],
+            "answer": 0,
+            "after": " selon le sondage annuel.",
+            "feedback": "Vor dem Partizip formés steht der unveränderliche Adverb-Superlativ le mieux."
           }
         ]
       }
@@ -748,349 +792,376 @@ export const S2C: Lesson[] = [
     "title": "Präposition + lequel, Demonstrativ- und Possessivpronomen",
     "intro": "Mit Präposition + lequel, Demonstrativpronomen (celui/celle) und Possessivpronomen (le mien/la mienne) beziehst du dich präzise auf bereits Genanntes.",
     "paragraphs": [
-      "« Dont » ersetzt ein Komplement mit « de », sofern diese Präposition aus Verb, Nomen oder Adjektiv folgt. Nach anderen Präpositionen verwendest du für Personen « préposition + qui » und für Sachen meist « préposition + lequel »; lequel passt sich Genus und Numerus an. Bei « lequel » entstehen mit à und de Zusammenziehungen wie auquel oder duquel. Prüfe stets die Konstruktion des bezogenen Wortes im vollständigen Satz.",
-      "Bilde den Ausgangssatz und markiere die Präposition des Relativbezuges. Ersetze eine de-Ergänzung durch « dont » und prüfe das restliche Satzglied. Wähle bei anderen Präpositionen zwischen Personen mit « qui » und Sache mit « lequel ». Passe lequel an und bilde bei à/de die nötige kontrahierte Form.",
-      "Parler de führt zu dont. Écrire à une personne führt zu à qui. Se référer à les institutions erzeugt im Plural die Form auxquelles. Um Nomen elegant zu ersetzen, nutzt du zudem **Demonstrativpronomen** (**celui, celle, ceux, celles** + -ci/-là, de oder Relativsatz: « celle de Lyon ») und **Possessivpronomen** (**le mien, la mienne, les nôtres**), die sich in Genus und Numerus nach dem ersetzten Nomen richten."
+      "Nach Präpositionen wie **avec, pour, dans, sur, sans** brauchst du für Sachen das Relativpronomen **lequel, laquelle, lesquels, lesquelles**, das sich in Genus und Numerus nach dem Bezugswort richtet: « la salle dans laquelle nous travaillons », « les critères sur lesquels le jury s’appuie ». Nach **à** verschmelzen **auquel, auxquels, auxquelles** (aber à laquelle), nach **de** verschmelzen **duquel, desquels, desquelles** (aber de laquelle). Für einfache de-Ergänzungen steht **dont** (« le dossier dont je parle »).",
+      "Um Nomenwiederholungen zu vermeiden, nutzt du **Demonstrativpronomen**: **celui** (m. sg.), **celle** (f. sg.), **ceux** (m. pl.) und **celles** (f. pl.). Sie stehen nie allein, sondern immer mit **-ci / -là** (« Je préfère celle-ci »), mit **de** (« le projet de Lyon et celui de Bordeaux ») oder vor einem **Relativsatz** (« ceux qui participent au stage »).",
+      "**Possessivpronomen** drücken **Besitzverhältnisse** aus und ersetzen Possessivbegleiter + Nomen: **le mien / la mienne / les miens / les miennes**, **le tien / la tienne**, **le sien / la sienne**, **le nôtre / la nôtre / les nôtres**, **le vôtre / les vôtres**, **le leur / les leurs**. Sie tragen immer den Artikel und richten sich in Genus und Numerus nach dem ersetzten Nomen (nicht nach dem Besitzer!): « Ton dossier est prêt, le mien aussi. » – « Ma lettre est courte, la sienne est détaillée. »"
     ],
     "terms": [
       {
-        "term": "dont",
-        "text": "ein Relativpronomen, das eine Ergänzung mit « de » an den Antezedenten anschließt"
+        "term": "Präposition + lequel / auquel / duquel",
+        "text": "Relativpronomen nach Präposition für Sachen (laquelle, auxquels, desquelles); angeglichen an das Bezugswort."
       },
       {
-        "term": "lequel",
-        "text": "ein variables Relativpronomen nach Präposition, angeglichen an Genus und Numerus des Bezugs"
+        "term": "dont (de-Ergänzung)",
+        "text": "Ersetzt de + Bezugswort im Relativsatz (parler de, avoir besoin de, être fier de)."
       },
       {
-        "term": "contraction",
-        "text": "zusammengezogene Formen wie « duquel, desquels, auquel, auxquelles »"
+        "term": "celui / celle / ceux / celles",
+        "text": "Demonstrativpronomen (derjenige/diejenige); immer mit -ci/-là, de + Nomen oder Relativsatz."
       },
       {
-        "term": "celui / celle / ceux / celles & le mien",
-        "text": "Demonstrativ- und Possessivpronomen vermeiden Nomenwiederholungen und richten sich nach dem Bezugswort."
+        "term": "le mien / la mienne / le nôtre / le leur",
+        "text": "Possessivpronomen für Besitzverhältnisse; richten sich nach Genus und Numerus des ersetzten Nomens."
       }
     ],
     "examples": [
       {
-        "title": "Angebot und Gesprächspartner",
-        "text": "« Le projet dont nous parlons est européen. La personne à qui nous écrivons répond demain. Les institutions auxquelles ce texte se réfère sont publiques. »",
-        "analysis": "Parler de führt zu dont. Écrire à une personne führt zu à qui. Se référer à les institutions erzeugt im Plural die Form auxquelles."
+        "title": "Relativsatz mit Präposition + lequel",
+        "text": "« Les outils avec lesquels nous travaillons et les objectifs auxquels nous participons figurent dans le dossier dont nous parlons. »",
+        "analysis": "Lesquels (m. pl.) bezieht sich auf outils, auxquels (à + lesquels) auf objectifs und dont ersetzt de ce dossier."
+      },
+      {
+        "title": "Demonstrativ- und Possessivpronomen im Vergleich",
+        "text": "« Voici notre présentation et celle du groupe voisin : la nôtre résume les chiffres, tandis que la leur commente les graphiques. »",
+        "analysis": "Celle (f. sg.) ersetzt présentation vor de; la nôtre und la leur drücken Besitzverhältnisse aus und gleichen sich an das feminine Nomen présentation an."
       }
     ],
-    "takeaway": "« Dont » ersetzt de-Ergänzungen; andere Präpositionsergänzungen verlangen « préposition + qui » oder passend angeglichenes « lequel ».",
+    "takeaway": "Nutze Präposition + lequel/auquel für Sachen, dont für de-Ergänzungen, celui/celle/ceux/celles (+ -ci/-là, de, Relativsatz) als Demonstrativpronomen und le mien/la mienne/le nôtre/le leur für Besitzverhältnisse.",
     "sourceIds": [
       "lpA",
       "lpF"
     ],
     "quiz": {
-      "question": "Welche Form passt zu « les associations avec … le lycée travaille »?",
-      "answer": "lesquelles",
+      "question": "Welcher Satz verwendet Demonstrativ- und Possessivpronomen korrekt?",
+      "answer": "Ton idée est claire, mais je préfère celle de Léa et la mienne.",
       "wrong": [
-        "qui",
-        "desquelles"
+        "Ton idée est claire, mais je préfère celui de Léa et le mien.",
+        "Ton idée est claire, mais je préfère cette de Léa et ma mienne."
       ],
-      "explanation": "Nach « avec » passt bei einer femininen Pluralgruppe « avec lesquelles ». « Desquelles » würde eine de-Ergänzung verlangen, und « qui » dient hier nicht der Sache."
+      "explanation": "Idée ist feminin Singular: Das Demonstrativpronomen lautet celle (vor de) und das Possessivpronomen la mienne."
     },
     "workshop": {
       "kind": "choose",
-      "title": "Relativpronomen aus der Verbkonstruktion wählen",
-      "instruction": "Rekonstruiere Verb + Präposition und wähle dont, qui oder lequel.",
+      "title": "Präposition + lequel, Demonstrativ- und Possessivpronomen wählen",
+      "instruction": "Wähle in jedem Satz die passende Form für Relativ-, Demonstrativ- oder Possessivpronomen.",
       "items": [
         {
-          "before": "Le projet ",
+          "before": "Les sources ",
           "options": [
-            "dont",
-            "que",
-            "lequel"
+            "auxquelles",
+            "auxquels",
+            "à quelles"
           ],
           "answer": 0,
-          "after": " nous parlons est européen.",
-          "feedback": "Parler de → dont. Prüfe danach die Form und ihren Bezug im vollständigen Satz."
+          "after": " tu fais référence sont fiables.",
+          "feedback": "Sources ist feminin Plural; à + lesquelles verschmilzt zu auxquelles."
         },
         {
-          "before": "La personne à ",
+          "before": "Voici les conditions ",
           "options": [
-            "qui",
-            "lequel",
-            "dont"
+            "avec lesquelles",
+            "avec lesquels",
+            "avec qui"
           ],
           "answer": 0,
-          "after": " nous écrivons répond.",
-          "feedback": "Person + à → à qui. Prüfe danach die Form und ihren Bezug im vollständigen Satz."
+          "after": " l’équipe accepte le contrat.",
+          "feedback": "Conditions ist feminin Plural und bezeichnet eine Sache → avec lesquelles."
         },
         {
-          "before": "Les associations avec ",
+          "before": "Nous comparons le programme de Munich et ",
           "options": [
-            "lesquelles",
-            "lesquels",
-            "dont"
+            "celui",
+            "celle",
+            "ce"
           ],
           "answer": 0,
-          "after": " nous travaillons sont locales.",
-          "feedback": "Avec + femininer Plural → avec lesquelles."
+          "after": " de Strasbourg.",
+          "feedback": "Le programme ist maskulin Singular; vor de steht das Demonstrativpronomen celui."
         },
         {
-          "before": "Le rapport ",
+          "before": "Ma fiche de révision est prête, mais où est ",
           "options": [
-            "auquel",
-            "dont",
-            "qui"
+            "la tienne",
+            "le tien",
+            "ta tienne"
           ],
           "answer": 0,
-          "after": " ce texte se réfère est public.",
-          "feedback": "Se référer à + maskulin Singular → auquel."
+          "after": " ?",
+          "feedback": "La fiche ist feminin Singular; das Possessivpronomen lautet la tienne."
+        },
+        {
+          "before": "Parmi toutes les candidatures, ",
+          "options": [
+            "celles qui",
+            "ceux qui",
+            "cettes qui"
+          ],
+          "answer": 0,
+          "after": " mentionnent un stage sont retenues.",
+          "feedback": "Candidatures ist feminin Plural → Demonstrativpronomen celles vor Relativsatz qui."
+        },
+        {
+          "before": "Nos arguments sont solides, mais ",
+          "options": [
+            "les leurs",
+            "le leur",
+            "les leur"
+          ],
+          "answer": 0,
+          "after": " méritent aussi réflexion.",
+          "feedback": "Arguments ist Plural → das Possessivpronomen lautet les leurs (mit -s)."
         }
       ],
-      "conclusion": "De-Ergänzung: dont. Andere Präposition: qui bei Personen, lequel mit Genus und Numerus bei Sachen."
+      "conclusion": "Du beherrschst Präposition + lequel, Demonstrativpronomen (celui/celle/ceux/celles) und Possessivpronomen (le mien/la tienne/les leurs) sicher im Satz."
     },
     "casework": {
-      "title": "Vier Quellen in einem Projektbericht",
-      "story": "Ein Bericht verbindet eine zuständige Person, eine Datei, Institutionen und Partner. Die fehlenden Relativpronomen sollen aus parler de, écrire à, se référer à und travailler avec hergeleitet werden.",
+      "title": "Eine Projektpräsentation sprachlich verfeinern",
+      "story": "In einem Entwurf für den fortgeführten Kurs stehen vier holprige Wiederholungen: « Les documents avec lesquels nous travaillons sont prêts. Le dossier de Marc est complet, mais le dossier de Sophie manque. Notre équipe a présenté sa conclusion, mais l’autre équipe n’a pas encore présenté sa conclusion. »",
       "steps": [
         {
-          "question": "Welche Form passt zu « parler de la source »?",
+          "question": "Wie ersetzt du die zweite Nennung « le dossier de Sophie » elegant mit Demonstrativpronomen?",
           "options": [
-            "la source dont nous parlons",
-            "la source que nous cherchons",
-            "la source à laquelle nous pensons"
+            "celui de Sophie",
+            "ce de Sophie",
+            "lequel de Sophie"
           ],
           "answer": 0,
-          "explanation": "Bei parler de wird dont benötigt; die Präposition de ist im Relativpronomen enthalten."
+          "explanation": "Le dossier ist maskulin Singular → vor de steht das Demonstrativpronomen celui."
         },
         {
-          "question": "Welche Form passt zu « écrire à cette personne »?",
+          "question": "Wie ersetzt du « sa conclusion » (Besitzverhältnis der anderen Gruppe) mit Possessivpronomen?",
           "options": [
-            "la personne à qui nous écrivons",
-            "la personne de qui nous écrivons",
-            "la personne dont nous écrivons"
+            "la sienne (oder la leur für die Gruppe)",
+            "le sien (maskulin wegen des Besitzers)",
+            "sa sienne (mit doppeltem Begleiter)"
           ],
           "answer": 0,
-          "explanation": "Bei einer Person nach der Präposition à lautet das Relativpronomen à qui."
+          "explanation": "Conclusion ist feminin Singular; das Possessivpronomen lautet la sienne (bei « l’autre équipe ») bzw. la leur (bei mehreren Personen)."
         },
         {
-          "question": "Welche Form passt zu « se référer aux institutions »?",
+          "question": "Welche Relativform passt zu « la méthode … nous faisons confiance » (faire confiance à)?",
           "options": [
-            "les institutions auxquelles le texte se réfère",
-            "les institutions dont le texte se réfère",
-            "les institutions avec lesquelles le texte se réfère"
+            "la méthode à laquelle nous faisons confiance",
+            "la méthode auquel nous faisons confiance",
+            "la méthode dont nous faisons confiance"
           ],
           "answer": 0,
-          "explanation": "À + lesquelles kontrahiert zu auxquelles."
+          "explanation": "Méthode ist feminin Singular; nach à bleibt à laquelle unverschmolzen."
         }
       ],
-      "verdict": "Nicht die Satzlänge, sondern die Präposition der Ausgangskonstruktion entscheidet."
+      "verdict": "Mit Präposition + lequel, Demonstrativ- und Possessivpronomen vermeidest du Wiederholungen präzise und drückst Besitzverhältnisse klar aus."
     },
     "tasks": {
       "1": {
-        "prompt": "Verbinde zwölf Satzpaare mit « dont », « préposition + qui » oder « lequel » und schreibe nebenan die ausgelöste Präposition.",
+        "prompt": "Schreibe vier französische Sätze über deine Arbeit im Kurs oder Betrieb: einen mit Präposition + lequel/auquel, einen mit dont, einen mit einem Demonstrativpronomen (celui/celle/ceux/celles) und einen mit einem Possessivpronomen (le mien/la nôtre/les leurs).",
         "hints": [
-          "Arbeite mit diesem Begriff: dont.",
-          "Nutze zuerst die Schritte „Bilde den Ausgangssatz und markiere die Präposition des Relativbezuges.“ und „Ersetze eine de-Ergänzung durch « dont » und prüfe das restliche Satzglied.“."
+          "Achte bei Demonstrativ- und Possessivpronomen immer auf Genus und Numerus des ersetzten Nomens.",
+          "Lasse celui/celle nie allein stehen (immer mit -ci/-là, de oder Relativsatz)."
         ],
-        "model": "La personne à qui nous écrivons…; le document dont nous discutons…; les institutions auxquelles le rapport se réfère…; les partenaires avec lesquels le lycée travaille. Bei dont liegt de in « discuter de », bei lesquelles verlangt « avec » keine Kontraktion.",
+        "model": "Le projet auquel notre groupe participe porte sur le tourisme durable. C’est un thème dont nous parlons souvent en classe. Notre exposé complète celui du groupe de Lyon. Leurs exemples sont précis, mais les nôtres montrent aussi la situation en Bavière.",
         "criteria": [
-          "Du verwendest dont korrekt.",
-          "Deine Aussage folgt aus dem Material und beantwortet den konkreten Auftrag.",
-          "Du begründest die entscheidende Entscheidung mit einem prüfbaren Beleg."
+          "Präposition + lequel/auquel und dont sind korrekt angewendet.",
+          "Ein Demonstrativpronomen (celui/celle/ceux/celles) vermeidet eine Nomenwiederholung.",
+          "Ein Possessivpronomen drückt ein Besitzverhältnis grammatisch richtig aus."
         ]
       },
       "2": {
-        "prompt": "Überarbeite acht komplexe Sätze aus einem Projektbericht; begründe die Wahl des Relativpronomens und alle Kontraktionen mit Ausgangskonstruktionen.",
+        "prompt": "Vergleiche in einem kurzen Absatz auf Französisch (5 bis 6 Sätze) zwei Projektvorschläge oder zwei Praktikumsstellen. Vermeide Nomenwiederholungen mithilfe von Präposition + lequel, Demonstrativpronomen (celui/celle/ceux/celles) und Possessivpronomen (la mienne/la vôtre/les leurs).",
         "hints": [
-          "Prüfe Adressat, Situation und sprachliche Form mit lequel.",
-          "Zeige die Schlussfolgerung mit contraction am neuen Fall."
+          "Nutze Kontraste wie celle de Paris vs. celle de Toulouse oder vos priorités vs. les nôtres.",
+          "Prüfe Verschmelzungen wie auquel, auxquelles, duquel sowie den Zirkumflex bei le nôtre / le vôtre."
         ],
-        "model": "Ich formuliere jeden Relativsatz erst vollständig: nous écrivons à la personne, nous discutons du document, le rapport se réfère aux institutions. Daraus ergeben sich à qui, dont und auxquelles. Die Regel entscheidet sich aus Verbkonstruktion und Bezugswort, nicht aus der Länge des Nebensatzes.",
+        "model": "Nous avons comparé deux offres de stage : celle de Marseille et celle de Strasbourg. Les conditions auxquelles la première entreprise répond sont attractives, mais les missions avec lesquelles la seconde nous a convaincus correspondent mieux à nos études. Mes camarades préfèrent la proximité géographique ; mes priorités diffèrent des leurs, car je vise un poste international. Au final, chaque équipe défend son choix, et la nôtre choisit Strasbourg.",
         "criteria": [
-          "Du überträgst lequel auf den neuen Fall.",
-          "Dein Text berücksichtigt contraction und den Adressaten.",
-          "Du belegst die Deutung und vermeidest unbegründete Verallgemeinerungen."
+          "Alle drei Pronomentypen (Präposition + lequel, Demonstrativ- und Possessivpronomen) werden sicher eingesetzt.",
+          "Genus, Numerus und Verschmelzungen (auxquelles, des leurs, la nôtre) sind fehlerfrei.",
+          "Der Vergleich ist kohärent, stilistisch flüssig und wiederholungsarm."
         ]
       }
     },
     "practice": {
       "kind": "choose",
-      "title": "Dont, qui oder lequel",
-      "instruction": "Ersetze die Präpositionsergänzung im Relativsatz.",
+      "title": "lequel, Demonstrativ- und Possessivpronomen trainieren",
+      "instruction": "Wähle das passende Relativ-, Demonstrativ- oder Possessivpronomen.",
       "pool": {
         "1": [
           {
-            "before": "Le dossier ",
-            "options": [
-              "dont",
-              "que",
-              "qui"
-            ],
-            "answer": 0,
-            "after": " je parle est prêt.",
-            "feedback": "Parler de → dont. Prüfe danach die Form und ihren Bezug im vollständigen Satz."
-          },
-          {
-            "before": "La collègue à ",
-            "options": [
-              "qui",
-              "quoi",
-              "laquelle"
-            ],
-            "answer": 0,
-            "after": " tu écris est absente.",
-            "feedback": "Person + à → à qui. Prüfe danach die Form und ihren Bezug im vollständigen Satz."
-          },
-          {
-            "before": "L’école avec ",
-            "options": [
-              "laquelle",
-              "laquelle-là",
-              "dont"
-            ],
-            "answer": 0,
-            "after": " nous travaillons est proche.",
-            "feedback": "École feminin + avec laquelle."
-          },
-          {
-            "before": "Le texte ",
-            "options": [
-              "dont",
-              "que",
-              "où"
-            ],
-            "answer": 0,
-            "after": " nous avons besoin est court.",
-            "feedback": "Avoir besoin de → dont. Prüfe danach die Form und ihren Bezug im vollständigen Satz."
-          },
-          {
-            "before": "Les personnes pour ",
-            "options": [
-              "qui",
-              "quoi",
-              "lesquelles"
-            ],
-            "answer": 0,
-            "after": " nous organisons la fête arrivent.",
-            "feedback": "Personen + pour qui. Prüfe danach die Form und ihren Bezug im vollständigen Satz."
-          },
-          {
-            "before": "Le thème sur ",
+            "before": "Le bureau dans ",
             "options": [
               "lequel",
-              "dont",
+              "laquelle",
               "qui"
             ],
             "answer": 0,
-            "after": " il travaille est social.",
-            "feedback": "Sache maskulin + sur lequel. Prüfe danach die Form und ihren Bezug im vollständigen Satz."
+            "after": " je fais mon stage est lumineux.",
+            "feedback": "Le bureau ist maskulin Singular → dans lequel."
           },
           {
-            "before": "Les documents ",
+            "before": "La ville dont ",
+            "options": [
+              "je te parle",
+              "j’en parle",
+              "de laquelle je parle"
+            ],
+            "answer": 0,
+            "after": " se trouve en Alsace.",
+            "feedback": "Nach dont folgt direkt das Subjekt ohne zusätzliches de oder en."
+          },
+          {
+            "before": "Voici ma voiture et ",
+            "options": [
+              "celle",
+              "celui",
+              "cette"
+            ],
+            "answer": 0,
+            "after": " de mon collègue.",
+            "feedback": "Voiture ist feminin Singular; vor de steht das Demonstrativpronomen celle."
+          },
+          {
+            "before": "Tu as pris ton ordinateur, mais j’ai oublié ",
+            "options": [
+              "le mien",
+              "la mienne",
+              "mon mien"
+            ],
+            "answer": 0,
+            "after": " à la maison.",
+            "feedback": "Ordinateur ist maskulin Singular → Possessivpronomen le mien."
+          },
+          {
+            "before": "Les projets ",
             "options": [
               "auxquels",
-              "dont lesquels",
-              "à qui"
+              "auxquelles",
+              "à lesquels"
             ],
             "answer": 0,
-            "after": " il se réfère sont publics.",
-            "feedback": "À + lesquels = auxquels. Prüfe danach die Form und ihren Bezug im vollständigen Satz."
+            "after": " nous participons sont européens.",
+            "feedback": "Projets ist maskulin Plural → à + lesquels = auxquels."
           },
           {
-            "before": "Le problème ",
+            "before": "Parmi ces deux affiches, je choisis ",
             "options": [
-              "dont",
-              "de qui",
-              "lequel"
+              "celle-ci",
+              "celui-ci",
+              "cette-ci"
             ],
             "answer": 0,
-            "after": " j’ai peur est réglé.",
-            "feedback": "Avoir peur de → dont; die Präposition de steht nicht noch einmal davor."
+            "after": " pour l’entrée.",
+            "feedback": "Affiche ist feminin Singular → Demonstrativpronomen celle-ci."
+          },
+          {
+            "before": "J’ai relu mes notes ; peux-tu vérifier ",
+            "options": [
+              "les tiennes",
+              "les tiens",
+              "la tienne"
+            ],
+            "answer": 0,
+            "after": " avant le cours ?",
+            "feedback": "Notes ist feminin Plural → Possessivpronomen les tiennes."
+          },
+          {
+            "before": "La raison pour ",
+            "options": [
+              "laquelle",
+              "lequel",
+              "qui"
+            ],
+            "answer": 0,
+            "after": " il refuse reste floue.",
+            "feedback": "Raison ist feminin Singular → pour laquelle."
           }
         ],
         "2": [
           {
-            "before": "Les partenaires ",
+            "before": "Les réformes ",
             "options": [
-              "avec lesquels",
-              "dont",
-              "à qui"
-            ],
-            "answer": 0,
-            "after": " nous collaborons représentent des entreprises.",
-            "feedback": "Avec + maskulin Plural. Prüfe danach die Form und ihren Bezug im vollständigen Satz."
-          },
-          {
-            "before": "La règle ",
-            "options": [
-              "à laquelle",
-              "dont",
-              "avec laquelle"
-            ],
-            "answer": 0,
-            "after": " nous nous conformons change demain.",
-            "feedback": "Se conformer à: à laquelle. Prüfe danach die Form und ihren Bezug im vollständigen Satz."
-          },
-          {
-            "before": "Les collègues ",
-            "options": [
-              "sans qui",
-              "sans dont",
-              "sans lesquels"
-            ],
-            "answer": 0,
-            "after": " le projet ne pourrait avancer.",
-            "feedback": "Personen: sans qui. Prüfe danach die Form und ihren Bezug im vollständigen Satz."
-          },
-          {
-            "before": "Le pays ",
-            "options": [
-              "duquel",
-              "dont",
-              "lequel"
-            ],
-            "answer": 0,
-            "after": " elle vient est loin.",
-            "feedback": "Venir de + maskulin → duquel. Prüfe danach die Form und ihren Bezug im vollständigen Satz."
-          },
-          {
-            "before": "La question ",
-            "options": [
-              "dont",
-              "de laquelle",
-              "que"
-            ],
-            "answer": 0,
-            "after": " il faut parler reste ouverte.",
-            "feedback": "Parler de → dont. Prüfe danach die Form und ihren Bezug im vollständigen Satz."
-          },
-          {
-            "before": "Les villes près ",
-            "options": [
-              "desquelles",
-              "dont",
-              "auxquelles"
-            ],
-            "answer": 0,
-            "after": " se trouvent ces usines ont grandi.",
-            "feedback": "Près de + feminin Plural: desquelles."
-          },
-          {
-            "before": "La personne ",
-            "options": [
-              "à qui",
-              "auquel",
+              "auxquelles",
+              "auxquels",
               "dont"
             ],
             "answer": 0,
-            "after": " nous confions la clé est joignable.",
-            "feedback": "Confier à une personne → à qui."
+            "after": " les syndicats s’opposent suscitent un vif débat.",
+            "feedback": "S’opposer à + réformes (f. pl.) verlangt auxquelles."
           },
           {
-            "before": "Le motif ",
+            "before": "Les chiffres de cette année dépassent nettement ",
             "options": [
-              "pour lequel",
-              "pour dont",
-              "duquel"
+              "ceux",
+              "celles",
+              "ces"
             ],
             "answer": 0,
-            "after": " il est venu n’est pas clair.",
-            "feedback": "Sache maskulin mit pour lequel."
+            "after": " du rapport précédent publié en janvier.",
+            "feedback": "Chiffres ist maskulin Plural → Demonstrativpronomen ceux vor du."
+          },
+          {
+            "before": "Votre proposition répond au budget, mais ",
+            "options": [
+              "la nôtre",
+              "le nôtre",
+              "notre"
+            ],
+            "answer": 0,
+            "after": " réduit davantage les émissions de carbone.",
+            "feedback": "Proposition ist feminin Singular → Possessivpronomen la nôtre (mit Zirkumflex)."
+          },
+          {
+            "before": "Les entreprises ",
+            "options": [
+              "avec lesquelles",
+              "avec lesquels",
+              "avec qui"
+            ],
+            "answer": 0,
+            "after": " notre lycée coopère offrent des stages en alternance.",
+            "feedback": "Entreprises (f. pl., Sache/Institution) → avec lesquelles."
+          },
+          {
+            "before": "Parmi les solutions évoquées, ",
+            "options": [
+              "celles que",
+              "ceux que",
+              "lesquelles que"
+            ],
+            "answer": 0,
+            "after": " le comité a retenues seront testées dès septembre.",
+            "feedback": "Solutions ist feminin Plural → Demonstrativpronomen celles vor dem Relativsatz que."
+          },
+          {
+            "before": "Les élèves de l’autre groupe ont fini leurs affiches, et nous achevons ",
+            "options": [
+              "les nôtres",
+              "les notre",
+              "la nôtre"
+            ],
+            "answer": 0,
+            "after": " cet après-midi.",
+            "feedback": "Affiches ist Plural → Possessivpronomen les nôtres (mit Zirkumflex und -s)."
+          },
+          {
+            "before": "Le contrat en vue ",
+            "options": [
+              "duquel",
+              "de lequel",
+              "dont"
+            ],
+            "answer": 0,
+            "after": " nous avons préparé ce dossier sera signé demain.",
+            "feedback": "Nach der zusammengesetzten Präposition en vue de + contrat (m. sg.) steht duquel."
+          },
+          {
+            "before": "Mon tuteur a validé mes objectifs, et sa tutrice a déjà signé ",
+            "options": [
+              "les siens",
+              "les siennes",
+              "le sien"
+            ],
+            "answer": 0,
+            "after": " sans demander de modification.",
+            "feedback": "Objectifs ist maskulin Plural → Possessivpronomen les siens."
           }
         ]
       }
@@ -1831,7 +1902,7 @@ export const S2C: Lesson[] = [
     "paragraphs": [
       "Vor dem finiten Verb stehen Reflexiv- und Personalpronomen vor dem direkten Objekt « le, la, les », danach indirekte « lui, leur », dann « y » und « en ». Im bejahten Imperativ stehen direkte und indirekte Objekte nach dem Verb und werden durch Bindestriche verbunden; « me » und « te » werden dabei zu « moi » und « toi ». Prüfe besonders, was « y » ersetzt und ob « en » eine Menge enthält.",
       "Bestimme für jedes nominale Komplement Funktion und möglichen Pronomenersatz. Ordne Reflexiv/Personalpronomen, direktes, indirektes Objekt, dann « y » und « en ». Prüfe verneinte Form, verbundene Imperative und verbleibende Mengenangaben. Setze den Satz in die Ausgangsform zurück und kontrolliere alle Bezüge.",
-      "Im ersten Satz steht « le » vor « lui ». Im zweiten ersetzt « leur » die Personen, « en » die Menge der Fotos; die Zahl bleibt am Ende sichtbar."
+      "Achte besonders auf zwei Fehlerquellen: Im **passé composé** bleibt die gesamte Pronomenkette geschlossen **vor dem Hilfsverb** (« Il me l’a envoyé », « Elle leur en a parlé »), und bei einem **Modalverb + Infinitiv** rückt sie geschlossen **vor den Infinitiv** (« Je vais te le montrer »). Im **bejahten Imperativ** stehen die Pronomen mit Bindestrich **hinter** dem Verb in der Folge direktes Objekt → indirektes Objekt → y → en (« Donne-le-moi ! », « Parles-en ! »), im verneinten Imperativ wieder davor (« Ne le lui donne pas ! »)."
     ],
     "terms": [
       {
@@ -3634,7 +3705,7 @@ export const S2C: Lesson[] = [
     "paragraphs": [
       "Bestimme vor der Form die Bedeutung: abgeschlossen und begrenzt, Hintergrund und Gewohnheit, zukünftige Folge, vorzeitige Handlung, Wunsch oder Bedingung. Im Französischen hängt die Zeitform auch vom Sprecherbezug ab; ein Tempuswechsel darf deshalb nicht allein durch Übersetzung aus dem Deutschen entschieden werden. Prüfe bei Accord, Hilfsverb und si-Sätzen die gesamte Konstruktion.",
       "Setze in der Zeitleiste den Bezugspunkt und die zu beschreibende Handlung. Bestimme Verlauf, Begrenzung, Wiederholung, Vorzeitigkeit oder Ergebnis. Wähle Tempus oder Modus samt Hilfsverb, Accord und notwendiger Einleitung. Lies die Form im Gesamtsatz und prüfe, ob die Sprecherperspektive stimmt.",
-      "Das plus-que-parfait liegt vor dem erreichten Vergangenheitspunkt. Im Hintergrund steht imparfait; die indirekt berichtete Zukunft verlangt das conditionnel in dieser Perspektive."
+      "Besonders im Aufbaukurs 13 greifen Zeiten und Modi im selben Absatz ineinander: Das **imparfait** zeichnet Hintergrund und Gewohnheiten, das **passé composé** setzt abgeschlossene Ereignisse, das **plus-que-parfait** markiert die Vorvergangenheit. Sobald Zweifel, Bewertung, Wunsch oder Hypothese ins Spiel kommen, wechselst du bewusst den Modus: **subjonctif** nach Auslösern wie il faut que / bien que / je doute que und **conditionnel** für höfliche Vorschläge, Hypothesen und die Zukunft aus Sicht der Vergangenheit."
     ],
     "terms": [
       {
@@ -4162,7 +4233,7 @@ export const S2C: Lesson[] = [
     "paragraphs": [
       "Du bildest das gérondif aus « en » plus dem Stamm der nous-Form des Präsens und « -ant ». Es kann Gleichzeitigkeit, Art und Weise oder eine Bedingung ausdrücken. Es ersetzt keine unabhängige Aussage, wenn die Subjekte verschieden sind. Regelmäßige Herleitungen helfen; Ausnahmeformen wie « en sachant », « en étant » und « en ayant » musst du direkt beherrschen.",
       "Finde die nous-Form des Präsens und bilde den richtigen Stamm plus « -ant ». Prüfe, ob Hauptverb und gérondif dasselbe Subjekt tragen. Bestimme Gleichzeitigkeit, Art und Weise oder Bedingung im Kontext. Ersetze unklare oder subjektverwechselnde Formen durch einen vollständigen Satz.",
-      "Der erste Satz zeigt Gleichzeitigkeit, der zweite Art und Weise, der dritte eine Bedingung. Das Subjekt des gérondif ist in allen Fällen mit dem Hauptverb identisch."
+      "Für die Textarbeit ist die **Subjektidentität** der wichtigste Prüftest: Nur wenn beide Handlungen von derselben Person ausgeführt werden, ist das gérondif erlaubt (« En arrivant au bureau, elle a ouvert ses mails »). Handeln zwei verschiedene Personen, musst du stattdessen einen Nebensatz mit **pendant que** oder **quand** wählen (« Pendant qu’elle préparait la salle, les invités sont arrivés »). Mit **tout + gérondif** verstärkst du zudem einen gleichzeitigen Gegensatz (« Tout en travaillant vite, il reste très précis »)."
     ],
     "terms": [
       {

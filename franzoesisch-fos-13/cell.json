@@ -1768,12 +1768,12 @@
           "slug": "frfos13-adverbes-kern",
           "tier": "tier2_synthesis",
           "bloom_level": 2,
-          "question": "Wende „Adverb: Bildung auf -ment, Stellung und Steigerung“ auf eine FOS-13-Aufgabe an: Bilde die Adverbien und schreibe je einen kurzen Satz: 1. sérieux 2. vrai 3. récent 4. bon",
-          "concept": "Kernregel: Adverb = weibliche Form + -ment (lentement); nach Vokal direkt (vraiment); -ant → -amment, -ent → -emment (constamment, évidemment). Ausnahmen: gentiment, bien, mal, mieux, vite. Adverbien sind unveränderlich.",
+          "question": "Wende „Adverb: Bildung auf -ment, Stellung und Steigerung“ auf eine FOS-13-Aufgabe an: Schreibe fünf Sätze über deinen Lern- oder Arbeitsalltag auf Französisch. Nutze mindestens ein Adverb auf -amment/-emment, eine Ausnahme (z. B. lentement oder gentiment) und eine Adverb-Steigerung (plus … que oder le mieux).",
+          "concept": "Kernregel: Adverb = weibliche Form + -ment (heureusement), nach Vokal direkt (vraiment), -ant/-ent → -amment/-emment (Ausnahmen: lentement, présentement, gentiment). Steigerung: plus/aussi/moins + Adverb + que, Superlativ le plus/le moins + Adverb; bien → mieux → le mieux.",
           "sample_solution": [
             {
               "type": "text",
-              "text": "Adverb = weibliche Form + -ment (lentement); nach Vokal direkt (vraiment); -ant → -amment, -ent → -emment (constamment, évidemment). Ausnahmen: gentiment, bien, mal, mieux, vite. Adverbien sind unveränderlich. Beispiel: 1. sérieusement: Il travaille sérieusement pour son examen. 2. vraiment: C’est vraiment génial! 3. récemment: J’ai récemment commencé un stage. 4. bien: Tu parles bien français."
+              "text": "Adverb = weibliche Form + -ment (heureusement), nach Vokal direkt (vraiment), -ant/-ent → -amment/-emment (Ausnahmen: lentement, présentement, gentiment). Steigerung: plus/aussi/moins + Adverb + que, Superlativ le plus/le moins + Adverb; bien → mieux → le mieux. Beispiel: Je prépare sérieusement mes examens de FOS 13 et je relis mes textes prudemment. Quand un texte est difficile, je le lis plus lentement que d’habitude. Notre professeure nous aide gentiment à corriger nos erreurs. C’est le matin que je travaille le mieux."
             }
           ]
         }
@@ -2108,24 +2108,24 @@
           "slug": "frfos13-relatifs-lequel-pronoms-check",
           "tier": "tier1_fast",
           "bloom_level": 1,
-          "question": "Welche Form passt zu « les associations avec … le lycée travaille »?",
-          "concept": "lesquelles",
+          "question": "Welcher Satz verwendet Demonstrativ- und Possessivpronomen korrekt?",
+          "concept": "Ton idée est claire, mais je préfère celle de Léa et la mienne.",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "lesquelles",
-              "qui"
+              "Ton idée est claire, mais je préfère celle de Léa et la mienne.",
+              "Ton idée est claire, mais je préfère celui de Léa et le mien."
             ],
             "correct_index": 0
           },
           "choice_distractors": [
             {
-              "text": "qui",
-              "reason": "Typischer Irrtum: „qui“. Nach « avec » passt bei einer femininen Pluralgruppe « avec lesquelles ». « Desquelles » würde eine de-Ergänzung verlangen, und « qui » dient hier nicht der Sache."
+              "text": "Ton idée est claire, mais je préfère celui de Léa et le mien.",
+              "reason": "Typischer Irrtum: „Ton idée est claire, mais je préfère celui de Léa et le mien.“. Idée ist feminin Singular: Das Demonstrativpronomen lautet celle (vor de) und das Possessivpronomen la mienne."
             },
             {
-              "text": "desquelles",
-              "reason": "Typischer Irrtum: „desquelles“. Nach « avec » passt bei einer femininen Pluralgruppe « avec lesquelles ». « Desquelles » würde eine de-Ergänzung verlangen, und « qui » dient hier nicht der Sache."
+              "text": "Ton idée est claire, mais je préfère cette de Léa et ma mienne.",
+              "reason": "Typischer Irrtum: „Ton idée est claire, mais je préfère cette de Léa et ma mienne.“. Idée ist feminin Singular: Das Demonstrativpronomen lautet celle (vor de) und das Possessivpronomen la mienne."
             }
           ]
         },
@@ -2136,12 +2136,12 @@
           "slug": "frfos13-relatifs-lequel-pronoms-kern",
           "tier": "tier2_synthesis",
           "bloom_level": 2,
-          "question": "Wende „Präposition + lequel, Demonstrativ- und Possessivpronomen“ auf eine FOS-13-Aufgabe an: Verbinde zwölf Satzpaare mit « dont », « préposition + qui » oder « lequel » und schreibe nebenan die ausgelöste Präposition.",
-          "concept": "Kernregel: « Dont » ersetzt de-Ergänzungen; andere Präpositionsergänzungen verlangen « préposition + qui » oder passend angeglichenes « lequel ».",
+          "question": "Wende „Präposition + lequel, Demonstrativ- und Possessivpronomen“ auf eine FOS-13-Aufgabe an: Schreibe vier französische Sätze über deine Arbeit im Kurs oder Betrieb: einen mit Präposition + lequel/auquel, einen mit dont, einen mit einem Demonstrativpronomen (celui/celle/ceux/celles) und einen mit einem Possessivpronomen (le mien/la nôtre/les leurs).",
+          "concept": "Kernregel: Nutze Präposition + lequel/auquel für Sachen, dont für de-Ergänzungen, celui/celle/ceux/celles (+ -ci/-là, de, Relativsatz) als Demonstrativpronomen und le mien/la mienne/le nôtre/le leur für Besitzverhältnisse.",
           "sample_solution": [
             {
               "type": "text",
-              "text": "« Dont » ersetzt de-Ergänzungen; andere Präpositionsergänzungen verlangen « préposition + qui » oder passend angeglichenes « lequel ». Beispiel: La personne à qui nous écrivons…; le document dont nous discutons…; les institutions auxquelles le rapport se réfère…; les partenaires avec lesquels le lycée travaille. Bei dont liegt de in « discuter de », bei lesquelles verlangt « avec » keine Kontraktion."
+              "text": "Nutze Präposition + lequel/auquel für Sachen, dont für de-Ergänzungen, celui/celle/ceux/celles (+ -ci/-là, de, Relativsatz) als Demonstrativpronomen und le mien/la mienne/le nôtre/le leur für Besitzverhältnisse. Beispiel: Le projet auquel notre groupe participe porte sur le tourisme durable. C’est un thème dont nous parlons souvent en classe. Notre exposé complète celui du groupe de Lyon. Leurs exemples sont précis, mais les nôtres montrent aussi la situation en Bavière."
             }
           ]
         }
@@ -5858,27 +5858,7 @@
           "school_type": "fos",
           "grade": 13,
           "subject": "franzoesisch",
-          "track": "A",
-          "topic_code": "lb4",
-          "topic_title": "Methodische Kompetenzen",
-          "exam_relevant": true
-        },
-        {
-          "provider": "lehrplanplus-bayern",
-          "school_type": "fos",
-          "grade": 13,
-          "subject": "franzoesisch",
           "track": "AHR",
-          "topic_code": "lb4",
-          "topic_title": "Methodische Kompetenzen",
-          "exam_relevant": true
-        },
-        {
-          "provider": "lehrplanplus-bayern",
-          "school_type": "fos",
-          "grade": 13,
-          "subject": "franzoesisch",
-          "track": "F",
           "topic_code": "lb4",
           "topic_title": "Methodische Kompetenzen",
           "exam_relevant": true

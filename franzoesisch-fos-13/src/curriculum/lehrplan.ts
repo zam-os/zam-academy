@@ -409,8 +409,8 @@ export const LESSON_OVERRIDES: Record<
   "frfos13-authentische-quellen": {
     lb: 6,
     unit: "4",
-    covers: ["G-4.5", "AHR-4.4", "A-4.5", "F-4.5"],
-    tracks: ["G", "A", "AHR", "F"],
+    covers: ["G-4.5", "AHR-4.4"],
+    tracks: ["G", "AHR"],
   },
   "frfos13-lernprozess-portfolio": {
     lb: 6,
