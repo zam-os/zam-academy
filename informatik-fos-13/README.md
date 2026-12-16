@@ -54,7 +54,7 @@ Für Informatik an FOS und BOS gibt es keine alten `de-by`-Karten; die Zelle dek
 
 ```bash
 npm ci
-npm run dev                  # Entwicklungsserver auf http://localhost:5415/informatik-fos-13/
+npm run dev                  # Entwicklungsserver auf http://localhost:5416/informatik-fos-13/
 npm run typecheck
 npm test
 npm run build

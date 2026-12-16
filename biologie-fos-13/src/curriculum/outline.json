@@ -1,0 +1,232 @@
+{
+  "stages": [
+    {
+      "lb": 1,
+      "code": "B13 LB 1 (ABU, GH, S)",
+      "title": "Naturwissenschaftliche Denk- und Arbeitsweisen",
+      "shortTitle": "Denk- und Arbeitsweisen",
+      "tracks": ["ABU", "GH", "S"],
+      "icon": "lb1"
+    },
+    {
+      "lb": 2,
+      "code": "B13 LB 2 (ABU, GH) · LB 3 (S)",
+      "title": "Neuro- und Muskelphysiologie",
+      "shortTitle": "Neuro- & Muskelphysiologie",
+      "tracks": ["ABU", "GH", "S"],
+      "icon": "lb2"
+    },
+    {
+      "lb": 3,
+      "code": "B13 LB 2 (ABU, GH)",
+      "title": "Hormonsystem und Stressregulation",
+      "shortTitle": "Hormonsystem & Stress",
+      "tracks": ["ABU", "GH"],
+      "icon": "lb3"
+    },
+    {
+      "lb": 4,
+      "code": "B13 LB 3 (ABU) · LB 2 (S)",
+      "title": "Evolution und Stammesgeschichte",
+      "shortTitle": "Evolution",
+      "tracks": ["ABU", "S"],
+      "icon": "lb4"
+    },
+    {
+      "lb": 5,
+      "code": "B13 LB 4 (ABU)",
+      "title": "Angewandte Genetik",
+      "shortTitle": "Angewandte Genetik",
+      "tracks": ["ABU"],
+      "icon": "lb5"
+    },
+    {
+      "lb": 6,
+      "code": "B13 LB 4 (S)",
+      "title": "Immunologie",
+      "shortTitle": "Immunologie",
+      "tracks": ["S"],
+      "icon": "lb6"
+    },
+    {
+      "lb": 7,
+      "code": "B13 LB 5 (ABU) · LB 3 (GH)",
+      "title": "Ökologie und angewandte Ökologie",
+      "shortTitle": "Ökologie",
+      "tracks": ["ABU", "GH"],
+      "icon": "lb7"
+    }
+  ],
+  "sources": [
+    {
+      "id": "lehrplan-abu",
+      "label": "ISB · LehrplanPLUS Biologie 13 FOS (ABU)",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/13/biologie/abu"
+    },
+    {
+      "id": "lehrplan-gh",
+      "label": "ISB · LehrplanPLUS Biologie 13 FOS (GH)",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/13/biologie/g"
+    },
+    {
+      "id": "lehrplan-s",
+      "label": "ISB · LehrplanPLUS Biologie 13 FOS (S)",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/13/biologie/s"
+    },
+    {
+      "id": "fachprofil",
+      "label": "ISB · Fachprofil Biologie FOS",
+      "url": "https://www.lehrplanplus.bayern.de/fachprofil/fos/biologie"
+    },
+    {
+      "id": "dasgehirn",
+      "label": "dasGehirn.info · Neurowissenschaften",
+      "url": "https://www.dasgehirn.info/"
+    },
+    {
+      "id": "drugcom",
+      "label": "BIÖG · drugcom.de (Substanzen und Sucht)",
+      "url": "https://www.drugcom.de/"
+    },
+    {
+      "id": "auge",
+      "label": "IQWiG · Wie funktioniert das Auge?",
+      "url": "https://www.gesundheitsinformation.de/wie-funktioniert-das-auge.html"
+    },
+    {
+      "id": "schilddruese",
+      "label": "IQWiG · Wie funktioniert die Schilddrüse?",
+      "url": "https://www.gesundheitsinformation.de/wie-funktioniert-die-schilddruese.html"
+    },
+    {
+      "id": "diabinfo",
+      "label": "Helmholtz Munich · diabinfo.de (Diabetes)",
+      "url": "https://www.diabinfo.de/"
+    },
+    {
+      "id": "familienplanung",
+      "label": "BIÖG · familienplanung.de (Zyklus & Verhütung)",
+      "url": "https://www.familienplanung.de/"
+    },
+    {
+      "id": "hardy",
+      "label": "Wikipedia · Hardy-Weinberg-Gleichgewicht",
+      "url": "https://de.wikipedia.org/wiki/Hardy-Weinberg-Gleichgewicht"
+    },
+    {
+      "id": "bvl-gentechnik",
+      "label": "BVL · Gentechnik",
+      "url": "https://www.bvl.bund.de/DE/Arbeitsbereiche/06_Gentechnik/gentechnik_node.html"
+    },
+    {
+      "id": "gentg",
+      "label": "BMJ · Gentechnikgesetz (GenTG)",
+      "url": "https://www.gesetze-im-internet.de/gentg/"
+    },
+    {
+      "id": "gendg",
+      "label": "BMJ · Gendiagnostikgesetz (GenDG)",
+      "url": "https://www.gesetze-im-internet.de/gendg/"
+    },
+    {
+      "id": "pcr",
+      "label": "Wikipedia · Polymerase-Kettenreaktion",
+      "url": "https://de.wikipedia.org/wiki/Polymerase-Kettenreaktion"
+    },
+    {
+      "id": "ethikrat",
+      "label": "Deutscher Ethikrat · Bioethische Stellungnahmen",
+      "url": "https://www.ethikrat.org/"
+    },
+    {
+      "id": "epigenetik",
+      "label": "Wikipedia · Epigenetik",
+      "url": "https://de.wikipedia.org/wiki/Epigenetik"
+    },
+    {
+      "id": "rki-infektion",
+      "label": "RKI · Infektionskrankheiten",
+      "url": "https://www.rki.de/DE/Themen/Infektionskrankheiten/infektionskrankheiten-node.html"
+    },
+    {
+      "id": "rki-antibiotika",
+      "label": "RKI · Antibiotikaresistenz",
+      "url": "https://www.rki.de/DE/Themen/Infektionskrankheiten/Antibiotikaresistenz/antibiotikaresistenz-node.html"
+    },
+    {
+      "id": "rki-impfen",
+      "label": "RKI · Impfen und STIKO-Empfehlungen",
+      "url": "https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/impfen-node.html"
+    },
+    {
+      "id": "pei",
+      "label": "Paul-Ehrlich-Institut · Impfstoffe",
+      "url": "https://www.pei.de/DE/arzneimittel/impfstoffe/impfstoffe-node.html"
+    },
+    {
+      "id": "infektionsschutz",
+      "label": "BIÖG · infektionsschutz.de",
+      "url": "https://www.infektionsschutz.de/"
+    },
+    {
+      "id": "allergieinfo",
+      "label": "Helmholtz Munich · Allergieinformationsdienst",
+      "url": "https://www.allergieinformationsdienst.de/"
+    },
+    {
+      "id": "liebesleben",
+      "label": "BIÖG · HIV und AIDS (liebesleben.de)",
+      "url": "https://www.liebesleben.de/fuer-alle/sexuell-uebertragbare-infektionen/hiv-aids/"
+    },
+    {
+      "id": "lwf",
+      "label": "LWF Bayern · Wald und Forstwirtschaft",
+      "url": "https://www.lwf.bayern.de/"
+    },
+    {
+      "id": "uba-ozon",
+      "label": "Umweltbundesamt · Fluorierte Treibhausgase und FCKW",
+      "url": "https://www.umweltbundesamt.de/themen/klima-energie/fluorierte-treibhausgase-fckw"
+    },
+    {
+      "id": "uba-wasser",
+      "label": "Umweltbundesamt · Flüsse und Gewässergüte",
+      "url": "https://www.umweltbundesamt.de/themen/wasser/fluesse"
+    },
+    {
+      "id": "lfu-wasser",
+      "label": "LfU Bayern · Wasserwirtschaft",
+      "url": "https://www.lfu.bayern.de/wasser/index.htm"
+    },
+    {
+      "id": "whg",
+      "label": "BMJ · Wasserhaushaltsgesetz (WHG)",
+      "url": "https://www.gesetze-im-internet.de/whg_2009/"
+    },
+    {
+      "id": "uba-boden",
+      "label": "Umweltbundesamt · Bodenbelastungen",
+      "url": "https://www.umweltbundesamt.de/themen/boden-flaeche/bodenbelastungen"
+    },
+    {
+      "id": "oekolandbau",
+      "label": "BLE · Informationsportal oekolandbau.de",
+      "url": "https://www.oekolandbau.de/"
+    },
+    {
+      "id": "lfl",
+      "label": "LfL Bayern · Landesanstalt für Landwirtschaft",
+      "url": "https://www.lfl.bayern.de/"
+    },
+    {
+      "id": "neobiota",
+      "label": "BfN · Neobiota in Deutschland",
+      "url": "https://neobiota.bfn.de/"
+    },
+    {
+      "id": "floraweb",
+      "label": "BfN · FloraWeb (Pflanzen und Zeigerwerte)",
+      "url": "https://www.floraweb.de/"
+    }
+  ]
+}

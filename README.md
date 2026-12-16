@@ -94,6 +94,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Physik 13 Fachoberschule (LehrplanPLUS Bayern, gültig ab 2028/29, Technik (T); [coverage](docs/physik-fos-13-coverage.md)) | [`physik-fos-13/`](physik-fos-13/) | Built by Pages on merge | `zam-academy:physik-fos-13` |
 | Biologie 11 Fachoberschule (LehrplanPLUS Bayern, Ausbildungsrichtung ABU) | [`biologie-fos-11/`](biologie-fos-11/) | Built by Pages on merge | `zam-academy:biologie-fos-11` |
 | Biologie 12 Fachoberschule (LehrplanPLUS Bayern, ABU, GH and S) | [`biologie-fos-12/`](biologie-fos-12/) | Built by Pages on merge | `zam-academy:biologie-fos-12` |
+| Biologie 13 Fachoberschule (LehrplanPLUS Bayern, ABU, GH und S; [coverage](docs/biologie-fos-13-coverage.md)) | [`biologie-fos-13/`](biologie-fos-13/) | Built by Pages on merge | `zam-academy:biologie-fos-13` |
 | Grade 12 Biology, Berufsoberschule (LehrplanPLUS Bavaria, ABU, GH and S) | [`biologie-bos-12/`](biologie-bos-12/) | Built by Pages on merge | `zam-academy:biologie-bos-12` |
 | Mathematik 11 Fachoberschule (LehrplanPLUS Bayern, Technik und ABU, G, S, W, GH, IW) | [`mathematik-fos-11/`](mathematik-fos-11/) | Built by Pages on merge | `zam-academy:mathematik-fos-11` |
 | Mathematik 12 Fachoberschule (LehrplanPLUS Bayern, Technik und ABU, G, S, W, GH, IW) | [`mathematik-fos-12/`](mathematik-fos-12/) | Built by Pages on merge | `zam-academy:mathematik-fos-12` |
@@ -350,6 +351,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Physik 13 Fachoberschule: cd physik-fos-13 (dev server on :5413)
 # Biologie 11 Fachoberschule: cd biologie-fos-11 (dev server on :5356)
 # Biologie 12 Fachoberschule: cd biologie-fos-12 (dev server on :5399)
+# Biologie 13 Fachoberschule: cd biologie-fos-13 (dev server on :5415)
 # Grade 12 Biology, Berufsoberschule: cd biologie-bos-12 (dev server on :5402)
 # Mathematik 11 Fachoberschule: cd mathematik-fos-11 (dev server on :5359)
 # Mathematik 12 Fachoberschule: cd mathematik-fos-12 (dev server on :5366)
@@ -495,7 +497,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Politik und Gesellschaft 13 Gymnasium: cd politik-gymnasium-13 (dev server on :5389)
 # Politik und Gesellschaft 12 Fachoberschule: cd politik-fos-12 (dev server on :5396)
 # Informatik 12 Fachoberschule: cd informatik-fos-12 (dev server on :5401)
-# Informatik 13 Fachoberschule: cd informatik-fos-13 (dev server on :5415)
+# Informatik 13 Fachoberschule: cd informatik-fos-13 (dev server on :5416)
 # Grade 9 Biology Gymnasium: cd biologie-gymnasium-9 (dev server on :5326)
 # Biologie 10 Gymnasium: cd biologie-gymnasium-10 (dev server on :5348)
 # Biologie 12 Gymnasium: cd biologie-gymnasium-12 (dev server on :5384)
