@@ -1,0 +1,816 @@
+[
+	{
+		"id": "dfos13-anhoerung",
+		"stage": "sprechen",
+		"title": "Was höre ich, was deute ich?",
+		"skill": "Trenne in einer Anhörung These, Begründung und Körpersignale und gib präzise Rückmeldung.",
+		"bindings": [
+			"1.1"
+		],
+		"paragraphs": [
+			"Halte in der Mitschrift für jede Stimme getrennt fest, was sie behauptet, womit sie es stützt und was sie erreichen will. Notiere daneben hörbare Signale wie Pausen und sichtbare wie Gesten. Ihre Wirkung auf dich kannst du benennen. Eine Absicht bleibt eine begründete Vermutung. Gib den stärksten Gedanken fair wieder, bevor du nach seiner Reichweite fragst.",
+			"Beispiel: Bei einer Rede über leere Busse sagt jemand nach langer Pause „Ein Erfolg“. Die Pause kann Skepsis signalisieren. Erst der Folgesatz über gestrichene Fahrten stützt die ironische Lesart. Eine gute Rückfrage zielt jetzt auf die ausgefallenen Verbindungen."
+		],
+		"materialLabel": "Anhörung · zum Vorlesen",
+		"material": "Leitung: „Die Schlange ist weg. Hat sich die Beratung per App bewährt?“\nRana (zeigt auf leere Stühle): „Wir haben die Wartezeit abgeschafft.“ (Pause, leiser) „Jedenfalls die sichtbare. Seit wir Termine nur online vergeben, kommen meine Nachbarn ohne Zugang zu mir. Die Schlange steht jetzt in meiner Küche. Lassen wir einen Schalter offen, bis wir auch die zählen, die gar keinen Termin bekommen.“\nLeitung: „Und wer soll dort sitzen?“",
+		"sourceIds": [
+			"lehrplan",
+			"bisher"
+		],
+		"takeaway": "Trenne in deiner Mitschrift Wortlaut, beobachtbares Signal und vermutete Wirkung.",
+		"lehrplan": "D13 · ab 2028/29 · 1.1 · bisher 1.1",
+		"check": {
+			"wrong": "Die Absicht, etwas zu verbergen",
+			"explanation": "Eine Pause ist hörbar. Für ihre Deutung brauchst du weitere Anhaltspunkte.",
+			"hint": "Was könntest du in der Mitschrift festhalten, ohne über Ranas Absicht zu spekulieren?"
+		},
+		"cases": [
+			{
+				"prompt": "Was ist paraverbal?",
+				"answer": "Die leisere Stimme",
+				"options": [
+					"Die leisere Stimme",
+					"Die leeren Stühle",
+					"Der Fingerzeig"
+				],
+				"feedback": "Die Lautstärke gehört zum Sprechen, der Fingerzeig zur Körpersprache."
+			},
+			{
+				"prompt": "Was bleibt offen?",
+				"answer": "Wie viele Menschen scheitern",
+				"options": [
+					"Wie viele Menschen scheitern",
+					"Ob Rana einen Schalter will",
+					"Ob online gebucht wird"
+				],
+				"feedback": "Das Beispiel der Nachbarn ersetzt keine Erhebung über alle Betroffenen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Lass dir das Gespräch vorspielen. Notiere je einen Befund zu These, Beleg und Signal. Antworte Rana wertschätzend mit einer Frage.",
+				"model": "Die Wartezeit könnte sich verlagert haben. Als Beleg nennt Rana ihre Nachbarn. Die Pause macht mich auf die Einschränkung aufmerksam. Rana, das Küchenbild macht die unsichtbare Hilfe greifbar. Wie könnten wir auch Menschen ohne solche Hilfe erreichen?",
+				"criteria": [
+					"These und Beleg getrennt",
+					"Signal gedeutet",
+					"Offene Frage gestellt"
+				]
+			},
+			"2": {
+				"prompt": "Entwirf als Leitung einen Gesprächsabschluss, der Kosten und Zugang verbindet. Prüfe dabei die Wirkung deiner ersten Gegenfrage und nenne einen überprüfbaren nächsten Schritt.",
+				"model": "Meine Personalfrage verengt das Gespräch auf Kosten und übergeht Ranas Erfahrung. Ich würde zuerst ihren Einwand aufnehmen. Wir testen vier Wochen lang eine offene Sprechstunde, zählen auch erfolglose Anfragen und erfassen den Personalaufwand. Wer bisher gar nicht kommt, bleibt dabei eine offene Frage.",
+				"criteria": [
+					"Eigenen Anteil geprüft",
+					"Zwei Interessen verbunden",
+					"Reichweite des Tests begrenzt"
+				]
+			}
+		},
+		"visual": {
+			"kind": "timeline",
+			"title": "Im Modell · Anhörung",
+			"initial": {
+				"blocks": [
+					{
+						"label": "Behauptung",
+						"text": "Schlange weg",
+						"tone": "subject"
+					},
+					{
+						"label": "Wendung",
+						"text": "Pause",
+						"tone": "predicate"
+					},
+					{
+						"label": "Forderung",
+						"text": "Schalter",
+						"tone": "detail"
+					}
+				]
+			},
+			"steps": [
+				{
+					"label": "Behauptung",
+					"text": "Schlange weg",
+					"detail": "Die Leitung setzt einen sichtbaren Zustand mit einem möglichen Erfolg in Beziehung.",
+					"blocks": [
+						{
+							"label": "Behauptung",
+							"text": "Schlange weg",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "Erfolg?",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Wendung",
+					"text": "Pause",
+					"detail": "Das leise nachgetragene Wort schränkt die Aussage auf den Ort ein.",
+					"blocks": [
+						{
+							"label": "Wendung",
+							"text": "Pause",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "sichtbar",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Forderung",
+					"text": "Schalter",
+					"detail": "Die Beobachtung begründet eine Prüfung, liefert aber noch keine Häufigkeit.",
+					"blocks": [
+						{
+							"label": "Forderung",
+							"text": "Schalter",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "Zugang prüfen",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"timeline": {
+				"points": [
+					"Behauptung",
+					"Wendung",
+					"Forderung"
+				],
+				"active": [
+					0,
+					1,
+					2
+				]
+			}
+		},
+		"extension": "Spielt die Anhörung mit vertauschten Rollen und vergleicht eure Mitschriften mit dem tatsächlich Gesagten."
+	},
+	{
+		"id": "dfos13-vortrag",
+		"stage": "sprechen",
+		"title": "Ein Satz, zwei Stimmen",
+		"skill": "Deute beim Hören Versgrenzen und Mehrdeutigkeit und erprobe eine eigene Lesart.",
+		"bindings": [
+			"1.1",
+			"1.2"
+		],
+		"paragraphs": [
+			"Beim Vortrag stehen zwei Ordnungen nebeneinander. Der Satzbau verbindet Wörter, der Zeilenbruch kann die Bindung verzögern. Ein Enjambement erkennst du daran, dass ein Satz über das Versende hinausreicht. Probiere einen fließenden und einen stockenden Vortrag. Vergleiche, welche Erwartung jeweils entsteht. Eine Durchsage dagegen soll das Handeln steuern und Gründe verständlich machen.",
+			"Beispiel: Im Verspaar „Ich suche den Weg / zurück“ lässt eine Pause den Weg kurz als Ziel stehen. Fließend gelesen bestimmt „zurück“ von Anfang an die Richtung. Der Vortrag setzt einen Schwerpunkt, der sich am Schriftbild überprüfen lässt."
+		],
+		"materialLabel": "Hörpaar · zum Vorlesen",
+		"material": "Gedicht „Fundbüro“ (eigener Text)\nIch gebe ab, was ich fand.\nEine Stimme. Meine\nNummer blinkt schon.\nNiemand ruft mich.\n\nDurchsage: „Bitte beachten Sie die Anzeige. Aus Gründen der Diskretion rufen wir keine Namen mehr auf.“",
+		"sourceIds": [
+			"lehrplan",
+			"bisher"
+		],
+		"takeaway": "Lass beim Vortragen hörbar werden, wo Satz und Vers einander widersprechen.",
+		"lehrplan": "D13 · ab 2028/29 · 1.1 / 1.2 · bisher 1.1 / 1.2",
+		"check": {
+			"wrong": "Ein Reim verbindet benachbarte Verse.",
+			"explanation": "Der Vers endet, während der syntaktische Zusammenhang weiterläuft.",
+			"hint": "Lies die Stelle um „Meine“ laut. Wo endet der Vers und wo der Satz?"
+		},
+		"cases": [
+			{
+				"prompt": "Was erzeugt die doppelte Erwartung?",
+				"answer": "Der Bruch nach „Meine“",
+				"options": [
+					"Der Bruch nach „Meine“",
+					"Ein durchgehender Paarreim",
+					"Ein Wechsel zur Anrede"
+				],
+				"feedback": "Der Zeilenwechsel verzögert das Bezugswort „Nummer“."
+			},
+			{
+				"prompt": "Welches Motiv verbindet die Texte?",
+				"answer": "Anonymität beim Warten",
+				"options": [
+					"Anonymität beim Warten",
+					"Verlust einer Eintrittskarte",
+					"Angst vor einem Anruf"
+				],
+				"feedback": "Die Nummer ersetzt den persönlichen Aufruf, den die Durchsage ausdrücklich ausschließt."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Höre beide Texte ohne mitzulesen. Notiere je ein Schlüsselwort und begründe, ob die Durchsage den letzten Vers erklärt.",
+				"model": "„Niemand“ klingt für mich nach Verlassenheit. „Diskretion“ nennt einen sachlichen Grund für den ausbleibenden Ruf. Das erklärt den Ablauf, aber die Einsamkeit der Stimme bleibt bestehen.",
+				"criteria": [
+					"Beide Texte erfasst",
+					"Wörter angeführt",
+					"Grenze der Erklärung gezeigt"
+				]
+			},
+			"2": {
+				"prompt": "Schreibe eine Regienotiz für zwei Vortragsfassungen und eine anschließende Durchsage. Begründe, welche Fassung du für einen Abend über Identität wählst.",
+				"model": "Erst geht die Stimme rasch über „Meine“ hinweg, die Nummer wirkt alltäglich. Beim zweiten Mal hält sie das Wort allein in der Luft. Für den Abend wähle ich die zweite Fassung, weil die eigene Stimme für einen Augenblick als Fundsache erscheint. Danach spricht eine zweite Person die Durchsage ruhig und deutlich, als sei gar nichts verloren gegangen.",
+				"criteria": [
+					"Zwei Lesarten hörbar gemacht",
+					"Sinn der Pause erläutert",
+					"Sachton begründet"
+				]
+			}
+		},
+		"visual": {
+			"kind": "sentence",
+			"title": "Im Modell · Hörpaar",
+			"initial": {
+				"blocks": [
+					{
+						"label": "Versende",
+						"text": "Eine Stimme.",
+						"tone": "subject"
+					},
+					{
+						"label": "Satzbogen",
+						"text": "Meine Nummer",
+						"tone": "predicate"
+					},
+					{
+						"label": "Kontrast",
+						"text": "Diskretion",
+						"tone": "detail"
+					}
+				]
+			},
+			"steps": [
+				{
+					"label": "Versende",
+					"text": "Eine Stimme.",
+					"detail": "Mit einer Pause kann „Meine“ kurz wie ein Nachtrag zu „Stimme“ klingen.",
+					"blocks": [
+						{
+							"label": "Versende",
+							"text": "Eine Stimme.",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "Meine …",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Satzbogen",
+					"text": "Meine Nummer",
+					"detail": "Lies über die Grenze hinweg. Der grammatische Bezug zur Nummer wird sofort klar.",
+					"blocks": [
+						{
+							"label": "Satzbogen",
+							"text": "Meine Nummer",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "blinkt schon",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Kontrast",
+					"text": "Diskretion",
+					"detail": "Die Durchsage erklärt organisatorisch, was das Gedicht als Verlust erfahren lässt.",
+					"blocks": [
+						{
+							"label": "Kontrast",
+							"text": "Diskretion",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "Namen fehlen",
+							"tone": "predicate"
+						}
+					]
+				}
+			]
+		},
+		"extension": "Tragt beide Fassungen vor. Fragt ohne Vorgabe, worauf das Publikum „Meine“ zuerst bezogen hat."
+	},
+	{
+		"id": "dfos13-referat",
+		"stage": "sprechen",
+		"title": "Zahlen vor Publikum zum Sprechen bringen",
+		"skill": "Erkläre einen Stichprobenfehler frei, mit einer Grafik und einem adressatengerechten Fachbegriff.",
+		"bindings": [
+			"1.2"
+		],
+		"paragraphs": [
+			"Plane dein Kurzreferat von der Entscheidung her, die dein Publikum treffen soll. Wähle eine Grafik mit einheitlicher Bezugsgröße. Zeige zuerst den Befund, dann seine Grenze und leite eine Konsequenz ab. Ein systematischer Unterschied zwischen Antwortenden und Schweigenden kann die Schätzung verzerren. Erläutere diesen möglichen Antwortausfallfehler, bevor du ihn benennst.",
+			"Beispiel: Stimmen im Kurs acht von zehn Anwesenden für eine Fahrt, sind das vier Fünftel der Anwesenden. Zeige auf die freien Stühle und warte kurz. So versteht die Klasse, warum der Anteil im ganzen Kurs noch offen ist."
+		],
+		"materialLabel": "Befragung · fiktive Daten",
+		"material": "Von 100 eingeladenen Auszubildenden antworteten 60. Davon wünschen sich 42 eine digitale Beratung und 18 eine persönliche. 40 Personen antworteten nicht. Die Projektgruppe wirbt mit „Eine klare Mehrheit aller Eingeladenen will digital beraten werden“.",
+		"sourceIds": [
+			"lehrplan",
+			"bisher"
+		],
+		"takeaway": "Nenne zu jedem Anteil die Grundgesamtheit und mache fehlende Antworten sichtbar.",
+		"lehrplan": "D13 · ab 2028/29 · 1.2 · bisher 1.2",
+		"check": {
+			"wrong": "Möglichst viele Einzelwerte",
+			"explanation": "Das Publikum muss zuerst erkennen, was die Balken messen und für wen die Aussage gilt.",
+			"hint": "Stell dir vor, du siehst nur die Grafik. Was musst du wissen, um die 42 einzuordnen?"
+		},
+		"cases": [
+			{
+				"prompt": "Welcher Titel passt zur Grafik?",
+				"answer": "Stimmen und Ausfälle unter 100 Eingeladenen",
+				"options": [
+					"Stimmen und Ausfälle unter 100 Eingeladenen",
+					"Beratungswünsche aller Azubis",
+					"Prozentanteile der 60 Antworten"
+				],
+				"feedback": "Alle drei Balken zählen Personen aus derselben Einladungsliste."
+			},
+			{
+				"prompt": "Wann wäre eine absolute Mehrheit aller Eingeladenen für digital erreicht?",
+				"answer": "Bei neun weiteren Ja-Stimmen",
+				"options": [
+					"Bei neun weiteren Ja-Stimmen",
+					"Bei acht weiteren Ja-Stimmen",
+					"Bereits mit den 42 Stimmen"
+				],
+				"feedback": "51 von 100 sind mehr als die Hälfte, genau 50 reichen nicht."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Entwirf drei Stichwortkarten zum Diagramm für deinen Kurs. Gib eine Geste und eine Sprechpause an.",
+				"model": "Karte eins: 60 Rückmeldungen, 42 digital. Karte zwei: 70 Prozent der Antwortenden, Pause. Karte drei: auf 40 Ausfälle zeigen, mögliche Verzerrung erklären. Wie erreichen wir auch sie?",
+				"criteria": [
+					"Rechnung korrekt",
+					"Bezugsgruppe hörbar",
+					"Geste passend"
+				]
+			},
+			"2": {
+				"prompt": "Formuliere den Schluss eines freien Referats vor dem Ausbildungsausschuss. Widerlege den Werbesatz, erkläre ein mögliches methodisches Problem und schlage eine Maßnahme vor.",
+				"model": "Die klare Mehrheit gibt es unter den Antwortenden. Wenn gerade Personen ohne Netzzugang fehlen, überschätzen wir womöglich den digitalen Bedarf. Diesen möglichen Antwortausfallfehler prüfen wir mit einer telefonischen Nachbefragung. Bis dahin sollten beide Wege offenbleiben.",
+				"criteria": [
+					"Werbesatz eingegrenzt",
+					"Fachbegriff erklärt",
+					"Maßnahme abgeleitet"
+				]
+			}
+		},
+		"visual": {
+			"kind": "chart",
+			"title": "Im Modell · Befragung",
+			"initial": {
+				"blocks": [
+					{
+						"label": "Rücklauf",
+						"text": "60 Antworten",
+						"tone": "subject"
+					},
+					{
+						"label": "Anteil",
+						"text": "42 von 60",
+						"tone": "predicate"
+					},
+					{
+						"label": "Grenze",
+						"text": "42 von 100",
+						"tone": "detail"
+					}
+				]
+			},
+			"steps": [
+				{
+					"label": "Rücklauf",
+					"text": "60 Antworten",
+					"detail": "Zeige zuerst auf die beiden Antwortgruppen und dann auf den letzten Balken. Lass dem Publikum einen Moment Zeit.",
+					"blocks": [
+						{
+							"label": "Rücklauf",
+							"text": "60 Antworten",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "40 fehlen",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Anteil",
+					"text": "42 von 60",
+					"detail": "Teile die digitalen Stimmen durch alle gültigen Antworten.",
+					"blocks": [
+						{
+							"label": "Anteil",
+							"text": "42 von 60",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "70 Prozent",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Grenze",
+					"text": "42 von 100",
+					"detail": "Unter allen Eingeladenen sind 42 Prozent sicher dafür. Die übrigen Präferenzen sind nur teilweise bekannt.",
+					"blocks": [
+						{
+							"label": "Grenze",
+							"text": "42 von 100",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "42 bestätigt",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"chart": {
+				"unit": "Personen · Beispiel",
+				"max": 100,
+				"ticks": [
+					0,
+					25,
+					50,
+					75,
+					100
+				],
+				"bars": [
+					{
+						"label": "Digital",
+						"value": 42
+					},
+					{
+						"label": "Persönlich",
+						"value": 18
+					},
+					{
+						"label": "Ohne Antwort",
+						"value": 40
+					}
+				],
+				"emphasis": [
+					[
+						0,
+						1,
+						2
+					],
+					[
+						0,
+						1
+					],
+					[
+						0,
+						2
+					]
+				]
+			}
+		},
+		"extension": "Halte das Referat frei mit der Grafik. Lass eine Person die Bezugsgruppe wiedergeben und überarbeite danach deinen Einstieg."
+	},
+	{
+		"id": "dfos13-moderation",
+		"stage": "sprechen",
+		"title": "Eine kontroverse Debatte moderieren",
+		"skill": "Plane eine Diskussion und verwandle verhärtete Lager in prüfbare Entscheidungsalternativen.",
+		"bindings": [
+			"1.3"
+		],
+		"paragraphs": [
+			"Eine Moderation klärt zuerst Auftrag, Zeit und Entscheidungsregel. Spiegle nach jedem kontroversen Beitrag das Interesse dahinter. Öffne bei moralischem Druck die verengte Alternative durch ein Gegenbeispiel. Nutze Blickkontakt, eine ruhige Stimme und eine kurze Pause, um das Wort neu zu verteilen. Trenne im Protokoll Einigung, Dissens und Arbeitsauftrag.",
+			"Beispiel: „Wer spart, ist gegen Kultur“ macht eine Etatfrage zur Frage der Loyalität. Frage nach dem Schutzziel und nach den Kosten verschiedener Wege. Eine Runde mit gleicher Redezeit kann bislang überhörte Einwände sichtbar machen."
+		],
+		"materialLabel": "Redaktionsrat",
+		"material": "Ali: „Wer gegen Klarnamen ist, schützt Hetze.“\nBea: „Ich würde unter meinem Namen nie von der Diskriminierung im Betrieb erzählen.“\nCem: „Können wir die Identität intern prüfen?“\nMehrere rufen gleichzeitig „Abstimmen!“",
+		"sourceIds": [
+			"lehrplan",
+			"bisher"
+		],
+		"takeaway": "Halte fest, worüber ihr euch einig seid und wer die offenen Fragen bis wann klärt.",
+		"lehrplan": "D13 · ab 2028/29 · 1.3 · bisher 1.3",
+		"check": {
+			"wrong": "Eine vermutete Mehrheit als Beschluss",
+			"explanation": "Ein Protokoll unterscheidet den Stand der Beratung von einer tatsächlich getroffenen Entscheidung.",
+			"hint": "Vergleiche Cems Idee mit dem, worüber der Rat tatsächlich abgestimmt hat."
+		},
+		"cases": [
+			{
+				"prompt": "Welche Reaktion öffnet das Gespräch?",
+				"answer": "Was soll die Namenspflicht verhindern?",
+				"options": [
+					"Was soll die Namenspflicht verhindern?",
+					"Warum blockiert Bea die Sicherheit?",
+					"Wer lehnt Ali persönlich ab?"
+				],
+				"feedback": "Die Frage richtet sich auf das Ziel und vermeidet eine Zuschreibung."
+			},
+			{
+				"prompt": "Was darf ins Ergebnisprotokoll?",
+				"answer": "Die interne Prüfung wurde vorgeschlagen.",
+				"options": [
+					"Die interne Prüfung wurde vorgeschlagen.",
+					"Der Rat hat die Prüfung beschlossen.",
+					"Alle wollen öffentliche Klarnamen."
+				],
+				"feedback": "Die Beiträge enthalten weder Abstimmung noch Konsens."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Plane eine achtminütige Runde mit Eröffnung, Prüfung und Schluss. Formuliere den Übergang zu Bea wörtlich.",
+				"model": "Zwei Minuten für Ziele und die Regel, dass alle einmal sprechen, vier für Varianten und zwei für offene Punkte. Ich blicke zu Bea und sage ruhig: „Ali will Verantwortung sichern. Bea, welche Folgen hätte sein Vorschlag für deinen Bericht?“",
+				"criteria": [
+					"Zeit aufgeteilt",
+					"Regel gesetzt",
+					"Übergang wertschätzend"
+				]
+			},
+			"2": {
+				"prompt": "Verfasse als Ratsmitglied eine abwägende Replik und wechsle dann in die Moderation. Sichere den Stand, ohne eine Einigung zu erfinden.",
+				"model": "Als Mitglied möchte ich Angriffe verfolgen können. Beas Beispiel zeigt aber, wie ein öffentlicher Name Berichte verhindern kann. Deshalb unterstütze ich die interne Prüfung unter Vorbehalt. Als Moderation halte ich diese Variante als Vorschlag fest. Wer prüft bis Freitag, welche Personen Zugriff hätten? Danach entscheiden wir.",
+				"criteria": [
+					"Rollen kenntlich",
+					"Gegenargument gewichtet",
+					"Verbindlichen nächsten Schritt angeboten"
+				]
+			}
+		},
+		"visual": {
+			"kind": "timeline",
+			"title": "Im Modell · Redaktionsrat",
+			"initial": {
+				"blocks": [
+					{
+						"label": "Öffnen",
+						"text": "Schutz vor Hetze",
+						"tone": "subject"
+					},
+					{
+						"label": "Prüfen",
+						"text": "Intern bekannt",
+						"tone": "predicate"
+					},
+					{
+						"label": "Sichern",
+						"text": "Vorschlag",
+						"tone": "detail"
+					}
+				]
+			},
+			"steps": [
+				{
+					"label": "Öffnen",
+					"text": "Schutz vor Hetze",
+					"detail": "Gib beiden Interessen dieselbe Redezeit und bitte um je einen konkreten Fall.",
+					"blocks": [
+						{
+							"label": "Öffnen",
+							"text": "Schutz vor Hetze",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "Schutz vor Folgen",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Prüfen",
+					"text": "Intern bekannt",
+					"detail": "Cems Vorschlag trennt zwei Empfängerkreise. Frage nach Zugriff und Verantwortung.",
+					"blocks": [
+						{
+							"label": "Prüfen",
+							"text": "Intern bekannt",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "öffentlich anonym",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Sichern",
+					"text": "Vorschlag",
+					"detail": "Der Ruf nach Abstimmung ist noch keine Abstimmung.",
+					"blocks": [
+						{
+							"label": "Sichern",
+							"text": "Vorschlag",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "kein Beschluss",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"timeline": {
+				"points": [
+					"Öffnen",
+					"Prüfen",
+					"Sichern"
+				],
+				"active": [
+					0,
+					1,
+					2
+				]
+			}
+		},
+		"extension": "Moderiert die Runde mit Beobachtungsauftrag zur Verteilung der Redezeit. Vergleicht Absicht und tatsächliche Wirkung eurer Eingriffe."
+	},
+	{
+		"id": "dfos13-buehne",
+		"stage": "sprechen",
+		"title": "Macht auf der Bühne sichtbar machen",
+		"skill": "Vergleiche Standbild und chorisches Spiel als Deutungen einer kurzen Szene. Im Lehrplan ab 2028/29 ist szenisches Spiel optional.",
+		"bindings": [
+			"1.4"
+		],
+		"paragraphs": [
+			"Ein Standbild hält Nähe, Höhe, Blick und Abstand fest. Chorisches Sprechen kann aus einer einzelnen Äußerung eine Gruppenregel machen. Entwirf zunächst eine These zum Konflikt, ändere nur ein Mittel und frage Spielende und Publikum getrennt, wie sich Handlungsspielraum und Verantwortung verschieben.",
+			"Beispiel: Steht Jo direkt vor der offenen Tür, wirkt die Öffnung wie ein unerfülltes Versprechen. Tritt Jo einen Schritt zur Seite, liegt die Entscheidung stärker bei Mel. Beide Anordnungen sind mit der Regieangabe vereinbar."
+		],
+		"materialLabel": "Miniatur „Die Liste“",
+		"material": "Ina hält einen Bogen. Jo steht an der Tür. Mel tritt vor.\nIna: „Dein Name fehlt.“\nMel: „Ich habe euch alle eingetragen.“\nJo (zu Ina): „Dann ist die Liste ja fertig.“\nMel legt den Stift vor Jo. Die Tür bleibt offen.",
+		"sourceIds": [
+			"lehrplan",
+			"bisher"
+		],
+		"takeaway": "Begründe jede Bühnenentscheidung mit einem Textsignal und prüfe sie am Publikum.",
+		"lehrplan": "D13 · ab 2028/29 · 1.4 · bisher 1.4",
+		"check": {
+			"wrong": "Die Abfolge aller Auftritte",
+			"explanation": "In einem eingefrorenen Moment lassen sich Positionen und Blickachsen genau vergleichen.",
+			"hint": "Halte die Szene im letzten Moment an. Was kannst du jetzt noch sehen?"
+		},
+		"cases": [
+			{
+				"prompt": "Was ist im Text festgelegt?",
+				"answer": "Die Tür bleibt offen.",
+				"options": [
+					"Die Tür bleibt offen.",
+					"Jo schließt die Tür.",
+					"Mel verlässt den Raum."
+				],
+				"feedback": "Über Mels nächsten Schritt entscheidet erst die Inszenierung."
+			},
+			{
+				"prompt": "Was verändert ein Chor bei Jos Satz?",
+				"answer": "Die Äußerung kann wie eine Gruppennorm wirken.",
+				"options": [
+					"Die Äußerung kann wie eine Gruppennorm wirken.",
+					"Der Wortlaut muss sich ändern.",
+					"Inas Rolle entfällt zwingend."
+				],
+				"feedback": "Mehrere Stimmen können demselben Satz soziales Gewicht geben."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Entwirf ein Standbild nach der letzten Replik. Lege Blicke, Abstände und die Bedeutung des Stifts fest.",
+				"model": "Ina und Jo stehen Schulter an Schulter und schauen auf die Liste. Mel steht eine Armlänge entfernt und sieht Jo an. Der Stift überbrückt die Lücke und fordert Jo auf, die Liste zu ändern.",
+				"criteria": [
+					"Raum gestaltet",
+					"Blicke festgelegt",
+					"Requisit gedeutet"
+				]
+			},
+			"2": {
+				"prompt": "Schreibe eine chorische Gegenfassung zum Thema Mitverantwortung. Erkläre, was ihr gegenüber dem Standbild gewinnt und verliert, und formuliere eine Frage ans Publikum.",
+				"model": "Chor im Rücken Jos: „Fertig. Fertig.“ Mel reicht den Stift ins Publikum. Stille. Der Rhythmus lässt den Gruppendruck hören, verdeckt aber Jos persönliche Entscheidung. Ab welchem Moment habt ihr euch selbst verantwortlich gefühlt?",
+				"criteria": [
+					"Chor eingesetzt",
+					"Grenze der Deutung reflektiert",
+					"Wirkungsfrage formuliert"
+				]
+			}
+		},
+		"visual": {
+			"kind": "constellation",
+			"title": "Im Modell · Miniatur „Die Liste“",
+			"initial": {
+				"blocks": [
+					{
+						"label": "Benennen",
+						"text": "Ina → Mel",
+						"tone": "subject"
+					},
+					{
+						"label": "Bestätigen",
+						"text": "Jo → Ina",
+						"tone": "predicate"
+					},
+					{
+						"label": "Übergeben",
+						"text": "Mel → Jo",
+						"tone": "detail"
+					}
+				]
+			},
+			"steps": [
+				{
+					"label": "Benennen",
+					"text": "Ina → Mel",
+					"detail": "Ina hält das Dokument. Ein erhöhter Standpunkt kann diese Verfügungsmacht verstärken.",
+					"blocks": [
+						{
+							"label": "Benennen",
+							"text": "Ina → Mel",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "Name fehlt",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Bestätigen",
+					"text": "Jo → Ina",
+					"detail": "Ein Chor hinter Jo könnte aus der beiläufigen Bemerkung ein kollektives Urteil machen.",
+					"blocks": [
+						{
+							"label": "Bestätigen",
+							"text": "Jo → Ina",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "Liste fertig",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Übergeben",
+					"text": "Mel → Jo",
+					"detail": "Das Requisit überträgt die Möglichkeit zu handeln auf Jo. Ob als Bitte oder Vorwurf, bleibt offen.",
+					"blocks": [
+						{
+							"label": "Übergeben",
+							"text": "Mel → Jo",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "Stift ablegen",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"constellation": {
+				"figures": [
+					"Ina",
+					"Jo",
+					"Mel"
+				],
+				"relations": [
+					{
+						"from": 0,
+						"to": 2,
+						"label": "prüft"
+					},
+					{
+						"from": 1,
+						"to": 0,
+						"label": "bestätigt"
+					},
+					{
+						"from": 2,
+						"to": 1,
+						"label": "übergibt"
+					}
+				]
+			}
+		},
+		"extension": "Spielt beide Fassungen. Sammelt getrennt die Erfahrungen der Spielenden und die Beobachtungen des Publikums."
+	}
+]
