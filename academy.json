@@ -5074,6 +5074,31 @@
       "desc": "Biologie 12 der bayerischen Fachoberschule für ABU, Gesundheit und Sozialwesen. Wähle deinen Lernpfad und erkunde Ökologie, Genetik, Zellbiologie, Stoffwechsel und Evolution in 29 interaktiven Lektionen. Dazu gibt es Werkstätten, zwei Aufgabenstufen und 87 ZAM-Karten."
     },
     {
+      "id": "biologie-fos-13",
+      "app": "biologie-fos-13",
+      "version": "0.0",
+      "title": "Biologie 13",
+      "fach": "biologie",
+      "grade": 13,
+      "school": "fos",
+      "zweige": "Agrarwirtschaft, Bio- und Umwelttechnologie (ABU), Gesundheit (GH), Sozialwesen (S)",
+      "lessons": 41,
+      "cards": 123,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Naturwissenschaftliche Denk- und Arbeitsweisen",
+        "Neuro- und Muskelphysiologie",
+        "Hormonsystem und Stressregulation",
+        "Evolution und Stammesgeschichte",
+        "Angewandte Genetik",
+        "Immunologie",
+        "Ökologie und angewandte Ökologie"
+      ],
+      "desc": "Biologie der 13. Klasse an der Fachoberschule nach den drei Fachlehrplänen für ABU (31 Lektionen), Gesundheit (23 Lektionen) und Sozialwesen (18 Lektionen) in 41 Lektionen: Denk- und Arbeitsweisen, Reiz-Reaktions-Schema, Ruhe- und Aktionspotenzial, Erregungsleitung, Synapse, Neurotoxine und Sucht, Sarkomer (S), Auge und Sehstörungen (ABU, GH), Hormonsystem, Blutzucker, Schilddrüse, Zyklus (GH) und Disstress, Evolution, Hardy-Weinberg, Soziobiologie und Hominisation (ABU, S), Angewandte Genetik mit PCR, PND/PID, Stammzellen und Epigenetik (ABU), Immunologie mit Antibiotikaresistenz, Agglutination und Impfschutz (S) sowie Ökologie mit Fotosynthese, Süßwassersee, Heilpflanzen, Wald/Ellenberg, Ozonschicht, BSB5/Saprobien, Landbau und Neobiota (ABU, GH). 22 Live-Modelle, 41 Entdeckerbilder, 82 Aufgaben auf zwei Stufen und 123 ZAM-Karten. LehrplanPLUS Bayern."
+    },
+    {
       "id": "biologie-bos-12",
       "app": "biologie-bos-12",
       "version": "0.0",
@@ -5205,7 +5230,7 @@
         "Umweltpolitik",
         "Entwicklungspolitik"
       ],
-      "desc": "Beide profilbildenden Wirtschaftsfächer der Ausbildungsrichtung Wirtschaft (W) an der Fachoberschule 13, mit umschaltbarem Lehrplan: Betriebswirtschaftslehre/Rechnungswesen (bis 2027/28, 46 Lektionen mit VWL) oder Betriebswirtschaftslehre (ab 2028/29, 52 Lektionen mit VWL). Insgesamt 58 Lektionen mit Schaubild, Fallwerkstatt und Schreibaufgaben, 34 Labore, 32 Rechenaufgaben auf zwei Stufen, Formelsammlung nach der ISB-Merkhilfe und 174 ZAM-Karten: Strukturbilanz und Kennzahlen, Leverage, Leasing, Factoring, Kapitalwert, Portfolio und Marketingkonzept, Anpassungsformen, Balanced Scorecard, Zielkosten- und Plankostenrechnung, Personal, Fiskalpolitik und Staatsschulden, Arbeitsmarkt, Strukturwandel, GWB und UWG, Emissionshandel, HDI und Welthandel. LehrplanPLUS Bayern."
+      "desc": "Beide profilbildenden Wirtschaftsfächer der Ausbildungsrichtung Wirtschaft (W) an der Fachoberschule 13, mit umschaltbarem Lehrplan: Betriebswirtschaftslehre/Rechnungswesen (bis 2027/28, 46 Lektionen mit VWL) oder Betriebswirtschaftslehre (ab 2028/29, 52 Lektionen mit VWL). Insgesamt 58 Lektionen mit Schaubild, Fallwerkstatt und Schreibaufgaben, 34 verschiedene Labore (in 36 Lektionen), 32 Aufgabengeneratoren auf zwei Stufen (in 33 Lektionen), Formelsammlung nach der ISB-Merkhilfe und 174 ZAM-Karten: Strukturbilanz und Kennzahlen, Leverage, Leasing, Factoring, Kapitalwert, Portfolio und Marketingkonzept, Anpassungsformen, Balanced Scorecard, Zielkosten- und Plankostenrechnung, Personal, Fiskalpolitik und Staatsschulden, Arbeitsmarkt, Strukturwandel, GWB und UWG, Emissionshandel, HDI und Welthandel. LehrplanPLUS Bayern."
     },
     {
       "id": "wirtschaft-bos-12",
@@ -5461,6 +5486,40 @@
         "IT-Projekt"
       ],
       "desc": "Informatik der 12. Klasse an der Fachoberschule nach beiden Fassungen des modularen Fachlehrplans: Profilfach W und Wahlpflichtfach IW, S, ABU, G, GH (Pflicht: relationale Datenbanken) sowie Wahlpflichtfach T (Pflicht: Grundlagen der Softwareentwicklung), dazu alle Wahlmodule. Anomalien, ER-Modell, Normalformen, SQL mit JOIN und GROUP BY, Formulare und Berichte, Urheberrecht und Verschlüsselung, Rechnerarchitektur und Netze, Histogramme, Struktogramm, Verzweigungen und Schleifen, Funktionen, Klassen und Vererbung, Barrierefreiheit, Wachstumsmodelle und Räuber-Beute-Simulation, UML, ERP-Buchungen und Stücklisten, Gantt-Diagramm und Scrum. 43 Lektionen (W 43, T 38) mit 43 Werkstätten, Aufgaben auf zwei Stufen und 129 ZAM-Karten. LehrplanPLUS Bayern."
+    },
+    {
+      "id": "informatik-fos-13",
+      "app": "informatik-fos-13",
+      "version": "0.0",
+      "title": "Informatik 13",
+      "fach": "informatik",
+      "grade": 13,
+      "school": "fos",
+      "zweige": "Wirtschaft und Verwaltung (W), Internationale Wirtschaft (IW), Sozialwesen (S), Agrarwirtschaft, Bio- und Umwelttechnologie (ABU), Gestaltung (G), Gesundheit (GH) und Technik (T)",
+      "lessons": 43,
+      "cards": 131,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Entwicklung relationaler Datenbanken",
+        "Implementierung und Nutzung relationaler Datenbanken",
+        "Datenmanagement in relationalen Datenbanken",
+        "Gesellschaft und Informatik",
+        "Technische Grundlagen",
+        "Netzwerke realisieren",
+        "Visualisierung von Daten",
+        "Grundlagen der Softwareentwicklung",
+        "Prozedurale Programmierung",
+        "Objektorientierte Programmierung",
+        "Gestaltung von IT-Anwendungen",
+        "Modellbildung und Simulation",
+        "Objektorientierte Analyse",
+        "ERP-Systeme – Finanzbuchhaltung",
+        "ERP-Systeme – Material- und Produktionswirtschaft",
+        "IT-Projekt"
+      ],
+      "desc": "Informatik der 13. Klasse an der Fachoberschule nach beiden Fassungen des modularen Fachlehrplans: vertiefendes Wahlpflichtfach IW und erweiterndes Wahlpflichtfach S, ABU, G, W, GH (Wahlmodule frei wählbar, empfohlen Objektorientierte Analyse) sowie vertiefendes Wahlpflichtfach T (Pflicht: Modellbildung und Simulation, Objektorientierte Analyse), dazu alle Wahlmodule. Datenmanagement, Formulare und Berichte, Gesellschaft und Informatik, Urheberrecht und Datenschutz, Rechnerarchitektur und Netze mit Hardware, Protokollen und Schutzmaßnahmen, Histogramme und Diagramme, Struktogramm, Datentypen, Verzweigungen, Schleifen, Tests, Funktionen, Klassen und Vererbung, Barrierefreiheit, Wachstumsmodelle und Räuber-Beute-Simulation, UML, ERP-Buchungen und Stücklisten, Gantt-Diagramm und Scrum. 43 Lektionen (W 35, T 38) mit 43 Werkstätten, Aufgaben auf zwei Stufen und 131 ZAM-Karten. LehrplanPLUS Bayern."
     },
     {
       "id": "informatik-bos-12",

@@ -542,7 +542,7 @@ const MAKERS: Record<PracticeKind, Make> = {
     const plan = r.int(4, 12) * 250;
     const fix = plan * r.int(8, 30);
     const kv = r.int(10, 40);
-    const ist = plan - r.int(1, 4) * 50;
+    const ist = plan + (r.int(0, 2) === 0 ? 1 : -1) * r.int(1, 4) * 50;
     const soll = fix + kv * ist;
     const ik = soll + r.int(-8, 20) * 250;
     const x = plankosten(fix, kv, plan, ist, ik);
@@ -600,7 +600,7 @@ const MAKERS: Record<PracticeKind, Make> = {
       `Schulden ${num(schuld)} Mrd. €, BIP ${num(bip)} Mrd. €. Im nächsten Jahr macht der Staat ${num(defizit)} Mrd. € neue Schulden, das nominale BIP wächst um ${w} %. Berechne die Schuldenstandsquote vorher und nachher.`,
       "Quote nachher = (alte Schulden + Neuverschuldung) · 100 % / (BIP · (1 + Wachstum)).",
       [f("Quote vorher", (schuld / bip) * 100, "%"), f("Quote nachher", neu, "%")],
-      `${num(schuld)} / ${num(bip)} = ${fmt((schuld / bip) * 100)} %; ${num(schuld + defizit)} / ${num(bip * (1 + w / 100))} = ${fmt(neu)} %. Die Quote ${neu > (schuld / bip) * 100 ? "steigt" : "sinkt, obwohl die Schulden in Euro wachsen"}.`,
+      `${num(schuld)} / ${num(bip)} = ${fmt((schuld / bip) * 100)} %; ${num(schuld + defizit)} / ${num(bip * (1 + w / 100))} = ${fmt(neu)} %. Die Quote ${Math.abs(neu - (schuld / bip) * 100) < 0.005 ? "bleibt praktisch gleich" : neu > (schuld / bip) * 100 ? "steigt" : "sinkt, obwohl die Schulden in Euro wachsen"}.`,
     );
   },
   quote: (r, level) => {

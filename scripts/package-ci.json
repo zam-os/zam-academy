@@ -1,6 +1,7 @@
 {
   "biologie-fos-11": {"appChecks": ["check-curriculum", "verify-release", "verify-browser"]},
   "biologie-fos-12": {"appChecks": ["check-curriculum", "verify-release", "verify-browser"]},
+  "biologie-fos-13": {"appChecks": ["check-curriculum", "verify-release", "verify-browser"]},
   "biologie-bos-12": {"appChecks": ["check-curriculum", "verify-release", "verify-browser"]},
   "biologie-gymnasium-11": {"cellChecks": ["validate-migration"]},
   "biologie-gymnasium-5": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-migration"]},
@@ -138,6 +139,7 @@
   "informatik-gymnasium-10": {"appChecks": ["verify-release", "check-curriculum", "check-project-sql"]},
   "informatik-gymnasium-11": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-migration"]},
   "informatik-fos-12": {"appChecks": ["check-curriculum", "verify-release"]},
+  "informatik-fos-13": {"appChecks": ["check-curriculum", "verify-release"]},
   "informatik-gymnasium-12": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-migration"]},
   "informatik-gymnasium-13": {"appChecks": ["verify-release"], "cellChecks": ["validate-migration"]},
   "informatik-mittelschule-6": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},

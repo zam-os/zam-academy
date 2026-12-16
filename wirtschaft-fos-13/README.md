@@ -31,8 +31,8 @@ Fortschritt bleibt beim Wechsel erhalten.
 Jede der 58 Lektionen hat eine Erklärung, ein durchgerechnetes oder
 ausformuliertes Beispiel, einen Merksatz, ein anklickbares Schaubild, einen
 Schnellcheck, eine Fallwerkstatt und je eine Schreibaufgabe auf zwei Niveaus.
-Dazu kommen 34 Labore mit je drei Zielen, 32 Aufgabengeneratoren auf zwei
-Niveaus und eine Formelsammlung, die sich nach dem gewählten Lehrplan richtet.
+Dazu kommen 34 verschiedene Labore mit je drei Zielen (in 36 Lektionen),
+32 Aufgabengeneratoren auf zwei Niveaus (in 33 Lektionen) und eine Formelsammlung, die sich nach dem gewählten Lehrplan richtet.
 
 Kennzahlen, Bezugsgrößen und Vorzeichen folgen der Merkhilfe BwR und IBV des
 ISB (Stand Oktober 2021), zum Beispiel Anfangsbestände bei Rentabilitäten und

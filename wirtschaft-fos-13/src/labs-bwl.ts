@@ -45,6 +45,9 @@ export const BWL_LABS = {
       ["kurz-klein", "Drücke das kurzfristige Fremdkapital unter 600 T€."],
     ),
     evaluate: (n) => {
+      // The dividend is short-term debt, so long-term loans end where it begins.
+      const platz = 5000 - 1400 - n("rueck") - n("pension");
+      const lang = Math.min(n("lang"), platz);
       const s = strukturbilanz({
         anlagen: 3200,
         vorraete: 900,
@@ -55,7 +58,7 @@ export const BWL_LABS = {
         bilanzgewinn: 400,
         ausschuettung: n("aus"),
         pension: n("pension"),
-        langfristig: n("lang"),
+        langfristig: lang,
       });
       const quote = (s.eigen / s.gesamt) * 100;
       return {
@@ -69,7 +72,7 @@ export const BWL_LABS = {
           ["Fremdkapital kurzfristig", T(s.fkKurz)],
           ["Eigenkapitalquote", P(quote)],
         ],
-        note: `Gewinnvortrag nach der Ausschüttung: ${T(s.gewinnvortrag)}. Er bleibt im Eigenkapital.`,
+        note: `Gewinnvortrag nach der Ausschüttung: ${T(s.gewinnvortrag)}. Er bleibt im Eigenkapital.${lang < n("lang") ? ` Mehr als ${T(platz)} Kredite passen nicht in die Bilanzsumme von 5.000 T€; gerechnet wird mit diesem Betrag.` : ""}`,
         reached: hit({ einbehalten: n("aus") === 0, "ek-halb": quote >= 50, "kurz-klein": s.fkKurz < 600 }),
       };
     },
@@ -108,9 +111,10 @@ export const BWL_LABS = {
           ["Working Capital", T(b.workingCapital)],
         ],
         note:
-          b.workingCapital >= 0
+          (lang < n("lang") ? `Gerechnet wird mit ${T(lang)} langfristigem Fremdkapital; mehr passt nicht in die Bilanzsumme. ` : "") +
+          (b.workingCapital >= 0
             ? "Das Working Capital ist nicht negativ: Ein Teil des Umlaufvermögens ist langfristig finanziert."
-            : "Das Working Capital ist negativ: Kurzfristiges Kapital finanziert einen Teil des Anlagevermögens.",
+            : "Das Working Capital ist negativ: Kurzfristiges Kapital finanziert einen Teil des Anlagevermögens."),
         reached: hit({ regel: b.deckung2 >= 100, quote: b.ekQuote >= 35, wc: b.workingCapital >= 800 }),
       };
     },

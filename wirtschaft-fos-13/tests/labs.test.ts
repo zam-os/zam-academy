@@ -48,6 +48,20 @@ const clean = (r: ReturnType<typeof evaluateLab>) => {
 };
 
 describe("labs", () => {
+  it("never shows a negative balance sheet item, in any corner of the sliders", () => {
+    for (const kind of ["struktur", "bilanz"] as const) {
+      const { controls } = LABS[kind];
+      for (let i = 0; i < 2 ** controls.length; i++) {
+        const values = Object.fromEntries(controls.map((c, j) => [c.id, (i >> j) & 1 ? c.max : c.min]));
+        const r = evaluateLab(kind, values);
+        for (const [name, value] of r.rows)
+          if (/^(Eigenkapital|Fremdkapital)/.test(name)) expect(value, `${name} ${JSON.stringify(values)}`).not.toContain("−");
+        expect(r.svg).not.toContain("−");
+      }
+    }
+    const full = evaluateLab("struktur", { aus: 400, rueck: 1600, pension: 900, lang: 1800 });
+    expect(full.rows).toContainEqual(["Fremdkapital kurzfristig", "400 T€"]);
+  });
   it("are all used by a lesson and have three goals each", () => {
     const used = new Set(LESSONS.flatMap((l) => (l.lab ? [l.lab] : [])));
     expect([...used].sort()).toEqual([...KINDS].sort());

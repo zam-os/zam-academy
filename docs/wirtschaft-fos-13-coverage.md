@@ -52,6 +52,11 @@ VWL 15/15).
 
 ## Zuordnung und Grenzen
 
+Jede Zeile in `coverage.json` nennt ihren Fachlehrplan (`curriculum`) und alle
+Stände, in denen er gilt (`plans`). Anders als in `physik-fos-13` (ein `plan` je
+Zeile) gehört VWL 13 zu beiden Ständen; seine 15 Zeilen stünden sonst doppelt in
+der Matrix.
+
 `supported` heißt: Das Paket bereitet vor, ein Teil der Erwartung gelingt aber
 nur im Unterricht.
 
@@ -136,6 +141,14 @@ nur im Unterricht.
 
 ## Nachbarpakete
 
+- `wirtschaft-fos-11` liefert die Grundlagen, auf denen diese Lektionen
+  aufbauen: Bilanz und GuV (für die Jahresabschlussanalyse), Vollkostenrechnung
+  (für Produktion und Controlling), Markt, Monopol, Staatseingriffe und
+  Wettbewerbspolitik (für Mindestpreise, GWB und Umweltpolitik).
+- Aus VWL 12 in `wirtschaft-fos-12` werden BIP und Wachstum, Verteilung (Gini),
+  Inflation und internationaler Handel vorausgesetzt. Sie kommen hier nur kurz
+  als Wiederholung vor, etwa in `wp-ziele`, `am-wachstum-tarif` und
+  `ep-entwicklungsstand`.
 - `wirtschaft-fos-12` behandelt statische Investitionsrechnung, Teilkosten,
   Bewertung und Ergebnisverwendung sowie Personal nach dem neuen Plan BWL 12.
   Dieses Paket wiederholt davon nur, was für die Abgrenzung nötig ist.
@@ -168,7 +181,10 @@ vollständig in den Zuordnungen der Gymnasium-Pakete erfasst:
 | `de-by:gymnasium-12-wirtschaft-recht-mikrooekonomie-marktformen-monopol-marktversagen` | `wirtschaft-recht-gymnasium-11`, `wirtschaft-recht-gymnasium-12` |
 | `de-by:gymnasium-13-wirtschaft-recht-wirtschaftspolitik-stabilitaetsgesetz-aussenhandel` | `wirtschaft-recht-gymnasium-11`, `-12`, `-13` |
 
-Zellen bleiben bei ihrer Schulart. Dieses Paket enthält deshalb kein
+Inhaltlich berühren sie `wp-ziele`, `wp-konzeptionen`, `wp-fiskalpolitik`,
+`wp-staatsverschuldung` und `ep-welthandel`. Ihre Karten sind
+den Gymnasium-Paketen aber schon freigegeben zugeordnet; eine zweite Zuordnung
+würde dieselben Lernstände doppelt beanspruchen. Dieses Paket enthält deshalb kein
 `replaces-de-by.json`, keine `replaces` und keine `retired_items`.
 
 ## Bindung der Zelle

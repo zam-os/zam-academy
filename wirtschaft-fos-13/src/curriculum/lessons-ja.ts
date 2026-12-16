@@ -505,7 +505,7 @@ export const LESSONS_JA: Lesson[] = [
       title: "Was der Factor übernimmt",
       layout: "cards",
       parts: [
-        ["Finanzierung", "Geld sofort", "Auszahlung minus Sperrbetrag", "Der Factor zahlt den größten Teil der Forderung, bevor die Kundschaft zahlt. Dafür fallen Zinsen an."],
+        ["Finanzierung", "Geld sofort", "Forderung minus Sperrbetrag", "Der Factor zahlt den größten Teil der Forderung, bevor die Kundschaft zahlt. Dafür fallen Zinsen an."],
         ["Delkredere", "Ausfallrisiko", "nur beim echten Factoring", "Wird ein Kunde zahlungsunfähig, trägt der Factor den Verlust. Beim unechten Factoring bleibt das Risiko beim Verkäufer."],
         ["Dienstleistung", "Buchführung, Mahnen", "Gebühr vom Umsatz", "Der Factor führt die Kundenkonten, mahnt und prüft die Bonität."],
       ],

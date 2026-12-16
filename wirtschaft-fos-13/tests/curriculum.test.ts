@@ -97,6 +97,9 @@ describe("lesson content", () => {
     it(`${lesson.id}: explanation, example, check, workshop, tasks and diagram`, () => {
       expect(lesson.paragraphs).toHaveLength(2);
       for (const p of lesson.paragraphs) expect(p.length).toBeGreaterThan(250);
+      expect([lesson.intro, ...lesson.paragraphs, lesson.example, lesson.takeaway].join(" ")).not.toMatch(/<\/?[a-z]/i);
+      expect(lesson.quiz.explanation.length).toBeGreaterThan(40);
+      for (const e of lesson.workshop.entries) expect(e.feedback.length).toBeGreaterThan(10);
       expect(lesson.example.length).toBeGreaterThan(120);
       expect(lesson.takeaway.length).toBeGreaterThan(60);
       expect(CARD_CONCEPTS).not.toContain(lesson.takeaway);
@@ -122,7 +125,7 @@ describe("lesson content", () => {
     const text = JSON.stringify(LESSONS.map(({ sourceIds: _, ...l }) => ({ ...l, diagram: { ...l.diagram, weights: 0 } }))) + JSON.stringify(FORMULAS);
     expect(text.match(/\d\.\d{1,2}(?!\d)/g)?.filter((x) => !/^[159]\.[159]$/.test(x)) ?? []).toEqual([]);
     expect(text).not.toMatch(/[\s"(=]-\d/);
-    expect(text).not.toMatch(/Berufsoberschule|Fachabitur|Wirtschaft 12|Klasse 12/);
+    expect(text).not.toMatch(/Berufsoberschule|Fachabitur|Wirtschaft 12|Klasse 12|Fachoberschule 12|Jahrgangsstufe 12|BOS/);
     expect(text).not.toMatch(/\d(€|T€|%)/);
     expect(fmt(-12.5)).toBe("−12,50");
     expect(num(-3)).toBe("−3");

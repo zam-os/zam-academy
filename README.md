@@ -94,6 +94,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Physik 13 Fachoberschule (LehrplanPLUS Bayern, gültig ab 2028/29, Technik (T); [coverage](docs/physik-fos-13-coverage.md)) | [`physik-fos-13/`](physik-fos-13/) | Built by Pages on merge | `zam-academy:physik-fos-13` |
 | Biologie 11 Fachoberschule (LehrplanPLUS Bayern, Ausbildungsrichtung ABU) | [`biologie-fos-11/`](biologie-fos-11/) | Built by Pages on merge | `zam-academy:biologie-fos-11` |
 | Biologie 12 Fachoberschule (LehrplanPLUS Bayern, ABU, GH and S) | [`biologie-fos-12/`](biologie-fos-12/) | Built by Pages on merge | `zam-academy:biologie-fos-12` |
+| Biologie 13 Fachoberschule (LehrplanPLUS Bayern, ABU, GH und S; [coverage](docs/biologie-fos-13-coverage.md)) | [`biologie-fos-13/`](biologie-fos-13/) | Built by Pages on merge | `zam-academy:biologie-fos-13` |
 | Grade 12 Biology, Berufsoberschule (LehrplanPLUS Bavaria, ABU, GH and S) | [`biologie-bos-12/`](biologie-bos-12/) | Built by Pages on merge | `zam-academy:biologie-bos-12` |
 | Mathematik 11 Fachoberschule (LehrplanPLUS Bayern, Technik und ABU, G, S, W, GH, IW) | [`mathematik-fos-11/`](mathematik-fos-11/) | Built by Pages on merge | `zam-academy:mathematik-fos-11` |
 | Mathematik 12 Fachoberschule (LehrplanPLUS Bayern, Technik und ABU, G, S, W, GH, IW) | [`mathematik-fos-12/`](mathematik-fos-12/) | Built by Pages on merge | `zam-academy:mathematik-fos-12` |
@@ -119,6 +120,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Grade 12 English, Berufsoberschule (Bavaria, all programmes, [coverage](docs/englisch-bos-12-coverage.md)) | [`englisch-bos-12/`](englisch-bos-12/) | Built by Pages on merge | `zam-academy:englisch-bos-12` |
 | Politik und Gesellschaft 12 Fachoberschule (LehrplanPLUS Bayern, all Ausbildungsrichtungen, Wahlthemen and Wahlmodule; [coverage](docs/politik-fos-12-coverage.md)) | [`politik-fos-12/`](politik-fos-12/) | Built by Pages on merge | `zam-academy:politik-fos-12` |
 | Informatik 12 Fachoberschule (LehrplanPLUS Bayern, both versions of the modular plan: W, IW, S, ABU, G, GH and T, with all Wahlmodule; [coverage](docs/informatik-fos-12-coverage.md)) | [`informatik-fos-12/`](informatik-fos-12/) | Built by Pages on merge | `zam-academy:informatik-fos-12` |
+| Informatik 13 Fachoberschule (LehrplanPLUS Bayern, both versions of the modular plan: W, IW, S, ABU, G, GH and T, with all Wahlmodule; [coverage](docs/informatik-fos-13-coverage.md)) | [`informatik-fos-13/`](informatik-fos-13/) | Built by Pages on merge | `zam-academy:informatik-fos-13` |
 | Physik 9 Realschule (LehrplanPLUS Bayern) | [`physik-realschule-9/`](physik-realschule-9/) | https://academy.zam-os.org/physik-realschule-9/ | `zam-academy:physik-realschule-9` |
 | Relationale Datenbanken und SQL (DE/EN, LehrplanPLUS IT 2.3.1/2.3.2) | [`sql/`](sql/) | https://academy.zam-os.org/sql/ | `zam-academy:sql` |
 | Englisch 5 Realschule (LehrplanPLUS Bayern, für alle Schülerinnen und Schüler) | [`englisch-realschule-5/`](englisch-realschule-5/) | https://academy.zam-os.org/englisch-realschule-5/ | `zam-academy:englisch-realschule-5` |
@@ -350,6 +352,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Physik 13 Fachoberschule: cd physik-fos-13 (dev server on :5413)
 # Biologie 11 Fachoberschule: cd biologie-fos-11 (dev server on :5356)
 # Biologie 12 Fachoberschule: cd biologie-fos-12 (dev server on :5399)
+# Biologie 13 Fachoberschule: cd biologie-fos-13 (dev server on :5415)
 # Grade 12 Biology, Berufsoberschule: cd biologie-bos-12 (dev server on :5402)
 # Mathematik 11 Fachoberschule: cd mathematik-fos-11 (dev server on :5359)
 # Mathematik 12 Fachoberschule: cd mathematik-fos-12 (dev server on :5366)
@@ -496,6 +499,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Politik und Gesellschaft 13 Gymnasium: cd politik-gymnasium-13 (dev server on :5389)
 # Politik und Gesellschaft 12 Fachoberschule: cd politik-fos-12 (dev server on :5396)
 # Informatik 12 Fachoberschule: cd informatik-fos-12 (dev server on :5401)
+# Informatik 13 Fachoberschule: cd informatik-fos-13 (dev server on :5416)
 # Grade 9 Biology Gymnasium: cd biologie-gymnasium-9 (dev server on :5326)
 # Biologie 10 Gymnasium: cd biologie-gymnasium-10 (dev server on :5348)
 # Biologie 12 Gymnasium: cd biologie-gymnasium-12 (dev server on :5384)
@@ -885,7 +889,8 @@ The [Wirtschaft 13 Fachoberschule package](wirtschaft-fos-13/) covers both
 profile subjects of the Ausbildungsrichtung Wirtschaft (W) in grade 13 and lets
 learners switch between the two BWL curricula: BwR 13 (valid until 2027/28, the
 default) and BWL 13 (from 2028/29), each with VWL 13. It has 58 lessons (46 and
-52 per plan), 34 labs, 32 two-level exercise generators, a formula sheet that
+52 per plan), 34 different labs (in 36 lessons), 32 two-level
+exercise generators (in 33 lessons), a formula sheet that
 follows the ISB Merkhilfe and 174 linked ZAM cards. `check-curriculum.mjs`
 verifies 59 verbatim competence rows in both directions (20 BwR, 24 BWL, 15 VWL).
 ZAM has no legacy `de-by` cell for this subject and school type. Teacher review
