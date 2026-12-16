@@ -1,0 +1,803 @@
+{
+  "schema": 1,
+  "checked": "2026-12-16",
+  "curriculum": {
+    "T": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/13/chemie/t",
+    "ABU": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/13/chemie/abu"
+  },
+  "curriculum_sha256": {
+    "T": "23d7ed3b80b47a85e9cbef9c0c5ed9e7d208e58f0d4c40addf4872806920c0a3",
+    "ABU": "c0272efddcf8d284b9e1a0a1660fd7f9399b0a73d244551f34c27d6535305205"
+  },
+  "school_type": "fos",
+  "grade": 13,
+  "subject": "chemie",
+  "tracks": {
+    "T": "Technik",
+    "ABU": "Agrarwirtschaft, Bio- und Umwelttechnologie"
+  },
+  "learning_areas": {
+    "T": [
+      {
+        "lb": 1,
+        "title": "Wie Chemiker denken und arbeiten",
+        "hours": null
+      },
+      {
+        "lb": 2,
+        "title": "Biomoleküle",
+        "hours": 24
+      },
+      {
+        "lb": 3,
+        "title": "Polymere",
+        "hours": 12
+      },
+      {
+        "lb": 4,
+        "title": "Stoffe mit delokalisierten Elektronensystemen",
+        "hours": 20
+      }
+    ],
+    "ABU": [
+      {
+        "lb": 1,
+        "title": "Wie Chemiker denken und arbeiten",
+        "hours": null
+      },
+      {
+        "lb": 2,
+        "title": "Biomoleküle und Tenside",
+        "hours": 42
+      },
+      {
+        "lb": 3,
+        "title": "Polymere",
+        "hours": 20
+      },
+      {
+        "lb": 4,
+        "title": "Stoffe mit delokalisierten Elektronensystemen",
+        "hours": 22
+      }
+    ]
+  },
+  "optional_lessons": [],
+  "rows": [
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "kennen die Bedeutung der Gefahrstoffkennzeichnung und leiten daraus Maßnahmen zum sicherheitsgerechten Umgang mit Laborchemikalien und deren umweltgerechter Entsorgung ab.",
+      "lessons": [
+        "sicherheit"
+      ],
+      "status": "supported",
+      "evidence": "Connect hazard and precaution statements to protection and copper waste. Local instruction and disposal stay in class."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "stellen theoriebasiert Hypothesen zu chemischen Fragestellungen auf und planen ausgehend von diesen überwiegend selbständig naturwissenschaftliche Untersuchungen.",
+      "lessons": [
+        "versuch",
+        "enzyme"
+      ],
+      "status": "supported",
+      "evidence": "Identify the control and isolate heat treatment. Students design and conduct their own experiment in class."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "bereiten erhobene oder recherchierte Daten für die Auswertung auf, finden in diesen Daten Trends, Strukturen und Beziehungen und verifizieren bzw. falsifizieren die zugrundeliegende Hypothese.",
+      "lessons": [
+        "versuch",
+        "bilanz"
+      ],
+      "status": "supported",
+      "evidence": "Compare means, trends and confounding factors in model data. Collecting and preparing original data stays in class."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "verwenden Modelle zur Veranschaulichung von Bindungsverhältnissen, Wechselwirkungen und räumlichen Anordnungen in komplexen organischen Molekülen (z. B. Polymeren) , um die Reaktivität der jeweiligen Teilchen und die zugehörigen Stoffeigenschaften zu erklären. Sie bewerten die Aussagekraft von Modellen und begründen die Auswahl eines Modells zur Erklärung eines bestimmten Sachverhalts.",
+      "lessons": [
+        "modell",
+        "benzol",
+        "netze"
+      ],
+      "status": "implemented",
+      "evidence": "Choose a spatial, density or network model for a specific question and identify its limits."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "nutzen die Fachsprache kontextbezogen, um chemische Sachverhalte adressatenbewusst zu erläutern.",
+      "lessons": [
+        "modell",
+        "bilanz"
+      ],
+      "status": "supported",
+      "evidence": "Compare everyday and molecular accounts of a film. Students present their own explanation to peers in class."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "nutzen die Symbol- und Formelsprache zur Darstellung räumlicher Verhältnisse, zur Beschreibung von Polymerisationsreaktionen und zur Erklärung der dabei zugrunde liegenden Reaktionsmechanismen.",
+      "lessons": [
+        "fischer",
+        "glucose",
+        "radikale"
+      ],
+      "status": "supported",
+      "evidence": "Read spatial projections and infer repeat units. Independent structural drawing stays in class."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "stellen die Teilschritte von komplexen Reaktionsmechanismen nachvollziehbar dar und kennzeichnen dabei u. a. die Elektronenbewegungen.",
+      "lessons": [
+        "pfeile",
+        "radikale",
+        "sigma"
+      ],
+      "status": "supported",
+      "evidence": "Trace electron sources and destinations across steps. Complete arrow diagrams are drawn in class."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "reflektieren sozioökonomische und ökologische Auswirkungen chemisch-technischer Entwicklungen und bewerten diese im Hinblick auf eine nachhaltige Entwicklung.",
+      "lessons": [
+        "bilanz",
+        "nutzung",
+        "kreislauf"
+      ],
+      "status": "implemented",
+      "evidence": "Compare material, cost, land and energy trade-offs under explicit assumptions."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "identifizieren über das Strukturmerkmal Estergruppe Fette als Ester und beschreiben den Bau von Fettmolekülen mit geeigneten Darstellungsformen, z. B. Skelettformel, Halbstrukturformel .",
+      "lessons": [
+        "ester"
+      ],
+      "status": "implemented",
+      "evidence": "Reconstruct the triester backbone and count occupied glycerol sites."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "erklären die physikalischen Eigenschaften von Fetten und fetten Ölen mit der unterschiedlichen Struktur von gesättigten und ungesättigten Fettsäureresten.",
+      "lessons": [
+        "fette"
+      ],
+      "status": "implemented",
+      "evidence": "Relate cis geometry and chain packing to melting and solubility."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "leiten aus der systematischen Nomenklatur von Aminosäure-Molekülen deren Fischer-Projektionsformeln her, und beschreiben damit die Chiralität dieser Moleküle.",
+      "lessons": [
+        "fischer"
+      ],
+      "status": "implemented",
+      "evidence": "Translate alanine nomenclature into a Fischer projection and compare mirror images with glycine."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "beschreiben die Peptidbindung als Verknüpfungsprinzip innerhalb der Primärstruktur eines Polypeptids und erklären den räumlichen Bau sowie die Stabilität dieser Bindung, indem sie das Konzept der Mesomerie anwenden.",
+      "lessons": [
+        "peptid"
+      ],
+      "status": "implemented",
+      "evidence": "Connect condensation and electron delocalization to planarity and restricted rotation."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "weisen Proteine z. B. in Lebensmitteln nach, indem sie selbständig Nachweisreaktionen durchführen.",
+      "lessons": [
+        "biuret"
+      ],
+      "status": "supported",
+      "evidence": "Evaluate positive and negative controls. Actual protein detection stays in class."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "erklären die Sekundärstruktur eines Proteins als Folge der zwischenmolekularen Wechselwirkung zwischen den Peptidgruppen und unterscheiden davon die Tertiärstruktur als Folge der Wechselwirkung zwischen den Seitenketten.",
+      "lessons": [
+        "peptid"
+      ],
+      "status": "implemented",
+      "evidence": "Separate backbone hydrogen bonding from side-chain interactions and subunits."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "begründen die Bedeutung des Schlüssel-Schloss-Prinzips für die spezifische katalytische Wirkung von Enzymen.",
+      "lessons": [
+        "enzyme"
+      ],
+      "status": "implemented",
+      "evidence": "Relate substrate fit and saturation to catalytic activity and model limits."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "prüfen die Wirksamkeit von Enzymen unter verschiedenen Reaktionsbedingungen, indem sie selbständig Versuche zur Denaturierung von Proteinen durchführen.",
+      "lessons": [
+        "enzyme",
+        "versuch"
+      ],
+      "status": "supported",
+      "evidence": "Compare pretreated samples and interpret an activity loss. Denaturation experiments stay in class."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "nutzen Projektionsformeln, um die Ring-Ketten-Umlagerung bei D-Glucose-Molekülen in wässriger Lösung zu beschreiben.",
+      "lessons": [
+        "glucose"
+      ],
+      "status": "implemented",
+      "evidence": "Trace ring closure from the open projection and compare anomeric centres and ring sizes."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "vergleichen die Art der glykosidischen Bindung bei Maltose und Cellobiose, begründen die daraus resultierenden Polysaccharidstrukturen und erklären deren Eigenschaften.",
+      "lessons": [
+        "staerke"
+      ],
+      "status": "implemented",
+      "evidence": "Compare glycosidic links, branching, fibre formation and digestion."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "beurteilen Fette, Kohlenhydrate und Proteine hinsichtlich ihrer ernährungsphysiologischen Bedeutung und ihrer Verwendung als nachwachsende Rohstoffe.",
+      "lessons": [
+        "nutzung",
+        "bilanz"
+      ],
+      "status": "implemented",
+      "evidence": "Weigh nutritional functions against feedstock uses and land demand."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "unterscheiden Kunststoffe hinsichtlich ihres thermischen Verhaltens und erklären dieses aufgrund des räumlichen Baus der Makromoleküle sowie deren zwischenmolekularer Wechselwirkungen.",
+      "lessons": [
+        "netze"
+      ],
+      "status": "implemented",
+      "evidence": "Predict softening or decomposition from cross-links and intermolecular forces."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "ordnen Kunststoffe den Gruppen Thermoplaste, Elastomere und Duroplaste zu, und bewerten deren Eignung für verschiedene Einsatzgebiete.",
+      "lessons": [
+        "netze",
+        "fasern"
+      ],
+      "status": "implemented",
+      "evidence": "Choose thermoplastics, elastomers or thermosets for mechanical requirements."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "formulieren den Reaktionsmechanismus für die radikalische Polymerisation und wenden diesen auf die Synthese verschiedener Polymere an.",
+      "lessons": [
+        "radikale",
+        "pfeile"
+      ],
+      "status": "implemented",
+      "evidence": "Trace initiation, propagation and combination for ethene and styrene."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "wenden das Konzept der Nukleophil-Elektrophil-Reaktion auf die Polykondensation und Polyaddition an, um den Aufbau entsprechender Polymere abzuleiten und die Reaktionsgleichungen aufzustellen.",
+      "lessons": [
+        "kondensation",
+        "polyaddition"
+      ],
+      "status": "implemented",
+      "evidence": "Identify the attacking and accepting groups and reconstruct ester, amide and urethane links."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "beschreiben ausgewählte Rohstoffe der Kunststoffproduktion hinsichtlich ihrer Herkunft, um sie im Kontext der Rohstoffverknappung einzuordnen.",
+      "lessons": [
+        "fasern",
+        "kreislauf"
+      ],
+      "status": "implemented",
+      "evidence": "Compare finite feedstocks and land use for renewable fibres."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "bewerten die ökologische und wirtschaftliche Bedeutung von Kunststoffabfall und vergleichen die Abläufe bei der Verwertung.",
+      "lessons": [
+        "kreislauf",
+        "bilanz"
+      ],
+      "status": "implemented",
+      "evidence": "Compare recovery routes, costs and resource losses per use."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "stellen delokalisierte Elektronen im Orbitalmodell dar, um die besonderen Eigenschaften von Benzol zu erklären.",
+      "lessons": [
+        "benzol"
+      ],
+      "status": "implemented",
+      "evidence": "Relate six overlapping p orbitals to equal ring bonds and substitution."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "verwenden das Mesomeriemodell, um die Elektronenverteilung in delokalisierten Elektronensystemen in vereinfachter Weise darzustellen und bewerten die Modellhaftigkeit dieser Darstellungsform.",
+      "lessons": [
+        "mesomerie",
+        "benzol"
+      ],
+      "status": "implemented",
+      "evidence": "Distinguish equivalent drawings from actual transformations and electron density."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "ziehen induktive und mesomere Effekte als Erklärungsmodelle heran, um Acidität und Basizität ausgewählter Teilchen vergleichend zu begründen.",
+      "lessons": [
+        "effekte"
+      ],
+      "status": "implemented",
+      "evidence": "Compare conjugate base stabilisation and electron pair availability in amines."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "vergleichen typische Reaktionen von gesättigten, ungesättigten und aromatischen Kohlenwasserstoffmolekülen mit Halogenmolekülen, indem sie die Änderung der Bindungsverhältnisse während des Reaktionsverlaufs als Reaktionsmechanismus darstellen.",
+      "lessons": [
+        "halogene",
+        "sigma",
+        "lenkung",
+        "pfeile"
+      ],
+      "status": "supported",
+      "evidence": "Compare three mechanisms and direct a second substitution. Full independent mechanism drawings stay in class."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "bewerten die Bedeutung aromatischer Verbindungen in Alltag und Industrie sowie die ggf. mit ihnen verbundene besondere Gesundheitsproblematik.",
+      "lessons": [
+        "alltag"
+      ],
+      "status": "implemented",
+      "evidence": "Compare industrial function, exposure and molecular identity of benzene, styrene and benzoic acid."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "kennen die Bedeutung der Gefahrstoffkennzeichnung und leiten daraus Maßnahmen zum sicherheitsgerechten Umgang mit Laborchemikalien und deren umweltgerechter Entsorgung ab.",
+      "lessons": [
+        "sicherheit"
+      ],
+      "status": "supported",
+      "evidence": "Connect hazard and precaution statements to protection and copper waste. Local instruction and disposal stay in class."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "stellen theoriebasiert Hypothesen zu chemischen Fragestellungen auf und planen ausgehend von diesen überwiegend selbständig naturwissenschaftliche Untersuchungen.",
+      "lessons": [
+        "versuch",
+        "enzyme"
+      ],
+      "status": "supported",
+      "evidence": "Identify the control and isolate heat treatment. Students design and conduct their own experiment in class."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "bereiten erhobene oder recherchierte Daten für die Auswertung auf, finden in diesen Daten Trends, Strukturen und Beziehungen und verifizieren bzw. falsifizieren die zugrundeliegende Hypothese.",
+      "lessons": [
+        "versuch",
+        "bilanz"
+      ],
+      "status": "supported",
+      "evidence": "Compare means, trends and confounding factors in model data. Collecting and preparing original data stays in class."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "verwenden Modelle zur Veranschaulichung von Bindungsverhältnissen, Wechselwirkungen und räumlichen Anordnungen in komplexen organischen Molekülen (z. B. Polymeren) , um die Reaktivität der jeweiligen Teilchen und die zugehörigen Stoffeigenschaften zu erklären. Sie bewerten die Aussagekraft von Modellen und begründen die Auswahl eines Modells zur Erklärung eines bestimmten Sachverhalts.",
+      "lessons": [
+        "modell",
+        "benzol",
+        "netze"
+      ],
+      "status": "implemented",
+      "evidence": "Choose a spatial, density or network model for a specific question and identify its limits."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "nutzen die Fachsprache kontextbezogen, um chemische Sachverhalte adressatenbewusst zu erläutern.",
+      "lessons": [
+        "modell",
+        "bilanz"
+      ],
+      "status": "supported",
+      "evidence": "Compare everyday and molecular accounts of a film. Students present their own explanation to peers in class."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "nutzen die Symbol- und Formelsprache zur Darstellung räumlicher Verhältnisse, zur Beschreibung von Polymerisationsreaktionen und zur Erklärung der dabei zugrunde liegenden Reaktionsmechanismen.",
+      "lessons": [
+        "fischer",
+        "glucose",
+        "radikale"
+      ],
+      "status": "supported",
+      "evidence": "Read spatial projections and infer repeat units. Independent structural drawing stays in class."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "stellen die Teilschritte von komplexen Reaktionsmechanismen nachvollziehbar dar und kennzeichnen dabei u. a. die Elektronenbewegungen.",
+      "lessons": [
+        "pfeile",
+        "radikale",
+        "sigma"
+      ],
+      "status": "supported",
+      "evidence": "Trace electron sources and destinations across steps. Complete arrow diagrams are drawn in class."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "reflektieren sozioökonomische und ökologische Auswirkungen chemisch-technischer Entwicklungen und bewerten diese im Hinblick auf eine nachhaltige Entwicklung.",
+      "lessons": [
+        "bilanz",
+        "nutzung",
+        "kreislauf"
+      ],
+      "status": "implemented",
+      "evidence": "Compare material, cost, land and energy trade-offs under explicit assumptions."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "competence": "identifizieren über das Strukturmerkmal Estergruppe Fette als Ester und beschreiben den Bau von Fettmolekülen mit geeigneten Darstellungsformen, z. B. Skelettformel, Halbstrukturformel .",
+      "lessons": [
+        "ester"
+      ],
+      "status": "implemented",
+      "evidence": "Reconstruct the triester backbone and count occupied glycerol sites."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "competence": "erklären die physikalischen Eigenschaften von Fetten und fetten Ölen mit der unterschiedlichen Struktur von gesättigten und ungesättigten Fettsäureresten.",
+      "lessons": [
+        "fette"
+      ],
+      "status": "implemented",
+      "evidence": "Relate cis geometry and chain packing to melting and solubility."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "competence": "leiten aus der systematischen Nomenklatur von Aminosäure-Molekülen deren Fischer-Projektionsformeln her, und beschreiben damit die Chiralität dieser Moleküle.",
+      "lessons": [
+        "fischer"
+      ],
+      "status": "implemented",
+      "evidence": "Translate alanine nomenclature into a Fischer projection and compare mirror images with glycine."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "competence": "beschreiben die Peptidbindung als Verknüpfungsprinzip innerhalb der Primärstruktur eines Polypeptids und erklären den räumlichen Bau sowie die Stabilität dieser Bindung, indem sie das Konzept der Mesomerie anwenden.",
+      "lessons": [
+        "peptid"
+      ],
+      "status": "implemented",
+      "evidence": "Connect condensation and electron delocalization to planarity and restricted rotation."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "competence": "weisen Proteine z. B. in Lebensmitteln nach, indem sie selbständig Nachweisreaktionen durchführen.",
+      "lessons": [
+        "biuret"
+      ],
+      "status": "supported",
+      "evidence": "Evaluate positive and negative controls. Actual protein detection stays in class."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "competence": "erklären die Sekundärstruktur eines Proteins als Folge der zwischenmolekularen Wechselwirkung zwischen den Peptidgruppen und unterscheiden davon die Tertiärstruktur als Folge der Wechselwirkung zwischen den Seitenketten.",
+      "lessons": [
+        "peptid"
+      ],
+      "status": "implemented",
+      "evidence": "Separate backbone hydrogen bonding from side-chain interactions and subunits."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "competence": "begründen die Bedeutung des Schlüssel-Schloss-Prinzips für die spezifische katalytische Wirkung von Enzymen.",
+      "lessons": [
+        "enzyme"
+      ],
+      "status": "implemented",
+      "evidence": "Relate substrate fit and saturation to catalytic activity and model limits."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "competence": "prüfen die Wirksamkeit von Enzymen unter verschiedenen Reaktionsbedingungen, indem sie selbständig Versuche zur Denaturierung von Proteinen durchführen.",
+      "lessons": [
+        "enzyme",
+        "versuch"
+      ],
+      "status": "supported",
+      "evidence": "Compare pretreated samples and interpret an activity loss. Denaturation experiments stay in class."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "competence": "nutzen Projektionsformeln, um die Ring-Ketten-Umlagerung bei Kohlenhydraten in wässriger Lösung zu beschreiben.",
+      "lessons": [
+        "glucose",
+        "fructose"
+      ],
+      "status": "implemented",
+      "evidence": "Trace ring closure from the open projection and compare anomeric centres and ring sizes."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "competence": "vergleichen die Art der glykosidischen Bindung bei Maltose und Cellobiose, begründen die daraus resultierenden Polysaccharidstrukturen und erklären deren Eigenschaften.",
+      "lessons": [
+        "staerke"
+      ],
+      "status": "implemented",
+      "evidence": "Compare glycosidic links, branching, fibre formation and digestion."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "competence": "beurteilen Fette, Kohlenhydrate und Proteine hinsichtlich ihrer ernährungsphysiologischen Bedeutung und ihrer Verwendung als nachwachsende Rohstoffe.",
+      "lessons": [
+        "nutzung",
+        "bilanz"
+      ],
+      "status": "implemented",
+      "evidence": "Weigh nutritional functions against feedstock uses and land demand."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "competence": "stellen durch geeignete Wahl der Ausgangsstoffe selbständig Kern- oder Schmierseife her und verwenden Reaktionsgleichungen, um die Bildung und die Eigenschaften von Seifen auf der Teilchenebene zu erklären.",
+      "lessons": [
+        "seife"
+      ],
+      "status": "supported",
+      "evidence": "Select the base and balance the three ester cleavages. Making soap stays in class."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "competence": "erklären mit dem Mechanismus der alkalischen Esterspaltung die Irreversibilität der baseninduzierten Verseifung im Gegensatz zur säurekatalysierten Esterspaltung und begründen so den Einsatz von Laugen bei der Seifenherstellung.",
+      "lessons": [
+        "spaltung"
+      ],
+      "status": "implemented",
+      "evidence": "Trace addition, elimination and proton transfer and contrast acid hydrolysis."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "competence": "vergleichen experimentell Seifen mit synthetischen Tensiden, um daraus deren Vor- und Nachteile abzuleiten.",
+      "lessons": [
+        "tenside"
+      ],
+      "status": "supported",
+      "evidence": "Plan the hardness comparison and predict precipitation. The comparative wash test stays in class."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "competence": "beschreiben die Zusammensetzung moderner Wasch- und Reinigungsmittel, um deren Funktionalität und Umweltverträglichkeit zu bewerten.",
+      "lessons": [
+        "waschmittel"
+      ],
+      "status": "implemented",
+      "evidence": "Match cleaning functions to ingredients and weigh dosing and energy use."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "competence": "erklären die Stabilität von Emulsionen in Lebensmitteln (z. B. Margarine) und Kosmetika (z. B. Lippenstift) mithilfe der Wirkungsweise von Emulgatoren.",
+      "lessons": [
+        "emulsion"
+      ],
+      "status": "implemented",
+      "evidence": "Orient polar heads and tails in food and cosmetic emulsions."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "competence": "unterscheiden Kunststoffe hinsichtlich ihres thermischen Verhaltens und erklären dieses aufgrund des räumlichen Baus der Makromoleküle sowie deren zwischenmolekularer Wechselwirkungen.",
+      "lessons": [
+        "netze"
+      ],
+      "status": "implemented",
+      "evidence": "Predict softening or decomposition from cross-links and intermolecular forces."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "competence": "ordnen Kunststoffe den Gruppen Thermoplaste, Elastomere und Duroplaste zu, und bewerten deren Eignung für verschiedene Einsatzgebiete.",
+      "lessons": [
+        "netze",
+        "fasern"
+      ],
+      "status": "implemented",
+      "evidence": "Choose thermoplastics, elastomers or thermosets for mechanical requirements."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "competence": "formulieren den Reaktionsmechanismus für die radikalische Polymerisation und wenden diesen auf die Synthese verschiedener Polymere an.",
+      "lessons": [
+        "radikale",
+        "pfeile"
+      ],
+      "status": "implemented",
+      "evidence": "Trace initiation, propagation and combination for ethene and styrene."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "competence": "wenden das Konzept der Nukleophil-Elektrophil-Reaktion auf die Polykondensation und Polyaddition an, um den Aufbau entsprechender Polymere abzuleiten und die Reaktionsgleichungen aufzustellen.",
+      "lessons": [
+        "kondensation",
+        "polyaddition"
+      ],
+      "status": "implemented",
+      "evidence": "Identify the attacking and accepting groups and reconstruct ester, amide and urethane links."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "competence": "erläutern den Aufbau ausgewählter Biokunststoffe, indem sie die chemische Modifizierung der entsprechenden Biopolymere darlegen.",
+      "lessons": [
+        "staerkefolie"
+      ],
+      "status": "implemented",
+      "evidence": "Distinguish esterification from plasticising and regenerating cellulose."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "competence": "stellen eine Stärkefolie her, um anschließend die darin enthaltene Stärke mithilfe einer Iod-Kaliumiodidlösung nachzuweisen.",
+      "lessons": [
+        "staerkefolie"
+      ],
+      "status": "supported",
+      "evidence": "Compare film flexibility and iodine controls. Film production and testing stay in class."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "competence": "übertragen das Konzept der Polykondensation auf die Synthese von Polymilchsäure, um diese herzustellen.",
+      "lessons": [
+        "pla"
+      ],
+      "status": "supported",
+      "evidence": "Infer the repeat unit and water balance. Polymer synthesis stays in class."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "competence": "teilen ausgewählte Rohstoffe der Kunststoffproduktion hinsichtlich ihrer Herkunft ein, um sie im Kontext der Rohstoffverknappung zu bewerten.",
+      "lessons": [
+        "fasern",
+        "kreislauf"
+      ],
+      "status": "implemented",
+      "evidence": "Compare finite feedstocks and land use for renewable fibres."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "competence": "bewerten die ökologische und wirtschaftliche Bedeutung von Kunststoffabfall und vergleichen die Abläufe bei der Verwertung.",
+      "lessons": [
+        "kreislauf",
+        "bilanz"
+      ],
+      "status": "implemented",
+      "evidence": "Compare recovery routes, costs and resource losses per use."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "competence": "beschreiben die Herstellung von Silikonen und den Bau von Silikonmolekülen, um die Eigenschaften der Silikone mit denen der Kunststoffe zu vergleichen.",
+      "lessons": [
+        "silikone"
+      ],
+      "status": "implemented",
+      "evidence": "Link silanol condensation and network density to the uses of siloxanes."
+    },
+    {
+      "track": "ABU",
+      "lb": 4,
+      "competence": "stellen delokalisierte Elektronen im Orbitalmodell dar, um die besonderen Eigenschaften von Benzol zu erklären.",
+      "lessons": [
+        "benzol"
+      ],
+      "status": "implemented",
+      "evidence": "Relate six overlapping p orbitals to equal ring bonds and substitution."
+    },
+    {
+      "track": "ABU",
+      "lb": 4,
+      "competence": "verwenden das Mesomeriemodell, um die Elektronenverteilung in delokalisierten Elektronensystemen in vereinfachter Weise darzustellen und bewerten die Modellhaftigkeit dieser Darstellungsform.",
+      "lessons": [
+        "mesomerie",
+        "benzol"
+      ],
+      "status": "implemented",
+      "evidence": "Distinguish equivalent drawings from actual transformations and electron density."
+    },
+    {
+      "track": "ABU",
+      "lb": 4,
+      "competence": "ziehen induktive und mesomere Effekte als Erklärungsmodelle heran, um Acidität und Basizität ausgewählter Teilchen vergleichend zu begründen.",
+      "lessons": [
+        "effekte"
+      ],
+      "status": "implemented",
+      "evidence": "Compare conjugate base stabilisation and electron pair availability in amines."
+    },
+    {
+      "track": "ABU",
+      "lb": 4,
+      "competence": "vergleichen typische Reaktionen von gesättigten, ungesättigten und aromatischen Kohlenwasserstoffmolekülen mit Halogenmolekülen, indem sie die Änderung der Bindungsverhältnisse während des Reaktionsverlaufs als Reaktionsmechanismus darstellen.",
+      "lessons": [
+        "halogene",
+        "sigma",
+        "lenkung",
+        "pfeile"
+      ],
+      "status": "supported",
+      "evidence": "Compare three mechanisms and direct a second substitution. Full independent mechanism drawings stay in class."
+    },
+    {
+      "track": "ABU",
+      "lb": 4,
+      "competence": "bewerten die Bedeutung aromatischer Verbindungen in Alltag und Industrie sowie die ggf. mit ihnen verbundene besondere Gesundheitsproblematik.",
+      "lessons": [
+        "alltag"
+      ],
+      "status": "implemented",
+      "evidence": "Compare industrial function, exposure and molecular identity of benzene, styrene and benzoic acid."
+    }
+  ]
+}
