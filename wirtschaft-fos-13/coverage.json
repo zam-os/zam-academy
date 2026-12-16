@@ -1,0 +1,1129 @@
+{
+  "schema": 1,
+  "checked": "2026-12-15",
+  "curriculum": {
+    "bwr": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/13/bwl-rechnungswesen",
+    "bwl": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/13/betriebswirtschaftslehre",
+    "vwl": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/13/volkswirtschaftslehre"
+  },
+  "curriculum_sha256": {
+    "bwr": "8904c4b3fb666f0f5c3451cdf45a2c437ea86b93ceaddfa774d02fd44276a9a3",
+    "bwl": "9f59beccb4c8d4824725c5e7ee7066e81c1f33cb36a98992cb52998e66f8bdb9",
+    "vwl": "e461e6a2fd6e509a3efe7134bdcbf7aa9acaa19656be170bffffe8f289ec1aba"
+  },
+  "snapshots": {
+    "bwr": "tests/fixtures/curriculum-bwr-2019.html",
+    "bwl": "tests/fixtures/curriculum-bwl-2028.html",
+    "vwl": "tests/fixtures/curriculum-vwl.html"
+  },
+  "labels": {
+    "bwr": "Betriebswirtschaftslehre/Rechnungswesen 13 (W), gültig ab 2019/20, Grundlage bis 2027/28",
+    "bwl": "Betriebswirtschaftslehre 13 (W), gültig ab 2028/29",
+    "vwl": "Volkswirtschaftslehre 13 (W), gültig ab 2019/20"
+  },
+  "school_type": "fos",
+  "grade": 13,
+  "subject": "wirtschaft",
+  "tracks": {
+    "W": "Wirtschaft (W)"
+  },
+  "default_plan": "alt",
+  "plans": {
+    "alt": {
+      "label": "Lehrplan bis 2027/28",
+      "curricula": [
+        "bwr",
+        "vwl"
+      ]
+    },
+    "neu": {
+      "label": "Lehrplan ab 2028/29",
+      "curricula": [
+        "bwl",
+        "vwl"
+      ]
+    }
+  },
+  "core_lessons": 58,
+  "optional_lessons": [],
+  "scope_note": "Drei Fachlehrpläne der Ausbildungsrichtung Wirtschaft (W). Für BWL gilt bis einschließlich Schuljahr 2027/28 der Plan Betriebswirtschaftslehre/Rechnungswesen 13 (BwR), ab 2028/29 der Plan Betriebswirtschaftslehre 13. Der Plan Volkswirtschaftslehre 13 gehört zu beiden Ständen. Die App schaltet um, Standard ist der geltende Plan. Die SHA-256-Werte beziehen sich auf die LF-normalisierten Snapshots. Zeilen mit status 'supported' nennen in evidence, was im Unterricht bleibt.",
+  "areas": [
+    {
+      "curriculum": "bwr",
+      "plans": [
+        "alt"
+      ],
+      "track": "W",
+      "lb": 1,
+      "title": "Den Jahresabschluss analysieren und weitere Formen der Finanzierung nutzen",
+      "hours": 40
+    },
+    {
+      "curriculum": "bwr",
+      "plans": [
+        "alt"
+      ],
+      "track": "W",
+      "lb": 2,
+      "title": "Mithilfe des Controllings das Unternehmen operativ und strategisch steuern",
+      "hours": 40
+    },
+    {
+      "curriculum": "bwr",
+      "plans": [
+        "alt"
+      ],
+      "track": "W",
+      "lb": 3,
+      "title": "Den Faktoreinsatz optimieren, Kosteneinflussgrößen unterscheiden und bei Änderung der Beschäftigung die optimale Anpassungsform ermitteln",
+      "hours": 40
+    },
+    {
+      "curriculum": "bwr",
+      "plans": [
+        "alt"
+      ],
+      "track": "W",
+      "lb": 4,
+      "title": "Personal sach- und personenorientiert führen und zukunftsorientiert entwickeln",
+      "hours": 20
+    },
+    {
+      "curriculum": "bwl",
+      "plans": [
+        "neu"
+      ],
+      "track": "W",
+      "lb": 1,
+      "title": "Den Jahresabschluss analysieren und Finanzierungs- und Investitionsentscheidungen treffen",
+      "hours": 40
+    },
+    {
+      "curriculum": "bwl",
+      "plans": [
+        "neu"
+      ],
+      "track": "W",
+      "lb": 2,
+      "title": "Marketingprozesse planen und steuern",
+      "hours": 25
+    },
+    {
+      "curriculum": "bwl",
+      "plans": [
+        "neu"
+      ],
+      "track": "W",
+      "lb": 3,
+      "title": "Den Faktoreinsatz optimieren, Kosteneinflussgrößen unterscheiden und bei Änderung der Beschäftigung die optimale Anpassungsform in der Produktion ermitteln",
+      "hours": 40
+    },
+    {
+      "curriculum": "bwl",
+      "plans": [
+        "neu"
+      ],
+      "track": "W",
+      "lb": 4,
+      "title": "Mithilfe des Controllings ein Unternehmen strategisch steuern",
+      "hours": 35
+    },
+    {
+      "curriculum": "vwl",
+      "plans": [
+        "alt",
+        "neu"
+      ],
+      "track": "W",
+      "lb": 1,
+      "title": "Wirtschaftspolitische Konzeptionen und fiskalpolitische Maßnahmen beurteilen",
+      "hours": 12
+    },
+    {
+      "curriculum": "vwl",
+      "plans": [
+        "alt",
+        "neu"
+      ],
+      "track": "W",
+      "lb": 2,
+      "title": "Beschäftigungs- und arbeitsmarktpolitische Maßnahmen analysieren und beurteilen",
+      "hours": 18
+    },
+    {
+      "curriculum": "vwl",
+      "plans": [
+        "alt",
+        "neu"
+      ],
+      "track": "W",
+      "lb": 3,
+      "title": "Strukturpolitische Maßnahmen beurteilen",
+      "hours": 14
+    },
+    {
+      "curriculum": "vwl",
+      "plans": [
+        "alt",
+        "neu"
+      ],
+      "track": "W",
+      "lb": 4,
+      "title": "Wettbewerbspolitische Maßnahmen beurteilen",
+      "hours": 12
+    },
+    {
+      "curriculum": "vwl",
+      "plans": [
+        "alt",
+        "neu"
+      ],
+      "track": "W",
+      "lb": 5,
+      "title": "Umweltpolitische Maßnahmen beurteilen",
+      "hours": 14
+    },
+    {
+      "curriculum": "vwl",
+      "plans": [
+        "alt",
+        "neu"
+      ],
+      "track": "W",
+      "lb": 6,
+      "title": "Entwicklungspolitische Problemstellungen analysieren und beurteilen",
+      "hours": 14
+    }
+  ],
+  "rows": [
+    {
+      "curriculum": "bwr",
+      "plans": [
+        "alt"
+      ],
+      "track": "W",
+      "subject": "bwl",
+      "lb": 1,
+      "competence": "ermitteln Kennzahlen zur Beurteilung eines Unternehmens aus den Interessenslagen relevanter Anspruchsgruppen. Dazu bereiten sie den Jahresabschluss des Unternehmens in einer analysegerechten Form auf.",
+      "lessons": [
+        "ja-strukturbilanz",
+        "ja-bilanzkennzahlen",
+        "ja-liquiditaet",
+        "ja-rentabilitaet"
+      ],
+      "status": "implemented",
+      "evidence": "Aufbereitung zur Strukturbilanz nach vollständiger Ergebnisverwendung mit Labor und Aufgaben; Kennzahlen aus Sicht von Banken, Eigentümern und Beschäftigten."
+    },
+    {
+      "curriculum": "bwr",
+      "plans": [
+        "alt"
+      ],
+      "track": "W",
+      "subject": "bwl",
+      "lb": 1,
+      "competence": "führen Bilanz-, Liquiditäts- und Erfolgsanalysen durch, indem sie auf die dazu notwendigen Informationen gezielt zugreifen. Dabei bewerten sie die Kennzahlen kritisch im Hinblick auf Planung, Steuerung und Kontrolle des unternehmerischen Finanzwesens und beurteilen deren Aussagefähigkeit unter Zuhilfenahme geeigneter Vergleichswerte.",
+      "lessons": [
+        "ja-bilanzkennzahlen",
+        "ja-liquiditaet",
+        "ja-rentabilitaet",
+        "ja-leverage",
+        "ja-empfehlungen"
+      ],
+      "status": "supported",
+      "evidence": "Alle Kennzahlen des Lehrplans mit Laboren und Aufgaben, dazu Zeit-, Branchen- und Normvergleich an Fallwerten. Der gezielte Zugriff auf Informationen echter Unternehmen bleibt Rechercheaufgabe im Unterricht; die App verlinkt das Unternehmensregister und die Bundesbank."
+    },
+    {
+      "curriculum": "bwr",
+      "plans": [
+        "alt"
+      ],
+      "track": "W",
+      "subject": "bwl",
+      "lb": 1,
+      "competence": "leiten aus den Ergebnissen der Jahresabschlussanalyse und den finanzwirtschaftlichen Zielen unternehmenspolitische Handlungsempfehlungen ab und bewerten diese kritisch hinsichtlich ihrer Wirksamkeit.",
+      "lessons": [
+        "ja-empfehlungen"
+      ],
+      "status": "implemented",
+      "evidence": "Empfehlungen aus Befund, Ursache, Maßnahme, Wirkung und Nebenwirkung in Werkstatt und zwei Schreibaufgaben."
+    },
+    {
+      "curriculum": "bwr",
+      "plans": [
+        "alt"
+      ],
+      "track": "W",
+      "subject": "bwl",
+      "lb": 1,
+      "competence": "entscheiden über den Einsatz von Leasing und berücksichtigen hierzu auch die Liquiditätsbelastung und den Gesamtaufwand während der gesamten Nutzungsdauer.",
+      "lessons": [
+        "ja-leasing"
+      ],
+      "status": "implemented",
+      "evidence": "Operate und Financial Leasing, Bilanzierung beim Leasinggeber, Vergleich von Liquiditätsbelastung und Gesamtaufwand in Labor und Aufgaben."
+    },
+    {
+      "curriculum": "bwr",
+      "plans": [
+        "alt"
+      ],
+      "track": "W",
+      "subject": "bwl",
+      "lb": 1,
+      "competence": "entscheiden über den Einsatz von Factoring und beurteilen die Auswirkung auf die Bilanzstruktur und den Erfolg.",
+      "lessons": [
+        "ja-factoring"
+      ],
+      "status": "implemented",
+      "evidence": "Funktionen des Factorings, Wirkung auf Bilanzstruktur und Erfolg in Labor und Aufgaben."
+    },
+    {
+      "curriculum": "bwr",
+      "plans": [
+        "alt"
+      ],
+      "track": "W",
+      "subject": "bwl",
+      "lb": 1,
+      "competence": "nutzen den Lohmann‑Ruchti‑Effekt, um die Kapazität zu erweitern.",
+      "lessons": [
+        "ja-lohmann-ruchti"
+      ],
+      "status": "implemented",
+      "evidence": "Kapazitätserweiterungsfaktor, Gesamt- und Periodenkapazität, Voraussetzungen; Simulation über 20 Jahre und Aufgaben."
+    },
+    {
+      "curriculum": "bwr",
+      "plans": [
+        "alt"
+      ],
+      "track": "W",
+      "subject": "bwl",
+      "lb": 1,
+      "competence": "berücksichtigen bei Investitions‑ und Finanzierungsentscheidungen den Faktor Zeit.",
+      "lessons": [
+        "ja-kapitalwert"
+      ],
+      "status": "implemented",
+      "evidence": "Barwert, Abzinsungsfaktor und Kapitalwertmethode mit Labor und Aufgaben."
+    },
+    {
+      "curriculum": "bwr",
+      "plans": [
+        "alt"
+      ],
+      "track": "W",
+      "subject": "bwl",
+      "lb": 2,
+      "competence": "erstellen ausgehend von dem bestehenden Unternehmensleitbild und einer strategischen Situationsanalyse (z. B. SWOT‑Analyse) eine Balanced Scorecard, um die strategischen Ziele für alle Mitglieder der Organisation greifbar und den Grad ihrer Erreichung messbar zu machen.",
+      "lessons": [
+        "co-situationsanalyse",
+        "co-balanced-scorecard"
+      ],
+      "status": "implemented",
+      "evidence": "Leitbild, Stärken-Schwächen-Profil, SWOT und Portfolio; Aufbau der Balanced Scorecard mit Labor und eigener Entwurfsaufgabe."
+    },
+    {
+      "curriculum": "bwr",
+      "plans": [
+        "alt"
+      ],
+      "track": "W",
+      "subject": "bwl",
+      "lb": 2,
+      "competence": "berücksichtigen, im Sinne der Ganzheitlichkeit, verschiedene Perspektiven des Unternehmens und formulieren situationsbezogen für diese Perspektiven strategische Ziele. Hieraus entwickeln sie selbständig konkrete operative Maßnahmen und bestimmen geeignete Messgrößen (Scores) zur Messung der Zielerreichung.",
+      "lessons": [
+        "co-balanced-scorecard",
+        "co-messgroessen"
+      ],
+      "status": "implemented",
+      "evidence": "Ziele, Kennzahlen, Zielwerte und Maßnahmen je Perspektive; Messgrößen nach der Merkhilfe mit Aufgaben."
+    },
+    {
+      "curriculum": "bwr",
+      "plans": [
+        "alt"
+      ],
+      "track": "W",
+      "subject": "bwl",
+      "lb": 2,
+      "competence": "hinterfragen kritisch die angewandten Kennzahlen in Bezug auf das Erreichen der zugrunde liegenden strategischen Ziele.",
+      "lessons": [
+        "co-messgroessen"
+      ],
+      "status": "implemented",
+      "evidence": "Drei Prüffragen (Gültigkeit, Beeinflussbarkeit, Anreiz) in Werkstatt und Schreibaufgaben."
+    },
+    {
+      "curriculum": "bwr",
+      "plans": [
+        "alt"
+      ],
+      "track": "W",
+      "subject": "bwl",
+      "lb": 2,
+      "competence": "erläutern die Wechselwirkungen zwischen den verschiedenen Perspektiven der Balanced Scorecard mithilfe von Ursache‑Wirkungsketten, um die Auswirkungen auf den Erfolg des Unternehmens zu verdeutlichen.",
+      "lessons": [
+        "co-ursache-wirkung"
+      ],
+      "status": "implemented",
+      "evidence": "Ursache-Wirkungs-Ketten mit Früh- und Spätindikatoren, Werkstatt und Schreibaufgaben."
+    },
+    {
+      "curriculum": "bwr",
+      "plans": [
+        "alt"
+      ],
+      "track": "W",
+      "subject": "bwl",
+      "lb": 2,
+      "competence": "ermitteln und analysieren auf der Grundlage von Planwerten Abweichungen im Rahmen der flexiblen Plankostenrechnung auf Vollkostenbasis. Zur Veranschaulichung und Auswertung stellen sie die Ergebnisse in Stück‑ und Gesamtbetrachtung grafisch dar. Hierbei decken sie unwirtschaftliches Handeln auf und benennen die Verantwortlichkeiten.",
+      "lessons": [
+        "co-plankosten",
+        "co-abweichungen"
+      ],
+      "status": "supported",
+      "evidence": "Beschäftigungs-, Verbrauchs- und Gesamtabweichung mit Labor, Aufgaben und Verantwortlichkeiten; das Labor zeigt die Gesamtbetrachtung, die Stückbetrachtung wird erklärt und berechnet. Das eigene Zeichnen beider Darstellungen bleibt im Unterricht."
+    },
+    {
+      "curriculum": "bwr",
+      "plans": [
+        "alt"
+      ],
+      "track": "W",
+      "subject": "bwl",
+      "lb": 3,
+      "competence": "unterscheiden im industriellen Fertigungsprozess zwischen leistungsabhängigen und nicht leistungsabhängigen Produktionsfaktoren, erstellen Verbrauchsfunktionen und leiten daraus die Kostenfunktion ab.",
+      "lessons": [
+        "pr-verbrauchsfunktion"
+      ],
+      "status": "implemented",
+      "evidence": "Leistungsabhängige und leistungsunabhängige Faktoren, Verbrauchsfunktion, Typ B, Herleitung der linearen Kostenfunktion; Labor und Aufgaben."
+    },
+    {
+      "curriculum": "bwr",
+      "plans": [
+        "alt"
+      ],
+      "track": "W",
+      "subject": "bwl",
+      "lb": 3,
+      "competence": "schätzen ab, wie sich die Kosten bei Veränderung der Kosteneinflussgrößen ändern.",
+      "lessons": [
+        "pr-einflussgroessen"
+      ],
+      "status": "implemented",
+      "evidence": "Faktorqualität, Faktorpreise, Fertigungsprogramm, Betriebsgröße und Beschäftigung; Labor und Aufgaben."
+    },
+    {
+      "curriculum": "bwr",
+      "plans": [
+        "alt"
+      ],
+      "track": "W",
+      "subject": "bwl",
+      "lb": 3,
+      "competence": "unterscheiden bei Änderung der Beschäftigung zwischen konstanter und variabler Betriebsgröße und wählen dann die für die jeweilige Situation relevanten Anpassungsformen aus. Dabei berücksichtigen sie den Einfluss der fixen Kosten auf die Anpassungsentscheidung.",
+      "lessons": [
+        "pr-zeitlich-intensitaet",
+        "pr-quantitativ-selektiv",
+        "pr-betriebsgroesse"
+      ],
+      "status": "implemented",
+      "evidence": "Alle Anpassungsformen bei konstanter und variabler Betriebsgröße, Nutz-, Leer- und Remanenzkosten; drei Labore und Aufgaben."
+    },
+    {
+      "curriculum": "bwr",
+      "plans": [
+        "alt"
+      ],
+      "track": "W",
+      "subject": "bwl",
+      "lb": 3,
+      "competence": "berechnen für die relevanten Anpassungsformen die Kosten und Erlöse, ermitteln hierzu auch die Funktionsterme und ermitteln so den Anpassungsvorschlag, der zur Optimierung des betrieblichen Ergebnisses führt. Dazu stellen sie die Situation auch grafisch dar.",
+      "lessons": [
+        "pr-zeitlich-intensitaet",
+        "pr-betriebsgroesse",
+        "pr-anpassungsentscheidung"
+      ],
+      "status": "supported",
+      "evidence": "Abschnittsweise Funktionsterme, Kosten, Erlöse und Vergleich der Wege mit Laboren und Aufgaben. Die eigene grafische Darstellung entsteht im Unterricht."
+    },
+    {
+      "curriculum": "bwr",
+      "plans": [
+        "alt"
+      ],
+      "track": "W",
+      "subject": "bwl",
+      "lb": 3,
+      "competence": "berücksichtigen für die Anpassungsentscheidung auch nicht betriebsergebnisrelevante Entscheidungsgrößen und treffen schließlich eine begründete Anpassungsentscheidung.",
+      "lessons": [
+        "pr-gesellschaftliche-kosten"
+      ],
+      "status": "implemented",
+      "evidence": "Gesellschaftliche Kosten und weitere Entscheidungsgrößen in Werkstatt und Schreibaufgaben."
+    },
+    {
+      "curriculum": "bwr",
+      "plans": [
+        "alt"
+      ],
+      "track": "W",
+      "subject": "bwl",
+      "lb": 4,
+      "competence": "entwerfen auf Grundlage verschiedener Theorien Konzepte, um die Mitarbeiter zu motivieren. Dabei berücksichtigen sie auch die speziellen Bedürfnisse des Unternehmens.",
+      "lessons": [
+        "pe-motivation"
+      ],
+      "status": "implemented",
+      "evidence": "Herzberg, Locke und Latham, McGregor; Schreibaufgaben mit eigenem Konzept."
+    },
+    {
+      "curriculum": "bwr",
+      "plans": [
+        "alt"
+      ],
+      "track": "W",
+      "subject": "bwl",
+      "lb": 4,
+      "competence": "beurteilen Führungsverhalten und Managementtechniken im Hinblick auf die Zusammenarbeit im Unternehmen unter Berücksichtigung der Unternehmenskultur und entscheiden sich für ein angemessenes Leitungskonzept.",
+      "lessons": [
+        "pe-fuehrung"
+      ],
+      "status": "implemented",
+      "evidence": "Ein- und zweidimensionale Führungsstile, MbE, MbD, MbO und Unternehmenskultur; Labor Verhaltensgitter."
+    },
+    {
+      "curriculum": "bwr",
+      "plans": [
+        "alt"
+      ],
+      "track": "W",
+      "subject": "bwl",
+      "lb": 4,
+      "competence": "entwerfen ein unternehmensspezifisches Konzept zur Aus-, Weiter- und Fortbildung zum Ausgleich bestehender und zukünftiger Fähigkeitsdefizite und zum Aufbau eines Flexibilitätspotenzials, um eine Verstetigung des individuellen Lernens zu erreichen.",
+      "lessons": [
+        "pe-personalentwicklung"
+      ],
+      "status": "implemented",
+      "evidence": "Kompetenzarten, Ausbildung, Fort- und Weiterbildung, Umschulung, sechs PE-Instrumente; Konzept als Schreibaufgabe."
+    },
+    {
+      "curriculum": "bwl",
+      "plans": [
+        "neu"
+      ],
+      "track": "W",
+      "subject": "bwl",
+      "lb": 1,
+      "competence": "stellen den Jahresabschluss des Unternehmens in einer analysegerechten Form dar.",
+      "lessons": [
+        "ja-strukturbilanz"
+      ],
+      "status": "implemented",
+      "evidence": "Strukturbilanz nach vollständiger Ergebnisverwendung mit Labor und Aufgaben."
+    },
+    {
+      "curriculum": "bwl",
+      "plans": [
+        "neu"
+      ],
+      "track": "W",
+      "subject": "bwl",
+      "lb": 1,
+      "competence": "berechnen Bilanz-, Liquiditäts- und Erfolgskennzahlen und werten die Kennzahlen auch mithilfe recherchierter Daten kritisch im Hinblick auf aussagefähige Vergleichswerte aus. Sie prüfen Vorschläge, nehmen Stellung und entscheiden begründet im Hinblick auf Planung, Steuerung und Kontrolle des unternehmerischen Finanzwesens.",
+      "lessons": [
+        "ja-bilanzkennzahlen",
+        "ja-liquiditaet",
+        "ja-rentabilitaet",
+        "ja-leverage",
+        "ja-empfehlungen"
+      ],
+      "status": "supported",
+      "evidence": "Alle im Lehrplan genannten Kennzahlen mit Laboren und Aufgaben; Norm-, Branchen- und Zeitvergleich an Fallwerten. Die Recherche echter Vergleichsdaten bleibt im Unterricht."
+    },
+    {
+      "curriculum": "bwl",
+      "plans": [
+        "neu"
+      ],
+      "track": "W",
+      "subject": "bwl",
+      "lb": 1,
+      "competence": "entwickeln kollaborativ aus den Ergebnissen der Jahresabschlussanalyse und den finanzwirtschaftlichen Zielen strategische Handlungsempfehlungen. Sie stellen diese mithilfe einer geeigneten Präsentationssoftware adressatengerecht dar und nehmen kritisch dazu Stellung.",
+      "lessons": [
+        "ja-empfehlungen"
+      ],
+      "status": "supported",
+      "evidence": "Aufbau begründeter Empfehlungen mit Werkstatt und Schreibaufgaben. Kollaboration und Präsentation mit Software finden im Unterricht statt."
+    },
+    {
+      "curriculum": "bwl",
+      "plans": [
+        "neu"
+      ],
+      "track": "W",
+      "subject": "bwl",
+      "lb": 1,
+      "competence": "diskutieren über den Einsatz von Leasing und Factoring als Finanzierungssurrogate auch unter Berücksichtigung der Bilanz- und Erfolgskennzahlen, finanzwirtschaftlicher Ziele und relevanter Anspruchsgruppen.",
+      "lessons": [
+        "ja-leasing",
+        "ja-factoring"
+      ],
+      "status": "implemented",
+      "evidence": "Vergleich mit der Kreditfinanzierung, Bilanz- und Erfolgswirkung, Anspruchsgruppen; zwei Labore, Aufgaben und Entscheidungsfälle."
+    },
+    {
+      "curriculum": "bwl",
+      "plans": [
+        "neu"
+      ],
+      "track": "W",
+      "subject": "bwl",
+      "lb": 1,
+      "competence": "vergleichen statische Investitionsverfahren mit der dynamischen Investitionsrechnung, um anstehende Investitionsalternativen zu beurteilen, wobei sie auch Risikoaspekte und nicht quantifizierbare Einflussgrößen berücksichtigen.",
+      "lessons": [
+        "ja-kapitalwert",
+        "ja-risiko"
+      ],
+      "status": "implemented",
+      "evidence": "Statische Verfahren und Kapitalwertmethode im Vergleich, Schwankung von Überschüssen und Zinssatz, nicht quantifizierbare Größen; zwei Labore und Aufgaben."
+    },
+    {
+      "curriculum": "bwl",
+      "plans": [
+        "neu"
+      ],
+      "track": "W",
+      "subject": "bwl",
+      "lb": 2,
+      "competence": "beschreiben die Planungsebenen des Marketings und begründen die Bedeutung des strategischen Marketings für den gegenwärtigen und zukünftigen Unternehmenserfolg.",
+      "lessons": [
+        "mk-planungsebenen"
+      ],
+      "status": "implemented",
+      "evidence": "Strategische, taktische und operative Ebene mit Werkstatt und Schreibaufgaben."
+    },
+    {
+      "curriculum": "bwl",
+      "plans": [
+        "neu"
+      ],
+      "track": "W",
+      "subject": "bwl",
+      "lb": 2,
+      "competence": "beschreiben Marktattraktivität und Wettbewerbsvorteil als zentrale Einflussgrößen des Unternehmenserfolgs.",
+      "lessons": [
+        "mk-erfolgsfaktoren"
+      ],
+      "status": "implemented",
+      "evidence": "Einflussfaktoren beider Größen einschließlich ESG und ESRS, relativer Marktanteil."
+    },
+    {
+      "curriculum": "bwl",
+      "plans": [
+        "neu"
+      ],
+      "track": "W",
+      "subject": "bwl",
+      "lb": 2,
+      "competence": "entwickeln ausgehend von einer vorliegenden strategischen Situationsanalyse (SWOT-Analyse) ein Scoring-Model, um die Marktattraktivität und den Wettbewerbsvorteil einzelner strategischer Geschäftseinheiten (SGE) zu beurteilen. Hierfür verwenden sie auch eine Tabellenkalkulationssoftware oder ein anderes geeignetes digitales Hilfsmittel. Mithilfe der Ergebnisse der Scoring-Analyse erstellen sie ein Marktattraktivität-/Wettbewerbsvorteil-Portfolio.",
+      "lessons": [
+        "mk-scoring"
+      ],
+      "status": "supported",
+      "evidence": "Von der SWOT-Analyse zum Scoring und Portfolio mit Labor und Aufgaben. Das Labor ist ein digitales Hilfsmittel; die eigene Tabellenkalkulation entsteht im Unterricht."
+    },
+    {
+      "curriculum": "bwl",
+      "plans": [
+        "neu"
+      ],
+      "track": "W",
+      "subject": "bwl",
+      "lb": 2,
+      "competence": "analysieren die Marktsituation des gesamten Unternehmens und begründen geeignete Normstrategien für die einzelnen SGE.",
+      "lessons": [
+        "mk-normstrategien"
+      ],
+      "status": "implemented",
+      "evidence": "Normstrategien für neun Felder, ausgewogenes Gesamtportfolio; Labor und Entscheidungsfälle."
+    },
+    {
+      "curriculum": "bwl",
+      "plans": [
+        "neu"
+      ],
+      "track": "W",
+      "subject": "bwl",
+      "lb": 2,
+      "competence": "entwickeln ausgehend von dem Marktattraktivität-/Wettbewerbsvorteil-Portfolio kollaborativ ein Marketingkonzept und präsentieren dieses adressatengerecht.",
+      "lessons": [
+        "mk-marketingkonzept"
+      ],
+      "status": "supported",
+      "evidence": "Aufbau eines Konzepts mit vier Instrumenten als Werkstatt und Schreibaufgabe. Kollaboration und Präsentation finden im Unterricht statt."
+    },
+    {
+      "curriculum": "bwl",
+      "plans": [
+        "neu"
+      ],
+      "track": "W",
+      "subject": "bwl",
+      "lb": 2,
+      "competence": "diskutieren die Auswirkungen von Marketingstrategien und -maßnahmen auf den Einzelnen, die Umwelt und die Gesellschaft.",
+      "lessons": [
+        "mk-verantwortung"
+      ],
+      "status": "implemented",
+      "evidence": "Folgen für Einzelne, Umwelt und Gesellschaft aus mehreren Perspektiven, Grenze des § 5 UWG."
+    },
+    {
+      "curriculum": "bwl",
+      "plans": [
+        "neu"
+      ],
+      "track": "W",
+      "subject": "bwl",
+      "lb": 3,
+      "competence": "beschreiben Ziele der betrieblichen Grundfunktion Produktion und deren zentrale Einflussgrößen.",
+      "lessons": [
+        "pr-ziele"
+      ],
+      "status": "implemented",
+      "evidence": "Produktivität, Wirtschaftlichkeit, Liefertreue, Qualität und Kosten mit Labor und Aufgaben."
+    },
+    {
+      "curriculum": "bwl",
+      "plans": [
+        "neu"
+      ],
+      "track": "W",
+      "subject": "bwl",
+      "lb": 3,
+      "competence": "stellen den Zusammenhang zwischen der Produktions- und Kostenfunktion dar.",
+      "lessons": [
+        "pr-verbrauchsfunktion"
+      ],
+      "status": "implemented",
+      "evidence": "Produktionsfunktion vom Typ B und Ableitung der linearen Gesamtkosten."
+    },
+    {
+      "curriculum": "bwl",
+      "plans": [
+        "neu"
+      ],
+      "track": "W",
+      "subject": "bwl",
+      "lb": 3,
+      "competence": "unterscheiden im industriellen Fertigungsprozess zwischen leistungsabhängigen und leistungsunabhängigen Produktionsfaktoren. Sie analysieren gegebene Verbrauchsfunktionen und ermitteln daraus die Kostenfunktion.",
+      "lessons": [
+        "pr-verbrauchsfunktion"
+      ],
+      "status": "implemented",
+      "evidence": "Leistungsabhängige und leistungsunabhängige Faktoren, Analyse gegebener Verbrauchsfunktionen, Kostenfunktion; Labor und Aufgaben."
+    },
+    {
+      "curriculum": "bwl",
+      "plans": [
+        "neu"
+      ],
+      "track": "W",
+      "subject": "bwl",
+      "lb": 3,
+      "competence": "erläutern, wie sich die Kosten bei Veränderungen von exemplarischen Kosteneinflussgrößen ändern.",
+      "lessons": [
+        "pr-einflussgroessen"
+      ],
+      "status": "implemented",
+      "evidence": "Faktorpreise, Beschäftigung, Betriebsgröße und Faktorqualität mit Labor und Aufgaben."
+    },
+    {
+      "curriculum": "bwl",
+      "plans": [
+        "neu"
+      ],
+      "track": "W",
+      "subject": "bwl",
+      "lb": 3,
+      "competence": "unterscheiden bei Änderung der Beschäftigung zwischen konstanter und variabler Betriebsgröße und berechnen für die jeweilige Anpassungsform wichtige betriebswirtschaftliche Größen. Hierzu erstellen sie auch abschnittsweise definierte Funktionsterme.",
+      "lessons": [
+        "pr-zeitlich-intensitaet",
+        "pr-quantitativ-selektiv",
+        "pr-betriebsgroesse"
+      ],
+      "status": "implemented",
+      "evidence": "Alle genannten Anpassungsformen mit Berechnung und abschnittsweise definierten Funktionstermen; drei Labore."
+    },
+    {
+      "curriculum": "bwl",
+      "plans": [
+        "neu"
+      ],
+      "track": "W",
+      "subject": "bwl",
+      "lb": 3,
+      "competence": "wählen den Anpassungsvorschlag aus, der zur Optimierung des betrieblichen Ergebnisses führt. Dazu stellen sie die Situation auch mithilfe einer geeigneten Software grafisch dar und erklären die Auswirkungen von Veränderungen.",
+      "lessons": [
+        "pr-anpassungsentscheidung"
+      ],
+      "status": "supported",
+      "evidence": "Vergleich der Wege mit Kosten-, Deckungsbeitrags- und Gewinnfunktion in Labor und Aufgaben. Die eigene grafische Darstellung mit Software bleibt im Unterricht."
+    },
+    {
+      "curriculum": "bwl",
+      "plans": [
+        "neu"
+      ],
+      "track": "W",
+      "subject": "bwl",
+      "lb": 3,
+      "competence": "analysieren für die Anpassungsentscheidung auch nicht betriebsergebnisrelevante Entscheidungsgrößen und nehmen zu ihrer Anpassungsentscheidung begründet Stellung.",
+      "lessons": [
+        "pr-gesellschaftliche-kosten"
+      ],
+      "status": "implemented",
+      "evidence": "Gesellschaftliche Kosten und begründete Stellungnahme in Werkstatt und Schreibaufgaben."
+    },
+    {
+      "curriculum": "bwl",
+      "plans": [
+        "neu"
+      ],
+      "track": "W",
+      "subject": "bwl",
+      "lb": 4,
+      "competence": "entwickeln ausgehend von geeigneten analogen oder digitalen Quellen sowie einer strategischen Situationsanalyse eine Balanced Scorecard und diskutieren die angewandten Messgrößen und Kennzahlen in Bezug auf das Erreichen der zugrunde liegenden strategischen Ziele.",
+      "lessons": [
+        "co-situationsanalyse",
+        "co-balanced-scorecard",
+        "co-messgroessen"
+      ],
+      "status": "supported",
+      "evidence": "Situationsanalyse, Aufbau der Balanced Scorecard und alle genannten Messgrößen mit Labor und Aufgaben. Die Arbeit mit eigenen Quellen und die Diskussion in der Gruppe bleiben im Unterricht."
+    },
+    {
+      "curriculum": "bwl",
+      "plans": [
+        "neu"
+      ],
+      "track": "W",
+      "subject": "bwl",
+      "lb": 4,
+      "competence": "erläutern die Wechselwirkungen zwischen den verschiedenen Perspektiven der Balanced Scorecard mithilfe von Ursache-Wirkungs-Ketten.",
+      "lessons": [
+        "co-ursache-wirkung"
+      ],
+      "status": "implemented",
+      "evidence": "Ursache-Wirkungs-Ketten mit Werkstatt und Schreibaufgaben."
+    },
+    {
+      "curriculum": "bwl",
+      "plans": [
+        "neu"
+      ],
+      "track": "W",
+      "subject": "bwl",
+      "lb": 4,
+      "competence": "stellen die Notwendigkeit einer strategischen Ausrichtung der Kostenrechnung dar, indem sie die Veränderungen unternehmensexterner und unternehmensinterner Rahmenbedingungen beschreiben, um so die Grenzen der klassischen Kostenrechnungsverfahren aufzuzeigen.",
+      "lessons": [
+        "co-kostenrechnung-strategisch"
+      ],
+      "status": "implemented",
+      "evidence": "Externe und interne Veränderungen (Digitalisierung, KI, Globalisierung, Automatisierung, Flexibilisierung), Grenzen von Voll- und Teilkostenrechnung."
+    },
+    {
+      "curriculum": "bwl",
+      "plans": [
+        "neu"
+      ],
+      "track": "W",
+      "subject": "bwl",
+      "lb": 4,
+      "competence": "beschreiben im Rahmen der Zielkostenrechnung mögliche Ansätze zur Ermittlung des Zielpreises und der Zielkosten.",
+      "lessons": [
+        "co-zielkosten"
+      ],
+      "status": "implemented",
+      "evidence": "Marktforschung, Zielgewinn, erlaubte Kosten, Prognosekosten, Ziellücke und die drei Ansätze; Labor und Aufgaben."
+    },
+    {
+      "curriculum": "bwl",
+      "plans": [
+        "neu"
+      ],
+      "track": "W",
+      "subject": "bwl",
+      "lb": 4,
+      "competence": "berechnen den Zielkostenindex mithilfe vorliegender Daten und entwickeln selbstständig mögliche Maßnahmen zur Kostensenkung bzw. zur Wertsteigerung.",
+      "lessons": [
+        "co-zielkostenindex"
+      ],
+      "status": "implemented",
+      "evidence": "Nutzenanteil, Zielkostenindex und Maßnahmen mit Labor und Aufgaben; das Kontrolldiagramm wird nur gedeutet."
+    },
+    {
+      "curriculum": "bwl",
+      "plans": [
+        "neu"
+      ],
+      "track": "W",
+      "subject": "bwl",
+      "lb": 4,
+      "competence": "diskutieren die Ausgestaltung der Funktionen-Komponenten-Matrix vor dem Hintergrund einer verantwortungsvollen und nachhaltigen Unternehmensführung.",
+      "lessons": [
+        "co-matrix-nachhaltig"
+      ],
+      "status": "implemented",
+      "evidence": "Gestaltung der Matrix, Mindestanforderungen und Nachhaltigkeit in Werkstatt und Schreibaufgaben."
+    },
+    {
+      "curriculum": "vwl",
+      "plans": [
+        "alt",
+        "neu"
+      ],
+      "track": "W",
+      "subject": "vwl",
+      "lb": 1,
+      "competence": "vertreten begründet auf Grundlage einer kritischen Analyse der unterschiedlichen wirtschaftspolitischen Konzeptionen ihren eigenen Standpunkt.",
+      "lessons": [
+        "wp-ziele",
+        "wp-konzeptionen"
+      ],
+      "status": "implemented",
+      "evidence": "Ziele, Zielkonflikte, angebots- und nachfrageorientierte Konzeption, eigener Standpunkt als Schreibaufgabe. Die aktuelle Ausrichtung wird über amtliche Quellen recherchiert."
+    },
+    {
+      "curriculum": "vwl",
+      "plans": [
+        "alt",
+        "neu"
+      ],
+      "track": "W",
+      "subject": "vwl",
+      "lb": 1,
+      "competence": "bewerten fiskalpolitische Maßnahmen hinsichtlich der zu erwartenden Wirkungen und Folgen, auch vor dem Hintergrund der Entwicklung der öffentlichen Finanzen und in Bezug auf die Grundsätze der Sozialen Marktwirtschaft. Hierbei berücksichtigen sie auch die Erkenntnisse aus der Wirkung vergangener wirtschaftspolitischer Maßnahmen.",
+      "lessons": [
+        "wp-fiskalpolitik",
+        "wp-staatsverschuldung"
+      ],
+      "status": "implemented",
+      "evidence": "Multiplikator, Verdrängung und Verzögerung, Staatsverschuldung, Schuldenbremse und Soziale Marktwirtschaft; zwei Labore und Aufgaben."
+    },
+    {
+      "curriculum": "vwl",
+      "plans": [
+        "alt",
+        "neu"
+      ],
+      "track": "W",
+      "subject": "vwl",
+      "lb": 2,
+      "competence": "analysieren anhand von aktuellen arbeitsmarktpolitischen Größen den Arbeitsmarkt in Deutschland und setzen sich kritisch mit den verschiedenen Ursachen der Arbeitslosigkeit auseinander, um daraus Folgen für ihr zukünftiges Arbeitsleben und für die Gesellschaft abzuleiten.",
+      "lessons": [
+        "am-messung",
+        "am-ursachen"
+      ],
+      "status": "supported",
+      "evidence": "Messkonzepte, Ursachen, klassische und keynesianische Arbeitslosigkeit mit zwei Laboren, Folgen für das eigene Berufsleben als Schreibaufgabe. Die Auswertung aktueller Daten geschieht im Unterricht; die App verlinkt Bundesagentur und Destatis."
+    },
+    {
+      "curriculum": "vwl",
+      "plans": [
+        "alt",
+        "neu"
+      ],
+      "track": "W",
+      "subject": "vwl",
+      "lb": 2,
+      "competence": "beurteilen aktuelle beschäftigungs- und arbeitsmarktpolitische Maßnahmen auf deren Wirksamkeit anhand beschäftigungspolitischer Zielgrößen und ziehen Konsequenzen für ihre politische Meinungsbildung.",
+      "lessons": [
+        "am-massnahmen"
+      ],
+      "status": "supported",
+      "evidence": "Aktive und passive Arbeitsmarktpolitik, Beschäftigungspolitik und Wirkungsprüfung an Fallwerten. Aktuelle Maßnahmen werden im Unterricht recherchiert."
+    },
+    {
+      "curriculum": "vwl",
+      "plans": [
+        "alt",
+        "neu"
+      ],
+      "track": "W",
+      "subject": "vwl",
+      "lb": 2,
+      "competence": "analysieren auf Basis der Entwicklung volkswirtschaftlicher Kennzahlen den Zusammenhang von Wirtschaftswachstum und Beschäftigung. Hierbei diskutieren sie auch die unterschiedlichen Positionen der Tarifparteien in aktuellen Tarifverhandlungen.",
+      "lessons": [
+        "am-wachstum-tarif"
+      ],
+      "status": "supported",
+      "evidence": "Wachstum, Produktivität, Lohnstückkosten und Positionen der Tarifparteien mit Labor und Aufgaben. Aktuelle Tarifverhandlungen und Ländervergleiche werden im Unterricht ausgewertet."
+    },
+    {
+      "curriculum": "vwl",
+      "plans": [
+        "alt",
+        "neu"
+      ],
+      "track": "W",
+      "subject": "vwl",
+      "lb": 3,
+      "competence": "analysieren und beurteilen die Ursachen und die Auswirkungen des Strukturwandels in Deutschland und diskutieren kritisch die Notwendigkeit einer staatlichen Strukturpolitik unter Anwendung ihrer Kenntnisse über die Marktwirtschaft.",
+      "lessons": [
+        "sp-strukturwandel"
+      ],
+      "status": "implemented",
+      "evidence": "Ursachen, Folgen und Pro und Kontra staatlicher Strukturpolitik; Labor und Aufgaben."
+    },
+    {
+      "curriculum": "vwl",
+      "plans": [
+        "alt",
+        "neu"
+      ],
+      "track": "W",
+      "subject": "vwl",
+      "lb": 3,
+      "competence": "bewerten ausgewählte Maßnahmen zur Verbesserung der regionalen Wirtschaftsstruktur und zur Förderung von Strukturveränderungen bzw. zur Strukturerhaltung im Hinblick auf ihren Erfolg, ihre Nachhaltigkeit und in Bezug auf die Grundsätze der Sozialen Marktwirtschaft.",
+      "lessons": [
+        "sp-regional",
+        "sp-sektoral"
+      ],
+      "status": "implemented",
+      "evidence": "Regionale Politik von Gemeinden, Bayern, Bund und EU, sektorale Politik einschließlich Agrarpolitik; Bewertung nach Erfolg, Nachhaltigkeit und Sozialer Marktwirtschaft."
+    },
+    {
+      "curriculum": "vwl",
+      "plans": [
+        "alt",
+        "neu"
+      ],
+      "track": "W",
+      "subject": "vwl",
+      "lb": 4,
+      "competence": "prüfen anhand gesetzlicher Regelungen, ob in ausgewählten Fällen der Wettbewerb als Grundelement der Marktwirtschaft beeinträchtigt ist und somit wettbewerbswidriges Verhalten vorliegt. Sie leiten ggf. mögliche staatliche Maßnahmen zur Sicherstellung eines funktionsfähigen Wettbewerbs ab.",
+      "lessons": [
+        "wb-gwb",
+        "wb-uwg"
+      ],
+      "status": "implemented",
+      "evidence": "Fälle nach GWB und UWG mit Prüfschritten und Maßnahmen; Labor zur Vermutung des § 18 GWB und Aufgaben."
+    },
+    {
+      "curriculum": "vwl",
+      "plans": [
+        "alt",
+        "neu"
+      ],
+      "track": "W",
+      "subject": "vwl",
+      "lb": 4,
+      "competence": "diskutieren kritisch mögliche Auswirkungen wettbewerbspolitischer Maßnahmen unter Berücksichtigung verschiedener Interessenlagen, indem sie unterschiedliche Rollen einnehmen.",
+      "lessons": [
+        "wb-rollen"
+      ],
+      "status": "supported",
+      "evidence": "Vier Rollen mit Interessen und Argumenten in Werkstatt und Schreibaufgaben. Das Rollenspiel findet im Unterricht statt."
+    },
+    {
+      "curriculum": "vwl",
+      "plans": [
+        "alt",
+        "neu"
+      ],
+      "track": "W",
+      "subject": "vwl",
+      "lb": 5,
+      "competence": "treffen reflektiert als Konsument wirtschaftliche Entscheidungen unter Berücksichtigung ihrer Auswirkungen auf die Umwelt. Dabei wird ihnen das Spannungsverhältnis von ökologischen und ökonomischen Zielen bewusst.",
+      "lessons": [
+        "um-konsum"
+      ],
+      "status": "implemented",
+      "evidence": "Kosten über die Nutzungsdauer, externe Kosten, Nachhaltigkeit und Lebensqualität; eigene Kaufentscheidung als Schreibaufgabe."
+    },
+    {
+      "curriculum": "vwl",
+      "plans": [
+        "alt",
+        "neu"
+      ],
+      "track": "W",
+      "subject": "vwl",
+      "lb": 5,
+      "competence": "analysieren ausgewählte Maßnahmen der Umweltpolitik im Hinblick auf das Erreichen angestrebter ökologischer und sonstiger wirtschaftspolitischer Ziele und zeigen mögliche Alternativen auf.",
+      "lessons": [
+        "um-instrumente"
+      ],
+      "status": "implemented",
+      "evidence": "Verursacher-, Vorsorge- und Gemeinlastprinzip, Auflage, Steuer, Zertifikate und Alternativen; Labor und Aufgaben."
+    },
+    {
+      "curriculum": "vwl",
+      "plans": [
+        "alt",
+        "neu"
+      ],
+      "track": "W",
+      "subject": "vwl",
+      "lb": 5,
+      "competence": "beurteilen die Notwendigkeit internationaler Vereinbarungen sowie deren Einhaltung zur Bewältigung der weltweiten Umweltproblematik.",
+      "lessons": [
+        "um-international"
+      ],
+      "status": "implemented",
+      "evidence": "Trittbrettfahrerproblem, Kyoto, Paris, Montreal, Einhaltung und Gerechtigkeit; Schreibaufgaben."
+    },
+    {
+      "curriculum": "vwl",
+      "plans": [
+        "alt",
+        "neu"
+      ],
+      "track": "W",
+      "subject": "vwl",
+      "lb": 6,
+      "competence": "begründen die Notwendigkeit einer nachhaltigen Verbesserung der Lebensverhältnisse in zu entwickelnden Ländern. Hierzu identifizieren sie Bestimmungsfaktoren von Unterentwicklung und vergleichen den Entwicklungsstand ausgewählter Länder anhand geeigneter Indikatoren.",
+      "lessons": [
+        "ep-entwicklungsstand"
+      ],
+      "status": "implemented",
+      "evidence": "HDI und weitere Indikatoren, Bestimmungsfaktoren, Vergleich zweier Modellländer; Labor und Aufgaben."
+    },
+    {
+      "curriculum": "vwl",
+      "plans": [
+        "alt",
+        "neu"
+      ],
+      "track": "W",
+      "subject": "vwl",
+      "lb": 6,
+      "competence": "beurteilen kritisch die Effektivität einer ausgewählten entwicklungspolitischen Maßnahme auch im Hinblick auf die Nachhaltigkeit der eingeleiteten Veränderung.",
+      "lessons": [
+        "ep-massnahmen"
+      ],
+      "status": "implemented",
+      "evidence": "Ziele, Motive, Träger und Wirksamkeitsprüfung an zwei Fallbeispielen."
+    },
+    {
+      "curriculum": "vwl",
+      "plans": [
+        "alt",
+        "neu"
+      ],
+      "track": "W",
+      "subject": "vwl",
+      "lb": 6,
+      "competence": "analysieren die Auswirkungen des Welthandels auf zu entwickelnde Länder und diskutieren kritisch die Verantwortung Deutschlands aufgrund seiner internationalen Verflechtungen anhand aktueller Daten.",
+      "lessons": [
+        "ep-welthandel"
+      ],
+      "status": "supported",
+      "evidence": "Terms of Trade, Monokultur, Protektionismus und Überschüsse mit Labor und Aufgaben. Aktuelle Daten zur deutschen Verflechtung werden im Unterricht ausgewertet."
+    }
+  ]
+}

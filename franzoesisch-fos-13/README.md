@@ -19,7 +19,7 @@ Interaktive Lern-App für **Französisch in Jahrgangsstufe 13 der Fachoberschule
 
 ```bash
 npm ci
-npm run dev          # http://localhost:5417/franzoesisch-fos-13/
+npm run dev          # http://localhost:5418/franzoesisch-fos-13/
 npx tsc --noEmit
 npm test             # Lehrplanabgleich + Vitest-Suite
 npm run build        # Ein-Datei-Build in dist/index.html
