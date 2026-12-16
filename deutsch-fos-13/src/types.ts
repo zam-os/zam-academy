@@ -67,6 +67,7 @@ export interface Lesson {
 		question: string;
 		answer: string;
 		wrong: [string, string];
+		hint: string;
 		explanation: string;
 	};
 	takeaway: string;

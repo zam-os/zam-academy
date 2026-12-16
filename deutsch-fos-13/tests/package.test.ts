@@ -44,6 +44,7 @@ function lessonTexts(lesson: Lesson): string[] {
 		...lesson.paragraphs,
 		lesson.material,
 		lesson.takeaway,
+		lesson.quiz.hint,
 		lesson.quiz.explanation,
 		lesson.extension ?? "",
 		...lesson.cases.flatMap((c) => [c.prompt, ...c.options, c.feedback]),
@@ -205,6 +206,8 @@ describe("Grade 13 Fachoberschule package", () => {
 				expect(options).toContain(item.answer);
 				expect(item.feedback.length).toBeGreaterThan(20);
 			}
+			expect(lesson.quiz.hint.length).toBeGreaterThan(20);
+			expect(lesson.quiz.hint).not.toBe(lesson.quiz.explanation);
 			expect(new Set(quizOptions(lesson)).size).toBe(3);
 			expect(quizOptions(lesson)).toContain(lesson.quiz.answer);
 			expect(lesson.tasks[1].prompt).not.toBe(lesson.tasks[2].prompt);

@@ -19,7 +19,7 @@ npm ci
 npm run dev
 ```
 
-The development server uses port 5417. To check the content, build the standalone page and test the offline release, run the following commands.
+The development server uses port 5418. To check the content, build the standalone page and test the offline release, run the following commands.
 
 ```sh
 npx tsc --noEmit

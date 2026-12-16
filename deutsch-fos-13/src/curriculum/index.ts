@@ -29,6 +29,7 @@ export const LESSONS: Lesson[] = LESSON_FILES.flat().map(
 				question: item.question,
 				answer: item.concept,
 				wrong: [fast.options[1], check.wrong],
+				hint: check.hint,
 				explanation: check.explanation,
 			},
 		};

@@ -311,7 +311,7 @@ describe("Actual page event handlers", () => {
 			.find((button) => button.textContent === lesson.quiz.wrong[0])
 			?.click();
 		expect(app.node("quiz-feedback").innerHTML).toContain(
-			"Lies die drei Antworten noch einmal",
+			lesson.quiz.hint,
 		);
 		expect(app.node("quiz-feedback").innerHTML).not.toContain(
 			lesson.quiz.explanation,
