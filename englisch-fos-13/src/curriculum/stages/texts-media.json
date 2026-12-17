@@ -1,0 +1,453 @@
+[
+	{
+		"id": "efos13-text-structure",
+		"stage": "texts-media",
+		"title": "Map complex argument structures with tools",
+		"skill": "Komplexe authentische Lese-, Hör- und Hörsehtexte mithilfe bekannter Hilfsmittel (z. B. Wörterbücher) strukturiert nach Argumentationsaufbau und Inhalt erschließen sowie Global- und Detailverständnis trennen.",
+		"bindings": [
+			"3"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"cambridge",
+			"bbc-news"
+		],
+		"paragraphs": [
+			"Wenn ein englischer Essay oder Fachartikel über mehrere Seiten abstrakte Konzepte verknüpft, reicht bloßes Durchlesen nicht. Strukturiertes Aufbereiten trennt zwei Ebenen: Zuerst gewinnst du Globalverständnis (Thema, These, Hauptabschnitte), dann erschließt du komplexe Detailbelege und ihren Platz im Argumentationsgang.",
+			"Nutze ein einsprachiges oder zweisprachiges Wörterbuch gezielt statt reflexartig bei jedem unbekannten Wort. Prüfe zuerst, ob das Wort für die Kernthese oder einen Übergang entscheidend ist (key term) — etwa caveat, precedent oder deterrence — und schlage dort Bedeutung, Register und Beispielsatz nach.",
+			"Ein knappes Strukturraster am Rand (claim — concession — counter-evidence — implication) verwandelt einen langen Text in eine klare Karte für deine eigene Analyse oder Diskussion."
+		],
+		"material": "Abstract of a policy essay on international climate litigation: Over the past decade, youth coalitions and coastal municipalities have increasingly turned to national and regional courts when parliamentary climate targets fell short. Supporters argue that judicial review enforces existing constitutional duties toward future generations. Critics add an important caveat: courts cannot design tax policy or negotiate international treaties, so excessive reliance on litigation risks politicising the judiciary. Yet comparative legal reviews show that landmark rulings rarely replace legislation; rather, they establish a binding precedent that compels lawmakers to clarify vague pledges.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "In the third sentence, what does the key noun caveat signal?",
+			"answer": "An important warning or qualification limiting the preceding argument.",
+			"wrong": [
+				"An unconditional celebration of courtroom victories.",
+				"A statistical footnote about coastal weather patterns."
+			],
+			"explanation": "Caveat bezeichnet einen wichtigen Vorbehalt oder eine Einschränkung (ein Schlüsselwort für den Argumentationsverlauf)."
+		},
+		"takeaway": "Trenne beim Erschließen komplexer Texte Globalstruktur von Detailbeleg, schlage vor allem strukturtragende Schlüsselwörter im Wörterbuch nach und halte die Argumentationsschritte als Randraster fest.",
+		"practice": [
+			{
+				"prompt": "A landmark ruling that guides later legal decisions sets a binding ___.",
+				"answers": [
+					"precedent"
+				],
+				"feedback": "Precedent (Präzedenzfall) trägt hier das Abschlussargument des Absatzes."
+			},
+			{
+				"prompt": "Reading first for overall thesis and section flow builds ___ understanding before detail work.",
+				"answers": [
+					"global",
+					"gist"
+				],
+				"feedback": "Globalverständnis schafft den Rahmen, in den komplexe Details eingeordnet werden."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Map the four argumentative steps of the climate-litigation abstract in four bullet-like sentences (context, pro-claim, caveat, synthesis) and explain why looking up caveat and precedent matters most.",
+				"model": "1) Context: Youth groups and coastal towns increasingly use courts when parliaments miss climate pledges. 2) Pro-claim: Supporters view litigation as enforcing constitutional duties to future generations. 3) Caveat: Critics warn that courts lack democratic mandates to craft tax or treaty policy and risk becoming politicised. 4) Synthesis: Comparative studies suggest rulings rarely replace parliaments, but instead create binding precedents that push lawmakers toward clearer action. Looking up caveat and precedent is essential because they mark the exact turning point from objection to synthesis.",
+				"criteria": [
+					"Alle vier Schritte des Argumentationsaufbaus sind präzise unterschieden.",
+					"Globalverständnis (roter Faden) und Detailfunktion greifen klar ineinander.",
+					"Die Auswahl der Wörterbuch-Schlüsselwörter wird funktional begründet."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Explain in four sentences how you would adapt this reading grid when analysing a 15-minute recorded podcast interview on the same topic.",
+				"model": "With a 15-minute podcast, I first listen for global orientation: who the guests are, what central controversy they debate and where the host shifts subtopics. During a second pass, I log timestamps beside four columns — claim, caveat, example and response — so I can relocate complex details quickly. Because I cannot pause a live broadcast to consult a dictionary, I jot down unfamiliar anchor words phonetically and verify their exact meaning and register afterwards. This keeps global comprehension intact while securing precise evidence for later writing.",
+				"criteria": [
+					"Die Methode wird sinnvoll vom Lesetext auf einen komplexen Hörtext übertragen.",
+					"Zeitmarken, Global-/Detailtrennung und gezielter Wörterbucheinsatz werden klar beschrieben.",
+					"Der Vorschlag ist realistisch und eigenständig anwendbar."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Strukturierte Texterschließung mit Hilfsmitteln",
+				"pieces": [
+					{
+						"id": "global",
+						"label": "Global map",
+						"note": "Kläre zuerst Leitfrage, Ausgangsthese und die logische Abfolge der Abschnitte."
+					},
+					{
+						"id": "lookup",
+						"label": "Targeted lookup",
+						"note": "Schlage strukturtragende Wörter (caveat, precedent) gezielt im Wörterbuch nach."
+					},
+					{
+						"id": "detail",
+						"label": "Detail function",
+						"note": "Ordne Beispiele, Zahlen und Vorbehalte genau dem Argumentationsschritt zu, den sie stützen."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "lookup",
+					"label": "Which step resolves key hinge words like caveat and precedent without translating every line?",
+					"explanation": "Gezieltes Nachschlagen spart Zeit und sichert das Verständnis der Wendepunkte."
+				},
+				{
+					"answer": "detail",
+					"label": "Which step assigns critics’ warning about tax policy to its exact role inside the paragraph?",
+					"explanation": "Detailinformationen gewinnen erst Sinn, wenn ihre Funktion im Argumentationsgang feststeht."
+				},
+				{
+					"answer": "global",
+					"label": "Which step establishes the overall arc before you zoom into individual phrases?",
+					"explanation": "Das Globalverständnis schützt davor, sich in Einzelwörtern zu verlieren."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos13-outline-solutions",
+		"stage": "texts-media",
+		"title": "Rank arguments and draft own solutions",
+		"skill": "Eine strukturierte Arbeitsgrundlage (Gliederung, Mindmap, Pro-/Kontra-Liste) erstellen, Argumente nach Relevanz ordnen, multiperspektivisch reflektieren und eigene Lösungsansätze entwickeln.",
+		"bindings": [
+			"3"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"un-sdgs",
+			"unesco-ai-ethics"
+		],
+		"paragraphs": [
+			"Vor einem längeren argumentativen Essay spart eine durchdachte Arbeitsgrundlage viel Zeit — vorausgesetzt, sie bleibt nicht beim ungeordneten Brainstorming stehen. Eine Pro-/Kontra-Liste ist erst der Rohstoff, noch keine Gliederung.",
+			"Im zweiten Schritt prüfst und gewichtest du deine Punkte nach Relevanz und Logik: Welche Argumente überschneiden sich und lassen sich bündeln? Welcher Einwand der Gegenseite ist am stärksten und gehört deshalb ins Zentrum? In welcher Reihenfolge entsteht eine echte Steigerung (vom schwächeren zum tragenden Argument)?",
+			"Auf Niveau der dreizehnten Jahrgangsstufe endet die Planung nicht bei einem bloßen Unentschieden. Entwickle bereits in der Gliederung einen eigenen, realitätsnahen Lösungsansatz, der die gegensätzlichen Interessen konstruktiv berücksichtigt."
+		],
+		"material": "Raw brainstorming notes for an essay on Mandatory Transparency Labels for AI-Generated Political Ads:\n- Voters deserve to know if a video is synthetic. (democratic trust)\n- Enforcement across foreign servers is technically hard. (practical obstacle)\n- Satire and harmless parody might get flagged unfairly. (free-speech risk)\n- Platforms already track ad buyers for billing, so disclosure is feasible for paid ads. (counter-rebuttal)\n- Labels alone do not help if citizens lack media literacy. (structural limit)\nTask: Turn these raw notes into a ranked multiperspective outline with an own solution.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Why should you rank arguments before drafting a complex argumentative text?",
+			"answer": "To group overlapping points, place the strongest evidence strategically and avoid repetitive prose.",
+			"wrong": [
+				"To delete every counter-argument so the essay stays completely one-sided.",
+				"To copy raw brainstorming notes straight into the final conclusion."
+			],
+			"explanation": "Gewichtung und Reihenfolge machen aus losen Einfällen eine logische, steigernde Argumentation."
+		},
+		"takeaway": "Verwandle Brainstorming über drei Schritte in eine echte Arbeitsgrundlage: Punkte bündeln, nach Gewicht und Gegenperspektive ordnen und einen eigenen Lösungsansatz vorplanen.",
+		"practice": [
+			{
+				"prompt": "Ordering arguments from weaker to strongest creates a logical ___ in your outline.",
+				"answers": [
+					"progression",
+					"climactic order",
+					"buildup",
+					"climax"
+				],
+				"feedback": "Eine logische Steigerung führt Lesende zwingend zum eigenen Urteil."
+			},
+			{
+				"prompt": "Combining disclosure labels with school media ___ addresses the structural limit noted in the brainstorm.",
+				"answers": [
+					"literacy",
+					"education"
+				],
+				"feedback": "Medienkompetenz (media literacy) ergänzt Kennzeichnungspflichten sinnvoll."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Turn the five raw brainstorming notes into a clean four-part outline (Introduction + thesis; Counter-perspectives ranked; Core pro-arguments + rebuttal; Own synthesis and solution) using concise English headings and sub-points.",
+				"model": "1. Introduction: Rise of synthetic political media -> Thesis: Mandatory disclosure labels for paid AI political ads are necessary, provided they protect satire and are paired with media literacy.\n2. Counter-perspectives (ranked): a) Minor technical hurdle: cross-border enforcement is difficult; b) Stronger democratic concern: broad filters could chill satire and legitimate parody.\n3. Pro-arguments and rebuttal (ranked): a) Feasibility: platforms already verify paid advertisers, making provenance tags practical for commercial political ads; b) Decisive democratic value: voters need transparency to evaluate intent before casting ballots.\n4. Own solution: Require provenance tags strictly for paid political campaigns, exempt clearly non-commercial parody, enforce independent appeal channels and fund civic media-literacy programmes.",
+				"criteria": [
+					"Alle fünf Ausgangsnotizen sind sinnvoll gebündelt und nach Gewicht geordnet.",
+					"Gegenperspektiven und Entkräftung stehen in logischer Beziehung zueinander.",
+					"Ein konkreter, eigenständiger Lösungsansatz geht über bloßes Ja/Nein hinaus."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Create a similar ranked four-part outline for a different FOS 13 question: How should cities balance affordable housing for younger families with accessible care infrastructure for an ageing population?",
+				"model": "1. Introduction: Demographic ageing and urban housing pressure -> Thesis: Cities should avoid pitting generations against each other by investing in mixed-generation neighbourhoods.\n2. Competing pressures: a) Younger families face rising rents and scarce starter flats; b) Older residents need step-free flats, nearby clinics and protection from isolation.\n3. Critical reflection of single-track fixes: Building isolated retirement parks or subsidising only large suburban houses deepens segregation and strains municipal transit.\n4. Own solution: Offer financial incentives for older single-occupant households to downsize into accessible flats within the same district, freeing larger apartments for families while co-locating childcare and community care hubs.",
+				"criteria": [
+					"Multiperspektivität zwischen Generationen wird differenziert aufgefächert.",
+					"Einseitige Lösungen werden kritisch hinterfragt.",
+					"Der eigene Lösungsansatz ist konkret, kohärent und realitätsnah."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "timeline",
+				"caption": "Vom Brainstorming zur tragfähigen Gliederung",
+				"pieces": [
+					{
+						"id": "gather",
+						"label": "Collect views",
+						"note": "Sammle Pro-, Kontra- und Nebenperspektiven zunächst offen ohne Zensur."
+					},
+					{
+						"id": "rank",
+						"label": "Rank & link",
+						"note": "Ordne nach Relevanz, streiche Doppelungen und stelle Gegenargumente gezielt vor Entkräftungen."
+					},
+					{
+						"id": "propose",
+						"label": "Draft solution",
+						"note": "Entwickle aus dem Konflikt einen eigenen, verhältnismäßigen Lösungsansatz."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "rank",
+					"label": "Which phase puts the free-speech satire concern ahead of minor technical hurdles and pairs it with a rebuttal?",
+					"explanation": "Erst durch Gewichten und Verknüpfen entsteht eine logische Argumentationsdramaturgie."
+				},
+				{
+					"answer": "gather",
+					"label": "Which phase produces the initial five unsorted notes from multiple angles?",
+					"explanation": "Das offene Sammeln verhindert blinde Flecken, bevor die Auswahl beginnt."
+				},
+				{
+					"answer": "propose",
+					"label": "Which phase combines paid-ad provenance tags with parody exemptions and media literacy?",
+					"explanation": "Ein eigenständiger Lösungsansatz zeigt multiperspektivische Urteilsfähigkeit."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos13-argumentative-synthesis",
+		"stage": "texts-media",
+		"title": "Write coherent multiperspective arguments",
+		"skill": "Auf Basis erworbener Inhalte und einer Arbeitsgrundlage selbständig komplexe, kohärente argumentative Texte multiperspektivisch und kritisch verfassen sowie Lösungsansätze eigeninitiativ aufzeigen.",
+		"bindings": [
+			"3"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"un-human-rights",
+			"unesco-ai-ethics"
+		],
+		"paragraphs": [
+			"Der Schritt von der Gliederung zum fertigen komplexen Essay entscheidet sich an Kohärenz und Perspektivenvielfalt. Ein Text ist kohärent, wenn jeder Absatz sichtbar aus dem vorherigen hervorgeht — nicht bloß über Konnektoren wie Firstly und Secondly, sondern über gedankliche Verknüpfung.",
+			"Multiperspektivität heißt, mindestens drei verschiedene Blickwinkel ehrlich durchzudenken — etwa Betroffene, Wirtschaft oder Institutionen und langfristige gesellschaftliche Folgen — und Widersprüche zwischen ihnen logisch offenzulegen.",
+			"Prüfe deinen Entwurf am Ende mit drei Revisionsfragen: Stützt jeder Absatz die Leitfrage? Werden Gegenpositionen fair dargestellt statt verzerrt (no straw-man argument)? Und folgt dein eigener Lösungsansatz schlüssig aus der vorherigen Analyse?"
+		],
+		"material": "Essay excerpt evaluating automated hiring filters across three perspectives:\nEmployers often adopt automated screening software to process thousands of applications consistently and cut hiring delays. From an applicant’s perspective, however, opaque scoring algorithms can silently penalise career gaps caused by caregiving or non-linear vocational paths. Policymakers face a third dilemma: banning all digital pre-screening could overwhelm public and private HR departments, yet leaving algorithms unaudited risks entrenching systemic bias. Reconciling these stakes requires mandatory bias audits, clear applicant notice and a guaranteed right to human review whenever software filters out a candidate.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "How does the excerpt avoid a straw-man argument?",
+			"answer": "It states legitimate reasons why employers use screening tools before examining their risks for applicants.",
+			"wrong": [
+				"It claims employers install software solely because they dislike fairness.",
+				"It omits the employer perspective entirely to save words."
+			],
+			"explanation": "Ein fairer Text stellt jede Perspektive in ihrer stärksten, sachlichen Form dar, bevor er sie kritisch abwägt."
+		},
+		"takeaway": "Kohärente multiperspektivische Texte vermeiden Zerrbilder der Gegenseite, verknüpfen Absätze gedanklich und leiten ihren Lösungsansatz direkt aus dem analysierten Zielkonflikt ab.",
+		"practice": [
+			{
+				"prompt": "Distorting an opponent’s position into an easy target is called a ___-man argument.",
+				"answers": [
+					"straw"
+				],
+				"feedback": "Ein straw-man argument schwächt die eigene Glaubwürdigkeit erheblich."
+			},
+			{
+				"prompt": "Giving rejected candidates a right to ___ review directly addresses algorithmic opacity.",
+				"answers": [
+					"human"
+				],
+				"feedback": "Menschliche Überprüfung (human review) verbindet Effizienz mit Rechenschaft."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Write a coherent 130–170 word argumentative section on whether universities and employers should blind-review applications (removing names and photos), weighing three perspectives and proposing a balanced solution.",
+				"model": "Proponents of anonymised applications point out that removing names, photos and birth dates reduces unconscious bias during initial shortlisting, giving equally qualified candidates from minority or working-class backgrounds a fairer chance. Employers and admissions officers, however, argue that stripping away biographical context can hide resilience — such as an applicant who achieved strong grades while supporting relatives or learning a new language. Meanwhile, diversity researchers caution that blind shortlisting alone cannot eliminate bias if structured interview criteria remain vague at the next stage. A coherent policy therefore combines anonymised initial screening with optional contextual statements reviewed separately and standardised interview rubrics. In this way, institutions curb initial prejudice without erasing meaningful life context.",
+				"criteria": [
+					"Drei klar unterscheidbare Perspektiven werden fair und ohne Zerrbild abgewogen.",
+					"Übergänge verknüpfen die Abschnitte logisch statt bloß aufzuzählen.",
+					"Der eigenständige Lösungsansatz reagiert gezielt auf die analysierten Zielkonflikte."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Revise this weak, one-sided paragraph into a fair multiperspective passage (four to five sentences): Global tourism is totally bad because tourists ruin historic towns and locals hate them. Governments should immediately close airports to save heritage.",
+				"model": "Global tourism creates genuine tension between economic vitality and liveable neighbourhoods in historic towns. For many regional economies, visitor spending sustains local crafts, transport links and heritage conservation that municipal budgets could not fund alone. At the same time, unregulated short-term rentals and seasonal crowds drive up rents and displace long-term residents. Rather than halting travel altogether, cities can cap holiday-let licences, steer visitors toward off-peak seasons and reinvest tourist taxes directly into affordable local housing.",
+				"criteria": [
+					"Pauschale Wertungen (totally bad, locals hate them) sind durch sachliche Analyse ersetzt.",
+					"Ökonomischer Nutzen und soziale Belastung stehen ausgewogen nebeneinander.",
+					"Ein verhältnismäßiger Lösungsansatz ersetzt die unrealistische Extremforderung."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Drei Perspektiven zu einer kohärenten Synthese",
+				"pieces": [
+					{
+						"id": "stake1",
+						"label": "Institutional view",
+						"note": "Arbeitgeber und Behörden betonen Effizienz, Zeitdruck und einheitliche Vorauswahl."
+					},
+					{
+						"id": "stake2",
+						"label": "Affected people",
+						"note": "Bewerbende erleben intransparente Filter, die Pflegezeiten oder Umwege bestrafen."
+					},
+					{
+						"id": "synthesis",
+						"label": "Balanced solution",
+						"note": "Pflicht-Audits, Transparenz und Anspruch auf menschliche Prüfung versöhnen beide Ziele."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "synthesis",
+					"label": "Which element reconciles efficiency with fairness through audits and human review?",
+					"explanation": "Die Synthese übersetzt den herausgearbeiteten Zielkonflikt in eine konkrete Regelung."
+				},
+				{
+					"answer": "stake1",
+					"label": "Which element explains why employers adopt screening tools in the first place?",
+					"explanation": "Das sachliche Anerkennen dieses Interesses verhindert ein Strohmann-Argument."
+				},
+				{
+					"answer": "stake2",
+					"label": "Which element exposes hidden penalties for caregiving gaps or non-linear careers?",
+					"explanation": "Die Betroffenenperspektive macht systematische Verzerrungen konkret sichtbar."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos13-research-verify",
+		"stage": "texts-media",
+		"title": "Filter and cross-check analogue and digital research",
+		"skill": "Ein breites Spektrum an Strategien zur Informationsbeschaffung über analoge und digitale Medien selbständig anwenden, Ergebnisse kritisch überprüfen und Wesentliches gezielt herausfiltern.",
+		"bindings": [
+			"3"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"fullfact",
+			"un-global-issues"
+		],
+		"paragraphs": [
+			"Bei komplexen Oberstufenthemen — etwa Ursachen von Migration, globaler Ungleichheit oder Wissenschaftsethik — ist Informationsmangel selten das Problem; die eigentliche Hürde sind Informationsflut, widersprüchliche Zahlen und interessengeleitete Quellen.",
+			"Kombiniere analoge und digitale Recherche bewusst: Fachbücher, Nachschlagewerke und Bibliotheksdatenbanken liefern geprüfte Grundbegriffe und Kontext; aktuelle Behördenberichte, internationale Organisationen und seriöse Faktenchecks liefern aktuelle Entwicklungen.",
+			"Wende laterales Lesen (lateral reading) an: Bleibe nicht auf einer einzelnen Website, um ihre Glaubwürdigkeit zu prüfen, sondern öffne neue Tabs, um Herausgeber, Finanzierung, Methodik und unabhängige Bestätigungen gegenzuprüfen. Filtere anschließend streng nach Relevanz für deine Leitfrage."
+		],
+		"material": "Research log for a seminar paper on global migration causes: Source A is a viral infographic claiming 90% of global migrants move directly to Western Europe, with no publisher or year listed. Source B is the United Nations International Migration overview explaining that a large share of international migration occurs between neighbouring countries within the same region, supported by census methodologies and cited UN DESA datasets. Source C is a printed university handbook from the school library defining push and pull factors and structural drivers.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What does lateral reading mean when verifying Source A?",
+			"answer": "Leaving the page to check the publisher, original dataset and independent fact-checks elsewhere.",
+			"wrong": [
+				"Reading only the boldest headline on Source A three times.",
+				"Accepting Source A because its chart colours look professional."
+			],
+			"explanation": "Laterales Lesen verlässt die fragliche Seite und prüft Herausgeber und Primärdaten über unabhängige Quellen."
+		},
+		"takeaway": "Kombiniere analoge Grundlagenwerke mit geprüften Primärdaten, verifiziere Behauptungen durch laterales Lesen und filtere konsequent alles heraus, was keinen Beleg oder Bezug zur Leitfrage trägt.",
+		"practice": [
+			{
+				"prompt": "Checking a claim across independent external pages is known as ___ reading.",
+				"answers": [
+					"lateral"
+				],
+				"feedback": "Laterales Lesen deckt fehlende Herausgeber und verzerrte Sekundärgrafiken schnell auf."
+			},
+			{
+				"prompt": "A viral chart with no publisher, methodology or ___ fails basic source verification.",
+				"answers": [
+					"year",
+					"date",
+					"source"
+				],
+				"feedback": "Ohne Herausgeber, Jahr und Primärquelle ist eine Grafik wissenschaftlich unbrauchbar."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Evaluate Sources A, B and C in four to five sentences, stating which you reject, how the remaining two complement each other and what you filter out for a paper on migration drivers.",
+				"model": "I reject Source A immediately because a viral graphic without a named publisher, publication year or underlying dataset cannot be verified and contradicts established demographic data. Source C, the printed library handbook, provides durable theoretical frameworks such as push, pull and structural drivers that ground my definitions. Source B, the UN migration overview, complements that framework with current, methodologically documented international data showing the scale of intra-regional movement. Filtering both strictly to my research question, I extract core definitions and documented regional trends while omitting unrelated administrative details.",
+				"criteria": [
+					"Die Ablehnung von Quelle A wird über konkrete Prüfkriterien (Herausgeber, Datum, Primärdaten) begründet.",
+					"Das Zusammenspiel von analogem Fachbuch (C) und aktueller Primärquelle (B) wird klar herausgearbeitet.",
+					"Ein bewusstes Filterkriterium für die eigene Leitfrage ist benannt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Design a four-step search and filter checklist (in English) for a group researching current debates on demographic change in Japan, Germany and Australia.",
+				"model": "1) Define exact English search terms and narrow the question (e.g. ageing workforce, dependency ratio, eldercare policy) before opening a browser. 2) Start with one analogue reference book or library database for definitions, then pull current national figures from official statistical agencies or UN Ageing reports. 3) Cross-check any striking media claim via lateral reading against the primary statistical release and note sample dates and definitions. 4) Filter notes into a three-country comparison table, discarding anecdotes or outdated figures that do not support the specific policy question.",
+				"criteria": [
+					"Analoge und digitale Recherchewege sind gezielt kombiniert.",
+					"Kritische Überprüfung über Primärquellen und laterales Lesen ist verankert.",
+					"Der letzte Schritt zeigt gezieltes Herausfiltern statt bloßem Materialsammeln."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Drei Schritte der kritischen Recherche",
+				"pieces": [
+					{
+						"id": "combine",
+						"label": "Mix media",
+						"note": "Verbinde analoge Fachbücher für Grundbegriffe mit aktuellen Primärdatenbanken."
+					},
+					{
+						"id": "verify",
+						"label": "Lateral check",
+						"note": "Prüfe Herausgeber, Datum, Methodik und unabhängige Bestätigungen außerhalb der Ausgangsseite."
+					},
+					{
+						"id": "filter",
+						"label": "Targeted filter",
+						"note": "Wähle nur Belege aus, die deine konkrete Fragestellung tatsächlich voranbringen."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "verify",
+					"label": "Which step exposes the viral migration infographic as unverified?",
+					"explanation": "Die Prüfung von Herausgeber, Jahr und Primärdaten entlarvt unzuverlässige Grafiken."
+				},
+				{
+					"answer": "combine",
+					"label": "Which step pairs the printed handbook’s definitions with the UN’s current dataset?",
+					"explanation": "Analoge Grundlagen und aktuelle Primärdaten ergänzen sich gegenseitig."
+				},
+				{
+					"answer": "filter",
+					"label": "Which step cuts irrelevant background facts so your paper stays focused?",
+					"explanation": "Gezieltes Herausfiltern verhindert überladene Materialhaufen."
+				}
+			]
+		}
+	}
+]

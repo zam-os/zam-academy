@@ -1,0 +1,449 @@
+[
+	{
+		"id": "efos13-methods-lexis-register",
+		"stage": "methods",
+		"title": "Acquire registers through independent lexis tools",
+		"skill": "Hilfsmittel und Arbeitstechniken beim Wortschatzerwerb selbständig, reflektiert und versiert anwenden, um differenzierte Sprachregister und Sprachstrukturen auszubauen.",
+		"bindings": [
+			"4"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"cambridge",
+			"bbc-news"
+		],
+		"paragraphs": [
+			"Wer in der dreizehnten Klasse noch zweispaltige Vokabellisten ohne Kontext paukt, stößt schnell an Grenzen. Selbständiger Wortschatzerwerb arbeitet mit einsprachigen Wörterbüchern (z. B. Cambridge Dictionary), Kollokationshinweisen, Registermarkierungen (formal, informal, approving, disapproving) und eigenen Beispielsätzen.",
+			"Besonders wertvoll ist das Register-Dreieck: Halte zu einem wichtigen Begriff nicht nur die Übersetzung fest, sondern auch seine formelle, neutrale und umgangssprachliche Variante sowie die typischen Präpositionen und Verben (z. B. to spark a controversy, to fuel polarisation, to address a grievance).",
+			"Reflektiere regelmäßig, welche Methode zu welchem Ziel passt: Für aktives Essay-Schreiben brauchst du feste Satzbausteine (chunks) und Wortfamilien; für schnelles Leseverständnis helfen Wortbildungsregeln (Präfixe, Suffixe, lateinische/griechische Wurzeln)."
+		],
+		"material": "Model entry from an advanced learner’s digital lexis card (monolingual dictionary + register note):\nHeadword: scrutinise (BrE) / scrutinize (AmE) — verb, formal.\nDefinition: to examine something very carefully in order to discover information or test its truth.\nCollocations: scrutinise a policy / a contract / public spending; under close scrutiny (noun).\nRegister contrast: informal = check out / look closely at; neutral = examine carefully; formal/academic = scrutinise.\nOwn sentence: Independent journalists scrutinise government spending before elections.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Why does recording collocations and register contrasts outperform a bare German–English word pair?",
+			"answer": "It shows how the word combines grammatically and which tone fits a given text type.",
+			"wrong": [
+				"It eliminates the need to check spelling or pronunciation.",
+				"It ensures formal words can be used in casual text messages without change."
+			],
+			"explanation": "Kollokationen und Registerangaben verhindern grammatische und stilistische Fehlgriffe im eigenen Text."
+		},
+		"takeaway": "Lerne Oberstufenwortschatz nicht als isolierte Vokabeln, sondern mit einsprachiger Definition, Kollokation, Registerkontrast und eigenem Beispielsatz.",
+		"practice": [
+			{
+				"prompt": "The noun form in the phrase under close ___ belongs to the word family of scrutinise.",
+				"answers": [
+					"scrutiny"
+				],
+				"feedback": "Under close scrutiny ist eine produktive Kollokation der Wortfamilie."
+			},
+			{
+				"prompt": "Labels such as formal, informal or disapproving in a monolingual dictionary mark ___ and tone.",
+				"answers": [
+					"register"
+				],
+				"feedback": "Registermarkierungen zeigen, in welcher Kommunikationssituation ein Wort passt."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Build a complete advanced lexis card (definition, two collocations, register contrast informal/neutral/formal and one original sentence) for one of these FOS 13 verbs: undermine, advocate or marginalise.",
+				"model": "Headword: undermine — verb, formal/analytical.\nDefinition: to make a system, principle or person’s confidence gradually weaker or less effective.\nCollocations: undermine democratic trust; undermine the credibility of a witness.\nRegister contrast: informal = mess up / chip away at; neutral = weaken gradually; formal = undermine.\nOwn sentence: Unchecked disinformation can gradually undermine public trust in election results.",
+				"criteria": [
+					"Einsprachige Definition, zwei echte Kollokationen und ein eigener Beispielsatz sind enthalten.",
+					"Der Registerkontrast trennt umgangssprachlich, neutral und formell zutreffend.",
+					"Rechtschreibung und grammatische Verwendung im Beispielsatz sind fehlerfrei."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write four sentences explaining how you use word-formation cues (prefixes/suffixes) and a monolingual dictionary differently when preparing for a reading exam versus a writing exam.",
+				"model": "For reading comprehension, I rely on prefixes, suffixes and surrounding clauses to infer unfamiliar words quickly without breaking momentum — for instance, recognising dis- and -ment in disenfranchisement before checking only decisive terms. For essay writing, however, passive recognition is not enough, so I consult a monolingual dictionary for exact prepositions, collocations and register labels. I also note antonym pairs and noun–verb shifts so I can vary my syntax naturally without repeating the same root. Adapting the tool to the task makes vocabulary study both faster and more accurate.",
+				"criteria": [
+					"Unterschiedliche Strategien für rezeptives Lesen und produktives Schreiben sind klar begründet.",
+					"Wortbildungsregeln und einsprachige Wörterbuchfunktionen werden konkret benannt.",
+					"Der Text zeigt echte Methodenreflexion auf Oberstufenniveau."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Drei Bausteine einer Oberstufen-Wortschatzkarte",
+				"pieces": [
+					{
+						"id": "colloc",
+						"label": "Collocations",
+						"note": "Halte feste Partnerwörter (scrutinise a policy, under close scrutiny) statt Einzelwörter fest."
+					},
+					{
+						"id": "register",
+						"label": "Register scale",
+						"note": "Ordne umgangssprachlich, neutral und formell nebeneinander (check out -> examine -> scrutinise)."
+					},
+					{
+						"id": "family",
+						"label": "Word family",
+						"note": "Verknüpfe Verb, Nomen und Adjektiv, um Satzbau und Nominalisierung flexibel zu variieren."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "family",
+					"label": "Which element connects the verb scrutinise with the noun scrutiny?",
+					"explanation": "Wortfamilien erlauben elegante Übergänge zwischen aktivem Satz und Nominalisierung."
+				},
+				{
+					"answer": "register",
+					"label": "Which element stops you from using check out in a formal policy analysis?",
+					"explanation": "Die Register-Skala macht stilistische Unterschiede auf einen Blick sichtbar."
+				},
+				{
+					"answer": "colloc",
+					"label": "Which element guarantees you pair the verb with natural English objects?",
+					"explanation": "Kollokationen schützen vor unidiomatischen Übersetzungen aus dem Deutschen."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos13-methods-self-collective",
+		"stage": "methods",
+		"title": "Optimise individual and collective learning",
+		"skill": "Den eigenen Lernprozess organisieren, reflektieren und optimieren, Verantwortung für individuellen und kollektiven Lernfortschritt übernehmen sowie Strategien wie SQ3R und Mindmapping reflektiert nutzen.",
+		"bindings": [
+			"4"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"gutenberg",
+			"cambridge"
+		],
+		"paragraphs": [
+			"In der dreizehnten Jahrgangsstufe bereitest du dich auf Hochschulreife und Studium vor. Selbststeuerung heißt, komplexe Lernprojekte — wie eine literarische Ganzschrift oder die Abiturvorbereitung — in realistische Zeitblöcke zu teilen, Lernstrategien gezielt auszuwählen und nach jeder Übungsphase kritisch auszuwerten.",
+			"Bewährte Verfahren wie die SQ3R-Methode (Survey, Question, Read, Recite, Review) helfen bei dichten Sachtexten; Mindmapping ordnet vernetzte Themenfelder wie Globalisierung oder Konfliktursachen, bevor du eine lineare Gliederung schreibst.",
+			"Der Lehrplan betont ausdrücklich auch den kollektiven Lernfortschritt: In Lerngruppen übernimmst du Verantwortung, indem du verlässliche Zusammenfassungen teilst, Peer-Feedback kriteriengeleitet gibst und blinde Flecken anderer konstruktiv sichtbar machst."
+		],
+		"material": "Six-week study-group plan for a grade 13 English course preparing for the Abitur: Weeks 1–2 focus on the full-length novel using shared chapter mindmaps and a rotating discussion chair; Weeks 3–4 apply SQ3R to non-fiction dossiers on globalisation and language change, followed by timed mediation DE–EN drafts; Weeks 5–6 pair students for peer review with a three-point rubric (thesis clarity, grammatical variety, cohesion) and a short reflection log noting recurring personal errors to re-test three days later.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "In the SQ3R method, why does Recite come before Review?",
+			"answer": "Recalling main points in your own words reveals real comprehension gaps before final revision.",
+			"wrong": [
+				"Reciting means reading the original paragraph aloud word for word without thinking.",
+				"Reviewing should always replace reading the actual text."
+			],
+			"explanation": "Das aktive Wiedergeben aus dem Gedächtnis (Recite) prüft echtes Verstehen, bevor Review das Wissen festigt."
+		},
+		"takeaway": "Wirksame Selbstorganisation verbindet realistische Zeitblöcke, aktive Abrufstrategien (wie SQ3R und Mindmapping) und verbindliches, kriteriengeleitetes Peer-Feedback in der Lerngruppe.",
+		"practice": [
+			{
+				"prompt": "In SQ3R, the five steps are Survey, Question, Read, ___ and Review.",
+				"answers": [
+					"Recite"
+				],
+				"feedback": "Recite zwingt zum aktiven Abruf in eigenen Worten statt passivem Markieren."
+			},
+			{
+				"prompt": "Checking a partner’s draft against clear shared criteria is called ___ feedback.",
+				"answers": [
+					"peer"
+				],
+				"feedback": "Kriteriengeleitetes Peer-Feedback stärkt sowohl den eigenen als auch den kollektiven Lernfortschritt."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Design a focused two-week personal and study-group plan (five to six sentences) for mastering DE–EN mediation and literary analysis, naming time management, one strategy (SQ3R or mindmapping) and one collective responsibility.",
+				"model": "In week one, I schedule three 45-minute sessions to apply mindmapping to the novel’s central themes, character arcs and recurring motifs, then share my motif branch with two classmates so each person covers a different analytical angle. At the end of week one, we spend thirty minutes comparing our branches and spotting missing textual quotes. In week two, I use SQ3R on two German opinion articles to separate core arguments from side anecdotes before writing timed 40-minute English mediations. Every Thursday, my partner and I swap drafts using a three-point rubric covering addressee focus, cohesion and false friends. Finally, I log my two most frequent grammar errors and re-test them three days later.",
+				"criteria": [
+					"Konkretes Zeitmanagement mit klaren Lernblöcken und Wiederholungsschleife ist enthalten.",
+					"Mindmapping oder SQ3R wird funktional für eine passende Aufgabe gewählt.",
+					"Verantwortung für kollektives Lernen (Teilen, Peer-Feedback) ist konkret beschrieben."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Explain in four sentences how you would evaluate and adjust a study plan that looks neat on paper but leaves you still making the same grammar mistakes in timed essays.",
+				"model": "If the same grammar errors persist despite regular study, the plan probably relies too heavily on passive rereading rather than active retrieval under realistic time limits. First, I would audit my last two essays to isolate the top two error patterns — such as dangling participles or missing articles — instead of reviewing every grammar chapter equally. Second, I would add a dedicated five-minute proofreading checkpoint at the end of every timed practice draft focused exclusively on those two patterns. Finally, I would ask a study partner to check only those targeted features so progress becomes measurable over two weeks.",
+				"criteria": [
+					"Die Diagnose unterscheidet passives Wiederholen von gezielter Fehlerarbeit.",
+					"Eine konkrete Optimierung (Fehlerfokus, Korrektur-Checkpoint) wird benannt.",
+					"Überprüfung des Lernerfolgs erfolgt nachvollziehbar und zeitgebunden."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "timeline",
+				"caption": "Lernzyklus: Planen, aktiv anwenden, gemeinsam prüfen",
+				"pieces": [
+					{
+						"id": "plan",
+						"label": "Time & strategy",
+						"note": "Wähle Zeitblöcke und passende Technik (SQ3R für Sachtexte, Mindmap für vernetzte Romanthemen)."
+					},
+					{
+						"id": "active",
+						"label": "Active recall",
+						"note": "Schreibe unter Zeitbedingungen und gib Kernaussagen frei wieder, statt nur bunt zu markieren."
+					},
+					{
+						"id": "reflect",
+						"label": "Peer & review",
+						"note": "Nutze kriteriengeleitetes Peer-Feedback und Fehlerprotokolle zur gezielten Nachsteuerung."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "plan",
+					"label": "Which phase assigns mindmapping to the novel and SQ3R to dense articles across set weeks?",
+					"explanation": "Gute Planung passt Methode und Zeitrahmen bewusst an die Textart an."
+				},
+				{
+					"answer": "reflect",
+					"label": "Which phase uses the three-point peer rubric and error log to close remaining gaps?",
+					"explanation": "Erst Reflexion und kollektives Feedback machen den Lernfortschritt nachhaltig."
+				},
+				{
+					"answer": "active",
+					"label": "Which phase tests real mastery through Recite and timed mediation drafts?",
+					"explanation": "Aktiver Abruf zeigt ehrlich, was du unter Prüfungsbedingungen abrufen kannst."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos13-methods-propaedeutics",
+		"stage": "methods",
+		"title": "Judge source provenance and cite formally",
+		"skill": "Wissenschaftspropädeutische Methoden versiert anwenden, verschiedenste Quellen kritisch nach Herkunft und Glaubwürdigkeit bewerten und formgerecht aus ihnen zitieren.",
+		"bindings": [
+			"4"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"fullfact",
+			"unesco-ai-ethics"
+		],
+		"paragraphs": [
+			"Wissenschaftspropädeutisches Arbeiten bereitet direkt auf Seminararbeit und Hochschule vor. Jede fremde Idee, Zahl oder Formulierung muss nachvollziehbar belegt werden — egal ob sie aus einem gedruckten Buch, einem UN-Bericht oder einem Online-Artikel stammt.",
+			"Prüfe jede Quelle nach vier Kriterien der Herkunft und Glaubwürdigkeit: Autorität (Wer verantwortet den Text und welche Fachqualifikation besteht?), Zweck und Interesse (Informiert, wirbt oder lobbyiert der Herausgeber?), Nachprüfbarkeit (Sind Primärdaten und Methoden offengelegt?) und Aktualität (Wann wurden die Daten erhoben?).",
+			"Beim formgerechten Zitieren unterscheidest du direkte Zitate (wortgleich in Anführungszeichen mit Seiten- oder Absatzangabe — sparsam für prägnante Schlüsselbegriffe) von indirekten Zitaten / Paraphrasen (eigene Worte mit klarem Quellenverweis, z. B. According to UNESCO (2021), …). Auch eine Paraphrase ohne Quellenangabe ist ein Plagiat!"
+		],
+		"material": "Citation workshop card comparing three student sentences referencing the UNESCO Recommendation on the Ethics of Artificial Intelligence (2021):\n1) Plagiarism: AI actors should ensure transparency and explainability so people know when a decision is automated. (copied wording, no source)\n2) Direct quote: As UNESCO stresses, transparency and explainability are essential to protect human rights in automated decision-making (UNESCO, 2021, p. 22).\n3) Proper paraphrase: UNESCO (2021) emphasises that citizens must be able to understand when and how automated systems shape decisions affecting their rights.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Why is a paraphrase without a source reference still considered plagiarism?",
+			"answer": "Because borrowing another author’s argument or data without credit hides its origin.",
+			"wrong": [
+				"Because academic papers are only allowed to contain direct quotations.",
+				"Because paraphrasing is forbidden in English essays."
+			],
+			"explanation": "Wissenschaftliche Redlichkeit schützt nicht nur Wortlaut, sondern auch fremde Gedanken, Argumente und Daten."
+		},
+		"takeaway": "Prüfe Herkunft, Interesse, Methodik und Aktualität jeder Quelle — und belege sowohl direkte Zitate als auch eigene Paraphrasen einheitlich und vollständig.",
+		"practice": [
+			{
+				"prompt": "Using another author’s ideas or wording without acknowledging the source is ___.",
+				"answers": [
+					"plagiarism"
+				],
+				"feedback": "Plagiat liegt bereits vor, wenn fremde Gedanken ohne Beleg übernommen werden."
+			},
+			{
+				"prompt": "Putting a source’s idea into your own words with an author-year reference is an indirect quotation or ___.",
+				"answers": [
+					"paraphrase"
+				],
+				"feedback": "Eine saubere Paraphrase verbindet eigene Formulierungen mit vollständigem Quellenverweis."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Write one proper paraphrase with an in-text reference and one concise integrated direct quote (with ellipsis or brackets only if needed) based on this fictional passage by Dr Hannah Brooks (2025, p. 14): Public libraries remain vital democratic spaces because they offer verified knowledge without commercial paywalls or algorithmic profiling.",
+				"model": "Paraphrase: According to Brooks (2025, p. 14), public libraries strengthen democracy by providing reliable information free from paywalls and data-driven profiling.\nIntegrated direct quote: Brooks (2025, p. 14) describes public libraries as vital democratic spaces precisely because they provide access without commercial paywalls or algorithmic profiling.",
+				"criteria": [
+					"Die Paraphrase formuliert den Gedanken eigenständig und nennt Autorin, Jahr und Seite.",
+					"Das integrierte Zitat kennzeichnet übernommene Wortfolgen sauber und fügt sie grammatisch glatt ein.",
+					"Die Aussage der Quelle wird inhaltlich nicht verfälscht."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Compare two potential sources for a paper on youth employment in four sentences: a sponsored blog post by a private recruitment app versus a peer-reviewed labour-economics report with published methodology.",
+				"model": "While the recruitment app’s blog may reflect current employer trends, its commercial purpose creates a strong incentive to highlight findings that market its own platform, and it rarely discloses sample size or selection bias. By contrast, a peer-reviewed labour-economics report undergoes independent expert scrutiny and documents its dataset, definitions and statistical limits transparently. In an academic dossier, I would therefore treat the peer-reviewed report as primary evidence for structural claims. If I referenced the sponsored blog at all, I would explicitly label it as an industry perspective rather than neutral proof.",
+				"criteria": [
+					"Herkunft, Eigeninteresse und methodische Transparenz beider Quellen werden sauber kontrastiert.",
+					"Eine reflektierte Nutzungsentscheidung (Primärbeleg vs. markierte Branchenstimme) wird getroffen.",
+					"Der Stil ist durchgehend wissenschaftspropädeutisch und objektiv."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Wissenschaftspropädeutik in drei Prüfschritten",
+				"pieces": [
+					{
+						"id": "provenance",
+						"label": "Check provenance",
+						"note": "Wer spricht, mit welcher Fachkompetenz und welchem möglichen Eigeninteresse?"
+					},
+					{
+						"id": "paraphrase",
+						"label": "Paraphrase + cite",
+						"note": "Fremde Gedanken in eigenen Worten brauchen immer einen klaren Autor-Jahr-Beleg."
+					},
+					{
+						"id": "quote",
+						"label": "Direct quotation",
+						"note": "Setze wortgleiche Zitate sparsam für Schlüsselbegriffe ein — mit Seitenzahl und Einbettung."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "paraphrase",
+					"label": "Which practice prevents plagiarism even when you rewrite an author’s idea in your own words?",
+					"explanation": "Auch eigene Formulierungen fremder Argumente verlangen zwingend einen Quellenverweis."
+				},
+				{
+					"answer": "provenance",
+					"label": "Which practice separates a peer-reviewed report from a commercially sponsored blog?",
+					"explanation": "Die Prüfung von Herkunft, Zweck und Methodik klärt die Belastbarkeit der Quelle."
+				},
+				{
+					"answer": "quote",
+					"label": "Which practice preserves exact wording with page reference when a definition is decisive?",
+					"explanation": "Direkte Zitate sind dort stark, wo der genaue Wortlaut selbst analysiert wird."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos13-methods-presentation-qa",
+		"stage": "methods",
+		"title": "Deliver media-backed talks and master Q&A",
+		"skill": "Analoge und digitale Medien für freie, flüssige und adressatengerechte Präsentationen zu komplexen Themen nutzen, Inhalte klar strukturieren und souverän auf Nachfragen reagieren.",
+		"bindings": [
+			"4"
+		],
+		"speaking": true,
+		"sourceIds": [
+			"lehrplan",
+			"bbc-news",
+			"un-sdgs"
+		],
+		"paragraphs": [
+			"Eine starke Präsentation in Klasse dreizehn versteckt sich weder hinter vollgestopften Folien noch hinter einem abgelesenen Manuskript. Folien, Handouts oder Tafelbilder unterstützen deinen freien Vortrag durch sparsame visuelle Anker (eine Grafik, drei Stichworte, klare Quellenzeile), während du die Zusammenhänge frei erklärst.",
+			"Führe dein Publikum durch explizites Signposting: Kündige Leitfrage und Gliederung knapp an, markiere Übergänge hörbar (Having examined the causes, let us turn to two policy responses) und fasse vor dem Fazit den roten Faden zusammen.",
+			"Souveränität zeigt sich besonders in der anschließenden Fragerunde (Q&A). Höre die Frage zu Ende, ordne sie knapp ein (That touches on an important limitation), antworte strukturiert — und gib offen zu, wenn eine Detailzahl außerhalb deiner Recherche lag, statt eine Antwort zu erfinden."
+		],
+		"material": "Presentation scenario: You have ten minutes to present on Freedom vs. Security in Digital Surveillance using four slides and a one-page printed handout with key terms and sources. Slide 2 shows a clean two-column comparison (civil-liberties safeguards vs. crime-prevention arguments) with three short bullet points per side and a source line at the bottom. After your talk, a classmate asks a tough Q&A question: Do your examples from Europe even apply to countries with completely different legal traditions?",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "How should you respond in Q&A if you do not know a specific statistic an audience member asks for?",
+			"answer": "Acknowledge the gap honestly, explain what your sources do show and state where the figure could be checked.",
+			"wrong": [
+				"Invent a plausible-sounding percentage so you appear confident.",
+				"Ignore the question and read slide one aloud again."
+			],
+			"explanation": "Wissenschaftliche Ehrlichkeit und sachliches Einordnen wirken im Q&A weit souveräner als erfundene Zahlen."
+		},
+		"takeaway": "Nutze Folien und Handouts als sparsame visuelle Stütze statt als Leseskript, führe das Publikum mit klarem Signposting und reagiere auf Nachfragen ruhig, strukturiert und ehrlich.",
+		"practice": [
+			{
+				"prompt": "Phrases that guide listeners from one section to the next are called ___.",
+				"answers": [
+					"signposting",
+					"signposts"
+				],
+				"feedback": "Signposting macht die Struktur eines freien Vortrags sofort hörbar."
+			},
+			{
+				"prompt": "Every chart or statistic on a presentation slide must carry a clear ___ line.",
+				"answers": [
+					"source",
+					"citation"
+				],
+				"feedback": "Die Quellenzeile auf der Folie belegt wissenschaftspropädeutische Sorgfalt."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Speak aloud and write down a 45-second spoken transition from Slide 2 (civil liberties vs. security) to Slide 3 (independent oversight models), plus a brief note on what stays on Slide 3.",
+				"model": "Spoken transition: Having weighed the core arguments on both sides — protecting privacy on the one hand and preventing serious crime on the other — we can see why an all-or-nothing choice rarely works. That brings me to my third point: how independent oversight keeps security tools accountable. As the diagram on this slide illustrates, three safeguards matter most: judicial warrants, strict data-deletion deadlines and public annual audits.\nSlide 3 note: Clean three-node diagram (Warrant — Deletion limit — Public audit) with brief source line; no full-sentence paragraphs.",
+				"criteria": [
+					"Das Signposting fasst den vorherigen Abschnitt kurz zusammen und leitet klar zum nächsten über.",
+					"Die geplante Folie bleibt visuell reduziert und enthält eine Quellenangabe.",
+					"Der gesprochene Text klingt frei, flüssig und publikumsorientiert."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Speak aloud and write your composed four-sentence Q&A answer to the classmate’s tough question about whether European examples apply to countries with different legal traditions.",
+				"model": "Thank you — that is a crucial question about scope. My case studies came primarily from European privacy law, so the exact court procedures do not transfer automatically to every legal system. However, the underlying tension between effective policing and protection against state overreach appears across many democracies, including the United States and Australia, even when courts balance it differently. Comparing how another legal tradition handles judicial oversight would be an excellent next step beyond today’s focus.",
+				"criteria": [
+					"Die Rückfrage wird höflich gewürdigt und direkt statt ausweichend beantwortet.",
+					"Die Reichweite der eigenen Beispiele wird ehrlich abgegrenzt.",
+					"Ein übergreifender Zusammenhang eröffnet sinnvoll Raum für Weiterdenken."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Drei Erfolgsfaktoren für Präsentation und Q&A",
+				"pieces": [
+					{
+						"id": "visuals",
+						"label": "Sparse media",
+						"note": "Folien zeigen knappe Stichworte, klare Grafiken und Quellen — niemals deinen ganzen Sprechtext."
+					},
+					{
+						"id": "signpost",
+						"label": "Clear signposting",
+						"note": "Hörbare Übergänge verbinden Leitfrage, Hauptteile und Fazit zu einem roten Faden."
+					},
+					{
+						"id": "qa",
+						"label": "Composed Q&A",
+						"note": "Frage würdigen, präzise antworten und Grenzen des eigenen Materials souverän benennen."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "qa",
+					"label": "Which factor turns a tough question about European scope into a sign of academic maturity?",
+					"explanation": "Souveränes Eingrenzen und ruhiges Antworten zeigen echte Beherrschung des Themas."
+				},
+				{
+					"answer": "visuals",
+					"label": "Which factor keeps Slide 2 to three short bullets per column plus a source line?",
+					"explanation": "Sparsame Medien verhindern, dass das Publikum liest statt dir zuzuhören."
+				},
+				{
+					"answer": "signpost",
+					"label": "Which factor helps listeners follow the move from conflict analysis to oversight models?",
+					"explanation": "Klare Überleitungen machen deine Gliederung ohne Blick auf Notizen nachvollziehbar."
+				}
+			]
+		}
+	}
+]

@@ -1,0 +1,346 @@
+[
+	{
+		"id": "efos13-culture-empathy",
+		"stage": "intercultural",
+		"title": "Reflect on cultural diversity without prejudice",
+		"skill": "Gesprächspartnern im interkulturellen Kontext vorurteilsfrei mit Einfühlungsvermögen begegnen und die Bedeutung kultureller Vielfalt differenziert reflektieren.",
+		"bindings": [
+			"2"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"un-human-rights",
+			"australia-gov"
+		],
+		"paragraphs": [
+			"Interkulturelle Kompetenz in Klasse dreizehn geht über bloße Höflichkeit hinaus. Sie verlangt, Vorurteile aktiv zu erkennen, Einfühlungsvermögen für unterschiedliche Kommunikations- und Lebensgewohnheiten zu zeigen und kulturelle Vielfalt weder abzuwerten noch romantisch zu vereinheitlichen.",
+			"Ein häufiges Missverständnis entsteht, wenn wir ein einzelnes Verhalten sofort einer ganzen Nation oder Kultur zuschreiben (essentialism). Menschen werden gleichzeitig von Beruf, Alter, Region, sozialer Lage und persönlicher Biografie geprägt — nicht nur von einem Pass.",
+			"Vorurteilsfreie Begegnung beginnt mit zwei Fragen: Was habe ich tatsächlich beobachtet, und welche Deutung habe ich stillschweigend aus meiner eigenen Gewohnheit hinzugefügt?"
+		],
+		"material": "During an international vocational exchange in Melbourne, a Bavarian student notices that her team mentor addresses everyone by first name on day one and frames criticism as a friendly suggestion (You might want to revisit slide three). At first, the student assumes the feedback is optional and leaves slide three unchanged. At the final rehearsal, the mentor looks surprised. Later, over coffee, both realise the gap: the student read informal warmth as casual leniency, while the mentor treated polite indirectness as a clear professional expectation.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What caused the friction between the student and her mentor?",
+			"answer": "Different expectations about how directness and informality signal obligation.",
+			"wrong": [
+				"The student refused to speak English during the rehearsal.",
+				"The mentor deliberately gave misleading instructions to test her."
+			],
+			"explanation": "Beide deuteten Höflichkeit und Direktheit nach ihren eigenen unausgesprochenen Arbeitsgewohnheiten."
+		},
+		"takeaway": "Trenne in interkulturellen Begegnungen Beobachtung von vorschneller Deutung und kläre Erwartungen im Gespräch, statt sie aus der eigenen Norm abzuleiten.",
+		"practice": [
+			{
+				"prompt": "Reducing an individual entirely to one national stereotype is called cultural ___.",
+				"answers": [
+					"essentialism",
+					"stereotyping"
+				],
+				"feedback": "Kultureller Essentialismus übersieht individuelle und situative Faktoren."
+			},
+			{
+				"prompt": "The mentor’s polite phrase You might want to revisit was meant as a clear professional ___.",
+				"answers": [
+					"expectation",
+					"request",
+					"instruction"
+				],
+				"feedback": "Indirekte Formulierungen können im englischsprachigen Arbeitsumfeld verbindliche Erwartungen ausdrücken."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Explain in four sentences what happened in Melbourne without blaming either person, and state one lesson about cultural diversity in teamwork.",
+				"model": "In Melbourne, a misunderstanding arose because the student and her mentor interpreted the same workplace cues differently. Used to more explicit feedback, the student took informal first-name address and polite phrasing as an optional hint, whereas the mentor used indirect politeness to deliver a clear revision request. Neither acted in bad faith; both relied on unspoken habits from their own settings. In diverse teams, asking brief clarifying questions turns different communication styles from a source of friction into a strength.",
+				"criteria": [
+					"Beide Perspektiven werden vorurteilsfrei und ohne Schuldzuweisung erklärt.",
+					"Beobachtbares Verhalten und kulturell geprägte Deutung werden sauber getrennt.",
+					"Ein tragfähiger Gewinn für interkulturelle Teamarbeit wird formuliert."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Reflect in five sentences on why cultural diversity in an international classroom or workplace requires both empathy and shared explicit ground rules.",
+				"model": "Cultural diversity brings different problem-solving habits, historical perspectives and communication norms into a group, which can enrich debates and challenge blind spots. Yet empathy alone is not enough if participants silently guess what politeness, punctuality or critique means to everyone else. Without explicit ground rules, quiet misunderstandings can harden into unfair stereotypes about reliability or respect. Combining genuine curiosity with clear agreements — such as confirming deadlines and feedback norms aloud — allows people to keep their diverse voices while collaborating reliably. Diversity therefore thrives best when respect is paired with transparent communication.",
+				"criteria": [
+					"Sowohl der Mehrwert kultureller Vielfalt als auch mögliche Reibungspunkte sind realistisch abgewogen.",
+					"Die Rolle von Einfühlungsvermögen und expliziten Gesprächsregeln wird schlüssig verknüpft.",
+					"Der Text vermeidet pauschale Kulturklischees."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Von der Beobachtung zur vorurteilsfreien Klärung",
+				"pieces": [
+					{
+						"id": "observe",
+						"label": "Observation",
+						"note": "Halte fest, was konkret gesagt wurde: You might want to revisit slide three."
+					},
+					{
+						"id": "lens",
+						"label": "Own assumption",
+						"note": "Prüfe deine stille Deutung: Habe ich indirekte Höflichkeit als unverbindlich gewertet?"
+					},
+					{
+						"id": "clarify",
+						"label": "Open check",
+						"note": "Eine kurze Rückfrage klärt die Verbindlichkeit ohne Gesichtsverlust."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "lens",
+					"label": "Which step exposes the student’s silent assumption that informal warmth meant optional feedback?",
+					"explanation": "Erst das Prüfen der eigenen Brille zeigt, wo die voreilige Deutung entstand."
+				},
+				{
+					"answer": "clarify",
+					"label": "Which step resolves the gap constructively before the final rehearsal?",
+					"explanation": "Eine sachliche Rückfrage klärt Erwartungen, bevor Frustration entsteht."
+				},
+				{
+					"answer": "observe",
+					"label": "Which step separates the mentor’s actual words from any emotional judgement?",
+					"explanation": "Die neutrale Beobachtung bildet die sachliche Basis für jedes klärende Gespräch."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos13-culture-perspectives",
+		"stage": "intercultural",
+		"title": "Contrast global views and question your own lens",
+		"skill": "Auf der Basis soziokulturellen Orientierungswissens Sichtweisen der eigenen und der Zielkultur zu abstrakten Themen (z. B. Terrorismus, gesellschaftliche Trends, globale Wirtschaftsbeziehungen) vergleichen und die eigene kulturelle Prägung hinterfragen.",
+		"bindings": [
+			"2"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"un-global-issues",
+			"usa-gov",
+			"gov-uk"
+		],
+		"paragraphs": [
+			"Bei abstrakten Themen wie Terrorismusprävention, Datenschutz, Freihandel oder sozialer Sicherung urteilen Gesellschaften nicht im luftleeren Raum. Historische Erfahrungen, Verfassungstraditionen und wirtschaftliche Strukturen prägen, was als selbstverständlich oder bedrohlich gilt.",
+			"Wer etwa deutsche Debatten über staatliche Überwachung mit US-amerikanischen Debatten über nationale Sicherheit und freie Meinungsäußerung vergleicht, erkennt rasch unterschiedliche historische Bezugspunkte: In Deutschland prägen Diktaturerfahrungen ein starkes Grundrecht auf informationelle Selbstbestimmung; in den USA stehen häufig der Schutz der Redefreiheit (First Amendment) neben Sicherheitsdebatten nach dem elften September.",
+			"Der anspruchsvollste Schritt ist Selbstreflexion: Frage dich ausdrücklich, welche deiner eigenen Maßstäbe kulturell geprägt sind — und wo beide Perspektiven voneinander lernen oder an Grenzen stoßen."
+		],
+		"material": "Comparative brief from a transatlantic youth seminar on freedom of speech and counter-extremism online: Participants from Germany emphasised legal bans on hate speech and strict platform takedown duties, citing historical lessons about how unchecked propaganda erodes democracy. Participants from the United States stressed constitutional protection for even offensive speech, warning that giving the state broad power to define harmful ideas could later be abused against dissenters. Both groups shared the same goal — protecting democratic stability — yet disagreed sharply on whether state restriction or unrestricted counter-speech poses the greater risk.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What unites both groups in the transatlantic seminar despite their sharp disagreement?",
+			"answer": "Both want to protect democratic stability, but they weigh state abuse and hate speech differently.",
+			"wrong": [
+				"Neither group cares about how online platforms affect public debate.",
+				"Both agree that governments should ban all controversial opinions."
+			],
+			"explanation": "Der Vergleich zeigt dasselbe Grundziel, aber historisch unterschiedlich gewichtete Risiken."
+		},
+		"takeaway": "Ein tragfähiger Kulturvergleich fragt zuerst nach gemeinsamen Zielen und historischen Erfahrungen — und hinterfragt die eigene Selbstverständlichkeit genauso kritisch wie die fremde.",
+		"practice": [
+			{
+				"prompt": "German participants linked limits on hate speech to historical ___ about propaganda.",
+				"answers": [
+					"lessons",
+					"experiences"
+				],
+				"feedback": "Historische Erfahrungen prägen die deutsche Abwägung zwischen Redefreiheit und Schutz der Menschenwürde."
+			},
+			{
+				"prompt": "US participants warned that broad censorship powers might be abused against political ___.",
+				"answers": [
+					"dissenters",
+					"critics",
+					"opponents"
+				],
+				"feedback": "Die Sorge vor staatlichem Missbrauch gegen Andersdenkende prägt die US-Debatte."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Contrast the German and US perspectives in four to five sentences and identify one assumption from your own perspective that the comparison puts to the test.",
+				"model": "In the seminar, German participants defended legal limits on online hate speech as a necessary safeguard informed by twentieth-century history, whereas US participants prioritising broad free-speech protection feared that state censorship tools could eventually silence legitimate dissent. Both sides aimed to protect democratic resilience, yet each treated a different threat as primary. Reflecting on my own lens, I initially assumed that clear legal bans automatically protect public debate. The US objection forced me to question who defines harmful speech if political majorities change and why independent courts are indispensable in any regulatory model.",
+				"criteria": [
+					"Beide kulturellen Sichtweisen sind differenziert und ohne Karikatur gegenübergestellt.",
+					"Gemeinsames Ziel und unterschiedliche Risikogewichtung werden herausgearbeitet.",
+					"Eine echte Selbstreflexion hinterfragt eine eigene Vorannahme."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Apply the same comparative approach in five sentences to global trade relations: why might a European exporting region and a developing producer country judge carbon border tariffs differently?",
+				"model": "A carbon border tariff can appear fair from a European perspective because it prevents firms from bypassing domestic climate rules by relocating production abroad. From the viewpoint of a developing exporting country, however, the same tariff may feel like a unilateral trade barrier imposed by wealthier economies that historically emitted far more carbon. Both sides may endorse climate action in principle while disagreeing sharply on who bears the transition cost. Questioning the European framing shows that environmental rules can unintentionally deepen global inequality unless paired with technology transfer and fair transition funding. Comparing both lenses therefore clarifies why global economic agreements require negotiated compensation rather than one-sided standards.",
+				"criteria": [
+					"Zwei unterschiedliche weltwirtschaftliche Perspektiven sind sachlich kontrastiert.",
+					"Die eigene europäische Prägung wird ausdrücklich reflektiert und relativiert.",
+					"Ein ausgewogenes Fazit verbindet Klimaschutz mit globaler Fairness."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Kulturvergleich auf drei Ebenen",
+				"pieces": [
+					{
+						"id": "shared",
+						"label": "Shared goal",
+						"note": "Beide Seiten wollen demokratische Stabilität schützen — kein Streit über das Ziel, sondern über das größere Risiko."
+					},
+					{
+						"id": "history",
+						"label": "Historical lens",
+						"note": "Verfassungstraditionen und historische Erfahrungen erklären, welche Gefahr schwerer wiegt."
+					},
+					{
+						"id": "selfcheck",
+						"label": "Question own view",
+						"note": "Prüfe, welche Selbstverständlichkeit deines eigenen Umfelds durch den Vergleich sichtbar wird."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "history",
+					"label": "Which level explains why German and US delegates fear different threats to democracy?",
+					"explanation": "Historische Erfahrungen und Rechtstraditionen formen unterschiedliche Risikoabwägungen."
+				},
+				{
+					"answer": "shared",
+					"label": "Which level prevents turning a policy disagreement into a moral caricature of the other country?",
+					"explanation": "Wer das gemeinsame Grundziel erkennt, argumentiert sachlicher und präziser."
+				},
+				{
+					"answer": "selfcheck",
+					"label": "Which level asks you to test your own automatic assumptions?",
+					"explanation": "Interkulturelle Reife zeigt sich besonders dort, wo du deine eigene kulturelle Brille hinterfragst."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos13-culture-navigation",
+		"stage": "intercultural",
+		"title": "Anticipate and resolve intercultural friction",
+		"skill": "In komplexen interkulturellen Begegnungssituationen flexibel und adressatengerecht kommunizieren, sich in Gesprächspartner hineinversetzen und Missverständnisse antizipieren oder klären.",
+		"bindings": [
+			"2"
+		],
+		"speaking": true,
+		"sourceIds": [
+			"lehrplan",
+			"gov-uk",
+			"australia-gov"
+		],
+		"paragraphs": [
+			"In anspruchsvollen internationalen Meetings, Studienprojekten oder Verhandlungen reicht es nicht, ein Missverständnis erst im Nachhinein zu bemerken. Interkulturell versierte Sprecher antizipieren sensible Punkte — etwa direktes Nein-Sagen, Humor, Zeitverständnis oder Entscheidungswege — und formulieren flexibel.",
+			"Wenn dennoch Spannung entsteht, hilft eine dreistufige Klärung (de-escalation loop): Erstens die eigene Absicht benennen ohne Vorwurf (I want to make sure I did not come across too bluntly), zweitens Raum für die andere Sicht öffnen (How does this look from your team’s side?), drittens das nächste konkrete Vorgehen gemeinsam sichern.",
+			"Entscheidend ist Gesichtswahrung (face-saving) für beide Seiten: Kritisierst du einen Vorschlag sachlich statt die Person, bleibt das Gespräch handlungsfähig."
+		],
+		"material": "Online project call between a Bavarian FOS team and partner students in Manchester and Auckland. During the call, Jonas says bluntly, Your budget section makes no sense and we have to cut half of it tonight. Silence follows on screen. The Auckland lead replies quietly, Perhaps we could revisit the assumptions tomorrow. Jonas realises his blunt phrasing landed as a personal dismissal rather than collaborative editing, and needs to repair the tone immediately without abandoning the real budget concern.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What does the Auckland lead’s quiet reply most likely signal?",
+			"answer": "Polite discomfort and a need to step back from an overly blunt confrontation.",
+			"wrong": [
+				"Enthusiastic agreement to delete half the budget immediately.",
+				"A technical microphone failure unrelated to the conversation."
+			],
+			"explanation": "Die ruhige Vertagung nach Stille signalisiert gekränkte oder angespannte Zurückhaltung, keine Zustimmung."
+		},
+		"takeaway": "Antizipiere heikle Punkte durch sachlich-kooperative Formulierungen — und repariere Reibung sofort über Absichtsklärung, Rückfrage und gemeinsames Weiterarbeiten.",
+		"practice": [
+			{
+				"prompt": "Protecting a partner’s dignity during disagreement is called ___-saving.",
+				"answers": [
+					"face"
+				],
+				"feedback": "Face-saving wahrt den Respekt und hält internationale Zusammenarbeit produktiv."
+			},
+			{
+				"prompt": "Replacing makes no sense with I had trouble following the figures keeps the focus on the ___ rather than the person.",
+				"answers": [
+					"figures",
+					"issue",
+					"task",
+					"budget"
+				],
+				"feedback": "Sachbezogene Ich-Botschaften senken Abwehrhaltung, ohne das Problem zu verschweigen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Speak aloud and write Jonas’s immediate three-to-four-sentence repair in the online call so that he softens the tone, respects the partners and still addresses the budget issue clearly.",
+				"model": "Hold on — I phrased that far too bluntly just now, and I apologise. I appreciate the work your team put into the budget section. What I meant to ask is whether our grant ceiling covers the travel lines, because our local figures only leave room for half that amount. Could we walk through those two items together tomorrow so we find a realistic solution that works for all three schools?",
+				"criteria": [
+					"Die zu schroffe Formulierung wird offen und ohne Ausflüchte zurückgenommen.",
+					"Wertschätzung für die Partnerarbeit wahrt das Gesicht des Teams.",
+					"Das sachliche Budgetproblem bleibt klar benannt und konstruktiv terminiert."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write three preventive communication tips (one to two sentences each) for a new international student project so teams anticipate friction before it happens.",
+				"model": "1) Agree on feedback norms in the first meeting: clarify whether the group prefers direct written comments or brief spoken check-ins before major edits. 2) Frame critique around shared criteria and numbers rather than personal judgement, using phrases such as Could we check how this fits our ceiling? 3) Summarise decisions and next steps in two lines at the end of every call so polite indirectness is never misread as agreement.",
+				"criteria": [
+					"Die drei Tipps setzen präventiv an typischen interkulturellen Reibungspunkten an.",
+					"Konkrete sprachliche oder organisatorische Verfahren sind genannt.",
+					"Der Stil ist klar, flexibel und unmittelbar im Projekt einsetzbar."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Dreischritt zur Klärung interkultureller Reibung",
+				"pieces": [
+					{
+						"id": "intent",
+						"label": "Own your tone",
+						"note": "Benenne offen, wenn deine Formulierung schroffer ankam als gemeint, ohne dich zu rechtfertigen."
+					},
+					{
+						"id": "invite",
+						"label": "Invite their view",
+						"note": "Öffne Raum für die Sicht der Partner und trenne sachliches Problem von der Person."
+					},
+					{
+						"id": "align",
+						"label": "Confirm next step",
+						"note": "Sichere am Ende konkretes Vorgehen und Zeithorizont für alle Seiten."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "align",
+					"label": "Which step makes sure tomorrow’s budget check has a clear shared goal?",
+					"explanation": "Ein verbindlicher nächster Schritt verwandelt Spannung wieder in Zusammenarbeit."
+				},
+				{
+					"answer": "intent",
+					"label": "Which step acknowledges that makes no sense sounded dismissive?",
+					"explanation": "Das offene Zurücknehmen des Tons entspannt die Situation unmittelbar."
+				},
+				{
+					"answer": "invite",
+					"label": "Which step focuses on the grant ceiling and asks to walk through the numbers together?",
+					"explanation": "Sachfrage und Einladung zur Mitarbeit lösen das Problem ohne Gesichtsverlust."
+				}
+			]
+		}
+	}
+]
