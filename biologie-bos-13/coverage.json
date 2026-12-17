@@ -1,0 +1,1345 @@
+{
+  "schema": 1,
+  "checked": "2026-12-17",
+  "curriculum": {
+    "ABU": "https://www.lehrplanplus.bayern.de/fachlehrplan/bos/13/biologie/abu",
+    "GH": "https://www.lehrplanplus.bayern.de/fachlehrplan/bos/13/biologie/g",
+    "S": "https://www.lehrplanplus.bayern.de/fachlehrplan/bos/13/biologie/s"
+  },
+  "curriculum_sha256": {
+    "ABU": "2b0077335af3a04f0bd6b54c35a85cbb740707449a08b195d1103c7db913bd40",
+    "GH": "b7d53691896ccf0ea5b917204e714ea44b20197d8eba4164c4325a68b0714407",
+    "S": "e0d04c4a4848c9e5be10127984b144e0165b2c6a9c434c8772579ba6e9e05062"
+  },
+  "school_type": "bos",
+  "grade": 13,
+  "subject": "biologie",
+  "tracks": {
+    "ABU": "Agrarwirtschaft, Bio- und Umwelttechnologie (Fachlehrplan gültig ab Schuljahr 2019/20)",
+    "GH": "Gesundheit (Fachlehrplan gültig ab Schuljahr 2019/20)",
+    "S": "Sozialwesen (Fachlehrplan gültig ab Schuljahr 2019/20)"
+  },
+  "scope": "Regular grade 13 Biology in ABU, Gesundheit and Sozialwesen. The separate elective Aspekte der Biologie is outside this package.",
+  "learning_areas": {
+    "ABU": [
+      {
+        "lb": 1,
+        "title": "Naturwissenschaftliche Denk- und Arbeitsweisen",
+        "hours": null
+      },
+      {
+        "lb": 2,
+        "title": "Informations- und Steuerungssysteme",
+        "hours": 50
+      },
+      {
+        "lb": 3,
+        "title": "Evolution",
+        "hours": 30
+      },
+      {
+        "lb": 4,
+        "title": "Angewandte Genetik",
+        "hours": 30
+      },
+      {
+        "lb": 5,
+        "title": "Angewandte Ökologie",
+        "hours": 30
+      }
+    ],
+    "GH": [
+      {
+        "lb": 1,
+        "title": "Naturwissenschaftliche Denk- und Arbeitsweisen",
+        "hours": null
+      },
+      {
+        "lb": 2,
+        "title": "Informations- und Steuerungssysteme",
+        "hours": 52
+      },
+      {
+        "lb": 3,
+        "title": "Ökologie",
+        "hours": 32
+      }
+    ],
+    "S": [
+      {
+        "lb": 1,
+        "title": "Naturwissenschaftliche Denk- und Arbeitsweisen",
+        "hours": null
+      },
+      {
+        "lb": 2,
+        "title": "Mechanismen und Belege der Evolution",
+        "hours": 16
+      },
+      {
+        "lb": 3,
+        "title": "Neuro- und Muskelphysiologie",
+        "hours": 26
+      },
+      {
+        "lb": 4,
+        "title": "Immunologie",
+        "hours": 14
+      }
+    ]
+  },
+  "optional_lessons": [],
+  "rows": [
+    {
+      "track": "ABU",
+      "lb": 1,
+      "section": "B13 Lernbereich 1: Naturwissenschaftliche Denk- und Arbeitsweisen",
+      "position": 1,
+      "competence": "wenden Modellvorstellungen auf unbekannte biologische Problemstellungen an und erklären Möglichkeiten und Grenzen dieser ideellen Modelle.",
+      "lessons": [
+        "bb13-modelle-erkenntnisweg"
+      ],
+      "status": "implemented",
+      "evidence": "Ideelle Modelle aus Neurobiologie, Genetik und Ökologie werden auf neue Problemstellungen angewandt und in ihrer Reichweite begrenzt."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "section": "B13 Lernbereich 1: Naturwissenschaftliche Denk- und Arbeitsweisen",
+      "position": 2,
+      "competence": "bereiten komplexe biologische Zusammenhänge unter Verwendung selbst gewählter fachwissenschaftlicher Quellen auf und präsentieren diese dann situations- und adressatengerecht mithilfe vielfältiger Medien. Dabei bewerten sie auf der Basis ihres erworbenen Wissens verschiedene Internetquellen im Hinblick auf Zuverlässigkeit und Eignung.",
+      "lessons": [
+        "bb13-experiment-quellen-daten"
+      ],
+      "status": "supported",
+      "evidence": "Kriterien für verlässliche Fach- und Internetquellen sowie adressatengerechte Darstellungsformen werden systematisch geübt.",
+      "in_class": "Die freie Literaturrecherche und mediengestützte Präsentation vor der Klasse erfolgen im Unterricht."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "section": "B13 Lernbereich 1: Naturwissenschaftliche Denk- und Arbeitsweisen",
+      "position": 3,
+      "competence": "führen selbst geplante Untersuchungen und Experimente durch und dokumentieren die Ergebnisse unter Bezug auf entsprechende biologische Fachliteratur. In konstruktiver Diskussion mit den Mitschülern gelangen sie zu einer soliden Bewertung von Untersuchungsdesign und fachlicher Relevanz.",
+      "lessons": [
+        "bb13-experiment-quellen-daten"
+      ],
+      "status": "supported",
+      "evidence": "Versuchsplanung, Variablenkontrolle, Fehleranalyse und fachliteraturgestützte Auswertung werden im Labor-Modell trainiert.",
+      "in_class": "Die reale Durchführung selbst geplanter Experimente und die konstruktive Diskussion im Plenum bleiben im Fachunterricht."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "section": "B13 Lernbereich 1: Naturwissenschaftliche Denk- und Arbeitsweisen",
+      "position": 4,
+      "competence": "erläutern die Grenzen des im Rahmen eines naturwissenschaftlichen Erkenntniswegs gewonnenen Wissens und entwickeln alternative Lösungsstrategien zur Beantwortung aktueller biologischer Fragestellungen.",
+      "lessons": [
+        "bb13-modelle-erkenntnisweg"
+      ],
+      "status": "implemented",
+      "evidence": "Wissenschaftstheoretische Grenzen, Falsifizierbarkeit und alternative Lösungsstrategien werden an aktuellen biologischen Fragestellungen erarbeitet."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "section": "B13 Lernbereich 1: Naturwissenschaftliche Denk- und Arbeitsweisen",
+      "position": 5,
+      "competence": "erklären die Beeinflussung der Entwicklung und Bewertung naturwissenschaftlicher Erkenntnisse und Anwendungen durch soziale, kulturelle und politische Aspekte.",
+      "lessons": [
+        "bb13-ethik-bewertung-praxis"
+      ],
+      "status": "implemented",
+      "evidence": "Historische und moderne Fallbeispiele zeigen soziale, kulturelle und politische Einflüsse auf Forschung und Anwendung."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "section": "B13 Lernbereich 1: Naturwissenschaftliche Denk- und Arbeitsweisen",
+      "position": 6,
+      "competence": "bewerten biologisch-technologische Entwicklungen auf Basis fachwissenschaftlicher Erkenntnisse und eines Wertesystems.",
+      "lessons": [
+        "bb13-ethik-bewertung-praxis",
+        "bb13-gentechnik-verfahren",
+        "bb13-stammzellen-gentherapie"
+      ],
+      "status": "implemented",
+      "evidence": "Systematische ethische Entscheidungsfindung mit Perspektivenwechsel und Dilemma-Analyse wird auf Biotechnologie und Medizin angewandt."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "section": "B13 Lernbereich 1: Naturwissenschaftliche Denk- und Arbeitsweisen",
+      "position": 7,
+      "competence": "nutzen ihren in der fachpraktischen Ausbildung erworbenen Einblick in die betriebliche Situation, um biologische Fragestellungen über die theoretischen Zusammenhänge hinausgehend zu diskutieren und entwickeln daraus eine eigene differenzierte Haltung in sozialen und gesellschaftlichen Fragen.",
+      "lessons": [
+        "bb13-ethik-bewertung-praxis"
+      ],
+      "status": "supported",
+      "evidence": "Praxisnahe Fallbeispiele aus Agrar-, Labor- und Umweltbetrieben verbinden Theorie mit gesellschaftlicher Urteilsbildung.",
+      "in_class": "Die Reflexion eigener betrieblicher Erfahrungen aus der fachpraktischen Ausbildung findet im Unterrichtsgespräch statt."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "section": "B13 Lernbereich 2: Informations- und Steuerungssysteme",
+      "position": 1,
+      "competence": "skizzieren den Aufbau eines Neurons und stellen die Besonderheiten dieses spezialisierten Zelltyps in einen Struktur-Funktions-Zusammenhang.",
+      "lessons": [
+        "bb13-neuron-ruhepotenzial"
+      ],
+      "status": "implemented",
+      "evidence": "Aufbau eines Neurons (Dendriten, Soma, Axonhügel, Axon, Myelinscheide, Endknöpfchen) wird konsequent im Struktur-Funktions-Zusammenhang erklärt."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "section": "B13 Lernbereich 2: Informations- und Steuerungssysteme",
+      "position": 2,
+      "competence": "leiten die Ausbildung des Ruhepotenzials an der Biomembran als Folge unterschiedlicher Membranpermeabilitäten und Ionenkonzentrationen ab und erklären, warum zur Aufrechterhaltung des Ruhepotenzials Energie aufgewendet werden muss.",
+      "lessons": [
+        "bb13-neuron-ruhepotenzial"
+      ],
+      "status": "implemented",
+      "evidence": "Entstehung des Ruhepotenzials durch selektive K⁺-Permeabilität, Konzentrationsgefälle und ATP-abhängige Na⁺/K⁺-Pumpe wird im Modell abgeleitet."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "section": "B13 Lernbereich 2: Informations- und Steuerungssysteme",
+      "position": 3,
+      "competence": "beschreiben und erklären das Aktionspotenzial als eine Abfolge lokaler Potenzialänderungen, die nach einer überschwelligen Depolarisation der Axonmembran auftreten und auf sich verändernden Membranpermeabilitäten beruhen.",
+      "lessons": [
+        "bb13-aktionspotenzial-codierung"
+      ],
+      "status": "implemented",
+      "evidence": "Depolarisation, Schwellenwert, spannungsgesteuerte Na⁺- und K⁺-Kanäle, Re- und Hyperpolarisation sowie Refraktärphase werden interaktiv gesteuert."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "section": "B13 Lernbereich 2: Informations- und Steuerungssysteme",
+      "position": 4,
+      "competence": "beschreiben den Einfluss der Reizintensität und -dauer auf die Frequenz der Aktionspotenziale und erklären so das Prinzip der Codierung der Reizstärke.",
+      "lessons": [
+        "bb13-aktionspotenzial-codierung"
+      ],
+      "status": "implemented",
+      "evidence": "Alles-oder-nichts-Prinzip, Frequenzcodierung der Reizintensität und Reizadaptation werden im Aktionspotenzial-Modell quantitativ untersucht."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "section": "B13 Lernbereich 2: Informations- und Steuerungssysteme",
+      "position": 5,
+      "competence": "beschreiben und vergleichen die Weiterleitung der Aktionspotenziale an verschiedenen Nervenfasern, um die unterschiedliche Leistungsfähigkeit von Nervensystemen bzw. Axontypen zu erklären.",
+      "lessons": [
+        "bb13-erregungsleitung"
+      ],
+      "status": "implemented",
+      "evidence": "Kontinuierliche und saltatorische Erregungsleitung sowie der Einfluss von Myelinisierung und Axondurchmesser werden verglichen und berechnet."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "section": "B13 Lernbereich 2: Informations- und Steuerungssysteme",
+      "position": 6,
+      "competence": "erklären die hohe Leistungsfähigkeit des Nervensystems, indem sie aus den Vorgängen bei der Informationsübertragung an chemischen Synapsen Möglichkeiten ableiten, unterschiedliche Informationen miteinander zu verrechnen. Sie zeigen auf, wie zugeführte Substanzen an der Synapse die Arbeit des Nervensystems beeinflussen.",
+      "lessons": [
+        "bb13-synapse-verrechnung",
+        "bb13-neurotoxine-sucht"
+      ],
+      "status": "implemented",
+      "evidence": "Chemische Synapsen, räumliche/zeitliche Summation von EPSP und IPSP sowie die Wirkung von Synapsengiften, Medikamenten und Suchtmitteln werden analysiert."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "section": "B13 Lernbereich 2: Informations- und Steuerungssysteme",
+      "position": 7,
+      "competence": "beschreiben eine Reiz-Reaktions-Verknüpfung und erklären am Beispiel der Lichtsinneszellen des Auges molekulare und neuronale Vorgänge, die eine optische Wahrnehmung ermöglichen und optimieren.",
+      "lessons": [
+        "bb13-sinne-reiz-reaktion",
+        "bb13-auge-phototransduktion"
+      ],
+      "status": "implemented",
+      "evidence": "Reiz-Reaktions-Schema, Netzhautbau, Phototransduktion in Stäbchen/Zapfen und laterale Hemmung zur Kontrastverstärkung werden modelliert."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "section": "B13 Lernbereich 2: Informations- und Steuerungssysteme",
+      "position": 8,
+      "competence": "beschreiben den Aufbau des menschlichen Nervensystems und ordnen den einzelnen Abschnitten ihre typischen Funktionsbereiche zu.",
+      "lessons": [
+        "bb13-nervensystem-gliederung"
+      ],
+      "status": "implemented",
+      "evidence": "ZNS (fünf Gehirnabschnitte und Rückenmark), PNS (Afferenzen, Efferenzen, monosynaptischer Reflex) und vegetatives NS werden funktionell zugeordnet."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "section": "B13 Lernbereich 2: Informations- und Steuerungssysteme",
+      "position": 9,
+      "competence": "beschreiben mithilfe von Modellvorstellungen den Wirkungsmechanismus von Hormonen und deren Bedeutung für die Informationsübertragung in Organismen, speziell im menschlichen Körper. Dabei berücksichtigen sie auch die hierarchische Gliederung des Hormonsystems und die Anknüpfungspunkte zum Nervensystem.",
+      "lessons": [
+        "bb13-hormone-hierarchie"
+      ],
+      "status": "implemented",
+      "evidence": "Schlüssel-Schloss-Wirkprinzip von Hormonen, Vergleich mit dem Nervensystem, Ethen bei Pflanzen und Hypothalamus-Hypophysen-Achse werden erklärt."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "section": "B13 Lernbereich 2: Informations- und Steuerungssysteme",
+      "position": 10,
+      "competence": "erläutern die Notwendigkeit von Regulationsvorgängen im Hormonsystem am Beispiel des Blutzuckerspiegels und erklären den Zusammenhang zwischen Lebensgewohnheiten, Veranlagung und dem Auftreten von Diabetes.",
+      "lessons": [
+        "bb13-blutzucker-schilddruese"
+      ],
+      "status": "implemented",
+      "evidence": "Blutzucker-Regelkreis mit Insulin und Glukagon sowie Ursachen und Prävention von Diabetes Typ 1 und Typ 2 werden im Regelkreis-Labor gesteuert."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "section": "B13 Lernbereich 2: Informations- und Steuerungssysteme",
+      "position": 11,
+      "competence": "beschreiben am Beispiel der Schilddrüse medizinisch relevante Fehlfunktionen des Hormonsystems.",
+      "lessons": [
+        "bb13-blutzucker-schilddruese"
+      ],
+      "status": "implemented",
+      "evidence": "Hierarchische Schilddrüsenregulation (TRH, TSH, Thyroxin) sowie Über- und Unterfunktion als Fehlfunktionen des Hormonsystems werden erläutert."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "section": "B13 Lernbereich 2: Informations- und Steuerungssysteme",
+      "position": 12,
+      "competence": "erklären Ursachen und Symptome von Disstress als Folge des Zusammenspiels von Umwelt, Nerven- und Hormonsystem und leiten daraus Verhaltensregeln zur Stressvermeidung ab.",
+      "lessons": [
+        "bb13-disstress-regulation"
+      ],
+      "status": "implemented",
+      "evidence": "Kurz- und langfristige Stressachse (Sympathikus/Adrenalin und Cortisol), Symptome von Disstress und Strategien zur Stressbewältigung werden verknüpft."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "section": "B13 Lernbereich 3: Evolution",
+      "position": 1,
+      "competence": "ordnen unter Verwendung charakteristischer Merkmale (z. B. Zellkern, Vielzelligkeit, Chorda dorsalis) Lebewesen bestimmten taxonomischen Gruppen zu. Sie interpretieren Stammbäume als Ergebnis einer sich kontinuierlich weiterentwickelnden Forschungsarbeit.",
+      "lessons": [
+        "bb13-systematik-theorien"
+      ],
+      "status": "implemented",
+      "evidence": "Lebewesen werden anhand charakteristischer Merkmale systematischen Gruppen zugeordnet und Stammbäume als forschungsoffene Hypothesen gedeutet."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "section": "B13 Lernbereich 3: Evolution",
+      "position": 2,
+      "competence": "erklären historisch bedeutende Evolutionstheorien (u. a. Haeckel, Lamarck) und ordnen sie in den geschichtlichen Kontext ein.",
+      "lessons": [
+        "bb13-systematik-theorien"
+      ],
+      "status": "implemented",
+      "evidence": "Historische Evolutionstheorien von Lamarck, Darwin und Haeckel werden im zeitgeschichtlichen Kontext verglichen und bewertet."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "section": "B13 Lernbereich 3: Evolution",
+      "position": 3,
+      "competence": "beschreiben verschiedenartige Methoden der Evolutionsforschung und bewerten diese im Hinblick auf ihre Aussagekraft und Anwendbarkeit.",
+      "lessons": [
+        "bb13-evolutionsbelege-anatomie",
+        "bb13-molekulare-stammbaeume"
+      ],
+      "status": "implemented",
+      "evidence": "Morphologische, entwicklungsbiologische, paläontologische und molekularbiologische Methoden der Evolutionsforschung werden nach Aussagekraft bewertet."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "section": "B13 Lernbereich 3: Evolution",
+      "position": 4,
+      "competence": "leiten aus Merkmalsvergleichen Verwandtschaftsverhältnisse ab und erstellen entsprechende Diagramme und Stammbäume.",
+      "lessons": [
+        "bb13-molekulare-stammbaeume"
+      ],
+      "status": "implemented",
+      "evidence": "Aus Merkmals- und Sequenzvergleichen werden Verwandtschaftsgrade abgeleitet und Kladogramme sowie Stammbäume konstruiert."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "section": "B13 Lernbereich 3: Evolution",
+      "position": 5,
+      "competence": "begründen die genetische Variabilität innerhalb einer Population als Grundvoraussetzung für das Stattfinden von Evolution und erklären den Wandel und die Entstehung von Arten mithilfe der erweiterten Evolutionstheorie.",
+      "lessons": [
+        "bb13-synthetische-artbildung"
+      ],
+      "status": "implemented",
+      "evidence": "Mutation, Rekombination, natürliche und sexuelle Selektion, Gendrift, Isolation und adaptive Radiation erklären Artwandel und Artbildung im Modell."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "section": "B13 Lernbereich 3: Evolution",
+      "position": 6,
+      "competence": "wenden die Hardy-Weinberg-Gleichung auf die Allelverteilung an und differenzieren zwischen idealen und realen Populationen.",
+      "lessons": [
+        "bb13-hardy-weinberg"
+      ],
+      "status": "implemented",
+      "evidence": "Allel- und Genotyphäufigkeiten nach Hardy-Weinberg werden im Populationsmodell berechnet und gegen reale Populationen unter Selektion abgegrenzt."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "section": "B13 Lernbereich 3: Evolution",
+      "position": 7,
+      "competence": "beschreiben verschiedene Verhaltensphänomene im Tierreich und nutzen für die Interpretation sowohl ultimate als auch proximate Erklärungsansätze.",
+      "lessons": [
+        "bb13-verhalten-soziobiologie"
+      ],
+      "status": "implemented",
+      "evidence": "Tierische Verhaltensweisen, Signalfälschung (Mimikry, Mimese, Pheromonfallen) werden proximat und ultimat interpretiert."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "section": "B13 Lernbereich 3: Evolution",
+      "position": 8,
+      "competence": "analysieren die Struktur sozialer Gruppierungen unter soziobiologischen Aspekten, indem sie soziale Verhaltensweisen wie Altruismus und Aggressionskontrolle durch deren Anpassungswert begründen. Davon ausgehend bewerten sie Haltungsformen von Nutz- und Wildtieren.",
+      "lessons": [
+        "bb13-verhalten-soziobiologie"
+      ],
+      "status": "implemented",
+      "evidence": "Altruismus im Bienenstaat (Verwandtenselektion), Aggressionskontrolle und artgerechte Haltungsformen von Nutz- und Wildtieren werden soziobiologisch bewertet."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "section": "B13 Lernbereich 3: Evolution",
+      "position": 9,
+      "competence": "skizzieren den Verlauf der Evolution des Menschen, vergleichen verschiedene Hominiden bezüglich ihrer Körpermerkmale und leiten daraus die Einordnung des Menschen in das natürliche System ab.",
+      "lessons": [
+        "bb13-evolution-mensch"
+      ],
+      "status": "implemented",
+      "evidence": "Körpermerkmale von Menschenaffe, Australopithecus und Homo sapiens werden verglichen und phylogenetisch ins natürliche System eingeordnet."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "section": "B13 Lernbereich 3: Evolution",
+      "position": 10,
+      "competence": "entwerfen Hypothesen zur Entwicklung des aufrechten Ganges und dessen Bedeutung für die Entwicklung des Menschen. Davon ausgehend reflektieren sie die eigene Stellung in der Natur als Ergebnis eines vielfältigen, nach wie vor aktiven Evolutionsprozesses.",
+      "lessons": [
+        "bb13-evolution-mensch"
+      ],
+      "status": "implemented",
+      "evidence": "Hypothesen zur Bipedie, anatomische Anpassungen und die Rolle kultureller Evolution (Werkzeuggebrauch, Sprache) werden reflektiert."
+    },
+    {
+      "track": "ABU",
+      "lb": 4,
+      "section": "B13 Lernbereich 4: Angewandte Genetik",
+      "position": 1,
+      "competence": "erläutern an aktuellen Beispielen aus Medizin und Agrarwirtschaft verschiedene Verfahren zur Herstellung gentechnisch veränderter Organismen und bewerten deren ökologische, wirtschaftliche und gesellschaftliche Auswirkungen, auch unter Berücksichtigung einschlägiger gesetzlicher Regelungen.",
+      "lessons": [
+        "bb13-gentechnik-verfahren"
+      ],
+      "status": "implemented",
+      "evidence": "Restriktionsenzyme, Vektoren, Gentransfermethoden sowie Insulinproduktion und Herbizidresistenz werden unter GenTG und gesellschaftlichen Kriterien bewertet."
+    },
+    {
+      "track": "ABU",
+      "lb": 4,
+      "section": "B13 Lernbereich 4: Angewandte Genetik",
+      "position": 2,
+      "competence": "vergleichen den technischen Prozess der Polymerase-Kettenreaktion mit dem natürlichen Prozess der DNA-Replikation.",
+      "lessons": [
+        "bb13-pcr-gelelektrophorese"
+      ],
+      "status": "implemented",
+      "evidence": "PCR-Zyklen (Denaturierung, Hybridisierung, Elongation mit Taq-Polymerase) werden systematisch mit der natürlichen DNA-Replikation verglichen."
+    },
+    {
+      "track": "ABU",
+      "lb": 4,
+      "section": "B13 Lernbereich 4: Angewandte Genetik",
+      "position": 3,
+      "competence": "erläutern und bewerten Verfahren der DNA-Analytik und diagnostische Methoden zur Bestimmung von Erbkrankheiten unter aktuellen medizinischen, ethischen und gesellschaftlichen Gesichtspunkten.",
+      "lessons": [
+        "bb13-pcr-gelelektrophorese",
+        "bb13-dna-analytik-diagnostik"
+      ],
+      "status": "implemented",
+      "evidence": "Gelelektrophorese, genetischer Fingerabdruck, Blotting, DNA-Chips sowie Pränatal- und Präimplantationsdiagnostik werden unter dem GenDG bewertet."
+    },
+    {
+      "track": "ABU",
+      "lb": 4,
+      "section": "B13 Lernbereich 4: Angewandte Genetik",
+      "position": 4,
+      "competence": "bewerten die Bedeutung von Stammzellen für Forschung und medizinische Anwendungen aus ethischer Sicht.",
+      "lessons": [
+        "bb13-stammzellen-gentherapie"
+      ],
+      "status": "implemented",
+      "evidence": "Embryonale, adulte und induzierte pluripotente Stammzellen sowie somatische Gentherapie werden medizinisch und ethisch abgewogen."
+    },
+    {
+      "track": "ABU",
+      "lb": 4,
+      "section": "B13 Lernbereich 4: Angewandte Genetik",
+      "position": 5,
+      "competence": "erörtern Ursachen und Einflüsse epigenetischer Modifikationen auf Gene und damit auf evolutive Vorgänge.",
+      "lessons": [
+        "bb13-epigenetik"
+      ],
+      "status": "implemented",
+      "evidence": "DNA-Methylierung, Histon-Modifikationen, Zwillingsforschung und mögliche evolutive Bedeutung epigenetischer Prägungen werden im Modell untersucht."
+    },
+    {
+      "track": "ABU",
+      "lb": 5,
+      "section": "B13 Lernbereich 5: Angewandte Ökologie",
+      "position": 1,
+      "competence": "vergleichen wirtschaftliche Nutzungsformen mitteleuropäischer Wälder und bewerten diese im Hinblick auf Bodengesundheit und Artenvielfalt.",
+      "lessons": [
+        "bb13-waldnutzung-ellenberg"
+      ],
+      "status": "implemented",
+      "evidence": "Monokultur, Dauerwald und Plenterwald werden hinsichtlich Bodengesundheit, Stabilität und Artenvielfalt verglichen."
+    },
+    {
+      "track": "ABU",
+      "lb": 5,
+      "section": "B13 Lernbereich 5: Angewandte Ökologie",
+      "position": 2,
+      "competence": "stellen die Standortansprüche wichtiger mitteleuropäischer Baumarten auf Grundlage der Zeigerwerte nach Ellenberg dar und bewerten die Baumartenzusammensetzung von Wirtschaftswäldern unter synökologischen Gesichtspunkten.",
+      "lessons": [
+        "bb13-waldnutzung-ellenberg"
+      ],
+      "status": "implemented",
+      "evidence": "Standortansprüche und Konkurrenzverhalten von Rotbuche, Rotfichte, Weißtanne und Stieleiche werden mit Ellenberg-Zeigerwerten modelliert."
+    },
+    {
+      "track": "ABU",
+      "lb": 5,
+      "section": "B13 Lernbereich 5: Angewandte Ökologie",
+      "position": 3,
+      "competence": "deuten Schadensbilder heimischer Bäume, wie Kronenverlichtung, Storchennest- oder Lamettasyndrom, als Folgen von Schadstoffimmissionen. Sie zeigen Zusammenhänge zwischen Schäden durch Wildverbiss und der Wilddichte sowie zwischen Insektenkalamitäten und der Waldstruktur auf.",
+      "lessons": [
+        "bb13-waldnutzung-ellenberg"
+      ],
+      "status": "implemented",
+      "evidence": "Schadensbilder wie Kronenverlichtung, Storchennest- und Lamettasyndrom werden mit Immissionen, Wildverbiss und Borkenkäferkalamitäten verknüpft."
+    },
+    {
+      "track": "ABU",
+      "lb": 5,
+      "section": "B13 Lernbereich 5: Angewandte Ökologie",
+      "position": 4,
+      "competence": "beschreiben den Aufbau der Atmosphäre und stellen den natürlichen Ozonkreislauf in der Stratosphäre dar. Ausgehend von der schützenden Wirkung der Ozonschicht für die Biosphäre formulieren sie die dem Abbau zugrunde liegenden chemischen Vorgänge und erörtern die negativen Folgen ozonzerstörender Prozesse anthropogener Emissionen.",
+      "lessons": [
+        "bb13-ozonschicht-luftschadstoffe"
+      ],
+      "status": "implemented",
+      "evidence": "Atmosphärenaufbau, stratosphärischer Ozonkreislauf, FCKW-Radikalkettenabbau und UV-Folgen werden im Atmosphären-Labor modelliert."
+    },
+    {
+      "track": "ABU",
+      "lb": 5,
+      "section": "B13 Lernbereich 5: Angewandte Ökologie",
+      "position": 5,
+      "competence": "bestimmen experimentell physikalische und chemische Parameter der Gewässerqualität und ermitteln die Einflüsse auf diese Parameter. Sie setzen rechnerisch den BSB5-Wert zum Einwohnergleichwert in Beziehung und bewerten die ökologischen Folgen der Gewässerbelastung.",
+      "lessons": [
+        "bb13-gewaesserguete-saprobien"
+      ],
+      "status": "supported",
+      "evidence": "Physikalische/chemische Gewässerparameter sowie BSB5-Wert und Einwohnergleichwert (EGW) werden im Gewässer-Labor rechnerisch ausgewertet.",
+      "in_class": "Die reale experimentelle Bestimmung von Temperatur, O₂, pH, Leitfähigkeit und BSB5 erfolgt an Gewässerproben im Labor und Freiland."
+    },
+    {
+      "track": "ABU",
+      "lb": 5,
+      "section": "B13 Lernbereich 5: Angewandte Ökologie",
+      "position": 6,
+      "competence": "bestimmen Organismen eines Fließgewässers, leiten ihre Bedeutung als Bioindikatoren im Saprobienindex ab, ordnen auf dieser Grundlage Gewässergüteklassen zu und stellen die Bedeutung der Selbstreinigungskraft von Gewässern dar.",
+      "lessons": [
+        "bb13-gewaesserguete-saprobien"
+      ],
+      "status": "supported",
+      "evidence": "Indikatororganismen, Saprobienindex, Gewässergüteklassen und Selbstreinigungskraft werden im Modell und an Falldaten geübt.",
+      "in_class": "Das eigenständige Aufsammeln und Bestimmen lebender Fließgewässerorganismen geschieht bei der Gewässerexkursion."
+    },
+    {
+      "track": "ABU",
+      "lb": 5,
+      "section": "B13 Lernbereich 5: Angewandte Ökologie",
+      "position": 7,
+      "competence": "charakterisieren den ökologischen Zustand von Fließgewässern, indem sie Gewässergütekarten auswerten.",
+      "lessons": [
+        "bb13-gewaesserguete-saprobien"
+      ],
+      "status": "implemented",
+      "evidence": "Gewässergütekarten und Längsschnittprofile mit Einleiterquellen werden ausgewertet, um den ökologischen Zustand zu charakterisieren."
+    },
+    {
+      "track": "ABU",
+      "lb": 5,
+      "section": "B13 Lernbereich 5: Angewandte Ökologie",
+      "position": 8,
+      "competence": "leiten in Kenntnis der gegenseitigen Abhängigkeiten physikalischer, chemischer und biologischer Parameter der Gewässerqualität verschiedene Vorbeugemaßnahmen seitens der Landwirtschaft zur Gewässerreinhaltung ab.",
+      "lessons": [
+        "bb13-landbau-gewaesserschutz"
+      ],
+      "status": "implemented",
+      "evidence": "Aus den Wechselwirkungen der Gewässerparameter werden landwirtschaftliche Vorbeugemaßnahmen wie Gewässerrandstreifen, Erosionsschutz und bedarfsgerechte Düngung abgeleitet."
+    },
+    {
+      "track": "ABU",
+      "lb": 5,
+      "section": "B13 Lernbereich 5: Angewandte Ökologie",
+      "position": 9,
+      "competence": "bewerten unter Berücksichtigung gesetzlicher Grundlagen Maßnahmen für den vorbeugenden Gewässerschutz.",
+      "lessons": [
+        "bb13-landbau-gewaesserschutz"
+      ],
+      "status": "implemented",
+      "evidence": "Vorbeugender Gewässerschutz wird auf Basis von Wasserhaushaltsgesetz (WHG), Düngeverordnung (DüV) und Naturschutzrecht bewertet."
+    },
+    {
+      "track": "ABU",
+      "lb": 5,
+      "section": "B13 Lernbereich 5: Angewandte Ökologie",
+      "position": 10,
+      "competence": "beschreiben Methoden des ökologischen Landbaus (z. B. Leguminosendüngung, Fruchtfolge) und vergleichen sie mit konventioneller Landwirtschaft. Sie erkennen dabei die Notwendigkeit nachhaltiger Bewirtschaftungsformen.",
+      "lessons": [
+        "bb13-landbau-gewaesserschutz"
+      ],
+      "status": "implemented",
+      "evidence": "Ökologischer Landbau (weite Fruchtfolge, Leguminosen, Gründüngung, geschlossene Kreisläufe) wird mit konventioneller Landwirtschaft verglichen."
+    },
+    {
+      "track": "ABU",
+      "lb": 5,
+      "section": "B13 Lernbereich 5: Angewandte Ökologie",
+      "position": 11,
+      "competence": "erklären auf der Grundlage von Messdaten Belastungen von Grundwasser und Luft durch fehlerhaften Einsatz von Düngemitteln, Pflanzenschutzmitteln sowie intensiver Tierhaltung. Ausgehend davon entwickeln sie Handlungsoptionen für eine verantwortungsvolle und umweltverträgliche Praxis.",
+      "lessons": [
+        "bb13-landbau-gewaesserschutz"
+      ],
+      "status": "implemented",
+      "evidence": "Messdaten zu Nitrat im Grundwasser, Ammoniak- und Methanemissionen sowie Pflanzenschutzmitteln werden ausgewertet und Handlungsoptionen entwickelt."
+    },
+    {
+      "track": "ABU",
+      "lb": 5,
+      "section": "B13 Lernbereich 5: Angewandte Ökologie",
+      "position": 12,
+      "competence": "charakterisieren die Ökofaktoren anthropogener Lebensräume, leiten daraus ihren Artenreichtum und daher ihre Schutzwürdigkeit und Bedeutung als Rückzugsgebiete seltener Tier- und Pflanzenarten ab.",
+      "lessons": [
+        "bb13-neobiota-lebensraeume"
+      ],
+      "status": "implemented",
+      "evidence": "Ökofaktoren anthropogener Lebensräume wie extensiver Feuchtwiesen und Streuobstwiesen erklären ihren Artenreichtum und ihre Schutzwürdigkeit."
+    },
+    {
+      "track": "ABU",
+      "lb": 5,
+      "section": "B13 Lernbereich 5: Angewandte Ökologie",
+      "position": 13,
+      "competence": "beschreiben die Verbreitung invasiver Pflanzen- und Tierarten, um deren Einfluss auf heimische Ökosysteme zu bewerten.",
+      "lessons": [
+        "bb13-neobiota-lebensraeume"
+      ],
+      "status": "implemented",
+      "evidence": "Ausbreitungswege und ökologische Folgen invasiver Arten (z. B. Drüsiges Springkraut, Kamberkrebs) auf heimische Ökosysteme werden bewertet."
+    },
+    {
+      "track": "GH",
+      "lb": 1,
+      "section": "B13 Lernbereich 1: Naturwissenschaftliche Denk- und Arbeitsweisen",
+      "position": 1,
+      "competence": "wenden Modellvorstellungen auf unbekannte biologische Problemstellungen an und erklären Möglichkeiten und Grenzen dieser ideellen Modelle.",
+      "lessons": [
+        "bb13-modelle-erkenntnisweg"
+      ],
+      "status": "implemented",
+      "evidence": "Ideelle Modelle wie ökologische Nische, Membran- und Regelkreismodelle werden auf unbekannte Problemstellungen übertragen und kritisch abgegrenzt."
+    },
+    {
+      "track": "GH",
+      "lb": 1,
+      "section": "B13 Lernbereich 1: Naturwissenschaftliche Denk- und Arbeitsweisen",
+      "position": 2,
+      "competence": "führen selbstgeplante Untersuchungen und Experimente durch und dokumentieren die Ergebnisse unter Bezug auf entsprechende biologische Fachliteratur. In konstruktiver Diskussion mit den Mitschülerinnen und Mitschülern gelangen sie zu einer soliden Bewertung von Untersuchungsdesign und fachlicher Relevanz.",
+      "lessons": [
+        "bb13-experiment-quellen-daten"
+      ],
+      "status": "supported",
+      "evidence": "Hypothesengeleitete Versuchsplanung, Verifizierbarkeit, Testkriterien und Dokumentation werden im Design-Labor eingeübt.",
+      "in_class": "Die eigenständige Durchführung geplanter Experimente und die Diskussion mit Mitschülerinnen und Mitschülern erfolgen im Fachunterricht."
+    },
+    {
+      "track": "GH",
+      "lb": 1,
+      "section": "B13 Lernbereich 1: Naturwissenschaftliche Denk- und Arbeitsweisen",
+      "position": 3,
+      "competence": "führen praktische Untersuchungen an Geweben und ausgewählten tierischen Organen durch, wobei sie selbst eine respektvolle Haltung gegenüber allem Lebendigen zeigen und reflektieren.",
+      "lessons": [
+        "bb13-ethik-bewertung-praxis",
+        "bb13-auge-phototransduktion"
+      ],
+      "status": "supported",
+      "evidence": "Anatomische Vorbereitung und ethische Reflexion einer respektvollen Haltung gegenüber Lebewesen begleiten die Organuntersuchung.",
+      "in_class": "Die reale praktische Untersuchung an Geweben und tierischen Organen erfolgt im Fachraum unter Anleitung der Lehrkraft."
+    },
+    {
+      "track": "GH",
+      "lb": 1,
+      "section": "B13 Lernbereich 1: Naturwissenschaftliche Denk- und Arbeitsweisen",
+      "position": 4,
+      "competence": "bereiten komplexe biologische Zusammenhänge unter Verwendung wissenschaftlicher Quellen auf und präsentieren diese in fachspezifischer Darstellungsform mit verschiedenartigen Medien. Dabei bewerten sie auf der Basis ihres erworbenen Wissens verschiedene Internetquellen im Hinblick auf Zuverlässigkeit und Eignung.",
+      "lessons": [
+        "bb13-experiment-quellen-daten"
+      ],
+      "status": "supported",
+      "evidence": "Auswahl und Prüfung wissenschaftlicher Literatur und Internetquellen sowie Flussdiagramme und Concept-Maps werden trainiert.",
+      "in_class": "Die eigenständige Aufbereitung und mediengestützte Präsentation im Plenum finden im Unterricht statt."
+    },
+    {
+      "track": "GH",
+      "lb": 1,
+      "section": "B13 Lernbereich 1: Naturwissenschaftliche Denk- und Arbeitsweisen",
+      "position": 5,
+      "competence": "wenden einfache taxonomische Konzepte an, um verschiedene Organismengruppen (Heilpflanzen, Parasiten) zu klassifizieren.",
+      "lessons": [
+        "bb13-experiment-quellen-daten",
+        "bb13-heilpflanzen-systematik",
+        "bb13-biotik-parasiten"
+      ],
+      "status": "implemented",
+      "evidence": "Binäre Nomenklatur und taxonomische Konzepte werden gezielt auf Heilpflanzenfamilien und humanpathogene Parasiten angewandt."
+    },
+    {
+      "track": "GH",
+      "lb": 1,
+      "section": "B13 Lernbereich 1: Naturwissenschaftliche Denk- und Arbeitsweisen",
+      "position": 6,
+      "competence": "interpretieren und bewerten gesundheitsrelevante Informationen, um gezielt gesundheitsfördernde Faktoren positiv zu beeinflussen.",
+      "lessons": [
+        "bb13-ethik-bewertung-praxis",
+        "bb13-disstress-regulation"
+      ],
+      "status": "implemented",
+      "evidence": "Gesundheitsinformationen zu Hormonstatus, Stresssymptomen und Infektionsverläufen werden fachlich interpretiert und für Gesundheitsförderung genutzt."
+    },
+    {
+      "track": "GH",
+      "lb": 1,
+      "section": "B13 Lernbereich 1: Naturwissenschaftliche Denk- und Arbeitsweisen",
+      "position": 7,
+      "competence": "erklären für medizinische Fragen die Grenzen des im Rahmen eines naturwissenschaftlichen Erkenntniswegs gewonnenen Wissens und setzen sich dabei kritisch und verantwortungsorientiert mit den Bedürfnissen der Menschen im Spannungsfeld zwischen Individuum und Gesellschaft auseinander.",
+      "lessons": [
+        "bb13-modelle-erkenntnisweg",
+        "bb13-ethik-bewertung-praxis"
+      ],
+      "status": "implemented",
+      "evidence": "Grenzen naturwissenschaftlicher Erkenntnis in medizinischen Fragen und ethische Dilemmata im Gesundheitswesen werden reflektiert."
+    },
+    {
+      "track": "GH",
+      "lb": 2,
+      "section": "B13 Lernbereich 2: Informations- und Steuerungssysteme",
+      "position": 1,
+      "competence": "unterscheiden die Sinne des Menschen und ordnen diesen die adäquaten Reize zu.",
+      "lessons": [
+        "bb13-sinne-reiz-reaktion"
+      ],
+      "status": "implemented",
+      "evidence": "Menschliche Sinnesorgane werden systematisch unterschieden und ihren adäquaten Reizen sowie Reflexbögen zugeordnet."
+    },
+    {
+      "track": "GH",
+      "lb": 2,
+      "section": "B13 Lernbereich 2: Informations- und Steuerungssysteme",
+      "position": 2,
+      "competence": "beschreiben den Aufbau des menschlichen Nervensystems vor dem Hintergrund der evolutiven Entwicklung von Nervensystemen und ordnen den einzelnen Abschnitten ihre typischen Funktionsbereiche zu.",
+      "lessons": [
+        "bb13-nervensystem-gliederung"
+      ],
+      "status": "implemented",
+      "evidence": "Gliederung des menschlichen Nervensystems (ZNS, PNS, vegetatives NS) wird mit der evolutionären Entwicklung von Nervennetzen bis zum Wirbeltiergehirn verknüpft."
+    },
+    {
+      "track": "GH",
+      "lb": 2,
+      "section": "B13 Lernbereich 2: Informations- und Steuerungssysteme",
+      "position": 3,
+      "competence": "skizzieren den Aufbau von Neuronen und stellen die Besonderheiten dieses spezialisierten Zelltyps in eine Struktur-Funktions-Beziehung.",
+      "lessons": [
+        "bb13-neuron-ruhepotenzial"
+      ],
+      "status": "implemented",
+      "evidence": "Aufbau verschiedener Nervenzelltypen wird im Struktur-Funktions-Zusammenhang dargestellt und am interaktiven Schaubild erkundet."
+    },
+    {
+      "track": "GH",
+      "lb": 2,
+      "section": "B13 Lernbereich 2: Informations- und Steuerungssysteme",
+      "position": 4,
+      "competence": "leiten die Ausbildung des Ruhepotenzials und des Aktionspotenzials an der Biomembran als Folge unterschiedlicher Membranpermeabilitäten und Ionenkonzentrationen ab.",
+      "lessons": [
+        "bb13-neuron-ruhepotenzial",
+        "bb13-aktionspotenzial-codierung"
+      ],
+      "status": "implemented",
+      "evidence": "Ruhe- und Aktionspotenzial werden über Ionenkonzentrationen, Membranpermeabilitäten und spannungsgesteuerte Kanäle modelliert."
+    },
+    {
+      "track": "GH",
+      "lb": 2,
+      "section": "B13 Lernbereich 2: Informations- und Steuerungssysteme",
+      "position": 5,
+      "competence": "beschreiben und vergleichen die Weiterleitung der Aktionspotenziale an verschiedenen Nervenfasern, um die unterschiedliche Leistungsfähigkeit von Nervensystemen im evolutionären Kontext zu erklären.",
+      "lessons": [
+        "bb13-erregungsleitung"
+      ],
+      "status": "implemented",
+      "evidence": "Kontinuierliche und saltatorische Erregungsleitung werden energetisch und evolutionär hinsichtlich Reaktionsgeschwindigkeit verglichen."
+    },
+    {
+      "track": "GH",
+      "lb": 2,
+      "section": "B13 Lernbereich 2: Informations- und Steuerungssysteme",
+      "position": 6,
+      "competence": "stellen die Wirkung von Neurotoxinen und Medikamenten auf die Erregungsübertragung an der Synapse dar und leiten daraus Erkenntnisse zum Medikamentenmissbrauch ab.",
+      "lessons": [
+        "bb13-synapse-verrechnung",
+        "bb13-neurotoxine-sucht"
+      ],
+      "status": "implemented",
+      "evidence": "Erregende/hemmende Synapsen, Reizsummation sowie Neurotoxine (Atropin, Curare) und Medikamente (Morphin) werden im Kontext von Missbrauch bewertet."
+    },
+    {
+      "track": "GH",
+      "lb": 2,
+      "section": "B13 Lernbereich 2: Informations- und Steuerungssysteme",
+      "position": 7,
+      "competence": "präparieren selbständig Schweineaugen, dokumentieren ihre Beobachtungen und zeigen so den Zusammenhang zwischen Struktur und Funktion der Augenbestandteile auf.",
+      "lessons": [
+        "bb13-auge-phototransduktion"
+      ],
+      "status": "supported",
+      "evidence": "Anatomie des Wirbeltierauges, Präparationsschritte und Struktur-Funktions-Bezüge der Augenbestandteile werden detailliert vorbereitet.",
+      "in_class": "Die eigenständige Präparation eines realen Schweineauges und die unmittelbare Dokumentation der Befunde erfolgen im Praktikum."
+    },
+    {
+      "track": "GH",
+      "lb": 2,
+      "section": "B13 Lernbereich 2: Informations- und Steuerungssysteme",
+      "position": 8,
+      "competence": "differenzieren verschiedene Ursachen von Sehminderungen und beschreiben die damit verbundenen Beeinträchtigungen für die Betroffenen. Dabei werten sie medizinische Studien über die Ursachen von Augenerkrankungen bzw. der verstärkten Verbreitung von Sehstörungen aus.",
+      "lessons": [
+        "bb13-sehstoerungen-augenmedizin"
+      ],
+      "status": "implemented",
+      "evidence": "Fehlsichtigkeiten (Myopie, Hyperopie, Presbyopie) und Augenerkrankungen (Katarakt, Glaukom, AMD) sowie epidemiologische Studiendaten werden im Optik-Labor analysiert."
+    },
+    {
+      "track": "GH",
+      "lb": 2,
+      "section": "B13 Lernbereich 2: Informations- und Steuerungssysteme",
+      "position": 9,
+      "competence": "unterscheiden verschiedene Hormone im menschlichen Körper und beschreiben die Funktion von hormonproduzierenden Drüsen.",
+      "lessons": [
+        "bb13-hormone-hierarchie"
+      ],
+      "status": "implemented",
+      "evidence": "Wichtige Hormondrüsen (Schilddrüse, Bauchspeicheldrüse, Nebenniere, Gonaden) und ihre Hormone werden systematisch unterschieden."
+    },
+    {
+      "track": "GH",
+      "lb": 2,
+      "section": "B13 Lernbereich 2: Informations- und Steuerungssysteme",
+      "position": 10,
+      "competence": "beschreiben die Wirkungsmechanismen von Hormonen und deren Bedeutung für die Informationsübertragung im menschlichen Organismus. Dabei berücksichtigen sie auch die hierarchische Gliederung des Hormonsystems und die Anknüpfungspunkte zum Nervensystem.",
+      "lessons": [
+        "bb13-hormone-hierarchie"
+      ],
+      "status": "implemented",
+      "evidence": "Zelluläre Wirkmechanismen von Peptid- und Steroidhormonen, Vergleich mit dem Nervensystem und hierarchische Steuerung werden erklärt."
+    },
+    {
+      "track": "GH",
+      "lb": 2,
+      "section": "B13 Lernbereich 2: Informations- und Steuerungssysteme",
+      "position": 11,
+      "competence": "beschreiben am Beispiel einer Hormondrüse medizinisch relevante Fehlfunktionen des Hormonsystems und leiten daraus Therapiemöglichkeiten ab.",
+      "lessons": [
+        "bb13-blutzucker-schilddruese"
+      ],
+      "status": "implemented",
+      "evidence": "Regelkreis-Störungen an Schilddrüse und Bauchspeicheldrüse sowie medizinische Therapiemöglichkeiten werden fachlich abgeleitet."
+    },
+    {
+      "track": "GH",
+      "lb": 2,
+      "section": "B13 Lernbereich 2: Informations- und Steuerungssysteme",
+      "position": 12,
+      "competence": "erklären die Empfängnisbereitschaft der Frau im Verlauf des weiblichen Zyklus und begründen daraus die Bedeutung der hormonellen Regelung für die Familienplanung.",
+      "lessons": [
+        "bb13-weiblicher-zyklus"
+      ],
+      "status": "implemented",
+      "evidence": "Zusammenspiel von FSH, LH, Östrogen und Progesteron im Menstruationszyklus, fertile Tage und Methoden der Familienplanung werden im Zyklus-Labor gesteuert."
+    },
+    {
+      "track": "GH",
+      "lb": 2,
+      "section": "B13 Lernbereich 2: Informations- und Steuerungssysteme",
+      "position": 13,
+      "competence": "erklären Ursachen und Symptome von Disstress als Folge des Zusammenspiels von Umwelt, Nerven- und Hormonsystem und leiten daraus Verhaltensregeln zur Stressvermeidung ab.",
+      "lessons": [
+        "bb13-disstress-regulation"
+      ],
+      "status": "implemented",
+      "evidence": "Zusammenwirken von Umweltreizen, Nervensystem und Hormonsystem bei Disstress sowie individuelle Präventionsstrategien werden begründet."
+    },
+    {
+      "track": "GH",
+      "lb": 3,
+      "section": "B13 Lernbereich 3: Ökologie",
+      "position": 1,
+      "competence": "erläutern das Grundprinzip der Assimilation und legen deren Bedeutung für das Leben auf der Erde dar.",
+      "lessons": [
+        "bb13-assimilation-abiotik"
+      ],
+      "status": "implemented",
+      "evidence": "Bruttogleichung der Fotosynthese, Autotrophie und Heterotrophie sowie Sauerstofffreisetzung und Biomasseproduktion werden als Lebensgrundlage erläutert."
+    },
+    {
+      "track": "GH",
+      "lb": 3,
+      "section": "B13 Lernbereich 3: Ökologie",
+      "position": 2,
+      "competence": "analysieren die Einflüsse der unbelebten Natur auf und die Wechselwirkung der Organismen untereinander und leiten daraus Bedingungen für optimales Wachstum von Tieren und Pflanzen ab.",
+      "lessons": [
+        "bb13-assimilation-abiotik",
+        "bb13-biotik-parasiten"
+      ],
+      "status": "implemented",
+      "evidence": "Abiotische Toleranz- und Präferenzbereiche sowie biotische Wechselwirkungen (Lotka-Volterra, Symbiose, Populationswachstum) erklären optimales Wachstum."
+    },
+    {
+      "track": "GH",
+      "lb": 3,
+      "section": "B13 Lernbereich 3: Ökologie",
+      "position": 3,
+      "competence": "untersuchen anhand eigenständig durchgeführter Versuche systematisch und quantitativ, wie die Fotosyntheseaktivität von verschiedenen Außenfaktoren beeinflusst wird.",
+      "lessons": [
+        "bb13-assimilation-abiotik"
+      ],
+      "status": "supported",
+      "evidence": "Der quantitative Einfluss von Lichtintensität, Temperatur und CO₂-Konzentration auf die Fotosyntheserate wird im interaktiven Außenfaktoren-Labor variiert.",
+      "in_class": "Die eigenständige experimentelle Durchführung von Fotosyntheseversuchen im Labor verbleibt im Präsenzunterricht."
+    },
+    {
+      "track": "GH",
+      "lb": 3,
+      "section": "B13 Lernbereich 3: Ökologie",
+      "position": 4,
+      "competence": "beschreiben die Lebensweise humanpathogener Parasiten und leiten daraus für ihr eigenes Leben Verhaltensweisen ab, die sie vor Infektionen schützen.",
+      "lessons": [
+        "bb13-biotik-parasiten"
+      ],
+      "status": "implemented",
+      "evidence": "Entwicklungszyklen humanpathogener Parasiten (z. B. Plasmodium/Malaria, Zecken als Vektoren) und wirksame Schutzmaßnahmen werden abgeleitet."
+    },
+    {
+      "track": "GH",
+      "lb": 3,
+      "section": "B13 Lernbereich 3: Ökologie",
+      "position": 5,
+      "competence": "beschreiben Energiefluss und Stoffkreisläufe in Ökosystemen (u. a. Ökosystem Süßwassersee) und stellen deren Störanfälligkeit durch menschliche Eingriffe heraus. Sie reflektieren dabei ihren Lebensstil in Bezug auf nachhaltigen Umgang mit der Natur und gelangen so zu einer verantwortungsbewussten Lebenseinstellung.",
+      "lessons": [
+        "bb13-suesswassersee-kreislaeufe",
+        "bb13-neobiota-lebensraeume"
+      ],
+      "status": "implemented",
+      "evidence": "Trophieebenen, Energiefluss, C-/N-/Wasserkreislauf, Süßwassersee, Konkurrenzausschluss, ökologische Nische und Neobiota zeigen die Störanfälligkeit von Ökosystemen."
+    },
+    {
+      "track": "GH",
+      "lb": 3,
+      "section": "B13 Lernbereich 3: Ökologie",
+      "position": 6,
+      "competence": "erläutern Herkunft und Folgen von (Schad-)Stoffeinträgen in ökologische Systeme. Davon ausgehend bewerten sie die Gefahr von Immissionen und entwickeln Lösungsstrategien zum Schutz von Mensch und Umwelt.",
+      "lessons": [
+        "bb13-ozonschicht-luftschadstoffe",
+        "bb13-gewaesserguete-saprobien"
+      ],
+      "status": "implemented",
+      "evidence": "Luftschadstoffe (bodennahes Ozon, NOₓ, CO), Schwermetalleinträge, Eutrophierung und Kläranlagen werden hinsichtlich Gesundheits- und Umweltfolgen bewertet."
+    },
+    {
+      "track": "GH",
+      "lb": 3,
+      "section": "B13 Lernbereich 3: Ökologie",
+      "position": 7,
+      "competence": "systematisieren charakteristische Heilpflanzen unter Verwendung von Bestimmungsliteratur. Dabei identifizieren sie familien- und gattungsspezifische Merkmale.",
+      "lessons": [
+        "bb13-heilpflanzen-systematik"
+      ],
+      "status": "supported",
+      "evidence": "Familien- und Gattungsmerkmale wichtiger Heilpflanzenfamilien (Asteraceae, Lamiaceae, Rosaceae, Brassicaceae, Apiaceae, Poaceae) werden geübt.",
+      "in_class": "Das eigenständige Bestimmen frischer Pflanzen mithilfe gedruckter Bestimmungsliteratur erfolgt im Unterricht und auf dem Unterrichtsgang."
+    },
+    {
+      "track": "GH",
+      "lb": 3,
+      "section": "B13 Lernbereich 3: Ökologie",
+      "position": 8,
+      "competence": "ordnen mittels geeigneter Literatur der Behandlung von ausgewählten Krankheitssymptomen die entsprechenden Heilpflanzen zu und identifizieren anhand von Standortansprüchen deren mögliche Fundorte.",
+      "lessons": [
+        "bb13-heilpflanzen-systematik"
+      ],
+      "status": "supported",
+      "evidence": "Heilpflanzen wie Kamille, Thymian, Salbei, Melisse oder Fingerhut werden Indikationen, Wirkstoffen und Standortansprüchen zugeordnet.",
+      "in_class": "Die selbstständige Fachliteraturrecherche und das Aufsuchen realer Standorte finden beim Unterrichtsgang statt."
+    },
+    {
+      "track": "S",
+      "lb": 1,
+      "section": "B13 Lernbereich 1: Naturwissenschaftliche Denk- und Arbeitsweisen",
+      "position": 1,
+      "competence": "nutzen ihr biologisches Fachwissen und das bereits erworbene Verständnis für biologische Systeme, um sich in ausgewählten Stoffgebieten der Biologie komplexe Kompetenzen anzueignen. Dabei erläutern und beurteilen sie mithilfe eines umfassenden Fachwissens vielschichtige und aktuelle naturwissenschaftliche Fragestellungen sowie Sachverhalte.",
+      "lessons": [
+        "bb13-modelle-erkenntnisweg",
+        "bb13-ethik-bewertung-praxis"
+      ],
+      "status": "implemented",
+      "evidence": "Komplexe biologische Fragestellungen in Evolution, Neurophysiologie und Immunologie werden systematisch mit Basiskonzepten erläutert und beurteilt."
+    },
+    {
+      "track": "S",
+      "lb": 1,
+      "section": "B13 Lernbereich 1: Naturwissenschaftliche Denk- und Arbeitsweisen",
+      "position": 2,
+      "competence": "leiten selbständig Kriterien für vergleichende Betrachtungen biologischer Sachverhalte ab und veranschaulichen die gewonnenen Erkenntnisse in geeigneten Darstellungsformen.",
+      "lessons": [
+        "bb13-experiment-quellen-daten"
+      ],
+      "status": "implemented",
+      "evidence": "Vergleichskriterien (z. B. Homologie, Nervenfasertypen, Erreger) werden selbstständig abgeleitet und in Tabellen, Schemata und Diagrammen dargestellt."
+    },
+    {
+      "track": "S",
+      "lb": 1,
+      "section": "B13 Lernbereich 1: Naturwissenschaftliche Denk- und Arbeitsweisen",
+      "position": 3,
+      "competence": "verwenden wissenschaftliche Fachliteratur zur selbständigen Recherche theoretischer Erklärungsansätze. Sie beurteilen selbst ausgewählte Quellen und Präsentationstechniken im Hinblick auf ihre Eignung.",
+      "lessons": [
+        "bb13-experiment-quellen-daten"
+      ],
+      "status": "supported",
+      "evidence": "Kriterien zur Bewertung fach- und populärwissenschaftlicher Literatur sowie geeigneter Präsentationsformen werden anhand von Fallbeispielen geübt.",
+      "in_class": "Die selbstständige Literaturrecherche und die Gestaltung eigener Präsentationen finden im Unterricht statt."
+    },
+    {
+      "track": "S",
+      "lb": 1,
+      "section": "B13 Lernbereich 1: Naturwissenschaftliche Denk- und Arbeitsweisen",
+      "position": 4,
+      "competence": "arbeiten zunehmend mit Denkmodellen und entwickeln selbst Modelle zu biologischen Sachverhalten.",
+      "lessons": [
+        "bb13-modelle-erkenntnisweg"
+      ],
+      "status": "implemented",
+      "evidence": "Denk- und ideelle Modelle (Ionentheorie, Gleitfilamentmodell, Schlüssel-Schloss-Prinzip) werden angewandt, weiterentwickelt und in ihren Grenzen geprüft."
+    },
+    {
+      "track": "S",
+      "lb": 1,
+      "section": "B13 Lernbereich 1: Naturwissenschaftliche Denk- und Arbeitsweisen",
+      "position": 5,
+      "competence": "analysieren und bewerten konkrete Arbeitsweisen und methodisches Vorgehen zur Erkenntnisgewinnung auch bei aktuellen biologischen Forschungen, führen u. a. selbst geplante Untersuchungen und Experimente unter Beachtung fachgemäßer Arbeitstechniken und der gültigen Sicherheitsvorschriften durch und dokumentieren, erläutern und veranschaulichen die Ergebnisse selbständig.",
+      "lessons": [
+        "bb13-experiment-quellen-daten"
+      ],
+      "status": "supported",
+      "evidence": "Methoden der Erkenntnisgewinnung, Sicherheitsregeln im Labor sowie Dokumentation und Auswertung werden an konkreten Versuchsdesigns geübt.",
+      "in_class": "Die reale Durchführung eigener Experimente mit Laborgeräten unter Beachtung der Sicherheitsvorschriften geschieht im Fachraum."
+    },
+    {
+      "track": "S",
+      "lb": 1,
+      "section": "B13 Lernbereich 1: Naturwissenschaftliche Denk- und Arbeitsweisen",
+      "position": 6,
+      "competence": "beurteilen die Gültigkeit von erhobenen oder recherchierten Daten, benennen Fehlerquellen und verbessern davon ausgehend ggf. das Untersuchungsdesign. Dabei entwickeln sie aus hypothetischen Fragestellungen eigene Problemlösestrategien.",
+      "lessons": [
+        "bb13-experiment-quellen-daten"
+      ],
+      "status": "implemented",
+      "evidence": "Datenvalidität, Mess- und Ablesefehler (z. B. in der Neurobiologie) sowie Verbesserungen des Untersuchungsdesigns werden im Labor-Modell geprüft."
+    },
+    {
+      "track": "S",
+      "lb": 1,
+      "section": "B13 Lernbereich 1: Naturwissenschaftliche Denk- und Arbeitsweisen",
+      "position": 7,
+      "competence": "vertreten eine eigene Meinung basierend auf dem individuellen Wertesystem und unter Berücksichtigung beeinflussender Faktoren und setzen sich mit verschiedenen Standpunkten auch zu aktuellen biologischen Fragestellungen kritisch auseinander.",
+      "lessons": [
+        "bb13-ethik-bewertung-praxis"
+      ],
+      "status": "implemented",
+      "evidence": "Wertegeleitete Meinungsbildung und Perspektivenwechsel werden an biologischen Themen wie Suchtprävention, Impfschutz und Antibiotikaeinsatz geübt."
+    },
+    {
+      "track": "S",
+      "lb": 2,
+      "section": "B13 Lernbereich 2: Mechanismen und Belege der Evolution",
+      "position": 1,
+      "competence": "bewerten den Weg der naturwissenschaftlichen Erkenntnisgewinnung vor dem Hintergrund gesellschaftlicher und historischer Gegebenheiten, indem sie unterschiedliche theoretische Erklärungsansätze zu den Mechanismen der Evolution vergleichen.",
+      "lessons": [
+        "bb13-systematik-theorien"
+      ],
+      "status": "implemented",
+      "evidence": "Entwicklung des Evolutionsgedankens von Linné und Cuvier über Lamarck und Darwin bis Haeckel wird historisch und erkenntnistheoretisch verglichen."
+    },
+    {
+      "track": "S",
+      "lb": 2,
+      "section": "B13 Lernbereich 2: Mechanismen und Belege der Evolution",
+      "position": 2,
+      "competence": "begründen an konkreten Beispielen die Notwendigkeit der hypothesengeleiteten Arbeitsweise eines Evolutionsforschers und die Entwicklung von Modellen im Hinblick darauf, dass Evolution in der Regel weder vorhersehbar, noch wiederholbar ist.",
+      "lessons": [
+        "bb13-systematik-theorien"
+      ],
+      "status": "implemented",
+      "evidence": "Hypothesen, Theorien (u. a. Endosymbiontentheorie) und Modelle zeigen, warum historische Evolutionsforschung auf indirekte Belege angewiesen ist."
+    },
+    {
+      "track": "S",
+      "lb": 2,
+      "section": "B13 Lernbereich 2: Mechanismen und Belege der Evolution",
+      "position": 3,
+      "competence": "erklären die Entstehung und Veränderung von Arten anhand unterschiedlicher Evolutionsfaktoren, um die natürliche Artenvielfalt zu begründen.",
+      "lessons": [
+        "bb13-synthetische-artbildung"
+      ],
+      "status": "implemented",
+      "evidence": "Morphologischer und biologischer Artbegriff, Evolutionsfaktoren sowie Divergenz, Konvergenz und Koevolution begründen Artbildung und Vielfalt."
+    },
+    {
+      "track": "S",
+      "lb": 2,
+      "section": "B13 Lernbereich 2: Mechanismen und Belege der Evolution",
+      "position": 4,
+      "competence": "beurteilen die Verlässlichkeit verschiedener Evolutionsbelege und ‑beweise aus unterschiedlichen naturwissenschaftlichen Disziplinen. Sie erklären das Aussterben von Arten als wichtiges Charakteristikum von Evolution.",
+      "lessons": [
+        "bb13-evolutionsbelege-anatomie",
+        "bb13-synthetische-artbildung"
+      ],
+      "status": "implemented",
+      "evidence": "Verlässlichkeit paläontologischer, anatomischer und molekularer Belege sowie Aussterbeereignisse als Teil der Evolution werden eingeordnet."
+    },
+    {
+      "track": "S",
+      "lb": 2,
+      "section": "B13 Lernbereich 2: Mechanismen und Belege der Evolution",
+      "position": 5,
+      "competence": "wenden Methoden der vergleichenden Anatomie und Morphologie sowie der Entwicklungsbiologie an, unterscheiden auftretende Ähnlichkeiten bei verschiedenen Lebewesen aus dem Pflanzen- und Tierreich und begründen, ob Kriterien der Homologie vorliegen.",
+      "lessons": [
+        "bb13-evolutionsbelege-anatomie"
+      ],
+      "status": "implemented",
+      "evidence": "Homologiekriterien (Lage, spezifische Qualität, Stetigkeit), Analogie, Rudimente, Atavismen und Progressions-/Regressionsreihen werden angewandt."
+    },
+    {
+      "track": "S",
+      "lb": 2,
+      "section": "B13 Lernbereich 2: Mechanismen und Belege der Evolution",
+      "position": 6,
+      "competence": "beschreiben molekularbiologische Ähnlichkeiten, erläutern die Einzigartigkeit des genetischen Codes und leiten daraus Hinweise auf eine gemeinsame Abstammung ab.",
+      "lessons": [
+        "bb13-molekulare-stammbaeume"
+      ],
+      "status": "implemented",
+      "evidence": "Sequenzanalyse, DNA-DNA-Hybridisierung, Serum-Präzipitintest und Universalität des genetischen Codes belegen gemeinsame Abstammung."
+    },
+    {
+      "track": "S",
+      "lb": 3,
+      "section": "B13 Lernbereich 3: Neuro- und Muskelphysiologie",
+      "position": 1,
+      "competence": "erläutern ein Reiz-Reaktions-Schema ausgehend vom Begriff Reizbarkeit als Kennzeichen des Lebens und ordnen den Sinnesorganen des Menschen die adäquaten Reize zu.",
+      "lessons": [
+        "bb13-sinne-reiz-reaktion",
+        "bb13-nervensystem-gliederung"
+      ],
+      "status": "implemented",
+      "evidence": "Reizbarkeit als Kennzeichen des Lebens, Reiz-Reaktions-Schema, menschliche Sinnesorgane, adäquate Reize sowie ZNS/PNS mit Afferenzen und Efferenzen werden verknüpft."
+    },
+    {
+      "track": "S",
+      "lb": 3,
+      "section": "B13 Lernbereich 3: Neuro- und Muskelphysiologie",
+      "position": 2,
+      "competence": "beschreiben den Aufbaues eines Neurons als kleinster funktioneller Einheit des Nervensystems, um den Zusammenhang von Struktur und Funktion zu erläutern.",
+      "lessons": [
+        "bb13-neuron-ruhepotenzial"
+      ],
+      "status": "implemented",
+      "evidence": "Bau des Neurons als kleinste funktionelle Einheit des Nervensystems wird detailgenau über Struktur-Funktions-Beziehungen erläutert."
+    },
+    {
+      "track": "S",
+      "lb": 3,
+      "section": "B13 Lernbereich 3: Neuro- und Muskelphysiologie",
+      "position": 3,
+      "competence": "erklären ausgehend von experimentellen Befunden die Entstehung und Weiterleitung von Erregungen und begründen die Bedeutung von passiven und aktiven Transportvorgängen für die Arbeitsweise eines Neurons.",
+      "lessons": [
+        "bb13-neuron-ruhepotenzial",
+        "bb13-aktionspotenzial-codierung"
+      ],
+      "status": "implemented",
+      "evidence": "Experimentelle Befunde zur Ionentheorie sowie passive Ionenströme und aktive Na⁺/K⁺-Pumpe erklären Ruhe- und Aktionspotenzial."
+    },
+    {
+      "track": "S",
+      "lb": 3,
+      "section": "B13 Lernbereich 3: Neuro- und Muskelphysiologie",
+      "position": 4,
+      "competence": "erklären die Leitungsgeschwindigkeit verschiedener Nervenfasern, indem sie strukturelle und energetische Aspekte vergleichen.",
+      "lessons": [
+        "bb13-erregungsleitung"
+      ],
+      "status": "implemented",
+      "evidence": "Kosten-Nutzen-Analyse von kontinuierlicher und saltatorischer Erregungsleitung vergleicht Struktur, Geschwindigkeit und ATP-Aufwand im Modell."
+    },
+    {
+      "track": "S",
+      "lb": 3,
+      "section": "B13 Lernbereich 3: Neuro- und Muskelphysiologie",
+      "position": 5,
+      "competence": "beschreiben den Bau und die Funktionsweise einer neuromuskulären Synapse, um die Erregungsübertragung auf die Skelettmuskulatur zu erklären.",
+      "lessons": [
+        "bb13-synapse-verrechnung"
+      ],
+      "status": "implemented",
+      "evidence": "Bau und Ablauf der Erregungsübertragung an der neuromuskulären Synapse (Acetylcholin, Ca²⁺-Einstrom, Endplattenpotenzial) werden schrittweise modelliert."
+    },
+    {
+      "track": "S",
+      "lb": 3,
+      "section": "B13 Lernbereich 3: Neuro- und Muskelphysiologie",
+      "position": 6,
+      "competence": "erklären den Aufbau des Skelettmuskels und begründen die Bedeutung des Sarkomers als kleinste funktionelle Einheit für die Muskelkontraktion.",
+      "lessons": [
+        "bb13-skelettmuskel-sarkomer"
+      ],
+      "status": "implemented",
+      "evidence": "Hierarchischer Aufbau des Skelettmuskels, Sarkomerzonen und Querbrückenzyklus der Gleitfilamenttheorie werden im Muskel-Labor gesteuert."
+    },
+    {
+      "track": "S",
+      "lb": 3,
+      "section": "B13 Lernbereich 3: Neuro- und Muskelphysiologie",
+      "position": 7,
+      "competence": "erläutern und bewerten mit ihren Kenntnissen zur Erregungsübertragung unterschiedliche Möglichkeiten der Einflussnahme auf physiologische Vorgänge im menschlichen Körper durch verschiedene neurologisch wirksame Substanzen.",
+      "lessons": [
+        "bb13-neurotoxine-sucht"
+      ],
+      "status": "implemented",
+      "evidence": "Angriffspunkte von Neurotoxinen, Medikamenten und Suchtmitteln an Synapsen werden verglichen und hinsichtlich physiologischer Risiken bewertet."
+    },
+    {
+      "track": "S",
+      "lb": 3,
+      "section": "B13 Lernbereich 3: Neuro- und Muskelphysiologie",
+      "position": 8,
+      "competence": "erklären die Entstehung einer Sucht auf neurobiologischer Ebene und erörtern Strategien, um sich vor einer Sucht und deren physischen, psychischen und sozialen Folgen schützen zu können.",
+      "lessons": [
+        "bb13-neurotoxine-sucht"
+      ],
+      "status": "implemented",
+      "evidence": "Belohnungssystem (Dopamin), Toleranzentwicklung, Entzugssymptome sowie Schutzstrategien gegen physische, psychische und soziale Suchtfolgen werden erörtert."
+    },
+    {
+      "track": "S",
+      "lb": 4,
+      "section": "B13 Lernbereich 4: Immunologie",
+      "position": 1,
+      "competence": "begründen die Wirksamkeit unterschiedlicher Maßnahmen des Infektionsschutzes und der Behandlung von ausgewählten Infektionskrankheiten, indem sie den Krankheitsverlauf beschreiben und einen Bezug zum Aufbau und den Vermehrungsstrategien der jeweiligen Krankheitserreger herstellen.",
+      "lessons": [
+        "bb13-infektion-antibiotika"
+      ],
+      "status": "implemented",
+      "evidence": "Bakterien, Viren, Pilze und tierische Parasiten werden nach Aufbau, Vermehrung, Krankheitsverlauf und wirksamen Infektionsschutzmaßnahmen unterschieden."
+    },
+    {
+      "track": "S",
+      "lb": 4,
+      "section": "B13 Lernbereich 4: Immunologie",
+      "position": 2,
+      "competence": "beschreiben die Wirkungsweise von Antibiotika, stellen darauf aufbauend individuelle und gesellschaftliche Risiken einer nichtsachgemäßen Verwendung (z. B. Resistenzbildung) dar und begründen auf dieser Basis verantwortungsvolle Umgangsweisen mit Arzneimitteln.",
+      "lessons": [
+        "bb13-infektion-antibiotika"
+      ],
+      "status": "implemented",
+      "evidence": "Das Modell vergleicht bakterielle und virale Zielstrukturen. Die Transferaufgabe verbindet Resistenzselektion und verantwortungsvolle Anwendung in einer Pflegeeinrichtung."
+    },
+    {
+      "track": "S",
+      "lb": 4,
+      "section": "B13 Lernbereich 4: Immunologie",
+      "position": 3,
+      "competence": "erklären den körpereigenen Schutz vor Parasiten und anderen Krankheitserregern, indem sie unspezifische sowie spezifische Abwehrmechanismen erläutern.",
+      "lessons": [
+        "bb13-immunabwehr-spezifisch"
+      ],
+      "status": "implemented",
+      "evidence": "Selbst-Fremd-Erkennung, unspezifische Barrieren und spezifische humorale sowie zelluläre Abwehr inklusive Antigen-Antikörper-Agglutination werden erklärt."
+    },
+    {
+      "track": "S",
+      "lb": 4,
+      "section": "B13 Lernbereich 4: Immunologie",
+      "position": 4,
+      "competence": "erläutern das Prinzip der aktiven und passiven Immunisierung, beurteilen Nutzen und Risiken von vorbeugenden Schutzimpfungen und übernehmen damit Verantwortung für ihren eigenen Körper und die Gesellschaft.",
+      "lessons": [
+        "bb13-impfschutz-fehlreaktionen"
+      ],
+      "status": "implemented",
+      "evidence": "Aktive und passive Immunisierung, Herdenimmunität und Impfmüdigkeit werden im Impfschutz-Modell quantitativ simuliert und verantwortungsvoll abgewogen."
+    },
+    {
+      "track": "S",
+      "lb": 4,
+      "section": "B13 Lernbereich 4: Immunologie",
+      "position": 5,
+      "competence": "begründen anhand typischer Reaktionen und Fehlreaktionen des Immunsystems Grenzen und Möglichkeiten der Behandlung von ausgewählten Krankheiten, um das eigene Gesundheitsbewusstsein zu stärken und Toleranz gegenüber Betroffenen zu entwickeln.",
+      "lessons": [
+        "bb13-impfschutz-fehlreaktionen"
+      ],
+      "status": "implemented",
+      "evidence": "Allergien, Transplantationsrisiken, Immunschwäche (AIDS), Autoimmunerkrankungen (Multiple Sklerose) und Psychoneuroimmunologie werden differenziert erklärt."
+    }
+  ],
+  "extract_sha256": {
+    "ABU": "75b861a8371eb941fc2675830714d853b2a36aca2f58fd234d4642a8bd3c4c02",
+    "GH": "a167a5fc32f18be1fe4ed865f63b05502371becaf19aa38a09c9122590681ff9",
+    "S": "7c704a7f918574e75ed7a58d1414fb8797b98e85fe4a452403bf9529e3c7bb65"
+  }
+}
