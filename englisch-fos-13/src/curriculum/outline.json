@@ -1,0 +1,124 @@
+{
+	"checked": "2026-12-17",
+	"stages": [
+		{
+			"id": "skills",
+			"title": "Listen, read, speak, write, mediate",
+			"subtitle": "Kommunikative Fertigkeiten: Hören, Lesen, Sprechen, Schreiben und Sprachmittlung (E–D und D–E)",
+			"icon": "⋯",
+			"hue": 208
+		},
+		{
+			"id": "language",
+			"title": "Words, grammar and voice",
+			"subtitle": "Sprachliche Mittel: elaborierter Wortschatz, komplexe Grammatik, Intonation und emotionale Sprache",
+			"icon": "⋯",
+			"hue": 268
+		},
+		{
+			"id": "intercultural",
+			"title": "Meet other cultures",
+			"subtitle": "Interkulturelle Kompetenzen: Einfühlungsvermögen, Perspektivenvergleich und Begegnung",
+			"icon": "⋯",
+			"hue": 18
+		},
+		{
+			"id": "texts-media",
+			"title": "Read, watch and argue",
+			"subtitle": "Text- und Medienkompetenzen: Erschließen, Arbeitsgrundlage, multiperspektivische Argumentation und Recherche",
+			"icon": "⋯",
+			"hue": 335
+		},
+		{
+			"id": "methods",
+			"title": "Learn and research on your own",
+			"subtitle": "Methodische Kompetenzen: Sprachproduktion, Wortschatzerwerb, Lernorganisation, Wissenschaftspropädeutik und Präsentation",
+			"icon": "⋯",
+			"hue": 186
+		},
+		{
+			"id": "topics",
+			"title": "Global challenges, language and literature",
+			"subtitle": "Themengebiete: gesellschaftliche Herausforderungen, Globalisierung, Sprache und Kommunikation, Literatur und aktuelle Ereignisse",
+			"icon": "⋯",
+			"hue": 46
+		}
+	],
+	"sources": [
+		{
+			"id": "lehrplan",
+			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/13/englisch",
+			"label": "LehrplanPLUS - Fachoberschule - 13 - Englisch - Fachlehrpläne"
+		},
+		{
+			"id": "cambridge",
+			"url": "https://dictionary.cambridge.org/",
+			"label": "Cambridge Dictionary | English Dictionary, Translations & Thesaurus"
+		},
+		{
+			"id": "bbc-news",
+			"url": "https://www.bbc.com/news",
+			"label": "BBC News - Breaking news, video and the latest top stories from the U.S. and around the world"
+		},
+		{
+			"id": "un-global-issues",
+			"url": "https://www.un.org/en/global-issues",
+			"label": "Global Issues | United Nations"
+		},
+		{
+			"id": "un-migration",
+			"url": "https://www.un.org/en/global-issues/migration",
+			"label": "International migration | United Nations"
+		},
+		{
+			"id": "un-ageing",
+			"url": "https://www.un.org/en/global-issues/ageing",
+			"label": "Ageing | United Nations"
+		},
+		{
+			"id": "un-gender",
+			"url": "https://www.un.org/en/global-issues/gender-equality",
+			"label": "Gender Equality | United Nations"
+		},
+		{
+			"id": "un-human-rights",
+			"url": "https://www.un.org/en/global-issues/human-rights",
+			"label": "Human Rights | United Nations"
+		},
+		{
+			"id": "un-sdgs",
+			"url": "https://www.un.org/sustainabledevelopment/sustainable-development-goals/",
+			"label": "Take Action for the Sustainable Development Goals - United Nations Sustainable Development"
+		},
+		{
+			"id": "unesco-ai-ethics",
+			"url": "https://www.unesco.org/en/artificial-intelligence/recommendation-ethics",
+			"label": "Ethics of Artificial Intelligence - AI | UNESCO"
+		},
+		{
+			"id": "fullfact",
+			"url": "https://fullfact.org/",
+			"label": "Full Fact"
+		},
+		{
+			"id": "gov-uk",
+			"url": "https://www.gov.uk/",
+			"label": "Welcome to GOV.UK"
+		},
+		{
+			"id": "usa-gov",
+			"url": "https://www.usa.gov/",
+			"label": "Making government services easier to find | USAGov"
+		},
+		{
+			"id": "abs-au",
+			"url": "https://www.abs.gov.au/",
+			"label": "Australian Bureau of Statistics"
+		},
+		{
+			"id": "gutenberg",
+			"url": "https://www.gutenberg.org/",
+			"label": "Free eBooks | Project Gutenberg"
+		}
+	]
+}
