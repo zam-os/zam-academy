@@ -1,0 +1,375 @@
+[
+  {
+    "id": "bb13-hormone-hierarchie",
+    "lb": 3,
+    "tracks": ["ABU", "GH"],
+    "bindings": { "ABU": 2, "GH": 2 },
+    "title": "Hormondrüsen, zelluläre Wirkmechanismen und Hierarchie",
+    "period": "B13 LB 2 (ABU, GH) · Informations- und Steuerungssysteme",
+    "intro": "Während Nerven punktgenau in Millisekunden funken, sendet das Hormonsystem chemische Botschaften über das Blut — gezielt nur an Zellen mit dem passenden Rezeptor.",
+    "paragraphs": [
+      "Hormone sind körpereigene Signalstoffe, die in endokrinen Drüsen (z. B. Hypophyse, Schilddrüse, Bauchspeicheldrüse, Nebennieren, Eierstöcke, Hoden) gebildet und direkt ins Blut abgegeben werden. Im Vergleich zum Nervensystem arbeitet das Hormonsystem langsamer, erreicht aber über den Blutkreislauf großflächig zahlreiche Organe und wirkt länger anhaltend. Spezifisch bleibt die Botschaft trotzdem: Nur Zielzellen, die den exakt passenden Rezeptor nach dem Schlüssel-Schloss-Prinzip besitzen, reagieren auf das Hormon. Auch Pflanzen nutzen Hormone — das gasförmige Phytohormon Ethen beschleunigt zum Beispiel die Fruchtreifung und den Laubfall.",
+      "Auf zellulärer Ebene unterscheiden sich zwei Hauptklassen deutlich: Wasserlösliche (hydrophile) Peptid- und Aminosäureabkömmlingshormone können die hydrophobe Lipiddoppelschicht nicht durchqueren und binden außen an Membranrezeptoren. Sie lösen im Zellinneren rasche Signalkaskaden aus — etwa über einen sekundären Botenstoff (Second Messenger wie cAMP bei Adrenalin und Glukagon) oder über eine Rezeptor-Tyrosinkinase-Kaskade (wie bei Insulin zum Einbau von Glukosetransportern). Fettlösliche (lipophile) Steroidhormone (z. B. Cortisol, Östrogen, Testosteron) diffundieren dagegen direkt durch die Zellmembran, binden an intrazelluläre Rezeptoren und beeinflussen im Zellkern als Hormon-Rezeptor-Komplex die Genexpression (Transkription bestimmter Proteine) — langsamer im Beginn, aber anhaltend in der Wirkung.",
+      "Viele endokrine Drüsen sind hierarchisch gegliedert und über das Zwischenhirn direkt an das Nervensystem gekoppelt: Der Hypothalamus verarbeitet neuronale und hormonelle Informationen und steuert über Freisetzungshormone (Releasing-Hormone, z. B. TRH, CRH) den Hypophysenvorderlappen. Dieser schüttet Drüsensteuerungshormone (glandotrope Hormone, z. B. TSH, ACTH) aus, die erst die nachgeschaltete Hormondrüse (Schilddrüse, Nebennierenrinde) zur Bildung des eigentlichen Effektorhormons anregen."
+    ],
+    "example": "Legt man einen reifen Apfel neben grüne Bananen in eine Schale, gibt der Apfel gasförmiges Ethen ab. Das Phytohormon bindet an Rezeptoren der Bananenzellen, aktiviert Gene für den Stärkeabbau zu Zucker und beschleunigt das Nachreifen spürbar — ein anschauliches Beispiel pflanzlicher Hormonsteuerung.",
+    "takeaway": "Hormone wirken spezifisch über Rezeptoren nach dem Schlüssel-Schloss-Prinzip (hydrophile Hormone über Membranrezeptoren und intrazelluläre Signalkaskaden bzw. Second Messenger, Steroidhormone intrazellulär auf die Genexpression); der Hypothalamus verbindet Nerven- und hierarchisches Hormonsystem.",
+    "sourceIds": ["lehrplan-abu", "lehrplan-gh", "schilddruese"],
+    "quiz": {
+      "question": "Worin unterscheidet sich der zelluläre Wirkmechanismus von Steroidhormonen grundlegend von dem der Peptidhormone?",
+      "answer": "Steroidhormone sind fettlöslich, durchdringen die Zellmembran und steuern über intrazelluläre Rezeptoren direkt die Genexpression im Zellkern.",
+      "wrong": [
+        "Steroidhormone können die Membran nicht passieren und wirken ausschließlich über den Second Messenger cAMP.",
+        "Peptidhormone werden über Nervenaxone statt über das Blut zu den Zielzellen transportiert."
+      ],
+      "explanation": "Lipophile Steroidhormone (z. B. Cortisol, Östrogen) diffundieren durch die Lipiddoppelschicht, während hydrophile Peptidhormone (z. B. Insulin) an Oberflächenrezeptoren andocken."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Nervensystem, Peptid- und Steroidhormone sowie Hierarchie ordnen",
+      "instruction": "Ordne jede Aussage dem passenden Steuerungssystem bzw. Wirkmechanismus zu.",
+      "categories": [
+        "Nervensystem",
+        "Peptidhormon (Membranrezeptor)",
+        "Steroidhormon (Zellkern)",
+        "Hierarchische Steuerung"
+      ],
+      "entries": [
+        {
+          "text": "Elektrische Signalweiterleitung über fest verschaltete Bahnen in Millisekunden.",
+          "target": 0,
+          "feedback": "Hohe Geschwindigkeit und feste Leitungsbahnen kennzeichnen das Nervensystem."
+        },
+        {
+          "text": "Insulin bindet außen an die Zellmembran und aktiviert intrazelluläre Signalkaskaden zum Einbau von Glukosetransportern.",
+          "target": 1,
+          "feedback": "Als wasserlösliches Peptidhormon wirkt Insulin über Membranrezeptoren."
+        },
+        {
+          "text": "Cortisol diffundiert durch die Biomembran und verändert als Rezeptorkomplex die Transkription im Zellkern.",
+          "target": 2,
+          "feedback": "Als lipophiles Steroidhormon steuert Cortisol direkt die Genaktivität."
+        },
+        {
+          "text": "Hypothalamus → Releasing-Hormon → Hypophyse → Steuerungshormon → Zieldrüse.",
+          "target": 3,
+          "feedback": "Diese dreistufige Achse verknüpft Nervensystem und endokrine Drüsen hierarchisch."
+        },
+        {
+          "text": "Adrenalin löst über einen Membranrezeptor und den Second Messenger cAMP blitzschnell den Glykogenabbau aus.",
+          "target": 1,
+          "feedback": "Second-Messenger-Kaskaden verstärken Signale hydrophiler Hormone an der Zelloberfläche."
+        }
+      ],
+      "conclusion": "Signalweg, Löslichkeit und Hierarchie bestimmen Tempo, Reichweite und Dauer biologischer Informationsübertragung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche das Nerven- und das Hormonsystem des Menschen anhand von vier Kriterien: Signalträger, Übertragungsweg, Geschwindigkeit und Reichweite bzw. Wirkdauer.",
+        "hints": [
+          "Stelle Aktionspotenzial/Neurotransmitter dem Bluttransport von Hormonen gegenüber.",
+          "Erkläre, wie beide Systeme dennoch Zielgenauigkeit erreichen."
+        ],
+        "model": "Im Nervensystem werden elektrische Aktionspotenziale (und chemisch Neurotransmitter an Synapsen) über fest verdrahtete Nervenbahnen sehr schnell (Millisekunden) an genau bestimmte Zielzellen geleitet; die Wirkung ist kurz und lokal. Das Hormonsystem nutzt chemische Botenstoffe über den Blutkreislauf, arbeitet langsamer (Sekunden bis Stunden), erreicht aber weit verteilte Organe mit anhaltender Wirkung. Zielgenauigkeit entsteht hier nicht durch Kabel, sondern durch passende Rezeptoren nach dem Schlüssel-Schloss-Prinzip.",
+        "criteria": [
+          "Alle vier Vergleichskriterien sind für beide Systeme korrekt gegenübergestellt.",
+          "Das Schlüssel-Schloss-Prinzip der Rezeptoren erklärt die Spezifität im Blutkreislauf.",
+          "Die Verknüpfung beider Systeme im Hypothalamus wird zumindest kurz benannt."
+        ]
+      },
+      "2": {
+        "prompt": "Begründe aus den molekularen Eigenschaften von Proteinen und Biomembranen, warum Peptidhormone wie Insulin gespritzt statt als normale Tablette geschluckt werden und warum hydrophile Hormone einen Membranrezeptor mit intrazellulärer Signalweiterleitung benötigen.",
+        "hints": [
+          "Was geschieht mit Proteinen und Peptiden im Magen-Darm-Trakt?",
+          "Warum können polare Peptidhormone die hydrophobe Innenschicht der Zellmembran nicht passieren?"
+        ],
+        "model": "Peptidhormone wie Insulin bestehen aus Aminosäureketten und würden bei oraler Einnahme im Magen und Dünndarm durch Proteasen in unwirksame Aminosäuren gespalten werden — deshalb müssen sie ins Unterhautfettgewebe injiziert werden. An der Zielzelle verhindert der unpolare, hydrophobe Kern der Lipiddoppelschicht das Eindringen großer, wasserlöslicher Hormone. Daher binden sie außen an einen transmembranen Rezeptor, der die Information über intrazelluläre Signalkaskaden ins Zellinnere weiterleitet (bei Insulin über eine Rezeptor-Tyrosinkinase zum Einbau von Glukosetransportern, bei Adrenalin oder Glukagon über einen Second Messenger wie cAMP).",
+        "criteria": [
+          "Die enzymatische Verdauung von Peptidhormonen im Magen-Darm-Trakt wird korrekt erklärt.",
+          "Die Undurchlässigkeit der hydrophoben Lipiddoppelschicht für hydrophile Peptide ist begründet.",
+          "Die Brückenfunktion von Membranrezeptor und intrazellulärer Signalkaskade (z. B. Rezeptor-Tyrosinkinase bei Insulin oder Second Messenger bei Adrenalin/Glukagon) wird klar dargestellt."
+        ]
+      }
+    },
+    "figures": ["bb13-hormone-hierarchie"]
+  },
+  {
+    "id": "bb13-blutzucker-schilddruese",
+    "lb": 3,
+    "tracks": ["ABU", "GH"],
+    "bindings": { "ABU": 2, "GH": 2 },
+    "title": "Negative Rückkopplung: Blutzucker, Diabetes und Schilddrüse",
+    "period": "B13 LB 2 (ABU, GH) · Informations- und Steuerungssysteme",
+    "intro": "Ob Blutzuckerspiegel oder Grundumsatz: Regelkreise mit negativer Rückkopplung halten lebenswichtige Werte im engen Zielbereich — gerät ein Baustein aus dem Takt, entstehen typische Stoffwechselkrankheiten.",
+    "paragraphs": [
+      "Ein biologischer Regelkreis stabilisiert eine Regelgröße (z. B. den Blutzuckerspiegel von nüchtern rund 70–100 mg/dL bzw. 3,9–5,5 mmol/L) über negative Rückkopplung: Steigt nach einer Mahlzeit der Glukosespiegel, registrieren die β-Zellen der Langerhans-Inseln in der Bauchspeicheldrüse die Abweichung und schütten Insulin aus. Insulin fördert die Glukoseaufnahme in Muskel- und Fettzellen sowie die Speicherung als Glykogen in Leber und Muskeln — der Blutzuckerspiegel sinkt wieder. Fällt er dagegen ab (z. B. beim Sport), schütten die α-Zellen den Gegenspieler Glukagon aus, der in der Leber Glykogen wieder zu Glukose spaltet.",
+      "Bei Diabetes mellitus ist diese Blutzuckerregulation gestört, sodass dauerhaft zu hohe Glukosewerte Gefäße, Nerven, Nieren und Netzhaut schädigen können. Beim Typ-1-Diabetes (oft schon im Kindes- oder Jugendalter) zerstört eine Autoimmunreaktion die insulinproduzierenden β-Zellen — Betroffene leiden unter absolutem Insulinmangel und müssen lebenslang Insulin zuführen. Der viel häufigere Typ-2-Diabetes entsteht aus einem Zusammenspiel von erblicher Veranlagung und Lebensgewohnheiten (Bewegungsmangel, hochkalorische Ernährung, Übergewicht): Körperzellen reagieren zunehmend unempfindlich auf Insulin (Insulinresistenz). Frühe Bewegung, Ernährungsumstellung und Gewichtsnormalisierung können den Verlauf erheblich verbessern.",
+      "Die Schilddrüse zeigt exemplarisch die hierarchische Steuerung mit negativer Rückkopplung: Der Hypothalamus setzt TRH frei, der Hypophysenvorderlappen schüttet TSH aus, und die Schilddrüse bildet mithilfe von Iod die Hormone Thyroxin (T4) und Triiodthyronin (T3), die Stoffwechselrate, Wärmeproduktion und Entwicklung steuern. Hohe Thyroxinspiegel hemmen rückkoppelnd Hypothalamus und Hypophyse. Bei einer Überfunktion (Hyperthyreose, z. B. Morbus Basedow) steigt der Grundumsatz krankhaft an (Herzrasen, Gewichtsverlust, Unruhe, Schwitzen) und wird medikamentös (Thyreostatika), durch Radioiodtherapie oder Operation behandelt; bei einer Unterfunktion (Hypothyreose, z. B. durch Hashimoto-Thyreoiditis oder Iodmangel) verlangsamen sich Stoffwechsel und Antrieb (Müdigkeit, Frieren, Gewichtszunahme), was sich gezielt durch Einnahme von L-Thyroxin ausgleichen lässt."
+    ],
+    "example": "Nach einer kohlenhydratreichen Mahlzeit steigt der Blutzucker eines Gesunden von 85 mg/dL auf 135 mg/dL; Insulin senkt ihn binnen 2 Stunden zurück unter 100 mg/dL. Bei unbehandeltem Typ-1-Diabetes bleibt das Insulin aus, der Wert klettert über 250 mg/dL und Glukose wird ab der Nierenschwelle (~180 mg/dL) über den Urin ausgeschieden.",
+    "takeaway": "Negative Rückkopplung hält Blutzucker (Insulin/Glukagon) und Schilddrüsenhormone (TRH → TSH → Thyroxin) im Gleichgewicht; Störungen wie Diabetes Typ 1/Typ 2 sowie Hyper- und Hypothyreose erfordern ursachenbezogene Therapie und Prävention.",
+    "sourceIds": ["lehrplan-abu", "lehrplan-gh", "diabinfo", "schilddruese"],
+    "quiz": {
+      "question": "Was kennzeichnet die Ursache von Diabetes mellitus Typ 2 im Gegensatz zu Typ 1?",
+      "answer": "Eine zunehmende Insulinresistenz der Zielzellen, gefördert durch Veranlagung, Bewegungsmangel und Übergewicht.",
+      "wrong": [
+        "Eine vollständige Zerstörung der α-Zellen, sodass kein Glukagon mehr gebildet werden kann.",
+        "Ein akuter Iodmangel, durch den die Bauchspeicheldrüse kein Thyroxin mehr herstellt."
+      ],
+      "explanation": "Bei Typ 2 produziert die Bauchspeicheldrüse anfangs oft sogar viel Insulin, doch die Zielzellen sprechen schlechter darauf an; bei Typ 1 zerstört das Immunsystem die β-Zellen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Störungen von Blutzucker- und Schilddrüsenregulation zuordnen",
+      "instruction": "Ordne jeden klinischen Befund der zutreffenden hormonellen Störung zu.",
+      "categories": [
+        "Diabetes Typ 1",
+        "Diabetes Typ 2",
+        "Schilddrüsenüberfunktion",
+        "Schilddrüsenunterfunktion"
+      ],
+      "entries": [
+        {
+          "text": "Autoimmune Zerstörung der β-Zellen; absoluter Insulinmangel macht Insulingabe notwendig.",
+          "target": 0,
+          "feedback": "Typ-1-Diabetes beruht auf dem Verlust der eigenen Insulinproduktion."
+        },
+        {
+          "text": "Zielzellen reagieren vermindert auf Insulin; Bewegung und ausgewogene Ernährung verbessern die Werte deutlich.",
+          "target": 1,
+          "feedback": "Insulinresistenz steht im Zentrum des Typ-2-Diabetes."
+        },
+        {
+          "text": "Stark erhöhtes Thyroxin bei sehr niedrigem TSH; Herzrasen, Schwitzen und Gewichtsabnahme.",
+          "target": 2,
+          "feedback": "Hohe Schilddrüsenhormone steigern den Grundumsatz und drosseln per negativer Rückkopplung das TSH."
+        },
+        {
+          "text": "Zu wenig Thyroxin bei erhöhtem TSH; Müdigkeit, Frieren, Kropfneigung; Therapie mit L-Thyroxin.",
+          "target": 3,
+          "feedback": "Fehlt Thyroxin, fällt die negative Rückkopplung weg — die Hypophyse schüttet vermehrt TSH aus."
+        },
+        {
+          "text": "Iodmangel verhindert ausreichende Thyroxinsynthese; dauerhaft hohes TSH lässt das Drüsengewebe wachsen.",
+          "target": 3,
+          "feedback": "Ein Iodmangelkropf entsteht durch fehlende Hemmung der TSH-Ausschüttung."
+        }
+      ],
+      "conclusion": "Wer das Prinzip der negativen Rückkopplung beherrscht, kann selbst aus Laborwerten (wie TSH und Thyroxin) sofort auf den Ort der Störung schließen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre mithilfe der negativen Rückkopplung, warum bei einem chronischen Iodmangel ein Kropf (Struma) entsteht und warum im Blut gleichzeitig ein erhöhter TSH-Wert gemessen wird.",
+        "hints": [
+          "Wofür benötigt die Schilddrüse Iod?",
+          "Welche Folge hat ein zu niedriger Thyroxinspiegel für Hypothalamus und Hypophyse?"
+        ],
+        "model": "Ohne ausreichend Iod kann die Schilddrüse nur zu wenig Thyroxin (T4/T3) herstellen. Weil der niedrige Thyroxinspiegel Hypothalamus und Hypophyse nicht mehr negativ rückkoppelnd hemmt, schüttet der Hypophysenvorderlappen dauerhaft erhöhte Mengen TSH aus. Das anhaltende Wachstumssignal TSH regt die Schilddrüsenzellen zur Vergrößerung und Vermehrung an — es bildet sich ein Kropf (Struma).",
+        "criteria": [
+          "Iod als notwendiger Baustein für Thyroxin ist benannt.",
+          "Das Ausbleiben der negativen Rückkopplung auf Hypothalamus/Hypophyse ist korrekt erklärt.",
+          "Der erhöhte TSH-Spiegel wird schlüssig mit dem Wachstum der Schilddrüse (Kropf) verknüpft."
+        ]
+      },
+      "2": {
+        "prompt": "Vergleiche Diabetes mellitus Typ 1 und Typ 2 im Hinblick auf Ursachen, Insulinspiegel zu Krankheitsbeginn und sinnvolle Präventions- bzw. Behandlungsmaßnahmen.",
+        "hints": [
+          "Unterscheide Autoimmunprozess von Insulinresistenz und Lebensstilfaktoren.",
+          "Erläutere, warum Typ 2 oft lange unentdeckt bleibt."
+        ],
+        "model": "Beim Typ-1-Diabetes zerstören körpereigene Immunzellen die β-Zellen der Bauchspeicheldrüse, sodass von Beginn an ein absoluter Insulinmangel herrscht; eine Vorbeugung durch Lebensstil ist bisher nicht möglich, und die Therapie erfordert lebenslang angepasstes Insulin und Blutzuckerkontrolle. Beim Typ-2-Diabetes führen genetische Veranlagung, Bewegungsmangel und Übergewicht zu einer Insulinresistenz der Zielzellen; anfangs ist der Insulinspiegel sogar erhöht, weshalb die Krankheit oft jahrelang unbemerkt bleibt. Regelmäßige Bewegung, ballaststoffreiche Ernährung und Gewichtskontrolle beugen Typ 2 wirksam vor und bilden die Basis der Therapie.",
+        "criteria": [
+          "Ursachen (Autoimmunzerstörung vs. Insulinresistenz/Lebensstil) sind klar unterschieden.",
+          "Die gegensätzlichen Insulinspiegel zu Beginn sind korrekt benannt.",
+          "Passende Präventions- und Therapieansätze sind für beide Typen abgeleitet."
+        ]
+      }
+    },
+    "figures": ["bb13-blutzucker-schilddruese"],
+    "lab": "blutzucker"
+  },
+  {
+    "id": "bb13-weiblicher-zyklus",
+    "lb": 3,
+    "tracks": ["GH"],
+    "bindings": { "GH": 2 },
+    "title": "Hormonelle Steuerung des weiblichen Zyklus und Familienplanung",
+    "period": "B13 LB 2 (GH) · Informations- und Steuerungssysteme",
+    "intro": "Vier Hormone — FSH, LH, Östrogen und Progesteron — takten im fein abgestimmten Wechsel aus negativer und positiver Rückkopplung Eireifung, Eisprung und Gebärmutterschleimhaut.",
+    "paragraphs": [
+      "Der weibliche Menstruationszyklus dauert im Durchschnitt 28 Tage (mit normaler individueller Schwankung von etwa 24 bis 35 Tagen) und beginnt mit Tag 1 der Monatsblutung (Menstruation). Gesteuert wird er über die Hypothalamus-Hypophysen-Eierstock-Achse: GnRH aus dem Hypothalamus regt die Hypophyse zur Ausschüttung von FSH (Follikelstimulierendes Hormon) und LH (Luteinisierendes Hormon) an. In der ersten Zyklushälfte (Follikelphase) lässt FSH im Eierstock ein Eibläschen (Follikel) heranreifen, das zunehmend Östrogen bildet. Östrogen baut die Gebärmutterschleimhaut wieder auf.",
+      "Kurz vor Zyklusmitte schlägt die sonst negative Rückkopplung von Östrogen ab einer hohen Schwellenkonzentration kurzzeitig in eine positive Rückkopplung um: Die Hypophyse schüttet sprunghaft LH aus (LH-Peak), was etwa 24 bis 36 Stunden später den Eisprung (Ovulation, um Tag 14 bei einem 28-Tage-Zyklus) auslöst. Aus der zurückbleibenden Follikelhülle entsteht der Gelbkörper (Corpus luteum), der in der zweiten Zyklushälfte (Lutealphase) vor allem Progesteron und etwas Östrogen bildet. Progesteron wandelt die Schleimhaut für eine mögliche Einnistung um, hemmt per negativer Rückkopplung FSH und LH (sodass kein weiterer Follikel reift) und erhöht die morgendliche Basaltemperatur um etwa 0,3–0,5 °C. Bleibt eine Befruchtung aus, bildet sich der Gelbkörper nach etwa 12 bis 14 Tagen zurück, die Hormonspiegel fallen ab und die nächste Menstruation beginnt.",
+      "Die Empfängnisbereitschaft (fruchtbares Fenster) erstreckt sich über etwa 5 bis 6 Tage pro Zyklus: Zwar ist die gesprungene Eizelle nur rund 12 bis 24 Stunden befruchtungsfähig, doch Spermien überleben im fruchtbaren Zervixschleim bis zu 3 bis 5 Tage. Methoden der Familienplanung setzen genau an dieser hormonellen Steuerung an: Die symptothermale Methode kombiniert Basaltemperatur und Zervixschleim zur Eingrenzung fruchtbarer Tage (Zyklusschwankungen beachten!); hormonelle Verhütungsmittel wie die Kombinationspille führen niedrig dosierte Östrogen- und Gestagenderivate zu, die per negativer Rückkopplung den LH-Peak und damit den Eisprung unterdrücken — schützen aber im Gegensatz zu Kondomen nicht vor sexuell übertragbaren Infektionen."
+    ],
+    "example": "Bei einem 32-Tage-Zyklus liegt der Eisprung meist nicht an Tag 14, sondern um Tag 18, weil die Gelbkörperphase relativ konstant 12 bis 14 Tage dauert, während vor allem die Follikelphase schwankt. Das fruchtbare Fenster beginnt durch die Spermienüberlebenszeit bereits rund 4 bis 5 Tage vorher (ab Tag 13).",
+    "takeaway": "FSH und Östrogen steuern die Follikelphase, der durch positive Rückkopplung ausgelöste LH-Peak den Eisprung und das Gelbkörperhormon Progesteron die Lutealphase; Spermienüberlebenszeit und Zyklusschwankungen bestimmen das fruchtbare Fenster.",
+    "sourceIds": ["lehrplan-gh", "familienplanung"],
+    "quiz": {
+      "question": "Welches hormonelle Ereignis löst den Eisprung (Ovulation) unmittelbar aus?",
+      "answer": "Ein steiler Anstieg des luteinisierenden Hormons (LH-Peak) infolge positiver Rückkopplung bei hohem Östrogenspiegel.",
+      "wrong": [
+        "Das plötzliche Absinken von Progesteron am ersten Tag der Monatsblutung.",
+        "Eine dauerhafte Blockade der Hypophyse durch hohe Progesteronwerte in der Follikelphase."
+      ],
+      "explanation": "Überschreitet Östrogen gegen Ende der Follikelphase eine hohe Schwelle, löst es eine kurzzeitige positive Rückkopplung auf Hypothalamus und Hypophyse aus — der resultierende LH-Peak bewirkt den Eisprung."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Ablauf eines 28-tägigen Menstruationszyklus ordnen",
+      "instruction": "Ordne die fünf hormonellen und physiologischen Phasen vom Zyklusbeginn bis zur nächsten Blutung.",
+      "categories": [],
+      "entries": [
+        {
+          "text": "Menstruation (Tag 1–5): niedrige Östrogen- und Progesteronwerte, FSH beginnt zu steigen",
+          "target": 0,
+          "feedback": "Der Hormonabfall löst das Abstoßen der Schleimhaut aus und hebt die Hemmung auf FSH auf."
+        },
+        {
+          "text": "Follikelphase: FSH lässt einen Follikel reifen, der zunehmend Östrogen zum Schleimhautaufbau bildet",
+          "target": 1,
+          "feedback": "Östrogen regeneriert die Gebärmutterschleimhaut und bereitet den Eisprung vor."
+        },
+        {
+          "text": "LH-Peak und Eisprung (um Tag 14): reife Eizelle verlässt den Follikel in den Eileiter",
+          "target": 2,
+          "feedback": "Der durch hohe Östrogenspiegel ausgelöste LH-Peak markiert die Mitte des 28-Tage-Zyklus."
+        },
+        {
+          "text": "Lutealphase: Gelbkörper bildet Progesteron, hemmt FSH/LH und hält die Schleimhaut einnistungsbereit",
+          "target": 3,
+          "feedback": "Progesteron stabilisiert die Schleimhaut und verhindert eine weitere Eireifung."
+        },
+        {
+          "text": "Rückbildung des Gelbkörpers ohne Befruchtung: Progesteron und Östrogen fallen stark ab",
+          "target": 4,
+          "feedback": "Der plötzliche Hormonentzug leitet den nächsten Zyklus mit der Menstruation ein."
+        }
+      ],
+      "conclusion": "Das Zusammenspiel von Hypophyse (FSH/LH) und Eierstock (Östrogen/Progesteron) bildet einen selbsttaktenden biologischen Regelkreis."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre, warum die fruchtbare Phase einer Frau rund 5 bis 6 Tage dauert, obwohl die Eizelle nach dem Eisprung höchstens 24 Stunden befruchtungsfähig ist.",
+        "hints": [
+          "Berücksichtige die Überlebensdauer beider Keimzellen (Eizelle und Spermien).",
+          "Benenne die Rolle des fruchtbaren Zervixschleims um den Eisprung."
+        ],
+        "model": "Zwar bleibt die Eizelle nach der Ovulation nur etwa 12 bis 24 Stunden befruchtungsfähig, doch können Spermien im hormonell verflüssigten, nährstoffreichen Zervixschleim der Tage vor dem Eisprung bis zu 3 bis 5 Tage überleben. Deshalb kann ungeschützter Geschlechtsverkehr bereits mehrere Tage vor dem Eisprung zu einer Befruchtung führen, sodass das fruchtbare Fenster insgesamt etwa 5 bis 6 Tage umfasst.",
+        "criteria": [
+          "Kurze Befruchtungsfähigkeit der Eizelle (ca. 12–24 h) ist genannt.",
+          "Mehrtägige Überlebenszeit von Spermien (ca. 3–5 Tage) ist einbezogen.",
+          "Daraus wird die Gesamtdauer des fruchtbaren Fensters logisch hergeleitet."
+        ]
+      },
+      "2": {
+        "prompt": "Erläutere das hormonelle Wirkprinzip der Antibabypille (Kombinationspräparat) anhand der negativen Rückkopplung und begründe, warum eine rein kalenderbasierte Berechnung („Tag 14“) für eine sichere Verhütung nicht ausreicht.",
+        "hints": [
+          "Welche Hormone der Hypophyse werden durch künstliche Östrogen- und Gestagengaben gehemmt?",
+          "Welche Phase des Zyklus schwankt bei Stress, Krankheit oder individuellen Zykluslängen besonders stark?"
+        ],
+        "model": "Die Kombinationspille führt konstant niedrig dosierte Östrogene und Gestagene (Progesteron-ähnliche Stoffe) zu. Über negative Rückkopplung hemmen diese Hormone die Ausschüttung von GnRH, FSH und insbesondere den LH-Peak aus der Hypophyse, sodass weder ein Follikel vollständig heranreift noch ein Eisprung stattfindet; zudem verdickt sich der Zervixschleim. Die reine Kalendermethode („Tag 14“) ist hingegen unsicher, weil die Follikelphase individuell und durch Stress, Schlafmangel oder Infekte stark schwankt, sodass sich der Eisprung unvorhergesehen verschieben kann.",
+        "criteria": [
+          "Die Hemmung von FSH und LH-Peak durch negative Rückkopplung ist korrekt dargestellt.",
+          "Die individuelle und situationsbedingte Variabilität der Follikelphase wird erklärt.",
+          "Beide Methoden werden sachlich hinsichtlich Wirkmechanismus und Zuverlässigkeit eingeordnet."
+        ]
+      }
+    },
+    "figures": ["bb13-weiblicher-zyklus"],
+    "lab": "zyklus"
+  },
+  {
+    "id": "bb13-disstress-regulation",
+    "lb": 3,
+    "tracks": ["ABU", "GH"],
+    "bindings": { "ABU": 2, "GH": 2 },
+    "title": "Disstress im Zusammenspiel von Nerven- und Hormonsystem",
+    "period": "B13 LB 2 (ABU, GH) · Informations- und Steuerungssysteme",
+    "intro": "Kurzzeitiger Stress rettete unseren Vorfahren das Leben — doch wenn Leistungsdruck ohne Erholung zum Dauerzustand wird, schädigt genau dieses uralte Schutzprogramm Herz, Stoffwechsel und Immunsystem.",
+    "paragraphs": [
+      "Reagiert der Körper auf eine Herausforderung (Stressor), unterscheidet man anregenden, kurzfristig bewältigbaren Eustress von chronischem, als überfordernd erlebtem Disstress. Ausgelöst wird die Stressreaktion im Gehirn (Großhirnrinde, limbisches System, Hypothalamus), wenn eine Situation als bedrohlich oder unkontrollierbar bewertet wird. Daraufhin springen zwei eng gekoppelte Achsen an, die Nerven- und Hormonsystem unmittelbar verbinden.",
+      "Die schnelle sympathiko-adrenale Achse aktiviert innerhalb von Sekunden über den Sympathikus das Nebennierenmark, das Adrenalin und Noradrenalin ins Blut ausschüttet: Herzfrequenz, Blutdruck, Atemfrequenz, Muskelspannung und Blutzucker steigen schlagartig an („Kampf-oder-Flucht“-Reaktion), während Verdauung und Regeneration gedrosselt werden. Hält der Stressor länger an, aktiviert der Hypothalamus zusätzlich die langsamere Hypothalamus-Hypophysen-Nebennierenrinden-Achse (HHN-Achse): CRH → ACTH → Cortisol aus der Nebennierenrinde. Cortisol stellt anhaltend Energie (Glukoneogenese) bereit, dämpft aber gleichzeitig Entzündungs- und Immunreaktionen.",
+      "Folgt auf eine Belastung keine echte Erholungsphase (Parasympathikus), entsteht Disstress: Dauerhaft erhöhte Adrenalin- und Cortisolspiegel fördern Bluthochdruck, Herz-Kreislauf-Erkrankungen, Schlafstörungen, Konzentrationsabfall, Magen-Darm-Beschwerden, erhöhte Infektanfälligkeit (durch Immunsuppression) und psychische Erschöpfung bis zum Burnout. Wirksame Stressprävention setzt an drei Hebeln an: Stressoren abbauen (Zeit- und Prioritätenplanung), körperliche Stresshormone gezielt abbauen (Bewegung, Schlaf, Entspannungsverfahren zur Parasympathikus-Aktivierung) und kognitive Bewertungen sowie soziale Unterstützung stärken."
+    ],
+    "example": "Vor einer mündlichen Prüfung schüttet das Nebennierenmark Adrenalin aus — du bist hellwach und reaktionsschnell (kurzfristiger Eustress). Hält derselbe Druck monatelang ohne Schlaf und Pausen an, bleibt Cortisol dauerhaft hoch: Die Konzentrationsfähigkeit sinkt und häufige Erkältungen treten auf (Disstress).",
+    "takeaway": "Stress verknüpft die schnelle Sympathikus-Adrenalin-Achse mit der langsamen Hypothalamus-Hypophysen-Cortisol-Achse; ohne parasympathische Erholung schädigt dauerhafter Disstress Kreislauf, Stoffwechsel, Schlaf und Immunsystem.",
+    "sourceIds": ["lehrplan-abu", "lehrplan-gh", "dasgehirn"],
+    "quiz": {
+      "question": "Welche Hormonachse führt bei anhaltendem Disstress zu dauerhaft erhöhtem Blutzucker und geschwächter Immunabwehr?",
+      "answer": "Die Hypothalamus-Hypophysen-Nebennierenrinden-Achse (CRH → ACTH → Cortisol).",
+      "wrong": [
+        "Die Ausschüttung von Insulin aus den β-Zellen infolge starker Parasympathikus-Aktivität.",
+        "Die direkte Freisetzung von Thyroxin aus dem Nebennierenmark über motorische Nerven."
+      ],
+      "explanation": "Das Steroidhormon Cortisol aus der Nebennierenrinde mobilisiert langfristig Energiereserven (Glukoneogenese), unterdrückt aber bei dauerhaft hohem Spiegel die Aktivität von Immunzellen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Stressachsen, Disstress-Symptome und Bewältigungsstrategien ordnen",
+      "instruction": "Ordne jede Aussage dem passenden Bereich der Stressbiologie zu.",
+      "categories": [
+        "Schnelle Stressachse (Adrenalin)",
+        "Langsame Stressachse (Cortisol)",
+        "Folge von chronischem Disstress",
+        "Stressprävention"
+      ],
+      "entries": [
+        {
+          "text": "Sympathikus reizt das Nebennierenmark; Puls und Blutdruck steigen binnen Sekunden.",
+          "target": 0,
+          "feedback": "Die sympathiko-adrenale Achse liefert die sofortige Kampf-oder-Flucht-Reaktion."
+        },
+        {
+          "text": "Hypothalamus (CRH) und Hypophyse (ACTH) regen die Nebennierenrinde an.",
+          "target": 1,
+          "feedback": "Die HHN-Achse steuert die nachhaltige Ausschüttung des Steroidhormons Cortisol."
+        },
+        {
+          "text": "Häufige Infekte, Schlafstörungen, dauerhafter Bluthochdruck und Erschöpfung.",
+          "target": 2,
+          "feedback": "Anhaltend hohe Stresshormone schwächen das Immunsystem und belasten Gefäße und Schlaf."
+        },
+        {
+          "text": "Regelmäßiger Ausdauersport, Atemübungen und realistische Zeitplanung mit festen Pausen.",
+          "target": 3,
+          "feedback": "Bewegung baut Stresshormone ab und Erholung aktiviert gezielt den Parasympathikus."
+        },
+        {
+          "text": "Dauerhaft gebremste Verdauungstätigkeit und wiederkehrende Magenschleimhautreizungen.",
+          "target": 2,
+          "feedback": "Chronische Sympathikus-Dominanz beeinträchtigt Durchblutung und Schutz der Verdauungsorgane."
+        }
+      ],
+      "conclusion": "Wer die biologischen Stressachsen kennt, versteht, warum Bewegung, Schlaf und Pausen medizinisch notwendige Gegenregulation sind."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle die beiden biologischen Stressachsen (Adrenalin-Achse und Cortisol-Achse) gegenüber und erkläre, warum chronischer Disstress die Anfälligkeit für Infektionskrankheiten erhöht.",
+        "hints": [
+          "Nenne jeweils Steuerzentrum, Übertragungsweg, Drüse, Hormon und zeitlichen Verlauf.",
+          "Verknüpfe langfristig erhöhtes Cortisol mit der Aktivität von Leukozyten."
+        ],
+        "model": "Die schnelle Achse läuft neuronal über Hypothalamus und Sympathikus direkt zum Nebennierenmark, das binnen Sekunden Adrenalin und Noradrenalin freisetzt und Kreislauf sowie Energiereserven mobilisiert. Die langsamere Achse arbeitet hormonell über Hypothalamus (CRH) und Hypophyse (ACTH) auf die Nebennierenrinde, die Cortisol ausschüttet. Bei chronischem Disstress bleibt der Cortisolspiegel dauerhaft hoch; da Cortisol Entzündungsreaktionen und die Vermehrung von Immunzellen (Lymphozyten) hemmt, steigt die Anfälligkeit für Infekte.",
+        "criteria": [
+          "Beide Stressachsen sind mit ihren Stationen und Hormonen sauber gegenübergestellt.",
+          "Der zeitliche Unterschied (Sekunden vs. Minuten/Stunden) wird klar benannt.",
+          "Die immunsuppressive Wirkung von dauerhaft erhöhtem Cortisol erklärt die Infektanfälligkeit."
+        ]
+      },
+      "2": {
+        "prompt": "In der Abiturvorbereitung schläft ein Mitschüler nur noch fünf Stunden pro Nacht, trinkt abends Energy-Drinks und verzichtet völlig auf Sport. Analysiere die physiologischen Folgen und entwirf einen biologisch begründeten Tages-Gegenplan.",
+        "hints": [
+          "Beziehe Sympathikus, Parasympathikus, Cortisolabbau und Gedächtniskonsolidierung im Schlaf ein.",
+          "Formuliere drei konkrete, biologisch begründete Verhaltensregeln."
+        ],
+        "model": "Schlafmangel, Koffein am Abend und fehlende Bewegung halten den Sympathikus und die Cortisolachse dauerhaft aktiv, während die parasympathische Regeneration ausbleibt — das verschlechtert genau jene Gedächtniskonsolidierung im Schlaf, die für das Abitur nötig ist, und fördert Erschöpfung sowie Herzrasen. Ein wirksamer Gegenplan umfasst erstens regelmäßige 7 bis 8 Stunden Schlaf ohne Koffein ab dem Nachmittag, zweitens tägliche 30 Minuten moderate Bewegung zum biologischen Abbau von Stresshormonen und drittens strukturierte Lernblöcke mit echten Pausen (z. B. Atem- oder Entspannungsphasen) zur Aktivierung des Parasympathikus.",
+        "criteria": [
+          "Das physiologische Ungleichgewicht zwischen Sympathikus/Cortisol und Parasympathikus ist analysiert.",
+          "Der negative Einfluss auf Schlaf und Gedächtnisleistung wird fachlich benannt.",
+          "Drei konkrete Verhaltensregeln sind biologisch begründet."
+        ]
+      }
+    },
+    "figures": ["bb13-disstress-regulation"]
+  }
+]

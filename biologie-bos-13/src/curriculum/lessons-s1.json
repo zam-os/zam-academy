@@ -1,0 +1,344 @@
+[
+  {
+    "id": "bb13-modelle-erkenntnisweg",
+    "lb": 1,
+    "tracks": [
+      "ABU",
+      "GH",
+      "S"
+    ],
+    "bindings": {
+      "ABU": 1,
+      "GH": 1,
+      "S": 1
+    },
+    "title": "Ideelle Modelle, Erkenntnisweg und Grenzen der Wissenschaft",
+    "period": "B13 LB 1 (ABU, GH, S) · Naturwissenschaftliche Denk- und Arbeitsweisen",
+    "intro": "Biologische Systeme sind zu klein, zu langsam oder zu vernetzt für den direkten Blick — ideelle Modelle machen ihre Gesetzmäßigkeiten überprüfbar, haben aber klare Grenzen.",
+    "review": "Knüpft an die Basiskonzepte (System, Struktur und Funktion, Entwicklung) aus B12 an.",
+    "paragraphs": [
+      "In der Oberstufe arbeitest du mit ideellen Denkmodellen wie der Ionentheorie des Aktionspotenzials, dem Gleitfilamentmodell des Muskels, der ökologischen Nische oder der synthetischen Evolutionstheorie. Jedes Modell hebt gezielt bestimmte Zusammenhänge hervor und blendet Nebeneffekte aus, damit du Vorhersagen auf unbekannte Problemstellungen übertragen kannst. Genau darin liegt jedoch auch seine Grenze: Ein vereinfachtes Regelkreis- oder Membranmodell zeigt keine räumlichen Molekülbewegungen, keine individuellen Schwankungen und keinen zeitlichen Maßstab im Maß 1 zu 1.",
+      "Naturwissenschaftliche Erkenntnis folgt dem hypothetisch-deduktiven Weg: Aus einer Beobachtung entsteht eine präzise Fragestellung, daraus eine falsifizierbare Hypothese, die durch Experimente, Vergleichsreihen oder Modellrechnungen geprüft wird. Historische Beispiele — etwa der Übergang von Lamarcks Vererbung erworbener Eigenschaften zu Darwins Selektionstheorie oder die Weiterentwicklung des Membranmodells — belegen, dass Forschungsergebnisse stets vorläufig bleiben und revidiert werden, sobald neue Messmethoden präzisere Daten liefern.",
+      "Besonders deutlich werden die Grenzen naturwissenschaftlichen Wissens bei medizinischen, ökologischen oder historischen Fragen: Evolution lässt sich im Labor nur eingeschränkt wiederholen, und naturwissenschaftliche Daten allein beantworten keine Wertfragen. Sie liefern belastbare Fakten über Risiken, Wirkungen und Wahrscheinlichkeiten — wie eine Gesellschaft oder ein Patient diese Ergebnisse gewichtet, erfordert zusätzliche ethische, kulturelle und medizinische Abwägungen."
+    ],
+    "example": "Das einfache Zweikammermodell einer Membran erklärt zuverlässig, warum das Zellinnere bei selektiver Durchlässigkeit für K⁺ negativ wird. Für das Ruhepotenzial von rund −70 mV spielen auch die Konzentrationen und Durchlässigkeiten weiterer Ionen wie Na⁺ eine Rolle. Es zeigt aber nicht die dreidimensionale Faltung einzelner Kanalproteine oder den lokal schwankenden ATP-Verbrauch im lebenden Axon — für diese Fragen braucht die Forschung eigene Strukturmodelle.",
+    "takeaway": "Ideelle Modelle erklären gezielt ausgewählte Zusammenhänge und ermöglichen Vorhersagen, bleiben aber vereinfachte Abbilder; naturwissenschaftliche Erkenntnisse sind überprüfbar, vorläufig und beantworten keine Wertfragen allein.",
+    "sourceIds": [
+      "lehrplan-abu",
+      "lehrplan-gh",
+      "lehrplan-s",
+      "fachprofil"
+    ],
+    "quiz": {
+      "question": "Was kennzeichnet eine wissenschaftlich tragfähige Hypothese im naturwissenschaftlichen Erkenntnisweg?",
+      "answer": "Sie formuliert eine überprüfbare Wenn-dann-Vorhersage, die durch empirische Daten widerlegt (falsifiziert) werden kann.",
+      "wrong": [
+        "Sie steht nach einem einzigen gelungenen Versuch endgültig fest und braucht keine weitere Prüfung.",
+        "Sie bewertet vor allem, ob ein biologischer Eingriff moralisch erwünscht oder unerwünscht ist."
+      ],
+      "explanation": "Falsifizierbarkeit ist das zentrale Qualitätsmerkmal naturwissenschaftlicher Hypothesen: Nur Aussagen, die an Mess- oder Beobachtungsdaten scheitern könnten, lassen sich wissenschaftlich prüfen und weiterentwickeln."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Aussagen zu Modellen und Erkenntnisgrenzen einordnen",
+      "instruction": "Ordne jede Aussage dem passenden Bereich wissenschaftstheoretischer Reflexion zu.",
+      "categories": [
+        "Leistung eines Modells",
+        "Grenze eines Modells",
+        "Grenze naturwissenschaftlicher Erkenntnis"
+      ],
+      "entries": [
+        {
+          "text": "Das Schlüssel-Schloss-Modell sagt voraus, dass ein blockierter Rezeptor kein Signal auslöst.",
+          "target": 0,
+          "feedback": "Das Modell überträgt ein Wirkprinzip erfolgreich auf neue Substanzen und liefert überprüfbare Vorhersagen."
+        },
+        {
+          "text": "Das starre Schlüssel-Schloss-Schema vernachlässigt die flexible Konformationsänderung des Rezeptorproteins.",
+          "target": 1,
+          "feedback": "Hier stößt die Vereinfachung an ihre fachliche Grenze; ein verfeinertes Modell (Induced Fit) ergänzt den Aspekt."
+        },
+        {
+          "text": "Aus der statistischen Wirksamkeit einer Therapie folgt nicht automatisch, welche Nebenwirkungen ein Mensch persönlich tragen möchte.",
+          "target": 2,
+          "feedback": "Empirische Daten klären Wahrscheinlichkeiten, aber persönliche Wertentscheidungen liegen außerhalb der reinen Naturwissenschaft."
+        },
+        {
+          "text": "Eine schematische Nahrungskette macht den Energieverlust pro Trophieebene unmittelbar sichtbar.",
+          "target": 0,
+          "feedback": "Die Reduktion auf das Wesentliche macht die Gesetzmäßigkeit des Energieflusses rasch erkennbar."
+        },
+        {
+          "text": "Historische Artbildungsprozesse über Millionen Jahre lassen sich nicht vollständig im Labor wiederholen.",
+          "target": 2,
+          "feedback": "Die Evolutionsbiologie arbeitet deshalb mit indirekten Belegen, Vergleichen und Modellen statt direkter Wiederholung."
+        }
+      ],
+      "conclusion": "Wer Modellleistung, Modellgrenze und erkenntnistheoretische Grenze sauber trennt, argumentiert in Klausuren und Fachgesprächen fachlich präzise."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre am Beispiel des Regelkreismodells für den Blutzucker, welche Leistung dieses ideelle Modell bietet und wo seine Grenzen liegen.",
+        "hints": [
+          "Benenne mindestens einen Zusammenhang, den das Regelkreisschema klar sichtbar macht (z. B. negative Rückkopplung).",
+          "Nenne zwei reale biologische Aspekte, die das vereinfachte Schema ausblendet."
+        ],
+        "model": "Das Regelkreismodell zeigt übersichtlich das Prinzip der negativen Rückkopplung zwischen Istwert (Blutzuckerkonzentration), Messfühler, Hormonausschüttung (Insulin und Glukagon) und Zielorganen. Seine Grenze liegt darin, dass es individuelle Unterschiede in der Insulinsensitivität, zeitliche Verzögerungen durch Verdauung oder den Einfluss von Stresshormonen stark vereinfacht oder ausblendet.",
+        "criteria": [
+          "Eine konkrete Erklärungsleistung des Modells ist benannt.",
+          "Mindestens zwei realistische Grenzen der Vereinfachung sind angegeben.",
+          "Der Bezug zum Basiskonzept System oder zur Vorläufigkeit von Modellen wird deutlich."
+        ]
+      },
+      "2": {
+        "prompt": "Ein neues Medikament senkt in einer Studie das Risiko einer Erbkrankheitsfolge um 40 %, kostet aber sehr viel Geld und hat seltene Nebenwirkungen. Erläutere, welche Fragen die Biologie beantworten kann und wo alternative Lösungs- und Bewertungsstrategien nötig sind.",
+        "hints": [
+          "Trenne empirisch messbare Daten von normativen Werturteilen.",
+          "Zeige, wie Naturwissenschaft und gesellschaftliche Ethik zusammenwirken."
+        ],
+        "model": "Naturwissenschaftliche Studien klären den Wirkmechanismus, die statistische Risikosenkung von 40 %, die Häufigkeit von Nebenwirkungen und die Datenqualität des Studiendesigns. Ob die Kosten solidarisch getragen werden sollen und welches Nebenwirkungsrisiko für Betroffene vertretbar ist, lässt sich jedoch nicht durch Experimente messen. Hier sind medizinethische Abwägungen, Patientenperspektiven und gesundheitspolitische Kriterien als ergänzende Bewertungsstrategien erforderlich.",
+        "criteria": [
+          "Empirisch prüfbare Fragen (Wirkung, Risiko, Datenqualität) sind korrekt abgegrenzt.",
+          "Wert- und Verteilungsfragen werden klar als nicht rein naturwissenschaftlich eingeordnet.",
+          "Das Zusammenspiel von Faktenbasis und ethischer Bewertung ist schlüssig begründet."
+        ]
+      }
+    },
+    "figures": [
+      "bb13-modelle-erkenntnisweg"
+    ]
+  },
+  {
+    "id": "bb13-experiment-quellen-daten",
+    "lb": 1,
+    "tracks": [
+      "ABU",
+      "GH",
+      "S"
+    ],
+    "bindings": {
+      "ABU": 1,
+      "GH": 1,
+      "S": 1
+    },
+    "title": "Untersuchungsdesign, Fehlerquellen und Quellenkritik",
+    "period": "B13 LB 1 (ABU, GH, S) · Naturwissenschaftliche Denk- und Arbeitsweisen",
+    "intro": "Belastbare Daten entstehen nicht zufällig: Erst saubere Variablenkontrolle, Fehleranalyse, passende Darstellungsformen und kritische Quellenprüfung machen Befunde tragfähig.",
+    "paragraphs": [
+      "Wenn du in der Oberstufe Experimente oder Messreihen planst — etwa zur Nervenleitgeschwindigkeit, zur Fotosyntheserate oder zur Gewässerqualität —, entscheidet das Untersuchungsdesign über die Gültigkeit der Ergebnisse. Eine einzige unabhängige Variable wird gezielt verändert, die abhängige Variable mit geeichten Geräten gemessen, und alle Störgrößen (Temperatur, pH-Wert, Beleuchtung, Probengröße) werden konstant gehalten. Ein Kontrollansatz und mehrere Wiederholungen machen Zufallsabweichungen von systematischen Effekten unterscheidbar.",
+      "Zur Auswertung gehört eine ehrliche Fehleranalyse: Systematische Fehler (z. B. falsch kalibriertes pH-Meter, undichte Apparatur oder ungeeigneter Kontrollansatz) verschieben alle Messwerte in dieselbe Richtung, während zufällige Ablese- und Streufehler die Messwerte um den wahren Wert schwanken lassen. Passende Darstellungsformen wie Linien- oder Punktdiagramme, Flussdiagramme, Regelkreise, Kladogramme oder Concept-Maps machen Wirkungszusammenhänge adressatengerecht sichtbar — ohne Achsen zu verzerren.",
+      "Ebenso wichtig ist die kritische Prüfung fach- und populärwissenschaftlicher Internetquellen: Vertrauenswürdige Quellen nennen Autorinnen oder Institutionen, Veröffentlichungsdatum, Methodik und Originalbelege (z. B. Fachjournale, RKI, UBA, IQWiG) und trennen Befund von Meinung. Sensationsüberschriften, fehlende Stichprobengrößen, kommerzielle Eigeninteressen oder ungeprüfte Einzelberichte sind klare Warnsignale."
+    ],
+    "example": "In einer neurobiologischen Reaktionszeitmessung schwanken drei Einzelmessungen zwischen 210 ms und 265 ms, weil der Raum laut war und die Versuchsperson abgelenkt wurde. Durch eine ruhige Messumgebung, 10 Wiederholungen und Berechnung des Mittelwerts sinkt der zufällige Streufehler deutlich, und erst dann lässt sich der Einfluss von Müdigkeit valide prüfen.",
+    "takeaway": "Valide Ergebnisse erfordern kontrollierte Variablen, geeignete Kontrollen, Wiederholungen und eine offene Fehleranalyse; verlässliche Quellen sind transparent in Autorschaft, Methodik, Aktualität und Belegen.",
+    "sourceIds": [
+      "lehrplan-abu",
+      "lehrplan-gh",
+      "lehrplan-s",
+      "fachprofil"
+    ],
+    "quiz": {
+      "question": "Welcher Fehler liegt vor, wenn ein unkalibriertes Fotometer jede Probe konstant um 0,15 Einheiten zu hoch misst?",
+      "answer": "Ein systematischer Messfehler, der alle Messwerte in dieselbe Richtung verschiebt.",
+      "wrong": [
+        "Ein zufälliger Ablesefehler, der sich durch dreimaliges Messen von selbst aufhebt.",
+        "Eine fehlende biologische Variabilität der untersuchten Proben."
+      ],
+      "explanation": "Ein Kalibrierfehler tritt bei jeder Messung gleichgerichtet auf. Mehr Wiederholungen mit demselben falsch eingestellten Gerät beseitigen ihn nicht — nötig ist eine Neukalibrierung gegen einen Leerwert (Blindprobe)."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Versuchsdesign, Fehlerart und Quellenqualität prüfen",
+      "instruction": "Ordne die fünf Praxisbefunde aus Unterricht und Recherche der passenden Kategorie zu.",
+      "dataTable": {
+        "title": "Messreihe: Reaktionszeit nach 0 h vs. 20 h Wachzeit (je n = 5)",
+        "unit": "ms",
+        "rows": [
+          {
+            "label": "Ausgeruht (Mittelwert)",
+            "value": 218
+          },
+          {
+            "label": "20 h wach (Mittelwert)",
+            "value": 284
+          },
+          {
+            "label": "Fehlkalibrierter Timer (+40 ms Offset)",
+            "value": 258
+          }
+        ],
+        "note": "Kontrollierte Raumbedingungen; nur Wachzeit als unabhängige Variable verändert."
+      },
+      "categories": [
+        "Systematischer Fehler",
+        "Zufälliger Fehler",
+        "Tragfähige Quelle",
+        "Fragwürdige Quelle"
+      ],
+      "entries": [
+        {
+          "text": "Die pH-Elektrode wurde vor der Gewässermessung nicht mit Pufferlösung kalibriert und zeigt stets 0,6 zu wenig an.",
+          "target": 0,
+          "feedback": "Eine konstante Verschiebung in eine Richtung ist ein klassischer systematischer Fehler."
+        },
+        {
+          "text": "Beim Ablesen der Gasblasen pro Minute schwankt der Wert von Durchgang zu Durchgang leicht um ±2 Blasen.",
+          "target": 1,
+          "feedback": "Unregelmäßige Schwankungen um den Mittelwert sind zufällige Fehler, die durch Wiederholungen gemindert werden."
+        },
+        {
+          "text": "Ein Bericht des Umweltbundesamts nennt Messzeitraum, Probenanzahl, Nachweisgrenzen und Primärstudien.",
+          "target": 2,
+          "feedback": "Transparente Institution, dokumentierte Methodik und prüfbare Primärbelege kennzeichnen eine verlässliche Quelle."
+        },
+        {
+          "text": "Ein Blog verkauft Nahrungsergänzungsmittel und verspricht „100 % Schutz vor Stress“ ohne Studienangabe.",
+          "target": 3,
+          "feedback": "Kommerzielles Eigeninteresse, Absolutheitsversprechen und fehlende Belege sprechen gegen fachliche Verlässlichkeit."
+        },
+        {
+          "text": "Ein Impfartikel des Robert Koch-Instituts trennt epidemiologische Fallzahlen sauber von Unsicherheiten.",
+          "target": 2,
+          "feedback": "Nachvollziehbare Datenbasis und offene Angabe von Unsicherheiten sind Merkmale wissenschaftlicher Qualität."
+        }
+      ],
+      "conclusion": "Gute naturwissenschaftliche Arbeit prüft sowohl eigene Messdaten als auch fremde Quellen nach festen Qualitätskriterien."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Eine Gruppe misst die Fotosyntheserate bei zwei Temperaturen, verwendet aber für 25 °C eine hellere Lampe als für 15 °C und misst nur einmal. Benenne zwei Fehler im Design und schlage eine konkrete Verbesserung vor.",
+        "hints": [
+          "Prüfe, wie viele Variablen gleichzeitig verändert wurden.",
+          "Achte auf Stichprobenumfang und Wiederholungen."
+        ],
+        "model": "Erstens wurden zwei unabhängige Variablen gleichzeitig verändert (Temperatur und Lichtintensität), sodass der Effekt nicht eindeutig der Temperatur zugeordnet werden kann. Zweitens fehlt eine mehrfache Wiederholung, weshalb zufällige Ausreißer unerkannt bleiben. Zur Verbesserung müssen Lampenabstand und Lichtintensität in beiden Ansätzen identisch bleiben, ein Kontrollansatz ergänzt und mindestens drei bis fünf parallele Messungen je Temperatur durchgeführt werden.",
+        "criteria": [
+          "Die Vermischung von Temperatur und Lichtintensität wird als Störgröße erkannt.",
+          "Die fehlende Wiederholung bzw. Kontrolle wird als Validitätsmangel genannt.",
+          "Der Verbesserungsvorschlag stellt eine eindeutige Variablenkontrolle her."
+        ]
+      },
+      "2": {
+        "prompt": "Du recherchierst für ein Referat über die Zunahme von Kurzsichtigkeit bei Jugendlichen und findest einerseits eine Pressemeldung eines Brillenherstellers, andererseits eine Übersichtsarbeit des IQWiG. Begründe kriteriengeleitet, wie du beide Quellen bewertest und einsetzt.",
+        "hints": [
+          "Vergleiche Interessenlage, Transparenz der Daten und methodische Nachvollziehbarkeit.",
+          "Überlege, welche Darstellungsform sich für die Präsentation epidemiologischer Daten eignet."
+        ],
+        "model": "Die Übersichtsarbeit des IQWiG beruht auf systematisch ausgewerteten medizinischen Studien, nennt Stichproben, Unsicherheiten und Quellen und verfolgt kein Verkaufsinteresse — sie bildet daher die belastbare Hauptquelle für Zahlen und Ursachen. Die Pressemeldung des Brillenherstellers unterliegt wirtschaftlichen Interessen und kann allenfalls genutzt werden, um die öffentliche oder wirtschaftliche Perspektive kritisch einzuordnen, sofern zugrunde liegende Originalstudien unabhängig geprüft werden.",
+        "criteria": [
+          "Beide Quellen werden anhand konkreter Kriterien (Interessenlage, Methodik, Belege) verglichen.",
+          "Die IQWiG-Quelle wird fachlich begründet als Primärgrundlage priorisiert.",
+          "Der Umgang mit der Herstellerquelle bleibt differenziert statt pauschal."
+        ]
+      }
+    },
+    "figures": [
+      "bb13-experiment-quellen-daten"
+    ],
+    "lab": "versuchsdesign"
+  },
+  {
+    "id": "bb13-ethik-bewertung-praxis",
+    "lb": 1,
+    "tracks": [
+      "ABU",
+      "GH",
+      "S"
+    ],
+    "bindings": {
+      "ABU": 1,
+      "GH": 1,
+      "S": 1
+    },
+    "title": "Bioethische Entscheidungsfindung, Gesellschaft und Praxisbezug",
+    "period": "B13 LB 1 (ABU, GH, S) · Naturwissenschaftliche Denk- und Arbeitsweisen",
+    "intro": "Ob Gentechnik, Pränataldiagnostik, Organpräparation, Suchtprävention oder Landwirtschaft: Biologisches Wissen wirkt mitten in Gesellschaft und Beruf hinein und verlangt begründete Werturteile.",
+    "paragraphs": [
+      "Naturwissenschaftliche Forschung entsteht nicht im luftleeren Raum: Soziale, kulturelle, wirtschaftliche und politische Rahmenbedingungen lenken, welche Fragen gefördert und wie Anwendungen geregelt werden. Beispiele reichen von der historischen Aufnahme der Evolutionstheorie über gesetzliche Leitplanken wie das Gentechnik- und Gendiagnostikgesetz bis zur öffentlichen Debatte über Impfungen, Pflanzenschutzmittel oder Stammzellforschung.",
+      "Eine tragfähige ethische Urteilsbildung folgt einem systematischen Entscheidungsprozess statt einem Bauchgefühl: Zunächst klärst du die biologischen Fakten (Was ist technisch möglich, welche Risiken bestehen?). Danach benennst du das ethische Dilemma und die beteiligten Werte (z. B. Selbstbestimmung, Gesundheitsschutz, Menschenwürde, Nachhaltigkeit, Tierwohl). Durch bewussten Perspektivenwechsel prüfst du die Folgen für verschiedene Betroffene und formulierst ein eigenes, kriteriengeleitetes Urteil.",
+      "Denk an eine Entscheidung aus deiner Berufsausbildung. Ein Betrieb am Bach will Erträge sichern, das Wasserwerk möchte Einträge ins Wasser verringern. Welche Messwerte würden dir bei der Entscheidung helfen? Im Gesundheits- und Sozialwesen kann es um Selbstbestimmung und Fürsorge gehen. Beschreibe im Unterricht eine eigene Situation ohne Namen und prüfe dein Urteil aus der Sicht einer zweiten beteiligten Person."
+    ],
+    "example": "Bei der Präimplantationsdiagnostik (PID) prallen zwei gewichtige Werte aufeinander: das Recht der Eltern auf Schutz vor einer schweren genetischen Erkrankung des Kindes und der moralische Schutzstatus früher menschlicher Embryonen. Eine strukturierte Dilemma-Analyse trennt medizinische Fakten (Wahrscheinlichkeit, Ablauf) klar von der gesetzlichen und ethischen Güterabwägung.",
+    "takeaway": "Begründete bioethische Urteile trennen Fakten von Werten, vollziehen einen Perspektivenwechsel in Dilemma-Situationen und verknüpfen fachliches Wissen mit Verantwortung in Beruf und Gesellschaft.",
+    "sourceIds": [
+      "lehrplan-abu",
+      "lehrplan-gh",
+      "lehrplan-s",
+      "ethikrat"
+    ],
+    "quiz": {
+      "question": "Was ist der erste Schritt einer systematischen bioethischen Entscheidungsfindung in einer Dilemma-Situation?",
+      "answer": "Die gesicherten biologischen und medizinischen Fakten von Meinungen und Wertungen trennen.",
+      "wrong": [
+        "Zuerst die Mehrheitsmeinung abstimmen und erst danach die Fachdaten prüfen.",
+        "Nur die Perspektive der technisch fortschrittlichsten Interessengruppe betrachten."
+      ],
+      "explanation": "Ohne geklärte Sachbasis geraten ethische Diskussionen leicht in Fehlschlüsse. Erst auf Basis gesicherter Fakten lassen sich Wertekonflikte und Perspektiven sauber abwägen."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Schritte einer strukturierten bioethischen Urteilsbildung ordnen",
+      "instruction": "Bringe die fünf Schritte einer systematischen Entscheidungsfindung in die logische Reihenfolge.",
+      "categories": [],
+      "entries": [
+        {
+          "text": "Biologische und medizinische Fakten sowie Unsicherheiten des Falls klären",
+          "target": 0,
+          "feedback": "Jede tragfähige Bewertung beginnt mit einer sorgfältigen Sachanalyse."
+        },
+        {
+          "text": "Das ethische Dilemma und die konkurrierenden Werte präzise benennen",
+          "target": 1,
+          "feedback": "Erst wenn klar ist, welche Werte miteinander in Konflikt stehen, wird das Dilemma greifbar."
+        },
+        {
+          "text": "Perspektivenwechsel: Folgen und Handlungsoptionen für alle Betroffenen prüfen",
+          "target": 2,
+          "feedback": "Der Blick aus mehreren Rollen (z. B. Patient, Umwelt, Gesellschaft, Betrieb) verhindert Einseitigkeit."
+        },
+        {
+          "text": "Werte und Handlungsfolgen gegeneinander abwägen und gesetzliche Grenzen einbeziehen",
+          "target": 3,
+          "feedback": "Die Abwägung macht transparent, welches Kriterium im konkreten Fall stärker wiegt."
+        },
+        {
+          "text": "Ein eigenes, begründetes Urteil formulieren und dessen Bedingungen benennen",
+          "target": 4,
+          "feedback": "Am Ende steht eine nachvollziehbare, argumentativ überprüfbare eigene Position."
+        }
+      ],
+      "conclusion": "Mit dieser Schrittfolge kannst du auch unbekannte bioethische Konflikte im Abitur klar und differenziert erörtern."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Bei der Untersuchung eines Schweineauges im Fachunterricht äußert ein Mitschüler Unbehagen. Erkläre, wie man im Biologieunterricht eine respektvolle Haltung gegenüber Lebewesen und Organpräparaten begründet und konkret umsetzt.",
+        "hints": [
+          "Berücksichtige Herkunft des Materials (Schlachthof-Nebenprodukt) und Lernziel (Struktur-Funktions-Verständnis).",
+          "Benenne konkrete Verhaltensregeln für einen respektvollen Umgang im Fachraum."
+        ],
+        "model": "Organpräparate wie Schweineaugen stammen als Nebenprodukte aus der regulären Schlachtung, sodass kein Tier eigens für den Unterricht getötet wird. Eine respektvolle Haltung zeigt sich darin, den praktischen Lerngewinn klar zu begründen, das Präparat sachlich und sorgfältig ohne abwertende Kommentare zu behandeln, Hygieneregeln einzuhalten und Schülerinnen oder Schülern, die nicht selbst schneiden möchten, eine Beobachtungs- oder Dokumentationsrolle zu ermöglichen.",
+        "criteria": [
+          "Der ethische Grundsatz des Respekts gegenüber Lebewesen wird klar formuliert.",
+          "Mindestens zwei konkrete Umsetzungsregeln für den Fachraum sind genannt.",
+          "Die Perspektive von Mitschülerinnen und Mitschülern mit Unbehagen wird konstruktiv einbezogen."
+        ]
+      },
+      "2": {
+        "prompt": "In einem landwirtschaftlichen Ausbildungsbetrieb soll entschieden werden, ob ein stark verunkrauteter Acker mit einem Breitbandherbizid gespritzt oder mechanisch mit weiter Fruchtfolge bearbeitet wird. Führe eine kurze, kriteriengeleitete Abwägung mit Perspektivenwechsel durch.",
+        "hints": [
+          "Stelle betriebliche/wirtschaftliche Argumente ökologischen und gesellschaftlichen Werten gegenüber.",
+          "Begründe eine differenzierte eigene Entscheidung."
+        ],
+        "model": "Fachlich senkt ein Breitbandherbizid kurzfristig Arbeitszeit und Ertragsrisiko, kann aber Bodenleben, Begleitflora, Insektenvielfalt und über Abschwemmung auch Gewässer belasten. Die mechanische Unkrautregulierung mit weiter Fruchtfolge erfordert mehr Zeit und Planung, schützt aber langfristig Bodenfruchtbarkeit, Artenvielfalt und Grundwasser. Aus Betriebssicht zählt die wirtschaftliche Tragfähigkeit, aus gesellschaftlicher Sicht der nachhaltige Gewässerschutz. Eine differenzierte Lösung priorisiert vorbeugende Fruchtfolge und mechanische Pflege und greift im Sinne des integrierten Pflanzenschutzes erst nach Schadschwellenprüfung punktuell auf chemische Mittel zurück.",
+        "criteria": [
+          "Sachliche Folgen beider Handlungsoptionen sind korrekt dargestellt.",
+          "Mindestens zwei Perspektiven (z. B. Betrieb und Umwelt/Gesellschaft) werden abgewogen.",
+          "Das eigene Urteil ist kriteriengeleitet und differenziert begründet."
+        ]
+      }
+    },
+    "figures": [
+      "bb13-ethik-bewertung-praxis"
+    ]
+  }
+]
