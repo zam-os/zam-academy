@@ -202,6 +202,7 @@
   "nt-mittelschule-10": {"appChecks": ["verify-release", "check-curriculum"]},
   "physik-bos-12": {"appChecks": ["verify-release", "verify-browser"]},
   "physik-fos-13": {"appChecks": ["check-curriculum", "verify-release"], "cellChecks": ["validate-cell"]},
+  "physik-bos-13": {"appChecks": ["check-curriculum", "verify-release"], "cellChecks": ["validate-cell"]},
   "physik-gymnasium-10": {"cellChecks": ["validate-migration"]},
   "physik-gymnasium-11": {"cellChecks": ["validate-migration"]},
   "physik-gymnasium-12": {"cellChecks": ["validate-migration"]},

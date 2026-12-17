@@ -1,0 +1,1159 @@
+[
+  {
+    "id": "qa-doppelspalt",
+    "stage": "qa",
+    "plans": [
+      "alt",
+      "neu"
+    ],
+    "title": "Quantenobjekte am Doppelspalt",
+    "intro": "Vergleiche klassische Teilchen, klassische Wellen und einzelne Photonen am Doppelspalt.",
+    "paragraphs": [
+      "Klassische Teilchen wie Kugeln fliegen durch genau einen der beiden Spalte und treffen den Schirm an einem Ort. Mit vielen Teilchen entstehen zwei Streifen, deren Verteilung der Summe der beiden Einzelspaltmuster entspricht; Überlagerungsstreifen fehlen. Klassische Wellen durchlaufen beide Spalte gleichzeitig, überlagern sich hinter dem Doppelspalt und erzeugen helle und dunkle Interferenzstreifen.",
+      "Quantenobjekte wie Photonen oder Elektronen verhalten sich bei der Detektion wie einzelne Teilchen: Jedes Ereignis erscheint als ein lokaler Punkt auf dem Schirm. Claus Jönsson wies 1961 in Tübingen mit einem Elektronenstrahl erstmals Interferenz am Doppelspalt nach. Spätere Versuche schickten die Elektronen oder Photonen einzeln nacheinander durch den Doppelspalt: Auch dann bildet sich mit wachsender Zahl der Ereignisse ein Interferenzmuster. Für ein einzelnes Objekt lässt sich nur eine Wahrscheinlichkeit für den Auftreffort angeben; die Streifen sind statistisch entstandene Wahrscheinlichkeitsverteilungen.",
+      "Jedem Quantenobjekt lässt sich eine Wellenlänge zuordnen. Für Materieteilchen gilt die De-Broglie-Beziehung λ = h/p mit dem Planck'schen Wirkungsquantum h = 6,626 · 10⁻³⁴ J·s. Für ein Photon gilt λ = h c/E = c/f. Wird ein geladenes Teilchen der Ladung q und Masse m aus der Ruhe mit der Spannung U beschleunigt, ist p = √(2 m q U) und damit λ = h/√(2 m q U). Für makroskopische Körper ist diese Wellenlänge so winzig, dass Beugungseffekte nicht beobachtbar sind.",
+      "Beispiel. Ein Elektron wird mit 1000 V beschleunigt. Mit m = 9,11 · 10⁻³¹ kg und e = 1,602 · 10⁻¹⁹ C ist λ = 6,626 · 10⁻³⁴ / √(2 · 9,11 · 10⁻³¹ · 1,602 · 10⁻¹⁹ · 1000) m ≈ 3,88 · 10⁻¹¹ m = 38,8 pm. Dieselbe Wellenlänge erhält man aus dem Muster: Hinter einem Doppelspalt mit d = 2,0 µm liegen benachbarte Streifen im Abstand a = 1,0 m um Δy = 19,4 µm auseinander, also ist λ = dΔy/a = 2,0 · 10⁻⁶ m · 19,4 · 10⁻⁶ m/1,0 m = 38,8 pm."
+    ],
+    "takeaway": "Einzelne Quantenobjekte werden als einzelne Ereignisse nachgewiesen, viele Ereignisse bilden zusammen ein Interferenzmuster; die Wellenlänge folgt aus λ = h/p.",
+    "formulas": [
+      "λ = h/p (de Broglie)",
+      "p = m v (nichtrelativistisch)",
+      "λ = h/√(2 m q U) (Ladung q aus der Ruhe beschleunigt)",
+      "Maxima: d sin θ = k λ",
+      "h = 6,626 · 10⁻³⁴ J·s",
+      "aus dem Streifenmuster: λ = d Δy/a (kleine Winkel, Schirmabstand a)"
+    ],
+    "sourceIds": [
+      "lp-qa-alt",
+      "lp-qa",
+      "wiki-quantenobjekt",
+      "wiki-doppelspalt"
+    ],
+    "quiz": {
+      "question": "Was beobachtet man, wenn man einzelne Elektronen nacheinander durch einen Doppelspalt schickt und die Auftrefforte registriert?",
+      "answer": "Zuerst einzelne Punkte, nach sehr vielen Elektronen ein Interferenzmuster.",
+      "wrong": [
+        "Von Anfang an zwei getrennte Streifen ohne Interferenz.",
+        "Die Elektronen werden am Spalt in zwei Hälften geteilt."
+      ],
+      "explanation": "Jedes Elektron wird an einem Ort registriert. Die Wahrscheinlichkeitsverteilung vieler Elektronen zeigt die Interferenz."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Klassisches Teilchen oder Quantenobjekt?",
+      "instruction": "Ordne die Beschreibung der passenden Modellvorstellung zu.",
+      "categories": [
+        "Klassisches Teilchen",
+        "Quantenobjekt"
+      ],
+      "entries": [
+        {
+          "text": "fliegt durch genau einen Spalt und bildet zwei getrennte Streifen",
+          "target": 0,
+          "feedback": "Ein klassisches Teilchen hat eine Bahn und kann nicht mit sich selbst interferieren."
+        },
+        {
+          "text": "wird als einzelnes Ereignis registriert, bildet in großer Zahl aber Interferenzstreifen",
+          "target": 1,
+          "feedback": "Das ist der typische Nachweis einzelner Quantenobjekte."
+        },
+        {
+          "text": "hat zu jedem Zeitpunkt einen genau vorhersagbaren Ort und Impuls",
+          "target": 0,
+          "feedback": "Die klassische Mechanik beschreibt bekannte Bahnen; Quantenobjekte verhalten sich stochastisch."
+        }
+      ],
+      "conclusion": "Der Doppelspalt zeigt den Wellencharakter einzelner Quantenobjekte bei statistisch verteilter Detektion."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell 20 Ereignisse ein. Beschreibe die Verteilung und vergleiche sie mit der Darstellung bei 400 Ereignissen. Erkläre, warum man erst bei vielen Ereignissen von einem Interferenzmuster spricht.",
+        "hints": [
+          "Achte auf die Stärke der Schwankungen um die erwartete Kurve.",
+          "Ein einzelnes Quantenobjekt liefert nur einen Punkt; die Wahrscheinlichkeit zeigt sich statistisch."
+        ],
+        "model": "Bei 20 Ereignissen schwanken die relativen Häufigkeiten stark; einzelne Bereiche sind zufällig über- oder unterbesetzt. Bei 400 Ereignissen nähert sich die gemessene Verteilung der erwarteten Interferenzkurve deutlich an. Erst viele Einzelereignisse bilden die Wahrscheinlichkeitsverteilung ab.",
+        "criteria": [
+          "Starke Schwankungen bei wenigen Ereignissen genannt",
+          "Annäherung an die erwartete Verteilung bei vielen Ereignissen beschrieben",
+          "Statistische Deutung der Streifen erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Elektron wird mit 400 V beschleunigt. Berechne seine De-Broglie-Wellenlänge und vergleiche sie mit einem Proton, das dieselbe Spannung durchläuft. Begründe, warum beim Proton die Beugung schwerer zu beobachten ist.",
+        "hints": [
+          "Für beide gilt λ = h/√(2 m q U).",
+          "Die Masse des Protons ist etwa 1836-mal so groß wie die des Elektrons."
+        ],
+        "model": "Für das Elektron folgt λ ≈ 6,13 · 10⁻¹¹ m = 61,3 pm. Das Proton hat dieselbe Ladung, aber die rund 1836-fache Masse; seine Wellenlänge ist deshalb um den Faktor √1836 ≈ 43 kleiner, also etwa 1,43 pm. Beugung wird nur sichtbar, wenn die Wellenlänge mit den Abständen der Struktur vergleichbar ist; für das Proton sind viel kleinere Spalte nötig.",
+        "criteria": [
+          "Elektronenwellenlänge ≈ 61 pm berechnet",
+          "Protonenwellenlänge um Faktor etwa 43 kleiner bestimmt",
+          "Bedingung für beobachtbare Beugung genannt"
+        ]
+      }
+    },
+    "model": "qa-doppelspalt",
+    "calculation": "qa-doppelspalt"
+  },
+  {
+    "id": "qa-welcher-weg",
+    "stage": "qa",
+    "plans": [
+      "alt",
+      "neu"
+    ],
+    "title": "Welcher-Weg-Information und Komplementarität",
+    "intro": "Untersuche, wie eine Messung am Spalt das Interferenzmuster zerstört.",
+    "paragraphs": [
+      "Ein Quantenobjekt zeigt am Doppelspalt Interferenz, solange die beiden Wege nicht unterschieden werden können. Versucht man mit einem Detektor festzustellen, durch welchen Spalt das Objekt geht, verschwinden die Interferenzstreifen. Auf dem Schirm entsteht dann eine Verteilung, die der Summe der beiden Wege entspricht. Welcher-Weg-Information und Interferenzfähigkeit sind komplementär: Beide sind nicht gleichzeitig vollständig ausgeprägt; teilweise Weginformation lässt einen Rest des Musters übrig.",
+      "Die Messung muss nicht durch einen bewussten Beobachter erfolgen. Jede Markierung des Weges, etwa ein gestreutes Photon oder eine unterschiedliche Polarisation an den beiden Spalten, hinterlässt Information in der Umgebung. Dabei wird das Quantenobjekt mit dem Messsystem verschränkt; die feste Phasenbeziehung zwischen den beiden Wegen geht verloren. Man nennt diesen Vorgang Dekohärenz. Ein Quantenradierer kann die Markierung nachträglich wieder auslöschen und die Interferenz zurückbringen, ohne dabei Informationen schneller als Licht zu übertragen.",
+      "Die Quantenphysik veränderte im 20. Jahrhundert das physikalische Weltbild. Die klassische Vorstellung von genau bestimmten Bahnen wurde durch Wahrscheinlichkeitsaussagen ersetzt: Ein Quantenobjekt besitzt Eigenschaften wie Ort, Impuls oder Weg nicht unabhängig von der Messanordnung. Planck, Einstein, Bohr, de Broglie, Schrödinger, Heisenberg und Born entwickelten die Grundlagen. Grenzen klassischer Modelle zeigen sich gerade bei Experimenten wie dem Doppelspalt, dem Quantenradierer oder der Unbestimmtheitsrelation.",
+      "Die Unbestimmtheitsrelation von Heisenberg verknüpft die Unschärfen komplementärer Größen wie Ort x und Impuls p: Δx · Δp ≥ ħ/2 = h/(4π). Je genauer der Ort eines Quantenobjekts festgelegt wird, desto unbestimmter bleibt sein Impuls – und umgekehrt. Das ist keine Grenze der Messgeräte, sondern eine Eigenschaft der Quantenobjekte und markiert eine Grenze klassischer Bahnvorstellungen.",
+      "Beispiel. Werden Elektronen vor dem Doppelspalt mit Photonen beleuchtet, die den Spalt verraten, so verschwindet das Interferenzmuster. Löscht man die Spuren dieser Photonen mit einem geeigneten Quantenradierer, bevor die Weginformation endgültig festgelegt ist, können die Interferenzstreifen wieder sichtbar werden. Die Gesamtzahl der Elektronen ändert sich dabei nicht."
+    ],
+    "takeaway": "Welcher-Weg-Information und Interferenzfähigkeit schließen sich aus: Sobald der Weg eindeutig messbar ist, verschwinden die Interferenzstreifen.",
+    "formulas": [
+      "Komplementarität: Welcher-Weg-Information ↔ Interferenzfähigkeit",
+      "Interferenz: beide Wege kohärent überlagert",
+      "Welcher-Weg-Messung: Wege unterscheidbar, keine Kreuzterme",
+      "Quantenradierer: Löschen der Wegmarkierung kann Interferenz wiederherstellen",
+      "Δx · Δp ≥ ħ/2 = h/(4π) (Heisenbergsche Unbestimmtheitsrelation)",
+      "ħ = h/(2π)"
+    ],
+    "sourceIds": [
+      "lp-qa-alt",
+      "lp-qa",
+      "wiki-quantenradierer",
+      "wiki-quantenobjekt"
+    ],
+    "quiz": {
+      "question": "Warum verschwinden die Interferenzstreifen, wenn ein Detektor eindeutig misst, durch welchen Spalt ein Elektron geht?",
+      "answer": "Weil die Weginformation die Phasenbeziehung zwischen den beiden Möglichkeiten zerstört.",
+      "wrong": [
+        "Weil der Detektor das Elektron stoppt und verschluckt.",
+        "Weil das Elektron danach ein klassisches Teilchen ohne Welleneigenschaften ist."
+      ],
+      "explanation": "Sobald die Wege unterscheidbar sind, addieren sich die Wahrscheinlichkeiten der beiden Wege; die Überlagerung mit fester Phase fehlt."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Interferenz möglich oder nicht?",
+      "instruction": "Beurteile für jeden Aufbau, ob Interferenzstreifen entstehen können.",
+      "categories": [
+        "Weg nicht unterscheidbar: Interferenz möglich",
+        "Weg unterscheidbar: Interferenz verschwindet"
+      ],
+      "entries": [
+        {
+          "text": "Ein markierendes Photon verrät eindeutig, durch welchen Spalt das Elektron läuft.",
+          "target": 1,
+          "feedback": "Die Weginformation ist im Photon gespeichert; die Wege sind unterscheidbar."
+        },
+        {
+          "text": "Beide Spalte werden ohne Detektor und mit gleicher Polarisation durchlaufen.",
+          "target": 0,
+          "feedback": "Ohne unterscheidbare Markierung bleiben beide Wege kohärent."
+        },
+        {
+          "text": "Die Wegmarkierung wird vor dem Schirm durch einen Quantenradierer ausgelöscht.",
+          "target": 0,
+          "feedback": "Nach dem Auslöschen der Markierung ist die Phasenbeziehung wieder nutzbar."
+        }
+      ],
+      "conclusion": "Interferenz setzt voraus, dass die Weginformation nicht in der Umgebung festgelegt wurde."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell die Unterscheidbarkeit der Wege auf 0 %, 50 % und 100 %. Lies jeweils die Sichtbarkeit der Streifen ab und beschreibe den Zusammenhang.",
+        "hints": [
+          "Vergleiche die Kontraste der Intensitätskurve.",
+          "Bei vollständiger Weginformation verschwinden die Streifen."
+        ],
+        "model": "Bei 0 % ist die Sichtbarkeit 1,0 und das Muster zeigt deutliche Maxima und Minima. Bei 50 % ist sie auf 0,87 gesunken, die Streifen sind etwas flacher. Bei 100 % ist die Sichtbarkeit 0 und die Intensität nahezu gleichmäßig verteilt. Je mehr Weginformation verfügbar ist, desto schwächer sind die Interferenzstreifen; teilweise Weginformation und schwache Streifen können zugleich vorliegen.",
+        "criteria": [
+          "Sichtbarkeit für alle drei Einstellungen abgelesen",
+          "Abnahme des Kontrasts mit der Wegmarkierung beschrieben",
+          "Vollständige Markierung als Verlust der Interferenz gedeutet"
+        ]
+      },
+      "2": {
+        "prompt": "Erkläre, warum eine Messung ohne bewussten Beobachter die Interferenz zerstören kann, und begründe, warum ein Quantenradierer keine Nachrichten schneller als Licht übermitteln kann.",
+        "hints": [
+          "Denke an die Verschränkung mit der Umgebung und die gespeicherte Weginformation.",
+          "Die Entscheidung, den Weg zu löschen oder nicht, darf das lokale Muster am fernen Schirm nicht erkennbar verändern."
+        ],
+        "model": "Die Messung koppelt das Quantenobjekt an ein Messgerät oder an Photonen, die den Weg unterscheidbar machen. Diese Information bleibt in der Umgebung gespeichert, auch wenn niemand sie liest; die Phasenbeziehung zwischen den Wegen ist damit zerstört. Beim Quantenradierer entsteht die Information über das Wiederherstellen der Interferenz erst, wenn die passenden Teilmessungen verglichen werden. Am einzelnen Schirm ändert sich das Muster allein durch die spätere Entscheidung nicht, deshalb lassen sich keine Signale schneller als mit Licht senden.",
+        "criteria": [
+          "Messung als Wechselwirkung mit Umgebung erklärt",
+          "Kein bewusster Beobachter nötig",
+          "Quantenradierer nur im Vergleich der Teilmessungen, keine Überlichtsignale"
+        ]
+      }
+    },
+    "model": "qa-welcher-weg"
+  },
+  {
+    "id": "qa-elektronenbeugung",
+    "stage": "qa",
+    "plans": [
+      "alt",
+      "neu"
+    ],
+    "title": "Elektronenbeugung und Bragg-Bedingung",
+    "intro": "Werte das Beugungsbild einer Elektronenbeugungsröhre aus und prüfe die De-Broglie-Gleichung.",
+    "paragraphs": [
+      "In einer Elektronenbeugungsröhre beschleunigt eine Spannung U die Elektronen aus einer Glühkathode. Der Strahl trifft senkrecht auf eine dünne Graphitfolie; im Graphit liegen viele kleine Kristallite mit regelmäßigen Netzebenen im Abstand d. An den Ebenen werden die Elektronenwellen gebeugt, und auf dem Leuchtschirm entstehen charakteristische Ringe, weil die Kristallite in alle Richtungen gedreht sind.",
+      "Die Elektronen verhalten sich dabei wie Wellen mit der De-Broglie-Wellenlänge λ = h/p. Für den nichtrelativistischen Fall gilt p = √(2 m e U), also λ = h/√(2 m e U). Verstärkung entsteht, wenn der Gangunterschied zwischen Wellen, die an benachbarten Netzebenen gestreut werden, ein ganzzahliges Vielfaches der Wellenlänge ist: 2 d sinθ = nλ mit dem Bragg-Winkel θ zwischen Strahl und Netzebene. Der abgelenkte Strahl bildet mit der Einfallsrichtung den doppelten Winkel 2θ.",
+      "Auf dem Schirm im Abstand L hinter der Folie hat der Ring zum Winkel 2θ den Radius R = L tan(2θ). Für kleine Winkel gilt tan(2θ) ≈ 2θ, sinθ ≈ θ und damit λ ≈ d R/L für die 1. Ordnung. Bestimmt man R bei bekannter Spannung U, L und Netzebenabstand d, lässt sich λ mit der Bragg-Beziehung auswerten und mit h/√(2 m e U) vergleichen. Die Übereinstimmung ist eine direkte Bestätigung der De-Broglie-Gleichung.",
+      "Für schwere Quantenobjekte wie Fullerene ist die de-Broglie-Wellenlänge bei derselben Geschwindigkeit wegen der großen Masse extrem klein. Ihren Wellencharakter nachzuweisen verlangt deshalb besonders empfindliche Beugungsexperimente und sehr kleine Geschwindigkeiten; darin liegt eine technische Herausforderung bei der Bestimmung der Wellenlänge großer Quantenobjekte. Ein Fulleren C₆₀ mit m = 720 u ≈ 1,2 · 10⁻²⁴ kg hat bei 200 m/s nur noch λ = h/(mv) ≈ 2,8 pm; das Molekül selbst ist mit rund 1 nm Durchmesser mehrere hundert Mal so groß.",
+      "Beispiel. Bei U = 4,0 kV beträgt λ = 1,226 nm/√4000 ≈ 0,0194 nm = 19,4 pm. Für Graphit mit d = 0,213 nm folgt R/L ≈ λ/d ≈ 0,091. Bei L = 13,5 cm liegt der innere Ring also bei R ≈ 12,3 mm."
+    ],
+    "takeaway": "Elektronen werden am Kristallgitter wie Wellen gebeugt; aus Ringen und Bragg-Bedingung bestimmst du λ und prüfst λ = h/p.",
+    "formulas": [
+      "2 d sin θ = n λ (Bragg-Bedingung)",
+      "λ = h/p = h/√(2 m e U)",
+      "λ in nm ≈ 1,226 / √(U in V)",
+      "R = L tan(2θ)",
+      "kleine Winkel, 1. Ordnung: λ ≈ d R/L"
+    ],
+    "sourceIds": [
+      "lp-qa-alt",
+      "lp-qa",
+      "wiki-bragg",
+      "wiki-quantenobjekt"
+    ],
+    "quiz": {
+      "question": "Was geschieht mit den Beugungsringen, wenn du die Beschleunigungsspannung der Elektronenbeugungsröhre erhöhst?",
+      "answer": "Die Ringe werden kleiner, weil die Elektronen eine kürzere Wellenlänge haben.",
+      "wrong": [
+        "Die Ringe werden größer, weil die Elektronen schneller werden.",
+        "Die Ringe bleiben gleich, weil die Kristallstruktur festliegt."
+      ],
+      "explanation": "Mit größerer Spannung wächst der Impuls und λ sinkt. Bei fester Folie und festem L werden die Ringradien deshalb kleiner."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Ring wird größer oder kleiner?",
+      "instruction": "Beurteile, wie sich der Ringradius bei sonst gleichen Bedingungen ändert.",
+      "categories": [
+        "Ring wird größer",
+        "Ring wird kleiner"
+      ],
+      "entries": [
+        {
+          "text": "Die Beschleunigungsspannung steigt.",
+          "target": 1,
+          "feedback": "Höhere Spannung bedeutet größeren Impuls und kleinere Wellenlänge."
+        },
+        {
+          "text": "Die Wellenlänge der Elektronen steigt.",
+          "target": 0,
+          "feedback": "Aus sinθ = nλ/(2d) folgt ein größerer Beugungswinkel und ein größerer Ring."
+        },
+        {
+          "text": "Der Netzebenenabstand d des Kristalls steigt bei gleicher Spannung.",
+          "target": 1,
+          "feedback": "Bei größerem d wird der Winkel kleiner, der Ring also kleiner."
+        }
+      ],
+      "conclusion": "Der Ringradius wächst mit der Wellenlänge und sinkt mit größerem Netzebenenabstand."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell 4000 V ein. Lies Wellenlänge und Ringradius ab und prüfe den Radius mit d = 0,213 nm und L = 13,5 cm über λ ≈ d R/L.",
+        "hints": [
+          "Rechne R in m, d in m und L in m.",
+          "Stelle die Näherung nach R um: R ≈ L λ/d."
+        ],
+        "model": "Das Modell zeigt bei 4000 V etwa 19,4 pm und einen Radius von rund 12,3 mm. Die Rechnung ergibt R ≈ L · λ/d = 0,135 m · 0,0194 · 10⁻⁹ m / 0,213 · 10⁻⁹ m ≈ 0,0123 m = 12,3 mm.",
+        "criteria": [
+          "Wellenlänge ≈ 19,4 pm und Radius ≈ 12,3 mm abgelesen",
+          "Näherung λ ≈ d R/L nach R umgestellt",
+          "Einheiten von nm, pm und m korrekt umgerechnet"
+        ]
+      },
+      "2": {
+        "prompt": "Bei 3000 V misst du auf dem Schirm im Abstand 13,5 cm einen inneren Ringradius von 14,2 mm. Berechne mit d = 0,213 nm die experimentelle Wellenlänge und vergleiche sie mit der De-Broglie-Vorhersage.",
+        "hints": [
+          "Nutze λ ≈ d R/L für kleine Winkel.",
+          "Berechne die Vorhersage mit λ = 1,226 nm/√(U in V)."
+        ],
+        "model": "Die experimentelle Wellenlänge ist λ ≈ 0,213 nm · 0,0142/0,135 ≈ 0,0224 nm = 22,4 pm. Die De-Broglie-Vorhersage liefert 1,226 nm/√3000 ≈ 0,0224 nm = 22,4 pm. Beide Werte stimmen im Rahmen der Messgenauigkeit überein; die kleine Näherung für den Winkel ist hier gut erfüllt.",
+        "criteria": [
+          "λ_experiment ≈ 22,4 pm berechnet",
+          "λ_Theorie ≈ 22,4 pm berechnet",
+          "Übereinstimmung und Grenzen der Kleinwinkelnäherung beurteilt"
+        ]
+      }
+    },
+    "model": "qa-elektronenbeugung",
+    "calculation": "qa-elektronenbeugung"
+  },
+  {
+    "id": "qa-fotoeffekt",
+    "stage": "qa",
+    "plans": [
+      "alt",
+      "neu"
+    ],
+    "title": "Äußerer Fotoeffekt",
+    "intro": "Miss die maximale kinetische Energie der Elektronen bei verschiedenen Lichtfrequenzen und bestimme h.",
+    "paragraphs": [
+      "Beim äußeren Fotoeffekt trifft Licht auf eine Metalloberfläche und löst Elektronen aus. Schon bei geringer Lichtintensität erscheinen die Elektronen praktisch ohne Verzögerung. Die maximale kinetische Energie der ausgelösten Elektronen wächst mit der Frequenz des Lichts, nicht mit seiner Intensität. Unterhalb einer materialspezifischen Grenzfrequenz f_G werden überhaupt keine Elektronen ausgelöst, egal wie hell das Licht ist.",
+      "Das Wellenmodell kann diese Beobachtungen nicht erklären: Bei einer Welle würde sich die Energie kontinuierlich über die Oberfläche verteilen und mit der Intensität wachsen. Einstein deutete das Licht als Strom von Energieportionen (Photonen) mit der Energie E_Ph = h f. Dabei ist h = 6,626 · 10⁻³⁴ J·s das Planck'sche Wirkungsquantum, in der Energieeinheit Elektronvolt geschrieben h ≈ 4,136 · 10⁻¹⁵ eV·s.",
+      "Ein Elektron braucht mindestens die Austrittsarbeit W, um die Metalloberfläche zu verlassen. Die überschüssige Energie erscheint als maximale kinetische Energie: h f = W + E_kin,max. Die Austrittsarbeit ist eine Materialeigenschaft und hängt mit der Grenzfrequenz über W = h f_G zusammen. Mit einer Gegenspannung U_G lässt sich E_kin,max messen, denn e U_G = E_kin,max. Trägt man E_kin,max gegen f auf, ergibt sich eine Gerade mit Steigung h und Achsenabschnitt −W; ihr Schnitt mit der f-Achse ist f_G.",
+      "Beispiel. Licht mit f = 1,0 · 10¹⁵ Hz hat die Photonenenergie E_Ph = 4,136 · 10⁻¹⁵ eV·s · 1,0 · 10¹⁵ Hz = 4,136 eV. Für ein Metall mit W = 2,0 eV bleibt E_kin,max = 2,136 eV. Die Grenzfrequenz beträgt f_G = W/h = 2,0 eV / (4,136 · 10⁻¹⁵ eV·s) ≈ 4,8 · 10¹⁴ Hz."
+    ],
+    "takeaway": "Licht überträgt Energie in Portionen h f; beim äußeren Fotoeffekt gilt h f = W + E_kin,max.",
+    "formulas": [
+      "E_Ph = h f",
+      "h = 6,626 · 10⁻³⁴ J·s ≈ 4,136 · 10⁻¹⁵ eV·s",
+      "h f = W + E_kin,max",
+      "W = h f_G (Austrittsarbeit)",
+      "e U_G = E_kin,max"
+    ],
+    "sourceIds": [
+      "lp-qa-alt",
+      "lp-qa",
+      "wiki-photoeffekt"
+    ],
+    "quiz": {
+      "question": "Was ändert sich an der maximalen kinetischen Energie der Fotoelektronen, wenn du die Intensität bei gleicher Frequenz verdoppelst?",
+      "answer": "Nichts; es werden nur mehr Elektronen ausgelöst.",
+      "wrong": [
+        "Sie verdoppelt sich, weil mehr Lichtenergie ankommt.",
+        "Sie halbiert sich, weil sich die Energie auf mehr Elektronen verteilt."
+      ],
+      "explanation": "Jedes Photon hat die Energie h f. Die Intensität bestimmt die Zahl der Photonen und damit die Zahl der Elektronen, nicht ihre maximale Energie."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Photonenmodell oder Wellenmodell?",
+      "instruction": "Ordne die Aussage der Beschreibung zu, die sie erklärt.",
+      "categories": [
+        "Photonenmodell",
+        "Wellenmodell"
+      ],
+      "entries": [
+        {
+          "text": "Die maximale kinetische Energie hängt von der Frequenz ab, nicht von der Intensität.",
+          "target": 0,
+          "feedback": "Im Photonenbild bekommt ein Elektron die Energie eines einzelnen Photons h f."
+        },
+        {
+          "text": "Die Lichtenergie verteilt sich kontinuierlich über die ganze Wellenfront.",
+          "target": 1,
+          "feedback": "So stellt sich das klassische Wellenbild die Energieübertragung vor."
+        },
+        {
+          "text": "Unterhalb der Grenzfrequenz werden keine Elektronen ausgelöst, egal wie hell das Licht ist.",
+          "target": 0,
+          "feedback": "Reicht h f nicht für die Austrittsarbeit, kann kein einzelnes Elektron entkommen."
+        }
+      ],
+      "conclusion": "Nur das Photonenmodell erklärt Frequenzabhängigkeit, Grenzfrequenz und die Rolle der Intensität."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell eine Frequenz von 8,0 · 10¹⁴ Hz ein. Lies die Photonenenergie und die maximale kinetische Energie für W = 2,0 eV ab und prüfe mit h f = W + E_kin,max.",
+        "hints": [
+          "Rechne die Frequenz mit h = 4,136 · 10⁻¹⁵ eV·s in eV um.",
+          "Ziehe die Austrittsarbeit von der Photonenenergie ab."
+        ],
+        "model": "Bei 8,0 · 10¹⁴ Hz ist E_Ph = 4,136 · 10⁻¹⁵ · 8,0 · 10¹⁴ eV ≈ 3,31 eV. Für W = 2,0 eV folgt E_kin,max ≈ 1,31 eV. Das Modell zeigt dieselben Werte; die Grenzfrequenz liegt bei etwa 4,84 · 10¹⁴ Hz.",
+        "criteria": [
+          "E_Ph ≈ 3,31 eV berechnet",
+          "E_kin,max ≈ 1,31 eV abgelesen und berechnet",
+          "Grenzfrequenz als f_G = W/h eingeordnet"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Messreihe an einer Fotozelle liefert: Licht mit 6,0 · 10¹⁴ Hz braucht die Gegenspannung 0,48 V, Licht mit 7,5 · 10¹⁴ Hz braucht 1,10 V und Licht mit 9,0 · 10¹⁴ Hz braucht 1,72 V. Bestimme daraus das Planck'sche Wirkungsquantum in eV·s, die Austrittsarbeit und die Grenzfrequenz.",
+        "hints": [
+          "Trage E_kin,max = eU_G gegen f auf. Die Punkte liegen auf einer Geraden mit der Steigung h.",
+          "Setze danach ein Wertepaar in W = hf − E_kin,max ein; die Grenzfrequenz ist f_G = W/h."
+        ],
+        "model": "Die Steigung zwischen dem ersten und dem letzten Punkt ist h = (1,72 eV − 0,48 eV)/(9,0 · 10¹⁴ Hz − 6,0 · 10¹⁴ Hz) = 1,24 eV/(3,0 · 10¹⁴ Hz) ≈ 4,13 · 10⁻¹⁵ eV·s. Der mittlere Punkt liegt auf derselben Geraden. Damit ist W = 4,13 · 10⁻¹⁵ eV·s · 6,0 · 10¹⁴ Hz − 0,48 eV ≈ 2,00 eV und f_G = W/h ≈ 4,8 · 10¹⁴ Hz. Das Ergebnis für h passt zum Literaturwert 4,136 · 10⁻¹⁵ eV·s.",
+        "criteria": [
+          "h ≈ 4,13 · 10⁻¹⁵ eV·s aus der Steigung bestimmt",
+          "W ≈ 2,0 eV aus einem Wertepaar berechnet",
+          "f_G ≈ 4,8 · 10¹⁴ Hz bestimmt"
+        ]
+      }
+    },
+    "model": "qa-fotoeffekt",
+    "calculation": "qa-fotoeffekt"
+  },
+  {
+    "id": "qa-compton",
+    "stage": "qa",
+    "plans": [
+      "alt",
+      "neu"
+    ],
+    "title": "Compton-Effekt und Paarbildung",
+    "intro": "Bilanziere Energie und Impuls bei der Wechselwirkung von Photonen mit Elektronen.",
+    "paragraphs": [
+      "Ein Photon ist masselos, bewegt sich im Vakuum mit c und trägt die Energie E = h f = h c/λ sowie den Impuls p = h/λ = E/c. Beim Compton-Effekt trifft ein Röntgenphoton auf ein nahezu freies, ruhendes Elektron. Es gibt einen Teil seiner Energie und seines Impulses an das Elektron ab und wird selbst in einen anderen Winkel gestreut. Weil die Energie des gestreuten Photons kleiner ist, hat es eine größere Wellenlänge.",
+      "Aus den Erhaltungssätzen für Energie und Impuls folgt die Compton-Verschiebung Δλ = λ' − λ = λ_C (1 − cosφ). Dabei ist φ der Streuwinkel des Photons und λ_C = h/(m_e c) ≈ 2,426 pm die Compton-Wellenlänge des Elektrons. Bei φ = 0° ist die Verschiebung null, bei 90° beträgt sie λ_C, bei 180° (Rückstreuung) das Doppelte. Bei sichtbarem Licht mit Wellenlängen um 500 nm beträgt die Verschiebung nur etwa ein Zweihunderttausendstel der Wellenlänge und fällt nicht auf; bei Röntgenstrahlung mit einigen Pikometern Wellenlänge ist sie deutlich.",
+      "Bei hohen Photonenenergien kann ein Photon in der Nähe eines Atomkerns vollständig verschwinden und ein Elektron-Positron-Paar erzeugen. Wegen der Energieerhaltung muss die Photonenenergie mindestens die Ruheenergien beider Teilchen aufbringen: E_γ ≥ 2 m_e c² = 2 · 0,511 MeV = 1,022 MeV. Ein freies Photon allein kann das nicht, weil Impuls und Energie nur mit einem dritten Stoßpartner, etwa einem schweren Kern, gleichzeitig erhalten bleiben. Der umgekehrte Prozess ist die Paarvernichtung: Elektron und Positron zerstrahlen in zwei entgegengesetzte Photonen von je mindestens 511 keV.",
+      "Beispiel. Ein Röntgenphoton mit λ = 10,0 pm wird um 90° an einem Elektron gestreut. Dann ist λ' = λ + λ_C = 10,0 pm + 2,43 pm = 12,43 pm. Die Photonenenergie sinkt von etwa 124 keV auf etwa 99,8 keV; die Differenz von rund 24 keV übernimmt das Elektron als kinetische Energie."
+    ],
+    "takeaway": "Ein Photon trägt E = hf und p = h/λ; beim Compton-Effekt gehen Energie und Impuls auf das Elektron über, für Paarbildung sind mindestens 1,022 MeV nötig.",
+    "formulas": [
+      "E = h f = h c/λ",
+      "p = h/λ = E/c (Photon)",
+      "Δλ = λ_C (1 − cos φ)",
+      "λ_C = h/(m_e c) ≈ 2,426 pm",
+      "Paarbildung: E_γ ≥ 2 m_e c² = 1,022 MeV",
+      "e⁻ + e⁺ → 2 γ (je 511 keV)"
+    ],
+    "sourceIds": [
+      "lp-qa-alt",
+      "lp-qa",
+      "wiki-compton",
+      "wiki-paarbildung"
+    ],
+    "quiz": {
+      "question": "Warum ändert sich beim Compton-Effekt die Wellenlänge des gestreuten Photons?",
+      "answer": "Weil ein Teil der Energie und des Impulses auf das Elektron übergeht.",
+      "wrong": [
+        "Weil das Photon am Elektron reflektiert wird und dabei doppelt so schnell wird.",
+        "Weil die Lichtgeschwindigkeit im Elektron kleiner ist."
+      ],
+      "explanation": "Geringere Photonenenergie bei gleicher Lichtgeschwindigkeit bedeutet nach E = hc/λ eine größere Wellenlänge."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Compton-Streuung oder Paarbildung?",
+      "instruction": "Ordne die Beobachtung dem passenden Vorgang zu.",
+      "categories": [
+        "Compton-Streuung",
+        "Paarbildung"
+      ],
+      "entries": [
+        {
+          "text": "Ein Röntgenphoton gibt einem Elektron einen Teil seiner Energie ab und wird längerwellig gestreut.",
+          "target": 0,
+          "feedback": "Das Photon bleibt erhalten, verliert aber Energie an das Elektron."
+        },
+        {
+          "text": "Ein Photon von mehr als 1,022 MeV verschwindet in der Nähe eines schweren Kerns; Elektron und Positron entstehen.",
+          "target": 1,
+          "feedback": "Die Ruheenergie des Paares muss aus der Photonenenergie aufgebracht werden."
+        },
+        {
+          "text": "Ein Elektron und ein Positron zerstrahlen in zwei entgegengesetzte Photonen.",
+          "target": 1,
+          "feedback": "Das ist die Umkehrung der Paarbildung, die Paarvernichtung."
+        }
+      ],
+      "conclusion": "Compton-Streuung erhält das Photon mit veränderter Energie; Paarbildung wandelt Strahlung in Teilchen und zurück."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell einen Streuwinkel von 90° ein. Lies die Verschiebung Δλ ab und berechne die neue Wellenlänge für ein Photon mit 10,0 pm. Prüfe auch den Winkel 180°.",
+        "hints": [
+          "Bei 90° ist cosφ = 0, also Δλ = λ_C.",
+          "Bei 180° ist cosφ = −1, also Δλ = 2 λ_C."
+        ],
+        "model": "Das Modell zeigt bei 90° die Verschiebung Δλ ≈ 2,43 pm. Aus λ = 10,0 pm wird λ' = 12,43 pm. Bei 180° ist 1 − cosφ = 2, die Verschiebung beträgt also etwa 4,85 pm und λ' ≈ 14,85 pm.",
+        "criteria": [
+          "Verschiebung 2,43 pm bei 90° abgelesen",
+          "Neue Wellenlänge 12,43 pm berechnet",
+          "Verdoppelte Verschiebung bei 180° bestimmt"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Photon hat die Energie 1,50 MeV und erzeugt in der Nähe eines Kerns ein Elektron-Positron-Paar. Berechne die verbleibende kinetische Energie und begründe, warum ein einzelnes Photon im leeren Raum kein Paar bilden kann.",
+        "hints": [
+          "Die Ruheenergie des Paares beträgt 2 · 0,511 MeV.",
+          "Im leeren Raum müsste das Photon seinen Impuls vollständig an die beiden Teilchen abgeben."
+        ],
+        "model": "Die Ruheenergie des Paares ist 1,022 MeV. Von 1,50 MeV bleiben 0,478 MeV als kinetische Energie für Elektron und Positron zusammen. Im leeren Raum lässt sich nicht gleichzeitig Energie und Impuls erhalten, weil ein einzelnes Photon Impuls p = E/c besitzt, das Paar aber eine Masse und damit eine andere Energie-Impuls-Beziehung hat. Der schwere Kern nimmt den überschüssigen Impuls auf.",
+        "criteria": [
+          "Ruheenergie 1,022 MeV verwendet",
+          "Kinetische Restenergie ≈ 0,48 MeV berechnet",
+          "Impulserhaltung als Grund für den dritten Stoßpartner genannt"
+        ]
+      }
+    },
+    "model": "qa-compton",
+    "calculation": "qa-compton"
+  },
+  {
+    "id": "qa-atomanregung",
+    "stage": "qa",
+    "plans": [
+      "alt",
+      "neu"
+    ],
+    "title": "Anregung von Atomen: Franck-Hertz und Resonanzfluoreszenz",
+    "intro": "Vergleiche die Anregung durch Elektronen mit der Anregung durch Photonen.",
+    "paragraphs": [
+      "Gebundene Elektronen in einem Atom können nur bestimmte Energieniveaus besetzen. Der niedrigste Zustand heißt Grundzustand; angeregte Zustände liegen um charakteristische Energiedifferenzen ΔE höher. Beim Übergang von einem oberen Niveau E_oben auf ein unteres Niveau E_unten wird ein Photon mit der Energie ΔE = E_oben − E_unten = h f = h c/λ ausgesendet. Umgekehrt kann ein Photon genau dieser Energie absorbiert werden und das Atom anregen (Resonanz).",
+      "Im Franck-Hertz-Versuch fliegen Elektronen durch ein Gas, etwa Quecksilberdampf oder Neon, und werden durch eine veränderliche Spannung beschleunigt. Stoßen sie elastisch, geben sie kaum Energie ab. Erreicht ihre kinetische Energie eine Anregungsenergie des Atoms, können sie diese bei einem unelastischen Stoß übertragen; das Atom wird angeregt, das Elektron verliert fast seine ganze Energie und kann eine Gegenfeldspannung nicht mehr überwinden. Deshalb zeigt der Auffängerstrom bei bestimmten Spannungen periodische Einbrüche. Das angeregte Atom sendet beim Zurückfallen ein Photon der passenden Energie aus, bei Quecksilber etwa 4,9 eV.",
+      "Bei der Anregung durch freie Elektronen muss die Anregungsenergie ΔE nicht mit der gesamten kinetischen Energie des stoßenden Elektrons übereinstimmen: Das Elektron gibt genau ΔE ab und fliegt mit dem Rest weiter. Bei der Anregung durch Photonenabsorption muss die Photonenenergie dagegen exakt einer Energiedifferenz entsprechen; sonst wird das Photon nicht absorbiert. Resonanzfluoreszenz tritt auf, wenn ein Gas Licht passender Wellenlänge absorbiert und kurz darauf oft bei derselben Wellenlänge wieder abstrahlt.",
+      "Beispiel. Ein Atom hat ein angeregtes Niveau bei 2,11 eV; das entspricht gelbem Licht mit λ = 1240/2,11 nm ≈ 588 nm. Ein Elektron mit 2,50 eV kann dieses Atom anregen und behält etwa 0,39 eV. Ein Photon mit 2,50 eV wird dagegen nicht absorbiert, weil das Atom im vereinfachten Modell nur das Niveau bei 2,11 eV besitzt."
+    ],
+    "takeaway": "Atome nehmen Energie nur in passenden Portionen ΔE auf; ein Photon muss genau passen, ein stoßendes Elektron gibt einen passenden Betrag ab und behält den Rest.",
+    "formulas": [
+      "ΔE = h f = h c/λ",
+      "λ in nm ≈ 1240 / (ΔE in eV)",
+      "Elektronenstoß: E_kin,vor = E_kin,nach + ΔE",
+      "Photonenabsorption nur bei h f = ΔE (Resonanz)"
+    ],
+    "sourceIds": [
+      "lp-qa-alt",
+      "lp-qa",
+      "wiki-franck-hertz"
+    ],
+    "quiz": {
+      "question": "Warum sinkt der Auffängerstrom im Franck-Hertz-Versuch bei bestimmten Beschleunigungsspannungen?",
+      "answer": "Weil Elektronen dann bei einem Stoß genau die Anregungsenergie an ein Atom abgeben und danach die Gegenfeldspannung nicht mehr überwinden können.",
+      "wrong": [
+        "Weil die Atome die Elektronen vollständig verschlucken.",
+        "Weil die Röhre bei dieser Spannung keine Elektronen mehr aussendet."
+      ],
+      "explanation": "Nach einem unelastischen Stoß fehlt dem Elektron die Energie für das Gegenfeld; es wird nicht mehr am Auffänger registriert."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Elektronenstoß oder Photonenabsorption?",
+      "instruction": "Ordne die Aussage dem passenden Anregungsweg zu.",
+      "categories": [
+        "Elektronenstoß",
+        "Photonenabsorption"
+      ],
+      "entries": [
+        {
+          "text": "Ein Elektron mit 6,0 eV regt ein Atom mit 4,9-eV-Niveau an und fliegt mit 1,1 eV weiter.",
+          "target": 0,
+          "feedback": "Das stoßende Elektron gibt nur den passenden Betrag ab und behält den Rest."
+        },
+        {
+          "text": "Ein Photon mit 4,9 eV wird absorbiert, ein Photon mit 4,0 eV dagegen nicht.",
+          "target": 1,
+          "feedback": "Photonenabsorption ist resonant: Die Energie muss exakt einer Niveaudifferenz entsprechen."
+        },
+        {
+          "text": "Die übertragene Energie muss nicht gleich der gesamten kinetischen Energie des Projektils sein.",
+          "target": 0,
+          "feedback": "Beim Stoß kann das Elektron mit verbleibender kinetischer Energie weiterfliegen."
+        }
+      ],
+      "conclusion": "Elektronenstoß und Photonenabsorption regen dasselbe Atom an, unterscheiden sich aber in der Energiebilanz des Projektils."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell die Energie der Elektronen auf 3,0 eV und 6,0 eV. Lies die Restenergie ab und erkläre, warum bei 4,9 eV ein Sprung entsteht.",
+        "hints": [
+          "Unterhalb der Anregungsenergie bleiben die Stöße elastisch.",
+          "Oberhalb von 4,9 eV gibt das Elektron genau 4,9 eV ab."
+        ],
+        "model": "Bei 3,0 eV zeigt das Modell keine Anregung: Das Elektron behält seine 3,0 eV. Bei 6,0 eV kann es das Atom anregen und fliegt mit 6,0 − 4,9 = 1,1 eV weiter. Der Sprung liegt genau bei der Anregungsenergie 4,9 eV, weil erst dann ein unelastischer Stoß mit Energieübertrag möglich ist.",
+        "criteria": [
+          "Werte bei 3,0 eV und 6,0 eV abgelesen",
+          "Schwelle 4,9 eV mit der Niveaudifferenz erklärt",
+          "Energieerhaltung E_kin,vor = E_kin,nach + ΔE angewendet"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Wasserstoffatom wird von n = 2 nach n = 3 angeregt. Berechne die benötigte Photonenenergie in eV und die Wellenlänge in nm. Prüfe, ob ein Elektron mit 1,5 eV diese Anregung auslösen könnte.",
+        "hints": [
+          "E_n = −13,6 eV/n²; die Anregungsenergie ist E₃ − E₂.",
+          "Ein Elektron braucht mindestens die Anregungsenergie als kinetische Energie."
+        ],
+        "model": "E₂ = −13,6/4 eV = −3,40 eV und E₃ = −13,6/9 eV ≈ −1,51 eV. Die Differenz ist ΔE ≈ 1,89 eV. Daraus folgt λ = 1240/1,89 nm ≈ 656 nm, das ist die rote Hα-Linie. Ein Elektron mit 1,5 eV hat zu wenig Energie; es kann diese Anregung nicht auslösen.",
+        "criteria": [
+          "E₂ und E₃ korrekt berechnet",
+          "ΔE ≈ 1,89 eV und λ ≈ 656 nm bestimmt",
+          "1,5 eV als zu klein beurteilt"
+        ]
+      }
+    },
+    "model": "qa-atomanregung",
+    "calculation": "qa-atomanregung"
+  },
+  {
+    "id": "qa-wasserstoff",
+    "stage": "qa",
+    "plans": [
+      "alt",
+      "neu"
+    ],
+    "title": "Wasserstoffspektrum und Serienformel",
+    "intro": "Berechne die Linien des Wasserstoffs aus der Rydberg-Formel und ordne sie den Energieniveaus zu.",
+    "paragraphs": [
+      "Das Wasserstoffatom besitzt ein Proton und ein Elektron. Seine gebundenen Zustände werden durch die Hauptquantenzahl n = 1, 2, 3, … beschrieben. Ihre Energien liegen bei E_n = −13,6 eV/n². Der Grundzustand n = 1 hat die Energie −13,6 eV; mit steigendem n rücken die Niveaus immer näher an die Ionisationsgrenze 0 eV heran. Um das Elektron aus dem Grundzustand zu entfernen, sind 13,6 eV nötig.",
+      "Fällt ein Elektron von einem höheren Niveau n₂ auf ein tieferes Niveau n₁, sendet es ein Photon mit der Energie ΔE = E_n₂ − E_n₁ = 13,6 eV · (1/n₁² − 1/n₂²) aus. Mit ΔE = h c/λ erhält man die empirisch gefundene Serienformel 1/λ = R∞ (1/n₁² − 1/n₂²), wobei die Rydberg-Konstante R∞ ≈ 1,097 · 10⁷ m⁻¹ beträgt. Übergänge mit n₁ = 1 heißen Lyman-Serie und liegen im Ultravioletten; n₁ = 2 ist die Balmer-Serie im Sichtbaren; n₁ = 3 heißt Paschen-Serie im Infraroten.",
+      "Die bekannteste sichtbare Linie ist Hα beim Übergang von n = 3 auf n = 2. Ihre Wellenlänge beträgt etwa 656 nm und liegt im roten Bereich. Hβ (4 → 2) liegt bei 486 nm, Hγ (5 → 2) bei 434 nm und Hδ (6 → 2) bei 410 nm. Die Linien werden nach höheren Übergängen hin immer dichter und nähern sich der Seriengrenze; für die Balmer-Serie liegt sie bei 364,6 nm. Jede Linie ist ein direkter Fingerabdruck einer Energiedifferenz im Atom.",
+      "Beispiel. Für Hα gilt 1/λ = R∞ (1/2² − 1/3²) = 1,097 · 10⁷ m⁻¹ · (1/4 − 1/9) = 1,097 · 10⁷ · 5/36 m⁻¹ ≈ 1,524 · 10⁶ m⁻¹. Damit ist λ ≈ 6,56 · 10⁻⁷ m = 656 nm."
+    ],
+    "takeaway": "Wasserstofflinien entstehen durch Übergänge zwischen diskreten Niveaus; 1/λ = R∞(1/n₁² − 1/n₂²) und E_n = −13,6 eV/n² beschreiben sie.",
+    "formulas": [
+      "E_n = −13,6 eV / n² (Wasserstoff)",
+      "ΔE = h f = h c/λ = E_n₂ − E_n₁",
+      "1/λ = R∞ (1/n₁² − 1/n₂²)",
+      "R∞ ≈ 1,097 · 10⁷ m⁻¹",
+      "λ in nm ≈ 1240 / (ΔE in eV)"
+    ],
+    "sourceIds": [
+      "lp-qa-alt",
+      "lp-qa",
+      "wiki-wasserstoffspektrum",
+      "wiki-wasserstoffatom"
+    ],
+    "quiz": {
+      "question": "Welche Übergänge erzeugen die sichtbaren Linien des Wasserstoffs (Balmer-Serie)?",
+      "answer": "Übergänge in das Niveau n = 2 aus höheren Niveaus.",
+      "wrong": [
+        "Übergänge in den Grundzustand n = 1.",
+        "Übergänge zwischen n = 3 und n = 1."
+      ],
+      "explanation": "Übergänge auf n = 1 (Lyman) liegen im UV; Übergänge auf n = 2 (Balmer) fallen ins Sichtbare."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Sichtbar oder nicht sichtbar?",
+      "instruction": "Ordne die Übergänge der passenden Spektralbereich-Gruppe zu.",
+      "categories": [
+        "Sichtbar (Balmer-Serie)",
+        "Nicht sichtbar (Lyman oder Paschen)"
+      ],
+      "entries": [
+        {
+          "text": "Übergang von n = 3 nach n = 2 (Hα)",
+          "target": 0,
+          "feedback": "Hα liegt bei 656 nm im roten Bereich."
+        },
+        {
+          "text": "Übergang von n = 2 nach n = 1",
+          "target": 1,
+          "feedback": "Die Lyman-Linien liegen im Ultravioletten."
+        },
+        {
+          "text": "Übergang von n = 4 nach n = 3",
+          "target": 1,
+          "feedback": "Die Paschen-Serie liegt im Infraroten."
+        }
+      ],
+      "conclusion": "Nur die Balmer-Serie mit Endniveau n = 2 enthält Linien im sichtbaren Licht."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell das obere Niveau auf n = 3 ein. Lies die Wellenlänge und die Energiedifferenz ab und prüfe beide Werte mit der Serienformel beziehungsweise E_n = −13,6 eV/n².",
+        "hints": [
+          "Für den Übergang 3 → 2 gilt ΔE = 13,6 eV · (1/4 − 1/9).",
+          "Berechne danach λ = hc/ΔE."
+        ],
+        "model": "Das Modell zeigt für 3 → 2 etwa 656 nm und ΔE ≈ 1,89 eV. Die Rechnung ergibt ΔE = 13,6 · (5/36) eV ≈ 1,89 eV und λ = 1240/1,89 nm ≈ 656 nm, also die rote Hα-Linie der Balmer-Serie.",
+        "criteria": [
+          "Wellenlänge und Energiedifferenz abgelesen",
+          "ΔE mit E_n = −13,6 eV/n² berechnet",
+          "λ aus ΔE bestimmt und Hα eingeordnet"
+        ]
+      },
+      "2": {
+        "prompt": "Berechne die Wellenlänge der Lyman-α-Linie für den Übergang von n = 2 nach n = 1 und ordne sie dem Spektralbereich zu. Erkläre, warum die Lyman-Linien nicht mit bloßem Auge sichtbar sind.",
+        "hints": [
+          "E₁ = −13,6 eV, E₂ = −3,4 eV.",
+          "ΔE liegt im Bereich von 10 eV; berechne λ = hc/ΔE."
+        ],
+        "model": "Die Energiedifferenz ist ΔE = −3,4 eV − (−13,6 eV) = 10,2 eV. Damit ist λ = 1240/10,2 nm ≈ 122 nm. Diese Strahlung liegt im Ultravioletten und ist für das menschliche Auge unsichtbar; sie wird von der Hornhaut und Luft stark absorbiert.",
+        "criteria": [
+          "ΔE = 10,2 eV berechnet",
+          "λ ≈ 122 nm bestimmt",
+          "UV-Bereich und Unsichtbarkeit begründet"
+        ]
+      }
+    },
+    "model": "qa-wasserstoff",
+    "calculation": "qa-wasserstoff"
+  },
+  {
+    "id": "qa-potenzialtopf",
+    "stage": "qa",
+    "plans": [
+      "alt",
+      "neu"
+    ],
+    "title": "Eindimensionaler Potenzialtopf",
+    "intro": "Löse die Schrödinger-Gleichung im Kasten und berechne diskrete Energieniveaus.",
+    "paragraphs": [
+      "Stelle dir ein Quantenobjekt der Masse m vor, das sich nur zwischen x = 0 und x = L aufhalten kann. Die Wände sind unendlich hoch, außerhalb ist die Aufenthaltswahrscheinlichkeit null. Deshalb muss die Wellenfunktion an beiden Wänden verschwinden: ψ(0) = ψ(L) = 0. Innerhalb des Topfes lautet die zeitunabhängige Schrödinger-Gleichung −(ħ²/(2m)) d²ψ/dx² = E ψ mit ħ = h/(2π).",
+      "Gesucht ist eine Funktion, deren zweite Ableitung bis auf einen negativen Faktor wieder die Funktion selbst ist. Das leistet der Sinus: Aus ψ = A sin(kx) folgt d²ψ/dx² = −k²ψ und damit E = ħ²k²/(2m). Die Randbedingung ψ(L) = 0 lässt nur k = nπ/L zu. Die reellwertigen Lösungen sind also stehende Wellen: ψ_n(x) = √(2/L) · sin(nπx/L) mit n = 1, 2, 3, … Die Zahl n zählt die Halbwellen im Topf; ψ_n besitzt im Inneren n − 1 Knoten. Der Vorfaktor sorgt dafür, dass die Wahrscheinlichkeit, das Teilchen irgendwo im Topf zu finden, eins ist. Die zugehörigen Energien sind diskret: E_n = n² h²/(8 m L²). Der Grundzustand n = 1 hat bereits eine von null verschiedene Energie, die Nullpunktenergie.",
+      "Die Wahrscheinlichkeitsdichte ist nach Max Born |ψ_n(x)|². Die Wahrscheinlichkeit, das Teilchen in einem kleinen Intervall dx um x zu finden, ist |ψ_n(x)|² dx. Im Grundzustand ist die Aufenthaltswahrscheinlichkeit in der Mitte am größten und an den Wänden null; beim Zustand n = 2 gibt es in der Mitte einen Knoten. Die Wellenfunktion selbst ist eine Wahrscheinlichkeitsamplitude und keine Bahnkurve. Mit kleinerem L oder kleinerer Masse werden die Energieabstände größer; bei makroskopischen Abmessungen liegen die Niveaus so dicht, dass man klassisch von einem Kontinuum spricht.",
+      "Beispiel. Ein Elektron in einem Topf der Breite L = 1,0 nm hat E₁ = h²/(8 m L²) ≈ 6,03 · 10⁻²⁰ J ≈ 0,376 eV. Dann ist E₂ = 4 E₁ ≈ 1,50 eV und E₃ = 9 E₁ ≈ 3,38 eV. Der Übergang von n = 2 nach n = 1 setzt ΔE ≈ 1,13 eV frei, ein Photon mit λ ≈ 1100 nm."
+    ],
+    "takeaway": "Im unendlich hohen Potenzialtopf sind nur stehende Wellen mit ψ_n(L) = 0 erlaubt; daraus folgen E_n = n²h²/(8mL²) und |ψ_n|² als Aufenthaltswahrscheinlichkeitsdichte.",
+    "formulas": [
+      "ψ_n(x) = √(2/L) sin(nπx/L), n = 1, 2, …",
+      "E_n = n² h²/(8 m L²)",
+      "ψ(0) = ψ(L) = 0 (unendlich hohe Wände)",
+      "P(x) = |ψ_n(x)|² (Wahrscheinlichkeitsdichte)",
+      "∫₀ᴸ |ψ_n(x)|² dx = 1",
+      "Aufenthaltswahrscheinlichkeit im Bereich x₁ bis x₂: P = ∫ |ψ_n(x)|² dx von x₁ bis x₂",
+      "Der Lehrplan bis 2027/28 nennt die Topfbreite a statt L."
+    ],
+    "sourceIds": [
+      "lp-qa-alt",
+      "lp-qa",
+      "wiki-potenzialtopf",
+      "wiki-schroedinger"
+    ],
+    "quiz": {
+      "question": "Warum hat das Elektron im unendlich hohen Potenzialtopf keine Energie null?",
+      "answer": "Weil seine Wellenfunktion an beiden Wänden null sein muss und die kleinste passende Stehwelle bereits eine halbe Wellenlänge besitzt.",
+      "wrong": [
+        "Weil die Wände unendlich viel Energie abgeben.",
+        "Weil die Wahrscheinlichkeitsdichte immer konstant ist."
+      ],
+      "explanation": "Eine verschwindende Wellenfunktion überall wäre keine normierbare Lösung. Die kleinste erlaubte Stehwelle hat n = 1 und damit E₁ > 0."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Grundzustand oder erster angeregter Zustand?",
+      "instruction": "Ordne die Eigenschaft dem passenden Zustand im unendlich hohen Topf zu.",
+      "categories": [
+        "Grundzustand n = 1",
+        "Erster angeregter Zustand n = 2"
+      ],
+      "entries": [
+        {
+          "text": "hat keine innere Nullstelle der Wellenfunktion",
+          "target": 0,
+          "feedback": "Bei n = 1 passt genau eine halbe Welle in den Topf."
+        },
+        {
+          "text": "hat einen Knoten in der Mitte des Topfes",
+          "target": 1,
+          "feedback": "Bei n = 2 liegt zwischen den beiden Wänden eine ganze Welle mit einem Nulldurchgang in der Mitte."
+        },
+        {
+          "text": "hat die kleinste erlaubte Energie",
+          "target": 0,
+          "feedback": "E_n wächst mit n²; n = 1 ist das niedrigste Niveau."
+        }
+      ],
+      "conclusion": "Mit wachsendem n steigen die Energie und die Zahl der inneren Knoten der Wellenfunktion."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell das Niveau n = 1 und n = 2 ein. Beschreibe den Unterschied der Wellenfunktionen und der Wahrscheinlichkeitsdichte in der Topfmitte. Prüfe, dass ψ₁(0) = ψ₁(L) = 0 gilt, erkläre die Normierung und berechne E₁ für ein Elektron bei L = 1,0 nm.",
+        "hints": [
+          "Bei n = 2 hat die Wellenfunktion in der Mitte einen Knoten.",
+          "Setze in ψ₁(x) = √(2/L) sin(πx/L) die Randwerte 0 und L ein; die Normierung sorgt dafür, dass die Gesamtwahrscheinlichkeit 1 ist."
+        ],
+        "model": "Bei n = 1 ist ψ in der Mitte maximal und |ψ|² zeigt dort den höchsten Wert; an den Wänden ist beides null. Bei n = 2 wechselt ψ in der Mitte das Vorzeichen, die Wahrscheinlichkeitsdichte |ψ|² ist dort null. Für ψ₁(x) = √(2/L) sin(πx/L) gilt ψ₁(0) = 0 und ψ₁(L) = sin(π) · √(2/L) = 0. Der Faktor √(2/L) normiert die Wellenfunktion so, dass ∫₀ᴸ |ψ₁|² dx = 1 ist. Für L = 1,0 nm ergibt die Rechnung E₁ ≈ 0,376 eV.",
+        "criteria": [
+          "Wellenfunktionen für n = 1 und n = 2 verglichen",
+          "Randbedingungen ψ(0)=ψ(L)=0 an ψ₁ geprüft",
+          "Normierung und E₁ ≈ 0,376 eV erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Elektron im Topf der Breite 0,50 nm fällt vom Niveau n = 2 auf n = 1. Berechne die Energie des emittierten Photons in eV und seine Wellenlänge in nm.",
+        "hints": [
+          "E₁ = h²/(8mL²); E₂ = 4 E₁.",
+          "Die Energiedifferenz ist 3 E₁; wandle mit λ = 1240/ΔE um."
+        ],
+        "model": "Für L = 0,50 nm ist E₁ = 4 · 0,376 eV ≈ 1,50 eV. Damit ist E₂ = 6,02 eV und ΔE = E₂ − E₁ = 3 E₁ ≈ 4,51 eV. Das Photon hat λ = 1240/4,51 nm ≈ 275 nm, also ultraviolettes Licht.",
+        "criteria": [
+          "E₁ ≈ 1,50 eV und E₂ ≈ 6,02 eV berechnet",
+          "ΔE ≈ 4,51 eV bestimmt",
+          "λ ≈ 275 nm berechnet und dem UV zugeordnet"
+        ]
+      }
+    },
+    "model": "qa-potenzialtopf",
+    "calculation": "qa-potenzialtopf"
+  },
+  {
+    "id": "qa-mehrdimensional",
+    "stage": "qa",
+    "plans": [
+      "alt"
+    ],
+    "title": "Potenzialtopf in zwei und drei Dimensionen",
+    "intro": "Erkläre, wie zusätzliche Raumrichtungen die Energieniveaus und ihre Entartung verändern.",
+    "paragraphs": [
+      "Schließt man ein Quantenobjekt in einen quaderförmigen Kasten mit den Kantenlängen Lx, Ly und Lz ein, lassen sich die drei Raumrichtungen trennen. Die Wellenfunktion ist das Produkt aus drei Sinusfunktionen, und die Energie setzt sich aus den Beiträgen der drei Richtungen zusammen. Die Quantenzahlen nx, ny und nz laufen jeweils unabhängig voneinander durch 1, 2, 3, ….",
+      "Für einen Würfel mit gleicher Kantenlänge in allen drei Richtungen sind die drei Raumrichtungen gleichberechtigt: Die Energie hängt von der Summe der Quadrate der drei Quantenzahlen ab. Deshalb können verschiedene Zustände dieselbe Energie besitzen: (1,1,2), (1,2,1) und (2,1,1) liefern alle die Summe 6 und sind dreifach entartet. Im zweidimensionalen Quadrat sind (1,2) und (2,1) zweifach entartet. Die Entartung ist eine Folge der Symmetrie; wird der Kasten zum Quader verzerrt oder wirkt ein äußeres Feld, spalten die Niveaus auf.",
+      "Die Wahrscheinlichkeitsdichte ist ein Produkt der drei Richtungsanteile. Zusätzliche Nullflächen (Knotenebenen) entstehen, sobald eine der Quantenzahlen größer als 1 ist. Räumliche Potenzialtöpfe beschreiben zum Beispiel Elektronen in Nanostrukturen (Quantenpunkte) oder einfache Modelle für Atome; der eindimensionale Topf ist nur eine Vereinfachung.",
+      "Beispiel. Im Würfel haben die Zustände (1,1,2), (1,2,1) und (2,1,1) dieselbe Energie, weil die Summe der Quantenzahlenquadrate jeweils 1² + 1² + 2² = 6 beträgt. Der Zustand (1,1,1) hat mit 1² + 1² + 1² = 3 eine niedrigere Energie. Verformt man den Würfel zu einem Quader mit verschieden langen Kanten, haben die drei Zustände nicht mehr dieselbe Energie; die Entartung ist teilweise aufgehoben."
+    ],
+    "takeaway": "In zwei oder drei Dimensionen addieren sich die Energiebeiträge der einzelnen Richtungen; verschiedene Quantenzahl-Kombinationen können dieselbe Energie besitzen (Entartung), die bei Symmetriebrechung aufspaltet.",
+    "formulas": [
+      "2D/3D: drei unabhängige Quantenzahlen nx, ny, nz",
+      "Würfel: Energie hängt von der Summe nx² + ny² + nz² ab",
+      "Entartung: mehrere verschiedene Zustände mit gleicher Energie",
+      "Symmetriebruch durch Quader oder äußeres Feld hebt Entartung auf"
+    ],
+    "sourceIds": [
+      "lp-qa-alt",
+      "wiki-potenzialtopf",
+      "wiki-quantenpunkt"
+    ],
+    "quiz": {
+      "question": "Warum haben im Würfel die Zustände (1,1,2), (1,2,1) und (2,1,1) dieselbe Energie?",
+      "answer": "Weil die Energie nur von der Summe nx² + ny² + nz² abhängt und die Vertauschung der Quantenzahlen diese Summe nicht ändert.",
+      "wrong": [
+        "Weil die drei Zustände dieselbe Wellenfunktion besitzen.",
+        "Weil im Würfel nur ein Quantenzahl-Tripel erlaubt ist."
+      ],
+      "explanation": "Bei gleicher Kantenlänge in allen drei Richtungen sind die Beiträge symmetrisch; die drei Zustände sind verschieden, aber entartet."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Gleiche Energie oder verschieden?",
+      "instruction": "Prüfe die Energieniveaus im quadratischen und im quaderförmigen Kasten.",
+      "categories": [
+        "Gleiche Energie (entartet)",
+        "Verschiedene Energie"
+      ],
+      "entries": [
+        {
+          "text": "Im Würfel: (1,1,2) und (2,1,1)",
+          "target": 0,
+          "feedback": "Beide haben die Summe 1² + 1² + 2² = 6."
+        },
+        {
+          "text": "Im Würfel: (1,1,1) und (1,1,2)",
+          "target": 1,
+          "feedback": "Die Summen 3 und 6 sind verschieden."
+        },
+        {
+          "text": "Im Quadrat: (1,2) und (2,1)",
+          "target": 0,
+          "feedback": "Bei gleicher Kantenlänge sind die beiden Richtungen symmetrisch."
+        },
+        {
+          "text": "Im Quader mit Lx ≠ Ly: (1,2) und (2,1)",
+          "target": 1,
+          "feedback": "Die unterschiedlichen Kantenlängen heben die Entartung auf."
+        }
+      ],
+      "conclusion": "Entartung entsteht durch Symmetrie der Raumrichtungen; eine Verzerrung des Kastens spaltet die Niveaus auf."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre im Modell anhand des Würfels, warum die Zustände (1,1,2), (1,2,1) und (2,1,1) dieselbe Energie besitzen. Vergleiche mit dem Zustand (1,1,1) und begründe, warum man von Entartung spricht.",
+        "hints": [
+          "Die Energie hängt im Würfel nur von der Summe der Quadrate der Quantenzahlen ab.",
+          "Vertausche die Quantenzahlen und prüfe, ob sich die Summe ändert."
+        ],
+        "model": "Im Würfel gilt E proportional zu nx² + ny² + nz². Für (1,1,2), (1,2,1) und (2,1,1) ist die Summe jeweils 1 + 1 + 4 = 6; die drei verschiedenen Zustände haben deshalb dieselbe Energie und heißen entartet. Der Zustand (1,1,1) hat die kleinere Summe 3 und damit eine niedrigere Energie. Die Entartung folgt aus der gleichen Kantenlänge in allen drei Raumrichtungen.",
+        "criteria": [
+          "Summe der Quantenzahlenquadrate für die drei Zustände gleich erklärt",
+          "(1,1,1) mit kleinerer Summe und niedrigerer Energie verglichen",
+          "Entartung als Folge der Würfelsymmetrie begründet"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Quader hat in x-Richtung eine andere Kantenlänge als in y- und z-Richtung. Erkläre, was mit der Entartung der Zustände (1,1,2), (1,2,1) und (2,1,1) geschieht, und begründe, warum die quantenmechanische Beschreibung in zwei oder drei Dimensionen die reale Welt besser modelliert als ein eindimensionaler Topf.",
+        "hints": [
+          "Untersuche, welche Quantenzahl bei den drei Zuständen jeweils den Wert 2 trägt.",
+          "Vergleiche die Symmetrie des Quaders mit der des Würfels und nenne Beispiele wie Quantenpunkte oder Atome."
+        ],
+        "model": "Beim Quader mit Lx ≠ Ly = Lz tragen (1,1,2) und (1,2,1) die 2 in y- beziehungsweise z-Richtung und bleiben energiegleich; (2,1,1) trägt die 2 in x-Richtung und hat wegen der anderen Kantenlänge eine andere Energie. Die Entartung ist also teilweise aufgehoben: Die Symmetrie des Kastens bestimmt, welche Zustände dieselbe Energie besitzen. Reale Quantenobjekte sind in mindestens drei Raumrichtungen eingeschlossen, zum Beispiel Elektronen in Quantenpunkten oder Atomen; der eindimensionale Topf ist nur eine didaktische Vereinfachung.",
+        "criteria": [
+          "Aufhebung der Entartung für (2,1,1) im Quader begründet",
+          "Verbleibende Gleichheit von (1,1,2) und (1,2,1) erkannt",
+          "Grenzen des eindimensionalen Modells mit Beispielen erklärt"
+        ]
+      }
+    },
+    "model": "qa-mehrdimensional"
+  },
+  {
+    "id": "qa-mehrelektronen",
+    "stage": "qa",
+    "plans": [
+      "alt",
+      "neu"
+    ],
+    "title": "Mehrere Elektronen im Potenzialtopf",
+    "intro": "Fülle die Energieniveaus nach dem Pauli-Prinzip und bestimme die erste Anregung.",
+    "paragraphs": [
+      "Elektronen sind Fermionen und besitzen den Spin 1/2. Nach dem Pauli-Prinzip dürfen zwei Elektronen nicht denselben vollständigen Quantenzustand einnehmen. Im eindimensionalen Potenzialtopf gehört zu jedem Niveau n eine räumliche Wellenfunktion, die mit zwei entgegengesetzten Spinrichtungen (↑ und ↓) besetzt werden kann. Jedes Niveau fasst deshalb höchstens zwei Elektronen.",
+      "Im Grundzustand eines Systems aus mehreren Elektronen werden die niedrigsten Niveaus von unten aufgefüllt. Bei vier Elektronen sitzen zwei im Grundzustand n = 1 und zwei im Niveau n = 2. Die Gesamtenergie ist die Summe der besetzten Einzelenergien; Wechselwirkungen zwischen den Elektronen werden im einfachen Modell vernachlässigt. Für eine gerade Elektronenzahl N sind die Niveaus bis n = N/2 doppelt besetzt.",
+      "Absorbiert das System ein Photon, kann ein Elektron nur auf ein freies Niveau springen, dessen Zustand nach dem Pauli-Prinzip noch nicht besetzt ist. Sind alle besetzten Niveaus voll, ist die kleinste Anregung der Sprung eines Elektrons vom höchsten besetzten Niveau n = N/2 auf das nächste freie Niveau n = N/2 + 1. Die Energiedifferenz ΔE = E_frei − E_besetzt bestimmt die Wellenlänge der Absorptionslinie. Beim Zurückfallen entsteht eine Emissionslinie derselben Energie. Das Pauli-Prinzip erklärt damit auch, warum sich Elektronen in Atomen nicht alle im tiefsten Niveau sammeln und warum Stoffe eine räumliche Ausdehnung besitzen.",
+      "Beispiel. Vier Elektronen in einem Topf der Breite L = 1,0 nm füllen n = 1 und n = 2 mit je zwei Elektronen. Die Gesamtenergie beträgt 2E₁ + 2E₂ = 2E₁ + 8E₁ = 10E₁ ≈ 3,76 eV. Die erste Anregung hebt ein Elektron von n = 2 auf n = 3; sie kostet ΔE = (9 − 4)E₁ = 5E₁ ≈ 1,88 eV, ein Photon mit λ ≈ 660 nm."
+    ],
+    "takeaway": "Das Pauli-Prinzip erlaubt pro Niveau im eindimensionalen Topf höchstens zwei Elektronen mit entgegengesetztem Spin; Absorption und Emission entsprechen Übergängen in freie Niveaus.",
+    "formulas": [
+      "Pauli-Prinzip: höchstens 2 Elektronen pro Niveau (Spin ↑ und ↓)",
+      "Grundzustand: Niveaus n = 1, 2, … von unten auffüllen",
+      "E_ges = 2 E₁ + 2 E₂ + … für doppelt besetzte Niveaus",
+      "Absorption: ΔE = E_frei − E_besetzt = h c/λ"
+    ],
+    "sourceIds": [
+      "lp-qa-alt",
+      "lp-qa",
+      "wiki-potenzialtopf",
+      "wiki-wasserstoffatom"
+    ],
+    "quiz": {
+      "question": "Wie viele Elektronen können im eindimensionalen Potenzialtopf das Niveau n = 1 höchstens besetzen?",
+      "answer": "Zwei, mit entgegengesetztem Spin.",
+      "wrong": [
+        "Beliebig viele, weil das Niveau unendlich viel Platz hat.",
+        "Nur eines, weil Elektronen sich immer abstoßen."
+      ],
+      "explanation": "Zwei Spinzustände (↑ und ↓) sind pro räumlichem Niveau erlaubt; ein drittes Elektron müsste denselben Zustand besetzen und ist nach Pauli verboten."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Nach Pauli erlaubt oder verboten?",
+      "instruction": "Prüfe die Besetzung und den Übergang im Potenzialtopf.",
+      "categories": [
+        "Erlaubt",
+        "Verboten"
+      ],
+      "entries": [
+        {
+          "text": "zwei Elektronen mit ↑ und ↓ im selben Niveau",
+          "target": 0,
+          "feedback": "Die Spins sind verschieden, die Quantenzustände also unterschiedlich."
+        },
+        {
+          "text": "zwei Elektronen mit gleichem Spin im selben Niveau",
+          "target": 1,
+          "feedback": "Dann wären alle Quantenzahlen gleich; das Pauli-Prinzip verbietet es."
+        },
+        {
+          "text": "ein Elektron springt vom doppelt besetzten Niveau n = 2 auf das leere Niveau n = 3",
+          "target": 0,
+          "feedback": "Das Zielniveau ist frei, der Übergang ist nach Pauli erlaubt."
+        }
+      ],
+      "conclusion": "Das Pauli-Prinzip begrenzt jedes Niveau auf zwei Spinzustände und bestimmt so die Besetzung und die möglichen Übergänge."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell vier Elektronen ein. Lies die Besetzung und die erste Anregungsenergie ab und prüfe die Energie mit E_n = n²h²/(8mL²) für L = 1,0 nm.",
+        "hints": [
+          "Vier Elektronen besetzen n = 1 und n = 2 vollständig.",
+          "Die erste Anregung führt von n = 2 nach n = 3."
+        ],
+        "model": "Das Modell zeigt je zwei Elektronen in n = 1 und n = 2 und eine erste Anregungsenergie von etwa 1,88 eV. Mit E₁ ≈ 0,376 eV gilt ΔE = (9 − 4) · 0,376 eV = 1,88 eV; das entspricht einem Photon mit etwa 660 nm.",
+        "criteria": [
+          "Besetzung n = 1 und n = 2 mit je zwei Elektronen abgelesen",
+          "Übergang n = 2 nach n = 3 benannt",
+          "ΔE ≈ 1,88 eV berechnet"
+        ]
+      },
+      "2": {
+        "prompt": "Sechs Elektronen befinden sich in einem Topf der Breite 1,0 nm. Gib die Besetzung im Grundzustand an, berechne die Gesamtenergie in eV und die Energie der ersten Anregung.",
+        "hints": [
+          "Sechs Elektronen füllen n = 1, 2 und 3 mit je zwei Elektronen.",
+          "Die erste Anregung geht von n = 3 auf n = 4."
+        ],
+        "model": "Die Besetzung ist n = 1 mit zwei, n = 2 mit zwei und n = 3 mit zwei Elektronen. Die Gesamtenergie beträgt 2(E₁ + E₂ + E₃) = 2(1 + 4 + 9)E₁ = 28E₁ ≈ 10,5 eV. Die erste Anregung von n = 3 auf n = 4 kostet (16 − 9)E₁ = 7E₁ ≈ 2,63 eV.",
+        "criteria": [
+          "Besetzung bis n = 3 mit je zwei Elektronen genannt",
+          "Gesamtenergie ≈ 10,5 eV berechnet",
+          "Erste Anregung ≈ 2,63 eV berechnet"
+        ]
+      }
+    },
+    "model": "qa-mehrelektronen",
+    "calculation": "qa-mehrelektronen"
+  },
+  {
+    "id": "qa-potenziale",
+    "stage": "qa",
+    "plans": [
+      "alt",
+      "neu"
+    ],
+    "title": "Potenziale digital erkunden",
+    "intro": "Vergleiche Energieniveaus verschiedener Potenzialformen mit dem Wasserstoffspektrum.",
+    "paragraphs": [
+      "Nicht jedes gebundene System hat die quadratisch anwachsenden Niveaus des unendlich hohen Kastens. Bei einem endlich hohen Potenzialtopf können die Wellenfunktionen in die Wände eindringen; sie klingen dort exponentiell ab. Das verändert die erlaubten Energien. Ein attraktiver endlicher Topf mit positiver Breite und Tiefe hat in einer Dimension immer mindestens einen gebundenen Grundzustand; wird er flacher oder schmaler, können angeregte Zustände verschwinden. Für einen harmonischen Oszillator mit dem Potenzial V = ½ m ω² x² sind die Niveaus dagegen gleichmäßig gestuft: E_n = (n − ½) ħω für n = 1, 2, 3, …",
+      "Das Wasserstoffatom besitzt ein Coulomb-Potenzial V ∝ −1/r. Seine Niveaus E_n = −13,6 eV/n² rücken nach oben hin zusammen und laufen gegen die Ionisationsgrenze 0 eV. Übergänge zwischen ihnen erzeugen die bekannten Serien des Wasserstoffspektrums mit 1/λ = R∞(1/n₁² − 1/n₂²). Die Energieniveaus und Wellenfunktionen des Wasserstoffatoms lassen sich mit digitalen Simulationen numerisch bestimmen; der Vergleich mit der Serienformel und mit gemessenen Absorptions- und Emissionslinien prüft die Theorie. Abweichungen zeigen zugleich die Grenzen des vereinfachten Modells, etwa durch endliche Kernmasse, Feinstruktur oder relativistische Korrekturen.",
+      "Das Modell rechnet diese Zustände wirklich aus: Es löst die zeitunabhängige Schrödingergleichung Schritt für Schritt vom linken zum rechten Rand und sucht die Energien, bei denen die Wellenfunktion außen gegen null geht. Alle anderen Energien führen zu Funktionen, die über alle Grenzen wachsen; sie sind keine gebundenen Zustände. Beim Wechsel der Potenzialform erkennst du gemeinsame Muster: Gebundene Zustände sind diskret, die Zahl der Knoten wächst mit der Energie, und die Abstände hängen stark von der Potenzialform ab. Grenzen hat auch die Simulation: Sie lässt den Spin, die Wechselwirkung mehrerer Elektronen und relativistische Effekte weg, und ihre Genauigkeit hängt von der Schrittweite ab.",
+      "Beispiel. Beim Wasserstoff gilt E₁ = −13,6 eV, E₂ = −3,40 eV und E₃ ≈ −1,51 eV. Der Übergang 2 → 1 hat ΔE = 10,2 eV und erzeugt die Lyman-α-Linie bei λ ≈ 122 nm. Im unendlich hohen Topf wären die Niveaus dagegen im Verhältnis 1 : 4 : 9 gestuft, beim harmonischen Oszillator lägen sie im gleichen Abstand."
+    ],
+    "takeaway": "Potenzialform und Randbedingungen bestimmen die Lage und Abstände der Energieniveaus; beim Wasserstoff ergeben E_n = −13,6 eV/n² genau die beobachteten Serien.",
+    "formulas": [
+      "unendlicher Topf: E_n ∝ n²",
+      "harmonischer Oszillator: E_n = (n − ½) ħω für n = 1, 2, 3, … (gleiche Abstände)",
+      "Wasserstoff: E_n = −13,6 eV/n²",
+      "Serienformel: 1/λ = R∞ (1/n₁² − 1/n₂²)",
+      "endlicher Topf: endlich viele gebundene Zustände, Wellenfunktion dringt in die Wand ein"
+    ],
+    "sourceIds": [
+      "lp-qa-alt",
+      "lp-qa",
+      "wiki-potenzialtopf",
+      "wiki-schroedinger",
+      "wiki-wasserstoffatom"
+    ],
+    "quiz": {
+      "question": "Welche Aussage über die Energieniveaus eines harmonischen Oszillators im Vergleich zum unendlich hohen Topf ist richtig?",
+      "answer": "Beim harmonischen Oszillator sind die Abstände benachbarter Niveaus gleich, beim unendlich hohen Topf wachsen sie mit n.",
+      "wrong": [
+        "Beide haben mit n² wachsende Abstände.",
+        "Beim harmonischen Oszillator gibt es keine diskreten Niveaus."
+      ],
+      "explanation": "E_n = (n − ½) ħω hat den konstanten Abstand ħω; E_n ∝ n² hat wachsende Abstände (2n + 1)E₁."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Endlich hoher Topf oder unendlich hoher Topf?",
+      "instruction": "Ordne die Eigenschaft dem passenden Potenzialtopf zu.",
+      "categories": [
+        "Endlich hoher Topf",
+        "Unendlich hoher Topf"
+      ],
+      "entries": [
+        {
+          "text": "Die Wellenfunktion klingt in der Wand exponentiell ab.",
+          "target": 0,
+          "feedback": "Weil die Wand nur endlich hoch ist, kann das Teilchen ein kleines Stück in sie eindringen."
+        },
+        {
+          "text": "ψ muss genau an den Wänden null sein.",
+          "target": 1,
+          "feedback": "Bei unendlich hohen Wänden ist die Aufenthaltswahrscheinlichkeit dort exakt null."
+        },
+        {
+          "text": "Es gibt nur endlich viele gebundene Zustände.",
+          "target": 0,
+          "feedback": "Oberhalb der endlichen Topfhöhe sind die Zustände nicht mehr gebunden."
+        }
+      ],
+      "conclusion": "Endliche Wände verändern Wellenfunktionen und Niveaus; unendlich hohe Wände erzwingen harte Knoten und unendlich viele Zustände."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wähle im Modell nacheinander den unendlich hohen Topf, den endlich hohen Topf, den harmonischen Oszillator und das Wasserstoffatom. Beschreibe, wie sich die Abstände der Niveaus verhalten, vergleiche die Wellenfunktionen an den Wänden der beiden Töpfe und prüfe die Wasserstoffwerte mit E_n = −13,6 eV/n².",
+        "hints": [
+          "Achte auf die Differenz E₂ − E₁ und E₃ − E₂ in der Anzeige.",
+          "Beim Wasserstoff sind die Niveaus negativ und rücken nach oben zusammen."
+        ],
+        "model": "Beim unendlich hohen Topf wachsen die Abstände: E₂ − E₁ ≈ 1,13 eV, E₃ − E₂ ≈ 1,88 eV. Im endlich hohen Topf liegen alle Niveaus tiefer, und die Wellenfunktionen reichen ein Stück in die Wände hinein. Beim harmonischen Oszillator mit ħω = 1,0 eV bleibt der Abstand mit 1,0 eV gleich. Beim Wasserstoff berechnet die Simulation etwa −13,6 eV, −3,4 eV und −1,5 eV; die Abstände sinken von 10,2 eV auf 1,9 eV. Das stimmt mit E_n = −13,6 eV/n² überein, aus dem auch die Serienformel folgt.",
+        "criteria": [
+          "Abstände für die Potenziale verglichen",
+          "Eindringen der Wellenfunktion in die endlich hohe Wand beschrieben",
+          "Wasserstoffniveaus mit der Formel geprüft"
+        ]
+      },
+      "2": {
+        "prompt": "Erkläre, warum dasselbe Elektron in einem sehr breiten Topf nahezu klassisch wirkt, während in einem Topf von Atomgröße die Energieniveaus deutlich getrennt sind. Gehe auf die Formel E_n = n²h²/(8mL²) ein.",
+        "hints": [
+          "Betrachte die Abhängigkeit von L².",
+          "Vergleiche die Niveauabstände mit typischen Energien im Alltag."
+        ],
+        "model": "Die Energie hängt von 1/L² ab. Wird der Topf sehr breit, werden alle Niveaus sehr klein und ihre Abstände verschwinden praktisch; das Elektron verhält sich dann wie ein klassisches Teilchen mit nahezu kontinuierlichen Energien. Bei L in der Größenordnung von Nanometern sind die Abstände dagegen mehrere Zehntel Elektronvolt bis einige Elektronvolt, also messbar diskret. Die Quantelung wird durch die räumliche Begrenzung erzwungen.",
+        "criteria": [
+          "Abhängigkeit von 1/L² angesprochen",
+          "Grenze zu nahezu kontinuierlichen Energien bei großem L erklärt",
+          "Größenordnung der Niveauabstände bei Nanometern genannt"
+        ]
+      }
+    },
+    "model": "qa-potenziale"
+  },
+  {
+    "id": "qa-roentgen",
+    "stage": "qa",
+    "plans": [
+      "alt",
+      "neu"
+    ],
+    "title": "Röntgenstrahlung",
+    "intro": "Erkläre Bremsstrahlung und charakteristische Linien im Spektrum einer Röntgenröhre.",
+    "paragraphs": [
+      "In einer Röntgenröhre werden Elektronen an einer Glühkathode freigesetzt und mit der Hochspannung U zur Anode beschleunigt. Sie treffen mit der kinetischen Energie eU auf das Anodenmaterial. Der größte Teil der Energie wird in Wärme umgesetzt; ein kleiner Teil erzeugt Röntgenstrahlung. Beim Abbremsen der Elektronen im Coulomb-Feld der Atomkerne entsteht die Bremsstrahlung mit einem kontinuierlichen Spektrum. Die energiereichsten Photonen entstehen, wenn ein Elektron seine gesamte kinetische Energie in einem einzigen Photon abgibt; daraus folgt die Grenzwellenlänge λ_min = h c/(e U).",
+      "Neben dem Kontinuum zeigt das Spektrum scharfe charakteristische Linien. Hat ein einfallendes Elektron genug Energie, um ein Elektron aus einer inneren Schale (etwa der K-Schale) herauszuschlagen, füllt ein äußeres Elektron die Lücke. Die Energiedifferenz der Schalen wird als Photon abgegeben. Kα-Linien entstehen durch Übergänge von der L- in die K-Schale. Ihre Energien sind für das Anodenmaterial charakteristisch. Für die Kα-Linie gilt näherungsweise das Moseley'sche Gesetz 1/λ = (3/4) R∞ (Z − 1)², also E ≈ 10,2 eV · (Z − 1)²; aus der gemessenen Energie lässt sich so die Kernladungszahl Z des Anodenmaterials bestimmen. Die Linie erscheint erst, wenn eU ausreicht, um ein Elektron aus der K-Schale zu lösen, bei Molybdän ab etwa 20 kV. Die Grenzwellenlänge des Kontinuums hängt dagegen von der Beschleunigungsspannung ab, nicht vom Anodenmaterial.",
+      "Röntgenstrahlung lässt sich nicht mit einem gewöhnlichen optischen Gitter zerlegen, weil ihre Wellenlängen im Pikometer- bis Nanometerbereich liegen. Ein Kristall wirkt mit seinen regelmäßigen Netzebenen im Abstand d als natürliches Beugungsgitter. Verstärkung entsteht nach der Bragg-Bedingung 2 d sinθ = nλ. Bei der Einkristallmethode von Laue trifft ein breites Spektrum auf einen Einkristall und erzeugt ein Muster aus Beugungspunkten; bei der Drehkristall- oder Pulvermethode (Debye-Scherrer) wird monochromatische Strahlung an einem gedrehten Einkristall oder an vielen Kristalliten gebeugt und liefert Punkt- beziehungsweise Ringmuster. Aus den Bragg-Winkeln und bekannten Netzebenenabständen lassen sich die Wellenlänge und damit das Anodenmaterial bestimmen.",
+      "Beispiel. Bei U = 50 kV ist λ_min = (1239,84 eV·nm)/(50 000 eV) ≈ 0,0248 nm = 24,8 pm; die maximale Photonenenergie beträgt 50 keV. Eine Kα-Linie bei 8,05 keV führt mit Moseley auf (Z − 1)² = 8050/10,2 ≈ 789, also Z ≈ 29: Die Anode besteht aus Kupfer. Die Linie hat λ ≈ 1240/8050 nm ≈ 0,154 nm. An einem Kristall mit d = 0,282 nm erscheint sie in 1. Ordnung unter sinθ = 0,154/(2 · 0,282) ≈ 0,273, also θ ≈ 15,8°. Medizinisch nutzt man die Durchdringung und unterschiedliche Absorption von Gewebe und Knochen, muss aber die ionisierende Wirkung durch kurze Zeit, Abstand und Abschirmung begrenzen."
+    ],
+    "takeaway": "Bremsstrahlung liefert ein kontinuierliches Spektrum mit λ_min = hc/(eU); charakteristische Linien entstehen durch Hüllenelektronenübergänge und hängen vom Anodenmaterial ab.",
+    "formulas": [
+      "λ_min = h c/(e U) (Grenzwellenlänge der Bremsstrahlung)",
+      "E_Ph,max = e U",
+      "charakteristische Linie: ΔE = E_oben − E_unten = h c/λ",
+      "Moseley für Kα: 1/λ = (3/4) R∞ (Z − 1)², E ≈ 10,2 eV · (Z − 1)²",
+      "Bragg: 2 d sin θ = n λ (Kristall als Beugungsgitter)"
+    ],
+    "sourceIds": [
+      "lp-qa-alt",
+      "lp-qa",
+      "wiki-roentgenstrahlung",
+      "wiki-roentgenroehre",
+      "wiki-moseley",
+      "wiki-bremsstrahlung"
+    ],
+    "quiz": {
+      "question": "Was geschieht mit der Grenzwellenlänge des Röntgenspektrums, wenn du die Beschleunigungsspannung erhöhst?",
+      "answer": "Sie wird kleiner, weil die Elektronen mehr kinetische Energie haben und energiereichere Photonen erzeugen können.",
+      "wrong": [
+        "Sie wird größer, weil die Röhre heißer wird.",
+        "Sie bleibt gleich, weil sie nur vom Anodenmaterial abhängt."
+      ],
+      "explanation": "λ_min = hc/(eU): Mit größerem U sinkt λ_min. Die charakteristischen Linien hängen dagegen vom Anodenmaterial ab."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Bremsstrahlung oder charakteristische Strahlung?",
+      "instruction": "Ordne die Aussage dem passenden Anteil des Röntgenspektrums zu.",
+      "categories": [
+        "Bremsstrahlung",
+        "Charakteristische Strahlung"
+      ],
+      "entries": [
+        {
+          "text": "entsteht beim Abbremsen der Elektronen im Kernfeld und bildet ein Kontinuum",
+          "target": 0,
+          "feedback": "Die Elektronen verlieren unterschiedlich viel Energie; deshalb ist das Spektrum stetig."
+        },
+        {
+          "text": "ihre Wellenlängen sind für das Anodenmaterial typisch und bilden scharfe Linien",
+          "target": 1,
+          "feedback": "Die Liniendifferenzen der Atomhüllen sind für jedes Element charakteristisch."
+        },
+        {
+          "text": "ihre energiereichste Strahlung hat die Grenzwellenlänge λ_min = hc/(eU)",
+          "target": 0,
+          "feedback": "Das kontinuierliche Spektrum beginnt bei der Grenzwellenlänge, die von der Beschleunigungsspannung abhängt."
+        }
+      ],
+      "conclusion": "Das Röntgenspektrum besteht aus einem spannungsabhängigen Kontinuum und materialspezifischen charakteristischen Linien."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell 60 kV ein. Lies die Grenzwellenlänge und die maximale Photonenenergie ab und prüfe λ_min = hc/(eU). Erkläre, warum die charakteristische Linie bei einer festen Wellenlänge bleibt.",
+        "hints": [
+          "Rechne 60 kV in 60 000 eV um und nutze hc = 1240 eV·nm.",
+          "Die charakteristische Linie entsteht durch einen Übergang zwischen Hüllen des Anodenmaterials."
+        ],
+        "model": "Bei 60 kV zeigt das Modell λ_min ≈ 20,7 pm und E_max = 60 keV. Die Rechnung ergibt λ_min = 1240 eV·nm/60 000 eV ≈ 0,0207 nm = 20,7 pm. Die charakteristische Kα-Linie von Molybdän liegt dagegen bei etwa 71 pm, weil ihre Energie durch die Energiedifferenz der Schalen des Molybdäns bestimmt ist und nicht durch die Beschleunigungsspannung.",
+        "criteria": [
+          "λ_min ≈ 20,7 pm und E_max = 60 keV abgelesen",
+          "Formel λ_min = hc/(eU) angewendet",
+          "Materialabhängigkeit der charakteristischen Linie begründet"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Röntgenröhre liefert eine Kα-Linie bei etwa 17,5 keV. Bestimme mit dem Moseley'schen Gesetz die Kernladungszahl des Anodenmaterials, die Wellenlänge der Linie in pm und den Bragg-Winkel 1. Ordnung an einem Kristall mit d = 282 pm. Nenne zwei Strahlenschutzmaßnahmen bei einer Röntgenaufnahme.",
+        "hints": [
+          "Löse E ≈ 10,2 eV · (Z − 1)² nach Z auf und runde auf eine ganze Zahl.",
+          "Nutze λ = hc/E mit hc = 1239,84 keV·pm und sinθ = λ/(2d)."
+        ],
+        "model": "Aus (Z − 1)² = 17 500/10,2 ≈ 1716 folgt Z − 1 ≈ 41,4 und damit Z ≈ 42: Die Anode besteht aus Molybdän. Die Wellenlänge ist λ = 1239,84/17,5 pm ≈ 70,8 pm. Aus sinθ = 70,8/(2 · 282) ≈ 0,126 folgt θ ≈ 7,2°. Zum Schutz wird eine Aufnahme nur bei medizinischer Begründung gemacht, der Strahl auf den nötigen Bereich begrenzt und übriges Gewebe mit Blei abgedeckt; das Personal hält Abstand und steht hinter einer Abschirmung.",
+        "criteria": [
+          "Z ≈ 42 (Molybdän) bestimmt",
+          "λ ≈ 70,8 pm und θ ≈ 7,2° berechnet",
+          "Zwei Schutzmaßnahmen genannt und begründet"
+        ]
+      }
+    },
+    "model": "qa-roentgen",
+    "calculation": "qa-roentgen"
+  }
+]

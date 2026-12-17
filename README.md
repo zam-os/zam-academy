@@ -91,6 +91,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Geschichte/Politik und Gesellschaft 13 Berufsoberschule (LehrplanPLUS Bayern, alle Ausbildungsrichtungen; [coverage](docs/gpug-bos-13-coverage.md)) | [`gpug-bos-13/`](gpug-bos-13/) | Built by Pages on merge | `zam-academy:gpug-bos-13` |
 | Geschichte/Politik und Gesellschaft 13 Fachoberschule (LehrplanPLUS Bayern, alle Ausbildungsrichtungen; [coverage](docs/gpug-fos-13-coverage.md)) | [`gpug-fos-13/`](gpug-fos-13/) | Built by Pages on merge | `zam-academy:gpug-fos-13` |
 | Grade 12 Physics, Fachoberschule (LehrplanPLUS Bavaria, Technik and ABU) | [`physik-fos-12/`](physik-fos-12/) | Built by Pages on merge | `zam-academy:physik-fos-12` |
+| Physik 13 Berufsoberschule (LehrplanPLUS Bayern, Technik (T) nach den Lehrplänen bis 2027/28 und ab 2028/29, Physik Additum (ABU); [coverage](docs/physik-bos-13-coverage.md)) | [`physik-bos-13/`](physik-bos-13/) | Built by Pages on merge | `zam-academy:physik-bos-13` |
 | Physik 13 Fachoberschule (LehrplanPLUS Bayern, gültig ab 2028/29, Technik (T); [coverage](docs/physik-fos-13-coverage.md)) | [`physik-fos-13/`](physik-fos-13/) | Built by Pages on merge | `zam-academy:physik-fos-13` |
 | Biologie 11 Fachoberschule (LehrplanPLUS Bayern, Ausbildungsrichtung ABU) | [`biologie-fos-11/`](biologie-fos-11/) | Built by Pages on merge | `zam-academy:biologie-fos-11` |
 | Biologie 12 Fachoberschule (LehrplanPLUS Bayern, ABU, GH and S) | [`biologie-fos-12/`](biologie-fos-12/) | Built by Pages on merge | `zam-academy:biologie-fos-12` |
@@ -356,6 +357,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Geschichte/Politik und Gesellschaft 13 Fachoberschule: cd gpug-fos-13 (dev server on :5412)
 # Grade 12 Physics, Fachoberschule: cd physik-fos-12 (dev server on :5381)
 # Physik 13 Fachoberschule: cd physik-fos-13 (dev server on :5413)
+# Physik 13 Berufsoberschule: cd physik-bos-13 (dev server on :5426)
 # Biologie 11 Fachoberschule: cd biologie-fos-11 (dev server on :5356)
 # Biologie 12 Fachoberschule: cd biologie-fos-12 (dev server on :5399)
 # Biologie 13 Fachoberschule: cd biologie-fos-13 (dev server on :5415)
