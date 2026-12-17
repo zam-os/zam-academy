@@ -86,6 +86,8 @@ describe("Interactive models", () => {
     expect(LABS["qa-welcher-weg"].readouts(100)[0][1]).toBe(0);
     expect(LABS["qa-roentgen"].readouts(20)[2][1]).toContain("fehlt");
     expect(LABS["qa-roentgen"].readouts(30)[2][1]).toBe("erscheint");
+    // "·" is the multiplication sign of the package, so the values are listed with semicolons.
+    expect(LABS["qa-potenziale"].readouts(3)[5][1]).toBe("−13,6; −3,4; −1,51");
     expect(LABS["kp-radioaktivitaet"].readouts(0)[1][1]).toBe(0);
     expect(LABS["kp-radioaktivitaet"].readouts(1)[1][1]).toBe(0);
     expect(LABS["kp-radioaktivitaet"].readouts(2)[1][1]).toBeCloseTo(0.92, 2);

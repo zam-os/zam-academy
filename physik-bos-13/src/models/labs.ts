@@ -695,7 +695,7 @@ export const LABS: Record<string, Lab> = {
         ["E₂ − E₁ in eV", e2 - e1],
         ["E₃ − E₂ in eV", e3 - e2],
         mode === 3
-          ? ["Zum Vergleich −13,6 eV/n²", "−13,6 · −3,4 · −1,51"]
+          ? ["Zum Vergleich −13,6 eV/n²", "−13,6; −3,4; −1,51"]
           : ["Niveauabstände", mode === 2 ? "gleich groß" : "wachsen mit n"],
       ];
     },
