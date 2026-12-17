@@ -1,0 +1,1587 @@
+[
+	{
+		"id": "dbos13-lesespuren",
+		"stage": "lesen",
+		"title": "Eine unsichere Lesart prüfen",
+		"skill": "Wechsle vom Überfliegen zur Nahlektüre und dokumentiere, wie ein Kontextfund deine Hypothese verändert.",
+		"bindings": [
+			"2.1"
+		],
+		"paragraphs": [
+			"Beim kursorischen Lesen suchst du zunächst Orientierung in Titel, Abschnittsfolge und Textsorte. Lies die strittige Stelle dann analytisch. Rufe digital die Fundstellen eines Wortes auf oder markiere sie am Rand der Druckseite. Prüfe jede mögliche Bedeutung im Satz. Halte im Exzerpt Fundstelle, Paraphrase und eigenen Einwand auseinander. Eine kreative Lesespur, etwa eine Tonfolge, macht eine Stimmung erfahrbar, lässt aber die Belegstelle leicht verschwinden.",
+			"Beispiel: Bei Gryphius lenkt der Wechsel von Bauen und Zerstören den Blick auf Vergänglichkeit. Ein modernes Verständnis von „Eitelkeit“ als Selbstgefälligkeit erklärt den Gegensatz schlechter. Ein Wörterbucheintrag eröffnet Lesarten, der einzelne Text gewichtet sie."
+		],
+		"materialLabel": "Leseakte · eigene Miniatur",
+		"material": "„Die Hütte war eitel Licht. Die Frau am Fenster schloss die Läden.“\nWortnotiz zur älteren Sprache: „eitel“ kann „lauter, nichts als“ bedeuten, aber auch „nichtig, vergeblich“. Im heutigen Personenurteil meint es oft übertriebene Selbstgefälligkeit.\nRandnotiz einer Leserin: „Die Frau versteckt ihre Eitelkeit.“",
+		"sourceIds": [
+			"lehrplan",
+			"bisher",
+			"barock"
+		],
+		"takeaway": "Prüfe eine Wortbedeutung am Satz und formuliere danach deine Hypothese neu.",
+		"lehrplan": "D13 · ab 2028/29 · 2.1 · bisher 2.1 / 2.3",
+		"check": {
+			"wrong": "Um die Zeichensetzung zu korrigieren",
+			"explanation": "Die Übersicht hilft dir, Stellen für die spätere genaue Analyse auszuwählen.",
+			"hint": "Welcher Leseschritt hilft dir, die Stellen für eine genauere Untersuchung auszuwählen?"
+		},
+		"cases": [
+			{
+				"prompt": "Was spricht gegen die Randnotiz?",
+				"answer": "„eitel“ bezieht sich hier auf Licht.",
+				"options": [
+					"„eitel“ bezieht sich hier auf Licht.",
+					"Die Frau wird namentlich genannt.",
+					"Die Hütte steht im Schatten."
+				],
+				"feedback": "Der Satz charakterisiert den Raum. Er schreibt der Frau keine Eigenschaft zu."
+			},
+			{
+				"prompt": "Welcher Eintrag ist ein Befund?",
+				"answer": "Im zweiten Satz schließt sie die Läden.",
+				"options": [
+					"Im zweiten Satz schließt sie die Läden.",
+					"Sie fürchtet fremde Blicke.",
+					"Sie schämt sich für ihre Wohnung."
+				],
+				"feedback": "Nur die Handlung steht ausdrücklich da."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Schreibe ein Exzerpt mit Satzangaben, Paraphrase und Kommentar zur Randnotiz.",
+				"model": "Miniatur, Sätze eins und zwei. Der Raum ist voller Licht, die Frau verdunkelt ihn. Die Randnotiz überträgt eine moderne Wortbedeutung auf die Figur. Möglich wäre auch, dass sie das Licht blendet.",
+				"criteria": [
+					"Fundort genannt",
+					"Inhalt von Kommentar getrennt",
+					"Alternative geprüft"
+				]
+			},
+			"2": {
+				"prompt": "Plane für ein Leseportfolio einen Audioeinstieg und eine digitale Kontrollsuche zum Gedicht von Gryphius. Begründe, welchen Erkenntnisgewinn jedes Verfahren bietet.",
+				"model": "Auf ein Hämmern folgt das Geräusch von Einsturz. So höre ich, wie schnell menschliche Arbeit zunichte wird. Im digitalen Gedicht suche ich anschließend Zeitwörter wie „heute“ und „morgen“ und prüfe die Nachbarverse. Das belegt den Wechsel, während die Tonspur dessen Tempo bereits deutet.",
+				"criteria": [
+					"Kreative Form begründet",
+					"Suchweg benannt",
+					"Deutung begrenzt"
+				]
+			}
+		},
+		"visual": {
+			"kind": "timeline",
+			"title": "Im Modell · Leseakte",
+			"initial": {
+				"blocks": [
+					{
+						"label": "Überblick",
+						"text": "Fenster",
+						"tone": "subject"
+					},
+					{
+						"label": "Kontext",
+						"text": "eitel",
+						"tone": "predicate"
+					},
+					{
+						"label": "Revision",
+						"text": "Läden zu",
+						"tone": "detail"
+					}
+				]
+			},
+			"steps": [
+				{
+					"label": "Überblick",
+					"text": "Fenster",
+					"detail": "Erfasse erst die Abfolge von Zustand und Handlung.",
+					"blocks": [
+						{
+							"label": "Überblick",
+							"text": "Fenster",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "Licht",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Kontext",
+					"text": "eitel",
+					"detail": "Die ältere Mengenangabe passt zur Verbindung mit einem Stoffwort.",
+					"blocks": [
+						{
+							"label": "Kontext",
+							"text": "eitel",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "lauter",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Revision",
+					"text": "Läden zu",
+					"detail": "Die Handlung ist sicher, das Motiv bleibt eine Vermutung.",
+					"blocks": [
+						{
+							"label": "Revision",
+							"text": "Läden zu",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "Licht abwehren?",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"timeline": {
+				"points": [
+					"Überblick",
+					"Kontext",
+					"Revision"
+				],
+				"active": [
+					0,
+					1,
+					2
+				]
+			}
+		},
+		"extension": "Lies das verlinkte Sonett vollständig und prüfe die Deutung am letzten Vers. Ergänze eine Gegenlesart in deinem Portfolio."
+	},
+	{
+		"id": "dbos13-aufbruch",
+		"stage": "lesen",
+		"title": "Wer bestimmt den Wert des Menschen?",
+		"skill": "Vergleiche Vergänglichkeit, Urteilsfreiheit und schöpferischen Trotz vom Barock bis zum Sturm und Drang.",
+		"bindings": [
+			"2.1",
+			"2.2"
+		],
+		"paragraphs": [
+			"Ein diachroner Vergleich verfolgt eine Frage durch verschiedene Zeiten. Ein synchroner stellt ungefähr zeitgleiche Stimmen nebeneinander. Halte die Vergleichsfrage konstant. Im barocken Vanitas-Motiv wird Irdisches als vergänglich erfahren. Die Aufklärung setzt auf begründetes eigenes Urteilen. Im Sturm und Drang kann die schöpferische Kraft des Einzelnen überlieferte Autorität herausfordern. Diese Strömungen überschneiden sich.",
+			"Beispiel: Gryphius stellt Bauleistung in der strengen Ordnung eines Sonetts unter den Vorbehalt der Zeit. Prometheus führt in freien Rhythmen seine Schöpferkraft vor. Das Bauen ist in beiden Fällen bedeutsam, sein Wert ändert sich mit der Sprecherhaltung."
+		],
+		"materialLabel": "Drei Lesefenster · Werkparaphrasen",
+		"material": "Gryphius, „Es ist alles eitel“: Auf die gebaute Stadt folgt Weideland. Der Schluss fragt nach dem Ewigen.\nLessing, „Nathan der Weise“, dritter Aufzug, siebter Auftritt: Ein Richter verweist die streitenden Ringträger an ihre künftige Praxis.\nGoethe, „Prometheus“: Die Sprecherfigur fordert den Göttervater heraus und formt selbst Menschen.",
+		"sourceIds": [
+			"lehrplan",
+			"bisher",
+			"barock",
+			"nathan",
+			"prom"
+		],
+		"takeaway": "Vergleiche an derselben Frage, wie Form und Menschenbild zusammenwirken.",
+		"lehrplan": "D13 · ab 2028/29 · 2.1 / 2.2 · bisher 2.1 / 2.2",
+		"check": {
+			"wrong": "Die historische Wortbedeutung",
+			"explanation": "Eine gemeinsame Frage macht Veränderungen über die Zeit beschreibbar.",
+			"hint": "Du vergleichst Gryphius und Goethe. Was brauchst du, damit sich die beiden Texte aufeinander beziehen lassen?"
+		},
+		"cases": [
+			{
+				"prompt": "Welches Paar erlaubt den engeren synchronen Vergleich?",
+				"answer": "Lessings Drama und Goethes Prometheus im späten 18. Jahrhundert",
+				"options": [
+					"Lessings Drama und Goethes Prometheus im späten 18. Jahrhundert",
+					"Gryphius und Kafka",
+					"Gryphius und Lessing"
+				],
+				"feedback": "Zeitliche Nähe schließt unterschiedliche Programme nicht aus."
+			},
+			{
+				"prompt": "Worin liegt der Wechsel beim Richter?",
+				"answer": "Vom Herkunftsbeweis zur Bewährung",
+				"options": [
+					"Vom Herkunftsbeweis zur Bewährung",
+					"Vom Handeln zum Geburtsrecht",
+					"Vom Urteil zum Gottesbeweis"
+				],
+				"feedback": "Der Richter macht das Verhalten der Brüder zum Prüfstein."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Formuliere mit den Lesefenstern einen diachronen Vergleich zum Wert schöpferischer Arbeit. Verknüpfe ein Formmerkmal mit deiner These.",
+				"model": "Bei Gryphius weicht selbst die Stadt dem Weideland. Das geordnete Sonett fasst den wiederkehrenden Verlust. In Goethes freien Rhythmen tritt dagegen ein Schöpfer auf, dessen Selbstbewusstsein gerade aus dem Formen von Menschen erwächst.",
+				"criteria": [
+					"Gemeinsame Frage",
+					"Form einbezogen",
+					"Wandel erklärt"
+				]
+			},
+			"2": {
+				"prompt": "Verfasse eine Ausstellungstafel zu Lessing und Goethe, die das Bild einer einheitlichen Epoche korrigiert und eine heutige Streitfrage anschließt.",
+				"model": "Zwei Stimmen des späten 18. Jahrhunderts widersprechen ererbter Autorität. Lessings Richter verschiebt die Entscheidung in eine Zukunft gegenseitiger Achtung. Goethes Sprecher nimmt sich das Recht zu schaffen schon jetzt. Wie viel Anerkennung anderer braucht heute jemand, der eine ungerechte Regel bricht?",
+				"criteria": [
+					"Zeitliche Nähe erklärt",
+					"Unterschied herausgestellt",
+					"Offene Gegenwartsfrage"
+				]
+			}
+		},
+		"visual": {
+			"kind": "timeline",
+			"title": "Im Modell · Drei Lesefenster",
+			"initial": {
+				"blocks": [
+					{
+						"label": "Barock",
+						"text": "Stadt vergeht",
+						"tone": "subject"
+					},
+					{
+						"label": "Aufklärung",
+						"text": "Ringe",
+						"tone": "predicate"
+					},
+					{
+						"label": "Sturm und Drang",
+						"text": "Figuren formen",
+						"tone": "detail"
+					}
+				]
+			},
+			"steps": [
+				{
+					"label": "Barock",
+					"text": "Stadt vergeht",
+					"detail": "Die Umkehr von heute zu morgen relativiert den Anspruch auf bleibenden Ruhm.",
+					"blocks": [
+						{
+							"label": "Barock",
+							"text": "Stadt vergeht",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "Vanitas",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Aufklärung",
+					"text": "Ringe",
+					"detail": "Die Brüder sollen den Wert ihres Anspruchs im Handeln erweisen.",
+					"blocks": [
+						{
+							"label": "Aufklärung",
+							"text": "Ringe",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "Bewährung",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Sturm und Drang",
+					"text": "Figuren formen",
+					"detail": "Die direkte Anrede lässt die mythische Figur selbst gegen Autorität sprechen.",
+					"blocks": [
+						{
+							"label": "Sturm und Drang",
+							"text": "Figuren formen",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "Selbstbehauptung",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"timeline": {
+				"points": [
+					"Barock",
+					"Aufklärung",
+					"Sturm und Drang"
+				],
+				"active": [
+					0,
+					1,
+					2
+				]
+			}
+		},
+		"extension": "Lies das Sonett, die Ringparabel und die Hymne im Original. Vergleiche je zwei genaue Stellen mit den Paraphrasen und ergänze dein Epochenportfolio."
+	},
+	{
+		"id": "dbos13-mondnacht",
+		"stage": "lesen",
+		"title": "Lyrik zwischen Ideal und Sehnsucht",
+		"skill": "Untersuche, wie grammatische Formen eine menschliche Möglichkeit entwerfen und wie weit eine Epochenbezeichnung trägt.",
+		"bindings": [
+			"2.2",
+			"3.3"
+		],
+		"paragraphs": [
+			"Die klassische Humanitätsidee zielt auf die Bildung des Menschen zu freiem, verantwortlichem Handeln. In der Hymne „Das Göttliche“ formuliert Goethe dieses Ideal als Auftrag an den Menschen. Er kann zwischen Gut und Böse unterscheiden und anderen helfen. Romantische Sehnsucht verbindet Außenwelt und Innerlichkeit, ohne das ersehnte Ziel notwendig zu erreichen. Prüfe an Modus, Klang und Strophenbau, wie die Texte diese Möglichkeiten eröffnen. Die Stimme im Gedicht ist eine gestaltete Instanz.",
+			"Beispiel: Das „sei“ lässt sich als Aufforderung hören. Ein „ist“ würde das Ideal als bereits erreicht ausgeben. In der „Mondnacht“ hält der Konjunktiv des Vergleichs die Vereinigung in der Schwebe. Die regelmäßig wiederkehrenden Kreuzreime der drei Vierzeiler lassen dennoch eine Ordnung hören."
+		],
+		"materialLabel": "Zwei Gedichte · Leseschlüssel",
+		"material": "Goethe, „Das Göttliche“: „Edel sey der Mensch“ (heute „Edel sei der Mensch“) eröffnet ein Programm. Die Natur behandelt Gute und Böse gleich. Menschen können unterscheiden und helfen.\nEichendorff, „Mondnacht“: „Es war, als hätt’ der Himmel“ eröffnet einen Vergleich. Auf die Landschaft folgt das Bild einer heimwärts fliegenden Seele. Auch am Ende steht ein Als-Vergleich.",
+		"sourceIds": [
+			"lehrplan",
+			"bisher",
+			"ideal",
+			"mond"
+		],
+		"takeaway": "Deute das sprachliche Verfahren und prüfe seine Wirkung durch eine gezielte Ersetzung.",
+		"lehrplan": "D13 · ab 2028/29 · 2.2 / 3.3 · bisher 2.2 / 3.2",
+		"check": {
+			"wrong": "Eine vergangene Handlung",
+			"explanation": "Die Form kann als Wunsch oder Aufforderung eine noch einzulösende Norm formulieren.",
+			"hint": "Ersetze „sei“ durch „ist“. Wie verändert sich der Ton des Verses?"
+		},
+		"cases": [
+			{
+				"prompt": "Welche Änderung macht aus einem Anspruch eine Feststellung?",
+				"answer": "„Edel ist der Mensch“",
+				"options": [
+					"„Edel ist der Mensch“",
+					"„Edel möge er sein“",
+					"„Sei edel“"
+				],
+				"feedback": "Der Indikativ formuliert hier eine Behauptung über den Istzustand."
+			},
+			{
+				"prompt": "Was stützt eine schwebende Lesart des Schlusses?",
+				"answer": "Die wiederkehrende Vergleichsform",
+				"options": [
+					"Die wiederkehrende Vergleichsform",
+					"Ein ausdrücklich genannter Wohnort",
+					"Ein Bericht über die Ankunft"
+				],
+				"feedback": "Die Heimkehr wird im Bild erahnbar, ihr Vollzug bleibt offen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Gib den Aufbau der „Mondnacht“ knapp wieder und prüfe die These einer sicheren Heimkehr an zwei formalen Befunden.",
+				"model": "Der Blick wandert von der Verbindung von Himmel und Erde über die bewegte Landschaft zur Seele. Die wiederkehrenden Kreuzreime erzeugen Geschlossenheit. Doch die rahmenden Als-Vergleiche lassen die Heimkehr als Möglichkeit erscheinen. Die Form bietet Halt, wo das Ziel ungewiss bleibt.",
+				"criteria": [
+					"Aufbau abstrahiert",
+					"Zwei Formbefunde",
+					"Gegenthese gewichtet"
+				]
+			},
+			"2": {
+				"prompt": "Eine Leserin findet nur eindeutige Gedichte schön. Schreibe ihr ein begründetes ästhetisches Urteil über beide Texte und prüfe die Grenze der Begriffe Klassik und Romantik.",
+				"model": "Goethes knapper Appell bleibt mir im Ohr, gerade weil die gleichgültige Natur seine Erfüllung nicht garantiert. Bei Eichendorff gefällt mir stärker, wie die regelmäßige Strophenform das unsichere Heimkommen aufzufangen scheint. Beide entwerfen also eine Möglichkeit. Humanitätsideal und romantische Innerlichkeit zeigen verschiedene Richtungen, erklären den gemeinsamen Konjunktiv aber nur teilweise.",
+				"criteria": [
+					"Urteil an Form und Inhalt gebunden",
+					"Fremdes Kriterium geprüft",
+					"Grenze der Zuordnung benannt"
+				]
+			}
+		},
+		"visual": {
+			"kind": "sentence",
+			"title": "Im Modell · Zwei Gedichte",
+			"initial": {
+				"blocks": [
+					{
+						"label": "Appell",
+						"text": "edel sei",
+						"tone": "subject"
+					},
+					{
+						"label": "Vergleich",
+						"text": "als hätt’",
+						"tone": "predicate"
+					},
+					{
+						"label": "Heimflug",
+						"text": "als flöge",
+						"tone": "detail"
+					}
+				]
+			},
+			"steps": [
+				{
+					"label": "Appell",
+					"text": "edel sei",
+					"detail": "Das Ideal richtet sich als Anspruch an den Menschen.",
+					"blocks": [
+						{
+							"label": "Appell",
+							"text": "edel sei",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "Auftrag",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Vergleich",
+					"text": "als hätt’",
+					"detail": "Das Bild öffnet eine Erfahrung jenseits der bloßen Landschaftsbeschreibung.",
+					"blocks": [
+						{
+							"label": "Vergleich",
+							"text": "als hätt’",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "Möglichkeit",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Heimflug",
+					"text": "als flöge",
+					"detail": "Der zweite Vergleich greift den Anfang auf und verlagert ihn ins Innere.",
+					"blocks": [
+						{
+							"label": "Heimflug",
+							"text": "als flöge",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "offenes Ziel",
+							"tone": "predicate"
+						}
+					]
+				}
+			]
+		},
+		"extension": "Lies die verlinkten Gedichte vollständig. Vergleiche Goethes Menschenbild mit Schillers klassischem Drama „Wilhelm Tell“ aus dem Unterricht. Prüfe an Tells Entscheidung in der hohlen Gasse, ob sich Freiheit und sittliche Pflicht vereinen lassen. Vergleiche die „Mondnacht“ mit einem romantischen Gemälde und diskutiere die Grenzen der Epocheneinteilung."
+	},
+	{
+		"id": "dbos13-grenzen",
+		"stage": "lesen",
+		"title": "Eine Schwelle in drei Jahrhunderten",
+		"skill": "Nutze einen Gegentext, um gesellschaftliche Bedingungen und deine eigenen Maßstäbe für Zugehörigkeit zu prüfen.",
+		"bindings": [
+			"2.1",
+			"2.2",
+			"3.1"
+		],
+		"paragraphs": [
+			"Ein Motiv ist ein wiederkehrendes, konkretes Element wie die Schwelle. Ein Thema wie Ausschluss ist abstrakter. Lies die Schwelle als soziale Ordnung, als Grenze der Verständigung oder als technische Prüfung. Historische Kontexte schärfen Unterschiede. Eine heutige Stilnachahmung kann ein Verfahren vorführen, aber keinen historischen Befund belegen.",
+			"Beispiel: Schreibe C aus Sicht der Tür um. „Ich erkenne, wen man mir gezeigt hat.“ Der Gegentext macht die Auswahl hinter der Technik sichtbar. Dabei verschwindet das vergebliche Lächeln. Auch dieser Verlust gehört in deine Reflexion."
+		],
+		"materialLabel": "Schwellen · eigene Miniaturen und Werknotiz",
+		"material": "A · Milieustudie im Stil des Realismus des 19. Jahrhunderts: „Am Sonntag trug die Magd das gute Tuch. Vorn blieb die Tür den Gästen vorbehalten.“\nB · Kafka, „Die Verwandlung“, 1915, paraphrasiert: Gregor versucht die Tür zu öffnen. Draußen warten Familie und Prokurist. Seine Worte kommen kaum noch als Sprache an.\nC · Gegenwartsminiatur: „Gesicht nicht erkannt. Ich lächelte noch einmal in die Tür.“",
+		"sourceIds": [
+			"lehrplan",
+			"bisher",
+			"kafka"
+		],
+		"takeaway": "Ändere beim Gegenschreiben die Perspektive und benenne den Preis des Wechsels.",
+		"lehrplan": "D13 · ab 2028/29 · 2.1 / 2.2 / 3.1 · bisher 2.2 / 3.2",
+		"check": {
+			"wrong": "Das Motiv bezeichnet das Entstehungsjahr.",
+			"explanation": "Eine Tür kann in verschiedenen Werken das abstrakte Thema Ausschluss gestalten.",
+			"hint": "Vergleiche die Tür mit der Erfahrung, ausgeschlossen zu werden. Was davon kannst du zeichnen?"
+		},
+		"cases": [
+			{
+				"prompt": "Was ist das gemeinsame Motiv?",
+				"answer": "Die Tür",
+				"options": [
+					"Die Tür",
+					"Die Erwerbsarbeit aller Figuren",
+					"Eine automatische Kontrolle"
+				],
+				"feedback": "Die Tür kehrt als konkretes Ding wieder, während sich ihre Funktion verändert."
+			},
+			{
+				"prompt": "Welches Material ist hier ein historisches Werk in indirekter Wiedergabe?",
+				"answer": "B",
+				"options": [
+					"B",
+					"A",
+					"C"
+				],
+				"feedback": "Die Rahmung unterscheidet Kafkas Werk von den eigens geschriebenen Miniaturen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Vergleiche A und C. Schreibe C mit einem menschlichen Gegenüber um und benenne die veränderte Verantwortung.",
+				"model": "In A ordnet der Stand die Wege, in C entscheidet ein System über Zutritt. „Die Pförtnerin sah mein Bild an. Dann sah sie mich an. Komm rein.“ Die Einzelfallentscheidung wird möglich. Jetzt trägt ein sichtbarer Mensch die Verantwortung.",
+				"criteria": [
+					"Motiv verglichen",
+					"Perspektive verändert",
+					"Folge erläutert"
+				]
+			},
+			"2": {
+				"prompt": "Verfasse einen reflektierenden Tagebucheintrag zur Frage, wann du selbst jemanden als zugehörig wahrnimmst. Beziehe Kafka ein und revidiere eine erste Formulierung bewusst. Du kannst eine Rolle erfinden.",
+				"model": "Ich schrieb zuerst, Gregor könne sich nicht verständlich machen. Das legt die ganze Last auf ihn. Jetzt schreibe ich, dass wir ihm die Zeit zum Antworten nicht geben. Auch ich habe Schweigen schon mit Desinteresse verwechselt. Die neue Formulierung macht mich mitverantwortlich, auch wenn sie Gregors körperliche Veränderung nicht erklärt.",
+				"criteria": [
+					"Eigene Haltung befragt",
+					"Textbezug hergestellt",
+					"Umformulierung reflektiert"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Im Modell · Schwellen",
+			"initial": {
+				"blocks": [
+					{
+						"label": "Schwellen",
+						"text": "Vordertür",
+						"tone": "subject"
+					},
+					{
+						"label": "Moderne",
+						"text": "Zimmer",
+						"tone": "predicate"
+					},
+					{
+						"label": "Gegenwart",
+						"text": "Scanner",
+						"tone": "detail"
+					}
+				]
+			},
+			"steps": [
+				{
+					"label": "Hausordnung",
+					"text": "Vordertür",
+					"detail": "Die räumliche Trennung weist der Magd trotz ihrer Kleidung einen Platz zu.",
+					"blocks": [
+						{
+							"label": "Hausordnung",
+							"text": "Vordertür",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "Stand",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Moderne",
+					"text": "Zimmer",
+					"detail": "Der Prokurist bringt die Erwartungen des Betriebs bis in die Wohnung.",
+					"blocks": [
+						{
+							"label": "Moderne",
+							"text": "Zimmer",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "Leistung",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Gegenwart",
+					"text": "Scanner",
+					"detail": "Das unpersönliche Urteil der Technik fordert eine sehr persönliche Reaktion heraus.",
+					"blocks": [
+						{
+							"label": "Gegenwart",
+							"text": "Scanner",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "Zugehörigkeit",
+							"tone": "predicate"
+						}
+					]
+				}
+			]
+		},
+		"extension": "Ergänze echte Vergleichsstellen aus einem Werk des 19. und einem des 21. Jahrhunderts aus deiner Lektüre. Prüfe, welche Milieumerkmale die Miniaturen vereinfachen."
+	},
+	{
+		"id": "dbos13-ganzschrift",
+		"stage": "lesen",
+		"title": "Nathan und Gregor im Urteil anderer",
+		"skill": "Vergleiche die Rolle der Stimme im Drama der Aufklärung und in einer Erzählung der Moderne.",
+		"bindings": [
+			"2.2",
+			"3.3"
+		],
+		"paragraphs": [
+			"Ein Drama zeigt Handlung im Wechsel der Repliken. Frage, wer Themen setzt und wer die Gesprächsform ändert. Eine epische Darstellung kann Innen- und Außensicht gegeneinander führen. Ist das Erzählte an die Wahrnehmung und das Wissen einer Figur gebunden, heißt das interne Fokalisierung. Bei Kafka erlebst du lange mit Gregor, was vor seiner Tür geschieht. Du kennst seine Gedanken, obwohl die Erzählstimme in der dritten Person von ihm spricht. Prüfe deine Hypothese an Wendepunkten und am Schluss beider Ganzschriften.",
+			"Beispiel: Nathan beantwortet eine riskante Wahrheitsfrage mit einer Geschichte. Die Verzögerung kann Selbstschutz sein. Zugleich kann sein Gegenüber nun selbst urteilen. Bei Gregor wissen Lesende mehr über seine Absichten als die Figuren vor der Tür. Daraus entsteht eine schmerzhafte Spannung."
+		],
+		"materialLabel": "Lektürepaar · Szenenprotokoll und Werknotizen",
+		"material": "Lessing, „Nathan der Weise“, Aufzug drei: Saladin verlangt Auskunft über die wahre Religion. Nathan erzählt von drei Ringen. Saladin bietet ihm Freundschaft an.\nKafka, „Die Verwandlung“, erster Teil: Gregor versteht die Vorwürfe vor seiner Tür. Seine Antwort erscheint den anderen als Tierstimme. Im dritten Teil drängt Grete darauf, ihn loszuwerden. Nach seinem Tod richtet sich der Blick auf die Zukunft der Familie.",
+		"sourceIds": [
+			"lehrplan",
+			"bisher",
+			"nathan",
+			"kafka"
+		],
+		"takeaway": "Vergleiche an einer Frage, wie Gattung und Perspektive das Urteil über eine Figur lenken.",
+		"lehrplan": "D13 · ab 2028/29 · 2.2 / 3.3 · bisher 2.2 / 3.2",
+		"check": {
+			"wrong": "Die Wiedergabe ausschließlich äußerer Bewegungen",
+			"explanation": "Die Frage nach dem Wahrnehmungszentrum ist von der grammatischen Person zu unterscheiden.",
+			"hint": "Was erfährst du über Gregor, das der Prokurist vor der Tür nicht wissen kann?"
+		},
+		"cases": [
+			{
+				"prompt": "Was unterscheidet hier Leser und Prokurist?",
+				"answer": "Der Leser kennt Gregors Überlegungen.",
+				"options": [
+					"Der Leser kennt Gregors Überlegungen.",
+					"Der Prokurist kennt Gregors Gedanken.",
+					"Beide hören nur Laute."
+				],
+				"feedback": "Der Erzählbericht gewährt Zugang zur Figur, der anderen Figuren fehlt."
+			},
+			{
+				"prompt": "Welcher Befund stützt den Gesprächswandel?",
+				"answer": "Das spätere Freundschaftsangebot",
+				"options": [
+					"Das spätere Freundschaftsangebot",
+					"Das Herrschaftsamt allein",
+					"Die Zahl der Ringe allein"
+				],
+				"feedback": "Das Angebot gibt der Beziehung eine andere Form als die anfängliche Prüfung."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Schreibe einen Interpretationsabsatz zu Nathans Strategie. Gib Anlass und Wendepunkt an und prüfe eine Gegenlesart.",
+				"model": "Aus der Prüfung durch den Herrscher wird über die Ringgeschichte ein Gespräch über verantwortliches Handeln. Nathan kann damit einer gefährlichen Festlegung ausweichen. Doch das Angebot der Freundschaft zeigt, dass die indirekte Antwort auch die Beziehung verändert. Die aufklärerische Zumutung eigenen Urteilens erreicht hier sogar den Fragenden.",
+				"criteria": [
+					"Ausgangslage knapp",
+					"Gesprächswende gedeutet",
+					"Gegenlesart geprüft"
+				]
+			},
+			"2": {
+				"prompt": "Entwickle eine vergleichende Deutung zur Frage, ob Verstehen Anerkennung schafft. Beziehe das Ende von Kafkas Erzählung und den gesellschaftlichen Druck ein.",
+				"model": "Nathan gewinnt durch den Umweg der Parabel einen Zuhörer. Gregor dagegen versteht die Forderungen seiner Familie und des Betriebs, doch seine Antwort verliert für sie den Status menschlicher Rede. Die Nähe zu seinem Denken lässt mich ihre Abweisung kritisch sehen. Dass die Erzählung nach seinem Tod die Zukunft der Familie in den Blick nimmt, entzieht ihm schließlich auch diese Nähe. Verstehen ermöglicht Anerkennung erst dort, wo es wechselseitig wird.",
+				"criteria": [
+					"Gemeinsame These",
+					"Erzähltechnik und Gespräch verglichen",
+					"Schluss als Prüfstein genutzt"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Im Modell · Lektürepaar",
+			"initial": {
+				"blocks": [
+					{
+						"label": "Lektürepaar",
+						"text": "Saladin fragt",
+						"tone": "subject"
+					},
+					{
+						"label": "Parabel",
+						"text": "Nathan erzählt",
+						"tone": "predicate"
+					},
+					{
+						"label": "Epik",
+						"text": "Gregor antwortet",
+						"tone": "detail"
+					}
+				]
+			},
+			"steps": [
+				{
+					"label": "Drama",
+					"text": "Saladin fragt",
+					"detail": "Die Frage eines Herrschers hat andere Folgen als die eines Freundes.",
+					"blocks": [
+						{
+							"label": "Drama",
+							"text": "Saladin fragt",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "Machtgefälle",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Parabel",
+					"text": "Nathan erzählt",
+					"detail": "Saladin muss nun die deutungsbedürftige Geschichte beurteilen.",
+					"blocks": [
+						{
+							"label": "Parabel",
+							"text": "Nathan erzählt",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "Rollenwechsel",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Epik",
+					"text": "Gregor antwortet",
+					"detail": "Die Innenperspektive widerspricht dem von außen gehörten Laut.",
+					"blocks": [
+						{
+							"label": "Epik",
+							"text": "Gregor antwortet",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "Doppelblick",
+							"tone": "predicate"
+						}
+					]
+				}
+			]
+		},
+		"extension": "Lies das ganze Drama und die ganze Erzählung. Dokumentiere pro Werk Anfang, Wendepunkt und Schluss mit Fundstellen. Vergleiche eine Verfilmung mit einer dieser Stellen."
+	},
+	{
+		"id": "dbos13-uebergabe",
+		"stage": "lesen",
+		"title": "Wer hat die Schicht gerettet?",
+		"skill": "Schreibe einen Gegentext aus einer anderen beruflichen Rolle und prüfe, wie er dein Urteil verändert.",
+		"bindings": [
+			"2.2",
+			"3.1"
+		],
+		"paragraphs": [
+			"Ein Gegentext antwortet auf eine Vorlage. Beim Perspektivwechsel bleiben die überprüfbaren Vorgänge gleich. Du veränderst, wer sie wahrnimmt und bewertet. Markiere zuerst die Wörter, mit denen die erzählende Figur anderen ein Motiv zuschreibt. Prüfe dann, was deine neue Figur überhaupt wissen kann. Was sie nur vermutet, kannst du als Frage oder im Konjunktiv erzählen.",
+			"Beispiel: „Endlich sah er auf die Uhr“ verrät die Ungeduld des erzählenden Ichs. Aus der Sicht des Kollegen könnte es heißen: „Noch zwei Minuten, dann durfte ich die Tür öffnen.“ Beide bemerken dieselbe Uhr. Erst die zweite Stimme lässt die Wartezeit als eingehaltene Vorgabe erscheinen."
+		],
+		"materialLabel": "Schichtwechsel · eigene Kurzprosa",
+		"material": "„Um sechs legte ich das Übergabebuch auf den Tresen. Die Nachtschicht hatte alles geschafft. Nur das Feld für die Unterschrift war leer. Mira schob mir den Stift zurück. Schon wieder wollte sie mich aufhalten. Hinter ihr hielt Sam eine Tasse unter den tropfenden Hahn. Als der erste Gast klingelte, war sie voll.“",
+		"sourceIds": [
+			"lehrplan",
+			"bisher",
+			"kafka"
+		],
+		"takeaway": "Halte im Gegentext die Ereignisse fest und mache sichtbar, wessen Urteil sich ändert.",
+		"lehrplan": "D13 · ab 2028/29 · 2.2 / 3.1 · bisher 2.2",
+		"check": {
+			"wrong": "Ein Wechsel ins Präsens genügt.",
+			"explanation": "Erst der Wechsel des Wahrnehmungszentrums eröffnet eine andere Sicht auf die Handlung. Auch zwei Ich-Erzählungen können verschiedene Perspektiven haben.",
+			"hint": "Wer kann sagen, was Mira beim Blick auf den Stift denkt?"
+		},
+		"cases": [
+			{
+				"prompt": "Welche Stelle legt Mira eine Absicht bei?",
+				"answer": "„wollte sie mich aufhalten“",
+				"options": [
+					"„wollte sie mich aufhalten“",
+					"„schob mir den Stift zurück“",
+					"„das Feld für die Unterschrift war leer“"
+				],
+				"feedback": "Das Zurückschieben lässt sich beobachten. Sein Zweck bleibt aus der Sicht des Ichs eine Vermutung."
+			},
+			{
+				"prompt": "Welcher Satz aus Sams Sicht wahrt die Grenzen seines Wissens?",
+				"answer": "„Ob die beiden das Tropfen überhaupt hörten?“",
+				"options": [
+					"„Ob die beiden das Tropfen überhaupt hörten?“",
+					"„Mira wollte sich an der Nachtschicht rächen.“",
+					"„Ich wusste, dass beide insgeheim erleichtert waren.“"
+				],
+				"feedback": "Die Frage lässt offen, was die anderen wahrnehmen. Sam hat keinen unmittelbaren Zugang zu ihren Gedanken."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Erzähle den Schichtwechsel in drei Sätzen aus Miras Sicht. Bewahre zwei sichtbare Einzelheiten. Erläutere anschließend, wie sich das Urteil über die Verzögerung verschiebt.",
+				"model": "Um sechs lag das Übergabebuch vor mir auf dem Tresen, das Feld für die Unterschrift noch leer. Ich schob den Stift zurück und sah, wie Sam eine Tasse unter den tropfenden Hahn hielt. Als der erste Gast klingelte, war die Tasse voll. Miras Blick verbindet die Geste mit dem tropfenden Hahn. Was das erste Ich als Schikane deutet, erscheint nun als mögliche Sorgfalt. Die Vorlage lässt beide Lesarten zu.",
+				"criteria": [
+					"Zwei Einzelheiten erhalten",
+					"Miras Blick durchgehalten",
+					"Urteilswechsel am Text erklärt"
+				]
+			},
+			"2": {
+				"prompt": "Schreibe einen kurzen Lesetagebucheintrag. Vergleiche die Szene mit Gregors Versuch, sich vor dem Prokuristen in Kafkas „Die Verwandlung“ zu rechtfertigen. Prüfe an einer anonymisierten oder erfundenen Erfahrung aus Ausbildung oder Beruf, wann du eine fremde Leistung vorschnell beurteilst. Benenne eine Grenze des Vergleichs.",
+				"model": "Zuerst hielt ich Mira für kleinlich. Das „schon wieder“ hatte mir den Ärger der Nachtschicht geliehen. Bei Kafka kenne ich Gregors Sorge um die Arbeit, während der Prokurist in seiner Antwort nur eine Tierstimme hört. Auch bei einer Übergabe im Lager habe ich einmal die Kollegin mit der kürzesten Liste für die schnellste gehalten. Erst später sah ich die ungeprüften Rückläufer. Seither frage ich, was die Liste ausblendet. Bei Mira kenne ich nur die Geste. Die Miniatur gibt ihr keinen Redezug. Gregor dagegen spricht ausführlich, doch der Prokurist versteht seine Worte nicht. Mir fehlt also einmal die Erklärung selbst, das andere Mal erlebe ich mit, wie sie ihr Gegenüber verfehlt.",
+				"criteria": [
+					"Erzählperspektiven mit Beleg verglichen",
+					"Eigenes Urteil an einem Beispiel geprüft",
+					"Grenze des Vergleichs benannt"
+				]
+			}
+		},
+		"visual": {
+			"kind": "constellation",
+			"title": "Im Modell · Drei Blicke auf eine Übergabe",
+			"initial": {
+				"blocks": [
+					{
+						"label": "Ich",
+						"text": "Buch",
+						"tone": "subject"
+					},
+					{
+						"label": "Mira",
+						"text": "Stift",
+						"tone": "predicate"
+					},
+					{
+						"label": "Sam",
+						"text": "Tasse",
+						"tone": "detail"
+					}
+				]
+			},
+			"constellation": {
+				"figures": [
+					"Ich",
+					"Mira",
+					"Sam"
+				],
+				"relations": [
+					{
+						"from": 0,
+						"to": 1,
+						"label": "Stift zurück"
+					},
+					{
+						"from": 1,
+						"to": 2,
+						"label": "Blick zur Tasse"
+					},
+					{
+						"from": 2,
+						"to": 0,
+						"label": "Tropfen im Hintergrund"
+					}
+				]
+			},
+			"steps": [
+				{
+					"label": "Ich",
+					"text": "Zeit verlieren",
+					"detail": "Die wiederholte Verzögerung ist das Urteil des Ichs. Die Geste belegt keinen bösen Willen.",
+					"blocks": [
+						{
+							"label": "Wahrnehmung",
+							"text": "Stift zurück",
+							"tone": "subject"
+						},
+						{
+							"label": "Deutung",
+							"text": "Schikane?",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Mira",
+					"text": "Zeit gewinnen",
+					"detail": "Nur der Gegentext lässt Mira zu Sam blicken. Dadurch bekommt die Verzögerung einen möglichen Zweck.",
+					"blocks": [
+						{
+							"label": "Wahrnehmung",
+							"text": "Tasse füllt sich",
+							"tone": "subject"
+						},
+						{
+							"label": "Deutung",
+							"text": "Sorgfalt?",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Sam",
+					"text": "Zeit messen",
+					"detail": "Die volle Tasse macht die verstrichene Zeit sichtbar. Ob Sam diese Wirkung beabsichtigt, bleibt offen.",
+					"blocks": [
+						{
+							"label": "Wahrnehmung",
+							"text": "Tropfen",
+							"tone": "subject"
+						},
+						{
+							"label": "Deutung",
+							"text": "Warnsignal?",
+							"tone": "predicate"
+						}
+					]
+				}
+			]
+		},
+		"extension": "Lest die beiden Stimmen abwechselnd. Lasst die Gruppe nur die Sätze sammeln, die auch in einem neutralen Übergabeprotokoll stehen könnten."
+	},
+	{
+		"id": "dbos13-kommentar",
+		"stage": "lesen",
+		"title": "Wer rettet hier wen?",
+		"skill": "Vergleiche Nachricht und Kommentar und prüfe die Erzählung vom vermeintlichen Retter.",
+		"bindings": [
+			"2.3",
+			"3.3"
+		],
+		"paragraphs": [
+			"Informiere zuerst knapp über Anlass, Gedankengang und Ziel. Rekonstruiere dann die stillschweigende Voraussetzung, die vom Anlass zur Forderung führt. Ein Narrativ verteilt Rollen und ordnet Vorgänge zu einer sinnvollen Geschichte. Untersuche neben der Metapher auch das ausgelassene Argument und die angesprochene Leserschaft.",
+			"Beispiel: „Die Zukunft friert“ macht eine abstrakte Möglichkeit zum schutzbedürftigen Wesen. So scheint die Verzögerung unmittelbar Leid zu verursachen. Die Nachricht liefert dafür keinen Nachweis. Sie nennt aber einen Sachgrund, an dem sich der Appell prüfen lässt."
+		],
+		"materialLabel": "Stadtblatt · zwei fiktive Beiträge",
+		"material": "Nachricht: „Der Rat verschiebt die Abstimmung über den Umbau des Lesesaals. Ein Gutachten zum Lärmschutz steht aus. Die Initiative fordert eine Entscheidung vor dem Winter.“\nKommentar: „Wieder friert die Zukunft vor verschlossenen Türen. Ein Gutachten soll nun retten, was der Rat verschläft. Wer unserer Jugend eine Stimme geben will, stimmt am Freitag für den Umbau.“",
+		"sourceIds": [
+			"lehrplan",
+			"bisher"
+		],
+		"takeaway": "Trenne die gemeinsame Nachricht von der Rollenverteilung und dem Werturteil des Kommentars.",
+		"lehrplan": "D13 · ab 2028/29 · 2.3 / 3.3 · bisher 2.3 / 3.2",
+		"check": {
+			"wrong": "Es enthält ausschließlich überprüfte Fakten.",
+			"explanation": "Die Rollen und der Handlungsverlauf können mehrere Bilder und Aussagen zusammenhalten.",
+			"hint": "Wer bekommt im Kommentar welche Rolle und wie hängen die Ereignisse zusammen?"
+		},
+		"cases": [
+			{
+				"prompt": "Was berichtet die Nachricht sicher?",
+				"answer": "Ein Gutachten fehlt.",
+				"options": [
+					"Ein Gutachten fehlt.",
+					"Der Rat lehnt den Umbau ab.",
+					"Die Jugend hat einstimmig entschieden."
+				],
+				"feedback": "Eine Vertagung lässt das Ergebnis offen."
+			},
+			{
+				"prompt": "Welche Frage prüft die verdeckte Voraussetzung?",
+				"answer": "Kann auch Lärmschutz Jugendlichen dienen?",
+				"options": [
+					"Kann auch Lärmschutz Jugendlichen dienen?",
+					"Wie viele Wörter hat der Appell?",
+					"Welche Jahreszeit folgt dem Winter?"
+				],
+				"feedback": "Sie prüft, ob die behauptete Alternative alle legitimen Interessen erfasst."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Informiere die Schülervertretung in drei Sätzen über Aufbau, zentrale Aussage und Intention des Kommentars.",
+				"model": "Der Kommentar kritisiert den Aufschub des Umbaus. Vom Bild der frierenden Zukunft führt er über den Vorwurf politischer Untätigkeit zur Forderung nach einer schnellen Entscheidung. Er will die Leserschaft für ein Ja am Freitag gewinnen.",
+				"criteria": [
+					"Thema erfasst",
+					"Verlauf verdichtet",
+					"Intention benannt"
+				]
+			},
+			"2": {
+				"prompt": "Schreibe eine Replik an das Stadtblatt. Erkläre die Wirkung eines Bildes, vergleiche die Quellen und gewichte zwei Werte.",
+				"model": "Wer die Zukunft frieren sieht, möchte ihr sofort öffnen. Der Kommentar macht aus der Verzögerung ein Versagen, während die Nachricht das fehlende Gutachten nennt. Ich teile das Ziel eines zugänglichen Raums. Gerade Jugendliche brauchen dort auch Ruhe. Ich fordere deshalb einen festen Termin für das Gutachten und eine Übergangslösung statt einer Abstimmung ohne Befund.",
+				"criteria": [
+					"Bildwirkung erklärt",
+					"Quellen verglichen",
+					"Eigenes Urteil begründet"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Im Modell · Stadtblatt",
+			"initial": {
+				"blocks": [
+					{
+						"label": "Stadtblatt",
+						"text": "Abstimmung",
+						"tone": "subject"
+					},
+					{
+						"label": "Erzählung",
+						"text": "Rat schläft",
+						"tone": "predicate"
+					},
+					{
+						"label": "Appell",
+						"text": "am Freitag",
+						"tone": "detail"
+					}
+				]
+			},
+			"steps": [
+				{
+					"label": "Anlass",
+					"text": "Abstimmung",
+					"detail": "Beide beziehen sich auf den ausstehenden Beschluss.",
+					"blocks": [
+						{
+							"label": "Anlass",
+							"text": "Abstimmung",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "vertagt",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Erzählung",
+					"text": "Rat schläft",
+					"detail": "Der Gegensatz verteilt Verantwortung einseitig und schafft Zeitdruck.",
+					"blocks": [
+						{
+							"label": "Erzählung",
+							"text": "Rat schläft",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "Jugend wartet",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Appell",
+					"text": "am Freitag",
+					"detail": "Der Text setzt Jugendvertretung mit Zustimmung zu einer Maßnahme gleich.",
+					"blocks": [
+						{
+							"label": "Appell",
+							"text": "am Freitag",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "zustimmen",
+							"tone": "predicate"
+						}
+					]
+				}
+			]
+		},
+		"extension": "Vergleiche eine Nachricht und einen Kommentar zum selben lokalen Ereignis. Markiere in beiden, wer als Handelnder vorkommt und wer fehlt."
+	},
+	{
+		"id": "dbos13-daten",
+		"stage": "lesen",
+		"title": "Was ein Korpus verschweigt",
+		"skill": "Verbinde Grafik, Methodenhinweis und Werbesatz zu einer fundierten Information über Auswahlbias.",
+		"bindings": [
+			"2.3",
+			"2.4",
+			"3.2",
+			"3.3"
+		],
+		"paragraphs": [
+			"Ein Korpus ist eine Sammlung von Sprachdaten. Sortiere deine Materialien nach Erhebungsweg, Zähleinheit und Aussagegrenze. Wenn du bei der Auswahl bestimmte Stimmen systematisch bevorzugst, entsteht ein Auswahlbias. Diese Verzerrung ist eine Form von Data Bias. Ob und wie ein darauf aufbauendes System diese Gewichtung übernimmt, musst du gesondert untersuchen. Ohne Vergleichsgröße belegt ein hoher Anteil allein keine Verzerrung.",
+			"Beispiel: Von 90 Texten mit bekannter Herkunft kommen 72 aus der Stadt, also 80 Prozent. Bezogen auf alle 100 sind es 72 Prozent. Weder Zahl beschreibt die Vorlieben einzelner Personen. Ein Schreibassistent könnte häufige Stilformen als typisch erscheinen lassen und damit die nächste Textproduktion beeinflussen."
+		],
+		"materialLabel": "Korpus · fiktive Stichprobe",
+		"material": "M1 · Projektbericht: 100 Texte aus freiwilligen Einsendungen an ein Kulturportal. 72 aus der Stadt, 18 vom Land, 10 ohne Ortsangabe. Mehrfacheinsendungen waren möglich.\nM2 · Werbetext: „Unser Schreibassistent kennt den Geschmack der Region.“\nM3 · Redaktion: „Unser Lesepublikum stimmt nicht über die Auswahl ab.“",
+		"sourceIds": [
+			"lehrplan",
+			"bisher"
+		],
+		"takeaway": "Prüfe bei Datenaussagen immer Auswahl, Zähleinheit und den Sprung zur Zielgruppe.",
+		"lehrplan": "D13 · ab 2028/29 · 2.3 / 2.4 / 3.2 / 3.3 · bisher 2.3 / 2.4 / 3.2",
+		"check": {
+			"wrong": "Nur bei einem Rechenfehler",
+			"explanation": "Die Auswahl muss im Verhältnis zur untersuchten Zielgruppe betrachtet werden.",
+			"hint": "Überlege, wie stark Menschen mit vielen Einsendungen die Sammlung prägen."
+		},
+		"cases": [
+			{
+				"prompt": "Was bedeuten die 80 Prozent?",
+				"answer": "Stadtanteil unter den zuordenbaren Texten",
+				"options": [
+					"Stadtanteil unter den zuordenbaren Texten",
+					"Anteil der städtischen Bevölkerung",
+					"Zufriedenheit mit dem Assistenten"
+				],
+				"feedback": "Nur 90 Texte haben eine bekannte Herkunft."
+			},
+			{
+				"prompt": "Welche Information fehlt für M2 vor allem?",
+				"answer": "Urteile des Lesepublikums",
+				"options": [
+					"Urteile des Lesepublikums",
+					"Die Zahl der Texte insgesamt",
+					"Die Zahl unbekannter Orte"
+				],
+				"feedback": "Einsenden und einen Text gut finden sind verschiedene Handlungen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Ordne M1 bis M3 nach Funktion. Erkläre zwei unterschiedliche Prozentsätze für die Stadt.",
+				"model": "M1 dokumentiert die Erhebung, M2 wirbt, M3 beschreibt die fehlende Abstimmung. 72 von 100 Texten ergeben 72 Prozent. Ohne die zehn unklaren bleiben 72 von 90, also 80 Prozent.",
+				"criteria": [
+					"Quellenfunktionen getrennt",
+					"Beide Nenner angegeben",
+					"Anteile korrekt"
+				]
+			},
+			"2": {
+				"prompt": "Schreibe einen Infokasten für eine Jugendjury über mögliche Folgen für die Vielfalt der Texte. Erkläre einen Rückkopplungseffekt und schlage eine Kontrolle vor.",
+				"model": "Das Portal zählt eingesandte Texte, keine Geschmacksurteile. Wer oft einsendet, prägt die Sammlung stärker. Falls die Vorschläge des Assistenten häufige Wendungen übernehmen, könnten neue Beiträge einander ähnlicher werden. Vergleicht deshalb verdeckt Texte mit und ohne Vorschläge und befragt zusätzlich Leserinnen und Leser aus verschiedenen Orten.",
+				"criteria": [
+					"Datengrenze erklärt",
+					"Folge als Möglichkeit formuliert",
+					"Kontrolle vorgeschlagen"
+				]
+			}
+		},
+		"visual": {
+			"kind": "chart",
+			"title": "Im Modell · Korpus",
+			"initial": {
+				"blocks": [
+					{
+						"label": "Stadt",
+						"text": "72 Texte",
+						"tone": "subject"
+					},
+					{
+						"label": "Land",
+						"text": "18 Texte",
+						"tone": "predicate"
+					},
+					{
+						"label": "Gesamt",
+						"text": "10 unbekannt",
+						"tone": "detail"
+					}
+				]
+			},
+			"steps": [
+				{
+					"label": "Stadt",
+					"text": "72 Texte",
+					"detail": "Mehrere Beiträge können von derselben Person stammen.",
+					"blocks": [
+						{
+							"label": "Stadt",
+							"text": "72 Texte",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "keine Köpfe",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Land",
+					"text": "18 Texte",
+					"detail": "Ohne Zielverteilung ist das Ausmaß einer möglichen Unterrepräsentation offen.",
+					"blocks": [
+						{
+							"label": "Land",
+							"text": "18 Texte",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "Vergleich fehlt",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Gesamt",
+					"text": "10 ohne Ortsangabe",
+					"detail": "Unbekannte Herkunft darf keiner Gruppe ohne Begründung zugerechnet werden.",
+					"blocks": [
+						{
+							"label": "Gesamt",
+							"text": "10 unbekannt",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "100 Texte",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"chart": {
+				"unit": "Beiträge · Beispiel",
+				"max": 100,
+				"ticks": [
+					0,
+					25,
+					50,
+					75,
+					100
+				],
+				"bars": [
+					{
+						"label": "Stadt",
+						"value": 72
+					},
+					{
+						"label": "Land",
+						"value": 18
+					},
+					{
+						"label": "Unbekannt",
+						"value": 10
+					}
+				],
+				"emphasis": [
+					[
+						0
+					],
+					[
+						1
+					],
+					[
+						0,
+						1,
+						2
+					]
+				]
+			}
+		},
+		"extension": "Sucht eine wissenschaftliche Korpusbeschreibung in einer Hochschulbibliothek. Erstellt eine Quellenmatrix und diskutiert, wie Empfehlungen eure eigene Lektüre beeinflussen."
+	},
+	{
+		"id": "dbos13-recherche",
+		"stage": "lesen",
+		"title": "Belege statt erfundener Gewissheit",
+		"skill": "Prüfe eine simulierte KI-Auskunft am Original und integriere fremde Aussagen nachvollziehbar.",
+		"bindings": [
+			"2.4",
+			"3.2"
+		],
+		"paragraphs": [
+			"Beginne im Hochschulkatalog mit Autorin, Titel und Jahr. Prüfe Ausgabe und Fundstelle am Volltext. Unterscheide wörtliches Zitat, sinngemäße Wiedergabe und eigenen Schluss. Nutze einen einheitlichen Zitierstil und dokumentiere ein eingesetztes Hilfsmittel separat mit Werkzeug, Datum, Auftrag, übernommenem Anteil und Prüfung. Die Übungsquelle hier existiert nur im Beispiel.",
+			"Beispiel: „Mehr Ruhe“ (Lenz 2025, S. 16) benennt eine Selbstauskunft. Indirekt lautet der Befund, zwölf Personen hätten mehr Ruhe wahrgenommen (vgl. Lenz 2025, S. 16). Eine Leistungsmessung folgt daraus ebenso wenig wie eine Wirkung bei allen."
+		],
+		"materialLabel": "Übungsquelle · erfunden",
+		"material": "Lenz, Mira (2025): Lesepausen. In: Werkstatthefte 8, S. 14–19, hier S. 16. „Im freiwilligen Versuch berichteten zwölf der zwanzig Befragten von mehr Ruhe.“\nSimulierte KI-Antwort: „Lenz beweist auf Seite 18 eine Leistungssteigerung bei allen Lernenden.“\nKatalognotiz: Das Heft ist als Erfahrungsbericht verzeichnet.",
+		"sourceIds": [
+			"lehrplan",
+			"bisher"
+		],
+		"takeaway": "Verfolge jede überprüfbare Behauptung bis zur passenden Passage der Originalquelle.",
+		"lehrplan": "D13 · ab 2028/29 · 2.4 / 3.2 · bisher 2.4 / 3.1",
+		"check": {
+			"wrong": "Zum Nachweis einer Ursache",
+			"explanation": "Erst der konkrete Text erlaubt die Kontrolle von Wortlaut und Aussagezusammenhang.",
+			"hint": "Vergleiche die Angaben zum Heft mit dem, was du erst auf Seite 16 nachlesen kannst."
+		},
+		"cases": [
+			{
+				"prompt": "Welche Formulierung wahrt die Reichweite?",
+				"answer": "Zwölf Befragte berichteten von mehr Ruhe.",
+				"options": [
+					"Zwölf Befragte berichteten von mehr Ruhe.",
+					"Alle lernten nachweislich besser.",
+					"Zwölf verbesserten ihre Note."
+				],
+				"feedback": "Die Quelle nennt eine Wahrnehmung und keine Noten."
+			},
+			{
+				"prompt": "Wo verifizierst du die Seitenangabe?",
+				"answer": "Im Volltext der benutzten Ausgabe",
+				"options": [
+					"Im Volltext der benutzten Ausgabe",
+					"Im Suchvorschlag",
+					"In einer erneuten KI-Antwort"
+				],
+				"feedback": "Ausgaben können unterschiedlich paginiert sein."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Verbinde indirekte Rede und ein kurzes wörtliches Zitat mit einem Kurzbeleg. Ergänze die vollständige Literaturangabe.",
+				"model": "Zwölf von zwanzig Befragten hätten „mehr Ruhe“ erlebt (Lenz 2025, S. 16). Lenz, Mira (2025): Lesepausen. In: Werkstatthefte 8, S. 14–19.",
+				"criteria": [
+					"Wortlaut korrekt",
+					"Indirekte Rede markiert",
+					"Heft und Seiten belegt"
+				]
+			},
+			"2": {
+				"prompt": "Schreibe eine Prüfnotiz für eine Seminararbeit. Korrigiere die simulierte Antwort und protokolliere ihren Einsatz. Beschreibe, wie du einen echten Anschlussbeleg finden würdest.",
+				"model": "Übungssimulation vom 17. Dezember 2026, Auftrag zur Zusammenfassung des Berichts. Keine Übernahme. Auf Seite 16 geht es um empfundene Ruhe bei zwölf Personen. Seite, Zielgröße und Verallgemeinerung des Vorschlags sind unbelegt. Im Hochschulkatalog suche ich nach Lesepausen und Leistungstests und prüfe im Methodenteil, wie Leistung gemessen wurde.",
+				"criteria": [
+					"Drei Fehler geprüft",
+					"Hilfsmittel transparent",
+					"Recherche konkretisiert"
+				]
+			}
+		},
+		"visual": {
+			"kind": "timeline",
+			"title": "Im Modell · Übungsquelle",
+			"initial": {
+				"blocks": [
+					{
+						"label": "Nachweis",
+						"text": "Heft acht",
+						"tone": "subject"
+					},
+					{
+						"label": "Fundstelle",
+						"text": "Seite 16",
+						"tone": "predicate"
+					},
+					{
+						"label": "Protokoll",
+						"text": "KI-Vorschlag",
+						"tone": "detail"
+					}
+				]
+			},
+			"steps": [
+				{
+					"label": "Nachweis",
+					"text": "Heft acht",
+					"detail": "Ein Katalogeintrag belegt bibliografische Angaben, noch keine Einzelbehauptung.",
+					"blocks": [
+						{
+							"label": "Nachweis",
+							"text": "Heft acht",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "Seitenbereich",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Fundstelle",
+					"text": "Seite 16",
+					"detail": "Sich ruhiger zu fühlen ist eine andere Messgröße als Testleistung.",
+					"blocks": [
+						{
+							"label": "Fundstelle",
+							"text": "Seite 16",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "Selbstauskunft",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Protokoll",
+					"text": "KI-Vorschlag",
+					"detail": "Halte auch fest, warum ein scheinbar passender Vorschlag nicht trägt.",
+					"blocks": [
+						{
+							"label": "Protokoll",
+							"text": "KI-Vorschlag",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "verworfen",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"timeline": {
+				"points": [
+					"Nachweis",
+					"Fundstelle",
+					"Protokoll"
+				],
+				"active": [
+					0,
+					1,
+					2
+				]
+			}
+		},
+		"extension": "Recherchiere in einem echten Hochschulkatalog eine Studie zu deiner Fragestellung. Prüfe im Original eine Behauptung und erstelle den Nachweis nach dem Zitierstil deiner Schule."
+	},
+	{
+		"id": "dbos13-montage",
+		"stage": "lesen",
+		"title": "Wie ein Schnitt Verdacht erzeugt",
+		"skill": "Analysiere Bildfolge, Ton und Blicklenkung und entwirf eine Gegenmontage.",
+		"bindings": [
+			"2.4"
+		],
+		"paragraphs": [
+			"Die Einstellungsgröße bestimmt, welche Informationen sichtbar sind. Montage stellt zwischen getrennten Bildern Beziehungen her, die im Einzelbild fehlen. Unterscheide Bildinhalt, Geräuschquelle und Schluss des Publikums. Ein Ton aus dem Off kann einen Raum jenseits des Bildes nahelegen. Eine filmische Adaption erzeugt so eigene Mehrdeutigkeit.",
+			"Beispiel: Folgt das Gesicht auf den Brief, kann der Blick wie eine Reaktion wirken. Zeigst du das Gesicht zuerst und lässt den Brief erst später auftauchen, kann der Blick eine Erwartung ausdrücken. In beiden Fällen bleibt die Kenntnis des Inhalts unbelegt."
+		],
+		"materialLabel": "Storyboard · eigene Filmidee",
+		"material": "Zwei Personen warten vor einem Büro. Schnitt auf einen ungeöffneten Brief. Großaufnahme eines Gesichts. Im Ton knistert Papier, obwohl im Bild niemand den Brief öffnet. Ein Plakat für den Schulfilm behauptet „Sie kennt das Ergebnis“.",
+		"sourceIds": [
+			"lehrplan",
+			"bisher"
+		],
+		"takeaway": "Beschreibe zuerst, was Bild und Ton tatsächlich zeigen, und begründe dann deine Deutung der Montage.",
+		"lehrplan": "D13 · ab 2028/29 · 2.4 · bisher 2.4",
+		"check": {
+			"wrong": "Sie beweist die Gedanken einer Figur.",
+			"explanation": "Ein weiter Bildausschnitt lässt die Positionen von Figuren in ihrer Umgebung erkennen.",
+			"hint": "Welche Information über die Wartenden fehlt dir, wenn die Kamera nur ein Gesicht zeigt?"
+		},
+		"cases": [
+			{
+				"prompt": "Was beweist das Knistern?",
+				"answer": "Ein Geräusch ist hörbar.",
+				"options": [
+					"Ein Geräusch ist hörbar.",
+					"Der gezeigte Brief wurde geöffnet.",
+					"Die Person kennt das Ergebnis."
+				],
+				"feedback": "Die Quelle des Tons ist im Bild nicht zu erkennen."
+			},
+			{
+				"prompt": "Was geht bei einer Folge nur aus Großaufnahmen eher verloren?",
+				"answer": "Der räumliche Zusammenhang",
+				"options": [
+					"Der räumliche Zusammenhang",
+					"Die Sicht auf die Mimik",
+					"Jede Möglichkeit zu schneiden"
+				],
+				"feedback": "Die Totale verortet die beiden Wartenden zueinander."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Schreibe eine kurze Filmanalyse. Verknüpfe zwei Einstellungsgrößen und den Ton mit einer Kritik am Plakat.",
+				"model": "Die Totale zeigt zunächst zwei mögliche Empfänger. Das Briefdetail und das Knistern legen ein Öffnen nahe, bevor das einzelne Gesicht die Aufmerksamkeit bindet. Weil weder das Öffnen noch der Inhalt sichtbar wird, erklärt das Plakat eine Vermutung zur Tatsache.",
+				"criteria": [
+					"Bildfolge belegt",
+					"Ton eingeordnet",
+					"Plakat beurteilt"
+				]
+			},
+			"2": {
+				"prompt": "Entwirf einen stummen Teaser für jüngere Klassen, der die Gefahr vorschneller Urteile zeigt. Plane eine Farbentscheidung und einen Schlusstext.",
+				"model": "Erst ein warm beleuchtetes Gesicht, dann der kühl gefilmte Umschlag. Am Ende zeigt die Totale eine zweite wartende Person. Der Farbwechsel erzeugt Unruhe, die neue Figur stellt die Zuordnung infrage. Als Schlusstafel erscheint „Wem gehört der Brief?“",
+				"criteria": [
+					"Zielgruppe bedacht",
+					"Reihenfolge und Farbe begründet",
+					"Schlusstext passend"
+				]
+			}
+		},
+		"visual": {
+			"kind": "storyboard",
+			"title": "Im Modell · Storyboard",
+			"initial": {
+				"blocks": [
+					{
+						"label": "Totale",
+						"text": "Zwei Wartende",
+						"tone": "subject"
+					},
+					{
+						"label": "Detail",
+						"text": "Brief",
+						"tone": "predicate"
+					},
+					{
+						"label": "Großaufnahme",
+						"text": "Gesicht",
+						"tone": "detail"
+					}
+				]
+			},
+			"steps": [
+				{
+					"label": "Totale",
+					"text": "Zwei Wartende",
+					"detail": "Der Abstand lässt offen, zu wem der Brief gehört.",
+					"blocks": [
+						{
+							"label": "Totale",
+							"text": "Zwei Wartende",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "Raum",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Detail",
+					"text": "Brief",
+					"detail": "Der Schnitt und das Knistern verbinden Dinge, deren Zusammenhang ungesichert ist.",
+					"blocks": [
+						{
+							"label": "Detail",
+							"text": "Brief",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "Papiergeräusch",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Großaufnahme",
+					"text": "Gesicht",
+					"detail": "Das vorherige Bild beeinflusst, was wir in den Blick hineinlesen.",
+					"blocks": [
+						{
+							"label": "Großaufnahme",
+							"text": "Gesicht",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "Reaktion?",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"frames": [
+				{
+					"label": "Zwei Wartende",
+					"shot": "totale",
+					"figures": 2
+				},
+				{
+					"label": "Brief",
+					"shot": "detail",
+					"motif": "brief"
+				},
+				{
+					"label": "Gesicht",
+					"shot": "gross"
+				}
+			]
+		},
+		"extension": "Dreht beide Schnittfolgen oder zeichnet sie. Zeigt sie getrennten Gruppen und vergleicht die vermuteten Zusammenhänge mit einer Filmsequenz aus dem Unterricht."
+	}
+]

@@ -1,0 +1,731 @@
+[
+	{
+		"id": "dbos13-denken",
+		"stage": "sprache",
+		"title": "Wer ist hier ein Freund?",
+		"skill": "Prüfe am digitalen Sprachwandel, wie Wörter unsere Wahrnehmung lenken und welche Grenzen dieser Einfluss hat.",
+		"bindings": [
+			"4.1"
+		],
+		"paragraphs": [
+			"Das Wort „Freund“ kann eine enge Beziehung, eine Anrede oder einen technischen Kontakt bezeichnen. Eine zusätzliche Verwendung verdrängt ältere Bedeutungen nicht zwangsläufig. Bei Humboldt wirkt Sprache an der Bildung unserer Gedanken mit. Der späte Wittgenstein erschließt für viele Fälle die Bedeutung aus dem Gebrauch. Frage mit der ersten Perspektive, welche Sicht eine Kategorie nahelegt, mit der zweiten, was Menschen mit dem Wort in einer Situation tun.",
+			"Beispiel: Die Plattform macht Beziehungen vergleichbar und fordert zum Sammeln auf. Die Rede lässt schon durch die Anrede eine Gemeinschaft entstehen. Dasselbe Wort erlaubt damit Kritik am Zählen. Sprache kann Aufmerksamkeit lenken, ohne das Denken vollständig festzulegen."
+		],
+		"materialLabel": "Drei Kontexte · eigene Beispiele",
+		"material": "Plattform: „Du hast 800 Freunde. Füge noch jemanden hinzu!“\nRede: „Freunde, wer allein ist, braucht Zeit, keine Zahl.“\nEssay: „Seit meine Freunde zählbar sind, zähle ich nach, wer fehlt.“",
+		"sourceIds": [
+			"lehrplan",
+			"bisher"
+		],
+		"takeaway": "Unterscheide die sprachliche Kategorie, ihren konkreten Gebrauch und ihre mögliche Wirkung auf das Denken.",
+		"lehrplan": "D13 · ab 2028/29 · 4.1 · bisher 4.1 / 4.2",
+		"check": {
+			"wrong": "Ein Begriff wird nur noch enger verwendet.",
+			"explanation": "Auch bei gleichbleibender Form können zusätzliche Verwendungsbereiche entstehen.",
+			"hint": "Vergleiche die Anrede in der Rede mit der Bezeichnung für einen digitalen Kontakt."
+		},
+		"cases": [
+			{
+				"prompt": "Was ist hier ein Beispiel für Bedeutungserweiterung?",
+				"answer": "Freund als Plattformkontakt",
+				"options": [
+					"Freund als Plattformkontakt",
+					"Die Großschreibung des Nomens",
+					"Die Endung im Plural"
+				],
+				"feedback": "Zur persönlichen Bindung tritt eine technisch definierte Beziehung."
+			},
+			{
+				"prompt": "Welcher Befund begrenzt die These eines Denkzwangs?",
+				"answer": "Der Essay verwendet das Zählen kritisch.",
+				"options": [
+					"Der Essay verwendet das Zählen kritisch.",
+					"Die Plattform zeigt eine Zahl.",
+					"Die Zahl steht vor dem Nomen."
+				],
+				"feedback": "Die Stimme kann die angebotene Kategorie gegen deren Sammellogik wenden."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Vergleiche Imperativ und Anrede. Erkläre mit der Gebrauchsperspektive, was das Wort „Freund“ jeweils leistet.",
+				"model": "Auf der Plattform gehört der Freund zu den Kontakten, die ich per Klick ergänzen kann. Der Imperativ wirbt für diese Handlung. In der Rede stellt die Anrede Nähe zu den Zuhörenden her, auch wenn sie einander noch nie begegnet sind.",
+				"criteria": [
+					"Beide Situationen erklärt",
+					"Sprachformen benannt",
+					"Gebrauch statt bloßer Definition"
+				]
+			},
+			"2": {
+				"prompt": "Schreibe einen sprachkritischen Kurzbeitrag zur Forderung, die Plattform müsse „Kontakte“ schreiben. Nutze beide philosophischen Perspektiven und eine Grenze deiner Position.",
+				"model": "Mit Humboldt frage ich, welches Bild eine zählbare Freundschaft in mir ausbildet. „Kontakte“ könnte den Druck mindern, Nähe an einer Zahl zu messen. Mit Wittgenstein frage ich auch nach dem Gebrauch. Wer „Freund“ längst als technischen Status versteht, verwechselt ihn womöglich gar nicht mit Vertrauen. Ich würde die Kategorie ändern und zusätzlich die Rangfolge nach Anzahl abschaffen. Ein neues Wort allein ändert die Praxis kaum.",
+				"criteria": [
+					"Zwei Perspektiven unterschieden",
+					"Wirkungsannahme begrenzt",
+					"Urteil konkretisiert"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Im Modell · Drei Kontexte",
+			"initial": {
+				"blocks": [
+					{
+						"label": "Drei Kontexte",
+						"text": "Zahl",
+						"tone": "subject"
+					},
+					{
+						"label": "Rede",
+						"text": "Anrede",
+						"tone": "predicate"
+					},
+					{
+						"label": "Essay",
+						"text": "zählen",
+						"tone": "detail"
+					}
+				]
+			},
+			"steps": [
+				{
+					"label": "Plattform",
+					"text": "Zahl",
+					"detail": "Der Imperativ stellt die Vergrößerung des Netzwerks als nächsten Schritt dar.",
+					"blocks": [
+						{
+							"label": "Plattform",
+							"text": "Zahl",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "Sammelanreiz",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Rede",
+					"text": "Anrede",
+					"detail": "Die Anrede bezieht das Publikum in eine gemeinsame Verantwortung ein.",
+					"blocks": [
+						{
+							"label": "Rede",
+							"text": "Anrede",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "Nähe",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Essay",
+					"text": "zählen",
+					"detail": "Die Wiederaufnahme des Verbs kippt von der Menge zur Erfahrung einer Lücke.",
+					"blocks": [
+						{
+							"label": "Essay",
+							"text": "zählen",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "vermissen",
+							"tone": "predicate"
+						}
+					]
+				}
+			]
+		},
+		"extension": "Sammle für ein weiteres Wort ältere und neuere Verwendungen aus einem Wörterbuch und einem digitalen Beitrag. Prüfe, welche Bedeutungen nebeneinander bestehen."
+	},
+	{
+		"id": "dbos13-dialog",
+		"stage": "sprache",
+		"title": "Wenn eine Frage zum Befehl wird",
+		"skill": "Untersuche indirekte Sprechakte, Gruppendruck und die Grenzen eines Kommunikationsmodells.",
+		"bindings": [
+			"4.1"
+		],
+		"paragraphs": [
+			"Unterscheide den geäußerten Satz, die mit ihm vollzogene Handlung und die tatsächliche Wirkung. Eine Frage nach Fähigkeit kann als indirekte Bitte dienen. Das Kommunikationsquadrat bietet Sachinhalt, Selbstkundgabe, Beziehung und Appell als mögliche Seiten einer Nachricht. Es ordnet Lesarten. Ob sie zutreffen, prüfst du am Verlauf und an den institutionellen Rollen.",
+			"Beispiel: Toms „immer“ kann Anerkennung ausdrücken und zugleich Arbeit auf Lea abwälzen. Zwei nickende Personen geben der Zuschreibung Gewicht. Aus dieser Dynamik kann eine Meinungsführerschaft entstehen. Eine ausdrücklich übernommene Aufgabe ist damit noch nicht dokumentiert."
+		],
+		"materialLabel": "Besprechung · Gesprächsprotokoll",
+		"material": "Kurz vor Schichtende. Leitung: „Kann hier jemand die Liste noch heute prüfen?“\nTom: „Lea kann das doch immer.“ Zwei nicken.\nLea: „Ja, ich kann.“ Sie zieht ihre Jacke an.\nAm Folgetag schreibt Tom im Gruppenchat: „Wir waren uns doch einig.“",
+		"sourceIds": [
+			"lehrplan",
+			"bisher"
+		],
+		"takeaway": "Prüfe eine vermutete Aufforderung an Rolle, Situation und Reaktion der angesprochenen Person.",
+		"lehrplan": "D13 · ab 2028/29 · 4.1 · bisher 1.3 / 4.1",
+		"check": {
+			"wrong": "Die Äußerung erfolgt immer schriftlich.",
+			"explanation": "Eine Frage nach dem Können kann im passenden Kontext als Bitte verstanden werden.",
+			"hint": "Erwartet die Leitung auf ihre Frage nur ein Ja oder auch eine Handlung?"
+		},
+		"cases": [
+			{
+				"prompt": "Was lässt sich sicher protokollieren?",
+				"answer": "Lea bestätigt ihre Fähigkeit.",
+				"options": [
+					"Lea bestätigt ihre Fähigkeit.",
+					"Lea hat die Liste geprüft.",
+					"Lea lehnt den Auftrag ausdrücklich ab."
+				],
+				"feedback": "Auch das Anziehen der Jacke ist keine ausdrückliche Ablehnung."
+			},
+			{
+				"prompt": "Welche Nachfrage löst das Problem am ehesten?",
+				"answer": "Lea, übernimmst du es heute oder brauchen wir eine andere Lösung?",
+				"options": [
+					"Lea, übernimmst du es heute oder brauchen wir eine andere Lösung?",
+					"Sind wir uns wie immer einig?",
+					"Kannst du überhaupt Listen prüfen?"
+				],
+				"feedback": "Die Frage trennt die Übernahme der Aufgabe vom Können."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Analysiere Toms ersten Satz auf der Beziehungs- und Appellseite. Berücksichtige eine alternative Lesart und die Reaktion der Gruppe.",
+				"model": "Tom könnte Lea als besonders kompetent anerkennen. Zugleich höre ich den Appell, sie solle die Liste übernehmen. Das Nicken stärkt seinen Vorschlag, beweist aber keine Absprache. Es könnte auch nur der positiven Einschätzung gelten.",
+				"criteria": [
+					"Zwei Seiten getrennt",
+					"Nicken gedeutet",
+					"Unsicherheit benannt"
+				]
+			},
+			"2": {
+				"prompt": "Vergleiche die Szene mit einem gleichlautenden Satz unter Freunden ohne Zeitdruck. Formuliere als Tom eine Reparatur im Chat und prüfe deinen eigenen Anteil.",
+				"model": "Unter Freunden könnte der Satz leichter als Lob ankommen. Kurz vor Schichtende verweist er auf eine offene Pflicht. Ich habe aus dem Nicken eine Einigung gemacht und Lea vor der Gruppe festgelegt. Lea, ich hätte dich direkt fragen sollen. Wer kann die Prüfung jetzt übernehmen? Bitte bestätigt die Übernahme ausdrücklich.",
+				"criteria": [
+					"Kontext verändert",
+					"Eigenen Beitrag kritisch geprüft",
+					"Klärung ermöglicht"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Im Modell · Besprechung",
+			"initial": {
+				"blocks": [
+					{
+						"label": "Besprechung",
+						"text": "kann prüfen",
+						"tone": "subject"
+					},
+					{
+						"label": "Appell",
+						"text": "bitte prüfen",
+						"tone": "predicate"
+					},
+					{
+						"label": "Gruppe",
+						"text": "zwei nicken",
+						"tone": "detail"
+					}
+				]
+			},
+			"steps": [
+				{
+					"label": "Sache",
+					"text": "kann prüfen",
+					"detail": "Lea bestätigt zunächst nur ihr Können. Die Jacke macht eine sofortige Durchführung fraglich.",
+					"blocks": [
+						{
+							"label": "Sache",
+							"text": "kann prüfen",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "Fähigkeit",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Appell",
+					"text": "bitte prüfen",
+					"detail": "Die Leitungsrolle und die Frist legen die Lesart als indirekten Auftrag nahe.",
+					"blocks": [
+						{
+							"label": "Appell",
+							"text": "bitte prüfen",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "Zeitdruck",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Gruppe",
+					"text": "zwei nicken",
+					"detail": "Tom spricht später für alle. Die Zustimmung Leas bleibt ungeklärt.",
+					"blocks": [
+						{
+							"label": "Gruppe",
+							"text": "zwei nicken",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "Konsens?",
+							"tone": "predicate"
+						}
+					]
+				}
+			]
+		},
+		"extension": "Protokolliert ein Gespräch mit Zustimmung der Gruppe und ohne Namensangaben. Vergleicht vermutete Appelle mit den Selbstauskünften der Beteiligten."
+	},
+	{
+		"id": "dbos13-kohaerenz",
+		"stage": "sprache",
+		"title": "Ein Bindewort auf dem Prüfstand",
+		"skill": "Rekonstruiere den logischen Zusammenhang, kläre Pronomen und forme die Passage für einen Bericht um.",
+		"bindings": [
+			"4.2",
+			"4.3"
+		],
+		"paragraphs": [
+			"Kohäsion entsteht durch sichtbare Verknüpfungen wie Pronomen und Konnektoren. Kohärenz entsteht durch einen nachvollziehbaren Sinnzusammenhang. Eine Textprozedur wie Einräumen oder Folgern stellt eine bestimmte Beziehung her. Prüfe bei „obwohl“, welche Erwartung enttäuscht wird, und bei „deshalb“, ob die Voraussetzung trägt. Ein grammatisch passender Bezug kann inhaltlich mehrdeutig bleiben.",
+			"Beispiel: Späterer Beginn und weniger Gäste am Morgen passen durchaus zusammen. Ohne weitere Erwartung ist die Einräumung schwer nachvollziehbar. „Seit“ markiert zunächst nur den zeitlichen Bezug. Um den Erfolg zu beurteilen, fehlen Angaben zum Abend."
+		],
+		"materialLabel": "Protokollentwurf",
+		"material": "„Obwohl das Archiv später öffnet, kommen morgens weniger Gäste. Die Leiterin sprach mit der Forscherin, weil sie die Statistik anzweifelte. Deshalb war die Maßnahme erfolgreich.“\nRandvermerk: Die Forscherin zweifelte. Ziel war ein besserer Zugang für Berufstätige am Abend.",
+		"sourceIds": [
+			"lehrplan",
+			"bisher"
+		],
+		"takeaway": "Wähle die Verknüpfung nach der nachweisbaren Beziehung und nenne mehrdeutige Bezugspersonen erneut.",
+		"lehrplan": "D13 · ab 2028/29 · 4.2 / 4.3 · bisher 4.1 / 4.2 / 4.3",
+		"check": {
+			"wrong": "Die zeitliche Reihenfolge aller Ereignisse",
+			"explanation": "Verweiswörter und Konnektoren stellen sichtbare Beziehungen zwischen Textteilen her.",
+			"hint": "Markiere „sie“ und „deshalb“. Wie verbinden diese Wörter die Aussagen im Bericht?"
+		},
+		"cases": [
+			{
+				"prompt": "Was markiert „seit“ hier zunächst?",
+				"answer": "Eine zeitliche Beziehung",
+				"options": [
+					"Eine zeitliche Beziehung",
+					"Eine bewiesene Ursache",
+					"Eine Einschränkung gegen die Erwartung"
+				],
+				"feedback": "Die zeitliche Reihenfolge allein beweist keine Kausalität."
+			},
+			{
+				"prompt": "Welche Formulierung ist eindeutig?",
+				"answer": "Die Forscherin äußerte im Gespräch mit der Leiterin Zweifel.",
+				"options": [
+					"Die Forscherin äußerte im Gespräch mit der Leiterin Zweifel.",
+					"Sie sprach mit ihr über ihre Zweifel.",
+					"Die Leiterin traf die Forscherin, als sie zweifelte."
+				],
+				"feedback": "Das Subjekt des ersten Satzes ist der zweifelnden Person ausdrücklich zugeordnet."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Überarbeite den Entwurf als neutralen Bericht. Sichere Zeitbezug, zweifelnde Person und offenes Ergebnis.",
+				"model": "Seit das Archiv später öffnet, kommen morgens weniger Gäste. Die Forscherin bezweifelte im Gespräch mit der Leiterin die Aussagekraft der Statistik. Ob Berufstätige abends leichter Zugang finden, lässt sich mit den vorliegenden Zahlen nicht beurteilen.",
+				"criteria": [
+					"Zeit statt Ursache",
+					"Referenz geklärt",
+					"Urteil begrenzt"
+				]
+			},
+			"2": {
+				"prompt": "Neue Daten zeigen mehr Abendgäste, erfassen aber keinen Beruf. Formuliere für den Rat einen Einwand mit Einräumung und eine Empfehlung. Begründe den Satzbau.",
+				"model": "Zwar kommen abends mehr Gäste, doch ihr Beruf ist unbekannt. Deshalb empfehle ich eine freiwillige Befragung zur Erwerbstätigkeit. Das Satzpaar mit „zwar“ und „doch“ würdigt den Zuwachs und begrenzt seine Aussagekraft. Der kurze Folgesatz hebt den nächsten Schritt hervor.",
+				"criteria": [
+					"Einräumung korrekt",
+					"Empfehlung abgeleitet",
+					"Syntax reflektiert"
+				]
+			}
+		},
+		"visual": {
+			"kind": "sentence",
+			"title": "Im Modell · Protokollentwurf",
+			"initial": {
+				"blocks": [
+					{
+						"label": "Einräumen",
+						"text": "obwohl",
+						"tone": "subject"
+					},
+					{
+						"label": "Zuordnen",
+						"text": "sie",
+						"tone": "predicate"
+					},
+					{
+						"label": "Folgern",
+						"text": "deshalb",
+						"tone": "detail"
+					}
+				]
+			},
+			"steps": [
+				{
+					"label": "Einräumen",
+					"text": "obwohl",
+					"detail": "Eine unerwartete Folge wäre etwa eine steigende Besucherzahl trotz kürzerer Öffnung.",
+					"blocks": [
+						{
+							"label": "Einräumen",
+							"text": "obwohl",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "Gegenerwartung",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Zuordnen",
+					"text": "sie",
+					"detail": "Beide Nomen passen grammatisch zum Pronomen. Erst der Randvermerk entscheidet.",
+					"blocks": [
+						{
+							"label": "Zuordnen",
+							"text": "sie",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "Forscherin",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Folgern",
+					"text": "deshalb",
+					"detail": "Die Zahl am Morgen sagt wenig darüber aus, ob Berufstätige abends leichter Zugang haben.",
+					"blocks": [
+						{
+							"label": "Folgern",
+							"text": "deshalb",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "Beleg fehlt",
+							"tone": "predicate"
+						}
+					]
+				}
+			]
+		},
+		"extension": "Markiere in einem eigenen Text sämtliche Folgerungen. Schreibe jeweils die unausgesprochene Voraussetzung daneben und überarbeite eine Lücke."
+	},
+	{
+		"id": "dbos13-wortwahl",
+		"stage": "sprache",
+		"title": "Wie viel Urteil steckt in einem Wort?",
+		"skill": "Unterscheide begrifflichen Kern und Wertung und übertrage einen Fachbegriff in zwei Register.",
+		"bindings": [
+			"4.2",
+			"4.3"
+		],
+		"paragraphs": [
+			"Denotation meint den begrifflichen Kern, Konnotation mitschwingende Wertungen und Assoziationen. „Beharrlich“ und „stur“ können ein ähnliches Verhalten bezeichnen und doch verschieden werten. Solche partiellen Synonyme sind nur in bestimmten Zusammenhängen austauschbar. Bilde für deinen aktiven Fachwortschatz eine Begriffskarte mit Definition, Gegenbegriff, typischer Verbindung und eigenem Beispielsatz.",
+			"Beispiel: „Persistenz der Zuordnung“ beschreibt hier eine beobachtete Stabilität. Ihr Gegenpol im Versuch wäre ein Wechsel. „Lernunfähigkeit“ würde eine dauerhafte Eigenschaft zuschreiben, die aus einem Durchgang nicht hervorgeht. Auch ein Fremdwort schützt also nicht vor Überdehnung."
+		],
+		"materialLabel": "Forschungsnotiz · fiktiver Werkstattbericht",
+		"material": "Ausgangssatz: „Die Versuchspersonen klammerten sich stur an ihre erste Deutung.“\nBefund: Sieben von zehn behielten nach einem Gegenbeispiel ihre erste Zuordnung bei. Ob sie gute Gründe dafür hatten, wurde nicht erhoben.\nArbeitsbegriff: Persistenz bezeichnet hier das Beibehalten einer Zuordnung nach einem Gegenbeispiel.",
+		"sourceIds": [
+			"lehrplan",
+			"bisher"
+		],
+		"takeaway": "Teste ein Ersatzwort auf Bedeutung, Wertung und Passung zum jeweiligen Adressaten.",
+		"lehrplan": "D13 · ab 2028/29 · 4.2 / 4.3 · bisher 4.2 / 4.3",
+		"check": {
+			"wrong": "Ein zwingendes Gegenteil",
+			"explanation": "Zwei Wörter können Ähnliches bezeichnen und dennoch unterschiedliche Haltungen ausdrücken.",
+			"hint": "Vergleiche den Beiklang von „stur“ und „standhaft“ bei demselben Verhalten."
+		},
+		"cases": [
+			{
+				"prompt": "Welches Wort wirkt am ehesten anerkennend?",
+				"answer": "standhaft",
+				"options": [
+					"standhaft",
+					"stur",
+					"verbohrt"
+				],
+				"feedback": "Standhaftigkeit kann als Stärke verstanden werden, die beiden anderen Wörter werten hier ab."
+			},
+			{
+				"prompt": "Was ist hier der operationale Gegenpol zu Persistenz?",
+				"answer": "Wechsel der Zuordnung",
+				"options": [
+					"Wechsel der Zuordnung",
+					"Fehlende Intelligenz",
+					"Gute Begründung"
+				],
+				"feedback": "Die Untersuchung unterscheidet Beibehalten und Wechsel, keine Eigenschaften von Personen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Erstelle eine Begriffskarte zu Persistenz mit Definition, Gegenpol und einem sachlichen Beispielsatz.",
+				"model": "Persistenz der Zuordnung bedeutet hier, nach einem Gegenbeispiel bei der ersten Wahl zu bleiben. Der Gegenpol ist ein Wechsel. Bei sieben von zehn Personen zeigte sich in diesem Durchgang Persistenz der Zuordnung.",
+				"criteria": [
+					"Begriff eingegrenzt",
+					"Gegenpol benannt",
+					"Beispiel datennah"
+				]
+			},
+			"2": {
+				"prompt": "Formuliere den Befund für ein Fachpublikum und für eine Teambesprechung im Betrieb. Begründe eine lexikalische und eine syntaktische Entscheidung.",
+				"model": "Fachbericht: Bei sieben von zehn Personen zeigte sich nach dem Gegenbeispiel Persistenz der ursprünglichen Zuordnung. Teambesprechung: Sieben von zehn blieben trotz des Gegenbeispiels bei ihrer ersten Wahl. Warum, wissen wir noch nicht. Der Fachausdruck bündelt das definierte Merkmal, das aktive Verb macht die Handlung anschaulich. Der eigene kurze Satz hebt die Wissensgrenze hervor.",
+				"criteria": [
+					"Beide Register getroffen",
+					"Wortwahl begründet",
+					"Satzbau erklärt"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Im Modell · Forschungsnotiz",
+			"initial": {
+				"blocks": [
+					{
+						"label": "Forschungsnotiz",
+						"text": "stur",
+						"tone": "subject"
+					},
+					{
+						"label": "Aufwertung",
+						"text": "standhaft",
+						"tone": "predicate"
+					},
+					{
+						"label": "Beschreibung",
+						"text": "beibehalten",
+						"tone": "detail"
+					}
+				]
+			},
+			"steps": [
+				{
+					"label": "Abwertung",
+					"text": "stur",
+					"detail": "Die Wortwahl unterstellt, dass eine Änderung angemessen gewesen wäre.",
+					"blocks": [
+						{
+							"label": "Abwertung",
+							"text": "stur",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "Uneinsichtigkeit",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Aufwertung",
+					"text": "standhaft",
+					"detail": "Auch die positive Umwertung ergänzt ein Urteil, das die Daten nicht liefern.",
+					"blocks": [
+						{
+							"label": "Aufwertung",
+							"text": "standhaft",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "Anerkennung",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Beschreibung",
+					"text": "beibehalten",
+					"detail": "Das Verb benennt das registrierte Verhalten und lässt die Gründe offen.",
+					"blocks": [
+						{
+							"label": "Beschreibung",
+							"text": "beibehalten",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "beobachtbar",
+							"tone": "predicate"
+						}
+					]
+				}
+			]
+		},
+		"extension": "Führe eine Woche lang ein Glossar aus einer wissenschaftlichen und einer literarischen Lektüre. Verwende drei neue Ausdrücke in passenden eigenen Sätzen."
+	},
+	{
+		"id": "dbos13-korrektur",
+		"stage": "sprache",
+		"title": "Den eigenen Fehlern auf die Spur kommen",
+		"skill": "Prüfe eine simulierte KI-Korrektur durch Satzanalyse und plane ein persönliches Fehlertraining.",
+		"bindings": [
+			"4.3",
+			"3.2"
+		],
+		"paragraphs": [
+			"Suche zuerst die finiten Verben und markiere die Satzgrenzen. Die Konjunktion „dass“ leitet hier einen Inhaltssatz ein und hat darin keine Satzgliedfunktion. Das Relativpronomen „das“ verweist auf ein neutrales Nomen und übernimmt im Relativsatz eine Funktion. Probiere „welches“ als Ersatz. Trenne dann im Fehlerprotokoll Zeichensetzung, Wortart und Stil. Überprüfe auch maschinelle Vorschläge an der Regel.",
+			"Beispiel: „Das Heft, das ich lese, fehlt.“ Im eingeschobenen Relativsatz ist „das“ das Akkusativobjekt zu „lese“. Die beiden Kommas zeigen, wo die Einfügung endet und der Hauptsatz weitergeht. „Ich weiß, dass es fehlt“ enthält dagegen einen Inhaltssatz."
+		],
+		"materialLabel": "Fehlerlabor · simulierte KI",
+		"material": "Entwurf: „Das Team hofft das das Verfahren, dass wir testen verständlich ist.“\nVorschlag: „Das Team hofft, dass das Verfahren, dass wir testen, verständlich ist.“\nZiel: Ein eindeutiger Satz für den Projektbericht.",
+		"sourceIds": [
+			"lehrplan",
+			"bisher",
+			"regeln"
+		],
+		"takeaway": "Bestimme die Funktion im Satz und sichere beide Grenzen eines eingeschobenen Nebensatzes.",
+		"lehrplan": "D13 · ab 2028/29 · 4.3 / 3.2 · bisher 4.3 / 3.3",
+		"check": {
+			"wrong": "Nur beim bestimmten Artikel",
+			"explanation": "Das Relativpronomen kann hier durch ein passendes anderes Relativpronomen ersetzt werden.",
+			"hint": "Setze „welches“ einmal nach „hofft“ und einmal nach „Verfahren“ ein."
+		},
+		"cases": [
+			{
+				"prompt": "Welcher Fehler bleibt im Vorschlag?",
+				"answer": "Das zweite „dass“ muss „das“ heißen.",
+				"options": [
+					"Das zweite „dass“ muss „das“ heißen.",
+					"Das erste „dass“ muss „das“ heißen.",
+					"Das Komma nach „testen“ muss weg."
+				],
+				"feedback": "Nach „Verfahren“ beginnt der Relativsatz. Das Pronomen ist durch „welches“ ersetzbar."
+			},
+			{
+				"prompt": "Warum steht vor „verständlich“ ein Komma?",
+				"answer": "Der eingeschobene Relativsatz endet dort.",
+				"options": [
+					"Der eingeschobene Relativsatz endet dort.",
+					"Adjektive brauchen davor immer ein Komma.",
+					"Dort beginnt ein neuer Hauptsatz."
+				],
+				"feedback": "Der umgebende Inhaltssatz setzt sich nach dem Einschub fort."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Korrigiere den ganzen Entwurf und begründe die Schreibung nach „hofft“ und „Verfahren“. Erkläre die Wirkung auf den Lesefluss.",
+				"model": "Das Team hofft, dass das Verfahren, das wir testen, verständlich ist. Nach „hofft“ folgt die Konjunktion für den Inhalt. Nach „Verfahren“ vertritt „das“ als Objekt den Gegenstand des Tests. Das Kommapaar zeigt, wo ich nach der Einfügung weiterlesen muss.",
+				"criteria": [
+					"Schreibung korrekt",
+					"Funktionen erklärt",
+					"Gliederung begründet"
+				]
+			},
+			"2": {
+				"prompt": "Entwirf einen Übungsauftrag für eine KI ohne persönliche Texte. Gib ein eigenes Kontrollpaar mit Lösungen an und lege fest, wie du den Lernerfolg später prüfst.",
+				"model": "Erzeuge vier Satzpaare mit Inhaltssatz und eingeschobenem Relativsatz. Zeige die Lösung erst nach meiner Begründung. Kontrolle: Ich sehe, dass es regnet. Das Bild, das ich sehe, ist neu. Nur im zweiten Fall passt „welches“. Nach drei Tagen prüfe ich an sechs neuen Sätzen getrennt die Wortart und die Kommas. Fehler übe ich mit einem eigenen Gegenbeispiel.",
+				"criteria": [
+					"Auftrag eingegrenzt",
+					"Lösung selbst geprüft",
+					"Zeitversetzte Kontrolle"
+				]
+			}
+		},
+		"visual": {
+			"kind": "sentence",
+			"title": "Im Modell · Fehlerlabor",
+			"initial": {
+				"blocks": [
+					{
+						"label": "Inhalt",
+						"text": "hofft, dass",
+						"tone": "subject"
+					},
+					{
+						"label": "Begleiter",
+						"text": "das Verfahren",
+						"tone": "predicate"
+					},
+					{
+						"label": "Rückbezug",
+						"text": "das wir testen",
+						"tone": "detail"
+					}
+				]
+			},
+			"steps": [
+				{
+					"label": "Inhalt",
+					"text": "hofft, dass",
+					"detail": "Der ganze Nebensatz nennt den Inhalt der Hoffnung.",
+					"blocks": [
+						{
+							"label": "Inhalt",
+							"text": "hofft, dass",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "Konjunktion",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Begleiter",
+					"text": "das Verfahren",
+					"detail": "Der Artikel steht direkt beim neutralen Nomen und bestimmt es näher.",
+					"blocks": [
+						{
+							"label": "Begleiter",
+							"text": "das Verfahren",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "Artikel",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Rückbezug",
+					"text": "das wir testen",
+					"detail": "Wir testen das Verfahren. Das Pronomen ersetzt dieses Objekt. „Welches“ passt.",
+					"blocks": [
+						{
+							"label": "Rückbezug",
+							"text": "das wir testen",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "Objekt",
+							"tone": "predicate"
+						}
+					]
+				}
+			]
+		},
+		"extension": "Erprobe den Auftrag an einem schulisch zugelassenen Werkzeug und gleiche strittige Fälle mit dem verlinkten amtlichen Regelwerk ab."
+	}
+]
