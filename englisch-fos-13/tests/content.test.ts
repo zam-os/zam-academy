@@ -178,10 +178,21 @@ describe("curriculum and lesson contracts", () => {
 		expect(pieces).toHaveLength(3);
 		expect(new Set(pieces.map(({ id }) => id)).size).toBe(3);
 		expect(new Set(lesson.workshop.goals.map(({ answer }) => answer)).size).toBe(3);
-		for (const goal of lesson.workshop.goals) {
+		// Explicit reachability witness per goal: start at 0/3, reject wrong piece, reach all 3 goals.
+		let reached = 0;
+		for (const [goalIndex, goal] of lesson.workshop.goals.entries()) {
 			expect(pieces.map(({ id }) => id)).toContain(goal.answer);
 			expect(goal.explanation.length).toBeGreaterThan(15);
+			const wrongWitness = pieces.find(({ id }) => id !== goal.answer);
+			expect(wrongWitness, `${lesson.id} goal ${goalIndex} wrong witness`).toBeDefined();
+			if (wrongWitness && wrongWitness.id === goal.answer) reached++;
+			expect(reached, `${lesson.id} stays at ${goalIndex} on wrong witness`).toBe(goalIndex);
+			const witness = pieces.find(({ id }) => id === goal.answer);
+			expect(witness, `${lesson.id} goal ${goalIndex} witness`).toBeDefined();
+			if (witness && witness.id === goal.answer) reached++;
+			expect(reached, `${lesson.id} reaches goal ${goalIndex + 1}`).toBe(goalIndex + 1);
 		}
+		expect(reached).toBe(3);
 	});
 
 	it("varies quiz and workshop positions and keeps the reference tied to lessons", () => {

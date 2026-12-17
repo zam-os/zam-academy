@@ -70,7 +70,9 @@ Curriculumzeilen, 0 fehlende Zeilen, 42 vollständig zugeordnete Lektionen.
 
 `implemented` kennzeichnet Kompetenzteile, die Material, Erklärung, Werkstatt
 und Aufgaben vollständig abbilden. Bei authentischen Aufnahmen, echten
-Gesprächen und Debatten, freien Präsentationen, realer Recherche, einer
+Gesprächen und Debatten, akustischer Wahrnehmung von Ironie im Gespräch (`1.2.5`),
+mündlicher Vorstellung diskontinuierlicher Texte (`3.1`), spontaner mündlicher
+Paraphrase mit Partner (`4.1`), freien Präsentationen, realer Recherche, einer
 vollständigen literarischen Ganzschrift im Kurs und realen interkulturellen
 Begegnungen steht `supported`: Die App bereitet die Tätigkeit vor; reale
 Aufnahmen, Partnerinteraktion, Lektüre der Ganzschrift, Rückfragen im Raum und
@@ -82,14 +84,19 @@ Die E12-Schwerpunkte Medienwirkung und Konsumverhalten, Pluralismus und
 Lebensentwürfe, abweichendes Verhalten (Kriminalität, Sucht) sowie Wirtschaft,
 Technologie und Strukturwandel der Arbeitswelt liegen im Vorgängerpaket
 [`englisch-fos-12`](../englisch-fos-12/) und werden in E13 nicht als eigener
-Lehrplanblock wiederholt. E13 baut auf diesen Grundlagen auf und vertieft das
-Niveau Richtung Hochschulreife (elaboriertes Register, Oberstufengrammatik,
-Mediation Deutsch–Englisch, literarische Ganzschrift, Wissenschaftspropädeutik
-und globale sowie ethische Fragestellungen).
+Lehrplanblock wiederholt. Da der offizielle E13-Lehrplan zahlreiche
+Kompetenzfamilien aus E12 spiralcurricular fortführt (u. a. diskontinuierliche
+Texte, emotional markierte Sprache, interkulturelle Reflexion,
+Wissenschaftspropädeutik, Lernorganisation, freies Referieren und aktuelle
+Ereignisse), kennzeichnen die entsprechenden E13-Lektionen ausdrücklich den
+Aufbau auf E12 und heben das Niveau Richtung Hochschulreife (elaboriertes
+Register, Oberstufengrammatik, Mediation Deutsch–Englisch, literarische
+Ganzschrift und globale sowie ethische Fragestellungen).
 
 ## Quellen, Texte und Altbestand
 
-Alle 15 in der App angezeigten Quellen wurden am 17.12.2026 abgerufen. Ihre
+Alle 15 in der App angezeigten Quellen (darunter das Australian Bureau of
+Statistics für den Australien-Vergleich) wurden am 17.12.2026 live abgerufen. Ihre
 realen Seitentitel und SHA-256-Werte stehen in `source-checks.json`. Die
 Übungstexte, Hörskripte und Grafiken sind eigens für das Paket verfasst. Es
 gibt keine eingebetteten fremden Bilder, Videos oder Hintergrundanfragen;

@@ -250,10 +250,11 @@ try {
 			const status = document.querySelector("#workshop-status");
 			const pieces = [...document.querySelectorAll(".workshop [data-piece]")];
 			const hotspots = [...document.querySelectorAll(".workshop [data-map-marker]")];
-			const wrong = pieces.find((piece) => piece.dataset.piece !== goals[0].answer);
-			wrong.click();
-			const stayed = status.textContent.startsWith("0 von 3") && question.textContent === goals[0].label;
 			const passed = goals.every((goal, index) => {
+				const wrong = pieces.find((piece) => piece.dataset.piece !== goal.answer);
+				wrong.click();
+				if (!status.textContent.startsWith(index + " von 3") || question.textContent !== goal.label)
+					return false;
 				const target = (index === 0 && hotspots.length === 3)
 					? hotspots.find((h) => h.dataset.mapMarker === goal.answer)
 					: pieces.find((button) => button.dataset.piece === goal.answer);
@@ -262,7 +263,7 @@ try {
 			});
 			document.querySelector("#workshop-restart").click();
 			const restarted = status.textContent.startsWith("0 von 3") && question.textContent === goals[0].label;
-			return { stayed, passed, restarted, hotspotCount: hotspots.length };
+			return { stayed: passed, passed, restarted, hotspotCount: hotspots.length };
 		})()`);
 		assert.ok(result.stayed && result.passed && result.restarted, `Workshop failed: ${lesson.id}`);
 		assert.equal(result.hotspotCount, 3, `Expected 3 SVG hotspots on ${lesson.id}`);
@@ -320,11 +321,12 @@ try {
 	})()`);
 	await frame();
 	const cleared = await evaluate(`({
-		quizMarks: document.querySelectorAll(".done-mark").length,
+		quizMarks: [...document.querySelectorAll(".done-mark")].filter((el) => el.textContent.trim().length > 0).length,
 		practiceVal: document.querySelector(".practice-input")?.value ?? "",
 		draftVal: document.querySelector("#draft")?.value ?? "",
 		progress: document.querySelector("#path-progress")?.value ?? -1
 	})`);
+	assert.equal(cleared.quizMarks, 0);
 	assert.equal(cleared.practiceVal, "");
 	assert.equal(cleared.draftVal, "");
 	assert.equal(cleared.progress, 0);

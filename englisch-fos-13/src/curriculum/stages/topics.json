@@ -25,8 +25,8 @@
 			"question": "What does the fictional district survey suggest about the link between demographic ageing and gender gaps?",
 			"answer": "Care infrastructure and flexible workplaces strongly influence whether ageing widens unequal care burdens.",
 			"wrong": [
-				"Men and women already reduce paid work at identical rates across the district.",
-				"Demographic ageing makes gender equality policies unnecessary."
+				"Flexible workplace schedules reduce the demand for eldercare in ageing districts.",
+				"Men and women already reduce paid working hours at nearly identical rates."
 			],
 			"explanation": "Die Umfrage zeigt, dass strukturelle Rahmenbedingungen (Betreuung, Arbeitszeitmodelle) über die Verteilung der Sorgearbeit entscheiden."
 		},
@@ -42,9 +42,7 @@
 			{
 				"prompt": "Long-term part-time work due to care duties often widens the gender ___ gap in old age.",
 				"answers": [
-					"pension",
-					"pay",
-					"income"
+					"pension"
 				],
 				"feedback": "Der gender pension gap beschreibt die Einkommenslücke im Ruhestand."
 			}
@@ -86,7 +84,7 @@
 						"id": "shared",
 						"label": "Shared equally",
 						"value": 18,
-						"note": "18 % teilen die Reduktion paritätisch — doppelt so häufig bei flexiblen Betrieben und Tagespflege."
+						"note": "18 % teilen die Reduktion insgesamt paritätisch — bei flexiblen Betrieben und Tagespflege ist diese Teilung doppelt so wahrscheinlich."
 					},
 					{
 						"id": "men",
@@ -109,8 +107,8 @@
 				},
 				{
 					"answer": "shared",
-					"label": "Which bar doubled whenever flexible schedules and day-care centres were available?",
-					"explanation": "Die 18 % paritätischer Teilung belegen, dass Infrastruktur Rollenmuster verändern kann."
+					"label": "Which arrangement were households with flexible schedules and day-care centres twice as likely to choose?",
+					"explanation": "Im Gesamtdurchschnitt wählen 18 % die paritätische Teilung; laut Text ist sie bei flexiblen Arbeitszeiten und Tagespflege doppelt so wahrscheinlich."
 				}
 			]
 		}
@@ -141,8 +139,8 @@
 			"question": "Why do unpaid internships appear in the commentary as a barrier to social mobility?",
 			"answer": "Because students without family financial support often cannot afford to take them.",
 			"wrong": [
-				"Because universities prohibit students from gaining work experience.",
-				"Because unpaid internships automatically guarantee high salaries for everyone."
+				"Because universities refuse to recognise practical work experience for credit.",
+				"Because unpaid internships are restricted exclusively to rural districts."
 			],
 			"explanation": "Unbezahlte Praktika filtern Bewerbende faktisch nach elterlicher Finanzkraft statt nach Eignung."
 		},
@@ -167,7 +165,7 @@
 			"1": {
 				"language": "en",
 				"prompt": "Summarise the three barriers to meritocracy in the commentary and explain the tension between redistribution and economic incentives in four to five sentences.",
-				"model": "The commentary argues that meritocracy is strained by three overlapping obstacles: unequal school funding across districts, unpaid internships accessible mainly to financially supported students, and high urban rents that separate young workers from employment hubs. While critics of redistribution warn that heavy taxation may weaken investment and entrepreneurship, the author notes that severe inequality also wastes economic potential when talented young people are locked out of key professions. The debate therefore hinges on finding targeted ways to strengthen equality of opportunity without stifling economic dynamism.",
+				"model": "The commentary argues that meritocracy is strained by three overlapping obstacles: unequal school funding across districts, unpaid internships accessible mainly to financially supported students, and high urban rents that separate young workers from employment hubs. Together, these barriers make family background decisive long before young adults reach the labour market. While critics of redistribution warn that heavy taxation may weaken investment and entrepreneurship, the author notes that severe inequality also wastes economic potential when talented young people are locked out of key professions. The debate therefore hinges on finding targeted ways to strengthen equality of opportunity without stifling economic dynamism.",
 				"criteria": [
 					"Alle drei genannten Mobilitätshürden sind präzise zusammengefasst.",
 					"Das Spannungsfeld zwischen Umverteilung und Leistungsanreizen wird fair abgebildet.",
@@ -252,8 +250,8 @@
 			"question": "What is the central value conflict in the biomedical case study?",
 			"answer": "Faster life-saving medical progress versus individual informed consent and privacy.",
 			"wrong": [
-				"Whether hospitals should replace doctors with printed brochures.",
-				"Whether cancer research should receive any electricity supply."
+				"Reducing hospital staffing costs versus training more medical researchers.",
+				"Publishing clinical studies openly versus keeping algorithms under patent."
 			],
 			"explanation": "Beide Ziele — bessere Krebsfrüherkennung und informierte Einwilligung — sind legitim, geraten hier aber in Spannung."
 		},
@@ -346,8 +344,8 @@
 			"question": "According to the briefing note, why can harsh, unlawful counter-measures backfire?",
 			"answer": "Violating human rights or collective punishment can fuel resentment that extremist recruiters exploit.",
 			"wrong": [
-				"Intelligence sharing between democracies prevents lawful policing.",
-				"Economic prospects have no connection to long-term stability."
+				"Intelligence sharing between democracies slows down local policing.",
+				"Economic programmes remove the need for any legal safeguards."
 			],
 			"explanation": "Rechtsstaatsverletzungen schwächen die Legitimität und liefern extremistischen Netzwerken neue Rekrutierungsnarrative."
 		},
@@ -457,8 +455,8 @@
 			"question": "Why do field researchers question a strict two-box division of migration motives?",
 			"answer": "Because climate stress, economic hardship and local instability frequently overlap in real decisions.",
 			"wrong": [
-				"Because international refugee law no longer exists anywhere.",
-				"Because demographic ageing in destination countries stops all migration."
+				"Because international refugee law no longer distinguishes persecution from work permits.",
+				"Because demographic ageing in destination economies has eliminated labour migration."
 			],
 			"explanation": "Reale Migrationsentscheidungen entstehen häufig aus mehreren sich überlagernden Faktoren (mixed migration)."
 		},
@@ -594,10 +592,10 @@
 			"1": {
 				"language": "en",
 				"prompt": "Analyse in four to five sentences how strategic footprint optimisation manipulates perception, and rewrite the corporate statement in transparent, plain English.",
-				"model": "The phrase strategic footprint optimisation acts as a manipulative euphemism: by turning a concrete decision affecting real families into abstract managerial jargon, it conceals both human cost and agency. The adjective strategic makes the closure sound inevitable and forward-looking, discouraging critical questions. Rewritten transparently, the statement would read: The company plans to close its regional factory next autumn, eliminating 180 local jobs to cut operating costs. Plain language restores accountability so workers and communities can debate the decision honestly.",
+				"model": "The phrase strategic footprint optimisation acts as a manipulative euphemism: by turning a concrete plant closure affecting real families into abstract managerial jargon, it conceals both human cost and agency. The adjective strategic makes the closure sound inevitable and forward-looking, discouraging critical questions. Rewritten transparently without inventing extra figures, the statement would read: The company plans to close its regional plant, which will eliminate local jobs in order to reduce operating costs. Plain language restores accountability so workers and communities can debate the decision honestly.",
 				"criteria": [
 					"Die verschleiernde Wirkung von Euphemismus und Nominalisierung wird präzise erklärt.",
-					"Die Umformulierung nennt Handlungsträger und konkrete Folge ohne Beschönigung.",
+					"Die Umformulierung nennt Handlungsträger und Werksschließung mit Arbeitsplatzverlust ohne erfundene Zusatzdaten.",
 					"Die Analyse verknüpft Wortwahl schlüssig mit Macht und Verantwortlichkeit."
 				]
 			},
@@ -679,8 +677,8 @@
 			"question": "What marks Nadia’s character arc across the three parts of Glass Harbour?",
 			"answer": "She moves from uncritical trust in automated efficiency to defending erased local voices.",
 			"wrong": [
-				"She remains indifferent to the fisherwoman’s testimony from start to finish.",
-				"She abandons interpreting to build the seawall herself."
+				"She stays convinced that standardising dialect testimony improves emergency response.",
+				"She leaves the town archive immediately rather than raising the issue publicly."
 			],
 			"explanation": "Über die drei Teile der Ganzschrift wandelt sich Nadias Haltung durch einen konkreten moralischen Wendepunkt."
 		},
@@ -778,10 +776,10 @@
 			"bbc-news",
 			"gov-uk",
 			"usa-gov",
-			"australia-gov"
+			"abs-au"
 		],
 		"paragraphs": [
-			"Lernbereich fünf verlangt ausdrücklich, aktuelle Ereignisse und Entwicklungen zu verfolgen und sich bewusst mit der englischen Sprache und den mit ihr verbundenen Kulturräumen — etwa den USA, Großbritannien und Australien — auseinanderzusetzen.",
+			"Aufbauend auf E12 (aktuelle Ereignisse quellenkritisch einordnen) verlangt Lernbereich fünf in Klasse dreizehn, aktuelle Entwicklungen bewusst im Spiegel der englischen Sprache und ihrer Kulturräume — etwa USA, Großbritannien und Australien — zu vergleichen.",
 			"Dasselbe globale Ereignis — etwa ein Klimagipfel, eine KI-Regulierung oder eine Wohnungsdebatte — wird in London, Washington und Canberra unterschiedlich gerahmt. Historische Institutionen (britisches parlamentarisches System, US-Föderalismus und Verfassungsgericht, australischer Föderalismus und pazifische Nachbarschaft) prägen sowohl politische Sprache als auch Prioritäten.",
 			"Wichtig für wissenschaftliche Redlichkeit: Aktuelle Zahlen und politische Entwicklungen verändern sich laufend. Lerne keine veralteten Tagesstatistiken auswendig, sondern prüfe tagesaktuelle Entwicklungen über seriöse Nachrichten- und Regierungsportale mehrerer englischsprachiger Länder im Vergleich."
 		],
@@ -830,7 +828,7 @@
 			"2": {
 				"language": "en",
 				"prompt": "Outline a four-step weekly current-events routine (in English) for your final year at FOS so you stay informed on Anglophone news using official portals and reliable media without relying on memorised outdated numbers.",
-				"model": "1) Pick one major current topic each week — such as AI governance, housing or regional security — and read one main report from BBC News alongside a primary statement on GOV.UK, USAGov or Australian government portals. 2) Note three country-specific institutional terms or regional idioms (e.g. devolution, bipartisan bill, bushfire mitigation) in a dedicated vocabulary log with exact dates. 3) Compare which actors each outlet quotes first and which regional consequence it prioritises, avoiding unverified social-media summaries. 4) Summarise the issue in five spoken or written sentences using fresh, dated figures rather than relying on outdated statistics from memory.",
+				"model": "1) Pick one major current topic each week — such as AI governance, housing or regional security — and read one main report from BBC News alongside primary statements or datasets on GOV.UK, USAGov or the Australian Bureau of Statistics (ABS). 2) Note three country-specific institutional terms or regional idioms (e.g. devolution, bipartisan bill, bushfire mitigation) in a dedicated vocabulary log with exact dates. 3) Compare which actors each outlet quotes first and which regional consequence it prioritises, avoiding unverified social-media summaries. 4) Summarise the issue in five spoken or written sentences using fresh, dated figures rather than relying on outdated statistics from memory.",
 				"criteria": [
 					"Seriöse Medien und offizielle Portale mehrerer Kulturräume werden gezielt eingebunden.",
 					"Sprach- und Landeskundearbeit sind mit Datumskontrolle und Quellenkritik verknüpft.",

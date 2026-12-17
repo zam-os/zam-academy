@@ -11,7 +11,7 @@
 		"accent": "en-AU",
 		"sourceIds": [
 			"lehrplan",
-			"australia-gov",
+			"abs-au",
 			"bbc-news"
 		],
 		"paragraphs": [
@@ -351,8 +351,8 @@
 			"question": "What does the author’s comparison primarily challenge?",
 			"answer": "The assumption that rising rents are an unavoidable result of growth.",
 			"wrong": [
-				"The claim that nurses and teachers live in European cities.",
-				"The idea that building new homes has any link to housing supply."
+				"The view that municipal ownership policies have any effect on affordability.",
+				"The idea that building new homes contributes to overall housing supply."
 			],
 			"explanation": "Der Text widerlegt die Unvermeidbarkeitsthese, indem er unterschiedliche politische Entscheidungen gegenüberstellt."
 		},
@@ -699,7 +699,7 @@
 			"1": {
 				"language": "en",
 				"prompt": "Speak aloud your own 90-second contribution to the seminar debate on Elena’s choice and write down your structured speaking notes.",
-				"model": "Building on both points, I think Elena’s decision sits in a genuine ethical dilemma rather than simple heroism or guilt. Speaker A is right that an unsupported accusation could have allowed the agency to deny everything and silence her permanently. At the same time, Speaker B highlights a real cost: patients were disadvantaged during those eight weeks. What tips the balance for me is whether Elena had a safe external channel earlier; if none existed, gathering watertight proof was a strategic risk aimed at stopping the policy permanently.",
+				"model": "Building on both points, I think Elena’s decision sits in a genuine ethical dilemma rather than simple heroism or guilt. Speaker A is right that an unsupported accusation could have allowed the agency to deny everything and silence her permanently. At the same time, Speaker B highlights a real cost: older workers were disadvantaged during those two months. What tips the balance for me is whether Elena had a safe external channel earlier; if none existed, gathering watertight proof was a strategic risk aimed at stopping the policy permanently.",
 				"criteria": [
 					"Beide Vorredner werden ausdrücklich aufgegriffen und eingeordnet.",
 					"Ein eigenes Abwägungskriterium (z. B. Durchschlagskraft vs. laufender Schaden) wird genannt.",
@@ -747,7 +747,7 @@
 				},
 				{
 					"answer": "harm",
-					"label": "Which perspective focuses on patients disadvantaged during the eight-week wait?",
+					"label": "Which perspective focuses on older workers disadvantaged during the two-month wait?",
 					"explanation": "Speaker B macht die unmittelbaren moralischen Kosten des Abwartens sichtbar."
 				},
 				{
@@ -1000,7 +1000,7 @@
 			"fullfact"
 		],
 		"paragraphs": [
-			"Statistiken, Karikaturen und Pressefotos begegnen dir in Klausuren oft zusammen mit einer konkreten gesellschaftlichen Fragestellung. Deine Aufgabe ist niemals nur zu beschreiben, was zu sehen ist, sondern die Kernaussage gezielt für die Frage auszuwerten.",
+			"Aufbauend auf E12 (begrenzte Interpretation einzelner Grafiken) begegnen dir Statistiken, Karikaturen und Pressefotos in Klasse dreizehn als Belege innerhalb komplexer gesellschaftlicher Fragestellungen. Deine Aufgabe ist niemals nur zu beschreiben, was zu sehen ist, sondern die Kernaussage gezielt für die Leitfrage auszuwerten.",
 			"Halte drei Schritte sauber auseinander: Erstens Beschreibung der wesentlichen Daten oder Bildelemente (describe), zweitens Analyse von Kontrasten, Symbolen oder Trends (analyse), drittens Bewertung von Aussagekraft, Verkürzung und blinden Flecken (evaluate).",
 			"Bei Statistiken prüfst du immer Bezugsgröße, Zeitraum und Achsenskalierung; bei Karikaturen untersuchst du Übertreibung, Ironie, Bildunterschrift und Zielgruppe. Beides kannst du anschließend als Baustein in einer größeren Argumentation nutzen."
 		],
@@ -1012,8 +1012,8 @@
 			"question": "Which conclusion is genuinely supported by the chart and its footnote?",
 			"answer": "Younger respondents rely heavily on a news channel they largely distrust.",
 			"wrong": [
-				"Print newspapers have completely disappeared among voters.",
-				"Short-video feeds are trusted more than local public radio."
+				"Print newspapers are trusted more strongly than local public radio.",
+				"Younger respondents avoid short-video feeds because they distrust their fact-checking."
 			],
 			"explanation": "Die Kombination aus Balkenwerten und Fußnote belegt genau diese Spannung zwischen Nutzung und Vertrauen."
 		},
@@ -1382,7 +1382,7 @@
 			"1": {
 				"language": "en",
 				"prompt": "Speak aloud your oral English mediation for the British panel chair (4–5 sentences) and write down your concise notes.",
-				"model": "From the German union perspective, she welcomes binding due-diligence rules for major corporations. However, she stresses that smaller suppliers need streamlined verification procedures and shared advisory offices. Her main concern is an unintended side effect: if compliance becomes too complex, major buyers might simply withdraw from lower-income regions instead of working with local partners to improve working conditions.",
+				"model": "From the German union perspective, she welcomes binding due-diligence rules for major corporations. However, she stresses that smaller suppliers need streamlined verification procedures and shared advisory offices. Without practical support, compliance costs could overwhelm medium-sized partners along the chain. Her main concern is an unintended side effect: major buyers might simply withdraw from lower-income regions instead of working with local partners to improve working conditions.",
 				"criteria": [
 					"Zustimmung, konkrete Forderung für Kleinbetriebe und Warnung vor Rückzug sind vollständig enthalten.",
 					"Die Wiedergabe bleibt neutral mit klarer Sprecherzuordnung (she welcomes, her main concern).",
@@ -1573,7 +1573,7 @@
 			"Typische Fehler entstehen durch wörtliches Übersetzen deutscher Zusammensetzungen (z. B. Fachkräftezuwanderung) und Schachtelsätze. Zerlege lange deutsche Nominalblöcke in klare englische Verbkonstruktionen, verbinde Abschnitte über kohäsive Übergänge (Furthermore, While, As a result) und erkläre deutsche Institutionen knapp durch ihre Funktion.",
 			"Prüfe vor der Abgabe drei Dinge: Sind Textsorte und Adressat getroffen (z. B. englischsprachiger Blogbeitrag, E-Mail oder Bericht), fehlen keine relevanten Aspekte der Leitfrage, und liest sich der Text wie ein authentischer englischer Text?"
 		],
-		"material": "Auszug aus einem deutschen Zeitungsartikel: Immer mehr mittelständische Handwerksbetriebe in Süddeutschland werben gezielt Fachkräfte und Auszubildende aus dem Ausland an, weil in den kommenden zehn Jahren zahlreiche erfahrene Meister in den Ruhestand gehen. Die Betriebe berichten jedoch, dass lange Verfahren bei der Anerkennung ausländischer Berufsabschlüsse und fehlender bezahlbarer Wohnraum viele Interessierte abschrecken. Erfolgreiche Regionen bündeln daher kommunale Willkommensbüros, berufsbegleitende Sprachkurse und Patenschaften im Betrieb. Entscheidend sei laut den Projekt Leitenden, Zuwanderung nicht nur als kurzfristige Lösung für den Arbeitsmarkt zu sehen, sondern als langfristige gesellschaftliche Teilhabe.",
+		"material": "Auszug aus einem deutschen Zeitungsartikel: Immer mehr mittelständische Handwerksbetriebe in Süddeutschland werben gezielt Fachkräfte und Auszubildende aus dem Ausland an, weil in den kommenden zehn Jahren zahlreiche erfahrene Meister in den Ruhestand gehen. Die Betriebe berichten jedoch, dass lange Verfahren bei der Anerkennung ausländischer Berufsabschlüsse und fehlender bezahlbarer Wohnraum viele Interessierte abschrecken. Erfolgreiche Regionen bündeln daher kommunale Willkommensbüros, berufsbegleitende Sprachkurse und Patenschaften im Betrieb. Entscheidend sei laut den Projektleitenden, Zuwanderung nicht nur als kurzfristige Lösung für den Arbeitsmarkt zu sehen, sondern als langfristige gesellschaftliche Teilhabe.",
 		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
 		"materialLanguage": "de",
 		"quiz": {
@@ -1591,11 +1591,9 @@
 			{
 				"prompt": "A mentoring system inside a company mediates betriebliche ___ naturally.",
 				"answers": [
-					"Patenschaften",
-					"mentoring",
-					"buddies"
+					"Patenschaften"
 				],
-				"feedback": "Mentoring programmes oder workplace mentoring trifft Patenschaften im Betrieb funktional."
+				"feedback": "Mentoring programmes oder workplace mentoring überträgt betriebliche Patenschaften funktional."
 			},
 			{
 				"prompt": "Project leaders stress that migration should be viewed as long-term social ___.",
@@ -1610,7 +1608,7 @@
 			"1": {
 				"language": "en",
 				"prompt": "Mediate the German newspaper excerpt into a cohesive English briefing (110–150 words) for an international youth website interested in why southern German craft firms recruit abroad and what helps newcomers settle.",
-				"model": "Across southern Germany, a growing number of medium-sized craft businesses are recruiting skilled workers and apprentices from abroad as a large wave of experienced master craftspeople approaches retirement over the next decade. However, firms report two major obstacles that deter applicants: slow procedures for having foreign vocational qualifications formally recognised and a shortage of affordable housing. To address these hurdles, successful regions combine municipal welcome centres with job-related language classes and workplace mentoring schemes. According to project coordinators, one lesson stands out: skilled migration only succeeds in the long run when communities treat it not merely as a temporary labour fix, but as lasting social participation.",
+				"model": "Across southern Germany, a growing number of medium-sized craft businesses are actively recruiting skilled workers and apprentices from abroad because a large wave of experienced master craftspeople is approaching retirement over the coming decade. However, employers report two major practical obstacles that frequently deter qualified applicants: lengthy procedures for having foreign vocational qualifications formally recognised and an acute shortage of affordable local housing. To overcome these hurdles and retain newcomers, successful regions combine municipal welcome centres with job-related German courses and workplace mentoring schemes inside the firms. According to project coordinators, one decisive lesson stands out for any community facing demographic change: skilled migration only succeeds in the long run when society treats it not merely as a temporary labour fix, but as genuine, lasting social participation.",
 				"criteria": [
 					"Ursache (Ruhestandswelle), beide Hürden, regionale Maßnahmen und das Fazit sind vollständig übertragen.",
 					"Deutsche Zusammensetzungen wurden natürlich ins Englische aufgelöst (keine wörtlichen Lehnübersetzungen).",
