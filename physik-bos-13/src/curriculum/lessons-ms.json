@@ -1,0 +1,690 @@
+[
+  {
+    "id": "ms-kenngroessen",
+    "stage": "ms",
+    "plans": [
+      "abu"
+    ],
+    "title": "Schwingungen messen und beschreiben",
+    "intro": "Bestimme aus Messwerten Amplitude, Periodendauer und Frequenz einer Schwingung.",
+    "paragraphs": [
+      "Ein Körper schwingt, wenn er sich regelmäßig um eine Ruhelage hin- und herbewegt. Seine Elongation x ist der Abstand von der Ruhelage mit Vorzeichen: auf der einen Seite positiv, auf der anderen negativ. Der größte Betrag der Elongation heißt Amplitude A. Sie ist halb so groß wie der Abstand der beiden Umkehrpunkte.",
+      "Die Periodendauer T ist die Zeit für eine volle Schwingung, also bis der Körper wieder am selben Ort ist und sich in dieselbe Richtung bewegt. Die Frequenz f = 1/T zählt die Schwingungen pro Sekunde (1 Hz = 1 s⁻¹). Für Rechnungen mit Sinus und Kosinus nutzt man die Kreisfrequenz ω = 2πf = 2π/T in der Einheit s⁻¹. Schwingt ein Körper ohne äußeren Antrieb, spricht man von Eigenfrequenz und Eigenkreisfrequenz.",
+      "Eine einzelne Periode misst man von Hand nur ungenau, weil die Reaktionszeit ins Gewicht fällt. Besser stoppt man viele Schwingungen und teilt die Zeit durch ihre Zahl. Gestartet wird beim Durchgang durch die Ruhelage: Dort ist der Körper am schnellsten, und der Zeitpunkt lässt sich am schärfsten erkennen. Ein Bewegungssensor oder ein Video liefert zusätzlich das Zeit-Elongation-Diagramm, in dem du T als Abstand zweier benachbarter Maxima abliest.",
+      "Beispiel. Ein Federpendel braucht für 20 volle Schwingungen 16,0 s. Der Zeiger pendelt an einer Skala zwischen 4,0 cm und 12,0 cm. Dann ist T = 16,0 s/20 = 0,800 s, f = 1/0,800 s = 1,25 Hz und ω = 2π/0,800 s ≈ 7,85 s⁻¹. Die Amplitude ist A = (12,0 cm − 4,0 cm)/2 = 4,0 cm, die Ruhelage liegt bei 8,0 cm."
+    ],
+    "takeaway": "Amplitude, Periodendauer und Frequenz beschreiben eine Schwingung; T misst man genauer über viele Perioden.",
+    "formulas": [
+      "A = (x_max − x_min)/2",
+      "T = Δt/n (n volle Schwingungen in der Zeit Δt)",
+      "f = 1/T",
+      "ω = 2π f = 2π/T"
+    ],
+    "sourceIds": [
+      "lp-ms",
+      "wiki-schwingung"
+    ],
+    "quiz": {
+      "question": "Ein Pendel schwingt an einer Skala zwischen 10 cm und 16 cm. Wie groß ist seine Amplitude?",
+      "answer": "3 cm",
+      "wrong": [
+        "6 cm",
+        "16 cm"
+      ],
+      "explanation": "Die Amplitude wird von der Ruhelage aus gemessen. Sie ist die Hälfte des Abstands zwischen den Umkehrpunkten."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Aus dem Diagramm ablesen",
+      "instruction": "Entscheide, an welcher Achse des Zeit-Elongation-Diagramms du die Größe abliest.",
+      "categories": [
+        "Elongationsachse",
+        "Zeitachse"
+      ],
+      "entries": [
+        {
+          "text": "Amplitude",
+          "target": 0,
+          "feedback": "Sie ist die Höhe eines Maximums über der Ruhelage."
+        },
+        {
+          "text": "Periodendauer",
+          "target": 1,
+          "feedback": "Sie ist der zeitliche Abstand zweier benachbarter Maxima."
+        },
+        {
+          "text": "Lage der Umkehrpunkte",
+          "target": 0,
+          "feedback": "Die Umkehrpunkte sind die größte und die kleinste Elongation."
+        },
+        {
+          "text": "Zeit zwischen einem Maximum und dem nächsten Minimum",
+          "target": 1,
+          "feedback": "Das ist eine halbe Periodendauer."
+        }
+      ],
+      "conclusion": "Die Amplitude steckt in der Höhe der Kurve, die Periodendauer in ihrem zeitlichen Abstand."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell die Periodendauer auf 0,8 s. Lies Frequenz und Kreisfrequenz ab und prüfe beide durch Rechnung. Erkläre, warum man die Zeit für 20 Schwingungen misst und nicht für eine.",
+        "hints": [
+          "Nutze f = 1/T und ω = 2π/T.",
+          "Überlege, wie sich ein Stoppfehler von 0,2 s auf eine und auf 20 Perioden verteilt."
+        ],
+        "model": "Das Modell zeigt f = 1,25 Hz und ω ≈ 7,85 s⁻¹. Die Rechnung 1/0,8 s und 2π/0,8 s liefert dieselben Werte. Ein Stoppfehler von 0,2 s verfälscht eine einzelne Periode um 25 %. Verteilt er sich auf 20 Perioden, bleibt für T nur ein Fehler von 0,01 s.",
+        "criteria": [
+          "f = 1,25 Hz und ω ≈ 7,85 s⁻¹ bestimmt",
+          "Rechnung mit T = 0,8 s angegeben",
+          "Verteilung des Stoppfehlers auf viele Perioden erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Messreihe an einem Federpendel ergibt für je 10 Schwingungen 12,1 s, 11,9 s und 12,0 s. Die Umkehrpunkte liegen bei 21,5 cm und 14,5 cm. Bestimme T, f, ω und A und beurteile, ob die dritte Stelle von T vertrauenswürdig ist.",
+        "hints": [
+          "Bilde zuerst den Mittelwert der drei Zeiten.",
+          "Vergleiche die Streuung der Messwerte mit dem Mittelwert."
+        ],
+        "model": "Der Mittelwert für 10 Schwingungen ist 12,0 s, also ist T = 1,20 s, f ≈ 0,833 Hz und ω ≈ 5,24 s⁻¹. Die Amplitude beträgt (21,5 cm − 14,5 cm)/2 = 3,5 cm. Die Zeiten streuen um 0,1 s je 10 Schwingungen, also um 0,01 s je Periode. Die dritte Stelle von T ist damit gerade die erste unsichere Stelle.",
+        "criteria": [
+          "T = 1,20 s und f ≈ 0,833 Hz berechnet",
+          "A = 3,5 cm berechnet",
+          "Streuung von 0,01 s je Periode beurteilt"
+        ]
+      }
+    },
+    "model": "ms-kenngroessen",
+    "calculation": "ms-kenngroessen"
+  },
+  {
+    "id": "ms-gleichungen",
+    "stage": "ms",
+    "plans": [
+      "abu"
+    ],
+    "title": "Harmonische Schwingung und Zeiger",
+    "intro": "Beschreibe Elongation, Geschwindigkeit und Beschleunigung mit Sinus und Kosinus.",
+    "paragraphs": [
+      "Eine Schwingung heißt harmonisch, wenn ihre Elongation durch eine Sinus- oder Kosinusfunktion beschrieben wird. Man kann sie sich als Schattenwurf denken: Ein Zeiger der Länge A dreht sich gleichmäßig mit der Winkelgeschwindigkeit ω gegen den Uhrzeigersinn. Seine Projektion auf die senkrechte Achse hat genau die Höhe x(t) = A sin(ωt), wenn er zur Zeit t = 0 waagerecht nach rechts zeigt.",
+      "Die Anfangsbedingung entscheidet über die Funktion. Läuft der Körper bei t = 0 durch die Ruhelage in positiver Richtung, gilt x(t) = A sin(ωt). Wird er am positiven Umkehrpunkt losgelassen, gilt x(t) = A cos(ωt). Startet er in die Gegenrichtung oder am negativen Umkehrpunkt, steht ein Minuszeichen davor.",
+      "Die Geschwindigkeit ist die Ableitung der Elongation nach der Zeit, die Beschleunigung die Ableitung der Geschwindigkeit. Für den Start am positiven Umkehrpunkt folgt v(t) = −Aω sin(ωt) und a(t) = −Aω² cos(ωt). Die größten Beträge sind v_max = Aω beim Durchgang durch die Ruhelage und a_max = Aω² an den Umkehrpunkten. Beim Vergleich der Gleichungen siehst du a(t) = −ω² · x(t): Die Beschleunigung zeigt immer zur Ruhelage.",
+      "Beispiel. Ein Körper wird bei A = 5,0 cm losgelassen und schwingt mit T = 2,0 s. Dann ist ω = 2π/2,0 s ≈ 3,14 s⁻¹ und x(t) = 5,0 cm · cos(3,14 s⁻¹ · t). Die größte Geschwindigkeit ist v_max = 0,050 m · 3,14 s⁻¹ ≈ 0,157 m/s, die größte Beschleunigung a_max = 0,050 m · (3,14 s⁻¹)² ≈ 0,493 m/s²."
+    ],
+    "takeaway": "Bei der harmonischen Schwingung sind x, v und a Sinus- oder Kosinusfunktionen mit derselben Kreisfrequenz; stets gilt a = −ω²x.",
+    "formulas": [
+      "Start in der Ruhelage nach oben: x = A sin(ωt), v = Aω cos(ωt), a = −Aω² sin(ωt)",
+      "Start am oberen Umkehrpunkt: x = A cos(ωt), v = −Aω sin(ωt), a = −Aω² cos(ωt)",
+      "v_max = A ω",
+      "a_max = A ω²",
+      "a(t) = −ω² x(t)"
+    ],
+    "sourceIds": [
+      "lp-ms",
+      "wiki-schwingung",
+      "wiki-zeiger"
+    ],
+    "quiz": {
+      "question": "Ein Pendel wird am positiven Umkehrpunkt losgelassen. Welche Gleichung beschreibt seine Elongation?",
+      "answer": "x(t) = A cos(ωt)",
+      "wrong": [
+        "x(t) = A sin(ωt)",
+        "x(t) = −A sin(ωt)"
+      ],
+      "explanation": "Bei t = 0 muss x = A sein. Das leistet der Kosinus, denn cos 0 = 1. Der Sinus beginnt bei null."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Umkehrpunkt oder Ruhelage?",
+      "instruction": "Ordne jede Aussage dem Ort zu, an dem sie gilt.",
+      "categories": [
+        "Umkehrpunkt",
+        "Ruhelage"
+      ],
+      "entries": [
+        {
+          "text": "Die Geschwindigkeit ist null.",
+          "target": 0,
+          "feedback": "Der Körper kehrt hier seine Bewegungsrichtung um."
+        },
+        {
+          "text": "Der Betrag der Beschleunigung ist am größten.",
+          "target": 0,
+          "feedback": "a = −ω²x ist bei größter Elongation am größten."
+        },
+        {
+          "text": "Der Betrag der Geschwindigkeit ist am größten.",
+          "target": 1,
+          "feedback": "Hier gilt v_max = Aω."
+        },
+        {
+          "text": "Die Beschleunigung ist null.",
+          "target": 1,
+          "feedback": "Mit x = 0 ist auch a = −ω²x null."
+        }
+      ],
+      "conclusion": "Geschwindigkeit und Beschleunigung haben ihre größten Beträge an verschiedenen Orten: v in der Ruhelage, a an den Umkehrpunkten."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell den Zeigerwinkel auf 90° und danach auf 180°. Lies jeweils x/A, v/v_max und a/a_max ab und beschreibe, wo sich der Körper befindet und wohin er sich bewegt.",
+        "hints": [
+          "Das Modell startet bei 0° in der Ruhelage mit Bewegung nach oben.",
+          "Achte auf die Vorzeichen von v und a."
+        ],
+        "model": "Bei 90° ist x/A = 1, v/v_max = 0 und a/a_max = −1: Der Körper steht am oberen Umkehrpunkt und wird nach unten beschleunigt. Bei 180° ist x/A = 0, v/v_max = −1 und a/a_max = 0: Er läuft mit größtem Geschwindigkeitsbetrag nach unten durch die Ruhelage.",
+        "criteria": [
+          "Werte bei 90° richtig gedeutet",
+          "Werte bei 180° richtig gedeutet",
+          "Bewegungsrichtung aus dem Vorzeichen von v begründet"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Körper schwingt mit A = 8,0 cm und f = 0,50 Hz. Bei t = 0 durchläuft er die Ruhelage nach unten. Gib die Gleichungen für x(t), v(t) und a(t) an und berechne v_max und a_max.",
+        "hints": [
+          "Nach unten bedeutet: Direkt nach dem Start ist x negativ.",
+          "Leite x(t) zweimal ab."
+        ],
+        "model": "Mit ω = 2π · 0,50 Hz ≈ 3,14 s⁻¹ gilt x(t) = −8,0 cm · sin(ωt). Ableiten ergibt v(t) = −8,0 cm · ω · cos(ωt) und a(t) = 8,0 cm · ω² · sin(ωt). Daraus folgen v_max = 0,080 m · 3,14 s⁻¹ ≈ 0,251 m/s und a_max = 0,080 m · (3,14 s⁻¹)² ≈ 0,790 m/s².",
+        "criteria": [
+          "Sinus mit Minuszeichen gewählt",
+          "v(t) und a(t) durch Ableiten bestimmt",
+          "v_max ≈ 0,251 m/s und a_max ≈ 0,790 m/s² berechnet"
+        ]
+      }
+    },
+    "model": "ms-gleichungen",
+    "calculation": "ms-gleichungen"
+  },
+  {
+    "id": "ms-zeitpunkte",
+    "stage": "ms",
+    "plans": [
+      "abu"
+    ],
+    "title": "Zustände zu bestimmten Zeitpunkten",
+    "intro": "Berechne Ort und Geschwindigkeit zu einer Zeit und die Zeiten zu einem Ort.",
+    "paragraphs": [
+      "Kennst du die Schwingungsgleichung, kannst du jeden Zustand berechnen: Setze die Zeit t in x(t), v(t) und a(t) ein. Der Ausdruck ωt ist ein Winkel im Bogenmaß. Stelle den Taschenrechner deshalb auf RAD oder rechne mit dem Anteil der Periode: ωt = 2π · t/T entspricht 360° · t/T.",
+      "Umgekehrt suchst du oft die Zeiten, zu denen eine bestimmte Elongation erreicht wird. Dann löst du zum Beispiel x₀ = A cos(ωt) nach t auf: t₁ = arccos(x₀/A)/ω. Der Taschenrechner liefert nur eine Lösung. Der Körper kommt aber in jeder Periode zweimal an derselben Stelle vorbei, einmal auf dem Hinweg und einmal auf dem Rückweg. Beim Kosinus ist die zweite Lösung t₂ = T − t₁, beim Sinus t₂ = T/2 − t₁. Weitere Lösungen folgen jeweils nach ganzen Perioden.",
+      "Grafisch findest du dieselben Zeiten, wenn du im Zeit-Elongation-Diagramm eine waagerechte Gerade in der Höhe x₀ zeichnest und die Schnittpunkte abliest. Im Zeigerdiagramm sind es die beiden Zeigerstellungen mit gleicher Projektion. Ob der Körper hin- oder zurückläuft, erkennst du am Vorzeichen von v oder an der Steigung der Kurve.",
+      "Beispiel. Es gilt x(t) = 4,0 cm · cos(ωt) mit T = 1,2 s, also ω ≈ 5,24 s⁻¹. Bei t = 0,20 s ist ωt = 360° · 0,20/1,2 = 60°. Damit ist x = 4,0 cm · 0,5 = 2,0 cm, v = −4,0 cm · 5,24 s⁻¹ · sin 60° ≈ −18,1 cm/s und a = −4,0 cm · (5,24 s⁻¹)² · 0,5 ≈ −54,8 cm/s². Die Elongation 2,0 cm wird außerdem bei t₂ = 1,2 s − 0,20 s = 1,00 s erreicht, dann mit v ≈ +18,1 cm/s."
+    ],
+    "takeaway": "Einsetzen liefert den Zustand zur Zeit t; beim Auflösen nach t gehören zu einer Elongation zwei Zeiten je Periode.",
+    "formulas": [
+      "ω t = 2π · t/T (Bogenmaß) = 360° · t/T",
+      "x₀ = A cos(ωt): t₁ = arccos(x₀/A)/ω, t₂ = T − t₁",
+      "x₀ = A sin(ωt): t₁ = arcsin(x₀/A)/ω, t₂ = T/2 − t₁",
+      "weitere Lösungen: t₁ + k T und t₂ + k T (k = 1, 2, 3, …)"
+    ],
+    "sourceIds": [
+      "lp-ms",
+      "wiki-schwingung",
+      "wiki-zeiger"
+    ],
+    "quiz": {
+      "question": "Wie oft kommt ein harmonisch schwingender Körper in einer Periode an der Stelle x = A/2 vorbei?",
+      "answer": "Zweimal, in entgegengesetzten Richtungen.",
+      "wrong": [
+        "Einmal.",
+        "Viermal."
+      ],
+      "explanation": "Auf dem Hinweg und auf dem Rückweg. Nur die Umkehrpunkte werden je Periode einmal erreicht."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Zeiten zu einer Elongation bestimmen",
+      "instruction": "Bringe die Schritte in eine sinnvolle Reihenfolge.",
+      "categories": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "entries": [
+        {
+          "text": "Passende Gleichung x(t) zur Anfangsbedingung aufstellen",
+          "target": 0,
+          "feedback": "Erst die Anfangsbedingung legt Sinus, Kosinus und Vorzeichen fest."
+        },
+        {
+          "text": "Gesuchte Elongation einsetzen und nach ωt auflösen",
+          "target": 1,
+          "feedback": "Das geschieht mit arcsin oder arccos im Bogenmaß."
+        },
+        {
+          "text": "Zweite Lösung innerhalb der Periode ergänzen",
+          "target": 2,
+          "feedback": "Der Taschenrechner nennt nur eine der beiden Lösungen."
+        },
+        {
+          "text": "Vorzeichen von v prüfen, um Hin- und Rückweg zu unterscheiden",
+          "target": 3,
+          "feedback": "So ordnest du die beiden Zeiten der Bewegung zu."
+        }
+      ],
+      "conclusion": "Gleichung, Auflösen, zweite Lösung, Deutung: In dieser Reihenfolge geht keine Zeit verloren."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell die Zeit auf 0,2 s und danach auf 1,0 s. Vergleiche Elongation und Geschwindigkeit und erkläre den Unterschied.",
+        "hints": [
+          "Das Modell verwendet A = 4,0 cm und T = 1,2 s mit Start am oberen Umkehrpunkt.",
+          "Achte auf das Vorzeichen der Geschwindigkeit."
+        ],
+        "model": "Zu beiden Zeiten zeigt das Modell x = 2,0 cm. Bei 0,2 s ist v ≈ −18,1 cm/s, der Körper läuft zur Ruhelage hinunter. Bei 1,0 s ist v ≈ +18,1 cm/s, er läuft wieder zum oberen Umkehrpunkt. Die Beschleunigung ist beide Male gleich, weil sie nur von x abhängt.",
+        "criteria": [
+          "Gleiche Elongation 2,0 cm erkannt",
+          "Entgegengesetzte Geschwindigkeiten genannt",
+          "Gleiche Beschleunigung mit a = −ω²x begründet"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Körper schwingt nach x(t) = 6,0 cm · sin(ωt) mit T = 2,4 s. Berechne alle Zeiten in der ersten Periode, zu denen x = 3,0 cm ist, und die Geschwindigkeit zu diesen Zeiten.",
+        "hints": [
+          "sin(ωt) = 0,5 hat zwischen 0° und 360° zwei Lösungen.",
+          "ω = 2π/2,4 s; v(t) = Aω cos(ωt)."
+        ],
+        "model": "Aus sin(ωt) = 0,5 folgt ωt = 30° oder 150°. Das sind t₁ = 2,4 s · 30/360 = 0,20 s und t₂ = 2,4 s · 150/360 = 1,00 s. Mit ω ≈ 2,62 s⁻¹ ist Aω ≈ 15,7 cm/s und damit v₁ = 15,7 cm/s · cos 30° ≈ 13,6 cm/s und v₂ ≈ −13,6 cm/s.",
+        "criteria": [
+          "t₁ = 0,20 s bestimmt",
+          "t₂ = 1,00 s ergänzt",
+          "v ≈ ±13,6 cm/s mit richtigem Vorzeichen zugeordnet"
+        ]
+      }
+    },
+    "model": "ms-zeitpunkte",
+    "calculation": "ms-zeitpunkte"
+  },
+  {
+    "id": "ms-rueckstellkraft",
+    "stage": "ms",
+    "plans": [
+      "abu"
+    ],
+    "title": "Lineares Kraftgesetz und Federpendel",
+    "intro": "Begründe mit der Rückstellkraft, warum ein Federpendel harmonisch schwingt.",
+    "paragraphs": [
+      "Lenkt man einen Körper aus der Ruhelage aus, treibt ihn die Rückstellkraft F zurück. Ist ihr Betrag proportional zur Elongation, gilt das lineare Kraftgesetz F = −D · x. Das Minuszeichen sagt, dass die Kraft der Elongation entgegengerichtet ist. Die Konstante D heißt Richtgröße; beim Federpendel ist sie die Federkonstante in N/m.",
+      "Aus dem zweiten Newton'schen Gesetz folgt m · a = −D · x, also a = −(D/m) · x. Diese Form kennst du von der harmonischen Schwingung: a = −ω²x. Der Vergleich liefert ω² = D/m und damit T = 2π√(m/D). Ein lineares Kraftgesetz bedeutet also immer eine harmonische Schwingung, und umgekehrt. Die Amplitude kommt in der Formel nicht vor: T hängt nicht davon ab, wie weit man auslenkt.",
+      "Hängt der Körper senkrecht an der Feder, zieht zusätzlich die Gewichtskraft. Sie verschiebt nur die Ruhelage um s₀ = mg/D nach unten. Misst man x von dieser neuen Ruhelage aus, bleibt F = −D · x gültig. So entscheidest du bei jeder Bewegung: Stelle die Rückstellkraft als Funktion von x auf und prüfe, ob sie proportional zu x und entgegengerichtet ist.",
+      "Beispiel. An einer Feder mit D = 20 N/m hängt ein Körper mit m = 0,50 kg. Dann ist ω = √(20 N/m/0,50 kg) ≈ 6,32 s⁻¹, T = 2π/ω ≈ 0,993 s und f ≈ 1,01 Hz. Bei x = 3,0 cm wirkt die Rückstellkraft F = −20 N/m · 0,030 m = −0,60 N."
+    ],
+    "takeaway": "Gilt F = −D · x, schwingt der Körper harmonisch mit ω = √(D/m); die Periodendauer hängt nicht von der Amplitude ab.",
+    "formulas": [
+      "F = −D x (lineares Kraftgesetz, D Richtgröße)",
+      "ω² = D/m",
+      "T = 2π √(m/D)",
+      "f = (1/(2π)) √(D/m)",
+      "senkrechte Feder: Ruhelage verschiebt sich um s₀ = m g/D"
+    ],
+    "sourceIds": [
+      "lp-ms",
+      "wiki-federpendel"
+    ],
+    "quiz": {
+      "question": "Wie ändert sich die Periodendauer eines Federpendels, wenn man die Masse vervierfacht?",
+      "answer": "Sie verdoppelt sich.",
+      "wrong": [
+        "Sie vervierfacht sich.",
+        "Sie halbiert sich."
+      ],
+      "explanation": "T ist proportional zu √m, und √4 ist 2."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Harmonisch oder nicht?",
+      "instruction": "Entscheide anhand des Kraftgesetzes, ob die Bewegung eine harmonische Schwingung ist.",
+      "categories": [
+        "Harmonische Schwingung",
+        "Keine harmonische Schwingung"
+      ],
+      "entries": [
+        {
+          "text": "F = −15 N/m · x",
+          "target": 0,
+          "feedback": "Die Kraft ist proportional zu x und entgegengerichtet."
+        },
+        {
+          "text": "Ein Ball hüpft auf dem Boden; in der Luft wirkt die konstante Kraft F = −mg.",
+          "target": 1,
+          "feedback": "Die Kraft hängt nicht von x ab. Die Bewegung ist periodisch, aber nicht harmonisch."
+        },
+        {
+          "text": "Ein Wagen pendelt zwischen zwei gespannten, gleichen Federn.",
+          "target": 0,
+          "feedback": "Beide Federn zusammen ergeben wieder ein lineares Kraftgesetz."
+        },
+        {
+          "text": "F = −c · x³",
+          "target": 1,
+          "feedback": "Die Kraft wächst nicht proportional zu x."
+        }
+      ],
+      "conclusion": "Nicht jede periodische Bewegung ist harmonisch. Entscheidend ist das lineare Kraftgesetz."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell die Masse auf 0,5 kg. Lies die Periodendauer ab, prüfe sie mit T = 2π√(m/D) für D = 20 N/m und sage voraus, was bei 2,0 kg geschieht.",
+        "hints": [
+          "Setze m in kg und D in N/m ein; die Wurzel hat dann die Einheit s.",
+          "Die vierfache Masse steht unter der Wurzel."
+        ],
+        "model": "Das Modell zeigt T ≈ 0,993 s; 2π√(0,50/20) s liefert denselben Wert. Bei 2,0 kg ist die Masse viermal so groß, T verdoppelt sich auf etwa 1,99 s. Das Modell bestätigt die Vorhersage.",
+        "criteria": [
+          "T ≈ 0,993 s abgelesen und berechnet",
+          "Einfluss der Masse als Wurzel erkannt",
+          "T ≈ 1,99 s bei 2,0 kg vorhergesagt"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Feder wird durch einen Körper mit m = 0,30 kg um 5,9 cm verlängert. Bestimme die Federkonstante und die Periodendauer, mit der der Körper an dieser Feder schwingt. Begründe, dass es eine harmonische Schwingung ist.",
+        "hints": [
+          "In der Ruhelage gleicht die Federkraft die Gewichtskraft aus.",
+          "Verwende g = 9,81 m/s²."
+        ],
+        "model": "Im Gleichgewicht ist D · s₀ = mg, also D = 0,30 kg · 9,81 m/s²/0,059 m ≈ 49,9 N/m. Damit ist T = 2π√(0,30/49,9) s ≈ 0,487 s. Misst man x von der neuen Ruhelage aus, ist die Gesamtkraft F = −D · x. Sie ist proportional zur Elongation und ihr entgegengerichtet, also schwingt der Körper harmonisch.",
+        "criteria": [
+          "D ≈ 49,9 N/m aus dem Gleichgewicht bestimmt",
+          "T ≈ 0,487 s berechnet",
+          "Lineares Kraftgesetz als Begründung genannt"
+        ]
+      }
+    },
+    "model": "ms-rueckstellkraft",
+    "calculation": "ms-rueckstellkraft"
+  },
+  {
+    "id": "ms-pendel",
+    "stage": "ms",
+    "plans": [
+      "abu"
+    ],
+    "title": "Fadenpendel und Flüssigkeitspendel",
+    "intro": "Finde die Richtgröße zweier Pendel und berechne ihre Periodendauer.",
+    "paragraphs": [
+      "Beim Fadenpendel hängt ein kleiner schwerer Körper an einem Faden der Länge ℓ. Wird er um den Winkel φ ausgelenkt, treibt ihn der Anteil der Gewichtskraft längs der Bahn zurück: F = −mg sin φ. Das ist kein lineares Kraftgesetz. Für kleine Winkel gilt aber sin φ ≈ φ = s/ℓ mit der Bogenlänge s, also F ≈ −(mg/ℓ) · s. Die Richtgröße ist D = mg/ℓ.",
+      "Setzt man D in T = 2π√(m/D) ein, kürzt sich die Masse: T = 2π√(ℓ/g). Die Periodendauer hängt nur von der Fadenlänge und der Fallbeschleunigung ab. Die Näherung ist gut, solange der Winkel klein bleibt: Bei 10° weicht sin φ nur um etwa 0,5 % von φ ab. Bei großen Auslenkungen ist die Schwingung nicht mehr harmonisch, und T wird größer.",
+      "Beim Flüssigkeitspendel schwingt eine Flüssigkeitssäule der Gesamtlänge L in einem U-Rohr mit dem Querschnitt Q. Steigt sie auf einer Seite um x, sinkt sie auf der anderen um x. Der Höhenunterschied 2x erzeugt die Rückstellkraft F = −ρ · Q · 2x · g. Das ist ohne Näherung linear, mit D = 2ρQg. Mit der Masse m = ρQL folgt T = 2π√(L/(2g)); Dichte und Querschnitt kürzen sich heraus.",
+      "Beispiel. Ein Fadenpendel mit ℓ = 1,00 m hat T = 2π√(1,00/9,81) s ≈ 2,01 s. Eine Wassersäule der Länge L = 0,50 m schwingt im U-Rohr mit T = 2π√(0,50/(2 · 9,81)) s ≈ 1,00 s. Mit Öl statt Wasser bliebe die Periodendauer ohne Reibung gleich."
+    ],
+    "takeaway": "Das Fadenpendel schwingt nur bei kleinen Winkeln harmonisch, mit T = 2π√(ℓ/g); die Masse spielt keine Rolle.",
+    "formulas": [
+      "Fadenpendel: F = −m g sin φ ≈ −(m g/ℓ) s, D = m g/ℓ",
+      "T = 2π √(ℓ/g) (kleine Winkel)",
+      "Flüssigkeitspendel: F = −2 ρ Q g x, D = 2 ρ Q g",
+      "T = 2π √(L/(2g)) (L Länge der Flüssigkeitssäule)",
+      "g = 4π² ℓ/T² (Bestimmung der Fallbeschleunigung)"
+    ],
+    "sourceIds": [
+      "lp-ms",
+      "wiki-fadenpendel"
+    ],
+    "quiz": {
+      "question": "Zwei Fadenpendel sind gleich lang, an einem hängt die doppelte Masse. Wie verhalten sich ihre Periodendauern bei kleinen Winkeln?",
+      "answer": "Sie sind gleich.",
+      "wrong": [
+        "Das schwerere Pendel braucht doppelt so lange.",
+        "Das schwerere Pendel schwingt schneller."
+      ],
+      "explanation": "Die doppelte Masse verdoppelt die Rückstellkraft, aber auch die Trägheit. Beides hebt sich auf."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Was ändert die Periodendauer?",
+      "instruction": "Beurteile für ein Fadenpendel mit kleiner Auslenkung.",
+      "categories": [
+        "T wird größer",
+        "T bleibt gleich",
+        "T wird kleiner"
+      ],
+      "entries": [
+        {
+          "text": "Der Faden wird verlängert.",
+          "target": 0,
+          "feedback": "T ist proportional zu √ℓ."
+        },
+        {
+          "text": "Ein schwererer Körper wird angehängt.",
+          "target": 1,
+          "feedback": "Die Masse kürzt sich heraus."
+        },
+        {
+          "text": "Das Pendel schwingt auf dem Mond.",
+          "target": 0,
+          "feedback": "Dort ist g kleiner und T deshalb größer."
+        },
+        {
+          "text": "Der Faden wird auf ein Viertel gekürzt.",
+          "target": 2,
+          "feedback": "T halbiert sich, weil √(1/4) = 1/2 ist."
+        }
+      ],
+      "conclusion": "Beim Fadenpendel zählen nur Länge und Fallbeschleunigung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell die Fadenlängen 0,5 m und 2,0 m ein. Lies die Periodendauern ab und erkläre das Verhältnis.",
+        "hints": [
+          "2,0 m ist das Vierfache von 0,5 m.",
+          "T ist proportional zu √ℓ."
+        ],
+        "model": "Bei 0,5 m zeigt das Modell T ≈ 1,42 s, bei 2,0 m T ≈ 2,84 s. Die vierfache Länge verdoppelt die Periodendauer, weil ℓ unter der Wurzel steht.",
+        "criteria": [
+          "T ≈ 1,42 s und 2,84 s abgelesen",
+          "Verhältnis 2 : 1 erkannt",
+          "Mit √4 = 2 begründet"
+        ]
+      },
+      "2": {
+        "prompt": "Mit einem Fadenpendel soll g bestimmt werden. Bei ℓ = 0,80 m dauern 20 Schwingungen 35,9 s. Berechne g und nenne zwei Gründe, warum das Ergebnis vom Tabellenwert abweichen kann.",
+        "hints": [
+          "Forme T = 2π√(ℓ/g) nach g um.",
+          "Denke an den Winkel und an die Länge bis zum Schwerpunkt."
+        ],
+        "model": "Es ist T = 35,9 s/20 = 1,795 s und g = 4π²ℓ/T² = 4π² · 0,80 m/(1,795 s)² ≈ 9,80 m/s². Abweichungen entstehen, wenn die Auslenkung zu groß ist und die Näherung sin φ ≈ φ nicht mehr passt, wenn ℓ nicht bis zum Schwerpunkt des Körpers gemessen wird oder wenn beim Stoppen ein Fehler entsteht.",
+        "criteria": [
+          "T = 1,795 s bestimmt",
+          "g ≈ 9,80 m/s² berechnet",
+          "Zwei Fehlerquellen genannt"
+        ]
+      }
+    },
+    "model": "ms-pendel",
+    "calculation": "ms-pendel"
+  },
+  {
+    "id": "ms-energie",
+    "stage": "ms",
+    "plans": [
+      "abu"
+    ],
+    "title": "Energie der harmonischen Schwingung",
+    "intro": "Verfolge, wie sich potenzielle und kinetische Energie abwechseln.",
+    "paragraphs": [
+      "Beim Auslenken gegen die Rückstellkraft F = −D · x verrichtet man Arbeit. Sie ist als potenzielle Energie der Schwingung gespeichert: E_pot = ½Dx². Nach dem Loslassen wird sie in kinetische Energie E_kin = ½mv² umgewandelt und wieder zurück. Ohne Reibung bleibt die Summe konstant.",
+      "An den Umkehrpunkten ist v = 0, die ganze Energie ist potenziell. Daraus folgt die Schwingungsenergie E = ½DA². In der Ruhelage ist x = 0, die ganze Energie ist kinetisch: E = ½mv_max². Die Gesamtenergie wächst also proportional zur Richtgröße und mit dem Quadrat der Amplitude. Doppelte Amplitude bedeutet vierfache Energie.",
+      "Über der Elongation aufgetragen ist E_pot eine nach oben geöffnete Parabel, E_kin = ½D(A² − x²) eine nach unten geöffnete, und E eine waagerechte Gerade. Über der Zeit aufgetragen folgen beide Anteile einem Sinus- oder Kosinusquadrat. Sie schwanken mit der doppelten Frequenz der Schwingung, weil in jeder Periode zweimal ein Umkehrpunkt erreicht wird. Mit dem Energiesatz findest du die Geschwindigkeit an jeder Stelle, ohne die Zeit zu kennen: v = √(D(A² − x²)/m).",
+      "Beispiel. Ein Federpendel hat D = 40 N/m, m = 0,40 kg und A = 10 cm. Dann ist E = ½ · 40 N/m · (0,10 m)² = 0,20 J und v_max = √(2 · 0,20 J/0,40 kg) = 1,0 m/s. Bei x = 5,0 cm ist E_pot = ½ · 40 N/m · (0,050 m)² = 0,050 J und E_kin = 0,15 J, also v = √(2 · 0,15 J/0,40 kg) ≈ 0,87 m/s."
+    ],
+    "takeaway": "Die Schwingungsenergie E = ½DA² bleibt ohne Reibung konstant und wechselt zwischen potenzieller und kinetischer Energie.",
+    "formulas": [
+      "E_pot = ½ D x²",
+      "E_kin = ½ m v² = ½ D (A² − x²)",
+      "E = ½ D A² = ½ m v_max²",
+      "v(x) = √(D (A² − x²)/m)"
+    ],
+    "sourceIds": [
+      "lp-ms",
+      "wiki-federpendel"
+    ],
+    "quiz": {
+      "question": "Die Amplitude eines Federpendels wird verdoppelt. Wie ändert sich seine Schwingungsenergie?",
+      "answer": "Sie wird viermal so groß.",
+      "wrong": [
+        "Sie wird doppelt so groß.",
+        "Sie bleibt gleich."
+      ],
+      "explanation": "In E = ½DA² steht die Amplitude im Quadrat."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Wo steckt die Energie?",
+      "instruction": "Ordne die Aussagen dem passenden Ort der Schwingung zu.",
+      "categories": [
+        "Umkehrpunkt",
+        "Ruhelage",
+        "Dazwischen"
+      ],
+      "entries": [
+        {
+          "text": "Die Energie ist vollständig kinetisch.",
+          "target": 1,
+          "feedback": "Hier ist x = 0 und E_pot = 0."
+        },
+        {
+          "text": "Die Feder ist am stärksten verformt.",
+          "target": 0,
+          "feedback": "Bei x = ±A ist E_pot am größten."
+        },
+        {
+          "text": "Beide Energieanteile sind von null verschieden.",
+          "target": 2,
+          "feedback": "Zwischen Ruhelage und Umkehrpunkt teilen sich die Anteile auf."
+        },
+        {
+          "text": "Der Körper steht für einen Moment still.",
+          "target": 0,
+          "feedback": "v = 0 bedeutet E_kin = 0."
+        }
+      ],
+      "conclusion": "Die Energie pendelt zweimal je Periode zwischen den beiden Formen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell die Elongation auf 0 cm, 5 cm und 10 cm. Lies beide Energieanteile ab und prüfe den Wert bei 5 cm mit D = 40 N/m.",
+        "hints": [
+          "Das Modell verwendet A = 10 cm.",
+          "Setze x in Metern in E_pot = ½Dx² ein."
+        ],
+        "model": "Bei 0 cm ist E_pot = 0 mJ und E_kin = 200 mJ, bei 5 cm ist E_pot = 50 mJ und E_kin = 150 mJ, bei 10 cm ist E_pot = 200 mJ und E_kin = 0 mJ. Die Rechnung ½ · 40 N/m · (0,050 m)² = 0,050 J bestätigt den Wert. Die Summe ist überall 200 mJ.",
+        "criteria": [
+          "Alle drei Wertepaare abgelesen",
+          "E_pot = 50 mJ bei 5 cm berechnet",
+          "Konstante Summe von 200 mJ genannt"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Körper mit m = 0,25 kg schwingt an einer Feder mit D = 100 N/m und der Amplitude 6,0 cm. Berechne die Schwingungsenergie, die größte Geschwindigkeit und die Elongation, bei der beide Energieanteile gleich groß sind.",
+        "hints": [
+          "Bei gleichen Anteilen ist E_pot = E/2.",
+          "Löse ½Dx² = ¼DA² nach x auf."
+        ],
+        "model": "E = ½ · 100 N/m · (0,060 m)² = 0,18 J. Daraus folgt v_max = √(2 · 0,18 J/0,25 kg) = 1,2 m/s. Gleiche Anteile bedeuten x² = A²/2, also x = ±A/√2 ≈ ±4,2 cm. Das ist nicht die Mitte zwischen Ruhelage und Umkehrpunkt, weil E_pot quadratisch wächst.",
+        "criteria": [
+          "E = 0,18 J berechnet",
+          "v_max = 1,2 m/s berechnet",
+          "x ≈ ±4,2 cm bestimmt"
+        ]
+      }
+    },
+    "model": "ms-energie",
+    "calculation": "ms-energie"
+  },
+  {
+    "id": "ms-daempfung",
+    "stage": "ms",
+    "plans": [
+      "abu"
+    ],
+    "title": "Gedämpfte Schwingungen",
+    "intro": "Erkläre, warum Schwingungen abklingen und wann man das nutzt.",
+    "paragraphs": [
+      "Jede reale Schwingung klingt ab. Reibung und Luftwiderstand wandeln mechanische Energie in innere Energie um, die Umgebung wird ein wenig wärmer. Die Gesamtenergie bleibt erhalten, für die Schwingung ist dieser Anteil aber verloren. Weil E proportional zu A² ist, wird die Amplitude von Periode zu Periode kleiner.",
+      "Bei schwacher Dämpfung schwingt der Körper viele Male, und die Umkehrpunkte rücken langsam zur Ruhelage. Die Periodendauer ändert sich dabei kaum. Bei starker Dämpfung sind nur noch wenige Schwingungen zu sehen. Wird die Dämpfung noch größer, kriecht der Körper in die Ruhelage zurück, ohne über sie hinauszuschwingen.",
+      "In der Technik will man beides. Eine Pendeluhr soll möglichst wenig gedämpft sein; den verbleibenden Verlust gleicht ein Gewicht oder eine Feder aus. Ein Auto dagegen würde nach jeder Bodenwelle lange nachschwingen. Deshalb sitzt neben jeder Feder ein Schwingungsdämpfer: Ein Kolben drückt Öl durch enge Bohrungen und wandelt die Schwingungsenergie in innere Energie um. Auch hohe Gebäude und lange Brücken erhalten Dämpfer gegen Wind und Schritte.",
+      "Beispiel. Die Amplitude eines Pendels sinkt in einer Minute von 8,0 cm auf 4,0 cm. Dann ist noch ein Viertel der Schwingungsenergie vorhanden, denn (4,0/8,0)² = 1/4. Drei Viertel sind in innere Energie übergegangen."
+    ],
+    "takeaway": "Dämpfung wandelt Schwingungsenergie in innere Energie um; die Amplitude nimmt ab, die Periodendauer bleibt bei schwacher Dämpfung fast gleich.",
+    "formulas": [
+      "E ∝ A²: halbe Amplitude bedeutet ein Viertel der Energie",
+      "schwache Dämpfung: viele Schwingungen, T fast unverändert",
+      "starke Dämpfung: wenige Schwingungen",
+      "sehr starke Dämpfung: Rückkehr ohne Überschwingen (Kriechfall)"
+    ],
+    "sourceIds": [
+      "lp-ms",
+      "wiki-schwingung",
+      "wiki-stossdaempfer"
+    ],
+    "quiz": {
+      "question": "Was geschieht mit der Energie einer gedämpften Schwingung?",
+      "answer": "Sie geht als innere Energie an Körper und Umgebung über.",
+      "wrong": [
+        "Sie verschwindet.",
+        "Sie sammelt sich in der Feder."
+      ],
+      "explanation": "Energie geht nicht verloren, sie steht aber der Schwingung nicht mehr zur Verfügung."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Wenig oder viel Dämpfung?",
+      "instruction": "Entscheide, welche Dämpfung die Anwendung braucht.",
+      "categories": [
+        "Möglichst wenig Dämpfung",
+        "Kräftige Dämpfung"
+      ],
+      "entries": [
+        {
+          "text": "Pendel einer Standuhr",
+          "target": 0,
+          "feedback": "Sie soll lange gleichmäßig weiterlaufen."
+        },
+        {
+          "text": "Radaufhängung eines Autos",
+          "target": 1,
+          "feedback": "Das Rad soll nach einer Bodenwelle sofort wieder haften."
+        },
+        {
+          "text": "Stimmgabel",
+          "target": 0,
+          "feedback": "Der Ton soll lange klingen."
+        },
+        {
+          "text": "Schwingtür mit Türschließer",
+          "target": 1,
+          "feedback": "Die Tür soll nicht hin- und herpendeln."
+        }
+      ],
+      "conclusion": "Ob Dämpfung erwünscht ist, hängt vom Zweck ab."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche im Modell die schwache und die starke Dämpfung. Beschreibe zwei Unterschiede im Verlauf und lies ab, welcher Anteil der Energie nach drei Perioden noch übrig ist.",
+        "hints": [
+          "Achte auf die Höhe der Maxima und auf die Zahl erkennbarer Schwingungen.",
+          "Der Energieanteil ist das Quadrat des Amplitudenverhältnisses."
+        ],
+        "model": "Bei schwacher Dämpfung sind viele Schwingungen zu erkennen, die Maxima sinken langsam; nach drei Perioden zeigt das Modell 74 % der Amplitude und 55 % der Energie. Bei starker Dämpfung sind nur wenige Schwingungen sichtbar; nach drei Perioden sind es noch 9 % der Amplitude und weniger als 1 % der Energie.",
+        "criteria": [
+          "Zwei Unterschiede im Verlauf beschrieben",
+          "Werte nach drei Perioden abgelesen",
+          "Energieanteil als Quadrat des Amplitudenverhältnisses gedeutet"
+        ]
+      },
+      "2": {
+        "prompt": "Der Stoßdämpfer eines Autos verliert Öl. Beschreibe, wie sich das Fahrverhalten nach einer Bodenwelle ändert, und erkläre mit der Energie, warum das gefährlich ist.",
+        "hints": [
+          "Was geschieht mit der Energie, die die Feder beim Einfedern aufnimmt?",
+          "Denke daran, wie fest das Rad auf die Straße drückt."
+        ],
+        "model": "Ohne wirksamen Dämpfer wird die in der Feder gespeicherte Energie kaum in innere Energie umgewandelt. Das Rad und die Karosserie schwingen lange nach. Dabei drückt das Rad zeitweise kaum auf die Fahrbahn und kann sogar abheben. In dieser Zeit überträgt es kaum Brems- und Lenkkräfte, der Bremsweg wird länger und das Auto lässt sich schlechter lenken.",
+        "criteria": [
+          "Langes Nachschwingen beschrieben",
+          "Fehlende Umwandlung in innere Energie erklärt",
+          "Folge für Haftung und Bremsweg genannt"
+        ]
+      }
+    },
+    "model": "ms-daempfung"
+  }
+]

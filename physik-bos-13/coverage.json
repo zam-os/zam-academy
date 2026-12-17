@@ -1,0 +1,924 @@
+{
+  "checked": "2026-12-17",
+  "school_type": "bos",
+  "grade": 13,
+  "subject": "physik",
+  "tracks": {
+    "T": "Technik",
+    "ABU": "Agrarwirtschaft, Bio- und Umwelttechnologie"
+  },
+  "default_plan": "alt",
+  "curricula": {
+    "alt": {
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/bos/13/physik/t",
+      "sha256": "a29185a54591c5c2a35c9e4702e087f1b0136168e087e175b6c275b6ff5cd2de",
+      "file": "tests/fixtures/curriculum-t-2019.html",
+      "label": "Physik 13 (T), gültig ab 2019/20 (bis 2027/28)",
+      "lessons": 41
+    },
+    "neu": {
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/bos/13/physik/t_gueltig_ab_28_29",
+      "sha256": "2b0b053f7ec2390ecf1f87ad3f9b56287606c89f316342780e550c2a71f005b0",
+      "file": "tests/fixtures/curriculum-t-2028.html",
+      "label": "Physik 13 (T), gültig ab 2028/29",
+      "lessons": 32
+    },
+    "abu": {
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/bos/13/physik/wahl-abu",
+      "sha256": "1ce044b2e9776cbadc5e175e7be88c2b123d8a435517803d95784a2b25157f5c",
+      "file": "tests/fixtures/curriculum-abu.html",
+      "label": "Physik Additum 13 (ABU), gültig ab 2019/20",
+      "lessons": 20
+    }
+  },
+  "optional_lessons": [],
+  "scope_note": "Drei Fachlehrpläne der Berufsoberschule, Jahrgangsstufe 13: Physik (T), gültig ab 2019/20 und bis 2027/28 angewendet; Physik (T), gültig ab 2028/29; Physik Additum (ABU), gültig ab 2019/20.",
+  "areas": [
+    {
+      "plan": "alt",
+      "track": "T",
+      "lb": 1,
+      "title": "Geladene Teilchen in elektrischen und magnetischen Feldern",
+      "hours": 20,
+      "anchor": "119578"
+    },
+    {
+      "plan": "alt",
+      "track": "T",
+      "lb": 2,
+      "title": "Elektromagnetische Schwingungen und Wellen",
+      "hours": 40,
+      "anchor": "119583"
+    },
+    {
+      "plan": "alt",
+      "track": "T",
+      "lb": 3,
+      "title": "Quanten- und Atomphysik",
+      "hours": 55,
+      "anchor": "119585"
+    },
+    {
+      "plan": "alt",
+      "track": "T",
+      "lb": 4,
+      "title": "Kernphysik",
+      "hours": 25,
+      "anchor": "119586"
+    },
+    {
+      "plan": "neu",
+      "track": "T",
+      "lb": 1,
+      "title": "Geladene mikroskopische Teilchen in elektrischen und magnetischen Feldern",
+      "hours": 20,
+      "anchor": "368047"
+    },
+    {
+      "plan": "neu",
+      "track": "T",
+      "lb": 2,
+      "title": "Elektromagnetische Schwingungen und Wellen",
+      "hours": 45,
+      "anchor": "368048"
+    },
+    {
+      "plan": "neu",
+      "track": "T",
+      "lb": 3,
+      "title": "Quanten- und Atomphysik",
+      "hours": 55,
+      "anchor": "368050"
+    },
+    {
+      "plan": "neu",
+      "track": "T",
+      "lb": 4,
+      "title": "Kernphysik",
+      "hours": 20,
+      "anchor": "368051"
+    },
+    {
+      "plan": "abu",
+      "track": "ABU",
+      "lb": 1,
+      "title": "Mechanische Schwingungen",
+      "hours": 20,
+      "anchor": "119632"
+    },
+    {
+      "plan": "abu",
+      "track": "ABU",
+      "lb": 2,
+      "title": "Wellen",
+      "hours": 16,
+      "anchor": "119658"
+    },
+    {
+      "plan": "abu",
+      "track": "ABU",
+      "lb": 3,
+      "title": "Kernphysik",
+      "hours": 20,
+      "anchor": "119663"
+    }
+  ],
+  "rows": [
+    {
+      "plan": "alt",
+      "track": "T",
+      "lb": 1,
+      "competence": "modellieren das Verhalten geladener Teilchen in zeitlich konstanten, homogenen elektrischen und magnetischen Feldern, um die prinzipielle Funktionsweise von Geschwindigkeitsfiltern, Massenspektrometern sowie Anlagen der Hochenergiephysik (z. B. Teilchenbeschleuniger), auch unter Berücksichtigung relativistischer Effekte, quantitativ zu diskutieren.",
+      "lessons": [
+        "ef-beschleunigen",
+        "ef-lorentz",
+        "ef-filter",
+        "ef-massenspektrometer",
+        "ef-bucherer",
+        "ef-beschleuniger"
+      ],
+      "status": "implemented",
+      "evidence": "Bahnen in homogenen Feldern, Filter, Massenspektrometer und Synchrotron werden hergeleitet und gerechnet; ef-bucherer und ef-beschleuniger rechnen relativistisch mit Impuls und Energie."
+    },
+    {
+      "plan": "alt",
+      "track": "T",
+      "lb": 1,
+      "competence": "erläutern experimentelle Versuchsaufbauten zur quantitativen Bestimmung der charakteristischen Größen Ladung und spezifische Ladung von Teilchen. Anhand geeigneter Messdaten berechnen sie diese Größen und treffen so Aussagen zur Ladungsquantelung und relativistischen Massezunahme von Teilchen.",
+      "lessons": [
+        "ef-ladung",
+        "ef-lorentz",
+        "ef-bucherer"
+      ],
+      "status": "implemented",
+      "evidence": "ef-ladung erklärt die Schwebefallmethode samt Massenbestimmung aus der Fallgeschwindigkeit und das Fadenstrahlrohr; aus vorgegebenen Daten folgen e, e/m und die Quantelung. ef-bucherer behandelt die relativistische Massenzunahme."
+    },
+    {
+      "plan": "alt",
+      "track": "T",
+      "lb": 1,
+      "competence": "beurteilen die Bedeutung von großtechnischen Anlagen der Hochenergiephysik (z. B. CERN) für die physikalische Grundlagenforschung im Wandel des physikalischen Weltbilds im 20. Jahrhundert, indem sie dazu in vorgegebenen Quellen recherchieren. Sie nehmen zur gesellschaftspolitischen Kritik einen begründeten Standpunkt ein.",
+      "lessons": [
+        "ef-forschung"
+      ],
+      "status": "supported",
+      "evidence": "Material zu CERN, Nutzen und Kritik und eine Stellungnahme mit Kriterien. Die Recherche in vorgegebenen Quellen und die Diskussion bleiben im Unterricht."
+    },
+    {
+      "plan": "alt",
+      "track": "T",
+      "lb": 2,
+      "competence": "erklären die Entstehung einer freien elektromagnetischen Schwingung mit dem Zusammenwirken von Kondensator und Spule zu einem elektromagnetischen Schwingkreis und erörtern qualitativ die Auswirkungen der Dämpfung auf den zeitlichen Verlauf von Spannung und Stromstärke in einem realen elektromagnetischen Schwingkreis.",
+      "lessons": [
+        "ew-schwingkreis",
+        "ew-daempfung"
+      ],
+      "status": "implemented",
+      "evidence": "Entladen über die Spule, Differenzialgleichung und Lösung; ideale, schwach und stark gedämpfte Kurven werden qualitativ verglichen."
+    },
+    {
+      "plan": "alt",
+      "track": "T",
+      "lb": 2,
+      "competence": "erläutern die in einem idealen Schwingkreis ablaufenden Energieumwandlungen in Analogie zu mechanischen Schwingungen und nutzen das Prinzip der Energieerhaltung, um den zeitlichen Verlauf von Spannung, Stromstärke, Ladung sowie elektrischer und magnetischer Feldenergie mithilfe geeigneter trigonometrischer Funktionen zu modellieren und grafisch darzustellen. Sie führen auf Grundlage des Energieerhaltungssatzes quantitative Berechnungen durch und nutzen dabei auch Zusammenhänge zwischen der Eigenfrequenz eines idealen Schwingkreises, der Kapazität und der Induktivität.",
+      "lessons": [
+        "ew-energie",
+        "ew-schwingkreis"
+      ],
+      "status": "implemented",
+      "evidence": "Zeitverläufe von U, I, Q und beiden Feldenergien mit trigonometrischen Funktionen, Energieerhaltung und Rechnungen mit C, L und f."
+    },
+    {
+      "plan": "alt",
+      "track": "T",
+      "lb": 2,
+      "competence": "planen unter Verwendung der Thomson-Gleichung elektromagnetische Schwingkreise zu verschiedenen Eigenfrequenzen. Dabei nutzen sie das Prinzip der Rückkopplung zur Erzeugung ungedämpfter elektromagnetischer Schwingungen.",
+      "lessons": [
+        "ew-schwingkreis",
+        "ew-rueckkopplung"
+      ],
+      "status": "implemented",
+      "evidence": "Schwingkreise werden mit der Thomson-Gleichung für vorgegebene Frequenzen ausgelegt; ew-rueckkopplung erklärt Phasen- und Amplitudenbedingung der Meißner-Schaltung."
+    },
+    {
+      "plan": "alt",
+      "track": "T",
+      "lb": 2,
+      "competence": "stellen die Frequenzabhängigkeit der Resonatorspannung sowie der Phasenverschiebung zwischen der Erreger‑ und Resonatorspannung anhand von Messwerten bei Experimenten zur berührungslosen Energieübertragung zwischen induktiv gekoppelten Schwingkreisen grafisch dar und begründen anhand ihrer grafischen Auswertungen die optimale drahtlose Energieübertragung zwischen zwei Schwingkreisen im Resonanzfall.",
+      "lessons": [
+        "ew-gekoppelt"
+      ],
+      "status": "implemented",
+      "evidence": "Eine vorgegebene Messreihe mit neun Frequenzen wird gezeichnet und ausgewertet; das Modell zeigt Resonanzkurve und Phasenverschiebung."
+    },
+    {
+      "plan": "alt",
+      "track": "T",
+      "lb": 2,
+      "competence": "beschreiben einen Hertz'schen Dipol als offenen Schwingkreis in der Grundschwingung (λ/2‑Dipol) und formulieren die in ihm ablaufenden Vorgänge, indem sie ihre Kenntnisse über den geschlossenen Schwingkreis auf den offenen Schwingkreis übertragen. Anhand der zeitlichen Änderungen der Stromstärke‑ und Spannungsverteilung an einem oszillierenden λ/2‑Dipol veranschaulichen sie qualitativ die elektrischen und magnetischen Felder im Nahbereich des Dipols zu bestimmten Zeitpunkten durch Feldlinienbilder.",
+      "lessons": [
+        "ew-dipol"
+      ],
+      "status": "supported",
+      "evidence": "Strom- und Spannungsverteilung, zeitlicher Ablauf und Nahfeld werden erklärt. Die eigenen Feldlinienbilder zu mehreren Zeitpunkten bleiben eine Skizzenaufgabe im Unterricht."
+    },
+    {
+      "plan": "alt",
+      "track": "T",
+      "lb": 2,
+      "competence": "beurteilen mithilfe der Abstrahlcharakteristik eines λ/2‑Dipols sowie eines geeigneten Modells für die Struktur einer freien elektromagnetischen Welle im Fernfeld eines λ/2‑Dipols Empfangsmöglichkeiten mit Dipolen (Stabantennen) und Spulen (Ringantennen) durch Resonanzerscheinungen und berechnen für Dipole frequenzabhängig die optimale kleinste Empfangslänge.",
+      "lessons": [
+        "ew-abstrahlung"
+      ],
+      "status": "implemented",
+      "evidence": "Richtcharakteristik, Fernfeld, Ausrichtung von Stab- und Ringantennen, Resonanz und kleinste optimale Empfangslänge werden beurteilt und berechnet."
+    },
+    {
+      "plan": "alt",
+      "track": "T",
+      "lb": 2,
+      "competence": "führen quantitative Betrachtungen zu Interferenzexperimenten mit Dipolstrahlung durch und bestimmen experimentell die Wellenlänge von Dipolstrahlung. Dabei nutzen sie in Analogie zu mechanischen Wellen das Superpositionsprinzip zur Erklärung von konstruktiver und destruktiver Interferenz elektromagnetischer Wellen sowie der Erzeugung einer stehenden Welle. Ausgehend von physikalischen Zusammenhängen ermitteln sie quantitativ die Ausbreitungsgeschwindigkeit elektromagnetischer Wellen in Abhängigkeit von der durchdrungenen Materie.",
+      "lessons": [
+        "ew-dipol-interferenz",
+        "ew-lichtwelle"
+      ],
+      "status": "supported",
+      "evidence": "Maxima und Minima, stehende Welle vor der Metallwand und die Geschwindigkeit in Materie (c/√(ε_r μ_r)) werden berechnet. Die Messung der Wellenlänge mit Dipolstrahlung bleibt im Unterricht; das Versuchsnotizbuch hat dafür ein Blatt."
+    },
+    {
+      "plan": "alt",
+      "track": "T",
+      "lb": 2,
+      "competence": "identifizieren Licht als elektromagnetische Welle, indem sie übereinstimmende Ergebnisse aus Experimenten zur Beugung, Interferenz, Brechung, Reflexion und Polarisation von Dipolstrahlung und Licht einander gegenüberstellen. Auf der Basis ihres Wissens um grundlegende Eigenschaften und Wirkungen nichtionisierender elektromagnetischer Strahlung unterschiedlicher Wellenlängen‑ bzw. Frequenzbereiche des elektromagnetischen Spektrums bewerten sie Risiken und Sicherheitsmaßnahmen bei der Nutzung von Radio‑, Mikrowellen sowie sichtbarem Licht im Alltag und bei modernen Technologien, z. B. Mobilfunk, WLAN, Laserpointer.",
+      "lessons": [
+        "ew-lichtwelle",
+        "ew-strahlung"
+      ],
+      "status": "implemented",
+      "evidence": "Gemeinsame Wellenerscheinungen von Dipolstrahlung und Licht werden gegenübergestellt; ew-strahlung bewertet Risiken und Schutz bei Radio- und Mikrowellen und sichtbarem Licht."
+    },
+    {
+      "plan": "alt",
+      "track": "T",
+      "lb": 2,
+      "competence": "bestimmen die Wellenlänge von kohärentem monochromatischem Licht (z. B. Laserlicht) aus Daten von Doppelspalt‑ und Beugungsgitterversuchen und bewerten qualitativ den Einfluss der Anzahl der durchleuchteten Spalte auf die Intensitätsverteilung des gebeugten Lichts am Beobachtungsschirm. Bei Interferenzerscheinungen am optischen Gitter entscheiden sie durch Rechnung, unter welchen Winkeln gegenüber der Senkrechten zum Gitter Intensitätsmaxima bzw. Intensitätsminima bestimmter Ordnung auftreten.",
+      "lessons": [
+        "ew-gitter"
+      ],
+      "status": "implemented",
+      "evidence": "Wellenlängen aus Doppelspalt- und Gitterdaten, Einfluss der Spaltzahl, Winkel der Maxima und Minima durch Rechnung."
+    },
+    {
+      "plan": "alt",
+      "track": "T",
+      "lb": 2,
+      "competence": "beschreiben experimentelle Methoden zur spektralen Zerlegung des Lichts einer Gasentladungsröhre sowie eines glühenden Körpers mithilfe eines optischen Gitters unter der Voraussetzung kohärenter Lichtquellen. Sie vergleichen Lichtquellen anhand ihrer Spektren bzw. Interferenzbilder und ermitteln experimentell aus diesen die Wellenlängen einzelner Spektrallinien sowie Wellenlängenbereiche von Spektralfarben des sichtbaren Lichts.",
+      "lessons": [
+        "ew-spektren"
+      ],
+      "status": "supported",
+      "evidence": "Aufbau des Gitterspektrometers, Vergleich von Lichtquellen und Wellenlängen aus Winkeln. Die eigene spektrale Messung bleibt im Unterricht."
+    },
+    {
+      "plan": "alt",
+      "track": "T",
+      "lb": 2,
+      "competence": "ermitteln mithilfe selbständig geplanter und durchgeführter Interferenzexperimente Gitterkonstanten periodischer Strukturen zur Beugung von sichtbarem Licht (z. B. optische Beugungsgitter, optische Datenträger) und bewerten die technischen Anwendungsmöglichkeiten der untersuchten Strukturen.",
+      "lessons": [
+        "ew-anwendung",
+        "ew-gitter"
+      ],
+      "status": "supported",
+      "evidence": "Planung, Auswertung und technische Bewertung am optischen Datenträger. Das selbst geplante und durchgeführte Experiment bleibt im Unterricht; das Versuchsnotizbuch hat dafür ein Blatt."
+    },
+    {
+      "plan": "alt",
+      "track": "T",
+      "lb": 3,
+      "competence": "beschreiben mithilfe von Computersimulationen oder Filmen die Gemeinsamkeiten bzw. Unterschiede des Verhaltens von klassischen Teilchen und klassischen Wellen mit bzw. zu freien, gleichartig präparierten Quantenobjekten bei Doppelspaltexperimenten. Anhand der dabei auftretenden Interferenzmuster treffen sie qualitative Wahrscheinlichkeitsvorhersagen über den Ausgang von Einzelmessungen und berechnen die den Quantenobjekten zuordenbaren Wellenlängen, indem sie ihr Wissen über Beugung und Interferenz am Doppelspalt anwenden.",
+      "lessons": [
+        "qa-doppelspalt"
+      ],
+      "status": "implemented",
+      "evidence": "Das Modell baut das Muster aus einzelnen Ereignissen auf; Teilchen, Wellen und Quantenobjekte werden verglichen, Wellenlängen aus Impuls und aus dem Streifenabstand berechnet."
+    },
+    {
+      "plan": "alt",
+      "track": "T",
+      "lb": 3,
+      "competence": "entscheiden mithilfe der Komplementarität von „Welcher-Weg-Information“ und „Interferenzfähigkeit“, ob bei Experimenten mit Quantenobjekten Interferenzerscheinungen auftreten, und erläutern dabei den Einfluss des Messvorgangs auf das Messergebnis. Auf Grundlage ihres Wissens um die Eigenschaften von Quantenobjekten sowie die Unbestimmtheitsrelation von Heisenberg mit den komplementären Größenpaaren „Ort“ und „Impuls“ zeigen sie Grenzen klassischer Modelle bei der Deutung quantenphysikalischer Prozesse auf und beschreiben den Wandel des physikalischen Weltbildes im 20. Jahrhundert.",
+      "lessons": [
+        "qa-welcher-weg"
+      ],
+      "status": "implemented",
+      "evidence": "Komplementarität mit veränderbarer Wegmarkierung, Quantenradierer, Unbestimmtheitsrelation für Ort und Impuls und der Wandel des Weltbilds."
+    },
+    {
+      "plan": "alt",
+      "track": "T",
+      "lb": 3,
+      "competence": "werten die experimentell an einer Elektronenbeugungsröhre gewonnenen Interferenzmuster unter Anwendung der Gesetzmäßigkeiten der Bragg-Reflexion aus. Unter Verwendung der von ihnen im Rahmen der Versuchsauswertung ermittelten de-Broglie-Gleichung diskutieren sie für verschiedene Quantenobjekte (z. B. Fullerene) die technischen Herausforderungen zur Bestimmung der den Quantenobjekten zuordenbaren de-Broglie-Wellenlängen.",
+      "lessons": [
+        "qa-elektronenbeugung"
+      ],
+      "status": "supported",
+      "evidence": "Auswertung von Ringradien mit der Bragg-Bedingung und Vergleich mit der De-Broglie-Gleichung, Rechenbeispiel zu C₆₀. Die Messung an der Röhre bleibt im Unterricht."
+    },
+    {
+      "plan": "alt",
+      "track": "T",
+      "lb": 3,
+      "competence": "ermitteln mithilfe experimentell gewonnener Daten zur quantitativen Bestimmung des Zusammenhangs zwischen der Frequenz des eingestrahlten Lichtes und der maximalen kinetischen Energie der beim äußeren Fotoeffekt ausgelösten Elektronen materialspezifische Austrittsarbeiten, Grenzfrequenzen und das Planck'sche Wirkungsquantum. Sie erläutern unter Berücksichtigung der quantisierten Energie‑ und Impulsübertragung die physikalischen Grundlagen bei Wechselwirkungen elektromagnetischer Strahlung mit Materie.",
+      "lessons": [
+        "qa-fotoeffekt",
+        "qa-compton"
+      ],
+      "status": "supported",
+      "evidence": "Aus einer vorgegebenen Messreihe folgen h, Austrittsarbeit und Grenzfrequenz; Compton-Effekt und Paarbildung werden mit Energie und Impuls erklärt. Die eigene Messreihe bleibt im Unterricht."
+    },
+    {
+      "plan": "alt",
+      "track": "T",
+      "lb": 3,
+      "competence": "erläutern Versuche zur quantenhaften Energieemission und ‑absorption von Atomen und unterscheiden die Anregung der Atomhülle durch Wechselwirkung mit freien Elektronen von der Anregung durch Photonenabsorption. Anhand vorgegebener oder aus experimentellen bzw. theoretischen Werten entwickelter Energieniveauschemata gebundener Zustände im Atom stellen sie quantitativ Zusammenhänge zwischen Energiedifferenzen bei Zustandsänderungen und der Wellenlänge bzw. der Frequenz der dabei ggf. absorbierten bzw. emittierten Strahlung her. Dazu nutzen sie den Energieerhaltungssatz und im Fall des Wasserstoffatoms auch die empirisch gewonnene Serienformel.",
+      "lessons": [
+        "qa-atomanregung",
+        "qa-wasserstoff"
+      ],
+      "status": "implemented",
+      "evidence": "Franck-Hertz-Versuch und Resonanzfluoreszenz, Anregung durch Elektronen und Photonen, Niveauschemata, Energiedifferenzen und Serienformel."
+    },
+    {
+      "plan": "alt",
+      "track": "T",
+      "lb": 3,
+      "competence": "beschreiben gebundene Zustände von Quantenobjekten durch reellwertige zeitunabhängige Zustandsfunktionen (Ψ-Funktionen) und modellieren ihre Bindung in einem quantenmechanischen System insbesondere durch abschnittweise konstante potenzielle Energiefunktionen V (Potenzialtopfmodelle). Sie nutzen Computerprogramme und im Fall eines eindimensionalen Potenzialtopfs mit unendlich hohen Wänden auch Methoden der Differenzial‑ und Integralrechnung, um die Ψ-Funktionen unter Berücksichtigung von Anfangs‑ und Randbedingungen als Lösungen der zeitunabhängigen Schrödingergleichung für diskrete Energiewerte und in Abhängigkeit von Quantenzahlen zu ermitteln. Sie veranschaulichen Ψ und |Ψ|2 durch Liniendiagramme und treffen Aussagen über die Aufenthaltswahrscheinlichkeit der Quantenobjekte innerhalb bestimmter Bereiche.",
+      "lessons": [
+        "qa-potenzialtopf",
+        "qa-potenziale",
+        "qa-mehrdimensional"
+      ],
+      "status": "implemented",
+      "evidence": "Herleitung der Lösungen mit Ableitung und Randbedingung, Normierung und Integration über Bereiche; qa-potenziale löst die Gleichung für vier Potenziale numerisch und zeichnet die Zustandsfunktionen."
+    },
+    {
+      "plan": "alt",
+      "track": "T",
+      "lb": 3,
+      "competence": "beurteilen die Gültigkeit und die Grenzen von Potenzialtopfmodellen zur Beschreibung gebundener Quantensysteme. Dazu vergleichen sie insbesondere theoretisch ermittelte Energiewerte mit experimentell aus Absorptions‑ oder Emissionsspektren gewonnenen Werten. Im Fall gebundener Mehrelektronensysteme wenden sie das Pauli-Prinzip an, um mögliche Elektronenkonfigurationen zu ermitteln.",
+      "lessons": [
+        "qa-potenziale",
+        "qa-mehrelektronen",
+        "qa-wasserstoff"
+      ],
+      "status": "implemented",
+      "evidence": "Grenzen der Topfmodelle im Vergleich mit dem Wasserstoffspektrum; Elektronenkonfigurationen nach dem Pauli-Prinzip."
+    },
+    {
+      "plan": "alt",
+      "track": "T",
+      "lb": 3,
+      "competence": "erläutern die Erzeugung von Röntgenstrahlung in einer Röntgenröhre, erklären mithilfe geeigneter Modellvorstellungen den kontinuierlichen und den charakteristischen Anteil des Emissionsspektrums und beurteilen den Einfluss der Beschleunigungsspannung der Röntgenröhre und des Anodenmaterials auf das Gesamtspektrum. Sie ziehen Rückschlüsse auf das verwendete Material in der Röntgenröhre und bewerten den medizintechnischen Einsatz von Röntgenstrahlung unter gesundheitlichen Gesichtspunkten. Für Strukturanalysen sowie zur Berechnung von Wellenlängen wenden sie die Gesetzmäßigkeiten der Bragg-Reflexion an.",
+      "lessons": [
+        "qa-roentgen"
+      ],
+      "status": "implemented",
+      "evidence": "Bremsspektrum und charakteristische Linien, Einfluss von Spannung und Anode, Bestimmung des Anodenmaterials mit Moseley, Bragg-Reflexion und medizinischer Einsatz."
+    },
+    {
+      "plan": "alt",
+      "track": "T",
+      "lb": 4,
+      "competence": "nutzen die Zusammenhänge (auch relativistisch) zwischen Masse, Impuls und Gesamtenergie elektrisch geladener Quantenobjekte in Teilchenbeschleunigern, um die notwendigen Energien zu berechnen, die für die Auflösung subatomarer sowie subnuklearer Strukturen bei Streuexperimenten (insbesondere Rutherford-Streuung) erforderlich sind.",
+      "lessons": [
+        "kp-streuung"
+      ],
+      "status": "implemented",
+      "evidence": "Relativistische Energie-Impuls-Beziehung, nötige Energie für eine Auflösung und Rutherford-Streuung werden erklärt und berechnet."
+    },
+    {
+      "plan": "alt",
+      "track": "T",
+      "lb": 4,
+      "competence": "erklären mithilfe der Eigenschaften der starken Kernkraft sowie durch Berechnung von Kernbindungsenergien pro Nukleon Aufbau und Stabilität von Atomkernen sowie die Freisetzung von Energie durch Kernspaltung bzw. Kernfusion.",
+      "lessons": [
+        "kp-kernaufbau"
+      ],
+      "status": "implemented",
+      "evidence": "Eigenschaften der Kernkraft, Bindungsenergie pro Nukleon, Energiegewinn bei Spaltung und Fusion mit Rechnungen."
+    },
+    {
+      "plan": "alt",
+      "track": "T",
+      "lb": 4,
+      "competence": "stellen Zusammenhänge zwischen radioaktiver Strahlung und Kernumwandlungen her, indem sie auf Grundlage eines einfachen Potenzialtopfmodells für den Atomkern die Entstehung von α‑, β-‑, β+‑ und γ‑Strahlung begründen. Dabei argumentieren sie bei α‑Zerfällen mit dem Tunneleffekt und bei β‑Zerfällen mit der Umwandlung von Quarks. Mithilfe ihres Wissens über die Art der Quantenobjekte, die bei spontanen Zerfällen radioaktiver Nuklide emittiert werden, beschreiben sie Experimente zur Unterscheidung radioaktiver Strahlungsarten sowie zur quantitativen Messung der Energien der emittierten Quantenobjekte.",
+      "lessons": [
+        "kp-radioaktivitaet"
+      ],
+      "status": "implemented",
+      "evidence": "Entstehung von α-, β⁻-, β⁺- und γ-Strahlung im Potenzialtopfmodell, Tunneleffekt, Umwandlung von Quarks, Unterscheidung und Energiemessung."
+    },
+    {
+      "plan": "alt",
+      "track": "T",
+      "lb": 4,
+      "competence": "stellen Reaktionsgleichungen bei Kernreaktionen auf und berechnen die dabei auftretenden Massendefekte, um diese nach exothermen und endothermen Reaktionen zu klassifizieren.",
+      "lessons": [
+        "kp-kernreaktionen"
+      ],
+      "status": "implemented",
+      "evidence": "Reaktionsgleichungen aufstellen, Massendefekt und Q-Wert berechnen, exotherm und endotherm unterscheiden."
+    },
+    {
+      "plan": "alt",
+      "track": "T",
+      "lb": 4,
+      "competence": "interpretieren die Energiespektren emittierter Quantenobjekte bei α‑ und β‑Zerfällen unter Verwendung von Erhaltungssätzen und berücksichtigen im Fall von angeregten Tochterkernen die Emission von γ‑Quanten als Folgeprozess der Zerfälle. Sie begründen und berechnen damit diskrete Energiewerte gebundener Zustände von Atomkernen.",
+      "lessons": [
+        "kp-zerfallsspektren"
+      ],
+      "status": "implemented",
+      "evidence": "Linien- und kontinuierliche Spektren aus Erhaltungssätzen, γ-Folgestrahlung und Energiewerte von Kernniveaus mit Rechnungen."
+    },
+    {
+      "plan": "alt",
+      "track": "T",
+      "lb": 4,
+      "competence": "stellen experimentell gewonnene Messwerte bei exponentiell abklingenden Vorgängen grafisch dar und werten diese unter Verwendung der Eigenschaften einer Exponentialfunktion mit der Basis e aus, um charakteristische Größen dieser Abklingvorgänge zu bestimmen und bewerten anhand derer technische Anwendungsmöglichkeiten.",
+      "lessons": [
+        "kp-zerfallsgesetz",
+        "kp-abschirmung"
+      ],
+      "status": "supported",
+      "evidence": "Vorgegebene Abkling- und Abschirmreihen werden mit der e-Funktion ausgewertet und auf Anwendungen bezogen. Die eigene Messreihe und ihr Diagramm bleiben im Unterricht."
+    },
+    {
+      "plan": "alt",
+      "track": "T",
+      "lb": 4,
+      "competence": "beurteilen die Wirkung von ionisierender Strahlung (z. B. radioaktive Strahlung, Höhenstrahlung) auf biologisches Gewebe, indem sie ihr phänomenologisches Wissen über die Wechselwirkung von Strahlung mit Materie nutzen. Dazu erläutern sie qualitativ die Funktionsweise von Messgeräten zur Untersuchung von Ionendosis und Aktivität und charakterisieren die Stärke der Wechselwirkung bzw. die biologische Wirkung der jeweiligen Strahlungsart durch die Energie‑ bzw. Äquivalentdosis. Sie bewerten die Risiken und den Nutzen von Behandlungsmethoden und diagnostischen Verfahren in der Nuklearmedizin und treffen geeignete Strahlenschutzmaßnahmen.",
+      "lessons": [
+        "kp-strahlenschutz",
+        "kp-abschirmung"
+      ],
+      "status": "implemented",
+      "evidence": "Wirkung auf Gewebe, Ionisationskammer und Zählrohr, Energie- und Äquivalentdosis, Nutzen und Risiko in der Nuklearmedizin und Schutzmaßnahmen."
+    },
+    {
+      "plan": "neu",
+      "track": "T",
+      "lb": 1,
+      "competence": "wählen geeignete physikalische Konzepte, um das Beschleunigungsverhalten geladener mikroskopischer Teilchen in homogenen, zeitlich konstanten elektrischen Feldern zu modellieren.",
+      "lessons": [
+        "ef-beschleunigen"
+      ],
+      "status": "implemented",
+      "evidence": "Feldkraft, gleichmäßige Beschleunigung und Energiesatz für Elektronen und Protonen mit Rechnungen."
+    },
+    {
+      "plan": "neu",
+      "track": "T",
+      "lb": 1,
+      "competence": "leiten aus der bekannten Kraft auf einen stromdurchflossenen Leiter im Magnetfeld Betrag und Richtung der Lorentzkraft her, um die Kreisbewegung geladener mikroskopischer Teilchen in homogenen, zeitlich konstanten magnetischen Feldern zu modellieren.",
+      "lessons": [
+        "ef-lorentz"
+      ],
+      "status": "implemented",
+      "evidence": "Herleitung der Lorentzkraft aus F = IℓB über die Zahl der Ladungsträger, Richtung mit der Drei-Finger-Regel, Kreisbahn und spezifische Ladung."
+    },
+    {
+      "plan": "neu",
+      "track": "T",
+      "lb": 1,
+      "competence": "erläutern den Aufbau des Versuchs von Bucherer und treffen quantitative Aussagen zu relativistischen Effekten (Energie und Impuls) bei mikroskopischen Teilchen.",
+      "lessons": [
+        "ef-bucherer"
+      ],
+      "status": "implemented",
+      "evidence": "Aufbau des Versuchs, relativistischer Impuls und relativistische Energie mit Rechnungen."
+    },
+    {
+      "plan": "neu",
+      "track": "T",
+      "lb": 1,
+      "competence": "erläutern quantitativ die prinzipielle Funktionsweise von Geschwindigkeitsfiltern, Massenspektrometern sowie Teilchenbeschleunigern auch unter Berücksichtigung relativistischer Effekte (Energie und Impuls).",
+      "lessons": [
+        "ef-filter",
+        "ef-massenspektrometer",
+        "ef-beschleuniger"
+      ],
+      "status": "implemented",
+      "evidence": "Filterbedingung, Bahnradien im Massenspektrometer und Flussdichte im Synchrotron mit relativistischem Impuls werden berechnet."
+    },
+    {
+      "plan": "neu",
+      "track": "T",
+      "lb": 2,
+      "competence": "erklären die Entstehung einer freien elektromagnetischen Schwingung in einem geschlossenen elektromagnetischen Schwingkreis aus Kondensator und Spule. Sie erläutern qualitativ die Auswirkungen der Dämpfung auf den zeitlichen Verlauf von Spannung und Stromstärke in einem realen elektromagnetischen Schwingkreis.",
+      "lessons": [
+        "ew-schwingkreis",
+        "ew-daempfung"
+      ],
+      "status": "implemented",
+      "evidence": "Entstehung der freien Schwingung aus Kondensator und Spule; ideale, schwach und stark gedämpfte Kurven im Vergleich."
+    },
+    {
+      "plan": "neu",
+      "track": "T",
+      "lb": 2,
+      "competence": "erläutern die in einem idealen Schwingkreis ablaufenden Energieumwandlungen in Analogie zu mechanischen Schwingungen und nutzen das Prinzip der Energieerhaltung, um den zeitlichen Verlauf von Spannung, Stromstärke, Ladung sowie elektrischer und magnetischer Feldenergie mithilfe geeigneter trigonometrischer Funktionen zu modellieren und grafisch darzustellen. Sie führen auf Grundlage des Energieerhaltungssatzes quantitative Berechnungen durch und nutzen dabei auch Zusammenhänge zwischen der Eigenfrequenz eines idealen Schwingkreises, der Kapazität und der Induktivität.",
+      "lessons": [
+        "ew-energie",
+        "ew-schwingkreis"
+      ],
+      "status": "implemented",
+      "evidence": "Zeitverläufe von U, I, Q und beiden Feldenergien, Energieerhaltung und Rechnungen mit C, L und f."
+    },
+    {
+      "plan": "neu",
+      "track": "T",
+      "lb": 2,
+      "competence": "beschreiben einen offenen Schwingkreis in der Grundschwingung (λ/2‑Dipol) und formulieren die in ihm ablaufenden Vorgänge, indem sie ihre Kenntnisse über den geschlossenen Schwingkreis auf den offenen Schwingkreis übertragen. Anhand der zeitlichen und örtlichen Änderungen der Stromstärke und Spannung in einem λ/2‑Dipol veranschaulichen sie qualitativ die elektrischen und magnetischen Felder im Nahbereich des Dipols zu bestimmten Zeitpunkten durch Feldlinienbilder.",
+      "lessons": [
+        "ew-dipol"
+      ],
+      "status": "supported",
+      "evidence": "Strom- und Spannungsverteilung nach Ort und Zeit und das Nahfeld werden erklärt. Die eigenen Feldlinienbilder zu mehreren Zeitpunkten bleiben eine Skizzenaufgabe im Unterricht."
+    },
+    {
+      "plan": "neu",
+      "track": "T",
+      "lb": 2,
+      "competence": "beurteilen mithilfe der Abstrahlcharakteristik eines λ/2‑Dipols sowie eines geeigneten Modells für die Struktur einer freien elektromagnetischen Welle im Fernfeld eines λ/2‑Dipols Empfangsmöglichkeiten mit Dipolen (Stabantennen) durch Resonanzerscheinungen und berechnen für Dipole frequenzabhängig die optimale kleinste Empfangslänge.",
+      "lessons": [
+        "ew-abstrahlung"
+      ],
+      "status": "implemented",
+      "evidence": "Richtcharakteristik, Fernfeld, Ausrichtung und Resonanz der Stabantenne, kleinste optimale Empfangslänge mit Rechnungen."
+    },
+    {
+      "plan": "neu",
+      "track": "T",
+      "lb": 2,
+      "competence": "führen quantitative Betrachtungen zu Interferenzexperimenten mit Dipolstrahlung durch und bestimmen experimentell die Wellenlänge von Dipolstrahlung. Bei Doppelspaltversuchen bzw. zwei schwingenden Dipolen mit konstanter Phasenbeziehung entscheiden sie durch Rechnung, an welchen Orten Interferenzmaxima und Interferenzminima bestimmter Ordnung auftreten.",
+      "lessons": [
+        "ew-dipol-interferenz"
+      ],
+      "status": "supported",
+      "evidence": "Orte von Maxima und Minima für gleich- und gegenphasige Dipole durch Rechnung. Die Messung der Wellenlänge bleibt im Unterricht; das Versuchsnotizbuch hat dafür ein Blatt."
+    },
+    {
+      "plan": "neu",
+      "track": "T",
+      "lb": 2,
+      "competence": "identifizieren Licht als elektromagnetische Welle, indem sie übereinstimmende Ergebnisse aus Experimenten zur Beugung, Interferenz, Brechung und Polarisation von Dipolstrahlung und Licht erkennen.",
+      "lessons": [
+        "ew-lichtwelle"
+      ],
+      "status": "implemented",
+      "evidence": "Beugung, Interferenz, Brechung und Polarisation von Dipolstrahlung und Licht werden gegenübergestellt."
+    },
+    {
+      "plan": "neu",
+      "track": "T",
+      "lb": 2,
+      "competence": "bestimmen die Wellenlänge von kohärentem monochromatischem Licht (z. B. Laserlicht) aus Daten von Doppelspalt‑ und Beugungsgitterversuchen. Bei Interferenzerscheinungen am optischen Gitter entscheiden sie durch Rechnung, unter welchen Winkeln gegenüber der Senkrechten zum Gitter Intensitätsmaxima bzw. Intensitätsminima bestimmter Ordnung auftreten.",
+      "lessons": [
+        "ew-gitter"
+      ],
+      "status": "implemented",
+      "evidence": "Wellenlängen aus Doppelspalt- und Gitterdaten, Winkel der Maxima und Minima durch Rechnung."
+    },
+    {
+      "plan": "neu",
+      "track": "T",
+      "lb": 2,
+      "competence": "beschreiben experimentelle Methoden zur spektralen Zerlegung des Lichts mithilfe eines optischen Gitters. Sie vergleichen Lichtquellen anhand ihrer Spektren bzw. Interferenzbilder und ermitteln aus diesen die Wellenlängen einzelner Spektrallinien sowie Wellenlängenbereiche von Spektralfarben des sichtbaren Lichts.",
+      "lessons": [
+        "ew-spektren"
+      ],
+      "status": "implemented",
+      "evidence": "Aufbau des Gitterspektrometers, Vergleich von Lichtquellen, Wellenlängen aus Winkeln und Farbbereichen."
+    },
+    {
+      "plan": "neu",
+      "track": "T",
+      "lb": 3,
+      "competence": "beschreiben die Gemeinsamkeiten bzw. Unterschiede des Verhaltens von klassischen Teilchen und klassischen Wellen mit bzw. zu freien, gleichartig präparierten Quantenobjekten bei Doppelspaltexperimenten. Anhand der dabei auftretenden Interferenzmuster treffen sie qualitative Wahrscheinlichkeitsvorhersagen über den Ausgang von Einzelmessungen und berechnen die den Quantenobjekten zuordenbaren Wellenlängen.",
+      "lessons": [
+        "qa-doppelspalt"
+      ],
+      "status": "implemented",
+      "evidence": "Teilchen, Wellen und Quantenobjekte am Doppelspalt; das Muster entsteht im Modell aus einzelnen Ereignissen, Wellenlängen werden berechnet."
+    },
+    {
+      "plan": "neu",
+      "track": "T",
+      "lb": 3,
+      "competence": "entscheiden mithilfe der Komplementarität von „Welcher-Weg-Information“ und „Interferenzfähigkeit“, ob bei Experimenten mit Quantenobjekten Interferenzerscheinungen auftreten, und erläutern dabei den Einfluss des Messvorgangs auf das Messergebnis. Auf Grundlage ihres Wissens um die Eigenschaften von Quantenobjekten beschreiben sie den Wandel des physikalischen Weltbilds im 20. Jahrhundert.",
+      "lessons": [
+        "qa-welcher-weg"
+      ],
+      "status": "implemented",
+      "evidence": "Komplementarität mit veränderbarer Wegmarkierung, Einfluss der Messung, Quantenradierer und Wandel des Weltbilds."
+    },
+    {
+      "plan": "neu",
+      "track": "T",
+      "lb": 3,
+      "competence": "werten die experimentell an einer Elektronenbeugungsröhre gewonnenen Beugungsmuster unter Anwendung der Bragg-Bedingung aus, um die Gültigkeit der De-Broglie-Gleichung zu prüfen.",
+      "lessons": [
+        "qa-elektronenbeugung"
+      ],
+      "status": "supported",
+      "evidence": "Ringradien werden mit der Bragg-Bedingung ausgewertet und mit der De-Broglie-Gleichung verglichen. Die Messung an der Röhre bleibt im Unterricht."
+    },
+    {
+      "plan": "neu",
+      "track": "T",
+      "lb": 3,
+      "competence": "ermitteln mithilfe experimentell gewonnener Daten zur quantitativen Bestimmung des Zusammenhangs zwischen Frequenz des eingestrahlten Lichts und maximaler kinetischer Energie der beim äußeren Fotoeffekt ausgelösten Elektronen materialspezifische Austrittsarbeiten, Grenzfrequenzen und das Planck'sche Wirkungsquantum. Unter Berücksichtigung der Energie und Impulserhaltung erläutern sie die physikalischen Grundlagen bei Wechselwirkungen elektromagnetischer Strahlung mit Materie (insbesondere auch Comptoneffekt und Paarbildung).",
+      "lessons": [
+        "qa-fotoeffekt",
+        "qa-compton"
+      ],
+      "status": "supported",
+      "evidence": "Aus einer vorgegebenen Messreihe folgen h, Austrittsarbeit und Grenzfrequenz; Compton-Effekt und Paarbildung mit Energie- und Impulsbilanz. Die eigene Messreihe bleibt im Unterricht."
+    },
+    {
+      "plan": "neu",
+      "track": "T",
+      "lb": 3,
+      "competence": "erläutern Versuche zur quantenhaften Energieemission und ‑absorption von Atomen und unterscheiden die Anregung der Atomhülle durch Wechselwirkung mit freien Elektronen von der Anregung durch Photonenabsorption. Anhand vorgegebener oder aus experimentellen bzw. theoretischen Werten entwickelter Energieniveauschemata gebundener Zustände im Atom stellen sie quantitativ Zusammenhänge zwischen Energiedifferenzen bei Zustandsänderungen und der Wellenlänge bzw. der Frequenz der dabei ggf. absorbierten bzw. emittierten Strahlung her. Dazu nutzen sie den Energieerhaltungssatz und im Fall des Wasserstoffatoms auch die empirisch gewonnene Serienformel.",
+      "lessons": [
+        "qa-atomanregung",
+        "qa-wasserstoff"
+      ],
+      "status": "implemented",
+      "evidence": "Franck-Hertz-Versuch, Resonanzfluoreszenz, Niveauschemata und Serienformel mit Rechnungen."
+    },
+    {
+      "plan": "neu",
+      "track": "T",
+      "lb": 3,
+      "competence": "verwenden das Modell des eindimensionalen Potenzialtopfs mit unendlich hohen Wänden, um grundlegende Eigenschaften eines Systems mit gebundenen Zuständen zu beschreiben. Ausgehend von der zeitunabhängigen Schrödingergleichung veranschaulichen und diskutieren sie die reellwertigen zeitunabhängigen Zustandsfunktionen (Ψ-Funktionen) der gebundenen Elektronen. Sie treffen Aussagen zu den zugehörigen Aufenthaltswahrscheinlichkeitsdichten |Ψ|2 und schließen auf diskrete Energieniveaus (quantitative Betrachtung).",
+      "lessons": [
+        "qa-potenzialtopf"
+      ],
+      "status": "implemented",
+      "evidence": "Von der Schrödingergleichung zu Zustandsfunktionen, Wahrscheinlichkeitsdichte und diskreten Energien, mit Rechnungen."
+    },
+    {
+      "plan": "neu",
+      "track": "T",
+      "lb": 3,
+      "competence": "ermitteln für gebundene Mehrelektronensysteme im eindimensionalen Potenzialtopf unter Anwendung des Pauli-Prinzips die Elektronenkonfiguration im Grundzustand sowie Absorptions‑ und Emissionslinien.",
+      "lessons": [
+        "qa-mehrelektronen"
+      ],
+      "status": "implemented",
+      "evidence": "Besetzung nach dem Pauli-Prinzip, Grundzustand, Absorptions- und Emissionslinien mit Rechnungen."
+    },
+    {
+      "plan": "neu",
+      "track": "T",
+      "lb": 3,
+      "competence": "nutzen digitale Simulationen, um für weitere einfache eindimensionale Potenzialverläufe die Form der Wellenfunktionen sowie die Lage der Energieniveaus zu erkunden. Zudem ermitteln sie damit die Energieniveaus des Wasserstoffatoms und vergleichen die Ergebnisse mit der empirisch gewonnenen Serienformel.",
+      "lessons": [
+        "qa-potenziale",
+        "qa-wasserstoff"
+      ],
+      "status": "implemented",
+      "evidence": "Das Modell löst die Schrödingergleichung für den endlich hohen Topf, den Oszillator und den Wasserstoff (s-Zustände) numerisch, zeichnet die Wellenfunktionen und liefert −13,60, −3,40 und −1,51 eV zum Vergleich mit der Serienformel."
+    },
+    {
+      "plan": "neu",
+      "track": "T",
+      "lb": 3,
+      "competence": "erläutern die Erzeugung von Röntgenstrahlung in einer Röntgenröhre, erklären mithilfe geeigneter Modellvorstellungen den kontinuierlichen und den charakteristischen Anteil des Emissionsspektrums und beurteilen den Einfluss der Beschleunigungsspannung der Röntgenröhre und des Anodenmaterials auf das Emissionsspektrum. Sie ermitteln das verwendete Anodenmaterial in der Röntgenröhre und diskutieren den medizintechnischen Einsatz von Röntgenstrahlung unter gesundheitlichen Gesichtspunkten.",
+      "lessons": [
+        "qa-roentgen"
+      ],
+      "status": "implemented",
+      "evidence": "Bremsspektrum und charakteristische Linien, Einfluss von Spannung und Anode, Anodenmaterial mit Moseley und medizinischer Einsatz."
+    },
+    {
+      "plan": "neu",
+      "track": "T",
+      "lb": 4,
+      "competence": "erklären mithilfe der Eigenschaften der starken Kernkraft (Reichweite, Ladungsunabhängigkeit) sowie durch Berechnung von Kernbindungsenergien pro Nukleon Aufbau und Stabilität von Atomkernen sowie die Freisetzung von Energie durch Kernspaltung bzw. Kernfusion.",
+      "lessons": [
+        "kp-kernaufbau"
+      ],
+      "status": "implemented",
+      "evidence": "Reichweite und Ladungsunabhängigkeit der Kernkraft, Bindungsenergie pro Nukleon, Spaltung und Fusion mit Rechnungen."
+    },
+    {
+      "plan": "neu",
+      "track": "T",
+      "lb": 4,
+      "competence": "stellen Zusammenhänge zwischen radioaktiver Strahlung und Kernumwandlungen her, indem sie auf Grundlage eines eindimensionalen endlich hohen Potenzialtopfmodells für den Atomkern die Entstehung von α‑, β‑-, β+‑ und γ‑Strahlung qualitativ begründen. Dabei argumentieren sie bei α‑Zerfällen mit dem Tunneleffekt und bei β‑Zerfällen mit der Umwandlung von Nukleonen. Mithilfe ihres Wissens über die Art der Quantenobjekte, die bei spontanen Zerfällen radioaktiver Nuklide emittiert werden, beschreiben sie Experimente zur Unterscheidung radioaktiver Strahlungsarten sowie zur quantitativen Messung der Energien der emittierten Quantenobjekte.",
+      "lessons": [
+        "kp-radioaktivitaet"
+      ],
+      "status": "implemented",
+      "evidence": "Entstehung der Strahlungsarten im Potenzialtopfmodell, Tunneleffekt, Umwandlung von Nukleonen, Unterscheidung und Energiemessung."
+    },
+    {
+      "plan": "neu",
+      "track": "T",
+      "lb": 4,
+      "competence": "stellen Reaktionsgleichungen bei Kernreaktionen auf und berechnen die dabei auftretenden Massendefekte, um diese nach exothermen und endothermen Reaktionen zu klassifizieren.",
+      "lessons": [
+        "kp-kernreaktionen"
+      ],
+      "status": "implemented",
+      "evidence": "Reaktionsgleichungen, Massendefekt, Q-Wert und Einteilung in exotherm und endotherm."
+    },
+    {
+      "plan": "neu",
+      "track": "T",
+      "lb": 4,
+      "competence": "interpretieren die Energiespektren emittierter Quantenobjekte bei α‑ und β‑Zerfällen unter Verwendung von Erhaltungssätzen und berücksichtigen im Fall von angeregten Tochterkernen die Emission von γ‑Quanten als Folgeprozess der Zerfälle. Sie begründen damit diskrete Energiewerte gebundener Zustände von Atomkernen.",
+      "lessons": [
+        "kp-zerfallsspektren"
+      ],
+      "status": "implemented",
+      "evidence": "Linien- und kontinuierliche Spektren aus Erhaltungssätzen, γ-Folgestrahlung und diskrete Kernniveaus."
+    },
+    {
+      "plan": "neu",
+      "track": "T",
+      "lb": 4,
+      "competence": "werten experimentell gewonnene Messwerte von Abkling‑ und Abschirmvorgängen geeignet aus, um unter Verwendung der Eigenschaften einer Exponentialfunktion charakteristische Größen zu bestimmen.",
+      "lessons": [
+        "kp-zerfallsgesetz",
+        "kp-abschirmung"
+      ],
+      "status": "implemented",
+      "evidence": "Vorgegebene Messwerte von Abkling- und Abschirmvorgängen werden mit der Exponentialfunktion ausgewertet; gesucht sind Halbwertszeit, Halbwertsdicke, λ und μ."
+    },
+    {
+      "plan": "abu",
+      "track": "ABU",
+      "lb": 1,
+      "competence": "beschreiben harmonische mechanische Schwingungen mit den physikalischen Größen Amplitude, Periodendauer und Frequenz, deren Werte sie aus experimentell gewonnen Daten bestimmen.",
+      "lessons": [
+        "ms-kenngroessen"
+      ],
+      "status": "supported",
+      "evidence": "Amplitude, Periodendauer und Frequenz aus vorgegebenen Messwerten und dem Modell. Die eigene Messung bleibt im Unterricht; das Versuchsnotizbuch hat dafür ein Blatt."
+    },
+    {
+      "plan": "abu",
+      "track": "ABU",
+      "lb": 1,
+      "competence": "beschreiben unter Berücksichtigung der Anfangsbedingungen die zeitliche Entwicklung von Orts‑, Geschwindigkeits‑ und Beschleunigungskoordinaten harmonisch schwingender Körper mit trigonometrischen Funktionen. Sie verwenden für diesen Zweck auch Zeiger‑ und Liniendiagramme.",
+      "lessons": [
+        "ms-gleichungen"
+      ],
+      "status": "implemented",
+      "evidence": "Zeitfunktionen für vier Anfangsbedingungen, Ableitungen, Zeiger- und Liniendiagramm nebeneinander im Modell."
+    },
+    {
+      "plan": "abu",
+      "track": "ABU",
+      "lb": 1,
+      "competence": "ermitteln die Orts‑, Geschwindigkeits‑ und Beschleunigungskoordinate eines harmonisch schwingenden Körpers zu einem bestimmten Zeitpunkt. Hierzu wenden sie sowohl grafische als auch rechnerische Methoden an. Ebenso bestimmen sie die Zeiten, an denen ein harmonisch schwingender Körper eine vorgegebene Auslenkung, Geschwindigkeit oder Beschleunigung besitzt.",
+      "lessons": [
+        "ms-zeitpunkte"
+      ],
+      "status": "implemented",
+      "evidence": "Zustände zu einer Zeit und beide Zeiten zu einer Elongation, rechnerisch und am Zeiger- und Liniendiagramm."
+    },
+    {
+      "plan": "abu",
+      "track": "ABU",
+      "lb": 1,
+      "competence": "ermitteln bei periodischen Bewegungen die rücktreibende Kraft (Rückstellkraft) und begründen beim Vorliegen eines linearen Kraftgesetzes, dass es sich bei der betrachteten Bewegung um eine harmonische Schwingung handelt, z. B. Federschwerependel, Fadenpendel, Flüssigkeitspendel. Sie identifizieren die Richtgröße harmonischer Schwingungen und stellen Zusammenhänge zwischen dieser und anderen charakteristischen Schwingungsgrößen (Eigenfrequenz, Periodendauer, Schwingungsenergie, Amplitude, Masse) her.",
+      "lessons": [
+        "ms-rueckstellkraft",
+        "ms-pendel"
+      ],
+      "status": "implemented",
+      "evidence": "Rückstellkraft von Feder-, Faden- und Flüssigkeitspendel, Prüfung auf ein lineares Kraftgesetz, Richtgröße und Zusammenhang mit Frequenz und Masse."
+    },
+    {
+      "plan": "abu",
+      "track": "ABU",
+      "lb": 1,
+      "competence": "erklären die bei Schwingungen ablaufenden Energieumwandlungen und stellen die schwingungsrelevanten Energieformen sowie die gesamte Schwingungsenergie in Abhängigkeit von der Zeit und der Elongation grafisch dar. Auf Grundlage des Energieerhaltungsprinzips führen sie quantitative Energiebetrachtungen durch und erklären qualitativ Dämpfungseffekte, z. B. bei Schwingungsdämpfern.",
+      "lessons": [
+        "ms-energie",
+        "ms-daempfung"
+      ],
+      "status": "implemented",
+      "evidence": "Energieanteile über Elongation und Zeit, Rechnungen mit dem Energiesatz; Dämpfung und Schwingungsdämpfer qualitativ."
+    },
+    {
+      "plan": "abu",
+      "track": "ABU",
+      "lb": 2,
+      "competence": "ermitteln die Wellenlänge, Frequenz und Ausbreitungsgeschwindigkeit einer Welle, indem sie die Entstehung und das Ausbreitungsverhalten mechanischer Wellen anhand von Versuchen mittels einer Wellenwanne und Wellenmaschine beschreiben.",
+      "lessons": [
+        "mw-ausbreitung"
+      ],
+      "status": "supported",
+      "evidence": "Größen einer Welle am Modell und aus vorgegebenen Beobachtungen. Die Versuche mit Wellenwanne und Wellenmaschine bleiben im Unterricht; das Versuchsnotizbuch hat dafür ein Blatt."
+    },
+    {
+      "plan": "abu",
+      "track": "ABU",
+      "lb": 2,
+      "competence": "nutzen das Huygens'sche Prinzip sowie das Superpositionsprinzip, um das Phänomen der Beugung einer Wellenfront zu erklären.",
+      "lessons": [
+        "mw-huygens"
+      ],
+      "status": "implemented",
+      "evidence": "Elementarwellen und Superposition erklären die Beugung an Spalt und Hindernis; das Modell zeigt die Einhüllende für drei Spaltbreiten."
+    },
+    {
+      "plan": "abu",
+      "track": "ABU",
+      "lb": 2,
+      "competence": "entscheiden durch Konstruktion der Überlagerungsamplitude zweier Kreiswellen, an welchen Orten Interferenzminima bzw. Interferenzmaxima auftreten.",
+      "lessons": [
+        "mw-interferenz"
+      ],
+      "status": "implemented",
+      "evidence": "Konstruktion mit Wellenkreisen und Zeigern, Bedingungen für Maxima und Minima, Entscheidung durch Rechnung."
+    },
+    {
+      "plan": "abu",
+      "track": "ABU",
+      "lb": 2,
+      "competence": "ermitteln experimentell die Wellenlänge von monochromatischem Laserlicht, indem sie Licht als elektromagnetische Welle identifizieren und Interferenzerscheinungen am Beugungsgitter mithilfe des Wellenmodells erklären.",
+      "lessons": [
+        "mw-licht"
+      ],
+      "status": "supported",
+      "evidence": "Licht als elektromagnetische Welle, Gitterformel und Auswertung vorgegebener Messwerte. Die Messung mit dem Laser bleibt im Unterricht; das Versuchsnotizbuch hat dafür ein Blatt."
+    },
+    {
+      "plan": "abu",
+      "track": "ABU",
+      "lb": 3,
+      "competence": "erklären anhand einer Modellvorstellung zur Beschreibung von Atomkernen und deren Isotopen Möglichkeiten der Energieumwandlung durch Kernprozesse. Sie berechnen dabei die umgesetzten Energien und beziehen ihre Resultate bei der Abwägung von Nutzen und Risiken der friedlichen Nutzung der Kernenergie mit ein. Sie bewerten die wirtschaftlichen und ökologischen Gesichtspunkte sowie die Problematik der Entsorgung der Abfallprodukte.",
+      "lessons": [
+        "kp-kernaufbau",
+        "kp-kernreaktionen",
+        "kp-kernenergie"
+      ],
+      "status": "implemented",
+      "evidence": "Kernmodell, Isotope, Bindungsenergie und Energieumsatz von Reaktionen; kp-kernenergie rechnet eine Spaltung durch und wägt Wirtschaft, Umwelt, Risiken und Entsorgung ab."
+    },
+    {
+      "plan": "abu",
+      "track": "ABU",
+      "lb": 3,
+      "competence": "interpretieren natürliche Radioaktivität als Zerfall eines instabilen Nuklids und stellen dabei auftretende Kernumwandlungen mithilfe von Kernreaktionsgleichungen dar.",
+      "lessons": [
+        "kp-umwandlungen"
+      ],
+      "status": "implemented",
+      "evidence": "Natürliche und künstliche Radioaktivität, Gleichungen für α-, β- und γ-Übergänge, Uranreihe Schritt für Schritt im Modell."
+    },
+    {
+      "plan": "abu",
+      "track": "ABU",
+      "lb": 3,
+      "competence": "unterscheiden radioaktive Strahlungsarten aufgrund ihrer unterschiedlichen physikalischen Eigenschaften, um die prinzipielle Funktionsweise von Nachweisgeräten für radioaktive Strahlung zu erklären.",
+      "lessons": [
+        "kp-nachweis"
+      ],
+      "status": "implemented",
+      "evidence": "Eigenschaften der Strahlungsarten, Absorptionsversuch, Zählrohr, Ionisationskammer und Nebelkammer."
+    },
+    {
+      "plan": "abu",
+      "track": "ABU",
+      "lb": 3,
+      "competence": "schließen aus Berechnungen mit dem radioaktiven Zerfallsgesetz auf mögliche Langzeitauswirkungen von natürlicher und künstlicher Radioaktivität auf Mensch und Umwelt. Sie leiten anhand des Absorptionsgesetzes und des Abstandsgesetzes mögliche Schutzmaßnahmen gegenüber radioaktiver Strahlung ab.",
+      "lessons": [
+        "kp-zerfallsgesetz",
+        "kp-abschirmung",
+        "kp-abstand"
+      ],
+      "status": "implemented",
+      "evidence": "Zerfallsgesetz für lange Zeiten, Folgen für Mensch und Umwelt, Absorptions- und Abstandsgesetz mit abgeleiteten Schutzmaßnahmen."
+    },
+    {
+      "plan": "abu",
+      "track": "ABU",
+      "lb": 3,
+      "competence": "berechnen die Aktivität, Halbwertszeit, Energie‑ und Äquivalentdosis, um mögliche Gefahren radioaktiver Substanzen abzuschätzen und präsentieren ihre Erkenntnisse fach‑ und adressatengerecht.",
+      "lessons": [
+        "kp-zerfallsgesetz",
+        "kp-strahlenschutz",
+        "kp-abstand"
+      ],
+      "status": "supported",
+      "evidence": "Aktivität, Halbwertszeit, Energie- und Äquivalentdosis werden berechnet und eingeordnet. Die Präsentation vor anderen bleibt im Unterricht."
+    }
+  ]
+}
