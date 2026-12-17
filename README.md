@@ -91,11 +91,13 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Geschichte/Politik und Gesellschaft 13 Berufsoberschule (LehrplanPLUS Bayern, alle Ausbildungsrichtungen; [coverage](docs/gpug-bos-13-coverage.md)) | [`gpug-bos-13/`](gpug-bos-13/) | Built by Pages on merge | `zam-academy:gpug-bos-13` |
 | Geschichte/Politik und Gesellschaft 13 Fachoberschule (LehrplanPLUS Bayern, alle Ausbildungsrichtungen; [coverage](docs/gpug-fos-13-coverage.md)) | [`gpug-fos-13/`](gpug-fos-13/) | Built by Pages on merge | `zam-academy:gpug-fos-13` |
 | Grade 12 Physics, Fachoberschule (LehrplanPLUS Bavaria, Technik and ABU) | [`physik-fos-12/`](physik-fos-12/) | Built by Pages on merge | `zam-academy:physik-fos-12` |
+| Physik 13 Berufsoberschule (LehrplanPLUS Bayern, Technik (T) nach den Lehrplänen bis 2027/28 und ab 2028/29, Physik Additum (ABU); [coverage](docs/physik-bos-13-coverage.md)) | [`physik-bos-13/`](physik-bos-13/) | Built by Pages on merge | `zam-academy:physik-bos-13` |
 | Physik 13 Fachoberschule (LehrplanPLUS Bayern, gültig ab 2028/29, Technik (T); [coverage](docs/physik-fos-13-coverage.md)) | [`physik-fos-13/`](physik-fos-13/) | Built by Pages on merge | `zam-academy:physik-fos-13` |
 | Biologie 11 Fachoberschule (LehrplanPLUS Bayern, Ausbildungsrichtung ABU) | [`biologie-fos-11/`](biologie-fos-11/) | Built by Pages on merge | `zam-academy:biologie-fos-11` |
 | Biologie 12 Fachoberschule (LehrplanPLUS Bayern, ABU, GH and S) | [`biologie-fos-12/`](biologie-fos-12/) | Built by Pages on merge | `zam-academy:biologie-fos-12` |
 | Biologie 13 Fachoberschule (LehrplanPLUS Bayern, ABU, GH und S; [coverage](docs/biologie-fos-13-coverage.md)) | [`biologie-fos-13/`](biologie-fos-13/) | Built by Pages on merge | `zam-academy:biologie-fos-13` |
 | Grade 12 Biology, Berufsoberschule (LehrplanPLUS Bavaria, ABU, GH and S) | [`biologie-bos-12/`](biologie-bos-12/) | Built by Pages on merge | `zam-academy:biologie-bos-12` |
+| Grade 13 Biology, Berufsoberschule (LehrplanPLUS Bavaria, ABU, GH and S) | [`biologie-bos-13/`](biologie-bos-13/) | Built by Pages on merge | `zam-academy:biologie-bos-13` |
 | Mathematik 11 Fachoberschule (LehrplanPLUS Bayern, Technik und ABU, G, S, W, GH, IW) | [`mathematik-fos-11/`](mathematik-fos-11/) | Built by Pages on merge | `zam-academy:mathematik-fos-11` |
 | Mathematik 12 Fachoberschule (LehrplanPLUS Bayern, Technik und ABU, G, S, W, GH, IW) | [`mathematik-fos-12/`](mathematik-fos-12/) | Built by Pages on merge | `zam-academy:mathematik-fos-12` |
 | Mathematik 13 Fachoberschule (LehrplanPLUS Bayern, gültig ab 2028/29; Technik und ABU, G, S, W, GH, IW; [coverage](docs/mathematik-fos-13-coverage.md)) | [`mathematik-fos-13/`](mathematik-fos-13/) | Built by Pages on merge | `zam-academy:mathematik-fos-13` |
@@ -357,10 +359,12 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Geschichte/Politik und Gesellschaft 13 Fachoberschule: cd gpug-fos-13 (dev server on :5412)
 # Grade 12 Physics, Fachoberschule: cd physik-fos-12 (dev server on :5381)
 # Physik 13 Fachoberschule: cd physik-fos-13 (dev server on :5413)
+# Physik 13 Berufsoberschule: cd physik-bos-13 (dev server on :5426)
 # Biologie 11 Fachoberschule: cd biologie-fos-11 (dev server on :5356)
 # Biologie 12 Fachoberschule: cd biologie-fos-12 (dev server on :5399)
 # Biologie 13 Fachoberschule: cd biologie-fos-13 (dev server on :5415)
 # Grade 12 Biology, Berufsoberschule: cd biologie-bos-12 (dev server on :5402)
+# Grade 13 Biology, Berufsoberschule: cd biologie-bos-13 (dev server on :5424)
 # Mathematik 11 Fachoberschule: cd mathematik-fos-11 (dev server on :5359)
 # Mathematik 12 Fachoberschule: cd mathematik-fos-12 (dev server on :5366)
 # Mathematik 13 Fachoberschule: cd mathematik-fos-13 (dev server on :5409)
@@ -810,6 +814,7 @@ The [Biologie 11 Fachoberschule package](biologie-fos-11/) covers all eight Lern
 [Biologie 12 Fachoberschule](biologie-fos-12/) provides learning paths for ABU, Gesundheit and Sozialwesen. Its 29 lessons include interactive models, guided and transfer exercises, and 87 linked ZAM cards. [Curriculum coverage and legacy inventory](docs/biologie-fos-12-coverage.md)
 
 [Grade 12 Biology, Berufsoberschule](biologie-bos-12/) provides learning paths for ABU, Gesundheit and Sozialwesen with 41 lessons and 123 linked ZAM cards. [Curriculum coverage and legacy inventory](docs/biologie-bos-12-coverage.md)
+[Grade 13 Biology, Berufsoberschule](biologie-bos-13/) provides learning paths for ABU, Gesundheit and Sozialwesen with 41 lessons and 123 linked ZAM cards. [Curriculum coverage and legacy inventory](docs/biologie-bos-13-coverage.md)
 
 The [Geschichte 11 Fachoberschule package](geschichte-fos-11/) covers all
 five Lernbereiche of the single LehrplanPLUS Fachlehrplan for every

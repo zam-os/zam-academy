@@ -2380,6 +2380,21 @@
       "desc": "Physik der bayerischen Fachoberschule im Schuljahr 2026/27. Technik lernt Kreisbewegung, Schwingungen, Wellen, Felder und Induktion in 22 Lektionen. ABU lernt in 10 Lektionen über Wärme und Strömung. Mit Modelllaboren, Aufgaben auf zwei Stufen, Versuchsnotizbuch und 96 ZAM-Karten."
     },
     {
+      "id": "physik-bos-13",
+      "app": "physik-bos-13",
+      "version": "0.0",
+      "title": "Physik 13",
+      "fach": "physik",
+      "grade": 13,
+      "school": "bos",
+      "zweige": "Technik (T) und Agrarwirtschaft, Bio- und Umwelttechnologie (ABU)",
+      "lessons": 56,
+      "cards": 168,
+      "lang": ["de"],
+      "gebiete": ["Geladene Teilchen in Feldern", "Elektromagnetische Schwingungen und Wellen", "Quanten- und Atomphysik", "Kernphysik", "Mechanische Schwingungen", "Wellen"],
+      "desc": "Lenke Teilchen im Feld ab, löse die Schrödingergleichung im Potenzialtopf, überlagere Wellen und verfolge radioaktive Zerfälle. Drei Lernwege: Technik nach dem Lehrplan bis 2027/28 (41 Lektionen) und ab 2028/29 (32 Lektionen) sowie das Physik Additum in ABU (20 Lektionen). Mit 56 Modellen, Rechenaufgaben auf zwei Stufen und Versuchsnotizbuch."
+    },
+    {
       "id": "physik-fos-13",
       "app": "physik-fos-13",
       "version": "0.0",
@@ -5198,6 +5213,31 @@
         "Stoffwechsel und Ernährung"
       ],
       "desc": "Biologie 12 an der bayerischen Berufsoberschule für ABU, Gesundheit und Sozialwesen. Erkunde Zellen, Genetik, Ökologie, Mikrobiologie, Immunologie, Stoffwechsel und Evolution in 41 Lektionen mit interaktiven Modellen, Aufgaben auf zwei Stufen und 123 ZAM-Karten."
+    },
+    {
+      "id": "biologie-bos-13",
+      "app": "biologie-bos-13",
+      "version": "0.0",
+      "title": "Biologie 13",
+      "fach": "biologie",
+      "grade": 13,
+      "school": "bos",
+      "zweige": "Agrarwirtschaft, Bio- und Umwelttechnologie (ABU), Gesundheit (GH), Sozialwesen (S)",
+      "lessons": 41,
+      "cards": 123,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Naturwissenschaftliche Denk- und Arbeitsweisen",
+        "Neuro- und Muskelphysiologie",
+        "Hormonsystem und Stressregulation",
+        "Evolution und Stammesgeschichte",
+        "Angewandte Genetik",
+        "Immunologie",
+        "Ökologie und angewandte Ökologie"
+      ],
+      "desc": "Wie wird ein Reiz zum Nervensignal? Was verraten Zeigerarten über die Qualität eines Baches? Erkunde Biologie mit 41 Schaubildern, 22 interaktiven Modellen und Aufgaben auf zwei Niveaus. Wähle deinen Lernpfad für ABU (31 Lektionen), Gesundheit (23) oder Sozialwesen (18)."
     },
     {
       "id": "kit-fos-11",
