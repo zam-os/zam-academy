@@ -506,7 +506,7 @@ export const agglutination: LabDef = {
   prompt: "Wähle das Antigen auf den Modell-Blutzellen und gib Testserum (Anti-A oder Anti-B) hinzu.",
   init: () => ({ zelle: "0", serum: "antiA" }),
   controls: () => [
-    choice("zelle", "Antigen auf Erythrocyten", [["0", "Blutgruppe 0 (kein A/B)"], ["A", "Antigen A"], ["B", "Antigen B"]]),
+    choice("zelle", "Antigen auf Erythrozyten", [["0", "Blutgruppe 0 (kein A/B)"], ["A", "Antigen A"], ["B", "Antigen B"]]),
     choice("serum", "Testserum (Antikörper)", [["antiA", "Anti-A-Serum"], ["antiB", "Anti-B-Serum"]]),
   ],
   goals: (s) => [
@@ -516,7 +516,7 @@ export const agglutination: LabDef = {
   ],
   draw: (s) => {
     const match = (s.zelle === "A" && s.serum === "antiA") || (s.zelle === "B" && s.serum === "antiB");
-    return svg("agglutination", "Antigen-Antikörper-Vernetzungsprobe", `Erythrocyten: ${s.zelle} · Serum: ${s.serum}.`, [
+    return svg("agglutination", "Antigen-Antikörper-Vernetzungsprobe", `Erythrozyten: ${s.zelle} · Serum: ${s.serum}.`, [
       ["Agglutinationsgrad", match ? 92 : 4, match ? "var(--f-red)" : "var(--f-green)"],
       ["Verträglichkeit", match ? 6 : 96, match ? "var(--f-red)" : "var(--f-green)"],
     ]);
@@ -590,7 +590,7 @@ export const fotosynthese_oeko: LabDef = {
     const t = num(s, "temp", 20);
     if (t >= 45) return "Bei 45 °C denaturieren die Fotosynthese-Enzyme — trotz Licht und CO₂ bricht die Sauerstoffabgabe ein.";
     if (s.licht === "stark" && s.co2 === "normal") return "Im Starklicht liegt Lichtsättigung vor: Die geringe CO₂-Konzentration (0,04 %) wirkt jetzt als begrenzender Minimumfaktor.";
-    return `Bei ${s.licht}em Licht, ${s.co2 === "erhoeht" ? "0,10 % CO₂" : "0,04 % CO₂"} und ${t} °C bestimmt der knappste Faktor die Netto-Sauerstoffproduktion.`;
+    return `Bei ${s.licht === "mittel" ? "mittlerem" : s.licht === "stark" ? "starkem" : "schwachem"} Licht, ${s.co2 === "erhoeht" ? "0,10 % CO₂" : "0,04 % CO₂"} und ${t} °C bestimmt der knappste Faktor die Netto-Sauerstoffproduktion.`;
   },
 };
 

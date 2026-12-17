@@ -288,6 +288,13 @@ try {
     for (const theme of ["light", "dark"]) await assertCourse(theme, width);
   }
 
+  // Narrow desktop windows can reserve space for a vertical scrollbar.
+  await openTab(375, 860, false);
+  assert.ok(await evaluate(`Array.from(document.querySelectorAll(".header button")).every(button => {
+    const rect = button.getBoundingClientRect();
+    return rect.left >= 0 && rect.right <= document.documentElement.clientWidth;
+  })`), "Header controls must fit a narrow desktop window");
+
   // Test track filter buttons (ABU: 31, GH: 23, S: 18, alle: 41)
   await route("");
   for (const [track, expectedCount] of [["ABU", 31], ["GH", 23], ["S", 18], ["alle", 41]]) {

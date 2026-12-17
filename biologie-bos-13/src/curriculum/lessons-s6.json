@@ -28,10 +28,10 @@
       "question": "Warum bleiben Antibiotika wie Penicillin bei einer Virusgrippe (Influenza) wirkungslos?",
       "answer": "Viren besitzen weder eine bakterielle Zellwand noch eigene Ribosomen oder eigenen Stoffwechsel, an denen Antibiotika angreifen könnten.",
       "wrong": [
-        "Viren zerstören Antibiotika sofort durch das Enzym Acetylcholinesterase.",
-        "Antibiotika wirken nur gegen mehrzellige tierische Parasiten und Pilze."
+        "Die Virushülle schützt die Zellwand des Virus vor dem Wirkstoff.",
+        "Die schnelle Mutation der Grippeviren macht ihre Ribosomen unempfindlich gegen Penicillin."
       ],
-      "explanation": "Antibiotika nutzen biochemische Unterschiede zwischen prokaryotischen Bakterien (z. B. Murein-Zellwand, 70S-Ribosomen) und menschlichen Eucyten; Viren bieten diese Angriffspunkte nicht."
+      "explanation": "Antibiotika nutzen biochemische Unterschiede zwischen prokaryotischen Bakterien (z. B. Murein-Zellwand, 70S-Ribosomen) und menschlichen Euzyten; Viren bieten diese Angriffspunkte nicht."
     },
     "workshop": {
       "kind": "classify",
@@ -118,11 +118,11 @@
     "period": "B13 LB 4 (S) · Immunologie",
     "intro": "Täglich prallen Millionen fremde Mikroben auf unseren Körper — ein mehrstufiges Abwehrsystem erkennt verlässlich „Selbst“ von „Fremd“ und baut gezielte Antikörper sowie ein immunologisches Gedächtnis auf.",
     "paragraphs": [
-      "Grundlage jeder Immunabwehr ist die Unterscheidung zwischen körpereigenen Zellen („Selbst“, gekennzeichnet durch MHC-Oberflächenproteine) und körperfremden Strukturen („Fremd“: Antigene auf Bakterien, Viren, Pilzen oder Parasiten). Die erste Verteidigungslinie bildet die angeborene, unspezifische Abwehr: Äußere Barrieren wie Säureschutzmantel der Haut, Flimmerepithel und Schleimhäute, Magensäure und das Enzym Lysozym wehren viele Eindringlinge ab. Dringen Erreger dennoch in Gewebe ein, reagieren Fresszellen (Makrophagen, neutrophile Granulocyten) per Phagocytose und lösen eine lokale Entzündungsreaktion (Rötung, Wärme, Schwellung, Schmerz) aus.",
-      "Reicht die unspezifische Abwehr nicht aus, präsentieren Makrophagen Bruchstücke des Erregers (Antigene) auf MHC-II-Molekülen und aktivieren gezielt passende T-Helferzellen — damit startet die erworbene, spezifische Immunabwehr mit zwei koordinierten Zweigen: In der humoralen Immunantwort regen aktivierte T-Helferzellen passende B-Lymphocyten zur Teilung (klonale Selektion) und Reifung zu Plasmazellen an. Diese schütten massenhaft Y-förmige Antikörper (Immunglobuline aus je zwei schweren und zwei leichten Ketten mit konstanten und hochvariablen Antigenbindungsstellen) ins Blut aus. Nach dem Schlüssel-Schloss-Prinzip binden Antikörper spezifisch an ihre Antigene, neutralisieren Erreger oder verklumpen sie (Agglutination — im Unterricht oft als Modellversuch mit künstlichem Blut untersucht), sodass Makrophagen sie leicht abräumen.",
+      "Grundlage jeder Immunabwehr ist die Unterscheidung zwischen körpereigenen Zellen („Selbst“, gekennzeichnet durch MHC-Oberflächenproteine) und körperfremden Strukturen („Fremd“: Antigene auf Bakterien, Viren, Pilzen oder Parasiten). Die erste Verteidigungslinie bildet die angeborene, unspezifische Abwehr: Äußere Barrieren wie Säureschutzmantel der Haut, Flimmerepithel und Schleimhäute, Magensäure und das Enzym Lysozym wehren viele Eindringlinge ab. Dringen Erreger dennoch in Gewebe ein, reagieren Fresszellen (Makrophagen, neutrophile Granulozyten) per Phagozytose und lösen eine lokale Entzündungsreaktion (Rötung, Wärme, Schwellung, Schmerz) aus.",
+      "Reicht die unspezifische Abwehr nicht aus, präsentieren Makrophagen Bruchstücke des Erregers (Antigene) auf MHC-II-Molekülen und aktivieren gezielt passende T-Helferzellen — damit startet die erworbene, spezifische Immunabwehr mit zwei koordinierten Zweigen: In der humoralen Immunantwort regen aktivierte T-Helferzellen passende B-Lymphozyten zur Teilung (klonale Selektion) und Reifung zu Plasmazellen an. Diese schütten massenhaft Y-förmige Antikörper (Immunglobuline aus je zwei schweren und zwei leichten Ketten mit konstanten und hochvariablen Antigenbindungsstellen) ins Blut aus. Nach dem Schlüssel-Schloss-Prinzip binden Antikörper spezifisch an ihre Antigene, neutralisieren Erreger oder verklumpen sie (Agglutination — im Unterricht oft als Modellversuch mit künstlichem Blut untersucht), sodass Makrophagen sie leicht abräumen.",
       "Parallel dazu bekämpft die zelluläre Immunantwort bereits infizierte Körperzellen (besonders wichtig bei Viren und intrazellulären Parasiten): Aktivierte T-Helferzellen stimulieren passende zytotoxische T-Killerzellen, die infizierte Körperzellen anhand der präsentierten Fremdantigene (über MHC-I) erkennen und in den programmierten Zelltod (Apoptose) schicken. Nach überwundener Infektion drosseln regulatorische T-Zellen die Reaktion, während langlebige B- und T-Gedächtniszellen zurückbleiben — beim erneuten Kontakt mit demselben Erreger fällt die Sekundärantwort viel schneller und stärker aus."
     ],
-    "example": "Beim Blutgruppen- bzw. Agglutinationsversuch mit künstlichem Blut binden Anti-A-Antikörper mit ihren beiden variablen Armen gleichzeitig an A-Antigene benachbarter Erythrocyten und vernetzen sie zu sichtbaren Verklumpungen — genau dieses Vernetzungsprinzip markiert auch Bakterien im Körper für Fresszellen.",
+    "example": "Beim Blutgruppen- bzw. Agglutinationsversuch mit künstlichem Blut binden Anti-A-Antikörper mit ihren beiden variablen Armen gleichzeitig an A-Antigene benachbarter Erythrozyten und vernetzen sie zu sichtbaren Verklumpungen — genau dieses Vernetzungsprinzip markiert auch Bakterien im Körper für Fresszellen.",
     "takeaway": "Das Immunsystem trennt „Selbst“ von „Fremd“ in gestaffelter Zusammenarbeit: Unspezifische Barrieren und Fresszellen aktivieren über T-Helferzellen die spezifische humorale Abwehr (B-Zellen, Antikörper, Agglutination) und zelluläre Abwehr (T-Killerzellen) samt immunologischem Gedächtnis.",
     "sourceIds": [
       "lehrplan-s",
@@ -131,10 +131,10 @@
     ],
     "quiz": {
       "question": "Welche Immunzellen schütten im Rahmen der humoralen Immunantwort große Mengen spezifischer Antikörper ins Blut aus?",
-      "answer": "Plasmazellen, die durch Differenzierung aus aktivierten B-Lymphocyten hervorgegangen sind.",
+      "answer": "Plasmazellen, die durch Differenzierung aus aktivierten B-Lymphozyten hervorgegangen sind.",
       "wrong": [
-        "T-Killerzellen, die ausschließlich freie Bakterien im Magen durch Salzsäure auflösen.",
-        "Erythrocyten, die Antikörper nach der Phagocytose von Viren direkt aus Hämoglobin bauen."
+        "Aktivierte T-Helferzellen, die den passenden B-Zellen Signale zur Teilung geben.",
+        "B-Gedächtniszellen, die nach der ersten Infektion langfristig im Körper bleiben."
       ],
       "explanation": "Nach Antigenkontakt und Aktivierung durch T-Helferzellen teilen sich passende B-Zellen und reifen zu antikörperproduzierenden Plasmazellen sowie zu B-Gedächtniszellen."
     },
@@ -145,7 +145,7 @@
       "categories": [],
       "entries": [
         {
-          "text": "Makrophage nimmt Erreger per Phagocytose auf und präsentiert Antigenbruchstücke auf MHC-Molekülen",
+          "text": "Makrophage nimmt Erreger per Phagozytose auf und präsentiert Antigenbruchstücke auf MHC-Molekülen",
           "target": 0,
           "feedback": "Antigenpräsentation schlägt die Brücke von der unspezifischen zur spezifischen Abwehr."
         },
@@ -155,7 +155,7 @@
           "feedback": "T-Helferzellen fungieren als zentrale Schaltstelle der spezifischen Immunantwort."
         },
         {
-          "text": "Aktivierte T-Helferzellen stimulieren passende B-Lymphocyten und zytotoxische T-Killerzellen",
+          "text": "Aktivierte T-Helferzellen stimulieren passende B-Lymphozyten und zytotoxische T-Killerzellen",
           "target": 2,
           "feedback": "Damit laufen humorale (B-Zellen) und zelluläre (T-Killerzellen) Abwehr koordiniert an."
         },
@@ -179,11 +179,11 @@
           "Nenne schwere und leichte Ketten sowie konstante und variable Regionen.",
           "Warum ist wichtig, dass ein Antikörper mindestens zwei identische Bindungsstellen trägt?"
         ],
-        "model": "Ein Antikörper ist Y-förmig aus zwei langen schweren und zwei kürzeren leichten Polypeptidketten aufgebaut, die durch Disulfidbrücken verbunden sind. Der Stamm ist konstant (Erkennungssignal für Fresszellen), während die Spitzen der beiden Arme hochvariable Bindungsstellen tragen, die nach dem Schlüssel-Schloss-Prinzip genau zu einem bestimmten Antigen passen. Weil jeder Antikörper zwei Bindungsstellen besitzt, kann er mehrere Erreger zu größeren Klumpen vernetzen (Agglutination), sie dadurch unbeweglich machen und für die Phagocytose durch Makrophagen markieren.",
+        "model": "Ein Antikörper ist Y-förmig aus zwei langen schweren und zwei kürzeren leichten Polypeptidketten aufgebaut, die durch Disulfidbrücken verbunden sind. Der Stamm ist konstant (Erkennungssignal für Fresszellen), während die Spitzen der beiden Arme hochvariable Bindungsstellen tragen, die nach dem Schlüssel-Schloss-Prinzip genau zu einem bestimmten Antigen passen. Weil jeder Antikörper zwei Bindungsstellen besitzt, kann er mehrere Erreger zu größeren Klumpen vernetzen (Agglutination), sie dadurch unbeweglich machen und für die Phagozytose durch Makrophagen markieren.",
         "criteria": [
           "Y-Aufbau aus schweren/leichten Ketten sowie konstanten und variablen Regionen ist benannt.",
           "Die Spezifität nach dem Schlüssel-Schloss-Prinzip ist erklärt.",
-          "Die Vernetzung (Agglutination) und anschließende Phagocytose sind nachvollziehbar beschrieben."
+          "Die Vernetzung (Agglutination) und anschließende Phagozytose sind nachvollziehbar beschrieben."
         ]
       },
       "2": {
@@ -192,7 +192,7 @@
           "Welche Zelltypen und Werkzeuge tragen jeweils die Hauptarbeit?",
           "Wo befinden sich Viren vor und wo nach dem Eindringen in eine Wirtszelle?"
         ],
-        "model": "Die humorale Abwehr nutzt B-Lymphocyten, Plasmazellen und gelöste Antikörper in Blut und Lymphe, um frei zirkulierende Erreger zu neutralisieren und zu verklumpen. Die zelluläre Abwehr setzt zytotoxische T-Killerzellen ein, die bereits infizierte Körperzellen anhand präsentierter Fremdantigene erkennen und in die Apoptose schicken. Bei Virusinfektionen sind beide nötig: Antikörper fangen freie Viren ab und blockieren die Neuinfektion weiterer Zellen, können aber nicht in bereits befallene Wirtszellen eindringen — diese Virusfabriken können nur T-Killerzellen ausschalten.",
+        "model": "Die humorale Abwehr nutzt B-Lymphozyten, Plasmazellen und gelöste Antikörper in Blut und Lymphe, um frei zirkulierende Erreger zu neutralisieren und zu verklumpen. Die zelluläre Abwehr setzt zytotoxische T-Killerzellen ein, die bereits infizierte Körperzellen anhand präsentierter Fremdantigene erkennen und in die Apoptose schicken. Bei Virusinfektionen sind beide nötig: Antikörper fangen freie Viren ab und blockieren die Neuinfektion weiterer Zellen, können aber nicht in bereits befallene Wirtszellen eindringen — diese Virusfabriken können nur T-Killerzellen ausschalten.",
         "criteria": [
           "Beteiligte Zellen und Wirkweise von humoraler und zellulärer Abwehr sind korrekt getrennt.",
           "Die Unerreichbarkeit intrazellulärer Viren für Antikörper wird begründet.",
@@ -272,7 +272,7 @@
           "feedback": "HIV schwächt die Schaltzentrale der spezifischen Abwehr, ist aber medikamentös gut kontrollierbar."
         },
         {
-          "text": "Dauerstress drosselt über Cortisol die Lymphocyten-Aktivität; Entspannung und sozialer Rückhalt stärken die Abwehr.",
+          "text": "Dauerstress drosselt über Cortisol die Lymphozyten-Aktivität; Entspannung und sozialer Rückhalt stärken die Abwehr.",
           "target": 3,
           "feedback": "Die Psychoneuroimmunologie untersucht genau diese Schnittstelle von Psyche, Nerven, Hormonen und Immunsystem."
         }

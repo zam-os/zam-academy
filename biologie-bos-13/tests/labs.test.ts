@@ -151,3 +151,11 @@ it("distinguishes viral, fungal and bacterial targets", () => {
     expect(lab.draw({ typ: "bakterium", ziel }).match(/>ja</g)).toHaveLength(2);
   }
 });
+
+it("inflects the light level in the photosynthesis readout", () => {
+  const lab = LABS.fotosynthese_oeko;
+  expect(lab.readout(lab.init())).toContain("Bei mittlerem Licht");
+  for (const licht of ["schwach", "stark"]) {
+    expect(lab.readout({ ...lab.init(), licht, co2: "erhoeht" })).toContain(`Bei ${licht}em Licht`);
+  }
+});

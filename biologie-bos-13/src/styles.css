@@ -928,8 +928,12 @@ dialog::backdrop {
   }
 }
 @media (max-width: 390px) {
+  .header nav {
+    flex-wrap: wrap;
+  }
   .header-actions {
-    width: 100%;
+    flex: 1 0 100%;
+    min-width: 0;
   }
   .header-actions .button {
     flex: 1;

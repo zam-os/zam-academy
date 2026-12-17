@@ -328,12 +328,12 @@
         ]
       },
       "2": {
-        "prompt": "Aus einer Tabelle von vier Wirbeltieren (A: 0, B: 2, C: 14, D: 26 Basenunterschiede zu Art A; zwischen C und D nur 4 Unterschiede) sollst du die Verwandtschaftsstruktur ableiten und erklären, warum ein morphologischer Vergleich allein bei Konvergenz irreführen kann.",
+        "prompt": "Du vergleichst denselben DNA-Abschnitt bei vier Wirbeltierarten. Die Zahl der Basenunterschiede beträgt A–B 2, A–C 14, A–D 16, B–C 14, B–D 16 und C–D 4. Skizziere einen möglichen Stammbaum. Erkläre an einem Beispiel, warum ein Vergleich der Körperform allein irreführen kann.",
         "hints": [
           "Welche beiden Paare bilden jeweils enge Schwestergruppen?",
           "Denke an ein Beispiel wie Wal/Fisch oder Beutelwolf/Wolf."
         ],
-        "model": "Art A und Art B zeigen nur 2 Basenunterschiede und bilden daher eine enge Schwestergruppe; ebenso sind Art C und Art D mit nur 4 Unterschieden untereinander eng verwandt, während zwischen beiden Paaren (z. B. A zu C: 14, A zu D: 26) eine deutlich tiefere Trennung liegt. Ein rein äußerlicher Vergleich kann täuschen, wenn nicht näher verwandte Arten — etwa Beutelwolf und Wolf oder Delfin und Hai — durch gleichen Lebensraum konvergent ähnliche Körpermerkmale entwickeln; die Sequenzanalyse deckt die echte Abstammung zuverlässig auf.",
+        "model": "A und B unterscheiden sich an 2 Positionen, C und D an 4. Zwischen den beiden Paaren liegen jeweils 14 oder 16 Unterschiede. Das spricht für die Schwesterpaare A/B und C/D. Ein einzelner DNA-Abschnitt liefert eine Hypothese, die du mit weiteren Genen prüfen kannst. Die Stromlinienform von Delfin und Hai ist dagegen unabhängig als Anpassung an das Schwimmen entstanden. Diese Konvergenz täuscht eine enge Verwandtschaft vor.",
         "criteria": [
           "Die beiden Schwesterpaare (A/B und C/D) sind aus den Distanzwerten korrekt abgeleitet.",
           "Die größere Distanz zwischen den beiden Kladen wird richtig interpretiert.",

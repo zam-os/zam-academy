@@ -242,7 +242,7 @@ const SCENES: Record<string, () => string> = {
        <rect x="52" y="122" width="184" height="38" rx="10" fill="${P.purple}" fill-opacity=".2" stroke="${P.purple}" stroke-width="2"/>
        ${label(144, 145, "Axonhügel: ≥ −50 mV → AP", "lbl tiny strong")}
      </g>
-     ${labelBand(64, 244, 174, "Exocytose (Ca²⁺)", P.blue)}
+     ${labelBand(64, 244, 174, "Exozytose (Ca²⁺)", P.blue)}
      ${labelBand(280, 244, 180, "Schlüssel-Schloss", P.teal)}
      ${labelBand(498, 244, 184, "Räumlich & zeitlich", P.purple)}`,
 
@@ -662,7 +662,7 @@ const SCENES: Record<string, () => string> = {
        <path d="M162 124v14" stroke="${P.earth}" stroke-width="3"/>
        ${label(106, 158, "Stufig · Tiefwurzler · Mull", "lbl tiny muted")}
      </g>
-     ${box(494, 52, 198, 172, P.red, "Ellenberg & Schäden", ["L, T, F, R, N (1–9)", "Lametta / Storchennest", "Wildverbiss entmischt", "Borkenkäferkalamität"])}
+     ${box(494, 52, 198, 172, P.red, "Ellenberg & Schäden", ["L, T, R, N 1–9 · F 1–12", "Lametta / Storchennest", "Wildverbiss entmischt", "Borkenkäferkalamität"])}
      ${labelBand(64, 244, 174, "Risiko Monokultur", P.earth)}
      ${labelBand(278, 244, 182, "Stabiler Mischwald", P.green)}
      ${labelBand(498, 244, 184, "Schadensursachen", P.red)}`,

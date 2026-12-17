@@ -278,3 +278,21 @@ describe("ZAM cell contract", () => {
     expect(items.some((item) => "replaces" in item)).toBe(false);
   });
 });
+
+it("uses a complete, consistent set of pairwise sequence distances", () => {
+  const task = lessonById.get("bb13-molekulare-stammbaeume")!.tasks[2];
+  const distances = new Map<string, number>();
+  for (const [, a, b, count] of task.prompt.matchAll(/([A-D])–([A-D]) (\d+)/g)) {
+    distances.set(a + b, Number(count));
+    distances.set(b + a, Number(count));
+  }
+  expect(distances.size).toBe(12);
+  for (const [pair, direct] of distances) {
+    for (const via of "ABCD") {
+      if (pair.includes(via)) continue;
+      expect(direct).toBeLessThanOrEqual(
+        distances.get(pair[0] + via)! + distances.get(via + pair[1])!,
+      );
+    }
+  }
+});
