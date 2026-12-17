@@ -1,0 +1,1670 @@
+[
+	{
+		"id": "efos13-listening-varieties",
+		"stage": "skills",
+		"title": "Implicit intentions in varied Englishes",
+		"skill": "Komplexe authentische Sprachäußerungen und Gespräche in gängigen Standardvarietäten unter realistischen Bedingungen verstehen und implizite Sprechabsichten erfassen.",
+		"bindings": [
+			"1.1"
+		],
+		"listening": true,
+		"accent": "en-AU",
+		"sourceIds": [
+			"lehrplan",
+			"abs-au",
+			"bbc-news"
+		],
+		"paragraphs": [
+			"In der dreizehnten Jahrgangsstufe begegnen dir Gespräche und Diskussionen, die nicht sauber gegliedert sind: Sprecher unterbrechen sich, nutzen regionale Standardvarietäten wie australisches, britisches oder amerikanisches Englisch und reden bei Nebengeräuschen in normalem Tempo.",
+			"Besonders wichtig sind implizite Sprechabsichten. Wer eine Maßnahme vorsichtig lobt und sofort auf die ungedeckten Kosten verweist, stimmt nicht zu, sondern äußert höfliche Skepsis. Achte auf Pausen, Einschränkungen (though, to be fair, on paper) und Themenwechsel.",
+			"Notiere beim ersten Hören zuerst Thema, Sprecherrolle und Haltung; markiere unverständliche Stellen, ohne den Faden zu verlieren, und prüfe beim zweiten Durchgang, welches Ziel der Beitrag verfolgt."
+		],
+		"material": "Look, on paper the coastal transit corridor sounds great, especially for commuters coming in from the outer suburbs — sorry about the tram bell outside. To be fair, the planners did consult regional councils last winter. What worries me, though, is that the funding model assumes fare growth every single year while maintenance costs keep climbing. Nobody in this room wants fewer buses, right? Still, if we sign off before seeing the independent audit, we are basically handing the next council a blank cheque. Maybe we should pause the launch for six weeks and put the numbers on the table first.",
+		"materialLabel": "Originales Hörskript, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What is the speaker’s implicit intention?",
+			"answer": "To delay approval until the financial audit is published.",
+			"wrong": [
+				"To cancel every regional bus route permanently.",
+				"To praise the funding model as complete and reliable."
+			],
+			"explanation": "Trotz höflicher Einleitung (on paper, to be fair) warnt der Sprecher vor fehlenden Zahlen und schlägt einen Aufschub vor."
+		},
+		"takeaway": "Implizite Sprechabsichten erkennst du an Einschränkungen, Ironie- oder Kontrastsignalen und dem konkreten Vorschlag am Ende, nicht allein an der höflichen Eröffnung.",
+		"practice": [
+			{
+				"prompt": "The phrase on paper signals a contrast between theory and ___.",
+				"answers": [
+					"reality",
+					"practice"
+				],
+				"feedback": "On paper deutet an, dass der Plan in der Theorie gut klingt, in der Praxis aber Schwächen hat."
+			},
+			{
+				"prompt": "Before approving the launch, the speaker wants to see the independent ___.",
+				"answers": [
+					"audit"
+				],
+				"feedback": "Der Sprecher fordert zuerst die unabhängige Prüfung der Finanzzahlen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Summarise in three to four sentences the speaker’s main concern, one concession he makes and the action he proposes.",
+				"model": "The speaker concedes that the coastal transit corridor looks attractive for suburban commuters and that planners consulted regional councils. However, he is concerned that the funding model relies on rising fares while maintenance costs increase. He warns against signing off without reliable figures and proposes delaying the launch for six weeks until an independent audit is published.",
+				"criteria": [
+					"Das Zugeständnis des Sprechers ist klar vom Haupteinwand getrennt.",
+					"Die implizite Skepsis gegenüber dem Finanzierungsmodell wird benannt.",
+					"Der konkrete Gegenvorschlag (Aufschub und Prüfung) steht vollständig in eigenen Worten."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a brief listener note for a fellow student explaining how to spot implicit disagreement in fast, unstructured debates.",
+				"model": "In fast debates, speakers rarely begin with a blunt refusal. Listen first for framing phrases such as on paper or to be fair, which often introduce a polite concession before the actual objection. Second, ignore brief background noise and mark missed words instead of stopping. Third, pay close attention to hedging words like though or still and to the concrete action requested at the end, because that usually reveals the speaker’s real intention.",
+				"criteria": [
+					"Konkrete sprachliche Signale für impliziten Widerspruch sind genannt.",
+					"Der Umgang mit Tempo oder Störgeräuschen wird als Hörstrategie erklärt.",
+					"Die Notiz ist klar gegliedert und für eine Mitschülerin unmittelbar nutzbar."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Wie entschlüsselst du implizite Sprechabsichten?",
+				"pieces": [
+					{
+						"id": "concession",
+						"label": "Concession",
+						"note": "Höfliche Zugeständnisse (on paper, to be fair) öffnen das Gespräch, zeigen aber noch keine Zustimmung."
+					},
+					{
+						"id": "pivot",
+						"label": "Contrast pivot",
+						"note": "Signale wie though, still oder what worries me leiten den eigentlichen Einwand ein."
+					},
+					{
+						"id": "proposal",
+						"label": "Hidden goal",
+						"note": "Die gewünschte Handlung am Ende zeigt, was der Sprecher wirklich erreichen will."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "concession",
+					"label": "Which element explains why the speaker starts with on paper and to be fair?",
+					"explanation": "Das Zugeständnis baut Kooperationsbereitschaft auf, bevor der Einwand folgt."
+				},
+				{
+					"answer": "pivot",
+					"label": "Where does the speaker’s stance actually turn?",
+					"explanation": "Erst nach dem Kontrastsignal (though, still) wird die eigentliche Kritik sichtbar."
+				},
+				{
+					"answer": "proposal",
+					"label": "Which clue confirms the speaker’s real intention?",
+					"explanation": "Der Vorschlag einer sechswöchigen Pause macht die Sprechabsicht eindeutig."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos13-listening-speech-film",
+		"stage": "skills",
+		"title": "Speeches, documentaries and film cues",
+		"skill": "Komplexen Hör- und Hörsehtexten wie Reden, Dokumentationen und Spielfilmen Global- und Detailinformationen entnehmen und implizite Stimmungen, Standpunkte und Einstellungen analysieren.",
+		"bindings": [
+			"1.1"
+		],
+		"listening": true,
+		"accent": "en-GB",
+		"sourceIds": [
+			"lehrplan",
+			"bbc-news",
+			"gov-uk"
+		],
+		"paragraphs": [
+			"In Reden, Dokumentationen und Spielfilmen entsteht Bedeutung nicht allein über den Wortlaut. Kameraperspektive, Schnittfolge, Musik, Sprechpausen und soziokulturelle Anspielungen steuern, wie glaubwürdig oder angespannt eine Figur wirkt.",
+			"Trenne bei der Analyse konsequent zwei Schritte: Erfasse zuerst Globalthema und belegbare Details aus dem gesprochenen Text. Untersuche danach, wie audiovisuelle Mittel Stimmung, Haltung und unausgesprochene Zweifel verstärken oder unterlaufen.",
+			"Gerade Dokumentationen nutzen oft Kontraste zwischen einem optimistischen Redebeitrag und einem Schnitt auf leere Räume oder zögernde Gesichter. Solche Gegensätze liefern dir belegbare Hinweise auf die Perspektive der Regie."
+		],
+		"material": "Narrator (calm, measured): In her keynote address, the minister promises that every coastal town will feel the benefits of the green port within three years. Cut to a close-up of a dockworker in a quiet canteen; he looks down at his tea, saying nothing while the speech continues over a small radio. Minister (voice-over, upbeat): Together, we are turning old industry into shared prosperity. Ambient sound rises: rain taps against the canteen window, and the dockworker finally folds a printed retraining leaflet in half and slips it into his pocket.",
+		"materialLabel": "Originales Hörskript, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "How does the documentary sequence create doubt about the minister’s promise?",
+			"answer": "By contrasting her upbeat speech with the silent dockworker and the folded leaflet.",
+			"wrong": [
+				"By having the narrator openly accuse the minister of lying.",
+				"By replacing the minister’s voice with cheerful orchestral music."
+			],
+			"explanation": "Die Skepsis wird implizit über Schnitt, Nahaufnahme und Tonspur erzeugt, nicht durch eine offene Behauptung."
+		},
+		"takeaway": "Analysiere Hörsehtexte immer im Zusammenspiel von Wortlaut, Bildausschnitt, Schnitt und Tonspur — Widersprüche zwischen Bild und Ton zeigen oft die eigentliche Haltung.",
+		"practice": [
+			{
+				"prompt": "The minister’s speech is heard as a ___ while the camera stays in the canteen.",
+				"answers": [
+					"voice-over",
+					"voiceover"
+				],
+				"feedback": "Der Off-Ton (voice-over) verbindet zwei gegensätzliche Räume."
+			},
+			{
+				"prompt": "The dockworker’s silence and gesture convey ___ without a single spoken word.",
+				"answers": [
+					"doubt",
+					"scepticism",
+					"skepticism"
+				],
+				"feedback": "Mimik und Geste vermitteln impliziten Zweifel an dem Versprechen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Analyse in four sentences how speech, camera and sound work together to convey the dockworker’s attitude.",
+				"model": "While the minister promises shared prosperity in an upbeat voice-over, the camera cuts to a close-up of a silent dockworker in a quiet canteen. His downward gaze and the slow gesture of folding the retraining leaflet suggest quiet scepticism rather than enthusiasm. The rising sound of rain reinforces the sombre atmosphere and isolates his experience from the official speech. Together, image, edit and sound imply a gap between political promises and local reality.",
+				"criteria": [
+					"Wortlaut der Rede und visuelle bzw. akustische Mittel sind konkret aufeinander bezogen.",
+					"Die implizite Stimmung und Haltung der Figur werden aus Belegen abgeleitet.",
+					"Fachbegriffe wie close-up, cut oder voice-over werden funktional verwendet."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Outline a short viewing guide for a film club showing how to evaluate bias in a political documentary.",
+				"model": "First, note the documentary’s main claim and check which facts are verified by named sources. Second, watch the editing: notice whether one speaker is framed in bright, wide shots while a critic appears only in brief close-ups or dim rooms. Third, listen to the soundtrack and ambient noise, because sombre music or sudden silence can steer emotional judgement without adding evidence. Finally, ask which perspective is missing from the screen.",
+				"criteria": [
+					"Bild-, Schnitt- und Tonebene werden als prüfbare Beobachtungspunkte genannt.",
+					"Emotionale Lenkung wird klar von überprüfbaren Fakten unterschieden.",
+					"Der Leitfaden formuliert konkrete Fragen für die eigene Filmbetrachtung."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "scene",
+				"id": "film-camera"
+			},
+			"goals": [
+				{
+					"answer": "edit",
+					"label": "Which device juxtaposes the upbeat keynote with the quiet canteen?",
+					"explanation": "Der Schnitt stellt politische Rede und Alltagsraum unmittelbar gegeneinander."
+				},
+				{
+					"answer": "closeup",
+					"label": "Which framing highlights the dockworker’s downward gaze and hesitation?",
+					"explanation": "Die Nahaufnahme macht stille Skepsis über Mimik und Blickrichtung sichtbar."
+				},
+				{
+					"answer": "sound",
+					"label": "Which layer pairs the radio voice-over with the tapping rain?",
+					"explanation": "Die Tonspur verbindet Off-Stimme und Umgebungsgeräusch zu einem Stimmungsbruch."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos13-listening-stance",
+		"stage": "skills",
+		"title": "Read implied attitudes in debate",
+		"skill": "In kontroversen Gesprächen und Podiumsdiskussionen explizite Argumente von impliziten Einstellungen, Ironie und rhetorischer Abgrenzung unterscheiden.",
+		"bindings": [
+			"1.1"
+		],
+		"listening": true,
+		"accent": "en-US",
+		"sourceIds": [
+			"lehrplan",
+			"usa-gov",
+			"bbc-news"
+		],
+		"paragraphs": [
+			"In amerikanischen oder internationalen Podiumsdiskussionen werden Konflikte selten als bloßes Ja oder Nein ausgetragen. Teilnehmende nutzen höfliche Distanzierung (with respect), Umdeutungen (re-framing) oder rhetorische Fragen, um ihre Position zu stärken.",
+			"Um die Standpunkte sicher zu erfassen, trennst du beim Hören drei Ebenen: Welche Sachbehauptung macht die Person, welches Werteprinzip ruft sie auf, und wie reagiert sie auf die Gegenseite — zustimmend, ausweichend oder abwertend?",
+			"Soziokulturelles Orientierungswissen hilft dabei, Anspielungen auf Verfassungsrechte, lokale Zuständigkeiten oder öffentliche Finanzierung richtig einzuordnen, ohne eigene Vermutungen als Fakt auszugeben."
+		],
+		"material": "Moderator: Dr Ortiz, critics argue that facial recognition in transit hubs protects commuters. What is your response? Dr Ortiz: With respect, calling every camera a safety tool skips the real question. Nobody opposes safer stations. What I question is why a public agency would deploy biometric tracking before publishing accuracy rates across all demographic groups. If a system misidentifies one group far more often than another, it does not distribute safety — it redistributes risk. Until independent testing is mandatory, convenience cannot outweigh civil liberties.",
+		"materialLabel": "Originales Hörskript, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "How does Dr Ortiz reframe the debate?",
+			"answer": "From general safety to equal accuracy and civil liberties.",
+			"wrong": [
+				"From public transit to private car ownership.",
+				"From accuracy rates to reducing ticket prices."
+			],
+			"explanation": "Sie weist die Gleichsetzung von Kamera und Sicherheit zurück und stellt Messgenauigkeit sowie Grundrechte ins Zentrum."
+		},
+		"takeaway": "Achte in Debatten auf das Reframing: Wer die Leitfrage verschiebt, bestimmt, welche Werte und Belege überhaupt als relevant gelten.",
+		"practice": [
+			{
+				"prompt": "Dr Ortiz uses the phrase with ___ to disagree firmly but politely.",
+				"answers": [
+					"respect"
+				],
+				"feedback": "With respect markiert höflichen, aber entschiedenen Widerspruch."
+			},
+			{
+				"prompt": "She argues that biased software does not distribute safety; it redistributes ___.",
+				"answers": [
+					"risk"
+				],
+				"feedback": "Der rhetorische Gegensatz (safety vs. risk) spitzt ihren Standpunkt zu."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Explain in four sentences Dr Ortiz’s stance, her core argument and the rhetorical contrast she uses.",
+				"model": "Dr Ortiz opposes deploying facial recognition in transit hubs without prior independent testing. She clarifies that she supports station safety in principle, but challenges the assumption that biometric cameras automatically deliver it. Her core argument is that unequal error rates across demographic groups place unfair burdens on specific commuters. By contrasting the distribution of safety with the redistribution of risk, she highlights the conflict between convenience and civil liberties.",
+				"criteria": [
+					"Der Standpunkt und das Kernargument zu fehlerhaften Erkennungsraten sind präzise wiedergegeben.",
+					"Die Abgrenzung von einer pauschalen Sicherheitsablehnung wird deutlich.",
+					"Der rhetorische Kontrast (safety vs. risk) wird in seiner Wirkung erklärt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Draft a follow-up question and a short counter-position from a transit manager responding to Dr Ortiz.",
+				"model": "Thank you for raising the accuracy issue, Dr Ortiz. We agree that independent audits must be published before full rollout. However, during major public events our staff face verified security threats where rapid identification can prevent harm. Would you support a narrowly scoped pilot project if the data were deleted automatically after twelve hours and overseen by an independent privacy board?",
+				"criteria": [
+					"Die Gegenposition greift das Kernargument der Vorrednerin direkt auf.",
+					"Ein eigenes sachliches Interesse und eine konkrete Schutzbedingung werden genannt.",
+					"Der Ton bleibt sachlich, flüssig und diskussionsgerecht."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Wie analysierst du einen Debattenbeitrag?",
+				"pieces": [
+					{
+						"id": "reframe",
+						"label": "Reframing",
+						"note": "Die Sprecherin weist die verengte Leitfrage zurück und definiert das Problem neu."
+					},
+					{
+						"id": "evidence",
+						"label": "Missing proof",
+						"note": "Sie zeigt eine konkrete Beleglücke auf: fehlende Genauigkeitsdaten nach Gruppen."
+					},
+					{
+						"id": "value",
+						"label": "Core value",
+						"note": "Am Ende benennt sie die Werteabwägung zwischen Bequemlichkeit und Grundrechten."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "value",
+					"label": "Which layer explains why civil liberties outweigh convenience for Dr Ortiz?",
+					"explanation": "Das Werteprinzip macht den moralischen Maßstab ihres Urteils transparent."
+				},
+				{
+					"answer": "reframe",
+					"label": "Which move rejects calling every camera simply a safety tool?",
+					"explanation": "Durch Reframing verhindert sie, dass Kritik an Technik als Ablehnung von Sicherheit gilt."
+				},
+				{
+					"answer": "evidence",
+					"label": "Which point challenges the agency with a testable demand?",
+					"explanation": "Die Forderung nach veröffentlichten Genauigkeitsraten verankert die Kritik an überprüfbaren Fakten."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos13-reading-nonfiction",
+		"stage": "skills",
+		"title": "Evaluate complex non-fiction as a source",
+		"skill": "Komplexe authentische Sachtexte zu abstrakten gesellschaftlichen Fragen selbständig inhaltlich und sprachlich erschließen und als Quelle für eigene Texte auswerten.",
+		"bindings": [
+			"1.1"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"un-global-issues",
+			"fullfact"
+		],
+		"paragraphs": [
+			"Anspruchsvolle Sachtexte — etwa Leitartikel, Policy Briefs oder wissenschaftsnahe Essays — verbinden Daten, Begriffsprägungen und wertende Sprache. Wer sie als Quelle für eigene Essays oder Präsentationen nutzt, darf Behauptung und Beleg nicht vermischen.",
+			"Prüfe beim Lesen gleichzeitig die inhaltliche und die sprachliche Ebene: Welche These trägt den Text, welche Belege stützen sie, und welche wertenden Verben oder Metaphern (erode, fuel, safeguard) lenken die Lesart?",
+			"Für deine eigene Auswertung notierst du nicht nur das Ergebnis eines Sachtexts, sondern auch seine Reichweite: Welchen Zeitraum, welche Gruppe und welche Gegenargumente berücksichtigt der Text — und welche lässt er aus?"
+		],
+		"material": "Policy briefs on urban housing often frame rising rents as an inevitable side effect of economic success. Yet comparative studies of mid-sized European cities paint a more nuanced picture. Where municipalities retained public land reserves and linked building permits to long-term affordability quotas, wage growth did not trigger widespread displacement. Conversely, cities that sold public housing to reduce short-term debt later faced acute shortages for nurses, teachers and apprentices. The contrast suggests that housing pressure is shaped less by market forces alone than by cumulative policy choices made over decades. Any credible reform must therefore evaluate both construction supply and ownership rules.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What does the author’s comparison primarily challenge?",
+			"answer": "The assumption that rising rents are an unavoidable result of growth.",
+			"wrong": [
+				"The view that municipal ownership policies have any effect on affordability.",
+				"The idea that building new homes contributes to overall housing supply."
+			],
+			"explanation": "Der Text widerlegt die Unvermeidbarkeitsthese, indem er unterschiedliche politische Entscheidungen gegenüberstellt."
+		},
+		"takeaway": "Ein komplexer Sachtext ist nur dann eine starke Quelle, wenn du These, Vergleichsbeleg, sprachliche Wertung und Geltungsgrenze sauber auseinanderhältst.",
+		"practice": [
+			{
+				"prompt": "The verb ___ indicates that the author is offering a cautious conclusion rather than absolute proof.",
+				"answers": [
+					"suggests"
+				],
+				"feedback": "Suggests markiert eine vorsichtig begründete Schlussfolgerung (hedging)."
+			},
+			{
+				"prompt": "Selling public housing to cut short-term debt later led to acute ___ for key workers.",
+				"answers": [
+					"shortages"
+				],
+				"feedback": "Der Text nennt akute Engpässe (shortages) als Langzeitfolge."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Extract the author’s main thesis, the comparative evidence and two linguistic signals that mark stance or contrast.",
+				"model": "The author argues that urban housing pressure results from long-term policy decisions rather than inevitable market forces alone. As evidence, the text contrasts European cities that preserved public land and affordability quotas with cities that sold public housing to reduce short-term debt and later experienced shortages for essential workers. Linguistically, yet and conversely structure the counter-argument, while suggests hedges the conclusion cautiously.",
+				"criteria": [
+					"Hauptthese und Vergleichsbeleg sind klar getrennt und richtig zusammengefasst.",
+					"Zwei konkrete sprachliche Signale (z. B. yet, conversely, suggests) sind mit Funktion genannt.",
+					"Die Darstellung nutzt eigene Formulierungen statt langer Kopien."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Explain in a short source evaluation (four to five sentences) how you would use this passage in an essay on social inequality and what additional data you would verify.",
+				"model": "This passage is useful in an essay on social inequality because it links housing access for key workers directly to municipal ownership policies rather than treating high rents as natural. However, the excerpt refers generally to comparative studies without naming specific cities, dates or statistical margins. Before citing it as firm evidence, I would locate the underlying municipal data, check whether construction costs differed between the cities and compare tenant-protection laws. That way the passage serves as an analytical framework rather than an unverified proof.",
+				"criteria": [
+					"Der inhaltliche Nutzen für das Thema soziale Ungleichheit wird begründet.",
+					"Konkrete Lücken des Auszugs (fehlende Städtenamen, Zahlen, Zeiträume) werden benannt.",
+					"Überprüfbare Zusatzquellen oder Prüffragen werden angegeben."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Drei Prüfsteine für komplexe Sachtexte",
+				"pieces": [
+					{
+						"id": "thesis",
+						"label": "Core thesis",
+						"note": "Die zentrale Behauptung richtet sich oft gegen eine verbreitete Vorannahme."
+					},
+					{
+						"id": "contrast",
+						"label": "Comparative proof",
+						"note": "Gegenbeispiele zeigen, welche Bedingungen unterschiedliche Ergebnisse hervorbringen."
+					},
+					{
+						"id": "language",
+						"label": "Stance signals",
+						"note": "Konnektoren (yet, conversely) und Hedging (suggests) zeigen Argumentationsrichtung und Sicherheit."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "contrast",
+					"label": "Which layer distinguishes cities with land reserves from cities that sold housing?",
+					"explanation": "Der Vergleich zweier Strategien liefert den inhaltlichen Beleg gegen die Unvermeidbarkeitsthese."
+				},
+				{
+					"answer": "language",
+					"label": "Which layer captures the role of yet, conversely and suggests?",
+					"explanation": "Sprachliche Signale strukturieren den Gegensatz und dosieren die Gewissheit."
+				},
+				{
+					"answer": "thesis",
+					"label": "Which layer sums up that housing pressure reflects cumulative policy choices?",
+					"explanation": "Die Kernthese bündelt die Deutung des Vergleichs."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos13-reading-literature",
+		"stage": "skills",
+		"title": "Analyse a complex literary passage",
+		"skill": "Anspruchsvolle literarische Texte selbständig nach Erzählperspektive, Bildsprache, Subtext und gesellschaftlicher Fragestellung erschließen.",
+		"bindings": [
+			"1.1"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"gutenberg",
+			"cambridge"
+		],
+		"paragraphs": [
+			"Literarische Texte in Jahrgangsstufe dreizehn stellen gesellschaftliche Konflikte — etwa Zugehörigkeit, Macht, Freiheit oder Generationenbrüche — nicht als Thesenliste dar, sondern über Figuren, Perspektiven und Leerstellen.",
+			"Eine präzise Analyse verbindet immer drei Fragen: Wer spricht oder beobachtet (Erzählperspektive), welche sprachlichen Bilder oder Symbole prägen die Szene (Bildsprache), und was bleibt unausgesprochen zwischen den Zeilen (Subtext)?",
+			"Vermeide reine Inhaltsangaben. Belege jede Deutung mit einer kurzen Textstelle und erkläre genau, welche Wirkung dieses Gestaltungsmittel auf Lesende ausübt."
+		],
+		"material": "Every Sunday, my grandfather polished the brass compass on the hallway shelf, though he had not boarded a ship in forty years. He always set the needle toward the kitchen window, as if north belonged wherever the kettle boiled. When I told him I had accepted a fellowship in Toronto, he did not look up from the cloth. Good cities have wide harbours, he murmured, and went on rubbing the glass until it shone like ice. Only later, when I noticed he had placed my spare house key beside the compass, did I understand that he was not resisting my departure; he was trying to map a way back.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What does the grandfather’s gesture with the spare key reveal?",
+			"answer": "His quiet wish for the narrator to remain connected to home.",
+			"wrong": [
+				"His anger that the narrator chose Toronto over a smaller town.",
+				"His belief that the compass is broken and needs repair."
+			],
+			"explanation": "Der Schlüssel neben dem Kompass verbindet Aufbruch und Rückkehr als leises Zeichen der Verbundenheit."
+		},
+		"takeaway": "Deute literarische Stellen nie bloß über das Gesagte: Erzählperspektive, wiederkehrende Symbole und stumme Handlungen tragen oft den eigentlichen Konflikt.",
+		"practice": [
+			{
+				"prompt": "The passage uses a first-person ___ who only grasps the gesture in hindsight.",
+				"answers": [
+					"narrator"
+				],
+				"feedback": "Der Ich-Erzähler deutet das Verhalten des Großvaters erst rückblickend."
+			},
+			{
+				"prompt": "The brass ___ functions as a recurring symbol of orientation and belonging.",
+				"answers": [
+					"compass"
+				],
+				"feedback": "Der Kompass verknüpft Aufbruch in die Ferne mit dem Wunsch nach Orientierung."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Analyse in four to five sentences how narrative perspective, the compass symbol and subtext express the relationship between the two generations.",
+				"model": "The passage is told from a retrospective first-person perspective, which allows the narrator to misread the grandfather’s silence at first and uncover its emotional meaning later. The brass compass operates as a central symbol: originally linked to sea travel, it is redirected toward the kitchen window, merging migration with domestic belonging. The simile shone like ice initially suggests emotional distance when the grandfather does not look up. Through the subtext of placing the spare key beside the compass, however, his restraint reveals quiet acceptance and a hope for return.",
+				"criteria": [
+					"Die rückblickende Ich-Perspektive wird in ihrer Wirkung erklärt.",
+					"Kompass, Vergleich (like ice) und Schlüssel werden als Bild- bzw. Symbolebene gedeutet.",
+					"Der Unterschied zwischen anfänglicher Distanz und Subtext ist textnah belegt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Discuss in five sentences how this short excerpt illustrates a broader theme of migration and family loyalty.",
+				"model": "Rather than staging an open argument about leaving home, the excerpt portrays migration as a quiet negotiation between mobility and roots. The grandfather’s past at sea links his own history to the narrator’s academic move to Toronto, suggesting that movement across borders can echo across generations. At the same time, redirecting the compass toward the kitchen shows that home is defined through everyday care rather than fixed geography. By leaving the spare key without demanding promises, the older generation respects the narrator’s independence while keeping belonging open. Literature thus captures emotional tensions that statistical migration reports cannot measure.",
+				"criteria": [
+					"Die Textstelle wird überzeugend mit dem Themenfeld Migration und Generationen verbunden.",
+					"Konkrete Motive aus dem Auszug stützen die übergeordnete Deutung.",
+					"Die Argumentation zeigt, was literarische Darstellung gegenüber Sachtexten leistet."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "scene",
+				"id": "literary-lens"
+			},
+			"goals": [
+				{
+					"answer": "perspective",
+					"label": "Which layer explains why the narrator understands the grandfather only afterwards?",
+					"explanation": "Die rückblickende Ich-Perspektive baut den Erkenntnisprozess schrittweise auf."
+				},
+				{
+					"answer": "subtext",
+					"label": "Which layer captures the meaning behind not looking up and placing the spare key?",
+					"explanation": "Der Subtext zeigt Zuwendung und Sorge, ohne dass sie direkt ausgesprochen werden."
+				},
+				{
+					"answer": "imagery",
+					"label": "Which layer links the brass compass and the glass shining like ice?",
+					"explanation": "Symbolik und Vergleich verdichten Orientierung, Distanz und Zugehörigkeit."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos13-speaking-spontaneous",
+		"stage": "skills",
+		"title": "Speak fluently on political and social issues",
+		"skill": "Komplexe Kommunikationssituationen zu sozioökonomischen und politischen Themen spontan, fließend und flexibel im gesellschaftlichen und beruflichen Leben bewältigen.",
+		"bindings": [
+			"1.1"
+		],
+		"speaking": true,
+		"sourceIds": [
+			"lehrplan",
+			"cambridge",
+			"un-global-issues"
+		],
+		"paragraphs": [
+			"Flüssiges spontanes Sprechen auf Oberstufenniveau heißt nicht, fehlerfrei wie ein abgelesener Text zu klingen. Entscheidend ist, dass du komplexe gesellschaftliche oder berufliche Fragen sofort aufgreifst, klar strukturierst und flexibel auf Rückfragen reagierst.",
+			"Eine bewährte Dreischritt-Struktur gibt dir Sicherheit ohne Auswendiglernen: Benenne zuerst deine Kernthese in einem Satz, stütze sie mit einem konkreten sozioökonomischen Beispiel und öffne den Blick auf eine Folge oder Gegenfrage.",
+			"Steuere dein Register situativ: In einer Podiumsrunde oder einem Bewerbungsgespräch nutzt du präzise Übergänge (From an economic perspective, That raises a related point), im informellen Austausch direkte, aber klare Formulierungen."
+		],
+		"material": "Prompt card for a spontaneous two-minute response at a youth forum: Your town is debating whether to make local public transport free for all residents by raising municipal parking fees. A business owner fears fewer shoppers in the centre, while apprentices argue that high bus fares limit job mobility. Respond spontaneously as a student representative: state your position clearly, weigh both interests and suggest a practical compromise.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which opening best supports fluent, structured spontaneous speaking?",
+			"answer": "I support lower fares for commuters, provided we protect small shops through a phased trial.",
+			"wrong": [
+				"Public transport is a very big topic with many things that people talk about everywhere.",
+				"I will now recite thirty historical dates about railways before answering your question."
+			],
+			"explanation": "Eine klare Kernthese mit Bedingung gibt sofort Orientierung und trägt den weiteren Redebeitrag."
+		},
+		"takeaway": "Spontane Flüssigkeit entsteht durch klare Denkstruktur (Position — Beleg — Abwägung) und flexible Überleitungen, nicht durch auswendig gelernte Sätze.",
+		"practice": [
+			{
+				"prompt": "A strong spontaneous contribution links a clear ___ to a concrete example.",
+				"answers": [
+					"position",
+					"stance",
+					"thesis"
+				],
+				"feedback": "Eine erkennbare Position gibt deinem Redebeitrag sofort Richtung."
+			},
+			{
+				"prompt": "To bridge two conflicting interests, propose a practical ___.",
+				"answers": [
+					"compromise"
+				],
+				"feedback": "Ein praxisnaher Kompromiss zeigt Flexibilität im Gespräch."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Speak aloud for 90 seconds on the youth-forum prompt and write down your key speaking notes (stance, example, compromise).",
+				"model": "Stance: Affordable transit is essential for apprentices and students who cannot afford a car. Weighing interests: Local shop owners understandably worry about sudden parking increases driving away rural customers. Example and compromise: Instead of a sharp overnight fee hike, the town could run a twelve-month pilot offering free off-peak buses funded by modest central parking charges while keeping short-stay delivery bays free. Closing question: Measuring footfall after six months would give both sides objective data.",
+				"criteria": [
+					"Eine klare Position für das Jugendforum ist direkt zu Beginn formuliert.",
+					"Beide Interessen (Handel und Auszubildende) werden differenziert abgewogen.",
+					"Ein konkreter, überprüfbarer Kompromiss schließt den Beitrag ab."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Prepare a spontaneous 60-second response to an unexpected follow-up question from the business owner: Why should rural drivers pay for buses they never use?",
+				"model": "That is a fair challenge, because rural drivers often lack frequent bus lines today. However, parking fees do not only pay for urban buses; they reduce congestion at peak hours and free up road space for people who genuinely depend on their cars. If part of the revenue funds park-and-ride hubs at the town edge, rural commuters also gain faster access to the centre without paying inner-city rates.",
+				"criteria": [
+					"Der Einwand wird zunächst fair anerkannt statt abgetan.",
+					"Die Antwort verknüpft das Anliegen der Pendler mit einem konkreten Gegennutzen.",
+					"Der Stil bleibt spontan sprechbar, präzise und adressatengerecht."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Dreischritt für flüssiges spontanes Sprechen",
+				"pieces": [
+					{
+						"id": "stance",
+						"label": "Clear stance",
+						"note": "Starte mit einer klaren Kernaussage statt mit leeren Füllsätzen."
+					},
+					{
+						"id": "weigh",
+						"label": "Weigh interests",
+						"note": "Greife eine Gegenposition fair auf und nenne ein greifbares Beispiel."
+					},
+					{
+						"id": "bridge",
+						"label": "Actionable bridge",
+						"note": "Schließe mit einem Kompromiss oder einer prüfbaren Frage ab."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "weigh",
+					"label": "Which step shows you understood the shop owners’ fear about rural customers?",
+					"explanation": "Das faire Aufgreifen von Gegeninteressen verhindert einseitige Monologe."
+				},
+				{
+					"answer": "bridge",
+					"label": "Which step introduces the twelve-month pilot with measurable footfall data?",
+					"explanation": "Der praxisnahe Vorschlag überführt den Streit in eine gemeinsame Lösung."
+				},
+				{
+					"answer": "stance",
+					"label": "Which step anchors your response right at the opening?",
+					"explanation": "Eine klare Eingangsposition sorgt sofort für Orientierung und Redefluss."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos13-speaking-literary-debate",
+		"stage": "skills",
+		"title": "Argue in socioeconomic and literary debates",
+		"skill": "Aktiv an Gesprächen und Diskussionen zu sozioökonomischen, politischen und literarischen Fragestellungen teilnehmen und klar strukturiert sowie überzeugend argumentieren.",
+		"bindings": [
+			"1.1"
+		],
+		"speaking": true,
+		"sourceIds": [
+			"lehrplan",
+			"gutenberg",
+			"un-human-rights"
+		],
+		"paragraphs": [
+			"In der Oberstufendiskussion zählt nicht, wer am lautesten spricht, sondern wer an Vorredner anknüpft, Argumente logisch aufbaut und Behauptungen belegt — sowohl in politischen Debatten als auch im Literaturgespräch über eine Ganzschrift.",
+			"Im Literaturgespräch gelten dieselben Regeln der Belegpflicht wie in einer politischen Debatte: Wer eine Romanfigur als moralisch mutig oder opportunistisch beurteilt, stützt dieses Urteil auf konkrete Entscheidungen, Dialogstellen oder Entwicklungen der Figur.",
+			"Nutze aktive Gesprächsstrategien: greife einen Punkt kurz auf (Building on what Maya said), benenne einen Widerspruch sachlich (I see that differently because …) und lenke bei Abschweifungen zur Leitfrage zurück."
+		],
+		"material": "Seminar debate on a dystopian novel studied in class: In chapter nine, Elena discovers that the city’s health algorithm quietly lowers priority for older workers. Instead of leaking the file to the press immediately, she stays inside the agency for two months to collect proof of who authorised the change. Speaker A argues that Elena acted responsibly because an unverified leak would have been dismissed. Speaker B counters that staying silent for two months made her complicit in ongoing harm.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which contribution advances the seminar debate most effectively?",
+			"answer": "Testing both motives against Elena’s power inside the agency and the harm caused during those two months.",
+			"wrong": [
+				"Repeating Speaker A’s sentence louder without mentioning Speaker B.",
+				"Changing the subject to whether the novel’s cover looks attractive."
+			],
+			"explanation": "Eine überzeugende Debattenmeldung verknüpft beide Positionen über prüfbare Kriterien aus dem Text."
+		},
+		"takeaway": "Überzeugendes Diskutieren verbindet Vorredner-Bezug, klares Kriterium und Text- oder Sachbeleg — in politischen wie in literarischen Streitfragen.",
+		"practice": [
+			{
+				"prompt": "Speaker B claims that Elena’s two-month silence made her ___ in the harm.",
+				"answers": [
+					"complicit"
+				],
+				"feedback": "Complicit bezeichnet Mitschuld durch schweigendes Mittragen."
+			},
+			{
+				"prompt": "In a literary debate, every moral judgement needs a concrete ___ from the text.",
+				"answers": [
+					"evidence",
+					"proof",
+					"example"
+				],
+				"feedback": "Ohne konkreten Textbeleg bleibt ein Urteil bloße Behauptung."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Speak aloud your own 90-second contribution to the seminar debate on Elena’s choice and write down your structured speaking notes.",
+				"model": "Building on both points, I think Elena’s decision sits in a genuine ethical dilemma rather than simple heroism or guilt. Speaker A is right that an unsupported accusation could have allowed the agency to deny everything and silence her permanently. At the same time, Speaker B highlights a real cost: older workers were disadvantaged during those two months. What tips the balance for me is whether Elena had a safe external channel earlier; if none existed, gathering watertight proof was a strategic risk aimed at stopping the policy permanently.",
+				"criteria": [
+					"Beide Vorredner werden ausdrücklich aufgegriffen und eingeordnet.",
+					"Ein eigenes Abwägungskriterium (z. B. Durchschlagskraft vs. laufender Schaden) wird genannt.",
+					"Die Stellungnahme bleibt eng an der literarischen Konfliktsituation."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Connect Elena’s fictional dilemma to a real-world whistleblowing debate in four to five sentences for a plenary discussion.",
+				"model": "Elena’s dilemma mirrors modern whistleblowing debates in public institutions and technology firms. Employees who witness harmful practices often face a choice between immediate disclosure, which risks legal retaliation and weak evidence, and delayed reporting, which prolongs harm to the public. Legal protection frameworks such as independent reporting offices exist precisely to narrow that gap. Discussing the novel therefore helps us ask not only what individuals ought to risk, but what institutional safeguards society must provide.",
+				"criteria": [
+					"Der Transfer von der Romanfigur zur gesellschaftlichen Whistleblowing-Debatte ist schlüssig.",
+					"Individuelle Verantwortung und institutionelle Schutzmechanismen werden unterschieden.",
+					"Die Sprache passt zu einer strukturierten Plenumsdiskussion."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Zwei Positionen und ein tragfähiges Urteil",
+				"pieces": [
+					{
+						"id": "impact",
+						"label": "Strategic proof",
+						"note": "Speaker A betont die Wirksamkeit: Nur belastbare Beweise zwingen die Behörde zum Einlenken."
+					},
+					{
+						"id": "harm",
+						"label": "Ongoing harm",
+						"note": "Speaker B betont die unmittelbaren Folgen: Zwei Monate Schweigen schaden Betroffenen."
+					},
+					{
+						"id": "criterion",
+						"label": "Weighing rule",
+						"note": "Ein klares Abwägungskriterium (z. B. Alternativen und Schutzwege) ermöglicht ein begründetes Urteil."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "impact",
+					"label": "Which perspective warns that an unverified leak would be dismissed?",
+					"explanation": "Speaker A argumentiert folgenorientiert mit der Beweislast gegenüber mächtigen Institutionen."
+				},
+				{
+					"answer": "harm",
+					"label": "Which perspective focuses on older workers disadvantaged during the two-month wait?",
+					"explanation": "Speaker B macht die unmittelbaren moralischen Kosten des Abwartens sichtbar."
+				},
+				{
+					"answer": "criterion",
+					"label": "Which element turns two opposing claims into a reasoned judgement?",
+					"explanation": "Erst ein offengelegtes Kriterium begründet, warum eine Seite schwerer wiegt."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos13-speaking-paraphrase",
+		"stage": "skills",
+		"title": "Bridge abstract gaps with paraphrase",
+		"skill": "Strategien der mündlichen und schriftlichen Sprachproduktion wie Umschreibung und Synonyme gezielt einsetzen, um abstrakte Sachverhalte ohne Stocken präzise zu vermitteln.",
+		"bindings": [
+			"1.1",
+			"4"
+		],
+		"speaking": true,
+		"sourceIds": [
+			"lehrplan",
+			"cambridge",
+			"unesco-ai-ethics"
+		],
+		"paragraphs": [
+			"Selbst sehr geübte Sprecher suchen bei abstrakten Themen wie Algorithmen-Ethik, Staatsverschuldung oder Verfassungsrecht gelegentlich nach einem einzelnen englischen Fachwort. Entscheidend ist, dass du nicht ins Deutsche wechselst oder abbrichst.",
+			"Gezielte Vermeidungs- und Produktionsstrategien halten deinen Gedankengang präzise: umschreibe über Oberbegriff plus Funktion (the legal rule that requires …), nutze ein treffendes Synonym oder grenze den Begriff über seinen Gegensatz ab.",
+			"Auch schriftlich hilft Paraphrasieren: Statt ein deutsches Wort wörtlich und falsch zu übersetzen (false friends wie actual statt current), erklärst du das gemeinte Konzept klar im englischen Fachregister."
+		],
+		"material": "During an oral exam on science and ethics, a candidate wants to express three German ideas in English but forgets the exact nouns: Verhältnismäßigkeit, Haftungspflicht and Meinungsvielfalt. Instead of pausing in silence, she uses clear functional paraphrases: keeping a state measure balanced against the seriousness of the risk; legal responsibility when an automated system causes damage; and a media landscape where competing viewpoints remain visible. Her examiner understands every point immediately because each paraphrase stays exact and formal.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Why did the candidate’s paraphrases succeed in the oral exam?",
+			"answer": "They captured the exact function of each abstract concept in formal English.",
+			"wrong": [
+				"They replaced abstract concepts with informal slang words.",
+				"They switched into German whenever a noun was missing."
+			],
+			"explanation": "Funktionale Umschreibungen im passenden Register sichern Verständlichkeit und Fachpräzision."
+		},
+		"takeaway": "Fehlt ein abstraktes Fachwort, umschreibe es über Oberbegriff, Funktion oder Gegensatz im Zielregister — niemals durch Abbruch oder falsche wörtliche Übersetzung.",
+		"practice": [
+			{
+				"prompt": "Legal responsibility for damage caused by a system paraphrases ___.",
+				"answers": [
+					"liability",
+					"accountability"
+				],
+				"feedback": "Liability oder accountability decken die rechtliche Haftung bzw. Verantwortlichkeit ab."
+			},
+			{
+				"prompt": "A landscape where competing viewpoints remain visible paraphrases media ___.",
+				"answers": [
+					"pluralism",
+					"diversity"
+				],
+				"feedback": "Media pluralism oder diversity beschreibt Meinungsvielfalt."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Say aloud and write clear English paraphrases (one sentence each) for three abstract terms without using German: Datenschutz, Generationengerechtigkeit and Chancengleichheit.",
+				"model": "1. Rules that limit how organisations collect, store and share personal information without consent (data protection). 2. Fairness across age groups so that today’s spending or environmental policies do not unfairly burden younger people (intergenerational justice). 3. Conditions under which a person’s social background does not determine their access to education or work (equal opportunity).",
+				"criteria": [
+					"Alle drei Begriffe sind ohne deutsche Wörter präzise und funktional umschrieben.",
+					"Jede Umschreibung nutzt ein abstraktes, prüfungsangemessenes Englisch.",
+					"Die Bedeutung bleibt eindeutig von verwandten Konzepten unterscheidbar."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Rewrite the following bumpy sentence with false friends into natural, formal English: The actual politics must control the concurrency of global firms to protect our sympathy for democracy.",
+				"model": "Current policymakers must regulate competition among multinational corporations to preserve public trust in democracy.",
+				"criteria": [
+					"Alle drei falschen Freunde (actual, concurrency, sympathy) sind sinngemäß korrigiert.",
+					"Der neue Satz klingt idiomatisch und präzise im politischen Register.",
+					"Die inhaltliche Aussage bleibt vollständig erhalten."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Drei Wege über eine Wortlücke",
+				"pieces": [
+					{
+						"id": "function",
+						"label": "Define function",
+						"note": "Nenne Oberbegriff und Zweck: a rule that requires …, a system designed to …"
+					},
+					{
+						"id": "synonym",
+						"label": "Close synonym",
+						"note": "Wähle ein registerpassendes Synonym statt eines umgangssprachlichen Notworts."
+					},
+					{
+						"id": "contrast",
+						"label": "Contrast frame",
+						"note": "Grenze den Begriff über seinen Gegensatz ab: fairness rather than privilege."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "contrast",
+					"label": "Which strategy clarifies a concept by stating what it opposes?",
+					"explanation": "Die Abgrenzung über den Gegensatz schärft abstrakte Wertbegriffe sofort."
+				},
+				{
+					"answer": "function",
+					"label": "Which strategy explains legal responsibility when a system causes harm?",
+					"explanation": "Über Oberbegriff und Funktion lässt sich fast jeder Fachbegriff präzise ersetzen."
+				},
+				{
+					"answer": "synonym",
+					"label": "Which strategy swaps a missing term for an equivalent formal word?",
+					"explanation": "Ein passendes Synonym im richtigen Register erhält Tempo und Präzision."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos13-writing-argument",
+		"stage": "skills",
+		"title": "Develop a nuanced argumentative essay",
+		"skill": "In längeren komplexen argumentativen Texten anspruchsvolle gesellschaftliche und politische Themen analysieren, diskutieren und den eigenen Standpunkt sprachlich geschickt verdeutlichen.",
+		"bindings": [
+			"1.1"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"un-human-rights",
+			"cambridge"
+		],
+		"paragraphs": [
+			"Ein gelungener Abitur-Essay in Klasse dreizehn reiht nicht bloß Pro- und Kontra-Punkte aneinander. Er entwickelt eine klare Leitfrage, gewichtet Gegenargumente fair und arbeitet schrittweise auf ein differenziertes Urteil hin.",
+			"Jeder Hauptabsatz erfüllt eine klare Aufgabe: Topic sentence (Kerngedanke), Explanation (Begründung), Evidence (konkretes Beispiel oder Vergleich) und Link (Rückbezug auf die Leitfrage). Wenn du ein Gegenargument aufnimmst, entkräfte oder begrenze es gezielt (concession plus refutation).",
+			"Sprachliche Mittel wie Kontrastkonnektoren (nonetheless, whereas), bewusste Hervorhebung und abwägende Verben (underestimate, safeguard, outweigh) machen deinen eigenen Standpunkt klar erkennbar, ohne in polemische Schlagworte abzurutschen."
+		],
+		"material": "Essay prompt: Should democratic states impose mandatory age verification across all social media platforms? Excerpt from a draft body paragraph: Critics rightly note that strict identity checks could discourage anonymous political speech, especially for whistleblowers and marginalised groups. Nevertheless, leaving minors exposed to predatory algorithms carries a tangible social cost that self-regulation has failed to curb. A workable compromise lies in privacy-preserving age tokens verified by independent third parties rather than platform-stored ID copies. In this way, states can protect young users without building a permanent surveillance trail.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Why is the draft paragraph persuasive?",
+			"answer": "It concedes a serious objection, weighs the risk and proposes a proportionate safeguard.",
+			"wrong": [
+				"It dismisses privacy concerns as irrelevant to democracy.",
+				"It lists five disconnected facts without a clear stance."
+			],
+			"explanation": "Zugeständnis, begründete Gegenabwägung und konkreter Lösungsansatz zeigen Urteilskraft."
+		},
+		"takeaway": "Starke argumentative Absätze nehmen die stärkste Gegenthese ernst, wägen Folgen begründet ab und lenken den Fokus sprachlich präzise zum eigenen Urteil.",
+		"practice": [
+			{
+				"prompt": "The connector ___ signals the shift from the concession to the writer’s counter-point.",
+				"answers": [
+					"nevertheless"
+				],
+				"feedback": "Nevertheless leitet nach dem Zugeständnis die eigene Gegenabwägung ein."
+			},
+			{
+				"prompt": "Privacy-preserving age tokens serve as a ___ between safety and anonymity.",
+				"answers": [
+					"compromise",
+					"safeguard"
+				],
+				"feedback": "Der Lösungsansatz vermittelt konkret zwischen Jugendschutz und Privatsphäre."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Write one cohesive body paragraph (five to six sentences) arguing for or against compulsory civic service after school, using a concession and a clear topic sentence.",
+				"model": "While compulsory civic service could strengthen cohesion across social groups, turning voluntary commitment into a legal obligation risks undermining its very purpose. Supporters argue that a shared year in hospitals, schools or environmental projects would expose young adults to realities outside their own background. However, forcing apprentices and students to postpone paid training places a disproportionate financial burden on lower-income families. Moreover, understaffed care institutions need permanent, well-paid professionals rather than rotating temporary labour. Offering well-funded, voluntary civic years with recognised credit for studies or apprenticeships would encourage broad participation without infringing on personal freedom.",
+				"criteria": [
+					"Ein klarer Topic Sentence führt die Hauptthese des Absatzes ein.",
+					"Ein relevantes Gegenargument wird fair zugestanden und begründet eingeschränkt.",
+					"Konnektoren und präzise Wortwahl verdeutlichen den eigenen Standpunkt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Draft a concise introduction and conclusion (three sentences each) framing an essay on whether digital voting should replace paper ballots.",
+				"model": "Introduction: As public services move online, many citizens ask whether elections should follow suit through digital voting. Proponents promise higher turnout and faster counts, whereas security experts warn against invisible manipulation at scale. Evaluating both accessibility and verifiability shows why online voting should remain a narrow supplement rather than a full replacement for paper ballots. Conclusion: Ultimately, democratic legitimacy depends not only on convenience, but on whether losing candidates and ordinary voters can audit the result themselves. Paper ballots are slower to process, yet their physical trail makes large-scale tampering vastly harder to hide. Strengthening postal voting and accessible polling stations therefore offers a safer path to higher participation.",
+				"criteria": [
+					"Die Einleitung eröffnet das Problem, spannt die Kontroverse auf und setzt eine klare These.",
+					"Der Schluss wiederholt nicht bloß die Einleitung, sondern zieht ein begründetes Gesamturteil.",
+					"Register und Stil sind durchgehend sachlich und abiturangemessen."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Bauplan eines überzeugenden Absatzes",
+				"pieces": [
+					{
+						"id": "concede",
+						"label": "Fair concession",
+						"note": "Erkenne das stärkste Gegenargument knapp an, um Glaubwürdigkeit aufzubauen."
+					},
+					{
+						"id": "refute",
+						"label": "Weighted turn",
+						"note": "Wäge Folgen ab und begründe mit Beleg, warum dein Kernkriterium schwerer wiegt."
+					},
+					{
+						"id": "resolve",
+						"label": "Nuanced solution",
+						"note": "Zeige einen verhältnismäßigen Ausweg oder ein geschärftes Teilurteil."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "resolve",
+					"label": "Which move introduces privacy-preserving age tokens?",
+					"explanation": "Der verhältnismäßige Lösungsansatz verhindert eine starre Alles-oder-nichts-Debatte."
+				},
+				{
+					"answer": "concede",
+					"label": "Which move acknowledges the risk to whistleblowers and anonymous speech?",
+					"explanation": "Das Zugeständnis zeigt, dass du die Gegenseite ernst nimmst."
+				},
+				{
+					"answer": "refute",
+					"label": "Which move argues that platform self-regulation failed to protect minors?",
+					"explanation": "Die begründete Gegenabwägung lenkt den Absatz zum eigenen Standpunkt."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos13-writing-discontinuous",
+		"stage": "skills",
+		"title": "Analyse cartoons, images and statistics",
+		"skill": "Hauptaussagen diskontinuierlicher Texte (Bilder, Statistiken, Karikaturen) zu einer konkreten Fragestellung erfassen, analysieren, bewerten und prägnant schriftlich darstellen.",
+		"bindings": [
+			"1.1",
+			"3"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"un-sdgs",
+			"fullfact"
+		],
+		"paragraphs": [
+			"Aufbauend auf E12 (begrenzte Interpretation einzelner Grafiken) begegnen dir Statistiken, Karikaturen und Pressefotos in Klasse dreizehn als Belege innerhalb komplexer gesellschaftlicher Fragestellungen. Deine Aufgabe ist niemals nur zu beschreiben, was zu sehen ist, sondern die Kernaussage gezielt für die Leitfrage auszuwerten.",
+			"Halte drei Schritte sauber auseinander: Erstens Beschreibung der wesentlichen Daten oder Bildelemente (describe), zweitens Analyse von Kontrasten, Symbolen oder Trends (analyse), drittens Bewertung von Aussagekraft, Verkürzung und blinden Flecken (evaluate).",
+			"Bei Statistiken prüfst du immer Bezugsgröße, Zeitraum und Achsenskalierung; bei Karikaturen untersuchst du Übertreibung, Ironie, Bildunterschrift und Zielgruppe. Beides kannst du anschließend als Baustein in einer größeren Argumentation nutzen."
+		],
+		"material": "Survey chart in a municipal report on civic trust (fictional data, 1,200 respondents aged 18–65): Share saying they trust local news reports to verify facts before publishing — Local public radio: 68%; Print regional paper: 54%; Short-video social feeds: 19%. Footnote: Respondents aged 18–24 used short-video feeds most often for daily news despite reporting the lowest trust in them.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which conclusion is genuinely supported by the chart and its footnote?",
+			"answer": "Younger respondents rely heavily on a news channel they largely distrust.",
+			"wrong": [
+				"Print newspapers are trusted more strongly than local public radio.",
+				"Younger respondents avoid short-video feeds because they distrust their fact-checking."
+			],
+			"explanation": "Die Kombination aus Balkenwerten und Fußnote belegt genau diese Spannung zwischen Nutzung und Vertrauen."
+		},
+		"takeaway": "Trenne bei Karikaturen und Statistiken Beschreibung, Analyse und kritische Bewertung — und prüfe immer Fußnoten, Bezugsgrößen und fehlende Variablen.",
+		"practice": [
+			{
+				"prompt": "Trust in local public radio (68%) is more than three times higher than trust in short-video ___ (19%).",
+				"answers": [
+					"feeds",
+					"social feeds"
+				],
+				"feedback": "Der Vergleich der Anteile macht das Gefälle sofort greifbar."
+			},
+			{
+				"prompt": "The footnote reveals a paradox between frequent daily ___ and low trust.",
+				"answers": [
+					"use",
+					"usage",
+					"consumption"
+				],
+				"feedback": "Hohe Nutzung bedeutet nicht automatisch hohes Vertrauen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Write a concise five-sentence analysis of the survey data addressing the question: Does frequent use of a news platform equal public trust?",
+				"model": "The fictional municipal survey of 1,200 adults compares public trust in fact-checking across three news channels. Local public radio achieves the highest rating at 68 per cent, followed by regional print newspapers at 54 per cent, whereas short-video social feeds trail far behind at just 19 per cent. Crucially, the footnote shows that 18-to-24-year-olds rely most heavily on short-video feeds for daily news despite trusting them least. This gap demonstrates that convenience and algorithmic reach drive everyday news habits far more strongly than perceived credibility. However, the chart does not reveal whether respondents verify stories elsewhere after seeing a short clip.",
+				"criteria": [
+					"Die zentralen Prozentwerte werden korrekt und gebündelt beschrieben.",
+					"Der Kontrast zwischen Nutzung und Vertrauen wird analytisch herausgearbeitet.",
+					"Eine sinnvolle Bewertung bzw. Datenlücke schließt den Text ab."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Suppose an editorial cartoon shows a voter drinking from a firehose labelled Breaking Feeds while an untouched library book sits behind a locked gate. Analyse its message and evaluate one limitation in five sentences.",
+				"model": "The cartoon depicts a voter overwhelmed by a high-pressure firehose labelled Breaking Feeds while a library book remains locked away in the background. Through visual exaggeration, the firehose symbolises relentless, unfiltered information streams that flood attention without leaving time for verification. Conversely, the locked book implies that slower, vetted knowledge is harder to access, perhaps due to paywalls or shrinking public funding. The cartoonist criticises an information culture that confuses speed with understanding. Yet the image simplifies the issue by portraying audiences as purely passive, ignoring readers who actively cross-check digital news with reliable sources.",
+				"criteria": [
+					"Zentrale Bildelemente und ihre symbolische Bedeutung werden präzise erklärt.",
+					"Die kritische Botschaft der Karikatur wird treffend zusammengefasst.",
+					"Eine differenzierte Bewertung benennt eine Vereinfachung oder Grenze der Darstellung."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "bars",
+				"caption": "Vertrauen in Faktenchecks nach Kanal (in %, fiktive Umfrage)",
+				"pieces": [
+					{
+						"id": "radio",
+						"label": "Public radio",
+						"value": 68,
+						"note": "68 % vertrauen dem lokalen Hörfunk — mehr als dreimal so viele wie Kurzvideo-Feeds."
+					},
+					{
+						"id": "print",
+						"label": "Regional print",
+						"value": 54,
+						"note": "54 % vertrauen der gedruckten Regionalzeitung; solide Mehrheit, aber unter dem Hörfunk."
+					},
+					{
+						"id": "feeds",
+						"label": "Short-video feeds",
+						"value": 19,
+						"note": "Nur 19 % vertrauen Kurzvideo-Feeds — trotz häufigster täglicher Nutzung bei Jüngeren."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "feeds",
+					"label": "Which channel illustrates the sharp gap between high youth usage and low trust?",
+					"explanation": "Die 19 % zeigen im Verbund mit der Fußnote, dass Reichweite kein Vertrauensbeweis ist."
+				},
+				{
+					"answer": "radio",
+					"label": "Which channel achieves the highest trust in fact-checking before publication?",
+					"explanation": "Mit 68 % führt der lokale Hörfunk die Befragung deutlich an."
+				},
+				{
+					"answer": "print",
+					"label": "Which channel sits just above half of all respondents?",
+					"explanation": "Die Regionalzeitung liegt bei 54 % und bildet die Mitte zwischen Hörfunk und Feeds."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos13-writing-inquiry",
+		"stage": "skills",
+		"title": "Write formal inquiries to international bodies",
+		"skill": "Nicht-literarische Schreibanlässe wie formelle Anfragen bei internationalen Organisationen unter Beachtung der Textsortenkonventionen situations- und adressatengerecht bewältigen.",
+		"bindings": [
+			"1.1"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"un-global-issues",
+			"unesco-ai-ethics"
+		],
+		"paragraphs": [
+			"Der Lehrplan nennt ausdrücklich Anfragen bei internationalen Organisationen als Beispiel für anspruchsvolle nicht-literarische Schreibanlässe. Solche Schreiben folgen klaren Konventionen: Betreffzeile, formelle Anrede, präzise Vorstellung deines Anliegens im ersten Satz und nummerierte oder klar gebündelte Fragen.",
+			"Verzichte auf Kurzformen (I’m, don’t), saloppe Wendungen und unklare Bitten wie Please send me everything about ethics. Eine internationale Stelle antwortet zuverlässiger, wenn du deinen Rahmen nennst (Seminararbeit, Schulprojekt, Abgabefrist) und konkret angibst, welche Dokumente oder Auskünfte du benötigst.",
+			"Schließe höflich, verbindlich und mit passender Grußformel ab: Dear Sir or Madam entspricht Yours faithfully; bei persönlicher Anrede (Dear Ms Patel) steht Yours sincerely."
+		],
+		"material": "Context: You are preparing a grade 13 seminar presentation on UNESCO’s Recommendation on the Ethics of Artificial Intelligence. You have already read the public summary, but you need two specific clarifications: whether updated classroom guidance exists for upper-secondary schools in Europe, and which open-access case studies illustrate ethical review boards in education. You are writing a formal email inquiry to the UNESCO Education and AI outreach desk.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which salutation and sign-off pair follows formal British convention when no recipient name is known?",
+			"answer": "Dear Sir or Madam — Yours faithfully",
+			"wrong": [
+				"Dear Sir or Madam — Best wishes",
+				"Hi UNESCO Team — Yours sincerely"
+			],
+			"explanation": "Bei unbekanntem Namen folgt auf Dear Sir or Madam im formellen Englisch Yours faithfully."
+		},
+		"takeaway": "Eine überzeugende formelle Anfrage nennt im ersten Satz den Zweck, stellt konkrete, beantwortbare Fragen und hält Anrede, Register und Grußformel konsistent.",
+		"practice": [
+			{
+				"prompt": "Formal letters avoid contractions and use full forms such as I would ___ your guidance.",
+				"answers": [
+					"appreciate"
+				],
+				"feedback": "I would appreciate … ist eine typische höflich-formelle Wendung."
+			},
+			{
+				"prompt": "When addressing Ms Patel by name, close the formal letter with Yours ___.",
+				"answers": [
+					"sincerely"
+				],
+				"feedback": "Bei namentlicher Anrede lautet die passende Schlussformel Yours sincerely."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Write the formal email inquiry to the UNESCO outreach desk (120–160 words) including a subject line, clear context, both specific questions and an appropriate closing.",
+				"model": "Subject: Inquiry regarding upper-secondary classroom materials on AI ethics\n\nDear Sir or Madam,\n\nI am a grade 13 student at a Bavarian Fachoberschule preparing a seminar presentation on the UNESCO Recommendation on the Ethics of Artificial Intelligence. Having studied the published overview, I am writing to request two specific pieces of information.\n\nFirst, could you let me know whether UNESCO currently offers updated teaching guidelines tailored to upper-secondary schools in Europe? Second, would you be able to direct me to open-access case studies illustrating how ethical review boards operate in educational settings?\n\nAs my presentation is scheduled for next month, I would greatly appreciate any links or references you can share. Thank you in advance for your time and assistance.\n\nYours faithfully,\nLukas Weber",
+				"criteria": [
+					"Betreff, formelle Anrede und passende Schlussformel (Yours faithfully) stimmen überein.",
+					"Rahmen, bereits genutzte Grundlage und beide konkreten Fragen sind klar benannt.",
+					"Das Register ist durchweg formell, höflich und frei von Kurzformen."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Draft a brief formal follow-up email to Ms Anna Patel at an international NGO politely confirming an online interview time and asking permission to quote her answers in your school dossier.",
+				"model": "Subject: Confirmation of interview and permission to quote\n\nDear Ms Patel,\n\nThank you very much for agreeing to speak with me regarding your organisation’s migration research. I am writing to confirm our online interview on Thursday, 14 January, at 15:00 CET.\n\nTo ensure accurate academic citation in my grade 13 dossier, I would like to ask whether I may quote your responses directly and verify any direct quotations with you prior to submission. Please let me know if you prefer your statements to be cited anonymously instead.\n\nI look forward to speaking with you.\n\nYours sincerely,\nLukas Weber",
+				"criteria": [
+					"Terminbestätigung und Frage nach Zitierfreigabe sind präzise formuliert.",
+					"Die persönliche Anrede korrespondiert korrekt mit Yours sincerely.",
+					"Der Ton wahrt wissenschaftspropädeutische Sorgfalt und professionelle Höflichkeit."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Aufbau einer formellen Anfrage",
+				"pieces": [
+					{
+						"id": "purpose",
+						"label": "Subject & purpose",
+						"note": "Betreff und erster Satz klären sofort, wer schreibt und worum es geht."
+					},
+					{
+						"id": "questions",
+						"label": "Specific requests",
+						"note": "Konkrete, abgegrenzte Fragen zeigen Vorbereitung und erleichtern eine präzise Antwort."
+					},
+					{
+						"id": "etiquette",
+						"label": "Formal closing",
+						"note": "Höfliche Dankformel, keine Kurzformen und stimmige Anrede-/Grußkombination."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "purpose",
+					"label": "Which part prevents your email from being ignored in a busy inbox?",
+					"explanation": "Ein präziser Betreff und ein klarer Anlasssatz schaffen sofortige Einordnung."
+				},
+				{
+					"answer": "etiquette",
+					"label": "Which part ensures Dear Sir or Madam matches Yours faithfully?",
+					"explanation": "Konsistente Konventionen prägen den professionellen Gesamteindruck."
+				},
+				{
+					"answer": "questions",
+					"label": "Which part replaces vague requests with two answerable points?",
+					"explanation": "Gezielte Einzelfragen zeigen, dass du öffentlich verfügbare Infos bereits gelesen hast."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos13-writing-role-biography",
+		"stage": "skills",
+		"title": "Compose a literary role biography",
+		"skill": "Literarische Schreibanlässe wie Rollenbiografien literarischer Figuren selbständig, textnah und psychologisch plausibel gestalten.",
+		"bindings": [
+			"1.1"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"gutenberg",
+			"cambridge"
+		],
+		"paragraphs": [
+			"Eine Rollenbiografie (role biography) ist ein im Lehrplan ausdrücklich genannter literarischer Schreibanlass. Du schlüpfst in die Ich-Perspektive einer Figur und verknüpfst belegte Fakten aus dem Text mit stimmigen inneren Beweggründen, Ängsten und Wendepunkten.",
+			"Kreatives Schreiben im Literaturunterricht heißt nicht, die Vorlage zu erfinden oder ihr zu widersprechen. Jede Ergänzung — etwa Kindheitserinnerungen, verschwiegene Zweifel oder Beziehungen — muss zu den Textbelegen, der Zeit und dem Sprachstil der Figur passen.",
+			"Eine überzeugende Rollenbiografie folgt oft einer inneren Entwicklungslinie: Herkunft und prägende Werte, ein zentraler Konflikt oder Bruch, und der gegenwärtige Blick der Figur auf ihre Entscheidungen."
+		],
+		"material": "Character brief from a modern drama excerpt: Samuel, aged 54, has worked for twenty-eight years as chief archivist of a coastal municipality. In Act II, the mayor orders him to reclassify flood-risk reports as internal drafts so investors will not withdraw from a harbour project. Samuel initially hesitates, recalling how his father lost a boatyard during the 1998 storm, yet fears losing his pension three years before retirement. Stage direction: Samuel locks the cabinet, then quietly makes a second copy before turning off the lamp.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What makes a literary role biography convincing?",
+			"answer": "It adopts the character’s voice while staying faithful to every clue in the text.",
+			"wrong": [
+				"It contradicts the drama by turning Samuel into a careless young tourist.",
+				"It lists biographical dates in the third person like a police report."
+			],
+			"explanation": "Rollenbiografien verbinden die Ich-Stimme der Figur mit strenger Texttreue."
+		},
+		"takeaway": "Gute Rollenbiografien sprechen glaubwürdig aus der Figur heraus, ankern in konkreten Textdetails und machen innere Konflikte über Erinnerungen und Wendepunkte spürbar.",
+		"practice": [
+			{
+				"prompt": "A role biography is written in the ___ person to capture the character’s inner voice.",
+				"answers": [
+					"first",
+					"1st"
+				],
+				"feedback": "Die Ich-Perspektive macht Haltung, Sprache und Zweifel der Figur unmittelbar erfahrbar."
+			},
+			{
+				"prompt": "Samuel’s quiet decision to make a second ___ reveals his lingering sense of duty.",
+				"answers": [
+					"copy"
+				],
+				"feedback": "Die Regieanweisung gibt einen entscheidenden psychologischen Hinweis."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Write Samuel’s role biography (130–170 words) in the first person, weaving in his twenty-eight years at the archive, the 1998 storm, his pension fear and the hidden copy.",
+				"model": "My name is Samuel, and for twenty-eight years I have kept the paper memory of this harbour town in order. People think archiving is dust and dates, yet every folder carries someone’s livelihood. I learned that in 1998, when the storm broke my father’s boatyard and everyone claimed nobody had seen the tide rising. Perhaps that is why I trusted ledgers more than speeches. Now I am fifty-four, three years away from a modest pension, and the mayor expects me to hide flood warnings under a softer label so investors stay calm. Part of me wanted to obey, lock the cabinet and walk home safely. Yet when I turned off the desk lamp tonight, my father’s face stayed in my mind. That is why a second copy now sits inside my coat — because silence has a price I cannot pay twice.",
+				"criteria": [
+					"Alle zentralen Textbelege (Dienstjahre, Sturm 1998, Rente, zweite Kopie) sind stimmig eingewoben.",
+					"Die Ich-Stimme klingt alters- und figurenangemessen ohne Brüche zur Vorlage.",
+					"Herkunft, Konflikt und Wendepunkt bilden eine nachvollziehbare Entwicklung."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Briefly explain in four sentences (in the third person, analytical register) two stylistic choices you made in Samuel’s role biography and how they connect to the stage direction.",
+				"model": "In the role biography, Samuel’s voice uses restrained, concrete imagery such as ledgers and paper memory to reflect his professional identity as a cautious archivist. Linking his father’s 1998 loss directly to the mayor’s demand explains why his hesitation is rooted in personal trauma rather than abstract politics. The shift from wanting to obey to hiding the second copy mirrors the exact tension in the stage direction where he both locks the cabinet and duplicates the file. This keeps creative interpretation firmly anchored in textual evidence.",
+				"criteria": [
+					"Zwei bewusste Gestaltungsentscheidungen (Stimme, Motiv, Aufbau) werden benannt.",
+					"Der Bezug zur Regieanweisung des Ausgangstexts wird ausdrücklich hergestellt.",
+					"Die Reflexion wechselt sauber ins analytische Register der dritten Person."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "timeline",
+				"caption": "Entwicklungslinie einer Rollenbiografie",
+				"pieces": [
+					{
+						"id": "roots",
+						"label": "Past & values",
+						"note": "Prägende Erfahrungen (Sturm 1998, 28 Jahre Archivarbeit) begründen die Grundhaltung."
+					},
+					{
+						"id": "crisis",
+						"label": "Present conflict",
+						"note": "Der Auftrag des Bürgermeisters bringt Sicherheit und Gewissen in direkten Widerspruch."
+					},
+					{
+						"id": "turn",
+						"label": "Revealing choice",
+						"note": "Die heimliche zweite Kopie zeigt, wohin die Figur sich trotz Angst bewegt."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "roots",
+					"label": "Which stage anchors Samuel’s respect for accurate flood records?",
+					"explanation": "Die Erinnerung an den Sturm 1998 macht seine Gewissenstreue psychologisch plausibel."
+				},
+				{
+					"answer": "crisis",
+					"label": "Which stage pits his pension security against public honesty?",
+					"explanation": "Der akute Loyalitätskonflikt treibt die innere Spannung der Szene an."
+				},
+				{
+					"answer": "turn",
+					"label": "Which stage is revealed by the stage direction at the end of the scene?",
+					"explanation": "Die zweite Kopie zeigt, dass er die Wahrheit nicht endgültig begräbt."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos13-mediation-oral",
+		"stage": "skills",
+		"title": "Mediate effortlessly in meetings and panels",
+		"skill": "In vielfältigen mündlichen Kommunikationssituationen wie Meetings und Podiumsdiskussionen zu sozioökonomischen und politischen Themen mühelos sprachmitteln.",
+		"bindings": [
+			"1.1"
+		],
+		"speaking": true,
+		"sourceIds": [
+			"lehrplan",
+			"un-global-issues",
+			"gov-uk"
+		],
+		"paragraphs": [
+			"Mündliche Sprachmittlung in einem Meeting oder einer Podiumsdiskussion ist kein Simultan-Dolmetschen Wort für Wort. Deine Aufgabe ist es, Kernpunkte, Vorbehalte und Rückfragen für eine Person ohne gemeinsame Sprache präzise, neutral und flüssig zu überbrücken.",
+			"Fasse zunächst den roten Faden in eigenen Worten zusammen, übertrage Fach- oder Institutionenbegriffe über ihre Funktion (z. B. Betriebsrat als employee representation council) und kennzeichne klar, wer welchen Standpunkt vertritt.",
+			"Bleibe als Sprachmittler neutral: Gib auch kritische Einwände fair wieder, frage bei Unklarheiten kurz nach und sichere am Ende ab, ob beide Seiten dasselbe Ergebnis verstanden haben."
+		],
+		"material": "Bilingual panel meeting on European supply-chain standards. German guest speaker (trade-union adviser): Unsere Gewerkschaft begrüßt verbindliche Sorgfaltspflichten für große Konzerne, aber kleine Zulieferbetriebe brauchen einfache Prüfverfahren und gemeinsame Beratungsstellen. Sonst ziehen sich Großkunden einfach aus ärmeren Regionen zurück, statt Arbeitsbedingungen vor Ort zu verbessern. Task: Mediate her core position orally in English for a British panel chair who speaks no German.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "de",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which mediation preserves the German speaker’s exact nuance?",
+			"answer": "She supports binding rules for large corporations, provided smaller suppliers receive simple procedures and joint advice so buyers do not simply pull out of poorer regions.",
+			"wrong": [
+				"She rejects all supply-chain rules because small firms dislike advice centres.",
+				"She wants large corporations to leave poorer regions immediately."
+			],
+			"explanation": "Die gute Sprachmittlung bewahrt Zustimmung, Bedingung und Warnung vor ungewollten Nebenfolgen."
+		},
+		"takeaway": "Gute mündliche Sprachmittlung verdichtet den Kern, erklärt Institutionen funktional und bewahrt Bedingungen und Warnungen neutral ohne wörtliches Übersetzen.",
+		"practice": [
+			{
+				"prompt": "Verbindliche Sorgfaltspflichten can be mediated functionally as binding due-diligence ___.",
+				"answers": [
+					"obligations",
+					"rules",
+					"duties"
+				],
+				"feedback": "Due-diligence obligations/rules überträgt den Rechtsbegriff klar ins Englische."
+			},
+			{
+				"prompt": "An effective mediator stays ___ and does not insert personal opinions.",
+				"answers": [
+					"neutral",
+					"impartial"
+				],
+				"feedback": "Neutralität sichert Vertrauen auf beiden Seiten der Diskussion."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Speak aloud your oral English mediation for the British panel chair (4–5 sentences) and write down your concise notes.",
+				"model": "From the German union perspective, she welcomes binding due-diligence rules for major corporations. However, she stresses that smaller suppliers need streamlined verification procedures and shared advisory offices. Without practical support, compliance costs could overwhelm medium-sized partners along the chain. Her main concern is an unintended side effect: major buyers might simply withdraw from lower-income regions instead of working with local partners to improve working conditions.",
+				"criteria": [
+					"Zustimmung, konkrete Forderung für Kleinbetriebe und Warnung vor Rückzug sind vollständig enthalten.",
+					"Die Wiedergabe bleibt neutral mit klarer Sprecherzuordnung (she welcomes, her main concern).",
+					"Keine wörtlichen Germanismen; flüssiges, konferenztaugliches Englisch."
+				]
+			},
+			"2": {
+				"language": "de",
+				"prompt": "Der britische Moderator antwortet: We fully agree on shared audits — could German chambers co-fund a regional help desk with British importers? Formuliere mündlich und schriftlich deine kurze deutsche Sprachmittlung für die deutsche Referentin.",
+				"model": "Der britische Moderator stimmt dem Vorschlag gemeinsamer Prüfverfahren ausdrücklich zu. Er fragt konkret zurück, ob deutsche Kammern zusammen mit britischen Importeuren eine regionale Beratungsstelle mitfinanzieren könnten.",
+				"criteria": [
+					"Zustimmung und konkrete Rückfrage werden vollständig und neutral ins Deutsche übertragen.",
+					"Die Formulierung ist klar, höflich und direkt im Gespräch einsetzbar.",
+					"Keine eigenen Bewertungen oder unbelegten Zusätze wurden eingefügt."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Drei Schritte in der mündlichen Sprachmittlung",
+				"pieces": [
+					{
+						"id": "core",
+						"label": "Core stance",
+						"note": "Nenne zuerst die Hauptposition und ordne sie klar der sprechenden Person zu."
+					},
+					{
+						"id": "condition",
+						"label": "Key condition",
+						"note": "Übertrage Einschränkungen und Fachbegriffe sinngemäß statt wörtlich."
+					},
+					{
+						"id": "risk",
+						"label": "Stated risk",
+						"note": "Vergiss Warnungen oder Rückfragen nicht — sie bestimmen den nächsten Gesprächsschritt."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "risk",
+					"label": "Which element captures the fear that major buyers might withdraw from poorer regions?",
+					"explanation": "Gerade Warnungen vor Nebenfolgen dürfen beim Vermitteln nicht wegfallen."
+				},
+				{
+					"answer": "core",
+					"label": "Which element clarifies that the union actually supports binding corporate rules?",
+					"explanation": "Ohne die klare Grundposition wirkt der Einwand fälschlich wie eine Gesamtablehnung."
+				},
+				{
+					"answer": "condition",
+					"label": "Which element explains simple procedures and shared advice centres?",
+					"explanation": "Die konkrete Bedingung macht den Beitrag für die englischsprachige Runde anschlussfähig."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos13-mediation-en-de",
+		"stage": "skills",
+		"title": "Mediate complex English media into German",
+		"skill": "Aus komplexen authentischen englischen Texten sowie Hör- und Hörsehtexten Hauptaussagen und Zusammenhänge adressatengerecht ins Deutsche übertragen.",
+		"bindings": [
+			"1.1"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"bbc-news",
+			"un-ageing"
+		],
+		"paragraphs": [
+			"Bei der Sprachmittlung aus dem Englischen ins Deutsche geht es darum, komplexe Zusammenhänge aus einem Artikel, einer Rede oder einem Radiobeitrag für deutschsprachige Leser verständlich, strukturiert und zielgerichtet aufzubereiten.",
+			"Prüfe vor dem Schreiben genau die Aufgabenstellung: Welche Aspekte braucht dein Adressat, welche Nebenbeispiele kannst du weglassen, und welche kulturspezifischen Begriffe (etwa community trust oder local council) erfordern eine knappe deutsche Erklärung?",
+			"Vermeide Anglizismen und englische Satzmuster im Deutschen. Gliedere nach Sinnabschnitten — etwa Ausgangslage, Ursachen und vorgeschlagene Maßnahmen — statt Satz für Satz am Original zu kleben."
+		],
+		"material": "Excerpt from an English radio feature on rural healthcare in Scotland: Across several Highland districts, ageing populations and long travel distances have forced local health boards to rethink traditional clinics. Rather than closing village surgeries altogether, a regional pilot pairs nurse practitioners with mobile diagnostic vans and encrypted video consultations linked to hospitals in Inverness. Residents interviewed in the feature welcomed faster routine checks, yet older patients without reliable broadband warned that digital booking must never replace telephone access. Health-board directors stress that the scheme saves travel time, though recruiting permanent staff remains the decisive bottleneck.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "de",
+			"question": "Welche Aussage gehört zwingend in eine ausgewogene deutsche Sprachmittlung des Beitrags?",
+			"answer": "Das Pilotprojekt verkürzt Routinewege, aber fehlendes Breitband und Personalmangel bleiben zentrale Grenzen.",
+			"wrong": [
+				"Alle Dorfpraxen in Schottland wurden dauerhaft geschlossen und durch reine Apps ersetzt.",
+				"Ältere Patienten lehnen mobile Diagnostik grundsätzlich ab."
+			],
+			"explanation": "Nur die erste Antwort gibt sowohl den Nutzen des Modells als auch beide genannten Einschränkungen korrekt wieder."
+		},
+		"takeaway": "Wähle für die Sprachmittlung Englisch–Deutsch gezielt nach Leitfrage und Adressat aus, übertrage Zusammenhänge in natürliches Deutsch und bewahre Vorbehalte wie Erfolge gleichermaßen.",
+		"practice": [
+			{
+				"prompt": "Das Wort bottleneck im letzten Satz meint sinngemäß einen personellen ___.",
+				"answers": [
+					"Engpass",
+					"Flaschenhals"
+				],
+				"feedback": "Engpass gibt bottleneck im deutschen Sachtext idiomatisch wieder."
+			},
+			{
+				"prompt": "Ältere Menschen ohne stabiles Internet fordern, dass der ___ Zugang erhalten bleibt.",
+				"answers": [
+					"telefonische",
+					"Telefon"
+				],
+				"feedback": "Der Text warnt ausdrücklich davor, die telefonische Terminvergabe abzuschaffen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "de",
+				"prompt": "Fasse den schottischen Radiobeitrag in fünf bis sechs deutschen Sätzen für eine bayerische Schülergruppe zusammen, die Modelle für ländliche Gesundheitsversorgung vergleicht.",
+				"model": "In mehreren ländlichen Bezirken der schottischen Highlands reagieren regionale Gesundheitsbehörden auf eine älter werdende Bevölkerung und weite Wege, indem sie klassische Arztpraxen umbauen statt sie vollständig zu schließen. Ein Pilotprojekt kombiniert qualifizierte Pflegefachkräfte mit mobilen Diagnostikfahrzeugen und verschlüsselten Videosprechstunden, die an Krankenhäuser in Inverness angebunden sind. Befragte Einwohner begrüßen, dass Routineuntersuchungen schneller erreichbar sind und lange Fahrten entfallen. Gleichzeitig mahnen ältere Patienten ohne stabiles Breitbandinternet an, dass digitale Buchungssysteme den telefonischen Zugang nicht ersetzen dürfen. Die Verantwortlichen betonen zudem, dass trotz der Zeitersparnis die Gewinnung dauerhafter Fachkräfte der entscheidende Engpass bleibt.",
+				"criteria": [
+					"Ausgangslage, konkrete Maßnahmen und beide Grenzen (Breitband, Fachkräfte) sind vollständig erfasst.",
+					"Englische Fachbegriffe (health boards, nurse practitioners) sind idiomatisch ins Deutsche übertragen.",
+					"Der Text ist kohärent gegliedert und frei von wörtlichen Übersetzungsfehlern."
+				]
+			},
+			"2": {
+				"language": "de",
+				"prompt": "Formuliere eine kurze deutsche Empfehlung (drei bis vier Sätze) an einen bayerischen Gemeinderat, was sich aus dem schottischen Beispiel für eine ländliche Gemeinde mitnehmen lässt.",
+				"model": "Aus dem schottischen Modell lässt sich übernehmen, bestehende Anlaufstellen vor Ort durch mobile Diagnostik und telemedizinische Klinik-Anbindung zu ergänzen, statt sie komplett abzubauen. Entscheidend für die Akzeptanz älterer Bürgerinnen und Bürger ist jedoch, analoge Kontaktwege wie das Telefon verbindlich beizubehalten. Zudem ersetzt Technik allein keine langfristige Personalplanung, weshalb Fördermaßnahmen für dauerhafte medizinische Fachkräfte von Beginn an eingeplant werden müssen.",
+				"criteria": [
+					"Die Empfehlung überträgt die Kernaussagen adressatengerecht auf einen Gemeinderat.",
+					"Chancen und notwendige Absicherungen bleiben ausgewogen verbunden.",
+					"Der Stil ist sachlich, klar und frei von unbelegten Erfindungen."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Vom englischen Medienbeitrag zur deutschen Sprachmittlung",
+				"pieces": [
+					{
+						"id": "measure",
+						"label": "Core model",
+						"note": "Mobile Diagnostik, Pflegefachkräfte und Klinik-Videosprechstunde ergänzen Dorfpraxen."
+					},
+					{
+						"id": "access",
+						"label": "Access barrier",
+						"note": "Fehlendes Breitband macht telefonischen Zugang für ältere Patienten unverzichtbar."
+					},
+					{
+						"id": "limit",
+						"label": "Structural limit",
+						"note": "Dauerhafte Personalgewinnung bleibt der zentrale Engpass trotz digitaler Hilfe."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "access",
+					"label": "Welcher Punkt sichert die Perspektive älterer Bewohner ohne schnelles Internet?",
+					"explanation": "Die Forderung nach telefonischem Zugang zeigt die soziale Grenze digitaler Lösungen."
+				},
+				{
+					"answer": "measure",
+					"label": "Welcher Punkt fasst die eigentliche Neuerung des Pilotprojekts zusammen?",
+					"explanation": "Die Kombination aus mobilen Teams und Telemedizin erklärt den praktischen Nutzen."
+				},
+				{
+					"answer": "limit",
+					"label": "Welcher Punkt verhindert eine zu optimistische Darstellung des Projekts?",
+					"explanation": "Der Fachkräfte-Engpass zeigt, dass Technik das Grundproblem nicht allein löst."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos13-mediation-de-en",
+		"stage": "skills",
+		"title": "Mediate German articles into cohesive English",
+		"skill": "Kernaussagen eines längeren deutschen Textes (z. B. Zeitungsartikel) unter Einsatz differenzierter grammatischer Strukturen in einen kohäsiven und kohärenten englischen Text übertragen.",
+		"bindings": [
+			"1.1",
+			"1.2"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"cambridge",
+			"un-migration"
+		],
+		"paragraphs": [
+			"Eine zentrale Prüfungsanforderung in Englisch dreizehn an der Fachoberschule ist die schriftliche Sprachmittlung vom Deutschen ins Englische (Mediation D–E). Du überträgst aus einem längeren deutschen Artikel die für deinen Auftrag relevanten Kernaussagen in einen eigenständigen, fließenden englischen Text.",
+			"Typische Fehler entstehen durch wörtliches Übersetzen deutscher Zusammensetzungen (z. B. Fachkräftezuwanderung) und Schachtelsätze. Zerlege lange deutsche Nominalblöcke in klare englische Verbkonstruktionen, verbinde Abschnitte über kohäsive Übergänge (Furthermore, While, As a result) und erkläre deutsche Institutionen knapp durch ihre Funktion.",
+			"Prüfe vor der Abgabe drei Dinge: Sind Textsorte und Adressat getroffen (z. B. englischsprachiger Blogbeitrag, E-Mail oder Bericht), fehlen keine relevanten Aspekte der Leitfrage, und liest sich der Text wie ein authentischer englischer Text?"
+		],
+		"material": "Auszug aus einem deutschen Zeitungsartikel: Immer mehr mittelständische Handwerksbetriebe in Süddeutschland werben gezielt Fachkräfte und Auszubildende aus dem Ausland an, weil in den kommenden zehn Jahren zahlreiche erfahrene Meister in den Ruhestand gehen. Die Betriebe berichten jedoch, dass lange Verfahren bei der Anerkennung ausländischer Berufsabschlüsse und fehlender bezahlbarer Wohnraum viele Interessierte abschrecken. Erfolgreiche Regionen bündeln daher kommunale Willkommensbüros, berufsbegleitende Sprachkurse und Patenschaften im Betrieb. Entscheidend sei laut den Projektleitenden, Zuwanderung nicht nur als kurzfristige Lösung für den Arbeitsmarkt zu sehen, sondern als langfristige gesellschaftliche Teilhabe.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "de",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which rendering best mediates Anerkennung ausländischer Berufsabschlüsse into natural English?",
+			"answer": "the formal recognition of foreign vocational qualifications",
+			"wrong": [
+				"the knowing-again of outlandish job-closings",
+				"the school diploma from another city"
+			],
+			"explanation": "Vocational qualifications trifft Berufsabschlüsse exakt und klingt natürlich im englischen Sachtext."
+		},
+		"takeaway": "Löse bei der Mediation D–E deutsche Schachtel- und Nomenketten in klare englische Sätze auf, wähle die Informationen passend zum Adressaten und sichere Kohäsion durch saubere Übergänge.",
+		"practice": [
+			{
+				"prompt": "A mentoring system inside a company mediates betriebliche ___ naturally.",
+				"answers": [
+					"Patenschaften"
+				],
+				"feedback": "Mentoring programmes oder workplace mentoring überträgt betriebliche Patenschaften funktional."
+			},
+			{
+				"prompt": "Project leaders stress that migration should be viewed as long-term social ___.",
+				"answers": [
+					"participation",
+					"inclusion"
+				],
+				"feedback": "Social participation oder inclusion überträgt gesellschaftliche Teilhabe präzise."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Mediate the German newspaper excerpt into a cohesive English briefing (110–150 words) for an international youth website interested in why southern German craft firms recruit abroad and what helps newcomers settle.",
+				"model": "Across southern Germany, a growing number of medium-sized craft businesses are actively recruiting skilled workers and apprentices from abroad because a large wave of experienced master craftspeople is approaching retirement over the coming decade. However, employers report two major practical obstacles that frequently deter qualified applicants: lengthy procedures for having foreign vocational qualifications formally recognised and an acute shortage of affordable local housing. To overcome these hurdles and retain newcomers, successful regions combine municipal welcome centres with job-related German courses and workplace mentoring schemes inside the firms. According to project coordinators, one decisive lesson stands out for any community facing demographic change: skilled migration only succeeds in the long run when society treats it not merely as a temporary labour fix, but as genuine, lasting social participation.",
+				"criteria": [
+					"Ursache (Ruhestandswelle), beide Hürden, regionale Maßnahmen und das Fazit sind vollständig übertragen.",
+					"Deutsche Zusammensetzungen wurden natürlich ins Englische aufgelöst (keine wörtlichen Lehnübersetzungen).",
+					"Übergänge (However, To address these hurdles, According to) erzeugen einen kohäsiven englischen Zieltext."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Adapt the same information into a short, encouraging English email paragraph (60–80 words) for an Australian apprentice asking what practical support she should check before applying to a Bavarian craft firm.",
+				"model": "Before applying to a craft firm in southern Germany, you should check three practical points right away. First, ask how long the formal recognition of your Australian qualification will take and whether the employer helps with paperwork. Second, clarify housing options early, as affordable flats are scarce in many areas. Finally, look for regions offering municipal welcome offices, workplace mentoring and job-focused German courses, which make settling in far smoother.",
+				"criteria": [
+					"Informationen aus dem deutschen Ausgangstext sind gezielt an den neuen Adressaten angepasst.",
+					"Tonfall und Struktur passen zu einer hilfreichen, sachlichen E-Mail.",
+					"Die wichtigsten Hürden und Hilfsangebote erscheinen korrekt und prägnant."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Drei Schritte für kohäsive Mediation D–E",
+				"pieces": [
+					{
+						"id": "filter",
+						"label": "Select by brief",
+						"note": "Filtere die Fakten streng nach Adressat, Textsorte und Leitfrage statt alles zu übersetzen."
+					},
+					{
+						"id": "unpack",
+						"label": "Unpack compounds",
+						"note": "Löse lange deutsche Nomenketten (Berufsabschlüsse, Willkommensbüros) in klares Englisch auf."
+					},
+					{
+						"id": "connect",
+						"label": "Build cohesion",
+						"note": "Verknüpfe Ursache, Hürde und Lösung mit flüssigen englischen Übergängen."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "unpack",
+					"label": "Which step prevents clumsy literal translations of Fachkräftezuwanderung?",
+					"explanation": "Das Auflösen deutscher Komposita in natürliche englische Phrasen vermeidet Germanismen."
+				},
+				{
+					"answer": "connect",
+					"label": "Which step links demographic retirement, obstacles and regional solutions smoothly?",
+					"explanation": "Klare Kohäsionsmittel machen aus Einzelpunkten einen stimmigen englischen Zieltext."
+				},
+				{
+					"answer": "filter",
+					"label": "Which step decides what an Australian apprentice actually needs to know?",
+					"explanation": "Adressatenbezug und Auftrag bestimmen, welche Fakten ausgewählt und gewichtet werden."
+				}
+			]
+		}
+	}
+]
