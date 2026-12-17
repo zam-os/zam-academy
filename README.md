@@ -378,7 +378,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Deutsch 12 Fachoberschule: cd deutsch-fos-12 (dev server on :5406)
 # German, grade 13 Fachoberschule: cd deutsch-fos-13 (dev server on :5418)
 # Deutsch 12 Berufsoberschule: cd deutsch-bos-12 (dev server on :5410)
-# German, grade 13 Berufsoberschule, cd deutsch-bos-13 (dev server on :5422)
+# German, grade 13 Berufsoberschule: cd deutsch-bos-13 (dev server on :5422)
 # Französisch 11 Fachoberschule: cd franzoesisch-fos-11 (dev server on :5369)
 # Grade 12 French, Fachoberschule: cd franzoesisch-fos-12 (dev server on :5408)
 # Französisch 12 Berufsoberschule: cd franzoesisch-bos-12 (dev server on :5411)

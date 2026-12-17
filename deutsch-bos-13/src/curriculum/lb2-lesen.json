@@ -814,7 +814,7 @@
 		"tasks": {
 			"1": {
 				"prompt": "Erzähle den Schichtwechsel in drei Sätzen aus Miras Sicht. Bewahre zwei sichtbare Einzelheiten. Erläutere anschließend, wie sich das Urteil über die Verzögerung verschiebt.",
-				"model": "Das Feld für die Unterschrift war leer. Ich schob den Stift zurück und sah zu Sam. Wie viel Wasser würde bis zum Frühstück noch in die Tasse laufen? Miras Blick verbindet die Geste mit dem tropfenden Hahn. Was das erste Ich als Schikane deutet, erscheint nun als mögliche Sorgfalt. Die Vorlage lässt beide Lesarten zu.",
+				"model": "Um sechs lag das Übergabebuch vor mir auf dem Tresen, das Feld für die Unterschrift noch leer. Ich schob den Stift zurück und sah, wie Sam eine Tasse unter den tropfenden Hahn hielt. Als der erste Gast klingelte, war die Tasse voll. Miras Blick verbindet die Geste mit dem tropfenden Hahn. Was das erste Ich als Schikane deutet, erscheint nun als mögliche Sorgfalt. Die Vorlage lässt beide Lesarten zu.",
 				"criteria": [
 					"Zwei Einzelheiten erhalten",
 					"Miras Blick durchgehalten",
@@ -823,7 +823,7 @@
 			},
 			"2": {
 				"prompt": "Schreibe einen kurzen Lesetagebucheintrag. Vergleiche die Szene mit Gregors Versuch, sich vor dem Prokuristen in Kafkas „Die Verwandlung“ zu rechtfertigen. Prüfe an einer anonymisierten oder erfundenen Erfahrung aus Ausbildung oder Beruf, wann du eine fremde Leistung vorschnell beurteilst. Benenne eine Grenze des Vergleichs.",
-				"model": "Zuerst hielt ich Mira für kleinlich. Das „schon wieder“ hatte mir den Ärger der Nachtschicht geliehen. Bei Kafka kenne ich Gregors Sorge um die Arbeit, während der Prokurist in seiner Antwort nur eine Tierstimme hört. Auch bei einer Übergabe im Lager habe ich einmal die Kollegin mit der kürzesten Liste für die schnellste gehalten. Erst später sah ich die ungeprüften Rückläufer. Seither frage ich, was die Liste ausblendet. Anders als Gregor könnte Mira ihr Motiv noch erklären. Der Text bricht ab, bevor sie es tut.",
+				"model": "Zuerst hielt ich Mira für kleinlich. Das „schon wieder“ hatte mir den Ärger der Nachtschicht geliehen. Bei Kafka kenne ich Gregors Sorge um die Arbeit, während der Prokurist in seiner Antwort nur eine Tierstimme hört. Auch bei einer Übergabe im Lager habe ich einmal die Kollegin mit der kürzesten Liste für die schnellste gehalten. Erst später sah ich die ungeprüften Rückläufer. Seither frage ich, was die Liste ausblendet. Bei Mira kenne ich nur die Geste. Die Miniatur gibt ihr keinen Redezug. Gregor dagegen spricht ausführlich, doch der Prokurist versteht seine Worte nicht. Mir fehlt also einmal die Erklärung selbst, das andere Mal erlebe ich mit, wie sie ihr Gegenüber verfehlt.",
 				"criteria": [
 					"Erzählperspektiven mit Beleg verglichen",
 					"Eigenes Urteil an einem Beispiel geprüft",
@@ -833,7 +833,7 @@
 		},
 		"visual": {
 			"kind": "constellation",
-			"title": "Drei Blicke auf eine Übergabe",
+			"title": "Im Modell · Drei Blicke auf eine Übergabe",
 			"initial": {
 				"blocks": [
 					{

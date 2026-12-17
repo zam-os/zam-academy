@@ -30,7 +30,7 @@ interface Item {
 	replaces?: string[];
 	choice_distractors?: unknown;
 	sample_solution?: string;
-	fast_check?: { options: string[]; correct_index: number };
+	fast_check?: { type: string; options: string[]; correct_index: number };
 }
 const items: Item[] = cell.atoms.flatMap((atom) => atom.practice_items);
 const byId = new Map(LESSONS.map((lesson) => [lesson.id, lesson]));
@@ -236,10 +236,13 @@ describe("Grade 13 Berufsoberschule package", () => {
 				question: lesson.quiz.question,
 				concept: lesson.quiz.answer,
 				fast_check: {
+					type: "binary_choice",
 					options: [lesson.quiz.answer, lesson.quiz.wrong[0]],
 					correct_index: 0,
 				},
 			});
+			expect(fast.sample_solution).toBeUndefined();
+			expect(recall.fast_check).toBeUndefined();
 			expect(recall.tier).toBe("tier2_synthesis");
 			expect(recall.sample_solution?.length).toBeGreaterThan(35);
 			expect(recall.concept.length).toBeLessThan(90);
@@ -252,6 +255,20 @@ describe("Grade 13 Berufsoberschule package", () => {
 			}
 		},
 	);
+
+	it("links the cell and lessons to Kafka’s story and the act containing the ring parable", () => {
+		for (const [id, path] of [
+			["kafka", "/wiki/Die_Verwandlung_(Franz_Kafka)"],
+			["nathan", "/authors/gotthold-ephraim-lessing/books/nathan-der-weise/chapter/5"],
+		]) {
+			const source = SOURCES.find((entry) => entry.id === id);
+			if (!source) throw new Error(`Missing source: ${id}`);
+			expect(new URL(source.url).pathname).toBe(path);
+			expect(cell.sources).toContainEqual(
+				expect.objectContaining({ uri: source.url, label: source.label }),
+			);
+		}
+	});
 
 	it("lists only checked sources and folds the read-aloud texts without recordings", () => {
 		for (const source of SOURCES)
