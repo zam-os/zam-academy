@@ -40,17 +40,18 @@ und fachlichen Inhalte. Das Paket übernimmt die im PR #372 (`b6442900`, nach
 zwei Reviews) gemergte Lektions-, Labor- und Generatorbasis mit eigener
 App-Adresse (`/wirtschaft-bos-13/`), eigenem Speicherschlüssel
 (`wirtschaft_bos13_academy_progress_v1`, `wirtschaft_bos13_theme`), eigenem
-Dev-Port (`5422`), eigenen BOS-Lehrplan-Snapshots und einer eigenen ZAM-Zelle
+Dev-Port (`5423`), eigenen BOS-Lehrplan-Snapshots und einer eigenen ZAM-Zelle
 (`zam-academy:wirtschaft-bos-13`, `school_type: "bos"`) mit 58 neu erzeugten
 Atom-ULIDs und 174 neu erzeugten Karten-ULIDs.
 
 Der zeilenweise Abgleich der live abgerufenen BOS-13- und FOS-13-Seiten ergab
-neben den schulartspezifischen Querverweisen nur zwei redaktionelle
+neben den schulartspezifischen Querverweisen drei redaktionelle
 Abweichungen:
 
 | Stelle | FOS 13 | BOS 13 |
 | --- | --- | --- |
 | BwR 13 LB 2, 2. Kompetenzerwartung | `bestimmen geeignete Messgrößen (Scores) zur Messung der Zielerreichung.` | `bestimmen geeignete Messgrößen, (Scores) zur Messung der Zielerreichung.` |
+| VWL 13 Kopfzeile | nennt „gültig ab Schuljahr 2019/20“ | führt keine Zeile „gültig ab Schuljahr 2019/20“ (Jahrgangsdurchlauf folgt VWL 12 BOS ab 2018/19) |
 | VWL 13 LB 5, Inhalte 3 | `internationale Klimakonferenzen/‑protokolle` | `Internationale Klimakonferenzen/-protokolle` |
 
 `coverage.json` übernimmt die BOS-13-Kompetenzerwartung wörtlich.

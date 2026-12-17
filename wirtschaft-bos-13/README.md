@@ -52,7 +52,7 @@ node scripts/verify-release.mjs
 node scripts/check-curriculum.mjs
 ```
 
-Entwicklungsserver: `npm run dev` (Port 5422). Das Offline-Paket liegt danach
+Entwicklungsserver: `npm run dev` (Port 5423). Das Offline-Paket liegt danach
 in `release/ZAM-Academy-Wirtschaft-13-BOS-offline.zip`.
 
 Aufbau: `src/curriculum/lessons-*.ts` enthält die Lektionen in einer kurzen
