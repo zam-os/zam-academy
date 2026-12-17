@@ -1,0 +1,23 @@
+{
+  "name": "zam-academy-wirtschaft-bos-13",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Wirtschaft 13 Berufsoberschule Bayern, Ausbildungsrichtung Wirtschaft (W): Betriebswirtschaftslehre/Rechnungswesen (bis 2027/28), Betriebswirtschaftslehre (ab 2028/29) und Volkswirtschaftslehre. Jahresabschlussanalyse, Finanzierung, Marketing, Produktion, Controlling, Personal, Wirtschafts-, Arbeitsmarkt-, Struktur-, Wettbewerbs-, Umwelt- und Entwicklungspolitik.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "package:zip": "npm run build && node scripts/build-release-zip.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.3",
+    "vite": "^8.1.5",
+    "vite-plugin-singlefile": "^2.3.3",
+    "vitest": "^4.1.10"
+  },
+  "license": "Apache-2.0"
+}
