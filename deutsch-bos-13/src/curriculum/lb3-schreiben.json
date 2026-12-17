@@ -1,0 +1,956 @@
+[
+	{
+		"id": "dbos13-exzerpt",
+		"stage": "schreiben",
+		"title": "Vom Exzerpt zur Hypothese",
+		"skill": "Ordne widersprüchliche Hinweise und entwickle eine überprüfbare Vermutung für deinen Text.",
+		"bindings": [
+			"3.1",
+			"3.2"
+		],
+		"paragraphs": [
+			"Formuliere eine Suchfrage und exzerpiere nur einschlägige Passagen mit Fundort. Trenne Daten, mögliche Erklärung und Interessen. Ein Cluster verbindet lose Ideen. Für widersprüchliche Quellen eignet sich eine Matrix mit denselben Spalten pro Material besser. Eine Hypothese soll an einer neuen Beobachtung scheitern können.",
+			"Beispiel: Die Häufung am beleuchteten Weg passt zur Sicherheitsvermutung. Dieselbe Beobachtung passt aber zum Fahrplan der Busse. Vergleiche deshalb Wege mit ähnlicher Verkehrsanbindung oder wiederhole die Zählung nach Betriebsschluss."
+		],
+		"materialLabel": "Arbeitsmappe · fiktive Quellen",
+		"material": "A · Forschungsnotiz „Wege“, S. 7: Zwei gleich lange Fußwege. Auf dem beleuchteten Weg wurden abends 80 Passagen gezählt, auf dem dunklen 20. Nur der beleuchtete führt an einer Haltestelle vorbei.\nB · Mitschrift aus einer Bürgerrunde: „Im Licht fühle ich mich sicherer.“\nC · Anzeige der Lampenfirma: „Licht belebt jedes Viertel.“",
+		"sourceIds": [
+			"lehrplan",
+			"bisher"
+		],
+		"takeaway": "Halte im Exzerpt den Befund von deiner Erklärung und einer möglichen Gegenprobe getrennt.",
+		"lehrplan": "D13 · ab 2028/29 · 3.1 / 3.2 · bisher 3.2",
+		"check": {
+			"wrong": "Sie enthält bereits einen Beweis.",
+			"explanation": "Eine Hypothese erlaubt die Angabe von Beobachtungen, die gegen sie sprechen würden.",
+			"hint": "Was müsste eine weitere Zählung ergeben, damit du deine Vermutung aufgibst?"
+		},
+		"cases": [
+			{
+				"prompt": "Was darf in die Spalte Befund?",
+				"answer": "Auf dem dunklen Weg wurden 20 Passagen gezählt.",
+				"options": [
+					"Auf dem dunklen Weg wurden 20 Passagen gezählt.",
+					"Licht vervierfacht den Verkehr.",
+					"Alle bevorzugen Sicherheit."
+				],
+				"feedback": "Die Zählung enthält weder Beweggründe noch eine isolierte Ursache."
+			},
+			{
+				"prompt": "Welcher Vergleich prüft die Alternativerklärung?",
+				"answer": "Wege mit ähnlicher Busanbindung",
+				"options": [
+					"Wege mit ähnlicher Busanbindung",
+					"Zwei weitere Werbesprüche",
+					"Die Länge der Wortbeiträge"
+				],
+				"feedback": "So lässt sich der mögliche Einfluss der Haltestelle besser eingrenzen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Exzerpiere A mit Fundstelle und ergänze aus B eine Hypothese. Begründe, warum C als Beleg schwächer ist.",
+				"model": "Wege, S. 7. Bei gleicher Weglänge wurden abends 80 gegenüber 20 Passagen gezählt. Laut Mitschrift B könnte ein Sicherheitsgefühl die Wahl beeinflussen. Die Firma will verkaufen und liefert für ihre Verallgemeinerung keine weiteren Daten.",
+				"criteria": [
+					"Fundstelle angegeben",
+					"Vermutung markiert",
+					"Interesse und Beleglage getrennt"
+				]
+			},
+			"2": {
+				"prompt": "Schreibe einen Forschungsantrag in Kurzform. Begründe deine Stoffordnung, nenne eine alternative Ursache und einen Befund, der deine Vermutung schwächen würde.",
+				"model": "Ich stelle für jeden Weg Licht, Anschluss und Passagen in einer Matrix gegenüber. Die Haltestelle könnte den Unterschied erklären. Ich vergleiche nun ähnlich angebundene Wege zu gleichen Uhrzeiten. Bleibt ein Unterschied trotz verschiedener Beleuchtung aus, verliert die Lichthypothese an Gewicht.",
+				"criteria": [
+					"Ordnung begründet",
+					"Alternative operationalisiert",
+					"Möglichen Gegenbefund genannt"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Im Modell · Arbeitsmappe",
+			"initial": {
+				"blocks": [
+					{
+						"label": "Arbeitsmappe",
+						"text": "80 zu 20",
+						"tone": "subject"
+					},
+					{
+						"label": "Mitschrift",
+						"text": "Sicherheit",
+						"tone": "predicate"
+					},
+					{
+						"label": "Werbung",
+						"text": "jedes Viertel",
+						"tone": "detail"
+					}
+				]
+			},
+			"steps": [
+				{
+					"label": "Zählung",
+					"text": "80 zu 20",
+					"detail": "Eine Person kann auf dem Rückweg erneut gezählt werden.",
+					"blocks": [
+						{
+							"label": "Zählung",
+							"text": "80 zu 20",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "Passagen",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Mitschrift",
+					"text": "Sicherheit",
+					"detail": "Die Aussage liefert einen denkbaren Mechanismus, keine Verteilung.",
+					"blocks": [
+						{
+							"label": "Mitschrift",
+							"text": "Sicherheit",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "Einzelstimme",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Werbung",
+					"text": "jedes Viertel",
+					"detail": "Die Reichweite geht weit über die zwei beobachteten Wege hinaus.",
+					"blocks": [
+						{
+							"label": "Werbung",
+							"text": "jedes Viertel",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "Eigeninteresse",
+							"tone": "predicate"
+						}
+					]
+				}
+			]
+		},
+		"extension": "Erstelle mit zwei echten Untersuchungen eine Matrix und überarbeite die Hypothese anhand der jeweiligen Erhebungsbedingungen."
+	},
+	{
+		"id": "dbos13-gliederung",
+		"stage": "schreiben",
+		"title": "Ein Schreibziel, zwei mögliche Wege",
+		"skill": "Entwickle eine Gliederung für eine Entscheidungsvorlage und begründe deine Schreibstrategie.",
+		"bindings": [
+			"3.2"
+		],
+		"paragraphs": [
+			"Bestimme Adressaten, Textfunktion und Entscheidungsspielraum vor der Materialauswahl. Assoziatives Schreiben hilft beim Finden ungewohnter Kriterien. Bei einer Abwägung verhindert ein vorab geplanter Kriterienvergleich, dass eine Option ausführlicher behandelt wird als die andere. Ordne gleichrangige Gedanken auf derselben Ebene. Teile einen Punkt nur auf, wenn mindestens zwei Unterpunkte entstehen.",
+			"Beispiel: Du kannst erst beide Angebote einzeln darstellen oder beide nacheinander an Zugang und Lernnutzen messen. Die zweite Ordnung zeigt der Konferenz bei jedem Kriterium sofort den Zielkonflikt. Die erste eignet sich eher für zwei getrennte Angebotsbeschreibungen."
+		],
+		"materialLabel": "Redaktionsauftrag",
+		"material": "Die Schule kann für den neuen Leseraum entweder lange Öffnungszeiten oder zusätzliche Beratung finanzieren. Eine Gruppe pendelt und erreicht den Raum erst spät. Eine andere sucht Hilfe beim Einstieg in Fachliteratur. Die Schulkonferenz bittet um eine Empfehlung. Verlässliche Angaben zur Gruppengröße fehlen.",
+		"sourceIds": [
+			"lehrplan",
+			"bisher"
+		],
+		"takeaway": "Wähle die Reihenfolge danach, welche Entscheidung dein Publikum am Ende treffen soll.",
+		"lehrplan": "D13 · ab 2028/29 · 3.2 · bisher 3.2",
+		"check": {
+			"wrong": "Er ordnet alle Materialien nach Datum.",
+			"explanation": "Gemeinsame Kriterien machen die Gewichtung und mögliche Zielkonflikte sichtbar.",
+			"hint": "Prüfe, ob du sowohl Öffnungszeiten als auch Beratung nach ihrem Lernnutzen beurteilst."
+		},
+		"cases": [
+			{
+				"prompt": "Was ist ein adressatengerechtes Ziel?",
+				"answer": "Eine begründete Empfehlung für die Konferenz",
+				"options": [
+					"Eine begründete Empfehlung für die Konferenz",
+					"Die Geschichte aller Schulbibliotheken",
+					"Eine Werbung für beide zugleich"
+				],
+				"feedback": "Die Konferenz muss unter einer Budgetbedingung auswählen."
+			},
+			{
+				"prompt": "Welches Paar ist gleichrangig?",
+				"answer": "Zugang und Lernnutzen",
+				"options": [
+					"Zugang und Lernnutzen",
+					"Beratung und ein Beratungstermin",
+					"Angebote und Öffnungszeiten"
+				],
+				"feedback": "Zugang und Nutzen sind zwei Kriterien derselben Ebene."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Formuliere ein Schreibziel und gliedere den Vergleich mit zwei Unterpunkten. Ergänze einen Schluss mit Vorbehalt.",
+				"model": "Ich empfehle der Konferenz eine vorläufige Priorität. I Ausgangslage. II Vergleich. II a Zugang für Pendelnde bei beiden Angeboten. II b Lernnutzen mit und ohne Beratung. III Spätere Öffnung zuerst, sofern die Nachfrage am Abend bestätigt wird.",
+				"criteria": [
+					"Publikum und Ziel genannt",
+					"Zwei gleichrangige Unterpunkte",
+					"Urteil begrenzt"
+				]
+			},
+			"2": {
+				"prompt": "Plane denselben Stoff für einen Erfahrungsessay über den Wechsel vom Beruf an die BOS. Begründe den Wechsel von Arbeitsweise und Ordnung und verfasse den ersten Absatz.",
+				"model": "Ich sammle zuerst frei Erinnerungen an verschlossene Türen. Dann ordne ich sie als Bewegung vom äußeren zum inneren Hindernis. Das passt besser zu einem suchenden Essay als die Kriterienliste. In der Werkstatt konnte ich jede Maschine am Geräusch erkennen. An meinem ersten Tag an der BOS erkannte ich nicht einmal den Eingang zur Bibliothek. Als ich ihn fand, war es zu spät. Am nächsten Tag kam ich früher. Diesmal öffnete sich die Tür, doch der erste Satz im Fachbuch blieb zu.",
+				"criteria": [
+					"Strategiewechsel begründet",
+					"Gedankenfolge erkennbar",
+					"Einstieg ausgearbeitet"
+				]
+			}
+		},
+		"visual": {
+			"kind": "outline",
+			"title": "Im Modell · Redaktionsauftrag",
+			"initial": {
+				"blocks": [
+					{
+						"label": "1",
+						"text": "Entscheidungsfrage",
+						"tone": "depth-0"
+					},
+					{
+						"label": "2",
+						"text": "Beide Angebote",
+						"tone": "depth-0"
+					},
+					{
+						"label": "3",
+						"text": "Empfehlung",
+						"tone": "depth-0"
+					}
+				]
+			},
+			"steps": [
+				{
+					"label": "Auftrag",
+					"text": "Entscheidungsfrage",
+					"detail": "Grenze zuerst ein, worüber entschieden werden kann. Als zweiter Unterpunkt folgt die Zielgruppe.",
+					"blocks": [
+						{
+							"label": "1",
+							"text": "Entscheidungsfrage",
+							"tone": "depth-0"
+						},
+						{
+							"label": "1.1",
+							"text": "Budgetgrenze",
+							"tone": "depth-1"
+						},
+						{
+							"label": "1.2",
+							"text": "Zielgruppe",
+							"tone": "depth-1"
+						}
+					]
+				},
+				{
+					"label": "Vergleich",
+					"text": "Beide Angebote",
+					"detail": "Stelle unter jedem Kriterium beide Möglichkeiten gegenüber. Ergänze als zweites Kriterium den Lernnutzen.",
+					"blocks": [
+						{
+							"label": "2",
+							"text": "Beide Angebote",
+							"tone": "depth-0"
+						},
+						{
+							"label": "2.1",
+							"text": "Zugang",
+							"tone": "depth-1"
+						},
+						{
+							"label": "2.2",
+							"text": "Lernnutzen",
+							"tone": "depth-1"
+						}
+					]
+				},
+				{
+					"label": "Urteil",
+					"text": "Empfehlung",
+					"detail": "Begründe deine Gewichtung und nenne anschließend die noch fehlende Information.",
+					"blocks": [
+						{
+							"label": "3",
+							"text": "Empfehlung",
+							"tone": "depth-0"
+						},
+						{
+							"label": "3.1",
+							"text": "Priorität",
+							"tone": "depth-1"
+						},
+						{
+							"label": "3.2",
+							"text": "Offene Daten",
+							"tone": "depth-1"
+						}
+					]
+				}
+			]
+		},
+		"extension": "Lasst zwei Gruppen je eine Gliederung testen und vergleicht, an welcher Stelle die Gewichtung nachvollziehbar wird."
+	},
+	{
+		"id": "dbos13-essay",
+		"stage": "schreiben",
+		"title": "Essay über die Freiheit der Wahl",
+		"skill": "Verbinde Szene, Materialkritik und Gegenargument in einem essayistischen Gedankengang.",
+		"bindings": [
+			"3.3",
+			"3.2"
+		],
+		"paragraphs": [
+			"Ein Essay lässt Lesende am Denken teilnehmen. Entwickle eine Leitfrage aus einer konkreten Beobachtung, prüfe einen Einwand und kehre verändert zum Anfang zurück. Ein wiederkehrendes Bild verbindet Abschnitte nur dann, wenn du den gedanklichen Übergang erklärst. Trenne die Frage nach Vorlieben von der normativen Frage nach Gerechtigkeit.",
+			"Beispiel: Aus 24 rein digitalen und 30 gemischten Präferenzen werden 54 Personen, die digitale Lektüre zumindest mitwählen. Auch 66 wählen Gedrucktes mit. Beide Gruppen überschneiden sich. Die Summe ist kein Beweis für zwei gegnerische Lager."
+		],
+		"materialLabel": "Lesefreiheit · fiktive Materialien",
+		"material": "M1 · 90 freiwillige Antworten aus mehreren Kursen zur bevorzugten Lektüreform, je eine Antwort. Nur gedruckt 36, nur digital 24, beides 30.\nM2 · Antrag: „Ein einziges digitales Format schafft endlich Gleichheit.“\nM3 · Randnotiz: „Mit vergrößerter Schrift kann ich zum ersten Mal selbst lesen.“",
+		"sourceIds": [
+			"lehrplan",
+			"bisher"
+		],
+		"takeaway": "Ein Essay darf Umwege nehmen, solange jeder Perspektivwechsel die Leitfrage weiterführt.",
+		"lehrplan": "D13 · ab 2028/29 · 3.3 / 3.2 · bisher 3.1 / 3.2",
+		"check": {
+			"wrong": "Jeden Widerspruch auflösen",
+			"explanation": "Der Rückgriff macht sichtbar, wie sich das eigene Denken im Verlauf verändert hat.",
+			"hint": "Vergleiche die Bedeutung der vergrößerten Schrift am Anfang und am Ende des Essays."
+		},
+		"cases": [
+			{
+				"prompt": "Was widerspricht dem Bild zweier Lager?",
+				"answer": "30 Personen wählen beides.",
+				"options": [
+					"30 Personen wählen beides.",
+					"Es gibt 90 Antworten.",
+					"36 wählen nur Papier."
+				],
+				"feedback": "Die Mischgruppe lässt sich keinem ausschließlichen Lager zuschlagen."
+			},
+			{
+				"prompt": "Welche Grenze hat M3?",
+				"answer": "Ein Fall zeigt eine Möglichkeit, keine Häufigkeit.",
+				"options": [
+					"Ein Fall zeigt eine Möglichkeit, keine Häufigkeit.",
+					"Ein Einzelfall kann keine Möglichkeit zeigen.",
+					"Die Notiz belegt den Mehrheitswillen."
+				],
+				"feedback": "Der Erfahrungswert ist relevant, seine Verbreitung bleibt unbekannt."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Schreibe einen argumentierenden Absatz zum Antrag. Nutze eine Rechnung, würdige M3 und ziehe eine begrenzte Folgerung.",
+				"model": "54 von 90 Befragten wählen auch digitale Texte. Die vergrößerbare Schrift ermöglicht einer Person selbständiges Lesen. Beides spricht für ein digitales Angebot. Ob ein einziges Format allen gerecht würde, ist damit offen, zumal 36 ausschließlich Papier bevorzugen.",
+				"criteria": [
+					"Rechnung nachvollziehbar",
+					"Einzelstimme eingeordnet",
+					"Angebot und Pflicht unterschieden"
+				]
+			},
+			"2": {
+				"prompt": "Verfasse einen kurzen Essay für das Schulmagazin. Prüfe, ob Gleichheit dasselbe wie Einheitlichkeit ist. Kehre nach einem starken Einwand und einem Materialbezug zum Eingangsbild zurück.",
+				"model": "Zwei Finger ziehen einen Satz auseinander. Erst jetzt kann die Person neben mir ihn lesen. Vielleicht wäre die gerechteste Bibliothek eine Datei für alle. Niemand müsste mehr um die große Ausgabe bitten. Aber wem gehört das Gerät, auf dem die Datei groß wird? In unserer freiwilligen Befragung wählen 30 von 90 beide Formen. Ich weiß nicht, ob sie je nach Buch, Tageszeit oder Akku wechseln. Ich weiß nur, dass ich ihnen diese Entscheidung mit einem einzigen Format abnähme. Gleichheit beginnt für mich dort, wo alle denselben Gedanken erreichen können. Dafür muss ein Satz manchmal wachsen dürfen und manchmal einfach auf Papier liegen.",
+				"criteria": [
+					"Bild am Ende weitergeführt",
+					"Einwand mit Material geprüft",
+					"Eigene Wertung entwickelt"
+				]
+			}
+		},
+		"visual": {
+			"kind": "chart",
+			"title": "Im Modell · Lesefreiheit",
+			"initial": {
+				"blocks": [
+					{
+						"label": "Papier",
+						"text": "36 allein",
+						"tone": "subject"
+					},
+					{
+						"label": "Digital",
+						"text": "24 allein",
+						"tone": "predicate"
+					},
+					{
+						"label": "Überschneidung",
+						"text": "30 für beides",
+						"tone": "detail"
+					}
+				]
+			},
+			"steps": [
+				{
+					"label": "Papier",
+					"text": "36 allein",
+					"detail": "Die größte Einzelgruppe hat keine absolute Mehrheit.",
+					"blocks": [
+						{
+							"label": "Papier",
+							"text": "36 allein",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "40 Prozent",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Digital",
+					"text": "24 allein",
+					"detail": "54 von 90 wählen digital zumindest mit. Das ist keine Zustimmung zu einem Zwang.",
+					"blocks": [
+						{
+							"label": "Digital",
+							"text": "24 allein",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "plus 30",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Überschneidung",
+					"text": "30 für beides",
+					"detail": "Wer beide Gruppen addiert, zählt die gemischten Antworten zweimal.",
+					"blocks": [
+						{
+							"label": "Überschneidung",
+							"text": "30 für beides",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "Doppelzählung",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"chart": {
+				"unit": "Personen · Beispiel",
+				"max": 100,
+				"ticks": [
+					0,
+					25,
+					50,
+					75,
+					100
+				],
+				"bars": [
+					{
+						"label": "Gedruckt",
+						"value": 36
+					},
+					{
+						"label": "Digital",
+						"value": 24
+					},
+					{
+						"label": "Beides",
+						"value": 30
+					}
+				],
+				"emphasis": [
+					[
+						0
+					],
+					[
+						1
+					],
+					[
+						0,
+						1,
+						2
+					]
+				]
+			}
+		},
+		"extension": "Erweitere den Essay um eine widersprechende Erfahrung und verfasse daneben einen knappen Kommentar. Vergleiche, wann dein Urteil jeweils erkennbar wird."
+	},
+	{
+		"id": "dbos13-stimme",
+		"stage": "schreiben",
+		"title": "Der eigene Ton im Dialog mit KI",
+		"skill": "Stelle einer glatten Musterformulierung einen eigenen Stil gegenüber und steuere eine Überarbeitung mit gezielten Rückfragen.",
+		"bindings": [
+			"3.1",
+			"3.2"
+		],
+		"paragraphs": [
+			"Benenne bei einem Schreibauftrag Zielgruppe, gewünschte Wirkung und die Stellen, die erhalten bleiben sollen. Bitte um begründete Varianten und prüfe sie am eigenen Ziel. Ellipsen lassen grammatisch Erwartbares aus. Sie können einen Gedanken stocken lassen. Ein abstrakter Nominalstil schafft Distanz, die in einem Protokoll nützlich sein kann. Entscheide selbst, welche Wirkung dein Text braucht.",
+			"Beispiel: „Ich auch“ übernimmt das Klacken des Schlosses. Der Satz überträgt damit ein Geräusch auf das eigene Empfinden. „Enttäuschung“ erklärt es sofort und legt eine Emotion fest. Der Ausgangstext lässt auch Wut oder Erschöpfung zu."
+		],
+		"materialLabel": "Entwurfsblatt · simulierte KI",
+		"material": "Eigener Entwurf: „Um sechs klackt das Schloss. Ich auch. Innerlich.“\nAuftrag: „Verbessere den Stil.“\nSimulierte Antwort: „Die frühe Schließung der Einrichtung verursacht bei mir eine gewisse Enttäuschung.“\nZiel: Ein persönlicher Magazintext über fehlende Lernorte.",
+		"sourceIds": [
+			"lehrplan",
+			"bisher"
+		],
+		"takeaway": "Formuliere vor jeder Überarbeitung, welche Wirkung deiner eigenen Sprache erhalten bleiben soll.",
+		"lehrplan": "D13 · ab 2028/29 · 3.1 / 3.2 · bisher 3.1 / 3.2",
+		"check": {
+			"wrong": "Sie macht jeden Text sachlicher.",
+			"explanation": "Ausgelassenes muss ergänzt werden. Diese Arbeit der Lesenden kann Teil der gewünschten Wirkung sein.",
+			"hint": "Lies „Ich auch“ mit dem ergänzten Verb. Was verändert sich beim Sprechen?"
+		},
+		"cases": [
+			{
+				"prompt": "Was geht in der simulierten Antwort verloren?",
+				"answer": "Der abrupte Rhythmus",
+				"options": [
+					"Der abrupte Rhythmus",
+					"Der Bezug zur Schließung",
+					"Die Ich-Perspektive vollständig"
+				],
+				"feedback": "„Bei mir“ erhält den Selbstbezug, während ein langer Satz die kurzen Schläge ersetzt."
+			},
+			{
+				"prompt": "Welche Rückfrage stärkt die eigene Entscheidung?",
+				"answer": "Welche zwei Wirkungen hat der Satzbruch?",
+				"options": [
+					"Welche zwei Wirkungen hat der Satzbruch?",
+					"Kannst du alles endgültig richtig machen?",
+					"Welcher Stil ist immer überlegen?"
+				],
+				"feedback": "Die Frage fordert prüfbare Einschätzungen zur konkreten Stelle an."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Formuliere einen engeren Folgeauftrag und beurteile einen Vorteil der simulierten Version für eine andere Textsorte.",
+				"model": "Erkläre für ein Jugendmagazin zwei mögliche Lesarten von „Ich auch“. Behalte das Geräusch bei und schlage nur einen Übergang vor. Für eine Beschwerde wäre die klare Benennung des Anlasses in der glatten Variante hilfreich.",
+				"criteria": [
+					"Zielgruppe gesetzt",
+					"Eingriff begrenzt",
+					"Textsorten verglichen"
+				]
+			},
+			"2": {
+				"prompt": "Schreibe einen neuen Einstieg nach dem Rhythmus des Originals und brich ihn dann bewusst. Erläutere, was du gegen den simulierten Vorschlag entscheidest.",
+				"model": "Sechs Uhr. Ein Klick. Draußen. Während drinnen noch die Lampen brennen, versuche ich auf der Treppe den Rest des Kapitels zu lesen. Ich übernehme die kurzen Schläge, lasse danach aber Zeit verstreichen. Die Treppe zeigt die Folge der Schließung, ohne das Gefühl für die Lesenden festzulegen.",
+				"criteria": [
+					"Rhythmus aufgegriffen",
+					"Abweichung erklärt",
+					"Eigene Entscheidung begründet"
+				]
+			}
+		},
+		"visual": {
+			"kind": "sentence",
+			"title": "Im Modell · Entwurfsblatt",
+			"initial": {
+				"blocks": [
+					{
+						"label": "Geräusch",
+						"text": "klackt",
+						"tone": "subject"
+					},
+					{
+						"label": "Bruch",
+						"text": "Ich auch.",
+						"tone": "predicate"
+					},
+					{
+						"label": "Distanz",
+						"text": "Schließung",
+						"tone": "detail"
+					}
+				]
+			},
+			"steps": [
+				{
+					"label": "Geräusch",
+					"text": "klackt",
+					"detail": "Das Verb macht den Zugang zum Lernort hörbar.",
+					"blocks": [
+						{
+							"label": "Geräusch",
+							"text": "klackt",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "konkret",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Bruch",
+					"text": "Ich auch.",
+					"detail": "Die Auslassung zwingt zum gedanklichen Ergänzen des ungewöhnlichen Verbs.",
+					"blocks": [
+						{
+							"label": "Bruch",
+							"text": "Ich auch.",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "Übertragung",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Distanz",
+					"text": "Schließung",
+					"detail": "Die Substantivierung bündelt das Ereignis und lässt das Geräusch verschwinden.",
+					"blocks": [
+						{
+							"label": "Distanz",
+							"text": "Schließung",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "Vorgang",
+							"tone": "predicate"
+						}
+					]
+				}
+			]
+		},
+		"extension": "Erprobe den Folgeauftrag mit einem zugelassenen Werkzeug an einem erfundenen Text. Vergleiche zwei Antworten und dokumentiere die übernommenen Änderungen."
+	},
+	{
+		"id": "dbos13-konferenz",
+		"stage": "schreiben",
+		"title": "Schreibkonferenz mit Versionsvergleich",
+		"skill": "Hole gezielt Feedback ein, gewichte widersprüchliche Hinweise und überprüfe deine Überarbeitung.",
+		"bindings": [
+			"3.1",
+			"3.2"
+		],
+		"paragraphs": [
+			"Vereinbart im Team zuerst Textziel und Kriterien. Eine Person schreibt, eine zweite prüft die Belege, eine dritte liest aus Sicht des Publikums. Wechselt die Rollen und protokolliert Änderungen mit Grund. Kooperativ könnt ihr Abschnitte aufteilen, kollaborativ an derselben Aussage weiterdenken. Bearbeitet erst die Tragfähigkeit der Aussagen, dann Zusammenhang und Stil.",
+			"Beispiel: Die Frage der Lehrkraft betrifft die Reichweite des Belegs. Der Peer markiert einen gedanklichen Sprung. Ein Synonym löst beides nicht. Die konkrete Rückfrage „Wo endet der Nachweis?“ ist hilfreicher als „Wie findest du es?“"
+		],
+		"materialLabel": "Redaktionsprotokoll · fiktiv",
+		"material": "Entwurf: „Alle brauchen den Raum abends. Denn in unserer Lerngruppe wünschen sich fünf von acht längere Öffnungszeiten. Deshalb ist die neue Farbe schön.“\nPeer: „Der Schluss überrascht mich.“\nLehrkraft: „Wer ist mit alle gemeint?“\nSimulierte KI: „Ersetze brauchen durch benötigen.“",
+		"sourceIds": [
+			"lehrplan",
+			"bisher"
+		],
+		"takeaway": "Übersetze jeden brauchbaren Hinweis in eine Änderung und ein überprüfbares Ziel.",
+		"lehrplan": "D13 · ab 2028/29 · 3.1 / 3.2 · bisher 3.3",
+		"check": {
+			"wrong": "Ausschließlich einzelne Wiederholungen",
+			"explanation": "Ein gut klingender Satz kann weiterhin einen unzulässigen Schluss enthalten.",
+			"hint": "Überlege, ob ein anderes Verb das Problem mit „alle“ lösen würde."
+		},
+		"cases": [
+			{
+				"prompt": "Welcher Eingriff hat Vorrang?",
+				"answer": "Die Behauptung auf die Befragten begrenzen",
+				"options": [
+					"Die Behauptung auf die Befragten begrenzen",
+					"Das Verb durch ein Synonym ersetzen",
+					"Die Farbe genauer beschreiben"
+				],
+				"feedback": "Die Reichweite ist sachlich falsch, ein besserer Klang hilft noch nicht."
+			},
+			{
+				"prompt": "Welche Rückmeldung nennt Wirkung und Vorschlag?",
+				"answer": "Der Farbsatz verliert mich. Knüpfe an die Zeiten an.",
+				"options": [
+					"Der Farbsatz verliert mich. Knüpfe an die Zeiten an.",
+					"Der Schluss ist schlecht.",
+					"Ändere alles ab Satz zwei."
+				],
+				"feedback": "Das Feedback lokalisiert den Bruch und öffnet einen Weg zur Verbesserung."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Formuliere konstruktives Feedback zur Belegführung und gib eine überarbeitete Fassung mit begrenzter Folgerung.",
+				"model": "Die Zahl macht den Wunsch anschaulich. „Alle“ lässt mich aber an die ganze Schule denken. Nenne die Gruppe direkt. Neue Fassung: Fünf von acht Mitgliedern unserer Lerngruppe wünschen sich längere Öffnungszeiten. Wir schlagen deshalb eine schulweite Befragung vor.",
+				"criteria": [
+					"Stärke konkret benannt",
+					"Problem erklärt",
+					"Folgerung angepasst"
+				]
+			},
+			"2": {
+				"prompt": "Plane die nächste gemeinsame Revision. Formuliere zwei verschiedene Feedbackfragen und ein persönliches Trainingsziel mit Erfolgskontrolle.",
+				"model": "Wir markieren zu zweit alle Mengenwörter im selben Entwurf. Eine Person prüft sie an der Quelle, dann tauschen wir. Die Klasse frage ich, wen sie als Zielgruppe versteht. Die Lehrkraft frage ich, welcher Schluss noch unbelegt ist. Zahlen setze ich präzise ein, verallgemeinere aber zu schnell. In drei neuen Absätzen prüfe ich deshalb jeden Quantor und lasse die Belegstelle unabhängig zuordnen.",
+				"criteria": [
+					"Rollenwechsel geplant",
+					"Feedback differenziert",
+					"Stärke und Trainingsziel überprüfbar"
+				]
+			}
+		},
+		"visual": {
+			"kind": "timeline",
+			"title": "Im Modell · Redaktionsprotokoll",
+			"initial": {
+				"blocks": [
+					{
+						"label": "Diagnose",
+						"text": "alle",
+						"tone": "subject"
+					},
+					{
+						"label": "Revision",
+						"text": "Farbe",
+						"tone": "predicate"
+					},
+					{
+						"label": "Kontrolle",
+						"text": "Rückfrage",
+						"tone": "detail"
+					}
+				]
+			},
+			"steps": [
+				{
+					"label": "Diagnose",
+					"text": "alle",
+					"detail": "Die Behauptung reicht über die Gruppe hinaus und verwechselt Wunsch mit Bedarf.",
+					"blocks": [
+						{
+							"label": "Diagnose",
+							"text": "alle",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "acht Befragte",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Revision",
+					"text": "Farbe",
+					"detail": "Streiche den Farbsatz oder begründe seinen Zusammenhang mit der Öffnungszeit.",
+					"blocks": [
+						{
+							"label": "Revision",
+							"text": "Farbe",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "Themenbruch",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Kontrolle",
+					"text": "Rückfrage",
+					"detail": "Bitte eine neue Person, die betroffene Gruppe aus der Endfassung zu bestimmen.",
+					"blocks": [
+						{
+							"label": "Kontrolle",
+							"text": "Rückfrage",
+							"tone": "subject"
+						},
+						{
+							"label": "Fokus",
+							"text": "Geltungsbereich",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"timeline": {
+				"points": [
+					"Diagnose",
+					"Revision",
+					"Kontrolle"
+				],
+				"active": [
+					0,
+					1,
+					2
+				]
+			}
+		},
+		"extension": "Führt die Konferenz an einem eigenen Entwurf durch. Sichert zwei Fassungen und prüft nach einer Woche, ob sich euer Fehlerschwerpunkt verschoben hat."
+	},
+	{
+		"id": "dbos13-deutung",
+		"stage": "schreiben",
+		"title": "Eine Interpretation gegenlesen",
+		"skill": "Führe eine Deutung über drei Gattungen hinweg aus und prüfe sie an einem widerspenstigen Detail.",
+		"bindings": [
+			"3.3"
+		],
+		"paragraphs": [
+			"Eine Interpretation braucht eine prüfbare These und eine knappe Orientierung über Situation und Struktur. Wähle je Gattung ein Verfahren, das die These trägt. Unterscheide Figurenwissen und Schluss der Lesenden, beachte auf der Bühne das Verhältnis von Rede und Handlung und im Gedicht den Ort des Umbruchs. Prüfe dann, wo das gemeinsame Motiv seine Bedeutung ändert.",
+			"Beispiel: „Endlich“ gibt die Hoffnung eines erzählenden Ichs wieder. Das spätere Zählen kann Misstrauen anzeigen. Weil das Motiv des Vaters ungesagt bleibt, ist auch fürsorgliche Anteilnahme denkbar. Der Kontext erhöht das Gewicht der Machtfrage, entscheidet die Deutung aber nicht allein."
+		],
+		"materialLabel": "Texttriptychon · eigene Texte",
+		"material": "Epik: „Vater legte den Schlüssel auf mein Heft. Endlich vertraute er mir. Abends zählte er die Seiten.“\nDrama: Vater: „Dein Schlüssel.“ Tochter: „Zu welchem Zimmer?“ (Er schließt die Schublade.)\nLyrik: „Ein Schlüssel liegt in meiner Hand / und dreht / sich gegen mich.“\nKontext der fiktiven Texte: Nur die Eltern dürfen im Haus über den Zugang zum Arbeitszimmer entscheiden.",
+		"sourceIds": [
+			"lehrplan",
+			"bisher"
+		],
+		"takeaway": "Verbinde jeden Befund über seine Wirkung mit der These und prüfe mindestens eine Gegenlesart.",
+		"lehrplan": "D13 · ab 2028/29 · 3.3 · bisher 3.2",
+		"check": {
+			"wrong": "Die Zahl der zitierten Wörter",
+			"explanation": "Erst der begründete Übergang von der Beobachtung zur Bedeutung trägt die Interpretation.",
+			"hint": "Du hast den Zeilenbruch gefunden. Was fehlt noch, um damit deine These zu stützen?"
+		},
+		"cases": [
+			{
+				"prompt": "Welche Aussage ist eine Deutung des Ichs?",
+				"answer": "Der Vater schenkt dem Ich Vertrauen.",
+				"options": [
+					"Der Vater schenkt dem Ich Vertrauen.",
+					"Der Schlüssel liegt auf dem Heft.",
+					"Der Vater zählt die Seiten."
+				],
+				"feedback": "Die Haltung des Vaters wird aus einer Handlung erschlossen."
+			},
+			{
+				"prompt": "Welcher Befund gehört zur Dramaturgie?",
+				"answer": "Das Schließen ersetzt eine verbale Antwort.",
+				"options": [
+					"Das Schließen ersetzt eine verbale Antwort.",
+					"Ein Ich berichtet rückblickend.",
+					"Ein Reim beschließt die Szene."
+				],
+				"feedback": "Die Regieanweisung setzt eine Handlung an die Stelle der erwarteten Replik."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Schreibe zu der Szene eine kurze Orientierung und einen Deutungsabsatz. Beziehe die Hausregel und eine alternative Erklärung ein.",
+				"model": "Bei der Übergabe fragt die Tochter nach dem Raum. Statt ihn zu nennen, schließt der Vater eine Schublade. Vor dem Hintergrund des elterlichen Zugangsrechts kann diese stumme Replik die Besitzanzeige „Dein“ entwerten. Vielleicht räumt er auch nur auf. Dass die Szene hier abbricht, lässt die Tochter jedoch ohne gesicherte Auskunft.",
+				"criteria": [
+					"Situation verdichtet",
+					"Rede mit Handlung verbunden",
+					"Alternative abgewogen"
+				]
+			},
+			"2": {
+				"prompt": "Schreibe eine vergleichende Interpretation aller drei Miniaturen für eine Anthologie. Prüfe die These „Der Schlüssel befreit“ an Erzählhaltung, Bühnenhandlung und Versbau.",
+				"model": "Alle drei Texte übergeben eine Möglichkeit, deren Nutzen fraglich bleibt. Das erzählende Ich nennt die Geste Vertrauen. Im Licht des abendlichen Zählens klingt das erleichterte „Endlich“ vorschnell. Im Drama erhält die Tochter zwar sprachlich Besitz, auf ihre Frage folgt aber eine Schließbewegung. Die Macht über den Zugang bleibt bei den Eltern. Im Gedicht verspricht das isolierte „dreht“ noch die Öffnung. Erst nach dem Zeilenbruch richtet sich die Bewegung gegen die Stimme selbst. So wandert die Grenze vom kontrollierten Heft über die ausbleibende Antwort ins eigene Erleben. Befreiung erscheint als Erwartung, deren Einlösung alle drei Texte verweigern.",
+				"criteria": [
+					"Tragende Vergleichsthese",
+					"Gattungsspezifische Belege",
+					"Zusammenführender Schluss"
+				]
+			}
+		},
+		"visual": {
+			"kind": "outline",
+			"title": "Im Modell · Texttriptychon",
+			"initial": {
+				"blocks": [
+					{
+						"label": "1",
+						"text": "Schlüsselübergabe",
+						"tone": "depth-0"
+					},
+					{
+						"label": "2",
+						"text": "Vertrauen auf Probe",
+						"tone": "depth-0"
+					},
+					{
+						"label": "3",
+						"text": "Alternative",
+						"tone": "depth-0"
+					}
+				]
+			},
+			"steps": [
+				{
+					"label": "Orientierung",
+					"text": "Schlüsselübergabe",
+					"detail": "Die drei Miniaturen koppeln einen Gegenstand an eine ungeklärte Berechtigung.",
+					"blocks": [
+						{
+							"label": "1",
+							"text": "Schlüsselübergabe",
+							"tone": "depth-0"
+						},
+						{
+							"label": "1.1",
+							"text": "Zugang als Thema",
+							"tone": "depth-1"
+						},
+						{
+							"label": "1.2",
+							"text": "Drei Textformen",
+							"tone": "depth-1"
+						}
+					]
+				},
+				{
+					"label": "Analyse",
+					"text": "Vertrauen auf Probe",
+					"detail": "Die zeitliche Folge zwingt dazu, das „Endlich“ noch einmal zu prüfen.",
+					"blocks": [
+						{
+							"label": "2",
+							"text": "Vertrauen auf Probe",
+							"tone": "depth-0"
+						},
+						{
+							"label": "2.1",
+							"text": "Wende am Abend",
+							"tone": "depth-1"
+						},
+						{
+							"label": "2.2",
+							"text": "Stumme Replik",
+							"tone": "depth-1"
+						}
+					]
+				},
+				{
+					"label": "Prüfung",
+					"text": "Alternative",
+					"detail": "Das Zählen könnte Interesse anzeigen. Die verschlossene Schublade der Parallelfassung verstärkt jedoch den Verdacht.",
+					"blocks": [
+						{
+							"label": "3",
+							"text": "Alternative",
+							"tone": "depth-0"
+						},
+						{
+							"label": "3.1",
+							"text": "Fürsorge?",
+							"tone": "depth-1"
+						},
+						{
+							"label": "3.2",
+							"text": "Grenzen der Lesart",
+							"tone": "depth-1"
+						}
+					]
+				}
+			]
+		},
+		"extension": "Erweitere den Vergleich mit einem Motiv aus euren Ganzschriften. Prüfe an einer zweiten Stelle, wie der Entstehungskontext die erste Lesart verändert."
+	}
+]
