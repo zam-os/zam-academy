@@ -3,6 +3,7 @@
   "biologie-fos-12": {"appChecks": ["check-curriculum", "verify-release", "verify-browser"]},
   "biologie-fos-13": {"appChecks": ["check-curriculum", "verify-release", "verify-browser"]},
   "biologie-bos-12": {"appChecks": ["check-curriculum", "verify-release", "verify-browser"]},
+  "biologie-bos-13": {"appChecks": ["check-curriculum", "verify-release", "verify-browser"]},
   "biologie-gymnasium-11": {"cellChecks": ["validate-migration"]},
   "biologie-gymnasium-5": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-migration"]},
   "biologie-gymnasium-6": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-migration"]},

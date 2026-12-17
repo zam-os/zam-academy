@@ -1,0 +1,1098 @@
+[
+  {
+    "id": "bb13-sinne-reiz-reaktion",
+    "lb": 2,
+    "tracks": [
+      "ABU",
+      "GH",
+      "S"
+    ],
+    "bindings": {
+      "ABU": 2,
+      "GH": 2,
+      "S": 3
+    },
+    "title": "Reiz-Reaktions-Schema, Sinnesorgane und adäquate Reize",
+    "period": "B13 LB 2 (ABU, GH) · B13 LB 3 (S) · Neurophysiologie",
+    "intro": "Reizbarkeit ist ein Grundkennzeichen des Lebens: Sinneszellen wandeln passende Umweltreize in elektrische Signale um, die das Nervensystem blitzschnell in zielgerichtete Reaktionen übersetzt.",
+    "paragraphs": [
+      "Damit sich ein Organismus in einer veränderlichen Umwelt orientieren kann, greifen vier Stationen des neuronalen Reiz-Reaktions-Schemas ineinander: Ein Umweltreiz trifft auf ein spezialisiertes Sinnesorgan, dessen Rezeptoren den Reiz in eine elektrische Erregung (Rezeptorpotenzial) übersetzen. Über afferente (sensorische) Nervenbahnen gelangt die Information zum zentralen Nervensystem (ZNS), wird dort ausgewertet und über efferente (motorische) Bahnen an einen Effektor — etwa einen Skelettmuskel oder eine Drüse — weitergeleitet.",
+      "Jedes menschliche Sinnesorgan ist auf einen bestimmten adäquaten Reiz spezialisiert, für den seine Reizschwelle extrem niedrig liegt: Lichtsinneszellen der Netzhaut reagieren auf elektromagnetische Wellen im sichtbaren Bereich (ca. 380–750 nm), Haarsinneszellen des Innenohrs auf mechanische Schallschwingungen, Gleichgewichtsorgane auf Lage- und Drehbeschleunigungen, Riech- und Geschmacksknospen auf chemische Moleküle und Hautrezeptoren auf Druck, Temperatur oder Schmerz. Auch inadäquate Reize (z. B. ein Schlag aufs Auge) können eine Sinnesempfindung auslösen, benötigen aber weit mehr Energie.",
+      "Reaktionen laufen entweder willkürlich über die Großhirnrinde oder unwillkürlich als Reflex ab. Bei einem einfachen Reflex — wie dem Kniesehnen- oder Lidschlussreflex — verkürzt das Rückenmark bzw. der Hirnstamm den Schaltweg ohne bewusste Entscheidung. Das schützt den Körper innerhalb weniger Millisekunden vor Verletzungen und hält automatisch die Körperhaltung stabil."
+    ],
+    "example": "Ein fliegender Insektenkörper berührt die Hornhaut des Auges (mechanischer adäquater Reiz). Sensorische Fasern melden den Reiz an den Hirnstamm, der über motorische Fasern sofort den Ringmuskel des Augenlids aktiviert — das Lid schließt sich reflektorisch in unter 50 ms, noch bevor du die Bewegung bewusst wahrnimmst.",
+    "takeaway": "Im Reiz-Reaktions-Schema wandeln spezialisierte Sinnesrezeptoren adäquate Reize in elektrische Signale um, die über Afferenzen ins ZNS und über Efferenzen als Reflex oder willkürliche Bewegung zum Effektor laufen.",
+    "sourceIds": [
+      "lehrplan-abu",
+      "lehrplan-gh",
+      "lehrplan-s",
+      "dasgehirn"
+    ],
+    "quiz": {
+      "question": "Was versteht man in der Sinnesphysiologie unter dem adäquaten Reiz eines Sinnesorgans?",
+      "answer": "Diejenige Reizform, für die der Rezeptor spezialisiert ist und die geringste Reizschwelle besitzt.",
+      "wrong": [
+        "Jeden beliebigen Reiz, der so stark ist, dass er Gewebe schädigt.",
+        "Die motorische Antwort eines Muskels nach der Verarbeitung im Gehirn."
+      ],
+      "explanation": "Rezeptoren sind auf eine bestimmte Energieform angepasst (z. B. Licht am Auge, chemische Stoffe an der Zunge). Nur für diesen adäquaten Reiz ist die Empfindlichkeit maximal."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Sinnesorgane, Reizarten und Bahnen zuordnen",
+      "instruction": "Ordne die biologischen Beispiele den passenden Reiz- und Funktionskategorien zu.",
+      "categories": [
+        "Adäquater Reiz & Rezeptor",
+        "Inadäquater Reiz",
+        "Afferente Leitung",
+        "Efferente Leitung"
+      ],
+      "entries": [
+        {
+          "text": "Schallwellen biegen die Stereovilli der Haarsinneszellen in der Hörschnecke.",
+          "target": 0,
+          "feedback": "Mechanische Schallschwingungen sind der adäquate Reiz der Haarsinneszellen im Innenohr."
+        },
+        {
+          "text": "Ein starker Druck auf den geschlossenen Augapfel lässt Lichtblitze erscheinen.",
+          "target": 1,
+          "feedback": "Mechanischer Druck reizt Fotorezeptoren zwar, ist aber nicht ihre spezialisierte Reizform (inadäquater Reiz)."
+        },
+        {
+          "text": "Aktionspotenziale laufen von Dehnungsrezeptoren des Oberschenkels zum Rückenmark.",
+          "target": 2,
+          "feedback": "Afferente (sensorische) Bahnen leiten Informationen von der Peripherie zum ZNS."
+        },
+        {
+          "text": "Motoneurone leiten Impulse vom Rückenmark zur Streckmuskulatur des Beins.",
+          "target": 3,
+          "feedback": "Efferente (motorische) Bahnen leiten Befehle vom ZNS zum Erfolgsorgan (Effektor)."
+        },
+        {
+          "text": "Zuckermoleküle binden an Chemorezeptoren der Geschmacksknospen auf der Zunge.",
+          "target": 0,
+          "feedback": "Gelöste chemische Moleküle sind der adäquate Reiz des Geschmackssinns."
+        }
+      ],
+      "conclusion": "Afferenz und Efferenz bilden zusammen mit spezialisierten Rezeptoren und dem ZNS die funktionelle Grundlage jeder Reizverarbeitung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle den Ablauf des Kniesehnenreflexes mithilfe des Reiz-Reaktions-Schemas dar und benenne dabei Reiz, Rezeptor, Afferenz, Schaltstelle, Efferenz und Effektor.",
+        "hints": [
+          "Was passiert beim leichten Schlag auf die Sehne unterhalb der Kniescheibe im Oberschenkelmuskel?",
+          "Welche Rolle spielt das Rückenmark beim monosynaptischen Reflex?"
+        ],
+        "model": "Ein Schlag auf die Patellarsehne dehnt den Oberschenkelstreckmuskel (adäquater mechanischer Reiz). Muskelspindeln (Rezeptoren) registrieren die Dehnung und senden Erregungen über afferente sensorische Nervenfasern ins Rückenmark (ZNS). Dort erfolgt über eine einzige Synapse die direkte Umschaltung auf ein Motoneuron, das über seine efferente Bahn den Oberschenkelstreckmuskel (Effektor) zur Kontraktion veranlasst, sodass der Unterschenkel nach vorn schnellt.",
+        "criteria": [
+          "Alle sechs Stationen des Reiz-Reaktions-Schemas sind korrekt zugeordnet.",
+          "Muskeldehnung bzw. Muskelspindel wird als Reiz/Rezeptor benannt.",
+          "Die direkte Verschaltung im Rückenmark erklärt die hohe Reflexgeschwindigkeit."
+        ]
+      },
+      "2": {
+        "prompt": "Vergleiche den Lidschlussreflex mit dem bewussten Greifen nach einer Tasse im Hinblick auf Verarbeitungsweg, Geschwindigkeit und Anpassungsfähigkeit.",
+        "hints": [
+          "Welche Abschnitte des ZNS sind jeweils zwingend beteiligt?",
+          "Warum sind beide Reaktionstypen für den Menschen überlebenswichtig?"
+        ],
+        "model": "Der Lidschlussreflex verläuft über einen kurzen, fest verschalteten Bogen über den Hirnstamm, reagiert daher stereotyp und extrem schnell und schützt das empfindliche Auge unmittelbar vor Verletzungen. Das bewusste Greifen nach einer Tasse erfordert die Integration optischer, räumlicher und motorischer Informationen in der Großhirnrinde; es dauert länger, lässt sich aber flexibel an Gewicht, Temperatur und Position der Tasse anpassen.",
+        "criteria": [
+          "Unterschiedliche Schaltzentren (Hirnstamm vs. Großhirnrinde) sind klar gegenübergestellt.",
+          "Geschwindigkeit und Stereotypie des Reflexes sind mit der Flexibilität der Willkürbewegung verglichen.",
+          "Der biologische Nutzen beider Mechanismen ist schlüssig begründet."
+        ]
+      }
+    },
+    "figures": [
+      "bb13-sinne-reiz-reaktion"
+    ]
+  },
+  {
+    "id": "bb13-neuron-ruhepotenzial",
+    "lb": 2,
+    "tracks": [
+      "ABU",
+      "GH",
+      "S"
+    ],
+    "bindings": {
+      "ABU": 2,
+      "GH": 2,
+      "S": 3
+    },
+    "title": "Bau eines Neurons und Entstehung des Ruhepotenzials",
+    "period": "B13 LB 2 (ABU, GH) · B13 LB 3 (S) · Neurophysiologie",
+    "intro": "Nervenzellen sind Meister der Arbeitsteilung: Ihr stark verzweigter Bau und eine konstant geladene Zellmembran von rund −70 mV halten sie jederzeit einsatzbereit.",
+    "review": "Knüpft an Biomembran, passiven Transport und aktiven Transport aus B12 an.",
+    "paragraphs": [
+      "Ein typisches multipolares Wirbeltierneuron zeigt das Prinzip von Struktur und Funktion in Reinform: Stark verzweigte Dendriten vergrößern die Oberfläche für den Empfang zahlreicher Signale. Im Zellkörper (Soma) liegen Zellkern und Organellen für den intensiven Stoffwechsel. Am Axonhügel werden eingehende Potenziale verrechnet und in Aktionspotenziale übersetzt, die über das lange, oft von Gliazellen (Schwann-Zellen oder Oligodendrocyten) myelinisierte Axon mit Ranvier-Schnürringen bis zu den synaptischen Endknöpfchen laufen.",
+      "Im unerregten Zustand liegt über der Axonmembran ein Ruhepotenzial von etwa −70 mV (Zellinneres negativ gegenüber dem Extrazellularraum). Ursache ist die ungleiche Ionenverteilung kombiniert mit selektiver Membranpermeabilität: Innen überwiegen Kalium-Ionen (K⁺) und große, nicht membrangängige organische Anionen (A⁻), außen Natrium- (Na⁺) und Chlorid-Ionen (Cl⁻). Da die Ruhemembran fast ausschließlich über geöffnete Kalium-Leckkanäle für K⁺ durchlässig ist, diffundieren K⁺-Ionen ihrem Konzentrationsgefälle folgend nach außen und lassen negative Ladungen zurück, bis die wachsende elektrische Anziehung den weiteren Nettoausstrom bremst.",
+      "Weil die Membran für Na⁺-Ionen nicht vollkommen dicht ist, sickert fortlaufend ein kleiner Natrium-Leckstrom nach innen. Ohne Gegenmaßnahme würden sich die Ionengradienten allmählich abbauen und das Ruhepotenzial bräche zusammen. Deshalb arbeitet in der Membran dauerhaft die aktive Natrium-Kalium-Pumpe: Unter Spaltung von einem Molekül ATP transportiert sie jeweils 3 Na⁺-Ionen nach außen und 2 K⁺-Ionen zurück ins Zellinnere — ein erheblicher Teil des Energiebedarfs unseres Gehirns fließt in diesen aktiven Transport."
+    ],
+    "example": "Am Riesenaxon des Tintenfischs liegt die intrazelluläre K⁺-Konzentration etwa 20-mal bis 30-mal höher als außen, während außen rund 10-mal mehr Na⁺ vorliegt. Das reine K⁺-Gleichgewichtspotenzial läge bei etwa −85 mV; der geringe Na⁺-Leckstrom verschiebt das gemessene Ruhepotenzial auf etwa −70 mV.",
+    "takeaway": "Das Ruhepotenzial von etwa −70 mV entsteht durch ungleiche Ionenverteilung und hohe K⁺-Permeabilität; die ATP-abhängige Na⁺/K⁺-Pumpe (3 Na⁺ raus, 2 K⁺ rein) erhält die Gradienten dauerhaft aufrecht.",
+    "sourceIds": [
+      "lehrplan-abu",
+      "lehrplan-gh",
+      "lehrplan-s",
+      "dasgehirn"
+    ],
+    "quiz": {
+      "question": "Warum braucht ein unerregtes Neuron dauerhaft ATP zur Aufrechterhaltung seines Ruhepotenzials?",
+      "answer": "Die Na⁺/K⁺-Pumpe muss den ständigen passiven Na⁺-Leckstrom aktiv gegen das Konzentrationsgefälle ausgleichen.",
+      "wrong": [
+        "Kalium-Ionen können nur mithilfe von ATP passiv durch geöffnete Leckkanäle nach außen diffundieren.",
+        "Organische Anionen (A⁻) müssen fortlaufend aktiv in den Extrazellularraum gepumpt werden."
+      ],
+      "explanation": "Ohne den aktiven 3-Na⁺-raus / 2-K⁺-rein-Transport der Na⁺/K⁺-Pumpe würden eindringende Na⁺-Ionen und ausströmende K⁺-Ionen die Konzentrationsgradienten langfristig ausgleichen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Strukturen des Neurons und Kräfte am Ruhepotenzial zuordnen",
+      "instruction": "Ordne jede Aussage dem passenden Teilbereich der Neurophysiologie zu.",
+      "categories": [
+        "Neuronbau (Struktur & Funktion)",
+        "Passiver Ionenstrom",
+        "Aktiver Transport (ATP)"
+      ],
+      "entries": [
+        {
+          "text": "Stark verästelte Dendriten bieten Kontaktfläche für Hunderte synaptische Eingänge.",
+          "target": 0,
+          "feedback": "Oberflächenvergrößerung am Dendritenbaum ermöglicht die Aufnahme vielfältiger Signale."
+        },
+        {
+          "text": "K⁺-Ionen strömen durch ständig offene Leckkanäle entlang ihres chemischen Gefälles nach außen.",
+          "target": 1,
+          "feedback": "Diffusion durch offene Kanäle entlang des Gradienten erfolgt passiv ohne direkten ATP-Verbrauch."
+        },
+        {
+          "text": "Ein Membranprotein befördert unter ATP-Spaltung 3 Na⁺ nach außen und 2 K⁺ nach innen.",
+          "target": 2,
+          "feedback": "Die Na⁺/K⁺-ATPase arbeitet gegen beide Konzentrationsgefälle und stabilisiert das Ruhepotenzial."
+        },
+        {
+          "text": "Am Axonhügel laufen die Potenziale zusammen und lösen ab dem Schwellenwert ein Aktionspotenzial aus.",
+          "target": 0,
+          "feedback": "Der Axonhügel hat eine besonders hohe Dichte spannungsgesteuerter Na⁺-Kanäle und dient als Verrechnungsort."
+        },
+        {
+          "text": "Ein geringer Na⁺-Leckstrom dringt getrieben von Konzentrations- und Ladungsgefälle ins Zellinnere ein.",
+          "target": 1,
+          "feedback": "Sowohl das chemische als auch das elektrische Gefälle ziehen Na⁺ passiv in das negativ geladene Innere."
+        }
+      ],
+      "conclusion": "Erst das Zusammenspiel von passiver selektiver Permeabilität und aktiver Na⁺/K⁺-Pumpe macht die Nervenzelle dauerhaft erregbar."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre schrittweise, warum das Zellinnere eines Neurons im Ruhezustand gegenüber dem Außenraum negativ geladen ist, obwohl sowohl K⁺ als auch Na⁺ positiv geladene Kationen sind.",
+        "hints": [
+          "Welche Ionen können die Ruhemembran leicht passieren und in welche Richtung bewegen sie sich?",
+          "Welche Ladungsträger bleiben im Zellinneren zurück?"
+        ],
+        "model": "Im Zellinneren ist die Konzentration an K⁺-Ionen viel höher als außen, während große organische Anionen (A⁻) die Membran nicht passieren können. Weil in der Ruhemembran vor allem K⁺-Leckkanäle geöffnet sind, diffundieren positiv geladene K⁺-Ionen nach außen. Dadurch entsteht außen ein leichter Überschuss positiver Ladungen und innen ein Überschuss der zurückbleibenden negativen A⁻-Ionen, bis die elektrische Anziehung den weiteren Nettoausstrom bremst (ca. −70 mV).",
+        "criteria": [
+          "Die hohe intrazelluläre K⁺-Konzentration und die selektive K⁺-Permeabilität sind benannt.",
+          "Das Zurückbleiben der nicht membrangängigen negativen A⁻-Ionen wird erklärt.",
+          "Das Gleichgewicht aus chemischem und elektrischem Gefälle wird verständlich beschrieben."
+        ]
+      },
+      "2": {
+        "prompt": "Ein Zellgift blockiert die ATP-Produktion in den Mitochondrien eines Neurons. Prognostiziere und begründe, wie sich das Ruhepotenzial kurzfristig (Sekunden) und langfristig (Minuten bis Stunden) verändert.",
+        "hints": [
+          "Wird das Ruhepotenzial direkt durch die Pumpe erzeugt oder primär durch den bestehenden K⁺-Gradienten?",
+          "Welche Folge hat der anhaltende Na⁺-Leckstrom ohne laufende Na⁺/K⁺-Pumpe?"
+        ],
+        "model": "Kurzfristig bleibt das Ruhepotenzial nahezu unverändert, weil die vorhandenen Ionengradienten noch bestehen und K⁺-Ionen weiter passiv durch Leckkanäle diffundieren. Langfristig fällt jedoch die ATP-abhängige Na⁺/K⁺-Pumpe aus; der stetige Na⁺-Leckstrom nach innen und der K⁺-Verlust nach außen werden nicht mehr ausgeglichen. Dadurch flachen die Konzentrationsgradienten ab, das Membranpotenzial nähert sich 0 mV an und das Neuron verliert seine Erregbarkeit.",
+        "criteria": [
+          "Die kurzfristige Stabilität durch bestehende Konzentrationsgradienten wird korrekt erkannt.",
+          "Der Ausfall der Na⁺/K⁺-Pumpe durch ATP-Mangel wird als Ursache der langfristigen Depolarisation genannt.",
+          "Die Konsequenz (Annäherung an 0 mV, Verlust der Erregbarkeit) ist fachlich korrekt begründet."
+        ]
+      }
+    },
+    "figures": [
+      "bb13-neuron-ruhepotenzial"
+    ],
+    "lab": "ruhepotenzial"
+  },
+  {
+    "id": "bb13-aktionspotenzial-codierung",
+    "lb": 2,
+    "tracks": [
+      "ABU",
+      "GH",
+      "S"
+    ],
+    "bindings": {
+      "ABU": 2,
+      "GH": 2,
+      "S": 3
+    },
+    "title": "Aktionspotenzial, Refraktärphase und Frequenzcodierung",
+    "period": "B13 LB 2 (ABU, GH) · B13 LB 3 (S) · Neurophysiologie",
+    "intro": "Sobald eine Depolarisation den Schwellenwert überschreitet, feuert das Axon einen standardisierten Spannungsimpuls — wie stark ein Reiz war, verrät allein die Taktfolge.",
+    "paragraphs": [
+      "Ein Aktionspotenzial entsteht am Axonhügel, sobald ein Reiz die Membran vom Ruhepotenzial (−70 mV) bis zum Schwellenwert (etwa −50 mV) depolarisiert. Daraufhin öffnen sich spannungsgesteuerte Na⁺-Kanäle lawinenartig (positive Rückkopplung): Na⁺-Ionen strömen massenhaft ins Zellinnere, sodass sich die Membranspannung innerhalb von rund 1 ms bis auf etwa +30 mV umkehrt (Overshoot). Überschreitet ein Reiz die Schwelle nicht, entsteht gar kein Aktionspotenzial — erreicht er sie, läuft der Impuls stets mit voller Amplitude ab (Alles-oder-nichts-Prinzip).",
+      "Schon nach etwa 1 ms inaktivieren die spannungsgesteuerten Na⁺-Kanäle von selbst, während sich verzögert spannungsgesteuerte K⁺-Kanäle öffnen. Durch den raschen K⁺-Ausstrom fällt das Potenzial zurück in den negativen Bereich (Repolarisation). Weil sich die K⁺-Kanäle träge schließen, sinkt die Spannung kurzzeitig sogar unter das Ruhepotenzial (Hyperpolarisation auf ca. −80 mV). Während der absoluten Refraktärphase sind die Na⁺-Kanäle inaktiviert und überhaupt nicht erregbar; in der anschließenden relativen Refraktärphase lässt sich nur durch einen deutlich stärkeren Reiz ein neues Aktionspotenzial auslösen.",
+      "Da alle Aktionspotenziale eines Axons dieselbe Höhe (Amplitude) haben, kann die Reizstärke nicht über die Impulshöhe codiert werden. Stattdessen übersetzt das Neuron eine größere Reizintensität in eine höhere Frequenz von Aktionspotenzialen pro Sekunde (Frequenzcodierung), wobei die absolute Refraktärphase die Maximalfrequenz begrenzt (ca. 300–500 Hz). Bei lang anhaltendem, gleichbleibendem Reiz nimmt die Frequenz bei vielen Rezeptoren wieder ab (Reizadaptation) — deshalb spürst du deine Kleidung auf der Haut nach wenigen Sekunden kaum noch."
+    ],
+    "example": "Ein schwacher Druckreiz depolarisiert den Rezeptor knapp über −50 mV und löst 15 Aktionspotenziale pro Sekunde aus. Ein dreimal stärkerer Druckreiz erzeugt Impulse exakt derselben Höhe (+30 mV), steigert aber die Impulsfolge auf 90 Aktionspotenziale pro Sekunde. Beträgt die absolute Refraktärzeit 2 ms, sind theoretisch höchstens 500 Impulse pro Sekunde möglich.",
+    "takeaway": "Das Aktionspotenzial beruht auf dem zeitlich versetzten Öffnen spannungsgesteuerter Na⁺- und K⁺-Kanäle nach dem Alles-oder-nichts-Prinzip; die Refraktärphase sichert Einbahnleitung, und die Reizstärke wird über die Impulsfrequenz codiert.",
+    "sourceIds": [
+      "lehrplan-abu",
+      "lehrplan-gh",
+      "lehrplan-s",
+      "dasgehirn"
+    ],
+    "quiz": {
+      "question": "Wie verschlüsselt ein Axon die Information, dass ein Reiz deutlich stärker geworden ist?",
+      "answer": "Durch eine höhere Frequenz gleich hoher Aktionspotenziale pro Zeiteinheit.",
+      "wrong": [
+        "Durch deutlich höhere Amplituden der Aktionspotenziale bis über +120 mV.",
+        "Durch eine längere absolute Refraktärphase mit langsamerer Weiterleitung."
+      ],
+      "explanation": "Wegen des Alles-oder-nichts-Prinzips bleibt die Amplitude konstant (rund +30 mV). Stärkere Reize lösen häufiger aufeinanderfolgende Aktionspotenziale aus (Frequenzcodierung)."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Phasen eines Aktionspotenzials ordnen",
+      "instruction": "Bringe die fünf molekularen Ereignisse eines Aktionspotenzials in die exakte zeitliche Abfolge.",
+      "categories": [],
+      "entries": [
+        {
+          "text": "Überschwellige Depolarisation auf ca. −50 mV öffnet spannungsgesteuerte Na⁺-Kanäle",
+          "target": 0,
+          "feedback": "Erst das Überschreiten des Schwellenwerts startet die lawinenartige Kanalöffnung."
+        },
+        {
+          "text": "Massenhafter Na⁺-Einstrom kehrt das Membranpotenzial bis etwa +30 mV um (Depolarisation)",
+          "target": 1,
+          "feedback": "Der rasche Na⁺-Einstrom erzeugt den steilen Aufstrich und den positiven Overshoot."
+        },
+        {
+          "text": "Na⁺-Kanäle inaktivieren; spannungsgesteuerte K⁺-Kanäle öffnen und K⁺ strömt aus (Repolarisation)",
+          "target": 2,
+          "feedback": "Inaktivierung der Na⁺-Kanäle und K⁺-Ausstrom führen die Spannung rasch zurück."
+        },
+        {
+          "text": "Träges Schließen der K⁺-Kanäle senkt das Potenzial kurzzeitig unter −70 mV (Hyperpolarisation)",
+          "target": 3,
+          "feedback": "Während der Hyperpolarisation ist die Membran schwerer erregbar (relative Refraktärphase)."
+        },
+        {
+          "text": "Alle spannungsgesteuerten Kanäle sind geschlossen; Ruhepotenzial bei −70 mV ist wiederhergestellt",
+          "target": 4,
+          "feedback": "Das Ausgangspotenzial steht bereit; die Na⁺/K⁺-Pumpe gleicht die geringen Ionenverschiebungen langfristig aus."
+        }
+      ],
+      "conclusion": "Jeder Kurvenabschnitt des Aktionspotenzials entspricht direkt dem Öffnungs- und Inaktivierungszustand der beteiligten Ionenkanäle."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre, welche zwei biologischen Aufgaben die absolute Refraktärphase für die Signalübertragung im Axon erfüllt.",
+        "hints": [
+          "Denke an die Richtung, in der sich ein Aktionspotenzial entlang des Axons ausbreitet.",
+          "Überlege, was mit einzelnen Impulsen bei sehr starkem Dauerreiz ohne Refraktärzeit geschehen würde."
+        ],
+        "model": "Erstens sorgt die absolute Refraktärphase für eine gerichtete Weiterleitung: Der soeben erregte Membranabschnitt kann durch Ausgleichsströme nicht sofort erneut erregt werden, sodass das Aktionspotenzial nicht rückwärts läuft. Zweitens verhindert sie ein Verschmelzen aufeinanderfolgender Impulse zu einer Dauererregung und legt eine Obergrenze für die Aktionspotenzialfrequenz fest.",
+        "criteria": [
+          "Die Verhinderung der Rückwärtsleitung (Einbahnstraße) wird begründet.",
+          "Die Trennung einzelner Impulse bzw. Begrenzung der Maximalfrequenz wird genannt.",
+          "Die Ursache (Inaktivierung spannungsgesteuerter Na⁺-Kanäle) wird erwähnt."
+        ]
+      },
+      "2": {
+        "prompt": "Das Kugelfischgift Tetrodotoxin (TTX) blockiert selektiv spannungsgesteuerte Na⁺-Kanäle. Erkläre die Folgen für Ruhepotenzial, Aktionspotenzial und Atmung.",
+        "hints": [
+          "Sind spannungsgesteuerte Na⁺-Kanäle am Ruhepotenzial beteiligt?",
+          "Was bedeutet der Ausfall von Aktionspotenzialen für motorische Nerven der Atemmuskulatur?"
+        ],
+        "model": "Das Ruhepotenzial bleibt zunächst bestehen, weil es vor allem auf ständig offenen K⁺-Leckkanälen und der Na⁺/K⁺-Pumpe beruht. Sobald jedoch ein Reiz eintrifft, können sich die blockierten spannungsgesteuerten Na⁺-Kanäle nicht öffnen — es entsteht keine schnelle Depolarisation und kein Aktionspotenzial. Dadurch fällt die Erregungsleitung in motorischen Nerven aus, was zur schlaffen Lähmung der Skelett- und Atemmuskulatur (Atemstillstand) führt.",
+        "criteria": [
+          "Das Erhaltenbleiben des Ruhepotenzials wird korrekt begründet.",
+          "Das Ausbleiben der Depolarisation und damit des Aktionspotenzials ist hergeleitet.",
+          "Die physiologische Konsequenz (Lähmung der Atemmuskulatur) ist schlüssig abgeleitet."
+        ]
+      }
+    },
+    "figures": [
+      "bb13-aktionspotenzial-codierung"
+    ],
+    "lab": "aktionspotenzial"
+  },
+  {
+    "id": "bb13-erregungsleitung",
+    "lb": 2,
+    "tracks": [
+      "ABU",
+      "GH",
+      "S"
+    ],
+    "bindings": {
+      "ABU": 2,
+      "GH": 2,
+      "S": 3
+    },
+    "title": "Kontinuierliche und saltatorische Erregungsleitung",
+    "period": "B13 LB 2 (ABU, GH) · B13 LB 3 (S) · Neurophysiologie",
+    "intro": "Wie schafft ein menschlicher Nervenimpuls einen Meter Weg in einer Hundertstelsekunde, ohne dicke Riesenaxone zu brauchen? Die Evolution fand zwei verschiedene Strategien.",
+    "paragraphs": [
+      "Bei der kontinuierlichen Erregungsleitung an marklosen (unmyelinisierten) Axonen breitet sich ein Aktionspotenzial lückenlos Schritt für Schritt aus: Einströmende Na⁺-Ionen erzeugen im Axoninneren elektrische Ausgleichsströme zum direkt benachbarten, noch ruhenden Membranabschnitt. Dort überschreitet die Spannung den Schwellenwert und löst ein neues Aktionspotenzial aus. Weil der vorherige Abschnitt refraktär ist, wandert die Erregung gerichtet weiter — allerdings relativ langsam (meist 0,5–2 m/s bei dünnen Fasern).",
+      "Schnelle Reaktionen lassen sich auf zwei evolutionären Wegen erreichen: Wirbellose wie Tintenfische steigern den Axondurchmesser auf bis zu 1 mm (Riesenaxon), wodurch der elektrische Längswiderstand sinkt und Geschwindigkeiten bis rund 25 m/s möglich werden — allerdings bei enormem Platz- und Energiebedarf. Wirbeltiere entwickelten stattdessen die Myelinscheide (Markscheide): Gliazellen wickeln sich isolierend um das Axon und lassen nur alle 0,5–2 mm winzige Lücken frei, die Ranvier-Schnürringe.",
+      "An diesen myelinisierten Fasern springt die Erregung von Schnürring zu Schnürring (saltatorische Erregungsleitung). Unter der isolierenden Myelinscheide verliert der Ausgleichsstrom kaum Ladung über die Membran, sodass schon ein dünnes Axon (ca. 10–20 µm) Geschwindigkeiten bis 120 m/s erreicht. In der Kosten-Nutzen-Analyse überzeugt die saltatorische Leitung doppelt: Sie spart extrem viel Raum im Nervenbündel und senkt den ATP-Verbrauch drastisch, weil Ionenströme und anschließende Na⁺/K⁺-Pumparbeit nur an den kleinen Schnürringen anfallen."
+    ],
+    "example": "Ein 1 m langes, myelinisiertes menschliches Motoneuron (Durchmesser 15 µm) leitet mit 100 m/s in 10 ms. Ein markloses Tintenfisch-Riesenaxon braucht rund 500 µm Durchmesser — also mehr als das 1.000-fache an Querschnittsfläche — und erreicht dennoch nur etwa 20–25 m/s (40–50 ms pro Meter).",
+    "takeaway": "Saltatorische Leitung an myelinisierten Axonen kombiniert hohe Leitungsgeschwindigkeit (bis 120 m/s) mit kleinem Faserdurchmesser und geringem ATP-Bedarf — ein entscheidender evolutionärer Vorteil großer Wirbeltiergehirne.",
+    "sourceIds": [
+      "lehrplan-abu",
+      "lehrplan-gh",
+      "lehrplan-s",
+      "dasgehirn"
+    ],
+    "quiz": {
+      "question": "Warum verbraucht die saltatorische Erregungsleitung pro Meter deutlich weniger ATP als die kontinuierliche Leitung?",
+      "answer": "Aktionspotenziale und Ionenströme treten nur an den Ranvier-Schnürringen auf, sodass die Na⁺/K⁺-Pumpe viel weniger Ionen zurückpumpen muss.",
+      "wrong": [
+        "Myelinisierte Axone besitzen überhaupt keine Na⁺/K⁺-Pumpen und arbeiten rein passiv.",
+        "Unter der Myelinscheide bewegen sich die Aktionspotenziale mit Lichtgeschwindigkeit ohne Ionen."
+      ],
+      "explanation": "Die isolierende Myelinscheide begrenzt den transmembranösen Ionenaustausch auf die winzigen Schnürringe. Entsprechend geringer ist der anschließende ATP-Verbrauch zur Wiederherstellung der Ionengradienten."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Kontinuierliche vs. saltatorische Erregungsleitung vergleichen",
+      "instruction": "Ordne jede Eigenschaft dem passenden Nervenfasertyp zu.",
+      "dataTable": {
+        "title": "Leitungsgeschwindigkeit nach Fasertyp und Durchmesser",
+        "unit": "m/s",
+        "rows": [
+          {
+            "label": "Marklos, dünn (1 µm, Schmerzfaser)",
+            "value": 1
+          },
+          {
+            "label": "Marklos, Riesenaxon (500 µm, Tintenfisch)",
+            "value": 25
+          },
+          {
+            "label": "Myelinisiert (15 µm, Skelettmuskel-Motoneuron)",
+            "value": 100
+          }
+        ],
+        "note": "Richtwerte bei Körpertemperatur bzw. Meerestemperatur."
+      },
+      "categories": [
+        "Kontinuierlich (marklos)",
+        "Saltatorisch (myelinisiert)"
+      ],
+      "entries": [
+        {
+          "text": "Spannungsgesteuerte Na⁺-Kanäle sind dicht auf die Ranvier-Schnürringe konzentriert.",
+          "target": 1,
+          "feedback": "Nur an den unbedeckten Schnürringen werden neue Aktionspotenziale ausgelöst."
+        },
+        {
+          "text": "Jeder unmittelbar benachbarte Membranabschnitt muss nacheinander neu depolarisiert werden.",
+          "target": 0,
+          "feedback": "Bei marklosen Fasern erfolgt die Erregungsbildung lückenlos über die gesamte Axonlänge."
+        },
+        {
+          "text": "Erreicht bei nur 15 µm Durchmesser Leitungsgeschwindigkeiten um 100 m/s.",
+          "target": 1,
+          "feedback": "Die elektrische Isolation durch Myelin ermöglicht enorme Geschwindigkeit auf engstem Raum."
+        },
+        {
+          "text": "Verbraucht pro Impuls und Wegstrecke vergleichsweise viel ATP für die Na⁺/K⁺-Pumpe.",
+          "target": 0,
+          "feedback": "Weil überall entlang der Membran Ionen fließen, fällt viel Pumparbeit an."
+        },
+        {
+          "text": "Störungen durch Abbau der Isolierschicht (z. B. bei Multipler Sklerose) verlangsamen oder blockieren Signale.",
+          "target": 1,
+          "feedback": "Wird das Myelin zerstört, gehen Ausgleichsströme verloren und die saltatorische Leitung bricht ein."
+        }
+      ],
+      "conclusion": "Myelinisierung löst das Zielkonflikt-Dreieck aus Geschwindigkeit, Platzbedarf und Energieaufwand."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Führe eine kurze Kosten-Nutzen-Analyse für die kontinuierliche und die saltatorische Erregungsleitung unter den Gesichtspunkten Platzbedarf, Energieverbrauch und Geschwindigkeit durch.",
+        "hints": [
+          "Vergleiche die benötigte Dicke eines Axons für schnelles Leiten.",
+          "Bewerte den ATP-Verbrauch der Na⁺/K⁺-Pumpe in beiden Fällen."
+        ],
+        "model": "Die kontinuierliche Leitung benötigt keine Gliazell-Hülle, ist bei dünnen Fasern aber langsam und bei großen Durchmessern (Riesenaxon) extrem platz- und energieaufwendig, da auf der gesamten Membranfläche Ionen fließen. Die saltatorische Leitung erfordert den Bau der Myelinscheide, liefert dafür aber höchste Geschwindigkeiten (bis 120 m/s) bei winzigem Durchmesser und stark reduziertem ATP-Bedarf, weil Ionenströme nur an den Schnürringen stattfinden.",
+        "criteria": [
+          "Geschwindigkeit, Platzbedarf und Energieverbrauch sind für beide Typen verglichen.",
+          "Die Rolle der Myelinscheide und der Ranvier-Schnürringe wird korrekt erklärt.",
+          "Ein klares Fazit zum evolutionären Vorteil bei Wirbeltieren wird gezogen."
+        ]
+      },
+      "2": {
+        "prompt": "Bei der Autoimmunerkrankung Multiple Sklerose (MS) greift das Immunsystem die Myelinscheiden im ZNS an. Erkläre auf zellulärer Ebene, warum Betroffene häufig verzögerte Bewegungen, Sehstörungen oder Kraftverlust erleben.",
+        "hints": [
+          "Was passiert mit den elektrischen Ausgleichsströmen, wenn die isolierende Hülle lückenhaft wird?",
+          "Welche Rolle spielt die Dichte spannungsgesteuerter Na⁺-Kanäle unter dem ehemaligen Myelin?"
+        ],
+        "model": "Durch den Verlust der isolierenden Myelinscheide fließen die elektrischen Ausgleichsströme vorzeitig über die freigelegte Membran ab. Weil unter dem ehemaligen Myelin nur wenige spannungsgesteuerte Na⁺-Kanäle sitzen, erreicht die Depolarisation am nächsten Schnürring den Schwellenwert deutlich später oder gar nicht mehr. Die Folge sind stark verlangsamte oder blockierte Signale in motorischen und sensorischen Bahnen, was sich als Kraftverlust, Koordinations- oder Sehstörung äußert.",
+        "criteria": [
+          "Der Verlust der elektrischen Isolation (Leckströme) wird beschrieben.",
+          "Die fehlende bzw. geringe Na⁺-Kanaldichte im ehemaligen Internodium wird genannt.",
+          "Der Übergang von verlangsamter/blockierter Leitung zu den klinischen Symptomen ist schlüssig."
+        ]
+      }
+    },
+    "figures": [
+      "bb13-erregungsleitung"
+    ],
+    "lab": "erregungsleitung"
+  },
+  {
+    "id": "bb13-synapse-verrechnung",
+    "lb": 2,
+    "tracks": [
+      "ABU",
+      "GH",
+      "S"
+    ],
+    "bindings": {
+      "ABU": 2,
+      "GH": 2,
+      "S": 3
+    },
+    "title": "Chemische Synapse, neuromuskuläre Übertragung und Verrechnung",
+    "period": "B13 LB 2 (ABU, GH) · B13 LB 3 (S) · Neurophysiologie",
+    "intro": "Synapsen sind keine bloßen Kabelverbinder: An ihnen werden elektrische Signale chemisch übersetzt, auf Muskeln übertragen und mit hemmenden oder erregenden Eingängen verrechnet.",
+    "paragraphs": [
+      "Erreicht ein Aktionspotenzial das synaptische Endknöpfchen einer erregenden chemischen Synapse (z. B. einer neuromuskulären motorischen Endplatte), öffnen sich spannungsgesteuerte Ca²⁺-Kanäle. Der Ca²⁺-Einstrom bewirkt, dass Vesikel mit dem Neurotransmitter Acetylcholin (ACh) mit der präsynaptischen Membran verschmelzen und ihren Inhalt durch Exocytose in den synaptischen Spalt ausschütten. Die Transmittermoleküle diffundieren zur postsynaptischen Membran und binden dort nach dem Schlüssel-Schloss-Prinzip an ligandengesteuerte Na⁺-Kanäle.",
+      "Durch den anschließenden Na⁺-Einstrom depolarisiert die postsynaptische Membran — es entsteht ein erregendes postsynaptisches Potenzial (EPSP) bzw. an der Muskelfaser ein Endplattenpotenzial, das bei Überschreiten des Schwellenwerts ein Muskelaktionspotenzial auslöst. Damit die Dauererregung ausbleibt, spaltet das Enzym Acetylcholinesterase den Transmitter im Spalt in Acetat und Cholin; die Spaltprodukte werden präsynaptisch wieder aufgenommen und unter ATP-Einsatz neu zu ACh verknüpft.",
+      "Im zentralen Nervensystem enden oft Tausende erregende und hemmende Synapsen an einem einzigen Neuron. Hemmende Synapsen (z. B. mit GABA) öffnen Cl⁻- oder K⁺-Kanäle und erzeugen ein hemmendes postsynaptisches Potenzial (IPSP, Hyperpolarisation). Am Axonhügel werden alle eingehenden EPSP und IPSP verrechnet: Treffen rasch hintereinander Impulse derselben Synapse ein, spricht man von zeitlicher Summation; wirken mehrere Synapsen gleichzeitig zusammen, von räumlicher Summation. Nur wenn die Summe am Axonhügel den Schwellenwert erreicht, feuert das Neuron."
+    ],
+    "example": "Am Axonhügel eines Interneurons treffen gleichzeitig drei erregende Synapsen (+10 mV, +12 mV, +8 mV) und eine hemmende Synapse (−12 mV) ein. Die räumliche Summation ergibt +18 mV; ausgehend von −70 mV steigt das Potenzial auf −52 mV und bleibt knapp unter dem Schwellenwert von −50 mV — das Neuron feuert noch nicht.",
+    "takeaway": "Chemische Synapsen wandeln elektrische Impulse über Ca²⁺-Einstrom und Neurotransmitter in postsynaptische Potenziale um; erst die zeitliche und räumliche Summation von EPSP und IPSP am Axonhügel entscheidet über ein neues Aktionspotenzial.",
+    "sourceIds": [
+      "lehrplan-abu",
+      "lehrplan-gh",
+      "lehrplan-s",
+      "dasgehirn"
+    ],
+    "quiz": {
+      "question": "Welche Ionen lösen im synaptischen Endknöpfchen unmittelbar die Exocytose der Transmittervesikel aus?",
+      "answer": "Ca²⁺-Ionen, die durch spannungsgesteuerte Calciumkanäle einströmen.",
+      "wrong": [
+        "Cl⁻-Ionen, die den synaptischen Spalt hyperpolarisieren.",
+        "K⁺-Ionen, die durch das Enzym Acetylcholinesterase freigesetzt werden."
+      ],
+      "explanation": "Das eintreffende Aktionspotenzial öffnet spannungsgesteuerte Ca²⁺-Kanäle in der präsynaptischen Membran; je höher der Ca²⁺-Einstrom, desto mehr Vesikel verschmelzen."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Ablauf an einer cholinergen neuromuskulären Synapse",
+      "instruction": "Ordne die fünf Vorgänge bei der Erregungsübertragung auf eine Skelettmuskelfaser zeitlich richtig.",
+      "categories": [],
+      "entries": [
+        {
+          "text": "Aktionspotenzial erreicht Endknöpfchen und öffnet spannungsgesteuerte Ca²⁺-Kanäle",
+          "target": 0,
+          "feedback": "Der Ca²⁺-Einstrom ist der direkte Auslöser der chemischen Signalwandlung."
+        },
+        {
+          "text": "Vesikel verschmelzen per Exocytose und setzen Acetylcholin in den synaptischen Spalt frei",
+          "target": 1,
+          "feedback": "Das elektrische Signal wird in eine chemische Transmitterkonzentration übersetzt."
+        },
+        {
+          "text": "Acetylcholin bindet an Rezeptoren der Muskelfaser und öffnet ligandengesteuerte Na⁺-Kanäle",
+          "target": 2,
+          "feedback": "Das Schlüssel-Schloss-Prinzip sorgt für spezifische Kanalöffnung an der postsynaptischen Membran."
+        },
+        {
+          "text": "Na⁺-Einstrom erzeugt ein Endplattenpotenzial, das ein Aktionspotenzial der Muskelfaser auslöst",
+          "target": 3,
+          "feedback": "Aus dem chemischen Signal entsteht wieder ein elektrischer Impuls im Effektor."
+        },
+        {
+          "text": "Acetylcholinesterase spaltet ACh; Kanäle schließen und Cholin wird wieder aufgenommen",
+          "target": 4,
+          "feedback": "Der rasche Transmitterabbau beendet die Erregung und macht die Synapse wieder aufnahmefähig."
+        }
+      ],
+      "conclusion": "Elektrisch → chemisch → elektrisch: Diese doppelte Wandlung macht Synapsen zu flexiblen Schalt- und Rechenstellen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre den Unterschied zwischen zeitlicher und räumlicher Summation und beschreibe, welche Rolle hemmende Synapsen (IPSP) dabei spielen.",
+        "hints": [
+          "Betrachte die Anzahl beteiligter Synapsen und die zeitliche Abfolge der Signale.",
+          "Wie verändern Cl⁻-Einstrom oder K⁺-Ausstrom das Membranpotenzial am Axonhügel?"
+        ],
+        "model": "Bei der zeitlichen Summation treffen an derselben Synapse in sehr kurzem Abstand mehrere Aktionspotenziale ein, sodass sich ihre einzelnen EPSP überlagern. Bei der räumlichen Summation wirken mehrere verschiedene Synapsen gleichzeitig auf dasselbe Neuron ein. Hemmende Synapsen erzeugen durch Cl⁻-Einstrom oder K⁺-Ausstrom eine Hyperpolarisation (IPSP), die erregenden EPSP entgegenwirkt und so verhindert, dass schwache oder unerwünschte Reize den Schwellenwert am Axonhügel erreichen.",
+        "criteria": [
+          "Zeitliche und räumliche Summation sind treffend unterschieden.",
+          "Die Ionenbasis und Wirkung eines IPSP (Hyperpolarisation) ist genannt.",
+          "Der Axonhügel ist als Ort der Schwellenwertentscheidung benannt."
+        ]
+      },
+      "2": {
+        "prompt": "Ein Insektizid hemmt irreversibel das Enzym Acetylcholinesterase an neuromuskulären Synapsen. Leite aus den Synapsenvorgängen ab, welche Art von Muskellähmung (schlaff oder krampfartig) entsteht.",
+        "hints": [
+          "Was geschieht mit der Acetylcholin-Konzentration im synaptischen Spalt, wenn der Abbau stoppt?",
+          "Wie verhalten sich die ligandengesteuerten Na⁺-Kanäle an der Muskelfaser?"
+        ],
+        "model": "Wird die Acetylcholinesterase blockiert, verbleibt Acetylcholin dauerhaft im synaptischen Spalt und hält die ligandengesteuerten Na⁺-Kanäle der motorischen Endplatte geöffnet. Es kommt zu einer unkontrollierten Dauerdepolarisation der Muskelfaser und damit zu heftigen Dauerkrämpfen (spastische bzw. krampfartige Lähmung), die bis zum Atemstillstand führen können.",
+        "criteria": [
+          "Der fehlende Abbau von Acetylcholin im synaptischen Spalt ist korrekt beschrieben.",
+          "Die anhaltende Öffnung der postsynaptischen Na⁺-Kanäle und Dauerdepolarisation wird hergeleitet.",
+          "Das Symptom (krampfartige/spastische Lähmung statt schlaffer Lähmung) ist korrekt gefolgert."
+        ]
+      }
+    },
+    "figures": [
+      "bb13-synapse-verrechnung"
+    ],
+    "lab": "synapse"
+  },
+  {
+    "id": "bb13-neurotoxine-sucht",
+    "lb": 2,
+    "tracks": [
+      "ABU",
+      "GH",
+      "S"
+    ],
+    "bindings": {
+      "ABU": 2,
+      "GH": 2,
+      "S": 3
+    },
+    "title": "Synapsengifte, Medikamente und Neurobiologie der Sucht",
+    "period": "B13 LB 2 (ABU, GH) · B13 LB 3 (S) · Neurophysiologie",
+    "intro": "Chemische Synapsen sind hochsensible Schaltstellen — schon winzige Mengen von Neurotoxinen, Schmerzmitteln oder Suchtstoffen greifen gezielt in ihre Molekülketten ein.",
+    "paragraphs": [
+      "Fast jeder Schritt der synaptischen Übertragung kann durch Fremdstoffe verstärkt oder blockiert werden: Botulinumtoxin verhindert präsynaptisch die Vesikelverschmelzung (schlaffe Lähmung). Das Gift der Schwarzen Witwe (α-Latrotoxin) erzwingt dagegen eine unkontrollierte Dauerentleerung aller Vesikel (Krämpfe). Postsynaptisch blockiert das Pfeilgift Curare kompetitiv die Acetylcholinrezeptoren der Skelettmuskulatur, während Atropin aus der Tollkirsche muskarinische ACh-Rezeptoren im parasympathischen Nervensystem hemmt und so Pupillen erweitert und die Herzfrequenz steigert.",
+      "Auch wirksame Medikamente nutzen gezielt synaptische Rezeptoren: Morphin bindet an Opioidrezeptoren im ZNS, hemmt die Weiterleitung von Schmerzsignalen und hilft schwerkranken Patientinnen und Patienten — birgt bei missbräuchlicher Einnahme aber ein hohes Abhängigkeits- und Atemdepressionsrisiko. Schlaf- und Beruhigungsmittel (z. B. Benzodiazepine) verstärken hemmende GABA-Synapsen und können bei dauerhafter, unkontrollierter Einnahme ebenfalls zu Medikamentenmissbrauch führen.",
+      "Sucht entsteht neurobiologisch vor allem im mesolimbischen Belohnungssystem: Suchtmittel wie Nikotin, Alkohol, Kokain oder Opioide erhöhen unnatürlich stark die Dopamin-Konzentration im synaptischen Spalt (z. B. durch verstärkte Ausschüttung oder blockierte Wiederaufnahme). Das Gehirn reagiert mit Gegenanpassung (Toleranzentwicklung): Es baut Dopaminrezeptoren ab oder drosselt die eigene Ausschüttung. Bleibt der Stoff aus, drohen Entzugssymptome und starkes Suchtverlangen — nachhaltige Prävention stützt sich daher auf Schutzfaktoren wie Stressbewältigung, soziale Einbindung, realistische Risikoaufklärung und frühzeitige professionelle Hilfe."
+    ],
+    "example": "Kokain blockiert präsynaptische Dopamintransporter, sodass ausgeschüttetes Dopamin viel länger im synaptischen Spalt bleibt und intensive Euphorie auslöst. Nach wiederholtem Konsum verringert die postsynaptische Zelle ihre Rezeptordichte — derselbe Effekt verlangt nun höhere Dosen, während alltägliche Reize kaum noch Freude auslösen.",
+    "takeaway": "Neurotoxine und Medikamente greifen gezielt an Präsynapse, Spalt oder Postsynapse ein; Suchtmittel überreizen das dopaminerge Belohnungssystem und führen über Rezeptoranpassungen zu Toleranz und Abhängigkeit.",
+    "sourceIds": [
+      "lehrplan-abu",
+      "lehrplan-gh",
+      "lehrplan-s",
+      "drugcom",
+      "dasgehirn"
+    ],
+    "quiz": {
+      "question": "Wie wirkt das Pfeilgift Curare an der neuromuskulären Synapse?",
+      "answer": "Es blockiert kompetitiv die Acetylcholinrezeptoren der postsynaptischen Membran und führt zu einer schlaffen Lähmung.",
+      "wrong": [
+        "Es hemmt die Acetylcholinesterase im Spalt und löst dadurch Dauerkrämpfe aus.",
+        "Es öffnet dauerhaft die präsynaptischen Ca²⁺-Kanäle und leert alle Vesikel."
+      ],
+      "explanation": "Curare bindet an den ACh-Rezeptor, ohne den Na⁺-Kanal zu öffnen. Acetylcholin kann nicht mehr andocken — der Muskel bleibt unerregt (schlaffe Lähmung)."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Angriffsorte von Neurotoxinen, Medikamenten und Suchtmitteln bestimmen",
+      "instruction": "Ordne jede Substanz ihrem primären Angriffsort an der chemischen Synapse zu.",
+      "categories": [
+        "Präsynapse (Exocytose / Wiederaufnahme)",
+        "Synaptischer Spalt (Enzymabbau)",
+        "Postsynaptischer Rezeptor"
+      ],
+      "entries": [
+        {
+          "text": "Botulinumtoxin spaltet Transportproteine und verhindert das Verschmelzen von ACh-Vesikeln.",
+          "target": 0,
+          "feedback": "Botulinumtoxin blockiert präsynaptisch die Transmitterfreisetzung."
+        },
+        {
+          "text": "Curare besetzt nikotinische ACh-Rezeptoren an der Muskelfaser, ohne den Kanal zu öffnen.",
+          "target": 2,
+          "feedback": "Curare wirkt als kompetitiver Antagonist direkt am postsynaptischen Rezeptor."
+        },
+        {
+          "text": "Kokain hemmt präsynaptische Transporter für die Wiederaufnahme von Dopamin.",
+          "target": 0,
+          "feedback": "Die Blockade der präsynaptischen Wiederaufnahme verlängert die Dopaminwirkung im Spalt."
+        },
+        {
+          "text": "Organophosphat-Pestizide blockieren die Acetylcholinesterase.",
+          "target": 1,
+          "feedback": "Das abbauende Enzym arbeitet direkt im synaptischen Spalt."
+        },
+        {
+          "text": "Atropin blockiert parasympathische ACh-Rezeptoren (z. B. an Iris und Herz).",
+          "target": 2,
+          "feedback": "Atropin verdrängt Acetylcholin am postsynaptischen Rezeptor."
+        }
+      ],
+      "conclusion": "Wer den molekularen Angriffsort kennt, kann sofort vorhersagen, ob eine Substanz hemmend (schlaff/dämpfend) oder übererregend wirkt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre den neurobiologischen Zusammenhang zwischen wiederholtem Suchtmittelkonsum, Toleranzentwicklung und Entzugssymptomen am Beispiel des Dopamin-Belohnungssystems.",
+        "hints": [
+          "Was passiert beim Konsum mit der Dopaminkonzentration im synaptischen Spalt?",
+          "Wie passt die postsynaptische Membran ihre Rezeptorzahl an die dauerhafte Überreizung an?"
+        ],
+        "model": "Suchtmittel erhöhen die Dopaminkonzentration im Belohnungssystem weit über das natürliche Maß hinaus. Um die Überreizung auszugleichen, baut die postsynaptische Zelle Dopaminrezeptoren ab (Down-Regulation). Dadurch braucht der Körper für denselben Effekt immer höhere Dosen (Toleranzentwicklung). Wird die Substanz abgesetzt, reicht das körpereigene Dopamin für die verringerte Rezeptorzahl nicht mehr aus — es kommt zu gedrückter Stimmung, Unruhe, starkem Verlangen und körperlichen Entzugssymptomen.",
+        "criteria": [
+          "Die unnatürlich starke Dopaminwirkung im Belohnungssystem ist erklärt.",
+          "Die Rezeptoranpassung (Down-Regulation) wird als Ursache der Toleranz benannt.",
+          "Das Entstehen von Entzugssymptomen beim Absetzen ist logisch abgeleitet."
+        ]
+      },
+      "2": {
+        "prompt": "Eine Freundin nimmt vor Klausuren regelmäßig rezeptpflichtige Beruhigungsmittel ihrer Eltern ein, um Prüfungsangst zu dämpfen. Beurteile dieses Verhalten fachlich und formuliere drei konkrete Schutzstrategien.",
+        "hints": [
+          "Beziehe Wirkmechanismus, Gewöhnungsrisiko und Leistungsbeeinträchtigung (Aufmerksamkeit, Gedächtnis) ein.",
+          "Nenne sowohl individuelle als auch soziale/professionelle Alternativen."
+        ],
+        "model": "Die unkontrollierte Einnahme fremder Beruhigungsmittel ist riskant: Viele Mittel verstärken hemmende GABA-Synapsen, dämpfen Konzentration und Reaktionsfähigkeit (auch im Straßenverkehr) und führen schon nach wenigen Wochen zu Toleranz und Abhängigkeit. Stattdessen helfen erstens gezielte Stress- und Prüfungsstrategien (Atemtechnik, strukturierte Vorbereitung, Schlafhygiene), zweitens Gespräche mit Vertrauenspersonen oder Beratungslehrkräften und drittens bei starker Angst eine ärztliche oder psychologische Beratung.",
+        "criteria": [
+          "Die neurobiologischen Risiken (Toleranz, Abhängigkeit, kognitive Dämpfung) sind fachlich benannt.",
+          "Die Gefahr der unkontrollierten Einnahme ohne ärztliche Indikation wird klar bewertet.",
+          "Drei realistische, konkrete Präventions- bzw. Handlungsstrategien werden vorgeschlagen."
+        ]
+      }
+    },
+    "figures": [
+      "bb13-neurotoxine-sucht"
+    ]
+  },
+  {
+    "id": "bb13-skelettmuskel-sarkomer",
+    "lb": 2,
+    "tracks": [
+      "S"
+    ],
+    "bindings": {
+      "S": 3
+    },
+    "title": "Skelettmuskel, Sarkomer und Gleitfilamenttheorie",
+    "period": "B13 LB 3 (S) · Neuro- und Muskelphysiologie",
+    "intro": "Jede Bewegung — vom Lächeln bis zum Sprint — entsteht milliardenfach im Kleinen, wenn sich Myosinköpfchen unter ATP-Spaltung an Aktinfilamenten entlangziehen.",
+    "paragraphs": [
+      "Ein Skelettmuskel ist streng hierarchisch aufgebaut: Der Gesamtmuskel gliedert sich in Muskelfaserbündel, diese in lange vielkernige Muskelfasern (Zellen), die von unzähligen parallelen Myofibrillen durchzogen sind. Unter dem Mikroskop zeigen Myofibrillen eine charakteristische Querstreifung, weil sich regelmäßige Funktionseinheiten aneinanderreihen: die Sarkomere. Jedes Sarkomer reicht von einer Z-Scheibe zur nächsten und enthält dünne Aktinfilamente (an den Z-Scheiben verankert) sowie dazwischen liegende dicke Myosinfilamente mit beweglichen Köpfchen.",
+      "Die Muskelkontraktion folgt der Gleitfilamenttheorie: Die einzelnen Filamente selbst werden nicht kürzer, sondern gleiten teleskopartig tiefer ineinander, sodass die Z-Scheiben zusammenrücken. Auslöser ist ein Muskelaktionspotenzial, das aus dem sarkoplasmatischen Retikulum (SR) Ca²⁺-Ionen ins Zellplasma freisetzt. Calcium bindet an Troponin, verschiebt Tropomyosin und gibt die Bindungsstellen am Aktin für die Myosinköpfchen frei.",
+      "Im Querbrückenzyklus bindet der vorgespannte Myosinkopf (beladen mit ADP + Pᵢ) an Aktin, gibt Phosphat und ADP ab und kippt um (Kraftschlag) — das Aktinfilament rutscht zur Sarkomermitte. Erst ein neu gebundenes ATP-Molekül löst die Verbindung zwischen Myosin und Aktin wieder (Weichmacherwirkung des ATP). Die anschließende ATP-Spaltung spannt den Myosinkopf erneut vor. Bleibt ATP aus (z. B. nach dem Tod), lösen sich die Querbrücken nicht mehr: Es entsteht die Totenstarre."
+    ],
+    "example": "Ein entspanntes Sarkomer ist etwa 2,5 µm lang. Verkürzt es sich bei maximaler Kontraktion auf 1,7 µm (um 0,8 µm), summiert sich dieser winzige Hub über 50.000 hintereinander geschaltete Sarkomere eines Muskels zu einer sichtbaren Gesamtverkürzung von 4 cm.",
+    "takeaway": "Im Sarkomer ziehen Myosinköpfchen nach Ca²⁺-Freisetzung die Aktinfilamente unter ATP-Spaltung zur Mitte (Gleitfilamenttheorie); ATP ist sowohl für das Lösen als auch für das erneute Spannen der Querbrücken unverzichtbar.",
+    "sourceIds": [
+      "lehrplan-s",
+      "dasgehirn"
+    ],
+    "quiz": {
+      "question": "Welche unmittelbare Funktion hat die Bindung eines neuen ATP-Moleküls am Myosinkopf am Ende des Kraftschlags?",
+      "answer": "Sie löst die feste Querbrücke zwischen Myosinkopf und Aktinfilament.",
+      "wrong": [
+        "Sie verkürzt die Aktinfilamente selbst um die Hälfte ihrer Länge.",
+        "Sie verschließt dauerhaft alle Calciumkanäle des sarkoplasmatischen Retikulums."
+      ],
+      "explanation": "Ohne neues ATP bleibt der Myosinkopf fest am Aktin verhakt (Totenstarre). Erst die Bindung von ATP löst die Querbrücke, die nachfolgende Spaltung spannt den Kopf wieder vor."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Schritte des Querbrückenzyklus im Sarkomer ordnen",
+      "instruction": "Bringe die fünf Schritte von der Erregung bis zur Entspannung in die korrekte Reihenfolge.",
+      "categories": [],
+      "entries": [
+        {
+          "text": "Muskelaktionspotenzial bewirkt Ca²⁺-Freisetzung aus dem sarkoplasmatischen Retikulum",
+          "target": 0,
+          "feedback": "Ohne Ca²⁺-Signal bleiben die Aktin-Bindungsstellen durch Tropomyosin verdeckt."
+        },
+        {
+          "text": "Ca²⁺ bindet an Troponin und legt die Bindungsstellen auf dem Aktinfilament frei",
+          "target": 1,
+          "feedback": "Jetzt können die vorgespannten Myosinköpfchen am Aktin andocken."
+        },
+        {
+          "text": "Myosinkopf bindet an Aktin, gibt ADP + Pᵢ ab und kippt im Kraftschlag um",
+          "target": 2,
+          "feedback": "Der Kraftschlag zieht das Aktinfilament Richtung Sarkomermitte (M-Linie)."
+        },
+        {
+          "text": "Bindung eines neuen ATP-Moleküls löst den Myosinkopf vom Aktinfilament",
+          "target": 3,
+          "feedback": "Die Weichmacherfunktion des ATP beendet die feste Bindung."
+        },
+        {
+          "text": "Hydrolyse von ATP zu ADP + Pᵢ spannt den Myosinkopf für den nächsten Zyklus vor",
+          "target": 4,
+          "feedback": "Solange Ca²⁺ und ATP vorhanden sind, wiederholt sich der Zyklus hundertfach pro Sekunde."
+        }
+      ],
+      "conclusion": "Gleitfilamenttheorie und Querbrückenzyklus erklären sowohl die Kraftentwicklung als auch die Entspannung des Skelettmuskels."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Beschreibe den hierarchischen Aufbau eines Skelettmuskels vom ganzen Muskel bis zum Sarkomer und erkläre, warum sich bei einer Kontraktion zwar die Z-Scheiben annähern, die Filamentlängen aber konstant bleiben.",
+        "hints": [
+          "Nenne die Ebenen: Muskel → Muskelfaserbündel → Muskelfaser → Myofibrille → Sarkomer.",
+          "Unterscheide zwischen der Länge von Aktin/Myosin und der Breite der H-Zone bzw. I-Bande."
+        ],
+        "model": "Ein Skelettmuskel besteht aus Muskelfaserbündeln, die viele Muskelfasern enthalten. In jeder Faser liegen parallele Myofibrillen, die in hintereinanderliegende Sarkomere zwischen zwei Z-Scheiben gegliedert sind. Bei der Kontraktion schieben die Myosinköpfchen die unverändert langen Aktinfilamente weiter zwischen die unverändert langen Myosinfilamente hinein. Dadurch verkleinern sich H-Zone und I-Bande, die Z-Scheiben rücken näher zusammen und der gesamte Muskel verkürzt sich.",
+        "criteria": [
+          "Die hierarchische Gliederung bis zum Sarkomer ist lückenlos genannt.",
+          "Aktin- und Myosinfilamente sind korrekt zugeordnet.",
+          "Das Ineinandergleiten bei gleichbleibender Filamentlänge ist klar erklärt."
+        ]
+      },
+      "2": {
+        "prompt": "Erkläre molekularbiologisch, warum nach dem Tod eines Menschen nach einigen Stunden die Totenstarre (Rigor mortis) eintritt und nach ein bis zwei Tagen wieder nachlässt.",
+        "hints": [
+          "Was passiert nach dem Ausfall der Zellatmung mit dem ATP-Vorrat und den Ca²⁺-Pumpen?",
+          "Welcher Schritt des Querbrückenzyklus bleibt ohne ATP stecken?"
+        ],
+        "model": "Nach dem Tod stoppt die Zellatmung, sodass kein neues ATP mehr gebildet wird. Zuerst versagen die ATP-abhängigen Ca²⁺-Pumpen des sarkoplasmatischen Retikulums: Ca²⁺ strömt aus und gibt die Aktin-Bindungsstellen frei. Die Myosinköpfchen bilden Querbrücken, können sich aber mangels neuem ATP nicht mehr vom Aktin lösen — die Muskeln versteifen in der Totenstarre. Nach ein bis zwei Tagen löst sich die Starre wieder, weil körpereigene Enzyme (Autolyse) die Muskelproteine abbauen.",
+        "criteria": [
+          "Der ATP-Mangel durch ausbleibende Zellatmung ist als Ursache benannt.",
+          "Das Ausbleiben der Querbrückenlösung (fehlende Weichmacherwirkung) ist präzise erklärt.",
+          "Das spätere Nachlassen wird richtig auf den enzymatischen Proteinabbau zurückgeführt."
+        ]
+      }
+    },
+    "figures": [
+      "bb13-skelettmuskel-sarkomer"
+    ],
+    "lab": "muskelkontraktion"
+  },
+  {
+    "id": "bb13-nervensystem-gliederung",
+    "lb": 2,
+    "tracks": [
+      "ABU",
+      "GH",
+      "S"
+    ],
+    "bindings": {
+      "ABU": 2,
+      "GH": 2,
+      "S": 3
+    },
+    "title": "Aufbau, Gliederung und Evolution des Nervensystems",
+    "period": "B13 LB 2 (ABU, GH) · B13 LB 3 (S) · Neurophysiologie",
+    "intro": "Vom einfachen Nervennetz der Hohltiere bis zur stark gefalteten Großhirnrinde des Menschen: Arbeitsteilige Abschnitte koordinieren Bewusstsein, Bewegung und innere Organe.",
+    "paragraphs": [
+      "Anatomisch gliedert sich das menschliche Nervensystem in das zentrale Nervensystem (ZNS: Gehirn und Rückenmark) und das periphere Nervensystem (PNS: alle Nervenbahnen außerhalb von Schädel und Wirbelkanal mit afferenten sensorischen und efferenten motorischen Fasern). Das Gehirn umfasst fünf Hauptabschnitte mit klaren Aufgaben: Das Großhirn verarbeitet bewusste Sinneseindrücke, Sprache, Denken und Willkürmotorik; das Zwischenhirn (Thalamus und Hypothalamus) filtert Sinneseindrücke und koppelt Nerven- und Hormonsystem; das Mittelhirn steuert Augenbewegungen und Reflexe; das Kleinhirn koordiniert Gleichgewicht und feine Bewegungsabläufe; das Nachhirn (verlängertes Mark) regelt lebenswichtige Grundfunktionen wie Atmung und Herzschlag.",
+      "Funktionell unterscheidet man das somatische (bewusst steuerbare Skelettmuskulatur) vom vegetativen (autonomen) Nervensystem, das innere Organe meist unbewusst steuert. Im vegetativen Nervensystem wirken Sympathikus und Parasympathikus als Antagonisten: Der Sympathikus stellt den Körper auf Leistung, Kampf oder Flucht ein (Herzfrequenz und Blutdruck steigen, Bronchien weiten sich, Verdauung ruht), während der Parasympathikus Erholung, Verdauung und Energiespeicherung fördert (Herzfrequenz sinkt, Verdauungsdrüsen arbeiten aktiv).",
+      "Im evolutionären Vergleich zeigt sich eine fortschreitende Zentralisation und Cephalisation (Kopfbildung): Nesseltiere (z. B. Süßwasserpolyp) besitzen ein diffuses Nervennetz ohne Steuerungszentrum; Plattwürmer und Gliederfüßer bündeln Neurone zu Strickleiternervensystemen mit Ganglien; bei Wirbeltieren entsteht ein geschütztes dorsales Neuralrohr (Rückenmark und Gehirn), dessen Großhirnrinde bei Säugetieren und besonders beim Menschen durch starke Faltung eine enorme Rechenfläche erreicht."
+    ],
+    "example": "Beim plötzlichen Bremsen im Straßenverkehr laufen drei Systeme zusammen: Das Großhirn erkennt die Gefahr und leitet über das somatische Nervensystem den Fuß aufs Bremspedal, das Kleinhirn dosiert den Druck fein ab, und der Sympathikus erhöht binnen Sekunden Herzschlag und Wachheit.",
+    "takeaway": "Das menschliche Nervensystem gliedert sich anatomisch in ZNS (fünf Gehirnabschnitte und Rückenmark) und PNS sowie funktionell in somatisches und vegetatives Nervensystem (Sympathikus vs. Parasympathikus).",
+    "sourceIds": [
+      "lehrplan-abu",
+      "lehrplan-gh",
+      "lehrplan-s",
+      "dasgehirn"
+    ],
+    "quiz": {
+      "question": "Welche Kombination beschreibt typische Wirkungen des Sympathikus im vegetativen Nervensystem?",
+      "answer": "Erhöhung von Herzfrequenz und Atemtiefe bei gleichzeitiger Hemmung der Verdauungstätigkeit.",
+      "wrong": [
+        "Verlangsamung des Herzschlags bei stark gesteigerter Darmperistaltik und Speichelfluss.",
+        "Willkürliche Steuerung einzelner Fingerbewegungen über das Kleinhirn."
+      ],
+      "explanation": "Der Sympathikus mobilisiert Leistungsreserven (Ergotropie) für Aktivität und Gefahr, während der Parasympathikus Ruhe, Regeneration und Verdauung fördert."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Gehirnabschnitte und vegetatives Nervensystem zuordnen",
+      "instruction": "Ordne jede Funktion dem zuständigen Abschnitt des Nervensystems zu.",
+      "categories": [
+        "Großhirn & Zwischenhirn",
+        "Kleinhirn & Nachhirn",
+        "Sympathikus",
+        "Parasympathikus"
+      ],
+      "entries": [
+        {
+          "text": "Bewusste Sprachverarbeitung, Planung und Filterung von Sinneseindrücken im Thalamus",
+          "target": 0,
+          "feedback": "Großhirnrinde und Zwischenhirn (Thalamus/Hypothalamus) steuern Bewusstsein und Integration."
+        },
+        {
+          "text": "Koordination von Gleichgewicht und fein abgestimmten Bewegungsfolgen beim Radfahren",
+          "target": 1,
+          "feedback": "Das Kleinhirn stimmt Muskelspannung, Gleichgewicht und Motorik laufend ab."
+        },
+        {
+          "text": "Weitung der Bronchien, Pupillenerweiterung und Freisetzung von Glukose vor einem Sprint",
+          "target": 2,
+          "feedback": "Der Sympathikus bereitet den Organismus auf rasche körperliche Leistungsabgabe vor."
+        },
+        {
+          "text": "Anregung der Verdauungsdrüsen und Absenken der Herzfrequenz nach dem Essen",
+          "target": 3,
+          "feedback": "Der Parasympathikus fördert Regeneration, Verdauung und Energiespeicherung."
+        },
+        {
+          "text": "Automatische Steuerung lebenswichtiger Grundrhythmen wie Atmung und Blutdruck",
+          "target": 1,
+          "feedback": "Das Nachhirn (Medulla oblongata) sichert lebensnotwendige Vitalfunktionen."
+        }
+      ],
+      "conclusion": "Das arbeitsteilige Zusammenspiel von ZNS, PNS und vegetativem Antagonismus sichert sowohl schnelle Reaktionen als auch innere Stabilität."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle die Hauptaufgaben der fünf Gehirnabschnitte des Menschen knapp gegenüber und erkläre den funktionellen Antagonismus von Sympathikus und Parasympathikus an zwei konkreten Organen.",
+        "hints": [
+          "Nenne Großhirn, Zwischenhirn, Mittelhirn, Kleinhirn und Nachhirn mit jeweils einer Kernfunktion.",
+          "Wähle zwei Organe wie Herz, Bronchien, Verdauungstrakt oder Pupille für den Vergleich."
+        ],
+        "model": "Das Großhirn steuert Bewusstsein, Sprache und Willkürmotorik; das Zwischenhirn filtert Reize (Thalamus) und verknüpft Nerven- und Hormonsystem (Hypothalamus); das Mittelhirn lenkt Augenreflexe; das Kleinhirn koordiniert Gleichgewicht und Feinmotorik; das Nachhirn regelt Atmung und Herzschlag. Im vegetativen Nervensystem steigert der Sympathikus am Herzen die Schlagfrequenz und hemmt im Darm die Verdauung, während der Parasympathikus gegensinnig den Herzschlag senkt und die Verdauung anregt.",
+        "criteria": [
+          "Alle fünf Gehirnabschnitte sind mit treffender Hauptfunktion benannt.",
+          "Sympathikus und Parasympathikus sind gegensätzlich an zwei Organen beschrieben.",
+          "Anatomische und funktionelle Gliederung werden nicht vermischt."
+        ]
+      },
+      "2": {
+        "prompt": "Erläutere anhand der Entwicklungsreihe Nervennetz → Strickleiternervensystem → Wirbeltiergehirn, welchen evolutionären Vorteil Zentralisation und Faltung der Großhirnrinde bieten.",
+        "hints": [
+          "Vergleiche ungerichtete Ganzkörperreaktionen mit gezielter Vorwärtsbewegung und komplexem Lernen.",
+          "Erkläre den Nutzen der Oberflächenvergrößerung im begrenzten Schädelraum."
+        ],
+        "model": "Ein diffuses Nervennetz erlaubt nur einfache, oft ungerichtete Reaktionen. Mit der Konzentration von Sinnesorganen und Nervenzellen am Vorderende (Cephalisation) und der Bündelung in Ganglien bzw. einem geschützten ZNS entstehen immer schnellere, differenziertere Verhaltensweisen. Die starke Faltung (Windungen und Furchen) der menschlichen Großhirnrinde vergrößert die Fläche für Milliarden synaptischer Verschaltungen erheblich, ohne dass der Schädel unhandlich groß werden muss — das bildet die Grundlage für Sprache, Planung und abstraktes Lernen.",
+        "criteria": [
+          "Die evolutionäre Linie von Nervennetz über Strickleiter zum ZNS wird nachvollziehbar skizziert.",
+          "Zentralisation/Cephalisation wird mit Reaktions- und Verarbeitungsleistung verknüpft.",
+          "Die Rindenfaltung wird korrekt als Oberflächenvergrößerung im begrenzten Schädel erklärt."
+        ]
+      }
+    },
+    "figures": [
+      "bb13-nervensystem-gliederung"
+    ]
+  },
+  {
+    "id": "bb13-auge-phototransduktion",
+    "lb": 2,
+    "tracks": [
+      "ABU",
+      "GH"
+    ],
+    "bindings": {
+      "ABU": 2,
+      "GH": 2
+    },
+    "title": "Bau des Auges, Netzhaut, Phototransduktion und Kontrastverstärkung",
+    "period": "B13 LB 2 (ABU, GH) · Informations- und Steuerungssysteme",
+    "intro": "Vom einfallenden Lichtstrahl über Hornhaut und Linse bis zur molekularen Kaskade in den Stäbchen und zur Kontrastverschärfung in der Netzhaut: Sehen ist aktive Rechenarbeit.",
+    "paragraphs": [
+      "Der Augapfel bündelt Licht durch seinen optischen Apparat (Hornhaut, Kammerwasser, elastische Linse und Glaskörper) exakt auf die Netzhaut (Retina). Die Regenbogenhaut (Iris) reguliert über die Pupillenweite den Lichteinfall; Ziliarmuskel und Zonulafasern passen die Linsenkrümmung an nahe oder ferne Objekte an (Akkommodation). Im Praktikum (GH) macht die sorgfältige Präparation eines Schweineauges genau diese Struktur-Funktions-Beziehungen unmittelbar sichtbar: die feste weiße Lederhaut als Schutz, die durchsichtige Hornhaut, die glasklare Linse, der gelartige Glaskörper, die lichtempfindliche Netzhaut und der austretende Sehnerv am blinden Fleck.",
+      "Die Netzhaut der Wirbeltiere ist invers aufgebaut: Licht durchdringt erst Ganglien- und Bipolarzellen, bevor es auf die Lichtsinneszellen (Fotorezeptoren) trifft — rund 120 Millionen lichtempfindliche Stäbchen für das Dämmerungssehen und etwa 6 Millionen Zapfen (drei Typen für Blau, Grün, Rot) für scharfes Farbsehen, konzentriert in der Sehgrube (Gelber Fleck). Im Dunkeln bleiben cGMP-gesteuerte Na⁺-Kanäle der Stäbchen geöffnet (Dunkelstrom, Membran bei ca. −40 mV). Trifft ein Photon auf Rhodopsin, zerfällt Retinal in seine gestreckte All-trans-Form, aktiviert über das G-Protein Transducin das Enzym Phosphodiesterase, senkt cGMP und schließt die Na⁺-Kanäle — die Zelle hyperpolarisiert (bis ca. −70 mV) und schüttet weniger Glutamat aus.",
+      "Schon innerhalb der Netzhaut optimieren neuronale Verschaltungen das Bild, bevor es über den Sehnerv zur primären Sehrinde im Hinterhauptslappen der Großhirnrinde gelangt: Durch Konvergenz vieler Stäbchen auf eine Ganglienzelle steigt die Lichtempfindlichkeit im Dunkeln, während Zapfen in der Sehgrube nahezu 1:1 verschaltet sind (hohe Sehschärfe). Zusätzlich hemmt eine stark belichtete Rezeptorgruppe über waagerechte Horizontalzellen ihre unmittelbaren Nachbarn (laterale Hemmung) — Hell-Dunkel-Kanten erscheinen dadurch schärfer als im rein physikalischen Lichtprofil."
+    ],
+    "example": "Schaut man auf eine Grenze zwischen einer hellen und einer dunklen Fläche, erhalten Zellen unmittelbar auf der hellen Kantenseite weniger seitliche Hemmung von der dunklen Nachbarseite als mitten im hellen Feld. Ihre Ganglienzellen feuern daher besonders stark — das Auge verstärkt Kanten aktiv (Mach-Bänder).",
+    "takeaway": "Im Auge bündeln Hornhaut und Linse das Licht auf Stäbchen und Zapfen; Licht löst über Rhodopsin und cGMP-Abbau eine Hyperpolarisation aus, und laterale Hemmung schärft Kontraste bereits in der Netzhaut.",
+    "sourceIds": [
+      "lehrplan-abu",
+      "lehrplan-gh",
+      "auge",
+      "dasgehirn"
+    ],
+    "quiz": {
+      "question": "Wie verändert sich das Membranpotenzial einer menschlichen Lichtsinneszelle (Stäbchen), wenn Licht auf ihr Rhodopsin trifft?",
+      "answer": "Die Zelle hyperpolarisiert, weil durch cGMP-Abbau Na⁺-Kanäle geschlossen werden.",
+      "wrong": [
+        "Die Zelle feuert sofort ein klassisches Alles-oder-nichts-Aktionspotenzial von +30 mV.",
+        "Die Zelle öffnet zusätzliche Na⁺-Kanäle und depolarisiert auf 0 mV."
+      ],
+      "explanation": "Im Gegensatz zu vielen anderen Rezeptoren ist das Wirbeltier-Stäbchen im Dunkeln durch den cGMP-abhängigen Dunkelstrom relativ depolarisiert; Licht schließt diese Kanäle und führt zur Hyperpolarisation."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Phototransduktion im Stäbchen ordnen",
+      "instruction": "Ordne die fünf molekularen Schritte nach dem Auftreffen eines Photons in der richtigen Reihenfolge.",
+      "categories": [],
+      "entries": [
+        {
+          "text": "Ein Photon trifft auf Rhodopsin; 11-cis-Retinal lagert sich in All-trans-Retinal um",
+          "target": 0,
+          "feedback": "Die Lichtabsorption bewirkt eine Konformationsänderung des Sehfarbstoffs."
+        },
+        {
+          "text": "Aktiviertes Rhodopsin schaltet zahlreiche Moleküle des G-Proteins Transducin ein",
+          "target": 1,
+          "feedback": "Durch die Signalkaskade entsteht eine enorme Verstärkung eines einzelnen Photons."
+        },
+        {
+          "text": "Transducin aktiviert das Enzym Phosphodiesterase (PDE), das cGMP spaltet",
+          "target": 2,
+          "feedback": "Der intrazelluläre Botenstoff cGMP sinkt innerhalb von Millisekunden ab."
+        },
+        {
+          "text": "cGMP-gesteuerte Na⁺-Kanäle schließen sich; der Dunkelstrom versiegt",
+          "target": 3,
+          "feedback": "Ohne den positiven Na⁺-Einstrom verschiebt sich die Membranspannung ins Negative."
+        },
+        {
+          "text": "Die Sinneszelle hyperpolarisiert und drosselt ihre Glutamat-Ausschüttung an Bipolarzellen",
+          "target": 4,
+          "feedback": "Die veränderte Transmittermenge steuert die nachgeschalteten Netzhautneurone."
+        }
+      ],
+      "conclusion": "Diese biochemische Signalkaskade verstärkt selbst schwächste Lichtreize tausendfach."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche Stäbchen und Zapfen der Netzhaut hinsichtlich Empfindlichkeit, Farbsehen, Verteilung auf der Netzhaut und neuronaler Verschaltung (Konvergenz).",
+        "hints": [
+          "Wo liegt die höchste Zapfendichte und warum sieht man dort am schärfsten?",
+          "Welchen Vorteil bietet die starke Konvergenz vieler Stäbchen auf eine Ganglienzelle bei Nacht?"
+        ],
+        "model": "Stäbchen sind extrem lichtempfindlich, ermöglichen aber nur Hell-Dunkel-Sehen und liegen vor allem in der Netzhautperipherie. Weil viele Stäbchen gemeinsam auf eine Ganglienzelle verschaltet sind (hohe Konvergenz), summieren sich selbst schwache Lichtreize — allerdings auf Kosten der räumlichen Auflösung. Zapfen brauchen mehr Licht, erlauben dank dreier Sehpigmente Farbsehen, sind in der Sehgrube (Gelber Fleck) stark verdichtet und dort nahezu 1:1 mit Ganglienzellen verknüpft, was höchste Sehschärfe liefert.",
+        "criteria": [
+          "Empfindlichkeit und Farbtüchtigkeit beider Zelltypen sind korrekt gegenübergestellt.",
+          "Verteilung (Sehgrube vs. Peripherie) ist benannt.",
+          "Der Zusammenhang zwischen Konvergenz, Lichtempfindlichkeit und Sehschärfe ist erklärt."
+        ]
+      },
+      "2": {
+        "prompt": "Bei der Vorbereitung auf die Präparation eines Schweineauges sollst du erklären, wie sich Hornhaut, Linse, Glaskörper und blinder Fleck im Präparat erkennen lassen und welche Funktion jeder Teil erfüllt.",
+        "hints": [
+          "Verknüpfe jedes anatomische Merkmal (Festigkeit, Klarheit, Austrittstelle) direkt mit seiner Aufgabe.",
+          "Denke beim blinden Fleck an die inverse Schichtung der Netzhaut."
+        ],
+        "model": "Die Hornhaut liegt vorn als klare, gewölbte Fortsetzung der weißen Lederhaut und leistet den Hauptteil der Lichtbrechung. Dahinter liegt die pralle, klare, bikonvexe Linse, deren Krümmung die Feinakkommodation ermöglicht. Der geleeartige, durchsichtige Glaskörper füllt den Augeninnenraum und hält Form und Netzhautdruck stabil. An der Austrittsstelle des Sehnervs fehlen Fotorezeptoren, weil dort alle Ganglienzellaxone der inversen Netzhaut gebündelt das Auge verlassen — dies ist der blinde Fleck.",
+        "criteria": [
+          "Alle vier Strukturen sind anhand erkennbarer Merkmale beschrieben.",
+          "Jede Struktur ist klar mit ihrer optischen bzw. mechanischen Funktion verknüpft.",
+          "Der blinde Fleck wird schlüssig aus dem Bau der Netzhaut abgeleitet."
+        ]
+      }
+    },
+    "figures": [
+      "bb13-auge-phototransduktion"
+    ],
+    "lab": "auge_kontrast"
+  },
+  {
+    "id": "bb13-sehstoerungen-augenmedizin",
+    "lb": 2,
+    "tracks": [
+      "GH"
+    ],
+    "bindings": {
+      "GH": 2
+    },
+    "title": "Sehminderungen, Augenerkrankungen und medizinische Studien",
+    "period": "B13 LB 2 (GH) · Informations- und Steuerungssysteme",
+    "intro": "Warum brauchen immer mehr junge Menschen eine Brille, und worin unterscheiden sich harmlose Brechungsfehler von ernsthaften Erkrankungen wie Glaukom oder Katarakt?",
+    "paragraphs": [
+      "Fehlsichtigkeiten beruhen meist auf einem Missverhältnis zwischen Brechkraft und Augapfellänge: Bei Kurzsichtigkeit (Myopie) ist der Augapfel zu lang (oder die Brechkraft zu stark), sodass der Brennpunkt ferner Objekte vor der Netzhaut liegt — eine konkave Zerstreuungslinse verschiebt ihn zurück auf die Retina. Bei Weitsichtigkeit (Hyperopie) ist der Augapfel zu kurz, der Brennpunkt liegt hinter der Netzhaut und wird durch eine konvexe Sammellinse korrigiert. Im mittleren Lebensalter verliert die Linse zudem ihre Elastizität (Alterssichtigkeit / Presbyopie), sodass das Nahsehen ohne Lesebrille schwerfällt.",
+      "Von optischen Brechungsfehlern klar abzugrenzen sind strukturelle Augenerkrankungen: Beim Grauen Star (Katarakt) trübt sich die Augenlinse zunehmend ein — Betroffene sehen wie durch Milchglas, doch eine Operation mit Kunstlinse stellt die Sehschärfe meist vollständig wieder her. Beim Grünen Star (Glaukom) schädigt meist erhöhter Augeninnendruck schleichend den Sehnerv, beginnend mit unbemerkten Gesichtsfeldausfällen am Rand; hier schützt nur rechtzeitige Früherkennung vor dauerhafter Erblindung. Bei der altersbedingten Makuladegeneration (AMD) gehen Fotorezeptoren in der Sehgrube zugrunde, sodass zentrales Lesen und Gesichtererkennung ausfallen.",
+      "Wenn Kurzsichtigkeit in einem Jahrgang häufiger auftritt als in einem früheren, musst du zuerst die Vergleichbarkeit der Untersuchungen prüfen. Neben erblicher Veranlagung können Umweltfaktoren wie wenig Zeit im Freien und lange Naharbeit eine Rolle spielen. Eine Studie mit zufälliger Zuteilung von Schulen hilft, den Einfluss zusätzlicher Zeit im Freien genauer zu untersuchen."
+    ],
+    "example": "He und sein Team verglichen in Guangzhou Grundschulen über drei Jahre (JAMA, 2015). Mit täglich 40 zusätzlichen Minuten im Freien an Schultagen entwickelten 30,4 % der anfangs nicht kurzsichtigen Kinder eine Myopie. In der Kontrollgruppe waren es 39,5 %. Der Unterschied beträgt 9,1 Prozentpunkte. Für ältere Jugendliche lässt sich daraus keine gleich große Wirkung ableiten.",
+    "takeaway": "Brechungsfehler (Myopie, Hyperopie, Presbyopie) betreffen die Bildlage und lassen sich optisch korrigieren; Erkrankungen wie Katarakt, Glaukom und AMD schädigen Strukturen des Auges und erfordern gezielte medizinische Vorsorge und Therapie.",
+    "sourceIds": [
+      "lehrplan-gh",
+      "auge",
+      "myopie"
+    ],
+    "quiz": {
+      "question": "Welche Augenerkrankung schädigt häufig schmerzlos den Sehnerv durch erhöhten Augeninnendruck und führt unbehandelt zu Gesichtsfeldausfällen?",
+      "answer": "Das Glaukom (Grüner Star).",
+      "wrong": [
+        "Die Katarakt (Grauer Star), bei der sich die Augenlinse eintrübt.",
+        "Die Presbyopie (Alterssichtigkeit), bei der die Linse weniger elastisch wird."
+      ],
+      "explanation": "Beim Glaukom führt ein gestörter Kammerwasserabfluss oft zu erhöhtem Augeninnendruck, der Sehnervenfasern unwiederbringlich schädigt."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Sehstörungen nach Ursache und Korrektur einordnen",
+      "instruction": "Ordne jeden medizinischen Befund der richtigen Störung oder Augenerkrankung zu.",
+      "categories": [
+        "Myopie / Hyperopie",
+        "Katarakt (Grauer Star)",
+        "Glaukom (Grüner Star)",
+        "Makuladegeneration (AMD)"
+      ],
+      "entries": [
+        {
+          "text": "Augapfel zu lang; ferne Straßenschilder wirken unscharf, Zerstreuungslinse korrigiert.",
+          "target": 0,
+          "feedback": "Klassische Kurzsichtigkeit (Myopie) durch axiale Verlängerung des Augapfels."
+        },
+        {
+          "text": "Schleichende Eintrübung der Linse, erhöhte Blendempfindlichkeit; durch Linsentausch heilbar.",
+          "target": 1,
+          "feedback": "Bei der Katarakt verändert sich die Transparenz der Linsenproteine."
+        },
+        {
+          "text": "Erhöhter Augeninnendruck schädigt schleichend den Sehnerv; periphere Ausfälle entstehen.",
+          "target": 2,
+          "feedback": "Glaukomschäden am Sehnerv sind irreversibel und erfordern drucksenkende Therapie."
+        },
+        {
+          "text": "Verlust von Zapfen in der Sehgrube; im Zentrum des Blickfelds entsteht ein grauer Fleck.",
+          "target": 3,
+          "feedback": "Die AMD zerstört den Bereich des schärfsten Sehens (Makula)."
+        },
+        {
+          "text": "Augapfel zu kurz; Nahsehen strengt an, eine Sammellinse gleicht den Brennpunkt aus.",
+          "target": 0,
+          "feedback": "Bei Weitsichtigkeit (Hyperopie) liegt der Brennpunkt ohne Korrektur hinter der Netzhaut."
+        }
+      ],
+      "conclusion": "Eine klare Unterscheidung zwischen optischem Brechungsfehler und Gewebeschädigung bestimmt die richtige Behandlung.",
+      "dataTable": {
+        "title": "Neue Fälle von Kurzsichtigkeit innerhalb von drei Jahren",
+        "unit": "Anteil in %",
+        "rows": [
+          {
+            "label": "Zusätzliche Zeit im Freien (259 von 853)",
+            "value": 30.4
+          },
+          {
+            "label": "Kontrollgruppe (287 von 726)",
+            "value": 39.5
+          }
+        ],
+        "note": "He et al., JAMA 2015, Tabelle 2. Die Gruppen sind unterschiedlich groß. Vergleiche deshalb die Anteile."
+      }
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre den optischen Unterschied zwischen Kurzsichtigkeit und Weitsichtigkeit und begründe, welcher Linsentyp jeweils vor das Auge gesetzt wird.",
+        "hints": [
+          "Beschreibe, wo das scharfe Bild im Verhältnis zur Netzhaut entsteht.",
+          "Nenne Zerstreuungs- bzw. Sammellinse und ihre Wirkung auf den Strahlengang."
+        ],
+        "model": "Bei Kurzsichtigkeit (Myopie) ist der Augapfel im Verhältnis zur Brechkraft zu lang, sodass parallele Lichtstrahlen ferner Objekte bereits vor der Netzhaut gebündelt werden. Eine konkave Zerstreuungslinse weitet die Strahlen leicht auf und verschiebt den Brennpunkt nach hinten auf die Netzhaut. Bei Weitsichtigkeit (Hyperopie) ist der Augapfel zu kurz, der Brennpunkt liegt hinter der Netzhaut; eine konvexe Sammellinse erhöht die Gesamtbrechkraft und holt das Bild auf die Netzhaut vor.",
+        "criteria": [
+          "Bildlage vor bzw. hinter der Netzhaut ist für beide Fehlsichtigkeiten korrekt angegeben.",
+          "Die richtige Korrekturlinse (Zerstreuungs- vs. Sammellinse) ist begründet zugeordnet.",
+          "Fachbegriffe (Brechkraft, Augapfellänge, Brennpunkt) werden präzise verwendet."
+        ]
+      },
+      "2": {
+        "prompt": "In einem fiktiven Schulbezirk zeigen zwei Erhebungen, dass die Myopie-Quote bei 16-Jährigen innerhalb von 30 Jahren von 25 % auf 45 % gestiegen ist. Bewerte, warum Genetik allein diesen Trend nicht erklärt, und leite zwei alltagstaugliche Präventionsempfehlungen für Schulen ab.",
+        "hints": [
+          "Wie schnell verändern sich menschliche Genpools innerhalb von 30 Jahren?",
+          "Welche modifizierbaren Umweltfaktoren beeinflussen das Augenwachstum im Kindes- und Jugendalter?"
+        ],
+        "model": "Ein Anstieg um 20 Prozentpunkte in etwa einer Generation lässt sich in einer stabilen Bevölkerung schwer allein durch vererbte Anlagen erklären. Die Zahlen zeigen aber keine Ursache. Prüfe, ob beide Erhebungen gleich gemessen und vergleichbare Gruppen erfasst haben. Wenig Zeit im Freien und lange Naharbeit sind mögliche Risikofaktoren. Schulen können Pausen draußen anbieten und beim längeren Lesen Blickpausen einplanen.",
+        "criteria": [
+          "Das populationsgenetische Argument gegen eine rein erbliche Ursache ist schlüssig.",
+          "Tageslichtmangel und intensive Naharbeit werden als zentrale Risikofaktoren genannt.",
+          "Zwei konkrete, umsetzbare schulische Präventionsmaßnahmen sind begründet."
+        ]
+      }
+    },
+    "figures": [
+      "bb13-sehstoerungen-augenmedizin"
+    ],
+    "lab": "sehschaerfe"
+  }
+]

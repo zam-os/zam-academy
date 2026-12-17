@@ -1,0 +1,863 @@
+[
+  {
+    "id": "bb13-assimilation-abiotik",
+    "lb": 7,
+    "tracks": ["GH"],
+    "bindings": { "GH": 3 },
+    "title": "Assimilation, Fotosynthese-Außenfaktoren und abiotische Umweltfaktoren",
+    "period": "B13 LB 3 (GH) · Ökologie",
+    "intro": "Grüne Pflanzen fangen Sonnenlicht ein, bauen energiereiche Biomasse auf und setzen Sauerstoff frei — doch wie schnell sie wachsen, hängt streng von den abiotischen Umweltfaktoren ab.",
+    "paragraphs": [
+      "Die Fotosynthese ist der wichtigste Assimilationsprozess der Erde: Autotrophe Organismen (grüne Pflanzen, Algen, Cyanobakterien) wandeln energiearme anorganische Stoffe (Kohlenstoffdioxid und Wasser) mithilfe von Lichtenergie in energiereiche organische Biomasse (Glukose) und Sauerstoff um: 6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂. Heterotrophe Lebewesen (Tiere, Pilze, Mensch) sind zwingend auf diese organischen Nährstoffe und den freigesetzten Sauerstoff angewiesen — die Assimilation bildet damit das stoffliche und energetische Fundament nahezu aller Ökosysteme.",
+      "Die Leistungsfähigkeit von Organismen gegenüber abiotischen Umweltfaktoren (Temperatur, Licht, Wasser, CO₂-Konzentration, pH-Wert, Mineralstoffe) lässt sich mit einer Optimumkurve (Toleranzkurve) beschreiben: Zwischen Minimum und Maximum liegt der Toleranzbereich, innerhalb dessen Fortpflanzung und Wachstum im Präferenzbereich um das Optimum am besten gelingen; an den Rändern (Pessimum) ist nur noch das Überleben möglich. Arten mit breitem Toleranzbereich heißen euryök (Generalisten), solche mit engem Toleranzbereich stenök (Spezialisten) — gerade stenöke Arten eignen sich hervorragend als Bioindikatoren für Umweltbedingungen.",
+      "In quantitativen Fotosyntheseversuchen (z. B. Sauerstoffmessung oder Bläschenzählung an Wasserpest) zeigt sich das Gesetz des Minimums: Steigert man die Lichtintensität, wächst die Fotosyntheserate zunächst linear über den Lichtkompensationspunkt hinaus bis zur Lichtsättigung — ab dort begrenzt meist die geringe atmosphärische CO₂-Konzentration (ca. 0,04 %) oder die Temperatur den weiteren Anstieg. Weil Enzyme beteiligt sind, steigt die Rate mit der Temperatur bis zu einem Optimum (bei heimischen Pflanzen meist ca. 20–30 °C) und bricht bei zu großer Hitze durch Enzymdenaturierung steil ein."
+    ],
+    "example": "Bei 0,04 % CO₂ erreicht eine Zimmerpflanze schon bei mittlerer Beleuchtung ihre Lichtsättigung. Erhöht man im Gewächshaus die CO₂-Konzentration auf 0,10 % bei 25 °C und viel Licht, steigt die Fotosyntheserate deutlich weiter an — solange Wasser und Mineralstoffe nicht zum neuen Minimumfaktor werden.",
+    "takeaway": "Autotrophe Assimilation (6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂) trägt alle heterotrophen Lebensformen; abiotische Umweltfaktoren bestimmen über Toleranz- und Präferenzbereiche sowie den jeweils begrenzenden Minimumfaktor das Wachstum von Organismen.",
+    "sourceIds": ["lehrplan-gh", "floraweb"],
+    "quiz": {
+      "question": "Warum eignet sich eine stenöke Pflanzen- oder Tierart besonders gut als Bioindikator?",
+      "answer": "Sie besitzt nur einen sehr engen Toleranzbereich für einen Umweltfaktor und zeigt durch ihr Vorkommen dessen Wert genau an.",
+      "wrong": [
+        "Sie gedeiht unter nahezu allen extremen Umweltbedingungen von Wüste bis Hochmoor gleich gut.",
+        "Sie betreibt keine Fotosynthese und benötigt keinerlei abiotische Faktoren."
+      ],
+      "explanation": "Stenöke Spezialisten überleben nur in einem schmalen Bereich (z. B. saurer Boden oder sehr sauerstoffreiches Wasser); ihr Auftreten erlaubt daher präzise Rückschlüsse auf die Standortbedingungen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Abiotische Konzepte und Fotosynthesefaktoren einordnen",
+      "instruction": "Ordne jede Aussage dem passenden ökologischen Begriff zu.",
+      "categories": [
+        "Assimilation / Ernährung",
+        "Toleranzkurve & Bioindikator",
+        "Begrenzender Faktor (Fotosynthese)"
+      ],
+      "entries": [
+        {
+          "text": "Grüne Pflanzen nutzen Lichtenergie, um aus CO₂ und H₂O Glukose aufzubauen und O₂ freizusetzen.",
+          "target": 0,
+          "feedback": "Autotrophe Assimilation wandelt anorganische Stoffe in energiereiche Biomasse um."
+        },
+        {
+          "text": "Die Bachforelle braucht kühles, sauerstoffreiches Wasser und toleriert kaum Erwärmung.",
+          "target": 1,
+          "feedback": "Ein enger Toleranzbereich (stenök) macht die Bachforelle zu einem verlässlichen Bioindikator."
+        },
+        {
+          "text": "Ab 45 °C fällt die Sauerstoffproduktion der Wasserpest trotz vollem Licht rasch auf null ab.",
+          "target": 2,
+          "feedback": "Hohe Temperaturen denaturieren die Fotosynthese-Enzyme und beenden die Reaktion."
+        },
+        {
+          "text": "Bei starkem Licht steigt die Bläschenzahl erst weiter an, wenn zusätzliches Hydrogencarbonat (CO₂) zugegeben wird.",
+          "target": 2,
+          "feedback": "Im Sättigungsbereich war CO₂ der begrenzende Minimumfaktor."
+        },
+        {
+          "text": "Tiere, Pilze und Menschen decken ihren Energiebedarf durch Abbau fremder organischer Stoffe.",
+          "target": 0,
+          "feedback": "Heterotrophe Organismen sind dauerhaft auf autotrophe Produzenten angewiesen."
+        }
+      ],
+      "conclusion": "Toleranzbereiche und begrenzende Faktoren erklären sowohl Laborergebnisse als auch die Verbreitung von Arten im Freiland."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre anhand einer typischen Lichtabhängigkeitskurve der Fotosynthese die Begriffe Lichtkompensationspunkt, Lichtsättigung und begrenzender Faktor.",
+        "hints": [
+          "Was gilt am Lichtkompensationspunkt für Sauerstoffproduktion (Fotosynthese) und Sauerstoffverbrauch (Zellatmung)?",
+          "Warum steigt die Kurve ab einem bestimmten Lichtwert nicht mehr weiter an?"
+        ],
+        "model": "Am Lichtkompensationspunkt sind Fotosyntheserate und Zellatmungsrate genau gleich groß, sodass die Pflanze netto weder O₂ abgibt noch aufnimmt. Erst darüber entsteht ein Biomassegewinn. Bei weiter steigender Beleuchtung flacht die Kurve ab und erreicht die Lichtsättigung: Ab hier ist Licht nicht mehr der Engpass, sondern ein anderer Außenfaktor — meist die geringe CO₂-Konzentration oder die Temperatur — wirkt als begrenzender Faktor.",
+        "criteria": [
+          "Der Lichtkompensationspunkt (Fotosynthese = Zellatmung) ist exakt erklärt.",
+          "Lichtsättigung als Abflachen der Kurve trotz mehr Licht wird beschrieben.",
+          "CO₂ oder Temperatur wird schlüssig als begrenzender Faktor benannt."
+        ]
+      },
+      "2": {
+        "prompt": "Ein Gartenbaubetrieb will Tomaten im Gewächshaus optimal kultivieren. Leite aus den Kenntnissen über abiotische Faktoren und Toleranzbereiche ein schlüssiges Konzept aus vier aufeinander abgestimmten Bedingungen ab.",
+        "hints": [
+          "Berücksichtige Licht, Temperatur, CO₂-Gehalt sowie Wasser- und Mineralstoffversorgung.",
+          "Achte auf das Zusammenspiel (Minimumfaktor) und vermeide Extremwerte."
+        ],
+        "model": "Um den Präferenzbereich der Tomate optimal auszuschöpfen, müssen alle abiotischen Faktoren aufeinander abgestimmt sein: Erstens sorgt hohe, gleichmäßige Beleuchtung über dem Lichtkompensationspunkt für kräftige Assimilation; zweitens wird die Temperatur im Enzymoptimum (tagsüber ca. 22–26 °C, nachts kühler zur Senkung der Atmungsverluste) geregelt; drittens verhindert eine moderate CO₂-Anreicherung die frühe CO₂-Limitierung bei Starklicht; viertens sichern gezielte Bewässerung und ausgewogene Mineralstoffdüngung bei passendem Boden-pH, dass kein einzelner Minimumfaktor das Wachstum ausbremst.",
+        "criteria": [
+          "Vier konkrete abiotische Faktoren sind sinnvoll aufeinander abgestimmt.",
+          "Der Bezug zum Präferenzbereich bzw. Enzymoptimum wird deutlich.",
+          "Das Gesetz des Minimums (kein isolierter Engpass) begründet die Kombination."
+        ]
+      }
+    },
+    "figures": ["bb13-assimilation-abiotik"],
+    "lab": "fotosynthese_oeko"
+  },
+  {
+    "id": "bb13-biotik-parasiten",
+    "lb": 7,
+    "tracks": ["GH"],
+    "bindings": { "GH": 3 },
+    "title": "Biotische Wechselwirkungen, Populationswachstum und Parasiten",
+    "period": "B13 LB 3 (GH) · Ökologie",
+    "intro": "Keine Art lebt allein: Räuber, Beute, Symbionten und Krankheitserreger halten Populationen in dynamischem Gleichgewicht — und Wissen über Parasiten schützt unsere eigene Gesundheit.",
+    "paragraphs": [
+      "Lebewesen beeinflussen sich gegenseitig über biotische Umweltfaktoren: Bei der Räuber-Beute-Beziehung schwanken beide Bestände periodisch und phasenverschoben (1. Lotka-Volterra-Regel: Das Räubermaximum folgt verzögert auf das Beutemaximum); langfristig bleiben die Mittelwerte konstant (2. Regel); nach gleicher prozentualer Dezimierung beider Bestände erholt sich die Beute zunächst schneller als der Räuber (3. Regel — wichtig gegen unüberlegten Insektizideinsatz). Bei einer Symbiose profitieren beide Partner (z. B. menschliche Darmbakterien und Milchsäurebakterien, die Vitamine liefern, Ballaststoffe verwerten und Krankheitserreger verdrängen).",
+      "Das Wachstum einer Population verläuft unter realen Bedingungen nicht ewig exponentiell, sondern logistisch (S-förmig) bis zur Umweltkapazität K, weil dichteabhängige Faktoren (Nahrungskonkurrenz, Reviermangel, Parasiten, Räuber) mit steigender Individuenzahl immer stärker bremsen, während dichteunabhängige Faktoren (Spätfrost, Dürre, Hochwasser) unabhängig von der Bestandsdichte wirken. Fortpflanzungsstrategien bewegen sich zwischen zwei Polen: r-Strategen (z. B. Blattläuse, Mäuse) setzen auf hohe Nachkommenzahl, schnelle Reife und geringe Brutpflege bei kurzen Lebenszeiten; K-Strategen (z. B. Mensch, Elefant, Greifvogel) haben wenige Nachkommen, intensive Brutpflege und hohe Lebenserwartung nahe der Umweltkapazität.",
+      "Beim Parasitismus profitiert ein Schmarotzer einseitig auf Kosten eines Wirts, ohne ihn in der Regel sofort zu töten (weil er ihn als Lebensraum braucht). Humanpathogene Parasiten verursachen weltweit schwere Erkrankungen: Der Einzeller Plasmodium (Erreger der Malaria) wechselt zwischen der weiblichen Anopheles-Stechmücke (Hauptwirt) und dem Menschen (Zwischenwirt: Vermehrung in Leberzellen und Erythrocyten mit periodischen Fieberschüben); auch Zecken (Ektoparasiten und Vektoren für FSME/Borreliose), Bandwürmer oder Toxoplasma nutzen komplexe Wirtszyklen. Wirksamer Selbstschutz setzt gezielt am Übertragungsweg an: Mückennetze, Repellents und reisemedizinische Prophylaxe bei Malaria, lange Kleidung und rasches Absuchen/Entfernen gegen Zecken sowie Fleisch- und Küchenhygiene gegen Darmparasiten."
+    ],
+    "example": "Wird ein Feld mit einem Breitbandinsektizid gespritzt, das 80 % der Blattläuse (Beute) und 80 % der Marienkäfer (Räuber) tötet, vermehren sich die überlebenden Blattläuse (r-Strategen) mangels Fressfeinden rasch über ihr Ausgangsniveau hinaus — eine direkte Anwendung der 3. Lotka-Volterra-Regel.",
+    "takeaway": "Lotka-Volterra-Regeln, Symbiose (Darmflora), dichteabhängiges logistisches Wachstum (r-/K-Strategen) und Parasitismus steuern Populationen; die Kenntnis parasitärer Entwicklungszyklen erlaubt gezielten Infektionsschutz.",
+    "sourceIds": ["lehrplan-gh", "rki-infektion", "infektionsschutz"],
+    "quiz": {
+      "question": "Was sagt die 3. Lotka-Volterra-Regel für den Fall voraus, dass Räuber- und Beutepopulation gleichzeitig um denselben Prozentsatz (z. B. durch ein Gift) vermindert werden?",
+      "answer": "Die Beutepopulation erholt sich zunächst schneller und kann kurzfristig stärker anwachsen als zuvor.",
+      "wrong": [
+        "Die Räuberpopulation vermehrt sich sofort doppelt so stark und rottet die Beute restlos aus.",
+        "Beide Populationen bleiben ab diesem Zeitpunkt dauerhaft ohne jede Schwankung konstant."
+      ],
+      "explanation": "Weniger Räuber bedeuten geringeren Fraßdruck, sodass sich die meist vermehrungsstärkere Beute rasant erholt — ein klassischer Grund für Schädlings-Wiederanstiege nach Breitbandgiften."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Biotische Wechselwirkungen, Strategen und Parasitenschutz zuordnen",
+      "instruction": "Ordne jedes Beispiel dem passenden ökologischen oder medizinischen Konzept zu.",
+      "categories": [
+        "Räuber-Beute / Population",
+        "Symbiose",
+        "Parasitismus & Schutz",
+        "r- vs. K-Strategie"
+      ],
+      "entries": [
+        {
+          "text": "Das Maximum der Luchspopulation tritt regelmäßig ein bis zwei Jahre nach dem Schneehasen-Maximum auf.",
+          "target": 0,
+          "feedback": "Phasenverschobene periodische Schwankung entspricht der 1. Lotka-Volterra-Regel."
+        },
+        {
+          "text": "Darm- und Milchsäurebakterien schützen die Schleimhaut vor Keimen und erhalten im Gegenzug Nährstoffe.",
+          "target": 1,
+          "feedback": "Beiderseitiger Nutzen kennzeichnet eine klassische Symbiose (Mutualismus)."
+        },
+        {
+          "text": "Imprägnierte Moskitonetze, Hautschutzmittel und Chemoprophylaxe unterbrechen die Übertragung von Plasmodium.",
+          "target": 2,
+          "feedback": "Schutz vor dem Vektor Anopheles verhindert die Infektion mit dem Malariaerreger."
+        },
+        {
+          "text": "Blattläuse bilden rasch Hunderte Nachkommen ohne Brutpflege; Orang-Utans ziehen wenige Junge über Jahre auf.",
+          "target": 3,
+          "feedback": "Hohe Vermehrungsrate (r-Stratege) steht intensiver Fürsorge (K-Stratege) gegenüber."
+        },
+        {
+          "text": "Gründliches Durchgaren von Fleisch und Händewaschen nach Gartenarbeit verhindern Bandwurm- und Toxoplasma-Infektionen.",
+          "target": 2,
+          "feedback": "Unterbrechung des oralen Aufnahmewegs schützt wirksam vor Endoparasiten."
+        }
+      ],
+      "conclusion": "Ökologische Wechselwirkungen gelten vom Wald über das Feld bis hinein in den menschlichen Körper."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre den Unterschied zwischen dichteabhängigen und dichteunabhängigen Begrenzungsfaktoren sowie zwischen r- und K-Strategen anhand je zweier konkreter Beispiele.",
+        "hints": [
+          "Wie ändert sich der Einfluss von Nahrungsknappheit vs. Spätfrost, wenn eine Population sehr dicht wird?",
+          "Vergleiche Nachkommenzahl, Körpergröße, Brutpflege und Lebensdauer."
+        ],
+        "model": "Dichteabhängige Faktoren wie Nahrungskonkurrenz, Infektionskrankheiten oder Räuber wirken umso stärker, je größer die Populationsdichte ist, und regeln den Bestand nahe der Umweltkapazität K ein. Dichteunabhängige Faktoren wie Hagel, Spätfrost oder Dürre treffen kleine wie große Populationen im gleichen Prozentsatz. r-Strategen (z. B. Stechmücken, Feldmäuse) setzen auf sehr viele kleine Nachkommen, rasche Entwicklung und kaum Brutpflege; K-Strategen (z. B. Adler, Mensch) bringen wenige Nachkommen zur Welt, pflegen sie intensiv und erreichen hohe Lebenserwartungen.",
+        "criteria": [
+          "Dichteabhängige und dichteunabhängige Faktoren sind mit je zwei passenden Beispielen unterschieden.",
+          "r- und K-Strategen sind nach zentralen Merkmalen und Beispielen gegenübergestellt.",
+          "Der Bezug zur Umweltkapazität K wird korrekt hergestellt."
+        ]
+      },
+      "2": {
+        "prompt": "Beschreibe den Wirtswechsel des Malariaerregers Plasmodium und leite aus seinem Entwicklungszyklus drei konkrete persönliche Schutzmaßnahmen für eine Reise in ein Risikogebiet ab.",
+        "hints": [
+          "Welches Tier überträgt Plasmodium und wann ist es vor allem aktiv?",
+          "Welche Rolle spielen mechanischer Schutz, Repellents und medikamentöse Prophylaxe?"
+        ],
+        "model": "Der Einzeller Plasmodium wird beim Stich der dämmerungs- und nachtaktiven weiblichen Anopheles-Mücke (Hauptwirt der geschlechtlichen Vermehrung) in das menschliche Blut übertragen. Im Menschen (Zwischenwirt) vermehrt er sich erst in Leberzellen und dann massenhaft in Erythrocyten, deren synchrones Aufplatzen die typischen periodischen Fieberschübe auslöst. Aus diesem Zyklus folgen drei wirksame Schutzmaßnahmen: erstens Schlafen unter imprägnierten Moskitonetzen, zweitens lange, helle Kleidung und Mückenschutzmittel (Repellents) ab der Dämmerung sowie drittens eine reisemedizinisch abgestimmte medikamentöse Malariaprophylaxe und schnelle ärztliche Abklärung bei Fieber.",
+        "criteria": [
+          "Wirtswechsel zwischen Anopheles-Mücke und Mensch (Leber/Erythrocyten) ist fachlich korrekt erklärt.",
+          "Die Fieberschübe werden mit der Vermehrung in den roten Blutkörperchen verknüpft.",
+          "Drei konkrete, am Übertragungsweg ansetzende Schutzmaßnahmen sind begründet."
+        ]
+      }
+    },
+    "figures": ["bb13-biotik-parasiten"],
+    "lab": "population_oeko"
+  },
+  {
+    "id": "bb13-suesswassersee-kreislaeufe",
+    "lb": 7,
+    "tracks": ["GH"],
+    "bindings": { "GH": 3 },
+    "title": "Ökosystem Süßwassersee, Energiefluss und Stoffkreisläufe",
+    "period": "B13 LB 3 (GH) · Ökologie",
+    "intro": "Stoffe kreisen im See immer wieder neu, doch Energie fließt nur in einer Richtung — und jede Veränderung an einer Stelle des Nahrungsnetzes zieht Kreise durch das ganze Ökosystem.",
+    "paragraphs": [
+      "Ein Ökosystem wie ein Süßwassersee besteht aus dem unbelebten Lebensraum (Biotop) und der Lebensgemeinschaft (Biozönose), gegliedert in drei große Trophiestufen: Autotrophe Produzenten (Phytoplankton, Wasserpflanzen) bauen Biomasse auf; heterotrophe Konsumenten (Primärkonsumenten wie Wasserflöhe, Sekundärkonsumenten wie Weißfische, Tertiärkonsumenten wie Hecht oder Fischreiher) fressen andere Organismen; Destruenten (Bakterien, Pilze) mineralisieren tote Biomasse wieder zu anorganischen Nährsalzen, die den Produzenten erneut dienen. Im realen See greifen viele Nahrungsketten zu einem verzweigten Nahrungsnetz ineinander.",
+      "Entscheidend ist der Unterschied zwischen Stoffkreislauf und Energiefluss: Chemische Elemente wie Kohlenstoff (Fotosynthese ↔ Zellatmung/Verbrennung), Stickstoff (Stickstofffixierung, Nitrifikation, Assimilation, Ammonifikation, Denitrifikation) und Wasser (Verdunstung, Niederschlag, Versickerung) zirkulieren in geschlossenen globalen und lokalen Stoffkreisläufen. Energie dagegen bildet keinen Kreislauf, sondern einen offenen Energiefluss: Von einer Trophieebene zur nächsten gehen im Schnitt rund 90 % durch Zellatmung (Wärmeabgabe), Ausscheidungen und nicht gefressene Teile verloren — nur etwa 10 % werden als Biomasse weitergegeben (10-%-Regel). Darum sind Nahrungsketten meist auf vier bis fünf Glieder begrenzt.",
+      "Innerhalb der Biozönose besetzt jede Art ihre eigene ökologische Nische — die Gesamtheit aller abiotischen und biotischen Ansprüche und Wechselbeziehungen. Nach dem Konkurrenzausschlussprinzip können zwei Arten mit exakt identischer Nische nicht dauerhaft koexistieren; sie weichen durch Einnischung (z. B. verschiedene Wassertiefen oder Futtergrößen) aus, was hohe Biodiversität ermöglicht. Menschliche Eingriffe — Überdüngung, Überfischung, Uferverbauung, Klimaerwärmung (gestörte See-Vollzirkulation) oder eingeschleppte Neobiota — bringen dieses feine Gefüge leicht zum Kippen; ein nachhaltiger Lebensstil (bewusster Konsum, weniger Energie- und Ressourcenverbrauch, Schutz intakter Ufer) trägt direkt zum Erhalt stabiler Ökosysteme bei."
+    ],
+    "example": "Produziert das Phytoplankton eines Sees 10.000 kJ Biomasse-Energie, gelangen nach der 10-%-Regel im Mittel rund 1.000 kJ in das Zooplankton, etwa 100 kJ in Friedfische und nur rund 10 kJ in Raubfische wie den Hecht — weshalb Raubfische stets weit seltener sind als Plankton.",
+    "takeaway": "Im Süßwassersee verbinden Produzenten, Konsumenten und Destruenten geschlossene Stoffkreisläufe (C, N, H₂O) mit einem offenen Energiefluss (~10 % je Trophieebene); Einnischung und Biodiversität stabilisieren das System gegenüber Störungen.",
+    "sourceIds": ["lehrplan-gh", "uba-wasser", "lfu-wasser"],
+    "quiz": {
+      "question": "Warum spricht man in der Ökologie von Stoffkreisläufen, aber ausdrücklich vom Energiefluss?",
+      "answer": "Atome wie Kohlenstoff und Stickstoff werden durch Destruenten wiederverwertet, während Energie auf jeder Trophieebene größtenteils als nicht mehr biologisch nutzbare Wärme verloren geht.",
+      "wrong": [
+        "Destruenten erzeugen im Boden immer wieder neue Sonnenenergie für die Produzenten.",
+        "Kohlenstoff und Stickstoff verlassen die Erde nach jeder Zellatmung endgültig ins Weltall."
+      ],
+      "explanation": "Biologische Systeme sind stofflich weitgehend kreislauffähig, energetisch aber offen und auf ständige Nachlieferung durch Sonnenstrahlung angewiesen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Rollen und Prinzipien im Ökosystem Süßwassersee zuordnen",
+      "instruction": "Ordne jede Aussage dem passenden ökologischen Grundprinzip zu.",
+      "categories": [
+        "Produzent / Konsument / Destruent",
+        "Energiefluss & Stoffkreislauf",
+        "Nische & Konkurrenz",
+        "Menschlicher Eingriff"
+      ],
+      "entries": [
+        {
+          "text": "Bakterien am Seegrund zersetzen abgestorbene Algen zu Nitrat und Phosphat.",
+          "target": 0,
+          "feedback": "Destruenten schließen die Stoffkreisläufe durch Remineralisation."
+        },
+        {
+          "text": "Nur etwa ein Zehntel der aufgenommenen chemischen Energie wird in Biomasse der nächsten Ebene eingebaut.",
+          "target": 1,
+          "feedback": "Der hohe Wärmeverlust der Zellatmung begrenzt die Länge von Nahrungsketten."
+        },
+        {
+          "text": "Zwei Entenarten suchen im selben See in unterschiedlichen Wassertiefen nach Nahrung.",
+          "target": 2,
+          "feedback": "Konkurrenzvermeidung durch unterschiedliche Einnischung erlaubt Koexistenz."
+        },
+        {
+          "text": "Hohe Phosphateinträge lösen Algenblüten aus, deren Abbau den Sauerstoff im Tiefenwasser aufzehrt.",
+          "target": 3,
+          "feedback": "Anthropogene Eutrophierung stört den Stoffhaushalt bis zum Umkippen des Sees."
+        },
+        {
+          "text": "Nitrat wird von Wasserpflanzen aufgenommen, in Proteine eingebaut und später bakteriell wieder freigesetzt.",
+          "target": 1,
+          "feedback": "Der Stickstoffkreislauf verbindet abiotische Nährsalze und lebende Organismen."
+        }
+      ],
+      "conclusion": "Energiefluss, Stoffkreislauf und ökologische Nische bilden das Grundgerüst für jede Ökosystemanalyse."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre das Zusammenspiel von Produzenten, Konsumenten und Destruenten im Ökosystem Süßwassersee und begründe anhand der 10-%-Regel, warum die Biomassepyramide nach oben hin steil abnimmt.",
+        "hints": [
+          "Gib für jede der drei Gruppen ein konkretes Beispiel aus dem See an.",
+          "Nenne mindestens zwei Gründe für den 90-%-Energieverlust zwischen Trophieebenen."
+        ],
+        "model": "Im Süßwassersee bauen Produzenten (z. B. Algen, Wasserpest) organische Biomasse auf, Konsumenten (z. B. Wasserflöhe, Rotaugen, Hechte) geben sie im Nahrungsnetz weiter, und Destruenten (Bakterien, Pilze) zersetzen abgestorbene Reste wieder zu mineralischen Nährsalzen für die Produzenten. Von jeder Trophieebene zur nächsten bleiben nur rund 10 % als neue Biomasse erhalten, weil der Großteil der Energie für Zellatmung (Wärmeabgabe), Bewegung und unverdauliche Ausscheidungen verbraucht wird. Darum kann eine große Produzentenmasse nur wenige Spitzenräuber ernähren.",
+        "criteria": [
+          "Produzenten, Konsumenten und Destruenten sind mit passenden Seebeispielen verknüpft.",
+          "Die 10-%-Regel und die Energieverluste (Zellatmung/Wärme, Ausscheidungen) sind korrekt erklärt.",
+          "Die Verjüngung der Biomassepyramide ist schlüssig daraus abgeleitet."
+        ]
+      },
+      "2": {
+        "prompt": "Erkläre den Unterschied zwischen dem Begriff „Biotop“ und dem Begriff „ökologische Nische“ und erörtere an zwei Beispielen aus dem eigenen Alltag, wie individueller Lebensstil Stoffkreisläufe und Biodiversität beeinflusst.",
+        "hints": [
+          "Ein Biotop ist ein räumlicher Ort; die ökologische Nische beschreibt die Gesamtheit aller Ansprüche und Beziehungen („Beruf“ statt „Adresse“).",
+          "Denke an Ernährung, Energieverbrauch, Plastik/Chemikalien oder Freizeitverhalten an Gewässern."
+        ],
+        "model": "Das Biotop ist der konkrete räumliche Lebensraum (z. B. ein Seeufer), während die ökologische Nische das gesamte Beziehungsgefüge einer Art zu abiotischen und biotischen Faktoren beschreibt (Nahrung, Aktivitätszeit, Temperaturanspruch, Fressfeinde). Im Alltag greift unser Lebensstil direkt in Stoffkreisläufe ein: Erstens erhöht hoher fossiler Energie- und Fleischkonsum den Kohlenstoff- und Stickstoffeintrag in Luft und Gewässer (Klimawandel, Eutrophierung); zweitens belasten achtlos entsorgte Medikamentenreste, Mikroplastik oder Reiniger Gewässerorganismen. Bewusster, ressourcenschonender Konsum, regionale pflanzenbetonte Ernährung und sachgerechte Entsorgung entlasten diese Systeme spürbar.",
+        "criteria": [
+          "Biotop (Lebensraum) und ökologische Nische (Beziehungsgefüge) sind sauber getrennt.",
+          "Zwei konkrete Alltagsbeispiele sind mit Stoffkreisläufen bzw. Biodiversität verknüpft.",
+          "Nachhaltige Handlungsoptionen sind fachlich begründet."
+        ]
+      }
+    },
+    "figures": ["bb13-suesswassersee-kreislaeufe"]
+  },
+  {
+    "id": "bb13-waldnutzung-ellenberg",
+    "lb": 7,
+    "tracks": ["ABU"],
+    "bindings": { "ABU": 5 },
+    "title": "Waldnutzung, Zeigerwerte nach Ellenberg und Waldschäden",
+    "period": "B13 LB 5 (ABU) · Angewandte Ökologie",
+    "intro": "Fichten-Monokultur oder strukturreicher Dauerwald? Ellenberg-Zeigerwerte und typische Schadensbilder zeigen, warum artenreiche Mischwälder im Klimawandel überlegen sind.",
+    "paragraphs": [
+      "Mitteleuropäische Wälder werden wirtschaftlich sehr unterschiedlich genutzt: In einer gleichaltrigen Monokultur (Altersklassenwald, oft Rotfichte) stehen Bäume einer Art in gleichem Alter dicht nebeneinander — leicht maschinell zu ernten, aber artenarm, mit versauerter Nadelstreu (Rohhumus), flachem Wurzelwerk und hohem Risiko für Windwurf und Schädlingsmassenvermehrungen. Naturnahe Bewirtschaftungsformen wie der Dauerwald und besonders der Plenterwald verzichten auf Kahlschläge, mischen mehrere standortgerechte Laub- und Nadelbaumarten in allen Altersstufen (Einzelstammentnahme), erhalten dauerhaft ein ausgeglichenes Waldinnenklima, fördern Bodengesundheit (Mullhumus, reiches Bodenleben) und bieten hohe Artenvielfalt.",
+      "Welche Baumart an einem Standort konkurrenzstark wächst, lässt sich mithilfe der Zeigerwerte nach Ellenberg (Skalen meist 1–9 für Licht L, Temperatur T, Feuchte F, Reaktionszahl/pH R und Stickstoff N) darstellen und synökologisch bewerten: Die Rotbuche (Fagus sylvatica) ist eine extrem schattentolerante Klimaxbaumart (sehr niedrige Lichtzahl), die auf mittleren, frischen Böden fast alle Lichtbaumarten auskonkurriert; die Stieleiche (Quercus robur) braucht viel Licht und verträgt auch wechselfeuchte Böden; die Weißtanne (Abies alba) wurzelt tief (Pfahlwurzel) und stabilisiert Bergmischwälder; die flachwurzelnde Rotfichte (Picea abies) stammt ursprünglich aus kühlen, feuchten Mittel- und Hochgebirgen und leidet in warmen, trockenen Tieflagen stark unter Trockenstress.",
+      "Waldschäden zeigen charakteristische Schadensbilder mit oft mehreren zusammenwirkenden Ursachen: Schadstoffimmissionen (SO₂, NOₓ, Bodenversauerung mit Auswaschung von Mg²⁺/Ca²⁺ und Freisetzung giftiger Al³⁺-Ionen, bodennahes Ozon) und Klimastress (Hitze, Dürre) führen bei Laubbäumen zur Kronenverlichtung, bei der Weißtanne zum „Storchennest“ (abgeflachte Krone durch fehlenden Höhenzuwachs) und bei der Fichte zum „Lamettasyndrom“ (schlaff herabhängende, vergilbende Seitenzweige). Hinzu kommen biotische Faktoren: Überhöhte Wilddichten (Reh-, Rotwild) verursachen starken Wildverbiss, der gezielt die Verjüngung von Tanne, Eiche und Buche verhindert und den Wald entmischt; in geschwächten Fichten-Monokulturen lösen warme, trockene Sommer zudem verheerende Insektenkalamitäten (Buchdrucker/Borkenkäfer) aus."
+    ],
+    "example": "Auf einem warmen, mäßig trockenen Tieflandstandort (geringe Feuchtezahl, hohe Temperaturzahl) steht eine reine Fichten-Monokultur völlig außerhalb ihres natürlichen Optimums: In Dürresommern fehlt ihr Wasser für die Harzabwehr, sodass Borkenkäfer ganze Bestände zum Absterben bringen — ein tiefwurzelnder Eichen-Buchen-Tannen-Mischwald übersteht dieselbe Trockenheit deutlich besser.",
+    "takeaway": "Dauer- und Plenterwälder übertreffen Monokulturen bei Bodengesundheit, Stabilität und Artenvielfalt; Ellenberg-Zeigerwerte helfen bei standortgerechter Baumartenwahl gegen Immissions-, Klima-, Wildverbiss- und Borkenkäferschäden.",
+    "sourceIds": ["lehrplan-abu", "lwf", "floraweb"],
+    "quiz": {
+      "question": "Wodurch unterscheidet sich ein Plenterwald grundlegend von einer typischen Fichten-Monokultur?",
+      "answer": "Im Plenterwald wachsen verschiedene Baumarten aller Altersstufen dauerhaft gemischt ohne Kahlschlag (Einzelstammentnahme).",
+      "wrong": [
+        "Im Plenterwald werden alle Bäume gleichzeitig im Kahlschlag geerntet und durch reine Fichten ersetzt.",
+        "Im Plenterwald werden ausschließlich nicht-heimische Baumarten ohne Bodenvegetation angebaut."
+      ],
+      "explanation": "Die stufige Alters- und Artenmischung des Plenterwalds erhält Bodenleben, Innenklima, Tiefenwurzelung und hohe Widerstandskraft gegen Sturm und Schädlinge."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Waldtypen, Baumarten und Schadensbilder zuordnen",
+      "instruction": "Ordne jeden Befund der zutreffenden forstökologischen Kategorie zu.",
+      "categories": [
+        "Monokultur vs. Dauer-/Plenterwald",
+        "Standort & Ellenberg-Zeigerwerte",
+        "Immissions- & Klimaschaden",
+        "Wildverbiss & Kalamität"
+      ],
+      "entries": [
+        {
+          "text": "Schwer abbaubare Nadelstreu führt zu saurem Rohhumus; fehlende Stufung erhöht die Windwurfgefahr.",
+          "target": 0,
+          "feedback": "Typische Nachteile gleichaltriger Nadelholz-Monokulturen."
+        },
+        {
+          "text": "Rotbuche verträgt tiefen Schatten und dominiert frische Standorte; Stieleiche braucht deutlich mehr Licht.",
+          "target": 1,
+          "feedback": "Unterschiedliche Licht- und Feuchtezeigerwerte nach Ellenberg erklären Konkurrenzverhalten."
+        },
+        {
+          "text": "Schlaff herabhängende Seitenzweige bei Fichten (Lamettasyndrom) und abgeflachte Weißtannenkronen (Storchennest).",
+          "target": 2,
+          "feedback": "Charakteristische Schadensbilder infolge von Immissionen, Bodenversauerung und Trockenstress."
+        },
+        {
+          "text": "Zu hohe Rehwilddichten fressen gezielt junge Weißtannen und Eichen ab und verhindern die Naturverjüngung.",
+          "target": 3,
+          "feedback": "Wildverbiss entmischt den Wald und erschwert den klimastabilen Waldumbau."
+        },
+        {
+          "text": "Trockengestresste Fichten in Reinbeständen können Borkenkäfer nicht mehr mit Harz abwehren — Massenvermehrung entsteht.",
+          "target": 3,
+          "feedback": "Strukturarme Monokulturen und Trockenheit begünstigen Insektenkalamitäten massiv."
+        }
+      ],
+      "conclusion": "Zukunftsfähiger Waldumbau kombiniert Ellenberg-Standortwissen, Mischwaldstruktur und angepasstes Wildmanagement."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche eine Fichten-Monokultur mit einem Plenterwald hinsichtlich Bodenqualität, Artenvielfalt und Anfälligkeit gegenüber Windwurf und Borkenkäferkalamitäten.",
+        "hints": [
+          "Denke an Streuabbau (Rohhumus vs. Mull), Wurzelsystem (Flach- vs. Tiefwurzler) und Nahrungsangebot für Spezialisten.",
+          "Erkläre, warum Mischbestände die Ausbreitung von Borkenkäfern bremsen."
+        ],
+        "model": "In einer Fichten-Monokultur versauert die schwer abbaubare Nadelstreu den Boden (Rohhumus), es fehlen vielfältige Kleinhabitate, und die gleichhohen Flachwurzler werden leicht von Stürmen geworfen. Zudem finden spezialisierte Schädlinge wie der Buchdrucker ein endloses, zusammenhängendes Nahrungsangebot. Im Plenterwald dagegen bilden gemischte Laub- und Nadelbäume aller Altersstufen leicht zersetzbare Mischstreu (gesunder Mullboden), hohe Biodiversität, stabile tiefreichende Wurzelsysteme (z. B. Weißtanne, Eiche) und räumliche Barrieren gegen Schädlingskalamitäten.",
+        "criteria": [
+          "Bodenqualität (Streuabbau/pH) und Artenvielfalt sind für beide Waldformen verglichen.",
+          "Windwurf- und Borkenkäferrisiko werden strukturell (Wurzel, Altersmischung, Nahrungsangebot) begründet.",
+          "Die fachliche Überlegenheit naturnaher Mischwälder ist schlüssig zusammengefasst."
+        ]
+      },
+      "2": {
+        "prompt": "Erkläre den Zusammenhang zwischen überhöhter Wilddichte, Wildverbiss und dem Scheitern des klimagerechten Waldumbaus in einem ehemaligen Fichtenforst.",
+        "hints": [
+          "Welche jungen Baumarten (Weißtanne, Eiche, Ahorn) bevorzugen Rehe besonders gegenüber der Fichte?",
+          "Welche Folge hat das langfristig für die Baumartenzusammensetzung?"
+        ],
+        "model": "Reh- und Rotwild verbeißen bevorzugt die nährstoffreichen Endknospen junger Mischbaumarten wie Weißtanne, Stieleiche, Bergahorn und Rotbuche, während Fichten seltener abgefressen werden. Bei überhöhter Wilddichte wachsen daher fast nur wieder Fichten aus der Naturverjüngung hoch, während die für den Klimawandel dringend benötigten tiefwurzelnden und wärmetoleranteren Mischbaumarten ausfallen. Der klimagerechte Waldumbau gelingt daher nur bei angepasster Wilddichte bzw. gezieltem Schutz der Verjüngung.",
+        "criteria": [
+          "Selektiver Verbiss an Mischbaumarten (z. B. Weißtanne, Eiche) ist korrekt beschrieben.",
+          "Die daraus folgende Entmischung zurück zur Fichte wird nachvollziehbar erklärt.",
+          "Die Konsequenz für den Waldumbau (angepasste Wilddichte) ist schlüssig abgeleitet."
+        ]
+      }
+    },
+    "figures": ["bb13-waldnutzung-ellenberg"],
+    "lab": "ellenberg_wald"
+  },
+  {
+    "id": "bb13-ozonschicht-luftschadstoffe",
+    "lb": 7,
+    "tracks": ["ABU", "GH"],
+    "bindings": { "ABU": 5, "GH": 3 },
+    "title": "Stratosphärische Ozonschicht, Luftschadstoffe und Immissionen",
+    "period": "B13 LB 5 (ABU) · B13 LB 3 (GH) · Ökologie",
+    "intro": "Ozon hat zwei Gesichter: In 25 km Höhe schützt es alles Landleben vor tödlicher UV-Strahlung — am Boden dagegen reizt es unsere Atemwege und schädigt Pflanzenzellen.",
+    "paragraphs": [
+      "Die Erdatmosphäre gliedert sich von unten nach oben in Troposphäre (bis ca. 10–15 km, Wettergeschehen), Stratosphäre (ca. 15–50 km, hier liegt die schützende Ozonschicht bei 20–30 km Höhe), Mesosphäre, Thermosphäre und Exosphäre. In der Stratosphäre besteht ein natürliches Fließgleichgewicht aus Ozonaufbau und Ozonabbau (Chapman-Zyklus): Energiereiche UV-C-Strahlung spaltet O₂-Moleküle in zwei reaktive Sauerstoffatome (O₂ → 2 O), die sich mit weiterem O₂ zu Ozon (O₃) verbinden. Ozon absorbiert schädliche UV-B-Strahlung und zerfällt dabei wieder (O₃ → O₂ + O), bevor erneut O₃ entsteht — so fängt die Ozonschicht den Großteil der erbgutschädigenden UV-Strahlung ab.",
+      "Anthropogene Emissionen von Fluorchlorkohlenwasserstoffen (FCKW, früher in Kühlmitteln, Sprays und Schäumen) und Halonen stören dieses Gleichgewicht massiv: Die chemisch trägen FCKW steigen unverändert bis in die Stratosphäre auf, wo UV-Strahlung reaktive Chlorradikale (Cl·) abspaltet. Ein einziges Chlorradikal zerstört in einer katalytischen Radikalkettenreaktion (Cl· + O₃ → ClO· + O₂ und ClO· + O → Cl· + O₂) zehntausende Ozonmoleküle, bevor es gebunden wird — besonders stark über der Antarktis („Ozonloch“ an polaren Stratosphärenwolken). Eine dünnere Ozonschicht lässt mehr UV-B-Strahlung zum Boden durch, was DNA-Schäden (Thymindimere), Hautkrebs, Grauen Star, Immunschwächung sowie Ertrags- und Planktonschäden verursacht. Das Montreal-Protokoll (1987) verbot FCKW weltweit — ein historischer Erfolg, dank dem sich die Ozonschicht langsam wieder erholt.",
+      "In der unteren Troposphäre dagegen gehören bodennahes Ozon (Sommersmog, gebildet unter starker Sonne aus Stickoxiden NOₓ und flüchtigen organischen Verbindungen), Stickoxide (NO, NO₂ aus Verbrennungsmotoren und Heizungen — reizen Atemwege und fördern Versauerung/Überdüngung), Kohlenstoffmonoxid (CO aus unvollständiger Verbrennung — blockiert als Atemgift das Hämoglobin), Feinstaub sowie Schwermetalleinträge (z. B. Quecksilber, Cadmium, Blei, die sich in Gewässern und Nahrungsketten anreichern) zu den wichtigsten Schadstoffimmissionen. Wirksame Schutzstrategien kombinieren Emissionsminderung (Verkehrswende, Abgasfilter, erneuerbare Energien, FCKW-Verbot), Grenzwerte und persönlichen Schutz bei hohen Ozonwerten."
+    ],
+    "example": "Während ein einzelnes Chlorradikal in der Stratosphäre im Schnitt über 10.000 bis 100.000 O₃-Moleküle spaltet (Ozonabbau = Gefahr durch UV-B), entsteht an heißen Sommertagen in Städten aus Verkehrs-NO₂ und Sonnenlicht bodennahes Ozon über 180 µg/m³ — ein starkes Reizgas für Lungen und Pflanzenblätter.",
+    "takeaway": "Stratosphärisches Ozon schützt die Biosphäre vor UV-B und wird durch FCKW-Chlorradikale katalytisch abgebaut; in der Troposphäre gefährden dagegen bodennahes Ozon, NOₓ, CO und Schwermetalle Gesundheit und Ökosysteme.",
+    "sourceIds": ["lehrplan-abu", "lehrplan-gh", "uba-ozon"],
+    "quiz": {
+      "question": "Warum zerstören schon vergleichsweise geringe Mengen FCKW einen riesigen Teil der stratosphärischen Ozonschicht?",
+      "answer": "Das durch UV-Strahlung abgespaltene Chlorradikal (Cl·) wird nach jeder Reaktion zurückgebildet und zerlegt als Katalysator zehntausende Ozonmoleküle.",
+      "wrong": [
+        "FCKW reagieren schon am Boden sofort mit Sauerstoff und verhindern, dass O₂ jemals in die Luft gelangt.",
+        "Jedes FCKW-Molekül bindet genau ein einziges Ozonmolekül dauerhaft und sinkt dann als Regen ab."
+      ],
+      "explanation": "Im katalytischen Radikalkreislauf (Cl· + O₃ → ClO· + O₂; ClO· + O → Cl· + O₂) steht das Chlorradikal am Ende wieder unverbraucht zur Verfügung."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Stratosphärisches Ozon und bodennahe Schadstoffe sauber trennen",
+      "instruction": "Ordne jede Aussage dem richtigen Bereich der Atmosphären- und Schadstoffökologie zu.",
+      "categories": [
+        "Natürlicher Ozonkreislauf (Stratosphäre)",
+        "FCKW-Ozonabbau & UV-Folgen",
+        "Bodennahe Luftschadstoffe (Troposphäre)",
+        "Schwermetalle & Schutzmaßnahmen"
+      ],
+      "entries": [
+        {
+          "text": "UV-Strahlung spaltet O₂ zu O-Atomen, die mit O₂ zu O₃ reagieren und UV-B absorbieren.",
+          "target": 0,
+          "feedback": "Der Chapman-Zyklus hält in 20–30 km Höhe den natürlichen UV-Schutzschild stabil."
+        },
+        {
+          "text": "Cl· + O₃ → ClO· + O₂ und ClO· + O → Cl· + O₂ dünnen die Schutzschicht aus; Hautkrebs- und DNA-Schäden steigen.",
+          "target": 1,
+          "feedback": "Katalytischer Abbau durch FCKW-Chlorradikale erhöht die UV-B-Belastung am Erdboden."
+        },
+        {
+          "text": "Kohlenstoffmonoxid blockiert die Sauerstoffbindung an Hämoglobin; NO₂ und Sommersmog-Ozon reizen die Bronchien.",
+          "target": 2,
+          "feedback": "In der Troposphäre wirken CO, NOₓ und bodennahes Ozon direkt gesundheitsschädigend."
+        },
+        {
+          "text": "Quecksilber und Cadmium reichern sich über Nahrungsketten in Raubfischen an (Bioakkumulation).",
+          "target": 3,
+          "feedback": "Schwermetalle sind biologisch nicht abbaubar und belasten besonders hohe Trophieebenen."
+        },
+        {
+          "text": "Das internationale Montreal-Protokoll beendete die FCKW-Produktion und leitet die Erholung der Ozonschicht ein.",
+          "target": 3,
+          "feedback": "Verbindliche internationale Emissionsverbote zeigen messbare ökologische Wirkung."
+        }
+      ],
+      "conclusion": "Erst die Unterscheidung von Höhenschicht, Reaktionsweg und Schadstoffquelle erlaubt gezielten Umwelt- und Gesundheitsschutz."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle die chemischen Vorgänge des natürlichen stratosphärischen Ozonkreislaufs und des katalytischen Ozonabbaus durch FCKW gegenüber und benenne drei biologische Folgen erhöhter UV-B-Strahlung.",
+        "hints": [
+          "Formuliere die Auf- und Abbaureaktionen (O₂, O, O₃) sowie die Chlorradikal-Kette (Cl·, ClO·).",
+          "Nenne Folgen für Mensch (DNA, Haut, Auge) und Ökosysteme (Plankton, Pflanzen)."
+        ],
+        "model": "Im natürlichen Ozonkreislauf spaltet UV-Strahlung O₂ in zwei O-Atome, die mit O₂ zu O₃ reagieren; O₃ absorbiert UV-B und zerfällt wieder zu O₂ + O, sodass ein stabiles Gleichgewicht entsteht. Gelangen FCKW in die Stratosphäre, spaltet UV-Licht Chlorradikale (Cl·) ab, die katalytisch Ozon zerstören: Cl· + O₃ → ClO· + O₂ und ClO· + O → Cl· + O₂. Da Cl· zurückgebildet wird, zerstört ein Radikal tausende O₃-Moleküle. Mehr UV-B führt erstens zu DNA-Mutationen (Thymindimere) und erhöhtem Hautkrebsrisiko, zweitens zu Linsentrübung (Grauer Star) und drittens zu Schäden an Phytoplankton und Nutzpflanzen.",
+        "criteria": [
+          "Natürlicher Ozonauf- und -abbau ist chemisch korrekt dargestellt.",
+          "Die katalytische Chlorradikal-Kette ist mit Reaktionsgleichungen oder präziser Beschreibung erklärt.",
+          "Drei biologische Folgen erhöhter UV-B-Strahlung sind benannt."
+        ]
+      },
+      "2": {
+        "prompt": "Erkläre den scheinbaren Widerspruch, dass Ozon einerseits dringend geschützt und andererseits im Sommer vor hohen Ozonwerten gewarnt wird, und begründe zwei Lösungsstrategien gegen bodennahe Luftschadstoffe.",
+        "hints": [
+          "Unterscheide Stratosphäre (20–30 km Höhe, UV-Filter) von Troposphäre (Atemluft am Boden, Reizgas).",
+          "Benenne Vorläuferschadstoffe wie NOₓ aus Verkehr und Industrie."
+        ],
+        "model": "Der Widerspruch löst sich durch die atmosphärische Schicht auf: In der Stratosphäre (20–30 km Höhe) wirkt Ozon lebenswichtig, weil es gefährliche UV-B-Strahlung filtert, ohne dass wir es einatmen. In der bodennahen Troposphäre hingegen entsteht Ozon aus Verkehrs- und Industrieemissionen (Stickoxide und flüchtige organische Stoffe unter intensiver Sonne) und schädigt dort als starkes Oxidationsmittel Lungengewebe und Pflanzenblätter. Wirksame Gegenmaßnahmen sind erstens die Reduktion von Stickoxiden durch Abgasreinigung, ÖPNV und Elektromobilität sowie zweitens der Umstieg auf emissionsfreie erneuerbare Energien.",
+        "criteria": [
+          "Stratosphärisches (schützendes) und troposphärisches (schädliches) Ozon sind sauber unterschieden.",
+          "Die Entstehung von bodennahem Ozon aus Vorläuferschadstoffen (NOₓ + Sonne) ist genannt.",
+          "Zwei konkrete Emissionsminderungsstrategien sind fachlich begründet."
+        ]
+      }
+    },
+    "figures": ["bb13-ozonschicht-luftschadstoffe"],
+    "lab": "ozon_immission"
+  },
+  {
+    "id": "bb13-gewaesserguete-saprobien",
+    "lb": 7,
+    "tracks": ["ABU", "GH"],
+    "bindings": { "ABU": 5, "GH": 3 },
+    "title": "Gewässerqualität, BSB₅, Saprobienindex und Eutrophierung",
+    "period": "B13 LB 5 (ABU) · B13 LB 3 (GH) · Ökologie",
+    "intro": "Steinfliegenlarve oder Schlammröhrenwurm? Physikalisch-chemische Messwerte wie der BSB₅ und biologische Zeigerorganismen verraten gemeinsam den wahren Zustand eines Flusses.",
+    "paragraphs": [
+      "Die Qualität eines Fließgewässers wird über physikalische, chemische und biologische Parameter erfasst, die eng zusammenhängen: Mit steigender Wassertemperatur sinkt die physikalische Sauerstofflöslichkeit, während der Sauerstoffverbrauch der Organismen steigt. Der pH-Wert (ideal meist 6,5–8,5) zeigt Versauerung oder starke Algen-Assimilation an; die elektrische Leitfähigkeit misst die Gesamtkonzentration gelöster Ionen (Salze, Düngereinträge). Ein Schlüsselwert für organische Belastung ist der biochemische Sauerstoffbedarf in 5 Tagen (BSB₅ in mg O₂/L): Er misst, wie viel Sauerstoff Mikroorganismen bei 20 °C im Dunkeln zum Abbau organischer Stoffe verbrauchen. Rechnerisch wird die tägliche Schmutzfracht auf den Einwohnergleichwert (EGW) bezogen: 1 EGW entspricht einer täglichen organischen Belastung von 60 g BSB₅ (pro Einwohner und Tag).",
+      "Weil chemische Messungen nur Momentaufnahmen liefern, untersucht die biologische Gewässergütebestimmung langlebige wirbellose Bodenorganismen (Makrozoobenthos) als Bioindikatoren im Saprobienindex (S von 1,0 bis 4,0): Sehr saubere, sauerstoffreiche Bäche (Güteklasse I, oligosaprob, S < 1,5) beherbergen empfindliche Steinfliegenlarven; mäßig belastete Gewässer (Güteklasse II, β-mesosaprob, S ≈ 1,8–2,3) zeigen Bachflohkrebse und Eintagsfliegenlarven; stark verschmutzte Strecken (Güteklasse III–IV, α-meso- bis polysaprob, S > 2,7) werden von anspruchslosen Wasserasseln, roten Zuckmückenlarven (Hämoglobin!) oder Schlammröhrenwürmern (Tubifex) dominiert. Auf Gewässergütekarten zeigt sich flussabwärts hinter einer Einleitungsstelle die Selbstreinigungskraft: Bakterien bauen organische Stoffe unter O₂-Zehrung ab, bis durch Turbulenz, Verdünnung und Algen-Fotosynthese die Güte wieder ansteigt.",
+      "Gelangen jedoch zu viele Nährstoffe (Phosphat, Nitrat aus Abwasser oder Landwirtschaft) in Flüsse und Seen, droht Eutrophierung: Massenhafte Algenblüten trüben das Wasser, sterben ab und werden am Grund von aeroben Destruenten unter gewaltigem Sauerstoffverbrauch zersetzt. Ist der Sauerstoff aufgebraucht, übernehmen anaerobe Bakterien und bilden giftigen Schwefelwasserstoff (H₂S), Methan und Ammoniak — Fische ersticken und das Gewässer „kippt um“. Moderne dreistufige Kläranlagen (mechanische Reinigung: Rechen/Sandfang/Vorklärbecken; biologische Reinigung: Belebtschlammbecken mit aeroben Bakterien zum BSB₅-Abbau; chemische/weitergehende Reinigung: Phosphatfällung und Stickstoffelimination) verhindern genau diesen Zusammenbruch."
+    ],
+    "example": "Ein Lebensmittelbetrieb leitet täglich 120 m³ (= 120.000 L) Abwasser mit einem BSB₅ von 450 mg/L (= 0,45 g/L) ein. Die tägliche Fracht beträgt 120.000 L · 0,45 g/L = 54.000 g BSB₅/Tag. Geteilt durch 60 g/(EGW · Tag) entspricht das 54.000 / 60 = 900 Einwohnergleichwerten (EGW).",
+    "takeaway": "Physikalisch-chemische Parameter (Temperatur, O₂, pH, Leitfähigkeit, BSB₅/EGW mit 60 g BSB₅ pro EGW und Tag) und biologische Indikatoren (Saprobienindex, Gütekarten) erfassen Gewässerbelastung; Kläranlagen und Nährstoffbegrenzung schützen vor Eutrophierung.",
+    "sourceIds": ["lehrplan-abu", "lehrplan-gh", "uba-wasser", "lfu-wasser"],
+    "quiz": {
+      "question": "Ein Betrieb leitet täglich 30.000 g BSB₅ ins Abwasser. Wie vielen Einwohnergleichwerten (EGW) entspricht diese organische Belastung (1 EGW = 60 g BSB₅/Tag)?",
+      "answer": "500 EGW.",
+      "wrong": [
+        "1.800 EGW.",
+        "50 EGW."
+      ],
+      "explanation": "Die tägliche BSB₅-Fracht wird durch 60 g/(EGW · Tag) geteilt: 30.000 / 60 = 500 EGW."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Gewässerparameter, Indikatoren und Klärstufen zuordnen",
+      "instruction": "Ordne jeden Befund der passenden Kategorie der Gewässerökologie zu.",
+      "dataTable": {
+        "title": "Längsschnittprofil eines Baches vor und hinter einer ungeklärten Einleitung",
+        "unit": "mg/L",
+        "rows": [
+          { "label": "km 0 (oberhalb): O₂-Gehalt", "value": 10.4 },
+          { "label": "km 1 (direkt hinter Einleitung): BSB₅", "value": 28 },
+          { "label": "km 2 (Sauerstofftief): O₂-Gehalt", "value": 2.6 },
+          { "label": "km 8 (nach Selbstreinigung): O₂-Gehalt", "value": 9.1 }
+        ],
+        "note": "Wassertemperatur 16 °C; Saprobienindex steigt bei km 2 von 1,4 auf 3,4."
+      },
+      "categories": [
+        "Güteklasse I–II (sauber / mäßig)",
+        "Güteklasse III–IV (stark belastet)",
+        "Eutrophierung & O₂-Zehrung",
+        "Kläranlage (3 Stufen)"
+      ],
+      "entries": [
+        {
+          "text": "Hoher O₂-Gehalt (> 9 mg/L), BSB₅ unter 2 mg/L, Vorkommen von Steinfliegen- und Eintagsfliegenlarven.",
+          "target": 0,
+          "feedback": "Empfindliche Zeigerorganismen und sehr niedriger BSB₅ belegen hohe Gewässergüte."
+        },
+        {
+          "text": "Hoher BSB₅, niedriger O₂-Gehalt, Massenvorkommen von Schlammröhrenwürmern (Tubifex) und roten Zuckmückenlarven.",
+          "target": 1,
+          "feedback": "Anpassungen an extremen Sauerstoffmangel (z. B. Hämoglobin) kennzeichnen stark verschmutzte Strecken."
+        },
+        {
+          "text": "Phosphatüberschuss erzeugt Algenblüten; mikrobieller Abbau verbraucht O₂ bis zur H₂S-Bildung.",
+          "target": 2,
+          "feedback": "Eutrophierung verwandelt nährstoffreiche Gewässer in sauerstofffreie Todeszonen."
+        },
+        {
+          "text": "Rechen/Sandfang entfernen Feststoffe; Belebtschlamm baut organische Stoffe ab; Fällung entfernt Phosphat.",
+          "target": 3,
+          "feedback": "Mechanische, biologische und chemische Reinigungsstufe entlasten die Vorfluter gezielt."
+        },
+        {
+          "text": "Steigende Wassertemperatur senkt die O₂-Löslichkeit genau dann, wenn Destruenten mehr O₂ verbrauchen.",
+          "target": 2,
+          "feedback": "Wärmeeinleitung verschärft die Sauerstoffkrise in organisch belasteten Gewässern doppelt."
+        }
+      ],
+      "conclusion": "Erst die Kombination aus Messwerten (BSB₅, O₂), Bioindikatoren (Saprobien) und Gütekarten ergibt ein vollständiges Bild des Gewässers."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Eine kleine Käserei leitet pro Tag 60 m³ (= 60.000 L) Abwasser mit einem BSB₅ von 300 mg/L ein. Berechne die tägliche BSB₅-Fracht in Gramm und die Einwohnergleichwerte (EGW) und erkläre, warum eine direkte Einleitung in einen kleinen Bach problematisch wäre.",
+        "hints": [
+          "Rechne 300 mg/L in g/L um (0,3 g/L) und multipliziere mit 60.000 L.",
+          "Teile das Ergebnis durch 60 g/(EGW · Tag) und beschreibe die Auswirkung auf den O₂-Gehalt im Bach."
+        ],
+        "model": "Die tägliche BSB₅-Fracht beträgt 60.000 L · 0,3 g/L = 18.000 g BSB₅/Tag. Bezogen auf 1 EGW = 60 g BSB₅/Tag entspricht das 18.000 / 60 = 300 EGW. Bei direkter Einleitung in einen kleinen Bach würden aerobe Bakterien die organischen Milchstoffe unter enormem Sauerstoffverbrauch abbauen; der O₂-Gehalt bräche ein, empfindliche Arten wie Bachforellen und Steinfliegenlarven stürben ab, und bei Überlastung drohte Fäulnis mit giftigem H₂S.",
+        "criteria": [
+          "Fracht (18.000 g/Tag) und Einwohnergleichwert (300 EGW) sind korrekt berechnet.",
+          "Die mikrobiologische Sauerstoffzehrung ist als Ursache der Schädigung benannt.",
+          "Die ökologische Folge für empfindliche Bachorganismen ist schlüssig beschrieben."
+        ]
+      },
+      "2": {
+        "prompt": "Begründe, warum man bei der Beurteilung eines Fließgewässers sowohl chemische Parameter als auch den biologischen Saprobienindex heranzieht, und erkläre den charakteristischen Kurvenverlauf auf einer Gewässergütekarte hinter einer Kläranlage oder Einleitungsstelle.",
+        "hints": [
+          "Vergleiche Momentaufnahme (Chemie) mit Langzeitgedächtnis (Lebensgemeinschaft).",
+          "Nutze den Begriff Selbstreinigungskraft für den Verlauf flussabwärts."
+        ],
+        "model": "Chemische Messungen zeigen exakt den aktuellen Zustand (z. B. pH, Nitrat, BSB₅), können aber eine kurzzeitige unerlaubte Einleitung vom Vortag übersehen. Die Bodenfauna des Saprobienindex lebt über Monate bis Jahre im Gewässer und wirkt daher als biologisches Langzeitgedächtnis. Hinter einer Einleitungsstelle sinkt die Güteklasse zunächst deutlich ab (hoher BSB₅, Sauerstofftief, anspruchslose Saprobionten); flussabwärts erholt sich der Fluss durch mikrobielle Abbauprozesse, Verdünnung und Sauerstoffaufnahme wieder — diese Selbstreinigungskraft funktioniert jedoch nur, solange die Belastung das System nicht überfordert.",
+        "criteria": [
+          "Der Unterschied zwischen chemischer Momentaufnahme und biologischem Langzeitindikator ist erklärt.",
+          "Der typische Güteabfall und die anschließende Erholung flussabwärts sind beschrieben.",
+          "Das Prinzip und die Grenze der Selbstreinigungskraft sind korrekt eingeordnet."
+        ]
+      }
+    },
+    "figures": ["bb13-gewaesserguete-saprobien"],
+    "lab": "gewaesser_bsb5"
+  },
+  {
+    "id": "bb13-landbau-gewaesserschutz",
+    "lb": 7,
+    "tracks": ["ABU"],
+    "bindings": { "ABU": 5 },
+    "title": "Ökologischer vs. konventioneller Landbau und Gewässerschutz",
+    "period": "B13 LB 5 (ABU) · Angewandte Ökologie",
+    "intro": "Wie ernähren wir viele Menschen und schützen zugleich Grundwasser, Luft und Bodenleben? Ein Blick auf Düngung, Fruchtfolge, Tierhaltung und Gesetze zeigt den Weg zur nachhaltigen Praxis.",
+    "paragraphs": [
+      "Konventionelle und ökologische Landwirtschaft unterscheiden sich grundlegend im Umgang mit Nährstoffen und Pflanzenschutz: Die konventionelle Landwirtschaft nutzt leicht lösliche mineralische Dünger (z. B. Stickstoff aus dem Haber-Bosch-Verfahren) und chemisch-synthetische Pflanzenschutzmittel für hohe Flächenerträge — idealerweise geleitet von „guter fachlicher Praxis“ und integriertem Pflanzenschutz (Schadschwellenprinzip, Vorrang vorbeugender Maßnahmen). Der ökologische Landbau verzichtet auf chemisch-synthetische Pestizide und leicht löslichen Mineraldünger und baut stattdessen auf weitgehend geschlossene Betriebskreisläufe (flächengebundene Tierhaltung), weite Fruchtfolgen (abwechselnde Fruchtarten unterbrechen Schädlings- und Unkrautzyklen), Zwischenfrüchte/Gründüngung und Stickstofffixierung durch Leguminosen (z. B. Klee, Luzerne, Erbsen in Symbiose mit Knöllchenbakterien).",
+      "Fehlerhafter oder überhöhter Einsatz von Düngemitteln, Pflanzenschutzmitteln sowie intensive Massentierhaltung erzeugen messbare Umweltbelastungen: Überschüssiges, wasserlösliches Nitrat (NO₃⁻) wird aus dem Boden ins Grundwasser ausgewaschen (Trinkwassergrenzwert 50 mg/L; gesundheitliches Risiko durch Nitritbildung) und trägt zur Eutrophierung von Flüssen und Meeren bei. Aus offenen Güllelagern und überhöhter Tierdichte entweichen Ammoniak (NH₃ → Bodenversauerung, Stickstoffeintrag in empfindliche Wälder/Moore), Methan (CH₄ aus Rindermägen und Gülle) und Lachgas (N₂O — extrem starkes Treibhausgas und Ozonkiller). Abdrift und Abschwemmung von Pflanzenschutzmitteln belasten Insekten, Bodenorganismen und Oberflächengewässer.",
+      "Vorbeugender Gewässerschutz greift daher direkt an den Ursachen an: Bedarfsgerechte Düngung nach Bodenanalyse (Nₘᵢₙ-Methode), Ausbringung nur während der Wachstumsphase, bodennahe Gülleausbringung (Schleppschlauch), begrünte Gewässerrandstreifen und Erosionsschutz (Mulchsaat, Zwischenfrüchte gegen Phosphat-Abschwemmung). Rechtlich verankern das Wasserhaushaltsgesetz (WHG: Wasserschutzgebiete, Gewässerrandstreifen, Verbot gewässerschädlicher Einträge), die Düngeverordnung (DüV: Sperrfristen im Winter, Obergrenzen für organischen Stickstoff, strengere Regeln in nitratbelasteten „roten Gebieten“) und das Bundesnaturschutzgesetz (BNatSchG) verbindliche Mindeststandards für eine umweltverträgliche Bewirtschaftung."
+    ],
+    "example": "Wird Gülle im Spätherbst auf einen unbewachsenen Maisacker ausgebracht, nehmen keine Pflanzenwurzeln den Stickstoff auf: Winterregen wäscht das gebildete Nitrat direkt ins Grundwasser aus, sodass Messstellen Werte über 50 mg/L zeigen. Eine Winter-Zwischenfrucht (z. B. Senf oder Kleegras) und bedarfsgerechte Frühjahrsdüngung halten den Stickstoff im Wurzelraum.",
+    "takeaway": "Ökologischer Landbau (weite Fruchtfolge, Leguminosen, Gründüngung, geschlossene Kreisläufe) und gesetzlich flankierte Vorbeugemaßnahmen (WHG, DüV, Erosionsschutz, bedarfsgerechte Düngung) verhindern Nitrat-, Ammoniak- und Pestizidbelastungen von Wasser und Luft.",
+    "sourceIds": ["lehrplan-abu", "oekolandbau", "uba-boden", "whg", "lfl"],
+    "quiz": {
+      "question": "Welche biologische Aufgabe erfüllen Leguminosen (z. B. Klee oder Ackerbohnen) in der weiten Fruchtfolge des ökologischen Landbaus?",
+      "answer": "Ihre Knöllchenbakterien fixieren Luftstickstoff (N₂) zu pflanzenverfügbaren Stickstoffverbindungen und düngen so den Boden natürlich.",
+      "wrong": [
+        "Sie wandeln Grundwasser-Nitrat direkt in synthetische Herbizide gegen Unkräuter um.",
+        "Sie versiegeln den Oberboden, sodass überhaupt kein Regenwasser mehr versickern kann."
+      ],
+      "explanation": "Rhizobien in den Wurzelknöllchen der Leguminosen binden elementaren Luftstickstoff und machen ihn für die Pflanze und die Folgekultur nutzbar — ganz ohne mineralischen Stickstoffdünger."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Landbaumethoden, Umweltbelastungen und Gewässerschutz ordnen",
+      "instruction": "Ordne jede Maßnahme oder Beobachtung der passenden Kategorie zu.",
+      "categories": [
+        "Ökologischer Landbau",
+        "Belastung (Wasser / Luft)",
+        "Vorbeugender Gewässerschutz",
+        "Gesetzliche Grundlage"
+      ],
+      "entries": [
+        {
+          "text": "Weite Fruchtfolge mit Kleegras (Leguminosen), Gründüngung und flächengebundener Tierhaltung.",
+          "target": 0,
+          "feedback": "Geschlossene Kreisläufe und biologische N-Fixierung prägen den ökologischen Landbau."
+        },
+        {
+          "text": "Nitratwerte über 50 mg/L im Grundwasser sowie NH₃- und N₂O-Emissionen aus überhöhter Düngung.",
+          "target": 1,
+          "feedback": "Stickstoffüberschüsse belasten gleichzeitig Trinkwasser, Atmosphäre und empfindliche Ökosysteme."
+        },
+        {
+          "text": "Begrünte Gewässerrandstreifen, Mulchsaat gegen Bodenerosion und schleppschlauchgestützte Düngung zur Wachstumszeit.",
+          "target": 2,
+          "feedback": "Diese Praxisverfahren bremsen Abschwemmung, Auswaschung und Ammoniakverluste wirksam."
+        },
+        {
+          "text": "Ausbringungssperrfristen im Winter und Obergrenzen für Stickstoff in nitratbelasteten Gebieten.",
+          "target": 3,
+          "feedback": "Die Düngeverordnung (DüV) regelt verbindliche Grenzen und Sperrfristen."
+        },
+        {
+          "text": "Ausweisung von Wasserschutzgebieten und allgemeines Verschmutzungsverbot für Oberflächen- und Grundwasser.",
+          "target": 3,
+          "feedback": "Das Wasserhaushaltsgesetz (WHG) bildet das rechtliche Fundament des Gewässerschutzes."
+        }
+      ],
+      "conclusion": "Nachhaltige Landwirtschaft vereint Ertragssicherheit, Kreislaufdenken und konsequenten Schutz von Wasser, Boden und Luft."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche konventionellen und ökologischen Landbau anhand von Düngung, Pflanzenschutz, Fruchtfolge und Flächenertrag und erkläre den Begriff „geschlossener Betriebskreislauf“.",
+        "hints": [
+          "Stelle Mineraldünger/chemische Mittel den Leguminosen, der Gründüngung und mechanischer Pflege gegenüber.",
+          "Erkläre, wie Tierbestand und Futterfläche im geschlossenen Kreislauf zusammenhängen."
+        ],
+        "model": "Der konventionelle Landbau erzielt durch mineralische Düngung und chemisch-synthetischen Pflanzenschutz (möglichst im Rahmen des integrierten Pflanzenschutzes) meist höhere Flächenerträge, nutzt aber teils engere Fruchtfolgen und birgt höhere Risiken für Gewässer und Biodiversität. Der ökologische Landbau verzichtet auf chemisch-synthetische Pestizide und leicht löslichen Mineraldünger; stattdessen sichern weite Fruchtfolgen, Leguminosen, Gründüngung und mechanische Pflege Bodenfruchtbarkeit und Artenvielfalt bei etwas geringerem Hektarertrag. Ein geschlossener Betriebskreislauf bedeutet, dass nur so viele Tiere gehalten werden, wie die eigene Fläche ernähren und deren Wirtschaftsdünger sie umweltverträglich aufnehmen kann.",
+        "criteria": [
+          "Alle vier Vergleichskriterien sind sachlich und ausgewogen gegenübergestellt.",
+          "Der geschlossene Betriebskreislauf (Futterfläche ↔ Tierbestand ↔ Dünger) ist präzise erklärt.",
+          "Wichtige Methoden wie Leguminosendüngung und weite Fruchtfolge sind korrekt genannt."
+        ]
+      },
+      "2": {
+        "prompt": "Eine Grundwassermessstelle unter einer Region mit intensiver Schweinemast und Maisanbau meldet 68 mg Nitrat pro Liter (Grenzwert: 50 mg/L). Erkläre die Entstehung dieser Belastung und entwickle drei rechtlich und fachlich fundierte Gegenmaßnahmen.",
+        "hints": [
+          "Verknüpfe hohe Güllemengen, fehlenden Zwischenfruchtbewuchs und hohe Wasserlöslichkeit von Nitrat.",
+          "Beziehe Düngeverordnung (DüV), WHG und ackerbauliche Maßnahmen ein."
+        ],
+        "model": "Durch hohe Tierdichten fallen große Güllemengen an, die auf engen Maisfruchtfolgen oft über den Pflanzenbedarf hinaus ausgebracht werden; mikrobiell gebildetes Nitrat wird im Boden kaum gebunden und mit dem Sickerwasser ins Grundwasser ausgewaschen, sodass 68 mg/L den Trinkwassergrenzwert von 50 mg/L deutlich überschreiten. Gegenmaßnahmen sind erstens die strikte Einhaltung der Düngeverordnung (DüV) mit Düngebedarfsermittlung (Nₘᵢₙ), Sperrfristen und Reduktion in roten Gebieten, zweitens der verpflichtende Anbau stickstoffbindender Winter-Zwischenfrüchte und weiterer Fruchtfolgen sowie drittens die Anpassung der Tierzahlen an die Fläche bzw. überbetriebliche Gülleverwertung und Gewässerrandstreifen nach WHG.",
+        "criteria": [
+          "Die Ursache (Gülleüberschuss, hohe Nitratlöslichkeit, Auswaschung) ist fachlich korrekt erklärt.",
+          "Der Bezug zum Messwert (68 mg/L > 50 mg/L) wird hergestellt.",
+          "Drei konkrete ackerbauliche und gesetzliche Gegenmaßnahmen (DüV/WHG) sind begründet."
+        ]
+      }
+    },
+    "figures": ["bb13-landbau-gewaesserschutz"]
+  },
+  {
+    "id": "bb13-neobiota-lebensraeume",
+    "lb": 7,
+    "tracks": ["ABU", "GH"],
+    "bindings": { "ABU": 5, "GH": 3 },
+    "title": "Anthropogene Lebensräume, Biodiversität und invasive Arten (Neobiota)",
+    "period": "B13 LB 5 (ABU) · B13 LB 3 (GH) · Ökologie",
+    "intro": "Nicht jeder menschliche Einfluss zerstört Vielfalt — extensiv gepflegte Feuchtwiesen sind wahre Schatzkammern seltener Arten, während eingeschleppte invasive Arten heimische Ökosysteme bedrohen.",
+    "paragraphs": [
+      "Viele der artenreichsten Lebensräume Mitteleuropas sind anthropogene Lebensräume (Kulturlandschaften), die erst durch jahrhundertealte extensive Nutzung des Menschen entstanden sind: Streuwiesen und Feuchtwiesen, Magerrasen, Heiden, Streuobstwiesen oder Trockenmauern. Ohne regelmäßige, schonende Mahd oder Beweidung und ohne Düngung würden sie durch natürliche Sukzession verbuschen und wieder zu relativ schattigen Wäldern zuwachsen. Die besonderen Ökofaktoren — hohes Lichtangebot, geringe Nährstoffverfügbarkeit (Magerkeit), oft feuchter oder stark besonnter Boden — verhindern, dass wenige wuchskräftige Allerweltsarten alles überwachsen, und schaffen Rückzugsgebiete für seltene Orchideen, Wiesenbrüter und spezialisierte Insekten. Ihre Schutzwürdigkeit macht aktiven Vertragsnaturschutz und Pflege unverzichtbar.",
+      "Eine wachsende Gefahr für diese und natürliche Lebensräume sind Neobiota — Pflanzen (Neophyten), Tiere (Neozoen) und Pilze, die nach 1492 direkt oder indirekt durch menschlichen Handel, Verkehr oder Gartenkultur in Gebiete außerhalb ihres ursprünglichen Verbreitungsgebiets gelangt sind. Während die meisten Neobiota unauffällig bleiben oder sich einfügen, gelten Arten als invasiv, wenn sie heimische Arten verdrängen, Ökosysteme umgestalten, wirtschaftliche Schäden anrichten oder die Gesundheit gefährden. Gründe für ihren Erfolg sind oft fehlende natürliche Fressfeinde im neuen Gebiet, hohe Vermehrungsrate, starke Konkurrenzkraft und rasche Ausbreitung auf gestörten Flächen.",
+      "Zwei eindrückliche Beispiele in Bayern verdeutlichen die Mechanismen: Das Drüsige Springkraut (Impatiens glandulifera, aus dem Himalaya als Zier- und Bienenpflanze eingeführt) wächst an Flussufern und Feuchtwiesen bis über 2 m hoch, schleudert tausende Samen meterweit aus, beschattet und verdrängt heimische Uferpflanzen und hinterlässt im Winter kahle, erosionsgefährdete Böschungen. Der nordamerikanische Kamberkrebs (Faxonius limosus) ist nicht nur robuster gegen Gewässerbelastung als der heimische Edelkrebs, sondern überträgt als unempfindlicher Wirt den tödlichen Erreger der Krebspest (einen Eipilz), an dem heimische Flusskrebsbestände fast vollständig zugrunde gehen."
+    ],
+    "example": "Auf einer ungedüngten, einmal jährlich spät gemähten bayerischen Feuchtwiese wachsen über 60 verschiedene Pflanzenarten samt seltenen Tagfaltern. Wird dieselbe Wiese stark gedüngt und viermal gemäht — oder vom Drüsigen Springkraut überwuchert —, bricht die Vielfalt auf unter 15 häufige Arten ein.",
+    "takeaway": "Extensiv genutzte anthropogene Lebensräume wie Feuchtwiesen sind durch Lichtreichtum und Nährstoffarmut hoch schutzwürdige Biodiversitäts-Hotspots; invasive Neobiota (z. B. Drüsiges Springkraut, Kamberkrebs) gefährden heimische Arten durch Verdrängung, Erosion und Krankheitsübertragung.",
+    "sourceIds": ["lehrplan-abu", "lehrplan-gh", "neobiota", "floraweb"],
+    "quiz": {
+      "question": "Wodurch bedroht der eingeschleppte nordamerikanische Kamberkrebs den heimischen Edelkrebs ganz besonders stark?",
+      "answer": "Er ist selbst weitgehend immun gegen den Erreger der Krebspest, überträgt diesen tödlichen Eipilz aber auf heimische Flusskrebse.",
+      "wrong": [
+        "Er entzieht Flüssen durch intensive Fotosynthese den gesamten Kohlenstoff.",
+        "Er verhindert durch seinen Bau, dass Uferwiesen im Sommer gemäht werden können."
+      ],
+      "explanation": "Neben direkter Nahrungs- und Raumkonkurrenz wirkt die Übertragung der Krebspest (Aphanomyces astaci) für heimische Edelkrebse fast immer tödlich."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Anthropogene Lebensräume und Neobiota richtig einordnen",
+      "instruction": "Ordne jede Aussage dem passenden Naturschutz- oder Neobiota-Konzept zu.",
+      "categories": [
+        "Anthropogener Lebensraum & Pflege",
+        "Invasiver Neophyt",
+        "Invasives Neozoon",
+        "Vorbeugung & Management"
+      ],
+      "entries": [
+        {
+          "text": "Späte, düngerfreie Mahd hält Feuchtwiesen offen, bremst Verbuschung und schützt seltene Orchideen.",
+          "target": 0,
+          "feedback": "Extensive Nutzung erhält genau jene Licht- und Magerbedingungen, die Spezialisten brauchen."
+        },
+        {
+          "text": "Drüsiges Springkraut beschattet Ufervegetation und fördert im Winter durch kahle Wurzelflächen Ufererosion.",
+          "target": 1,
+          "feedback": "Der raschwüchsige einjährige Neophyt verdrängt heimische Uferstauden und lockert Böschungen."
+        },
+        {
+          "text": "Kamberkrebs verdrängt den heimischen Edelkrebs durch Konkurrenz und Übertragung der Krebspest.",
+          "target": 2,
+          "feedback": "Als invasives Neozoon wirkt der Kamberkrebs doppelt zerstörerisch auf heimische Krebsbestände."
+        },
+        {
+          "text": "Keine Gartenabfälle oder Aquarientiere in freie Natur aussetzen; frühes Ausreißen vor der Samenreife.",
+          "target": 3,
+          "feedback": "Prävention gegen Ausbreitung ist weit wirksamer und günstiger als späte Bekämpfung."
+        },
+        {
+          "text": "Magerrasen und Streuobstwiesen bieten wegen geringer Nährstoffe Raum für Dutzende konkurrenzschwache Arten.",
+          "target": 0,
+          "feedback": "Nährstoffarmut verhindert die Dominanz weniger hochwüchsiger Allerweltsgräser."
+        }
+      ],
+      "conclusion": "Aktiver Schutz heimischer Vielfalt braucht sowohl Pflege bedrohter Kulturlandschaften als auch verantwortlichen Umgang mit fremden Arten."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre, warum eine extensiv genutzte Feuchtwiese oft weit artenreicher ist als eine stark gedüngte Wiese oder eine sich selbst überlassene Brache, und begründe daraus konkrete Pflegevorgaben.",
+        "hints": [
+          "Betrachte die Ökofaktoren Licht, Nährstoffe und Konkurrenz durch wenige Starkwüchsige bzw. Gehölze.",
+          "Leite Mahdzeitpunkt, Düngeverzicht und Abtransport des Mähguts ab."
+        ],
+        "model": "Auf einer extensiv genutzten Feuchtwiese sorgen hohes Lichtangebot, feuchte Verhältnisse und geringe Nährstoffgehalte dafür, dass keine einzelnen Starkzehrer alle übrigen Pflanzen überwachsen; so koexistieren viele spezialisierte, konkurrenzschwache Pflanzen- und Insektenarten. Bei starker Düngung verdrängen wenige raschwüchsige Gräser diese Vielfalt; bei völliger Aufgabe der Pflege wächst die Fläche durch Sukzession mit Gebüsch und Wald zu. Deshalb muss eine Feuchtwiese ungedüngt bleiben und ein- bis zweimal spät im Jahr (nach Blüte und Samenreife) gemäht sowie das Schnittgut abgeräumt werden.",
+        "criteria": [
+          "Die Ökofaktoren (Licht, Magerkeit, Feuchte) erklären den hohen Artenreichtum.",
+          "Sowohl Intensivierung (Düngung) als auch Nutzungsaufgabe (Sukzession) sind als Gefahr benannt.",
+          "Konkrete Pflegevorgaben (späte Mahd, Düngeverzicht, Abräumen) sind schlüssig abgeleitet."
+        ]
+      },
+      "2": {
+        "prompt": "Erläutere anhand zweier Merkmale, warum das Drüsige Springkraut besonders erfolgreich invasiv ist, und bewerte Möglichkeiten sowie Grenzen seiner Bekämpfung entlang eines Baches.",
+        "hints": [
+          "Nenne Samenproduktion/Schleudermechanismus, schnelles Höhenwachstum und Wassertransport der Samen.",
+          "Überlege, warum punktuelles Ausreißen nur im Unterlauf oft scheitert."
+        ],
+        "model": "Das Drüsige Springkraut bildet bis zu mehrere tausend Samen pro Pflanze, schleudert sie aktiv meterweit aus (und nutzt fließendes Wasser als Transportweg), keimt rasch und überwächst heimische Uferpflanzen binnen Wochen auf über 2 m Höhe. Eine Bekämpfung durch Ausreißen oder Mähen vor der Samenreife kann lokale Schutzflächen entlasten, stößt aber an Grenzen, wenn flussaufwärts Bestände stehen bleiben, die laufend neue Samen einschwemmen. Erfolg verspricht daher nur ein koordiniertes Vorgehen von der Quelle abwärts kombiniert mit striktem Verbot, Gartenabfälle in die Natur zu kippen.",
+        "criteria": [
+          "Zwei konkrete Ausbreitungs- bzw. Konkurrenzmerkmale des Springkrauts sind genannt.",
+          "Wirksame Maßnahmen (Entfernen vor Samenreife, Oberlauf zuerst) sind beschrieben.",
+          "Grenzen der Bekämpfung (Sameneintrag aus dem Oberlauf, Aufwand) werden realistisch bewertet."
+        ]
+      }
+    },
+    "figures": ["bb13-neobiota-lebensraeume"]
+  },
+  {
+    "id": "bb13-heilpflanzen-systematik",
+    "lb": 7,
+    "tracks": ["GH"],
+    "bindings": { "GH": 3 },
+    "title": "Systematik, Standorte und Anwendung heimischer Heilpflanzen",
+    "period": "B13 LB 3 (GH) · Ökologie",
+    "intro": "Von Kamille und Thymian bis zum hochgiftigen Fingerhut: Wer Blütenbau, Pflanzenfamilien und Standortansprüche kennt, erkennt Heilpflanzen sicher und vermeidet gefährliche Verwechslungen.",
+    "paragraphs": [
+      "Die sichere Bestimmung von Heilpflanzen baut auf der binären Nomenklatur (Gattung + Art, z. B. Matricaria chamomilla für die Echte Kamille) und klaren Familienmerkmalen auf: Korbblütler/Asterngewächse (Asteraceae, z. B. Kamille, Löwenzahn) tragen viele Einzelblüten dicht in einem Körbchen; Lippenblütengewächse (Lamiaceae, z. B. Taubnessel, Melisse, Thymian, Salbei) erkennt man am vierkantigen Stängel, kreuzgegenständigen Blättern, zweilippigen Blüten und oft intensiven ätherischen Ölen; Rosengewächse (Rosaceae, z. B. Frauenmantel) haben fünfzählige Blüten mit zahlreichen Staubblättern; Kreuzblütengewächse (Brassicaceae, z. B. Hirtentäschel) zeigen vier kreuzförmige Kronblätter und Schoten/Schötchen; Doldenblütengewächse (Apiaceae, z. B. Fenchel, Kümmel — aber auch der tödlich giftige Gefleckte Schierling!) bilden typische Doppeldolden; Süßgräser (Poaceae) besitzen hohle, knotige Halme und unscheinbare windbestäubte Ährchen.",
+      "Heilpflanzen wirken nicht „sanft ohne Nebenwirkung“, sondern durch echte pharmakologisch aktive sekundäre Pflanzenstoffe (ätherische Öle, Bitterstoffe, Gerbstoffe, Schleimstoffe, Flavonoide oder Herzglykoside): Kamille (Matricaria chamomilla) wirkt entzündungshemmend und krampflösend bei Magen-Darm- und Schleimhautreizungen; Salbei (Salvia officinalis) und Thymian (Thymus vulgaris) helfen bei Hals- und Atemwegsinfekten (schleimlösend, antimikrobiell); Melisse (Melissa officinalis) wirkt beruhigend; Löwenzahn (Taraxacum officinale) regt mit Bitterstoffen Galle und Verdauung an; Brennnessel (Urtica dioica) wirkt harntreibend; Lungenkraut (Pulmonaria officinalis) liefert reizlindernde Schleimstoffe; Frauenmantel (Alchemilla vulgaris) und Hirtentäschel (Capsella bursa-pastoris) enthalten Gerbstoffe. Der Rote Fingerhut (Digitalis purpurea) enthält hochwirksame Herzglykoside (Digitoxin) — ein Paradebeispiel dafür, dass die Dosis über Heilmittel oder tödliches Gift entscheidet und eine Selbstsammlung strikt verboten ist.",
+      "Anhand ihrer ökologischen Standortansprüche lassen sich mögliche Fundorte im Freiland gezielt eingrenzen: Brennnessel und Weiße Taubnessel sind Stickstoffzeiger an nährstoffreichen Wegrändern und Hecken; Echte Kamille, Hirtentäschel und Löwenzahn wachsen an sonnigen, offenen Äckern, Wegen und Wiesen; Thymian liebt trockene, sonnige, nährstoffarme Magerrasen; Lungenkraut besiedelt schattige, feuchte, nährstoffreiche Laubwälder; der Rote Fingerhut wächst auf sauren, lichtreichen Waldlichtungen. Bei jedem Unterrichtsgang und in der Praxis gelten klare Regeln: erst sicher bestimmen (Verwechslungsgefahr besonders bei Doldenblütlern!), geschützte Arten nicht pflücken und bei Beschwerden evidenzbasierte medizinische Beratung einbeziehen."
+    ],
+    "example": "Findest du an einem sonnigen, trockenen Magerrasen einen kleinen Halbstrauch mit vierkantigem Stängel, winzigen kreuzgegenständigen Blättern, zweilippigen Blüten und starkem würzigem Geruch, führen Familienmerkmale (Lamiaceae) und Standortanspruch direkt zum Thymian — dessen ätherisches Öl (Thymol) schleimlösend bei Husten eingesetzt wird.",
+    "takeaway": "Typische Familienmerkmale (Asteraceae, Lamiaceae, Rosaceae, Brassicaceae, Apiaceae, Poaceae) und Standortansprüche ermöglichen die sichere Einordnung von Heilpflanzen; ihre Wirkung beruht auf sekundären Pflanzenstoffen, weshalb Dosis und Verwechslungsschutz lebenswichtig sind.",
+    "sourceIds": ["lehrplan-gh", "floraweb"],
+    "quiz": {
+      "question": "Welche Merkmalskombination kennzeichnet zuverlässig die Familie der Lippenblütengewächse (Lamiaceae, z. B. Salbei, Thymian, Melisse, Taubnessel)?",
+      "answer": "Vierkantiger Stängel, kreuzgegenständige Blätter und symmetrische, zweilippige Blüten.",
+      "wrong": [
+        "Hohler, knotiger Halm mit windbestäubten Spelzen und paralleler Blattnervatur.",
+        "Vier kreuzförmig angeordnete Kronblätter mit Schötchenfrucht."
+      ],
+      "explanation": "Vierkantiger Stängel, kreuzgegenständige Blattstellung und Lippenblüte (oft plus ätherische Öle) sind die klassischen Erkennungsmerkmale der Lamiaceae."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Heilpflanzen nach Familie, Wirkung und Standort einordnen",
+      "instruction": "Ordne jede Heilpflanze der zutreffenden Pflanzenfamilie bzw. pharmakologischen Besonderheit zu.",
+      "categories": [
+        "Asterngewächse (Asteraceae)",
+        "Lippenblütengewächse (Lamiaceae)",
+        "Kreuz- / Rosengewächse",
+        "Standort & Giftigkeit beachten"
+      ],
+      "entries": [
+        {
+          "text": "Echte Kamille (Körbchenblüte mit hohlem Blütenboden, entzündungshemmend) und Löwenzahn (Bitterstoffe).",
+          "target": 0,
+          "feedback": "Beide Arten gehören zu den Korbblütlern (Asteraceae)."
+        },
+        {
+          "text": "Thymian (Husten), Salbei (Halsschmerzen), Melisse (Beruhigung) und Taubnessel (vierkantiger Stängel).",
+          "target": 1,
+          "feedback": "Diese wichtigen Arzneipflanzen zählen alle zu den Lippenblütengewächsen (Lamiaceae)."
+        },
+        {
+          "text": "Hirtentäschel (vier Kronblätter, herzförmige Schötchen) und Frauenmantel (fünfzählige Blüte, Gerbstoffe).",
+          "target": 2,
+          "feedback": "Hirtentäschel ist ein Kreuzblütler (Brassicaceae), Frauenmantel ein Rosengewächs (Rosaceae)."
+        },
+        {
+          "text": "Roter Fingerhut enthält wirksame Herzglykoside, ist aber schon in kleiner Menge lebensgefährlich giftig.",
+          "target": 3,
+          "feedback": "Heil- und Giftwirkung trennt nur die präzise pharmazeutische Dosierung — niemals selbst sammeln."
+        },
+        {
+          "text": "Brennnessel zeigt stickstoffreiche Böden an; bei Doldenblütlern besteht tödliche Verwechslungsgefahr mit Schierling.",
+          "target": 3,
+          "feedback": "Standortzeiger helfen beim Auffinden, aber sichere Bestimmung schützt vor schweren Vergiftungen."
+        }
+      ],
+      "conclusion": "Botanische Systematik, Standortökologie und Pharmakologie gehören in der Phytotherapie untrennbar zusammen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ordne drei ausgewählten Beschwerdebildern (z. B. Husten/Atemwegsinfekt, leichte Magen-Darm-Reizung, innere Unruhe) jeweils eine geeignete heimische Heilpflanze zu, benenne ihre Pflanzenfamilie, Hauptwirkstoffgruppe und typische Standorte.",
+        "hints": [
+          "Nutze zum Beispiel Thymian/Salbei, Echte Kamille und Melisse (oder Löwenzahn/Lungenkraut).",
+          "Nenne zu jeder Pflanze Familie, Wirkstoff/Wirkung und Fundort."
+        ],
+        "model": "Erstens bei Husten eignet sich Thymian (Thymus vulgaris, Lippenblütengewächse/Lamiaceae): Seine ätherischen Öle (v. a. Thymol) wirken schleimlösend und antimikrobiell; er wächst auf sonnigen, trockenen, mageren Böden. Zweitens bei leichten Magen-Darm-Beschwerden hilft die Echte Kamille (Matricaria chamomilla, Asterngewächse/Asteraceae) mit entzündungshemmenden und krampflösenden ätherischen Ölen und Flavonoiden; sie findet sich an sonnigen Ackerrändern und Wegen. Drittens bei innerer Unruhe wirkt Melisse (Melissa officinalis, Lamiaceae) durch ätherische Öle beruhigend; sie bevorzugt warme, geschützte, nährstoffreiche Standorte.",
+        "criteria": [
+          "Drei Beschwerden sind fachlich passenden Heilpflanzen zugeordnet.",
+          "Für jede Pflanze sind Pflanzenfamilie und Wirkungsweise korrekt benannt.",
+          "Passende ökologische Standortansprüche sind für alle drei Arten angegeben."
+        ]
+      },
+      "2": {
+        "prompt": "Nimm kritisch Stellung zur verbreiteten Alltagsmeinung „Pflanzliche Heilmittel sind rein natürlich und deshalb immer harmlos“, und belege dein Urteil mit zwei konkreten botanischen Beispielen.",
+        "hints": [
+          "Nutze den Roten Fingerhut (Digitalis purpurea) und die Verwechslungsgefahr bei Doldenblütlern (z. B. Gefleckter Schierling) oder Wechselwirkungen.",
+          "Erkläre, dass auch Pflanzen hochwirksame chemische Stoffe produzieren."
+        ],
+        "model": "Die Aussage ist fachlich falsch und potenziell lebensgefährlich: Heilpflanzen wirken nicht wegen ihrer „Natürlichkeit“, sondern weil sie hochaktive chemische Stoffe (sekundäre Pflanzenstoffe) enthalten — genau wie synthetische Arzneimittel haben sie Nebenwirkungen, Wechselwirkungen und giftige Schwellenwerte. So liefert der Rote Fingerhut (Digitalis purpurea) zwar wirksame Herzglykoside für die Herzmedizin, führt aber beim unkontrollierten Verzehr zu tödlichen Herzrhythmusstörungen. Ebenso droht bei Doldenblütlern (Apiaceae) beim Selbstsammeln tödliche Verwechslung harmloser Arten mit dem Gefleckten Schierling. Pflanzliche Präparate gehören deshalb sicher bestimmt, standardisiert dosiert und bei ernsten Symptomen ärztlich begleitet.",
+        "criteria": [
+          "Die Fehlannahme „natürlich = harmlos“ wird mit dem Prinzip chemischer Wirkstoffe widerlegt.",
+          "Zwei konkrete botanische Beispiele (z. B. Fingerhut und Doldenblütler/Schierling) belegen das Risiko.",
+          "Konsequenzen für verantwortlichen Umgang (sichere Bestimmung, Dosierung, ärztliche Abklärung) sind benannt."
+        ]
+      }
+    },
+    "figures": ["bb13-heilpflanzen-systematik"]
+  }
+]
