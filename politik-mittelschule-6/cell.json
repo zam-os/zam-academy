@@ -87,7 +87,17 @@
               "der Wohnsaal"
             ],
             "correct_index": 0
-          }
+          },
+          "choice_distractors": [
+            {
+              "text": "die Küche",
+              "reason": "Verwechselt die Versorgung der Bewohner mit der Schutzaufgabe am Zugang."
+            },
+            {
+              "text": "der Pferdestall",
+              "reason": "Ordnet ein Nebengebäude für Tiere und Arbeit der Zugangskontrolle zu."
+            }
+          ]
         },
         {
           "id": "01M7TDZFA3TM6Q8PZT8B6J4G6M",
@@ -146,7 +156,17 @@
               "Kreuzgang"
             ],
             "correct_index": 0
-          }
+          },
+          "choice_distractors": [
+            {
+              "text": "Bibliothek",
+              "reason": "Verwechselt den Aufbewahrungsort fertiger Bücher mit dem Raum, in dem sie abgeschrieben wurden."
+            },
+            {
+              "text": "Kräutergarten",
+              "reason": "Ordnet einen Ort der Versorgung und Feldarbeit der Buchherstellung zu."
+            }
+          ]
         },
         {
           "id": "01M7TDZFA3FVJ37SQ9JCN0JJEG",
@@ -216,7 +236,17 @@
               "weltliche Herrschaftsrechte"
             ],
             "correct_index": 0
-          }
+          },
+          "choice_distractors": [
+            {
+              "text": "Grundherrschaft über Höfe",
+              "reason": "Verwechselt das religiöse Amt mit Rechten aus Landbesitz und Abgaben."
+            },
+            {
+              "text": "Zunftrecht einer Stadt",
+              "reason": "Überträgt Handwerksregeln aus der Stadt auf das religiöse Leben im Kloster."
+            }
+          ]
         },
         {
           "id": "01M7TDZFA35K6K35C1BD0A2JQ9",
@@ -286,7 +316,17 @@
               "in einer klösterlichen Schreibstube"
             ],
             "correct_index": 0
-          }
+          },
+          "choice_distractors": [
+            {
+              "text": "am herzoglichen Hof",
+              "reason": "Verwechselt höfische Ausbildung (etwa Reiten und Benehmen) mit einer handwerklichen Lehre."
+            },
+            {
+              "text": "in einer allgemeinen Grundschule für alle Kinder",
+              "reason": "Überträgt die heutige Schulpflicht irrtümlich auf das Mittelalter."
+            }
+          ]
         },
         {
           "id": "01M7TDZFA3MC2PYY633NWYDRFQ",
@@ -351,7 +391,17 @@
               "der Adel"
             ],
             "correct_index": 0
-          }
+          },
+          "choice_distractors": [
+            {
+              "text": "die Bauernfamilien",
+              "reason": "Verwechselt die arbeitenden Menschen mit dem ersten Stand im Drei-Stände-Modell."
+            },
+            {
+              "text": "die Kaufleute",
+              "reason": "Ordnet den städtischen Handel fälschlich der Geistlichkeit zu."
+            }
+          ]
         },
         {
           "id": "01M7TDZFA3QZ60DEC9X2QVS6PJ",
@@ -377,6 +427,11 @@
       "typical_age_min": 11,
       "source_link": "https://academy.zam-os.org/politik-mittelschule-6/#lesson=stadt-land",
       "prerequisites": [
+        {
+          "atom_id": "01M7TDZFA3JG1JFNKV29AYJT0C",
+          "type": "soft",
+          "rationale": "Das Lernen in der Werkstatt bereitet das Verständnis von Handwerk und Zünften vor."
+        },
         {
           "atom_id": "01M7TDZFA3J4QZ90SEHYMAYN3J",
           "type": "soft",
@@ -416,7 +471,17 @@
               "Ordensgemeinschaft"
             ],
             "correct_index": 0
-          }
+          },
+          "choice_distractors": [
+            {
+              "text": "Hofmark",
+              "reason": "Ordnet einen ländlichen Gerichtsbezirk fälschlich dem städtischen Handwerk zu."
+            },
+            {
+              "text": "Stand",
+              "reason": "Verwechselt eine gesellschaftliche Rangordnung mit einem Zusammenschluss eines Handwerks."
+            }
+          ]
         },
         {
           "id": "01M7TDZFA3JMMQ0QZ5M6CJ232F",
@@ -486,7 +551,17 @@
               "Berufsfreiheit"
             ],
             "correct_index": 0
-          }
+          },
+          "choice_distractors": [
+            {
+              "text": "Gleichheit vor dem Gesetz",
+              "reason": "Verwechselt die gleiche Anwendung von Gesetzen mit dem Schutz der religiösen Entscheidung."
+            },
+            {
+              "text": "Bürgerrecht",
+              "reason": "Überträgt einen historischen Status aus mittelalterlichen Städten auf ein heutiges Grundrecht."
+            }
+          ]
         },
         {
           "id": "01M7TDZFA3SJ3TDEF00R33TCRQ",

@@ -1094,6 +1094,139 @@ article[data-lb] .panel {
   color: var(--muted);
   font-size: 0.8rem;
 }
+/* ---------- Inline SVG palette tokens ---------- */
+:root {
+  --viz-a: #1f6fb2;
+  --viz-a-soft: #e3f0fb;
+  --viz-b: #b55718;
+  --viz-b-soft: #fbece0;
+  --viz-c: #6d3fc0;
+  --viz-c-soft: #efe7fb;
+  --viz-sky: #f5f3ec;
+  --viz-hill: #d9e3d2;
+  --viz-ground: #e6e0d0;
+  --viz-stone: #dad7cd;
+  --viz-stone-detail: #c2bdb0;
+  --viz-roof: #a64f3b;
+  --viz-wood: #8c6239;
+  --viz-wood-soft: #c9a67a;
+  --viz-paper: #fffdf5;
+  --viz-arch-dark: #2f3b3a;
+  --viz-window: #d9e8f5;
+  --viz-flame: #d96b27;
+  --viz-bread: #c98f46;
+  --viz-sack: #d8c8a6;
+  --viz-garden: #dcebd2;
+  --viz-soil: #8c7056;
+  --viz-plant: #3d7a47;
+  --viz-gold-fill: #c49228;
+  --viz-banner: #a63d5a;
+  --viz-iron: #4b555a;
+  --viz-pill: #fffefa;
+  --viz-open: #d8ded8;
+  --viz-badge-ink: #ffffff;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --viz-a: #68b0ec;
+    --viz-a-soft: #1b3146;
+    --viz-b: #f0a46c;
+    --viz-b-soft: #3a2a1d;
+    --viz-c: #c29dff;
+    --viz-c-soft: #2e2444;
+    --viz-sky: #182523;
+    --viz-hill: #243830;
+    --viz-ground: #2a342c;
+    --viz-stone: #3a4642;
+    --viz-stone-detail: #4e5b56;
+    --viz-roof: #b5614c;
+    --viz-wood: #a87c4f;
+    --viz-wood-soft: #755b3e;
+    --viz-paper: #2b3835;
+    --viz-arch-dark: #101918;
+    --viz-window: #355066;
+    --viz-flame: #f08a42;
+    --viz-bread: #d49c56;
+    --viz-sack: #6e634e;
+    --viz-garden: #233b2a;
+    --viz-soil: #5c4837;
+    --viz-plant: #6fbc7a;
+    --viz-gold-fill: #e3b955;
+    --viz-banner: #cf5e7d;
+    --viz-iron: #6d7b82;
+    --viz-pill: #1f302c;
+    --viz-open: #344741;
+    --viz-badge-ink: #11201d;
+  }
+}
+:root[data-theme="dark"] {
+  --viz-a: #68b0ec;
+  --viz-a-soft: #1b3146;
+  --viz-b: #f0a46c;
+  --viz-b-soft: #3a2a1d;
+  --viz-c: #c29dff;
+  --viz-c-soft: #2e2444;
+  --viz-sky: #182523;
+  --viz-hill: #243830;
+  --viz-ground: #2a342c;
+  --viz-stone: #3a4642;
+  --viz-stone-detail: #4e5b56;
+  --viz-roof: #b5614c;
+  --viz-wood: #a87c4f;
+  --viz-wood-soft: #755b3e;
+  --viz-paper: #2b3835;
+  --viz-arch-dark: #101918;
+  --viz-window: #355066;
+  --viz-flame: #f08a42;
+  --viz-bread: #d49c56;
+  --viz-sack: #6e634e;
+  --viz-garden: #233b2a;
+  --viz-soil: #5c4837;
+  --viz-plant: #6fbc7a;
+  --viz-gold-fill: #e3b955;
+  --viz-banner: #cf5e7d;
+  --viz-iron: #6d7b82;
+  --viz-pill: #1f302c;
+  --viz-open: #344741;
+  --viz-badge-ink: #11201d;
+}
+
+/* ---------- Small UI inline icons ---------- */
+.ui-icon {
+  display: inline-block;
+  flex-shrink: 0;
+  vertical-align: -0.18em;
+}
+.eyebrow-icon,
+.heading-icon {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.icon-button {
+  display: grid;
+  place-items: center;
+}
+.draft-privacy {
+  margin: 0.65rem 0 0.85rem;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 0.55rem;
+  padding: 0.45rem 0.75rem;
+}
+.draft-privacy summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+.draft-privacy p {
+  margin: 0.45rem 0 0.2rem;
+  color: var(--muted);
+}
+
+/* ---------- Entry illustration and interactive SVG diagrams ---------- */
 .lesson-figure {
   margin: 1.35rem 0;
   border: 1px solid var(--line);
@@ -1104,80 +1237,489 @@ article[data-lb] .panel {
 .lesson-figure figcaption {
   color: var(--muted);
   font-size: 0.85rem;
+  margin-bottom: 0.75rem;
 }
 .lesson-figure figcaption strong {
   color: var(--ink);
   font-size: 1rem;
 }
-.diagram {
-  display: grid;
-  grid-auto-columns: minmax(0, 1fr);
-  grid-auto-flow: column;
-  gap: 0.65rem;
-  margin: 0.8rem 0 0;
-  padding: 0;
-  list-style: none;
-}
-.diagram li {
-  --diagram-edge: #387974;
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  gap: 0.2rem;
-  padding: 0.65rem;
+.figure-canvas {
+  border-radius: 0.75rem;
+  overflow: hidden;
   border: 1px solid var(--line);
-  border-top: 4px solid var(--diagram-edge);
-  border-radius: 0.6rem;
+  background: var(--surface);
+}
+.figure-svg,
+.workshop-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.svg-sky {
+  fill: var(--viz-sky);
+}
+.svg-hill {
+  fill: var(--viz-hill);
+}
+.svg-ground {
+  fill: var(--viz-ground);
+}
+.svg-stone-bg {
+  fill: var(--viz-stone);
+  stroke: var(--line);
+  stroke-width: 1;
+}
+.svg-stone-detail {
+  fill: var(--viz-stone-detail);
+}
+.svg-roof {
+  fill: var(--viz-roof);
+  stroke: var(--viz-roof);
+}
+.svg-banner {
+  fill: var(--viz-banner);
+}
+.svg-wood {
+  fill: var(--viz-wood);
+}
+.svg-wood-soft {
+  fill: var(--viz-wood-soft);
+}
+.svg-paper {
+  fill: var(--viz-paper);
+  stroke: var(--line);
+  stroke-width: 1.2;
+}
+.svg-arch-dark {
+  fill: var(--viz-arch-dark);
+}
+.svg-window {
+  fill: var(--viz-window);
+  stroke: var(--line);
+  stroke-width: 1.2;
+}
+.svg-hearth {
+  fill: var(--viz-arch-dark);
+}
+.svg-flame {
+  fill: var(--viz-flame);
+}
+.svg-iron {
+  fill: var(--viz-iron);
+}
+.svg-bread {
+  fill: var(--viz-bread);
+}
+.svg-bread-cut {
+  stroke: var(--viz-wood);
+}
+.svg-sack {
+  fill: var(--viz-sack);
+  stroke: var(--viz-wood);
+  stroke-width: 1.2;
+}
+.svg-garden-bg {
+  fill: var(--viz-garden);
+  stroke: var(--line);
+  stroke-width: 1;
+}
+.svg-soil {
+  fill: var(--viz-soil);
+}
+.svg-plant {
+  fill: var(--viz-plant);
+  stroke: var(--viz-plant);
+}
+.svg-gold-fill {
+  fill: var(--viz-gold-fill);
+}
+.svg-ink-fill {
+  fill: var(--ink);
+}
+.svg-muted-fill {
+  fill: var(--muted);
+}
+.svg-accent-fill {
+  fill: var(--accent);
+}
+.svg-person-a {
+  fill: var(--viz-a);
+}
+.svg-person-b {
+  fill: var(--viz-b);
+}
+.svg-person-c {
+  fill: var(--viz-c);
+}
+.svg-person-muted {
+  fill: var(--muted);
+}
+.svg-stroke-ink {
+  stroke: var(--ink);
+}
+.svg-stroke-muted {
+  stroke: var(--muted);
+}
+.svg-stroke-accent {
+  stroke: var(--accent);
+}
+.svg-stroke-a {
+  stroke: var(--viz-a);
+}
+.svg-stroke-b {
+  stroke: var(--viz-b);
+}
+.svg-stroke-c {
+  stroke: var(--viz-c);
+}
+.svg-stroke-gold {
+  stroke: var(--viz-gold-fill);
+}
+.svg-accent-line {
+  stroke: var(--accent);
+  stroke-width: 2;
+}
+.svg-portcullis line {
+  stroke: var(--viz-stone-detail);
+  stroke-width: 2;
+}
+.svg-text-lines line {
+  stroke: var(--muted);
+  stroke-width: 1.6;
+  stroke-linecap: round;
+}
+.svg-stitch {
+  stroke: var(--viz-paper);
+}
+.svg-arch-soft-a {
+  fill: var(--viz-a-soft);
+}
+.svg-arch-soft-b {
+  fill: var(--viz-b-soft);
+}
+.svg-arch-soft-c {
+  fill: var(--viz-c-soft);
+}
+.svg-zone-card {
+  fill: var(--surface);
+  stroke: var(--line);
+  stroke-width: 1.5;
+  transition: stroke 160ms ease, stroke-width 160ms ease, fill 160ms ease;
+}
+.svg-venn-a {
+  fill: var(--viz-a-soft);
+  opacity: 0.9;
+}
+.svg-venn-b {
+  fill: var(--viz-b-soft);
+  opacity: 0.9;
+}
+.svg-venn-outline-a {
+  fill: transparent;
+  stroke: var(--viz-a);
+  stroke-width: 2;
+  opacity: 0.7;
+}
+.svg-venn-outline-b {
+  fill: transparent;
+  stroke: var(--viz-b);
+  stroke-width: 2;
+  opacity: 0.7;
+}
+.svg-venn-overlap {
+  fill: var(--viz-c-soft);
+  stroke: var(--viz-c);
+  stroke-width: 2.2;
+  opacity: 0.95;
+}
+.svg-tier-a {
+  fill: var(--viz-a-soft);
+  stroke: var(--viz-a);
+  stroke-width: 1.8;
+}
+.svg-tier-b {
+  fill: var(--viz-b-soft);
+  stroke: var(--viz-b);
+  stroke-width: 1.8;
+}
+.svg-tier-c {
+  fill: var(--viz-c-soft);
+  stroke: var(--viz-c);
+  stroke-width: 1.8;
+}
+.svg-ok-fill {
+  fill: var(--success);
+}
+.svg-ok-check {
+  stroke: var(--surface);
+}
+.svg-pill-bg {
+  fill: var(--viz-pill);
+  stroke: var(--line);
+  stroke-width: 1;
+}
+.svg-badge-text {
+  fill: var(--viz-badge-ink);
+  font-size: 12px;
+  font-weight: 700;
+}
+.svg-label {
+  fill: var(--ink);
+  font-size: 14px;
+  font-weight: 700;
+}
+.svg-sub {
+  fill: var(--muted);
+  font-size: 11.5px;
+}
+.svg-sub-strong {
+  fill: var(--ink);
+  font-size: 11.5px;
+  font-weight: 650;
+}
+.svg-note {
+  fill: var(--ink);
+  font-size: 11.5px;
+  font-weight: 550;
+}
+.svg-mini {
+  fill: var(--muted);
+  font-size: 10.5px;
+  font-weight: 600;
+}
+.svg-axis-text {
+  fill: var(--muted);
+  font-size: 10.5px;
+  font-weight: 650;
+  letter-spacing: 0.02em;
+}
+.svg-serif-letter {
+  fill: var(--viz-b);
+  font-family: ui-serif, Georgia, serif;
+  font-size: 20px;
+  font-weight: 700;
+}
+.svg-serif-letter-sm {
+  fill: var(--viz-a);
+  font-family: ui-serif, Georgia, serif;
+  font-size: 12px;
+  font-weight: 700;
+}
+.svg-tag-a,
+.svg-tag-b,
+.svg-tag-c {
+  font-size: 10.5px;
+  font-weight: 700;
+}
+.svg-tag-a {
+  fill: var(--viz-a);
+}
+.svg-tag-b {
+  fill: var(--viz-b);
+}
+.svg-tag-c {
+  fill: var(--viz-c);
+}
+
+/* Interactive hotspots inside SVGs */
+.svg-part {
+  cursor: pointer;
+  transition: opacity 150ms ease;
+}
+.svg-part:not(.is-active) {
+  opacity: 0.82;
+}
+.svg-part:hover,
+.svg-part:focus-visible,
+.svg-part.is-active {
+  opacity: 1;
+}
+.svg-part:focus-visible {
+  outline: 2.5px solid var(--accent);
+  outline-offset: 2px;
+}
+.svg-part.is-active .svg-zone-card,
+.svg-part:focus-visible .svg-zone-card,
+.svg-part:focus-visible .svg-venn-outline-a,
+.svg-part:focus-visible .svg-venn-outline-b,
+.svg-part:focus-visible .svg-venn-overlap,
+.svg-part:focus-visible .svg-tier-a,
+.svg-part:focus-visible .svg-tier-b,
+.svg-part:focus-visible .svg-tier-c {
+  stroke-width: 3.2;
+}
+.svg-part.tone-a.is-active .svg-zone-card,
+.svg-part.tone-a:focus-visible .svg-zone-card,
+.svg-part.tone-a.is-active .svg-venn-outline-a,
+.svg-part.tone-a:focus-visible .svg-venn-outline-a,
+.svg-part.tone-a.is-active .svg-tier-a,
+.svg-part.tone-a:focus-visible .svg-tier-a {
+  stroke: var(--viz-a);
+  stroke-width: 3.2;
+}
+.svg-part.tone-b.is-active .svg-zone-card,
+.svg-part.tone-b:focus-visible .svg-zone-card,
+.svg-part.tone-b.is-active .svg-venn-outline-b,
+.svg-part.tone-b:focus-visible .svg-venn-outline-b,
+.svg-part.tone-b.is-active .svg-tier-b,
+.svg-part.tone-b:focus-visible .svg-tier-b {
+  stroke: var(--viz-b);
+  stroke-width: 3.2;
+}
+.svg-part.tone-c.is-active .svg-zone-card,
+.svg-part.tone-c:focus-visible .svg-zone-card,
+.svg-part.tone-c.is-active .svg-venn-overlap,
+.svg-part.tone-c:focus-visible .svg-venn-overlap,
+.svg-part.tone-c.is-active .svg-tier-c,
+.svg-part.tone-c:focus-visible .svg-tier-c {
+  stroke: var(--viz-c);
+  stroke-width: 3.2;
+}
+
+.figure-parts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+  margin: 0.75rem 0 0;
+  padding: 0;
+}
+.figure-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.35rem 0.75rem 0.35rem 0.4rem;
+  border-radius: 999px;
+  border: 1.5px solid var(--line);
   background: var(--surface);
   color: var(--ink);
-  font-size: 0.85rem;
-  overflow-wrap: anywhere;
+  font-size: 0.82rem;
+  font-weight: 600;
 }
-.diagram li:nth-child(2) {
-  --diagram-edge: #bd7546;
-}
-.diagram li:nth-child(3) {
-  --diagram-edge: #8963b1;
-}
-.diagram-icon {
-  font-size: 1.4rem;
-  line-height: 1.25;
-}
-.diagram-flow {
-  gap: 1.3rem;
-}
-.diagram-flow li + li::before {
-  content: "→";
-  position: absolute;
-  left: -1.14rem;
-  top: 43%;
+.figure-tab-num {
+  display: grid;
+  place-items: center;
+  width: 1.35rem;
+  height: 1.35rem;
+  border-radius: 50%;
+  color: var(--viz-badge-ink);
+  font-size: 0.74rem;
   font-weight: 700;
-  color: var(--accent);
 }
-.diagram-hierarchy {
-  grid-auto-flow: row;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  row-gap: 1.25rem;
+.figure-tab.tone-a .figure-tab-num {
+  background: var(--viz-a);
 }
-.diagram-hierarchy li {
-  grid-column: span 2;
-  align-items: center;
-  text-align: center;
-  hyphens: auto;
+.figure-tab.tone-b .figure-tab-num {
+  background: var(--viz-b);
 }
-.diagram-hierarchy li:last-child {
-  grid-column: 2 / span 2;
+.figure-tab.tone-c .figure-tab-num {
+  background: var(--viz-c);
+}
+.figure-tab[aria-pressed="true"] {
+  border-color: var(--accent);
+  background: var(--surface);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 28%, transparent);
+}
+.figure-detail {
+  margin-top: 0.65rem;
+  padding: 0.75rem 0.9rem;
+  border-radius: 0.65rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  font-size: 0.88rem;
+}
+.figure-detail strong {
+  color: var(--ink);
+}
+.figure-detail p {
+  margin: 0.25rem 0 0;
+  color: var(--muted);
+}
+
+/* ---------- Live workshop SVG visualization ---------- */
+.workshop-viz {
+  margin: 1rem 0;
+  padding: 0.85rem 0.95rem 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 0.8rem;
+  background: var(--bg);
+}
+.workshop-viz-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.75rem;
+  margin-bottom: 0.45rem;
+  font-size: 0.85rem;
+}
+.wv-caption {
+  fill: var(--muted);
+  font-size: 11px;
+  font-weight: 600;
+}
+.wv-bar-track {
+  fill: var(--viz-open);
+}
+.wv-bar-open {
+  fill: var(--viz-open);
+}
+.wv-bar-text {
+  fill: var(--viz-badge-ink);
+  font-size: 11px;
+  font-weight: 700;
+}
+.wv-bar-open-text {
+  fill: var(--ink);
+  font-size: 11px;
+  font-weight: 700;
+}
+.wv-col-bg,
+.wv-pan-bg {
+  fill: var(--surface);
+  stroke: var(--line);
+  stroke-width: 1;
+}
+.wv-cat-label {
+  fill: var(--ink);
+  font-size: 11.5px;
+  font-weight: 700;
+}
+.wv-count {
+  fill: var(--muted);
+  font-size: 10.5px;
+}
+.wv-token-text {
+  fill: var(--viz-badge-ink);
+  font-size: 10.5px;
+  font-weight: 700;
+}
+.entry-prompt {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+}
+.entry-num {
+  display: grid;
+  place-items: center;
+  width: 1.45rem;
+  height: 1.45rem;
+  margin-top: 0.08rem;
+  border-radius: 50%;
+  background: var(--soft);
+  color: var(--ink);
+  font-size: 0.76rem;
+  font-weight: 700;
+  flex-shrink: 0;
 }
 @media (max-width: 540px) {
-  .diagram {
-    grid-auto-flow: row;
+  .lesson-figure {
+    padding: 0.75rem;
   }
-  .diagram-hierarchy li {
-    padding-inline: 0.4rem;
+  .workshop-viz {
+    padding: 0.65rem;
   }
-  .diagram-flow li + li::before {
-    content: "↓";
-    left: 50%;
-    top: -1.42rem;
+  .workshop-viz-head {
+    flex-direction: column;
+    gap: 0.1rem;
   }
 }
