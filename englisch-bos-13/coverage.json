@@ -1,0 +1,457 @@
+{
+	"curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/bos/13/englisch",
+	"plan": "Bavarian Berufsoberschule, English, grade 13, effective from 2019/20",
+	"school_type": "bos",
+	"grade": 13,
+	"subject": "englisch",
+	"checked": "2026-12-18",
+	"curriculum_sha256": "1dbbadec796bd10b7af26305c5d2c26b72fed2406a286265131c282430f42b43",
+	"scope": "One curriculum for all programmes. The source gives no teaching hours.",
+	"indexing": "Identifiers follow area, section and position in source order.",
+	"areas": [
+		{
+			"lb": 1,
+			"title": "Kommunikative Kompetenzen",
+			"hours": null
+		},
+		{
+			"lb": 2,
+			"title": "Interkulturelle Kompetenzen",
+			"hours": null
+		},
+		{
+			"lb": 3,
+			"title": "Text- und Medienkompetenzen",
+			"hours": null
+		},
+		{
+			"lb": 4,
+			"title": "Methodische Kompetenzen",
+			"hours": null
+		},
+		{
+			"lb": 5,
+			"title": "Themengebiete",
+			"hours": null
+		}
+	],
+	"topics": [
+		"gesellschaftliche Herausforderungen: demografischer Wandel, Gender issues, soziale Ungleichheit, Werte und Wertekonflikte wie beispielsweise Freiheit vs. Sicherheit, Wissenschaft und Ethik",
+		"Globalisierung: internationale Beziehungen, Konflikte, Terrorismus, Ursachen von Migration",
+		"Sprache und Kommunikation: Macht und Manipulation, Entwicklungen und Tendenzen beispielsweise bzgl. Sprachenvielfalt oder Jugendsprache",
+		"Literatur: literarische Ganzschrift ggf. zu einem der genannten Themenbereiche",
+		"aktuelle Ereignisse und Entwicklungen"
+	],
+	"optional_lessons": [],
+	"rows": [
+		{
+			"id": "1.1.1",
+			"lb": 1,
+			"section": "1.1",
+			"group": "Hör- und Hörsehverstehen",
+			"position": 1,
+			"competence": "verstehen komplexe authentische Sprachäußerungen, Gespräche und Diskussionen zu einem breiten Spektrum inhaltlich anspruchsvoller, teilweise auch abstrakter Themen. Dies gelingt auch, wenn diese nicht klar strukturiert sind und in einer gängigen Varietät der Standardsprache sowie unter realistischen Bedingungen (z. B. authentisches Sprechtempo, Hintergrundgeräusche) gesprochen werden. Dabei erfassen sie auch implizite Sprechabsichten.",
+			"status": "supported",
+			"lessons": [
+				"ebos13-listening-varieties",
+				"ebos13-listening-stance"
+			],
+			"evidence": "Three scripted listening activities ask learners to hear a concession, an objection and a proposed action. Authentic conversations at natural speed with ambient noise require class recordings."
+		},
+		{
+			"id": "1.1.2",
+			"lb": 1,
+			"section": "1.1",
+			"group": "Hör- und Hörsehverstehen",
+			"position": 2,
+			"competence": "entnehmen komplexen authentischen Hör- und Hörsehtexten (z. B. Reden, Radio- und Fernsehsendungen, Dokumentationen und Spielfilme) Detail- und Globalinformationen. Dabei erfassen und analysieren sie auf der Grundlage ihres soziokulturellen Orientierungswissens Stimmungen, Standpunkte und Einstellungen der Sprecher und Charaktere, auch wenn diese nur implizit zum Ausdruck kommen.",
+			"status": "supported",
+			"lessons": [
+				"ebos13-listening-speech-film",
+				"ebos13-listening-stance"
+			],
+			"evidence": "A documentary script and a storyboard connect camera, cut and sound to implied attitudes. The class supplies authentic film and broadcast material."
+		},
+		{
+			"id": "1.1.3",
+			"lb": 1,
+			"section": "1.1",
+			"group": "Leseverstehen",
+			"position": 3,
+			"competence": "erschließen selbständig komplexe authentische Sachtexte sowie literarische Texte zu einem breiten Spektrum inhaltlich anspruchsvoller, teilweise auch abstrakter Themen. Dabei entnehmen sie diesen Informationen inhaltlicher und sprachlicher Art zur Bewältigung gesellschaftlich relevanter Fragestellungen und werten diese ggf. als Quelle für eigene Texte und Präsentationen aus.",
+			"status": "supported",
+			"lessons": [
+				"ebos13-reading-nonfiction",
+				"ebos13-reading-literature"
+			],
+			"evidence": "Learners trace claims in a housing argument and interpret imagery and subtext in a story about leaving home. Both texts are teaching examples. Independent reading of authentic texts needs additional material."
+		},
+		{
+			"id": "1.1.4",
+			"lb": 1,
+			"section": "1.1",
+			"group": "Sprechen",
+			"position": 4,
+			"competence": "bewältigen spontan und fließend auch komplexe Kommunikationssituationen zu einem breiten Spektrum sozioökonomischer und politischer Themen, ohne merklich nach Worten suchen zu müssen. Dabei verwenden sie die Sprache wirksam und flexibel im gesellschaftlichen und beruflichen Leben.",
+			"status": "supported",
+			"lessons": [
+				"ebos13-speaking-spontaneous",
+				"ebos13-speaking-paraphrase"
+			],
+			"evidence": "A town forum and a shift timetable give learners roles, objections and a time constraint. A partner supplies unplanned follow-up questions."
+		},
+		{
+			"id": "1.1.5",
+			"lb": 1,
+			"section": "1.1",
+			"group": "Sprechen",
+			"position": 5,
+			"competence": "nehmen aktiv an Gesprächen und Diskussionen zu einem breiten Spektrum sozioökonomischer und politischer Themen sowie literarischer Fragestellungen teil. Dabei argumentieren sie klar strukturiert und überzeugend auch zu komplexen Sachverhalten.",
+			"status": "supported",
+			"lessons": [
+				"ebos13-speaking-literary-debate"
+			],
+			"evidence": "The fictional whistleblowing case supplies evidence for conflicting positions. Live rebuttals and feedback on fluency take place in class."
+		},
+		{
+			"id": "1.1.6",
+			"lb": 1,
+			"section": "1.1",
+			"group": "Schreiben",
+			"position": 6,
+			"competence": "analysieren und diskutieren in längeren komplexen schriftlichen Texten auch argumentativer Art inhaltlich anspruchsvolle gesellschaftliche und politische Themen. Dabei setzen sie sprachliche Mittel geschickt ein, um den eigenen Standpunkt zu verdeutlichen.",
+			"status": "implemented",
+			"lessons": [
+				"ebos13-writing-argument",
+				"ebos13-argumentative-synthesis"
+			],
+			"evidence": "A paragraph about civic service and an essay frame on voting lead to a complete argument about automated hiring for a local readership."
+		},
+		{
+			"id": "1.1.7",
+			"lb": 1,
+			"section": "1.1",
+			"group": "Schreiben",
+			"position": 7,
+			"competence": "erfassen, analysieren und bewerten die Hauptaussagen verschiedener, auch diskontinuierlicher Texte (z. B. Bilder, Statistiken, Karikaturen) in Bezug auf eine konkrete Fragestellung. Sie stellen relevante Informationen prägnant und strukturiert in schriftlicher Form dar.",
+			"status": "implemented",
+			"lessons": [
+				"ebos13-writing-discontinuous"
+			],
+			"evidence": "Learners distinguish survey findings from untested causes, then interpret a described cartoon and evaluate its limits."
+		},
+		{
+			"id": "1.1.8",
+			"lb": 1,
+			"section": "1.1",
+			"group": "Schreiben",
+			"position": 8,
+			"competence": "bewältigen selbständig unter Berücksichtigung der für die jeweilige Textsorte geltenden Konventionen ein breites Spektrum verschiedenster literarischer sowie nicht-literarischer Schreibanlässe (z. B. Anfragen bei internationalen Organisationen, Rollenbiografien literarischer Figuren) durchweg situationsadäquat und adressatengerecht.",
+			"status": "implemented",
+			"lessons": [
+				"ebos13-writing-inquiry",
+				"ebos13-writing-role-biography"
+			],
+			"evidence": "A formal request about AI in vocational assessment and a first-person account by an archivist require different voices, evidence and conventions."
+		},
+		{
+			"id": "1.1.9",
+			"lb": 1,
+			"section": "1.1",
+			"group": "Sprachmittlung",
+			"position": 9,
+			"competence": "agieren sprachmittelnd in einer Vielfalt von mündlichen Kommunikationssituationen (z. B. in Meetings, Podiumsdiskussionen) zu einem breiten Spektrum sozioökonomischer und politischer Themen mühelos.",
+			"status": "supported",
+			"lessons": [
+				"ebos13-mediation-oral"
+			],
+			"evidence": "A bilingual supply-chain panel sets up a conditional statement and a follow-up question. A live exchange requires partners."
+		},
+		{
+			"id": "1.1.10",
+			"lb": 1,
+			"section": "1.1",
+			"group": "Sprachmittlung",
+			"position": 10,
+			"competence": "übertragen aus komplexen authentischen (Hör- und Hörseh-)Texten die Hauptaussagen und Zusammenhänge ins Deutsche und übertragen zudem die Kernaussagen eines längeren deutschen Textes (z. B. Zeitungsartikel) in einen kohäsiven und kohärenten englischen Text.",
+			"status": "supported",
+			"lessons": [
+				"ebos13-mediation-en-de",
+				"ebos13-mediation-de-en"
+			],
+			"evidence": "A Scottish radio script and a German report on skilled migration practise selecting facts for a council and an apprentice. Authentic recordings and extended source texts remain class material."
+		},
+		{
+			"id": "1.2.1",
+			"lb": 1,
+			"section": "1.2",
+			"group": "Wortschatz",
+			"position": 1,
+			"competence": "setzen einen differenzierten und elaborierten Wortschatz rezeptiv und produktiv in komplexen unmittelbaren sowie medial vermittelten Kommunikationssituationen sicher und intentionsadäquat ein.",
+			"status": "implemented",
+			"lessons": [
+				"ebos13-vocab-elaborate"
+			],
+			"evidence": "Learners revise vague wording and compare connotation, meaning and register in statements about public transport and news."
+		},
+		{
+			"id": "1.2.2",
+			"lb": 1,
+			"section": "1.2",
+			"group": "Wortschatz",
+			"position": 2,
+			"competence": "erweitern ihren allgemeinen und thematischen sowie funktionalen Wortschatz kontinuierlich, um sich sowohl zu einem breiten Spektrum sozioökonomischer und politischer Themen als auch zu literarischen Fragestellungen differenziert zu äußern.",
+			"status": "implemented",
+			"lessons": [
+				"ebos13-vocab-political-literary"
+			],
+			"evidence": "Political vocabulary and literary devices are practised through contextual definitions and a short analysis of a contrasting character."
+		},
+		{
+			"id": "1.2.3",
+			"lb": 1,
+			"section": "1.2",
+			"group": "Grammatik",
+			"position": 3,
+			"competence": "wenden ein breites Repertoire an differenzierten grammatikalischen Strukturen sicher an, um komplexe authentische Texte und Gesprächsinhalte zu einem breiten Spektrum inhaltlich anspruchsvoller, teilweise auch abstrakter Themen zu verstehen. Sie reagieren darauf angemessen und verwirklichen verschiedenste Sprech- und Schreibabsichten (Argumentative Writing, Mediation D-E) intentionsgerecht und differenziert.",
+			"status": "implemented",
+			"lessons": [
+				"ebos13-grammar-participles",
+				"ebos13-grammar-inversion-cleft",
+				"ebos13-grammar-hedging-modality",
+				"ebos13-grammar-cohesion-nominal",
+				"ebos13-mediation-de-en"
+			],
+			"evidence": "Four workshops address dangling participles, inversion and clefts, degrees of certainty and cohesion. Learners also restructure German compounds in English."
+		},
+		{
+			"id": "1.2.4",
+			"lb": 1,
+			"section": "1.2",
+			"group": "Aussprache und Intonation",
+			"position": 4,
+			"competence": "intonieren ein breites und differenziertes Spektrum an Wörtern und Strukturen in einer der Standardvarietäten flüssig und korrekt, übertragen ihnen bereits bekannte Intonationsmuster auch auf vergleichbare Äußerungen und Strukturen und setzen diese sicher und bewusst auch im Rahmen wirkungsvollen Referierens und Diskutierens ein.",
+			"status": "supported",
+			"lessons": [
+				"ebos13-intonation-rhetoric"
+			],
+			"evidence": "An interactive pitch contour marks pauses, stressed words and list intonation. Learners read aloud and transfer the pattern. A listener evaluates delivery."
+		},
+		{
+			"id": "1.2.5",
+			"lb": 1,
+			"section": "1.2",
+			"group": "Aussprache und Intonation",
+			"position": 5,
+			"competence": "identifizieren, interpretieren und verwenden in vielfältigen unmittelbaren sowie medial vermittelten Kommunikationssituationen (z. B. Diskussion, literarischer Text) emotional markierte Sprache (z. B. Ironie, Erstaunen), schätzen diese richtig ein und reagieren darauf angemessen.",
+			"status": "supported",
+			"lessons": [
+				"ebos13-intonation-irony-tone"
+			],
+			"evidence": "A sarcastic response to a data breach and understatement in dialogue require interpretation and a tactful reply. Spontaneous recognition needs live voices."
+		},
+		{
+			"id": "2.1",
+			"lb": 2,
+			"section": "2",
+			"group": null,
+			"position": 1,
+			"competence": "begegnen Gesprächspartnern im interkulturellen Kontext vorurteilsfrei, wobei sie ausgeprägtes Einfühlungsvermögen für kulturelle Unterschiede unter Beweis stellen und die Bedeutung kultureller Vielfalt differenziert reflektieren.",
+			"status": "supported",
+			"lessons": [
+				"ebos13-culture-empathy"
+			],
+			"evidence": "Learners explore feedback in Melbourne and clarify a supervisor’s indirect request. Empathetic interaction with real partners remains classroom work."
+		},
+		{
+			"id": "2.2",
+			"lb": 2,
+			"section": "2",
+			"group": null,
+			"position": 2,
+			"competence": "setzen sich auf der Basis ihres soziokulturellen Orientierungswissens mit kulturellen Gemeinsamkeiten und Unterschieden differenziert auseinander. Dabei identifizieren, kontrastieren, analysieren und reflektieren sie unterschiedliche Sicht- und Wahrnehmungsweisen der eigenen und der Zielkultur zu einem breiten Spektrum inhaltlich anspruchsvoller, teilweise auch abstrakter Themen (z. B. Terrorismus, gesellschaftliche Trends, globale Wirtschaftsbeziehungen), wobei sie auch die kulturelle Prägung des eigenen Denkens differenziert beurteilen und hinterfragen.",
+			"status": "implemented",
+			"lessons": [
+				"ebos13-culture-perspectives"
+			],
+			"evidence": "Learners compare competing views of public speech and trade, identify shared aims and question assumptions from their own perspective."
+		},
+		{
+			"id": "2.3",
+			"lb": 2,
+			"section": "2",
+			"group": null,
+			"position": 3,
+			"competence": "kommunizieren in komplexen interkulturellen Begegnungssituationen flexibel und adressatengerecht in der Zielsprache. Dabei versetzen sie sich bewusst in den Gesprächspartner hinein, antizipieren bzw. klären eventuelle Missverständnisse und handeln interkulturell versiert.",
+			"status": "supported",
+			"lessons": [
+				"ebos13-culture-navigation"
+			],
+			"evidence": "A project call across three countries prompts a repair after blunt criticism. Live clarification and negotiation require other speakers."
+		},
+		{
+			"id": "3.1",
+			"lb": 3,
+			"section": "3",
+			"group": null,
+			"position": 1,
+			"competence": "erfassen, analysieren und bewerten diskontinuierliche Texte (z. B. Karikaturen, Bilder, Statistiken) in mündlicher und schriftlicher Form, wobei sie die wesentlichen Aspekte entnehmen und strukturieren. Im Rahmen einer komplexeren soziokulturellen Problemstellung verwenden sie diese relevanten Aussagen argumentativ.",
+			"status": "supported",
+			"lessons": [
+				"ebos13-writing-discontinuous"
+			],
+			"evidence": "The survey and cartoon exercises require written analysis of evidence and limitations. The class presents and debates the findings orally."
+		},
+		{
+			"id": "3.2",
+			"lb": 3,
+			"section": "3",
+			"group": null,
+			"position": 2,
+			"competence": "bereiten komplexe authentische Lese-, Hör- und Hörsehtexte zu einem breiten Spektrum inhaltlich anspruchsvoller, teilweise auch abstrakter Themen, durch die Nutzung der ihnen bekannten Hilfsmittel (z. B. Wörterbücher) auf, indem sie strukturiert deren Argumentationsaufbau und Inhalt erschließen. Dabei differenzieren sie zwischen Globalverständnis und der Entnahme komplexer Detailinformationen.",
+			"status": "supported",
+			"lessons": [
+				"ebos13-text-structure"
+			],
+			"evidence": "Learners annotate claims and qualifications in a climate litigation text and plan two listening passes. Class sources extend the work to authentic recordings."
+		},
+		{
+			"id": "3.3",
+			"lb": 3,
+			"section": "3",
+			"group": null,
+			"position": 3,
+			"competence": "bereiten eine Arbeitsgrundlage (z. B. Gliederung, Mindmap, Pro-/Kontra-Liste) für die Erstellung komplexer argumentativer Texte vor. Dabei gliedern sie ihre Argumente nach Relevanz und logischem Aufbau, bringen sie in einen sinnvollen Zusammenhang, reflektieren sie kritisch aus verschiedenen Perspektiven und zeigen ggf. selbständig Lösungsansätze auf.",
+			"status": "implemented",
+			"lessons": [
+				"ebos13-outline-solutions"
+			],
+			"evidence": "Learners rank reasons in an advertising policy debate and plan a housing proposal that considers two generations."
+		},
+		{
+			"id": "3.4",
+			"lb": 3,
+			"section": "3",
+			"group": null,
+			"position": 4,
+			"competence": "verfassen selbständig, auf der Basis erworbener Inhalte und einer erstellten Arbeitsgrundlage, komplexe argumentative Texte adressaten- und situationsadäquat. Sie gliedern die Texte sinnvoll, bauen ihre Argumentation strukturiert und kohärent auf und analysieren Sachverhalte logisch. Sie reflektieren Standpunkte multiperspektivisch und kritisch und zeigen eventuelle Lösungsansätze eigeninitiativ auf.",
+			"status": "implemented",
+			"lessons": [
+				"ebos13-argumentative-synthesis"
+			],
+			"evidence": "Learners plan and write a 240–300 word essay for a local paper. They weigh competing needs, answer an objection and propose a trial of safeguards for applicants."
+		},
+		{
+			"id": "3.5",
+			"lb": 3,
+			"section": "3",
+			"group": null,
+			"position": 5,
+			"competence": "wenden selbständig ein breites Spektrum an Strategien zur Informationsbeschaffung an, indem sie analoge und digitale Medien für ihre Recherche verwenden, ihre Ergebnisse kritisch überprüfen und wesentliche Informationen gezielt herausfiltern.",
+			"status": "supported",
+			"lessons": [
+				"ebos13-research-verify"
+			],
+			"evidence": "Learners plan searches across print and online sources and practise lateral reading. They carry out the investigation and verify live data in class."
+		},
+		{
+			"id": "4.1",
+			"lb": 4,
+			"section": "4",
+			"group": null,
+			"position": 1,
+			"competence": "wenden selbständig ein breites Spektrum an Strategien der mündlichen und schriftlichen Sprachproduktion an, indem sie unter anderem Vermeidungsstrategien, wie die Umschreibung von Wörtern und Wendungen sowie adäquate Synonyme, gezielt einsetzen, um sprachliche Hürden zu überwinden und komplexe, teilweise auch abstrakte Sachverhalte präzise und differenziert zu kommunizieren.",
+			"status": "supported",
+			"lessons": [
+				"ebos13-speaking-paraphrase"
+			],
+			"evidence": "Learners reformulate technical terms and repair false friends. Spontaneous use under time pressure requires a conversation partner."
+		},
+		{
+			"id": "4.2",
+			"lb": 4,
+			"section": "4",
+			"group": null,
+			"position": 2,
+			"competence": "wenden selbständig, reflektiert und versiert adäquate Hilfsmittel und Arbeitstechniken beim Wortschatzerwerb an und erwerben dadurch situationsadäquate, differenzierte Sprachregister sowie Sprachstrukturen.",
+			"status": "implemented",
+			"lessons": [
+				"ebos13-methods-lexis-register"
+			],
+			"evidence": "Learners combine a dictionary definition, common word combinations and register contrasts in a vocabulary entry, then reflect on dictionary use."
+		},
+		{
+			"id": "4.3",
+			"lb": 4,
+			"section": "4",
+			"group": null,
+			"position": 3,
+			"competence": "organisieren, reflektieren und optimieren ihren Lernprozess (z. B. Zeitmanagement, strukturiertes Arbeiten) und übernehmen Verantwortung für ihren eigenen und den kollektiven Lernfortschritt. Sie setzen zur selbständigen Texterschließung und Textproduktion reflektiert ein breites Spektrum an Strategien und Arbeitstechniken (z. B. SQ3R-Methode, Mindmapping) ein.",
+			"status": "supported",
+			"lessons": [
+				"ebos13-methods-self-collective"
+			],
+			"evidence": "The study plan links SQ3R, mind maps and error tracking. A group must organise and carry out the proposed peer feedback."
+		},
+		{
+			"id": "4.4",
+			"lb": 4,
+			"section": "4",
+			"group": null,
+			"position": 4,
+			"competence": "wenden versiert wissenschaftspropädeutische Methoden an, bewerten verschiedenste Quellen kritisch nach Herkunft und Glaubwürdigkeit und zitieren aus diesen formgerecht.",
+			"status": "implemented",
+			"lessons": [
+				"ebos13-methods-propaedeutics"
+			],
+			"evidence": "Learners compare sources by provenance and method, then write a direct quotation and a paraphrase with page references to a fictional source."
+		},
+		{
+			"id": "4.5",
+			"lb": 4,
+			"section": "4",
+			"group": null,
+			"position": 5,
+			"competence": "setzen analoge und digitale Medien ein, um Präsentationen zu komplexen und teils abstrakten Themen frei, flüssig sowie situations- und adressatengerecht zu halten. Dabei strukturieren sie die dargestellten Inhalte klar und reagieren souverän auf Nachfragen.",
+			"status": "supported",
+			"lessons": [
+				"ebos13-methods-presentation-qa"
+			],
+			"evidence": "Slide and handout planning leads to a question about the scope of European examples. Presenting freely and responding to a live audience take place in class."
+		},
+		{
+			"id": "5.1",
+			"lb": 5,
+			"section": "5",
+			"group": null,
+			"position": 1,
+			"competence": "bewältigen Kommunikationssituationen innerhalb der angegebenen Themengebiete mithilfe der in den Lernbereichen 1 – 4 ausgewiesenen Kompetenzen.",
+			"status": "supported",
+			"lessons": [
+				"ebos13-topic-demographics-gender",
+				"ebos13-topic-inequality",
+				"ebos13-topic-values-science",
+				"ebos13-topic-globalisation-conflicts",
+				"ebos13-topic-migration",
+				"ebos13-topic-language-power",
+				"ebos13-topic-literature-novel",
+				"ebos13-topic-current-cultures"
+			],
+			"evidence": "Eight lessons address social change, globalisation, language, literature and current events. A fictional reading log models analysis. The course supplies the full novel and current reporting."
+		},
+		{
+			"id": "5.2",
+			"lb": 5,
+			"section": "5",
+			"group": null,
+			"position": 2,
+			"competence": "setzen sich auf der Grundlage ihrer Kenntnisse bewusst mit der englischen Sprache und den mit ihr verbundenen Kulturräumen (z. B. USA, Großbritannien, Australien) auseinander.",
+			"status": "implemented",
+			"lessons": [
+				"ebos13-topic-language-power",
+				"ebos13-topic-current-cultures"
+			],
+			"evidence": "Learners compare media perspectives from the UK, the US and Australia and consider language diversity, youth speech and English as a lingua franca."
+		}
+	]
+}

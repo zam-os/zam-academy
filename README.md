@@ -128,6 +128,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Englisch 12 Fachoberschule (LehrplanPLUS Bayern, gültig ab Schuljahr 2018/19; [coverage](docs/englisch-fos-12-coverage.md)) | [`englisch-fos-12/`](englisch-fos-12/) | Built by Pages on merge | `zam-academy:englisch-fos-12` |
 | Englisch 13 Fachoberschule (LehrplanPLUS Bayern, gültig ab Schuljahr 2019/20; [coverage](docs/englisch-fos-13-coverage.md)) | [`englisch-fos-13/`](englisch-fos-13/) | Built by Pages on merge | `zam-academy:englisch-fos-13` |
 | Grade 12 English, Berufsoberschule (Bavaria, all programmes, [coverage](docs/englisch-bos-12-coverage.md)) | [`englisch-bos-12/`](englisch-bos-12/) | Built by Pages on merge | `zam-academy:englisch-bos-12` |
+| Grade 13 English, Berufsoberschule (Bavaria, all programmes, [coverage](docs/englisch-bos-13-coverage.md)) | [`englisch-bos-13/`](englisch-bos-13/) | Built by Pages on merge | `zam-academy:englisch-bos-13` |
 | Politik und Gesellschaft 12 Fachoberschule (LehrplanPLUS Bayern, all Ausbildungsrichtungen, Wahlthemen and Wahlmodule; [coverage](docs/politik-fos-12-coverage.md)) | [`politik-fos-12/`](politik-fos-12/) | Built by Pages on merge | `zam-academy:politik-fos-12` |
 | Informatik 12 Fachoberschule (LehrplanPLUS Bayern, both versions of the modular plan: W, IW, S, ABU, G, GH and T, with all Wahlmodule; [coverage](docs/informatik-fos-12-coverage.md)) | [`informatik-fos-12/`](informatik-fos-12/) | Built by Pages on merge | `zam-academy:informatik-fos-12` |
 | Informatik 13 Fachoberschule (LehrplanPLUS Bayern, both versions of the modular plan: W, IW, S, ABU, G, GH and T, with all Wahlmodule; [coverage](docs/informatik-fos-13-coverage.md)) | [`informatik-fos-13/`](informatik-fos-13/) | Built by Pages on merge | `zam-academy:informatik-fos-13` |
@@ -400,6 +401,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Englisch 12 Fachoberschule: cd englisch-fos-12 (dev server on :5375)
 # Englisch 13 Fachoberschule: cd englisch-fos-13 (dev server on :5425)
 # Grade 12 English, Berufsoberschule: cd englisch-bos-12 (dev server on :5404)
+# Grade 13 English, Berufsoberschule: cd englisch-bos-13 (dev server on :5430)
 # Deutsch 11 Gymnasium: cd deutsch-gymnasium-11 (dev server on :5361)
 # Deutsch 12/13 Gymnasium: cd deutsch-gymnasium-12 (dev server on :5376)
 # Geography 5 Realschule: cd geographie-realschule-5 (dev server on :5240)
