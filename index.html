@@ -156,18 +156,6 @@
         color: var(--muted);
         max-width: 38rem;
       }
-      .goal {
-        margin-top: 1.3rem;
-        display: inline-flex;
-        gap: 0.6rem;
-        align-items: center;
-        padding: 0.45rem 0.9rem;
-        border: 1px solid var(--line-strong);
-        border-radius: 999px;
-        background: rgba(242, 200, 121, 0.07);
-        font-size: 0.9rem;
-        color: #f6dca9;
-      }
       .stats {
         display: grid;
         grid-template-columns: repeat(3, 1fr);
@@ -374,7 +362,9 @@
       }
       .board[hidden],
       .crumbs[hidden],
-      .outline[hidden] {
+      .outline[hidden],
+      .toggle[hidden],
+      .legend span[hidden] {
         display: none;
       }
       .stage {
@@ -988,7 +978,6 @@
             über das Fach bis zum Lernpaket, übe hands-on im Labor und lass
             ZAM das Gelernte mit Wiederholungen festhalten.
           </p>
-          <p class="goal">🎯 <span id="goal"></span></p>
         </div>
         <div class="stats" id="stats" aria-label="Stand der Academy"></div>
       </section>
@@ -1010,7 +999,7 @@
             <button type="button" data-mode="map" aria-pressed="true">Karte</button>
             <button type="button" data-mode="list" aria-pressed="false">Liste</button>
           </div>
-          <label class="toggle"><input type="checkbox" id="showplanned" checked /> Noch fehlendes zeigen</label>
+          <label class="toggle" id="plannedtoggle" hidden><input type="checkbox" id="showplanned" checked /> Noch fehlendes zeigen</label>
           <span class="grow"></span>
           <div class="search">
             <input id="q" type="search" placeholder="Thema, Fach oder Paket suchen …" autocomplete="off" aria-label="Suchen" />
@@ -1039,7 +1028,7 @@
 
         <p class="legend" aria-label="Legende">
           <span><i></i> farbig: Lernpaket verfügbar</span>
-          <span><i class="g"></i> grau: noch nicht umgesetzt (Ziel: Ende 2026), zum Nachsehen trotzdem anklickbar</span>
+          <span id="plannedlegend" hidden><i class="g"></i> grau: noch nicht verfügbar, zum Nachsehen trotzdem anklickbar</span>
           <span>Farbe = Fach · Kürzel = Schularten, die das Fach in dieser Klasse haben (hell: Paket verfügbar)</span>
         </p>
       </section>
@@ -1048,8 +1037,7 @@
         <p class="eyebrow"><b>✦</b> Führung</p>
         <h2>Abdeckung nach Klasse und Fach</h2>
         <p>
-          So füllt sich die Karte bis Ende des Jahres. Wähle die Schulart und
-          springe direkt zu einem verfügbaren Feld.
+          Wähle die Schulart und springe direkt zu einem verfügbaren Feld.
         </p>
         <div class="seg small" id="schulart" role="group" aria-label="Schulart" style="margin-bottom: 0.8rem"></div>
         <div class="matrixwrap"><table class="matrix" id="matrix"></table></div>
@@ -1636,7 +1624,7 @@
             h("ol", { class: "steps" },
               h("li", {}, h("span", {}, h("b", {}, "Insel wählen. "), schule ? "Deine Klassenstufe." : "Deinen Wissensbereich.")),
               h("li", {}, h("span", {}, h("b", {}, "Fach wählen. "), "Die Farbe zeigt das Fach.")),
-              h("li", {}, h("span", {}, h("b", {}, "Paket wählen. "), "Farbige Felder sind live, graue folgen bis Ende 2026.")),
+              h("li", {}, h("span", {}, h("b", {}, "Paket wählen. "), "Das Feld zeigt dir Inhalt und Umfang.")),
             ),
             progressBlock(n),
           );
@@ -1656,7 +1644,7 @@
           p.append(h("h2", {}, n.label), h("p", { class: "kicker" }, what));
           if (n.combination) p.append(h("p", {}, n.combination.note));
           if (n.offerGroup) p.append(h("p", {}, `Geplante Lernangebote: ${n.sub}.`));
-          p.append(h("p", {}, "Dieses Lernpaket ist noch nicht umgesetzt. Es folgt bis Ende 2026."));
+          p.append(h("p", {}, "Dieses Lernpaket ist noch nicht verfügbar."));
           return;
         }
         if (n.kind === "pkg") {
@@ -1737,7 +1725,6 @@
             h("div", { class: "stat" }, h("b", {}, String(v)), h("span", {}, l)),
           ),
         );
-        $("goal").textContent = D.goal;
       }
       function setKlasse(g) {
         state.klasse = g;
@@ -1769,7 +1756,7 @@
         const isl = state.trees.schule.children.find((i) => i.grade === state.klasse);
         $("startnote").textContent = isl
           ? `Klasse ${isl.grade}: ${isl.live} von ${isl.total} ${noun(isl.total)} verfügbar.`
-          : "Wähle deinen Jahrgang. Graue Klassen folgen bis Ende 2026.";
+          : "Wähle deinen Jahrgang.";
       }
 
       /* ---------- list ---------- */
@@ -1906,6 +1893,9 @@
         buildTrees();
         renderStats();
         renderMatrix();
+        // Grey fields get their switch and legend only while a package is missing.
+        const complete = state.trees.schule.live === state.trees.schule.total;
+        $("plannedtoggle").hidden = $("plannedlegend").hidden = complete;
         state.focus = state.trees.schule;
         document.querySelectorAll("[data-lens]").forEach((b) => b.addEventListener("click", () => go([], b.dataset.lens)));
         document.querySelectorAll("[data-mode]").forEach((b) => b.addEventListener("click", () => setMode(b.dataset.mode)));
