@@ -370,7 +370,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Mathematik 12 Fachoberschule: cd mathematik-fos-12 (dev server on :5366)
 # Mathematik 13 Fachoberschule: cd mathematik-fos-13 (dev server on :5409)
 # Grade 12 BOS Mathematics: cd mathematik-bos-12 (dev server on :5383)
-# Mathematik 13 Berufsoberschule: cd mathematik-bos-13 (dev server on :5424)
+# Mathematik 13 Berufsoberschule: cd mathematik-bos-13 (dev server on :5427)
 # Chemie 11 Fachoberschule: cd chemie-fos-11 (dev server on :5360)
 # Chemie 12 Fachoberschule: cd chemie-fos-12 (dev server on :5382)
 # Chemie 13 Fachoberschule: cd chemie-fos-13 (dev server on :5420)

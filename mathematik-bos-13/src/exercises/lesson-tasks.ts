@@ -3218,7 +3218,7 @@ const t13b = (rng: Rng, level: DifficultyLevel, variant: number): ExerciseTask =
       return finish(
         {
           prompt: "In einer Urne liegen rote und blaue Kugeln. Es wird zweimal ohne Zurücklegen gezogen. Bestimme die Wahrscheinlichkeit für die Reihenfolge rot, dann blau mit der Pfadregel.",
-          given: [`Urne: ${fmt(r)} rote Kugeln, ${fmt(b)} blaue Kugeln`, "Ziehen ohne Zurücklegen: 2 Kugeln"],
+          given: [`Urne: ${fmt(r)} rote Kugeln, ${fmt(b)} blaue Kugeln`, "Ziehen ohne Zurücklegen: 2 Züge"],
           formulaHint: "P(rb) = P(erste rot)·P(zweite blau | erste rot) = r/(r + b) · b/(r + b − 1).",
           fields: [number("P(rb) =", prob, "", 4)],
           steps: [
@@ -3257,7 +3257,7 @@ const t13b = (rng: Rng, level: DifficultyLevel, variant: number): ExerciseTask =
     return finish(
       {
         prompt: "In einer Urne liegen rote und blaue Kugeln. Es wird zweimal mit Zurücklegen gezogen. Bestimme die Wahrscheinlichkeit, dass die beiden Kugeln verschiedenfarbig sind.",
-        given: [`Urne: ${fmt(r)} rote Kugeln, ${fmt(b)} blaue Kugeln`, "Ziehen mit Zurücklegen: 2 Kugeln"],
+        given: [`Urne: ${fmt(r)} rote Kugeln, ${fmt(b)} blaue Kugeln`, "Ziehen mit Zurücklegen: 2 Züge"],
         formulaHint: "P(verschiedenfarbig) = 2 · r/(r + b) · b/(r + b).",
         fields: [number("P(verschiedenfarbig) =", prob, "", 4)],
         steps: [
