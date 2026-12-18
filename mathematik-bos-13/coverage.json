@@ -1,0 +1,731 @@
+{
+  "schema": 1,
+  "checked": "2026-12-17",
+  "curriculum": {
+    "T": "https://www.lehrplanplus.bayern.de/fachlehrplan/bos/13/mathematik/t",
+    "NT": "https://www.lehrplanplus.bayern.de/fachlehrplan/bos/13/mathematik/abu-s-w-gh-iw"
+  },
+  "curriculum_sha256": {
+    "T": "3bd8b7bc1bc93c90615782dfca2fdc773863e171bbfede4355617dc04ebe150f",
+    "NT": "7c624da71fda1de166873a89d3a41c13a144229ad0a0c1172bff52f33c0db9e3"
+  },
+  "school_type": "bos",
+  "grade": 13,
+  "subject": "mathematik",
+  "tracks": {
+    "T": "Technik",
+    "NT": "Agrarwirtschaft, Bio- und Umwelttechnologie (ABU), Sozialwesen (S), Wirtschaft (W), Gesundheit und Pflege (GH), Informatik und Wirtschaft (IW)"
+  },
+  "areas": {
+    "T": {
+      "1": {
+        "title": "Umkehrfunktionen",
+        "hours": 20
+      },
+      "2": {
+        "title": "Vertiefung des Integralbegriffs",
+        "hours": 8
+      },
+      "3": {
+        "title": "Integralrechnung, Integrationsverfahren",
+        "hours": 20
+      },
+      "4": {
+        "title": "Anwendung der Differenzial- und Integralrechnung",
+        "hours": 16
+      },
+      "5": {
+        "title": "Gewöhnliche Differenzialgleichungen",
+        "hours": 20
+      },
+      "6": {
+        "title": "Zufallsexperiment und Ereignis",
+        "hours": 8
+      },
+      "7": {
+        "title": "Relative Häufigkeit und Wahrscheinlichkeit",
+        "hours": 14
+      },
+      "8": {
+        "title": "Grundlagen der Kombinatorik",
+        "hours": 6
+      },
+      "9": {
+        "title": "Bernoulli-Ketten",
+        "hours": 6
+      },
+      "10": {
+        "title": "Zufallsgröße und Wahrscheinlichkeitsverteilung",
+        "hours": 14
+      },
+      "11": {
+        "title": "Testen von Hypothesen",
+        "hours": 8
+      }
+    },
+    "NT": {
+      "1": {
+        "title": "Grundlegende Eigenschaften der gebrochen-rationalen Funktionen",
+        "hours": 14
+      },
+      "2": {
+        "title": "Kurvendiskussion der gebrochen-rationalen Funktionen",
+        "hours": 20
+      },
+      "3": {
+        "title": "Grundlegende Eigenschaften der ln-Funktion",
+        "hours": 20
+      },
+      "4": {
+        "title": "Kurvendiskussion von Funktionen, die aus Verkettung und/oder Verknüpfungen von Exponentialfunktionen bzw. Logarithmusfunktionen mit rationalen Funktionen hervorgehen",
+        "hours": 30
+      },
+      "5": {
+        "title": "Vektoren im IR^(2) und IR^(3), lineare Unabhängigkeit und lineare Gleichungssysteme",
+        "hours": 20
+      },
+      "6": {
+        "title": "Produkte von Vektoren",
+        "hours": 14
+      },
+      "7": {
+        "title": "Geraden und Ebenen im Raum – Geometrische Anwendungen im IR^(3)",
+        "hours": 22
+      }
+    }
+  },
+  "core_lessons": 51,
+  "optional_lessons": [],
+  "scope_note": "Mandatory curriculum effective from 2019/20. Technik and the non-technical Ausbildungsrichtungen (ABU, S, W, GH, IW) follow separate Fachlehrpläne with 11 and 7 Lernbereiche and 36 and 25 Kompetenzerwartungen, mapped to 26 and 25 lessons. Content beyond the Lehrplan wording is listed in docs/mathematik-bos-13-coverage.md.",
+  "rows": [
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "entscheiden, ob Funktionen (auch bei beschränkter Definitionsmenge) umkehrbar sind und bilden für die ihnen bereits bekannten Funktionstypen (insbesondere lineare und quadratische Funktionen, Exponentialfunktionen) rechnerisch die jeweiligen Terme der Umkehrfunktionen. Für diese Umkehrfunktionen beschreiben und ermitteln sie auch die wichtigsten Eigenschaften, insbesondere die Definitions- und Wertemengen.",
+      "lessons": [
+        "t1-umkehrbarkeit",
+        "t2-umkehrfunktion-graph-term"
+      ],
+      "status": "implemented",
+      "evidence": "Deciding invertibility, solving for inverse terms, and swapping domain and range."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "berechnen Steigungen der Graphen von Umkehrfunktionen an bestimmten Stellen, auch ohne dabei explizit den Term von f ^(-1) zu bilden, indem sie den geometrischen Zusammenhang zwischen den Graphen von f und f ^(-1) nutzen. Mithilfe der Umkehrregel bestimmen sie die Ableitung weiterer Funktionstypen, insbesondere Wurzel-Funktion, ln-Funktion.",
+      "lessons": [
+        "t3-umkehrregel-wurzel-ln-arctan"
+      ],
+      "status": "implemented",
+      "evidence": "Inverse-function rule gives slopes of inverse graphs and derivatives of root and ln functions."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "schließen von den Eigenschaften der Tangensfunktion auf die Eigenschaften der Arcustangensfunktion und nutzen die Umkehrregel, um die Ableitung der Arcustangensfunktion zu berechnen. Die Definitionsmenge der Tangensfunktion bleibt dabei auf das Intervall ]-π/2;π/2[ eingeschränkt.",
+      "lessons": [
+        "t3-umkehrregel-wurzel-ln-arctan"
+      ],
+      "status": "implemented",
+      "evidence": "Domain restriction of tan, properties of arctan and its derivative via the inverse-function rule."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "schätzen mithilfe der Streifenmethode den Flächeninhalt krummlinig begrenzter Flächen durch die Bildung von Ober- und Untersummen ab. Sie berechnen den exakten Wert der Maßzahl des Flächeninhalts dieser Flächen, indem sie bei der Berechnung der Ober- und Untersummen die Streifenbreite gegen Null gehen lassen.",
+      "lessons": [
+        "t4-ober-untersumme"
+      ],
+      "status": "implemented",
+      "evidence": "Lower and upper sums in the strip method approach the exact area as the strip width tends to zero."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "beschreiben und ermitteln wichtige Eigenschaften von Integralfunktionen (insbesondere deren Nullstellen sowie Extrem- und Wendestellen der Graphen dieser Integralfunktionen), indem sie den Hauptsatz der Differenzial- und Integralrechnung (HDI) nutzen. Sie argumentieren mit diesen Eigenschaften auch dann, wenn sich der zugehörige Funktionsterm der Integralfunktion nicht integralfrei darstellen lässt.",
+      "lessons": [
+        "t5-integralfunktion-hauptsatz"
+      ],
+      "status": "implemented",
+      "evidence": "Integral functions, the fundamental theorem, and reading zeros, extrema and inflections from the integrand."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "bestimmen Stammfunktionen integrierbarer Funktionen mithilfe der Methode der partiellen Integration, der Substitution oder der Partialbruchzerlegung, um damit bestimmte Integrale bzw. Maßzahlen von Flächeninhalten zu berechnen.",
+      "lessons": [
+        "t6-partielle-integration",
+        "t7-substitution-partialbruch"
+      ],
+      "status": "implemented",
+      "evidence": "Integration by parts, substitution and partial fractions for antiderivatives and definite integrals."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "bilden die integralfreien Darstellungen von unbestimmten Integralen der Form Integral von f Strich von x geteilt durch f von x dx, Integral von a mal x plus b geteilt durch k mal Klammer auf x minus c Klammer zu hoch n dx, a, b, c sind Elemente der Menge der reellen Zahlen, k ist Element der Menge der reellen Zahlen ausgenommen der null, n ist Element der Menge der natürlichen Zahlen und Integral von 1 geteilt durch Klammer auf a mal x quadrat plus b mal x plus c Klammer zu dx, a, b, c sind Elemente der Menge der reellen Zahlen, a ist ungleich null sowie bei Integralen, die sich auf einen dieser drei Typen zurückführen lassen.",
+      "lessons": [
+        "t7-substitution-partialbruch"
+      ],
+      "status": "implemented",
+      "evidence": "Logarithmic f'/f integral, (ax+b)/(k(x-c)^n) and quadratic-denominator types."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "berechnen uneigentliche Integrale 1. und 2. Art, um damit Maßzahlen der Flächeninhalte von Flächen zu ermitteln, die in x- oder y-Richtung unbegrenzt sind.",
+      "lessons": [
+        "t8-uneigentliche-integrale"
+      ],
+      "status": "implemented",
+      "evidence": "Improper integrals of the first and second kind, convergence and areas of unbounded regions."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "berechnen unter Verwendung der Integralrechnung das Volumen von Körpern, die durch die Rotation von Funktionsgraphen um die x‑Achse bzw. die y‑Achse beschrieben werden können.",
+      "lessons": [
+        "t9-rotationskoerper"
+      ],
+      "status": "implemented",
+      "evidence": "Volumes of revolution around the x-axis and y-axis by integrating cross-sections."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "ermitteln besondere Eigenschaften von gebrochen-rationalen Funktionen und von Funktionen, die durch Verkettung und/oder Verknüpfungen von e-, ln-, Wurzel- oder der Arcustangensfunktion mit ganzrationalen oder gebrochen-rationalen Funktionen entstehen. Dabei bestimmen sie das Steigungsverhalten, das Krümmungsverhalten, die Koordinaten von Extrem-, Terrassen- und Wendepunkten der Graphen sowie die Wertemengen dieser Funktionen und berechnen Maßzahlen von Flächeninhalten mithilfe der Integralrechnung im Zusammenhang mit diesen Funktionen. Sie lösen damit auch Probleme, die sich unter Verwendung solcher Funktionstypen aus idealisierten und modellierten Anwendungssituationen ergeben.",
+      "lessons": [
+        "t10-verknuepfte-funktionen-grenzwerte",
+        "t10b-gebrochenrational-kurvendiskussion"
+      ],
+      "status": "implemented",
+      "evidence": "Curve analysis of mixed e/ln/root/arctan and rational functions: derivatives, extrema, inflections, range and areas."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "zeichnen anhand der im Rahmen einer Kurvendiskussion ermittelten Eigenschaften von gebrochen-rationalen Funktionen und von Funktionen, die durch Verkettung und/oder Verknüpfungen von e-, ln-, Wurzel- oder der Arcustangensfunktion mit ganzrationalen oder gebrochen-rationalen Funktionen entstehen, die zugehörigen Graphen in einem vorgegebenen Definitionsbereich.",
+      "lessons": [
+        "t10-verknuepfte-funktionen-grenzwerte",
+        "t10b-gebrochenrational-kurvendiskussion"
+      ],
+      "status": "implemented",
+      "evidence": "Sketching graphs of mixed and rational functions on the given domain from the curve analysis."
+    },
+    {
+      "track": "T",
+      "lb": 5,
+      "competence": "begründen, welche Ordnungen ausgewählte gewöhnliche Differenzialgleichungen besitzen, und überprüfen, ob vorgegebene Funktionen Lösungen dieser Differenzialgleichungen sind.",
+      "lessons": [
+        "t11-dgl-begriff-loesungen"
+      ],
+      "status": "implemented",
+      "evidence": "Order of ordinary differential equations and verifying candidate solutions by substitution."
+    },
+    {
+      "track": "T",
+      "lb": 5,
+      "competence": "bestimmen die allgemeine Lösung von separierbaren gewöhnlichen Differenzialgleichungen erster Ordnung mithilfe der Methode der Trennung der Variablen.",
+      "lessons": [
+        "t12-separation-anfangswert"
+      ],
+      "status": "implemented",
+      "evidence": "Separation of variables for first-order ordinary differential equations."
+    },
+    {
+      "track": "T",
+      "lb": 5,
+      "competence": "ermitteln ausgehend von der allgemeinen Lösung einer gewöhnlichen Differentialgleichung die spezielle Lösung für ein Anfangs- oder Randwertproblem auch bei anwendungsorientierten Situationen, z. B. radioaktiver Zerfall.",
+      "lessons": [
+        "t12-separation-anfangswert"
+      ],
+      "status": "implemented",
+      "evidence": "Initial and boundary value problems from the general solution, including decay contexts."
+    },
+    {
+      "track": "T",
+      "lb": 6,
+      "competence": "entscheiden für verschiedene Alltagssituationen, ob sich darin Abläufe finden, bei denen es sich um Zufallsexperimente handelt. Sie dokumentieren die Zufallsexperimente insbesondere mit Baumdiagrammen und fassen alle möglichen Ausgänge des Experiments in geeigneten Ergebnisräumen zusammen, deren Mächtigkeit sie ebenfalls bestimmen.",
+      "lessons": [
+        "t13-zufallsexperiment-ereignisse",
+        "t13b-urnenmodell-simulation"
+      ],
+      "status": "implemented",
+      "evidence": "Everyday experiments, outcome sets with cardinality, Venn diagrams and tree diagrams."
+    },
+    {
+      "track": "T",
+      "lb": 6,
+      "competence": "simulieren realitätsbezogene Zufallsexperimente mit dem Urnenmodell.",
+      "lessons": [
+        "t13b-urnenmodell-simulation"
+      ],
+      "status": "implemented",
+      "evidence": "Urn model with and without replacement and simulation with random digits."
+    },
+    {
+      "track": "T",
+      "lb": 6,
+      "competence": "beschreiben Ereignisse eines Zufallsexperiments, deren Gegenereignisse und Verknüpfungen mit Worten und stellen sie als Teilmengen eines geeigneten Ergebnisraums dar (auch mit Venn-Diagrammen). Damit prüfen sie, ob ein Ereignis sicher, möglich oder unmöglich ist, und ob es identisch, vereinbar oder unvereinbar mit einem anderen Ereignis ist oder dieses nach sich zieht. Dabei nutzen sie auch die Gesetze von de Morgan.",
+      "lessons": [
+        "t13-zufallsexperiment-ereignisse"
+      ],
+      "status": "implemented",
+      "evidence": "Events as subsets, complement, union, intersection, De Morgan, and certain/possible/impossible."
+    },
+    {
+      "track": "T",
+      "lb": 7,
+      "competence": "ermitteln absolute und relative Häufigkeiten von Ereignissen für eine endliche Anzahl von Wiederholungen eines Zufallsexperiments, auch unter Verwendung des Satzes von Sylvester und der Gegenereignisregel.",
+      "lessons": [
+        "t14-haeufigkeiten-grosse-zahlen"
+      ],
+      "status": "implemented",
+      "evidence": "Absolute and relative frequencies, complement rule and inclusion-exclusion (Sylvester)."
+    },
+    {
+      "track": "T",
+      "lb": 7,
+      "competence": "bestimmen für zwei Ereignisse unter Verwendung einer Vierfeldertafel die absoluten und relativen Häufigkeiten dafür, dass insbesondere beide Ereignisse gleichzeitig eintreten, genau eines von beiden eintritt bzw. keines von beiden eintritt.",
+      "lessons": [
+        "t16-vierfeldertafel"
+      ],
+      "status": "implemented",
+      "evidence": "Fourfold tables yield joint, exclusive and neither-event frequencies."
+    },
+    {
+      "track": "T",
+      "lb": 7,
+      "competence": "nutzen unter Bezugnahme auf das empirische Gesetz der großen Zahlen relative Häufigkeiten als sinnvolle Schätzwerte zur Vorhersage von Gewinnchancen bei Zufallsexperimenten.",
+      "lessons": [
+        "t14-haeufigkeiten-grosse-zahlen"
+      ],
+      "status": "implemented",
+      "evidence": "Empirical law of large numbers uses relative frequencies as probability estimates."
+    },
+    {
+      "track": "T",
+      "lb": 7,
+      "competence": "grenzen anhand von Beispielen Laplace-Experimente von solchen Zufallsexperimenten ab, die sich nicht mithilfe der Annahme der Gleichwahrscheinlichkeit aller Elementarereignisse modellieren lassen, und berechnen Wahrscheinlichkeiten von Ereignissen, die bei Laplace-Experimenten auftreten.",
+      "lessons": [
+        "t15-laplace-baumdiagramm"
+      ],
+      "status": "implemented",
+      "evidence": "Laplace experiments versus non-equally likely experiments and Laplace probabilities."
+    },
+    {
+      "track": "T",
+      "lb": 7,
+      "competence": "berechnen und interpretieren Wahrscheinlichkeiten von Ereignissen mehrstufiger Zufallsexperimente. Dazu nutzen sie übersichtliche Baumdiagramme, die Pfadregeln und die von den relativen Häufigkeiten übertragbaren Rechenregeln.",
+      "lessons": [
+        "t15-laplace-baumdiagramm"
+      ],
+      "status": "implemented",
+      "evidence": "Multi-stage experiments with tree diagrams, path rules and derived probability rules."
+    },
+    {
+      "track": "T",
+      "lb": 7,
+      "competence": "bestimmen bedingte Wahrscheinlichkeiten bei zweistufigen Zufallsexperimenten, um diese in Bezug auf den Sachkontext zu interpretieren.",
+      "lessons": [
+        "t17-bedingte-wahrscheinlichkeit"
+      ],
+      "status": "implemented",
+      "evidence": "Conditional probabilities P(A|B) and P(B|A) in two-stage trees and fourfold tables."
+    },
+    {
+      "track": "T",
+      "lb": 7,
+      "competence": "entscheiden, ob zwei Ereignisse stochastisch abhängig oder unabhängig sind, und erläutern ihre Entscheidung im Sachzusammenhang.",
+      "lessons": [
+        "t18-unabhaengigkeit-fehlinterpretation"
+      ],
+      "status": "implemented",
+      "evidence": "Independence test P(A and B)=P(A)*P(B) and interpreting dependence in context."
+    },
+    {
+      "track": "T",
+      "lb": 8,
+      "competence": "bestimmen für kombinatorische Problemstellungen die Anzahl der Belegungsmöglichkeiten für ein k-Tupel mithilfe des allgemeinen Zählprinzips. Damit erschließen sie sich unter anderem die Anzahl der Möglichkeiten für die Bildung eines Passworts.",
+      "lessons": [
+        "t19-kombinatorik"
+      ],
+      "status": "implemented",
+      "evidence": "Counting principle for k-tuples and passwords."
+    },
+    {
+      "track": "T",
+      "lb": 8,
+      "competence": "lösen kombinatorische Probleme aus realen Alltagssituationen. Insbesondere bestimmen sie die Anzahl der Möglichkeiten, aus n unterscheidbaren Kugeln genau k Kugeln ohne Zurücklegen und ohne Beachten der Reihenfolge zu ziehen sowie die Anzahl der Möglichkeiten, die Buchstaben eines Wortes zu vertauschen.",
+      "lessons": [
+        "t19-kombinatorik"
+      ],
+      "status": "implemented",
+      "evidence": "Combinations without replacement and arrangements of letters with repetitions."
+    },
+    {
+      "track": "T",
+      "lb": 9,
+      "competence": "entscheiden, ob es sich bei speziellen Zufallsexperimenten um Bernoulli-Experimente (z. B. Werfen einer Laplace-Münze) oder um Bernoulli-Ketten (z. B. dreimaliges Werfen eines Laplace-Würfels) handelt, und geben ggf. die zugehörige Kettenlänge n und Trefferwahrscheinlichkeit p an.",
+      "lessons": [
+        "t20-bernoulli-ketten"
+      ],
+      "status": "implemented",
+      "evidence": "Bernoulli experiment versus Bernoulli chain, identifying n and p."
+    },
+    {
+      "track": "T",
+      "lb": 9,
+      "competence": "bestimmen die Wahrscheinlichkeiten von Ereignissen, die bei Bernoulli-Ketten auftreten. Sie berechnen z. B. die Wahrscheinlichkeit, dass beim fünfmaligen Drehen eines Glücksrades mindestens einmal ein Treffer angezeigt wird.",
+      "lessons": [
+        "t20-bernoulli-ketten"
+      ],
+      "status": "implemented",
+      "evidence": "Probabilities of events in Bernoulli chains, including at least one success via complement."
+    },
+    {
+      "track": "T",
+      "lb": 10,
+      "competence": "erläutern anhand geeigneter Realsituationen die Begriffe Zufallsgröße und Zufallswert. Sie stellen den durch eine diskrete Zufallsgröße festgelegten Zusammenhang zwischen den Ergebnissen eines Zufallsexperiments und den Zufallswerten tabellarisch dar.",
+      "lessons": [
+        "t21-zufallsgroesse-masszahlen"
+      ],
+      "status": "implemented",
+      "evidence": "Random variables, values and tabular distribution of a discrete random variable."
+    },
+    {
+      "track": "T",
+      "lb": 10,
+      "competence": "berechnen die Wahrscheinlichkeiten dafür, dass eine diskrete Zufallsgröße bestimmte Werte annimmt. Sie stellen die Wahrscheinlichkeitsverteilung einer diskreten Zufallsgröße in Tabellenform sowie in grafischer Darstellung als Stabdiagramm oder Histogramm dar.",
+      "lessons": [
+        "t21-zufallsgroesse-masszahlen"
+      ],
+      "status": "implemented",
+      "evidence": "Probabilities of values and probability distribution as table and bar chart."
+    },
+    {
+      "track": "T",
+      "lb": 10,
+      "competence": "berechnen die charakteristischen Maßzahlen (Erwartungswert, Varianz und Standardabweichung) von Zufallsgrößen und interpretieren diese in Bezug auf den Sachkontext, um z. B. zu beurteilen, ob Spielangebote fair, günstig oder ungünstig sind, oder um über die Vergleichbarkeit zweier Wahrscheinlichkeitsverteilungen zu entscheiden. Bei der Berechnung der Varianz nutzen sie vorteilhaft die Verschiebungsformel.",
+      "lessons": [
+        "t21-zufallsgroesse-masszahlen"
+      ],
+      "status": "implemented",
+      "evidence": "Expectation, variance with shift formula, standard deviation and fair-game interpretation."
+    },
+    {
+      "track": "T",
+      "lb": 10,
+      "competence": "entscheiden, ob eine Zufallsgröße binomialverteilt ist, und bestimmen ggf. deren Erwartungswert, Varianz und Standardabweichung.",
+      "lessons": [
+        "t22-binomial-kumuliert"
+      ],
+      "status": "implemented",
+      "evidence": "Binomial criteria and E(X)=np, Var(X)=np(1-p), sigma."
+    },
+    {
+      "track": "T",
+      "lb": 10,
+      "competence": "berechnen und veranschaulichen bei Zufallsgrößen, insbesondere bei binomialverteilten Zufallsgrößen Wahrscheinlichkeiten der Form P(X = k), P(X ≤ k), P(X ≥ k) oder P(a ≤ X ≤ b), auch mit a = μ – nσ und b = μ + nσ.",
+      "lessons": [
+        "t22-binomial-kumuliert"
+      ],
+      "status": "implemented",
+      "evidence": "P(X=k), cumulative P(X<=k), complements and interval probabilities with sigma bounds."
+    },
+    {
+      "track": "T",
+      "lb": 11,
+      "competence": "stellen für Realsituationen Hypothesen bezüglich einer bestimmten Grundgesamtheit auf und erläutern ihr Vorgehen, sich anhand einer Stichprobe aus dieser Grundgesamtheit mithilfe einer sinnvollen Entscheidungsregel für oder gegen diese Hypothesen zu entscheiden.",
+      "lessons": [
+        "t23-hypothesentest-fehler",
+        "t24-signifikanzniveau-interpretation"
+      ],
+      "status": "implemented",
+      "evidence": "Hypotheses for real situations and a decision rule from a sample."
+    },
+    {
+      "track": "T",
+      "lb": 11,
+      "competence": "formulieren die Testgröße (nur binomialverteilt) im Rahmen eines Hypothesentests. Sie entwickeln eine für die Nullhypothese geeignete Entscheidungsregel durch die Angabe eines Annahmebereichs und eines Ablehnungsbereichs, und untersuchen, wie sich das Verändern dieser Bereiche auf fehlerhafte Entscheidungen auswirkt.",
+      "lessons": [
+        "t23-hypothesentest-fehler"
+      ],
+      "status": "implemented",
+      "evidence": "Binomial test statistic, acceptance and rejection regions, and shifting the boundary."
+    },
+    {
+      "track": "T",
+      "lb": 11,
+      "competence": "ermitteln beim einseitigen Signifikanztest mit binomialverteilter Testgröße zu einem vorgegebenen Signifikanzniveau den maximalen Ablehnungs- bzw. Annahmebereich der Nullhypothese. Sie beschreiben die dabei auftretenden Fehler erster und zweiter Art und berechnen und beurteilen deren Wahrscheinlichkeiten (Risiken erster und zweiter Art).",
+      "lessons": [
+        "t23-hypothesentest-fehler",
+        "t24-signifikanzniveau-interpretation"
+      ],
+      "status": "implemented",
+      "evidence": "Maximal rejection region at a significance level and probabilities of type I and II errors."
+    },
+    {
+      "track": "NT",
+      "lb": 1,
+      "competence": "beschreiben und ermitteln die grundlegenden Eigenschaften (insbesondere Definitionsmenge, Art der Definitionslücken, Achsensymmetrie zur y‑Achse, Punktsymmetrie zum Koordinatenursprung, Schnittpunkte mit den Koordinatenachsen) von echt und unecht gebrochen-rationalen Funktionen und deren Graphen, um damit auch die Graphen der Funktionen einschließlich ihrer Asymptoten zu skizzieren bzw. zu zeichnen.",
+      "lessons": [
+        "n1-gebrochenrational-grundlagen",
+        "n2-definitionsluecken-asymptoten"
+      ],
+      "status": "implemented",
+      "evidence": "Domain, gaps, parity, axis intercepts and asymptotes of proper and improper rational functions."
+    },
+    {
+      "track": "NT",
+      "lb": 1,
+      "competence": "bestimmen das Verhalten der Funktionswerte einer gebrochen-rationalen Funktion in der Umgebung der Definitionslücken der Funktion und für x → ∞ bzw. x → –∞ (auch mithilfe der Polynomdivision), um zu entscheiden, ob der Funktionsgraph (senkrechte, waagrechte, schräge) Asymptoten besitzt und auf welche Weise sich der Funktionsgraph jeweils an diese Asymptoten annähert. Sie bestimmen auch die Gleichungen aller vorhandenen Asymptoten.",
+      "lessons": [
+        "n2-definitionsluecken-asymptoten"
+      ],
+      "status": "implemented",
+      "evidence": "Limits at gaps and infinity, polynomial division and all asymptote equations."
+    },
+    {
+      "track": "NT",
+      "lb": 2,
+      "competence": "berechnen die Terme der Ableitungsfunktionen gebrochen-rationaler Funktionen unter Verwendung der Quotientenregel, der Kettenregel und ggf. der Produktregel, um weitere Eigenschaften der Graphen dieser Funktionen (z. B. Extrem-, Terrassen- und Wendepunkte, Steigungs- und Krümmungsverhalten) zu bestimmen. Damit lösen sie auch anwendungsorientierte Probleme, die sich auf gebrochen-rationale Funktionen zurückführen lassen, z. B. Materialkosten für die Herstellung einer zylinderförmigen Dose.",
+      "lessons": [
+        "n3-ableitung-terme-graph",
+        "n4-stammfunktion-flaeche-anwendung"
+      ],
+      "status": "implemented",
+      "evidence": "Quotient-rule derivatives, extrema, inflection and the cylinder material-cost application."
+    },
+    {
+      "track": "NT",
+      "lb": 2,
+      "competence": "bestimmen anhand ausreichend vieler Informationen über eine gebrochen-rationale Funktion bzw. ihres Graphen einen geeigneten Funktionsterm, um damit weitere Eigenschaften des Graphen der betrachteten Funktion zu ermitteln.",
+      "lessons": [
+        "n3-ableitung-terme-graph"
+      ],
+      "status": "implemented",
+      "evidence": "Reconstructing a rational function term from zeros, poles, asymptotes and a point."
+    },
+    {
+      "track": "NT",
+      "lb": 2,
+      "competence": "bestimmen den Term einer Stammfunktion F zu einer vorgegebenen gebrochen-rationalen Funktion f der Form x ↦ (m‧x + t)^(-n) (n ist Element der Menge der natürlichen Zahlen). Sie führen auch den Nachweis, dass eine vorgegebene Funktion F mögliche Stammfunktion einer gebrochen-rationalen Funktion f ist.",
+      "lessons": [
+        "n4-stammfunktion-flaeche-anwendung"
+      ],
+      "status": "implemented",
+      "evidence": "Antiderivatives of (mx+t)^(-n) and verification by differentiation."
+    },
+    {
+      "track": "NT",
+      "lb": 2,
+      "competence": "berechnen uneigentliche Integrale 1. und 2. Art, um damit Maßzahlen der Flächeninhalte von Flächen zu ermitteln, die in x- oder y-Richtung unbegrenzt sind, sofern diese existieren.",
+      "lessons": [
+        "n4b-uneigentliche-integrale"
+      ],
+      "status": "implemented",
+      "evidence": "Improper integrals of the first and second kind, convergence and divergence."
+    },
+    {
+      "track": "NT",
+      "lb": 2,
+      "competence": "skizzieren auf der Grundlage vorgegebener oder durch Rechnung ermittelter Informationen die Graphen von gebrochen-rationalen Funktionen und zeichnen ihre Asymptoten.",
+      "lessons": [
+        "n3-ableitung-terme-graph",
+        "n4c-graphen-skizzieren"
+      ],
+      "status": "implemented",
+      "evidence": "Sketching rational graphs with asymptotes from collected properties."
+    },
+    {
+      "track": "NT",
+      "lb": 3,
+      "competence": "entscheiden, welchen Einfluss eine Veränderung der Werte der Parameter a, b, c und d jeweils auf die Definitionsmenge, die Nullstellen, das Monotonieverhalten und das Krümmungsverhalten des Graphen der Funktion mit der Zuordnungsvorschrift x ↦ a‧ln(b‧x + c) + d hat. Umgekehrt bestimmen sie anhand eines vorgegebenen Graphen einer solchen Funktion möglichst viele Informationen über den zugehörigen Funktionsterm.",
+      "lessons": [
+        "n6-ln-eigenschaften-parameter",
+        "n7-ln-ableitung-sachkontext"
+      ],
+      "status": "implemented",
+      "evidence": "Parameters a, b, c, d shape domain, zeros, monotonicity and curvature of a*ln(bx-c)+d."
+    },
+    {
+      "track": "NT",
+      "lb": 3,
+      "competence": "berechnen, für welche Belegung einer Variablen eine von ihr abhängige exponentiell wachsende Größe einen bestimmten Wert erreicht. Dabei nutzen sie die ln-Funktion und deren Eigenschaften als Umkehrfunktion der e-Funktion und wenden die Logarithmusgesetze sicher an.",
+      "lessons": [
+        "n5-ln-umkehr-rechengesetze"
+      ],
+      "status": "implemented",
+      "evidence": "ln as inverse of exp, logarithm laws, and solving for a variable."
+    },
+    {
+      "track": "NT",
+      "lb": 3,
+      "competence": "modellieren den logarithmischen Zusammenhang zweier Größen (auch zur Basis e) in anwendungsorientierten Problemstellungen durch geeignete Funktionen, um Aussagen über Eigenschaften und die Entwicklung einer der beiden betrachteten Größen in Abhängigkeit der jeweils anderen Größe zu treffen. Die Logarithmusfunktionen zur Basis a stellen sie dabei auch mithilfe der ln-Funktion dar.",
+      "lessons": [
+        "n5-ln-umkehr-rechengesetze",
+        "n7-ln-ableitung-sachkontext"
+      ],
+      "status": "implemented",
+      "evidence": "Logarithmic modelling, base conversions via ln, and contextual models."
+    },
+    {
+      "track": "NT",
+      "lb": 4,
+      "competence": "beschreiben und ermitteln wesentliche Eigenschaften von Funktionen, die durch Verkettungen und/oder Verknüpfungen von Exponential- bzw. Logarithmusfunktionen mit rationalen Funktionen entstehen: Definitionsmenge, Nullstellen, Verhalten der Funktionswerte an den Rändern der Definitionsmenge, Wertemenge. Dabei untersuchen sie ebenfalls die Eigenschaften der zugehörigen Graphen, insbesondere Achsensymmetrie zur y‑Achse, Punktsymmetrie zum Koordinatenursprung, Gleichung von Asymptoten, maximale Monotonie- und Krümmungsintervalle, relative und absolute Extrempunkte, Wendepunkte.",
+      "lessons": [
+        "n8-verknuepfte-kurvendiskussion",
+        "n10-verknuepfte-grenzwerte-modell"
+      ],
+      "status": "implemented",
+      "evidence": "Full curve analysis of mixed exponential/logarithmic and rational functions, including boundary limits."
+    },
+    {
+      "track": "NT",
+      "lb": 4,
+      "competence": "ermitteln Stammfunktionen von Funktionen, die sich auf die Form x ↦ e^(a‧x + b) oder x ↦ f´(x)/f(x) zurückführen lassen.",
+      "lessons": [
+        "n9-verknuepfte-stammfunktion-flaeche"
+      ],
+      "status": "implemented",
+      "evidence": "Antiderivatives of e^(ax+b) and f'/f."
+    },
+    {
+      "track": "NT",
+      "lb": 4,
+      "competence": "bestimmen mithilfe der partiellen Integration Stammfunktionen von Funktionen, deren Terme sich als Produkte darstellen lassen, insbesondere x ↦ x‧e^(x), x ↦ 1‧ln(x), x ↦ x‧ln(x).",
+      "lessons": [
+        "n9-verknuepfte-stammfunktion-flaeche"
+      ],
+      "status": "implemented",
+      "evidence": "Integration by parts for x*e^x, ln x and x*ln x."
+    },
+    {
+      "track": "NT",
+      "lb": 4,
+      "competence": "ermitteln aus vorgegebenen Kenngrößen von Wachstums- und Zerfallsprozessen geeignete Terme von Funktionen zur mathematischen Modellierung derartiger Prozesse im Anwendungsbezug, um z. B. Vorhersagen bezüglich der zeitlichen Entwicklung einer Populationsgröße zu treffen.",
+      "lessons": [
+        "n10-verknuepfte-grenzwerte-modell"
+      ],
+      "status": "implemented",
+      "evidence": "Growth and decay models fitted from given data to predict development."
+    },
+    {
+      "track": "NT",
+      "lb": 5,
+      "competence": "visualisieren die Addition, Subtraktion und skalare Multiplikation von Vektoren des Anschauungsraums mithilfe von geeigneten Repräsentanten, um z. B. grafisch die resultierende Kraft auf einen Körper zu bestimmen, auf den mehrere Teilkräfte wirken.",
+      "lessons": [
+        "n13-linearkombination-lage",
+        "n14c-vektoroperationen-kraft-schwerpunkt"
+      ],
+      "status": "implemented",
+      "evidence": "Vector addition, subtraction and scalar multiples with representatives and resultant forces."
+    },
+    {
+      "track": "NT",
+      "lb": 5,
+      "competence": "stellen die Vektoren des Anschauungsraums durch Spaltenvektoren (bzgl. der Standardbasis) dar und bilden Linearkombinationen von Vektoren, um damit die Koordinaten der Ortsvektoren von speziellen Punkten in geometrischen Objekten (z. B. Schwerpunkt eines Dreiecks) im zwei- oder dreidimensionalen Anschauungsraum zu berechnen.",
+      "lessons": [
+        "n11-punkte-schraegbild-symmetrie",
+        "n12-vektoren-betrag-ortsvektoren",
+        "n13-linearkombination-lage",
+        "n14c-vektoroperationen-kraft-schwerpunkt"
+      ],
+      "status": "implemented",
+      "evidence": "Column vectors, linear combinations, ortsvektoren, midpoint and centroid coordinates."
+    },
+    {
+      "track": "NT",
+      "lb": 5,
+      "competence": "entscheiden, ob eine endliche Menge von Vektoren linear abhängig oder linear unabhängig ist und ob sie eine Basis des zugrunde liegenden Vektorraums bildet.",
+      "lessons": [
+        "n14b-lineare-unabhaengigkeit-basis"
+      ],
+      "status": "implemented",
+      "evidence": "Linear dependence, determinant criterion and bases of R^2 and R^3."
+    },
+    {
+      "track": "NT",
+      "lb": 5,
+      "competence": "berechnen die Lösungsmenge eines linearen Gleichungssystems mit maximal drei Gleichungen und maximal vier Unbekannten, indem sie insbesondere unter Verwendung der erweiterten Koeffizientenmatrix die elementaren Umformungen des Gauß'schen Eliminationsverfahren (Gauß-Verfahren) anwenden, um auch anwendungsorientierte Aufgaben übersichtlich und rasch zu lösen.",
+      "lessons": [
+        "n14-lgs-loesen-sachkontext"
+      ],
+      "status": "implemented",
+      "evidence": "Gauss elimination on the augmented matrix for systems up to 3x4 and applications."
+    },
+    {
+      "track": "NT",
+      "lb": 6,
+      "competence": "berechnen das Skalarprodukt zweier Vektoren, um z. B. den Kosinus des Winkels zwischen beiden Vektoren zu bestimmen. Sie folgern daraus die Größe des Winkels zwischen den beiden Vektoren und prüfen, ob die beiden Vektoren orthogonal sind.",
+      "lessons": [
+        "n15-skalarprodukt-winkel-parameter"
+      ],
+      "status": "implemented",
+      "evidence": "Scalar product, angle via cosine and orthogonality."
+    },
+    {
+      "track": "NT",
+      "lb": 6,
+      "competence": "bestimmen das Vektorprodukt zweier Vektoren sowie dessen Betrag, um damit z. B. einen gemeinsamen Normalenvektor der beiden Vektoren zu bilden sowie Maßzahlen von Flächeninhalten bei Parallelogrammen und Dreiecken zu berechnen.",
+      "lessons": [
+        "n16-kreuzprodukt-parameter"
+      ],
+      "status": "implemented",
+      "evidence": "Cross product as normal vector and parallelogram/triangle areas."
+    },
+    {
+      "track": "NT",
+      "lb": 6,
+      "competence": "ermitteln das Spatprodukt dreier Vektoren sowie dessen Betrag, um damit u. a. die Maßzahl der Rauminhalte von geometrischen Körpern (z. B. Spat, Pyramide) zu berechnen.",
+      "lessons": [
+        "n17-spatprodukt-parameter"
+      ],
+      "status": "implemented",
+      "evidence": "Triple product for volumes of parallelepipeds and pyramids."
+    },
+    {
+      "track": "NT",
+      "lb": 7,
+      "competence": "beschreiben Geraden und Ebenen in einem Koordinatensystem des IR^(3) durch geeignete Gleichungen in Parameterform und ermitteln für Ebenen auch mögliche Gleichungen in Koordinatenform und Achsenabschnittsform, z. B. mithilfe des Normalenvektors der Ebene.",
+      "lessons": [
+        "n18-geraden-ebenen-gleichungen"
+      ],
+      "status": "implemented",
+      "evidence": "Parametric equations for lines and planes in parametric, normal, coordinate and intercept form."
+    },
+    {
+      "track": "NT",
+      "lb": 7,
+      "competence": "bestimmen die gegenseitige Lage zwischen gleichartigen und verschiedenen Objekten (Punkt, Gerade, Ebene) in einem kartesischen Koordinatensystem des IR^(3), berechnen Abstände zwischen ihnen (in der Regel mithilfe der Lotfußpunktmethode), ermitteln vorhandene Schnittmengen sowie die Größe von Schnittwinkeln. Damit lösen sie auch anwendungsbezogene Probleme.",
+      "lessons": [
+        "n19-lagebesonderheiten-schnitt",
+        "n20-lot-abstand-spiegelung-modell"
+      ],
+      "status": "implemented",
+      "evidence": "Relative positions, intersection sets, intersection angles, distances and applications."
+    },
+    {
+      "track": "NT",
+      "lb": 7,
+      "competence": "berechnen die Koordinaten der Spurpunkte von Geraden, die Koordinaten der Achsenschnittpunkte von Ebenen sowie die Gleichungen der Spurgeraden von Ebenen im Koordinatensystem, um damit die Lagen von Geraden und Ebenen im Koordinatensystem des IR^(3) zu beschreiben.",
+      "lessons": [
+        "n20b-spurpunkte-spurgeraden"
+      ],
+      "status": "implemented",
+      "evidence": "Trace points of lines, axis intercepts and trace lines of planes."
+    },
+    {
+      "track": "NT",
+      "lb": 7,
+      "competence": "folgern aus Geraden- und Ebenengleichungen ggf. vorhandene spezielle Lagen der zugehörigen Geraden und Ebenen im Koordinatensystem des IR^(3) und verbalisieren diese speziellen Lagen. Ebenso fertigen sie damit Schrägbildskizzen dieser Geraden und Ebenen an.",
+      "lessons": [
+        "n19-lagebesonderheiten-schnitt",
+        "n20b-spurpunkte-spurgeraden"
+      ],
+      "status": "implemented",
+      "evidence": "Special positions from equations and oblique sketches of lines and planes."
+    }
+  ]
+}
