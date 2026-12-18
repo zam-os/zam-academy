@@ -102,11 +102,12 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Mathematik 12 Fachoberschule (LehrplanPLUS Bayern, Technik und ABU, G, S, W, GH, IW) | [`mathematik-fos-12/`](mathematik-fos-12/) | Built by Pages on merge | `zam-academy:mathematik-fos-12` |
 | Mathematik 13 Fachoberschule (LehrplanPLUS Bayern, gültig ab 2028/29; Technik und ABU, G, S, W, GH, IW; [coverage](docs/mathematik-fos-13-coverage.md)) | [`mathematik-fos-13/`](mathematik-fos-13/) | Built by Pages on merge | `zam-academy:mathematik-fos-13` |
 | Grade 12 Mathematics at Bavarian Berufsoberschule (Technik and ABU, S, W, GH, IW; [curriculum audit](docs/mathematik-bos-12-coverage.md)) | [`mathematik-bos-12/`](mathematik-bos-12/) | Built by Pages on merge | `zam-academy:mathematik-bos-12` |
+| Mathematik 13 Berufsoberschule (LehrplanPLUS Bayern, gültig seit 2019/20; Technik und ABU, S, W, GH, IW; [coverage](docs/mathematik-bos-13-coverage.md)) | [`mathematik-bos-13/`](mathematik-bos-13/) | Built by Pages on merge | `zam-academy:mathematik-bos-13` |
 | Chemie 11 Fachoberschule (LehrplanPLUS Bayern, Technik, ABU und Sozialwesen) | [`chemie-fos-11/`](chemie-fos-11/) | Built by Pages on merge | `zam-academy:chemie-fos-11` |
 | Chemie 12 Fachoberschule (LehrplanPLUS Bayern, Technik und ABU; [coverage](docs/chemie-fos-12-coverage.md)) | [`chemie-fos-12/`](chemie-fos-12/) | Built by Pages on merge | `zam-academy:chemie-fos-12` |
 | Chemie 13 Fachoberschule (LehrplanPLUS Bayern, Technik und ABU, [coverage](docs/chemie-fos-13-coverage.md)) | [`chemie-fos-13/`](chemie-fos-13/) | Built by Pages on merge | `zam-academy:chemie-fos-13` |
 | Chemie 12 Berufsoberschule (LehrplanPLUS Bayern, Technik, ABU und Gesundheit; [coverage](docs/chemie-bos-12-coverage.md)) | [`chemie-bos-12/`](chemie-bos-12/) | Built by Pages on merge | `zam-academy:chemie-bos-12` |
-| Chemie 13 Berufsoberschule (LehrplanPLUS Bayern, Technik and ABU, [coverage](docs/chemie-bos-13-coverage.md)) | [`chemie-bos-13/`](chemie-bos-13/) | Built by Pages on merge | `zam-academy:chemie-bos-13` |
+| Grade 13 Chemistry at the Bavarian Berufsoberschule (Technik and ABU, [coverage](docs/chemie-bos-13-coverage.md)) | [`chemie-bos-13/`](chemie-bos-13/) | Built by Pages on merge | `zam-academy:chemie-bos-13` |
 | Künstliche Intelligenz, Informatik und Technologie 11 Fachoberschule (LehrplanPLUS Bayern, gültig ab Schuljahr 2026/27) | [`kit-fos-11/`](kit-fos-11/) | Built by Pages on merge | `zam-academy:kit-fos-11` |
 | Wirtschaft 11 Fachoberschule (LehrplanPLUS Bayern, BWL gültig ab 2026/27 und VWL, Ausbildungsrichtung W) | [`wirtschaft-fos-11/`](wirtschaft-fos-11/) | Built by Pages on merge | `zam-academy:wirtschaft-fos-11` |
 | Wirtschaft 12 Fachoberschule (LehrplanPLUS Bayern, BWL gültig ab 2027/28 und VWL, Ausbildungsrichtung W; [coverage](docs/wirtschaft-fos-12-coverage.md)) | [`wirtschaft-fos-12/`](wirtschaft-fos-12/) | Built by Pages on merge | `zam-academy:wirtschaft-fos-12` |
@@ -370,11 +371,12 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Mathematik 12 Fachoberschule: cd mathematik-fos-12 (dev server on :5366)
 # Mathematik 13 Fachoberschule: cd mathematik-fos-13 (dev server on :5409)
 # Grade 12 BOS Mathematics: cd mathematik-bos-12 (dev server on :5383)
+# Mathematik 13 Berufsoberschule: cd mathematik-bos-13 (dev server on :5427)
 # Chemie 11 Fachoberschule: cd chemie-fos-11 (dev server on :5360)
 # Chemie 12 Fachoberschule: cd chemie-fos-12 (dev server on :5382)
 # Chemie 13 Fachoberschule: cd chemie-fos-13 (dev server on :5420)
 # Chemie 12 Berufsoberschule: cd chemie-bos-12 (dev server on :5397)
-# Chemie 13 Berufsoberschule: cd chemie-bos-13 (dev server on :5427)
+# Grade 13 Chemistry at the Berufsoberschule: cd chemie-bos-13 (dev server on :5428)
 # KIT 11 Fachoberschule: cd kit-fos-11 (dev server on :5364)
 # Wirtschaft 11 Fachoberschule: cd wirtschaft-fos-11 (dev server on :5366)
 # Wirtschaft 12 Fachoberschule: cd wirtschaft-fos-12 (dev server on :5400)

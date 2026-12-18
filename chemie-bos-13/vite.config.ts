@@ -7,7 +7,7 @@ export default defineConfig({
   base: "/chemie-bos-13/",
   plugins: [viteSingleFile()],
   server: {
-    port: 5427,
+    port: 5428,
     open: false,
   },
   build: {

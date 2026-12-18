@@ -161,13 +161,13 @@ export function scene(id: string, i: number, token: string) {
             label(75, 59, "CH₂OH", 8)
           );
         return (
-          line("M39 32L49 21H61M65 21H85M98 23L108 32L94 44H63L39 32", blue) +
-          label(92, 22, "O", 9) +
-          line("M49 21V12M39 32V45M94 44V53M63 44V12", ink, 1) +
+          line("M39 32L49 18H85M98 20L108 32L94 44H63L39 32", blue) +
+          label(92, 21, "O", 9) +
+          line("M49 18V11M39 32V45M94 44V53M63 44V33", ink, 1) +
           label(38, 9, "CH₂OH", 8) +
           label(39, 54, "OH", 8) +
           label(94, 61, "OH", 8) +
-          label(63, 9, "OH", 8) +
+          label(63, 31, "OH", 8) +
           line(i === 1 ? "M108 32v17" : "M108 32v-17", pink) +
           label(121, i === 1 ? 53 : 14, "OH", 9) +
           label(118, 34, "C1", 8)

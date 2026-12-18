@@ -22,7 +22,7 @@ Version 0.0 awaits teacher review.
 ## Development
 
 Run from this directory. The dev server uses
-[port 5427](http://localhost:5427/chemie-bos-13/).
+[port 5428](http://localhost:5428/chemie-bos-13/).
 
 ```sh
 npm ci
