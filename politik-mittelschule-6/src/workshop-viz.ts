@@ -148,16 +148,16 @@ function renderPyramidViz(
   );
   return `<svg class="workshop-svg" viewBox="0 0 640 238" role="img" aria-label="Live-Zuordnung im Drei-Stände-Modell">
     ${barChart(workshop, answer, 592, 24, 24)}
-    <!-- Tier 0: Klerus -->
-    <polygon points="218,58 422,58 456,110 184,110" class="svg-tier-c" stroke="${tokenFill(0)}" stroke-width="2"/>
+    <!-- Tier 0: Klerus (blue = --viz-a) -->
+    <polygon points="218,58 422,58 456,110 184,110" class="svg-tier-a" stroke="${tokenFill(0)}" stroke-width="2"/>
     <text x="320" y="78" text-anchor="middle" class="wv-cat-label">${esc(workshop.categories[0])} (${byCat[0].length})</text>
     ${tokenDots(byCat[0], 320, 96, 0, checked, results, 6)}
-    <!-- Tier 1: Adel -->
-    <polygon points="180,116 460,116 498,168 142,168" class="svg-tier-a" stroke="${tokenFill(1)}" stroke-width="2"/>
+    <!-- Tier 1: Adel (orange = --viz-b) -->
+    <polygon points="180,116 460,116 498,168 142,168" class="svg-tier-b" stroke="${tokenFill(1)}" stroke-width="2"/>
     <text x="320" y="136" text-anchor="middle" class="wv-cat-label">${esc(workshop.categories[1])} (${byCat[1].length})</text>
     ${tokenDots(byCat[1], 320, 154, 1, checked, results, 6)}
-    <!-- Tier 2: Arbeitende Menschen -->
-    <polygon points="138,174 502,174 554,226 86,226" class="svg-tier-b" stroke="${tokenFill(2)}" stroke-width="2"/>
+    <!-- Tier 2: Arbeitende Menschen (purple = --viz-c) -->
+    <polygon points="138,174 502,174 554,226 86,226" class="svg-tier-c" stroke="${tokenFill(2)}" stroke-width="2"/>
     <text x="320" y="194" text-anchor="middle" class="wv-cat-label">${esc(workshop.categories[2])} (${byCat[2].length})</text>
     ${tokenDots(byCat[2], 320, 212, 2, checked, results, 6)}
   </svg>`;

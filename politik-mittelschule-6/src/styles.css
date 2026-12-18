@@ -1410,8 +1410,8 @@ article[data-lb] .panel {
   fill: var(--viz-a-soft);
   opacity: 0.9;
 }
-.svg-venn-c {
-  fill: var(--viz-c-soft);
+.svg-venn-b {
+  fill: var(--viz-b-soft);
   opacity: 0.9;
 }
 .svg-venn-outline-a {
@@ -1420,15 +1420,15 @@ article[data-lb] .panel {
   stroke-width: 2;
   opacity: 0.7;
 }
-.svg-venn-outline-c {
+.svg-venn-outline-b {
   fill: transparent;
-  stroke: var(--viz-c);
+  stroke: var(--viz-b);
   stroke-width: 2;
   opacity: 0.7;
 }
 .svg-venn-overlap {
-  fill: var(--viz-b-soft);
-  stroke: var(--viz-b);
+  fill: var(--viz-c-soft);
+  stroke: var(--viz-c);
   stroke-width: 2.2;
   opacity: 0.95;
 }
@@ -1535,30 +1535,43 @@ article[data-lb] .panel {
   opacity: 1;
 }
 .svg-part:focus-visible {
-  outline: none;
+  outline: 2.5px solid var(--accent);
+  outline-offset: 2px;
 }
 .svg-part.is-active .svg-zone-card,
-.svg-part:focus-visible .svg-zone-card {
-  stroke-width: 3;
+.svg-part:focus-visible .svg-zone-card,
+.svg-part:focus-visible .svg-venn-outline-a,
+.svg-part:focus-visible .svg-venn-outline-b,
+.svg-part:focus-visible .svg-venn-overlap,
+.svg-part:focus-visible .svg-tier-a,
+.svg-part:focus-visible .svg-tier-b,
+.svg-part:focus-visible .svg-tier-c {
+  stroke-width: 3.2;
 }
 .svg-part.tone-a.is-active .svg-zone-card,
 .svg-part.tone-a:focus-visible .svg-zone-card,
 .svg-part.tone-a.is-active .svg-venn-outline-a,
-.svg-part.tone-a.is-active .svg-tier-a {
+.svg-part.tone-a:focus-visible .svg-venn-outline-a,
+.svg-part.tone-a.is-active .svg-tier-a,
+.svg-part.tone-a:focus-visible .svg-tier-a {
   stroke: var(--viz-a);
   stroke-width: 3.2;
 }
 .svg-part.tone-b.is-active .svg-zone-card,
 .svg-part.tone-b:focus-visible .svg-zone-card,
-.svg-part.tone-b.is-active .svg-venn-overlap,
-.svg-part.tone-b.is-active .svg-tier-b {
+.svg-part.tone-b.is-active .svg-venn-outline-b,
+.svg-part.tone-b:focus-visible .svg-venn-outline-b,
+.svg-part.tone-b.is-active .svg-tier-b,
+.svg-part.tone-b:focus-visible .svg-tier-b {
   stroke: var(--viz-b);
   stroke-width: 3.2;
 }
 .svg-part.tone-c.is-active .svg-zone-card,
 .svg-part.tone-c:focus-visible .svg-zone-card,
-.svg-part.tone-c.is-active .svg-venn-outline-c,
-.svg-part.tone-c.is-active .svg-tier-c {
+.svg-part.tone-c.is-active .svg-venn-overlap,
+.svg-part.tone-c:focus-visible .svg-venn-overlap,
+.svg-part.tone-c.is-active .svg-tier-c,
+.svg-part.tone-c:focus-visible .svg-tier-c {
   stroke: var(--viz-c);
   stroke-width: 3.2;
 }

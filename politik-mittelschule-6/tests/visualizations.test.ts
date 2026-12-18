@@ -37,7 +37,7 @@ describe("Interactive inline SVG diagrams", () => {
     const initial = renderFigure(figId, 0);
     expect(initial).toContain('<svg class="figure-svg"');
     expect(initial).toContain('viewBox="0 0 720 ');
-    expect(initial).toContain('role="img"');
+    expect(initial).toContain('role="group"');
     expect(initial).toContain("aria-label=");
     expect(initial).toContain('data-figure-detail="');
     expect(initial).not.toMatch(/https?:\/\//i);
@@ -49,6 +49,17 @@ describe("Interactive inline SVG diagrams", () => {
     const hotspotMatches = initial.match(/<g class="svg-part/g) ?? [];
     expect(buttonMatches).toHaveLength(fig.items.length);
     expect(hotspotMatches).toHaveLength(fig.items.length);
+
+    // Every numbered hotspot badge matches its tab color (0 -> tone-a, 1 -> tone-b, 2 -> tone-c)
+    for (let i = 0; i < fig.items.length; i++) {
+      const tone = i === 0 ? "a" : i === 1 ? "b" : "c";
+      expect(initial).toContain(
+        `class="svg-part tone-${tone}${i === 0 ? " is-active" : ""}" data-figure-part="${figId}:${i}"`,
+      );
+      expect(initial).toContain(
+        `class="figure-tab tone-${tone}" data-figure-part="${figId}:${i}"`,
+      );
+    }
 
     for (let i = 0; i < fig.items.length; i++) {
       const html = renderFigure(figId, i);
@@ -109,9 +120,11 @@ describe("Live workshop SVG visualizations and balance", () => {
     expect(
       renderWorkshopViz(macht.id, macht.workshop, [0, 0, -1, -1, -1, -1], false),
     ).toContain("Live-Waage");
-    expect(
-      renderWorkshopViz(staende.id, staende.workshop, [0, 1, 2, -1, -1, -1], false),
-    ).toContain("Drei-Stände-Modell");
+    const pyramid = renderWorkshopViz(staende.id, staende.workshop, [0, 1, 2, -1, -1, -1], false);
+    expect(pyramid).toContain("Drei-Stände-Modell");
+    expect(pyramid).toContain('class="svg-tier-a" stroke="var(--viz-a)"');
+    expect(pyramid).toContain('class="svg-tier-b" stroke="var(--viz-b)"');
+    expect(pyramid).toContain('class="svg-tier-c" stroke="var(--viz-c)"');
   });
 });
 
@@ -155,7 +168,16 @@ describe("Privacy notice, reset behavior and conventions", () => {
   });
 
   it("follows German number formatting and keeps curated cell distractors complete", () => {
-    const text = JSON.stringify({ LESSONS, TERMS });
+    const text = JSON.stringify({
+      LESSONS,
+      TERMS,
+      FIGURES: Object.values(FIGURES).map((fig) => ({
+        title: fig.title,
+        caption: fig.caption,
+        ariaLabel: fig.ariaLabel,
+        items: fig.items,
+      })),
+    });
     expect(text.match(/\d\.\d/g)).toBeNull();
     expect(text.match(/\s-\d/g)).toBeNull();
 

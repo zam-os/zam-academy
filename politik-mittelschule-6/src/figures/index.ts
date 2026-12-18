@@ -66,7 +66,7 @@ export const FIGURES: Record<string, FigureDef> = {
           "Ein großer Saal diente für Empfänge, Beratungen und politische Gespräche mit Abgesandten.",
       },
     ],
-    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 278" role="img" aria-label="${esc(FIGURES.burg.ariaLabel)}">
+    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 278" role="group" aria-label="${esc(FIGURES.burg.ariaLabel)}">
       <rect x="0" y="0" width="720" height="278" rx="14" class="svg-sky"/>
       <path d="M0 218 Q180 198 360 210 T720 202 L720 278 L0 278 Z" class="svg-hill"/>
       <path d="M0 238 Q220 226 420 236 T720 230 L720 278 L0 278 Z" class="svg-ground"/>
@@ -184,7 +184,7 @@ export const FIGURES: Record<string, FigureDef> = {
           "In der Schreibstube (Skriptorium) wurden Texte von Hand abgeschrieben und verziert. In der Bibliothek blieben sie erhalten.",
       },
     ],
-    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 278" role="img" aria-label="${esc(FIGURES.kloster.ariaLabel)}">
+    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 278" role="group" aria-label="${esc(FIGURES.kloster.ariaLabel)}">
       <rect x="0" y="0" width="720" height="278" rx="14" class="svg-sky"/>
       <rect x="0" y="218" width="720" height="60" class="svg-ground"/>
       <!-- Shared cloister rhythm band -->
@@ -280,9 +280,17 @@ export const FIGURES: Record<string, FigureDef> = {
     caption:
       "Die Rechte hingen von Ort und Zeit ab. Das Schnittmengen-Bild zeigt typische Aufgaben und mögliche Überschneidungen.",
     ariaLabel:
-      "Überschneidungsdiagramm: links weltliche Aufgaben eines Herzogs, rechts geistliche Aufgaben eines Abtes, in der Mitte gemeinsame Möglichkeiten wie Landbesitz und Abgaben.",
+      "Überschneidungsdiagramm: links geistliche Aufgaben eines Abtes oder einer Äbtissin, rechts weltliche Aufgaben eines Herzogs, in der Mitte gemeinsame Möglichkeiten wie Landbesitz und Abgaben.",
     layout: "venn",
     items: [
+      {
+        id: "abt",
+        label: "Abt / Äbtissin · geistlich",
+        shortLabel: "Abt · geistlich",
+        description: "Das Gebet und das Zusammenleben nach der Ordensregel leiten.",
+        detail:
+          "Geistliche Macht beruhte auf einem kirchlichen Amt: Gottesdienst, Ordensregel und Leitung der klösterlichen Gemeinschaft.",
+      },
       {
         id: "herzog",
         label: "Herzog · weltlich",
@@ -299,45 +307,37 @@ export const FIGURES: Record<string, FigureDef> = {
         detail:
           "Ein Kloster konnte Grundherr sein. Manche Äbte hatten für bestimmte Streitfälle im Dorf auch ein zugestandenes Gerichtsrecht (in Bayern z. B. eine Hofmark).",
       },
-      {
-        id: "abt",
-        label: "Abt · geistlich",
-        shortLabel: "Abt · geistlich",
-        description: "Das Gebet und das Zusammenleben nach der Ordensregel leiten.",
-        detail:
-          "Geistliche Macht beruhte auf einem kirchlichen Amt: Gottesdienst, Ordensregel und Leitung der klösterlichen Gemeinschaft.",
-      },
     ],
-    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 286" role="img" aria-label="${esc(FIGURES.macht.ariaLabel)}">
+    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 286" role="group" aria-label="${esc(FIGURES.macht.ariaLabel)}">
       <rect x="0" y="0" width="720" height="286" rx="14" class="svg-sky"/>
       <!-- Soft Venn stadium capsules backdrop -->
       <rect x="44" y="42" width="386" height="182" rx="91" class="svg-venn-a"/>
-      <rect x="290" y="42" width="386" height="182" rx="91" class="svg-venn-c"/>
+      <rect x="290" y="42" width="386" height="182" rx="91" class="svg-venn-b"/>
 
-      <!-- Zone 1: Herzog (left non-overlap) -->
-      <g ${hotspotAttrs("macht", 0, sel, "1. Herzog · weltlich: Ein Gebiet verwalten, ein Gericht einsetzen.", "tone-a")}>
+      <!-- Zone 1: Abt / Äbtissin (left non-overlap, blue = geistlich, matches scale) -->
+      <g ${hotspotAttrs("macht", 0, sel, "1. Abt · geistlich: Das Gebet und das Zusammenleben nach der Ordensregel leiten.", "tone-a")}>
         <rect x="44" y="42" width="386" height="182" rx="91" class="svg-venn-outline-a"/>
         ${renderBadge(166, 70, 1, "var(--viz-a)")}
-        <text x="166" y="114" text-anchor="middle" class="svg-label">Herzog</text>
-        <text x="166" y="133" text-anchor="middle" class="svg-sub-strong">weltliches Amt</text>
-        <text x="166" y="159" text-anchor="middle" class="svg-sub">· Gebiet verwalten</text>
-        <text x="166" y="178" text-anchor="middle" class="svg-sub">· Richter einsetzen</text>
+        <text x="166" y="114" text-anchor="middle" class="svg-label">Abt / Äbtissin</text>
+        <text x="166" y="133" text-anchor="middle" class="svg-sub-strong">geistliches Amt</text>
+        <text x="166" y="159" text-anchor="middle" class="svg-sub">· Gebet ordnen</text>
+        <text x="166" y="178" text-anchor="middle" class="svg-sub">· Ordensregel hüten</text>
       </g>
 
-      <!-- Zone 3: Abt (right non-overlap) -->
-      <g ${hotspotAttrs("macht", 2, sel, "3. Abt · geistlich: Das Gebet und das Zusammenleben nach der Ordensregel leiten.", "tone-c")}>
-        <rect x="290" y="42" width="386" height="182" rx="91" class="svg-venn-outline-c"/>
-        ${renderBadge(554, 70, 3, "var(--viz-c)")}
-        <text x="554" y="114" text-anchor="middle" class="svg-label">Abt / Äbtissin</text>
-        <text x="554" y="133" text-anchor="middle" class="svg-sub-strong">geistliches Amt</text>
-        <text x="554" y="159" text-anchor="middle" class="svg-sub">· Gebet ordnen</text>
-        <text x="554" y="178" text-anchor="middle" class="svg-sub">· Ordensregel hüten</text>
+      <!-- Zone 2: Herzog (right non-overlap, orange = weltlich, matches scale) -->
+      <g ${hotspotAttrs("macht", 1, sel, "2. Herzog · weltlich: Ein Gebiet verwalten, ein Gericht einsetzen.", "tone-b")}>
+        <rect x="290" y="42" width="386" height="182" rx="91" class="svg-venn-outline-b"/>
+        ${renderBadge(554, 70, 2, "var(--viz-b)")}
+        <text x="554" y="114" text-anchor="middle" class="svg-label">Herzog</text>
+        <text x="554" y="133" text-anchor="middle" class="svg-sub-strong">weltliches Amt</text>
+        <text x="554" y="159" text-anchor="middle" class="svg-sub">· Gebiet verwalten</text>
+        <text x="554" y="178" text-anchor="middle" class="svg-sub">· Richter einsetzen</text>
       </g>
 
-      <!-- Zone 2: Overlap zone drawn on top for crisp visual contrast & easy click -->
-      <g ${hotspotAttrs("macht", 1, sel, "2. Gemeinsame Möglichkeit: Land besitzen, Abgaben erhalten, je nach Recht auch Gericht.", "tone-b")}>
+      <!-- Zone 3: Overlap zone drawn on top for crisp visual contrast & easy click -->
+      <g ${hotspotAttrs("macht", 2, sel, "3. Gemeinsame Möglichkeit: Land besitzen, Abgaben erhalten, je nach Recht auch Gericht.", "tone-c")}>
         <rect x="290" y="42" width="140" height="182" rx="46" class="svg-venn-overlap"/>
-        ${renderBadge(360, 70, 2, "var(--viz-b)")}
+        ${renderBadge(360, 70, 3, "var(--viz-c)")}
         <text x="360" y="114" text-anchor="middle" class="svg-label">Beide</text>
         <text x="360" y="132" text-anchor="middle" class="svg-sub-strong">möglich:</text>
         <text x="360" y="154" text-anchor="middle" class="svg-sub">Land besitzen</text>
@@ -345,7 +345,7 @@ export const FIGURES: Record<string, FigureDef> = {
         <text x="360" y="190" text-anchor="middle" class="svg-sub">z. T. Dorfgericht</text>
       </g>
 
-      <rect x="112" y="249" width="496" height="26" rx="13" class="svg-pill-bg"/>
+      <rect x="44" y="249" width="632" height="26" rx="13" class="svg-pill-bg"/>
       <text x="360" y="266" text-anchor="middle" class="svg-note">Der Titel allein verrät nicht alle Rechte – entscheidend sind Ort, Zeit und zugestandenes Recht.</text>
     </svg>`,
   },
@@ -383,7 +383,7 @@ export const FIGURES: Record<string, FigureDef> = {
           "Lehrlinge schauten zu, übten an echten Werkstücken und bekamen Rückmeldung von einer Meisterin oder einem Meister.",
       },
     ],
-    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 278" role="img" aria-label="${esc(FIGURES.bildung.ariaLabel)}">
+    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 278" role="group" aria-label="${esc(FIGURES.bildung.ariaLabel)}">
       <rect x="0" y="0" width="720" height="278" rx="14" class="svg-sky"/>
       <rect x="0" y="220" width="720" height="58" class="svg-ground"/>
 
@@ -436,7 +436,7 @@ export const FIGURES: Record<string, FigureDef> = {
         <text x="579" y="210" text-anchor="middle" class="svg-sub">mit Meisterin / Meister</text>
       </g>
 
-      <rect x="112" y="242" width="496" height="24" rx="12" class="svg-pill-bg"/>
+      <rect x="44" y="242" width="632" height="24" rx="12" class="svg-pill-bg"/>
       <text x="360" y="258" text-anchor="middle" class="svg-note">Gemeinsam: Zuschauen, üben, Rückmeldung · Aber: keine allgemeine Schulpflicht wie heute.</text>
     </svg>`,
   },
@@ -446,7 +446,7 @@ export const FIGURES: Record<string, FigureDef> = {
     caption:
       "Klerus und Adel stehen oben, weil sie oft mehr Rechte und Einfluss hatten. Das Modell nennt keine genauen Bevölkerungszahlen.",
     ariaLabel:
-      "Dreistufiges Rangmodell der Ständegesellschaft: oben Klerus, in der Mitte Adel, unten die große Mehrheit der arbeitenden Menschen. Links steigt Einfluss und Recht, rechts wächst die Gruppengröße ohne exakte Statistik.",
+      "Dreistufiges Modell der Ständegesellschaft: 1. Stand Klerus, 2. Stand Adel, 3. Stand arbeitende Menschen. Links steht die Reihenfolge im Modell, rechts wächst die Gruppengröße ohne exakte Statistik.",
     layout: "hierarchy",
     items: [
       {
@@ -474,48 +474,50 @@ export const FIGURES: Record<string, FigureDef> = {
           "Diese weitaus größte Gruppe ernährte und versorgte die Gesellschaft. Vermögen und Einfluss konnten aber stark schwanken – eine reiche Kaufmannsfamilie lebte anders als ein unfreier Bauernhof.",
       },
     ],
-    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 296" role="img" aria-label="${esc(FIGURES.staende.ariaLabel)}">
+    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 296" role="group" aria-label="${esc(FIGURES.staende.ariaLabel)}">
       <rect x="0" y="0" width="720" height="296" rx="14" class="svg-sky"/>
 
-      <!-- Left axis: Rechte & Einfluss (up) -->
+      <!-- Left axis: Reihenfolge im Modell (ohne starre Rechtsrangfolge Klerus > Adel) -->
       <g class="svg-axis" aria-hidden="true">
-        <line x1="82" y1="226" x2="82" y2="54" class="svg-stroke-accent" stroke-width="2.6"/>
-        <path d="M75 64 L82 48 L89 64 Z" class="svg-accent-fill"/>
-        <text x="64" y="128" text-anchor="middle" transform="rotate(-90 64 128)" class="svg-axis-text">Mehr Einfluss &amp; Rechte (Modell)</text>
+        <line x1="82" y1="54" x2="82" y2="226" class="svg-stroke-muted" stroke-width="2.2" stroke-dasharray="4 4"/>
+        <circle cx="82" cy="65" r="3.5" class="svg-muted-fill"/>
+        <circle cx="82" cy="135" r="3.5" class="svg-muted-fill"/>
+        <circle cx="82" cy="206" r="3.5" class="svg-muted-fill"/>
+        <text x="64" y="138" text-anchor="middle" transform="rotate(-90 64 138)" class="svg-axis-text">Reihenfolge im Modell (1. bis 3. Stand)</text>
       </g>
 
       <!-- Right axis: Gruppengröße (down) -->
       <g class="svg-axis" aria-hidden="true">
-        <line x1="638" y1="54" x2="638" y2="226" class="svg-stroke-b" stroke-width="2.6"/>
-        <path d="M631 216 L638 232 L645 216 Z" class="svg-person-b"/>
+        <line x1="638" y1="54" x2="638" y2="226" class="svg-stroke-c" stroke-width="2.6"/>
+        <path d="M631 216 L638 232 L645 216 Z" class="svg-person-c"/>
         <text x="658" y="140" text-anchor="middle" transform="rotate(90 658 140)" class="svg-axis-text">Mehr Menschen (ohne genaue Zahl)</text>
       </g>
 
       <!-- Tier 1: Klerus (narrow top trapezoid) -->
-      <g ${hotspotAttrs("staende", 0, sel, "1. Klerus · beten: Priester, Mönche, Nonnen, Äbtissinnen.", "tone-c")}>
-        <polygon points="242,34 478,34 504,96 216,96" class="svg-tier-c"/>
-        ${renderBadge(204, 65, 1, "var(--viz-c)")}
+      <g ${hotspotAttrs("staende", 0, sel, "1. Klerus · beten: Priester, Mönche, Nonnen, Äbtissinnen.", "tone-a")}>
+        <polygon points="242,34 478,34 504,96 216,96" class="svg-tier-a"/>
+        ${renderBadge(204, 65, 1, "var(--viz-a)")}
         <text x="360" y="61" text-anchor="middle" class="svg-label">Klerus · beten</text>
         <text x="360" y="80" text-anchor="middle" class="svg-sub">Priester, Äbtissinnen, Mönche</text>
       </g>
 
       <!-- Tier 2: Adel (middle trapezoid) -->
-      <g ${hotspotAttrs("staende", 1, sel, "2. Adel · schützen und herrschen: Grafen und Herzoginnen.", "tone-a")}>
-        <polygon points="212,104 508,104 544,166 176,166" class="svg-tier-a"/>
-        ${renderBadge(166, 135, 2, "var(--viz-a)")}
+      <g ${hotspotAttrs("staende", 1, sel, "2. Adel · schützen und herrschen: Grafen und Herzoginnen.", "tone-b")}>
+        <polygon points="212,104 508,104 544,166 176,166" class="svg-tier-b"/>
+        ${renderBadge(166, 135, 2, "var(--viz-b)")}
         <text x="360" y="131" text-anchor="middle" class="svg-label">Adel · schützen &amp; herrschen</text>
         <text x="360" y="150" text-anchor="middle" class="svg-sub">Grafen, Herzoginnen, Ritter</text>
       </g>
 
       <!-- Tier 3: Arbeitende Menschen (wide bottom trapezoid) -->
-      <g ${hotspotAttrs("staende", 2, sel, "3. Arbeitende Menschen · versorgen: Bauern, Handwerker und Kaufleute.", "tone-b")}>
-        <polygon points="170,174 550,174 598,238 122,238" class="svg-tier-b"/>
-        ${renderBadge(118, 206, 3, "var(--viz-b)")}
+      <g ${hotspotAttrs("staende", 2, sel, "3. Arbeitende Menschen · versorgen: Bauern, Handwerker und Kaufleute.", "tone-c")}>
+        <polygon points="170,174 550,174 598,238 122,238" class="svg-tier-c"/>
+        ${renderBadge(118, 206, 3, "var(--viz-c)")}
         <text x="360" y="201" text-anchor="middle" class="svg-label">Arbeitende Menschen · versorgen</text>
         <text x="360" y="221" text-anchor="middle" class="svg-sub">Bauern · Handwerker · Kaufleute</text>
       </g>
 
-      <rect x="82" y="256" width="556" height="26" rx="13" class="svg-pill-bg"/>
+      <rect x="44" y="256" width="632" height="26" rx="13" class="svg-pill-bg"/>
       <text x="360" y="273" text-anchor="middle" class="svg-note">Rangmodell, keine exakte Statistik – ein Kloster oder reicher Handel konnte Übergänge schaffen.</text>
     </svg>`,
   },
@@ -553,7 +555,7 @@ export const FIGURES: Record<string, FigureDef> = {
           "Handwerker verarbeiteten Rohstoffe in Werkstätten zu fertigen Gütern. In vielen Städten regelten Zünfte Ausbildung und Zugang.",
       },
     ],
-    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 268" role="img" aria-label="${esc(FIGURES["stadt-land"].ariaLabel)}">
+    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 268" role="group" aria-label="${esc(FIGURES["stadt-land"].ariaLabel)}">
       <rect x="0" y="0" width="720" height="268" rx="14" class="svg-sky"/>
 
       <!-- Return arrow connecting town back to countryside (behind cards) -->
@@ -565,20 +567,20 @@ export const FIGURES: Record<string, FigureDef> = {
       </g>
 
       <!-- Station 1: Dorf -->
-      <g ${hotspotAttrs("stadt-land", 0, sel, "1. Dorf · Landwirtschaft: Eine Bauernfamilie erntet Korn.", "tone-b")}>
+      <g ${hotspotAttrs("stadt-land", 0, sel, "1. Dorf · Landwirtschaft: Eine Bauernfamilie erntet Korn.", "tone-a")}>
         <rect x="28" y="34" width="174" height="162" rx="12" class="svg-zone-card"/>
         <!-- Field stripes + wheat -->
         <rect x="46" y="104" width="138" height="34" rx="6" class="svg-garden-bg"/>
         <path d="M64 132 V102 M78 132 V98 M92 132 V102" class="svg-stroke-gold" stroke-width="2.4" stroke-linecap="round"/>
         <path d="M126 118 L148 98 L170 118 V136 H126 Z" class="svg-wood-soft"/>
         <path d="M121 120 L148 95 L175 120" class="svg-roof" stroke-width="3" fill="none"/>
-        ${renderBadge(52, 58, 1, "var(--viz-b)")}
+        ${renderBadge(52, 58, 1, "var(--viz-a)")}
         <text x="115" y="164" text-anchor="middle" class="svg-label">Dorf</text>
         <text x="115" y="182" text-anchor="middle" class="svg-sub">Korn ernten (z. T. Abgabe)</text>
       </g>
 
       <!-- Station 2: Markt -->
-      <g ${hotspotAttrs("stadt-land", 1, sel, "2. Markt · Handel: Ein Händler vermittelt Ware an Käufer.", "tone-a")}>
+      <g ${hotspotAttrs("stadt-land", 1, sel, "2. Markt · Handel: Ein Händler vermittelt Ware an Käufer.", "tone-b")}>
         <rect x="273" y="34" width="174" height="162" rx="12" class="svg-zone-card"/>
         <!-- Market stall canopy -->
         <path d="M300 92 H420 L414 74 H306 Z" class="svg-banner"/>
@@ -592,7 +594,7 @@ export const FIGURES: Record<string, FigureDef> = {
         <circle cx="384" cy="107" r="5" class="svg-gold-fill"/>
         <rect x="319" y="124" width="22" height="18" rx="6" class="svg-sack"/>
         <rect x="379" y="124" width="22" height="18" rx="6" class="svg-paper"/>
-        ${renderBadge(297, 58, 2, "var(--viz-a)")}
+        ${renderBadge(297, 58, 2, "var(--viz-b)")}
         <text x="360" y="164" text-anchor="middle" class="svg-label">Markt</text>
         <text x="360" y="182" text-anchor="middle" class="svg-sub">Waren handeln &amp; tauschen</text>
       </g>
@@ -662,7 +664,7 @@ export const FIGURES: Record<string, FigureDef> = {
           "Wichtige Unterscheidung: Eine schlechte Busverbindung ist eine praktische Hürde – kein rechtliches Verbot, den Beruf zu wählen.",
       },
     ],
-    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 286" role="img" aria-label="${esc(FIGURES.freiheit.ariaLabel)}">
+    renderSvg: (sel) => `<svg class="figure-svg" viewBox="0 0 720 286" role="group" aria-label="${esc(FIGURES.freiheit.ariaLabel)}">
       <rect x="0" y="0" width="720" height="286" rx="14" class="svg-sky"/>
 
       <!-- Connectors between the 3 cards -->
@@ -671,13 +673,13 @@ export const FIGURES: Record<string, FigureDef> = {
         <path d="M254 119 L268 126 L254 133 Z" class="svg-accent-fill"/>
         <text x="239" y="114" text-anchor="middle" class="svg-mini">Wandel</text>
 
-        <line x1="454" y1="126" x2="500" y2="126" class="svg-stroke-b" stroke-width="2.6" stroke-dasharray="5 4"/>
-        <path d="M492 119 L506 126 L492 133 Z" class="svg-person-b"/>
+        <line x1="454" y1="126" x2="500" y2="126" class="svg-stroke-c" stroke-width="2.6" stroke-dasharray="5 4"/>
+        <path d="M492 119 L506 126 L492 133 Z" class="svg-person-c"/>
         <text x="478" y="114" text-anchor="middle" class="svg-mini">Praxis</text>
       </g>
 
       <!-- Card 1: Abhängiger Hof -->
-      <g ${hotspotAttrs("freiheit", 0, sel, "1. Damals auf einem abhängigen Hof: Pflichten erschweren den Wechsel.", "tone-c")}>
+      <g ${hotspotAttrs("freiheit", 0, sel, "1. Damals auf einem abhängigen Hof: Pflichten erschweren den Wechsel.", "tone-a")}>
         <rect x="34" y="34" width="182" height="190" rx="12" class="svg-zone-card"/>
         <!-- Wooden boundary fence / locked gate -->
         <rect x="76" y="72" width="12" height="58" rx="3" class="svg-wood"/>
@@ -686,15 +688,15 @@ export const FIGURES: Record<string, FigureDef> = {
         <rect x="166" y="72" width="12" height="58" rx="3" class="svg-wood"/>
         <rect x="68" y="84" width="116" height="9" rx="3" class="svg-wood-soft"/>
         <rect x="68" y="108" width="116" height="9" rx="3" class="svg-wood-soft"/>
-        ${renderBadge(58, 58, 1, "var(--viz-c)")}
+        ${renderBadge(58, 58, 1, "var(--viz-a)")}
         <text x="125" y="156" text-anchor="middle" class="svg-label">Abhängiger Hof</text>
         <text x="125" y="175" text-anchor="middle" class="svg-sub">Herkunft &amp; Pflichten</text>
         <text x="125" y="191" text-anchor="middle" class="svg-sub">schränken Wechsel ein</text>
-        <text x="125" y="211" text-anchor="middle" class="svg-tag-c">damals (Mittelalter)</text>
+        <text x="125" y="211" text-anchor="middle" class="svg-tag-a">damals (Mittelalter)</text>
       </g>
 
       <!-- Card 2: Grundrecht auf dem Papier -->
-      <g ${hotspotAttrs("freiheit", 1, sel, "2. Grundrecht heute: Gleichheit, Glaubensfreiheit und freie Berufswahl für Deutsche.", "tone-a")}>
+      <g ${hotspotAttrs("freiheit", 1, sel, "2. Grundrecht heute: Gleichheit, Glaubensfreiheit und freie Berufswahl für Deutsche.", "tone-b")}>
         <rect x="270" y="34" width="182" height="190" rx="12" class="svg-zone-card"/>
         <!-- Constitutional scroll GG + checkmark -->
         <rect x="322" y="64" width="76" height="68" rx="8" class="svg-paper"/>
@@ -704,15 +706,15 @@ export const FIGURES: Record<string, FigureDef> = {
         <text x="360" y="79" text-anchor="middle" class="svg-serif-letter-sm">GG</text>
         <circle cx="394" cy="122" r="14" class="svg-ok-fill"/>
         <path d="M388 122 L392.5 126.5 L401 117.5" class="svg-ok-check" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-        ${renderBadge(294, 58, 2, "var(--viz-a)")}
+        ${renderBadge(294, 58, 2, "var(--viz-b)")}
         <text x="361" y="156" text-anchor="middle" class="svg-label">Grundrecht</text>
         <text x="361" y="175" text-anchor="middle" class="svg-sub">Art. 3 · Art. 4 · Art. 12</text>
         <text x="361" y="191" text-anchor="middle" class="svg-sub">Recht auf dem Papier</text>
-        <text x="361" y="211" text-anchor="middle" class="svg-tag-a">heute · geschützt</text>
+        <text x="361" y="211" text-anchor="middle" class="svg-tag-b">heute · geschützt</text>
       </g>
 
       <!-- Card 3: Praktische Hürde im Alltag -->
-      <g ${hotspotAttrs("freiheit", 2, sel, "3. Alltag heute: Ausbildungsvoraussetzungen oder schlechte Busverbindung als praktische Hürde.", "tone-b")}>
+      <g ${hotspotAttrs("freiheit", 2, sel, "3. Alltag heute: Ausbildungsvoraussetzungen oder schlechte Busverbindung als praktische Hürde.", "tone-c")}>
         <rect x="506" y="34" width="180" height="190" rx="12" class="svg-zone-card"/>
         <!-- Track + hurdle barrier -->
         <line x1="534" y1="126" x2="660" y2="126" class="svg-stroke-muted" stroke-width="2.5"/>
@@ -727,14 +729,14 @@ export const FIGURES: Record<string, FigureDef> = {
         <rect x="624" y="76" width="28" height="34" rx="3" class="svg-paper"/>
         <line x1="630" y1="86" x2="646" y2="86" class="svg-stroke-muted" stroke-width="1.6"/>
         <line x1="630" y1="94" x2="646" y2="94" class="svg-stroke-muted" stroke-width="1.6"/>
-        ${renderBadge(530, 58, 3, "var(--viz-b)")}
+        ${renderBadge(530, 58, 3, "var(--viz-c)")}
         <text x="596" y="156" text-anchor="middle" class="svg-label">Alltag &amp; Hürden</text>
         <text x="596" y="175" text-anchor="middle" class="svg-sub">Ausbildung, Busweg,</text>
         <text x="596" y="191" text-anchor="middle" class="svg-sub">Zeit &amp; Geld</text>
-        <text x="596" y="211" text-anchor="middle" class="svg-tag-b">Hürde ≠ Verbot</text>
+        <text x="596" y="211" text-anchor="middle" class="svg-tag-c">Hürde ≠ Verbot</text>
       </g>
 
-      <rect x="114" y="246" width="492" height="24" rx="12" class="svg-pill-bg"/>
+      <rect x="44" y="246" width="632" height="24" rx="12" class="svg-pill-bg"/>
       <text x="360" y="262" text-anchor="middle" class="svg-note">Frage beim Prüfen immer: Fehlt ein Recht – oder erschwert etwas die praktische Nutzung?</text>
     </svg>`,
   },
