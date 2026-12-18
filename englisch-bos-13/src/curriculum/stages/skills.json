@@ -550,7 +550,7 @@
 			"Steuere dein Register situativ: In einer Podiumsrunde oder einem Bewerbungsgespräch nutzt du präzise Übergänge (From an economic perspective, That raises a related point), im informellen Austausch direkte, aber klare Formulierungen.",
 			"Nutze Erfahrungen aus deiner Ausbildung oder einem Betrieb, den du kennst. Beispiel für eine Frühschicht: “On the rota, the shift starts at six. The first bus arrives at ten past. How would a cheaper ticket help?” Gib deinem Gegenüber Zeit für eine Rückfrage."
 		],
-		"material": "Prompt card for a spontaneous two-minute response at a youth forum: Your town is debating whether to make local public transport free for all residents by raising municipal parking fees. A business owner fears fewer shoppers in the centre, while apprentices argue that high bus fares limit job mobility. Respond spontaneously as a student representative: state your position clearly, weigh both interests and suggest a practical compromise.",
+		"material": "Prompt card for a spontaneous 90-second response at a youth forum: Your town is debating whether to make local public transport free for all residents by raising municipal parking fees. A business owner fears fewer shoppers in the centre, while apprentices argue that high bus fares limit job mobility. Respond spontaneously as a student representative: state your position clearly, weigh both interests and suggest a practical compromise.",
 		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
 		"materialLanguage": "en",
 		"quiz": {
@@ -585,8 +585,8 @@
 		"tasks": {
 			"1": {
 				"language": "en",
-				"prompt": "Speak aloud for 90 seconds on the youth-forum prompt and write down your key speaking notes (stance, example, compromise).",
-				"model": "Stance: Affordable transit is essential for apprentices and students who cannot afford a car. Weighing interests: Local shop owners understandably worry about sudden parking increases driving away rural customers. Example and compromise: Instead of a sharp overnight fee hike, the town could run a twelve-month pilot offering free off-peak buses funded by modest central parking charges while keeping short-stay delivery bays free. Closing question: Could we compare shop visits and passenger numbers after six months?",
+				"prompt": "Speak for 90 seconds at the youth forum. Write down brief notes on your stance, an example that weighs both interests and a compromise the town could test.",
+				"model": "Stance — cheaper bus travel for apprentices.\nExample — high fares limit access to jobs, but higher parking charges could mean fewer shoppers in the centre.\nCompromise — trial free apprentice passes with a small parking fee increase, then compare passenger numbers and shop visits after six months.",
 				"criteria": [
 					"Eine klare Position für das Jugendforum ist direkt zu Beginn formuliert.",
 					"Beide Interessen (Handel und Auszubildende) werden differenziert abgewogen.",
@@ -629,12 +629,12 @@
 			"goals": [
 				{
 					"answer": "weigh",
-					"label": "Which step shows you understood the shop owners’ fear about rural customers?",
+					"label": "Which step balances the risk of fewer shoppers in the centre against the cost of commuting for apprentices?",
 					"explanation": "Das faire Aufgreifen von Gegeninteressen verhindert einseitige Monologe."
 				},
 				{
 					"answer": "bridge",
-					"label": "Which step introduces the twelve-month pilot with measurable footfall data?",
+					"label": "Which step turns the two concerns into a proposal the town could test?",
 					"explanation": "Der praxisnahe Vorschlag überführt den Streit in eine gemeinsame Lösung."
 				},
 				{
@@ -1010,13 +1010,13 @@
 		"materialLanguage": "en",
 		"quiz": {
 			"optionLanguage": "en",
-			"question": "Which conclusion is genuinely supported by the chart and its footnote?",
-			"answer": "Many younger adults use short videos for news even though trust in those feeds is low.",
+			"question": "What does the footnote tell you about news habits among 18-to-24-year-olds?",
+			"answer": "They use short-video feeds most often for daily news, yet fewer than a quarter trust them.",
 			"wrong": [
-				"Print newspapers are trusted more strongly than local public radio.",
+				"Exactly 19% of this age group trust short-video feeds.",
 				"Younger respondents avoid short-video feeds because they distrust their fact-checking."
 			],
-			"explanation": "Die Kombination aus Balkenwerten und Fußnote belegt genau diese Spannung zwischen Nutzung und Vertrauen."
+			"explanation": "Nur die Fußnote beschreibt die 18- bis 24-Jährigen. Sie nutzen Kurzvideo-Feeds am häufigsten für tägliche Nachrichten, doch weniger als ein Viertel von ihnen vertraut diesen Feeds. Der genaue Anteil für diese Altersgruppe bleibt offen."
 		},
 		"takeaway": "Trenne bei Karikaturen und Statistiken Beschreibung, Analyse und kritische Bewertung — und prüfe immer Fußnoten, Bezugsgrößen und fehlende Variablen.",
 		"practice": [
@@ -1081,7 +1081,7 @@
 						"id": "feeds",
 						"label": "Short-video feeds",
 						"value": 19,
-						"note": "Nur 19 % vertrauen Kurzvideo-Feeds — trotz häufigster täglicher Nutzung bei Jüngeren."
+						"note": "19 % aller 1 200 Befragten vertrauen Kurzvideo-Feeds beim Faktencheck. Wie oft die Befragten diese Feeds nutzen, zeigt der Balken nicht."
 					}
 				]
 			},
@@ -1609,7 +1609,7 @@
 			"1": {
 				"language": "en",
 				"prompt": "Mediate the German newspaper excerpt into a cohesive English briefing (110–150 words) for an international youth website interested in why southern German craft firms recruit abroad and what helps newcomers settle.",
-				"model": "Across southern Germany, a growing number of medium-sized craft businesses are actively recruiting skilled workers and apprentices from abroad because a large wave of experienced master craftspeople is approaching retirement over the coming decade. However, employers report two major practical obstacles that frequently deter qualified applicants: lengthy procedures for having foreign vocational qualifications formally recognised and an acute shortage of affordable local housing. To overcome these hurdles and retain newcomers, successful regions combine municipal welcome centres with job-related German courses and workplace mentoring schemes inside the firms. According to project coordinators, one decisive lesson stands out for any community facing demographic change: skilled migration only succeeds in the long run when society treats it not merely as a temporary labour fix, but as genuine, lasting social participation.",
+				"model": "Across southern Germany, a growing number of medium-sized craft businesses are actively recruiting skilled workers and apprentices from abroad because a large wave of experienced master craftspeople is approaching retirement over the coming decade. However, employers report two major practical obstacles that frequently deter qualified applicants: lengthy procedures for having foreign vocational qualifications formally recognised and an acute shortage of affordable local housing. To overcome these hurdles and retain newcomers, successful regions combine municipal welcome centres with language courses that fit around working hours and workplace mentoring schemes inside the firms. According to project coordinators, one decisive lesson stands out for any community facing demographic change: skilled migration only succeeds in the long run when society treats it not merely as a temporary labour fix, but as genuine, lasting social participation.",
 				"criteria": [
 					"Ursache (Ruhestandswelle), beide Hürden, regionale Maßnahmen und das Fazit sind vollständig übertragen.",
 					"Deutsche Zusammensetzungen wurden natürlich ins Englische aufgelöst (keine wörtlichen Lehnübersetzungen).",

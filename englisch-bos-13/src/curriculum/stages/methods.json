@@ -272,10 +272,10 @@
 		"tasks": {
 			"1": {
 				"language": "en",
-				"prompt": "Write one proper paraphrase with an in-text reference and one concise integrated direct quote (with ellipsis or brackets only if needed) based on this fictional passage by Dr Hannah Brooks (2025, p. 14): Public libraries remain vital democratic spaces because they offer verified knowledge without commercial paywalls or algorithmic profiling.",
-				"model": "Paraphrase: According to Brooks (2025, p. 14), public libraries strengthen democracy by providing reliable information free from paywalls and data-driven profiling.\nIntegrated direct quote: Brooks (2025, p. 14) describes public libraries as “vital democratic spaces” precisely because they provide access without commercial paywalls or algorithmic profiling.",
+				"prompt": "Use the original sentence by Chen (2025, p. 22) in the practice source above. Write your own paraphrase and a second sentence that integrates a short direct quotation. Cite the source in both sentences.",
+				"model": "Paraphrase — Chen (2025, p. 22) recommends giving apprentices someone to consult if a digital tool identifies a possible problem with their work.\nIntegrated quotation — According to Chen (2025, p. 22), apprentices need “a human contact” when an automated check flags their work.",
 				"criteria": [
-					"Die Paraphrase formuliert den Gedanken eigenständig und nennt Autorin, Jahr und Seite.",
+					"Deine Paraphrase gibt den Gedanken in eigenen Worten wieder und nennt Name, Jahr und Seite.",
 					"Das integrierte Zitat kennzeichnet übernommene Wortfolgen sauber und fügt sie grammatisch glatt ein.",
 					"Die Aussage der Quelle wird inhaltlich nicht verfälscht."
 				]

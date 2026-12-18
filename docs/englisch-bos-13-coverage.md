@@ -53,7 +53,10 @@ git ls-tree -r --name-only 215ee0d tests/fixtures/curriculum | grep -Ei 'de-by-.
 git grep -Ei 'bos.*englisch|englisch.*bos' 215ee0d -- src/kernel/library/bundled-cells.ts
 ```
 
-No BOS 12 or 13 history is mapped. The new cell declares neither
+The three legacy Gymnasium English cells for grades 11–13 stay with their
+school type. Shared themes such as literature and global challenges do not
+establish an equivalent retrieval task for a BOS card. No BOS 12 or 13
+history is mapped. The new cell declares neither
 `replaces` nor `retired_items`. The [package validation script](../englisch-bos-13/scripts/validate-cell.mjs)
 checks lesson links, prerequisites, enrolment and a repeat installation in a
 temporary library.
