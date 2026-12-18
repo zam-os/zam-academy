@@ -233,6 +233,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Grade 12 Computer Science (Bavarian Gymnasium, all three courses) | [`informatik-gymnasium-12/`](informatik-gymnasium-12/) | Built by Pages on merge | `zam-academy:informatik-gymnasium-12` |
 | Grade 13 Computer Science (Bavarian Gymnasium, standard including late-starting, and advanced) | [`informatik-gymnasium-13/`](informatik-gymnasium-13/) | Built by Pages on merge | `zam-academy:informatik-gymnasium-13` |
 | Informatik 12 Berufsoberschule (LehrplanPLUS Bayern, W/IW/S/ABU/GH und T; [coverage](docs/informatik-bos-12-coverage.md)) | [`informatik-bos-12/`](informatik-bos-12/) | Built by Pages on merge | `zam-academy:informatik-bos-12` |
+| Informatik 13 Berufsoberschule (LehrplanPLUS Bayern, W/IW/S/ABU/GH and T, with a 56-hour module planner and [coverage](docs/informatik-bos-13-coverage.md)) | [`informatik-bos-13/`](informatik-bos-13/) | Built by Pages on merge | `zam-academy:informatik-bos-13` |
 | Informatik 6 Mittelschule (LehrplanPLUS Bayern) | [`informatik-mittelschule-6/`](informatik-mittelschule-6/) | Built by Pages on merge | `zam-academy:informatik-mittelschule-6` |
 | Informatik 7 Mittelschule (LehrplanPLUS Bayern, R7 and M7) | [`informatik-mittelschule-7/`](informatik-mittelschule-7/) | Built by Pages on merge | `zam-academy:informatik-mittelschule-7` |
 | Informatik 8 Mittelschule (LehrplanPLUS Bayern, R8 and M8) | [`informatik-mittelschule-8/`](informatik-mittelschule-8/) | Built by Pages on merge | `zam-academy:informatik-mittelschule-8` |
@@ -382,6 +383,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Wirtschaft 12 Berufsoberschule: cd wirtschaft-bos-12 (dev server on :5403)
 # Wirtschaft 13 Berufsoberschule: cd wirtschaft-bos-13 (dev server on :5423)
 # Informatik 12 Berufsoberschule: cd informatik-bos-12 (dev server on :5407)
+# Informatik 13 Berufsoberschule: cd informatik-bos-13 (dev server on :5428)
 # Geschichte 11 Fachoberschule: cd geschichte-fos-11 (dev server on :5367)
 # Deutsch 11 Fachoberschule: cd deutsch-fos-11 (dev server on :5368)
 # Deutsch 12 Fachoberschule: cd deutsch-fos-12 (dev server on :5406)
