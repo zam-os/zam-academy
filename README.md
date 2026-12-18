@@ -106,6 +106,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Chemie 12 Fachoberschule (LehrplanPLUS Bayern, Technik und ABU; [coverage](docs/chemie-fos-12-coverage.md)) | [`chemie-fos-12/`](chemie-fos-12/) | Built by Pages on merge | `zam-academy:chemie-fos-12` |
 | Chemie 13 Fachoberschule (LehrplanPLUS Bayern, Technik und ABU, [coverage](docs/chemie-fos-13-coverage.md)) | [`chemie-fos-13/`](chemie-fos-13/) | Built by Pages on merge | `zam-academy:chemie-fos-13` |
 | Chemie 12 Berufsoberschule (LehrplanPLUS Bayern, Technik, ABU und Gesundheit; [coverage](docs/chemie-bos-12-coverage.md)) | [`chemie-bos-12/`](chemie-bos-12/) | Built by Pages on merge | `zam-academy:chemie-bos-12` |
+| Chemie 13 Berufsoberschule (LehrplanPLUS Bayern, Technik and ABU, [coverage](docs/chemie-bos-13-coverage.md)) | [`chemie-bos-13/`](chemie-bos-13/) | Built by Pages on merge | `zam-academy:chemie-bos-13` |
 | Künstliche Intelligenz, Informatik und Technologie 11 Fachoberschule (LehrplanPLUS Bayern, gültig ab Schuljahr 2026/27) | [`kit-fos-11/`](kit-fos-11/) | Built by Pages on merge | `zam-academy:kit-fos-11` |
 | Wirtschaft 11 Fachoberschule (LehrplanPLUS Bayern, BWL gültig ab 2026/27 und VWL, Ausbildungsrichtung W) | [`wirtschaft-fos-11/`](wirtschaft-fos-11/) | Built by Pages on merge | `zam-academy:wirtschaft-fos-11` |
 | Wirtschaft 12 Fachoberschule (LehrplanPLUS Bayern, BWL gültig ab 2027/28 und VWL, Ausbildungsrichtung W; [coverage](docs/wirtschaft-fos-12-coverage.md)) | [`wirtschaft-fos-12/`](wirtschaft-fos-12/) | Built by Pages on merge | `zam-academy:wirtschaft-fos-12` |
@@ -373,6 +374,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Chemie 12 Fachoberschule: cd chemie-fos-12 (dev server on :5382)
 # Chemie 13 Fachoberschule: cd chemie-fos-13 (dev server on :5420)
 # Chemie 12 Berufsoberschule: cd chemie-bos-12 (dev server on :5397)
+# Chemie 13 Berufsoberschule: cd chemie-bos-13 (dev server on :5427)
 # KIT 11 Fachoberschule: cd kit-fos-11 (dev server on :5364)
 # Wirtschaft 11 Fachoberschule: cd wirtschaft-fos-11 (dev server on :5366)
 # Wirtschaft 12 Fachoberschule: cd wirtschaft-fos-12 (dev server on :5400)
