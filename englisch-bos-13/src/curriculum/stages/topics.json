@@ -1,0 +1,880 @@
+[
+	{
+		"id": "ebos13-topic-demographics-gender",
+		"stage": "topics",
+		"title": "Demographic change and gender issues",
+		"skill": "Demografischen Wandel und Gender issues als verknüpfte gesellschaftliche Herausforderungen anhand von Daten, Pflege- und Erwerbsstrukturen differenziert analysieren.",
+		"bindings": [
+			"5"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"un-ageing",
+			"un-gender"
+		],
+		"paragraphs": [
+			"Demografischer Wandel — steigende Lebenserwartung bei dauerhaft niedrigeren Geburtenraten — verändert Rentensysteme, Arbeitsmärkte und familiäre Pflege grundlegend. In der englischsprachigen Debatte stehen dabei Begriffe wie ageing population, dependency ratio und intergenerational fairness im Mittelpunkt.",
+			"Diese Entwicklung berührt unmittelbar Gender issues: Weltweit leisten Frauen weiterhin den weitaus größeren Teil unbezahlter Sorge- und Pflegearbeit (unpaid care work). Wenn eine älter werdende Gesellschaft mehr familiäre Pflege braucht, droht ohne verlässliche Infrastruktur eine weitere Vertiefung von Teilzeitfallen und Rentenlücken (gender pension gap).",
+			"Eine differenzierte Analyse vermeidet deshalb einfache Schuldzuweisungen an einzelne Gruppen und fragt nach strukturellen Rahmenbedingungen: Wie teilen Familien, Betriebe und Kommunen Erwerbs- und Sorgearbeit fair auf?"
+		],
+		"material": "Fictional survey in an ageing district. In 1,000 households with one woman and one man in paid work, who cut their hours to care for relatives last year? Only the woman: 42%. Only the man: 14%. Both equally: 18%. Neither: 26%. No household reported unequal cuts by both partners. In the 500 households with access to flexible shifts and local day care, 120 couples shared cuts equally. In the other 500, just 60 did. The survey did not record earnings or care needs.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which comparison does the fictional survey support?",
+			"answer": "Equal reductions were twice as common among couples with access to flexible shifts and day care.",
+			"wrong": [
+				"Flexible workplace schedules reduce the demand for eldercare in ageing districts.",
+				"Men and women already reduce paid working hours at nearly identical rates."
+			],
+			"explanation": "120 von 500 sind 24 %, 60 von 500 sind 12 %. Das Verhältnis beträgt zwei zu eins. Über die Ursache gibt die Umfrage keine Auskunft."
+		},
+		"takeaway": "Vergleiche gleich definierte Gruppen. Ein Zusammenhang zwischen Arbeitszeiten und Sorgearbeit lässt offen, welchen Einfluss Einkommen und Pflegebedarf haben.",
+		"practice": [
+			{
+				"prompt": "Looking after children or elderly relatives without pay is termed unpaid ___ work.",
+				"answers": [
+					"care"
+				],
+				"feedback": "Unpaid care work ist der zentrale Fachbegriff für unbezahlte Sorgearbeit."
+			},
+			{
+				"prompt": "Long-term part-time work due to care duties often widens the gender ___ gap in old age.",
+				"answers": [
+					"pension"
+				],
+				"feedback": "Der gender pension gap beschreibt die Einkommenslücke im Ruhestand."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "In four or five sentences, compare the three patterns of reduced working hours, explain one possible long-term consequence and evaluate the evidence for flexible shifts and day care.",
+				"model": "In this survey, only the woman cut her hours in 42 per cent of households, compared with 14 per cent in which only the man did. Both partners reduced their hours equally in 18 per cent of households. Over time, unequal reductions could widen the gender pension gap as relatives grow older. Equal cuts were twice as common among couples with flexible shifts and day care as among those without such access (24 versus 12 per cent). The survey cannot establish a cause because differences in income and care needs might also matter.",
+				"criteria": [
+					"Die Prozentwerte und der Zusammenhang zwischen Alterung und Sorgearbeit sind präzise dargestellt.",
+					"Langfristige Folgen (Karriere, Rente) werden sinnvoll abgeleitet.",
+					"Die Rolle struktureller Faktoren (Betreuung, Arbeitszeiten) wird klar herausgearbeitet."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a concise five-sentence comment proposing two concrete measures (one municipal, one workplace-based) to support intergenerational fairness without deepening gender gaps.",
+				"model": "Addressing an ageing society fairly requires sharing both financial and practical care duties across genders and generations. At the municipal level, expanding reliable neighbourhood day-care centres for older residents alongside childcare facilities prevents families from choosing between a job and a relative’s well-being. At the workplace level, paid short-term care leave and non-penalised flexible schedules for all employees encourage fathers and sons — not only women — to take on care responsibilities. Pairing public services with inclusive workplace norms strengthens labour participation today while safeguarding dignity in old age. Demographic change thus becomes a design challenge rather than an unavoidable divide.",
+				"criteria": [
+					"Je eine konkrete kommunale und betriebliche Maßnahme sind klar begründet.",
+					"Generationengerechtigkeit und Geschlechtergerechtigkeit werden produktiv verknüpft.",
+					"Das Englisch ist differenziert, kohäsiv und prüfungsangemessen."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "bars",
+				"caption": "Wer verkürzte die Arbeitszeit? Anteile aller Haushalte in %. Weitere 26 % meldeten keine Kürzung (fiktive Umfrage).",
+				"pieces": [
+					{
+						"id": "women",
+						"label": "Woman only",
+						"value": 42,
+						"note": "42 % der Haushalte melden Arbeitszeitreduktion allein bei Frauen — dreimal so häufig wie bei Männern."
+					},
+					{
+						"id": "shared",
+						"label": "Shared equally",
+						"value": 18,
+						"note": "18 % teilen die Reduktion insgesamt paritätisch — bei flexiblen Betrieben und Tagespflege ist diese Teilung doppelt so wahrscheinlich."
+					},
+					{
+						"id": "men",
+						"label": "Man only",
+						"value": 14,
+						"note": "Nur 14 % melden eine Arbeitszeitreduktion allein bei Männern."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "women",
+					"label": "Which group is three times as large as the one in which only the man cut his hours?",
+					"explanation": "42 % der Haushalte melden eine Kürzung allein bei der Frau. Das entspricht dem Dreifachen von 14 %."
+				},
+				{
+					"answer": "men",
+					"label": "Which bar shows the lowest share of solo hours reduction for care?",
+					"explanation": "Mit 14 % reduzieren Männer deutlich seltener allein ihre bezahlte Arbeitszeit."
+				},
+				{
+					"answer": "shared",
+					"label": "Which arrangement were households with flexible schedules and day-care centres twice as likely to choose?",
+					"explanation": "Im Gesamtdurchschnitt wählen 18 % die paritätische Teilung; laut Text ist sie bei flexiblen Arbeitszeiten und Tagespflege doppelt so wahrscheinlich."
+				}
+			]
+		}
+	},
+	{
+		"id": "ebos13-topic-inequality",
+		"stage": "topics",
+		"title": "Social inequality and opportunity gaps",
+		"skill": "Erscheinungsformen und Ursachen sozialer Ungleichheit (Einkommen, Vermögen, Bildung, Wohnen) analysieren und zwischen Chancengleichheit und Ergebnisgleichheit differenzieren.",
+		"bindings": [
+			"5"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"un-sdgs",
+			"gov-uk"
+		],
+		"paragraphs": [
+			"Soziale Ungleichheit (social inequality) betrifft nicht nur das monatliche Einkommen. Im gesellschaftlichen Vergleich spielen Vermögen (wealth), Bildungszugang, Gesundheit, Wohnverhältnisse und digitale Teilhabe zusammen und verstärken sich oft über Generationen.",
+			"Eine zentrale analytische Unterscheidung in englischsprachigen Debatten ist die Grenze zwischen equality of opportunity (Chancengleichheit beim Start) und equality of outcome (Ergebnisgleichheit am Ziel). Auch wer Einkommensunterschiede durch Leistung grundsätzlich akzeptiert, kann kritisieren, wenn Herkunft oder Postleitzahl bereits im Kindesalter über Bildungschancen entscheiden.",
+			"Prüfe bei jeder politischen Maßnahme zur Ungleichheit — von Studienfinanzierung bis Mindestlohn — sowohl die beabsichtigte Wirkung auf soziale Mobilität als auch mögliche Nebenfolgen oder Finanzierungsgrenzen."
+		],
+		"material": "Editorial commentary on social mobility in modern economies: For decades, meritocracy promised that hard work and talent would overcome family background. Today, sociologists point to three compounding barriers that strain that promise: early gaps in school funding between affluent and poorer districts, unpaid internships that only students with family savings can afford, and rising urban rents that push young workers far away from job centres. Critics of redistribution argue that excessive taxation could deter investment and entrepreneurship. Yet widening gaps also carry an economic cost when capable young people never enter professions where their skills are urgently needed.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Why do unpaid internships appear in the commentary as a barrier to social mobility?",
+			"answer": "Because students without family financial support often cannot afford to take them.",
+			"wrong": [
+				"Because universities refuse to recognise practical work experience for credit.",
+				"Because unpaid internships are restricted exclusively to rural districts."
+			],
+			"explanation": "Unbezahlte Praktika filtern Bewerbende faktisch nach elterlicher Finanzkraft statt nach Eignung."
+		},
+		"takeaway": "Analysiere soziale Ungleichheit mehrdimensional (Bildung, Wohnen, Vermögen, Netzwerke) und unterscheide klar zwischen gerechten Startchancen und wirtschaftlicher Leistungsanreiz-Debatte.",
+		"practice": [
+			{
+				"prompt": "A system claiming that advancement depends purely on talent and effort is called a ___.",
+				"answers": [
+					"meritocracy"
+				],
+				"feedback": "Meritocracy bezeichnet das Leistungsprinzip, dessen reale Grenzen hier geprüft werden."
+			},
+			{
+				"prompt": "Ensuring fair starting conditions regardless of family background is equality of ___.",
+				"answers": [
+					"opportunity"
+				],
+				"feedback": "Equality of opportunity (Chancengleichheit) unterscheidet sich von bloßer Ergebnisgleichheit."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Summarise the three barriers to meritocracy in the commentary and explain the tension between redistribution and economic incentives in four to five sentences.",
+				"model": "The commentary argues that meritocracy is strained by three overlapping obstacles: unequal school funding across districts, unpaid internships accessible mainly to financially supported students, and high urban rents that separate young workers from employment hubs. Together, these barriers make family background decisive long before young adults reach the labour market. While critics of redistribution warn that heavy taxation may weaken investment and entrepreneurship, the author notes that severe inequality also wastes economic potential when talented young people are locked out of key professions. The debate therefore hinges on finding targeted ways to strengthen equality of opportunity without stifling economic dynamism.",
+				"criteria": [
+					"Alle drei genannten Mobilitätshürden sind präzise zusammengefasst.",
+					"Das Spannungsfeld zwischen Umverteilung und Leistungsanreizen wird fair abgebildet.",
+					"Das Fazit verbindet soziale Gerechtigkeit mit volkswirtschaftlicher Perspektive."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Discuss in a six-sentence argumentative paragraph whether banning unpaid internships and expanding needs-based vocational grants is an effective step toward fairer opportunity.",
+				"model": "Requiring fair pay for internships and expanding needs-based grants for students and apprentices directly targets one of the clearest bottlenecks in social mobility. When entry-level placements are unpaid, industries quietly filter applicants by family wealth rather than competence, narrowing both fairness and talent pools. Small businesses and non-profit organisations may reasonably argue that mandatory internship wages strain tight budgets. To prevent a drop in available placements, public training funds could co-finance stipends for smaller hosts while large corporations cover costs themselves. Although grants alone cannot fix unequal school funding or housing markets, removing unpaid gatekeeping is a practical, high-impact reform. It aligns everyday career entry far more closely with genuine equality of opportunity.",
+				"criteria": [
+					"Wirkung auf Chancengleichheit und Einwand kleiner Betriebe werden abgewogen.",
+					"Eine differenzierte Umsetzung (z. B. Kofinanzierung für Kleinbetriebe) wird vorgeschlagen.",
+					"Die Reichweite der Maßnahme wird realistisch gegenüber Bildung und Wohnen eingeordnet."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Drei Ebenen der Ungleichheitsdebatte",
+				"pieces": [
+					{
+						"id": "barriers",
+						"label": "Structural gaps",
+						"note": "Schulfinanzierung, unbezahlte Praktika und hohe Mieten wirken zusammen statt isoliert."
+					},
+					{
+						"id": "incentive",
+						"label": "Incentive concern",
+						"note": "Kritiker hoher Umverteilung warnen vor sinkenden Investitions- und Leistungsanreizen."
+					},
+					{
+						"id": "mobility",
+						"label": "Fair opportunity",
+						"note": "Gezielte Startchancen stärken Gerechtigkeit und erschließen ungenutzte Talente."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "barriers",
+					"label": "Which angle explains how district budgets, unpaid internships and rents compound?",
+					"explanation": "Strukturelle Hürden zeigen, warum Ungleichheit selten nur eine einzige Ursache hat."
+				},
+				{
+					"answer": "incentive",
+					"label": "Which angle raises the worry that excessive taxation could deter entrepreneurship?",
+					"explanation": "Die Anreizperspektive zeigt, warum Reformen ökonomische Nebenwirkungen mitdenken müssen."
+				},
+				{
+					"answer": "mobility",
+					"label": "Which angle connects fairer starting conditions with broader economic potential?",
+					"explanation": "Echte Chancengleichheit nützt sowohl dem Einzelnen als auch der gesamten Gesellschaft."
+				}
+			]
+		}
+	},
+	{
+		"id": "ebos13-topic-values-science",
+		"stage": "topics",
+		"title": "Freedom vs. security, science and ethics",
+		"skill": "Werte und Wertekonflikte (z. B. Freiheit vs. Sicherheit) sowie ethische Fragen von Wissenschaft und Technologie (z. B. KI, Gentechnik, Überwachung) reflektiert abwägen.",
+		"bindings": [
+			"5"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"un-ai",
+			"un-human-rights"
+		],
+		"paragraphs": [
+			"Wertekonflikte entstehen nicht dort, wo Gut gegen Böse steht, sondern dort, wo zwei berechtigte Grundwerte miteinander kollidieren — etwa individuelle Freiheit und Privatsphäre gegenüber kollektiver Sicherheit, oder medizinischer Fortschritt gegenüber menschlicher Würde und Datenschutz.",
+			"In der Wissenschafts- und Technikethik (z. B. genetische Diagnostik, künstliche Intelligenz in Justiz oder Medizin) lautet die Leitfrage nicht nur: Was ist technisch machbar?, sondern: Was ist verantwortbar, wer trägt das Risiko, und wer kontrolliert die Anwendung?",
+			"Nutze für ethische Abwägungen das Prinzip der Verhältnismäßigkeit (proportionality): Ein Eingriff in Freiheitsrechte oder ein neues wissenschaftliches Verfahren ist nur dann vertretbar, wenn Zweck, Nutzen, Risiken und unabhängige Kontrollmechanismen (ethical oversight) in einem nachvollziehbaren Verhältnis stehen."
+		],
+		"material": "Case study for an ethics seminar: A biomedical research consortium develops an AI diagnostic model trained on millions of hospital scans that detects rare cancers earlier than standard screening. To sharpen predictions further, the consortium requests automatic access to national health records without individual opt-in consent, promising that records will be pseudonymised. Patient advocates counter that pseudonymised genomic and clinical profiles can sometimes be re-identified and argue that medical progress must never override informed consent. An independent ethics panel must recommend whether to approve, reject or place binding conditions on the project.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What is the central value conflict in the biomedical case study?",
+			"answer": "Faster life-saving medical progress versus individual informed consent and privacy.",
+			"wrong": [
+				"Reducing hospital staffing costs versus training more medical researchers.",
+				"Publishing clinical studies openly versus keeping algorithms under patent."
+			],
+			"explanation": "Beide Ziele — bessere Krebsfrüherkennung und informierte Einwilligung — sind legitim, geraten hier aber in Spannung."
+		},
+		"takeaway": "Bei echten Wertekonflikten (Freiheit vs. Sicherheit, Forschung vs. Ethik) entscheidet nicht eine Parole, sondern Verhältnismäßigkeit, informierte Einwilligung und unabhängige Kontrolle.",
+		"practice": [
+			{
+				"prompt": "Patients agreeing voluntarily after understanding the risks give informed ___.",
+				"answers": [
+					"consent"
+				],
+				"feedback": "Informed consent (informierte Einwilligung) ist ein Grundpfeiler der Medizin- und Datenethik."
+			},
+			{
+				"prompt": "Weighing whether a restriction matches the seriousness of a threat applies the principle of ___.",
+				"answers": [
+					"proportionality"
+				],
+				"feedback": "Verhältnismäßigkeit verhindert maßlose Eingriffe im Namen von Sicherheit oder Effizienz."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Write a five-sentence recommendation as a member of the independent ethics panel balancing medical innovation, patient privacy and binding oversight.",
+				"model": "The panel recognises the substantial life-saving potential of earlier cancer detection, yet cannot approve automatic access to health records without clear patient agency. Because clinical and genomic data carry a real risk of re-identification even after pseudonymisation, bypassing informed consent would erode public trust in both healthcare and research. We therefore recommend conditional approval using a transparent opt-out or dynamic consent portal where patients can inspect and revoke data sharing easily. In addition, the consortium must store training datasets inside a strict public research enclave audited annually by independent privacy experts. Linking innovation to enforceable ethical oversight protects both patients’ rights and long-term scientific progress.",
+				"criteria": [
+					"Beide Grundwerte (medizinischer Nutzen und informierte Einwilligung/Privatsphäre) werden ernst genommen.",
+					"Konkrete, prüfbare Auflagen (z. B. dynamische Einwilligung, unabhängiges Audit) lösen den Konflikt konstruktiv.",
+					"Ethische Fachbegriffe sind präzise und klar argumentativ eingesetzt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Transfer the same framework to the classic conflict of freedom vs. security in five sentences: should police be allowed to scan encrypted private messages automatically to prevent attacks?",
+				"model": "Scanning encrypted private messages illustrates the sharp tension between preventing severe crime and preserving confidential communication for millions of law-abiding citizens. Proponents rightly emphasise that investigators face real barriers when violent networks exploit end-to-end encryption. However, weakening encryption for everyone creates technical backdoors that hostile actors can also exploit and subjects entire populations to warrantless suspicion. Under the principle of proportionality, democratic states should preserve strong encryption while funding targeted, court-authorised investigations against specific suspects. Security measures that abolish basic privacy ultimately undermine the very free society they aim to defend.",
+				"criteria": [
+					"Der Wertekonflikt Freiheit vs. Sicherheit wird am konkreten Beispiel sauber entfaltet.",
+					"Verhältnismäßigkeit und richterliche Kontrolle dienen als präziser Maßstab.",
+					"Die Argumentation vermeidet Schwarz-Weiß-Vereinfachungen."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "scene",
+				"id": "ethics-scale"
+			},
+			"goals": [
+				{
+					"answer": "oversight",
+					"label": "Which pillar represents independent privacy audits and dynamic consent safeguards?",
+					"explanation": "Unabhängige Kontrolle hält Eingriffe überprüfbar und verhindert stillen Missbrauch."
+				},
+				{
+					"answer": "freedom",
+					"label": "Which pillar protects informed consent and confidential personal health data?",
+					"explanation": "Freiheitsrechte sichern Selbstbestimmung über den eigenen Körper und eigene Daten."
+				},
+				{
+					"answer": "security",
+					"label": "Which pillar represents protecting lives through earlier cancer detection or crime prevention?",
+					"explanation": "Schutzpflichten und Lebensrettung sind gewichtige Gegenpole in der ethischen Abwägung."
+				}
+			]
+		}
+	},
+	{
+		"id": "ebos13-topic-globalisation-conflicts",
+		"stage": "topics",
+		"title": "International relations, conflicts and terrorism",
+		"skill": "Globale Zusammenhänge in internationalen Beziehungen, Konflikten und Terrorismus differenziert einordnen und multilaterale Lösungswege kritisch prüfen.",
+		"bindings": [
+			"5"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"un-global-issues",
+			"un-human-rights"
+		],
+		"paragraphs": [
+			"Globalisierung verknüpft Staaten nicht nur über Lieferketten und Handel, sondern auch über Sicherheitsrisiken, Rohstoffkonflikte, Cyberangriffe und grenzüberschreitenden Terrorismus. Kein einzelner Staat kann solche Herausforderungen dauerhaft isoliert lösen.",
+			"In der Analyse internationaler Beziehungen begegnen dir zwei Grundmuster: Unilateralismus (Alleingang aus rein nationalem Interesse) und Multilateralismus (regelbasiertes Zusammenwirken über Bündnisse, Verträge und die Vereinten Nationen). Beide stehen in der Realität oft in Spannung, wenn Großmächte Vetorechte nutzen oder wirtschaftlichen Druck ausüben.",
+			"Bei der Auseinandersetzung mit Terrorismus trennt eine sachliche Analyse immer die klare Verurteilung von Gewalt gegen Zivilisten von der Untersuchung struktureller Radikalisierungsfaktoren — etwa Staatszerfall, Perspektivlosigkeit, digitale Propaganda und fehlende Rechtsstaatlichkeit."
+		],
+		"material": "Briefing note on counter-terrorism and international cooperation: Security analysts distinguish between short-term tactical containment — intelligence sharing, disrupting illicit financing and protecting public infrastructure — and long-term structural prevention. Experience across several regions shows that purely military or coercive responses rarely eliminate extremist networks on their own; when counter-measures violate human rights or punish entire communities, extremist recruiters exploit the resulting resentment. Sustainable security therefore depends on multilateral coordination that pairs lawful policing with accountable governance, civic education and credible economic prospects.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "According to the briefing note, why can harsh, unlawful counter-measures backfire?",
+			"answer": "Violating human rights or collective punishment can fuel resentment that extremist recruiters exploit.",
+			"wrong": [
+				"Intelligence sharing between democracies slows down local policing.",
+				"Economic programmes remove the need for any legal safeguards."
+			],
+			"explanation": "Rechtsstaatsverletzungen schwächen die Legitimität und liefern extremistischen Netzwerken neue Rekrutierungsnarrative."
+		},
+		"takeaway": "Nachhaltige Sicherheit in internationalen Konflikten und gegen Terrorismus verbindet rechtsstaatliche Gefahrenabwehr mit multilateraler Kooperation und langfristiger Ursachenprävention.",
+		"practice": [
+			{
+				"prompt": "Cooperation among multiple nations through shared rules and institutions is called ___.",
+				"answers": [
+					"multilateralism"
+				],
+				"feedback": "Multilateralism beschreibt regelbasierte Zusammenarbeit mehrerer Staaten."
+			},
+			{
+				"prompt": "Counter-terrorism combines short-term tactical containment with long-term structural ___.",
+				"answers": [
+					"prevention"
+				],
+				"feedback": "Langfristige Prävention ergänzt akute Gefahrenabwehr."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Explain in four to five sentences the difference between short-term containment and long-term prevention in the briefing note, and why upholding human rights matters strategically as well as morally.",
+				"model": "The briefing note distinguishes between short-term tactical containment — such as lawful intelligence sharing, cutting off illicit funding and safeguarding public infrastructure — and long-term structural prevention rooted in accountable governance, education and economic opportunity. Relying solely on coercive or military tools rarely dismantles extremist networks permanently. Upholding human rights is therefore not only a moral duty, but a strategic necessity: when states resort to unlawful force or collective punishment, they alienate communities and hand extremist recruiters powerful grievances. Effective counter-terrorism thus relies on multilateral cooperation anchored in the rule of law.",
+				"criteria": [
+					"Kurzfristige Gefahrenabwehr und langfristige Prävention sind klar unterschieden.",
+					"Die strategische Bedeutung von Menschenrechten und Rechtsstaatlichkeit wird schlüssig erklärt.",
+					"Fachbegriffe (rule of law, multilateral cooperation, structural prevention) sitzen präzise."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Discuss in five sentences one strength and one weakness of multilateral institutions such as the United Nations in resolving international conflicts today.",
+				"model": "Multilateral institutions such as the United Nations remain indispensable because they provide a permanent diplomatic forum, shared humanitarian coordination and recognised international law even during acute crises. Through peacekeeping, mediation and cross-border treaties, they help prevent regional disputes from spiralling unchecked and give smaller states a formal voice. At the same time, their effectiveness is sharply constrained whenever permanent members of the Security Council block binding resolutions through vetoes or ignore rulings selectively. This gap between universal principles and power politics can breed public cynicism toward global diplomacy. Nevertheless, reforming and strengthening multilateral rules remains far more reliable than retreating into unchecked unilateral rivalry.",
+				"criteria": [
+					"Konkrete Stärke und strukturelle Schwäche (z. B. Vetorecht, Machtpolitik) werden ausgewogen benannt.",
+					"Das abschließende Urteil bleibt realistisch und differenziert.",
+					"Register und Kohäsion entsprechen dem Oberstufenstandard."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Drei Ebenen internationaler Sicherheitspolitik",
+				"pieces": [
+					{
+						"id": "tactical",
+						"label": "Short-term defence",
+						"note": "Rechtsstaatlicher Informationsaustausch, Finanzkontrolle und Schutz kritischer Infrastruktur."
+					},
+					{
+						"id": "ruleoflaw",
+						"label": "Rule of law",
+						"note": "Wahrung der Menschenrechte verhindert Radikalisierungsnarrative durch Willkür."
+					},
+					{
+						"id": "structural",
+						"label": "Root prevention",
+						"note": "Multilaterale Kooperation, verlässliche Institutionen, Bildung und wirtschaftliche Perspektiven."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "ruleoflaw",
+					"label": "Which layer explains why unlawful retaliation undermines security over time?",
+					"explanation": "Rechtsstaatlichkeit schützt vor Willkür, die sonst neue Rekrutierung begünstigt."
+				},
+				{
+					"answer": "structural",
+					"label": "Which layer addresses governance, civic education and economic prospects?",
+					"explanation": "Strukturelle Prävention setzt an langfristigen Ursachen von Instabilität an."
+				},
+				{
+					"answer": "tactical",
+					"label": "Which layer covers cutting off illicit financing and sharing intelligence lawfully?",
+					"explanation": "Kurzfristige Gefahrenabwehr schützt unmittelbar vor akuten Anschlägen."
+				}
+			]
+		}
+	},
+	{
+		"id": "ebos13-topic-migration",
+		"stage": "topics",
+		"title": "Causes and narratives of migration",
+		"skill": "Komplexe Ursachen von Migration (Konflikt, Klima, Wirtschaft, Demografie) sachlich unterscheiden und vereinfachende öffentliche Erzählmuster kritisch prüfen.",
+		"bindings": [
+			"5"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"un-migration",
+			"un-global-issues"
+		],
+		"paragraphs": [
+			"Migration hat selten eine einzige, einfache Ursache. Die internationale Forschung unterscheidet oft zwischen akuten Auslösern (bewaffnete Konflikte, politische Verfolgung, Umweltkatastrophen), strukturellen Langzeitfaktoren (Einkommensgefälle, demografische Ungleichgewichte, Klimawandel) und vermittelnden Faktoren (familiäre Netzwerke, Sprachkenntnisse, rechtliche Zugangswege).",
+			"Auch rechtliche Begriffe dürfen in einer sachlichen Diskussion nicht durcheinandergeworfen werden: Refugees (Geflüchtete mit internationalem Schutzanspruch nach der Genfer Flüchtlingskonvention) und labour migrants (Arbeitsmigrantinnen und Arbeitsmigranten) unterliegen unterschiedlichen Rechtsgrundlagen, auch wenn reale Lebenswege oft gemischte Motive (mixed migration) zeigen.",
+			"Prüfe öffentliche Schlagzeilen kritisch auf Metaphern: Begriffe wie flood, wave oder invasion erzeugen Angstbilder statt Fakten; neutrale Fachbegriffe (displacement, inflows, regional mobility) erlauben nüchterne politische Abwägung."
+		],
+		"material": "Summary of a seminar dossier on migration drivers: Public debates frequently split people on the move into two neat boxes — forced refugees fleeing war and voluntary migrants seeking higher pay. Field researchers point out that reality is often layered. A farming family leaving a drought-stricken region may face crop failure driven by climate shifts, rising debt and local instability all at once. Meanwhile, demographic ageing in destination economies creates intense demand for healthcare and technical workers, pulling skilled applicants across borders — sometimes causing brain drain in their home countries. Understanding overlapping drivers is essential for designing coherent, humane and sustainable policies.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Why do field researchers question a strict two-box division of migration motives?",
+			"answer": "Because climate stress, economic hardship and local instability frequently overlap in real decisions.",
+			"wrong": [
+				"Because international refugee law no longer distinguishes persecution from work permits.",
+				"Because demographic ageing in destination economies has eliminated labour migration."
+			],
+			"explanation": "Reale Migrationsentscheidungen entstehen häufig aus mehreren sich überlagernden Faktoren (mixed migration)."
+		},
+		"takeaway": "Unterscheide präzise zwischen rechtlichen Kategorien, vielschichtigen Ursachen (Konflikt, Klima, Wirtschaft, Demografie) und sprachlichen Angstmetaphern in der Migrationsdebatte.",
+		"practice": [
+			{
+				"prompt": "The emigration of highly trained doctors or engineers from a poorer country is termed brain ___.",
+				"answers": [
+					"drain"
+				],
+				"feedback": "Brain drain beschreibt die Abwanderung dringend benötigter Fachkräfte aus Herkunftsländern."
+			},
+			{
+				"prompt": "When economic, environmental and security motives overlap in one route, scholars speak of ___ migration.",
+				"answers": [
+					"mixed"
+				],
+				"feedback": "Mixed migration benennt überlagerte Flucht- und Wanderungsursachen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Analyse in four to five sentences how push, pull and overlapping drivers appear in the seminar dossier, including one dilemma faced by countries of origin.",
+				"model": "The dossier shows that migration rarely stems from a single isolated cause. Push factors such as drought, rising debt and regional instability can combine to make rural livelihoods unsustainable, illustrating mixed migration where environmental and economic pressures overlap. At the same time, pull factors — especially acute labour shortages in healthcare and engineering caused by ageing populations in wealthier countries — draw skilled workers abroad. While migration can provide remittances and opportunities for individuals, it also creates a dilemma for countries of origin when brain drain deprives local hospitals and schools of trained specialists.",
+				"criteria": [
+					"Push-Faktoren, Pull-Faktoren und ihre Überlagerung sind textnah herausgearbeitet.",
+					"Das Dilemma der Herkunftsländer (brain drain) ist präzise benannt.",
+					"Die Sprache bleibt sachlich, analytisch und frei von Angstmetaphern."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a four-sentence media critique explaining why calling migration a flood or tidal wave distorts public debate, and suggest two neutral analytical alternatives.",
+				"model": "Describing human movement as a flood or tidal wave imports natural-disaster imagery into a political debate, portraying diverse individuals as a faceless, destructive force beyond policy control. Such metaphors trigger immediate fear rather than helping citizens distinguish between refugees seeking protection, seasonal workers and international students. Replacing disaster language with precise terms like regional displacement, asylum applications or labour inflows keeps both scale and human agency visible. Clear terminology is therefore the starting point for fair and workable policy discussion.",
+				"criteria": [
+					"Die manipulative Wirkung von Naturkatastrophen-Metaphern wird sprachanalytisch erklärt.",
+					"Mindestens zwei sachliche englische Fachbegriffe werden als Alternativen vorgeschlagen.",
+					"Der Zusammenhang zwischen Wortwahl und demokratischer Debattenqualität wird deutlich."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Ursachen von Migration mehrdimensional erfassen",
+				"pieces": [
+					{
+						"id": "push",
+						"label": "Layered push",
+						"note": "Konflikte, Verfolgung, Dürre und wirtschaftliche Not überlagern sich oft gleichzeitig."
+					},
+					{
+						"id": "pull",
+						"label": "Demographic pull",
+						"note": "Alternde Arbeitsmärkte in Zielländern ziehen gezielt Pflege- und Fachkräfte an."
+					},
+					{
+						"id": "origin",
+						"label": "Origin impact",
+						"note": "Abwanderung kann Rücküberweisungen bringen, aber auch brain drain im Herkunftsland verschärfen."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "pull",
+					"label": "Which factor links ageing destination economies to rising demand for nurses and engineers?",
+					"explanation": "Demografischer Arbeitskräftemangel wirkt als starker Pull-Faktor."
+				},
+				{
+					"answer": "origin",
+					"label": "Which factor highlights the risk of brain drain for hospitals in home countries?",
+					"explanation": "Die Herkunftsperspektive macht Zielkonflikte der Fachkräfteanwerbung sichtbar."
+				},
+				{
+					"answer": "push",
+					"label": "Which factor captures drought, debt and instability pushing a farming family to move?",
+					"explanation": "Überlagerte Push-Faktoren zeigen, warum einfache Zwei-Schubladen-Modelle versagen."
+				}
+			]
+		}
+	},
+	{
+		"id": "ebos13-topic-language-power",
+		"stage": "topics",
+		"title": "Language, power, manipulation and change",
+		"skill": "Sprache als Instrument von Macht und Manipulation analysieren sowie Entwicklungen wie Sprachenvielfalt, Weltenglisch und Jugendsprache reflektiert beurteilen.",
+		"bindings": [
+			"5"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"cambridge",
+			"fullfact"
+		],
+		"paragraphs": [
+			"Sprache bildet Wirklichkeit nicht neutral ab — sie lenkt Wahrnehmung und verteilt Macht. Politische und wirtschaftliche Akteure nutzen Euphemismen (workforce rightsizing statt Massenentlassung), Framing (tax relief statt tax cut) und geladenes Vokabular (loaded language), um Werturteile unauffällig mitzuschmuggeln.",
+			"Gleichzeitig befindet sich das Englische selbst in stetigem Wandel: Als globale Verkehrssprache (lingua franca) verbindet es Milliarden Menschen und fördert internationale Wissenschaft — wirft aber auch Fragen nach Sprachenvielfalt (linguistic diversity) und dem Schutz kleinerer Sprachen auf.",
+			"Auch Jugendsprache (youth sociolect / slang) und digitale Kurzformen werden oft pauschal als Sprachverfall abgetan. Sprachwissenschaftlich zeigen sie jedoch kreative Identitätsbildung und Anpassung an neue Medien — entscheidend ist Registerkompetenz (code-switching): wissen, wann Slang passt und wann formelles Standardenglisch gefragt ist."
+		],
+		"material": "Two contrasting linguistics notes:\n1) Manipulation through euphemism and framing: When a corporation describes closing a regional plant as a strategic footprint optimisation, the abstract noun phrase hides concrete job losses. Similarly, calling an unpopular budget cut an efficiency adjustment shifts focus from affected citizens to managerial neatness.\n2) Youth language and code-switching: Online youth slang borrows rapidly across regions, dialects and languages, creating playful shorthand for peer groups. Linguists emphasise that adolescents who shift effortlessly between informal chat idioms and formal academic essays are not losing language skills — they are demonstrating high pragmatic awareness.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Why do linguists reject the claim that youth slang automatically signals language decline?",
+			"answer": "Because speakers who master code-switching adapt creatively across registers without losing standard proficiency.",
+			"wrong": [
+				"Because formal English no longer exists in universities or workplaces.",
+				"Because euphemisms are identical to youth slang."
+			],
+			"explanation": "Sprachwissenschaftlich entscheidet nicht das Vorhandensein von Jugendsprache, sondern die Fähigkeit zum bewussten Registerwechsel (code-switching)."
+		},
+		"takeaway": "Entlarve Euphemismen und Framing als Machtmittel — und beurteile Jugendsprache sowie globale Sprachenvielfalt nach Registerbewusstsein und Teilhabe statt nach pauschaler Verfallsklage.",
+		"practice": [
+			{
+				"prompt": "Replacing a harsh reality like layoffs with a soft phrase like footprint optimisation is a ___.",
+				"answers": [
+					"euphemism"
+				],
+				"feedback": "Euphemismen beschönigen unangenehme Sachverhalte und verschleiern Verantwortung."
+			},
+			{
+				"prompt": "Shifting flexibly between peer slang and formal academic register is called ___-switching.",
+				"answers": [
+					"code"
+				],
+				"feedback": "Code-switching zeigt hohe pragmatische Sprachkompetenz."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Analyse in four to five sentences how strategic footprint optimisation manipulates perception, and rewrite the corporate statement in transparent, plain English.",
+				"model": "The phrase strategic footprint optimisation acts as a manipulative euphemism: by turning a concrete plant closure affecting real families into abstract managerial jargon, it conceals both human cost and agency. The adjective strategic makes the closure sound inevitable and forward-looking, discouraging critical questions. Rewritten transparently without inventing extra figures, the statement would read: The company plans to close its regional plant, which will eliminate local jobs in order to reduce operating costs. Plain language restores accountability so workers and communities can debate the decision honestly.",
+				"criteria": [
+					"Die verschleiernde Wirkung von Euphemismus und Nominalisierung wird präzise erklärt.",
+					"Die Umformulierung nennt Handlungsträger und Werksschließung mit Arbeitsplatzverlust ohne erfundene Zusatzdaten.",
+					"Die Analyse verknüpft Wortwahl schlüssig mit Macht und Verantwortlichkeit."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Discuss in five sentences both a benefit and a risk of English serving as the dominant global lingua franca for linguistic diversity.",
+				"model": "English functioning as a global lingua franca offers clear practical advantages: researchers, diplomats and students from different continents can exchange findings, collaborate online and access open knowledge without costly translation delays. Yet linguistic dominance also carries cultural and social risks. When prestige, academic publishing and digital interfaces concentrate in a single language, smaller regional and indigenous languages lose institutional support and younger speakers may abandon them. Moreover, native speakers of standard English enjoy an unspoken structural advantage in international negotiations over non-native peers. Protecting linguistic diversity therefore requires treating English as a shared bridge rather than a replacement for multilingual education and local languages.",
+				"criteria": [
+					"Konkreter Nutzen der Verkehrssprache und reale Risiken für Sprachenvielfalt stehen ausgewogen gegenüber.",
+					"Machtfragen (z. B. Vorteil von Muttersprachlern, Verlust kleiner Sprachen) werden reflektiert.",
+					"Das Fazit entwirft ein konstruktives Modell von Mehrsprachigkeit."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Drei Facetten von Sprache und Gesellschaft",
+				"pieces": [
+					{
+						"id": "euphemism",
+						"label": "Manipulation",
+						"note": "Euphemismen und Framing verschleiern Verantwortung und lenken Werturteile subtil."
+					},
+					{
+						"id": "codeswitch",
+						"label": "Youth & register",
+						"note": "Jugendsprache stiftet Identität; entscheidend ist sicheres Code-Switching je nach Situation."
+					},
+					{
+						"id": "diversity",
+						"label": "Global English",
+						"note": "Englisch verbindet weltweit, darf aber kleinere Sprachen und Mehrsprachigkeit nicht verdrängen."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "euphemism",
+					"label": "Which facet exposes strategic footprint optimisation as hiding plant closures?",
+					"explanation": "Die Sprachkritik entlarvt beschönigende Machtsprache in Politik und Wirtschaft."
+				},
+				{
+					"answer": "codeswitch",
+					"label": "Which facet explains why teens using online shorthand can still write sharp academic essays?",
+					"explanation": "Bewusstes Code-Switching trennt Gruppenregister sauber von formeller Standardsprache."
+				},
+				{
+					"answer": "diversity",
+					"label": "Which facet weighs global communication benefits against the decline of smaller languages?",
+					"explanation": "Global English wirft immer auch Fragen nach kultureller Vielfalt und Fairness auf."
+				}
+			]
+		}
+	},
+	{
+		"id": "ebos13-topic-literature-novel",
+		"stage": "topics",
+		"title": "Work with a full-length literary text",
+		"skill": "Eine literarische Ganzschrift im Zusammenhang gesellschaftlicher Themenbereiche nach Handlungsbogen, Figurenkonstellation, Leitmotiven und Kontext eigenständig erschließen.",
+		"bindings": [
+			"5"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"gutenberg",
+			"cambridge"
+		],
+		"paragraphs": [
+			"Die Arbeit an einer literarischen Ganzschrift (full-length novel or play) gehört ausdrücklich zum Themenkanon von Englisch dreizehn. Im Unterschied zu kurzen Textauszügen verlangt eine Ganzschrift den Blick auf langfristige Entwicklungen: Wie verändert ein zentraler Konflikt Figuren, Beziehungen und Leitmotive über alle Kapitel hinweg?",
+			"Verknüpfe die Ganzschrift gezielt mit den gesellschaftlichen Themen des Lehrplans — etwa Freiheit und Überwachung in einer Dystopie, Migration und Identität in einem Gegenwartsroman oder Macht und Sprache in einem politischen Drama. Literatur liefert keine fertigen Politikrezepte, macht aber moralische Ambivalenzen menschlich erfahrbar.",
+			"Ein strukturiertes Lesetagebuch (reading log) mit drei Spalten — Schlüsselereignis, Figurenveränderung und wiederkehrendes Motiv mit Seitenzahl — erspart dir vor der Klausur langes Suchen und ermöglicht tiefe Textbelege."
+		],
+		"material": "Reading-log synthesis of a fictional full-length novel, Glass Harbour, linking literature to demographic change and language power:\nPart I (Exposition): Young interpreter Nadia arrives in a shrinking port town where an automated civic archive translates residents’ testimonies into simplified official summaries. Nadia trusts the efficiency of the system.\nPart II (Complication & Turning Point): While transcribing an elderly fisherwoman’s dialect testimony about coastal flooding, Nadia discovers that the archive deletes local warnings as non-standard noise. She confronts her supervisor, who argues that uniform data speeds up aid.\nPart III (Resolution & Open Ending): Nadia publishes the unedited dialect recordings alongside the official report at a public hearing. The council postpones the seawall vote; the novel ends without promising victory, leaving readers to weigh institutional speed against erased voices.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What marks Nadia’s character arc across the three parts of Glass Harbour?",
+			"answer": "She moves from uncritical trust in automated efficiency to defending erased local voices.",
+			"wrong": [
+				"She stays convinced that standardising dialect testimony improves emergency response.",
+				"She leaves the town archive immediately rather than raising the issue publicly."
+			],
+			"explanation": "Über die drei Teile der Ganzschrift wandelt sich Nadias Haltung durch einen konkreten moralischen Wendepunkt."
+		},
+		"takeaway": "Erschließe eine literarische Ganzschrift über ihre Langzeitlinien: Figurenentwicklung, wiederkehrende Leitmotive, Wendepunkte und die Verbindung zu gesellschaftlichen Grundfragen.",
+		"practice": [
+			{
+				"prompt": "A character’s gradual inner change over the course of a novel is called a character ___.",
+				"answers": [
+					"arc",
+					"development"
+				],
+				"feedback": "Der character arc verfolgt die innere Entwicklung der Figur von Exposition bis Schluss."
+			},
+			{
+				"prompt": "Leaving the seawall vote undecided creates an open ___ that invites readers to judge the conflict themselves.",
+				"answers": [
+					"ending"
+				],
+				"feedback": "Ein offenes Ende überträgt die moralische Abwägung bewusst an die Lesenden."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Trace Nadia’s character arc across all three parts of Glass Harbour in five sentences and explain how the novel connects language diversity to power.",
+				"model": "At the start of Glass Harbour, Nadia accepts the automated archive’s simplified summaries because she equates linguistic standardisation with modern efficiency. The turning point arrives when she realises the system filters out an elderly fisherwoman’s dialect warnings about flooding as mere noise. Through this conflict, the novel links language power directly to political visibility: whoever defines standard language decides whose knowledge counts in public planning. By presenting the unedited dialect recordings alongside the official report at the hearing, Nadia grows from a passive technician into an accountable mediator. Finally, the open ending refuses an easy triumph, prompting readers to reflect on how institutions can stay efficient without silencing marginalised speakers.",
+				"criteria": [
+					"Ausgangshaltung, Wendepunkt und Entwicklung Nadias sind über alle drei Teile nachgezeichnet.",
+					"Die Verknüpfung zwischen Sprachenvielfalt, Macht und Teilhabe ist überzeugend gedeutet.",
+					"Die Funktion des offenen Schlusses wird literaturanalytisch erklärt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a four-sentence study guide explaining how to keep a reading log for your own class novel so you can cite scenes accurately in an Abitur essay.",
+				"model": "While reading a full-length novel in class, keep a concise three-column reading log updated after every chapter rather than relying on memory weeks later. Record key turning points with exact page numbers in the first column, shifts in character relationships or beliefs in the second, and recurring symbols or themes linked to BOS 13 topics in the third. At the end of each act or part, add two short verbatim quotations that crystallise a character’s voice or central conflict. This compact log turns a 300-page book into an immediately usable analytical map.",
+				"criteria": [
+					"Das Lesetagebuch verbindet Handlungsverlauf, Figurenentwicklung, Motive und genaue Seitenzahlen.",
+					"Die Verknüpfung zu Lehrplanthemen und kurzen Zitaten ist praxisnah erklärt.",
+					"Der Leitfaden ist klar strukturiert und direkt auf eine reale Ganzschrift übertragbar."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "timeline",
+				"caption": "Handlungs- und Entwicklungsbogen einer Ganzschrift",
+				"pieces": [
+					{
+						"id": "exposition",
+						"label": "Exposition",
+						"note": "Startposition der Figur und Einführung des gesellschaftlichen Settings (Nadias Vertrauen ins Archiv)."
+					},
+					{
+						"id": "turning",
+						"label": "Turning point",
+						"note": "Konkreter Bruch deckt den Systemkonflikt auf (Löschung der Dialektwarnung als noise)."
+					},
+					{
+						"id": "openend",
+						"label": "Open ending",
+						"note": "Veränderte Figur handelt verantwortlich; das offene Ende überlässt das Urteil dem Publikum."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "turning",
+					"label": "Which stage exposes how standardising language erases local flood warnings?",
+					"explanation": "Am Wendepunkt prallen Effizienzversprechen und reale Stimmen unmittelbar aufeinander."
+				},
+				{
+					"answer": "exposition",
+					"label": "Which stage establishes Nadia’s initial faith in automated summaries?",
+					"explanation": "Ohne die Ausgangshaltung der Exposition wäre ihre spätere Entwicklung kaum messbar."
+				},
+				{
+					"answer": "openend",
+					"label": "Which stage postpones the seawall vote so readers must weigh speed against inclusion?",
+					"explanation": "Das offene Ende macht die gesellschaftliche Frage über die Romanhandlung hinaus wirksam."
+				}
+			]
+		}
+	},
+	{
+		"id": "ebos13-topic-current-cultures",
+		"stage": "topics",
+		"title": "Current events across Anglophone cultures",
+		"skill": "Aktuelle Ereignisse und Entwicklungen im Spiegel der englischen Sprache und ihrer Kulturräume (z. B. USA, Großbritannien, Australien) fundiert verfolgen und vergleichend einordnen.",
+		"bindings": [
+			"5"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"bbc-news",
+			"gov-uk",
+			"usa-gov",
+			"abs-au"
+		],
+		"paragraphs": [
+			"Aufbauend auf E12 (aktuelle Ereignisse quellenkritisch einordnen) verlangt Lernbereich fünf in Klasse dreizehn, aktuelle Entwicklungen bewusst im Spiegel der englischen Sprache und ihrer Kulturräume — etwa USA, Großbritannien und Australien — zu vergleichen.",
+			"Dasselbe globale Ereignis — etwa ein Klimagipfel, eine KI-Regulierung oder eine Wohnungsdebatte — wird in London, Washington und Canberra unterschiedlich gerahmt. Historische Institutionen (britisches parlamentarisches System, US-Föderalismus und Verfassungsgericht, australischer Föderalismus und pazifische Nachbarschaft) prägen sowohl politische Sprache als auch Prioritäten.",
+			"Wichtig für wissenschaftliche Redlichkeit: Aktuelle Zahlen und politische Entwicklungen verändern sich laufend. Lerne keine veralteten Tagesstatistiken auswendig, sondern prüfe tagesaktuelle Entwicklungen über seriöse Nachrichten- und Regierungsportale mehrerer englischsprachiger Länder im Vergleich."
+		],
+		"material": "Comparative media-monitoring exercise across three Anglophone contexts on an energy-transition announcement: A British public-broadcast report frames the debate around household energy bills, devolution between Westminster and Scotland, and North Sea transition jobs. A US federal briefing highlights state-level tax incentives, domestic supply chains and partisan court challenges. An Australian news analysis focuses on bushfire resilience, mineral exports to Asia-Pacific partners and regional grid stability. Reading all three reveals how one shared global issue speaks through distinct national institutions, idioms and geographic realities.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What is the main advantage of following a current event across UK, US and Australian sources simultaneously?",
+			"answer": "It exposes how different institutions, geographies and media framings shape debate around the same global issue.",
+			"wrong": [
+				"It guarantees that all three countries use identical political terminology and policies.",
+				"It replaces the need to check publication dates or primary data."
+			],
+			"explanation": "Der länderübergreifende Vergleich zeigt, wie nationale Institutionen und regionale Lagen die Debatte prägen."
+		},
+		"takeaway": "Verfolge aktuelle Ereignisse über seriöse Quellen aus mehreren englischsprachigen Kulturräumen (UK, USA, Australien), um institutionelle Kontexte, Sprachvarietäten und Perspektiven bewusst zu vergleichen.",
+		"practice": [
+			{
+				"prompt": "Transferring powers from the UK Parliament in Westminster to Scotland or Wales is known as ___.",
+				"answers": [
+					"devolution"
+				],
+				"feedback": "Devolution ist ein zentraler Schlüsselbegriff des britischen politischen Systems."
+			},
+			{
+				"prompt": "Comparing coverage from Britain, the United States and Australia broadens sociocultural ___ knowledge.",
+				"answers": [
+					"orientation",
+					"background"
+				],
+				"feedback": "Soziokulturelles Orientierungswissen hilft, aktuelle Debatten sicher einzuordnen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Compare in five sentences how the UK, US and Australian perspectives frame the energy transition differently in the material, naming one institutional or geographic factor for each.",
+				"model": "Although Britain, the United States and Australia all debate the energy transition, each culture frames it through its own institutional and geographic priorities. British coverage links household energy costs to devolution between Westminster and Scotland as well as jobs in the North Sea transition. US reporting emphasises federal-versus-state tax incentives, domestic supply chains and legal challenges reflecting the American constitutional structure. Meanwhile, Australian analysis connects grid stability to bushfire resilience and mineral trade across the Asia-Pacific region. Comparing all three shows why sociocultural orientation knowledge is vital for reading Anglophone news accurately.",
+				"criteria": [
+					"Alle drei Kulturräume (UK, USA, Australien) werden mit je einem konkreten institutionellen oder geografischen Faktor kontrastiert.",
+					"Das gemeinsame globale Thema bleibt als verbindende Klammer sichtbar.",
+					"Die Darstellung nutzt präzises landeskundliches Fachvokabular."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Outline a four-step weekly current-events routine (in English) for your final year at BOS so you stay informed on Anglophone news using official portals and reliable media without relying on memorised outdated numbers.",
+				"model": "1) Pick one major current topic each week — such as AI governance, housing or regional security — and read one main report from BBC News alongside primary statements or datasets on GOV.UK, USAGov or the Australian Bureau of Statistics (ABS). 2) Note three country-specific institutional terms or regional idioms (e.g. devolution, bipartisan bill, bushfire mitigation) in a dedicated vocabulary log with exact dates. 3) Compare which actors each outlet quotes first and which regional consequence it prioritises, avoiding unverified social-media summaries. 4) Summarise the issue in five spoken or written sentences using fresh, dated figures rather than relying on outdated statistics from memory.",
+				"criteria": [
+					"Seriöse Medien und offizielle Portale mehrerer Kulturräume werden gezielt eingebunden.",
+					"Sprach- und Landeskundearbeit sind mit Datumskontrolle und Quellenkritik verknüpft.",
+					"Die Routine ist realistisch und nachhaltig für die Abiturvorbereitung angelegt."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Ein globales Thema in drei englischsprachigen Kulturräumen",
+				"pieces": [
+					{
+						"id": "uk",
+						"label": "United Kingdom",
+						"note": "Fokus auf Haushaltskosten, Westminster–Schottland (devolution) und Nordsee-Wandel."
+					},
+					{
+						"id": "usa",
+						"label": "United States",
+						"note": "Fokus auf Bundesstaaten-Steueranreize, Lieferketten und Verfassungsklagen im Föderalismus."
+					},
+					{
+						"id": "aus",
+						"label": "Australia",
+						"note": "Fokus auf Buschfeuer-Resilienz, Netzstabilität und Rohstoffhandel im Asien-Pazifik-Raum."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "aus",
+					"label": "Which cultural lens links grid stability to bushfire resilience and Asia-Pacific trade?",
+					"explanation": "Australische Debatten verbinden Energiepolitik eng mit Klimaextremen und pazifischem Handel."
+				},
+				{
+					"answer": "uk",
+					"label": "Which cultural lens connects energy debates to devolution between Westminster and Scotland?",
+					"explanation": "Im Vereinigten Königreich prägen Devolution und Nordsee-Strukturwandel die Diskussion."
+				},
+				{
+					"answer": "usa",
+					"label": "Which cultural lens focuses on state-level tax incentives and partisan court challenges?",
+					"explanation": "Der US-Föderalismus und die Rolle der Gerichte strukturieren dortige Energiekonflikte."
+				}
+			]
+		}
+	}
+]
