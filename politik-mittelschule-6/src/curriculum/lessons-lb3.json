@@ -62,6 +62,11 @@
           "text": "Der Stallknecht legt für die Pferde Heu bereit.",
           "target": 1,
           "feedback": "Auch Tiere brauchen jeden Tag Futter."
+        },
+        {
+          "text": "Ein Bote bringt dem Burgherrn einen versiegelten Brief eines Grafen.",
+          "target": 2,
+          "feedback": "Schriftliche Nachrichten zwischen Herrschaften betreffen politische Aufgaben."
         }
       ],
       "conclusion": "Auf der Burg liefen Schutz, Versorgung und Herrschaft nebeneinander. Viele Menschen trugen dazu bei."
@@ -103,7 +108,7 @@
     "intro": "Die Glocke ruft zum Gebet. Später arbeitet jemand im Garten und ein anderer schreibt an einem Buch.",
     "paragraphs": [
       "Ein Kloster ist eine Gemeinschaft von Mönchen oder Nonnen, die nach einer Ordensregel leben. Eine Äbtissin leitete ein Frauenkloster, ein Abt leitete ein Männerkloster. Gemeinsame Gebetszeiten strukturierten den Tag. Dazwischen wurde gearbeitet, etwa im Garten oder in einer Werkstatt. Je nach Kloster versorgte die Gemeinschaft auch Gäste, Bedürftige oder Kranke.",
-      "Manche Klöster waren Orte der Bildung. In Schreibstuben kopierten Menschen Bücher von Hand, in Bibliotheken bewahrten sie Handschriften auf. In Tegernsee arbeiteten um das Jahr 1000 Schreiber und Buchmaler, darunter Froumund und sein Schüler Ellinger. Ein Kloster konnte zugleich Land besitzen und Abgaben von Höfen erhalten."
+      "Manche Klöster waren Orte der Bildung. In Schreibstuben (Skriptorien) kopierten Menschen Bücher von Hand, in Bibliotheken bewahrten sie Handschriften auf. In Tegernsee arbeiteten um das Jahr 1000 Schreiber und Buchmaler, darunter Froumund und sein Schüler Ellinger. Ein Kloster konnte zugleich Land besitzen und Abgaben von Höfen erhalten."
     ],
     "takeaway": "Die Ordensregel bestimmte den Klosteralltag. Manche Klöster bewahrten Wissen und waren außerdem Grundherren.",
     "sourceIds": [
@@ -126,7 +131,7 @@
       "kind": "classify",
       "title": "Wozu dient diese Arbeit?",
       "instruction": "Ordne jeden Hinweis zu und prüfe danach deine Lösung.",
-      "material": "In einem erfundenen Kloster beobachtest du fünf Tätigkeiten. Achte auf ihren jeweiligen Zweck.",
+      "material": "In einem erfundenen Kloster beobachtest du sechs Tätigkeiten. Achte auf ihren jeweiligen Zweck.",
       "materialLabel": "Erfundener Fall zum Üben",
       "categories": [
         "Gebet",
@@ -158,6 +163,11 @@
           "text": "Die Nonnen bringen einer Reisenden Essen.",
           "target": 1,
           "feedback": "Die Gemeinschaft versorgt eine Person, die zu Gast ist."
+        },
+        {
+          "text": "Am Abend läutet die Glocke zum gemeinsamen Gebet in der Kirche.",
+          "target": 0,
+          "feedback": "Die Glocke markiert eine der festen Gebetszeiten des Klosters."
         }
       ],
       "conclusion": "Gemeinsames Gebet, praktische Arbeit und der Umgang mit Büchern konnten zum Leben im selben Kloster gehören."
@@ -199,7 +209,7 @@
     "intro": "Ein Herzog und ein Abt haben verschiedene Aufgaben. Beide können Besitz und Einfluss haben.",
     "paragraphs": [
       "Weltliche Herrschaft ist die Macht, die etwa ein Herzog als Landesherr ausübt. Er konnte ein Gebiet verwalten und, je nach Recht, Abgaben fordern oder ein Gericht einsetzen. Geistliche Macht beruhte auf einer Stellung in der Kirche. Ein Abt etwa leitete das religiöse Leben seiner Gemeinschaft und achtete auf ihre Regel.",
-      "Die Bereiche konnten sich überschneiden. Ein Kloster konnte Land besitzen und als Grundherr von Höfen Abgaben verlangen. Manche Äbte hatten für bestimmte Fälle auch Gerichtsrechte. Im Mittelalter hing es vom Ort, von den dort geltenden Rechten und vom Fall ab, wer richten durfte und welche Strafe drohte. Geldbußen waren zum Beispiel möglich. Der Titel allein verrät also noch nicht alle Rechte einer Person."
+      "Die Bereiche konnten sich überschneiden. Ein Kloster konnte Land besitzen und als Grundherr von Höfen Abgaben verlangen. Manche Äbte hatten für bestimmte Fälle auch Gerichtsrechte (in Bayern zum Beispiel in einer sogenannten Hofmark). Im Mittelalter hing es vom Ort, von den dort geltenden Rechten und vom Fall ab, wer richten durfte und welche Strafe drohte. Geldbußen waren zum Beispiel möglich. Der Titel allein verrät also noch nicht alle Rechte einer Person."
     ],
     "takeaway": "Geistliche Macht beruhte auf einem kirchlichen Amt. Auch Klöster konnten Land besitzen und weltliche Rechte ausüben.",
     "sourceIds": [
@@ -255,6 +265,11 @@
           "text": "Das Gericht des Abtes entscheidet über einen Streit um einen Zaun.",
           "target": 1,
           "feedback": "Ein zugestandenes Gerichtsrecht ist weltlich, auch wenn es ein Abt ausüben darf."
+        },
+        {
+          "text": "Eine Äbtissin entscheidet über die Aufnahme einer neuen Nonne.",
+          "target": 0,
+          "feedback": "Die Leitung der Ordensgemeinschaft ist eine geistliche Aufgabe."
         }
       ],
       "conclusion": "Entscheidend ist, welches Recht jemand in der konkreten Situation nutzt. Geistliche konnten auch weltliche Rechte haben."
@@ -352,6 +367,11 @@
           "text": "Mein Lehrer hilft mir, die lateinischen Wörter der Vorlage zu entziffern.",
           "target": 1,
           "feedback": "Die Buchvorlage ist hier der Hinweis auf die Schreibstube."
+        },
+        {
+          "text": "Auf dem Burghof übe ich unter Anleitung das Reiten.",
+          "target": 0,
+          "feedback": "Reiten gehörte oft zur Ausbildung an einem adeligen Hof."
         }
       ],
       "conclusion": "Lernorte gaben Kindern unterschiedliche Möglichkeiten. Manche Fertigkeiten konnte man an mehreren Orten lernen."
@@ -363,7 +383,7 @@
           "Was wird jeweils hergestellt?",
           "Wie kann eine erfahrene Person helfen?"
         ],
-        "model": "In der Werkstatt übt ein Lehrling Handgriffe, um zum Beispiel Schuhe herzustellen. In der Schreibstube übt ein Schüler Lesen und Schreiben, um einen Text zu kopieren. An beiden Orten lernt er, indem er zuschaut, übt und Rückmeldung erhält.",
+        "model": "In der Werkstatt übt ein Lehrling Handgriffe, um zum Beispiel Schuhe herzustellen. In der Schreibstube übt ein Schüler Lesen und Schreiben, um einen Text zu kopieren. An beiden Orten lernt man, indem man zuschaut, übt und Rückmeldung erhält.",
         "criteria": [
           "beide Lernorte beschrieben",
           "einen Unterschied erklärt",
@@ -551,6 +571,11 @@
           "text": "Ein Händler organisiert die Lieferung von Salzsäcken zum nächsten Markt.",
           "target": 2,
           "feedback": "Er organisiert den Transport und Verkauf der Handelsware."
+        },
+        {
+          "text": "Eine Bäuerin bringt die Ernte in die Scheune und bewahrt Saatgut auf.",
+          "target": 0,
+          "feedback": "Ernte und Saatgut sichern die Arbeit auf dem Bauernhof."
         }
       ],
       "conclusion": "Die Rollen griffen ineinander. Was jemand tun durfte oder schuldete, hing von seiner Stellung und den örtlichen Regeln ab."
@@ -648,6 +673,11 @@
           "text": "Zwei Menschen stehen wegen desselben Falls vor Gericht. Einer beruft sich auf seine adelige Herkunft.",
           "target": 0,
           "feedback": "Für beide gilt das Gesetz unabhängig von ihrem Familienrang."
+        },
+        {
+          "text": "Eine Familie entscheidet selbst, ob und wie sie religiöse Feste feiert.",
+          "target": 1,
+          "feedback": "Die Glaubensfreiheit schützt auch das Ausleben einer Religion."
         }
       ],
       "conclusion": "Unterscheide zwischen einem verbrieften Recht und der Frage, wie leicht Menschen es im Alltag nutzen können."
