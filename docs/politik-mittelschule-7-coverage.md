@@ -1,6 +1,6 @@
 # Politics and Society 7 Mittelschule coverage
 
-The package covers learning area 3 (Politik und Gesellschaft) of the Bavarian Grade 7 GPG curriculum for both tracks: the [Regelklasse R7](https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/7/gpg/regelklasse) and the [Mittlere-Reife-Klasse M7](https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/7/gpg/mittlere-reife-klasse), both fetched live on 20 November 2026. The official pages give no hours for the learning area. [The coverage matrix](../politik-mittelschule-7/coverage.json) records all four expectations per track verbatim and links each to lessons. Learning areas 1, 2 and 4 of Grade 7 GPG are outside this package, as in the [Grade 6 package](politik-mittelschule-6-coverage.md).
+The package covers learning area 3 (Politik und Gesellschaft) of the Bavarian Grade 7 GPG curriculum for both tracks: the [Regelklasse R7](https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/7/gpg/regelklasse) and the [Mittlere-Reife-Klasse M7](https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/7/gpg/mittlere-reife-klasse), both fetched live on 20 November 2026. The official pages give no hours for the learning area. [The coverage matrix](../politik-mittelschule-7/coverage.json) records all four expectations per track verbatim and links each to lessons. Learning areas 1, 2 and 4 of Grade 7 GPG are outside this package. The [Grade 6 package](politik-mittelschule-6-coverage.md) covers all four learning areas.
 
 | Expectation (R7 / M7) | Lessons | M7 difference |
 | --- | --- | --- |

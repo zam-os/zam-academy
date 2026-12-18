@@ -316,7 +316,7 @@ input[type="checkbox"] {
 }
 .stages {
   display: grid;
-  grid-template-columns: minmax(0, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 28rem), 1fr));
   gap: 1.2rem;
   align-items: start;
 }
@@ -949,23 +949,28 @@ dialog::backdrop {
   text-decoration: none;
 }
 
-/* ---------- Lernbereich 3 ---------- */
-[data-lb="3"] {
-  --accent: #623eaa;
-  --accent-soft: #ede5fc;
-  --stage-grad: linear-gradient(135deg, #563387, #8f3a64);
+/* One hue per Lernbereich, also for the explicit theme override. */
+[data-lb="1"] { --stage-hue: 200; }
+[data-lb="2"] { --stage-hue: 22; }
+[data-lb="3"] { --stage-hue: 270; }
+[data-lb="4"] { --stage-hue: 162; }
+
+[data-lb] {
+  --accent: hsl(var(--stage-hue) 65% 32%);
+  --accent-soft: hsl(var(--stage-hue) 58% 94%);
+  --stage-grad: linear-gradient(125deg, var(--accent), hsl(calc(var(--stage-hue) + 22) 60% 28%));
 }
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) [data-lb="3"] {
-    --accent: #d9bfff;
-    --accent-soft: #352646;
-    --stage-grad: linear-gradient(135deg, #533583, #7d315d);
+  :root:not([data-theme="light"]) [data-lb] {
+    --accent: hsl(var(--stage-hue) 78% 79%);
+    --accent-soft: hsl(var(--stage-hue) 32% 19%);
+    --stage-grad: linear-gradient(125deg, hsl(var(--stage-hue) 60% 30%), hsl(calc(var(--stage-hue) + 22) 55% 22%));
   }
 }
-:root[data-theme="dark"] [data-lb="3"] {
-  --accent: #d9bfff;
-  --accent-soft: #352646;
-  --stage-grad: linear-gradient(135deg, #533583, #7d315d);
+:root[data-theme="dark"] [data-lb] {
+  --accent: hsl(var(--stage-hue) 78% 79%);
+  --accent-soft: hsl(var(--stage-hue) 32% 19%);
+  --stage-grad: linear-gradient(125deg, hsl(var(--stage-hue) 60% 30%), hsl(calc(var(--stage-hue) + 22) 55% 22%));
 }
 .stage {
   border-top: 5px solid var(--accent);
@@ -1722,4 +1727,25 @@ article[data-lb] .panel {
     flex-direction: column;
     gap: 0.1rem;
   }
+}
+
+.map-label {
+  font-size: 19px;
+  font-weight: 700;
+  fill: var(--ink);
+  stroke: var(--surface);
+  stroke-width: 4px;
+  paint-order: stroke;
+}
+.scene-sub {
+  font-size: 16px;
+  fill: var(--ink);
+}
+.svg-part.is-active .map-label {
+  text-decoration: underline;
+}
+
+.figure-svg .svg-badge-bg {
+  stroke: var(--surface);
+  stroke-width: 1.5px;
 }

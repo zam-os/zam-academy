@@ -35,7 +35,7 @@ import {
   shuffle,
 } from "./workshop";
 import { renderWorkshopViz } from "./workshop-viz";
-import { parseTrainingDeepLink, zamEnrolRequest } from "./zam/zam-link";
+import { parseTrainingDeepLink, zamEnrolRequest, ZAM_CELL_TITLE } from "./zam/zam-link";
 
 let progress = loadProgress();
 let view: "path" | "lesson" | "reference" = "path";
@@ -140,11 +140,11 @@ function status(lesson: Lesson): string {
 
 function renderPath(): string {
   const stats = completion(progress);
-  return `<section class="hero" data-lb="3">
+  return `<section class="hero">
     <div>
-      <span class="eyebrow">MITTELSCHULE BAYERN · KLASSE 6 · GPG LERNBEREICH 3</span>
-      <h1>Politik und Gesellschaft</h1>
-      <p>Wer durfte im Mittelalter bestimmen? Erkunde Burg, Kloster und Stadt. Vergleiche, welche Möglichkeiten Menschen damals hatten und welche Freiheiten du heute hast.</p>
+      <span class="eyebrow">MITTELSCHULE BAYERN · KLASSE 6 · GPG · LERNBEREICHE 1–4</span>
+      <h1>Geschichte, Politik und Geographie</h1>
+      <p>Wie prägen Berge und Meere das Leben? Wer hatte im Mittelalter das Sagen? Erkunde Europa und Amerika, folge den Spuren der Vergangenheit und finde heraus, wie du in deiner Gemeinde mitreden kannst.</p>
       <button type="button" class="button accent" data-open="${esc(progress.activeLessonId)}">${stats.completed ? "Weiterlernen" : "Loslegen"}</button>
     </div>
     <figure class="hero-art">
@@ -158,7 +158,7 @@ function renderPath(): string {
       const complete = lessons.filter((lesson) =>
         isComplete(progress, lesson.id),
       ).length;
-      return `<section class="stage" data-lb="${stage.lb}"><div class="stage-header"><span class="stage-icon" aria-hidden="true">${svgIcon("crest", 22)}</span><div><span class="eyebrow">LERNBEREICH ${stage.lb}</span><h3>${esc(stage.shortTitle)}</h3></div><span class="stage-count">${complete} / ${lessons.length}</span></div><ol>${lessons.map((lesson) => `<li><button type="button" class="lesson-link ${isComplete(progress, lesson.id) ? "complete" : ""}" data-open="${lesson.id}"><span class="lesson-dot" aria-hidden="true">${isComplete(progress, lesson.id) ? svgIcon("check", 16) : svgIcon("circle", 10)}</span><span><strong>${esc(lesson.title)}</strong><small>${esc(lesson.period)}</small></span><span class="lesson-status">${status(lesson)}</span></button></li>`).join("")}</ol></section>`;
+      return `<section class="stage" data-lb="${stage.lb}"><div class="stage-header"><span class="stage-icon" aria-hidden="true">${svgIcon(stage.icon, 22)}</span><div><span class="eyebrow">LERNBEREICH ${stage.lb}</span><h3>${esc(stage.shortTitle)}</h3></div><span class="stage-count">${complete} / ${lessons.length}</span></div><ol>${lessons.map((lesson) => `<li><button type="button" class="lesson-link ${isComplete(progress, lesson.id) ? "complete" : ""}" data-open="${lesson.id}"><span class="lesson-dot" aria-hidden="true">${isComplete(progress, lesson.id) ? svgIcon("check", 16) : svgIcon("circle", 10)}</span><span><strong>${esc(lesson.title)}</strong><small>${esc(lesson.period)}</small></span><span class="lesson-status">${status(lesson)}</span></button></li>`).join("")}</ol></section>`;
     })
     .join(
       "",
@@ -206,7 +206,7 @@ function renderLesson(): string {
   const visible = LESSONS;
   const index = visible.indexOf(lesson);
   return `<article lang="de" data-lb="${lesson.lb}"><div class="lesson-top"><button type="button" class="text-button" data-view="path">← Zum Lernpfad</button><label class="level-select">Arbeitsweise <select id="level"><option value="1" ${progress.level === 1 ? "selected" : ""}>Level 1 · mit Leitfragen</option><option value="2" ${progress.level === 2 ? "selected" : ""}>Level 2 · Transfer</option></select></label></div>
-  <header class="lesson-heading"><span class="eyebrow eyebrow-icon">${svgIcon("crest", 14)} LERNBEREICH ${stage.lb} · ${esc(stage.shortTitle)}</span><h1>${esc(lesson.title)}</h1><p class="period">${esc(lesson.period)}</p><p class="intro">${esc(lesson.intro)}</p>${lesson.review ? `<p class="review-note">↺ ${esc(lesson.review)}</p>` : ""}</header>
+  <header class="lesson-heading"><span class="eyebrow eyebrow-icon">${svgIcon(stage.icon, 14)} LERNBEREICH ${stage.lb} · ${esc(stage.shortTitle)}</span><h1>${esc(lesson.title)}</h1><p class="period">${esc(lesson.period)}</p><p class="intro">${esc(lesson.intro)}</p>${lesson.review ? `<p class="review-note">↺ ${esc(lesson.review)}</p>` : ""}</header>
   <div class="lesson-columns"><div class="lesson-content"><section class="panel reading"><span class="eyebrow eyebrow-icon">${svgIcon("book", 14)} 01 · VERSTEHEN</span><p>${esc(lesson.paragraphs[0])}</p>${lesson.figures.map((figId) => renderFigure(figId, figureParts.get(figId) ?? 0)).join("")}${lesson.paragraphs
     .slice(1)
     .map((paragraph) => `<p>${esc(paragraph)}</p>`)
@@ -227,7 +227,7 @@ function renderLesson(): string {
 function renderReference(): string {
   return `<section class="reference"><span class="eyebrow">NACHSCHLAGEN</span><h1>Orientierung behalten</h1>${STAGES.map(
     (stage) =>
-      `<section class="panel" data-lb="${stage.lb}"><h2 class="heading-icon">${svgIcon("crest", 18)} ${esc(stage.shortTitle)}</h2><dl>${LESSONS.filter(
+      `<section class="panel" data-lb="${stage.lb}"><h2 class="heading-icon">${svgIcon(stage.icon, 18)} ${esc(stage.shortTitle)}</h2><dl>${LESSONS.filter(
         (lesson) => lesson.lb === stage.lb,
       )
         .map(
@@ -491,8 +491,8 @@ function dialog(title: string, body: string): HTMLDialogElement {
 function showZam(): void {
   const request = zamEnrolRequest();
   const element = dialog(
-    "Politik und Gesellschaft mit ZAM behalten",
-    `<p>Hier erarbeitest du Zusammenhänge. ZAM erinnert dich später mit kurzen Fragen daran. Jede Karte führt zur passenden Lektion zurück. Die Zelle enthält ${LESSONS.length * 2} Karten, zwei zu jeder Lektion.</p><p>Die Karten bekommst du über den Academy-Katalog in ZAM Desktop. Suche unter „Aus der ZAM Academy“ nach „Politik und Gesellschaft 6 Mittelschule (ZAM Academy)“. Ist das Paket noch nicht gelistet, kannst du bis zur Veröffentlichung hier weiterlernen.</p><p>Du kannst deinem Agenten auch sagen:</p><div class="request"><code>${esc(request)}</code><button type="button" class="button secondary" id="copy">Kopieren</button></div><p class="small" id="copy-status" role="status">Dein App-Fortschritt und deine Texte werden dabei nicht übertragen.</p><button type="button" class="button accent" data-close>Weiterlernen</button>`,
+    "GPG mit ZAM behalten",
+    `<p>Hier erarbeitest du Zusammenhänge. ZAM erinnert dich später mit kurzen Fragen daran. Jede Karte führt zur passenden Lektion zurück. Die Zelle enthält ${LESSONS.length * 2} Karten, zwei zu jeder Lektion.</p><p>Die Karten bekommst du über den Academy-Katalog in ZAM Desktop. Suche unter „Aus der ZAM Academy“ nach „${esc(ZAM_CELL_TITLE)}“. Ist das Paket noch nicht gelistet, kannst du bis zur Veröffentlichung hier weiterlernen.</p><p>Du kannst deinem Agenten auch sagen:</p><div class="request"><code>${esc(request)}</code><button type="button" class="button secondary" id="copy">Kopieren</button></div><p class="small" id="copy-status" role="status">Dein App-Fortschritt und deine Texte werden dabei nicht übertragen.</p><button type="button" class="button accent" data-close>Weiterlernen</button>`,
   );
   element.querySelector("#copy")!.addEventListener("click", async () => {
     try {

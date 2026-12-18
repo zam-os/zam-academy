@@ -32,7 +32,7 @@ const instructions = execFileSync(
   ["-p", zip, `${name}/README-START.txt`],
   { encoding: "utf8" },
 );
-assert.match(instructions, /POLITIK UND GESELLSCHAFT 6 MITTELSCHULE/);
+assert.match(instructions, /GPG 6 MITTELSCHULE/);
 assert.match(instructions, /In einer Lektion.*Arbeitsweise/);
 assert.ok(instructions.includes("Level 1 · mit Leitfragen"));
 assert.ok(instructions.includes("Level 2 · Transfer"));

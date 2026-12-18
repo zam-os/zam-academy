@@ -1,15 +1,105 @@
 {
   "curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/6/gpg/regelklasse",
-  "checked": "2026-11-19",
+  "checked": "2026-12-18",
   "curriculum_sha256": "9f1693e7e507795de94f5f299dc6a1d034c0d0260db712fb28f89773a8f840d1",
   "school_type": "mittelschule",
   "grade": 6,
   "subject": "gpg",
-  "scope": "Lernbereich 3 only",
+  "scope": "GPG 6 · Lernbereiche 1–4",
   "track": "Grade 6 Regelklasse; the M-Zug starts in Grade 7.",
-  "hours": "The official page does not allocate hours to the learning area.",
+  "hours": "No hours specified per learning area.",
   "optional_lessons": [],
   "rows": [
+    {
+      "lb": 1,
+      "position": 1,
+      "competence": "orientieren sich topographisch und naturräumlich in Europa und vergleichen die Vielfalt von Natur und Kultur in verschiedenen europäischen Ländern.",
+      "lessons": [
+        "europa"
+      ],
+      "status": "implemented",
+      "evidence": "Locate Portugal, Germany and Türkiye and compare waterways, transport and languages in Lisbon and Istanbul."
+    },
+    {
+      "lb": 1,
+      "position": 2,
+      "competence": "stellen exemplarisch einzelne unterschiedliche Tourismusregionen in Europa unter ökologischen, ökonomischen und sozialen Gesichtspunkten einander gegenüber.",
+      "lessons": [
+        "tourismus"
+      ],
+      "status": "implemented",
+      "evidence": "Compare Alpine skiing and Mediterranean beach tourism across environment, income and local life, then evaluate a shuttle bus."
+    },
+    {
+      "lb": 1,
+      "position": 3,
+      "competence": "orientieren sich topographisch und naturräumlich in Mittel- und Südamerika und erläutern die Kolonialisierung durch die Europäer aus ökonomischen und kulturellen Motiven.",
+      "lessons": [
+        "amerika"
+      ],
+      "status": "implemented",
+      "evidence": "Locate the land bridge, Andes and Amazon lowlands. Rewrite an exhibition label to contrast Spanish motives and Indigenous experiences."
+    },
+    {
+      "lb": 1,
+      "position": 4,
+      "competence": "stellen Ursachen und Auswirkungen von Naturgefahren und Naturkatastrophen auf Mensch und Natur an einzelnen Raumbeispielen dar.",
+      "lessons": [
+        "naturgefahren"
+      ],
+      "status": "implemented",
+      "evidence": "Trace flooding in Passau and earthquakes in Peru from causes to impacts on people and nature, then compare protection."
+    },
+    {
+      "lb": 2,
+      "position": 1,
+      "competence": "stellen die Lebens- und Arbeitsbedingungen der Menschen im Mittelalter auf dem Land und in der Stadt dar und vergleichen sie mit heute.",
+      "lessons": [
+        "alltag"
+      ],
+      "status": "implemented",
+      "evidence": "Compare harvest, dues, guild training and living conditions with modern farm and bakery work."
+    },
+    {
+      "lb": 2,
+      "position": 2,
+      "competence": "erkennen in einem heutigen Stadtbild historische Spuren einer mittelalterlichen Stadt und begründen deren Bedeutung für das gesellschaftliche Leben früher und heute.",
+      "lessons": [
+        "stadtspuren"
+      ],
+      "status": "supported",
+      "evidence": "Interpret gate, wall and market in a model plan and discuss Nuremberg. Learners check actual traces on a current plan or on site with their class."
+    },
+    {
+      "lb": 2,
+      "position": 3,
+      "competence": "benennen wichtige medizinische, technische und kulturelle Errungenschaften des Islam, die auf vielfältige Weise vom Morgenland ins Abendland gelangten, und erklären so den Einfluss auf den Übergang in ein neues Zeitalter.",
+      "lessons": [
+        "wissen"
+      ],
+      "status": "implemented",
+      "evidence": "Trace medicine, papermaking and the oud across languages and explain how translation and cheaper copies spread knowledge."
+    },
+    {
+      "lb": 2,
+      "position": 4,
+      "competence": "beschreiben wichtige Erfindungen und Erkenntnisse zu Beginn der Neuzeit, begründen diese als Voraussetzung für zahlreiche von Europa ausgehende Entdeckungsreisen und belegen deren Auswirkungen bis in die Gegenwart.",
+      "lessons": [
+        "seefahrt"
+      ],
+      "status": "implemented",
+      "evidence": "Connect navigation, shipbuilding, printing and Atlantic voyages with conquest and the potato in Europe today."
+    },
+    {
+      "lb": 2,
+      "position": 5,
+      "competence": "beschreiben Ursachen und Ablauf der Reformation und erläutern die politischen, religiösen und wirtschaftlichen Konsequenzen der Kirchenspaltung.",
+      "lessons": [
+        "reformation"
+      ],
+      "status": "implemented",
+      "evidence": "Relate the indulgence controversy to the schism and distinguish religious, political and economic consequences through 1648."
+    },
     {
       "lb": 3,
       "position": 1,
@@ -36,6 +126,36 @@
       "status": "implemented",
       "evidence": "Three-estate diagram and classification, town and countryside comparison, and written judgments about occupational freedom, legal equality and the practical ability to exercise rights.",
       "additional": "Learners can discuss how different answers weigh practical barriers to using a right."
+    },
+    {
+      "lb": 4,
+      "position": 1,
+      "competence": "recherchieren in ihrem familiären Umfeld die Motive für die Wahl des eigenen Wohnortes (z. B. Freizeitwert, Verkehrsanbindungen) und beurteilen diese Entscheidung.",
+      "lessons": [
+        "wohnort"
+      ],
+      "status": "supported",
+      "evidence": "Prepare open questions and weigh commuting, rent and family support. The voluntary family interview stays outside the app."
+    },
+    {
+      "lb": 4,
+      "position": 2,
+      "competence": "stellen den Aufbau und die Funktionszusammenhänge der kommunalen Selbstverwaltung sowie die Mitwirkungsmöglichkeiten der Bürgerinnen und Bürger in der Gemeinde dar.",
+      "lessons": [
+        "gemeinde"
+      ],
+      "status": "implemented",
+      "evidence": "Distinguish council, mayor and administration, elections, youth input, petitions and referendums in Bavaria."
+    },
+    {
+      "lb": 4,
+      "position": 3,
+      "competence": "erläutern ausgehend von einem aktuellen Fallbeispiel aus ihrem Umfeld die kommunal-politischen Entscheidungsprozesse und erproben ihre Mitwirkungsmöglichkeiten bei exemplarischen Fällen an ihrem Wohnort.",
+      "lessons": [
+        "mitreden"
+      ],
+      "status": "supported",
+      "evidence": "Practise with a fictional cycle parking decision. Learners research a current local agenda, try participation locally and verify the outcome outside the app."
     }
   ]
 }

@@ -55,5 +55,5 @@ export interface Stage {
   lb: number;
   title: string;
   shortTitle: string;
-  icon: string;
+  icon: "book" | "crest" | "compass" | "pen";
 }

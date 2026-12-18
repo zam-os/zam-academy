@@ -6,7 +6,7 @@ export const ZAM_ACADEMY_APP_URL =
 
 /** The ZAM cell that keeps what this app teaches (cell.json in this folder). */
 export const ZAM_CELL_ID = "zam-academy:politik-mittelschule-6";
-export const ZAM_CELL_TITLE = "Politik und Gesellschaft 6 Mittelschule (ZAM Academy)";
+export const ZAM_CELL_TITLE = "Geschichte/Politik/Geographie 6 Mittelschule (ZAM Academy)";
 
 /**
  * The link a ZAM card cites for a lesson. Lesson ids are a public contract:

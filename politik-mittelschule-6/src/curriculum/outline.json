@@ -1,10 +1,28 @@
 {
   "stages": [
     {
+      "lb": 1,
+      "title": "Lebensraum Erde",
+      "shortTitle": "Lebensraum Erde",
+      "icon": "compass"
+    },
+    {
+      "lb": 2,
+      "title": "Zeit und Wandel",
+      "shortTitle": "Zeit und Wandel",
+      "icon": "book"
+    },
+    {
       "lb": 3,
       "title": "Politik und Gesellschaft",
       "shortTitle": "Politik und Gesellschaft",
-      "icon": "◆"
+      "icon": "crest"
+    },
+    {
+      "lb": 4,
+      "title": "Lebenswelt",
+      "shortTitle": "Lebenswelt",
+      "icon": "pen"
     }
   ],
   "sources": [
@@ -42,6 +60,21 @@
       "id": "grundgesetz",
       "label": "Gesetze im Internet · Grundgesetz (Art. 3, 4 und 12)",
       "url": "https://www.gesetze-im-internet.de/gg/BJNR000010949.html"
+    },
+    {
+      "id": "go29",
+      "label": "Bayerische Gemeindeordnung · Art. 29 Hauptorgane",
+      "url": "https://www.gesetze-bayern.de/Content/Document/BayGO-29"
+    },
+    {
+      "id": "go36",
+      "label": "Bayerische Gemeindeordnung · Art. 36 Vollzug der Beschlüsse des Gemeinderats",
+      "url": "https://www.gesetze-bayern.de/Content/Document/BayGO-36"
+    },
+    {
+      "id": "go18a",
+      "label": "Bayerische Gemeindeordnung · Art. 18a Bürgerbegehren und Bürgerentscheid",
+      "url": "https://www.gesetze-bayern.de/Content/Document/BayGO-18a"
     }
   ],
   "terms": [
@@ -50,8 +83,24 @@
       "Eine Leistung, die jemand schuldet, etwa einen Teil der Ernte oder Geld."
     ],
     [
+      "Ablass",
+      "Nach katholischer Lehre ein Erlass zeitlicher Strafen für Sünden, deren Schuld bereits vergeben ist."
+    ],
+    [
+      "Bürgerbegehren",
+      "Antrag von Gemeindebürgern, über eine bestimmte örtliche Frage abstimmen zu lassen."
+    ],
+    [
+      "Bürgerentscheid",
+      "Abstimmung der Stimmberechtigten einer Gemeinde über eine Sachfrage."
+    ],
+    [
       "Bürgerrecht",
       "Besondere Rechte in einer mittelalterlichen Stadt. Nicht alle Stadtbewohner besaßen es."
+    ],
+    [
+      "Gemeinderat",
+      "Gewähltes Gremium, das über viele Angelegenheiten der Gemeinde entscheidet. In Bayern gehört die erste Bürgermeisterin oder der erste Bürgermeister dazu."
     ],
     [
       "Grundherr",
@@ -62,12 +111,36 @@
       "In Bayern ein Bezirk, in dem ein Grundherr – etwa ein Kloster oder ein Adeliger – für bestimmte Fälle Gerichtsrechte hatte."
     ],
     [
+      "Indigene Völker",
+      "Völker, die bereits vor der Kolonialisierung in einem Gebiet lebten, und ihre Nachfahren."
+    ],
+    [
       "Klerus",
       "Die Geistlichkeit. Dazu gehörten im Ständemodell zum Beispiel Priester, Mönche und Nonnen."
     ],
     [
+      "Kolonialisierung",
+      "Eine fremde Macht bringt Gebiete und die dort lebenden Menschen unter ihre Herrschaft."
+    ],
+    [
+      "Mobilität",
+      "Die Möglichkeit, den Ort zu wechseln, etwa auf dem Schulweg oder bei einem Umzug."
+    ],
+    [
+      "Naturgefahr",
+      "Ein Naturvorgang wie ein Erdbeben, der Menschen oder ihre Lebensgrundlagen gefährden kann."
+    ],
+    [
+      "Naturraum",
+      "Gebiet, das durch Merkmale wie Klima, Gewässer oder Gebirge geprägt ist."
+    ],
+    [
       "Ordensregel",
       "Regeln für das gemeinsame Leben in einer Ordensgemeinschaft."
+    ],
+    [
+      "Reformation",
+      "Bewegung zur Erneuerung der Kirche im 16. Jahrhundert, aus der evangelische Kirchen hervorgingen."
     ],
     [
       "Skriptorium",
@@ -76,6 +149,14 @@
     [
       "Stand",
       "Eine Gruppe mit einer bestimmten Stellung und mit Rechten und Pflichten."
+    ],
+    [
+      "Topographie",
+      "Lage und Anordnung von Orten, Gewässern und Geländeformen."
+    ],
+    [
+      "Tourismus",
+      "Reisen und Aufenthalte außerhalb der gewohnten Umgebung sowie Angebote für Reisende."
     ],
     [
       "Weltliche Herrschaft",
