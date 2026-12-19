@@ -1,11 +1,11 @@
 {
   "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
   "tile_id": "zam-academy:mathematik-realschule-9",
-  "version": "2026.10.1",
+  "version": "2026.12.1",
   "title": "Mathematik 9 Realschule (ZAM Academy)",
   "description": "Hält fest, was du in der ZAM Academy zu Mathematik 9 (Realschule Bayern, LehrplanPLUS) geübt hast: rechtwinklige Dreiecke und Trigonometrie, Kreis und Körper, Systeme linearer Gleichungen, quadratische Funktionen, Daten und Zufall. Jede Karte verlinkt die Lektion mit Labor und Aufgaben.",
   "publisher": "ZAM Academy",
-  "published_at": "2026-10-20T12:00:00Z",
+  "published_at": "2026-12-19T12:00:00Z",
   "sources": [
     {
       "uri": "https://academy.zam-os.org/mathematik-realschule-9/",
@@ -4531,15 +4531,15 @@
       ]
     },
     {
-      "id": "01K8MATH9RS000000000000A25",
-      "atom_uri": "urn:zam:atom:01K8MATH9RS000000000000A25",
+      "id": "01MA745GJBJ9HTCA2GX694SJ0P",
+      "atom_uri": "urn:zam:atom:01MA745GJBJ9HTCA2GX694SJ0P",
       "namespace": "zam-academy-mathematik-realschule-9",
-      "slug": "m9-baumdiagramm-pfadregeln",
-      "title": "Mehrstufige Zufallsexperimente: Baumdiagramm und Pfadregeln",
+      "slug": "m9-ergebnisraum-ereignis",
+      "title": "Ergebnisraum, Ereignis und Gegenereignis",
       "domain": "mathematik/stochastik",
       "reduction": "axiomatic",
       "typical_age_min": 14,
-      "source_link": "https://academy.zam-os.org/mathematik-realschule-9/#lesson=dz-1-baumdiagramm",
+      "source_link": "https://academy.zam-os.org/mathematik-realschule-9/#lesson=dz-6-ergebnisraum",
       "prerequisites": [],
       "curricula": [
         {
@@ -4567,6 +4567,360 @@
           "track": "II_III",
           "topic_code": "lb7",
           "topic_title": "Daten und Zufall"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA745GJBX33TY4YKNH4841WK",
+          "slug": "m9-ergebnisraum-definition",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/mathematik-realschule-9/#lesson=dz-6-ergebnisraum",
+          "question": "Was enthält der Ergebnisraum eines Zufallsexperiments?",
+          "concept": "alle möglichen Ergebnisse",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "alle möglichen Ergebnisse",
+              "nur die erwarteten Ergebnisse"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "nur die erwarteten Ergebnisse",
+              "reason": "Auch seltene Ergebnisse sind möglich."
+            },
+            {
+              "text": "nur die beobachteten Ergebnisse",
+              "reason": "Der Ergebnisraum steht schon vor dem Versuch fest."
+            }
+          ]
+        },
+        {
+          "id": "01MA745GJBFKZBHPY5E8MXX4JT",
+          "slug": "m9-ereignis-teilmenge",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/mathematik-realschule-9/#lesson=dz-6-ergebnisraum",
+          "question": "Welche Beziehung besteht zwischen einem Ereignis E und dem Ergebnisraum Ω?",
+          "concept": "E ist eine Teilmenge von Ω.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "E ist eine Teilmenge von Ω.",
+              "E ist immer gleich Ω."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "E ist immer gleich Ω.",
+              "reason": "Ein Ereignis kann nur einen Teil der möglichen Ergebnisse enthalten."
+            },
+            {
+              "text": "E enthält immer genau ein Ergebnis.",
+              "reason": "Ein Ereignis kann mehrere Ergebnisse oder gar keines enthalten."
+            }
+          ]
+        },
+        {
+          "id": "01MA745GJB8M78S31WEDZD3ABW",
+          "slug": "m9-einstufiges-gegenereignis",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/mathematik-realschule-9/#lesson=dz-6-ergebnisraum",
+          "question": "Beim Wurf eines normalen Würfels gilt E = „Augenzahl kleiner als 3“. Welche Ergebnisse hat das Gegenereignis?",
+          "concept": "3, 4, 5 und 6",
+          "materiality": "material",
+          "sample_solution": "E enthält 1 und 2. Zu Ē gehören alle übrigen Augenzahlen: 3, 4, 5 und 6.",
+          "choice_distractors": [
+            {
+              "text": "2, 4 und 6",
+              "reason": "Gerade Augenzahlen bilden ein anderes Ereignis und enthalten hier die 2."
+            },
+            {
+              "text": "1 und 2",
+              "reason": "Diese Zahlen gehören zu E selbst."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MA745GJBQYR3PMSC537K3V0R",
+      "atom_uri": "urn:zam:atom:01MA745GJBQYR3PMSC537K3V0R",
+      "namespace": "zam-academy-mathematik-realschule-9",
+      "slug": "m9-laplace-wahrscheinlichkeit",
+      "title": "Laplace-Wahrscheinlichkeit und gleich wahrscheinliche Ergebnisse",
+      "domain": "mathematik/stochastik",
+      "reduction": "axiomatic",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/mathematik-realschule-9/#lesson=dz-7-laplace",
+      "prerequisites": [
+        {
+          "atom_id": "01MA745GJBJ9HTCA2GX694SJ0P"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "mathematik-realschule-9",
+          "topic_code": "stage-5-daten-zufall",
+          "topic_title": "Etappe 5: Daten und Zufall"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "realschule",
+          "grade": 9,
+          "subject": "mathematik",
+          "exam_relevant": true,
+          "track": "I",
+          "topic_code": "lb8",
+          "topic_title": "Daten und Zufall"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "realschule",
+          "grade": 9,
+          "subject": "mathematik",
+          "exam_relevant": true,
+          "track": "II_III",
+          "topic_code": "lb7",
+          "topic_title": "Daten und Zufall"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA745GJBGFMWJNXVYW0METE6",
+          "slug": "m9-laplace-voraussetzung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/mathematik-realschule-9/#lesson=dz-7-laplace",
+          "question": "Wann ist ein Zufallsexperiment mit endlich vielen möglichen Ergebnissen ein Laplace-Experiment?",
+          "concept": "wenn alle Ergebnisse gleich wahrscheinlich sind",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "wenn alle Ergebnisse gleich wahrscheinlich sind",
+              "wenn alle Ergebnisse gleich oft beobachtet wurden"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "wenn alle Ergebnisse gleich oft beobachtet wurden",
+              "reason": "Die beobachteten Häufigkeiten schwanken."
+            },
+            {
+              "text": "wenn alle Ergebnisse nummeriert sind",
+              "reason": "Nummern ändern die Wahrscheinlichkeiten nicht."
+            }
+          ]
+        },
+        {
+          "id": "01MA745GJBMZY3M20AARJX29CP",
+          "slug": "m9-laplace-nenner",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/mathematik-realschule-9/#lesson=dz-7-laplace",
+          "question": "Welche Anzahl steht bei einer Laplace-Wahrscheinlichkeit im Nenner?",
+          "concept": "die Anzahl aller möglichen Ergebnisse",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "die Anzahl aller möglichen Ergebnisse",
+              "die Anzahl der ungünstigen Ergebnisse"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "die Anzahl der ungünstigen Ergebnisse",
+              "reason": "Auch günstige Ergebnisse gehören in den Nenner."
+            },
+            {
+              "text": "die Anzahl der beobachteten Versuche",
+              "reason": "Die Versuchsanzahl gehört zur relativen Häufigkeit."
+            }
+          ]
+        },
+        {
+          "id": "01MA745GJB79GAJR4W11CTSED1",
+          "slug": "m9-laplace-gewinnlose",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/mathematik-realschule-9/#lesson=dz-7-laplace",
+          "question": "Aus 12 gleichartigen Losen wird eines blind gezogen. Drei Lose gewinnen. Wie groß ist die Gewinnwahrscheinlichkeit?",
+          "concept": "ein Viertel",
+          "materiality": "material",
+          "sample_solution": "Es gibt drei günstige und zwölf gleich wahrscheinliche Ergebnisse. 3/12 = 1/4.",
+          "choice_distractors": [
+            {
+              "text": "ein Drittel",
+              "reason": "Das wäre das Verhältnis von Gewinnen zu Nieten."
+            },
+            {
+              "text": "eine Hälfte",
+              "reason": "Gewinn und Verlust sind hier nicht gleich wahrscheinlich."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MA745GJBTH3VDRF71NXGD7RX",
+      "atom_uri": "urn:zam:atom:01MA745GJBTH3VDRF71NXGD7RX",
+      "namespace": "zam-academy-mathematik-realschule-9",
+      "slug": "m9-empirisches-gesetz-grosser-zahlen",
+      "title": "Relative Häufigkeit und empirisches Gesetz der großen Zahlen",
+      "domain": "mathematik/stochastik",
+      "reduction": "axiomatic",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/mathematik-realschule-9/#lesson=dz-8-grosse-zahlen",
+      "prerequisites": [
+        {
+          "atom_id": "01MA745GJBQYR3PMSC537K3V0R"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "mathematik-realschule-9",
+          "topic_code": "stage-5-daten-zufall",
+          "topic_title": "Etappe 5: Daten und Zufall"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "realschule",
+          "grade": 9,
+          "subject": "mathematik",
+          "exam_relevant": true,
+          "track": "I",
+          "topic_code": "lb8",
+          "topic_title": "Daten und Zufall"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "realschule",
+          "grade": 9,
+          "subject": "mathematik",
+          "exam_relevant": true,
+          "track": "II_III",
+          "topic_code": "lb7",
+          "topic_title": "Daten und Zufall"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA745GJB04VNJX34NPKY2CSY",
+          "slug": "m9-relative-haeufigkeit",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/mathematik-realschule-9/#lesson=dz-8-grosse-zahlen",
+          "question": "Wie berechnest du die relative Häufigkeit eines Ereignisses?",
+          "concept": "Trefferzahl geteilt durch die Versuchsanzahl",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Trefferzahl geteilt durch die Versuchsanzahl",
+              "Versuchsanzahl geteilt durch die Trefferzahl"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Versuchsanzahl geteilt durch die Trefferzahl",
+              "reason": "Das vertauscht Zähler und Nenner."
+            },
+            {
+              "text": "Trefferzahl geteilt durch die Zahl der Fehlschläge",
+              "reason": "Im Nenner stehen alle Versuche."
+            }
+          ]
+        },
+        {
+          "id": "01MA745GJBHCW0EPCWP1XG2V7Q",
+          "slug": "m9-grosse-zahlen-aussage",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/mathematik-realschule-9/#lesson=dz-8-grosse-zahlen",
+          "question": "Was beobachtest du bei vielen unabhängigen Wiederholungen eines Zufallsexperiments unter gleichen Bedingungen?",
+          "concept": "Die relative Häufigkeit stabilisiert sich meist in der Nähe der Wahrscheinlichkeit.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die relative Häufigkeit stabilisiert sich meist in der Nähe der Wahrscheinlichkeit.",
+              "Die relative Häufigkeit erreicht immer exakt die Wahrscheinlichkeit."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Die relative Häufigkeit erreicht immer exakt die Wahrscheinlichkeit.",
+              "reason": "Auch lange Reihen können vom berechneten Wert abweichen."
+            },
+            {
+              "text": "Die Wahrscheinlichkeit verändert sich mit jedem beobachteten Treffer.",
+              "reason": "Die Beobachtung ändert die Modellwahrscheinlichkeit nicht."
+            }
+          ]
+        },
+        {
+          "id": "01MA745GJBY8ZBTMZ2Z3YPQ2FQ",
+          "slug": "m9-haeufigkeit-modell-abstand",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/mathematik-realschule-9/#lesson=dz-8-grosse-zahlen",
+          "question": "Eine Sechs fällt 10-mal in 50 Würfen. Das Modell ergibt rund 16,7 %. Um wie viele Prozentpunkte liegt der Messwert darüber?",
+          "concept": "rund 3,3 Prozentpunkte",
+          "materiality": "material",
+          "sample_solution": "10 von 50 ergeben 20 %. 20 % − 16,7 % sind 3,3 Prozentpunkte.",
+          "choice_distractors": [
+            {
+              "text": "rund 20 Prozentpunkte",
+              "reason": "20 % ist der Messwert selbst."
+            },
+            {
+              "text": "rund 16,7 Prozentpunkte",
+              "reason": "16,7 % ist der Modellwert selbst."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01K8MATH9RS000000000000A25",
+      "atom_uri": "urn:zam:atom:01K8MATH9RS000000000000A25",
+      "namespace": "zam-academy-mathematik-realschule-9",
+      "slug": "m9-baumdiagramm-pfadregeln",
+      "title": "Mehrstufige Zufallsexperimente: Baumdiagramm und Pfadregeln",
+      "domain": "mathematik/stochastik",
+      "reduction": "axiomatic",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/mathematik-realschule-9/#lesson=dz-1-baumdiagramm",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "mathematik-realschule-9",
+          "topic_code": "stage-5-daten-zufall",
+          "topic_title": "Etappe 5: Daten und Zufall"
         }
       ],
       "practice_items": [
@@ -4656,6 +5010,26 @@
             }
           ]
         }
+      ],
+      "retired_curricula": [
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "realschule",
+          "grade": 9,
+          "track": "I",
+          "subject": "mathematik",
+          "topic_code": "lb8",
+          "reason": "Multi-stage experiments and path rules belong to grade 10. Issue #28."
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "realschule",
+          "grade": 9,
+          "track": "II_III",
+          "subject": "mathematik",
+          "topic_code": "lb7",
+          "reason": "Multi-stage experiments and path rules belong to grade 10. Issue #28."
+        }
       ]
     },
     {
@@ -4681,26 +5055,6 @@
           "subject": "mathematik-realschule-9",
           "topic_code": "stage-5-daten-zufall",
           "topic_title": "Etappe 5: Daten und Zufall"
-        },
-        {
-          "provider": "lehrplanplus-bayern",
-          "school_type": "realschule",
-          "grade": 9,
-          "subject": "mathematik",
-          "exam_relevant": true,
-          "track": "I",
-          "topic_code": "lb8",
-          "topic_title": "Daten und Zufall"
-        },
-        {
-          "provider": "lehrplanplus-bayern",
-          "school_type": "realschule",
-          "grade": 9,
-          "subject": "mathematik",
-          "exam_relevant": true,
-          "track": "II_III",
-          "topic_code": "lb7",
-          "topic_title": "Daten und Zufall"
         }
       ],
       "practice_items": [
@@ -4783,6 +5137,26 @@
             }
           ]
         }
+      ],
+      "retired_curricula": [
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "realschule",
+          "grade": 9,
+          "track": "I",
+          "subject": "mathematik",
+          "topic_code": "lb8",
+          "reason": "This lesson uses repeated trials and path rules from grade 10. Issue #28."
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "realschule",
+          "grade": 9,
+          "track": "II_III",
+          "subject": "mathematik",
+          "topic_code": "lb7",
+          "reason": "This lesson uses repeated trials and path rules from grade 10. Issue #28."
+        }
       ]
     },
     {
@@ -4808,26 +5182,6 @@
           "subject": "mathematik-realschule-9",
           "topic_code": "stage-5-daten-zufall",
           "topic_title": "Etappe 5: Daten und Zufall"
-        },
-        {
-          "provider": "lehrplanplus-bayern",
-          "school_type": "realschule",
-          "grade": 9,
-          "subject": "mathematik",
-          "exam_relevant": true,
-          "track": "I",
-          "topic_code": "lb8",
-          "topic_title": "Daten und Zufall"
-        },
-        {
-          "provider": "lehrplanplus-bayern",
-          "school_type": "realschule",
-          "grade": 9,
-          "subject": "mathematik",
-          "exam_relevant": true,
-          "track": "II_III",
-          "topic_code": "lb7",
-          "topic_title": "Daten und Zufall"
         }
       ],
       "practice_items": [
@@ -4982,6 +5336,26 @@
             }
           ]
         }
+      ],
+      "retired_curricula": [
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "realschule",
+          "grade": 9,
+          "track": "I",
+          "subject": "mathematik",
+          "topic_code": "lb8",
+          "reason": "Two-way tables are introduced in grade 8. This lesson also teaches conditional probability as enrichment. Issue #28."
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "realschule",
+          "grade": 9,
+          "track": "II_III",
+          "subject": "mathematik",
+          "topic_code": "lb7",
+          "reason": "Two-way tables are introduced in grade 8. This lesson also teaches conditional probability as enrichment. Issue #28."
+        }
       ]
     },
     {
@@ -5001,26 +5375,6 @@
           "subject": "mathematik-realschule-9",
           "topic_code": "stage-5-daten-zufall",
           "topic_title": "Etappe 5: Daten und Zufall"
-        },
-        {
-          "provider": "lehrplanplus-bayern",
-          "school_type": "realschule",
-          "grade": 9,
-          "subject": "mathematik",
-          "exam_relevant": true,
-          "track": "I",
-          "topic_code": "lb8",
-          "topic_title": "Daten und Zufall"
-        },
-        {
-          "provider": "lehrplanplus-bayern",
-          "school_type": "realschule",
-          "grade": 9,
-          "subject": "mathematik",
-          "exam_relevant": true,
-          "track": "II_III",
-          "topic_code": "lb7",
-          "topic_title": "Daten und Zufall"
         }
       ],
       "practice_items": [
@@ -5131,6 +5485,26 @@
             }
           ]
         }
+      ],
+      "retired_curricula": [
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "realschule",
+          "grade": 9,
+          "track": "I",
+          "subject": "mathematik",
+          "topic_code": "lb8",
+          "reason": "Grade 7 includes mean, median and range. Quartiles are enrichment. Issue #28."
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "realschule",
+          "grade": 9,
+          "track": "II_III",
+          "subject": "mathematik",
+          "topic_code": "lb7",
+          "reason": "Grade 7 includes mean, median and range. Quartiles are enrichment. Issue #28."
+        }
       ]
     },
     {
@@ -5156,26 +5530,6 @@
           "subject": "mathematik-realschule-9",
           "topic_code": "stage-5-daten-zufall",
           "topic_title": "Etappe 5: Daten und Zufall"
-        },
-        {
-          "provider": "lehrplanplus-bayern",
-          "school_type": "realschule",
-          "grade": 9,
-          "subject": "mathematik",
-          "exam_relevant": true,
-          "track": "I",
-          "topic_code": "lb8",
-          "topic_title": "Daten und Zufall"
-        },
-        {
-          "provider": "lehrplanplus-bayern",
-          "school_type": "realschule",
-          "grade": 9,
-          "subject": "mathematik",
-          "exam_relevant": true,
-          "track": "II_III",
-          "topic_code": "lb7",
-          "topic_title": "Daten und Zufall"
         }
       ],
       "practice_items": [
@@ -5315,6 +5669,26 @@
               "reason": "Gleiche Abstände sind gerade das Bild einer symmetrischen Verteilung."
             }
           ]
+        }
+      ],
+      "retired_curricula": [
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "realschule",
+          "grade": 9,
+          "track": "I",
+          "subject": "mathematik",
+          "topic_code": "lb8",
+          "reason": "Box plots are enrichment for this Realschule package. Issue #28."
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "realschule",
+          "grade": 9,
+          "track": "II_III",
+          "subject": "mathematik",
+          "topic_code": "lb7",
+          "reason": "Box plots are enrichment for this Realschule package. Issue #28."
         }
       ]
     }

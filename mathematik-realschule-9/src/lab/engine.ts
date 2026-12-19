@@ -58,7 +58,7 @@ export function withChanges(
 /** The values after an action button, every visible value clamped. */
 export function applyAction(lab: LabDefinition, values: LabValues, actionId: string): LabValues {
   const action = lab.actions?.find((a) => a.id === actionId);
-  if (!action) return values;
+  if (!action || (action.available && !action.available(values))) return values;
   const raw = action.apply({ ...values });
   const next: LabValues = { ...values };
   for (const param of lab.params) {

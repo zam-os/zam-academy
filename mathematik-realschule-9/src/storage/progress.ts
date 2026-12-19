@@ -1,3 +1,5 @@
+import { relevantLessons } from "../curriculum";
+export { relevantLessons } from "../curriculum";
 import type { DifficultyLevel, Lesson, Stage, Track } from "../model/types";
 
 const STORAGE_KEY = "mathe_rs9_academy_progress_v1";
@@ -150,12 +152,6 @@ export interface CompletionStats {
   completed: number;
   total: number;
   percent: number;
-}
-
-/** The lessons of a stage a learner of the given Zweig needs; "alle" keeps all. */
-export function relevantLessons(stage: Stage, filter: TrackFilter = "alle"): Lesson[] {
-  if (filter === "alle") return stage.lessons;
-  return stage.lessons.filter((lesson) => lesson.tracks.includes(filter));
 }
 
 /** Progress in a stage, counting only the lessons of the chosen Zweig. */
