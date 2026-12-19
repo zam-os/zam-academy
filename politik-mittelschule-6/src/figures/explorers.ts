@@ -169,10 +169,18 @@ function diagram(id: string, scene: Scene, selected: number): string {
     const attrs = hotspotAttrs(id, i, selected, name, `tone-${tone}`);
     const thick = i === selected ? 12 : 7;
     let body: string;
-    if (map || town) {
+    if (id === "amerika") {
+      const { x, y, labelX, target } = [
+        { x: 190, y: 145, labelX: 108, target: "244 94" },
+        { x: 321, y: 396, labelX: 260, target: "367 396" },
+        { x: 536, y: 153, labelX: 611, target: "475 206" },
+      ][i];
+      body = `<path d="${path}" fill="none" stroke="${color}" stroke-linejoin="round" stroke-linecap="round" stroke-width="${thick}"/>
+        <path d="M${x} ${y}L${target}" stroke="${color}" stroke-width="2"/>
+        ${badge(x, y)}${label(labelX, y + 6, name)}`;
+    } else if (europe || town) {
       const [x, y] = (europe ? [[91, 273], [300, 137], [578, 328]]
-        : town ? [[387, 55], [96, 186], [393, 118]]
-        : [[246, 99], [369, 359], [449, 215]])[i];
+        : [[387, 55], [96, 186], [393, 118]])[i];
       body = `<path d="${path}" fill="${europe ? color : "none"}" stroke="${europe ? "var(--ink)" : color}"
           stroke-linejoin="round" stroke-linecap="round" stroke-width="${europe ? (i === selected ? 3 : 1) : thick}"/>
         ${europe && i === 0 ? '<path d="M91 273V319" stroke="var(--ink)" stroke-width="2"/>' : ""}
