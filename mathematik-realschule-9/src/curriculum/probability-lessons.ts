@@ -264,7 +264,7 @@ const frequency: Lesson = {
         return {
           prompt: level === 1
             ? `Bei ${trials} Würfen erscheint ${hits}-mal eine Sechs. Bestimme die relative Häufigkeit.`
-            : `Bei ${trials} Würfen mit einem fairen Würfel erscheint ${hits}-mal eine Sechs. Schätze P(Sechs) anhand der Messreihe und gib den Abstand zum berechneten Wert in Prozentpunkten an.`,
+            : `Bei ${trials} Würfen mit einem fairen Würfel erscheint ${hits}-mal eine Sechs. Bestimme den gemessenen Anteil als Schätzung für P(Sechs). Wie viele Prozentpunkte liegt er vom berechneten Wert entfernt?`,
           given: [`${hits} Sechsen bei ${trials} Würfen`],
           formulaHint: "Trefferzahl : Versuchszahl",
           fields: [
@@ -292,7 +292,7 @@ const frequency: Lesson = {
           given: [`kurze Reihe: ${few} von ${small}`, `lange Reihe: ${many} von ${large}`],
           formulaHint: "Eine größere Reihe schwankt typischerweise weniger.",
           fields: [level === 1
-            ? choiceField("Bessere Schätzung", ["die kurze Reihe, weil sie weniger Treffer hat", "die lange Reihe, weil einzelne Treffer weniger Gewicht haben", "beide gleich, weil beide dieselbe Trefferzahl haben"], 1)
+            ? choiceField("Bessere Schätzung", ["die kurze Reihe, weil sie weniger Treffer hat", "die lange Reihe, weil einzelne Treffer weniger Gewicht haben", "beide gleich, weil dasselbe Glücksrad verwendet wurde"], 1)
             : choiceField("Schlussfolgerung", ["Schon die Abweichung von Gruppe A widerlegt das Modell.", "Jede lange Reihe muss genau 25 % ergeben.", "Beide Messwerte sind mit 25 % vereinbar. Die kurze Reihe kann stärker abweichen."], 2)],
           steps: [`Die kurze Reihe ergibt ${percentage(few / small)}. Die lange Reihe ergibt ${percentage(many / large)}.`,
             level === 1

@@ -40,14 +40,14 @@ function outcomes(v: LabValues): string {
 
 function laplace(v: LabValues): string {
   const total = v.rot + v.blau;
-  let svg = open("Jede Kugel ist gleich wahrscheinlich. Die beiden Farben können unterschiedlich häufig sein.");
+  let svg = open(`Rote Kugeln: Nummern 1 bis ${v.rot}. Blaue Kugeln: Nummern ${v.rot + 1} bis ${total}. Jede Nummer ist gleich wahrscheinlich.`);
   svg += text(260, 42, "Eine Kugel blind ziehen", "lab-text-big", "middle");
   for (let index = 0; index < total; index += 1) {
     const x = 68 + (index % 8) * 55;
     const y = 98 + Math.floor(index / 8) * 58;
     const red = index < v.rot;
     svg += circle(x, y, 23, red ? "lab-fill-b" : "lab-fill-a");
-    svg += text(x, y + 5, `${red ? "R" : "B"}${index + 1}`, red ? "lab-text-b" : "lab-text-a", "middle");
+    svg += text(x, y + 5, String(index + 1), red ? "lab-text-b" : "lab-text-a", "middle");
   }
   svg += text(260, 227, `Jede Nummer: 1/${total}`, "lab-text", "middle");
   svg += text(260, 267, `Rot: ${v.rot}/${total} · Blau: ${v.blau}/${total}`, "lab-text-big", "middle");

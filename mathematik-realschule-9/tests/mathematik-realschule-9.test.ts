@@ -286,6 +286,15 @@ describe("Simulationen", () => {
     expect(goal.check(values, computeReadouts(lesson.lab, values))).toBe(true);
   });
 
+  it("labels each Laplace ball with its own number across both colours", () => {
+    const lab = findLessonById("dz-7-laplace")!.lesson.lab;
+    const values = defaultLabValues(lab);
+    const svg = labView(lab.kind).render(values, computeReadouts(lab, values));
+    const numbers = [...svg.matchAll(/<text[^>]+>([0-9]+)<\/text>/g)].map((match) => Number(match[1]));
+    expect(numbers).toEqual([1, 2, 3, 4, 5]);
+    expect(svg).toContain("Blaue Kugeln: Nummern 4 bis 5");
+  });
+
   it("records a forecast before extending the same simulated dice series", () => {
     const lab = findLessonById("dz-8-grosse-zahlen")!.lesson.lab;
     const start = defaultLabValues(lab);

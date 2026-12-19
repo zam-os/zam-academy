@@ -835,36 +835,44 @@ class MatheApp {
   // ─── View 3: Formelsammlung ─────────────────────────────────────────────
 
   private renderFormulas(host: HTMLElement): void {
+    const formulaTable = (lessons: Lesson[]): string => `
+      <table class="formula-table">
+        <thead><tr><th>Formel</th><th>Bedeutung</th><th>Lektion</th></tr></thead>
+        <tbody>
+          ${lessons
+            .flatMap((lesson) =>
+              lesson.formulas.map(
+                (formula) => `<tr>
+                  <td><strong>${esc(formula.name)}</strong><br><span class="formula">${formula.html}</span></td>
+                  <td>${esc(formula.quantities)}</td>
+                  <td><button type="button" class="btn btn-ghost btn-sm" data-open-lesson="${lesson.id}">${esc(lesson.title)}</button></td>
+                </tr>`,
+              ),
+            )
+            .join("")}
+        </tbody>
+      </table>`;
     host.innerHTML = `
       <div class="formulas">
         <section class="hero hero-compact">
           <div class="hero-copy">
             <h2>Formelsammlung Mathematik 9</h2>
-            <p>Alle Formeln der ${lessonsForTrack("alle").length} Lektionen mit der Bedeutung ihrer Buchstaben. Jede Zeile führt zur Lektion mit Labor und Aufgaben.</p>
+            <p>Formeln zum Lehrplan mit Links zu den passenden Lektionen. Die Formeln der Zusatzlektionen lassen sich separat aufklappen.</p>
           </div>
         </section>
-        ${STAGES.map(
-          (stage) => `
+        ${STAGES.map((stage) => {
+          const enrichment = stage.lessons.filter((lesson) => lesson.enrichment);
+          return `
           <section class="stage-card" style="--accent:${stage.accent}">
             <header class="stage-head"><span class="stage-icon" aria-hidden="true">${stage.icon}</span><div><h3>Etappe ${stage.stageNumber}: ${esc(stage.title)}</h3><p class="muted">${esc(stage.lehrplanLabel)}</p></div></header>
-            <table class="formula-table">
-              <thead><tr><th>Formel</th><th>Bedeutung</th><th>Lektion</th></tr></thead>
-              <tbody>
-                ${relevantLessons(stage)
-                  .flatMap((lesson) =>
-                    lesson.formulas.map(
-                      (formula) => `<tr>
-                        <td><strong>${esc(formula.name)}</strong><br><span class="formula">${formula.html}</span></td>
-                        <td>${esc(formula.quantities)}</td>
-                        <td><button type="button" class="btn btn-ghost btn-sm" data-open-lesson="${lesson.id}">${esc(lesson.title)}</button></td>
-                      </tr>`,
-                    ),
-                  )
-                  .join("")}
-              </tbody>
-            </table>
-          </section>`,
-        ).join("")}
+            ${formulaTable(relevantLessons(stage))}
+            ${enrichment.length ? `
+              <details class="stage-enrichment">
+                <summary>Formeln der Zusatzlektionen</summary>
+                ${formulaTable(enrichment)}
+              </details>` : ""}
+          </section>`;
+        }).join("")}
       </div>
     `;
     host.querySelectorAll<HTMLElement>("[data-open-lesson]").forEach((element) => {
