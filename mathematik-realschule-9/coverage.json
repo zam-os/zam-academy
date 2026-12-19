@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "checked": "2026-12-19",
+  "curriculum": {
+    "I": "https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/9/mathematik/wpfg1",
+    "II_III": "https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/9/mathematik/wpfg2-3"
+  },
+  "curriculum_sha256": {
+    "I": "bf8d3dde805dbd598ef9ab48e2313a7fa17dda7d22984ef02d15dde5c98fd61a",
+    "II_III": "e028fa8b2978a57fb32bc416e789df6bd967d95ccd0e6efb0c3a0b7f534544b8"
+  },
+  "school_type": "realschule",
+  "grade": 9,
+  "subject": "mathematik",
+  "scope": "Stage 5: Daten und Zufall",
+  "optional_lessons": [
+    "dz-1-baumdiagramm",
+    "dz-2-gegenereignis",
+    "dz-3-vierfeldertafel",
+    "dz-4-kenngroessen",
+    "dz-5-boxplot"
+  ],
+  "rows": [
+    {
+      "track": "I",
+      "lb": 8,
+      "competence": "beschreiben das empirische Gesetz der großen Zahlen anhand von durchgeführten oder simulierten Zufallsexperimenten (z. B. Werfen eines Reißnagels, eines Spielwürfels oder einer Münze) auch unter Zuhilfenahme elektronischer Hilfsmittel.",
+      "lessons": [
+        "dz-8-grosse-zahlen"
+      ],
+      "evidence": "Simulate one series at four checkpoints and explain the fluctuations around the model probability."
+    },
+    {
+      "track": "I",
+      "lb": 8,
+      "competence": "benutzen den Begriff der Wahrscheinlichkeit nach Laplace und grenzen ihn von anderen Wahrscheinlichkeitsbegriffen ab (z. B.: „Die Chance ist eins zu eins.“ bzw. „... fifty-fifty“, „Wahrscheinlichkeit für das Würfeln einer Sechs ist eins zu fünf.“).",
+      "lessons": [
+        "dz-7-laplace"
+      ],
+      "evidence": "Check equiprobability, distinguish the ratio of favourable to unfavourable outcomes from the probability, and practise with tickets and sectors."
+    },
+    {
+      "track": "I",
+      "lb": 8,
+      "competence": "bilden den Ergebnisraum als Menge aller möglichen Ergebnisse bei Zufallsexperimenten.",
+      "lessons": [
+        "dz-6-ergebnisraum"
+      ],
+      "evidence": "Read the sample space in the dice lab and identify it in guided exercises."
+    },
+    {
+      "track": "I",
+      "lb": 8,
+      "competence": "stellen Ereignisse und Gegenereignisse als Teilmengen des Ergebnisraums dar, um damit Wahrscheinlichkeiten bei Zufallsexperimenten zu berechnen.",
+      "lessons": [
+        "dz-6-ergebnisraum",
+        "dz-7-laplace"
+      ],
+      "evidence": "Switch between event and complement, list both as subsets, and calculate probabilities by counting."
+    },
+    {
+      "track": "I",
+      "lb": 8,
+      "competence": "schätzen Wahrscheinlichkeiten für bestimmte Ereignisse ab, begründen ihre Einschätzung und vergleichen sie mit der berechneten Wahrscheinlichkeit.",
+      "lessons": [
+        "dz-7-laplace",
+        "dz-8-grosse-zahlen"
+      ],
+      "evidence": "Record an estimate before simulation, compare it with a calculated probability, and practise choosing a justified conclusion. Learners can give their own justification aloud."
+    },
+    {
+      "track": "II_III",
+      "lb": 7,
+      "competence": "beschreiben das empirische Gesetz der großen Zahlen anhand von durchgeführten oder simulierten Zufallsexperimenten (z. B. Werfen eines Reißnagels, eines Spielwürfels oder einer Münze) auch unter Zuhilfenahme elektronischer Hilfsmittel.",
+      "lessons": [
+        "dz-8-grosse-zahlen"
+      ],
+      "evidence": "Simulate one series at four checkpoints and explain the fluctuations around the model probability."
+    },
+    {
+      "track": "II_III",
+      "lb": 7,
+      "competence": "benutzen den Begriff der Wahrscheinlichkeit nach Laplace und grenzen ihn von anderen Wahrscheinlichkeitsbegriffen ab (z. B.: „Die Chance ist eins zu eins.“ bzw. „ ...fifty-fifty“, „Wahrscheinlichkeit für das Würfeln einer Sechs ist eins zu fünf.“).",
+      "lessons": [
+        "dz-7-laplace"
+      ],
+      "evidence": "Check equiprobability, distinguish the ratio of favourable to unfavourable outcomes from the probability, and practise with tickets and sectors."
+    },
+    {
+      "track": "II_III",
+      "lb": 7,
+      "competence": "bilden den Ergebnisraum als Menge aller möglichen Ergebnisse bei Zufallsexperimenten.",
+      "lessons": [
+        "dz-6-ergebnisraum"
+      ],
+      "evidence": "Read the sample space in the dice lab and identify it in guided exercises."
+    },
+    {
+      "track": "II_III",
+      "lb": 7,
+      "competence": "stellen Ereignisse und Gegenereignisse als Teilmengen des Ergebnisraums dar, um damit Wahrscheinlichkeiten bei Zufallsexperimenten zu berechnen.",
+      "lessons": [
+        "dz-6-ergebnisraum",
+        "dz-7-laplace"
+      ],
+      "evidence": "Switch between event and complement, list both as subsets, and calculate probabilities by counting."
+    },
+    {
+      "track": "II_III",
+      "lb": 7,
+      "competence": "schätzen Wahrscheinlichkeiten für bestimmte Ereignisse ab, begründen ihre Einschätzung und vergleichen sie mit der berechneten Wahrscheinlichkeit.",
+      "lessons": [
+        "dz-7-laplace",
+        "dz-8-grosse-zahlen"
+      ],
+      "evidence": "Record an estimate before simulation, compare it with a calculated probability, and practise choosing a justified conclusion. Learners can give their own justification aloud."
+    }
+  ]
+}

@@ -4,6 +4,7 @@ import { DREIECKE_VIEWS } from "./views-dreiecke";
 import { KREIS_RAUM_VIEWS } from "./views-kreis-raum";
 import { GLEICHUNGSSYSTEME_VIEWS } from "./views-gleichungssysteme";
 import { QUADRATISCH_VIEWS } from "./views-quadratisch";
+import { PROBABILITY_VIEWS } from "./views-probability";
 import { DATEN_ZUFALL_VIEWS } from "./views-daten-zufall";
 
 /**
@@ -16,6 +17,7 @@ const VIEWS: Record<LabKind, LabView> = {
   ...GLEICHUNGSSYSTEME_VIEWS,
   ...QUADRATISCH_VIEWS,
   ...DATEN_ZUFALL_VIEWS,
+  ...PROBABILITY_VIEWS,
 };
 
 export function labView(kind: LabKind): LabView {

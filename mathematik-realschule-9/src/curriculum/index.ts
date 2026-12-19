@@ -34,18 +34,26 @@ export function findStageById(id: string): Stage | undefined {
   return STAGES.find((stage) => stage.id === id);
 }
 
-/** Lessons a learner of the given track needs; "alle" keeps every lesson. */
+/** Curriculum lessons count towards progress and the main sequence. */
 export function lessonsForTrack(track: Track | "alle"): Lesson[] {
-  if (track === "alle") return ALL_LESSONS;
-  return ALL_LESSONS.filter((lesson) => lesson.tracks.includes(track));
+  return STAGES.flatMap((stage) => relevantLessons(stage, track));
+}
+
+export function relevantLessons(stage: Stage, track: Track | "alle" = "alle"): Lesson[] {
+  return stage.lessons.filter((lesson) => !lesson.enrichment && (track === "alle" || lesson.tracks.includes(track)));
+}
+
+function adjacentLesson(id: string, offset: -1 | 1): Lesson | undefined {
+  const lesson = findLessonById(id)?.lesson;
+  if (!lesson) return undefined;
+  const sequence = ALL_LESSONS.filter((entry) => entry.enrichment === lesson.enrichment);
+  return sequence[sequence.indexOf(lesson) + offset];
 }
 
 export function nextLesson(id: string): Lesson | undefined {
-  const index = ALL_LESSONS.findIndex((lesson) => lesson.id === id);
-  return index >= 0 ? ALL_LESSONS[index + 1] : undefined;
+  return adjacentLesson(id, 1);
 }
 
 export function previousLesson(id: string): Lesson | undefined {
-  const index = ALL_LESSONS.findIndex((lesson) => lesson.id === id);
-  return index > 0 ? ALL_LESSONS[index - 1] : undefined;
+  return adjacentLesson(id, -1);
 }

@@ -1,7 +1,8 @@
 import { describe, expect, it } from "vitest";
 import cellJson from "../cell.json";
+import coverage from "../coverage.json";
 import replacesJson from "../replaces-de-by.json";
-import { ALL_LESSONS, findLessonById, lessonsForTrack, STAGES } from "../src/curriculum";
+import { ALL_LESSONS, findLessonById, lessonsForTrack, nextLesson, STAGES } from "../src/curriculum";
 import { checkTask, parseNumber, parseNumberCandidates, toleranceOf, wrongAnswerHint } from "../src/exercises/checker";
 import { factorForm, fmt, linear, quadratic, vertexForm } from "../src/exercises/format";
 import { quizOrder } from "../src/exercises/quiz-order";
@@ -70,8 +71,10 @@ describe("Lernpfad", () => {
     for (const stage of STAGES) {
       stage.lessons.forEach((lesson, index) => {
         expect(lesson.stageId).toBe(stage.id);
-        expect(lesson.stepNumber).toBe(index + 1);
-        expect(lesson.title.startsWith(`${stage.stageNumber}.${index + 1} `), lesson.id).toBe(true);
+        if (!lesson.enrichment) {
+          expect(lesson.stepNumber).toBe(index + 1);
+          expect(lesson.title.startsWith(`${stage.stageNumber}.${index + 1} `), lesson.id).toBe(true);
+        }
         expect(lesson.tracks.length).toBeGreaterThan(0);
         expect(lesson.lehrplan.length).toBeGreaterThan(10);
         expect(lesson.formulas.length).toBeGreaterThan(0);
@@ -86,11 +89,26 @@ describe("Lernpfad", () => {
   it("puts Raumgeometrie and the quadratic functions in Zweig I only, as LehrplanPLUS does", () => {
     const trackI = lessonsForTrack("I").map((lesson) => lesson.id);
     const trackII = lessonsForTrack("II_III").map((lesson) => lesson.id);
-    expect(trackI).toEqual(LESSON_IDS);
+    expect(trackI).toEqual(LESSON_IDS.filter((id) => !coverage.optional_lessons.includes(id)));
     for (const id of trackII) expect(id.startsWith("qf-") || id.startsWith("rg-"), id).toBe(false);
     for (const prefix of ["rd-", "kr-", "lg-", "dz-"]) {
       expect(trackII.some((id) => id.startsWith(prefix)), prefix).toBe(true);
     }
+  });
+
+  it("covers the five Data and Chance competences in both tracks and keeps enrichment linked", () => {
+    const stage = STAGES[4];
+    const expected = ["dz-6-ergebnisraum", "dz-7-laplace", "dz-8-grosse-zahlen"];
+    for (const [track, lb] of [["I", 8], ["II_III", 7]] as const) {
+      expect(relevantLessons(stage, track).map((lesson) => lesson.id)).toEqual(expected);
+      const rows = coverage.rows.filter((row) => row.track === track);
+      expect(rows).toHaveLength(5);
+      expect(rows.every((row) => row.lb === lb)).toBe(true);
+      expect([...new Set(rows.flatMap((row) => row.lessons))].sort()).toEqual(expected);
+    }
+    expect(stage.lessons.filter((lesson) => lesson.enrichment).map((lesson) => lesson.id)).toEqual(coverage.optional_lessons);
+    expect(nextLesson(expected[2])).toBeUndefined();
+    expect(nextLesson(coverage.optional_lessons[0])?.id).toBe(coverage.optional_lessons[1]);
   });
 
   it("shows the right quick-check answer at different positions across lessons", () => {
@@ -106,7 +124,7 @@ describe("Lernpfad", () => {
     expect([...shownAt].sort()).toEqual([0, 1, 2]);
   });
 
-  it("provides a pinned teacher explainer video for every lesson matching author and watch-URL format", () => {
+  it("keeps the existing teacher explainer videos pinned", () => {
     const EXPECTED_VIDEOS: Record<string, { author: string; id: string }> = {
       "rd-1-pythagoras": { author: "Daniel Jung", id: "cIzM2XBduuY" },
       "rd-2-umkehrung": { author: "Cornelsen Verlag", id: "AoV_uEr3ldU" },
@@ -139,8 +157,8 @@ describe("Lernpfad", () => {
       "dz-5-boxplot": { author: "Daniel Jung", id: "HbHoRjIHOTE" },
     };
 
-    expect(ALL_LESSONS.length).toBe(Object.keys(EXPECTED_VIDEOS).length);
-    for (const lesson of ALL_LESSONS) {
+    expect(ALL_LESSONS.filter((lesson) => lesson.teacherVideo).map((lesson) => lesson.id)).toEqual(Object.keys(EXPECTED_VIDEOS));
+    for (const lesson of ALL_LESSONS.filter((lesson) => lesson.teacherVideo)) {
       const expected = EXPECTED_VIDEOS[lesson.id];
       expect(expected, `Unexpected lesson ${lesson.id}`).toBeDefined();
       expect(lesson.teacherVideo, `Missing teacherVideo in lesson ${lesson.id}`).toBeDefined();
@@ -266,6 +284,25 @@ describe("Simulationen", () => {
     const goal = lesson.lab.goals.find((g) => g.id === "simulation")!;
     expect(values.n).toBe(500);
     expect(goal.check(values, computeReadouts(lesson.lab, values))).toBe(true);
+  });
+
+  it("records a forecast before extending the same simulated dice series", () => {
+    const lab = findLessonById("dz-8-grosse-zahlen")!.lesson.lab;
+    const start = defaultLabValues(lab);
+    expect(applyAction(lab, start, "wuerfeln")).toEqual(start);
+    let values = applyAction(lab, start, "schaetzen");
+    for (const count of [10, 100, 1_000, 10_000]) {
+      const previousHits = values.hits;
+      values = applyAction(lab, values, "wuerfeln");
+      expect(values.hits).toBeGreaterThanOrEqual(previousHits);
+      expect(values.hits).toBeLessThanOrEqual(count);
+      expect(values[`hits${count}`]).toBe(values.hits);
+    }
+    expect(values.hits / 10_000).toBeCloseTo(1 / 6, 2);
+    expect(applyAction(lab, values, "wuerfeln")).toEqual(values);
+    expect(Object.keys(values).filter((key) => key.startsWith("hits") && values[key] > 0).length).toBeGreaterThan(2);
+    const changed = withChanges(lab, values, { sides: 8 });
+    expect(changed).toMatchObject({ sides: 8, batch: 0, hits: 0, estimated: 0, hits10000: 0 });
   });
 
   it("count series with at least one success close to the probability", () => {
@@ -512,7 +549,7 @@ describe("Lektionsabschluss", () => {
     expect(isStageComplete(progress, quadratisch, "II_III")).toBe(false);
     expect(overallStats(progress, STAGES, "II_III").totalStages).toBe(4);
     expect(overallStats(progress, STAGES, "I").totalStages).toBe(5);
-    expect(overallStats(progress, STAGES, "alle").total).toBe(LESSON_IDS.length);
+    expect(overallStats(progress, STAGES, "alle").total).toBe(LESSON_IDS.length - coverage.optional_lessons.length);
     const kreis = STAGES[1];
     for (const lesson of relevantLessons(kreis, "II_III")) {
       progress.quizDone.push(lesson.id);
@@ -577,6 +614,7 @@ describe("ZAM-Zelle (cell.json)", () => {
     source_link?: string;
     prerequisites?: Array<{ atom_id: string }>;
     curricula?: CellBinding[];
+    retired_curricula?: Array<{ provider: string; school_type: string; grade: number; subject: string; track: string; topic_code: string }>;
     practice_items: CellItem[];
   }
   const cell = cellJson as unknown as { tile_id: string; version: string; atoms: CellAtom[] };
@@ -616,7 +654,15 @@ describe("ZAM-Zelle (cell.json)", () => {
         expect(binding.subject).toBe("mathematik");
         expect(binding.topic_code, `${atom.slug} in Zweig ${binding.track}`).toBe(LERNBEREICH[lessonId.slice(0, 2)][binding.track ?? ""]);
       }
-      expect(lehrplan.map((binding) => binding.track).sort(), `${atom.slug} carries the lesson's Zweige`).toEqual([...lesson.tracks].sort());
+      expect(lehrplan.map((binding) => binding.track).sort(), `${atom.slug} carries the lesson's Zweige`).toEqual(lesson.enrichment ? [] : [...lesson.tracks].sort());
+      if (lesson.enrichment) {
+        expect(atom.retired_curricula).toMatchObject([
+          { provider: "lehrplanplus-bayern", school_type: "realschule", grade: 9, subject: "mathematik", track: "I", topic_code: "lb8" },
+          { provider: "lehrplanplus-bayern", school_type: "realschule", grade: 9, subject: "mathematik", track: "II_III", topic_code: "lb7" },
+        ]);
+      } else {
+        expect(atom.retired_curricula).toBeUndefined();
+      }
       expect(atom.practice_items.length, `${atom.slug} has cards`).toBeGreaterThanOrEqual(2);
       for (const item of atom.practice_items) {
         expect(lessonOf(item.source_link), `${item.id} cites its atom's lesson`).toBe(lessonId);
@@ -624,13 +670,20 @@ describe("ZAM-Zelle (cell.json)", () => {
     }
   });
 
-  it("keeps fixed ids: atoms A01–A29 and cards K001–K108 in lesson order", () => {
-    expect(cell.atoms.map((atom) => atom.id)).toEqual(
+  it("keeps the published atom and card ids and adds nine cards on new ids", () => {
+    const published = cell.atoms.filter((atom) => atom.id.startsWith("01K8MATH9RS"));
+    expect(published.map((atom) => atom.id)).toEqual(
       Array.from({ length: 29 }, (_, i) => `01K8MATH9RS000000000000A${String(i + 1).padStart(2, "0")}`),
     );
-    expect(items.map((item) => item.id)).toEqual(
+    expect(published.flatMap((atom) => atom.practice_items.map((item) => item.id))).toEqual(
       Array.from({ length: 108 }, (_, i) => `01K8MATH9RS00000000000K${String(i + 1).padStart(3, "0")}`),
     );
+  });
+
+  it("does not retire published cards as a side effect of correcting their curriculum bindings", () => {
+    expect(cellJson).not.toHaveProperty("retired_items");
+    expect(cell.atoms.filter((atom) => !atom.id.startsWith("01K8MATH9RS"))).toHaveLength(3);
+    expect(items).toHaveLength(117);
   });
 
   it("has well-formed cards: ULID-shaped ids, unique slugs, valid fast checks, formulas with speech", () => {

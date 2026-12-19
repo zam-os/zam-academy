@@ -19,9 +19,9 @@ import {
 } from "../lab/views-daten-zufall";
 import type { ExerciseTask, LabParam, Lesson, Stage } from "../model/types";
 import { numberField } from "./helpers";
+import { PROBABILITY_LESSONS } from "./probability-lessons";
 
 const STAGE_ID = "stage-5-daten-zufall";
-const LEHRPLAN = "M9 LB 8 (I) · M9 LB 7 (II/III): Daten und Zufall";
 
 /** Data points the learner drags in the drawing; no slider each (arrow keys move a focused point). */
 function dataParams(prefix: string, values: number[], max: number): LabParam[] {
@@ -54,10 +54,11 @@ const baumdiagramm: Lesson = {
   id: "dz-1-baumdiagramm",
   stageId: STAGE_ID,
   stepNumber: 1,
-  title: "5.1 Baumdiagramm und Pfadregeln",
+  title: "Baumdiagramm und Pfadregeln",
   subtitle: "Kugeln ziehen, mit und ohne Zurücklegen",
   tracks: ["I", "II_III"],
-  lehrplan: `${LEHRPLAN}, mehrstufige Zufallsexperimente`,
+  enrichment: true,
+  lehrplan: "Ausblick auf M10 LB 5 (I und II/III): Pfadregeln",
   whyItMatters:
     "Losbude, Elfmeterschießen, zwei Würfe beim Basketball: Viele Zufallsexperimente laufen in Stufen ab. Ein Baumdiagramm macht sie übersichtlich, und zwei Regeln reichen zum Rechnen.",
   explanationHtml: `
@@ -221,10 +222,11 @@ const gegenereignis: Lesson = {
   id: "dz-2-gegenereignis",
   stageId: STAGE_ID,
   stepNumber: 2,
-  title: "5.2 Gegenereignis: mindestens einmal",
+  title: "Gegenereignis: mindestens einmal",
   subtitle: "Wie oft muss man würfeln, um eine Sechs zu bekommen?",
   tracks: ["I", "II_III"],
-  lehrplan: `${LEHRPLAN}, Gegenereignis`,
+  enrichment: true,
+  lehrplan: "Ausblick auf M10 LB 5 (I und II/III): Mehrstufige Experimente",
   whyItMatters:
     "„Mindestens einmal“ hat viele Pfade, „nie“ nur einen. Wer mit dem Gegenereignis rechnet, kommt schnell zum Ziel, und versteht, warum Wahrscheinlichkeiten sich nicht einfach addieren.",
   explanationHtml: `
@@ -364,10 +366,11 @@ const vierfeldertafel: Lesson = {
   id: "dz-3-vierfeldertafel",
   stageId: STAGE_ID,
   stepNumber: 3,
-  title: "5.3 Vierfeldertafel und bedingte Wahrscheinlichkeit",
+  title: "Vierfeldertafel und bedingte Wahrscheinlichkeit",
   subtitle: "Was ein positiver Schnelltest wirklich bedeutet",
   tracks: ["I", "II_III"],
-  lehrplan: `${LEHRPLAN}, Vierfeldertafel`,
+  enrichment: true,
+  lehrplan: "M8 LB 7 (I) · M8 LB 6 (II/III): Vierfeldertafel. Bedingte Wahrscheinlichkeit ist Vertiefung.",
   whyItMatters:
     "Ein Test erkennt 90 % der Kranken, und trotzdem ist bei einem positiven Ergebnis oft niemand krank. Die Vierfeldertafel zeigt, warum: Es kommt darauf an, worauf man sich bezieht.",
   explanationHtml: `
@@ -485,10 +488,11 @@ const kenngroessen: Lesson = {
   id: "dz-4-kenngroessen",
   stageId: STAGE_ID,
   stepNumber: 4,
-  title: "5.4 Mittelwert, Median und Quartile",
+  title: "Mittelwert, Median und Quartile",
   subtitle: "Ein Ausreißer zieht am Mittelwert, nicht am Median",
   tracks: ["I", "II_III"],
-  lehrplan: `${LEHRPLAN}, Lage- und Streumaße`,
+  enrichment: true,
+  lehrplan: "M7 LB 8 (I) · M7 LB 6 (II/III): Mittelwert, Zentralwert und Spannweite. Quartile sind Vertiefung.",
   whyItMatters:
     "„Im Durchschnitt“ ist schnell gesagt. Ob eine Zahl die Daten fair beschreibt, hängt davon ab, ob es Ausreißer gibt. Median und Quartile sind dabei robuster als der Mittelwert.",
   explanationHtml: `
@@ -609,10 +613,11 @@ const boxplot: Lesson = {
   id: "dz-5-boxplot",
   stageId: STAGE_ID,
   stepNumber: 5,
-  title: "5.5 Der Boxplot",
+  title: "Der Boxplot",
   subtitle: "Fünf Zahlen zeigen eine ganze Verteilung",
   tracks: ["I", "II_III"],
-  lehrplan: `${LEHRPLAN}, Boxplot`,
+  enrichment: true,
+  lehrplan: "Vertiefung zur Datenanalyse: Boxplots",
   whyItMatters:
     "Zwei Klassen, zwei Testergebnisse: Welche hat besser abgeschnitten, welche ist gleichmäßiger? Zwei Boxplots untereinander beantworten das auf einen Blick.",
   explanationHtml: `
@@ -735,10 +740,10 @@ export const STAGE_DATEN_ZUFALL: Stage = {
   id: STAGE_ID,
   stageNumber: 5,
   title: "Daten und Zufall",
-  subtitle: "Baumdiagramme, Gegenereignis, Vierfeldertafel, Kenngrößen, Boxplot",
+  subtitle: "Ergebnisraum, Laplace-Wahrscheinlichkeit und große Zahlen",
   icon: "🎲",
   accent: "#db2777",
   badgeTitle: "Zufalls-Profi",
   lehrplanLabel: "LB 8 (I) · LB 7 (II/III)",
-  lessons: [baumdiagramm, gegenereignis, vierfeldertafel, kenngroessen, boxplot],
+  lessons: [...PROBABILITY_LESSONS, baumdiagramm, gegenereignis, vierfeldertafel, kenngroessen, boxplot],
 };
