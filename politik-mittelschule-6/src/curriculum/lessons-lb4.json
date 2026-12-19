@@ -1,0 +1,304 @@
+[
+  {
+    "id": "wohnort",
+    "lb": 4,
+    "title": "Warum wohnen wir gerade hier?",
+    "period": "Stadt und Land · Mobilität",
+    "intro": "Kurzer Schulweg oder großer Garten? Was wichtig ist, hängt davon ab, wen du fragst und welche Möglichkeiten es gibt.",
+    "paragraphs": [
+      "Im erfundenen Beispiel kann eine Familie zwischen zwei Wohnungen wählen. Vom Dorf braucht das Kind mit dem Bus 35 Minuten zur Schule, vom Stadtviertel zu Fuß 10 Minuten. Im Dorf wohnen die Großeltern in der Nähe und die Wohnung kostet weniger. In der Stadt liegt der Sportplatz um die Ecke.",
+      "Wer jeden Tag zur Schule fährt, spart in der Stadt je Richtung 25 Minuten. Wer regelmäßig Hilfe von den Großeltern braucht, bewertet die Nähe im Dorf vielleicht höher. Bezahlbarer Wohnraum, Arbeit oder ein notwendiger Umzug können die Auswahl stark einschränken.",
+      "Bitte in deiner Familie freiwillig um ein Gespräch. Frage, was bei der Wahl des Wohnorts wichtig war, welche Alternativen es gab und was heute anders wäre. Frage nach einem Beispiel. Halte nur allgemeine Gründe fest, ohne Namen, Adressen oder Geldbeträge. Du kannst auch mit dem erfundenen Fall arbeiten."
+    ],
+    "takeaway": "Trenne die Gründe der befragten Person von deinem Urteil. Wäge Vor- und Nachteile anhand der tatsächlichen Möglichkeiten ab.",
+    "sourceIds": [
+      "lehrplan"
+    ],
+    "quiz": {
+      "question": "Welche Frage lässt verschiedene Antworten zu?",
+      "answer": "Was war euch bei der Wohnortwahl wichtig?",
+      "wrong": [
+        "War der kurze Weg nicht der beste Grund?",
+        "Ihr wolltet doch sicher einen Garten, oder?"
+      ],
+      "explanation": "Eine offene Frage gibt keine bevorzugte Antwort vor. So erfährst du eher die eigenen Gründe der Person."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Ein Gespräch auswerten",
+      "instruction": "Unterscheide Frage, berichteten Grund und eigene Bewertung im Übungsgespräch.",
+      "categories": [
+        "Frage",
+        "Genannter Grund",
+        "Mein Urteil"
+      ],
+      "entries": [
+        {
+          "text": "Die befragte Person nennt die Nähe zur Familie.",
+          "target": 1,
+          "feedback": "Das ist ihre Begründung für die Wahl."
+        },
+        {
+          "text": "Welche Wege musstet ihr täglich zurücklegen?",
+          "target": 0,
+          "feedback": "Das lädt zum Erzählen über Mobilität ein."
+        },
+        {
+          "text": "Für mich wiegt der lange Schulweg schwerer.",
+          "target": 2,
+          "feedback": "Hier setzt du selbst ein Gewicht."
+        },
+        {
+          "text": "Welche andere Wohnung kam damals infrage?",
+          "target": 0,
+          "feedback": "Die Frage klärt den Spielraum bei der Wahl."
+        },
+        {
+          "text": "Ich halte die Wahl wegen der Hilfe im Alltag für gut.",
+          "target": 2,
+          "feedback": "Du bewertest die Entscheidung begründet."
+        },
+        {
+          "text": "Laut Gespräch war die günstigere Wohnung entscheidend.",
+          "target": 1,
+          "feedback": "Hier wird ein Motiv der befragten Person wiedergegeben."
+        }
+      ],
+      "conclusion": "Ein Grund aus dem Gespräch ist ein Beleg. Du darfst ihn anders gewichten und solltest das erklären."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche beide Wohnungen im erfundenen Fall und entscheide aus Sicht des Kindes.",
+        "hints": [
+          "Wie viel Zeit spart es pro Weg?",
+          "Was spricht für das Dorf?"
+        ],
+        "model": "In der Stadt spare ich je Schulweg 25 Minuten und erreiche den Sportplatz leicht. Im Dorf wären die Großeltern nah. Ich würde die Stadt wählen, wenn die Wohnung bezahlbar ist.",
+        "criteria": [
+          "Wege verglichen",
+          "Vorteil des Dorfes",
+          "Entscheidung begründet"
+        ]
+      },
+      "2": {
+        "prompt": "Werte dein freiwilliges Familiengespräch aus oder nimm den Übungsfall. Nenne zwei Motive und beurteile die Wahl ohne private Angaben.",
+        "hints": [
+          "Was war damals möglich?",
+          "Was würdest du anders gewichten?"
+        ],
+        "model": "Im Übungsfall sprechen die niedrigere Miete und die Hilfe der Großeltern für das Dorf. Trotz des längeren Schulwegs verstehe ich diese Wahl, wenn die Familie täglich Hilfe braucht.",
+        "criteria": [
+          "Zwei Motive berichtet",
+          "Nachteil abgewogen",
+          "Eigenes Urteil begründet"
+        ]
+      }
+    },
+    "figures": [
+      "wohnort"
+    ]
+  },
+  {
+    "id": "gemeinde",
+    "lb": 4,
+    "title": "Wer entscheidet im Rathaus?",
+    "period": "Kommunale Selbstverwaltung in Bayern",
+    "intro": "Für einen neuen Spielplatz braucht es Geld, einen Plan und jemanden, der den Bau organisiert. Wer übernimmt was?",
+    "paragraphs": [
+      "Gemeinden regeln örtliche Angelegenheiten im Rahmen der Gesetze selbst. Wahlberechtigte wählen in Bayern den Gemeinderat und die erste Bürgermeisterin oder den ersten Bürgermeister direkt. In unserem Beispiel leitet die Bürgermeisterin die Ratssitzungen und stimmt als Mitglied mit ab. Über laufende Angelegenheiten von geringer Bedeutung entscheidet sie selbst.",
+      "Im Beispiel prüft die Verwaltung Grundstücke und Kosten. Der Gemeinderat berät über den großen neuen Spielplatz und beschließt, Geld dafür einzuplanen. Die Bürgermeisterin setzt den Beschluss mit der Verwaltung um. So kann das Bauamt die Arbeiten vorbereiten.",
+      "Auch zwischen Wahlen ist Mitsprache möglich. Ein Jugendforum sammelt Ideen von Kindern. Mit einem Bürgerbegehren können Gemeindebürger bei bestimmten örtlichen Fragen eine Abstimmung beantragen. Dafür gelten Regeln, etwa zur Zahl gültiger Unterschriften. Beim Bürgerentscheid stimmen die Stimmberechtigten selbst über die Sachfrage ab."
+    ],
+    "takeaway": "Unterscheide Vorschlag, Entscheidung und Umsetzung. Wer mitreden darf, hat damit noch keine Stimme bei einer Wahl.",
+    "sourceIds": [
+      "lehrplan",
+      "go29",
+      "go36",
+      "go18a"
+    ],
+    "quiz": {
+      "question": "Was unterscheidet den Bürgerentscheid vom Bürgerbegehren?",
+      "answer": "Beim Entscheid wird über die Sachfrage abgestimmt.",
+      "wrong": [
+        "Beim Entscheid wird ein neuer Rat gewählt.",
+        "Der Entscheid ist die Sammlung der Unterschriften."
+      ],
+      "explanation": "Mit einem Begehren wird eine Abstimmung beantragt. Der Entscheid ist die Abstimmung selbst."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Im Rathaus und davor",
+      "instruction": "Ordne nach der beschriebenen Rolle im Beispiel.",
+      "categories": [
+        "Bevölkerung",
+        "Gemeinderat",
+        "Bürgermeisterin"
+      ],
+      "entries": [
+        {
+          "text": "Das Gremium beschließt den Haushalt der Gemeinde.",
+          "target": 1,
+          "feedback": "Über den Haushaltsplan entscheidet der Rat."
+        },
+        {
+          "text": "Sie eröffnet und leitet die Ratssitzung.",
+          "target": 2,
+          "feedback": "Die erste Bürgermeisterin hat den Vorsitz."
+        },
+        {
+          "text": "Kinder schlagen im Jugendforum eine Schaukel vor.",
+          "target": 0,
+          "feedback": "Auch Kinder können Wünsche einbringen."
+        },
+        {
+          "text": "Sie sorgt mit dem Bauamt für die Umsetzung des Beschlusses.",
+          "target": 2,
+          "feedback": "Der Vollzug ist ihre Aufgabe."
+        },
+        {
+          "text": "Wahlberechtigte bestimmen die Zusammensetzung des Rates.",
+          "target": 0,
+          "feedback": "Sie wählen die Mitglieder des Gemeinderats."
+        },
+        {
+          "text": "Die gewählten Mitglieder beraten gemeinsam die Standorte.",
+          "target": 1,
+          "feedback": "Die gemeinsame Beratung findet im Rat statt."
+        }
+      ],
+      "conclusion": "Die Bürgermeisterin gehört selbst zum Gemeinderat und hat zusätzliche Aufgaben beim Vollzug."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Beschreibe den Weg vom Wunsch nach einem Spielplatz bis zur Umsetzung.",
+        "hints": [
+          "Wo können Kinder Ideen äußern?",
+          "Wer prüft, beschließt und setzt um?"
+        ],
+        "model": "Kinder schlagen im Jugendforum einen Platz vor. Die Verwaltung prüft die Kosten. Der Rat beschließt das Vorhaben und die Bürgermeisterin organisiert mit der Verwaltung die Umsetzung.",
+        "criteria": [
+          "Vorschlag eingeordnet",
+          "Prüfung und Beschluss",
+          "Vollzug erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Nachbar sagt, eine Unterschriftenliste entscheide schon über den Erhalt des Freibads. Erkläre ihm die möglichen Schritte.",
+        "hints": [
+          "Was beantragt ein Bürgerbegehren?",
+          "Wer stimmt beim Entscheid ab?"
+        ],
+        "model": "Eine Liste allein entscheidet nichts. Ein zulässiges Bürgerbegehren kann zu einem Bürgerentscheid führen. Dann stimmen die Stimmberechtigten der Gemeinde über die konkrete Frage ab.",
+        "criteria": [
+          "Liste eingeordnet",
+          "Begehren als Antrag erklärt",
+          "Entscheid mit Abstimmenden"
+        ]
+      }
+    },
+    "figures": [
+      "gemeinde"
+    ]
+  },
+  {
+    "id": "mitreden",
+    "lb": 4,
+    "title": "Wie kommt unser Vorschlag in den Rat?",
+    "period": "Ein Fall aus deiner Gemeinde",
+    "intro": "Vor der Bücherei fehlen sichere Fahrradständer. Wie bringst du eine Idee so ein, dass andere sie prüfen können?",
+    "paragraphs": [
+      "Im erfundenen Fall beobachtet eine Klasse an drei Tagen, dass Fahrräder den Eingang versperren. Die Kinder zeichnen einen Standort neben dem Gebäude ein und stellen ihn im Jugendforum vor. Der freie Zugang ist wichtig, auch für Menschen mit Rollstuhl. Ein Nachbar möchte die Grünfläche erhalten.",
+      "Die Verwaltung prüft Platz, Kosten und Alternativen. In diesem Beispiel berät der Rat öffentlich über den größeren Umbau. Er beschließt einen kleineren Abstellplatz auf bereits befestigtem Boden. Die Bürgermeisterin lässt den Beschluss umsetzen. Die Klasse prüft später, ob der Eingang frei bleibt.",
+      "Suche mit deiner Klasse im aktuellen Gemeindeblatt oder auf einer öffentlichen Tagesordnung einen Fall an eurem Wohnort. Notiere Datum, Quelle und Stand. Ein Tagesordnungspunkt ist noch kein Beschluss. Prüfe das Ergebnis in einem späteren Bericht. Spielt die Beratung mit verschiedenen Rollen nach und probiert einen passenden Beteiligungsweg vor Ort aus."
+    ],
+    "takeaway": "Ein konkreter Vorschlag verbindet ein beobachtetes Problem mit einer Lösung. Verfolge, wer darüber entscheidet und was daraus wird.",
+    "sourceIds": [
+      "lehrplan",
+      "go29",
+      "go36"
+    ],
+    "quiz": {
+      "question": "Die Tagesordnung nennt den Umbau. Was weißt du damit sicher?",
+      "answer": "Das Thema ist zur Beratung vorgesehen.",
+      "wrong": [
+        "Das Geld wurde schon bewilligt.",
+        "Der Bau hat begonnen."
+      ],
+      "explanation": "Die Tagesordnung kündigt ein Thema an. Für das Ergebnis brauchst du etwa den Bericht über die Sitzung."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vom Problem zum Ergebnis",
+      "instruction": "Ordne die Schritte des Übungsfalls einer Phase zu.",
+      "categories": [
+        "Anliegen",
+        "Beratung",
+        "Umsetzung"
+      ],
+      "entries": [
+        {
+          "text": "Der Bauhof montiert die beschlossenen Ständer.",
+          "target": 2,
+          "feedback": "Jetzt wird der Auftrag ausgeführt."
+        },
+        {
+          "text": "Die Klasse zählt Räder vor dem Eingang.",
+          "target": 0,
+          "feedback": "Sie sammelt Belege für das Problem."
+        },
+        {
+          "text": "Ratsmitglieder vergleichen die Kosten zweier Standorte.",
+          "target": 1,
+          "feedback": "Sie wägen vor ihrer Entscheidung Alternativen ab."
+        },
+        {
+          "text": "Kinder zeichnen ihren Wunschstandort ein.",
+          "target": 0,
+          "feedback": "Die Skizze macht den Vorschlag anschaulich."
+        },
+        {
+          "text": "Nach dem Einbau prüft die Klasse den freien Zugang.",
+          "target": 2,
+          "feedback": "Sie kontrolliert, ob die Maßnahme wirkt."
+        },
+        {
+          "text": "Ein Ratsmitglied spricht sich in der Sitzung für den Erhalt der Wiese aus.",
+          "target": 1,
+          "feedback": "Das ist ein Argument in der Debatte."
+        }
+      ],
+      "conclusion": "Prüfe am Ende, ob die Lösung das ursprüngliche Problem tatsächlich behebt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre die Entscheidung im Übungsfall. Wie wurden zwei Interessen berücksichtigt?",
+        "hints": [
+          "Wer braucht den Eingang?",
+          "Welche Fläche bleibt erhalten?"
+        ],
+        "model": "Die Klasse wollte einen freien Eingang, ein Nachbar die Wiese erhalten. Nach der Prüfung beschloss der Rat weniger Ständer auf befestigtem Boden. Die Bürgermeisterin sorgte für den Einbau.",
+        "criteria": [
+          "Interessen benannt",
+          "Kompromiss begründet",
+          "Zuständigkeiten erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Wähle einen aktuellen örtlichen Fall. Schreibe einen Beitrag für das Jugendforum, erprobe ihn mit der Klasse und prüfe später die Entscheidung. Keine persönlichen Daten.",
+        "hints": [
+          "Welche Quelle zeigt den Stand?",
+          "Wie antwortest du auf einen Einwand und wo fragst du nach?"
+        ],
+        "model": "Erfundenes Beispiel für das Jugendforum. Laut Tagesordnung vom 8. Mai ist der Umbau noch offen. Wir schlagen Ständer auf dem Pflaster vor, damit die Wiese bleibt. Wann können wir den Beschluss im Gemeindeblatt nachlesen?",
+        "criteria": [
+          "Quelle, Datum und Stand geprüft",
+          "Vorschlag mit Gegenargument",
+          "Beteiligung und Nachfrage geplant"
+        ]
+      }
+    },
+    "figures": [
+      "mitreden"
+    ]
+  }
+]

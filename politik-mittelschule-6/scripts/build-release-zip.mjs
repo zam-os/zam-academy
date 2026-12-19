@@ -32,7 +32,7 @@ copyFileSync(distHtml, join(bundleDir, appFile));
 
 const winBat = [
   "@echo off",
-  "title Politik und Gesellschaft 6 Mittelschule · ZAM Academy",
+  "title Geschichte/Politik/Geographie 6 Mittelschule · ZAM Academy",
   `start "" "%~dp0${appFile}"`,
   "",
 ].join("\r\n");
@@ -65,7 +65,7 @@ writeFileSync(linuxShPath, linuxSh, "utf8");
 chmodSync(linuxShPath, 0o755);
 
 const readmeTxt = `========================================================================
-ZAM ACADEMY · POLITIK UND GESELLSCHAFT 6 MITTELSCHULE (LehrplanPLUS Bayern)
+ZAM ACADEMY · GPG 6 MITTELSCHULE (LehrplanPLUS Bayern)
 ========================================================================
 
 SOFORT-START OHNE INSTALLATION
@@ -76,13 +76,15 @@ SOFORT-START OHNE INSTALLATION
    - Linux:   "${appFile}" oder "./start-linux.sh"
 
 Keine Installation, kein Server und kein Internet erforderlich.
-Dein Fortschritt bleibt im Browser gespeichert.
+Hinweis für Eltern und Lehrkräfte
+Fortschritt und eigene Texte bleiben im Browserprofil. Bei geteiltem Konto
+löscht „Lokalen Fortschritt zurücksetzen“ im Lernpfad auch alle Texte.
 
 In einer Lektion wählst du unter „Arbeitsweise“ zwischen
 - „Level 1 · mit Leitfragen“ und
 - „Level 2 · Transfer“.
 
-Behalten mit ZAM: Die Zelle "Politik und Gesellschaft 6 Mittelschule (ZAM Academy)"
+Behalten mit ZAM: Die Zelle "Geschichte/Politik/Geographie 6 Mittelschule (ZAM Academy)"
 hält, was du hier geübt hast. Jede Karte verlinkt die Lektion, in der du geübt hast.
 ========================================================================
 `;

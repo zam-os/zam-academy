@@ -1,0 +1,399 @@
+[
+  {
+    "id": "europa",
+    "lb": 1,
+    "title": "Vom Atlantik zum Bosporus",
+    "period": "Europa und die Türkei",
+    "intro": "Wie findest du von der portugiesischen Küste über Deutschland bis in die Türkei? Folge auf der Karte zuerst den Meeren.",
+    "paragraphs": [
+      "Portugal liegt im Südwesten Europas am Atlantik. Östlich davon liegt Spanien. Weiter nordöstlich findest du Deutschland zwischen Nord- und Ostsee im Norden und den Alpen im Süden. Der Rhein fließt durch mehrere Länder zur Nordsee. Eine Staatsgrenze trennt also oft Gebiete mit ganz ähnlicher Landschaft.",
+      "Reise weiter nach Südosten. Am Bosporus liegt Istanbul auf beiden Seiten der Meerenge. Ein kleiner Teil der Türkei liegt in Europa, der größere in Asien. Hinter den Küstengebirgen liegt das trockenere Hochland Anatoliens.",
+      "Vergleiche etwa Lissabon und Istanbul. In beiden Städten setzen Menschen mit Fähren über. In Lissabon überqueren sie die breite Mündung des Tejo, in Istanbul den Bosporus. Auf den Schildern liest du in Lissabon oft Portugiesisch und in Istanbul oft Türkisch. In beiden Städten sprechen Menschen auch viele weitere Sprachen."
+    ],
+    "takeaway": "Vergleiche Länder an denselben Merkmalen. Küste und Gebirge gehören zum Naturraum, Sprache und Verkehrswege zur Kultur.",
+    "sourceIds": [
+      "lehrplan"
+    ],
+    "quiz": {
+      "question": "Was zeigt die Lage Istanbuls?",
+      "answer": "Die Stadt liegt in Europa und Asien.",
+      "wrong": [
+        "Die Türkei liegt ganz in Europa.",
+        "Der Bosporus trennt Portugal von Spanien."
+      ],
+      "explanation": "Der Bosporus bildet hier die Grenze zwischen den Erdteilen. Istanbul erstreckt sich über beide Ufer."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Länder auf der Reiseroute",
+      "instruction": "Wähle zu jedem Hinweis das passende Land.",
+      "categories": [
+        "Portugal",
+        "Deutschland",
+        "Türkei"
+      ],
+      "entries": [
+        {
+          "text": "Zwischen Ostsee und Alpen",
+          "target": 1,
+          "feedback": "Im Süden reicht Deutschland bis in die Alpen."
+        },
+        {
+          "text": "Die Mündung des Tejo bei Lissabon",
+          "target": 0,
+          "feedback": "Der Fluss erreicht hier den Atlantik."
+        },
+        {
+          "text": "Fähren zwischen Europa und Asien",
+          "target": 2,
+          "feedback": "Sie überqueren in Istanbul den Bosporus."
+        },
+        {
+          "text": "Hochland Anatoliens",
+          "target": 2,
+          "feedback": "Das liegt im asiatischen Landesteil."
+        },
+        {
+          "text": "Atlantikküste westlich von Spanien",
+          "target": 0,
+          "feedback": "Suche auf der Karte ganz im Südwesten Europas."
+        },
+        {
+          "text": "Der Rhein fließt an Köln vorbei.",
+          "target": 1,
+          "feedback": "Köln liegt im Westen Deutschlands."
+        }
+      ],
+      "conclusion": "Küsten, Flüsse und Gebirge helfen dir, Länder auch ohne Beschriftung zu finden."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Beschreibe die Lage der drei Länder von West nach Ost.",
+        "hints": [
+          "Wo startest du am Atlantik?",
+          "Welche Meere oder Gebirge helfen dir weiter?"
+        ],
+        "model": "Portugal liegt westlich von Spanien am Atlantik. Weiter östlich liegt Deutschland zwischen Nordsee und Alpen. Südöstlich davon liegt die Türkei am Bosporus.",
+        "criteria": [
+          "Portugal verortet",
+          "Deutschland eingeordnet",
+          "Türkei mit Richtung genannt"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Mitschüler meint, in Hafenstädten sei das Leben überall gleich. Prüfe das an Lissabon und Istanbul.",
+        "hints": [
+          "Worüber fahren die Fähren?",
+          "Was verraten Straßenschilder und was bleibt offen?"
+        ],
+        "model": "In beiden Städten fahren Fähren. Sie kreuzen in Lissabon eine Flussmündung und in Istanbul eine Meerenge. Die häufigsten Sprachen auf Schildern unterscheiden sich, doch daraus kenne ich noch lange nicht alle Sprachen der Bewohner.",
+        "criteria": [
+          "Gemeinsamkeit belegt",
+          "Naturräume verglichen",
+          "Kulturellen Unterschied vorsichtig erklärt"
+        ]
+      }
+    },
+    "figures": [
+      "europa"
+    ],
+    "review": "Wiederholung aus GPG 5 · Himmelsrichtungen und Karten von Deutschland"
+  },
+  {
+    "id": "tourismus",
+    "lb": 1,
+    "title": "Was bringt der Tourismus dem Ort?",
+    "period": "Alpen und Mittelmeer",
+    "intro": "Ein Hotel ist ausgebucht. Die Wirtin freut sich, eine Nachbarin sucht eine bezahlbare Wohnung und der Bach führt wenig Wasser. Wie passt das zusammen?",
+    "paragraphs": [
+      "In einem Skidorf in den Tiroler Alpen verdienen Familien im Winter Geld mit Liften und Zimmern. Für eine Piste werden mitunter Bäume gerodet. Schneekanonen brauchen Wasser und Strom. Viele Gäste reisen am selben Samstag an. Dann stehen auch Einheimische im Stau.",
+      "An der spanischen Mittelmeerküste bringen Badegäste im Sommer Aufträge für Restaurants. Gerade im trockenen Sommer brauchen Pools zusätzliches Wasser. Werden Wohnungen vor allem an Gäste vermietet, finden Einheimische schwerer dauerhaften Wohnraum.",
+      "Ein Vergleich braucht dieselben Fragen an beide Orte. Eine Buslinie vom Bahnhof zum Lift kann zum Beispiel Abgase mindern und Jugendlichen den Weg erleichtern. Die Gemeinde muss aber auch klären, wie sie den Bus bezahlt."
+    ],
+    "takeaway": "Ökologisch fragst du nach der Natur, ökonomisch nach Geld und Arbeit, sozial nach dem Zusammenleben.",
+    "sourceIds": [
+      "lehrplan"
+    ],
+    "quiz": {
+      "question": "Welche Aussage beschreibt vor allem eine soziale Folge?",
+      "answer": "Einheimische finden kaum noch Wohnungen für das ganze Jahr.",
+      "wrong": [
+        "Der Liftbetrieb erzielt höhere Einnahmen.",
+        "Für eine Piste verschwindet ein Waldstück."
+      ],
+      "explanation": "Wohnraum beeinflusst, wer im Ort bleiben kann. Die anderen Aussagen betreffen Einnahmen und Natur."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Zwei Reiseorte, drei Blickwinkel",
+      "instruction": "Ordne nach dem Schwerpunkt der Aussage. Manche Folgen hängen zusammen.",
+      "categories": [
+        "Ökologisch",
+        "Ökonomisch",
+        "Sozial"
+      ],
+      "entries": [
+        {
+          "text": "Eine neue Piste zerschneidet den Lebensraum von Tieren.",
+          "target": 0,
+          "feedback": "Es geht um Tiere und ihren Lebensraum."
+        },
+        {
+          "text": "Der überfüllte Strand ist als Treffpunkt für Familien kaum nutzbar.",
+          "target": 2,
+          "feedback": "Der Zugang zum gemeinsamen Freizeitort zählt."
+        },
+        {
+          "text": "Eine Skischule stellt zwei Lehrkräfte ein.",
+          "target": 1,
+          "feedback": "Es entstehen Arbeitsplätze."
+        },
+        {
+          "text": "Poolwasser fehlt in der Trockenzeit im Grundwasserspeicher.",
+          "target": 0,
+          "feedback": "Hier steht der Wasserhaushalt im Vordergrund."
+        },
+        {
+          "text": "Ein Küstenlokal verdient im Sommer den Großteil seines Umsatzes.",
+          "target": 1,
+          "feedback": "Der Umsatz ist eine wirtschaftliche Größe."
+        },
+        {
+          "text": "Der Skibus bringt auch Kinder zum Sportverein.",
+          "target": 2,
+          "feedback": "Das Angebot erleichtert die Teilnahme am Ortsleben."
+        }
+      ],
+      "conclusion": "Derselbe Betrieb kann Einkommen bringen und gleichzeitig Natur und Alltag belasten."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche Skidorf und Badeort aus allen drei Blickwinkeln.",
+        "hints": [
+          "Wer verdient wann Geld?",
+          "Was ändert sich für Natur und Nachbarschaft?"
+        ],
+        "model": "Lifte verdienen im Winter, Strandlokale im Sommer. Schneekanonen und Pools brauchen Wasser. Im Dorf erschwert Stau den Alltag, am Meer fehlen durch Ferienvermietung mitunter Wohnungen.",
+        "criteria": [
+          "Saison und Einnahmen verglichen",
+          "Naturfolge für beide Orte",
+          "Alltag an beiden Orten"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Küstenort plant einen Shuttlebus statt eines neuen Strandparkplatzes. Empfiehl eine Lösung und nenne einen Nachteil.",
+        "hints": [
+          "Was passiert mit der Fläche?",
+          "Wer nutzt und wer bezahlt den Bus?"
+        ],
+        "model": "Ich würde den Bus testen. So bleibt der Boden unversiegelt und auch Gäste ohne Auto erreichen den Strand. Allerdings kostet der Betrieb Geld, das etwa die Hotels mittragen könnten.",
+        "criteria": [
+          "Entscheidung begründet",
+          "Natur und Zugang bedacht",
+          "Kosten abgewogen"
+        ]
+      }
+    },
+    "figures": [
+      "tourismus"
+    ]
+  },
+  {
+    "id": "amerika",
+    "lb": 1,
+    "title": "Von der Landbrücke bis in die Anden",
+    "period": "Mittel- und Südamerika · ab 1492",
+    "intro": "Wo suchten europäische Eroberer nach Reichtum? Unterscheide auf der Karte die heutigen Staaten von den Reichen vor der Eroberung.",
+    "paragraphs": [
+      "Südlich von Mexiko führt eine schmale Landbrücke bis Panama. Sie verbindet Nord- und Südamerika. Westlich liegt der Pazifik, östlich das Karibische Meer. In Südamerika ziehen sich die Anden an der Pazifikküste entlang. Östlich davon fließt der Amazonas durch feuchtes Tiefland in Brasilien zum Atlantik.",
+      "Im Gebiet des heutigen Peru verbanden Straßen die Städte des Inkareichs. Auf Terrassen an den Hängen bauten Menschen etwa Kartoffeln an. In Amazonien nutzen Gemeinschaften den Wald zum Beispiel durch das Sammeln von Nüssen. Bleiben die Bäume stehen und genug Samen zurück, kann der Wald nachwachsen.",
+      "Nach der Atlantikfahrt von Kolumbus 1492 eroberten europäische Mächte weite Gebiete. Spanien wollte unter anderem Edelmetalle gewinnen und das Christentum verbreiten. 1532 nahmen Pizarro und seine Männer den Inka-Herrscher Atahualpa gefangen. Manche indigene Gruppen verbündeten sich gegen die Inka mit den Spaniern. Andere leisteten Widerstand. Viele Menschen starben durch eingeschleppte Krankheiten oder mussten für die Kolonialherren arbeiten."
+    ],
+    "takeaway": "Kolonialisierung bedeutet Fremdherrschaft. Unterscheide Ziele der Eroberer von den Erfahrungen der Menschen vor Ort.",
+    "sourceIds": [
+      "lehrplan"
+    ],
+    "quiz": {
+      "question": "Welches Ziel der spanischen Krone war vor allem religiös begründet?",
+      "answer": "Menschen zum Christentum bekehren",
+      "wrong": [
+        "Silber für die Krone gewinnen",
+        "Handelswege kontrollieren"
+      ],
+      "explanation": "Mission bezeichnet die Verbreitung des Glaubens. Der Zugriff auf Silber versprach dagegen Einnahmen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Eine Karte mit drei Räumen",
+      "instruction": "Ordne den Hinweis dem passenden Raum zu. Die Grenzen auf der Karte sind heutige Grenzen.",
+      "categories": [
+        "Landbrücke",
+        "Anden",
+        "Amazonastiefland"
+      ],
+      "entries": [
+        {
+          "text": "Terrassen an steilen Hängen in Peru",
+          "target": 1,
+          "feedback": "In den Anden machten Stufen den Anbau leichter."
+        },
+        {
+          "text": "Panama zwischen Karibik und Pazifik",
+          "target": 0,
+          "feedback": "Hier liegt der Übergang nach Südamerika."
+        },
+        {
+          "text": "Feuchter Regenwald im Norden Brasiliens",
+          "target": 2,
+          "feedback": "Das Tiefland erstreckt sich östlich des Gebirges."
+        },
+        {
+          "text": "Der große Strom mündet in den Atlantik.",
+          "target": 2,
+          "feedback": "Der Amazonas fließt nach Osten."
+        },
+        {
+          "text": "Das Hochland um die Inkastadt Cusco",
+          "target": 1,
+          "feedback": "Cusco liegt im Gebirge im heutigen Peru."
+        },
+        {
+          "text": "Von Guatemala über Costa Rica nach Panama",
+          "target": 0,
+          "feedback": "Diese Länder liegen in Mittelamerika."
+        }
+      ],
+      "conclusion": "Die Karte zeigt heutige Länder. Das Inkareich reichte über mehrere ihrer Grenzen hinweg."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Beschreibe einen Weg von Panama nach Peru und von dort ins brasilianische Tiefland.",
+        "hints": [
+          "Welches Meer liegt im Westen?",
+          "Wie verändert sich das Gelände?"
+        ],
+        "model": "Von Panama reise ich nach Süden an der Pazifikküste entlang. In Peru steige ich in die Anden hinauf. Nach Osten komme ich bergab ins feuchte Amazonastiefland Brasiliens.",
+        "criteria": [
+          "Panama eingeordnet",
+          "Pazifik und Anden verortet",
+          "Richtung und Tiefland benannt"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Ausstellung heißt „Gold und neue Länder für Spanien“. Schreibe ein genaueres Schild mit zwei Perspektiven.",
+        "hints": [
+          "Welches weitere Ziel hatte die Krone?",
+          "Was erlebten Menschen im Inkareich?"
+        ],
+        "model": "Spanien suchte Edelmetalle und wollte den christlichen Glauben verbreiten. Die Länder waren längst bewohnt. Die Gefangennahme Atahualpas bedrohte die Herrschaft der Inka, viele Menschen erlitten später Zwangsarbeit.",
+        "criteria": [
+          "Wirtschaftliches Motiv",
+          "Religiöses Motiv",
+          "Folge aus indigener Sicht"
+        ]
+      }
+    },
+    "figures": [
+      "amerika"
+    ]
+  },
+  {
+    "id": "naturgefahren",
+    "lb": 1,
+    "title": "Wann wird eine Gefahr zur Katastrophe?",
+    "period": "Passau und die Anden",
+    "intro": "Dasselbe Hochwasser kann eine leere Wiese überfluten oder einen ganzen Stadtteil lahmlegen. Wovon hängt der Schaden ab?",
+    "paragraphs": [
+      "In Passau treffen Donau, Inn und Ilz zusammen. Regnet es lange und ist der Boden schon nass, fließt viel Wasser rasch in die Flüsse. Hohe Wasserstände mehrerer Flüsse können sich gegenseitig verstärken. Keller laufen voll, Straßen werden unpassierbar. Wasser kann Ufer abtragen und ausgelaufenes Heizöl in Wiesen spülen.",
+      "An der Küste Perus schiebt sich die ozeanische Nazca-Platte unter die Südamerikanische Platte. Verhakte Stellen lösen sich manchmal plötzlich. Der Boden bebt. An steilen Hängen können Felsen abrutschen, Häuser einstürzen und Straßen verschüttet werden.",
+      "Eine Naturgefahr wird zur Katastrophe, wenn die Schäden so groß sind, dass die Menschen vor Ort allein kaum damit fertigwerden. Warnungen geben in Passau Zeit, Menschen in Sicherheit zu bringen. In Peru können erdbebengerechte Bauten Leben retten."
+    ],
+    "takeaway": "Unterscheide Auslöser, betroffene Menschen und Natur sowie Schutz. Schutz kann Schäden begrenzen, auch wenn die Gefahr bleibt.",
+    "sourceIds": [
+      "lehrplan"
+    ],
+    "quiz": {
+      "question": "Warum hilft eine freie Flussaue bei Hochwasser?",
+      "answer": "Wasser kann sich dort ausbreiten und zeitweise sammeln.",
+      "wrong": [
+        "Die Aue beendet den Regen im Einzugsgebiet.",
+        "Eine Aue beschleunigt den gesamten Abfluss durch die Stadt."
+      ],
+      "explanation": "Auf einer freien Aue hat der Fluss Platz. Dadurch kann die Hochwasserwelle flussabwärts kleiner ausfallen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Zwei Gefahren untersuchen",
+      "instruction": "Erkenne, ob ein Hinweis die Entstehung der Gefahr, eine Folge oder den Schutz beschreibt.",
+      "categories": [
+        "Ursache",
+        "Auswirkung",
+        "Schutz"
+      ],
+      "entries": [
+        {
+          "text": "In Passau werden mobile Schutzwände aufgebaut.",
+          "target": 2,
+          "feedback": "Wände halten Wasser von Gebäuden fern."
+        },
+        {
+          "text": "Verhakte Erdplatten lösen sich ruckartig.",
+          "target": 0,
+          "feedback": "Die Bewegung setzt Energie frei und löst Beben aus."
+        },
+        {
+          "text": "Nach dem Beben versperrt Geröll eine Straße.",
+          "target": 1,
+          "feedback": "Der Hangrutsch behindert den Verkehr."
+        },
+        {
+          "text": "Öl aus überfluteten Kellern verschmutzt eine Wiese.",
+          "target": 1,
+          "feedback": "Die Verschmutzung ist ein Folgeschaden."
+        },
+        {
+          "text": "Auf gesättigte Böden fällt tagelang weiterer Regen.",
+          "target": 0,
+          "feedback": "Das zusätzliche Wasser gelangt schnell in Flüsse."
+        },
+        {
+          "text": "Ein Schulgebäude bekommt Verstrebungen gegen Erschütterungen.",
+          "target": 2,
+          "feedback": "Sie können das Einsturzrisiko senken."
+        }
+      ],
+      "conclusion": "Ein Hochwasserschutz hält kein Erdbeben auf. Die Maßnahme muss zur Gefahr passen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre eine mögliche Hochwasserkatastrophe in Passau.",
+        "hints": [
+          "Wie gelangt der Regen in die Stadt?",
+          "Welche Folgen treffen Menschen und Umwelt?"
+        ],
+        "model": "Auf nassem Boden fließt weiterer Regen schnell ab. In Passau treffen mehrere Flüsse zusammen. Wenn Straßen unter Wasser stehen und Öl in Wiesen gelangt, können Rettung und Reinigung Hilfe von außen erfordern.",
+        "criteria": [
+          "Ursache erklärt",
+          "Ort und Menschen einbezogen",
+          "Umweltschaden beschrieben"
+        ]
+      },
+      "2": {
+        "prompt": "Nach einem Beben in Peru bleibt ein Dorf bewohnbar, ein anderes braucht Hilfe. Erkläre trotz gleicher Erschütterung den Unterschied.",
+        "hints": [
+          "Wie stabil sind die Häuser?",
+          "Was kann an einem Hang passieren?"
+        ],
+        "model": "Im ersten Dorf könnten verstärkte Häuser standgehalten haben. Im zweiten könnten schwache Mauern eingestürzt sein. Ein Hangrutsch kann zusätzlich die Zufahrt sperren und die Rettung erschweren.",
+        "criteria": [
+          "Gleiche Gefahr berücksichtigt",
+          "Bauweise verglichen",
+          "Folge für die Hilfe erklärt"
+        ]
+      }
+    },
+    "figures": [
+      "naturgefahren"
+    ]
+  }
+]

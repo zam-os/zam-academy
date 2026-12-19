@@ -1,15 +1,15 @@
 {
   "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
   "tile_id": "zam-academy:politik-mittelschule-6",
-  "version": "2026.11.1",
-  "title": "Politik und Gesellschaft 6 Mittelschule (ZAM Academy)",
-  "description": "GPG 6 Mittelschule Bayern, Lernbereich 3: Burg, Kloster, Bildung, weltliche und geistliche Herrschaft, Ständegesellschaft und heutige Freiheiten. Sieben Lektionen und 14 Karten.",
+  "version": "2026.12.1",
+  "title": "Geschichte/Politik/Geographie 6 Mittelschule (ZAM Academy)",
+  "description": "GPG 6 Mittelschule Bayern · Lebensraum Erde, Zeit und Wandel, Politik und Gesellschaft und Lebenswelt. 19 Lektionen mit 38 Karten.",
   "publisher": "ZAM Academy",
   "sources": [
     {
       "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/6/gpg/regelklasse",
       "label": "ISB Bayern · LehrplanPLUS für GPG 6",
-      "checked": "2026-11-19"
+      "checked": "2026-12-18"
     },
     {
       "uri": "https://www.burg-burghausen.de/deutsch/burg/entsteh.htm",
@@ -40,9 +40,765 @@
       "uri": "https://www.gesetze-im-internet.de/gg/BJNR000010949.html",
       "label": "Gesetze im Internet · Grundgesetz (Art. 3, 4 und 12)",
       "checked": "2026-11-19"
+    },
+    {
+      "uri": "https://www.gesetze-bayern.de/Content/Document/BayGO-29",
+      "label": "Bayerische Gemeindeordnung · Art. 29 Hauptorgane",
+      "checked": "2026-12-18"
+    },
+    {
+      "uri": "https://www.gesetze-bayern.de/Content/Document/BayGO-36",
+      "label": "Bayerische Gemeindeordnung · Art. 36 Vollzug der Beschlüsse des Gemeinderats",
+      "checked": "2026-12-18"
+    },
+    {
+      "uri": "https://www.gesetze-bayern.de/Content/Document/BayGO-18a",
+      "label": "Bayerische Gemeindeordnung · Art. 18a Bürgerbegehren und Bürgerentscheid",
+      "checked": "2026-12-18"
     }
   ],
   "atoms": [
+    {
+      "id": "01MA5HHY5XTHF235F999VK569D",
+      "atom_uri": "urn:zam:atom:01MA5HHY5XTHF235F999VK569D",
+      "namespace": "zam-academy-politik-mittelschule-6",
+      "slug": "europa",
+      "title": "Vom Atlantik zum Bosporus",
+      "domain": "gpg/lb1",
+      "reduction": "formal",
+      "typical_age_min": 11,
+      "source_link": "https://academy.zam-os.org/politik-mittelschule-6/#lesson=europa",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-mittelschule-6",
+          "topic_code": "lb1",
+          "topic_title": "Lebensraum Erde"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 6,
+          "subject": "gpg",
+          "topic_code": "lb1",
+          "topic_title": "Lebensraum Erde"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA5HHY5XEWGVDDCTZ3XQDFQV",
+          "slug": "europa-check",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Meerenge trennt den europäischen und den asiatischen Teil Istanbuls?",
+          "concept": "der Bosporus",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/politik-mittelschule-6/#lesson=europa",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "der Bosporus",
+              "die Straße von Gibraltar"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "der Ärmelkanal",
+              "reason": "Verlegt die Meerenge zwischen Großbritannien und Frankreich in die Türkei."
+            },
+            {
+              "text": "die Straße von Gibraltar",
+              "reason": "Verwechselt die Grenze zwischen Europa und Afrika mit der zu Asien."
+            }
+          ]
+        },
+        {
+          "id": "01MA5HHY5X9ZGR2G8JFVPY632P",
+          "slug": "europa-recall",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Vergleiche die Fährwege in Lissabon und Istanbul.",
+          "concept": "Beide Städte nutzen Fähren. In Lissabon queren sie die Tejomündung, in Istanbul den Bosporus.",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/politik-mittelschule-6/#lesson=europa",
+          "sample_solution": "Beide Städte nutzen Fähren. In Lissabon queren sie die Tejomündung, in Istanbul den Bosporus.",
+          "choice_distractors": [
+            {
+              "text": "In beiden Städten fahren Fähren über die Mündung desselben Flusses in den Atlantik.",
+              "reason": "Verwechselt ähnliche Verkehrsmittel mit einem gemeinsamen Gewässer."
+            },
+            {
+              "text": "In beiden Städten bringen Fähren Reisende von Europa nach Asien.",
+              "reason": "Überträgt Istanbuls Lage auf Portugal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MA5HHY5X9RKF1J46BB3Y9Q6M",
+      "atom_uri": "urn:zam:atom:01MA5HHY5X9RKF1J46BB3Y9Q6M",
+      "namespace": "zam-academy-politik-mittelschule-6",
+      "slug": "tourismus",
+      "title": "Was bringt der Tourismus dem Ort?",
+      "domain": "gpg/lb1",
+      "reduction": "formal",
+      "typical_age_min": 11,
+      "source_link": "https://academy.zam-os.org/politik-mittelschule-6/#lesson=tourismus",
+      "prerequisites": [
+        {
+          "atom_id": "01MA5HHY5XTHF235F999VK569D",
+          "type": "soft",
+          "rationale": "Der Vergleich europäischer Naturräume hilft beim Einordnen der Reiseziele."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-mittelschule-6",
+          "topic_code": "lb1",
+          "topic_title": "Lebensraum Erde"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 6,
+          "subject": "gpg",
+          "topic_code": "lb1",
+          "topic_title": "Lebensraum Erde"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA5HHY5X5GNF8197XJ7ATAT3",
+          "slug": "tourismus-check",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welcher Blickwinkel fragt nach den Einnahmen eines Hotels?",
+          "concept": "der ökonomische",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/politik-mittelschule-6/#lesson=tourismus",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "der ökonomische",
+              "der ökologische"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "der ökologische",
+              "reason": "Verwechselt die Wirtschaft mit der Umwelt."
+            },
+            {
+              "text": "der soziale",
+              "reason": "Verwechselt betriebliche Einnahmen mit dem Zusammenleben im Ort."
+            }
+          ]
+        },
+        {
+          "id": "01MA5HHY5X9B352KN3B4S1PPJG",
+          "slug": "tourismus-recall",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Nenne je eine mögliche Folge des Tourismus für die Natur in den Alpen und am Mittelmeer.",
+          "concept": "Für Skipisten können Bäume fallen. Pools an der Küste können den Wassermangel im Sommer verschärfen.",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/politik-mittelschule-6/#lesson=tourismus",
+          "sample_solution": "Für Skipisten können Bäume fallen. Pools an der Küste können den Wassermangel im Sommer verschärfen.",
+          "choice_distractors": [
+            {
+              "text": "Im Skidorf entstehen Arbeitsplätze bei den Liften, am Meer steigt der Umsatz in Strandlokalen.",
+              "reason": "Nennt wirtschaftliche statt ökologischer Folgen."
+            },
+            {
+              "text": "In beiden Orten wird Wohnraum für die Bevölkerung knapp, weil mehr Ferienwohnungen entstehen.",
+              "reason": "Verwechselt soziale Probleme mit Veränderungen der Natur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MA5HHY5XB30GDYTMQ003FRTQ",
+      "atom_uri": "urn:zam:atom:01MA5HHY5XB30GDYTMQ003FRTQ",
+      "namespace": "zam-academy-politik-mittelschule-6",
+      "slug": "amerika",
+      "title": "Von der Landbrücke bis in die Anden",
+      "domain": "gpg/lb1",
+      "reduction": "formal",
+      "typical_age_min": 11,
+      "source_link": "https://academy.zam-os.org/politik-mittelschule-6/#lesson=amerika",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-mittelschule-6",
+          "topic_code": "lb1",
+          "topic_title": "Lebensraum Erde"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 6,
+          "subject": "gpg",
+          "topic_code": "lb1",
+          "topic_title": "Lebensraum Erde"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA5HHY5X3ACE2RGS0H5HKGFT",
+          "slug": "amerika-check",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "An welchem Ozean liegen die Anden entlang der Westseite Südamerikas?",
+          "concept": "am Pazifik",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/politik-mittelschule-6/#lesson=amerika",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "am Pazifik",
+              "am Atlantik"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "am Atlantik",
+              "reason": "Kehrt die West- und Ostseite Südamerikas um."
+            },
+            {
+              "text": "am Indischen Ozean",
+              "reason": "Verlegt Südamerika an die Ostseite Afrikas."
+            }
+          ]
+        },
+        {
+          "id": "01MA5HHY5X1VW8AY6EH6TR860J",
+          "slug": "amerika-recall",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Welche wirtschaftlichen und religiösen Ziele verfolgte die spanische Krone bei der Kolonialisierung Amerikas?",
+          "concept": "Sie wollte Edelmetalle gewinnen und das Christentum verbreiten.",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/politik-mittelschule-6/#lesson=amerika",
+          "sample_solution": "Sie wollte Edelmetalle gewinnen und das Christentum verbreiten.",
+          "choice_distractors": [
+            {
+              "text": "Sie wollte Gold und Silber gewinnen.",
+              "reason": "Zählt zwei Rohstoffe auf und lässt das religiöse Motiv aus."
+            },
+            {
+              "text": "Sie wollte die Herrschaft und die Religion der Inka stärken.",
+              "reason": "Verwechselt die Ziele der Eroberer mit der Bewahrung der bestehenden Ordnung."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MA5HHY5XQYT80G6Q49F4CBP9",
+      "atom_uri": "urn:zam:atom:01MA5HHY5XQYT80G6Q49F4CBP9",
+      "namespace": "zam-academy-politik-mittelschule-6",
+      "slug": "naturgefahren",
+      "title": "Wann wird eine Gefahr zur Katastrophe?",
+      "domain": "gpg/lb1",
+      "reduction": "formal",
+      "typical_age_min": 11,
+      "source_link": "https://academy.zam-os.org/politik-mittelschule-6/#lesson=naturgefahren",
+      "prerequisites": [
+        {
+          "atom_id": "01MA5HHY5XB30GDYTMQ003FRTQ",
+          "type": "soft",
+          "rationale": "Die Lage der Anden hilft, die Plattengrenze an der Küste Perus zu verorten."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-mittelschule-6",
+          "topic_code": "lb1",
+          "topic_title": "Lebensraum Erde"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 6,
+          "subject": "gpg",
+          "topic_code": "lb1",
+          "topic_title": "Lebensraum Erde"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA5HHY5XF37JY2Y9Y4J3P183",
+          "slug": "naturgefahren-check",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wodurch entsteht an der Küste Perus ein starkes Erdbeben?",
+          "concept": "eine ruckartige Bewegung verhakter Erdplatten",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/politik-mittelschule-6/#lesson=naturgefahren",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "eine ruckartige Bewegung verhakter Erdplatten",
+              "das Übertreten eines Flusses"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "ein hoher Pegel von Inn und Donau",
+              "reason": "Überträgt die Hochwassergefahr Passaus auf die Anden."
+            },
+            {
+              "text": "ein durch das Beben ausgelöster Hangrutsch",
+              "reason": "Vertauscht Ursache und Folge des Bebens."
+            }
+          ]
+        },
+        {
+          "id": "01MA5HHY5XG4HAMMJWAMVDT4D1",
+          "slug": "naturgefahren-recall",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum kann ein gleich hohes Hochwasser an zwei Orten unterschiedlich große Schäden anrichten?",
+          "concept": "Eine freie Aue bietet dem Wasser Platz. Am dicht bebauten Ufer kann es Häuser überfluten und Öl aus Kellern spülen.",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/politik-mittelschule-6/#lesson=naturgefahren",
+          "sample_solution": "Eine freie Aue bietet dem Wasser Platz. Am dicht bebauten Ufer kann es Häuser überfluten und Öl aus Kellern spülen.",
+          "choice_distractors": [
+            {
+              "text": "Ob Häuser oder Wiesen am Fluss liegen, spielt keine Rolle. Die Höhe des Wassers allein bestimmt den Schaden.",
+              "reason": "Ignoriert Bebauung und Schutzmaßnahmen."
+            },
+            {
+              "text": "Eine freie Aue verhindert, dass es im Einzugsgebiet weiterregnet. Dadurch sinkt der Wasserstand sofort.",
+              "reason": "Verwechselt Wasserrückhalt mit dem Wetter."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MA5HHY5XDQDW30XVQ9XA3M9X",
+      "atom_uri": "urn:zam:atom:01MA5HHY5XDQDW30XVQ9XA3M9X",
+      "namespace": "zam-academy-politik-mittelschule-6",
+      "slug": "alltag",
+      "title": "Vom Korn zum Brot damals und heute",
+      "domain": "gpg/lb2",
+      "reduction": "formal",
+      "typical_age_min": 11,
+      "source_link": "https://academy.zam-os.org/politik-mittelschule-6/#lesson=alltag",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-mittelschule-6",
+          "topic_code": "lb2",
+          "topic_title": "Zeit und Wandel"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 6,
+          "subject": "gpg",
+          "topic_code": "lb2",
+          "topic_title": "Zeit und Wandel"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA5HHY5X4DFQK59EJ201HR4N",
+          "slug": "alltag-check",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wer kontrollierte im Auftrag Karls des Großen die Grafen vor Ort?",
+          "concept": "Königsboten",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/politik-mittelschule-6/#lesson=alltag",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Königsboten",
+              "Zunftmeister"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Zunftmeister",
+              "reason": "Verwechselt die Organisation des Handwerks mit königlicher Verwaltung."
+            },
+            {
+              "text": "gewählte Gemeinderäte",
+              "reason": "Überträgt die heutige kommunale Selbstverwaltung auf die Zeit um 800."
+            }
+          ]
+        },
+        {
+          "id": "01MA5HHY5XBTR60P97Y05Q6QAR",
+          "slug": "alltag-recall",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie unterscheidet sich die Ausbildung im mittelalterlichen Zunfthandwerk von einer heutigen dualen Lehre?",
+          "concept": "Früher bestimmte die Zunft Regeln für die Lehre beim Meister. Heute lernen Auszubildende im Betrieb und in der Berufsschule.",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/politik-mittelschule-6/#lesson=alltag",
+          "sample_solution": "Früher bestimmte die Zunft Regeln für die Lehre beim Meister. Heute lernen Auszubildende im Betrieb und in der Berufsschule.",
+          "choice_distractors": [
+            {
+              "text": "Schon im Mittelalter schickte die Zunft Lehrlinge regelmäßig zur Berufsschule. Heute übernimmt das der Betrieb.",
+              "reason": "Verlegt die heutige Berufsschule ins Mittelalter."
+            },
+            {
+              "text": "Früher arbeiteten Lehrlinge in der Werkstatt. Heute ersetzt die Berufsschule die praktische Ausbildung vollständig.",
+              "reason": "Übersieht den praktischen Teil der dualen Ausbildung."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MA5HHY5X3FCGZ2AAQTC1BCC8",
+      "atom_uri": "urn:zam:atom:01MA5HHY5X3FCGZ2AAQTC1BCC8",
+      "namespace": "zam-academy-politik-mittelschule-6",
+      "slug": "stadtspuren",
+      "title": "Was verrät ein Tor mitten in der Stadt?",
+      "domain": "gpg/lb2",
+      "reduction": "formal",
+      "typical_age_min": 11,
+      "source_link": "https://academy.zam-os.org/politik-mittelschule-6/#lesson=stadtspuren",
+      "prerequisites": [
+        {
+          "atom_id": "01MA5HHY5XDQDW30XVQ9XA3M9X",
+          "type": "soft",
+          "rationale": "Der Weg vom Hof zum städtischen Markt erklärt die Bedeutung von Toren."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-mittelschule-6",
+          "topic_code": "lb2",
+          "topic_title": "Zeit und Wandel"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 6,
+          "subject": "gpg",
+          "topic_code": "lb2",
+          "topic_title": "Zeit und Wandel"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA5HHY5XY8QCNTF3WB3621A4",
+          "slug": "stadtspuren-check",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie prüfst du, ob eine Straße einem früheren Stadtgraben folgt?",
+          "concept": "mit einem historischen Plan des Ortes",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/politik-mittelschule-6/#lesson=stadtspuren",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "mit einem historischen Plan des Ortes",
+              "allein am heutigen Straßennamen"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "nur am Namen eines benachbarten Cafés",
+              "reason": "Hält einen modernen Namen für einen historischen Beleg."
+            },
+            {
+              "text": "an der Anzahl heutiger Fahrzeuge",
+              "reason": "Verwechselt die heutige Nutzung mit der Entstehung der Straße."
+            }
+          ]
+        },
+        {
+          "id": "01MA5HHY5XFWF7K9C9WK4GQSGR",
+          "slug": "stadtspuren-recall",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie veränderte sich die Bedeutung eines erhaltenen Stadttors?",
+          "concept": "Früher kontrollierten Wachen den Zugang. Heute kann das Tor Orientierung geben und an den alten Stadtrand erinnern.",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/politik-mittelschule-6/#lesson=stadtspuren",
+          "sample_solution": "Früher kontrollierten Wachen den Zugang. Heute kann das Tor Orientierung geben und an den alten Stadtrand erinnern.",
+          "choice_distractors": [
+            {
+              "text": "Ein Tor mitten in einer Stadt kann auch im Mittelalter nur Häuserblocks innerhalb der Stadt getrennt haben.",
+              "reason": "Übersieht das Wachstum über die alte Mauer hinaus."
+            },
+            {
+              "text": "Früher regelten Zünfte am Tor den Handel. Bis heute prüfen sie dort bei der Einfahrt die Waren der Händler.",
+              "reason": "Schreibt Zünften die Aufgaben einer Torwache zu und übersieht den Wandel."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MA5HHY5XN1MFQXW7QRBY9W5R",
+      "atom_uri": "urn:zam:atom:01MA5HHY5XN1MFQXW7QRBY9W5R",
+      "namespace": "zam-academy-politik-mittelschule-6",
+      "slug": "wissen",
+      "title": "Wie reist Wissen von Stadt zu Stadt?",
+      "domain": "gpg/lb2",
+      "reduction": "formal",
+      "typical_age_min": 11,
+      "source_link": "https://academy.zam-os.org/politik-mittelschule-6/#lesson=wissen",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-mittelschule-6",
+          "topic_code": "lb2",
+          "topic_title": "Zeit und Wandel"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 6,
+          "subject": "gpg",
+          "topic_code": "lb2",
+          "topic_title": "Zeit und Wandel"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA5HHY5X2654BJNDFMYQNY9X",
+          "slug": "wissen-check",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welches Werk von Ibn Sina prägte den Medizinunterricht in Europa?",
+          "concept": "der Kanon der Medizin",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/politik-mittelschule-6/#lesson=wissen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "der Kanon der Medizin",
+              "die 95 Thesen"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "die 95 Thesen",
+              "reason": "Verwechselt ein theologisches Streitpapier Luthers mit ärztlichem Wissen."
+            },
+            {
+              "text": "ein Handbuch über den Bau der Oud",
+              "reason": "Ordnet ein Musikinstrument der Medizin zu."
+            }
+          ]
+        },
+        {
+          "id": "01MA5HHY5XTAX5H8Y5W14X78MS",
+          "slug": "wissen-recall",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie halfen Übersetzung und Papier bei der Verbreitung von Wissen?",
+          "concept": "Lateinische Übersetzungen öffneten arabische Texte für weitere Leser. Günstiges Papier erleichterte das Vervielfältigen.",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/politik-mittelschule-6/#lesson=wissen",
+          "sample_solution": "Lateinische Übersetzungen öffneten arabische Texte für weitere Leser. Günstiges Papier erleichterte das Vervielfältigen.",
+          "choice_distractors": [
+            {
+              "text": "Auf günstigen Papierbögen konnten alle Menschen die arabischen Texte auch ohne Sprachkenntnisse verstehen.",
+              "reason": "Verwechselt das Schreibmaterial mit der Verständlichkeit der Sprache."
+            },
+            {
+              "text": "Erst europäische Drucker entwickelten das Papier für ihre Bücher und brachten es dann in die islamische Welt.",
+              "reason": "Kehrt den Weg des Papiers von Asien über die islamische Welt nach Europa um."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MA5HHY5XXP5D4KJ1YBEBWEX0",
+      "atom_uri": "urn:zam:atom:01MA5HHY5XXP5D4KJ1YBEBWEX0",
+      "namespace": "zam-academy-politik-mittelschule-6",
+      "slug": "seefahrt",
+      "title": "Wie gelang die Fahrt über den Atlantik?",
+      "domain": "gpg/lb2",
+      "reduction": "formal",
+      "typical_age_min": 11,
+      "source_link": "https://academy.zam-os.org/politik-mittelschule-6/#lesson=seefahrt",
+      "prerequisites": [
+        {
+          "atom_id": "01MA5HHY5XN1MFQXW7QRBY9W5R",
+          "type": "soft",
+          "rationale": "Papier und die Weitergabe von Wissen erleichterten die Verbreitung gedruckter Reiseberichte."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-mittelschule-6",
+          "topic_code": "lb2",
+          "topic_title": "Zeit und Wandel"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 6,
+          "subject": "gpg",
+          "topic_code": "lb2",
+          "topic_title": "Zeit und Wandel"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA5HHY5X43MVD8C4KJ6B95GQ",
+          "slug": "seefahrt-check",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Information lieferte der Magnetkompass auf hoher See?",
+          "concept": "die Himmelsrichtung",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/politik-mittelschule-6/#lesson=seefahrt",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "die Himmelsrichtung",
+              "die geografische Breite"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "die Entfernung zum Ziel",
+              "reason": "Verwechselt Richtung und zurückgelegte Strecke."
+            },
+            {
+              "text": "die geografische Breite",
+              "reason": "Verwechselt die Magnetnadel mit astronomischen Messungen."
+            }
+          ]
+        },
+        {
+          "id": "01MA5HHY5X32FB0THQGCBHP3DV",
+          "slug": "seefahrt-recall",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie hängen europäische Atlantikfahrten und der Kartoffelanbau in Bayern zusammen?",
+          "concept": "Menschen in den Anden bauten Kartoffeln an. Über die Atlantikrouten gelangte die Pflanze nach Europa und später nach Bayern.",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/politik-mittelschule-6/#lesson=seefahrt",
+          "sample_solution": "Menschen in den Anden bauten Kartoffeln an. Über die Atlantikrouten gelangte die Pflanze nach Europa und später nach Bayern.",
+          "choice_distractors": [
+            {
+              "text": "Europäische Seeleute nahmen auf ihren Fahrten Kartoffeln aus Bayern mit. So kam die Pflanze erstmals in die Anden.",
+              "reason": "Vertauscht Herkunft und Ziel des Pflanzentransports."
+            },
+            {
+              "text": "Auf seiner ersten Atlantikfahrt 1492 erreichte Kolumbus Peru und brachte Kartoffeln direkt von dort nach Bayern.",
+              "reason": "Verwechselt die Karibikfahrt mit späteren Reisen nach Südamerika."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MA5HHY5XP79F4S8RR4MXP2TB",
+      "atom_uri": "urn:zam:atom:01MA5HHY5XP79F4S8RR4MXP2TB",
+      "namespace": "zam-academy-politik-mittelschule-6",
+      "slug": "reformation",
+      "title": "Warum spaltete sich die Kirche?",
+      "domain": "gpg/lb2",
+      "reduction": "formal",
+      "typical_age_min": 11,
+      "source_link": "https://academy.zam-os.org/politik-mittelschule-6/#lesson=reformation",
+      "prerequisites": [
+        {
+          "atom_id": "01MA5HHY5XXP5D4KJ1YBEBWEX0",
+          "type": "soft",
+          "rationale": "Die Verbreitung gedruckter Reiseberichte zeigt, wie auch Luthers Schriften viele Menschen erreichten."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-mittelschule-6",
+          "topic_code": "lb2",
+          "topic_title": "Zeit und Wandel"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 6,
+          "subject": "gpg",
+          "topic_code": "lb2",
+          "topic_title": "Zeit und Wandel"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA5HHY5XYS4J2JQN04VG2K60",
+          "slug": "reformation-check",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wogegen wandte sich Luther 1517 in seinen 95 Thesen?",
+          "concept": "gegen die damalige Ablasspraxis",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/politik-mittelschule-6/#lesson=reformation",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "gegen die damalige Ablasspraxis",
+              "gegen den Augsburger Religionsfrieden"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "gegen den Westfälischen Frieden",
+              "reason": "Verwechselt den Beginn der Reformation mit dem Kriegsende 1648."
+            },
+            {
+              "text": "gegen die Erfindung des Buchdrucks",
+              "reason": "Verwechselt ein Mittel der Verbreitung mit dem Anlass des Streits."
+            }
+          ]
+        },
+        {
+          "id": "01MA5HHY5X8SWS6AYBNEWEAJX3",
+          "slug": "reformation-recall",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum bedeutete der Augsburger Religionsfrieden 1555 noch keine allgemeine persönliche Religionsfreiheit?",
+          "concept": "Vielfach entschieden die Landesherren über das Bekenntnis ihres Gebiets. Die Untertanen konnten es meist nicht frei wählen.",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/politik-mittelschule-6/#lesson=reformation",
+          "sample_solution": "Vielfach entschieden die Landesherren über das Bekenntnis ihres Gebiets. Die Untertanen konnten es meist nicht frei wählen.",
+          "choice_distractors": [
+            {
+              "text": "Die Untertanen jedes Gebiets durften in einer gemeinsamen Abstimmung bestimmen, welche Religion dort gelten sollte.",
+              "reason": "Überträgt heutige Abstimmungsrechte auf die Herrschaft der Fürsten."
+            },
+            {
+              "text": "Der Frieden verpflichtete alle Fürsten im Reich auf eine einzige Konfession. Auch die Landesherren hatten keine Wahl.",
+              "reason": "Verkennt die Anerkennung des lutherischen neben dem katholischen Bekenntnis."
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "01M7TDZFA322C9WT7C10QJQDJE",
       "atom_uri": "urn:zam:atom:01M7TDZFA322C9WT7C10QJQDJE",
@@ -108,7 +864,17 @@
           "concept": "Zum Beispiel Schutz am bewachten Tor und Versorgung in der Küche. Auch Empfänge im Saal konnten der Herrschaft dienen.",
           "language": "de",
           "source_link": "https://academy.zam-os.org/politik-mittelschule-6/#lesson=burg",
-          "sample_solution": "Zum Beispiel Schutz am bewachten Tor und Versorgung in der Küche. Auch Empfänge im Saal konnten der Herrschaft dienen."
+          "sample_solution": "Zum Beispiel Schutz am bewachten Tor und Versorgung in der Küche. Auch Empfänge im Saal konnten der Herrschaft dienen.",
+          "choice_distractors": [
+            {
+              "text": "Im Wohnsaal mahlten die Bewohner Korn zur Versorgung der Burg. Am Tor schrieben sie Bücher für die Bibliothek ab.",
+              "reason": "Ordnet Mühle und Schreibstube den falschen Räumen zu."
+            },
+            {
+              "text": "Im Pferdestall hielt der Burgherr gewöhnlich Gericht. Die Küche diente zur Kontrolle des Eingangs.",
+              "reason": "Vertauscht Versorgung und Zugangskontrolle."
+            }
+          ]
         }
       ]
     },
@@ -177,7 +943,17 @@
           "concept": "Sie kopierten Handschriften von Hand und bewahrten sie in Bibliotheken auf. So konnten andere Menschen die Texte lesen und weitergeben.",
           "language": "de",
           "source_link": "https://academy.zam-os.org/politik-mittelschule-6/#lesson=kloster",
-          "sample_solution": "Sie kopierten Handschriften von Hand und bewahrten sie in Bibliotheken auf. So konnten andere Menschen die Texte lesen und weitergeben."
+          "sample_solution": "Sie kopierten Handschriften von Hand und bewahrten sie in Bibliotheken auf. So konnten andere Menschen die Texte lesen und weitergeben.",
+          "choice_distractors": [
+            {
+              "text": "Schon um das Jahr 1000 stellten die Klöster mit beweglichen Metalllettern viele gedruckte Exemplare ihrer Bücher her.",
+              "reason": "Verlegt Gutenbergs Technik ins Frühmittelalter."
+            },
+            {
+              "text": "Die Mönche lernten Bücher auswendig und gaben sie ausschließlich mündlich weiter. Abschriften spielten dabei keine Rolle.",
+              "reason": "Übersieht die Arbeit der Schreibstuben und Bibliotheken."
+            }
+          ]
         }
       ]
     },
@@ -257,7 +1033,17 @@
           "concept": "Ein Abt leitete als Geistlicher sein Kloster. Hatte das Kloster Land oder besondere Rechte, konnte es zum Beispiel Abgaben verlangen oder ein Dorfgericht haben.",
           "language": "de",
           "source_link": "https://academy.zam-os.org/politik-mittelschule-6/#lesson=macht",
-          "sample_solution": "Ein Abt leitete als Geistlicher sein Kloster. Hatte das Kloster Land oder besondere Rechte, konnte es zum Beispiel Abgaben verlangen oder ein Dorfgericht haben."
+          "sample_solution": "Ein Abt leitete als Geistlicher sein Kloster. Hatte das Kloster Land oder besondere Rechte, konnte es zum Beispiel Abgaben verlangen oder ein Dorfgericht haben.",
+          "choice_distractors": [
+            {
+              "text": "Ein Abt leitete das Gebet im Kloster. Durch dieses geistliche Amt durfte er automatisch überall im Land Gericht halten und Abgaben festsetzen.",
+              "reason": "Leitet weltliche Rechte automatisch aus dem geistlichen Amt ab."
+            },
+            {
+              "text": "Ein Abt durfte nur das religiöse Leben seiner Gemeinschaft regeln. Weil Klöstern jeder Landbesitz verboten war, konnten sie auch keine Abgaben erhalten.",
+              "reason": "Schließt geistliche Aufgaben und weltlichen Besitz fälschlich aus."
+            }
+          ]
         }
       ]
     },
@@ -337,7 +1123,17 @@
           "concept": "Zum Beispiel wegen ihres Wohnorts und der Möglichkeiten ihrer Familie: Manche lernten auf dem Hof mitzuarbeiten, andere hatten Zugang zu einer Schule oder Werkstatt.",
           "language": "de",
           "source_link": "https://academy.zam-os.org/politik-mittelschule-6/#lesson=bildung",
-          "sample_solution": "Zum Beispiel wegen ihres Wohnorts und der Möglichkeiten ihrer Familie: Manche lernten auf dem Hof mitzuarbeiten, andere hatten Zugang zu einer Schule oder Werkstatt."
+          "sample_solution": "Zum Beispiel wegen ihres Wohnorts und der Möglichkeiten ihrer Familie: Manche lernten auf dem Hof mitzuarbeiten, andere hatten Zugang zu einer Schule oder Werkstatt.",
+          "choice_distractors": [
+            {
+              "text": "Alle Kinder hatten schon damals dieselbe Schulpflicht wie heute. Ihre Familie und ihr Wohnort hatten daher keinen Einfluss auf ihre Lernmöglichkeiten.",
+              "reason": "Überträgt das heutige Schulsystem ins Mittelalter."
+            },
+            {
+              "text": "Kinder konnten damals nur in Klosterschulen etwas lernen. Wer dort keinen Platz bekam, konnte weder in seiner Familie noch in einer Werkstatt lernen.",
+              "reason": "Übersieht Familie, Hof und handwerkliche Ausbildung."
+            }
+          ]
         }
       ]
     },
@@ -412,7 +1208,17 @@
           "concept": "Der Klerus sollte beten, der Adel schützen und herrschen, die arbeitenden Menschen sollten die Gesellschaft mit Nahrung und Waren versorgen.",
           "language": "de",
           "source_link": "https://academy.zam-os.org/politik-mittelschule-6/#lesson=staende",
-          "sample_solution": "Der Klerus sollte beten, der Adel schützen und herrschen, die arbeitenden Menschen sollten die Gesellschaft mit Nahrung und Waren versorgen."
+          "sample_solution": "Der Klerus sollte beten, der Adel schützen und herrschen, die arbeitenden Menschen sollten die Gesellschaft mit Nahrung und Waren versorgen.",
+          "choice_distractors": [
+            {
+              "text": "Der Klerus sollte die Bevölkerung mit Waffen schützen, der Adel für alle beten und die Bauern über andere Stände Gericht halten.",
+              "reason": "Vertauscht die zugeschriebenen Aufgaben der Stände."
+            },
+            {
+              "text": "Der erste Stand bestand aus Bauern für die Nahrung, der zweite aus Handwerkern für Waren und der dritte aus Kaufleuten für den Handel.",
+              "reason": "Hält Berufsgruppen des dritten Standes für das ganze Modell."
+            }
+          ]
         }
       ]
     },
@@ -492,7 +1298,17 @@
           "concept": "Eine Bauernfamilie baut etwa Korn an, eine Handwerkerin stellt Schuhe her und ein Kaufmann kauft Waren ein und verkauft sie weiter.",
           "language": "de",
           "source_link": "https://academy.zam-os.org/politik-mittelschule-6/#lesson=stadt-land",
-          "sample_solution": "Eine Bauernfamilie baut etwa Korn an, eine Handwerkerin stellt Schuhe her und ein Kaufmann kauft Waren ein und verkauft sie weiter."
+          "sample_solution": "Eine Bauernfamilie baut etwa Korn an, eine Handwerkerin stellt Schuhe her und ein Kaufmann kauft Waren ein und verkauft sie weiter.",
+          "choice_distractors": [
+            {
+              "text": "Bauern legten die Regeln der Zünfte fest, Handwerkerinnen erhoben den Kirchenzehnt und Kaufleute leiteten das Dorfgericht.",
+              "reason": "Verwechselt Berufe mit besonderen Rechten und Ämtern."
+            },
+            {
+              "text": "Alle drei lebten nur vom Anbau auf eigenen Feldern. Auch in der Stadt war die Getreideernte die einzige berufliche Tätigkeit.",
+              "reason": "Überträgt die Landwirtschaft auf Handwerk und Handel."
+            }
+          ]
         }
       ]
     },
@@ -572,7 +1388,266 @@
           "concept": "Früher konnten Pflichten gegenüber dem Grundherrn die Wahl einschränken. Heute schützt das Grundgesetz für Deutsche die freie Berufswahl. Für manche Berufe ist eine Ausbildung nötig.",
           "language": "de",
           "source_link": "https://academy.zam-os.org/politik-mittelschule-6/#lesson=freiheit",
-          "sample_solution": "Früher konnten Pflichten gegenüber dem Grundherrn die Wahl einschränken. Heute schützt das Grundgesetz für Deutsche die freie Berufswahl. Für manche Berufe ist eine Ausbildung nötig."
+          "sample_solution": "Früher konnten Pflichten gegenüber dem Grundherrn die Wahl einschränken. Heute schützt das Grundgesetz für Deutsche die freie Berufswahl. Für manche Berufe ist eine Ausbildung nötig.",
+          "choice_distractors": [
+            {
+              "text": "Früher konnte der Grundherr die Berufswahl einschränken. Heute garantiert das Grundgesetz jedem Menschen eine Stelle im Wunschberuf, auch ohne die nötige Ausbildung.",
+              "reason": "Verwechselt ein Freiheitsrecht mit einer Beschäftigungsgarantie."
+            },
+            {
+              "text": "Abhängige Bauern hatten bereits einen gesetzlichen Anspruch auf freie Berufswahl wie heute. Abgaben und Dienste für den Grundherrn konnten ihre Entscheidung daher nie einschränken.",
+              "reason": "Überträgt das Grundgesetz auf mittelalterliche Abhängigkeiten."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MA5HHY5XKJE2D0HYNZHEP94N",
+      "atom_uri": "urn:zam:atom:01MA5HHY5XKJE2D0HYNZHEP94N",
+      "namespace": "zam-academy-politik-mittelschule-6",
+      "slug": "wohnort",
+      "title": "Warum wohnen wir gerade hier?",
+      "domain": "gpg/lb4",
+      "reduction": "formal",
+      "typical_age_min": 11,
+      "source_link": "https://academy.zam-os.org/politik-mittelschule-6/#lesson=wohnort",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-mittelschule-6",
+          "topic_code": "lb4",
+          "topic_title": "Lebenswelt"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 6,
+          "subject": "gpg",
+          "topic_code": "lb4",
+          "topic_title": "Lebenswelt"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA5HHY5XF208HCCRMMPQ5JC7",
+          "slug": "wohnort-check",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Frage lässt die Motive einer Wohnortwahl offen?",
+          "concept": "Was war euch bei der Wahl wichtig?",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/politik-mittelschule-6/#lesson=wohnort",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Was war euch bei der Wahl wichtig?",
+              "War der Schulweg der wichtigste Grund?"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Ihr wolltet bestimmt einen Garten, oder?",
+              "reason": "Legt der befragten Person eine bestimmte Antwort nahe."
+            },
+            {
+              "text": "War die Miete wichtiger als der Bus?",
+              "reason": "Beschränkt die Antwort von Anfang an auf zwei vorgegebene Gründe."
+            }
+          ]
+        },
+        {
+          "id": "01MA5HHY5XKCHW58H7KPH58BDW",
+          "slug": "wohnort-recall",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum können zwei Familien dieselbe Wohnung unterschiedlich beurteilen?",
+          "concept": "Eine Familie gewichtet den kurzen Arbeitsweg höher, die andere braucht vor allem die Nähe zu Verwandten, die helfen.",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/politik-mittelschule-6/#lesson=wohnort",
+          "sample_solution": "Eine Familie gewichtet den kurzen Arbeitsweg höher, die andere braucht vor allem die Nähe zu Verwandten, die helfen.",
+          "choice_distractors": [
+            {
+              "text": "Für alle Familien zählt immer der kürzeste Arbeitsweg. Andere Bedürfnisse ändern an dieser Rangfolge nichts.",
+              "reason": "Setzt für alle dieselben Prioritäten voraus."
+            },
+            {
+              "text": "Ob die Wohnung passt, hängt allein von ihrer Größe ab. Fahrtkosten und familiäre Hilfe haben darauf keinen Einfluss.",
+              "reason": "Ignoriert Kosten, Erreichbarkeit und soziale Bindungen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MA5HHY5X87CJDDMQH89DEQZ9",
+      "atom_uri": "urn:zam:atom:01MA5HHY5X87CJDDMQH89DEQZ9",
+      "namespace": "zam-academy-politik-mittelschule-6",
+      "slug": "gemeinde",
+      "title": "Wer entscheidet im Rathaus?",
+      "domain": "gpg/lb4",
+      "reduction": "formal",
+      "typical_age_min": 11,
+      "source_link": "https://academy.zam-os.org/politik-mittelschule-6/#lesson=gemeinde",
+      "prerequisites": [
+        {
+          "atom_id": "01MA5HHY5XKJE2D0HYNZHEP94N",
+          "type": "soft",
+          "rationale": "Alltägliche Bedürfnisse am Wohnort liefern Beispiele für kommunale Aufgaben."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-mittelschule-6",
+          "topic_code": "lb4",
+          "topic_title": "Lebenswelt"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 6,
+          "subject": "gpg",
+          "topic_code": "lb4",
+          "topic_title": "Lebenswelt"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA5HHY5XAVX3G4TV79H3JDBM",
+          "slug": "gemeinde-check",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wer leitet in Bayern normalerweise die Gemeinderatssitzung?",
+          "concept": "die erste Bürgermeisterin oder der erste Bürgermeister",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/politik-mittelschule-6/#lesson=gemeinde",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "die erste Bürgermeisterin oder der erste Bürgermeister",
+              "die Leitung des Bauamts"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "die leitende Fachkraft des örtlichen Bauamts",
+              "reason": "Verwechselt fachliche Vorbereitung mit dem Vorsitz im Rat."
+            },
+            {
+              "text": "die Vertretung des örtlichen Jugendforums",
+              "reason": "Verwechselt Beteiligung an der Planung mit der Leitung des Rates."
+            }
+          ]
+        },
+        {
+          "id": "01MA5HHY5XGV88V4S2TJBDMZQ8",
+          "slug": "gemeinde-recall",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Was unterscheidet Bürgerbegehren und Bürgerentscheid in Bayern?",
+          "concept": "Mit dem Begehren beantragen Gemeindebürger eine Abstimmung. Beim Entscheid stimmen die Stimmberechtigten über die Sachfrage ab.",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/politik-mittelschule-6/#lesson=gemeinde",
+          "sample_solution": "Mit dem Begehren beantragen Gemeindebürger eine Abstimmung. Beim Entscheid stimmen die Stimmberechtigten über die Sachfrage ab.",
+          "choice_distractors": [
+            {
+              "text": "Sobald eine Person das Begehren unterschrieben hat, ist die Sachfrage entschieden. Der Rat muss die Forderung umsetzen.",
+              "reason": "Verwechselt das Einleiten des Verfahrens mit dem Ergebnis."
+            },
+            {
+              "text": "Das Bürgerbegehren schlägt Kandidaten vor. Beim Bürgerentscheid werden daraus die Mitglieder des Gemeinderats gewählt.",
+              "reason": "Verwechselt die Abstimmung über eine Sache mit einer Personenwahl."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01MA5HHY5YF50GGQR36XK34HTD",
+      "atom_uri": "urn:zam:atom:01MA5HHY5YF50GGQR36XK34HTD",
+      "namespace": "zam-academy-politik-mittelschule-6",
+      "slug": "mitreden",
+      "title": "Wie kommt unser Vorschlag in den Rat?",
+      "domain": "gpg/lb4",
+      "reduction": "formal",
+      "typical_age_min": 11,
+      "source_link": "https://academy.zam-os.org/politik-mittelschule-6/#lesson=mitreden",
+      "prerequisites": [
+        {
+          "atom_id": "01MA5HHY5X87CJDDMQH89DEQZ9",
+          "type": "soft",
+          "rationale": "Die Aufgaben von Rat und Bürgermeisterin helfen, einen örtlichen Beschluss zu verfolgen."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-mittelschule-6",
+          "topic_code": "lb4",
+          "topic_title": "Lebenswelt"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 6,
+          "subject": "gpg",
+          "topic_code": "lb4",
+          "topic_title": "Lebenswelt"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01MA5HHY5YF8TRMHQZWDE3ZCK7",
+          "slug": "mitreden-check",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was belegt ein Eintrag auf der Tagesordnung des Gemeinderats?",
+          "concept": "Das Thema ist für die Sitzung vorgesehen.",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/politik-mittelschule-6/#lesson=mitreden",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das Thema ist für die Sitzung vorgesehen.",
+              "Der Vorschlag ist bereits beschlossen."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Der Rat hat zugestimmt.",
+              "reason": "Verwechselt eine Ankündigung mit einem Beschluss."
+            },
+            {
+              "text": "Die Verwaltung hat den Bau abgeschlossen.",
+              "reason": "Überspringt Beratung, Beschluss und Umsetzung."
+            }
+          ]
+        },
+        {
+          "id": "01MA5HHY5Y4DQJNSEH5QA0BZ35",
+          "slug": "mitreden-recall",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie können Kinder einen sicheren Fahrradstellplatz anregen und das Ergebnis prüfen?",
+          "concept": "Sie können im Jugendforum einen Standort begründet vorschlagen und später im Sitzungsbericht nach dem Beschluss suchen.",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/politik-mittelschule-6/#lesson=mitreden",
+          "sample_solution": "Sie können im Jugendforum einen Standort begründet vorschlagen und später im Sitzungsbericht nach dem Beschluss suchen.",
+          "choice_distractors": [
+            {
+              "text": "Sie beschließen im Jugendforum den Bau und geben anschließend dem Bauhof den verbindlichen Auftrag zur Umsetzung.",
+              "reason": "Verwechselt das Vorschlagsrecht mit der Zuständigkeit für die Umsetzung."
+            },
+            {
+              "text": "Sie müssen bis zur ersten eigenen Wahl warten. Vorher dürfen sie keine Vorschläge zur Gestaltung des Ortes machen.",
+              "reason": "Verwechselt fehlendes Wahlrecht mit fehlender Mitsprache."
+            }
+          ]
         }
       ]
     }
